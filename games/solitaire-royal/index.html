@@ -88,6 +88,34 @@
   .stats-box b{color:#ffd94d}
   .note{color:#9aa3d0;font-size:13px;line-height:1.6}
   a.back{color:#7dd3fc}
+  .ach-grid{display:flex;flex-direction:column;gap:8px;width:100%;max-width:560px;text-align:start}
+  .ach-row{display:flex;gap:10px;align-items:flex-start;background:#101736;border:1px solid #2a3565;border-radius:10px;padding:8px 12px}
+  .ach-row.earned{border-color:#ffd94d}
+  .ach-row.locked{opacity:.62}
+  .ach-ico{font-size:22px;line-height:1.2}
+  .ach-body{flex:1;min-width:0}
+  .ach-name{color:#fff;font-weight:800;font-size:14px}
+  .ach-desc{color:#9aa3d0;font-size:12.5px;line-height:1.45}
+  .ach-meta{color:#ffd94d;font-size:12px;font-weight:700;white-space:nowrap}
+  .pick-grid{display:flex;gap:10px;flex-wrap:wrap;justify-content:center}
+  .pick-card{background:#101736;border:2px solid #2a3565;border-radius:10px;padding:8px;cursor:pointer;color:#cfd6ff;font-weight:700;font-size:12.5px;display:flex;flex-direction:column;align-items:center;gap:6px;max-width:130px}
+  .pick-card.active{border-color:#ffd94d}
+  .pick-card.locked{opacity:.55;cursor:default}
+  .pick-card img{width:74px;height:52px;object-fit:cover;border-radius:6px}
+  .pick-card img.back-thumb{width:52px;height:78px;object-fit:cover}
+  .pick-req{color:#ffd94d;font-size:11.5px;font-weight:700;line-height:1.35}
+  .cal-wrap{width:100%;max-width:360px}
+  .cal-head{display:flex;justify-content:space-between;align-items:center;color:#fff;font-weight:800;margin-bottom:6px}
+  .cal-head button{background:#18204a;color:#cfd6ff;border:1px solid #2a3565;border-radius:8px;padding:4px 12px;cursor:pointer;font-weight:800}
+  .cal-grid{display:grid;grid-template-columns:repeat(7,1fr);gap:4px}
+  .cal-dow{color:#9aa3d0;font-size:11px;font-weight:700;text-align:center}
+  .cal-cell{background:#101736;border:1px solid #2a3565;border-radius:7px;color:#cfd6ff;font-size:12.5px;font-weight:700;text-align:center;padding:6px 0;min-height:16px}
+  .cal-cell.done{border-color:#ffd94d;color:#ffd94d;background:#2a2410}
+  .cal-cell.today{outline:2px solid #22d3ee}
+  .cal-cell.empty{background:transparent;border-color:transparent}
+  .panel-scroll{overflow-y:auto;width:100%;display:flex;flex-direction:column;align-items:center;gap:12px}
+  .tier-bar{height:10px;background:#18204a;border:1px solid #2a3565;border-radius:999px;overflow:hidden;max-width:420px;width:100%}
+  .tier-fill{height:100%;background:linear-gradient(90deg,#8b5cf6,#22d3ee)}
 </style>
 </head>
 <body>
@@ -157,9 +185,41 @@
       <div style="display:flex;gap:10px;flex-wrap:wrap;justify-content:center">
         <button class="big-btn" id="playBtn" data-i18n="play">▶ New game</button>
         <button class="ghost-btn" id="dailyBtn" data-i18n="daily">📅 Daily challenge</button>
+        <button class="ghost-btn" id="trophyBtn" data-i18n="trophies">🏆 Trophies</button>
+        <button class="ghost-btn" id="styleBtn" data-i18n="styleBtn">🎨 Table &amp; cards</button>
+        <button class="ghost-btn" id="calBtn" data-i18n="calendarBtn">🗓 Daily calendar</button>
       </div>
       <div class="stats-box" id="statsBox"></div>
       <p class="note" id="dailyLine"></p>
+    </div>
+
+    <div class="overlay hidden" id="trophyOverlay">
+      <h2 data-i18n="trophiesTitle">🏆 Trophy cabinet</h2>
+      <div class="panel-scroll">
+        <div class="stats-box" id="tierBox"></div>
+        <div class="ach-grid" id="achGrid"></div>
+      </div>
+      <button class="ghost-btn" id="trophyCloseBtn" data-i18n="close">Close</button>
+    </div>
+
+    <div class="overlay hidden" id="styleOverlay">
+      <h2 data-i18n="styleTitle">🎨 Table &amp; card backs</h2>
+      <div class="panel-scroll">
+        <p class="note" data-i18n="themesLabel">Table themes</p>
+        <div class="pick-grid" id="themeGrid"></div>
+        <p class="note" data-i18n="backsLabel">Card backs</p>
+        <div class="pick-grid" id="backGrid"></div>
+      </div>
+      <button class="ghost-btn" id="styleCloseBtn" data-i18n="close">Close</button>
+    </div>
+
+    <div class="overlay hidden" id="calOverlay">
+      <h2 data-i18n="calendarTitle">🗓 Daily challenge calendar</h2>
+      <div class="panel-scroll">
+        <div class="cal-wrap" id="calWrap"></div>
+        <div class="stats-box" id="badgeBox"></div>
+      </div>
+      <button class="ghost-btn" id="calCloseBtn" data-i18n="close">Close</button>
     </div>
 
     <div class="overlay hidden" id="winOverlay">
@@ -264,6 +324,27 @@ const I18N = {
     hintDraw:"Hint: draw from the stock.", hintNone:"No moves found — draw from the stock or start a new game.",
     hintMove:"Try this move.", recycled:"Stock recycled — a fresh pass begins.", flipped:"Card turned up!",
     modeSet:"New settings apply from the next deal.", autoStuck:"Auto-finish stopped — the last cards need a human touch.",
+    trophies:"🏆 Trophies", trophiesTitle:"🏆 Trophy cabinet", styleBtn:"🎨 Table & cards", styleTitle:"🎨 Table & card backs",
+    calendarBtn:"🗓 Daily calendar", calendarTitle:"🗓 Daily challenge calendar", close:"Close",
+    themesLabel:"Table themes", backsLabel:"Card backs", locked:"🔒 Locked", selected:"✓ Selected",
+    themeNames:["Royal Blue","Emerald Court","Crimson Velvet"], backNames:["Royal Blue","Emerald Crown","Burgundy Crown"],
+    reqWins:"Win {n} games to unlock", reqAch:"Unlock: {a}",
+    tierLine:"Vegas rank: {t} · Bank: {b}", tierNext:"{n} points to {t}", tierMax:"Highest rank reached — the Royal table is yours.",
+    tierNames:["Bronze","Silver","Gold","Platinum","Royal"],
+    achEarned:"Earned {d}", achNew:"🏆 New trophy: {a}",
+    achDefs:{
+      fastWin:{ name:"Lightning Royal", desc:"Win a game in under 3 minutes." },
+      noUndo:{ name:"Steady Hand", desc:"Win a game without using undo." },
+      draw3Win:{ name:"Triple Threat", desc:"Win a Draw 3 game." },
+      dailyStreak7:{ name:"Week of Crowns", desc:"Complete the daily challenge 7 days in a row." },
+      wins10:{ name:"Rising Courtier", desc:"Win 10 games." },
+      wins50:{ name:"Royal Regular", desc:"Win 50 games." },
+      wins100:{ name:"Solitaire Sovereign", desc:"Win 100 games." }
+    },
+    monthNames:["January","February","March","April","May","June","July","August","September","October","November","December"],
+    dow:["Mo","Tu","We","Th","Fr","Sa","Su"],
+    badgeLine:"{m}: {c}/10 daily challenges", badgeEarned:"🏅 Monthly badge earned!", badgeNone:"Complete 10 daily challenges in a month to earn its badge.",
+    badgeHistory:"Badges: {list}", badgeMonth:"{m} {y}",
     privacy:"Privacy Policy", terms:"Terms of Service", about:"About Us", contact:"Contact", cookies:"Cookie Policy" },
   ar: { back:"← جميع الألعاب",
     long:"اجلس إلى الطاولة الملكية في لعبة سوليتير رويال، وهي لعبة ورق كلوندايك سوليتير مجانية على الإنترنت — مجموعة ورق ملكية كاملة من 52 ورقة برسوم بلاط مرسومة بعناية، وظهر ورقة ذهبي مزخرف، وثلاثة مظاهر أنيقة للطاولة. ابنِ الأعمدة السبعة تنازليًا بألوان متناوبة، ورتّب الأساسات الأربعة من الآس إلى الملك، واختر أسلوبك: سحب ورقة واحدة أو ثلاث ورقات، ونظام النقاط القياسي الكلاسيكي أو نظام فيغاس عالي المخاطر. ويوزّع تحدٍّ يومي مُهيّأ البذرة الأوراق نفسها على العالم كله كل يوم، وتُحفَظ إحصاءاتك وسلاسل انتصاراتك وأفضل أوقاتك في متصفحك — دون تحميل ودون حساب، ما عليك سوى الضغط على «العب».",
@@ -281,6 +362,27 @@ const I18N = {
     hintDraw:"تلميح: اسحب من رزمة الاحتياط.", hintNone:"لا حركات متاحة — اسحب من الاحتياط أو ابدأ لعبة جديدة.",
     hintMove:"جرّب هذه الحركة.", recycled:"أُعيد تدوير الرزمة — تبدأ جولة جديدة.", flipped:"كُشفت ورقة!",
     modeSet:"تُطبَّق الإعدادات الجديدة من التوزيعة التالية.", autoStuck:"توقّف الإنهاء التلقائي — الأوراق الأخيرة تحتاج إلى لمسة بشرية.",
+    trophies:"🏆 الجوائز", trophiesTitle:"🏆 خزانة الجوائز", styleBtn:"🎨 الطاولة والأوراق", styleTitle:"🎨 مظاهر الطاولة وظهور الأوراق",
+    calendarBtn:"🗓 تقويم التحدي اليومي", calendarTitle:"🗓 تقويم التحدي اليومي", close:"إغلاق",
+    themesLabel:"مظاهر الطاولة", backsLabel:"ظهور الأوراق", locked:"🔒 مقفل", selected:"✓ مختار",
+    themeNames:["الأزرق الملكي","بلاط الزمرد","المخمل القرمزي"], backNames:["الأزرق الملكي","تاج الزمرد","تاج العنابي"],
+    reqWins:"اربح {n} لعبة للفتح", reqAch:"الفتح: {a}",
+    tierLine:"رتبة فيغاس: {t} · الرصيد: {b}", tierNext:"{n} نقطة للوصول إلى {t}", tierMax:"بلغت أعلى رتبة — الطاولة الملكية لك.",
+    tierNames:["برونزي","فضي","ذهبي","بلاتيني","ملكي"],
+    achEarned:"نُلت في {d}", achNew:"🏆 جائزة جديدة: {a}",
+    achDefs:{
+      fastWin:{ name:"البرق الملكي", desc:"اربح لعبة في أقل من 3 دقائق." },
+      noUndo:{ name:"اليد الثابتة", desc:"اربح لعبة دون استعمال التراجع." },
+      draw3Win:{ name:"التهديد الثلاثي", desc:"اربح لعبة بنظام سحب 3." },
+      dailyStreak7:{ name:"أسبوع التيجان", desc:"أكمل التحدي اليومي 7 أيام متتالية." },
+      wins10:{ name:"حاشية صاعدة", desc:"اربح 10 ألعاب." },
+      wins50:{ name:"زبون ملكي دائم", desc:"اربح 50 لعبة." },
+      wins100:{ name:"سيّد السوليتير", desc:"اربح 100 لعبة." }
+    },
+    monthNames:["يناير","فبراير","مارس","أبريل","مايو","يونيو","يوليو","أغسطس","سبتمبر","أكتوبر","نوفمبر","ديسمبر"],
+    dow:["إث","ثلا","أر","خم","جم","سب","أح"],
+    badgeLine:"{m}: {c}/10 من التحديات اليومية", badgeEarned:"🏅 نُلت شارة الشهر!", badgeNone:"أكمل 10 تحديات يومية في شهر واحد لنيل شارته.",
+    badgeHistory:"الشارات: {list}", badgeMonth:"{m} {y}",
     privacy:"سياسة الخصوصية", terms:"شروط الاستخدام", about:"من نحن", contact:"اتصل بنا", cookies:"سياسة ملفات تعريف الارتباط" },
   fr: { back:"← Tous les jeux",
     long:"Prenez place à la table royale de Solitaire Royal, un jeu de cartes Klondike gratuit en ligne : un jeu royal complet de 52 cartes aux portraits de cour peints à la main, un dos de carte doré orné et trois élégants thèmes de table. Construisez les sept colonnes en descendant et en alternant les couleurs, empilez les quatre fondations de l'As au Roi, et choisissez votre style : pioche de 1 ou de 3 cartes, score classique standard ou Vegas à enjeux élevés. Un défi quotidien à graine fixe distribue les mêmes cartes au monde entier chaque jour, et vos statistiques, séries et meilleurs temps sont sauvegardés dans votre navigateur — sans téléchargement, sans compte, appuyez simplement sur Jouer.",
@@ -298,6 +400,27 @@ const I18N = {
     hintDraw:"Indice : piochez une carte.", hintNone:"Aucun coup trouvé — piochez ou commencez une nouvelle partie.",
     hintMove:"Essayez ce coup.", recycled:"Pioche recyclée — un nouveau passage commence.", flipped:"Carte retournée !",
     modeSet:"Les nouveaux réglages s'appliquent dès la prochaine donne.", autoStuck:"Finition automatique interrompue — les dernières cartes demandent une touche humaine.",
+    trophies:"🏆 Trophées", trophiesTitle:"🏆 Vitrine des trophées", styleBtn:"🎨 Table et cartes", styleTitle:"🎨 Thèmes de table et dos de cartes",
+    calendarBtn:"🗓 Calendrier quotidien", calendarTitle:"🗓 Calendrier du défi quotidien", close:"Fermer",
+    themesLabel:"Thèmes de table", backsLabel:"Dos de cartes", locked:"🔒 Verrouillé", selected:"✓ Sélectionné",
+    themeNames:["Bleu royal","Cour d'émeraude","Velours cramoisi"], backNames:["Bleu royal","Couronne d'émeraude","Couronne bordeaux"],
+    reqWins:"Gagnez {n} parties pour débloquer", reqAch:"Déblocage : {a}",
+    tierLine:"Rang Vegas : {t} · Banque : {b}", tierNext:"{n} points avant {t}", tierMax:"Rang le plus élevé atteint — la table royale est à vous.",
+    tierNames:["Bronze","Argent","Or","Platine","Royal"],
+    achEarned:"Obtenu le {d}", achNew:"🏆 Nouveau trophée : {a}",
+    achDefs:{
+      fastWin:{ name:"Éclair royal", desc:"Gagner une partie en moins de 3 minutes." },
+      noUndo:{ name:"Main sûre", desc:"Gagner une partie sans utiliser l'annulation." },
+      draw3Win:{ name:"Triple menace", desc:"Gagner une partie en Pioche 3." },
+      dailyStreak7:{ name:"Semaine de couronnes", desc:"Réussir le défi quotidien 7 jours de suite." },
+      wins10:{ name:"Courtisan montant", desc:"Gagner 10 parties." },
+      wins50:{ name:"Habitué royal", desc:"Gagner 50 parties." },
+      wins100:{ name:"Souverain du solitaire", desc:"Gagner 100 parties." }
+    },
+    monthNames:["janvier","février","mars","avril","mai","juin","juillet","août","septembre","octobre","novembre","décembre"],
+    dow:["Lu","Ma","Me","Je","Ve","Sa","Di"],
+    badgeLine:"{m} : {c}/10 défis quotidiens", badgeEarned:"🏅 Badge du mois obtenu !", badgeNone:"Réussissez 10 défis quotidiens dans un mois pour gagner son badge.",
+    badgeHistory:"Badges : {list}", badgeMonth:"{m} {y}",
     privacy:"Politique de confidentialité", terms:"Conditions d'utilisation", about:"À propos", contact:"Contact", cookies:"Politique relative aux cookies" }
 };
 let lang = "en";
@@ -504,6 +627,75 @@ function autoUnblock(st){
   }
   return null;
 }
+/* ---------- retention: achievements, unlocks, Vegas tiers, monthly badges ----------
+   Pure logic (no DOM) so the node harness can test it. Dates are local
+   "YYYY-MM-DD" strings; months are "YYYY-MM" keys. */
+const ACH_DEFS = [
+  { id: "fastWin", icon: "⚡" },
+  { id: "noUndo", icon: "🎯" },
+  { id: "draw3Win", icon: "🃏" },
+  { id: "dailyStreak7", icon: "👑" },
+  { id: "wins10", icon: "🥉" },
+  { id: "wins50", icon: "🥈" },
+  { id: "wins100", icon: "🥇" }
+];
+const WIN_ACH = { wins10: 10, wins50: 50, wins100: 100 };
+function dateAddStr(ds, days){
+  const p = ds.split("-").map(Number);
+  const d = new Date(p[0], p[1] - 1, p[2] + days);
+  return d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0") + "-" + String(d.getDate()).padStart(2, "0");
+}
+function dailyStreakEnding(daily, endStr){
+  let n = 0, cur = endStr;
+  while (daily && daily[cur]){ n++; cur = dateAddStr(cur, -1); }
+  return n;
+}
+/* ctx: {seconds, undosUsed, draw, wins (total AFTER this win), dailyStreak} */
+function achievementsForWin(ctx){
+  const got = [];
+  if (ctx.seconds < 180) got.push("fastWin");
+  if (!ctx.undosUsed) got.push("noUndo");
+  if (ctx.draw === 3) got.push("draw3Win");
+  for (const id in WIN_ACH) if (ctx.wins >= WIN_ACH[id]) got.push(id);
+  if (ctx.dailyStreak >= 7) got.push("dailyStreak7");
+  return got;
+}
+/* Unlock gates. Themes: 0 free, 1 needs 10 wins, 2 needs the fastWin trophy.
+   Card backs: 0 free, 1 needs 10 wins, 2 needs the wins50 trophy. */
+const THEME_GATES = [null, { type: "wins", n: 10 }, { type: "ach", id: "fastWin" }];
+const BACK_GATES = [null, { type: "wins", n: 10 }, { type: "ach", id: "wins50" }];
+function gateMet(gate, wins, ach){
+  if (!gate) return true;
+  if (gate.type === "wins") return wins >= gate.n;
+  return !!(ach && ach[gate.id]);
+}
+function themeUnlocked(i, wins, ach){ return gateMet(THEME_GATES[i], wins, ach); }
+function backUnlocked(i, wins, ach){ return gateMet(BACK_GATES[i], wins, ach); }
+/* Vegas rank tiers by bank balance: Bronze <0..99, Silver 100, Gold 500,
+   Platinum 1500, Royal 4000. Negative bank is Bronze. */
+const VEGAS_TIERS = [
+  { min: -Infinity }, { min: 100 }, { min: 500 }, { min: 1500 }, { min: 4000 }
+];
+function vegasTier(bank){
+  let t = 0;
+  for (let i = 0; i < VEGAS_TIERS.length; i++) if (bank >= VEGAS_TIERS[i].min) t = i;
+  return t;
+}
+function vegasTierProgress(bank){
+  const t = vegasTier(bank);
+  if (t >= VEGAS_TIERS.length - 1) return { tier: t, next: null, need: 0, frac: 1 };
+  const lo = Math.max(0, VEGAS_TIERS[t].min === -Infinity ? 0 : VEGAS_TIERS[t].min);
+  const hi = VEGAS_TIERS[t + 1].min;
+  const frac = Math.min(1, Math.max(0, (bank - lo) / (hi - lo)));
+  return { tier: t, next: t + 1, need: hi - bank, frac: frac };
+}
+function monthKeyOf(ds){ return ds.slice(0, 7); }
+function dailyCountInMonth(daily, mk){
+  let n = 0;
+  for (const k in (daily || {})) if (k.slice(0, 7) === mk) n++;
+  return n;
+}
+function monthBadgeEarned(daily, mk){ return dailyCountInMonth(daily, mk) >= 10; }
 /*LOGIC-END*/
 
 const canvas = document.getElementById("game");
@@ -536,11 +728,23 @@ function resize(){
 window.addEventListener("resize", resize);
 document.addEventListener("fullscreenchange", resize);
 const SAVE_KEY = "solitaireRoyalSaveV1";
-let save = { sound: true, draw: 1, scoring: "standard", theme: 0,
+let save = { sound: true, draw: 1, scoring: "standard", theme: 0, back: 0,
   stats: { games: 0, wins: 0, bestScore: 0, bestTime: 0, curStreak: 0, bestStreak: 0, vegasBank: 0,
            perDraw: { "1": { g: 0, w: 0 }, "3": { g: 0, w: 0 } } },
-  daily: {} };
-try { const s = JSON.parse(localStorage.getItem(SAVE_KEY) || "null"); if (s){ save = Object.assign(save, s); save.stats = Object.assign({ games:0, wins:0, bestScore:0, bestTime:0, curStreak:0, bestStreak:0, vegasBank:0, perDraw:{ "1":{g:0,w:0}, "3":{g:0,w:0} } }, s.stats || {}); save.daily = s.daily || {}; } } catch(e) {}
+  daily: {}, ach: {}, badges: {} };
+try { const s = JSON.parse(localStorage.getItem(SAVE_KEY) || "null"); if (s){ save = Object.assign(save, s); save.stats = Object.assign({ games:0, wins:0, bestScore:0, bestTime:0, curStreak:0, bestStreak:0, vegasBank:0, perDraw:{ "1":{g:0,w:0}, "3":{g:0,w:0} } }, s.stats || {}); save.daily = s.daily || {}; save.ach = s.ach || {}; save.badges = s.badges || {}; if (typeof save.back !== "number") save.back = 0; } } catch(e) {}
+/* Migration: keep every existing stat; only add what is new. Clamp a saved
+   theme/back that is still locked (e.g. after a data restore) to a free one,
+   and backfill monthly badges already earned by past daily completions. */
+if (!themeUnlocked(save.theme, save.stats.wins, save.ach)) save.theme = 0;
+if (!backUnlocked(save.back, save.stats.wins, save.ach)) save.back = 0;
+(function(){
+  const months = {};
+  for (const k in save.daily) months[monthKeyOf(k)] = true;
+  let changed = false;
+  for (const mk in months) if (monthBadgeEarned(save.daily, mk) && !save.badges[mk]){ save.badges[mk] = true; changed = true; }
+  if (changed) persist();
+})();
 function persist(){ try { localStorage.setItem(SAVE_KEY, JSON.stringify(save)); } catch(e) {} }
 let soundOn = save.sound !== false;
 
@@ -548,7 +752,10 @@ let soundOn = save.sound !== false;
 const ASSET_BASE = "../../assets/";
 function loadImg(rel){ const i = new Image(); i.src = ASSET_BASE + rel; return i; }
 const DECK = loadImg("images/solitaire-royal/deck.webp");
-const BACK = loadImg("images/solitaire-royal/back.webp");
+const BACKS = [loadImg("images/solitaire-royal/back.webp"),
+               loadImg("images/solitaire-royal/back-02.webp"),
+               loadImg("images/solitaire-royal/back-03.webp")];
+function curBack(){ return BACKS[save.back] || BACKS[0]; }
 const BG_IMGS = [1, 2, 3].map(i => loadImg("images/solitaire-royal/bg-0" + i + ".webp"));
 function imgReady(im){ return im && im.complete && im.naturalWidth > 0; }
 const SFX = {};
@@ -580,6 +787,8 @@ let playing = false, paused = false, wonGame = false;
 let score = 0, moves = 0, seconds = 0, started = false, counted = false, passes = 0;
 let gameDraw = 1, gameScoring = "standard", gameKind = "random", gameSeed = 0;
 let undoStack = [];
+let undosUsed = 0;                 // undos taken in the current game (for the no-undo trophy)
+let lastNewAch = [];               // trophies earned by the most recent win
 let selected = null;              // {pile, index, count}
 let hintMv = null, hintUntil = 0;
 let drag = null;                  // {from:{pile,index}, count, dx, dy, x, y, active, picked}
@@ -616,8 +825,114 @@ function updateHud(){
 function statsHTML(){
   const s = save.stats;
   const pct = s.games ? Math.round(100 * s.wins / s.games) : 0;
+  const tp = vegasTierProgress(s.vegasBank);
+  const tierTxt = fmt(I18N[lang].tierLine, { t: I18N[lang].tierNames[tp.tier], b: s.vegasBank }) + " · " +
+    (tp.next === null ? I18N[lang].tierMax : fmt(I18N[lang].tierNext, { n: tp.need, t: I18N[lang].tierNames[tp.next] }));
+  const mk = monthKeyOf(todayStr());
+  const badgeTxt = fmt(I18N[lang].badgeLine, { m: I18N[lang].monthNames[Number(mk.slice(5, 7)) - 1], c: dailyCountInMonth(save.daily, mk) }) +
+    (save.badges[mk] ? " · " + I18N[lang].badgeEarned : "");
   return fmt(I18N[lang].statsLine, { g: s.games, w: s.wins, p: pct, cs: s.curStreak, bs: s.bestStreak,
-    bs2: s.bestScore, bt: s.bestTime ? fmtTime(s.bestTime) : "—", vb: s.vegasBank });
+    bs2: s.bestScore, bt: s.bestTime ? fmtTime(s.bestTime) : "—", vb: s.vegasBank }) +
+    "<br>" + tierTxt + "<br>" + badgeTxt;
+}
+/* ---------- retention panels ---------- */
+function gateReqText(gate){
+  const t = I18N[lang];
+  if (!gate) return "";
+  if (gate.type === "wins") return fmt(t.reqWins, { n: gate.n });
+  return fmt(t.reqAch, { a: t.achDefs[gate.id].name });
+}
+function achProgress(id){
+  const w = save.stats.wins;
+  if (id === "wins10") return Math.min(w, 10) + "/10";
+  if (id === "wins50") return Math.min(w, 50) + "/50";
+  if (id === "wins100") return Math.min(w, 100) + "/100";
+  if (id === "dailyStreak7"){
+    const keys = Object.keys(save.daily).sort();
+    let best = 0;
+    for (const k of keys) best = Math.max(best, dailyStreakEnding(save.daily, k));
+    return Math.min(best, 7) + "/7";
+  }
+  return "";
+}
+function renderTrophies(){
+  const t = I18N[lang];
+  const tp = vegasTierProgress(save.stats.vegasBank);
+  document.getElementById("tierBox").innerHTML =
+    fmt(t.tierLine, { t: t.tierNames[tp.tier], b: save.stats.vegasBank }) + "<br>" +
+    (tp.next === null ? t.tierMax : fmt(t.tierNext, { n: tp.need, t: t.tierNames[tp.next] })) +
+    '<div class="tier-bar"><div class="tier-fill" style="width:' + Math.round(tp.frac * 100) + '%"></div></div>';
+  document.getElementById("achGrid").innerHTML = ACH_DEFS.map(d => {
+    const def = t.achDefs[d.id];
+    const earned = save.ach[d.id];
+    const prog = achProgress(d.id);
+    const meta = earned ? fmt(t.achEarned, { d: earned }) : (prog ? prog : t.locked);
+    return '<div class="ach-row ' + (earned ? "earned" : "locked") + '">' +
+      '<div class="ach-ico">' + d.icon + '</div>' +
+      '<div class="ach-body"><div class="ach-name">' + def.name + '</div>' +
+      '<div class="ach-desc">' + def.desc + '</div></div>' +
+      '<div class="ach-meta">' + meta + '</div></div>';
+  }).join("");
+}
+function renderStyle(){
+  const t = I18N[lang];
+  const themeSrc = ["../../assets/images/solitaire-royal/bg-01.webp", "../../assets/images/solitaire-royal/bg-02.webp", "../../assets/images/solitaire-royal/bg-03.webp"];
+  const backSrc = ["../../assets/images/solitaire-royal/back.webp", "../../assets/images/solitaire-royal/back-02.webp", "../../assets/images/solitaire-royal/back-03.webp"];
+  document.getElementById("themeGrid").innerHTML = [0, 1, 2].map(i => {
+    const un = themeUnlocked(i, save.stats.wins, save.ach);
+    return '<button class="pick-card' + (save.theme === i ? " active" : "") + (un ? "" : " locked") + '" data-theme-pick="' + i + '"' + (un ? "" : " disabled") + '>' +
+      '<img src="' + themeSrc[i] + '" alt="">' + t.themeNames[i] +
+      (save.theme === i ? '<span class="pick-req">' + t.selected + '</span>' : "") +
+      (un ? "" : '<span class="pick-req">🔒 ' + gateReqText(THEME_GATES[i]) + '</span>') + '</button>';
+  }).join("");
+  document.getElementById("backGrid").innerHTML = [0, 1, 2].map(i => {
+    const un = backUnlocked(i, save.stats.wins, save.ach);
+    return '<button class="pick-card' + (save.back === i ? " active" : "") + (un ? "" : " locked") + '" data-back-pick="' + i + '"' + (un ? "" : " disabled") + '>' +
+      '<img class="back-thumb" src="' + backSrc[i] + '" alt="">' + t.backNames[i] +
+      (save.back === i ? '<span class="pick-req">' + t.selected + '</span>' : "") +
+      (un ? "" : '<span class="pick-req">🔒 ' + gateReqText(BACK_GATES[i]) + '</span>') + '</button>';
+  }).join("");
+  document.querySelectorAll("[data-theme-pick]").forEach(b => b.addEventListener("click", () => {
+    const i = Number(b.dataset.themePick);
+    if (themeUnlocked(i, save.stats.wins, save.ach)){ save.theme = i; persist(); renderStyle(); playSfx("click", 900, .05, "sine"); }
+  }));
+  document.querySelectorAll("[data-back-pick]").forEach(b => b.addEventListener("click", () => {
+    const i = Number(b.dataset.backPick);
+    if (backUnlocked(i, save.stats.wins, save.ach)){ save.back = i; persist(); renderStyle(); playSfx("click", 900, .05, "sine"); }
+  }));
+}
+let calCursor = null;   // "YYYY-MM" currently shown in the calendar panel
+function renderCalendar(){
+  const t = I18N[lang];
+  const today = todayStr();
+  if (!calCursor) calCursor = monthKeyOf(today);
+  const y = Number(calCursor.slice(0, 4)), m = Number(calCursor.slice(5, 7));
+  const first = new Date(y, m - 1, 1);
+  const lead = (first.getDay() + 6) % 7;               // Monday-first offset
+  const days = new Date(y, m, 0).getDate();
+  let cells = t.dow.map(d => '<div class="cal-dow">' + d + '</div>').join("");
+  for (let i = 0; i < lead; i++) cells += '<div class="cal-cell empty"></div>';
+  for (let d = 1; d <= days; d++){
+    const ds = calCursor + "-" + String(d).padStart(2, "0");
+    cells += '<div class="cal-cell' + (save.daily[ds] ? " done" : "") + (ds === today ? " today" : "") + '">' + (save.daily[ds] ? "👑" : d) + '</div>';
+  }
+  document.getElementById("calWrap").innerHTML =
+    '<div class="cal-head"><button id="calPrev" aria-label="prev">‹</button><span>' +
+    fmt(t.badgeMonth, { m: t.monthNames[m - 1], y: y }) +
+    '</span><button id="calNext" aria-label="next">›</button></div>' +
+    '<div class="cal-grid">' + cells + '</div>';
+  const cnt = dailyCountInMonth(save.daily, calCursor);
+  let badgeHtml = fmt(t.badgeLine, { m: t.monthNames[m - 1], c: cnt }) + "<br>" +
+    (save.badges[calCursor] ? t.badgeEarned : t.badgeNone);
+  const earned = Object.keys(save.badges).filter(k => save.badges[k]).sort();
+  if (earned.length) badgeHtml += "<br>" + fmt(t.badgeHistory, { list: earned.map(k =>
+    fmt(t.badgeMonth, { m: t.monthNames[Number(k.slice(5, 7)) - 1], y: k.slice(0, 4) })).join(" · ") });
+  document.getElementById("badgeBox").innerHTML = badgeHtml;
+  document.getElementById("calPrev").addEventListener("click", () => { calCursor = monthKeyOf(dateAddStr(calCursor + "-01", -1)); renderCalendar(); });
+  document.getElementById("calNext").addEventListener("click", () => {
+    const nm = monthKeyOf(dateAddStr(calCursor + "-28", 7));
+    if (nm <= monthKeyOf(today)) { calCursor = nm; renderCalendar(); }
+  });
 }
 function updateStatsUI(){
   document.getElementById("statsBox").innerHTML = statsHTML();
@@ -648,6 +963,7 @@ function newGame(kind){
   score = gameScoring === "vegas" ? -52 : 0;
   moves = 0; seconds = 0; started = false; counted = false; passes = 0;
   undoStack = []; selected = null; hintMv = null; drag = null;
+  undosUsed = 0; lastNewAch = [];
   playing = true; paused = false; wonGame = false;
   hideOverlays();
   playSfx("shuffle", 500, .3, "triangle");
@@ -710,11 +1026,27 @@ function doDraw(){
 }
 function doUndo(){
   if (!undoStack.length || autoRunning) return;
+  undosUsed++;
   const u = undoStack.pop();
   st = u.st; score = u.score; moves = u.moves; passes = u.passes;
   selected = null; hintMv = null;
   playSfx("undo", 520, .2, "sine");
   updateHud();
+}
+/* Evaluate trophies + monthly badge for a win. Called from onWin AFTER
+   stats.wins and save.daily for today have been updated. Returns the list of
+   newly earned achievement ids. */
+function awardRetention(){
+  const streak = gameKind === "daily" ? dailyStreakEnding(save.daily, todayStr()) : 0;
+  const ctx = { seconds: seconds, undosUsed: undosUsed, draw: gameDraw, wins: save.stats.wins, dailyStreak: streak };
+  const fresh = [];
+  for (const id of achievementsForWin(ctx)){
+    if (!save.ach[id]){ save.ach[id] = todayStr(); fresh.push(id); }
+  }
+  const mk = monthKeyOf(todayStr());
+  if (monthBadgeEarned(save.daily, mk)) save.badges[mk] = true;
+  lastNewAch = fresh;
+  return fresh;
 }
 function onWin(){
   wonGame = true;
@@ -732,6 +1064,7 @@ function onWin(){
   save.stats.curStreak++;
   if (save.stats.curStreak > save.stats.bestStreak) save.stats.bestStreak = save.stats.curStreak;
   if (gameKind === "daily") save.daily[todayStr()] = { won: true, score: score, time: seconds };
+  awardRetention();
   persist();
   if (soundOn) MUSIC.pause();
   playSfx("win", 880, .5, "triangle");
@@ -741,7 +1074,8 @@ function onWin(){
     document.getElementById("winText").textContent =
       fmt(I18N[lang].winText, { s: score, t: fmtTime(seconds), m: moves }) +
       (bonus ? " · ★ +" + bonus : "");
-    document.getElementById("winStats").innerHTML = statsHTML();
+    document.getElementById("winStats").innerHTML = statsHTML() +
+      lastNewAch.map(id => "<br>" + fmt(I18N[lang].achNew, { a: I18N[lang].achDefs[id].name })).join("");
     showOverlay("winOverlay");
   }, 1400);
 }
@@ -827,8 +1161,8 @@ function drawCard(x, y, id, up, alpha){
   ctx.clip();
   if (up && imgReady(DECK)){
     ctx.drawImage(DECK, rankOf(id) * 228, suitOf(id) * 344, 228, 344, x, y, CW, CH);
-  } else if (!up && imgReady(BACK)){
-    ctx.drawImage(BACK, x, y, CW, CH);
+  } else if (!up && imgReady(curBack())){
+    ctx.drawImage(curBack(), x, y, CW, CH);
   } else {
     // hidden fallback, only if the artwork file failed to load
     ctx.fillStyle = up ? "#f4efdf" : "#27407c";
@@ -854,10 +1188,10 @@ function drawGhost(x, y, id){
     roundRectPath(x, y, CW, CH, CRAD); ctx.clip();
     ctx.drawImage(DECK, rankOf(id) * 228, suitOf(id) * 344, 228, 344, x, y, CW, CH);
     ctx.restore();
-  } else if (imgReady(BACK)){
+  } else if (imgReady(curBack())){
     ctx.save(); ctx.globalAlpha = 0.16;
     roundRectPath(x, y, CW, CH, CRAD); ctx.clip();
-    ctx.drawImage(BACK, x, y, CW, CH);
+    ctx.drawImage(curBack(), x, y, CW, CH);
     ctx.restore();
   }
   ctx.save();
@@ -1131,6 +1465,9 @@ function setLang(l){
   document.documentElement.lang = l;
   document.documentElement.dir = l === "ar" ? "rtl" : "ltr";
   updateHud(); updateStatsUI();
+  if (!document.getElementById("trophyOverlay").classList.contains("hidden")) renderTrophies();
+  if (!document.getElementById("styleOverlay").classList.contains("hidden")) renderStyle();
+  if (!document.getElementById("calOverlay").classList.contains("hidden")) renderCalendar();
 }
 
 /* ---------- wiring ---------- */
@@ -1149,7 +1486,13 @@ document.getElementById("hintBtn").addEventListener("click", () => {
   else if (st.stock.length || st.waste.length){ hudNote(I18N[lang].hintDraw); playSfx("hint", 1200, .25, "triangle"); }
   else { hudNote(I18N[lang].hintNone); playSfx("error", 170, .2, "sawtooth"); }
 });
-document.getElementById("themeBtn").addEventListener("click", () => { save.theme = (save.theme + 1) % 3; persist(); playSfx("click", 900, .05, "sine"); });
+document.getElementById("themeBtn").addEventListener("click", () => { renderStyle(); showOverlay("styleOverlay"); playSfx("click", 900, .05, "sine"); });
+document.getElementById("trophyBtn").addEventListener("click", () => { renderTrophies(); showOverlay("trophyOverlay"); });
+document.getElementById("styleBtn").addEventListener("click", () => { renderStyle(); showOverlay("styleOverlay"); });
+document.getElementById("calBtn").addEventListener("click", () => { calCursor = monthKeyOf(todayStr()); renderCalendar(); showOverlay("calOverlay"); });
+document.getElementById("trophyCloseBtn").addEventListener("click", () => { updateStatsUI(); showOverlay("startOverlay"); });
+document.getElementById("styleCloseBtn").addEventListener("click", () => { updateStatsUI(); showOverlay("startOverlay"); });
+document.getElementById("calCloseBtn").addEventListener("click", () => { updateStatsUI(); showOverlay("startOverlay"); });
 document.getElementById("pauseBtn").addEventListener("click", () => {
   if (!playing || wonGame) return;
   paused = true; if (soundOn) MUSIC.pause(); showOverlay("pauseOverlay");

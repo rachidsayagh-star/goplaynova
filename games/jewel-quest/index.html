@@ -89,6 +89,25 @@
   .lvl-grid button small{display:block;font-size:10px;color:#ffd94d;letter-spacing:1px}
   .lvl-grid button.cur{border-color:#ffd94d;box-shadow:0 0 0 1px #ffd94d}
   .lvl-grid button.locked{opacity:.45;cursor:default}
+  .panel-row{display:flex;gap:8px;flex-wrap:wrap;justify-content:center}
+  .mini-btn{background:#18204a;color:#fff;border:1px solid #2a3565;border-radius:10px;padding:9px 14px;font-weight:700;cursor:pointer}
+  .mini-btn.active{border-color:#ffd94d;color:#ffd94d}
+  #wheelWrap{position:relative;width:250px;height:250px;margin:4px auto;flex:0 0 auto}
+  #wheel{position:absolute;inset:0;border-radius:50%;border:4px solid #ffd94d;transition:transform 4.2s cubic-bezier(.12,.8,.16,1)}
+  #wheel img{position:absolute;left:50%;top:50%;width:38px;height:38px;margin:-19px 0 0 -19px;pointer-events:none}
+  #wheelPointer{position:absolute;left:50%;top:-10px;transform:translateX(-50%);color:#ffd94d;font-size:24px;z-index:2;text-shadow:0 2px 6px #000}
+  .shop-row,.quest-row{display:flex;align-items:center;gap:10px;background:#18204a;border:1px solid #2a3565;border-radius:10px;padding:8px 12px;width:100%;max-width:440px;box-sizing:border-box}
+  .shop-row img{width:34px;height:34px}
+  .shop-row .grow,.quest-row .grow{flex:1;text-align:start}
+  .shop-row button,.quest-row button{background:linear-gradient(90deg,#8b5cf6,#22d3ee);color:#fff;border:0;border-radius:8px;padding:8px 12px;font-weight:800;cursor:pointer;white-space:nowrap}
+  .shop-row button:disabled,.quest-row button:disabled{opacity:.45;cursor:default}
+  .pbar{height:8px;background:#0b1026;border-radius:99px;overflow:hidden;margin-top:4px}
+  .pbar i{display:block;height:100%;background:linear-gradient(90deg,#8b5cf6,#22d3ee)}
+  .streak-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;width:100%;max-width:440px}
+  .streak-cell{background:#18204a;border:1px solid #2a3565;border-radius:10px;padding:8px 4px;font-size:12px;line-height:1.5}
+  .streak-cell.cur{border-color:#ffd94d;color:#ffd94d}
+  .streak-cell.done{opacity:.6}
+  .gold-txt{color:#ffb02e}
   .note{color:#9aa3d0;font-size:13px;line-height:1.6}
   a.back{color:#7dd3fc}
 </style>
@@ -138,6 +157,7 @@
       <span id="hudScore">Score: 0</span>
       <span id="hudMoves">Moves: 0</span>
       <span id="hudGoal">Target: 0</span>
+      <span id="hudCoins">🪙 0</span>
       </div>
       <div id="hudNote" aria-live="polite"></div>
     </div>
@@ -148,6 +168,16 @@
       <h2 data-i18n="startTitle">Ready to play Jewel Quest?</h2>
       <p data-i18n="startText">Swap neighbouring gems to match 3 or more. Match 4 for a line gem, 5 for a color bomb. Reach the goal before your moves run out!</p>
       <button class="big-btn" id="playBtn" data-i18n="play">▶ Play</button>
+      <div class="panel-row">
+        <button class="mini-btn" id="lvlSpinBtn">🎡 <span data-i18n="spin">Wheel</span></button>
+        <button class="mini-btn" id="lvlQuestBtn">📋 <span data-i18n="quests">Quests</span></button>
+        <button class="mini-btn" id="lvlStreakBtn">🔥 <span data-i18n="streak">Streak</span></button>
+        <button class="mini-btn" id="lvlShopBtn">🛒 <span data-i18n="shop">Shop</span></button>
+      </div>
+      <div class="panel-row">
+        <button class="mini-btn" id="goldToggleBtn">👑 Golden mode</button>
+      </div>
+      <p class="note" id="goldHint"></p>
       <div class="lvl-grid" id="lvlGrid"></div>
       <p class="note" id="bestLine"></p>
     </div>
@@ -156,9 +186,11 @@
       <h2 data-i18n="winTitle">Level complete!</h2>
       <div class="stars-big" id="winStars">★☆☆</div>
       <p id="winText"></p>
+      <p id="winCoins" class="note"></p>
       <div style="display:flex;gap:10px;flex-wrap:wrap;justify-content:center">
         <button class="big-btn" id="nextBtn" data-i18n="next">Next level ▶</button>
         <button class="ghost-btn" id="replayBtn" data-i18n="again">↻ Replay</button>
+        <button class="ghost-btn" id="goldReplayBtn">👑 Golden mode</button>
         <button class="ghost-btn" id="winLevelsBtn" data-i18n="levelsBtn">Levels</button>
       </div>
     </div>
@@ -176,14 +208,50 @@
       <h2 data-i18n="pauseTitle">Paused</h2>
       <div style="display:flex;gap:10px;flex-wrap:wrap;justify-content:center">
         <button class="big-btn" id="resumeBtn" data-i18n="resume">▶ Resume</button>
+        <button class="ghost-btn" id="pauseShopBtn">🛒 <span data-i18n="shop">Shop</span></button>
         <button class="ghost-btn" id="pauseLevelsBtn" data-i18n="levelsBtn">Levels</button>
       </div>
+    </div>
+
+    <div class="overlay hidden" id="spinOverlay">
+      <h2 data-i18n="spinTitle">Daily Spin Wheel</h2>
+      <div id="wheelWrap"><div id="wheelPointer">▼</div><div id="wheel"></div></div>
+      <p id="spinMsg"></p>
+      <button class="big-btn" id="spinGoBtn">🎡 Spin now</button>
+      <button class="ghost-btn panel-close" data-i18n="closeBtn">Close</button>
+    </div>
+
+    <div class="overlay hidden" id="shopOverlay">
+      <h2 data-i18n="shopTitle">Booster Shop</h2>
+      <p id="shopCoins"></p>
+      <div id="shopList" style="display:flex;flex-direction:column;gap:8px;width:100%;align-items:center"></div>
+      <p class="note" id="shopMsg"></p>
+      <button class="ghost-btn panel-close" data-i18n="closeBtn">Close</button>
+    </div>
+
+    <div class="overlay hidden" id="questOverlay">
+      <h2 data-i18n="questsTitle">Daily Quests</h2>
+      <div id="questList" style="display:flex;flex-direction:column;gap:8px;width:100%;align-items:center"></div>
+      <div id="chestArea" style="display:flex;flex-direction:column;gap:8px;align-items:center"></div>
+      <button class="ghost-btn panel-close" data-i18n="closeBtn">Close</button>
+    </div>
+
+    <div class="overlay hidden" id="streakOverlay">
+      <h2 data-i18n="streakTitle">7-Day Streak</h2>
+      <div class="streak-grid" id="streakGrid"></div>
+      <p class="note" data-i18n="streakNote">Play every day to grow your streak — miss a day and it resets to Day 1.</p>
+      <div id="streakAction"></div>
+      <button class="ghost-btn panel-close" data-i18n="closeBtn">Close</button>
     </div>
     </div>
   </div>
 
   <div class="controls">
     <button id="hintBtn">💡 <span data-i18n="hint">Hint</span></button>
+    <button id="ctlShop" class="ghost">🛒 <span data-i18n="shop">Shop</span></button>
+    <button id="ctlSpin" class="ghost">🎡 <span data-i18n="spin">Wheel</span></button>
+    <button id="ctlQuests" class="ghost">📋 <span data-i18n="quests">Quests</span></button>
+    <button id="ctlStreak" class="ghost">🔥 <span data-i18n="streak">Streak</span></button>
     <button id="pauseBtn" class="ghost">⏸ <span data-i18n="pause">Pause</span></button>
     <button id="levelsBtn" class="ghost">▦ <span data-i18n="levelsBtn">Levels</span></button>
     <button id="fullBtn" class="ghost">⛶ <span data-i18n="full">Full screen</span></button>
@@ -253,6 +321,15 @@ const I18N = {
     winText:"Score: {s} · Move bonus: +{b}", loseText:"So close! Score: {s}. The temple jewels are still waiting…",
     shuffling:"No moves left — shuffling!", combo:"Combo ×{n}!", bestLine:"Levels completed: {n} / 100 · Total stars: {s} / 300",
     goalDone:"Goal reached!",
+    coins:"Coins", shop:"Shop", spin:"Wheel", quests:"Quests", streak:"Streak", closeBtn:"Close",
+    shopTitle:"Booster Shop", itemHint:"Hint — reveals a move", itemMoves:"+5 Moves — keep playing", itemShuffle:"Shuffle — remix the board", itemBomb:"Color Bomb — clears one colour",
+    buyUse:"Buy & use · {p} 🪙", useBtn:"Use", owned:"Owned: {n}", noCoins:"Not enough coins!", noTokens:"No tokens left",
+    spinTitle:"Daily Spin Wheel", spinGo:"🎡 Spin now", spinWait:"Come back tomorrow for another spin!", spinWon:"You won: {x}",
+    prizeHint:"Hint token", prizeBomb:"Color Bomb token", prizeMoves:"+5 Moves token", prizeShuffle:"Shuffle token",
+    questsTitle:"Daily Quests", questMatch:"Match {n} {g} gems", questCombo:"Reach combo ×{n} in one level", questIce:"Crack {n} ice tiles",
+    chestBtn:"🎁 Claim chest: +50 🪙 and a booster!", chestDone:"Chest claimed — new quests tomorrow!",
+    streakTitle:"7-Day Streak", dayLabel:"Day {n}", claimBtn:"Claim {p} 🪙", claimedBtn:"Claimed today ✔", streakNote:"Play every day to grow your streak — miss a day and it resets to Day 1.",
+    goldenBtn:"👑 Golden mode", goldenHint:"Golden mode: replay a beaten level with ×2 score and earn gold stars!", winCoins:"+{n} 🪙 from new stars!", goldenTag:"👑 Golden",
     privacy:"Privacy Policy", terms:"Terms of Service", about:"About Us", contact:"Contact", cookies:"Cookie Policy" },
   ar: { back:"← جميع الألعاب",
     long:"انغمس في مغامرة داخل معبد قديم وسط الغابة، وبادِل الجواهر المتلألئة في لعبة Jewel Quest، وهي لعبة مطابقة ثلاثية مجانية على الإنترنت تضم 100 مستوى. طابِق ثلاث جواهر أو أكثر لتسجيل النقاط، واصطفّ أربعًا منها لصنع جوهرة خطية متفجرة، وخمسًا لإنشاء قنبلة ألوان قوية. اسعَ إلى تحقيق أهداف النقاط، واجمع الجواهر النادرة، وحطّم الجليد القديم، بينما تزداد اللوحات صعوبة وتتعدد الألوان وتصبح لكل حركة قيمتها. تُحفَظ نجومك وتقدّمك في متصفحك — دون تحميل ودون حساب، ما عليك سوى الضغط على «العب».",
@@ -265,6 +342,15 @@ const I18N = {
     winText:"النقاط: {s} · مكافأة الحركات المتبقية: +{b}", loseText:"كنت قريبًا جدًا! النقاط: {s}. جواهر المعبد ما تزال في انتظارك…",
     shuffling:"لا توجد حركات متاحة — جارٍ الخلط!", combo:"سلسلة متتالية ×{n}!", bestLine:"المستويات المكتملة: {n} / 100 · مجموع النجوم: {s} / 300",
     goalDone:"تحقّق الهدف!",
+    coins:"العملات", shop:"المتجر", spin:"العجلة", quests:"المهام", streak:"السلسلة", closeBtn:"إغلاق",
+    shopTitle:"متجر المعزّزات", itemHint:"تلميح — يكشف حركة", itemMoves:"+5 حركات — واصل اللعب", itemShuffle:"خلط — يعيد ترتيب اللوحة", itemBomb:"قنبلة ألوان — تمسح لونًا كاملًا",
+    buyUse:"اشترِ واستخدم · {p} 🪙", useBtn:"استخدم", owned:"لديك: {n}", noCoins:"لا تملك عملات كافية!", noTokens:"لا توجد رموز متبقية",
+    spinTitle:"عجلة الحظ اليومية", spinGo:"🎡 أدر العجلة الآن", spinWait:"عُد غدًا لدورة جديدة!", spinWon:"ربحت: {x}",
+    prizeHint:"رمز تلميح", prizeBomb:"رمز قنبلة ألوان", prizeMoves:"رمز +5 حركات", prizeShuffle:"رمز خلط",
+    questsTitle:"المهام اليومية", questMatch:"طابِق {n} جوهرة {g}", questCombo:"حقّق سلسلة ×{n} في مستوى واحد", questIce:"حطّم {n} من بلاطات الجليد",
+    chestBtn:"🎁 افتح الصندوق: +50 🪙 ومعزّز!", chestDone:"فُتح الصندوق — مهام جديدة غدًا!",
+    streakTitle:"سلسلة 7 أيام", dayLabel:"اليوم {n}", claimBtn:"استلم {p} 🪙", claimedBtn:"استلمت اليوم ✔", streakNote:"العب كل يوم لتنمية سلسلتك — إن فاتك يوم تعود إلى اليوم الأول.",
+    goldenBtn:"👑 الوضع الذهبي", goldenHint:"الوضع الذهبي: أعد لعب مستوى أكملته بنقاط مضاعفة ×2 واربح نجومًا ذهبية!", winCoins:"+{n} 🪙 من النجوم الجديدة!", goldenTag:"👑 ذهبي",
     privacy:"سياسة الخصوصية", terms:"شروط الاستخدام", about:"من نحن", contact:"اتصل بنا", cookies:"سياسة ملفات تعريف الارتباط" },
   fr: { back:"← Tous les jeux",
     long:"Plongez dans un temple ancien au cœur de la jungle et échangez des gemmes étincelantes dans Jewel Quest, un jeu de match-3 gratuit en ligne de 100 niveaux. Alignez trois gemmes ou plus pour marquer des points, quatre pour forger une gemme ligne explosive, et cinq pour créer une puissante bombe de couleur. Atteignez les objectifs de score, collectionnez les gemmes rares et brisez la glace ancienne pendant que les plateaux se durcissent, que les couleurs se multiplient et que chaque coup compte. Vos étoiles et votre progression sont sauvegardées dans votre navigateur — sans téléchargement, sans compte, appuyez simplement sur Jouer.",
@@ -277,6 +363,15 @@ const I18N = {
     winText:"Score : {s} · Bonus de coups : +{b}", loseText:"Si près ! Score : {s}. Les joyaux du temple vous attendent encore…",
     shuffling:"Plus aucun coup — mélange !", combo:"Combo ×{n} !", bestLine:"Niveaux terminés : {n} / 100 · Étoiles totales : {s} / 300",
     goalDone:"Objectif atteint !",
+    coins:"Pièces", shop:"Boutique", spin:"Roue", quests:"Quêtes", streak:"Série", closeBtn:"Fermer",
+    shopTitle:"Boutique de bonus", itemHint:"Indice — révèle un coup", itemMoves:"+5 coups — continuez à jouer", itemShuffle:"Mélange — rebat le plateau", itemBomb:"Bombe de couleur — efface une couleur",
+    buyUse:"Acheter et utiliser · {p} 🪙", useBtn:"Utiliser", owned:"En stock : {n}", noCoins:"Pas assez de pièces !", noTokens:"Aucun jeton restant",
+    spinTitle:"Roue quotidienne", spinGo:"🎡 Tourner la roue", spinWait:"Revenez demain pour un nouveau tour !", spinWon:"Vous avez gagné : {x}",
+    prizeHint:"Jeton indice", prizeBomb:"Jeton bombe de couleur", prizeMoves:"Jeton +5 coups", prizeShuffle:"Jeton mélange",
+    questsTitle:"Quêtes du jour", questMatch:"Alignez {n} gemmes {g}", questCombo:"Atteignez un combo ×{n} dans un niveau", questIce:"Brisez {n} tuiles de glace",
+    chestBtn:"🎁 Ouvrir le coffre : +50 🪙 et un bonus !", chestDone:"Coffre ouvert — nouvelles quêtes demain !",
+    streakTitle:"Série de 7 jours", dayLabel:"Jour {n}", claimBtn:"Recevoir {p} 🪙", claimedBtn:"Reçu aujourd'hui ✔", streakNote:"Jouez chaque jour pour faire grandir votre série — un jour manqué la ramène au jour 1.",
+    goldenBtn:"👑 Mode doré", goldenHint:"Mode doré : rejouez un niveau terminé avec un score ×2 et gagnez des étoiles dorées !", winCoins:"+{n} 🪙 grâce aux nouvelles étoiles !", goldenTag:"👑 Doré",
     privacy:"Politique de confidentialité", terms:"Conditions d'utilisation", about:"À propos", contact:"Contact", cookies:"Politique relative aux cookies" }
 };
 let lang = "en";
@@ -286,9 +381,74 @@ const GEM_EMOJI = ["🔴","🔵","🟢","🟡","🟣","⚪","🟠"];
 const GEM_COLORS = ["#e63229","#2470e0","#22b04b","#f2c018","#8e44ad","#e8ecf4","#f07d18"];
 const canvas = document.getElementById("game");
 const ctx = canvas.getContext("2d");
+/* ================= pure retention logic (Node-testable, no DOM) ================= */
+const JQ_PRICES = { hint: 30, moves: 50, shuffle: 40 };
+const JQ_STREAK_REWARDS = [10, 15, 20, 30, 40, 60, 100];
+const JQ_SPIN_PRIZES = ["hint", "bomb", "moves", "shuffle", "hint", "bomb", "moves", "shuffle"];
+const JQ_CHEST_COINS = 50;
+function jqPad2(n){ return String(n).padStart(2, "0"); }
+function jqDateKey(d){ return d.getFullYear() + "-" + jqPad2(d.getMonth() + 1) + "-" + jqPad2(d.getDate()); }
+function jqAddDays(keyStr, n){
+  const p = keyStr.split("-").map(Number);
+  const t = Date.UTC(p[0], p[1] - 1, p[2]) + n * 86400000;
+  const d = new Date(t);
+  return d.getUTCFullYear() + "-" + jqPad2(d.getUTCMonth() + 1) + "-" + jqPad2(d.getUTCDate());
+}
+function jqDayDiff(a, b){
+  const pa = a.split("-").map(Number), pb = b.split("-").map(Number);
+  return Math.round((Date.UTC(pb[0], pb[1] - 1, pb[2]) - Date.UTC(pa[0], pa[1] - 1, pa[2])) / 86400000);
+}
+function jqHashStr(s){ let h = 2166136261; for (let i = 0; i < s.length; i++){ h ^= s.charCodeAt(i); h = Math.imul(h, 16777619); } return h >>> 0; }
+function jqRng(seed){ return function(){ seed |= 0; seed = seed + 0x6D2B79F5 | 0; let t = Math.imul(seed ^ seed >>> 15, 1 | seed); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; }; }
+function jqQuestsForDate(keyStr){
+  const rng = jqRng(jqHashStr("jewel-quests-" + keyStr));
+  return [
+    { kind: "match", param: Math.floor(rng() * 7), target: 30 + Math.floor(rng() * 5) * 10 },
+    { kind: "combo", param: 0, target: 2 + Math.floor(rng() * 3) },
+    { kind: "ice", param: 0, target: 4 + Math.floor(rng() * 6) }
+  ];
+}
+function jqSpinAvailable(lastSpin, today){ return lastSpin !== today; }
+function jqCoinsForNewStars(oldStars, newStars){ return Math.max(0, (newStars || 0) - (oldStars || 0)); }
+function jqSpend(balance, price){ return price >= 0 && balance >= price ? balance - price : -1; }
+function jqRecordStars(track, level, stars){
+  const prev = track[level] || 0;
+  const earned = jqCoinsForNewStars(prev, stars);
+  if (stars > prev) track[level] = stars;
+  return earned;
+}
+function jqStreakStatus(streak, lastClaim, today){
+  streak = streak || 0;
+  if (lastClaim === today && streak >= 1) return { canClaim: false, dayIndex: ((streak - 1) % 7) + 1, reward: 0, streakNow: streak };
+  if (lastClaim && jqDayDiff(lastClaim, today) === 1) return { canClaim: true, dayIndex: (streak % 7) + 1, reward: JQ_STREAK_REWARDS[streak % 7], streakNow: streak };
+  return { canClaim: true, dayIndex: 1, reward: JQ_STREAK_REWARDS[0], streakNow: 0 };
+}
+function jqApplyStreakClaim(streak, lastClaim, today){
+  const st = jqStreakStatus(streak, lastClaim, today);
+  if (!st.canClaim) return null;
+  return { streak: st.streakNow + 1, lastClaim: today, reward: st.reward, dayIndex: st.dayIndex };
+}
+function jqDefaultSave(){
+  return { stars: {}, unlocked: 1, sound: true, coins: 0,
+    boosters: { hint: 0, bomb: 0, moves: 0, shuffle: 0 },
+    goldStars: {}, lastSpin: "", questDay: "", quests: null, questProgress: [0, 0, 0],
+    chestClaimed: false, streak: 0, lastStreakClaim: "" };
+}
+function jqMigrateSave(raw){
+  const d = jqDefaultSave();
+  if (!raw || typeof raw !== "object") return d;
+  const out = Object.assign(d, raw);
+  out.boosters = Object.assign({ hint: 0, bomb: 0, moves: 0, shuffle: 0 }, (raw.boosters && typeof raw.boosters === "object") ? raw.boosters : {});
+  if (!out.stars || typeof out.stars !== "object") out.stars = {};
+  if (!out.goldStars || typeof out.goldStars !== "object") out.goldStars = {};
+  if (!Array.isArray(out.questProgress) || out.questProgress.length !== 3) out.questProgress = [0, 0, 0];
+  if (typeof out.coins !== "number" || !(out.coins >= 0)) out.coins = 0;
+  return out;
+}
+/* ================= end pure logic ================= */
 const SAVE_KEY = "jewelQuestSaveV1";
-let save = { stars: {}, unlocked: 1, sound: true };
-try { const s = JSON.parse(localStorage.getItem(SAVE_KEY) || "null"); if (s) save = Object.assign(save, s); } catch(e) {}
+let save = jqMigrateSave(null);
+try { const s = JSON.parse(localStorage.getItem(SAVE_KEY) || "null"); if (s) save = jqMigrateSave(s); } catch(e) {}
 function persist(){ try { localStorage.setItem(SAVE_KEY, JSON.stringify(save)); } catch(e) {} }
 let soundOn = save.sound !== false;
 
@@ -522,7 +682,7 @@ function starsFor(){
   if (score >= cfg.star2) return 2;
   return 1;
 }
-function addScore(n){ score += n; updateHud(); }
+function addScore(n){ score += goldenMode ? n * 2 : n; updateHud(); }
 
 /* ---------- effects ---------- */
 function burst(cx, cy, color, n){
@@ -579,20 +739,25 @@ async function clearSetAndCascade(clearSet, combo, creations){
     await tween(190, e => { anim.forEach(g => { g.scale = 1 - e; g.alpha = 1 - e; }); });
   }
   let clearedScore = 0;
+  const matchCount = {};
+  let iceCracked = 0;
   clearSet.forEach(k => {
     const r = Math.floor(k / COLS), c = k % COLS;
     const g = grid[r][c];
     if (!g) return;
     if (g.type >= 0){
       clearedScore += 60;
+      matchCount[g.type] = (matchCount[g.type] || 0) + 1;
       if (cfg.kind === "collect" && g.type === cfg.collectType) collected++;
     }
     if (ice[r][c] > 0){
-      ice[r][c]--; clearedScore += 40;
+      ice[r][c]--; clearedScore += 40; iceCracked++;
       if (ice[r][c] === 0 && cfg.kind === "ice") iceBroken++;
     }
     grid[r][c] = null;
   });
+  Object.keys(matchCount).forEach(t => questAdd("match", Number(t), matchCount[t]));
+  if (iceCracked) questAdd("ice", 0, iceCracked);
   if (creations){
     creations.forEach((cr, k) => {
       const r = Math.floor(k / COLS), c = k % COLS;
@@ -682,29 +847,33 @@ async function resolveBoard(pivots){
     pivots = null;
     if (goalMet()) break;
   }
+  if (combo > 0) questAdd("combo", 0, combo);
   return combo;
+}
+async function shuffleBoard(){
+  boardFlash();
+  playSfx("swap", 500, .15, "sine");
+  // shuffle plain gem types among plain cells until a move exists and no auto-matches
+  const cells = [], types = [];
+  for (let r = 0; r < ROWS; r++) for (let c = 0; c < COLS; c++){
+    const g = grid[r][c];
+    if (g && !g.special && g.type >= 0){ cells.push(g); types.push(g.type); }
+  }
+  let ok = false, guard = 0;
+  while (!ok && guard++ < 60){
+    for (let i = types.length - 1; i > 0; i--){ const j = Math.floor(Math.random() * (i + 1)); const tmp = types[i]; types[i] = types[j]; types[j] = tmp; }
+    cells.forEach((g, i) => { g.type = types[i]; });
+    const tt = typesGrid();
+    ok = findMatchesOn(tt).length === 0 && !!hasMoveOn(tt, false);
+  }
+  await tween(220, e => { cells.forEach(g => { g.scale = 0.4 + 0.6 * e; }); });
 }
 async function ensureMoves(){
   const t = typesGrid();
   if (!hasMoveOn(t, !!boardHasSpecial())){
     hudNote(I18N[lang].shuffling);
-    boardFlash();
-    playSfx("swap", 500, .15, "sine");
     await sleep(650);
-    // shuffle plain gem types among plain cells until a move exists and no auto-matches
-    const cells = [], types = [];
-    for (let r = 0; r < ROWS; r++) for (let c = 0; c < COLS; c++){
-      const g = grid[r][c];
-      if (g && !g.special && g.type >= 0){ cells.push(g); types.push(g.type); }
-    }
-    let ok = false, guard = 0;
-    while (!ok && guard++ < 60){
-      for (let i = types.length - 1; i > 0; i--){ const j = Math.floor(Math.random() * (i + 1)); const tmp = types[i]; types[i] = types[j]; types[j] = tmp; }
-      cells.forEach((g, i) => { g.type = types[i]; });
-      const tt = typesGrid();
-      ok = findMatchesOn(tt).length === 0 && !!hasMoveOn(tt, false);
-    }
-    await tween(220, e => { cells.forEach(g => { g.scale = 0.4 + 0.6 * e; }); });
+    await shuffleBoard();
   }
 }
 async function endTurnCheck(){
@@ -713,9 +882,16 @@ async function endTurnCheck(){
     const bonus = movesLeft * 150;
     if (bonus > 0) addScore(bonus);
     const st = starsFor();
-    if (!save.stars[curLevel] || save.stars[curLevel] < st) save.stars[curLevel] = st;
-    if (curLevel === save.unlocked && save.unlocked < MAX_LEVEL) save.unlocked++;
+    let coinsEarned = 0;
+    if (goldenMode){
+      coinsEarned = jqRecordStars(save.goldStars, curLevel, st);
+    } else {
+      coinsEarned = jqRecordStars(save.stars, curLevel, st);
+      if (curLevel === save.unlocked && save.unlocked < MAX_LEVEL) save.unlocked++;
+    }
+    if (coinsEarned > 0) save.coins += coinsEarned;
     persist();
+    document.getElementById("winCoins").textContent = coinsEarned > 0 ? fmt(I18N[lang].winCoins, { n: coinsEarned }) : "";
     playSfx("win", 880, .4, "triangle");
     if (soundOn) MUSIC.pause();
     document.getElementById("winStars").innerHTML = starSpans(st);
@@ -819,15 +995,18 @@ async function attemptSwap(a, b){
 }
 
 /* ---------- level flow ---------- */
+const OVERLAY_IDS = ["levelsOverlay","winOverlay","loseOverlay","pauseOverlay","spinOverlay","shopOverlay","questOverlay","streakOverlay"];
 function showOverlay(id){
-  ["levelsOverlay","winOverlay","loseOverlay","pauseOverlay"].forEach(o => {
+  OVERLAY_IDS.forEach(o => {
     document.getElementById(o).classList.toggle("hidden", o !== id);
   });
 }
-function hideOverlays(){ showOverlay("__none__"); ["levelsOverlay","winOverlay","loseOverlay","pauseOverlay"].forEach(o => document.getElementById(o).classList.add("hidden")); }
-function startLevel(n){
+function hideOverlays(){ OVERLAY_IDS.forEach(o => document.getElementById(o).classList.add("hidden")); }
+function startLevel(n, golden){
   session++;
   curLevel = n;
+  goldenMode = !!golden && !!save.stars[n];
+  ensureDailyQuests();
   cfg = levelConfig(n);
   score = 0; movesLeft = cfg.moves; collected = 0; iceBroken = 0;
   selected = null; hintPair = null; won = false; paused = false;
@@ -840,7 +1019,9 @@ function startLevel(n){
   if (soundOn) MUSIC.play().catch(()=>{});
 }
 function updateHud(){
-  document.getElementById("hudLevel").textContent = I18N[lang].level + " " + curLevel;
+  document.getElementById("hudLevel").textContent = (goldenMode ? I18N[lang].goldenTag + " · " : "") + I18N[lang].level + " " + curLevel;
+  const cp = document.getElementById("hudCoins");
+  if (cp) cp.textContent = "🪙 " + save.coins;
   document.getElementById("hudScore").textContent = I18N[lang].score + ": " + score;
   const mv = document.getElementById("hudMoves");
   mv.textContent = I18N[lang].moves + ": " + movesLeft;
@@ -858,11 +1039,18 @@ function buildLevelGrid(){
   for (let n = 1; n <= MAX_LEVEL; n++){
     const b = document.createElement("button");
     const st = save.stars[n] || 0;
+    const gst = save.goldStars[n] || 0;
     const locked = n > save.unlocked;
-    b.innerHTML = n + "<small>" + (locked ? "🔒" : ("★".repeat(st) + "☆".repeat(3 - st))) + "</small>";
+    let small = locked ? "🔒" : ("★".repeat(st) + "☆".repeat(3 - st));
+    if (gst) small += " <span class=\"gold-txt\">👑" + "★".repeat(gst) + "</span>";
+    b.innerHTML = n + "<small>" + small + "</small>";
     if (locked) b.classList.add("locked");
     if (n === curLevel) b.classList.add("cur");
-    if (!locked) b.addEventListener("click", () => { playSfx("click", 880, .12, "triangle"); startLevel(n); });
+    if (!locked) b.addEventListener("click", () => {
+      playSfx("click", 880, .12, "triangle");
+      if (goldenSelect){ if (st > 0) startLevel(n, true); return; }
+      startLevel(n);
+    });
     wrap.appendChild(b);
   }
 }
@@ -871,6 +1059,274 @@ function updateBestLine(){
   const tot = Object.values(save.stars).reduce((a, b) => a + b, 0);
   document.getElementById("bestLine").textContent = fmt(I18N[lang].bestLine, { n: done, s: tot });
 }
+
+/* ---------- retention pack: daily wheel, booster economy, daily quests, golden levels, streak ---------- */
+let goldenMode = false, goldenSelect = false;
+const PRIZE_GEM = { hint: 5, bomb: 4, moves: 0, shuffle: 2 };
+const SHOP_KINDS = ["hint", "moves", "shuffle", "bomb"];
+function todayKey(){ return jqDateKey(new Date()); }
+function prizeLabel(kind){ return I18N[lang]["prize" + kind.charAt(0).toUpperCase() + kind.slice(1)]; }
+function itemLabel(kind){ return I18N[lang]["item" + kind.charAt(0).toUpperCase() + kind.slice(1)]; }
+
+/* ----- daily quests ----- */
+function ensureDailyQuests(){
+  const t = todayKey();
+  if (save.questDay !== t || !Array.isArray(save.quests)){
+    save.questDay = t;
+    save.quests = jqQuestsForDate(t);
+    save.questProgress = [0, 0, 0];
+    save.chestClaimed = false;
+    persist();
+  }
+}
+function questAdd(kind, param, amount){
+  ensureDailyQuests();
+  if (!amount) return;
+  let changed = false;
+  save.quests.forEach((q, i) => {
+    if (q.kind !== kind) return;
+    if (kind === "match" && q.param !== param) return;
+    const before = save.questProgress[i] || 0;
+    const after = kind === "combo" ? Math.max(before, amount) : Math.min(q.target, before + amount);
+    if (after !== before){ save.questProgress[i] = after; changed = true; }
+  });
+  if (changed) persist();
+}
+function questText(q){
+  if (q.kind === "match") return fmt(I18N[lang].questMatch, { n: q.target, g: GEM_EMOJI[q.param] });
+  if (q.kind === "combo") return fmt(I18N[lang].questCombo, { n: q.target });
+  return fmt(I18N[lang].questIce, { n: q.target });
+}
+function questsAllDone(){
+  return save.quests && save.quests.every((q, i) => (save.questProgress[i] || 0) >= q.target);
+}
+function renderQuests(){
+  ensureDailyQuests();
+  const list = document.getElementById("questList");
+  list.innerHTML = "";
+  save.quests.forEach((q, i) => {
+    const p = save.questProgress[i] || 0;
+    const row = document.createElement("div");
+    row.className = "quest-row";
+    const pct = Math.min(100, Math.round(p / q.target * 100));
+    row.innerHTML = "<div class=\"grow\"><div>" + questText(q) + (p >= q.target ? " ✔" : "") + "</div>" +
+      "<div class=\"pbar\"><i style=\"width:" + pct + "%\"></i></div>" +
+      "<div class=\"note\">" + Math.min(p, q.target) + " / " + q.target + "</div></div>";
+    list.appendChild(row);
+  });
+  const area = document.getElementById("chestArea");
+  area.innerHTML = "";
+  if (save.chestClaimed){
+    const p = document.createElement("p");
+    p.className = "note"; p.textContent = I18N[lang].chestDone;
+    area.appendChild(p);
+  } else if (questsAllDone()){
+    const b = document.createElement("button");
+    b.className = "big-btn"; b.textContent = I18N[lang].chestBtn;
+    b.addEventListener("click", () => {
+      save.chestClaimed = true;
+      save.coins += JQ_CHEST_COINS;
+      const kinds = ["hint", "bomb", "moves", "shuffle"];
+      save.boosters[kinds[Math.floor(Math.random() * kinds.length)]]++;
+      persist(); updateHud(); renderQuests();
+      playSfx("win", 880, .4, "triangle");
+    });
+    area.appendChild(b);
+  }
+}
+
+/* ----- booster effects + shop ----- */
+async function useBoosterEffect(kind){
+  if (!playing || busy) return;
+  if (paused){ paused = false; if (soundOn) MUSIC.play().catch(()=>{}); }
+  hideOverlays();
+  if (kind === "hint"){ showHint(); return; }
+  if (kind === "moves"){ movesLeft += 5; updateHud(); hudNote("+5"); return; }
+  if (kind === "shuffle"){
+    busy = true;
+    await shuffleBoard();
+    busy = false; updateHud();
+    return;
+  }
+  if (kind === "bomb"){
+    const s = session;
+    busy = true;
+    const t = mostCommonType();
+    const clearSet = new Set();
+    for (let r = 0; r < ROWS; r++) for (let c = 0; c < COLS; c++)
+      if (grid[r][c] && grid[r][c].type === t) clearSet.add(key(r, c));
+    computeBlastChain(clearSet, null);
+    playSfx("cascade", 900, .25, "triangle");
+    await clearSetAndCascade(clearSet, 1, null);
+    if (s !== session){ busy = false; return; }
+    await resolveBoard(null);
+    busy = false; updateHud();
+    await endTurnCheck();
+  }
+}
+function renderShop(){
+  document.getElementById("shopCoins").textContent = "🪙 " + save.coins + " · " + I18N[lang].coins;
+  document.getElementById("shopMsg").textContent = "";
+  const list = document.getElementById("shopList");
+  list.innerHTML = "";
+  SHOP_KINDS.forEach(kind => {
+    const row = document.createElement("div");
+    row.className = "shop-row";
+    const img = document.createElement("img");
+    img.src = ASSET_BASE + "images/jewel-quest/gem-" + GEM_NAMES[PRIZE_GEM[kind]] + ".png";
+    img.alt = "";
+    const mid = document.createElement("div");
+    mid.className = "grow";
+    mid.innerHTML = "<div>" + itemLabel(kind) + "</div><div class=\"note\">" + fmt(I18N[lang].owned, { n: save.boosters[kind] || 0 }) + "</div>";
+    row.appendChild(img); row.appendChild(mid);
+    const owned = save.boosters[kind] || 0;
+    const price = JQ_PRICES[kind];
+    const btn = document.createElement("button");
+    if (owned > 0){ btn.textContent = I18N[lang].useBtn; }
+    else if (price !== undefined){ btn.textContent = fmt(I18N[lang].buyUse, { p: price }); }
+    else { btn.textContent = I18N[lang].noTokens; btn.disabled = true; }
+    if (!playing || busy) btn.disabled = true;
+    btn.addEventListener("click", () => {
+      if (!playing || busy) return;
+      if ((save.boosters[kind] || 0) > 0){
+        save.boosters[kind]--; persist();
+        playSfx("click", 880, .12, "triangle");
+        useBoosterEffect(kind);
+      } else if (price !== undefined){
+        const nb = jqSpend(save.coins, price);
+        if (nb < 0){ document.getElementById("shopMsg").textContent = I18N[lang].noCoins; return; }
+        save.coins = nb; persist(); updateHud();
+        playSfx("click", 880, .12, "triangle");
+        useBoosterEffect(kind);
+      }
+      renderShop();
+    });
+    row.appendChild(btn);
+    list.appendChild(row);
+  });
+}
+
+/* ----- daily spin wheel ----- */
+let wheelBuilt = false, wheelRot = 0, spinning = false;
+function buildWheel(){
+  const wheel = document.getElementById("wheel");
+  wheel.innerHTML = "";
+  const segs = JQ_SPIN_PRIZES.map((p, i) => GEM_COLORS[PRIZE_GEM[p]] + " " + (i * 45) + "deg " + ((i + 1) * 45) + "deg");
+  wheel.style.background = "conic-gradient(from -22.5deg, " + segs.join(",") + ")";
+  JQ_SPIN_PRIZES.forEach((p, i) => {
+    const im = document.createElement("img");
+    im.src = ASSET_BASE + "images/jewel-quest/gem-" + GEM_NAMES[PRIZE_GEM[p]] + ".png";
+    im.alt = "";
+    const a = i * 45;
+    im.style.transform = "rotate(" + a + "deg) translateY(-84px) rotate(" + (-a) + "deg)";
+    wheel.appendChild(im);
+  });
+  wheelBuilt = true;
+}
+function renderSpin(){
+  if (!wheelBuilt) buildWheel();
+  const avail = jqSpinAvailable(save.lastSpin, todayKey());
+  const btn = document.getElementById("spinGoBtn");
+  btn.disabled = !avail || spinning;
+  btn.textContent = avail ? I18N[lang].spinGo : I18N[lang].spinWait;
+  if (!spinning) document.getElementById("spinMsg").textContent = avail ? "" : I18N[lang].spinWait;
+}
+document.getElementById("spinGoBtn").addEventListener("click", () => {
+  if (spinning || !jqSpinAvailable(save.lastSpin, todayKey())) return;
+  // record the spin FIRST so a reload mid-spin can never grant a second spin
+  save.lastSpin = todayKey(); persist();
+  spinning = true;
+  const idx = Math.floor(Math.random() * JQ_SPIN_PRIZES.length);
+  const base = (Math.floor(wheelRot / 360) + 5) * 360;
+  wheelRot = base + (360 - idx * 45);
+  const wheel = document.getElementById("wheel");
+  wheel.style.transform = "rotate(" + wheelRot + "deg)";
+  document.getElementById("spinMsg").textContent = "";
+  renderSpin();
+  playSfx("swap", 600, .15, "sine");
+  setTimeout(() => {
+    spinning = false;
+    const prize = JQ_SPIN_PRIZES[idx];
+    save.boosters[prize] = (save.boosters[prize] || 0) + 1;
+    persist(); updateHud();
+    document.getElementById("spinMsg").textContent = fmt(I18N[lang].spinWon, { x: prizeLabel(prize) });
+    playSfx("win", 880, .35, "triangle");
+    renderSpin();
+  }, 4400);
+});
+
+/* ----- 7-day streak ----- */
+function renderStreak(){
+  const st = jqStreakStatus(save.streak, save.lastStreakClaim, todayKey());
+  const grid2 = document.getElementById("streakGrid");
+  grid2.innerHTML = "";
+  const doneCount = st.canClaim ? st.dayIndex - 1 : st.dayIndex;
+  for (let d = 1; d <= 7; d++){
+    const cell = document.createElement("div");
+    cell.className = "streak-cell" + (d <= doneCount ? " done" : "") + (d === st.dayIndex ? " cur" : "");
+    cell.innerHTML = fmt(I18N[lang].dayLabel, { n: d }) + "<br>🪙 " + JQ_STREAK_REWARDS[d - 1] + (d <= doneCount ? "<br>✔" : "");
+    grid2.appendChild(cell);
+  }
+  const act = document.getElementById("streakAction");
+  act.innerHTML = "";
+  const b = document.createElement("button");
+  b.className = "big-btn";
+  if (st.canClaim){
+    b.textContent = fmt(I18N[lang].claimBtn, { p: st.reward });
+    b.addEventListener("click", () => {
+      const res = jqApplyStreakClaim(save.streak, save.lastStreakClaim, todayKey());
+      if (!res) return;
+      save.streak = res.streak; save.lastStreakClaim = res.lastClaim;
+      save.coins += res.reward;
+      persist(); updateHud(); renderStreak();
+      playSfx("win", 880, .35, "triangle");
+    });
+  } else {
+    b.textContent = I18N[lang].claimedBtn;
+    b.disabled = true;
+  }
+  act.appendChild(b);
+}
+
+/* ----- panels ----- */
+function openPanel(id){
+  if (id === "shopOverlay") renderShop();
+  if (id === "spinOverlay") renderSpin();
+  if (id === "questOverlay") renderQuests();
+  if (id === "streakOverlay") renderStreak();
+  showOverlay(id);
+}
+function closePanels(){
+  if (paused) showOverlay("pauseOverlay");
+  else if (playing) hideOverlays();
+  else showOverlay("levelsOverlay");
+}
+function refreshPanels(){
+  if (!document.getElementById("shopOverlay").classList.contains("hidden")) renderShop();
+  if (!document.getElementById("spinOverlay").classList.contains("hidden")) renderSpin();
+  if (!document.getElementById("questOverlay").classList.contains("hidden")) renderQuests();
+  if (!document.getElementById("streakOverlay").classList.contains("hidden")) renderStreak();
+}
+function renderGoldToggle(){
+  const b = document.getElementById("goldToggleBtn");
+  b.textContent = I18N[lang].goldenBtn + (goldenSelect ? " ✔" : "");
+  b.classList.toggle("active", goldenSelect);
+  document.getElementById("goldHint").textContent = I18N[lang].goldenHint;
+  document.getElementById("goldReplayBtn").textContent = I18N[lang].goldenBtn;
+}
+document.querySelectorAll(".panel-close").forEach(b => b.addEventListener("click", () => { playSfx("click", 880, .1, "triangle"); closePanels(); }));
+[["ctlShop", "shopOverlay"], ["lvlShopBtn", "shopOverlay"], ["pauseShopBtn", "shopOverlay"],
+ ["ctlSpin", "spinOverlay"], ["lvlSpinBtn", "spinOverlay"],
+ ["ctlQuests", "questOverlay"], ["lvlQuestBtn", "questOverlay"],
+ ["ctlStreak", "streakOverlay"], ["lvlStreakBtn", "streakOverlay"]].forEach(([id, panel]) => {
+  document.getElementById(id).addEventListener("click", () => { playSfx("click", 880, .1, "triangle"); openPanel(panel); });
+});
+document.getElementById("goldToggleBtn").addEventListener("click", () => {
+  goldenSelect = !goldenSelect;
+  playSfx("click", 880, .1, "triangle");
+  renderGoldToggle(); buildLevelGrid();
+});
+document.getElementById("goldReplayBtn").addEventListener("click", () => startLevel(curLevel, true));
 
 /* ---------- rendering ---------- */
 function resize(){
@@ -1106,7 +1562,7 @@ function setLang(l){
   document.getElementById("playBtn").textContent = I18N[l].play + " · " + I18N[l].level + " " + save.unlocked;
   document.documentElement.lang = l;
   document.documentElement.dir = l === "ar" ? "rtl" : "ltr";
-  updateHud(); updateBestLine();
+  updateHud(); updateBestLine(); renderGoldToggle(); refreshPanels();
 }
 document.querySelectorAll(".lang-btns button").forEach(b => b.addEventListener("click", () => setLang(b.dataset.lang)));
 document.getElementById("playBtn").addEventListener("click", () => startLevel(save.unlocked));
@@ -1119,13 +1575,16 @@ document.getElementById("retryBtn").addEventListener("click", () => startLevel(c
     buildLevelGrid(); showOverlay("levelsOverlay");
   });
 });
-document.getElementById("hintBtn").addEventListener("click", () => {
-  if (!playing || paused || busy) return;
-  playSfx("click", 880, .12, "triangle");
+function showHint(){
   const sp = boardHasSpecial();
   if (sp){ hintPair = { a: sp, b: sp }; hintUntil = performance.now() + 1400; return; }
   const mv = hasMoveOn(typesGrid(), false);
   if (mv){ hintPair = mv; hintUntil = performance.now() + 1400; }
+}
+document.getElementById("hintBtn").addEventListener("click", () => {
+  if (!playing || paused || busy) return;
+  playSfx("click", 880, .12, "triangle");
+  showHint();
 });
 document.getElementById("pauseBtn").addEventListener("click", () => {
   if (!playing) return;
@@ -1164,9 +1623,10 @@ document.getElementById("soundBtn").addEventListener("click", function(){
 
 /* ---------- boot ---------- */
 cfg = levelConfig(1); curLevel = 1;
+ensureDailyQuests();
 setBackgroundForLevel(1);
 genBoard();
-resize(); setLang("en"); buildLevelGrid(); updateBestLine(); updateHud();
+resize(); setLang("en"); buildLevelGrid(); updateBestLine(); updateHud(); renderGoldToggle();
 requestAnimationFrame(loop);
 </script>
 </body>

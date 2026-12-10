@@ -94,6 +94,24 @@
   .lvl-grid button.cur{border-color:#ffd94d;box-shadow:0 0 0 1px #ffd94d}
   .lvl-grid button.locked{opacity:.45;cursor:default}
   .note{color:#9aa3d0;font-size:13px;line-height:1.6}
+  .panel{width:100%;max-width:560px;background:rgba(24,32,74,.55);border:1px solid #2a3565;border-radius:12px;padding:10px 12px}
+  .panel-title{margin:2px 0 8px;color:#ffd94d;font-size:16px}
+  .cal-grid{display:grid;grid-template-columns:repeat(7,1fr);gap:4px;max-width:330px;margin:0 auto}
+  .cal-grid span{display:flex;align-items:center;justify-content:center;height:30px;border-radius:8px;background:#18204a;border:1px solid #2a3565;color:#cfd6ff;font-size:12px;font-weight:700}
+  .cal-grid span.cal-head{background:transparent;border:0;color:#9aa3d0;font-size:10px;height:16px}
+  .cal-grid span.done{background:#14532d;border-color:#37d67a;color:#bbf7d0}
+  .cal-grid span.today{box-shadow:0 0 0 2px #ffd94d}
+  .cal-grid span.future{opacity:.35}
+  .set-row{display:flex;align-items:center;gap:8px;padding:5px 2px;flex-wrap:wrap}
+  .set-row .set-imgs{display:flex;gap:3px}
+  .set-row img{width:26px;height:32px;object-fit:cover;border-radius:5px}
+  .set-row.locked img{filter:grayscale(1);opacity:.4}
+  .set-row.locked strong{opacity:.55}
+  #badgeRow{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+  .badge{display:flex;flex-direction:column;align-items:center;gap:3px;width:104px}
+  .badge img{width:38px;height:48px;object-fit:cover;border-radius:7px}
+  .badge.locked img{filter:grayscale(1);opacity:.4}
+  .badge.locked strong{opacity:.55}
   a.back{color:#7dd3fc}
 </style>
 </head>
@@ -155,6 +173,28 @@
       <button class="big-btn" id="playBtn" data-i18n="play">▶ Play</button>
       <div class="lvl-grid" id="lvlGrid"></div>
       <p class="note" id="bestLine"></p>
+      <div class="panel">
+        <div style="display:flex;gap:8px;flex-wrap:wrap;justify-content:center">
+          <button class="big-btn" id="dailyBtn">📅 Daily board</button>
+          <button class="big-btn" id="zenBtn">🧘 Zen mode</button>
+        </div>
+        <p class="note" id="dailyLine"></p>
+        <p class="note" id="zenLine"></p>
+        <p class="note" id="streakLine"></p>
+        <p class="note" id="giftNote" style="color:#ffd94d;font-weight:700"></p>
+      </div>
+      <div class="panel">
+        <h3 class="panel-title" id="calTitle"></h3>
+        <div class="cal-grid" id="calGrid"></div>
+      </div>
+      <div class="panel">
+        <h3 class="panel-title" data-i18n="setsTitle">Seasonal tile sets</h3>
+        <div id="setsList"></div>
+      </div>
+      <div class="panel">
+        <h3 class="panel-title" data-i18n="badgesTitle">Combo badges</h3>
+        <div id="badgeRow"></div>
+      </div>
     </div>
 
     <div class="overlay hidden" id="winOverlay">
@@ -163,6 +203,7 @@
       <p id="winText"></p>
       <div style="display:flex;gap:10px;flex-wrap:wrap;justify-content:center">
         <button class="big-btn" id="nextBtn" data-i18n="next">Next level ▶</button>
+        <button class="big-btn" id="zenNextBtn" style="display:none">New board ▶</button>
         <button class="ghost-btn" id="replayBtn" data-i18n="again">↻ Replay</button>
         <button class="ghost-btn" id="winLevelsBtn" data-i18n="levelsBtn">Levels</button>
       </div>
@@ -262,6 +303,23 @@ const I18N = {
     noMoves:"No moves left — shuffling!", combo:"Combo x{c}! +{s}", shuffled:"Tiles shuffled!", hintUsed:"Hint used", undone:"Match undone",
     blitz:"⚡ Blitz level — the clock is fast!",
     bestLine:"Levels completed: {n} / 90 · Total stars: {s} / 270",
+    daily:"📅 Daily board", zen:"🧘 Zen mode", zenLocked:"🧘 Zen (complete level 10 to unlock)",
+    dailyDoneToday:"Today's daily board is complete ✓ — come back tomorrow for a new one!",
+    dailyTodo:"A new board every day — today's is waiting for you!",
+    zenInfo:"Endless untimed boards. Zen boards completed: {n} · Best combo: x{c} · Total pairs: {p}",
+    zenLockedInfo:"Zen mode unlocks when you complete campaign level 10. Progress: {n} / 10 levels completed.",
+    zenWinTitle:"Zen board complete!", dailyWinTitle:"Daily board complete!",
+    zenWinText:"Pairs: {p} · Score: {s}. A fresh board is ready when you are.",
+    dailyWinText:"Score: {s}. See you tomorrow for the next daily board!",
+    nextZen:"New board ▶",
+    setsTitle:"Seasonal tile sets", badgesTitle:"Combo badges",
+    setSpring:"Spring", setSummer:"Summer", setAutumn:"Autumn", setWinter:"Winter",
+    setUnlocked:"Unlocked", setLocked:"Unlocks at {s} total stars",
+    badge3:"Combo x3", badge5:"Combo x5", badge8:"Combo x8",
+    badgeEarned:"Earned", badgeLocked:"Not yet — reach combo x{n} in one chain",
+    streakGift:"🔥 {d}-day streak! Daily gift: +{h} hints",
+    streakLine:"Play streak: {d} day(s) · Hints: {h}",
+    calTitle:"Daily boards — {m}", calDays:"Mo Tu We Th Fr Sa Su",
     privacy:"Privacy Policy", terms:"Terms of Service", about:"About Us", contact:"Contact", cookies:"Cookie Policy" },
   ar: { back:"← جميع الألعاب",
     long:"ادخل إلى حديقة الماهجونغ، وهي لعبة ربط ماهجونغ مجانية على الإنترنت تضم 90 لوحة حديقة مصممة بعناية من الخيزران والأزهار والطيور والفراشات. اربط بلاطتين متطابقتين بمسار لا يتجاوز ثلاث قطع مستقيمة — أي منعطفين على الأكثر — ولا يعبر أي بلاطة أخرى، وأفرغ اللوحة كاملة قبل نفاد الوقت. هل علقت؟ استخدم تلميحًا، أو اخلط البلاطات، أو تراجع عن آخر مطابقة. تُحفَظ نجومك وتقدّمك في متصفحك — دون تحميل ودون حساب، ما عليك سوى الضغط على «العب».",
@@ -276,6 +334,23 @@ const I18N = {
     noMoves:"لا حركات متبقية — جارٍ الخلط!", combo:"سلسلة x{c}! +{s}", shuffled:"خُلطت البلاطات!", hintUsed:"استُخدم التلميح", undone:"تُراجع عن المطابقة",
     blitz:"⚡ مستوى خاطف — الساعة سريعة!",
     bestLine:"المستويات المكتملة: {n} / 90 · مجموع النجوم: {s} / 270",
+    daily:"📅 لوحة اليوم", zen:"🧘 وضع الزِن", zenLocked:"🧘 وضع الزِن (أكمل المستوى 10 للفتح)",
+    dailyDoneToday:"أكملت لوحة اليوم ✓ — عد غدًا للوحة جديدة!",
+    dailyTodo:"لوحة جديدة كل يوم — لوحة اليوم في انتظارك!",
+    zenInfo:"لوحات لا نهائية دون مؤقّت. لوحات الزِن المكتملة: {n} · أفضل سلسلة: x{c} · مجموع الأزواج: {p}",
+    zenLockedInfo:"يُفتح وضع الزِن عند إكمال المستوى 10 من الحملة. التقدّم: {n} / 10 مستويات مكتملة.",
+    zenWinTitle:"اكتملت لوحة الزِن!", dailyWinTitle:"اكتملت لوحة اليوم!",
+    zenWinText:"الأزواج: {p} · النقاط: {s}. لوحة جديدة جاهزة متى شئت.",
+    dailyWinText:"النقاط: {s}. نراك غدًا في لوحة اليوم التالية!",
+    nextZen:"لوحة جديدة ▶",
+    setsTitle:"مجموعات البلاطات الموسمية", badgesTitle:"شارات السلاسل",
+    setSpring:"الربيع", setSummer:"الصيف", setAutumn:"الخريف", setWinter:"الشتاء",
+    setUnlocked:"مفتوحة", setLocked:"تُفتح عند {s} نجمة إجمالًا",
+    badge3:"سلسلة x3", badge5:"سلسلة x5", badge8:"سلسلة x8",
+    badgeEarned:"محقّقة", badgeLocked:"ليس بعد — حقّق سلسلة x{n} في ربط واحد",
+    streakGift:"🔥 سلسلة {d} أيام! هدية اليوم: +{h} تلميحات",
+    streakLine:"سلسلة اللعب: {d} يوم · التلميحات: {h}",
+    calTitle:"لوحات اليوم — {m}", calDays:"إث ثلا أرب خم جم سبت أحد",
     privacy:"سياسة الخصوصية", terms:"شروط الاستخدام", about:"من نحن", contact:"اتصل بنا", cookies:"سياسة ملفات تعريف الارتباط" },
   fr: { back:"← Tous les jeux",
     long:"Entrez dans le Jardin de Mahjong, un jeu de connexion mahjong gratuit en ligne composé de 90 plateaux de jardin faits main : bambous, fleurs, oiseaux et papillons. Reliez deux tuiles identiques par un chemin d'au plus trois segments droits — deux virages maximum — qui ne traverse aucune autre tuile, et videz tout le plateau avant la fin du chronomètre. Bloqué ? Utilisez un indice, mélangez les tuiles ou annulez votre dernière paire. Vos étoiles et votre progression sont sauvegardées dans votre navigateur — sans téléchargement, sans compte, appuyez simplement sur Jouer.",
@@ -290,6 +365,23 @@ const I18N = {
     noMoves:"Plus aucun coup — mélange !", combo:"Combo x{c} ! +{s}", shuffled:"Tuiles mélangées !", hintUsed:"Indice utilisé", undone:"Paire annulée",
     blitz:"⚡ Niveau éclair — le chrono va vite !",
     bestLine:"Niveaux terminés : {n} / 90 · Étoiles totales : {s} / 270",
+    daily:"📅 Plateau du jour", zen:"🧘 Mode Zen", zenLocked:"🧘 Zen (terminez le niveau 10 pour débloquer)",
+    dailyDoneToday:"Plateau du jour terminé ✓ — revenez demain pour un nouveau plateau !",
+    dailyTodo:"Un nouveau plateau chaque jour — celui d'aujourd'hui vous attend !",
+    zenInfo:"Plateaux infinis sans chronomètre. Plateaux Zen terminés : {n} · Meilleur combo : x{c} · Paires totales : {p}",
+    zenLockedInfo:"Le mode Zen se débloque après le niveau 10 de la campagne. Progression : {n} / 10 niveaux terminés.",
+    zenWinTitle:"Plateau Zen terminé !", dailyWinTitle:"Plateau du jour terminé !",
+    zenWinText:"Paires : {p} · Score : {s}. Un nouveau plateau vous attend.",
+    dailyWinText:"Score : {s}. À demain pour le prochain plateau du jour !",
+    nextZen:"Nouveau plateau ▶",
+    setsTitle:"Collections de tuiles saisonnières", badgesTitle:"Badges de combos",
+    setSpring:"Printemps", setSummer:"Été", setAutumn:"Automne", setWinter:"Hiver",
+    setUnlocked:"Débloquée", setLocked:"Se débloque à {s} étoiles au total",
+    badge3:"Combo x3", badge5:"Combo x5", badge8:"Combo x8",
+    badgeEarned:"Obtenu", badgeLocked:"Pas encore — atteignez un combo x{n} en une chaîne",
+    streakGift:"🔥 Série de {d} jours ! Cadeau du jour : +{h} indices",
+    streakLine:"Série de jeu : {d} jour(s) · Indices : {h}",
+    calTitle:"Plateaux du jour — {m}", calDays:"Lu Ma Me Je Ve Sa Di",
     privacy:"Politique de confidentialité", terms:"Conditions d'utilisation", about:"À propos", contact:"Contact", cookies:"Politique relative aux cookies" }
 };
 let lang = "en";
@@ -483,11 +575,15 @@ function buildSolvable(cells, pairFaces, cols, rows, rng){
   return { occ: occ, order: order };
 }
 
-function genBoard(n){
+function genBoard(n, pool){
   const cfg = levelConfig(n);
+  if (!pool || !pool.length) pool = [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15];
+  // Distinct faces are capped at what the unlocked seasonal sets provide;
+  // pairs are drawn only from the allowed pool, so boards stay solvable.
+  const useFaces = Math.max(2, Math.min(cfg.faces, pool.length));
   const cells = maskCells(cfg.cols, cfg.rows, cfg.layout, mulberry(n * 31 + 7));
   const pairFaces = [];
-  for (let i = 0; i < cells.length / 2; i++) pairFaces.push(i % cfg.faces);
+  for (let i = 0; i < cells.length / 2; i++) pairFaces.push(pool[i % useFaces]);
   for (let attempt = 0; attempt < 120; attempt++){
     const rng = mulberry(n * 104729 + 7 + attempt * 131);
     const res = buildSolvable(cells, pairFaces, cfg.cols, cfg.rows, rng);
@@ -496,7 +592,7 @@ function genBoard(n){
   // last-resort: full rectangular board
   const full = maskCells(cfg.cols, cfg.rows, "full", mulberry(1));
   const pf = [];
-  for (let i = 0; i < full.length / 2; i++) pf.push(i % cfg.faces);
+  for (let i = 0; i < full.length / 2; i++) pf.push(pool[i % useFaces]);
   for (let attempt = 0; attempt < 120; attempt++){
     const rng = mulberry(n * 7717 + attempt * 17);
     const res = buildSolvable(full, pf, cfg.cols, cfg.rows, rng);
@@ -518,13 +614,116 @@ function reshuffleBoard(cells, facesArr, cols, rows, rng){
   }
   return null;
 }
+
+/* ---------- retention pack: pure logic ---------- */
+/* Seasonal tile sets: the 16 faces grouped in 4 sets of 4, unlocked by
+   total campaign stars. Set 1 (Spring) is available from the start. */
+const TILE_SETS = [
+  { key: "setSpring", faces: [1, 5, 6, 11], stars: 0 },    // peony, blossom, bird, bee
+  { key: "setSummer", faces: [3, 7, 8, 10], stars: 30 },   // sunflower, butterfly, dragonfly, frog
+  { key: "setAutumn", faces: [2, 4, 12, 14], stars: 90 },  // rose, lotus, plum, chrysanthemum
+  { key: "setWinter", faces: [0, 9, 13, 15], stars: 180 } // bamboo, koi, pine, watering can
+];
+function unlockedSets(totalStarsCount){
+  return TILE_SETS.filter(s => totalStarsCount >= s.stars);
+}
+function unlockedFacePool(totalStarsCount){
+  const p = [];
+  for (const s of unlockedSets(totalStarsCount)) for (const f of s.faces) p.push(f);
+  return p.sort((a, b) => a - b);
+}
+
+/* Dates (local calendar, "YYYY-MM-DD") */
+function dateStrOf(d){
+  return d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0") + "-" + String(d.getDate()).padStart(2, "0");
+}
+function shiftDateStr(ds, delta){
+  const p = ds.split("-").map(Number);
+  return dateStrOf(new Date(p[0], p[1] - 1, p[2] + delta));
+}
+
+/* Seeded board for Daily / Zen modes, built by the same constructive
+   solvable generator; faces come only from the allowed pool. */
+function genBoardSeeded(seed, cols, rows, faces, layouts, pool){
+  if (!pool || !pool.length) pool = [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15];
+  const rng0 = mulberry(seed >>> 0);
+  const layout = layouts[Math.floor(rng0() * layouts.length) % layouts.length];
+  const cells = maskCells(cols, rows, layout, mulberry((seed ^ 0x9e3779b9) >>> 0));
+  const useFaces = Math.max(2, Math.min(faces, pool.length));
+  const pairFaces = [];
+  for (let i = 0; i < cells.length / 2; i++) pairFaces.push(pool[i % useFaces]);
+  for (let attempt = 0; attempt < 120; attempt++){
+    const rng = mulberry((seed >>> 0) + attempt * 7919 + 13);
+    const res = buildSolvable(cells, pairFaces, cols, rows, rng);
+    if (res) return { cfg: { n: 0, cols: cols, rows: rows, faces: useFaces, layout: layout, blitz: false,
+      tiles: cells.length, timeLimit: 300, hints: 3, shuffles: 2, undos: 3 },
+      occ: res.occ, order: res.order, cells: cells };
+  }
+  return null;
+}
+function dailySeedFor(dateStr){
+  let h = 2166136261;
+  for (let i = 0; i < dateStr.length; i++){ h ^= dateStr.charCodeAt(i); h = Math.imul(h, 16777619); }
+  return h >>> 0;
+}
+function genDailyBoard(dateStr, pool){
+  return genBoardSeeded(dailySeedFor(dateStr), 7, 10, 11,
+    ["full","ring","diamond","cross","columns","frame"], pool);
+}
+function genZenBoard(seed, pool){
+  return genBoardSeeded(seed >>> 0, 7, 10, 10,
+    ["full","ring","diamond","cross","columns","scatter","frame","checker"], pool);
+}
+
+/* Zen gate: unlocked once 10 campaign levels are completed. */
+const ZEN_UNLOCK_LEVELS = 10;
+function zenUnlocked(completedCount){ return completedCount >= ZEN_UNLOCK_LEVELS; }
+
+/* Combo badges: earned the first time a single chain reaches x3 / x5 / x8.
+   Badge visuals reuse existing tile faces (butterfly, bird, koi). */
+const COMBO_BADGES = [
+  { id: "combo3", need: 3, face: 7, label: "badge3" },
+  { id: "combo5", need: 5, face: 6, label: "badge5" },
+  { id: "combo8", need: 8, face: 9, label: "badge8" }
+];
+function newBadgesForChain(chain, earned){
+  return COMBO_BADGES.filter(b => chain >= b.need && !(earned && earned[b.id])).map(b => b.id);
+}
+
+/* Daily streak gift of hints: the first board started on a new day claims
+   the gift automatically — +1 hint per current streak day, capped at +5.
+   A missed day resets the streak to 1. Mutates st; returns hints granted
+   (0 when today was already claimed). */
+const STREAK_GIFT_CAP = 5;
+function nextStreakState(st, today){
+  if (st.lastPlayDate === today) return 0;
+  st.streak = (st.lastPlayDate === shiftDateStr(today, -1)) ? (st.streak || 0) + 1 : 1;
+  st.lastPlayDate = today;
+  const gift = Math.min(st.streak, STREAK_GIFT_CAP);
+  st.hintBalance = Math.max(0, st.hintBalance || 0) + gift;
+  st.lastGiftDate = today;
+  st.lastGiftAmount = gift;
+  return gift;
+}
+/* Spend one hint; returns the new balance, or -1 when the balance is empty. */
+function spendHint(balance){ return balance > 0 ? balance - 1 : -1; }
 /*LOGIC-END*/
 
 const canvas = document.getElementById("game");
 const ctx = canvas.getContext("2d");
 const SAVE_KEY = "mahjongGardenSaveV1";
-let save = { stars: {}, unlocked: 1, sound: true };
+let save = { stars: {}, unlocked: 1, sound: true,
+  dailyDone: {}, zen: { boards: 0, bestCombo: 0, totalPairs: 0 },
+  badges: {}, streak: 0, lastPlayDate: null, lastGiftDate: null, lastGiftAmount: 0,
+  hintBalance: 5 };
 try { const s = JSON.parse(localStorage.getItem(SAVE_KEY) || "null"); if (s) save = Object.assign(save, s); } catch(e) {}
+/* migrate older saves: fill any missing retention fields, never wipe progress */
+if (!save.dailyDone || typeof save.dailyDone !== "object") save.dailyDone = {};
+if (!save.zen || typeof save.zen !== "object") save.zen = { boards: 0, bestCombo: 0, totalPairs: 0 };
+save.zen = Object.assign({ boards: 0, bestCombo: 0, totalPairs: 0 }, save.zen);
+if (!save.badges || typeof save.badges !== "object") save.badges = {};
+if (typeof save.hintBalance !== "number" || save.hintBalance < 0) save.hintBalance = 5;
+if (typeof save.streak !== "number" || save.streak < 0) save.streak = 0;
 function persist(){ try { localStorage.setItem(SAVE_KEY, JSON.stringify(save)); } catch(e) {} }
 let soundOn = save.sound !== false;
 
@@ -577,6 +776,9 @@ let score = 0, timeLeft = 0, timeTotal = 1;
 let hintsLeft = 0, shufflesLeft = 0, undosLeft = 0;
 let playing = false, paused = false, busy = false, won = false;
 let selected = null;         // {x, y}
+let mode = "campaign";       // "campaign" | "daily" | "zen"
+let curDailyDate = null;     // "YYYY-MM-DD" while playing the daily board
+let pairsThisBoard = 0;
 let hintPair = null, hintUntil = 0;
 let undoStack = [];          // {a, b, face, scoreBefore}
 let chain = 0, lastMatchAt = 0;
@@ -618,40 +820,100 @@ window.addEventListener("resize", resize);
 document.addEventListener("fullscreenchange", resize);
 
 /* ---------- level flow ---------- */
-function startLevel(n){
-  const gen = genBoard(n);
+function completedLevels(){ return Object.keys(save.stars).length; }
+function currentFacePool(){ return unlockedFacePool(totalStars()); }
+function todayStr(){ return dateStrOf(new Date()); }
+/* First board started on a new day claims the streak gift of hints. */
+function claimDailyGift(){
+  const g = nextStreakState(save, todayStr());
+  if (g > 0) persist();
+  return g;
+}
+function startBoard(gen, opts){
   if (!gen){ hudNote("…"); return; }
-  cfg = gen.cfg; curLevel = n;
+  mode = opts.mode;
+  if (opts.level) curLevel = opts.level;
+  curDailyDate = opts.dailyDate || null;
+  cfg = gen.cfg;
   board = gen.occ;
-  score = 0; chain = 0; lastMatchAt = 0;
-  timeTotal = Math.max(30, Math.round(board.size * cfg.timeLimit / cfg.tiles));
-  timeLeft = timeTotal;
+  score = 0; chain = 0; lastMatchAt = 0; pairsThisBoard = 0;
+  if (mode === "zen"){ timeTotal = 1; timeLeft = 1; } // untimed
+  else {
+    timeTotal = Math.max(30, Math.round(board.size * cfg.timeLimit / cfg.tiles));
+    timeLeft = timeTotal;
+  }
   hintsLeft = cfg.hints; shufflesLeft = cfg.shuffles; undosLeft = cfg.undos;
   selected = null; hintPair = null; undoStack = []; anim = null; floaters = [];
   playing = true; paused = false; busy = false; won = false;
-  setBackgroundForLevel(n);
+  const bgLevel = mode === "campaign" ? curLevel
+    : mode === "daily" ? (parseInt((curDailyDate || "2026-01-01").slice(8, 10), 10) || 1)
+    : (save.zen.boards % MAX_LEVEL) + 1;
+  setBackgroundForLevel(bgLevel);
   hideOverlays();
+  const gift = claimDailyGift();
   updateHud();
   if (cfg.blitz) hudNote(I18N[lang].blitz);
+  else if (gift > 0) hudNote(fmt(I18N[lang].streakGift, { d: save.streak, h: gift }));
   if (soundOn){ MUSIC.currentTime = 0; MUSIC.play().catch(()=>{}); }
+}
+function startLevel(n){
+  startBoard(genBoard(n, currentFacePool()), { mode: "campaign", level: n });
+}
+function startDaily(){
+  const ds = todayStr();
+  startBoard(genDailyBoard(ds, currentFacePool()), { mode: "daily", dailyDate: ds });
+}
+function startZen(){
+  if (!zenUnlocked(completedLevels())) return;
+  const seed = (Date.now() % 2147483647) ^ Math.imul(save.zen.boards + 1, 2654435761);
+  startBoard(genZenBoard(seed, currentFacePool()), { mode: "zen" });
+}
+function restartCurrent(){
+  if (mode === "daily") startDaily();
+  else if (mode === "zen") startZen();
+  else startLevel(curLevel);
 }
 function endLevel(win){
   playing = false; won = win;
   if (soundOn) MUSIC.pause();
   if (win){
-    const bonus = Math.ceil(timeLeft) * 5;
-    score += bonus;
-    const frac = timeLeft / timeTotal;
-    const stars = frac >= 0.38 ? 3 : frac >= 0.18 ? 2 : 1;
-    const prev = save.stars[curLevel] || 0;
-    if (stars > prev) save.stars[curLevel] = stars;
-    if (curLevel >= save.unlocked && save.unlocked < MAX_LEVEL) save.unlocked = curLevel + 1;
-    persist();
     playSfx("win", 880, .4, "triangle");
-    document.getElementById("winStars").innerHTML = starSpans(stars);
-    document.getElementById("winText").textContent = fmt(I18N[lang].winText, { s: score, b: bonus });
-    document.getElementById("nextBtn").style.display = curLevel >= MAX_LEVEL ? "none" : "";
     spawnConfetti();
+    const T = I18N[lang];
+    let title = T.winTitle, text = "";
+    document.getElementById("nextBtn").style.display = "none";
+    document.getElementById("zenNextBtn").style.display = "none";
+    if (mode === "zen"){
+      save.zen.boards++;
+      save.zen.totalPairs += pairsThisBoard;
+      persist();
+      title = T.zenWinTitle;
+      text = fmt(T.zenWinText, { p: pairsThisBoard, s: score });
+      document.getElementById("winStars").innerHTML = starSpans(3);
+      document.getElementById("zenNextBtn").textContent = T.nextZen;
+      document.getElementById("zenNextBtn").style.display = "";
+    } else if (mode === "daily"){
+      if (curDailyDate) save.dailyDone[curDailyDate] = true;
+      persist();
+      title = T.dailyWinTitle;
+      text = fmt(T.dailyWinText, { s: score });
+      document.getElementById("winStars").innerHTML = starSpans(3);
+    } else {
+      const bonus = Math.ceil(timeLeft) * 5;
+      score += bonus;
+      const frac = timeLeft / timeTotal;
+      const stars = frac >= 0.38 ? 3 : frac >= 0.18 ? 2 : 1;
+      const prev = save.stars[curLevel] || 0;
+      if (stars > prev) save.stars[curLevel] = stars;
+      if (curLevel >= save.unlocked && save.unlocked < MAX_LEVEL) save.unlocked = curLevel + 1;
+      save.hintBalance += 1; // +1 hint on every campaign level completion
+      persist();
+      document.getElementById("winStars").innerHTML = starSpans(stars);
+      text = fmt(T.winText, { s: score, b: bonus });
+      document.getElementById("nextBtn").style.display = curLevel >= MAX_LEVEL ? "none" : "";
+    }
+    document.querySelector("#winOverlay h2").textContent = title;
+    document.getElementById("winText").textContent = text;
     setTimeout(() => { if (won && document.getElementById("levelsOverlay").classList.contains("hidden")) showOverlay("winOverlay"); }, 950);
   } else {
     playSfx("lose", 220, .5, "sawtooth");
@@ -659,6 +921,7 @@ function endLevel(win){
     showOverlay("loseOverlay");
   }
   updateBestLine();
+  renderPanels();
 }
 function tilesLeft(){ return board.size; }
 function doShuffle(manual){
@@ -701,6 +964,10 @@ function tryMatch(a, b){
   lastMatchAt = now;
   const gained = 100 + Math.min(100, (chain - 1) * 20);
   score += gained;
+  pairsThisBoard++;
+  if (mode === "zen" && chain > save.zen.bestCombo){ save.zen.bestCombo = chain; persist(); }
+  const nb = newBadgesForChain(chain, save.badges);
+  if (nb.length){ nb.forEach(id => { save.badges[id] = true; }); persist(); }
   undoStack.push({ a: a, b: b, face: face, scoreBefore: scoreBefore });
   board.delete(K(a.x, a.y)); board.delete(K(b.x, b.y));
   anim = { a: a, b: b, face: face, path: path, t0: now };
@@ -881,7 +1148,7 @@ let lastNow = 0;
 function loop(now){
   const dt = Math.min(0.05, (now - lastNow) / 1000 || 0.016);
   lastNow = now;
-  if (playing && !paused && !won){
+  if (playing && !paused && !won && mode !== "zen"){
     timeLeft -= dt;
     if (timeLeft <= 0){
       timeLeft = 0;
@@ -900,20 +1167,23 @@ function fmtTime(s){
 }
 function updateHud(){
   if (!cfg) return;
-  document.getElementById("hudLevel").textContent = I18N[lang].level + " " + curLevel;
+  document.getElementById("hudLevel").textContent = mode === "daily" ? I18N[lang].daily
+    : mode === "zen" ? I18N[lang].zen
+    : I18N[lang].level + " " + curLevel;
   document.getElementById("hudScore").textContent = I18N[lang].score + ": " + score;
   const ht = document.getElementById("hudTime");
-  ht.textContent = I18N[lang].time + ": " + fmtTime(timeLeft);
-  ht.classList.toggle("hot", playing && timeLeft <= 20);
+  ht.textContent = mode === "zen" ? I18N[lang].time + ": ∞" : I18N[lang].time + ": " + fmtTime(timeLeft);
+  ht.classList.toggle("hot", playing && mode !== "zen" && timeLeft <= 20);
   document.getElementById("hudTiles").textContent = I18N[lang].tiles + ": " + tilesLeft();
   const fill = document.getElementById("timeFill");
   const pct = Math.max(0, Math.min(100, timeLeft / timeTotal * 100));
   fill.style.width = pct + "%";
   fill.classList.toggle("low", pct <= 22);
-  document.getElementById("hintCount").textContent = hintsLeft;
+  const hintAvail = mode === "campaign" ? save.hintBalance : hintsLeft;
+  document.getElementById("hintCount").textContent = hintAvail;
   document.getElementById("shuffleCount").textContent = shufflesLeft;
   document.getElementById("undoCount").textContent = undosLeft;
-  document.getElementById("hintBtn").disabled = !playing || hintsLeft <= 0;
+  document.getElementById("hintBtn").disabled = !playing || hintAvail <= 0;
   document.getElementById("shuffleBtn").disabled = !playing || shufflesLeft <= 0;
   document.getElementById("undoBtn").disabled = !playing || undosLeft <= 0 || !undoStack.length;
 }
@@ -943,6 +1213,86 @@ function buildLevelGrid(){
     grid.appendChild(b);
   }
   updateBestLine();
+  renderPanels();
+}
+
+/* ---------- retention panels (level-select screen) ---------- */
+function renderPanels(){
+  const T = I18N[lang];
+  const ds = todayStr();
+  document.getElementById("dailyBtn").textContent = T.daily + (save.dailyDone[ds] ? " ✓" : "");
+  document.getElementById("dailyLine").textContent = save.dailyDone[ds] ? T.dailyDoneToday : T.dailyTodo;
+  const done = completedLevels();
+  const un = zenUnlocked(done);
+  const zenBtn = document.getElementById("zenBtn");
+  zenBtn.textContent = un ? T.zen : T.zenLocked;
+  zenBtn.disabled = !un;
+  document.getElementById("zenLine").textContent = un
+    ? fmt(T.zenInfo, { n: save.zen.boards, c: save.zen.bestCombo, p: save.zen.totalPairs })
+    : fmt(T.zenLockedInfo, { n: Math.min(done, ZEN_UNLOCK_LEVELS) });
+  document.getElementById("streakLine").textContent = fmt(T.streakLine, { d: save.streak, h: save.hintBalance });
+  document.getElementById("giftNote").textContent =
+    (save.lastGiftDate === ds && save.lastGiftAmount > 0)
+      ? fmt(T.streakGift, { d: save.streak, h: save.lastGiftAmount }) : "";
+  buildCalendar();
+  buildSetsPanel();
+  buildBadgePanel();
+}
+function buildCalendar(){
+  const T = I18N[lang];
+  const now = new Date();
+  const y = now.getFullYear(), m = now.getMonth();
+  const locale = lang === "ar" ? "ar" : lang === "fr" ? "fr-FR" : "en-US";
+  const monthName = new Intl.DateTimeFormat(locale, { month: "long", year: "numeric" }).format(now);
+  document.getElementById("calTitle").textContent = fmt(T.calTitle, { m: monthName });
+  const grid = document.getElementById("calGrid");
+  grid.innerHTML = "";
+  T.calDays.split(" ").forEach(d => {
+    const s = document.createElement("span");
+    s.className = "cal-head"; s.textContent = d;
+    grid.appendChild(s);
+  });
+  const offset = (new Date(y, m, 1).getDay() + 6) % 7; // Monday-first
+  const daysInMonth = new Date(y, m + 1, 0).getDate();
+  const todayD = now.getDate();
+  for (let i = 0; i < offset; i++) grid.appendChild(document.createElement("span"));
+  for (let d = 1; d <= daysInMonth; d++){
+    const s = document.createElement("span");
+    s.textContent = d;
+    if (save.dailyDone[dateStrOf(new Date(y, m, d))]) s.classList.add("done");
+    if (d === todayD) s.classList.add("today");
+    if (d > todayD) s.classList.add("future");
+    grid.appendChild(s);
+  }
+}
+function buildSetsPanel(){
+  const T = I18N[lang];
+  const ts = totalStars();
+  const wrap = document.getElementById("setsList");
+  wrap.innerHTML = "";
+  TILE_SETS.forEach(set => {
+    const un = ts >= set.stars;
+    const row = document.createElement("div");
+    row.className = "set-row" + (un ? "" : " locked");
+    let imgs = "";
+    set.faces.forEach(f => { imgs += '<img src="' + TILE_IMGS[f].src + '" alt="">'; });
+    row.innerHTML = "<strong>" + T[set.key] + '</strong><span class="set-imgs">' + imgs + '</span><span class="note">'
+      + (un ? T.setUnlocked + " ✓" : fmt(T.setLocked, { s: set.stars })) + "</span>";
+    wrap.appendChild(row);
+  });
+}
+function buildBadgePanel(){
+  const T = I18N[lang];
+  const row = document.getElementById("badgeRow");
+  row.innerHTML = "";
+  COMBO_BADGES.forEach(b => {
+    const earned = !!save.badges[b.id];
+    const d = document.createElement("div");
+    d.className = "badge" + (earned ? "" : " locked");
+    d.innerHTML = '<img src="' + TILE_IMGS[b.face].src + '" alt=""><strong>' + T[b.label] + '</strong><span class="note">'
+      + (earned ? T.badgeEarned + " ✓" : fmt(T.badgeLocked, { n: b.need })) + "</span>";
+    row.appendChild(d);
+  });
 }
 
 /* ---------- input ---------- */
@@ -977,13 +1327,16 @@ function setLang(l){
   document.getElementById("playBtn").textContent = I18N[l].play + " · " + I18N[l].level + " " + save.unlocked;
   document.documentElement.lang = l;
   document.documentElement.dir = l === "ar" ? "rtl" : "ltr";
-  updateHud(); updateBestLine();
+  updateHud(); updateBestLine(); renderPanels();
 }
 document.querySelectorAll(".lang-btns button").forEach(b => b.addEventListener("click", () => setLang(b.dataset.lang)));
 document.getElementById("playBtn").addEventListener("click", () => startLevel(save.unlocked));
 document.getElementById("nextBtn").addEventListener("click", () => startLevel(Math.min(MAX_LEVEL, curLevel + 1)));
-document.getElementById("replayBtn").addEventListener("click", () => startLevel(curLevel));
-document.getElementById("retryBtn").addEventListener("click", () => startLevel(curLevel));
+document.getElementById("replayBtn").addEventListener("click", () => restartCurrent());
+document.getElementById("retryBtn").addEventListener("click", () => restartCurrent());
+document.getElementById("dailyBtn").addEventListener("click", () => startDaily());
+document.getElementById("zenBtn").addEventListener("click", () => startZen());
+document.getElementById("zenNextBtn").addEventListener("click", () => startZen());
 ["winLevelsBtn","loseLevelsBtn","pauseLevelsBtn","levelsBtn"].forEach(id => {
   document.getElementById(id).addEventListener("click", () => {
     playing = false; paused = false; if (soundOn) MUSIC.pause();
@@ -991,10 +1344,16 @@ document.getElementById("retryBtn").addEventListener("click", () => startLevel(c
   });
 });
 document.getElementById("hintBtn").addEventListener("click", () => {
-  if (!playing || paused || busy || hintsLeft <= 0) return;
+  if (!playing || paused || busy) return;
+  if (mode === "campaign" ? save.hintBalance <= 0 : hintsLeft <= 0) return;
   const mv = findMove(board, cfg.cols, cfg.rows);
   if (!mv) return;
-  hintsLeft--;
+  if (mode === "campaign"){
+    const nb = spendHint(save.hintBalance);
+    if (nb < 0) return;
+    save.hintBalance = nb;
+    persist();
+  } else hintsLeft--;
   hintPair = mv; hintUntil = performance.now() + 1800;
   playSfx("hint", 1320, .2, "sine");
   hudNote(I18N[lang].hintUsed);
@@ -1055,7 +1414,7 @@ document.getElementById("soundBtn").addEventListener("click", function(){
 
 /* ---------- boot ---------- */
 (function boot(){
-  const gen = genBoard(1);
+  const gen = genBoard(1, currentFacePool());
   cfg = gen.cfg; curLevel = 1;
   board = gen.occ;
   timeTotal = cfg.timeLimit; timeLeft = timeTotal;
