@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
 <title>Solitaire Royal — Free Klondike Solitaire Card Game Online, No Download | GoPlayNova</title>
 <meta name="description" content="Play Solitaire Royal free online — the classic Klondike solitaire card game with royal artwork. Draw 1 or Draw 3, standard and Vegas scoring, a seeded daily challenge, undo, hints and autocomplete. Free HTML5 card game, no download, no sign-up, on mobile and desktop.">
 <meta name="keywords" content="solitaire royal, klondike solitaire, free solitaire online, solitaire card game, play solitaire no download, classic solitaire, vegas solitaire, daily solitaire challenge, HTML5 card game">
@@ -47,16 +47,29 @@
   .lang-btns button{background:#18204a;color:#cfd6ff;border:1px solid #2a3565;border-radius:8px;padding:6px 12px;cursor:pointer;font-weight:700}
   .lang-btns button.active{background:linear-gradient(90deg,#8b5cf6,#22d3ee);color:#fff;border-color:transparent}
   .desc{color:#cfd6ff;line-height:1.7}
-  #stage{display:flex;flex-direction:column;border-radius:14px;overflow:hidden;background:#0b1026;border:1px solid #2a3565;width:min(97vw,900px,calc((100dvh - 270px) * 1.3125));min-width:min(97vw,300px);margin:auto}
-  .hud{display:flex;gap:8px;flex-wrap:wrap;align-items:center;justify-content:center;background:rgba(10,14,38,.97);padding:9px 10px;z-index:3}
-  .hud span{background:#18204a;border:1px solid #2a3565;border-radius:999px;padding:5px 12px;font-size:13px;font-weight:700;white-space:nowrap}
+  #stage{position:relative;display:flex;flex-direction:column;border-radius:14px;overflow:hidden;background:#0b1026;border:1px solid #2a3565;aspect-ratio:9/16;width:min(96vw,52.875dvh);max-width:100%;max-height:100dvh;margin:auto;padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left)}
+  .hud{flex:0 0 64px;height:64px;display:flex;flex-direction:column;justify-content:center;gap:2px;background:rgba(10,14,38,.97);padding:6px 8px;z-index:3;overflow:hidden}
+  .hud-pills{display:flex;gap:6px;flex-wrap:nowrap;align-items:center;justify-content:center;width:100%}
+  .hud span{background:#18204a;border:1px solid #2a3565;border-radius:999px;padding:4px 10px;font-size:12px;font-weight:700;white-space:nowrap;min-width:0;overflow:hidden;text-overflow:ellipsis}
   .hud span.hot{border-color:#ffd94d;color:#ffd94d}
-  .board{position:relative}
-  #game{display:block;width:100%;aspect-ratio:1050/800;touch-action:none}
-  #stage:fullscreen{width:100vw;height:100dvh;border-radius:0;border:0}
-  #stage:fullscreen .board{flex:1;display:flex;align-items:center;justify-content:center}
-  #stage:fullscreen #game{width:min(100vw,calc((100dvh - 60px) * 1.3125));height:min(calc(100vw * 0.7619),calc(100dvh - 60px))}
-  #hudNote{flex-basis:100%;text-align:center;min-height:18px;font-size:13px;font-weight:700;color:#ffd94d;line-height:18px}
+  .board{position:relative;flex:1;min-height:0;display:flex}
+  #game{display:block;flex:1;width:100%;height:100%;touch-action:none}
+  #stage:fullscreen{width:100vw;height:100dvh;max-height:none;aspect-ratio:auto;border-radius:0;border:0}
+  #hudNote{text-align:center;height:18px;font-size:13px;font-weight:700;color:#ffd94d;line-height:18px;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+  @media (max-width:640px) and (orientation:portrait){
+    .game-wrap{padding:0;min-height:0}
+    #stage{width:100vw;height:100dvh;max-height:none;aspect-ratio:auto;border-radius:0;border-left:0;border-right:0}
+  }
+  #splash{position:absolute;inset:0;z-index:60;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;background:#0b1026;cursor:pointer;animation:splashIn .45s ease both;transition:opacity .45s ease;padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left)}
+  #splash.hide{opacity:0;pointer-events:none}
+  #splash .splash-art{width:76%;max-width:400px;border-radius:16px;box-shadow:0 14px 44px rgba(0,0,0,.55);animation:splashZoom 2s ease both}
+  #splash .splash-title{font-size:clamp(24px,7vw,34px);font-weight:900;color:#fff;letter-spacing:.5px;text-shadow:0 3px 14px rgba(0,0,0,.65)}
+  #splash .splash-brand{display:flex;align-items:center;gap:8px;color:#cfd6ff;font-weight:800;font-size:15px}
+  #splash .splash-brand img{width:26px;height:26px}
+  @keyframes splashIn{from{opacity:0}to{opacity:1}}
+  @keyframes splashZoom{from{transform:scale(1.07)}to{transform:scale(1)}}
+  .overlay:not(.hidden){animation:panelIn .38s cubic-bezier(.2,1.4,.4,1) both}
+  @keyframes panelIn{from{transform:scale(.86);opacity:0}to{transform:scale(1);opacity:1}}
   .controls{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px;justify-content:center}
   .controls button{background:linear-gradient(90deg,#8b5cf6,#22d3ee);color:#fff;border:0;border-radius:10px;padding:11px 16px;font-weight:800;cursor:pointer}
   .controls button.ghost{background:#18204a;color:#fff;border:1px solid #2a3565}
@@ -111,11 +124,18 @@
   <p class="desc" data-i18n="long">Take your seat at the royal table for Solitaire Royal, a free Klondike solitaire card game you can play online — a full 52-card royal deck with hand-painted court portraits, an ornate golden card back and three elegant table themes. Build the seven columns down in alternating colours, stack the four foundations from Ace to King, and choose your style: Draw 1 or Draw 3, classic standard scoring or high-stakes Vegas. A seeded daily challenge deals the whole world the same cards every day, and your statistics, streaks and best times are saved in your browser — no download, no account, just press Play.</p>
 
   <div id="stage">
+    <div id="splash" role="presentation">
+      <img class="splash-art" src="../../assets/images/solitaire-royal/thumbnail.webp" alt="">
+      <div class="splash-title">Solitaire Royal</div>
+      <div class="splash-brand"><img src="../../assets/images/ui/logo.png" alt="">GoPlayNova</div>
+    </div>
     <div class="hud">
+      <div class="hud-pills">
       <span id="hudScore">Score: 0</span>
       <span id="hudTime">Time: 0:00</span>
       <span id="hudMoves">Moves: 0</span>
       <span id="hudMode">Draw 1 · Standard</span>
+      </div>
       <div id="hudNote" aria-live="polite"></div>
     </div>
     <div class="board">
@@ -488,7 +508,33 @@ function autoUnblock(st){
 
 const canvas = document.getElementById("game");
 const ctx = canvas.getContext("2d");
-const W = 1050, H = 800, CW = 120, CH = 181, MX = 27, COLW = 146, TOPY = 22, TABY = 247;
+let W = 1050, H = 800, CW = 120, CH = 181, MX = 27, COLW = 146, TOPY = 22, TABY = 247;
+let WFAN = 22, DFAN = 34, CRAD = 9, VS = 1, DPR = 1;
+/* Portrait layout: every metric derives from the actual frame size (7 columns
+   across the width), so the original 1050x800 design scales to any 9:16 stage. */
+function layout(){
+  MX = W * 27 / 1050;
+  CW = W * 120 / 1050;
+  COLW = W * 146 / 1050;
+  CH = CW * 181 / 120;
+  TOPY = Math.max(10, H * 22 / 800);
+  TABY = TOPY + CH + CH * 44 / 181;
+  WFAN = CW * 22 / 120;
+  DFAN = CH * 34 / 181;
+  CRAD = Math.max(4, Math.round(CW * 9 / 120));
+  VS = W / 1050;
+}
+function resize(){
+  const r = canvas.getBoundingClientRect();
+  DPR = Math.min(2, window.devicePixelRatio || 1);
+  W = Math.max(300, Math.floor(r.width));
+  H = Math.max(320, Math.floor(r.height));
+  canvas.width = W * DPR; canvas.height = H * DPR;
+  ctx.setTransform(DPR, 0, 0, DPR, 0, 0);
+  layout();
+}
+window.addEventListener("resize", resize);
+document.addEventListener("fullscreenchange", resize);
 const SAVE_KEY = "solitaireRoyalSaveV1";
 let save = { sound: true, draw: 1, scoring: "standard", theme: 0,
   stats: { games: 0, wins: 0, bestScore: 0, bestTime: 0, curStreak: 0, bestStreak: 0, vegasBank: 0,
@@ -722,6 +768,14 @@ function startAuto(){
 /* ---------- win card fountain ---------- */
 function startWinFx(){
   winFx = [];
+  // opening burst: a fountain of cards erupts from the foundations at once
+  for (let i = 0; i < 26; i++){
+    const bp = st.foundations.filter(p => p.length);
+    if (!bp.length) break;
+    const p0 = bp[Math.floor(Math.random() * bp.length)];
+    const fi0 = st.foundations.indexOf(p0);
+    winFx.push({ id: p0[p0.length - 1], x: MX + (3 + fi0) * COLW, y: TOPY, vx: (Math.random() * 2 - 1) * 6.5 * VS, vy: -(7 + Math.random() * 7) * VS, rot: 0, vr: (Math.random() * 2 - 1) * .16 });
+  }
   let n = 0;
   winFxTimer = setInterval(() => {
     const piles = st.foundations.filter(p => p.length);
@@ -729,7 +783,7 @@ function startWinFx(){
     const p = piles[Math.floor(Math.random() * piles.length)];
     const id = p[p.length - 1];
     const fi = st.foundations.indexOf(p);
-    winFx.push({ id: id, x: MX + (3 + fi) * COLW, y: TOPY, vx: (Math.random() * 2 - 1) * 3.4, vy: -(6 + Math.random() * 5), rot: 0, vr: (Math.random() * 2 - 1) * .12 });
+    winFx.push({ id: id, x: MX + (3 + fi) * COLW, y: TOPY, vx: (Math.random() * 2 - 1) * 3.4 * VS, vy: -(6 + Math.random() * 5) * VS, rot: 0, vr: (Math.random() * 2 - 1) * .12 });
   }, 130);
   setTimeout(stopWinFx, 9000);
 }
@@ -740,13 +794,13 @@ function colX(i){ return MX + i * COLW; }
 function colOffsets(col){
   let nD = 0, nU = 0;
   for (const id of col){ if (st.up[id]) nU++; else nD++; }
-  let upOff = 34, downOff = 15;
+  let upOff = Math.round(CH * 34 / 181), downOff = Math.round(CH * 15 / 181);
   const span = nD * downOff + Math.max(0, nU - 1) * upOff;
   const maxSpan = H - TABY - CH - 10;
   if (span > maxSpan && span > 0){
     const k = maxSpan / span;
-    upOff = Math.max(17, Math.floor(34 * k));
-    downOff = Math.max(9, Math.floor(15 * k));
+    upOff = Math.max(Math.round(CH * 17 / 181), Math.floor(upOff * k));
+    downOff = Math.max(Math.round(CH * 9 / 181), Math.floor(downOff * k));
   }
   return { upOff: upOff, downOff: downOff };
 }
@@ -769,7 +823,7 @@ const RANK_CH = "A23456789TJQK", SUIT_CH = ["♠", "♥", "♦", "♣"];
 function drawCard(x, y, id, up, alpha){
   ctx.save();
   if (alpha !== undefined) ctx.globalAlpha = alpha;
-  roundRectPath(x, y, CW, CH, 9);
+  roundRectPath(x, y, CW, CH, CRAD);
   ctx.clip();
   if (up && imgReady(DECK)){
     ctx.drawImage(DECK, rankOf(id) * 228, suitOf(id) * 344, 228, 344, x, y, CW, CH);
@@ -781,14 +835,14 @@ function drawCard(x, y, id, up, alpha){
     ctx.fillRect(x, y, CW, CH);
     if (up){
       ctx.fillStyle = isRed(id) ? "#b0102a" : "#181826";
-      ctx.font = "bold 30px Georgia, serif";
+      ctx.font = "bold " + Math.round(CH * 30 / 181) + "px Georgia, serif";
       ctx.textAlign = "center";
       ctx.fillText(RANK_CH[rankOf(id)] + SUIT_CH[suitOf(id)], x + CW / 2, y + CH / 2 + 10);
     }
   }
   ctx.restore();
   ctx.save();
-  roundRectPath(x, y, CW, CH, 9);
+  roundRectPath(x, y, CW, CH, CRAD);
   ctx.strokeStyle = "rgba(10,10,25,.45)";
   ctx.lineWidth = 1.5;
   ctx.stroke();
@@ -797,17 +851,17 @@ function drawCard(x, y, id, up, alpha){
 function drawGhost(x, y, id){
   if (id !== null && imgReady(DECK)){
     ctx.save(); ctx.globalAlpha = 0.28;
-    roundRectPath(x, y, CW, CH, 9); ctx.clip();
+    roundRectPath(x, y, CW, CH, CRAD); ctx.clip();
     ctx.drawImage(DECK, rankOf(id) * 228, suitOf(id) * 344, 228, 344, x, y, CW, CH);
     ctx.restore();
   } else if (imgReady(BACK)){
     ctx.save(); ctx.globalAlpha = 0.16;
-    roundRectPath(x, y, CW, CH, 9); ctx.clip();
+    roundRectPath(x, y, CW, CH, CRAD); ctx.clip();
     ctx.drawImage(BACK, x, y, CW, CH);
     ctx.restore();
   }
   ctx.save();
-  roundRectPath(x, y, CW, CH, 9);
+  roundRectPath(x, y, CW, CH, CRAD);
   ctx.strokeStyle = "rgba(255,217,77,.35)";
   ctx.setLineDash([6, 5]);
   ctx.lineWidth = 1.5;
@@ -845,14 +899,14 @@ function render(){
     drawGhost(colX(0), TOPY, null);
     ctx.save();
     ctx.fillStyle = "rgba(255,217,77,.85)";
-    ctx.font = "bold 44px Georgia, serif";
+    ctx.font = "bold " + Math.round(CH * 44 / 181) + "px Georgia, serif";
     ctx.textAlign = "center";
-    ctx.fillText("↻", colX(0) + CW / 2, TOPY + CH / 2 + 16);
+    ctx.fillText("↻", colX(0) + CW / 2, TOPY + CH / 2 + Math.round(CH * 16 / 181));
     ctx.restore();
   }
   // waste (fan of up to 3)
   const wShow = st.waste.slice(-3);
-  wShow.forEach((id, i) => drawCard(colX(1) + i * 22, TOPY, id, true));
+  wShow.forEach((id, i) => drawCard(colX(1) + i * WFAN, TOPY, id, true));
   if (!st.waste.length) drawGhost(colX(1), TOPY, null);
   // foundations
   for (let f = 0; f < 4; f++){
@@ -879,7 +933,7 @@ function render(){
       const i0 = p.length - selected.count;
       strokeGold(pos.x - 3, ys[i0] - 3, CW + 6, (ys[p.length - 1] + CH) - ys[i0] + 6, false);
     } else if (selected.pile === "waste"){
-      strokeGold(colX(1) + (Math.min(3, st.waste.length) - 1) * 22 - 3, TOPY - 3, CW + 6, CH + 6, false);
+      strokeGold(colX(1) + (Math.min(3, st.waste.length) - 1) * WFAN - 3, TOPY - 3, CW + 6, CH + 6, false);
     } else {
       strokeGold(pos.x - 3, pos.y - 3, CW + 6, CH + 6, false);
     }
@@ -892,7 +946,7 @@ function render(){
       const ys = colYs(sp);
       strokeGold(spos.x - 3, ys[sp.length - hintMv.count] - 3, CW + 6, CH + 6, true);
     } else if (hintMv.from.pile === "waste"){
-      strokeGold(colX(1) + (Math.min(3, st.waste.length) - 1) * 22 - 3, TOPY - 3, CW + 6, CH + 6, true);
+      strokeGold(colX(1) + (Math.min(3, st.waste.length) - 1) * WFAN - 3, TOPY - 3, CW + 6, CH + 6, true);
     } else strokeGold(spos.x - 3, spos.y - 3, CW + 6, CH + 6, true);
     const dpos = pilePos(hintMv.to);
     if (hintMv.to.pile === "tableau"){
@@ -907,19 +961,19 @@ function render(){
     const cards = src.slice(src.length - drag.count);
     ctx.save();
     ctx.shadowColor = "rgba(0,0,0,.5)"; ctx.shadowBlur = 18; ctx.shadowOffsetY = 6;
-    cards.forEach((id, i) => drawCard(drag.x, drag.y + i * 34, id, true));
+    cards.forEach((id, i) => drawCard(drag.x, drag.y + i * DFAN, id, true));
     ctx.restore();
   }
   // win fountain
   for (const f of winFx){
-    f.x += f.vx; f.y += f.vy; f.vy += 0.32; f.rot += f.vr;
+    f.x += f.vx; f.y += f.vy; f.vy += 0.32 * VS; f.rot += f.vr;
     if (f.y > H - CH - 4){ f.y = H - CH - 4; f.vy *= -0.62; f.vx *= 0.9; }
     ctx.save();
     ctx.translate(f.x + CW / 2, f.y + CH / 2);
     ctx.rotate(f.rot);
     ctx.translate(-CW / 2, -CH / 2);
     if (imgReady(DECK)){
-      roundRectPath(0, 0, CW, CH, 9); ctx.clip();
+      roundRectPath(0, 0, CW, CH, CRAD); ctx.clip();
       ctx.drawImage(DECK, rankOf(f.id) * 228, suitOf(f.id) * 344, 228, 344, 0, 0, CW, CH);
     }
     ctx.restore();
@@ -935,7 +989,7 @@ function toCanvas(e){
 function hitTest(x, y){
   if (x >= colX(0) && x <= colX(0) + CW && y >= TOPY && y <= TOPY + CH) return { zone: "stock" };
   const wFan = Math.min(3, st.waste.length);
-  if (wFan && x >= colX(1) && x <= colX(1) + (wFan - 1) * 22 + CW && y >= TOPY && y <= TOPY + CH) return { zone: "waste" };
+  if (wFan && x >= colX(1) && x <= colX(1) + (wFan - 1) * WFAN + CW && y >= TOPY && y <= TOPY + CH) return { zone: "waste" };
   for (let f = 0; f < 4; f++)
     if (x >= colX(3 + f) && x <= colX(3 + f) + CW && y >= TOPY && y <= TOPY + CH) return { zone: "foundation", index: f };
   for (let c = 0; c < 7; c++){
@@ -999,7 +1053,7 @@ canvas.addEventListener("pointerdown", e => {
       let y0 = base.y;
       if (s.from.pile === "tableau") y0 = colYs(p)[p.length - s.count];
       let x0 = base.x;
-      if (s.from.pile === "waste") x0 = colX(1) + (Math.min(3, st.waste.length) - 1) * 22;
+      if (s.from.pile === "waste") x0 = colX(1) + (Math.min(3, st.waste.length) - 1) * WFAN;
       drag = { from: s.from, count: s.count, dx: pos.x - x0, dy: pos.y - y0, x: x0, y: y0, active: false, picked: false };
     }
   }
@@ -1122,9 +1176,24 @@ document.getElementById("stdBtn").addEventListener("click", () => { if (save.sco
 document.getElementById("vegasBtn").addEventListener("click", () => { if (save.scoring !== "vegas"){ save.scoring = "vegas"; persist(); hudNote(I18N[lang].modeSet); updateStatsUI(); } });
 setInterval(() => { if (playing && started && !paused && !wonGame){ seconds++; updateHud(); } }, 1000);
 
+/* ---------- splash screen: brand moment, the game preloads behind it ---------- */
+(function(){
+  const sp = document.getElementById("splash");
+  if (!sp) return;
+  let hidden = false;
+  function hideSplash(){
+    if (hidden) return; hidden = true;
+    sp.classList.add("hide");
+    setTimeout(() => { sp.style.display = "none"; }, 500);
+  }
+  sp.addEventListener("pointerdown", hideSplash);
+  setTimeout(hideSplash, 1600);
+})();
+
 /* ---------- boot: a fresh deal sits behind the start overlay ---------- */
 gameDraw = save.draw; gameScoring = save.scoring;
 st = newDeal((Math.random() * 4294967296) >>> 0);
+resize();
 setLang("en");
 updateStatsUI();
 updateHud();

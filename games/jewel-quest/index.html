@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
 <title>Jewel Quest — Free Match-3 Game Online, No Download | GoPlayNova</title>
 <meta name="description" content="Play Jewel Quest free online — a match-3 puzzle game set in a jungle temple. Swap sparkling gems across 100 levels, forge line gems and color bombs, and crack ancient ice. Free HTML5 game, no download, no sign-up, on mobile and desktop.">
 <meta name="keywords" content="jewel quest, match 3 game, free match-3 game online, gem puzzle game, play jewel game no download, HTML5 puzzle game">
@@ -47,16 +47,33 @@
   .lang-btns button{background:#18204a;color:#cfd6ff;border:1px solid #2a3565;border-radius:8px;padding:6px 12px;cursor:pointer;font-weight:700}
   .lang-btns button.active{background:linear-gradient(90deg,#8b5cf6,#22d3ee);color:#fff;border-color:transparent}
   .desc{color:#cfd6ff;line-height:1.7}
-  #stage{display:flex;flex-direction:column;border-radius:14px;overflow:hidden;background:#0b1026;border:1px solid #2a3565;width:min(94vw,640px,calc(100dvh - 260px));min-width:min(94vw,280px);margin:auto}
-  .hud{display:flex;gap:8px;flex-wrap:wrap;align-items:center;justify-content:center;background:rgba(10,14,38,.97);padding:9px 10px;border-bottom:1px solid #2a3565;z-index:3}
-  .hud span{background:#18204a;border:1px solid #2a3565;border-radius:999px;padding:5px 12px;font-size:13px;font-weight:700;white-space:nowrap}
+  #stage{position:relative;display:flex;flex-direction:column;border-radius:14px;overflow:hidden;background:#0b1026;border:1px solid #2a3565;aspect-ratio:9/16;width:min(96vw,52.875dvh);max-width:100%;max-height:100dvh;margin:auto;padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left)}
+  .hud{flex:0 0 64px;height:64px;display:flex;flex-direction:column;justify-content:center;gap:2px;background:rgba(10,14,38,.97);padding:6px 8px;border-bottom:1px solid #2a3565;z-index:3;overflow:hidden}
+  .hud-pills{display:flex;gap:6px;flex-wrap:nowrap;align-items:center;justify-content:center;width:100%}
+  .hud span{background:#18204a;border:1px solid #2a3565;border-radius:999px;padding:4px 10px;font-size:12px;font-weight:700;white-space:nowrap;min-width:0;overflow:hidden;text-overflow:ellipsis}
   .hud span.hot{border-color:#ffd94d;color:#ffd94d}
-  .board{position:relative}
-  #game{display:block;width:100%;aspect-ratio:1/1;touch-action:none}
-  #stage:fullscreen{width:100vw;height:100dvh;border-radius:0;border:0}
-  #stage:fullscreen .board{flex:1;display:flex;align-items:center;justify-content:center}
-  #stage:fullscreen #game{width:min(100vw,calc(100dvh - 50px));height:min(100vw,calc(100dvh - 50px))}
-  #hudNote{flex-basis:100%;text-align:center;min-height:18px;font-size:13px;font-weight:700;color:#ffd94d;line-height:18px}
+  .board{position:relative;flex:1;min-height:0;display:flex}
+  #game{display:block;flex:1;width:100%;height:100%;touch-action:none}
+  #stage:fullscreen{width:100vw;height:100dvh;max-height:none;aspect-ratio:auto;border-radius:0;border:0}
+  #hudNote{text-align:center;height:18px;font-size:13px;font-weight:700;color:#ffd94d;line-height:18px;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+  @media (max-width:640px) and (orientation:portrait){
+    .game-wrap{padding:0;min-height:0}
+    #stage{width:100vw;height:100dvh;max-height:none;aspect-ratio:auto;border-radius:0;border-left:0;border-right:0}
+  }
+  #splash{position:absolute;inset:0;z-index:60;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;background:#0b1026;cursor:pointer;animation:splashIn .45s ease both;transition:opacity .45s ease;padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left)}
+  #splash.hide{opacity:0;pointer-events:none}
+  #splash .splash-art{width:76%;max-width:400px;border-radius:16px;box-shadow:0 14px 44px rgba(0,0,0,.55);animation:splashZoom 2s ease both}
+  #splash .splash-title{font-size:clamp(24px,7vw,34px);font-weight:900;color:#fff;letter-spacing:.5px;text-shadow:0 3px 14px rgba(0,0,0,.65)}
+  #splash .splash-brand{display:flex;align-items:center;gap:8px;color:#cfd6ff;font-weight:800;font-size:15px}
+  #splash .splash-brand img{width:26px;height:26px}
+  @keyframes splashIn{from{opacity:0}to{opacity:1}}
+  @keyframes splashZoom{from{transform:scale(1.07)}to{transform:scale(1)}}
+  .overlay:not(.hidden){animation:panelIn .38s cubic-bezier(.2,1.4,.4,1) both}
+  @keyframes panelIn{from{transform:scale(.86);opacity:0}to{transform:scale(1);opacity:1}}
+  .stars-big span{display:inline-block;animation:starBounce .7s cubic-bezier(.2,2.4,.4,1) both}
+  .stars-big span:nth-child(2){animation-delay:.16s}
+  .stars-big span:nth-child(3){animation-delay:.32s}
+  @keyframes starBounce{0%{transform:scale(0) rotate(-30deg);opacity:0}60%{transform:scale(1.45) rotate(8deg);opacity:1}100%{transform:scale(1) rotate(0deg);opacity:1}}
   .controls{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px;justify-content:center}
   .controls button{background:linear-gradient(90deg,#8b5cf6,#22d3ee);color:#fff;border:0;border-radius:10px;padding:11px 18px;font-weight:800;cursor:pointer}
   .controls button.ghost{background:#18204a;color:#fff;border:1px solid #2a3565}
@@ -110,11 +127,18 @@
   <p class="desc" data-i18n="long">Dive into a lush jungle temple and swap sparkling gems in Jewel Quest, a free match-3 game you can play online — an adventure with 100 levels. Match three or more jewels to score, line up four to forge a blazing line gem, and five to create a mighty color bomb. Chase score targets, collect rare gems and crack through ancient ice as the boards grow harder, the colors multiply and every move counts. Your stars and progress are saved in your browser — no download, no account, just press Play.</p>
 
   <div id="stage">
+    <div id="splash" role="presentation">
+      <img class="splash-art" src="../../assets/images/jewel-quest/thumbnail.webp" alt="">
+      <div class="splash-title">Jewel Quest</div>
+      <div class="splash-brand"><img src="../../assets/images/ui/logo.png" alt="">GoPlayNova</div>
+    </div>
     <div class="hud">
+      <div class="hud-pills">
       <span id="hudLevel">Level 1</span>
       <span id="hudScore">Score: 0</span>
       <span id="hudMoves">Moves: 0</span>
       <span id="hudGoal">Target: 0</span>
+      </div>
       <div id="hudNote" aria-live="polite"></div>
     </div>
     <div class="board">
@@ -322,8 +346,9 @@ function setBackgroundForLevel(n){
 }
 function drawCover(img){
   const iw = img.naturalWidth, ih = img.naturalHeight;
-  const s = Math.min(iw, ih);
-  ctx.drawImage(img, (iw - s) / 2, (ih - s) / 2, s, s, 0, 0, W, W);
+  const s = Math.max(W / iw, H / ih);
+  const dw = iw * s, dh = ih * s;
+  ctx.drawImage(img, (W - dw) / 2, (H - dh) / 2, dw, dh);
 }
 function drawBackground(now){
   const FADE = 650;
@@ -337,7 +362,7 @@ function drawBackground(now){
     }
   } else if (bgShown && imgReady(bgShown)) drawCover(bgShown);
   else if (bgPrev && imgReady(bgPrev)) drawCover(bgPrev);
-  else { ctx.fillStyle = "#12260f"; ctx.fillRect(0, 0, W, W); }
+  else { ctx.fillStyle = "#12260f"; ctx.fillRect(0, 0, W, H); }
 }
 const SFX = {};
 ["swap","match","cascade","win","lose","click"].forEach(n => { const a = new Audio(ASSET_BASE + "audio/jewel-quest/" + n + ".mp3"); a.preload = "auto"; SFX[n] = a; });
@@ -372,7 +397,7 @@ let playing = false, paused = false, busy = false, won = false, session = 0;
 let selected = null;      // {r,c}
 let hintPair = null, hintUntil = 0;
 let particles = [];
-let W = 640, CELL = 80, DPR = 1;
+let W = 640, H = 640, CELL = 80, DPR = 1, OX = 0, OY = 0;
 
 /* ---------- tiny tween system driven by the render loop ---------- */
 const tweens = [];
@@ -693,10 +718,11 @@ async function endTurnCheck(){
     persist();
     playSfx("win", 880, .4, "triangle");
     if (soundOn) MUSIC.pause();
-    document.getElementById("winStars").textContent = "★★★".slice(0, st) + "☆☆☆".slice(0, 3 - st);
+    document.getElementById("winStars").innerHTML = starSpans(st);
     document.getElementById("winText").textContent = fmt(I18N[lang].winText, { s: score, b: bonus });
     document.getElementById("nextBtn").style.display = curLevel >= MAX_LEVEL ? "none" : "";
-    showOverlay("winOverlay");
+    spawnConfetti();
+    setTimeout(() => { if (won && document.getElementById("levelsOverlay").classList.contains("hidden")) showOverlay("winOverlay"); }, 950);
     buildLevelGrid(); updateBestLine();
     return;
   }
@@ -851,8 +877,11 @@ function resize(){
   const r = canvas.getBoundingClientRect();
   DPR = Math.min(2, window.devicePixelRatio || 1);
   W = Math.max(280, Math.floor(r.width));
-  canvas.width = W * DPR; canvas.height = W * DPR;
-  CELL = W / COLS;
+  H = Math.max(280, Math.floor(r.height));
+  canvas.width = W * DPR; canvas.height = H * DPR;
+  const BS = Math.min(W, H);
+  CELL = BS / COLS;
+  OX = (W - BS) / 2; OY = (H - BS) / 2;
 }
 window.addEventListener("resize", resize);
 function rr(x, y, w, h, rad){
@@ -914,11 +943,13 @@ function drawGem(g, now){
 function draw(now){
   ctx.setTransform(DPR, 0, 0, DPR, 0, 0);
   drawBackground(now);
-  ctx.fillStyle = "rgba(6,10,26,.45)"; ctx.fillRect(0, 0, W, W);
+  ctx.fillStyle = "rgba(6,10,26,.45)"; ctx.fillRect(0, 0, W, H);
   if (now < boardFlashUntil){ // subtle shuffle flash, fades out — never an overlay
     ctx.fillStyle = "rgba(255,217,77," + (0.22 * (boardFlashUntil - now) / 450).toFixed(3) + ")";
-    ctx.fillRect(0, 0, W, W);
+    ctx.fillRect(0, 0, W, H);
   }
+  ctx.save();
+  ctx.translate(OX, OY);
   // cells
   for (let r = 0; r < ROWS; r++) for (let c = 0; c < COLS; c++){
     ctx.fillStyle = (r + c) % 2 ? "rgba(255,255,255,.055)" : "rgba(0,0,0,.14)";
@@ -969,6 +1000,8 @@ function draw(now){
     ctx.fillStyle = p.c; ctx.fill();
   }
   ctx.globalAlpha = 1;
+  ctx.restore();
+  drawConfetti();
 }
 function loop(now){
   stepTweens(now);
@@ -976,10 +1009,46 @@ function loop(now){
   requestAnimationFrame(loop);
 }
 
+/* ---------- win celebration: falling gem confetti (the game's own sprites) ---------- */
+function starSpans(n){
+  let s = "";
+  for (let i = 0; i < 3; i++) s += "<span>" + (i < n ? "★" : "☆") + "</span>";
+  return s;
+}
+let confetti = [];
+function spawnConfetti(){
+  const imgs = IMG.gems.filter(imgReady);
+  if (!imgs.length) return;
+  for (let i = 0; i < 70; i++){
+    confetti.push({ x: Math.random() * W, y: -30 - Math.random() * H * 0.35,
+      vx: (Math.random() * 2 - 1) * 26, vy: 55 + Math.random() * 105,
+      rot: Math.random() * Math.PI * 2, vr: (Math.random() * 2 - 1) * 3,
+      size: 16 + Math.random() * 22, img: imgs[i % imgs.length],
+      sway: Math.random() * Math.PI * 2, life: 4 + Math.random() });
+  }
+}
+function drawConfetti(){
+  const dt = 1 / 60;
+  for (let i = confetti.length - 1; i >= 0; i--){
+    const c = confetti[i];
+    c.life -= dt;
+    c.x += (c.vx + Math.sin(performance.now() / 300 + c.sway) * 22) * dt;
+    c.y += c.vy * dt; c.rot += c.vr * dt;
+    if (c.life <= 0 || c.y > H + 50){ confetti.splice(i, 1); continue; }
+    if (!imgReady(c.img)) continue;
+    ctx.save();
+    ctx.translate(c.x, c.y); ctx.rotate(c.rot);
+    ctx.globalAlpha = Math.min(1, c.life);
+    ctx.drawImage(c.img, -c.size / 2, -c.size / 2, c.size, c.size);
+    ctx.restore();
+  }
+  ctx.globalAlpha = 1;
+}
+
 /* ---------- input: click-click, tap, swipe ---------- */
 function cellFromEvent(e){
   const r = canvas.getBoundingClientRect();
-  const x = (e.clientX - r.left) * (W / r.width), y = (e.clientY - r.top) * (W / r.height);
+  const x = (e.clientX - r.left) * (W / r.width) - OX, y = (e.clientY - r.top) * (H / r.height) - OY;
   const c = Math.floor(x / CELL), rr2 = Math.floor(y / CELL);
   return inB(rr2, c) ? { r: rr2, c: c } : null;
 }
@@ -1078,6 +1147,20 @@ document.getElementById("soundBtn").addEventListener("click", function(){
   if (soundOn && playing && !paused) MUSIC.play().catch(()=>{});
   else MUSIC.pause();
 });
+
+/* ---------- splash screen: brand moment, the game preloads behind it ---------- */
+(function(){
+  const sp = document.getElementById("splash");
+  if (!sp) return;
+  let hidden = false;
+  function hideSplash(){
+    if (hidden) return; hidden = true;
+    sp.classList.add("hide");
+    setTimeout(() => { sp.style.display = "none"; }, 500);
+  }
+  sp.addEventListener("pointerdown", hideSplash);
+  setTimeout(hideSplash, 1600);
+})();
 
 /* ---------- boot ---------- */
 cfg = levelConfig(1); curLevel = 1;
