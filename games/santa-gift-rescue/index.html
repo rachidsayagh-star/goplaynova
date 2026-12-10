@@ -40,6 +40,11 @@
 }
 </script>
 <link rel="icon" href="../../assets/images/ui/favicon.png">
+<link rel="manifest" href="../../manifest.json">
+<meta name="theme-color" content="#0b1026">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <link rel="stylesheet" href="../../assets/css/style.css">
 <style>
   .game-wrap{max-width:1060px;margin:0 auto;padding:16px;display:flex;flex-direction:column;min-height:calc(100dvh - 130px)}
@@ -125,42 +130,28 @@
   .stats-box{background:#101736;border:1px solid #2a3565;border-radius:12px;padding:10px 18px;color:#cfd6ff;font-size:14px;line-height:1.75;max-width:520px}
   .stats-box b{color:#ffd94d}
 </style>
+<style id="play-shell-style">
+  /* Immersive play shell: pure game screen, no portal chrome above the stage */
+  .game-wrap{min-height:100dvh}
+  .hud{position:relative}
+  .hud-pills,.hud-row{padding-inline:60px}
+  .hud-corner{position:absolute;top:50%;transform:translateY(-50%);z-index:6;display:flex;align-items:center;justify-content:center;gap:4px;height:38px;min-width:38px;padding:0 9px;border-radius:999px;background:#18204a;border:1px solid #2a3565;color:#fff;font-weight:800;cursor:pointer;font-size:13px;line-height:1;font-family:inherit}
+  .hud-back{inset-inline-start:8px;font-size:26px;padding-bottom:4px}
+  .hud-lang{inset-inline-end:8px}
+  [dir="rtl"] .hud-back{transform:translateY(-50%) scaleX(-1)}
+  .hud-corner:active{transform:translateY(-50%) scale(.94)}
+  [dir="rtl"] .hud-back:active{transform:translateY(-50%) scaleX(-1) scale(.94)}
+  .game-info{max-width:760px;margin:26px auto 4px;padding:0 4px;text-align:start}
+  .game-info h1{font-size:26px;margin:0 0 8px;color:#fff}
+</style>
 </head>
 <body>
-<header class="site-header">
-  <div class="header-in">
-    <a class="brand" href="../../"><img src="../../assets/images/ui/logo.png" alt="GoPlayNova logo" width="38" height="38"><span class="logo">GoPlayNova</span></a>
-    <nav class="cat-nav" aria-label="Game categories">
-      <a href="../../#most-played">Most Played</a>
-      <a href="../../#puzzle">Puzzle</a>
-      <a href="../../#match-3">Match-3</a>
-      <a href="../../#mahjong">Mahjong</a>
-      <a href="../../#cards">Cards</a>
-      <a href="../../#racing">Racing</a>
-      <a href="../../#arcade">Arcade</a>
-      <a href="../../#sports">Sports</a>
-    </nav>
-    <nav class="langs" aria-label="Language">
-      <a href="../../">EN</a>
-      <a href="../../ar/">عربي</a>
-      <a href="../../fr/">FR</a>
-    </nav>
-  </div>
-</header>
 <div class="game-wrap">
-  <a class="back" href="../../" data-i18n="back">← All games</a>
-  <div class="game-head">
-    <h1 style="margin:8px 0">Santa Gift Rescue</h1>
-    <div class="lang-btns">
-      <button data-lang="en" class="active">EN</button>
-      <button data-lang="ar">عربي</button>
-      <button data-lang="fr">FR</button>
-    </div>
-  </div>
-  <p class="desc" data-i18n="long">Santa's gifts are trapped behind golden pins — and so are pools of lava, drifts of snow and one very sneaky gift thief. Santa Gift Rescue is a free pull-the-pin puzzle game you can play online: study each chamber, pull the pins in the right order, and let gravity do the rest. Drop the gifts safely into Santa's hands, cool bubbling lava with snow and water, crush the thief with a well-timed boulder — or keep him locked away. Sixty handcrafted levels, daily gifts, an advent calendar, star chests and unlockable Santa hats, all saved in your browser — no download, no account, just press Play.</p>
 
   <div id="stage">
     <div class="hud">
+      <button id="backBtn" class="hud-corner hud-back" type="button" aria-label="Back to all games">&#8249;</button>
+      <button id="langBtn" class="hud-corner hud-lang" type="button" aria-label="Switch language">&#127760; EN</button>
       <div class="hud-row">
         <span id="hudLevel">Level 1</span>
         <span id="hudGifts">🎁 0/3</span>
@@ -272,6 +263,10 @@
     <button id="soundBtn" class="ghost">🔊 <span data-i18n="soundOn">Sound: on</span></button>
   </div>
   <p class="note" data-i18n="how">How to play: tap or click a golden pin to pull it out, then watch gravity work. Every gift must reach Santa — he collects any gift that lands next to him. Lava burns gifts and must never touch Santa: cool it first with snow or water, which turn lava into harmless steam. The gift thief must never reach Santa either — keep his pin closed, drop him in a pit, or crush him with a boulder. Finish with pins to spare to earn 3 stars. Stuck? Spend a hint to see the next right pin, or put a pin back to undo your last pull.</p>
+  <section class="game-info">
+    <h1 style="margin:8px 0">Santa Gift Rescue</h1>
+    <p class="desc" data-i18n="long">Santa's gifts are trapped behind golden pins — and so are pools of lava, drifts of snow and one very sneaky gift thief. Santa Gift Rescue is a free pull-the-pin puzzle game you can play online: study each chamber, pull the pins in the right order, and let gravity do the rest. Drop the gifts safely into Santa's hands, cool bubbling lava with snow and water, crush the thief with a well-timed boulder — or keep him locked away. Sixty handcrafted levels, daily gifts, an advent calendar, star chests and unlockable Santa hats, all saved in your browser — no download, no account, just press Play.</p>
+  </section>
 </div>
 <footer class="site-footer">
   <div class="footer-in">
@@ -1276,6 +1271,52 @@ showOverlay('startOverlay');
   };
   sp.addEventListener('pointerdown', dismiss);
   setTimeout(dismiss, 1900);
+})();
+</script>
+<script>
+/* GoPlayNova immersive play shell: in-game back button, language cycle,
+   fullscreen-on-Play. Uses each game's existing i18n (setLang/lang). */
+(function(){
+  "use strict";
+  var LANGS = ["en", "ar", "fr"];
+  var HOMES = { en: "../../index.html", ar: "../../ar/index.html", fr: "../../fr/index.html" };
+  function curLang(){
+    try { if (typeof lang === "string" && LANGS.indexOf(lang) >= 0) return lang; } catch (e) {}
+    var l = document.documentElement.lang || "en";
+    return LANGS.indexOf(l) >= 0 ? l : "en";
+  }
+  var backBtn = document.getElementById("backBtn");
+  var langBtn = document.getElementById("langBtn");
+  function syncLangBtn(){ if (langBtn) langBtn.textContent = "\uD83C\uDF10 " + curLang().toUpperCase(); }
+  if (backBtn) backBtn.addEventListener("click", function(){
+    var url = HOMES[curLang()];
+    var done = false;
+    function go(){ if (!done) { done = true; window.location.href = url; } }
+    if (document.fullscreenElement && document.exitFullscreen) {
+      try { document.exitFullscreen(); } catch (e) {}
+      setTimeout(go, 250);
+    } else { go(); }
+  });
+  if (langBtn) langBtn.addEventListener("click", function(){
+    var next = LANGS[(LANGS.indexOf(curLang()) + 1) % LANGS.length];
+    if (typeof setLang === "function") setLang(next);
+    syncLangBtn();
+  });
+  syncLangBtn();
+  function enterFullscreen(){
+    if (document.fullscreenElement) return;
+    var st = document.getElementById("stage") || document.documentElement;
+    try {
+      if (st.requestFullscreen) {
+        var p = st.requestFullscreen();
+        if (p && p.catch) p.catch(function(){});
+      }
+    } catch (e) {}
+  }
+  ["playBtn", "playDailyBtn", "nextBtn", "retryBtn", "replayBtn", "dailyBtn", "zenBtn", "zenNextBtn"].forEach(function(id){
+    var el = document.getElementById(id);
+    if (el) el.addEventListener("click", enterFullscreen);
+  });
 })();
 </script>
 </body>
