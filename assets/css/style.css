@@ -1,0 +1,10 @@
+body{font-family:system-ui,Arial,sans-serif;margin:0;background:#0b1026;color:#f2f4ff}
+header{display:flex;justify-content:space-between;align-items:center;padding:14px 20px;background:#131a3a}
+.logo{font-weight:800;font-size:22px;color:#ffd94d}
+.langs a{color:#cfd6ff;text-decoration:none}
+.langs a.active{color:#ffd94d;font-weight:700}
+main{max-width:1000px;margin:0 auto;padding:24px 16px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:16px}
+.card{background:#18204a;border-radius:14px;padding:18px}
+.play-btn{display:inline-block;background:#ffd94d;color:#111;padding:10px 22px;border-radius:10px;text-decoration:none;font-weight:700}
+footer{text-align:center;padding:20px;color:#9aa3d0}
