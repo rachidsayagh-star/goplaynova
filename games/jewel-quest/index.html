@@ -13,21 +13,21 @@
 <meta property="og:title" content="Jewel Quest — Free Match-3 Game Online, No Download | GoPlayNova">
 <meta property="og:description" content="Play Jewel Quest free online — a match-3 puzzle game set in a jungle temple. Swap sparkling gems across 100 levels, forge line gems and color bombs, and crack ancient ice. No download, no sign-up.">
 <meta property="og:url" content="https://rachidsayagh-star.github.io/goplaynova/games/jewel-quest/">
-<meta property="og:image" content="https://rachidsayagh-star.github.io/goplaynova/assets/images/jewel-quest/thumbnail.jpg">
+<meta property="og:image" content="https://rachidsayagh-star.github.io/goplaynova/assets/images/jewel-quest/thumbnail.webp">
 <meta property="og:locale" content="en_US">
 <meta property="og:locale:alternate" content="ar_AR">
 <meta property="og:locale:alternate" content="fr_FR">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Jewel Quest — Free Match-3 Game Online, No Download | GoPlayNova">
 <meta name="twitter:description" content="Play Jewel Quest free online — a match-3 puzzle game set in a jungle temple. 100 levels, line gems, color bombs and ice to crack. No download, no sign-up.">
-<meta name="twitter:image" content="https://rachidsayagh-star.github.io/goplaynova/assets/images/jewel-quest/thumbnail.jpg">
+<meta name="twitter:image" content="https://rachidsayagh-star.github.io/goplaynova/assets/images/jewel-quest/thumbnail.webp">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "VideoGame",
   "name": "Jewel Quest",
   "url": "https://rachidsayagh-star.github.io/goplaynova/games/jewel-quest/",
-  "image": "https://rachidsayagh-star.github.io/goplaynova/assets/images/jewel-quest/thumbnail.jpg",
+  "image": "https://rachidsayagh-star.github.io/goplaynova/assets/images/jewel-quest/thumbnail.webp",
   "description": "Jewel Quest is a free match-3 puzzle game online: swap sparkling gems in a jungle temple across 100 levels, forge line gems and color bombs, and crack ancient ice. No download, no sign-up.",
   "genre": ["Match-3", "Puzzle"],
   "gamePlatform": ["Web browser", "Mobile", "Desktop"],
@@ -214,7 +214,7 @@
 <script>
 "use strict";
 /* Jewel Quest v1 — original match-3 code. Real media in assets/images/jewel-quest/
-   (7 generated gem sprites, 20 rotating cartoon backgrounds bg-01..bg-20.jpg,
+   (7 generated gem sprites, 20 rotating cartoon backgrounds bg-01..bg-20.webp,
    one per 5 levels) and assets/audio/jewel-quest/ MP3s.
    Canvas shapes remain only as a fallback if an image fails to load. */
 const I18N = {
@@ -308,7 +308,7 @@ const BG_COUNT = 20;
 const BG_IMGS = [];
 function bgIndexForLevel(n){ return Math.min(BG_COUNT, Math.floor((n - 1) / 5) + 1); }
 function bgImage(idx){
-  if (!BG_IMGS[idx]) BG_IMGS[idx] = loadImg("images/jewel-quest/bg-" + String(idx).padStart(2, "0") + ".jpg");
+  if (!BG_IMGS[idx]) BG_IMGS[idx] = loadImg("images/jewel-quest/bg-" + String(idx).padStart(2, "0") + ".webp");
   return BG_IMGS[idx];
 }
 let bgShown = null, bgPrev = null, bgFadeStart = 0;

@@ -13,21 +13,21 @@
 <meta property="og:title" content="Bubble Pop Kingdom — Free Bubble Shooter Game Online, No Download | GoPlayNova">
 <meta property="og:description" content="Play Bubble Pop Kingdom free online — a colorful bubble shooter with 120 levels. Aim, shoot and pop matching bubbles, rescue golden stars and crack the ice. No download, no sign-up.">
 <meta property="og:url" content="https://rachidsayagh-star.github.io/goplaynova/games/bubble-pop-kingdom/">
-<meta property="og:image" content="https://rachidsayagh-star.github.io/goplaynova/assets/images/bubble-pop-kingdom/thumbnail.jpg">
+<meta property="og:image" content="https://rachidsayagh-star.github.io/goplaynova/assets/images/bubble-pop-kingdom/thumbnail.webp">
 <meta property="og:locale" content="en_US">
 <meta property="og:locale:alternate" content="ar_AR">
 <meta property="og:locale:alternate" content="fr_FR">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Bubble Pop Kingdom — Free Bubble Shooter Game Online, No Download | GoPlayNova">
 <meta name="twitter:description" content="Play Bubble Pop Kingdom free online — a colorful bubble shooter with 120 levels. Aim, shoot and pop matching bubbles. No download, no sign-up.">
-<meta name="twitter:image" content="https://rachidsayagh-star.github.io/goplaynova/assets/images/bubble-pop-kingdom/thumbnail.jpg">
+<meta name="twitter:image" content="https://rachidsayagh-star.github.io/goplaynova/assets/images/bubble-pop-kingdom/thumbnail.webp">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "VideoGame",
   "name": "Bubble Pop Kingdom",
   "url": "https://rachidsayagh-star.github.io/goplaynova/games/bubble-pop-kingdom/",
-  "image": "https://rachidsayagh-star.github.io/goplaynova/assets/images/bubble-pop-kingdom/thumbnail.jpg",
+  "image": "https://rachidsayagh-star.github.io/goplaynova/assets/images/bubble-pop-kingdom/thumbnail.webp",
   "description": "Bubble Pop Kingdom is a free bubble shooter game online: aim and shoot colorful bubbles across 120 levels, pop 3 or more of a color, rescue golden stars, crack ice and smash stone blockers. No download, no sign-up.",
   "genre": ["Bubble Shooter", "Puzzle"],
   "gamePlatform": ["Web browser", "Mobile", "Desktop"],
@@ -325,7 +325,7 @@ const BG_COUNT = 6;
 const BG_IMGS = [];
 function bgIndexForLevel(n){ return Math.min(BG_COUNT, Math.floor((n - 1) / 20) + 1); }
 function bgImage(idx){
-  if (!BG_IMGS[idx]) BG_IMGS[idx] = loadImg("images/bubble-pop-kingdom/bg-" + String(idx).padStart(2, "0") + ".jpg");
+  if (!BG_IMGS[idx]) BG_IMGS[idx] = loadImg("images/bubble-pop-kingdom/bg-" + String(idx).padStart(2, "0") + ".webp");
   return BG_IMGS[idx];
 }
 let bgShown = null, bgPrev = null, bgFadeStart = 0;
