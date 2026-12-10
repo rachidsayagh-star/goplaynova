@@ -1,0 +1,942 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>Jewel Quest — Play Free Online | GoPlayNova</title>
+<meta name="description" content="Jewel Quest: swap sparkling gems in a jungle temple. Match-3 adventure with 100 levels, line gems, color bombs and ice to crack. Free HTML5 game, no download, on mobile and desktop.">
+<link rel="icon" href="../../assets/images/ui/favicon.png">
+<link rel="stylesheet" href="../../assets/css/style.css">
+<style>
+  .game-wrap{max-width:1000px;margin:0 auto;padding:16px}
+  .game-head{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+  .lang-btns button{background:#18204a;color:#cfd6ff;border:1px solid #2a3565;border-radius:8px;padding:6px 12px;cursor:pointer;font-weight:700}
+  .lang-btns button.active{background:#ffd94d;color:#111;border-color:#ffd94d}
+  .desc{color:#cfd6ff;line-height:1.7}
+  #stage{position:relative;border-radius:14px;overflow:hidden;background:#0b1026;border:1px solid #2a3565;margin-top:14px;max-width:640px;margin-left:auto;margin-right:auto}
+  #game{display:block;width:100%;aspect-ratio:1/1;touch-action:none}
+  .hud{position:absolute;top:10px;left:10px;right:10px;display:flex;gap:8px;flex-wrap:wrap;pointer-events:none;z-index:3}
+  .hud span{background:rgba(10,14,38,.88);border:1px solid #2a3565;border-radius:999px;padding:5px 12px;font-size:13px;font-weight:700}
+  .hud span.hot{border-color:#ffd94d;color:#ffd94d}
+  #toast{position:absolute;left:50%;top:52px;transform:translateX(-50%);background:rgba(10,14,38,.92);border:1px solid #ffd94d;color:#ffd94d;border-radius:999px;padding:6px 16px;font-weight:800;font-size:14px;opacity:0;transition:opacity .25s;pointer-events:none;z-index:4;white-space:nowrap}
+  #toast.show{opacity:1}
+  .controls{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px;justify-content:center}
+  .controls button{background:#ffd94d;color:#111;border:0;border-radius:10px;padding:11px 18px;font-weight:800;cursor:pointer}
+  .controls button.ghost{background:#18204a;color:#fff;border:1px solid #2a3565}
+  .overlay{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;background:rgba(7,10,28,.86);text-align:center;padding:20px;z-index:5;overflow:auto}
+  .overlay.hidden{display:none}
+  .overlay h2{margin:0;color:#ffd94d}
+  .overlay p{margin:0;color:#cfd6ff;max-width:520px;line-height:1.6}
+  .overlay .big-btn{background:#ffd94d;color:#111;border:0;border-radius:10px;padding:12px 26px;font-weight:800;cursor:pointer;font-size:16px}
+  .overlay .ghost-btn{background:#18204a;color:#fff;border:1px solid #2a3565;border-radius:10px;padding:11px 20px;font-weight:700;cursor:pointer}
+  .stars-big{font-size:38px;letter-spacing:6px;color:#ffd94d;text-shadow:0 2px 10px rgba(0,0,0,.6)}
+  .lvl-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(52px,1fr));gap:8px;width:100%;max-width:560px;max-height:46vh;overflow:auto;padding:4px}
+  .lvl-grid button{background:#18204a;color:#fff;border:1px solid #2a3565;border-radius:10px;padding:7px 2px 5px;cursor:pointer;font-weight:800;font-size:14px;line-height:1.25}
+  .lvl-grid button small{display:block;font-size:10px;color:#ffd94d;letter-spacing:1px}
+  .lvl-grid button.cur{border-color:#ffd94d;box-shadow:0 0 0 1px #ffd94d}
+  .lvl-grid button.locked{opacity:.45;cursor:default}
+  .note{color:#9aa3d0;font-size:13px;line-height:1.6}
+  a.back{color:#ffd94d}
+</style>
+</head>
+<body>
+<header>
+  <div class="logo">GoPlayNova</div>
+  <nav class="langs"><a href="../../">EN</a> | <a href="../../ar/">عربي</a> | <a href="../../fr/">FR</a></nav>
+</header>
+<div class="game-wrap">
+  <a class="back" href="../../" data-i18n="back">← All games</a>
+  <div class="game-head">
+    <h1 style="margin:8px 0">Jewel Quest</h1>
+    <div class="lang-btns">
+      <button data-lang="en" class="active">EN</button>
+      <button data-lang="ar">عربي</button>
+      <button data-lang="fr">FR</button>
+    </div>
+  </div>
+  <p class="desc" data-i18n="long">Dive into a lush jungle temple and swap sparkling gems in Jewel Quest, a match-3 adventure with 100 levels. Match three or more jewels to score, line up four to forge a blazing line gem, and five to create a mighty color bomb. Chase score targets, collect rare gems and crack through ancient ice as the boards grow harder, the colors multiply and every move counts. Your stars and progress are saved in your browser — no download, no account, just press Play.</p>
+
+  <div id="stage">
+    <canvas id="game" width="640" height="640"></canvas>
+    <div class="hud">
+      <span id="hudLevel">Level 1</span>
+      <span id="hudScore">Score: 0</span>
+      <span id="hudMoves">Moves: 0</span>
+      <span id="hudGoal">Target: 0</span>
+    </div>
+    <div id="toast"></div>
+
+    <div class="overlay" id="levelsOverlay">
+      <h2 data-i18n="startTitle">Ready to play Jewel Quest?</h2>
+      <p data-i18n="startText">Swap neighbouring gems to match 3 or more. Match 4 for a line gem, 5 for a color bomb. Reach the goal before your moves run out!</p>
+      <button class="big-btn" id="playBtn" data-i18n="play">▶ Play</button>
+      <div class="lvl-grid" id="lvlGrid"></div>
+      <p class="note" id="bestLine"></p>
+    </div>
+
+    <div class="overlay hidden" id="winOverlay">
+      <h2 data-i18n="winTitle">Level complete!</h2>
+      <div class="stars-big" id="winStars">★☆☆</div>
+      <p id="winText"></p>
+      <div style="display:flex;gap:10px;flex-wrap:wrap;justify-content:center">
+        <button class="big-btn" id="nextBtn" data-i18n="next">Next level ▶</button>
+        <button class="ghost-btn" id="replayBtn" data-i18n="again">↻ Replay</button>
+        <button class="ghost-btn" id="winLevelsBtn" data-i18n="levelsBtn">Levels</button>
+      </div>
+    </div>
+
+    <div class="overlay hidden" id="loseOverlay">
+      <h2 data-i18n="loseTitle">Out of moves!</h2>
+      <p id="loseText"></p>
+      <div style="display:flex;gap:10px;flex-wrap:wrap;justify-content:center">
+        <button class="big-btn" id="retryBtn" data-i18n="again2">↻ Try again</button>
+        <button class="ghost-btn" id="loseLevelsBtn" data-i18n="levelsBtn">Levels</button>
+      </div>
+    </div>
+
+    <div class="overlay hidden" id="pauseOverlay">
+      <h2 data-i18n="pauseTitle">Paused</h2>
+      <div style="display:flex;gap:10px;flex-wrap:wrap;justify-content:center">
+        <button class="big-btn" id="resumeBtn" data-i18n="resume">▶ Resume</button>
+        <button class="ghost-btn" id="pauseLevelsBtn" data-i18n="levelsBtn">Levels</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="controls">
+    <button id="hintBtn">💡 <span data-i18n="hint">Hint</span></button>
+    <button id="pauseBtn" class="ghost">⏸ <span data-i18n="pause">Pause</span></button>
+    <button id="levelsBtn" class="ghost">▦ <span data-i18n="levelsBtn">Levels</span></button>
+    <button id="fullBtn" class="ghost">⛶ <span data-i18n="full">Full screen</span></button>
+    <button id="soundBtn" class="ghost">🔊 <span data-i18n="soundOn">Sound: on</span></button>
+  </div>
+  <p class="note" data-i18n="how">How to play: click or tap two neighbouring gems — or swipe — to swap them. Match 3+ of a colour to clear them. Match 4 for a line gem, 5 for a color bomb; double-tap a special gem to fire it. Reach the level goal before your moves run out. Break ice by matching on it, and use the Hint button when you are stuck.</p>
+</div>
+<footer>© GoPlayNova</footer>
+
+<script>
+"use strict";
+/* Jewel Quest v1 — original match-3 code. Real media in assets/images/jewel-quest/
+   (7 generated gem sprites, temple background) and assets/audio/jewel-quest/ MP3s.
+   Canvas shapes remain only as a fallback if an image fails to load. */
+const I18N = {
+  en: { back:"← All games",
+    long:"Dive into a lush jungle temple and swap sparkling gems in Jewel Quest, a match-3 adventure with 100 levels. Match three or more jewels to score, line up four to forge a blazing line gem, and five to create a mighty color bomb. Chase score targets, collect rare gems and crack through ancient ice as the boards grow harder, the colors multiply and every move counts. Your stars and progress are saved in your browser — no download, no account, just press Play.",
+    startTitle:"Ready to play Jewel Quest?", startText:"Swap neighbouring gems to match 3 or more. Match 4 for a line gem, 5 for a color bomb. Reach the goal before your moves run out!",
+    play:"▶ Play", winTitle:"Level complete!", loseTitle:"Out of moves!", pauseTitle:"Paused", resume:"▶ Resume",
+    next:"Next level ▶", again:"↻ Replay", again2:"↻ Try again", levelsBtn:"Levels", hint:"Hint", pause:"Pause", full:"Full screen",
+    soundOn:"Sound: on", soundOff:"Sound: off",
+    how:"How to play: click or tap two neighbouring gems — or swipe — to swap them. Match 3+ of a colour to clear them. Match 4 for a line gem, 5 for a color bomb; double-tap a special gem to fire it. Reach the level goal before your moves run out. Break ice by matching on it, and use the Hint button when you are stuck.",
+    level:"Level", score:"Score", moves:"Moves", goalScore:"Target", goalCollect:"Collect", goalIce:"Break ice",
+    winText:"Score: {s} · Move bonus: +{b}", loseText:"So close! Score: {s}. The temple jewels are still waiting…",
+    shuffling:"No moves left — shuffling!", combo:"Combo ×{n}!", bestLine:"Levels completed: {n} / 100 · Total stars: {s} / 300",
+    goalDone:"Goal reached!" },
+  ar: { back:"← كل الألعاب",
+    long:"غوص في معبد قديم وسط الغابة وبدّل الجواهر اللامعة في Jewel Quest، مغامرة مطابقة فيها 100 مستوى. جمع ثلاثة جواهر ولا أكثر باش تربح النقاط، وصفّي ربعة باش تصايب جوهرة خطية متفجرة، وخمسة باش تصايب قنبلة الألوان القوية. تبع أهداف النقاط، جمع الجواهر النادرة وكسّر الجليد القديم ونت كتتقدم: اللوحات كتصعاب، الألوان كتكثار، وكل حركة عندها قيمتها. النجوم والتقدم ديالك كيتحفظو في المتصفح ديالك — بلا تحميل وبلا حساب، غير ورّك على Play.",
+    startTitle:"واجد تلعب Jewel Quest؟", startText:"بدّل الجواهر المتجاورة باش تجمع 3 ولا أكثر. ربعة كيعطيوك جوهرة خطية، وخمسة قنبلة ألوان. وصل للهدف قبل ما يساليو الحركات!",
+    play:"▶ العب", winTitle:"كملتي المستوى!", loseTitle:"ساليو الحركات!", pauseTitle:"موقف", resume:"▶ كمّل",
+    next:"المستوى الجاي ▶", again:"↻ عاود", again2:"↻ حاول عاود", levelsBtn:"المستويات", hint:"تلميح", pause:"توقيف", full:"ملء الشاشة",
+    soundOn:"الصوت: خدام", soundOff:"الصوت: ساكت",
+    how:"كيفاش تلعب: ورّك ولا لمس جوج جواهر متجاورين — ولا زلّق بصبعك — باش تبدلهم. جمع 3 جواهر من نفس اللون ولا أكثر باش تمسحهم. ربعة كيعطيوك جوهرة خطية، وخمسة كيعطيوك قنبلة الألوان؛ ورّك جوج مرات على جوهرة خاصة باش تطلقها. وصل لهدف المستوى قبل ما يساليو الحركات. كسّر الجليد بالمطابقة فوقو، واستعمل زر التلميح ملي تعلق.",
+    level:"المستوى", score:"النقاط", moves:"الحركات", goalScore:"الهدف", goalCollect:"اجمع", goalIce:"كسّر الجليد",
+    winText:"النقاط: {s} · مكافأة الحركات: +{b}", loseText:"قربتي! النقاط: {s}. جواهر المعبد باقية كتسنى…",
+    shuffling:"ما بقات حتى حركة — كنخلط!", combo:"كومبو ×{n}!", bestLine:"المستويات المكملة: {n} / 100 · مجموع النجوم: {s} / 300",
+    goalDone:"وصلتي للهدف!" },
+  fr: { back:"← Tous les jeux",
+    long:"Plongez dans un temple ancien au cœur de la jungle et échangez des gemmes étincelantes dans Jewel Quest, une aventure match-3 de 100 niveaux. Alignez trois gemmes ou plus pour marquer des points, quatre pour forger une gemme ligne explosive, et cinq pour créer une puissante bombe de couleur. Atteignez les objectifs de score, collectionnez les gemmes rares et brisez la glace ancienne pendant que les plateaux se durcissent, que les couleurs se multiplient et que chaque coup compte. Vos étoiles et votre progression sont sauvegardées dans votre navigateur — sans téléchargement, sans compte, appuyez simplement sur Jouer.",
+    startTitle:"Prêt à jouer à Jewel Quest ?", startText:"Échangez des gemmes voisines pour en aligner 3 ou plus. Quatre donnent une gemme ligne, cinq une bombe de couleur. Atteignez l'objectif avant la fin des coups !",
+    play:"▶ Jouer", winTitle:"Niveau terminé !", loseTitle:"Plus de coups !", pauseTitle:"Pause", resume:"▶ Reprendre",
+    next:"Niveau suivant ▶", again:"↻ Rejouer", again2:"↻ Réessayer", levelsBtn:"Niveaux", hint:"Indice", pause:"Pause", full:"Plein écran",
+    soundOn:"Son : activé", soundOff:"Son : coupé",
+    how:"Comment jouer : cliquez ou touchez deux gemmes voisines — ou glissez le doigt — pour les échanger. Alignez au moins 3 gemmes de la même couleur pour les effacer. Quatre donnent une gemme ligne, cinq une bombe de couleur ; touchez deux fois une gemme spéciale pour la déclencher. Atteignez l'objectif du niveau avant d'épuiser vos coups. Brisez la glace en alignant dessus, et utilisez le bouton Indice en cas de blocage.",
+    level:"Niveau", score:"Score", moves:"Coups", goalScore:"Objectif", goalCollect:"Collecter", goalIce:"Briser la glace",
+    winText:"Score : {s} · Bonus de coups : +{b}", loseText:"Si près ! Score : {s}. Les joyaux du temple vous attendent encore…",
+    shuffling:"Plus aucun coup — mélange !", combo:"Combo ×{n} !", bestLine:"Niveaux terminés : {n} / 100 · Étoiles totales : {s} / 300",
+    goalDone:"Objectif atteint !" }
+};
+let lang = "en";
+const ROWS = 8, COLS = 8, MAX_LEVEL = 100;
+const GEM_NAMES = ["red","blue","green","yellow","purple","white","orange"];
+const GEM_EMOJI = ["🔴","🔵","🟢","🟡","🟣","⚪","🟠"];
+const GEM_COLORS = ["#e63229","#2470e0","#22b04b","#f2c018","#8e44ad","#e8ecf4","#f07d18"];
+const canvas = document.getElementById("game");
+const ctx = canvas.getContext("2d");
+const SAVE_KEY = "jewelQuestSaveV1";
+let save = { stars: {}, unlocked: 1, sound: true };
+try { const s = JSON.parse(localStorage.getItem(SAVE_KEY) || "null"); if (s) save = Object.assign(save, s); } catch(e) {}
+function persist(){ try { localStorage.setItem(SAVE_KEY, JSON.stringify(save)); } catch(e) {} }
+let soundOn = save.sound !== false;
+
+/* ---------- level configuration: 100 levels, programmatic progression ---------- */
+function mulberry(seed){ return function(){ seed |= 0; seed = seed + 0x6D2B79F5 | 0; let t = Math.imul(seed ^ seed >>> 15, 1 | seed); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; }; }
+function levelConfig(n){
+  const rng = mulberry(n * 7919 + 13);
+  const colors = n >= 51 ? 7 : (n >= 21 ? 6 : 5);
+  const kind = ["score","collect","ice"][(n - 1) % 3];
+  const moves = Math.max(20, 30 - Math.floor((n - 1) / 8)) + (n % 3);
+  const cfg = { n:n, colors:colors, moves:moves, kind:kind,
+    target: 1400 + (n - 1) * 170,
+    star2: 0, star3: 0, collectType: -1, collectCount: 0, iceCount: 0, iceCells: [] };
+  cfg.star2 = Math.round(cfg.target * 1.6); cfg.star3 = Math.round(cfg.target * 2.4);
+  if (kind === "collect"){
+    cfg.collectType = Math.floor(rng() * colors);
+    cfg.collectCount = Math.min(30, 10 + Math.floor(n * 0.32));
+    cfg.star2 = 1300 + n * 60; cfg.star3 = 2400 + n * 110;
+  }
+  if (kind === "ice"){
+    cfg.iceCount = Math.min(24, 6 + Math.floor(n * 0.45));
+    const cells = new Set();
+    while (cells.size < cfg.iceCount){
+      const r = Math.floor(rng() * ROWS), c = Math.floor(rng() * COLS);
+      cells.add(r * COLS + c);
+    }
+    cfg.iceCells = [...cells].map(v => ({ r: Math.floor(v / COLS), c: v % COLS, layers: (n >= 40 && rng() < 0.35) ? 2 : 1 }));
+    cfg.star2 = 1300 + n * 60; cfg.star3 = 2400 + n * 110;
+  }
+  return cfg;
+}
+
+/* ---------- assets ---------- */
+const ASSET_BASE = "../../assets/";
+function loadImg(rel){ const i = new Image(); i.src = ASSET_BASE + rel; return i; }
+const IMG = {
+  bg: loadImg("images/jewel-quest/bg-temple.png"),
+  gems: GEM_NAMES.map(n => loadImg("images/jewel-quest/gem-" + n + ".png"))
+};
+const SFX = {};
+["swap","match","cascade","win","lose","click"].forEach(n => { const a = new Audio(ASSET_BASE + "audio/jewel-quest/" + n + ".mp3"); a.preload = "auto"; SFX[n] = a; });
+const MUSIC = new Audio(ASSET_BASE + "audio/jewel-quest/music.mp3");
+MUSIC.loop = true; MUSIC.volume = 0.32; MUSIC.preload = "auto";
+function imgReady(im){ return im && im.complete && im.naturalWidth > 0; }
+let audioCtx = null;
+function beep(freq, dur, type){
+  if (!soundOn) return;
+  try {
+    audioCtx = audioCtx || new (window.AudioContext||window.webkitAudioContext)();
+    const o = audioCtx.createOscillator(), g = audioCtx.createGain();
+    o.type = type || "sine"; o.frequency.value = freq;
+    g.gain.setValueAtTime(0.1, audioCtx.currentTime);
+    g.gain.exponentialRampToValueAtTime(0.001, audioCtx.currentTime + dur);
+    o.connect(g); g.connect(audioCtx.destination); o.start(); o.stop(audioCtx.currentTime + dur);
+  } catch(e) {}
+}
+function playSfx(name, freq, dur, type){
+  if (!soundOn) return;
+  const a = SFX[name];
+  if (a) { try { a.currentTime = 0; const pr = a.play(); if (pr && pr.catch) pr.catch(()=>beep(freq, dur, type)); return; } catch(e) {} }
+  beep(freq, dur, type);
+}
+
+/* ---------- game state ---------- */
+let grid = [];            // grid[r][c] = {type, special:null|'H'|'V'|'B', gx, gy, scale, alpha} | null
+let ice = [];             // ice[r][c] = layers 0..2
+let cfg = null, curLevel = 1;
+let score = 0, movesLeft = 0, collected = 0, iceBroken = 0;
+let playing = false, paused = false, busy = false, won = false, session = 0;
+let selected = null;      // {r,c}
+let hintPair = null, hintUntil = 0;
+let particles = [];
+let W = 640, CELL = 80, DPR = 1;
+
+/* ---------- tiny tween system driven by the render loop ---------- */
+const tweens = [];
+function tween(dur, onU){
+  return new Promise(res => { tweens.push({ start: performance.now(), dur: Math.max(1, dur), onU: onU, res: res }); });
+}
+function stepTweens(now){
+  for (let i = tweens.length - 1; i >= 0; i--){
+    const tw = tweens[i];
+    let k = (now - tw.start) / tw.dur; if (k > 1) k = 1;
+    const e = 1 - Math.pow(1 - k, 3);
+    tw.onU(e, k);
+    if (k === 1){ tweens.splice(i, 1); tw.res(); }
+  }
+}
+const sleep = ms => new Promise(r => setTimeout(r, ms));
+
+/* ---------- board helpers ---------- */
+const key = (r,c) => r * COLS + c;
+function inB(r,c){ return r >= 0 && r < ROWS && c >= 0 && c < COLS; }
+function mkGem(type, gx, gy){ return { type:type, special:null, gx:gx, gy:gy, scale:1, alpha:1 }; }
+function typesGrid(){
+  const t = [];
+  for (let r = 0; r < ROWS; r++){ t.push([]); for (let c = 0; c < COLS; c++) t[r].push(grid[r][c] ? grid[r][c].type : -1); }
+  return t;
+}
+function findMatchesOn(t){
+  const groups = []; const runs = [];
+  for (let r = 0; r < ROWS; r++){
+    let c = 0;
+    while (c < COLS){
+      const v = t[r][c];
+      if (v < 0){ c++; continue; }
+      let len = 1; while (c + len < COLS && t[r][c + len] === v) len++;
+      if (len >= 3){ const cells = []; for (let k = 0; k < len; k++) cells.push({ r:r, c:c + k }); runs.push({ cells:cells, horiz:true, len:len }); }
+      c += len;
+    }
+  }
+  for (let c = 0; c < COLS; c++){
+    let r = 0;
+    while (r < ROWS){
+      const v = t[r][c];
+      if (v < 0){ r++; continue; }
+      let len = 1; while (r + len < ROWS && t[r + len][c] === v) len++;
+      if (len >= 3){ const cells = []; for (let k = 0; k < len; k++) cells.push({ r:r + k, c:c }); runs.push({ cells:cells, horiz:false, len:len }); }
+      r += len;
+    }
+  }
+  // merge runs that share a cell into groups
+  const used = new Array(runs.length).fill(false);
+  for (let i = 0; i < runs.length; i++){
+    if (used[i]) continue;
+    used[i] = true;
+    const cellsMap = new Map(); const gruns = [runs[i]];
+    runs[i].cells.forEach(cl => cellsMap.set(key(cl.r, cl.c), cl));
+    let grew = true;
+    while (grew){
+      grew = false;
+      for (let j = 0; j < runs.length; j++){
+        if (used[j]) continue;
+        if (runs[j].cells.some(cl => cellsMap.has(key(cl.r, cl.c)))){
+          used[j] = true; gruns.push(runs[j]);
+          runs[j].cells.forEach(cl => cellsMap.set(key(cl.r, cl.c), cl));
+          grew = true;
+        }
+      }
+    }
+    groups.push({ cells: [...cellsMap.values()], runs: gruns });
+  }
+  return groups;
+}
+function hasMoveOn(t, specials){
+  if (specials) return true;
+  const dirs = [[0,1],[1,0]];
+  for (let r = 0; r < ROWS; r++) for (let c = 0; c < COLS; c++){
+    if (t[r][c] < 0) continue;
+    for (const [dr,dc] of dirs){
+      const r2 = r + dr, c2 = c + dc;
+      if (!inB(r2,c2) || t[r2][c2] < 0 || t[r2][c2] === t[r][c]) continue;
+      const tmp = t[r][c]; t[r][c] = t[r2][c2]; t[r2][c2] = tmp;
+      const ok = findMatchesOn(t).length > 0;
+      t[r2][c2] = t[r][c]; t[r][c] = tmp;
+      if (ok) return { a:{r:r,c:c}, b:{r:r2,c:c2} };
+    }
+  }
+  return null;
+}
+function boardHasSpecial(){
+  for (let r = 0; r < ROWS; r++) for (let c = 0; c < COLS; c++)
+    if (grid[r][c] && grid[r][c].special) return { r:r, c:c };
+  return null;
+}
+function genBoard(){
+  const colors = cfg.colors;
+  let t;
+  do {
+    t = [];
+    for (let r = 0; r < ROWS; r++){
+      t.push([]);
+      for (let c = 0; c < COLS; c++){
+        let v;
+        do { v = Math.floor(Math.random() * colors); }
+        while ((c >= 2 && t[r][c-1] === v && t[r][c-2] === v) || (r >= 2 && t[r-1][c] === v && t[r-2][c] === v));
+        t[r].push(v);
+      }
+    }
+  } while (!hasMoveOn(t, false));
+  grid = t.map((row, r) => row.map((v, c) => mkGem(v, c, r)));
+  ice = Array.from({length: ROWS}, () => new Array(COLS).fill(0));
+  cfg.iceCells.forEach(ic => { ice[ic.r][ic.c] = ic.layers; });
+}
+
+/* ---------- scoring / goals ---------- */
+function goalMet(){
+  if (!cfg) return false;
+  if (cfg.kind === "score") return score >= cfg.target;
+  if (cfg.kind === "collect") return collected >= cfg.collectCount;
+  return iceBroken >= cfg.iceCount;
+}
+function starsFor(){
+  if (score >= cfg.star3) return 3;
+  if (score >= cfg.star2) return 2;
+  return 1;
+}
+function addScore(n){ score += n; updateHud(); }
+
+/* ---------- effects ---------- */
+function burst(cx, cy, color, n){
+  for (let i = 0; i < (n || 10); i++){
+    const a = Math.random() * Math.PI * 2, sp = 40 + Math.random() * 160;
+    particles.push({ x: cx, y: cy, vx: Math.cos(a) * sp, vy: Math.sin(a) * sp - 30, life: .55, max: .55, c: color, r: 2 + Math.random() * 3.5 });
+  }
+}
+let toastTimer = null;
+function toast(msg){
+  const el = document.getElementById("toast");
+  el.textContent = msg; el.classList.add("show");
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(() => el.classList.remove("show"), 1500);
+}
+function fmt(s, o){ return s.replace(/\{(\w)\}/g, (m, k) => o[k] !== undefined ? o[k] : m); }
+
+/* ---------- core resolution ---------- */
+async function animateSwapCells(a, b){
+  const ga = grid[a.r][a.c], gb = grid[b.r][b.c];
+  const ax = ga.gx, ay = ga.gy, bx = gb.gx, by = gb.gy;
+  await tween(160, e => {
+    ga.gx = ax + (bx - ax) * e; ga.gy = ay + (by - ay) * e;
+    gb.gx = bx + (ax - bx) * e; gb.gy = by + (ay - by) * e;
+  });
+  grid[a.r][a.c] = gb; grid[b.r][b.c] = ga;
+  ga.gx = b.c; ga.gy = b.r; gb.gx = a.c; gb.gy = a.r;
+}
+function blastCells(special, r, c, into){
+  if (special === "H"){ for (let cc = 0; cc < COLS; cc++) into.add(key(r, cc)); }
+  if (special === "V"){ for (let rr = 0; rr < ROWS; rr++) into.add(key(rr, c)); }
+}
+function mostCommonType(){
+  const cnt = new Array(7).fill(0);
+  for (let r = 0; r < ROWS; r++) for (let c = 0; c < COLS; c++)
+    if (grid[r][c] && grid[r][c].type >= 0) cnt[grid[r][c].type]++;
+  let best = 0; for (let i = 1; i < 7; i++) if (cnt[i] > cnt[best]) best = i;
+  return best;
+}
+async function clearSetAndCascade(clearSet, combo, creations){
+  // creations: Map key -> {special} cells that transform instead of clearing
+  const anim = [];
+  clearSet.forEach(k => {
+    const r = Math.floor(k / COLS), c = k % COLS;
+    const g = grid[r][c];
+    if (g) anim.push(g);
+  });
+  if (anim.length){
+    playSfx(combo > 1 ? "cascade" : "match", combo > 1 ? 900 : 700, .2, "triangle");
+    anim.forEach(g => burst((g.gx + .5) * CELL, (g.gy + .5) * CELL, GEM_COLORS[g.type] || "#ffffff", 8));
+    await tween(190, e => { anim.forEach(g => { g.scale = 1 - e; g.alpha = 1 - e; }); });
+  }
+  let clearedScore = 0;
+  clearSet.forEach(k => {
+    const r = Math.floor(k / COLS), c = k % COLS;
+    const g = grid[r][c];
+    if (!g) return;
+    if (g.type >= 0){
+      clearedScore += 60;
+      if (cfg.kind === "collect" && g.type === cfg.collectType) collected++;
+    }
+    if (ice[r][c] > 0){
+      ice[r][c]--; clearedScore += 40;
+      if (ice[r][c] === 0 && cfg.kind === "ice") iceBroken++;
+    }
+    grid[r][c] = null;
+  });
+  if (creations){
+    creations.forEach((cr, k) => {
+      const r = Math.floor(k / COLS), c = k % COLS;
+      const g = grid[r][c];
+      if (!g) return;
+      if (cr.special === "B"){ g.type = -2; g.special = "B"; }
+      else { g.special = cr.special; }
+      g.scale = 1; g.alpha = 1;
+      burst((c + .5) * CELL, (r + .5) * CELL, "#ffffff", 14);
+    });
+  }
+  addScore(clearedScore * combo);
+  updateHud();
+  await applyGravity();
+}
+async function applyGravity(){
+  const moves = [];
+  for (let c = 0; c < COLS; c++){
+    let write = ROWS - 1;
+    for (let r = ROWS - 1; r >= 0; r--){
+      const g = grid[r][c];
+      if (g){
+        if (write !== r){ grid[write][c] = g; grid[r][c] = null; }
+        if (g.gy !== write) moves.push({ g: g, from: g.gy, to: write });
+        write--;
+      }
+    }
+    for (let r = write; r >= 0; r--){
+      const g = mkGem(Math.floor(Math.random() * cfg.colors), c, r - (write + 1));
+      grid[r][c] = g;
+      moves.push({ g: g, from: g.gy, to: r });
+    }
+  }
+  if (!moves.length) return;
+  const maxDist = Math.max(...moves.map(m => Math.abs(m.to - m.from)));
+  await tween(Math.min(380, 110 + maxDist * 55), e => {
+    moves.forEach(m => { m.g.gy = m.from + (m.to - m.from) * e; });
+  });
+  moves.forEach(m => { m.g.gy = m.to; });
+}
+function computeBlastChain(clearSet, creations){
+  // expand clearSet through line gems / bombs caught in it (chain reactions)
+  const queue = [...clearSet];
+  const seen = new Set(queue);
+  while (queue.length){
+    const k = queue.pop();
+    if (creations && creations.has(k)) continue;
+    const r = Math.floor(k / COLS), c = k % COLS;
+    const g = grid[r][c];
+    if (!g || !g.special) continue;
+    const extra = new Set();
+    if (g.special === "H" || g.special === "V") blastCells(g.special, r, c, extra);
+    if (g.special === "B"){
+      const t = mostCommonType();
+      for (let rr = 0; rr < ROWS; rr++) for (let cc = 0; cc < COLS; cc++)
+        if (grid[rr][cc] && grid[rr][cc].type === t) extra.add(key(rr, cc));
+    }
+    extra.forEach(ek => { if (creations && creations.has(ek)) return; if (!seen.has(ek)){ seen.add(ek); clearSet.add(ek); queue.push(ek); } });
+  }
+}
+async function resolveBoard(pivots){
+  let combo = 0;
+  while (true){
+    const groups = findMatchesOn(typesGrid());
+    if (!groups.length) break;
+    combo++;
+    if (combo > 1) toast(fmt(I18N[lang].combo, { n: combo }));
+    const clearSet = new Set();
+    const creations = new Map();
+    for (const grp of groups){
+      // decide creation
+      let pivot = null;
+      if (pivots) for (const p of pivots) if (grp.cells.some(cl => cl.r === p.r && cl.c === p.c)) pivot = p;
+      const bigRun = grp.runs.reduce((a, b) => (b.len > a.len ? b : a), grp.runs[0]);
+      const cross = grp.runs.length > 1;
+      let make = null;
+      if (bigRun.len >= 5 || (cross && grp.cells.length >= 5)) make = "B";
+      else if (bigRun.len === 4 || grp.cells.length === 4) make = bigRun.horiz ? "H" : "V";
+      if (make){
+        if (!pivot) pivot = bigRun.cells[Math.floor(bigRun.cells.length / 2)];
+        creations.set(key(pivot.r, pivot.c), { special: make });
+      }
+      grp.cells.forEach(cl => { const k = key(cl.r, cl.c); if (!creations.has(k)) clearSet.add(k); });
+    }
+    computeBlastChain(clearSet, creations);
+    await clearSetAndCascade(clearSet, combo, creations);
+    pivots = null;
+    if (goalMet()) break;
+  }
+  return combo;
+}
+async function ensureMoves(){
+  const t = typesGrid();
+  if (!hasMoveOn(t, !!boardHasSpecial())){
+    toast(I18N[lang].shuffling);
+    playSfx("swap", 500, .15, "sine");
+    await sleep(650);
+    // shuffle plain gem types among plain cells until a move exists and no auto-matches
+    const cells = [], types = [];
+    for (let r = 0; r < ROWS; r++) for (let c = 0; c < COLS; c++){
+      const g = grid[r][c];
+      if (g && !g.special && g.type >= 0){ cells.push(g); types.push(g.type); }
+    }
+    let ok = false, guard = 0;
+    while (!ok && guard++ < 60){
+      for (let i = types.length - 1; i > 0; i--){ const j = Math.floor(Math.random() * (i + 1)); const tmp = types[i]; types[i] = types[j]; types[j] = tmp; }
+      cells.forEach((g, i) => { g.type = types[i]; });
+      const tt = typesGrid();
+      ok = findMatchesOn(tt).length === 0 && !!hasMoveOn(tt, false);
+    }
+    await tween(220, e => { cells.forEach(g => { g.scale = 0.4 + 0.6 * e; }); });
+  }
+}
+async function endTurnCheck(){
+  if (goalMet()){
+    won = true; playing = false;
+    const bonus = movesLeft * 150;
+    if (bonus > 0) addScore(bonus);
+    const st = starsFor();
+    if (!save.stars[curLevel] || save.stars[curLevel] < st) save.stars[curLevel] = st;
+    if (curLevel === save.unlocked && save.unlocked < MAX_LEVEL) save.unlocked++;
+    persist();
+    playSfx("win", 880, .4, "triangle");
+    if (soundOn) MUSIC.pause();
+    document.getElementById("winStars").textContent = "★★★".slice(0, st) + "☆☆☆".slice(0, 3 - st);
+    document.getElementById("winText").textContent = fmt(I18N[lang].winText, { s: score, b: bonus });
+    document.getElementById("nextBtn").style.display = curLevel >= MAX_LEVEL ? "none" : "";
+    showOverlay("winOverlay");
+    buildLevelGrid(); updateBestLine();
+    return;
+  }
+  if (movesLeft <= 0){
+    playing = false;
+    playSfx("lose", 200, .5, "sawtooth");
+    if (soundOn) MUSIC.pause();
+    document.getElementById("loseText").textContent = fmt(I18N[lang].loseText, { s: score });
+    showOverlay("loseOverlay");
+    return;
+  }
+  busy = true;
+  await ensureMoves();
+  busy = false;
+}
+async function fireSpecialAt(r, c, consumeMove){
+  const g = grid[r][c];
+  if (!g || !g.special) return false;
+  const s = session;
+  busy = true;
+  if (consumeMove) movesLeft--;
+  const clearSet = new Set([key(r, c)]);
+  if (g.special === "B"){
+    const t = mostCommonType();
+    for (let rr = 0; rr < ROWS; rr++) for (let cc = 0; cc < COLS; cc++)
+      if (grid[rr][cc] && grid[rr][cc].type === t) clearSet.add(key(rr, cc));
+  } else blastCells(g.special, r, c, clearSet);
+  computeBlastChain(clearSet, null);
+  playSfx("cascade", 900, .25, "triangle");
+  await clearSetAndCascade(clearSet, 1, null);
+  if (s !== session){ busy = false; return true; }
+  await resolveBoard(null);
+  busy = false;
+  updateHud();
+  await endTurnCheck();
+  return true;
+}
+async function attemptSwap(a, b){
+  if (busy || !playing || paused) return;
+  const ga = grid[a.r][a.c], gb = grid[b.r][b.c];
+  if (!ga || !gb) return;
+  const s = session;
+  busy = true; selected = null; hintPair = null;
+  playSfx("swap", 600, .1, "sine");
+  // color bomb involved: swap fires the bomb on the other gem's color
+  const bombCell = ga.special === "B" ? a : (gb.special === "B" ? b : null);
+  if (bombCell){
+    const other = bombCell === a ? b : a;
+    const og = grid[other.r][other.c];
+    await animateSwapCells(a, b);
+    if (s !== session){ busy = false; return; }
+    movesLeft--;
+    // after the swap the bomb sits in the other gem's old cell:
+    const bombNow = grid[other.r][other.c] && grid[other.r][other.c].special === "B" ? other : bombCell;
+    const clearSet = new Set([key(bombNow.r, bombNow.c)]);
+    if (og.special === "B"){ // bomb + bomb: clear everything
+      for (let r = 0; r < ROWS; r++) for (let c = 0; c < COLS; c++) if (grid[r][c]) clearSet.add(key(r, c));
+    } else if (og.type >= 0){
+      for (let r = 0; r < ROWS; r++) for (let c = 0; c < COLS; c++)
+        if (grid[r][c] && grid[r][c].type === og.type) clearSet.add(key(r, c));
+    }
+    computeBlastChain(clearSet, null);
+    await clearSetAndCascade(clearSet, 1, null);
+    if (s !== session){ busy = false; return; }
+    await resolveBoard(null);
+    busy = false; updateHud();
+    await endTurnCheck();
+    return;
+  }
+  await animateSwapCells(a, b);
+  if (s !== session){ busy = false; return; }
+  // a swapped line gem fires immediately
+  const lineCell = (grid[a.r][a.c] && grid[a.r][a.c].special) ? a : ((grid[b.r][b.c] && grid[b.r][b.c].special) ? b : null);
+  const groups = findMatchesOn(typesGrid());
+  if (!groups.length && !lineCell){
+    playSfx("swap", 400, .1, "sine");
+    await animateSwapCells(a, b); // swap back
+    busy = false;
+    return;
+  }
+  movesLeft--;
+  if (lineCell){
+    const g = grid[lineCell.r][lineCell.c];
+    const clearSet = new Set([key(lineCell.r, lineCell.c)]);
+    blastCells(g.special, lineCell.r, lineCell.c, clearSet);
+    computeBlastChain(clearSet, null);
+    playSfx("cascade", 900, .25, "triangle");
+    await clearSetAndCascade(clearSet, 1, null);
+  }
+  if (s !== session){ busy = false; return; }
+  await resolveBoard([b, a]);
+  busy = false; updateHud();
+  await endTurnCheck();
+}
+
+/* ---------- level flow ---------- */
+function showOverlay(id){
+  ["levelsOverlay","winOverlay","loseOverlay","pauseOverlay"].forEach(o => {
+    document.getElementById(o).classList.toggle("hidden", o !== id);
+  });
+}
+function hideOverlays(){ showOverlay("__none__"); ["levelsOverlay","winOverlay","loseOverlay","pauseOverlay"].forEach(o => document.getElementById(o).classList.add("hidden")); }
+function startLevel(n){
+  session++;
+  curLevel = n;
+  cfg = levelConfig(n);
+  score = 0; movesLeft = cfg.moves; collected = 0; iceBroken = 0;
+  selected = null; hintPair = null; won = false; paused = false;
+  genBoard();
+  playing = true; busy = false;
+  hideOverlays();
+  document.getElementById("playBtn").textContent = I18N[lang].play + " · " + I18N[lang].level + " " + (save.unlocked);
+  updateHud(); buildLevelGrid(); updateBestLine();
+  if (soundOn) MUSIC.play().catch(()=>{});
+}
+function updateHud(){
+  document.getElementById("hudLevel").textContent = I18N[lang].level + " " + curLevel;
+  document.getElementById("hudScore").textContent = I18N[lang].score + ": " + score;
+  const mv = document.getElementById("hudMoves");
+  mv.textContent = I18N[lang].moves + ": " + movesLeft;
+  mv.classList.toggle("hot", movesLeft <= 5 && playing);
+  const goal = document.getElementById("hudGoal");
+  if (cfg){
+    if (cfg.kind === "score") goal.textContent = I18N[lang].goalScore + ": " + Math.min(score, cfg.target) + " / " + cfg.target;
+    else if (cfg.kind === "collect") goal.textContent = I18N[lang].goalCollect + " " + GEM_EMOJI[cfg.collectType] + " " + Math.min(collected, cfg.collectCount) + " / " + cfg.collectCount;
+    else goal.textContent = I18N[lang].goalIce + ": " + iceBroken + " / " + cfg.iceCount;
+  }
+}
+function buildLevelGrid(){
+  const wrap = document.getElementById("lvlGrid");
+  wrap.innerHTML = "";
+  for (let n = 1; n <= MAX_LEVEL; n++){
+    const b = document.createElement("button");
+    const st = save.stars[n] || 0;
+    const locked = n > save.unlocked;
+    b.innerHTML = n + "<small>" + (locked ? "🔒" : ("★".repeat(st) + "☆".repeat(3 - st))) + "</small>";
+    if (locked) b.classList.add("locked");
+    if (n === curLevel) b.classList.add("cur");
+    if (!locked) b.addEventListener("click", () => { playSfx("click", 880, .12, "triangle"); startLevel(n); });
+    wrap.appendChild(b);
+  }
+}
+function updateBestLine(){
+  const done = Object.keys(save.stars).length;
+  const tot = Object.values(save.stars).reduce((a, b) => a + b, 0);
+  document.getElementById("bestLine").textContent = fmt(I18N[lang].bestLine, { n: done, s: tot });
+}
+
+/* ---------- rendering ---------- */
+function resize(){
+  const r = canvas.getBoundingClientRect();
+  DPR = Math.min(2, window.devicePixelRatio || 1);
+  W = Math.max(280, Math.floor(r.width));
+  canvas.width = W * DPR; canvas.height = W * DPR;
+  CELL = W / COLS;
+}
+window.addEventListener("resize", resize);
+function rr(x, y, w, h, rad){
+  ctx.beginPath();
+  ctx.moveTo(x + rad, y);
+  ctx.arcTo(x + w, y, x + w, y + h, rad);
+  ctx.arcTo(x + w, y + h, x, y + h, rad);
+  ctx.arcTo(x, y + h, x, y, rad);
+  ctx.arcTo(x, y, x + w, y, rad);
+  ctx.closePath();
+}
+function drawGem(g, now){
+  const px = g.gx * CELL, py = g.gy * CELL;
+  const pad = CELL * 0.07;
+  const size = CELL - pad * 2;
+  const cx = px + CELL / 2, cy = py + CELL / 2;
+  ctx.save();
+  ctx.globalAlpha = Math.max(0, g.alpha);
+  ctx.translate(cx, cy);
+  let pulse = 1;
+  if (g.special) pulse = 1 + Math.sin(now / 220) * 0.05;
+  ctx.scale(g.scale * pulse, g.scale * pulse);
+  ctx.translate(-cx, -cy);
+  if (g.special === "B"){
+    // color bomb: dark glowing sphere built around the white diamond sprite
+    const grad = ctx.createRadialGradient(cx - size * .15, cy - size * .18, size * .08, cx, cy, size * .55);
+    grad.addColorStop(0, "#5a5f8a"); grad.addColorStop(.55, "#23264a"); grad.addColorStop(1, "#0c0e26");
+    ctx.beginPath(); ctx.arc(cx, cy, size * .46, 0, Math.PI * 2);
+    ctx.fillStyle = grad; ctx.fill();
+    ctx.lineWidth = 2; ctx.strokeStyle = "rgba(255,217,77,.9)"; ctx.stroke();
+    if (imgReady(IMG.gems[5])) ctx.drawImage(IMG.gems[5], cx - size * .26, cy - size * .26, size * .52, size * .52);
+    const cols = ["#ff5a5a","#ffd94d","#5aff7a","#5ab0ff","#c07dff"];
+    for (let i = 0; i < 5; i++){
+      const a = now / 500 + i * (Math.PI * 2 / 5);
+      ctx.beginPath(); ctx.arc(cx + Math.cos(a) * size * .36, cy + Math.sin(a) * size * .36, 2.4, 0, Math.PI * 2);
+      ctx.fillStyle = cols[i]; ctx.fill();
+    }
+  } else {
+    const img = IMG.gems[g.type];
+    if (imgReady(img)) ctx.drawImage(img, px + pad, py + pad, size, size);
+    else { // fallback only if the sprite failed to load
+      ctx.beginPath(); ctx.arc(cx, cy, size * .42, 0, Math.PI * 2);
+      ctx.fillStyle = GEM_COLORS[g.type]; ctx.fill();
+      ctx.lineWidth = 2; ctx.strokeStyle = "rgba(255,255,255,.7)"; ctx.stroke();
+    }
+    if (g.special === "H" || g.special === "V"){
+      ctx.save();
+      ctx.beginPath(); ctx.arc(cx, cy, size * .46, 0, Math.PI * 2); ctx.clip();
+      ctx.fillStyle = "rgba(255,255,255,.85)";
+      if (g.special === "H"){ ctx.fillRect(px, cy - size * .20, CELL, size * .13); ctx.fillRect(px, cy + size * .07, CELL, size * .13); }
+      else { ctx.fillRect(cx - size * .20, py, size * .13, CELL); ctx.fillRect(cx + size * .07, py, size * .13, CELL); }
+      ctx.restore();
+      ctx.beginPath(); ctx.arc(cx, cy, size * .47, 0, Math.PI * 2);
+      ctx.lineWidth = 2.5; ctx.strokeStyle = "#ffd94d"; ctx.stroke();
+    }
+  }
+  ctx.restore();
+}
+function draw(now){
+  ctx.setTransform(DPR, 0, 0, DPR, 0, 0);
+  if (imgReady(IMG.bg)) ctx.drawImage(IMG.bg, 0, 0, W, W);
+  else { ctx.fillStyle = "#12260f"; ctx.fillRect(0, 0, W, W); }
+  ctx.fillStyle = "rgba(6,10,26,.45)"; ctx.fillRect(0, 0, W, W);
+  // cells
+  for (let r = 0; r < ROWS; r++) for (let c = 0; c < COLS; c++){
+    ctx.fillStyle = (r + c) % 2 ? "rgba(255,255,255,.055)" : "rgba(0,0,0,.14)";
+    rr(c * CELL + 1.5, r * CELL + 1.5, CELL - 3, CELL - 3, 9); ctx.fill();
+  }
+  // ice under gems
+  for (let r = 0; r < ROWS; r++) for (let c = 0; c < COLS; c++){
+    if (!ice[r] || ice[r][c] <= 0) continue;
+    const x = c * CELL, y = r * CELL;
+    ctx.fillStyle = ice[r][c] >= 2 ? "rgba(165,215,255,.62)" : "rgba(165,215,255,.38)";
+    rr(x + 2, y + 2, CELL - 4, CELL - 4, 9); ctx.fill();
+    ctx.strokeStyle = "rgba(230,248,255,.85)"; ctx.lineWidth = 1.6;
+    rr(x + 2, y + 2, CELL - 4, CELL - 4, 9); ctx.stroke();
+    if (ice[r][c] === 1){ // cracked look after first hit on a 2-layer tile shows at layer 1 too
+      ctx.strokeStyle = "rgba(255,255,255,.55)"; ctx.lineWidth = 1.2;
+      ctx.beginPath();
+      ctx.moveTo(x + CELL * .25, y + CELL * .2); ctx.lineTo(x + CELL * .5, y + CELL * .5); ctx.lineTo(x + CELL * .38, y + CELL * .78);
+      ctx.moveTo(x + CELL * .5, y + CELL * .5); ctx.lineTo(x + CELL * .76, y + CELL * .66);
+      ctx.stroke();
+    }
+  }
+  // gems (skip cells hidden under overlays is fine; board always drawn)
+  if (grid.length){
+    for (let r = 0; r < ROWS; r++) for (let c = 0; c < COLS; c++){
+      const g = grid[r][c];
+      if (g) drawGem(g, now);
+    }
+  }
+  // selection + hint highlights
+  function ring(cell, color, lw){
+    ctx.strokeStyle = color; ctx.lineWidth = lw;
+    rr(cell.c * CELL + 3, cell.r * CELL + 3, CELL - 6, CELL - 6, 10); ctx.stroke();
+  }
+  if (selected) ring(selected, "#ffd94d", 3.5);
+  if (hintPair && now < hintUntil){
+    const a = .55 + Math.sin(now / 90) * .35;
+    ctx.save(); ctx.globalAlpha = a;
+    ring(hintPair.a, "#7dff8a", 4); ring(hintPair.b, "#7dff8a", 4);
+    ctx.restore();
+  }
+  // particles
+  for (let i = particles.length - 1; i >= 0; i--){
+    const p = particles[i];
+    p.life -= 1 / 60; p.x += p.vx / 60; p.y += p.vy / 60; p.vy += 190 / 60;
+    if (p.life <= 0){ particles.splice(i, 1); continue; }
+    ctx.globalAlpha = Math.max(0, p.life / p.max);
+    ctx.beginPath(); ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
+    ctx.fillStyle = p.c; ctx.fill();
+  }
+  ctx.globalAlpha = 1;
+}
+function loop(now){
+  stepTweens(now);
+  draw(now);
+  requestAnimationFrame(loop);
+}
+
+/* ---------- input: click-click, tap, swipe ---------- */
+function cellFromEvent(e){
+  const r = canvas.getBoundingClientRect();
+  const x = (e.clientX - r.left) * (W / r.width), y = (e.clientY - r.top) * (W / r.height);
+  const c = Math.floor(x / CELL), rr2 = Math.floor(y / CELL);
+  return inB(rr2, c) ? { r: rr2, c: c } : null;
+}
+let pDown = null, lastTap = { r: -1, c: -1, t: 0 };
+canvas.addEventListener("pointerdown", e => {
+  if (!playing || paused || busy) return;
+  const cell = cellFromEvent(e);
+  if (!cell) return;
+  pDown = { cell: cell, x: e.clientX, y: e.clientY };
+  canvas.setPointerCapture(e.pointerId);
+});
+canvas.addEventListener("pointermove", e => {
+  if (!pDown || !playing || paused || busy) return;
+  const dx = e.clientX - pDown.x, dy = e.clientY - pDown.y;
+  const adx = Math.abs(dx), ady = Math.abs(dy);
+  const thresh = 26;
+  if (Math.max(adx, ady) < thresh) return;
+  const from = pDown.cell;
+  const to = adx > ady ? { r: from.r, c: from.c + (dx > 0 ? 1 : -1) } : { r: from.r + (dy > 0 ? 1 : -1), c: from.c };
+  pDown = null;
+  if (inB(to.r, to.c)) attemptSwap(from, to);
+});
+canvas.addEventListener("pointerup", e => {
+  if (!pDown) return;
+  const cell = pDown.cell; pDown = null;
+  if (!playing || paused || busy) return;
+  const now = performance.now();
+  // double-tap on a special fires it in place
+  if (lastTap.r === cell.r && lastTap.c === cell.c && now - lastTap.t < 380){
+    const g = grid[cell.r][cell.c];
+    lastTap = { r: -1, c: -1, t: 0 };
+    if (g && g.special){ fireSpecialAt(cell.r, cell.c, true); return; }
+  }
+  lastTap = { r: cell.r, c: cell.c, t: now };
+  if (!selected){ selected = cell; playSfx("click", 980, .06, "sine"); return; }
+  if (selected.r === cell.r && selected.c === cell.c){ selected = null; return; }
+  const dist = Math.abs(selected.r - cell.r) + Math.abs(selected.c - cell.c);
+  if (dist === 1){ const a = selected; selected = null; attemptSwap(a, cell); }
+  else { selected = cell; playSfx("click", 980, .06, "sine"); }
+});
+canvas.addEventListener("pointercancel", () => { pDown = null; });
+
+/* ---------- controls / i18n ---------- */
+function setLang(l){
+  lang = l;
+  document.querySelectorAll(".lang-btns button").forEach(b => b.classList.toggle("active", b.dataset.lang === l));
+  document.querySelectorAll("[data-i18n]").forEach(el => {
+    const k = el.dataset.i18n;
+    if (I18N[l][k]) el.textContent = I18N[l][k];
+  });
+  document.getElementById("soundBtn").innerHTML = soundOn ? "🔊 <span>" + I18N[l].soundOn + "</span>" : "🔇 <span>" + I18N[l].soundOff + "</span>";
+  document.getElementById("playBtn").textContent = I18N[l].play + " · " + I18N[l].level + " " + save.unlocked;
+  document.documentElement.lang = l;
+  document.documentElement.dir = l === "ar" ? "rtl" : "ltr";
+  updateHud(); updateBestLine();
+}
+document.querySelectorAll(".lang-btns button").forEach(b => b.addEventListener("click", () => setLang(b.dataset.lang)));
+document.getElementById("playBtn").addEventListener("click", () => startLevel(save.unlocked));
+document.getElementById("nextBtn").addEventListener("click", () => startLevel(Math.min(MAX_LEVEL, curLevel + 1)));
+document.getElementById("replayBtn").addEventListener("click", () => startLevel(curLevel));
+document.getElementById("retryBtn").addEventListener("click", () => startLevel(curLevel));
+["winLevelsBtn","loseLevelsBtn","pauseLevelsBtn","levelsBtn"].forEach(id => {
+  document.getElementById(id).addEventListener("click", () => {
+    playing = false; paused = false; if (soundOn) MUSIC.pause();
+    buildLevelGrid(); showOverlay("levelsOverlay");
+  });
+});
+document.getElementById("hintBtn").addEventListener("click", () => {
+  if (!playing || paused || busy) return;
+  playSfx("click", 880, .12, "triangle");
+  const sp = boardHasSpecial();
+  if (sp){ hintPair = { a: sp, b: sp }; hintUntil = performance.now() + 1400; return; }
+  const mv = hasMoveOn(typesGrid(), false);
+  if (mv){ hintPair = mv; hintUntil = performance.now() + 1400; }
+});
+document.getElementById("pauseBtn").addEventListener("click", () => {
+  if (!playing) return;
+  paused = true; if (soundOn) MUSIC.pause();
+  showOverlay("pauseOverlay");
+});
+document.getElementById("resumeBtn").addEventListener("click", () => {
+  paused = false; hideOverlays();
+  if (soundOn && playing) MUSIC.play().catch(()=>{});
+});
+document.getElementById("fullBtn").addEventListener("click", () => {
+  const st = document.getElementById("stage");
+  if (document.fullscreenElement) document.exitFullscreen();
+  else if (st.requestFullscreen) st.requestFullscreen();
+});
+document.getElementById("soundBtn").addEventListener("click", function(){
+  soundOn = !soundOn; save.sound = soundOn; persist();
+  this.innerHTML = soundOn ? "🔊 <span>" + I18N[lang].soundOn + "</span>" : "🔇 <span>" + I18N[lang].soundOff + "</span>";
+  if (soundOn && playing && !paused) MUSIC.play().catch(()=>{});
+  else MUSIC.pause();
+});
+
+/* ---------- boot ---------- */
+cfg = levelConfig(1); curLevel = 1;
+genBoard();
+resize(); setLang("en"); buildLevelGrid(); updateBestLine(); updateHud();
+requestAnimationFrame(loop);
+</script>
+</body>
+</html>
