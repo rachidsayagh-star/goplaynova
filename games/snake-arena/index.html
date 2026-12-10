@@ -1,0 +1,1263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+<title>Snake Arena — Free Snake .io Game Online, No Download | GoPlayNova</title>
+<meta name="description" content="Play Snake Arena free online — the trending snake .io game. Eat glowing orbs, grow huge, boost and trap rival snakes in a living arena of AI bots. Endless mode, 30 missions, a seeded daily challenge, unlockable skins and coin rewards. Free HTML5 game, no download, no sign-up, on mobile and desktop.">
+<meta name="keywords" content="snake arena, snake io game, slither game, snake game online, io games, grow snake game, free arcade games online, no download snake game, HTML5 snake">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://rachidsayagh-star.github.io/goplaynova/games/snake-arena/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="GoPlayNova">
+<meta property="og:title" content="Snake Arena — Free Snake .io Game Online, No Download | GoPlayNova">
+<meta property="og:description" content="Eat orbs, grow huge and trap rival snakes in a living .io arena. Endless mode, 30 missions, daily challenge and unlockable skins — free, no download, no sign-up.">
+<meta property="og:url" content="https://rachidsayagh-star.github.io/goplaynova/games/snake-arena/">
+<meta property="og:image" content="https://rachidsayagh-star.github.io/goplaynova/assets/images/snake-arena/thumbnail.webp">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="ar_AR">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Snake Arena — Free Snake .io Game Online, No Download | GoPlayNova">
+<meta name="twitter:description" content="Grow, boost and trap rival snakes in a living .io arena — endless mode, 30 missions and a daily challenge, free in your browser.">
+<meta name="twitter:image" content="https://rachidsayagh-star.github.io/goplaynova/assets/images/snake-arena/thumbnail.webp">
+<meta name="theme-color" content="#0b1026">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="manifest" href="../../manifest.json">
+<link rel="apple-touch-icon" href="../../assets/images/ui/logo.png">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "VideoGame",
+  "name": "Snake Arena",
+  "url": "https://rachidsayagh-star.github.io/goplaynova/games/snake-arena/",
+  "image": "https://rachidsayagh-star.github.io/goplaynova/assets/images/snake-arena/thumbnail.webp",
+  "description": "Snake Arena is a free snake .io game online: eat glowing orbs to grow, boost across the arena and trap rival AI snakes by cutting across their path. Endless arena, 30 missions, a seeded daily challenge, unlockable skins, coin rewards and rank titles. No download, no sign-up.",
+  "genre": ["Arcade", ".io", "Snake"],
+  "gamePlatform": ["Web browser", "Mobile", "Desktop"],
+  "applicationCategory": "Game",
+  "operatingSystem": "Any (HTML5)",
+  "inLanguage": ["en", "ar", "fr"],
+  "isAccessibleForFree": true,
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+  "publisher": { "@type": "Organization", "name": "GoPlayNova" }
+}
+</script>
+<link rel="icon" href="../../assets/images/ui/favicon.png">
+<link rel="stylesheet" href="../../assets/css/style.css">
+<style>
+  .game-wrap{max-width:1060px;margin:0 auto;padding:10px 16px 16px;display:flex;flex-direction:column;min-height:100dvh}
+  .desc{color:#cfd6ff;line-height:1.7}
+  #stage{position:relative;display:flex;flex-direction:column;border-radius:14px;overflow:hidden;background:#0b1026;border:1px solid #2a3565;width:min(97vw,470px,calc((100dvh - 150px)*0.675 + 24px));min-width:min(97vw,280px);margin:0 auto}
+  .hud{flex:0 0 96px;height:96px;display:flex;flex-direction:column;justify-content:center;gap:2px;background:rgba(10,14,38,.98);padding:5px 8px;z-index:4;box-sizing:border-box}
+  .hud-row{display:flex;gap:6px;flex-wrap:nowrap;align-items:center;justify-content:flex-start;overflow:hidden}
+  .hud span{background:#18204a;border:1px solid #2a3565;border-radius:999px;padding:3px 10px;font-size:12.5px;font-weight:700;white-space:nowrap}
+  .hud span.hot{border-color:#ff5d5d;color:#ffb3b3}
+  .hud span.boost{border-color:#8b5cf6;color:#e9d5ff}
+  .hud .icon-btn{display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;flex:0 0 34px;border-radius:50%;background:#18204a;border:1px solid #2a3565;color:#fff;font-size:16px;font-weight:800;cursor:pointer;text-decoration:none;padding:0}
+  .hud .icon-btn:active{transform:scale(.93)}
+  #leaderLine{flex:0 0 17px;font-size:11px;font-weight:700;color:#9fd8ff;line-height:17px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;text-align:center}
+  #hudNote{flex:0 0 15px;text-align:center;font-size:11.5px;font-weight:700;color:#ffd94d;line-height:15px;min-height:15px;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+  .board{position:relative;flex:1}
+  #game{display:block;width:100%;aspect-ratio:540/800;touch-action:none;background:#07304a}
+  .actionbar{flex:0 0 54px;height:54px;display:flex;gap:6px;align-items:center;justify-content:center;background:rgba(10,14,38,.98);padding:5px 8px;box-sizing:border-box;z-index:4}
+  .actionbar button{flex:1 1 0;min-width:0;overflow:hidden;text-overflow:ellipsis;background:#18204a;color:#fff;border:1px solid #2a3565;border-radius:10px;padding:8px 4px;font-weight:800;cursor:pointer;font-size:12.5px;white-space:nowrap;touch-action:none;user-select:none;-webkit-user-select:none}
+  .actionbar button.boosting{background:linear-gradient(90deg,#8b5cf6,#22d3ee);border-color:transparent}
+  #stage:fullscreen{width:100vw;height:100dvh;border-radius:0;border:0;padding-top:env(safe-area-inset-top,0px);padding-left:env(safe-area-inset-left,0px);padding-right:env(safe-area-inset-right,0px);padding-bottom:env(safe-area-inset-bottom,0px);box-sizing:border-box;align-items:center}
+  #stage:fullscreen .hud{width:min(100vw,calc((100dvh - 150px)*0.675))}
+  #stage:fullscreen .board{width:min(100vw,calc((100dvh - 150px)*0.675))}
+  #stage:fullscreen .actionbar{width:min(100vw,calc((100dvh - 150px)*0.675))}
+  .overlay{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:11px;background:rgba(7,10,28,.9);text-align:center;padding:18px;z-index:6;overflow:auto}
+  .overlay.hidden{display:none}
+  .overlay h2{margin:0;color:#ffd94d}
+  .overlay p{margin:0;color:#cfd6ff;max-width:520px;line-height:1.6}
+  .overlay .big-btn{background:linear-gradient(90deg,#8b5cf6,#22d3ee);color:#fff;border:0;border-radius:10px;padding:12px 26px;font-weight:800;cursor:pointer;font-size:16px}
+  .overlay .ghost-btn{background:#18204a;color:#fff;border:1px solid #2a3565;border-radius:10px;padding:11px 20px;font-weight:700;cursor:pointer}
+  .overlay .ghost-btn:disabled{opacity:.45;cursor:default}
+  .btn-row{display:flex;gap:10px;flex-wrap:wrap;justify-content:center}
+  .note{color:#9aa3d0;font-size:13px;line-height:1.6}
+  .hero-art{width:132px;height:132px;object-fit:contain;filter:drop-shadow(0 6px 14px rgba(0,0,0,.45))}
+  #splash{position:absolute;inset:0;z-index:20;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;background:#0b1026;cursor:pointer;overflow:hidden}
+  #splash img.art{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;animation:splashZoom 2.2s ease-out both}
+  #splash .shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(7,10,28,.05) 40%,rgba(7,10,28,.88) 82%)}
+  #splash .splash-in{position:relative;z-index:2;display:flex;flex-direction:column;align-items:center;gap:6px;padding:22px 16px calc(20px + env(safe-area-inset-bottom,0px));animation:splashFade 1.2s ease-out both}
+  #splash h2{margin:0;font-size:30px;color:#fff;text-shadow:0 3px 14px rgba(0,0,0,.65);letter-spacing:.5px}
+  #splash .brand{display:flex;align-items:center;gap:8px;color:#ffd94d;font-weight:800;font-size:15px;text-shadow:0 2px 8px rgba(0,0,0,.6)}
+  #splash .brand img{width:26px;height:26px}
+  #splash .tap{color:#cfd6ff;font-size:13px;font-weight:700;animation:tapPulse 1.1s ease-in-out infinite}
+  #splash.gone{opacity:0;pointer-events:none;transition:opacity .45s ease}
+  @keyframes splashZoom{from{transform:scale(1.12)}to{transform:scale(1)}}
+  @keyframes splashFade{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+  @keyframes tapPulse{0%,100%{opacity:.55}50%{opacity:1}}
+  .win-stars{display:flex;gap:8px;justify-content:center;font-size:46px;line-height:1}
+  .win-stars span{display:inline-block;color:#ffd94d;text-shadow:0 3px 10px rgba(255,180,0,.45);animation:starPop .55s cubic-bezier(.2,2.2,.4,1) backwards}
+  .win-stars span.s2{animation-delay:.18s}.win-stars span.s3{animation-delay:.36s}
+  .win-stars span.off{color:#39406e;text-shadow:none}
+  @keyframes starPop{from{transform:scale(0) rotate(-40deg);opacity:0}to{transform:scale(1) rotate(0);opacity:1}}
+  .win-panel{animation:panelIn .45s ease-out both}
+  @keyframes panelIn{from{opacity:0;transform:scale(.92) translateY(10px)}to{opacity:1;transform:none}}
+  .lvl-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;width:100%;max-width:430px;max-height:44dvh;overflow:auto;padding:2px}
+  .lvl-grid button{background:#18204a;color:#fff;border:1px solid #2a3565;border-radius:10px;padding:6px 2px 5px;font-weight:800;cursor:pointer;font-size:14px;line-height:1.3}
+  .lvl-grid button .goal{display:block;font-size:10px;color:#9aa3d0;font-weight:700}
+  .lvl-grid button .st{display:block;font-size:10px;color:#ffd94d;letter-spacing:1px}
+  .lvl-grid button .st .off{color:#39406e}
+  .lvl-grid button:disabled{opacity:.45;cursor:default}
+  .lvl-grid button.cur{border-color:#ffd94d}
+  .skin-row{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;max-width:450px}
+  .skin-row button{background:#18204a;border:1px solid #2a3565;border-radius:10px;padding:6px 8px;cursor:pointer;color:#cfd6ff;font-weight:700;display:flex;flex-direction:column;align-items:center;gap:2px;font-size:11px;min-width:72px}
+  .skin-row button img{width:42px;height:42px;object-fit:contain}
+  .skin-row button.sel{border-color:#ffd94d;color:#ffd94d}
+  .skin-row button:disabled{opacity:.55;cursor:default}
+  .chest-row{display:flex;align-items:center;gap:10px;justify-content:center;color:#cfd6ff;font-size:13.5px;font-weight:700;flex-wrap:wrap}
+  .chest-row img{width:44px;height:38px;object-fit:contain}
+  .chest-ready{animation:chestPulse 1s ease-in-out infinite;cursor:pointer}
+  @keyframes chestPulse{0%,100%{transform:scale(1)}50%{transform:scale(1.13) rotate(-2deg)}}
+  .chest-big{width:130px;height:113px;object-fit:contain;animation:chestOpen .8s ease-in-out infinite alternate}
+  @keyframes chestOpen{from{transform:scale(1) rotate(-2deg)}to{transform:scale(1.07) rotate(2deg)}}
+  .cal-head{display:flex;gap:14px;align-items:center;justify-content:center;color:#ffd94d;font-weight:800}
+  .cal-grid{display:grid;grid-template-columns:repeat(7,1fr);gap:6px;width:100%;max-width:400px}
+  .cal-grid .dow{font-size:10.5px;color:#9aa3d0;font-weight:800;text-align:center;padding:2px 0}
+  .cal-grid button{border-radius:9px;padding:7px 1px 5px;font-weight:800;cursor:pointer;font-size:13px;line-height:1.3;border:1px solid #2a3565;background:#18204a;color:#fff}
+  .cal-grid button .sub{display:block;font-size:10px;font-weight:700;color:#ffd94d}
+  .cal-grid button.done{border-color:#3f9e57;background:#14301f;cursor:default}
+  .cal-grid button.today{border-color:#ffd94d;background:#2a2140}
+  .cal-grid button.locked{opacity:.4;cursor:default}
+  .cal-grid .blank{visibility:hidden}
+  .stats-box{background:#101736;border:1px solid #2a3565;border-radius:12px;padding:10px 18px;color:#cfd6ff;font-size:14px;line-height:1.75;max-width:520px}
+  .stats-box b{color:#ffd94d}
+  .stats-box button{background:linear-gradient(90deg,#8b5cf6,#22d3ee);color:#fff;border:0;border-radius:8px;padding:7px 14px;font-weight:800;cursor:pointer;margin-top:6px}
+  .page-under{max-width:720px;margin:18px auto 0;width:100%}
+  .page-under h1{margin:6px 0 8px;font-size:26px}
+</style>
+</head>
+<body>
+<div class="game-wrap">
+  <div id="stage">
+    <div class="hud">
+      <div class="hud-row">
+        <a class="icon-btn" id="backBtn" href="../../" aria-label="Back to all games">←</a>
+        <span id="hudLength">Length: 0</span>
+        <span id="hudRank">Rank: –</span>
+        <span id="hudCoins">🪙 0</span>
+        <button class="icon-btn" id="langBtn" aria-label="Language">EN</button>
+        <button class="icon-btn" id="soundBtn" aria-label="Sound">🔊</button>
+        <button class="icon-btn" id="fullBtn" aria-label="Full screen">⛶</button>
+      </div>
+      <div id="leaderLine">🏆 —</div>
+      <div id="hudNote" aria-live="polite"></div>
+    </div>
+    <div class="board">
+    <canvas id="game" width="540" height="800"></canvas>
+
+    <div id="splash">
+      <img class="art" src="../../assets/images/snake-arena/thumbnail.webp" alt="Snake Arena">
+      <div class="shade"></div>
+      <div class="splash-in">
+        <div class="brand"><img src="../../assets/images/ui/logo.png" alt="">GoPlayNova</div>
+        <h2>Snake Arena</h2>
+        <div class="tap" data-i18n="tapStart">Tap to start</div>
+      </div>
+    </div>
+
+    <div class="overlay" id="startOverlay" style="justify-content:flex-start">
+      <img class="hero-art" id="heroArt" src="../../assets/images/snake-arena/head-emerald.png" alt="">
+      <h2 data-i18n="startTitle">Grow huge. Trap them all!</h2>
+      <p data-i18n="startText">Eat glowing orbs to grow, hold boost to dart across the arena, and cut across rival snakes so they crash into you. If your head touches another snake, you burst into orbs!</p>
+      <div class="btn-row">
+        <button class="big-btn" id="endlessBtn">▶ <span data-i18n="endless">Endless arena</span></button>
+        <button class="ghost-btn" id="missionsBtn">🎯 <span data-i18n="missions">Missions</span></button>
+      </div>
+      <div class="btn-row">
+        <button class="ghost-btn" id="dailyBtn">📅 <span data-i18n="daily">Daily challenge</span></button>
+        <button class="ghost-btn" id="giftBtn">🎁 <span data-i18n="gifts">Gifts &amp; calendar</span></button>
+        <button class="ghost-btn" id="chestBtn" style="display:none">🧰 <span data-i18n="chestReady">Chest ready!</span></button>
+      </div>
+      <div class="skin-row" id="skinRow"></div>
+      <div class="chest-row" id="shopRow"></div>
+      <div class="chest-row" id="chestRow"></div>
+      <div class="stats-box" id="statsBox"></div>
+    </div>
+
+    <div class="overlay hidden" id="missionsOverlay" style="justify-content:flex-start">
+      <h2 data-i18n="missions">Missions</h2>
+      <div class="chest-row" id="chestRow2"></div>
+      <div class="lvl-grid" id="lvlGrid"></div>
+      <div class="btn-row">
+        <button class="ghost-btn" id="missionsGiftBtn">🎁 <span data-i18n="gifts">Gifts &amp; calendar</span></button>
+        <button class="big-btn" id="missionsCloseBtn" data-i18n="close">Close</button>
+      </div>
+    </div>
+
+    <div class="overlay hidden" id="winOverlay">
+      <div class="win-panel" style="display:flex;flex-direction:column;align-items:center;gap:12px">
+        <h2 id="winTitle">🎉 Mission complete!</h2>
+        <div class="win-stars" id="winStars"></div>
+        <p id="winText"></p>
+        <div class="btn-row">
+          <button class="big-btn" id="nextBtn">▶ <span data-i18n="nextMission">Next mission</span></button>
+          <button class="ghost-btn" id="winRetryBtn" data-i18n="retry">↻ Retry</button>
+          <button class="ghost-btn" id="winMenuBtn" data-i18n="menu">Menu</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="overlay hidden" id="overOverlay">
+      <div class="win-panel" style="display:flex;flex-direction:column;align-items:center;gap:12px">
+        <h2 id="overTitle">Game over!</h2>
+        <p id="overText"></p>
+        <div class="btn-row">
+          <button class="big-btn" id="overRetryBtn" data-i18n="retry">↻ Retry</button>
+          <button class="ghost-btn" id="overMenuBtn" data-i18n="menu">Menu</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="overlay hidden" id="pauseOverlay">
+      <h2 data-i18n="pauseTitle">Paused</h2>
+      <div class="btn-row">
+        <button class="big-btn" id="resumeBtn" data-i18n="resume">▶ Resume</button>
+        <button class="ghost-btn" id="pauseRetryBtn" data-i18n="retry">↻ Retry</button>
+        <button class="ghost-btn" id="pauseMissionsBtn">🎯 <span data-i18n="missions">Missions</span></button>
+        <button class="ghost-btn" id="pauseMenuBtn" data-i18n="menu">Menu</button>
+      </div>
+    </div>
+
+    <div class="overlay hidden" id="giftOverlay" style="justify-content:flex-start">
+      <h2 id="giftTitle">🎁 Daily Gifts</h2>
+      <p id="giftText"></p>
+      <div class="cal-head" id="calHead"></div>
+      <div class="cal-grid" id="calGrid"></div>
+      <div class="stats-box" id="giftBox" style="display:none"></div>
+      <div class="btn-row">
+        <button class="big-btn" id="giftCloseBtn" data-i18n="close">Close</button>
+      </div>
+    </div>
+
+    <div class="overlay hidden" id="chestOverlay">
+      <h2 data-i18n="chestTitle">⭐ Mission Chest!</h2>
+      <img class="chest-big" src="../../assets/images/snake-arena/chest.png" alt="Mission chest">
+      <p id="chestText"></p>
+      <div class="btn-row">
+        <button class="big-btn" id="chestClaimBtn" data-i18n="claim">🎁 Claim</button>
+        <button class="ghost-btn" id="chestCloseBtn" data-i18n="close">Close</button>
+      </div>
+    </div>
+    </div>
+    <div class="actionbar">
+      <button id="boostBtn">⚡ <span data-i18n="boost">Boost</span></button>
+      <button id="pauseBtn">⏸ <span data-i18n="pause">Pause</span></button>
+      <button id="restartBtn">↻ <span data-i18n="retry">Retry</span></button>
+      <button id="menuBtn">☰ <span data-i18n="menu">Menu</span></button>
+    </div>
+  </div>
+
+  <div class="page-under">
+    <h1>Snake Arena</h1>
+    <p class="desc" data-i18n="long">The arena gates are open! Snake Arena is a free snake .io game you can play online: steer your snake through a living arena of rival AI snakes, eat glowing orbs to grow longer and thicker, hold boost to dart ahead — and cut across a rival's path so its head crashes into your body and bursts into a feast of orbs. Chase endless best lengths, clear 30 missions, beat the seeded daily challenge, collect 10 glossy skins and climb the rank titles — all saved in your browser, no download, no account, just press Play.</p>
+    <p class="note" data-i18n="how">How to play: drag your finger, move the mouse or use the arrow keys to steer — your snake follows your direction. Hold the Boost button, Space or the mouse to speed up; boosting slowly sheds length, so spend it wisely. Eat orbs to grow. If your head touches another snake's body you die and burst into orbs; if a rival's head touches you, it dies instead — the classic trap is boosting across a smaller snake's path. In a head-on crash the bigger snake wins. Stay inside the glowing arena border, watch the live leaderboard, and use missions and the daily challenge to earn coins for skins and head-start length.</p>
+    <section class="details">
+      <h2 data-i18n="detailsTitle">About Snake Arena</h2>
+      <p data-i18n="details">Snake Arena is a free .io-style snake game built for the browser: a large circular arena, a camera that follows your snake, and 15–25 AI rival snakes that wander, hunt food, flee bigger heads and occasionally cut across smaller snakes — so every run feels alive. Endless mode is pure length chasing with personal bests and rank titles; 30 missions mix length, orb, kill, survival and leaderboard goals with star ratings; a seeded daily challenge gives every player the same arena and target each day, with a monthly calendar and streak gifts. Coins earned from missions, kills and chests unlock 10 generated skins and head-start length. Your progress is saved in your browser. No download, no sign-up — play free on mobile and desktop.</p>
+    </section>
+  </div>
+</div>
+<footer class="site-footer">
+  <div class="footer-in">
+    <div>
+      <div class="footer-brand"><img src="../../assets/images/ui/logo.png" alt="GoPlayNova logo" width="34" height="34"><span class="logo">GoPlayNova</span></div>
+      <p class="footer-about">Free online games in your browser — no download, no sign-up. Play on mobile and desktop, in English, Arabic and French.</p>
+    </div>
+    <nav aria-label="Game categories">
+      <h4>Categories</h4>
+      <ul>
+        <li><a href="../../#most-played">Most Played</a></li>
+        <li><a href="../../#puzzle">Puzzle</a></li>
+        <li><a href="../../#match-3">Match-3</a></li>
+        <li><a href="../../#mahjong">Mahjong</a></li>
+        <li><a href="../../#cards">Cards</a></li>
+        <li><a href="../../#racing">Racing</a></li>
+        <li><a href="../../#arcade">Arcade</a></li>
+        <li><a href="../../#sports">Sports</a></li>
+      </ul>
+    </nav>
+    <nav aria-label="Legal">
+      <h4>Legal</h4>
+      <ul>
+        <li><a class="legal-link" data-page="privacy" data-i18n="privacy" href="../../privacy.html">Privacy Policy</a></li>
+        <li><a class="legal-link" data-page="terms" data-i18n="terms" href="../../terms.html">Terms of Service</a></li>
+        <li><a class="legal-link" data-page="about" data-i18n="about" href="../../about.html">About Us</a></li>
+        <li><a class="legal-link" data-page="contact" data-i18n="contact" href="../../contact.html">Contact</a></li>
+        <li><a class="legal-link" data-page="cookies" data-i18n="cookies" href="../../cookies.html">Cookie Policy</a></li>
+      </ul>
+    </nav>
+    <nav aria-label="Language">
+      <h4>Languages</h4>
+      <ul>
+        <li><a href="../../">English</a></li>
+        <li><a href="../../ar/">العربية</a></li>
+        <li><a href="../../fr/">Français</a></li>
+      </ul>
+    </nav>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2026 GoPlayNova. All rights reserved.</span>
+    <span>Free online games — no download, no sign-up.</span>
+  </div>
+</footer>
+<script>
+"use strict";
+/* CORE START — pure simulation, no DOM (extracted by the logic tests) */
+const ARENA_R = 2400;
+const SKIN_IDS = ["emerald","ruby","sapphire","honey","galaxy","rainbow","candy","ice","jungle","royal"];
+const SKIN_COSTS = [0,100,200,350,550,800,1100,1500,2100,3000];
+const BOT_NAMES = ["Viper","Noodle","Ziggy","Slinky","Cobra","Mamba","Pretzel","Wiggles","Sahara","Pixel","Comet","Basil","Turbo","Mochi","Raptor","Juno","Kaa","Sushi","Bolt","Vega","Nagini","Pepper","Orbit","Loki"];
+const RANK_AT = [0,150,300,500,800,1200,1800];
+const CHEST_AT = [10,25,45,70,90];
+const STREAK_GIFTS = { 3:{coins:60,head:0}, 7:{coins:140,head:1}, 14:{coins:260,head:1}, 30:{coins:600,head:3} };
+const HEAD_START_COST = 120, HEAD_START_BONUS = 40;
+function clamp(v,a,b){ return v<a?a:(v>b?b:v); }
+function hashString(s){ let h=2166136261; for(let i=0;i<s.length;i++){ h^=s.charCodeAt(i); h=Math.imul(h,16777619); } return h>>>0; }
+function mulberry32(seed){ let a=seed>>>0; return function(){ a|=0; a=(a+0x6D2B79F5)|0; let t=Math.imul(a^(a>>>15),1|a); t=(t+Math.imul(t^(t>>>7),61|t))^t; return ((t^(t>>>14))>>>0)/4294967296; }; }
+function angleDelta(a,b){ let d=(b-a)%(Math.PI*2); if(d>Math.PI)d-=Math.PI*2; if(d<-Math.PI)d+=Math.PI*2; return d; }
+function turnToward(cur,target,maxStep){ const d=angleDelta(cur,target); return cur+clamp(d,-maxStep,maxStep); }
+function snakeRadius(mass){ return Math.min(36, 14+Math.sqrt(Math.max(1,mass))*0.62); }
+function segmentCount(mass){ return Math.round(clamp(16+mass*0.45,16,240)); }
+function rankIndex(bestLength){ let r=0; for(let i=0;i<RANK_AT.length;i++) if(bestLength>=RANK_AT[i]) r=i; return r; }
+function missionDef(n){
+  const types=["length","orbs","kills","survive","rank"];
+  const type=types[(n-1)%5]; let target;
+  if(type==="length") target=120+n*18;
+  else if(type==="orbs") target=50+n*11;
+  else if(type==="kills") target=1+Math.floor(n/6);
+  else if(type==="survive") target=55+n*7;
+  else target=Math.max(1,6-Math.ceil(n/6));
+  return { n, type, target, par: 80+n*7 };
+}
+function missionComplete(def,st){
+  if(!def) return false;
+  if(def.type==="length") return st.maxLength>=def.target;
+  if(def.type==="orbs") return st.orbs>=def.target;
+  if(def.type==="kills") return st.kills>=def.target;
+  if(def.type==="survive") return st.time>=def.target;
+  if(def.type==="rank") return st.bestRank>0 && st.bestRank<=def.target && st.time>=15;
+  return false;
+}
+function missionStars(def,st){
+  if(!missionComplete(def,st)) return 0;
+  if(def.type==="survive"){
+    if(st.maxLength>=def.target*4.2) return 3;
+    if(st.maxLength>=def.target*2.6) return 2;
+    return 1;
+  }
+  if(st.time<=def.par*0.65) return 3;
+  if(st.time<=def.par) return 2;
+  return 1;
+}
+function dailyDef(dateStr){
+  const h=hashString("snake-daily-"+dateStr);
+  return { date:dateStr, seed:h, target:220+(h%161), timeLimit:120 };
+}
+function makeSnake(o){
+  const s={
+    id:o.id, name:o.name||"Snake", skin:o.skin||0, isPlayer:!!o.isPlayer,
+    alive:true, x:o.x||0, y:o.y||0, angle:o.angle||0, targetAngle:o.angle||0,
+    mass:o.mass||60, boost:false, kills:0, orbs:0, score:0,
+    trail:[], samples:[], shedT:0, thinkT:Math.random()*0.25, wander:o.angle||0,
+    aggression:o.aggression||0, respawnAt:0, spawnProtect:2, maxMass:o.mass||60
+  };
+  const n=segmentCount(s.mass), sp=snakeRadius(s.mass)*0.58;
+  for(let i=n*2;i>=0;i--) s.trail.push({x:s.x-Math.cos(s.angle)*sp*i*0.5, y:s.y-Math.sin(s.angle)*sp*i*0.5});
+  s.samples=sampleSegments(s);
+  return s;
+}
+function sampleSegments(s){
+  const count=segmentCount(s.mass), spacing=snakeRadius(s.mass)*0.58, out=[];
+  let need=0, acc=0;
+  const tr=s.trail;
+  if(!tr.length) return [{x:s.x,y:s.y}];
+  out.push({x:s.x,y:s.y});
+  for(let i=tr.length-1;i>0 && out.length<count;i--){
+    const a=tr[i], b=tr[i-1];
+    const d=Math.hypot(a.x-b.x,a.y-b.y);
+    acc+=d;
+    while(need+spacing<=acc && out.length<count){
+      need+=spacing;
+      const over=acc-need, f=d>0?1-over/d:0;
+      out.push({x:a.x+(b.x-a.x)*f, y:a.y+(b.y-a.y)*f});
+    }
+  }
+  while(out.length<count){
+    const last=out[out.length-1];
+    out.push({x:last.x-Math.cos(s.angle)*spacing, y:last.y-Math.sin(s.angle)*spacing});
+  }
+  return out;
+}
+function buildGrid(items,cell,get){
+  const g=new Map();
+  for(const it of items){
+    const p=get(it), k=Math.floor(p.x/cell)+","+Math.floor(p.y/cell);
+    let arr=g.get(k); if(!arr){ arr=[]; g.set(k,arr); } arr.push(it);
+  }
+  return g;
+}
+function queryGrid(g,cell,x,y,r){
+  const out=[], x0=Math.floor((x-r)/cell), x1=Math.floor((x+r)/cell), y0=Math.floor((y-r)/cell), y1=Math.floor((y+r)/cell);
+  for(let gx=x0;gx<=x1;gx++) for(let gy=y0;gy<=y1;gy++){
+    const arr=g.get(gx+","+gy); if(arr) for(const it of arr) out.push(it);
+  }
+  return out;
+}
+function leaderboard(snakes){
+  return snakes.filter(s=>s.alive).slice().sort((a,b)=>b.mass-a.mass || b.score-a.score || a.id-b.id);
+}
+function resolveHeadOn(a,b){
+  if(a.mass>=b.mass*1.12) return [b];
+  if(b.mass>=a.mass*1.12) return [a];
+  return [a,b];
+}
+function spawnFood(state,n,near){
+  const rng=state.rng;
+  for(let i=0;i<n;i++){
+    let x,y;
+    if(near){ x=near.x+(rng()-0.5)*260; y=near.y+(rng()-0.5)*260; }
+    else { const a=rng()*Math.PI*2, r=Math.sqrt(rng())*(ARENA_R-90); x=Math.cos(a)*r; y=Math.sin(a)*r; }
+    const d=Math.hypot(x,y); if(d>ARENA_R-40){ x*= (ARENA_R-40)/d; y*=(ARENA_R-40)/d; }
+    const gold=rng()<0.09;
+    state.foods.push({x,y,v:gold?3:1,c:gold?2:Math.floor(rng()*4),r:gold?11:8});
+  }
+}
+function safeSpawn(state,rng){
+  for(let tries=0;tries<40;tries++){
+    const a=rng()*Math.PI*2, r=300+Math.sqrt(rng())*(ARENA_R-650);
+    const x=Math.cos(a)*r, y=Math.sin(a)*r;
+    let ok=true;
+    for(const s of state.snakes){ if(s.alive && Math.hypot(s.x-x,s.y-y)<380){ ok=false; break; } }
+    if(ok) return {x,y,angle:rng()*Math.PI*2};
+  }
+  const a=rng()*Math.PI*2;
+  return {x:Math.cos(a)*900,y:Math.sin(a)*900,angle:rng()*Math.PI*2};
+}
+function spawnBot(state,id){
+  const rng=state.rng, p=safeSpawn(state,rng);
+  const roll=rng();
+  const mass=roll<0.62?45+rng()*130:(roll<0.92?175+rng()*230:405+rng()*260);
+  return makeSnake({id,name:BOT_NAMES[Math.floor(rng()*BOT_NAMES.length)],skin:Math.floor(rng()*10),x:p.x,y:p.y,angle:p.angle,mass,aggression:rng()});
+}
+function createArena(opts){
+  opts=opts||{};
+  const rng=mulberry32(opts.seed||12345);
+  const state={rng,time:0,snakes:[],foods:[],events:[],nextId:1,botTarget:opts.bots==null?19:opts.bots,foodTarget:700};
+  const player=makeSnake({id:0,name:opts.playerName||"You",skin:opts.skin||0,isPlayer:true,x:0,y:0,angle:-Math.PI/2,mass:60+(opts.headStart?HEAD_START_BONUS:0)});
+  state.snakes.push(player); state.player=player;
+  for(let i=0;i<state.botTarget;i++) state.snakes.push(spawnBot(state,state.nextId++));
+  spawnFood(state,state.foodTarget);
+  return state;
+}
+function chooseBotTarget(bot,state,foodGrid,segGrid){
+  const rng=state.rng;
+  let vx=0, vy=0, boost=false;
+  const distC=Math.hypot(bot.x,bot.y);
+  if(distC>ARENA_R-520){ const w=(distC-(ARENA_R-520))/220+0.6; vx+=-bot.x/(distC||1)*w*2.4; vy+=-bot.y/(distC||1)*w*2.4; }
+  let prey=null, preyD=1e9, threatened=false;
+  for(const s of state.snakes){
+    if(s===bot||!s.alive) continue;
+    const dx=s.x-bot.x, dy=s.y-bot.y, d=Math.hypot(dx,dy);
+    if(s.mass>bot.mass*1.08 && d<430){ threatened=true; const w=(430-d)/430*3.6; vx-=dx/(d||1)*w; vy-=dy/(d||1)*w; if(d<260&&bot.mass>45) boost=true; }
+    if(bot.aggression>0.45 && bot.mass>s.mass*1.28 && d<560 && d<preyD){ prey=s; preyD=d; }
+  }
+  // avoid bodies directly ahead
+  const aheadX=bot.x+Math.cos(bot.angle)*120, aheadY=bot.y+Math.sin(bot.angle)*120;
+  for(const seg of queryGrid(segGrid,180,aheadX,aheadY,150)){
+    if(seg.owner===bot) continue;
+    const dx=aheadX-seg.x, dy=aheadY-seg.y, d=Math.hypot(dx,dy);
+    if(d<105){ vx+=dx/(d||1)*1.7; vy+=dy/(d||1)*1.7; }
+  }
+  if(prey&&!threatened){
+    const tx=prey.x+Math.cos(prey.angle)*190, ty=prey.y+Math.sin(prey.angle)*190;
+    vx+=(tx-bot.x)/Math.max(120,preyD)*1.9; vy+=(ty-bot.y)/Math.max(120,preyD)*1.9;
+    if(preyD<330&&bot.mass>55) boost=true;
+  } else if(!threatened) {
+    let best=null,bd=1e18;
+    for(const f of queryGrid(foodGrid,180,bot.x,bot.y,560)){
+      const d=(f.x-bot.x)*(f.x-bot.x)+(f.y-bot.y)*(f.y-bot.y);
+      const score=d/(f.v*f.v);
+      if(score<bd){ bd=score; best=f; }
+    }
+    if(best){ const d=Math.sqrt(bd)||1; vx+=(best.x-bot.x)/d*1.25; vy+=(best.y-bot.y)/d*1.25; }
+  }
+  bot.wander+=(rng()-0.5)*0.9;
+  vx+=Math.cos(bot.wander)*0.32; vy+=Math.sin(bot.wander)*0.32;
+  if(Math.abs(vx)+Math.abs(vy)<0.01) return {angle:bot.angle,boost:false};
+  return {angle:Math.atan2(vy,vx),boost};
+}
+function killSnake(state,s,killer){
+  if(!s.alive) return;
+  s.alive=false; s.respawnAt=state.time+2.5;
+  const samples=s.samples.length?s.samples:sampleSegments(s);
+  const step=Math.max(1,Math.floor(samples.length/46));
+  for(let i=0;i<samples.length;i+=step){
+    const p=samples[i];
+    state.foods.push({x:p.x+(state.rng()-0.5)*24,y:p.y+(state.rng()-0.5)*24,v:4,c:Math.floor(state.rng()*4),r:12});
+  }
+  if(killer&&killer!==s){ killer.kills++; killer.score+=150; state.events.push({type:"kill",id:killer.id,victim:s.id}); }
+  state.events.push({type:"death",id:s.id,killerId:killer?killer.id:-1,isPlayer:!!s.isPlayer});
+}
+function stepArena(state,dt){
+  state.events.length=0;
+  state.time+=dt;
+  const alive=state.snakes.filter(s=>s.alive);
+  // grids from current positions
+  const segItems=[];
+  const anyThink=alive.some(s=>!s.isPlayer&&s.thinkT-dt<=0);
+  if(anyThink) for(const s of alive){ for(let i=3;i<s.samples.length;i+=2) segItems.push({x:s.samples[i].x,y:s.samples[i].y,owner:s}); }
+  const segGrid=anyThink?buildGrid(segItems,180,p=>p):new Map();
+  const foodGrid=buildGrid(state.foods,180,p=>p);
+  for(const s of alive){
+    if(!s.isPlayer){
+      s.thinkT-=dt;
+      if(s.thinkT<=0){ s.thinkT=0.22+state.rng()*0.12; const c=chooseBotTarget(s,state,foodGrid,segGrid); s.targetAngle=c.angle; s.boost=c.boost; }
+    }
+    const turnRate=Math.max(2.3,3.6-Math.min(1.1,s.mass/520));
+    s.angle=turnToward(s.angle,s.targetAngle,turnRate*dt);
+    const boosting=s.boost&&s.mass>30;
+    let speed=178-Math.min(35,s.mass*0.025);
+    if(boosting){
+      speed+=148; s.mass-=6*dt; s.shedT-=dt;
+      if(s.shedT<=0){
+        s.shedT=0.22;
+        const tail=s.samples[s.samples.length-1]||{x:s.x,y:s.y};
+        state.foods.push({x:tail.x,y:tail.y,v:2,c:Math.floor(state.rng()*4),r:9});
+      }
+    }
+    s.x+=Math.cos(s.angle)*speed*dt;
+    s.y+=Math.sin(s.angle)*speed*dt;
+    const lastTrail=s.trail[s.trail.length-1];
+    if(!lastTrail||Math.hypot(s.x-lastTrail.x,s.y-lastTrail.y)>=5) s.trail.push({x:s.x,y:s.y});
+    const maxTrail=segmentCount(s.mass)*3+80;
+    if(s.trail.length>maxTrail+500) s.trail.splice(0,s.trail.length-maxTrail);
+    if(s.spawnProtect>0) s.spawnProtect-=dt;
+    s.maxMass=Math.max(s.maxMass,s.mass);
+  }
+  for(const s of alive) s.samples=sampleSegments(s);
+  // boundary
+  for(const s of alive){ if(s.alive&&Math.hypot(s.x,s.y)>ARENA_R) killSnake(state,s,null); }
+  // eating
+  const eaten=new Set();
+  for(const s of alive){
+    if(!s.alive) continue;
+    const rr=snakeRadius(s.mass)+16;
+    for(const f of queryGrid(foodGrid,180,s.x,s.y,rr+14)){
+      if(eaten.has(f)) continue;
+      if(Math.hypot(f.x-s.x,f.y-s.y)<=rr){
+        eaten.add(f); s.mass+=f.v; s.score+=f.v*10; s.orbs++;
+        if(s.isPlayer) state.events.push({type:"eat",id:s.id,v:f.v});
+      }
+    }
+  }
+  if(eaten.size) state.foods=state.foods.filter(f=>!eaten.has(f));
+  // head-on-head
+  for(let i=0;i<alive.length;i++){
+    const a=alive[i]; if(!a.alive) continue;
+    for(let j=i+1;j<alive.length;j++){
+      const b=alive[j]; if(!b.alive) continue;
+      const dx=b.x-a.x, dy=b.y-a.y, d=Math.hypot(dx,dy);
+      if(d>(snakeRadius(a.mass)+snakeRadius(b.mass))*0.74||d===0) continue;
+      const nx=dx/d, ny=dy/d;
+      const aToward=Math.cos(a.angle)*nx+Math.sin(a.angle)*ny;
+      const bToward=-(Math.cos(b.angle)*nx+Math.sin(b.angle)*ny);
+      if(aToward>0.22&&bToward>0.22){
+        const losers=resolveHeadOn(a,b);
+        for(const loser of losers) killSnake(state,loser,loser===a?b:a);
+      }
+    }
+  }
+  // head vs body
+  const segItems2=[];
+  for(const s of alive){ if(!s.alive) continue; for(let i=3;i<s.samples.length;i+=2) segItems2.push({x:s.samples[i].x,y:s.samples[i].y,owner:s}); }
+  const segGrid2=buildGrid(segItems2,180,p=>p);
+  for(const s of alive){
+    if(!s.alive||s.spawnProtect>0) continue;
+    const hr=snakeRadius(s.mass);
+    for(const seg of queryGrid(segGrid2,180,s.x,s.y,hr+42)){
+      if(seg.owner===s||!seg.owner.alive) continue;
+      const lim=(hr+snakeRadius(seg.owner.mass))*0.78;
+      if(Math.hypot(seg.x-s.x,seg.y-s.y)<lim){ killSnake(state,s,seg.owner); break; }
+    }
+  }
+  // respawn bots to keep population
+  let botCount=state.snakes.filter(s=>!s.isPlayer&&s.alive).length;
+  for(const s of state.snakes){
+    if(!s.isPlayer&&!s.alive&&state.time>=s.respawnAt&&botCount<state.botTarget){
+      const fresh=spawnBot(state,s.id);
+      Object.assign(s,fresh); botCount++;
+    }
+  }
+  if(state.foods.length<state.foodTarget) spawnFood(state,Math.min(14,state.foodTarget-state.foods.length));
+  return state.events;
+}
+/* CORE END */
+</script>
+<script>
+"use strict";
+const $=id=>document.getElementById(id);
+const IMG_DIR="../../assets/images/snake-arena/";
+const AUD_DIR="../../assets/audio/snake-arena/";
+const IMGS={};
+function loadImg(key,src){ const im=new Image(); im.src=src; IMGS[key]=im; return im; }
+SKIN_IDS.forEach(id=>{ loadImg("head-"+id,IMG_DIR+"head-"+id+".png"); loadImg("body-"+id,IMG_DIR+"body-"+id+".png"); });
+["orb-cyan","orb-pink","orb-gold","orb-green","coin","chest","crown","star"].forEach(n=>loadImg(n,IMG_DIR+n+".png"));
+loadImg("arena",IMG_DIR+"arena.webp"); loadImg("thumb",IMG_DIR+"thumbnail.webp");
+const ORB_KEYS=["orb-cyan","orb-pink","orb-gold","orb-green"];
+const SFX={};
+["click","eat","boost","kill","death","win","coin","chest"].forEach(n=>{ const a=new Audio(AUD_DIR+n+".mp3"); a.preload="auto"; SFX[n]=a; });
+const music=new Audio(AUD_DIR+"music.mp3"); music.loop=true; music.volume=0.42;
+
+const I18N={
+en:{
+ tapStart:"Tap to start",startTitle:"Grow huge. Trap them all!",
+ startText:"Eat glowing orbs to grow, hold boost to dart across the arena, and cut across rival snakes so they crash into you. If your head touches another snake, you burst into orbs!",
+ endless:"Endless arena",missions:"Missions",daily:"Daily challenge",gifts:"Gifts & calendar",chestReady:"Chest ready!",
+ close:"Close",menu:"Menu",retry:"↻ Retry",nextMission:"Next mission",pauseTitle:"Paused",resume:"▶ Resume",pause:"Pause",claim:"🎁 Claim",chestTitle:"⭐ Mission Chest!",boost:"Boost",
+ long:"The arena gates are open! Snake Arena is a free snake .io game you can play online: steer your snake through a living arena of rival AI snakes, eat glowing orbs to grow longer and thicker, hold boost to dart ahead — and cut across a rival's path so its head crashes into your body and bursts into a feast of orbs. Chase endless best lengths, clear 30 missions, beat the seeded daily challenge, collect 10 glossy skins and climb the rank titles — all saved in your browser, no download, no account, just press Play.",
+ how:"How to play: drag your finger, move the mouse or use the arrow keys to steer — your snake follows your direction. Hold the Boost button, Space or the mouse to speed up; boosting slowly sheds length, so spend it wisely. Eat orbs to grow. If your head touches another snake's body you die and burst into orbs; if a rival's head touches you, it dies instead — the classic trap is boosting across a smaller snake's path. In a head-on crash the bigger snake wins. Stay inside the glowing arena border, watch the live leaderboard, and use missions and the daily challenge to earn coins for skins and head-start length.",
+ detailsTitle:"About Snake Arena",
+ details:"Snake Arena is a free .io-style snake game built for the browser: a large circular arena, a camera that follows your snake, and 15–25 AI rival snakes that wander, hunt food, flee bigger heads and occasionally cut across smaller snakes — so every run feels alive. Endless mode is pure length chasing with personal bests and rank titles; 30 missions mix length, orb, kill, survival and leaderboard goals with star ratings; a seeded daily challenge gives every player the same arena and target each day, with a monthly calendar and streak gifts. Coins earned from missions, kills and chests unlock 10 generated skins and head-start length. Your progress is saved in your browser. No download, no sign-up — play free on mobile and desktop.",
+ privacy:"Privacy Policy",terms:"Terms of Service",about:"About Us",contact:"Contact",cookies:"Cookie Policy",
+ lengthW:"Length",rankW:"Rank",bestW:"Best length",bestScoreW:"Best score",killsW:"Kills",gamesW:"Games",starsW:"Mission stars",streakW:"Day streak",titleW:"Rank title",coinsW:"Coins",
+ skins:["Emerald","Ruby","Sapphire","Honey","Galaxy","Rainbow","Candy","Ice Crystal","Jungle","Royal Gold"],
+ ranks:["Hatchling","Slitherer","Hunter","Viper","Arena Star","Snake Lord","Arena Legend"],
+ goalLength:n=>`Reach length ${n}`,goalOrbs:n=>`Eat ${n} orbs`,goalKills:n=>`Trap ${n} snake${n>1?"s":""}`,goalSurvive:n=>`Survive ${n}s`,goalRank:n=>`Reach top ${n}`,
+ missionW:n=>`Mission ${n}`,dailyGoal:(n,s)=>`Daily: reach length ${n} in ${s}s`,
+ winMission:"🎉 Mission complete!",winDaily:"🎉 Daily challenge complete!",overTitle:"💥 You burst into orbs!",failTitle:"Mission failed",
+ winText:(len,coins)=>`Length ${len} · +${coins} coins earned!`,
+ overText:(len,rank,best,coins)=>`Final length ${len} · Rank #${rank} · Best ${best} · +${coins} coins`,
+ newBest:"🏆 New best length!",noteKill:name=>`💥 You trapped ${name}!`,noteDanger:"⚠ Arena border! Turn back!",noteBoost:"⚡ Boosting sheds length",
+ noteDailyLeft:(n,s)=>`Daily target ${n} · ${s}s left`,noteMission:(g,p)=>`${g} · ${p}`,
+ chestText:n=>`Your missions earned ${n} stars! This chest holds +250 coins and +1 head-start.`,
+ giftTitle:"🎁 Daily Gifts & Calendar",
+ giftText:"Play every day to grow your streak, and beat the seeded daily challenge — everyone gets the same arena and target. Green days are done; tap today or any earlier day this month to play its challenge.",
+ streakReady:d=>`🔥 ${d}-day streak gift ready!`,claimGift:"Claim gift",claimedW:"Claimed ✓",
+ giftReward:(c,h)=>`+${c} coins${h?` · +${h} head-start`:""}`,
+ shopHead:(n,c)=>`Head-start +${HEAD_START_BONUS} length ×${n} · buy for ${c}🪙`,armHead:"Use next run",armedHead:"Armed ✓",
+ notEnough:"Not enough coins yet — clear missions and trap snakes!",
+ youW:"You",dailyDoneW:"Done ✓",lockedW:"Locked"
+},
+ar:{
+ tapStart:"انقر للبدء",startTitle:"اكبر كثيرًا وأوقع بهم جميعًا!",
+ startText:"كُل الكرات المتوهجة لتكبر، واضغط باستمرار على التعزيز لتنطلق في الحلبة، واقطع طريق الثعابين المنافسة لتصطدم بك. إذا لمس رأسك ثعبانًا آخر، انفجرت إلى كرات!",
+ endless:"الحلبة اللانهائية",missions:"المهمات",daily:"تحدي اليوم",gifts:"الهدايا والتقويم",chestReady:"الصندوق جاهز!",
+ close:"إغلاق",menu:"القائمة",retry:"↻ إعادة",nextMission:"المهمة التالية",pauseTitle:"إيقاف مؤقت",resume:"▶ متابعة",pause:"إيقاف",claim:"🎁 استلام",chestTitle:"⭐ صندوق المهمات!",boost:"تعزيز",
+ long:"بوابات الحلبة مفتوحة! لعبة حلبة الثعابين هي لعبة ثعابين مجانية من نوع .io يمكنك لعبها على الإنترنت: قُد ثعبانك في حلبة حية مليئة بالثعابين المنافسة، وكُل الكرات المتوهجة لتصبح أطول وأسمك، واضغط على التعزيز لتنطلق إلى الأمام — واقطع طريق منافس فيصطدم رأسه بجسمك وينفجر إلى وليمة من الكرات. طارد أفضل الأطوال في الوضع اللانهائي، وأكمل 30 مهمة، وتغلّب على تحدي اليوم المولّد بالبذرة، واجمع 10 مظاهر لامعة وارتقِ في ألقاب الرتب — وكلها محفوظة في متصفحك، بلا تحميل وبلا حساب، فقط اضغط «العب».",
+ how:"طريقة اللعب: اسحب إصبعك أو حرّك الفأرة أو استخدم مفاتيح الأسهم للتوجيه — يتبع ثعبانك اتجاهك. اضغط باستمرار على زر التعزيز أو المسافة أو الفأرة للإسراع؛ التعزيز يُنقص الطول ببطء، فأنفقه بحكمة. كُل الكرات لتكبر. إذا لمس رأسك جسم ثعبان آخر متّ وانفجرت إلى كرات؛ وإذا لمس رأس منافس جسمك مات هو بدلًا منك — والفخ الكلاسيكي هو التعزيز قاطعًا طريق ثعبان أصغر. في الاصطدام وجهًا لوجه يفوز الثعبان الأكبر. ابقَ داخل حدود الحلبة المتوهجة، وراقب لوحة المتصدرين الحية، واستخدم المهمات وتحدي اليوم لكسب العملات من أجل المظاهر وطول البداية الإضافي.",
+ detailsTitle:"حول لعبة حلبة الثعابين",
+ details:"لعبة حلبة الثعابين هي لعبة ثعابين مجانية على طراز .io مصممة للمتصفح: حلبة دائرية كبيرة، وكاميرا تتبع ثعبانك، ومن 15 إلى 25 ثعبانًا منافسًا يتجول ويطارد الطعام ويهرب من الرؤوس الأكبر ويقطع أحيانًا طريق الثعابين الأصغر — فتبدو كل جولة حية. الوضع اللانهائي مطاردة خالصة للطول مع أفضل أرقامك وألقاب الرتب؛ و30 مهمة تمزج بين أهداف الطول والكرات والإيقاع بالمنافسين والبقاء ولوحة المتصدرين مع تقييم بالنجوم؛ وتحدٍّ يومي مولّد بالبذرة يمنح كل لاعب الحلبة نفسها والهدف نفسه كل يوم، مع تقويم شهري وهدايا للتتابع. العملات المكتسبة من المهمات والإيقاع بالمنافسين والصناديق تفتح 10 مظاهر مولّدة وطول بداية إضافيًا. تقدمك محفوظ في متصفحك. بلا تحميل وبلا تسجيل — العب مجانًا على الهاتف والحاسوب.",
+ privacy:"سياسة الخصوصية",terms:"شروط الخدمة",about:"من نحن",contact:"اتصل بنا",cookies:"سياسة ملفات تعريف الارتباط",
+ lengthW:"الطول",rankW:"المركز",bestW:"أفضل طول",bestScoreW:"أفضل نقاط",killsW:"الإيقاعات",gamesW:"الألعاب",starsW:"نجوم المهمات",streakW:"تتابع الأيام",titleW:"لقب الرتبة",coinsW:"العملات",
+ skins:["الزمردي","الياقوتي","الياقوت الأزرق","العسلي","المجرة","قوس قزح","الحلوى","بلورة الجليد","الأدغال","الذهبي الملكي"],
+ ranks:["الصغير","المنزلق","الصياد","الأفعى","نجم الحلبة","سيد الثعابين","أسطورة الحلبة"],
+ goalLength:n=>`صِل إلى طول ${n}`,goalOrbs:n=>`كُل ${n} كرة`,goalKills:n=>`أوقع بـ${n} من الثعابين`,goalSurvive:n=>`اصمد ${n} ثانية`,goalRank:n=>`صِل إلى المراكز الـ${n} الأولى`,
+ missionW:n=>`المهمة ${n}`,dailyGoal:(n,s)=>`تحدي اليوم: صِل إلى طول ${n} في ${s} ثانية`,
+ winMission:"🎉 اكتملت المهمة!",winDaily:"🎉 اكتمل تحدي اليوم!",overTitle:"💥 انفجرت إلى كرات!",failTitle:"فشلت المهمة",
+ winText:(len,coins)=>`الطول ${len} · كسبت +${coins} عملة!`,
+ overText:(len,rank,best,coins)=>`الطول النهائي ${len} · المركز #${rank} · الأفضل ${best} · +${coins} عملة`,
+ newBest:"🏆 أفضل طول جديد!",noteKill:name=>`💥 أوقعت بـ${name}!`,noteDanger:"⚠ حدود الحلبة! عُد أدراجك!",noteBoost:"⚡ التعزيز يُنقص الطول",
+ noteDailyLeft:(n,s)=>`هدف اليوم ${n} · بقيت ${s} ثانية`,noteMission:(g,p)=>`${g} · ${p}`,
+ chestText:n=>`حققت مهماتك ${n} نجمة! يحتوي هذا الصندوق على +250 عملة و+1 طول بداية.`,
+ giftTitle:"🎁 الهدايا اليومية والتقويم",
+ giftText:"العب كل يوم لتنمية تتابعك، وتغلّب على تحدي اليوم المولّد بالبذرة — الجميع يحصل على الحلبة نفسها والهدف نفسه. الأيام الخضراء منجزة؛ انقر اليوم أو أي يوم سابق في هذا الشهر للعب تحديه.",
+ streakReady:d=>`🔥 هدية تتابع ${d} أيام جاهزة!`,claimGift:"استلام الهدية",claimedW:"تم الاستلام ✓",
+ giftReward:(c,h)=>`+${c} عملة${h?` · +${h} طول بداية`:""}`,
+ shopHead:(n,c)=>`طول بداية +${HEAD_START_BONUS} ×${n} · اشترِ بـ${c}🪙`,armHead:"استخدمه في الجولة التالية",armedHead:"مفعّل ✓",
+ notEnough:"عملاتك لا تكفي بعد — أكمل المهمات وأوقع بالثعابين!",
+ youW:"أنت",dailyDoneW:"منجز ✓",lockedW:"مقفل"
+},
+fr:{
+ tapStart:"Touchez pour commencer",startTitle:"Grandissez. Piégez-les tous !",
+ startText:"Mangez les orbes lumineux pour grandir, maintenez le boost pour foncer dans l'arène et coupez la route des serpents rivaux pour qu'ils s'écrasent sur vous. Si votre tête touche un autre serpent, vous explosez en orbes !",
+ endless:"Arène sans fin",missions:"Missions",daily:"Défi du jour",gifts:"Cadeaux & calendrier",chestReady:"Coffre prêt !",
+ close:"Fermer",menu:"Menu",retry:"↻ Réessayer",nextMission:"Mission suivante",pauseTitle:"Pause",resume:"▶ Reprendre",pause:"Pause",claim:"🎁 Réclamer",chestTitle:"⭐ Coffre de missions !",boost:"Boost",
+ long:"Les portes de l'arène sont ouvertes ! Snake Arena est un jeu de serpent .io gratuit en ligne : pilotez votre serpent dans une arène vivante de rivaux, mangez les orbes lumineux pour devenir plus long et plus épais, maintenez le boost pour foncer — et coupez la route d'un rival pour que sa tête s'écrase sur votre corps et explose en festin d'orbes. Chassez les records en mode sans fin, terminez 30 missions, battez le défi quotidien généré par graine, collectionnez 10 skins brillants et grimpez les titres — le tout sauvegardé dans votre navigateur, sans téléchargement ni compte, appuyez sur Jouer.",
+ how:"Comment jouer : glissez le doigt, bougez la souris ou utilisez les flèches pour diriger — votre serpent suit votre direction. Maintenez le bouton Boost, Espace ou la souris pour accélérer ; le boost fait lentement perdre de la longueur, dépensez-le avec sagesse. Mangez les orbes pour grandir. Si votre tête touche le corps d'un autre serpent, vous mourez et explosez en orbes ; si la tête d'un rival vous touche, c'est lui qui meurt — le piège classique consiste à booster en travers de la route d'un plus petit serpent. En choc frontal, le plus gros serpent gagne. Restez dans la bordure lumineuse de l'arène, surveillez le classement en direct et utilisez les missions et le défi du jour pour gagner des pièces pour les skins et la longueur de départ.",
+ detailsTitle:"À propos de Snake Arena",
+ details:"Snake Arena est un jeu de serpent gratuit de style .io conçu pour le navigateur : une grande arène circulaire, une caméra qui suit votre serpent et 15 à 25 serpents rivaux qui errent, chassent la nourriture, fuient les plus grosses têtes et coupent parfois la route des plus petits — chaque partie semble vivante. Le mode sans fin est une pure chasse à la longueur avec records personnels et titres ; 30 missions mélangent des objectifs de longueur, d'orbes, de pièges, de survie et de classement avec des étoiles ; un défi quotidien généré par graine donne à chaque joueur la même arène et le même objectif chaque jour, avec un calendrier mensuel et des cadeaux de série. Les pièces gagnées grâce aux missions, aux pièges et aux coffres débloquent 10 skins générés et de la longueur de départ. Votre progression est sauvegardée dans votre navigateur. Sans téléchargement ni inscription — jouez gratuitement sur mobile et ordinateur.",
+ privacy:"Politique de confidentialité",terms:"Conditions d'utilisation",about:"À propos",contact:"Contact",cookies:"Politique des cookies",
+ lengthW:"Longueur",rankW:"Rang",bestW:"Meilleure longueur",bestScoreW:"Meilleur score",killsW:"Pièges",gamesW:"Parties",starsW:"Étoiles de missions",streakW:"Série de jours",titleW:"Titre",coinsW:"Pièces",
+ skins:["Émeraude","Rubis","Saphir","Miel","Galaxie","Arc-en-ciel","Bonbon","Cristal de glace","Jungle","Or royal"],
+ ranks:["Petit","Glisseur","Chasseur","Vipère","Star de l'arène","Seigneur serpent","Légende de l'arène"],
+ goalLength:n=>`Atteindre la longueur ${n}`,goalOrbs:n=>`Manger ${n} orbes`,goalKills:n=>`Piéger ${n} serpent${n>1?"s":""}`,goalSurvive:n=>`Survivre ${n}s`,goalRank:n=>`Atteindre le top ${n}`,
+ missionW:n=>`Mission ${n}`,dailyGoal:(n,s)=>`Défi du jour : longueur ${n} en ${s}s`,
+ winMission:"🎉 Mission terminée !",winDaily:"🎉 Défi du jour terminé !",overTitle:"💥 Vous avez explosé en orbes !",failTitle:"Mission échouée",
+ winText:(len,coins)=>`Longueur ${len} · +${coins} pièces gagnées !`,
+ overText:(len,rank,best,coins)=>`Longueur finale ${len} · Rang #${rank} · Record ${best} · +${coins} pièces`,
+ newBest:"🏆 Nouvelle longueur record !",noteKill:name=>`💥 Vous avez piégé ${name} !`,noteDanger:"⚠ Bordure de l'arène ! Demi-tour !",noteBoost:"⚡ Le boost fait perdre de la longueur",
+ noteDailyLeft:(n,s)=>`Objectif du jour ${n} · ${s}s restantes`,noteMission:(g,p)=>`${g} · ${p}`,
+ chestText:n=>`Vos missions ont gagné ${n} étoiles ! Ce coffre contient +250 pièces et +1 longueur de départ.`,
+ giftTitle:"🎁 Cadeaux quotidiens & calendrier",
+ giftText:"Jouez chaque jour pour faire grandir votre série et battez le défi quotidien généré par graine — tout le monde reçoit la même arène et le même objectif. Les jours verts sont terminés ; touchez aujourd'hui ou un jour précédent de ce mois pour jouer son défi.",
+ streakReady:d=>`🔥 Cadeau de série de ${d} jours prêt !`,claimGift:"Réclamer le cadeau",claimedW:"Réclamé ✓",
+ giftReward:(c,h)=>`+${c} pièces${h?` · +${h} longueur de départ`:""}`,
+ shopHead:(n,c)=>`Longueur de départ +${HEAD_START_BONUS} ×${n} · acheter pour ${c}🪙`,armHead:"Utiliser à la prochaine partie",armedHead:"Armé ✓",
+ notEnough:"Pas encore assez de pièces — terminez des missions et piégez des serpents !",
+ youW:"Vous",dailyDoneW:"Terminé ✓",lockedW:"Verrouillé"
+}
+};
+let lang="en";
+function t(k){ return I18N[lang][k]||I18N.en[k]||k; }
+
+/* ================= Save ================= */
+const SAVE_KEY="snakeArenaSaveV1";
+let save={lang:"en",sound:true,coins:0,ownedSkins:[0],skin:0,headStarts:0,useHeadStart:false,
+ bestLength:0,bestScore:0,totalKills:0,games:0,missionStars:{},unlocked:1,dailyDone:{},
+ streakCount:0,lastPlayDate:"",streakClaimed:[],chestsClaimed:[]};
+try{ const s=JSON.parse(localStorage.getItem(SAVE_KEY)||"null"); if(s) save=Object.assign(save,s); }catch(e){}
+if(!Array.isArray(save.ownedSkins)||!save.ownedSkins.length) save.ownedSkins=[0];
+if(!save.ownedSkins.includes(save.skin)) save.skin=0;
+lang=["en","ar","fr"].includes(save.lang)?save.lang:"en";
+let soundOn=save.sound!==false;
+function persist(){ try{ localStorage.setItem(SAVE_KEY,JSON.stringify(save)); }catch(e){} }
+function totalStars(){ return Object.values(save.missionStars||{}).reduce((a,b)=>a+(b||0),0); }
+function todayStr(d){ d=d||new Date(); return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0"); }
+function touchStreak(){
+  const today=todayStr();
+  if(save.lastPlayDate===today) return;
+  const y=new Date(); y.setDate(y.getDate()-1);
+  if(save.lastPlayDate===todayStr(y)) save.streakCount=(save.streakCount||0)+1;
+  else { save.streakCount=1; save.streakClaimed=[]; }
+  save.lastPlayDate=today; persist();
+}
+
+/* ================= Game state ================= */
+const canvas=$("game"), ctx=canvas.getContext("2d");
+const VW=540, VH=800;
+let arena=createArena({seed:987654,skin:save.skin,playerName:"You"});
+let mode="menu", playing=false, paused=false, runOver=false;
+let curMission=1, curDailyDate=todayStr(), curDaily=dailyDef(curDailyDate);
+let runStats=null, particles=[], camX=0, camY=0, noteUntil=0, leaderT=0, endTimer=null;
+let inputAngle=-Math.PI/2, boostHeld=false, keys={};
+function player(){ return arena.player; }
+function showOverlay(id){
+  ["startOverlay","missionsOverlay","winOverlay","overOverlay","pauseOverlay","giftOverlay","chestOverlay"].forEach(o=>{
+    $(o).classList.toggle("hidden",o!==id);
+  });
+}
+function note(msg,ms){ $("hudNote").textContent=msg||""; noteUntil=performance.now()+(ms||2200); }
+function sfx(name){ if(!soundOn) return; const a=SFX[name]; if(!a) return; try{ a.currentTime=0; a.play().catch(()=>{}); }catch(e){} }
+function startMusic(){ if(soundOn) music.play().catch(()=>{}); }
+function goFullscreen(){ const st=$("stage"); try{ if(!document.fullscreenElement&&st.requestFullscreen) st.requestFullscreen().catch(()=>{}); }catch(e){} }
+function toggleFullscreen(){ if(document.fullscreenElement) document.exitFullscreen().catch(()=>{}); else goFullscreen(); }
+
+function startRun(newMode,opt){
+  opt=opt||{};
+  touchStreak();
+  mode=newMode;
+  let seed=Math.floor(Math.random()*1e9), headStart=false;
+  if(mode==="daily"){ curDailyDate=opt.date||todayStr(); curDaily=dailyDef(curDailyDate); seed=curDaily.seed; }
+  if(mode==="mission"){ curMission=opt.mission||1; seed=hashString("snake-mission-"+curMission); }
+  if(save.useHeadStart&&save.headStarts>0){ save.headStarts--; save.useHeadStart=false; headStart=true; persist(); }
+  arena=createArena({seed,skin:save.skin,playerName:t("youW"),headStart,bots:19});
+  inputAngle=player().angle;
+  runStats={time:0,orbs:0,kills:0,maxLength:Math.floor(player().mass),bestRank:99,score:0};
+  playing=true; paused=false; runOver=false; particles=[];
+  if(endTimer){ clearTimeout(endTimer); endTimer=null; }
+  showOverlay(null);
+  note(mode==="daily"?t("dailyGoal")(curDaily.target,curDaily.timeLimit):mode==="mission"?goalText(missionDef(curMission)):"",3200);
+  updateHUD(true);
+}
+function goalText(def){
+  if(def.type==="length") return t("goalLength")(def.target);
+  if(def.type==="orbs") return t("goalOrbs")(def.target);
+  if(def.type==="kills") return t("goalKills")(def.target);
+  if(def.type==="survive") return t("goalSurvive")(def.target);
+  return t("goalRank")(def.target);
+}
+function goalProgress(def){
+  if(def.type==="length") return Math.floor(player().mass)+"/"+def.target;
+  if(def.type==="orbs") return runStats.orbs+"/"+def.target;
+  if(def.type==="kills") return runStats.kills+"/"+def.target;
+  if(def.type==="survive") return Math.floor(runStats.time)+"/"+def.target+"s";
+  return "#"+currentRank();
+}
+function currentRank(){
+  const lb=leaderboard(arena.snakes);
+  const i=lb.indexOf(player());
+  return i<0?lb.length+1:i+1;
+}
+function burst(x,y,n,keys,spread){
+  for(let i=0;i<n;i++){
+    const a=Math.random()*Math.PI*2, sp=(spread||160)*(0.35+Math.random());
+    particles.push({x,y,vx:Math.cos(a)*sp,vy:Math.sin(a)*sp-40,life:0.9+Math.random()*0.7,t:0,
+      img:IMGS[keys[Math.floor(Math.random()*keys.length)]],size:16+Math.random()*22,rot:Math.random()*6.28,vr:(Math.random()-0.5)*7});
+  }
+}
+function finishRun(won){
+  if(runOver) return;
+  runOver=true; playing=false;
+  const p=player();
+  const finalLength=Math.floor(p.maxMass);
+  const rank=currentRank();
+  let coins=Math.floor(p.score/120)+p.kills*15;
+  let stars=0;
+  if(won&&mode==="mission"){
+    const def=missionDef(curMission);
+    stars=missionStars(def,runStats);
+    const prev=save.missionStars[curMission]||0;
+    if(stars>prev) save.missionStars[curMission]=stars;
+    save.unlocked=Math.max(save.unlocked||1,Math.min(30,curMission+1));
+    coins+=40+stars*20;
+  }
+  if(won&&mode==="daily"){ save.dailyDone[curDailyDate]=Math.max(save.dailyDone[curDailyDate]||0,finalLength); coins+=120; }
+  if(!won&&mode==="mission") coins=Math.floor(coins/2);
+  save.coins+=coins; save.games=(save.games||0)+1; save.totalKills=(save.totalKills||0)+p.kills;
+  const newBest=finalLength>(save.bestLength||0);
+  save.bestLength=Math.max(save.bestLength||0,finalLength);
+  save.bestScore=Math.max(save.bestScore||0,p.score);
+  persist();
+  refreshStart(); updateHUD(true);
+  if(won){
+    sfx("win");
+    burst(p.x,p.y,70,["orb-cyan","orb-pink","orb-gold","orb-green","star","coin"],300);
+    $("winTitle").textContent=mode==="daily"?t("winDaily"):t("winMission");
+    $("winStars").innerHTML=[1,2,3].map(i=>`<span class="${i<=stars?"":"off"} s${i}">★</span>`).join("");
+    $("winText").textContent=t("winText")(finalLength,coins)+(newBest?" "+t("newBest"):"");
+    $("nextBtn").style.display=(mode==="mission"&&curMission<30)?"":"none";
+    endTimer=setTimeout(()=>showOverlay("winOverlay"),850);
+  } else {
+    sfx("death");
+    burst(p.x,p.y,55,["orb-cyan","orb-pink","orb-gold","orb-green"],260);
+    $("overTitle").textContent=mode==="mission"?t("failTitle"):t("overTitle");
+    $("overText").textContent=t("overText")(finalLength,rank,save.bestLength,coins)+(newBest?" "+t("newBest"):"");
+    endTimer=setTimeout(()=>showOverlay("overOverlay"),950);
+  }
+}
+function checkRunEnd(){
+  if(!playing||runOver) return;
+  const p=player();
+  runStats.time=arena.time;
+  runStats.orbs=p.orbs; runStats.kills=p.kills; runStats.score=p.score;
+  runStats.maxLength=Math.max(runStats.maxLength,Math.floor(p.mass));
+  runStats.bestRank=Math.min(runStats.bestRank,currentRank());
+  if(mode==="mission"&&missionComplete(missionDef(curMission),runStats)){ finishRun(true); return; }
+  if(mode==="daily"){
+    if(p.mass>=curDaily.target){ finishRun(true); return; }
+    if(arena.time>=curDaily.timeLimit){ finishRun(false); return; }
+  }
+}
+function handleEvents(events){
+  for(const e of events){
+    if(e.type==="eat"&&e.id===0){ if(Math.random()<0.5) sfx("eat"); }
+    if(e.type==="kill"&&e.id===0){
+      const victim=arena.snakes.find(s=>s.id===e.victim);
+      sfx("kill"); note(t("noteKill")(victim?victim.name:""),2400);
+      burst(player().x,player().y,26,["star","orb-gold","coin"],220);
+    }
+    if(e.type==="death"&&e.isPlayer&&playing){ /* finishRun via check below */ }
+  }
+  if(playing&&!player().alive) finishRun(false);
+}
+
+/* ================= Rendering ================= */
+function resizeCanvas(){
+  const r=canvas.getBoundingClientRect();
+  const dpr=Math.min(2,window.devicePixelRatio||1);
+  const w=Math.max(270,Math.round(r.width*dpr)), h=Math.round(w*VH/VW);
+  if(canvas.width!==w||canvas.height!==h){ canvas.width=w; canvas.height=h; }
+}
+function drawSprite(img,x,y,w,h,rot){
+  if(!img||!img.complete||!img.naturalWidth) return false;
+  ctx.save(); ctx.translate(x,y); if(rot) ctx.rotate(rot);
+  ctx.drawImage(img,-w/2,-h/2,w,h); ctx.restore(); return true;
+}
+function render(now){
+  resizeCanvas();
+  const sx=canvas.width/VW, sy=canvas.height/VH;
+  ctx.setTransform(sx,0,0,sy,0,0);
+  ctx.fillStyle="#04101f"; ctx.fillRect(0,0,VW,VH);
+  const p=player();
+  if(p){ camX+=(p.x-camX)*0.16; camY+=(p.y-camY)*0.16; }
+  const zoom=clamp(1.08-(p?p.mass:60)/1700,0.66,1.05);
+  const W2S=(x,y)=>[(x-camX)*zoom+VW/2,(y-camY)*zoom+VH/2];
+  // arena floor (generated texture, tiled) clipped to the arena circle
+  const [acx,acy]=W2S(0,0);
+  ctx.save();
+  ctx.beginPath(); ctx.arc(acx,acy,ARENA_R*zoom,0,Math.PI*2); ctx.clip();
+  const bg=IMGS.arena;
+  if(bg&&bg.complete&&bg.naturalWidth){
+    const tile=520*zoom;
+    const ox=(((-camX*zoom)%tile)+tile)%tile, oy=(((-camY*zoom)%tile)+tile)%tile;
+    for(let x=ox-tile;x<VW+tile;x+=tile) for(let y=oy-tile;y<VH+tile;y+=tile) ctx.drawImage(bg,x,y,tile,tile);
+  } else { ctx.fillStyle="#0a4a63"; ctx.fillRect(0,0,VW,VH); }
+  // food orbs (visible only)
+  const viewR=Math.hypot(VW,VH)/2/zoom+80;
+  for(const f of arena.foods){
+    if(Math.abs(f.x-camX)>viewR||Math.abs(f.y-camY)>viewR) continue;
+    const [fx,fy]=W2S(f.x,f.y);
+    const pulse=1+Math.sin(now/280+f.x*0.05)*0.12;
+    drawSprite(IMGS[ORB_KEYS[f.c]],fx,fy,f.r*2.5*zoom*pulse,f.r*2.5*zoom*pulse,0);
+  }
+  // snakes, smallest first, player last
+  const ordered=arena.snakes.filter(s=>s.alive).sort((a,b)=>(a.isPlayer?1e9:a.mass)-(b.isPlayer?1e9:b.mass));
+  const leader=leaderboard(arena.snakes)[0];
+  for(const s of ordered){
+    if(Math.abs(s.x-camX)>viewR+700||Math.abs(s.y-camY)>viewR+700) continue;
+    const samples=s.samples.length?s.samples:sampleSegments(s);
+    const rad=snakeRadius(s.mass), d=rad*2.05*zoom;
+    const bodyImg=IMGS["body-"+SKIN_IDS[s.skin]], headImg=IMGS["head-"+SKIN_IDS[s.skin]];
+    for(let i=samples.length-1;i>=1;i--){
+      const a=samples[i], b=samples[i-1];
+      if(Math.abs(a.x-camX)>viewR+60||Math.abs(a.y-camY)>viewR+60) continue;
+      const [px,py]=W2S(a.x,a.y);
+      const taper=0.55+0.45*Math.min(1,(samples.length-i)/14);
+      const ang=Math.atan2(b.y-a.y,b.x-a.x);
+      if(!drawSprite(bodyImg,px,py,d*0.8*taper,d*taper,ang+Math.PI/2)){
+        ctx.fillStyle="#2ecc71"; ctx.beginPath(); ctx.arc(px,py,d*0.42*taper,0,Math.PI*2); ctx.fill();
+      }
+    }
+    const [hx,hy]=W2S(s.x,s.y);
+    if(!drawSprite(headImg,hx,hy,d*1.28,d*1.12,s.angle)){
+      ctx.fillStyle="#27ae60"; ctx.beginPath(); ctx.arc(hx,hy,d*0.55,0,Math.PI*2); ctx.fill();
+    }
+    if(s===leader) drawSprite(IMGS.crown,hx,hy-d*0.78,d*0.72,d*0.72,Math.sin(now/300)*0.08);
+    ctx.font="700 12px system-ui,sans-serif"; ctx.textAlign="center";
+    ctx.lineWidth=3; ctx.strokeStyle="rgba(4,10,24,.75)";
+    const label=(s.isPlayer?t("youW"):s.name)+" · "+Math.floor(s.mass);
+    ctx.strokeText(label,hx,hy-d*0.72); ctx.fillStyle=s.isPlayer?"#ffd94d":"#ffffff"; ctx.fillText(label,hx,hy-d*0.72);
+  }
+  // particles
+  for(const pt of particles){
+    const [px,py]=W2S(pt.x,pt.y);
+    ctx.globalAlpha=clamp(1-pt.t/pt.life,0,1);
+    drawSprite(pt.img,px,py,pt.size*zoom,pt.size*zoom,pt.rot);
+  }
+  ctx.globalAlpha=1;
+  ctx.restore();
+  // boundary stars
+  const steps=220;
+  for(let i=0;i<steps;i++){
+    const a=i/steps*Math.PI*2;
+    const [bx,by]=W2S(Math.cos(a)*ARENA_R,Math.sin(a)*ARENA_R);
+    if(bx<-30||bx>VW+30||by<-30||by>VH+30) continue;
+    drawSprite(IMGS.star,bx,by,24*zoom,24*zoom,now/900+i);
+  }
+  // minimap (generated arena texture + sprite dots)
+  const mmR=42, mmX=mmR+12, mmY=VH-mmR-12;
+  ctx.save();
+  ctx.beginPath(); ctx.arc(mmX,mmY,mmR,0,Math.PI*2); ctx.clip();
+  if(bg&&bg.complete&&bg.naturalWidth) ctx.drawImage(bg,mmX-mmR,mmY-mmR,mmR*2,mmR*2);
+  else { ctx.fillStyle="#0a4a63"; ctx.fillRect(mmX-mmR,mmY-mmR,mmR*2,mmR*2); }
+  for(const s of arena.snakes){
+    if(!s.alive) continue;
+    const mx=mmX+s.x/ARENA_R*mmR, my=mmY+s.y/ARENA_R*mmR;
+    drawSprite(s.isPlayer?IMGS.star:IMGS[ORB_KEYS[s.skin%4]],mx,my,s.isPlayer?17:10,s.isPlayer?17:10,0);
+  }
+  ctx.restore();
+}
+function updateHUD(force){
+  const p=player(); if(!p) return;
+  const now=performance.now();
+  if(force||now-leaderT>240){
+    $("hudLength").textContent=t("lengthW")+": "+Math.floor(p.mass);
+    $("hudRank").textContent=t("rankW")+": #"+currentRank();
+    $("hudCoins").textContent="🪙 "+save.coins;
+    leaderT=now;
+    const lb=leaderboard(arena.snakes).slice(0,10);
+    $("leaderLine").textContent="🏆 "+lb.map((s,i)=>(i+1)+". "+(s.isPlayer?t("youW"):s.name)+" "+Math.floor(s.mass)).join("  ·  ");
+    if(playing&&!runOver){
+      if(Math.hypot(p.x,p.y)>ARENA_R-300) note(t("noteDanger"),500);
+      else if(mode==="daily") note(t("noteDailyLeft")(curDaily.target,Math.max(0,Math.ceil(curDaily.timeLimit-arena.time))),500);
+      else if(mode==="mission") note(t("noteMission")(goalText(missionDef(curMission)),goalProgress(missionDef(curMission))),500);
+      else if(now>noteUntil) $("hudNote").textContent="";
+    } else if(now>noteUntil) $("hudNote").textContent="";
+  }
+}
+
+/* ================= Panels ================= */
+function refreshStart(){
+  $("heroArt").src=IMG_DIR+"head-"+SKIN_IDS[save.skin]+".png";
+  const row=$("skinRow"); row.innerHTML="";
+  SKIN_IDS.forEach((id,i)=>{
+    const owned=save.ownedSkins.includes(i);
+    const b=document.createElement("button");
+    b.className=save.skin===i?"sel":"";
+    b.innerHTML=`<img src="${IMG_DIR}head-${id}.png" alt=""><span>${t("skins")[i]}</span><span>${owned?(save.skin===i?"✓":""):SKIN_COSTS[i]+"🪙"}</span>`;
+    b.onclick=()=>{
+      sfx("click");
+      if(owned){ save.skin=i; }
+      else if(save.coins>=SKIN_COSTS[i]){ save.coins-=SKIN_COSTS[i]; save.ownedSkins.push(i); save.skin=i; sfx("coin"); }
+      else { note(t("notEnough"),2600); return; }
+      persist(); refreshStart(); updateHUD(true);
+    };
+    row.appendChild(b);
+  });
+  const shop=$("shopRow");
+  shop.innerHTML=`<img src="${IMG_DIR}coin.png" alt=""><span>${t("shopHead")(save.headStarts,HEAD_START_COST)}</span>`;
+  const buy=document.createElement("button"); buy.className="ghost-btn"; buy.textContent="🪙 "+HEAD_START_COST;
+  buy.onclick=()=>{
+    if(save.coins>=HEAD_START_COST){ save.coins-=HEAD_START_COST; save.headStarts++; sfx("coin"); }
+    else { note(t("notEnough"),2600); return; }
+    persist(); refreshStart(); updateHUD(true);
+  };
+  const arm=document.createElement("button"); arm.className="ghost-btn";
+  arm.textContent=save.useHeadStart?t("armedHead"):t("armHead");
+  arm.disabled=save.headStarts<=0;
+  arm.onclick=()=>{ save.useHeadStart=!save.useHeadStart; persist(); sfx("click"); refreshStart(); };
+  shop.appendChild(buy); shop.appendChild(arm);
+  const stars=totalStars();
+  const nextChest=CHEST_AT.find(c=>stars>=c&&!save.chestsClaimed.includes(c));
+  $("chestBtn").style.display=nextChest?"":"none";
+  const nextAt=CHEST_AT.find(c=>!save.chestsClaimed.includes(c));
+  const chestHtml=`<img src="${IMG_DIR}chest.png" alt="" class="${nextChest?"chest-ready":""}"><span>⭐ ${stars}${nextAt?" / "+nextAt:""}</span>`;
+  $("chestRow").innerHTML=chestHtml; $("chestRow2").innerHTML=chestHtml;
+  $("statsBox").innerHTML=
+    `${t("titleW")}: <b>${t("ranks")[rankIndex(save.bestLength||0)]}</b> · ${t("bestW")}: <b>${save.bestLength||0}</b><br>`+
+    `${t("bestScoreW")}: <b>${save.bestScore||0}</b> · ${t("killsW")}: <b>${save.totalKills||0}</b> · ${t("gamesW")}: <b>${save.games||0}</b><br>`+
+    `${t("starsW")}: <b>${stars}</b> · ${t("streakW")}: <b>${save.streakCount||0}</b> · ${t("coinsW")}: <b>${save.coins}</b>`;
+}
+function buildMissions(){
+  const grid=$("lvlGrid"); grid.innerHTML="";
+  for(let n=1;n<=30;n++){
+    const def=missionDef(n), stars=save.missionStars[n]||0;
+    const b=document.createElement("button");
+    b.disabled=n>(save.unlocked||1);
+    b.className=n===(save.unlocked||1)?"cur":"";
+    b.innerHTML=`${n}<span class="goal">${goalText(def)}</span><span class="st">${"★".repeat(stars)}<span class="off">${"★".repeat(3-stars)}</span></span>`;
+    b.onclick=()=>{ sfx("click"); startMusic(); goFullscreen(); startRun("mission",{mission:n}); };
+    grid.appendChild(b);
+  }
+  refreshStart();
+}
+function buildGift(){
+  $("giftTitle").textContent=t("giftTitle");
+  $("giftText").textContent=t("giftText");
+  const now=new Date(), y=now.getFullYear(), m=now.getMonth();
+  $("calHead").textContent=now.toLocaleDateString(lang==="ar"?"ar":lang==="fr"?"fr":"en",{month:"long",year:"numeric"});
+  const grid=$("calGrid"); grid.innerHTML="";
+  const dow=lang==="ar"?["أحد","اثنين","ثلاثاء","أربعاء","خميس","جمعة","سبت"]:lang==="fr"?["dim","lun","mar","mer","jeu","ven","sam"]:["Su","Mo","Tu","We","Th","Fr","Sa"];
+  dow.forEach(d=>{ const e=document.createElement("div"); e.className="dow"; e.textContent=d; grid.appendChild(e); });
+  const first=new Date(y,m,1).getDay(), days=new Date(y,m+1,0).getDate(), today=now.getDate();
+  for(let i=0;i<first;i++){ const e=document.createElement("div"); e.className="blank"; grid.appendChild(e); }
+  for(let d=1;d<=days;d++){
+    const ds=y+"-"+String(m+1).padStart(2,"0")+"-"+String(d).padStart(2,"0");
+    const b=document.createElement("button");
+    const done=save.dailyDone[ds];
+    b.innerHTML=d+(done?`<span class="sub">👑 ${done}</span>`:"");
+    if(done) b.className="done";
+    else if(d>today){ b.className="locked"; b.disabled=true; }
+    else {
+      if(d===today) b.className="today";
+      b.onclick=()=>{ sfx("click"); startMusic(); goFullscreen(); startRun("daily",{date:ds}); };
+    }
+    grid.appendChild(b);
+  }
+  const box=$("giftBox");
+  const claimable=Object.keys(STREAK_GIFTS).map(Number).filter(mm=>(save.streakCount||0)>=mm&&!save.streakClaimed.includes(mm));
+  const nextM=Object.keys(STREAK_GIFTS).map(Number).find(mm=>!save.streakClaimed.includes(mm));
+  let html=`🔥 <b>${save.streakCount||0}</b> ${t("streakW")}`;
+  if(nextM) html+=`<br>${t("streakReady")(nextM)} — ${t("giftReward")(STREAK_GIFTS[nextM].coins,STREAK_GIFTS[nextM].head)}`;
+  if(claimable.length){
+    const g=STREAK_GIFTS[claimable[0]];
+    html+=`<br><button id="streakClaimBtn">${t("claimGift")} (${t("giftReward")(g.coins,g.head)})</button>`;
+  }
+  box.innerHTML=html; box.style.display="";
+  const cb=$("streakClaimBtn");
+  if(cb) cb.onclick=()=>{
+    const mm=claimable[0], g=STREAK_GIFTS[mm];
+    save.streakClaimed.push(mm); save.coins+=g.coins; save.headStarts+=g.head;
+    persist(); sfx("chest"); refreshStart(); buildGift(); updateHUD(true);
+  };
+}
+let pendingChest=null;
+function openChest(){
+  const stars=totalStars();
+  pendingChest=CHEST_AT.find(c=>stars>=c&&!save.chestsClaimed.includes(c));
+  if(!pendingChest) return;
+  $("chestText").textContent=t("chestText")(pendingChest);
+  showOverlay("chestOverlay");
+}
+function claimChest(){
+  if(!pendingChest) return;
+  save.chestsClaimed.push(pendingChest);
+  save.coins+=250; save.headStarts+=1; pendingChest=null;
+  persist(); sfx("chest"); refreshStart(); updateHUD(true);
+  showOverlay(playing&&!runOver?null:"startOverlay");
+}
+
+/* ================= Language ================= */
+const LANG_CYCLE=["en","ar","fr"];
+function setLang(l){
+  lang=l; save.lang=l; persist();
+  document.documentElement.lang=l;
+  document.documentElement.dir=l==="ar"?"rtl":"ltr";
+  document.querySelectorAll("[data-i18n]").forEach(el=>{
+    const v=t(el.dataset.i18n);
+    if(typeof v==="string") el.textContent=v;
+  });
+  document.querySelectorAll(".legal-link").forEach(a=>{
+    a.href="../../"+(l==="en"?"":l+"/")+a.dataset.page+".html";
+  });
+  $("backBtn").href="../../"+(l==="en"?"":l+"/");
+  $("langBtn").textContent=l==="ar"?"ع":l.toUpperCase();
+  $("soundBtn").textContent=soundOn?"🔊":"🔇";
+  refreshStart(); updateHUD(true);
+}
+
+/* ================= Input ================= */
+function pointerAngle(e){
+  const r=canvas.getBoundingClientRect();
+  const x=(e.clientX-r.left)/r.width*VW, y=(e.clientY-r.top)/r.height*VH;
+  return Math.atan2(y-VH/2,x-VW/2);
+}
+let activePointers=new Set();
+canvas.addEventListener("pointerdown",e=>{
+  activePointers.add(e.pointerId);
+  inputAngle=pointerAngle(e);
+  if(e.pointerType==="mouse"||activePointers.size>1) boostHeld=true;
+  canvas.setPointerCapture&&canvas.setPointerCapture(e.pointerId);
+});
+canvas.addEventListener("pointermove",e=>{
+  if(e.pointerType==="mouse"||activePointers.has(e.pointerId)) inputAngle=pointerAngle(e);
+});
+function pointerEnd(e){
+  activePointers.delete(e.pointerId);
+  if(activePointers.size===0&&!keys[" "]) boostHeld=false;
+}
+canvas.addEventListener("pointerup",pointerEnd);
+canvas.addEventListener("pointercancel",pointerEnd);
+window.addEventListener("keydown",e=>{
+  keys[e.key.toLowerCase()]=true;
+  if(e.key===" "){ boostHeld=true; e.preventDefault(); }
+  if(e.key.toLowerCase()==="p"||e.key==="Escape") togglePause();
+});
+window.addEventListener("keyup",e=>{
+  keys[e.key.toLowerCase()]=false;
+  if(e.key===" "&&activePointers.size===0) boostHeld=false;
+});
+function keyboardAngle(){
+  let x=0,y=0;
+  if(keys["arrowleft"]||keys["a"]) x-=1;
+  if(keys["arrowright"]||keys["d"]) x+=1;
+  if(keys["arrowup"]||keys["w"]) y-=1;
+  if(keys["arrowdown"]||keys["s"]) y+=1;
+  if(x||y) inputAngle=Math.atan2(y,x);
+}
+const boostBtn=$("boostBtn");
+boostBtn.addEventListener("pointerdown",e=>{ e.preventDefault(); boostHeld=true; boostBtn.classList.add("boosting"); if(player().mass>30) sfx("boost"); });
+["pointerup","pointerleave","pointercancel"].forEach(ev=>boostBtn.addEventListener(ev,()=>{ if(activePointers.size===0&&!keys[" "]) boostHeld=false; boostBtn.classList.remove("boosting"); }));
+function togglePause(){
+  if(!playing||runOver) return;
+  paused=!paused;
+  showOverlay(paused?"pauseOverlay":null);
+}
+function retryRun(){
+  sfx("click"); startMusic(); goFullscreen();
+  if(mode==="mission") startRun("mission",{mission:curMission});
+  else if(mode==="daily") startRun("daily",{date:curDailyDate});
+  else startRun("endless");
+}
+function toMenu(){
+  playing=false; paused=false; runOver=false;
+  arena=createArena({seed:Math.floor(Math.random()*1e9),skin:save.skin,playerName:t("youW")});
+  refreshStart(); updateHUD(true); showOverlay("startOverlay");
+}
+
+/* ================= Wiring ================= */
+$("endlessBtn").onclick=()=>{ sfx("click"); startMusic(); goFullscreen(); startRun("endless"); };
+$("missionsBtn").onclick=()=>{ sfx("click"); buildMissions(); showOverlay("missionsOverlay"); };
+$("dailyBtn").onclick=()=>{ sfx("click"); startMusic(); goFullscreen(); startRun("daily",{date:todayStr()}); };
+$("giftBtn").onclick=()=>{ sfx("click"); buildGift(); showOverlay("giftOverlay"); };
+$("missionsGiftBtn").onclick=()=>{ sfx("click"); buildGift(); showOverlay("giftOverlay"); };
+$("giftCloseBtn").onclick=()=>{ sfx("click"); showOverlay(playing&&!runOver?null:"startOverlay"); };
+$("chestBtn").onclick=()=>openChest();
+$("chestRow").onclick=()=>openChest();
+$("chestRow2").onclick=()=>openChest();
+$("chestClaimBtn").onclick=()=>claimChest();
+$("chestCloseBtn").onclick=()=>{ sfx("click"); showOverlay(playing&&!runOver?null:"startOverlay"); };
+$("missionsCloseBtn").onclick=()=>{ sfx("click"); showOverlay(playing&&!runOver?null:"startOverlay"); };
+$("nextBtn").onclick=()=>{ sfx("click"); if(curMission<30) startRun("mission",{mission:curMission+1}); };
+$("winRetryBtn").onclick=()=>retryRun();
+$("winMenuBtn").onclick=()=>{ sfx("click"); toMenu(); };
+$("overRetryBtn").onclick=()=>retryRun();
+$("overMenuBtn").onclick=()=>{ sfx("click"); toMenu(); };
+$("pauseBtn").onclick=()=>{ sfx("click"); togglePause(); };
+$("resumeBtn").onclick=()=>{ sfx("click"); togglePause(); };
+$("pauseRetryBtn").onclick=()=>{ paused=false; retryRun(); };
+$("pauseMissionsBtn").onclick=()=>{ sfx("click"); buildMissions(); showOverlay("missionsOverlay"); };
+$("pauseMenuBtn").onclick=()=>{ sfx("click"); toMenu(); };
+$("restartBtn").onclick=()=>{ if(playing||runOver) retryRun(); };
+$("menuBtn").onclick=()=>{ sfx("click"); toMenu(); };
+$("langBtn").onclick=()=>{ setLang(LANG_CYCLE[(LANG_CYCLE.indexOf(lang)+1)%LANG_CYCLE.length]); sfx("click"); };
+$("soundBtn").onclick=()=>{
+  soundOn=!soundOn; save.sound=soundOn; persist();
+  if(!soundOn) music.pause(); else if(playing) startMusic();
+  $("soundBtn").textContent=soundOn?"🔊":"🔇";
+};
+$("fullBtn").onclick=()=>toggleFullscreen();
+$("backBtn").addEventListener("click",e=>{
+  if(document.fullscreenElement){
+    e.preventDefault();
+    const href=$("backBtn").href;
+    document.exitFullscreen().catch(()=>{});
+    setTimeout(()=>{ window.location.href=href; },60);
+  }
+});
+
+/* ================= Main loop ================= */
+let lastT=performance.now(), acc=0;
+function loop(now){
+  requestAnimationFrame(loop);
+  let dt=Math.min(0.1,(now-lastT)/1000); lastT=now;
+  if(!paused){
+    acc+=dt;
+    const step=1/60; let guard=0;
+    while(acc>=step&&guard<5){
+      acc-=step; guard++;
+      if(playing&&!runOver){
+        keyboardAngle();
+        player().targetAngle=inputAngle;
+        player().boost=boostHeld;
+        handleEvents(stepArena(arena,step));
+        checkRunEnd();
+      } else if(!playing){
+        // lively menu backdrop: player snake is AI-steered
+        const p=player();
+        if(p&&p.alive){
+          p.thinkT-=step;
+          if(p.thinkT<=0){
+            p.thinkT=0.3;
+            const segItems=[]; for(const s of arena.snakes){ if(s.alive) for(let i=3;i<s.samples.length;i+=2) segItems.push({x:s.samples[i].x,y:s.samples[i].y,owner:s}); }
+            const c=chooseBotTarget(p,arena,buildGrid(arena.foods,180,f=>f),buildGrid(segItems,180,x=>x));
+            p.targetAngle=c.angle; p.boost=false;
+          }
+          stepArena(arena,step);
+          if(!p.alive) arena=createArena({seed:Math.floor(Math.random()*1e9),skin:save.skin,playerName:t("youW")});
+        }
+      } else {
+        stepArena(arena,step); // world keeps living behind win/over panels
+      }
+    }
+    for(const pt of particles){ pt.t+=dt; pt.x+=pt.vx*dt; pt.y+=pt.vy*dt; pt.vy+=260*dt; pt.rot+=pt.vr*dt; }
+    particles=particles.filter(pt=>pt.t<pt.life);
+  }
+  render(now);
+  updateHUD(false);
+}
+
+/* ================= Splash & init ================= */
+let splashDone=false;
+function dismissSplash(){
+  if(splashDone) return;
+  splashDone=true;
+  $("splash").classList.add("gone");
+  setTimeout(()=>$("splash").remove(),500);
+}
+$("splash").addEventListener("pointerdown",()=>{ dismissSplash(); startMusic(); });
+setTimeout(dismissSplash,1850);
+setLang(lang);
+refreshStart();
+updateHUD(true);
+showOverlay("startOverlay");
+requestAnimationFrame(loop);
+</script>
+</body>
+</html>
