@@ -11,9 +11,7 @@ Built with HTML5, CSS and JavaScript. Hosted free on GitHub Pages; custom domain
 - `assets/` — images (transparent PNG, backgrounds, UI), audio (sfx, music), vfx, css, js
 
 ## Media (real, original)
-- `assets/images/transparent/` — star, 5 orb colours, boss, shield (transparent PNG)
-- `assets/images/backgrounds/` — 6 world backgrounds (1280x720 PNG)
+- `assets/images/jewel-quest/` — 7 gem sprites (transparent PNG), 20 rotating cartoon backgrounds (bg-01..bg-20.jpg, one per 5 levels), thumbnail.png
 - `assets/images/ui/` — logo + favicon PNG
-- `assets/audio/sfx/` — eat, levelup, boss, gameover, click (MP3)
-- `assets/audio/music/loop.mp3` — 16s music loop (MP3)
-Nova Arena loads these files and falls back to canvas/WebAudio if a file is missing.
+- `assets/audio/jewel-quest/` — swap, match, cascade, win, lose, click + music loop (MP3)
+Jewel Quest loads these files and falls back to canvas/WebAudio if a file is missing.
