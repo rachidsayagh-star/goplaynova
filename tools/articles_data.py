@@ -5,7 +5,863 @@
 # Body blocks: ("h2", text) / ("p", text). Inline internal links:
 #   {game:<slug>|<label>}  {cat:<slug>|<label>}  {articles|<label>}
 # Arabic copy is Fusha (owner order). No invented statistics or fake news.
-ARTICLES = [{'slug': 'cozy-sorting-games-trend-2026',
+ARTICLES = [{'slug': 'roblox-web-play-browser-games-2026',
+ 'date': '2026-12-11',
+ 'hero': 'roblox-web-play-browser-games.webp',
+ 'related': ['snake-arena', 'territory-io-arena', 'monster-survivors', 'capybara-tycoon'],
+ 'i18n': {'en': {'title': 'Roblox Now Runs in Your Browser: The No-Download Gaming Era Just Got '
+                          'Serious',
+                 'excerpt': 'Roblox began rolling out Web Play in Chrome on 1 December 2026 — '
+                            'click a link, play in the browser, no app install. Here is how it '
+                            'works, what is still missing, and why free online games are winning.',
+                 'seo_title': 'Roblox in Browser (Web Play) December 2026 — Free Online Games, No '
+                              'Download | GoPlayNova',
+                 'seo_desc': 'Roblox Web Play brings the hit game to Chrome with no download in '
+                             'December 2026. How to play Roblox in your browser, device '
+                             'requirements, missing features, and the best free online games to '
+                             'play instantly.',
+                 'body': [('p',
+                           'The biggest signal in gaming this month is not a new console or a '
+                           'bigger download — it is the opposite. On 1 December 2026, Roblox began '
+                           'rolling out Web Play, a public beta that lets players launch Roblox '
+                           'games directly inside Google Chrome with a “Play in browser” button '
+                           'and no app installation at all. For fans of free online games, this is '
+                           'a landmark moment: one of the world’s most popular gaming platforms '
+                           'has officially joined the click-and-play browser world that HTML5 '
+                           'portals have championed for years.'),
+                          ('h2', 'What exactly launched in December 2026?'),
+                          ('p',
+                           'Roblox announced the public beta at the start of December and is '
+                           'releasing it gradually over the following couple of months, so not '
+                           'every account sees the button yet. When it reaches you, the flow could '
+                           'not be simpler: open a game page on roblox.com in Chrome, sign in, and '
+                           'choose “Play in browser” instead of the usual Play button. The game '
+                           'then runs inside the browser tab on Windows, macOS and Android. Roblox '
+                           'says support for more browsers will follow over time, although it has '
+                           'not named which ones come next or given a date for iPhone and iPad, '
+                           'where browsers run on Apple’s WebKit engine.'),
+                          ('p',
+                           'This is not a stripped-down mini version or a streaming video of the '
+                           'game. It is the real Roblox engine compiled to run on the web, which '
+                           'is why the beta comes with minimum hardware requirements. On Windows '
+                           'and Intel-based Macs you need a fifth-generation Intel Core i5 '
+                           'processor or newer; every Apple Silicon Mac qualifies. On Android, '
+                           'Roblox points to phones in the class of the Redmi A5, Galaxy A15 5G, '
+                           'Galaxy S10 or Pixel 6. If your device falls below that bar, the '
+                           'browser button simply does not appear — a sensible guardrail for a '
+                           'beta, even if it disappoints owners of older laptops.'),
+                          ('h2', 'What is still missing in the beta?'),
+                          ('p',
+                           'Web Play is promising, but it is honestly labelled a beta, and the '
+                           'gaps matter for everyday players. Voice chat, party chat and friends '
+                           'chat are not available in the browser version yet. Haptic feedback, '
+                           'in-game video playback, image and Moments capture, and switching '
+                           'avatars without leaving a game are also missing. Roblox itself lists '
+                           'known issues including background music cutting out, occasional '
+                           'freezing, stutter when entering new areas, blurry or wrongly sized '
+                           'interface elements, and higher memory use than the installed app. On '
+                           'Windows machines with both integrated and dedicated graphics, Chrome '
+                           'may even pick the weaker integrated GPU.'),
+                          ('p',
+                           'None of that makes the launch less important. Every major platform '
+                           'shift starts with a rough first version, and the direction of travel '
+                           'is unmistakable: the link is becoming the launcher. A friend can send '
+                           'you a game, you click, and you are playing — no store page, no storage '
+                           'check, no hundred-megabyte update standing between you and the fun. '
+                           'That is exactly the promise that made free online games and browser '
+                           'portals grow while app stores got heavier.'),
+                          ('h2', 'The technology: WebAssembly grows up'),
+                          ('p',
+                           'Under the hood, Roblox compiled its C++ engine to WebAssembly, the '
+                           'technology that lets near-native code run safely inside a browser. The '
+                           'first build reportedly froze at startup because the engine waited for '
+                           'a network response the browser could not deliver until the code '
+                           'yielded control. The fix came from a newer Chrome capability called '
+                           'JavaScript Promise Integration, which lets the browser pause waiting '
+                           'code and resume it when the answer arrives. Roblox engineers have '
+                           'described the result as dramatically lighter per lightweight thread '
+                           'than their earlier browser prototype. In plain language: the modern '
+                           'browser is now powerful enough to host a full 3D game engine, not just '
+                           'simple 2D puzzles.'),
+                          ('p',
+                           'Roblox is not alone. December coverage of HTML5 gaming trends points '
+                           'to the same three forces: instant-play ecosystems such as YouTube '
+                           'Playables, Discord Activities and Telegram Mini Apps; WebGPU and '
+                           'WebAssembly bringing console-like visuals to the browser; and unified '
+                           'SDKs that let developers ship one HTML5 build to dozens of portals at '
+                           'once. When the biggest platforms and the smallest indie teams all move '
+                           'toward the browser at the same time, it stops being a niche and '
+                           'becomes the main road.'),
+                          ('h2', 'Why now? The mobile market context'),
+                          ('p',
+                           'The timing is no coincidence. Industry estimates for November 2026 '
+                           'describe the weakest month for mobile game revenue since November '
+                           '2019, with AppMagic estimating about $3.2 billion in net revenue '
+                           'across the App Store and Google Play, down year on year — even as '
+                           'Roblox climbed to the top of the grossing chart. In other words, '
+                           'players are still spending time in games, but the old funnel of ads, '
+                           'installs and updates is getting more expensive and less effective. A '
+                           'browser link removes the most fragile step in that funnel: the install '
+                           'itself. For a platform built on user-created experiences that spread '
+                           'by sharing, that is a strategic superpower.'),
+                          ('p',
+                           'There is also plain download fatigue. A typical mobile game can demand '
+                           'hundreds of megabytes before the first level, and console titles '
+                           'regularly pass a hundred gigabytes. Phones fill up, updates queue at '
+                           'the worst moment, and trying something new starts to feel like a '
+                           'commitment. Browser games skip all of that. Click a link and you are '
+                           'playing; close the tab and nothing lingers. The arcade model — drop '
+                           'in, chase a score, walk away — turns out to be timeless, and the '
+                           'browser removed the quarter.'),
+                          ('h2', 'What this means for free online games'),
+                          ('p',
+                           'For players, the practical winner is choice. The same device that runs '
+                           'a giant 3D platform in a tab can also run a five-minute puzzle, an .io '
+                           'arena or an idle clicker with zero installation. On GoPlayNova, that '
+                           'instant library is already waiting: grow and trap rivals in '
+                           '{game:snake-arena|Snake Arena}, paint the map your colour in '
+                           '{game:territory-io-arena|Territory.io Arena}, survive the swarm in '
+                           '{game:monster-survivors|Monster Survivors}, or build a chill empire in '
+                           '{game:capybara-tycoon|Capybara Tycoon}. Every one of them is a free '
+                           'online game that starts in seconds on phone, tablet or computer — no '
+                           'download, no sign-up, progress saved on your device.'),
+                          ('p',
+                           'For developers, the lesson is just as clear: build once for the web, '
+                           'and your game can live everywhere a link can travel — portals, chats, '
+                           'classrooms, social feeds and search results. HTML5, WebGL and '
+                           'WebAssembly have quietly erased the quality gap that once separated '
+                           '“real” games from browser games. Rich artwork, real sound, saved '
+                           'progress, daily challenges and fullscreen play are now standard '
+                           'expectations, and portals compete on how fast and how beautifully they '
+                           'deliver them. Explore our {cat:arcade|arcade games} to see how far '
+                           'instant play has come.'),
+                          ('h2', 'Tips for the best browser gaming experience'),
+                          ('p',
+                           'Whether you are testing Roblox Web Play or playing free online games '
+                           'here, a few habits help. Use an up-to-date Chrome for the newest web '
+                           'features, close heavy tabs before a long session to free memory, and '
+                           'prefer a stable Wi-Fi connection for multiplayer arenas. On a phone, '
+                           'rotate to landscape for action titles and use the fullscreen button '
+                           'when a game offers one — it hides the browser bars and makes the game '
+                           'feel like a native app. If a game stutters, lowering other apps’ '
+                           'background activity usually helps more than any setting inside the '
+                           'game.'),
+                          ('h2', 'The bottom line'),
+                          ('p',
+                           'Roblox in the browser is more than a convenience feature; it is the '
+                           'industry’s biggest social platform voting for the future that free '
+                           'online games already live in. Expect more browsers, fewer missing '
+                           'features and more big names to follow through 2027. Until then, the '
+                           'fastest way to feel this shift is simply to play: pick a game, click, '
+                           'and notice that nothing asked you to install anything. That feeling is '
+                           'the trend.'),
+                          ('h2', 'Frequently asked questions'),
+                          ('p',
+                           'Can I play Roblox in my browser right now? Possibly — Web Play began '
+                           'rolling out on 1 December 2026 in Chrome on Windows, macOS and '
+                           'Android, but it reaches accounts gradually and only appears on devices '
+                           'that meet the minimum hardware requirements. If you do not see the '
+                           '“Play in browser” button yet, it may not have reached your account.'),
+                          ('p',
+                           'Do free online games really need no download? On GoPlayNova, yes. '
+                           'Every game runs directly in your browser with no installation and no '
+                           'sign-up, on phone, tablet and computer, and your progress is saved '
+                           'automatically on your device.'),
+                          ('p',
+                           'Which instant games should I try first? Arena fans should start with '
+                           '{game:snake-arena|Snake Arena} and '
+                           '{game:territory-io-arena|Territory.io Arena}; action lovers will enjoy '
+                           '{game:monster-survivors|Monster Survivors}. Then browse our '
+                           '{articles|articles} for more December 2026 gaming trends and free game '
+                           'guides.')]},
+          'ar': {'title': 'روبلوكس تعمل الآن في متصفحك: عصر اللعب دون تحميل أصبح جدياً',
+                 'excerpt': 'بدأت روبلوكس في 1 ديسمبر 2026 طرح ميزة Web Play في متصفح كروم: اضغط '
+                            'رابطاً والعب في المتصفح دون تثبيت أي تطبيق. إليك كيف تعمل، وما الذي '
+                            'ينقصها بعد، ولماذا تتقدم الألعاب المجانية على الإنترنت.',
+                 'seo_title': 'روبلوكس في المتصفح ديسمبر 2026 — ألعاب أونلاين مجانية دون تحميل | '
+                              'GoPlayNova',
+                 'seo_desc': 'ميزة Roblox Web Play تجلب اللعبة الشهيرة إلى متصفح كروم دون تحميل في '
+                             'ديسمبر 2026. كيفية اللعب في المتصفح، ومتطلبات الأجهزة، والميزات '
+                             'الناقصة، وأفضل ألعاب أونلاين مجانية للعب الفوري.',
+                 'body': [('p',
+                           'أهم إشارة في عالم الألعاب هذا الشهر ليست جهازاً جديداً ولا تحميلاً '
+                           'أكبر، بل العكس تماماً. ففي 1 ديسمبر 2026 بدأت روبلوكس طرح ميزة Web '
+                           'Play في نسخة تجريبية عامة تتيح للاعبين تشغيل ألعاب روبلوكس مباشرة داخل '
+                           'متصفح غوغل كروم عبر زر «اللعب في المتصفح» ودون تثبيت أي تطبيق. '
+                           'وبالنسبة إلى محبي الألعاب المجانية على الإنترنت، هذه لحظة فارقة: إحدى '
+                           'أشهر منصات الألعاب في العالم انضمت رسمياً إلى عالم اللعب الفوري بضغطة '
+                           'واحدة الذي دافعت عنه بوابات HTML5 لسنوات.'),
+                          ('h2', 'ما الذي انطلق بالضبط في ديسمبر 2026؟'),
+                          ('p',
+                           'أعلنت روبلوكس النسخة التجريبية العامة في بداية ديسمبر، وهي تطرحها '
+                           'تدريجياً خلال الشهرين التاليين، لذا لا يرى كل حساب الزر بعد. وعندما '
+                           'تصلك الميزة، تكون الخطوات في غاية البساطة: افتح صفحة لعبة على موقع '
+                           'roblox.com في متصفح كروم، وسجّل الدخول، واختر «اللعب في المتصفح» بدلاً '
+                           'من زر اللعب المعتاد. عندها تعمل اللعبة داخل تبويب المتصفح على ويندوز '
+                           'وماك وأندرويد. وتقول روبلوكس إن دعم متصفحات أخرى سيأتي مع الوقت، دون '
+                           'أن تسمي المتصفحات التالية أو تحدد موعداً لآيفون وآيباد حيث تعمل '
+                           'المتصفحات بمحرك WebKit من آبل.'),
+                          ('p',
+                           'هذه ليست نسخة مصغرة ولا بثاً مصوراً للعبة، بل محرك روبلوكس الحقيقي '
+                           'مُجمَّعاً ليعمل على الويب، ولهذا تأتي النسخة التجريبية بمتطلبات دنيا '
+                           'للعتاد. فعلى ويندوز وأجهزة ماك بمعالجات إنتل تحتاج إلى معالج Intel '
+                           'Core i5 من الجيل الخامس أو أحدث، بينما تتأهل جميع أجهزة ماك بمعالجات '
+                           'آبل سيليكون. وعلى أندرويد تشير روبلوكس إلى هواتف من فئة Redmi A5 '
+                           'وGalaxy A15 5G وGalaxy S10 وPixel 6. وإذا كان جهازك دون هذا الحد فلن '
+                           'يظهر زر المتصفح أصلاً، وهو إجراء منطقي لنسخة تجريبية وإن خيّب آمال '
+                           'أصحاب الحواسيب القديمة.'),
+                          ('h2', 'ما الذي ينقص النسخة التجريبية بعد؟'),
+                          ('p',
+                           'ميزة Web Play واعدة، لكنها موسومة بصدق بأنها تجريبية، والفجوات مهمة '
+                           'للاعبين اليوميين. فالمحادثة الصوتية ومحادثة المجموعة ومحادثة الأصدقاء '
+                           'غير متاحة في نسخة المتصفح بعد. كما تغيب الاهتزازات اللمسية وتشغيل '
+                           'الفيديو داخل اللعبة والتقاط الصور ولحظات Moments وتبديل الشخصية دون '
+                           'مغادرة اللعبة. وتذكر روبلوكس نفسها مشكلات معروفة تشمل انقطاع الموسيقى '
+                           'الخلفية، والتجمد أحياناً، والتقطيع عند دخول مناطق جديدة، وعناصر واجهة '
+                           'ضبابية أو خاطئة الحجم، واستهلاك ذاكرة أعلى من التطبيق المثبت. وعلى '
+                           'أجهزة ويندوز ذات بطاقتي رسوميات مدمجة ومنفصلة قد يختار كروم البطاقة '
+                           'المدمجة الأضعف.'),
+                          ('p',
+                           'لا شيء من ذلك يقلل من أهمية الإطلاق. فكل تحول كبير في المنصات يبدأ '
+                           'بنسخة أولى خشنة، واتجاه السفر لا لبس فيه: الرابط يصبح هو المشغّل. '
+                           'يستطيع صديق أن يرسل إليك لعبة، فتضغط، فتجد نفسك تلعب، دون صفحة متجر '
+                           'ولا فحص مساحة تخزين ولا تحديث بمئات الميغابايت يقف بينك وبين المتعة. '
+                           'وهذا بالضبط هو الوعد الذي جعل الألعاب المجانية على الإنترنت وبوابات '
+                           'المتصفح تنمو بينما ازدادت متاجر التطبيقات ثقلاً.'),
+                          ('h2', 'التقنية: WebAssembly ينضج'),
+                          ('p',
+                           'في العمق، جمّعت روبلوكس محركها المكتوب بلغة C++ إلى تقنية WebAssembly '
+                           'التي تتيح تشغيل شيفرة قريبة من الأداء الأصلي بأمان داخل المتصفح. وقد '
+                           'تجمدت النسخة الأولى عند البدء لأن المحرك انتظر رداً من الشبكة لم يستطع '
+                           'المتصفح تقديمه حتى تتنازل الشيفرة عن التحكم. وجاء الحل من قدرة أحدث في '
+                           'كروم تسمى JavaScript Promise Integration تتيح للمتصفح إيقاف الشيفرة '
+                           'المنتظرة مؤقتاً واستئنافها عند وصول الرد. ووصف مهندسو روبلوكس النتيجة '
+                           'بأنها أخف بكثير لكل خيط خفيف من نموذجهم الأول للمتصفح. وبعبارة بسيطة: '
+                           'أصبح المتصفح الحديث قوياً بما يكفي لاستضافة محرك ألعاب ثلاثي الأبعاد '
+                           'كامل، لا مجرد ألغاز ثنائية الأبعاد بسيطة.'),
+                          ('p',
+                           'روبلوكس ليست وحدها. فتغطيات ديسمبر لاتجاهات ألعاب HTML5 تشير إلى القوى '
+                           'الثلاث نفسها: منظومات اللعب الفوري مثل YouTube Playables وDiscord '
+                           'Activities وتطبيقات تيليغرام المصغرة، وتقنيتا WebGPU وWebAssembly '
+                           'اللتان تجلبان رسوميات بمستوى أجهزة الألعاب إلى المتصفح، وحزم تطوير '
+                           'موحدة تتيح للمطورين إرسال نسخة HTML5 واحدة إلى عشرات البوابات دفعة '
+                           'واحدة. وعندما تتحرك أكبر المنصات وأصغر الفرق المستقلة نحو المتصفح في '
+                           'الوقت نفسه، يتوقف الأمر عن كونه هامشاً ويصبح الطريق الرئيسي.'),
+                          ('h2', 'لماذا الآن؟ سياق سوق الهواتف'),
+                          ('p',
+                           'التوقيت ليس مصادفة. فتقديرات القطاع لشهر نوفمبر 2026 تصف أضعف شهر '
+                           'لإيرادات ألعاب الهواتف منذ نوفمبر 2019، إذ تقدّر AppMagic الإيرادات '
+                           'الصافية بنحو 3.2 مليار دولار عبر متجري App Store وGoogle Play بانخفاض '
+                           'سنوي، حتى مع صعود روبلوكس إلى صدارة قائمة الأعلى ربحاً. بعبارة أخرى، '
+                           'ما زال اللاعبون يقضون وقتهم في الألعاب، لكن قمع الإعلانات والتثبيتات '
+                           'والتحديثات القديم يزداد كلفة ويقل فعالية. ورابط المتصفح يزيل أكثر '
+                           'خطوات هذا القمع هشاشة: التثبيت نفسه. وبالنسبة إلى منصة مبنية على تجارب '
+                           'يصنعها المستخدمون وتنتشر بالمشاركة، هذه قوة استراتيجية خارقة.'),
+                          ('p',
+                           'هناك أيضاً إرهاق التحميل الصريح. فقد تطلب لعبة هاتف نموذجية مئات '
+                           'الميغابايت قبل أول مرحلة، وتتجاوز ألعاب الأجهزة المنزلية مئة غيغابايت '
+                           'بانتظام. تمتلئ الهواتف، وتقف التحديثات في الطابور في أسوأ لحظة، ويبدأ '
+                           'تجريب شيء جديد وكأنه التزام. أما ألعاب المتصفح فتتخطى كل ذلك: اضغط '
+                           'رابطاً فتلعب، وأغلق التبويب فلا يبقى شيء. نموذج صالات الأركيد، ادخل '
+                           'وطارد نتيجة وغادر، تبيّن أنه خالد، والمتصفح أزال القطعة النقدية.'),
+                          ('h2', 'ماذا يعني هذا للألعاب المجانية على الإنترنت؟'),
+                          ('p',
+                           'بالنسبة إلى اللاعبين، الرابح العملي هو الخيار. فالجهاز نفسه الذي يشغّل '
+                           'منصة ثلاثية الأبعاد عملاقة في تبويب يستطيع أيضاً تشغيل لغز من خمس '
+                           'دقائق أو ساحة .io أو لعبة نقر خاملة دون أي تثبيت. وعلى GoPlayNova '
+                           'تنتظرك هذه المكتبة الفورية جاهزة: كبّر وحاصر المنافسين في '
+                           '{game:snake-arena|Snake Arena}، ولوّن الخريطة بلونك في '
+                           '{game:territory-io-arena|Territory.io Arena}، واصمد أمام الجحافل في '
+                           '{game:monster-survivors|Monster Survivors}، أو ابنِ إمبراطورية هادئة '
+                           'في {game:capybara-tycoon|Capybara Tycoon}. كل واحدة منها لعبة أونلاين '
+                           'مجانية تبدأ في ثوانٍ على الهاتف أو اللوحي أو الحاسوب، دون تحميل ودون '
+                           'تسجيل، وتقدمك محفوظ على جهازك.'),
+                          ('p',
+                           'وبالنسبة إلى المطورين، الدرس واضح بالقدر نفسه: ابنِ مرة واحدة للويب، '
+                           'فتعيش لعبتك في كل مكان يستطيع الرابط السفر إليه، البوابات والمحادثات '
+                           'والفصول الدراسية وخلاصات التواصل ونتائج البحث. فقد محّت تقنيات HTML5 '
+                           'وWebGL وWebAssembly بهدوء فجوة الجودة التي فصلت يوماً بين الألعاب '
+                           '«الحقيقية» وألعاب المتصفح. أصبحت الرسوم الغنية والصوت الحقيقي وحفظ '
+                           'التقدم والتحديات اليومية واللعب بملء الشاشة توقعات معيارية، وتتنافس '
+                           'البوابات على سرعة تقديمها وجماله. استكشف {cat:arcade|ألعاب الأركيد} '
+                           'لدينا لترى كم تقدم اللعب الفوري.'),
+                          ('h2', 'نصائح لأفضل تجربة لعب في المتصفح'),
+                          ('p',
+                           'سواء كنت تختبر Roblox Web Play أو تلعب ألعاباً مجانية على الإنترنت '
+                           'هنا، فإن عادات قليلة تساعدك. استخدم متصفح كروم محدثاً لأحدث ميزات '
+                           'الويب، وأغلق التبويبات الثقيلة قبل جلسة طويلة لتحرير الذاكرة، وفضّل '
+                           'اتصال واي فاي مستقراً لساحات اللعب الجماعي. وعلى الهاتف، أدر الشاشة '
+                           'أفقياً لألعاب الحركة واستخدم زر ملء الشاشة عندما تعرضه اللعبة، فهو '
+                           'يخفي أشرطة المتصفح ويجعل اللعبة تبدو كتطبيق أصلي. وإذا تقطعت لعبة ما، '
+                           'فإن تخفيف نشاط التطبيقات الأخرى في الخلفية يساعد عادة أكثر من أي إعداد '
+                           'داخل اللعبة.'),
+                          ('h2', 'الخلاصة'),
+                          ('p',
+                           'روبلوكس في المتصفح أكثر من ميزة راحة؛ إنها أكبر منصة اجتماعية في '
+                           'القطاع تصوّت للمستقبل الذي تعيش فيه الألعاب المجانية على الإنترنت '
+                           'أصلاً. توقّع متصفحات أكثر وميزات ناقصة أقل وأسماء كبيرة أخرى تلحق '
+                           'بالركب خلال 2027. وحتى ذلك الحين، أسرع طريقة لتشعر بهذا التحول هي أن '
+                           'تلعب ببساطة: اختر لعبة واضغط ولاحظ أن لا شيء طلب منك تثبيت أي شيء. هذا '
+                           'الشعور هو الاتجاه نفسه.'),
+                          ('h2', 'الأسئلة الشائعة'),
+                          ('p',
+                           'هل أستطيع لعب روبلوكس في متصفحي الآن؟ ربما، فقد بدأ طرح Web Play في 1 '
+                           'ديسمبر 2026 في كروم على ويندوز وماك وأندرويد، لكنه يصل إلى الحسابات '
+                           'تدريجياً ويظهر فقط على الأجهزة التي تستوفي الحد الأدنى من متطلبات '
+                           'العتاد. وإذا لم ترَ زر «اللعب في المتصفح» بعد، فقد لا يكون وصل إلى '
+                           'حسابك.'),
+                          ('p',
+                           'هل تحتاج الألعاب المجانية على الإنترنت فعلاً إلى أي تحميل؟ على '
+                           'GoPlayNova لا. فكل لعبة تعمل مباشرة في متصفحك دون تثبيت ودون تسجيل، '
+                           'على الهاتف واللوحي والحاسوب، وتقدمك يُحفظ تلقائياً على جهازك.'),
+                          ('p',
+                           'ما الألعاب الفورية التي أجربها أولاً؟ على محبي الساحات البدء '
+                           'بـ{game:snake-arena|Snake Arena} '
+                           'و{game:territory-io-arena|Territory.io Arena}، وسيستمتع محبو الحركة '
+                           'بـ{game:monster-survivors|Monster Survivors}. ثم تصفح '
+                           '{articles|مقالاتنا} لمزيد من اتجاهات ألعاب ديسمبر 2026 وأدلة الألعاب '
+                           'المجانية.')]},
+          'fr': {'title': 'Roblox tourne désormais dans votre navigateur : l’ère du jeu sans '
+                          'téléchargement devient sérieuse',
+                 'excerpt': 'Roblox a commencé le 1er décembre 2026 le déploiement de Web Play '
+                            'dans Chrome : cliquez sur un lien, jouez dans le navigateur, sans '
+                            'installer d’application. Voici comment ça marche, ce qui manque '
+                            'encore, et pourquoi les jeux gratuits en ligne gagnent.',
+                 'seo_title': 'Roblox dans le navigateur (Web Play) décembre 2026 — Jeux en ligne '
+                              'gratuits sans téléchargement | GoPlayNova',
+                 'seo_desc': 'Roblox Web Play amène le jeu phénomène dans Chrome sans '
+                             'téléchargement en décembre 2026. Comment jouer à Roblox dans le '
+                             'navigateur, configuration requise, fonctions manquantes et meilleurs '
+                             'jeux en ligne gratuits instantanés.',
+                 'body': [('p',
+                           'Le signal le plus fort du jeu vidéo ce mois-ci n’est ni une nouvelle '
+                           'console ni un téléchargement plus gros : c’est l’inverse. Le 1er '
+                           'décembre 2026, Roblox a commencé à déployer Web Play, une bêta '
+                           'publique qui permet de lancer les jeux Roblox directement dans Google '
+                           'Chrome avec un bouton « Play in browser », sans aucune installation '
+                           'd’application. Pour les amateurs de jeux gratuits en ligne, c’est un '
+                           'moment historique : l’une des plateformes de jeu les plus populaires '
+                           'au monde rejoint officiellement le monde du navigateur, le '
+                           'clic-et-on-joue que les portails HTML5 défendent depuis des années.'),
+                          ('h2', 'Qu’est-ce qui a exactement été lancé en décembre 2026 ?'),
+                          ('p',
+                           'Roblox a annoncé la bêta publique début décembre et la déploie '
+                           'progressivement sur les deux mois suivants : tous les comptes ne '
+                           'voient donc pas encore le bouton. Quand il arrive chez vous, le '
+                           'parcours est d’une simplicité totale : ouvrez la page d’un jeu sur '
+                           'roblox.com dans Chrome, connectez-vous et choisissez « Play in browser '
+                           '» au lieu du bouton Play habituel. Le jeu tourne alors dans l’onglet '
+                           'du navigateur sous Windows, macOS et Android. Roblox annonce la prise '
+                           'en charge d’autres navigateurs avec le temps, sans nommer les '
+                           'prochains ni donner de date pour iPhone et iPad, où les navigateurs '
+                           'reposent sur le moteur WebKit d’Apple.'),
+                          ('p',
+                           'Ce n’est ni une mini-version allégée ni une vidéo du jeu en streaming. '
+                           'C’est le vrai moteur Roblox compilé pour le web, d’où une '
+                           'configuration matérielle minimale. Sous Windows et sur les Mac Intel, '
+                           'il faut un processeur Intel Core i5 de cinquième génération ou plus '
+                           'récent ; tous les Mac Apple Silicon sont éligibles. Sur Android, '
+                           'Roblox cite des téléphones de la classe des Redmi A5, Galaxy A15 5G, '
+                           'Galaxy S10 ou Pixel 6. Si votre appareil est en dessous de ce seuil, '
+                           'le bouton navigateur n’apparaît tout simplement pas — une protection '
+                           'sensée pour une bêta, même si elle déçoit les propriétaires '
+                           'd’ordinateurs anciens.'),
+                          ('h2', 'Que manque-t-il encore dans la bêta ?'),
+                          ('p',
+                           'Web Play est prometteur, mais l’étiquette bêta est honnête et les '
+                           'manques comptent au quotidien. Le chat vocal, le chat de groupe et le '
+                           'chat entre amis ne sont pas encore disponibles dans la version '
+                           'navigateur. Les vibrations haptiques, la vidéo intégrée au jeu, la '
+                           'capture d’images et de Moments, ainsi que le changement d’avatar sans '
+                           'quitter une partie, manquent aussi. Roblox liste lui-même des '
+                           'problèmes connus : musique de fond qui se coupe, gels occasionnels, '
+                           'saccades en entrant dans de nouvelles zones, éléments d’interface '
+                           'flous ou mal dimensionnés, et consommation mémoire supérieure à '
+                           'l’application installée. Sur les PC Windows dotés d’un GPU intégré et '
+                           'd’un GPU dédié, Chrome peut même choisir le plus faible.'),
+                          ('p',
+                           'Rien de tout cela ne diminue l’importance du lancement. Chaque grande '
+                           'bascule de plateforme commence par une première version rugueuse, et '
+                           'la direction est sans ambiguïté : le lien devient le lanceur. Un ami '
+                           'vous envoie un jeu, vous cliquez, vous jouez — pas de page de '
+                           'boutique, pas de vérification de stockage, pas de mise à jour de '
+                           'plusieurs centaines de mégaoctets entre vous et le plaisir. C’est '
+                           'exactement la promesse qui a fait grandir les jeux gratuits en ligne '
+                           'et les portails navigateur pendant que les boutiques d’applications '
+                           's’alourdissaient.'),
+                          ('h2', 'La technologie : WebAssembly arrive à maturité'),
+                          ('p',
+                           'Sous le capot, Roblox a compilé son moteur C++ en WebAssembly, la '
+                           'technologie qui permet d’exécuter du code quasi natif en sécurité dans '
+                           'un navigateur. La première version gelait paraît-il au démarrage, car '
+                           'le moteur attendait une réponse réseau que le navigateur ne pouvait '
+                           'pas livrer avant que le code ne rende la main. La solution est venue '
+                           'd’une capacité récente de Chrome, JavaScript Promise Integration, qui '
+                           'permet au navigateur de mettre le code en attente en pause et de le '
+                           'reprendre quand la réponse arrive. Les ingénieurs de Roblox décrivent '
+                           'un résultat bien plus léger par fil léger que leur ancien prototype '
+                           'navigateur. En clair : le navigateur moderne peut désormais héberger '
+                           'un moteur de jeu 3D complet, pas seulement de simples puzzles 2D.'),
+                          ('p',
+                           'Roblox n’est pas seul. Les analyses de décembre sur les tendances '
+                           'HTML5 pointent les trois mêmes forces : les écosystèmes de jeu '
+                           'instantané comme YouTube Playables, Discord Activities et les '
+                           'mini-apps Telegram ; WebGPU et WebAssembly qui apportent des '
+                           'graphismes dignes des consoles dans le navigateur ; et des SDK unifiés '
+                           'qui permettent d’envoyer une seule version HTML5 vers des dizaines de '
+                           'portails à la fois. Quand les plus grandes plateformes et les plus '
+                           'petits studios indépendants avancent vers le navigateur en même temps, '
+                           'ce n’est plus une niche, c’est la route principale.'),
+                          ('h2', 'Pourquoi maintenant ? Le contexte du marché mobile'),
+                          ('p',
+                           'Le moment n’est pas un hasard. Les estimations du secteur pour '
+                           'novembre 2026 décrivent le mois le plus faible des revenus de jeux '
+                           'mobiles depuis novembre 2019, AppMagic estimant environ 3,2 milliards '
+                           'de dollars de revenus nets sur l’App Store et Google Play, en baisse '
+                           'sur un an — alors même que Roblox grimpait en tête des jeux les plus '
+                           'rentables. Autrement dit, les joueurs passent toujours du temps dans '
+                           'les jeux, mais l’ancien entonnoir publicités-installations-mises à '
+                           'jour devient plus cher et moins efficace. Un lien navigateur supprime '
+                           'l’étape la plus fragile de cet entonnoir : l’installation elle-même. '
+                           'Pour une plateforme bâtie sur des expériences créées par les '
+                           'utilisateurs et diffusées par le partage, c’est un super-pouvoir '
+                           'stratégique.'),
+                          ('p',
+                           'Il y a aussi la simple fatigue du téléchargement. Un jeu mobile '
+                           'typique peut exiger des centaines de mégaoctets avant le premier '
+                           'niveau, et les titres console dépassent régulièrement cent gigaoctets. '
+                           'Les téléphones se remplissent, les mises à jour font la queue au pire '
+                           'moment, et essayer quelque chose de nouveau commence à ressembler à un '
+                           'engagement. Les jeux navigateur sautent tout cela. Cliquez sur un lien '
+                           'et vous jouez ; fermez l’onglet et rien ne subsiste. Le modèle arcade '
+                           '— entrer, chasser un score, repartir — s’avère intemporel, et le '
+                           'navigateur a retiré la pièce de monnaie.'),
+                          ('h2', 'Ce que cela signifie pour les jeux gratuits en ligne'),
+                          ('p',
+                           'Pour les joueurs, le gagnant concret est le choix. Le même appareil '
+                           'qui fait tourner une plateforme 3D géante dans un onglet peut aussi '
+                           'lancer un puzzle de cinq minutes, une arène .io ou un clicker idle '
+                           'sans aucune installation. Sur GoPlayNova, cette bibliothèque '
+                           'instantanée vous attend déjà : grandissez et piégez vos rivaux dans '
+                           '{game:snake-arena|Snake Arena}, peignez la carte à votre couleur dans '
+                           '{game:territory-io-arena|Territory.io Arena}, survivez à la nuée dans '
+                           '{game:monster-survivors|Monster Survivors} ou bâtissez un empire '
+                           'tranquille dans {game:capybara-tycoon|Capybara Tycoon}. Chacun est un '
+                           'jeu en ligne gratuit qui démarre en quelques secondes sur téléphone, '
+                           'tablette ou ordinateur — sans téléchargement, sans inscription, '
+                           'progression sauvegardée sur votre appareil.'),
+                          ('p',
+                           'Pour les développeurs, la leçon est tout aussi claire : construisez '
+                           'une fois pour le web, et votre jeu peut vivre partout où un lien peut '
+                           'voyager — portails, discussions, salles de classe, fils sociaux et '
+                           'résultats de recherche. HTML5, WebGL et WebAssembly ont discrètement '
+                           'effacé l’écart de qualité qui séparait autrefois les « vrais » jeux '
+                           'des jeux navigateur. Graphismes riches, vrai son, progression '
+                           'sauvegardée, défis quotidiens et plein écran sont désormais des '
+                           'attentes standard, et les portails se concurrencent sur la vitesse et '
+                           'la beauté de la livraison. Explorez nos {cat:arcade|jeux d’arcade} '
+                           'pour voir jusqu’où le jeu instantané est allé.'),
+                          ('h2', 'Conseils pour la meilleure expérience de jeu dans le navigateur'),
+                          ('p',
+                           'Que vous testiez Roblox Web Play ou jouiez ici à des jeux gratuits en '
+                           'ligne, quelques habitudes aident. Utilisez un Chrome à jour pour les '
+                           'fonctions web les plus récentes, fermez les onglets lourds avant une '
+                           'longue session pour libérer de la mémoire, et préférez un Wi-Fi stable '
+                           'pour les arènes multijoueurs. Sur téléphone, passez en paysage pour '
+                           'les jeux d’action et utilisez le bouton plein écran quand un jeu le '
+                           'propose : il masque les barres du navigateur et donne la sensation '
+                           'd’une application native. Si un jeu saccade, réduire l’activité '
+                           'd’arrière-plan des autres applications aide généralement plus que '
+                           'n’importe quel réglage dans le jeu.'),
+                          ('h2', 'En résumé'),
+                          ('p',
+                           'Roblox dans le navigateur est plus qu’une fonction de confort : c’est '
+                           'la plus grande plateforme sociale du secteur qui vote pour l’avenir '
+                           'dans lequel les jeux gratuits en ligne vivent déjà. Attendez-vous à '
+                           'plus de navigateurs, moins de fonctions manquantes et d’autres grands '
+                           'noms d’ici 2027. En attendant, le moyen le plus rapide de ressentir ce '
+                           'basculement est simplement de jouer : choisissez un jeu, cliquez, et '
+                           'remarquez que rien ne vous a demandé d’installer quoi que ce soit. '
+                           'Cette sensation, c’est la tendance.'),
+                          ('h2', 'Questions fréquentes'),
+                          ('p',
+                           'Puis-je jouer à Roblox dans mon navigateur dès maintenant ? Peut-être '
+                           ': Web Play a commencé son déploiement le 1er décembre 2026 dans Chrome '
+                           'sous Windows, macOS et Android, mais il atteint les comptes '
+                           'progressivement et n’apparaît que sur les appareils respectant la '
+                           'configuration minimale. Si vous ne voyez pas encore le bouton « Play '
+                           'in browser », il n’est peut-être pas encore arrivé sur votre compte.'),
+                          ('p',
+                           'Les jeux gratuits en ligne ne demandent-ils vraiment aucun '
+                           'téléchargement ? Sur GoPlayNova, oui. Chaque jeu tourne directement '
+                           'dans votre navigateur, sans installation ni inscription, sur '
+                           'téléphone, tablette et ordinateur, et votre progression est '
+                           'sauvegardée automatiquement sur votre appareil.'),
+                          ('p',
+                           'Quels jeux instantanés essayer en premier ? Les fans d’arènes '
+                           'commenceront par {game:snake-arena|Snake Arena} et '
+                           '{game:territory-io-arena|Territory.io Arena} ; les amateurs d’action '
+                           'apprécieront {game:monster-survivors|Monster Survivors}. Parcourez '
+                           'ensuite nos {articles|articles} pour d’autres tendances de décembre '
+                           '2026 et guides de jeux gratuits.')]},
+          'es': {'title': 'Roblox ya funciona en tu navegador: la era de jugar sin descargar va en '
+                          'serio',
+                 'excerpt': 'Roblox empezó el 1 de diciembre de 2026 a desplegar Web Play en '
+                            'Chrome: haz clic en un enlace y juega en el navegador, sin instalar '
+                            'ninguna aplicación. Así funciona, qué le falta todavía y por qué los '
+                            'juegos gratis online están ganando.',
+                 'seo_title': 'Roblox en el navegador (Web Play) diciembre 2026 — Juegos online '
+                              'gratis sin descargar | GoPlayNova',
+                 'seo_desc': 'Roblox Web Play lleva el juego fenómeno a Chrome sin descargar en '
+                             'diciembre de 2026. Cómo jugar a Roblox en el navegador, requisitos '
+                             'del dispositivo, funciones que faltan y los mejores juegos online '
+                             'gratis instantáneos.',
+                 'body': [('p',
+                           'La señal más importante del mundo de los videojuegos este mes no es '
+                           'una consola nueva ni una descarga más grande: es lo contrario. El 1 de '
+                           'diciembre de 2026, Roblox empezó a desplegar Web Play, una beta '
+                           'pública que permite lanzar juegos de Roblox directamente dentro de '
+                           'Google Chrome con un botón «Play in browser» y sin instalar ninguna '
+                           'aplicación. Para los fans de los juegos gratis online, es un momento '
+                           'histórico: una de las plataformas de juego más populares del mundo se '
+                           'ha unido oficialmente al mundo del navegador, ese clic-y-a-jugar que '
+                           'los portales HTML5 defienden desde hace años.'),
+                          ('h2', '¿Qué se lanzó exactamente en diciembre de 2026?'),
+                          ('p',
+                           'Roblox anunció la beta pública a principios de diciembre y la está '
+                           'desplegando gradualmente durante los dos meses siguientes, así que no '
+                           'todas las cuentas ven el botón todavía. Cuando te llegue, el proceso '
+                           'no puede ser más simple: abre la página de un juego en roblox.com '
+                           'desde Chrome, inicia sesión y elige «Play in browser» en lugar del '
+                           'botón Play habitual. El juego se ejecuta entonces dentro de la pestaña '
+                           'del navegador en Windows, macOS y Android. Roblox afirma que el '
+                           'soporte para más navegadores llegará con el tiempo, aunque no ha '
+                           'nombrado cuáles serán los próximos ni ha dado fecha para iPhone y '
+                           'iPad, donde los navegadores usan el motor WebKit de Apple.'),
+                          ('p',
+                           'No es una miniversión recortada ni un vídeo del juego en streaming. Es '
+                           'el motor real de Roblox compilado para funcionar en la web, y por eso '
+                           'la beta llega con requisitos mínimos de hardware. En Windows y en los '
+                           'Mac con Intel necesitas un procesador Intel Core i5 de quinta '
+                           'generación o más nuevo; todos los Mac con Apple Silicon cumplen. En '
+                           'Android, Roblox señala teléfonos de la clase del Redmi A5, Galaxy A15 '
+                           '5G, Galaxy S10 o Pixel 6. Si tu dispositivo queda por debajo de ese '
+                           'nivel, el botón del navegador simplemente no aparece: una protección '
+                           'sensata para una beta, aunque decepcione a los dueños de portátiles '
+                           'antiguos.'),
+                          ('h2', '¿Qué le falta todavía a la beta?'),
+                          ('p',
+                           'Web Play es prometedor, pero la etiqueta de beta es honesta y las '
+                           'carencias importan en el día a día. El chat de voz, el chat de grupo y '
+                           'el chat entre amigos aún no están disponibles en la versión de '
+                           'navegador. Tampoco están la vibración háptica, la reproducción de '
+                           'vídeo dentro del juego, la captura de imágenes y Moments, ni cambiar '
+                           'de avatar sin salir de una partida. La propia Roblox enumera problemas '
+                           'conocidos: música de fondo que se corta, congelaciones ocasionales, '
+                           'tirones al entrar en zonas nuevas, elementos de interfaz borrosos o '
+                           'con tamaño incorrecto y un uso de memoria mayor que la aplicación '
+                           'instalada. En equipos Windows con gráfica integrada y dedicada, Chrome '
+                           'puede incluso elegir la integrada, más débil.'),
+                          ('p',
+                           'Nada de eso reduce la importancia del lanzamiento. Todo gran cambio de '
+                           'plataforma empieza con una primera versión áspera, y la dirección es '
+                           'inequívoca: el enlace se está convirtiendo en el lanzador. Un amigo te '
+                           'envía un juego, haces clic y ya estás jugando: sin página de tienda, '
+                           'sin comprobar el almacenamiento, sin una actualización de cientos de '
+                           'megabytes entre tú y la diversión. Esa es exactamente la promesa que '
+                           'hizo crecer a los juegos gratis online y a los portales de navegador '
+                           'mientras las tiendas de aplicaciones se volvían más pesadas.'),
+                          ('h2', 'La tecnología: WebAssembly madura'),
+                          ('p',
+                           'Por dentro, Roblox compiló su motor en C++ a WebAssembly, la '
+                           'tecnología que permite ejecutar código casi nativo de forma segura '
+                           'dentro de un navegador. La primera versión, según se cuenta, se '
+                           'congelaba al arrancar porque el motor esperaba una respuesta de red '
+                           'que el navegador no podía entregar hasta que el código cediera el '
+                           'control. La solución llegó de una capacidad reciente de Chrome llamada '
+                           'JavaScript Promise Integration, que permite al navegador pausar el '
+                           'código en espera y reanudarlo cuando llega la respuesta. Los '
+                           'ingenieros de Roblox describen un resultado mucho más ligero por hilo '
+                           'ligero que su prototipo anterior de navegador. En lenguaje llano: el '
+                           'navegador moderno ya es capaz de alojar un motor de juego 3D completo, '
+                           'no solo puzles 2D sencillos.'),
+                          ('p',
+                           'Roblox no está solo. Los análisis de diciembre sobre tendencias de '
+                           'juegos HTML5 señalan las mismas tres fuerzas: ecosistemas de juego '
+                           'instantáneo como YouTube Playables, Discord Activities y las mini-apps '
+                           'de Telegram; WebGPU y WebAssembly llevando gráficos de nivel consola '
+                           'al navegador; y SDK unificados que permiten a los desarrolladores '
+                           'enviar una sola versión HTML5 a decenas de portales a la vez. Cuando '
+                           'las plataformas más grandes y los estudios independientes más pequeños '
+                           'avanzan hacia el navegador al mismo tiempo, deja de ser un nicho y se '
+                           'convierte en la carretera principal.'),
+                          ('h2', '¿Por qué ahora? El contexto del mercado móvil'),
+                          ('p',
+                           'El momento no es casualidad. Las estimaciones del sector para '
+                           'noviembre de 2026 describen el mes más débil de ingresos de juegos '
+                           'móviles desde noviembre de 2019, con AppMagic estimando unos 3.200 '
+                           'millones de dólares de ingresos netos entre App Store y Google Play, a '
+                           'la baja interanual, incluso mientras Roblox subía a lo más alto de la '
+                           'lista de mayor recaudación. Es decir, los jugadores siguen pasando '
+                           'tiempo en los juegos, pero el viejo embudo de anuncios, instalaciones '
+                           'y actualizaciones se encarece y pierde eficacia. Un enlace en el '
+                           'navegador elimina el paso más frágil de ese embudo: la propia '
+                           'instalación. Para una plataforma construida sobre experiencias creadas '
+                           'por los usuarios que se propagan compartiendo, eso es un superpoder '
+                           'estratégico.'),
+                          ('p',
+                           'También existe el simple cansancio de descargar. Un juego móvil típico '
+                           'puede exigir cientos de megabytes antes del primer nivel, y los '
+                           'títulos de consola superan los cien gigabytes con regularidad. Los '
+                           'teléfonos se llenan, las actualizaciones hacen cola en el peor momento '
+                           'y probar algo nuevo empieza a parecer un compromiso. Los juegos de '
+                           'navegador se saltan todo eso. Haz clic en un enlace y estás jugando; '
+                           'cierra la pestaña y no queda nada. El modelo arcade —entrar, perseguir '
+                           'una puntuación, marcharse— resulta ser atemporal, y el navegador quitó '
+                           'la moneda.'),
+                          ('h2', 'Qué significa esto para los juegos gratis online'),
+                          ('p',
+                           'Para los jugadores, el ganador práctico es la elección. El mismo '
+                           'dispositivo que ejecuta una plataforma 3D gigante en una pestaña '
+                           'también puede lanzar un puzle de cinco minutos, una arena .io o un '
+                           'clicker idle sin ninguna instalación. En GoPlayNova, esa biblioteca '
+                           'instantánea ya te espera: crece y atrapa rivales en '
+                           '{game:snake-arena|Snake Arena}, pinta el mapa de tu color en '
+                           '{game:territory-io-arena|Territory.io Arena}, sobrevive a la horda en '
+                           '{game:monster-survivors|Monster Survivors} o construye un imperio '
+                           'tranquilo en {game:capybara-tycoon|Capybara Tycoon}. Todos son juegos '
+                           'online gratis que arrancan en segundos en móvil, tableta u ordenador, '
+                           'sin descargar, sin registrarse y con tu progreso guardado en tu '
+                           'dispositivo.'),
+                          ('p',
+                           'Para los desarrolladores, la lección es igual de clara: construye una '
+                           'vez para la web y tu juego puede vivir en cualquier lugar al que viaje '
+                           'un enlace: portales, chats, aulas, redes sociales y resultados de '
+                           'búsqueda. HTML5, WebGL y WebAssembly han borrado en silencio la brecha '
+                           'de calidad que antes separaba los juegos «de verdad» de los de '
+                           'navegador. Arte rico, sonido real, progreso guardado, retos diarios y '
+                           'pantalla completa ya son expectativas estándar, y los portales '
+                           'compiten en la rapidez y belleza con que los entregan. Explora '
+                           'nuestros {cat:arcade|juegos arcade} para ver hasta dónde ha llegado el '
+                           'juego instantáneo.'),
+                          ('h2', 'Consejos para la mejor experiencia en el navegador'),
+                          ('p',
+                           'Tanto si pruebas Roblox Web Play como si juegas aquí a juegos gratis '
+                           'online, unos hábitos ayudan. Usa un Chrome actualizado para las '
+                           'funciones web más recientes, cierra las pestañas pesadas antes de una '
+                           'sesión larga para liberar memoria y prefiere un Wi-Fi estable para las '
+                           'arenas multijugador. En el móvil, gira a horizontal para los juegos de '
+                           'acción y usa el botón de pantalla completa cuando un juego lo ofrezca: '
+                           'oculta las barras del navegador y hace que el juego se sienta como una '
+                           'aplicación nativa. Si un juego da tirones, reducir la actividad en '
+                           'segundo plano de otras aplicaciones suele ayudar más que cualquier '
+                           'ajuste dentro del juego.'),
+                          ('h2', 'En resumen'),
+                          ('p',
+                           'Roblox en el navegador es más que una función de comodidad: es la '
+                           'plataforma social más grande del sector votando por el futuro en el '
+                           'que los juegos gratis online ya viven. Espera más navegadores, menos '
+                           'funciones ausentes y más nombres grandes sumándose durante 2027. Hasta '
+                           'entonces, la forma más rápida de sentir este cambio es simplemente '
+                           'jugar: elige un juego, haz clic y nota que nada te pidió instalar '
+                           'nada. Esa sensación es la tendencia.'),
+                          ('h2', 'Preguntas frecuentes'),
+                          ('p',
+                           '¿Puedo jugar a Roblox en mi navegador ahora mismo? Quizá: Web Play '
+                           'empezó a desplegarse el 1 de diciembre de 2026 en Chrome para Windows, '
+                           'macOS y Android, pero llega a las cuentas gradualmente y solo aparece '
+                           'en dispositivos que cumplen los requisitos mínimos de hardware. Si aún '
+                           'no ves el botón «Play in browser», puede que no haya llegado a tu '
+                           'cuenta.'),
+                          ('p',
+                           '¿Los juegos gratis online de verdad no necesitan descarga? En '
+                           'GoPlayNova, sí. Cada juego funciona directamente en tu navegador sin '
+                           'instalación ni registro, en móvil, tableta y ordenador, y tu progreso '
+                           'se guarda automáticamente en tu dispositivo.'),
+                          ('p',
+                           '¿Qué juegos instantáneos pruebo primero? Los fans de las arenas '
+                           'deberían empezar con {game:snake-arena|Snake Arena} y '
+                           '{game:territory-io-arena|Territory.io Arena}; los amantes de la acción '
+                           'disfrutarán {game:monster-survivors|Monster Survivors}. Después '
+                           'explora nuestros {articles|artículos} para más tendencias de diciembre '
+                           'de 2026 y guías de juegos gratis.')]},
+          'pt': {'title': 'O Roblox já corre no seu navegador: a era de jogar sem baixar ficou '
+                          'séria',
+                 'excerpt': 'O Roblox começou em 1 de dezembro de 2026 a lançar o Web Play no '
+                            'Chrome: clique num link e jogue no navegador, sem instalar nenhuma '
+                            'aplicação. Veja como funciona, o que ainda falta e por que os jogos '
+                            'grátis online estão a ganhar.',
+                 'seo_title': 'Roblox no navegador (Web Play) dezembro 2026 — Jogos online grátis '
+                              'sem baixar | GoPlayNova',
+                 'seo_desc': 'O Roblox Web Play traz o jogo fenómeno para o Chrome sem download em '
+                             'dezembro de 2026. Como jogar Roblox no navegador, requisitos do '
+                             'dispositivo, funções em falta e os melhores jogos online grátis '
+                             'instantâneos.',
+                 'body': [('p',
+                           'O sinal mais importante do mundo dos videojogos este mês não é uma '
+                           'consola nova nem um download maior: é o contrário. Em 1 de dezembro de '
+                           '2026, o Roblox começou a lançar o Web Play, uma beta pública que '
+                           'permite iniciar jogos do Roblox diretamente dentro do Google Chrome '
+                           'com um botão «Play in browser» e sem instalar nenhuma aplicação. Para '
+                           'os fãs de jogos grátis online, é um momento histórico: uma das '
+                           'plataformas de jogo mais populares do mundo juntou-se oficialmente ao '
+                           'mundo do navegador, esse clicar-e-jogar que os portais HTML5 defendem '
+                           'há anos.'),
+                          ('h2', 'O que foi exatamente lançado em dezembro de 2026?'),
+                          ('p',
+                           'O Roblox anunciou a beta pública no início de dezembro e está a '
+                           'lançá-la gradualmente ao longo dos dois meses seguintes, por isso nem '
+                           'todas as contas veem o botão ainda. Quando chegar a si, o processo não '
+                           'podia ser mais simples: abra a página de um jogo em roblox.com no '
+                           'Chrome, inicie sessão e escolha «Play in browser» em vez do botão Play '
+                           'habitual. O jogo corre então dentro do separador do navegador no '
+                           'Windows, macOS e Android. O Roblox afirma que o suporte a mais '
+                           'navegadores virá com o tempo, embora não tenha nomeado quais serão os '
+                           'próximos nem dado data para iPhone e iPad, onde os navegadores usam o '
+                           'motor WebKit da Apple.'),
+                          ('p',
+                           'Não é uma miniversão reduzida nem um vídeo do jogo em streaming. É o '
+                           'motor real do Roblox compilado para funcionar na web, e por isso a '
+                           'beta chega com requisitos mínimos de hardware. No Windows e nos Mac '
+                           'com Intel precisa de um processador Intel Core i5 de quinta geração ou '
+                           'mais recente; todos os Mac com Apple Silicon cumprem. No Android, o '
+                           'Roblox aponta para telemóveis da classe do Redmi A5, Galaxy A15 5G, '
+                           'Galaxy S10 ou Pixel 6. Se o seu dispositivo ficar abaixo desse nível, '
+                           'o botão do navegador simplesmente não aparece: uma proteção sensata '
+                           'para uma beta, mesmo que desiluda os donos de portáteis antigos.'),
+                          ('h2', 'O que ainda falta na beta?'),
+                          ('p',
+                           'O Web Play é promissor, mas o rótulo de beta é honesto e as falhas '
+                           'importam no dia a dia. O chat de voz, o chat de grupo e o chat entre '
+                           'amigos ainda não estão disponíveis na versão de navegador. Também '
+                           'faltam a vibração háptica, a reprodução de vídeo dentro do jogo, a '
+                           'captura de imagens e Moments, e trocar de avatar sem sair de uma '
+                           'partida. O próprio Roblox enumera problemas conhecidos: música de '
+                           'fundo que corta, congelamentos ocasionais, soluços ao entrar em zonas '
+                           'novas, elementos de interface desfocados ou com tamanho errado e uso '
+                           'de memória superior ao da aplicação instalada. Em computadores Windows '
+                           'com gráfica integrada e dedicada, o Chrome pode até escolher a '
+                           'integrada, mais fraca.'),
+                          ('p',
+                           'Nada disso diminui a importância do lançamento. Toda a grande mudança '
+                           'de plataforma começa com uma primeira versão áspera, e a direção é '
+                           'inequívoca: o link está a tornar-se o lançador. Um amigo envia-lhe um '
+                           'jogo, clica e já está a jogar: sem página de loja, sem verificar '
+                           'armazenamento, sem uma atualização de centenas de megabytes entre si e '
+                           'a diversão. Essa é exatamente a promessa que fez crescer os jogos '
+                           'grátis online e os portais de navegador enquanto as lojas de '
+                           'aplicações ficavam mais pesadas.'),
+                          ('h2', 'A tecnologia: o WebAssembly amadurece'),
+                          ('p',
+                           'Por dentro, o Roblox compilou o seu motor em C++ para WebAssembly, a '
+                           'tecnologia que permite executar código quase nativo em segurança '
+                           'dentro de um navegador. A primeira versão, ao que consta, congelava no '
+                           'arranque porque o motor esperava uma resposta de rede que o navegador '
+                           'não podia entregar até o código ceder o controlo. A solução veio de '
+                           'uma capacidade recente do Chrome chamada JavaScript Promise '
+                           'Integration, que permite ao navegador pausar o código em espera e '
+                           'retomá-lo quando a resposta chega. Os engenheiros do Roblox descrevem '
+                           'um resultado muito mais leve por fio leve do que o protótipo anterior '
+                           'de navegador. Em linguagem simples: o navegador moderno já consegue '
+                           'alojar um motor de jogo 3D completo, não apenas puzzles 2D simples.'),
+                          ('p',
+                           'O Roblox não está sozinho. As análises de dezembro sobre tendências de '
+                           'jogos HTML5 apontam as mesmas três forças: ecossistemas de jogo '
+                           'instantâneo como YouTube Playables, Discord Activities e as mini-apps '
+                           'do Telegram; WebGPU e WebAssembly a trazer gráficos de nível de '
+                           'consola para o navegador; e SDK unificados que permitem aos '
+                           'programadores enviar uma só versão HTML5 para dezenas de portais de '
+                           'uma vez. Quando as maiores plataformas e os estúdios independentes '
+                           'mais pequenos avançam para o navegador ao mesmo tempo, deixa de ser um '
+                           'nicho e passa a ser a estrada principal.'),
+                          ('h2', 'Por que agora? O contexto do mercado móvel'),
+                          ('p',
+                           'O momento não é coincidência. As estimativas do setor para novembro de '
+                           '2026 descrevem o mês mais fraco de receitas de jogos móveis desde '
+                           'novembro de 2019, com a AppMagic a estimar cerca de 3,2 mil milhões de '
+                           'dólares de receitas líquidas entre App Store e Google Play, em queda '
+                           'homóloga, mesmo enquanto o Roblox subia ao topo da lista de maior '
+                           'faturação. Ou seja, os jogadores continuam a passar tempo nos jogos, '
+                           'mas o velho funil de anúncios, instalações e atualizações está a ficar '
+                           'mais caro e menos eficaz. Um link no navegador elimina o passo mais '
+                           'frágil desse funil: a própria instalação. Para uma plataforma '
+                           'construída sobre experiências criadas pelos utilizadores que se '
+                           'propagam ao partilhar, isso é um superpoder estratégico.'),
+                          ('p',
+                           'Existe também o simples cansaço de descarregar. Um jogo móvel típico '
+                           'pode exigir centenas de megabytes antes do primeiro nível, e os '
+                           'títulos de consola passam regularmente dos cem gigabytes. Os '
+                           'telemóveis enchem, as atualizações fazem fila no pior momento e '
+                           'experimentar algo novo começa a parecer um compromisso. Os jogos de '
+                           'navegador saltam tudo isso. Clique num link e está a jogar; feche o '
+                           'separador e não fica nada. O modelo arcade — entrar, perseguir uma '
+                           'pontuação, sair — revela-se intemporal, e o navegador retirou a '
+                           'moeda.'),
+                          ('h2', 'O que isto significa para os jogos grátis online'),
+                          ('p',
+                           'Para os jogadores, o vencedor prático é a escolha. O mesmo dispositivo '
+                           'que corre uma plataforma 3D gigante num separador também pode lançar '
+                           'um puzzle de cinco minutos, uma arena .io ou um clicker idle sem '
+                           'nenhuma instalação. No GoPlayNova, essa biblioteca instantânea já o '
+                           'espera: cresça e encurrale rivais em {game:snake-arena|Snake Arena}, '
+                           'pinte o mapa da sua cor em {game:territory-io-arena|Territory.io '
+                           'Arena}, sobreviva à horda em {game:monster-survivors|Monster '
+                           'Survivors} ou construa um império tranquilo em '
+                           '{game:capybara-tycoon|Capybara Tycoon}. Todos são jogos online grátis '
+                           'que arrancam em segundos no telemóvel, tablet ou computador, sem '
+                           'baixar, sem registo e com o progresso guardado no seu dispositivo.'),
+                          ('p',
+                           'Para os programadores, a lição é igualmente clara: construa uma vez '
+                           'para a web e o seu jogo pode viver em qualquer lugar aonde um link '
+                           'viaje: portais, conversas, salas de aula, redes sociais e resultados '
+                           'de pesquisa. HTML5, WebGL e WebAssembly apagaram em silêncio a '
+                           'diferença de qualidade que antes separava os jogos «a sério» dos de '
+                           'navegador. Arte rica, som real, progresso guardado, desafios diários e '
+                           'ecrã inteiro já são expectativas padrão, e os portais competem na '
+                           'rapidez e beleza com que os entregam. Explore os nossos '
+                           '{cat:arcade|jogos arcade} para ver até onde o jogo instantâneo '
+                           'chegou.'),
+                          ('h2', 'Dicas para a melhor experiência no navegador'),
+                          ('p',
+                           'Quer esteja a testar o Roblox Web Play ou a jogar aqui jogos grátis '
+                           'online, alguns hábitos ajudam. Use um Chrome atualizado para as '
+                           'funções web mais recentes, feche os separadores pesados antes de uma '
+                           'sessão longa para libertar memória e prefira um Wi-Fi estável para as '
+                           'arenas multijogador. No telemóvel, rode para horizontal nos jogos de '
+                           'ação e use o botão de ecrã inteiro quando um jogo o oferecer: esconde '
+                           'as barras do navegador e faz o jogo parecer uma aplicação nativa. Se '
+                           'um jogo der soluços, reduzir a atividade em segundo plano de outras '
+                           'aplicações costuma ajudar mais do que qualquer definição dentro do '
+                           'jogo.'),
+                          ('h2', 'Em resumo'),
+                          ('p',
+                           'O Roblox no navegador é mais do que uma função de conveniência: é a '
+                           'maior plataforma social do setor a votar no futuro em que os jogos '
+                           'grátis online já vivem. Espere mais navegadores, menos funções em '
+                           'falta e mais nomes grandes a juntarem-se durante 2027. Até lá, a forma '
+                           'mais rápida de sentir esta mudança é simplesmente jogar: escolha um '
+                           'jogo, clique e repare que nada lhe pediu para instalar nada. Essa '
+                           'sensação é a tendência.'),
+                          ('h2', 'Perguntas frequentes'),
+                          ('p',
+                           'Posso jogar Roblox no meu navegador agora mesmo? Talvez: o Web Play '
+                           'começou a ser lançado em 1 de dezembro de 2026 no Chrome para Windows, '
+                           'macOS e Android, mas chega às contas gradualmente e só aparece em '
+                           'dispositivos que cumprem os requisitos mínimos de hardware. Se ainda '
+                           'não vê o botão «Play in browser», pode não ter chegado à sua conta.'),
+                          ('p',
+                           'Os jogos grátis online realmente não precisam de download? No '
+                           'GoPlayNova, sim. Cada jogo funciona diretamente no seu navegador sem '
+                           'instalação nem registo, no telemóvel, tablet e computador, e o seu '
+                           'progresso é guardado automaticamente no seu dispositivo.'),
+                          ('p',
+                           'Que jogos instantâneos experimento primeiro? Os fãs de arenas devem '
+                           'começar por {game:snake-arena|Snake Arena} e '
+                           '{game:territory-io-arena|Territory.io Arena}; os amantes de ação vão '
+                           'gostar de {game:monster-survivors|Monster Survivors}. Depois explore '
+                           'os nossos {articles|artigos} para mais tendências de dezembro de 2026 '
+                           'e guias de jogos grátis.')]}}},
+{'slug': 'cozy-sorting-games-trend-2026',
   'date': '2026-12-11',
   'hero': 'cozy-sorting-games.webp',
   'related': ['fruit-sort', 'screw-sort-master', 'fruit-merge', 'block-nova'],
