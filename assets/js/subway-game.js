@@ -149,8 +149,9 @@ function dateKey(d){return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2
 const $=id=>document.getElementById(id);
 const assetRoot=document.currentScript.dataset.assetRoot;
 const siteRoot=assetRoot.replace(/assets\/$/,'');
-const IMG=assetRoot+'images/subway-sprint/', AUD=assetRoot+'audio/subway-sprint/';
-const MODELS=assetRoot+'models/subway-sprint/';
+const mediaRoot='https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/';
+const IMG=mediaRoot+'images/subway-sprint/v8/', AUD=mediaRoot+'audio/subway-sprint/v8/';
+const MODELS=mediaRoot+'models/subway-sprint/v8/';
 const I18N={
 en:{loadingRunner:'Loading runner…',chaseStarted:'Police pursuit! Avoid another collision',escapedChase:'You escaped the police!',tapStart:'Tap to start',tagline:'Dodge the trains, grab the coins, and sprint as far as you can!',play:'Play',missions:'Missions',daily:'Daily challenge',runners:'Runners',gifts:'Gifts & calendar',chestReady:'Chest ready!',missionsNote:'Complete missions in any run to earn coins. A chest opens every 10 missions!',yourCoins:'Your coins',close:'Close',retry:'↻ Run again',menu:'Menu',pauseTitle:'Paused',resume:'Resume',chestTitle:'⭐ Mission Chest!',claim:'🎁 Claim',
 landingGrace:'Safe landing',score:'Score',best:'Best',dist:'Distance',coinsEarned:'Coins',newBest:'🎉 New personal best!',runOver:'🏁 Run over!',crashed:'💥 Crash!',dailyWin:'🏆 Daily challenge complete!',dailyTarget:'Daily target',target:'Target',nearMiss:'Near miss +25',shieldSaved:'🛡 Shield saved you!',powerNames:{magnet:'🧲 Magnet',shield:'🛡 Shield',sneakers:'👟 Sneakers',jetpack:'🚀 Jetpack'},
