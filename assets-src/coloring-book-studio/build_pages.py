@@ -1,0 +1,155 @@
+#!/usr/bin/env python3
+import json, os
+ROOT = os.path.expanduser("~/workspace/goplaynova")
+SRC = os.path.join(ROOT, "assets-src/coloring-book-studio")
+tpl = open(os.path.join(SRC, "game_template.html"), encoding="utf-8").read()
+js = open(os.path.join(SRC, "game.js"), encoding="utf-8").read()
+
+T = {
+"en": dict(tapStart="Tap to start", play="Play", pages="Pages", gallery="Gallery", gifts="Gifts",
+ achv="Awards", menu="Menu", dailyPage="Daily Page", close="Close", nextPage="Next page ▶",
+ how="Pick a page, choose a color and tap any region to fill it. Pinch or double-tap to zoom, undo mistakes, unlock gradient and glitter paints, finish pages to earn coins and build your gallery!",
+ goal="Pages finished: {n}/12",
+ p0="Princess", p1="Unicorn", p2="Mermaid", p3="Kitten", p4="Butterfly", p5="Mandala",
+ p6="Castle", p7="Cupcake", p8="Baby Dragon", p9="Owl", p10="Ballerina", p11="Rainbow House",
+ gradientPack="Gradient paints", glitterPack="Glitter paints",
+ needCoins="You need {n} coins", masterpiece="Masterpiece! 🎨",
+ finishedText="Page finished — you earned 100 coins!",
+ dailyDone="Daily page bonus: star chest earned!", alreadyDone="Already finished",
+ keepColoring="keep coloring!", galleryEmpty="Color a page and it will appear here.",
+ dailyGift="Daily gift", streakDays="Day streak: {n}", comeTomorrow="Come back tomorrow",
+ claim="Claim", starChest="Star chest", chestReady="{n} chest ready to open!",
+ chestHint="Finish pages to earn chests", locked="Locked", savedArt="Artwork saved!",
+ a1="First Fill — color a region", a2="Artist — finish 1 page", a3="Color Pro — finish 4 pages",
+ a4="Gallery Star — finish 8 pages", a5="Master Artist — finish all 12 pages",
+ a6="Daily Painter — 3 daily pages", a7="Loyal — 7-day gift streak",
+ a8="Paint Collector — own both paint packs", lockedAchv="Locked", unlocked="Unlocked ✓"),
+"ar": dict(tapStart="انقر للبدء", play="العب", pages="الصفحات", gallery="المعرض", gifts="الهدايا",
+ achv="الجوائز", menu="القائمة", dailyPage="صفحة اليوم", close="إغلاق", nextPage="الصفحة التالية ▶",
+ how="اختر صفحة ولونًا ثم انقر أي منطقة لتلوينها. قرّب بإصبعين أو انقر مرتين للتكبير، وتراجع عن الأخطاء، وافتح ألوان التدرج واللمعان، وأكمل الصفحات لكسب العملات وبناء معرضك!",
+ goal="الصفحات المكتملة: {n}/12",
+ p0="الأميرة", p1="وحيد القرن", p2="حورية البحر", p3="القطة", p4="الفراشة", p5="الماندالا",
+ p6="القلعة", p7="الكب كيك", p8="التنين الصغير", p9="البومة", p10="راقصة الباليه", p11="بيت قوس قزح",
+ gradientPack="ألوان متدرجة", glitterPack="ألوان لامعة",
+ needCoins="تحتاج إلى {n} عملة", masterpiece="تحفة فنية! 🎨",
+ finishedText="اكتملت الصفحة — ربحت 100 عملة!",
+ dailyDone="مكافأة صفحة اليوم: صندوق نجوم!", alreadyDone="اكتملت من قبل",
+ keepColoring="واصل التلوين!", galleryEmpty="لوّن صفحة وستظهر هنا.",
+ dailyGift="هدية يومية", streakDays="أيام متتالية: {n}", comeTomorrow="عد غدًا",
+ claim="استلام", starChest="صندوق النجوم", chestReady="{n} صندوق جاهز للفتح!",
+ chestHint="أكمل الصفحات لكسب الصناديق", locked="مقفل", savedArt="حُفظت اللوحة!",
+ a1="أول تلوين — لوّن منطقة", a2="فنان — أكمل صفحة واحدة", a3="محترف الألوان — أكمل 4 صفحات",
+ a4="نجم المعرض — أكمل 8 صفحات", a5="الفنان الأستاذ — أكمل الصفحات الـ12 كلها",
+ a6="رسام يومي — 3 صفحات يومية", a7="المخلص — هدايا 7 أيام متتالية",
+ a8="جامع الألوان — امتلك حزمتي الألوان", lockedAchv="مقفل", unlocked="تم الفتح ✓"),
+"fr": dict(tapStart="Touchez pour commencer", play="Jouer", pages="Pages", gallery="Galerie", gifts="Cadeaux",
+ achv="Trophées", menu="Menu", dailyPage="Page du Jour", close="Fermer", nextPage="Page suivante ▶",
+ how="Choisissez une page et une couleur, puis touchez une zone pour la remplir. Pincez ou double-touchez pour zoomer, annulez les erreurs, débloquez les peintures dégradées et pailletées, terminez des pages pour gagner des pièces et remplir votre galerie !",
+ goal="Pages terminées : {n}/12",
+ p0="Princesse", p1="Licorne", p2="Sirène", p3="Chaton", p4="Papillon", p5="Mandala",
+ p6="Château", p7="Cupcake", p8="Bébé Dragon", p9="Hibou", p10="Ballerine", p11="Maison Arc-en-ciel",
+ gradientPack="Peintures dégradées", glitterPack="Peintures pailletées",
+ needCoins="Il vous faut {n} pièces", masterpiece="Chef-d'œuvre ! 🎨",
+ finishedText="Page terminée — 100 pièces gagnées !",
+ dailyDone="Bonus page du jour : coffre étoile gagné !", alreadyDone="Déjà terminée",
+ keepColoring="continuez à colorier !", galleryEmpty="Coloriez une page et elle apparaîtra ici.",
+ dailyGift="Cadeau quotidien", streakDays="Jours de suite : {n}", comeTomorrow="Revenez demain",
+ claim="Réclamer", starChest="Coffre étoile", chestReady="{n} coffre prêt à ouvrir !",
+ chestHint="Terminez des pages pour gagner des coffres", locked="Verrouillé", savedArt="Œuvre enregistrée !",
+ a1="Premier Remplissage — coloriez une zone", a2="Artiste — terminez 1 page", a3="Pro des Couleurs — 4 pages",
+ a4="Star de la Galerie — 8 pages", a5="Maître Artiste — les 12 pages",
+ a6="Peintre Quotidien — 3 pages du jour", a7="Fidèle — 7 jours de cadeaux",
+ a8="Collectionneur — les deux packs de peinture", lockedAchv="Verrouillé", unlocked="Débloqué ✓"),
+"es": dict(tapStart="Toca para empezar", play="Jugar", pages="Páginas", gallery="Galería", gifts="Regalos",
+ achv="Premios", menu="Menú", dailyPage="Página del Día", close="Cerrar", nextPage="Página siguiente ▶",
+ how="Elige una página y un color y toca cualquier zona para rellenarla. Pellizca o toca dos veces para acercar, deshaz errores, desbloquea pinturas degradadas y con purpurina, termina páginas para ganar monedas y crear tu galería.",
+ goal="Páginas terminadas: {n}/12",
+ p0="Princesa", p1="Unicornio", p2="Sirena", p3="Gatita", p4="Mariposa", p5="Mandala",
+ p6="Castillo", p7="Cupcake", p8="Dragón Bebé", p9="Búho", p10="Bailarina", p11="Casa Arcoíris",
+ gradientPack="Pinturas degradadas", glitterPack="Pinturas con purpurina",
+ needCoins="Necesitas {n} monedas", masterpiece="¡Obra maestra! 🎨",
+ finishedText="Página terminada: ¡ganaste 100 monedas!",
+ dailyDone="Bonus página del día: ¡cofre estrella!", alreadyDone="Ya terminada",
+ keepColoring="¡sigue coloreando!", galleryEmpty="Colorea una página y aparecerá aquí.",
+ dailyGift="Regalo diario", streakDays="Días seguidos: {n}", comeTomorrow="Vuelve mañana",
+ claim="Reclamar", starChest="Cofre estrella", chestReady="¡{n} cofre listo para abrir!",
+ chestHint="Termina páginas para ganar cofres", locked="Bloqueado", savedArt="¡Obra guardada!",
+ a1="Primer Relleno — colorea una zona", a2="Artista — termina 1 página", a3="Pro del Color — 4 páginas",
+ a4="Estrella de la Galería — 8 páginas", a5="Artista Maestro — las 12 páginas",
+ a6="Pintor Diario — 3 páginas del día", a7="Fiel — 7 días de regalos",
+ a8="Coleccionista — ambos packs de pintura", lockedAchv="Bloqueado", unlocked="Desbloqueado ✓"),
+"pt": dict(tapStart="Toque para começar", play="Jogar", pages="Páginas", gallery="Galeria", gifts="Presentes",
+ achv="Prémios", menu="Menu", dailyPage="Página do Dia", close="Fechar", nextPage="Página seguinte ▶",
+ how="Escolha uma página e uma cor e toque numa zona para a preencher. Belisque ou toque duas vezes para ampliar, desfaça erros, desbloqueie tintas em degradê e com glitter, termine páginas para ganhar moedas e criar a sua galeria!",
+ goal="Páginas terminadas: {n}/12",
+ p0="Princesa", p1="Unicórnio", p2="Sereia", p3="Gatinha", p4="Borboleta", p5="Mandala",
+ p6="Castelo", p7="Cupcake", p8="Dragão Bebé", p9="Coruja", p10="Bailarina", p11="Casa Arco-Íris",
+ gradientPack="Tintas em degradê", glitterPack="Tintas com glitter",
+ needCoins="Precisa de {n} moedas", masterpiece="Obra-prima! 🎨",
+ finishedText="Página terminada — ganhou 100 moedas!",
+ dailyDone="Bónus página do dia: baú estrela ganho!", alreadyDone="Já terminada",
+ keepColoring="continue a colorir!", galleryEmpty="Colore uma página e ela aparece aqui.",
+ dailyGift="Presente diário", streakDays="Dias seguidos: {n}", comeTomorrow="Volte amanhã",
+ claim="Resgatar", starChest="Baú estrela", chestReady="{n} baú pronto para abrir!",
+ chestHint="Termine páginas para ganhar baús", locked="Bloqueado", savedArt="Obra guardada!",
+ a1="Primeiro Preenchimento — colore uma zona", a2="Artista — termine 1 página", a3="Pro das Cores — 4 páginas",
+ a4="Estrela da Galeria — 8 páginas", a5="Artista Mestre — as 12 páginas",
+ a6="Pintor Diário — 3 páginas do dia", a7="Fiel — 7 dias de presentes",
+ a8="Colecionador — ambos os packs de tinta", lockedAchv="Bloqueado", unlocked="Desbloqueado ✓"),
+}
+
+SEO = {
+"en": dict(locale="en_US",
+ title="Coloring Book Studio — Free Coloring Pages Game Online | GoPlayNova",
+ desc="Play Coloring Book Studio free online: tap to fill 12 cute coloring pages — princess, unicorn, mermaid, mandala and more — with gradient and glitter paints, daily page and gallery. No download!",
+ kw="coloring book, coloring pages, coloring game, color by tap, princess coloring, unicorn coloring, mandala coloring, girls games, free online games, play online free",
+ h1="Coloring Book Studio — Tap, Fill and Create Your Masterpiece",
+ p1="Welcome to Coloring Book Studio, a free coloring pages game you play online in your browser! Choose from 12 adorable pages — a princess, a baby unicorn, a mermaid, a kitten, a butterfly, a mandala, a fairytale castle, a cupcake, a baby dragon, an owl, a ballerina and a rainbow house — pick a color from the rich palette and tap any region to fill it instantly. Pinch or double-tap to zoom into tiny details, undo mistakes, and save your finished artwork as a picture.",
+ p2="How to play: tap a color, then tap a region of the drawing to fill it. Finish a page to earn coins, then unlock magical gradient paints and sparkling glitter paints, plus extra pages. Come back every day for the Daily Page, claim streak gifts, open star chests, earn 8 achievements and build your personal gallery of masterpieces. Progress saves in your browser: no download, no sign-up, just press Play. On phone, Play opens fullscreen like an Android game."),
+"ar": dict(locale="ar_SA",
+ title="Coloring Book Studio — لعبة صفحات تلوين مجانية على الإنترنت | GoPlayNova",
+ desc="العب Coloring Book Studio مجانًا على الإنترنت: انقر لتلوين 12 صفحة لطيفة — أميرة ووحيد قرن وحورية بحر وماندالا والمزيد — بألوان متدرجة ولامعة وصفحة يومية ومعرض. دون تحميل!",
+ kw="كتاب تلوين, صفحات تلوين, لعبة تلوين, تلوين الأميرات, تلوين وحيد القرن, ماندالا, ألعاب بنات, ألعاب أونلاين مجانية, العب أونلاين مجانا",
+ h1="Coloring Book Studio — انقر ولوّن واصنع تحفتك الفنية",
+ p1="مرحبًا بك في Coloring Book Studio، لعبة صفحات تلوين مجانية تلعبها على الإنترنت في متصفحك! اختر من 12 صفحة رائعة — أميرة ووحيد قرن صغير وحورية بحر وقطة وفراشة وماندالا وقلعة خيالية وكب كيك وتنين صغير وبومة وراقصة باليه وبيت قوس قزح — واختر لونًا من اللوحة الغنية وانقر أي منطقة لتلوينها فورًا. قرّب بإصبعين أو انقر مرتين لتكبير التفاصيل الصغيرة، وتراجع عن الأخطاء، واحفظ لوحتك المكتملة كصورة.",
+ p2="طريقة اللعب: انقر لونًا ثم انقر منطقة من الرسمة لتلوينها. أكمل صفحة لكسب العملات، ثم افتح الألوان المتدرجة السحرية والألوان اللامعة المتلألئة وصفحات إضافية. عد كل يوم من أجل صفحة اليوم، واستلم هدايا الاستمرارية، وافتح صناديق النجوم، وحقّق 8 إنجازات، وابنِ معرضك الشخصي من التحف. يُحفظ تقدمك في متصفحك: دون تحميل ودون تسجيل، فقط اضغط العب. وعلى الهاتف يفتح اللعب بملء الشاشة مثل لعبة أندرويد."),
+"fr": dict(locale="fr_FR",
+ title="Coloring Book Studio — Jeu de Coloriage Gratuit en Ligne | GoPlayNova",
+ desc="Jouez à Coloring Book Studio gratuitement en ligne : touchez pour remplir 12 pages de coloriage adorables — princesse, licorne, sirène, mandala et plus — avec peintures dégradées et pailletées, page du jour et galerie. Sans téléchargement !",
+ kw="livre de coloriage, pages de coloriage, jeu de coloriage, coloriage princesse, coloriage licorne, mandala, jeux de filles, jeux en ligne gratuits, jouer en ligne gratuit",
+ h1="Coloring Book Studio — Touchez, Remplissez et Créez votre Chef-d'œuvre",
+ p1="Bienvenue dans Coloring Book Studio, un jeu de coloriage gratuit dans votre navigateur ! Choisissez parmi 12 pages adorables — une princesse, un bébé licorne, une sirène, un chaton, un papillon, un mandala, un château de conte de fées, un cupcake, un bébé dragon, un hibou, une ballerine et une maison arc-en-ciel — prenez une couleur dans la riche palette et touchez une zone pour la remplir instantanément. Pincez ou double-touchez pour zoomer sur les petits détails, annulez les erreurs et enregistrez votre œuvre terminée en image.",
+ p2="Comment jouer : touchez une couleur, puis une zone du dessin pour la remplir. Terminez une page pour gagner des pièces, puis débloquez les peintures dégradées magiques et les peintures pailletées scintillantes, ainsi que des pages supplémentaires. Revenez chaque jour pour la Page du Jour, réclamez des cadeaux de série, ouvrez des coffres étoiles, obtenez 8 trophées et construisez votre galerie personnelle. Progression sauvegardée dans le navigateur : sans téléchargement, sans inscription, appuyez sur Jouer. Sur mobile, le plein écran donne une vraie sensation d'application Android."),
+"es": dict(locale="es_ES",
+ title="Coloring Book Studio — Juego de Colorear Gratis Online | GoPlayNova",
+ desc="Juega a Coloring Book Studio gratis online: toca para rellenar 12 páginas para colorear adorables — princesa, unicornio, sirena, mandala y más — con pinturas degradadas y con purpurina, página del día y galería. ¡Sin descargar!",
+ kw="libro para colorear, páginas para colorear, juego de colorear, colorear princesa, colorear unicornio, mandala, juegos de niñas, juegos gratis online, jugar online gratis",
+ h1="Coloring Book Studio — Toca, Rellena y Crea tu Obra Maestra",
+ p1="¡Bienvenido a Coloring Book Studio, un juego de colorear gratis en tu navegador! Elige entre 12 páginas adorables — una princesa, un unicornio bebé, una sirena, una gatita, una mariposa, un mandala, un castillo de cuento, un cupcake, un dragón bebé, un búho, una bailarina y una casa arcoíris — escoge un color de la rica paleta y toca cualquier zona para rellenarla al instante. Pellizca o toca dos veces para acercar los detalles pequeños, deshaz errores y guarda tu obra terminada como imagen.",
+ p2="Cómo jugar: toca un color y luego una zona del dibujo para rellenarla. Termina una página para ganar monedas y desbloquea pinturas degradadas mágicas y pinturas con purpurina brillante, además de páginas extra. Vuelve cada día por la Página del Día, reclama regalos de racha, abre cofres estrella, consigue 8 premios y crea tu galería personal de obras maestras. Tu progreso se guarda en el navegador: sin descargar, sin registro, solo pulsa Jugar. En el móvil, la pantalla completa se siente como un juego de Android."),
+"pt": dict(locale="pt_PT",
+ title="Coloring Book Studio — Jogo de Colorir Grátis Online | GoPlayNova",
+ desc="Jogue Coloring Book Studio grátis online: toque para preencher 12 páginas para colorir adoráveis — princesa, unicórnio, sereia, mandala e mais — com tintas em degradê e glitter, página do dia e galeria. Sem download!",
+ kw="livro de colorir, páginas para colorir, jogo de colorir, colorir princesa, colorir unicórnio, mandala, jogos de meninas, jogos grátis online, jogar online grátis",
+ h1="Coloring Book Studio — Toque, Preencha e Crie a sua Obra-Prima",
+ p1="Bem-vindo ao Coloring Book Studio, um jogo de colorir grátis no seu navegador! Escolha entre 12 páginas adoráveis — uma princesa, um unicórnio bebé, uma sereia, uma gatinha, uma borboleta, uma mandala, um castelo de conto de fadas, um cupcake, um dragão bebé, uma coruja, uma bailarina e uma casa arco-íris — escolha uma cor da rica paleta e toque numa zona para a preencher instantaneamente. Belisque ou toque duas vezes para ampliar os pequenos detalhes, desfaça erros e guarde a sua obra terminada como imagem.",
+ p2="Como jogar: toque numa cor e depois numa zona do desenho para a preencher. Termine uma página para ganhar moedas e desbloqueie tintas em degradê mágicas e tintas com glitter cintilante, além de páginas extra. Volte todos os dias para a Página do Dia, resgate presentes de sequência, abra baús estrela, conquiste 8 prémios e crie a sua galeria pessoal de obras-primas. O progresso fica guardado no navegador: sem download, sem registo, basta carregar em Jogar. No telemóvel, o ecrã inteiro parece um jogo Android."),
+}
+
+for lang in ["en", "ar", "fr", "es", "pt"]:
+    s = SEO[lang]
+    rel = "../../" if lang == "en" else "../../../"
+    home = "../../" if lang == "en" else "../"
+    canon = "https://rachidsayagh-star.github.io/goplaynova/" + ("" if lang == "en" else lang + "/") + "games/coloring-book-studio/"
+    html = tpl.replace("%%LANG%%", lang).replace("%%DIR%%", ' dir="rtl"' if lang == "ar" else "")
+    html = html.replace("%%TITLE%%", s["title"]).replace("%%DESC%%", s["desc"])
+    html = html.replace("%%KEYWORDS%%", s["kw"]).replace("%%CANON%%", canon)
+    html = html.replace("%%LOCALE%%", s["locale"]).replace("%%REL%%", rel).replace("%%HOME%%", home)
+    html = html.replace("%%H1%%", s["h1"]).replace("%%P1%%", s["p1"]).replace("%%P2%%", s["p2"])
+    html = html.replace("%%TJSON%%", json.dumps(T[lang], ensure_ascii=False))
+    html = html.replace("%%GAMEJS%%", js)
+    out = os.path.join(ROOT, "games/coloring-book-studio/index.html") if lang == "en" \
+        else os.path.join(ROOT, lang, "games/coloring-book-studio/index.html")
+    os.makedirs(os.path.dirname(out), exist_ok=True)
+    open(out, "w", encoding="utf-8").write(html)
+    print(out, len(html))

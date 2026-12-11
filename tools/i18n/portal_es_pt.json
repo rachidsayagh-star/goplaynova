@@ -545,6 +545,24 @@
      "Torneio"
     ]
    }
+  },
+  "coloring-book-studio": {
+   "tags": {
+    "es": [
+     "Colorear",
+     "Princesa y Unicornio",
+     "12 páginas"
+    ],
+    "pt": [
+     "Colorir",
+     "Princesa e Unicórnio",
+     "12 páginas"
+    ]
+   },
+   "desc": {
+    "es": "Toca para colorear 12 páginas adorables — princesa, unicornio y sirena — con pinturas degradadas y con purpurina.",
+    "pt": "Toque para colorir 12 páginas adoráveis — princesa, unicórnio e sereia — com tintas em degradê e glitter."
+   }
   }
  },
  "lang_names": {

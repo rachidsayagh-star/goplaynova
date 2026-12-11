@@ -206,13 +206,18 @@ GAMES = [
      {"en": "Swipe to shoot penalties with curve, beat AI keepers and win the 8-team Tournament.",
       "ar": "مرّر لتسديد ركلات الجزاء مع التقويس واهزم حراس الذكاء الاصطناعي واربح بطولة 8 منتخبات.",
       "fr": "Glissez pour tirer des penaltys avec effet, battez les gardiens IA et gagnez le Tournoi des 8 équipes."}),
+    ("coloring-book-studio", "Coloring Book Studio", ["girls"], 5, True,
+     {"en": ["Coloring Pages", "Princess & Unicorn", "12 pages"], "ar": ["صفحات تلوين", "أميرة ووحيد قرن", "12 صفحة"], "fr": ["Coloriage", "Princesse et Licorne", "12 pages"]},
+     {"en": "Tap to color 12 cute pages — princess, unicorn, mermaid and mandala — with gradient and glitter paints.",
+      "ar": "انقر لتلوين 12 صفحة لطيفة — أميرة ووحيد قرن وحورية بحر وماندالا — بألوان متدرجة ولامعة.",
+      "fr": "Touchez pour colorier 12 pages adorables — princesse, licorne, sirène et mandala — en dégradés et paillettes."}),
 ]
 GAME = {g[0]: g for g in GAMES}
 SELECTION = ["jewel-quest", "subway-sprint", "bubble-pop-kingdom", "capybara-tycoon",
              "snake-arena", "knife-master", "fruit-merge", "mahjong-garden"]
 MOST_PLAYED = ["jewel-quest", "subway-sprint", "bubble-pop-kingdom", "mahjong-garden",
                "solitaire-royal", "snake-arena", "knife-master", "capybara-tycoon"]
-NEWEST = ["penalty-kings", "monkey-mart-tycoon", "arrow-escape", "territory-io-arena", "hill-climb-nova", "burger-empire", "monster-survivors", "tower-defense-kingdom", "hidden-treasure", "fashion-studio", "parking-master", "basketball-duel", "word-quest", "capybara-tycoon", "screw-sort-master", "snake-arena",
+NEWEST = ["coloring-book-studio", "penalty-kings", "monkey-mart-tycoon", "arrow-escape", "territory-io-arena", "hill-climb-nova", "burger-empire", "monster-survivors", "tower-defense-kingdom", "hidden-treasure", "fashion-studio", "parking-master", "basketball-duel", "word-quest", "capybara-tycoon", "screw-sort-master", "snake-arena",
           "knife-master", "traffic-racer", "fruit-merge", "block-nova"]
 
 # slug -> tint, icon svg path, names, short desc, long desc per lang
