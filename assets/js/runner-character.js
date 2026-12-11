@@ -31,10 +31,7 @@ function createRunnerCharacter(options) {
   // Lambert keeps lighting inexpensive on mobile. Canvas paint supplies the
   // stitch, weave, panel and highlight detail without normal or roughness maps.
   function material(color, map) {
-    // Matte fabric read: Lambert has no specular; slight desaturation keeps
-    // the palette from looking like glossy plastic under bright lights.
-    const c = new T.Color(color); c.offsetHSL(0, -0.09, -0.015);
-    return new T.MeshLambertMaterial({ color: c, map: map || null });
+    return new T.MeshLambertMaterial({ color: color, map: map || null });
   }
   function painted(name) {
     const c = document.createElement("canvas");
@@ -149,7 +146,8 @@ function createRunnerCharacter(options) {
     c.fillRect(0,92,16,207); c.fillRect(496,92,16,207);
   }
   function paintPack() {
-    const c=base(bag,"#247a79",11500);
+    const c=base(bag,"#294860",11500);
+    line(c,"#db9254",19,[145,360,215,298,270,302,368,217]);
     for (const x of [168,344]) {
       quad(c,"#19595e",10,x,83,x+(x<256?-22:22),265,x,435);
       quad(c,"#79b2a2",2,x+3,83,x+(x<256?-19:25),265,x+3,435);
@@ -163,7 +161,7 @@ function createRunnerCharacter(options) {
   paintFace(); paintHoodie(); paintDenim(); paintShoes(); paintPack();
 
   function pivot(parent,x,y,z,name) {
-    const p=new T.Group(); p.position.set(x,y,z); parent.add(p);
+    const p=new T.Bone(); p.position.set(x,y,z); parent.add(p);
     if(name) p.name=name;
     return p;
   }
@@ -232,11 +230,17 @@ function createRunnerCharacter(options) {
     egg(human,skin,s*.207,.178,.006,.048,.064,.038,bead);
     egg(human,hair,s*.182,.231,.037,.029,.074,.053,bead);
   }
-  egg(human,hair,0,.245,-.086,.213,.187,.162);
+  egg(human,hair,0,.258,-.082,.212,.157,.152);
   for(let i=-2;i<=2;i++) {
     const lock=egg(human,hair,i*.067,.324-Math.abs(i)*.014,.113,
       .065,.061,.064,bead);
     lock.rotation.z=-.29;
+  }
+  // Tapered locks break up the hairline below the cap in the chase view.
+  for(let i=-3;i<=3;i++){
+    const x=i*.047, z=-.206+.062*(i/3)**2;
+    const lock=egg(human,hair,x,.220+.017*Math.abs(i),z,.051,.072,.042,bead);
+    lock.rotation.z=.43+i*.09;
   }
   const hat=pivot(human,0,.293,-.006);
   const crownG=lathe([[0,.94],[.09,1],[.38,.98],[.69,.82],[.91,.52],[1,.045]],16);
@@ -285,9 +289,10 @@ function createRunnerCharacter(options) {
 
   // Backpack front panel faces the player looking at the runner's back.
   const pack=pivot(chest,0,.255,-.191,"Backpack");
-  const shell=mesh(pack,packG,bag.mat,0,0,-.055,.218,.232,.139);
+  const shell=mesh(pack,packG,bag.mat,0,0,-.055,.188,.211,.120);
   shell.rotation.y=PI;
-  const pocket=mesh(pack,packG,bag.mat,0,-.057,-.155,.167,.131,.068);
+  pack.rotation.z=-.065;
+  const pocket=mesh(pack,packG,bag.mat,0,-.060,-.144,.151,.103,.055);
   pocket.rotation.y=PI;
   for(const s of [-1,1]) {
     cord(chest,packTrim,.027,s*.151,.41,-.214,s*.188,.504,-.05);
@@ -296,25 +301,75 @@ function createRunnerCharacter(options) {
     cord(chest,packTrim,.022,s*.211,.154,.157,s*.205,.087,-.121);
   }
 
+  // Tailored rings share vertices across each bending joint. Ring positions are
+  // in the garment parent's bind space; weights blend adjacent animated bones.
+  function garment(parent, bones, rings, mat, side, isSleeve) {
+    const positions=[], uv=[], indices=[], weights=[], boneIds=[], colors=[];
+    const sides=12;
+    for (let r=0; r<rings.length; r++) {
+      const [cx,y,cz,rx,rz,j,w]=rings[r];
+      for(let k=0;k<=sides;k++) {
+        const u=k/sides, a=2*Math.PI*u;
+        positions.push(side*cx+rx*Math.sin(a),y,cz-rz*Math.cos(a));
+        uv.push(u,1-r/(rings.length-1));
+        boneIds.push(j,j+1,0,0); weights.push(1-w,w,0,0);
+        const stripe=isSleeve && (r===4 || r===5);
+        const tone=r===rings.length-2?.70:(.93+.07*Math.cos(a-.8));
+        colors.push(stripe?1:tone,stripe?.86:tone,stripe?.65:tone);
+        if(k<sides && r+1<rings.length){
+          const i=r*(sides+1)+k, b=i+sides+1;
+          indices.push(i,i+1,b,i+1,b+1,b);
+        }
+      }
+    }
+    const g=new T.BufferGeometry();
+    g.setAttribute("position",new T.Float32BufferAttribute(positions,3));
+    g.setAttribute("uv",new T.Float32BufferAttribute(uv,2));
+    g.setAttribute("skinIndex",new T.Uint16BufferAttribute(boneIds,4));
+    g.setAttribute("skinWeight",new T.Float32BufferAttribute(weights,4));
+    g.setAttribute("color",new T.Float32BufferAttribute(colors,3));
+    g.setIndex(indices); g.computeVertexNormals();
+    const normals=g.attributes.normal;
+    for(let r=0;r<rings.length;r++){
+      const a=r*(sides+1),b=a+sides;
+      const n=new T.Vector3(normals.getX(a)+normals.getX(b),
+        normals.getY(a)+normals.getY(b),normals.getZ(a)+normals.getZ(b)).normalize();
+      normals.setXYZ(a,n.x,n.y,n.z); normals.setXYZ(b,n.x,n.y,n.z);
+    }
+    const m=new T.SkinnedMesh(g,mat);
+    parent.add(m); group.updateMatrixWorld(true);
+    m.bind(new T.Skeleton(bones)); m.frustumCulled=false;
+    m.castShadow=!!options.castShadow;
+  }
+  const sleeveMat=cloth.clone(), trousersMat=denim.mat.clone();
+  for(const m of [sleeveMat,trousersMat]) { m.skinning=true; m.vertexColors=true; }
   const arms=[], legs=[];
   const thighLength=.365, shinLength=.36, ankleHeight=.119;
   for(let i=0;i<2;i++) {
     const s=i===0?-1:1;
     const shoulder=pivot(chest,s*.267,.423,0,"Shoulder "+s);
-    mesh(shoulder,limbG,cloth,0,0,0,.103,.254,.106);
-    mesh(shoulder,bandG,cream,0,-.164,0,.097,.024,.1);
-    mesh(shoulder,bandG,cap,0,-.198,0,.095,.014,.098);
+
+
+
     const elbow=pivot(shoulder,0,-.234,0,"Elbow "+s);
-    mesh(elbow,limbG,cloth,0,0,0,.082,.216,.086);
-    mesh(elbow,bandG,ink,0,-.19,0,.070,.046,.073);
+
+
     egg(elbow,skin,0,-.251,.012,.067,.081,.064,bead);
     egg(elbow,skin,-s*.050,-.23,.048,.028,.048,.028,bead);
+    garment(chest,[chest,shoulder,elbow],[
+      [.185,.492,-.004,.048,.070,0,.12],[.241,.480,-.006,.080,.100,0,.48],
+      [.282,.445,0,.093,.107,0,.86],[.293,.375,.003,.095,.102,0,1],
+      [.296,.327,.002,.090,.096,0,1],[.295,.316,.002,.089,.095,0,1],
+      [.293,.247,0,.077,.081,1,.16],[.291,.193,-.004,.074,.075,1,.50],
+      [.290,.155,.004,.083,.083,1,.83],[.285,.104,.011,.079,.081,1,1],
+      [.277,.029,.013,.065,.068,1,1],[.273,.008,.012,.059,.064,1,1],
+      [.271,-.014,.011,.059,.064,1,1]],sleeveMat,s,true);
     arms.push({ shoulder, elbow });
 
     const hip=pivot(hips,s*.134,0,0,"Hip "+s);
-    mesh(hip,limbG,denim.mat,0,0,0,.124,thighLength+.025,.126);
+
     const knee=pivot(hip,0,-thighLength,0,"Knee "+s);
-    mesh(knee,shinG,denim.mat,0,0,0,.099,shinLength+.012,.101);
+
     const ankle=pivot(knee,0,-shinLength,0,"Ankle "+s);
     mesh(ankle,bootG,shoes.mat,0,-.103,.045,.106,1,.185);
     egg(ankle,cream,0,-.074,.163,.091,.042,.088,bead);
@@ -323,6 +378,14 @@ function createRunnerCharacter(options) {
     for(let j=0;j<4;j++)
       egg(ankle,packTrim,0,-.116,-.057+j*.067,
         j===0?.066:.079,.004,.013,bead);
+    garment(hips,[hips,hip,knee],[
+      [.118,.062,0,.126,.153,0,.28],[.133,.002,.003,.131,.148,0,.78],
+      [.141,-.102,.005,.127,.140,0,1],[.145,-.204,.006,.109,.119,0,1],
+      [.144,-.293,.010,.093,.103,1,.15],[.142,-.359,.012,.089,.101,1,.49],
+      [.141,-.409,.002,.092,.089,1,.82],[.140,-.474,-.012,.095,.096,1,1],
+      [.137,-.568,-.016,.084,.086,1,1],[.136,-.651,-.007,.072,.072,1,1],
+      [.135,-.675,0,.075,.076,1,1],[.134,-.696,0,.069,.071,1,1]],
+      trousersMat,s,false);
     legs.push({hip,knee,ankle});
   }
 
@@ -344,7 +407,7 @@ function createRunnerCharacter(options) {
     if(hairChanged) hair.color.set(outfit.hair);
     if(skinChanged || hairChanged) paintFace();
     if(changed("capColor")) cap.color.set(outfit.capColor);
-    if(changed("hoodieColor")) { cloth.color.set(outfit.hoodieColor); paintHoodie(); }
+    if(changed("hoodieColor")) { cloth.color.set(outfit.hoodieColor); sleeveMat.color.copy(cloth.color); paintHoodie(); }
     if(changed("pantsColor")) paintDenim();
     if(changed("shoeColor")) paintShoes();
     if(changed("accessory")) accessory();
@@ -379,10 +442,10 @@ function createRunnerCharacter(options) {
       squash*=Math.exp(-9*h);
       motion.scale.set(1+squash*.48,1-squash,1+squash*.48);
 
-      if((mode==="roll"||crash) && mode!==lastMode) {
+      if(crash && mode!==lastMode) {
         // Offset from the current orientation even if a crash interrupts a roll.
         restAngle=spin.rotation.x;
-        flipTime=0; flipLength=crash?rollDuration*1.5:rollDuration;
+        flipTime=0; flipLength=crash?rollDuration*1.28:rollDuration;
         flipTurns=crash?.82:1; flipKind=mode;
       }
       lastMode=mode;
@@ -400,6 +463,7 @@ function createRunnerCharacter(options) {
       } else {
         spin.rotation.x=mix(spin.rotation.x,crash?-1.13:0,a);
         if(crash) bank=.47;
+        if(mode==="roll") bank=-.45;
       }
       spin.rotation.z=mix(spin.rotation.z,bank,a);
       const stride=run?clamp(speed/6,0,1.28):0;
@@ -410,12 +474,12 @@ function createRunnerCharacter(options) {
       const lift=clamp(vy/7,-1,1);
       const idleY=.005*breath;
       const hipY=.82+(run?stride*(.038*bounce-.021):idleY);
-      spin.position.y=mix(spin.position.y,.98-.24*tuck-(crash?.13:0),a);
+      spin.position.y=mix(spin.position.y,(mode==="roll"?.45:.98)-.24*tuck-(crash?.13:0),a);
       hips.position.y=mix(hips.position.y,hipY-.98,a);
       hips.rotation.y=mix(hips.rotation.y,-swing*.105*stride,a);
       chest.rotation.y=mix(chest.rotation.y,swing*.21*stride,a);
       chest.rotation.x=mix(chest.rotation.x,.045+.105*stride+
-        .54*tuck+(jet?.19:0)+(jump?.09:0),a);
+        .54*tuck+(mode==="roll"?-.84:0)+(jet?.19:0)+(jump?.09:0),a);
       chest.rotation.z=mix(chest.rotation.z,-lean*.23+.027*swing*stride,a);
       head.rotation.y=mix(head.rotation.y,-chest.rotation.y*.53,a);
       head.rotation.z=mix(head.rotation.z,-chest.rotation.z*.45,a);
@@ -455,6 +519,9 @@ function createRunnerCharacter(options) {
             thighLength+shinLength*Math.cos(kx));
           ax=.08+.77*wave*stride;
           ex=-.53-.31*(1-wave)*stride;
+        } else if(mode==="roll") {
+          hx=i===0?-1.34:-1.91;kx=i===0?.15:2.04;
+          footPitch=i===0?.23:.70;ax=i===0?.65:-.48;ex=-.53;spread=.45;
         } else if(jump) {
           hx=i===0?-.86-.28*lift:-.29+.12*lift;
           kx=i===0?1.17:.88;
@@ -464,11 +531,7 @@ function createRunnerCharacter(options) {
           hx=.24+s*.13+.055*Math.sin(time*4+i);
           kx=.55-s*.12; footPitch=.44; ax=-.42; ex=-1.09; spread=.22;
         } else if(crash) {
-          // Arms flail and legs kick with the tumble's momentum, then settle.
-          const flail=Math.max(0,1-flipTime/Math.max(flipLength,.001));
-          hx=-.32+s*.25+Math.sin(time*17+s*2.4)*.34*flail; kx=.94+Math.sin(time*13+s)*.3*flail;
-          ax=-.74+s*.42+Math.sin(time*21+s*3.1)*.55*flail; ex=-.73+Math.cos(time*19+s)*.4*flail;
-          spread=.55+.3*flail;
+          hx=-.32+s*.25; kx=.94; ax=-.74+s*.42; ex=-.73; spread=.55;
         } else {
           hx=-.07; ax+=.025*breath*s;
         }

@@ -3,3 +3,6 @@ released under Creative Commons CC0 1.0 Universal (public domain).
 Source: https://kenney.nl/assets/mini-characters
 Unused animation clips were stripped; geometry, rig, textures and remaining clips are unmodified.
 Credit appreciated but not required: Kenney (kenney.nl).
+
+Nova: Michelle character from the Three.js Mixamo sample model, with retargeted run/idle clips from the Three.js Vanguard sample and original slide pose. Adobe Mixamo assets are used as part of the playable game.
+Source: https://github.com/mrdoob/three.js/tree/dev/examples/models/gltf
