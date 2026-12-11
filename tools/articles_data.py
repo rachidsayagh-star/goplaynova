@@ -5,520 +5,3958 @@
 # Body blocks: ("h2", text) / ("p", text). Inline internal links:
 #   {game:<slug>|<label>}  {cat:<slug>|<label>}  {articles|<label>}
 # Arabic copy is Fusha (owner order). No invented statistics or fake news.
-ARTICLES = [
-{
- "slug": "cozy-sorting-games-trend-2026", "date": "2026-12-11",
- "hero": "cozy-sorting-games.webp",
- "related": ["fruit-sort", "screw-sort-master", "fruit-merge", "block-nova"],
- "i18n": {
-  "en": {
-   "title": "Cozy Sorting Games Are Taking Over Mobile Charts in December 2026",
-   "excerpt": "Room-tidying, yarn-sorting and screw puzzles are the surprise hits of the season. Why cozy sorting games exploded this month — and where to play them free online, no download.",
-   "seo_title": "Cozy Sorting Games Trend December 2026 — Play Free Online | GoPlayNova",
-   "seo_desc": "Sorting and tidying puzzle games top the Android charts in December 2026. Discover why cozy sort games went viral and play free online sorting games in your browser, no download.",
-   "body": [
-    ("p", "If you opened the Google Play or App Store charts in early December 2026, you probably noticed something unexpected: the fastest-climbing free games are not shooters or battle royales, but gentle puzzles about tidying rooms, sorting yarn and unscrewing bolts. Cozy sorting games have become one of the defining mobile trends of this month, and the best news for players is that you can enjoy the same satisfying gameplay in free online games right in your browser — no download, no sign-up, no waiting."),
-    ("h2", "What the December 2026 charts actually show"),
-    ("p", "Chart-tracking reports from the first week of December 2026 tell a consistent story across both Android and iOS. Room-sorting titles such as Amochiroom Puzzle: Room Sort and Tidy Room! were charting in nearly every major market tracked, while Cozy Repair — a relaxed game about fixing and restoring objects — reached the very top of the trending lists in many countries. Yarn Sort Craze climbed sharply in the same week, and screw-based puzzles like Word Jam – Screw Puzzle kept their momentum from November. In other words, four of the most talked-about casual trends of the month share one DNA: put things in their right place, and enjoy the calm that follows."),
-    ("p", "This is not a one-week accident. Sorting games have been building momentum all year: water-sort and ball-sort puzzles first proved the formula, then screw-and-bolt games added a tactile twist, and now room-tidying and repair games wrap the same mechanics in cozy, story-flavored scenes. December, with its holidays and slower evenings, is simply the perfect season for this genre to peak."),
-    ("h2", "Why sorting games feel so satisfying"),
-    ("p", "Game designers call it the 'completion loop': a messy board, a clear goal, and visible progress with every move. Sorting games deliver that loop in its purest form. There is no timer shouting at you, no enemy to defeat — just chaos slowly turning into order, one color, one shelf, one screw at a time. Psychologists often link this kind of play to stress relief: the brain enjoys predicting where each piece belongs and being rewarded instantly when it clicks into place."),
-    ("p", "The genre also respects your time. A sorting level takes one to three minutes, works perfectly with one thumb on a phone, and never punishes you for putting it down mid-level. In a month when many big releases demand dozens of hours and gigabytes of storage, a game that starts in seconds and fits into a coffee break has a real advantage."),
-    ("h2", "The main flavors of the sorting trend"),
-    ("h2", "Color and liquid sorting"),
-    ("p", "The classic formula: pour colored liquids or stack colored balls until each tube holds a single color. It looks simple, but limited empty tubes turn later levels into genuine logic puzzles. Our own {game:fruit-sort|Fruit Sort} gives the formula a juicy twist — you sort cheerful fruits into tubes across 100 levels, with a daily challenge, streak gifts and unlockable tube designs to keep you coming back."),
-    ("h2", "Screw and bolt puzzles"),
-    ("p", "The breakout sub-genre of 2026 asks you to unscrew plates in the right order so nothing falls. Every screw you remove changes what the board can hold, so planning matters as much as tapping. {game:screw-sort-master|Screw Sort Master} packs 100 solver-verified levels with locked and frozen screws, booster tools and star chests — the full screw-puzzle experience, free in your browser."),
-    ("h2", "Tidying, repairing and merging"),
-    ("p", "The newest wave dresses sorting in cozy scenes: tidy a messy room, repair a broken object piece by piece, or merge identical items into bigger ones. Merge mechanics pair naturally with sorting, which is why {game:fruit-merge|Fruit Merge} — drop fruits, merge twins, chase the giant watermelon — scratches the same itch. Block-fitting games like {game:block-nova|Block Nova} belong to the family too: every piece has a right place, and finding it is the whole pleasure."),
-    ("h2", "Why browser versions are winning players over"),
-    ("p", "Mobile charts made the trend visible, but browser play removes the genre's biggest friction: storage and installs. A free online sorting game opens instantly on phone, tablet or computer, saves your progress in the browser, and never asks for an account. Modern HTML5 makes these games look and feel like native apps — smooth animations, cheerful artwork, sound effects and fullscreen play — while weighing almost nothing. For a genre built on short, relaxing sessions, 'click and play' is the perfect delivery model, and it is a big reason portals of free online games keep growing alongside the app stores."),
-    ("h2", "How to get good at sorting games"),
-    ("p", "Three habits separate relaxed players from stuck ones. First, always keep one empty slot or tube free as a buffer; filling every space early is the most common way to trap yourself. Second, work from the most blocked pieces — free the colors or screws that unlock the largest part of the board. Third, look two moves ahead before committing: in screw puzzles especially, removing the tempting screw now can drop a plate you still need. And when a level truly resists, use a hint or booster without guilt — they exist exactly for that moment."),
-    ("h2", "What comes next for the cozy trend"),
-    ("p", "Expect the formula to keep evolving into 2027: sorting mixed with light story chapters, seasonal rooms to tidy, and hybrid puzzles that combine screws, colors and merging in one board. The developers who win will be those who keep sessions short, visuals warm and progress generous — the exact qualities that made December's chart-toppers. Here on GoPlayNova we follow the trend closely: our {cat:puzzle|puzzle games} category grows every week, and sorting titles are at the front of the queue."),
-    ("h2", "Frequently asked questions"),
-    ("p", "Are cozy sorting games really free to play? On GoPlayNova, yes — every sorting game is 100% free in your browser, with no download and no sign-up. Your progress is saved automatically on your device."),
-    ("p", "Can I play sorting games on my phone? Absolutely. Our games are designed phone-first in a portrait frame with big touch targets, and they also play beautifully on tablet and desktop."),
-    ("p", "Which sorting game should I start with? Beginners love {game:fruit-sort|Fruit Sort} for its gentle learning curve; if you want a deeper logic challenge, go straight to {game:screw-sort-master|Screw Sort Master}. Then explore the rest of our {articles|articles} for more trend guides and free game recommendations."),
-   ]},
-  "ar": {
-   "title": "ألعاب الفرز والترتيب المريحة تسيطر على قوائم الهواتف في ديسمبر 2026",
-   "excerpt": "ألغاز ترتيب الغرف وفرز الخيوط وفك البراغي هي مفاجأة الموسم. لماذا انفجرت ألعاب الفرز المريحة هذا الشهر، وأين تلعبها مجانًا على الإنترنت دون تحميل؟",
-   "seo_title": "ترند ألعاب الفرز المريحة ديسمبر 2026 — العب مجانًا أونلاين | GoPlayNova",
-   "seo_desc": "ألعاب الفرز والترتيب تتصدر قوائم أندرويد في ديسمبر 2026. اكتشف سبب انتشار ألعاب الفرز المريحة والعب ألعاب فرز مجانية على الإنترنت في متصفحك دون تحميل.",
-   "body": [
-    ("p", "إذا فتحت قوائم متجر جوجل بلاي أو متجر التطبيقات في مطلع ديسمبر 2026، فربما لاحظت شيئًا غير متوقع: الألعاب المجانية الأسرع صعودًا ليست ألعاب إطلاق نار ولا معارك ملكية، بل ألغاز هادئة عن ترتيب الغرف وفرز كرات الخيوط وفك البراغي. فقد أصبحت ألعاب الفرز المريحة واحدة من أبرز صيحات ألعاب الهواتف هذا الشهر، والخبر الأجمل للاعبين أنك تستطيع الاستمتاع بأسلوب اللعب المرضي نفسه في ألعاب مجانية على الإنترنت مباشرة في متصفحك — دون تحميل ودون تسجيل ودون انتظار."),
-    ("h2", "ماذا تُظهر قوائم ديسمبر 2026 فعلًا؟"),
-    ("p", "تحكي تقارير تتبع القوائم في الأسبوع الأول من ديسمبر 2026 قصة متسقة على أندرويد وآي أو إس معًا. فقد ظهرت ألعاب ترتيب الغرف مثل Amochiroom Puzzle: Room Sort وTidy Room! في قوائم أغلب الأسواق الكبرى المتتبَّعة تقريبًا، بينما وصلت لعبة Cozy Repair — وهي لعبة هادئة عن إصلاح الأشياء وترميمها — إلى قمة قوائم الترند في بلدان كثيرة. وصعدت Yarn Sort Craze بقوة في الأسبوع نفسه، وحافظت ألغاز البراغي مثل Word Jam – Screw Puzzle على زخمها منذ نوفمبر. بعبارة أخرى، تشترك أربع من أكثر صيحات الألعاب الخفيفة حديثًا هذا الشهر في حمض نووي واحد: ضع الأشياء في مكانها الصحيح، واستمتع بالهدوء الذي يلي ذلك."),
-    ("p", "وليس هذا نجاح أسبوع عابر. فقد كانت ألعاب الفرز تبني زخمها طوال العام: أثبتت ألغاز فرز الماء والكرات الصيغة أولًا، ثم أضافت ألعاب البراغي والمسامير لمسة حسية، والآن تغلّف ألعاب ترتيب الغرف والإصلاح الآليات نفسها في مشاهد دافئة ذات نكهة قصصية. وديسمبر، بعطلاته وأمسياته الهادئة، هو ببساطة الموسم المثالي لبلوغ هذا النوع ذروته."),
-    ("h2", "لماذا تمنح ألعاب الفرز هذا الشعور بالرضا؟"),
-    ("p", "يسمي مصممو الألعاب هذا «حلقة الإكمال»: لوحة فوضوية وهدف واضح وتقدم مرئي مع كل حركة. وتقدم ألعاب الفرز هذه الحلقة في أنقى صورها. لا مؤقّت يصرخ في وجهك ولا عدو تهزمه — بل فوضى تتحول ببطء إلى نظام، لونًا بعد لون ورفًّا بعد رف وبرغيًا بعد برغي. وكثيرًا ما يربط علماء النفس هذا النوع من اللعب بتخفيف التوتر: فالدماغ يستمتع بتوقع مكان كل قطعة وبالمكافأة الفورية حين تستقر في موضعها."),
-    ("p", "كما يحترم هذا النوع وقتك. فمستوى الفرز يستغرق من دقيقة إلى ثلاث دقائق، ويعمل بإبهام واحد على الهاتف، ولا يعاقبك أبدًا على تركه في منتصف المستوى. وفي شهر تتطلب فيه إصدارات كبرى كثيرة عشرات الساعات وغيغابايتات من التخزين، تتمتع لعبة تبدأ في ثوانٍ وتناسب استراحة قهوة بميزة حقيقية."),
-    ("h2", "النكهات الرئيسية لترند الفرز"),
-    ("h2", "فرز الألوان والسوائل"),
-    ("p", "الصيغة الكلاسيكية: اسكب السوائل الملونة أو رتّب الكرات الملونة حتى يحتوي كل أنبوب على لون واحد. يبدو الأمر بسيطًا، لكن قلة الأنابيب الفارغة تحوّل المستويات المتقدمة إلى ألغاز منطق حقيقية. وتمنح لعبتنا {game:fruit-sort|Fruit Sort} الصيغة لمسة شهية — إذ تفرز فواكه مرحة في أنابيب عبر 100 مستوى، مع تحدٍّ يومي وهدايا متتالية وتصاميم أنابيب قابلة للفتح تبقيك عائدًا."),
-    ("h2", "ألغاز البراغي والمسامير"),
-    ("p", "النوع الفرعي الأبرز في 2026 يطلب منك فك الصفائح بالترتيب الصحيح حتى لا يسقط شيء. فكل برغي تزيله يغيّر ما تستطيع اللوحة حمله، ولذلك يهم التخطيط بقدر النقر. وتضم {game:screw-sort-master|Screw Sort Master} مئة مستوى تم التحقق من قابليتها للحل، مع براغٍ مقفلة ومجمدة وأدوات مساعدة وصناديق نجوم — تجربة ألغاز البراغي الكاملة مجانًا في متصفحك."),
-    ("h2", "الترتيب والإصلاح والدمج"),
-    ("p", "تلبس الموجة الأحدث الفرزَ مشاهدَ دافئة: رتّب غرفة فوضوية، أو أصلح شيئًا مكسورًا قطعة قطعة، أو ادمج عناصر متماثلة لتصبح أكبر. وتقترن آليات الدمج بالفرز طبيعيًا، ولهذا تحقق {game:fruit-merge|Fruit Merge} — أسقط الفواكه وادمج التوائم وطارد البطيخة العملاقة — الإشباع نفسه. وتنتمي ألعاب تركيب القطع مثل {game:block-nova|Block Nova} إلى العائلة أيضًا: فلكل قطعة مكانها الصحيح، وإيجاده هو المتعة كلها."),
-    ("h2", "لماذا تكسب نسخ المتصفح اللاعبين؟"),
-    ("p", "جعلت قوائم الهواتف الترند مرئيًا، لكن اللعب في المتصفح يزيل أكبر عوائق هذا النوع: التخزين والتثبيت. فاللعبة المجانية على الإنترنت تُفتح فورًا على الهاتف أو الجهاز اللوحي أو الحاسوب، وتحفظ تقدمك في المتصفح، ولا تطلب حسابًا أبدًا. وتجعل تقنية HTML5 الحديثة هذه الألعاب تبدو كالتطبيقات الأصلية — حركات سلسة ورسومات مبهجة ومؤثرات صوتية ولعب بملء الشاشة — بينما لا تزن شيئًا تقريبًا. ولنوع مبني على جلسات قصيرة مريحة، فإن «انقر والعب» هو نموذج التوصيل المثالي، وهو سبب كبير في نمو بوابات الألعاب المجانية على الإنترنت جنبًا إلى جنب مع متاجر التطبيقات."),
-    ("h2", "كيف تصبح بارعًا في ألعاب الفرز؟"),
-    ("p", "ثلاث عادات تفصل اللاعبين المسترخين عن العالقين. أولًا، أبقِ دائمًا خانة أو أنبوبًا فارغًا كمساحة احتياطية؛ فملء كل الأماكن مبكرًا هو أشهر طرق حبس نفسك. ثانيًا، ابدأ بالقطع الأكثر إعاقة — حرّر الألوان أو البراغي التي تفتح أكبر جزء من اللوحة. ثالثًا، انظر حركتين إلى الأمام قبل الالتزام: ففي ألغاز البراغي خاصة، قد يُسقط فك البرغي المغري الآن صفيحة ما زلت تحتاجها. وحين يقاوم مستوى ما حقًا، استخدم تلميحًا أو معززًا دون شعور بالذنب — فهي موجودة لهذه اللحظة بالضبط."),
-    ("h2", "ما التالي في الترند المريح؟"),
-    ("p", "توقع أن تستمر الصيغة في التطور نحو 2027: فرز مخلوط بفصول قصصية خفيفة، وغرف موسمية للترتيب، وألغاز هجينة تجمع البراغي والألوان والدمج في لوحة واحدة. وسيكون الفائزون هم المطورين الذين يبقون الجلسات قصيرة والمرئيات دافئة والتقدم سخيًا — وهي الصفات نفسها التي صنعت نجوم قوائم ديسمبر. وهنا في GoPlayNova نتابع الترند عن قرب: فئة {cat:puzzle|ألعاب الألغاز} لدينا تنمو كل أسبوع، وألعاب الفرز في مقدمة الطابور."),
-    ("h2", "الأسئلة الشائعة"),
-    ("p", "هل ألعاب الفرز المريحة مجانية فعلًا؟ في GoPlayNova نعم — كل لعبة فرز مجانية 100% في متصفحك، دون تحميل ودون تسجيل، ويُحفظ تقدمك تلقائيًا على جهازك."),
-    ("p", "هل يمكنني لعب ألعاب الفرز على هاتفي؟ بالتأكيد. ألعابنا مصممة للهواتف أولًا بإطار عمودي وأهداف لمس كبيرة، وتعمل بشكل رائع أيضًا على الجهاز اللوحي والحاسوب."),
-    ("p", "بأي لعبة فرز أبدأ؟ يحب المبتدئون {game:fruit-sort|Fruit Sort} لمنحنى تعلمها اللطيف؛ وإن أردت تحدي منطق أعمق فاتجه مباشرة إلى {game:screw-sort-master|Screw Sort Master}. ثم استكشف بقية {articles|مقالاتنا} لمزيد من أدلة الترند وتوصيات الألعاب المجانية."),
-   ]},
-  "fr": {
-   "title": "Les jeux de tri cosy envahissent les classements mobiles en décembre 2026",
-   "excerpt": "Ranger des pièces, trier des pelotes de laine, dévisser des boulons : les puzzles cosy sont la surprise de la saison. Pourquoi ils explosent ce mois-ci, et où y jouer gratuitement en ligne, sans téléchargement.",
-   "seo_title": "Tendance jeux de tri cosy décembre 2026 — jouez gratuitement en ligne | GoPlayNova",
-   "seo_desc": "Les jeux de tri et de rangement dominent les classements Android en décembre 2026. Découvrez pourquoi les jeux de tri cosy sont devenus viraux et jouez gratuitement dans votre navigateur, sans téléchargement.",
-   "body": [
-    ("p", "Si vous avez ouvert les classements de Google Play ou de l'App Store début décembre 2026, vous avez sans doute remarqué quelque chose d'inattendu : les jeux gratuits qui grimpent le plus vite ne sont ni des shooters ni des battle royales, mais des puzzles tout doux où l'on range des pièces, trie des pelotes de laine et dévisse des boulons. Les jeux de tri cosy sont devenus l'une des grandes tendances mobiles du mois, et la meilleure nouvelle pour les joueurs, c'est que l'on retrouve ce plaisir dans des jeux gratuits en ligne, directement dans le navigateur — sans téléchargement, sans inscription, sans attente."),
-    ("h2", "Ce que montrent vraiment les classements de décembre 2026"),
-    ("p", "Les rapports de suivi des classements de la première semaine de décembre 2026 racontent la même histoire sur Android et iOS. Des jeux de rangement de pièces comme Amochiroom Puzzle: Room Sort et Tidy Room! figuraient dans les classements de presque tous les grands marchés suivis, tandis que Cozy Repair — un jeu relaxant où l'on répare et restaure des objets — atteignait le sommet des listes de tendances dans de nombreux pays. Yarn Sort Craze a bondi la même semaine, et les puzzles de vis comme Word Jam – Screw Puzzle ont conservé leur élan de novembre. Autrement dit, quatre des tendances casual les plus commentées du mois partagent le même ADN : remettre chaque chose à sa place, et savourer le calme qui suit."),
-    ("p", "Ce n'est pas un accident d'une semaine. Les jeux de tri montent en puissance depuis le début de l'année : les puzzles de tri d'eau et de balles ont d'abord prouvé la formule, puis les jeux de vis et de boulons ont ajouté une touche tactile, et maintenant les jeux de rangement et de réparation habillent les mêmes mécaniques de scènes cosy teintées d'histoire. Décembre, avec ses fêtes et ses soirées plus lentes, est tout simplement la saison parfaite pour que ce genre atteigne son sommet."),
-    ("h2", "Pourquoi les jeux de tri sont si satisfaisants"),
-    ("p", "Les concepteurs appellent cela la « boucle d'accomplissement » : un plateau en désordre, un objectif clair, et un progrès visible à chaque coup. Les jeux de tri livrent cette boucle sous sa forme la plus pure. Aucun minuteur qui vous crie dessus, aucun ennemi à vaincre — juste le chaos qui se transforme lentement en ordre, une couleur, une étagère, une vis à la fois. Les psychologues relient souvent ce type de jeu à la réduction du stress : le cerveau aime prédire la place de chaque pièce et être récompensé instantanément quand elle s'emboîte."),
-    ("p", "Le genre respecte aussi votre temps. Un niveau de tri prend une à trois minutes, se joue parfaitement d'un pouce sur téléphone, et ne vous punit jamais si vous le posez en plein niveau. Dans un mois où beaucoup de grosses sorties exigent des dizaines d'heures et des gigaoctets de stockage, un jeu qui démarre en quelques secondes et tient dans une pause-café possède un vrai avantage."),
-    ("h2", "Les grandes familles de la tendance tri"),
-    ("h2", "Tri de couleurs et de liquides"),
-    ("p", "La formule classique : verser des liquides colorés ou empiler des balles colorées jusqu'à ce que chaque tube ne contienne qu'une seule couleur. Cela paraît simple, mais le nombre limité de tubes vides transforme les niveaux avancés en vrais puzzles de logique. Notre {game:fruit-sort|Fruit Sort} donne à la formule une touche fruitée : triez des fruits joyeux dans des tubes sur 100 niveaux, avec un défi quotidien, des cadeaux de série et des designs de tubes à débloquer."),
-    ("h2", "Puzzles de vis et de boulons"),
-    ("p", "Le sous-genre révélation de 2026 vous demande de dévisser des plaques dans le bon ordre pour que rien ne tombe. Chaque vis retirée change ce que le plateau peut supporter : la planification compte autant que le toucher. {game:screw-sort-master|Screw Sort Master} propose 100 niveaux vérifiés par solveur, avec vis verrouillées et gelées, outils bonus et coffres d'étoiles — l'expérience complète du puzzle de vis, gratuite dans votre navigateur."),
-    ("h2", "Rangement, réparation et fusion"),
-    ("p", "La vague la plus récente habille le tri de scènes cosy : rangez une pièce en désordre, réparez un objet cassé pièce par pièce, ou fusionnez des éléments identiques en plus gros. La fusion se marie naturellement au tri, et c'est pourquoi {game:fruit-merge|Fruit Merge} — lâchez des fruits, fusionnez les jumeaux, chassez la pastèque géante — procure la même satisfaction. Les jeux d'assemblage de blocs comme {game:block-nova|Block Nova} font aussi partie de la famille : chaque pièce a sa place, et la trouver est tout le plaisir."),
-    ("h2", "Pourquoi les versions navigateur séduisent les joueurs"),
-    ("p", "Les classements mobiles ont rendu la tendance visible, mais le jeu dans le navigateur supprime la plus grande friction du genre : le stockage et les installations. Un jeu de tri gratuit en ligne s'ouvre instantanément sur téléphone, tablette ou ordinateur, sauvegarde votre progression dans le navigateur et ne demande jamais de compte. Le HTML5 moderne donne à ces jeux l'allure d'applications natives — animations fluides, graphismes joyeux, effets sonores et plein écran — pour un poids presque nul. Pour un genre bâti sur des sessions courtes et relaxantes, « cliquez et jouez » est le modèle de distribution parfait, et c'est une grande raison de la croissance des portails de jeux gratuits en ligne aux côtés des boutiques d'applications."),
-    ("h2", "Comment devenir bon aux jeux de tri"),
-    ("p", "Trois habitudes séparent les joueurs détendus des joueurs bloqués. D'abord, gardez toujours un emplacement ou un tube vide comme réserve ; remplir tous les espaces trop tôt est la façon la plus courante de se piéger. Ensuite, commencez par les pièces les plus bloquantes — libérez les couleurs ou les vis qui ouvrent la plus grande partie du plateau. Enfin, regardez deux coups à l'avance avant de vous engager : dans les puzzles de vis surtout, retirer la vis tentante maintenant peut faire tomber une plaque dont vous avez encore besoin. Et quand un niveau résiste vraiment, utilisez un indice ou un bonus sans culpabilité — ils existent exactement pour ce moment."),
-    ("h2", "La suite de la tendance cosy"),
-    ("p", "Attendez-vous à voir la formule évoluer jusqu'en 2027 : du tri mêlé à de petits chapitres d'histoire, des pièces saisonnières à ranger, et des puzzles hybrides combinant vis, couleurs et fusion sur un même plateau. Les développeurs gagnants seront ceux qui gardent des sessions courtes, des visuels chaleureux et une progression généreuse — exactement les qualités des stars des classements de décembre. Ici sur GoPlayNova, nous suivons la tendance de près : notre catégorie {cat:puzzle|jeux de puzzle} grandit chaque semaine, et les jeux de tri sont en tête de file."),
-    ("h2", "Questions fréquentes"),
-    ("p", "Les jeux de tri cosy sont-ils vraiment gratuits ? Sur GoPlayNova, oui — chaque jeu de tri est 100 % gratuit dans votre navigateur, sans téléchargement ni inscription. Votre progression est sauvegardée automatiquement sur votre appareil."),
-    ("p", "Puis-je jouer aux jeux de tri sur mon téléphone ? Absolument. Nos jeux sont pensés d'abord pour le mobile, en format portrait avec de grandes zones tactiles, et ils fonctionnent aussi très bien sur tablette et ordinateur."),
-    ("p", "Par quel jeu de tri commencer ? Les débutants adorent {game:fruit-sort|Fruit Sort} pour sa courbe d'apprentissage douce ; si vous voulez un défi de logique plus profond, allez directement à {game:screw-sort-master|Screw Sort Master}. Explorez ensuite nos autres {articles|articles} pour plus de guides de tendances et de recommandations de jeux gratuits."),
-   ]},
-  "es": {
-   "title": "Los juegos de ordenar acogedores conquistan las listas móviles en diciembre de 2026",
-   "excerpt": "Ordenar habitaciones, clasificar ovillos de lana y desatornillar tornillos: los puzles acogedores son la sorpresa de la temporada. Por qué explotaron este mes y dónde jugarlos gratis online, sin descargar.",
-   "seo_title": "Tendencia de juegos de ordenar diciembre 2026 — juega gratis online | GoPlayNova",
-   "seo_desc": "Los juegos de ordenar y clasificar dominan las listas de Android en diciembre de 2026. Descubre por qué los juegos de ordenar acogedores se hicieron virales y juega gratis en tu navegador, sin descargar.",
-   "body": [
-    ("p", "Si abriste las listas de Google Play o de la App Store a principios de diciembre de 2026, probablemente notaste algo inesperado: los juegos gratis que más rápido suben no son shooters ni battle royales, sino puzles tranquilos de ordenar habitaciones, clasificar ovillos de lana y desatornillar tornillos. Los juegos de ordenar acogedores se han convertido en una de las grandes tendencias móviles del mes, y la mejor noticia para los jugadores es que puedes disfrutar la misma jugabilidad satisfactoria en juegos gratis online directamente en tu navegador: sin descargar, sin registrarte y sin esperas."),
-    ("h2", "Lo que muestran realmente las listas de diciembre de 2026"),
-    ("p", "Los informes de seguimiento de listas de la primera semana de diciembre de 2026 cuentan la misma historia en Android e iOS. Títulos de ordenar habitaciones como Amochiroom Puzzle: Room Sort y Tidy Room! aparecían en las listas de casi todos los grandes mercados seguidos, mientras que Cozy Repair —un juego relajante de reparar y restaurar objetos— alcanzaba lo más alto de las listas de tendencias en muchos países. Yarn Sort Craze subió con fuerza esa misma semana, y los puzles de tornillos como Word Jam – Screw Puzzle mantuvieron su impulso desde noviembre. En otras palabras, cuatro de las tendencias casuales más comentadas del mes comparten el mismo ADN: poner cada cosa en su sitio y disfrutar la calma que sigue."),
-    ("p", "No es un accidente de una semana. Los juegos de ordenar llevan todo el año ganando impulso: primero los puzles de clasificar agua y bolas probaron la fórmula, después los juegos de tornillos añadieron un toque táctil, y ahora los juegos de ordenar habitaciones y reparar visten las mismas mecánicas con escenas acogedoras con sabor a historia. Diciembre, con sus fiestas y sus tardes más tranquilas, es simplemente la temporada perfecta para que este género alcance su cima."),
-    ("h2", "Por qué los juegos de ordenar resultan tan satisfactorios"),
-    ("p", "Los diseñadores lo llaman el «bucle de compleción»: un tablero desordenado, un objetivo claro y un progreso visible con cada movimiento. Los juegos de ordenar entregan ese bucle en su forma más pura. No hay temporizador gritándote ni enemigo que derrotar: solo caos convirtiéndose lentamente en orden, un color, una estantería y un tornillo cada vez. Los psicólogos suelen relacionar este tipo de juego con la reducción del estrés: al cerebro le gusta predecir dónde va cada pieza y recibir la recompensa al instante cuando encaja."),
-    ("p", "El género también respeta tu tiempo. Un nivel de ordenar dura de uno a tres minutos, se juega perfectamente con un pulgar en el móvil y nunca te castiga por dejarlo a mitad de nivel. En un mes en el que muchos grandes lanzamientos exigen decenas de horas y gigabytes de almacenamiento, un juego que empieza en segundos y cabe en una pausa para el café tiene una ventaja real."),
-    ("h2", "Las grandes familias de la tendencia de ordenar"),
-    ("h2", "Clasificar colores y líquidos"),
-    ("p", "La fórmula clásica: verter líquidos de colores o apilar bolas de colores hasta que cada tubo contenga un solo color. Parece sencillo, pero los pocos tubos vacíos convierten los niveles avanzados en auténticos puzles de lógica. Nuestro {game:fruit-sort|Fruit Sort} le da a la fórmula un toque jugoso: clasifica frutas alegres en tubos a lo largo de 100 niveles, con desafío diario, regalos por racha y diseños de tubos desbloqueables."),
-    ("h2", "Puzles de tornillos y tuercas"),
-    ("p", "El subgénero revelación de 2026 te pide desatornillar placas en el orden correcto para que nada se caiga. Cada tornillo que retiras cambia lo que el tablero puede sostener, así que planificar importa tanto como tocar. {game:screw-sort-master|Screw Sort Master} incluye 100 niveles verificados por solucionador, con tornillos bloqueados y congelados, herramientas de ayuda y cofres de estrellas: la experiencia completa del puzle de tornillos, gratis en tu navegador."),
-    ("h2", "Ordenar, reparar y fusionar"),
-    ("p", "La ola más reciente viste el ordenar con escenas acogedoras: ordena una habitación desordenada, repara un objeto roto pieza a pieza o fusiona elementos idénticos en otros más grandes. La fusión combina de forma natural con clasificar, y por eso {game:fruit-merge|Fruit Merge} —suelta frutas, fusiona gemelos y persigue la sandía gigante— produce la misma satisfacción. Los juegos de encajar bloques como {game:block-nova|Block Nova} también pertenecen a la familia: cada pieza tiene su sitio, y encontrarlo es todo el placer."),
-    ("h2", "Por qué las versiones de navegador conquistan a los jugadores"),
-    ("p", "Las listas móviles hicieron visible la tendencia, pero jugar en el navegador elimina la mayor fricción del género: el almacenamiento y las instalaciones. Un juego de ordenar gratis online se abre al instante en el móvil, la tableta o el ordenador, guarda tu progreso en el navegador y nunca pide una cuenta. El HTML5 moderno hace que estos juegos parezcan aplicaciones nativas —animaciones fluidas, gráficos alegres, efectos de sonido y pantalla completa— pesando casi nada. Para un género construido sobre sesiones cortas y relajantes, «haz clic y juega» es el modelo de distribución perfecto, y es una gran razón por la que los portales de juegos gratis online siguen creciendo junto a las tiendas de aplicaciones."),
-    ("h2", "Cómo mejorar en los juegos de ordenar"),
-    ("p", "Tres hábitos separan a los jugadores relajados de los atascados. Primero, mantén siempre un hueco o tubo vacío como reserva; llenar todos los espacios pronto es la forma más común de atraparte. Segundo, empieza por las piezas que más bloquean: libera los colores o tornillos que abren la mayor parte del tablero. Tercero, mira dos movimientos por delante antes de comprometerte: en los puzles de tornillos, quitar ahora el tornillo tentador puede dejar caer una placa que aún necesitas. Y cuando un nivel se resista de verdad, usa una pista o un potenciador sin culpa: existen exactamente para ese momento."),
-    ("h2", "Qué sigue para la tendencia acogedora"),
-    ("p", "Espera que la fórmula siga evolucionando hacia 2027: ordenar mezclado con pequeños capítulos de historia, habitaciones de temporada para ordenar y puzles híbridos que combinan tornillos, colores y fusión en un mismo tablero. Los desarrolladores que ganen serán los que mantengan sesiones cortas, visuales cálidos y progreso generoso, exactamente las cualidades de las estrellas de las listas de diciembre. Aquí en GoPlayNova seguimos la tendencia de cerca: nuestra categoría de {cat:puzzle|puzles} crece cada semana, y los juegos de ordenar van al frente de la fila."),
-    ("h2", "Preguntas frecuentes"),
-    ("p", "¿Los juegos de ordenar acogedores son realmente gratis? En GoPlayNova, sí: cada juego de ordenar es 100 % gratis en tu navegador, sin descargar ni registrarte. Tu progreso se guarda automáticamente en tu dispositivo."),
-    ("p", "¿Puedo jugar a juegos de ordenar en mi móvil? Por supuesto. Nuestros juegos están diseñados primero para el móvil, en formato vertical con zonas táctiles grandes, y también funcionan de maravilla en tableta y ordenador."),
-    ("p", "¿Por qué juego de ordenar empiezo? A los principiantes les encanta {game:fruit-sort|Fruit Sort} por su curva de aprendizaje suave; si quieres un desafío de lógica más profundo, ve directamente a {game:screw-sort-master|Screw Sort Master}. Después explora nuestros demás {articles|artículos} para más guías de tendencias y recomendaciones de juegos gratis."),
-   ]},
-  "pt": {
-   "title": "Jogos de organizar aconchegantes dominam as listas mobile em dezembro de 2026",
-   "excerpt": "Arrumar quartos, separar novelos de lã e desparafusar parafusos: os quebra-cabeças aconchegantes são a surpresa da temporada. Por que eles explodiram neste mês e onde jogá-los grátis online, sem baixar.",
-   "seo_title": "Tendência dos jogos de organizar dezembro 2026 — jogue grátis online | GoPlayNova",
-   "seo_desc": "Jogos de organizar e separar dominam as listas do Android em dezembro de 2026. Descubra por que os jogos de organizar aconchegantes viralizaram e jogue grátis no navegador, sem baixar.",
-   "body": [
-    ("p", "Se você abriu as listas do Google Play ou da App Store no início de dezembro de 2026, provavelmente notou algo inesperado: os jogos grátis que sobem mais rápido não são shooters nem battle royales, mas quebra-cabeças tranquilos de arrumar quartos, separar novelos de lã e desparafusar parafusos. Os jogos de organizar aconchegantes se tornaram uma das grandes tendências mobile do mês, e a melhor notícia para os jogadores é que dá para curtir a mesma jogabilidade satisfatória em jogos grátis online direto no navegador — sem baixar, sem cadastro e sem espera."),
-    ("h2", "O que as listas de dezembro de 2026 realmente mostram"),
-    ("p", "Os relatórios de acompanhamento de listas da primeira semana de dezembro de 2026 contam a mesma história no Android e no iOS. Títulos de arrumar quartos como Amochiroom Puzzle: Room Sort e Tidy Room! apareciam nas listas de quase todos os grandes mercados acompanhados, enquanto Cozy Repair — um jogo relaxante de consertar e restaurar objetos — alcançava o topo das listas de tendências em muitos países. Yarn Sort Craze subiu forte na mesma semana, e os quebra-cabeças de parafusos como Word Jam – Screw Puzzle mantiveram o embalo desde novembro. Em outras palavras, quatro das tendências casuais mais comentadas do mês compartilham o mesmo DNA: colocar cada coisa no seu lugar e aproveitar a calma que vem depois."),
-    ("p", "Não é um acidente de uma semana. Os jogos de organizar vêm ganhando força o ano todo: primeiro os quebra-cabeças de separar água e bolinhas provaram a fórmula, depois os jogos de parafusos adicionaram um toque tátil, e agora os jogos de arrumar quartos e consertar vestem as mesmas mecânicas com cenas aconchegantes com sabor de história. Dezembro, com suas festas e noites mais tranquilas, é simplesmente a temporada perfeita para esse gênero atingir o auge."),
-    ("h2", "Por que jogos de organizar são tão satisfatórios"),
-    ("p", "Os designers chamam isso de «ciclo de conclusão»: um tabuleiro bagunçado, um objetivo claro e progresso visível a cada jogada. Os jogos de organizar entregam esse ciclo na forma mais pura. Não há cronômetro gritando nem inimigo para derrotar — só o caos se transformando lentamente em ordem, uma cor, uma prateleira e um parafuso de cada vez. Psicólogos costumam ligar esse tipo de jogo à redução do estresse: o cérebro gosta de prever onde cada peça vai e de ser recompensado na hora quando ela encaixa."),
-    ("p", "O gênero também respeita o seu tempo. Uma fase de organizar leva de um a três minutos, funciona perfeitamente com um polegar no celular e nunca pune você por largar no meio da fase. Num mês em que muitos grandes lançamentos exigem dezenas de horas e gigabytes de armazenamento, um jogo que começa em segundos e cabe numa pausa para o café tem uma vantagem real."),
-    ("h2", "As grandes famílias da tendência de organizar"),
-    ("h2", "Separar cores e líquidos"),
-    ("p", "A fórmula clássica: despejar líquidos coloridos ou empilhar bolinhas coloridas até cada tubo conter uma única cor. Parece simples, mas os poucos tubos vazios transformam as fases avançadas em verdadeiros quebra-cabeças de lógica. O nosso {game:fruit-sort|Fruit Sort} dá à fórmula um toque suculento: separe frutas alegres em tubos ao longo de 100 fases, com desafio diário, presentes por sequência e designs de tubos desbloqueáveis."),
-    ("h2", "Quebra-cabeças de parafusos e porcas"),
-    ("p", "O subgênero revelação de 2026 pede que você desparafuse placas na ordem certa para nada cair. Cada parafuso removido muda o que o tabuleiro consegue sustentar, então planejar importa tanto quanto tocar. {game:screw-sort-master|Screw Sort Master} traz 100 fases verificadas por solucionador, com parafusos travados e congelados, ferramentas de ajuda e baús de estrelas — a experiência completa do quebra-cabeça de parafusos, grátis no seu navegador."),
-    ("h2", "Arrumar, consertar e mesclar"),
-    ("p", "A onda mais recente veste o organizar com cenas aconchegantes: arrume um quarto bagunçado, conserte um objeto quebrado peça por peça ou mescle itens idênticos em itens maiores. A mescla combina naturalmente com separar, e é por isso que {game:fruit-merge|Fruit Merge} — solte frutas, mescle gêmeas e persiga a melancia gigante — gera a mesma satisfação. Jogos de encaixar blocos como {game:block-nova|Block Nova} também fazem parte da família: cada peça tem seu lugar, e encontrá-lo é todo o prazer."),
-    ("h2", "Por que as versões de navegador conquistam os jogadores"),
-    ("p", "As listas mobile tornaram a tendência visível, mas jogar no navegador elimina o maior atrito do gênero: armazenamento e instalações. Um jogo de organizar grátis online abre na hora no celular, tablet ou computador, salva seu progresso no navegador e nunca pede uma conta. O HTML5 moderno faz esses jogos parecerem aplicativos nativos — animações suaves, arte alegre, efeitos sonoros e tela cheia — pesando quase nada. Para um gênero construído sobre sessões curtas e relaxantes, «clique e jogue» é o modelo de distribuição perfeito, e é um grande motivo pelo qual os portais de jogos grátis online continuam crescendo ao lado das lojas de aplicativos."),
-    ("h2", "Como ficar bom em jogos de organizar"),
-    ("p", "Três hábitos separam jogadores relaxados de jogadores travados. Primeiro, mantenha sempre um espaço ou tubo vazio como reserva; encher todos os espaços cedo é a forma mais comum de se prender. Segundo, comece pelas peças que mais bloqueiam — libere as cores ou parafusos que abrem a maior parte do tabuleiro. Terceiro, olhe duas jogadas à frente antes de se comprometer: nos quebra-cabeças de parafusos, tirar agora o parafuso tentador pode derrubar uma placa que você ainda precisa. E quando uma fase resistir de verdade, use uma dica ou reforço sem culpa — eles existem exatamente para esse momento."),
-    ("h2", "O que vem a seguir para a tendência aconchegante"),
-    ("p", "Espere que a fórmula continue evoluindo rumo a 2027: organizar misturado com pequenos capítulos de história, quartos de temporada para arrumar e quebra-cabeças híbridos combinando parafusos, cores e mescla num mesmo tabuleiro. Os desenvolvedores vencedores serão os que mantiverem sessões curtas, visuais calorosos e progresso generoso — exatamente as qualidades das estrelas das listas de dezembro. Aqui no GoPlayNova acompanhamos a tendência de perto: nossa categoria de {cat:puzzle|quebra-cabeças} cresce toda semana, e os jogos de organizar estão na frente da fila."),
-    ("h2", "Perguntas frequentes"),
-    ("p", "Os jogos de organizar aconchegantes são realmente grátis? No GoPlayNova, sim — cada jogo de organizar é 100% grátis no seu navegador, sem baixar nem se cadastrar. Seu progresso é salvo automaticamente no seu aparelho."),
-    ("p", "Posso jogar jogos de organizar no meu celular? Claro. Nossos jogos são pensados primeiro para o celular, em formato vertical com áreas de toque grandes, e também funcionam muito bem em tablet e computador."),
-    ("p", "Por qual jogo de organizar começo? Iniciantes adoram {game:fruit-sort|Fruit Sort} pela curva de aprendizado suave; se você quer um desafio de lógica mais profundo, vá direto para {game:screw-sort-master|Screw Sort Master}. Depois explore nossos outros {articles|artigos} para mais guias de tendências e recomendações de jogos grátis."),
-   ]},
- }},
-{
- "slug": "best-free-online-games-2026", "date": "2026-12-11",
- "hero": "best-free-online-games.webp",
- "related": ["jewel-quest", "bubble-pop-kingdom", "capybara-tycoon", "snake-arena"],
- "i18n": {
-  "en": {
-   "title": "Best Free Online Games to Play in Your Browser in 2026",
-   "excerpt": "No download, no sign-up, no waiting: the browser game genres worth your time in 2026, and where to start playing free right now.",
-   "seo_title": "Best Free Online Games 2026 — Play in Browser, No Download | GoPlayNova",
-   "seo_desc": "Discover the best free online games to play in your browser in 2026: match-3, bubble shooters, runners, .io and idle games. No download, no sign-up — play free on mobile and desktop.",
-   "body": [
-    ("p", "Browser games have quietly become one of the easiest ways to play. Modern HTML5 technology lets a game start in seconds inside Chrome, Safari or Firefox — on a phone, a tablet or a computer — with no download, no installation and no account. If you have a spare five minutes, you have time for a full game session."),
-    ("h2", "Match-3 and puzzle games: the evergreen favorites"),
-    ("p", "Puzzle games remain the backbone of free online gaming because they fit every schedule: one level on the bus, ten levels on the sofa. In {game:jewel-quest|Jewel Quest} you swap sparkling gems across 100 temple levels, while {game:bubble-pop-kingdom|Bubble Pop Kingdom} turns aiming and color-matching into 120 levels of bubble-popping satisfaction. Sorting games like {game:fruit-sort|Fruit Sort} and {game:screw-sort-master|Screw Sort Master} are the newest trend in the genre — simple to learn, surprisingly hard to put down."),
-    ("h2", "Arcade, runners and .io games for quick adrenaline"),
-    ("p", "When you want action instead of relaxation, arcade games deliver instant thrills. Endless runners test your reflexes, .io games like {game:snake-arena|Snake Arena} drop you into an arena against rival snakes, and timing games like {game:knife-master|Knife Master} turn a single tap into pure tension. These are the games people open for 'just one run' — and stay for twenty."),
-    ("h2", "Idle and tycoon games that play while you are away"),
-    ("p", "Idle clickers flipped the formula: the game keeps earning even when you close the tab. In {game:capybara-tycoon|Capybara Tycoon} you tap a cheerful capybara, build its city with melon generators, and come back later to collect offline earnings. It is the perfect companion game — progress without pressure."),
-    ("h2", "How to choose your next game"),
-    ("p", "Start from your mood: {cat:puzzle|puzzle games} to unwind, {cat:arcade|arcade games} for adrenaline, {cat:cards|card games} like {game:solitaire-royal|Solitaire Royal} for a classic break. Every game on GoPlayNova is free, saves your progress in your browser, and works in fullscreen like an app. Pick one, press Play, and enjoy — then come back tomorrow for the daily challenges."),
-   ]},
-  "ar": {
-   "title": "أفضل الألعاب المجانية على الإنترنت للعب في متصفحك في 2026",
-   "excerpt": "بدون تحميل وبدون تسجيل وبدون انتظار: أنواع ألعاب المتصفح التي تستحق وقتك في 2026، ومن أين تبدأ اللعب مجانًا الآن.",
-   "seo_title": "أفضل ألعاب مجانية على الإنترنت 2026 — العب في المتصفح بدون تحميل | GoPlayNova",
-   "seo_desc": "اكتشف أفضل الألعاب المجانية على الإنترنت للعب في متصفحك في 2026: المطابقة الثلاثية وإطلاق الفقاعات والعدّاؤون وألعاب النقر. بدون تحميل وبدون تسجيل — العب مجانًا على الهاتف والحاسوب.",
-   "body": [
-    ("p", "أصبحت ألعاب المتصفح بهدوء واحدة من أسهل طرق اللعب. فتقنية HTML5 الحديثة تتيح بدء اللعبة خلال ثوانٍ داخل متصفح كروم أو سفاري أو فايرفوكس — على الهاتف أو الجهاز اللوحي أو الحاسوب — دون تحميل ودون تثبيت ودون حساب. إن كان لديك خمس دقائق فراغ، فلديك وقت لجلسة لعب كاملة."),
-    ("h2", "ألعاب المطابقة الثلاثية والألغاز: المفضلة دائمًا"),
-    ("p", "تبقى ألعاب الألغاز عماد الألعاب المجانية على الإنترنت لأنها تناسب كل الأوقات: مستوى واحد في الحافلة، وعشرة مستويات على الأريكة. في {game:jewel-quest|Jewel Quest} تبادل الجواهر المتلألئة عبر 100 مستوى في المعبد، بينما تحوّل {game:bubble-pop-kingdom|Bubble Pop Kingdom} التصويب ومطابقة الألوان إلى 120 مستوى من متعة فرقعة الفقاعات. أما ألعاب الفرز مثل {game:fruit-sort|Fruit Sort} و{game:screw-sort-master|Screw Sort Master} فهي أحدث صيحات هذا النوع — سهلة التعلم ويصعب تركها."),
-    ("h2", "الآركيد والعدّاؤون وألعاب الساحات لأدرينالين سريع"),
-    ("p", "حين تريد الأكشن بدل الاسترخاء، تمنحك ألعاب الآركيد إثارة فورية. فألعاب العدّاء اللانهائي تختبر ردود فعلك، وألعاب الساحات مثل {game:snake-arena|Snake Arena} تلقي بك في ساحة ضد ثعابين منافسة، وألعاب التوقيت مثل {game:knife-master|Knife Master} تحوّل نقرة واحدة إلى توتر خالص. هذه هي الألعاب التي يفتحها الناس من أجل «جولة واحدة فقط» — ثم يبقون عشرين جولة."),
-    ("h2", "ألعاب النقر والخمول التي تلعب أثناء غيابك"),
-    ("p", "قلبت ألعاب النقر والخمول المعادلة: تستمر اللعبة في الكسب حتى بعد إغلاق الصفحة. ففي {game:capybara-tycoon|Capybara Tycoon} تنقر كابيبارا مرحة وتبني مدينتها بمولدات البطيخ، ثم تعود لاحقًا لتجمع أرباح الغياب. إنها لعبة الرفقة المثالية — تقدم دون ضغط."),
-    ("h2", "كيف تختار لعبتك التالية؟"),
-    ("p", "ابدأ من مزاجك: {cat:puzzle|ألعاب الألغاز} للاسترخاء، و{cat:arcade|ألعاب الآركيد} للأدرينالين، و{cat:cards|ألعاب الورق} مثل {game:solitaire-royal|Solitaire Royal} لاستراحة كلاسيكية. كل لعبة في GoPlayNova مجانية وتحفظ تقدمك في متصفحك وتعمل بملء الشاشة كالتطبيقات. اختر لعبة واضغط العب واستمتع — ثم عد غدًا من أجل التحديات اليومية."),
-   ]},
-  "fr": {
-   "title": "Les meilleurs jeux gratuits en ligne à jouer dans le navigateur en 2026",
-   "excerpt": "Sans téléchargement, sans inscription, sans attente : les genres de jeux par navigateur qui valent le détour en 2026, et par où commencer gratuitement.",
-   "seo_title": "Meilleurs jeux gratuits en ligne 2026 — sans téléchargement | GoPlayNova",
-   "seo_desc": "Découvrez les meilleurs jeux gratuits en ligne à jouer dans le navigateur en 2026 : match-3, tir de bulles, runners, .io et idle. Sans téléchargement ni inscription, sur mobile et ordinateur.",
-   "body": [
-    ("p", "Les jeux par navigateur sont devenus l'une des façons les plus simples de jouer. La technologie HTML5 moderne lance un jeu en quelques secondes dans Chrome, Safari ou Firefox — sur téléphone, tablette ou ordinateur — sans téléchargement, sans installation et sans compte. Cinq minutes de libre suffisent pour une vraie partie."),
-    ("h2", "Match-3 et puzzle : les favoris éternels"),
-    ("p", "Les jeux de puzzle restent le pilier du jeu gratuit en ligne car ils s'adaptent à tous les emplois du temps : un niveau dans le bus, dix sur le canapé. Dans {game:jewel-quest|Jewel Quest}, échangez des gemmes étincelantes sur 100 niveaux de temple ; {game:bubble-pop-kingdom|Bubble Pop Kingdom} transforme la visée et les couleurs en 120 niveaux d'éclatement de bulles. Les jeux de tri comme {game:fruit-sort|Fruit Sort} et {game:screw-sort-master|Screw Sort Master} sont la tendance du moment : simples à apprendre, difficiles à lâcher."),
-    ("h2", "Arcade, runners et .io pour l'adrénaline rapide"),
-    ("p", "Quand vous voulez de l'action plutôt que de la détente, l'arcade offre des sensations immédiates. Les runners sans fin testent vos réflexes, les jeux .io comme {game:snake-arena|Snake Arena} vous jettent dans une arène face à des serpents rivaux, et les jeux de timing comme {game:knife-master|Knife Master} transforment un seul toucher en pure tension. Ce sont les jeux qu'on ouvre pour « une seule partie » — et on en fait vingt."),
-    ("h2", "Les idle et tycoon qui jouent pendant votre absence"),
-    ("p", "Les idle clickers ont renversé la formule : le jeu continue de gagner même onglet fermé. Dans {game:capybara-tycoon|Capybara Tycoon}, touchez un capybara joyeux, bâtissez sa ville avec des générateurs de melons, puis revenez récolter vos gains hors ligne. Le jeu compagnon parfait : de la progression sans pression."),
-    ("h2", "Comment choisir votre prochain jeu"),
-    ("p", "Partez de votre humeur : les {cat:puzzle|jeux de puzzle} pour décompresser, l'{cat:arcade|arcade} pour l'adrénaline, les {cat:cards|jeux de cartes} comme {game:solitaire-royal|Solitaire Royal} pour une pause classique. Chaque jeu sur GoPlayNova est gratuit, sauvegarde votre progression dans le navigateur et se joue en plein écran comme une application. Choisissez, appuyez sur Jouer, et revenez demain pour les défis quotidiens."),
-   ]},
-  "es": {
-   "title": "Los mejores juegos gratis online para jugar en tu navegador en 2026",
-   "excerpt": "Sin descargas, sin registro y sin esperas: los géneros de juegos de navegador que merecen tu tiempo en 2026 y por dónde empezar a jugar gratis.",
-   "seo_title": "Mejores juegos gratis online 2026 — sin descargar | GoPlayNova",
-   "seo_desc": "Descubre los mejores juegos gratis online para jugar en tu navegador en 2026: match-3, burbujas, runners, .io e idle. Sin descargar ni registrarte, en móvil y ordenador.",
-   "body": [
-    ("p", "Los juegos de navegador se han convertido en una de las formas más fáciles de jugar. La tecnología HTML5 moderna inicia un juego en segundos dentro de Chrome, Safari o Firefox — en el móvil, la tableta o el ordenador — sin descargas, sin instalación y sin cuenta. Con cinco minutos libres tienes tiempo para una partida completa."),
-    ("h2", "Match-3 y puzles: los favoritos de siempre"),
-    ("p", "Los puzles siguen siendo la base de los juegos gratis online porque encajan en cualquier horario: un nivel en el autobús, diez en el sofá. En {game:jewel-quest|Jewel Quest} intercambias gemas brillantes en 100 niveles de templo, mientras {game:bubble-pop-kingdom|Bubble Pop Kingdom} convierte la puntería y los colores en 120 niveles de burbujas. Los juegos de ordenar como {game:fruit-sort|Fruit Sort} y {game:screw-sort-master|Screw Sort Master} son la tendencia más nueva: fáciles de aprender y difíciles de soltar."),
-    ("h2", "Arcade, runners y .io para adrenalina rápida"),
-    ("p", "Cuando buscas acción en lugar de relax, el arcade ofrece emociones inmediatas. Los runners infinitos ponen a prueba tus reflejos, los juegos .io como {game:snake-arena|Snake Arena} te lanzan a una arena contra serpientes rivales, y los juegos de precisión como {game:knife-master|Knife Master} convierten un solo toque en pura tensión. Son los juegos que abres para «una partida»… y te quedas veinte."),
-    ("h2", "Idle y tycoon que juegan mientras no estás"),
-    ("p", "Los idle clickers cambiaron la fórmula: el juego sigue ganando aunque cierres la pestaña. En {game:capybara-tycoon|Capybara Tycoon} tocas un capibara alegre, construyes su ciudad con generadores de melones y vuelves después a recoger las ganancias sin conexión. Es el juego compañero perfecto: progreso sin presión."),
-    ("h2", "Cómo elegir tu próximo juego"),
-    ("p", "Empieza por tu estado de ánimo: {cat:puzzle|puzles} para relajarte, {cat:arcade|arcade} para la adrenalina, {cat:cards|juegos de cartas} como {game:solitaire-royal|Solitaire Royal} para una pausa clásica. Todos los juegos de GoPlayNova son gratis, guardan tu progreso en el navegador y funcionan a pantalla completa como una app. Elige uno, pulsa Jugar y vuelve mañana por los desafíos diarios."),
-   ]},
-  "pt": {
-   "title": "Os melhores jogos grátis online para jogar no navegador em 2026",
-   "excerpt": "Sem downloads, sem cadastro e sem espera: os gêneros de jogos de navegador que valem o seu tempo em 2026 e por onde começar a jogar grátis.",
-   "seo_title": "Melhores jogos grátis online 2026 — sem baixar | GoPlayNova",
-   "seo_desc": "Descubra os melhores jogos grátis online para jogar no navegador em 2026: match-3, bolhas, runners, .io e idle. Sem baixar nem se cadastrar, no celular e no computador.",
-   "body": [
-    ("p", "Os jogos de navegador se tornaram uma das formas mais fáceis de jogar. A tecnologia HTML5 moderna inicia um jogo em segundos no Chrome, Safari ou Firefox — no celular, tablet ou computador — sem download, sem instalação e sem conta. Com cinco minutos livres, você tem tempo para uma partida completa."),
-    ("h2", "Match-3 e quebra-cabeças: os favoritos de sempre"),
-    ("p", "Os quebra-cabeças continuam sendo a base dos jogos grátis online porque cabem em qualquer rotina: um nível no ônibus, dez no sofá. Em {game:jewel-quest|Jewel Quest} você troca gemas brilhantes em 100 níveis de templo, enquanto {game:bubble-pop-kingdom|Bubble Pop Kingdom} transforma mira e cores em 120 níveis de bolhas. Os jogos de organizar como {game:fruit-sort|Fruit Sort} e {game:screw-sort-master|Screw Sort Master} são a tendência mais nova: fáceis de aprender e difíceis de largar."),
-    ("h2", "Arcade, runners e .io para adrenalina rápida"),
-    ("p", "Quando você quer ação em vez de relaxar, o arcade entrega emoção imediata. Runners infinitos testam seus reflexos, jogos .io como {game:snake-arena|Snake Arena} jogam você numa arena contra cobras rivais, e jogos de precisão como {game:knife-master|Knife Master} transformam um único toque em tensão pura. São os jogos que você abre para «só uma partida»… e fica vinte."),
-    ("h2", "Idle e tycoon que jogam enquanto você está fora"),
-    ("p", "Os idle clickers mudaram a fórmula: o jogo continua ganhando mesmo com a aba fechada. Em {game:capybara-tycoon|Capybara Tycoon} você toca numa capivara alegre, constrói a cidade dela com geradores de melancia e volta depois para coletar os ganhos offline. É o jogo companheiro perfeito: progresso sem pressão."),
-    ("h2", "Como escolher seu próximo jogo"),
-    ("p", "Comece pelo seu humor: {cat:puzzle|quebra-cabeças} para relaxar, {cat:arcade|arcade} para adrenalina, {cat:cards|jogos de cartas} como {game:solitaire-royal|Solitaire Royal} para uma pausa clássica. Todos os jogos do GoPlayNova são grátis, salvam seu progresso no navegador e funcionam em tela cheia como um aplicativo. Escolha um, aperte Jogar e volte amanhã para os desafios diários."),
-   ]},
- }},
-{
- "slug": "match-3-guide-tips", "date": "2026-12-11",
- "hero": "match-3-guide.webp",
- "related": ["jewel-quest", "bubble-pop-kingdom", "fruit-merge", "block-nova"],
- "i18n": {
-  "en": {
-   "title": "Match-3 Games Guide: Tips and Tricks to Beat Every Level",
-   "excerpt": "From color bombs to cascade planning — practical match-3 strategies that help you clear tough levels without wasting moves.",
-   "seo_title": "Match-3 Guide & Tips — Beat Every Level Free Online | GoPlayNova",
-   "seo_desc": "A practical match-3 games guide: plan cascades, forge color bombs, save boosters and clear hard levels. Practice free online in Jewel Quest, no download.",
-   "body": [
-    ("p", "Match-3 is the most-played puzzle genre in the world for a reason: swap two neighboring gems, line up three of a kind, and watch the board explode in cascades. The rules take ten seconds to learn, but beating the later levels of a game like {game:jewel-quest|Jewel Quest} — with its 100 temple levels — rewards players who think two moves ahead."),
-    ("h2", "Play from the bottom of the board"),
-    ("p", "Matches near the bottom make every gem above them fall, which creates far more accidental matches and chain reactions than matches at the top. Before each move, scan the lowest rows first. A modest match at the bottom often beats a flashy match at the top because the cascade does the extra work for free."),
-    ("h2", "Build special gems instead of matching immediately"),
-    ("p", "Matching four gems creates a striped gem that clears a whole row or column; matching five forges a color bomb that wipes every gem of one color. When you see a setup for four or five, protect it — do not break it with a quick match elsewhere. Combining two specials, for example a striped gem with a color bomb, is usually the fastest way through levels with blockers."),
-    ("h2", "Read the objective before the first move"),
-    ("p", "Every level asks for something different: reach a target score, collect specific colors, or clear tiles under the gems. Spend your first seconds reading the goal and counting your moves. If you must collect red gems, a huge blue cascade is wasted effort; if you need score, cascades and specials are everything."),
-    ("h2", "Save boosters for the final moves"),
-    ("p", "Boosters feel powerful, so beginners spend them early. Experienced players do the opposite: play the level normally, and only use a booster when a few moves remain and the goal is almost reached. A hammer saved for the last stubborn gem is worth three boosters used at the start."),
-    ("h2", "Practice free, every day"),
-    ("p", "Skill in match-3 comes from pattern recognition, and patterns come from playing. {game:jewel-quest|Jewel Quest} adds daily quests, a daily spin and golden levels so every session teaches you something new. If you enjoy color-matching, also try the aiming twist of {game:bubble-pop-kingdom|Bubble Pop Kingdom} and the merging logic of {game:fruit-merge|Fruit Merge} — both free in your browser, no download."),
-   ]},
-  "ar": {
-   "title": "دليل ألعاب المطابقة الثلاثية: نصائح وحيل لتجاوز كل مستوى",
-   "excerpt": "من قنابل الألوان إلى تخطيط التفاعلات المتسلسلة — استراتيجيات عملية في المطابقة الثلاثية تساعدك على تجاوز المستويات الصعبة دون إضاعة الحركات.",
-   "seo_title": "دليل ونصائح المطابقة الثلاثية — تجاوز كل مستوى مجانًا | GoPlayNova",
-   "seo_desc": "دليل عملي لألعاب المطابقة الثلاثية: خطط للتفاعلات المتسلسلة واصنع قنابل الألوان ووفّر المعززات وتجاوز المستويات الصعبة. تدرّب مجانًا في Jewel Quest دون تحميل.",
-   "body": [
-    ("p", "المطابقة الثلاثية هي نوع الألغاز الأكثر لعبًا في العالم لسبب وجيه: بادل جوهرتين متجاورتين واصطف ثلاثًا من النوع نفسه وشاهد اللوحة تنفجر في تفاعلات متسلسلة. تُتعلم القواعد في عشر ثوانٍ، لكن تجاوز المستويات المتقدمة في لعبة مثل {game:jewel-quest|Jewel Quest} — بمستوياتها المائة في المعبد — يكافئ من يفكر بحركتين إلى الأمام."),
-    ("h2", "العب من أسفل اللوحة"),
-    ("p", "المطابقات قرب الأسفل تجعل كل الجواهر فوقها تسقط، ما يخلق مطابقات عرضية وتفاعلات متسلسلة أكثر بكثير من المطابقات في الأعلى. قبل كل حركة، امسح الصفوف السفلى أولًا. فمطابقة متواضعة في الأسفل غالبًا ما تتفوق على مطابقة مبهرة في الأعلى لأن التفاعل المتسلسل يقوم بالعمل الإضافي مجانًا."),
-    ("h2", "اصنع الجواهر الخاصة بدل المطابقة الفورية"),
-    ("p", "مطابقة أربع جواهر تصنع جوهرة مخططة تمسح صفًا أو عمودًا كاملًا، ومطابقة خمس تصنع قنبلة ألوان تمحو كل جواهر لون واحد. حين ترى إعدادًا لأربع أو خمس، احمِه ولا تكسره بمطابقة سريعة في مكان آخر. ودمج جوهرتين خاصتين، كالمخططة مع قنبلة الألوان، هو عادة أسرع طريق عبر المستويات ذات العوائق."),
-    ("h2", "اقرأ الهدف قبل الحركة الأولى"),
-    ("p", "كل مستوى يطلب شيئًا مختلفًا: بلوغ نقاط مستهدفة، أو جمع ألوان محددة، أو مسح بلاطات تحت الجواهر. اقضِ ثوانيك الأولى في قراءة الهدف وعدّ حركاتك. فإن كان عليك جمع الجواهر الحمراء، فالتفاعل الأزرق الضخم جهد ضائع؛ وإن كنت تحتاج النقاط، فالتفاعلات والجواهر الخاصة هي كل شيء."),
-    ("h2", "وفّر المعززات للحركات الأخيرة"),
-    ("p", "تبدو المعززات قوية فينفقها المبتدئون مبكرًا. أما اللاعبون المتمرسون فيفعلون العكس: يلعبون المستوى عاديًا ولا يستخدمون المعزز إلا حين تبقى حركات قليلة والهدف شبه محقق. فمطرقة محفوظة لآخر جوهرة عنيدة تساوي ثلاثة معززات في البداية."),
-    ("h2", "تدرّب مجانًا كل يوم"),
-    ("p", "مهارة المطابقة الثلاثية تأتي من التعرف على الأنماط، والأنماط تأتي من اللعب. تضيف {game:jewel-quest|Jewel Quest} مهام يومية وعجلة حظ يومية ومستويات ذهبية لتعلمك كل جلسة شيئًا جديدًا. وإن أعجبتك مطابقة الألوان، جرّب أيضًا لمسة التصويب في {game:bubble-pop-kingdom|Bubble Pop Kingdom} ومنطق الدمج في {game:fruit-merge|Fruit Merge} — كلاهما مجاني في متصفحك دون تحميل."),
-   ]},
-  "fr": {
-   "title": "Guide des jeux match-3 : astuces pour réussir chaque niveau",
-   "excerpt": "Des bombes de couleur aux cascades planifiées — des stratégies match-3 concrètes pour passer les niveaux difficiles sans gaspiller vos coups.",
-   "seo_title": "Guide et astuces match-3 — réussissez chaque niveau | GoPlayNova",
-   "seo_desc": "Un guide pratique des jeux match-3 : planifiez les cascades, créez des bombes de couleur, économisez les boosters. Entraînez-vous gratuitement dans Jewel Quest, sans téléchargement.",
-   "body": [
-    ("p", "Le match-3 est le genre de puzzle le plus joué au monde, et pour cause : échangez deux gemmes voisines, alignez-en trois identiques et regardez le plateau exploser en cascades. Les règles s'apprennent en dix secondes, mais réussir les niveaux avancés d'un jeu comme {game:jewel-quest|Jewel Quest} — 100 niveaux de temple — récompense ceux qui pensent deux coups à l'avance."),
-    ("h2", "Jouez depuis le bas du plateau"),
-    ("p", "Les alignements près du bas font tomber toutes les gemmes au-dessus, ce qui crée bien plus d'alignements accidentels et de réactions en chaîne que ceux du haut. Avant chaque coup, balayez d'abord les rangées du bas. Un petit alignement en bas bat souvent un alignement spectaculaire en haut, car la cascade fait le travail supplémentaire gratuitement."),
-    ("h2", "Créez des gemmes spéciales au lieu d'aligner tout de suite"),
-    ("p", "Aligner quatre gemmes crée une gemme rayée qui efface une ligne ou une colonne entière ; en aligner cinq forge une bombe de couleur qui supprime toutes les gemmes d'une couleur. Quand vous voyez une préparation pour quatre ou cinq, protégez-la au lieu de la casser par un alignement rapide ailleurs. Combiner deux spéciales, par exemple une rayée avec une bombe de couleur, est souvent le chemin le plus rapide à travers les niveaux à obstacles."),
-    ("h2", "Lisez l'objectif avant le premier coup"),
-    ("p", "Chaque niveau demande autre chose : atteindre un score, collecter des couleurs précises ou dégager des cases sous les gemmes. Passez vos premières secondes à lire l'objectif et à compter vos coups. S'il faut des gemmes rouges, une énorme cascade bleue est un effort perdu ; s'il faut du score, les cascades et les spéciales sont tout."),
-    ("h2", "Gardez les boosters pour les derniers coups"),
-    ("p", "Les boosters semblent puissants, alors les débutants les dépensent tôt. Les joueurs expérimentés font l'inverse : ils jouent le niveau normalement et n'utilisent un booster que lorsqu'il reste peu de coups et que l'objectif est presque atteint. Un marteau gardé pour la dernière gemme têtue vaut trois boosters utilisés au début."),
-    ("h2", "Entraînez-vous gratuitement, chaque jour"),
-    ("p", "L'habileté au match-3 vient de la reconnaissance des motifs, et les motifs viennent en jouant. {game:jewel-quest|Jewel Quest} ajoute des quêtes quotidiennes, une roue quotidienne et des niveaux dorés pour apprendre à chaque session. Si vous aimez assortir les couleurs, essayez aussi la visée de {game:bubble-pop-kingdom|Bubble Pop Kingdom} et la logique de fusion de {game:fruit-merge|Fruit Merge} — gratuits dans le navigateur, sans téléchargement."),
-   ]},
-  "es": {
-   "title": "Guía de juegos match-3: trucos para superar cada nivel",
-   "excerpt": "De las bombas de color a planificar cascadas: estrategias prácticas de match-3 para superar niveles difíciles sin desperdiciar movimientos.",
-   "seo_title": "Guía y trucos match-3 — supera cada nivel gratis | GoPlayNova",
-   "seo_desc": "Guía práctica de juegos match-3: planifica cascadas, crea bombas de color, ahorra potenciadores y supera niveles difíciles. Practica gratis en Jewel Quest, sin descargar.",
-   "body": [
-    ("p", "El match-3 es el género de puzles más jugado del mundo por una razón: intercambias dos gemas vecinas, alineas tres iguales y ves el tablero explotar en cascadas. Las reglas se aprenden en diez segundos, pero superar los niveles avanzados de un juego como {game:jewel-quest|Jewel Quest} — con sus 100 niveles de templo — premia a quien piensa dos movimientos por delante."),
-    ("h2", "Juega desde la parte baja del tablero"),
-    ("p", "Las combinaciones cerca del fondo hacen caer todas las gemas de arriba, creando muchas más combinaciones accidentales y reacciones en cadena que las de arriba. Antes de cada movimiento, revisa primero las filas inferiores. Una combinación modesta abajo suele ganar a una espectacular arriba, porque la cascada hace el trabajo extra gratis."),
-    ("h2", "Crea gemas especiales en vez de combinar al instante"),
-    ("p", "Combinar cuatro gemas crea una gema rayada que limpia una fila o columna entera; combinar cinco forja una bomba de color que elimina todas las gemas de un color. Cuando veas una preparación para cuatro o cinco, protégela en lugar de romperla con una combinación rápida en otro sitio. Combinar dos especiales, por ejemplo una rayada con una bomba de color, suele ser el camino más rápido en niveles con obstáculos."),
-    ("h2", "Lee el objetivo antes del primer movimiento"),
-    ("p", "Cada nivel pide algo distinto: alcanzar una puntuación, recoger colores concretos o limpiar casillas bajo las gemas. Dedica los primeros segundos a leer el objetivo y contar tus movimientos. Si debes recoger gemas rojas, una cascada azul enorme es esfuerzo perdido; si necesitas puntos, las cascadas y las especiales lo son todo."),
-    ("h2", "Guarda los potenciadores para el final"),
-    ("p", "Los potenciadores parecen poderosos y los principiantes los gastan pronto. Los jugadores con experiencia hacen lo contrario: juegan el nivel con normalidad y solo usan un potenciador cuando quedan pocos movimientos y el objetivo está casi logrado. Un martillo guardado para la última gema terca vale tres potenciadores usados al principio."),
-    ("h2", "Practica gratis cada día"),
-    ("p", "La habilidad en match-3 viene de reconocer patrones, y los patrones vienen jugando. {game:jewel-quest|Jewel Quest} añade misiones diarias, una ruleta diaria y niveles dorados para que cada sesión te enseñe algo nuevo. Si te gusta combinar colores, prueba también la puntería de {game:bubble-pop-kingdom|Bubble Pop Kingdom} y la lógica de fusión de {game:fruit-merge|Fruit Merge}: gratis en tu navegador, sin descargar."),
-   ]},
-  "pt": {
-   "title": "Guia de jogos match-3: dicas para vencer cada nível",
-   "excerpt": "Das bombas de cor ao planejamento de cascatas: estratégias práticas de match-3 para passar níveis difíceis sem desperdiçar movimentos.",
-   "seo_title": "Guia e dicas match-3 — vença cada nível grátis | GoPlayNova",
-   "seo_desc": "Guia prático de jogos match-3: planeje cascatas, crie bombas de cor, economize reforços e passe níveis difíceis. Treine grátis no Jewel Quest, sem baixar.",
-   "body": [
-    ("p", "O match-3 é o gênero de quebra-cabeças mais jogado do mundo por um motivo: você troca duas gemas vizinhas, alinha três iguais e vê o tabuleiro explodir em cascatas. As regras se aprendem em dez segundos, mas vencer os níveis avançados de um jogo como {game:jewel-quest|Jewel Quest} — com seus 100 níveis de templo — recompensa quem pensa dois movimentos à frente."),
-    ("h2", "Jogue a partir da parte de baixo do tabuleiro"),
-    ("p", "Combinações perto do fundo fazem todas as gemas acima caírem, criando muito mais combinações acidentais e reações em cadeia do que as do topo. Antes de cada movimento, examine primeiro as fileiras de baixo. Uma combinação modesta embaixo costuma vencer uma espetacular em cima, porque a cascata faz o trabalho extra de graça."),
-    ("h2", "Crie gemas especiais em vez de combinar na hora"),
-    ("p", "Combinar quatro gemas cria uma gema listrada que limpa uma linha ou coluna inteira; combinar cinco forja uma bomba de cor que apaga todas as gemas de uma cor. Quando vir uma preparação para quatro ou cinco, proteja-a em vez de quebrá-la com uma combinação rápida em outro lugar. Combinar duas especiais, como uma listrada com uma bomba de cor, costuma ser o caminho mais rápido em níveis com obstáculos."),
-    ("h2", "Leia o objetivo antes do primeiro movimento"),
-    ("p", "Cada nível pede algo diferente: atingir uma pontuação, coletar cores específicas ou limpar casas sob as gemas. Gaste os primeiros segundos lendo o objetivo e contando seus movimentos. Se precisa coletar gemas vermelhas, uma cascata azul enorme é esforço perdido; se precisa de pontos, cascatas e especiais são tudo."),
-    ("h2", "Guarde os reforços para os últimos movimentos"),
-    ("p", "Reforços parecem poderosos, então iniciantes os gastam cedo. Jogadores experientes fazem o contrário: jogam o nível normalmente e só usam um reforço quando restam poucos movimentos e o objetivo está quase alcançado. Um martelo guardado para a última gema teimosa vale três reforços usados no início."),
-    ("h2", "Treine grátis todos os dias"),
-    ("p", "A habilidade no match-3 vem de reconhecer padrões, e padrões vêm jogando. {game:jewel-quest|Jewel Quest} adiciona missões diárias, roleta diária e níveis dourados para cada sessão ensinar algo novo. Se você gosta de combinar cores, experimente também a mira de {game:bubble-pop-kingdom|Bubble Pop Kingdom} e a lógica de fusão de {game:fruit-merge|Fruit Merge}: grátis no navegador, sem baixar."),
-   ]},
- }},
-{
- "slug": "browser-games-history-html5", "date": "2026-12-11",
- "hero": "browser-games-history.webp",
- "related": ["solitaire-royal", "mahjong-garden", "jewel-quest", "snake-arena"],
- "i18n": {
-  "en": {
-   "title": "From Flash to HTML5: The History and Evolution of Browser Games",
-   "excerpt": "How games moved from clunky plugins to instant HTML5 play on any device — and why the browser became the biggest games platform of all.",
-   "seo_title": "History of Browser Games: Flash to HTML5 Free Online Games | GoPlayNova",
-   "seo_desc": "The history and evolution of browser games, from early web toys and Flash portals to modern HTML5 free online games that run instantly on mobile and desktop, no download.",
-   "body": [
-    ("p", "Long before app stores, people were already playing in the browser. In the 1990s, simple web pages hid small Java and Shockwave games: a snake here, a card game there. They were tiny by today's standards, but they proved something huge — a game that needs no installation can reach anyone with a link."),
-    ("h2", "The Flash era: portals ruled the web"),
-    ("p", "In the 2000s, Adobe Flash turned browser gaming into a mass phenomenon. Portals gathered thousands of free games — racing, dress-up, tower defense, stickman adventures — and a generation discovered gaming through a school or family computer. Classics like solitaire and mahjong found a second life online; you can still enjoy their modern heirs in {game:solitaire-royal|Solitaire Royal} and {game:mahjong-garden|Mahjong Garden}. The weakness of Flash was the plugin itself: heavy, insecure, and absent from phones."),
-    ("h2", "HTML5 changed everything"),
-    ("p", "HTML5, together with Canvas, WebGL and modern JavaScript, let browsers render rich 2D and even real 3D graphics natively — no plugin at all. When Flash was officially retired at the end of 2020, HTML5 was already ready. Games became responsive, touch-friendly and fast: the same link now opens a full game on a phone, a tablet and a desktop, in fullscreen, with progress saved locally."),
-    ("h2", "Why browser games keep growing"),
-    ("p", "Three forces drive the growth. First, zero friction: no download, no sign-up, no storage space — press Play and you are in. Second, social sharing: a link travels through chats and social networks faster than any app. Third, technology: WebGL brings 3D runners and racers to the browser, while lightweight engines keep puzzle games loading in a second even on modest phones."),
-    ("h2", "The next chapter"),
-    ("p", "Browser games are now blending with the wider industry: cloud saves, cross-device play, and portals that mix games with news, guides and community content — exactly the direction of our {articles|articles section}. One thing has not changed since the 1990s: the best game is the one you can start right now. Try a {cat:puzzle|puzzle game} or an {cat:arcade|arcade game} and see how far the browser has come."),
-   ]},
-  "ar": {
-   "title": "من فلاش إلى HTML5: تاريخ ألعاب المتصفح وتطورها",
-   "excerpt": "كيف انتقلت الألعاب من الإضافات الثقيلة إلى لعب HTML5 الفوري على أي جهاز — ولماذا أصبح المتصفح أكبر منصة ألعاب على الإطلاق.",
-   "seo_title": "تاريخ ألعاب المتصفح: من فلاش إلى ألعاب HTML5 المجانية | GoPlayNova",
-   "seo_desc": "تاريخ ألعاب المتصفح وتطورها، من ألعاب الويب الأولى وبوابات فلاش إلى ألعاب HTML5 المجانية الحديثة التي تعمل فورًا على الهاتف والحاسوب دون تحميل.",
-   "body": [
-    ("p", "قبل متاجر التطبيقات بزمن طويل، كان الناس يلعبون أصلًا في المتصفح. ففي التسعينيات، أخفت صفحات الويب البسيطة ألعابًا صغيرة بتقنيتي جافا وشوكويف: ثعبان هنا ولعبة ورق هناك. كانت صغيرة بمعايير اليوم، لكنها أثبتت شيئًا ضخمًا — اللعبة التي لا تحتاج تثبيتًا تصل إلى أي شخص لديه رابط."),
-    ("h2", "عصر فلاش: البوابات حكمت الويب"),
-    ("p", "في العقد الأول من الألفية، حوّل أدوبي فلاش ألعاب المتصفح إلى ظاهرة جماهيرية. جمعت البوابات آلاف الألعاب المجانية — سباقات وتلبيس ودفاع عن الأبراج ومغامرات رجل العصا — واكتشف جيل كامل الألعاب عبر حاسوب المدرسة أو العائلة. ووجدت الكلاسيكيات مثل السوليتير والماهجونغ حياة ثانية على الإنترنت؛ وما زلت تستطيع الاستمتاع بورثتها الحديثين في {game:solitaire-royal|Solitaire Royal} و{game:mahjong-garden|Mahjong Garden}. أما ضعف فلاش فكان الإضافة نفسها: ثقيلة وغير آمنة وغائبة عن الهواتف."),
-    ("h2", "HTML5 غيّر كل شيء"),
-    ("p", "أتاحت HTML5، مع Canvas وWebGL وجافاسكريبت الحديثة، للمتصفحات عرض رسومات غنية ثنائية الأبعاد وحتى ثلاثية الأبعاد حقيقية بصورة أصلية — دون أي إضافة. وحين أُحيل فلاش رسميًا إلى التقاعد نهاية 2020، كانت HTML5 جاهزة أصلًا. أصبحت الألعاب متجاوبة وصديقة للمس وسريعة: الرابط نفسه يفتح الآن لعبة كاملة على الهاتف والجهاز اللوحي والحاسوب، بملء الشاشة، مع حفظ التقدم محليًا."),
-    ("h2", "لماذا تستمر ألعاب المتصفح في النمو؟"),
-    ("p", "ثلاث قوى تدفع هذا النمو. أولًا انعدام الاحتكاك: بدون تحميل وبدون تسجيل وبدون مساحة تخزين — اضغط العب وأنت داخل. ثانيًا المشاركة الاجتماعية: الرابط يسافر عبر المحادثات والشبكات الاجتماعية أسرع من أي تطبيق. ثالثًا التقنية: تجلب WebGL ألعاب العدّاء والسباقات ثلاثية الأبعاد إلى المتصفح، بينما تبقي المحركات الخفيفة ألعاب الألغاز تُحمّل في ثانية حتى على الهواتف المتواضعة."),
-    ("h2", "الفصل التالي"),
-    ("p", "تمتزج ألعاب المتصفح الآن مع الصناعة الأوسع: حفظ سحابي ولعب عبر الأجهزة وبوابات تخلط الألعاب بالأخبار والأدلة ومحتوى المجتمع — وهو بالضبط اتجاه {articles|قسم مقالاتنا}. شيء واحد لم يتغير منذ التسعينيات: أفضل لعبة هي التي تستطيع بدءها الآن. جرّب {cat:puzzle|لعبة ألغاز} أو {cat:arcade|لعبة آركيد} واكتشف إلى أين وصل المتصفح."),
-   ]},
-  "fr": {
-   "title": "De Flash à HTML5 : histoire et évolution des jeux par navigateur",
-   "excerpt": "Comment les jeux sont passés des plugins lourds au HTML5 instantané sur tous les appareils — et pourquoi le navigateur est devenu la plus grande plateforme de jeu.",
-   "seo_title": "Histoire des jeux par navigateur : de Flash au HTML5 | GoPlayNova",
-   "seo_desc": "L'histoire et l'évolution des jeux par navigateur, des premiers jeux web et portails Flash aux jeux HTML5 gratuits modernes, instantanés sur mobile et ordinateur, sans téléchargement.",
-   "body": [
-    ("p", "Bien avant les boutiques d'applications, on jouait déjà dans le navigateur. Dans les années 1990, de simples pages web cachaient de petits jeux Java et Shockwave : un serpent ici, un jeu de cartes là. Minuscules selon les critères actuels, ils ont prouvé quelque chose d'énorme : un jeu sans installation peut atteindre quiconque possède un lien."),
-    ("h2", "L'ère Flash : les portails régnaient sur le web"),
-    ("p", "Dans les années 2000, Adobe Flash a transformé le jeu par navigateur en phénomène de masse. Les portails rassemblaient des milliers de jeux gratuits — course, habillage, tower defense, aventures stickman — et une génération a découvert le jeu vidéo sur l'ordinateur de l'école ou de la famille. Les classiques comme le solitaire et le mahjong ont trouvé une seconde vie en ligne ; leurs héritiers modernes vivent dans {game:solitaire-royal|Solitaire Royal} et {game:mahjong-garden|Mahjong Garden}. La faiblesse de Flash, c'était le plugin lui-même : lourd, peu sûr et absent des téléphones."),
-    ("h2", "HTML5 a tout changé"),
-    ("p", "HTML5, avec Canvas, WebGL et le JavaScript moderne, a permis aux navigateurs d'afficher nativement des graphismes 2D riches et même de la vraie 3D — sans aucun plugin. Quand Flash a été officiellement retiré fin 2020, HTML5 était déjà prêt. Les jeux sont devenus responsifs, tactiles et rapides : le même lien ouvre aujourd'hui un jeu complet sur téléphone, tablette et ordinateur, en plein écran, progression sauvegardée localement."),
-    ("h2", "Pourquoi les jeux par navigateur grandissent toujours"),
-    ("p", "Trois forces portent cette croissance. D'abord zéro friction : sans téléchargement, sans inscription, sans espace de stockage — appuyez sur Jouer et vous y êtes. Ensuite le partage social : un lien voyage dans les discussions et les réseaux plus vite que n'importe quelle application. Enfin la technologie : WebGL apporte runners et courses 3D au navigateur, tandis que des moteurs légers chargent les puzzles en une seconde, même sur des téléphones modestes."),
-    ("h2", "Le prochain chapitre"),
-    ("p", "Les jeux par navigateur fusionnent désormais avec l'industrie au sens large : sauvegardes cloud, jeu multi-appareils et portails mêlant jeux, actualités, guides et communauté — exactement la direction de notre {articles|section articles}. Une chose n'a pas changé depuis les années 1990 : le meilleur jeu est celui qu'on peut commencer tout de suite. Essayez un {cat:puzzle|jeu de puzzle} ou un jeu d'{cat:arcade|arcade} et voyez le chemin parcouru."),
-   ]},
-  "es": {
-   "title": "De Flash a HTML5: historia y evolución de los juegos de navegador",
-   "excerpt": "Cómo los juegos pasaron de complementos pesados al HTML5 instantáneo en cualquier dispositivo, y por qué el navegador se convirtió en la mayor plataforma de juegos.",
-   "seo_title": "Historia de los juegos de navegador: de Flash a HTML5 | GoPlayNova",
-   "seo_desc": "La historia y evolución de los juegos de navegador, desde los primeros juegos web y portales Flash hasta los juegos HTML5 gratis modernos, instantáneos en móvil y ordenador, sin descargar.",
-   "body": [
-    ("p", "Mucho antes de las tiendas de aplicaciones, la gente ya jugaba en el navegador. En los años noventa, páginas web sencillas escondían pequeños juegos Java y Shockwave: una serpiente aquí, un juego de cartas allá. Eran diminutos para los estándares actuales, pero demostraron algo enorme: un juego que no necesita instalación puede llegar a cualquiera que tenga un enlace."),
-    ("h2", "La era Flash: los portales dominaban la web"),
-    ("p", "En los años 2000, Adobe Flash convirtió los juegos de navegador en un fenómeno de masas. Los portales reunían miles de juegos gratis — carreras, vestir, defensa de torres, aventuras stickman — y una generación descubrió los videojuegos en el ordenador de la escuela o de casa. Clásicos como el solitario y el mahjong encontraron una segunda vida online; sus herederos modernos viven en {game:solitaire-royal|Solitaire Royal} y {game:mahjong-garden|Mahjong Garden}. La debilidad de Flash era el propio complemento: pesado, inseguro y ausente en los teléfonos."),
-    ("h2", "HTML5 lo cambió todo"),
-    ("p", "HTML5, junto con Canvas, WebGL y el JavaScript moderno, permitió a los navegadores mostrar gráficos 2D ricos e incluso 3D real de forma nativa, sin ningún complemento. Cuando Flash se retiró oficialmente a finales de 2020, HTML5 ya estaba listo. Los juegos se volvieron adaptables, táctiles y rápidos: el mismo enlace abre hoy un juego completo en móvil, tableta y ordenador, a pantalla completa y con el progreso guardado localmente."),
-    ("h2", "Por qué los juegos de navegador siguen creciendo"),
-    ("p", "Tres fuerzas impulsan el crecimiento. Primero, fricción cero: sin descargas, sin registro, sin espacio de almacenamiento; pulsa Jugar y ya estás dentro. Segundo, compartir: un enlace viaja por chats y redes sociales más rápido que cualquier app. Tercero, la tecnología: WebGL trae runners y carreras 3D al navegador, mientras motores ligeros cargan los puzles en un segundo incluso en teléfonos modestos."),
-    ("h2", "El próximo capítulo"),
-    ("p", "Los juegos de navegador ahora se mezclan con la industria en general: guardado en la nube, juego entre dispositivos y portales que combinan juegos con noticias, guías y comunidad, exactamente la dirección de nuestra {articles|sección de artículos}. Una cosa no ha cambiado desde los noventa: el mejor juego es el que puedes empezar ahora mismo. Prueba un {cat:puzzle|puzle} o un juego {cat:arcade|arcade} y comprueba hasta dónde ha llegado el navegador."),
-   ]},
-  "pt": {
-   "title": "Do Flash ao HTML5: história e evolução dos jogos de navegador",
-   "excerpt": "Como os jogos saíram dos plugins pesados para o HTML5 instantâneo em qualquer aparelho — e por que o navegador virou a maior plataforma de jogos.",
-   "seo_title": "História dos jogos de navegador: do Flash ao HTML5 | GoPlayNova",
-   "seo_desc": "A história e evolução dos jogos de navegador, dos primeiros jogos web e portais Flash aos jogos HTML5 grátis modernos, instantâneos no celular e computador, sem baixar.",
-   "body": [
-    ("p", "Muito antes das lojas de aplicativos, as pessoas já jogavam no navegador. Nos anos 1990, páginas web simples escondiam pequenos jogos em Java e Shockwave: uma cobrinha aqui, um jogo de cartas ali. Eram minúsculos para os padrões de hoje, mas provaram algo enorme: um jogo que não precisa de instalação alcança qualquer pessoa com um link."),
-    ("h2", "A era Flash: os portais dominavam a web"),
-    ("p", "Nos anos 2000, o Adobe Flash transformou os jogos de navegador num fenômeno de massa. Os portais reuniam milhares de jogos grátis — corrida, vestir, tower defense, aventuras stickman — e uma geração descobriu os videogames no computador da escola ou de casa. Clássicos como paciência e mahjong ganharam uma segunda vida online; seus herdeiros modernos vivem em {game:solitaire-royal|Solitaire Royal} e {game:mahjong-garden|Mahjong Garden}. A fraqueza do Flash era o próprio plugin: pesado, inseguro e ausente nos celulares."),
-    ("h2", "O HTML5 mudou tudo"),
-    ("p", "O HTML5, junto com Canvas, WebGL e o JavaScript moderno, permitiu aos navegadores exibir gráficos 2D ricos e até 3D de verdade de forma nativa, sem nenhum plugin. Quando o Flash foi oficialmente aposentado no fim de 2020, o HTML5 já estava pronto. Os jogos ficaram responsivos, sensíveis ao toque e rápidos: o mesmo link hoje abre um jogo completo no celular, tablet e computador, em tela cheia, com o progresso salvo localmente."),
-    ("h2", "Por que os jogos de navegador continuam crescendo"),
-    ("p", "Três forças impulsionam o crescimento. Primeiro, fricção zero: sem download, sem cadastro, sem espaço de armazenamento — aperte Jogar e você já está dentro. Segundo, o compartilhamento: um link viaja por conversas e redes sociais mais rápido que qualquer aplicativo. Terceiro, a tecnologia: o WebGL traz runners e corridas 3D ao navegador, enquanto motores leves carregam quebra-cabeças em um segundo até em celulares simples."),
-    ("h2", "O próximo capítulo"),
-    ("p", "Os jogos de navegador agora se misturam com a indústria em geral: salvamento na nuvem, jogo entre aparelhos e portais que combinam jogos com notícias, guias e comunidade — exatamente a direção da nossa {articles|seção de artigos}. Uma coisa não mudou desde os anos 1990: o melhor jogo é aquele que você pode começar agora. Experimente um {cat:puzzle|quebra-cabeças} ou um jogo de {cat:arcade|arcade} e veja até onde o navegador chegou."),
-   ]},
- }},
-{
- "slug": "esports-gaming-industry", "date": "2026-12-11",
- "hero": "esports-gaming-industry.webp",
- "related": ["snake-arena", "traffic-racer", "knife-master", "capybara-tycoon"],
- "i18n": {
-  "en": {
-   "title": "Esports, Consoles and Big Money: Inside the Global Gaming Industry",
-   "excerpt": "PlayStation, Xbox, PC, mobile and packed esports arenas — how gaming became one of the world's biggest entertainment industries, and where free online games fit in.",
-   "seo_title": "Gaming Industry & Esports: Consoles, PC, Mobile, Market | GoPlayNova",
-   "seo_desc": "Inside the global gaming industry: esports competitions, PlayStation and Xbox consoles, PC and Android gaming, company budgets and revenues — plus free online games to play now.",
-   "body": [
-    ("p", "Gaming is no longer a niche hobby. Industry research firms consistently estimate the global games market at hundreds of billions of dollars per year — larger than the film and music industries combined by most measures. Behind that number sits a whole ecosystem: console makers, PC platforms, mobile stores, esports leagues, streamers, and the browser portals where millions play free every day."),
-    ("h2", "Consoles, PC and mobile: three giants, one audience"),
-    ("p", "The console world is led by Sony's PlayStation, Microsoft's Xbox and Nintendo's Switch family, each with exclusive games and online services. PC gaming thrives on digital stores and powerful hardware, from indie gems to blockbuster shooters. But the largest audience of all plays on phones: Android and iOS games reach billions of people, which is why casual genres — match-3, runners, sorting puzzles — dominate download charts. Browser games sit in a sweet spot between all three: instant like mobile, free like the early web, playable on any screen."),
-    ("h2", "Budgets, revenues and the cost of a blockbuster"),
-    ("p", "Making a top-tier console game can cost as much as a Hollywood film: the biggest productions are widely reported to run into the hundreds of millions of dollars once development and marketing are counted. Companies earn that back through game sales, subscriptions, downloadable content and in-game purchases. Free-to-play games flipped the model — the game costs nothing, and revenue comes from optional extras. That same idea powers free online portals: play first, pay never, with advertising keeping the lights on."),
-    ("h2", "Esports: stadiums, trophies and millions watching"),
-    ("p", "Competitive gaming grew from small LAN parties into arena events watched by millions online. World championships in games like League of Legends, Counter-Strike, Dota 2 and Valorant fill venues, attract major sponsors, and turn top players into celebrities. Mobile esports is booming too, especially in Asia, Latin America and the Middle East. The appeal is universal: anyone who has played a game understands the tension of a final round."),
-    ("h2", "Where free online games fit in"),
-    ("p", "Not every player wants a console or a gaming PC — and not every session needs a three-hour campaign. Free browser games are the industry's front door: a {game:snake-arena|snake arena} match, a {game:traffic-racer|highway race} or a {game:knife-master|knife-throwing} challenge starts in seconds, with no download and no sign-up. As the industry keeps growing — new consoles, new Android hits, bigger esports finals — we will cover it all in our {articles|articles section}, from market news to development tools. And between articles, the games are always one tap away."),
-   ]},
-  "ar": {
-   "title": "الرياضات الإلكترونية وأجهزة الألعاب والمال الكبير: داخل صناعة الألعاب العالمية",
-   "excerpt": "بلايستيشن وإكس بوكس والحاسوب والهاتف وساحات رياضات إلكترونية ممتلئة — كيف أصبحت الألعاب واحدة من أكبر صناعات الترفيه في العالم، وأين تقع الألعاب المجانية على الإنترنت.",
-   "seo_title": "صناعة الألعاب والرياضات الإلكترونية: أجهزة وحاسوب وهاتف وسوق | GoPlayNova",
-   "seo_desc": "داخل صناعة الألعاب العالمية: منافسات الرياضات الإلكترونية وأجهزة بلايستيشن وإكس بوكس وألعاب الحاسوب وأندرويد وميزانيات الشركات وإيراداتها — مع ألعاب مجانية على الإنترنت للعب الآن.",
-   "body": [
-    ("p", "لم تعد الألعاب هواية محدودة. فشركات أبحاث الصناعة تقدّر باستمرار سوق الألعاب العالمية بمئات مليارات الدولارات سنويًا — أكبر من صناعتي السينما والموسيقى مجتمعتين بمعظم المقاييس. وخلف هذا الرقم منظومة كاملة: صانعو أجهزة الألعاب ومنصات الحاسوب ومتاجر الهواتف ودوريات الرياضات الإلكترونية وصنّاع البث، وبوابات المتصفح حيث يلعب الملايين مجانًا كل يوم."),
-    ("h2", "الأجهزة والحاسوب والهاتف: ثلاثة عمالقة وجمهور واحد"),
-    ("p", "يقود عالم الأجهزة بلايستيشن من سوني وإكس بوكس من مايكروسوفت وعائلة سويتش من نينتندو، ولكل منها ألعاب حصرية وخدمات على الإنترنت. وتزدهر ألعاب الحاسوب عبر المتاجر الرقمية والعتاد القوي، من الجواهر المستقلة إلى ألعاب التصويب الضخمة. لكن الجمهور الأكبر على الإطلاق يلعب على الهواتف: ألعاب أندرويد وiOS تصل إلى مليارات الناس، ولذلك تهيمن الأنواع الخفيفة — المطابقة الثلاثية والعدّاؤون وألغاز الفرز — على قوائم التحميل. وتقع ألعاب المتصفح في نقطة مثالية بين الثلاثة: فورية كالهاتف، مجانية كالويب الأول، وتُلعب على أي شاشة."),
-    ("h2", "الميزانيات والإيرادات وكلفة اللعبة الضخمة"),
-    ("p", "صنع لعبة أجهزة من الطراز الأول قد يكلف بقدر فيلم هوليوودي: فالإنتاجات الكبرى يُروى على نطاق واسع أنها تصل إلى مئات ملايين الدولارات عند حساب التطوير والتسويق. وتستعيد الشركات ذلك عبر مبيعات الألعاب والاشتراكات والمحتوى القابل للتحميل والمشتريات داخل اللعبة. أما الألعاب المجانية فقد قلبت النموذج — اللعبة بلا ثمن، والإيراد من الإضافات الاختيارية. والفكرة نفسها تشغّل بوابات الألعاب المجانية: العب أولًا ولا تدفع أبدًا، والإعلانات تبقي الأضواء مضيئة."),
-    ("h2", "الرياضات الإلكترونية: ملاعب وكؤوس وملايين المشاهدين"),
-    ("p", "نمت الألعاب التنافسية من تجمعات صغيرة إلى أحداث في ساحات يشاهدها الملايين على الإنترنت. بطولات العالم في ألعاب مثل League of Legends وCounter-Strike وDota 2 وValorant تملأ القاعات وتجذب كبرى الرعايات وتحوّل أفضل اللاعبين إلى مشاهير. وتزدهر رياضات الهاتف الإلكترونية أيضًا، خاصة في آسيا وأمريكا اللاتينية والشرق الأوسط. والجاذبية عالمية: كل من لعب لعبة يفهم توتر الجولة الأخيرة."),
-    ("h2", "أين تقع الألعاب المجانية على الإنترنت؟"),
-    ("p", "ليس كل لاعب يريد جهاز ألعاب أو حاسوبًا مخصصًا — وليست كل جلسة تحتاج حملة من ثلاث ساعات. ألعاب المتصفح المجانية هي باب الصناعة الأمامي: مباراة في {game:snake-arena|ساحة الثعابين} أو {game:traffic-racer|سباق طريق سريع} أو تحدّي {game:knife-master|رمي سكاكين} يبدأ خلال ثوانٍ، دون تحميل ودون تسجيل. ومع استمرار نمو الصناعة — أجهزة جديدة وألعاب أندرويد رائجة ونهائيات رياضات إلكترونية أكبر — سنغطي كل ذلك في {articles|قسم مقالاتنا}، من أخبار السوق إلى أدوات التطوير. وبين مقال وآخر، تبقى الألعاب على بعد نقرة واحدة."),
-   ]},
-  "fr": {
-   "title": "Esport, consoles et gros budgets : dans l'industrie mondiale du jeu vidéo",
-   "excerpt": "PlayStation, Xbox, PC, mobile et arènes esport pleines — comment le jeu vidéo est devenu l'une des plus grandes industries du divertissement, et la place des jeux gratuits en ligne.",
-   "seo_title": "Industrie du jeu vidéo et esport : consoles, PC, mobile | GoPlayNova",
-   "seo_desc": "Dans l'industrie mondiale du jeu vidéo : compétitions esport, consoles PlayStation et Xbox, jeux PC et Android, budgets et revenus des entreprises — et des jeux gratuits en ligne à jouer maintenant.",
-   "body": [
-    ("p", "Le jeu vidéo n'est plus un loisir de niche. Les cabinets d'études du secteur estiment régulièrement le marché mondial du jeu à plusieurs centaines de milliards de dollars par an — plus que le cinéma et la musique réunis selon la plupart des mesures. Derrière ce chiffre, tout un écosystème : constructeurs de consoles, plateformes PC, boutiques mobiles, ligues esport, streamers, et les portails par navigateur où des millions jouent gratuitement chaque jour."),
-    ("h2", "Consoles, PC et mobile : trois géants, un public"),
-    ("p", "Le monde des consoles est mené par la PlayStation de Sony, la Xbox de Microsoft et la famille Switch de Nintendo, chacune avec ses exclusivités et ses services en ligne. Le jeu PC prospère grâce aux boutiques numériques et au matériel puissant, des pépites indépendantes aux shooters blockbusters. Mais le plus grand public joue sur téléphone : les jeux Android et iOS touchent des milliards de personnes, et les genres casual — match-3, runners, puzzles de tri — dominent les classements de téléchargement. Les jeux par navigateur occupent une place idéale entre les trois : instantanés comme le mobile, gratuits comme le web des débuts, jouables sur tout écran."),
-    ("h2", "Budgets, revenus et coût d'un blockbuster"),
-    ("p", "Créer un jeu console de premier plan peut coûter autant qu'un film hollywoodien : les plus grosses productions sont largement rapportées à plusieurs centaines de millions de dollars, développement et marketing compris. Les entreprises récupèrent cette mise par les ventes, les abonnements, les contenus téléchargeables et les achats intégrés. Les jeux free-to-play ont renversé le modèle : le jeu ne coûte rien, les revenus viennent des extras optionnels. La même idée fait vivre les portails de jeux gratuits : jouez d'abord, ne payez jamais, la publicité garde les lumières allumées."),
-    ("h2", "Esport : stades, trophées et millions de spectateurs"),
-    ("p", "Le jeu compétitif est passé de petites LAN parties à des événements en arène regardés par des millions de personnes en ligne. Les championnats du monde de League of Legends, Counter-Strike, Dota 2 ou Valorant remplissent les salles, attirent de grands sponsors et transforment les meilleurs joueurs en célébrités. L'esport mobile explose aussi, surtout en Asie, en Amérique latine et au Moyen-Orient. L'attrait est universel : quiconque a joué comprend la tension d'une dernière manche."),
-    ("h2", "La place des jeux gratuits en ligne"),
-    ("p", "Tous les joueurs ne veulent pas d'une console ou d'un PC gaming — et toutes les sessions n'exigent pas une campagne de trois heures. Les jeux gratuits par navigateur sont la porte d'entrée de l'industrie : un match dans {game:snake-arena|l'arène aux serpents}, une {game:traffic-racer|course sur autoroute} ou un défi de {game:knife-master|lancer de couteaux} démarre en quelques secondes, sans téléchargement ni inscription. À mesure que l'industrie grandit — nouvelles consoles, succès Android, finales esport toujours plus grandes — nous couvrirons tout dans notre {articles|section articles}, de l'actualité du marché aux outils de développement. Et entre deux articles, les jeux restent à un toucher."),
-   ]},
-  "es": {
-   "title": "Esports, consolas y grandes presupuestos: dentro de la industria mundial del videojuego",
-   "excerpt": "PlayStation, Xbox, PC, móvil y arenas de esports llenas: cómo los videojuegos se convirtieron en una de las mayores industrias del entretenimiento y dónde encajan los juegos gratis online.",
-   "seo_title": "Industria del videojuego y esports: consolas, PC, móvil | GoPlayNova",
-   "seo_desc": "Dentro de la industria mundial del videojuego: competiciones de esports, consolas PlayStation y Xbox, juegos de PC y Android, presupuestos e ingresos — y juegos gratis online para jugar ahora.",
-   "body": [
-    ("p", "Los videojuegos ya no son un pasatiempo de nicho. Las firmas de investigación del sector estiman de forma constante el mercado mundial del juego en cientos de miles de millones de dólares al año, más que el cine y la música juntos según la mayoría de mediciones. Detrás de esa cifra hay todo un ecosistema: fabricantes de consolas, plataformas de PC, tiendas móviles, ligas de esports, streamers y los portales de navegador donde millones juegan gratis cada día."),
-    ("h2", "Consolas, PC y móvil: tres gigantes, un público"),
-    ("p", "El mundo de las consolas lo lideran PlayStation de Sony, Xbox de Microsoft y la familia Switch de Nintendo, cada una con juegos exclusivos y servicios online. El juego en PC prospera con tiendas digitales y hardware potente, desde joyas indie hasta shooters superventas. Pero el público más grande juega en el teléfono: los juegos de Android e iOS llegan a miles de millones de personas, y por eso los géneros casuales — match-3, runners, puzles de ordenar — dominan las listas de descargas. Los juegos de navegador ocupan un punto ideal entre los tres: instantáneos como el móvil, gratis como la web temprana y jugables en cualquier pantalla."),
-    ("h2", "Presupuestos, ingresos y el coste de un superventas"),
-    ("p", "Crear un juego de consola de primer nivel puede costar tanto como una película de Hollywood: se informa ampliamente de que las mayores producciones alcanzan cientos de millones de dólares contando desarrollo y marketing. Las empresas lo recuperan con ventas, suscripciones, contenido descargable y compras dentro del juego. Los juegos free-to-play cambiaron el modelo: el juego no cuesta nada y los ingresos vienen de extras opcionales. La misma idea mueve los portales de juegos gratis: juega primero, no pagues nunca, y la publicidad mantiene las luces encendidas."),
-    ("h2", "Esports: estadios, trofeos y millones mirando"),
-    ("p", "El juego competitivo pasó de pequeñas LAN parties a eventos en arenas vistos por millones online. Los campeonatos mundiales de League of Legends, Counter-Strike, Dota 2 y Valorant llenan recintos, atraen grandes patrocinadores y convierten a los mejores jugadores en celebridades. Los esports móviles también crecen con fuerza, sobre todo en Asia, América Latina y Oriente Medio. El atractivo es universal: quien ha jugado entiende la tensión de una ronda final."),
-    ("h2", "Dónde encajan los juegos gratis online"),
-    ("p", "No todos los jugadores quieren una consola o un PC gaming, ni cada sesión necesita una campaña de tres horas. Los juegos gratis de navegador son la puerta de entrada de la industria: una partida en {game:snake-arena|la arena de serpientes}, una {game:traffic-racer|carrera en autopista} o un desafío de {game:knife-master|lanzamiento de cuchillos} empieza en segundos, sin descargar ni registrarse. A medida que la industria crece — nuevas consolas, éxitos de Android, finales de esports más grandes — lo cubriremos todo en nuestra {articles|sección de artículos}, de noticias del mercado a herramientas de desarrollo. Y entre artículo y artículo, los juegos están siempre a un toque."),
-   ]},
-  "pt": {
-   "title": "Esports, consoles e grandes orçamentos: por dentro da indústria global de games",
-   "excerpt": "PlayStation, Xbox, PC, celular e arenas de esports lotadas — como os games viraram uma das maiores indústrias de entretenimento do mundo e onde entram os jogos grátis online.",
-   "seo_title": "Indústria de games e esports: consoles, PC, celular | GoPlayNova",
-   "seo_desc": "Por dentro da indústria global de games: competições de esports, consoles PlayStation e Xbox, jogos de PC e Android, orçamentos e receitas — e jogos grátis online para jogar agora.",
-   "body": [
-    ("p", "Games não são mais um hobby de nicho. Empresas de pesquisa do setor estimam de forma consistente o mercado global de jogos em centenas de bilhões de dólares por ano — maior que cinema e música juntos pela maioria das medições. Atrás desse número há um ecossistema inteiro: fabricantes de consoles, plataformas de PC, lojas de celular, ligas de esports, streamers e os portais de navegador onde milhões jogam grátis todos os dias."),
-    ("h2", "Consoles, PC e celular: três gigantes, um público"),
-    ("p", "O mundo dos consoles é liderado pelo PlayStation da Sony, pelo Xbox da Microsoft e pela família Switch da Nintendo, cada um com jogos exclusivos e serviços online. O jogo no PC prospera com lojas digitais e hardware potente, de joias indie a shooters blockbuster. Mas o maior público joga no celular: jogos de Android e iOS alcançam bilhões de pessoas, e por isso os gêneros casuais — match-3, runners, quebra-cabeças de organizar — dominam as listas de downloads. Os jogos de navegador ficam num ponto ideal entre os três: instantâneos como o celular, grátis como a web antiga e jogáveis em qualquer tela."),
-    ("h2", "Orçamentos, receitas e o custo de um blockbuster"),
-    ("p", "Criar um jogo de console de primeira linha pode custar tanto quanto um filme de Hollywood: as maiores produções são amplamente relatadas na casa das centenas de milhões de dólares, contando desenvolvimento e marketing. As empresas recuperam isso com vendas, assinaturas, conteúdo para baixar e compras dentro do jogo. Os jogos free-to-play viraram o modelo: o jogo não custa nada e a receita vem de extras opcionais. A mesma ideia move os portais de jogos grátis: jogue primeiro, nunca pague, e a publicidade mantém as luzes acesas."),
-    ("h2", "Esports: estádios, troféus e milhões assistindo"),
-    ("p", "O jogo competitivo saiu de pequenas LAN parties para eventos em arenas assistidos por milhões online. Campeonatos mundiais de League of Legends, Counter-Strike, Dota 2 e Valorant lotam ginásios, atraem grandes patrocinadores e transformam os melhores jogadores em celebridades. Os esports de celular também crescem forte, especialmente na Ásia, América Latina e Oriente Médio. O apelo é universal: quem já jogou entende a tensão de uma rodada final."),
-    ("h2", "Onde entram os jogos grátis online"),
-    ("p", "Nem todo jogador quer um console ou um PC gamer — e nem toda sessão precisa de uma campanha de três horas. Os jogos grátis de navegador são a porta de entrada da indústria: uma partida na {game:snake-arena|arena das cobras}, uma {game:traffic-racer|corrida na rodovia} ou um desafio de {game:knife-master|arremesso de facas} começa em segundos, sem baixar nem se cadastrar. Conforme a indústria cresce — novos consoles, sucessos de Android, finais de esports maiores — cobriremos tudo na nossa {articles|seção de artigos}, de notícias do mercado a ferramentas de desenvolvimento. E entre um artigo e outro, os jogos estão sempre a um toque."),
-   ]},
- }},
-]
+ARTICLES = [{'slug': 'cozy-sorting-games-trend-2026',
+  'date': '2026-12-11',
+  'hero': 'cozy-sorting-games.webp',
+  'related': ['fruit-sort', 'screw-sort-master', 'fruit-merge', 'block-nova'],
+  'i18n': {'en': {'title': 'Cozy Sorting Games Are Taking Over Mobile Charts in December 2026',
+                  'excerpt': 'Room-tidying, yarn-sorting and screw puzzles are the surprise hits '
+                             'of the season. Why cozy sorting games exploded this month — and '
+                             'where to play them free online, no download.',
+                  'seo_title': 'Cozy Sorting Games Trend December 2026 — Play Free Online | '
+                               'GoPlayNova',
+                  'seo_desc': 'Sorting and tidying puzzle games top the Android charts in December '
+                              '2026. Discover why cozy sort games went viral and play free online '
+                              'sorting games in your browser, no download.',
+                  'body': [('p',
+                            'If you opened the Google Play or App Store charts in early December '
+                            '2026, you probably noticed something unexpected: the fastest-climbing '
+                            'free games are not shooters or battle royales, but gentle puzzles '
+                            'about tidying rooms, sorting yarn and unscrewing bolts. Cozy sorting '
+                            'games have become one of the defining mobile trends of this month, '
+                            'and the best news for players is that you can enjoy the same '
+                            'satisfying gameplay in free online games right in your browser — no '
+                            'download, no sign-up, no waiting.'),
+                           ('h2', 'What the December 2026 charts actually show'),
+                           ('p',
+                            'Chart-tracking reports from the first week of December 2026 tell a '
+                            'consistent story across both Android and iOS. Room-sorting titles '
+                            'such as Amochiroom Puzzle: Room Sort and Tidy Room! were charting in '
+                            'nearly every major market tracked, while Cozy Repair — a relaxed game '
+                            'about fixing and restoring objects — reached the very top of the '
+                            'trending lists in many countries. Yarn Sort Craze climbed sharply in '
+                            'the same week, and screw-based puzzles like Word Jam – Screw Puzzle '
+                            'kept their momentum from November. In other words, four of the most '
+                            'talked-about casual trends of the month share one DNA: put things in '
+                            'their right place, and enjoy the calm that follows.'),
+                           ('p',
+                            'This is not a one-week accident. Sorting games have been building '
+                            'momentum all year: water-sort and ball-sort puzzles first proved the '
+                            'formula, then screw-and-bolt games added a tactile twist, and now '
+                            'room-tidying and repair games wrap the same mechanics in cozy, '
+                            'story-flavored scenes. December, with its holidays and slower '
+                            'evenings, is simply the perfect season for this genre to peak.'),
+                           ('h2', 'Why sorting games feel so satisfying'),
+                           ('p',
+                            "Game designers call it the 'completion loop': a messy board, a clear "
+                            'goal, and visible progress with every move. Sorting games deliver '
+                            'that loop in its purest form. There is no timer shouting at you, no '
+                            'enemy to defeat — just chaos slowly turning into order, one color, '
+                            'one shelf, one screw at a time. Psychologists often link this kind of '
+                            'play to stress relief: the brain enjoys predicting where each piece '
+                            'belongs and being rewarded instantly when it clicks into place.'),
+                           ('p',
+                            'The genre also respects your time. A sorting level takes one to three '
+                            'minutes, works perfectly with one thumb on a phone, and never '
+                            'punishes you for putting it down mid-level. In a month when many big '
+                            'releases demand dozens of hours and gigabytes of storage, a game that '
+                            'starts in seconds and fits into a coffee break has a real advantage.'),
+                           ('h2', 'The main flavors of the sorting trend'),
+                           ('h2', 'Color and liquid sorting'),
+                           ('p',
+                            'The classic formula: pour colored liquids or stack colored balls '
+                            'until each tube holds a single color. It looks simple, but limited '
+                            'empty tubes turn later levels into genuine logic puzzles. Our own '
+                            '{game:fruit-sort|Fruit Sort} gives the formula a juicy twist — you '
+                            'sort cheerful fruits into tubes across 100 levels, with a daily '
+                            'challenge, streak gifts and unlockable tube designs to keep you '
+                            'coming back.'),
+                           ('h2', 'Screw and bolt puzzles'),
+                           ('p',
+                            'The breakout sub-genre of 2026 asks you to unscrew plates in the '
+                            'right order so nothing falls. Every screw you remove changes what the '
+                            'board can hold, so planning matters as much as tapping. '
+                            '{game:screw-sort-master|Screw Sort Master} packs 100 solver-verified '
+                            'levels with locked and frozen screws, booster tools and star chests — '
+                            'the full screw-puzzle experience, free in your browser.'),
+                           ('h2', 'Tidying, repairing and merging'),
+                           ('p',
+                            'The newest wave dresses sorting in cozy scenes: tidy a messy room, '
+                            'repair a broken object piece by piece, or merge identical items into '
+                            'bigger ones. Merge mechanics pair naturally with sorting, which is '
+                            'why {game:fruit-merge|Fruit Merge} — drop fruits, merge twins, chase '
+                            'the giant watermelon — scratches the same itch. Block-fitting games '
+                            'like {game:block-nova|Block Nova} belong to the family too: every '
+                            'piece has a right place, and finding it is the whole pleasure.'),
+                           ('h2', 'Why browser versions are winning players over'),
+                           ('p',
+                            'Mobile charts made the trend visible, but browser play removes the '
+                            "genre's biggest friction: storage and installs. A free online sorting "
+                            'game opens instantly on phone, tablet or computer, saves your '
+                            'progress in the browser, and never asks for an account. Modern HTML5 '
+                            'makes these games look and feel like native apps — smooth animations, '
+                            'cheerful artwork, sound effects and fullscreen play — while weighing '
+                            "almost nothing. For a genre built on short, relaxing sessions, 'click "
+                            "and play' is the perfect delivery model, and it is a big reason "
+                            'portals of free online games keep growing alongside the app stores.'),
+                           ('h2', 'How to get good at sorting games'),
+                           ('p',
+                            'Three habits separate relaxed players from stuck ones. First, always '
+                            'keep one empty slot or tube free as a buffer; filling every space '
+                            'early is the most common way to trap yourself. Second, work from the '
+                            'most blocked pieces — free the colors or screws that unlock the '
+                            'largest part of the board. Third, look two moves ahead before '
+                            'committing: in screw puzzles especially, removing the tempting screw '
+                            'now can drop a plate you still need. And when a level truly resists, '
+                            'use a hint or booster without guilt — they exist exactly for that '
+                            'moment.'),
+                           ('h2', 'What comes next for the cozy trend'),
+                           ('p',
+                            'Expect the formula to keep evolving into 2027: sorting mixed with '
+                            'light story chapters, seasonal rooms to tidy, and hybrid puzzles that '
+                            'combine screws, colors and merging in one board. The developers who '
+                            'win will be those who keep sessions short, visuals warm and progress '
+                            "generous — the exact qualities that made December's chart-toppers. "
+                            'Here on GoPlayNova we follow the trend closely: our '
+                            '{cat:puzzle|puzzle games} category grows every week, and sorting '
+                            'titles are at the front of the queue.'),
+                           ('h2', 'Frequently asked questions'),
+                           ('p',
+                            'Are cozy sorting games really free to play? On GoPlayNova, yes — '
+                            'every sorting game is 100% free in your browser, with no download and '
+                            'no sign-up. Your progress is saved automatically on your device.'),
+                           ('p',
+                            'Can I play sorting games on my phone? Absolutely. Our games are '
+                            'designed phone-first in a portrait frame with big touch targets, and '
+                            'they also play beautifully on tablet and desktop.'),
+                           ('p',
+                            'Which sorting game should I start with? Beginners love '
+                            '{game:fruit-sort|Fruit Sort} for its gentle learning curve; if you '
+                            'want a deeper logic challenge, go straight to '
+                            '{game:screw-sort-master|Screw Sort Master}. Then explore the rest of '
+                            'our {articles|articles} for more trend guides and free game '
+                            'recommendations.')]},
+           'ar': {'title': 'ألعاب الفرز والترتيب المريحة تسيطر على قوائم الهواتف في ديسمبر 2026',
+                  'excerpt': 'ألغاز ترتيب الغرف وفرز الخيوط وفك البراغي هي مفاجأة الموسم. لماذا '
+                             'انفجرت ألعاب الفرز المريحة هذا الشهر، وأين تلعبها مجانًا على '
+                             'الإنترنت دون تحميل؟',
+                  'seo_title': 'ترند ألعاب الفرز المريحة ديسمبر 2026 — العب مجانًا أونلاين | '
+                               'GoPlayNova',
+                  'seo_desc': 'ألعاب الفرز والترتيب تتصدر قوائم أندرويد في ديسمبر 2026. اكتشف سبب '
+                              'انتشار ألعاب الفرز المريحة والعب ألعاب فرز مجانية على الإنترنت في '
+                              'متصفحك دون تحميل.',
+                  'body': [('p',
+                            'إذا فتحت قوائم متجر جوجل بلاي أو متجر التطبيقات في مطلع ديسمبر 2026، '
+                            'فربما لاحظت شيئًا غير متوقع: الألعاب المجانية الأسرع صعودًا ليست '
+                            'ألعاب إطلاق نار ولا معارك ملكية، بل ألغاز هادئة عن ترتيب الغرف وفرز '
+                            'كرات الخيوط وفك البراغي. فقد أصبحت ألعاب الفرز المريحة واحدة من أبرز '
+                            'صيحات ألعاب الهواتف هذا الشهر، والخبر الأجمل للاعبين أنك تستطيع '
+                            'الاستمتاع بأسلوب اللعب المرضي نفسه في ألعاب مجانية على الإنترنت '
+                            'مباشرة في متصفحك — دون تحميل ودون تسجيل ودون انتظار.'),
+                           ('h2', 'ماذا تُظهر قوائم ديسمبر 2026 فعلًا؟'),
+                           ('p',
+                            'تحكي تقارير تتبع القوائم في الأسبوع الأول من ديسمبر 2026 قصة متسقة '
+                            'على أندرويد وآي أو إس معًا. فقد ظهرت ألعاب ترتيب الغرف مثل Amochiroom '
+                            'Puzzle: Room Sort وTidy Room! في قوائم أغلب الأسواق الكبرى المتتبَّعة '
+                            'تقريبًا، بينما وصلت لعبة Cozy Repair — وهي لعبة هادئة عن إصلاح '
+                            'الأشياء وترميمها — إلى قمة قوائم الترند في بلدان كثيرة. وصعدت Yarn '
+                            'Sort Craze بقوة في الأسبوع نفسه، وحافظت ألغاز البراغي مثل Word Jam – '
+                            'Screw Puzzle على زخمها منذ نوفمبر. بعبارة أخرى، تشترك أربع من أكثر '
+                            'صيحات الألعاب الخفيفة حديثًا هذا الشهر في حمض نووي واحد: ضع الأشياء '
+                            'في مكانها الصحيح، واستمتع بالهدوء الذي يلي ذلك.'),
+                           ('p',
+                            'وليس هذا نجاح أسبوع عابر. فقد كانت ألعاب الفرز تبني زخمها طوال العام: '
+                            'أثبتت ألغاز فرز الماء والكرات الصيغة أولًا، ثم أضافت ألعاب البراغي '
+                            'والمسامير لمسة حسية، والآن تغلّف ألعاب ترتيب الغرف والإصلاح الآليات '
+                            'نفسها في مشاهد دافئة ذات نكهة قصصية. وديسمبر، بعطلاته وأمسياته '
+                            'الهادئة، هو ببساطة الموسم المثالي لبلوغ هذا النوع ذروته.'),
+                           ('h2', 'لماذا تمنح ألعاب الفرز هذا الشعور بالرضا؟'),
+                           ('p',
+                            'يسمي مصممو الألعاب هذا «حلقة الإكمال»: لوحة فوضوية وهدف واضح وتقدم '
+                            'مرئي مع كل حركة. وتقدم ألعاب الفرز هذه الحلقة في أنقى صورها. لا مؤقّت '
+                            'يصرخ في وجهك ولا عدو تهزمه — بل فوضى تتحول ببطء إلى نظام، لونًا بعد '
+                            'لون ورفًّا بعد رف وبرغيًا بعد برغي. وكثيرًا ما يربط علماء النفس هذا '
+                            'النوع من اللعب بتخفيف التوتر: فالدماغ يستمتع بتوقع مكان كل قطعة '
+                            'وبالمكافأة الفورية حين تستقر في موضعها.'),
+                           ('p',
+                            'كما يحترم هذا النوع وقتك. فمستوى الفرز يستغرق من دقيقة إلى ثلاث '
+                            'دقائق، ويعمل بإبهام واحد على الهاتف، ولا يعاقبك أبدًا على تركه في '
+                            'منتصف المستوى. وفي شهر تتطلب فيه إصدارات كبرى كثيرة عشرات الساعات '
+                            'وغيغابايتات من التخزين، تتمتع لعبة تبدأ في ثوانٍ وتناسب استراحة قهوة '
+                            'بميزة حقيقية.'),
+                           ('h2', 'النكهات الرئيسية لترند الفرز'),
+                           ('h2', 'فرز الألوان والسوائل'),
+                           ('p',
+                            'الصيغة الكلاسيكية: اسكب السوائل الملونة أو رتّب الكرات الملونة حتى '
+                            'يحتوي كل أنبوب على لون واحد. يبدو الأمر بسيطًا، لكن قلة الأنابيب '
+                            'الفارغة تحوّل المستويات المتقدمة إلى ألغاز منطق حقيقية. وتمنح لعبتنا '
+                            '{game:fruit-sort|Fruit Sort} الصيغة لمسة شهية — إذ تفرز فواكه مرحة في '
+                            'أنابيب عبر 100 مستوى، مع تحدٍّ يومي وهدايا متتالية وتصاميم أنابيب '
+                            'قابلة للفتح تبقيك عائدًا.'),
+                           ('h2', 'ألغاز البراغي والمسامير'),
+                           ('p',
+                            'النوع الفرعي الأبرز في 2026 يطلب منك فك الصفائح بالترتيب الصحيح حتى '
+                            'لا يسقط شيء. فكل برغي تزيله يغيّر ما تستطيع اللوحة حمله، ولذلك يهم '
+                            'التخطيط بقدر النقر. وتضم {game:screw-sort-master|Screw Sort Master} '
+                            'مئة مستوى تم التحقق من قابليتها للحل، مع براغٍ مقفلة ومجمدة وأدوات '
+                            'مساعدة وصناديق نجوم — تجربة ألغاز البراغي الكاملة مجانًا في متصفحك.'),
+                           ('h2', 'الترتيب والإصلاح والدمج'),
+                           ('p',
+                            'تلبس الموجة الأحدث الفرزَ مشاهدَ دافئة: رتّب غرفة فوضوية، أو أصلح '
+                            'شيئًا مكسورًا قطعة قطعة، أو ادمج عناصر متماثلة لتصبح أكبر. وتقترن '
+                            'آليات الدمج بالفرز طبيعيًا، ولهذا تحقق {game:fruit-merge|Fruit Merge} '
+                            '— أسقط الفواكه وادمج التوائم وطارد البطيخة العملاقة — الإشباع نفسه. '
+                            'وتنتمي ألعاب تركيب القطع مثل {game:block-nova|Block Nova} إلى العائلة '
+                            'أيضًا: فلكل قطعة مكانها الصحيح، وإيجاده هو المتعة كلها.'),
+                           ('h2', 'لماذا تكسب نسخ المتصفح اللاعبين؟'),
+                           ('p',
+                            'جعلت قوائم الهواتف الترند مرئيًا، لكن اللعب في المتصفح يزيل أكبر '
+                            'عوائق هذا النوع: التخزين والتثبيت. فاللعبة المجانية على الإنترنت '
+                            'تُفتح فورًا على الهاتف أو الجهاز اللوحي أو الحاسوب، وتحفظ تقدمك في '
+                            'المتصفح، ولا تطلب حسابًا أبدًا. وتجعل تقنية HTML5 الحديثة هذه الألعاب '
+                            'تبدو كالتطبيقات الأصلية — حركات سلسة ورسومات مبهجة ومؤثرات صوتية ولعب '
+                            'بملء الشاشة — بينما لا تزن شيئًا تقريبًا. ولنوع مبني على جلسات قصيرة '
+                            'مريحة، فإن «انقر والعب» هو نموذج التوصيل المثالي، وهو سبب كبير في نمو '
+                            'بوابات الألعاب المجانية على الإنترنت جنبًا إلى جنب مع متاجر '
+                            'التطبيقات.'),
+                           ('h2', 'كيف تصبح بارعًا في ألعاب الفرز؟'),
+                           ('p',
+                            'ثلاث عادات تفصل اللاعبين المسترخين عن العالقين. أولًا، أبقِ دائمًا '
+                            'خانة أو أنبوبًا فارغًا كمساحة احتياطية؛ فملء كل الأماكن مبكرًا هو '
+                            'أشهر طرق حبس نفسك. ثانيًا، ابدأ بالقطع الأكثر إعاقة — حرّر الألوان أو '
+                            'البراغي التي تفتح أكبر جزء من اللوحة. ثالثًا، انظر حركتين إلى الأمام '
+                            'قبل الالتزام: ففي ألغاز البراغي خاصة، قد يُسقط فك البرغي المغري الآن '
+                            'صفيحة ما زلت تحتاجها. وحين يقاوم مستوى ما حقًا، استخدم تلميحًا أو '
+                            'معززًا دون شعور بالذنب — فهي موجودة لهذه اللحظة بالضبط.'),
+                           ('h2', 'ما التالي في الترند المريح؟'),
+                           ('p',
+                            'توقع أن تستمر الصيغة في التطور نحو 2027: فرز مخلوط بفصول قصصية خفيفة، '
+                            'وغرف موسمية للترتيب، وألغاز هجينة تجمع البراغي والألوان والدمج في '
+                            'لوحة واحدة. وسيكون الفائزون هم المطورين الذين يبقون الجلسات قصيرة '
+                            'والمرئيات دافئة والتقدم سخيًا — وهي الصفات نفسها التي صنعت نجوم قوائم '
+                            'ديسمبر. وهنا في GoPlayNova نتابع الترند عن قرب: فئة {cat:puzzle|ألعاب '
+                            'الألغاز} لدينا تنمو كل أسبوع، وألعاب الفرز في مقدمة الطابور.'),
+                           ('h2', 'الأسئلة الشائعة'),
+                           ('p',
+                            'هل ألعاب الفرز المريحة مجانية فعلًا؟ في GoPlayNova نعم — كل لعبة فرز '
+                            'مجانية 100% في متصفحك، دون تحميل ودون تسجيل، ويُحفظ تقدمك تلقائيًا '
+                            'على جهازك.'),
+                           ('p',
+                            'هل يمكنني لعب ألعاب الفرز على هاتفي؟ بالتأكيد. ألعابنا مصممة للهواتف '
+                            'أولًا بإطار عمودي وأهداف لمس كبيرة، وتعمل بشكل رائع أيضًا على الجهاز '
+                            'اللوحي والحاسوب.'),
+                           ('p',
+                            'بأي لعبة فرز أبدأ؟ يحب المبتدئون {game:fruit-sort|Fruit Sort} لمنحنى '
+                            'تعلمها اللطيف؛ وإن أردت تحدي منطق أعمق فاتجه مباشرة إلى '
+                            '{game:screw-sort-master|Screw Sort Master}. ثم استكشف بقية '
+                            '{articles|مقالاتنا} لمزيد من أدلة الترند وتوصيات الألعاب المجانية.')]},
+           'fr': {'title': 'Les jeux de tri cosy envahissent les classements mobiles en décembre '
+                           '2026',
+                  'excerpt': 'Ranger des pièces, trier des pelotes de laine, dévisser des boulons '
+                             ': les puzzles cosy sont la surprise de la saison. Pourquoi ils '
+                             'explosent ce mois-ci, et où y jouer gratuitement en ligne, sans '
+                             'téléchargement.',
+                  'seo_title': 'Tendance jeux de tri cosy décembre 2026 — jouez gratuitement en '
+                               'ligne | GoPlayNova',
+                  'seo_desc': 'Les jeux de tri et de rangement dominent les classements Android en '
+                              'décembre 2026. Découvrez pourquoi les jeux de tri cosy sont devenus '
+                              'viraux et jouez gratuitement dans votre navigateur, sans '
+                              'téléchargement.',
+                  'body': [('p',
+                            "Si vous avez ouvert les classements de Google Play ou de l'App Store "
+                            'début décembre 2026, vous avez sans doute remarqué quelque chose '
+                            "d'inattendu : les jeux gratuits qui grimpent le plus vite ne sont ni "
+                            'des shooters ni des battle royales, mais des puzzles tout doux où '
+                            "l'on range des pièces, trie des pelotes de laine et dévisse des "
+                            "boulons. Les jeux de tri cosy sont devenus l'une des grandes "
+                            'tendances mobiles du mois, et la meilleure nouvelle pour les joueurs, '
+                            "c'est que l'on retrouve ce plaisir dans des jeux gratuits en ligne, "
+                            'directement dans le navigateur — sans téléchargement, sans '
+                            'inscription, sans attente.'),
+                           ('h2', 'Ce que montrent vraiment les classements de décembre 2026'),
+                           ('p',
+                            'Les rapports de suivi des classements de la première semaine de '
+                            'décembre 2026 racontent la même histoire sur Android et iOS. Des jeux '
+                            'de rangement de pièces comme Amochiroom Puzzle: Room Sort et Tidy '
+                            'Room! figuraient dans les classements de presque tous les grands '
+                            "marchés suivis, tandis que Cozy Repair — un jeu relaxant où l'on "
+                            'répare et restaure des objets — atteignait le sommet des listes de '
+                            'tendances dans de nombreux pays. Yarn Sort Craze a bondi la même '
+                            'semaine, et les puzzles de vis comme Word Jam – Screw Puzzle ont '
+                            'conservé leur élan de novembre. Autrement dit, quatre des tendances '
+                            'casual les plus commentées du mois partagent le même ADN : remettre '
+                            'chaque chose à sa place, et savourer le calme qui suit.'),
+                           ('p',
+                            "Ce n'est pas un accident d'une semaine. Les jeux de tri montent en "
+                            "puissance depuis le début de l'année : les puzzles de tri d'eau et de "
+                            "balles ont d'abord prouvé la formule, puis les jeux de vis et de "
+                            'boulons ont ajouté une touche tactile, et maintenant les jeux de '
+                            'rangement et de réparation habillent les mêmes mécaniques de scènes '
+                            "cosy teintées d'histoire. Décembre, avec ses fêtes et ses soirées "
+                            'plus lentes, est tout simplement la saison parfaite pour que ce genre '
+                            'atteigne son sommet.'),
+                           ('h2', 'Pourquoi les jeux de tri sont si satisfaisants'),
+                           ('p',
+                            "Les concepteurs appellent cela la « boucle d'accomplissement » : un "
+                            'plateau en désordre, un objectif clair, et un progrès visible à '
+                            'chaque coup. Les jeux de tri livrent cette boucle sous sa forme la '
+                            'plus pure. Aucun minuteur qui vous crie dessus, aucun ennemi à '
+                            'vaincre — juste le chaos qui se transforme lentement en ordre, une '
+                            'couleur, une étagère, une vis à la fois. Les psychologues relient '
+                            'souvent ce type de jeu à la réduction du stress : le cerveau aime '
+                            'prédire la place de chaque pièce et être récompensé instantanément '
+                            "quand elle s'emboîte."),
+                           ('p',
+                            'Le genre respecte aussi votre temps. Un niveau de tri prend une à '
+                            "trois minutes, se joue parfaitement d'un pouce sur téléphone, et ne "
+                            'vous punit jamais si vous le posez en plein niveau. Dans un mois où '
+                            "beaucoup de grosses sorties exigent des dizaines d'heures et des "
+                            'gigaoctets de stockage, un jeu qui démarre en quelques secondes et '
+                            'tient dans une pause-café possède un vrai avantage.'),
+                           ('h2', 'Les grandes familles de la tendance tri'),
+                           ('h2', 'Tri de couleurs et de liquides'),
+                           ('p',
+                            'La formule classique : verser des liquides colorés ou empiler des '
+                            "balles colorées jusqu'à ce que chaque tube ne contienne qu'une seule "
+                            'couleur. Cela paraît simple, mais le nombre limité de tubes vides '
+                            'transforme les niveaux avancés en vrais puzzles de logique. Notre '
+                            '{game:fruit-sort|Fruit Sort} donne à la formule une touche fruitée : '
+                            'triez des fruits joyeux dans des tubes sur 100 niveaux, avec un défi '
+                            'quotidien, des cadeaux de série et des designs de tubes à débloquer.'),
+                           ('h2', 'Puzzles de vis et de boulons'),
+                           ('p',
+                            'Le sous-genre révélation de 2026 vous demande de dévisser des plaques '
+                            'dans le bon ordre pour que rien ne tombe. Chaque vis retirée change '
+                            'ce que le plateau peut supporter : la planification compte autant que '
+                            'le toucher. {game:screw-sort-master|Screw Sort Master} propose 100 '
+                            'niveaux vérifiés par solveur, avec vis verrouillées et gelées, outils '
+                            "bonus et coffres d'étoiles — l'expérience complète du puzzle de vis, "
+                            'gratuite dans votre navigateur.'),
+                           ('h2', 'Rangement, réparation et fusion'),
+                           ('p',
+                            'La vague la plus récente habille le tri de scènes cosy : rangez une '
+                            'pièce en désordre, réparez un objet cassé pièce par pièce, ou '
+                            'fusionnez des éléments identiques en plus gros. La fusion se marie '
+                            "naturellement au tri, et c'est pourquoi {game:fruit-merge|Fruit "
+                            'Merge} — lâchez des fruits, fusionnez les jumeaux, chassez la '
+                            "pastèque géante — procure la même satisfaction. Les jeux d'assemblage "
+                            'de blocs comme {game:block-nova|Block Nova} font aussi partie de la '
+                            'famille : chaque pièce a sa place, et la trouver est tout le '
+                            'plaisir.'),
+                           ('h2', 'Pourquoi les versions navigateur séduisent les joueurs'),
+                           ('p',
+                            'Les classements mobiles ont rendu la tendance visible, mais le jeu '
+                            'dans le navigateur supprime la plus grande friction du genre : le '
+                            "stockage et les installations. Un jeu de tri gratuit en ligne s'ouvre "
+                            'instantanément sur téléphone, tablette ou ordinateur, sauvegarde '
+                            'votre progression dans le navigateur et ne demande jamais de compte. '
+                            "Le HTML5 moderne donne à ces jeux l'allure d'applications natives — "
+                            'animations fluides, graphismes joyeux, effets sonores et plein écran '
+                            '— pour un poids presque nul. Pour un genre bâti sur des sessions '
+                            'courtes et relaxantes, « cliquez et jouez » est le modèle de '
+                            "distribution parfait, et c'est une grande raison de la croissance des "
+                            'portails de jeux gratuits en ligne aux côtés des boutiques '
+                            "d'applications."),
+                           ('h2', 'Comment devenir bon aux jeux de tri'),
+                           ('p',
+                            'Trois habitudes séparent les joueurs détendus des joueurs bloqués. '
+                            "D'abord, gardez toujours un emplacement ou un tube vide comme réserve "
+                            '; remplir tous les espaces trop tôt est la façon la plus courante de '
+                            'se piéger. Ensuite, commencez par les pièces les plus bloquantes — '
+                            'libérez les couleurs ou les vis qui ouvrent la plus grande partie du '
+                            "plateau. Enfin, regardez deux coups à l'avance avant de vous engager "
+                            ': dans les puzzles de vis surtout, retirer la vis tentante maintenant '
+                            'peut faire tomber une plaque dont vous avez encore besoin. Et quand '
+                            'un niveau résiste vraiment, utilisez un indice ou un bonus sans '
+                            'culpabilité — ils existent exactement pour ce moment.'),
+                           ('h2', 'La suite de la tendance cosy'),
+                           ('p',
+                            "Attendez-vous à voir la formule évoluer jusqu'en 2027 : du tri mêlé à "
+                            "de petits chapitres d'histoire, des pièces saisonnières à ranger, et "
+                            'des puzzles hybrides combinant vis, couleurs et fusion sur un même '
+                            'plateau. Les développeurs gagnants seront ceux qui gardent des '
+                            'sessions courtes, des visuels chaleureux et une progression généreuse '
+                            '— exactement les qualités des stars des classements de décembre. Ici '
+                            'sur GoPlayNova, nous suivons la tendance de près : notre catégorie '
+                            '{cat:puzzle|jeux de puzzle} grandit chaque semaine, et les jeux de '
+                            'tri sont en tête de file.'),
+                           ('h2', 'Questions fréquentes'),
+                           ('p',
+                            'Les jeux de tri cosy sont-ils vraiment gratuits ? Sur GoPlayNova, oui '
+                            '— chaque jeu de tri est 100 % gratuit dans votre navigateur, sans '
+                            'téléchargement ni inscription. Votre progression est sauvegardée '
+                            'automatiquement sur votre appareil.'),
+                           ('p',
+                            'Puis-je jouer aux jeux de tri sur mon téléphone ? Absolument. Nos '
+                            "jeux sont pensés d'abord pour le mobile, en format portrait avec de "
+                            'grandes zones tactiles, et ils fonctionnent aussi très bien sur '
+                            'tablette et ordinateur.'),
+                           ('p',
+                            'Par quel jeu de tri commencer ? Les débutants adorent '
+                            "{game:fruit-sort|Fruit Sort} pour sa courbe d'apprentissage douce ; "
+                            'si vous voulez un défi de logique plus profond, allez directement à '
+                            '{game:screw-sort-master|Screw Sort Master}. Explorez ensuite nos '
+                            'autres {articles|articles} pour plus de guides de tendances et de '
+                            'recommandations de jeux gratuits.')]},
+           'es': {'title': 'Los juegos de ordenar acogedores conquistan las listas móviles en '
+                           'diciembre de 2026',
+                  'excerpt': 'Ordenar habitaciones, clasificar ovillos de lana y desatornillar '
+                             'tornillos: los puzles acogedores son la sorpresa de la temporada. '
+                             'Por qué explotaron este mes y dónde jugarlos gratis online, sin '
+                             'descargar.',
+                  'seo_title': 'Tendencia de juegos de ordenar diciembre 2026 — juega gratis '
+                               'online | GoPlayNova',
+                  'seo_desc': 'Los juegos de ordenar y clasificar dominan las listas de Android en '
+                              'diciembre de 2026. Descubre por qué los juegos de ordenar '
+                              'acogedores se hicieron virales y juega gratis en tu navegador, sin '
+                              'descargar.',
+                  'body': [('p',
+                            'Si abriste las listas de Google Play o de la App Store a principios '
+                            'de diciembre de 2026, probablemente notaste algo inesperado: los '
+                            'juegos gratis que más rápido suben no son shooters ni battle royales, '
+                            'sino puzles tranquilos de ordenar habitaciones, clasificar ovillos de '
+                            'lana y desatornillar tornillos. Los juegos de ordenar acogedores se '
+                            'han convertido en una de las grandes tendencias móviles del mes, y la '
+                            'mejor noticia para los jugadores es que puedes disfrutar la misma '
+                            'jugabilidad satisfactoria en juegos gratis online directamente en tu '
+                            'navegador: sin descargar, sin registrarte y sin esperas.'),
+                           ('h2', 'Lo que muestran realmente las listas de diciembre de 2026'),
+                           ('p',
+                            'Los informes de seguimiento de listas de la primera semana de '
+                            'diciembre de 2026 cuentan la misma historia en Android e iOS. Títulos '
+                            'de ordenar habitaciones como Amochiroom Puzzle: Room Sort y Tidy '
+                            'Room! aparecían en las listas de casi todos los grandes mercados '
+                            'seguidos, mientras que Cozy Repair —un juego relajante de reparar y '
+                            'restaurar objetos— alcanzaba lo más alto de las listas de tendencias '
+                            'en muchos países. Yarn Sort Craze subió con fuerza esa misma semana, '
+                            'y los puzles de tornillos como Word Jam – Screw Puzzle mantuvieron su '
+                            'impulso desde noviembre. En otras palabras, cuatro de las tendencias '
+                            'casuales más comentadas del mes comparten el mismo ADN: poner cada '
+                            'cosa en su sitio y disfrutar la calma que sigue.'),
+                           ('p',
+                            'No es un accidente de una semana. Los juegos de ordenar llevan todo '
+                            'el año ganando impulso: primero los puzles de clasificar agua y bolas '
+                            'probaron la fórmula, después los juegos de tornillos añadieron un '
+                            'toque táctil, y ahora los juegos de ordenar habitaciones y reparar '
+                            'visten las mismas mecánicas con escenas acogedoras con sabor a '
+                            'historia. Diciembre, con sus fiestas y sus tardes más tranquilas, es '
+                            'simplemente la temporada perfecta para que este género alcance su '
+                            'cima.'),
+                           ('h2', 'Por qué los juegos de ordenar resultan tan satisfactorios'),
+                           ('p',
+                            'Los diseñadores lo llaman el «bucle de compleción»: un tablero '
+                            'desordenado, un objetivo claro y un progreso visible con cada '
+                            'movimiento. Los juegos de ordenar entregan ese bucle en su forma más '
+                            'pura. No hay temporizador gritándote ni enemigo que derrotar: solo '
+                            'caos convirtiéndose lentamente en orden, un color, una estantería y '
+                            'un tornillo cada vez. Los psicólogos suelen relacionar este tipo de '
+                            'juego con la reducción del estrés: al cerebro le gusta predecir dónde '
+                            'va cada pieza y recibir la recompensa al instante cuando encaja.'),
+                           ('p',
+                            'El género también respeta tu tiempo. Un nivel de ordenar dura de uno '
+                            'a tres minutos, se juega perfectamente con un pulgar en el móvil y '
+                            'nunca te castiga por dejarlo a mitad de nivel. En un mes en el que '
+                            'muchos grandes lanzamientos exigen decenas de horas y gigabytes de '
+                            'almacenamiento, un juego que empieza en segundos y cabe en una pausa '
+                            'para el café tiene una ventaja real.'),
+                           ('h2', 'Las grandes familias de la tendencia de ordenar'),
+                           ('h2', 'Clasificar colores y líquidos'),
+                           ('p',
+                            'La fórmula clásica: verter líquidos de colores o apilar bolas de '
+                            'colores hasta que cada tubo contenga un solo color. Parece sencillo, '
+                            'pero los pocos tubos vacíos convierten los niveles avanzados en '
+                            'auténticos puzles de lógica. Nuestro {game:fruit-sort|Fruit Sort} le '
+                            'da a la fórmula un toque jugoso: clasifica frutas alegres en tubos a '
+                            'lo largo de 100 niveles, con desafío diario, regalos por racha y '
+                            'diseños de tubos desbloqueables.'),
+                           ('h2', 'Puzles de tornillos y tuercas'),
+                           ('p',
+                            'El subgénero revelación de 2026 te pide desatornillar placas en el '
+                            'orden correcto para que nada se caiga. Cada tornillo que retiras '
+                            'cambia lo que el tablero puede sostener, así que planificar importa '
+                            'tanto como tocar. {game:screw-sort-master|Screw Sort Master} incluye '
+                            '100 niveles verificados por solucionador, con tornillos bloqueados y '
+                            'congelados, herramientas de ayuda y cofres de estrellas: la '
+                            'experiencia completa del puzle de tornillos, gratis en tu navegador.'),
+                           ('h2', 'Ordenar, reparar y fusionar'),
+                           ('p',
+                            'La ola más reciente viste el ordenar con escenas acogedoras: ordena '
+                            'una habitación desordenada, repara un objeto roto pieza a pieza o '
+                            'fusiona elementos idénticos en otros más grandes. La fusión combina '
+                            'de forma natural con clasificar, y por eso {game:fruit-merge|Fruit '
+                            'Merge} —suelta frutas, fusiona gemelos y persigue la sandía gigante— '
+                            'produce la misma satisfacción. Los juegos de encajar bloques como '
+                            '{game:block-nova|Block Nova} también pertenecen a la familia: cada '
+                            'pieza tiene su sitio, y encontrarlo es todo el placer.'),
+                           ('h2', 'Por qué las versiones de navegador conquistan a los jugadores'),
+                           ('p',
+                            'Las listas móviles hicieron visible la tendencia, pero jugar en el '
+                            'navegador elimina la mayor fricción del género: el almacenamiento y '
+                            'las instalaciones. Un juego de ordenar gratis online se abre al '
+                            'instante en el móvil, la tableta o el ordenador, guarda tu progreso '
+                            'en el navegador y nunca pide una cuenta. El HTML5 moderno hace que '
+                            'estos juegos parezcan aplicaciones nativas —animaciones fluidas, '
+                            'gráficos alegres, efectos de sonido y pantalla completa— pesando casi '
+                            'nada. Para un género construido sobre sesiones cortas y relajantes, '
+                            '«haz clic y juega» es el modelo de distribución perfecto, y es una '
+                            'gran razón por la que los portales de juegos gratis online siguen '
+                            'creciendo junto a las tiendas de aplicaciones.'),
+                           ('h2', 'Cómo mejorar en los juegos de ordenar'),
+                           ('p',
+                            'Tres hábitos separan a los jugadores relajados de los atascados. '
+                            'Primero, mantén siempre un hueco o tubo vacío como reserva; llenar '
+                            'todos los espacios pronto es la forma más común de atraparte. '
+                            'Segundo, empieza por las piezas que más bloquean: libera los colores '
+                            'o tornillos que abren la mayor parte del tablero. Tercero, mira dos '
+                            'movimientos por delante antes de comprometerte: en los puzles de '
+                            'tornillos, quitar ahora el tornillo tentador puede dejar caer una '
+                            'placa que aún necesitas. Y cuando un nivel se resista de verdad, usa '
+                            'una pista o un potenciador sin culpa: existen exactamente para ese '
+                            'momento.'),
+                           ('h2', 'Qué sigue para la tendencia acogedora'),
+                           ('p',
+                            'Espera que la fórmula siga evolucionando hacia 2027: ordenar mezclado '
+                            'con pequeños capítulos de historia, habitaciones de temporada para '
+                            'ordenar y puzles híbridos que combinan tornillos, colores y fusión en '
+                            'un mismo tablero. Los desarrolladores que ganen serán los que '
+                            'mantengan sesiones cortas, visuales cálidos y progreso generoso, '
+                            'exactamente las cualidades de las estrellas de las listas de '
+                            'diciembre. Aquí en GoPlayNova seguimos la tendencia de cerca: nuestra '
+                            'categoría de {cat:puzzle|puzles} crece cada semana, y los juegos de '
+                            'ordenar van al frente de la fila.'),
+                           ('h2', 'Preguntas frecuentes'),
+                           ('p',
+                            '¿Los juegos de ordenar acogedores son realmente gratis? En '
+                            'GoPlayNova, sí: cada juego de ordenar es 100 % gratis en tu '
+                            'navegador, sin descargar ni registrarte. Tu progreso se guarda '
+                            'automáticamente en tu dispositivo.'),
+                           ('p',
+                            '¿Puedo jugar a juegos de ordenar en mi móvil? Por supuesto. Nuestros '
+                            'juegos están diseñados primero para el móvil, en formato vertical con '
+                            'zonas táctiles grandes, y también funcionan de maravilla en tableta y '
+                            'ordenador.'),
+                           ('p',
+                            '¿Por qué juego de ordenar empiezo? A los principiantes les encanta '
+                            '{game:fruit-sort|Fruit Sort} por su curva de aprendizaje suave; si '
+                            'quieres un desafío de lógica más profundo, ve directamente a '
+                            '{game:screw-sort-master|Screw Sort Master}. Después explora nuestros '
+                            'demás {articles|artículos} para más guías de tendencias y '
+                            'recomendaciones de juegos gratis.')]},
+           'pt': {'title': 'Jogos de organizar aconchegantes dominam as listas mobile em dezembro '
+                           'de 2026',
+                  'excerpt': 'Arrumar quartos, separar novelos de lã e desparafusar parafusos: os '
+                             'quebra-cabeças aconchegantes são a surpresa da temporada. Por que '
+                             'eles explodiram neste mês e onde jogá-los grátis online, sem baixar.',
+                  'seo_title': 'Tendência dos jogos de organizar dezembro 2026 — jogue grátis '
+                               'online | GoPlayNova',
+                  'seo_desc': 'Jogos de organizar e separar dominam as listas do Android em '
+                              'dezembro de 2026. Descubra por que os jogos de organizar '
+                              'aconchegantes viralizaram e jogue grátis no navegador, sem baixar.',
+                  'body': [('p',
+                            'Se você abriu as listas do Google Play ou da App Store no início de '
+                            'dezembro de 2026, provavelmente notou algo inesperado: os jogos '
+                            'grátis que sobem mais rápido não são shooters nem battle royales, mas '
+                            'quebra-cabeças tranquilos de arrumar quartos, separar novelos de lã e '
+                            'desparafusar parafusos. Os jogos de organizar aconchegantes se '
+                            'tornaram uma das grandes tendências mobile do mês, e a melhor notícia '
+                            'para os jogadores é que dá para curtir a mesma jogabilidade '
+                            'satisfatória em jogos grátis online direto no navegador — sem baixar, '
+                            'sem cadastro e sem espera.'),
+                           ('h2', 'O que as listas de dezembro de 2026 realmente mostram'),
+                           ('p',
+                            'Os relatórios de acompanhamento de listas da primeira semana de '
+                            'dezembro de 2026 contam a mesma história no Android e no iOS. Títulos '
+                            'de arrumar quartos como Amochiroom Puzzle: Room Sort e Tidy Room! '
+                            'apareciam nas listas de quase todos os grandes mercados acompanhados, '
+                            'enquanto Cozy Repair — um jogo relaxante de consertar e restaurar '
+                            'objetos — alcançava o topo das listas de tendências em muitos países. '
+                            'Yarn Sort Craze subiu forte na mesma semana, e os quebra-cabeças de '
+                            'parafusos como Word Jam – Screw Puzzle mantiveram o embalo desde '
+                            'novembro. Em outras palavras, quatro das tendências casuais mais '
+                            'comentadas do mês compartilham o mesmo DNA: colocar cada coisa no seu '
+                            'lugar e aproveitar a calma que vem depois.'),
+                           ('p',
+                            'Não é um acidente de uma semana. Os jogos de organizar vêm ganhando '
+                            'força o ano todo: primeiro os quebra-cabeças de separar água e '
+                            'bolinhas provaram a fórmula, depois os jogos de parafusos adicionaram '
+                            'um toque tátil, e agora os jogos de arrumar quartos e consertar '
+                            'vestem as mesmas mecânicas com cenas aconchegantes com sabor de '
+                            'história. Dezembro, com suas festas e noites mais tranquilas, é '
+                            'simplesmente a temporada perfeita para esse gênero atingir o auge.'),
+                           ('h2', 'Por que jogos de organizar são tão satisfatórios'),
+                           ('p',
+                            'Os designers chamam isso de «ciclo de conclusão»: um tabuleiro '
+                            'bagunçado, um objetivo claro e progresso visível a cada jogada. Os '
+                            'jogos de organizar entregam esse ciclo na forma mais pura. Não há '
+                            'cronômetro gritando nem inimigo para derrotar — só o caos se '
+                            'transformando lentamente em ordem, uma cor, uma prateleira e um '
+                            'parafuso de cada vez. Psicólogos costumam ligar esse tipo de jogo à '
+                            'redução do estresse: o cérebro gosta de prever onde cada peça vai e '
+                            'de ser recompensado na hora quando ela encaixa.'),
+                           ('p',
+                            'O gênero também respeita o seu tempo. Uma fase de organizar leva de '
+                            'um a três minutos, funciona perfeitamente com um polegar no celular e '
+                            'nunca pune você por largar no meio da fase. Num mês em que muitos '
+                            'grandes lançamentos exigem dezenas de horas e gigabytes de '
+                            'armazenamento, um jogo que começa em segundos e cabe numa pausa para '
+                            'o café tem uma vantagem real.'),
+                           ('h2', 'As grandes famílias da tendência de organizar'),
+                           ('h2', 'Separar cores e líquidos'),
+                           ('p',
+                            'A fórmula clássica: despejar líquidos coloridos ou empilhar bolinhas '
+                            'coloridas até cada tubo conter uma única cor. Parece simples, mas os '
+                            'poucos tubos vazios transformam as fases avançadas em verdadeiros '
+                            'quebra-cabeças de lógica. O nosso {game:fruit-sort|Fruit Sort} dá à '
+                            'fórmula um toque suculento: separe frutas alegres em tubos ao longo '
+                            'de 100 fases, com desafio diário, presentes por sequência e designs '
+                            'de tubos desbloqueáveis.'),
+                           ('h2', 'Quebra-cabeças de parafusos e porcas'),
+                           ('p',
+                            'O subgênero revelação de 2026 pede que você desparafuse placas na '
+                            'ordem certa para nada cair. Cada parafuso removido muda o que o '
+                            'tabuleiro consegue sustentar, então planejar importa tanto quanto '
+                            'tocar. {game:screw-sort-master|Screw Sort Master} traz 100 fases '
+                            'verificadas por solucionador, com parafusos travados e congelados, '
+                            'ferramentas de ajuda e baús de estrelas — a experiência completa do '
+                            'quebra-cabeça de parafusos, grátis no seu navegador.'),
+                           ('h2', 'Arrumar, consertar e mesclar'),
+                           ('p',
+                            'A onda mais recente veste o organizar com cenas aconchegantes: arrume '
+                            'um quarto bagunçado, conserte um objeto quebrado peça por peça ou '
+                            'mescle itens idênticos em itens maiores. A mescla combina '
+                            'naturalmente com separar, e é por isso que {game:fruit-merge|Fruit '
+                            'Merge} — solte frutas, mescle gêmeas e persiga a melancia gigante — '
+                            'gera a mesma satisfação. Jogos de encaixar blocos como '
+                            '{game:block-nova|Block Nova} também fazem parte da família: cada peça '
+                            'tem seu lugar, e encontrá-lo é todo o prazer.'),
+                           ('h2', 'Por que as versões de navegador conquistam os jogadores'),
+                           ('p',
+                            'As listas mobile tornaram a tendência visível, mas jogar no navegador '
+                            'elimina o maior atrito do gênero: armazenamento e instalações. Um '
+                            'jogo de organizar grátis online abre na hora no celular, tablet ou '
+                            'computador, salva seu progresso no navegador e nunca pede uma conta. '
+                            'O HTML5 moderno faz esses jogos parecerem aplicativos nativos — '
+                            'animações suaves, arte alegre, efeitos sonoros e tela cheia — pesando '
+                            'quase nada. Para um gênero construído sobre sessões curtas e '
+                            'relaxantes, «clique e jogue» é o modelo de distribuição perfeito, e é '
+                            'um grande motivo pelo qual os portais de jogos grátis online '
+                            'continuam crescendo ao lado das lojas de aplicativos.'),
+                           ('h2', 'Como ficar bom em jogos de organizar'),
+                           ('p',
+                            'Três hábitos separam jogadores relaxados de jogadores travados. '
+                            'Primeiro, mantenha sempre um espaço ou tubo vazio como reserva; '
+                            'encher todos os espaços cedo é a forma mais comum de se prender. '
+                            'Segundo, comece pelas peças que mais bloqueiam — libere as cores ou '
+                            'parafusos que abrem a maior parte do tabuleiro. Terceiro, olhe duas '
+                            'jogadas à frente antes de se comprometer: nos quebra-cabeças de '
+                            'parafusos, tirar agora o parafuso tentador pode derrubar uma placa '
+                            'que você ainda precisa. E quando uma fase resistir de verdade, use '
+                            'uma dica ou reforço sem culpa — eles existem exatamente para esse '
+                            'momento.'),
+                           ('h2', 'O que vem a seguir para a tendência aconchegante'),
+                           ('p',
+                            'Espere que a fórmula continue evoluindo rumo a 2027: organizar '
+                            'misturado com pequenos capítulos de história, quartos de temporada '
+                            'para arrumar e quebra-cabeças híbridos combinando parafusos, cores e '
+                            'mescla num mesmo tabuleiro. Os desenvolvedores vencedores serão os '
+                            'que mantiverem sessões curtas, visuais calorosos e progresso generoso '
+                            '— exatamente as qualidades das estrelas das listas de dezembro. Aqui '
+                            'no GoPlayNova acompanhamos a tendência de perto: nossa categoria de '
+                            '{cat:puzzle|quebra-cabeças} cresce toda semana, e os jogos de '
+                            'organizar estão na frente da fila.'),
+                           ('h2', 'Perguntas frequentes'),
+                           ('p',
+                            'Os jogos de organizar aconchegantes são realmente grátis? No '
+                            'GoPlayNova, sim — cada jogo de organizar é 100% grátis no seu '
+                            'navegador, sem baixar nem se cadastrar. Seu progresso é salvo '
+                            'automaticamente no seu aparelho.'),
+                           ('p',
+                            'Posso jogar jogos de organizar no meu celular? Claro. Nossos jogos '
+                            'são pensados primeiro para o celular, em formato vertical com áreas '
+                            'de toque grandes, e também funcionam muito bem em tablet e '
+                            'computador.'),
+                           ('p',
+                            'Por qual jogo de organizar começo? Iniciantes adoram '
+                            '{game:fruit-sort|Fruit Sort} pela curva de aprendizado suave; se você '
+                            'quer um desafio de lógica mais profundo, vá direto para '
+                            '{game:screw-sort-master|Screw Sort Master}. Depois explore nossos '
+                            'outros {articles|artigos} para mais guias de tendências e '
+                            'recomendações de jogos grátis.')]}}},
+ {'slug': 'best-free-online-games-2026',
+  'date': '2026-12-11',
+  'hero': 'best-free-online-games.webp',
+  'related': ['jewel-quest', 'bubble-pop-kingdom', 'capybara-tycoon', 'snake-arena'],
+  'i18n': {'en': {'title': 'Best Free Online Games to Play in Your Browser in 2026',
+                  'excerpt': 'No download, no sign-up, no waiting: the browser game genres worth '
+                             'your time in 2026, and where to start playing free right now.',
+                  'seo_title': 'Best Free Online Games 2026 — No Download | GoPlayNova',
+                  'seo_desc': 'Play the best free online games of 2026 in your browser: match-3, '
+                              'arcade, racing, cards and idle games. No download, no sign-up, on '
+                              'phone or desktop.',
+                  'body': [('p',
+                            'The best free online games in 2026 share one simple promise: you '
+                            'press Play and you are already in the game. There is no download, no '
+                            'installation, no account and no long wait. Modern HTML5 technology '
+                            'runs smoothly inside Chrome, Safari or Firefox on a phone, tablet or '
+                            'computer, so five spare minutes can become a complete puzzle level, a '
+                            'quick race or a tense arcade run.'),
+                           ('h2', 'Why free online games in the browser are so popular'),
+                           ('p',
+                            "Browser games have grown far beyond simple distractions. Today's "
+                            'titles offer rich artwork, music and sound effects, saved progress '
+                            'and levels designed for both short breaks and longer sessions. '
+                            'Because everything runs in the browser, your storage stays free and '
+                            'you never worry about updates filling your phone. On GoPlayNova you '
+                            'can explore 30 games in five languages, start instantly without '
+                            'signing up, and return later to find your progress saved in your '
+                            'browser. It is gaming with the friction removed.'),
+                           ('h2', 'Match-3 and puzzle games: the evergreen favorites'),
+                           ('p',
+                            'Puzzle games remain the backbone of free online gaming because they '
+                            'fit every schedule: one level on the bus, ten on the sofa. In '
+                            '{game:jewel-quest|Jewel Quest} you swap sparkling gems across 100 '
+                            'temple levels, chaining combos to clear goals before your moves run '
+                            'out. {game:bubble-pop-kingdom|Bubble Pop Kingdom} turns aiming and '
+                            'color-matching into 120 levels of bubble-popping satisfaction. If you '
+                            'love satisfying matches and gentle strategy, start with our '
+                            '{cat:match-3|match-3 games} and work through the {cat:puzzle|puzzle '
+                            'category} at your own pace.'),
+                           ('p',
+                            'Sorting and stacking games are the newest wave in the genre. '
+                            '{game:fruit-sort|Fruit Sort} asks you to organize colorful fruit with '
+                            'logic and patience, while {game:screw-sort-master|Screw Sort Master} '
+                            'turns removing screws in the right order into a surprisingly gripping '
+                            'challenge. Prefer building neat lines? {game:block-nova|Block Nova} '
+                            'rewards careful placement, and {game:fruit-merge|Fruit Merge} lets '
+                            'you drop and combine fruit into ever bigger ones.'),
+                           ('h2', 'Arcade, runners and .io games for quick adrenaline'),
+                           ('p',
+                            'When you want action instead of relaxation, {cat:arcade|arcade games} '
+                            'deliver instant thrills. In {game:subway-sprint|Subway Sprint} you '
+                            'dash along the tracks, dodging trains and leaping barriers as the '
+                            'speed keeps rising. {game:knife-master|Knife Master} turns a single '
+                            'well-timed tap into pure tension, and {game:arrow-escape|Arrow '
+                            'Escape} tests whether you can clear the board without a single wrong '
+                            'move. These are the games people open for just one run, then stay for '
+                            'twenty.'),
+                           ('p',
+                            'Arena and survival games add rivals to the excitement. '
+                            '{game:snake-arena|Snake Arena} drops you into a glowing arena against '
+                            'other snakes, where growing longer also makes you a bigger target. '
+                            '{game:territory-io-arena|Territory.io Arena} is all about claiming '
+                            'ground and cutting off opponents, while '
+                            '{game:monster-survivors|Monster Survivors} challenges you to outlast '
+                            'waves of creatures.'),
+                           ('h2', 'Card games and mahjong: timeless classics, fresh presentation'),
+                           ('p',
+                            'Some games never age. {game:solitaire-royal|Solitaire Royal} brings '
+                            'the classic card game to your browser with a polished royal look, '
+                            'ideal for a quiet coffee break. {game:mahjong-garden|Mahjong Garden} '
+                            'pairs matching tiles with a peaceful garden setting, rewarding '
+                            'observation and planning as you clear each layout. Explore more in '
+                            'our {cat:cards|card games} and {cat:mahjong|mahjong games} sections. '
+                            'These classics are easy to return to daily, and every finished board '
+                            'brings a small, satisfying sense of order restored.'),
+                           ('h2', 'Racing and sports games for speed and skill'),
+                           ('p',
+                            'Speed lovers are well served too. {game:traffic-racer|Traffic Racer} '
+                            'puts you in fast highway traffic where near misses earn the glory, '
+                            'while {game:hill-climb-nova|Hill Climb Nova} mixes driving with '
+                            'physics over steep, bumpy hills. {game:parking-master|Parking Master} '
+                            'slows things down and tests precision instead. On the sports side, '
+                            '{game:basketball-duel|Basketball Duel} and '
+                            '{game:penalty-kings|Penalty Kings} turn shooting and penalty kicks '
+                            'into quick head-to-head thrills. Browse the full {cat:racing|racing} '
+                            'and {cat:sports|sports} collections to find your pace.'),
+                           ('h2', 'Idle, tycoon and merge games that play while you are away'),
+                           ('p',
+                            'Idle games flipped the formula: your empire keeps earning even when '
+                            'you close the tab. In {game:capybara-tycoon|Capybara Tycoon} you tap '
+                            'a cheerful capybara, build its city with melon generators, and come '
+                            'back later to collect offline earnings. {game:burger-empire|Burger '
+                            'Empire} lets you grow a fast-food business counter by counter, and '
+                            '{game:monkey-mart-tycoon|Monkey Mart Tycoon} turns a small jungle '
+                            'shop into a busy market.'),
+                           ('h2', 'Fashion, coloring and hidden-object games to unwind'),
+                           ('p',
+                            'Not every session needs a score chase. In '
+                            '{game:fashion-studio|Fashion Studio} you style outfits and express '
+                            'your taste, while {game:coloring-book-studio|Coloring Book Studio} '
+                            'offers calm, creative coloring without paper or pencils. Prefer a '
+                            'mystery? {game:hidden-treasure|Hidden Treasure} hides objects in rich '
+                            'scenes for sharp eyes to find, and {game:escape-room-mysteries|Escape '
+                            'Room Mysteries} challenges you to solve clues and unlock your way '
+                            'out. Explore {cat:girls|games for girls} and '
+                            '{cat:hidden-object|hidden-object games} for more relaxing choices.'),
+                           ('h2', 'Strategy, tower defense and word games for thinkers'),
+                           ('p',
+                            'If you enjoy planning several moves ahead, strategy games reward your '
+                            'patience. {game:tower-defense-kingdom|Tower Defense Kingdom} asks you '
+                            'to place defenses wisely and hold the line against advancing enemies. '
+                            '{game:word-quest|Word Quest} turns vocabulary into an adventure, '
+                            'connecting letters to uncover hidden words level after level. '
+                            'Seasonal fun like {game:santa-gift-rescue|Santa Gift Rescue} adds '
+                            'variety through the year. Visit our {cat:strategy|strategy games} and '
+                            '{cat:word|word games} to train your brain while you play.'),
+                           ('h2', 'How to choose the right game for your moment'),
+                           ('p',
+                            'Start from your mood and your time. Have two minutes? An arcade run '
+                            'or a penalty shootout fits perfectly. Have a quiet quarter of an '
+                            'hour? A mahjong board, a solitaire game or a few match-3 levels will '
+                            'satisfy without rushing you. Want something that grows over days? '
+                            'Choose an idle tycoon. Want to compete with your own best score? '
+                            'Snake and territory arenas are built for that. And if you are unsure, '
+                            'our {articles|articles and guides} explain each genre in more depth '
+                            'before you commit.'),
+                           ('h2', 'Playing on your phone versus your computer'),
+                           ('p',
+                            'GoPlayNova games are designed phone-first, in a vertical format that '
+                            'fills your screen like an app, with big touch controls and a clean '
+                            'play page free of clutter. That makes them ideal for one-handed play '
+                            'anywhere. On a computer, the same games open in your desktop browser '
+                            'with mouse and keyboard controls and a larger view of the board. '
+                            'Because progress is saved in the browser, you can enjoy a game '
+                            'wherever you are; just remember that each device and browser keeps '
+                            'its own saved progress.'),
+                           ('h2', 'No download, no sign-up: the safety and convenience benefits'),
+                           ('p',
+                            'Playing in the browser removes the riskiest steps of gaming. There '
+                            'are no unknown installers to download, no files asking for '
+                            'permissions, and no account or password to create and remember. You '
+                            'simply open a trusted site, choose a game and play. Your storage '
+                            'stays free for photos and apps that truly need it, and there is '
+                            'nothing to uninstall later.'),
+                           ('h2', 'Tips to get more from every session'),
+                           ('p',
+                            'A few habits make any game more rewarding. Play in fullscreen for '
+                            'full immersion and fewer accidental taps. Turn the sound on when you '
+                            'can, because music and effects are part of the design. In puzzle '
+                            'games, look for moves that create combos instead of matching the '
+                            'first pair you see, and save boosters for genuinely hard levels. In '
+                            'idle games, check in regularly to reinvest earnings.'),
+                           ('h2', 'Frequently asked questions about free online games'),
+                           ('p',
+                            'Are free online games really free? On GoPlayNova, yes. Every game can '
+                            'be played in your browser without paying and without creating an '
+                            'account. You choose a title, press Play and start immediately, '
+                            'whether you prefer puzzles, racing, cards or idle tycoons.'),
+                           ('p',
+                            'Do I need to download or install anything? No. The games use HTML5 '
+                            'technology and run directly inside modern browsers such as Chrome, '
+                            'Safari and Firefox. Nothing is installed on your phone or computer, '
+                            'so your storage stays free and there are no updates to manage.'),
+                           ('p',
+                            'Can I play on my phone? Absolutely. The games are designed '
+                            'phone-first in a vertical, app-like format with touch controls, and '
+                            'they also work on tablets and desktop computers. A stable internet '
+                            'connection is all you need to load a game and start playing.'),
+                           ('p',
+                            'Is my progress saved? Yes, your progress is saved in your browser on '
+                            'the device you play on, so you can close the tab and continue later. '
+                            'Keep in mind that clearing your browser data or switching to a '
+                            'different device or browser means starting with fresh saved progress '
+                            'there.')]},
+           'ar': {'title': 'أفضل الألعاب المجانية على الإنترنت للعب في متصفحك في 2026',
+                  'excerpt': 'بدون تحميل وبدون تسجيل وبدون انتظار: أنواع ألعاب المتصفح التي تستحق '
+                             'وقتك في 2026، ومن أين تبدأ اللعب مجانًا الآن.',
+                  'seo_title': 'أفضل ألعاب أونلاين مجانية 2026 بدون تحميل | GoPlayNova',
+                  'seo_desc': 'العب أفضل ألعاب أونلاين مجانية في 2026 داخل متصفحك: مطابقة وألغاز '
+                              'وسباقات وألعاب ورق وخمول، بدون تحميل أو تسجيل، على الهاتف والحاسوب '
+                              'مجانًا.',
+                  'body': [('p',
+                            'تتشارك أفضل ألعاب أونلاين مجانية في عام 2026 وعدًا واحدًا بسيطًا: '
+                            'تضغط زر اللعب فتجد نفسك داخل اللعبة فورًا، دون تحميل ودون تثبيت ودون '
+                            'حساب ودون انتظار طويل. فتقنية HTML5 الحديثة تعمل بسلاسة داخل متصفحات '
+                            'كروم وسفاري وفايرفوكس على الهاتف أو الجهاز اللوحي أو الحاسوب، بحيث '
+                            'تتحول خمس دقائق فراغ إلى مستوى ألغاز كامل أو سباق سريع أو جولة آركيد '
+                            'مشوقة. يأخذك هذا الدليل في جولة عبر الأنواع التي تستحق وقتك، ويساعدك '
+                            'على اختيار اللعبة المناسبة لمزاجك وجهازك والوقت المتاح لديك.'),
+                           ('h2', 'لماذا أصبحت الألعاب المجانية في المتصفح بهذه الشعبية؟'),
+                           ('p',
+                            'لقد تجاوزت ألعاب المتصفح بكثير كونها وسيلة ترفيه بسيطة، فألعاب اليوم '
+                            'تقدم رسومات غنية وموسيقى ومؤثرات صوتية وتقدمًا محفوظًا ومستويات مصممة '
+                            'للاستراحات القصيرة والجلسات الطويلة معًا. ولأن كل شيء يعمل داخل '
+                            'المتصفح، تبقى مساحة جهازك حرة ولا تقلق من تحديثات تملأ هاتفك. في '
+                            'GoPlayNova يمكنك استكشاف 30 لعبة بخمس لغات، والبدء فورًا دون تسجيل، '
+                            'ثم العودة لاحقًا لتجد تقدمك محفوظًا في متصفحك. إنها تجربة لعب أزيلت '
+                            'منها كل العوائق.'),
+                           ('h2', 'ألعاب المطابقة الثلاثية والألغاز: المفضلة دائمًا'),
+                           ('p',
+                            'تبقى ألعاب الألغاز عماد الألعاب المجانية على الإنترنت لأنها تناسب كل '
+                            'الأوقات: مستوى واحد في الحافلة، وعشرة مستويات على الأريكة. ففي '
+                            '{game:jewel-quest|Jewel Quest} تبادل الجواهر المتلألئة عبر 100 مستوى '
+                            'في المعبد، وتصنع سلاسل متتالية لإنجاز الأهداف قبل نفاد الحركات. أما '
+                            '{game:bubble-pop-kingdom|Bubble Pop Kingdom} فتحوّل التصويب ومطابقة '
+                            'الألوان إلى 120 مستوى من متعة فرقعة الفقاعات. إن كنت تحب المطابقات '
+                            'المرضية والاستراتيجية الهادئة، فابدأ من {cat:match-3|ألعاب المطابقة '
+                            'الثلاثية} ثم تجول في {cat:puzzle|قسم الألغاز} على مهل.'),
+                           ('p',
+                            'ألعاب الفرز والترتيب هي الموجة الأحدث في هذا النوع. ففي '
+                            '{game:fruit-sort|Fruit Sort} تنظّم فواكه ملونة بالمنطق والصبر، بينما '
+                            'تحوّل {game:screw-sort-master|Screw Sort Master} فك البراغي بالترتيب '
+                            'الصحيح إلى تحدٍّ آسِر على نحو مفاجئ. وإن كنت تفضّل بناء خطوط مرتبة، '
+                            'فإن {game:block-nova|Block Nova} تكافئ التموضع الدقيق، وتتيح لك '
+                            '{game:fruit-merge|Fruit Merge} إسقاط الفواكه ودمجها لتصبح أكبر فأكبر. '
+                            'هذه الألعاب تُتعلم في ثوانٍ، لكن إتقانها يحتاج إلى تفكير حقيقي.'),
+                           ('h2', 'الآركيد والعدّاؤون وألعاب الساحات لأدرينالين سريع'),
+                           ('p',
+                            'حين تريد الأكشن بدل الاسترخاء، تمنحك {cat:arcade|ألعاب الآركيد} إثارة '
+                            'فورية. ففي {game:subway-sprint|Subway Sprint} تنطلق على السكك '
+                            'متفاديًا القطارات وقافزًا فوق الحواجز بينما تتزايد السرعة باستمرار. '
+                            'وتحوّل {game:knife-master|Knife Master} نقرة واحدة موقوتة بدقة إلى '
+                            'توتر خالص، بينما تختبر {game:arrow-escape|Arrow Escape} قدرتك على '
+                            'إخلاء اللوحة دون أي حركة خاطئة. هذه هي الألعاب التي يفتحها الناس من '
+                            'أجل جولة واحدة فقط، ثم يبقون عشرين جولة.'),
+                           ('p',
+                            'تضيف ألعاب الساحات والبقاء منافسين إلى الإثارة. ففي '
+                            '{game:snake-arena|Snake Arena} تدخل ساحة متوهجة ضد ثعابين أخرى، حيث '
+                            'يجعلك النمو أطول لكنه يجعلك أيضًا هدفًا أكبر. أما '
+                            '{game:territory-io-arena|Territory.io Arena} فتقوم على الاستيلاء على '
+                            'الأرض وقطع الطريق على الخصوم، بينما تتحداك '
+                            '{game:monster-survivors|Monster Survivors} أن تصمد أمام موجات من '
+                            'الوحوش. الجولات القصيرة والأهداف الواضحة وإعادة البدء الفورية تجعل '
+                            'هذه العائلة مثالية حين تريد الطاقة لا الهدوء.'),
+                           ('h2', 'ألعاب الورق والماهجونغ: كلاسيكيات خالدة بحلة جديدة'),
+                           ('p',
+                            'بعض الألعاب لا تشيخ أبدًا. فتقدم {game:solitaire-royal|Solitaire '
+                            'Royal} لعبة الورق الكلاسيكية في متصفحك بمظهر ملكي أنيق، مثالي '
+                            'لاستراحة قهوة هادئة. وتجمع {game:mahjong-garden|Mahjong Garden} بين '
+                            'مطابقة البلاطات وأجواء حديقة هادئة، مكافئةً الملاحظة والتخطيط وأنت '
+                            'تُخلي كل لوحة. استكشف المزيد في قسمي {cat:cards|ألعاب الورق} '
+                            'و{cat:mahjong|ألعاب الماهجونغ}. هذه الكلاسيكيات يسهل العودة إليها '
+                            'يوميًا، وكل لوحة مكتملة تمنح إحساسًا صغيرًا ومرضيًا بأن النظام قد '
+                            'عاد.'),
+                           ('h2', 'ألعاب السباقات والرياضة للسرعة والمهارة'),
+                           ('p',
+                            'عشاق السرعة مخدومون جيدًا أيضًا. ففي {game:traffic-racer|Traffic '
+                            'Racer} تقود وسط حركة مرور سريعة على الطريق السريع حيث تصنع التجاوزات '
+                            'القريبة المجد، بينما تمزج {game:hill-climb-nova|Hill Climb Nova} '
+                            'القيادة بالفيزياء فوق تلال شديدة الانحدار ووعرة. أما '
+                            '{game:parking-master|Parking Master} فتهدئ الإيقاع وتختبر الدقة بدلًا '
+                            'من ذلك. وفي الجانب الرياضي، تحوّل {game:basketball-duel|Basketball '
+                            'Duel} و{game:penalty-kings|Penalty Kings} التسديد وركلات الجزاء إلى '
+                            'إثارة سريعة وجهًا لوجه. تصفح مجموعتي {cat:racing|السباقات} '
+                            'و{cat:sports|الرياضة} كاملتين لتجد إيقاعك.'),
+                           ('h2', 'ألعاب الخمول والإمبراطوريات التي تلعب أثناء غيابك'),
+                           ('p',
+                            'قلبت ألعاب الخمول المعادلة: تستمر إمبراطوريتك في الكسب حتى بعد إغلاق '
+                            'الصفحة. ففي {game:capybara-tycoon|Capybara Tycoon} تنقر كابيبارا مرحة '
+                            'وتبني مدينتها بمولدات البطيخ، ثم تعود لاحقًا لتجمع أرباح الغياب. '
+                            'وتتيح لك {game:burger-empire|Burger Empire} تنمية مشروع وجبات سريعة '
+                            'منضدة بعد منضدة، بينما تحوّل {game:monkey-mart-tycoon|Monkey Mart '
+                            'Tycoon} متجرًا صغيرًا في الغابة إلى سوق مزدحم. إنها ألعاب رفقة '
+                            'مثالية: تقدم ثابت، ودون أي ضغط، ومفاجأة سارة تنتظرك كلما عدت.'),
+                           ('h2', 'ألعاب الموضة والتلوين والأشياء المخفية للاسترخاء'),
+                           ('p',
+                            'ليست كل جلسة مطاردة للنقاط. ففي {game:fashion-studio|Fashion Studio} '
+                            'تنسّق الأزياء وتعبّر عن ذوقك، بينما تقدم '
+                            '{game:coloring-book-studio|Coloring Book Studio} تلوينًا هادئًا '
+                            'وإبداعيًا دون ورق أو أقلام. تفضّل الغموض؟ تخفي '
+                            '{game:hidden-treasure|Hidden Treasure} أشياء في مشاهد غنية لتجدها '
+                            'العيون الحادة، وتتحداك {game:escape-room-mysteries|Escape Room '
+                            'Mysteries} أن تحل الأدلة وتفتح طريق خروجك. استكشف {cat:girls|ألعاب '
+                            'البنات} و{cat:hidden-object|ألعاب الأشياء المخفية} لمزيد من الخيارات '
+                            'المريحة.'),
+                           ('h2', 'ألعاب الاستراتيجية والدفاع والكلمات للمفكرين'),
+                           ('p',
+                            'إن كنت تستمتع بالتخطيط لعدة حركات مقدمًا، فإن ألعاب الاستراتيجية '
+                            'تكافئ صبرك. ففي {game:tower-defense-kingdom|Tower Defense Kingdom} '
+                            'تضع الدفاعات بحكمة وتصمد في وجه الأعداء المتقدمين. وتحوّل '
+                            '{game:word-quest|Word Quest} المفردات إلى مغامرة، إذ تصل الحروف لتكشف '
+                            'الكلمات المخفية مستوى بعد مستوى. وتضيف ألعاب موسمية مثل '
+                            '{game:santa-gift-rescue|Santa Gift Rescue} تنوعًا على مدار السنة. زر '
+                            'قسمي {cat:strategy|ألعاب الاستراتيجية} و{cat:word|ألعاب الكلمات} '
+                            'لتمرّن عقلك وأنت تلعب.'),
+                           ('h2', 'كيف تختار اللعبة المناسبة للحظتك؟'),
+                           ('p',
+                            'ابدأ من مزاجك ووقتك. لديك دقيقتان؟ جولة آركيد أو ركلات جزاء تناسبك '
+                            'تمامًا. لديك ربع ساعة هادئ؟ لوحة ماهجونغ أو لعبة سوليتير أو بضعة '
+                            'مستويات مطابقة سترضيك دون استعجال. تريد شيئًا ينمو عبر الأيام؟ اختر '
+                            'لعبة خمول وإمبراطورية. تريد منافسة أفضل نتيجة حققتها؟ ساحات الثعابين '
+                            'والأراضي صُنعت لذلك. وإن كنت مترددًا، فإن {articles|مقالاتنا وأدلتنا} '
+                            'تشرح كل نوع بعمق أكبر قبل أن تلتزم بلعبة.'),
+                           ('h2', 'اللعب على الهاتف مقابل اللعب على الحاسوب'),
+                           ('p',
+                            'صُممت ألعاب GoPlayNova للهاتف أولًا، بصيغة عمودية تملأ شاشتك '
+                            'كالتطبيقات، مع أزرار لمس كبيرة وصفحة لعب نظيفة خالية من التشتيت، ما '
+                            'يجعلها مثالية للعب بيد واحدة في أي مكان. وعلى الحاسوب، تفتح الألعاب '
+                            'نفسها في متصفحك بتحكم بالفأرة ولوحة المفاتيح ورؤية أكبر للوحة. ولأن '
+                            'التقدم يُحفظ في المتصفح، يمكنك الاستمتاع بلعبة أينما كنت؛ فقط تذكّر '
+                            'أن كل جهاز ومتصفح يحتفظ بتقدمه المحفوظ الخاص به.'),
+                           ('h2', 'بدون تحميل وبدون تسجيل: فوائد الأمان والراحة'),
+                           ('p',
+                            'يزيل اللعب في المتصفح أخطر خطوات اللعب. فلا توجد ملفات تثبيت مجهولة '
+                            'لتحميلها، ولا ملفات تطلب أذونات، ولا حساب أو كلمة مرور تنشئها '
+                            'وتتذكرها. ببساطة تفتح موقعًا موثوقًا وتختار لعبة وتلعب. وتبقى مساحتك '
+                            'حرة لصورك والتطبيقات التي تحتاجها فعلًا، ولا شيء لإلغاء تثبيته '
+                            'لاحقًا. وبالنسبة إلى العائلات وحواسيب المدارس أو العمل حيث لا يُسمح '
+                            'بتثبيت البرامج، غالبًا ما تكون الألعاب المجانية على الإنترنت الخيار '
+                            'العملي الوحيد، ولحسن الحظ هي أيضًا من الأكثر متعة.'),
+                           ('h2', 'نصائح للاستفادة القصوى من كل جلسة'),
+                           ('p',
+                            'بعض العادات تجعل أي لعبة أكثر مكافأة. العب بملء الشاشة لانغماس كامل '
+                            'ونقرات خاطئة أقل. وشغّل الصوت حين تستطيع، لأن الموسيقى والمؤثرات جزء '
+                            'من التصميم. وفي ألعاب الألغاز، ابحث عن الحركات التي تصنع سلاسل '
+                            'متتالية بدل مطابقة أول زوج تراه، واحتفظ بالمعززات للمستويات الصعبة '
+                            'حقًا. وفي ألعاب الخمول، عد بانتظام لإعادة استثمار الأرباح. وأخيرًا، '
+                            'احفظ ألعابك المفضلة وجرّب قسمًا جديدًا كل أسبوع؛ فالتنوع أسهل طريقة '
+                            'للحفاظ على متعة اللعب المجاني متجددة.'),
+                           ('h2', 'أسئلة شائعة عن الألعاب المجانية على الإنترنت'),
+                           ('p',
+                            'هل الألعاب المجانية على الإنترنت مجانية فعلًا؟ في GoPlayNova، نعم. '
+                            'يمكن لعب كل لعبة في متصفحك دون دفع ودون إنشاء حساب. تختار عنوانًا '
+                            'وتضغط زر اللعب وتبدأ فورًا، سواء فضّلت الألغاز أو السباقات أو الورق '
+                            'أو ألعاب الخمول.'),
+                           ('p',
+                            'هل أحتاج إلى تحميل أو تثبيت أي شيء؟ لا. تستخدم الألعاب تقنية HTML5 '
+                            'وتعمل مباشرة داخل المتصفحات الحديثة مثل كروم وسفاري وفايرفوكس. لا '
+                            'يُثبّت أي شيء على هاتفك أو حاسوبك، فتبقى مساحتك حرة ولا توجد تحديثات '
+                            'تديرها.'),
+                           ('p',
+                            'هل يمكنني اللعب على هاتفي؟ بالتأكيد. صُممت الألعاب للهاتف أولًا بصيغة '
+                            'عمودية تشبه التطبيقات مع تحكم باللمس، وتعمل أيضًا على الأجهزة اللوحية '
+                            'وحواسيب المكتب. كل ما تحتاجه اتصال ثابت بالإنترنت لتحميل اللعبة وبدء '
+                            'اللعب.'),
+                           ('p',
+                            'هل يُحفظ تقدمي؟ نعم، يُحفظ تقدمك في متصفحك على الجهاز الذي تلعب عليه، '
+                            'فيمكنك إغلاق الصفحة والمتابعة لاحقًا. لكن انتبه: مسح بيانات المتصفح '
+                            'أو الانتقال إلى جهاز أو متصفح مختلف يعني البدء هناك بتقدم محفوظ '
+                            'جديد.')]},
+           'fr': {'title': 'Les meilleurs jeux gratuits en ligne à jouer dans le navigateur en '
+                           '2026',
+                  'excerpt': 'Sans téléchargement, sans inscription, sans attente : les genres de '
+                             'jeux par navigateur qui valent le détour en 2026, et par où '
+                             'commencer gratuitement.',
+                  'seo_title': 'Meilleurs jeux en ligne gratuits 2026 | GoPlayNova',
+                  'seo_desc': 'Jouez aux meilleurs jeux en ligne gratuits de 2026 dans votre '
+                              'navigateur : match-3, arcade, course et cartes. Sans téléchargement '
+                              'ni inscription.',
+                  'body': [('p',
+                            'Les meilleurs jeux en ligne gratuits de 2026 partagent une promesse '
+                            'simple : vous appuyez sur Jouer et vous êtes déjà dans la partie. '
+                            'Aucun téléchargement, aucune installation, aucun compte et aucune '
+                            'longue attente. La technologie HTML5 moderne fonctionne parfaitement '
+                            'dans Chrome, Safari ou Firefox, sur téléphone, tablette ou ordinateur '
+                            ': cinq minutes de libre deviennent un niveau de puzzle complet, une '
+                            "course rapide ou une partie d'arcade pleine de tension."),
+                           ('h2',
+                            'Pourquoi les jeux gratuits dans le navigateur sont si populaires'),
+                           ('p',
+                            'Les jeux par navigateur ont largement dépassé le stade du simple '
+                            "passe-temps. Les titres d'aujourd'hui offrent des graphismes riches, "
+                            'de la musique et des effets sonores, une progression sauvegardée et '
+                            'des niveaux pensés aussi bien pour les petites pauses que pour les '
+                            'longues sessions. Comme tout fonctionne dans le navigateur, votre '
+                            'stockage reste libre et aucune mise à jour ne remplit votre '
+                            'téléphone. Sur GoPlayNova, explorez 30 jeux en cinq langues, '
+                            'commencez instantanément sans inscription, puis revenez plus tard '
+                            'retrouver votre progression sauvegardée dans le navigateur.'),
+                           ('h2', 'Match-3 et puzzle : les favoris éternels'),
+                           ('p',
+                            'Les jeux de puzzle restent le pilier du jeu gratuit en ligne car ils '
+                            "s'adaptent à tous les emplois du temps : un niveau dans le bus, dix "
+                            'sur le canapé. Dans {game:jewel-quest|Jewel Quest}, échangez des '
+                            'gemmes étincelantes sur 100 niveaux de temple et enchaînez les combos '
+                            'pour atteindre vos objectifs avant la fin des coups. '
+                            '{game:bubble-pop-kingdom|Bubble Pop Kingdom} transforme la visée et '
+                            "les couleurs en 120 niveaux d'éclatement de bulles. Commencez par nos "
+                            '{cat:match-3|jeux de match-3}, puis explorez la {cat:puzzle|catégorie '
+                            'puzzle} à votre rythme.'),
+                           ('p',
+                            "Les jeux de tri et d'empilement sont la nouvelle vague du genre. "
+                            "{game:fruit-sort|Fruit Sort} vous demande d'organiser des fruits "
+                            'colorés avec logique et patience, tandis que '
+                            '{game:screw-sort-master|Screw Sort Master} transforme le dévissage '
+                            'dans le bon ordre en défi étonnamment captivant. Vous préférez '
+                            'construire des lignes nettes ? {game:block-nova|Block Nova} '
+                            'récompense les placements précis, et {game:fruit-merge|Fruit Merge} '
+                            'vous laisse fusionner des fruits de plus en plus gros.'),
+                           ('h2', "Arcade, runners et .io pour l'adrénaline rapide"),
+                           ('p',
+                            "Quand vous voulez de l'action plutôt que de la détente, les "
+                            "{cat:arcade|jeux d'arcade} offrent des sensations immédiates. Dans "
+                            '{game:subway-sprint|Subway Sprint}, vous foncez sur les voies en '
+                            'évitant les trains et en sautant les barrières pendant que la vitesse '
+                            'augmente. {game:knife-master|Knife Master} transforme un seul toucher '
+                            'bien calculé en pure tension, et {game:arrow-escape|Arrow Escape} '
+                            'teste votre capacité à vider le plateau sans un seul faux pas. Ce '
+                            "sont les jeux qu'on ouvre pour une seule partie, puis on en fait "
+                            'vingt.'),
+                           ('p',
+                            "Les jeux d'arène et de survie ajoutent des rivaux à l'excitation. "
+                            '{game:snake-arena|Snake Arena} vous plonge dans une arène lumineuse '
+                            "face à d'autres serpents, où grandir fait aussi de vous une cible "
+                            'plus grosse. {game:territory-io-arena|Territory.io Arena} consiste à '
+                            'conquérir du terrain et à couper la route de vos adversaires, tandis '
+                            'que {game:monster-survivors|Monster Survivors} vous défie de survivre '
+                            'à des vagues de créatures.'),
+                           ('h2', 'Jeux de cartes et mahjong : des classiques intemporels'),
+                           ('p',
+                            'Certains jeux ne vieillissent jamais. {game:solitaire-royal|Solitaire '
+                            'Royal} apporte le célèbre jeu de cartes dans votre navigateur avec '
+                            'une présentation royale soignée, idéale pour une pause café '
+                            'tranquille. {game:mahjong-garden|Mahjong Garden} associe '
+                            "l'appariement de tuiles à un jardin paisible et récompense "
+                            "l'observation et la planification. Explorez davantage nos sections "
+                            '{cat:cards|jeux de cartes} et {cat:mahjong|jeux de mahjong}. Ces '
+                            'classiques se retrouvent facilement chaque jour, et chaque plateau '
+                            "terminé procure un petit sentiment d'ordre rétabli."),
+                           ('h2', "Course et sport pour la vitesse et l'adresse"),
+                           ('p',
+                            'Les amateurs de vitesse sont aussi bien servis. '
+                            '{game:traffic-racer|Traffic Racer} vous place dans une circulation '
+                            'rapide sur autoroute où les dépassements serrés font la gloire, '
+                            'tandis que {game:hill-climb-nova|Hill Climb Nova} mêle conduite et '
+                            'physique sur des collines raides et cahoteuses. '
+                            '{game:parking-master|Parking Master} ralentit le rythme et teste '
+                            'plutôt la précision. Côté sport, {game:basketball-duel|Basketball '
+                            'Duel} et {game:penalty-kings|Penalty Kings} transforment tirs et '
+                            'penalties en duels rapides. Parcourez nos collections '
+                            '{cat:racing|course} et {cat:sports|sport} pour trouver votre rythme.'),
+                           ('h2', 'Idle et tycoon qui jouent pendant votre absence'),
+                           ('p',
+                            'Les jeux idle ont renversé la formule : votre empire continue de '
+                            'gagner même onglet fermé. Dans {game:capybara-tycoon|Capybara '
+                            'Tycoon}, touchez un capybara joyeux, bâtissez sa ville avec des '
+                            'générateurs de melons, puis revenez récolter vos gains hors ligne. '
+                            '{game:burger-empire|Burger Empire} vous laisse développer un '
+                            'fast-food comptoir après comptoir, et {game:monkey-mart-tycoon|Monkey '
+                            'Mart Tycoon} transforme une petite boutique de jungle en marché '
+                            'animé.'),
+                           ('h2', 'Mode, coloriage et objets cachés pour se détendre'),
+                           ('p',
+                            'Toutes les sessions ne sont pas une chasse au score. Dans '
+                            '{game:fashion-studio|Fashion Studio}, composez des tenues et exprimez '
+                            'votre goût, tandis que {game:coloring-book-studio|Coloring Book '
+                            'Studio} propose un coloriage calme et créatif sans papier ni crayons. '
+                            'Vous préférez le mystère ? {game:hidden-treasure|Hidden Treasure} '
+                            'cache des objets dans des scènes riches pour les yeux affûtés, et '
+                            '{game:escape-room-mysteries|Escape Room Mysteries} vous défie de '
+                            'résoudre des indices pour vous échapper. Explorez les {cat:girls|jeux '
+                            "pour filles} et les {cat:hidden-object|jeux d'objets cachés} pour "
+                            "d'autres choix relaxants."),
+                           ('h2', 'Stratégie, défense de tours et jeux de mots pour réfléchir'),
+                           ('p',
+                            "Si vous aimez planifier plusieurs coups à l'avance, les jeux de "
+                            'stratégie récompensent votre patience. '
+                            '{game:tower-defense-kingdom|Tower Defense Kingdom} vous demande de '
+                            'placer vos défenses avec sagesse et de tenir la ligne face aux '
+                            'ennemis. {game:word-quest|Word Quest} transforme le vocabulaire en '
+                            'aventure : reliez les lettres pour révéler les mots cachés, niveau '
+                            'après niveau. Des jeux saisonniers comme '
+                            '{game:santa-gift-rescue|Santa Gift Rescue} ajoutent de la variété '
+                            "toute l'année. Visitez nos {cat:strategy|jeux de stratégie} et "
+                            '{cat:word|jeux de mots} pour entraîner votre esprit en jouant.'),
+                           ('h2', 'Comment choisir le bon jeu pour votre moment'),
+                           ('p',
+                            'Partez de votre humeur et de votre temps. Deux minutes devant vous ? '
+                            "Une partie d'arcade ou une séance de penalties convient parfaitement. "
+                            "Un quart d'heure tranquille ? Un plateau de mahjong, un solitaire ou "
+                            'quelques niveaux de match-3 vous satisferont sans vous presser. Envie '
+                            "d'un jeu qui grandit au fil des jours ? Choisissez un idle tycoon. "
+                            'Envie de battre votre meilleur score ? Les arènes de serpents et de '
+                            'territoire sont faites pour cela. Et en cas de doute, nos '
+                            '{articles|articles et guides} expliquent chaque genre plus en '
+                            'profondeur.'),
+                           ('h2', 'Jouer sur téléphone ou sur ordinateur'),
+                           ('p',
+                            "Les jeux GoPlayNova sont conçus d'abord pour le téléphone, dans un "
+                            "format vertical qui remplit l'écran comme une application, avec de "
+                            'grandes commandes tactiles et une page de jeu épurée. Ils sont donc '
+                            "idéaux pour jouer d'une main, partout. Sur ordinateur, les mêmes jeux "
+                            "s'ouvrent dans le navigateur avec la souris et le clavier et une vue "
+                            'plus large du plateau. La progression étant sauvegardée dans le '
+                            'navigateur, vous pouvez jouer où que vous soyez ; rappelez-vous '
+                            'simplement que chaque appareil et chaque navigateur conserve sa '
+                            'propre progression.'),
+                           ('h2', 'Sans téléchargement ni inscription : sécurité et simplicité'),
+                           ('p',
+                            'Jouer dans le navigateur supprime les étapes les plus risquées du jeu '
+                            'vidéo. Aucun installateur inconnu à télécharger, aucun fichier '
+                            'demandant des autorisations, aucun compte ni mot de passe à créer et '
+                            'à retenir. Vous ouvrez simplement un site de confiance, choisissez un '
+                            'jeu et jouez. Votre stockage reste libre pour vos photos et les '
+                            "applications qui en ont vraiment besoin, et il n'y a rien à "
+                            'désinstaller ensuite.'),
+                           ('h2', 'Conseils pour profiter davantage de chaque session'),
+                           ('p',
+                            "Quelques habitudes rendent n'importe quel jeu plus gratifiant. Jouez "
+                            'en plein écran pour une immersion totale et moins de touchers '
+                            'accidentels. Activez le son quand vous le pouvez, car la musique et '
+                            'les effets font partie du design. Dans les puzzles, cherchez les '
+                            'coups qui créent des combos plutôt que la première paire venue, et '
+                            'gardez les bonus pour les niveaux vraiment difficiles. Dans les jeux '
+                            'idle, revenez régulièrement réinvestir vos gains.'),
+                           ('h2', 'Questions fréquentes sur les jeux gratuits en ligne'),
+                           ('p',
+                            'Les jeux gratuits en ligne sont-ils vraiment gratuits ? Sur '
+                            'GoPlayNova, oui. Chaque jeu se joue dans votre navigateur sans payer '
+                            'et sans créer de compte. Choisissez un titre, appuyez sur Jouer et '
+                            'commencez immédiatement, que vous préfériez les puzzles, la course, '
+                            'les cartes ou les idle tycoons.'),
+                           ('p',
+                            'Dois-je télécharger ou installer quelque chose ? Non. Les jeux '
+                            'utilisent la technologie HTML5 et fonctionnent directement dans les '
+                            "navigateurs modernes comme Chrome, Safari et Firefox. Rien n'est "
+                            'installé sur votre téléphone ou votre ordinateur : votre stockage '
+                            "reste libre et il n'y a aucune mise à jour à gérer."),
+                           ('p',
+                            'Puis-je jouer sur mon téléphone ? Absolument. Les jeux sont conçus '
+                            "d'abord pour le téléphone, dans un format vertical semblable à une "
+                            'application avec commandes tactiles, et ils fonctionnent aussi sur '
+                            'tablette et ordinateur. Une connexion internet stable suffit pour '
+                            'charger un jeu et commencer à jouer.'),
+                           ('p',
+                            'Ma progression est-elle sauvegardée ? Oui, elle est sauvegardée dans '
+                            "votre navigateur, sur l'appareil où vous jouez : vous pouvez fermer "
+                            "l'onglet et continuer plus tard. Gardez à l'esprit qu'effacer les "
+                            "données du navigateur ou changer d'appareil ou de navigateur signifie "
+                            'repartir avec une progression fraîche à cet endroit.')]},
+           'es': {'title': 'Los mejores juegos gratis online para jugar en tu navegador en 2026',
+                  'excerpt': 'Sin descargas, sin registro y sin esperas: los géneros de juegos de '
+                             'navegador que merecen tu tiempo en 2026 y por dónde empezar a jugar '
+                             'gratis.',
+                  'seo_title': 'Mejores juegos gratis online 2026 | GoPlayNova',
+                  'seo_desc': 'Juega a los mejores juegos gratis online de 2026 en tu navegador: '
+                              'match-3, arcade, carreras y cartas. Sin descargar ni registrarte, '
+                              'en móvil o PC.',
+                  'body': [('p',
+                            'Los mejores juegos gratis online de 2026 comparten una promesa '
+                            'sencilla: pulsas Jugar y ya estás dentro de la partida. Sin '
+                            'descargas, sin instalación, sin cuenta y sin largas esperas. La '
+                            'tecnología HTML5 moderna funciona perfectamente en Chrome, Safari o '
+                            'Firefox, en el móvil, la tableta o el ordenador, así que cinco '
+                            'minutos libres se convierten en un nivel de puzle completo, una '
+                            'carrera rápida o una partida arcade llena de tensión.'),
+                           ('h2', 'Por qué los juegos gratis en el navegador son tan populares'),
+                           ('p',
+                            'Los juegos de navegador han superado con creces el simple pasatiempo. '
+                            'Los títulos actuales ofrecen gráficos ricos, música y efectos de '
+                            'sonido, progreso guardado y niveles pensados tanto para pausas cortas '
+                            'como para sesiones largas. Como todo funciona en el navegador, tu '
+                            'almacenamiento queda libre y ninguna actualización llena tu móvil. En '
+                            'GoPlayNova puedes explorar 30 juegos en cinco idiomas, empezar al '
+                            'instante sin registrarte y volver más tarde para encontrar tu '
+                            'progreso guardado en el navegador. Es jugar sin fricción.'),
+                           ('h2', 'Match-3 y puzles: los favoritos de siempre'),
+                           ('p',
+                            'Los puzles siguen siendo la base de los juegos gratis online porque '
+                            'encajan en cualquier horario: un nivel en el autobús, diez en el '
+                            'sofá. En {game:jewel-quest|Jewel Quest} intercambias gemas brillantes '
+                            'en 100 niveles de templo y encadenas combos para cumplir los '
+                            'objetivos antes de quedarte sin movimientos. '
+                            '{game:bubble-pop-kingdom|Bubble Pop Kingdom} convierte la puntería y '
+                            'los colores en 120 niveles de burbujas. Empieza por nuestros '
+                            '{cat:match-3|juegos match-3} y recorre la {cat:puzzle|categoría de '
+                            'puzles} a tu ritmo.'),
+                           ('p',
+                            'Los juegos de ordenar y apilar son la nueva ola del género. '
+                            '{game:fruit-sort|Fruit Sort} te pide organizar frutas de colores con '
+                            'lógica y paciencia, mientras {game:screw-sort-master|Screw Sort '
+                            'Master} convierte quitar tornillos en el orden correcto en un reto '
+                            'sorprendentemente absorbente. ¿Prefieres construir líneas ordenadas? '
+                            '{game:block-nova|Block Nova} premia la colocación precisa, y '
+                            '{game:fruit-merge|Fruit Merge} te deja fusionar frutas cada vez más '
+                            'grandes.'),
+                           ('h2', 'Arcade, runners y .io para adrenalina rápida'),
+                           ('p',
+                            'Cuando buscas acción en lugar de relax, los {cat:arcade|juegos '
+                            'arcade} ofrecen emociones inmediatas. En {game:subway-sprint|Subway '
+                            'Sprint} corres por las vías esquivando trenes y saltando barreras '
+                            'mientras la velocidad no deja de subir. {game:knife-master|Knife '
+                            'Master} convierte un solo toque bien calculado en pura tensión, y '
+                            '{game:arrow-escape|Arrow Escape} pone a prueba tu capacidad de '
+                            'despejar el tablero sin un solo error. Son los juegos que abres para '
+                            'una partida… y te quedas veinte.'),
+                           ('p',
+                            'Los juegos de arena y supervivencia añaden rivales a la emoción. '
+                            '{game:snake-arena|Snake Arena} te lanza a una arena brillante contra '
+                            'otras serpientes, donde crecer también te convierte en un blanco '
+                            'mayor. {game:territory-io-arena|Territory.io Arena} consiste en '
+                            'conquistar terreno y cortar el paso a tus oponentes, mientras '
+                            '{game:monster-survivors|Monster Survivors} te desafía a resistir '
+                            'oleadas de criaturas.'),
+                           ('h2', 'Juegos de cartas y mahjong: clásicos eternos'),
+                           ('p',
+                            'Algunos juegos nunca envejecen. {game:solitaire-royal|Solitaire '
+                            'Royal} trae el clásico juego de cartas a tu navegador con una '
+                            'presentación real cuidada, ideal para una pausa tranquila con café. '
+                            '{game:mahjong-garden|Mahjong Garden} combina emparejar fichas con un '
+                            'jardín apacible y premia la observación y la planificación. Explora '
+                            'más en nuestras secciones de {cat:cards|juegos de cartas} y '
+                            '{cat:mahjong|juegos de mahjong}. Estos clásicos se retoman con '
+                            'facilidad cada día, y cada tablero completado da una pequeña y '
+                            'satisfactoria sensación de orden recuperado.'),
+                           ('h2', 'Carreras y deportes para velocidad y habilidad'),
+                           ('p',
+                            'Los amantes de la velocidad también están bien servidos. '
+                            '{game:traffic-racer|Traffic Racer} te pone en tráfico rápido de '
+                            'autopista donde los adelantamientos ajustados dan la gloria, mientras '
+                            '{game:hill-climb-nova|Hill Climb Nova} mezcla conducción y física en '
+                            'colinas empinadas y llenas de baches. {game:parking-master|Parking '
+                            'Master} baja el ritmo y pone a prueba la precisión. En deportes, '
+                            '{game:basketball-duel|Basketball Duel} y {game:penalty-kings|Penalty '
+                            'Kings} convierten tiros y penaltis en duelos rápidos. Recorre '
+                            'nuestras colecciones de {cat:racing|carreras} y {cat:sports|deportes} '
+                            'para encontrar tu ritmo.'),
+                           ('h2', 'Idle y tycoon que juegan mientras no estás'),
+                           ('p',
+                            'Los juegos idle cambiaron la fórmula: tu imperio sigue ganando aunque '
+                            'cierres la pestaña. En {game:capybara-tycoon|Capybara Tycoon} tocas '
+                            'un capibara alegre, construyes su ciudad con generadores de melones y '
+                            'vuelves después a recoger las ganancias sin conexión. '
+                            '{game:burger-empire|Burger Empire} te deja hacer crecer un '
+                            'restaurante de comida rápida mostrador a mostrador, y '
+                            '{game:monkey-mart-tycoon|Monkey Mart Tycoon} convierte una pequeña '
+                            'tienda de la jungla en un mercado bullicioso.'),
+                           ('h2', 'Moda, colorear y objetos ocultos para relajarte'),
+                           ('p',
+                            'No todas las sesiones son una caza de puntos. En '
+                            '{game:fashion-studio|Fashion Studio} creas conjuntos y expresas tu '
+                            'gusto, mientras {game:coloring-book-studio|Coloring Book Studio} '
+                            'ofrece colorear con calma y creatividad sin papel ni lápices. '
+                            '¿Prefieres el misterio? {game:hidden-treasure|Hidden Treasure} '
+                            'esconde objetos en escenas ricas para ojos agudos, y '
+                            '{game:escape-room-mysteries|Escape Room Mysteries} te desafía a '
+                            'resolver pistas para escapar. Explora los {cat:girls|juegos para '
+                            'chicas} y los {cat:hidden-object|juegos de objetos ocultos} para más '
+                            'opciones relajantes.'),
+                           ('h2', 'Estrategia, defensa de torres y palabras para pensar'),
+                           ('p',
+                            'Si te gusta planificar varios movimientos por adelantado, los juegos '
+                            'de estrategia premian tu paciencia. {game:tower-defense-kingdom|Tower '
+                            'Defense Kingdom} te pide colocar defensas con sabiduría y mantener la '
+                            'línea ante los enemigos. {game:word-quest|Word Quest} convierte el '
+                            'vocabulario en aventura: une letras para descubrir palabras ocultas '
+                            'nivel tras nivel. Juegos de temporada como '
+                            '{game:santa-gift-rescue|Santa Gift Rescue} añaden variedad todo el '
+                            'año. Visita nuestros {cat:strategy|juegos de estrategia} y '
+                            '{cat:word|juegos de palabras} para entrenar tu mente mientras '
+                            'juegas.'),
+                           ('h2', 'Cómo elegir el juego adecuado para tu momento'),
+                           ('p',
+                            'Empieza por tu estado de ánimo y tu tiempo. ¿Tienes dos minutos? Una '
+                            'partida arcade o una tanda de penaltis encaja a la perfección. ¿Un '
+                            'cuarto de hora tranquilo? Un tablero de mahjong, un solitario o unos '
+                            'niveles match-3 te satisfarán sin prisas. ¿Quieres algo que crezca '
+                            'con los días? Elige un idle tycoon. ¿Quieres superar tu mejor marca? '
+                            'Las arenas de serpientes y territorio están hechas para eso. Y si '
+                            'dudas, nuestros {articles|artículos y guías} explican cada género con '
+                            'más profundidad.'),
+                           ('h2', 'Jugar en el móvil frente a jugar en el ordenador'),
+                           ('p',
+                            'Los juegos de GoPlayNova están diseñados primero para el móvil, en '
+                            'formato vertical que llena la pantalla como una app, con controles '
+                            'táctiles grandes y una página de juego limpia. Eso los hace ideales '
+                            'para jugar con una mano en cualquier parte. En el ordenador, los '
+                            'mismos juegos se abren en el navegador con ratón y teclado y una '
+                            'vista más amplia del tablero. Como el progreso se guarda en el '
+                            'navegador, puedes jugar donde estés; solo recuerda que cada '
+                            'dispositivo y navegador conserva su propio progreso guardado.'),
+                           ('h2', 'Sin descargar ni registrarte: seguridad y comodidad'),
+                           ('p',
+                            'Jugar en el navegador elimina los pasos más arriesgados del juego. No '
+                            'hay instaladores desconocidos que descargar, ni archivos que pidan '
+                            'permisos, ni cuenta o contraseña que crear y recordar. Simplemente '
+                            'abres un sitio de confianza, eliges un juego y juegas. Tu '
+                            'almacenamiento queda libre para tus fotos y las apps que de verdad lo '
+                            'necesitan, y no hay nada que desinstalar después.'),
+                           ('h2', 'Consejos para sacar más de cada sesión'),
+                           ('p',
+                            'Algunos hábitos hacen cualquier juego más gratificante. Juega a '
+                            'pantalla completa para una inmersión total y menos toques '
+                            'accidentales. Activa el sonido cuando puedas, porque la música y los '
+                            'efectos forman parte del diseño. En los puzles, busca movimientos que '
+                            'creen combos en lugar de emparejar la primera pareja que veas, y '
+                            'guarda los potenciadores para los niveles realmente difíciles. En los '
+                            'juegos idle, vuelve con regularidad para reinvertir las ganancias.'),
+                           ('h2', 'Preguntas frecuentes sobre juegos gratis online'),
+                           ('p',
+                            '¿Los juegos gratis online son realmente gratis? En GoPlayNova, sí. '
+                            'Cada juego se puede jugar en tu navegador sin pagar y sin crear una '
+                            'cuenta. Eliges un título, pulsas Jugar y empiezas al instante, '
+                            'prefieras puzles, carreras, cartas o idle tycoons.'),
+                           ('p',
+                            '¿Necesito descargar o instalar algo? No. Los juegos usan tecnología '
+                            'HTML5 y funcionan directamente en navegadores modernos como Chrome, '
+                            'Safari y Firefox. No se instala nada en tu móvil u ordenador, así que '
+                            'tu almacenamiento queda libre y no hay actualizaciones que '
+                            'gestionar.'),
+                           ('p',
+                            '¿Puedo jugar en mi móvil? Por supuesto. Los juegos están diseñados '
+                            'primero para el móvil, en formato vertical tipo app con controles '
+                            'táctiles, y también funcionan en tabletas y ordenadores. Solo '
+                            'necesitas una conexión a internet estable para cargar un juego y '
+                            'empezar a jugar.'),
+                           ('p',
+                            '¿Se guarda mi progreso? Sí, tu progreso se guarda en tu navegador, en '
+                            'el dispositivo donde juegas, así que puedes cerrar la pestaña y '
+                            'continuar más tarde. Ten en cuenta que borrar los datos del navegador '
+                            'o cambiar de dispositivo o navegador significa empezar allí con un '
+                            'progreso nuevo.')]},
+           'pt': {'title': 'Os melhores jogos grátis online para jogar no navegador em 2026',
+                  'excerpt': 'Sem downloads, sem cadastro e sem espera: os gêneros de jogos de '
+                             'navegador que valem o seu tempo em 2026 e por onde começar a jogar '
+                             'grátis.',
+                  'seo_title': 'Melhores jogos grátis online 2026 | GoPlayNova',
+                  'seo_desc': 'Jogue os melhores jogos grátis online de 2026 no navegador: '
+                              'match-3, arcade, corrida e cartas. Sem baixar nem se cadastrar, no '
+                              'celular ou no PC.',
+                  'body': [('p',
+                            'Os melhores jogos grátis online de 2026 compartilham uma promessa '
+                            'simples: você aperta Jogar e já está dentro da partida. Sem download, '
+                            'sem instalação, sem cadastro e sem longas esperas. A tecnologia HTML5 '
+                            'moderna funciona perfeitamente no Chrome, Safari ou Firefox, no '
+                            'celular, tablet ou computador, então cinco minutos livres viram um '
+                            'nível de quebra-cabeça completo, uma corrida rápida ou uma partida '
+                            'arcade cheia de tensão.'),
+                           ('h2', 'Por que os jogos grátis no navegador são tão populares'),
+                           ('p',
+                            'Os jogos de navegador foram muito além de um simples passatempo. Os '
+                            'títulos de hoje oferecem gráficos ricos, música e efeitos sonoros, '
+                            'progresso salvo e níveis pensados tanto para pausas curtas quanto '
+                            'para sessões longas. Como tudo funciona no navegador, seu '
+                            'armazenamento fica livre e nenhuma atualização enche o seu celular. '
+                            'No GoPlayNova, você pode explorar 30 jogos em cinco idiomas, começar '
+                            'na hora sem se cadastrar e voltar depois para encontrar seu progresso '
+                            'salvo no navegador. É jogar sem atrito.'),
+                           ('h2', 'Match-3 e quebra-cabeças: os favoritos de sempre'),
+                           ('p',
+                            'Os quebra-cabeças continuam sendo a base dos jogos grátis online '
+                            'porque cabem em qualquer rotina: um nível no ônibus, dez no sofá. Em '
+                            '{game:jewel-quest|Jewel Quest} você troca gemas brilhantes em 100 '
+                            'níveis de templo e encadeia combos para cumprir os objetivos antes de '
+                            'acabarem os movimentos. {game:bubble-pop-kingdom|Bubble Pop Kingdom} '
+                            'transforma mira e cores em 120 níveis de bolhas. Comece pelos nossos '
+                            '{cat:match-3|jogos match-3} e percorra a {cat:puzzle|categoria de '
+                            'quebra-cabeças} no seu ritmo.'),
+                           ('p',
+                            'Os jogos de organizar e empilhar são a nova onda do gênero. '
+                            '{game:fruit-sort|Fruit Sort} pede que você organize frutas coloridas '
+                            'com lógica e paciência, enquanto {game:screw-sort-master|Screw Sort '
+                            'Master} transforma tirar parafusos na ordem certa em um desafio '
+                            'surpreendentemente viciante. Prefere montar linhas organizadas? '
+                            '{game:block-nova|Block Nova} recompensa o posicionamento preciso, e '
+                            '{game:fruit-merge|Fruit Merge} deixa você fundir frutas cada vez '
+                            'maiores.'),
+                           ('h2', 'Arcade, runners e .io para adrenalina rápida'),
+                           ('p',
+                            'Quando você quer ação em vez de relaxar, os {cat:arcade|jogos arcade} '
+                            'entregam emoção imediata. Em {game:subway-sprint|Subway Sprint} você '
+                            'corre pelos trilhos desviando de trens e pulando barreiras enquanto a '
+                            'velocidade só aumenta. {game:knife-master|Knife Master} transforma um '
+                            'único toque bem calculado em tensão pura, e {game:arrow-escape|Arrow '
+                            'Escape} testa sua capacidade de limpar o tabuleiro sem um único erro. '
+                            'São os jogos que você abre para uma partida… e fica vinte.'),
+                           ('p',
+                            'Os jogos de arena e sobrevivência adicionam rivais à emoção. '
+                            '{game:snake-arena|Snake Arena} joga você numa arena brilhante contra '
+                            'outras cobras, onde crescer também faz de você um alvo maior. '
+                            '{game:territory-io-arena|Territory.io Arena} é sobre conquistar '
+                            'território e cortar o caminho dos oponentes, enquanto '
+                            '{game:monster-survivors|Monster Survivors} desafia você a resistir a '
+                            'ondas de criaturas.'),
+                           ('h2', 'Jogos de cartas e mahjong: clássicos eternos'),
+                           ('p',
+                            'Alguns jogos nunca envelhecem. {game:solitaire-royal|Solitaire Royal} '
+                            'traz o clássico jogo de cartas para o seu navegador com uma '
+                            'apresentação real caprichada, ideal para uma pausa tranquila com '
+                            'café. {game:mahjong-garden|Mahjong Garden} combina pares de peças com '
+                            'um jardim tranquilo e recompensa observação e planejamento. Explore '
+                            'mais nas nossas seções de {cat:cards|jogos de cartas} e '
+                            '{cat:mahjong|jogos de mahjong}. Esses clássicos são fáceis de retomar '
+                            'todos os dias, e cada tabuleiro concluído dá uma pequena e '
+                            'satisfatória sensação de ordem restaurada.'),
+                           ('h2', 'Corrida e esportes para velocidade e habilidade'),
+                           ('p',
+                            'Quem ama velocidade também é bem servido. {game:traffic-racer|Traffic '
+                            'Racer} coloca você no trânsito rápido da rodovia, onde ultrapassagens '
+                            'apertadas rendem a glória, enquanto {game:hill-climb-nova|Hill Climb '
+                            'Nova} mistura direção e física em colinas íngremes e cheias de '
+                            'buracos. {game:parking-master|Parking Master} diminui o ritmo e testa '
+                            'a precisão. Nos esportes, {game:basketball-duel|Basketball Duel} e '
+                            '{game:penalty-kings|Penalty Kings} transformam arremessos e pênaltis '
+                            'em duelos rápidos. Percorra nossas coleções de {cat:racing|corrida} e '
+                            '{cat:sports|esportes} para encontrar o seu ritmo.'),
+                           ('h2', 'Idle e tycoon que jogam enquanto você está fora'),
+                           ('p',
+                            'Os jogos idle mudaram a fórmula: seu império continua ganhando mesmo '
+                            'com a aba fechada. Em {game:capybara-tycoon|Capybara Tycoon} você '
+                            'toca numa capivara alegre, constrói a cidade dela com geradores de '
+                            'melancia e volta depois para coletar os ganhos offline. '
+                            '{game:burger-empire|Burger Empire} deixa você fazer crescer um '
+                            'restaurante de fast-food balcão a balcão, e '
+                            '{game:monkey-mart-tycoon|Monkey Mart Tycoon} transforma uma lojinha '
+                            'na selva em um mercado movimentado.'),
+                           ('h2', 'Moda, colorir e objetos escondidos para relaxar'),
+                           ('p',
+                            'Nem toda sessão é uma caça a pontos. Em {game:fashion-studio|Fashion '
+                            'Studio} você monta looks e expressa seu gosto, enquanto '
+                            '{game:coloring-book-studio|Coloring Book Studio} oferece colorir com '
+                            'calma e criatividade, sem papel nem lápis. Prefere mistério? '
+                            '{game:hidden-treasure|Hidden Treasure} esconde objetos em cenários '
+                            'ricos para olhos atentos, e {game:escape-room-mysteries|Escape Room '
+                            'Mysteries} desafia você a resolver pistas para escapar. Explore os '
+                            '{cat:girls|jogos para meninas} e os {cat:hidden-object|jogos de '
+                            'objetos escondidos} para mais opções relaxantes.'),
+                           ('h2', 'Estratégia, defesa de torres e palavras para pensar'),
+                           ('p',
+                            'Se você gosta de planejar vários movimentos à frente, os jogos de '
+                            'estratégia recompensam sua paciência. '
+                            '{game:tower-defense-kingdom|Tower Defense Kingdom} pede que você '
+                            'posicione defesas com sabedoria e segure a linha contra os inimigos. '
+                            '{game:word-quest|Word Quest} transforma vocabulário em aventura: '
+                            'ligue as letras para revelar palavras escondidas, nível após nível. '
+                            'Jogos de temporada como {game:santa-gift-rescue|Santa Gift Rescue} '
+                            'adicionam variedade o ano todo. Visite nossos {cat:strategy|jogos de '
+                            'estratégia} e {cat:word|jogos de palavras} para treinar a mente '
+                            'enquanto joga.'),
+                           ('h2', 'Como escolher o jogo certo para o seu momento'),
+                           ('p',
+                            'Comece pelo seu humor e pelo seu tempo. Tem dois minutos? Uma partida '
+                            'arcade ou uma série de pênaltis encaixa perfeitamente. Tem quinze '
+                            'minutos tranquilos? Um tabuleiro de mahjong, um paciência ou alguns '
+                            'níveis match-3 vão satisfazer sem pressa. Quer algo que cresça ao '
+                            'longo dos dias? Escolha um idle tycoon. Quer superar seu recorde? As '
+                            'arenas de cobras e território foram feitas para isso. E se estiver em '
+                            'dúvida, nossos {articles|artigos e guias} explicam cada gênero com '
+                            'mais profundidade.'),
+                           ('h2', 'Jogar no celular ou no computador'),
+                           ('p',
+                            'Os jogos do GoPlayNova são feitos primeiro para o celular, em formato '
+                            'vertical que preenche a tela como um aplicativo, com controles de '
+                            'toque grandes e uma página de jogo limpa. Isso os torna ideais para '
+                            'jogar com uma mão, em qualquer lugar. No computador, os mesmos jogos '
+                            'abrem no navegador com mouse e teclado e uma visão maior do '
+                            'tabuleiro. Como o progresso é salvo no navegador, você pode jogar '
+                            'onde estiver; só lembre que cada aparelho e navegador guarda seu '
+                            'próprio progresso.'),
+                           ('h2', 'Sem baixar nem se cadastrar: segurança e praticidade'),
+                           ('p',
+                            'Jogar no navegador elimina as etapas mais arriscadas do jogo. Não há '
+                            'instaladores desconhecidos para baixar, nem arquivos pedindo '
+                            'permissões, nem conta ou senha para criar e lembrar. Você '
+                            'simplesmente abre um site confiável, escolhe um jogo e joga. Seu '
+                            'armazenamento fica livre para suas fotos e os aplicativos que '
+                            'realmente precisam dele, e não há nada para desinstalar depois.'),
+                           ('h2', 'Dicas para aproveitar mais cada sessão'),
+                           ('p',
+                            'Alguns hábitos tornam qualquer jogo mais recompensador. Jogue em tela '
+                            'cheia para imersão total e menos toques acidentais. Ligue o som '
+                            'quando puder, porque a música e os efeitos fazem parte do design. Nos '
+                            'quebra-cabeças, procure movimentos que criem combos em vez de '
+                            'combinar o primeiro par que você vê, e guarde os bônus para os níveis '
+                            'realmente difíceis. Nos jogos idle, volte com regularidade para '
+                            'reinvestir os ganhos.'),
+                           ('h2', 'Perguntas frequentes sobre jogos grátis online'),
+                           ('p',
+                            'Os jogos grátis online são realmente grátis? No GoPlayNova, sim. Cada '
+                            'jogo pode ser jogado no seu navegador sem pagar e sem criar conta. '
+                            'Você escolhe um título, aperta Jogar e começa na hora, prefira '
+                            'quebra-cabeças, corrida, cartas ou idle tycoons.'),
+                           ('p',
+                            'Preciso baixar ou instalar alguma coisa? Não. Os jogos usam '
+                            'tecnologia HTML5 e funcionam direto em navegadores modernos como '
+                            'Chrome, Safari e Firefox. Nada é instalado no seu celular ou '
+                            'computador, então seu armazenamento fica livre e não há atualizações '
+                            'para gerenciar.'),
+                           ('p',
+                            'Posso jogar no meu celular? Com certeza. Os jogos são feitos primeiro '
+                            'para o celular, em formato vertical estilo aplicativo com controles '
+                            'de toque, e também funcionam em tablets e computadores. Você só '
+                            'precisa de uma conexão estável com a internet para carregar um jogo e '
+                            'começar a jogar.'),
+                           ('p',
+                            'Meu progresso é salvo? Sim, seu progresso é salvo no seu navegador, '
+                            'no aparelho onde você joga, então você pode fechar a aba e continuar '
+                            'depois. Lembre que limpar os dados do navegador ou trocar de aparelho '
+                            'ou navegador significa começar ali com um progresso novo.')]}}},
+ {'slug': 'match-3-guide-tips',
+  'date': '2026-12-11',
+  'hero': 'match-3-guide.webp',
+  'related': ['jewel-quest', 'bubble-pop-kingdom', 'fruit-merge', 'block-nova'],
+  'i18n': {'en': {'title': 'Match-3 Games Guide: Tips and Tricks to Beat Every Level',
+                  'excerpt': 'From color bombs to cascade planning — practical match-3 strategies '
+                             'that help you clear tough levels without wasting moves.',
+                  'seo_title': 'Match 3 Games Guide & Tips — Beat Every Level Free | GoPlayNova',
+                  'seo_desc': 'Master match 3 games with cascades, colour bombs and smart '
+                              'boosters. Read our free online games guide and practise in Jewel '
+                              'Quest, no download needed.',
+                  'body': [('p',
+                            'Among free online games, few genres are as welcoming — or as quietly '
+                            'demanding — as match 3 games. Swap two neighbouring gems, line up '
+                            'three of a kind, and the board answers with falling pieces, chain '
+                            'reactions and sudden bursts of colour. The rules take ten seconds to '
+                            'learn, yet beating the later levels of {game:jewel-quest|Jewel '
+                            'Quest}, with its 100 temple levels, rewards players who slow down, '
+                            'read the board and think two moves ahead instead of tapping the first '
+                            'match they see.'),
+                           ('p',
+                            'That gap between easy to start and hard to master is exactly why '
+                            'match-3 has stayed at the heart of puzzle gaming for so long. A good '
+                            'level is never only about luck: it tests how you set up combinations, '
+                            'how you spend a limited number of moves, and how calmly you handle a '
+                            'board that refuses to cooperate. This guide walks through the habits '
+                            'that separate frustrated retries from clean wins, whether you are '
+                            'opening your first level or pushing through the hardest temple '
+                            'chambers.'),
+                           ('h2', 'How match-3 games actually work'),
+                           ('p',
+                            'Every match 3 game rests on the same simple loop. You swap two '
+                            'adjacent pieces; if three or more identical pieces line up '
+                            'horizontally or vertically, they clear, the pieces above fall into '
+                            'the gaps, and new pieces drop in from the top. Those falling pieces '
+                            'can form fresh matches on their own, creating cascades that clear far '
+                            'more than your original move. Understanding that gravity is the real '
+                            'engine of the genre changes how you play: a move is not just the '
+                            'three gems you matched, it is everything that falls afterwards.'),
+                           ('h2', 'Play from the bottom of the board'),
+                           ('p',
+                            'Matches near the bottom make every gem above them fall, which creates '
+                            'far more accidental matches and chain reactions than matches at the '
+                            'top. Before each move, scan the lowest rows first, then work upwards. '
+                            'A modest match at the bottom often beats a flashy match at the top '
+                            'because the cascade does the extra work for free, shuffling columns '
+                            'you could never reach directly. Only play high on the board when the '
+                            'objective demands it, when a special piece is waiting there, or when '
+                            'no useful move exists below.'),
+                           ('h2', 'Build special pieces instead of matching immediately'),
+                           ('p',
+                            'Matching four gems creates a striped gem that clears a whole row or '
+                            'column; matching five in a line forges a colour bomb that wipes every '
+                            'gem of one colour. L-shaped and T-shaped matches can produce wrapped '
+                            'or area-clearing pieces in many match 3 games. When you spot a setup '
+                            'for four or five, protect it: do not break it with a quick match '
+                            'elsewhere, and do not swap a needed gem away. A special piece saved '
+                            'for the right moment is worth several ordinary matches, especially on '
+                            'levels crowded with blockers.'),
+                           ('h2', 'Plan combos and think two moves ahead'),
+                           ('p',
+                            'The strongest moves in {cat:match-3|match-3 games} usually come from '
+                            'combinations. A striped gem swapped with a colour bomb can turn a '
+                            'whole colour into striped pieces and clear much of the board at once, '
+                            'while two area pieces together produce a bigger blast than either '
+                            'alone. Before moving, ask three questions: what will fall, what might '
+                            'it match, and what setup am I destroying? If a move creates a special '
+                            'piece but also ruins a better one next door, it is probably the wrong '
+                            'move. Patience here saves moves everywhere else.'),
+                           ('h2', 'Read the objective before the first move'),
+                           ('p',
+                            'Every level asks for something different: reach a target score, '
+                            'collect specific colours, clear tiles beneath the gems, or break '
+                            'through blockers. Spend your first seconds reading the goal and '
+                            'counting your moves, then keep glancing at both as you play. If you '
+                            'must collect red gems, a huge blue cascade is wasted effort; if you '
+                            'need score, cascades and specials are everything. Many failed levels '
+                            'are not lost to bad luck but to twenty moves spent chasing points the '
+                            'level never asked for.'),
+                           ('h2', 'Treat boosters like a budget, not a shortcut'),
+                           ('p',
+                            'Boosters feel powerful, so beginners spend them early, the moment a '
+                            'level looks difficult. Experienced players do the opposite: they play '
+                            'the level normally and only reach for a booster when a few moves '
+                            'remain and the goal is almost reached. A hammer saved for the last '
+                            'stubborn gem is worth three boosters burned at the start. The same '
+                            'logic applies before a level begins — starting boosters shine on '
+                            'levels you have already failed and understood, not on levels you have '
+                            'never seen. In {game:jewel-quest|Jewel Quest}, earning boosters '
+                            'through quests and the daily spin makes this patience pay off twice.'),
+                           ('h2', 'Use daily challenges to build real skill'),
+                           ('p',
+                            'Skill in match-3 comes from pattern recognition, and patterns come '
+                            'from regular, varied play. Daily quests, a daily spin and a login '
+                            'streak turn short sessions into steady progress: you learn to spot '
+                            'four-in-a-row setups faster, to sense which column is about to '
+                            'cascade, and to stay calm when moves run low. Treat daily challenges '
+                            'as training rather than chores. Play them before tackling a level '
+                            'that has beaten you twice, and you will often return seeing a '
+                            'solution that was invisible an hour earlier.'),
+                           ('h2', 'Common mistakes that cost you levels'),
+                           ('p',
+                            'The most common mistake is matching the first trio you see, '
+                            'especially near the top of the board, without checking what it '
+                            'destroys. Close behind come ignoring the objective, hoarding special '
+                            'pieces until the level ends, and spending boosters out of frustration '
+                            'rather than strategy. Another quiet trap is tunnel vision: staring at '
+                            'one corner while a colour bomb setup waits on the other side. If no '
+                            'move looks good, pause and scan the whole board row by row. Match-3 '
+                            'boards almost always hide a better move than the obvious one.'),
+                           ('h2', 'Grow beyond one board: related puzzle games'),
+                           ('p',
+                            'The habits in this guide travel well. The aiming and colour-matching '
+                            'of {game:bubble-pop-kingdom|Bubble Pop Kingdom}, with its 120 levels, '
+                            'sharpens your eye for angles and groups; the merging logic of '
+                            '{game:fruit-merge|Fruit Merge} trains long-term planning; and the '
+                            '10x10 block puzzle {game:block-nova|Block Nova} teaches you to leave '
+                            'room for pieces you have not seen yet. For a calmer change of pace, '
+                            '{game:mahjong-garden|Mahjong Garden} and {game:fruit-sort|Fruit Sort} '
+                            'reward the same careful scanning. Browse the full {cat:puzzle|puzzle '
+                            'games} category, or read more guides in our {articles|articles '
+                            'section}, and every session will make the next level a little '
+                            'easier.'),
+                           ('h2', 'Frequently asked questions about match-3 games'),
+                           ('p',
+                            'What is the best first move in a match-3 level? Start by reading the '
+                            'objective, then look for a match low on the board or a setup that '
+                            'creates a special piece. A bottom match triggers cascades, and a '
+                            'four- or five-gem setup gives you a tool for later. Avoid spending '
+                            'your first move on a small match at the top unless the level goal '
+                            'specifically requires it.'),
+                           ('p',
+                            'How do I beat a level I keep failing? Replay it with the objective in '
+                            'mind and note where your moves run out: usually one blocker or one '
+                            'colour is the real problem. Save a booster for that exact moment, '
+                            'protect special-piece setups, and play from the bottom to generate '
+                            'free cascades. A short break helps too — fresh eyes spot patterns '
+                            'that tired ones miss.'),
+                           ('p',
+                            'Are match 3 games really free to play online? Yes. On GoPlayNova you '
+                            'can play {game:jewel-quest|Jewel Quest} and other free online games '
+                            'directly in your browser, with no download and no installation. '
+                            'Boosters and rewards are earned through play, daily quests and the '
+                            'daily spin, so progress comes from strategy and consistency rather '
+                            'than spending.'),
+                           ('p',
+                            'Which match-3 game should beginners start with? '
+                            '{game:jewel-quest|Jewel Quest} is a friendly starting point: its '
+                            'early temple levels teach swaps, specials and objectives step by '
+                            'step, while daily quests and streaks keep practice rewarding. Once '
+                            'the basics feel natural, explore {cat:match-3|more match-3 games} and '
+                            'neighbouring puzzle styles to keep improving.')]},
+           'ar': {'title': 'دليل ألعاب المطابقة الثلاثية: نصائح وحيل لتجاوز كل مستوى',
+                  'excerpt': 'من قنابل الألوان إلى تخطيط التفاعلات المتسلسلة — استراتيجيات عملية '
+                             'في المطابقة الثلاثية تساعدك على تجاوز المستويات الصعبة دون إضاعة '
+                             'الحركات.',
+                  'seo_title': 'دليل ألعاب مطابقة ثلاثية ونصائحها — تجاوز كل مستوى | GoPlayNova',
+                  'seo_desc': 'أتقن ألعاب مطابقة ثلاثية بالتفاعلات المتسلسلة وقنابل الألوان '
+                              'والمعززات الذكية. اقرأ دليل ألعاب أونلاين مجانية وتدرب في Jewel '
+                              'Quest دون تحميل.',
+                  'body': [('p',
+                            'من بين ألعاب أونلاين مجانية كثيرة، قلّما يوجد نوع مرحّب باللاعب '
+                            'ومتطلّب في الوقت نفسه مثل ألعاب مطابقة ثلاثية. بادل جوهرتين '
+                            'متجاورتين، واصطف ثلاثًا من النوع نفسه، وستردّ اللوحة بقطع ساقطة '
+                            'وتفاعلات متسلسلة وانفجارات ملوّنة مفاجئة. تُتعلّم القواعد في عشر '
+                            'ثوانٍ، لكن تجاوز المستويات المتقدمة في {game:jewel-quest|Jewel Quest} '
+                            'بمستوياتها المائة في المعبد يكافئ من يتمهّل ويقرأ اللوحة ويفكّر '
+                            'بحركتين إلى الأمام بدل الضغط على أول مطابقة يراها.'),
+                           ('p',
+                            'هذه الفجوة بين سهولة البدء وصعوبة الإتقان هي سبب بقاء المطابقة '
+                            'الثلاثية في قلب ألعاب الألغاز منذ زمن طويل. فالمستوى الجيّد لا يعتمد '
+                            'على الحظ وحده أبدًا، بل يختبر قدرتك على إعداد التركيبات، وإدارة عدد '
+                            'محدود من الحركات، والتعامل بهدوء مع لوحة ترفض التعاون. يأخذك هذا '
+                            'الدليل عبر العادات التي تفصل بين المحاولات المحبطة والانتصارات '
+                            'النظيفة، سواء كنت تفتح مستواك الأول أو تشقّ طريقك في أصعب حجرات '
+                            'المعبد.'),
+                           ('h2', 'كيف تعمل ألعاب المطابقة الثلاثية فعلًا'),
+                           ('p',
+                            'تقوم كل لعبة مطابقة ثلاثية على الحلقة البسيطة نفسها: تبادل قطعتين '
+                            'متجاورتين، فإذا اصطفّت ثلاث قطع متماثلة أو أكثر أفقيًا أو عموديًا '
+                            'اختفت، وسقطت القطع فوقها في الفراغات، ونزلت قطع جديدة من الأعلى. وقد '
+                            'تشكّل القطع الساقطة مطابقات جديدة من تلقاء نفسها، فتخلق تفاعلات '
+                            'متسلسلة تمسح أكثر بكثير من حركتك الأصلية. وفهم أن الجاذبية هي المحرّك '
+                            'الحقيقي لهذا النوع يغيّر طريقة لعبك: فالحركة ليست الجواهر الثلاث التي '
+                            'طابقتها فقط، بل كل ما يسقط بعدها.'),
+                           ('h2', 'العب من أسفل اللوحة'),
+                           ('p',
+                            'المطابقات قرب الأسفل تجعل كل الجواهر فوقها تسقط، ما يخلق مطابقات '
+                            'عرضية وتفاعلات متسلسلة أكثر بكثير من المطابقات في الأعلى. قبل كل '
+                            'حركة، امسح الصفوف السفلى أولًا ثم اصعد تدريجيًا. فمطابقة متواضعة في '
+                            'الأسفل غالبًا ما تتفوّق على مطابقة مبهرة في الأعلى لأن التفاعل '
+                            'المتسلسل يقوم بالعمل الإضافي مجانًا ويحرّك أعمدة لا تستطيع الوصول '
+                            'إليها مباشرة. ولا تلعب في أعلى اللوحة إلا إذا فرض الهدف ذلك، أو '
+                            'انتظرتك هناك قطعة خاصة، أو لم توجد حركة مفيدة في الأسفل.'),
+                           ('h2', 'اصنع القطع الخاصة بدل المطابقة الفورية'),
+                           ('p',
+                            'مطابقة أربع جواهر تصنع جوهرة مخطّطة تمسح صفًا أو عمودًا كاملًا، '
+                            'ومطابقة خمس في خط واحد تصنع قنبلة ألوان تمحو كل جواهر لون واحد. وقد '
+                            'تنتج المطابقات على شكل حرف L أو T قطعًا مغلّفة أو ماسحة لمنطقة في '
+                            'كثير من ألعاب مطابقة ثلاثية. وحين ترى إعدادًا لأربع أو خمس، احمِه: لا '
+                            'تكسره بمطابقة سريعة في مكان آخر، ولا تُبعد جوهرة لازمة له. فالقطعة '
+                            'الخاصة المحفوظة للحظة المناسبة تساوي مطابقات عادية عدة، خاصة في '
+                            'المستويات المزدحمة بالعوائق.'),
+                           ('h2', 'خطّط للتركيبات وفكّر بحركتين إلى الأمام'),
+                           ('p',
+                            'أقوى الحركات في {cat:match-3|ألعاب المطابقة الثلاثية} تأتي عادة من '
+                            'التركيبات. فتبديل جوهرة مخطّطة مع قنبلة ألوان قد يحوّل لونًا كاملًا '
+                            'إلى قطع مخطّطة ويمسح جزءًا كبيرًا من اللوحة دفعة واحدة، بينما تنتج '
+                            'قطعتا منطقة معًا انفجارًا أكبر من كل واحدة وحدها. قبل أن تتحرّك اسأل '
+                            'نفسك ثلاثة أسئلة: ما الذي سيسقط؟ وما الذي قد يطابقه؟ وما الإعداد الذي '
+                            'أدمّره؟ فإن صنعت الحركة قطعة خاصة لكنها خرّبت قطعة أفضل بجوارها، فهي '
+                            'على الأرجح الحركة الخاطئة. فالصبر هنا يوفّر الحركات في كل مكان آخر.'),
+                           ('h2', 'اقرأ الهدف قبل الحركة الأولى'),
+                           ('p',
+                            'كل مستوى يطلب شيئًا مختلفًا: بلوغ نقاط مستهدفة، أو جمع ألوان محددة، '
+                            'أو مسح بلاطات تحت الجواهر، أو اختراق عوائق. اقضِ ثوانيك الأولى في '
+                            'قراءة الهدف وعدّ حركاتك، ثم واصل مراقبتهما أثناء اللعب. فإن كان عليك '
+                            'جمع الجواهر الحمراء، فالتفاعل الأزرق الضخم جهد ضائع؛ وإن كنت تحتاج '
+                            'النقاط، فالتفاعلات والقطع الخاصة هي كل شيء. فكثير من المستويات '
+                            'الخاسرة لا تضيع بسبب الحظ السيئ، بل بسبب عشرين حركة أُنفقت في مطاردة '
+                            'نقاط لم يطلبها المستوى أصلًا.'),
+                           ('h2', 'عامل المعزّزات كميزانية لا كاختصار'),
+                           ('p',
+                            'تبدو المعزّزات قوية فينفقها المبتدئون مبكرًا لحظة يبدو المستوى صعبًا. '
+                            'أما اللاعبون المتمرّسون فيفعلون العكس: يلعبون المستوى عاديًا ولا '
+                            'يلجؤون إلى المعزّز إلا حين تبقى حركات قليلة والهدف شبه محقّق. فمطرقة '
+                            'محفوظة لآخر جوهرة عنيدة تساوي ثلاثة معزّزات أُحرقت في البداية. وينطبق '
+                            'المنطق نفسه قبل بدء المستوى، إذ تتألّق معزّزات البداية في مستويات '
+                            'فشلت فيها وفهمتها، لا في مستويات لم ترها من قبل. وفي '
+                            '{game:jewel-quest|Jewel Quest} يجعل كسب المعزّزات عبر المهام وعجلة '
+                            'الحظ اليومية هذا الصبر مثمرًا مرتين.'),
+                           ('h2', 'استخدم التحديات اليومية لبناء مهارة حقيقية'),
+                           ('p',
+                            'مهارة المطابقة الثلاثية تأتي من التعرّف على الأنماط، والأنماط تأتي من '
+                            'اللعب المنتظم والمتنوّع. فالمهام اليومية وعجلة الحظ اليومية وسلسلة '
+                            'الدخول اليومي تحوّل الجلسات القصيرة إلى تقدّم ثابت: تتعلّم رصد '
+                            'إعدادات الأربع في خط أسرع، والإحساس بالعمود الذي سينفجر في تفاعل '
+                            'متسلسل، والحفاظ على هدوئك حين تقلّ الحركات. عامل التحديات اليومية '
+                            'كتدريب لا كواجبات، والعبها قبل مواجهة مستوى هزمك مرتين، وغالبًا ستعود '
+                            'لترى حلًا كان خفيًا قبل ساعة.'),
+                           ('h2', 'أخطاء شائعة تكلّفك المستويات'),
+                           ('p',
+                            'الخطأ الأكثر شيوعًا هو مطابقة أول ثلاثي تراه، خاصة قرب أعلى اللوحة، '
+                            'دون التحقّق مما يدمّره. ويليه تجاهل الهدف، واكتناز القطع الخاصة حتى '
+                            'ينتهي المستوى، وإنفاق المعزّزات بدافع الإحباط لا الاستراتيجية. وهناك '
+                            'فخّ هادئ آخر هو النظر الضيّق: التحديق في زاوية واحدة بينما ينتظر '
+                            'إعداد قنبلة ألوان في الجهة الأخرى. فإن لم تبدُ أي حركة جيّدة، توقّف '
+                            'وامسح اللوحة كلها صفًا صفًا، فلوحات المطابقة الثلاثية تخفي دائمًا '
+                            'تقريبًا حركة أفضل من الحركة الواضحة.'),
+                           ('h2', 'طوّر مهارتك خارج لوحة واحدة: ألعاب ألغاز قريبة'),
+                           ('p',
+                            'العادات الواردة في هذا الدليل تنتقل معك إلى ألعاب أخرى. فتصويب '
+                            '{game:bubble-pop-kingdom|Bubble Pop Kingdom} ومطابقة ألوانها عبر '
+                            'مستوياتها المائة والعشرين يصقل عينك للزوايا والمجموعات، ومنطق الدمج '
+                            'في {game:fruit-merge|Fruit Merge} يدرّبك على التخطيط الطويل، ولغز '
+                            'الكتل {game:block-nova|Block Nova} على شبكة عشرة في عشرة يعلّمك ترك '
+                            'مساحة لقطع لم ترها بعد. ولإيقاع أهدأ، تكافئ '
+                            '{game:mahjong-garden|Mahjong Garden} و{game:fruit-sort|Fruit Sort} '
+                            'المسح الدقيق نفسه. تصفّح قسم {cat:puzzle|ألعاب الألغاز} كاملًا، أو '
+                            'اقرأ المزيد في {articles|قسم المقالات}، وستجعل كل جلسة المستوى التالي '
+                            'أسهل قليلًا.'),
+                           ('h2', 'أسئلة شائعة عن ألعاب المطابقة الثلاثية'),
+                           ('p',
+                            'ما أفضل حركة أولى في مستوى مطابقة ثلاثية؟ ابدأ بقراءة الهدف، ثم ابحث '
+                            'عن مطابقة في أسفل اللوحة أو إعداد يصنع قطعة خاصة. فالمطابقة السفلية '
+                            'تُطلق التفاعلات المتسلسلة، وإعداد الأربع أو الخمس يمنحك أداة لوقت '
+                            'لاحق. وتجنّب إنفاق حركتك الأولى على مطابقة صغيرة في الأعلى ما لم '
+                            'يتطلّب هدف المستوى ذلك تحديدًا.'),
+                           ('p',
+                            'كيف أتجاوز مستوى أفشل فيه باستمرار؟ أعد لعبه واضعًا الهدف في ذهنك '
+                            'ولاحظ أين تنفد حركاتك، فعادة تكون عائقًا واحدًا أو لونًا واحدًا هو '
+                            'المشكلة الحقيقية. احفظ معزّزًا لتلك اللحظة بالذات، واحمِ إعدادات '
+                            'القطع الخاصة، والعب من الأسفل لتوليد تفاعلات مجانية. وتساعد استراحة '
+                            'قصيرة أيضًا، فالعينان المرتاحتان ترصدان أنماطًا تفوت العينين '
+                            'المتعبتين.'),
+                           ('p',
+                            'هل ألعاب مطابقة ثلاثية مجانية فعلًا على الإنترنت؟ نعم، فعلى '
+                            'GoPlayNova تستطيع لعب {game:jewel-quest|Jewel Quest} وغيرها من ألعاب '
+                            'أونلاين مجانية مباشرة في متصفحك دون تحميل أو تثبيت. وتُكسب المعزّزات '
+                            'والمكافآت عبر اللعب والمهام اليومية وعجلة الحظ اليومية، فيأتي التقدّم '
+                            'من الاستراتيجية والاستمرارية لا من الإنفاق.'),
+                           ('p',
+                            'بأي لعبة مطابقة ثلاثية ينبغي أن يبدأ المبتدئ؟ تُعدّ '
+                            '{game:jewel-quest|Jewel Quest} نقطة بداية ودودة، إذ تعلّمك مستويات '
+                            'معبدها الأولى التبديل والقطع الخاصة والأهداف خطوة بخطوة، بينما تبقي '
+                            'المهام اليومية والسلاسل التدريب مجزيًا. وحين تصبح الأساسيات طبيعية، '
+                            'استكشف {cat:match-3|المزيد من ألعاب المطابقة الثلاثية} وأنماط ألغاز '
+                            'مجاورة لمواصلة التحسّن.')]},
+           'fr': {'title': 'Guide des jeux match-3 : astuces pour réussir chaque niveau',
+                  'excerpt': 'Des bombes de couleur aux cascades planifiées — des stratégies '
+                             'match-3 concrètes pour passer les niveaux difficiles sans gaspiller '
+                             'vos coups.',
+                  'seo_title': 'Guide jeux match 3 et astuces — réussissez chaque niveau | '
+                               'GoPlayNova',
+                  'seo_desc': 'Maîtrisez les jeux match 3 : cascades, bombes de couleur et '
+                              'boosters malins. Guide de jeux en ligne gratuits, entraînement dans '
+                              'Jewel Quest sans téléchargement.',
+                  'body': [('p',
+                            'Parmi les jeux en ligne gratuits, peu de genres sont aussi '
+                            'accueillants — et aussi exigeants en silence — que les jeux match 3. '
+                            'Échangez deux gemmes voisines, alignez-en trois identiques, et le '
+                            'plateau répond par des pièces qui tombent, des réactions en chaîne et '
+                            "de soudaines explosions de couleur. Les règles s'apprennent en dix "
+                            'secondes, mais réussir les niveaux avancés de {game:jewel-quest|Jewel '
+                            'Quest} et ses 100 niveaux de temple récompense les joueurs qui '
+                            "ralentissent, lisent le plateau et pensent deux coups à l'avance au "
+                            'lieu de toucher le premier alignement venu.'),
+                           ('p',
+                            'Cet écart entre facile à commencer et difficile à maîtriser explique '
+                            'pourquoi le match-3 reste au cœur des jeux de puzzle depuis si '
+                            'longtemps. Un bon niveau ne repose jamais uniquement sur la chance : '
+                            'il teste votre façon de préparer les combinaisons, de dépenser un '
+                            'nombre limité de coups et de garder votre calme face à un plateau qui '
+                            'refuse de coopérer. Ce guide parcourt les habitudes qui séparent les '
+                            'tentatives frustrées des victoires nettes, que vous ouvriez votre '
+                            'premier niveau ou que vous traversiez les chambres les plus dures du '
+                            'temple.'),
+                           ('h2', 'Comment fonctionnent vraiment les jeux match 3'),
+                           ('p',
+                            'Chaque jeu match 3 repose sur la même boucle simple. Vous échangez '
+                            'deux pièces adjacentes ; si trois pièces identiques ou plus '
+                            "s'alignent horizontalement ou verticalement, elles disparaissent, les "
+                            'pièces au-dessus tombent dans les vides et de nouvelles pièces '
+                            'descendent du haut. Ces pièces qui tombent peuvent former '
+                            "d'elles-mêmes de nouveaux alignements, créant des cascades qui "
+                            "effacent bien plus que votre coup d'origine. Comprendre que la "
+                            'gravité est le vrai moteur du genre change votre façon de jouer : un '
+                            "coup n'est pas seulement les trois gemmes alignées, c'est tout ce qui "
+                            'tombe ensuite.'),
+                           ('h2', 'Jouez depuis le bas du plateau'),
+                           ('p',
+                            'Les alignements près du bas font tomber toutes les gemmes au-dessus, '
+                            "ce qui crée bien plus d'alignements accidentels et de réactions en "
+                            "chaîne que ceux du haut. Avant chaque coup, balayez d'abord les "
+                            'rangées du bas, puis remontez. Un petit alignement en bas bat souvent '
+                            'un alignement spectaculaire en haut, car la cascade fait le travail '
+                            'supplémentaire gratuitement et remue des colonnes inaccessibles '
+                            "directement. Ne jouez en haut du plateau que si l'objectif l'exige, "
+                            "si une pièce spéciale y attend, ou si aucun coup utile n'existe en "
+                            'bas.'),
+                           ('h2', "Créez des pièces spéciales au lieu d'aligner tout de suite"),
+                           ('p',
+                            'Aligner quatre gemmes crée une gemme rayée qui efface une ligne ou '
+                            'une colonne entière ; en aligner cinq crée une bombe de couleur qui '
+                            "supprime toutes les gemmes d'une couleur. Les alignements en L ou en "
+                            'T peuvent produire des pièces emballées ou à zone dans de nombreux '
+                            'jeux match 3. Quand vous repérez une préparation pour quatre ou cinq, '
+                            'protégez-la : ne la cassez pas par un alignement rapide ailleurs et '
+                            "n'éloignez pas une gemme nécessaire. Une pièce spéciale gardée pour "
+                            'le bon moment vaut plusieurs alignements ordinaires, surtout sur les '
+                            "niveaux encombrés d'obstacles."),
+                           ('h2', "Planifiez les combos et pensez deux coups à l'avance"),
+                           ('p',
+                            'Les coups les plus forts des {cat:match-3|jeux match 3} viennent en '
+                            'général des combinaisons. Une gemme rayée échangée avec une bombe de '
+                            'couleur peut transformer toute une couleur en pièces rayées et '
+                            "effacer une grande partie du plateau d'un coup, tandis que deux "
+                            'pièces à zone ensemble produisent une explosion plus grande que '
+                            "chacune seule. Avant de jouer, posez-vous trois questions : qu'est-ce "
+                            'qui va tomber, que peut-il aligner, et quelle préparation suis-je en '
+                            'train de détruire ? Si un coup crée une spéciale mais ruine une '
+                            "meilleure juste à côté, c'est probablement le mauvais coup. La "
+                            'patience ici économise des coups partout ailleurs.'),
+                           ('h2', "Lisez l'objectif avant le premier coup"),
+                           ('p',
+                            'Chaque niveau demande autre chose : atteindre un score, collecter des '
+                            'couleurs précises, dégager des cases sous les gemmes ou traverser des '
+                            "obstacles. Passez vos premières secondes à lire l'objectif et à "
+                            "compter vos coups, puis gardez les deux à l'œil pendant la partie. "
+                            "S'il faut des gemmes rouges, une énorme cascade bleue est un effort "
+                            "perdu ; s'il faut du score, les cascades et les spéciales sont tout. "
+                            'Beaucoup de niveaux perdus ne le sont pas par malchance, mais à cause '
+                            'de vingt coups dépensés à courir après des points que le niveau '
+                            "n'avait jamais demandés."),
+                           ('h2', 'Traitez les boosters comme un budget, pas comme un raccourci'),
+                           ('p',
+                            'Les boosters semblent puissants, alors les débutants les dépensent '
+                            "tôt, dès qu'un niveau paraît difficile. Les joueurs expérimentés font "
+                            "l'inverse : ils jouent le niveau normalement et ne prennent un "
+                            "booster que lorsqu'il reste peu de coups et que l'objectif est "
+                            'presque atteint. Un marteau gardé pour la dernière gemme têtue vaut '
+                            'trois boosters brûlés au début. La même logique vaut avant le niveau '
+                            ': les boosters de départ brillent sur les niveaux déjà échoués et '
+                            "compris, pas sur ceux que vous n'avez jamais vus. Dans "
+                            '{game:jewel-quest|Jewel Quest}, gagner des boosters grâce aux quêtes '
+                            'et à la roue quotidienne rend cette patience doublement payante.'),
+                           ('h2', 'Utilisez les défis quotidiens pour construire un vrai niveau'),
+                           ('p',
+                            "L'habileté au match-3 vient de la reconnaissance des motifs, et les "
+                            "motifs viennent d'un jeu régulier et varié. Les quêtes quotidiennes, "
+                            'une roue quotidienne et une série de connexions transforment de '
+                            'courtes sessions en progrès constant : vous repérez plus vite les '
+                            'préparations de quatre, vous sentez quelle colonne va partir en '
+                            'cascade et vous restez calme quand les coups se font rares. Traitez '
+                            "les défis quotidiens comme un entraînement plutôt qu'une corvée. "
+                            "Jouez-les avant d'affronter un niveau qui vous a battu deux fois, et "
+                            'vous reviendrez souvent en voyant une solution invisible une heure '
+                            'plus tôt.'),
+                           ('h2', 'Les erreurs fréquentes qui vous coûtent des niveaux'),
+                           ('p',
+                            "L'erreur la plus fréquente est d'aligner le premier trio aperçu, "
+                            "surtout près du haut du plateau, sans vérifier ce qu'il détruit. "
+                            "Viennent ensuite ignorer l'objectif, accumuler les pièces spéciales "
+                            "jusqu'à la fin du niveau et dépenser les boosters par frustration "
+                            'plutôt que par stratégie. Autre piège discret : la vision tunnel, '
+                            "fixer un coin pendant qu'une préparation de bombe de couleur attend "
+                            "de l'autre côté. Si aucun coup ne semble bon, faites une pause et "
+                            'balayez tout le plateau rangée par rangée. Les plateaux de match-3 '
+                            'cachent presque toujours un meilleur coup que le coup évident.'),
+                           ('h2', "Progressez au-delà d'un seul plateau : des puzzles voisins"),
+                           ('p',
+                            "Les habitudes de ce guide voyagent bien. La visée et l'assortiment de "
+                            'couleurs de {game:bubble-pop-kingdom|Bubble Pop Kingdom} et ses 120 '
+                            'niveaux aiguisent votre œil pour les angles et les groupes ; la '
+                            'logique de fusion de {game:fruit-merge|Fruit Merge} entraîne la '
+                            'planification à long terme ; et le puzzle de blocs 10x10 '
+                            '{game:block-nova|Block Nova} vous apprend à laisser de la place pour '
+                            'des pièces pas encore vues. Pour un rythme plus calme, '
+                            '{game:mahjong-garden|Mahjong Garden} et {game:fruit-sort|Fruit Sort} '
+                            'récompensent le même balayage attentif. Parcourez toute la catégorie '
+                            "{cat:puzzle|jeux de puzzle}, ou lisez d'autres guides dans notre "
+                            '{articles|section articles}, et chaque session rendra le niveau '
+                            'suivant un peu plus facile.'),
+                           ('h2', 'Questions fréquentes sur les jeux match 3'),
+                           ('p',
+                            'Quel est le meilleur premier coup dans un niveau match-3 ? Commencez '
+                            "par lire l'objectif, puis cherchez un alignement bas sur le plateau "
+                            'ou une préparation qui crée une pièce spéciale. Un alignement en bas '
+                            'déclenche des cascades, et une préparation de quatre ou cinq vous '
+                            'donne un outil pour plus tard. Évitez de dépenser votre premier coup '
+                            "sur un petit alignement en haut, sauf si l'objectif du niveau l'exige "
+                            'précisément.'),
+                           ('p',
+                            'Comment réussir un niveau que je rate sans cesse ? Rejouez-le avec '
+                            "l'objectif en tête et notez où vos coups s'épuisent : en général, un "
+                            'obstacle ou une couleur est le vrai problème. Gardez un booster pour '
+                            'ce moment précis, protégez les préparations de pièces spéciales et '
+                            'jouez depuis le bas pour générer des cascades gratuites. Une courte '
+                            'pause aide aussi : des yeux reposés repèrent des motifs que des yeux '
+                            'fatigués manquent.'),
+                           ('p',
+                            'Les jeux match 3 sont-ils vraiment gratuits en ligne ? Oui. Sur '
+                            'GoPlayNova, vous pouvez jouer à {game:jewel-quest|Jewel Quest} et à '
+                            "d'autres jeux en ligne gratuits directement dans votre navigateur, "
+                            'sans téléchargement ni installation. Les boosters et récompenses se '
+                            'gagnent en jouant, par les quêtes quotidiennes et la roue '
+                            'quotidienne, si bien que la progression vient de la stratégie et de '
+                            'la régularité plutôt que des dépenses.'),
+                           ('p',
+                            'Par quel jeu match-3 les débutants devraient-ils commencer ? '
+                            '{game:jewel-quest|Jewel Quest} est un point de départ accueillant : '
+                            'ses premiers niveaux de temple enseignent les échanges, les spéciales '
+                            'et les objectifs pas à pas, tandis que les quêtes quotidiennes et les '
+                            "séries rendent l'entraînement gratifiant. Une fois les bases devenues "
+                            "naturelles, explorez {cat:match-3|d'autres jeux match 3} et des "
+                            'styles de puzzle voisins pour continuer à progresser.')]},
+           'es': {'title': 'Guía de juegos match-3: trucos para superar cada nivel',
+                  'excerpt': 'De las bombas de color a planificar cascadas: estrategias prácticas '
+                             'de match-3 para superar niveles difíciles sin desperdiciar '
+                             'movimientos.',
+                  'seo_title': 'Guía de juegos match 3 y trucos — supera cada nivel | GoPlayNova',
+                  'seo_desc': 'Domina los juegos match 3 con cascadas, bombas de color y '
+                              'potenciadores. Guía de juegos gratis online y práctica en Jewel '
+                              'Quest sin descargar nada.',
+                  'body': [('p',
+                            'Entre los juegos gratis online, pocos géneros son tan acogedores —y '
+                            'tan exigentes en silencio— como los juegos match 3. Intercambias dos '
+                            'gemas vecinas, alineas tres iguales y el tablero responde con piezas '
+                            'que caen, reacciones en cadena y repentinas explosiones de color. Las '
+                            'reglas se aprenden en diez segundos, pero superar los niveles '
+                            'avanzados de {game:jewel-quest|Jewel Quest}, con sus 100 niveles de '
+                            'templo, premia a quienes bajan el ritmo, leen el tablero y piensan '
+                            'dos movimientos por delante en lugar de tocar la primera combinación '
+                            'que ven.'),
+                           ('p',
+                            'Esa distancia entre fácil de empezar y difícil de dominar es justo la '
+                            'razón por la que el match-3 lleva tanto tiempo en el corazón de los '
+                            'puzles. Un buen nivel nunca depende solo de la suerte: pone a prueba '
+                            'cómo preparas las combinaciones, cómo gastas un número limitado de '
+                            'movimientos y con qué calma afrontas un tablero que se niega a '
+                            'cooperar. Esta guía recorre los hábitos que separan los reintentos '
+                            'frustrados de las victorias limpias, tanto si abres tu primer nivel '
+                            'como si atraviesas las cámaras más duras del templo.'),
+                           ('h2', 'Cómo funcionan de verdad los juegos match 3'),
+                           ('p',
+                            'Cada juego match 3 se apoya en el mismo bucle sencillo. Intercambias '
+                            'dos piezas adyacentes; si tres o más piezas idénticas se alinean en '
+                            'horizontal o en vertical, desaparecen, las piezas de arriba caen en '
+                            'los huecos y piezas nuevas bajan desde lo alto. Esas piezas que caen '
+                            'pueden formar combinaciones nuevas por sí solas, creando cascadas que '
+                            'limpian mucho más que tu movimiento original. Entender que la '
+                            'gravedad es el verdadero motor del género cambia tu forma de jugar: '
+                            'un movimiento no son solo las tres gemas combinadas, es todo lo que '
+                            'cae después.'),
+                           ('h2', 'Juega desde la parte baja del tablero'),
+                           ('p',
+                            'Las combinaciones cerca del fondo hacen caer todas las gemas de '
+                            'arriba, creando muchas más combinaciones accidentales y reacciones en '
+                            'cadena que las de arriba. Antes de cada movimiento, revisa primero '
+                            'las filas inferiores y luego sube. Una combinación modesta abajo '
+                            'suele ganar a una espectacular arriba, porque la cascada hace el '
+                            'trabajo extra gratis y remueve columnas a las que no podrías llegar '
+                            'directamente. Juega en lo alto del tablero solo si el objetivo lo '
+                            'exige, si una pieza especial espera allí o si no existe ningún '
+                            'movimiento útil abajo.'),
+                           ('h2', 'Crea piezas especiales en vez de combinar al instante'),
+                           ('p',
+                            'Combinar cuatro gemas crea una gema rayada que limpia una fila o '
+                            'columna entera; combinar cinco en línea forja una bomba de color que '
+                            'elimina todas las gemas de un color. Las combinaciones en forma de L '
+                            'o de T pueden producir piezas envueltas o de área en muchos juegos '
+                            'match 3. Cuando veas una preparación para cuatro o cinco, protégela: '
+                            'no la rompas con una combinación rápida en otro sitio ni alejes una '
+                            'gema necesaria. Una pieza especial guardada para el momento justo '
+                            'vale varias combinaciones normales, sobre todo en niveles llenos de '
+                            'obstáculos.'),
+                           ('h2', 'Planifica combos y piensa dos movimientos por delante'),
+                           ('p',
+                            'Los movimientos más fuertes de los {cat:match-3|juegos match 3} '
+                            'suelen venir de las combinaciones. Una gema rayada intercambiada con '
+                            'una bomba de color puede convertir un color entero en piezas rayadas '
+                            'y limpiar gran parte del tablero de una vez, mientras que dos piezas '
+                            'de área juntas producen una explosión mayor que cada una por '
+                            'separado. Antes de moverte, hazte tres preguntas: ¿qué va a caer?, '
+                            '¿con qué podría combinarse? y ¿qué preparación estoy destruyendo? Si '
+                            'un movimiento crea una especial pero arruina una mejor al lado, '
+                            'probablemente es el movimiento equivocado. La paciencia aquí ahorra '
+                            'movimientos en todas partes.'),
+                           ('h2', 'Lee el objetivo antes del primer movimiento'),
+                           ('p',
+                            'Cada nivel pide algo distinto: alcanzar una puntuación, recoger '
+                            'colores concretos, limpiar casillas bajo las gemas o atravesar '
+                            'obstáculos. Dedica los primeros segundos a leer el objetivo y contar '
+                            'tus movimientos, y sigue mirando ambos mientras juegas. Si debes '
+                            'recoger gemas rojas, una cascada azul enorme es esfuerzo perdido; si '
+                            'necesitas puntos, las cascadas y las especiales lo son todo. Muchos '
+                            'niveles perdidos no se pierden por mala suerte, sino por veinte '
+                            'movimientos gastados persiguiendo puntos que el nivel nunca pidió.'),
+                           ('h2', 'Trata los potenciadores como un presupuesto, no como un atajo'),
+                           ('p',
+                            'Los potenciadores parecen poderosos y los principiantes los gastan '
+                            'pronto, en cuanto un nivel parece difícil. Los jugadores con '
+                            'experiencia hacen lo contrario: juegan el nivel con normalidad y solo '
+                            'recurren a un potenciador cuando quedan pocos movimientos y el '
+                            'objetivo está casi logrado. Un martillo guardado para la última gema '
+                            'terca vale tres potenciadores quemados al principio. La misma lógica '
+                            'vale antes del nivel: los potenciadores iniciales brillan en niveles '
+                            'que ya has fallado y entendido, no en niveles que nunca has visto. En '
+                            '{game:jewel-quest|Jewel Quest}, ganar potenciadores con misiones y la '
+                            'ruleta diaria hace que esta paciencia rinda el doble.'),
+                           ('h2', 'Usa los desafíos diarios para crear habilidad real'),
+                           ('p',
+                            'La habilidad en match-3 viene de reconocer patrones, y los patrones '
+                            'vienen de jugar con regularidad y variedad. Las misiones diarias, una '
+                            'ruleta diaria y una racha de conexión convierten sesiones cortas en '
+                            'progreso constante: aprendes a detectar antes las preparaciones de '
+                            'cuatro, a sentir qué columna está a punto de caer en cascada y a '
+                            'mantener la calma cuando los movimientos escasean. Trata los desafíos '
+                            'diarios como entrenamiento y no como obligaciones. Juégalos antes de '
+                            'afrontar un nivel que te ha ganado dos veces y a menudo volverás '
+                            'viendo una solución invisible una hora antes.'),
+                           ('h2', 'Errores comunes que te cuestan niveles'),
+                           ('p',
+                            'El error más común es combinar el primer trío que ves, sobre todo '
+                            'cerca de lo alto del tablero, sin comprobar qué destruye. Le siguen '
+                            'ignorar el objetivo, acumular piezas especiales hasta que termina el '
+                            'nivel y gastar potenciadores por frustración en lugar de por '
+                            'estrategia. Otra trampa silenciosa es la visión de túnel: mirar '
+                            'fijamente una esquina mientras una preparación de bomba de color '
+                            'espera al otro lado. Si ningún movimiento parece bueno, pausa y '
+                            'recorre todo el tablero fila a fila. Los tableros match-3 casi '
+                            'siempre esconden un movimiento mejor que el evidente.'),
+                           ('h2', 'Crece más allá de un tablero: puzles relacionados'),
+                           ('p',
+                            'Los hábitos de esta guía viajan bien. La puntería y la combinación de '
+                            'colores de {game:bubble-pop-kingdom|Bubble Pop Kingdom}, con sus 120 '
+                            'niveles, afina tu ojo para los ángulos y los grupos; la lógica de '
+                            'fusión de {game:fruit-merge|Fruit Merge} entrena la planificación a '
+                            'largo plazo; y el puzle de bloques 10x10 {game:block-nova|Block Nova} '
+                            'te enseña a dejar espacio para piezas que aún no has visto. Para un '
+                            'ritmo más tranquilo, {game:mahjong-garden|Mahjong Garden} y '
+                            '{game:fruit-sort|Fruit Sort} premian el mismo escaneo cuidadoso. '
+                            'Explora toda la categoría de {cat:puzzle|juegos de puzles}, o lee más '
+                            'guías en nuestra {articles|sección de artículos}, y cada sesión hará '
+                            'el siguiente nivel un poco más fácil.'),
+                           ('h2', 'Preguntas frecuentes sobre los juegos match 3'),
+                           ('p',
+                            '¿Cuál es el mejor primer movimiento en un nivel match-3? Empieza '
+                            'leyendo el objetivo y luego busca una combinación baja en el tablero '
+                            'o una preparación que cree una pieza especial. Una combinación abajo '
+                            'activa cascadas, y una preparación de cuatro o cinco te da una '
+                            'herramienta para después. Evita gastar tu primer movimiento en una '
+                            'combinación pequeña arriba, salvo que el objetivo del nivel lo exija '
+                            'en concreto.'),
+                           ('p',
+                            '¿Cómo supero un nivel que fallo una y otra vez? Vuelve a jugarlo con '
+                            'el objetivo en mente y observa dónde se acaban tus movimientos: '
+                            'normalmente un obstáculo o un color es el problema real. Guarda un '
+                            'potenciador para ese momento exacto, protege las preparaciones de '
+                            'piezas especiales y juega desde abajo para generar cascadas gratis. '
+                            'Un descanso corto también ayuda: unos ojos descansados detectan '
+                            'patrones que unos ojos cansados pasan por alto.'),
+                           ('p',
+                            '¿Los juegos match 3 son de verdad gratis online? Sí. En GoPlayNova '
+                            'puedes jugar a {game:jewel-quest|Jewel Quest} y a otros juegos gratis '
+                            'online directamente en tu navegador, sin descargar ni instalar nada. '
+                            'Los potenciadores y las recompensas se ganan jugando, con las '
+                            'misiones diarias y la ruleta diaria, así que el progreso viene de la '
+                            'estrategia y la constancia, no del gasto.'),
+                           ('p',
+                            '¿Con qué juego match-3 deberían empezar los principiantes? '
+                            '{game:jewel-quest|Jewel Quest} es un punto de partida amable: sus '
+                            'primeros niveles de templo enseñan intercambios, especiales y '
+                            'objetivos paso a paso, mientras las misiones diarias y las rachas '
+                            'hacen gratificante la práctica. Cuando lo básico resulte natural, '
+                            'explora {cat:match-3|más juegos match 3} y estilos de puzle vecinos '
+                            'para seguir mejorando.')]},
+           'pt': {'title': 'Guia de jogos match-3: dicas para vencer cada nível',
+                  'excerpt': 'Das bombas de cor ao planejamento de cascatas: estratégias práticas '
+                             'de match-3 para passar níveis difíceis sem desperdiçar movimentos.',
+                  'seo_title': 'Guia de jogos match 3 e dicas — vença cada nível | GoPlayNova',
+                  'seo_desc': 'Domine os jogos match 3 com cascatas, bombas de cor e reforços '
+                              'espertos. Guia de jogos grátis online e treino no Jewel Quest, sem '
+                              'baixar nada.',
+                  'body': [('p',
+                            'Entre os jogos grátis online, poucos gêneros são tão acolhedores — e '
+                            'tão exigentes em silêncio — quanto os jogos match 3. Você troca duas '
+                            'gemas vizinhas, alinha três iguais e o tabuleiro responde com peças '
+                            'caindo, reações em cadeia e explosões repentinas de cor. As regras se '
+                            'aprendem em dez segundos, mas vencer os níveis avançados de '
+                            '{game:jewel-quest|Jewel Quest}, com seus 100 níveis de templo, '
+                            'recompensa quem desacelera, lê o tabuleiro e pensa dois movimentos à '
+                            'frente em vez de tocar na primeira combinação que vê.'),
+                           ('p',
+                            'Essa distância entre fácil de começar e difícil de dominar é '
+                            'justamente o motivo de o match-3 estar há tanto tempo no coração dos '
+                            'quebra-cabeças. Um bom nível nunca depende só da sorte: ele testa '
+                            'como você prepara combinações, como gasta um número limitado de '
+                            'movimentos e com que calma enfrenta um tabuleiro que se recusa a '
+                            'cooperar. Este guia percorre os hábitos que separam as tentativas '
+                            'frustradas das vitórias limpas, seja abrindo seu primeiro nível ou '
+                            'atravessando as câmaras mais duras do templo.'),
+                           ('h2', 'Como os jogos match 3 realmente funcionam'),
+                           ('p',
+                            'Cada jogo match 3 se apoia no mesmo ciclo simples. Você troca duas '
+                            'peças adjacentes; se três ou mais peças idênticas se alinham na '
+                            'horizontal ou na vertical, elas somem, as peças acima caem nos '
+                            'espaços e peças novas descem do topo. Essas peças que caem podem '
+                            'formar combinações novas sozinhas, criando cascatas que limpam muito '
+                            'mais do que o seu movimento original. Entender que a gravidade é o '
+                            'verdadeiro motor do gênero muda o seu jeito de jogar: um movimento '
+                            'não são só as três gemas combinadas, é tudo o que cai depois.'),
+                           ('h2', 'Jogue a partir da parte de baixo do tabuleiro'),
+                           ('p',
+                            'Combinações perto do fundo fazem todas as gemas acima caírem, criando '
+                            'muito mais combinações acidentais e reações em cadeia do que as do '
+                            'topo. Antes de cada movimento, examine primeiro as fileiras de baixo '
+                            'e depois suba. Uma combinação modesta embaixo costuma vencer uma '
+                            'espetacular em cima, porque a cascata faz o trabalho extra de graça e '
+                            'remexe colunas que você nunca alcançaria diretamente. Só jogue no '
+                            'alto do tabuleiro se o objetivo exigir, se uma peça especial estiver '
+                            'esperando lá ou se não houver movimento útil embaixo.'),
+                           ('h2', 'Crie peças especiais em vez de combinar na hora'),
+                           ('p',
+                            'Combinar quatro gemas cria uma gema listrada que limpa uma linha ou '
+                            'coluna inteira; combinar cinco em linha forja uma bomba de cor que '
+                            'apaga todas as gemas de uma cor. Combinações em forma de L ou de T '
+                            'podem produzir peças embrulhadas ou de área em muitos jogos match 3. '
+                            'Quando vir uma preparação para quatro ou cinco, proteja-a: não a '
+                            'quebre com uma combinação rápida em outro lugar nem afaste uma gema '
+                            'necessária. Uma peça especial guardada para o momento certo vale '
+                            'várias combinações comuns, sobretudo em níveis cheios de obstáculos.'),
+                           ('h2', 'Planeje combos e pense dois movimentos à frente'),
+                           ('p',
+                            'Os movimentos mais fortes dos {cat:match-3|jogos match 3} costumam '
+                            'vir das combinações. Uma gema listrada trocada com uma bomba de cor '
+                            'pode transformar uma cor inteira em peças listradas e limpar grande '
+                            'parte do tabuleiro de uma vez, enquanto duas peças de área juntas '
+                            'produzem uma explosão maior do que cada uma sozinha. Antes de se '
+                            'mover, faça três perguntas: o que vai cair, com o que pode combinar e '
+                            'que preparação estou destruindo? Se um movimento cria uma especial, '
+                            'mas arruína uma melhor ao lado, provavelmente é o movimento errado. A '
+                            'paciência aqui economiza movimentos em todos os outros lugares.'),
+                           ('h2', 'Leia o objetivo antes do primeiro movimento'),
+                           ('p',
+                            'Cada nível pede algo diferente: atingir uma pontuação, coletar cores '
+                            'específicas, limpar casas sob as gemas ou atravessar obstáculos. '
+                            'Gaste os primeiros segundos lendo o objetivo e contando seus '
+                            'movimentos, e continue olhando os dois enquanto joga. Se precisa '
+                            'coletar gemas vermelhas, uma cascata azul enorme é esforço perdido; '
+                            'se precisa de pontos, cascatas e especiais são tudo. Muitos níveis '
+                            'perdidos não se perdem por azar, mas por vinte movimentos gastos '
+                            'perseguindo pontos que o nível nunca pediu.'),
+                           ('h2', 'Trate os reforços como orçamento, não como atalho'),
+                           ('p',
+                            'Reforços parecem poderosos, então iniciantes os gastam cedo, assim '
+                            'que um nível parece difícil. Jogadores experientes fazem o contrário: '
+                            'jogam o nível normalmente e só recorrem a um reforço quando restam '
+                            'poucos movimentos e o objetivo está quase alcançado. Um martelo '
+                            'guardado para a última gema teimosa vale três reforços queimados no '
+                            'início. A mesma lógica vale antes do nível: reforços iniciais brilham '
+                            'em níveis que você já perdeu e entendeu, não em níveis que nunca viu. '
+                            'No {game:jewel-quest|Jewel Quest}, ganhar reforços com missões e a '
+                            'roleta diária faz essa paciência render em dobro.'),
+                           ('h2', 'Use os desafios diários para construir habilidade de verdade'),
+                           ('p',
+                            'A habilidade no match-3 vem de reconhecer padrões, e padrões vêm de '
+                            'jogar com regularidade e variedade. Missões diárias, uma roleta '
+                            'diária e uma sequência de dias transformam sessões curtas em '
+                            'progresso constante: você aprende a enxergar preparações de quatro '
+                            'mais rápido, a sentir qual coluna está prestes a cair em cascata e a '
+                            'manter a calma quando os movimentos ficam escassos. Trate os desafios '
+                            'diários como treino, não como obrigação. Jogue-os antes de enfrentar '
+                            'um nível que já venceu você duas vezes e muitas vezes voltará '
+                            'enxergando uma solução invisível uma hora antes.'),
+                           ('h2', 'Erros comuns que custam níveis'),
+                           ('p',
+                            'O erro mais comum é combinar o primeiro trio que você vê, sobretudo '
+                            'perto do topo do tabuleiro, sem verificar o que ele destrói. Logo '
+                            'depois vêm ignorar o objetivo, acumular peças especiais até o nível '
+                            'acabar e gastar reforços por frustração em vez de estratégia. Outra '
+                            'armadilha silenciosa é a visão de túnel: encarar um canto enquanto '
+                            'uma preparação de bomba de cor espera do outro lado. Se nenhum '
+                            'movimento parecer bom, pause e percorra todo o tabuleiro fileira por '
+                            'fileira. Tabuleiros de match-3 quase sempre escondem um movimento '
+                            'melhor do que o óbvio.'),
+                           ('h2', 'Cresça além de um tabuleiro: quebra-cabeças relacionados'),
+                           ('p',
+                            'Os hábitos deste guia viajam bem. A mira e a combinação de cores de '
+                            '{game:bubble-pop-kingdom|Bubble Pop Kingdom}, com seus 120 níveis, '
+                            'afiam seu olho para ângulos e grupos; a lógica de fusão de '
+                            '{game:fruit-merge|Fruit Merge} treina o planejamento de longo prazo; '
+                            'e o quebra-cabeça de blocos 10x10 {game:block-nova|Block Nova} ensina '
+                            'a deixar espaço para peças que você ainda não viu. Para um ritmo mais '
+                            'calmo, {game:mahjong-garden|Mahjong Garden} e {game:fruit-sort|Fruit '
+                            'Sort} recompensam a mesma leitura cuidadosa. Explore toda a categoria '
+                            'de {cat:puzzle|jogos de quebra-cabeça}, ou leia mais guias na nossa '
+                            '{articles|seção de artigos}, e cada sessão tornará o próximo nível um '
+                            'pouco mais fácil.'),
+                           ('h2', 'Perguntas frequentes sobre jogos match 3'),
+                           ('p',
+                            'Qual é o melhor primeiro movimento em um nível match-3? Comece lendo '
+                            'o objetivo e depois procure uma combinação baixa no tabuleiro ou uma '
+                            'preparação que crie uma peça especial. Uma combinação embaixo dispara '
+                            'cascatas, e uma preparação de quatro ou cinco lhe dá uma ferramenta '
+                            'para depois. Evite gastar o primeiro movimento em uma combinação '
+                            'pequena no topo, a menos que o objetivo do nível exija exatamente '
+                            'isso.'),
+                           ('p',
+                            'Como venço um nível em que falho sempre? Jogue de novo com o objetivo '
+                            'em mente e observe onde seus movimentos acabam: normalmente um '
+                            'obstáculo ou uma cor é o problema real. Guarde um reforço para esse '
+                            'momento exato, proteja as preparações de peças especiais e jogue de '
+                            'baixo para gerar cascatas grátis. Uma pausa curta também ajuda: olhos '
+                            'descansados enxergam padrões que olhos cansados deixam passar.'),
+                           ('p',
+                            'Os jogos match 3 são mesmo grátis online? Sim. No GoPlayNova você '
+                            'pode jogar {game:jewel-quest|Jewel Quest} e outros jogos grátis '
+                            'online direto no navegador, sem baixar nem instalar nada. Reforços e '
+                            'recompensas são ganhos jogando, com missões diárias e a roleta '
+                            'diária, então o progresso vem de estratégia e constância, não de '
+                            'gasto.'),
+                           ('p',
+                            'Por qual jogo match-3 os iniciantes devem começar? '
+                            '{game:jewel-quest|Jewel Quest} é um ponto de partida acolhedor: seus '
+                            'primeiros níveis de templo ensinam trocas, especiais e objetivos '
+                            'passo a passo, enquanto missões diárias e sequências tornam o treino '
+                            'recompensador. Quando o básico ficar natural, explore '
+                            '{cat:match-3|mais jogos match 3} e estilos vizinhos de quebra-cabeça '
+                            'para continuar melhorando.')]}}},
+ {'slug': 'browser-games-history-html5',
+  'date': '2026-12-11',
+  'hero': 'browser-games-history.webp',
+  'related': ['solitaire-royal', 'mahjong-garden', 'jewel-quest', 'snake-arena'],
+  'i18n': {'en': {'title': 'From Flash to HTML5: The History and Evolution of Browser Games',
+                  'excerpt': 'From 1990s web toys and Flash portals to instant HTML5 games on any '
+                             'device: how free online games conquered the browser — and where they '
+                             'go next.',
+                  'seo_title': 'History of Browser Games: Flash to HTML5 Free Online Games | '
+                               'GoPlayNova',
+                  'seo_desc': 'Discover the history of browser games, from Flash portals to modern '
+                              'HTML5 free online games. Play instantly on mobile and desktop, no '
+                              'download, no sign-up.',
+                  'body': [('p',
+                            'Today, free online games are only a tap away: open a link, press '
+                            'Play, and a complete game loads in seconds on a phone, tablet or '
+                            'computer. That instant experience feels obvious now, but it is the '
+                            'result of three decades of experiments, dead ends and breakthroughs. '
+                            'The story of browser games runs from tiny 1990s web toys, through the '
+                            'golden age of Flash portals, to modern HTML5 games with 3D graphics, '
+                            'touch controls and saved progress. Understanding that journey '
+                            'explains why the humble web browser quietly became one of the biggest '
+                            'games platforms in the world — and why its best chapter may still be '
+                            'ahead.'),
+                           ('h2', 'The 1990s: small games hidden inside web pages'),
+                           ('p',
+                            'Long before app stores, people were already playing in the browser. '
+                            'Early web pages were mostly text and images, yet developers soon '
+                            'found ways to hide small interactive games inside them using '
+                            'technologies such as Java applets and Shockwave. A snake game here, a '
+                            'card game there, a simple racing or shooting toy elsewhere: by modern '
+                            'standards they were tiny, with basic graphics and short sessions. But '
+                            'they proved something huge. A game that needs no installation, no '
+                            'disc and no powerful console can reach anyone who has a link. That '
+                            'idea — instant access for everybody — has driven browser gaming ever '
+                            'since, and it still defines the best free online games today.'),
+                           ('h2', 'The Flash era: portals ruled the web in the 2000s'),
+                           ('p',
+                            'In the 2000s, Adobe Flash turned that idea into a mass phenomenon. '
+                            'Flash made animation, sound and interactivity far easier to build, so '
+                            'independent creators and small studios produced games at an '
+                            'incredible pace. Portals gathered thousands of titles in one place: '
+                            'racing games, dress-up games, tower defense, stickman adventures, '
+                            'puzzle games and sports games, all free and all one click away. For a '
+                            'whole generation, the school or family computer was the first games '
+                            'machine, and the browser was its library. Timeless classics found a '
+                            'second life online too; modern heirs such as '
+                            '{game:solitaire-royal|Solitaire Royal} and '
+                            '{game:mahjong-garden|Mahjong Garden} still carry that spirit, '
+                            'alongside match-3 favourites like {game:jewel-quest|Jewel Quest}.'),
+                           ('h2', 'Why Flash could not last: plugins, security and phones'),
+                           ('p',
+                            'Flash had a fatal weakness: it was a plugin, an extra piece of '
+                            'software bolted onto the browser rather than part of the web itself. '
+                            'Plugins were heavy, they crashed, and they repeatedly created '
+                            'security problems that browser makers had to patch. Then the '
+                            'smartphone changed everything. Mobile browsers, above all on the '
+                            'iPhone, refused to support Flash, so an entire generation of games '
+                            'simply did not work on the devices people carried everywhere. '
+                            'Developers could see the writing on the wall. Adobe eventually '
+                            'announced the end of Flash, and the plugin was officially '
+                            'discontinued at the end of December 2020. By then, however, a better '
+                            'technology was already waiting to take over.'),
+                           ('h2', 'HTML5, Canvas and WebGL: the browser learns to play'),
+                           ('p',
+                            'That technology was HTML5, working together with Canvas, WebGL and '
+                            'modern JavaScript. HTML5 games run natively inside the browser, with '
+                            'no plugin to install or update. Canvas handles rich, colourful 2D '
+                            'graphics, while WebGL lets the browser use the graphics processor for '
+                            'genuine 3D worlds, lighting and effects. JavaScript engines became '
+                            'fast enough to run complex physics, artificial intelligence and '
+                            'hundreds of moving objects at once. The result is visible everywhere '
+                            'on GoPlayNova: a fast 3D runner such as {game:subway-sprint|Subway '
+                            'Sprint}, a racer like {game:traffic-racer|Traffic Racer}, or a smooth '
+                            'arena game like {game:snake-arena|Snake Arena} would have been '
+                            'unthinkable in the plugin era, yet all of them now start from a '
+                            'simple link.'),
+                           ('h2', 'Mobile browsers and the age of instant play'),
+                           ('p',
+                            "HTML5 arrived just as phones became the main screen in most people's "
+                            'lives, and browser games adapted beautifully. Modern HTML5 games are '
+                            'responsive: the same game reshapes itself for a narrow phone screen, '
+                            'a tablet or a wide desktop monitor. Touch controls replaced the mouse '
+                            'and keyboard, so swiping, tapping and tilting feel natural. '
+                            'Fullscreen mode hides the browser bars and makes a web game feel like '
+                            'an installed app, without using storage space. Most importantly, '
+                            'there is zero friction: no download, no sign-up, no updates and no '
+                            'waiting. You share a link in a chat, a friend taps it, and within '
+                            'seconds you are both playing the same free online games.'),
+                           ('h2', 'Saved progress, PWA features and cloud play'),
+                           ('p',
+                            'Modern browser games also remember you. Using local storage in the '
+                            'browser, a game can save your level, coins, high scores and settings '
+                            'on your device, so you can close the tab and continue tomorrow '
+                            'exactly where you stopped. Progressive web app features go further, '
+                            'letting some sites be added to a home screen and load almost '
+                            'instantly on repeat visits. Larger portals add cloud saves and '
+                            'cross-device play, so progress made on a phone can continue on a '
+                            'computer. Sound has matured too: music and effects now stream and mix '
+                            'in real time. Together, these advances erased most of the old gap '
+                            'between a browser game and a downloaded app, while keeping the link '
+                            'as the only requirement.'),
+                           ('h2', 'Every genre, for every player: why browser games keep growing'),
+                           ('p',
+                            'Another reason for the growth is variety. Because HTML5 games are '
+                            'comparatively quick to build and publish, creators can experiment '
+                            'with every genre imaginable. On a modern portal you will find '
+                            '{cat:puzzle|puzzle games} for a quiet coffee break, '
+                            '{cat:arcade|arcade games} for a two-minute adrenaline rush, '
+                            '{cat:racing|racing games}, {cat:cards|card games}, '
+                            '{cat:strategy|strategy games} and much more, all free. Sharing keeps '
+                            'the audience growing: a link travels through messages and social '
+                            'networks faster than any app-store listing. And because nothing is '
+                            'installed, trying a new game costs nothing — if you do not like it, '
+                            'you simply close the tab and pick another. That freedom is something '
+                            'app stores never quite matched.'),
+                           ('h2', 'The future: WebGPU, streaming and smarter portals'),
+                           ('p',
+                            'The next chapter is already being written. WebGPU, the successor to '
+                            'WebGL, promises console-style graphics and heavy computation directly '
+                            'in the browser. Cloud streaming can deliver demanding games as video '
+                            'to modest devices, while the browser handles controls and menus. '
+                            'Portals are also becoming richer places, mixing games with news, '
+                            'guides and community content — exactly the direction of our '
+                            '{articles|articles section}. Artificial intelligence may help '
+                            'generate levels, opponents and personalised recommendations. Yet the '
+                            'core promise will not change: the best game is the one you can start '
+                            'right now, on the device already in your hand, without paying or '
+                            'installing anything.'),
+                           ('h2', 'Frequently asked questions about browser games'),
+                           ('p',
+                            'What are HTML5 games? HTML5 games are games built with web '
+                            'technologies — HTML5, CSS and JavaScript, often with Canvas or WebGL '
+                            '— that run directly in a browser with no plugin and no download. When '
+                            'did Flash end? Adobe discontinued Flash at the end of December 2020, '
+                            'and browsers removed support for the plugin, which completed the move '
+                            'to HTML5. Can I play free online games on my phone? Yes: modern HTML5 '
+                            'games are designed for touchscreens and small displays, and they run '
+                            'in mobile browsers just as they do on desktop. Do browser games save '
+                            'my progress? Most do, using local storage on your device, and some '
+                            'portals also offer cloud saves so you can continue on another '
+                            'device.'),
+                           ('p',
+                            'From a tiny snake hidden in a 1990s web page to full 3D worlds in '
+                            'your pocket, browser games have travelled an extraordinary road. The '
+                            'technology changed completely, but the magic stayed the same: one '
+                            'link, one tap, and you are playing. Explore our {cat:match-3|match-3 '
+                            'games} or try {game:bubble-pop-kingdom|Bubble Pop Kingdom} and see '
+                            'for yourself how far the browser has come.')]},
+           'ar': {'title': 'من فلاش إلى HTML5: تاريخ ألعاب المتصفح وتطورها',
+                  'excerpt': 'من ألعاب الويب الصغيرة في التسعينيات وبوابات فلاش إلى ألعاب HTML5 '
+                             'الفورية على أي جهاز: كيف غزت الألعاب المجانية المتصفح، وإلى أين تتجه '
+                             'بعد ذلك.',
+                  'seo_title': 'تاريخ ألعاب المتصفح: من فلاش إلى ألعاب أونلاين مجانية | GoPlayNova',
+                  'seo_desc': 'اكتشف تاريخ ألعاب المتصفح من بوابات فلاش إلى ألعاب HTML5 الحديثة. '
+                              'ألعاب أونلاين مجانية تعمل فورًا على الهاتف والحاسوب دون تحميل أو '
+                              'تسجيل.',
+                  'body': [('p',
+                            'اليوم أصبحت ألعاب أونلاين مجانية على بُعد لمسة واحدة فقط: افتح رابطًا '
+                            'واضغط زر اللعب، فتُحمَّل لعبة كاملة خلال ثوانٍ على الهاتف أو الجهاز '
+                            'اللوحي أو الحاسوب. تبدو هذه التجربة الفورية بديهية الآن، لكنها ثمرة '
+                            'ثلاثة عقود من التجارب والطرق المسدودة والاختراقات التقنية. تمتد قصة '
+                            'ألعاب المتصفح من ألعاب الويب الصغيرة في التسعينيات، مرورًا بالعصر '
+                            'الذهبي لبوابات فلاش، وصولًا إلى ألعاب HTML5 الحديثة برسومات ثلاثية '
+                            'الأبعاد وتحكم باللمس وحفظ للتقدم. وفهم هذه الرحلة يفسر لماذا أصبح '
+                            'المتصفح المتواضع بهدوء واحدًا من أكبر منصات الألعاب في العالم، ولماذا '
+                            'قد يكون فصله الأفضل ما يزال في المستقبل.'),
+                           ('h2', 'التسعينيات: ألعاب صغيرة مختبئة داخل صفحات الويب'),
+                           ('p',
+                            'قبل متاجر التطبيقات بزمن طويل، كان الناس يلعبون أصلًا في المتصفح. '
+                            'كانت صفحات الويب الأولى نصوصًا وصورًا في الغالب، لكن المطورين وجدوا '
+                            'سريعًا طرقًا لإخفاء ألعاب تفاعلية صغيرة داخلها بتقنيات مثل تطبيقات '
+                            'جافا المصغرة وشوكويف. لعبة ثعبان هنا، ولعبة ورق هناك، ولعبة سباق أو '
+                            'تصويب بسيطة في مكان آخر: كانت صغيرة بمعايير اليوم، برسومات أساسية '
+                            'وجلسات قصيرة. لكنها أثبتت شيئًا ضخمًا: اللعبة التي لا تحتاج تثبيتًا '
+                            'ولا قرصًا ولا جهاز ألعاب قويًا تصل إلى أي شخص يملك رابطًا. وهذه '
+                            'الفكرة، أي الوصول الفوري للجميع، قادت ألعاب المتصفح منذ ذلك الحين، '
+                            'وما تزال تحدد أفضل ألعاب أونلاين مجانية اليوم.'),
+                           ('h2', 'عصر فلاش: البوابات حكمت الويب في العقد الأول من الألفية'),
+                           ('p',
+                            'في العقد الأول من الألفية، حوّل أدوبي فلاش تلك الفكرة إلى ظاهرة '
+                            'جماهيرية. جعل فلاش الرسوم المتحركة والصوت والتفاعل أسهل بكثير في '
+                            'البناء، فأنتج المبدعون المستقلون والاستوديوهات الصغيرة الألعاب بوتيرة '
+                            'مذهلة. وجمعت البوابات آلاف العناوين في مكان واحد: ألعاب سباقات وألعاب '
+                            'تلبيس ودفاع عن الأبراج ومغامرات رجل العصا وألعاب ألغاز وألعاب رياضية، '
+                            'كلها مجانية وكلها على بُعد نقرة واحدة. وبالنسبة إلى جيل كامل، كان '
+                            'حاسوب المدرسة أو العائلة أول جهاز ألعاب، وكان المتصفح مكتبته. كما '
+                            'وجدت الكلاسيكيات الخالدة حياة ثانية على الإنترنت؛ فما تزال وريثاتها '
+                            'الحديثة مثل {game:solitaire-royal|Solitaire Royal} '
+                            'و{game:mahjong-garden|Mahjong Garden} تحمل تلك الروح، إلى جانب ألعاب '
+                            'المطابقة المحبوبة مثل {game:jewel-quest|Jewel Quest}.'),
+                           ('h2', 'لماذا لم يستطع فلاش الاستمرار: الإضافات والأمن والهواتف'),
+                           ('p',
+                            'كان لفلاش ضعف قاتل: فقد كان إضافة، أي قطعة برمجية إضافية تُركَّب على '
+                            'المتصفح بدل أن تكون جزءًا من الويب نفسه. كانت الإضافات ثقيلة وتنهار '
+                            'وتخلق مرارًا مشكلات أمنية تضطر صانعي المتصفحات إلى إصلاحها. ثم غيّر '
+                            'الهاتف الذكي كل شيء؛ إذ رفضت متصفحات الهواتف، وعلى رأسها آيفون، دعم '
+                            'فلاش، فلم تعد جيلًا كاملًا من الألعاب تعمل على الأجهزة التي يحملها '
+                            'الناس في كل مكان. ورأى المطورون النهاية قادمة بوضوح، فأعلنت أدوبي في '
+                            'النهاية وقف فلاش، وأُوقف المكون الإضافي رسميًا نهاية ديسمبر 2020. لكن '
+                            'بحلول ذلك الوقت، كانت تقنية أفضل تنتظر أصلًا لتتولى المهمة.'),
+                           ('h2', 'HTML5 وCanvas وWebGL: المتصفح يتعلم اللعب'),
+                           ('p',
+                            'كانت تلك التقنية هي HTML5، تعمل مع Canvas وWebGL وجافاسكريبت الحديثة. '
+                            'تعمل ألعاب HTML5 بصورة أصلية داخل المتصفح، دون إضافة تُثبَّت أو '
+                            'تُحدَّث. تتولى Canvas الرسومات الغنية الملونة ثنائية الأبعاد، بينما '
+                            'تتيح WebGL للمتصفح استخدام معالج الرسومات لبناء عوالم ثلاثية الأبعاد '
+                            'حقيقية بإضاءة ومؤثرات. وأصبحت محركات جافاسكريبت سريعة بما يكفي لتشغيل '
+                            'فيزياء معقدة وذكاء اصطناعي ومئات العناصر المتحركة في آن واحد. '
+                            'والنتيجة ظاهرة في كل مكان على GoPlayNova: فلعبة عدّاء ثلاثية الأبعاد '
+                            'سريعة مثل {game:subway-sprint|Subway Sprint}، أو لعبة سباق مثل '
+                            '{game:traffic-racer|Traffic Racer}، أو لعبة ساحة سلسة مثل '
+                            '{game:snake-arena|Snake Arena}، كانت مستحيلة في عصر الإضافات، لكنها '
+                            'كلها تبدأ اليوم من رابط بسيط.'),
+                           ('h2', 'متصفحات الهواتف وعصر اللعب الفوري'),
+                           ('p',
+                            'وصلت HTML5 في الوقت الذي أصبحت فيه الهواتف الشاشة الرئيسية في حياة '
+                            'معظم الناس، وتكيفت ألعاب المتصفح بصورة رائعة. فألعاب HTML5 الحديثة '
+                            'متجاوبة: اللعبة نفسها تعيد تشكيل نفسها لشاشة هاتف ضيقة أو جهاز لوحي '
+                            'أو شاشة حاسوب واسعة. وحل التحكم باللمس محل الفأرة ولوحة المفاتيح، '
+                            'فأصبح التمرير والنقر والإمالة أمورًا طبيعية. ويخفي وضع ملء الشاشة '
+                            'أشرطة المتصفح فيجعل لعبة الويب تبدو كتطبيق مثبّت، دون استهلاك مساحة '
+                            'تخزين. والأهم من ذلك كله انعدام الاحتكاك: دون تحميل ودون تسجيل ودون '
+                            'تحديثات ودون انتظار. تشارك رابطًا في محادثة، فينقره صديق، وخلال ثوانٍ '
+                            'تلعبان معًا الألعاب المجانية نفسها.'),
+                           ('h2', 'حفظ التقدم وميزات PWA واللعب السحابي'),
+                           ('p',
+                            'كما أصبحت ألعاب المتصفح الحديثة تتذكرك. فباستخدام التخزين المحلي في '
+                            'المتصفح، تستطيع اللعبة حفظ مستواك وعملاتك وأعلى نتائجك وإعداداتك على '
+                            'جهازك، فتغلق علامة التبويب وتكمل غدًا من حيث توقفت بالضبط. وتذهب '
+                            'ميزات تطبيقات الويب التقدمية أبعد من ذلك، إذ تتيح إضافة بعض المواقع '
+                            'إلى الشاشة الرئيسية وتحميلها فورًا تقريبًا عند الزيارات المتكررة. '
+                            'وتضيف البوابات الأكبر الحفظ السحابي واللعب عبر الأجهزة، فيستمر التقدم '
+                            'المحرز على الهاتف على الحاسوب. ونضج الصوت أيضًا: فالموسيقى والمؤثرات '
+                            'تُبث وتُمزج الآن في الوقت الحقيقي. ومعًا، محَت هذه التطورات معظم '
+                            'الفجوة القديمة بين لعبة المتصفح والتطبيق المحمَّل، مع بقاء الرابط هو '
+                            'الشرط الوحيد.'),
+                           ('h2', 'كل الأنواع ولكل لاعب: لماذا تستمر ألعاب المتصفح في النمو؟'),
+                           ('p',
+                            'سبب آخر للنمو هو التنوع. فلأن ألعاب HTML5 سريعة البناء والنشر نسبيًا، '
+                            'يستطيع المبدعون تجربة كل نوع يمكن تخيله. ففي بوابة حديثة ستجد '
+                            '{cat:puzzle|ألعاب ألغاز} لاستراحة قهوة هادئة، و{cat:arcade|ألعاب '
+                            'آركيد} لدفعة أدرينالين من دقيقتين، و{cat:racing|ألعاب سباقات}، '
+                            'و{cat:cards|ألعاب ورق}، و{cat:strategy|ألعاب استراتيجية} وأكثر من ذلك '
+                            'بكثير، وكلها مجانية. وتبقي المشاركة الجمهور في نمو مستمر: فالرابط '
+                            'يسافر عبر الرسائل والشبكات الاجتماعية أسرع من أي قائمة في متجر '
+                            'تطبيقات. ولأنه لا يُثبَّت شيء، فإن تجربة لعبة جديدة لا تكلف شيئًا؛ '
+                            'فإن لم تعجبك، تغلق علامة التبويب ببساطة وتختار أخرى. وهذه حرية لم '
+                            'يضاهها متجر تطبيقات تمامًا أبدًا.'),
+                           ('h2', 'المستقبل: WebGPU والبث والبوابات الأذكى'),
+                           ('p',
+                            'الفصل التالي يُكتب أصلًا. فتقنية WebGPU، خليفة WebGL، تعد برسومات '
+                            'بمستوى أجهزة الألعاب وحسابات ثقيلة مباشرة في المتصفح. ويستطيع البث '
+                            'السحابي إيصال الألعاب المتطلبة كفيديو إلى أجهزة متواضعة، بينما يتولى '
+                            'المتصفح التحكم والقوائم. كما تصبح البوابات أماكن أغنى، تخلط الألعاب '
+                            'بالأخبار والأدلة ومحتوى المجتمع، وهو بالضبط اتجاه {articles|قسم '
+                            'مقالاتنا}. وقد يساعد الذكاء الاصطناعي في توليد المستويات والخصوم '
+                            'والتوصيات الشخصية. لكن الوعد الأساسي لن يتغير: أفضل لعبة هي التي '
+                            'تستطيع بدءها الآن، على الجهاز الموجود في يدك أصلًا، دون دفع أو تثبيت '
+                            'أي شيء.'),
+                           ('h2', 'أسئلة شائعة عن ألعاب المتصفح'),
+                           ('p',
+                            'ما ألعاب HTML5؟ هي ألعاب مبنية بتقنيات الويب، أي HTML5 وCSS '
+                            'وجافاسكريبت، وغالبًا مع Canvas أو WebGL، وتعمل مباشرة في المتصفح دون '
+                            'إضافة ودون تحميل. متى انتهى فلاش؟ أوقفت أدوبي فلاش نهاية ديسمبر 2020، '
+                            'وأزالت المتصفحات دعم الإضافة، فاكتمل الانتقال إلى HTML5. هل أستطيع '
+                            'لعب ألعاب أونلاين مجانية على هاتفي؟ نعم، فألعاب HTML5 الحديثة مصممة '
+                            'لشاشات اللمس والشاشات الصغيرة، وتعمل في متصفحات الهواتف كما تعمل على '
+                            'الحاسوب. هل تحفظ ألعاب المتصفح تقدمي؟ معظمها يفعل ذلك باستخدام '
+                            'التخزين المحلي على جهازك، وبعض البوابات تقدم أيضًا حفظًا سحابيًا '
+                            'لتكمل على جهاز آخر.'),
+                           ('p',
+                            'من ثعبان صغير مختبئ في صفحة ويب من التسعينيات إلى عوالم ثلاثية '
+                            'الأبعاد كاملة في جيبك، قطعت ألعاب المتصفح طريقًا استثنائيًا. تغيرت '
+                            'التقنية بالكامل، لكن السحر بقي نفسه: رابط واحد ولمسة واحدة وأنت تلعب. '
+                            'استكشف {cat:match-3|ألعاب المطابقة الثلاثية} لدينا أو جرّب '
+                            '{game:bubble-pop-kingdom|Bubble Pop Kingdom} واكتشف بنفسك إلى أين وصل '
+                            'المتصفح.')]},
+           'fr': {'title': 'De Flash à HTML5 : histoire et évolution des jeux par navigateur',
+                  'excerpt': 'Des petits jeux web des années 1990 et des portails Flash aux jeux '
+                             'HTML5 instantanés sur tous les appareils : comment les jeux en ligne '
+                             'gratuits ont conquis le navigateur.',
+                  'seo_title': 'Histoire des jeux par navigateur : Flash, HTML5 et jeux gratuits | '
+                               'GoPlayNova',
+                  'seo_desc': "L'histoire des jeux par navigateur, des portails Flash aux jeux "
+                              'HTML5. Jeux en ligne gratuits instantanés sur mobile et ordinateur, '
+                              'sans téléchargement.',
+                  'body': [('p',
+                            "Aujourd'hui, les jeux en ligne gratuits sont à un toucher de distance "
+                            ': ouvrez un lien, appuyez sur Jouer, et un jeu complet se charge en '
+                            'quelques secondes sur un téléphone, une tablette ou un ordinateur. '
+                            'Cette expérience instantanée semble évidente, mais elle est le '
+                            "résultat de trois décennies d'expériences, d'impasses et de percées. "
+                            "L'histoire des jeux par navigateur va des petits jeux web des années "
+                            "1990 à l'âge d'or des portails Flash, jusqu'aux jeux HTML5 modernes "
+                            'avec graphismes 3D, commandes tactiles et progression sauvegardée. '
+                            'Comprendre ce parcours explique pourquoi le modeste navigateur web '
+                            "est devenu discrètement l'une des plus grandes plateformes de jeu au "
+                            'monde, et pourquoi son meilleur chapitre est peut-être encore à '
+                            'venir.'),
+                           ('h2', 'Les années 1990 : de petits jeux cachés dans les pages web'),
+                           ('p',
+                            "Bien avant les boutiques d'applications, on jouait déjà dans le "
+                            "navigateur. Les premières pages web n'étaient guère que du texte et "
+                            "des images, mais les développeurs ont vite trouvé le moyen d'y cacher "
+                            'de petits jeux interactifs grâce à des technologies comme les applets '
+                            'Java et Shockwave. Un jeu de serpent ici, un jeu de cartes là, un '
+                            'petit jeu de course ou de tir ailleurs : minuscules selon les '
+                            'critères actuels, avec des graphismes simples et des sessions '
+                            "courtes. Mais ils ont prouvé quelque chose d'énorme : un jeu sans "
+                            'installation, sans disque et sans console puissante peut atteindre '
+                            "quiconque possède un lien. Cette idée, l'accès instantané pour tous, "
+                            'guide le jeu par navigateur depuis lors et définit encore les '
+                            "meilleurs jeux en ligne gratuits d'aujourd'hui."),
+                           ('h2',
+                            "L'ère Flash : les portails régnaient sur le web dans les années 2000"),
+                           ('p',
+                            'Dans les années 2000, Adobe Flash a transformé cette idée en '
+                            "phénomène de masse. Flash rendait l'animation, le son et "
+                            "l'interactivité bien plus faciles à créer, si bien que créateurs "
+                            'indépendants et petits studios produisaient des jeux à un rythme '
+                            'incroyable. Les portails rassemblaient des milliers de titres au même '
+                            "endroit : jeux de course, jeux d'habillage, tower defense, aventures "
+                            'stickman, jeux de puzzle et jeux de sport, tous gratuits et à un '
+                            "clic. Pour toute une génération, l'ordinateur de l'école ou de la "
+                            'famille fut la première machine de jeu, et le navigateur sa '
+                            'bibliothèque. Les classiques intemporels ont aussi trouvé une seconde '
+                            'vie en ligne ; leurs héritiers modernes comme '
+                            '{game:solitaire-royal|Solitaire Royal} et '
+                            '{game:mahjong-garden|Mahjong Garden} portent encore cet esprit, aux '
+                            'côtés de favoris match-3 comme {game:jewel-quest|Jewel Quest}.'),
+                           ('h2',
+                            'Pourquoi Flash ne pouvait pas durer : plugins, sécurité et '
+                            'téléphones'),
+                           ('p',
+                            "Flash avait une faiblesse fatale : c'était un plugin, un logiciel "
+                            "supplémentaire greffé au navigateur plutôt qu'une partie du web "
+                            'lui-même. Les plugins étaient lourds, plantaient et créaient sans '
+                            'cesse des problèmes de sécurité que les fabricants de navigateurs '
+                            'devaient corriger. Puis le smartphone a tout changé : les navigateurs '
+                            'mobiles, surtout sur iPhone, ont refusé de prendre en charge Flash, '
+                            "si bien qu'une génération entière de jeux ne fonctionnait tout "
+                            "simplement pas sur les appareils que l'on emporte partout. Les "
+                            'développeurs voyaient la fin approcher. Adobe a fini par annoncer la '
+                            'fin de Flash, et le plugin a été officiellement arrêté fin décembre '
+                            '2020. Mais à ce moment-là, une meilleure technologie attendait déjà '
+                            'de prendre le relais.'),
+                           ('h2', 'HTML5, Canvas et WebGL : le navigateur apprend à jouer'),
+                           ('p',
+                            "Cette technologie, c'était HTML5, associé à Canvas, WebGL et au "
+                            'JavaScript moderne. Les jeux HTML5 fonctionnent nativement dans le '
+                            'navigateur, sans plugin à installer ou à mettre à jour. Canvas gère '
+                            'des graphismes 2D riches et colorés, tandis que WebGL permet au '
+                            "navigateur d'utiliser le processeur graphique pour de véritables "
+                            'mondes 3D, avec éclairage et effets. Les moteurs JavaScript sont '
+                            'devenus assez rapides pour gérer une physique complexe, une '
+                            "intelligence artificielle et des centaines d'objets en mouvement à la "
+                            'fois. Le résultat est visible partout sur GoPlayNova : un runner 3D '
+                            'rapide comme {game:subway-sprint|Subway Sprint}, un jeu de course '
+                            "comme {game:traffic-racer|Traffic Racer} ou un jeu d'arène fluide "
+                            "comme {game:snake-arena|Snake Arena} auraient été impensables à l'ère "
+                            "des plugins, et pourtant tous commencent aujourd'hui par un simple "
+                            'lien.'),
+                           ('h2', 'Navigateurs mobiles et ère du jeu instantané'),
+                           ('p',
+                            "HTML5 est arrivé au moment où les téléphones devenaient l'écran "
+                            "principal de la plupart des gens, et les jeux par navigateur s'y sont "
+                            'magnifiquement adaptés. Les jeux HTML5 modernes sont responsifs : le '
+                            'même jeu se remodèle pour un écran de téléphone étroit, une tablette '
+                            'ou un grand moniteur. Les commandes tactiles ont remplacé souris et '
+                            'clavier, si bien que glisser, toucher et incliner semblent naturels. '
+                            'Le mode plein écran masque les barres du navigateur et donne à un jeu '
+                            "web l'allure d'une application installée, sans occuper d'espace de "
+                            "stockage. Surtout, il n'y a aucune friction : sans téléchargement, "
+                            'sans inscription, sans mises à jour et sans attente. Vous partagez un '
+                            'lien dans une discussion, un ami le touche, et en quelques secondes '
+                            'vous jouez ensemble aux mêmes jeux gratuits.'),
+                           ('h2', 'Progression sauvegardée, fonctions PWA et jeu cloud'),
+                           ('p',
+                            'Les jeux par navigateur modernes se souviennent aussi de vous. Grâce '
+                            'au stockage local du navigateur, un jeu peut sauvegarder votre '
+                            'niveau, vos pièces, vos meilleurs scores et vos réglages sur votre '
+                            "appareil : fermez l'onglet et reprenez demain exactement où vous vous "
+                            "étiez arrêté. Les fonctions d'application web progressive vont plus "
+                            "loin, permettant d'ajouter certains sites à l'écran d'accueil et de "
+                            'les charger presque instantanément lors des visites suivantes. Les '
+                            'grands portails ajoutent sauvegardes cloud et jeu multi-appareils, si '
+                            "bien qu'une progression réalisée sur téléphone peut continuer sur "
+                            'ordinateur. Le son a aussi mûri : musique et effets sont désormais '
+                            'diffusés et mixés en temps réel. Ensemble, ces avancées ont effacé '
+                            "l'essentiel de l'ancien écart entre un jeu par navigateur et une "
+                            'application téléchargée, tout en ne gardant que le lien comme seule '
+                            'exigence.'),
+                           ('h2',
+                            'Tous les genres, pour tous les joueurs : pourquoi les jeux par '
+                            'navigateur grandissent'),
+                           ('p',
+                            'Une autre raison de cette croissance est la variété. Comme les jeux '
+                            'HTML5 sont relativement rapides à créer et à publier, les créateurs '
+                            'peuvent expérimenter tous les genres imaginables. Sur un portail '
+                            'moderne, vous trouverez des {cat:puzzle|jeux de puzzle} pour une '
+                            "pause café tranquille, des {cat:arcade|jeux d'arcade} pour deux "
+                            "minutes d'adrénaline, des {cat:racing|jeux de course}, des "
+                            '{cat:cards|jeux de cartes}, des {cat:strategy|jeux de stratégie} et '
+                            'bien plus, tous gratuits. Le partage fait grandir le public : un lien '
+                            'voyage dans les messages et les réseaux sociaux plus vite que '
+                            "n'importe quelle fiche de boutique d'applications. Et comme rien "
+                            "n'est installé, essayer un nouveau jeu ne coûte rien : s'il ne vous "
+                            "plaît pas, fermez simplement l'onglet et choisissez-en un autre. "
+                            "C'est une liberté que les boutiques d'applications n'ont jamais tout "
+                            'à fait égalée.'),
+                           ('h2', "L'avenir : WebGPU, streaming et portails plus intelligents"),
+                           ('p',
+                            "Le prochain chapitre s'écrit déjà. WebGPU, successeur de WebGL, "
+                            'promet des graphismes dignes des consoles et des calculs lourds '
+                            'directement dans le navigateur. Le streaming cloud peut livrer des '
+                            'jeux exigeants en vidéo à des appareils modestes, pendant que le '
+                            'navigateur gère commandes et menus. Les portails deviennent aussi des '
+                            'lieux plus riches, mêlant jeux, actualités, guides et contenu '
+                            'communautaire, exactement la direction de notre {articles|section '
+                            "articles}. L'intelligence artificielle pourrait aider à générer "
+                            'niveaux, adversaires et recommandations personnalisées. Pourtant, la '
+                            'promesse centrale ne changera pas : le meilleur jeu est celui que '
+                            "vous pouvez commencer tout de suite, sur l'appareil déjà dans votre "
+                            'main, sans rien payer ni installer.'),
+                           ('h2', 'Questions fréquentes sur les jeux par navigateur'),
+                           ('p',
+                            'Que sont les jeux HTML5 ? Ce sont des jeux construits avec les '
+                            'technologies du web, HTML5, CSS et JavaScript, souvent avec Canvas ou '
+                            'WebGL, qui fonctionnent directement dans un navigateur, sans plugin '
+                            'ni téléchargement. Quand Flash a-t-il pris fin ? Adobe a arrêté Flash '
+                            'fin décembre 2020 et les navigateurs ont retiré la prise en charge du '
+                            'plugin, achevant le passage à HTML5. Puis-je jouer à des jeux en '
+                            'ligne gratuits sur mon téléphone ? Oui : les jeux HTML5 modernes sont '
+                            'conçus pour les écrans tactiles et les petits affichages, et ils '
+                            'fonctionnent dans les navigateurs mobiles comme sur ordinateur. Les '
+                            'jeux par navigateur sauvegardent-ils ma progression ? La plupart oui, '
+                            'grâce au stockage local de votre appareil, et certains portails '
+                            'offrent aussi des sauvegardes cloud pour continuer sur un autre '
+                            'appareil.'),
+                           ('p',
+                            "D'un petit serpent caché dans une page web des années 1990 à des "
+                            'mondes 3D complets dans votre poche, les jeux par navigateur ont '
+                            'parcouru un chemin extraordinaire. La technologie a complètement '
+                            'changé, mais la magie est restée la même : un lien, un toucher, et '
+                            'vous jouez. Explorez nos {cat:match-3|jeux match-3} ou essayez '
+                            '{game:bubble-pop-kingdom|Bubble Pop Kingdom} et voyez par vous-même '
+                            'le chemin parcouru par le navigateur.')]},
+           'es': {'title': 'De Flash a HTML5: historia y evolución de los juegos de navegador',
+                  'excerpt': 'De los pequeños juegos web de los años noventa y los portales Flash '
+                             'a los juegos HTML5 instantáneos en cualquier dispositivo: cómo los '
+                             'juegos gratis online conquistaron el navegador.',
+                  'seo_title': 'Historia de los juegos de navegador: Flash, HTML5 y juegos gratis '
+                               '| GoPlayNova',
+                  'seo_desc': 'La historia de los juegos de navegador, de Flash a los juegos '
+                              'HTML5. Juegos gratis online instantáneos en móvil y ordenador, sin '
+                              'descargar.',
+                  'body': [('p',
+                            'Hoy, los juegos gratis online están a un toque de distancia: abre un '
+                            'enlace, pulsa Jugar y un juego completo se carga en segundos en un '
+                            'móvil, una tableta o un ordenador. Esa experiencia instantánea parece '
+                            'obvia ahora, pero es el resultado de tres décadas de experimentos, '
+                            'callejones sin salida y avances decisivos. La historia de los juegos '
+                            'de navegador va de los pequeños juegos web de los años noventa a la '
+                            'edad de oro de los portales Flash, hasta los juegos HTML5 modernos '
+                            'con gráficos 3D, controles táctiles y progreso guardado. Entender ese '
+                            'recorrido explica por qué el humilde navegador web se convirtió en '
+                            'silencio en una de las mayores plataformas de juegos del mundo, y por '
+                            'qué su mejor capítulo quizá aún está por llegar.'),
+                           ('h2', 'Los años noventa: pequeños juegos escondidos en páginas web'),
+                           ('p',
+                            'Mucho antes de las tiendas de aplicaciones, la gente ya jugaba en el '
+                            'navegador. Las primeras páginas web eran sobre todo texto e imágenes, '
+                            'pero los desarrolladores pronto encontraron formas de esconder '
+                            'pequeños juegos interactivos en ellas con tecnologías como los '
+                            'applets de Java y Shockwave. Un juego de la serpiente aquí, un juego '
+                            'de cartas allá, un sencillo juego de carreras o de disparos en otro '
+                            'lugar: diminutos para los estándares actuales, con gráficos básicos y '
+                            'sesiones cortas. Pero demostraron algo enorme: un juego que no '
+                            'necesita instalación, ni disco, ni una consola potente puede llegar a '
+                            'cualquiera que tenga un enlace. Esa idea, el acceso instantáneo para '
+                            'todos, ha guiado los juegos de navegador desde entonces y aún define '
+                            'los mejores juegos gratis online de hoy.'),
+                           ('h2', 'La era Flash: los portales dominaban la web en los años 2000'),
+                           ('p',
+                            'En los años 2000, Adobe Flash convirtió esa idea en un fenómeno de '
+                            'masas. Flash hizo la animación, el sonido y la interactividad mucho '
+                            'más fáciles de crear, así que creadores independientes y pequeños '
+                            'estudios producían juegos a un ritmo increíble. Los portales reunían '
+                            'miles de títulos en un solo lugar: juegos de carreras, juegos de '
+                            'vestir, defensa de torres, aventuras stickman, puzles y juegos '
+                            'deportivos, todos gratis y a un clic. Para toda una generación, el '
+                            'ordenador de la escuela o de casa fue la primera máquina de juegos, y '
+                            'el navegador su biblioteca. Los clásicos atemporales también '
+                            'encontraron una segunda vida online; sus herederos modernos como '
+                            '{game:solitaire-royal|Solitaire Royal} y {game:mahjong-garden|Mahjong '
+                            'Garden} aún llevan ese espíritu, junto a favoritos match-3 como '
+                            '{game:jewel-quest|Jewel Quest}.'),
+                           ('h2',
+                            'Por qué Flash no podía durar: complementos, seguridad y teléfonos'),
+                           ('p',
+                            'Flash tenía una debilidad fatal: era un complemento, una pieza extra '
+                            'de software acoplada al navegador en lugar de formar parte de la '
+                            'propia web. Los complementos eran pesados, se cerraban y creaban una '
+                            'y otra vez problemas de seguridad que los fabricantes de navegadores '
+                            'debían corregir. Después el teléfono inteligente lo cambió todo: los '
+                            'navegadores móviles, sobre todo en el iPhone, se negaron a admitir '
+                            'Flash, así que toda una generación de juegos simplemente no '
+                            'funcionaba en los dispositivos que la gente lleva a todas partes. Los '
+                            'desarrolladores veían venir el final. Adobe acabó anunciando el fin '
+                            'de Flash, y el complemento se retiró oficialmente a finales de '
+                            'diciembre de 2020. Pero para entonces, una tecnología mejor ya '
+                            'esperaba para tomar el relevo.'),
+                           ('h2', 'HTML5, Canvas y WebGL: el navegador aprende a jugar'),
+                           ('p',
+                            'Esa tecnología era HTML5, trabajando junto a Canvas, WebGL y el '
+                            'JavaScript moderno. Los juegos HTML5 funcionan de forma nativa dentro '
+                            'del navegador, sin complemento que instalar o actualizar. Canvas se '
+                            'encarga de gráficos 2D ricos y coloridos, mientras WebGL permite al '
+                            'navegador usar el procesador gráfico para mundos 3D auténticos, con '
+                            'iluminación y efectos. Los motores de JavaScript se volvieron lo '
+                            'bastante rápidos para ejecutar física compleja, inteligencia '
+                            'artificial y cientos de objetos en movimiento a la vez. El resultado '
+                            'se ve en todo GoPlayNova: un runner 3D rápido como '
+                            '{game:subway-sprint|Subway Sprint}, un juego de carreras como '
+                            '{game:traffic-racer|Traffic Racer} o un juego de arena fluido como '
+                            '{game:snake-arena|Snake Arena} habrían sido impensables en la era de '
+                            'los complementos, y sin embargo hoy todos empiezan desde un simple '
+                            'enlace.'),
+                           ('h2', 'Navegadores móviles y la era del juego instantáneo'),
+                           ('p',
+                            'HTML5 llegó justo cuando los teléfonos se convertían en la pantalla '
+                            'principal de la mayoría de la gente, y los juegos de navegador se '
+                            'adaptaron de maravilla. Los juegos HTML5 modernos son adaptables: el '
+                            'mismo juego se remodela para una pantalla estrecha de móvil, una '
+                            'tableta o un monitor ancho de escritorio. Los controles táctiles '
+                            'sustituyeron al ratón y al teclado, así que deslizar, tocar e '
+                            'inclinar se siente natural. El modo de pantalla completa oculta las '
+                            'barras del navegador y hace que un juego web parezca una aplicación '
+                            'instalada, sin usar espacio de almacenamiento. Y lo más importante: '
+                            'fricción cero, sin descargas, sin registro, sin actualizaciones y sin '
+                            'esperas. Compartes un enlace en un chat, un amigo lo toca y en '
+                            'segundos ambos estáis jugando a los mismos juegos gratis.'),
+                           ('h2', 'Progreso guardado, funciones PWA y juego en la nube'),
+                           ('p',
+                            'Los juegos de navegador modernos también te recuerdan. Usando el '
+                            'almacenamiento local del navegador, un juego puede guardar tu nivel, '
+                            'tus monedas, tus mejores puntuaciones y tus ajustes en tu '
+                            'dispositivo, así que cierras la pestaña y continúas mañana '
+                            'exactamente donde lo dejaste. Las funciones de aplicación web '
+                            'progresiva van más lejos, permitiendo añadir algunos sitios a la '
+                            'pantalla de inicio y cargarlos casi al instante en visitas repetidas. '
+                            'Los portales más grandes añaden guardado en la nube y juego entre '
+                            'dispositivos, para que el progreso hecho en el móvil continúe en el '
+                            'ordenador. El sonido también ha madurado: la música y los efectos '
+                            'ahora se transmiten y se mezclan en tiempo real. Juntos, estos '
+                            'avances borraron casi toda la antigua brecha entre un juego de '
+                            'navegador y una aplicación descargada, manteniendo el enlace como '
+                            'único requisito.'),
+                           ('h2',
+                            'Todos los géneros, para todos los jugadores: por qué crecen los '
+                            'juegos de navegador'),
+                           ('p',
+                            'Otra razón del crecimiento es la variedad. Como los juegos HTML5 son '
+                            'relativamente rápidos de crear y publicar, los creadores pueden '
+                            'experimentar con todos los géneros imaginables. En un portal moderno '
+                            'encontrarás {cat:puzzle|puzles} para una pausa tranquila de café, '
+                            '{cat:arcade|juegos arcade} para dos minutos de adrenalina, '
+                            '{cat:racing|juegos de carreras}, {cat:cards|juegos de cartas}, '
+                            '{cat:strategy|juegos de estrategia} y mucho más, todo gratis. '
+                            'Compartir hace crecer el público: un enlace viaja por mensajes y '
+                            'redes sociales más rápido que cualquier ficha de tienda de '
+                            'aplicaciones. Y como no se instala nada, probar un juego nuevo no '
+                            'cuesta nada: si no te gusta, simplemente cierras la pestaña y eliges '
+                            'otro. Es una libertad que las tiendas de aplicaciones nunca igualaron '
+                            'del todo.'),
+                           ('h2', 'El futuro: WebGPU, streaming y portales más inteligentes'),
+                           ('p',
+                            'El próximo capítulo ya se está escribiendo. WebGPU, el sucesor de '
+                            'WebGL, promete gráficos de nivel consola y cálculos pesados '
+                            'directamente en el navegador. El streaming en la nube puede entregar '
+                            'juegos exigentes como vídeo a dispositivos modestos, mientras el '
+                            'navegador gestiona controles y menús. Los portales también se '
+                            'convierten en lugares más ricos, mezclando juegos con noticias, guías '
+                            'y contenido de la comunidad, exactamente la dirección de nuestra '
+                            '{articles|sección de artículos}. La inteligencia artificial podría '
+                            'ayudar a generar niveles, rivales y recomendaciones personalizadas. '
+                            'Pero la promesa central no cambiará: el mejor juego es el que puedes '
+                            'empezar ahora mismo, en el dispositivo que ya tienes en la mano, sin '
+                            'pagar ni instalar nada.'),
+                           ('h2', 'Preguntas frecuentes sobre los juegos de navegador'),
+                           ('p',
+                            '¿Qué son los juegos HTML5? Son juegos construidos con tecnologías '
+                            'web, HTML5, CSS y JavaScript, a menudo con Canvas o WebGL, que '
+                            'funcionan directamente en un navegador, sin complemento ni descarga. '
+                            '¿Cuándo terminó Flash? Adobe retiró Flash a finales de diciembre de '
+                            '2020 y los navegadores eliminaron la compatibilidad con el '
+                            'complemento, completando el paso a HTML5. ¿Puedo jugar a juegos '
+                            'gratis online en mi móvil? Sí: los juegos HTML5 modernos están '
+                            'diseñados para pantallas táctiles y pantallas pequeñas, y funcionan '
+                            'en navegadores móviles igual que en escritorio. ¿Los juegos de '
+                            'navegador guardan mi progreso? La mayoría sí, usando el '
+                            'almacenamiento local de tu dispositivo, y algunos portales también '
+                            'ofrecen guardado en la nube para continuar en otro dispositivo.'),
+                           ('p',
+                            'De una pequeña serpiente escondida en una página web de los noventa a '
+                            'mundos 3D completos en tu bolsillo, los juegos de navegador han '
+                            'recorrido un camino extraordinario. La tecnología cambió por '
+                            'completo, pero la magia siguió siendo la misma: un enlace, un toque y '
+                            'ya estás jugando. Explora nuestros {cat:match-3|juegos match-3} o '
+                            'prueba {game:bubble-pop-kingdom|Bubble Pop Kingdom} y comprueba por '
+                            'ti mismo hasta dónde ha llegado el navegador.')]},
+           'pt': {'title': 'Do Flash ao HTML5: história e evolução dos jogos de navegador',
+                  'excerpt': 'Dos pequenos jogos web dos anos 1990 e dos portais Flash aos jogos '
+                             'HTML5 instantâneos em qualquer aparelho: como os jogos grátis online '
+                             'conquistaram o navegador.',
+                  'seo_title': 'História dos jogos de navegador: Flash, HTML5 e jogos grátis | '
+                               'GoPlayNova',
+                  'seo_desc': 'Descubra a história dos jogos de navegador, dos portais Flash aos '
+                              'jogos HTML5 modernos. Jogos grátis online instantâneos no celular e '
+                              'computador, sem baixar.',
+                  'body': [('p',
+                            'Hoje, os jogos grátis online estão a um toque de distância: abra um '
+                            'link, aperte Jogar e um jogo completo carrega em segundos num '
+                            'celular, tablet ou computador. Essa experiência instantânea parece '
+                            'óbvia agora, mas é o resultado de três décadas de experimentos, becos '
+                            'sem saída e avanços decisivos. A história dos jogos de navegador vai '
+                            'dos pequenos jogos web dos anos 1990 à era de ouro dos portais Flash, '
+                            'até os jogos HTML5 modernos com gráficos 3D, controles de toque e '
+                            'progresso salvo. Entender esse percurso explica por que o humilde '
+                            'navegador web virou silenciosamente uma das maiores plataformas de '
+                            'jogos do mundo, e por que seu melhor capítulo talvez ainda esteja por '
+                            'vir.'),
+                           ('h2', 'Os anos 1990: pequenos jogos escondidos em páginas web'),
+                           ('p',
+                            'Muito antes das lojas de aplicativos, as pessoas já jogavam no '
+                            'navegador. As primeiras páginas web eram sobretudo texto e imagens, '
+                            'mas os desenvolvedores logo encontraram formas de esconder pequenos '
+                            'jogos interativos nelas com tecnologias como applets Java e '
+                            'Shockwave. Um jogo da cobrinha aqui, um jogo de cartas ali, um '
+                            'joguinho simples de corrida ou tiro em outro lugar: minúsculos para '
+                            'os padrões de hoje, com gráficos básicos e sessões curtas. Mas '
+                            'provaram algo enorme: um jogo que não precisa de instalação, nem de '
+                            'disco, nem de um console potente alcança qualquer pessoa com um link. '
+                            'Essa ideia, o acesso instantâneo para todos, guia os jogos de '
+                            'navegador desde então e ainda define os melhores jogos grátis online '
+                            'de hoje.'),
+                           ('h2', 'A era Flash: os portais dominavam a web nos anos 2000'),
+                           ('p',
+                            'Nos anos 2000, o Adobe Flash transformou essa ideia num fenômeno de '
+                            'massa. O Flash tornou animação, som e interatividade muito mais '
+                            'fáceis de criar, então criadores independentes e pequenos estúdios '
+                            'produziam jogos num ritmo incrível. Os portais reuniam milhares de '
+                            'títulos num só lugar: jogos de corrida, jogos de vestir, tower '
+                            'defense, aventuras stickman, quebra-cabeças e jogos de esporte, todos '
+                            'grátis e a um clique. Para uma geração inteira, o computador da '
+                            'escola ou de casa foi a primeira máquina de jogos, e o navegador, sua '
+                            'biblioteca. Os clássicos atemporais também ganharam uma segunda vida '
+                            'online; seus herdeiros modernos como {game:solitaire-royal|Solitaire '
+                            'Royal} e {game:mahjong-garden|Mahjong Garden} ainda carregam esse '
+                            'espírito, ao lado de favoritos match-3 como {game:jewel-quest|Jewel '
+                            'Quest}.'),
+                           ('h2',
+                            'Por que o Flash não podia durar: plugins, segurança e celulares'),
+                           ('p',
+                            'O Flash tinha uma fraqueza fatal: era um plugin, um pedaço extra de '
+                            'software acoplado ao navegador em vez de fazer parte da própria web. '
+                            'Os plugins eram pesados, travavam e criavam repetidamente problemas '
+                            'de segurança que os fabricantes de navegadores precisavam corrigir. '
+                            'Depois o smartphone mudou tudo: os navegadores móveis, sobretudo no '
+                            'iPhone, recusaram suporte ao Flash, então uma geração inteira de '
+                            'jogos simplesmente não funcionava nos aparelhos que as pessoas '
+                            'carregam para todo lado. Os desenvolvedores viam o fim se '
+                            'aproximando. A Adobe acabou anunciando o fim do Flash, e o plugin foi '
+                            'oficialmente descontinuado no fim de dezembro de 2020. Mas, àquela '
+                            'altura, uma tecnologia melhor já esperava para assumir o lugar.'),
+                           ('h2', 'HTML5, Canvas e WebGL: o navegador aprende a jogar'),
+                           ('p',
+                            'Essa tecnologia era o HTML5, trabalhando junto com Canvas, WebGL e o '
+                            'JavaScript moderno. Os jogos HTML5 rodam de forma nativa dentro do '
+                            'navegador, sem plugin para instalar ou atualizar. O Canvas cuida de '
+                            'gráficos 2D ricos e coloridos, enquanto o WebGL permite ao navegador '
+                            'usar o processador gráfico para mundos 3D de verdade, com iluminação '
+                            'e efeitos. Os motores JavaScript ficaram rápidos o bastante para '
+                            'rodar física complexa, inteligência artificial e centenas de objetos '
+                            'em movimento ao mesmo tempo. O resultado aparece em todo o '
+                            'GoPlayNova: um runner 3D rápido como {game:subway-sprint|Subway '
+                            'Sprint}, um jogo de corrida como {game:traffic-racer|Traffic Racer} '
+                            'ou um jogo de arena fluido como {game:snake-arena|Snake Arena} seriam '
+                            'impensáveis na era dos plugins, e mesmo assim hoje todos começam a '
+                            'partir de um simples link.'),
+                           ('h2', 'Navegadores móveis e a era do jogo instantâneo'),
+                           ('p',
+                            'O HTML5 chegou justamente quando os celulares viravam a tela '
+                            'principal da maioria das pessoas, e os jogos de navegador se '
+                            'adaptaram lindamente. Os jogos HTML5 modernos são responsivos: o '
+                            'mesmo jogo se remodela para uma tela estreita de celular, um tablet '
+                            'ou um monitor largo de computador. Os controles de toque substituíram '
+                            'mouse e teclado, então deslizar, tocar e inclinar parecem naturais. O '
+                            'modo tela cheia esconde as barras do navegador e faz um jogo web '
+                            'parecer um aplicativo instalado, sem usar espaço de armazenamento. E '
+                            'o mais importante: fricção zero, sem download, sem cadastro, sem '
+                            'atualizações e sem espera. Você compartilha um link numa conversa, um '
+                            'amigo toca nele e em segundos vocês dois estão jogando os mesmos '
+                            'jogos grátis.'),
+                           ('h2', 'Progresso salvo, recursos PWA e jogo na nuvem'),
+                           ('p',
+                            'Os jogos de navegador modernos também se lembram de você. Usando o '
+                            'armazenamento local do navegador, um jogo pode salvar seu nível, suas '
+                            'moedas, seus recordes e suas configurações no seu aparelho, então '
+                            'você fecha a aba e continua amanhã exatamente de onde parou. Os '
+                            'recursos de aplicativo web progressivo vão além, permitindo adicionar '
+                            'alguns sites à tela inicial e carregá-los quase instantaneamente em '
+                            'visitas repetidas. Portais maiores adicionam salvamento na nuvem e '
+                            'jogo entre aparelhos, para que o progresso feito no celular continue '
+                            'no computador. O som também amadureceu: música e efeitos agora são '
+                            'transmitidos e mixados em tempo real. Juntos, esses avanços apagaram '
+                            'quase toda a antiga distância entre um jogo de navegador e um '
+                            'aplicativo baixado, mantendo o link como único requisito.'),
+                           ('h2',
+                            'Todos os gêneros, para todos os jogadores: por que os jogos de '
+                            'navegador crescem'),
+                           ('p',
+                            'Outra razão do crescimento é a variedade. Como os jogos HTML5 são '
+                            'relativamente rápidos de criar e publicar, os criadores podem '
+                            'experimentar todos os gêneros imagináveis. Num portal moderno, você '
+                            'encontra {cat:puzzle|quebra-cabeças} para uma pausa tranquila de '
+                            'café, {cat:arcade|jogos arcade} para dois minutos de adrenalina, '
+                            '{cat:racing|jogos de corrida}, {cat:cards|jogos de cartas}, '
+                            '{cat:strategy|jogos de estratégia} e muito mais, tudo grátis. O '
+                            'compartilhamento faz o público crescer: um link viaja por mensagens e '
+                            'redes sociais mais rápido que qualquer página de loja de aplicativos. '
+                            'E como nada é instalado, experimentar um jogo novo não custa nada: se '
+                            'não gostar, basta fechar a aba e escolher outro. É uma liberdade que '
+                            'as lojas de aplicativos nunca igualaram por completo.'),
+                           ('h2', 'O futuro: WebGPU, streaming e portais mais inteligentes'),
+                           ('p',
+                            'O próximo capítulo já está sendo escrito. O WebGPU, sucessor do '
+                            'WebGL, promete gráficos de nível de console e cálculos pesados direto '
+                            'no navegador. O streaming na nuvem pode entregar jogos exigentes como '
+                            'vídeo a aparelhos modestos, enquanto o navegador cuida de controles e '
+                            'menus. Os portais também viram lugares mais ricos, misturando jogos '
+                            'com notícias, guias e conteúdo da comunidade, exatamente a direção da '
+                            'nossa {articles|seção de artigos}. A inteligência artificial pode '
+                            'ajudar a gerar níveis, oponentes e recomendações personalizadas. Mas '
+                            'a promessa central não vai mudar: o melhor jogo é aquele que você '
+                            'pode começar agora, no aparelho que já está na sua mão, sem pagar nem '
+                            'instalar nada.'),
+                           ('h2', 'Perguntas frequentes sobre jogos de navegador'),
+                           ('p',
+                            'O que são jogos HTML5? São jogos construídos com tecnologias web, '
+                            'HTML5, CSS e JavaScript, muitas vezes com Canvas ou WebGL, que rodam '
+                            'direto num navegador, sem plugin nem download. Quando o Flash acabou? '
+                            'A Adobe descontinuou o Flash no fim de dezembro de 2020 e os '
+                            'navegadores removeram o suporte ao plugin, completando a mudança para '
+                            'o HTML5. Posso jogar jogos grátis online no meu celular? Sim: os '
+                            'jogos HTML5 modernos são feitos para telas de toque e telas pequenas, '
+                            'e rodam em navegadores móveis assim como no computador. Os jogos de '
+                            'navegador salvam meu progresso? A maioria sim, usando o armazenamento '
+                            'local do seu aparelho, e alguns portais também oferecem salvamento na '
+                            'nuvem para continuar em outro aparelho.'),
+                           ('p',
+                            'De uma cobrinha escondida numa página web dos anos 1990 a mundos 3D '
+                            'completos no seu bolso, os jogos de navegador percorreram um caminho '
+                            'extraordinário. A tecnologia mudou por completo, mas a magia '
+                            'continuou a mesma: um link, um toque e você já está jogando. Explore '
+                            'nossos {cat:match-3|jogos match-3} ou experimente '
+                            '{game:bubble-pop-kingdom|Bubble Pop Kingdom} e veja você mesmo até '
+                            'onde o navegador chegou.')]}}},
+ {'slug': 'esports-gaming-industry',
+  'date': '2026-12-11',
+  'hero': 'esports-gaming-industry.webp',
+  'related': ['snake-arena', 'traffic-racer', 'knife-master', 'capybara-tycoon'],
+  'i18n': {'en': {'title': 'Esports, Consoles and Big Money: Inside the Global Gaming Industry',
+                  'excerpt': 'PlayStation, Xbox, PC, mobile and packed esports arenas — how the '
+                             'gaming industry became a giant of entertainment, and where free '
+                             'online games fit in.',
+                  'seo_title': 'Gaming Industry & Esports Explained: Market, Consoles, PC, Mobile '
+                               'and Free Online Games | GoPlayNova',
+                  'seo_desc': 'Inside the gaming industry: market segments, development budgets, '
+                              'revenue models, esports, PlayStation, Xbox, PC, Android and HTML5 — '
+                              'plus free online games to play now.',
+                  'body': [('p',
+                            'Gaming is no longer a niche hobby tucked away in a bedroom corner. '
+                            'Analysts commonly estimate the global gaming industry at hundreds of '
+                            'billions of dollars a year, and by most measures it now earns more '
+                            'than film and music combined. It is also the world that makes free '
+                            'online games possible: the same technology, design ideas and '
+                            'audiences that power blockbuster releases now let anyone open a '
+                            'browser and play instantly, with no download and no console '
+                            'required.'),
+                           ('h2', 'The main segments of the gaming industry'),
+                           ('p',
+                            'The gaming industry is usually divided into a few big segments: '
+                            'mobile, PC, console and browser. Each has its own audience, business '
+                            'model and style of game, yet they constantly borrow ideas from one '
+                            'another. Understanding these segments explains why one player spends '
+                            'an evening in a cinematic adventure while another prefers a '
+                            'two-minute match in {game:snake-arena|Snake Arena} on a phone during '
+                            'a bus ride.'),
+                           ('h2', 'Mobile gaming: the largest audience on Earth'),
+                           ('p',
+                            'Mobile is widely reported to be the largest segment by both players '
+                            'and revenue, simply because almost everyone already owns a phone. '
+                            'Android and iOS stores put games in front of billions of people, '
+                            'including many who would never buy a console. Titles in our '
+                            '{cat:puzzle|puzzle games} and {cat:match-3|match-3 games} categories '
+                            'follow exactly that logic: one clear goal, satisfying feedback, and '
+                            'levels that fit into a coffee break.'),
+                           ('h2', 'PC and console gaming: power, exclusives and spectacle'),
+                           ('p',
+                            'PC gaming thrives on open digital stores, powerful hardware and a '
+                            'huge range from tiny indie experiments to enormous online worlds. '
+                            "Console gaming, led by Sony's PlayStation, Microsoft's Xbox and "
+                            "Nintendo's Switch family, competes through exclusive titles, polished "
+                            'living-room experiences and subscription libraries. They also set '
+                            'trends in genres such as racing and sports, which browser games then '
+                            'translate into instant fun, as in {game:traffic-racer|Traffic Racer} '
+                            'or {game:penalty-kings|Penalty Kings}.'),
+                           ('h2', 'Budgets and development costs: why big games cost so much'),
+                           ('p',
+                            'Making a top-tier console or PC game can cost as much as a Hollywood '
+                            'film. The biggest productions are commonly reported to run into the '
+                            'hundreds of millions of dollars once development and marketing are '
+                            'combined, although exact figures are rarely published and vary '
+                            'enormously by studio and genre.'),
+                           ('p',
+                            'At the other end of the scale, a small independent team can build a '
+                            'polished game with a modest budget, especially with modern engines '
+                            'and asset stores. Browser development is leaner still: HTML5, CSS and '
+                            'JavaScript run everywhere, distribution is a link, and updates reach '
+                            'every player instantly. That low barrier is why creative ideas appear '
+                            'so quickly online, from {game:knife-master|Knife Master} to '
+                            '{game:capybara-tycoon|Capybara Tycoon}.'),
+                           ('h2', 'How gaming companies actually make money'),
+                           ('p',
+                            'Revenue models have changed dramatically. The classic premium model '
+                            'charges one price for the full game, sometimes followed by '
+                            'downloadable content and expansions. Free-to-play games charge '
+                            'nothing to start and earn from optional cosmetics, extra levels, '
+                            'boosts or battle passes. Subscriptions and cloud gaming add further '
+                            'options, bundling game libraries or streaming demanding titles to '
+                            'modest devices.'),
+                           ('p',
+                            'Advertising is the model behind most free online games, including '
+                            'portals supported by services such as Google AdSense. Instead of '
+                            'asking players to pay, the site earns a small amount when ads are '
+                            'shown, and players get instant access with no account and no '
+                            'installation. It also explains why browser portals focus so much on '
+                            'speed, clear categories such as {cat:racing|racing games}, and games '
+                            'that start in seconds on any screen.'),
+                           ('h2', 'Esports: stadiums, trophies and millions watching'),
+                           ('p',
+                            'Esports turned competitive play into a spectator industry. What began '
+                            'in small LAN parties grew into arena events and online broadcasts '
+                            'watched by millions. World championships in games such as League of '
+                            'Legends, Counter-Strike, Dota 2 and Valorant fill venues, attract '
+                            'major sponsors and turn elite players into celebrities with coaches, '
+                            'analysts and training schedules.'),
+                           ('p',
+                            'The esports ecosystem includes far more than players. Organisers run '
+                            'leagues and tournaments, broadcasters produce shows in many '
+                            'languages, sponsors fund prize pools and teams, and creators keep '
+                            'audiences engaged between events. The appeal is easy to understand: '
+                            'anyone who has defended a base, scored a late goal in '
+                            '{game:basketball-duel|Basketball Duel} or survived a final round '
+                            'knows the tension that makes a championship match gripping.'),
+                           ('h2', 'PlayStation, Xbox, PC and Android: one connected audience'),
+                           ('p',
+                            'The old platform wars have softened into a connected landscape. '
+                            'PlayStation and Xbox both offer online services, subscription '
+                            'libraries and cross-play in many titles; PC stores compete on price, '
+                            'mods and community features; Android reaches players everywhere with '
+                            'free downloads. For players, the practical result is choice: the same '
+                            'love of competition can mean a console final, a PC ranked ladder, or '
+                            'a quick territory battle in {game:territory-io-arena|Territory.io '
+                            'Arena}.'),
+                           ('h2', 'Why HTML5 browser games keep growing'),
+                           ('p',
+                            'Browser gaming once meant waiting for plugins, but HTML5 changed '
+                            'everything. Modern browsers can render rich 2D and 3D graphics, play '
+                            'layered sound, save progress and respond to touch, mouse and keyboard '
+                            'without installing anything. That makes free online games the '
+                            "industry's front door: a {game:jewel-quest|Jewel Quest} board, a "
+                            'sorting puzzle or a highway race starts in seconds, works on school '
+                            'and office computers where downloads are blocked, and can be shared '
+                            'with a single link.'),
+                           ('p',
+                            'The browser segment also serves players the big platforms overlook. '
+                            'Not everyone owns a current console or a gaming PC, and not every '
+                            'session needs a three-hour campaign. Short, polished games respect '
+                            "the player's time while still offering progression, levels and "
+                            'mastery.'),
+                           ('h2', 'Careers, tools and the people behind the games'),
+                           ('p',
+                            'Behind every release stands a wide range of careers: game designers, '
+                            'programmers, 2D and 3D artists, animators, sound designers, level '
+                            'designers, quality-assurance testers, community managers, data '
+                            'analysts and esports producers. Tools range from large engines such '
+                            'as Unity and Unreal to web technologies, image editors, audio '
+                            'software and analytics dashboards. Many professionals start with '
+                            'small free projects, and following industry coverage in our '
+                            '{articles|articles section} is a good way to learn how trends, tools '
+                            'and jobs evolve.'),
+                           ('h2', 'Where free online games fit in the bigger picture'),
+                           ('p',
+                            'The gaming industry will keep changing: new consoles, new Android '
+                            'hits, bigger esports finals and new ways to play will arrive every '
+                            'year. But its foundation remains the same — people looking for a few '
+                            'minutes or a few hours of fun, challenge and connection.'),
+                           ('h2', 'Frequently asked questions about the gaming industry'),
+                           ('p',
+                            'How big is the gaming industry? Analysts commonly estimate global '
+                            'games revenue in the hundreds of billions of dollars per year, with '
+                            'mobile generally reported as the largest segment, followed by console '
+                            'and PC. Exact totals depend on what each research firm counts, so '
+                            'treat any single figure as an estimate rather than a precise '
+                            'measurement.'),
+                           ('p',
+                            'Why do some games cost hundreds of millions to make? Large '
+                            'productions employ big teams for several years and spend heavily on '
+                            'technology, art, voice acting, testing and global marketing. Smaller '
+                            'indie and browser games cost far less because their teams, scope and '
+                            'distribution are leaner.'),
+                           ('p',
+                            'How do free online games make money if players pay nothing? Most '
+                            'browser portals earn from advertising shown around or between games, '
+                            'for example through Google AdSense. That model keeps play free and '
+                            'instant, with no download, account or payment required from the '
+                            'player.'),
+                           ('p',
+                            'What is esports and why is it so popular? Esports is organised '
+                            'competitive gaming, from local tournaments to world championships '
+                            'watched by millions. It combines the skill and drama of traditional '
+                            'sport with games that viewers themselves play, which makes every '
+                            'final round easy to follow and exciting to watch.')]},
+           'ar': {'title': 'الرياضات الإلكترونية وأجهزة الألعاب والمال الكبير: داخل صناعة الألعاب '
+                           'العالمية',
+                  'excerpt': 'بلايستيشن وإكس بوكس والحاسوب والهاتف وساحات رياضات إلكترونية ممتلئة '
+                             '— كيف أصبحت صناعة الألعاب عملاقًا في الترفيه، وأين تقع ألعاب أونلاين '
+                             'مجانية في هذه الصورة.',
+                  'seo_title': 'صناعة الألعاب والرياضات الإلكترونية: السوق والأجهزة والحاسوب '
+                               'والهاتف وألعاب أونلاين مجانية | GoPlayNova',
+                  'seo_desc': 'داخل صناعة الألعاب: قطاعات السوق وميزانيات التطوير ونماذج الإيرادات '
+                              'والرياضات الإلكترونية وبلايستيشن وإكس بوكس والحاسوب وأندرويد وHTML5 '
+                              '— مع ألعاب أونلاين مجانية للعب الآن.',
+                  'body': [('p',
+                            'لم تعد الألعاب هواية محدودة محصورة في زاوية غرفة. فالمحللون يقدّرون '
+                            'عادةً صناعة الألعاب العالمية بمئات مليارات الدولارات سنويًا، وبمعظم '
+                            'المقاييس أصبحت تدرّ أكثر من السينما والموسيقى مجتمعتين. وخلف هذه '
+                            'العناوين منظومة واسعة من صانعي أجهزة الألعاب ومنصات الحاسوب ومتاجر '
+                            'الهواتف ودوريات الرياضات الإلكترونية وصنّاع البث والمطورين المستقلين '
+                            'وبوابات المتصفح. وهي أيضًا العالم الذي يجعل ألعاب أونلاين مجانية '
+                            'ممكنة: فالتقنية نفسها وأفكار التصميم والجمهور الذي يدعم الإصدارات '
+                            'الضخمة يتيح اليوم لأي شخص فتح المتصفح واللعب فورًا، دون تحميل ودون '
+                            'جهاز ألعاب.'),
+                           ('h2', 'القطاعات الرئيسة في صناعة الألعاب'),
+                           ('p',
+                            'تُقسَّم صناعة الألعاب عادةً إلى قطاعات كبيرة: الهاتف والحاسوب وأجهزة '
+                            'الألعاب والمتصفح. ولكل قطاع جمهوره ونموذج عمله وأسلوب ألعابه، لكنها '
+                            'تتبادل الأفكار باستمرار. فآلية تنتشر على الهواتف تظهر قريبًا على '
+                            'الأجهزة، ونوع ناجح على الحاسوب يُكيَّف لشاشات اللمس، وفكرة أركيد '
+                            'كلاسيكية تولد من جديد لعبة متصفح سريعة. وفهم هذه القطاعات يفسر لماذا '
+                            'يقضي لاعب أمسيته في مغامرة سينمائية بينما يفضل آخر مباراة من دقيقتين '
+                            'في {game:snake-arena|ساحة الثعابين} على هاتفه أثناء ركوب الحافلة.'),
+                           ('h2', 'ألعاب الهاتف: أكبر جمهور على وجه الأرض'),
+                           ('p',
+                            'يُروى على نطاق واسع أن الهاتف هو القطاع الأكبر من حيث اللاعبين '
+                            'والإيرادات، لسبب بسيط: كل شخص تقريبًا يملك هاتفًا. فمتاجر أندرويد '
+                            'وiOS تضع الألعاب أمام مليارات الناس، ومنهم كثيرون لن يشتروا جهاز '
+                            'ألعاب أبدًا. وألعابنا في تصنيفي {cat:puzzle|ألعاب الألغاز} '
+                            'و{cat:match-3|ألعاب المطابقة الثلاثية} تتبع المنطق نفسه: هدف واضح '
+                            'واحد، واستجابة مُرضية، ومستويات تناسب استراحة قهوة.'),
+                           ('h2', 'ألعاب الحاسوب والأجهزة: القوة والحصرية والعرض'),
+                           ('p',
+                            'تزدهر ألعاب الحاسوب بفضل المتاجر الرقمية المفتوحة والعتاد القوي ومدى '
+                            'هائل من التجارب المستقلة الصغيرة إلى العوالم الضخمة على الإنترنت. أما '
+                            'ألعاب الأجهزة، بقيادة بلايستيشن من سوني وإكس بوكس من مايكروسوفت '
+                            'وعائلة سويتش من نينتندو، فتنافس بالألعاب الحصرية وتجربة غرفة المعيشة '
+                            'المصقولة ومكتبات الاشتراك. وهي أيضًا تصنع اتجاهات أنواع مثل السباقات '
+                            'والرياضة، ثم تترجمها ألعاب المتصفح إلى متعة فورية كما في '
+                            '{game:traffic-racer|سباق الطريق السريع} أو {game:penalty-kings|ملوك '
+                            'ركلات الجزاء}.'),
+                           ('h2', 'الميزانيات وكلفة التطوير: لماذا تكلف الألعاب الكبرى كل هذا؟'),
+                           ('p',
+                            'صنع لعبة أجهزة أو حاسوب من الطراز الأول قد يكلف بقدر فيلم هوليوودي. '
+                            'فالإنتاجات الكبرى يُروى عادةً أنها تصل إلى مئات ملايين الدولارات عند '
+                            'جمع التطوير والتسويق، مع أن الأرقام الدقيقة نادرًا ما تُنشر وتختلف '
+                            'اختلافًا هائلًا بحسب الاستوديو والنوع.'),
+                           ('p',
+                            'وفي الطرف الآخر من المقياس، يستطيع فريق مستقل صغير بناء لعبة مصقولة '
+                            'بميزانية متواضعة، خاصة مع المحركات الحديثة ومتاجر الأصول. وتطوير '
+                            'المتصفح أخفّ بعد: فتقنيات HTML5 وCSS وجافاسكريبت تعمل في كل مكان، '
+                            'والتوزيع رابط واحد، والتحديثات تصل إلى كل لاعب فورًا. وهذا الحاجز '
+                            'المنخفض هو سبب ظهور الأفكار الإبداعية بهذه السرعة على الإنترنت، من '
+                            '{game:knife-master|سيد السكاكين} إلى {game:capybara-tycoon|رجل أعمال '
+                            'الكابيبارا}.'),
+                           ('h2', 'كيف تربح شركات الألعاب فعلًا؟'),
+                           ('p',
+                            'تغيرت نماذج الإيرادات تغيرًا جذريًا. فالنموذج المدفوع الكلاسيكي يفرض '
+                            'سعرًا واحدًا مقابل اللعبة الكاملة، تتبعه أحيانًا محتويات قابلة '
+                            'للتحميل وتوسعات. والألعاب المجانية مع مشتريات اختيارية لا تفرض شيئًا '
+                            'للبدء وتربح من الزينة الاختيارية أو المستويات الإضافية أو التعزيزات '
+                            'أو تصاريح الموسم. وتضيف الاشتراكات والألعاب السحابية خيارات أخرى، إذ '
+                            'تجمع مكتبات ألعاب أو تبث عناوين متطلبة إلى أجهزة متواضعة.'),
+                           ('p',
+                            'والإعلان هو النموذج خلف معظم ألعاب أونلاين مجانية، ومنها البوابات '
+                            'المدعومة بخدمات مثل Google AdSense. فبدل مطالبة اللاعبين بالدفع، يربح '
+                            'الموقع مبلغًا صغيرًا عند عرض الإعلانات، ويحصل اللاعبون على وصول فوري '
+                            'دون حساب ودون تثبيت. وهو يفسر أيضًا تركيز بوابات المتصفح على السرعة '
+                            'والتصنيفات الواضحة مثل {cat:racing|ألعاب السباقات} والألعاب التي تبدأ '
+                            'خلال ثوانٍ على أي شاشة.'),
+                           ('h2', 'الرياضات الإلكترونية: ملاعب وكؤوس وملايين المشاهدين'),
+                           ('p',
+                            'حوّلت الرياضات الإلكترونية اللعب التنافسي إلى صناعة مشاهدة. فما بدأ '
+                            'في تجمعات صغيرة نما إلى أحداث في ساحات وبثوث على الإنترنت يشاهدها '
+                            'الملايين. وبطولات العالم في ألعاب مثل League of Legends '
+                            'وCounter-Strike وDota 2 وValorant تملأ القاعات وتجذب كبرى الرعايات '
+                            'وتحوّل اللاعبين النخبة إلى مشاهير لهم مدربون ومحللون وجداول تدريب.'),
+                           ('h2', 'منظومة الرياضات الإلكترونية خلف الكواليس'),
+                           ('p',
+                            'تشمل منظومة الرياضات الإلكترونية أكثر بكثير من اللاعبين. فالمنظمون '
+                            'يديرون الدوريات والبطولات، وجهات البث تنتج عروضًا بلغات كثيرة، '
+                            'والرعاة يمولون الجوائز والفرق، وصنّاع المحتوى يُبقون الجمهور متفاعلًا '
+                            'بين الأحداث. ويصف المحللون عادةً إيرادات الرياضات الإلكترونية بأنها '
+                            'تأتي من الرعاية وحقوق البث والتذاكر والمنتجات والعناصر داخل اللعبة، '
+                            'لا من التذاكر وحدها. والجاذبية سهلة الفهم: فكل من دافع عن قاعدة أو '
+                            'سجل هدفًا متأخرًا في {game:basketball-duel|مبارزة كرة السلة} أو نجا '
+                            'في جولة أخيرة يعرف التوتر الذي يجعل مباراة البطولة آسرة.'),
+                           ('h2', 'بلايستيشن وإكس بوكس والحاسوب وأندرويد: جمهور واحد متصل'),
+                           ('p',
+                            'خفّت حروب المنصات القديمة وتحولت إلى مشهد متصل. فبلايستيشن وإكس بوكس '
+                            'يقدمان خدمات إنترنت ومكتبات اشتراك ولعبًا مشتركًا في عناوين كثيرة؛ '
+                            'ومتاجر الحاسوب تنافس بالسعر والتعديلات وميزات المجتمع؛ وأندرويد يصل '
+                            'إلى اللاعبين في كل مكان بتحميلات مجانية. والنتيجة العملية للاعبين هي '
+                            'الاختيار: فحب المنافسة نفسه قد يعني نهائيًا على جهاز، أو سلم تصنيف '
+                            'على الحاسوب، أو معركة أراضٍ سريعة في {game:territory-io-arena|ساحة '
+                            'احتلال الأراضي}.'),
+                           ('h2', 'لماذا تستمر ألعاب متصفح HTML5 في النمو؟'),
+                           ('p',
+                            'كانت ألعاب المتصفح تعني يومًا انتظار إضافات، لكن HTML5 غيّر كل شيء. '
+                            'فالمتصفحات الحديثة تستطيع عرض رسوم غنية ثنائية وثلاثية الأبعاد وتشغيل '
+                            'صوت متعدد الطبقات وحفظ التقدم والاستجابة للمس والفأرة ولوحة المفاتيح '
+                            'دون تثبيت أي شيء. وهذا يجعل ألعاب أونلاين مجانية باب الصناعة الأمامي: '
+                            'فلوحة {game:jewel-quest|مهمة الجواهر} أو لغز فرز أو سباق طريق سريع '
+                            'يبدأ خلال ثوانٍ، ويعمل على حواسيب المدرسة والمكتب حيث التحميل محظور، '
+                            'ويُشارك برابط واحد.'),
+                           ('p',
+                            'ويخدم قطاع المتصفح أيضًا لاعبين تتجاهلهم المنصات الكبرى. فليس كل شخص '
+                            'يملك جهاز ألعاب حديثًا أو حاسوبًا مخصصًا، وليست كل جلسة تحتاج حملة من '
+                            'ثلاث ساعات. والألعاب القصيرة المصقولة تحترم وقت اللاعب مع تقديم '
+                            'التقدم والمستويات والإتقان.'),
+                           ('h2', 'المهن والأدوات والناس خلف الألعاب'),
+                           ('p',
+                            'خلف كل إصدار يقف مدى واسع من المهن: مصممو ألعاب ومبرمجون وفنانون '
+                            'ثنائيو وثلاثيو الأبعاد ومحركو رسوم ومصممو صوت ومصممو مراحل ومختبرو '
+                            'جودة ومديرو مجتمع ومحللو بيانات ومنتجو رياضات إلكترونية. وتتراوح '
+                            'الأدوات من محركات كبرى مثل Unity وUnreal إلى تقنيات الويب ومحررات '
+                            'الصور وبرامج الصوت ولوحات التحليلات. وكثير من المحترفين يبدأون '
+                            'بمشاريع مجانية صغيرة، ومتابعة تغطية الصناعة في {articles|قسم '
+                            'مقالاتنا} وسيلة جيدة لمعرفة كيف تتطور الاتجاهات والأدوات والوظائف.'),
+                           ('h2', 'أين تقع ألعاب أونلاين مجانية في الصورة الكبرى؟'),
+                           ('p',
+                            'ستستمر صناعة الألعاب في التغير: أجهزة جديدة وألعاب أندرويد رائجة '
+                            'ونهائيات رياضات إلكترونية أكبر وطرق لعب جديدة ستصل كل عام. لكن أساسها '
+                            'يبقى نفسه — أناس يبحثون عن دقائق أو ساعات من المتعة والتحدي '
+                            'والتواصل.'),
+                           ('h2', 'أسئلة شائعة عن صناعة الألعاب'),
+                           ('p',
+                            'ما حجم صناعة الألعاب؟ يقدّر المحللون عادةً إيرادات الألعاب العالمية '
+                            'بمئات مليارات الدولارات سنويًا، ويُروى أن الهاتف هو القطاع الأكبر '
+                            'عمومًا، يليه جهاز الألعاب ثم الحاسوب. وتتوقف الأرقام الدقيقة على ما '
+                            'تحسبه كل شركة أبحاث، لذا عالِج أي رقم واحد بوصفه تقديرًا لا قياسًا '
+                            'دقيقًا.'),
+                           ('p',
+                            'لماذا تكلف بعض الألعاب مئات الملايين لصنعها؟ لأن الإنتاجات الكبرى '
+                            'توظف فرقًا ضخمة سنوات عدة وتنفق كثيرًا على التقنية والفن والأداء '
+                            'الصوتي والاختبار والتسويق العالمي. أما ألعاب المستقلين والمتصفح فتكلف '
+                            'أقل بكثير لأن فرقها ونطاقها وتوزيعها أخفّ.'),
+                           ('p',
+                            'كيف تربح ألعاب أونلاين مجانية إذا كان اللاعبون لا يدفعون شيئًا؟ معظم '
+                            'بوابات المتصفح تربح من الإعلانات المعروضة حول الألعاب أو بينها، عبر '
+                            'Google AdSense مثلًا. وهذا النموذج يُبقي اللعب مجانيًا وفوريًا، دون '
+                            'تحميل أو حساب أو دفع من اللاعب.'),
+                           ('p',
+                            'ما الرياضات الإلكترونية ولماذا هي شائعة إلى هذا الحد؟ هي لعب تنافسي '
+                            'منظم، من بطولات محلية إلى بطولات عالم يشاهدها الملايين. وهي تجمع '
+                            'مهارة الرياضة التقليدية ودراماها مع ألعاب يلعبها المشاهدون أنفسهم، ما '
+                            'يجعل كل جولة أخيرة سهلة المتابعة ومثيرة للمشاهدة.')]},
+           'fr': {'title': "Esport, consoles et gros budgets : dans l'industrie mondiale du jeu "
+                           'vidéo',
+                  'excerpt': 'PlayStation, Xbox, PC, mobile et arènes esport pleines — comment '
+                             "l'industrie du jeu vidéo est devenue un géant du divertissement, et "
+                             'la place des jeux en ligne gratuits.',
+                  'seo_title': 'Industrie du jeu vidéo et esport : marché, consoles, PC, mobile et '
+                               'jeux en ligne gratuits | GoPlayNova',
+                  'seo_desc': "Dans l'industrie du jeu vidéo : segments du marché, budgets de "
+                              'développement, modèles de revenus, esport, PlayStation, Xbox, PC, '
+                              'Android et HTML5 — et des jeux en ligne gratuits à jouer '
+                              'maintenant.',
+                  'body': [('p',
+                            "Le jeu vidéo n'est plus un loisir de niche rangé dans un coin de "
+                            "chambre. Les analystes estiment couramment l'industrie du jeu vidéo "
+                            'mondiale à plusieurs centaines de milliards de dollars par an, et '
+                            'selon la plupart des mesures elle rapporte désormais plus que le '
+                            "cinéma et la musique réunis. C'est aussi le monde qui rend possibles "
+                            'les jeux en ligne gratuits : la même technologie, les mêmes idées de '
+                            'design et les mêmes publics que les blockbusters permettent '
+                            "aujourd'hui d'ouvrir un navigateur et de jouer instantanément, sans "
+                            'téléchargement ni console.'),
+                           ('h2', "Les grands segments de l'industrie du jeu vidéo"),
+                           ('p',
+                            "L'industrie du jeu vidéo se divise habituellement en quelques grands "
+                            'segments : mobile, PC, console et navigateur. Chacun possède son '
+                            'public, son modèle économique et son style de jeu, mais ils '
+                            "s'empruntent constamment des idées. Comprendre ces segments explique "
+                            'pourquoi un joueur passe sa soirée dans une aventure '
+                            "cinématographique pendant qu'un autre préfère un match de deux "
+                            'minutes dans {game:snake-arena|Snake Arena} sur son téléphone, dans '
+                            'le bus.'),
+                           ('h2', 'Le jeu mobile : le plus grand public de la planète'),
+                           ('p',
+                            'Le mobile est largement rapporté comme le plus grand segment, en '
+                            'joueurs comme en revenus, simplement parce que presque tout le monde '
+                            'possède déjà un téléphone. Les boutiques Android et iOS mettent les '
+                            "jeux devant des milliards de personnes, dont beaucoup n'achèteraient "
+                            'jamais de console. Les titres de nos catégories {cat:puzzle|jeux de '
+                            'puzzle} et {cat:match-3|jeux match-3} suivent exactement cette '
+                            'logique : un objectif clair, un retour satisfaisant et des niveaux '
+                            'qui tiennent dans une pause-café.'),
+                           ('h2', 'PC et consoles : puissance, exclusivités et spectacle'),
+                           ('p',
+                            'Le jeu PC prospère grâce aux boutiques numériques ouvertes, au '
+                            'matériel puissant et à un éventail immense, des petites expériences '
+                            'indépendantes aux mondes en ligne gigantesques. Le jeu sur console, '
+                            'mené par la PlayStation de Sony, la Xbox de Microsoft et la famille '
+                            'Switch de Nintendo, rivalise par ses exclusivités, ses expériences de '
+                            'salon soignées et ses bibliothèques sur abonnement. Elles lancent '
+                            'aussi les tendances de genres comme la course et le sport, que les '
+                            'jeux par navigateur traduisent ensuite en plaisir instantané, comme '
+                            'dans {game:traffic-racer|Traffic Racer} ou '
+                            '{game:penalty-kings|Penalty Kings}.'),
+                           ('h2',
+                            'Budgets et coûts de développement : pourquoi les grands jeux coûtent '
+                            'si cher'),
+                           ('p',
+                            "Créer un jeu console ou PC de premier plan peut coûter autant qu'un "
+                            'film hollywoodien. Les plus grosses productions sont couramment '
+                            'rapportées à plusieurs centaines de millions de dollars, '
+                            'développement et marketing réunis, même si les chiffres exacts sont '
+                            'rarement publiés et varient énormément selon le studio et le genre.'),
+                           ('p',
+                            "À l'autre extrémité, une petite équipe indépendante peut créer un jeu "
+                            'soigné avec un budget modeste, surtout avec les moteurs modernes et '
+                            "les boutiques d'assets. Le développement par navigateur est encore "
+                            'plus léger : HTML5, CSS et JavaScript fonctionnent partout, la '
+                            'distribution tient en un lien et les mises à jour atteignent chaque '
+                            'joueur instantanément. Cette faible barrière explique la rapidité '
+                            "d'apparition des idées créatives en ligne, de "
+                            '{game:knife-master|Knife Master} à {game:capybara-tycoon|Capybara '
+                            'Tycoon}.'),
+                           ('h2', "Comment les entreprises de jeux gagnent vraiment de l'argent"),
+                           ('p',
+                            'Les modèles de revenus ont radicalement changé. Le modèle premium '
+                            'classique facture un prix unique pour le jeu complet, parfois suivi '
+                            "de contenus téléchargeables et d'extensions. Les jeux free-to-play ne "
+                            "coûtent rien au départ et gagnent de l'argent grâce à des cosmétiques "
+                            'optionnels, des niveaux supplémentaires, des boosts ou des passes de '
+                            "saison. Les abonnements et le cloud gaming ajoutent d'autres options, "
+                            'en regroupant des bibliothèques de jeux ou en diffusant des titres '
+                            'exigeants vers des appareils modestes.'),
+                           ('p',
+                            'La publicité est le modèle derrière la plupart des jeux en ligne '
+                            'gratuits, y compris les portails soutenus par des services comme '
+                            'Google AdSense. Au lieu de demander aux joueurs de payer, le site '
+                            'gagne une petite somme lorsque des annonces sont affichées, et les '
+                            'joueurs obtiennent un accès instantané, sans compte ni installation. '
+                            "Il explique aussi l'importance accordée par les portails à la "
+                            'vitesse, à des catégories claires comme les {cat:racing|jeux de '
+                            'course}, et à des jeux qui démarrent en quelques secondes sur tout '
+                            'écran.'),
+                           ('h2', 'Esport : stades, trophées et millions de spectateurs'),
+                           ('p',
+                            "L'esport a transformé le jeu compétitif en industrie du spectacle. Ce "
+                            'qui a commencé dans de petites LAN parties est devenu des événements '
+                            'en arène et des diffusions en ligne regardées par des millions de '
+                            'personnes.'),
+                           ('p',
+                            "L'écosystème esport comprend bien plus que les joueurs. Les "
+                            'organisateurs gèrent ligues et tournois, les diffuseurs produisent '
+                            'des émissions en de nombreuses langues, les sponsors financent les '
+                            "prix et les équipes, et les créateurs maintiennent l'engagement du "
+                            "public entre les événements. L'attrait est facile à comprendre : "
+                            'quiconque a défendu une base, marqué un but tardif dans '
+                            '{game:basketball-duel|Basketball Duel} ou survécu à une dernière '
+                            'manche connaît la tension qui rend une finale de championnat '
+                            'captivante.'),
+                           ('h2', 'PlayStation, Xbox, PC et Android : un public connecté'),
+                           ('p',
+                            'Les anciennes guerres de plateformes se sont adoucies en un paysage '
+                            'connecté. PlayStation et Xbox proposent toutes deux des services en '
+                            'ligne, des bibliothèques sur abonnement et du cross-play dans de '
+                            'nombreux titres ; les boutiques PC rivalisent sur les prix, les mods '
+                            'et les fonctions communautaires ; Android touche les joueurs partout '
+                            'avec des téléchargements gratuits. Pour les joueurs, le résultat '
+                            'concret est le choix : le même goût de la compétition peut signifier '
+                            'une finale sur console, un classement sur PC ou une bataille de '
+                            'territoire rapide dans {game:territory-io-arena|Territory.io Arena}.'),
+                           ('h2', 'Pourquoi les jeux de navigateur HTML5 continuent de croître'),
+                           ('p',
+                            'Le jeu par navigateur signifiait autrefois attendre des plugins, mais '
+                            'HTML5 a tout changé. Les navigateurs modernes peuvent afficher des '
+                            'graphismes 2D et 3D riches, jouer un son en couches, sauvegarder la '
+                            'progression et répondre au tactile, à la souris et au clavier sans '
+                            'rien installer. Cela fait des jeux en ligne gratuits la porte '
+                            "d'entrée de l'industrie : un plateau de {game:jewel-quest|Jewel "
+                            'Quest}, un puzzle de tri ou une course sur autoroute démarre en '
+                            "quelques secondes, fonctionne sur les ordinateurs d'école et de "
+                            'bureau où les téléchargements sont bloqués, et se partage par un '
+                            'simple lien.'),
+                           ('p',
+                            'Le segment navigateur sert aussi des joueurs que les grandes '
+                            'plateformes négligent. Tout le monde ne possède pas une console '
+                            "récente ou un PC gaming, et toutes les sessions n'exigent pas une "
+                            'campagne de trois heures.'),
+                           ('h2', 'Métiers, outils et les personnes derrière les jeux'),
+                           ('p',
+                            'Derrière chaque sortie se trouve un large éventail de métiers : game '
+                            'designers, programmeurs, artistes 2D et 3D, animateurs, sound '
+                            'designers, level designers, testeurs qualité, community managers, '
+                            'analystes de données et producteurs esport. De nombreux '
+                            'professionnels débutent avec de petits projets gratuits, et suivre '
+                            "l'actualité du secteur dans notre {articles|section articles} est un "
+                            "bon moyen d'apprendre comment évoluent tendances, outils et emplois."),
+                           ('h2', "La place des jeux en ligne gratuits dans le tableau d'ensemble"),
+                           ('p',
+                            "L'industrie du jeu vidéo continuera de changer : nouvelles consoles, "
+                            'nouveaux succès Android, finales esport toujours plus grandes et '
+                            'nouvelles façons de jouer arriveront chaque année. Mais sa fondation '
+                            'reste la même — des personnes en quête de quelques minutes ou de '
+                            'quelques heures de plaisir, de défi et de lien.'),
+                           ('h2', "Questions fréquentes sur l'industrie du jeu vidéo"),
+                           ('p',
+                            "Quelle est la taille de l'industrie du jeu vidéo ? Les analystes "
+                            'estiment couramment les revenus mondiaux du jeu à plusieurs centaines '
+                            'de milliards de dollars par an, le mobile étant généralement rapporté '
+                            'comme le plus grand segment, devant la console et le PC. Les totaux '
+                            'exacts dépendent de ce que chaque cabinet compte, donc considérez '
+                            "tout chiffre unique comme une estimation plutôt qu'une mesure "
+                            'précise.'),
+                           ('p',
+                            'Pourquoi certains jeux coûtent-ils des centaines de millions à créer '
+                            '? Les grandes productions emploient de grosses équipes pendant '
+                            'plusieurs années et dépensent beaucoup en technologie, art, doublage, '
+                            'tests et marketing mondial. Les jeux indépendants et de navigateur '
+                            'coûtent bien moins cher car leurs équipes, leur ampleur et leur '
+                            'distribution sont plus légères.'),
+                           ('p',
+                            "Comment les jeux en ligne gratuits gagnent-ils de l'argent si les "
+                            'joueurs ne paient rien ? La plupart des portails par navigateur '
+                            'gagnent grâce à la publicité affichée autour des jeux ou entre eux, '
+                            'par exemple via Google AdSense. Ce modèle garde le jeu gratuit et '
+                            'instantané, sans téléchargement, compte ni paiement du joueur.'),
+                           ('p',
+                            "Qu'est-ce que l'esport et pourquoi est-il si populaire ? L'esport est "
+                            'le jeu compétitif organisé, des tournois locaux aux championnats du '
+                            "monde regardés par des millions de personnes. Il combine l'habileté "
+                            'et le drame du sport traditionnel avec des jeux auxquels les '
+                            'spectateurs jouent eux-mêmes, ce qui rend chaque dernière manche '
+                            'facile à suivre et excitante à regarder.')]},
+           'es': {'title': 'Esports, consolas y grandes presupuestos: dentro de la industria de '
+                           'los videojuegos',
+                  'excerpt': 'PlayStation, Xbox, PC, móvil y arenas de esports llenas: cómo la '
+                             'industria de los videojuegos se convirtió en un gigante del '
+                             'entretenimiento y dónde encajan los juegos gratis online.',
+                  'seo_title': 'Industria de los videojuegos y esports: mercado, consolas, PC, '
+                               'móvil y juegos gratis online | GoPlayNova',
+                  'seo_desc': 'Dentro de la industria de los videojuegos: segmentos del mercado, '
+                              'presupuestos de desarrollo, modelos de ingresos, esports, '
+                              'PlayStation, Xbox, PC, Android y HTML5, y juegos gratis online para '
+                              'jugar ahora.',
+                  'body': [('p',
+                            'Los videojuegos ya no son un pasatiempo de nicho guardado en un '
+                            'rincón de la habitación. Los analistas suelen estimar la industria de '
+                            'los videojuegos mundial en cientos de miles de millones de dólares al '
+                            'año, y según la mayoría de mediciones ya ingresa más que el cine y la '
+                            'música juntos. Es también el mundo que hace posibles los juegos '
+                            'gratis online: la misma tecnología, las mismas ideas de diseño y el '
+                            'mismo público que impulsan los grandes lanzamientos permiten hoy '
+                            'abrir un navegador y jugar al instante, sin descargar nada ni tener '
+                            'una consola.'),
+                           ('h2', 'Los grandes segmentos de la industria de los videojuegos'),
+                           ('p',
+                            'La industria de los videojuegos suele dividirse en unos pocos '
+                            'segmentos grandes: móvil, PC, consola y navegador. Cada uno tiene su '
+                            'público, su modelo de negocio y su estilo de juego, pero se prestan '
+                            'ideas constantemente. Entender estos segmentos explica por qué un '
+                            'jugador pasa la tarde en una aventura cinematográfica mientras otro '
+                            'prefiere una partida de dos minutos en {game:snake-arena|Snake Arena} '
+                            'en el teléfono durante un viaje en autobús.'),
+                           ('h2', 'Juego móvil: el público más grande del planeta'),
+                           ('p',
+                            'Se informa ampliamente de que el móvil es el segmento más grande, '
+                            'tanto en jugadores como en ingresos, simplemente porque casi todo el '
+                            'mundo ya tiene un teléfono. Las tiendas de Android e iOS ponen los '
+                            'juegos ante miles de millones de personas, muchas de las cuales nunca '
+                            'comprarían una consola. Los títulos de nuestras categorías de '
+                            '{cat:puzzle|juegos de puzles} y {cat:match-3|juegos match-3} siguen '
+                            'exactamente esa lógica: un objetivo claro, una respuesta '
+                            'satisfactoria y niveles que caben en una pausa para el café.'),
+                           ('h2', 'PC y consolas: potencia, exclusivos y espectáculo'),
+                           ('p',
+                            'El juego en PC prospera con tiendas digitales abiertas, hardware '
+                            'potente y una variedad enorme, desde pequeños experimentos indie '
+                            'hasta mundos online gigantescos. El juego en consola, liderado por '
+                            'PlayStation de Sony, Xbox de Microsoft y la familia Switch de '
+                            'Nintendo, compite con títulos exclusivos, experiencias pulidas para '
+                            'el salón y bibliotecas por suscripción. También marcan tendencias en '
+                            'géneros como las carreras y el deporte, que los juegos de navegador '
+                            'traducen después a diversión instantánea, como en '
+                            '{game:traffic-racer|Traffic Racer} o {game:penalty-kings|Penalty '
+                            'Kings}.'),
+                           ('h2',
+                            'Presupuestos y costes de desarrollo: por qué los grandes juegos '
+                            'cuestan tanto'),
+                           ('p',
+                            'Crear un juego de consola o PC de primer nivel puede costar tanto '
+                            'como una película de Hollywood. Se informa habitualmente de que las '
+                            'mayores producciones alcanzan cientos de millones de dólares sumando '
+                            'desarrollo y marketing, aunque las cifras exactas rara vez se '
+                            'publican y varían enormemente según el estudio y el género.'),
+                           ('p',
+                            'En el otro extremo, un pequeño equipo independiente puede crear un '
+                            'juego pulido con un presupuesto modesto, sobre todo con motores '
+                            'modernos y tiendas de recursos. El desarrollo para navegador es aún '
+                            'más ligero: HTML5, CSS y JavaScript funcionan en todas partes, la '
+                            'distribución es un enlace y las actualizaciones llegan a cada jugador '
+                            'al instante. Esa barrera baja explica por qué las ideas creativas '
+                            'aparecen tan rápido online, desde {game:knife-master|Knife Master} '
+                            'hasta {game:capybara-tycoon|Capybara Tycoon}.'),
+                           ('h2', 'Cómo ganan dinero realmente las empresas de videojuegos'),
+                           ('p',
+                            'Los modelos de ingresos han cambiado radicalmente. El modelo premium '
+                            'clásico cobra un precio único por el juego completo, a veces seguido '
+                            'de contenido descargable y expansiones. Los juegos free-to-play no '
+                            'cuestan nada al empezar y ganan con cosméticos opcionales, niveles '
+                            'extra, potenciadores o pases de temporada. Las suscripciones y el '
+                            'juego en la nube añaden más opciones, agrupando bibliotecas de juegos '
+                            'o transmitiendo títulos exigentes a dispositivos modestos.'),
+                           ('p',
+                            'La publicidad es el modelo detrás de la mayoría de los juegos gratis '
+                            'online, incluidos los portales apoyados por servicios como Google '
+                            'AdSense. En lugar de pedir a los jugadores que paguen, el sitio gana '
+                            'una pequeña cantidad cuando se muestran anuncios, y los jugadores '
+                            'obtienen acceso instantáneo sin cuenta ni instalación. También '
+                            'explica por qué los portales de navegador se centran tanto en la '
+                            'velocidad, en categorías claras como los {cat:racing|juegos de '
+                            'carreras} y en juegos que empiezan en segundos en cualquier '
+                            'pantalla.'),
+                           ('h2', 'Esports: estadios, trofeos y millones mirando'),
+                           ('p',
+                            'Los esports convirtieron el juego competitivo en una industria del '
+                            'espectáculo. Lo que empezó en pequeñas LAN parties creció hasta '
+                            'eventos en arenas y retransmisiones online vistas por millones. Los '
+                            'campeonatos mundiales de League of Legends, Counter-Strike, Dota 2 o '
+                            'Valorant llenan recintos, atraen grandes patrocinadores y convierten '
+                            'a los jugadores de élite en celebridades con entrenadores, analistas '
+                            'y horarios de entrenamiento.'),
+                           ('p',
+                            'El ecosistema de los esports incluye mucho más que jugadores. Los '
+                            'organizadores gestionan ligas y torneos, las cadenas producen '
+                            'programas en muchos idiomas, los patrocinadores financian premios y '
+                            'equipos, y los creadores mantienen al público activo entre eventos. '
+                            'El atractivo es fácil de entender: quien ha defendido una base, '
+                            'marcado un gol tardío en {game:basketball-duel|Basketball Duel} o '
+                            'sobrevivido a una ronda final conoce la tensión que hace apasionante '
+                            'una final de campeonato.'),
+                           ('h2', 'PlayStation, Xbox, PC y Android: un público conectado'),
+                           ('p',
+                            'Las viejas guerras de plataformas se han suavizado hasta convertirse '
+                            'en un paisaje conectado. PlayStation y Xbox ofrecen servicios online, '
+                            'bibliotecas por suscripción y juego cruzado en muchos títulos; las '
+                            'tiendas de PC compiten en precio, mods y funciones de comunidad; '
+                            'Android llega a jugadores de todas partes con descargas gratuitas. '
+                            'Para los jugadores, el resultado práctico es la elección: el mismo '
+                            'gusto por competir puede significar una final en consola, una '
+                            'clasificación en PC o una rápida batalla territorial en '
+                            '{game:territory-io-arena|Territory.io Arena}.'),
+                           ('h2', 'Por qué los juegos de navegador HTML5 siguen creciendo'),
+                           ('p',
+                            'El juego en navegador antes significaba esperar plugins, pero HTML5 '
+                            'lo cambió todo. Los navegadores modernos pueden mostrar gráficos 2D y '
+                            '3D ricos, reproducir sonido por capas, guardar el progreso y '
+                            'responder al tacto, el ratón y el teclado sin instalar nada. Eso '
+                            'convierte a los juegos gratis online en la puerta de entrada de la '
+                            'industria: un tablero de {game:jewel-quest|Jewel Quest}, un puzle de '
+                            'ordenar o una carrera en autopista empieza en segundos, funciona en '
+                            'ordenadores de escuela y oficina donde las descargas están bloqueadas '
+                            'y se comparte con un solo enlace.'),
+                           ('p',
+                            'El segmento de navegador también sirve a jugadores que las grandes '
+                            'plataformas pasan por alto. No todo el mundo tiene una consola actual '
+                            'o un PC gaming, ni cada sesión necesita una campaña de tres horas.'),
+                           ('h2', 'Profesiones, herramientas y las personas detrás de los juegos'),
+                           ('p',
+                            'Detrás de cada lanzamiento hay una amplia variedad de profesiones: '
+                            'diseñadores de juegos, programadores, artistas 2D y 3D, animadores, '
+                            'diseñadores de sonido, diseñadores de niveles, probadores de calidad, '
+                            'gestores de comunidad, analistas de datos y productores de esports. '
+                            'Muchos profesionales empiezan con pequeños proyectos gratuitos, y '
+                            'seguir la cobertura del sector en nuestra {articles|sección de '
+                            'artículos} es una buena forma de aprender cómo evolucionan '
+                            'tendencias, herramientas y empleos.'),
+                           ('h2', 'Dónde encajan los juegos gratis online en el panorama general'),
+                           ('p',
+                            'La industria de los videojuegos seguirá cambiando: nuevas consolas, '
+                            'nuevos éxitos de Android, finales de esports más grandes y nuevas '
+                            'formas de jugar llegarán cada año. Pero su base sigue siendo la '
+                            'misma: personas que buscan unos minutos o unas horas de diversión, '
+                            'desafío y conexión.'),
+                           ('h2', 'Preguntas frecuentes sobre la industria de los videojuegos'),
+                           ('p',
+                            '¿Qué tamaño tiene la industria de los videojuegos? Los analistas '
+                            'suelen estimar los ingresos mundiales del juego en cientos de miles '
+                            'de millones de dólares al año, y se informa de que el móvil es en '
+                            'general el segmento más grande, seguido de la consola y el PC. Los '
+                            'totales exactos dependen de qué cuenta cada firma, así que trata '
+                            'cualquier cifra única como una estimación y no como una medición '
+                            'precisa.'),
+                           ('p',
+                            '¿Por qué algunos juegos cuestan cientos de millones de crear? Las '
+                            'grandes producciones emplean equipos enormes durante varios años y '
+                            'gastan mucho en tecnología, arte, doblaje, pruebas y marketing '
+                            'mundial. Los juegos indie y de navegador cuestan mucho menos porque '
+                            'sus equipos, alcance y distribución son más ligeros.'),
+                           ('p',
+                            '¿Cómo ganan dinero los juegos gratis online si los jugadores no pagan '
+                            'nada? La mayoría de portales de navegador ganan con la publicidad '
+                            'mostrada alrededor de los juegos o entre ellos, por ejemplo mediante '
+                            'Google AdSense. Ese modelo mantiene el juego gratis e instantáneo, '
+                            'sin descargas, cuenta ni pago por parte del jugador.'),
+                           ('p',
+                            '¿Qué son los esports y por qué son tan populares? Son el juego '
+                            'competitivo organizado, desde torneos locales hasta campeonatos '
+                            'mundiales vistos por millones. Combinan la habilidad y el drama del '
+                            'deporte tradicional con juegos a los que los propios espectadores '
+                            'juegan, lo que hace que cada ronda final sea fácil de seguir y '
+                            'emocionante de ver.')]},
+           'pt': {'title': 'Esports, consoles e grandes orçamentos: por dentro da indústria de '
+                           'jogos',
+                  'excerpt': 'PlayStation, Xbox, PC, celular e arenas de esports lotadas — como a '
+                             'indústria de jogos virou um gigante do entretenimento e onde entram '
+                             'os jogos grátis online.',
+                  'seo_title': 'Indústria de jogos e esports: mercado, consoles, PC, celular e '
+                               'jogos grátis online | GoPlayNova',
+                  'seo_desc': 'Por dentro da indústria de jogos: segmentos do mercado, orçamentos '
+                              'de desenvolvimento, modelos de receita, esports, PlayStation, Xbox, '
+                              'PC, Android e HTML5 — e jogos grátis online para jogar agora.',
+                  'body': [('p',
+                            'Games não são mais um hobby de nicho guardado num canto do quarto. '
+                            'Analistas costumam estimar a indústria de jogos global em centenas de '
+                            'bilhões de dólares por ano e, pela maioria das medições, ela já '
+                            'fatura mais que cinema e música juntos. É também o mundo que torna '
+                            'possíveis os jogos grátis online: a mesma tecnologia, as mesmas '
+                            'ideias de design e o mesmo público que impulsionam os grandes '
+                            'lançamentos permitem hoje abrir um navegador e jogar na hora, sem '
+                            'baixar nada e sem precisar de console.'),
+                           ('h2', 'Os grandes segmentos da indústria de jogos'),
+                           ('p',
+                            'A indústria de jogos costuma ser dividida em alguns grandes '
+                            'segmentos: celular, PC, console e navegador. Cada um tem seu público, '
+                            'seu modelo de negócio e seu estilo de jogo, mas eles trocam ideias o '
+                            'tempo todo. Entender esses segmentos explica por que um jogador passa '
+                            'a noite numa aventura cinematográfica enquanto outro prefere uma '
+                            'partida de dois minutos em {game:snake-arena|Snake Arena} no celular '
+                            'durante uma viagem de ônibus.'),
+                           ('h2', 'Jogo no celular: o maior público do planeta'),
+                           ('p',
+                            'É amplamente relatado que o celular é o maior segmento, tanto em '
+                            'jogadores quanto em receita, simplesmente porque quase todo mundo já '
+                            'tem um telefone. As lojas de Android e iOS colocam os jogos diante de '
+                            'bilhões de pessoas, muitas das quais nunca comprariam um console. Os '
+                            'títulos das nossas categorias de {cat:puzzle|jogos de quebra-cabeça} '
+                            'e {cat:match-3|jogos match-3} seguem exatamente essa lógica: um '
+                            'objetivo claro, uma resposta satisfatória e fases que cabem numa '
+                            'pausa para o café.'),
+                           ('h2', 'PC e consoles: potência, exclusivos e espetáculo'),
+                           ('p',
+                            'O jogo no PC prospera com lojas digitais abertas, hardware potente e '
+                            'uma variedade imensa, de pequenos experimentos indie a mundos online '
+                            'gigantescos. O jogo em console, liderado pelo PlayStation da Sony, '
+                            'pelo Xbox da Microsoft e pela família Switch da Nintendo, compete com '
+                            'títulos exclusivos, experiências caprichadas para a sala de estar e '
+                            'bibliotecas por assinatura. Elas também lançam tendências em gêneros '
+                            'como corrida e esporte, que os jogos de navegador traduzem depois em '
+                            'diversão instantânea, como em {game:traffic-racer|Traffic Racer} ou '
+                            '{game:penalty-kings|Penalty Kings}.'),
+                           ('h2',
+                            'Orçamentos e custos de desenvolvimento: por que jogos grandes custam '
+                            'tanto'),
+                           ('p',
+                            'Criar um jogo de console ou PC de primeira linha pode custar tanto '
+                            'quanto um filme de Hollywood. As maiores produções são comumente '
+                            'relatadas na casa das centenas de milhões de dólares, somando '
+                            'desenvolvimento e marketing, embora os números exatos raramente sejam '
+                            'publicados e variem enormemente conforme o estúdio e o gênero.'),
+                           ('p',
+                            'Na outra ponta, uma pequena equipe independente pode criar um jogo '
+                            'caprichado com um orçamento modesto, sobretudo com motores modernos e '
+                            'lojas de assets. O desenvolvimento para navegador é ainda mais leve: '
+                            'HTML5, CSS e JavaScript funcionam em todo lugar, a distribuição é um '
+                            'link e as atualizações chegam a cada jogador na hora. Essa barreira '
+                            'baixa explica por que ideias criativas aparecem tão rápido online, de '
+                            '{game:knife-master|Knife Master} a {game:capybara-tycoon|Capybara '
+                            'Tycoon}.'),
+                           ('h2', 'Como as empresas de jogos realmente ganham dinheiro'),
+                           ('p',
+                            'Os modelos de receita mudaram radicalmente. O modelo premium clássico '
+                            'cobra um preço único pelo jogo completo, às vezes seguido de conteúdo '
+                            'para baixar e expansões. Os jogos free-to-play não custam nada para '
+                            'começar e ganham com cosméticos opcionais, fases extras, impulsos ou '
+                            'passes de temporada. Assinaturas e jogos na nuvem acrescentam outras '
+                            'opções, agrupando bibliotecas de jogos ou transmitindo títulos '
+                            'exigentes para aparelhos modestos.'),
+                           ('p',
+                            'A publicidade é o modelo por trás da maioria dos jogos grátis online, '
+                            'incluindo portais apoiados por serviços como o Google AdSense. Em vez '
+                            'de pedir que os jogadores paguem, o site ganha um pequeno valor '
+                            'quando anúncios são exibidos, e os jogadores obtêm acesso '
+                            'instantâneo, sem conta e sem instalação. Também explica por que os '
+                            'portais de navegador focam tanto em velocidade, em categorias claras '
+                            'como os {cat:racing|jogos de corrida} e em jogos que começam em '
+                            'segundos em qualquer tela.'),
+                           ('h2', 'Esports: estádios, troféus e milhões assistindo'),
+                           ('p',
+                            'Os esports transformaram o jogo competitivo numa indústria de '
+                            'espetáculo. O que começou em pequenas LAN parties cresceu para '
+                            'eventos em arenas e transmissões online assistidas por milhões. '
+                            'Campeonatos mundiais de League of Legends, Counter-Strike, Dota 2 ou '
+                            'Valorant lotam ginásios, atraem grandes patrocinadores e transformam '
+                            'jogadores de elite em celebridades com treinadores, analistas e '
+                            'rotinas de treino.'),
+                           ('p',
+                            'O ecossistema dos esports inclui muito mais que jogadores. '
+                            'Organizadores comandam ligas e torneios, emissoras produzem programas '
+                            'em muitos idiomas, patrocinadores financiam prêmios e equipes, e '
+                            'criadores mantêm o público engajado entre os eventos. O apelo é fácil '
+                            'de entender: quem já defendeu uma base, marcou um gol no fim em '
+                            '{game:basketball-duel|Basketball Duel} ou sobreviveu a uma rodada '
+                            'final conhece a tensão que torna uma final de campeonato '
+                            'eletrizante.'),
+                           ('h2', 'PlayStation, Xbox, PC e Android: um público conectado'),
+                           ('p',
+                            'As antigas guerras de plataformas amoleceram e viraram um cenário '
+                            'conectado. PlayStation e Xbox oferecem serviços online, bibliotecas '
+                            'por assinatura e cross-play em muitos títulos; as lojas de PC '
+                            'competem em preço, mods e recursos de comunidade; o Android alcança '
+                            'jogadores em todo lugar com downloads gratuitos. Para os jogadores, o '
+                            'resultado prático é a escolha: o mesmo gosto por competir pode '
+                            'significar uma final no console, um ranking no PC ou uma batalha '
+                            'territorial rápida em {game:territory-io-arena|Territory.io Arena}.'),
+                           ('h2', 'Por que os jogos de navegador HTML5 continuam crescendo'),
+                           ('p',
+                            'Jogar no navegador já significou esperar plugins, mas o HTML5 mudou '
+                            'tudo. Os navegadores modernos exibem gráficos 2D e 3D ricos, tocam '
+                            'som em camadas, salvam o progresso e respondem ao toque, ao mouse e '
+                            'ao teclado sem instalar nada. Isso faz dos jogos grátis online a '
+                            'porta de entrada da indústria: um tabuleiro de '
+                            '{game:jewel-quest|Jewel Quest}, um quebra-cabeça de organizar ou uma '
+                            'corrida na rodovia começa em segundos, funciona em computadores de '
+                            'escola e escritório onde downloads são bloqueados e é compartilhado '
+                            'com um único link.'),
+                           ('p',
+                            'O segmento de navegador também atende jogadores que as grandes '
+                            'plataformas deixam de lado. Nem todo mundo tem um console atual ou um '
+                            'PC gamer, e nem toda sessão precisa de uma campanha de três horas.'),
+                           ('h2', 'Carreiras, ferramentas e as pessoas por trás dos jogos'),
+                           ('p',
+                            'Atrás de cada lançamento há uma ampla variedade de carreiras: '
+                            'designers de jogos, programadores, artistas 2D e 3D, animadores, '
+                            'designers de som, designers de fases, testadores de qualidade, '
+                            'gerentes de comunidade, analistas de dados e produtores de esports. '
+                            'Muitos profissionais começam com pequenos projetos gratuitos, e '
+                            'acompanhar a cobertura do setor na nossa {articles|seção de artigos} '
+                            'é uma boa forma de aprender como tendências, ferramentas e empregos '
+                            'evoluem.'),
+                           ('h2', 'Onde os jogos grátis online entram no panorama geral'),
+                           ('p',
+                            'A indústria de jogos continuará mudando: novos consoles, novos '
+                            'sucessos de Android, finais de esports maiores e novas formas de '
+                            'jogar chegarão todo ano. Mas sua base continua a mesma — pessoas em '
+                            'busca de alguns minutos ou algumas horas de diversão, desafio e '
+                            'conexão.'),
+                           ('h2', 'Perguntas frequentes sobre a indústria de jogos'),
+                           ('p',
+                            'Qual é o tamanho da indústria de jogos? Analistas costumam estimar a '
+                            'receita global de jogos em centenas de bilhões de dólares por ano, '
+                            'com o celular geralmente relatado como o maior segmento, seguido por '
+                            'console e PC. Os totais exatos dependem do que cada empresa de '
+                            'pesquisa conta, então trate qualquer número único como uma '
+                            'estimativa, e não como uma medição precisa.'),
+                           ('p',
+                            'Por que alguns jogos custam centenas de milhões para criar? As '
+                            'grandes produções empregam equipes enormes por vários anos e gastam '
+                            'muito com tecnologia, arte, dublagem, testes e marketing global. '
+                            'Jogos indie e de navegador custam bem menos porque suas equipes, '
+                            'alcance e distribuição são mais leves.'),
+                           ('p',
+                            'Como os jogos grátis online ganham dinheiro se os jogadores não pagam '
+                            'nada? A maioria dos portais de navegador ganha com a publicidade '
+                            'exibida ao redor dos jogos ou entre eles, por exemplo por meio do '
+                            'Google AdSense. Esse modelo mantém o jogo grátis e instantâneo, sem '
+                            'download, conta ou pagamento do jogador.'),
+                           ('p',
+                            'O que são esports e por que são tão populares? São o jogo competitivo '
+                            'organizado, de torneios locais a campeonatos mundiais assistidos por '
+                            'milhões. Eles combinam a habilidade e o drama do esporte tradicional '
+                            'com jogos que os próprios espectadores jogam, o que torna cada rodada '
+                            'final fácil de acompanhar e emocionante de assistir.')]}}}]
