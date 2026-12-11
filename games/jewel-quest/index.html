@@ -53,7 +53,7 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <script>(function(){try{if(localStorage.getItem('gpn-theme')==='light'){document.documentElement.setAttribute('data-theme','light');var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute('content','#f3f5ff');}}catch(e){}})();</script>
-<link rel="stylesheet" href="../../assets/css/style.css?v=6">
+<link rel="stylesheet" href="../../assets/css/style.css?v=7">
 <style>
   .game-wrap{max-width:1000px;margin:0 auto;padding:16px;display:flex;flex-direction:column;min-height:calc(100dvh - 130px)}
   .game-head{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
@@ -183,6 +183,26 @@
   @media (orientation:portrait) and (max-width:900px){
     .game-wrap{padding:0!important}
     #stage{margin-top:0!important}
+  }
+
+  /* 2026-12-11 round 3 (owner screenshots): HUD capsules must never overlap
+     or clip. Equal-width flex:1 capsules squeezed Arabic labels and the
+     nowrap text spilled over neighbours. Natural-width capsules now wrap
+     to a second row inside the safe band; back button keeps its reserved
+     inline-start space on every row. Menu overlays: safe centering so tall
+     panels scroll instead of clipping/overlapping, solid panel backing. */
+  .hud{height:auto;flex:0 0 auto;min-height:52px;padding:6px 8px}
+  .hud-pills,.hud-row{flex-wrap:wrap;row-gap:5px;overflow:visible}
+  .hud-pills{padding-inline:52px 4px}
+  .hud-pills span,.hud-row span{flex:0 1 auto;min-width:0;max-width:100%;overflow:hidden;text-overflow:ellipsis}
+  .hud span{font-size:11.5px;padding:0 9px;height:26px}
+  .hud .icon-btn{flex:0 0 auto}
+  #hudCoins{min-width:0}
+  .overlay{justify-content:flex-start;justify-content:safe center}
+  .overlay .panel{background:rgba(16,22,54,.95)}
+  @media (max-width:430px){
+    .hud span{font-size:11px;padding:0 8px;height:25px}
+    .hud-pills{padding-inline:50px 2px;gap:4px}
   }
 </style>
 </head>
