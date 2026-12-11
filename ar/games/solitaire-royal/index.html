@@ -747,7 +747,7 @@ function persist(){ try { localStorage.setItem(SAVE_KEY, JSON.stringify(save)); 
 let soundOn = save.sound !== false;
 
 /* ---------- assets ---------- */
-const ASSET_BASE = "../../../assets/";
+const ASSET_BASE = "https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/";
 function loadImg(rel){ const i = new Image(); i.src = ASSET_BASE + rel; return i; }
 const DECK = loadImg("images/solitaire-royal/deck.webp");
 const BACKS = [loadImg("images/solitaire-royal/back.webp"),
