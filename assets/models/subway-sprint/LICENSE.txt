@@ -16,4 +16,4 @@ https://github.com/mrdoob/three.js/tree/r128/examples/models/gltf
 
 Independent police officer: Cartoon Police Officer, Mint, CC0 1.0 Universal.
 Source: https://mint.gg/free-3d-models/cartoon-police-officer
-The original 3D model was optimized and fitted with two custom running stride morphs and attached POLICE lettering for this game.
+The original 3D model was welded at UV seams and fitted with a 15-joint skeleton, skin weights, retargeted Nova Run and Idle clips, and attached POLICE lettering for this game.
