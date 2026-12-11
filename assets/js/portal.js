@@ -138,4 +138,87 @@
     window.addEventListener("load", update);
     update();
   });
+
+  /* ---------- real play counter + Most Played order (owner 2026-12-11) ----------
+     Same Cloudflare Worker+KV as article views; keys game-<slug>, start at
+     zero, never fake. Hidden gracefully if the counter is unreachable. */
+  var VIEWS_API = "https://goplaynova-views.goplaynova.workers.dev";
+  function fmtN(n) {
+    try { return new Intl.NumberFormat(document.documentElement.lang).format(n); }
+    catch (e) { return String(n); }
+  }
+  var playEls = document.querySelectorAll("[data-plays]");
+  if (playEls.length) {
+    var pslugs = [];
+    Array.prototype.forEach.call(playEls, function (e) {
+      if (pslugs.indexOf(e.dataset.plays) < 0) pslugs.push(e.dataset.plays);
+    });
+    fetch(VIEWS_API + "/counts?slugs=" + encodeURIComponent(pslugs.join(",")))
+      .then(function (r) { if (!r.ok) throw 0; return r.json(); })
+      .then(function (map) {
+        Array.prototype.forEach.call(playEls, function (e) {
+          var n = map[e.dataset.plays];
+          if (typeof n === "number") {
+            e.querySelector(".plays-n").textContent = fmtN(n);
+            e.hidden = false;
+          }
+        });
+        /* Most Played row: order by real counts once any exist;
+           stable fallback = current editorial order while all zero. */
+        var track = document.querySelector("#most-played .row-track");
+        if (track) {
+          var cards = Array.prototype.slice.call(track.querySelectorAll(".card[data-game]"));
+          var total = cards.reduce(function (a, c) {
+            return a + (map["game-" + c.dataset.game] || 0);
+          }, 0);
+          if (total > 0) {
+            cards.map(function (c, i) { return [c, i]; })
+              .sort(function (a, b) {
+                var d = (map["game-" + b[0].dataset.game] || 0) -
+                        (map["game-" + a[0].dataset.game] || 0);
+                return d !== 0 ? d : a[1] - b[1];
+              })
+              .forEach(function (pair) { track.appendChild(pair[0]); });
+          }
+        }
+      }).catch(function () {});
+  }
+  /* Count one play per session when a game page opens. */
+  var gm = location.pathname.match(/\/games\/([a-z0-9-]+)\//);
+  if (gm) {
+    try {
+      var gkey = "game-" + gm[1];
+      if (!sessionStorage.getItem("gpn-play-" + gkey)) {
+        sessionStorage.setItem("gpn-play-" + gkey, "1");
+        fetch(VIEWS_API + "/hit", { method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ slug: gkey }) }).catch(function () {});
+      }
+    } catch (e) {}
+  }
+
+  /* ---------- floating scroll button (portal pages only) ---------- */
+  if (!gm) {
+    var fabLabels = { en: "Scroll", ar: "التمرير", fr: "Défiler",
+                      es: "Desplazar", pt: "Rolar" };
+    var fab = document.createElement("button");
+    fab.type = "button";
+    fab.className = "scroll-fab";
+    fab.setAttribute("aria-label",
+      fabLabels[document.documentElement.lang] || fabLabels.en);
+    fab.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true">' +
+      '<path d="M5 9l7 7 7-7" fill="none" stroke="currentColor" ' +
+      'stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+    document.body.appendChild(fab);
+    function fabUpdate() {
+      fab.classList.toggle("up", window.scrollY > 400);
+    }
+    fab.addEventListener("click", function () {
+      var up = fab.classList.contains("up");
+      window.scrollTo({ top: up ? 0 : document.documentElement.scrollHeight,
+                        behavior: reducedMotion ? "auto" : "smooth" });
+    });
+    window.addEventListener("scroll", fabUpdate, { passive: true });
+    fabUpdate();
+  }
 })();

@@ -72,22 +72,22 @@ VIEWS_API = "https://goplaynova-views.goplaynova.workers.dev"
 # slug, title, categories, stars (editorial), is_new, genre tags per lang,
 # short description per lang
 GAMES = [
-    ("jewel-quest", "Jewel Quest", ["match-3", "puzzle"], 5, False,
+    ("jewel-quest", "Jewel Quest", ["match-3"], 5, False,
      {"en": ["Match-3", "Jewels", "100 levels"], "ar": ["مطابقة ثلاثية", "جواهر", "100 مستوى"], "fr": ["Match-3", "Joyaux", "100 niveaux"]},
      {"en": "Swap sparkling gems and forge color bombs across 100 temple levels.",
       "ar": "بادِل الجواهر المتلألئة واصنع قنابل الألوان عبر 100 مستوى في المعبد.",
       "fr": "Échangez les gemmes et créez des bombes de couleur sur 100 niveaux."}),
-    ("bubble-pop-kingdom", "Bubble Pop Kingdom", ["puzzle", "arcade"], 5, False,
+    ("bubble-pop-kingdom", "Bubble Pop Kingdom", ["puzzle"], 5, False,
      {"en": ["Bubble Shooter", "120 levels"], "ar": ["إطلاق فقاعات", "120 مستوى"], "fr": ["Tir de bulles", "120 niveaux"]},
      {"en": "Aim, shoot and pop matching bubbles across 120 colorful levels.",
       "ar": "صوّب وأطلق وفرقع الفقاعات المتطابقة عبر 120 مستوى ملونًا.",
       "fr": "Visez, tirez et éclatez les bulles assorties sur 120 niveaux colorés."}),
-    ("mahjong-garden", "Mahjong Garden", ["mahjong", "puzzle"], 5, False,
+    ("mahjong-garden", "Mahjong Garden", ["mahjong"], 5, False,
      {"en": ["Mahjong Connect", "Tiles", "90 levels"], "ar": ["ربط ماهجونغ", "بلاطات", "90 مستوى"], "fr": ["Mahjong Connect", "Tuiles", "90 niveaux"]},
      {"en": "Link matching tiles with two turns or less across 90 garden levels.",
       "ar": "صِل البلاطات المتطابقة بمنعطفين أو أقل عبر 90 مستوى في الحديقة.",
       "fr": "Reliez les tuiles identiques en deux virages max sur 90 niveaux."}),
-    ("solitaire-royal", "Solitaire Royal", ["cards", "puzzle"], 5, False,
+    ("solitaire-royal", "Solitaire Royal", ["cards"], 5, False,
      {"en": ["Solitaire", "Klondike", "Daily challenge"], "ar": ["سوليتير", "كلوندايك", "تحدٍّ يومي"], "fr": ["Solitaire", "Klondike", "Défi quotidien"]},
      {"en": "Classic Klondike solitaire with royal art, daily challenge and hints.",
       "ar": "سوليتير كلوندايك الكلاسيكية برسوم ملكية وتحدٍّ يومي وتلميحات.",
@@ -142,17 +142,17 @@ GAMES = [
      {"en": "Tap the capybara, build its city and earn melons even while away.",
       "ar": "انقر الكابيبارا وابنِ مدينتها واكسب البطيخ حتى أثناء غيابك.",
       "fr": "Touchez le capybara, bâtissez sa ville et gagnez même hors ligne."}),
-    ("word-quest", "Word Quest", ["word", "puzzle"], 5, True,
+    ("word-quest", "Word Quest", ["word"], 5, True,
      {"en": ["Word Connect", "Letter Wheel", "100 levels"], "ar": ["كلمات", "عجلة الحروف", "100 مستوى"], "fr": ["Mots", "Roue de lettres", "100 niveaux"]},
      {"en": "Swipe the letter wheel, find every hidden word and clear 100 levels.",
       "ar": "مرّر عجلة الحروف واعثر على كل الكلمات المخفية وأكمل 100 مستوى.",
       "fr": "Glissez la roue de lettres, trouvez tous les mots cachés sur 100 niveaux."}),
-    ("basketball-duel", "Basketball Duel", ["sports", "arcade"], 5, True,
+    ("basketball-duel", "Basketball Duel", ["sports"], 5, True,
      {"en": ["Basketball", "1v1 Duel", "60 stages"], "ar": ["كرة سلة", "نزال فردي", "60 مرحلة"], "fr": ["Basket", "Duel 1v1", "60 étapes"]},
      {"en": "Swipe to shoot, clear 60 stages and beat the rival in 1v1 AI duels.",
       "ar": "مرّر للتسديد وأكمل 60 مرحلة واهزم المنافس في نزالات فردية ضد الذكاء الاصطناعي.",
       "fr": "Glissez pour tirer, terminez 60 étapes et battez le rival en duels 1v1 contre l'IA."}),
-    ("parking-master", "Parking Master", ["racing", "arcade"], 5, True,
+    ("parking-master", "Parking Master", ["racing"], 5, True,
      {"en": ["Parking", "Driving", "60 levels"], "ar": ["ركن السيارات", "قيادة", "60 مستوى"], "fr": ["Stationnement", "Conduite", "60 niveaux"]},
      {"en": "Steer, brake and slide into the glowing spot across 60 parking levels.",
       "ar": "وجّه وافرمل وانزلق إلى مكان الركن المتوهج عبر 60 مستوى.",
@@ -162,7 +162,7 @@ GAMES = [
      {"en": "Dress the model with 42 outfits, match 12 fashion themes and shine on the runway.",
       "ar": "ألبسي العارضة 42 قطعة ملابس وطابقي 12 موضوع أزياء وتألقي على منصة العرض.",
       "fr": "Habillez le mannequin avec 42 tenues, respectez 12 thèmes de mode et brillez sur le podium."}),
-    ("hidden-treasure", "Hidden Treasure", ["hidden-object", "puzzle"], 5, True,
+    ("hidden-treasure", "Hidden Treasure", ["hidden-object"], 5, True,
      {"en": ["Hidden Object", "Seek & Find", "36 levels"], "ar": ["أشياء مخفية", "ابحث واعثر", "36 مستوى"], "fr": ["Objets Cachés", "Cherche et Trouve", "36 niveaux"]},
      {"en": "Search 6 magical scenes and find every hidden treasure across 36 levels.",
       "ar": "ابحث في 6 مشاهد سحرية واعثر على كل كنز مخفي عبر 36 مستوى.",
@@ -177,12 +177,12 @@ GAMES = [
      {"en": "Steer your hero, auto-shoot monster hordes, collect XP gems and evolve 5 weapons — survive 10 minutes!",
       "ar": "وجّه بطلك وأطلق النار تلقائيًا على جحافل الوحوش واجمع جواهر الخبرة وطوّر 5 أسلحة — انجُ 10 دقائق!",
       "fr": "Guidez votre héros, tirez automatiquement sur les hordes, ramassez les gemmes XP et faites évoluer 5 armes — survivez 10 minutes !"}),
-    ("burger-empire", "Burger Empire", ["arcade", "girls"], 5, True,
+    ("burger-empire", "Burger Empire", ["arcade"], 5, True,
      {"en": ["Cooking", "Restaurant", "40 days"], "ar": ["طبخ", "مطعم", "40 يومًا"], "fr": ["Cuisine", "Restaurant", "40 jours"]},
      {"en": "Cook burgers, fries and shakes, serve the rush across 40 days and upgrade your kitchen.",
       "ar": "اطهِ البرغر والبطاطس والميلك شيك واخدم الازدحام عبر 40 يومًا وطوّر مطبخك.",
       "fr": "Cuisinez burgers, frites et milkshakes, servez le rush sur 40 jours et améliorez votre cuisine."}),
-    ("hill-climb-nova", "Hill Climb Nova", ["racing", "arcade"], 5, True,
+    ("hill-climb-nova", "Hill Climb Nova", ["racing"], 5, True,
      {"en": ["Hill Climb", "Physics Driving", "Flips"], "ar": ["تسلق التلال", "قيادة فيزيائية", "قلبات"], "fr": ["Collines", "Conduite physique", "Saltos"]},
      {"en": "Climb endless hills, grab fuel, flip for bonuses and unlock 6 vehicles and 4 stages.",
       "ar": "تسلّق تلالًا لا نهائية والتقط الوقود واقلب للمكافآت وافتح 6 مركبات و4 مراحل.",
@@ -202,7 +202,7 @@ GAMES = [
      {"en": "Stock shelves, serve animal customers, hire monkey helpers and expand your supermarket empire.",
       "ar": "املأ الرفوف واخدم الزبائن من الحيوانات ووظّف قرودًا مساعدة ووسّع إمبراطورية السوبر ماركت.",
       "fr": "Remplissez les rayons, servez les clients animaux, embauchez des singes et agrandissez votre supermarché."}),
-    ("penalty-kings", "Penalty Kings", ["sports", "arcade"], 5, True,
+    ("penalty-kings", "Penalty Kings", ["sports"], 5, True,
      {"en": ["Penalty Kick", "Soccer", "Tournament"], "ar": ["ركلات جزاء", "كرة قدم", "بطولة"], "fr": ["Penaltys", "Football", "Tournoi"]},
      {"en": "Swipe to shoot penalties with curve, beat AI keepers and win the 8-team Tournament.",
       "ar": "مرّر لتسديد ركلات الجزاء مع التقويس واهزم حراس الذكاء الاصطناعي واربح بطولة 8 منتخبات.",
@@ -212,12 +212,12 @@ GAMES = [
      {"en": "Tap to color 12 cute pages — princess, unicorn, mermaid and mandala — with gradient and glitter paints.",
       "ar": "انقر لتلوين 12 صفحة لطيفة — أميرة ووحيد قرن وحورية بحر وماندالا — بألوان متدرجة ولامعة.",
       "fr": "Touchez pour colorier 12 pages adorables — princesse, licorne, sirène et mandala — en dégradés et paillettes."}),
-    ("escape-room-mysteries", "Escape Room Mysteries", ["puzzle", "hidden-object"], 5, True,
+    ("escape-room-mysteries", "Escape Room Mysteries", ["puzzle"], 5, True,
      {"en": ["Escape Room", "Point & Click", "6 rooms"], "ar": ["غرف الهروب", "انقر وابحث", "6 غرف"], "fr": ["Escape Room", "Point & Click", "6 pièces"]},
      {"en": "Search 6 locked rooms, combine items, crack code locks and escape!",
       "ar": "ابحث في 6 غرف مقفلة وادمج العناصر وفك أقفال الرموز واهرب!",
       "fr": "Fouillez 6 pièces verrouillées, combinez les objets, décodez les cadenas et sortez !"}),
-    ("beat-maker-studio", "Beat Maker Studio", ["arcade", "girls"], 5, True,
+    ("beat-maker-studio", "Beat Maker Studio", ["arcade"], 5, True,
      {"en": ["Beat Maker", "Music Maker", "16-Step Loops"], "ar": ["صنع الإيقاع", "صانع موسيقى", "حلقات 16 خطوة"], "fr": ["Beat Maker", "Création Musicale", "Boucles 16 pas"]},
      {"en": "Tap pads to make beats with 6 instruments, remix presets, unlock kits and share your beat code.",
       "ar": "انقر الوسادات لصنع الإيقاعات بـ6 آلات وأعد مزج الإيقاعات الجاهزة وافتح المجموعات وشارك رمز إيقاعك.",
@@ -381,31 +381,31 @@ ARTICLES_UI = {
    art_index_title="Gaming Articles — News, Guides & Industry | GoPlayNova",
    art_index_desc="Daily gaming articles on GoPlayNova: free online games, new Android games, trending titles, PlayStation, Xbox, PC gaming, esports competitions, the gaming market and development tools.",
    art_intro="Everything gaming, A to Z — published daily: free online games and new Android releases, trending titles, PlayStation, Xbox and PC gaming, global esports competitions, game companies, market budgets, profits and revenues, HTML5 technology and development tools.",
-   art_more_h="More articles", art_play_h="Play free now", art_cta="Discover all free online games"),
+   art_more_h="More articles", art_play_h="Play free now", art_cta="Discover all free online games", plays="plays"),
  "ar": dict(articles="المقالات", discover_more="اكتشف المزيد", views="مشاهدة",
    read_article="اقرأ المقال", published="نُشر في",
    art_index_title="مقالات الألعاب — أخبار وأدلة وصناعة الجيمينج | GoPlayNova",
    art_index_desc="مقالات ألعاب يومية في GoPlayNova: ألعاب مجانية على الإنترنت وألعاب أندرويد جديدة وألعاب رائجة وبلايستيشن وإكس بوكس وألعاب الحاسوب ومنافسات الرياضات الإلكترونية وسوق الألعاب وأدوات التطوير.",
    art_intro="كل ما يتعلق بعالم الألعاب من الألف إلى الياء — يُنشر يوميًا: ألعاب مجانية على الإنترنت وإصدارات أندرويد جديدة وألعاب رائجة وبلايستيشن وإكس بوكس وألعاب الحاسوب والمنافسات العالمية للرياضات الإلكترونية وشركات الألعاب وميزانيات السوق وأرباحه ومداخيله وتقنية HTML5 وأدوات التطوير.",
-   art_more_h="مقالات أخرى", art_play_h="العب مجانًا الآن", art_cta="اكتشف جميع الألعاب المجانية على الإنترنت"),
+   art_more_h="مقالات أخرى", art_play_h="العب مجانًا الآن", art_cta="اكتشف جميع الألعاب المجانية على الإنترنت", plays="مرة لعب"),
  "fr": dict(articles="Articles", discover_more="Découvrir plus", views="vues",
    read_article="Lire l'article", published="Publié le",
    art_index_title="Articles jeux vidéo — actus, guides et industrie | GoPlayNova",
    art_index_desc="Articles jeux vidéo quotidiens sur GoPlayNova : jeux gratuits en ligne, nouveaux jeux Android, titres tendance, PlayStation, Xbox, jeux PC, compétitions esport, marché du jeu et outils de développement.",
    art_intro="Tout l'univers du jeu vidéo, de A à Z — publié chaque jour : jeux gratuits en ligne et nouveautés Android, titres tendance, PlayStation, Xbox et jeux PC, compétitions esport mondiales, entreprises du jeu, budgets, profits et revenus du marché, technologie HTML5 et outils de développement.",
-   art_more_h="Plus d'articles", art_play_h="Jouez gratuitement", art_cta="Découvrez tous les jeux gratuits en ligne"),
+   art_more_h="Plus d'articles", art_play_h="Jouez gratuitement", art_cta="Découvrez tous les jeux gratuits en ligne", plays="parties"),
  "es": dict(articles="Artículos", discover_more="Descubrir más", views="visitas",
    read_article="Leer artículo", published="Publicado el",
    art_index_title="Artículos de videojuegos — noticias, guías e industria | GoPlayNova",
    art_index_desc="Artículos diarios de videojuegos en GoPlayNova: juegos gratis online, nuevos juegos Android, títulos en tendencia, PlayStation, Xbox, juegos de PC, competiciones de esports, el mercado del videojuego y herramientas de desarrollo.",
    art_intro="Todo sobre videojuegos, de la A a la Z — publicado a diario: juegos gratis online y novedades de Android, títulos en tendencia, PlayStation, Xbox y juegos de PC, competiciones mundiales de esports, empresas de videojuegos, presupuestos, beneficios e ingresos del mercado, tecnología HTML5 y herramientas de desarrollo.",
-   art_more_h="Más artículos", art_play_h="Juega gratis ahora", art_cta="Descubre todos los juegos gratis online"),
+   art_more_h="Más artículos", art_play_h="Juega gratis ahora", art_cta="Descubre todos los juegos gratis online", plays="partidas"),
  "pt": dict(articles="Artigos", discover_more="Descobrir mais", views="visualizações",
    read_article="Ler artigo", published="Publicado em",
    art_index_title="Artigos de games — notícias, guias e indústria | GoPlayNova",
    art_index_desc="Artigos diários de games no GoPlayNova: jogos grátis online, novos jogos Android, títulos em alta, PlayStation, Xbox, jogos de PC, competições de esports, o mercado de games e ferramentas de desenvolvimento.",
    art_intro="Tudo sobre games, de A a Z — publicado diariamente: jogos grátis online e novidades de Android, títulos em alta, PlayStation, Xbox e jogos de PC, competições mundiais de esports, empresas de games, orçamentos, lucros e receitas do mercado, tecnologia HTML5 e ferramentas de desenvolvimento.",
-   art_more_h="Mais artigos", art_play_h="Jogue grátis agora", art_cta="Descubra todos os jogos grátis online"),
+   art_more_h="Mais artigos", art_play_h="Jogue grátis agora", art_cta="Descubra todos os jogos grátis online", plays="jogadas"),
 }
 for _l in LANGS:
     UI[_l].update(ARTICLES_UI[_l])
@@ -458,14 +458,17 @@ def card(g, lang, from_dir, lazy=True):
     img = thumb_url(slug, from_dir)
     ribbon = ('<span class="ribbon">%s</span>' % esc(UI[lang]["new_ribbon"])) if is_new else ""
     return (
-        '<article class="card" data-tags="%s">'
+        '<article class="card" data-tags="%s" data-game="%s">'
         '<a class="thumb" href="%s"><img src="%s" alt="%s" width="1280" height="720"%s>%s</a>'
         '<div class="card-body"><h3><a href="%s">%s</a></h3>%s<p>%s</p>'
-        '<span class="cat-tag">%s</span></div></article>'
-    ) % (esc(" ".join(tags[lang]).lower()), href, img,
+        '<span class="card-meta"><span class="cat-tag">%s</span>'
+        '<span class="plays" data-plays="game-%s" hidden>'
+        '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z" fill="currentColor"/></svg>'
+        '<b class="plays-n"></b><span>%s</span></span></span></div></article>'
+    ) % (esc(" ".join(tags[lang]).lower()), slug, href, img,
          esc("%s — %s" % (title, desc[lang])), ' loading="lazy"' if lazy else "",
          ribbon, href, esc(title), stars_html(stars), esc(desc[lang]),
-         esc(CATS[cats[0]][2][lang]))
+         esc(CATS[cats[0]][2][lang]), slug, esc(UI[lang]["plays"]))
 
 CAT_ICON_FILE = {"match-3": "cat-match3", "hidden-object": "cat-hidden", "word": "cat-word"}
 def icon(slug, color):
@@ -661,7 +664,7 @@ def footer(lang, from_dir, social=True):
 
 def scripts(from_dir):
     return ('<script src="%s"></script>\n<script src="%s"></script>'
-            % (rel(from_dir, "assets/js/site.js"), rel(from_dir, "assets/js/portal.js") + "?v=3"))
+            % (rel(from_dir, "assets/js/site.js"), rel(from_dir, "assets/js/portal.js") + "?v=4"))
 
 def read(path):
     with open(os.path.join(ROOT, path), encoding="utf-8") as f:
@@ -838,7 +841,7 @@ def build_category(lang, cat):
 <link rel="icon" href="{rel(from_dir, 'assets/images/ui/favicon.png')}">
 <link rel="apple-touch-icon" href="{rel(from_dir, 'assets/images/ui/apple-touch-icon.png')}">
 <script>(function(){{try{{if(localStorage.getItem('gpn-theme')==='light')document.documentElement.setAttribute('data-theme','light');}}catch(e){{}}}})();</script>
-<link rel="stylesheet" href="{rel(from_dir, 'assets/css/style.css')}?v=12">
+<link rel="stylesheet" href="{rel(from_dir, 'assets/css/style.css')}?v=13">
 <script type="application/ld+json">{ld}</script>
 <link rel="manifest" href="{rel(from_dir, 'manifest.json')}">
 <meta name="theme-color" content="#0b1026">
@@ -926,7 +929,7 @@ def refresh_hreflang(s, equiv):
         if 'hreflang="x-default"' not in s else s
 
 def version_css(s):
-    return re.sub(r'(assets/css/style.css)(\?v=\d+)?"', r'\1?v=12"', s)
+    return re.sub(r'(assets/css/style.css)(\?v=\d+)?"', r'\1?v=13"', s)
 
 
 def patch_game_page(lang, slug):
@@ -948,11 +951,11 @@ def patch_game_page(lang, slug):
     # footer
     s = re.sub(r'<footer class="site-footer">.*?</footer>',
                lambda _: footer(lang, from_dir, social=False), s, count=1, flags=re.S)
-    s = re.sub(r'(assets/js/portal\.js)(\?v=\d+)?"', r'\1?v=3"', s)
+    s = re.sub(r'(assets/js/portal\.js)(\?v=\d+)?"', r'\1?v=4"', s)
     # portal.js include (tabs) — once
     if "portal.js" not in s:
         s = s.replace("</body>", '<script src="%s"></script>\n</body>'
-                      % (rel(from_dir, "assets/js/portal.js") + "?v=3"), 1)
+                      % (rel(from_dir, "assets/js/portal.js") + "?v=4"), 1)
     write(path, s)
 
 def patch_legal(lang, page):
@@ -966,10 +969,10 @@ def patch_legal(lang, page):
                lambda _: chrome(lang, from_dir, equiv) + "\n", s, count=1, flags=re.S)
     s = re.sub(r'<footer class="site-footer">.*?</footer>', lambda _: footer(lang, from_dir),
                s, count=1, flags=re.S)
-    s = re.sub(r'(assets/js/portal\.js)(\?v=\d+)?"', r'\1?v=3"', s)
+    s = re.sub(r'(assets/js/portal\.js)(\?v=\d+)?"', r'\1?v=4"', s)
     if "portal.js" not in s:
         s = s.replace("</body>", '<script src="%s"></script>\n</body>'
-                      % (rel(from_dir, "assets/js/portal.js") + "?v=3"), 1)
+                      % (rel(from_dir, "assets/js/portal.js") + "?v=4"), 1)
     write(path, s)
 
 def article_head(lang, from_dir, equiv, title, desc, og_img, ld, og_type="website"):
@@ -997,7 +1000,7 @@ def article_head(lang, from_dir, equiv, title, desc, og_img, ld, og_type="websit
 <link rel="icon" href="{rel(from_dir, 'assets/images/ui/favicon.png')}">
 <link rel="apple-touch-icon" href="{rel(from_dir, 'assets/images/ui/apple-touch-icon.png')}">
 <script>(function(){{try{{if(localStorage.getItem('gpn-theme')==='light')document.documentElement.setAttribute('data-theme','light');}}catch(e){{}}}})();</script>
-<link rel="stylesheet" href="{rel(from_dir, 'assets/css/style.css')}?v=12">
+<link rel="stylesheet" href="{rel(from_dir, 'assets/css/style.css')}?v=13">
 <script type="application/ld+json">{ld}</script>
 <link rel="manifest" href="{rel(from_dir, 'manifest.json')}">
 <meta name="theme-color" content="#0b1026">

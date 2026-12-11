@@ -347,3 +347,16 @@ img.promo-ico{width:34px;height:34px;object-fit:contain;flex:0 0 auto;filter:dro
 .art-content p{margin:0 0 16px;color:var(--soft)}
 .art-content a{color:var(--cyan-soft);font-weight:700}
 @media (prefers-reduced-motion:reduce){.art-card,.art-thumb img,.art-read,.art-more{transition:none}}
+
+/* play counter on cards + floating scroll button (owner 2026-12-11) */
+.card-meta{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.plays{display:inline-flex;align-items:center;gap:5px;color:var(--muted);font-size:12.5px;font-weight:700}
+.plays[hidden]{display:none}
+.plays svg{width:14px;height:14px;color:var(--cyan-soft)}
+.plays b{color:var(--text);font-variant-numeric:tabular-nums}
+.scroll-fab{position:fixed;bottom:calc(18px + env(safe-area-inset-bottom));inset-inline-end:16px;z-index:65;width:52px;height:52px;border:none;border-radius:50%;cursor:pointer;display:flex;align-items:center;justify-content:center;color:#fff;background:linear-gradient(135deg,#8b5cf6,#6366f1 45%,#22d3ee);box-shadow:0 12px 30px rgba(99,102,241,.45),inset 0 1px 0 rgba(255,255,255,.35);transition:transform .18s ease,filter .18s ease}
+.scroll-fab svg{width:26px;height:26px;transition:transform .3s ease}
+.scroll-fab.up svg{transform:rotate(180deg)}
+.scroll-fab:hover{transform:translateY(-2px);filter:brightness(1.08)}
+.scroll-fab:active{transform:scale(.95)}
+@media (prefers-reduced-motion:reduce){.scroll-fab,.scroll-fab svg{transition:none}}
