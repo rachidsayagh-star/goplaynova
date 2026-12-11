@@ -437,6 +437,24 @@
      "Tiro automático"
     ]
    }
+  },
+  "burger-empire": {
+   "desc": {
+    "es": "Cocina hamburguesas, patatas y batidos, sirve la hora punta durante 40 días y mejora tu cocina.",
+    "pt": "Cozinhe hambúrgueres, batatas e milkshakes, sirva a correria por 40 dias e melhore sua cozinha."
+   },
+   "tags": {
+    "es": [
+     "Cocina",
+     "Restaurante",
+     "40 días"
+    ],
+    "pt": [
+     "Culinária",
+     "Restaurante",
+     "40 dias"
+    ]
+   }
   }
  },
  "lang_names": {

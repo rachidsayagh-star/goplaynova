@@ -1,0 +1,487 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+<title>Burger Empire — Jogo de culinária e restaurante grátis online | GoPlayNova</title>
+<meta name="description" content="Jogue Burger Empire grátis online: cozinhe hambúrgueres, batatas e milkshakes, sirva clientes por 40 dias, melhore a cozinha e construa um império. Sem baixar!">
+<meta name="keywords" content="burger empire, jogo de culinária, jogo de restaurante, jogo de hambúrguer, jogos grátis online, jogar online grátis">
+<meta name="robots" content="index, follow">
+<link rel="alternate" hreflang="en" href="https://rachidsayagh-star.github.io/goplaynova/games/burger-empire/">
+<link rel="alternate" hreflang="ar" href="https://rachidsayagh-star.github.io/goplaynova/ar/games/burger-empire/">
+<link rel="alternate" hreflang="fr" href="https://rachidsayagh-star.github.io/goplaynova/fr/games/burger-empire/">
+<link rel="alternate" hreflang="es" href="https://rachidsayagh-star.github.io/goplaynova/es/games/burger-empire/">
+<link rel="alternate" hreflang="pt" href="https://rachidsayagh-star.github.io/goplaynova/pt/games/burger-empire/">
+<link rel="alternate" hreflang="x-default" href="https://rachidsayagh-star.github.io/goplaynova/games/burger-empire/">
+<link rel="canonical" href="https://rachidsayagh-star.github.io/goplaynova/pt/games/burger-empire/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="GoPlayNova">
+<meta property="og:title" content="Burger Empire — Jogo de culinária e restaurante grátis online | GoPlayNova">
+<meta property="og:description" content="Jogue Burger Empire grátis online: cozinhe hambúrgueres, batatas e milkshakes, sirva clientes por 40 dias, melhore a cozinha e construa um império. Sem baixar!">
+<meta property="og:url" content="https://rachidsayagh-star.github.io/goplaynova/pt/games/burger-empire/">
+<meta property="og:image" content="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/burger-empire/thumbnail.webp">
+<meta property="og:locale" content="pt_PT">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Burger Empire — Jogo de culinária e restaurante grátis online | GoPlayNova">
+<meta name="twitter:description" content="Jogue Burger Empire grátis online: cozinhe hambúrgueres, batatas e milkshakes, sirva clientes por 40 dias, melhore a cozinha e construa um império. Sem baixar!">
+<meta name="twitter:image" content="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/burger-empire/thumbnail.webp">
+<meta name="theme-color" content="#1a0f14">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="manifest" href="../../../manifest.json">
+<link rel="apple-touch-icon" href="../../../assets/images/ui/logo.png">
+<link rel="icon" href="../../../assets/images/ui/favicon.png">
+<script>(function(){try{if(localStorage.getItem('gpn-theme')==='light'){document.documentElement.setAttribute('data-theme','light');var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute('content','#f3f5ff');}}catch(e){}})();</script>
+<link rel="stylesheet" href="../../../assets/css/style.css?v=10">
+<style>
+.game-wrap{max-width:1060px;margin:0 auto;padding:10px 16px 16px;display:flex;flex-direction:column;min-height:100dvh;box-sizing:border-box}
+#stage{position:relative;display:flex;flex-direction:column;border-radius:14px;overflow:hidden;background:#1a0f14;border:1px solid #5b2a3a;width:min(97vw,470px,calc((100dvh - 190px)*0.64));min-width:min(97vw,270px);margin:0 auto;max-height:100dvh}
+.hud{flex:0 0 auto;background:rgba(26,12,18,.98);padding:6px 8px;z-index:4;box-sizing:border-box}
+.hud-row{display:flex;gap:6px;flex-wrap:wrap;align-items:center}
+.hud .cap{background:#33182a;border:1px solid #6b3550;border-radius:999px;padding:3px 10px;font-size:12.5px;font-weight:700;white-space:nowrap;color:#fff;display:inline-flex;align-items:center;gap:4px}
+.hud .cap img{width:16px;height:16px}
+.hud .icon-btn{display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;flex:0 0 34px;border-radius:50%;background:#33182a;border:1px solid #6b3550;color:#fff;font-size:16px;font-weight:800;cursor:pointer;text-decoration:none;padding:0}
+.hud .icon-btn:active{transform:scale(.93)}
+#goalBar{height:9px;background:#2a1220;border-radius:99px;overflow:hidden;border:1px solid #6b3550;margin-top:5px}
+#goalFill{height:100%;width:0%;background:linear-gradient(90deg,#f59e0b,#ef4444);transition:width .25s}
+.board{position:relative;display:flex;flex-direction:column;min-height:0}
+#board{position:relative;width:100%;aspect-ratio:9/11.5;overflow:hidden;background-size:cover;background-position:center 30%}
+#customers{position:absolute;top:2%;inset-inline:2%;display:flex;gap:4px;z-index:3}
+.cust{flex:1;display:flex;flex-direction:column;align-items:center;cursor:pointer;min-width:0}
+.cust.empty{visibility:hidden}
+.bubble{background:rgba(255,255,255,.96);border-radius:14px;padding:4px 5px;display:flex;gap:2px;box-shadow:0 3px 10px rgba(0,0,0,.35);min-height:38px;align-items:center;position:relative}
+.bubble:after{content:"";position:absolute;bottom:-7px;inset-inline-start:50%;margin-inline-start:-6px;border:7px solid transparent;border-top-color:rgba(255,255,255,.96);border-bottom:0}
+.ord{position:relative;display:inline-flex}
+.ord img{width:32px;height:32px;object-fit:contain}
+.ord.done img{opacity:.35;filter:grayscale(.6)}
+.ord.done{color:#16a34a;font-weight:900;font-size:15px;align-items:center}
+.pat{width:82%;height:8px;background:rgba(0,0,0,.45);border-radius:99px;overflow:hidden;margin:9px 0 2px;border:1px solid rgba(255,255,255,.5)}
+.pat i{display:block;height:100%;background:#22c55e;transition:width .2s linear}
+.cust-img{height:118px;max-width:100%;object-fit:contain;filter:drop-shadow(0 4px 6px rgba(0,0,0,.4));animation:bob 1.6s ease-in-out infinite alternate}
+.cust-img.happy{animation:hop .5s ease}
+.cust-img.angry{filter:grayscale(.7) drop-shadow(0 4px 6px rgba(0,0,0,.4))}
+@keyframes bob{from{transform:translateY(0)}to{transform:translateY(-4px)}}
+@keyframes hop{40%{transform:translateY(-16px) scale(1.06)}}
+#chefImg{position:absolute;bottom:12%;inset-inline-start:1%;height:104px;z-index:2;filter:drop-shadow(0 4px 6px rgba(0,0,0,.45));pointer-events:none}
+#tray{position:absolute;bottom:2.5%;inset-inline:0;display:flex;gap:6px;justify-content:center;align-items:center;z-index:3}
+.tray-label{font-size:22px;filter:drop-shadow(0 2px 4px rgba(0,0,0,.6))}
+.tray-slot{width:52px;height:52px;border-radius:14px;background:rgba(20,10,16,.55);border:2px dashed rgba(255,255,255,.55);display:flex;align-items:center;justify-content:center;padding:0;cursor:pointer}
+.tray-slot.full{background:rgba(255,251,235,.95);border:2px solid #f59e0b;animation:pop .25s ease}
+.tray-slot img{width:44px;height:44px;object-fit:contain}
+#botBar{background:rgba(26,12,18,.98);border-top:2px solid #ef4444;padding:7px 8px calc(8px + env(safe-area-inset-bottom));z-index:3}
+#stations{display:grid;grid-template-columns:repeat(4,1fr);gap:6px}
+.station{position:relative;background:#33182a;border:1.5px solid #6b3550;border-radius:14px;padding:5px 2px 6px;color:#fff;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:1px;min-width:0}
+.station:active{transform:scale(.95)}
+.station img{width:44px;height:44px;object-fit:contain}
+.station.locked{opacity:.45}
+.st-name{font-size:10.5px;font-weight:800;white-space:nowrap;overflow:hidden;max-width:100%}
+.st-meta{font-size:9.5px;color:#fbbf24;font-weight:700;white-space:nowrap}
+.cookbar{display:block;width:86%;height:6px;background:#1c0d16;border-radius:99px;overflow:hidden}
+.cookbar i{display:block;height:100%;width:0;background:linear-gradient(90deg,#f59e0b,#22c55e)}
+.st-count{position:absolute;top:-6px;inset-inline-end:-4px;background:#22c55e;color:#fff;font-size:11px;font-weight:900;border-radius:99px;padding:1px 6px;min-height:14px}
+.st-count:empty{display:none}
+.station.readyPulse{border-color:#22c55e;box-shadow:0 0 12px rgba(34,197,94,.8);animation:pulse .5s infinite alternate}
+.station.burnt{border-color:#ef4444;background:#450a0a}
+#botRow{display:flex;gap:7px;margin-top:7px}
+.tool-btn{flex:1;display:flex;align-items:center;justify-content:center;gap:6px;background:#33182a;border:1.5px solid #6b3550;color:#fff;border-radius:12px;padding:9px 12px;font-weight:800;font-size:13px;cursor:pointer;white-space:nowrap}
+.tool-btn:active{transform:scale(.96)}
+.shake{animation:shake .35s}
+@keyframes shake{25%{transform:translateX(-4px)}75%{transform:translateX(4px)}}
+@keyframes pop{from{transform:scale(.7);opacity:0}to{transform:scale(1);opacity:1}}
+@keyframes pulse{from{transform:scale(1)}to{transform:scale(1.04)}}
+.float-txt{position:absolute;top:34%;z-index:6;font-size:22px;font-weight:900;color:#ffd94d;text-shadow:0 2px 8px #000;animation:floatUp 1.2s ease forwards;pointer-events:none}
+@keyframes floatUp{to{transform:translateY(-56px);opacity:0}}
+.confetti{position:absolute;top:-4%;z-index:6;font-size:22px;animation:fall 2.4s ease-in forwards;pointer-events:none}
+@keyframes fall{to{transform:translateY(560px) rotate(320deg);opacity:.2}}
+#banner{position:absolute;top:42%;inset-inline:0;text-align:center;font-size:23px;font-weight:900;color:#ffd94d;text-shadow:0 3px 12px #000;z-index:6;pointer-events:none;opacity:0;transition:opacity .25s;padding:0 10px}
+#splash{position:absolute;inset:0;z-index:8;cursor:pointer;background:#1a0f14}
+#splash .art{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;animation:zoom 2s ease}
+@keyframes zoom{from{transform:scale(1.12)}to{transform:scale(1)}}
+#splash .shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,5,10,.1),rgba(20,5,10,.78))}
+.splash-in{position:absolute;inset:auto 0 9% 0;text-align:center;color:#fff}
+.splash-in .brand{display:flex;align-items:center;justify-content:center;gap:7px;font-weight:800;font-size:15px}
+.splash-in .brand img{width:26px;height:26px}
+.splash-in h2{margin:6px 0 2px;font-size:32px;text-shadow:0 3px 14px rgba(0,0,0,.6)}
+.splash-in .tap{color:#ffd94d;font-weight:800;animation:pulse 1s infinite alternate}
+.overlay{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:11px;background:rgba(24,8,16,.94);text-align:center;padding:18px;z-index:7;overflow:auto;color:#fff}
+.overlay.hidden{display:none}
+.overlay h2{margin:0;color:#ffd94d}
+.overlay p{margin:0;color:#f3d9e2;max-width:520px;line-height:1.6}
+.big-btn{background:linear-gradient(90deg,#ef4444,#f59e0b);border:0;color:#fff;font-size:19px;font-weight:900;border-radius:14px;padding:13px 34px;cursor:pointer;box-shadow:0 6px 20px rgba(239,68,68,.5)}
+.big-btn:active{transform:scale(.96)}
+.big-btn:disabled{opacity:.45}
+.menu-btn{width:min(88%,320px);background:#33182a;border:1.5px solid #6b3550;color:#fff;border-radius:12px;padding:11px;font-weight:800;font-size:15px;cursor:pointer}
+.menu-btn:active{transform:scale(.97)}
+.shop-row{display:flex;gap:9px;align-items:center;width:min(94%,400px);background:#2a1220;border:1.5px solid #6b3550;border-radius:14px;padding:8px 11px;text-align:start}
+.shop-row img{width:52px;height:52px;object-fit:cover;border-radius:10px;flex:0 0 52px}
+.shop-ico{font-size:30px;width:52px;text-align:center;flex:0 0 52px}
+.shop-row .grow{flex:1;min-width:0}
+.shop-row .nm{font-weight:900;color:#fff}
+.shop-row .ds{font-size:12px;color:#e8b7c8;line-height:1.4}
+.buy-btn{background:linear-gradient(90deg,#f59e0b,#ef4444);border:0;color:#fff;font-weight:900;border-radius:10px;padding:9px 13px;cursor:pointer;white-space:nowrap}
+.buy-btn:disabled{opacity:.45}
+.buy-btn.sel{background:#14532d}
+.cal{display:flex;gap:6px;flex-wrap:wrap;justify-content:center}
+.cal .day{width:52px;background:#2a1220;border:1.5px solid #6b3550;border-radius:12px;padding:8px 2px;color:#f3d9e2;font-size:11px;font-weight:800}
+.cal .day img{width:26px;height:26px;display:block;margin:3px auto}
+.cal .day.done{border-color:#22c55e;color:#86efac}
+.cal .day.today{border-color:#ffd94d;box-shadow:0 0 12px rgba(255,217,77,.5)}
+.achv-row{width:min(94%,400px);background:#2a1220;border:1.5px solid #6b3550;border-radius:12px;padding:9px 12px;color:#e8b7c8;font-weight:700;font-size:13.5px;text-align:start}
+.achv-row.done{color:#ffd94d;border-color:#f59e0b}
+.days-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:7px;width:min(94%,400px)}
+.day-btn{background:#2a1220;border:1.5px solid #6b3550;color:#fff;border-radius:12px;padding:9px 2px;font-weight:900;font-size:15px;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:1px}
+.day-btn span{font-size:10px;min-height:12px}
+.day-btn:disabled{opacity:.4}
+#endStars{font-size:34px;letter-spacing:4px}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "VideoGame", "name": "Burger Empire", "description": "Jogue Burger Empire grátis online: cozinhe hambúrgueres, batatas e milkshakes, sirva clientes por 40 dias, melhore a cozinha e construa um império. Sem baixar!", "url": "https://rachidsayagh-star.github.io/goplaynova/pt/games/burger-empire/", "image": "https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/burger-empire/thumbnail.webp", "genre": ["Cooking", "Restaurant", "Time Management"], "gamePlatform": "Web Browser", "operatingSystem": "Any", "inLanguage": "pt", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "GoPlayNova"}}</script>
+</head>
+<body>
+<div class="game-wrap">
+ <div id="stage">
+  <div class="hud">
+   <div class="hud-row">
+    <a class="icon-btn" id="backBtn" href="../../../pt/" aria-label="Back">←</a>
+    <span class="cap">📅 <span id="hudDay"></span></span>
+    <span class="cap"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/burger-empire/item-coin.png" alt=""> <span id="hudCoins">0</span></span>
+    <span class="cap">🎯 <span id="hudGoal">—</span></span>
+    <span class="cap">⏱ <span id="hudTime">—</span></span>
+    <span class="cap" id="hudHearts">❤️❤️❤️</span>
+    <span style="flex:1"></span>
+    <button class="icon-btn" id="soundBtn" aria-label="Sound">🔊</button>
+    <button class="icon-btn" id="fsBtn" aria-label="Fullscreen">⛶</button>
+   </div>
+   <div id="goalBar"><div id="goalFill"></div></div>
+  </div>
+  <div class="board">
+   <div id="board">
+    <div id="customers"></div>
+    <img id="chefImg" src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/burger-empire/chef.png" alt="">
+    <div id="tray"></div>
+    <div id="banner"></div>
+   </div>
+   <div id="botBar">
+    <div id="stations"></div>
+    <div id="botRow"><button class="tool-btn" id="pauseBtn">⏸ <span data-t="pause"></span></button></div>
+   </div>
+  </div>
+  <div id="splash"><img class="art" src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/burger-empire/thumbnail.webp" alt="Burger Empire"><div class="shade"></div>
+   <div class="splash-in"><div class="brand"><img src="../../../assets/images/ui/logo.png" alt="">GoPlayNova</div><h2>Burger Empire</h2><div class="tap">Toque para começar</div></div></div>
+  <div class="overlay hidden" id="menuOv">
+   <h2>🍔 Burger Empire</h2><p id="menuBest"></p>
+   <button class="big-btn" id="playBtn"></button>
+   <button class="menu-btn" id="dailyBtn"></button>
+   <button class="menu-btn" id="daysBtn">📅 Escolher dia</button>
+   <button class="menu-btn" id="shopBtn">⬆️ Melhorias da cozinha</button>
+   <button class="menu-btn" id="giftsBtn">🎁 Presentes e calendário</button>
+   <button class="menu-btn" id="achvBtn">🏅 Conquistas</button>
+   <p style="font-size:13px">Toque num prato para cozinhar e toque num cliente para servir antes que perca a paciência!</p>
+  </div>
+  <div class="overlay hidden" id="panelOv"><h2 id="panelTitle"></h2><div id="panelBody" style="display:flex;flex-direction:column;gap:9px;align-items:center;width:100%"></div>
+   <button class="menu-btn" id="panelClose">Fechar</button></div>
+  <div class="overlay hidden" id="endOv"><h2 id="endTitle"></h2><div id="endStars"></div><p id="endText"></p>
+   <button class="big-btn" id="nextBtn">Próximo dia ▶</button>
+   <button class="menu-btn" id="retryBtn">↻ Repetir</button>
+   <button class="menu-btn" id="endMenuBtn">Menu</button></div>
+  <div class="overlay hidden" id="pauseOv"><h2>⏸ Pausa</h2>
+   <button class="big-btn" id="resumeBtn">▶ Continuar</button>
+   <button class="menu-btn" id="pauseMenuBtn">Menu</button></div>
+ </div>
+ <section class="game-info">
+  <h1>Burger Empire — Cozinhe, sirva e construa seu restaurante</h1>
+  <p>Começou a correria do almoço! Em Burger Empire, um jogo de culinária e restaurante grátis online, os clientes fazem fila com pedidos de hambúrgueres, cheeseburgers, batatas fritas, refrigerantes, milkshakes e bolo — e a paciência deles está acabando. Toque nos pratos para ligar a grelha, a fritadeira e a máquina de bebidas, empilhe os pratos prontos na bandeja e toque em cada cliente para servir antes que saia zangado. Serviço rápido rende boas gorjetas e combos, mas comida esquecida queima! Cumpra metas de moedas em 40 dias de correria crescente, desbloqueie 8 receitas do hambúrguer clássico ao duplo, compre melhorias como grelha rápida, lugares extras e assentos confortáveis, redecore do restaurante clássico às noites de néon ou à barraca de praia, vença o desafio diário, resgate presentes de sequência e baús de estrelas e conquiste 8 feitos. Tudo fica salvo no navegador: sem baixar, sem conta, é só tocar em Jogar.</p>
+  <p>Como jogar: toque num prato para cozinhar, espere o ding e toque no cliente cujo pedido combina com os pratos da bandeja. Sirva todos antes que a paciência acabe para ganhar moedas e gorjetas, e atinja a meta do dia para ganhar estrelas. No celular, Jogar abre em tela cheia como um jogo Android.</p>
+    <!--gpn-below-->
+    <div class="details-card"><h2>Detalhes do jogo</h2><h3>O que é Burger Empire?</h3><p>Cozinhe hambúrgueres, batatas e milkshakes, sirva a correria por 40 dias e melhore sua cozinha.</p><h3>Posso jogar Burger Empire no celular?</h3><p>Sim — Burger Empire foi feito para o celular, com controles de toque e modo de tela cheia, e também funciona no tablet e no computador.</p><h3>Burger Empire é grátis?</h3><p>Sim, Burger Empire é totalmente grátis: sem baixar, sem cadastro e sem conta. Seu progresso fica salvo no seu navegador.</p><h3>Posso jogar Burger Empire em tela cheia?</h3><p>Sim. Aperte Jogar e o jogo abre em tela cheia para uma experiência como a de um aplicativo; use o botão de voltar do jogo para retornar aqui.</p></div>
+    <h2 class="tags-h">Tags</h2>
+    <div class="chips"><a class="chip" href="../../categories/arcade/">Arcade</a><a class="chip" href="../../categories/girls/">Meninas</a><span class="chip static">Culinária</span><span class="chip static">Restaurante</span><span class="chip static">40 dias</span></div>
+    <div class="tabs" role="tablist"><button class="tab-btn active" type="button" role="tab" data-tab="related" aria-selected="true">Relacionados</button><button class="tab-btn" type="button" role="tab" data-tab="popular" aria-selected="false">Populares</button><button class="tab-btn" type="button" role="tab" data-tab="new" aria-selected="false">Jogos novos</button></div>
+    <div class="tab-panel" data-panel="related"><div class="grid"><article class="card" data-tags="estoura-bolhas 120 fases"><a class="thumb" href="../bubble-pop-kingdom/"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/bubble-pop-kingdom/thumbnail.webp" alt="Bubble Pop Kingdom — Mire, atire e estoure as bolhas iguais em 120 fases cheias de cor." width="1280" height="720" loading="lazy"></a><div class="card-body"><h3><a href="../bubble-pop-kingdom/">Bubble Pop Kingdom</a></h3><span class="stars" aria-hidden="true">★★★★★</span><p>Mire, atire e estoure as bolhas iguais em 120 fases cheias de cor.</p><span class="cat-tag">Quebra-cabeça</span></div></article><article class="card" data-tags="arremesso de facas precisão 75 fases"><a class="thumb" href="../knife-master/"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/knife-master/thumbnail.webp" alt="Knife Master — Acerte o momento dos arremessos no tronco giratório — 75 fases com chefões." width="1280" height="720" loading="lazy"></a><div class="card-body"><h3><a href="../knife-master/">Knife Master</a></h3><span class="stars" aria-hidden="true">★★★★☆</span><p>Acerte o momento dos arremessos no tronco giratório — 75 fases com chefões.</p><span class="cat-tag">Arcade</span></div></article><article class="card" data-tags="runner 3d trens"><a class="thumb" href="../../../games/subway-sprint/"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/subway-sprint/thumb-v2.webp" alt="Subway Sprint — Desvie dos trens, pule barreiras e pegue moedas em 3D em tempo real." width="1280" height="720" loading="lazy"><span class="ribbon">NOVO</span></a><div class="card-body"><h3><a href="../../../games/subway-sprint/">Subway Sprint</a></h3><span class="stars" aria-hidden="true">★★★★★</span><p>Desvie dos trens, pule barreiras e pegue moedas em 3D em tempo real.</p><span class="cat-tag">Arcade</span></div></article><article class="card" data-tags="cobra .io arena bots"><a class="thumb" href="../snake-arena/"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/snake-arena/thumbnail.webp" alt="Snake Arena — Coma orbes brilhantes, cresça muito e prenda as cobras rivais na arena." width="1280" height="720" loading="lazy"><span class="ribbon">NOVO</span></a><div class="card-body"><h3><a href="../snake-arena/">Snake Arena</a></h3><span class="stars" aria-hidden="true">★★★★☆</span><p>Coma orbes brilhantes, cresça muito e prenda as cobras rivais na arena.</p><span class="cat-tag">Arcade</span></div></article><article class="card" data-tags="clicker idle tycoon ganhos offline"><a class="thumb" href="../capybara-tycoon/"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/capybara-tycoon/thumbnail.webp" alt="Capybara Tycoon — Toque na capivara, construa a cidade dela e ganhe melões mesmo quando estiver fora." width="1280" height="720" loading="lazy"><span class="ribbon">NOVO</span></a><div class="card-body"><h3><a href="../capybara-tycoon/">Capybara Tycoon</a></h3><span class="stars" aria-hidden="true">★★★★★</span><p>Toque na capivara, construa a cidade dela e ganhe melões mesmo quando estiver fora.</p><span class="cat-tag">Arcade</span></div></article><article class="card" data-tags="basquete duelo 1v1 60 fases"><a class="thumb" href="../basketball-duel/"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/basketball-duel/thumbnail.webp" alt="Basketball Duel — Deslize para arremessar, vença 60 fases e derrote o rival em duelos 1v1 contra a IA." width="1280" height="720" loading="lazy"><span class="ribbon">NOVO</span></a><div class="card-body"><h3><a href="../basketball-duel/">Basketball Duel</a></h3><span class="stars" aria-hidden="true">★★★★★</span><p>Deslize para arremessar, vença 60 fases e derrote o rival em duelos 1v1 contra a IA.</p><span class="cat-tag">Esportes</span></div></article></div></div><div class="tab-panel" data-panel="popular" hidden><div class="grid"><article class="card" data-tags="match-3 joias 100 fases"><a class="thumb" href="../jewel-quest/"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/jewel-quest/thumbnail.webp" alt="Jewel Quest — Troque gemas brilhantes e crie bombas de cores em 100 fases do templo." width="1280" height="720" loading="lazy"></a><div class="card-body"><h3><a href="../jewel-quest/">Jewel Quest</a></h3><span class="stars" aria-hidden="true">★★★★★</span><p>Troque gemas brilhantes e crie bombas de cores em 100 fases do templo.</p><span class="cat-tag">Match-3</span></div></article><article class="card" data-tags="runner 3d trens"><a class="thumb" href="../../../games/subway-sprint/"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/subway-sprint/thumb-v2.webp" alt="Subway Sprint — Desvie dos trens, pule barreiras e pegue moedas em 3D em tempo real." width="1280" height="720" loading="lazy"><span class="ribbon">NOVO</span></a><div class="card-body"><h3><a href="../../../games/subway-sprint/">Subway Sprint</a></h3><span class="stars" aria-hidden="true">★★★★★</span><p>Desvie dos trens, pule barreiras e pegue moedas em 3D em tempo real.</p><span class="cat-tag">Arcade</span></div></article><article class="card" data-tags="estoura-bolhas 120 fases"><a class="thumb" href="../bubble-pop-kingdom/"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/bubble-pop-kingdom/thumbnail.webp" alt="Bubble Pop Kingdom — Mire, atire e estoure as bolhas iguais em 120 fases cheias de cor." width="1280" height="720" loading="lazy"></a><div class="card-body"><h3><a href="../bubble-pop-kingdom/">Bubble Pop Kingdom</a></h3><span class="stars" aria-hidden="true">★★★★★</span><p>Mire, atire e estoure as bolhas iguais em 120 fases cheias de cor.</p><span class="cat-tag">Quebra-cabeça</span></div></article><article class="card" data-tags="mahjong connect peças 90 fases"><a class="thumb" href="../mahjong-garden/"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/mahjong-garden/thumbnail.webp" alt="Mahjong Garden — Ligue as peças iguais com no máximo duas curvas em 90 fases do jardim." width="1280" height="720" loading="lazy"></a><div class="card-body"><h3><a href="../mahjong-garden/">Mahjong Garden</a></h3><span class="stars" aria-hidden="true">★★★★★</span><p>Ligue as peças iguais com no máximo duas curvas em 90 fases do jardim.</p><span class="cat-tag">Mahjong</span></div></article><article class="card" data-tags="paciência klondike desafio diário"><a class="thumb" href="../solitaire-royal/"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/solitaire-royal/thumbnail.webp" alt="Solitaire Royal — A clássica paciência Klondike com arte real, desafio diário e dicas." width="1280" height="720" loading="lazy"></a><div class="card-body"><h3><a href="../solitaire-royal/">Solitaire Royal</a></h3><span class="stars" aria-hidden="true">★★★★★</span><p>A clássica paciência Klondike com arte real, desafio diário e dicas.</p><span class="cat-tag">Cartas</span></div></article><article class="card" data-tags="cobra .io arena bots"><a class="thumb" href="../snake-arena/"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/snake-arena/thumbnail.webp" alt="Snake Arena — Coma orbes brilhantes, cresça muito e prenda as cobras rivais na arena." width="1280" height="720" loading="lazy"><span class="ribbon">NOVO</span></a><div class="card-body"><h3><a href="../snake-arena/">Snake Arena</a></h3><span class="stars" aria-hidden="true">★★★★☆</span><p>Coma orbes brilhantes, cresça muito e prenda as cobras rivais na arena.</p><span class="cat-tag">Arcade</span></div></article></div></div><div class="tab-panel" data-panel="new" hidden><div class="grid"><article class="card" data-tags="sobrevivência arena de tiros tiro automático"><a class="thumb" href="../monster-survivors/"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/monster-survivors/thumbnail.webp" alt="Monster Survivors — Guie seu herói, atire automaticamente nas hordas, recolha gemas XP e evolua 5 armas — sobreviva 10 minutos!" width="1280" height="720" loading="lazy"><span class="ribbon">NOVO</span></a><div class="card-body"><h3><a href="../monster-survivors/">Monster Survivors</a></h3><span class="stars" aria-hidden="true">★★★★★</span><p>Guie seu herói, atire automaticamente nas hordas, recolha gemas XP e evolua 5 armas — sobreviva 10 minutos!</p><span class="cat-tag">Arcade</span></div></article><article class="card" data-tags="defesa de torres estratégia 30 níveis"><a class="thumb" href="../tower-defense-kingdom/"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/tower-defense-kingdom/thumbnail.webp" alt="Tower Defense Kingdom — Construa 5 tipos de torres, pare hordas e chefões e defenda seu castelo em 30 níveis." width="1280" height="720" loading="lazy"><span class="ribbon">NOVO</span></a><div class="card-body"><h3><a href="../tower-defense-kingdom/">Tower Defense Kingdom</a></h3><span class="stars" aria-hidden="true">★★★★★</span><p>Construa 5 tipos de torres, pare hordas e chefões e defenda seu castelo em 30 níveis.</p><span class="cat-tag">Estratégia</span></div></article><article class="card" data-tags="objetos escondidos procure e ache 36 níveis"><a class="thumb" href="../hidden-treasure/"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/hidden-treasure/thumbnail.webp" alt="Hidden Treasure — Explore 6 cenários mágicos e encontre cada tesouro escondido em 36 níveis." width="1280" height="720" loading="lazy"><span class="ribbon">NOVO</span></a><div class="card-body"><h3><a href="../hidden-treasure/">Hidden Treasure</a></h3><span class="stars" aria-hidden="true">★★★★★</span><p>Explore 6 cenários mágicos e encontre cada tesouro escondido em 36 níveis.</p><span class="cat-tag">Objetos Escondidos</span></div></article><article class="card" data-tags="vestir moda 12 temas"><a class="thumb" href="../fashion-studio/"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/fashion-studio/thumbnail.webp" alt="Fashion Studio — Vista a modelo com 42 peças, siga 12 temas de moda e brilhe na passarela." width="1280" height="720" loading="lazy"><span class="ribbon">NOVO</span></a><div class="card-body"><h3><a href="../fashion-studio/">Fashion Studio</a></h3><span class="stars" aria-hidden="true">★★★★★</span><p>Vista a modelo com 42 peças, siga 12 temas de moda e brilhe na passarela.</p><span class="cat-tag">Meninas</span></div></article><article class="card" data-tags="estacionamento direção 60 fases"><a class="thumb" href="../parking-master/"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/parking-master/thumbnail.webp" alt="Parking Master — Vire, freie e entre na vaga brilhante em 60 fases de estacionamento." width="1280" height="720" loading="lazy"><span class="ribbon">NOVO</span></a><div class="card-body"><h3><a href="../parking-master/">Parking Master</a></h3><span class="stars" aria-hidden="true">★★★★★</span><p>Vire, freie e entre na vaga brilhante em 60 fases de estacionamento.</p><span class="cat-tag">Corrida</span></div></article><article class="card" data-tags="basquete duelo 1v1 60 fases"><a class="thumb" href="../basketball-duel/"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/basketball-duel/thumbnail.webp" alt="Basketball Duel — Deslize para arremessar, vença 60 fases e derrote o rival em duelos 1v1 contra a IA." width="1280" height="720" loading="lazy"><span class="ribbon">NOVO</span></a><div class="card-body"><h3><a href="../basketball-duel/">Basketball Duel</a></h3><span class="stars" aria-hidden="true">★★★★★</span><p>Deslize para arremessar, vença 60 fases e derrote o rival em duelos 1v1 contra a IA.</p><span class="cat-tag">Esportes</span></div></article></div></div>
+    <!--/gpn-below-->
+  </section>
+</div>
+<script>const LANG="pt";const T={"tapStart": "Toque para começar", "play": "Jogar", "daily": "Desafio diário", "days": "Escolher dia", "chooseDay": "Escolher dia", "gifts": "Presentes e calendário", "upgrades": "Melhorias da cozinha", "achv": "Conquistas", "close": "Fechar", "menu": "Menu", "retry": "↻ Repetir", "next": "Próximo dia ▶", "pause": "Pausa", "resume": "▶ Continuar", "day": "Dia", "goal": "Meta", "earned": "Ganho", "served": "Servidos", "angry": "Um cliente saiu zangado!", "dayWin": "🎉 Ótimo turno, chef!", "dayLose": "😞 A correria venceu hoje…", "claim": "🎁 Resgatar", "comeTomorrow": "Volte amanhã", "streakDay": "Dia", "dailyDone": "Desafio diário concluído! Volte amanhã.", "starChest": "Baú de estrelas!", "achvUnlocked": "Conquista!", "maxed": "MÁX", "selected": "Selecionado ✓", "select": "Escolher", "decor": "Decoração", "decor_diner": "Restaurante clássico", "decor_neon": "Noites de néon", "decor_beach": "Barraca de praia", "how": "Toque num prato para cozinhar e toque num cliente para servir antes que perca a paciência!", "r_burger": "Hambúrguer", "r_fries": "Batatas fritas", "r_soda": "Refrigerante", "r_cheese": "Cheeseburger", "r_shake": "Milkshake", "r_chicken": "Hambúrguer de frango", "r_double": "Hambúrguer duplo", "r_cake": "Bolo", "u_grillSpeed": "Grelha rápida", "u_grillSpeed_d": "Hambúrgueres cozinham 18% mais rápido por nível.", "u_grillSlots": "Lugar extra na grelha", "u_grillSlots_d": "Cozinhe mais um hambúrguer ao mesmo tempo.", "u_kitchen": "Cozinha turbo", "u_kitchen_d": "Batatas, bebidas e sobremesas 15% mais rápido por nível.", "u_tray": "Bandeja maior", "u_tray_d": "Guarde mais um prato pronto.", "u_patience": "Assentos confortáveis", "u_patience_d": "Clientes esperam 15% mais por nível.", "u_tips": "Menu dourado", "u_tips_d": "Gorjetas crescem 25% por nível.", "a1": "Primeiro turno — sirva 10 clientes", "a2": "Cozinheiro ocupado — sirva 100 clientes", "a3": "Lenda do burger — sirva 500 clientes", "a4": "Estrela em ascensão — chegue ao dia 10", "a5": "Construtor do império — chegue ao dia 25", "a6": "Perfeccionista — 5 dias perfeitos", "a7": "Rei do combo — sequência de 8", "a8": "Chef rico — ganhe 5.000 moedas no total"};</script>
+<script>"use strict";
+const $=id=>document.getElementById(id);
+const MEDIA="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/burger-empire/";
+const AUDIO="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/audio/burger-empire/";
+const RECIPES=[
+ {id:"burger",img:"food-burger.png",price:12,cook:4,station:"grill",unlock:1},
+ {id:"fries",img:"food-fries.png",price:8,cook:3,station:"fryer",unlock:1},
+ {id:"soda",img:"food-soda.png",price:6,cook:1.5,station:"drink",unlock:3},
+ {id:"cheese",img:"food-cheese.png",price:16,cook:4.5,station:"grill",unlock:6},
+ {id:"shake",img:"food-shake.png",price:14,cook:3.5,station:"drink",unlock:10},
+ {id:"chicken",img:"food-chicken.png",price:18,cook:5,station:"grill",unlock:14},
+ {id:"double",img:"food-double.png",price:24,cook:6,station:"grill",unlock:18},
+ {id:"cake",img:"food-cake.png",price:15,cook:2.5,station:"dessert",unlock:24}];
+const R=id=>RECIPES.find(r=>r.id===id);
+const UPGRADES=[
+ {id:"grillSpeed",icon:"🔥",cost:[150,350,700]},
+ {id:"grillSlots",icon:"🍳",cost:[300,800]},
+ {id:"kitchen",icon:"⚡",cost:[150,350,700]},
+ {id:"tray",icon:"🧺",cost:[200,500]},
+ {id:"patience",icon:"💖",cost:[150,350,700]},
+ {id:"tips",icon:"🪙",cost:[200,450,900]}];
+const DECORS=[{id:"diner",bg:"bg-diner.webp",cost:0},{id:"neon",bg:"bg-neon.webp",cost:600},{id:"beach",bg:"bg-beach.webp",cost:1500}];
+let save;try{save=JSON.parse(localStorage.getItem("burgerEmpireSaveV1"))||null}catch(e){save=null}
+if(!save)save={coins:120,day:1,stars:{},upg:{},decor:["diner"],decorSel:"diner",streak:0,lastGift:"",dailyDone:"",achv:{},chests:{},stats:{served:0,earned:0,perfect:0,bestCombo:0},sound:true};
+function persist(){try{localStorage.setItem("burgerEmpireSaveV1",JSON.stringify(save))}catch(e){}}
+const upg=id=>save.upg[id]||0;
+function dayCfg(d){return{dur:80,goal:75+d*23,spawn:Math.max(3.1,6.6-d*0.09),patience:Math.max(25,46-d*0.45),slots:d>=12?4:3,
+ recipes:RECIPES.filter(r=>r.unlock<=d).map(r=>r.id),
+ orderMax:d<4?1:d<10?2:3};}
+/* audio */
+let AC=null,musicEl=null;
+function sfx(name){if(!save.sound)return;try{const a=new Audio(AUDIO+name+".mp3");a.volume=.8;a.play().catch(()=>{})}catch(e){}}
+function music(on){if(on&&save.sound){if(!musicEl){musicEl=new Audio(AUDIO+"music.mp3");musicEl.loop=true;musicEl.volume=.35}musicEl.play().catch(()=>{})}else if(musicEl)musicEl.pause()}
+/* state */
+let G=null,raf=null,lastTs=0;
+function rng(seed){let s=seed>>>0;return()=>{s=(s*1664525+1013904223)>>>0;return s/4294967296}}
+function startDay(day,daily){
+ const cfg=dayCfg(day);const today=new Date();const seed=daily?(today.getFullYear()*372+(today.getMonth()+1)*31+today.getDate()):(Math.random()*1e9|0);
+ G={day,daily,cfg,time:cfg.dur,coins:0,hearts:3,combo:0,served:0,lost:0,rand:rng(seed),
+  customers:[],tray:[],cooking:[],spawnT:0.5,over:false,paused:false,perfect:true};
+ hideAll();buildStations();renderAll();banner(T.day+" "+day+(daily?" 📅":""));sfx("ding");music(true);
+ lastTs=performance.now();cancelAnimationFrame(raf);raf=requestAnimationFrame(loop);
+}
+function stationCap(st){return st==="grill"?2+upg("grillSlots"):2}
+function cookTime(r){let t=r.cook;if(r.station==="grill")t*=Math.pow(.82,upg("grillSpeed"));else t*=Math.pow(.85,upg("kitchen"));return t}
+function trayCap(){return 4+upg("tray")}
+function loop(ts){if(!G||G.over)return;const dt=Math.min(.05,(ts-lastTs)/1000);lastTs=ts;
+ if(!G.paused)tick(dt);raf=requestAnimationFrame(loop)}
+function tick(dt){
+ G.time-=dt;if(G.time<=0){endDay();return}
+ G.spawnT-=dt;
+ if(G.spawnT<=0){G.spawnT=G.cfg.spawn*(0.8+G.rand()*0.5);spawnCustomer()}
+ for(const c of G.customers){if(c.leaving)continue;c.patience-=dt;
+  if(c.patience<=0){c.leaving="angry";G.hearts--;G.combo=0;G.lost++;G.perfect=false;sfx("angry");banner("💢 "+T.angry);
+   setTimeout(()=>{if(G)G.customers=G.customers.filter(x=>x!==c)},650);
+   if(G.hearts<=0){endDay();return}}}
+ for(const k of G.cooking){if(k.state==="cooking"){k.t-=dt;if(k.t<=0){k.state="ready";k.burn=9;sfx("ding");
+    if(G.tray.length<trayCap()){G.tray.push(k.id);k.state="done"}}}
+  else if(k.state==="ready"){k.burn-=dt;
+    if(G.tray.length<trayCap()){G.tray.push(k.id);k.state="done"}
+    else if(k.burn<=0){k.state="burnt";sfx("angry")}}}
+ G.cooking=G.cooking.filter(k=>k.state!=="done");
+ renderDyn();
+}
+function spawnCustomer(){
+ if(G.customers.filter(c=>!c.leaving).length>=G.cfg.slots)return;
+ const pool=G.cfg.recipes;const n=1+Math.floor(G.rand()*G.cfg.orderMax);
+ const order=[];for(let i=0;i<n;i++)order.push(pool[Math.floor(G.rand()*pool.length)]);
+ const pat=G.cfg.patience*Math.pow(1.15,upg("patience"))*(0.9+G.rand()*0.25);
+ G.customers.push({img:"cust-"+(1+Math.floor(G.rand()*6))+".png",order,done:order.map(()=>false),
+  patience:pat,maxPat:pat,leaving:null,id:Math.random()});
+ renderCustomers();
+}
+function startCook(id){
+ if(!G||G.over||G.paused)return;const r=R(id);
+ const busy=G.cooking.filter(k=>R(k.id).station===r.station).length;
+ if(busy>=stationCap(r.station)){shake(id);return}
+ G.cooking.push({id,t:cookTime(r),total:cookTime(r),state:"cooking",burn:0});
+ sfx(r.station==="grill"||r.station==="fryer"?"sizzle":"pop");renderStations();
+}
+function collectReady(idx){const k=G.cooking[idx];if(!k)return;
+ if(k.state==="burnt"){G.cooking.splice(idx,1);sfx("pop")}
+ else if(k.state==="ready"&&G.tray.length<trayCap()){G.tray.push(k.id);G.cooking.splice(idx,1);sfx("pop")}
+ renderAll()}
+function serveCustomer(c){
+ if(!G||G.over||c.leaving)return;let servedAny=false;
+ c.order.forEach((item,i)=>{if(c.done[i])return;const ti=G.tray.indexOf(item);
+  if(ti>=0){G.tray.splice(ti,1);c.done[i]=true;servedAny=true}});
+ if(servedAny)sfx("pop");
+ if(c.done.every(Boolean)){
+  const base=c.order.reduce((s,i)=>s+R(i).price,0);
+  const frac=Math.max(0,c.patience/c.maxPat);
+  const tip=Math.round(base*0.5*frac*Math.pow(1.25,upg("tips")));
+  G.coins+=base+tip;G.served++;G.combo++;save.stats.served++;save.stats.earned+=base+tip;
+  save.stats.bestCombo=Math.max(save.stats.bestCombo,G.combo);
+  c.leaving="happy";sfx("cash");floatText("+"+(base+tip)+" 🪙",c);
+  setTimeout(()=>{if(G)G.customers=G.customers.filter(x=>x!==c)},600);
+  checkAchv();persist();
+ } else if(!servedAny){shakeCust(c)}
+ renderAll();
+}
+/* rendering */
+function buildStations(){
+ const bar=$("stations");bar.innerHTML="";
+ const avail=G?G.cfg.recipes:RECIPES.filter(r=>r.unlock<=save.day).map(r=>r.id);
+ for(const r of RECIPES){const un=avail.includes(r.id);
+  const b=document.createElement("button");b.className="station"+(un?"":" locked");b.id="st-"+r.id;
+  b.innerHTML=`<img src="${MEDIA}${r.img}" alt=""><span class="st-name">${T["r_"+r.id]}</span><span class="st-meta">${un?("🪙"+r.price+" · "+cookTime(r).toFixed(1)+"s"):("🔒 "+T.day+" "+r.unlock)}</span><span class="cookbar"><i></i></span><span class="st-count"></span>`;
+  b.onclick=()=>{if(un)startCook(r.id)};bar.appendChild(b)}
+}
+function renderStations(){
+ if(!G)return;
+ for(const r of RECIPES){const b=$("st-"+r.id);if(!b)continue;
+  const mine=G.cooking.filter(k=>k.id===r.id);
+  const bar=b.querySelector(".cookbar i");const cnt=b.querySelector(".st-count");
+  const cooking=mine.find(k=>k.state==="cooking");
+  bar.style.width=cooking?Math.round(100*(1-cooking.t/cooking.total))+"%":"0%";
+  const ready=mine.filter(k=>k.state==="ready").length,burnt=mine.filter(k=>k.state==="burnt").length;
+  cnt.textContent=burnt?"🔥":ready?"✓"+ready:(mine.length?"…":"");
+  b.classList.toggle("readyPulse",ready>0);b.classList.toggle("burnt",burnt>0);
+  b.onclick=()=>{const idx=G.cooking.findIndex(k=>k.id===r.id&&(k.state==="ready"||k.state==="burnt"));
+   if(idx>=0)collectReady(idx);else if(G.cfg.recipes.includes(r.id))startCook(r.id)};}
+}
+function renderCustomers(){
+ const row=$("customers");row.innerHTML="";
+ const slots=G?G.cfg.slots:3;
+ for(let i=0;i<slots;i++){const c=G?G.customers[i]:null;
+  const d=document.createElement("div");d.className="cust"+(c?"":" empty");
+  if(c){d.dataset.cid=c.id;
+   d.innerHTML=`<div class="bubble">${c.order.map((it,j)=>`<span class="ord${c.done[j]?" done":""}"><img src="${MEDIA}${R(it).img}" alt="">${c.done[j]?"✓":""}</span>`).join("")}</div>
+   <div class="pat"><i style="width:${Math.max(0,100*c.patience/c.maxPat)}%"></i></div>
+   <img class="cust-img ${c.leaving||""}" src="${MEDIA}${c.img}" alt="">`;
+   d.onclick=()=>serveCustomer(c);}
+  row.appendChild(d)}
+}
+function renderTray(){
+ const t=$("tray");t.innerHTML=`<span class="tray-label">🧺</span>`;
+ for(let i=0;i<trayCap();i++){const it=G?G.tray[i]:null;
+  const s=document.createElement("button");s.className="tray-slot"+(it?" full":"");
+  if(it){s.innerHTML=`<img src="${MEDIA}${R(it).img}" alt="">`;
+   s.onclick=()=>{G.tray.splice(i,1);sfx("pop");renderAll()}}
+  t.appendChild(s)}
+}
+function renderHud(){
+ $("hudDay").textContent=G?(T.day+" "+G.day):(T.day+" "+save.day);
+ $("hudCoins").textContent=(save.coins+(G?G.coins:0));
+ $("hudGoal").textContent=G?(G.coins+"/"+G.cfg.goal):"—";
+ $("hudTime").textContent=G?Math.max(0,Math.ceil(G.time))+"s":"—";
+ $("hudHearts").textContent=G?"❤️".repeat(Math.max(0,G.hearts)):"❤️❤️❤️";
+ $("goalFill").style.width=G?Math.min(100,100*G.coins/G.cfg.goal)+"%":"0%";
+}
+function renderDyn(){renderHud();renderStations();
+ document.querySelectorAll(".cust").forEach((el,i)=>{const c=G.customers[i];if(!c)return;
+  const bar=el.querySelector(".pat i");if(bar){const f=Math.max(0,c.patience/c.maxPat);
+   bar.style.width=(100*f)+"%";bar.style.background=f>.5?"#22c55e":f>.25?"#f59e0b":"#ef4444"}})}
+function renderAll(){renderHud();renderCustomers();renderTray();renderStations();
+ $("board").style.backgroundImage=`url(${MEDIA}${DECORS.find(d=>d.id===save.decorSel).bg})`}
+function floatText(txt,c){const el=document.createElement("div");el.className="float-txt";el.textContent=txt;
+ el.style.insetInlineStart=(15+Math.random()*60)+"%";$("board").appendChild(el);
+ setTimeout(()=>el.remove(),1200)}
+function banner(txt){const b=$("banner");b.textContent=txt;b.style.opacity=1;
+ clearTimeout(b._t);b._t=setTimeout(()=>b.style.opacity=0,1400)}
+function shake(id){const b=$("st-"+id);if(b){b.classList.remove("shake");void b.offsetWidth;b.classList.add("shake")}}
+function shakeCust(c){const el=document.querySelector(`[data-cid="${c.id}"]`);
+ if(el){el.classList.remove("shake");void el.offsetWidth;el.classList.add("shake")}}
+/* end of day */
+function endDay(){
+ if(!G||G.over)return;G.over=true;music(false);
+ const win=G.coins>=G.cfg.goal&&G.hearts>0;
+ const stars=!win?0:G.coins>=G.cfg.goal*1.5?3:G.coins>=G.cfg.goal*1.2?2:1;
+ save.coins+=G.coins;
+ if(win){if(!G.daily){save.stars[G.day]=Math.max(save.stars[G.day]||0,stars);
+   if(G.day>=save.day&&save.day<40)save.day=G.day+1;
+   if(G.perfect)save.stats.perfect++;}
+  else save.dailyDone=new Date().toDateString();
+  sfx("win");confetti()}else sfx("lose");
+ checkAchv();persist();
+ $("endTitle").textContent=win?T.dayWin:T.dayLose;
+ $("endStars").textContent="⭐".repeat(stars)+"☆".repeat(3-stars);
+ $("endText").textContent=`${T.earned}: ${G.coins} 🪙 · ${T.goal}: ${G.cfg.goal} · ${T.served}: ${G.served}`;
+ $("nextBtn").style.display=win&&!G.daily&&G.day<40?"":"none";
+ $("endOv").classList.remove("hidden");renderHud();
+ const totalStars=Object.values(save.stars).reduce((a,b)=>a+b,0);
+ for(const th of[10,25,50,80,110])if(totalStars>=th&&!save.chests[th]){
+  save.chests[th]=1;save.coins+=th*10;persist();
+  setTimeout(()=>banner("🎁 "+T.starChest+" +"+(th*10)+" 🪙"),600);sfx("cash");break}
+}
+function confetti(){const board=$("board");
+ for(let i=0;i<36;i++){const s=document.createElement("span");s.className="confetti";
+  s.textContent=["⭐","🪙","🍔","🎉"][i%4];
+  s.style.insetInlineStart=Math.random()*96+"%";s.style.animationDelay=(Math.random()*.5)+"s";
+  board.appendChild(s);setTimeout(()=>s.remove(),2600)}}
+/* achievements */
+const ACHV=[["a1",()=>save.stats.served>=10],["a2",()=>save.stats.served>=100],
+ ["a3",()=>save.stats.served>=500],["a4",()=>save.day>=10],["a5",()=>save.day>=25],
+ ["a6",()=>save.stats.perfect>=5],["a7",()=>save.stats.bestCombo>=8],
+ ["a8",()=>save.stats.earned>=5000]];
+function checkAchv(){for(const[id,fn]of ACHV)if(!save.achv[id]&&fn()){
+ save.achv[id]=1;save.coins+=100;banner("🏅 "+T.achvUnlocked+" +100 🪙");sfx("serve")}}
+/* panels */
+function hideAll(){["menuOv","panelOv","endOv","pauseOv"].forEach(i=>$(i).classList.add("hidden"))}
+function showMenu(){hideAll();G=null;music(false);
+ const totalStars=Object.values(save.stars).reduce((a,b)=>a+b,0);
+ $("menuBest").textContent=`${T.day} ${save.day} · ⭐ ${totalStars} · 🪙 ${save.coins}`;
+ $("playBtn").textContent="▶ "+T.play+" · "+T.day+" "+save.day;
+ const done=save.dailyDone===new Date().toDateString();
+ $("dailyBtn").textContent="📅 "+T.daily+(done?" ✓":"");
+ $("menuOv").classList.remove("hidden");buildStations();renderAll()}
+function panel(title,html){hideAll();$("panelTitle").textContent=title;
+ $("panelBody").innerHTML=html;$("panelOv").classList.remove("hidden")}
+function shopPanel(){
+ let h="";
+ for(const u of UPGRADES){const lvl=upg(u.id),max=lvl>=u.cost.length;
+  h+=`<div class="shop-row"><span class="shop-ico">${u.icon}</span><div class="grow">
+   <div class="nm">${T["u_"+u.id]} ${"⭐".repeat(lvl)}</div><div class="ds">${T["u_"+u.id+"_d"]}</div></div>
+   <button class="buy-btn" data-upg="${u.id}" ${max||save.coins<u.cost[lvl]?"disabled":""}>${max?T.maxed:"🪙 "+u.cost[lvl]}</button></div>`}
+ h+=`<h3 style="color:#ffd94d;margin:6px 0 0">${T.decor}</h3>`;
+ for(const d of DECORS){const owned=save.decor.includes(d.id),sel=save.decorSel===d.id;
+  h+=`<div class="shop-row"><img src="${MEDIA}${d.bg}" alt=""><div class="grow">
+   <div class="nm">${T["decor_"+d.id]}</div></div>
+   <button class="buy-btn ${sel?"sel":""}" data-decor="${d.id}" ${sel||(!owned&&save.coins<d.cost)?"disabled":""}>${sel?T.selected:owned?T.select:"🪙 "+d.cost}</button></div>`}
+ panel("⬆️ "+T.upgrades,h);
+ document.querySelectorAll("[data-upg]").forEach(b=>b.onclick=()=>{const u=UPGRADES.find(x=>x.id===b.dataset.upg);
+  const lvl=upg(u.id);if(save.coins>=u.cost[lvl]){save.coins-=u.cost[lvl];save.upg[u.id]=lvl+1;
+  persist();sfx("cash");shopPanel();renderHud()}});
+ document.querySelectorAll("[data-decor]").forEach(b=>b.onclick=()=>{const d=DECORS.find(x=>x.id===b.dataset.decor);
+  if(!save.decor.includes(d.id)){if(save.coins<d.cost)return;save.coins-=d.cost;save.decor.push(d.id)}
+  save.decorSel=d.id;persist();sfx("serve");shopPanel();renderAll()});
+}
+function giftsPanel(){
+ const today=new Date().toDateString();const can=save.lastGift!==today;
+ const rewards=[50,80,120,180,250,350,600];
+ let h=`<div class="cal">`+rewards.map((r,i)=>`<div class="day ${i<save.streak%7?"done":""} ${can&&i===save.streak%7?"today":""}">
+  ${T.streakDay} ${i+1}<img src="${MEDIA}item-gift.png" alt="">🪙${r}</div>`).join("")+"</div>";
+ h+=`<button class="big-btn" id="claimBtn" ${can?"":"disabled"}>${can?T.claim:T.comeTomorrow}</button>`;
+ panel("🎁 "+T.gifts,h);
+ const cb=$("claimBtn");if(cb&&can)cb.onclick=()=>{save.coins+=rewards[save.streak%7];
+  save.streak++;save.lastGift=today;persist();sfx("cash");giftsPanel();renderHud()};
+}
+function achvPanel(){panel("🏅 "+T.achv,ACHV.map(([id])=>
+ `<div class="achv-row ${save.achv[id]?"done":""}">${save.achv[id]?"🏅":"🔒"} ${T[id]}</div>`).join(""))}
+function daysPanel(){
+ let h=`<div class="days-grid">`;
+ for(let d=1;d<=40;d++){const st=save.stars[d]||0,locked=d>save.day;
+  h+=`<button class="day-btn" data-day="${d}" ${locked?"disabled":""}>${locked?"🔒":d}<span>${"⭐".repeat(st)}</span></button>`}
+ panel("📅 "+T.chooseDay,h+"</div>");
+ document.querySelectorAll("[data-day]").forEach(b=>b.onclick=()=>startDay(+b.dataset.day,false));
+}
+/* wiring */
+function init(){
+ document.querySelectorAll("[data-t]").forEach(el=>{el.textContent=T[el.dataset.t]||el.textContent});
+ $("soundBtn").textContent=save.sound?"🔊":"🔇";
+ $("soundBtn").onclick=()=>{save.sound=!save.sound;persist();
+  $("soundBtn").textContent=save.sound?"🔊":"🔇";if(!save.sound)music(false);else if(G&&!G.over)music(true)};
+ $("fsBtn").onclick=()=>{const st=$("stage");
+  if(document.fullscreenElement)document.exitFullscreen().catch(()=>{});
+  else if(st.requestFullscreen)st.requestFullscreen().catch(()=>{})};
+ $("backBtn").onclick=e=>{if(document.fullscreenElement){e.preventDefault();
+  document.exitFullscreen().catch(()=>{})}};
+ $("playBtn").onclick=()=>{const st=$("stage");
+  if(st.requestFullscreen&&!document.fullscreenElement)st.requestFullscreen().catch(()=>{});
+  startDay(save.day,false)};
+ $("dailyBtn").onclick=()=>{if(save.dailyDone===new Date().toDateString()){banner(T.dailyDone);return}
+  const d=5+(new Date().getDate()%20);startDay(d,true)};
+ $("daysBtn").onclick=daysPanel;$("shopBtn").onclick=shopPanel;
+ $("giftsBtn").onclick=giftsPanel;$("achvBtn").onclick=achvPanel;
+ $("panelClose").onclick=showMenu;
+ $("pauseBtn").onclick=()=>{if(G&&!G.over){G.paused=true;$("pauseOv").classList.remove("hidden")}};
+ $("resumeBtn").onclick=()=>{if(G)G.paused=false;$("pauseOv").classList.add("hidden");
+  lastTs=performance.now()};
+ $("pauseMenuBtn").onclick=showMenu;$("endMenuBtn").onclick=showMenu;
+ $("retryBtn").onclick=()=>startDay(G.day,G.daily);
+ $("nextBtn").onclick=()=>startDay(Math.min(40,G.day+1),false);
+ const splash=$("splash");let gone=false;
+ const dismiss=()=>{if(gone)return;gone=true;splash.style.display="none";showMenu()};
+ splash.onclick=dismiss;setTimeout(dismiss,1800);
+ buildStations();renderAll();
+}
+document.addEventListener("DOMContentLoaded",init);
+</script>
+<script src="../../../assets/js/portal.js?v=3"></script>
+</body>
+</html>

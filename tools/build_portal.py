@@ -176,13 +176,18 @@ GAMES = [
      {"en": "Steer your hero, auto-shoot monster hordes, collect XP gems and evolve 5 weapons — survive 10 minutes!",
       "ar": "وجّه بطلك وأطلق النار تلقائيًا على جحافل الوحوش واجمع جواهر الخبرة وطوّر 5 أسلحة — انجُ 10 دقائق!",
       "fr": "Guidez votre héros, tirez automatiquement sur les hordes, ramassez les gemmes XP et faites évoluer 5 armes — survivez 10 minutes !"}),
+    ("burger-empire", "Burger Empire", ["arcade", "girls"], 5, True,
+     {"en": ["Cooking", "Restaurant", "40 days"], "ar": ["طبخ", "مطعم", "40 يومًا"], "fr": ["Cuisine", "Restaurant", "40 jours"]},
+     {"en": "Cook burgers, fries and shakes, serve the rush across 40 days and upgrade your kitchen.",
+      "ar": "اطهِ البرغر والبطاطس والميلك شيك واخدم الازدحام عبر 40 يومًا وطوّر مطبخك.",
+      "fr": "Cuisinez burgers, frites et milkshakes, servez le rush sur 40 jours et améliorez votre cuisine."}),
 ]
 GAME = {g[0]: g for g in GAMES}
 SELECTION = ["jewel-quest", "subway-sprint", "bubble-pop-kingdom", "capybara-tycoon",
              "snake-arena", "knife-master", "fruit-merge", "mahjong-garden"]
 MOST_PLAYED = ["jewel-quest", "subway-sprint", "bubble-pop-kingdom", "mahjong-garden",
                "solitaire-royal", "snake-arena", "knife-master", "capybara-tycoon"]
-NEWEST = ["monster-survivors", "tower-defense-kingdom", "hidden-treasure", "fashion-studio", "parking-master", "basketball-duel", "word-quest", "capybara-tycoon", "screw-sort-master", "snake-arena",
+NEWEST = ["burger-empire", "monster-survivors", "tower-defense-kingdom", "hidden-treasure", "fashion-studio", "parking-master", "basketball-duel", "word-quest", "capybara-tycoon", "screw-sort-master", "snake-arena",
           "knife-master", "traffic-racer", "fruit-merge", "block-nova"]
 
 # slug -> tint, icon svg path, names, short desc, long desc per lang
