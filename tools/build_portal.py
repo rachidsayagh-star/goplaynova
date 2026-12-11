@@ -191,13 +191,18 @@ GAMES = [
      {"en": "Draw trails, close loops to claim land and cut rival trails to rule the arena.",
       "ar": "ارسم المسارات وأغلق الحلقات لاحتلال الأرض واقطع مسارات المنافسين لتسيطر على الساحة.",
       "fr": "Tracez des lignes, fermez des boucles et coupez les lignes rivales pour dominer l'arène."}),
+    ("arrow-escape", "Arrow Escape", ["puzzle"], 5, True,
+     {"en": ["Arrow Puzzle", "Logic", "100 levels"], "ar": ["ألغاز أسهم", "منطق", "100 مستوى"], "fr": ["Puzzle flèches", "Logique", "100 niveaux"]},
+     {"en": "Tap arrow tiles to slide them out in the right order and reveal hidden pictures across 100 levels.",
+      "ar": "انقر بلاطات الأسهم لإخراجها بالترتيب الصحيح واكشف الصور المخفية عبر 100 مستوى.",
+      "fr": "Touchez les tuiles flèches pour les faire sortir dans le bon ordre et révélez les images cachées sur 100 niveaux."}),
 ]
 GAME = {g[0]: g for g in GAMES}
 SELECTION = ["jewel-quest", "subway-sprint", "bubble-pop-kingdom", "capybara-tycoon",
              "snake-arena", "knife-master", "fruit-merge", "mahjong-garden"]
 MOST_PLAYED = ["jewel-quest", "subway-sprint", "bubble-pop-kingdom", "mahjong-garden",
                "solitaire-royal", "snake-arena", "knife-master", "capybara-tycoon"]
-NEWEST = ["territory-io-arena", "hill-climb-nova", "burger-empire", "monster-survivors", "tower-defense-kingdom", "hidden-treasure", "fashion-studio", "parking-master", "basketball-duel", "word-quest", "capybara-tycoon", "screw-sort-master", "snake-arena",
+NEWEST = ["arrow-escape", "territory-io-arena", "hill-climb-nova", "burger-empire", "monster-survivors", "tower-defense-kingdom", "hidden-treasure", "fashion-studio", "parking-master", "basketball-duel", "word-quest", "capybara-tycoon", "screw-sort-master", "snake-arena",
           "knife-master", "traffic-racer", "fruit-merge", "block-nova"]
 
 # slug -> tint, icon svg path, names, short desc, long desc per lang

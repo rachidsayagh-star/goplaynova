@@ -491,6 +491,24 @@
      "Conquista"
     ]
    }
+  },
+  "arrow-escape": {
+   "desc": {
+    "es": "Toca las fichas de flecha para sacarlas en el orden correcto y revela imágenes ocultas en 100 niveles.",
+    "pt": "Toque nas peças de seta para as retirar na ordem certa e revele imagens escondidas em 100 níveis."
+   },
+   "tags": {
+    "es": [
+     "Puzle de flechas",
+     "Lógica",
+     "100 niveles"
+    ],
+    "pt": [
+     "Quebra-cabeça de setas",
+     "Lógica",
+     "100 níveis"
+    ]
+   }
   }
  },
  "lang_names": {

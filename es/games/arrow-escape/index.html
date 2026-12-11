@@ -1,0 +1,645 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+<title>Arrow Escape — Juego de puzle de flechas gratis online, 100 niveles | GoPlayNova</title>
+<meta name="description" content="Juega a Arrow Escape gratis online: toca las fichas de flecha para sacarlas en el orden correcto, completa 100 niveles de lógica y revela imágenes ocultas. Pistas, deshacer, desafío diario — ¡sin descargar!">
+<meta name="keywords" content="arrow escape, puzle de flechas, juego de lógica, rompecabezas, juegos gratis online, juegos online gratis, juegos de puzle">
+<meta name="robots" content="index, follow">
+<link rel="alternate" hreflang="en" href="https://rachidsayagh-star.github.io/goplaynova/games/arrow-escape/">
+<link rel="alternate" hreflang="ar" href="https://rachidsayagh-star.github.io/goplaynova/ar/games/arrow-escape/">
+<link rel="alternate" hreflang="fr" href="https://rachidsayagh-star.github.io/goplaynova/fr/games/arrow-escape/">
+<link rel="alternate" hreflang="es" href="https://rachidsayagh-star.github.io/goplaynova/es/games/arrow-escape/">
+<link rel="alternate" hreflang="pt" href="https://rachidsayagh-star.github.io/goplaynova/pt/games/arrow-escape/">
+<link rel="alternate" hreflang="x-default" href="https://rachidsayagh-star.github.io/goplaynova/games/arrow-escape/">
+<link rel="canonical" href="https://rachidsayagh-star.github.io/goplaynova/es/games/arrow-escape/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="GoPlayNova">
+<meta property="og:title" content="Arrow Escape — Juego de puzle de flechas gratis online, 100 niveles | GoPlayNova">
+<meta property="og:description" content="Juega a Arrow Escape gratis online: toca las fichas de flecha para sacarlas en el orden correcto, completa 100 niveles de lógica y revela imágenes ocultas. Pistas, deshacer, desafío diario — ¡sin descargar!">
+<meta property="og:url" content="https://rachidsayagh-star.github.io/goplaynova/es/games/arrow-escape/">
+<meta property="og:image" content="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/arrow-escape/thumbnail.webp">
+<meta property="og:locale" content="es_ES">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Arrow Escape — Juego de puzle de flechas gratis online, 100 niveles | GoPlayNova">
+<meta name="twitter:description" content="Juega a Arrow Escape gratis online: toca las fichas de flecha para sacarlas en el orden correcto, completa 100 niveles de lógica y revela imágenes ocultas. Pistas, deshacer, desafío diario — ¡sin descargar!">
+<meta name="twitter:image" content="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/arrow-escape/thumbnail.webp">
+<meta name="theme-color" content="#1b1035">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="manifest" href="../../../manifest.json">
+<link rel="apple-touch-icon" href="../../../assets/images/ui/logo.png">
+<link rel="icon" href="../../../assets/images/ui/favicon.png">
+<script>(function(){try{if(localStorage.getItem('gpn-theme')==='light'){document.documentElement.setAttribute('data-theme','light');var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute('content','#f3f5ff');}}catch(e){}})();</script>
+<link rel="stylesheet" href="../../../assets/css/style.css?v=10">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "VideoGame", "name": "Arrow Escape", "url": "https://rachidsayagh-star.github.io/goplaynova/es/games/arrow-escape/", "inLanguage": "es", "description": "Juega a Arrow Escape gratis online: toca las fichas de flecha para sacarlas en el orden correcto, completa 100 niveles de lógica y revela imágenes ocultas. Pistas, deshacer, desafío diario — ¡sin descargar!", "genre": "Puzzle", "gamePlatform": "Web browser", "applicationCategory": "Game", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}</script>
+<style>
+.game-wrap{max-width:1060px;margin:0 auto;padding:10px 16px 16px;display:flex;flex-direction:column;min-height:100dvh;box-sizing:border-box}
+#stage{position:relative;display:flex;flex-direction:column;border-radius:14px;overflow:hidden;background:#1b1035;border:1px solid #4c2a85;width:min(97vw,470px,calc((100dvh - 150px)*0.62));min-width:min(97vw,270px);margin:0 auto;max-height:100dvh}
+:fullscreen #stage{width:min(100vw,calc(100dvh*0.62));max-height:100dvh;border-radius:0}
+.hud{flex:0 0 auto;background:rgba(24,12,48,.98);padding:6px 8px;z-index:4;box-sizing:border-box}
+.hud-row{display:flex;gap:6px;flex-wrap:wrap;align-items:center}
+.hud .cap{background:#2c1854;border:1px solid #5b3a9e;border-radius:999px;padding:3px 10px;font-size:12.5px;font-weight:700;white-space:nowrap;color:#fff;display:inline-flex;align-items:center;gap:4px}
+.hud .cap img{width:16px;height:16px}
+.hud .icon-btn{display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;flex:0 0 34px;border-radius:50%;background:#2c1854;border:1px solid #5b3a9e;color:#fff;font-size:16px;font-weight:800;cursor:pointer;text-decoration:none;padding:0}
+.hud .icon-btn:active{transform:scale(.93)}
+#boardWrap{position:relative;width:100%;aspect-ratio:9/12.4;overflow:hidden;background:#241243;touch-action:none}
+#cv{position:absolute;inset:0;width:100%;height:100%;display:block;touch-action:none}
+#banner{position:absolute;top:10%;inset-inline:0;text-align:center;font-size:27px;font-weight:900;color:#ffd94d;text-shadow:0 3px 10px rgba(0,0,0,.55);pointer-events:none;opacity:0;transition:opacity .25s;z-index:3;padding:0 12px}
+#bottomBar{flex:0 0 auto;display:flex;gap:8px;padding:9px 10px;background:rgba(24,12,48,.98);border-top:1px solid #4c2a85;box-sizing:border-box;padding-bottom:calc(9px + env(safe-area-inset-bottom))}
+.tool-btn{flex:1;display:flex;flex-direction:column;align-items:center;gap:2px;background:#2c1854;border:1px solid #5b3a9e;border-radius:13px;color:#fff;font-size:12px;font-weight:800;padding:7px 2px;cursor:pointer;min-width:0}
+.tool-btn img{width:26px;height:26px}
+.tool-btn small{color:#ffd94d;font-size:11px;white-space:nowrap}
+.tool-btn:active{transform:scale(.95)}
+.tool-btn:disabled{opacity:.45}
+#splash{position:absolute;inset:0;z-index:8;cursor:pointer;background:#1b1035}
+#splash .art{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;animation:zoom 2s ease}
+@keyframes zoom{from{transform:scale(1.08)}to{transform:scale(1)}}
+#splash .shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(15,5,35,.1),rgba(15,5,35,.78))}
+.splash-in{position:absolute;inset:auto 0 9% 0;text-align:center;color:#fff}
+.splash-in .brand{display:flex;align-items:center;justify-content:center;gap:7px;font-weight:800;font-size:15px}
+.splash-in .brand img{width:26px;height:26px}
+.splash-in h2{margin:6px 0 2px;font-size:32px;text-shadow:0 3px 14px rgba(0,0,0,.6)}
+.splash-in .tap{color:#ffd94d;font-weight:800;animation:pulse 1s infinite alternate}
+@keyframes pulse{from{opacity:.55}to{opacity:1}}
+.overlay{position:absolute;inset:0;z-index:6;background:rgba(20,9,44,.93);display:flex;flex-direction:column;align-items:center;justify-content:flex-start;gap:9px;padding:18px 16px;overflow-y:auto;color:#fff;text-align:center;box-sizing:border-box}
+.overlay.hidden{display:none}
+.overlay h2{margin:4px 0 0;font-size:27px}
+.overlay p{margin:0;font-size:14px;opacity:.92}
+.big-btn{background:linear-gradient(90deg,#7c3aed,#06b6d4);color:#fff;border:0;border-radius:14px;padding:14px 34px;font-size:20px;font-weight:900;cursor:pointer;box-shadow:0 6px 18px rgba(6,182,212,.4)}
+.big-btn:active{transform:scale(.96)}
+.menu-btn{background:#2c1854;color:#fff;border:1px solid #5b3a9e;border-radius:12px;padding:11px 18px;font-size:15px;font-weight:800;cursor:pointer;width:min(320px,88%)}
+.menu-btn:active{transform:scale(.97)}
+.pick-row{display:flex;gap:8px;flex-wrap:wrap;justify-content:center;width:100%}
+.pick{background:#2c1854;border:2px solid #5b3a9e;border-radius:14px;padding:7px 6px 5px;width:96px;cursor:pointer;color:#fff;font-size:12px;font-weight:800}
+.pick img{width:72px;height:72px;object-fit:contain;display:block;margin:0 auto 3px}
+.pick.sel{border-color:#ffd94d;background:#3a2070}
+.pick.locked img{filter:grayscale(.85) brightness(.75)}
+.pick .price{color:#ffd94d;font-size:12px}
+.row-item{display:flex;align-items:center;gap:9px;background:#2c1854;border:1px solid #5b3a9e;border-radius:12px;padding:9px 12px;width:min(360px,94%);box-sizing:border-box;text-align:start}
+.row-item img{width:38px;height:38px;object-fit:contain}
+.row-item .grow{flex:1;min-width:0}
+.row-item b{font-size:14.5px;display:block}
+.row-item small{font-size:12px;opacity:.85;display:block}
+.buy-btn{background:linear-gradient(90deg,#f59e0b,#f97316);color:#fff;border:0;border-radius:10px;padding:8px 13px;font-weight:900;font-size:13.5px;cursor:pointer;white-space:nowrap}
+.buy-btn:disabled{filter:grayscale(.8);opacity:.55}
+#endStars{font-size:42px;letter-spacing:6px}
+.confetti{position:absolute;top:-30px;z-index:7;pointer-events:none;animation:fall linear forwards}
+@keyframes fall{to{transform:translateY(115vh) rotate(560deg)}}
+.cal{display:grid;grid-template-columns:repeat(7,1fr);gap:5px;width:min(340px,94%)}
+.cal div{background:#2c1854;border:1px solid #5b3a9e;border-radius:9px;padding:7px 0;font-size:12px;font-weight:800}
+.cal div.done{background:#14532d;border-color:#22c55e}
+.cal div.today{border-color:#ffd94d;color:#ffd94d}
+.lvl-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:7px;width:min(350px,96%)}
+.lvl-btn{background:#2c1854;border:2px solid #5b3a9e;border-radius:12px;color:#fff;font-weight:900;font-size:16px;padding:9px 0 5px;cursor:pointer;line-height:1.15}
+.lvl-btn small{display:block;font-size:10px;color:#ffd94d;letter-spacing:1px}
+.lvl-btn.cur{border-color:#ffd94d}
+.lvl-btn.locked{opacity:.45}
+</style>
+</head>
+<body>
+<div class="game-wrap">
+ <div id="stage">
+  <div class="hud">
+   <div class="hud-row">
+    <a class="icon-btn" id="backBtn" href="../../" aria-label="Back">←</a>
+    <span class="cap">🧩 <span id="hudLevel">1</span></span>
+    <span class="cap"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/arrow-escape/icon-heart.png" alt=""> <span id="hudHearts">3</span></span>
+    <span class="cap"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/arrow-escape/icon-star.png" alt=""> <span id="hudStars">0</span></span>
+    <span class="cap"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/arrow-escape/icon-coin.png" alt=""> <span id="hudCoins">0</span></span>
+    <span style="flex:1"></span>
+    <button class="icon-btn" id="menuBtn" aria-label="Menu">☰</button>
+    <button class="icon-btn" id="soundBtn" aria-label="Sound">🔊</button>
+    <button class="icon-btn" id="fsBtn" aria-label="Fullscreen">⛶</button>
+   </div>
+  </div>
+  <div id="boardWrap"><canvas id="cv"></canvas><div id="banner"></div></div>
+  <div id="bottomBar">
+   <button class="tool-btn" id="hintBtn"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/arrow-escape/icon-hint.png" alt=""><span data-t="hint"></span><small id="hintCost"></small></button>
+   <button class="tool-btn" id="undoBtn"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/arrow-escape/icon-undo.png" alt=""><span data-t="undo"></span><small id="undoCost"></small></button>
+   <button class="tool-btn" id="restartBtn"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/arrow-escape/icon-target.png" alt=""><span data-t="restart"></span><small>&nbsp;</small></button>
+   <button class="tool-btn" id="levelsBtn"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/arrow-escape/icon-calendar.png" alt=""><span data-t="levels"></span><small>&nbsp;</small></button>
+  </div>
+  <div id="splash"><img class="art" src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/arrow-escape/thumbnail.webp" alt="Arrow Escape"><div class="shade"></div>
+   <div class="splash-in"><div class="brand"><img src="../../../assets/images/ui/logo.png" alt="">GoPlayNova</div><h2>Arrow Escape</h2><div class="tap" data-t="tapStart"></div></div></div>
+  <div class="overlay" id="menuOv">
+   <h2>🏹 Arrow Escape</h2><p id="menuBest"></p>
+   <button class="big-btn" id="playBtn"></button>
+   <button class="menu-btn" id="dailyBtn"></button>
+   <button class="menu-btn" id="levelsBtn2"></button>
+   <button class="menu-btn" id="themesBtn"></button>
+   <button class="menu-btn" id="giftsBtn"></button>
+   <button class="menu-btn" id="achvBtn"></button>
+   <p style="font-size:13px" data-t="how"></p>
+  </div>
+  <div class="overlay hidden" id="panelOv"><h2 id="panelTitle"></h2><div id="panelBody" style="display:flex;flex-direction:column;gap:9px;align-items:center;width:100%"></div>
+   <button class="menu-btn" id="panelClose"></button></div>
+  <div class="overlay hidden" id="endOv"><h2 id="endTitle"></h2><div id="endStars"></div><p id="endText"></p>
+   <button class="big-btn" id="nextBtn"></button>
+   <button class="menu-btn" id="retryBtn"></button>
+   <button class="menu-btn" id="endMenuBtn"></button></div>
+ </div>
+ <section class="game-info">
+  <h1>Arrow Escape — Desliza las flechas y revela la imagen</h1>
+  <p>Bienvenido a Arrow Escape, un juego de puzle de flechas gratis para jugar online en tu navegador. Cada nivel esconde una bonita imagen bajo una cuadrícula de fichas de flecha brillantes. Toca una flecha y se desliza en la dirección que apunta, solo si su camino está libre. Si tocas una flecha bloqueada, tiembla y pierdes un corazón: piensa antes de tocar, porque el orden de retirada es todo el puzle. Vacía el tablero y el castillo, el dragón, el cohete o el zorro oculto aparece a todo color. Con 100 niveles de lógica cuidadosamente ajustados, desde tableros pequeños hasta cuadrículas densas de 8×11, cada puzle tiene solución garantizada: tu misión es encontrar el único orden seguro.</p>
+  <p>Cómo jugar: toca una ficha de flecha cuya salida esté libre. Usa la pista para resaltar una flecha segura, deshaz un movimiento y reinicia cuando quieras. Gana 3 estrellas sin errores, recoge monedas, abre cofres de estrellas cada 10 niveles, desbloquea 4 temas de flechas — Caramelo, Océano, Oro real y Galaxia — y vuelve cada día por el desafío diario, los regalos por racha y 8 logros. Tu progreso se guarda en el navegador: sin descargar, sin registro, solo pulsa Jugar. En el móvil, el juego se abre en pantalla completa como una app de Android.</p>
+    <!--gpn-below-->
+    <div class="details-card"><h2>Detalles del juego</h2><h3>¿Qué es Arrow Escape?</h3><p>Toca las fichas de flecha para sacarlas en el orden correcto y revela imágenes ocultas en 100 niveles.</p><h3>¿Puedo jugar a Arrow Escape en el móvil?</h3><p>Sí: Arrow Escape está diseñado para el teléfono, con controles táctiles y modo de pantalla completa, y también funciona en tableta y computadora.</p><h3>¿Arrow Escape es gratis?</h3><p>Sí, Arrow Escape es completamente gratis: sin descargar, sin registrarte y sin cuenta. Tu progreso se guarda en tu navegador.</p><h3>¿Puedo jugar a Arrow Escape en pantalla completa?</h3><p>Sí. Pulsa Jugar y el juego se abre en pantalla completa para una experiencia como la de una app; usa el botón de volver del juego para regresar aquí.</p></div>
+    <h2 class="tags-h">Etiquetas</h2>
+    <div class="chips"><a class="chip" href="../../categories/puzzle/">Rompecabezas</a><span class="chip static">Puzle de flechas</span><span class="chip static">Lógica</span><span class="chip static">100 niveles</span></div>
+    <div class="tabs" role="tablist"><button class="tab-btn active" type="button" role="tab" data-tab="related" aria-selected="true">Relacionados</button><button class="tab-btn" type="button" role="tab" data-tab="popular" aria-selected="false">Populares</button><button class="tab-btn" type="button" role="tab" data-tab="new" aria-selected="false">Juegos nuevos</button></div>
+    <div class="tab-panel" data-panel="related"><div class="grid"><article class="card" data-tags="match-3 joyas 100 niveles"><a class="thumb" href="../jewel-quest/"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/jewel-quest/thumbnail.webp" alt="Jewel Quest — Intercambia gemas brillantes y crea bombas de colores en 100 niveles del templo." width="1280" height="720" loading="lazy"></a><div class="card-body"><h3><a href="../jewel-quest/">Jewel Quest</a></h3><span class="stars" aria-hidden="true">★★★★★</span><p>Intercambia gemas brillantes y crea bombas de colores en 100 niveles del templo.</p><span class="cat-tag">Match-3</span></div></article><article class="card" data-tags="lanzaburbujas 120 niveles"><a class="thumb" href="../bubble-pop-kingdom/"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/bubble-pop-kingdom/thumbnail.webp" alt="Bubble Pop Kingdom — Apunta, dispara y revienta las burbujas iguales en 120 niveles llenos de color." width="1280" height="720" loading="lazy"></a><div class="card-body"><h3><a href="../bubble-pop-kingdom/">Bubble Pop Kingdom</a></h3><span class="stars" aria-hidden="true">★★★★★</span><p>Apunta, dispara y revienta las burbujas iguales en 120 niveles llenos de color.</p><span class="cat-tag">Rompecabezas</span></div></article><article class="card" data-tags="mahjong connect fichas 90 niveles"><a class="thumb" href="../mahjong-garden/"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/mahjong-garden/thumbnail.webp" alt="Mahjong Garden — Une las fichas iguales con dos giros o menos en 90 niveles del jardín." width="1280" height="720" loading="lazy"></a><div class="card-body"><h3><a href="../mahjong-garden/">Mahjong Garden</a></h3><span class="stars" aria-hidden="true">★★★★★</span><p>Une las fichas iguales con dos giros o menos en 90 niveles del jardín.</p><span class="cat-tag">Mahjong</span></div></article><article class="card" data-tags="solitario klondike desafío diario"><a class="thumb" href="../solitaire-royal/"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/solitaire-royal/thumbnail.webp" alt="Solitaire Royal — El clásico solitario Klondike con arte real, desafío diario y pistas." width="1280" height="720" loading="lazy"></a><div class="card-body"><h3><a href="../solitaire-royal/">Solitaire Royal</a></h3><span class="stars" aria-hidden="true">★★★★★</span><p>El clásico solitario Klondike con arte real, desafío diario y pistas.</p><span class="cat-tag">Cartas</span></div></article><article class="card" data-tags="quita los pasadores navidad 60 niveles"><a class="thumb" href="../santa-gift-rescue/"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/santa-gift-rescue/thumbnail.webp" alt="Santa Gift Rescue — Quita los pasadores dorados en el orden correcto para dejar caer los regalos a Papá Noel." width="1280" height="720" loading="lazy"></a><div class="card-body"><h3><a href="../santa-gift-rescue/">Santa Gift Rescue</a></h3><span class="stars" aria-hidden="true">★★★★☆</span><p>Quita los pasadores dorados en el orden correcto para dejar caer los regalos a Papá Noel.</p><span class="cat-tag">Rompecabezas</span></div></article><article class="card" data-tags="ordenar tubos 100 niveles"><a class="thumb" href="../fruit-sort/"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/fruit-sort/thumbnail.webp" alt="Fruit Sort — Vierte las frutas entre los tubos hasta que cada tubo tenga un solo tipo: 100 niveles." width="1280" height="720" loading="lazy"></a><div class="card-body"><h3><a href="../fruit-sort/">Fruit Sort</a></h3><span class="stars" aria-hidden="true">★★★★☆</span><p>Vierte las frutas entre los tubos hasta que cada tubo tenga un solo tipo: 100 niveles.</p><span class="cat-tag">Rompecabezas</span></div></article></div></div><div class="tab-panel" data-panel="popular" hidden><div class="grid"><article class="card" data-tags="match-3 joyas 100 niveles"><a class="thumb" href="../jewel-quest/"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/jewel-quest/thumbnail.webp" alt="Jewel Quest — Intercambia gemas brillantes y crea bombas de colores en 100 niveles del templo." width="1280" height="720" loading="lazy"></a><div class="card-body"><h3><a href="../jewel-quest/">Jewel Quest</a></h3><span class="stars" aria-hidden="true">★★★★★</span><p>Intercambia gemas brillantes y crea bombas de colores en 100 niveles del templo.</p><span class="cat-tag">Match-3</span></div></article><article class="card" data-tags="runner 3d trenes"><a class="thumb" href="../../../games/subway-sprint/"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/subway-sprint/thumb-v2.webp" alt="Subway Sprint — Esquiva trenes, salta barreras y recoge monedas en 3D en tiempo real." width="1280" height="720" loading="lazy"><span class="ribbon">NUEVO</span></a><div class="card-body"><h3><a href="../../../games/subway-sprint/">Subway Sprint</a></h3><span class="stars" aria-hidden="true">★★★★★</span><p>Esquiva trenes, salta barreras y recoge monedas en 3D en tiempo real.</p><span class="cat-tag">Arcade</span></div></article><article class="card" data-tags="lanzaburbujas 120 niveles"><a class="thumb" href="../bubble-pop-kingdom/"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/bubble-pop-kingdom/thumbnail.webp" alt="Bubble Pop Kingdom — Apunta, dispara y revienta las burbujas iguales en 120 niveles llenos de color." width="1280" height="720" loading="lazy"></a><div class="card-body"><h3><a href="../bubble-pop-kingdom/">Bubble Pop Kingdom</a></h3><span class="stars" aria-hidden="true">★★★★★</span><p>Apunta, dispara y revienta las burbujas iguales en 120 niveles llenos de color.</p><span class="cat-tag">Rompecabezas</span></div></article><article class="card" data-tags="mahjong connect fichas 90 niveles"><a class="thumb" href="../mahjong-garden/"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/mahjong-garden/thumbnail.webp" alt="Mahjong Garden — Une las fichas iguales con dos giros o menos en 90 niveles del jardín." width="1280" height="720" loading="lazy"></a><div class="card-body"><h3><a href="../mahjong-garden/">Mahjong Garden</a></h3><span class="stars" aria-hidden="true">★★★★★</span><p>Une las fichas iguales con dos giros o menos en 90 niveles del jardín.</p><span class="cat-tag">Mahjong</span></div></article><article class="card" data-tags="solitario klondike desafío diario"><a class="thumb" href="../solitaire-royal/"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/solitaire-royal/thumbnail.webp" alt="Solitaire Royal — El clásico solitario Klondike con arte real, desafío diario y pistas." width="1280" height="720" loading="lazy"></a><div class="card-body"><h3><a href="../solitaire-royal/">Solitaire Royal</a></h3><span class="stars" aria-hidden="true">★★★★★</span><p>El clásico solitario Klondike con arte real, desafío diario y pistas.</p><span class="cat-tag">Cartas</span></div></article><article class="card" data-tags="serpiente .io arena bots"><a class="thumb" href="../snake-arena/"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/snake-arena/thumbnail.webp" alt="Snake Arena — Come orbes brillantes, crece sin parar y atrapa a las serpientes rivales en la arena." width="1280" height="720" loading="lazy"><span class="ribbon">NUEVO</span></a><div class="card-body"><h3><a href="../snake-arena/">Snake Arena</a></h3><span class="stars" aria-hidden="true">★★★★☆</span><p>Come orbes brillantes, crece sin parar y atrapa a las serpientes rivales en la arena.</p><span class="cat-tag">Arcade</span></div></article></div></div><div class="tab-panel" data-panel="new" hidden><div class="grid"><article class="card" data-tags="territorio arena .io conquista"><a class="thumb" href="../territory-io-arena/"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/territory-io-arena/thumbnail.webp" alt="Territory.io Arena — Traza líneas, cierra círculos para conquistar tierra y corta las líneas rivales para dominar la arena." width="1280" height="720" loading="lazy"><span class="ribbon">NUEVO</span></a><div class="card-body"><h3><a href="../territory-io-arena/">Territory.io Arena</a></h3><span class="stars" aria-hidden="true">★★★★★</span><p>Traza líneas, cierra círculos para conquistar tierra y corta las líneas rivales para dominar la arena.</p><span class="cat-tag">Arcade</span></div></article><article class="card" data-tags="colinas conducción física giros"><a class="thumb" href="../hill-climb-nova/"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/hill-climb-nova/thumbnail.webp" alt="Hill Climb Nova — Sube colinas infinitas, recoge combustible, haz giros y desbloquea 6 vehículos y 4 escenarios." width="1280" height="720" loading="lazy"><span class="ribbon">NUEVO</span></a><div class="card-body"><h3><a href="../hill-climb-nova/">Hill Climb Nova</a></h3><span class="stars" aria-hidden="true">★★★★★</span><p>Sube colinas infinitas, recoge combustible, haz giros y desbloquea 6 vehículos y 4 escenarios.</p><span class="cat-tag">Carreras</span></div></article><article class="card" data-tags="cocina restaurante 40 días"><a class="thumb" href="../burger-empire/"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/burger-empire/thumbnail.webp" alt="Burger Empire — Cocina hamburguesas, patatas y batidos, sirve la hora punta durante 40 días y mejora tu cocina." width="1280" height="720" loading="lazy"><span class="ribbon">NUEVO</span></a><div class="card-body"><h3><a href="../burger-empire/">Burger Empire</a></h3><span class="stars" aria-hidden="true">★★★★★</span><p>Cocina hamburguesas, patatas y batidos, sirve la hora punta durante 40 días y mejora tu cocina.</p><span class="cat-tag">Arcade</span></div></article><article class="card" data-tags="supervivencia arena de disparos disparo automático"><a class="thumb" href="../monster-survivors/"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/monster-survivors/thumbnail.webp" alt="Monster Survivors — Guía a tu héroe, dispara automáticamente a las hordas, recoge gemas XP y evoluciona 5 armas: ¡sobrevive 10 minutos!" width="1280" height="720" loading="lazy"><span class="ribbon">NUEVO</span></a><div class="card-body"><h3><a href="../monster-survivors/">Monster Survivors</a></h3><span class="stars" aria-hidden="true">★★★★★</span><p>Guía a tu héroe, dispara automáticamente a las hordas, recoge gemas XP y evoluciona 5 armas: ¡sobrevive 10 minutos!</p><span class="cat-tag">Arcade</span></div></article><article class="card" data-tags="defensa de torres estrategia 30 niveles"><a class="thumb" href="../tower-defense-kingdom/"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/tower-defense-kingdom/thumbnail.webp" alt="Tower Defense Kingdom — Construye 5 tipos de torres, detén hordas y jefes y defiende tu castillo en 30 niveles." width="1280" height="720" loading="lazy"><span class="ribbon">NUEVO</span></a><div class="card-body"><h3><a href="../tower-defense-kingdom/">Tower Defense Kingdom</a></h3><span class="stars" aria-hidden="true">★★★★★</span><p>Construye 5 tipos de torres, detén hordas y jefes y defiende tu castillo en 30 niveles.</p><span class="cat-tag">Estrategia</span></div></article><article class="card" data-tags="objetos ocultos busca y encuentra 36 niveles"><a class="thumb" href="../hidden-treasure/"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/hidden-treasure/thumbnail.webp" alt="Hidden Treasure — Explora 6 escenas mágicas y encuentra cada tesoro escondido en 36 niveles." width="1280" height="720" loading="lazy"><span class="ribbon">NUEVO</span></a><div class="card-body"><h3><a href="../hidden-treasure/">Hidden Treasure</a></h3><span class="stars" aria-hidden="true">★★★★★</span><p>Explora 6 escenas mágicas y encuentra cada tesoro escondido en 36 niveles.</p><span class="cat-tag">Objetos Ocultos</span></div></article></div></div>
+    <!--/gpn-below-->
+  </section>
+</div>
+<script>const LANG="es";const T={"tapStart": "Toca para empezar", "how": "Toca una ficha de flecha para deslizarla en la dirección que apunta. Si otra ficha bloquea su camino, tiembla y pierdes un corazón. Retira todas las flechas para revelar la imagen oculta. Planifica el orden, usa pistas y deshacer, y gana 3 estrellas sin errores.", "hint": "Pista", "undo": "Deshacer", "restart": "Reiniciar", "levels": "Niveles", "daily": "Desafío diario", "level": "Nivel {n}", "free": "Gratis", "noCoins": "¡Monedas insuficientes!", "levelClear": "¡Imagen revelada!", "dailyWin": "¡Desafío diario completado!", "endText": "+{c} monedas · Errores: {m}", "next": "Siguiente · Nivel {n}", "replay": "Repetir", "menu": "Menú", "outOfHearts": "¡Sin corazones!", "failText": "Las flechas están atascadas... ¡prueba otro orden!", "continueHearts": "Continuar +3 corazones · {c} monedas", "retry": "Reintentar", "locked": "Nivel bloqueado", "lockedAchv": "Bloqueado", "unlocked": "Desbloqueado ✓", "themes": "Temas de flechas", "theme_candy": "Caramelo", "theme_ocean": "Océano", "theme_gold": "Oro real", "theme_galaxy": "Galaxia", "gifts": "Regalos y calendario", "dailyGift": "Regalo diario", "streak": "Días seguidos: {n}", "comeTomorrow": "Vuelve mañana", "claim": "Reclamar", "starChest": "Cofre de estrellas", "chestReady": "¡{n} cofre listo para abrir!", "chestHint": "Completa 10 niveles para ganar un cofre", "achv": "Logros", "menuBest": "Nivel {l} · {s} estrellas · {c} monedas", "cont": "Continuar · Nivel {n}", "a1": "Primera fuga — completa un nivel", "a2": "Explorador — completa 10 niveles", "a3": "Estratega — completa 50 niveles", "a4": "Leyenda de flechas — completa 100 niveles", "a5": "Perfeccionista — 10 niveles sin errores", "a6": "Héroe diario — gana un desafío diario", "a7": "Fiel — 7 días de regalos", "a8": "Coleccionista — los 4 temas"};</script>
+<script>
+"use strict";
+function mulberry32(a){return function(){a|=0;a=a+0x6D2B79F5|0;let t=Math.imul(a^a>>>15,1|a);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296}}
+const DIRS=[[0,-1],[1,0],[0,1],[-1,0]]; /* up right down left */
+function levelSpec(n){
+ if(n<=10)return{cols:5,rows:7,fill:.84};
+ if(n<=25)return{cols:6,rows:8,fill:.88};
+ if(n<=45)return{cols:6,rows:9,fill:.92};
+ if(n<=65)return{cols:7,rows:10,fill:.95};
+ if(n<=85)return{cols:7,rows:11,fill:.97};
+ return{cols:8,rows:11,fill:1};
+}
+/* Reverse generation: arrows are placed one by one; an arrow may only be
+   placed if its exit path contains no already-placed arrow. Removing in
+   reverse placement order therefore always works -> guaranteed solvable. */
+function genBoard(seed,cols,rows,fill){
+ let best=null;
+ for(let attempt=0;attempt<44;attempt++){
+  const b=genBoardOnce((seed+attempt*7919)>>>0,cols,rows,fill);
+  const clears=clearList(b.grid,cols,rows).length;
+  const score=b.placed*10-clears*26;
+  if(!best||score>best.score)best={...b,score,clears};
+  if(b.placed>=Math.round(cols*rows*fill)&&clears<=4)break;
+ }
+ return best;
+}
+function genBoardOnce(seed,cols,rows,fill){
+ const rnd=mulberry32(seed);
+ const dirCount=[0,0,0,0];
+ const grid=new Int8Array(cols*rows).fill(-1);
+ const target=Math.round(cols*rows*fill);
+ let placed=0,guard=0;
+ while(placed<target&&guard++<400){
+  const cands=[];
+  for(let y=0;y<rows;y++)for(let x=0;x<cols;x++){
+   if(grid[y*cols+x]>=0)continue;
+   for(let d=0;d<4;d++){
+    let cx=x+DIRS[d][0],cy=y+DIRS[d][1],empty=0,ok=true;
+    while(cx>=0&&cy>=0&&cx<cols&&cy<rows){
+     if(grid[cy*cols+cx]>=0){ok=false;break}
+     empty++;cx+=DIRS[d][0];cy+=DIRS[d][1];
+    }
+    if(!ok)continue;
+    /* prefer long empty paths (future blockers = dependencies) and
+       interior cells; small randomness keeps boards varied */
+    const edge=Math.min(x,y,cols-1-x,rows-1-y);
+    /* dependency: how many placed arrows does this cell block? */
+    let blocks=0;
+    for(let k=1;k<Math.max(cols,rows);k++){
+     const bx=x-DIRS[d][0]*k,by=y-DIRS[d][1]*k;
+     if(bx<0||by<0||bx>=cols||by>=rows)break;
+     if(grid[by*cols+bx]===d)blocks++;
+    }
+    /* also block arrows pointing at this cell from other sides */
+    for(let d2=0;d2<4;d2++){let bx=x-DIRS[d2][0],by=y-DIRS[d2][1];
+     while(bx>=0&&by>=0&&bx<cols&&by<rows){
+      if(grid[by*cols+bx]===d2){blocks++;break}
+      if(grid[by*cols+bx]>=0)break;
+      bx-=DIRS[d2][0];by-=DIRS[d2][1];}}
+    const exitDist=d===0?y:d===2?rows-1-y:d===3?x:cols-1-x;
+    const late=placed/(cols*rows);
+    cands.push({x,y,d,score:empty*0.7+edge*0.5+blocks*2.6-dirCount[d]*0.55+exitDist*0.85-(exitDist===0?late*7:0)+rnd()*2.6});
+   }
+  }
+  if(!cands.length)break;
+  cands.sort((a,b)=>b.score-a.score);
+  const pick=cands[Math.floor(Math.pow(rnd(),2.2)*Math.min(cands.length,14))];
+  grid[pick.y*cols+pick.x]=pick.d;dirCount[pick.d]++;placed++;
+ }
+ return{cols,rows,grid,placed};
+}
+function isClear(grid,cols,rows,x,y){
+ const d=grid[y*cols+x];if(d<0)return false;
+ let cx=x+DIRS[d][0],cy=y+DIRS[d][1];
+ while(cx>=0&&cy>=0&&cx<cols&&cy<rows){
+  if(grid[cy*cols+cx]>=0)return false;
+  cx+=DIRS[d][0];cy+=DIRS[d][1];
+ }
+ return true;
+}
+function clearList(grid,cols,rows){
+ const out=[];
+ for(let y=0;y<rows;y++)for(let x=0;x<cols;x++)
+  if(grid[y*cols+x]>=0&&isClear(grid,cols,rows,x,y))out.push([x,y]);
+ return out;
+}
+/* Greedy solver: removing a clear arrow can only free others, so if any
+   solution exists this finds one. Returns removal order or null. */
+function solve(gridIn,cols,rows){
+ const grid=Int8Array.from(gridIn);const order=[];
+ let left=0;for(const v of grid)if(v>=0)left++;
+ while(left>0){
+  const c=clearList(grid,cols,rows);
+  if(!c.length)return null;
+  const[x,y]=c[0];grid[y*cols+x]=-1;order.push([x,y]);left--;
+ }
+ return order;
+}
+function levelSeed(n){return (n*2654435761)>>>0}
+function genLevel(n){const s=levelSpec(n);return genBoard(levelSeed(n),s.cols,s.rows,s.fill)}
+function dailySeed(dateStr){let h=2166136261;for(const ch of dateStr){h^=ch.charCodeAt(0);h=Math.imul(h,16777619)}return h>>>0}
+
+</script>
+<script>
+"use strict";
+const $=id=>document.getElementById(id);
+const IMG="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/arrow-escape/";
+const AU="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/audio/arrow-escape/";
+const THEMES=["candy","ocean","gold","galaxy"];
+const THEME_PRICE={candy:0,ocean:250,gold:600,galaxy:1200};
+let save=null;
+try{save=JSON.parse(localStorage.getItem("arrowEscapeSaveV1"))||null}catch(e){save=null}
+if(!save)save={coins:150,level:1,stars:{},theme:"candy",owned:["candy"],sound:true,
+ dailyDone:{},giftDay:"",streak:0,chests:0,achv:{},stats:{cleared:0,perfect:0,hints:0,daily:0}};
+function persist(){try{localStorage.setItem("arrowEscapeSaveV1",JSON.stringify(save))}catch(e){}}
+const sounds={};let music=null;
+function sfx(n){if(!save.sound)return;try{if(!sounds[n])sounds[n]=new Audio(AU+n+".mp3");
+ sounds[n].currentTime=0;sounds[n].play().catch(()=>{})}catch(e){}}
+function startMusic(){if(!save.sound||music)return;try{music=new Audio(AU+"music.mp3");
+ music.loop=true;music.volume=.32;music.play().catch(()=>{})}catch(e){}}
+function totalStars(){return Object.values(save.stars).reduce((a,b)=>a+b,0)}
+function fmt(s,o){return s.replace(/\{(\w+)\}/g,(m,k)=>o[k]!==undefined?o[k]:m)}
+document.querySelectorAll("[data-t]").forEach(el=>{el.textContent=T[el.dataset.t]||""});
+/* ---------- images ---------- */
+const imgs={};
+function loadImg(name){const i=new Image();i.crossOrigin="anonymous";i.src=IMG+name;imgs[name]=i;return i}
+THEMES.forEach(t=>loadImg("tile-"+t+".png"));
+["icon-star.png","icon-heart.png"].forEach(loadImg);
+for(let i=1;i<=3;i++)loadImg("bg-"+i+".webp");
+for(let i=1;i<=10;i++)loadImg("reveal-"+String(i).padStart(2,"0")+".webp");
+/* ---------- game state ---------- */
+let mode="level",curLevel=1,board=null,grid=null,hearts=3,mistakes=0,left=0,total=0;
+let anims=[],particles=[],shake=null,hintCell=null,hintUntil=0,undoStack=[],playing=false,won=false;
+let revealImg=null,bgImg=null;
+const cv=$("cv"),ctx=cv.getContext("2d");
+let W=0,H=0,cell=0,ox=0,oy=0;
+function resize(){
+ const r=$("boardWrap").getBoundingClientRect(),dpr=Math.min(2,devicePixelRatio||1);
+ W=r.width;H=r.height;cv.width=W*dpr;cv.height=H*dpr;ctx.setTransform(dpr,0,0,dpr,0,0);
+ layout();
+}
+function layout(){
+ if(!board)return;
+ cell=Math.min((W-28)/board.cols,(H-96)/board.rows);
+ ox=(W-cell*board.cols)/2;oy=44+(H-96-cell*board.rows)/2;
+}
+addEventListener("resize",resize);
+function startLevel(n,isDaily){
+ mode=isDaily?"daily":"level";curLevel=n;
+ if(isDaily){const d=new Date();const ds=d.getFullYear()+"-"+(d.getMonth()+1)+"-"+d.getDate();
+  board=genBoard(dailySeed(ds),7,10,.95);revealImg=imgs["reveal-"+String((d.getDate()%10)+1).padStart(2,"0")+".webp"];}
+ else{board=genLevel(n);revealImg=imgs["reveal-"+String(((n-1)%10)+1).padStart(2,"0")+".webp"];}
+ bgImg=imgs["bg-"+(((n-1)%3)+1)+".webp"];
+ grid=Int8Array.from(board.grid);left=total=board.placed;
+ hearts=3;mistakes=0;anims=[];particles=[];shake=null;hintCell=null;undoStack=[];
+ playing=true;won=false;layout();updateHUD();
+ $("menuOv").classList.add("hidden");$("endOv").classList.add("hidden");$("panelOv").classList.add("hidden");
+ banner(mode==="daily"?T.daily:fmt(T.level,{n:n}));
+}
+function banner(txt){const b=$("banner");b.textContent=txt;b.style.opacity=1;
+ clearTimeout(banner._t);banner._t=setTimeout(()=>b.style.opacity=0,1400)}
+function updateHUD(){
+ $("hudLevel").textContent=mode==="daily"?"📅":curLevel;
+ $("hudHearts").textContent=hearts;
+ $("hudStars").textContent=totalStars();
+ $("hudCoins").textContent=save.coins;
+ $("hintCost").textContent=save.coins>=30?"30 🪙":T.free;
+ $("undoCost").textContent=undoStack.length?"15 🪙":"—";
+ $("undoBtn").disabled=!undoStack.length;
+ $("soundBtn").textContent=save.sound?"🔊":"🔇";
+}
+function cellAt(px,py){
+ const x=Math.floor((px-ox)/cell),y=Math.floor((py-oy)/cell);
+ if(x<0||y<0||x>=board.cols||y>=board.rows)return null;
+ return[x,y];
+}
+cv.addEventListener("pointerdown",e=>{
+ if(!playing||won)return;
+ const r=cv.getBoundingClientRect();
+ const c=cellAt(e.clientX-r.left,e.clientY-r.top);if(!c)return;
+ tapCell(c[0],c[1]);
+});
+function tapCell(x,y){
+ const d=grid[y*board.cols+x];if(d<0)return;
+ if(isClear(grid,board.cols,board.rows,x,y)){
+  grid[y*board.cols+x]=-1;left--;undoStack.push([x,y,d]);
+  anims.push({x,y,d,t:0});
+  sfx("slide");setTimeout(()=>sfx("pop"),120);
+  burst(ox+(x+.5)*cell,oy+(y+.5)*cell,7);
+  if(hintCell&&hintCell[0]===x&&hintCell[1]===y)hintCell=null;
+  if(left===0)setTimeout(winLevel,650);
+ }else{
+  mistakes++;hearts--;shake={x,y,t:0};sfx("blocked");
+  if(navigator.vibrate)navigator.vibrate(60);
+  if(hearts<=0)setTimeout(failLevel,450);
+ }
+ updateHUD();
+}
+function burst(px,py,n){
+ for(let i=0;i<n;i++){const a=Math.random()*6.28,v=.6+Math.random()*1.8;
+  particles.push({x:px,y:py,vx:Math.cos(a)*v,vy:Math.sin(a)*v-1,t:0,life:34+Math.random()*22,s:9+Math.random()*11});}
+}
+function winLevel(){
+ if(won)return;won=true;playing=false;
+ const stars=mistakes===0?3:mistakes===1?2:1;
+ const coins=20+stars*10+(mode==="daily"?40:0);
+ save.coins+=coins;save.stats.cleared++;
+ if(stars===3)save.stats.perfect++;
+ if(mode==="level"){
+  if(!save.stars[curLevel]||save.stars[curLevel]<stars)save.stars[curLevel]=stars;
+  if(curLevel>=save.level&&save.level<100)save.level=curLevel+1;
+ }else{
+  const d=new Date(),ds=d.getFullYear()+"-"+(d.getMonth()+1)+"-"+d.getDate();
+  if(!save.dailyDone[ds]){save.dailyDone[ds]=stars;save.stats.daily++;}
+ }
+ persist();sfx("win");confetti();checkAchv();updateHUD();
+ $("endTitle").textContent=mode==="daily"?T.dailyWin:T.levelClear;
+ $("endStars").textContent="★★★".slice(0,stars)+"☆☆☆".slice(0,3-stars);
+ $("endText").textContent=fmt(T.endText,{c:coins,m:mistakes});
+ $("nextBtn").textContent=mode==="daily"?T.menu:fmt(T.next,{n:Math.min(100,curLevel+1)});
+ $("retryBtn").textContent=T.replay;$("endMenuBtn").textContent=T.menu;
+ setTimeout(()=>$("endOv").classList.remove("hidden"),500);
+}
+function failLevel(){
+ if(won)return;playing=false;sfx("lose");
+ $("endTitle").textContent=T.outOfHearts;$("endStars").textContent="💔";
+ $("endText").textContent=T.failText;
+ $("nextBtn").textContent=fmt(T.contHearts,{c:60});
+ $("retryBtn").textContent=T.retry;$("endMenuBtn").textContent=T.menu;
+ $("endOv").classList.remove("hidden");
+}
+$("nextBtn").onclick=()=>{
+ if(!playing&&hearts<=0&&left>0){ /* continue with hearts */
+  if(save.coins>=60){save.coins-=60;hearts=3;playing=true;persist();
+   $("endOv").classList.add("hidden");sfx("unlock");updateHUD();}
+  else banner(T.noCoins);
+  return;
+ }
+ sfx("click");
+ if(mode==="daily")showMenu();else startLevel(Math.min(100,curLevel+1),false);
+};
+$("retryBtn").onclick=()=>{sfx("click");startLevel(curLevel,mode==="daily")};
+$("endMenuBtn").onclick=()=>{sfx("click");showMenu()};
+$("restartBtn").onclick=()=>{if(board){sfx("click");startLevel(curLevel,mode==="daily")}};
+$("hintBtn").onclick=()=>{
+ if(!playing)return;
+ const c=clearList(grid,board.cols,board.rows);if(!c.length)return;
+ if(save.coins>=30)save.coins-=30;
+ hintCell=c[Math.floor(Math.random()*c.length)];hintUntil=performance.now()+2600;
+ save.stats.hints++;persist();sfx("hint");updateHUD();
+};
+$("undoBtn").onclick=()=>{
+ if(!playing||!undoStack.length)return;
+ if(save.coins<15){banner(T.noCoins);return}
+ save.coins-=15;const[x,y,d]=undoStack.pop();
+ grid[y*board.cols+x]=d;left++;persist();sfx("undo");updateHUD();
+};
+function confetti(){
+ const st=$("stage"),cols=["#ffd94d","#22d3ee","#ec4899","#22c55e","#a855f7"];
+ for(let i=0;i<46;i++){const d=document.createElement("div");d.className="confetti";
+  const s=6+Math.random()*8;
+  d.style.cssText=`left:${Math.random()*100}%;width:${s}px;height:${s*1.5}px;background:${cols[i%5]};border-radius:2px;animation-duration:${1.6+Math.random()*1.4}s;animation-delay:${Math.random()*.5}s`;
+  st.appendChild(d);setTimeout(()=>d.remove(),3800);}
+}
+/* ---------- achievements ---------- */
+const ACHV=[
+ ["a1",()=>save.stats.cleared>=1],["a2",()=>Object.keys(save.stars).length>=10],
+ ["a3",()=>Object.keys(save.stars).length>=50],["a4",()=>Object.keys(save.stars).length>=100],
+ ["a5",()=>save.stats.perfect>=10],["a6",()=>save.stats.daily>=1],
+ ["a7",()=>save.streak>=7],["a8",()=>save.owned.length>=4]];
+function checkAchv(){
+ for(const[id,fn]of ACHV)if(!save.achv[id]&&fn()){
+  save.achv[id]=1;save.coins+=50;persist();banner("🏆 "+T[id]);sfx("unlock");}
+}
+/* ---------- panels ---------- */
+function showPanel(title,build){
+ $("panelTitle").textContent=title;const b=$("panelBody");b.innerHTML="";
+ build(b);$("panelOv").classList.remove("hidden");
+}
+$("panelClose").onclick=()=>{sfx("click");$("panelOv").classList.add("hidden")};
+function rowItem(img,title,sub,btnTxt,btnFn,disabled){
+ const d=document.createElement("div");d.className="row-item";
+ d.innerHTML=`<img src="${IMG}${img}" alt=""><div class="grow"><b>${title}</b><small>${sub}</small></div>`;
+ if(btnTxt){const btn=document.createElement("button");btn.className="buy-btn";
+  btn.textContent=btnTxt;btn.disabled=!!disabled;btn.onclick=btnFn;d.appendChild(btn);}
+ return d;
+}
+function levelsPanel(){
+ showPanel(T.levels,b=>{
+  const g=document.createElement("div");g.className="lvl-grid";
+  for(let n=1;n<=100;n++){
+   const btn=document.createElement("button");btn.className="lvl-btn";
+   const locked=n>save.level&&!save.stars[n];
+   if(locked)btn.classList.add("locked");
+   if(n===curLevel&&mode==="level")btn.classList.add("cur");
+   const st=save.stars[n]||0;
+   btn.innerHTML=locked?`🔒<small>&nbsp;</small>`:`${n}<small>${"★".repeat(st)}${"☆".repeat(3-st)}</small>`;
+   btn.onclick=()=>{if(locked){banner(T.locked);return}sfx("click");startLevel(n,false)};
+   g.appendChild(btn);
+  }
+  b.appendChild(g);
+ });
+}
+function themesPanel(){
+ showPanel(T.themes,b=>{
+  const row=document.createElement("div");row.className="pick-row";
+  for(const t of THEMES){
+   const owned=save.owned.includes(t);
+   const d=document.createElement("div");
+   d.className="pick"+(save.theme===t?" sel":"")+(owned?"":" locked");
+   d.innerHTML=`<img src="${IMG}tile-${t}.png" alt="">${T["theme_"+t]}<div class="price">${owned?(save.theme===t?"✓":""):THEME_PRICE[t]+" 🪙"}</div>`;
+   d.onclick=()=>{
+    if(owned){save.theme=t;sfx("click");}
+    else if(save.coins>=THEME_PRICE[t]){save.coins-=THEME_PRICE[t];save.owned.push(t);save.theme=t;sfx("unlock");checkAchv();}
+    else{banner(T.noCoins);return}
+    persist();updateHUD();themesPanel();
+   };
+   row.appendChild(d);
+  }
+  b.appendChild(row);
+ });
+}
+function giftsPanel(){
+ showPanel(T.gifts,b=>{
+  const d=new Date(),ds=d.getFullYear()+"-"+(d.getMonth()+1)+"-"+d.getDate();
+  const claimed=save.giftDay===ds;
+  b.appendChild(rowItem("icon-gift.png",T.dailyGift,fmt(T.streak,{n:save.streak}),
+   claimed?T.comeTomorrow:T.claim,()=>{
+    const y=new Date(Date.now()-864e5),ys=y.getFullYear()+"-"+(y.getMonth()+1)+"-"+y.getDate();
+    save.streak=save.giftDay===ys?save.streak+1:1;
+    save.giftDay=ds;const reward=40+Math.min(6,save.streak-1)*15;
+    save.coins+=reward;persist();sfx("chest");confetti();checkAchv();updateHUD();giftsPanel();
+   },claimed));
+  const avail=Math.floor(Object.keys(save.stars).length/10)-save.chests;
+  b.appendChild(rowItem("icon-chest.png",T.starChest,
+   avail>0?fmt(T.chestReady,{n:avail}):T.chestHint,
+   avail>0?T.claim:null,()=>{
+    save.chests++;save.coins+=200;persist();sfx("chest");confetti();updateHUD();giftsPanel();
+   }));
+  const cal=document.createElement("div");cal.className="cal";
+  const y=d.getFullYear(),m=d.getMonth(),days=new Date(y,m+1,0).getDate();
+  for(let i=1;i<=days;i++){
+   const cell=document.createElement("div");cell.textContent=i;
+   const key=y+"-"+(m+1)+"-"+i;
+   if(save.dailyDone[key])cell.classList.add("done");
+   if(i===d.getDate())cell.classList.add("today");
+   cal.appendChild(cell);
+  }
+  b.appendChild(cal);
+ });
+}
+function achvPanel(){
+ showPanel(T.achv,b=>{
+  for(const[id]of ACHV){
+   const got=!!save.achv[id];
+   b.appendChild(rowItem(got?"icon-trophy.png":"icon-lock.png",T[id],
+    got?T.unlocked:T.lockedAchv,null,null));
+  }
+ });
+}
+function showMenu(){
+ playing=false;
+ $("endOv").classList.add("hidden");$("panelOv").classList.add("hidden");
+ $("menuOv").classList.remove("hidden");
+ $("menuBest").textContent=fmt(T.menuBest,{l:save.level,s:totalStars(),c:save.coins});
+ $("playBtn").textContent="▶ "+fmt(T.cont,{n:save.level});
+ $("dailyBtn").textContent="📅 "+T.daily;
+ $("levelsBtn2").textContent="🧩 "+T.levels;
+ $("themesBtn").textContent="🎨 "+T.themes;
+ $("giftsBtn").textContent="🎁 "+T.gifts;
+ $("achvBtn").textContent="🏆 "+T.achv;
+ updateHUD();
+}
+$("playBtn").onclick=()=>{sfx("click");startMusic();fs();startLevel(save.level,false)};
+$("dailyBtn").onclick=()=>{sfx("click");startMusic();fs();startLevel(1,true)};
+$("levelsBtn").onclick=()=>{sfx("click");levelsPanel()};
+$("levelsBtn2").onclick=()=>{sfx("click");levelsPanel()};
+$("themesBtn").onclick=()=>{sfx("click");themesPanel()};
+$("giftsBtn").onclick=()=>{sfx("click");giftsPanel()};
+$("achvBtn").onclick=()=>{sfx("click");achvPanel()};
+$("menuBtn").onclick=()=>{sfx("click");showMenu()};
+$("soundBtn").onclick=()=>{
+ save.sound=!save.sound;persist();updateHUD();
+ if(save.sound){sfx("click");startMusic()}
+ else if(music){music.pause();music=null}
+};
+function fs(){const st=$("stage");
+ if(st.requestFullscreen&&!document.fullscreenElement)st.requestFullscreen().catch(()=>{});}
+$("fsBtn").onclick=()=>{
+ const st=$("stage");
+ if(document.fullscreenElement)document.exitFullscreen().catch(()=>{});
+ else fs();
+};
+document.addEventListener("fullscreenchange",()=>setTimeout(resize,60));
+/* ---------- rendering ---------- */
+function drawTile(x,y,d,scale,alpha,glow){
+ const img=imgs["tile-"+save.theme+".png"];
+ const px=ox+x*cell,py=oy+y*cell,s=cell*.94*scale;
+ ctx.save();ctx.globalAlpha=alpha;
+ ctx.translate(px+cell/2,py+cell/2);ctx.rotate(d*Math.PI/2);
+ if(glow){ctx.shadowColor="#ffd94d";ctx.shadowBlur=18}
+ if(img&&img.complete&&img.naturalWidth)ctx.drawImage(img,-s/2,-s/2,s,s);
+ else{ctx.fillStyle="#ec4899";ctx.beginPath();ctx.roundRect(-s/2,-s/2,s,s,s*.18);ctx.fill();
+  ctx.fillStyle="#fff";ctx.beginPath();ctx.moveTo(0,-s*.32);ctx.lineTo(s*.2,-s*.02);
+  ctx.lineTo(s*.08,-s*.02);ctx.lineTo(s*.08,s*.3);ctx.lineTo(-s*.08,s*.3);
+  ctx.lineTo(-s*.08,-s*.02);ctx.lineTo(-s*.2,-s*.02);ctx.closePath();ctx.fill();}
+ ctx.restore();
+}
+let lastT=0;
+function frame(t){
+ requestAnimationFrame(frame);
+ const dt=Math.min(50,t-lastT||16);lastT=t;
+ ctx.clearRect(0,0,W,H);
+ if(bgImg&&bgImg.complete&&bgImg.naturalWidth){
+  const sc=Math.max(W/bgImg.naturalWidth,H/bgImg.naturalHeight);
+  ctx.drawImage(bgImg,(W-bgImg.naturalWidth*sc)/2,(H-bgImg.naturalHeight*sc)/2,
+   bgImg.naturalWidth*sc,bgImg.naturalHeight*sc);
+ }else{ctx.fillStyle="#241243";ctx.fillRect(0,0,W,H)}
+ if(!board)return;
+ const bw=cell*board.cols,bh=cell*board.rows;
+ /* progress bar */
+ ctx.fillStyle="rgba(255,255,255,.18)";
+ ctx.beginPath();ctx.roundRect(ox,18,bw,10,5);ctx.fill();
+ ctx.fillStyle="#ffd94d";
+ const done=total?1-left/total:0;
+ if(done>0){ctx.beginPath();ctx.roundRect(ox,18,bw*done,10,5);ctx.fill();}
+ /* reveal picture */
+ ctx.save();
+ ctx.beginPath();ctx.roundRect(ox-4,oy-4,bw+8,bh+8,14);ctx.clip();
+ if(revealImg&&revealImg.complete&&revealImg.naturalWidth){
+  const sc=Math.max(bw/revealImg.naturalWidth,bh/revealImg.naturalHeight);
+  ctx.drawImage(revealImg,ox+(bw-revealImg.naturalWidth*sc)/2,
+   oy+(bh-revealImg.naturalHeight*sc)/2,revealImg.naturalWidth*sc,revealImg.naturalHeight*sc);
+ }else{ctx.fillStyle="#3a2070";ctx.fillRect(ox-4,oy-4,bw+8,bh+8)}
+ /* frosted cover on uncleared cells */
+ for(let y=0;y<board.rows;y++)for(let x=0;x<board.cols;x++){
+  if(grid[y*board.cols+x]>=0){
+   ctx.fillStyle="rgba(30,16,64,.55)";
+   ctx.fillRect(ox+x*cell+1,oy+y*cell+1,cell-2,cell-2);
+  }
+ }
+ ctx.restore();
+ ctx.strokeStyle="rgba(255,255,255,.35)";ctx.lineWidth=2;
+ ctx.beginPath();ctx.roundRect(ox-4,oy-4,bw+8,bh+8,14);ctx.stroke();
+ const now=performance.now();
+ for(let y=0;y<board.rows;y++)for(let x=0;x<board.cols;x++){
+  const d=grid[y*board.cols+x];if(d<0)continue;
+  let scale=1;
+  if(shake&&shake.x===x&&shake.y===y){
+   const k=shake.t/22;
+   ctx.save();ctx.translate(Math.sin(k*28)*(1-k)*5,0);
+   drawTile(x,y,d,1,1,false);ctx.restore();continue;
+  }
+  const glow=hintCell&&hintCell[0]===x&&hintCell[1]===y&&now<hintUntil;
+  if(glow)scale=1+Math.sin(now/110)*.07;
+  drawTile(x,y,d,scale,1,glow);
+ }
+ if(shake){shake.t+=dt/16.7;if(shake.t>22)shake=null}
+ /* sliding-out arrows */
+ anims=anims.filter(a=>a.t<1);
+ for(const a of anims){
+  a.t+=dt/300;const e=a.t*a.t;
+  const dist=(Math.max(board.cols,board.rows)+1)*cell*e;
+  ctx.save();ctx.translate(DIRS[a.d][0]*dist,DIRS[a.d][1]*dist);
+  drawTile(a.x,a.y,a.d,1,1-a.t*.55,false);ctx.restore();
+ }
+ /* sparkle particles */
+ const star=imgs["icon-star.png"];
+ particles=particles.filter(p=>p.t<p.life);
+ for(const p of particles){
+  p.t+=dt/16.7;p.x+=p.vx;p.y+=p.vy;p.vy+=.05;
+  ctx.save();ctx.globalAlpha=1-p.t/p.life;
+  if(star&&star.complete&&star.naturalWidth)
+   ctx.drawImage(star,p.x-p.s/2,p.y-p.s/2,p.s,p.s);
+  ctx.restore();
+ }
+}
+resize();showMenu();startLevel(save.level,false);playing=false;
+$("menuOv").classList.remove("hidden");
+requestAnimationFrame(frame);
+setTimeout(()=>{const sp=$("splash");if(sp){sp.style.transition="opacity .4s";sp.style.opacity=0;
+ setTimeout(()=>sp.remove(),420)}sfx("splash")},1700);
+$("splash").addEventListener("click",()=>{const sp=$("splash");if(sp)sp.remove();startMusic()});
+</script>
+<script src="../../../assets/js/portal.js?v=3"></script>
+
+</body>
+</html>
