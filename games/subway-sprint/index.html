@@ -428,6 +428,7 @@ function dateKey(d){return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2
 /*CORE-END*/
 </script>
 <script src="../../assets/js/three.min.js"></script>
+<script src="../../assets/js/GLTFLoader.js"></script>
 <script src="../../assets/js/runner-character.js"></script>
 <script>
 const $=id=>document.getElementById(id);
@@ -1290,17 +1291,70 @@ class View3D{
     g.userData={sideMat,frontMat,warn};
     return g;
   }
+  loadModel(idx){
+    if(!this.models)this.models={};
+    if(this.models[idx]!==undefined)return;
+    this.models[idx]=null; // loading
+    const loader=new THREE.GLTFLoader();
+    loader.load('../../assets/models/subway-sprint/runner-'+(idx+1)+'.glb',gltf=>{
+      const holder=new THREE.Group(); // lean/squash/flip applied here
+      const model=gltf.scene;
+      // Kenney Mini Characters (CC0): face +Z, 0.72 units tall. Travel is
+      // -Z, so rotate PI to show the back to the chase camera; scale to
+      // ~1.5 units to match the previous character's framing.
+      model.rotation.y=Math.PI;
+      model.scale.setScalar(2.05);
+      model.traverse(o=>{if(o.isMesh){o.frustumCulled=false;
+        if(o.material){o.material=o.material.clone();
+          // matte finish: kill the plastic-doll shine the owner flagged
+          if('roughness' in o.material)o.material.roughness=0.95;
+          if('metalness' in o.material)o.material.metalness=0;}}});
+      holder.add(model);
+      holder.visible=false;
+      this.char.root.add(holder);
+      const mixer=new THREE.AnimationMixer(model);
+      const actions={};
+      for(const clip of gltf.animations)actions[clip.name]=mixer.clipAction(clip);
+      this.models[idx]={holder,model,mixer,actions,current:null,flipT:1};
+      if(this.char.idx===idx)this.showModel(idx);
+      // preload the remaining runners in the background for instant swaps
+      for(let i=0;i<6;i++)if(this.models[i]===undefined)
+        setTimeout(()=>this.loadModel(i),600*(i+1));
+    },undefined,()=>{this.models[idx]=false;}); // error: keep procedural fallback
+  }
+  showModel(idx){
+    for(let i=0;i<6;i++){const m=this.models&&this.models[i];
+      if(m&&m.holder)m.holder.visible=(i===idx);}
+    const m=this.models&&this.models[idx];
+    if(m&&m.holder)this.runner.group.visible=false;
+  }
+  setClip(m,name,loop,timeScale){
+    const next=m.actions[name];if(!next)return;
+    next.timeScale=timeScale||1;
+    if(m.current===next)return;
+    next.reset();
+    next.setLoop(loop?THREE.LoopRepeat:THREE.LoopOnce,loop?Infinity:1);
+    next.clampWhenFinished=!loop;
+    next.fadeIn(0.12);next.play();
+    if(m.current)m.current.fadeOut(0.12);
+    m.current=next;
+  }
   buildCharacter(idx){
-    if(this.runner){ // one character instance; outfits swap in place
+    if(this.runner){ // swap character: real model if loaded, else outfit
       this.runner.setOutfit(OUTFITS[idx]);
       this.char.idx=idx;
       this.char.tail.visible=(idx===5);
+      const m=this.models&&this.models[idx];
+      if(m&&m.holder)this.showModel(idx);
+      else{this.runner.group.visible=true;
+        for(let i=0;i<6;i++){const mm=this.models&&this.models[i];
+          if(mm&&mm.holder)mm.holder.visible=false;}
+        this.loadModel(idx);}
       return;
     }
     const root=new THREE.Group();
-    // ChatGPT-generated articulated character (assets/js/runner-character.js).
-    // It faces +Z locally; our travel is -Z, so rotate PI to show the
-    // backpack/hood/cap to the chase camera. Roll flip matches gameplay 0.62s.
+    // Procedural character (assets/js/runner-character.js) stays as the
+    // instant fallback until the real GLB model loads, then it swaps out.
     this.runner=createRunnerCharacter({outfit:OUTFITS[idx],rollDuration:0.62});
     this.runner.group.rotation.y=Math.PI;
     this.runner.group.scale.setScalar(1.07);
@@ -1333,6 +1387,7 @@ class View3D{
     this.scene.add(root);
     this.stepT=0;this.stepSide=0;
     this.char={root,jet,bubble,ring,tail,idx};
+    this.loadModel(idx);
   }
   setTheme(idx){this.themeFrom=JSON.parse(JSON.stringify(this.themeCur));this.themeTo=THEMES3[idx];this.themeT=0;}
   onRunStart(){this.setTheme(themeIdx);this.themeT=1;this.applyTheme(THEMES3[themeIdx]);this.buildCharacter(save.char);}
@@ -1651,15 +1706,45 @@ class View3D{
     const ankleS=pow.sneakers>0?1.35:1;
     for(const leg of this.runner.joints.legs)leg.ankle.scale.setScalar(ankleS);
     if(ch.tail.visible)ch.tail.rotation.z=Math.sin(t*6)*0.35;
-    // laneLean is character-local X; the character is rotated PI, so world
-    // lane velocity flips sign in local space.
-    this.runner.update(state==='paused'?0:rawDt,{
-      mode:mode,
-      speed:speedIn,
-      laneLean:THREE.MathUtils.clamp(-laneVel*0.55,-1,1),
-      verticalVelocity:vy,
-      grounded:grounded
-    });
+    const m=this.models&&this.models[ch.idx];
+    if(m&&m.holder&&m.holder.visible){
+      // Real GLB character: AnimationMixer state machine.
+      const dt=state==='paused'?0:rawDt;
+      if(mode==='crash')this.setClip(m,'die',false,1.15);
+      else if(mode==='jetpack')this.setClip(m,'fall',true,0.7);
+      else if(mode==='roll')this.setClip(m,'crouch',true,1);
+      else if(mode==='jump')this.setClip(m,vy>0.5?'jump':'fall',true,1);
+      else if(mode==='run')this.setClip(m,'sprint',true,
+        state==='running'?1.35+Math.max(0,speed-13.5)*0.045:1.25);
+      else this.setClip(m,'idle',true,1);
+      m.mixer.update(dt);
+      // roll flip on the holder, matched to the 0.62s gameplay window
+      if(mode==='roll'&&state==='running'){
+        if(m.flipT>=1)m.flipT=0;
+        m.flipT=Math.min(1,m.flipT+dt/0.62);
+        const e=m.flipT*m.flipT*(3-2*m.flipT);
+        m.holder.rotation.x=-Math.PI*2*e;
+        m.holder.position.y=Math.sin(Math.PI*m.flipT)*0.55;
+      }else{m.flipT=1;m.holder.rotation.x=mode==='jetpack'?-0.28:0;
+        m.holder.position.y=0;}
+      // landing squash on the holder
+      if(grounded&&!this.wasGrounded&&state==='running')this.squashT=0.16;
+      this.wasGrounded=grounded;
+      if(this.squashT>0){this.squashT-=dt;
+        const s=Math.max(0,this.squashT/0.16);
+        m.holder.scale.set(1+0.16*s,1-0.2*s,1+0.16*s);}
+      else m.holder.scale.set(1,1,1);
+    }else{
+      // laneLean is character-local X; the character is rotated PI, so world
+      // lane velocity flips sign in local space.
+      this.runner.update(state==='paused'?0:rawDt,{
+        mode:mode,
+        speed:speedIn,
+        laneLean:THREE.MathUtils.clamp(-laneVel*0.55,-1,1),
+        verticalVelocity:vy,
+        grounded:grounded
+      });
+    }
   }
 }
 
