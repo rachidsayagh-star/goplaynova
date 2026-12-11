@@ -19,12 +19,12 @@
 <meta property="og:title" content="Fashion Studio — Free Dress Up Game for Girls Online | GoPlayNova">
 <meta property="og:description" content="Play Fashion Studio free online: dress up the model with 42 outfits, hairstyles, makeup and accessories, match 12 fashion themes and shine on the runway. No download!">
 <meta property="og:url" content="https://rachidsayagh-star.github.io/goplaynova/games/fashion-studio/">
-<meta property="og:image" content="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/fashion-studio/thumbnail.webp">
+<meta property="og:image" content="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/fashion-studio-v4/thumbnail.webp">
 <meta property="og:locale" content="en_US">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Fashion Studio — Free Dress Up Game for Girls Online | GoPlayNova">
 <meta name="twitter:description" content="Play Fashion Studio free online: dress up the model with 42 outfits, hairstyles, makeup and accessories, match 12 fashion themes and shine on the runway. No download!">
-<meta name="twitter:image" content="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/fashion-studio/thumbnail.webp">
+<meta name="twitter:image" content="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/fashion-studio-v4/thumbnail.webp">
 <meta name="theme-color" content="#0b1026">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -32,7 +32,7 @@
 <link rel="manifest" href="../../manifest.json">
 <link rel="apple-touch-icon" href="../../assets/images/ui/logo.png">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"VideoGame","name":"Fashion Studio","url":"https://rachidsayagh-star.github.io/goplaynova/games/fashion-studio/","image":"https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/fashion-studio/thumbnail.webp","description":"Play Fashion Studio free online: dress up the model with 42 outfits, hairstyles, makeup and accessories, match 12 fashion themes and shine on the runway. No download!","genre":["Dress Up","Fashion","Girls"],"gamePlatform":["Web browser","Mobile","Desktop"],"applicationCategory":"Game","operatingSystem":"Any (HTML5)","inLanguage":["en"],"isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"GoPlayNova"}}
+{"@context":"https://schema.org","@type":"VideoGame","name":"Fashion Studio","url":"https://rachidsayagh-star.github.io/goplaynova/games/fashion-studio/","image":"https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/fashion-studio-v4/thumbnail.webp","description":"Play Fashion Studio free online: dress up the model with 42 outfits, hairstyles, makeup and accessories, match 12 fashion themes and shine on the runway. No download!","genre":["Dress Up","Fashion","Girls"],"gamePlatform":["Web browser","Mobile","Desktop"],"applicationCategory":"Game","operatingSystem":"Any (HTML5)","inLanguage":["en"],"isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"GoPlayNova"}}
 </script>
 <link rel="icon" href="../../assets/images/ui/favicon.png">
 <script>(function(){try{if(localStorage.getItem('gpn-theme')==='light'){document.documentElement.setAttribute('data-theme','light');var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute('content','#f3f5ff');}}catch(e){}})();</script>
@@ -52,9 +52,9 @@
 .board{position:relative;flex:1;aspect-ratio:540/900;overflow:hidden;background:#2a1440}
 #bgImg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 #dollZone{position:absolute;inset:0 0 41% 0;display:flex;align-items:flex-end;justify-content:center;overflow:hidden}
-#doll{position:relative;height:94%;margin-bottom:2.5%;aspect-ratio:286/840}
-#doll img{position:absolute;left:50%;transform:translateX(-50%);pointer-events:none;user-select:none;-webkit-user-drag:none}
-#doll .base{top:0;height:100%}
+#doll{position:relative;height:94%;margin-bottom:2.5%;aspect-ratio:1/2}
+#doll img{position:absolute;pointer-events:none;user-select:none;-webkit-user-drag:none}
+#doll .base{left:0;top:0;width:100%;height:100%}
 #wardrobe{position:absolute;inset:auto 0 0 0;height:41%;background:rgba(13,10,38,.94);border-top:2px solid #ec4899;display:flex;flex-direction:column;z-index:3}
 #tabs{display:flex;gap:5px;padding:7px 8px 5px;overflow-x:auto;scrollbar-width:none}
 #tabs::-webkit-scrollbar{display:none}
@@ -106,9 +106,9 @@
 #runway{position:absolute;inset:0;z-index:7;display:none;overflow:hidden;background:#160a2e}
 #runway.show{display:block}
 #runwayBg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-#runwayDoll{position:absolute;bottom:4%;left:50%;height:82%;aspect-ratio:286/840;transform:translateX(-50%)}
-#runwayDoll img{position:absolute;left:50%;transform:translateX(-50%);pointer-events:none}
-#runwayDoll .base{top:0;height:100%}
+#runwayDoll{position:absolute;bottom:4%;left:50%;height:82%;aspect-ratio:1/2;transform:translateX(-50%)}
+#runwayDoll img{position:absolute;pointer-events:none}
+#runwayDoll .base{left:0;top:0;width:100%;height:100%}
 #runway.walk #runwayDoll{animation:walk 2.6s ease both}
 @keyframes walk{0%{transform:translateX(-50%) scale(.55) translateY(-16%);opacity:.4}55%{transform:translateX(-50%) scale(1) translateY(0);opacity:1}70%{transform:translateX(-50%) scale(1.02) rotate(-1.2deg)}85%{transform:translateX(-50%) scale(1.02) rotate(1.2deg)}100%{transform:translateX(-50%) scale(1)}}
 .flash{position:absolute;width:90px;height:90px;pointer-events:none;animation:flashA .45s ease-out both;z-index:8}
@@ -155,7 +155,7 @@
       </div>
       <div id="runway"><img id="runwayBg" alt=""><div id="runwayDoll"></div></div>
       <div class="overlay hidden" id="menuOv">
-        <img class="menu-art" src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/fashion-studio/thumbnail.webp" alt="Fashion Studio">
+        <img class="menu-art" src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/fashion-studio-v4/thumbnail.webp" alt="Fashion Studio">
         <h2>Fashion Studio</h2>
         <p id="menuSub"></p>
         <button class="big-btn" id="themesBtn"></button>
@@ -201,7 +201,7 @@
         </div>
       </div>
       <div id="splash">
-        <img class="art" src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/fashion-studio/thumbnail.webp" alt="">
+        <img class="art" src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/fashion-studio-v4/thumbnail.webp" alt="">
         <div class="shade"></div>
         <div class="splash-in">
           <div class="brand"><img src="../../assets/images/ui/logo.png" alt="">GoPlayNova</div>
@@ -217,6 +217,13 @@
     <h2>How to play Fashion Studio</h2>
     <p>Choose one of 12 fashion challenge themes such as Red Carpet, Beach Party, Winter Gala, Disco Night or Princess Ball. Dress the model with pieces that match the theme, then press <strong>Runway Show</strong>: camera flashes, applause and a star rating with coins. Earn coins to unlock every outfit, complete the Daily Look, open star chests and collect achievements. In Free Style mode there are no rules — create any look you love and save a photo of it.</p>
     <p>Fashion Studio is 100% free with no download and no sign-up, and your wardrobe and progress are saved in your browser. It plays beautifully on phones, tablets and desktop.</p>
+    <!--gpn-below-->
+    <div class="details-card"><h2>Game details</h2><h3>What is Fashion Studio?</h3><p>Dress the model with 42 outfits, match 12 fashion themes and shine on the runway.</p><h3>Can I play Fashion Studio on mobile?</h3><p>Yes — Fashion Studio is designed for phones with touch controls and a fullscreen play mode, and it also works on tablet and desktop.</p><h3>Is Fashion Studio free?</h3><p>Yes, Fashion Studio is completely free: no download, no sign-up, no account. Your progress is saved in your browser.</p><h3>Can I play Fashion Studio in fullscreen?</h3><p>Yes. Press Play and the game opens in fullscreen for an app-like experience; use the back button in the game to return here.</p></div>
+    <h2 class="tags-h">Tags</h2>
+    <div class="chips"><a class="chip" href="../../categories/girls/">Girls</a><span class="chip static">Dress Up</span><span class="chip static">Fashion</span><span class="chip static">12 themes</span></div>
+    <div class="tabs" role="tablist"><button class="tab-btn active" type="button" role="tab" data-tab="related" aria-selected="true">Related</button><button class="tab-btn" type="button" role="tab" data-tab="popular" aria-selected="false">Popular</button><button class="tab-btn" type="button" role="tab" data-tab="new" aria-selected="false">New games</button></div>
+    <div class="tab-panel" data-panel="related"><div class="grid"><article class="card" data-tags="cooking restaurant 40 days"><a class="thumb" href="../burger-empire/"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/burger-empire/thumbnail.webp" alt="Burger Empire — Cook burgers, fries and shakes, serve the rush across 40 days and upgrade your kitchen." width="1280" height="720" loading="lazy"><span class="ribbon">NEW</span></a><div class="card-body"><h3><a href="../burger-empire/">Burger Empire</a></h3><span class="stars" aria-hidden="true">★★★★★</span><p>Cook burgers, fries and shakes, serve the rush across 40 days and upgrade your kitchen.</p><span class="cat-tag">Arcade</span></div></article><article class="card" data-tags="match-3 jewels 100 levels"><a class="thumb" href="../jewel-quest/"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/jewel-quest/thumbnail.webp" alt="Jewel Quest — Swap sparkling gems and forge color bombs across 100 temple levels." width="1280" height="720" loading="lazy"></a><div class="card-body"><h3><a href="../jewel-quest/">Jewel Quest</a></h3><span class="stars" aria-hidden="true">★★★★★</span><p>Swap sparkling gems and forge color bombs across 100 temple levels.</p><span class="cat-tag">Match-3</span></div></article><article class="card" data-tags="runner 3d trains"><a class="thumb" href="../subway-sprint/"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/subway-sprint/thumb-v2.webp" alt="Subway Sprint — Dodge trains, jump barriers and grab coins in real-time 3D." width="1280" height="720" loading="lazy"><span class="ribbon">NEW</span></a><div class="card-body"><h3><a href="../subway-sprint/">Subway Sprint</a></h3><span class="stars" aria-hidden="true">★★★★★</span><p>Dodge trains, jump barriers and grab coins in real-time 3D.</p><span class="cat-tag">Arcade</span></div></article><article class="card" data-tags="bubble shooter 120 levels"><a class="thumb" href="../bubble-pop-kingdom/"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/bubble-pop-kingdom/thumbnail.webp" alt="Bubble Pop Kingdom — Aim, shoot and pop matching bubbles across 120 colorful levels." width="1280" height="720" loading="lazy"></a><div class="card-body"><h3><a href="../bubble-pop-kingdom/">Bubble Pop Kingdom</a></h3><span class="stars" aria-hidden="true">★★★★★</span><p>Aim, shoot and pop matching bubbles across 120 colorful levels.</p><span class="cat-tag">Puzzle</span></div></article><article class="card" data-tags="idle clicker tycoon offline earnings"><a class="thumb" href="../capybara-tycoon/"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/capybara-tycoon/thumbnail.webp" alt="Capybara Tycoon — Tap the capybara, build its city and earn melons even while away." width="1280" height="720" loading="lazy"><span class="ribbon">NEW</span></a><div class="card-body"><h3><a href="../capybara-tycoon/">Capybara Tycoon</a></h3><span class="stars" aria-hidden="true">★★★★★</span><p>Tap the capybara, build its city and earn melons even while away.</p><span class="cat-tag">Arcade</span></div></article><article class="card" data-tags=".io snake arena bots"><a class="thumb" href="../snake-arena/"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/snake-arena/thumbnail.webp" alt="Snake Arena — Eat glowing orbs, grow huge and trap rival snakes in the arena." width="1280" height="720" loading="lazy"><span class="ribbon">NEW</span></a><div class="card-body"><h3><a href="../snake-arena/">Snake Arena</a></h3><span class="stars" aria-hidden="true">★★★★☆</span><p>Eat glowing orbs, grow huge and trap rival snakes in the arena.</p><span class="cat-tag">Arcade</span></div></article></div></div><div class="tab-panel" data-panel="popular" hidden><div class="grid"><article class="card" data-tags="match-3 jewels 100 levels"><a class="thumb" href="../jewel-quest/"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/jewel-quest/thumbnail.webp" alt="Jewel Quest — Swap sparkling gems and forge color bombs across 100 temple levels." width="1280" height="720" loading="lazy"></a><div class="card-body"><h3><a href="../jewel-quest/">Jewel Quest</a></h3><span class="stars" aria-hidden="true">★★★★★</span><p>Swap sparkling gems and forge color bombs across 100 temple levels.</p><span class="cat-tag">Match-3</span></div></article><article class="card" data-tags="runner 3d trains"><a class="thumb" href="../subway-sprint/"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/subway-sprint/thumb-v2.webp" alt="Subway Sprint — Dodge trains, jump barriers and grab coins in real-time 3D." width="1280" height="720" loading="lazy"><span class="ribbon">NEW</span></a><div class="card-body"><h3><a href="../subway-sprint/">Subway Sprint</a></h3><span class="stars" aria-hidden="true">★★★★★</span><p>Dodge trains, jump barriers and grab coins in real-time 3D.</p><span class="cat-tag">Arcade</span></div></article><article class="card" data-tags="bubble shooter 120 levels"><a class="thumb" href="../bubble-pop-kingdom/"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/bubble-pop-kingdom/thumbnail.webp" alt="Bubble Pop Kingdom — Aim, shoot and pop matching bubbles across 120 colorful levels." width="1280" height="720" loading="lazy"></a><div class="card-body"><h3><a href="../bubble-pop-kingdom/">Bubble Pop Kingdom</a></h3><span class="stars" aria-hidden="true">★★★★★</span><p>Aim, shoot and pop matching bubbles across 120 colorful levels.</p><span class="cat-tag">Puzzle</span></div></article><article class="card" data-tags="mahjong connect tiles 90 levels"><a class="thumb" href="../mahjong-garden/"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/mahjong-garden/thumbnail.webp" alt="Mahjong Garden — Link matching tiles with two turns or less across 90 garden levels." width="1280" height="720" loading="lazy"></a><div class="card-body"><h3><a href="../mahjong-garden/">Mahjong Garden</a></h3><span class="stars" aria-hidden="true">★★★★★</span><p>Link matching tiles with two turns or less across 90 garden levels.</p><span class="cat-tag">Mahjong</span></div></article><article class="card" data-tags="solitaire klondike daily challenge"><a class="thumb" href="../solitaire-royal/"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/solitaire-royal/thumbnail.webp" alt="Solitaire Royal — Classic Klondike solitaire with royal art, daily challenge and hints." width="1280" height="720" loading="lazy"></a><div class="card-body"><h3><a href="../solitaire-royal/">Solitaire Royal</a></h3><span class="stars" aria-hidden="true">★★★★★</span><p>Classic Klondike solitaire with royal art, daily challenge and hints.</p><span class="cat-tag">Cards</span></div></article><article class="card" data-tags=".io snake arena bots"><a class="thumb" href="../snake-arena/"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/snake-arena/thumbnail.webp" alt="Snake Arena — Eat glowing orbs, grow huge and trap rival snakes in the arena." width="1280" height="720" loading="lazy"><span class="ribbon">NEW</span></a><div class="card-body"><h3><a href="../snake-arena/">Snake Arena</a></h3><span class="stars" aria-hidden="true">★★★★☆</span><p>Eat glowing orbs, grow huge and trap rival snakes in the arena.</p><span class="cat-tag">Arcade</span></div></article></div></div><div class="tab-panel" data-panel="new" hidden><div class="grid"><article class="card" data-tags="cooking restaurant 40 days"><a class="thumb" href="../burger-empire/"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/burger-empire/thumbnail.webp" alt="Burger Empire — Cook burgers, fries and shakes, serve the rush across 40 days and upgrade your kitchen." width="1280" height="720" loading="lazy"><span class="ribbon">NEW</span></a><div class="card-body"><h3><a href="../burger-empire/">Burger Empire</a></h3><span class="stars" aria-hidden="true">★★★★★</span><p>Cook burgers, fries and shakes, serve the rush across 40 days and upgrade your kitchen.</p><span class="cat-tag">Arcade</span></div></article><article class="card" data-tags="survivors arena shooter auto-fire"><a class="thumb" href="../monster-survivors/"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/monster-survivors/thumbnail.webp" alt="Monster Survivors — Steer your hero, auto-shoot monster hordes, collect XP gems and evolve 5 weapons — survive 10 minutes!" width="1280" height="720" loading="lazy"><span class="ribbon">NEW</span></a><div class="card-body"><h3><a href="../monster-survivors/">Monster Survivors</a></h3><span class="stars" aria-hidden="true">★★★★★</span><p>Steer your hero, auto-shoot monster hordes, collect XP gems and evolve 5 weapons — survive 10 minutes!</p><span class="cat-tag">Arcade</span></div></article><article class="card" data-tags="tower defense strategy 30 levels"><a class="thumb" href="../tower-defense-kingdom/"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/tower-defense-kingdom/thumbnail.webp" alt="Tower Defense Kingdom — Build 5 tower types, stop goblin hordes and bosses, and defend your castle across 30 levels." width="1280" height="720" loading="lazy"><span class="ribbon">NEW</span></a><div class="card-body"><h3><a href="../tower-defense-kingdom/">Tower Defense Kingdom</a></h3><span class="stars" aria-hidden="true">★★★★★</span><p>Build 5 tower types, stop goblin hordes and bosses, and defend your castle across 30 levels.</p><span class="cat-tag">Strategy</span></div></article><article class="card" data-tags="hidden object seek &amp; find 36 levels"><a class="thumb" href="../hidden-treasure/"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/hidden-treasure/thumbnail.webp" alt="Hidden Treasure — Search 6 magical scenes and find every hidden treasure across 36 levels." width="1280" height="720" loading="lazy"><span class="ribbon">NEW</span></a><div class="card-body"><h3><a href="../hidden-treasure/">Hidden Treasure</a></h3><span class="stars" aria-hidden="true">★★★★★</span><p>Search 6 magical scenes and find every hidden treasure across 36 levels.</p><span class="cat-tag">Hidden Object</span></div></article><article class="card" data-tags="parking driving 60 levels"><a class="thumb" href="../parking-master/"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/parking-master/thumbnail.webp" alt="Parking Master — Steer, brake and slide into the glowing spot across 60 parking levels." width="1280" height="720" loading="lazy"><span class="ribbon">NEW</span></a><div class="card-body"><h3><a href="../parking-master/">Parking Master</a></h3><span class="stars" aria-hidden="true">★★★★★</span><p>Steer, brake and slide into the glowing spot across 60 parking levels.</p><span class="cat-tag">Racing</span></div></article><article class="card" data-tags="basketball 1v1 duel 60 stages"><a class="thumb" href="../basketball-duel/"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/basketball-duel/thumbnail.webp" alt="Basketball Duel — Swipe to shoot, clear 60 stages and beat the rival in 1v1 AI duels." width="1280" height="720" loading="lazy"><span class="ribbon">NEW</span></a><div class="card-body"><h3><a href="../basketball-duel/">Basketball Duel</a></h3><span class="stars" aria-hidden="true">★★★★★</span><p>Swipe to shoot, clear 60 stages and beat the rival in 1v1 AI duels.</p><span class="cat-tag">Sports</span></div></article></div></div>
+    <!--/gpn-below-->
   </section>
 </div>
 <script>
@@ -224,7 +231,7 @@
 const $=id=>document.getElementById(id);
 const LANG=document.documentElement.lang||"en";
 const LI={en:0,ar:1,fr:2,es:3,pt:4}[LANG]??0;
-const MB="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/fashion-studio-v3/";
+const MB="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/fashion-studio-v4/";
 const AB="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/audio/fashion-studio/";
 const I18N={
 en:{tap:"Tap to play",sub:"Dress the model, match the theme and shine on the runway!",themes:"👗 Fashion Challenges",free:"✨ Free Style",daily:"📅 Daily Look",gifts:"🎁 Daily Gift",ach:"🏆 Achievements",how:"❓ How to Play",back:"Back",themesT:"Choose a Theme",runway:"✨ Runway Show!",freeStyle:"Free Style",dailyLook:"Daily Look",collection:"Wardrobe collection",giftT:"Daily Gift",giftSub:"Come back every day to grow your streak and earn more coins!",claim:"Claim",claimed:"Claimed today ✓",streak:"day streak",achT:"Achievements",howT:"How to Play",howX:"Pick a fashion challenge theme, then dress the model with hairstyles, makeup, tops, bottoms, dresses, shoes and accessories that match the theme. Press Runway Show to walk the catwalk — the judges score your look with stars and coins. Earn coins to unlock all 42 wardrobe pieces, complete the Daily Look every day, collect star chests and achievements. In Free Style there are no rules: create any look and save a photo!",score:"Style score",again:"Style Again",menu:"Menu",judge3:["Absolutely stunning! The crowd goes wild!","A perfect look — pure runway magic!","Flawless! You are a true fashion star!"],judge2:["Lovely look! Almost perfect.","Great style! The judges smile.","Chic and charming — well done!"],judge1:["Nice try! A few pieces clash with the theme.","Sweet look, but the theme needs more matching pieces.","Good start — try pieces that fit the theme better."],judge0:["Hmm… this look misses the theme. Try again!","The judges are confused. Match the theme!","Bold, but not on theme. Restyle and retry!"],chest:"Star chest opened!",notEnough:"Not enough coins yet — play challenges to earn more!",bought:"Unlocked!",dailyDone:"Daily Look complete! Bonus coins!",tabs:{hair:"Hair",makeup:"Makeup",top:"Tops",bottom:"Bottoms",dress:"Dresses",shoes:"Shoes",acc:"Extras"},achNames:["First Runway Show","Earn 3 stars in a challenge","Earn 12 stars total","Earn 24 stars total","Earn 36 stars (perfect stylist!)","Own 20 wardrobe pieces","Own all 42 wardrobe pieces","Complete 5 Daily Looks"]},
@@ -251,48 +258,48 @@ const THEMES=[
 ];
 // items: id, slot, img, price, themes[], anchor[cx,top,wfrac], z, names
 const ITEMS=[
-["hair-blonde","hair","hair-blonde.png",0,["redcarpet","princess","wedding","picnic"],[0.5,-0.03,0.85],6,["Blonde Waves","تموجات شقراء","Ondulations Blondes","Ondas Rubias","Ondas Loiras"]],
-["hair-ponytail","hair","hair-ponytail.png",0,["sporty","school","beach","office"],[0.59,-0.055,0.76],6,["Ponytail","ذيل الحصان","Queue de Cheval","Coleta","Rabo de Cavalo"]],
-["hair-bob","hair","hair-bob.png",120,["office","redcarpet","disco","school"],[0.5,-0.01,0.62],6,["Black Bob","بوب أسود","Carré Noir","Bob Negro","Bob Preto"]],
-["hair-pink","hair","hair-pink.png",180,["disco","halloween","picnic","beach"],[0.5,-0.02,0.74],6,["Pink Twin-Tails","ضفيرتان ورديتان","Couettes Roses","Coletas Rosas","Maria-Chiquinha Rosa"]],
-["hair-red","hair","hair-red.png",220,["halloween","rock","disco","redcarpet"],[0.5,-0.012,0.72],6,["Red Curls","تجعيدات حمراء","Boucles Rouges","Rizos Rojos","Cachos Vermelhos"]],
-["hair-purple","hair","hair-purple.png",260,["disco","halloween","rock","gala"],[0.5,-0.02,0.66],6,["Purple Straight","بنفسجي مستقيم","Violet Lisse","Liso Morado","Liso Roxo"]],
-["makeup-pink","makeup","makeup-pink.png",0,["picnic","princess","beach","school"],[0.5,0.118,0.3],5,["Pink Glow","توهج وردي","Éclat Rose","Brillo Rosa","Brilho Rosa"]],
-["makeup-red","makeup","makeup-red.png",100,["redcarpet","gala","disco","wedding"],[0.5,0.118,0.3],5,["Red Glam","أحمر فاخر","Rouge Glamour","Rojo Glamour","Vermelho Glamour"]],
-["makeup-purple","makeup","makeup-purple.png",160,["disco","halloween","rock","gala"],[0.5,0.118,0.3],5,["Purple Dream","حلم بنفسجي","Rêve Violet","Sueño Morado","Sonho Roxo"]],
-["makeup-peach","makeup","makeup-peach.png",0,["office","school","picnic","sporty"],[0.5,0.118,0.3],5,["Peach Natural","خوخي طبيعي","Pêche Naturelle","Melocotón Natural","Pêssego Natural"]],
-["top-tee","top","top-tee.png",0,["sporty","school","beach","picnic"],[0.5,0.205,0.86],4,["Star Tee","تيشيرت النجمة","T-shirt Étoile","Camiseta Estrella","Camiseta Estrela"]],
-["top-sailor","top","top-sailor.png",0,["beach","school","picnic","sporty"],[0.5,0.205,0.88],4,["Sailor Top","بلوزة بحرية","Haut Marin","Blusa Marinera","Blusa Marinheira"]],
-["top-denim","top","top-denim.png",150,["school","rock","picnic","sporty"],[0.5,0.19,0.96],4,["Denim Jacket","سترة جينز","Veste en Jean","Chaqueta Vaquera","Jaqueta Jeans"]],
-["top-floral","top","top-floral.png",140,["picnic","beach","wedding","school"],[0.5,0.2,0.88],4,["Floral Blouse","بلوزة مزهرة","Blouse Fleurie","Blusa Floral","Blusa Floral"]],
-["top-leather","top","top-leather.png",240,["rock","disco","halloween","office"],[0.5,0.19,0.97],4,["Leather Jacket","سترة جلدية","Veste en Cuir","Chaqueta de Cuero","Jaqueta de Couro"]],
-["top-sweater","top","top-sweater.png",130,["gala","school","office","picnic"],[0.5,0.2,0.92],4,["Yellow Sweater","كنزة صفراء","Pull Jaune","Suéter Amarillo","Suéter Amarelo"]],
-["bottom-jeans","bottom","bottom-jeans.png",0,["school","sporty","rock","office"],[0.5,0.415,0.66],3,["Blue Jeans","جينز أزرق","Jean Bleu","Vaqueros Azules","Jeans Azul"]],
-["bottom-skirt","bottom","bottom-skirt.png",0,["picnic","beach","school","disco"],[0.5,0.4,0.92],3,["Coral Skirt","تنورة مرجانية","Jupe Corail","Falda Coral","Saia Coral"]],
-["bottom-leggings","bottom","bottom-leggings.png",110,["sporty","rock","office","disco"],[0.5,0.415,0.64],3,["Black Leggings","ليغينغ أسود","Legging Noir","Leggings Negros","Legging Preta"]],
-["bottom-shorts","bottom","bottom-shorts.png",100,["beach","sporty","picnic","school"],[0.5,0.415,0.74],3,["White Shorts","شورت أبيض","Short Blanc","Shorts Blancos","Shorts Branco"]],
-["bottom-plaid","bottom","bottom-plaid.png",150,["school","gala","office","picnic"],[0.5,0.4,0.9],3,["Plaid Skirt","تنورة مخططة","Jupe Écossaise","Falda Escocesa","Saia Xadrez"]],
-["bottom-gold","bottom","bottom-gold.png",280,["disco","redcarpet","gala","rock"],[0.5,0.415,0.66],3,["Gold Pants","بنطال ذهبي","Pantalon Doré","Pantalón Dorado","Calça Dourada"]],
-["dress-red","dress","dress-red.png",320,["redcarpet","gala","wedding","disco"],[0.5,0.21,1.26],3,["Red Gown","فستان أحمر","Robe Rouge","Vestido Rojo","Vestido Vermelho"]],
-["dress-princess","dress","dress-princess.png",380,["princess","gala","wedding","redcarpet"],[0.5,0.205,1.35],3,["Princess Gown","فستان الأميرة","Robe de Princesse","Vestido de Princesa","Vestido de Princesa"]],
-["dress-floral","dress","dress-floral.png",0,["picnic","beach","wedding","school"],[0.5,0.2,0.98],3,["Floral Sundress","فستان صيفي مزهر","Robe Fleurie","Vestido Floral","Vestido Floral"]],
-["dress-black","dress","dress-black.png",200,["redcarpet","office","disco","halloween"],[0.5,0.2,1.0],3,["Black Cocktail","فستان أسود","Robe Noire","Vestido Negro","Vestido Preto"]],
-["dress-wedding","dress","dress-wedding.png",420,["wedding","princess","gala","redcarpet"],[0.5,0.2,1.3],3,["Wedding Dress","فستان زفاف","Robe de Mariée","Vestido de Novia","Vestido de Noiva"]],
-["dress-rainbow","dress","dress-rainbow.png",240,["disco","halloween","beach","picnic"],[0.5,0.2,1.22],3,["Rainbow Dress","فستان قوس قزح","Robe Arc-en-ciel","Vestido Arcoíris","Vestido Arco-Íris"]],
-["shoes-heels","shoes","shoes-heels.png",0,["redcarpet","gala","office","wedding","halloween"],[0.5,0.941,0.37],4,["Red Heels","كعب أحمر","Talons Rouges","Tacones Rojos","Saltos Vermelhos"]],
-["shoes-sneakers","shoes","shoes-sneakers.png",0,["sporty","school","beach","picnic"],[0.5,0.94,0.39],4,["Sneakers","حذاء رياضي","Baskets","Zapatillas","Tênis"]],
-["shoes-sandals","shoes","shoes-sandals.png",90,["beach","picnic","sporty","school"],[0.5,0.939,0.39],4,["Beach Sandals","صندل الشاطئ","Sandales de Plage","Sandalias de Playa","Sandálias de Praia"]],
-["shoes-boots","shoes","shoes-boots.png",160,["gala","rock","school","office"],[0.5,0.914,0.42],4,["Winter Boots","حذاء شتوي","Bottes d'Hiver","Botas de Invierno","Botas de Inverno"]],
-["shoes-ballet","shoes","shoes-ballet.png",130,["princess","picnic","school","wedding"],[0.5,0.939,0.37],4,["Ballet Flats","حذاء باليه","Ballerines","Bailarinas","Sapatilhas"]],
-["shoes-gold","shoes","shoes-gold.png",300,["disco","redcarpet","gala","princess"],[0.5,0.942,0.37],4,["Gold Heels","كعب ذهبي","Talons Dorés","Tacones Dorados","Saltos Dourados"]],
-["acc-hat","acc","acc-hat.png",120,["beach","picnic","sporty","school"],[0.5,-0.035,0.58],8,["Sun Hat","قبعة شمس","Chapeau de Soleil","Sombrero de Sol","Chapéu de Sol"]],
-["acc-sunglasses","acc","acc-sunglasses.png",0,["beach","sporty","disco","rock","halloween"],[0.5,0.09,0.3],8,["Heart Sunglasses","نظارة قلب","Lunettes Cœur","Gafas de Corazón","Óculos de Coração"]],
-["acc-necklace","acc","acc-necklace.png",200,["redcarpet","gala","wedding","princess"],[0.5,0.185,0.22],7,["Pearl Necklace","عقد لؤلؤ","Collier de Perles","Collar de Perlas","Colar de Pérolas"]],
-["acc-bag","acc","acc-bag.png",170,["office","school","picnic","redcarpet"],[0.88,0.44,0.42],7,["Coral Handbag","حقيبة مرجانية","Sac Corail","Bolso Coral","Bolsa Coral"]],
-["acc-bow","acc","acc-bow.png",0,["school","princess","picnic","wedding"],[0.5,-0.02,0.38],8,["Bow Headband","طوق فيونكة","Serre-tête Nœud","Diadema con Lazo","Tiara de Laço"]],
-["acc-crown","acc","acc-crown.png",350,["princess","gala","redcarpet","halloween"],[0.5,-0.02,0.36],8,["Princess Crown","تاج الأميرة","Couronne de Princesse","Corona de Princesa","Coroa de Princesa"]],
-["acc-scarf","acc","acc-scarf.png",110,["gala","office","school","picnic"],[0.5,0.175,0.36],7,["Cozy Scarf","وشاح دافئ","Écharpe Douillette","Bufanda Acogedora","Cachecol Aconchegante"]],
-["acc-earrings","acc","acc-earrings.png",150,["disco","redcarpet","gala","rock"],[0.5,0.12,0.44],7,["Star Earrings","أقراط نجمة","Boucles Étoile","Pendientes Estrella","Brincos Estrela"]]
+["hair-blonde","hair","hair-blonde.webp",0,["redcarpet","princess","wedding","picnic"],[23.75,3.08,50.98],6,["Blonde Waves","تموجات شقراء","Ondulations Blondes","Ondas Rubias","Ondas Loiras"]],
+["hair-ponytail","hair","hair-ponytail.webp",0,["sporty","school","beach","office"],[22.86,7.81,51.88],6,["Ponytail","ذيل الحصان","Queue de Cheval","Coleta","Rabo de Cavalo"]],
+["hair-bob","hair","hair-bob.webp",120,["office","redcarpet","disco","school"],[23.66,2.9,41.88],6,["Black Bob","بوب أسود","Carré Noir","Bob Negro","Bob Preto"]],
+["hair-pink","hair","hair-pink.webp",180,["disco","halloween","picnic","beach"],[23.75,3.48,46.96],6,["Pink Twin-Tails","ضفيرتان ورديتان","Couettes Roses","Coletas Rosas","Maria-Chiquinha Rosa"]],
+["hair-red","hair","hair-red.webp",220,["halloween","rock","disco","redcarpet"],[20.89,2.86,56.7],6,["Red Curls","تجعيدات حمراء","Boucles Rouges","Rizos Rojos","Cachos Vermelhos"]],
+["hair-purple","hair","hair-purple.webp",260,["disco","halloween","rock","gala"],[23.75,3.04,46.96],6,["Purple Straight","بنفسجي مستقيم","Violet Lisse","Liso Morado","Liso Roxo"]],
+["makeup-pink","makeup","makeup-pink.webp",0,["picnic","princess","beach","school"],[37.23,6.21,24.02],5,["Pink Glow","توهج وردي","Éclat Rose","Brillo Rosa","Brilho Rosa"]],
+["makeup-red","makeup","makeup-red.webp",100,["redcarpet","gala","disco","wedding"],[37.41,6.21,24.02],5,["Red Glam","أحمر فاخر","Rouge Glamour","Rojo Glamour","Vermelho Glamour"]],
+["makeup-purple","makeup","makeup-purple.webp",160,["disco","halloween","rock","gala"],[37.32,6.21,24.02],5,["Purple Dream","حلم بنفسجي","Rêve Violet","Sueño Morado","Sonho Roxo"]],
+["makeup-peach","makeup","makeup-peach.webp",0,["office","school","picnic","sporty"],[37.32,6.21,24.11],5,["Peach Natural","خوخي طبيعي","Pêche Naturelle","Melocotón Natural","Pêssego Natural"]],
+["top-tee","top","top-tee.webp",0,["sporty","school","beach","picnic"],[26.7,15.22,47.41],4,["Star Tee","تيشيرت النجمة","T-shirt Étoile","Camiseta Estrella","Camiseta Estrela"]],
+["top-sailor","top","top-sailor.webp",0,["beach","school","picnic","sporty"],[27.41,15.22,46.7],4,["Sailor Top","بلوزة بحرية","Haut Marin","Blusa Marinera","Blusa Marinheira"]],
+["top-denim","top","top-denim.webp",150,["school","rock","picnic","sporty"],[21.7,15.22,55.27],4,["Denim Jacket","سترة جينز","Veste en Jean","Chaqueta Vaquera","Jaqueta Jeans"]],
+["top-floral","top","top-floral.webp",140,["picnic","beach","wedding","school"],[26.52,15.22,45.8],4,["Floral Blouse","بلوزة مزهرة","Blouse Fleurie","Blusa Floral","Blusa Floral"]],
+["top-leather","top","top-leather.webp",240,["rock","disco","halloween","office"],[23.12,15.22,52.41],4,["Leather Jacket","سترة جلدية","Veste en Cuir","Chaqueta de Cuero","Jaqueta de Couro"]],
+["top-sweater","top","top-sweater.webp",130,["gala","school","office","picnic"],[21.88,15.22,54.91],4,["Yellow Sweater","كنزة صفراء","Pull Jaune","Suéter Amarillo","Suéter Amarelo"]],
+["bottom-jeans","bottom","bottom-jeans.webp",0,["school","sporty","rock","office"],[18.39,37.23,60.71],3,["Blue Jeans","جينز أزرق","Jean Bleu","Vaqueros Azules","Jeans Azul"]],
+["bottom-skirt","bottom","bottom-skirt.webp",0,["picnic","beach","school","disco"],[18.21,37.23,56.25],3,["Coral Skirt","تنورة مرجانية","Jupe Corail","Falda Coral","Saia Coral"]],
+["bottom-leggings","bottom","bottom-leggings.webp",110,["sporty","rock","office","disco"],[18.39,37.23,60.71],3,["Black Leggings","ليغينغ أسود","Legging Noir","Leggings Negros","Legging Preta"]],
+["bottom-shorts","bottom","bottom-shorts.webp",100,["beach","sporty","picnic","school"],[18.12,37.23,57.95],3,["Denim Shorts","شورت جينز","Short en Jean","Shorts Vaqueros","Shorts Jeans"]],
+["bottom-plaid","bottom","bottom-plaid.webp",150,["school","gala","office","picnic"],[18.04,37.23,58.13],3,["Plaid Skirt","تنورة مخططة","Jupe Écossaise","Falda Escocesa","Saia Xadrez"]],
+["bottom-gold","bottom","bottom-gold.webp",280,["disco","redcarpet","gala","rock"],[18.12,37.23,58.04],3,["Gold Pants","بنطال ذهبي","Pantalon Doré","Pantalón Dorado","Calça Dourada"]],
+["dress-red","dress","dress-red.webp",320,["redcarpet","gala","wedding","disco"],[15.27,15.22,67.5],3,["Red Gown","فستان أحمر","Robe Rouge","Vestido Rojo","Vestido Vermelho"]],
+["dress-princess","dress","dress-princess.webp",380,["princess","gala","wedding","redcarpet"],[4.46,15.22,91.07],3,["Princess Gown","فستان الأميرة","Robe de Princesse","Vestido de Princesa","Vestido de Princesa"]],
+["dress-floral","dress","dress-floral.webp",0,["picnic","beach","wedding","school"],[18.21,15.22,54.55],3,["Floral Sundress","فستان صيفي مزهر","Robe Fleurie","Vestido Floral","Vestido Floral"]],
+["dress-black","dress","dress-black.webp",200,["redcarpet","office","disco","halloween"],[18.21,15.22,62.14],3,["Black Cocktail","فستان أسود","Robe Noire","Vestido Negro","Vestido Preto"]],
+["dress-wedding","dress","dress-wedding.webp",420,["wedding","princess","gala","redcarpet"],[18.3,15.22,60.62],3,["Wedding Dress","فستان زفاف","Robe de Mariée","Vestido de Novia","Vestido de Noiva"]],
+["dress-rainbow","dress","dress-rainbow.webp",240,["disco","halloween","beach","picnic"],[12.59,15.22,73.75],3,["Rainbow Dress","فستان قوس قزح","Robe Arc-en-ciel","Vestido Arcoíris","Vestido Arco-Íris"]],
+["shoes-heels","shoes","shoes-heels.webp",0,["redcarpet","gala","office","wedding","halloween"],[34.46,85.71,29.46],4,["Red Heels","كعب أحمر","Talons Rouges","Tacones Rojos","Saltos Vermelhos"]],
+["shoes-sneakers","shoes","shoes-sneakers.webp",0,["sporty","school","beach","picnic"],[33.12,85.71,32.41],4,["Sneakers","حذاء رياضي","Baskets","Zapatillas","Tênis"]],
+["shoes-sandals","shoes","shoes-sandals.webp",90,["beach","picnic","sporty","school"],[33.3,85.71,31.7],4,["Beach Sandals","صندل الشاطئ","Sandales de Plage","Sandalias de Playa","Sandálias de Praia"]],
+["shoes-boots","shoes","shoes-boots.webp",160,["gala","rock","school","office"],[33.66,85.71,31.25],4,["Winter Boots","حذاء شتوي","Bottes d'Hiver","Botas de Invierno","Botas de Inverno"]],
+["shoes-ballet","shoes","shoes-ballet.webp",130,["princess","picnic","school","wedding"],[34.02,85.71,30.54],4,["Ballet Flats","حذاء باليه","Ballerines","Bailarinas","Sapatilhas"]],
+["shoes-gold","shoes","shoes-gold.webp",300,["disco","redcarpet","gala","princess"],[34.29,85.71,30.09],4,["Gold Heels","كعب ذهبي","Talons Dorés","Tacones Dorados","Saltos Dourados"]],
+["acc-hat","acc","acc-hat.webp",120,["beach","picnic","sporty","school"],[23.84,2.54,51.43],8,["Sun Hat","قبعة شمس","Chapeau de Soleil","Sombrero de Sol","Chapéu de Sol"]],
+["acc-sunglasses","acc","acc-sunglasses.webp",0,["beach","sporty","disco","rock","halloween"],[37.23,4.73,24.11],8,["Heart Sunglasses","نظارة قلب","Lunettes Cœur","Gafas de Corazón","Óculos de Coração"]],
+["acc-necklace","acc","acc-necklace.webp",200,["redcarpet","gala","wedding","princess"],[35.45,11.7,29.02],7,["Pearl Necklace","عقد لؤلؤ","Collier de Perles","Collar de Perlas","Colar de Pérolas"]],
+["acc-bag","acc","acc-bag.webp",170,["office","school","picnic","redcarpet"],[57.41,41.7,25.36],7,["Coral Handbag","حقيبة مرجانية","Sac Corail","Bolso Coral","Bolsa Coral"]],
+["acc-bow","acc","acc-bow.webp",0,["school","princess","picnic","wedding"],[37.23,2.28,24.11],8,["Bow Headband","طوق فيونكة","Serre-tête Nœud","Diadema con Lazo","Tiara de Laço"]],
+["acc-crown","acc","acc-crown.webp",350,["princess","gala","redcarpet","halloween"],[37.32,1.83,23.93],8,["Princess Crown","تاج الأميرة","Couronne de Princesse","Corona de Princesa","Coroa de Princesa"]],
+["acc-scarf","acc","acc-scarf.webp",110,["gala","office","school","picnic"],[27.86,10.85,42.86],7,["Cozy Scarf","وشاح دافئ","Écharpe Douillette","Bufanda Acogedora","Cachecol Aconchegante"]],
+["acc-earrings","acc","acc-earrings.webp",150,["disco","redcarpet","gala","rock"],[37.32,4.73,24.02],7,["Star Earrings","أقراط نجمة","Boucles Étoile","Pendientes Estrella","Brincos Estrela"]]
 ];
 const ITEM={};ITEMS.forEach(i=>ITEM[i[0]]=i);
 const SLOTS=["hair","makeup","top","bottom","dress","shoes","acc"];
@@ -319,12 +326,12 @@ function refreshHud(){
   $("hudTheme").textContent=mode==="daily"?T.dailyLook:(theme?theme[2][LI]:T.freeStyle);
 }
 function dollHTML(){
-  let h='<img class="base" src="'+MB+'model.png" alt="">';
+  let h='<img class="base" src="'+MB+'model.webp" alt="">';
   const eq=save.equipped;
   SLOTS.forEach(slot=>{
     const id=eq[slot];if(!id)return;
     const it=ITEM[id],a=it[5];
-    h+='<img src="'+MB+it[2]+'" alt="" style="z-index:'+it[6]+';top:'+(a[1]*100)+'%;width:'+(a[2]*100)+'%;left:'+(a[0]*100)+'%">'.replace('left:','margin-left:0;left:');
+    h+='<img src="'+MB+it[2]+'" alt="" style="z-index:'+it[6]+';left:'+a[0]+'%;top:'+a[1]+'%;width:'+a[2]+'%">';
   });
   return h;
 }
@@ -500,16 +507,16 @@ function photo(){
   (async()=>{
     const bg=await load(MB+(theme?theme[1]:"bg-studio.webp"));
     if(bg){const s=Math.max(540/bg.width,900/bg.height);ctx.drawImage(bg,(540-bg.width*s)/2,(900-bg.height*s)/2,bg.width*s,bg.height*s)}
-    const model=await load(MB+"model.png");
-    const dh=840,dw=dh*286/840,dx=(540-dw)/2,dy=900-dh-24;
+    const model=await load(MB+"model.webp");
+    const dh=850,dw=dh/2,dx=(540-dw)/2,dy=900-dh-20;
     if(model)ctx.drawImage(model,dx,dy,dw,dh);
     const eq=save.equipped;
     const order=SLOTS.filter(s=>eq[s]).sort((a,b)=>ITEM[eq[a]][6]-ITEM[eq[b]][6]);
     for(const slot of order){
       const it=ITEM[eq[slot]],a=it[5];
       const im=await load(MB+it[2]);if(!im)continue;
-      const w=dw*a[2],h=im.height*w/im.width;
-      ctx.drawImage(im,dx+dw*a[0]-w/2,dy+dh*a[1],w,h);
+      const w=dw*a[2]/100,h=im.height*w/im.width;
+      ctx.drawImage(im,dx+dw*a[0]/100,dy+dh*a[1]/100,w,h);
     }
     const a=document.createElement("a");
     a.download="fashion-studio-look.png";a.href=cv.toDataURL("image/png");a.click();
@@ -549,5 +556,6 @@ $("splash").addEventListener("click",endSplash);
 setTimeout(endSplash,1900);
 setBg();renderDoll();buildTabs();buildItems();setSoundIcon();refreshHud();
 </script>
+<script src="../../assets/js/portal.js?v=3"></script>
 </body>
 </html>
