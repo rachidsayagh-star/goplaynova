@@ -6,50 +6,25 @@ class SubwayChase{
     this.officer=new THREE.Group();this.dog=new THREE.Group();this.root.add(this.officer,this.dog);
     this.phase=0;this.distance=1.6;this.wasActive=false;this.catchBlend=0;
     const loader=new THREE.GLTFLoader();
-    loader.load(models+'nova.glb',gltf=>{
-      const model=gltf.scene;model.rotation.y=Math.PI;model.scale.setScalar(1.32);
-      const uniform=new THREE.TextureLoader().load(models+'officer-uniform-v2.jpg');
-      uniform.flipY=false;uniform.encoding=THREE.sRGBEncoding;
-      model.traverse(o=>{
-        if(!o.isSkinnedMesh)return;
-        o.frustumCulled=false;o.material=o.material.clone();o.material.roughness=.96;
-        o.material.metalness=0;o.material.map=uniform;o.material.needsUpdate=true;
-        // Short hair, broader jacket and straighter trousers make a distinct officer.
-        o.geometry=o.geometry.clone();
-        const pos=o.geometry.attributes.position;
-        for(let i=0;i<pos.count;i++){
-          let x=pos.getX(i),y=pos.getY(i),z=pos.getZ(i);
-          if(y>1.39&&Math.abs(x)>.11){
-            const fade=THREE.MathUtils.clamp((y-1.39)/.075,0,1);
-            x=Math.sign(x)*(.11+(Math.abs(x)-.11)*(1-.78*fade));
-            y=1.39+(y-1.39)*(1-.42*fade);
-          }else if(y>1.02&&y<1.42&&Math.abs(x)>.14&&Math.abs(x)<.41){
-            x*=1.08;
-          }else if(y>.65&&y<.99){x*=.96;}
-          pos.setXYZ(i,x,y,z);
+    loader.load(models+'police-officer.glb',gltf=>{
+      // Independent, full-bodied police character with its own face, uniform and
+      // two smooth stride shapes. Nova's geometry and texture are never loaded here.
+      const model=gltf.scene;
+      model.rotation.y=Math.PI;
+      model.scale.setScalar(1.12);
+      model.position.y=1.07;
+      this.officerMorphs=[];
+      model.traverse(part=>{
+        if(!part.isMesh)return;
+        part.frustumCulled=false;
+        if(part.morphTargetDictionary&&part.morphTargetInfluences){
+          const a=part.morphTargetDictionary.StrideA,b=part.morphTargetDictionary.StrideB;
+          if(a!==undefined&&b!==undefined)this.officerMorphs.push({mesh:part,a,b});
         }
-        pos.needsUpdate=true;o.geometry.computeVertexNormals();o.geometry.computeBoundingSphere();
       });
-      this.officer.add(model);this.mixer=new THREE.AnimationMixer(model);
-      this.run=this.mixer.clipAction(THREE.AnimationClip.findByName(gltf.animations,'Run'));
-      this.idle=this.mixer.clipAction(THREE.AnimationClip.findByName(gltf.animations,'Idle'));
-      this.run.play();this.idle.play();this.run.setEffectiveWeight(1);this.idle.setEffectiveWeight(0);
-      const cap=new THREE.Group(),fabric=new THREE.MeshStandardMaterial({color:0x153759,roughness:.96});
-      const crown=new THREE.Mesh(new THREE.SphereGeometry(.16,16,10,0,Math.PI*2,0,Math.PI*.58),fabric);
-      crown.scale.set(1.12,.8,1.08);cap.add(crown);
-      const brim=new THREE.Mesh(new THREE.CylinderGeometry(.17,.20,.024,20,1,false,0,Math.PI),fabric);
-      brim.position.set(0,-.015,.105);cap.add(brim);
-      const band=new THREE.Mesh(new THREE.CylinderGeometry(.177,.182,.036,20,1,false,0,Math.PI*2),
-        new THREE.MeshStandardMaterial({color:0x264e77,roughness:.93}));
-      band.position.y=-.025;cap.add(band);
-      const crest=new THREE.Mesh(new THREE.CircleGeometry(.035,12),
-        new THREE.MeshStandardMaterial({color:0xe0b957,metalness:.45,roughness:.45,side:THREE.DoubleSide}));
-      crest.position.set(0,.035,.162);cap.add(crest);
-      // Bone attachment makes the cap follow each step, turn and catch animation.
-      const head=model.getObjectByName('mixamorigHead');
-      if(head){cap.position.set(0,15,-1);cap.scale.setScalar(100);head.add(cap);}
-      else{cap.position.set(0,2.11,-.02);this.officer.add(cap);}
-    },undefined,e=>console.warn('Officer model unavailable',e));
+      this.officer.add(model);
+      this.officerReady=this.officerMorphs.length>0;
+    },undefined,e=>console.warn('Independent officer model unavailable',e));
     loader.load(models+'police-dog.glb',gltf=>{
       const model=gltf.scene;model.rotation.y=Math.PI;model.scale.setScalar(.51);model.position.y=.84217*.51;
       this.dog.add(model);this.dogBones={};this.dogRest={};
@@ -57,15 +32,13 @@ class SubwayChase{
     },undefined,e=>console.warn('Dog model unavailable',e));
   }
   update(dt,active,remaining,playerX,speed,state){
-    if(!this.mixer||!this.dogBones){this.root.visible=false;return;}
+    if(!this.officerReady||!this.dogBones){this.root.visible=false;return;}
     const visible=active||state==='over'&&remaining>0;
     if(!visible){this.root.visible=false;this.wasActive=false;this.distance=1.6;return;}
     this.root.visible=true;
     if(!this.wasActive){
       this.wasActive=true;this.catchBlend=0;this.phase=0;
-      this.run.reset().play();this.idle.reset().play();
-      this.run.enabled=true;this.idle.enabled=true;
-      this.run.setEffectiveWeight(1);this.idle.setEffectiveWeight(0);
+      for(const {mesh,a,b} of this.officerMorphs){mesh.morphTargetInfluences[a]=0;mesh.morphTargetInfluences[b]=0;}
     }
     if(state==='paused')return;
     const age=1-THREE.MathUtils.clamp(remaining/12,0,1);
@@ -75,12 +48,14 @@ class SubwayChase{
     this.officer.position.set(-.64,0,this.distance);
     this.dog.position.set(.61,0,this.distance-.28);
     this.catchBlend+=(+(state==='over')-this.catchBlend)*Math.min(1,dt*8);
-    this.run.enabled=true;this.idle.enabled=true;
-    this.run.setEffectiveWeight(1-this.catchBlend);this.idle.setEffectiveWeight(this.catchBlend);
-    this.run.setEffectiveTimeScale(Math.max(1,Math.min(2.3,speed/12)));
-    this.mixer.update(dt);
     this.phase+=dt*Math.max(12,speed*.95);
     const t=this.phase,stride=1-this.catchBlend*.86;
+    for(const {mesh,a,b} of this.officerMorphs){
+      mesh.morphTargetInfluences[a]=Math.max(0,Math.sin(t))*stride;
+      mesh.morphTargetInfluences[b]=Math.max(0,-Math.sin(t))*stride;
+    }
+    this.officer.position.y=.018+.025*Math.max(0,Math.sin(t*2))*stride;
+    this.officer.rotation.x=-.055*stride;
     for(const [name,offset] of [['FrontL',0],['FrontR',Math.PI],['RearL',Math.PI],['RearR',0]]){
       const bone=this.dogBones[name],lower=this.dogBones[name+'Lower'];if(!bone||!lower)continue;
       const wave=Math.sin(t+offset);
