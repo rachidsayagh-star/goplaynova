@@ -294,24 +294,6 @@
     ]
    }
   },
-  "traffic-racer": {
-   "desc": {
-    "es": "Esquiva el tráfico de la autopista, activa el nitro y desbloquea 6 autos deportivos.",
-    "pt": "Desvie do trânsito na estrada, acione o nitro e desbloqueie 6 carros esportivos."
-   },
-   "tags": {
-    "es": [
-     "Carreras",
-     "Conducción",
-     "Nitro"
-    ],
-    "pt": [
-     "Corrida",
-     "Direção",
-     "Nitro"
-    ]
-   }
-  },
   "word-quest": {
    "desc": {
     "es": "Desliza las letras en la rueda, encuentra todas las palabras ocultas y supera 100 niveles.",
@@ -696,7 +678,7 @@
    "selection": "Nuestra selección",
    "seo_h1": "Juegos gratis online — Juega sin descargar",
    "seo_p1": "GoPlayNova es un portal de juegos gratis online donde puedes jugar a divertidos juegos HTML5 en el navegador al instante — sin descargar, sin instalar y sin registrarte. Cada juego funciona directamente en tu navegador, para que puedas empezar a jugar en segundos en tu teléfono, tableta o computadora, en casa o donde estés.",
-   "seo_p2": "Nuestra biblioteca crece semana a semana: Jewel Quest, una aventura match-3 con 100 niveles; Bubble Pop Kingdom, un juego de disparar burbujas con 120 niveles; Mahjong Garden, con 90 niveles; Solitaire Royal, con un desafío diario; Santa Gift Rescue, Fruit Sort, Block Nova, Fruit Merge, Traffic Racer, Knife Master, el runner 3D sin fin Subway Sprint, Snake Arena, Screw Sort Master y el clicker idle Capybara Tycoon. Nos centramos en las categorías que más gustan a los jugadores — rompecabezas, match-3, mahjong, cartas, carreras y arcade — y todos los juegos en línea son gratis, con tu progreso guardado en tu propio navegador.",
+   "seo_p2": "Nuestra biblioteca crece semana a semana: Jewel Quest, una aventura match-3 con 100 niveles; Bubble Pop Kingdom, un juego de disparar burbujas con 120 niveles; Mahjong Garden, con 90 niveles; Solitaire Royal, con un desafío diario; Santa Gift Rescue, Fruit Sort, Block Nova, Fruit Merge, Knife Master, el runner 3D sin fin Subway Sprint, Snake Arena, Screw Sort Master y el clicker idle Capybara Tycoon. Nos centramos en las categorías que más gustan a los jugadores — rompecabezas, match-3, mahjong, cartas, carreras y arcade — y todos los juegos en línea son gratis, con tu progreso guardado en tu propio navegador.",
    "seo_p3": "GoPlayNova está disponible en inglés, árabe, francés, español y portugués. Elige un juego, pulsa Jugar y diviértete: así de fácil.",
    "tagline": "Juegos gratis online — sin descargar, sin registrarte.",
    "tags": "Etiquetas",
@@ -759,7 +741,7 @@
    "selection": "Nossa seleção",
    "seo_h1": "Jogos grátis online — Jogue sem baixar",
    "seo_p1": "O GoPlayNova é um portal de jogos online grátis onde você pode jogar divertidos jogos HTML5 no navegador na hora — sem baixar, sem instalar e sem cadastro. Cada jogo roda direto no seu navegador, para você começar a jogar em segundos no celular, tablet ou computador, em casa ou onde estiver.",
-   "seo_p2": "Nossa biblioteca cresce semana após semana: Jewel Quest, uma aventura match-3 com 100 fases; Bubble Pop Kingdom, um jogo de atirar bolhas com 120 fases; Mahjong Garden, com 90 fases; Solitaire Royal, com desafio diário; Santa Gift Rescue, Fruit Sort, Block Nova, Fruit Merge, Traffic Racer, Knife Master, o runner 3D infinito Subway Sprint, Snake Arena, Screw Sort Master e o clicker idle Capybara Tycoon. Focamos nas categorias que os jogadores mais amam — quebra-cabeça, match-3, mahjong, cartas, corrida e arcade — e todos os jogos são grátis, com seu progresso salvo no seu próprio navegador.",
+   "seo_p2": "Nossa biblioteca cresce semana após semana: Jewel Quest, uma aventura match-3 com 100 fases; Bubble Pop Kingdom, um jogo de atirar bolhas com 120 fases; Mahjong Garden, com 90 fases; Solitaire Royal, com desafio diário; Santa Gift Rescue, Fruit Sort, Block Nova, Fruit Merge, Knife Master, o runner 3D infinito Subway Sprint, Snake Arena, Screw Sort Master e o clicker idle Capybara Tycoon. Focamos nas categorias que os jogadores mais amam — quebra-cabeça, match-3, mahjong, cartas, corrida e arcade — e todos os jogos são grátis, com seu progresso salvo no seu próprio navegador.",
    "seo_p3": "O GoPlayNova está disponível em inglês, árabe, francês, espanhol e português. Escolha um jogo, aperte Jogar e divirta-se: é só isso.",
    "tagline": "Jogos grátis online — sem baixar, sem cadastro.",
    "tags": "Tags",

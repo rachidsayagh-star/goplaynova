@@ -112,11 +112,6 @@ GAMES = [
      {"en": "Drop fruits, merge pairs and grow the giant watermelon.",
       "ar": "أسقط الفواكه وادمج المتشابهة حتى تصنع البطيخة العملاقة.",
       "fr": "Laissez tomber les fruits, fusionnez-les et créez la pastèque géante."}),
-    ("traffic-racer", "Traffic Racer", ["racing"], 4, False,
-     {"en": ["Racing", "Driving", "Nitro"], "ar": ["سباقات", "قيادة", "نيترو"], "fr": ["Course", "Conduite", "Nitro"]},
-     {"en": "Weave through highway traffic, hit nitro and unlock 6 sports cars.",
-      "ar": "تغلغل بين سيارات الطريق السريع وفعّل النيترو وافتح 6 سيارات رياضية.",
-      "fr": "Slalomez dans le trafic, activez le nitro et débloquez 6 voitures."}),
     ("knife-master", "Knife Master", ["arcade"], 4, False,
      {"en": ["Knife Throwing", "Timing", "75 stages"], "ar": ["رمي سكاكين", "توقيت", "75 مرحلة"], "fr": ["Lancer de couteaux", "Timing", "75 étapes"]},
      {"en": "Time your throws into the spinning log — 75 stages with boss targets.",
@@ -229,7 +224,7 @@ SELECTION = ["jewel-quest", "subway-sprint", "bubble-pop-kingdom", "capybara-tyc
 MOST_PLAYED = ["jewel-quest", "subway-sprint", "bubble-pop-kingdom", "mahjong-garden",
                "solitaire-royal", "snake-arena", "knife-master", "capybara-tycoon"]
 NEWEST = ["beat-maker-studio", "escape-room-mysteries", "coloring-book-studio", "penalty-kings", "monkey-mart-tycoon", "arrow-escape", "territory-io-arena", "hill-climb-nova", "burger-empire", "monster-survivors", "tower-defense-kingdom", "hidden-treasure", "fashion-studio", "parking-master", "basketball-duel", "word-quest", "capybara-tycoon", "screw-sort-master", "snake-arena",
-          "knife-master", "traffic-racer", "fruit-merge", "block-nova"]
+          "knife-master", "fruit-merge", "block-nova"]
 
 # slug -> tint, icon svg path, names, short desc, long desc per lang
 CATS = {
@@ -260,9 +255,9 @@ CATS = {
          "fr": "Des jeux de cartes classiques dans le navigateur — solitaire et plus, gratuits."}),
     "racing": ("#fb7185", "M5 21V4a1 1 0 0 1 1-1h11l-2.5 4L17 11H7v10H5z",
         {"en": "Racing", "ar": "سباقات", "fr": "Course"},
-        {"en": "Highway racing thrills — dodge traffic, hit nitro, unlock sports cars.",
-         "ar": "إثارة سباقات الطريق السريع — تفادَ السيارات وفعّل النيترو وافتح سيارات رياضية.",
-         "fr": "Frissons de course sur autoroute — esquivez le trafic, activez le nitro."}),
+        {"en": "Racing thrills — climb hills, park with precision and chase records.",
+         "ar": "إثارة السباقات — اصعد التلال واركن بدقة وطارد الأرقام القياسية.",
+         "fr": "Frissons de course — gravissez les collines et garez-vous avec précision."}),
 }
 CAT_ORDER = ["puzzle", "arcade", "match-3", "mahjong", "cards", "racing",
              "girls", "sports", "strategy", "hidden-object", "word"]
@@ -280,7 +275,7 @@ UI = {
         details="Game details", tags="Tags", play="Play", free_badge="100% free · No download · No sign-up",
         seo_h1="Play Free Online Games",
         seo_p1="GoPlayNova is a free online games portal where you can play fun HTML5 browser games instantly — no download, no installation and no sign-up. Every game runs right in your browser, so you can start playing in seconds on your phone, tablet or computer, at home or on the go.",
-        seo_p2="Our library is growing week by week: Jewel Quest, a match-3 adventure with 100 levels; Bubble Pop Kingdom, a bubble shooter with 120 levels; Mahjong Garden with 90 levels; Solitaire Royal with a daily challenge; Santa Gift Rescue, Fruit Sort, Block Nova, Fruit Merge, Traffic Racer, Knife Master, the 3D endless runner Subway Sprint, Snake Arena, Screw Sort Master and the idle clicker Capybara Tycoon. We focus on the categories players love most — puzzle, match-3, mahjong, cards, racing and arcade — and every title is free, with progress saved in your own browser.",
+        seo_p2="Our library is growing week by week: Jewel Quest, a match-3 adventure with 100 levels; Bubble Pop Kingdom, a bubble shooter with 120 levels; Mahjong Garden with 90 levels; Solitaire Royal with a daily challenge; Santa Gift Rescue, Fruit Sort, Block Nova, Fruit Merge, Knife Master, the 3D endless runner Subway Sprint, Snake Arena, Screw Sort Master and the idle clicker Capybara Tycoon. We focus on the categories players love most — puzzle, match-3, mahjong, cards, racing and arcade — and every title is free, with progress saved in your own browser.",
         seo_p3="GoPlayNova is available in English, Arabic, French, Spanish and Portuguese. Pick a game, press Play, and enjoy — that is all there is to it.",
         cat_title="{cat} Games — Play Free Online | GoPlayNova",
         cat_desc="Play free {cat} games online on GoPlayNova — no download, no sign-up. {desc} Instant play on mobile, tablet and desktop.",
@@ -309,7 +304,7 @@ UI = {
         details="تفاصيل اللعبة", tags="الوسوم", play="العب", free_badge="مجاني 100% · بدون تحميل · بدون تسجيل",
         seo_h1="العب ألعابًا مجانية على الإنترنت",
         seo_p1="GoPlayNova هو موقع ألعاب مجانية على الإنترنت يتيح لك لعب ألعاب متصفح HTML5 ممتعة فورًا — بدون تحميل وبدون تثبيت وبدون تسجيل. تعمل كل لعبة مباشرة في متصفحك، لتبدأ اللعب خلال ثوانٍ على هاتفك أو جهازك اللوحي أو حاسوبك، في المنزل أو أثناء التنقل.",
-        seo_p2="تتنامى مكتبتنا أسبوعًا بعد أسبوع: Jewel Quest مغامرة المطابقة الثلاثية بـ100 مستوى، وBubble Pop Kingdom لعبة إطلاق الفقاعات بـ120 مستوى، وMahjong Garden بـ90 مستوى، وSolitaire Royal بتحدٍّ يومي، وSanta Gift Rescue وFruit Sort وBlock Nova وFruit Merge وTraffic Racer وKnife Master والعدّاء ثلاثي الأبعاد Subway Sprint وSnake Arena وScrew Sort Master ولعبة النقر Capybara Tycoon. نركز على التصنيفات التي يحبها اللاعبون — الألغاز والمطابقة الثلاثية والماهجونغ والورق والسباقات والآركيد — وكل لعبة مجانية وتقدمك محفوظ في متصفحك.",
+        seo_p2="تتنامى مكتبتنا أسبوعًا بعد أسبوع: Jewel Quest مغامرة المطابقة الثلاثية بـ100 مستوى، وBubble Pop Kingdom لعبة إطلاق الفقاعات بـ120 مستوى، وMahjong Garden بـ90 مستوى، وSolitaire Royal بتحدٍّ يومي، وSanta Gift Rescue وFruit Sort وBlock Nova وFruit Merge وKnife Master والعدّاء ثلاثي الأبعاد Subway Sprint وSnake Arena وScrew Sort Master ولعبة النقر Capybara Tycoon. نركز على التصنيفات التي يحبها اللاعبون — الألغاز والمطابقة الثلاثية والماهجونغ والورق والسباقات والآركيد — وكل لعبة مجانية وتقدمك محفوظ في متصفحك.",
         seo_p3="يتوفر GoPlayNova بالإنجليزية والعربية والفرنسية والإسبانية والبرتغالية. اختر لعبة واضغط العب واستمتع — هذا كل ما في الأمر.",
         cat_title="ألعاب {cat} — العب مجانًا على الإنترنت | GoPlayNova",
         cat_desc="العب ألعاب {cat} مجانًا على الإنترنت في GoPlayNova — بدون تحميل وبدون تسجيل. {desc} لعب فوري على الهاتف والجهاز اللوحي والحاسوب.",
@@ -338,7 +333,7 @@ UI = {
         details="Détails du jeu", tags="Étiquettes", play="Jouer", free_badge="100 % gratuit · Sans téléchargement · Sans inscription",
         seo_h1="Jeux Gratuits en Ligne — Jouez Sans Téléchargement",
         seo_p1="GoPlayNova est un portail de jeux gratuits en ligne où vous pouvez jouer à des jeux HTML5 par navigateur, instantanément — sans téléchargement, sans installation et sans inscription. Chaque jeu fonctionne directement dans votre navigateur : vous pouvez commencer à jouer en quelques secondes sur votre téléphone, votre tablette ou votre ordinateur, à la maison ou en déplacement.",
-        seo_p2="Notre catalogue grandit semaine après semaine : Jewel Quest, aventure match-3 de 100 niveaux ; Bubble Pop Kingdom, tir de bulles de 120 niveaux ; Mahjong Garden, 90 niveaux ; Solitaire Royal et son défi quotidien ; Santa Gift Rescue, Fruit Sort, Block Nova, Fruit Merge, Traffic Racer, Knife Master, le runner 3D Subway Sprint, Snake Arena, Screw Sort Master et l'idle clicker Capybara Tycoon. Nous misons sur les catégories préférées des joueurs — puzzle, match-3, mahjong, cartes, course et arcade — et chaque jeu est gratuit, progression sauvegardée dans votre navigateur.",
+        seo_p2="Notre catalogue grandit semaine après semaine : Jewel Quest, aventure match-3 de 100 niveaux ; Bubble Pop Kingdom, tir de bulles de 120 niveaux ; Mahjong Garden, 90 niveaux ; Solitaire Royal et son défi quotidien ; Santa Gift Rescue, Fruit Sort, Block Nova, Fruit Merge, Knife Master, le runner 3D Subway Sprint, Snake Arena, Screw Sort Master et l'idle clicker Capybara Tycoon. Nous misons sur les catégories préférées des joueurs — puzzle, match-3, mahjong, cartes, course et arcade — et chaque jeu est gratuit, progression sauvegardée dans votre navigateur.",
         seo_p3="GoPlayNova est disponible en anglais, arabe, français, espagnol et portugais. Choisissez un jeu, appuyez sur Jouer, et amusez-vous — c'est tout.",
         cat_title="Jeux de {cat} — Gratuits en Ligne | GoPlayNova",
         cat_desc="Jouez gratuitement à des jeux de {cat} en ligne sur GoPlayNova — sans téléchargement ni inscription. {desc} Jeu instantané sur mobile, tablette et ordinateur.",
@@ -678,7 +673,17 @@ def write(path, content):
 
 def head_of(path):
     s = read(path)
-    return version_css(s[:s.index("</head>") + len("</head>")])
+    s = s[:s.index("</head>") + len("</head>")]
+    # Drop JSON-LD ListItems for deleted games (Traffic Racer, owner 2026-12-11)
+    s = re.sub(r"\s*\{\s*\"@type\": \"ListItem\",\s*\"position\": \d+,\s*"
+               r"\"url\": \"[^\"]*/games/traffic-racer/\",\s*\"name\": \"[^\"]*\"\s*\},",
+               "", s)
+    n = [0]
+    def _renum(m):
+        n[0] += 1
+        return '"position": %d,' % n[0]
+    s = re.sub(r'"position": \d+,', _renum, s)
+    return version_css(s)
 
 def count_label(lang, n):
     return "%d %s" % (n, UI[lang]["game_word"] if n == 1 else UI[lang]["games_word"])

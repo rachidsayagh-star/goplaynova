@@ -759,7 +759,7 @@ ARTICLES = [{'slug': 'cozy-sorting-games-trend-2026',
                             'brings a small, satisfying sense of order restored.'),
                            ('h2', 'Racing and sports games for speed and skill'),
                            ('p',
-                            'Speed lovers are well served too. {game:traffic-racer|Traffic Racer} '
+                            'Speed lovers are well served too. {game:parking-master|Parking Master} '
                             'puts you in fast highway traffic where near misses earn the glory, '
                             'while {game:hill-climb-nova|Hill Climb Nova} mixes driving with '
                             'physics over steep, bumpy hills. {game:parking-master|Parking Master} '
@@ -928,7 +928,7 @@ ARTICLES = [{'slug': 'cozy-sorting-games-trend-2026',
                             'عاد.'),
                            ('h2', 'ألعاب السباقات والرياضة للسرعة والمهارة'),
                            ('p',
-                            'عشاق السرعة مخدومون جيدًا أيضًا. ففي {game:traffic-racer|Traffic '
+                            'عشاق السرعة مخدومون جيدًا أيضًا. ففي {game:parking-master|Traffic '
                             'Racer} تقود وسط حركة مرور سريعة على الطريق السريع حيث تصنع التجاوزات '
                             'القريبة المجد، بينما تمزج {game:hill-climb-nova|Hill Climb Nova} '
                             'القيادة بالفيزياء فوق تلال شديدة الانحدار ووعرة. أما '
@@ -1104,7 +1104,7 @@ ARTICLES = [{'slug': 'cozy-sorting-games-trend-2026',
                            ('h2', "Course et sport pour la vitesse et l'adresse"),
                            ('p',
                             'Les amateurs de vitesse sont aussi bien servis. '
-                            '{game:traffic-racer|Traffic Racer} vous place dans une circulation '
+                            '{game:parking-master|Parking Master} vous place dans une circulation '
                             'rapide sur autoroute où les dépassements serrés font la gloire, '
                             'tandis que {game:hill-climb-nova|Hill Climb Nova} mêle conduite et '
                             'physique sur des collines raides et cahoteuses. '
@@ -1290,7 +1290,7 @@ ARTICLES = [{'slug': 'cozy-sorting-games-trend-2026',
                            ('h2', 'Carreras y deportes para velocidad y habilidad'),
                            ('p',
                             'Los amantes de la velocidad también están bien servidos. '
-                            '{game:traffic-racer|Traffic Racer} te pone en tráfico rápido de '
+                            '{game:parking-master|Parking Master} te pone en tráfico rápido de '
                             'autopista donde los adelantamientos ajustados dan la gloria, mientras '
                             '{game:hill-climb-nova|Hill Climb Nova} mezcla conducción y física en '
                             'colinas empinadas y llenas de baches. {game:parking-master|Parking '
@@ -1469,7 +1469,7 @@ ARTICLES = [{'slug': 'cozy-sorting-games-trend-2026',
                             'satisfatória sensação de ordem restaurada.'),
                            ('h2', 'Corrida e esportes para velocidade e habilidade'),
                            ('p',
-                            'Quem ama velocidade também é bem servido. {game:traffic-racer|Traffic '
+                            'Quem ama velocidade também é bem servido. {game:parking-master|Traffic '
                             'Racer} coloca você no trânsito rápido da rodovia, onde ultrapassagens '
                             'apertadas rendem a glória, enquanto {game:hill-climb-nova|Hill Climb '
                             'Nova} mistura direção e física em colinas íngremes e cheias de '
@@ -2414,7 +2414,7 @@ ARTICLES = [{'slug': 'cozy-sorting-games-trend-2026',
                             'fast enough to run complex physics, artificial intelligence and '
                             'hundreds of moving objects at once. The result is visible everywhere '
                             'on GoPlayNova: a fast 3D runner such as {game:subway-sprint|Subway '
-                            'Sprint}, a racer like {game:traffic-racer|Traffic Racer}, or a smooth '
+                            'Sprint}, a racer like {game:parking-master|Parking Master}, or a smooth '
                             'arena game like {game:snake-arena|Snake Arena} would have been '
                             'unthinkable in the plugin era, yet all of them now start from a '
                             'simple link.'),
@@ -2552,7 +2552,7 @@ ARTICLES = [{'slug': 'cozy-sorting-games-trend-2026',
                             'فيزياء معقدة وذكاء اصطناعي ومئات العناصر المتحركة في آن واحد. '
                             'والنتيجة ظاهرة في كل مكان على GoPlayNova: فلعبة عدّاء ثلاثية الأبعاد '
                             'سريعة مثل {game:subway-sprint|Subway Sprint}، أو لعبة سباق مثل '
-                            '{game:traffic-racer|Traffic Racer}، أو لعبة ساحة سلسة مثل '
+                            '{game:parking-master|Parking Master}، أو لعبة ساحة سلسة مثل '
                             '{game:snake-arena|Snake Arena}، كانت مستحيلة في عصر الإضافات، لكنها '
                             'كلها تبدأ اليوم من رابط بسيط.'),
                            ('h2', 'متصفحات الهواتف وعصر اللعب الفوري'),
@@ -2700,7 +2700,7 @@ ARTICLES = [{'slug': 'cozy-sorting-games-trend-2026',
                             "intelligence artificielle et des centaines d'objets en mouvement à la "
                             'fois. Le résultat est visible partout sur GoPlayNova : un runner 3D '
                             'rapide comme {game:subway-sprint|Subway Sprint}, un jeu de course '
-                            "comme {game:traffic-racer|Traffic Racer} ou un jeu d'arène fluide "
+                            "comme {game:parking-master|Parking Master} ou un jeu d'arène fluide "
                             "comme {game:snake-arena|Snake Arena} auraient été impensables à l'ère "
                             "des plugins, et pourtant tous commencent aujourd'hui par un simple "
                             'lien.'),
@@ -2866,7 +2866,7 @@ ARTICLES = [{'slug': 'cozy-sorting-games-trend-2026',
                             'artificial y cientos de objetos en movimiento a la vez. El resultado '
                             'se ve en todo GoPlayNova: un runner 3D rápido como '
                             '{game:subway-sprint|Subway Sprint}, un juego de carreras como '
-                            '{game:traffic-racer|Traffic Racer} o un juego de arena fluido como '
+                            '{game:parking-master|Parking Master} o un juego de arena fluido como '
                             '{game:snake-arena|Snake Arena} habrían sido impensables en la era de '
                             'los complementos, y sin embargo hoy todos empiezan desde un simple '
                             'enlace.'),
@@ -3028,7 +3028,7 @@ ARTICLES = [{'slug': 'cozy-sorting-games-trend-2026',
                             'rodar física complexa, inteligência artificial e centenas de objetos '
                             'em movimento ao mesmo tempo. O resultado aparece em todo o '
                             'GoPlayNova: um runner 3D rápido como {game:subway-sprint|Subway '
-                            'Sprint}, um jogo de corrida como {game:traffic-racer|Traffic Racer} '
+                            'Sprint}, um jogo de corrida como {game:parking-master|Parking Master} '
                             'ou um jogo de arena fluido como {game:snake-arena|Snake Arena} seriam '
                             'impensáveis na era dos plugins, e mesmo assim hoje todos começam a '
                             'partir de um simples link.'),
@@ -3113,7 +3113,7 @@ ARTICLES = [{'slug': 'cozy-sorting-games-trend-2026',
  {'slug': 'esports-gaming-industry',
   'date': '2026-12-11',
   'hero': 'esports-gaming-industry.webp',
-  'related': ['snake-arena', 'traffic-racer', 'knife-master', 'capybara-tycoon'],
+  'related': ['snake-arena', 'parking-master', 'knife-master', 'capybara-tycoon'],
   'i18n': {'en': {'title': 'Esports, Consoles and Big Money: Inside the Global Gaming Industry',
                   'excerpt': 'PlayStation, Xbox, PC, mobile and packed esports arenas — how the '
                              'gaming industry became a giant of entertainment, and where free '
@@ -3158,7 +3158,7 @@ ARTICLES = [{'slug': 'cozy-sorting-games-trend-2026',
                             "Nintendo's Switch family, competes through exclusive titles, polished "
                             'living-room experiences and subscription libraries. They also set '
                             'trends in genres such as racing and sports, which browser games then '
-                            'translate into instant fun, as in {game:traffic-racer|Traffic Racer} '
+                            'translate into instant fun, as in {game:parking-master|Parking Master} '
                             'or {game:penalty-kings|Penalty Kings}.'),
                            ('h2', 'Budgets and development costs: why big games cost so much'),
                            ('p',
@@ -3322,7 +3322,7 @@ ARTICLES = [{'slug': 'cozy-sorting-games-trend-2026',
                             'وعائلة سويتش من نينتندو، فتنافس بالألعاب الحصرية وتجربة غرفة المعيشة '
                             'المصقولة ومكتبات الاشتراك. وهي أيضًا تصنع اتجاهات أنواع مثل السباقات '
                             'والرياضة، ثم تترجمها ألعاب المتصفح إلى متعة فورية كما في '
-                            '{game:traffic-racer|سباق الطريق السريع} أو {game:penalty-kings|ملوك '
+                            '{game:parking-master|Parking Master} أو {game:penalty-kings|ملوك '
                             'ركلات الجزاء}.'),
                            ('h2', 'الميزانيات وكلفة التطوير: لماذا تكلف الألعاب الكبرى كل هذا؟'),
                            ('p',
@@ -3481,7 +3481,7 @@ ARTICLES = [{'slug': 'cozy-sorting-games-trend-2026',
                             'salon soignées et ses bibliothèques sur abonnement. Elles lancent '
                             'aussi les tendances de genres comme la course et le sport, que les '
                             'jeux par navigateur traduisent ensuite en plaisir instantané, comme '
-                            'dans {game:traffic-racer|Traffic Racer} ou '
+                            'dans {game:parking-master|Parking Master} ou '
                             '{game:penalty-kings|Penalty Kings}.'),
                            ('h2',
                             'Budgets et coûts de développement : pourquoi les grands jeux coûtent '
@@ -3661,7 +3661,7 @@ ARTICLES = [{'slug': 'cozy-sorting-games-trend-2026',
                             'el salón y bibliotecas por suscripción. También marcan tendencias en '
                             'géneros como las carreras y el deporte, que los juegos de navegador '
                             'traducen después a diversión instantánea, como en '
-                            '{game:traffic-racer|Traffic Racer} o {game:penalty-kings|Penalty '
+                            '{game:parking-master|Parking Master} o {game:penalty-kings|Penalty '
                             'Kings}.'),
                            ('h2',
                             'Presupuestos y costes de desarrollo: por qué los grandes juegos '
@@ -3836,7 +3836,7 @@ ARTICLES = [{'slug': 'cozy-sorting-games-trend-2026',
                             'títulos exclusivos, experiências caprichadas para a sala de estar e '
                             'bibliotecas por assinatura. Elas também lançam tendências em gêneros '
                             'como corrida e esporte, que os jogos de navegador traduzem depois em '
-                            'diversão instantânea, como em {game:traffic-racer|Traffic Racer} ou '
+                            'diversão instantânea, como em {game:parking-master|Parking Master} ou '
                             '{game:penalty-kings|Penalty Kings}.'),
                            ('h2',
                             'Orçamentos e custos de desenvolvimento: por que jogos grandes custam '
