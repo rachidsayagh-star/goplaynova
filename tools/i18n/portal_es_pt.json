@@ -455,6 +455,24 @@
      "40 dias"
     ]
    }
+  },
+  "hill-climb-nova": {
+   "desc": {
+    "es": "Sube colinas infinitas, recoge combustible, haz giros y desbloquea 6 vehículos y 4 escenarios.",
+    "pt": "Suba colinas infinitas, pegue combustível, faça piruetas e desbloqueie 6 veículos e 4 cenários."
+   },
+   "tags": {
+    "es": [
+     "Colinas",
+     "Conducción física",
+     "Giros"
+    ],
+    "pt": [
+     "Colinas",
+     "Direção com física",
+     "Piruetas"
+    ]
+   }
   }
  },
  "lang_names": {

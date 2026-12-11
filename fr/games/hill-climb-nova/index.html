@@ -1,0 +1,556 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+<title>Hill Climb Nova — Jeu de course en collines gratuit en ligne | GoPlayNova</title>
+<meta name="description" content="Jouez à Hill Climb Nova gratuitement en ligne : conduisez jeep, buggy et monster truck sur des collines infinies, attrapez essence et pièces, faites des saltos et débloquez désert, neige et Lune. Sans téléchargement !">
+<meta name="keywords" content="hill climb nova, jeu de course, collines, jeu de conduite physique, jeux gratuits en ligne, jouer en ligne gratuit">
+<meta name="robots" content="index, follow">
+<link rel="alternate" hreflang="en" href="https://rachidsayagh-star.github.io/goplaynova/games/hill-climb-nova/">
+<link rel="alternate" hreflang="ar" href="https://rachidsayagh-star.github.io/goplaynova/ar/games/hill-climb-nova/">
+<link rel="alternate" hreflang="fr" href="https://rachidsayagh-star.github.io/goplaynova/fr/games/hill-climb-nova/">
+<link rel="alternate" hreflang="es" href="https://rachidsayagh-star.github.io/goplaynova/es/games/hill-climb-nova/">
+<link rel="alternate" hreflang="pt" href="https://rachidsayagh-star.github.io/goplaynova/pt/games/hill-climb-nova/">
+<link rel="alternate" hreflang="x-default" href="https://rachidsayagh-star.github.io/goplaynova/games/hill-climb-nova/">
+<link rel="canonical" href="https://rachidsayagh-star.github.io/goplaynova/fr/games/hill-climb-nova/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="GoPlayNova">
+<meta property="og:title" content="Hill Climb Nova — Jeu de course en collines gratuit en ligne | GoPlayNova">
+<meta property="og:description" content="Jouez à Hill Climb Nova gratuitement en ligne : conduisez jeep, buggy et monster truck sur des collines infinies, attrapez essence et pièces, faites des saltos et débloquez désert, neige et Lune. Sans téléchargement !">
+<meta property="og:url" content="https://rachidsayagh-star.github.io/goplaynova/fr/games/hill-climb-nova/">
+<meta property="og:image" content="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/hill-climb-nova/thumbnail.webp">
+<meta property="og:locale" content="fr_FR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Hill Climb Nova — Jeu de course en collines gratuit en ligne | GoPlayNova">
+<meta name="twitter:description" content="Jouez à Hill Climb Nova gratuitement en ligne : conduisez jeep, buggy et monster truck sur des collines infinies, attrapez essence et pièces, faites des saltos et débloquez désert, neige et Lune. Sans téléchargement !">
+<meta name="twitter:image" content="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/hill-climb-nova/thumbnail.webp">
+<meta name="theme-color" content="#0e1a2b">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="manifest" href="../../../manifest.json">
+<link rel="apple-touch-icon" href="../../../assets/images/ui/logo.png">
+<link rel="icon" href="../../../assets/images/ui/favicon.png">
+<script>(function(){try{if(localStorage.getItem('gpn-theme')==='light'){document.documentElement.setAttribute('data-theme','light');var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute('content','#f3f5ff');}}catch(e){}})();</script>
+<link rel="stylesheet" href="../../../assets/css/style.css?v=10">
+<style>
+.game-wrap{max-width:1060px;margin:0 auto;padding:10px 16px 16px;display:flex;flex-direction:column;min-height:100dvh;box-sizing:border-box}
+#stage{position:relative;display:flex;flex-direction:column;border-radius:14px;overflow:hidden;background:#0e1a2b;border:1px solid #274a6b;width:min(97vw,470px,calc((100dvh - 170px)*0.62));min-width:min(97vw,270px);margin:0 auto;max-height:100dvh}
+:fullscreen #stage{width:min(100vw,calc(100dvh*0.62));max-height:100dvh;border-radius:0}
+.hud{flex:0 0 auto;background:rgba(10,24,40,.98);padding:6px 8px;z-index:4;box-sizing:border-box}
+.hud-row{display:flex;gap:6px;flex-wrap:wrap;align-items:center}
+.hud .cap{background:#16304d;border:1px solid #2c5a86;border-radius:999px;padding:3px 10px;font-size:12.5px;font-weight:700;white-space:nowrap;color:#fff;display:inline-flex;align-items:center;gap:4px}
+.hud .cap img{width:16px;height:16px}
+.hud .icon-btn{display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;flex:0 0 34px;border-radius:50%;background:#16304d;border:1px solid #2c5a86;color:#fff;font-size:16px;font-weight:800;cursor:pointer;text-decoration:none;padding:0}
+.hud .icon-btn:active{transform:scale(.93)}
+#fuelBar{height:11px;background:#0a1828;border-radius:99px;overflow:hidden;border:1px solid #2c5a86;margin-top:5px;position:relative}
+#fuelFill{height:100%;width:100%;background:linear-gradient(90deg,#ef4444,#f59e0b,#22c55e);background-size:300px 100%;transition:width .2s linear}
+#fuelBar.low{animation:fuelBlink .5s infinite alternate}
+@keyframes fuelBlink{from{border-color:#2c5a86}to{border-color:#ef4444}}
+#boardWrap{position:relative;width:100%;aspect-ratio:9/11;overflow:hidden;background:#87ceeb}
+#cv{position:absolute;inset:0;width:100%;height:100%;display:block;touch-action:none}
+#banner{position:absolute;top:12%;inset-inline:0;text-align:center;font-size:30px;font-weight:900;color:#ffd94d;text-shadow:0 3px 10px rgba(0,0,0,.55);pointer-events:none;opacity:0;transition:opacity .25s;z-index:3}
+#pedals{flex:0 0 auto;display:flex;gap:10px;padding:10px;background:rgba(10,24,40,.98);border-top:1px solid #274a6b;box-sizing:border-box;padding-bottom:calc(10px + env(safe-area-inset-bottom))}
+.pedal{flex:1;height:74px;border-radius:16px;border:2px solid rgba(255,255,255,.25);font-size:19px;font-weight:900;color:#fff;cursor:pointer;touch-action:none;user-select:none;-webkit-user-select:none;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px}
+.pedal small{font-size:11px;font-weight:700;opacity:.85}
+#brakeBtn{background:linear-gradient(180deg,#e05252,#b91c1c)}
+#gasBtn{background:linear-gradient(180deg,#34d399,#059669)}
+.pedal.on{filter:brightness(1.35);transform:scale(.97)}
+#splash{position:absolute;inset:0;z-index:8;cursor:pointer;background:#0e1a2b}
+#splash .art{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;animation:zoom 2s ease}
+@keyframes zoom{from{transform:scale(1.08)}to{transform:scale(1)}}
+#splash .shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(5,15,30,.1),rgba(5,15,30,.78))}
+.splash-in{position:absolute;inset:auto 0 9% 0;text-align:center;color:#fff}
+.splash-in .brand{display:flex;align-items:center;justify-content:center;gap:7px;font-weight:800;font-size:15px}
+.splash-in .brand img{width:26px;height:26px}
+.splash-in h2{margin:6px 0 2px;font-size:32px;text-shadow:0 3px 14px rgba(0,0,0,.6)}
+.splash-in .tap{color:#ffd94d;font-weight:800;animation:pulse 1s infinite alternate}
+@keyframes pulse{from{opacity:.55}to{opacity:1}}
+.overlay{position:absolute;inset:0;z-index:6;background:rgba(8,20,36,.92);display:flex;flex-direction:column;align-items:center;justify-content:flex-start;gap:9px;padding:18px 16px;overflow-y:auto;color:#fff;text-align:center;box-sizing:border-box}
+.overlay.hidden{display:none}
+.overlay h2{margin:4px 0 0;font-size:27px}
+.overlay p{margin:0;font-size:14px;opacity:.92}
+.big-btn{background:linear-gradient(90deg,#7c3aed,#06b6d4);color:#fff;border:0;border-radius:14px;padding:14px 34px;font-size:20px;font-weight:900;cursor:pointer;box-shadow:0 6px 18px rgba(6,182,212,.4)}
+.big-btn:active{transform:scale(.96)}
+.menu-btn{background:#16304d;color:#fff;border:1px solid #2c5a86;border-radius:12px;padding:11px 18px;font-size:15px;font-weight:800;cursor:pointer;width:min(320px,88%)}
+.menu-btn:active{transform:scale(.97)}
+.pick-row{display:flex;gap:8px;flex-wrap:wrap;justify-content:center;width:100%}
+.pick{background:#16304d;border:2px solid #2c5a86;border-radius:14px;padding:7px 6px 5px;width:96px;cursor:pointer;color:#fff;font-size:12px;font-weight:800}
+.pick img{width:84px;height:56px;object-fit:contain;display:block;margin:0 auto 3px}
+.pick.sel{border-color:#ffd94d;background:#1d4066}
+.pick.locked img{filter:grayscale(.85) brightness(.75)}
+.pick .price{color:#ffd94d;font-size:12px}
+.row-item{display:flex;align-items:center;gap:9px;background:#16304d;border:1px solid #2c5a86;border-radius:12px;padding:9px 12px;width:min(360px,94%);box-sizing:border-box;text-align:start}
+.row-item img{width:38px;height:38px;object-fit:contain}
+.row-item .grow{flex:1;min-width:0}
+.row-item b{font-size:14.5px;display:block}
+.row-item small{font-size:12px;opacity:.85;display:block}
+.buy-btn{background:linear-gradient(90deg,#f59e0b,#f97316);color:#fff;border:0;border-radius:10px;padding:8px 13px;font-weight:900;font-size:13.5px;cursor:pointer;white-space:nowrap}
+.buy-btn:disabled{filter:grayscale(.8);opacity:.55}
+.pips{letter-spacing:2px;color:#ffd94d;font-size:11px}
+#endStars{font-size:42px;letter-spacing:6px}
+.confetti{position:absolute;top:-30px;z-index:7;pointer-events:none;animation:fall linear forwards}
+@keyframes fall{to{transform:translateY(115vh) rotate(560deg)}}
+.cal{display:grid;grid-template-columns:repeat(7,1fr);gap:5px;width:min(340px,94%)}
+.cal div{background:#16304d;border:1px solid #2c5a86;border-radius:9px;padding:7px 0;font-size:12px;font-weight:800}
+.cal div.done{background:#14532d;border-color:#22c55e}
+.cal div.today{border-color:#ffd94d;color:#ffd94d}
+</style>
+</head>
+<body>
+<div class="game-wrap">
+ <div id="stage">
+  <div class="hud">
+   <div class="hud-row">
+    <a class="icon-btn" id="backBtn" href="../../../fr/" aria-label="Back">←</a>
+    <span class="cap">📏 <span id="hudDist">0 m</span></span>
+    <span class="cap"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/hill-climb-nova/item-coin.png" alt=""> <span id="hudCoins">0</span></span>
+    <span class="cap">🏆 <span id="hudBest">0 m</span></span>
+    <span style="flex:1"></span>
+    <button class="icon-btn" id="pauseBtn" aria-label="Pause">⏸</button>
+    <button class="icon-btn" id="soundBtn" aria-label="Sound">🔊</button>
+    <button class="icon-btn" id="fsBtn" aria-label="Fullscreen">⛶</button>
+   </div>
+   <div id="fuelBar"><div id="fuelFill"></div></div>
+  </div>
+  <div id="boardWrap"><canvas id="cv"></canvas><div id="banner"></div></div>
+  <div id="pedals">
+   <button class="pedal" id="brakeBtn">🛑 <span data-t="brake"></span><small data-t="brakeHint"></small></button>
+   <button class="pedal" id="gasBtn">🚀 <span data-t="gas"></span><small data-t="gasHint"></small></button>
+  </div>
+  <div id="splash"><img class="art" src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/hill-climb-nova/thumbnail.webp" alt="Hill Climb Nova"><div class="shade"></div>
+   <div class="splash-in"><div class="brand"><img src="../../../assets/images/ui/logo.png" alt="">GoPlayNova</div><h2>Hill Climb Nova</h2><div class="tap" data-t="tapStart"></div></div></div>
+  <div class="overlay hidden" id="menuOv">
+   <h2>⛰️ Hill Climb Nova</h2><p id="menuBest"></p>
+   <div class="pick-row" id="envRow"></div>
+   <div class="pick-row" id="vehRow"></div>
+   <button class="big-btn" id="playBtn"></button>
+   <button class="menu-btn" id="dailyBtn"></button>
+   <button class="menu-btn" id="upgBtn"></button>
+   <button class="menu-btn" id="misBtn"></button>
+   <button class="menu-btn" id="giftsBtn"></button>
+   <button class="menu-btn" id="achvBtn"></button>
+   <p style="font-size:13px" data-t="how"></p>
+  </div>
+  <div class="overlay hidden" id="panelOv"><h2 id="panelTitle"></h2><div id="panelBody" style="display:flex;flex-direction:column;gap:9px;align-items:center;width:100%"></div>
+   <button class="menu-btn" id="panelClose"></button></div>
+  <div class="overlay hidden" id="endOv"><h2 id="endTitle"></h2><div id="endStars"></div><p id="endText"></p>
+   <button class="big-btn" id="retryBtn"></button>
+   <button class="menu-btn" id="endMenuBtn"></button></div>
+  <div class="overlay hidden" id="pauseOv"><h2>⏸ <span data-t="pause"></span></h2>
+   <button class="big-btn" id="resumeBtn"></button>
+   <button class="menu-btn" id="pauseMenuBtn"></button></div>
+ </div>
+ <section class="game-info">
+  <h1>Hill Climb Nova — Grimpez, faites des saltos, allez le plus loin</h1>
+  <p>Les collines vous appellent ! Dans Hill Climb Nova, jeu de course en collines physique gratuit en ligne, vous conduisez une jeep sur des collines ondulantes infinies où la gravité est votre plus grand rival. Dosez gaz et frein pour grimper les pentes raides, décollez des crêtes et tournez en l'air pour atterrir des saltos parfaits et gagner des pièces bonus. Attrapez chaque bidon rouge avant la panne sèche, ramassez pièces et gemmes, et repoussez votre record à chaque course. Dépensez vos pièces pour 6 véhicules — buggy des dunes, pick-up, Moto X, monster truck et van safari — améliorez moteur, pneus, réservoir et adhérence sur 10 niveaux chacun, et ouvrez 4 décors, de la campagne ensoleillée aux dunes du désert, aux pics enneigés et à la Lune en faible gravité. Relevez 12 missions, le défi du jour, les cadeaux de série, les coffres d'étoiles et 8 succès. Tout est sauvegardé dans votre navigateur : sans téléchargement, sans compte, appuyez sur Jouer.</p>
+  <p>Comment jouer : maintenez GAZ pour accélérer et grimper, FREIN pour ralentir ou reculer. En l'air, GAZ vous penche en arrière et FREIN en avant — atterrissez un salto complet pour +150 pièces, mais jamais sur la tête du conducteur. Surveillez la jauge et attrapez les bidons rouges. Sur mobile, Jouer ouvre le plein écran comme un jeu Android.</p>
+    <!--gpn-below-->
+    <div class="details-card"><h2>Détails du jeu</h2><h3>Qu&#x27;est-ce que Hill Climb Nova ?</h3><p>Grimpez des collines infinies, attrapez l&#x27;essence, faites des saltos et débloquez 6 véhicules et 4 décors.</p><h3>Puis-je jouer à Hill Climb Nova sur mobile ?</h3><p>Oui — Hill Climb Nova est conçu pour le mobile avec des contrôles tactiles et un mode plein écran, et fonctionne aussi sur tablette et ordinateur.</p><h3>Hill Climb Nova est-il gratuit ?</h3><p>Oui, Hill Climb Nova est entièrement gratuit : sans téléchargement, sans inscription, sans compte. Votre progression est sauvegardée dans votre navigateur.</p><h3>Puis-je jouer à Hill Climb Nova en plein écran ?</h3><p>Oui. Appuyez sur Jouer et le jeu s&#x27;ouvre en plein écran pour une expérience proche d&#x27;une application ; utilisez le bouton retour du jeu pour revenir ici.</p></div>
+    <h2 class="tags-h">Étiquettes</h2>
+    <div class="chips"><a class="chip" href="../../categories/racing/">Course</a><a class="chip" href="../../categories/arcade/">Arcade</a><span class="chip static">Collines</span><span class="chip static">Conduite physique</span><span class="chip static">Saltos</span></div>
+    <div class="tabs" role="tablist"><button class="tab-btn active" type="button" role="tab" data-tab="related" aria-selected="true">Similaires</button><button class="tab-btn" type="button" role="tab" data-tab="popular" aria-selected="false">Populaires</button><button class="tab-btn" type="button" role="tab" data-tab="new" aria-selected="false">Nouveaux jeux</button></div>
+    <div class="tab-panel" data-panel="related"><div class="grid"><article class="card" data-tags="tir de bulles 120 niveaux"><a class="thumb" href="../bubble-pop-kingdom/"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/bubble-pop-kingdom/thumbnail.webp" alt="Bubble Pop Kingdom — Visez, tirez et éclatez les bulles assorties sur 120 niveaux colorés." width="1280" height="720" loading="lazy"></a><div class="card-body"><h3><a href="../bubble-pop-kingdom/">Bubble Pop Kingdom</a></h3><span class="stars" aria-hidden="true">★★★★★</span><p>Visez, tirez et éclatez les bulles assorties sur 120 niveaux colorés.</p><span class="cat-tag">Puzzle</span></div></article><article class="card" data-tags="course conduite nitro"><a class="thumb" href="../traffic-racer/"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/traffic-racer/thumbnail.webp" alt="Traffic Racer — Slalomez dans le trafic, activez le nitro et débloquez 6 voitures." width="1280" height="720" loading="lazy"></a><div class="card-body"><h3><a href="../traffic-racer/">Traffic Racer</a></h3><span class="stars" aria-hidden="true">★★★★☆</span><p>Slalomez dans le trafic, activez le nitro et débloquez 6 voitures.</p><span class="cat-tag">Course</span></div></article><article class="card" data-tags="lancer de couteaux timing 75 étapes"><a class="thumb" href="../knife-master/"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/knife-master/thumbnail.webp" alt="Knife Master — Lancez vos couteaux dans la bûche tournante — 75 étapes avec boss." width="1280" height="720" loading="lazy"></a><div class="card-body"><h3><a href="../knife-master/">Knife Master</a></h3><span class="stars" aria-hidden="true">★★★★☆</span><p>Lancez vos couteaux dans la bûche tournante — 75 étapes avec boss.</p><span class="cat-tag">Arcade</span></div></article><article class="card" data-tags="runner 3d trains"><a class="thumb" href="../subway-sprint/"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/subway-sprint/thumb-v2.webp" alt="Subway Sprint — Esquivez les trains, sautez les barrières et ramassez les pièces en 3D." width="1280" height="720" loading="lazy"><span class="ribbon">NOUVEAU</span></a><div class="card-body"><h3><a href="../subway-sprint/">Subway Sprint</a></h3><span class="stars" aria-hidden="true">★★★★★</span><p>Esquivez les trains, sautez les barrières et ramassez les pièces en 3D.</p><span class="cat-tag">Arcade</span></div></article><article class="card" data-tags="serpent .io arène bots"><a class="thumb" href="../snake-arena/"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/snake-arena/thumbnail.webp" alt="Snake Arena — Mangez les orbes, devenez énorme et piégez les serpents rivaux." width="1280" height="720" loading="lazy"><span class="ribbon">NOUVEAU</span></a><div class="card-body"><h3><a href="../snake-arena/">Snake Arena</a></h3><span class="stars" aria-hidden="true">★★★★☆</span><p>Mangez les orbes, devenez énorme et piégez les serpents rivaux.</p><span class="cat-tag">Arcade</span></div></article><article class="card" data-tags="idle clicker tycoon gains hors ligne"><a class="thumb" href="../capybara-tycoon/"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/capybara-tycoon/thumbnail.webp" alt="Capybara Tycoon — Touchez le capybara, bâtissez sa ville et gagnez même hors ligne." width="1280" height="720" loading="lazy"><span class="ribbon">NOUVEAU</span></a><div class="card-body"><h3><a href="../capybara-tycoon/">Capybara Tycoon</a></h3><span class="stars" aria-hidden="true">★★★★★</span><p>Touchez le capybara, bâtissez sa ville et gagnez même hors ligne.</p><span class="cat-tag">Arcade</span></div></article></div></div><div class="tab-panel" data-panel="popular" hidden><div class="grid"><article class="card" data-tags="match-3 joyaux 100 niveaux"><a class="thumb" href="../jewel-quest/"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/jewel-quest/thumbnail.webp" alt="Jewel Quest — Échangez les gemmes et créez des bombes de couleur sur 100 niveaux." width="1280" height="720" loading="lazy"></a><div class="card-body"><h3><a href="../jewel-quest/">Jewel Quest</a></h3><span class="stars" aria-hidden="true">★★★★★</span><p>Échangez les gemmes et créez des bombes de couleur sur 100 niveaux.</p><span class="cat-tag">Match-3</span></div></article><article class="card" data-tags="runner 3d trains"><a class="thumb" href="../subway-sprint/"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/subway-sprint/thumb-v2.webp" alt="Subway Sprint — Esquivez les trains, sautez les barrières et ramassez les pièces en 3D." width="1280" height="720" loading="lazy"><span class="ribbon">NOUVEAU</span></a><div class="card-body"><h3><a href="../subway-sprint/">Subway Sprint</a></h3><span class="stars" aria-hidden="true">★★★★★</span><p>Esquivez les trains, sautez les barrières et ramassez les pièces en 3D.</p><span class="cat-tag">Arcade</span></div></article><article class="card" data-tags="tir de bulles 120 niveaux"><a class="thumb" href="../bubble-pop-kingdom/"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/bubble-pop-kingdom/thumbnail.webp" alt="Bubble Pop Kingdom — Visez, tirez et éclatez les bulles assorties sur 120 niveaux colorés." width="1280" height="720" loading="lazy"></a><div class="card-body"><h3><a href="../bubble-pop-kingdom/">Bubble Pop Kingdom</a></h3><span class="stars" aria-hidden="true">★★★★★</span><p>Visez, tirez et éclatez les bulles assorties sur 120 niveaux colorés.</p><span class="cat-tag">Puzzle</span></div></article><article class="card" data-tags="mahjong connect tuiles 90 niveaux"><a class="thumb" href="../mahjong-garden/"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/mahjong-garden/thumbnail.webp" alt="Mahjong Garden — Reliez les tuiles identiques en deux virages max sur 90 niveaux." width="1280" height="720" loading="lazy"></a><div class="card-body"><h3><a href="../mahjong-garden/">Mahjong Garden</a></h3><span class="stars" aria-hidden="true">★★★★★</span><p>Reliez les tuiles identiques en deux virages max sur 90 niveaux.</p><span class="cat-tag">Mahjong</span></div></article><article class="card" data-tags="solitaire klondike défi quotidien"><a class="thumb" href="../solitaire-royal/"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/solitaire-royal/thumbnail.webp" alt="Solitaire Royal — Le solitaire Klondike classique, défi quotidien et indices." width="1280" height="720" loading="lazy"></a><div class="card-body"><h3><a href="../solitaire-royal/">Solitaire Royal</a></h3><span class="stars" aria-hidden="true">★★★★★</span><p>Le solitaire Klondike classique, défi quotidien et indices.</p><span class="cat-tag">Cartes</span></div></article><article class="card" data-tags="serpent .io arène bots"><a class="thumb" href="../snake-arena/"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/snake-arena/thumbnail.webp" alt="Snake Arena — Mangez les orbes, devenez énorme et piégez les serpents rivaux." width="1280" height="720" loading="lazy"><span class="ribbon">NOUVEAU</span></a><div class="card-body"><h3><a href="../snake-arena/">Snake Arena</a></h3><span class="stars" aria-hidden="true">★★★★☆</span><p>Mangez les orbes, devenez énorme et piégez les serpents rivaux.</p><span class="cat-tag">Arcade</span></div></article></div></div><div class="tab-panel" data-panel="new" hidden><div class="grid"><article class="card" data-tags="cuisine restaurant 40 jours"><a class="thumb" href="../burger-empire/"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/burger-empire/thumbnail.webp" alt="Burger Empire — Cuisinez burgers, frites et milkshakes, servez le rush sur 40 jours et améliorez votre cuisine." width="1280" height="720" loading="lazy"><span class="ribbon">NOUVEAU</span></a><div class="card-body"><h3><a href="../burger-empire/">Burger Empire</a></h3><span class="stars" aria-hidden="true">★★★★★</span><p>Cuisinez burgers, frites et milkshakes, servez le rush sur 40 jours et améliorez votre cuisine.</p><span class="cat-tag">Arcade</span></div></article><article class="card" data-tags="survie arène de tir tir auto"><a class="thumb" href="../monster-survivors/"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/monster-survivors/thumbnail.webp" alt="Monster Survivors — Guidez votre héros, tirez automatiquement sur les hordes, ramassez les gemmes XP et faites évoluer 5 armes — survivez 10 minutes !" width="1280" height="720" loading="lazy"><span class="ribbon">NOUVEAU</span></a><div class="card-body"><h3><a href="../monster-survivors/">Monster Survivors</a></h3><span class="stars" aria-hidden="true">★★★★★</span><p>Guidez votre héros, tirez automatiquement sur les hordes, ramassez les gemmes XP et faites évoluer 5 armes — survivez 10 minutes !</p><span class="cat-tag">Arcade</span></div></article><article class="card" data-tags="tower defense stratégie 30 niveaux"><a class="thumb" href="../tower-defense-kingdom/"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/tower-defense-kingdom/thumbnail.webp" alt="Tower Defense Kingdom — Construisez 5 types de tours, arrêtez les hordes et les boss, et défendez votre château sur 30 niveaux." width="1280" height="720" loading="lazy"><span class="ribbon">NOUVEAU</span></a><div class="card-body"><h3><a href="../tower-defense-kingdom/">Tower Defense Kingdom</a></h3><span class="stars" aria-hidden="true">★★★★★</span><p>Construisez 5 types de tours, arrêtez les hordes et les boss, et défendez votre château sur 30 niveaux.</p><span class="cat-tag">Stratégie</span></div></article><article class="card" data-tags="objets cachés cherche et trouve 36 niveaux"><a class="thumb" href="../hidden-treasure/"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/hidden-treasure/thumbnail.webp" alt="Hidden Treasure — Explorez 6 scènes magiques et trouvez chaque trésor caché sur 36 niveaux." width="1280" height="720" loading="lazy"><span class="ribbon">NOUVEAU</span></a><div class="card-body"><h3><a href="../hidden-treasure/">Hidden Treasure</a></h3><span class="stars" aria-hidden="true">★★★★★</span><p>Explorez 6 scènes magiques et trouvez chaque trésor caché sur 36 niveaux.</p><span class="cat-tag">Objets Cachés</span></div></article><article class="card" data-tags="habillage mode 12 thèmes"><a class="thumb" href="../fashion-studio/"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/fashion-studio/thumbnail.webp" alt="Fashion Studio — Habillez le mannequin avec 42 tenues, respectez 12 thèmes de mode et brillez sur le podium." width="1280" height="720" loading="lazy"><span class="ribbon">NOUVEAU</span></a><div class="card-body"><h3><a href="../fashion-studio/">Fashion Studio</a></h3><span class="stars" aria-hidden="true">★★★★★</span><p>Habillez le mannequin avec 42 tenues, respectez 12 thèmes de mode et brillez sur le podium.</p><span class="cat-tag">Filles</span></div></article><article class="card" data-tags="stationnement conduite 60 niveaux"><a class="thumb" href="../parking-master/"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/parking-master/thumbnail.webp" alt="Parking Master — Tournez, freinez et glissez dans la place lumineuse sur 60 niveaux." width="1280" height="720" loading="lazy"><span class="ribbon">NOUVEAU</span></a><div class="card-body"><h3><a href="../parking-master/">Parking Master</a></h3><span class="stars" aria-hidden="true">★★★★★</span><p>Tournez, freinez et glissez dans la place lumineuse sur 60 niveaux.</p><span class="cat-tag">Course</span></div></article></div></div>
+    <!--/gpn-below-->
+  </section>
+</div>
+<script>const LANG="fr";const T={"a1": "Premier trajet — terminer une course", "a2": "Héros des collines — 1 000 m", "a3": "Roi des montagnes — 2 500 m", "a4": "Maître des saltos — 10 saltos", "a5": "Garagiste — posséder 4 véhicules", "a6": "Tour du monde — débloquer tous les niveaux", "a7": "Conducteur riche — 10 000 pièces", "a8": "Fidèle — 7 jours de cadeaux", "achv": "Succès", "achvUnlocked": "Succès !", "best": "Record", "brake": "FREIN", "brakeHint": "freiner / reculer", "claim": "Réclamer", "close": "Fermer", "comeTomorrow": "Revenez demain", "crashed": "Crash !", "daily": "Défi du jour", "dailyGoal": "Atteignez {n} m aujourd'hui !", "env_country": "Campagne", "env_desert": "Désert", "env_moon": "Lune", "env_snow": "Pics enneigés", "finished": "Course terminée", "flip": "SALTO !", "flips": "Saltos", "fueled": "Plein fait !", "gas": "GAZ", "gasHint": "maintenir pour grimper · salto en l'air", "gifts": "Cadeaux & Calendrier", "how": "Maintenez GAZ pour grimper les collines, attrapez les bidons d'essence avant la panne sèche, ramassez les pièces et faites des saltos pour des bonus — mais n'atterrissez pas sur la tête du conducteur !", "lowFuel": "Essence faible !", "m1": "Atteindre 300 m", "m10": "Rester 3 secondes en l'air", "m11": "Parcourir 10 000 m au total", "m12": "Parcourir 50 000 m au total", "m2": "Atteindre 800 m", "m3": "Atteindre 1 500 m", "m4": "Atteindre 2 500 m", "m5": "Réussir votre premier salto", "m6": "Réussir 5 saltos au total", "m7": "Réussir 15 saltos au total", "m8": "Ramasser 100 pièces au total", "m9": "Ramasser 500 pièces au total", "maxed": "MAX", "menu": "Menu", "missions": "Missions", "newBest": "Nouveau record !", "outOfFuel": "Panne sèche !", "pause": "Pause", "play": "Jouer", "resume": "Reprendre", "retry": "Réessayer", "starChest": "Coffre d'étoiles !", "streak": "Jours de suite", "tapStart": "Touchez pour commencer", "u_engine": "Moteur", "u_engine_d": "Plus de puissance et de vitesse.", "u_fuel": "Réservoir", "u_fuel_d": "Roulez plus longtemps entre les bidons.", "u_grip": "Adhérence", "u_grip_d": "Grimpez des pentes plus raides sans patiner.", "u_tires": "Pneus", "u_tires_d": "Roulez plus loin avec moins de friction.", "upgrades": "Améliorations", "veh_buggy": "Buggy des dunes", "veh_jeep": "Jeep", "veh_monster": "Monster Truck", "veh_moto": "Moto X", "veh_truck": "Pick-up", "veh_van": "Van Safari"};</script>
+<script>
+/* Hill Climb Nova — pure physics/terrain core (also bot-tested in Node) */
+"use strict";
+function mulberry32(a){return function(){a|=0;a=a+0x6D2B79F5|0;let t=Math.imul(a^a>>>15,1|a);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296}}
+const ENVS=[
+ {id:"country",grav:22,price:0,rough:1},
+ {id:"desert",grav:22,price:4000,rough:1.12},
+ {id:"snow",grav:22,price:9000,rough:1.2},
+ {id:"moon",grav:9.5,price:18000,rough:1.05}];
+const VEHICLES=[
+ {id:"jeep",price:0,power:1,top:17,bodyW:2.9,wb:1.57,wr:0.43},
+ {id:"buggy",price:3000,power:1.12,top:19,bodyW:3.0,wb:1.62,wr:0.45},
+ {id:"truck",price:7000,power:1.22,top:20,bodyW:3.5,wb:1.89,wr:0.53},
+ {id:"moto",price:12000,power:1.35,top:23,bodyW:2.4,wb:1.3,wr:0.36},
+ {id:"monster",price:22000,power:1.5,top:24,bodyW:3.8,wb:2.05,wr:0.57},
+ {id:"van",price:35000,power:1.65,top:26,bodyW:3.7,wb:2.0,wr:0.56}];
+function makeTerrain(seed,rough){
+ const rnd=mulberry32(seed),ph=[];
+ for(let i=0;i<6;i++)ph.push(rnd()*Math.PI*2);
+ const A=[7.5,4.2,2.1,1.0,.45,.2],K=[.016,.037,.079,.16,.33,.7];
+ return function(x){
+  if(x<26)return 0;
+  const ramp=Math.min(1,(x-26)/140),grow=1+Math.min(.55,x/2600);
+  let h=0;for(let i=0;i<6;i++)h+=A[i]*Math.sin(K[i]*x+ph[i]);
+  return h*ramp*grow*(rough||1);
+ };
+}
+function slopeAt(terr,x){return (terr(x+.6)-terr(x-.6))/1.2}
+function fuelGapAt(x){return Math.min(330,205+x*.012)} /* metres between cans */
+function newVehicleState(){return{x:4,y:1.2,vx:0,vy:0,ang:0,av:0,wheelRot:0,grounded:false,airRot:0,airTime:0}}
+/* step(state, input{gas,brake}, dt, cfg{veh,env,terr,up}) mutates state.
+   World units = metres, y up. Returns events {flip:bool,headHit:bool} */
+function stepVehicle(s,inp,dt,cfg){
+ const veh=cfg.veh,env=cfg.env,terr=cfg.terr,up=cfg.up||{};
+ const engine=1+(up.engine||0)*.09, grip=1+(up.grip||0)*.07, tires=1+(up.tires||0)*.06;
+ const ev={flip:false,headHit:false};
+ s.vy-=env.grav*dt;
+ const cos=Math.cos(s.ang),sin=Math.sin(s.ang);
+ const wheels=[-veh.wb/2,veh.wb/2];let contacts=0;
+ for(const off of wheels){
+  const wx=s.x+cos*off+sin*veh.wr, wy=s.y+sin*off-cos*veh.wr;
+  const gy=terr(wx), pen=(gy+veh.wr)-wy;
+  if(pen>0){
+   contacts++;
+   const sl=slopeAt(terr,wx), inv=1/Math.hypot(1,sl);
+   const nx=-sl*inv, ny=inv; /* ground normal */
+   const vn=s.vx*nx+s.vy*ny;
+   if(vn<0){s.vx-=vn*nx;s.vy-=vn*ny}
+   s.x+=nx*pen*.55;s.y+=ny*pen*.55;
+   /* drive / brake along tangent */
+   const tx=inv, ty=sl*inv;
+   const vt=s.vx*tx+s.vy*ty;
+   if(inp.gas&&vt<veh.top*engine){
+    const f=15.5*veh.power*engine*grip*dt;
+    s.vx+=tx*f;s.vy+=ty*f;
+   }
+   if(inp.brake){
+    if(vt>0.6){const f=Math.min(vt,20*dt);s.vx-=tx*f;s.vy-=ty*f}
+    else if(vt>-7){const f=9*veh.power*dt;s.vx-=tx*f;s.vy-=ty*f}
+   }
+   /* rolling resistance + grip keeps car planted on slopes */
+   const drag=Math.exp(-dt*(inp.gas?.06:.55)/tires);
+   const vt2=s.vx*tx+s.vy*ty, vn2=s.vx*nx+s.vy*ny;
+   s.vx=tx*vt2*drag+nx*vn2; s.vy=ty*vt2*drag+ny*vn2;
+  }
+ }
+ const wasGrounded=s.grounded;
+ s.grounded=contacts>0;
+ if(s.grounded){
+  const target=Math.atan(slopeAt(terr,s.x));
+  let d=target-s.ang;while(d>Math.PI)d-=2*Math.PI;while(d<-Math.PI)d+=2*Math.PI;
+  s.av+=d*22*dt; s.av*=Math.exp(-9*dt);
+  if(!wasGrounded){ /* landing: count flips */
+   const flips=Math.abs(s.airRot)>5.2?Math.max(1,Math.round(Math.abs(s.airRot)/(Math.PI*2))):0;
+   if(flips>0&&Math.abs(d)<1.15)ev.flip=true;
+   s.airRot=0;s.airTime=0;
+  }
+ }else{
+  s.airTime+=dt;
+  if(inp.gas)s.av+=7.6*dt;       /* nose up */
+  if(inp.brake)s.av-=7.6*dt;     /* nose down */
+  s.av*=Math.exp(-.25*dt);
+  s.airRot+=s.av*dt;
+ }
+ s.ang+=s.av*dt;
+ s.x+=s.vx*dt; s.y+=s.vy*dt;
+ if(s.x<1.5){s.x=1.5;s.vx=Math.max(0,s.vx)}
+ s.wheelRot+=(s.vx*cos+s.vy*sin)/veh.wr*dt;
+ /* driver head point above body centre */
+ const hx=s.x-sin*1.05, hy=s.y+cos*1.05;
+ if(hy<terr(hx)+.12)ev.headHit=true;
+ return ev;
+}
+if(typeof module!=="undefined")module.exports={mulberry32,ENVS,VEHICLES,makeTerrain,slopeAt,fuelGapAt,newVehicleState,stepVehicle};
+
+/* Hill Climb Nova — game shell */
+const $=id=>document.getElementById(id);
+const IMG="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/hill-climb-nova/";
+const AUDIO="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/audio/hill-climb-nova/";
+let save;try{save=JSON.parse(localStorage.getItem("hillClimbNovaSaveV1"))||null}catch(e){save=null}
+if(!save)save={coins:250,best:{},veh:"jeep",env:"country",ownedVeh:["jeep"],ownedEnv:["country"],
+ up:{engine:0,tires:0,fuel:0,grip:0},sound:true,streak:0,lastGift:"",cal:{},missions:{},achv:{},
+ totalDist:0,totalFlips:0,totalCoins:0,runs:0,chests:0,dailyDone:""};
+function persist(){try{localStorage.setItem("hillClimbNovaSaveV1",JSON.stringify(save))}catch(e){}}
+const todayStr=()=>new Date().toISOString().slice(0,10);
+function sfx(n){if(!save.sound)return;try{const a=new Audio(AUDIO+n+".mp3");a.volume=.8;a.play().catch(()=>{})}catch(e){}}
+let musicEl=null,engineEl=null;
+function music(on){if(on&&save.sound){if(!musicEl){musicEl=new Audio(AUDIO+"music.mp3");musicEl.loop=true;musicEl.volume=.32}musicEl.play().catch(()=>{})}else if(musicEl)musicEl.pause()}
+function engineSnd(on,rpm){if(on&&save.sound){if(!engineEl){engineEl=new Audio(AUDIO+"engine.mp3");engineEl.loop=true;engineEl.volume=.4}engineEl.playbackRate=.7+Math.min(1.1,rpm||0);engineEl.play().catch(()=>{})}else if(engineEl)engineEl.pause()}
+/* ---------- assets ---------- */
+const IMGS={};
+function loadImg(key,src){const i=new Image();i.crossOrigin="anonymous";i.src=IMG+src;IMGS[key]=i;return i}
+ENVS.forEach(e=>{loadImg("bg-"+e.id,"bg-"+e.id+".webp");loadImg("ground-"+e.id,"ground-"+e.id+".webp")});
+VEHICLES.forEach(v=>loadImg("veh-"+v.id,"veh-"+v.id+".png"));
+["wheel","item-fuel","item-coin","item-gem","item-chest","item-star","item-gift","item-flag","item-sign"].forEach(k=>loadImg(k,k+".png"));
+/* ---------- state ---------- */
+let mode="menu",terr=null,veh=null,env=null,st=null,cam={x:0,y:0};
+let fuel=0,fuelMax=1,coinsRun=0,flipsRun=0,airBest=0,runSeed=1,dailyMode=false,dailyTarget=0;
+let pickups=[],particles=[],input={gas:false,brake:false},lastTs=0,ended=false,lowFuelWarned=false;
+const UPG=[{id:"engine",icon:"🚀"},{id:"tires",icon:"🛞"},{id:"fuel",icon:"⛽"},{id:"grip",icon:"🧲"}];
+const upCost=l=>Math.round(150*Math.pow(1.75,l));
+const MISSIONS=[
+ {id:"m1",goal:300,reward:300},{id:"m2",goal:800,reward:600},{id:"m3",goal:1500,reward:1200},
+ {id:"m4",goal:2500,reward:2500},{id:"m5",goal:1,reward:400,flip:1},{id:"m6",goal:5,reward:1000,flip:1},
+ {id:"m7",goal:15,reward:2500,flip:1},{id:"m8",goal:100,reward:500,coin:1},{id:"m9",goal:500,reward:1500,coin:1},
+ {id:"m10",goal:3,reward:800,air:1},{id:"m11",goal:10000,reward:3000,total:1},{id:"m12",goal:50000,reward:8000,total:1}];
+const ACHV=[{id:"a1"},{id:"a2"},{id:"a3"},{id:"a4"},{id:"a5"},{id:"a6"},{id:"a7"},{id:"a8"}];
+function achvDone(id){
+ const best=Math.max(0,...Object.values(save.best));
+ switch(id){case"a1":return save.runs>=1;case"a2":return best>=1000;case"a3":return best>=2500;
+ case"a4":return save.totalFlips>=10;case"a5":return save.ownedVeh.length>=4;case"a6":return save.ownedEnv.length>=4;
+ case"a7":return save.totalCoins>=10000;case"a8":return save.streak>=7}return false}
+function checkAchv(){ACHV.forEach(a=>{if(!save.achv[a.id]&&achvDone(a.id)){save.achv[a.id]=1;save.coins+=250;banner("🏅 "+T.achvUnlocked+" +250");sfx("unlock")}});persist()}
+/* ---------- UI text ---------- */
+document.querySelectorAll("[data-t]").forEach(el=>{el.textContent=T[el.dataset.t]||""});
+$("playBtn").textContent="▶ "+T.play;$("dailyBtn").textContent="📅 "+T.daily;
+$("upgBtn").textContent="⬆️ "+T.upgrades;$("misBtn").textContent="🎯 "+T.missions;
+$("giftsBtn").textContent="🎁 "+T.gifts;$("achvBtn").textContent="🏅 "+T.achv;
+$("panelClose").textContent=T.close;$("retryBtn").textContent="↻ "+T.retry;
+$("endMenuBtn").textContent=T.menu;$("pauseMenuBtn").textContent=T.menu;$("resumeBtn").textContent="▶ "+T.resume;
+$("soundBtn").textContent=save.sound?"🔊":"🔇";
+function banner(txt){const b=$("banner");b.textContent=txt;b.style.opacity=1;clearTimeout(b._t);b._t=setTimeout(()=>b.style.opacity=0,1600)}
+function confetti(){const stg=$("stage");for(let i=0;i<26;i++){const im=document.createElement("img");
+ im.src=IMG+(i%3?"item-coin.png":"item-star.png");im.className="confetti";
+ im.style.left=Math.random()*94+"%";im.style.width=(18+Math.random()*20)+"px";
+ im.style.animationDuration=(1.4+Math.random()*1.4)+"s";stg.appendChild(im);
+ setTimeout(()=>im.remove(),3200)}}
+function hud(){
+ $("hudDist").textContent=Math.max(0,Math.floor(st?st.x:0))+" m";
+ $("hudCoins").textContent=save.coins+coinsRun;
+ const b=save.best[save.env]||0;$("hudBest").textContent=b+" m";
+ const f=Math.max(0,fuel/fuelMax);$("fuelFill").style.width=(f*100)+"%";
+ $("fuelBar").classList.toggle("low",mode==="play"&&f<.22);
+}
+/* ---------- menu pickers ---------- */
+function renderPickers(){
+ $("envRow").innerHTML=ENVS.map(e=>{
+  const owned=save.ownedEnv.includes(e.id);
+  return `<button class="pick ${save.env===e.id?"sel":""} ${owned?"":"locked"}" data-env="${e.id}">
+   <img src="${IMG}bg-${e.id}.webp" alt="">${T["env_"+e.id]}<br>${owned?"✓":`<span class="price">🪙 ${e.price}</span>`}</button>`}).join("");
+ $("vehRow").innerHTML=VEHICLES.map(v=>{
+  const owned=save.ownedVeh.includes(v.id);
+  return `<button class="pick ${save.veh===v.id?"sel":""} ${owned?"":"locked"}" data-veh="${v.id}">
+   <img src="${IMG}veh-${v.id}.png" alt="">${T["veh_"+v.id]}<br>${owned?"✓":`<span class="price">🪙 ${v.price}</span>`}</button>`}).join("");
+ document.querySelectorAll("[data-env]").forEach(b=>b.onclick=()=>{const e=ENVS.find(x=>x.id===b.dataset.env);
+  if(save.ownedEnv.includes(e.id)){save.env=e.id;sfx("click")}
+  else if(save.coins>=e.price){save.coins-=e.price;save.ownedEnv.push(e.id);save.env=e.id;sfx("unlock");confetti()}
+  else{sfx("crash");return}persist();renderPickers();hud();preview()});
+ document.querySelectorAll("[data-veh]").forEach(b=>b.onclick=()=>{const v=VEHICLES.find(x=>x.id===b.dataset.veh);
+  if(save.ownedVeh.includes(v.id)){save.veh=v.id;sfx("click")}
+  else if(save.coins>=v.price){save.coins-=v.price;save.ownedVeh.push(v.id);save.veh=v.id;sfx("unlock");confetti()}
+  else{sfx("crash");return}persist();renderPickers();hud();preview();checkAchv()});
+ const best=Math.max(0,...Object.values(save.best));
+ $("menuBest").textContent="🏆 "+T.best+": "+best+" m   ·   🪙 "+save.coins;
+}
+/* ---------- panels ---------- */
+function openPanel(title,html){$("panelTitle").textContent=title;$("panelBody").innerHTML=html;
+ $("menuOv").classList.add("hidden");$("panelOv").classList.remove("hidden")}
+$("panelClose").onclick=()=>{$("panelOv").classList.add("hidden");showMenu()};
+$("upgBtn").onclick=()=>{const html=UPG.map(u=>{const l=save.up[u.id],max=l>=10,cost=upCost(l);
+ return `<div class="row-item"><span style="font-size:30px">${u.icon}</span><div class="grow">
+ <b>${T["u_"+u.id]} <span class="pips">${"●".repeat(l)}${"○".repeat(10-l)}</span></b>
+ <small>${T["u_"+u.id+"_d"]}</small></div>
+ <button class="buy-btn" data-up="${u.id}" ${max||save.coins<cost?"disabled":""}>${max?T.maxed:"🪙 "+cost}</button></div>`}).join("");
+ openPanel("⬆️ "+T.upgrades,html);
+ document.querySelectorAll("[data-up]").forEach(b=>b.onclick=()=>{const id=b.dataset.up,c=upCost(save.up[id]);
+  if(save.coins>=c&&save.up[id]<10){save.coins-=c;save.up[id]++;persist();sfx("unlock");$("upgBtn").onclick();hud()}})};
+$("misBtn").onclick=()=>{const best=Math.max(0,...Object.values(save.best));
+ const html=MISSIONS.map(m=>{let prog=m.flip?save.totalFlips:m.coin?save.totalCoins:m.air?(save.bestAir||0):m.total?save.totalDist:best;
+  const done=prog>=m.goal,claimed=save.missions[m.id];
+  return `<div class="row-item"><img src="${IMG}item-star.png"><div class="grow"><b>${T[m.id]}</b>
+  <small>${Math.min(Math.floor(prog),m.goal)} / ${m.goal}</small></div>
+  ${claimed?`<b>✓</b>`:`<button class="buy-btn" data-mis="${m.id}" ${done?"":"disabled"}>🪙 ${m.reward}</button>`}</div>`}).join("");
+ openPanel("🎯 "+T.missions,html);
+ document.querySelectorAll("[data-mis]").forEach(b=>b.onclick=()=>{const m=MISSIONS.find(x=>x.id===b.dataset.mis);
+  save.missions[m.id]=1;save.coins+=m.reward;persist();sfx("win");confetti();$("misBtn").onclick();hud()})};
+$("giftsBtn").onclick=()=>{
+ const today=todayStr(),canClaim=save.lastGift!==today;
+ const reward=100+((save.streak)%7)*50;
+ let cal="";const now=new Date();
+ for(let i=13;i>=0;i--){const d=new Date(now-i*864e5),k=d.toISOString().slice(0,10);
+  cal+=`<div class="${save.cal[k]?"done":""} ${k===today?"today":""}">${d.getDate()}${save.cal[k]?" ✓":""}</div>`}
+ openPanel("🎁 "+T.gifts,`<p>🔥 ${T.streak}: ${save.streak}</p><div class="cal">${cal}</div>
+  <button class="big-btn" id="claimBtn" ${canClaim?"":"disabled"}>${canClaim?"🎁 "+T.claim+" 🪙 "+reward:T.comeTomorrow}</button>`);
+ const cb=$("claimBtn");if(cb&&canClaim)cb.onclick=()=>{
+  const yest=new Date(Date.now()-864e5).toISOString().slice(0,10);
+  save.streak=save.lastGift===yest?save.streak+1:1;save.lastGift=today;save.cal[today]=1;
+  save.coins+=reward;persist();sfx("win");confetti();checkAchv();$("giftsBtn").onclick();hud()}};
+$("achvBtn").onclick=()=>{openPanel("🏅 "+T.achv,ACHV.map(a=>
+ `<div class="row-item"><img src="${IMG}item-gem.png" style="${save.achv[a.id]?"":"filter:grayscale(1);opacity:.45"}">
+  <div class="grow"><b>${T[a.id]}</b><small>${save.achv[a.id]?"✓ +250":"🪙 250"}</small></div></div>`).join(""))};
+/* ---------- run setup ---------- */
+function setupPickups(seed){
+ pickups=[];const rnd=mulberry32(seed^0x9e37);
+ let fx=150;while(fx<6000){pickups.push({type:"fuel",x:fx,taken:false});fx+=fuelGapAt(fx)}
+ let cx=60;while(cx<6000){const n=4+Math.floor(rnd()*5),arc=rnd()<.5;
+  for(let i=0;i<n;i++)pickups.push({type:rnd()<.06?"gem":"coin",x:cx+i*2.2,dy:arc?Math.sin(i/(n-1)*Math.PI)*2.4:0,taken:false});
+  cx+=55+rnd()*90}
+}
+function startRun(daily){
+ dailyMode=!!daily;ended=false;coinsRun=0;flipsRun=0;airBest=0;lowFuelWarned=false;particles=[];
+ env=ENVS.find(e=>e.id===save.env);veh=VEHICLES.find(v=>v.id===save.veh);
+ if(daily){const d=todayStr();runSeed=[...d].reduce((a,c)=>a*31+c.charCodeAt(0),7);
+  dailyTarget=600+(runSeed%900);banner("📅 "+T.dailyGoal.replace("{n}",dailyTarget))}
+ else runSeed=Math.floor(Math.random()*1e9);
+ terr=makeTerrain(runSeed,env.rough);setupPickups(runSeed);
+ st=newVehicleState();st.y=terr(st.x)+veh.wr+.7;
+ fuelMax=fuel=34+save.up.fuel*3.5;
+ cam.x=st.x;cam.y=st.y;
+ mode="play";save.runs++;persist();
+ $("menuOv").classList.add("hidden");$("endOv").classList.add("hidden");$("pauseOv").classList.add("hidden");
+ music(true);hud();
+ try{const el=$("stage");if(el.requestFullscreen&&!document.fullscreenElement)el.requestFullscreen().catch(()=>{})}catch(e){}
+}
+function endRun(reason){
+ if(ended)return;ended=true;mode="end";engineSnd(false);
+ const dist=Math.max(0,Math.floor(st.x));
+ const isBest=dist>(save.best[env.id]||0);
+ if(isBest)save.best[env.id]=dist;
+ save.totalDist+=dist;save.totalFlips+=flipsRun;save.totalCoins+=coinsRun;
+ save.bestAir=Math.max(save.bestAir||0,Math.round(airBest));
+ let bonus=0;
+ const chestAt=Math.floor(save.totalDist/5000);
+ if(chestAt>save.chests){bonus=500*(chestAt-save.chests);save.chests=chestAt}
+ let dailyBonus=0;
+ if(dailyMode&&dist>=dailyTarget&&save.dailyDone!==todayStr()){dailyBonus=800;save.dailyDone=todayStr()}
+ save.coins+=coinsRun+bonus+dailyBonus;persist();
+ $("endTitle").textContent=reason==="crash"?"💥 "+T.crashed:reason==="fuel"?"⛽ "+T.outOfFuel:"🏁 "+T.finished;
+ $("endStars").textContent=dist>=2000?"⭐⭐⭐":dist>=1000?"⭐⭐☆":dist>=400?"⭐☆☆":"☆☆☆";
+ $("endText").innerHTML=`📏 ${dist} m ${isBest?"· 🏆 "+T.newBest:""}<br>🪙 +${coinsRun}`+
+  (flipsRun?`<br>🤸 ${T.flips}: ${flipsRun}`:"")+
+  (bonus?`<br>🎁 ${T.starChest} +${bonus}`:"")+(dailyBonus?`<br>📅 ${T.daily} +${dailyBonus}`:"");
+ $("endOv").classList.remove("hidden");
+ if(reason==="crash")sfx("crash");else{sfx("win");confetti()}
+ checkAchv();hud();
+}
+/* ---------- input ---------- */
+function bindPedal(el,key){const on=e=>{e.preventDefault();input[key]=true;el.classList.add("on")};
+ const off=e=>{e.preventDefault();input[key]=false;el.classList.remove("on")};
+ el.addEventListener("pointerdown",on);el.addEventListener("pointerup",off);
+ el.addEventListener("pointerleave",off);el.addEventListener("pointercancel",off);
+ el.addEventListener("contextmenu",e=>e.preventDefault())}
+bindPedal($("gasBtn"),"gas");bindPedal($("brakeBtn"),"brake");
+addEventListener("keydown",e=>{if(e.key==="ArrowRight"||e.key==="d")input.gas=true;
+ if(e.key==="ArrowLeft"||e.key==="a")input.brake=true;
+ if(e.key===" "&&mode==="menu")startRun(false)});
+addEventListener("keyup",e=>{if(e.key==="ArrowRight"||e.key==="d")input.gas=false;
+ if(e.key==="ArrowLeft"||e.key==="a")input.brake=false});
+$("playBtn").onclick=()=>startRun(false);
+$("dailyBtn").onclick=()=>startRun(true);
+$("retryBtn").onclick=()=>startRun(dailyMode);
+function showMenu(){mode="menu";engineSnd(false);music(false);renderPickers();preview();
+ $("endOv").classList.add("hidden");$("pauseOv").classList.add("hidden");$("menuOv").classList.remove("hidden");hud()}
+$("endMenuBtn").onclick=showMenu;$("pauseMenuBtn").onclick=showMenu;
+$("pauseBtn").onclick=()=>{if(mode==="play"){mode="pause";engineSnd(false);$("pauseOv").classList.remove("hidden")}};
+$("resumeBtn").onclick=()=>{if(mode==="pause"){mode="play";$("pauseOv").classList.add("hidden")}};
+$("soundBtn").onclick=()=>{save.sound=!save.sound;persist();
+ $("soundBtn").textContent=save.sound?"🔊":"🔇";if(!save.sound){music(false);engineSnd(false)}else if(mode==="play")music(true)};
+$("fsBtn").onclick=()=>{try{if(document.fullscreenElement)document.exitFullscreen();
+ else $("stage").requestFullscreen().catch(()=>{})}catch(e){}};
+$("backBtn").onclick=e=>{if(document.fullscreenElement){e.preventDefault();document.exitFullscreen()}};
+/* ---------- rendering ---------- */
+const cv=$("cv"),ctx=cv.getContext("2d");
+function resize(){const r=$("boardWrap").getBoundingClientRect(),d=Math.min(2,devicePixelRatio||1);
+ cv.width=Math.round(r.width*d);cv.height=Math.round(r.height*d)}
+addEventListener("resize",resize);
+function preview(){ /* static scene behind menu */
+ env=ENVS.find(e=>e.id===save.env);veh=VEHICLES.find(v=>v.id===save.veh);
+ terr=makeTerrain(12345,env.rough);setupPickups(12345);
+ st=newVehicleState();st.x=14;st.y=terr(14)+veh.wr+.55;cam.x=16;cam.y=st.y+1;draw();
+}
+function draw(){
+ const W=cv.width,H=cv.height;if(!W)return;
+ const scale=W/26; /* metres across */
+ const camX=cam.x,camY=cam.y;
+ const sx=x=>(x-camX)*scale+W*.38, sy=y=>H*.62-(y-camY)*scale;
+ /* background parallax */
+ const bg=IMGS["bg-"+env.id];
+ if(bg&&bg.complete&&bg.naturalWidth){const bw=H*1.15,bh=H;
+  let off=-((camX*scale*.18)%bw);if(off>0)off-=bw;
+  for(let x=off;x<W;x+=bw)ctx.drawImage(bg,x,0,bw,bh)}
+ else{ctx.fillStyle="#87ceeb";ctx.fillRect(0,0,W,H)}
+ /* terrain */
+ const x0=camX-W/scale,x1=camX+W/scale;
+ ctx.beginPath();ctx.moveTo(sx(x0),H+4);
+ for(let x=x0;x<=x1;x+=.7)ctx.lineTo(sx(x),sy(terr(x)));
+ ctx.lineTo(sx(x1),H+4);ctx.closePath();
+ const gt=IMGS["ground-"+env.id];
+ if(gt&&gt.complete&&gt.naturalWidth){const pat=ctx.createPattern(gt,"repeat");
+  ctx.save();ctx.translate(-((camX*scale)%512),((camY*scale)%512));ctx.fillStyle=pat;
+  ctx.translate(((camX*scale)%512),-((camY*scale)%512));ctx.fill();ctx.restore()}
+ else{ctx.fillStyle="#5da244";ctx.fill()}
+ /* surface highlight */
+ ctx.beginPath();for(let x=x0;x<=x1;x+=.7){const px=sx(x),py=sy(terr(x));x===x0?ctx.moveTo(px,py):ctx.lineTo(px,py)}
+ ctx.strokeStyle="rgba(255,255,255,.35)";ctx.lineWidth=Math.max(2,scale*.07);ctx.stroke();
+ /* distance signs */
+ ctx.textAlign="center";
+ for(let m=100;m<x1;m+=100){if(m<x0)continue;const px=sx(m),py=sy(terr(m));
+  const si=IMGS["item-sign"];if(si&&si.complete)ctx.drawImage(si,px-scale*.55,py-scale*1.5,scale*1.1,scale*1.1);
+  ctx.fillStyle="#fff";ctx.font=`900 ${Math.round(scale*.42)}px system-ui`;
+  ctx.strokeStyle="rgba(0,0,0,.55)";ctx.lineWidth=3;
+  ctx.strokeText(m+"m",px,py-scale*1.62);ctx.fillText(m+"m",px,py-scale*1.62)}
+ /* pickups */
+ for(const p of pickups){if(p.taken||p.x<x0||p.x>x1)continue;
+  const py=sy(terr(p.x)+1.05+(p.dy||0)),px=sx(p.x);
+  if(p.type==="fuel"){const im=IMGS["item-fuel"];const s=scale*1.25;
+   if(im&&im.complete)ctx.drawImage(im,px-s/2,py-s,s,s);
+   ctx.fillStyle="#fff";ctx.font=`900 ${Math.round(scale*.4)}px system-ui`;
+   ctx.strokeStyle="rgba(0,0,0,.5)";ctx.lineWidth=3;ctx.strokeText("⛽",px,py-s-4);ctx.fillText("⛽",px,py-s-4)}
+  else{const im=IMGS[p.type==="gem"?"item-gem":"item-coin"];const s=scale*(p.type==="gem"?.95:.8);
+   const bob=Math.sin(performance.now()/300+p.x)*scale*.06;
+   if(im&&im.complete)ctx.drawImage(im,px-s/2,py-s/2+bob,s,s)}}
+ /* particles */
+ for(const pt of particles){ctx.globalAlpha=Math.max(0,pt.life);
+  if(pt.img){const s=scale*pt.size;ctx.drawImage(pt.img,sx(pt.x)-s/2,sy(pt.y)-s/2,s,s)}
+  else{ctx.fillStyle=pt.color;ctx.beginPath();ctx.arc(sx(pt.x),sy(pt.y),scale*pt.size,0,7);ctx.fill()}}
+ ctx.globalAlpha=1;
+ /* vehicle */
+ if(st){ctx.save();ctx.translate(sx(st.x),sy(st.y));ctx.rotate(-st.ang);
+  const bw=veh.bodyW*scale,img=IMGS["veh-"+veh.id];
+  const bh=img&&img.naturalWidth?bw*img.naturalHeight/img.naturalWidth:bw*.55;
+  /* wheels first (behind body bottom edge) */
+  const wrPx=veh.wr*scale,wheel=IMGS.wheel;
+  for(const off of[-veh.wb/2,veh.wb/2]){ctx.save();ctx.translate(off*scale,veh.wr*scale*.92);
+   ctx.rotate(st.wheelRot);
+   if(wheel&&wheel.complete)ctx.drawImage(wheel,-wrPx,-wrPx,wrPx*2,wrPx*2);
+   ctx.restore()}
+  if(img&&img.complete&&img.naturalWidth)ctx.drawImage(img,-bw/2,-bh+veh.wr*scale*1.55,bw,bh);
+  ctx.restore()}
+}
+/* ---------- main loop ---------- */
+function frame(ts){
+ requestAnimationFrame(frame);
+ const dt=Math.min(.033,(ts-lastTs)/1000||.016);lastTs=ts;
+ if(mode==="play"&&st){
+  const sub=2;
+  for(let i=0;i<sub;i++){
+   const ev=stepVehicle(st,input,dt/sub,{veh,env,terr,up:save.up});
+   if(ev.flip){flipsRun++;coinsRun+=150;banner("🤸 "+T.flip+" +150");sfx("flip");
+    for(let k=0;k<10;k++)particles.push({x:st.x,y:st.y+1.5,vx:(Math.random()-.5)*6,vy:Math.random()*5,life:1,size:.5,img:IMGS["item-star"]})}
+   if(ev.headHit){endRun("crash");break}
+  }
+  if(mode==="play"){
+   fuel-=dt*(input.gas?1:.55);
+   airBest=Math.max(airBest,st.airTime);
+   if(fuel<fuelMax*.22&&!lowFuelWarned){lowFuelWarned=true;banner("⛽ "+T.lowFuel)}
+   /* pickups */
+   for(const p of pickups){if(p.taken)continue;
+    if(Math.abs(p.x-st.x)<1.5&&Math.abs((terr(p.x)+1.05+(p.dy||0))-st.y)<2.1){
+     p.taken=true;
+     if(p.type==="fuel"){fuel=fuelMax;lowFuelWarned=false;banner("⛽ "+T.fueled);sfx("fuel")}
+     else{coinsRun+=p.type==="gem"?50:10;sfx("coin");
+      particles.push({x:p.x,y:st.y+1.4,vx:0,vy:2.5,life:.8,size:.55,img:IMGS["item-star"]})}}}
+   if(st.grounded&&input.gas&&Math.abs(st.vx)>3&&Math.random()<.5)
+    particles.push({x:st.x-Math.cos(st.ang)*1.4,y:terr(st.x)+.25,vx:-st.vx*.25,vy:1.2,life:.7,size:.16,color:"rgba(210,190,160,.8)"});
+   if(fuel<=0&&st.grounded&&Math.hypot(st.vx,st.vy)<.45)endRun("fuel");
+   engineSnd(true,Math.abs(st.vx)/veh.top+(input.gas?.35:0));
+   cam.x+=(st.x+st.vx*.35-cam.x)*Math.min(1,dt*4);
+   cam.y+=(st.y+1.2-cam.y)*Math.min(1,dt*3.2);
+   hud();
+  }
+ }
+ for(const pt of particles){pt.x+=pt.vx*dt;pt.y+=pt.vy*dt;pt.vy-=6*dt;pt.life-=dt*1.1}
+ particles=particles.filter(p=>p.life>0);
+ if(mode!=="menu"||st)draw();
+}
+/* ---------- boot ---------- */
+resize();setTimeout(resize,60);
+renderPickers();preview();hud();
+requestAnimationFrame(frame);
+(function(){const splash=$("splash");let gone=false;
+ const dismiss=()=>{if(gone)return;gone=true;splash.style.display="none";sfx("splash");showMenu()};
+ splash.onclick=dismiss;setTimeout(dismiss,1800)})();
+
+</script>
+<script src="../../../assets/js/portal.js?v=3"></script>
+</body>
+</html>
