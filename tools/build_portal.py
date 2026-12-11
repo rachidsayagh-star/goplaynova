@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""GoPlayNova portal generator — Y8-inspired layout, GoPlayNova identity.
+"""GoPlayNova portal generator — Responsive game discovery portal.
 
 One template source -> homepages, category pages, legal-page chrome and
 game-page below-stage sections in EN / AR (Fusha) / FR.
@@ -139,8 +139,8 @@ CAT_ORDER = ["puzzle", "arcade", "match-3", "mahjong", "cards", "racing"]
 
 UI = {
     "en": dict(dir="ltr", lang_label="🌐 EN", selection="Our selection", new_games="New games",
-        most_played="Most Played", all_games="All Games", games_word="games", game_word="game",
-        plus="PLUS", search_ph="Search games…", search_label="Search games", menu="Menu",
+        most_played="Popular picks", all_games="All Games", games_word="games", game_word="game",
+        plus="View all" , search_ph="Search games…", search_label="Search games", menu="Menu",
         close="Close", categories="Categories", legal="Legal", languages="Languages",
         privacy="Privacy Policy", terms="Terms of Service", about="About Us", contact="Contact",
         cookies="Cookie Policy", footer_about="Free online games in your browser — no download, no sign-up. Play on mobile and desktop, in English, Arabic and French.",
@@ -166,7 +166,7 @@ UI = {
         ga4="Yes. Press Play and the game opens in fullscreen for an app-like experience; use the back button in the game to return here.",
         no_results="No games found", results_for="Results"),
     "ar": dict(dir="rtl", lang_label="🌐 عربي", selection="مختاراتنا", new_games="ألعاب جديدة",
-        most_played="الأكثر لعبًا", all_games="جميع الألعاب", games_word="ألعاب", game_word="لعبة",
+        most_played="ألعاب مختارة", all_games="جميع الألعاب", games_word="ألعاب", game_word="لعبة",
         plus="المزيد", search_ph="ابحث عن لعبة…", search_label="البحث عن الألعاب", menu="القائمة",
         close="إغلاق", categories="التصنيفات", legal="روابط قانونية", languages="اللغات",
         privacy="سياسة الخصوصية", terms="شروط الاستخدام", about="من نحن", contact="اتصل بنا",
@@ -193,8 +193,8 @@ UI = {
         ga4="نعم. اضغط العب وتفتح اللعبة بملء الشاشة لتجربة تشبه التطبيقات، واستخدم زر الرجوع داخل اللعبة للعودة إلى هنا.",
         no_results="لا توجد ألعاب مطابقة", results_for="النتائج"),
     "fr": dict(dir="ltr", lang_label="🌐 FR", selection="Notre sélection", new_games="Nouveaux jeux",
-        most_played="Les plus joués", all_games="Tous les jeux", games_word="jeux", game_word="jeu",
-        plus="PLUS", search_ph="Rechercher un jeu…", search_label="Rechercher des jeux", menu="Menu",
+        most_played="Jeux à découvrir", all_games="Tous les jeux", games_word="jeux", game_word="jeu",
+        plus="Tout voir", search_ph="Rechercher un jeu…", search_label="Rechercher des jeux", menu="Menu",
         close="Fermer", categories="Catégories", legal="Légal", languages="Langues",
         privacy="Politique de confidentialité", terms="Conditions d'utilisation", about="À propos", contact="Contact",
         cookies="Politique relative aux cookies", footer_about="Des jeux gratuits en ligne dans votre navigateur — sans téléchargement ni inscription. Jouez sur mobile et ordinateur, en anglais, arabe et français.",
@@ -266,8 +266,8 @@ def card(g, lang, from_dir, lazy=True):
         '<div class="card-body"><h3><a href="%s">%s</a></h3>%s<p>%s</p>'
         '<span class="cat-tag">%s</span></div></article>'
     ) % (esc(" ".join(tags[lang]).lower()), href, img,
-         esc("%s — %s" % (title, desc[lang])), ' loading="lazy"' if lazy else "",
-         ribbon, href, esc(title), stars_html(stars), esc(desc[lang]),
+         esc(title), ' loading="lazy"' if lazy else "",
+         ribbon, href, esc(title), "", esc(desc[lang]),
          esc(CATS[cats[0]][2][lang]))
 
 def icon(path, color):
@@ -308,7 +308,8 @@ def chrome(lang, from_dir, equiv):
     <button class="icon-btn" id="menuBtn" type="button" aria-label="{esc(ui['menu'])}" aria-expanded="false" aria-controls="drawer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z" fill="currentColor"/></svg></button>
     <a class="brand" href="{home}"><img src="{rel(from_dir, 'assets/images/ui/logo.png')}" alt="GoPlayNova logo" width="34" height="34"><span class="logo">GoPlayNova</span></a>
     <div class="header-actions">
-      <button class="icon-btn" id="searchBtn" type="button" aria-label="{esc(ui['search_label'])}" aria-expanded="false" aria-controls="searchBar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 2a8 8 0 1 0 4.9 14.3l5 5 1.4-1.4-5-5A8 8 0 0 0 10 2zm0 2a6 6 0 1 1 0 12 6 6 0 0 1 0-12z" fill="currentColor"/></svg></button>
+      <a class="header-browse" href="{home}#all-games">{esc(ui['all_games'])}</a>
+      <button class="icon-btn" id="searchBtn" type="button" aria-label="{esc(ui['search_label'])}" aria-expanded="false" aria-controls="searchBar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 2a8 8 0 1 0 4.9 14.3l5 5 1.4-1.4-5-5A8 8 0 0 0 10 2zm0 2a6 6 0 1 1 0 12 6 6 0 0 1 0-12z" fill="currentColor"/></svg><span class="search-button-label">{esc(ui["search_label"])}</span></button>
       <button class="icon-btn" id="themeBtn" type="button" aria-label="Light mode" title="Light mode">☀️</button>
       <button class="icon-btn" id="langCycle" type="button" data-next="{rel(from_dir, equiv[nxt])}" aria-label="Switch language">{ui['lang_label']}</button>
     </div>
@@ -316,7 +317,7 @@ def chrome(lang, from_dir, equiv):
   <div class="search-bar" id="searchBar" hidden>
     <div class="search-in">
       <input type="search" id="searchInput" placeholder="{esc(ui['search_ph'])}" aria-label="{esc(ui['search_label'])}" autocomplete="off">
-      <div class="search-results" id="searchResults" role="listbox" aria-label="{esc(ui['results_for'])}"></div>
+      <div class="search-results" id="searchResults" data-empty="{esc(ui["no_results"])}" role="listbox" aria-label="{esc(ui['results_for'])}"></div>
     </div>
   </div>
 </header>
@@ -394,7 +395,19 @@ def build_home(lang):
     ui = UI[lang]
     from_dir = home_dir(lang)
     equiv = {l: home_dir(l) for l in LANGS}
-    sel = "".join(card(GAME[s], lang, from_dir, lazy=False) for s in SELECTION)
+    hero = GAME["subway-sprint"]
+    play_now = {"en":"Play now", "ar":"العب الآن", "fr":"Jouer maintenant"}[lang]
+    featured = {"en":"Featured game", "ar":"لعبة مميزة", "fr":"Jeu à découvrir"}[lang]
+    headline = {"en":"Find your next game.", "ar":"اكتشف لعبتك القادمة", "fr":"Trouvez votre prochain jeu."}[lang]
+    intro = {"en":"Free browser games, ready whenever you are.", "ar":"ألعاب مجانية في متصفحك، جاهزة في أي وقت.", "fr":"Des jeux gratuits, prêts à vous divertir."}[lang]
+    recent = {"en":"Recently opened", "ar":"ألعاب فتحتها مؤخرًا", "fr":"Jeux ouverts récemment"}[lang]
+    favorites = {"en":"Your favorites", "ar":"ألعابك المفضلة", "fr":"Vos favoris"}[lang]
+    cat_navigation = "".join(
+        '<a href="%s" class="genre-link">%s<span>%s</span></a>' %
+        (rel(from_dir, cat_dir(lang, c)), icon(CATS[c][1], CATS[c][0]), esc(CATS[c][2][lang]))
+        for c in CAT_ORDER)
+    feature_side = "".join(card(GAME[slug], lang, from_dir, lazy=False) for slug in ["jewel-quest","traffic-racer"])
+
     blocks = []
     for c in CAT_ORDER:
         games = cat_games(c)
@@ -413,32 +426,41 @@ def build_home(lang):
     new_row = "".join(card(GAME[s], lang, from_dir) for s in NEWEST)
     pop_row = "".join(card(GAME[s], lang, from_dir) for s in MOST_PLAYED)
     all_grid = "".join(card(g, lang, from_dir) for g in GAMES)
-    body = f"""<body>
+    body = f"""<body class="portal-page">
 {chrome(lang, from_dir, equiv)}
 <main class="wrap">
-  <section class="section selection">
-    <div class="section-head"><h2>{esc(ui['selection'])}</h2><span class="free-badge">{esc(ui['free_badge'])}</span></div>
-    {scroll_row(sel)}
+  <div class="welcome"><div><h1>{esc(headline)}</h1><p>{esc(intro)}</p></div><a class="browse-link" href="#all-games">{esc(ui['all_games'])}</a></div>
+  <section class="featured-layout" aria-label="{esc(featured)}">
+    <div class="feature-main">
+      <img class="feature-art" src="{rel(from_dir, "assets/images/subway-sprint/feature.webp")}" alt="" fetchpriority="high" width="1280" height="590">
+      <div class="feature-copy">
+        <span class="feature-kicker">{esc(featured)} · 3D</span>
+        <h2>{esc(hero[1])}</h2><p>{esc(hero[6][lang])}</p>
+        <a class="play-cta" href="{rel(from_dir, game_dir(lang, hero[0]))}"><span aria-hidden="true">▶</span>{esc(play_now)}</a>
+      </div>
+    </div>
+    <div class="feature-side">{feature_side}</div>
   </section>
-  {''.join(blocks)}
-  <div class="promo-tiles">
-    <a class="promo-tile promo-new" href="#new-games"><span class="promo-ico">✦</span>{esc(ui['new_games'])}</a>
-    <a class="promo-tile promo-pop" href="#most-played"><span class="promo-ico">★</span>{esc(ui['most_played'])}</a>
-  </div>
+  <nav class="genre-nav" aria-label="{esc(ui['categories'])}">{cat_navigation}</nav>
+  <section class="section library-section" id="recent-games" hidden>
+    <div class="section-head"><h2>{esc(recent)}</h2></div><div class="row-scroll"><div class="row-track" id="recentTrack"></div></div>
+  </section>
+  <section class="section library-section" id="favorite-games" hidden>
+    <div class="section-head"><h2>{esc(favorites)}</h2></div><div class="row-scroll"><div class="row-track" id="favoriteTrack"></div></div>
+  </section>
   <section class="section" id="new-games">
-    <div class="section-head"><h2>{esc(ui['new_games'])}</h2></div>
-    {scroll_row(new_row)}
-  </section>
-  <section class="section" id="most-played">
-    <div class="section-head"><h2>{esc(ui['most_played'])}</h2></div>
-    {scroll_row(pop_row)}
+    <div class="section-head"><h2>{esc(ui['new_games'])}</h2></div>{scroll_row(new_row)}
   </section>
   <section class="section" id="all-games">
     <div class="section-head"><h2>{esc(ui['all_games'])}</h2><span class="game-count">{count_label(lang, len(GAMES))}</span></div>
     <div class="grid">{all_grid}</div>
   </section>
+  <section class="section" id="most-played">
+    <div class="section-head"><h2>{esc(ui['most_played'])}</h2></div>{scroll_row(pop_row)}
+  </section>
+  {''.join(blocks)}
   <section class="seo-card">
-    <h1>{esc(ui['seo_h1'])}</h1>
+    <h2>{esc(ui['seo_h1'])}</h2>
     <p>{esc(ui['seo_p1'])}</p>
     <div class="seo-more" id="seoMore" hidden><p>{esc(ui['seo_p2'])}</p><p>{esc(ui['seo_p3'])}</p></div>
     <button class="read-more" id="seoToggle" type="button" aria-expanded="false"
@@ -494,7 +516,7 @@ def build_category(lang, cat):
 <link rel="icon" href="{rel(from_dir, 'assets/images/ui/favicon.png')}">
 <link rel="apple-touch-icon" href="{rel(from_dir, 'assets/images/ui/apple-touch-icon.png')}">
 <script>(function(){{try{{if(localStorage.getItem('gpn-theme')==='light')document.documentElement.setAttribute('data-theme','light');}}catch(e){{}}}})();</script>
-<link rel="stylesheet" href="{rel(from_dir, 'assets/css/style.css')}?v=2">
+<link rel="stylesheet" href="{rel(from_dir, 'assets/css/style.css')}?v=3">
 <script type="application/ld+json">{ld}</script>
 <link rel="manifest" href="{rel(from_dir, 'manifest.json')}">
 <meta name="theme-color" content="#0b1026">
@@ -514,7 +536,7 @@ def build_category(lang, cat):
     faq = "".join("<h3>%s</h3><p>%s</p>" % (esc(q), esc(a)) for q, a in [
         (ui["faq_q1"].format(cat=names[lang]), descs[lang]),
         (ui["faq_q2"], ui["faq_a2"]), (ui["faq_q3"], ui["faq_a3"]), (ui["faq_q4"], ui["faq_a4"])])
-    body = f"""<body>
+    body = f"""<body class="portal-page">
 {chrome(lang, from_dir, equiv)}
 <main class="wrap">
   <section class="cat-hero" style="--tint:{tint}">
@@ -571,7 +593,7 @@ def below_stage(lang, slug, from_dir):
     <!--/gpn-below-->"""
 
 def version_css(s):
-    return re.sub(r'(assets/css/style\.css)(\?v=\d+)?"', r'\1?v=2"', s)
+    return re.sub(r'(assets/css/style\.css)(\?v=\d+)?"', r'\1?v=3"', s)
 
 
 def patch_game_page(lang, slug):
@@ -602,7 +624,7 @@ def patch_legal(lang, page):
     path = legal_path(lang, page)
     from_dir = home_dir(lang)
     equiv = {l: legal_path(l, page) for l in LANGS}
-    s = version_css(read(path))
+    s = version_css(read(path)).replace('<body>', '<body class="portal-page">', 1)
     s = re.sub(r'<header class="site-header">.*?</header>\s*'
                r'(?:<div class="scrim".*?</aside>\s*)?'
                r'(?:<script type="application/json" id="gpn-search-index">.*?</script>\s*)?',
