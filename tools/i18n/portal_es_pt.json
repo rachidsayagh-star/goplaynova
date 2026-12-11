@@ -347,6 +347,24 @@
      "60 fases"
     ]
    }
+  },
+  "parking-master": {
+   "desc": {
+    "es": "Gira, frena y entra en la plaza brillante en 60 niveles de aparcamiento.",
+    "pt": "Vire, freie e entre na vaga brilhante em 60 fases de estacionamento."
+   },
+   "tags": {
+    "es": [
+     "Aparcamiento",
+     "Conducción",
+     "60 niveles"
+    ],
+    "pt": [
+     "Estacionamento",
+     "Direção",
+     "60 fases"
+    ]
+   }
   }
  },
  "lang_names": {
