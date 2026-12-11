@@ -1,0 +1,51 @@
+name: Prepare Subway Sprint R2 release
+on:
+  push:
+    branches: [migration/subway-r2-v8]
+    paths: ['.github/workflows/prepare-subway-r2-release.yml']
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: e8534073360c9cb195cbcb1e00666610db4fdcb7
+          fetch-depth: 1
+      - name: Switch only Subway Sprint media references
+        run: |
+          git checkout -b migration/subway-r2-release
+          python3 - <<'PY'
+          from pathlib import Path
+          import re,subprocess
+          root=Path('.')
+          base='https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/'
+          pat=re.compile(r'(?:https://(?:goplaynova\.com|rachidsayagh-star\.github\.io/goplaynova)/|(?:\.\./)+|(?<![\w/]))assets/images/subway-sprint/(thumbnail\.webp|char-[1-6]\.png|chest\.png)(?:\?v=\d+)?')
+          files=subprocess.check_output(['git','ls-files','*.html'],text=True).splitlines()
+          count=0;pages=0
+          for f in files:
+           p=Path(f);s=p.read_text();n,k=pat.subn(lambda m:base+'images/subway-sprint/v8/'+m.group(1),s)
+           if f in ['games/subway-sprint/index.html','ar/games/subway-sprint/index.html','fr/games/subway-sprint/index.html']:
+            assert 'subway-game.js?v=8' in n and 'street-runner.js?v=6' in n, f
+            n=n.replace('subway-game.js?v=8','subway-game.js?v=9')
+           if n!=s:p.write_text(n);pages+=1;count+=k
+          p=Path('assets/js/subway-game.js');s=p.read_text();old="const IMG=assetRoot+'images/subway-sprint/', AUD=assetRoot+'audio/subway-sprint/';\nconst MODELS=assetRoot+'models/subway-sprint/';"
+          assert s.count(old)==1
+          s=s.replace(old,"const mediaRoot='"+base+"';\nconst IMG=mediaRoot+'images/subway-sprint/v8/', AUD=mediaRoot+'audio/subway-sprint/v8/';\nconst MODELS=mediaRoot+'models/subway-sprint/v8/';");p.write_text(s)
+          media=[p for kind in ('models','audio','images') for p in Path('assets',kind,'subway-sprint').glob('*') if p.suffix.lower() in ('.glb','.jpg','.mp3','.png','.webp')]
+          assert len(media)==63
+          for p in media:p.unlink()
+          for f in files:
+           s=Path(f).read_text();assert not pat.search(s),f
+          print(f'Changed {pages} pages, {count} media references and 1 JS file; removed {len(media)} files')
+          PY
+          node --check assets/js/subway-game.js
+          git diff --check
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -A
+          git commit -m 'Serve Subway Sprint media from verified Cloudflare R2 objects'
+          git push origin HEAD:refs/heads/migration/subway-r2-release
+          git rev-parse HEAD
