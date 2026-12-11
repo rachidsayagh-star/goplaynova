@@ -19,12 +19,12 @@
 <meta property="og:title" content="Beat Maker Studio — Juego Gratis de Crear Beats y Música Online | GoPlayNova">
 <meta property="og:description" content="Juega a Beat Maker Studio gratis online: toca los pads para crear beats con batería, bajo, sintetizador, piano, guitarra y voces. Secuenciador de 16 pasos, 6 beats predefinidos, 4 kits desbloqueables, 12 desafíos y códigos para compartir. ¡Sin descargar!">
 <meta property="og:url" content="https://rachidsayagh-star.github.io/goplaynova/es/games/beat-maker-studio/">
-<meta property="og:image" content="https://rachidsayagh-star.github.io/goplaynova/assets/images/beat-maker-studio/thumbnail.webp">
+<meta property="og:image" content="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/beat-maker-studio/thumbnail.webp">
 <meta property="og:locale" content="es_ES">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Beat Maker Studio — Juego Gratis de Crear Beats y Música Online | GoPlayNova">
 <meta name="twitter:description" content="Juega a Beat Maker Studio gratis online: toca los pads para crear beats con batería, bajo, sintetizador, piano, guitarra y voces. Secuenciador de 16 pasos, 6 beats predefinidos, 4 kits desbloqueables, 12 desafíos y códigos para compartir. ¡Sin descargar!">
-<meta name="twitter:image" content="https://rachidsayagh-star.github.io/goplaynova/assets/images/beat-maker-studio/thumbnail.webp">
+<meta name="twitter:image" content="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/beat-maker-studio/thumbnail.webp">
 <meta name="theme-color" content="#1b1035">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -37,7 +37,7 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "VideoGame", "name": "Beat Maker Studio", "url": "https://rachidsayagh-star.github.io/goplaynova/es/games/beat-maker-studio/", "inLanguage": "es", "description": "Juega a Beat Maker Studio gratis online: toca los pads para crear beats con batería, bajo, sintetizador, piano, guitarra y voces. Secuenciador de 16 pasos, 6 beats predefinidos, 4 kits desbloqueables, 12 desafíos y códigos para compartir. ¡Sin descargar!", "genre": "Music Beat Maker", "gamePlatform": "Web browser", "applicationCategory": "Game", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}</script>
 <style>
 .game-wrap{max-width:1060px;margin:0 auto;padding:10px 16px 16px;display:flex;flex-direction:column;min-height:100dvh;box-sizing:border-box}
-#stage{position:relative;display:flex;flex-direction:column;border-radius:14px;overflow:hidden;background:#1b1035 url(https://rachidsayagh-star.github.io/goplaynova/assets/images/beat-maker-studio/bg-studio.webp) center/cover;border:1px solid #4c2a85;width:min(97vw,470px,calc((100dvh - 215px)*0.625));min-width:min(97vw,270px);margin:0 auto;max-height:100dvh}
+#stage{position:relative;display:flex;flex-direction:column;border-radius:14px;overflow:hidden;background:#1b1035 url(https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/beat-maker-studio/bg-studio.webp) center/cover;border:1px solid #4c2a85;width:min(97vw,470px,calc((100dvh - 215px)*0.625));min-width:min(97vw,270px);margin:0 auto;max-height:100dvh}
 :fullscreen #stage{width:min(100vw,calc((100dvh - 200px)*0.625));max-height:100dvh;border-radius:0}
 .hud{flex:0 0 auto;background:rgba(24,12,48,.96);padding:6px 8px;z-index:4;box-sizing:border-box;padding-top:calc(6px + env(safe-area-inset-top))}
 .hud-row{display:flex;gap:6px;flex-wrap:wrap;align-items:center}
@@ -126,8 +126,8 @@
   <div class="hud">
    <div class="hud-row">
     <a class="icon-btn" id="backBtn" href="../../" aria-label="Back">←</a>
-    <span class="cap"><img src="https://rachidsayagh-star.github.io/goplaynova/assets/images/beat-maker-studio/icon-coin.png" alt=""> <span id="hudCoins">0</span></span>
-    <span class="cap"><img src="https://rachidsayagh-star.github.io/goplaynova/assets/images/beat-maker-studio/icon-star.png" alt=""> <span id="hudStars">0</span></span>
+    <span class="cap"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/beat-maker-studio/icon-coin.png" alt=""> <span id="hudCoins">0</span></span>
+    <span class="cap"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/beat-maker-studio/icon-star.png" alt=""> <span id="hudStars">0</span></span>
     <span style="flex:1"></span>
     <button class="icon-btn" id="menuBtn" aria-label="Menu">☰</button>
     <button class="icon-btn" id="soundBtn" aria-label="Sound">🔊</button>
@@ -135,7 +135,7 @@
    <div id="goalWrap">🎧 <span id="goalTxt"></span><div id="goalTrack"><div id="goalBar"></div></div></div>
   </div>
   <div id="djBar">
-   <img id="mascot" src="https://rachidsayagh-star.github.io/goplaynova/assets/images/beat-maker-studio/mascot.png" alt="DJ Nova">
+   <img id="mascot" src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/beat-maker-studio/mascot.png" alt="DJ Nova">
    <button class="big-btn" id="playBtn"></button>
    <div id="tempoWrap"><span data-t="tempo"></span><input type="range" id="bpm" min="70" max="160" value="112"><span id="bpmVal">112 BPM</span></div>
   </div>
@@ -147,18 +147,18 @@
   </div>
   <div id="msg"></div>
   <div id="bottomBar">
-   <button class="tool-btn" id="kitsBtn"><img src="https://rachidsayagh-star.github.io/goplaynova/assets/images/beat-maker-studio/icon-vinyl.png" alt=""><span data-t="kits"></span></button>
-   <button class="tool-btn" id="chBtn"><img src="https://rachidsayagh-star.github.io/goplaynova/assets/images/beat-maker-studio/icon-star.png" alt=""><span data-t="challenge"></span></button>
-   <button class="tool-btn" id="randomBtn"><img src="https://rachidsayagh-star.github.io/goplaynova/assets/images/beat-maker-studio/inst-synth.png" alt=""><span data-t="random"></span></button>
-   <button class="tool-btn" id="clearBtn"><img src="https://rachidsayagh-star.github.io/goplaynova/assets/images/beat-maker-studio/inst-drums.png" alt=""><span data-t="clear"></span></button>
-   <button class="tool-btn" id="shareBtn"><img src="https://rachidsayagh-star.github.io/goplaynova/assets/images/beat-maker-studio/inst-vocals.png" alt=""><span data-t="share"></span></button>
-   <button class="tool-btn" id="giftsBtn"><img src="https://rachidsayagh-star.github.io/goplaynova/assets/images/beat-maker-studio/icon-gift.png" alt=""><span data-t="gifts"></span><span class="badge" id="giftBadge"></span><span class="badge" id="chestBadge" style="inset-inline-end:22px"></span></button>
-   <button class="tool-btn" id="achvBtn"><img src="https://rachidsayagh-star.github.io/goplaynova/assets/images/beat-maker-studio/icon-trophy.png" alt=""><span data-t="achv"></span></button>
+   <button class="tool-btn" id="kitsBtn"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/beat-maker-studio/icon-vinyl.png" alt=""><span data-t="kits"></span></button>
+   <button class="tool-btn" id="chBtn"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/beat-maker-studio/icon-star.png" alt=""><span data-t="challenge"></span></button>
+   <button class="tool-btn" id="randomBtn"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/beat-maker-studio/inst-synth.png" alt=""><span data-t="random"></span></button>
+   <button class="tool-btn" id="clearBtn"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/beat-maker-studio/inst-drums.png" alt=""><span data-t="clear"></span></button>
+   <button class="tool-btn" id="shareBtn"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/beat-maker-studio/inst-vocals.png" alt=""><span data-t="share"></span></button>
+   <button class="tool-btn" id="giftsBtn"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/beat-maker-studio/icon-gift.png" alt=""><span data-t="gifts"></span><span class="badge" id="giftBadge"></span><span class="badge" id="chestBadge" style="inset-inline-end:22px"></span></button>
+   <button class="tool-btn" id="achvBtn"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/beat-maker-studio/icon-trophy.png" alt=""><span data-t="achv"></span></button>
   </div>
-  <div id="splash"><img class="art" src="https://rachidsayagh-star.github.io/goplaynova/assets/images/beat-maker-studio/thumbnail.webp" alt="Beat Maker Studio"><div class="shade"></div>
+  <div id="splash"><img class="art" src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/beat-maker-studio/thumbnail.webp" alt="Beat Maker Studio"><div class="shade"></div>
    <div class="splash-in"><div class="brand"><img src="../../../assets/images/ui/logo.png" alt="">GoPlayNova</div><h2>Beat Maker Studio</h2><div class="tap" data-t="tapStart"></div></div></div>
   <div class="overlay" id="menuOv">
-   <img class="hero-img" src="https://rachidsayagh-star.github.io/goplaynova/assets/images/beat-maker-studio/mascot.png" alt="">
+   <img class="hero-img" src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/beat-maker-studio/mascot.png" alt="">
    <h2>🎧 Beat Maker Studio</h2>
    <button class="row-item" id="dailyBtn"></button>
    <h3 data-t="presets"></h3>
@@ -194,12 +194,12 @@
    <button class="menu-btn close-ov" data-t="close"></button>
   </div>
   <div class="overlay hidden" id="giftsOv">
-   <img class="hero-img" src="https://rachidsayagh-star.github.io/goplaynova/assets/images/beat-maker-studio/icon-gift.png" alt="">
+   <img class="hero-img" src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/beat-maker-studio/icon-gift.png" alt="">
    <h2 data-t="dailyGift"></h2><p id="giftInfo"></p>
    <div class="cal" id="giftCal"></div>
    <button class="buy-btn" id="claimBtn"></button>
    <h3 data-t="starChest"></h3>
-   <img class="hero-img" src="https://rachidsayagh-star.github.io/goplaynova/assets/images/beat-maker-studio/icon-chest.png" alt="">
+   <img class="hero-img" src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/beat-maker-studio/icon-chest.png" alt="">
    <p id="chestInfo"></p>
    <button class="buy-btn" id="chestBtn" data-t="claim"></button>
    <button class="menu-btn close-ov" data-t="close"></button>
@@ -209,7 +209,7 @@
    <button class="menu-btn close-ov" data-t="close"></button>
   </div>
   <div class="overlay hidden" id="winOv" style="justify-content:center">
-   <img class="hero-img" src="https://rachidsayagh-star.github.io/goplaynova/assets/images/beat-maker-studio/icon-trophy.png" alt="">
+   <img class="hero-img" src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/beat-maker-studio/icon-trophy.png" alt="">
    <div class="stars" id="winStars"></div>
    <h2 data-t="chTitle"></h2><p id="winText"></p>
    <button class="big-btn" id="nextBtn" data-t="challenge"></button>
@@ -233,8 +233,8 @@
 <script>const LANG="es";const T={"tapStart": "Toca para empezar", "play": "▶ Reproducir beat", "pause": "⏸ Pausa", "gifts": "Regalos", "achv": "Premios", "menu": "Menú", "close": "Cerrar", "kits": "Kits", "presets": "Preajustes", "challenge": "Desafíos", "share": "Compartir", "daily": "Beat del Día", "clear": "Borrar", "random": "Aleatorio", "how": "Toca los pads para crear tu bucle: 6 instrumentos × 16 pasos. Pulsa reproducir, cambia el tempo, remezcla 6 beats, desbloquea los kits Electro, Rock y Jazz, supera 12 desafíos de recrear el beat y comparte tu beat con un código.", "goal": "Estrellas {n}/36 · Desafíos {c}/12", "tempo": "Tempo", "needCoins": "Necesitas {n} monedas", "unlocked": "Desbloqueado ✓", "kit_pop": "Kit Pop", "kit_electro": "Kit Electro", "kit_rock": "Kit Rock", "kit_jazz": "Kit Jazz", "inst_drums": "Batería", "inst_bass": "Bajo", "inst_synth": "Sintetizador", "inst_piano": "Piano", "inst_guitar": "Guitarra", "inst_vocals": "Voces", "p0": "Pop Soleado", "p1": "Neón Drive", "p2": "Escenario Rock", "p3": "Café Jazz", "p4": "Groove Funk", "p5": "Onda Chill", "chTitle": "Recrea el Beat", "chHow": "Escucha el beat objetivo y reconstrúyelo en los pads. 70 % = 1 estrella, 85 % = 2, 95 % = 3.", "listen": "▶ Escuchar", "check": "Comprobar mi beat", "match": "Coincidencia: {n} %", "chWin": "¡Gran oído! +{c} monedas", "chFail": "Todavía no: escucha otra vez y ajusta.", "dailyDone": "Bonus del beat del día: +100 monedas.", "dailyAgain": "Beat del día hecho: vuelve mañana.", "shareTitle": "Comparte tu beat", "shareHow": "Copia este código y envíaselo a un amigo. Pega un código para cargar su beat.", "copy": "Copiar código", "copied": "¡Copiado!", "load": "Cargar código", "badCode": "Ese código no es válido.", "saveSlot": "Guardar {n}", "loadSlot": "Cargar {n}", "saved": "¡Guardado!", "starChest": "Cofre estrella", "chestReady": "¡{n} cofre listo para abrir!", "chestHint": "Gana estrellas para llenar cofres (cada 6)", "dailyGift": "Regalo diario", "streakDays": "Días de racha: {n}", "comeTomorrow": "Vuelve mañana", "claim": "Reclamar", "lockedAchv": "Bloqueado", "free": "Gratis", "yourBeat": "Tu beat", "targetBeat": "Beat objetivo", "a1": "Primer Beat: reproduce con 8 pads o más", "a2": "Remezclador: carga un preajuste", "a3": "Buen Oído: termina 3 desafíos", "a4": "Oído Perfecto: 3 estrellas en un desafío", "a5": "Coleccionista: ten 3 kits", "a6": "DJ del Día: termina un beat diario", "a7": "Fiel: racha de 7 días", "a8": "Productor Estrella: gana 24 estrellas"};</script>
 <script>
 "use strict";
-const MEDIA="https://rachidsayagh-star.github.io/goplaynova/assets/images/beat-maker-studio/";
-const AUDIO="https://rachidsayagh-star.github.io/goplaynova/assets/audio/beat-maker-studio/";
+const MEDIA="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/beat-maker-studio/";
+const AUDIO="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/audio/beat-maker-studio/";
 const $=id=>document.getElementById(id);
 const fmt=(s,o)=>s.replace(/\{(\w+)\}/g,(m,k)=>o[k]!==undefined?o[k]:m);
 const todayStr=()=>{const d=new Date();return d.getFullYear()+"-"+(d.getMonth()+1)+"-"+d.getDate();};

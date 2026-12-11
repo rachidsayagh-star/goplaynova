@@ -22,7 +22,7 @@ BASE = "https://rachidsayagh-star.github.io/goplaynova"
 # domain is connected.
 MEDIA_BASE = "https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev"
 LOCAL_MEDIA_GAMES = {"subway-sprint"}
-LOCAL_THUMB_GAMES = {"beat-maker-studio"}  # R2 token invalid 2026-12-11 mid-upload; media in repo until reconnect, then migrate
+LOCAL_THUMB_GAMES = set()  # Beat Maker media migrated to R2 2026-12-11 after token reconnect
 # New Nova thumbnail lives on R2 (cache-busted name); game files untouched.
 THUMB_OVERRIDE = {}  # ChatGPT refreshed subway thumbnail.webp in repo 2026-12-11 (PR #6); keep local path
 LANGS = ["en", "ar", "fr", "es", "pt"]
