@@ -581,6 +581,26 @@
     "es": "Toca los pads para crear beats con 6 instrumentos, remezcla preajustes, desbloquea kits y comparte tu código.",
     "pt": "Toque nos pads para criar beats com 6 instrumentos, remisture predefinições, desbloqueie kits e partilhe o seu código."
    }
+  },
+  "canyon-rally": {
+   "tags": {
+    "es": [
+     "Rally",
+     "3D",
+     "Derrape",
+     "3 rutas"
+    ],
+    "pt": [
+     "Rali",
+     "3D",
+     "Derrapagem",
+     "3 percursos"
+    ]
+   },
+   "desc": {
+    "es": "Compite en tres rutas de montaña, derrapa y adelanta con nitro.",
+    "pt": "Corra em três percursos de montanha, derrape e ultrapasse com nitro."
+   }
   }
  },
  "lang_names": {

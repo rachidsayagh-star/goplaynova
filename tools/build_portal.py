@@ -36,7 +36,7 @@ def ensure_ga(s):
 LOCAL_MEDIA_GAMES = {"subway-sprint"}
 LOCAL_THUMB_GAMES = set()  # Beat Maker media migrated to R2 2026-12-11 after token reconnect
 # New Nova thumbnail lives on R2 (cache-busted name); game files untouched.
-THUMB_OVERRIDE = {}  # ChatGPT refreshed subway thumbnail.webp in repo 2026-12-11 (PR #6); keep local path
+THUMB_OVERRIDE = {"subway-sprint": "assets/images/subway-sprint/v8/thumbnail.webp", "canyon-rally": "assets/images/canyon-rally/thumbnail-v1.webp"}
 LANGS = ["en", "ar", "fr", "es", "pt"]
 # Language option labels written IN the current page language (owner order
 # 2026-12-11): Arabic pages show الإنجليزية/العربية/الفرنسية, etc.
@@ -229,13 +229,16 @@ GAMES = [
      {"en": "Tap pads to make beats with 6 instruments, remix presets, unlock kits and share your beat code.",
       "ar": "انقر الوسادات لصنع الإيقاعات بـ6 آلات وأعد مزج الإيقاعات الجاهزة وافتح المجموعات وشارك رمز إيقاعك.",
       "fr": "Touchez les pads pour créer des beats avec 6 instruments, remixez, débloquez des kits et partagez votre code."}),
+    ("canyon-rally", "Canyon Rally 3D", ["racing"], 0, True,
+     {"en": ["Rally", "3D", "Drift", "3 routes"], "ar": ["رالي", "ثلاثي الأبعاد", "انزلاق", "3 مسارات"], "fr": ["Rallye", "3D", "Dérapage", "3 parcours"]},
+     {"en": "Race three mountain routes against rivals, drift around curves and boost with nitro.", "ar": "تسابق في ثلاثة مسارات جبلية، وانزلق في المنعطفات واستخدم النيترو لتجاوز منافسيك.", "fr": "Affrontez vos rivaux sur trois parcours de montagne, dérapez et utilisez le nitro."}),
 ]
 GAME = {g[0]: g for g in GAMES}
 SELECTION = ["jewel-quest", "subway-sprint", "bubble-pop-kingdom", "capybara-tycoon",
              "snake-arena", "knife-master", "fruit-merge", "mahjong-garden"]
 MOST_PLAYED = ["jewel-quest", "subway-sprint", "bubble-pop-kingdom", "mahjong-garden",
                "solitaire-royal", "snake-arena", "knife-master", "capybara-tycoon"]
-NEWEST = ["beat-maker-studio", "escape-room-mysteries", "coloring-book-studio", "penalty-kings", "monkey-mart-tycoon", "arrow-escape", "territory-io-arena", "hill-climb-nova", "burger-empire", "monster-survivors", "tower-defense-kingdom", "hidden-treasure", "fashion-studio", "parking-master", "basketball-duel", "word-quest", "capybara-tycoon", "screw-sort-master", "snake-arena",
+NEWEST = ["canyon-rally", "beat-maker-studio", "escape-room-mysteries", "coloring-book-studio", "penalty-kings", "monkey-mart-tycoon", "arrow-escape", "territory-io-arena", "hill-climb-nova", "burger-empire", "monster-survivors", "tower-defense-kingdom", "hidden-treasure", "fashion-studio", "parking-master", "basketball-duel", "word-quest", "capybara-tycoon", "screw-sort-master", "snake-arena",
           "knife-master", "fruit-merge", "block-nova"]
 
 # slug -> tint, icon svg path, names, short desc, long desc per lang
@@ -475,6 +478,7 @@ def thumb_url(slug, from_dir):
     return MEDIA_BASE + "/" + thumb(slug)
 
 def stars_html(n):
+    if not n: return ""
     return '<span class="stars" aria-hidden="true">' + "★" * n + "☆" * (5 - n) + "</span>"
 
 def card(g, lang, from_dir, lazy=True):
