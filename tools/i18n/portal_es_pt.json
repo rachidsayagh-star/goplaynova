@@ -509,6 +509,24 @@
      "100 níveis"
     ]
    }
+  },
+  "monkey-mart-tycoon": {
+   "desc": {
+    "es": "Llena estanterías, atiende a clientes animales, contrata monos ayudantes y expande tu imperio de supermercado.",
+    "pt": "Encha prateleiras, atenda clientes animais, contrate macacos ajudantes e expanda seu império de supermercado."
+   },
+   "tags": {
+    "es": [
+     "Tycoon Idle",
+     "Supermercado",
+     "Mono"
+    ],
+    "pt": [
+     "Tycoon Idle",
+     "Supermercado",
+     "Macaco"
+    ]
+   }
   }
  },
  "lang_names": {

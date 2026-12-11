@@ -196,13 +196,18 @@ GAMES = [
      {"en": "Tap arrow tiles to slide them out in the right order and reveal hidden pictures across 100 levels.",
       "ar": "انقر بلاطات الأسهم لإخراجها بالترتيب الصحيح واكشف الصور المخفية عبر 100 مستوى.",
       "fr": "Touchez les tuiles flèches pour les faire sortir dans le bon ordre et révélez les images cachées sur 100 niveaux."}),
+    ("monkey-mart-tycoon", "Monkey Mart Tycoon", ["arcade"], 5, True,
+     {"en": ["Idle Tycoon", "Supermarket", "Monkey"], "ar": ["إمبراطورية خاملة", "سوبر ماركت", "قرد"], "fr": ["Tycoon Idle", "Supermarché", "Singe"]},
+     {"en": "Stock shelves, serve animal customers, hire monkey helpers and expand your supermarket empire.",
+      "ar": "املأ الرفوف واخدم الزبائن من الحيوانات ووظّف قرودًا مساعدة ووسّع إمبراطورية السوبر ماركت.",
+      "fr": "Remplissez les rayons, servez les clients animaux, embauchez des singes et agrandissez votre supermarché."}),
 ]
 GAME = {g[0]: g for g in GAMES}
 SELECTION = ["jewel-quest", "subway-sprint", "bubble-pop-kingdom", "capybara-tycoon",
              "snake-arena", "knife-master", "fruit-merge", "mahjong-garden"]
 MOST_PLAYED = ["jewel-quest", "subway-sprint", "bubble-pop-kingdom", "mahjong-garden",
                "solitaire-royal", "snake-arena", "knife-master", "capybara-tycoon"]
-NEWEST = ["arrow-escape", "territory-io-arena", "hill-climb-nova", "burger-empire", "monster-survivors", "tower-defense-kingdom", "hidden-treasure", "fashion-studio", "parking-master", "basketball-duel", "word-quest", "capybara-tycoon", "screw-sort-master", "snake-arena",
+NEWEST = ["monkey-mart-tycoon", "arrow-escape", "territory-io-arena", "hill-climb-nova", "burger-empire", "monster-survivors", "tower-defense-kingdom", "hidden-treasure", "fashion-studio", "parking-master", "basketball-duel", "word-quest", "capybara-tycoon", "screw-sort-master", "snake-arena",
           "knife-master", "traffic-racer", "fruit-merge", "block-nova"]
 
 # slug -> tint, icon svg path, names, short desc, long desc per lang

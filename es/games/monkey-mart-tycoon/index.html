@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+<title>Monkey Mart Tycoon — Juego tycoon de supermercado idle gratis online | GoPlayNova</title>
+<meta name="description" content="Juega a Monkey Mart Tycoon gratis online: llena las estanterías, atiende a clientes animales, contrata monos ayudantes, desbloquea 6 departamentos y expande tu supermercado. Ganancias sin conexión y metas diarias, ¡sin descargar!">
+<meta name="keywords" content="monkey mart, juego tycoon idle, juego de supermercado, juego de mono, juego idle, juego de gestión, juegos gratis online, jugar online gratis, juegos arcade">
+<meta name="robots" content="index, follow">
+<link rel="alternate" hreflang="en" href="https://rachidsayagh-star.github.io/goplaynova/games/monkey-mart-tycoon/">
+<link rel="alternate" hreflang="ar" href="https://rachidsayagh-star.github.io/goplaynova/ar/games/monkey-mart-tycoon/">
+<link rel="alternate" hreflang="fr" href="https://rachidsayagh-star.github.io/goplaynova/fr/games/monkey-mart-tycoon/">
+<link rel="alternate" hreflang="es" href="https://rachidsayagh-star.github.io/goplaynova/es/games/monkey-mart-tycoon/">
+<link rel="alternate" hreflang="pt" href="https://rachidsayagh-star.github.io/goplaynova/pt/games/monkey-mart-tycoon/">
+<link rel="alternate" hreflang="x-default" href="https://rachidsayagh-star.github.io/goplaynova/games/monkey-mart-tycoon/">
+<link rel="canonical" href="https://rachidsayagh-star.github.io/goplaynova/es/games/monkey-mart-tycoon/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="GoPlayNova">
+<meta property="og:title" content="Monkey Mart Tycoon — Juego tycoon de supermercado idle gratis online | GoPlayNova">
+<meta property="og:description" content="Juega a Monkey Mart Tycoon gratis online: llena las estanterías, atiende a clientes animales, contrata monos ayudantes, desbloquea 6 departamentos y expande tu supermercado. Ganancias sin conexión y metas diarias, ¡sin descargar!">
+<meta property="og:url" content="https://rachidsayagh-star.github.io/goplaynova/es/games/monkey-mart-tycoon/">
+<meta property="og:image" content="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/monkey-mart-tycoon/thumbnail.webp">
+<meta property="og:locale" content="es_ES">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Monkey Mart Tycoon — Juego tycoon de supermercado idle gratis online | GoPlayNova">
+<meta name="twitter:description" content="Juega a Monkey Mart Tycoon gratis online: llena las estanterías, atiende a clientes animales, contrata monos ayudantes, desbloquea 6 departamentos y expande tu supermercado. Ganancias sin conexión y metas diarias, ¡sin descargar!">
+<meta name="twitter:image" content="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/monkey-mart-tycoon/thumbnail.webp">
+<meta name="theme-color" content="#1b1035">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="manifest" href="../../../manifest.json">
+<link rel="apple-touch-icon" href="../../../assets/images/ui/logo.png">
+<link rel="icon" href="../../../assets/images/ui/favicon.png">
+<script>(function(){try{if(localStorage.getItem('gpn-theme')==='light'){document.documentElement.setAttribute('data-theme','light');var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute('content','#f3f5ff');}}catch(e){}})();</script>
+<link rel="stylesheet" href="../../../assets/css/style.css?v=10">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "VideoGame", "name": "Monkey Mart Tycoon", "url": "https://rachidsayagh-star.github.io/goplaynova/es/games/monkey-mart-tycoon/", "inLanguage": "es", "description": "Juega a Monkey Mart Tycoon gratis online: llena las estanterías, atiende a clientes animales, contrata monos ayudantes, desbloquea 6 departamentos y expande tu supermercado. Ganancias sin conexión y metas diarias, ¡sin descargar!", "genre": "Idle Tycoon", "gamePlatform": "Web browser", "applicationCategory": "Game", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}</script>
+<style>
+.game-wrap{max-width:1060px;margin:0 auto;padding:10px 16px 16px;display:flex;flex-direction:column;min-height:100dvh;box-sizing:border-box}
+#stage{position:relative;display:flex;flex-direction:column;border-radius:14px;overflow:hidden;background:#1b1035;border:1px solid #4c2a85;width:min(97vw,470px,calc((100dvh - 150px)*0.62));min-width:min(97vw,270px);margin:0 auto;max-height:100dvh}
+:fullscreen #stage{width:min(100vw,calc(100dvh*0.62));max-height:100dvh;border-radius:0}
+.hud{flex:0 0 auto;background:rgba(24,12,48,.98);padding:6px 8px;z-index:4;box-sizing:border-box}
+.hud-row{display:flex;gap:6px;flex-wrap:wrap;align-items:center}
+.hud .cap{background:#2c1854;border:1px solid #5b3a9e;border-radius:999px;padding:3px 10px;font-size:12.5px;font-weight:700;white-space:nowrap;color:#fff;display:inline-flex;align-items:center;gap:4px}
+.hud .cap img{width:16px;height:16px}
+.hud .icon-btn{display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;flex:0 0 34px;border-radius:50%;background:#2c1854;border:1px solid #5b3a9e;color:#fff;font-size:16px;font-weight:800;cursor:pointer;text-decoration:none;padding:0}
+.hud .icon-btn:active{transform:scale(.93)}
+#goalWrap{margin-top:6px;background:#2c1854;border:1px solid #5b3a9e;border-radius:10px;padding:4px 9px;color:#fff;font-size:12px;font-weight:800}
+#goalTrack{height:8px;background:#1b1035;border-radius:99px;margin-top:3px;overflow:hidden}
+#goalBar{height:100%;width:0;background:linear-gradient(90deg,#f59e0b,#22c55e);border-radius:99px;transition:width .4s}
+#boardWrap{position:relative;width:100%;aspect-ratio:9/12.4;overflow:hidden;background:#ffe8c9;touch-action:none}
+#cv{position:absolute;inset:0;width:100%;height:100%;display:block;touch-action:none}
+#banner{position:absolute;top:8%;inset-inline:0;text-align:center;font-size:25px;font-weight:900;color:#ffd94d;text-shadow:0 3px 10px rgba(0,0,0,.55);pointer-events:none;opacity:0;transition:opacity .25s;z-index:3;padding:0 12px}
+#bottomBar{flex:0 0 auto;display:flex;gap:8px;padding:9px 10px;background:rgba(24,12,48,.98);border-top:1px solid #4c2a85;box-sizing:border-box;padding-bottom:calc(9px + env(safe-area-inset-bottom))}
+.tool-btn{position:relative;flex:1;display:flex;flex-direction:column;align-items:center;gap:2px;background:#2c1854;border:1px solid #5b3a9e;border-radius:13px;color:#fff;font-size:12px;font-weight:800;padding:7px 2px;cursor:pointer;min-width:0}
+.tool-btn img{width:26px;height:26px;object-fit:contain}
+.tool-btn:active{transform:scale(.95)}
+.badge{position:absolute;top:-6px;inset-inline-end:-4px;background:#ef4444;color:#fff;border-radius:99px;min-width:20px;height:20px;display:none;align-items:center;justify-content:center;font-size:12px;font-weight:900;padding:0 5px}
+#splash{position:absolute;inset:0;z-index:8;cursor:pointer;background:#1b1035}
+#splash .art{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;animation:zoom 2s ease}
+@keyframes zoom{from{transform:scale(1.08)}to{transform:scale(1)}}
+#splash .shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(15,5,35,.1),rgba(15,5,35,.78))}
+.splash-in{position:absolute;inset:auto 0 9% 0;text-align:center;color:#fff}
+.splash-in .brand{display:flex;align-items:center;justify-content:center;gap:7px;font-weight:800;font-size:15px}
+.splash-in .brand img{width:26px;height:26px}
+.splash-in h2{margin:6px 0 2px;font-size:32px;text-shadow:0 3px 14px rgba(0,0,0,.6)}
+.splash-in .tap{color:#ffd94d;font-weight:800;animation:pulse 1s infinite alternate}
+@keyframes pulse{from{opacity:.55}to{opacity:1}}
+.overlay{position:absolute;inset:0;z-index:6;background:rgba(20,9,44,.93);display:flex;flex-direction:column;align-items:center;justify-content:flex-start;gap:9px;padding:18px 16px;overflow-y:auto;color:#fff;text-align:center;box-sizing:border-box}
+.overlay.hidden{display:none}
+.overlay h2{margin:4px 0 0;font-size:27px}
+.overlay h3{margin:10px 0 0;font-size:17px;color:#ffd94d}
+.overlay p{margin:0;font-size:14px;opacity:.92}
+.big-btn{background:linear-gradient(90deg,#7c3aed,#06b6d4);color:#fff;border:0;border-radius:14px;padding:14px 34px;font-size:20px;font-weight:900;cursor:pointer;box-shadow:0 6px 18px rgba(6,182,212,.4)}
+.big-btn:active{transform:scale(.96)}
+.menu-btn{background:#2c1854;color:#fff;border:1px solid #5b3a9e;border-radius:12px;padding:11px 18px;font-size:15px;font-weight:800;cursor:pointer;width:min(320px,88%)}
+.menu-btn:active{transform:scale(.97)}
+.row-item{display:flex;align-items:center;gap:9px;background:#2c1854;border:1px solid #5b3a9e;border-radius:12px;padding:9px 12px;width:min(380px,96%);box-sizing:border-box;text-align:start}
+.row-item img{width:42px;height:42px;object-fit:contain}
+.row-item .grow{flex:1;min-width:0}
+.row-item b{font-size:14.5px;display:block}
+.row-item small{font-size:12px;opacity:.85;display:block}
+.buy-btn{background:linear-gradient(90deg,#f59e0b,#f97316);color:#fff;border:0;border-radius:10px;padding:8px 13px;font-weight:900;font-size:13.5px;cursor:pointer;white-space:nowrap}
+.buy-btn:disabled{filter:grayscale(.8);opacity:.55}
+.confetti{position:absolute;top:-30px;z-index:7;pointer-events:none;animation:fall linear forwards}
+@keyframes fall{to{transform:translateY(115vh) rotate(560deg)}}
+.cal{display:grid;grid-template-columns:repeat(7,1fr);gap:5px;width:min(340px,94%)}
+.cal div{background:#2c1854;border:1px solid #5b3a9e;border-radius:9px;padding:7px 0;font-size:12px;font-weight:800}
+.cal div.done{background:#14532d;border-color:#22c55e}
+.cal div.today{border-color:#ffd94d;color:#ffd94d}
+.how-steps{display:flex;flex-direction:column;gap:10px;width:min(360px,94%)}
+.how-step{display:flex;align-items:center;gap:12px;background:#2c1854;border:1px solid #5b3a9e;border-radius:14px;padding:10px 14px;text-align:start;font-weight:800;font-size:15px}
+.how-step img{width:56px;height:56px;object-fit:contain;flex:0 0 56px}
+.hero-monkey{width:150px;height:150px;object-fit:contain}
+</style>
+</head>
+<body>
+<div class="game-wrap">
+ <div id="stage">
+  <div class="hud">
+   <div class="hud-row">
+    <a class="icon-btn" id="backBtn" href="../../../" aria-label="Back">←</a>
+    <span class="cap"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/monkey-mart-tycoon/icon-coin.png" alt=""> <span id="hudCoins">0</span></span>
+    <span class="cap">🍌 <span id="hudGolden">0</span></span>
+    <span class="cap">📈 <span id="hudRate">0/min</span></span>
+    <span style="flex:1"></span>
+    <button class="icon-btn" id="menuBtn" aria-label="Menu">☰</button>
+    <button class="icon-btn" id="soundBtn" aria-label="Sound">🔊</button>
+    <button class="icon-btn" id="fsBtn" aria-label="Fullscreen">⛶</button>
+   </div>
+   <div id="goalWrap">🎯 <span id="goalTxt"></span><div id="goalTrack"><div id="goalBar"></div></div></div>
+  </div>
+  <div id="boardWrap"><canvas id="cv"></canvas><div id="banner"></div></div>
+  <div id="bottomBar">
+   <button class="tool-btn" id="shopBtn"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/monkey-mart-tycoon/shelf-fruit.png" alt=""><span data-t="shop"></span></button>
+   <button class="tool-btn" id="upBtn"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/monkey-mart-tycoon/icon-gem.png" alt=""><span data-t="upgrade"></span></button>
+   <button class="tool-btn" id="giftsBtn"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/monkey-mart-tycoon/icon-chest.png" alt=""><span data-t="gifts"></span><span class="badge" id="chestBadge"></span></button>
+   <button class="tool-btn" id="achvBtn"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/monkey-mart-tycoon/monkey-manager.png" alt=""><span data-t="achv"></span></button>
+  </div>
+  <div id="splash"><img class="art" src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/monkey-mart-tycoon/thumbnail.webp" alt="Monkey Mart Tycoon"><div class="shade"></div>
+   <div class="splash-in"><div class="brand"><img src="../../../assets/images/ui/logo.png" alt="">GoPlayNova</div><h2>Monkey Mart Tycoon</h2><div class="tap" data-t="tapStart"></div></div></div>
+  <div class="overlay" id="menuOv">
+   <img class="hero-monkey" src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/monkey-mart-tycoon/monkey-worker.png" alt="">
+   <h2>🐵 Monkey Mart Tycoon</h2><p id="menuBest"></p>
+   <button class="big-btn" id="playBtn"></button>
+   <p data-t="how"></p>
+  </div>
+  <div class="overlay hidden" id="howOv">
+   <h2>🐵 Monkey Mart Tycoon</h2>
+   <div class="how-steps">
+    <div class="how-step"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/monkey-mart-tycoon/shelf-fruit.png" alt=""><span data-t="step1"></span></div>
+    <div class="how-step"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/monkey-mart-tycoon/cust-cat.png" alt=""><span data-t="step2"></span></div>
+    <div class="how-step"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/monkey-mart-tycoon/monkey-helper.png" alt=""><span data-t="step3"></span></div>
+   </div>
+   <button class="big-btn" id="letsGoBtn" data-t="letsGo"></button>
+  </div>
+  <div class="overlay hidden" id="offlineOv">
+   <img class="hero-monkey" src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/monkey-mart-tycoon/monkey-baby.png" alt="">
+   <h2 id="offlineTitle"></h2><p id="offlineText"></p>
+   <button class="big-btn" id="collectBtn"></button>
+   <button class="menu-btn" id="doubleBtn"></button>
+  </div>
+  <div class="overlay hidden" id="panelOv"><h2 id="panelTitle"></h2><div id="panelBody" style="display:flex;flex-direction:column;gap:9px;align-items:center;width:100%"></div>
+   <button class="menu-btn" id="panelClose"></button></div>
+ </div>
+ <section class="game-info">
+  <h1>Monkey Mart Tycoon — Llena estanterías, atiende clientes y crea tu imperio</h1>
+  <p>¡Bienvenido a Monkey Mart Tycoon, un juego idle de supermercado gratis en tu navegador! Eres el mono gerente de la tienda más bonita de la ciudad. Toca una estantería para llenarla de plátanos, pan y leche fresca, y mira cómo gatos, perros, cerdos y pandas entran, llenan sus cestas y pagan en caja. Cada moneda desbloquea un departamento nuevo — panadería, lácteos, snacks, bebidas y juguetes — contrata monos ayudantes que reponen por ti o mejora precios, capacidad y flujo de clientes. ¡La tienda sigue ganando incluso cuando no estás!</p>
+  <p>Cómo jugar: toca una estantería para llenarla (reponer cuesta unas monedas, vender gana mucho más). Mantén las estanterías llenas para que ningún cliente se vaya con las manos vacías. Gasta las ganancias en departamentos, ayudantes y mejoras, completa la meta diaria para un cofre del tesoro, reclama regalos por racha y 8 logros, y expande la tienda para conseguir Plátanos Dorados que aumentan los ingresos para siempre. Tu progreso se guarda en el navegador: sin descargas ni registro, solo pulsa Jugar. En el móvil se abre en pantalla completa como una app de Android.</p>
+    <!--gpn-below-->
+    <div class="details-card"><h2>Detalles del juego</h2><h3>¿Qué es Monkey Mart Tycoon?</h3><p>Llena estanterías, atiende a clientes animales, contrata monos ayudantes y expande tu imperio de supermercado.</p><h3>¿Puedo jugar a Monkey Mart Tycoon en el móvil?</h3><p>Sí: Monkey Mart Tycoon está diseñado para el teléfono, con controles táctiles y modo de pantalla completa, y también funciona en tableta y computadora.</p><h3>¿Monkey Mart Tycoon es gratis?</h3><p>Sí, Monkey Mart Tycoon es completamente gratis: sin descargar, sin registrarte y sin cuenta. Tu progreso se guarda en tu navegador.</p><h3>¿Puedo jugar a Monkey Mart Tycoon en pantalla completa?</h3><p>Sí. Pulsa Jugar y el juego se abre en pantalla completa para una experiencia como la de una app; usa el botón de volver del juego para regresar aquí.</p></div>
+    <h2 class="tags-h">Etiquetas</h2>
+    <div class="chips"><a class="chip" href="../../categories/arcade/">Arcade</a><span class="chip static">Tycoon Idle</span><span class="chip static">Supermercado</span><span class="chip static">Mono</span></div>
+    <div class="tabs" role="tablist"><button class="tab-btn active" type="button" role="tab" data-tab="related" aria-selected="true">Relacionados</button><button class="tab-btn" type="button" role="tab" data-tab="popular" aria-selected="false">Populares</button><button class="tab-btn" type="button" role="tab" data-tab="new" aria-selected="false">Juegos nuevos</button></div>
+    <div class="tab-panel" data-panel="related"><div class="grid"><article class="card" data-tags="lanzaburbujas 120 niveles"><a class="thumb" href="../bubble-pop-kingdom/"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/bubble-pop-kingdom/thumbnail.webp" alt="Bubble Pop Kingdom — Apunta, dispara y revienta las burbujas iguales en 120 niveles llenos de color." width="1280" height="720" loading="lazy"></a><div class="card-body"><h3><a href="../bubble-pop-kingdom/">Bubble Pop Kingdom</a></h3><span class="stars" aria-hidden="true">★★★★★</span><p>Apunta, dispara y revienta las burbujas iguales en 120 niveles llenos de color.</p><span class="cat-tag">Rompecabezas</span></div></article><article class="card" data-tags="lanzamiento de cuchillos precisión 75 etapas"><a class="thumb" href="../knife-master/"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/knife-master/thumbnail.webp" alt="Knife Master — Calcula tus lanzamientos al tronco giratorio: 75 etapas con objetivos jefe." width="1280" height="720" loading="lazy"></a><div class="card-body"><h3><a href="../knife-master/">Knife Master</a></h3><span class="stars" aria-hidden="true">★★★★☆</span><p>Calcula tus lanzamientos al tronco giratorio: 75 etapas con objetivos jefe.</p><span class="cat-tag">Arcade</span></div></article><article class="card" data-tags="runner 3d trenes"><a class="thumb" href="../../../games/subway-sprint/"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/subway-sprint/thumb-v2.webp" alt="Subway Sprint — Esquiva trenes, salta barreras y recoge monedas en 3D en tiempo real." width="1280" height="720" loading="lazy"><span class="ribbon">NUEVO</span></a><div class="card-body"><h3><a href="../../../games/subway-sprint/">Subway Sprint</a></h3><span class="stars" aria-hidden="true">★★★★★</span><p>Esquiva trenes, salta barreras y recoge monedas en 3D en tiempo real.</p><span class="cat-tag">Arcade</span></div></article><article class="card" data-tags="serpiente .io arena bots"><a class="thumb" href="../snake-arena/"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/snake-arena/thumbnail.webp" alt="Snake Arena — Come orbes brillantes, crece sin parar y atrapa a las serpientes rivales en la arena." width="1280" height="720" loading="lazy"><span class="ribbon">NUEVO</span></a><div class="card-body"><h3><a href="../snake-arena/">Snake Arena</a></h3><span class="stars" aria-hidden="true">★★★★☆</span><p>Come orbes brillantes, crece sin parar y atrapa a las serpientes rivales en la arena.</p><span class="cat-tag">Arcade</span></div></article><article class="card" data-tags="clicker idle tycoon ganancias sin conexión"><a class="thumb" href="../capybara-tycoon/"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/capybara-tycoon/thumbnail.webp" alt="Capybara Tycoon — Toca la capibara, construye su ciudad y gana melones incluso cuando no estás." width="1280" height="720" loading="lazy"><span class="ribbon">NUEVO</span></a><div class="card-body"><h3><a href="../capybara-tycoon/">Capybara Tycoon</a></h3><span class="stars" aria-hidden="true">★★★★★</span><p>Toca la capibara, construye su ciudad y gana melones incluso cuando no estás.</p><span class="cat-tag">Arcade</span></div></article><article class="card" data-tags="baloncesto duelo 1v1 60 niveles"><a class="thumb" href="../basketball-duel/"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/basketball-duel/thumbnail.webp" alt="Basketball Duel — Desliza para tirar, supera 60 niveles y vence al rival en duelos 1v1 contra la IA." width="1280" height="720" loading="lazy"><span class="ribbon">NUEVO</span></a><div class="card-body"><h3><a href="../basketball-duel/">Basketball Duel</a></h3><span class="stars" aria-hidden="true">★★★★★</span><p>Desliza para tirar, supera 60 niveles y vence al rival en duelos 1v1 contra la IA.</p><span class="cat-tag">Deportes</span></div></article></div></div><div class="tab-panel" data-panel="popular" hidden><div class="grid"><article class="card" data-tags="match-3 joyas 100 niveles"><a class="thumb" href="../jewel-quest/"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/jewel-quest/thumbnail.webp" alt="Jewel Quest — Intercambia gemas brillantes y crea bombas de colores en 100 niveles del templo." width="1280" height="720" loading="lazy"></a><div class="card-body"><h3><a href="../jewel-quest/">Jewel Quest</a></h3><span class="stars" aria-hidden="true">★★★★★</span><p>Intercambia gemas brillantes y crea bombas de colores en 100 niveles del templo.</p><span class="cat-tag">Match-3</span></div></article><article class="card" data-tags="runner 3d trenes"><a class="thumb" href="../../../games/subway-sprint/"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/subway-sprint/thumb-v2.webp" alt="Subway Sprint — Esquiva trenes, salta barreras y recoge monedas en 3D en tiempo real." width="1280" height="720" loading="lazy"><span class="ribbon">NUEVO</span></a><div class="card-body"><h3><a href="../../../games/subway-sprint/">Subway Sprint</a></h3><span class="stars" aria-hidden="true">★★★★★</span><p>Esquiva trenes, salta barreras y recoge monedas en 3D en tiempo real.</p><span class="cat-tag">Arcade</span></div></article><article class="card" data-tags="lanzaburbujas 120 niveles"><a class="thumb" href="../bubble-pop-kingdom/"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/bubble-pop-kingdom/thumbnail.webp" alt="Bubble Pop Kingdom — Apunta, dispara y revienta las burbujas iguales en 120 niveles llenos de color." width="1280" height="720" loading="lazy"></a><div class="card-body"><h3><a href="../bubble-pop-kingdom/">Bubble Pop Kingdom</a></h3><span class="stars" aria-hidden="true">★★★★★</span><p>Apunta, dispara y revienta las burbujas iguales en 120 niveles llenos de color.</p><span class="cat-tag">Rompecabezas</span></div></article><article class="card" data-tags="mahjong connect fichas 90 niveles"><a class="thumb" href="../mahjong-garden/"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/mahjong-garden/thumbnail.webp" alt="Mahjong Garden — Une las fichas iguales con dos giros o menos en 90 niveles del jardín." width="1280" height="720" loading="lazy"></a><div class="card-body"><h3><a href="../mahjong-garden/">Mahjong Garden</a></h3><span class="stars" aria-hidden="true">★★★★★</span><p>Une las fichas iguales con dos giros o menos en 90 niveles del jardín.</p><span class="cat-tag">Mahjong</span></div></article><article class="card" data-tags="solitario klondike desafío diario"><a class="thumb" href="../solitaire-royal/"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/solitaire-royal/thumbnail.webp" alt="Solitaire Royal — El clásico solitario Klondike con arte real, desafío diario y pistas." width="1280" height="720" loading="lazy"></a><div class="card-body"><h3><a href="../solitaire-royal/">Solitaire Royal</a></h3><span class="stars" aria-hidden="true">★★★★★</span><p>El clásico solitario Klondike con arte real, desafío diario y pistas.</p><span class="cat-tag">Cartas</span></div></article><article class="card" data-tags="serpiente .io arena bots"><a class="thumb" href="../snake-arena/"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/snake-arena/thumbnail.webp" alt="Snake Arena — Come orbes brillantes, crece sin parar y atrapa a las serpientes rivales en la arena." width="1280" height="720" loading="lazy"><span class="ribbon">NUEVO</span></a><div class="card-body"><h3><a href="../snake-arena/">Snake Arena</a></h3><span class="stars" aria-hidden="true">★★★★☆</span><p>Come orbes brillantes, crece sin parar y atrapa a las serpientes rivales en la arena.</p><span class="cat-tag">Arcade</span></div></article></div></div><div class="tab-panel" data-panel="new" hidden><div class="grid"><article class="card" data-tags="puzle de flechas lógica 100 niveles"><a class="thumb" href="../arrow-escape/"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/arrow-escape/thumbnail.webp" alt="Arrow Escape — Toca las fichas de flecha para sacarlas en el orden correcto y revela imágenes ocultas en 100 niveles." width="1280" height="720" loading="lazy"><span class="ribbon">NUEVO</span></a><div class="card-body"><h3><a href="../arrow-escape/">Arrow Escape</a></h3><span class="stars" aria-hidden="true">★★★★★</span><p>Toca las fichas de flecha para sacarlas en el orden correcto y revela imágenes ocultas en 100 niveles.</p><span class="cat-tag">Rompecabezas</span></div></article><article class="card" data-tags="territorio arena .io conquista"><a class="thumb" href="../territory-io-arena/"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/territory-io-arena/thumbnail.webp" alt="Territory.io Arena — Traza líneas, cierra círculos para conquistar tierra y corta las líneas rivales para dominar la arena." width="1280" height="720" loading="lazy"><span class="ribbon">NUEVO</span></a><div class="card-body"><h3><a href="../territory-io-arena/">Territory.io Arena</a></h3><span class="stars" aria-hidden="true">★★★★★</span><p>Traza líneas, cierra círculos para conquistar tierra y corta las líneas rivales para dominar la arena.</p><span class="cat-tag">Arcade</span></div></article><article class="card" data-tags="colinas conducción física giros"><a class="thumb" href="../hill-climb-nova/"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/hill-climb-nova/thumbnail.webp" alt="Hill Climb Nova — Sube colinas infinitas, recoge combustible, haz giros y desbloquea 6 vehículos y 4 escenarios." width="1280" height="720" loading="lazy"><span class="ribbon">NUEVO</span></a><div class="card-body"><h3><a href="../hill-climb-nova/">Hill Climb Nova</a></h3><span class="stars" aria-hidden="true">★★★★★</span><p>Sube colinas infinitas, recoge combustible, haz giros y desbloquea 6 vehículos y 4 escenarios.</p><span class="cat-tag">Carreras</span></div></article><article class="card" data-tags="cocina restaurante 40 días"><a class="thumb" href="../burger-empire/"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/burger-empire/thumbnail.webp" alt="Burger Empire — Cocina hamburguesas, patatas y batidos, sirve la hora punta durante 40 días y mejora tu cocina." width="1280" height="720" loading="lazy"><span class="ribbon">NUEVO</span></a><div class="card-body"><h3><a href="../burger-empire/">Burger Empire</a></h3><span class="stars" aria-hidden="true">★★★★★</span><p>Cocina hamburguesas, patatas y batidos, sirve la hora punta durante 40 días y mejora tu cocina.</p><span class="cat-tag">Arcade</span></div></article><article class="card" data-tags="supervivencia arena de disparos disparo automático"><a class="thumb" href="../monster-survivors/"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/monster-survivors/thumbnail.webp" alt="Monster Survivors — Guía a tu héroe, dispara automáticamente a las hordas, recoge gemas XP y evoluciona 5 armas: ¡sobrevive 10 minutos!" width="1280" height="720" loading="lazy"><span class="ribbon">NUEVO</span></a><div class="card-body"><h3><a href="../monster-survivors/">Monster Survivors</a></h3><span class="stars" aria-hidden="true">★★★★★</span><p>Guía a tu héroe, dispara automáticamente a las hordas, recoge gemas XP y evoluciona 5 armas: ¡sobrevive 10 minutos!</p><span class="cat-tag">Arcade</span></div></article><article class="card" data-tags="defensa de torres estrategia 30 niveles"><a class="thumb" href="../tower-defense-kingdom/"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/tower-defense-kingdom/thumbnail.webp" alt="Tower Defense Kingdom — Construye 5 tipos de torres, detén hordas y jefes y defiende tu castillo en 30 niveles." width="1280" height="720" loading="lazy"><span class="ribbon">NUEVO</span></a><div class="card-body"><h3><a href="../tower-defense-kingdom/">Tower Defense Kingdom</a></h3><span class="stars" aria-hidden="true">★★★★★</span><p>Construye 5 tipos de torres, detén hordas y jefes y defiende tu castillo en 30 niveles.</p><span class="cat-tag">Estrategia</span></div></article></div></div>
+    <!--/gpn-below-->
+  </section>
+</div>
+<script>const LANG="es";const T={"tapStart": "Toca para empezar", "play": "▶ Jugar", "cont": "Continuar · {c} monedas", "how": "Toca una estantería para llenarla. Los clientes compran y pagan. ¡Desbloquea departamentos, contrata ayudantes y mejora tu tienda!", "step1": "1 · Toca una estantería para llenarla", "step2": "2 · Los clientes compran y te pagan", "step3": "3 · Desbloquea departamentos y contrata", "letsGo": "¡Abramos la tienda!", "shop": "Tienda", "upgrade": "Mejoras", "gifts": "Regalos", "achv": "Logros", "menu": "Menú", "departments": "Departamentos", "helpers": "Monos ayudantes", "helper": "Mono ayudante", "helperDesc": "Repone las estanterías automáticamente", "owned": "Tienes: {n}", "buy": "Comprar", "locked": "Bloqueado", "max": "MÁX", "lvl": "Nv. {n}", "upPrices": "Mejores precios", "upPricesD": "+10 % de precio por nivel", "upCap": "Estanterías grandes", "upCapD": "+6 de capacidad por nivel", "upFlow": "Marketing", "upFlowD": "Los clientes llegan más rápido", "upSpeed": "Ayudantes rápidos", "upSpeedD": "Los ayudantes reponen más rápido", "expand": "Expandir tienda", "expandD": "Reinicia y gana {n} Plátanos Dorados (+15 % de ingresos cada uno, para siempre)", "expandNeed": "Gana {n} monedas en total para expandir", "golden": "Plátanos Dorados", "dailyGoal": "Meta diaria", "goalSell": "Vende {n} productos hoy", "goalEarn": "Gana {n} monedas hoy", "goalDone": "¡Meta diaria completada!", "claimChest": "Abrir cofre", "dailyGift": "Regalo diario", "streak": "Días seguidos: {n}", "comeTomorrow": "Vuelve mañana", "claim": "Reclamar", "starChest": "Cofre estrella", "chestReady": "¡{n} cofre listo para abrir!", "chestHint": "Completa metas diarias y desbloquea departamentos", "welcomeBack": "¡Bienvenido de nuevo!", "offlineText": "Tu tienda ganó {c} monedas mientras no estabas.", "collect": "Recoger", "double": "Duplicar · bonus gratis", "noCoins": "¡No hay monedas suficientes!", "unlockedDept": "¡Nuevo departamento desbloqueado!", "hired": "¡Ayudante contratado!", "expanded": "¡Tienda expandida!", "perMin": "{n}/min", "stock": "Stock", "dept0": "Fruta", "dept1": "Panadería", "dept2": "Lácteos", "dept3": "Snacks", "dept4": "Bebidas", "dept5": "Juguetes", "a1": "Primera venta — vende un producto", "a2": "Tienda activa — vende 500 productos", "a3": "Supermercado — desbloquea los 6 departamentos", "a4": "Líder de equipo — contrata 3 ayudantes", "a5": "Mono rico — gana 50.000 monedas en total", "a6": "Héroe diario — completa una meta diaria", "a7": "Fiel — 7 días de regalos seguidos", "a8": "Imperio — expande la tienda una vez", "lockedAchv": "Bloqueado", "unlocked": "Desbloqueado ✓", "close": "Cerrar", "restock": "Reponer", "empty": "¡Vacío!", "full": "Lleno"};</script>
+<script>
+"use strict";
+const $=id=>document.getElementById(id);
+const M="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/monkey-mart-tycoon/";
+const A="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/audio/monkey-mart-tycoon/";
+function mulberry32(a){return function(){a|=0;a=a+0x6D2B79F5|0;let t=Math.imul(a^a>>>15,1|a);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296}}
+const DEPTS=[
+ {key:"fruit",price:3,unlock:0,icon:"icon-banana.png",shelf:"shelf-fruit.png"},
+ {key:"bakery",price:7,unlock:120,icon:"icon-bread.png",shelf:"shelf-bakery.png"},
+ {key:"dairy",price:14,unlock:500,icon:"icon-milk.png",shelf:"shelf-dairy.png"},
+ {key:"snacks",price:26,unlock:1600,icon:"icon-chips.png",shelf:"shelf-snacks.png"},
+ {key:"drinks",price:45,unlock:5000,icon:"icon-soda.png",shelf:"shelf-drinks.png"},
+ {key:"toys",price:80,unlock:14000,icon:"icon-teddy.png",shelf:"shelf-toys.png"}];
+const UPS=[
+ {key:"prices",base:120,grow:2.1,max:15},
+ {key:"cap",base:100,grow:1.9,max:12},
+ {key:"flow",base:150,grow:2.2,max:12},
+ {key:"speed",base:130,grow:2.0,max:12}];
+const HELPER_BASE=250,HELPER_GROW=2.6,HELPER_MAX=5;
+const EXPAND_NEED=40000;
+function defSave(){return{coins:40,golden:0,prestiges:0,depts:[true,false,false,false,false,false],
+ stock:[10,0,0,0,0,0],helpers:0,up:{prices:0,cap:0,flow:0,speed:0},
+ lifetime:0,runLifetime:0,sold:0,chests:0,achv:{},seenHow:false,
+ giftDay:"",streak:0,cal:{},goalDay:"",goalType:0,goalTarget:0,goalProg:0,goalClaimed:false,
+ lastSeen:Date.now(),sound:true}}
+let S=defSave();
+try{const raw=localStorage.getItem("monkeyMartSaveV1");if(raw)S=Object.assign(defSave(),JSON.parse(raw));}catch(e){}
+function save(){S.lastSeen=Date.now();try{localStorage.setItem("monkeyMartSaveV1",JSON.stringify(S));}catch(e){}}
+const fmt=n=>{n=Math.floor(n);if(n>=1e9)return(n/1e9).toFixed(2)+"B";if(n>=1e6)return(n/1e6).toFixed(2)+"M";if(n>=1e4)return(n/1e3).toFixed(1)+"K";return""+n};
+const capOf=()=>14+S.up.cap*6;
+const priceMult=()=>(1+S.up.prices*0.10)*(1+S.golden*0.15);
+const sellPrice=i=>Math.max(1,Math.round(DEPTS[i].price*priceMult()));
+const restockCost=i=>Math.max(1,Math.round(DEPTS[i].price*0.35));
+const spawnEvery=()=>Math.max(1.1,2.8-S.up.flow*0.15-S.depts.filter(Boolean).length*0.12);
+const helperEvery=()=>Math.max(2.2,7-S.up.speed*0.4);
+const helperCost=()=>Math.round(HELPER_BASE*Math.pow(HELPER_GROW,S.helpers));
+const upCost=u=>Math.round(u.base*Math.pow(u.grow,S.up[u.key]));
+const expandGain=()=>Math.max(1,Math.floor(Math.sqrt(S.runLifetime/EXPAND_NEED)*3));
+function incomePerMin(){let r=0;DEPTS.forEach((d,i)=>{if(S.depts[i])r+=sellPrice(i)});return Math.round(r*60/spawnEvery()*0.55)}
+/* images */
+const IMGS={};let imgLeft=0;
+function loadImg(name){imgLeft++;const im=new Image();im.crossOrigin="anonymous";
+ im.onload=im.onerror=()=>{imgLeft--};im.src=M+name;IMGS[name]=im;return im}
+["bg-store.webp","monkey-worker.png","monkey-helper.png","monkey-manager.png","monkey-baby.png",
+ "cust-cat.png","cust-dog.png","cust-pig.png","cust-panda.png",
+ ...DEPTS.map(d=>d.shelf),...DEPTS.map(d=>d.icon),
+ "icon-coin.png","icon-gem.png","icon-chest.png"].forEach(loadImg);
+/* audio */
+let AC=null;const SFX={};
+function audioInit(){if(AC)return;try{AC=new(window.AudioContext||window.webkitAudioContext)()}catch(e){}
+ ["coin","pop","click","unlock","celebrate"].forEach(n=>{const a=new Audio(A+n+".mp3");a.preload="auto";SFX[n]=a});
+ const m=new Audio(A+"music.mp3");m.loop=true;m.volume=0.35;SFX.music=m;
+ if(S.sound)m.play().catch(()=>{});}
+function sfx(n){if(!S.sound||!SFX[n])return;try{const a=SFX[n].cloneNode();a.volume=n==="coin"?0.5:0.8;a.play().catch(()=>{})}catch(e){}}
+/* canvas scene */
+const cv=$("cv"),ctx=cv.getContext("2d");
+let W=540,H=744,DPR=1;
+function resize(){const r=$("boardWrap").getBoundingClientRect();DPR=Math.min(2,window.devicePixelRatio||1);
+ W=Math.max(300,r.width);H=Math.max(380,r.height);cv.width=W*DPR;cv.height=H*DPR;ctx.setTransform(DPR,0,0,DPR,0,0)}
+window.addEventListener("resize",resize);
+const shelfPos=i=>{const col=i%2,row=(i/2)|0;return{x:W*(col?0.74:0.26),y:H*(0.20+row*0.235),w:W*0.40,h:H*0.205}};
+let monkey={x:270,y:600,tx:270,ty:600,bob:0};
+let helpersArr=[],customers=[],floats=[],parts=[];
+let spawnT=1,helperT=3,lastTs=0,playing=false,bannerT=null;
+const CUST=["cust-cat.png","cust-dog.png","cust-pig.png","cust-panda.png"];
+function banner(txt){const b=$("banner");b.textContent=txt;b.style.opacity=1;clearTimeout(bannerT);bannerT=setTimeout(()=>b.style.opacity=0,1800)}
+function confetti(){const st=$("stage");for(let i=0;i<36;i++){const s=document.createElement("img");
+ s.src=M+(i%3?"icon-coin.png":"icon-gem.png");s.className="confetti";
+ s.style.left=(Math.random()*96)+"%";s.style.width=(16+Math.random()*18)+"px";
+ s.style.animationDuration=(1.4+Math.random()*1.4)+"s";st.appendChild(s);setTimeout(()=>s.remove(),3200)}}
+function addFloat(x,y,txt,color){floats.push({x,y,txt,color:color||"#ffd94d",t:0})}
+function burst(x,y){for(let i=0;i<10;i++)parts.push({x,y,vx:(Math.random()-0.5)*160,vy:-60-Math.random()*140,t:0})}
+function earn(n){S.coins+=n;S.lifetime+=n;S.runLifetime+=n;
+ if(S.goalType===1&&!S.goalClaimed){S.goalProg+=n;checkGoal()} updateHUD()}
+function checkGoal(){if(!S.goalClaimed&&S.goalProg>=S.goalTarget){S.goalClaimed=true;S.chests++;
+ banner("🎁 "+T.goalDone);sfx("celebrate");confetti();achv("a6");save();updateHUD()}}
+function achv(k){if(!S.achv[k]){S.achv[k]=1;banner("🏆 "+T[k]);sfx("unlock");save()}}
+function checkAchv(){if(S.sold>=1)achv("a1");if(S.sold>=500)achv("a2");
+ if(S.depts.every(Boolean))achv("a3");if(S.helpers>=3)achv("a4");
+ if(S.lifetime>=50000)achv("a5");if(S.streak>=7)achv("a7");if(S.prestiges>=1)achv("a8")}
+function restock(i,byHelper){if(!S.depts[i])return false;const cap=capOf();
+ if(S.stock[i]>=cap)return false;const want=cap-S.stock[i],unit=restockCost(i);
+ const afford=Math.floor(S.coins/unit),add=Math.min(want,afford);
+ if(add<=0){if(!byHelper){banner(T.noCoins);sfx("pop")}return false}
+ S.coins-=add*unit;S.stock[i]+=add;const p=shelfPos(i);
+ if(!byHelper){monkey.tx=p.x;monkey.ty=p.y+p.h*0.62}
+ burst(p.x,p.y);addFloat(p.x,p.y-p.h*0.4,"+"+add+" 📦","#7ee787");sfx("pop");save();updateHUD();return true}
+function spawnCustomer(){const open=DEPTS.map((d,i)=>i).filter(i=>S.depts[i]&&S.stock[i]>0);
+ const fromLeft=Math.random()<0.5;
+ const c={img:CUST[(Math.random()*CUST.length)|0],x:fromLeft?-50:W+50,y:H*0.90,
+  state:"enter",dept:open.length?open[(Math.random()*open.length)|0]:-1,t:0,bob:Math.random()*6};
+ customers.push(c)}
+function update(dt){monkey.bob+=dt*8;
+ monkey.x+=(monkey.tx-monkey.x)*Math.min(1,dt*5);monkey.y+=(monkey.ty-monkey.y)*Math.min(1,dt*5);
+ helpersArr.forEach((h,i)=>{h.bob+=dt*8;h.x+=(h.tx-h.x)*Math.min(1,dt*4);h.y+=(h.ty-h.y)*Math.min(1,dt*4)});
+ spawnT-=dt;if(spawnT<=0){spawnT=spawnEvery()*(0.75+Math.random()*0.5);
+  if(customers.length<9)spawnCustomer()}
+ helperT-=dt;if(helperT<=0){helperT=helperEvery();
+  for(let k=0;k<S.helpers;k++){let worst=-1,wv=1e9;
+   DEPTS.forEach((d,i)=>{if(S.depts[i]&&S.stock[i]<wv){wv=S.stock[i];worst=i}});
+   if(worst>=0&&wv<capOf()){const p=shelfPos(worst);
+    if(helpersArr[k]){helpersArr[k].tx=p.x+(k%2?34:-34);helpersArr[k].ty=p.y+p.h*0.62}
+    restock(worst,true)}}}
+ customers=customers.filter(c=>{c.bob+=dt*9;c.t+=dt;
+  if(c.state==="enter"){const tx=c.dept>=0?shelfPos(c.dept).x:W/2;
+   c.x+=Math.sign(tx-c.x)*dt*W*0.22;
+   if(Math.abs(tx-c.x)<8){c.state="buy";c.t=0}}
+  else if(c.state==="buy"){if(c.t>0.9){c.state="leave";
+    if(c.dept>=0&&S.stock[c.dept]>0){const n=Math.min(S.stock[c.dept],1+((Math.random()*4)|0));
+     S.stock[c.dept]-=n;S.sold+=n;const pay=sellPrice(c.dept)*n;earn(pay);
+     const p=shelfPos(c.dept);addFloat(c.x,c.y-70,"+"+fmt(pay)+" 🪙");sfx("coin");
+     if(S.goalType===0&&!S.goalClaimed){S.goalProg+=n;checkGoal()}
+     checkAchv();save()}
+    else addFloat(c.x,c.y-70,"💭","#fff")}}
+  else{c.x+=dt*W*0.26*(c.x<W/2?-1:1);if(c.x<-70||c.x>W+70)return false}
+  return true});
+ floats=floats.filter(f=>{f.t+=dt;f.y-=dt*46;return f.t<1.4});
+ parts=parts.filter(p=>{p.t+=dt;p.x+=p.vx*dt;p.y+=p.vy*dt;p.vy+=420*dt;return p.t<0.7});
+}
+function drawImg(name,x,y,w,h){const im=IMGS[name];if(im&&im.complete&&im.naturalWidth)
+ ctx.drawImage(im,x-w/2,y-h/2,w,h)}
+function draw(){ctx.clearRect(0,0,W,H);
+ const bg=IMGS["bg-store.webp"];
+ if(bg&&bg.complete&&bg.naturalWidth){const s=Math.max(W/bg.naturalWidth,H/bg.naturalHeight);
+  ctx.drawImage(bg,(W-bg.naturalWidth*s)/2,(H-bg.naturalHeight*s)/2,bg.naturalWidth*s,bg.naturalHeight*s)}
+ else{ctx.fillStyle="#ffe8c9";ctx.fillRect(0,0,W,H)}
+ DEPTS.forEach((d,i)=>{const p=shelfPos(i);
+  if(!S.depts[i]){ctx.save();ctx.globalAlpha=0.45;drawImg(d.shelf,p.x,p.y,p.w,p.h);ctx.restore();
+   ctx.fillStyle="rgba(27,16,53,.72)";roundRect(p.x-p.w*0.42,p.y-20,p.w*0.84,40,12);ctx.fill();
+   ctx.fillStyle="#ffd94d";ctx.font="900 15px system-ui";ctx.textAlign="center";
+   ctx.fillText("🔒 "+fmt(d.unlock),p.x,p.y+5);return}
+  drawImg(d.shelf,p.x,p.y,p.w,p.h);
+  const cap=capOf(),fr=S.stock[i]/cap,bw=p.w*0.78;
+  ctx.fillStyle="rgba(27,16,53,.75)";roundRect(p.x-bw/2,p.y-p.h/2-26,bw,17,8);ctx.fill();
+  ctx.fillStyle=fr>0.35?"#22c55e":(fr>0?"#f59e0b":"#ef4444");
+  if(fr>0){roundRect(p.x-bw/2+2,p.y-p.h/2-24,(bw-4)*fr,13,6);ctx.fill()}
+  drawImg(d.icon,p.x-bw/2-4,p.y-p.h/2-17,26,26);
+  ctx.fillStyle="#fff";ctx.font="900 12px system-ui";ctx.textAlign="center";
+  ctx.fillText(S.stock[i]+"/"+cap+" · "+sellPrice(i)+"🪙",p.x+8,p.y-p.h/2-13);
+  if(S.stock[i]===0){ctx.font="900 15px system-ui";ctx.fillStyle="#ef4444";
+   ctx.fillText(T.empty,p.x,p.y+p.h/2+16)}});
+ helpersArr.forEach(h=>drawImg("monkey-helper.png",h.x,h.y+Math.sin(h.bob)*3,W*0.15,W*0.15));
+ drawImg("monkey-worker.png",monkey.x,monkey.y+Math.sin(monkey.bob)*3,W*0.20,W*0.20);
+ customers.forEach(c=>drawImg(c.img,c.x,c.y+Math.abs(Math.sin(c.bob))*5,W*0.17,W*0.17));
+ parts.forEach(p=>drawImg("icon-coin.png",p.x,p.y,16,16));
+ ctx.textAlign="center";floats.forEach(f=>{ctx.globalAlpha=1-f.t/1.4;
+  ctx.font="900 19px system-ui";ctx.fillStyle=f.color;
+  ctx.strokeStyle="rgba(27,16,53,.8)";ctx.lineWidth=4;
+  ctx.strokeText(f.txt,f.x,f.y);ctx.fillText(f.txt,f.x,f.y);ctx.globalAlpha=1});
+}
+function roundRect(x,y,w,h,r){ctx.beginPath();ctx.moveTo(x+r,y);ctx.arcTo(x+w,y,x+w,y+h,r);
+ ctx.arcTo(x+w,y+h,x,y+h,r);ctx.arcTo(x,y+h,x,y,r);ctx.arcTo(x,y,x+w,y,r);ctx.closePath()}
+function loop(ts){const dt=Math.min(0.05,(ts-lastTs)/1000||0.016);lastTs=ts;
+ if(playing)update(dt);draw();requestAnimationFrame(loop)}
+cv.addEventListener("pointerdown",e=>{const r=cv.getBoundingClientRect();
+ const x=e.clientX-r.left,y=e.clientY-r.top;
+ for(let i=0;i<6;i++){const p=shelfPos(i);
+  if(Math.abs(x-p.x)<p.w/2&&Math.abs(y-p.y)<p.h/2+14){
+   if(S.depts[i])restock(i,false);else openPanel("shop");return}}});
+/* HUD + panels */
+function updateHUD(){$("hudCoins").textContent=fmt(S.coins);
+ $("hudGolden").textContent=fmt(S.golden);
+ $("hudRate").textContent=T.perMin.replace("{n}",fmt(incomePerMin()));
+ $("goalBar").style.width=Math.min(100,S.goalTarget?S.goalProg/S.goalTarget*100:0)+"%";
+ $("goalTxt").textContent=(S.goalType===0?T.goalSell:T.goalEarn).replace("{n}",fmt(S.goalTarget))
+  +" · "+fmt(Math.min(S.goalProg,S.goalTarget))+"/"+fmt(S.goalTarget);
+ $("chestBadge").textContent=S.chests>0?S.chests:"";
+ $("chestBadge").style.display=S.chests>0?"flex":"none"}
+function rowItem(img,title,desc,btnTxt,disabled,onClick){const d=document.createElement("div");
+ d.className="row-item";d.innerHTML='<img src="'+M+img+'" alt=""><div class="grow"><b></b><small></small></div>';
+ d.querySelector("b").textContent=title;d.querySelector("small").textContent=desc;
+ const b=document.createElement("button");b.className="buy-btn";b.textContent=btnTxt;b.disabled=!!disabled;
+ b.onclick=()=>{audioInit();sfx("click");onClick()};d.appendChild(b);return d}
+function openPanel(kind){const ov=$("panelOv"),body=$("panelBody");body.innerHTML="";
+ $("panelTitle").textContent={shop:T.shop,upgrade:T.upgrade,gifts:T.gifts,achv:T.achv}[kind];
+ if(kind==="shop"){
+  const h=document.createElement("h3");h.textContent=T.departments;body.appendChild(h);
+  DEPTS.forEach((d,i)=>{if(S.depts[i])body.appendChild(rowItem(d.icon,T["dept"+i],
+    T.stock+": "+S.stock[i]+"/"+capOf()+" · "+sellPrice(i)+"🪙",T.restock,false,
+    ()=>{restock(i,false);openPanel("shop")}));
+   else body.appendChild(rowItem(d.icon,T["dept"+i],T.locked,"🪙 "+fmt(d.unlock),
+    S.coins<d.unlock,()=>{if(S.coins>=d.unlock){S.coins-=d.unlock;S.depts[i]=true;
+     S.stock[i]=capOf();S.chests++;banner("🎉 "+T.unlockedDept);sfx("celebrate");confetti();
+     checkAchv();save();updateHUD();openPanel("shop")}}))});
+  const h2=document.createElement("h3");h2.textContent=T.helpers;body.appendChild(h2);
+  body.appendChild(rowItem("monkey-helper.png",T.helper,
+   T.helperDesc+" · "+T.owned.replace("{n}",S.helpers)+"/"+HELPER_MAX,
+   S.helpers>=HELPER_MAX?T.max:"🪙 "+fmt(helperCost()),
+   S.helpers>=HELPER_MAX||S.coins<helperCost(),
+   ()=>{if(S.coins>=helperCost()&&S.helpers<HELPER_MAX){S.coins-=helperCost();S.helpers++;
+    syncHelpers();banner("🐵 "+T.hired);sfx("unlock");checkAchv();save();updateHUD();openPanel("shop")}}));
+ }
+ if(kind==="upgrade"){const names={prices:[T.upPrices,T.upPricesD,"icon-coin.png"],
+   cap:[T.upCap,T.upCapD,"icon-banana.png"],flow:[T.upFlow,T.upFlowD,"cust-cat.png"],
+   speed:[T.upSpeed,T.upSpeedD,"monkey-helper.png"]};
+  UPS.forEach(u=>{const lv=S.up[u.key];
+   body.appendChild(rowItem(names[u.key][2],names[u.key][0]+" · "+T.lvl.replace("{n}",lv),
+    names[u.key][1],lv>=u.max?T.max:"🪙 "+fmt(upCost(u)),lv>=u.max||S.coins<upCost(u),
+    ()=>{if(S.coins>=upCost(u)&&lv<u.max){S.coins-=upCost(u);S.up[u.key]++;sfx("unlock");
+     save();updateHUD();openPanel("upgrade")}}))});
+  const h=document.createElement("h3");h.textContent=T.expand;body.appendChild(h);
+  const can=S.runLifetime>=EXPAND_NEED;
+  body.appendChild(rowItem("icon-gem.png",T.expand+" · "+T.golden+": "+S.golden,
+   can?T.expandD.replace("{n}",expandGain()):T.expandNeed.replace("{n}",fmt(EXPAND_NEED)),
+   can?"🍌 +"+expandGain():fmt(S.runLifetime)+"/"+fmt(EXPAND_NEED),!can,
+   ()=>{const g=expandGain();S.golden+=g;S.prestiges++;S.coins=60;
+    S.depts=[true,false,false,false,false,false];S.stock=[capOf(),0,0,0,0,0];
+    S.helpers=0;S.up={prices:0,cap:0,flow:0,speed:0};S.runLifetime=0;syncHelpers();
+    banner("🍌 "+T.expanded);sfx("celebrate");confetti();checkAchv();save();updateHUD();
+    ov.classList.add("hidden")}));
+ }
+ if(kind==="gifts"){
+  const today=new Date().toISOString().slice(0,10);
+  body.appendChild(rowItem("icon-chest.png",T.dailyGoal,
+   (S.goalType===0?T.goalSell:T.goalEarn).replace("{n}",fmt(S.goalTarget))+" · "+
+   fmt(Math.min(S.goalProg,S.goalTarget))+"/"+fmt(S.goalTarget),
+   S.goalClaimed?"✓":T.claimChest,!S.goalClaimed,()=>{}));
+  body.appendChild(rowItem("icon-coin.png",T.dailyGift+" · "+T.streak.replace("{n}",S.streak),
+   S.giftDay===today?T.comeTomorrow:"🪙 +"+fmt(giftAmount()),
+   S.giftDay===today?"✓":T.claim,S.giftDay===today,
+   ()=>{S.coins+=giftAmount();S.giftDay=today;S.cal[today]=1;banner("🎁 +"+fmt(giftAmount()));
+    sfx("celebrate");confetti();checkAchv();save();updateHUD();openPanel("gifts")}));
+  body.appendChild(rowItem("icon-chest.png",T.starChest,
+   S.chests>0?T.chestReady.replace("{n}",S.chests):T.chestHint,
+   S.chests>0?T.claim:"0",S.chests<=0,
+   ()=>{if(S.chests>0){S.chests--;const amt=200+Math.round(incomePerMin()*2);
+    S.coins+=amt;banner("🎁 +"+fmt(amt)+" 🪙");sfx("celebrate");confetti();
+    save();updateHUD();openPanel("gifts")}}));
+  const cal=document.createElement("div");cal.className="cal";
+  const now=new Date(),y=now.getFullYear(),mo=now.getMonth();
+  const days=new Date(y,mo+1,0).getDate();
+  for(let d=1;d<=days;d++){const key=y+"-"+String(mo+1).padStart(2,"0")+"-"+String(d).padStart(2,"0");
+   const c=document.createElement("div");c.textContent=d;
+   if(S.cal[key])c.className="done";if(key===today)c.className+=" today";cal.appendChild(c)}
+  body.appendChild(cal);
+ }
+ if(kind==="achv"){for(let i=1;i<=8;i++){const k="a"+i;
+   body.appendChild(rowItem(S.achv[k]?"icon-gem.png":"icon-chest.png",T[k],
+    S.achv[k]?T.unlocked:T.lockedAchv,S.achv[k]?"✓":"🔒",true,()=>{}))}}
+ ov.classList.remove("hidden")}
+function giftAmount(){return 100+((S.streak-1)%7)*75+Math.round(incomePerMin())}
+function syncHelpers(){helpersArr=[];for(let i=0;i<S.helpers;i++)
+ helpersArr.push({x:W*(0.2+0.15*i),y:H*0.86,tx:W*(0.2+0.15*i),ty:H*0.86,bob:i*2})}
+/* daily setup */
+function dailySetup(){const today=new Date().toISOString().slice(0,10);
+ if(S.goalDay!==today){const rng=mulberry32(parseInt(today.replace(/-/g,""),10));
+  S.goalDay=today;S.goalType=rng()<0.5?0:1;S.goalProg=0;S.goalClaimed=false;
+  S.goalTarget=S.goalType===0?40+((rng()*60)|0):600+((rng()*1400)|0)}
+ const yest=new Date(Date.now()-864e5).toISOString().slice(0,10);
+ if(S.giftDay!==today&&S.giftDay!==yest)S.streak=0;
+ if(S.giftDay!==today&&S.giftDay===yest&&S._streakBumped!==today){S.streak++;S._streakBumped=today}
+ if(S.streak===0)S.streak=1;save()}
+/* offline */
+function offlineCheck(){const away=(Date.now()-(S.lastSeen||Date.now()))/1000;
+ if(away>300&&S.lifetime>0){const mins=Math.min(away/60,480);
+  const amt=Math.round(incomePerMin()*0.5*mins);
+  if(amt>=20){$("offlineText").textContent=T.offlineText.replace("{c}",fmt(amt));
+   $("offlineOv").classList.remove("hidden");
+   $("collectBtn").onclick=()=>{S.coins+=amt;save();updateHUD();
+    $("offlineOv").classList.add("hidden");sfx("coin")};
+   $("doubleBtn").onclick=()=>{S.coins+=amt*2;save();updateHUD();
+    $("offlineOv").classList.add("hidden");sfx("celebrate");confetti()};return}}
+ save()}
+/* wiring */
+document.querySelectorAll("[data-t]").forEach(el=>{const k=el.getAttribute("data-t");if(T[k])el.textContent=T[k]});
+$("playBtn").textContent=S.lifetime>0?T.cont.replace("{c}",fmt(S.coins)):T.play;
+$("menuBest").textContent="🪙 "+fmt(S.coins)+" · 🍌 "+S.golden+" · "+T.departments+": "+S.depts.filter(Boolean).length+"/6";
+$("soundBtn").textContent=S.sound?"🔊":"🔇";
+$("soundBtn").onclick=()=>{S.sound=!S.sound;$("soundBtn").textContent=S.sound?"🔊":"🔇";
+ audioInit();if(SFX.music){if(S.sound)SFX.music.play().catch(()=>{});else SFX.music.pause()}save()};
+$("fsBtn").onclick=()=>{const st=$("stage");
+ if(document.fullscreenElement)document.exitFullscreen();
+ else if(st.requestFullscreen)st.requestFullscreen().catch(()=>{})};
+$("backBtn").addEventListener("click",e=>{if(document.fullscreenElement){e.preventDefault();
+ document.exitFullscreen()}});
+$("menuBtn").onclick=()=>{$("menuOv").classList.remove("hidden");playing=false};
+$("playBtn").onclick=()=>{audioInit();sfx("click");
+ const st=$("stage");if(st.requestFullscreen&&!document.fullscreenElement)
+  st.requestFullscreen().catch(()=>{});
+ $("menuOv").classList.add("hidden");
+ if(!S.seenHow){$("howOv").classList.remove("hidden")}else playing=true;
+ setTimeout(resize,350)};
+$("letsGoBtn").onclick=()=>{S.seenHow=true;save();$("howOv").classList.add("hidden");
+ playing=true;sfx("unlock")};
+$("shopBtn").onclick=()=>{audioInit();openPanel("shop")};
+$("upBtn").onclick=()=>{audioInit();openPanel("upgrade")};
+$("giftsBtn").onclick=()=>{audioInit();openPanel("gifts")};
+$("achvBtn").onclick=()=>{audioInit();openPanel("achv")};
+$("panelClose").textContent=T.close;
+$("panelClose").onclick=()=>$("panelOv").classList.add("hidden");
+$("collectBtn").textContent=T.collect;$("doubleBtn").textContent=T.double;
+$("offlineTitle").textContent=T.welcomeBack;
+setTimeout(()=>{const sp=$("splash");if(sp)sp.style.display="none"},1900);
+$("splash").addEventListener("click",()=>{$("splash").style.display="none"});
+dailySetup();syncHelpers();resize();updateHUD();offlineCheck();
+monkey.x=monkey.tx=W/2;monkey.y=monkey.ty=H*0.86;
+setInterval(()=>{if(playing)save()},8000);
+requestAnimationFrame(loop);
+
+</script>
+<script src="../../../assets/js/portal.js?v=3"></script>
+</body>
+</html>
