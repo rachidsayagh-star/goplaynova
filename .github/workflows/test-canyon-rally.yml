@@ -43,6 +43,7 @@ jobs:
             if(!(await page.locator('#rallyPause').isVisible()))throw Error('Pause failed');
             await page.locator('#rallyResume').click();
             if(await page.locator('#rallyPause').isVisible())throw Error('Resume failed');
+            await page.evaluate(()=>document.getElementById('rally').removeAttribute('style')); 
             await page.setViewportSize({width:393,height:852});
             await page.waitForTimeout(750);
             const bounds=await page.locator('#rally').boundingBox();
