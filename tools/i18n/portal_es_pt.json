@@ -473,6 +473,24 @@
      "Piruetas"
     ]
    }
+  },
+  "territory-io-arena": {
+   "desc": {
+    "es": "Traza líneas, cierra círculos para conquistar tierra y corta las líneas rivales para dominar la arena.",
+    "pt": "Trace linhas, feche círculos para conquistar terra e corte as linhas rivais para dominar a arena."
+   },
+   "tags": {
+    "es": [
+     "Territorio",
+     "Arena .io",
+     "Conquista"
+    ],
+    "pt": [
+     "Território",
+     "Arena .io",
+     "Conquista"
+    ]
+   }
   }
  },
  "lang_names": {

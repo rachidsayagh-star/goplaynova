@@ -1,0 +1,805 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+<title>Territory.io Arena — لعبة احتلال الأراضي المجانية أونلاين | GoPlayNova</title>
+<meta name="description" content="العب Territory.io Arena مجانًا أونلاين: وجّه مكعبك وارسم المسارات وأغلق الحلقات لاحتلال الأرض واقطع مسارات المنافسين واستولِ على أكبر حصة من الساحة. بدون تحميل!">
+<meta name="keywords" content="ألعاب أونلاين مجانية, لعبة احتلال الأراضي, ألعاب io, لعبة الورق, احتلال المنطقة, العب أونلاين">
+<meta name="robots" content="index, follow">
+<link rel="alternate" hreflang="en" href="https://rachidsayagh-star.github.io/goplaynova/games/territory-io-arena/">
+<link rel="alternate" hreflang="ar" href="https://rachidsayagh-star.github.io/goplaynova/ar/games/territory-io-arena/">
+<link rel="alternate" hreflang="fr" href="https://rachidsayagh-star.github.io/goplaynova/fr/games/territory-io-arena/">
+<link rel="alternate" hreflang="es" href="https://rachidsayagh-star.github.io/goplaynova/es/games/territory-io-arena/">
+<link rel="alternate" hreflang="pt" href="https://rachidsayagh-star.github.io/goplaynova/pt/games/territory-io-arena/">
+<link rel="alternate" hreflang="x-default" href="https://rachidsayagh-star.github.io/goplaynova/games/territory-io-arena/">
+<link rel="canonical" href="https://rachidsayagh-star.github.io/goplaynova/ar/games/territory-io-arena/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="GoPlayNova">
+<meta property="og:title" content="Territory.io Arena — لعبة احتلال الأراضي المجانية أونلاين | GoPlayNova">
+<meta property="og:description" content="العب Territory.io Arena مجانًا أونلاين: وجّه مكعبك وارسم المسارات وأغلق الحلقات لاحتلال الأرض واقطع مسارات المنافسين واستولِ على أكبر حصة من الساحة. بدون تحميل!">
+<meta property="og:url" content="https://rachidsayagh-star.github.io/goplaynova/ar/games/territory-io-arena/">
+<meta property="og:image" content="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/territory-io-arena/thumbnail.webp">
+<meta property="og:locale" content="ar_SA">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Territory.io Arena — لعبة احتلال الأراضي المجانية أونلاين | GoPlayNova">
+<meta name="twitter:description" content="العب Territory.io Arena مجانًا أونلاين: وجّه مكعبك وارسم المسارات وأغلق الحلقات لاحتلال الأرض واقطع مسارات المنافسين واستولِ على أكبر حصة من الساحة. بدون تحميل!">
+<meta name="twitter:image" content="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/territory-io-arena/thumbnail.webp">
+<meta name="theme-color" content="#0e1a2b">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="manifest" href="../../../manifest.json">
+<link rel="apple-touch-icon" href="../../../assets/images/ui/logo.png">
+<link rel="icon" href="../../../assets/images/ui/favicon.png">
+<script>(function(){try{if(localStorage.getItem('gpn-theme')==='light'){document.documentElement.setAttribute('data-theme','light');var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute('content','#f3f5ff');}}catch(e){}})();</script>
+<link rel="stylesheet" href="../../../assets/css/style.css?v=10">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"VideoGame","name":"Territory.io Arena","url":"https://rachidsayagh-star.github.io/goplaynova/ar/games/territory-io-arena/","inLanguage":"ar","description":"العب Territory.io Arena مجانًا أونلاين: وجّه مكعبك وارسم المسارات وأغلق الحلقات لاحتلال الأرض واقطع مسارات المنافسين واستولِ على أكبر حصة من الساحة. بدون تحميل!","genre":"Arcade","gamePlatform":"Web browser","applicationCategory":"Game","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}</script>
+<style>
+.game-wrap{max-width:1060px;margin:0 auto;padding:10px 16px 16px;display:flex;flex-direction:column;min-height:100dvh;box-sizing:border-box}
+#stage{position:relative;display:flex;flex-direction:column;border-radius:14px;overflow:hidden;background:#0e1a2b;border:1px solid #274a6b;width:min(97vw,470px,calc((100dvh - 150px)*0.62));min-width:min(97vw,270px);margin:0 auto;max-height:100dvh}
+:fullscreen #stage{width:min(100vw,calc(100dvh*0.62));max-height:100dvh;border-radius:0}
+.hud{flex:0 0 auto;background:rgba(10,24,40,.98);padding:6px 8px;z-index:4;box-sizing:border-box}
+.hud-row{display:flex;gap:6px;flex-wrap:wrap;align-items:center}
+.hud .cap{background:#16304d;border:1px solid #2c5a86;border-radius:999px;padding:3px 10px;font-size:12.5px;font-weight:700;white-space:nowrap;color:#fff;display:inline-flex;align-items:center;gap:4px}
+.hud .cap img{width:16px;height:16px}
+.hud .icon-btn{display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;flex:0 0 34px;border-radius:50%;background:#16304d;border:1px solid #2c5a86;color:#fff;font-size:16px;font-weight:800;cursor:pointer;text-decoration:none;padding:0}
+.hud .icon-btn:active{transform:scale(.93)}
+#boardWrap{position:relative;width:100%;aspect-ratio:9/12.4;overflow:hidden;background:#16233f;touch-action:none}
+#cv{position:absolute;inset:0;width:100%;height:100%;display:block;touch-action:none}
+#banner{position:absolute;top:12%;inset-inline:0;text-align:center;font-size:28px;font-weight:900;color:#ffd94d;text-shadow:0 3px 10px rgba(0,0,0,.55);pointer-events:none;opacity:0;transition:opacity .25s;z-index:3;padding:0 12px}
+#minimap{position:absolute;bottom:8px;inset-inline-start:8px;width:64px;height:86px;border-radius:8px;border:1.5px solid rgba(255,255,255,.45);z-index:3;pointer-events:none}
+#board{position:absolute;top:8px;inset-inline-end:8px;z-index:3;background:rgba(8,20,36,.78);border:1px solid rgba(255,255,255,.25);border-radius:10px;padding:6px 9px;color:#fff;font-size:11.5px;font-weight:700;min-width:104px;pointer-events:none}
+#board div{display:flex;justify-content:space-between;gap:10px;line-height:1.5}
+#board div.me{color:#ffd94d}
+#hintBar{flex:0 0 auto;display:flex;align-items:center;justify-content:center;gap:8px;padding:9px 10px;background:rgba(10,24,40,.98);border-top:1px solid #274a6b;color:#cfe6ff;font-size:13px;font-weight:700;text-align:center;box-sizing:border-box;padding-bottom:calc(9px + env(safe-area-inset-bottom))}
+#splash{position:absolute;inset:0;z-index:8;cursor:pointer;background:#0e1a2b}
+#splash .art{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;animation:zoom 2s ease}
+@keyframes zoom{from{transform:scale(1.08)}to{transform:scale(1)}}
+#splash .shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(5,15,30,.1),rgba(5,15,30,.78))}
+.splash-in{position:absolute;inset:auto 0 9% 0;text-align:center;color:#fff}
+.splash-in .brand{display:flex;align-items:center;justify-content:center;gap:7px;font-weight:800;font-size:15px}
+.splash-in .brand img{width:26px;height:26px}
+.splash-in h2{margin:6px 0 2px;font-size:32px;text-shadow:0 3px 14px rgba(0,0,0,.6)}
+.splash-in .tap{color:#ffd94d;font-weight:800;animation:pulse 1s infinite alternate}
+@keyframes pulse{from{opacity:.55}to{opacity:1}}
+.overlay{position:absolute;inset:0;z-index:6;background:rgba(8,20,36,.92);display:flex;flex-direction:column;align-items:center;justify-content:flex-start;gap:9px;padding:18px 16px;overflow-y:auto;color:#fff;text-align:center;box-sizing:border-box}
+.overlay.hidden{display:none}
+.overlay h2{margin:4px 0 0;font-size:27px}
+.overlay p{margin:0;font-size:14px;opacity:.92}
+.big-btn{background:linear-gradient(90deg,#7c3aed,#06b6d4);color:#fff;border:0;border-radius:14px;padding:14px 34px;font-size:20px;font-weight:900;cursor:pointer;box-shadow:0 6px 18px rgba(6,182,212,.4)}
+.big-btn:active{transform:scale(.96)}
+.menu-btn{background:#16304d;color:#fff;border:1px solid #2c5a86;border-radius:12px;padding:11px 18px;font-size:15px;font-weight:800;cursor:pointer;width:min(320px,88%)}
+.menu-btn:active{transform:scale(.97)}
+.pick-row{display:flex;gap:8px;flex-wrap:wrap;justify-content:center;width:100%}
+.pick{background:#16304d;border:2px solid #2c5a86;border-radius:14px;padding:7px 6px 5px;width:96px;cursor:pointer;color:#fff;font-size:12px;font-weight:800}
+.pick img{width:72px;height:72px;object-fit:contain;display:block;margin:0 auto 3px}
+.pick.sel{border-color:#ffd94d;background:#1d4066}
+.pick.locked img{filter:grayscale(.85) brightness(.75)}
+.pick .price{color:#ffd94d;font-size:12px}
+.row-item{display:flex;align-items:center;gap:9px;background:#16304d;border:1px solid #2c5a86;border-radius:12px;padding:9px 12px;width:min(360px,94%);box-sizing:border-box;text-align:start}
+.row-item img{width:38px;height:38px;object-fit:contain}
+.row-item .grow{flex:1;min-width:0}
+.row-item b{font-size:14.5px;display:block}
+.row-item small{font-size:12px;opacity:.85;display:block}
+.buy-btn{background:linear-gradient(90deg,#f59e0b,#f97316);color:#fff;border:0;border-radius:10px;padding:8px 13px;font-weight:900;font-size:13.5px;cursor:pointer;white-space:nowrap}
+.buy-btn:disabled{filter:grayscale(.8);opacity:.55}
+#endStars{font-size:42px;letter-spacing:6px}
+.confetti{position:absolute;top:-30px;z-index:7;pointer-events:none;animation:fall linear forwards}
+@keyframes fall{to{transform:translateY(115vh) rotate(560deg)}}
+.cal{display:grid;grid-template-columns:repeat(7,1fr);gap:5px;width:min(340px,94%)}
+.cal div{background:#16304d;border:1px solid #2c5a86;border-radius:9px;padding:7px 0;font-size:12px;font-weight:800}
+.cal div.done{background:#14532d;border-color:#22c55e}
+.cal div.today{border-color:#ffd94d;color:#ffd94d}
+</style>
+</head>
+<body>
+<div class="game-wrap">
+ <div id="stage">
+  <div class="hud">
+   <div class="hud-row">
+    <a class="icon-btn" id="backBtn" href="../../../ar/" aria-label="Back">←</a>
+    <span class="cap">🗺️ <span id="hudPct">0.0%</span></span>
+    <span class="cap">🏆 <span id="hudRank">#-</span></span>
+    <span class="cap">⚔️ <span id="hudKills">0</span></span>
+    <span class="cap"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/territory-io-arena/item-coin.png" alt=""> <span id="hudCoins">0</span></span>
+    <span style="flex:1"></span>
+    <button class="icon-btn" id="pauseBtn" aria-label="Pause">⏸</button>
+    <button class="icon-btn" id="soundBtn" aria-label="Sound">🔊</button>
+    <button class="icon-btn" id="fsBtn" aria-label="Fullscreen">⛶</button>
+   </div>
+  </div>
+  <div id="boardWrap"><canvas id="cv"></canvas><div id="banner"></div>
+   <canvas id="minimap" width="84" height="112"></canvas><div id="board"></div></div>
+  <div id="hintBar">👆 <span data-t="hint"></span></div>
+  <div id="splash"><img class="art" src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/territory-io-arena/thumbnail.webp" alt="Territory.io Arena"><div class="shade"></div>
+   <div class="splash-in"><div class="brand"><img src="../../../assets/images/ui/logo.png" alt="">GoPlayNova</div><h2>Territory.io Arena</h2><div class="tap" data-t="tapStart"></div></div></div>
+  <div class="overlay" id="menuOv">
+   <h2>🗺️ Territory.io Arena</h2><p id="menuBest"></p>
+   <button class="big-btn" id="playBtn"></button>
+   <button class="menu-btn" id="dailyBtn"></button>
+   <button class="menu-btn" id="skinsBtn"></button>
+   <button class="menu-btn" id="misBtn"></button>
+   <button class="menu-btn" id="giftsBtn"></button>
+   <button class="menu-btn" id="achvBtn"></button>
+   <p style="font-size:13px" data-t="how"></p>
+  </div>
+  <div class="overlay hidden" id="panelOv"><h2 id="panelTitle"></h2><div id="panelBody" style="display:flex;flex-direction:column;gap:9px;align-items:center;width:100%"></div>
+   <button class="menu-btn" id="panelClose"></button></div>
+  <div class="overlay hidden" id="endOv"><h2 id="endTitle"></h2><div id="endStars"></div><p id="endText"></p>
+   <button class="big-btn" id="retryBtn"></button>
+   <button class="menu-btn" id="endMenuBtn"></button></div>
+  <div class="overlay hidden" id="pauseOv"><h2>⏸ <span data-t="pause"></span></h2>
+   <button class="big-btn" id="resumeBtn"></button>
+   <button class="menu-btn" id="pauseMenuBtn"></button></div>
+ </div>
+ <section class="game-info">
+  <h1>Territory.io Arena — احتل الأرض واقطع المسارات وسيطر على الساحة</h1>
+  <p>مرحبًا بك في Territory.io Arena، لعبة احتلال أراضٍ مجانية من نوع io تلعبها أونلاين في متصفحك! تبدأ بقطعة أرض صغيرة ومكعب شجاع واحد. غامر خارج حدودك لرسم مسار متوهج، ثم عد إلى منطقتك لتستولي على كل ما بداخل الحلقة — العشب والحمم والجليد والحلوى والمجرة تصبح كلها لك. ثمانية مكعبات منافسة تجوب الساحة بخططها الخاصة: اقطع مساراتها المكشوفة لإقصائها وسرقة أراضيها، لكن احمِ مسارك، لأن لمسة واحدة من منافس تنهي جولتك. راقب لوحة الترتيب الحية والخريطة المصغرة، واكبر من نقطة صغيرة إلى إمبراطورية، وطارد الترتيب الأول. افتح 8 شخصيات لطيفة — الفارس والقط والروبوت والضفدع والباندا والثعلب والشبح والتنين — وأنجز 12 مهمة والتحدي اليومي وهدايا السلسلة وصناديق النجوم و8 إنجازات. كل شيء يُحفظ في متصفحك: بدون تحميل وبدون حساب، فقط اضغط العب.</p>
+  <p>طريقة اللعب: اسحب (أو استخدم الأسهم) لتوجيه مكعبك. غادر منطقتك لرسم مسار وعد إليها لاحتلال الأرض المحصورة. اعبر مسار منافس لإقصائه، ولا تعبر مسارك أبدًا ولا تغادر الساحة. كلما كبرت حصتك من الساحة ارتفع ترتيبك. على الهاتف، يفتح زر العب وضع ملء الشاشة مثل لعبة أندرويد.</p>
+    <!--gpn-below-->
+    <div class="details-card"><h2>تفاصيل اللعبة</h2><h3>ما هي لعبة Territory.io Arena؟</h3><p>ارسم المسارات وأغلق الحلقات لاحتلال الأرض واقطع مسارات المنافسين لتسيطر على الساحة.</p><h3>هل يمكنني لعب Territory.io Arena على الهاتف؟</h3><p>نعم — لعبة Territory.io Arena مصممة للهواتف بتحكم باللمس ووضع ملء الشاشة، وتعمل أيضًا على الجهاز اللوحي والحاسوب.</p><h3>هل لعبة Territory.io Arena مجانية؟</h3><p>نعم، لعبة Territory.io Arena مجانية تمامًا: بدون تحميل وبدون تسجيل وبدون حساب. تقدمك محفوظ في متصفحك.</p><h3>هل يمكنني لعب Territory.io Arena بملء الشاشة؟</h3><p>نعم. اضغط العب وتفتح اللعبة بملء الشاشة لتجربة تشبه التطبيقات، واستخدم زر الرجوع داخل اللعبة للعودة إلى هنا.</p></div>
+    <h2 class="tags-h">الوسوم</h2>
+    <div class="chips"><a class="chip" href="../../categories/arcade/">آركيد</a><span class="chip static">احتلال الأراضي</span><span class="chip static">ساحة io</span><span class="chip static">اقطع المسارات</span></div>
+    <div class="tabs" role="tablist"><button class="tab-btn active" type="button" role="tab" data-tab="related" aria-selected="true">ذات صلة</button><button class="tab-btn" type="button" role="tab" data-tab="popular" aria-selected="false">الأكثر شعبية</button><button class="tab-btn" type="button" role="tab" data-tab="new" aria-selected="false">ألعاب جديدة</button></div>
+    <div class="tab-panel" data-panel="related"><div class="grid"><article class="card" data-tags="إطلاق فقاعات 120 مستوى"><a class="thumb" href="../bubble-pop-kingdom/"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/bubble-pop-kingdom/thumbnail.webp" alt="Bubble Pop Kingdom — صوّب وأطلق وفرقع الفقاعات المتطابقة عبر 120 مستوى ملونًا." width="1280" height="720" loading="lazy"></a><div class="card-body"><h3><a href="../bubble-pop-kingdom/">Bubble Pop Kingdom</a></h3><span class="stars" aria-hidden="true">★★★★★</span><p>صوّب وأطلق وفرقع الفقاعات المتطابقة عبر 120 مستوى ملونًا.</p><span class="cat-tag">ألغاز</span></div></article><article class="card" data-tags="رمي سكاكين توقيت 75 مرحلة"><a class="thumb" href="../knife-master/"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/knife-master/thumbnail.webp" alt="Knife Master — وقّت رمياتك في الجذع الدوّار — 75 مرحلة بأهداف زعماء." width="1280" height="720" loading="lazy"></a><div class="card-body"><h3><a href="../knife-master/">Knife Master</a></h3><span class="stars" aria-hidden="true">★★★★☆</span><p>وقّت رمياتك في الجذع الدوّار — 75 مرحلة بأهداف زعماء.</p><span class="cat-tag">آركيد</span></div></article><article class="card" data-tags="عدّاء ثلاثي الأبعاد قطارات"><a class="thumb" href="../subway-sprint/"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/subway-sprint/thumb-v2.webp" alt="Subway Sprint — تفادَ القطارات واقفز فوق الحواجز واجمع العملات بثلاثة أبعاد حقيقية." width="1280" height="720" loading="lazy"><span class="ribbon">جديد</span></a><div class="card-body"><h3><a href="../subway-sprint/">Subway Sprint</a></h3><span class="stars" aria-hidden="true">★★★★★</span><p>تفادَ القطارات واقفز فوق الحواجز واجمع العملات بثلاثة أبعاد حقيقية.</p><span class="cat-tag">آركيد</span></div></article><article class="card" data-tags="ثعبان ساحة بوتات"><a class="thumb" href="../snake-arena/"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/snake-arena/thumbnail.webp" alt="Snake Arena — كُل الكرات المتوهجة واكبر واحبس الثعابين المنافسة في الساحة." width="1280" height="720" loading="lazy"><span class="ribbon">جديد</span></a><div class="card-body"><h3><a href="../snake-arena/">Snake Arena</a></h3><span class="stars" aria-hidden="true">★★★★☆</span><p>كُل الكرات المتوهجة واكبر واحبس الثعابين المنافسة في الساحة.</p><span class="cat-tag">آركيد</span></div></article><article class="card" data-tags="نقر وخمول إمبراطورية أرباح الغياب"><a class="thumb" href="../capybara-tycoon/"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/capybara-tycoon/thumbnail.webp" alt="Capybara Tycoon — انقر الكابيبارا وابنِ مدينتها واكسب البطيخ حتى أثناء غيابك." width="1280" height="720" loading="lazy"><span class="ribbon">جديد</span></a><div class="card-body"><h3><a href="../capybara-tycoon/">Capybara Tycoon</a></h3><span class="stars" aria-hidden="true">★★★★★</span><p>انقر الكابيبارا وابنِ مدينتها واكسب البطيخ حتى أثناء غيابك.</p><span class="cat-tag">آركيد</span></div></article><article class="card" data-tags="كرة سلة نزال فردي 60 مرحلة"><a class="thumb" href="../basketball-duel/"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/basketball-duel/thumbnail.webp" alt="Basketball Duel — مرّر للتسديد وأكمل 60 مرحلة واهزم المنافس في نزالات فردية ضد الذكاء الاصطناعي." width="1280" height="720" loading="lazy"><span class="ribbon">جديد</span></a><div class="card-body"><h3><a href="../basketball-duel/">Basketball Duel</a></h3><span class="stars" aria-hidden="true">★★★★★</span><p>مرّر للتسديد وأكمل 60 مرحلة واهزم المنافس في نزالات فردية ضد الذكاء الاصطناعي.</p><span class="cat-tag">رياضة</span></div></article></div></div><div class="tab-panel" data-panel="popular" hidden><div class="grid"><article class="card" data-tags="مطابقة ثلاثية جواهر 100 مستوى"><a class="thumb" href="../jewel-quest/"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/jewel-quest/thumbnail.webp" alt="Jewel Quest — بادِل الجواهر المتلألئة واصنع قنابل الألوان عبر 100 مستوى في المعبد." width="1280" height="720" loading="lazy"></a><div class="card-body"><h3><a href="../jewel-quest/">Jewel Quest</a></h3><span class="stars" aria-hidden="true">★★★★★</span><p>بادِل الجواهر المتلألئة واصنع قنابل الألوان عبر 100 مستوى في المعبد.</p><span class="cat-tag">المطابقة الثلاثية</span></div></article><article class="card" data-tags="عدّاء ثلاثي الأبعاد قطارات"><a class="thumb" href="../subway-sprint/"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/subway-sprint/thumb-v2.webp" alt="Subway Sprint — تفادَ القطارات واقفز فوق الحواجز واجمع العملات بثلاثة أبعاد حقيقية." width="1280" height="720" loading="lazy"><span class="ribbon">جديد</span></a><div class="card-body"><h3><a href="../subway-sprint/">Subway Sprint</a></h3><span class="stars" aria-hidden="true">★★★★★</span><p>تفادَ القطارات واقفز فوق الحواجز واجمع العملات بثلاثة أبعاد حقيقية.</p><span class="cat-tag">آركيد</span></div></article><article class="card" data-tags="إطلاق فقاعات 120 مستوى"><a class="thumb" href="../bubble-pop-kingdom/"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/bubble-pop-kingdom/thumbnail.webp" alt="Bubble Pop Kingdom — صوّب وأطلق وفرقع الفقاعات المتطابقة عبر 120 مستوى ملونًا." width="1280" height="720" loading="lazy"></a><div class="card-body"><h3><a href="../bubble-pop-kingdom/">Bubble Pop Kingdom</a></h3><span class="stars" aria-hidden="true">★★★★★</span><p>صوّب وأطلق وفرقع الفقاعات المتطابقة عبر 120 مستوى ملونًا.</p><span class="cat-tag">ألغاز</span></div></article><article class="card" data-tags="ربط ماهجونغ بلاطات 90 مستوى"><a class="thumb" href="../mahjong-garden/"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/mahjong-garden/thumbnail.webp" alt="Mahjong Garden — صِل البلاطات المتطابقة بمنعطفين أو أقل عبر 90 مستوى في الحديقة." width="1280" height="720" loading="lazy"></a><div class="card-body"><h3><a href="../mahjong-garden/">Mahjong Garden</a></h3><span class="stars" aria-hidden="true">★★★★★</span><p>صِل البلاطات المتطابقة بمنعطفين أو أقل عبر 90 مستوى في الحديقة.</p><span class="cat-tag">ماهجونغ</span></div></article><article class="card" data-tags="سوليتير كلوندايك تحدٍّ يومي"><a class="thumb" href="../solitaire-royal/"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/solitaire-royal/thumbnail.webp" alt="Solitaire Royal — سوليتير كلوندايك الكلاسيكية برسوم ملكية وتحدٍّ يومي وتلميحات." width="1280" height="720" loading="lazy"></a><div class="card-body"><h3><a href="../solitaire-royal/">Solitaire Royal</a></h3><span class="stars" aria-hidden="true">★★★★★</span><p>سوليتير كلوندايك الكلاسيكية برسوم ملكية وتحدٍّ يومي وتلميحات.</p><span class="cat-tag">ألعاب الورق</span></div></article><article class="card" data-tags="ثعبان ساحة بوتات"><a class="thumb" href="../snake-arena/"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/snake-arena/thumbnail.webp" alt="Snake Arena — كُل الكرات المتوهجة واكبر واحبس الثعابين المنافسة في الساحة." width="1280" height="720" loading="lazy"><span class="ribbon">جديد</span></a><div class="card-body"><h3><a href="../snake-arena/">Snake Arena</a></h3><span class="stars" aria-hidden="true">★★★★☆</span><p>كُل الكرات المتوهجة واكبر واحبس الثعابين المنافسة في الساحة.</p><span class="cat-tag">آركيد</span></div></article></div></div><div class="tab-panel" data-panel="new" hidden><div class="grid"><article class="card" data-tags="تسلق التلال قيادة فيزيائية قلبات"><a class="thumb" href="../hill-climb-nova/"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/hill-climb-nova/thumbnail.webp" alt="Hill Climb Nova — تسلّق تلالًا لا نهائية والتقط الوقود واقلب للمكافآت وافتح 6 مركبات و4 مراحل." width="1280" height="720" loading="lazy"><span class="ribbon">جديد</span></a><div class="card-body"><h3><a href="../hill-climb-nova/">Hill Climb Nova</a></h3><span class="stars" aria-hidden="true">★★★★★</span><p>تسلّق تلالًا لا نهائية والتقط الوقود واقلب للمكافآت وافتح 6 مركبات و4 مراحل.</p><span class="cat-tag">سباقات</span></div></article><article class="card" data-tags="طبخ مطعم 40 يومًا"><a class="thumb" href="../burger-empire/"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/burger-empire/thumbnail.webp" alt="Burger Empire — اطهِ البرغر والبطاطس والميلك شيك واخدم الازدحام عبر 40 يومًا وطوّر مطبخك." width="1280" height="720" loading="lazy"><span class="ribbon">جديد</span></a><div class="card-body"><h3><a href="../burger-empire/">Burger Empire</a></h3><span class="stars" aria-hidden="true">★★★★★</span><p>اطهِ البرغر والبطاطس والميلك شيك واخدم الازدحام عبر 40 يومًا وطوّر مطبخك.</p><span class="cat-tag">آركيد</span></div></article><article class="card" data-tags="النجاة من الوحوش ساحة إطلاق نار إطلاق تلقائي"><a class="thumb" href="../monster-survivors/"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/monster-survivors/thumbnail.webp" alt="Monster Survivors — وجّه بطلك وأطلق النار تلقائيًا على جحافل الوحوش واجمع جواهر الخبرة وطوّر 5 أسلحة — انجُ 10 دقائق!" width="1280" height="720" loading="lazy"><span class="ribbon">جديد</span></a><div class="card-body"><h3><a href="../monster-survivors/">Monster Survivors</a></h3><span class="stars" aria-hidden="true">★★★★★</span><p>وجّه بطلك وأطلق النار تلقائيًا على جحافل الوحوش واجمع جواهر الخبرة وطوّر 5 أسلحة — انجُ 10 دقائق!</p><span class="cat-tag">آركيد</span></div></article><article class="card" data-tags="الدفاع عن الأبراج استراتيجية 30 مستوى"><a class="thumb" href="../tower-defense-kingdom/"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/tower-defense-kingdom/thumbnail.webp" alt="Tower Defense Kingdom — ابنِ 5 أنواع من الأبراج وأوقف جحافل العفاريت والزعماء ودافع عن قلعتك عبر 30 مستوى." width="1280" height="720" loading="lazy"><span class="ribbon">جديد</span></a><div class="card-body"><h3><a href="../tower-defense-kingdom/">Tower Defense Kingdom</a></h3><span class="stars" aria-hidden="true">★★★★★</span><p>ابنِ 5 أنواع من الأبراج وأوقف جحافل العفاريت والزعماء ودافع عن قلعتك عبر 30 مستوى.</p><span class="cat-tag">استراتيجية</span></div></article><article class="card" data-tags="أشياء مخفية ابحث واعثر 36 مستوى"><a class="thumb" href="../hidden-treasure/"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/hidden-treasure/thumbnail.webp" alt="Hidden Treasure — ابحث في 6 مشاهد سحرية واعثر على كل كنز مخفي عبر 36 مستوى." width="1280" height="720" loading="lazy"><span class="ribbon">جديد</span></a><div class="card-body"><h3><a href="../hidden-treasure/">Hidden Treasure</a></h3><span class="stars" aria-hidden="true">★★★★★</span><p>ابحث في 6 مشاهد سحرية واعثر على كل كنز مخفي عبر 36 مستوى.</p><span class="cat-tag">الأشياء المخفية</span></div></article><article class="card" data-tags="تلبيس أزياء 12 موضوعًا"><a class="thumb" href="../fashion-studio/"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/fashion-studio/thumbnail.webp" alt="Fashion Studio — ألبسي العارضة 42 قطعة ملابس وطابقي 12 موضوع أزياء وتألقي على منصة العرض." width="1280" height="720" loading="lazy"><span class="ribbon">جديد</span></a><div class="card-body"><h3><a href="../fashion-studio/">Fashion Studio</a></h3><span class="stars" aria-hidden="true">★★★★★</span><p>ألبسي العارضة 42 قطعة ملابس وطابقي 12 موضوع أزياء وتألقي على منصة العرض.</p><span class="cat-tag">البنات</span></div></article></div></div>
+    <!--/gpn-below-->
+  </section>
+</div>
+<script>const LANG="ar";const T={"a1": "الجولة الأولى — العب مباراة", "a2": "مالك الأرض — استولِ على 8%", "a3": "الإمبراطورية — استولِ على 18%", "a4": "الصياد — 10 إقصاءات", "a5": "المفترس — 50 إقصاءً", "a6": "البطل — أنهِ في الترتيب الأول", "a7": "الجامع — امتلك 3 شخصيات", "a8": "الوفي — سلسلة هدايا 7 أيام", "achv": "الإنجازات", "achvUnlocked": "إنجاز جديد!", "bestLine": "أفضل منطقة: {p}% · أفضل ترتيب: #{r}", "champion": "بطل الساحة!", "chestHint": "صِل إلى {n}% كأفضل منطقة لفتحه", "claim": "استلم", "claimGift": "استلم هدية اليوم", "close": "إغلاق", "comeTomorrow": "عد غدًا", "daily": "التحدي اليومي", "dailyGoal": "صِل إلى {n}% اليوم!", "dailyWin": "أكملت التحدي اليومي!", "eliminated": "تم إقصاؤك!", "endText": "المنطقة {p}% · الترتيب #{r} · {k} إقصاءات · +{c} عملة", "gifts": "الهدايا والتقويم", "go": "استولِ على الساحة!", "hint": "اسحب للتوجيه · عد إلى منطقتك لاحتلال الأرض", "how": "اسحب لتوجيه مكعبك. غادر منطقتك لرسم مسار، ثم عد إلى منطقتك لتستولي على كل ما بداخل الحلقة! اقطع مسارات المنافسين لإقصائهم — لكن إذا قطع أحدهم مسارك فستخرج من اللعبة. استولِ على أكبر حصة من الساحة!", "m1": "استولِ على 3% من الساحة", "m10": "انجُ 60 دقيقة بالمجموع", "m11": "امتلك 4 شخصيات", "m12": "امتلك الشخصيات الثماني كلها", "m2": "استولِ على 6% من الساحة", "m3": "استولِ على 10% من الساحة", "m4": "استولِ على 15% من الساحة", "m5": "استولِ على 22% من الساحة", "m6": "أقصِ 5 منافسين", "m7": "أقصِ 25 منافسًا", "m8": "أقصِ 100 منافس", "m9": "انجُ 10 دقائق بالمجموع", "menu": "القائمة", "missions": "المهمات", "pause": "إيقاف مؤقت", "play": "العب", "resume": "استئناف", "retry": "العب مجددًا", "skin_cat": "القط", "skin_dragon": "التنين", "skin_fox": "الثعلب", "skin_frog": "الضفدع", "skin_ghost": "الشبح", "skin_knight": "الفارس", "skin_panda": "الباندا", "skin_robot": "الروبوت", "skins": "الشخصيات", "starChest": "صندوق النجوم", "streak": "أيام متتالية", "tapStart": "اضغط للبدء", "you": "أنت"};</script>
+<script>
+/* Territory.io Arena — pure grid core (also bot-tested in Node) */
+"use strict";
+function mulberry32(a){return function(){a|=0;a=a+0x6D2B79F5|0;let t=Math.imul(a^a>>>15,1|a);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296}}
+const GW=84, GH=112; /* portrait arena in cells */
+const DIRS=[[1,0],[0,1],[-1,0],[0,-1]]; /* E S W N */
+function newArena(seed,nBots){
+ const rnd=mulberry32(seed||1);
+ const owner=new Int8Array(GW*GH).fill(-1);
+ const trail=new Int8Array(GW*GH).fill(-1);
+ const players=[];
+ function spawnSpot(){
+  for(let t=0;t<300;t++){
+   const x=6+Math.floor(rnd()*(GW-12)), y=6+Math.floor(rnd()*(GH-12));
+   let ok=true;
+   for(const p of players){if(Math.abs(p.x-x)<20&&Math.abs(p.y-y)<20){ok=false;break}}
+   if(ok)return{x,y};
+  }
+  return{x:GW>>1,y:GH>>1};
+ }
+ function addPlayer(id,isBot,aggro){
+  const s=spawnSpot();
+  const p={id,isBot:!!isBot,aggro:aggro||0,x:s.x+.5,y:s.y+.5,cx:s.x,cy:s.y,
+   dir:Math.floor(rnd()*4),wantDir:-1,alive:true,trailCells:[],cells:0,kills:0,
+   speed:isBot?9.7+rnd()*1.5:13.2,respawn:0,aiT:0,aiMode:"out",aiSteps:0,invuln:3};
+  for(let dy=-2;dy<=2;dy++)for(let dx=-2;dx<=2;dx++){
+   const i=(s.y+dy)*GW+(s.x+dx); if(owner[i]<0){owner[i]=id;p.cells++}
+  }
+  players.push(p); return p;
+ }
+ const me=addPlayer(0,false,0);
+ for(let i=1;i<=nBots;i++)addPlayer(i,true,[.08,.22,.38,.58][i%4]);
+ return{rnd,owner,trail,players,me,time:0,events:[]};
+}
+function idx(x,y){return y*GW+x}
+function inB(x,y){return x>=0&&y>=0&&x<GW&&y<GH}
+/* Claim: trail + enclosed area become territory. Returns cells gained. */
+function claim(ar,p){
+ const{owner,trail}=ar;
+ const seen=new Uint8Array(GW*GH), stack=[];
+ for(let x=0;x<GW;x++){stack.push(x);stack.push((GH-1)*GW+x)}
+ for(let y=0;y<GH;y++){stack.push(y*GW);stack.push(y*GW+GW-1)}
+ while(stack.length){
+  const i=stack.pop(); if(seen[i])continue;
+  if(owner[i]===p.id||trail[i]===p.id)continue;
+  seen[i]=1; const x=i%GW,y=(i/GW)|0;
+  if(x>0)stack.push(i-1); if(x<GW-1)stack.push(i+1);
+  if(y>0)stack.push(i-GW); if(y<GH-1)stack.push(i+GW);
+ }
+ let gained=0; const stolenFrom=new Set();
+ for(let i=0;i<GW*GH;i++){
+  if(!seen[i]&&owner[i]!==p.id){
+   if(owner[i]>=0){ar.players[owner[i]].cells--;stolenFrom.add(owner[i])}
+   if(trail[i]>=0&&trail[i]!==p.id){
+    const v=ar.players[trail[i]];
+    v.trailCells=v.trailCells.filter(c=>c!==i);
+   }
+   owner[i]=p.id; trail[i]=-1; p.cells++; gained++;
+  }
+ }
+ p.trailCells.length=0;
+ /* enemy head swallowed by the claim dies */
+ for(const q of ar.players){
+  if(q!==p&&q.alive&&owner[idx(q.cx,q.cy)]===p.id&&q.invuln<=0)kill(ar,q,p,"swallowed");
+ }
+ return gained;
+}
+function kill(ar,victim,killer,why){
+ if(!victim.alive)return;
+ victim.alive=false; victim.respawn=victim.isBot?2.5:0;
+ for(const c of victim.trailCells)ar.trail[c]=-1;
+ victim.trailCells.length=0;
+ for(let i=0;i<GW*GH;i++)if(ar.owner[i]===victim.id)ar.owner[i]=-1;
+ victim.cells=0;
+ if(killer&&killer!==victim)killer.kills++;
+ ar.events.push({type:"kill",victim:victim.id,killer:killer?killer.id:-1,why});
+}
+function respawn(ar,p){
+ const rnd=ar.rnd; let s=null;
+ for(let t=0;t<300&&!s;t++){
+  const x=6+Math.floor(rnd()*(GW-12)),y=6+Math.floor(rnd()*(GH-12));
+  let ok=true;
+  for(const q of ar.players)if(q.alive&&Math.abs(q.cx-x)<18&&Math.abs(q.cy-y)<18){ok=false;break}
+  if(ok)s={x,y};
+ }
+ if(!s)s={x:GW>>1,y:GH>>1};
+ p.x=s.x+.5;p.y=s.y+.5;p.cx=s.x;p.cy=s.y;p.alive=true;p.invuln=3;
+ p.dir=Math.floor(rnd()*4);p.wantDir=-1;p.aiMode="out";p.aiSteps=0;
+ for(let dy=-2;dy<=2;dy++)for(let dx=-2;dx<=2;dx++){
+  const i=idx(s.x+dx,s.y+dy);
+  if(ar.owner[i]<0&&ar.trail[i]<0){ar.owner[i]=p.id;p.cells++}
+ }
+}
+/* Enter a new cell. Returns true if player died. */
+function enterCell(ar,p,x,y){
+ if(!inB(x,y)){kill(ar,p,null,"wall");return true}
+ const i=idx(x,y);
+ if(ar.trail[i]===p.id){kill(ar,p,p,"self");return true}
+ if(ar.trail[i]>=0){
+  const v=ar.players[ar.trail[i]];
+  if(v.invuln>0){/* pass through protected trail */}
+  else kill(ar,v,p,"cut");
+ }
+ if(ar.owner[i]===p.id){
+  if(p.trailCells.length){
+   const g=claim(ar,p);
+   ar.events.push({type:"claim",id:p.id,gained:g});
+  }
+ }else{
+  if(ar.trail[i]<0){ar.trail[i]=p.id;p.trailCells.push(i)}
+ }
+ p.cx=x;p.cy=y; return false;
+}
+function botThink(ar,p,dt){
+ p.aiT-=dt; if(p.aiT>0)return; p.aiT=.12;
+ const rnd=ar.rnd, outside=ar.owner[idx(p.cx,p.cy)]!==p.id;
+ const trailLen=p.trailCells.length;
+ const maxTrail=7+p.aggro*13;
+ if(outside&&trailLen>maxTrail)p.aiMode="home";
+ if(outside&&trailLen>5){for(const q of ar.players){if(q!==p&&q.alive&&Math.abs(q.cx-p.cx)+Math.abs(q.cy-p.cy)<9){p.aiMode="home";break}}}
+ if(!outside){p.aiMode="out";p.aiSteps=0}
+ /* aggressive: head for a nearby enemy trail */
+ let target=null;
+ if(p.aggro>.55){
+  let best=1e9;
+  for(const q of ar.players){
+   if(q===p||!q.alive||!q.trailCells.length)continue;
+   if(q.id===0&&ar.time<25)continue; /* opening grace for the human */
+   for(let k=0;k<q.trailCells.length;k+=3){
+    const c=q.trailCells[k],dx=(c%GW)-p.cx,dy=((c/GW)|0)-p.cy,d=Math.abs(dx)+Math.abs(dy);
+    if(d<best){best=d;target={x:c%GW,y:(c/GW)|0}}
+   }
+  }
+  if(best>9+p.aggro*8)target=null;
+ }
+ const options=[];
+ for(let d=0;d<4;d++){
+  if(d===(p.dir+2)%4)continue;
+  const nx=p.cx+DIRS[d][0],ny=p.cy+DIRS[d][1];
+  if(!inB(nx,ny))continue;
+  const i=idx(nx,ny);
+  if(ar.trail[i]===p.id)continue;
+  let score=rnd()*2;
+  if(d===p.dir)score+=1.2;
+  /* look ahead: avoid walls / own trail pockets */
+  for(let k=2;k<=4;k++){const lx=p.cx+DIRS[d][0]*k,ly=p.cy+DIRS[d][1]*k;
+   if(!inB(lx,ly)){score-=7;break}
+   if(ar.trail[idx(lx,ly)]===p.id){score-=7;break}}
+  /* pocket check: free neighbours of the next cell */
+  let free=0;for(const dd of DIRS){const ax=nx+dd[0],ay=ny+dd[1];
+   if(inB(ax,ay)&&ar.trail[idx(ax,ay)]!==p.id)free++}
+  if(free<2)score-=6;
+  if(p.aiMode==="home"||target){
+   const tx=target?target.x:homeX(ar,p), ty=target?target.y:homeY(ar,p);
+   score-= (Math.abs(nx-tx)+Math.abs(ny-ty))*.55;
+   if(ar.owner[i]===p.id&&!target)score+=8;
+  }else{
+   if(ar.owner[i]!==p.id)score+=2.2; /* venture out */
+   /* stay away from other trails when exposed (self-preservation) */
+   if(outside&&ar.trail[i]>=0&&ar.trail[i]!==p.id)score+=3; /* cutting is good */
+  }
+  if(outside)for(const q of ar.players){if(q!==p&&q.alive){const dd=Math.abs(q.cx-nx)+Math.abs(q.cy-ny);if(dd<3)score-=5}}
+  /* don't run along the border */
+  if(nx<3||ny<3||nx>GW-4||ny>GH-4)score-=2.5;
+  options.push([score,d]);
+ }
+ if(!options.length)return;
+ options.sort((a,b)=>b[0]-a[0]);
+ p.wantDir=options[0][1];
+}
+function homeX(ar,p){ /* nearest own cell (sampled) */
+ let best=1e9,bx=p.cx;
+ for(let i=0;i<GW*GH;i+=7)if(ar.owner[i]===p.id){
+  const d=Math.abs((i%GW)-p.cx)+Math.abs(((i/GW)|0)-p.cy);
+  if(d<best){best=d;bx=i%GW}
+ }
+ return bx;
+}
+function homeY(ar,p){
+ let best=1e9,by=p.cy;
+ for(let i=0;i<GW*GH;i+=7)if(ar.owner[i]===p.id){
+  const d=Math.abs((i%GW)-p.cx)+Math.abs(((i/GW)|0)-p.cy);
+  if(d<best){best=d;by=(i/GW)|0}
+ }
+ return by;
+}
+/* Advance simulation. Player dir set externally via p.wantDir. */
+function stepArena(ar,dt){
+ ar.time+=dt; ar.events.length=0;
+ for(const p of ar.players){
+  if(!p.alive){
+   if(p.isBot){p.respawn-=dt;if(p.respawn<=0)respawn(ar,p)}
+   continue;
+  }
+  if(p.invuln>0)p.invuln-=dt;
+  if(p.isBot)botThink(ar,p,dt);
+  let move=p.speed*dt;
+  while(move>0&&p.alive){
+   /* apply queued turn at cell centre */
+   const cxC=p.cx+.5, cyC=p.cy+.5;
+   const atCentre=Math.abs(p.x-cxC)<.001&&Math.abs(p.y-cyC)<.001;
+   if(atCentre&&p.wantDir>=0&&p.wantDir!==(p.dir+2)%4)p.dir=p.wantDir;
+   const d=DIRS[p.dir];
+   /* distance to next cell centre along dir */
+   let dist;
+   if(d[0]>0)dist=(Math.floor(p.x-.5)+1.5)-p.x;
+   else if(d[0]<0)dist=p.x-(Math.ceil(p.x-.5)-.5);
+   else if(d[1]>0)dist=(Math.floor(p.y-.5)+1.5)-p.y;
+   else dist=p.y-(Math.ceil(p.y-.5)-.5);
+   if(dist<.0001)dist=.0001;
+   const step=Math.min(move,dist);
+   p.x+=d[0]*step; p.y+=d[1]*step; move-=step;
+   if(step>=dist-.00001){
+    /* reached a cell centre: snap + enter */
+    p.x=Math.round(p.x-.5)+.5; p.y=Math.round(p.y-.5)+.5;
+    const nx=Math.floor(p.x), ny=Math.floor(p.y);
+    if(nx!==p.cx||ny!==p.cy){
+     if(enterCell(ar,p,nx,ny))break;
+    }
+    if(p.wantDir>=0&&p.wantDir!==(p.dir+2)%4)p.dir=p.wantDir;
+   }
+  }
+ }
+ return ar.events;
+}
+function pct(ar,p){return p.cells/(GW*GH)*100}
+function rankOf(ar,p){
+ let r=1; for(const q of ar.players)if(q!==p&&q.cells>p.cells)r++;
+ return r;
+}
+if(typeof module!=="undefined")module.exports={GW,GH,DIRS,mulberry32,newArena,stepArena,claim,kill,pct,rankOf,idx};
+
+</script>
+<script>
+/* Territory.io Arena — browser game */
+(function(){
+"use strict";
+const $=id=>document.getElementById(id);
+const R2="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/territory-io-arena/";
+const AU="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/audio/territory-io-arena/";
+const SKINS=[
+ {id:"knight",price:0,color:"#3b82f6",tile:2},{id:"cat",price:300,color:"#f97316",tile:5},
+ {id:"robot",price:600,color:"#94a3b8",tile:7},{id:"frog",price:1000,color:"#22c55e",tile:0},
+ {id:"panda",price:1600,color:"#e2e8f0",tile:2},{id:"fox",price:2500,color:"#ef4444",tile:1},
+ {id:"ghost",price:4000,color:"#c4b5fd",tile:4},{id:"dragon",price:7000,color:"#a855f7",tile:4}];
+const BOTCOLORS=["#ef4444","#f59e0b","#22c55e","#06b6d4","#ec4899","#eab308","#8b5cf6","#14b8a6"];
+const BOTNAMES=["Nova","Pixel","Turbo","Ziggy","Mango","Kiko","Rex","Luna","Bolt","Pico","Sasha","Omar"];
+const MISSIONS=[
+ {id:"m1",goal:3,key:"bestPct"},{id:"m2",goal:6,key:"bestPct"},{id:"m3",goal:10,key:"bestPct"},
+ {id:"m4",goal:15,key:"bestPct"},{id:"m5",goal:22,key:"bestPct"},{id:"m6",goal:5,key:"kills"},
+ {id:"m7",goal:25,key:"kills"},{id:"m8",goal:100,key:"kills"},{id:"m9",goal:600,key:"survived"},
+ {id:"m10",goal:3600,key:"survived"},{id:"m11",goal:4,key:"skins"},{id:"m12",goal:8,key:"skins"}];
+const ACHV=[
+ {id:"a1",goal:1,key:"runs"},{id:"a2",goal:8,key:"bestPct"},{id:"a3",goal:18,key:"bestPct"},
+ {id:"a4",goal:10,key:"kills"},{id:"a5",goal:50,key:"kills"},{id:"a6",goal:1,key:"rank1"},
+ {id:"a7",goal:3,key:"skins"},{id:"a8",goal:7,key:"streak"}];
+let save;
+try{save=JSON.parse(localStorage.getItem("territoryArenaSaveV1"))||null}catch(e){save=null}
+if(!save)save={coins:150,skin:"knight",owned:["knight"],bestPct:0,bestRank:99,kills:0,survived:0,runs:0,rank1:0,
+ chestClaimed:0,streak:0,lastGift:"",giftDays:[],dailyDone:"",achv:[],sound:true};
+function persist(){try{localStorage.setItem("territoryArenaSaveV1",JSON.stringify(save))}catch(e){}}
+function stat(k){return k==="skins"?save.owned.length:(save[k]||0)}
+/* ---------- audio ---------- */
+const sounds={};let music=null;
+function sfx(n){if(!save.sound)return;try{
+ if(!sounds[n])sounds[n]=new Audio(AU+n+".mp3");
+ sounds[n].currentTime=0;sounds[n].play().catch(()=>{})}catch(e){}}
+function startMusic(){if(!save.sound||music)return;try{music=new Audio(AU+"music.mp3");music.loop=true;music.volume=.35;music.play().catch(()=>{})}catch(e){}}
+function stopMusic(){if(music){music.pause();music=null}}
+/* ---------- images ---------- */
+const img={};
+["bg-arena.webp","tiles.webp","skin-knight.png","skin-cat.png","skin-robot.png","skin-frog.png",
+ "skin-panda.png","skin-fox.png","skin-ghost.png","skin-dragon.png","item-coin.png","item-trophy.png",
+ "item-chest.png","item-star.png","item-crown.png","item-shield.png","item-gift.png","item-target.png"]
+ .forEach(f=>{const i=new Image();i.crossOrigin="anonymous";i.src=R2+f;img[f]=i});
+/* ---------- state ---------- */
+let ar=null,mode="menu",dailyGoal=0,runCoins=0,runKills0=0,lastT=0,shake=0,flashT=0;
+let particles=[],floaters=[];
+const cv=$("cv"),ctx=cv.getContext("2d"),mm=$("minimap"),mmx=mm.getContext("2d");
+function skinOf(id){return SKINS.find(s=>s.id===id)||SKINS[0]}
+function todayStr(){const d=new Date();return d.getFullYear()+"-"+(d.getMonth()+1)+"-"+d.getDate()}
+function dailySeed(){const s=todayStr();let h=7;for(const c of s)h=(h*31+c.charCodeAt(0))|0;return h}
+function newRun(daily){
+ const seed=daily?dailySeed():(Math.random()*1e9)|0;
+ ar=newArena(seed,8);
+ ar.me.skin=save.skin;
+ ar.players.forEach((p,i)=>{if(i>0){p.skin=SKINS[i%SKINS.length].id;p.name=BOTNAMES[(seed+i*3)%BOTNAMES.length]}});
+ dailyGoal=daily?5+(Math.abs(seed)%5):0;
+ runCoins=0;runKills0=save.kills;particles=[];floaters=[];
+ mode="play";save.runs++;persist();
+ $("menuOv").classList.add("hidden");$("endOv").classList.add("hidden");$("pauseOv").classList.add("hidden");
+ startMusic();updateHUD();
+ banner(daily?T.dailyGoal.replace("{n}",dailyGoal):T.go);
+}
+function banner(t){const b=$("banner");b.textContent=t;b.style.opacity=1;clearTimeout(b._t);b._t=setTimeout(()=>b.style.opacity=0,1600)}
+function floater(x,y,txt,color){floaters.push({x,y,txt,color:color||"#ffd94d",t:0})}
+function burst(x,y,color,n){for(let i=0;i<(n||16);i++){const a=Math.random()*6.28,v=2+Math.random()*5;
+ particles.push({x,y,vx:Math.cos(a)*v,vy:Math.sin(a)*v-2,t:0,color})}}
+function endRun(won){
+ mode="end";stopMusic();
+ const p=pct(ar,ar.me),r=rankOf(ar,ar.me);
+ save.bestPct=Math.max(save.bestPct,Math.round(p*10)/10);
+ save.bestRank=Math.min(save.bestRank,r);
+ if(r===1)save.rank1++;
+ const coins=Math.round(p*22)+ar.me.kills*40+(won?300:0);
+ runCoins=coins;save.coins+=coins;persist();checkAchv();
+ $("endTitle").textContent=won?"🏆 "+T.dailyWin:(r===1?"👑 "+T.champion:T.eliminated);
+ $("endStars").textContent=p>=15?"★★★":p>=8?"★★☆":p>=3?"★☆☆":"☆☆☆";
+ $("endText").textContent=T.endText.replace("{p}",p.toFixed(1)).replace("{r}",r)
+   .replace("{k}",ar.me.kills).replace("{c}",coins);
+ $("endOv").classList.remove("hidden");
+ if(won||r===1||p>=8){sfx("win");confetti()}else sfx("death");
+ updateHUD();
+}
+function confetti(){const st=$("stage");const cols=["#ffd94d","#22d3ee","#ec4899","#22c55e","#a855f7"];
+ for(let i=0;i<46;i++){const d=document.createElement("div");d.className="confetti";
+  d.textContent=["★","●","▲","◆"][i%4];d.style.left=Math.random()*100+"%";
+  d.style.color=cols[i%5];d.style.fontSize=(12+Math.random()*14)+"px";
+  d.style.animationDuration=(1.4+Math.random()*1.4)+"s";st.appendChild(d);
+  setTimeout(()=>d.remove(),3000)}}
+function checkAchv(){
+ for(const a of ACHV){
+  const v=a.key==="streak"?save.streak:stat(a.key);
+  if(v>=a.goal&&!save.achv.includes(a.id)){
+   save.achv.push(a.id);save.coins+=100;persist();
+   banner("🏅 "+T.achvUnlocked+" +100");sfx("unlock");
+  }
+ }
+}
+/* ---------- HUD / panels ---------- */
+function updateHUD(){
+ $("hudCoins").textContent=save.coins;
+ if(ar&&mode!=="menu"){
+  $("hudPct").textContent=pct(ar,ar.me).toFixed(1)+"%";
+  $("hudRank").textContent="#"+rankOf(ar,ar.me);
+  $("hudKills").textContent=ar.me.kills;
+ }else{$("hudPct").textContent="0.0%";$("hudRank").textContent="#-";$("hudKills").textContent="0"}
+ $("soundBtn").textContent=save.sound?"🔊":"🔇";
+ const mb=$("menuBest");
+ if(mb)mb.textContent=T.bestLine.replace("{p}",save.bestPct).replace("{r}",save.bestRank===99?"-":save.bestRank);
+ const db=$("dailyBtn");
+ if(db)db.textContent="🎯 "+T.daily+(save.dailyDone===todayStr()?" ✓":"");
+}
+function showPanel(title,build){
+ $("panelTitle").textContent=title;const b=$("panelBody");b.innerHTML="";build(b);
+ $("panelOv").classList.remove("hidden");
+}
+function rowItem(icon,main,sub,btnTxt,btnFn,disabled){
+ const d=document.createElement("div");d.className="row-item";
+ d.innerHTML='<img src="'+R2+icon+'" alt=""><div class="grow"><b></b><small></small></div>';
+ d.querySelector("b").textContent=main;d.querySelector("small").textContent=sub;
+ if(btnTxt){const btn=document.createElement("button");btn.className="buy-btn";btn.textContent=btnTxt;
+  btn.disabled=!!disabled;btn.onclick=()=>{sfx("click");btnFn()};d.appendChild(btn)}
+ return d;
+}
+function skinsPanel(){
+ showPanel("🎨 "+T.skins,b=>{
+  const grid=document.createElement("div");grid.className="pick-row";
+  for(const s of SKINS){
+   const owned=save.owned.includes(s.id),sel=save.skin===s.id;
+   const d=document.createElement("button");
+   d.className="pick"+(sel?" sel":"")+(owned?"":" locked");
+   d.innerHTML='<img src="'+R2+"skin-"+s.id+'.png" alt="">'+T["skin_"+s.id]+
+     (owned?(sel?" ✓":""):'<div class="price">🪙 '+s.price+"</div>");
+   d.onclick=()=>{
+    if(owned){save.skin=s.id;persist();sfx("click");skinsPanel()}
+    else if(save.coins>=s.price){save.coins-=s.price;save.owned.push(s.id);save.skin=s.id;
+     persist();sfx("unlock");checkAchv();updateHUD();skinsPanel()}
+    else sfx("death");
+   };
+   grid.appendChild(d);
+  }
+  b.appendChild(grid);
+ });
+}
+function missionsPanel(){
+ showPanel("🎯 "+T.missions,b=>{
+  for(const m of MISSIONS){
+   const v=Math.min(stat(m.key),m.goal),done=v>=m.goal;
+   b.appendChild(rowItem(done?"item-star.png":"item-target.png",T[m.id],
+     v+" / "+m.goal+(done?" ✓":""),null,null));
+  }
+ });
+}
+function giftsPanel(){
+ showPanel("🎁 "+T.gifts,b=>{
+  const today=todayStr(),can=save.lastGift!==today;
+  b.appendChild(rowItem("item-gift.png",T.streak+": "+save.streak,
+    can?T.claimGift:T.comeTomorrow,can?T.claim:null,()=>{
+     const y=new Date(Date.now()-864e5);
+     const yStr=y.getFullYear()+"-"+(y.getMonth()+1)+"-"+y.getDate();
+     save.streak=save.lastGift===yStr?save.streak+1:1;
+     save.lastGift=today;if(!save.giftDays.includes(today))save.giftDays.push(today);
+     const reward=50+Math.min(save.streak,7)*25;save.coins+=reward;
+     persist();sfx("coin");checkAchv();updateHUD();giftsPanel();
+    }));
+  const cal=document.createElement("div");cal.className="cal";
+  const now=new Date(),y=now.getFullYear(),mo=now.getMonth();
+  const days=new Date(y,mo+1,0).getDate();
+  for(let d=1;d<=days;d++){
+   const cell=document.createElement("div");cell.textContent=d;
+   const key=y+"-"+(mo+1)+"-"+d;
+   if(save.giftDays.includes(key))cell.className="done";
+   if(d===now.getDate())cell.className+=" today";
+   cal.appendChild(cell);
+  }
+  b.appendChild(cal);
+  /* star chest */
+  const nextChest=(save.chestClaimed+1)*5,canChest=save.bestPct>=nextChest;
+  b.appendChild(rowItem("item-chest.png",T.starChest,
+    T.chestHint.replace("{n}",nextChest),canChest?T.claim:null,()=>{
+     save.chestClaimed++;save.coins+=250;persist();sfx("unlock");confetti();updateHUD();giftsPanel();
+    },!canChest));
+ });
+}
+function achvPanel(){
+ showPanel("🏅 "+T.achv,b=>{
+  for(const a of ACHV){
+   const done=save.achv.includes(a.id);
+   b.appendChild(rowItem(done?"item-trophy.png":"item-shield.png",T[a.id],
+     done?"✓ +100":"🪙 100",null,null));
+  }
+ });
+}
+/* ---------- rendering ---------- */
+function resize(){
+ const w=$("boardWrap").clientWidth,h=$("boardWrap").clientHeight,dpr=Math.min(devicePixelRatio||1,2);
+ cv.width=w*dpr;cv.height=h*dpr;ctx.setTransform(dpr,0,0,dpr,0,0);
+}
+addEventListener("resize",resize);
+function draw(){
+ const W=$("boardWrap").clientWidth,H=$("boardWrap").clientHeight;
+ ctx.clearRect(0,0,W,H);
+ const bg=img["bg-arena.webp"];
+ if(bg.complete&&bg.naturalWidth)ctx.drawImage(bg,0,0,W,H);
+ else{ctx.fillStyle="#16233f";ctx.fillRect(0,0,W,H)}
+ if(!ar){requestAnimationFrame(draw);return}
+ const me=ar.me,cell=W/24;
+ let camX=me.x-W/cell/2,camY=me.y-H/cell/2;
+ camX=Math.max(0,Math.min(GW-W/cell,camX));camY=Math.max(0,Math.min(GH-H/cell,camY));
+ if(shake>0){camX+=(Math.random()-.5)*shake;camY+=(Math.random()-.5)*shake;shake*=.85}
+ const x0=Math.max(0,Math.floor(camX)),x1=Math.min(GW-1,Math.ceil(camX+W/cell));
+ const y0=Math.max(0,Math.floor(camY)),y1=Math.min(GH-1,Math.ceil(camY+H/cell));
+ const tiles=img["tiles.webp"],tileOK=tiles.complete&&tiles.naturalWidth;
+ const skinColor=p=>p.id===0?skinOf(save.skin).color:BOTCOLORS[(p.id-1)%8];
+ const skinTile=p=>p.id===0?skinOf(save.skin).tile:(p.id-1)%8;
+ /* territory + trails */
+ for(let y=y0;y<=y1;y++)for(let x=x0;x<=x1;x++){
+  const i=idx(x,y),o=ar.owner[i],t=ar.trail[i];
+  if(o<0&&t<0)continue;
+  const p=ar.players[o>=0?o:t],sx=(x-camX)*cell,sy=(y-camY)*cell;
+  if(tileOK){
+   const ti=skinTile(p),tw=tiles.naturalWidth/4,th=tiles.naturalHeight/2;
+   ctx.globalAlpha=o>=0?.92:.55;
+   ctx.drawImage(tiles,(ti%4)*tw,((ti/4)|0)*th,tw,th,sx,sy,cell+1,cell+1);
+   ctx.globalAlpha=1;
+  }
+  ctx.fillStyle=skinColor(p);
+  ctx.globalAlpha=o>=0?.34:.5;
+  ctx.fillRect(sx,sy,cell+1,cell+1);
+  ctx.globalAlpha=1;
+  if(t>=0){ctx.strokeStyle="rgba(255,255,255,.65)";ctx.lineWidth=1.4;
+   ctx.strokeRect(sx+1,sy+1,cell-2,cell-2)}
+ }
+ /* arena border */
+ ctx.strokeStyle="#ffd94d";ctx.lineWidth=3;
+ ctx.strokeRect((0-camX)*cell,(0-camY)*cell,GW*cell,GH*cell);
+ /* players */
+ const sorted=[...ar.players].filter(p=>p.alive).sort((a,b)=>a.y-b.y);
+ for(const p of sorted){
+  const sx=(p.x-camX)*cell,sy=(p.y-camY)*cell;
+  if(sx<-cell*2||sy<-cell*2||sx>W+cell*2||sy>H+cell*2)continue;
+  const bob=Math.sin(ar.time*10+p.id*2)*cell*.06;
+  const im=img["skin-"+(p.id===0?save.skin:p.skin)+".png"];
+  ctx.fillStyle="rgba(0,0,0,.3)";
+  ctx.beginPath();ctx.ellipse(sx,sy+cell*.62,cell*.5,cell*.18,0,0,6.29);ctx.fill();
+  if(p.invuln>0){ctx.strokeStyle="rgba(255,217,77,"+(.5+.5*Math.sin(ar.time*14))+")";
+   ctx.lineWidth=2.5;ctx.beginPath();ctx.arc(sx,sy,cell*.85,0,6.29);ctx.stroke()}
+  if(im&&im.complete&&im.naturalWidth){
+   const s=cell*1.7;
+   ctx.save();ctx.translate(sx,sy+bob);
+   ctx.rotate(DIRS[p.dir][0]*.12);
+   ctx.drawImage(im,-s/2,-s/2,s,s);ctx.restore();
+  }else{
+   ctx.fillStyle=skinColor(p);ctx.fillRect(sx-cell*.5,sy-cell*.5+bob,cell,cell);
+  }
+  if(p.id!==0){
+   ctx.font="700 10px system-ui";ctx.textAlign="center";
+   ctx.fillStyle="rgba(0,0,0,.55)";
+   const label=p.name+" "+pct(ar,p).toFixed(1)+"%";
+   ctx.fillText(label,sx+1,sy-cell*1.05+1);
+   ctx.fillStyle="#fff";ctx.fillText(label,sx,sy-cell*1.05);
+  }
+ }
+ /* particles + floaters */
+ for(const q of particles){
+  ctx.globalAlpha=Math.max(0,1-q.t*1.6);ctx.fillStyle=q.color;
+  ctx.beginPath();ctx.arc((q.x-camX)*cell,(q.y-camY)*cell,3.4,0,6.29);ctx.fill();
+ }
+ ctx.globalAlpha=1;
+ ctx.font="900 15px system-ui";ctx.textAlign="center";
+ for(const f of floaters){
+  ctx.globalAlpha=Math.max(0,1-f.t);
+  ctx.fillStyle=f.color;
+  ctx.fillText(f.txt,(f.x-camX)*cell,(f.y-camY-f.t*1.6)*cell);
+ }
+ ctx.globalAlpha=1;
+ drawMinimap();drawBoard();
+}
+function drawMinimap(){
+ const w=mm.width,h=mm.height;
+ mmx.clearRect(0,0,w,h);
+ mmx.fillStyle="rgba(10,20,40,.85)";mmx.fillRect(0,0,w,h);
+ const sx=w/GW,sy=h/GH;
+ for(let y=0;y<GH;y+=2)for(let x=0;x<GW;x+=2){
+  const o=ar.owner[idx(x,y)];if(o<0)continue;
+  mmx.fillStyle=o===0?skinOf(save.skin).color:BOTCOLORS[(o-1)%8];
+  mmx.fillRect(x*sx,y*sy,sx*2,sy*2);
+ }
+ for(const p of ar.players)if(p.alive){
+  mmx.fillStyle=p.id===0?"#fff":"rgba(255,255,255,.7)";
+  mmx.beginPath();mmx.arc(p.x*sx,p.y*sy,p.id===0?3:2,0,6.29);mmx.fill();
+ }
+}
+function drawBoard(){
+ const rows=[...ar.players].sort((a,b)=>b.cells-a.cells).slice(0,5);
+ $("board").innerHTML=rows.map((p,i)=>
+  '<div class="'+(p.id===0?"me":"")+'"><span>'+(i+1)+". "+(p.id===0?T.you:p.name)+
+  "</span><b>"+pct(ar,p).toFixed(1)+"%</b></div>").join("");
+}
+/* ---------- loop ---------- */
+function loop(ts){
+ requestAnimationFrame(loop);
+ const dt=Math.min(.05,(ts-lastT)/1000||0);lastT=ts;
+ if(mode==="play"&&ar){
+  const ev=stepArena(ar,dt);
+  save.survived+=dt;
+  for(const e of ev){
+   if(e.type==="claim"&&e.id===0){
+    const g=e.gained;sfx("claim");
+    floater(ar.me.x,ar.me.y-1,"+"+(g/(GW*GH)*100).toFixed(1)+"%");
+    burst(ar.me.x,ar.me.y,skinOf(save.skin).color,Math.min(30,8+g/6));
+    if(dailyGoal&&pct(ar,ar.me)>=dailyGoal&&save.dailyDone!==todayStr()){
+     save.dailyDone=todayStr();persist();endRun(true);
+    }
+   }
+   if(e.type==="kill"){
+    const v=ar.players[e.victim];
+    burst(v.x,v.y,"#ffd94d",26);
+    if(e.killer===0&&e.victim!==0){save.kills++;sfx("kill");shake=.35;
+     floater(ar.me.x,ar.me.y-1.6,"⚔ +40");persist();checkAchv()}
+    if(e.victim===0){shake=.6;endRun(false)}
+   }
+  }
+  for(const q of particles){q.t+=dt;q.x+=q.vx*dt;q.y+=q.vy*dt;q.vy+=6*dt}
+  particles=particles.filter(q=>q.t<.7);
+  for(const f of floaters)f.t+=dt;
+  floaters=floaters.filter(f=>f.t<1.1);
+  if((loop._n=(loop._n||0)+1)%12===0){updateHUD();persist()}
+ }
+ draw();
+}
+/* ---------- input ---------- */
+function setDir(d){
+ if(mode!=="play"||!ar||!ar.me.alive)return;
+ if(d!==(ar.me.dir+2)%4)ar.me.wantDir=d;
+}
+let touchStart=null;
+$("boardWrap").addEventListener("touchstart",e=>{
+ touchStart={x:e.touches[0].clientX,y:e.touches[0].clientY};
+},{passive:true});
+$("boardWrap").addEventListener("touchmove",e=>{
+ if(!touchStart)return;
+ const dx=e.touches[0].clientX-touchStart.x,dy=e.touches[0].clientY-touchStart.y;
+ if(Math.abs(dx)<18&&Math.abs(dy)<18)return;
+ setDir(Math.abs(dx)>Math.abs(dy)?(dx>0?0:2):(dy>0?1:3));
+ touchStart={x:e.touches[0].clientX,y:e.touches[0].clientY};
+ e.preventDefault();
+},{passive:false});
+let mouseStart=null;
+$("boardWrap").addEventListener("mousedown",e=>{mouseStart={x:e.clientX,y:e.clientY}});
+addEventListener("mousemove",e=>{
+ if(!mouseStart)return;
+ const dx=e.clientX-mouseStart.x,dy=e.clientY-mouseStart.y;
+ if(Math.abs(dx)<20&&Math.abs(dy)<20)return;
+ setDir(Math.abs(dx)>Math.abs(dy)?(dx>0?0:2):(dy>0?1:3));
+ mouseStart={x:e.clientX,y:e.clientY};
+});
+addEventListener("mouseup",()=>mouseStart=null);
+addEventListener("keydown",e=>{
+ const m={ArrowRight:0,ArrowDown:1,ArrowLeft:2,ArrowUp:3,d:0,s:1,a:2,w:3,D:0,S:1,A:2,W:3};
+ if(e.key in m){setDir(m[e.key]);e.preventDefault()}
+ if(e.key===" "&&mode==="menu")startPlay(false);
+});
+/* ---------- wiring ---------- */
+function startPlay(daily){
+ sfx("click");
+ const st=$("stage");
+ if(st.requestFullscreen&&!document.fullscreenElement)st.requestFullscreen().catch(()=>{});
+ newRun(daily);
+}
+$("playBtn").onclick=()=>startPlay(false);
+$("dailyBtn").onclick=()=>startPlay(true);
+$("retryBtn").onclick=()=>startPlay(false);
+$("skinsBtn").onclick=()=>{sfx("click");skinsPanel()};
+$("misBtn").onclick=()=>{sfx("click");missionsPanel()};
+$("giftsBtn").onclick=()=>{sfx("click");giftsPanel()};
+$("achvBtn").onclick=()=>{sfx("click");achvPanel()};
+$("panelClose").onclick=()=>{sfx("click");$("panelOv").classList.add("hidden")};
+function toMenu(){
+ mode="menu";stopMusic();
+ $("endOv").classList.add("hidden");$("pauseOv").classList.add("hidden");
+ $("menuOv").classList.remove("hidden");updateHUD();
+}
+$("endMenuBtn").onclick=()=>{sfx("click");toMenu()};
+$("pauseMenuBtn").onclick=()=>{sfx("click");toMenu()};
+$("pauseBtn").onclick=()=>{
+ if(mode==="play"){mode="pause";$("pauseOv").classList.remove("hidden");stopMusic()}
+};
+$("resumeBtn").onclick=()=>{mode="play";$("pauseOv").classList.add("hidden");startMusic()};
+$("soundBtn").onclick=()=>{
+ save.sound=!save.sound;persist();updateHUD();
+ if(save.sound&&mode==="play")startMusic();else stopMusic();
+};
+$("fsBtn").onclick=()=>{
+ const st=$("stage");
+ if(document.fullscreenElement)document.exitFullscreen().catch(()=>{});
+ else if(st.requestFullscreen)st.requestFullscreen().catch(()=>{});
+};
+document.querySelectorAll("[data-t]").forEach(el=>{el.textContent=T[el.dataset.t]||""});
+$("playBtn").textContent="▶ "+T.play;
+$("retryBtn").textContent="↻ "+T.retry;
+$("resumeBtn").textContent="▶ "+T.resume;
+$("endMenuBtn").textContent="🏠 "+T.menu;
+$("pauseMenuBtn").textContent="🏠 "+T.menu;
+$("panelClose").textContent=T.close;
+$("skinsBtn").textContent="🎨 "+T.skins;
+$("misBtn").textContent="🎯 "+T.missions;
+$("giftsBtn").textContent="🎁 "+T.gifts;
+$("achvBtn").textContent="🏅 "+T.achv;
+/* attract-mode arena behind menu */
+ar=newArena(12345,8);ar.me.skin=save.skin;
+ar.players.forEach((p,i)=>{if(i>0){p.skin=SKINS[i%SKINS.length].id;p.name=BOTNAMES[i%BOTNAMES.length]}});
+ar.me.isBot=true;ar.me.aggro=.4;
+setInterval(()=>{if(mode==="menu"&&ar)stepArena(ar,.05)},50);
+resize();updateHUD();
+requestAnimationFrame(loop);
+setTimeout(()=>{const sp=$("splash");if(sp){sp.style.transition="opacity .4s";sp.style.opacity=0;
+ setTimeout(()=>sp.remove(),420)}sfx("splash")},1700);
+$("splash").addEventListener("click",()=>{const sp=$("splash");if(sp)sp.remove()});
+})();
+
+</script>
+<script src="../../../assets/js/portal.js?v=3"></script>
+</body>
+</html>
