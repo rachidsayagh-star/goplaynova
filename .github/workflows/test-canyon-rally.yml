@@ -1,0 +1,85 @@
+name: Test Canyon Rally WebGL and create thumbnail
+on:
+  push:
+    branches: [test/canyon-rally-visual-v2]
+    paths: ['.github/workflows/test-canyon-rally.yml']
+permissions:
+  contents: write
+jobs:
+  browser:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install browser automation
+        run: npm install --no-save playwright
+      - name: Render genuine game scene and test controls
+        shell: bash
+        run: |
+          python3 -m http.server 8710 --bind 127.0.0.1 >/tmp/rally-server.log 2>&1 &
+          cat > /tmp/rally-test.cjs <<'JS'
+          const { chromium } = require(process.cwd()+'/node_modules/playwright');
+          const fs=require('fs');
+          (async()=>{
+            const browser=await chromium.launch({executablePath:'/usr/bin/google-chrome',headless:true,args:['--no-sandbox','--disable-dev-shm-usage','--use-gl=angle','--use-angle=swiftshader','--enable-unsafe-swiftshader']});
+            const page=await browser.newPage({viewport:{width:1360,height:820},deviceScaleFactor:1});
+            const errors=[];
+            page.on('pageerror',e=>{errors.push(e.message);console.error('PAGE ERROR',e.message)});
+            page.on('console',m=>{if(m.type()==='error')console.log('CONSOLE',m.text().slice(0,180))});
+            await page.goto('http://127.0.0.1:8710/games/canyon-rally/',{waitUntil:'domcontentloaded'});
+            await page.waitForFunction(()=>!document.getElementById('rallyPlay').disabled,{},{timeout:45000});
+            await page.evaluate(()=>{let el=document.getElementById('rally');el.style.width='1280px';el.style.height='720px';el.style.maxHeight='none'});
+            await page.locator('#rallyPlay').click();
+            await page.waitForFunction(()=>parseInt(document.getElementById('rallyDistance').textContent)>20,{},{timeout:45000});
+            await page.keyboard.down('ArrowRight');await page.waitForTimeout(500);await page.keyboard.up('ArrowRight');
+            await page.keyboard.down('ArrowLeft');await page.waitForTimeout(500);await page.keyboard.up('ArrowLeft');
+            await page.keyboard.down('ArrowUp');await page.waitForTimeout(800);await page.keyboard.up('ArrowUp');
+            const speed=await page.locator('#rallySpeed').innerText(),distance=await page.locator('#rallyDistance').innerText();
+            const png=await page.evaluate(()=>document.getElementById('rallyCanvas').toDataURL('image/webp',.88));
+            if(!png.startsWith('data:image/webp'))throw Error('WebP capture failed');
+            fs.writeFileSync('/tmp/canyon-rally-thumbnail.webp',Buffer.from(png.split(',')[1],'base64'));
+            if(fs.statSync('/tmp/canyon-rally-thumbnail.webp').size<12000)throw Error('Blank or tiny thumbnail');
+            await page.locator('#rallyPauseBtn').click();
+            if(!(await page.locator('#rallyPause').isVisible()))throw Error('Pause failed');
+            await page.locator('#rallyResume').click();
+            if(await page.locator('#rallyPause').isVisible())throw Error('Resume failed');
+            await page.evaluate(()=>document.getElementById('rally').removeAttribute('style')); 
+            await page.setViewportSize({width:393,height:852});
+            await page.waitForTimeout(750);
+            const bounds=await page.locator('#rally').boundingBox();
+            if(bounds.width>394||bounds.height>852)throw Error('Mobile stage overflows viewport');
+            if(errors.length)throw Error(errors.join('; '));
+            console.log('PASS: real WebGL car loaded; speed '+speed+'; distance '+distance+'; pause/resume and mobile stage bounds '+JSON.stringify(bounds));
+            await browser.close();
+          })().catch(e=>{console.error(e);process.exit(1)});
+          JS
+          node /tmp/rally-test.cjs
+      - name: Upload and verify game-generated WebP
+        env:
+          R2_TOKEN: ${{ secrets.CLOUDFLARE_R2_TOKEN }}
+        run: |
+          set -eu
+          test -n "$R2_TOKEN"
+          curl -fsS -X PUT --header "Authorization: Bearer $R2_TOKEN" --header 'Content-Type: image/webp' --header 'Cache-Control: public, max-age=31536000, immutable' --data-binary @/tmp/canyon-rally-thumbnail.webp 'https://api.cloudflare.com/client/v4/accounts/45d3531f1dd2e0ed428f6b0e0cb4156c/r2/buckets/goplaynova-media/objects/assets/images/canyon-rally/thumbnail-v2.webp' > /tmp/rally-upload.json
+          python3 -c 'import json; assert json.load(open("/tmp/rally-upload.json"))["success"] is True'
+          curl -fsSI 'https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/canyon-rally/thumbnail-v2.webp'
+          curl -fsS 'https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/canyon-rally/thumbnail-v2.webp' -o /tmp/rally-public.webp
+          cmp /tmp/canyon-rally-thumbnail.webp /tmp/rally-public.webp
+          echo 'PASS: public thumbnail verified'
+      - name: Update release thumbnail links only after verification
+        run: |
+          git fetch origin game/canyon-rally-release
+          git checkout -B game/canyon-rally-release origin/game/canyon-rally-release
+          python3 - <<'PY'
+          import subprocess,pathlib
+          for f in subprocess.check_output(['git','ls-files','*.html','tools/build_portal.py'],text=True).splitlines():
+              p=pathlib.Path(f);s=p.read_text();n=s.replace('assets/images/canyon-rally/thumbnail-v1.webp','assets/images/canyon-rally/thumbnail-v2.webp')
+              if n!=s:p.write_text(n)
+          PY
+          git diff --check
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -A
+          git commit -m 'Use verified final rally screenshot from Cloudflare'
+          git push origin HEAD:refs/heads/game/canyon-rally-release
+          git rev-parse HEAD
