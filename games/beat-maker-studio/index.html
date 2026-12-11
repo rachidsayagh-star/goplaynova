@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+<title>Beat Maker Studio — Free Beat Maker & Music Maker Game Online | GoPlayNova</title>
+<meta name="description" content="Play Beat Maker Studio free online: tap pads to make beats with drums, bass, synth, piano, guitar and vocals. 16-step loop sequencer, 6 preset beats, 4 unlockable kits, 12 recreate-the-beat challenges and shareable beat codes. No download!">
+<meta name="keywords" content="beat maker, music maker game, make beats online, drum machine, loop maker, beat making game, music game, dj game, free online games, play online free">
+<meta name="robots" content="index, follow">
+<link rel="alternate" hreflang="en" href="https://rachidsayagh-star.github.io/goplaynova/games/beat-maker-studio/">
+<link rel="alternate" hreflang="ar" href="https://rachidsayagh-star.github.io/goplaynova/ar/games/beat-maker-studio/">
+<link rel="alternate" hreflang="fr" href="https://rachidsayagh-star.github.io/goplaynova/fr/games/beat-maker-studio/">
+<link rel="alternate" hreflang="es" href="https://rachidsayagh-star.github.io/goplaynova/es/games/beat-maker-studio/">
+<link rel="alternate" hreflang="pt" href="https://rachidsayagh-star.github.io/goplaynova/pt/games/beat-maker-studio/">
+<link rel="alternate" hreflang="x-default" href="https://rachidsayagh-star.github.io/goplaynova/games/beat-maker-studio/">
+<link rel="canonical" href="https://rachidsayagh-star.github.io/goplaynova/games/beat-maker-studio/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="GoPlayNova">
+<meta property="og:title" content="Beat Maker Studio — Free Beat Maker & Music Maker Game Online | GoPlayNova">
+<meta property="og:description" content="Play Beat Maker Studio free online: tap pads to make beats with drums, bass, synth, piano, guitar and vocals. 16-step loop sequencer, 6 preset beats, 4 unlockable kits, 12 recreate-the-beat challenges and shareable beat codes. No download!">
+<meta property="og:url" content="https://rachidsayagh-star.github.io/goplaynova/games/beat-maker-studio/">
+<meta property="og:image" content="https://rachidsayagh-star.github.io/goplaynova/assets/images/beat-maker-studio/thumbnail.webp">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Beat Maker Studio — Free Beat Maker & Music Maker Game Online | GoPlayNova">
+<meta name="twitter:description" content="Play Beat Maker Studio free online: tap pads to make beats with drums, bass, synth, piano, guitar and vocals. 16-step loop sequencer, 6 preset beats, 4 unlockable kits, 12 recreate-the-beat challenges and shareable beat codes. No download!">
+<meta name="twitter:image" content="https://rachidsayagh-star.github.io/goplaynova/assets/images/beat-maker-studio/thumbnail.webp">
+<meta name="theme-color" content="#1b1035">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="manifest" href="../../manifest.json">
+<link rel="apple-touch-icon" href="../../assets/images/ui/logo.png">
+<link rel="icon" href="../../assets/images/ui/favicon.png">
+<script>(function(){try{if(localStorage.getItem('gpn-theme')==='light'){document.documentElement.setAttribute('data-theme','light');var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute('content','#f3f5ff');}}catch(e){}})();</script>
+<link rel="stylesheet" href="../../assets/css/style.css?v=10">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "VideoGame", "name": "Beat Maker Studio", "url": "https://rachidsayagh-star.github.io/goplaynova/games/beat-maker-studio/", "inLanguage": "en", "description": "Play Beat Maker Studio free online: tap pads to make beats with drums, bass, synth, piano, guitar and vocals. 16-step loop sequencer, 6 preset beats, 4 unlockable kits, 12 recreate-the-beat challenges and shareable beat codes. No download!", "genre": "Music Beat Maker", "gamePlatform": "Web browser", "applicationCategory": "Game", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}</script>
+<style>
+.game-wrap{max-width:1060px;margin:0 auto;padding:10px 16px 16px;display:flex;flex-direction:column;min-height:100dvh;box-sizing:border-box}
+#stage{position:relative;display:flex;flex-direction:column;border-radius:14px;overflow:hidden;background:#1b1035 url(https://rachidsayagh-star.github.io/goplaynova/assets/images/beat-maker-studio/bg-studio.webp) center/cover;border:1px solid #4c2a85;width:min(97vw,470px,calc((100dvh - 215px)*0.625));min-width:min(97vw,270px);margin:0 auto;max-height:100dvh}
+:fullscreen #stage{width:min(100vw,calc((100dvh - 200px)*0.625));max-height:100dvh;border-radius:0}
+.hud{flex:0 0 auto;background:rgba(24,12,48,.96);padding:6px 8px;z-index:4;box-sizing:border-box;padding-top:calc(6px + env(safe-area-inset-top))}
+.hud-row{display:flex;gap:6px;flex-wrap:wrap;align-items:center}
+.hud .cap{background:#2c1854;border:1px solid #5b3a9e;border-radius:999px;padding:3px 10px;font-size:12.5px;font-weight:700;white-space:nowrap;color:#fff;display:inline-flex;align-items:center;gap:4px}
+.hud .cap img{width:16px;height:16px}
+.hud .icon-btn{display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;flex:0 0 34px;border-radius:50%;background:#2c1854;border:1px solid #5b3a9e;color:#fff;font-size:16px;font-weight:800;cursor:pointer;text-decoration:none;padding:0}
+.hud .icon-btn:active{transform:scale(.93)}
+#goalWrap{margin-top:6px;background:#2c1854;border:1px solid #5b3a9e;border-radius:10px;padding:4px 9px;color:#fff;font-size:12px;font-weight:800}
+#goalTrack{height:8px;background:#1b1035;border-radius:99px;margin-top:3px;overflow:hidden}
+#goalBar{height:100%;width:0;background:linear-gradient(90deg,#f59e0b,#ec4899);border-radius:99px;transition:width .4s}
+#djBar{flex:0 0 auto;display:flex;align-items:center;gap:10px;padding:6px 12px;background:rgba(20,9,44,.72)}
+#mascot{width:64px;height:64px;object-fit:contain}
+#mascot.bounce{animation:bnc .32s ease}
+@keyframes bnc{40%{transform:translateY(-9px) rotate(-3deg)}}
+#playBtn{flex:1}
+#tempoWrap{display:flex;align-items:center;gap:6px;color:#fff;font-size:12px;font-weight:800}
+#bpm{width:86px;accent-color:#ec4899}
+#seqWrap{flex:1 1 auto;background:rgba(18,8,40,.88);padding:8px 7px;box-sizing:border-box;direction:ltr}
+.seq-row{display:flex;gap:3px;align-items:center;margin-bottom:4px}
+.row-lab{flex:0 0 40px;height:40px;background:#2c1854;border:1px solid #5b3a9e;border-radius:10px;cursor:pointer;padding:2px}
+.row-lab img{width:100%;height:100%;object-fit:contain}
+.row-lab:active{transform:scale(.92)}
+.pad{flex:1;aspect-ratio:.82;min-width:0;background:#241248;border:1px solid #43267c;border-radius:7px;cursor:pointer;padding:0;-webkit-tap-highlight-color:transparent;transition:background .08s,transform .08s}
+.pad.beat{border-color:#6d3fc0}
+.pad.on{background:var(--c);box-shadow:0 0 9px var(--c)}
+.pad.now{outline:2px solid #fff;outline-offset:-2px}
+.pad.on.now{transform:scale(1.14)}
+#stepDots{display:flex;gap:3px;margin:2px 0 0 43px}
+.step-dot{flex:1;height:6px;border-radius:99px;background:#33205e}
+.step-dot.beat{background:#5b3a9e}
+.step-dot.now{background:#ffd94d;box-shadow:0 0 8px #ffd94d}
+#chBar{display:none;gap:8px;padding:7px 10px;background:rgba(24,12,48,.96);box-sizing:border-box}
+#chBar button{flex:1}
+#msg{flex:0 0 auto;min-height:36px;display:flex;align-items:center;justify-content:center;text-align:center;background:rgba(24,12,48,.96);color:#ffe9a8;font-size:13px;font-weight:700;padding:4px 12px;box-sizing:border-box}
+#bottomBar{flex:0 0 auto;display:flex;gap:6px;padding:8px 8px;background:rgba(24,12,48,.98);border-top:1px solid #4c2a85;box-sizing:border-box;padding-bottom:calc(8px + env(safe-area-inset-bottom))}
+.tool-btn{position:relative;flex:1;display:flex;flex-direction:column;align-items:center;gap:2px;background:#2c1854;border:1px solid #5b3a9e;border-radius:13px;color:#fff;font-size:11px;font-weight:800;padding:6px 1px;cursor:pointer;min-width:0}
+.tool-btn img{width:24px;height:24px;object-fit:contain}
+.tool-btn:active{transform:scale(.95)}
+.badge{position:absolute;top:-6px;inset-inline-end:-4px;background:#ef4444;color:#fff;border-radius:99px;min-width:20px;height:20px;display:none;align-items:center;justify-content:center;font-size:12px;font-weight:900;padding:0 5px}
+#splash{position:absolute;inset:0;z-index:8;cursor:pointer;background:#1b1035}
+#splash .art{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;animation:zoom 2s ease}
+@keyframes zoom{from{transform:scale(1.08)}to{transform:scale(1)}}
+#splash .shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(15,5,35,.1),rgba(15,5,35,.78))}
+.splash-in{position:absolute;inset:auto 0 9% 0;text-align:center;color:#fff}
+.splash-in .brand{display:flex;align-items:center;justify-content:center;gap:7px;font-weight:800;font-size:15px}
+.splash-in .brand img{width:26px;height:26px}
+.splash-in h2{margin:6px 0 2px;font-size:32px;text-shadow:0 3px 14px rgba(0,0,0,.6)}
+.splash-in .tap{color:#ffd94d;font-weight:800;animation:pulse 1s infinite alternate}
+@keyframes pulse{from{opacity:.55}to{opacity:1}}
+.overlay{position:absolute;inset:0;z-index:6;background:rgba(20,9,44,.95);display:flex;flex-direction:column;align-items:center;justify-content:flex-start;gap:9px;padding:18px 16px;overflow-y:auto;color:#fff;text-align:center;box-sizing:border-box}
+.overlay.hidden{display:none}
+.overlay h2{margin:4px 0 0;font-size:25px}
+.overlay h3{margin:10px 0 0;font-size:17px;color:#ffd94d}
+.overlay p{margin:0;font-size:14px;opacity:.92}
+.big-btn{background:linear-gradient(90deg,#7c3aed,#ec4899);color:#fff;border:0;border-radius:14px;padding:13px 26px;font-size:18px;font-weight:900;cursor:pointer;box-shadow:0 6px 18px rgba(236,72,153,.4)}
+.big-btn:active{transform:scale(.96)}
+.menu-btn{background:#2c1854;color:#fff;border:1px solid #5b3a9e;border-radius:12px;padding:11px 18px;font-size:15px;font-weight:800;cursor:pointer;width:min(340px,92%)}
+.menu-btn:active{transform:scale(.97)}
+.room-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:9px;width:100%}
+.room-card{position:relative;background:#2c1854;border:2px solid #5b3a9e;border-radius:12px;padding:7px 4px;cursor:pointer;color:#fff;font-weight:800;font-size:11.5px}
+.room-card img{width:52px;height:52px;object-fit:contain;display:block;margin:0 auto}
+.room-card span{display:block;padding:3px 0 0}
+.room-stars{display:block;font-style:normal;color:#ffd94d;font-size:13px;letter-spacing:2px}
+.row-item{display:flex;align-items:center;gap:9px;background:#2c1854;border:1px solid #5b3a9e;border-radius:12px;padding:9px 12px;width:min(380px,96%);box-sizing:border-box;text-align:start;color:#fff;cursor:pointer}
+.row-item img{width:42px;height:42px;object-fit:contain}
+.row-item .grow{flex:1;min-width:0}
+.row-item b{font-size:14.5px;display:block}
+.row-item small{font-size:12px;opacity:.85;display:block}
+.buy-btn{background:linear-gradient(90deg,#f59e0b,#f97316);color:#fff;border:0;border-radius:10px;padding:9px 14px;font-weight:900;font-size:14px;cursor:pointer;white-space:nowrap}
+.buy-btn:disabled{filter:grayscale(.8);opacity:.55}
+.confetti{position:absolute;top:-30px;z-index:7;pointer-events:none;animation:fall linear forwards}
+@keyframes fall{to{transform:translateY(115vh) rotate(560deg)}}
+.cal{display:grid;grid-template-columns:repeat(7,1fr);gap:5px;width:min(340px,94%)}
+.cal div{background:#2c1854;border:1px solid #5b3a9e;border-radius:9px;padding:7px 0;font-size:12px;font-weight:800}
+.cal div.done{background:#14532d;border-color:#22c55e}
+.hero-img{width:118px;height:118px;object-fit:contain}
+.stars{font-size:42px;letter-spacing:6px;color:#ffd94d;text-shadow:0 3px 10px rgba(0,0,0,.5)}
+.code-in{width:min(360px,94%);background:#160a30;color:#ffd94d;border:1px solid #5b3a9e;border-radius:11px;padding:11px;font-size:14px;font-weight:800;text-align:center;direction:ltr;box-sizing:border-box}
+.slot-row{display:flex;gap:7px;width:min(380px,96%)}
+.slot-row button{flex:1}
+</style>
+</head>
+<body>
+<div class="game-wrap">
+ <div id="stage">
+  <div class="hud">
+   <div class="hud-row">
+    <a class="icon-btn" id="backBtn" href="../../" aria-label="Back">←</a>
+    <span class="cap"><img src="https://rachidsayagh-star.github.io/goplaynova/assets/images/beat-maker-studio/icon-coin.png" alt=""> <span id="hudCoins">0</span></span>
+    <span class="cap"><img src="https://rachidsayagh-star.github.io/goplaynova/assets/images/beat-maker-studio/icon-star.png" alt=""> <span id="hudStars">0</span></span>
+    <span style="flex:1"></span>
+    <button class="icon-btn" id="menuBtn" aria-label="Menu">☰</button>
+    <button class="icon-btn" id="soundBtn" aria-label="Sound">🔊</button>
+   </div>
+   <div id="goalWrap">🎧 <span id="goalTxt"></span><div id="goalTrack"><div id="goalBar"></div></div></div>
+  </div>
+  <div id="djBar">
+   <img id="mascot" src="https://rachidsayagh-star.github.io/goplaynova/assets/images/beat-maker-studio/mascot.png" alt="DJ Nova">
+   <button class="big-btn" id="playBtn"></button>
+   <div id="tempoWrap"><span data-t="tempo"></span><input type="range" id="bpm" min="70" max="160" value="112"><span id="bpmVal">112 BPM</span></div>
+  </div>
+  <div id="seqWrap"><div id="grid"></div><div id="stepDots"></div></div>
+  <div id="chBar">
+   <button class="buy-btn" id="listenBtn" data-t="listen"></button>
+   <button class="buy-btn" id="checkBtn" data-t="check"></button>
+   <button class="buy-btn" id="exitChBtn" data-t="close"></button>
+  </div>
+  <div id="msg"></div>
+  <div id="bottomBar">
+   <button class="tool-btn" id="kitsBtn"><img src="https://rachidsayagh-star.github.io/goplaynova/assets/images/beat-maker-studio/icon-vinyl.png" alt=""><span data-t="kits"></span></button>
+   <button class="tool-btn" id="chBtn"><img src="https://rachidsayagh-star.github.io/goplaynova/assets/images/beat-maker-studio/icon-star.png" alt=""><span data-t="challenge"></span></button>
+   <button class="tool-btn" id="randomBtn"><img src="https://rachidsayagh-star.github.io/goplaynova/assets/images/beat-maker-studio/inst-synth.png" alt=""><span data-t="random"></span></button>
+   <button class="tool-btn" id="clearBtn"><img src="https://rachidsayagh-star.github.io/goplaynova/assets/images/beat-maker-studio/inst-drums.png" alt=""><span data-t="clear"></span></button>
+   <button class="tool-btn" id="shareBtn"><img src="https://rachidsayagh-star.github.io/goplaynova/assets/images/beat-maker-studio/inst-vocals.png" alt=""><span data-t="share"></span></button>
+   <button class="tool-btn" id="giftsBtn"><img src="https://rachidsayagh-star.github.io/goplaynova/assets/images/beat-maker-studio/icon-gift.png" alt=""><span data-t="gifts"></span><span class="badge" id="giftBadge"></span><span class="badge" id="chestBadge" style="inset-inline-end:22px"></span></button>
+   <button class="tool-btn" id="achvBtn"><img src="https://rachidsayagh-star.github.io/goplaynova/assets/images/beat-maker-studio/icon-trophy.png" alt=""><span data-t="achv"></span></button>
+  </div>
+  <div id="splash"><img class="art" src="https://rachidsayagh-star.github.io/goplaynova/assets/images/beat-maker-studio/thumbnail.webp" alt="Beat Maker Studio"><div class="shade"></div>
+   <div class="splash-in"><div class="brand"><img src="../../assets/images/ui/logo.png" alt="">GoPlayNova</div><h2>Beat Maker Studio</h2><div class="tap" data-t="tapStart"></div></div></div>
+  <div class="overlay" id="menuOv">
+   <img class="hero-img" src="https://rachidsayagh-star.github.io/goplaynova/assets/images/beat-maker-studio/mascot.png" alt="">
+   <h2>🎧 Beat Maker Studio</h2>
+   <button class="row-item" id="dailyBtn"></button>
+   <h3 data-t="presets"></h3>
+   <div class="room-grid" id="presetGrid"></div>
+   <button class="big-btn" id="freeBtn" data-t="yourBeat"></button>
+   <p data-t="how"></p>
+  </div>
+  <div class="overlay hidden" id="kitsOv">
+   <h2 data-t="kits"></h2><div id="kitList" style="display:flex;flex-direction:column;gap:9px;align-items:center;width:100%"></div>
+   <button class="menu-btn close-ov" data-t="close"></button>
+  </div>
+  <div class="overlay hidden" id="chOv">
+   <h2 data-t="chTitle"></h2><p data-t="chHow"></p>
+   <div class="room-grid" id="chGrid"></div>
+   <button class="menu-btn close-ov" data-t="close"></button>
+  </div>
+  <div class="overlay hidden" id="shareOv">
+   <h2 data-t="shareTitle"></h2><p data-t="shareHow"></p>
+   <input class="code-in" id="shareCode" readonly>
+   <button class="big-btn" id="copyBtn" data-t="copy"></button>
+   <input class="code-in" id="loadCode" placeholder="BM0-112-...">
+   <button class="menu-btn" id="loadBtn" data-t="load"></button>
+   <div class="slot-row">
+    <button class="menu-btn slot-btn" data-act="save"></button>
+    <button class="menu-btn slot-btn" data-act="save"></button>
+    <button class="menu-btn slot-btn" data-act="save"></button>
+   </div>
+   <div class="slot-row">
+    <button class="menu-btn slot-btn" data-act="load"></button>
+    <button class="menu-btn slot-btn" data-act="load"></button>
+    <button class="menu-btn slot-btn" data-act="load"></button>
+   </div>
+   <button class="menu-btn close-ov" data-t="close"></button>
+  </div>
+  <div class="overlay hidden" id="giftsOv">
+   <img class="hero-img" src="https://rachidsayagh-star.github.io/goplaynova/assets/images/beat-maker-studio/icon-gift.png" alt="">
+   <h2 data-t="dailyGift"></h2><p id="giftInfo"></p>
+   <div class="cal" id="giftCal"></div>
+   <button class="buy-btn" id="claimBtn"></button>
+   <h3 data-t="starChest"></h3>
+   <img class="hero-img" src="https://rachidsayagh-star.github.io/goplaynova/assets/images/beat-maker-studio/icon-chest.png" alt="">
+   <p id="chestInfo"></p>
+   <button class="buy-btn" id="chestBtn" data-t="claim"></button>
+   <button class="menu-btn close-ov" data-t="close"></button>
+  </div>
+  <div class="overlay hidden" id="achvOv">
+   <h2 data-t="achv"></h2><div id="achvList" style="display:flex;flex-direction:column;gap:9px;align-items:center;width:100%"></div>
+   <button class="menu-btn close-ov" data-t="close"></button>
+  </div>
+  <div class="overlay hidden" id="winOv" style="justify-content:center">
+   <img class="hero-img" src="https://rachidsayagh-star.github.io/goplaynova/assets/images/beat-maker-studio/icon-trophy.png" alt="">
+   <div class="stars" id="winStars"></div>
+   <h2 data-t="chTitle"></h2><p id="winText"></p>
+   <button class="big-btn" id="nextBtn" data-t="challenge"></button>
+   <button class="menu-btn" id="replayBtn" data-t="yourBeat"></button>
+   <button class="menu-btn" id="winMenuBtn" data-t="menu"></button>
+  </div>
+ </div>
+ <section class="game-info">
+  <h1>Beat Maker Studio — Make Beats with 6 Instruments</h1>
+  <p>Welcome to Beat Maker Studio, a free beat maker game you play online in your browser! Tap the glowing pads to build your own loop: 6 instruments (drums, bass, synth, piano, guitar and vocals) across 16 steps. Press play and DJ Nova bounces to your groove. Speed it up or slow it down with the tempo slider, hit Random for instant inspiration, or load one of 6 preset beats — Sunny Pop, Neon Drive, Rock Stage, Jazz Café, Funk Groove and Chill Wave — and remix them your way.</p>
+  <p>How to play: tap any pad to switch that note on or off, tap an instrument icon to preview its sound, and press Play Beat to hear your loop. Earn coins to unlock the Electro, Rock and Jazz kits, each with its own real recorded-style samples. Test your ear in 12 Recreate the Beat challenges: listen to the target, rebuild it on the pads and earn up to 3 stars. Come back daily for the Daily Beat, claim streak gifts, open star chests, earn 8 achievements, save 3 beats in slots and share your creation with a beat code friends can load. Progress saves in your browser: no download, no sign-up, just press Play. On phone, Play opens fullscreen like an Android game.</p>
+    <!--gpn-below-->
+    <div class="details-card"><h2>Game details</h2><h3>What is Beat Maker Studio?</h3><p>Tap pads to make beats with 6 instruments, remix presets, unlock kits and share your beat code.</p><h3>Can I play Beat Maker Studio on mobile?</h3><p>Yes — Beat Maker Studio is designed for phones with touch controls and a fullscreen play mode, and it also works on tablet and desktop.</p><h3>Is Beat Maker Studio free?</h3><p>Yes, Beat Maker Studio is completely free: no download, no sign-up, no account. Your progress is saved in your browser.</p><h3>Can I play Beat Maker Studio in fullscreen?</h3><p>Yes. Press Play and the game opens in fullscreen for an app-like experience; use the back button in the game to return here.</p></div>
+    <h2 class="tags-h">Tags</h2>
+    <div class="chips"><a class="chip" href="../../categories/arcade/">Arcade</a><a class="chip" href="../../categories/girls/">Girls</a><span class="chip static">Beat Maker</span><span class="chip static">Music Maker</span><span class="chip static">16-Step Loops</span></div>
+    <div class="tabs" role="tablist"><button class="tab-btn active" type="button" role="tab" data-tab="related" aria-selected="true">Related</button><button class="tab-btn" type="button" role="tab" data-tab="popular" aria-selected="false">Popular</button><button class="tab-btn" type="button" role="tab" data-tab="new" aria-selected="false">New games</button></div>
+    <div class="tab-panel" data-panel="related"><div class="grid"><article class="card" data-tags="bubble shooter 120 levels"><a class="thumb" href="../bubble-pop-kingdom/"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/bubble-pop-kingdom/thumbnail.webp" alt="Bubble Pop Kingdom — Aim, shoot and pop matching bubbles across 120 colorful levels." width="1280" height="720" loading="lazy"></a><div class="card-body"><h3><a href="../bubble-pop-kingdom/">Bubble Pop Kingdom</a></h3><span class="stars" aria-hidden="true">★★★★★</span><p>Aim, shoot and pop matching bubbles across 120 colorful levels.</p><span class="cat-tag">Puzzle</span></div></article><article class="card" data-tags="knife throwing timing 75 stages"><a class="thumb" href="../knife-master/"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/knife-master/thumbnail.webp" alt="Knife Master — Time your throws into the spinning log — 75 stages with boss targets." width="1280" height="720" loading="lazy"></a><div class="card-body"><h3><a href="../knife-master/">Knife Master</a></h3><span class="stars" aria-hidden="true">★★★★☆</span><p>Time your throws into the spinning log — 75 stages with boss targets.</p><span class="cat-tag">Arcade</span></div></article><article class="card" data-tags="runner 3d trains"><a class="thumb" href="../subway-sprint/"><img src="../../assets/images/subway-sprint/thumbnail.webp" alt="Subway Sprint — Dodge trains, jump barriers and grab coins in real-time 3D." width="1280" height="720" loading="lazy"><span class="ribbon">NEW</span></a><div class="card-body"><h3><a href="../subway-sprint/">Subway Sprint</a></h3><span class="stars" aria-hidden="true">★★★★★</span><p>Dodge trains, jump barriers and grab coins in real-time 3D.</p><span class="cat-tag">Arcade</span></div></article><article class="card" data-tags=".io snake arena bots"><a class="thumb" href="../snake-arena/"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/snake-arena/thumbnail.webp" alt="Snake Arena — Eat glowing orbs, grow huge and trap rival snakes in the arena." width="1280" height="720" loading="lazy"><span class="ribbon">NEW</span></a><div class="card-body"><h3><a href="../snake-arena/">Snake Arena</a></h3><span class="stars" aria-hidden="true">★★★★☆</span><p>Eat glowing orbs, grow huge and trap rival snakes in the arena.</p><span class="cat-tag">Arcade</span></div></article><article class="card" data-tags="idle clicker tycoon offline earnings"><a class="thumb" href="../capybara-tycoon/"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/capybara-tycoon/thumbnail.webp" alt="Capybara Tycoon — Tap the capybara, build its city and earn melons even while away." width="1280" height="720" loading="lazy"><span class="ribbon">NEW</span></a><div class="card-body"><h3><a href="../capybara-tycoon/">Capybara Tycoon</a></h3><span class="stars" aria-hidden="true">★★★★★</span><p>Tap the capybara, build its city and earn melons even while away.</p><span class="cat-tag">Arcade</span></div></article><article class="card" data-tags="basketball 1v1 duel 60 stages"><a class="thumb" href="../basketball-duel/"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/basketball-duel/thumbnail.webp" alt="Basketball Duel — Swipe to shoot, clear 60 stages and beat the rival in 1v1 AI duels." width="1280" height="720" loading="lazy"><span class="ribbon">NEW</span></a><div class="card-body"><h3><a href="../basketball-duel/">Basketball Duel</a></h3><span class="stars" aria-hidden="true">★★★★★</span><p>Swipe to shoot, clear 60 stages and beat the rival in 1v1 AI duels.</p><span class="cat-tag">Sports</span></div></article></div></div><div class="tab-panel" data-panel="popular" hidden><div class="grid"><article class="card" data-tags="match-3 jewels 100 levels"><a class="thumb" href="../jewel-quest/"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/jewel-quest/thumbnail.webp" alt="Jewel Quest — Swap sparkling gems and forge color bombs across 100 temple levels." width="1280" height="720" loading="lazy"></a><div class="card-body"><h3><a href="../jewel-quest/">Jewel Quest</a></h3><span class="stars" aria-hidden="true">★★★★★</span><p>Swap sparkling gems and forge color bombs across 100 temple levels.</p><span class="cat-tag">Match-3</span></div></article><article class="card" data-tags="runner 3d trains"><a class="thumb" href="../subway-sprint/"><img src="../../assets/images/subway-sprint/thumbnail.webp" alt="Subway Sprint — Dodge trains, jump barriers and grab coins in real-time 3D." width="1280" height="720" loading="lazy"><span class="ribbon">NEW</span></a><div class="card-body"><h3><a href="../subway-sprint/">Subway Sprint</a></h3><span class="stars" aria-hidden="true">★★★★★</span><p>Dodge trains, jump barriers and grab coins in real-time 3D.</p><span class="cat-tag">Arcade</span></div></article><article class="card" data-tags="bubble shooter 120 levels"><a class="thumb" href="../bubble-pop-kingdom/"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/bubble-pop-kingdom/thumbnail.webp" alt="Bubble Pop Kingdom — Aim, shoot and pop matching bubbles across 120 colorful levels." width="1280" height="720" loading="lazy"></a><div class="card-body"><h3><a href="../bubble-pop-kingdom/">Bubble Pop Kingdom</a></h3><span class="stars" aria-hidden="true">★★★★★</span><p>Aim, shoot and pop matching bubbles across 120 colorful levels.</p><span class="cat-tag">Puzzle</span></div></article><article class="card" data-tags="mahjong connect tiles 90 levels"><a class="thumb" href="../mahjong-garden/"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/mahjong-garden/thumbnail.webp" alt="Mahjong Garden — Link matching tiles with two turns or less across 90 garden levels." width="1280" height="720" loading="lazy"></a><div class="card-body"><h3><a href="../mahjong-garden/">Mahjong Garden</a></h3><span class="stars" aria-hidden="true">★★★★★</span><p>Link matching tiles with two turns or less across 90 garden levels.</p><span class="cat-tag">Mahjong</span></div></article><article class="card" data-tags="solitaire klondike daily challenge"><a class="thumb" href="../solitaire-royal/"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/solitaire-royal/thumbnail.webp" alt="Solitaire Royal — Classic Klondike solitaire with royal art, daily challenge and hints." width="1280" height="720" loading="lazy"></a><div class="card-body"><h3><a href="../solitaire-royal/">Solitaire Royal</a></h3><span class="stars" aria-hidden="true">★★★★★</span><p>Classic Klondike solitaire with royal art, daily challenge and hints.</p><span class="cat-tag">Cards</span></div></article><article class="card" data-tags=".io snake arena bots"><a class="thumb" href="../snake-arena/"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/snake-arena/thumbnail.webp" alt="Snake Arena — Eat glowing orbs, grow huge and trap rival snakes in the arena." width="1280" height="720" loading="lazy"><span class="ribbon">NEW</span></a><div class="card-body"><h3><a href="../snake-arena/">Snake Arena</a></h3><span class="stars" aria-hidden="true">★★★★☆</span><p>Eat glowing orbs, grow huge and trap rival snakes in the arena.</p><span class="cat-tag">Arcade</span></div></article></div></div><div class="tab-panel" data-panel="new" hidden><div class="grid"><article class="card" data-tags="escape room point &amp; click 6 rooms"><a class="thumb" href="../escape-room-mysteries/"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/escape-room-mysteries/thumbnail.webp" alt="Escape Room Mysteries — Search 6 locked rooms, combine items, crack code locks and escape!" width="1280" height="720" loading="lazy"><span class="ribbon">NEW</span></a><div class="card-body"><h3><a href="../escape-room-mysteries/">Escape Room Mysteries</a></h3><span class="stars" aria-hidden="true">★★★★★</span><p>Search 6 locked rooms, combine items, crack code locks and escape!</p><span class="cat-tag">Puzzle</span></div></article><article class="card" data-tags="coloring pages princess &amp; unicorn 12 pages"><a class="thumb" href="../coloring-book-studio/"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/coloring-book-studio/thumbnail.webp" alt="Coloring Book Studio — Tap to color 12 cute pages — princess, unicorn, mermaid and mandala — with gradient and glitter paints." width="1280" height="720" loading="lazy"><span class="ribbon">NEW</span></a><div class="card-body"><h3><a href="../coloring-book-studio/">Coloring Book Studio</a></h3><span class="stars" aria-hidden="true">★★★★★</span><p>Tap to color 12 cute pages — princess, unicorn, mermaid and mandala — with gradient and glitter paints.</p><span class="cat-tag">Girls</span></div></article><article class="card" data-tags="penalty kick soccer tournament"><a class="thumb" href="../penalty-kings/"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/penalty-kings/thumbnail.webp" alt="Penalty Kings — Swipe to shoot penalties with curve, beat AI keepers and win the 8-team Tournament." width="1280" height="720" loading="lazy"><span class="ribbon">NEW</span></a><div class="card-body"><h3><a href="../penalty-kings/">Penalty Kings</a></h3><span class="stars" aria-hidden="true">★★★★★</span><p>Swipe to shoot penalties with curve, beat AI keepers and win the 8-team Tournament.</p><span class="cat-tag">Sports</span></div></article><article class="card" data-tags="idle tycoon supermarket monkey"><a class="thumb" href="../monkey-mart-tycoon/"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/monkey-mart-tycoon/thumbnail.webp" alt="Monkey Mart Tycoon — Stock shelves, serve animal customers, hire monkey helpers and expand your supermarket empire." width="1280" height="720" loading="lazy"><span class="ribbon">NEW</span></a><div class="card-body"><h3><a href="../monkey-mart-tycoon/">Monkey Mart Tycoon</a></h3><span class="stars" aria-hidden="true">★★★★★</span><p>Stock shelves, serve animal customers, hire monkey helpers and expand your supermarket empire.</p><span class="cat-tag">Arcade</span></div></article><article class="card" data-tags="arrow puzzle logic 100 levels"><a class="thumb" href="../arrow-escape/"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/arrow-escape/thumbnail.webp" alt="Arrow Escape — Tap arrow tiles to slide them out in the right order and reveal hidden pictures across 100 levels." width="1280" height="720" loading="lazy"><span class="ribbon">NEW</span></a><div class="card-body"><h3><a href="../arrow-escape/">Arrow Escape</a></h3><span class="stars" aria-hidden="true">★★★★★</span><p>Tap arrow tiles to slide them out in the right order and reveal hidden pictures across 100 levels.</p><span class="cat-tag">Puzzle</span></div></article><article class="card" data-tags="territory .io arena claim land"><a class="thumb" href="../territory-io-arena/"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/territory-io-arena/thumbnail.webp" alt="Territory.io Arena — Draw trails, close loops to claim land and cut rival trails to rule the arena." width="1280" height="720" loading="lazy"><span class="ribbon">NEW</span></a><div class="card-body"><h3><a href="../territory-io-arena/">Territory.io Arena</a></h3><span class="stars" aria-hidden="true">★★★★★</span><p>Draw trails, close loops to claim land and cut rival trails to rule the arena.</p><span class="cat-tag">Arcade</span></div></article></div></div>
+    <!--/gpn-below-->
+  </section>
+</div>
+<script>const LANG="en";const T={"tapStart": "Tap to start", "play": "▶ Play Beat", "pause": "⏸ Pause", "gifts": "Gifts", "achv": "Awards", "menu": "Menu", "close": "Close", "kits": "Kits", "presets": "Presets", "challenge": "Challenges", "share": "Share", "daily": "Daily Beat", "clear": "Clear", "random": "Random", "how": "Tap the pads to build your loop: 6 instruments × 16 steps. Press play, change the tempo, remix 6 preset beats, unlock Electro, Rock and Jazz kits, beat 12 recreate-the-beat challenges and share your beat with a code!", "goal": "Stars {n}/36 · Challenges {c}/12", "tempo": "Tempo", "needCoins": "You need {n} coins", "unlocked": "Unlocked ✓", "kit_pop": "Pop Kit", "kit_electro": "Electro Kit", "kit_rock": "Rock Kit", "kit_jazz": "Jazz Kit", "inst_drums": "Drums", "inst_bass": "Bass", "inst_synth": "Synth", "inst_piano": "Piano", "inst_guitar": "Guitar", "inst_vocals": "Vocals", "p0": "Sunny Pop", "p1": "Neon Drive", "p2": "Rock Stage", "p3": "Jazz Café", "p4": "Funk Groove", "p5": "Chill Wave", "chTitle": "Recreate the Beat", "chHow": "Listen to the target beat, then rebuild it on the pads. 70% = 1 star, 85% = 2, 95% = 3!", "listen": "▶ Listen", "check": "Check my beat", "match": "Match: {n}%", "chWin": "Great ear! +{c} coins", "chFail": "Not yet — listen again and adjust!", "dailyDone": "Daily beat bonus: +100 coins!", "dailyAgain": "Daily beat done — come back tomorrow!", "shareTitle": "Share your beat", "shareHow": "Copy this code and send it to a friend. Paste a code to load their beat!", "copy": "Copy code", "copied": "Copied!", "load": "Load code", "badCode": "That code is not valid.", "saveSlot": "Save {n}", "loadSlot": "Load {n}", "saved": "Saved!", "starChest": "Star chest", "chestReady": "{n} chest ready to open!", "chestHint": "Earn stars to fill chests (every 6 stars)", "dailyGift": "Daily gift", "streakDays": "Day streak: {n}", "comeTomorrow": "Come back tomorrow", "claim": "Claim", "lockedAchv": "Locked", "free": "Free", "yourBeat": "Your beat", "targetBeat": "Target beat", "a1": "First Beat — press play with 8+ pads on", "a2": "Remixer — load a preset beat", "a3": "Good Ear — finish 3 challenges", "a4": "Perfect Ear — 3 stars on a challenge", "a5": "Kit Collector — own 3 kits", "a6": "Daily DJ — finish a daily beat", "a7": "Loyal — 7-day gift streak", "a8": "Star Producer — earn 24 stars"};</script>
+<script>
+"use strict";
+const MEDIA="https://rachidsayagh-star.github.io/goplaynova/assets/images/beat-maker-studio/";
+const AUDIO="https://rachidsayagh-star.github.io/goplaynova/assets/audio/beat-maker-studio/";
+const $=id=>document.getElementById(id);
+const fmt=(s,o)=>s.replace(/\{(\w+)\}/g,(m,k)=>o[k]!==undefined?o[k]:m);
+const todayStr=()=>{const d=new Date();return d.getFullYear()+"-"+(d.getMonth()+1)+"-"+d.getDate();};
+function seedRand(str){let h=2166136261;for(let i=0;i<str.length;i++){h^=str.charCodeAt(i);h=Math.imul(h,16777619);}return()=>{h=Math.imul(h^h>>>15,2246822507);h=Math.imul(h^h>>>13,3266489909);return((h^=h>>>16)>>>0)/4294967296;};}
+const ROWS=["drums","bass","synth","piano","guitar","vocals"];
+const COLORS=["#f43f5e","#f59e0b","#22d3ee","#a78bfa","#34d399","#f472b6"];
+const KITS=[{id:"pop",price:0},{id:"electro",price:300},{id:"rock",price:500},{id:"jazz",price:800}];
+const NOTES=[0,0,3,5,7,7,10,12,12,10,7,5,3,5,7,12]; // pentatonic-ish per step
+const rowFromStr=s=>s.split("").map(c=>c==="1"?1:0);
+const PRESETS=[
+ {kit:0,bpm:112,rows:["1000100010001000","1000001010000010","0010001000100010","1000000010000000","0000100000001000","0000000010000000"]},
+ {kit:1,bpm:128,rows:["1010101010101010","1000100010001000","0011001100110011","0000000000000000","1000000001000000","0000100000001000"]},
+ {kit:2,bpm:96,rows:["1000101010001010","1010000010100000","0000000000000000","1000001000001000","1110111011101110","0000000010000000"]},
+ {kit:3,bpm:84,rows:["0010001000100010","1000001001000000","0000100000001000","1010001010100010","0001000100010001","1000000000001000"]},
+ {kit:0,bpm:104,rows:["1001001010010010","1010101001010101","0000101000001010","0000000010000000","0010001000100010","0000000000000000"]},
+ {kit:3,bpm:76,rows:["1000000010000000","1000000000001000","0010000000100000","1000100001000010","0000001000000010","0000100000000000"]}];
+function challengeTarget(i){const r=seedRand("beat-ch-"+i);const density=0.14+i*0.012;const rows=[];
+ for(let y=0;y<6;y++){let s="";for(let x=0;x<16;x++){let p=density*(y===0?1.5:y===1?1.1:0.8);
+  if(x%4===0&&y<2)p+=0.35;s+=r()<p?"1":"0";}rows.push(s);}return rows;}
+function dailyTarget(){const r=seedRand("beat-daily-"+todayStr());const rows=[];
+ for(let y=0;y<6;y++){let s="";for(let x=0;x<16;x++){let p=0.16*(y===0?1.5:0.85);if(x%4===0&&y<2)p+=0.3;s+=r()<p?"1":"0";}rows.push(s);}return rows;}
+function matchPct(a,b){let hit=0,tot=0,extra=0;for(let y=0;y<6;y++)for(let x=0;x<16;x++){
+ if(b[y][x]==="1"){tot++;if(a[y][x])hit++;}else if(a[y][x])extra++;}
+ return tot?Math.max(0,Math.round(100*(hit-0.5*extra)/tot)):0;}
+function encodeBeat(grid,kit,bpm){let bits="";for(let y=0;y<6;y++)for(let x=0;x<16;x++)bits+=grid[y][x]?"1":"0";
+ let code="";for(let i=0;i<bits.length;i+=5)code+=parseInt(bits.substr(i,5).padEnd(5,"0"),2).toString(32);
+ return "BM"+kit+"-"+bpm+"-"+code.toUpperCase();}
+function decodeBeat(str){const m=/^BM([0-3])-(\d{2,3})-([0-9A-V]{20})$/i.exec((str||"").trim());if(!m)return null;
+ let bits="";for(const c of m[3])bits+=parseInt(c,32).toString(2).padStart(5,"0");
+ const grid=[];for(let y=0;y<6;y++){grid.push([]);for(let x=0;x<16;x++)grid[y].push(bits[y*16+x]==="1"?1:0);}
+ return{grid,kit:+m[1],bpm:Math.min(160,Math.max(70,+m[2]))};}
+/* save */
+let S;try{S=JSON.parse(localStorage.getItem("beatMakerSaveV1"))||null;}catch(e){S=null;}
+if(!S)S={coins:150,kits:[1,0,0,0],kit:0,stars:{},dailyDone:"",streak:0,lastGift:"",chests:0,achv:{},slots:[null,null,null],plays:0,presets:0,sound:1};
+const save=()=>{try{localStorage.setItem("beatMakerSaveV1",JSON.stringify(S));}catch(e){}};
+let grid=PRESETS[0].rows.map(rowFromStr),bpm=112,playing=false,mode="free",chIdx=0,target=null,listening=false;
+const totalStars=()=>Object.values(S.stars).reduce((a,b)=>a+b,0);
+const chDone=()=>Object.keys(S.stars).filter(k=>k[0]==="c").length;
+/* audio */
+let AC=null,buffers={},master=null;
+function audio(){if(!AC){AC=new(window.AudioContext||window.webkitAudioContext)();
+ master=AC.createGain();master.gain.value=S.sound?0.9:0;master.connect(AC.destination);}
+ if(AC.state==="suspended")AC.resume();return AC;}
+async function loadSample(name){if(buffers[name])return buffers[name];
+ const r=await fetch(AUDIO+name+".mp3");const b=await r.arrayBuffer();
+ buffers[name]=await audio().decodeAudioData(b);return buffers[name];}
+function playSample(name,rate,when,vol){const b=buffers[name];if(!b)return;
+ const src=AC.createBufferSource();src.buffer=b;src.playbackRate.value=rate||1;
+ const g=AC.createGain();g.gain.value=vol||0.9;src.connect(g);g.connect(master);src.start(when||AC.currentTime);}
+async function ensureKit(kit){audio();await Promise.all(ROWS.map(r=>loadSample(KITS[kit].id+"-"+r)));}
+function ui(name){audio();loadSample(name).then(()=>playSample(name,1,0,0.8)).catch(()=>{});}
+/* sequencer: lookahead scheduler */
+let step=0,nextTime=0,timer=null;
+const stepDur=()=>60/bpm/4;
+function schedule(){while(nextTime<AC.currentTime+0.14){
+ const g=listening?target.map(rowFromStr):grid,kit=KITS[S.kit].id,st=step,when=nextTime;
+ for(let y=0;y<6;y++)if(g[y][st]){const rate=y===0?1:Math.pow(2,NOTES[st]/12);
+  playSample(kit+"-"+ROWS[y],rate,when,y===0?1:0.75);}
+ const delay=Math.max(0,(when-AC.currentTime)*1000);
+ setTimeout(()=>highlight(st),delay);
+ step=(step+1)%16;nextTime+=stepDur();}}
+async function startPlay(listen){await ensureKit(S.kit);listening=!!listen;playing=true;step=0;
+ nextTime=AC.currentTime+0.06;timer=setInterval(schedule,27);schedule();updatePlayBtn();}
+function stopPlay(){playing=false;listening=false;clearInterval(timer);highlight(-1);updatePlayBtn();}
+function highlight(st){document.querySelectorAll(".pad").forEach(p=>{
+ p.classList.toggle("now",+p.dataset.x===st);});
+ document.querySelectorAll(".step-dot").forEach((d,i)=>d.classList.toggle("now",i===st));
+ if(st>=0&&st%4===0){const m=$("mascot");m.classList.remove("bounce");void m.offsetWidth;m.classList.add("bounce");}}
+function updatePlayBtn(){$("playBtn").textContent=playing?T.pause:T.play;}
+/* UI build */
+function buildGrid(){const w=$("grid");w.innerHTML="";
+ ROWS.forEach((row,y)=>{const r=document.createElement("div");r.className="seq-row";
+  const lab=document.createElement("button");lab.className="row-lab";lab.title=T["inst_"+row];
+  lab.innerHTML='<img src="'+MEDIA+"inst-"+row+'.png" alt="">';
+  lab.onclick=async()=>{await ensureKit(S.kit);playSample(KITS[S.kit].id+"-"+row,row==="drums"?1:Math.pow(2,7/12),0,0.9);};
+  r.appendChild(lab);
+  for(let x=0;x<16;x++){const p=document.createElement("button");p.className="pad"+(x%4===0?" beat":"");
+   p.dataset.x=x;p.dataset.y=y;p.style.setProperty("--c",COLORS[y]);
+   p.setAttribute("aria-label",T["inst_"+row]+" "+(x+1));
+   if(grid[y][x])p.classList.add("on");
+   p.onclick=()=>{grid[y][x]=grid[y][x]?0:1;p.classList.toggle("on",!!grid[y][x]);
+    if(grid[y][x]){ensureKit(S.kit).then(()=>playSample(KITS[S.kit].id+"-"+row,y===0?1:Math.pow(2,NOTES[x]/12),0,0.85));}
+    msg("");};
+   r.appendChild(p);}
+  w.appendChild(r);});
+ const dots=$("stepDots");dots.innerHTML="";
+ for(let x=0;x<16;x++){const d=document.createElement("span");d.className="step-dot"+(x%4===0?" beat":"");dots.appendChild(d);}}
+function refreshGrid(){document.querySelectorAll(".pad").forEach(p=>{
+ p.classList.toggle("on",!!grid[+p.dataset.y][+p.dataset.x]);});}
+function msg(s){$("msg").textContent=s;}
+function hud(){$("hudCoins").textContent=S.coins;$("hudStars").textContent=totalStars();
+ $("goalTxt").textContent=fmt(T.goal,{n:totalStars(),c:chDone()});
+ $("goalBar").style.width=Math.min(100,totalStars()/36*100)+"%";
+ $("bpmVal").textContent=bpm+" BPM";$("bpm").value=bpm;
+ const giftReady=S.lastGift!==todayStr(),chests=Math.floor(totalStars()/6)-S.chests;
+ $("giftBadge").style.display=giftReady?"flex":"none";$("giftBadge").textContent="!";
+ $("chestBadge").style.display=chests>0?"flex":"none";$("chestBadge").textContent=chests;}
+function confetti(){const st=$("stage");for(let i=0;i<36;i++){const c=document.createElement("img");
+ c.src=MEDIA+(i%3?"icon-star.png":"icon-coin.png");c.className="confetti";
+ c.style.left=Math.random()*96+"%";c.style.width=(16+Math.random()*20)+"px";
+ c.style.animationDuration=(1.4+Math.random()*1.4)+"s";st.appendChild(c);
+ setTimeout(()=>c.remove(),3200);}}
+function award(id){if(!S.achv[id]){S.achv[id]=1;S.coins+=50;save();}}
+function checkAchv(){const on=grid.flat().reduce((a,b)=>a+b,0);
+ if(S.plays>0&&on>=8)award("a1");if(S.presets>0)award("a2");
+ if(chDone()>=3)award("a3");if(Object.values(S.stars).some(v=>v>=3))award("a4");
+ if(S.kits.reduce((a,b)=>a+b,0)>=3)award("a5");if(S.dailyDone)award("a6");
+ if(S.streak>=7)award("a7");if(totalStars()>=24)award("a8");}
+/* overlays */
+function show(id){document.querySelectorAll(".overlay").forEach(o=>o.classList.add("hidden"));
+ if(id)$(id).classList.remove("hidden");}
+function rowItem(img,title,sub,btn,fn,disabled){const b=document.createElement("button");b.className="row-item";
+ b.innerHTML='<img src="'+MEDIA+img+'" alt=""><span class="grow"><b>'+title+"</b><small>"+sub+"</small></span>"+
+ (btn?'<span class="buy-btn">'+btn+"</span>":"");
+ if(disabled)b.disabled=true;b.onclick=fn;return b;}
+function openMenu(){stopPlay();const g=$("presetGrid");g.innerHTML="";
+ PRESETS.forEach((p,i)=>{const c=document.createElement("button");c.className="room-card";
+  c.innerHTML='<img src="'+MEDIA+'icon-vinyl.png" alt=""><span>'+T["p"+i]+"</span><i class='room-stars'>"+p.bpm+" BPM</i>";
+  c.onclick=()=>{if(S.kits[p.kit])S.kit=p.kit;bpm=p.bpm;grid=p.rows.map(rowFromStr);mode="free";
+   S.presets++;save();show(null);buildGrid();hud();msg(T["p"+i]);startPlay(false);checkAchv();};
+  g.appendChild(c);});
+ const d=$("dailyBtn");d.innerHTML='<img src="'+MEDIA+'icon-gift.png" alt=""><span class="grow"><b>'+T.daily+
+  "</b><small>"+(S.dailyDone===todayStr()?T.dailyAgain:T.chHow)+"</small></span>";
+ d.onclick=()=>startChallenge(-1);
+ show("menuOv");}
+function openKits(){const w=$("kitList");w.innerHTML="";
+ KITS.forEach((k,i)=>{const owned=S.kits[i];
+  w.appendChild(rowItem("icon-vinyl.png",T["kit_"+k.id],owned?(S.kit===i?"▶":""):k.price+" 🪙",
+   owned?T.unlocked:k.price+" 🪙",async()=>{
+    if(owned){S.kit=i;save();await ensureKit(i);openKits();msg(T["kit_"+k.id]);}
+    else if(S.coins>=k.price){S.coins-=k.price;S.kits[i]=1;S.kit=i;save();ui("unlock");confetti();hud();openKits();checkAchv();}
+    else msg(fmt(T.needCoins,{n:k.price}));}));});
+ show("kitsOv");}
+function openChallenges(){const w=$("chGrid");w.innerHTML="";
+ for(let i=0;i<12;i++){const st=S.stars["c"+i]||0;const c=document.createElement("button");c.className="room-card";
+  c.innerHTML='<img src="'+MEDIA+'icon-star.png" alt=""><span>'+T.challenge+" "+(i+1)+"</span><i class='room-stars'>"+
+   "★".repeat(st)+"☆".repeat(3-st)+"</i>";
+  c.onclick=()=>startChallenge(i);w.appendChild(c);}
+ show("chOv");}
+function startChallenge(i){mode=i<0?"daily":"challenge";chIdx=i;
+ target=i<0?dailyTarget():challengeTarget(i);
+ grid=ROWS.map(()=>Array(16).fill(0));show(null);buildGrid();hud();
+ msg((i<0?T.daily:T.challenge+" "+(i+1))+" — "+T.listen);
+ $("chBar").style.display="flex";startPlay(true);}
+function checkChallenge(){if(!target)return;const pct=matchPct(grid,target);
+ msg(fmt(T.match,{n:pct}));
+ if(pct<70){ui("pop");msg(fmt(T.match,{n:pct})+" — "+T.chFail);return;}
+ const stars=pct>=95?3:pct>=85?2:1,key=mode==="daily"?"d"+todayStr():"c"+chIdx;
+ const prev=S.stars[key]||0;if(stars>prev)S.stars[key]=stars;
+ let coins=40+stars*30;
+ if(mode==="daily"&&S.dailyDone!==todayStr()){S.dailyDone=todayStr();coins+=100;msg(T.dailyDone);}
+ S.coins+=coins;save();stopPlay();ui("win");confetti();hud();checkAchv();
+ $("winStars").textContent="★".repeat(stars)+"☆".repeat(3-stars);
+ $("winText").textContent=fmt(T.match,{n:pct})+" · "+fmt(T.chWin,{c:coins});
+ show("winOv");}
+function openShare(){$("shareCode").value=encodeBeat(grid,S.kit,bpm);show("shareOv");}
+function openGifts(){const today=todayStr(),ready=S.lastGift!==today;
+ $("giftInfo").textContent=fmt(T.streakDays,{n:S.streak})+(ready?"":" · "+T.comeTomorrow);
+ const cal=$("giftCal");cal.innerHTML="";
+ for(let i=1;i<=7;i++){const d=document.createElement("div");d.textContent=i+"🎁";
+  if(i<=S.streak%7||(S.streak>=7&&i===7))d.className="done";cal.appendChild(d);}
+ $("claimBtn").textContent=T.claim;$("claimBtn").disabled=!ready;
+ const chests=Math.floor(totalStars()/6)-S.chests;
+ $("chestInfo").textContent=chests>0?fmt(T.chestReady,{n:chests}):T.chestHint;
+ $("chestBtn").disabled=chests<=0;show("giftsOv");}
+function openAchv(){const w=$("achvList");w.innerHTML="";
+ for(let i=1;i<=8;i++){const got=S.achv["a"+i];
+  w.appendChild(rowItem(got?"icon-trophy.png":"icon-star.png",T["a"+i],got?"+50 🪙":T.lockedAchv,"",()=>{}));}
+ show("achvOv");}
+/* init */
+document.querySelectorAll("[data-t]").forEach(e=>{e.textContent=T[e.dataset.t]||"";});
+buildGrid();hud();updatePlayBtn();
+document.querySelectorAll(".slot-btn").forEach((b,i)=>{b.textContent=fmt(b.dataset.act==="save"?T.saveSlot:T.loadSlot,{n:(i%3)+1});});
+$("soundBtn").textContent=S.sound?"🔊":"🔇";
+let splashGone=false;
+function hideSplash(){if(splashGone)return;splashGone=true;$("splash").style.display="none";openMenu();}
+$("splash").onclick=hideSplash;setTimeout(hideSplash,1900);
+$("playBtn").onclick=()=>{if(playing)stopPlay();else{S.plays++;save();startPlay(false);checkAchv();hud();}};
+$("bpm").oninput=e=>{bpm=+e.target.value;$("bpmVal").textContent=bpm+" BPM";};
+$("clearBtn").onclick=()=>{grid=ROWS.map(()=>Array(16).fill(0));refreshGrid();ui("pop");};
+$("randomBtn").onclick=()=>{const r=Math.random;grid=ROWS.map((_,y)=>Array.from({length:16},(_,x)=>{
+ let p=y===0?0.32:y===1?0.22:0.14;if(x%4===0&&y<2)p+=0.4;return r()<p?1:0;}));
+ refreshGrid();ui("click");if(!playing)startPlay(false);};
+$("menuBtn").onclick=openMenu;$("kitsBtn").onclick=openKits;$("chBtn").onclick=openChallenges;
+$("shareBtn").onclick=openShare;$("giftsBtn").onclick=openGifts;$("achvBtn").onclick=openAchv;
+$("listenBtn").onclick=()=>{if(playing&&listening)stopPlay();else startPlay(true);};
+$("checkBtn").onclick=checkChallenge;
+$("exitChBtn").onclick=()=>{mode="free";target=null;$("chBar").style.display="none";stopPlay();openMenu();};
+$("copyBtn").onclick=()=>{$("shareCode").select();
+ if(navigator.clipboard)navigator.clipboard.writeText($("shareCode").value);
+ msg(T.copied);ui("coin");};
+$("loadBtn").onclick=()=>{const d=decodeBeat($("loadCode").value);
+ if(!d){msg(T.badCode);return;}grid=d.grid;bpm=d.bpm;if(S.kits[d.kit])S.kit=d.kit;
+ mode="free";$("chBar").style.display="none";show(null);buildGrid();hud();startPlay(false);};
+document.querySelectorAll(".slot-btn").forEach((b,i)=>{b.onclick=()=>{
+ if(b.dataset.act==="save"){S.slots[i]=encodeBeat(grid,S.kit,bpm);save();msg(T.saved);ui("coin");}
+ else{const d=S.slots[i]&&decodeBeat(S.slots[i]);if(d){grid=d.grid;bpm=d.bpm;
+  if(S.kits[d.kit])S.kit=d.kit;show(null);buildGrid();hud();startPlay(false);}}}});
+$("claimBtn").onclick=()=>{const today=todayStr();if(S.lastGift===today)return;
+ const y=new Date(Date.now()-864e5);const yStr=y.getFullYear()+"-"+(y.getMonth()+1)+"-"+y.getDate();
+ S.streak=S.lastGift===yStr?S.streak+1:1;S.lastGift=today;
+ S.coins+=30+Math.min(S.streak,7)*10;save();ui("coin");confetti();hud();openGifts();checkAchv();};
+$("chestBtn").onclick=()=>{const chests=Math.floor(totalStars()/6)-S.chests;if(chests<=0)return;
+ S.chests+=chests;S.coins+=chests*120;save();ui("unlock");confetti();hud();openGifts();};
+$("soundBtn").onclick=()=>{S.sound=S.sound?0:1;save();
+ $("soundBtn").textContent=S.sound?"🔊":"🔇";if(master)master.gain.value=S.sound?0.9:0;};
+$("backBtn").onclick=e=>{stopPlay();if(document.fullscreenElement){e.preventDefault();
+ document.exitFullscreen().then(()=>location.href=$("backBtn").href);}};
+document.querySelectorAll(".close-ov").forEach(b=>b.onclick=()=>show(null));
+$("winMenuBtn").onclick=openMenu;
+$("nextBtn").onclick=()=>{if(mode==="challenge"&&chIdx<11)startChallenge(chIdx+1);else openChallenges();};
+$("replayBtn").onclick=()=>{show(null);msg(T.chHow);};
+$("freeBtn").onclick=()=>{mode="free";target=null;$("chBar").style.display="none";show(null);};
+document.addEventListener("visibilitychange",()=>{if(document.hidden)stopPlay();});
+
+</script>
+<script src="../../assets/js/portal.js?v=3"></script>
+</body>
+</html>

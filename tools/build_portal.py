@@ -22,6 +22,7 @@ BASE = "https://rachidsayagh-star.github.io/goplaynova"
 # domain is connected.
 MEDIA_BASE = "https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev"
 LOCAL_MEDIA_GAMES = {"subway-sprint"}
+LOCAL_THUMB_GAMES = {"beat-maker-studio"}  # R2 token invalid 2026-12-11 mid-upload; media in repo until reconnect, then migrate
 # New Nova thumbnail lives on R2 (cache-busted name); game files untouched.
 THUMB_OVERRIDE = {}  # ChatGPT refreshed subway thumbnail.webp in repo 2026-12-11 (PR #6); keep local path
 LANGS = ["en", "ar", "fr", "es", "pt"]
@@ -216,13 +217,18 @@ GAMES = [
      {"en": "Search 6 locked rooms, combine items, crack code locks and escape!",
       "ar": "ابحث في 6 غرف مقفلة وادمج العناصر وفك أقفال الرموز واهرب!",
       "fr": "Fouillez 6 pièces verrouillées, combinez les objets, décodez les cadenas et sortez !"}),
+    ("beat-maker-studio", "Beat Maker Studio", ["arcade", "girls"], 5, True,
+     {"en": ["Beat Maker", "Music Maker", "16-Step Loops"], "ar": ["صنع الإيقاع", "صانع موسيقى", "حلقات 16 خطوة"], "fr": ["Beat Maker", "Création Musicale", "Boucles 16 pas"]},
+     {"en": "Tap pads to make beats with 6 instruments, remix presets, unlock kits and share your beat code.",
+      "ar": "انقر الوسادات لصنع الإيقاعات بـ6 آلات وأعد مزج الإيقاعات الجاهزة وافتح المجموعات وشارك رمز إيقاعك.",
+      "fr": "Touchez les pads pour créer des beats avec 6 instruments, remixez, débloquez des kits et partagez votre code."}),
 ]
 GAME = {g[0]: g for g in GAMES}
 SELECTION = ["jewel-quest", "subway-sprint", "bubble-pop-kingdom", "capybara-tycoon",
              "snake-arena", "knife-master", "fruit-merge", "mahjong-garden"]
 MOST_PLAYED = ["jewel-quest", "subway-sprint", "bubble-pop-kingdom", "mahjong-garden",
                "solitaire-royal", "snake-arena", "knife-master", "capybara-tycoon"]
-NEWEST = ["escape-room-mysteries", "coloring-book-studio", "penalty-kings", "monkey-mart-tycoon", "arrow-escape", "territory-io-arena", "hill-climb-nova", "burger-empire", "monster-survivors", "tower-defense-kingdom", "hidden-treasure", "fashion-studio", "parking-master", "basketball-duel", "word-quest", "capybara-tycoon", "screw-sort-master", "snake-arena",
+NEWEST = ["beat-maker-studio", "escape-room-mysteries", "coloring-book-studio", "penalty-kings", "monkey-mart-tycoon", "arrow-escape", "territory-io-arena", "hill-climb-nova", "burger-empire", "monster-survivors", "tower-defense-kingdom", "hidden-treasure", "fashion-studio", "parking-master", "basketball-duel", "word-quest", "capybara-tycoon", "screw-sort-master", "snake-arena",
           "knife-master", "traffic-racer", "fruit-merge", "block-nova"]
 
 # slug -> tint, icon svg path, names, short desc, long desc per lang
@@ -439,7 +445,7 @@ def thumb(slug):
 def thumb_url(slug, from_dir):
     if slug in THUMB_OVERRIDE:
         return MEDIA_BASE + "/" + thumb(slug)
-    if slug in LOCAL_MEDIA_GAMES:
+    if slug in LOCAL_MEDIA_GAMES or slug in LOCAL_THUMB_GAMES:
         return rel(from_dir, thumb(slug))
     return MEDIA_BASE + "/" + thumb(slug)
 

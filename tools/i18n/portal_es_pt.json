@@ -581,6 +581,24 @@
     "es": "Busca en 6 salas cerradas, combina objetos, descifra códigos y escapa.",
     "pt": "Procure em 6 salas trancadas, combine itens, decifre códigos e escape."
    }
+  },
+  "beat-maker-studio": {
+   "tags": {
+    "es": [
+     "Beat Maker",
+     "Crear Música",
+     "Bucles de 16 pasos"
+    ],
+    "pt": [
+     "Beat Maker",
+     "Criar Música",
+     "Loops de 16 passos"
+    ]
+   },
+   "desc": {
+    "es": "Toca los pads para crear beats con 6 instrumentos, remezcla preajustes, desbloquea kits y comparte tu código.",
+    "pt": "Toque nos pads para criar beats com 6 instrumentos, remisture predefinições, desbloqueie kits e partilhe o seu código."
+   }
   }
  },
  "lang_names": {
