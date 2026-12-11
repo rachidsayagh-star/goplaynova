@@ -290,3 +290,18 @@ img.promo-ico{width:34px;height:34px;object-fit:contain;flex:0 0 auto;filter:dro
   .site-footer .footer-bottom{justify-content:center;text-align:center}
   .sec-ico{width:32px;height:32px}
 }
+
+/* 2026-12-11: All Games CTA directly below the featured hero (owner order:
+   the All Games section sits far down and sinks further as categories
+   fill). Brand violet->cyan gradient pill, real PNG icon, soft shadow,
+   hover lift + shine sweep, press feedback, gentle entrance. */
+.all-games-cta{display:flex;justify-content:center;margin:18px 0 2px;animation:agcIn .55s cubic-bezier(.2,1.2,.3,1) both}
+.all-games-btn{position:relative;overflow:hidden;display:inline-flex;align-items:center;justify-content:center;gap:11px;width:min(520px,100%);padding:13px 26px;border-radius:999px;background:linear-gradient(100deg,#8b5cf6,#6366f1 45%,#22d3ee);color:#fff;text-decoration:none;font-weight:900;font-size:18px;line-height:1.2;box-shadow:0 12px 30px rgba(99,102,241,.42),inset 0 1px 0 rgba(255,255,255,.35);transition:transform .18s ease,box-shadow .18s ease,filter .18s ease}
+.all-games-btn::after{content:"";position:absolute;top:0;bottom:0;left:-70%;width:45%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.45),transparent);transform:skewX(-20deg);transition:left .55s ease;pointer-events:none}
+.all-games-btn:hover{transform:translateY(-2px);filter:brightness(1.07);box-shadow:0 18px 38px rgba(99,102,241,.5),inset 0 1px 0 rgba(255,255,255,.4)}
+.all-games-btn:hover::after{left:125%}
+.all-games-btn:active{transform:translateY(0) scale(.98);box-shadow:0 7px 18px rgba(99,102,241,.4)}
+.all-games-ico{width:34px;height:34px;object-fit:contain;flex:0 0 auto;filter:drop-shadow(0 2px 5px rgba(0,0,0,.35))}
+.all-games-count{background:rgba(255,255,255,.22);border:1px solid rgba(255,255,255,.35);border-radius:999px;padding:2px 10px;font-size:13.5px;font-weight:800}
+@keyframes agcIn{from{opacity:0;transform:translateY(12px) scale(.98)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.all-games-cta{animation:none}.all-games-btn,.all-games-btn::after{transition:none}}

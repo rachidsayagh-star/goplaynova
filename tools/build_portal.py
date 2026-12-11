@@ -577,6 +577,7 @@ def build_home(lang):
 {chrome(lang, from_dir, equiv)}
 <main class="wrap">
   {hero}
+  <div class="all-games-cta"><a class="all-games-btn" href="#all-games">{section_icon_img('all_games', 'all-games-ico')}<span>{esc(ui['all_games'])}</span><span class="all-games-count">{len(GAMES)}</span></a></div>
   <section class="section selection">
     {section_head(ui['selection'], '<span class="free-badge">' + esc(ui['free_badge']) + '</span>')}
     {scroll_row(sel, lang)}
@@ -657,7 +658,7 @@ def build_category(lang, cat):
 <link rel="icon" href="{rel(from_dir, 'assets/images/ui/favicon.png')}">
 <link rel="apple-touch-icon" href="{rel(from_dir, 'assets/images/ui/apple-touch-icon.png')}">
 <script>(function(){{try{{if(localStorage.getItem('gpn-theme')==='light')document.documentElement.setAttribute('data-theme','light');}}catch(e){{}}}})();</script>
-<link rel="stylesheet" href="{rel(from_dir, 'assets/css/style.css')}?v=8">
+<link rel="stylesheet" href="{rel(from_dir, 'assets/css/style.css')}?v=9">
 <script type="application/ld+json">{ld}</script>
 <link rel="manifest" href="{rel(from_dir, 'manifest.json')}">
 <meta name="theme-color" content="#0b1026">
@@ -745,7 +746,7 @@ def refresh_hreflang(s, equiv):
         if 'hreflang="x-default"' not in s else s
 
 def version_css(s):
-    return re.sub(r'(assets/css/style.css)(\?v=\d+)?"', r'\1?v=8"', s)
+    return re.sub(r'(assets/css/style.css)(\?v=\d+)?"', r'\1?v=9"', s)
 
 
 def patch_game_page(lang, slug):
