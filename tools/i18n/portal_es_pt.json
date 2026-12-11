@@ -527,6 +527,24 @@
      "Macaco"
     ]
    }
+  },
+  "penalty-kings": {
+   "desc": {
+    "es": "Desliza para tirar penaltis con efecto, vence a porteros con IA y gana el Torneo de 8 selecciones.",
+    "pt": "Deslize para bater penáltis com efeito, vença guarda-redes com IA e ganhe o Torneio de 8 seleções."
+   },
+   "tags": {
+    "es": [
+     "Penaltis",
+     "Fútbol",
+     "Torneo"
+    ],
+    "pt": [
+     "Penáltis",
+     "Futebol",
+     "Torneio"
+    ]
+   }
   }
  },
  "lang_names": {

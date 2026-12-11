@@ -23,7 +23,7 @@ BASE = "https://rachidsayagh-star.github.io/goplaynova"
 MEDIA_BASE = "https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev"
 LOCAL_MEDIA_GAMES = {"subway-sprint"}
 # New Nova thumbnail lives on R2 (cache-busted name); game files untouched.
-THUMB_OVERRIDE = {"subway-sprint": "assets/images/subway-sprint/thumb-v2.webp"}
+THUMB_OVERRIDE = {}  # ChatGPT refreshed subway thumbnail.webp in repo 2026-12-11 (PR #6); keep local path
 LANGS = ["en", "ar", "fr", "es", "pt"]
 # Language option labels written IN the current page language (owner order
 # 2026-12-11): Arabic pages show الإنجليزية/العربية/الفرنسية, etc.
@@ -201,13 +201,18 @@ GAMES = [
      {"en": "Stock shelves, serve animal customers, hire monkey helpers and expand your supermarket empire.",
       "ar": "املأ الرفوف واخدم الزبائن من الحيوانات ووظّف قرودًا مساعدة ووسّع إمبراطورية السوبر ماركت.",
       "fr": "Remplissez les rayons, servez les clients animaux, embauchez des singes et agrandissez votre supermarché."}),
+    ("penalty-kings", "Penalty Kings", ["sports", "arcade"], 5, True,
+     {"en": ["Penalty Kick", "Soccer", "Tournament"], "ar": ["ركلات جزاء", "كرة قدم", "بطولة"], "fr": ["Penaltys", "Football", "Tournoi"]},
+     {"en": "Swipe to shoot penalties with curve, beat AI keepers and win the 8-team Tournament.",
+      "ar": "مرّر لتسديد ركلات الجزاء مع التقويس واهزم حراس الذكاء الاصطناعي واربح بطولة 8 منتخبات.",
+      "fr": "Glissez pour tirer des penaltys avec effet, battez les gardiens IA et gagnez le Tournoi des 8 équipes."}),
 ]
 GAME = {g[0]: g for g in GAMES}
 SELECTION = ["jewel-quest", "subway-sprint", "bubble-pop-kingdom", "capybara-tycoon",
              "snake-arena", "knife-master", "fruit-merge", "mahjong-garden"]
 MOST_PLAYED = ["jewel-quest", "subway-sprint", "bubble-pop-kingdom", "mahjong-garden",
                "solitaire-royal", "snake-arena", "knife-master", "capybara-tycoon"]
-NEWEST = ["monkey-mart-tycoon", "arrow-escape", "territory-io-arena", "hill-climb-nova", "burger-empire", "monster-survivors", "tower-defense-kingdom", "hidden-treasure", "fashion-studio", "parking-master", "basketball-duel", "word-quest", "capybara-tycoon", "screw-sort-master", "snake-arena",
+NEWEST = ["penalty-kings", "monkey-mart-tycoon", "arrow-escape", "territory-io-arena", "hill-climb-nova", "burger-empire", "monster-survivors", "tower-defense-kingdom", "hidden-treasure", "fashion-studio", "parking-master", "basketball-duel", "word-quest", "capybara-tycoon", "screw-sort-master", "snake-arena",
           "knife-master", "traffic-racer", "fruit-merge", "block-nova"]
 
 # slug -> tint, icon svg path, names, short desc, long desc per lang
