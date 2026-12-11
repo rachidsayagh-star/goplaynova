@@ -39,9 +39,9 @@
 <link rel="stylesheet" href="../../assets/css/style.css?v=10">
 <style>
 .game-wrap{max-width:1060px;margin:0 auto;padding:10px 16px 16px;display:flex;flex-direction:column;min-height:100dvh}
-#stage{position:relative;display:flex;flex-direction:column;border-radius:14px;overflow:hidden;background:#0b1026;border:1px solid #2a3565;width:min(97vw,470px,calc((100dvh - 90px)*0.558 + 24px));min-width:min(97vw,280px);margin:0 auto}
+#stage{position:relative;display:flex;flex-direction:column;border-radius:14px;overflow:hidden;background:#0b1026;border:1px solid #2a3565;width:min(97vw,470px,calc((100dvh - 212px)*0.6));min-width:min(97vw,280px);margin:0 auto}
 #stage:fullscreen{width:100vw;height:100dvh;border-radius:0;border:0;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-left:env(safe-area-inset-left,0px);padding-right:env(safe-area-inset-right,0px);padding-bottom:env(safe-area-inset-bottom,0px);align-items:center}
-#stage:fullscreen .hud,#stage:fullscreen .board{width:min(100vw,calc((100dvh - 115px)*0.6))}
+#stage:fullscreen .hud,#stage:fullscreen .board,#stage:fullscreen #controls{width:min(100vw,calc((100dvh - 212px)*0.6))}
 .hud{flex:0 0 auto;display:flex;flex-direction:column;justify-content:center;gap:2px;background:rgba(10,14,38,.98);padding:6px 8px;z-index:4;box-sizing:border-box}
 .hud-row{display:flex;gap:6px;flex-wrap:wrap;align-items:center}
 .hud .cap{background:#18204a;border:1px solid #2a3565;border-radius:999px;padding:3px 10px;font-size:12.5px;font-weight:700;white-space:nowrap;color:#fff;display:inline-flex;align-items:center;gap:4px}
@@ -90,7 +90,8 @@
 .ach-list{display:flex;flex-direction:column;gap:8px;width:min(94%,400px);text-align:start}
 .ach{background:#101736;border:1px solid #2a3565;border-radius:12px;padding:9px 13px;color:#cfd6ff;font-weight:700}
 .ach.done{color:#fff;border-color:#ffd94d}
-#controls{position:absolute;inset:auto 0 0 0;z-index:5;display:flex;justify-content:space-between;align-items:flex-end;padding:10px 12px calc(10px + env(safe-area-inset-bottom));pointer-events:none}
+#controls{position:relative;flex:0 0 auto;z-index:5;display:flex;justify-content:space-between;align-items:flex-end;background:rgba(10,14,38,.98);border-top:1px solid #2a3565;box-sizing:border-box;padding:10px 12px calc(10px + env(safe-area-inset-bottom))}
+#controls[hidden]{display:flex;visibility:hidden}
 .ctl-group{display:flex;gap:10px;pointer-events:auto}
 .ctl-btn{width:64px;height:64px;border-radius:50%;border:2px solid rgba(255,255,255,.35);background:rgba(16,23,54,.72);color:#fff;font-size:26px;font-weight:800;cursor:pointer;touch-action:none;user-select:none;-webkit-user-select:none;backdrop-filter:blur(3px)}
 .ctl-btn.on{background:rgba(139,92,246,.85);transform:scale(.94)}
@@ -120,16 +121,6 @@
     </div>
     <div class="board" id="board">
       <canvas id="cv" width="540" height="900"></canvas>
-      <div id="controls" hidden>
-        <div class="ctl-group">
-          <button class="ctl-btn" id="btnLeft" aria-label="Steer left">◀</button>
-          <button class="ctl-btn" id="btnRight" aria-label="Steer right">▶</button>
-        </div>
-        <div class="ctl-group">
-          <button class="ctl-btn pedal" id="btnBrake">🛑<br><span data-t="brake"></span></button>
-          <button class="ctl-btn pedal" id="btnGas">▲<br><span data-t="gas"></span></button>
-        </div>
-      </div>
       <div id="splash">
         <img class="art" src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/parking-master/thumbnail.webp" alt="Parking Master">
         <div class="shade"></div>
@@ -200,6 +191,16 @@
           <button class="big-btn" id="failRetry"></button>
         </div>
       </div>
+    </div>
+    <div id="controls" hidden>
+        <div class="ctl-group">
+          <button class="ctl-btn" id="btnLeft" aria-label="Steer left">◀</button>
+          <button class="ctl-btn" id="btnRight" aria-label="Steer right">▶</button>
+        </div>
+        <div class="ctl-group">
+          <button class="ctl-btn pedal" id="btnBrake">🛑<br><span data-t="brake"></span></button>
+          <button class="ctl-btn pedal" id="btnGas">▲<br><span data-t="gas"></span></button>
+        </div>
     </div>
   </div>
   <section class="game-info">
