@@ -153,7 +153,7 @@ const IMG=assetRoot+'images/subway-sprint/', AUD=assetRoot+'audio/subway-sprint/
 const MODELS=assetRoot+'models/subway-sprint/';
 const I18N={
 en:{loadingRunner:'Loading runner…',chaseStarted:'Police pursuit! Avoid another collision',escapedChase:'You escaped the police!',tapStart:'Tap to start',tagline:'Dodge the trains, grab the coins, and sprint as far as you can!',play:'Play',missions:'Missions',daily:'Daily challenge',runners:'Runners',gifts:'Gifts & calendar',chestReady:'Chest ready!',missionsNote:'Complete missions in any run to earn coins. A chest opens every 10 missions!',yourCoins:'Your coins',close:'Close',retry:'↻ Run again',menu:'Menu',pauseTitle:'Paused',resume:'Resume',chestTitle:'⭐ Mission Chest!',claim:'🎁 Claim',
-score:'Score',best:'Best',dist:'Distance',coinsEarned:'Coins',newBest:'🎉 New personal best!',runOver:'🏁 Run over!',crashed:'💥 Crash!',dailyWin:'🏆 Daily challenge complete!',dailyTarget:'Daily target',target:'Target',nearMiss:'Near miss +25',shieldSaved:'🛡 Shield saved you!',powerNames:{magnet:'🧲 Magnet',shield:'🛡 Shield',sneakers:'👟 Sneakers',jetpack:'🚀 Jetpack'},
+landingGrace:'Safe landing',score:'Score',best:'Best',dist:'Distance',coinsEarned:'Coins',newBest:'🎉 New personal best!',runOver:'🏁 Run over!',crashed:'💥 Crash!',dailyWin:'🏆 Daily challenge complete!',dailyTarget:'Daily target',target:'Target',nearMiss:'Near miss +25',shieldSaved:'🛡 Shield saved you!',powerNames:{magnet:'🧲 Magnet',shield:'🛡 Shield',sneakers:'👟 Sneakers',jetpack:'🚀 Jetpack'},
 charNames:['Nova','Violet','Sunny','Ginger','Azure','Jade'],owned:'Selected',select:'Select',
 missionText:{distRun:'Run {n} m in one run',coinsRun:'Collect {n} coins in one run',scoreRun:'Score {n} in one run',nearRun:'{n} near-misses in one run',powerRun:'Use {n} power-ups in one run',distTotal:'Run {n} m in total',coinsTotal:'Collect {n} coins in total',runs:'Finish {n} runs'},
 missionDone:'🎯 Mission complete! +{n} 🪙',chestText:'You completed {n} missions! The chest holds {c} coins and a head-start power-up.',chestClaimed:'+{c} 🪙 and a head-start power-up!',
@@ -163,7 +163,7 @@ overLine:'Score <b>{s}</b> · Distance <b>{d} m</b> · Coins <b>+{c} 🪙</b><br
 headstart:'Head-start',notEnough:'Not enough coins!',bought:'{n} armed for your next run!',go:'GO!',getReady:'Get ready…',
 long:document.querySelector('[data-i18n="long"]').textContent,how:document.querySelector('[data-i18n="how"]').textContent,detailsTitle:'About Subway Sprint',details:document.querySelector('[data-i18n="details"]').textContent},
 ar:{loadingRunner:'جارٍ تحميل العدّاء…',chaseStarted:'الشرطة تطاردك! تفادَ اصطدامًا آخر',escapedChase:'نجحت في الإفلات من الشرطة!',tapStart:'انقر للبدء',tagline:'تفادَ القطارات، اجمع العملات، واركض إلى أبعد مسافة ممكنة!',play:'العب',missions:'المهام',daily:'التحدي اليومي',runners:'العدّاؤون',gifts:'الهدايا والتقويم',chestReady:'الصندوق جاهز!',missionsNote:'أكمل المهام في أي جولة لتكسب العملات. يفتح صندوق كل 10 مهام!',yourCoins:'عملاتك',close:'إغلاق',retry:'↻ اركض مجددًا',menu:'القائمة',pauseTitle:'إيقاف مؤقت',resume:'استئناف',chestTitle:'⭐ صندوق المهام!',claim:'🎁 استلم',
-score:'النقاط',best:'الأفضل',dist:'المسافة',coinsEarned:'العملات',newBest:'🎉 رقم قياسي جديد!',runOver:'🏁 انتهت الجولة!',crashed:'💥 اصطدام!',dailyWin:'🏆 اكتمل التحدي اليومي!',dailyTarget:'هدف اليوم',target:'الهدف',nearMiss:'نجاة قريبة +25',shieldSaved:'🛡 أنقذك الدرع!',powerNames:{magnet:'🧲 مغناطيس',shield:'🛡 درع',sneakers:'👟 حذاء خارق',jetpack:'🚀 حقيبة نفاثة'},
+landingGrace:'هبوط آمن',score:'النقاط',best:'الأفضل',dist:'المسافة',coinsEarned:'العملات',newBest:'🎉 رقم قياسي جديد!',runOver:'🏁 انتهت الجولة!',crashed:'💥 اصطدام!',dailyWin:'🏆 اكتمل التحدي اليومي!',dailyTarget:'هدف اليوم',target:'الهدف',nearMiss:'نجاة قريبة +25',shieldSaved:'🛡 أنقذك الدرع!',powerNames:{magnet:'🧲 مغناطيس',shield:'🛡 درع',sneakers:'👟 حذاء خارق',jetpack:'🚀 حقيبة نفاثة'},
 charNames:['نوفا','فيوليت','صني','جينجر','أزور','جايد'],owned:'مختار',select:'اختيار',
 missionText:{distRun:'اركض {n} متر في جولة واحدة',coinsRun:'اجمع {n} عملة في جولة واحدة',scoreRun:'حقق {n} نقطة في جولة واحدة',nearRun:'{n} نجاة قريبة في جولة واحدة',powerRun:'استخدم {n} قوى خارقة في جولة واحدة',distTotal:'اركض {n} متر في المجموع',coinsTotal:'اجمع {n} عملة في المجموع',runs:'أنهِ {n} جولة'},
 missionDone:'🎯 اكتملت المهمة! +{n} 🪙',chestText:'أكملت {n} مهمة! في الصندوق {c} عملة وقوة بداية.',chestClaimed:'+{c} 🪙 وقوة بداية!',
@@ -175,7 +175,7 @@ long:'مسارات المدينة تناديك! «سباق المترو» لعب
 how:'طريقة اللعب: اسحب أو استخدم الأسهم لتبديل المسار، اسحب لأعلى أو اضغط المسافة للقفز، واسحب لأسفل للانزلاق. يبدأ الشرطي وكلبه بمطاردتك عند الاصطدام الأول؛ تفادَ أي اصطدام آخر لمدة 12 ثانية للإفلات منهما. الحواجز والأقماع تُقفز فوقها، واللافتات العلوية يُانزلق تحتها، والقطارات تسدّ مسارها كاملًا — بدّل المسار أو خذ درعًا! العملات تزيد نقاطك ومحفظتك. القوى على المسار تمنحك مغناطيس عملات ودرعًا ضد الاصطدام وحذاءً خارقًا لقفزات عملاقة أو طيرانًا بالحقيبة النفاثة. النجاة القريبة ووقت الطيران الطويل يمنحان نقاطًا إضافية. تُكمل المهام داخل أي جولة، وكل 10 مهام تفتح صندوق عملات.',
 detailsTitle:'عن سباق المترو',details:'«سباق المترو» لعبة ركض لا نهائي بثلاثة مسارات على طراز ألعاب المترو الشهيرة، أعيد بناؤها للمتصفح بثلاثي أبعاد حقيقي: ست شخصيات عدّاءة متحركة بالكامل وقطارات مجسّمة وحواجز ومدينة نيون ذات عمق حقيقي تتنقل بين النهار والغروب والليل أثناء الركض. تُولَّد أنماط العوائق بضمان العدالة — يوجد دائمًا مسار للنجاة — فكل اصطدام سببه توقيتك لا جدار مستحيل. الوضع اللا نهائي مطاردة خالصة للأرقام، و40 مهمة تطلب المسافة والعملات والنجاة القريبة والقوى والنقاط الكبيرة، وتحدٍّ يومي يمنح كل لاعب المسار والهدف نفسيهما كل يوم مع تقويم شهري وهدايا سلسلة الأيام. العملات تشتري عدّائين جددًا وقوى بداية، وصناديق المهام تبقي المكافآت متدفقة. تقدمك محفوظ في متصفحك. بلا تحميل وبلا تسجيل — العب مجانًا على الهاتف والحاسوب.'},
 fr:{loadingRunner:'Chargement du coureur…',chaseStarted:'Police à vos trousses ! Évitez un autre choc',escapedChase:'Vous avez semé la police !',tapStart:'Touche pour commencer',tagline:'Évite les trains, ramasse les pièces et cours le plus loin possible !',play:'Jouer',missions:'Missions',daily:'Défi du jour',runners:'Coureurs',gifts:'Cadeaux & calendrier',chestReady:'Coffre prêt !',missionsNote:'Termine des missions pendant tes courses pour gagner des pièces. Un coffre s\'ouvre toutes les 10 missions !',yourCoins:'Tes pièces',close:'Fermer',retry:'↻ Recourir',menu:'Menu',pauseTitle:'Pause',resume:'Reprendre',chestTitle:'⭐ Coffre de missions !',claim:'🎁 Récupérer',
-score:'Score',best:'Record',dist:'Distance',coinsEarned:'Pièces',newBest:'🎉 Nouveau record !',runOver:'🏁 Course terminée !',crashed:'💥 Crash !',dailyWin:'🏆 Défi du jour réussi !',dailyTarget:'Objectif du jour',target:'Objectif',nearMiss:'Frôlé +25',shieldSaved:'🛡 Le bouclier t\'a sauvé !',powerNames:{magnet:'🧲 Aimant',shield:'🛡 Bouclier',sneakers:'👟 Super baskets',jetpack:'🚀 Jetpack'},
+landingGrace:'Atterrissage protégé',score:'Score',best:'Record',dist:'Distance',coinsEarned:'Pièces',newBest:'🎉 Nouveau record !',runOver:'🏁 Course terminée !',crashed:'💥 Crash !',dailyWin:'🏆 Défi du jour réussi !',dailyTarget:'Objectif du jour',target:'Objectif',nearMiss:'Frôlé +25',shieldSaved:'🛡 Le bouclier t\'a sauvé !',powerNames:{magnet:'🧲 Aimant',shield:'🛡 Bouclier',sneakers:'👟 Super baskets',jetpack:'🚀 Jetpack'},
 charNames:['Nova','Violette','Sunny','Ginger','Azure','Jade'],owned:'Choisi',select:'Choisir',
 missionText:{distRun:'Cours {n} m en une course',coinsRun:'Ramasse {n} pièces en une course',scoreRun:'Marque {n} points en une course',nearRun:'{n} frôlements en une course',powerRun:'Utilise {n} pouvoirs en une course',distTotal:'Cours {n} m au total',coinsTotal:'Ramasse {n} pièces au total',runs:'Termine {n} courses'},
 missionDone:'🎯 Mission terminée ! +{n} 🪙',chestText:'Tu as terminé {n} missions ! Le coffre contient {c} pièces et un pouvoir de départ.',chestClaimed:'+{c} 🪙 et un pouvoir de départ !',
@@ -268,8 +268,9 @@ let playerDist=0,speed=0,score=0,runCoins=0,runNear=0,runPowers=0,airTime=0;
 let lane=1,lanePos=1,laneVel=0,jumpH=0,vy=0,rolling=0,menuScroll=0;
 let rows=[],coinsArr=[],powersArr=[],nextRowDist=60,nextCoinDist=30;
 let pow={magnet:0,shield:false,sneakers:0,jetpack:0};
-let themeIdx=0,trailT=0,readyT=0,dailyTargetScore=0,themeLock=-1;
-let dead=false,dtScale=1,crashType='',crashDirection=1,crashTravel=0,fallKind='',impactSpeed=13.5,chaseTime=0,stumbleT=0,hitGrace=0;
+function siteThemeIndex(){return document.documentElement.getAttribute('data-theme')==='light'?0:2;}
+let themeIdx=siteThemeIndex(),trailT=0,readyT=0,dailyTargetScore=0,themeLock=themeIdx;
+let dead=false,dtScale=1,crashType='',crashDirection=1,crashTravel=0,fallKind='',impactSpeed=13.5,chaseTime=0,stumbleT=0,hitGrace=0,jetpackLandingPending=false,jetpackGrace=0;
 let inputBuf=makeBuffer(),clockT=0,fovPulse=0,camDip=0,landSquash=0;
 let view=null;
 
@@ -331,7 +332,7 @@ function startRun(m){
   mode=m;
   rng=(m==='daily')?mulberry32(hashStr('subway-track-'+dailySeedStr)):Math.random;
   playerDist=0;speed=13.5;score=0;runCoins=0;runNear=0;runPowers=0;airTime=0;
-  lane=1;lanePos=1;laneVel=0;jumpH=0;vy=0;rolling=0;dead=false;dtScale=1;crashType="";crashTravel=0;fallKind="";chaseTime=0;stumbleT=0;hitGrace=0;inputBuf=makeBuffer();touchStart=null;
+  lane=1;lanePos=1;laneVel=0;jumpH=0;vy=0;rolling=0;dead=false;dtScale=1;crashType="";crashTravel=0;fallKind="";chaseTime=0;stumbleT=0;hitGrace=0;jetpackLandingPending=false;jetpackGrace=0;inputBuf=makeBuffer();touchStart=null;
   rows=[];coinsArr=[];powersArr=[];
   nextRowDist=55;nextCoinDist=24;
   if(m==='endless'){
@@ -347,8 +348,8 @@ function startRun(m){
   for(const k of Object.keys(save.head||{})){
     if(save.head[k]>0){save.head[k]--;applyPower(k,true);}
   }
-  themeLock=(m==='daily')?(hashStr(dailySeedStr)%3):-1;
-  themeIdx=themeLock>=0?themeLock:0;
+  themeLock=siteThemeIndex();
+  themeIdx=themeLock;
   dailyTargetScore=(m==='daily')?dailyTarget(dailySeedStr):0;
   ensureTrack();
   state='ready';readyT=0.9;
@@ -360,11 +361,11 @@ function applyPower(type,headstart){
   if(type==='magnet')pow.magnet=9;
   else if(type==='shield')pow.shield=true;
   else if(type==='sneakers')pow.sneakers=11;
-  else if(type==='jetpack')pow.jetpack=4.2;
+  else if(type==='jetpack'){pow.jetpack=4.2;jetpackLandingPending=false;jetpackGrace=0;}
   if(!headstart){runPowers++;save.life.powers++;}
 }
 function hitObstacle(type,row,hitLane){
-  if(pow.jetpack>0||hitGrace>0)return false;
+  if(pow.jetpack>0||jetpackLandingPending||jetpackGrace>0||hitGrace>0)return false;
   if(pow.shield){
     pow.shield=false;sfx('shield');note(t('shieldSaved'));buzz(60);
     if(view){view.shake(.14,.25);view.burst(0x7dd3fc,16);}
@@ -483,7 +484,7 @@ function update(dt){
   }
   if(state!=='running')return;
   const wasChased=chaseTime>0;
-  chaseTime=Math.max(0,chaseTime-dt);stumbleT=Math.max(0,stumbleT-dt);hitGrace=Math.max(0,hitGrace-dt);
+  chaseTime=Math.max(0,chaseTime-dt);stumbleT=Math.max(0,stumbleT-dt);hitGrace=Math.max(0,hitGrace-dt);jetpackGrace=Math.max(0,jetpackGrace-dt);
   if(wasChased&&chaseTime===0)note(t('escapedChase'));
   const act=bufferTake(inputBuf,clockT,canExecute);
   if(act)execute(act);
@@ -500,12 +501,13 @@ function update(dt){
   if(pow.jetpack>0){
     pow.jetpack-=dt;jumpH+=(3.4-jumpH)*Math.min(1,dt*5);vy=0;
     trailT-=dt;if(trailT<=0){trailT=0.14;coinsArr.push({dist:playerDist+16,lane:lane,h:3.1,got:false,trail:true});}
-    if(pow.jetpack<=0)vy=0;
+    if(pow.jetpack<=0){pow.jetpack=0;vy=0;jetpackLandingPending=true;}
   }else if(jumpH>0||vy>0){
     const s={h:jumpH,vy:vy};
     const impact=stepJump(s,dt);
     jumpH=s.h;vy=s.vy;airTime+=dt;
     if(impact>0){
+      if(jetpackLandingPending){jetpackLandingPending=false;jetpackGrace=2.6;note(t('landingGrace'));}
       if(airTime>0.95){score+=40;floater('+40','#9be7ff');}
       airTime=0;sfx('land',impact>13?0.85:1.05);
       landSquash=1;camDip=Math.min(0.16,impact*0.012);
@@ -516,7 +518,7 @@ function update(dt){
   if(rolling>0)rolling-=dt;
   for(const k of ['magnet','sneakers'])if(pow[k]>0)pow[k]-=dt;
   ensureTrack();
-  const flying=pow.jetpack>0;
+  const flying=pow.jetpack>0||jetpackLandingPending||jetpackGrace>0;
   for(const c of coinsArr){
     if(c.got)continue;
     const rel=c.dist-playerDist;
@@ -1246,8 +1248,21 @@ class View3D{
 
 
 // ---------- Boot 3D view ----------
-try{view=new View3D($('game'));}
+try{view=new View3D($('game'));view.applyTheme(THEMES3[siteThemeIndex()]);}
 catch(e){document.getElementById('hudNote').textContent='WebGL is not available on this device.';}
+
+function syncPortalTheme(){
+  const next=siteThemeIndex();
+  themeLock=next;
+  if(themeIdx!==next){themeIdx=next;if(view)view.setTheme(next);}
+}
+window.addEventListener('storage',e=>{
+  if(e.key==='gpn-theme'){
+    document.documentElement.setAttribute('data-theme',e.newValue==='light'?'light':'dark');
+    syncPortalTheme();
+  }
+});
+new MutationObserver(syncPortalTheme).observe(document.documentElement,{attributes:true,attributeFilter:['data-theme']});
 
 // ---------- UI ----------
 const OVERLAYS=['startOverlay','missionsOverlay','charsOverlay','overOverlay','pauseOverlay','giftOverlay','chestOverlay'];
@@ -1265,6 +1280,8 @@ function updateHUD(){
   if(pow.shield)act.push('🛡');
   if(pow.sneakers>0)act.push('👟 '+Math.ceil(pow.sneakers));
   if(pow.jetpack>0)act.push('🚀 '+Math.ceil(pow.jetpack));
+  if(jetpackLandingPending)act.push('🛡');
+  else if(jetpackGrace>0)act.push('🛡 '+Math.ceil(jetpackGrace));
   if(mode==='daily'&&(state==='running'||state==='ready'))act.push('🎯 '+dailyTargetScore);
   if(chaseTime>0)act.unshift('🚨 '+Math.ceil(chaseTime)+'s');
   $('hudPow').textContent=act.join(' · ');
@@ -1391,16 +1408,11 @@ function setLang(l){
   document.documentElement.dir=l==='ar'?'rtl':'ltr';
   document.querySelectorAll('[data-i18n]').forEach(el=>{el.textContent=t(el.dataset.i18n);});
   $('backBtn').href=siteRoot+(l==='en'?'':l+'/');
-  $('langBtn').textContent=l==='ar'?'ع':l.toUpperCase();
-  refreshMenu();
+    refreshMenu();
   if(!$('missionsOverlay').classList.contains('hidden'))buildMissions();
   if(!$('charsOverlay').classList.contains('hidden'))buildChars();
   if(!$('giftOverlay').classList.contains('hidden'))buildGifts();
 }
-$('langBtn').onclick=()=>{
-  const order=['en','ar','fr'],next=order[(order.indexOf(lang)+1)%3];
-  location.href=siteRoot+(next==='en'?'':next+'/')+'games/subway-sprint/';
-};
 $('backBtn').addEventListener('click',e=>{
   if(document.fullscreenElement){
     e.preventDefault();

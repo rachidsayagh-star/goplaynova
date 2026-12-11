@@ -1,4 +1,5 @@
-// The officer shares Nova's animated civilian rig. The dog is animated independently.
+// Civilian police character uses the reliable runner skeleton with its own silhouette
+// and a textile uniform: the POLICE lettering is printed in the skin's UV atlas.
 class SubwayChase{
   constructor(scene,models){
     this.root=new THREE.Group();scene.add(this.root);this.root.visible=false;
@@ -6,27 +7,48 @@ class SubwayChase{
     this.phase=0;this.distance=1.6;this.wasActive=false;this.catchBlend=0;
     const loader=new THREE.GLTFLoader();
     loader.load(models+'nova.glb',gltf=>{
-      const model=gltf.scene;model.rotation.y=Math.PI;model.scale.setScalar(1.29);
-      const uniform=new THREE.TextureLoader().load(models+'officer-uniform.jpg');
+      const model=gltf.scene;model.rotation.y=Math.PI;model.scale.setScalar(1.32);
+      const uniform=new THREE.TextureLoader().load(models+'officer-uniform-v2.jpg');
       uniform.flipY=false;uniform.encoding=THREE.sRGBEncoding;
-      model.traverse(o=>{if(o.isSkinnedMesh){o.frustumCulled=false;o.material=o.material.clone();o.material.roughness=.94;o.material.metalness=0;o.material.map=uniform;o.material.needsUpdate=true;}});
+      model.traverse(o=>{
+        if(!o.isSkinnedMesh)return;
+        o.frustumCulled=false;o.material=o.material.clone();o.material.roughness=.96;
+        o.material.metalness=0;o.material.map=uniform;o.material.needsUpdate=true;
+        // Short hair, broader jacket and straighter trousers make a distinct officer.
+        o.geometry=o.geometry.clone();
+        const pos=o.geometry.attributes.position;
+        for(let i=0;i<pos.count;i++){
+          let x=pos.getX(i),y=pos.getY(i),z=pos.getZ(i);
+          if(y>1.39&&Math.abs(x)>.11){
+            const fade=THREE.MathUtils.clamp((y-1.39)/.075,0,1);
+            x=Math.sign(x)*(.11+(Math.abs(x)-.11)*(1-.78*fade));
+            y=1.39+(y-1.39)*(1-.42*fade);
+          }else if(y>1.02&&y<1.42&&Math.abs(x)>.14&&Math.abs(x)<.41){
+            x*=1.08;
+          }else if(y>.65&&y<.99){x*=.96;}
+          pos.setXYZ(i,x,y,z);
+        }
+        pos.needsUpdate=true;o.geometry.computeVertexNormals();o.geometry.computeBoundingSphere();
+      });
       this.officer.add(model);this.mixer=new THREE.AnimationMixer(model);
       this.run=this.mixer.clipAction(THREE.AnimationClip.findByName(gltf.animations,'Run'));
       this.idle=this.mixer.clipAction(THREE.AnimationClip.findByName(gltf.animations,'Idle'));
       this.run.play();this.idle.play();this.run.setEffectiveWeight(1);this.idle.setEffectiveWeight(0);
-      const canvas=document.createElement('canvas');canvas.width=192;canvas.height=56;
-      const ctx=canvas.getContext('2d');ctx.fillStyle='#122849';ctx.fillRect(0,0,192,56);
-      ctx.strokeStyle='#81b9e7';ctx.lineWidth=3;ctx.strokeRect(3,3,186,50);
-      ctx.fillStyle='#f5faff';ctx.font='bold 29px sans-serif';ctx.textAlign='center';ctx.fillText('POLICE',96,38);
-      const tex=new THREE.CanvasTexture(canvas);tex.encoding=THREE.sRGBEncoding;
-      const badge=new THREE.Mesh(new THREE.PlaneGeometry(.48,.15),new THREE.MeshBasicMaterial({map:tex,side:THREE.DoubleSide}));
-      badge.position.set(0,1.47,.29);this.officer.add(badge);
       const cap=new THREE.Group(),fabric=new THREE.MeshStandardMaterial({color:0x153759,roughness:.96});
-      const crown=new THREE.Mesh(new THREE.SphereGeometry(.155,12,8,0,Math.PI*2,0,Math.PI*.57),fabric);
-      crown.scale.set(1.18,.7,1);cap.add(crown);
-      const brim=new THREE.Mesh(new THREE.CylinderGeometry(.17,.18,.022,16,1,false,0,Math.PI),fabric);
-      brim.position.set(0,.005,-.11);cap.add(brim);
-      cap.position.set(0,2.16,0);this.officer.add(cap);
+      const crown=new THREE.Mesh(new THREE.SphereGeometry(.16,16,10,0,Math.PI*2,0,Math.PI*.58),fabric);
+      crown.scale.set(1.12,.8,1.08);cap.add(crown);
+      const brim=new THREE.Mesh(new THREE.CylinderGeometry(.17,.20,.024,20,1,false,0,Math.PI),fabric);
+      brim.position.set(0,-.015,.105);cap.add(brim);
+      const band=new THREE.Mesh(new THREE.CylinderGeometry(.177,.182,.036,20,1,false,0,Math.PI*2),
+        new THREE.MeshStandardMaterial({color:0x264e77,roughness:.93}));
+      band.position.y=-.025;cap.add(band);
+      const crest=new THREE.Mesh(new THREE.CircleGeometry(.035,12),
+        new THREE.MeshStandardMaterial({color:0xe0b957,metalness:.45,roughness:.45,side:THREE.DoubleSide}));
+      crest.position.set(0,.035,.162);cap.add(crest);
+      // Bone attachment makes the cap follow each step, turn and catch animation.
+      const head=model.getObjectByName('mixamorigHead');
+      if(head){cap.position.set(0,15,-1);cap.scale.setScalar(100);head.add(cap);}
+      else{cap.position.set(0,2.11,-.02);this.officer.add(cap);}
     },undefined,e=>console.warn('Officer model unavailable',e));
     loader.load(models+'police-dog.glb',gltf=>{
       const model=gltf.scene;model.rotation.y=Math.PI;model.scale.setScalar(.51);model.position.y=.84217*.51;
