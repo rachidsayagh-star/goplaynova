@@ -54,6 +54,18 @@ FLAGS = {
  "pt": '<svg class="flag" viewBox="0 0 24 16" aria-hidden="true"><rect width="9.6" height="16" fill="#046a38"/><rect x="9.6" width="14.4" height="16" fill="#da291c"/><circle cx="9.6" cy="8" r="3.4" fill="#ffe900" stroke="#000" stroke-width=".4"/><circle cx="9.6" cy="8" r="1.7" fill="#da291c"/></svg>',
 }
 TODAY = "2026-12-11"
+# Articles (owner order 2026-12-11): daily gaming articles A-to-Z.
+# Data lives in tools/articles_data.py; newest first.
+sys_path_added = False
+try:
+    from articles_data import ARTICLES
+except ImportError:
+    import sys as _sys
+    _sys.path.insert(0, os.path.join(ROOT, "tools"))
+    from articles_data import ARTICLES
+# Real view counter (Cloudflare Worker + KV, deployed 2026-12-11).
+# Counts are REAL only — never seeded. UI hides counts on fetch failure.
+VIEWS_API = "https://goplaynova-views.goplaynova.workers.dev"
 
 # ---------------------------------------------------------------- data ----
 # slug, title, categories, stars (editorial), is_new, genre tags per lang,
@@ -129,13 +141,18 @@ GAMES = [
      {"en": "Tap the capybara, build its city and earn melons even while away.",
       "ar": "انقر الكابيبارا وابنِ مدينتها واكسب البطيخ حتى أثناء غيابك.",
       "fr": "Touchez le capybara, bâtissez sa ville et gagnez même hors ligne."}),
+    ("word-quest", "Word Quest", ["word", "puzzle"], 5, True,
+     {"en": ["Word Connect", "Letter Wheel", "100 levels"], "ar": ["كلمات", "عجلة الحروف", "100 مستوى"], "fr": ["Mots", "Roue de lettres", "100 niveaux"]},
+     {"en": "Swipe the letter wheel, find every hidden word and clear 100 levels.",
+      "ar": "مرّر عجلة الحروف واعثر على كل الكلمات المخفية وأكمل 100 مستوى.",
+      "fr": "Glissez la roue de lettres, trouvez tous les mots cachés sur 100 niveaux."}),
 ]
 GAME = {g[0]: g for g in GAMES}
 SELECTION = ["jewel-quest", "subway-sprint", "bubble-pop-kingdom", "capybara-tycoon",
              "snake-arena", "knife-master", "fruit-merge", "mahjong-garden"]
 MOST_PLAYED = ["jewel-quest", "subway-sprint", "bubble-pop-kingdom", "mahjong-garden",
                "solitaire-royal", "snake-arena", "knife-master", "capybara-tycoon"]
-NEWEST = ["capybara-tycoon", "screw-sort-master", "snake-arena", "subway-sprint",
+NEWEST = ["word-quest", "capybara-tycoon", "screw-sort-master", "snake-arena",
           "knife-master", "traffic-racer", "fruit-merge", "block-nova"]
 
 # slug -> tint, icon svg path, names, short desc, long desc per lang
@@ -282,6 +299,41 @@ with open(os.path.join(ROOT, "tools/i18n/cats_new.json"), encoding="utf-8") as _
         CATS[_slug] = (_c["color"], "", _c["name"], _c["desc"])
 LEGAL_PAGES = ["privacy", "terms", "about", "contact", "cookies"]
 
+ARTICLES_UI = {
+ "en": dict(articles="Articles", discover_more="Discover More", views="views",
+   read_article="Read article", published="Published",
+   art_index_title="Gaming Articles — News, Guides & Industry | GoPlayNova",
+   art_index_desc="Daily gaming articles on GoPlayNova: free online games, new Android games, trending titles, PlayStation, Xbox, PC gaming, esports competitions, the gaming market and development tools.",
+   art_intro="Everything gaming, A to Z — published daily: free online games and new Android releases, trending titles, PlayStation, Xbox and PC gaming, global esports competitions, game companies, market budgets, profits and revenues, HTML5 technology and development tools.",
+   art_more_h="More articles", art_play_h="Play free now"),
+ "ar": dict(articles="المقالات", discover_more="اكتشف المزيد", views="مشاهدة",
+   read_article="اقرأ المقال", published="نُشر في",
+   art_index_title="مقالات الألعاب — أخبار وأدلة وصناعة الجيمينج | GoPlayNova",
+   art_index_desc="مقالات ألعاب يومية في GoPlayNova: ألعاب مجانية على الإنترنت وألعاب أندرويد جديدة وألعاب رائجة وبلايستيشن وإكس بوكس وألعاب الحاسوب ومنافسات الرياضات الإلكترونية وسوق الألعاب وأدوات التطوير.",
+   art_intro="كل ما يتعلق بعالم الألعاب من الألف إلى الياء — يُنشر يوميًا: ألعاب مجانية على الإنترنت وإصدارات أندرويد جديدة وألعاب رائجة وبلايستيشن وإكس بوكس وألعاب الحاسوب والمنافسات العالمية للرياضات الإلكترونية وشركات الألعاب وميزانيات السوق وأرباحه ومداخيله وتقنية HTML5 وأدوات التطوير.",
+   art_more_h="مقالات أخرى", art_play_h="العب مجانًا الآن"),
+ "fr": dict(articles="Articles", discover_more="Découvrir plus", views="vues",
+   read_article="Lire l'article", published="Publié le",
+   art_index_title="Articles jeux vidéo — actus, guides et industrie | GoPlayNova",
+   art_index_desc="Articles jeux vidéo quotidiens sur GoPlayNova : jeux gratuits en ligne, nouveaux jeux Android, titres tendance, PlayStation, Xbox, jeux PC, compétitions esport, marché du jeu et outils de développement.",
+   art_intro="Tout l'univers du jeu vidéo, de A à Z — publié chaque jour : jeux gratuits en ligne et nouveautés Android, titres tendance, PlayStation, Xbox et jeux PC, compétitions esport mondiales, entreprises du jeu, budgets, profits et revenus du marché, technologie HTML5 et outils de développement.",
+   art_more_h="Plus d'articles", art_play_h="Jouez gratuitement"),
+ "es": dict(articles="Artículos", discover_more="Descubrir más", views="visitas",
+   read_article="Leer artículo", published="Publicado el",
+   art_index_title="Artículos de videojuegos — noticias, guías e industria | GoPlayNova",
+   art_index_desc="Artículos diarios de videojuegos en GoPlayNova: juegos gratis online, nuevos juegos Android, títulos en tendencia, PlayStation, Xbox, juegos de PC, competiciones de esports, el mercado del videojuego y herramientas de desarrollo.",
+   art_intro="Todo sobre videojuegos, de la A a la Z — publicado a diario: juegos gratis online y novedades de Android, títulos en tendencia, PlayStation, Xbox y juegos de PC, competiciones mundiales de esports, empresas de videojuegos, presupuestos, beneficios e ingresos del mercado, tecnología HTML5 y herramientas de desarrollo.",
+   art_more_h="Más artículos", art_play_h="Juega gratis ahora"),
+ "pt": dict(articles="Artigos", discover_more="Descobrir mais", views="visualizações",
+   read_article="Ler artigo", published="Publicado em",
+   art_index_title="Artigos de games — notícias, guias e indústria | GoPlayNova",
+   art_index_desc="Artigos diários de games no GoPlayNova: jogos grátis online, novos jogos Android, títulos em alta, PlayStation, Xbox, jogos de PC, competições de esports, o mercado de games e ferramentas de desenvolvimento.",
+   art_intro="Tudo sobre games, de A a Z — publicado diariamente: jogos grátis online e novidades de Android, títulos em alta, PlayStation, Xbox e jogos de PC, competições mundiais de esports, empresas de games, orçamentos, lucros e receitas do mercado, tecnologia HTML5 e ferramentas de desenvolvimento.",
+   art_more_h="Mais artigos", art_play_h="Jogue grátis agora"),
+}
+for _l in LANGS:
+    UI[_l].update(ARTICLES_UI[_l])
+
 # ------------------------------------------------------------- helpers ----
 def esc(s):
     return html.escape(s, quote=True)
@@ -349,7 +401,8 @@ def icon(slug, color):
 # non-category drawer/section entries, same style as category icons, on R2.
 SECTION_ICONS = {"new_games": ("icon-new-games", "#ffd94d"),
                  "most_played": ("icon-most-played", "#fb7185"),
-                 "all_games": ("icon-all-games", "#22d3ee")}
+                 "all_games": ("icon-all-games", "#22d3ee"),
+                 "articles": ("icon-articles", "#a78bfa")}
 def section_icon(key):
     f, color = SECTION_ICONS[key]
     return ('<span class="cat-ico" style="--ico:%s"><img src="%s/assets/images/ui/%s.png" '
@@ -358,6 +411,50 @@ def section_icon_img(key, cls="sec-ico"):
     f, _ = SECTION_ICONS[key]
     return ('<img class="%s" src="%s/assets/images/ui/%s.png" alt="" '
             'width="96" height="96" loading="lazy">') % (cls, MEDIA_BASE, f)
+
+def articles_dir(lang):
+    return home_dir(lang) + "articles/"
+
+def article_dir(lang, slug):
+    return articles_dir(lang) + slug + "/"
+
+def article_hero(art):
+    return MEDIA_BASE + "/assets/images/articles/" + art["hero"]
+
+def views_html(slug, lang):
+    """Real view count placeholder; filled by views JS, hidden on failure.
+    Never seeded with a fake number."""
+    return ('<span class="views" data-views="%s" hidden>'
+            '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5c5 0 9.3 3 11 7-1.7 4-6 7-11 7S2.7 16 1 12c1.7-4 6-7 11-7zm0 2C8.2 7 4.8 9 3.2 12 4.8 15 8.2 17 12 17s7.2-2 8.8-5C19.2 9 15.8 7 12 7zm0 1.5a3.5 3.5 0 1 1 0 7 3.5 3.5 0 0 1 0-7z" fill="currentColor"/></svg>'
+            '<b class="views-n"></b><span>%s</span></span>') % (slug, esc(UI[lang]["views"]))
+
+def article_card(art, lang, from_dir):
+    """BIG article card (owner spec): near hero-card size, much bigger than
+    game cards; hero image prominent, title + excerpt + date + views."""
+    t = art["i18n"][lang]
+    href = rel(from_dir, article_dir(lang, art["slug"]))
+    return (
+        '<article class="art-card">'
+        '<a class="art-thumb" href="%s"><img src="%s" alt="%s" width="1280" height="720" loading="lazy"></a>'
+        '<div class="art-body"><time datetime="%s">%s</time>'
+        '<h3><a href="%s">%s</a></h3><p>%s</p>'
+        '<div class="art-meta">%s<a class="art-read" href="%s">%s</a></div>'
+        '</div></article>'
+    ) % (href, article_hero(art), esc(t["title"]), art["date"], art["date"],
+         href, esc(t["title"]), esc(t["excerpt"]),
+         views_html(art["slug"], lang), href, esc(UI[lang]["read_article"]))
+
+def views_script():
+    return """<script>(function(){var els=document.querySelectorAll('[data-views]');if(!els.length)return;
+var slugs=[];els.forEach(function(e){if(slugs.indexOf(e.dataset.views)<0)slugs.push(e.dataset.views);});
+function fmt(n){try{return new Intl.NumberFormat(document.documentElement.lang).format(n);}catch(e){return String(n);}}
+function show(map){els.forEach(function(e){var n=map[e.dataset.views];if(typeof n==='number'){e.querySelector('.views-n').textContent=fmt(n);e.hidden=false;}});}
+fetch('%s/counts?slugs='+encodeURIComponent(slugs.join(','))).then(function(r){if(!r.ok)throw 0;return r.json();}).then(show).catch(function(){});
+var hit=document.body&&document.body.dataset.hitArticle;
+if(hit){try{if(!sessionStorage.getItem('gpn-view-'+hit)){sessionStorage.setItem('gpn-view-'+hit,'1');
+fetch('%s/hit',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({slug:hit})})
+.then(function(r){return r.json();}).then(function(d){var m={};m[d.slug]=d.views;show(m);}).catch(function(){});}}catch(e){}}
+})();</script>""" % (VIEWS_API, VIEWS_API)
 
 def search_index(lang, from_dir):
     entries = []
@@ -421,6 +518,7 @@ def chrome(lang, from_dir, equiv):
     <a class="drawer-link" href="{home}#new-games">{section_icon('new_games')}<span>{esc(ui['new_games'])}</span></a>
     <a class="drawer-link" href="{home}#most-played">{section_icon('most_played')}<span>{esc(ui['most_played'])}</span></a>
     <a class="drawer-link" href="{home}#all-games">{section_icon('all_games')}<span>{esc(ui['all_games'])}</span><span class="count">{len(GAMES)}</span></a>
+    <a class="drawer-link" href="{rel(from_dir, articles_dir(lang))}">{section_icon('articles')}<span>{esc(ui['articles'])}</span><span class="count">{len(ARTICLES)}</span></a>
     <h4>{esc(ui['categories'])}</h4>
     {drawer_cats}
     <h4>{esc(ui['legal'])}</h4>
@@ -460,7 +558,8 @@ def social_card(lang):
 def footer(lang, from_dir, social=True):
     ui = UI[lang]
     home = rel(from_dir, home_dir(lang))
-    cat_links = [(ui['most_played'], home + "#most-played"), (ui['all_games'], home + "#all-games")] + \
+    cat_links = [(ui['most_played'], home + "#most-played"), (ui['all_games'], home + "#all-games"),
+                 (ui['articles'], rel(from_dir, articles_dir(lang)))] + \
         [(CATS[c][2][lang], rel(from_dir, cat_dir(lang, c))) for c in CAT_ORDER]
     cat_links.sort(key=lambda x: -len(x[0]))
     cats = "".join('<li><a href="%s">%s</a></li>' % (href, esc(label)) for label, href in cat_links)
@@ -595,6 +694,10 @@ def build_home(lang):
     {section_head(ui['most_played'], icon_key='most_played')}
     {scroll_row(pop_row, lang)}
   </section>
+  <section class="section" id="articles">
+    {section_head(ui['articles'], icon_key='articles')}
+    {scroll_row(''.join(article_card(a, lang, from_dir) for a in ARTICLES[:10]) + '<a class="art-more" href="' + rel(from_dir, articles_dir(lang)) + '">' + section_icon_img('articles', 'art-more-ico') + '<span>' + esc(ui['discover_more']) + '</span></a>', lang)}
+  </section>
   <section class="section" id="all-games">
     {section_head(ui['all_games'], '<span class="game-count">' + count_label(lang, len(GAMES)) + '</span>', icon_key='all_games')}
     <div class="grid">{all_grid}</div>
@@ -609,6 +712,7 @@ def build_home(lang):
 </main>
 {footer(lang, from_dir)}
 {scripts(from_dir)}
+{views_script()}
 </body>
 </html>
 """
@@ -658,7 +762,7 @@ def build_category(lang, cat):
 <link rel="icon" href="{rel(from_dir, 'assets/images/ui/favicon.png')}">
 <link rel="apple-touch-icon" href="{rel(from_dir, 'assets/images/ui/apple-touch-icon.png')}">
 <script>(function(){{try{{if(localStorage.getItem('gpn-theme')==='light')document.documentElement.setAttribute('data-theme','light');}}catch(e){{}}}})();</script>
-<link rel="stylesheet" href="{rel(from_dir, 'assets/css/style.css')}?v=9">
+<link rel="stylesheet" href="{rel(from_dir, 'assets/css/style.css')}?v=10">
 <script type="application/ld+json">{ld}</script>
 <link rel="manifest" href="{rel(from_dir, 'manifest.json')}">
 <meta name="theme-color" content="#0b1026">
@@ -746,7 +850,7 @@ def refresh_hreflang(s, equiv):
         if 'hreflang="x-default"' not in s else s
 
 def version_css(s):
-    return re.sub(r'(assets/css/style.css)(\?v=\d+)?"', r'\1?v=9"', s)
+    return re.sub(r'(assets/css/style.css)(\?v=\d+)?"', r'\1?v=10"', s)
 
 
 def patch_game_page(lang, slug):
@@ -792,6 +896,136 @@ def patch_legal(lang, page):
                       % (rel(from_dir, "assets/js/portal.js") + "?v=3"), 1)
     write(path, s)
 
+def article_head(lang, from_dir, equiv, title, desc, og_img, ld, og_type="website"):
+    ui = UI[lang]
+    url = "%s/%s" % (BASE, from_dir)
+    return f"""<!DOCTYPE html>
+<html lang="{lang}"{' dir="rtl"' if ui['dir'] == 'rtl' else ''}>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>{esc(title)}</title>
+<meta name="description" content="{esc(desc)}">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="{url}">
+{hreflang_block(equiv)}<meta property="og:type" content="{og_type}">
+<meta property="og:site_name" content="GoPlayNova">
+<meta property="og:title" content="{esc(title)}">
+<meta property="og:description" content="{esc(desc)}">
+<meta property="og:url" content="{url}">
+<meta property="og:image" content="{og_img}">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="{esc(title)}">
+<meta name="twitter:description" content="{esc(desc)}">
+<meta name="twitter:image" content="{og_img}">
+<link rel="icon" href="{rel(from_dir, 'assets/images/ui/favicon.png')}">
+<link rel="apple-touch-icon" href="{rel(from_dir, 'assets/images/ui/apple-touch-icon.png')}">
+<script>(function(){{try{{if(localStorage.getItem('gpn-theme')==='light')document.documentElement.setAttribute('data-theme','light');}}catch(e){{}}}})();</script>
+<link rel="stylesheet" href="{rel(from_dir, 'assets/css/style.css')}?v=10">
+<script type="application/ld+json">{ld}</script>
+<link rel="manifest" href="{rel(from_dir, 'manifest.json')}">
+<meta name="theme-color" content="#0b1026">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+</head>"""
+
+def build_articles_index(lang):
+    ui = UI[lang]
+    from_dir = articles_dir(lang)
+    equiv = {l: articles_dir(l) for l in LANGS}
+    items = [{"@type": "ListItem", "position": i + 1,
+              "url": "%s/%s" % (BASE, article_dir(lang, a["slug"])),
+              "name": a["i18n"][lang]["title"]} for i, a in enumerate(ARTICLES)]
+    ld = json.dumps({"@context": "https://schema.org", "@type": "CollectionPage",
+                     "name": ui["art_index_title"], "description": ui["art_index_desc"],
+                     "url": "%s/%s" % (BASE, from_dir), "inLanguage": lang,
+                     "mainEntity": {"@type": "ItemList", "itemListElement": items}},
+                    ensure_ascii=False)
+    head = article_head(lang, from_dir, equiv, ui["art_index_title"],
+                        ui["art_index_desc"], article_hero(ARTICLES[0]), ld)
+    cards = "".join(article_card(a, lang, from_dir) for a in ARTICLES)
+    body = f"""<body>
+{chrome(lang, from_dir, equiv)}
+<main class="wrap">
+  <section class="cat-hero" style="--tint:#a78bfa">
+    {section_icon('articles')}
+    <div class="title-row"><span class="orn" aria-hidden="true"></span><h1>{esc(ui['articles'])}</h1><span class="orn" aria-hidden="true"></span></div>
+    <p class="cat-hero-desc">{esc(ui['art_intro'])}</p>
+  </section>
+  <section class="section"><div class="art-grid">{cards}</div></section>
+</main>
+{footer(lang, from_dir)}
+{scripts(from_dir)}
+{views_script()}
+</body>
+</html>
+"""
+    write(from_dir + "index.html", head + "\n" + body)
+
+def render_article_body(art, lang, from_dir):
+    out = []
+    for kind, text in art["i18n"][lang]["body"]:
+        t = esc(text)
+        t = re.sub(r"\{game:([a-z0-9-]+)\|([^}]+)\}",
+                   lambda m: '<a href="%s">%s</a>' % (rel(from_dir, game_dir(lang, m.group(1))), m.group(2)), t)
+        t = re.sub(r"\{cat:([a-z0-9-]+)\|([^}]+)\}",
+                   lambda m: '<a href="%s">%s</a>' % (rel(from_dir, cat_dir(lang, m.group(1))), m.group(2)), t)
+        t = re.sub(r"\{articles\|([^}]+)\}",
+                   lambda m: '<a href="%s">%s</a>' % (rel(from_dir, articles_dir(lang)), m.group(1)), t)
+        out.append("<h2>%s</h2>" % t if kind == "h2" else "<p>%s</p>" % t)
+    return "\n".join(out)
+
+def build_article(lang, art):
+    ui = UI[lang]
+    t = art["i18n"][lang]
+    from_dir = article_dir(lang, art["slug"])
+    equiv = {l: article_dir(l, art["slug"]) for l in LANGS}
+    url = "%s/%s" % (BASE, from_dir)
+    ld = json.dumps({"@context": "https://schema.org", "@type": "Article",
+                     "headline": t["title"], "description": t["seo_desc"],
+                     "image": article_hero(art), "url": url, "inLanguage": lang,
+                     "datePublished": art["date"], "dateModified": art["date"],
+                     "author": {"@type": "Organization", "name": "GoPlayNova"},
+                     "publisher": {"@type": "Organization", "name": "GoPlayNova",
+                                   "url": BASE + "/"}},
+                    ensure_ascii=False)
+    head = article_head(lang, from_dir, equiv, t["seo_title"], t["seo_desc"],
+                        article_hero(art), ld, og_type="article")
+    others = [a for a in ARTICLES if a["slug"] != art["slug"]][:4]
+    more = "".join(article_card(a, lang, from_dir) for a in others)
+    play = "".join(card(GAME[slug], lang, from_dir) for slug in art.get("related", [])
+                   if slug in GAME)
+    body = f"""<body data-hit-article="{art['slug']}">
+{chrome(lang, from_dir, equiv)}
+<main class="wrap">
+  <article class="art-page">
+    <img class="art-hero" src="{article_hero(art)}" alt="{esc(t['title'])}" width="1280" height="720" fetchpriority="high">
+    <div class="art-page-head">
+      <h1>{esc(t['title'])}</h1>
+      <div class="art-meta"><span>{esc(ui['published'])} <time datetime="{art['date']}">{art['date']}</time></span>{views_html(art['slug'], lang)}</div>
+      <p class="art-lead">{esc(t['excerpt'])}</p>
+    </div>
+    <div class="art-content">
+{render_article_body(art, lang, from_dir)}
+    </div>
+  </article>
+  <section class="section">
+    {section_head(ui['art_play_h'])}
+    {scroll_row(play, lang)}
+  </section>
+  <section class="section">
+    {section_head(ui['art_more_h'], icon_key='articles')}
+    <div class="art-grid">{more}</div>
+  </section>
+</main>
+{footer(lang, from_dir)}
+{scripts(from_dir)}
+{views_script()}
+</body>
+</html>
+"""
+    write(from_dir + "index.html", head + "\n" + body)
+
 def build_sitemap():
     groups = []
     groups.append(({l: home_dir(l) for l in LANGS}, "1.0"))
@@ -800,6 +1034,9 @@ def build_sitemap():
     for g in GAMES:
         gl = ["en", "ar", "fr"] if g[0] in LOCAL_MEDIA_GAMES else LANGS
         groups.append(({l: game_dir(l, g[0]) for l in gl}, "0.9"))
+    groups.append(({l: articles_dir(l) for l in LANGS}, "0.8"))
+    for a in ARTICLES:
+        groups.append(({l: article_dir(l, a["slug"]) for l in LANGS}, "0.7"))
     for p in LEGAL_PAGES:
         groups.append(({l: legal_path(l, p) for l in LANGS}, "0.4"))
     out = ['<?xml version="1.0" encoding="UTF-8"?>',
@@ -828,6 +1065,9 @@ def main():
             build_category(lang, cat)
         for page in LEGAL_PAGES:
             patch_legal(lang, page)
+        build_articles_index(lang)
+        for a in ARTICLES:
+            build_article(lang, a)
         for g in GAMES:
             if g[0] in LOCAL_MEDIA_GAMES:
                 continue  # Subway Sprint: untouched until last (owner order)

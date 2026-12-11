@@ -1,481 +1,499 @@
 {
-  "cats": {
-    "arcade": {
-      "desc": {
-        "es": "Acción arcade rápida y divertida: runners, serpientes, cuchillos y clickers.",
-        "pt": "Ação arcade rápida e divertida — runners, cobras, facas e clickers."
-      },
-      "name": {
-        "es": "Arcade",
-        "pt": "Arcade"
-      }
-    },
-    "cards": {
-      "desc": {
-        "es": "Juegos de cartas clásicos en tu navegador: solitario y más, gratis para siempre.",
-        "pt": "Jogos de cartas clássicos no seu navegador — paciência e muito mais, grátis para sempre."
-      },
-      "name": {
-        "es": "Cartas",
-        "pt": "Cartas"
-      }
-    },
-    "mahjong": {
-      "desc": {
-        "es": "Relajantes juegos de fichas de mahjong: une las fichas iguales y despeja el jardín.",
-        "pt": "Relaxantes jogos de peças de mahjong — ligue as peças iguais e limpe o jardim."
-      },
-      "name": {
-        "es": "Mahjong",
-        "pt": "Mahjong"
-      }
-    },
-    "match-3": {
-      "desc": {
-        "es": "Intercambia, combina y haz estallar gemas brillantes en coloridos niveles match-3.",
-        "pt": "Troque, combine e exploda gemas brilhantes em fases coloridas de match-3."
-      },
-      "name": {
-        "es": "Match-3",
-        "pt": "Match-3"
-      }
-    },
-    "puzzle": {
-      "desc": {
-        "es": "Rompecabezas para ejercitar la mente para todos los gustos: combina, ordena, fusiona y resuelve.",
-        "pt": "Quebra-cabeças para exercitar a mente para todos os gostos — combine, organize, mescle e resolva."
-      },
-      "name": {
-        "es": "Rompecabezas",
-        "pt": "Quebra-cabeça"
-      }
-    },
-    "racing": {
-      "desc": {
-        "es": "La emoción de las carreras en la autopista: esquiva el tráfico, activa el nitro y desbloquea autos deportivos.",
-        "pt": "A emoção das corridas na estrada — desvie do trânsito, acione o nitro e desbloqueie carros esportivos."
-      },
-      "name": {
-        "es": "Carreras",
-        "pt": "Corrida"
-      }
-    }
+ "cats": {
+  "arcade": {
+   "desc": {
+    "es": "Acción arcade rápida y divertida: runners, serpientes, cuchillos y clickers.",
+    "pt": "Ação arcade rápida e divertida — runners, cobras, facas e clickers."
+   },
+   "name": {
+    "es": "Arcade",
+    "pt": "Arcade"
+   }
   },
-  "games": {
-    "block-nova": {
-      "desc": {
-        "es": "Arrastra bloques de gemas al tablero 10×10 y limpia filas, columnas y cuadrados.",
-        "pt": "Arraste blocos de gemas para o tabuleiro 10×10 e limpe linhas, colunas e quadrados."
-      },
-      "tags": {
-        "es": [
-          "Bloques",
-          "10×10",
-          "Sin fin"
-        ],
-        "pt": [
-          "Blocos",
-          "10×10",
-          "Infinito"
-        ]
-      }
-    },
-    "bubble-pop-kingdom": {
-      "desc": {
-        "es": "Apunta, dispara y revienta las burbujas iguales en 120 niveles llenos de color.",
-        "pt": "Mire, atire e estoure as bolhas iguais em 120 fases cheias de cor."
-      },
-      "tags": {
-        "es": [
-          "Lanzaburbujas",
-          "120 niveles"
-        ],
-        "pt": [
-          "Estoura-bolhas",
-          "120 fases"
-        ]
-      }
-    },
-    "capybara-tycoon": {
-      "desc": {
-        "es": "Toca la capibara, construye su ciudad y gana melones incluso cuando no estás.",
-        "pt": "Toque na capivara, construa a cidade dela e ganhe melões mesmo quando estiver fora."
-      },
-      "tags": {
-        "es": [
-          "Clicker idle",
-          "Tycoon",
-          "Ganancias sin conexión"
-        ],
-        "pt": [
-          "Clicker idle",
-          "Tycoon",
-          "Ganhos offline"
-        ]
-      }
-    },
-    "fruit-merge": {
-      "desc": {
-        "es": "Deja caer frutas, fusiona las parejas y crea la sandía gigante.",
-        "pt": "Solte as frutas, mescle os pares e crie a melancia gigante."
-      },
-      "tags": {
-        "es": [
-          "Fusionar",
-          "Sandía",
-          "Sin fin"
-        ],
-        "pt": [
-          "Mesclar",
-          "Melancia",
-          "Infinito"
-        ]
-      }
-    },
-    "fruit-sort": {
-      "desc": {
-        "es": "Vierte las frutas entre los tubos hasta que cada tubo tenga un solo tipo: 100 niveles.",
-        "pt": "Despeje as frutas entre os tubos até cada tubo ter um só tipo — 100 fases."
-      },
-      "tags": {
-        "es": [
-          "Ordenar",
-          "Tubos",
-          "100 niveles"
-        ],
-        "pt": [
-          "Organizar",
-          "Tubos",
-          "100 fases"
-        ]
-      }
-    },
-    "jewel-quest": {
-      "desc": {
-        "es": "Intercambia gemas brillantes y crea bombas de colores en 100 niveles del templo.",
-        "pt": "Troque gemas brilhantes e crie bombas de cores em 100 fases do templo."
-      },
-      "tags": {
-        "es": [
-          "Match-3",
-          "Joyas",
-          "100 niveles"
-        ],
-        "pt": [
-          "Match-3",
-          "Joias",
-          "100 fases"
-        ]
-      }
-    },
-    "knife-master": {
-      "desc": {
-        "es": "Calcula tus lanzamientos al tronco giratorio: 75 etapas con objetivos jefe.",
-        "pt": "Acerte o momento dos arremessos no tronco giratório — 75 fases com chefões."
-      },
-      "tags": {
-        "es": [
-          "Lanzamiento de cuchillos",
-          "Precisión",
-          "75 etapas"
-        ],
-        "pt": [
-          "Arremesso de facas",
-          "Precisão",
-          "75 fases"
-        ]
-      }
-    },
-    "mahjong-garden": {
-      "desc": {
-        "es": "Une las fichas iguales con dos giros o menos en 90 niveles del jardín.",
-        "pt": "Ligue as peças iguais com no máximo duas curvas em 90 fases do jardim."
-      },
-      "tags": {
-        "es": [
-          "Mahjong Connect",
-          "Fichas",
-          "90 niveles"
-        ],
-        "pt": [
-          "Mahjong Connect",
-          "Peças",
-          "90 fases"
-        ]
-      }
-    },
-    "santa-gift-rescue": {
-      "desc": {
-        "es": "Quita los pasadores dorados en el orden correcto para dejar caer los regalos a Papá Noel.",
-        "pt": "Tire os pinos dourados na ordem certa para derrubar os presentes para o Papai Noel."
-      },
-      "tags": {
-        "es": [
-          "Quita los pasadores",
-          "Navidad",
-          "60 niveles"
-        ],
-        "pt": [
-          "Tire os pinos",
-          "Natal",
-          "60 fases"
-        ]
-      }
-    },
-    "screw-sort-master": {
-      "desc": {
-        "es": "Desatornilla los tornillos de colores en las cajas de herramientas de su color en 100 niveles.",
-        "pt": "Desparafuse os parafusos coloridos nas caixas de ferramentas da mesma cor em 100 fases."
-      },
-      "tags": {
-        "es": [
-          "Ordena tornillos",
-          "Tuercas",
-          "100 niveles"
-        ],
-        "pt": [
-          "Organize parafusos",
-          "Porcas",
-          "100 fases"
-        ]
-      }
-    },
-    "snake-arena": {
-      "desc": {
-        "es": "Come orbes brillantes, crece sin parar y atrapa a las serpientes rivales en la arena.",
-        "pt": "Coma orbes brilhantes, cresça muito e prenda as cobras rivais na arena."
-      },
-      "tags": {
-        "es": [
-          "Serpiente .io",
-          "Arena",
-          "Bots"
-        ],
-        "pt": [
-          "Cobra .io",
-          "Arena",
-          "Bots"
-        ]
-      }
-    },
-    "solitaire-royal": {
-      "desc": {
-        "es": "El clásico solitario Klondike con arte real, desafío diario y pistas.",
-        "pt": "A clássica paciência Klondike com arte real, desafio diário e dicas."
-      },
-      "tags": {
-        "es": [
-          "Solitario",
-          "Klondike",
-          "Desafío diario"
-        ],
-        "pt": [
-          "Paciência",
-          "Klondike",
-          "Desafio diário"
-        ]
-      }
-    },
-    "subway-sprint": {
-      "desc": {
-        "es": "Esquiva trenes, salta barreras y recoge monedas en 3D en tiempo real.",
-        "pt": "Desvie dos trens, pule barreiras e pegue moedas em 3D em tempo real."
-      },
-      "tags": {
-        "es": [
-          "Runner",
-          "3D",
-          "Trenes"
-        ],
-        "pt": [
-          "Runner",
-          "3D",
-          "Trens"
-        ]
-      }
-    },
-    "traffic-racer": {
-      "desc": {
-        "es": "Esquiva el tráfico de la autopista, activa el nitro y desbloquea 6 autos deportivos.",
-        "pt": "Desvie do trânsito na estrada, acione o nitro e desbloqueie 6 carros esportivos."
-      },
-      "tags": {
-        "es": [
-          "Carreras",
-          "Conducción",
-          "Nitro"
-        ],
-        "pt": [
-          "Corrida",
-          "Direção",
-          "Nitro"
-        ]
-      }
-    }
+  "cards": {
+   "desc": {
+    "es": "Juegos de cartas clásicos en tu navegador: solitario y más, gratis para siempre.",
+    "pt": "Jogos de cartas clássicos no seu navegador — paciência e muito mais, grátis para sempre."
+   },
+   "name": {
+    "es": "Cartas",
+    "pt": "Cartas"
+   }
   },
-  "lang_names": {
-    "ar": {
-      "ar": "العربية",
-      "en": "الإنجليزية",
-      "es": "الإسبانية",
-      "fr": "الفرنسية",
-      "pt": "البرتغالية"
-    },
-    "en": {
-      "ar": "Arabic",
-      "en": "English",
-      "es": "Spanish",
-      "fr": "French",
-      "pt": "Portuguese"
-    },
-    "es": {
-      "ar": "Árabe",
-      "en": "Inglés",
-      "es": "Español",
-      "fr": "Francés",
-      "pt": "Portugués"
-    },
-    "fr": {
-      "ar": "Arabe",
-      "en": "Anglais",
-      "es": "Espagnol",
-      "fr": "Français",
-      "pt": "Portugais"
-    },
-    "pt": {
-      "ar": "Árabe",
-      "en": "Inglês",
-      "es": "Espanhol",
-      "fr": "Francês",
-      "pt": "Português"
-    }
+  "mahjong": {
+   "desc": {
+    "es": "Relajantes juegos de fichas de mahjong: une las fichas iguales y despeja el jardín.",
+    "pt": "Relaxantes jogos de peças de mahjong — ligue as peças iguais e limpe o jardim."
+   },
+   "name": {
+    "es": "Mahjong",
+    "pt": "Mahjong"
+   }
   },
-  "ui": {
-    "es": {
-      "about": "Sobre nosotros",
-      "all_games": "Todos los juegos",
-      "cat_desc": "Juega a juegos de {cat} gratis online en GoPlayNova — juegos en línea gratis, sin descargar y sin registrarte. {desc} Juega al instante en el móvil, la tableta y la computadora.",
-      "cat_title": "Juegos de {cat} gratis online | GoPlayNova",
-      "categories": "Categorías",
-      "close": "Cerrar",
-      "contact": "Contacto",
-      "cookies": "Política de cookies",
-      "details": "Detalles del juego",
-      "dir": "ltr",
-      "faq_a2": "Sí: todos los juegos de GoPlayNova son 100% gratis para jugar en tu navegador.",
-      "faq_a3": "Sí. Todos nuestros juegos están pensados primero para el teléfono y también funcionan de maravilla en tableta y computadora.",
-      "faq_a4": "Sin descargar y sin registrarte. Pulsa Jugar y el juego empieza al instante; tu progreso se guarda en tu navegador.",
-      "faq_h": "Sobre los juegos de {cat}",
-      "faq_q1": "¿Qué son los juegos de {cat}?",
-      "faq_q2": "¿Estos juegos son realmente gratis?",
-      "faq_q3": "¿Puedo jugar en mi teléfono?",
-      "faq_q4": "¿Necesito descargar algo o registrarme?",
-      "featured": "Juego destacado",
-      "follow_us": "Síguenos",
-      "footer_about": "Juegos gratis online en tu navegador — sin descargar y sin registrarte. Juega en el móvil y en la computadora, en inglés, árabe, francés, español y portugués.",
-      "free_badge": "100% gratis · Sin descargar · Sin registrarte",
-      "ga2": "Sí: {title} está diseñado para el teléfono, con controles táctiles y modo de pantalla completa, y también funciona en tableta y computadora.",
-      "ga3": "Sí, {title} es completamente gratis: sin descargar, sin registrarte y sin cuenta. Tu progreso se guarda en tu navegador.",
-      "ga4": "Sí. Pulsa Jugar y el juego se abre en pantalla completa para una experiencia como la de una app; usa el botón de volver del juego para regresar aquí.",
-      "game_word": "juego",
-      "games_word": "juegos",
-      "gq1": "¿Qué es {title}?",
-      "gq2": "¿Puedo jugar a {title} en el móvil?",
-      "gq3": "¿{title} es gratis?",
-      "gq4": "¿Puedo jugar a {title} en pantalla completa?",
-      "lang_aria": "Idioma",
-      "lang_label": "🌐 ES",
-      "languages": "Idiomas",
-      "legal": "Legal",
-      "menu": "Menú",
-      "most_played": "Los más jugados",
-      "new_games": "Juegos nuevos",
-      "new_ribbon": "NUEVO",
-      "no_results": "No se encontraron juegos",
-      "play": "Jugar",
-      "play_now": "Jugar ahora",
-      "plus": "MÁS",
-      "popular": "Populares",
-      "privacy": "Política de privacidad",
-      "read_less": "Leer menos",
-      "read_more": "Leer más",
-      "related": "Relacionados",
-      "results_for": "Resultados",
-      "rights": "© 2026 GoPlayNova. Todos los derechos reservados.",
-      "scroll_more": "Ver más juegos",
-      "search_label": "Buscar juegos",
-      "search_ph": "Buscar juegos…",
-      "selection": "Nuestra selección",
-      "seo_h1": "Juegos gratis online — Juega sin descargar",
-      "seo_p1": "GoPlayNova es un portal de juegos gratis online donde puedes jugar a divertidos juegos HTML5 en el navegador al instante — sin descargar, sin instalar y sin registrarte. Cada juego funciona directamente en tu navegador, para que puedas empezar a jugar en segundos en tu teléfono, tableta o computadora, en casa o donde estés.",
-      "seo_p2": "Nuestra biblioteca crece semana a semana: Jewel Quest, una aventura match-3 con 100 niveles; Bubble Pop Kingdom, un juego de disparar burbujas con 120 niveles; Mahjong Garden, con 90 niveles; Solitaire Royal, con un desafío diario; Santa Gift Rescue, Fruit Sort, Block Nova, Fruit Merge, Traffic Racer, Knife Master, el runner 3D sin fin Subway Sprint, Snake Arena, Screw Sort Master y el clicker idle Capybara Tycoon. Nos centramos en las categorías que más gustan a los jugadores — rompecabezas, match-3, mahjong, cartas, carreras y arcade — y todos los juegos en línea son gratis, con tu progreso guardado en tu propio navegador.",
-      "seo_p3": "GoPlayNova está disponible en inglés, árabe, francés, español y portugués. Elige un juego, pulsa Jugar y diviértete: así de fácil.",
-      "tagline": "Juegos gratis online — sin descargar, sin registrarte.",
-      "tags": "Etiquetas",
-      "terms": "Términos del servicio"
-    },
-    "pt": {
-      "about": "Sobre nós",
-      "all_games": "Todos os jogos",
-      "cat_desc": "Jogue jogos de {cat} grátis online no GoPlayNova — jogos online grátis, sem baixar e sem cadastro. {desc} Jogue na hora no celular, tablet e computador.",
-      "cat_title": "Jogos de {cat} grátis online | GoPlayNova",
-      "categories": "Categorias",
-      "close": "Fechar",
-      "contact": "Contato",
-      "cookies": "Política de Cookies",
-      "details": "Detalhes do jogo",
-      "dir": "ltr",
-      "faq_a2": "Sim — todos os jogos do GoPlayNova são 100% grátis para jogar no seu navegador.",
-      "faq_a3": "Sim. Todos os nossos jogos são feitos primeiro para o celular e também rodam muito bem no tablet e no computador.",
-      "faq_a4": "Sem baixar e sem cadastro. Aperte Jogar e o jogo começa na hora; seu progresso fica salvo no seu navegador.",
-      "faq_h": "Sobre os jogos de {cat}",
-      "faq_q1": "O que são jogos de {cat}?",
-      "faq_q2": "Esses jogos são realmente grátis?",
-      "faq_q3": "Posso jogar no meu celular?",
-      "faq_q4": "Preciso baixar ou me cadastrar?",
-      "featured": "Jogo em destaque",
-      "follow_us": "Siga-nos",
-      "footer_about": "Jogos grátis online no seu navegador — sem baixar e sem cadastro. Jogue no celular e no computador, em inglês, árabe, francês, espanhol e português.",
-      "free_badge": "100% grátis · Sem baixar · Sem cadastro",
-      "ga2": "Sim — {title} foi feito para o celular, com controles de toque e modo de tela cheia, e também funciona no tablet e no computador.",
-      "ga3": "Sim, {title} é totalmente grátis: sem baixar, sem cadastro e sem conta. Seu progresso fica salvo no seu navegador.",
-      "ga4": "Sim. Aperte Jogar e o jogo abre em tela cheia para uma experiência como a de um aplicativo; use o botão de voltar do jogo para retornar aqui.",
-      "game_word": "jogo",
-      "games_word": "jogos",
-      "gq1": "O que é {title}?",
-      "gq2": "Posso jogar {title} no celular?",
-      "gq3": "{title} é grátis?",
-      "gq4": "Posso jogar {title} em tela cheia?",
-      "lang_aria": "Idioma",
-      "lang_label": "🌐 PT",
-      "languages": "Idiomas",
-      "legal": "Legal",
-      "menu": "Menu",
-      "most_played": "Mais jogados",
-      "new_games": "Jogos novos",
-      "new_ribbon": "NOVO",
-      "no_results": "Nenhum jogo encontrado",
-      "play": "Jogar",
-      "play_now": "Jogar agora",
-      "plus": "MAIS",
-      "popular": "Populares",
-      "privacy": "Política de Privacidade",
-      "read_less": "Ler menos",
-      "read_more": "Ler mais",
-      "related": "Relacionados",
-      "results_for": "Resultados",
-      "rights": "© 2026 GoPlayNova. Todos os direitos reservados.",
-      "scroll_more": "Ver mais jogos",
-      "search_label": "Buscar jogos",
-      "search_ph": "Buscar jogos…",
-      "selection": "Nossa seleção",
-      "seo_h1": "Jogos grátis online — Jogue sem baixar",
-      "seo_p1": "O GoPlayNova é um portal de jogos online grátis onde você pode jogar divertidos jogos HTML5 no navegador na hora — sem baixar, sem instalar e sem cadastro. Cada jogo roda direto no seu navegador, para você começar a jogar em segundos no celular, tablet ou computador, em casa ou onde estiver.",
-      "seo_p2": "Nossa biblioteca cresce semana após semana: Jewel Quest, uma aventura match-3 com 100 fases; Bubble Pop Kingdom, um jogo de atirar bolhas com 120 fases; Mahjong Garden, com 90 fases; Solitaire Royal, com desafio diário; Santa Gift Rescue, Fruit Sort, Block Nova, Fruit Merge, Traffic Racer, Knife Master, o runner 3D infinito Subway Sprint, Snake Arena, Screw Sort Master e o clicker idle Capybara Tycoon. Focamos nas categorias que os jogadores mais amam — quebra-cabeça, match-3, mahjong, cartas, corrida e arcade — e todos os jogos são grátis, com seu progresso salvo no seu próprio navegador.",
-      "seo_p3": "O GoPlayNova está disponível em inglês, árabe, francês, espanhol e português. Escolha um jogo, aperte Jogar e divirta-se: é só isso.",
-      "tagline": "Jogos grátis online — sem baixar, sem cadastro.",
-      "tags": "Tags",
-      "terms": "Termos de Uso"
-    }
+  "match-3": {
+   "desc": {
+    "es": "Intercambia, combina y haz estallar gemas brillantes en coloridos niveles match-3.",
+    "pt": "Troque, combine e exploda gemas brilhantes em fases coloridas de match-3."
+   },
+   "name": {
+    "es": "Match-3",
+    "pt": "Match-3"
+   }
+  },
+  "puzzle": {
+   "desc": {
+    "es": "Rompecabezas para ejercitar la mente para todos los gustos: combina, ordena, fusiona y resuelve.",
+    "pt": "Quebra-cabeças para exercitar a mente para todos os gostos — combine, organize, mescle e resolva."
+   },
+   "name": {
+    "es": "Rompecabezas",
+    "pt": "Quebra-cabeça"
+   }
+  },
+  "racing": {
+   "desc": {
+    "es": "La emoción de las carreras en la autopista: esquiva el tráfico, activa el nitro y desbloquea autos deportivos.",
+    "pt": "A emoção das corridas na estrada — desvie do trânsito, acione o nitro e desbloqueie carros esportivos."
+   },
+   "name": {
+    "es": "Carreras",
+    "pt": "Corrida"
+   }
   }
+ },
+ "games": {
+  "block-nova": {
+   "desc": {
+    "es": "Arrastra bloques de gemas al tablero 10×10 y limpia filas, columnas y cuadrados.",
+    "pt": "Arraste blocos de gemas para o tabuleiro 10×10 e limpe linhas, colunas e quadrados."
+   },
+   "tags": {
+    "es": [
+     "Bloques",
+     "10×10",
+     "Sin fin"
+    ],
+    "pt": [
+     "Blocos",
+     "10×10",
+     "Infinito"
+    ]
+   }
+  },
+  "bubble-pop-kingdom": {
+   "desc": {
+    "es": "Apunta, dispara y revienta las burbujas iguales en 120 niveles llenos de color.",
+    "pt": "Mire, atire e estoure as bolhas iguais em 120 fases cheias de cor."
+   },
+   "tags": {
+    "es": [
+     "Lanzaburbujas",
+     "120 niveles"
+    ],
+    "pt": [
+     "Estoura-bolhas",
+     "120 fases"
+    ]
+   }
+  },
+  "capybara-tycoon": {
+   "desc": {
+    "es": "Toca la capibara, construye su ciudad y gana melones incluso cuando no estás.",
+    "pt": "Toque na capivara, construa a cidade dela e ganhe melões mesmo quando estiver fora."
+   },
+   "tags": {
+    "es": [
+     "Clicker idle",
+     "Tycoon",
+     "Ganancias sin conexión"
+    ],
+    "pt": [
+     "Clicker idle",
+     "Tycoon",
+     "Ganhos offline"
+    ]
+   }
+  },
+  "fruit-merge": {
+   "desc": {
+    "es": "Deja caer frutas, fusiona las parejas y crea la sandía gigante.",
+    "pt": "Solte as frutas, mescle os pares e crie a melancia gigante."
+   },
+   "tags": {
+    "es": [
+     "Fusionar",
+     "Sandía",
+     "Sin fin"
+    ],
+    "pt": [
+     "Mesclar",
+     "Melancia",
+     "Infinito"
+    ]
+   }
+  },
+  "fruit-sort": {
+   "desc": {
+    "es": "Vierte las frutas entre los tubos hasta que cada tubo tenga un solo tipo: 100 niveles.",
+    "pt": "Despeje as frutas entre os tubos até cada tubo ter um só tipo — 100 fases."
+   },
+   "tags": {
+    "es": [
+     "Ordenar",
+     "Tubos",
+     "100 niveles"
+    ],
+    "pt": [
+     "Organizar",
+     "Tubos",
+     "100 fases"
+    ]
+   }
+  },
+  "jewel-quest": {
+   "desc": {
+    "es": "Intercambia gemas brillantes y crea bombas de colores en 100 niveles del templo.",
+    "pt": "Troque gemas brilhantes e crie bombas de cores em 100 fases do templo."
+   },
+   "tags": {
+    "es": [
+     "Match-3",
+     "Joyas",
+     "100 niveles"
+    ],
+    "pt": [
+     "Match-3",
+     "Joias",
+     "100 fases"
+    ]
+   }
+  },
+  "knife-master": {
+   "desc": {
+    "es": "Calcula tus lanzamientos al tronco giratorio: 75 etapas con objetivos jefe.",
+    "pt": "Acerte o momento dos arremessos no tronco giratório — 75 fases com chefões."
+   },
+   "tags": {
+    "es": [
+     "Lanzamiento de cuchillos",
+     "Precisión",
+     "75 etapas"
+    ],
+    "pt": [
+     "Arremesso de facas",
+     "Precisão",
+     "75 fases"
+    ]
+   }
+  },
+  "mahjong-garden": {
+   "desc": {
+    "es": "Une las fichas iguales con dos giros o menos en 90 niveles del jardín.",
+    "pt": "Ligue as peças iguais com no máximo duas curvas em 90 fases do jardim."
+   },
+   "tags": {
+    "es": [
+     "Mahjong Connect",
+     "Fichas",
+     "90 niveles"
+    ],
+    "pt": [
+     "Mahjong Connect",
+     "Peças",
+     "90 fases"
+    ]
+   }
+  },
+  "santa-gift-rescue": {
+   "desc": {
+    "es": "Quita los pasadores dorados en el orden correcto para dejar caer los regalos a Papá Noel.",
+    "pt": "Tire os pinos dourados na ordem certa para derrubar os presentes para o Papai Noel."
+   },
+   "tags": {
+    "es": [
+     "Quita los pasadores",
+     "Navidad",
+     "60 niveles"
+    ],
+    "pt": [
+     "Tire os pinos",
+     "Natal",
+     "60 fases"
+    ]
+   }
+  },
+  "screw-sort-master": {
+   "desc": {
+    "es": "Desatornilla los tornillos de colores en las cajas de herramientas de su color en 100 niveles.",
+    "pt": "Desparafuse os parafusos coloridos nas caixas de ferramentas da mesma cor em 100 fases."
+   },
+   "tags": {
+    "es": [
+     "Ordena tornillos",
+     "Tuercas",
+     "100 niveles"
+    ],
+    "pt": [
+     "Organize parafusos",
+     "Porcas",
+     "100 fases"
+    ]
+   }
+  },
+  "snake-arena": {
+   "desc": {
+    "es": "Come orbes brillantes, crece sin parar y atrapa a las serpientes rivales en la arena.",
+    "pt": "Coma orbes brilhantes, cresça muito e prenda as cobras rivais na arena."
+   },
+   "tags": {
+    "es": [
+     "Serpiente .io",
+     "Arena",
+     "Bots"
+    ],
+    "pt": [
+     "Cobra .io",
+     "Arena",
+     "Bots"
+    ]
+   }
+  },
+  "solitaire-royal": {
+   "desc": {
+    "es": "El clásico solitario Klondike con arte real, desafío diario y pistas.",
+    "pt": "A clássica paciência Klondike com arte real, desafio diário e dicas."
+   },
+   "tags": {
+    "es": [
+     "Solitario",
+     "Klondike",
+     "Desafío diario"
+    ],
+    "pt": [
+     "Paciência",
+     "Klondike",
+     "Desafio diário"
+    ]
+   }
+  },
+  "subway-sprint": {
+   "desc": {
+    "es": "Esquiva trenes, salta barreras y recoge monedas en 3D en tiempo real.",
+    "pt": "Desvie dos trens, pule barreiras e pegue moedas em 3D em tempo real."
+   },
+   "tags": {
+    "es": [
+     "Runner",
+     "3D",
+     "Trenes"
+    ],
+    "pt": [
+     "Runner",
+     "3D",
+     "Trens"
+    ]
+   }
+  },
+  "traffic-racer": {
+   "desc": {
+    "es": "Esquiva el tráfico de la autopista, activa el nitro y desbloquea 6 autos deportivos.",
+    "pt": "Desvie do trânsito na estrada, acione o nitro e desbloqueie 6 carros esportivos."
+   },
+   "tags": {
+    "es": [
+     "Carreras",
+     "Conducción",
+     "Nitro"
+    ],
+    "pt": [
+     "Corrida",
+     "Direção",
+     "Nitro"
+    ]
+   }
+  },
+  "word-quest": {
+   "desc": {
+    "es": "Desliza las letras en la rueda, encuentra todas las palabras ocultas y supera 100 niveles.",
+    "pt": "Deslize as letras na roda, encontre todas as palavras escondidas e vença 100 níveis."
+   },
+   "tags": {
+    "es": [
+     "Palabras",
+     "Rueda de letras",
+     "100 niveles"
+    ],
+    "pt": [
+     "Palavras",
+     "Roda de letras",
+     "100 níveis"
+    ]
+   }
+  }
+ },
+ "lang_names": {
+  "ar": {
+   "ar": "العربية",
+   "en": "الإنجليزية",
+   "es": "الإسبانية",
+   "fr": "الفرنسية",
+   "pt": "البرتغالية"
+  },
+  "en": {
+   "ar": "Arabic",
+   "en": "English",
+   "es": "Spanish",
+   "fr": "French",
+   "pt": "Portuguese"
+  },
+  "es": {
+   "ar": "Árabe",
+   "en": "Inglés",
+   "es": "Español",
+   "fr": "Francés",
+   "pt": "Portugués"
+  },
+  "fr": {
+   "ar": "Arabe",
+   "en": "Anglais",
+   "es": "Espagnol",
+   "fr": "Français",
+   "pt": "Portugais"
+  },
+  "pt": {
+   "ar": "Árabe",
+   "en": "Inglês",
+   "es": "Espanhol",
+   "fr": "Francês",
+   "pt": "Português"
+  }
+ },
+ "ui": {
+  "es": {
+   "about": "Sobre nosotros",
+   "all_games": "Todos los juegos",
+   "cat_desc": "Juega a juegos de {cat} gratis online en GoPlayNova — juegos en línea gratis, sin descargar y sin registrarte. {desc} Juega al instante en el móvil, la tableta y la computadora.",
+   "cat_title": "Juegos de {cat} gratis online | GoPlayNova",
+   "categories": "Categorías",
+   "close": "Cerrar",
+   "contact": "Contacto",
+   "cookies": "Política de cookies",
+   "details": "Detalles del juego",
+   "dir": "ltr",
+   "faq_a2": "Sí: todos los juegos de GoPlayNova son 100% gratis para jugar en tu navegador.",
+   "faq_a3": "Sí. Todos nuestros juegos están pensados primero para el teléfono y también funcionan de maravilla en tableta y computadora.",
+   "faq_a4": "Sin descargar y sin registrarte. Pulsa Jugar y el juego empieza al instante; tu progreso se guarda en tu navegador.",
+   "faq_h": "Sobre los juegos de {cat}",
+   "faq_q1": "¿Qué son los juegos de {cat}?",
+   "faq_q2": "¿Estos juegos son realmente gratis?",
+   "faq_q3": "¿Puedo jugar en mi teléfono?",
+   "faq_q4": "¿Necesito descargar algo o registrarme?",
+   "featured": "Juego destacado",
+   "follow_us": "Síguenos",
+   "footer_about": "Juegos gratis online en tu navegador — sin descargar y sin registrarte. Juega en el móvil y en la computadora, en inglés, árabe, francés, español y portugués.",
+   "free_badge": "100% gratis · Sin descargar · Sin registrarte",
+   "ga2": "Sí: {title} está diseñado para el teléfono, con controles táctiles y modo de pantalla completa, y también funciona en tableta y computadora.",
+   "ga3": "Sí, {title} es completamente gratis: sin descargar, sin registrarte y sin cuenta. Tu progreso se guarda en tu navegador.",
+   "ga4": "Sí. Pulsa Jugar y el juego se abre en pantalla completa para una experiencia como la de una app; usa el botón de volver del juego para regresar aquí.",
+   "game_word": "juego",
+   "games_word": "juegos",
+   "gq1": "¿Qué es {title}?",
+   "gq2": "¿Puedo jugar a {title} en el móvil?",
+   "gq3": "¿{title} es gratis?",
+   "gq4": "¿Puedo jugar a {title} en pantalla completa?",
+   "lang_aria": "Idioma",
+   "lang_label": "🌐 ES",
+   "languages": "Idiomas",
+   "legal": "Legal",
+   "menu": "Menú",
+   "most_played": "Los más jugados",
+   "new_games": "Juegos nuevos",
+   "new_ribbon": "NUEVO",
+   "no_results": "No se encontraron juegos",
+   "play": "Jugar",
+   "play_now": "Jugar ahora",
+   "plus": "MÁS",
+   "popular": "Populares",
+   "privacy": "Política de privacidad",
+   "read_less": "Leer menos",
+   "read_more": "Leer más",
+   "related": "Relacionados",
+   "results_for": "Resultados",
+   "rights": "© 2026 GoPlayNova. Todos los derechos reservados.",
+   "scroll_more": "Ver más juegos",
+   "search_label": "Buscar juegos",
+   "search_ph": "Buscar juegos…",
+   "selection": "Nuestra selección",
+   "seo_h1": "Juegos gratis online — Juega sin descargar",
+   "seo_p1": "GoPlayNova es un portal de juegos gratis online donde puedes jugar a divertidos juegos HTML5 en el navegador al instante — sin descargar, sin instalar y sin registrarte. Cada juego funciona directamente en tu navegador, para que puedas empezar a jugar en segundos en tu teléfono, tableta o computadora, en casa o donde estés.",
+   "seo_p2": "Nuestra biblioteca crece semana a semana: Jewel Quest, una aventura match-3 con 100 niveles; Bubble Pop Kingdom, un juego de disparar burbujas con 120 niveles; Mahjong Garden, con 90 niveles; Solitaire Royal, con un desafío diario; Santa Gift Rescue, Fruit Sort, Block Nova, Fruit Merge, Traffic Racer, Knife Master, el runner 3D sin fin Subway Sprint, Snake Arena, Screw Sort Master y el clicker idle Capybara Tycoon. Nos centramos en las categorías que más gustan a los jugadores — rompecabezas, match-3, mahjong, cartas, carreras y arcade — y todos los juegos en línea son gratis, con tu progreso guardado en tu propio navegador.",
+   "seo_p3": "GoPlayNova está disponible en inglés, árabe, francés, español y portugués. Elige un juego, pulsa Jugar y diviértete: así de fácil.",
+   "tagline": "Juegos gratis online — sin descargar, sin registrarte.",
+   "tags": "Etiquetas",
+   "terms": "Términos del servicio"
+  },
+  "pt": {
+   "about": "Sobre nós",
+   "all_games": "Todos os jogos",
+   "cat_desc": "Jogue jogos de {cat} grátis online no GoPlayNova — jogos online grátis, sem baixar e sem cadastro. {desc} Jogue na hora no celular, tablet e computador.",
+   "cat_title": "Jogos de {cat} grátis online | GoPlayNova",
+   "categories": "Categorias",
+   "close": "Fechar",
+   "contact": "Contato",
+   "cookies": "Política de Cookies",
+   "details": "Detalhes do jogo",
+   "dir": "ltr",
+   "faq_a2": "Sim — todos os jogos do GoPlayNova são 100% grátis para jogar no seu navegador.",
+   "faq_a3": "Sim. Todos os nossos jogos são feitos primeiro para o celular e também rodam muito bem no tablet e no computador.",
+   "faq_a4": "Sem baixar e sem cadastro. Aperte Jogar e o jogo começa na hora; seu progresso fica salvo no seu navegador.",
+   "faq_h": "Sobre os jogos de {cat}",
+   "faq_q1": "O que são jogos de {cat}?",
+   "faq_q2": "Esses jogos são realmente grátis?",
+   "faq_q3": "Posso jogar no meu celular?",
+   "faq_q4": "Preciso baixar ou me cadastrar?",
+   "featured": "Jogo em destaque",
+   "follow_us": "Siga-nos",
+   "footer_about": "Jogos grátis online no seu navegador — sem baixar e sem cadastro. Jogue no celular e no computador, em inglês, árabe, francês, espanhol e português.",
+   "free_badge": "100% grátis · Sem baixar · Sem cadastro",
+   "ga2": "Sim — {title} foi feito para o celular, com controles de toque e modo de tela cheia, e também funciona no tablet e no computador.",
+   "ga3": "Sim, {title} é totalmente grátis: sem baixar, sem cadastro e sem conta. Seu progresso fica salvo no seu navegador.",
+   "ga4": "Sim. Aperte Jogar e o jogo abre em tela cheia para uma experiência como a de um aplicativo; use o botão de voltar do jogo para retornar aqui.",
+   "game_word": "jogo",
+   "games_word": "jogos",
+   "gq1": "O que é {title}?",
+   "gq2": "Posso jogar {title} no celular?",
+   "gq3": "{title} é grátis?",
+   "gq4": "Posso jogar {title} em tela cheia?",
+   "lang_aria": "Idioma",
+   "lang_label": "🌐 PT",
+   "languages": "Idiomas",
+   "legal": "Legal",
+   "menu": "Menu",
+   "most_played": "Mais jogados",
+   "new_games": "Jogos novos",
+   "new_ribbon": "NOVO",
+   "no_results": "Nenhum jogo encontrado",
+   "play": "Jogar",
+   "play_now": "Jogar agora",
+   "plus": "MAIS",
+   "popular": "Populares",
+   "privacy": "Política de Privacidade",
+   "read_less": "Ler menos",
+   "read_more": "Ler mais",
+   "related": "Relacionados",
+   "results_for": "Resultados",
+   "rights": "© 2026 GoPlayNova. Todos os direitos reservados.",
+   "scroll_more": "Ver mais jogos",
+   "search_label": "Buscar jogos",
+   "search_ph": "Buscar jogos…",
+   "selection": "Nossa seleção",
+   "seo_h1": "Jogos grátis online — Jogue sem baixar",
+   "seo_p1": "O GoPlayNova é um portal de jogos online grátis onde você pode jogar divertidos jogos HTML5 no navegador na hora — sem baixar, sem instalar e sem cadastro. Cada jogo roda direto no seu navegador, para você começar a jogar em segundos no celular, tablet ou computador, em casa ou onde estiver.",
+   "seo_p2": "Nossa biblioteca cresce semana após semana: Jewel Quest, uma aventura match-3 com 100 fases; Bubble Pop Kingdom, um jogo de atirar bolhas com 120 fases; Mahjong Garden, com 90 fases; Solitaire Royal, com desafio diário; Santa Gift Rescue, Fruit Sort, Block Nova, Fruit Merge, Traffic Racer, Knife Master, o runner 3D infinito Subway Sprint, Snake Arena, Screw Sort Master e o clicker idle Capybara Tycoon. Focamos nas categorias que os jogadores mais amam — quebra-cabeça, match-3, mahjong, cartas, corrida e arcade — e todos os jogos são grátis, com seu progresso salvo no seu próprio navegador.",
+   "seo_p3": "O GoPlayNova está disponível em inglês, árabe, francês, espanhol e português. Escolha um jogo, aperte Jogar e divirta-se: é só isso.",
+   "tagline": "Jogos grátis online — sem baixar, sem cadastro.",
+   "tags": "Tags",
+   "terms": "Termos de Uso"
+  }
+ }
 }

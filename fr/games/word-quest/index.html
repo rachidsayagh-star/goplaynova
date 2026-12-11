@@ -1,0 +1,490 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+<title>Word Quest — Jeu de Mots Gratuit en Ligne, Sans Téléchargement | GoPlayNova</title>
+<meta name="description" content="Jouez à Word Quest gratuitement en ligne — glissez les lettres sur la roue pour trouver tous les mots cachés sur 100 niveaux ! Mots bonus, indices, défi quotidien, cadeaux de série, coffres d'étoiles et succès. Jeu de mots HTML5 gratuit, sans téléchargement ni inscription, sur mobile et ordinateur.">
+<meta name="keywords" content="jeu de mots, word connect, puzzle de mots, lettres, jeu de lettres gratuit, jeux de mots en ligne gratuits, sans téléchargement, jeu cérébral">
+<meta name="robots" content="index, follow">
+<link rel="alternate" hreflang="en" href="https://rachidsayagh-star.github.io/goplaynova/games/word-quest/">
+<link rel="alternate" hreflang="ar" href="https://rachidsayagh-star.github.io/goplaynova/ar/games/word-quest/">
+<link rel="alternate" hreflang="fr" href="https://rachidsayagh-star.github.io/goplaynova/fr/games/word-quest/">
+<link rel="alternate" hreflang="es" href="https://rachidsayagh-star.github.io/goplaynova/es/games/word-quest/">
+<link rel="alternate" hreflang="pt" href="https://rachidsayagh-star.github.io/goplaynova/pt/games/word-quest/">
+<link rel="alternate" hreflang="x-default" href="https://rachidsayagh-star.github.io/goplaynova/games/word-quest/">
+<link rel="canonical" href="https://rachidsayagh-star.github.io/goplaynova/fr/games/word-quest/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="GoPlayNova">
+<meta property="og:title" content="Word Quest — Jeu de Mots Gratuit en Ligne, Sans Téléchargement | GoPlayNova">
+<meta property="og:description" content="Glissez la roue de lettres, trouvez tous les mots cachés et terminez 100 niveaux ! Mots bonus, défi quotidien, indices et coffres d'étoiles — gratuit, sans téléchargement ni inscription.">
+<meta property="og:url" content="https://rachidsayagh-star.github.io/goplaynova/fr/games/word-quest/">
+<meta property="og:image" content="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/word-quest/thumbnail.webp">
+<meta property="og:locale" content="fr_FR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Word Quest — Jeu de Mots Gratuit en Ligne, Sans Téléchargement | GoPlayNova">
+<meta name="twitter:description" content="Glissez la roue de lettres, trouvez tous les mots cachés et terminez 100 niveaux ! Mots bonus, défi quotidien, indices et coffres d'étoiles — gratuit, sans téléchargement ni inscription.">
+<meta name="twitter:image" content="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/word-quest/thumbnail.webp">
+<meta name="theme-color" content="#0b1026">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="manifest" href="../../../manifest.json">
+<link rel="apple-touch-icon" href="../../../assets/images/ui/logo.png">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"VideoGame","name":"Word Quest","url":"https://rachidsayagh-star.github.io/goplaynova/fr/games/word-quest/","image":"https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/word-quest/thumbnail.webp","description":"Jouez à Word Quest gratuitement en ligne — glissez les lettres sur la roue pour trouver tous les mots cachés sur 100 niveaux ! Mots bonus, indices, défi quotidien, cadeaux de série, coffres d'étoiles et succès. Jeu de mots HTML5 gratuit, sans téléchargement ni inscription, sur mobile et ordinateur.","genre":["Word","Puzzle","Brain"],"gamePlatform":["Web browser","Mobile","Desktop"],"applicationCategory":"Game","operatingSystem":"Any (HTML5)","inLanguage":["fr"],"isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"GoPlayNova"}}
+</script>
+<link rel="icon" href="../../../assets/images/ui/favicon.png">
+<script>(function(){try{if(localStorage.getItem('gpn-theme')==='light'){document.documentElement.setAttribute('data-theme','light');var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute('content','#f3f5ff');}}catch(e){}})();</script>
+<link rel="stylesheet" href="../../../assets/css/style.css?v=10">
+<style>
+.game-wrap{max-width:1060px;margin:0 auto;padding:10px 16px 16px;display:flex;flex-direction:column;min-height:100dvh}
+#stage{position:relative;display:flex;flex-direction:column;border-radius:14px;overflow:hidden;background:#0b1026;border:1px solid #2a3565;width:min(97vw,470px,calc((100dvh - 90px)*0.558 + 24px));min-width:min(97vw,280px);margin:0 auto}
+.hud{flex:0 0 auto;display:flex;flex-direction:column;justify-content:center;gap:2px;background:rgba(10,14,38,.98);padding:6px 8px;z-index:4;box-sizing:border-box}
+.hud-row{display:flex;gap:6px;flex-wrap:wrap;align-items:center}
+.hud .cap{background:#18204a;border:1px solid #2a3565;border-radius:999px;padding:3px 10px;font-size:12.5px;font-weight:700;white-space:nowrap;color:#fff;display:inline-flex;align-items:center;gap:4px}
+.hud .cap img{width:16px;height:16px}
+.hud .icon-btn{display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;flex:0 0 34px;border-radius:50%;background:#18204a;border:1px solid #2a3565;color:#fff;font-size:16px;font-weight:800;cursor:pointer;text-decoration:none;padding:0}
+.hud .icon-btn:active{transform:scale(.93)}
+#hudNote{flex:0 0 15px;text-align:center;font-size:11.5px;font-weight:700;color:#ffd94d;line-height:15px;min-height:15px;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+.board{position:relative;flex:1;aspect-ratio:540/842;overflow:hidden}
+#bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+#shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(7,10,28,.18),rgba(7,10,28,.05) 35%,rgba(7,10,28,.28))}
+#play{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;padding:10px 10px 12px;box-sizing:border-box}
+#grid{display:flex;flex-direction:column;gap:5px;align-items:center;justify-content:center;flex:1;width:100%}
+.wrow{display:flex;gap:4px;direction:ltr}
+[dir=rtl] .wrow{direction:rtl}
+.tile{width:var(--ts,38px);height:var(--ts,38px);background:url('https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/word-quest/tile-cream.png') center/100% 100% no-repeat;display:flex;align-items:center;justify-content:center;font-weight:900;color:#5b3a12;font-size:calc(var(--ts,38px)*.52);text-transform:uppercase;opacity:.92;transition:transform .25s}
+.tile.found{background-image:url('https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/word-quest/tile-wood.png');color:#fff7e0;text-shadow:0 2px 3px rgba(0,0,0,.45);opacity:1;animation:tilePop .35s cubic-bezier(.2,2,.4,1) both}
+.tile .lt{visibility:hidden}
+.tile.found .lt,.tile.hinted .lt{visibility:visible}
+.tile.hinted{color:#b8860b}
+@keyframes tilePop{from{transform:scale(.4)}to{transform:scale(1)}}
+#preview{min-height:40px;display:flex;gap:4px;align-items:center;justify-content:center;direction:ltr}
+[dir=rtl] #preview{direction:rtl}
+#preview .pv{background:linear-gradient(180deg,#8b5cf6,#6d28d9);color:#fff;border-radius:9px;min-width:30px;height:36px;padding:0 4px;display:flex;align-items:center;justify-content:center;font-weight:900;font-size:19px;text-transform:uppercase;box-shadow:0 3px 8px rgba(0,0,0,.35);animation:tilePop .15s both}
+#preview.bad .pv{background:linear-gradient(180deg,#ef4444,#b91c1c)}
+#preview.good .pv{background:linear-gradient(180deg,#22c55e,#15803d)}
+#wheelWrap{position:relative;width:min(72vw,300px);aspect-ratio:1;margin-top:2px;touch-action:none}
+#disc{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;filter:drop-shadow(0 10px 18px rgba(0,0,0,.4))}
+#lines{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.letter{position:absolute;width:19%;height:19%;transform:translate(-50%,-50%);border:0;background:url('https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/word-quest/tile-cream.png') center/100% 100% no-repeat;font-weight:900;color:#5b3a12;font-size:clamp(18px,6vw,27px);text-transform:uppercase;cursor:pointer;padding:0;transition:transform .12s;z-index:2}
+.letter.sel{background-image:url('https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/word-quest/tile-wood.png');color:#fff7e0;transform:translate(-50%,-50%) scale(1.14)}
+.actionbar{flex:0 0 auto;display:flex;gap:6px;align-items:center;justify-content:center;background:rgba(10,14,38,.98);padding:7px 8px;box-sizing:border-box;z-index:4}
+.actionbar button{flex:1 1 0;min-width:0;background:#18204a;color:#fff;border:1px solid #2a3565;border-radius:10px;padding:7px 2px;font-weight:800;cursor:pointer;font-size:12px;white-space:nowrap;display:flex;flex-direction:column;align-items:center;gap:1px}
+.actionbar button img{width:20px;height:20px}
+.actionbar button:disabled{opacity:.45}
+#stage:fullscreen{width:100vw;height:100dvh;border-radius:0;border:0;padding-top:env(safe-area-inset-top,0px);padding-left:env(safe-area-inset-left,0px);padding-right:env(safe-area-inset-right,0px);padding-bottom:env(safe-area-inset-bottom,0px);box-sizing:border-box;align-items:center}
+#stage:fullscreen .hud,#stage:fullscreen .board,#stage:fullscreen .actionbar{width:min(100vw,calc((100dvh - 150px)*0.6413))}
+.overlay{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:11px;background:rgba(7,10,28,.92);text-align:center;padding:18px;z-index:6;overflow:auto;color:#fff}
+.overlay.hidden{display:none}
+.overlay h2{margin:0;color:#ffd94d}
+.overlay p{margin:0;color:#cfd6ff;max-width:520px;line-height:1.6}
+.big-btn{background:linear-gradient(90deg,#8b5cf6,#22d3ee);color:#fff;border:0;border-radius:12px;padding:13px 28px;font-weight:800;cursor:pointer;font-size:16px;box-shadow:0 6px 16px rgba(99,102,241,.45)}
+.ghost-btn{background:#18204a;color:#fff;border:1px solid #2a3565;border-radius:10px;padding:11px 18px;font-weight:700;cursor:pointer}
+.btn-row{display:flex;gap:9px;flex-wrap:wrap;justify-content:center}
+.hero-art{width:150px;height:150px;object-fit:contain;filter:drop-shadow(0 6px 14px rgba(0,0,0,.45))}
+.stats-box{background:#121a3f;border:1px solid #2a3565;border-radius:12px;padding:10px 16px;color:#cfd6ff;font-size:13.5px;line-height:1.9;min-width:min(84vw,320px)}
+#splash{position:absolute;inset:0;z-index:20;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;background:#0b1026;cursor:pointer;overflow:hidden}
+#splash img.art{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;animation:splashZoom 2.2s ease-out both}
+#splash .shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(7,10,28,.05) 40%,rgba(7,10,28,.88) 82%)}
+#splash .splash-in{position:relative;z-index:2;display:flex;flex-direction:column;align-items:center;gap:6px;padding:22px 16px calc(20px + env(safe-area-inset-bottom,0px));animation:splashFade 1.2s ease-out both}
+#splash h2{margin:0;font-size:30px;color:#fff;text-shadow:0 3px 14px rgba(0,0,0,.65)}
+#splash .brand{display:flex;align-items:center;gap:8px;color:#ffd94d;font-weight:800;font-size:15px}
+#splash .brand img{width:26px;height:26px}
+#splash .tap{color:#cfd6ff;font-size:13px;font-weight:700;animation:tapPulse 1.1s ease-in-out infinite}
+#splash.gone{opacity:0;pointer-events:none;transition:opacity .45s ease}
+@keyframes splashZoom{from{transform:scale(1.12)}to{transform:scale(1)}}
+@keyframes splashFade{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+@keyframes tapPulse{0%,100%{opacity:.55}50%{opacity:1}}
+.win-stars{display:flex;gap:8px;justify-content:center}
+.win-stars img{width:54px;height:54px;animation:starPop .55s cubic-bezier(.2,2.2,.4,1) backwards;filter:drop-shadow(0 4px 10px rgba(255,180,0,.5))}
+.win-stars img.s2{animation-delay:.18s}.win-stars img.s3{animation-delay:.36s}
+.win-stars img.off{filter:grayscale(1) brightness(.45)}
+@keyframes starPop{from{transform:scale(0) rotate(-40deg);opacity:0}to{transform:scale(1) rotate(0);opacity:1}}
+.win-panel{animation:panelIn .45s ease-out both;display:flex;flex-direction:column;align-items:center;gap:11px}
+@keyframes panelIn{from{opacity:0;transform:scale(.92) translateY(10px)}to{opacity:1;transform:none}}
+.confetti{position:absolute;top:-40px;width:26px;height:26px;pointer-events:none;z-index:8;animation:fall linear both}
+@keyframes fall{to{transform:translateY(115%) rotate(560deg);opacity:.15}}
+.lvl-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;width:100%;max-width:430px;max-height:46dvh;overflow:auto;padding:2px}
+.lvl-grid button{background:#18204a;color:#fff;border:1px solid #2a3565;border-radius:10px;padding:6px 2px 5px;font-weight:800;cursor:pointer;font-size:14px;line-height:1.3}
+.lvl-grid button .st{display:block;font-size:10px;color:#ffd94d;letter-spacing:1px}
+.lvl-grid button .st .off{color:#39406e}
+.lvl-grid button:disabled{opacity:.45;cursor:default}
+.lvl-grid button.cur{border-color:#ffd94d}
+.cal-grid{display:grid;grid-template-columns:repeat(7,1fr);gap:6px;max-width:360px;width:100%}
+.cal-grid div{background:#18204a;border:1px solid #2a3565;border-radius:9px;padding:7px 0;font-size:12px;font-weight:700;color:#cfd6ff}
+.cal-grid div.today{border-color:#ffd94d;color:#ffd94d}
+.cal-grid div.done{background:#14532d;color:#bbf7d0}
+.ach-list{text-align:start;line-height:2;color:#cfd6ff;font-size:14px}
+@media (max-width:420px){.hud .cap{font-size:11px;padding:3px 8px}}
+</style>
+</head>
+<body>
+<div class="game-wrap">
+  <div id="stage">
+    <div class="hud">
+      <div class="hud-row">
+        <a class="icon-btn" id="backBtn" href="../../" aria-label="Retour à tous les jeux">←</a>
+        <span class="cap" id="hudLevel"></span>
+        <span class="cap"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/word-quest/star.png" alt=""><span id="hudStars">0</span></span>
+        <span class="cap"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/word-quest/coin.png" alt=""><span id="hudCoins">0</span></span>
+        <span class="cap" id="hudBonus"></span>
+        <button class="icon-btn" id="soundBtn" aria-label="Son">🔊</button>
+        <button class="icon-btn" id="fullBtn" aria-label="Plein écran">⛶</button>
+      </div>
+      <div id="hudNote" aria-live="polite"></div>
+    </div>
+    <div class="board">
+      <img id="bg" src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/word-quest/bg-meadow.webp" alt="">
+      <div id="shade"></div>
+      <div id="play">
+        <div id="grid"></div>
+        <div id="preview"></div>
+        <div id="wheelWrap">
+          <img id="disc" src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/word-quest/disc-wood.png" alt="">
+          <svg id="lines" viewBox="0 0 100 100" preserveAspectRatio="none"><polyline id="line" points="" fill="none" stroke="#ffd94d" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" opacity=".9"/></svg>
+        </div>
+      </div>
+      <div id="splash">
+        <img class="art" src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/word-quest/thumbnail.webp" alt="Word Quest">
+        <div class="shade"></div>
+        <div class="splash-in">
+          <div class="brand"><img src="../../../assets/images/ui/logo.png" alt="">GoPlayNova</div>
+          <h2>Word Quest</h2>
+          <div class="tap">Touchez pour commencer</div>
+        </div>
+      </div>
+      <div class="overlay" id="menuOv">
+        <img class="hero-art" src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/word-quest/owl.png" alt="">
+        <h2>Glissez les lettres, trouvez tous les mots !</h2>
+        <p>Faites glisser votre doigt sur la roue de lettres pour former des mots et remplir le plateau. Trouvez des mots bonus pour des pièces, utilisez des indices et terminez 100 niveaux !</p>
+        <div class="btn-row">
+          <button class="big-btn" id="playBtn"></button>
+          <button class="ghost-btn" id="levelsBtn">🎯 Niveaux</button>
+        </div>
+        <div class="btn-row">
+          <button class="ghost-btn" id="dailyBtn">📅 Défi du jour</button>
+          <button class="ghost-btn" id="giftBtn">🎁 Cadeaux & calendrier</button>
+          <button class="ghost-btn" id="achBtn">🏆 Succès</button>
+        </div>
+        <div class="stats-box" id="statsBox"></div>
+      </div>
+      <div class="overlay hidden" id="levelsOv">
+        <h2>🎯 Niveaux</h2>
+        <div class="lvl-grid" id="lvlGrid"></div>
+        <button class="ghost-btn" data-close>Fermer</button>
+      </div>
+      <div class="overlay hidden" id="giftOv">
+        <h2>🎁 Cadeaux & calendrier</h2>
+        <p id="giftText"></p>
+        <div class="cal-grid" id="calGrid"></div>
+        <div class="btn-row">
+          <button class="big-btn" id="claimBtn"></button>
+          <button class="ghost-btn" data-close>Fermer</button>
+        </div>
+      </div>
+      <div class="overlay hidden" id="achOv">
+        <h2>🏆 Succès</h2>
+        <div class="ach-list" id="achList"></div>
+        <button class="ghost-btn" data-close>Fermer</button>
+      </div>
+      <div class="overlay hidden" id="winOv">
+        <div class="win-panel">
+          <img class="hero-art" src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/word-quest/owl.png" alt="">
+          <h2 id="winTitle"></h2>
+          <div class="win-stars" id="winStars"></div>
+          <p id="winText"></p>
+          <div class="btn-row">
+            <button class="big-btn" id="nextBtn"></button>
+            <button class="ghost-btn" id="winMenuBtn">Menu</button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="actionbar">
+      <button id="menuBtn"><span>🏠</span><span>Menu</span></button>
+      <button id="shuffleBtn"><span>🔀</span><span>Mélanger</span></button>
+      <button id="hintBtn"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/word-quest/bulb.png" alt=""><span id="hintLbl"></span></button>
+      <button id="bonusBtn"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/word-quest/heart.png" alt=""><span id="bonusLbl"></span></button>
+    </div>
+  </div>
+  <section class="game-info">
+    <h1>Word Quest — Jeu de Mots Gratuit en Ligne</h1>
+    <p>Word Quest est un jeu de mots à la fois relaxant et stimulant : glissez votre doigt sur la roue de lettres en bois pour former des mots et remplir toutes les lignes du plateau. Chacun des 100 niveaux cache un ensemble de mots formés avec les mêmes lettres — trouvez-les tous pour avancer, et découvrez des mots bonus en chemin pour gagner des pièces supplémentaires.</p><p>Bloqué sur un niveau difficile ? Dépensez des pièces pour un indice qui révèle une lettre, ou mélangez la roue pour voir les lettres dans un nouvel ordre. Un défi quotidien, des cadeaux de série, des coffres d'étoiles tous les 10 niveaux et des succès vous font revenir, pendant que quatre paysages magnifiques — prairie, plage, montagnes et nuit étoilée — changent au fil de votre progression. Le hibou sage guide votre voyage du premier glissement au dernier niveau.</p><p>Word Quest est entièrement gratuit dans votre navigateur : sans téléchargement, sans inscription, sans compte. Conçu pour le mobile avec des contrôles tactiles et un mode plein écran, il fonctionne aussi bien sur tablette et ordinateur avec la souris. Votre progression, vos pièces et vos étoiles sont sauvegardées automatiquement dans votre navigateur.</p>
+    <!--gpn-below-->
+    <div class="details-card"><h2>Détails du jeu</h2><h3>Qu&#x27;est-ce que Word Quest ?</h3><p>Glissez la roue de lettres, trouvez tous les mots cachés sur 100 niveaux.</p><h3>Puis-je jouer à Word Quest sur mobile ?</h3><p>Oui — Word Quest est conçu pour le mobile avec des contrôles tactiles et un mode plein écran, et fonctionne aussi sur tablette et ordinateur.</p><h3>Word Quest est-il gratuit ?</h3><p>Oui, Word Quest est entièrement gratuit : sans téléchargement, sans inscription, sans compte. Votre progression est sauvegardée dans votre navigateur.</p><h3>Puis-je jouer à Word Quest en plein écran ?</h3><p>Oui. Appuyez sur Jouer et le jeu s&#x27;ouvre en plein écran pour une expérience proche d&#x27;une application ; utilisez le bouton retour du jeu pour revenir ici.</p></div>
+    <h2 class="tags-h">Étiquettes</h2>
+    <div class="chips"><a class="chip" href="../../categories/word/">Mots</a><a class="chip" href="../../categories/puzzle/">Puzzle</a><span class="chip static">Mots</span><span class="chip static">Roue de lettres</span><span class="chip static">100 niveaux</span></div>
+    <div class="tabs" role="tablist"><button class="tab-btn active" type="button" role="tab" data-tab="related" aria-selected="true">Similaires</button><button class="tab-btn" type="button" role="tab" data-tab="popular" aria-selected="false">Populaires</button><button class="tab-btn" type="button" role="tab" data-tab="new" aria-selected="false">Nouveaux jeux</button></div>
+    <div class="tab-panel" data-panel="related"><div class="grid"><article class="card" data-tags="match-3 joyaux 100 niveaux"><a class="thumb" href="../jewel-quest/"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/jewel-quest/thumbnail.webp" alt="Jewel Quest — Échangez les gemmes et créez des bombes de couleur sur 100 niveaux." width="1280" height="720" loading="lazy"></a><div class="card-body"><h3><a href="../jewel-quest/">Jewel Quest</a></h3><span class="stars" aria-hidden="true">★★★★★</span><p>Échangez les gemmes et créez des bombes de couleur sur 100 niveaux.</p><span class="cat-tag">Match-3</span></div></article><article class="card" data-tags="tir de bulles 120 niveaux"><a class="thumb" href="../bubble-pop-kingdom/"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/bubble-pop-kingdom/thumbnail.webp" alt="Bubble Pop Kingdom — Visez, tirez et éclatez les bulles assorties sur 120 niveaux colorés." width="1280" height="720" loading="lazy"></a><div class="card-body"><h3><a href="../bubble-pop-kingdom/">Bubble Pop Kingdom</a></h3><span class="stars" aria-hidden="true">★★★★★</span><p>Visez, tirez et éclatez les bulles assorties sur 120 niveaux colorés.</p><span class="cat-tag">Puzzle</span></div></article><article class="card" data-tags="mahjong connect tuiles 90 niveaux"><a class="thumb" href="../mahjong-garden/"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/mahjong-garden/thumbnail.webp" alt="Mahjong Garden — Reliez les tuiles identiques en deux virages max sur 90 niveaux." width="1280" height="720" loading="lazy"></a><div class="card-body"><h3><a href="../mahjong-garden/">Mahjong Garden</a></h3><span class="stars" aria-hidden="true">★★★★★</span><p>Reliez les tuiles identiques en deux virages max sur 90 niveaux.</p><span class="cat-tag">Mahjong</span></div></article><article class="card" data-tags="solitaire klondike défi quotidien"><a class="thumb" href="../solitaire-royal/"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/solitaire-royal/thumbnail.webp" alt="Solitaire Royal — Le solitaire Klondike classique, défi quotidien et indices." width="1280" height="720" loading="lazy"></a><div class="card-body"><h3><a href="../solitaire-royal/">Solitaire Royal</a></h3><span class="stars" aria-hidden="true">★★★★★</span><p>Le solitaire Klondike classique, défi quotidien et indices.</p><span class="cat-tag">Cartes</span></div></article><article class="card" data-tags="goupilles noël 60 niveaux"><a class="thumb" href="../santa-gift-rescue/"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/santa-gift-rescue/thumbnail.webp" alt="Santa Gift Rescue — Retirez les goupilles dorées dans le bon ordre pour livrer les cadeaux." width="1280" height="720" loading="lazy"></a><div class="card-body"><h3><a href="../santa-gift-rescue/">Santa Gift Rescue</a></h3><span class="stars" aria-hidden="true">★★★★☆</span><p>Retirez les goupilles dorées dans le bon ordre pour livrer les cadeaux.</p><span class="cat-tag">Puzzle</span></div></article><article class="card" data-tags="tri tubes 100 niveaux"><a class="thumb" href="../fruit-sort/"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/fruit-sort/thumbnail.webp" alt="Fruit Sort — Versez les fruits entre les tubes jusqu&#x27;à trier chaque sorte — 100 niveaux." width="1280" height="720" loading="lazy"></a><div class="card-body"><h3><a href="../fruit-sort/">Fruit Sort</a></h3><span class="stars" aria-hidden="true">★★★★☆</span><p>Versez les fruits entre les tubes jusqu&#x27;à trier chaque sorte — 100 niveaux.</p><span class="cat-tag">Puzzle</span></div></article></div></div><div class="tab-panel" data-panel="popular" hidden><div class="grid"><article class="card" data-tags="match-3 joyaux 100 niveaux"><a class="thumb" href="../jewel-quest/"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/jewel-quest/thumbnail.webp" alt="Jewel Quest — Échangez les gemmes et créez des bombes de couleur sur 100 niveaux." width="1280" height="720" loading="lazy"></a><div class="card-body"><h3><a href="../jewel-quest/">Jewel Quest</a></h3><span class="stars" aria-hidden="true">★★★★★</span><p>Échangez les gemmes et créez des bombes de couleur sur 100 niveaux.</p><span class="cat-tag">Match-3</span></div></article><article class="card" data-tags="runner 3d trains"><a class="thumb" href="../subway-sprint/"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/subway-sprint/thumb-v2.webp" alt="Subway Sprint — Esquivez les trains, sautez les barrières et ramassez les pièces en 3D." width="1280" height="720" loading="lazy"><span class="ribbon">NOUVEAU</span></a><div class="card-body"><h3><a href="../subway-sprint/">Subway Sprint</a></h3><span class="stars" aria-hidden="true">★★★★★</span><p>Esquivez les trains, sautez les barrières et ramassez les pièces en 3D.</p><span class="cat-tag">Arcade</span></div></article><article class="card" data-tags="tir de bulles 120 niveaux"><a class="thumb" href="../bubble-pop-kingdom/"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/bubble-pop-kingdom/thumbnail.webp" alt="Bubble Pop Kingdom — Visez, tirez et éclatez les bulles assorties sur 120 niveaux colorés." width="1280" height="720" loading="lazy"></a><div class="card-body"><h3><a href="../bubble-pop-kingdom/">Bubble Pop Kingdom</a></h3><span class="stars" aria-hidden="true">★★★★★</span><p>Visez, tirez et éclatez les bulles assorties sur 120 niveaux colorés.</p><span class="cat-tag">Puzzle</span></div></article><article class="card" data-tags="mahjong connect tuiles 90 niveaux"><a class="thumb" href="../mahjong-garden/"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/mahjong-garden/thumbnail.webp" alt="Mahjong Garden — Reliez les tuiles identiques en deux virages max sur 90 niveaux." width="1280" height="720" loading="lazy"></a><div class="card-body"><h3><a href="../mahjong-garden/">Mahjong Garden</a></h3><span class="stars" aria-hidden="true">★★★★★</span><p>Reliez les tuiles identiques en deux virages max sur 90 niveaux.</p><span class="cat-tag">Mahjong</span></div></article><article class="card" data-tags="solitaire klondike défi quotidien"><a class="thumb" href="../solitaire-royal/"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/solitaire-royal/thumbnail.webp" alt="Solitaire Royal — Le solitaire Klondike classique, défi quotidien et indices." width="1280" height="720" loading="lazy"></a><div class="card-body"><h3><a href="../solitaire-royal/">Solitaire Royal</a></h3><span class="stars" aria-hidden="true">★★★★★</span><p>Le solitaire Klondike classique, défi quotidien et indices.</p><span class="cat-tag">Cartes</span></div></article><article class="card" data-tags="serpent .io arène bots"><a class="thumb" href="../snake-arena/"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/snake-arena/thumbnail.webp" alt="Snake Arena — Mangez les orbes, devenez énorme et piégez les serpents rivaux." width="1280" height="720" loading="lazy"><span class="ribbon">NOUVEAU</span></a><div class="card-body"><h3><a href="../snake-arena/">Snake Arena</a></h3><span class="stars" aria-hidden="true">★★★★☆</span><p>Mangez les orbes, devenez énorme et piégez les serpents rivaux.</p><span class="cat-tag">Arcade</span></div></article></div></div><div class="tab-panel" data-panel="new" hidden><div class="grid"><article class="card" data-tags="idle clicker tycoon gains hors ligne"><a class="thumb" href="../capybara-tycoon/"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/capybara-tycoon/thumbnail.webp" alt="Capybara Tycoon — Touchez le capybara, bâtissez sa ville et gagnez même hors ligne." width="1280" height="720" loading="lazy"><span class="ribbon">NOUVEAU</span></a><div class="card-body"><h3><a href="../capybara-tycoon/">Capybara Tycoon</a></h3><span class="stars" aria-hidden="true">★★★★★</span><p>Touchez le capybara, bâtissez sa ville et gagnez même hors ligne.</p><span class="cat-tag">Arcade</span></div></article><article class="card" data-tags="tri de vis boulons 100 niveaux"><a class="thumb" href="../screw-sort-master/"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/screw-sort-master/thumbnail.webp" alt="Screw Sort Master — Dévissez les vis colorées dans les boîtes assorties sur 100 niveaux." width="1280" height="720" loading="lazy"><span class="ribbon">NOUVEAU</span></a><div class="card-body"><h3><a href="../screw-sort-master/">Screw Sort Master</a></h3><span class="stars" aria-hidden="true">★★★★☆</span><p>Dévissez les vis colorées dans les boîtes assorties sur 100 niveaux.</p><span class="cat-tag">Puzzle</span></div></article><article class="card" data-tags="serpent .io arène bots"><a class="thumb" href="../snake-arena/"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/snake-arena/thumbnail.webp" alt="Snake Arena — Mangez les orbes, devenez énorme et piégez les serpents rivaux." width="1280" height="720" loading="lazy"><span class="ribbon">NOUVEAU</span></a><div class="card-body"><h3><a href="../snake-arena/">Snake Arena</a></h3><span class="stars" aria-hidden="true">★★★★☆</span><p>Mangez les orbes, devenez énorme et piégez les serpents rivaux.</p><span class="cat-tag">Arcade</span></div></article><article class="card" data-tags="lancer de couteaux timing 75 étapes"><a class="thumb" href="../knife-master/"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/knife-master/thumbnail.webp" alt="Knife Master — Lancez vos couteaux dans la bûche tournante — 75 étapes avec boss." width="1280" height="720" loading="lazy"></a><div class="card-body"><h3><a href="../knife-master/">Knife Master</a></h3><span class="stars" aria-hidden="true">★★★★☆</span><p>Lancez vos couteaux dans la bûche tournante — 75 étapes avec boss.</p><span class="cat-tag">Arcade</span></div></article><article class="card" data-tags="course conduite nitro"><a class="thumb" href="../traffic-racer/"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/traffic-racer/thumbnail.webp" alt="Traffic Racer — Slalomez dans le trafic, activez le nitro et débloquez 6 voitures." width="1280" height="720" loading="lazy"></a><div class="card-body"><h3><a href="../traffic-racer/">Traffic Racer</a></h3><span class="stars" aria-hidden="true">★★★★☆</span><p>Slalomez dans le trafic, activez le nitro et débloquez 6 voitures.</p><span class="cat-tag">Course</span></div></article><article class="card" data-tags="fusion pastèque sans fin"><a class="thumb" href="../fruit-merge/"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/fruit-merge/thumbnail.webp" alt="Fruit Merge — Laissez tomber les fruits, fusionnez-les et créez la pastèque géante." width="1280" height="720" loading="lazy"></a><div class="card-body"><h3><a href="../fruit-merge/">Fruit Merge</a></h3><span class="stars" aria-hidden="true">★★★★★</span><p>Laissez tomber les fruits, fusionnez-les et créez la pastèque géante.</p><span class="cat-tag">Puzzle</span></div></article></div></div>
+    <!--/gpn-below-->
+  </section>
+  <footer class="site-footer">
+  <div class="footer-in">
+    <div>
+      <div class="footer-brand"><img src="../../../assets/images/ui/logo.png" alt="GoPlayNova logo" width="34" height="34"><span class="logo">GoPlayNova</span></div>
+      <p class="footer-about">Des jeux gratuits en ligne dans votre navigateur — sans téléchargement ni inscription. Jouez sur mobile et ordinateur, en anglais, arabe, français, espagnol et portugais.</p>
+    </div>
+    <nav aria-label="Catégories"><h4>Catégories</h4><ul>
+<li><a href="../../#most-played">Les plus joués</a></li><li><a href="../../#all-games">Tous les jeux</a></li><li><a href="../../categories/hidden-object/">Objets Cachés</a></li><li><a href="../../categories/strategy/">Stratégie</a></li><li><a href="../../articles/">Articles</a></li><li><a href="../../categories/match-3/">Match-3</a></li><li><a href="../../categories/mahjong/">Mahjong</a></li><li><a href="../../categories/puzzle/">Puzzle</a></li><li><a href="../../categories/arcade/">Arcade</a></li><li><a href="../../categories/cards/">Cartes</a></li><li><a href="../../categories/racing/">Course</a></li><li><a href="../../categories/girls/">Filles</a></li><li><a href="../../categories/sports/">Sport</a></li><li><a href="../../categories/word/">Mots</a></li></ul></nav>
+    <nav aria-label="Légal"><h4>Légal</h4><ul><li><a href="../../cookies.html">Politique relative aux cookies</a></li><li><a href="../../privacy.html">Politique de confidentialité</a></li><li><a href="../../terms.html">Conditions d&#x27;utilisation</a></li><li><a href="../../about.html">À propos</a></li><li><a href="../../contact.html">Contact</a></li></ul></nav>
+    <nav aria-label="Langues"><h4>Langues</h4><ul><li><a class="foot-lang" href="../../../pt/" hreflang="pt"><svg class="flag" viewBox="0 0 24 16" aria-hidden="true"><rect width="9.6" height="16" fill="#046a38"/><rect x="9.6" width="14.4" height="16" fill="#da291c"/><circle cx="9.6" cy="8" r="3.4" fill="#ffe900" stroke="#000" stroke-width=".4"/><circle cx="9.6" cy="8" r="1.7" fill="#da291c"/></svg><span>Portugais</span></a></li><li><a class="foot-lang" href="../../" hreflang="fr"><svg class="flag" viewBox="0 0 24 16" aria-hidden="true"><rect width="8" height="16" fill="#0055a4"/><rect x="8" width="8" height="16" fill="#fff"/><rect x="16" width="8" height="16" fill="#ef4135"/></svg><span>Français</span></a></li><li><a class="foot-lang" href="../../../es/" hreflang="es"><svg class="flag" viewBox="0 0 24 16" aria-hidden="true"><rect width="24" height="16" fill="#aa151b"/><rect y="4" width="24" height="8" fill="#f1bf00"/><rect x="5" y="6.4" width="3" height="3.6" rx=".6" fill="#aa151b"/></svg><span>Espagnol</span></a></li><li><a class="foot-lang" href="../../../" hreflang="en"><svg class="flag" viewBox="0 0 24 16" aria-hidden="true"><rect width="24" height="16" fill="#fff"/><path d="M0 0h24v2.3H0zm0 4.6h24v2.3H0zm0 4.6h24v2.3H0zm0 4.6h24V16H0z" fill="#b22234"/><rect width="11" height="8" fill="#3c3b6e"/><g fill="#fff"><circle cx="2" cy="2" r=".8"/><circle cx="5.5" cy="2" r=".8"/><circle cx="9" cy="2" r=".8"/><circle cx="3.7" cy="4" r=".8"/><circle cx="7.3" cy="4" r=".8"/><circle cx="2" cy="6" r=".8"/><circle cx="5.5" cy="6" r=".8"/><circle cx="9" cy="6" r=".8"/></g></svg><span>Anglais</span></a></li><li><a class="foot-lang" href="../../../ar/" hreflang="ar"><svg class="flag" viewBox="0 0 24 16" aria-hidden="true"><rect width="24" height="16" fill="#165d31"/><g stroke="#fff" stroke-width="1.1" stroke-linecap="round"><path d="M4 5.2c2-1.4 4 .8 6-.4s4 .6 6-.2M5 7.6c2.4-1.2 4.6.8 7-.2 2.2-.9 4 .4 6-.2" fill="none"/><path d="M4 11.4h13.5M17.5 11.4l2-1M17.5 11.4l2 1"/></g></svg><span>Arabe</span></a></li></ul></nav>
+  </div>
+  
+  <div class="footer-bottom"><span>© 2026 GoPlayNova. Tous droits réservés.</span><span>Jeux gratuits en ligne — sans téléchargement, sans inscription.</span></div>
+</footer>
+</div>
+<script>
+"use strict";
+const LANG="fr", T={"back": "Retour à tous les jeux", "sound": "Son", "full": "Plein écran", "tap": "Touchez pour commencer", "menuTitle": "Glissez les lettres, trouvez tous les mots !", "menuText": "Faites glisser votre doigt sur la roue de lettres pour former des mots et remplir le plateau. Trouvez des mots bonus pour des pièces, utilisez des indices et terminez 100 niveaux !", "play": "Jouer", "levels": "Niveaux", "daily": "Défi du jour", "gifts": "Cadeaux & calendrier", "ach": "Succès", "menu": "Menu", "shuffle": "Mélanger", "hint": "Indice", "bonus": "Bonus", "level": "Niveau", "close": "Fermer", "next": "Niveau suivant", "winTitle": "Niveau terminé !", "already": "Déjà trouvé !", "bonusWord": "Mot bonus !", "noCoins": "Pas assez de pièces !", "noBonus": "Aucun mot bonus pour l'instant — continuez !", "dailyDone": "Défi du jour terminé !", "chestOpened": "Coffre d'étoiles ouvert !", "wordsFound": "Mots trouvés", "streak": "Jours de suite", "giftReady": "Votre cadeau du jour est prêt ! Revenez chaque jour pour allonger votre série.", "giftDone": "Cadeau réclamé. Revenez demain !", "claim": "Réclamer", "achFirst": "Trouvez votre premier mot", "achW50": "Trouvez 50 mots", "achW200": "Trouvez 200 mots", "achB25": "Trouvez 25 mots bonus", "achL25": "Atteignez le niveau 26", "achL50": "Atteignez le niveau 51", "achS100": "Gagnez 100 étoiles", "achStreak": "Série de cadeaux de 7 jours", "continue": "Continuer"}, LEVELS=[{"l":"epru","w":["pre","pur","peur"]},{"l":"aeim","w":["ame","mai","amie"]},{"l":"ceru","w":["cru","rue","recu"]},{"l":"aemr","w":["ame","mer","rame"]},{"l":"acpr","w":["cap","car","parc"]},{"l":"ceoru","w":["rue","recu","roue","coeur"]},{"l":"aeimr","w":["amie","raie","rame","aimer"]},{"l":"eprsu","w":["pre","sur","peur","super"]},{"l":"eorsu","w":["ours","rose","roue","soeur"]},{"l":"deirv","w":["dire","ride","rive","vider"]},{"l":"cersu","w":["cru","sur","recu","sucre"]},{"l":"dorsu","w":["sou","sud","ours","sourd"]},{"l":"aegim","w":["ame","ami","amie","image"]},{"l":"cortu","w":["cru","cout","tour","court"]},{"l":"einrv","w":["vin","rien","rive","venir"]},{"l":"aeprt","w":["art","pate","rate","taper"]},{"l":"oprst","w":["port","sort","trop","sport"]},{"l":"ainps","w":["pin","pain","sain","sapin"]},{"l":"eoprt","w":["pre","port","trop","porte"]},{"l":"eilpu","w":["peu","lieu","pile","pluie"]},{"l":"eilnp","w":["ile","lien","pile","plein"]},{"l":"eilrv","w":["ile","lire","rive","livre"]},{"l":"ailnp","w":["pin","pain","plan","lapin"]},{"l":"aelmp","w":["ame","lame","pale","lampe"]},{"l":"ejoru","w":["rue","jour","roue","jouer"]},{"l":"acelm","w":["ame","lac","mal","lame","calme"]},{"l":"adeir","w":["dire","rade","raid","ride","aider"]},{"l":"efilt","w":["fil","ile","lit","tel","filet"]},{"l":"eoruv","w":["rue","ver","roue","vouer"]},{"l":"eirrv","w":["ver","rire","rive","virer"]},{"l":"aeirt","w":["art","raie","rate","taire"]},{"l":"eemrs","w":["mer","mere","seme","semer"]},{"l":"aelsu","w":["eau","sel","seul","saule"]},{"l":"cehru","w":["cru","rue","recu","ruche"]},{"l":"eortu","w":["rue","roue","tour","route"]},{"l":"eiprv","w":["pre","ver","rive","prive"]},{"l":"elopu","w":["peu","pou","loup","poule"]},{"l":"aeglp","w":["gel","page","pale","plage"]},{"l":"ainop","w":["pan","pin","pain","piano"]},{"l":"aimpr","w":["ami","mai","pari","parmi"]},{"l":"aellm","w":["ame","mal","lame","malle"]},{"l":"elopu","w":["peu","pou","loup","loupe"]},{"l":"eefmr","w":["fee","mer","mere","ferme"]},{"l":"cerux","w":["cru","rue","recu","creux"]},{"l":"acert","w":["art","car","rate","carte"]},{"l":"ceorsu","w":["ours","coeur","soeur","sucre","source"]},{"l":"eilorv","w":["lire","velo","livre","voler","voiler"]},{"l":"aeimrt","w":["rame","rate","aimer","taire","maitre"]},{"l":"eforsu","w":["oeuf","ours","roue","soeur","soufre"]},{"l":"eiorst","w":["site","soir","tres","sorte","toiser"]},{"l":"eeilrv","w":["lire","reel","lever","livre","reveil"]},{"l":"eloptu","w":["pou","loup","loupe","poule","poulet"]},{"l":"aceimn","w":["mai","amie","mine","mince","cinema"]},{"l":"aegnrt","w":["gant","gare","etang","nager","argent"]},{"l":"eenrtv","w":["rene","vent","vert","terne","venter"]},{"l":"aegruv","w":["ver","gare","veau","vague","vaguer"]},{"l":"aersuv","w":["eau","sur","veau","suave","sauver"]},{"l":"aegmnr","w":["ame","gare","rame","nager","manger"]},{"l":"acenrt","w":["car","rate","carte","ecran","carnet"]},{"l":"eilotv","w":["ile","oeil","velo","vite","violet"]},{"l":"aelruv","w":["rue","ver","veau","laver","valeur"]},{"l":"eirstu","w":["rue","site","tres","suite","situer"]},{"l":"eerrst","w":["tres","reste","serre","terre","rester"]},{"l":"eoprrt","w":["pre","port","trop","porte","porter"]},{"l":"emnort","w":["mer","mot","mont","metro","monter"]},{"l":"aimnos","w":["mai","nom","mais","mois","sain","maison"]},{"l":"aeglnu","w":["ane","eau","gel","lune","nuage","langue"]},{"l":"eefmrr","w":["fee","mer","mere","ferme","frere","fermer"]},{"l":"eilort","w":["ile","roi","tel","lire","oeil","orteil"]},{"l":"adeimn","w":["ame","mai","nid","amie","mine","demain"]},{"l":"aenrtv","w":["ane","art","rate","vent","vert","vanter"]},{"l":"iorssu","w":["roi","sou","sur","ours","soir","souris"]},{"l":"eillos","w":["loi","sel","sol","oeil","soie","soleil"]},{"l":"einrst","w":["rien","sein","site","serin","tenir","sentir"]},{"l":"anoprt","w":["art","pan","pont","port","trop","patron"]},{"l":"eeilot","w":["ete","ile","loi","tel","oeil","etoile"]},{"l":"ceilnt","w":["ile","lit","tel","ciel","lien","client"]},{"l":"einrrt","w":["rien","rire","tenir","tirer","trier","ternir"]},{"l":"eginrs","w":["gris","rien","sein","serin","singe","signer"]},{"l":"adeims","w":["ame","ami","mai","amie","mais","samedi"]},{"l":"cceopu","w":["cou","eco","peu","pou","puce","occupe"]},{"l":"ilmnou","w":["loi","mou","nom","oui","lion","moulin"]},{"l":"acelnr","w":["ane","car","lac","ecran","lance","lancer"]},{"l":"egilnt","w":["gel","ile","lit","tel","lien","gentil"]},{"l":"abclno","w":["bol","bon","col","lac","blanc","balcon"]},{"l":"aeimrst","w":["mars","site","aimer","taire","maitre","tamiser"]},{"l":"cceopru","w":["peur","puce","roue","coeur","occupe","occuper"]},{"l":"deeinrv","w":["dire","veine","venir","vider","vendre","devenir"]},{"l":"eiilorv","w":["velo","voir","livre","voler","voiler","voilier"]},{"l":"adeilrv","w":["raie","vrai","aider","avril","vider","valider"]},{"l":"aceinrt","w":["rate","carte","tenir","train","carnet","certain"]},{"l":"cilorsu","w":["cil","loi","ours","soir","souci","sourcil"]},{"l":"eoprssu","w":["peur","rose","repos","soeur","super","pousser"]},{"l":"eiorruv","w":["roue","voie","virer","vouer","ouvrir","ouvrier"]},{"l":"cehortu","w":["cout","recu","court","route","ruche","toucher"]},{"l":"aeegnrt","w":["gant","etang","nager","terne","argent","etrange"]},{"l":"cdeortu","w":["recu","roue","coude","court","route","docteur"]},{"l":"eiorrsu","w":["ours","rose","roue","soeur","surir","sourire"]},{"l":"ceeortu","w":["roue","tour","coeur","court","route","ecouter"]},{"l":"emoprrt","w":["port","trop","metro","porte","porter","tromper"]}], DICT=new Set(["abeille","acide","affiche","affreux","agneau","aider","aigle","aimer","aller","ame","ami","amie","ancien","ane","animal","annee","aout","arbre","argent","art","assez","aube","aucun","automne","avant","avril","bague","baie","bain","balai","balcon","baleine","balle","banane","banjo","banque","baraque","barbe","beau","bebe","bec","beurre","bientot","biere","billet","blanc","bleu","boire","bol","bon","bonbon","bonus","bougie","bouton","brosse","bureau","but","cabane","cafe","calme","camion","canard","canoe","cap","cape","car","carnet","carotte","carte","cascade","cave","cerf","cerise","certain","chaine","chaise","chambre","champ","chanson","chanter","chapeau","chat","chateau","chaton","chaud","cheque","cheval","cheveu","chevre","chien","chiot","choisir","ciel","cil","cinema","citron","client","cochon","coeur","col","colle","compter","concert","connu","conte","cor","corps","cosmos","cou","couche","coude","couleur","courir","court","cout","couteau","crabe","crayon","creme","creux","cri","cru","cuisine","cuit","cuvette","danser","dauphin","decider","demain","dent","detroit","dette","devant","devenir","dinde","dire","diriger","docteur","doigt","dormir","double","dur","eau","eclipse","eco","ecole","ecouter","ecran","ecrire","ecurie","effacer","eglise","eleve","enfant","entrer","epargne","epee","epice","esperer","essayer","etang","ete","etoile","etrange","etudier","fable","fache","facture","faible","falaise","famille","fee","femme","fenetre","ferme","fermer","feu","feuille","fevrier","fil","filet","fille","film","fin","finir","fleche","fleur","foi","fonce","foret","fort","fou","foulard","fourmi","fraise","frapper","frere","fromage","front","futur","gagner","gai","gant","garcon","garder","gare","gateau","gaz","gel","gentil","girafe","glisser","globe","golfe","gorge","gout","grace","grandir","grange","gratuit","grimper","gris","guitare","habiter","hache","haie","hanche","harpe","haut","herbe","heure","heureux","hibou","homme","honte","hotel","humble","hutte","iceberg","ici","igloo","ignorer","ile","image","jambe","jardin","jaune","jeu","jeudi","jouer","jour","jungle","jus","juste","lac","lacet","lagon","laisser","lait","lame","lampe","lance","lancer","langue","lapin","large","lavabo","laver","legende","lettre","lever","lien","lieu","lion","lire","lit","livre","loi","long","loup","loupe","lourd","lumiere","lundi","lune","magasin","mai","maillot","mais","maison","maitre","mal","malle","manger","manteau","marche","marcher","marin","marron","mars","matin","mechant","melon","meme","mer","mere","mesurer","meteore","metro","mettre","midi","mince","mine","minuit","moderne","mois","mollet","mont","monter","montrer","mot","mou","moulin","mouton","mur","musee","musique","mythe","nager","neige","nerf","nez","nid","noeud","noir","nom","nord","nuage","nuit","oasis","obliger","occupe","occuper","octobre","oeil","oeuf","office","oignon","oiseau","onde","orange","orteil","oui","ours","outil","ouvrier","ouvrir","page","pain","paix","pale","pan","papier","paquet","parc","pari","parmi","partout","passe","pate","patron","payer","peche","pecheur","peigner","peintre","pencher","pendule","penser","perdre","pere","petit","peu","peur","peureux","photo","phrase","piano","pichet","pied","pierre","pile","pin","plage","plan","plateau","plein","pleurer","pluie","poche","poele","poire","poisson","poli","pomme","pont","port","porte","porter","pot","potager","pou","poulain","poule","poulet","pourri","pousser","pouvoir","pre","premier","presser","prime","prince","prive","prudent","public","publier","puce","pur","rade","radio","raid","raie","raisin","rame","ramener","rate","rayon","recif","recu","reculer","reel","reine","renard","rendre","rene","renne","rentrer","reparer","repeter","repos","requin","reseau","reste","rester","resumer","retirer","reveil","reveler","reviser","revue","ride","rien","rire","rive","riviere","riz","roder","roi","roman","ronfler","rose","roue","rouge","route","ruban","ruche","rue","ruminer","sable","sac","sage","sain","salade","salir","salon","samedi","sapin","satin","sauce","sauf","saule","saut","sauver","savoir","savon","sec","secher","sein","sel","selle","semaine","sembler","seme","semelle","semer","sentir","serin","serpe","serpent","serre","serrer","servir","seul","seve","siffler","sifflet","signer","simple","singe","sinon","sirop","site","situer","six","ski","soeur","soie","soin","soir","sol","soldat","soleil","sombre","sombrer","son","songe","sonner","sort","sorte","sortir","sou","souci","soufre","soupe","source","sourcil","sourd","sourire","souris","special","sport","stand","statue","stock","studio","style","stylo","suave","subir","sucre","sud","sueur","suffire","suif","suite","suivre","super","sur","sureau","surgir","surir","surtout","table","taiga","taire","talon","tamiser","taniere","taper","tarder","tasse","tater","taxi","tel","temps","tendre","tenir","terne","ternir","terre","the","tigre","timbre","tinter","tirer","toiser","toit","tomate","tomber","tondre","tordre","tortue","toucher","tour","tourner","tousser","train","traiter","tres","tricher","trier","triste","tromper","trop","trotter","trouver","tuba","ukulele","usage","usine","vache","vague","vaguer","valeur","valider","vallee","vanter","veau","veine","velo","vendre","venerer","venir","vent","venter","ver","vert","veste","viande","vide","vider","vieux","vif","village","ville","vin","vingt","violet","virer","visage","visser","vite","vivre","voie","voiler","voilier","voir","voisin","voix","volcan","voler","voleter","voter","vouer","vouloir","voyager","vrai","vrombir","zebre"]);
+const MB="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/";
+const $=id=>document.getElementById(id);
+const BGS=["bg-meadow","bg-beach","bg-mountains","bg-night"];
+let save;
+try{save=JSON.parse(localStorage.getItem("wordQuestSaveV1"))||null}catch(e){save=null}
+if(!save||typeof save!=="object")save={};
+save.coins=save.coins??120; save.streak=save.streak??0; save.lastGift=save.lastGift??"";
+save.giftDays=save.giftDays||[]; save.chests=save.chests||[]; save.ach=save.ach||{};
+save.sound=save.sound!==false; save.prog=save.prog||{};
+if(!save.prog[LANG])save.prog[LANG]={unlocked:1,stars:{},dailyDone:"",bonusTotal:0,wordsFound:0};
+const P=save.prog[LANG];
+function persist(){try{localStorage.setItem("wordQuestSaveV1",JSON.stringify(save))}catch(e){}}
+let cur=1,mode="level",words=[],found=new Set(),bonusFound=new Set(),hintsUsed=0,sel=[],dragging=false,wheel=[];
+const audio={};
+["click","letter","word","bonus","bad","coin","hint","shuffle","chest","win"].forEach(n=>{const a=new Audio(MB+"audio/word-quest/"+n+".mp3");a.preload="auto";audio[n]=a});
+const music=new Audio(MB+"audio/word-quest/music.mp3");music.loop=true;music.volume=.32;
+function sfx(n){if(!save.sound)return;try{const a=audio[n];a.currentTime=0;a.play().catch(()=>{})}catch(e){}}
+function startMusic(){if(save.sound)music.play().catch(()=>{})}
+function totalStars(){return Object.values(P.stars).reduce((a,b)=>a+b,0)}
+function note(msg){$("hudNote").textContent=msg||""}
+function hud(){
+  $("hudLevel").textContent=(mode==="daily"?T.daily:T.level+" "+cur);
+  $("hudStars").textContent=totalStars();
+  $("hudCoins").textContent=save.coins;
+  $("hudBonus").textContent="💎 "+bonusFound.size;
+  $("hintLbl").textContent=T.hint+" · 25";
+  $("bonusLbl").textContent=T.bonus+" "+bonusFound.size;
+  $("soundBtn").textContent=save.sound?"🔊":"🔇";
+}
+function shuffleArr(a){for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
+function seededLevel(dateStr){
+  let h=2166136261;for(const c of dateStr+LANG){h^=c.charCodeAt(0);h=Math.imul(h,16777619)}
+  return 1+(Math.abs(h)%LEVELS.length);
+}
+function loadLevel(n,m){
+  cur=n;mode=m||"level";
+  const L=LEVELS[n-1];words=L.w.slice();found=new Set();bonusFound=new Set();hintsUsed=0;sel=[];
+  $("bg").src=MB+"images/word-quest/"+BGS[Math.floor((n-1)/25)%4]+".webp";
+  $("disc").src=MB+"images/word-quest/"+(totalStars()>=60?"disc-teal":"disc-wood")+".png";
+  renderGrid();buildWheel(shuffleArr(L.l.split("")));preview();hud();note("");
+}
+function renderGrid(){
+  const g=$("grid");g.innerHTML="";
+  const maxLen=Math.max(...words.map(w=>w.length));
+  const ts=Math.min(42,Math.floor((Math.min(innerWidth,470)-40)/maxLen)-4);
+  g.style.setProperty("--ts",Math.max(26,ts)+"px");
+  words.forEach((w,wi)=>{
+    const row=document.createElement("div");row.className="wrow";
+    [...w].forEach((ch,ci)=>{
+      const t=document.createElement("div");t.className="tile";t.dataset.w=wi;t.dataset.c=ci;
+      t.innerHTML='<span class="lt">'+ch+"</span>";row.appendChild(t);
+    });
+    g.appendChild(row);
+  });
+}
+function buildWheel(letters){
+  wheel=letters;
+  document.querySelectorAll(".letter").forEach(e=>e.remove());
+  const wrap=$("wheelWrap"),n=letters.length;
+  letters.forEach((ch,i)=>{
+    const b=document.createElement("button");b.className="letter";b.textContent=ch;b.dataset.i=i;
+    const ang=-Math.PI/2+i*2*Math.PI/n;
+    b.style.left=(50+36*Math.cos(ang))+"%";b.style.top=(50+36*Math.sin(ang))+"%";
+    wrap.appendChild(b);
+  });
+  drawLine();
+}
+function drawLine(){
+  const pts=sel.map(i=>{const b=document.querySelector('.letter[data-i="'+i+'"]');return b?parseFloat(b.style.left)+","+parseFloat(b.style.top):""}).join(" ");
+  $("line").setAttribute("points",pts);
+}
+function preview(state){
+  const pv=$("preview");pv.className=state||"";pv.id="preview";pv.innerHTML="";
+  sel.forEach(i=>{const s=document.createElement("span");s.className="pv";s.textContent=wheel[i];pv.appendChild(s)});
+}
+function clearSel(){sel=[];document.querySelectorAll(".letter.sel").forEach(e=>e.classList.remove("sel"));drawLine();preview()}
+function pick(i){
+  if(sel.includes(i)){
+    if(sel.length>1&&sel[sel.length-2]===i){const r=sel.pop();document.querySelector('.letter[data-i="'+r+'"]').classList.remove("sel");sfx("click");drawLine();preview()}
+    return;
+  }
+  sel.push(i);document.querySelector('.letter[data-i="'+i+'"]').classList.add("sel");
+  sfx("letter");drawLine();preview();
+  if(navigator.vibrate)navigator.vibrate(8);
+}
+function submit(){
+  if(sel.length<3){clearSel();return}
+  const w=sel.map(i=>wheel[i]).join("");
+  const wi=words.indexOf(w);
+  if(wi>=0&&!found.has(wi)){
+    found.add(wi);P.wordsFound++;sfx("word");preview("good");
+    document.querySelectorAll('.tile[data-w="'+wi+'"]').forEach((t,k)=>{t.classList.add("found");t.style.animationDelay=(k*0.07)+"s"});
+    save.coins+=w.length*2;note("+"+(w.length*2)+" 🪙");
+    setTimeout(clearSel,260);hud();persist();
+    if(found.size===words.length)setTimeout(winLevel,650);
+  }else if(wi>=0){note(T.already);sfx("bad");preview("bad");setTimeout(clearSel,300)}
+  else if(DICT.has(w)&&!bonusFound.has(w)){
+    bonusFound.add(w);P.bonusTotal++;sfx("bonus");preview("good");
+    save.coins+=10;note(T.bonusWord+" +10 🪙");setTimeout(clearSel,260);hud();persist();
+  }else if(DICT.has(w)){note(T.already);sfx("bad");preview("bad");setTimeout(clearSel,300)}
+  else{sfx("bad");preview("bad");setTimeout(clearSel,300)}
+}
+const wrap=$("wheelWrap");
+function letterAt(x,y){
+  let best=-1,bd=1e9;
+  document.querySelectorAll(".letter").forEach(b=>{
+    const r=b.getBoundingClientRect(),cx=r.left+r.width/2,cy=r.top+r.height/2;
+    const d=(x-cx)*(x-cx)+(y-cy)*(y-cy);
+    if(d<bd){bd=d;best=+b.dataset.i}
+  });
+  const r=wrap.getBoundingClientRect();
+  return bd<Math.pow(r.width*0.16,2)?best:-1;
+}
+wrap.addEventListener("pointerdown",e=>{e.preventDefault();dragging=true;wrap.setPointerCapture(e.pointerId);const i=letterAt(e.clientX,e.clientY);if(i>=0)pick(i)});
+wrap.addEventListener("pointermove",e=>{if(!dragging)return;const i=letterAt(e.clientX,e.clientY);if(i>=0)pick(i)});
+wrap.addEventListener("pointerup",()=>{if(dragging){dragging=false;submit()}});
+wrap.addEventListener("pointercancel",()=>{dragging=false;clearSel()});
+$("shuffleBtn").onclick=()=>{sfx("shuffle");clearSel();buildWheel(shuffleArr(wheel.slice()))};
+$("hintBtn").onclick=()=>{
+  const left=words.map((w,i)=>i).filter(i=>!found.has(i));
+  if(!left.length)return;
+  if(save.coins<25){note(T.noCoins);sfx("bad");return}
+  save.coins-=25;hintsUsed++;sfx("hint");
+  const wi=left[Math.floor(Math.random()*left.length)];
+  const tiles=[...document.querySelectorAll('.tile[data-w="'+wi+'"]:not(.hinted)')];
+  const t=tiles.find(t=>!t.querySelector(".lt").offsetParent)||tiles[0];
+  const hidden=tiles.filter(t=>getComputedStyle(t.querySelector(".lt")).visibility==="hidden");
+  (hidden[0]||tiles[0]).classList.add("hinted");
+  hud();persist();
+};
+$("bonusBtn").onclick=()=>{note(bonusFound.size?[...bonusFound].join(" · ").toUpperCase():T.noBonus);sfx("click")};
+function confetti(){
+  const board=document.querySelector(".board");
+  for(let i=0;i<26;i++){
+    const im=document.createElement("img");im.className="confetti";
+    im.src=MB+"images/word-quest/"+(i%3?"star":"coin")+".png";
+    im.style.left=Math.random()*94+"%";im.style.animationDuration=(1.4+Math.random()*1.4)+"s";
+    im.style.animationDelay=(Math.random()*.5)+"s";
+    board.appendChild(im);setTimeout(()=>im.remove(),3600);
+  }
+}
+function winLevel(){
+  sfx("win");confetti();
+  const stars=hintsUsed===0?3:(hintsUsed<=2?2:1);
+  let reward=20+stars*10,extra="";
+  if(mode==="daily"){
+    const today=new Date().toISOString().slice(0,10);
+    if(P.dailyDone!==today){P.dailyDone=today;reward+=50;extra=T.dailyDone}
+  }else{
+    if(!P.stars[cur]||stars>P.stars[cur])P.stars[cur]=stars;
+    if(cur>=P.unlocked&&cur<LEVELS.length)P.unlocked=cur+1;
+    if(cur%10===0&&!save.chests.includes(LANG+cur)){
+      save.chests.push(LANG+cur);reward+=100;extra=T.chestOpened;sfx("chest");
+    }
+  }
+  save.coins+=reward;checkAch();persist();hud();
+  $("winTitle").textContent=T.winTitle;
+  $("winStars").innerHTML=[1,2,3].map(i=>'<img class="s'+i+(i<=stars?"":" off")+'" src="'+MB+'images/word-quest/star.png" alt="★">').join("");
+  $("winText").textContent="+"+reward+" 🪙"+(extra?" · "+extra:"");
+  $("nextBtn").textContent=mode==="daily"||cur>=LEVELS.length?T.menu:T.next+" ▶";
+  $("winOv").classList.remove("hidden");
+}
+$("nextBtn").onclick=()=>{$("winOv").classList.add("hidden");sfx("click");
+  if(mode==="daily"||cur>=LEVELS.length)showMenu();else loadLevel(cur+1)};
+$("winMenuBtn").onclick=()=>{$("winOv").classList.add("hidden");showMenu()};
+function achDefs(){
+  return [
+    ["first",T.achFirst,P.wordsFound>=1],["w50",T.achW50,P.wordsFound>=50],
+    ["w200",T.achW200,P.wordsFound>=200],["b25",T.achB25,P.bonusTotal>=25],
+    ["lvl25",T.achL25,P.unlocked>25],["lvl50",T.achL50,P.unlocked>50],
+    ["stars100",T.achS100,totalStars()>=100],["streak7",T.achStreak,save.streak>=7]
+  ];
+}
+function checkAch(){achDefs().forEach(([id,,ok])=>{if(ok&&!save.ach[LANG+id]){save.ach[LANG+id]=1;save.coins+=30;note("🏆 +30 🪙")}})}
+function statsHtml(){
+  return T.level+" "+Math.min(P.unlocked,LEVELS.length)+" / "+LEVELS.length+"<br>"+
+    "⭐ "+totalStars()+" · 🪙 "+save.coins+"<br>"+
+    T.wordsFound+": "+P.wordsFound+" · "+T.bonus+": "+P.bonusTotal+"<br>"+
+    "🔥 "+T.streak+": "+save.streak;
+}
+function showMenu(){
+  $("playBtn").textContent="▶ "+(P.unlocked>1?T.continue+" · "+T.level+" "+Math.min(P.unlocked,LEVELS.length):T.play);
+  $("statsBox").innerHTML=statsHtml();
+  $("menuOv").classList.remove("hidden");hud();
+}
+function hideOverlays(){document.querySelectorAll(".overlay").forEach(o=>o.classList.add("hidden"))}
+function playFullscreen(){const st=$("stage");if(st.requestFullscreen&&!document.fullscreenElement)st.requestFullscreen().catch(()=>{})}
+$("playBtn").onclick=()=>{sfx("click");startMusic();hideOverlays();playFullscreen();loadLevel(Math.min(P.unlocked,LEVELS.length))};
+$("menuBtn").onclick=()=>{sfx("click");hideOverlays();showMenu()};
+$("levelsBtn").onclick=()=>{
+  sfx("click");const g=$("lvlGrid");g.innerHTML="";
+  for(let i=1;i<=LEVELS.length;i++){
+    const b=document.createElement("button");const st=P.stars[i]||0;
+    b.innerHTML=i+'<span class="st">'+"★".repeat(st)+'<span class="off">'+"★".repeat(3-st)+"</span></span>";
+    b.disabled=i>P.unlocked;if(i===Math.min(P.unlocked,LEVELS.length))b.className="cur";
+    b.onclick=()=>{hideOverlays();startMusic();playFullscreen();loadLevel(i)};
+    g.appendChild(b);
+  }
+  hideOverlays();$("levelsOv").classList.remove("hidden");
+};
+$("dailyBtn").onclick=()=>{
+  sfx("click");startMusic();hideOverlays();playFullscreen();
+  loadLevel(seededLevel(new Date().toISOString().slice(0,10)),"daily");
+  note(T.daily);
+};
+function giftState(){
+  const today=new Date(),iso=today.toISOString().slice(0,10);
+  const yest=new Date(today-864e5).toISOString().slice(0,10);
+  return {iso,can:save.lastGift!==iso,keepStreak:save.lastGift===yest||save.lastGift===iso};
+}
+$("giftBtn").onclick=()=>{
+  sfx("click");const {iso,can}=giftState();
+  $("giftText").textContent=can?T.giftReady:T.giftDone+" 🔥 "+save.streak;
+  $("claimBtn").textContent="🎁 "+T.claim+" +"+(30+Math.min(save.streak,6)*10)+" 🪙";
+  $("claimBtn").style.display=can?"":"none";
+  const now=new Date(),y=now.getFullYear(),m=now.getMonth();
+  const days=new Date(y,m+1,0).getDate();let html="";
+  for(let d=1;d<=days;d++){
+    const diso=y+"-"+String(m+1).padStart(2,"0")+"-"+String(d).padStart(2,"0");
+    html+='<div class="'+(diso===iso?"today":save.giftDays.includes(diso)?"done":"")+'">'+d+"</div>";
+  }
+  $("calGrid").innerHTML=html;
+  hideOverlays();$("giftOv").classList.remove("hidden");
+};
+$("claimBtn").onclick=()=>{
+  const {iso,can,keepStreak}=giftState();if(!can)return;
+  save.streak=keepStreak?save.streak+1:1;save.lastGift=iso;save.giftDays.push(iso);
+  save.coins+=30+Math.min(save.streak-1,6)*10;sfx("coin");checkAch();persist();hud();
+  $("giftBtn").onclick();
+};
+$("achBtn").onclick=()=>{
+  sfx("click");
+  $("achList").innerHTML=achDefs().map(([id,label,ok])=>
+    (save.ach[LANG+id]||ok?"🏆":"🔒")+" "+label).join("<br>");
+  hideOverlays();$("achOv").classList.remove("hidden");
+};
+document.querySelectorAll("[data-close]").forEach(b=>b.onclick=()=>{hideOverlays();showMenu()});
+$("soundBtn").onclick=()=>{save.sound=!save.sound;persist();hud();if(save.sound){startMusic();sfx("click")}else music.pause()};
+$("fullBtn").onclick=()=>{if(document.fullscreenElement)document.exitFullscreen();else playFullscreen()};
+$("backBtn").onclick=e=>{if(document.fullscreenElement){e.preventDefault();document.exitFullscreen();setTimeout(()=>location.href=$("backBtn").href,150)}};
+let splashGone=false;
+function hideSplash(){if(splashGone)return;splashGone=true;$("splash").classList.add("gone");setTimeout(()=>$("splash").remove(),600)}
+$("splash").addEventListener("click",()=>{hideSplash();startMusic()});
+setTimeout(hideSplash,1900);
+loadLevel(Math.min(P.unlocked,LEVELS.length));
+showMenu();
+</script>
+<script src="../../../assets/js/portal.js?v=3"></script>
+</body>
+</html>
