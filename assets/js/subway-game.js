@@ -204,11 +204,11 @@ lang=['en','ar','fr'].includes(document.documentElement.lang)?document.documentE
 // ---------- Assets & audio ----------
 const SFX={};
 const enhanced=new Set(['step','jump','slide','land','crash','pain']);
-const volumes={step:.38,jump:.54,slide:.62,land:.57,crash:.70,pain:.64,coin:.65,horn:.52,whoosh:.48};
+const volumes={step:.38,jump:.54,slide:.62,land:.57,crash:.70,pain:1,coin:.65,horn:.52,whoosh:.48};
 ['coin','jump','slide','whoosh','crash','powerup','click','chest','win','gameover','shield','step','land','horn','pain'].forEach(n=>{
   const count=n==='coin'||n==='step'?3:1;
   SFX[n]={next:0,pool:Array.from({length:count},()=>{
-    const a=new Audio(AUD+n+(enhanced.has(n)?'-v2':'')+'.mp3');a.preload='auto';a.volume=volumes[n]??.72;return a;
+    const a=new Audio(AUD+n+(n==='pain'?'-v3':enhanced.has(n)?'-v2':'')+'.mp3');a.preload='auto';a.volume=volumes[n]??.72;return a;
   })};
 });
 const music=new Audio(AUD+'music.mp3');music.loop=true;music.volume=.38;
@@ -287,29 +287,41 @@ function ensureTrack(){
     nextRowDist=seg.nextDist;
   }
   while(nextCoinDist<playerDist+190){
-    spawnCoins(nextCoinDist); nextCoinDist+=14+rng()*22;
+    const spread=spawnCoins(nextCoinDist); nextCoinDist+=Math.max(14,spread+3)+rng()*10;
   }
   rows=rows.filter(r=>r.dist+18>playerDist-6);
   coinsArr=coinsArr.filter(c=>!c.got&&c.dist>playerDist-6);
   powersArr=powersArr.filter(p=>!p.got&&p.dist>playerDist-6);
 }
 function spawnCoins(d){
-  const kind=rng();
+  const kind=rng(),expectedSpeed=Math.min(33,Math.sqrt(13.5*13.5+2*.32*d));
   if(kind<0.12&&playerDist>120){
     const types=['magnet','shield','sneakers','jetpack'];
     powersArr.push({dist:d+6,lane:Math.floor(rng()*3),type:types[Math.floor(rng()*4)],got:false});
-    return;
+    return 12;
   }
   const laneC=Math.floor(rng()*3);
   if(kind<0.55){
-    const n=5+Math.floor(rng()*5);
-    for(let i=0;i<n;i++)coinsArr.push({dist:d+i*2.2,lane:laneC,h:0.55,got:false});
-  }else if(kind<0.8){
-    for(let i=0;i<7;i++){const f=i/6;coinsArr.push({dist:d+i*2.0,lane:laneC,h:0.55+Math.sin(f*Math.PI)*1.5,got:false});}
-  }else{
-    let l=laneC;
-    for(let i=0;i<9;i++){coinsArr.push({dist:d+i*2.4,lane:l,h:0.55,got:false});if(i%3===2)l=Math.max(0,Math.min(2,l+(rng()<0.5?-1:1)));}
+    const n=5+Math.floor(rng()*5),step=Math.max(2,expectedSpeed*.095);
+    for(let i=0;i<n;i++)coinsArr.push({dist:d+i*step,lane:laneC,h:0.7,got:false});
+    return n*step;
   }
+  if(kind<0.8){
+    // A jump covers increasingly more track at higher speed. Space the entire arc
+    // across that distance and place each coin at the corresponding jump height.
+    const span=expectedSpeed*(2*JUMP_SPEED/JUMP_GRAVITY),n=11;
+    for(let i=0;i<n;i++){
+      const f=i/(n-1);
+      coinsArr.push({dist:d+span*f,lane:laneC,h:.7+2.35*Math.sin(f*Math.PI),got:false});
+    }
+    return span;
+  }
+  let l=laneC,step=Math.max(2.2,expectedSpeed*.105);
+  for(let i=0;i<9;i++){
+    coinsArr.push({dist:d+i*step,lane:l,h:.7,got:false});
+    if(i%3===2)l=Math.max(0,Math.min(2,l+(rng()<0.5?-1:1)));
+  }
+  return 9*step;
 }
 function startRun(m){
   if(!view||!view.streetRunner.mixer){
@@ -365,7 +377,7 @@ function hitObstacle(type,row,hitLane){
   if(chaseTime>0)return true;
   chaseTime=12;stumbleT=.42;hitGrace=.78;
   speed=Math.max(13.5,speed*.78);
-  inputBuf=makeBuffer();sfx('pain',1.08);sfx('crash',1.15);buzz([45,30,45]);
+  inputBuf=makeBuffer();sfx('crash',1.15);setTimeout(()=>sfx('pain',1.02),125);buzz([45,30,45]);
   note(t('chaseStarted'));
   if(view){view.impact(type);view.shake(.16,.3);}
   if(type==='train'){
@@ -377,7 +389,7 @@ function hitObstacle(type,row,hitLane){
 }
 function endRun(crashed,type){
   state='over';dead=crashed;crashType=type||'';crashTravel=0;inputBuf=makeBuffer();touchStart=null;musicOn(false);
-  sfx(crashed?'crash':'gameover');if(crashed)sfx('pain',.90);
+  sfx(crashed?'crash':'gameover');if(crashed)setTimeout(()=>sfx('pain',.92),145);
   if(crashed){buzz([50,35,90]);dtScale=1;
     if(view){view.deadAt=view.time;view.shake(type==='train'?.32:.21,.40);view.impact(type);}
 
