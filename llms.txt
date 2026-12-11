@@ -1,0 +1,51 @@
+# GoPlayNova
+
+> GoPlayNova (https://goplaynova.com/) is a free online games portal. All games play instantly in the browser on phone, tablet and desktop — no downloads, no sign-up, no login. The site is published in five languages: English (default), Arabic, French, Spanish and Portuguese.
+
+## Languages
+
+- English: https://goplaynova.com/
+- Arabic (العربية): https://goplaynova.com/ar/
+- French (Français): https://goplaynova.com/fr/
+- Spanish (Español): https://goplaynova.com/es/
+- Portuguese (Português): https://goplaynova.com/pt/
+
+## Game categories
+
+- Puzzle: https://goplaynova.com/categories/puzzle/
+- Arcade: https://goplaynova.com/categories/arcade/
+- Match-3: https://goplaynova.com/categories/match-3/
+- Mahjong: https://goplaynova.com/categories/mahjong/
+- Cards: https://goplaynova.com/categories/cards/
+- Racing: https://goplaynova.com/categories/racing/
+- Girls: https://goplaynova.com/categories/girls/
+- Sports: https://goplaynova.com/categories/sports/
+- Strategy: https://goplaynova.com/categories/strategy/
+- Hidden Objects: https://goplaynova.com/categories/hidden-object/
+- Word: https://goplaynova.com/categories/word/
+
+## Popular games
+
+- Jewel Quest (match-3, 100 levels): https://goplaynova.com/games/jewel-quest/
+- Bubble Pop Kingdom (bubble shooter): https://goplaynova.com/games/bubble-pop-kingdom/
+- Mahjong Garden: https://goplaynova.com/games/mahjong-garden/
+- Solitaire Royal (Klondike solitaire): https://goplaynova.com/games/solitaire-royal/
+- Subway Sprint (endless runner): https://goplaynova.com/games/subway-sprint/
+- Snake Arena: https://goplaynova.com/games/snake-arena/
+- Block Nova (block puzzle): https://goplaynova.com/games/block-nova/
+- Fruit Merge: https://goplaynova.com/games/fruit-merge/
+- Tower Defense Kingdom: https://goplaynova.com/games/tower-defense-kingdom/
+- Escape Room Mysteries: https://goplaynova.com/games/escape-room-mysteries/
+
+## Articles
+
+Gaming news, trends and guides, published daily in five languages:
+https://goplaynova.com/articles/
+
+## About
+
+- About: https://goplaynova.com/about.html
+- Contact: https://goplaynova.com/contact.html
+- Privacy Policy: https://goplaynova.com/privacy.html
+- Terms: https://goplaynova.com/terms.html
+- Sitemap: https://goplaynova.com/sitemap.xml

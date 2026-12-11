@@ -1,7 +1,7 @@
 # One-time builder: ES/PT game + legal pages from EN templates (2026-12-11, 5-language expansion)
 import json, os, re, glob
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-BASE = "https://rachidsayagh-star.github.io/goplaynova"
+BASE = "https://goplaynova.com"
 seo = json.load(open(f"{ROOT}/tools/i18n/game_seo_es_pt.json", encoding="utf-8"))
 games_i18n = {}
 for f in glob.glob(f"{ROOT}/tools/i18n/games*_es_pt.json"):

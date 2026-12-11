@@ -15,7 +15,7 @@ import os
 import re
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-BASE = "https://rachidsayagh-star.github.io/goplaynova"
+BASE = "https://goplaynova.com"
 # Heavy media lives on Cloudflare R2 (migrated 2026-12-11); keys mirror repo
 # paths. Subway Sprint media stays in the repo for now (owner's order), so
 # its thumbnail keeps a local path. Change MEDIA_BASE when a custom media

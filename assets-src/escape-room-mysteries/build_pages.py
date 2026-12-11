@@ -46,7 +46,7 @@ for lang in ["en","ar","fr","es","pt"]:
     s=SEO[lang]
     rel="../../" if lang=="en" else "../../../"
     home="../../"
-    canon="https://rachidsayagh-star.github.io/goplaynova/"+("" if lang=="en" else lang+"/")+"games/escape-room-mysteries/"
+    canon="https://goplaynova.com/"+("" if lang=="en" else lang+"/")+"games/escape-room-mysteries/"
     html=tpl.replace("%%LANG%%",lang).replace("%%DIR%%",' dir="rtl"' if lang=="ar" else "")
     html=html.replace("%%TITLE%%",s["title"]).replace("%%DESC%%",s["desc"])
     html=html.replace("%%KEYWORDS%%",s["kw"]).replace("%%CANON%%",canon)

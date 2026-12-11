@@ -2,7 +2,7 @@
 import json, os
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(os.path.dirname(HERE))
-BASE = "https://rachidsayagh-star.github.io/goplaynova"
+BASE = "https://goplaynova.com"
 SEO = {
  "en": dict(locale="en_US",
   title="Hill Climb Nova — Free Hill Climb Racing Game Online | GoPlayNova",
