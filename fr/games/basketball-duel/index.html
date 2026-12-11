@@ -137,9 +137,9 @@
       </div>
       <div class="overlay" id="menuOv">
         <div class="vs-art">
-          <img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/basketball-duel/player.png" alt="">
+          <img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/basketball-duel/player-v2.png" alt="">
           <span class="vs">VS</span>
-          <img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/basketball-duel/rival.png" alt="">
+          <img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/basketball-duel/rival-v2.png" alt="">
         </div>
         <h2>Glissez, tirez, battez le rival !</h2>
         <p>Glissez pour viser — les étoiles montrent la trajectoire — puis relâchez pour tirer. Terminez 60 étapes avec un panier mobile et du vent, défiez l'IA en duel 1v1 et débloquez les ballons feu, galaxie et or !</p>
@@ -255,7 +255,7 @@ save.duelWins=save.duelWins||{}; save.dailyBest=save.dailyBest||{}; save.dailyDo
 function persist(){try{localStorage.setItem("basketballDuelSaveV1",JSON.stringify(save))}catch(e){}}
 const IMG={};
 ["bg-arena","bg-street","hoop","player","rival","star","coin","trophy","flame"].concat(SKINS).forEach(n=>{
-  const im=new Image(); im.src=MB+"images/basketball-duel/"+n+".png";
+  const im=new Image(); im.src=MB+"images/basketball-duel/"+(n==="player"?"player-v2":n==="rival"?"rival-v2":n)+".png";
   if(n.indexOf("bg-")===0) im.src=MB+"images/basketball-duel/"+n+".webp";
   IMG[n]=im;
 });
@@ -289,7 +289,12 @@ function rimPos(){
   const y=params.rimY+Math.sin(tGlobal*params.speed)*params.amp;
   return {x:442,y:y};
 }
-function ballStart(){return {x:params.startX,y:688}}
+function ballStart(){
+  const who=turn==="you"?IMG.player:IMG.rival, ph=252;
+  const pw=who&&who.naturalWidth?ph*who.naturalWidth/who.naturalHeight:120;
+  const ax=turn==="you"?0.80:0.58, ay=turn==="you"?0.13:0.075;
+  return {x:params.startX-pw*0.62+ax*pw, y:FLOOR-ph+ay*ph};
+}
 function resetBall(){
   const s=ballStart();
   ball={x:s.x,y:s.y,vx:0,vy:0,rot:0,scored:false,touchedRim:false,touchedBoard:false,settled:0};
@@ -422,7 +427,7 @@ function finishDuel(){
 function endPanel(win,title,text,stars){
   $("winTitle").textContent=title;
   $("winText").textContent=text;
-  $("winArt").src=MB+"images/basketball-duel/"+(win?"trophy":"rival")+".png";
+  $("winArt").src=MB+"images/basketball-duel/"+(win?"trophy":"rival-v2")+".png";
   $("winStars").innerHTML=[1,2,3].map(i=>
     '<img class="s'+i+(i<=stars?"":" off")+'" src="'+MB+'images/basketball-duel/star.png" alt="">').join("");
   $("nextBtn").textContent = mode==="stage"&&win&&stage<60 ? T.nextStage

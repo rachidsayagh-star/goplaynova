@@ -382,7 +382,8 @@ function winLevel(){
   $("winStars").innerHTML=[1,2,3].map(i=>i<=stars?`<span class="lit" style="animation-delay:${i*0.25}s">★</span>`:"★").join("");
   $("winText").textContent=T.winText(fmtTime(t),d,coins);
   $("winNext").style.display=(mode==="level"&&levelIdx<59)?"":"none";
-  setTimeout(()=>{if(mode==="level"||mode==="daily")showOv("winOv")},900);
+  if(mode==="level"&&levelIdx<59)$("winNext").textContent=T.next+" · "+T.level(levelIdx+2);
+  setTimeout(()=>{if(mode==="won")showOv("winOv")},900);
   mode="won";
 }
 function failLevel(){sfx("crash");AU.engine.pause();mode="failed";showOv("failOv")}
