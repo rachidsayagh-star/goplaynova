@@ -171,7 +171,8 @@ CATS = {
          "ar": "إثارة سباقات الطريق السريع — تفادَ السيارات وفعّل النيترو وافتح سيارات رياضية.",
          "fr": "Frissons de course sur autoroute — esquivez le trafic, activez le nitro."}),
 }
-CAT_ORDER = ["puzzle", "arcade", "match-3", "mahjong", "cards", "racing"]
+CAT_ORDER = ["puzzle", "arcade", "match-3", "mahjong", "cards", "racing",
+             "girls", "sports", "strategy", "hidden-object", "word"]
 
 UI = {
     "en": dict(dir="ltr", lang_label="🌐 EN", play_now="Play now", featured="Featured game",
@@ -276,6 +277,9 @@ for _l in ("es", "pt"):
         _g[5][_l] = _I18N["games"][_g[0]]["tags"][_l]
         _g[6][_l] = _I18N["games"][_g[0]]["desc"][_l]
 LANG_NAMES = _I18N["lang_names"]
+with open(os.path.join(ROOT, "tools/i18n/cats_new.json"), encoding="utf-8") as _f:
+    for _slug, _c in _json.load(_f).items():
+        CATS[_slug] = (_c["color"], "", _c["name"], _c["desc"])
 LEGAL_PAGES = ["privacy", "terms", "about", "contact", "cookies"]
 
 # ------------------------------------------------------------- helpers ----
@@ -335,9 +339,11 @@ def card(g, lang, from_dir, lazy=True):
          ribbon, href, esc(title), stars_html(stars), esc(desc[lang]),
          esc(CATS[cats[0]][2][lang]))
 
-def icon(path, color):
-    return ('<span class="cat-ico" style="--ico:%s"><svg viewBox="0 0 24 24" aria-hidden="true">'
-            '<path d="%s" fill="currentColor"/></svg></span>') % (color, path)
+CAT_ICON_FILE = {"match-3": "cat-match3", "hidden-object": "cat-hidden", "word": "cat-word"}
+def icon(slug, color):
+    f = CAT_ICON_FILE.get(slug, "cat-" + slug)
+    return ('<span class="cat-ico" style="--ico:%s"><img src="%s/assets/images/ui/%s.png" '
+            'alt="" width="96" height="96" loading="lazy"></span>') % (color, MEDIA_BASE, f)
 
 def search_index(lang, from_dir):
     entries = []
@@ -366,7 +372,7 @@ def chrome(lang, from_dir, equiv):
         for l in LANGS)
     drawer_cats = "".join(
         '<a class="drawer-link" href="%s">%s<span>%s</span><span class="count">%d</span></a>'
-        % (rel(from_dir, cat_dir(lang, c)), icon(CATS[c][1], CATS[c][0]),
+        % (rel(from_dir, cat_dir(lang, c)), icon(c, CATS[c][0]),
            esc(CATS[c][2][lang]), len(cat_games(c)))
         for c in CAT_ORDER)
     legal = "".join('<a class="drawer-link plain" href="%s">%s</a>'
@@ -398,9 +404,9 @@ def chrome(lang, from_dir, equiv):
     <button class="icon-btn" id="drawerClose" type="button" aria-label="{esc(ui['close'])}">✕</button>
   </div>
   <nav class="drawer-nav">
-    <a class="drawer-link" href="{home}#new-games">{icon('M12 2l2.4 7.2L22 12l-7.6 2.8L12 22l-2.4-7.2L2 12l7.6-2.8L12 2z', '#ffd94d')}<span>{esc(ui['new_games'])}</span></a>
-    <a class="drawer-link" href="{home}#most-played">{icon('M5 3h14v2h3v4a5 5 0 0 1-5 5h-.4A6 6 0 0 1 13 17.9V20h4v2H7v-2h4v-2.1A6 6 0 0 1 7.4 14H7a5 5 0 0 1-5-5V5h3V3zm0 4H4v2a3 3 0 0 0 3 3V7zm14 0v5a3 3 0 0 0 3-3V7h-3z', '#fb7185')}<span>{esc(ui['most_played'])}</span></a>
-    <a class="drawer-link" href="{home}#all-games">{icon('M4 4h7v7H4zm9 0h7v7h-7zM4 13h7v7H4zm9 0h7v7h-7z', '#22d3ee')}<span>{esc(ui['all_games'])}</span><span class="count">{len(GAMES)}</span></a>
+    <a class="drawer-link" href="{home}#new-games"><span class="cat-ico" style="--ico:#ffd94d">✦</span><span>{esc(ui['new_games'])}</span></a>
+    <a class="drawer-link" href="{home}#most-played"><span class="cat-ico" style="--ico:#fb7185">★</span><span>{esc(ui['most_played'])}</span></a>
+    <a class="drawer-link" href="{home}#all-games"><span class="cat-ico" style="--ico:#22d3ee">▦</span><span>{esc(ui['all_games'])}</span><span class="count">{len(GAMES)}</span></a>
     <h4>{esc(ui['categories'])}</h4>
     {drawer_cats}
     <h4>{esc(ui['legal'])}</h4>
@@ -440,12 +446,15 @@ def social_card(lang):
 def footer(lang, from_dir, social=True):
     ui = UI[lang]
     home = rel(from_dir, home_dir(lang))
-    cats = "".join('<li><a href="%s">%s</a></li>' % (rel(from_dir, cat_dir(lang, c)), esc(CATS[c][2][lang]))
-                   for c in CAT_ORDER)
+    cat_links = [(ui['most_played'], home + "#most-played"), (ui['all_games'], home + "#all-games")] + \
+        [(CATS[c][2][lang], rel(from_dir, cat_dir(lang, c))) for c in CAT_ORDER]
+    cat_links.sort(key=lambda x: -len(x[0]))
+    cats = "".join('<li><a href="%s">%s</a></li>' % (href, esc(label)) for label, href in cat_links)
     legal = "".join('<li><a href="%s">%s</a></li>' % (rel(from_dir, legal_path(lang, p)), esc(ui[p]))
-                    for p in LEGAL_PAGES)
+                    for p in sorted(LEGAL_PAGES, key=lambda p: -len(ui[p])))
     langs = "".join('<li><a class="foot-lang" href="%s" hreflang="%s">%s<span>%s</span></a></li>' % (rel(from_dir, home_dir(l)), l,
-                    FLAGS[l], LANG_NAMES[lang][l]) for l in LANGS)
+                    FLAGS[l], LANG_NAMES[lang][l])
+                    for l in sorted(LANGS, key=lambda l: -len(LANG_NAMES[lang][l])))
     return f"""<footer class="site-footer">
   <div class="footer-in">
     <div>
@@ -453,8 +462,7 @@ def footer(lang, from_dir, social=True):
       <p class="footer-about">{esc(ui['footer_about'])}</p>
     </div>
     <nav aria-label="{esc(ui['categories'])}"><h4>{esc(ui['categories'])}</h4><ul>
-      <li><a href="{home}#most-played">{esc(ui['most_played'])}</a></li>
-      <li><a href="{home}#all-games">{esc(ui['all_games'])}</a></li>{cats}</ul></nav>
+{cats}</ul></nav>
     <nav aria-label="{esc(ui['legal'])}"><h4>{esc(ui['legal'])}</h4><ul>{legal}</ul></nav>
     <nav aria-label="{esc(ui['languages'])}"><h4>{esc(ui['languages'])}</h4><ul>{langs}</ul></nav>
   </div>
@@ -528,12 +536,14 @@ def build_home(lang):
     blocks = []
     for c in CAT_ORDER:
         games = cat_games(c)
+        if not games:
+            continue
         collage = "".join('<img src="%s" alt="" loading="lazy">' % thumb_url(g[0], from_dir)
                           for g in games[:4])
         row = "".join(card(g, lang, from_dir) for g in games[:ROW_CAP])
         plus = more_tile(lang, rel(from_dir, cat_dir(lang, c)))
         blocks.append(f"""<section class="cat-block" style="--tint:{CATS[c][0]}">
-      <div class="cat-banner">{icon(CATS[c][1], CATS[c][0])}
+      <div class="cat-banner">{icon(c, CATS[c][0])}
         <div class="title-row"><span class="orn" aria-hidden="true"></span><h2>{esc(CATS[c][2][lang])}</h2><span class="orn" aria-hidden="true"></span></div>
         <span class="game-count">{count_label(lang, len(games))}</span>
         <div class="collage" aria-hidden="true">{collage}</div>
@@ -606,7 +616,9 @@ def build_category(lang, cat):
                      "name": title, "description": desc, "url": url, "inLanguage": lang,
                      "mainEntity": {"@type": "ItemList", "itemListElement": items}},
                     ensure_ascii=False)
-    og_img = (BASE + "/" + thumb(games[0][0])) if (games[0][0] in LOCAL_MEDIA_GAMES and games[0][0] not in THUMB_OVERRIDE) else (MEDIA_BASE + "/" + thumb(games[0][0]))
+    og_img = ((BASE + "/" + thumb(games[0][0])) if (games[0][0] in LOCAL_MEDIA_GAMES and games[0][0] not in THUMB_OVERRIDE)
+              else (MEDIA_BASE + "/" + thumb(games[0][0]))) if games else \
+             MEDIA_BASE + "/assets/images/ui/" + CAT_ICON_FILE.get(cat, "cat-" + cat) + ".png"
     head = f"""<!DOCTYPE html>
 <html lang="{lang}"{' dir="rtl"' if ui['dir'] == 'rtl' else ''}>
 <head>
@@ -653,7 +665,7 @@ def build_category(lang, cat):
 {chrome(lang, from_dir, equiv)}
 <main class="wrap">
   <section class="cat-hero" style="--tint:{tint}">
-    {icon(path, tint)}
+    {icon(cat, tint)}
     <div class="title-row"><span class="orn" aria-hidden="true"></span><h1>{esc(names[lang])}</h1><span class="orn" aria-hidden="true"></span></div>
     <p class="cat-hero-desc">{esc(descs[lang])}</p>
     <span class="game-count">{count_label(lang, len(games))}</span>
@@ -717,7 +729,7 @@ def refresh_hreflang(s, equiv):
         if 'hreflang="x-default"' not in s else s
 
 def version_css(s):
-    return re.sub(r'(assets/css/style\.css)(\?v=\d+)?"', r'\1?v=6"', s)
+    return re.sub(r'(assets/css/style.css)(\?v=\d+)?"', r'\1?v=6"', s)
 
 
 def patch_game_page(lang, slug):

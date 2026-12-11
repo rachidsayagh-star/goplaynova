@@ -62,7 +62,7 @@ button{font-family:inherit}
 .drawer-link .count{margin-inline-start:auto;color:var(--muted);font-size:13px;font-weight:700;background:var(--panel);border:1px solid var(--line);border-radius:999px;padding:1px 9px}
 .drawer-link.plain{padding-inline-start:14px}
 .cat-ico{flex:0 0 auto;width:34px;height:34px;border-radius:11px;display:inline-flex;align-items:center;justify-content:center;color:var(--ico,#8b5cf6);background:color-mix(in srgb,var(--ico,#8b5cf6) 18%,transparent)}
-.cat-ico svg{width:20px;height:20px}
+.cat-ico svg{width:20px;height:20px}.cat-ico img{width:30px;height:30px;object-fit:contain;filter:drop-shadow(0 2px 4px rgba(0,0,0,.35))}
 .drawer-foot{margin:auto 0 0;padding:14px;color:var(--muted);font-size:12.5px;border-top:1px solid var(--line)}
 @media (min-width:1240px){
   body{padding-inline-start:248px}
@@ -111,7 +111,7 @@ main{padding-bottom:10px}
 .cat-block{margin:22px 0 6px;border-radius:32px 32px 24px 24px;padding:18px 16px 8px;background:color-mix(in srgb,var(--tint) var(--tint-mix),var(--bg2));border:1px solid color-mix(in srgb,var(--tint) 35%,var(--line))}
 .cat-banner{display:flex;flex-direction:column;align-items:center;gap:9px;margin-bottom:12px;text-align:center}
 .cat-banner .cat-ico{width:48px;height:48px;border-radius:15px}
-.cat-banner .cat-ico svg{width:27px;height:27px}
+.cat-banner .cat-ico svg{width:27px;height:27px}.cat-banner .cat-ico img{width:44px;height:44px}
 .cat-banner h2{font-size:23px}
 .cat-block .orn{background:linear-gradient(90deg,transparent,var(--tint) 55%,var(--tint))}
 .cat-block .orn::after{background:var(--tint);box-shadow:0 0 8px color-mix(in srgb,var(--tint) 65%,transparent)}
@@ -120,7 +120,7 @@ main{padding-bottom:10px}
 .collage img:first-child{margin-inline-start:0}
 .cat-hero{display:flex;flex-direction:column;align-items:center;gap:10px;margin:20px 0 16px;border-radius:28px;padding:24px 22px;text-align:center;background:color-mix(in srgb,var(--tint) var(--tint-mix),var(--bg2));border:1px solid color-mix(in srgb,var(--tint) 35%,var(--line))}
 .cat-hero .cat-ico{width:60px;height:60px;border-radius:18px}
-.cat-hero .cat-ico svg{width:34px;height:34px}
+.cat-hero .cat-ico svg{width:34px;height:34px}.cat-hero .cat-ico img{width:56px;height:56px}
 .cat-hero h1{font-size:clamp(26px,4vw,36px)}
 .cat-hero .orn{background:linear-gradient(90deg,transparent,var(--tint) 55%,var(--tint))}
 .cat-hero .orn::after{background:var(--tint);box-shadow:0 0 8px color-mix(in srgb,var(--tint) 65%,transparent)}
@@ -220,7 +220,14 @@ main{padding-bottom:10px}
 }
 @media (max-width:560px){
   .grid{grid-template-columns:repeat(2,1fr);gap:11px}
-  .footer-in{grid-template-columns:1fr}
+  .footer-in{grid-template-columns:repeat(3,1fr);gap:14px 8px;padding:24px 10px 6px;text-align:center}
+  .footer-in>div:first-child{grid-column:1/-1;text-align:center}
+  .footer-brand{justify-content:center}
+  .footer-about{margin-inline:auto}
+  .site-footer h4{text-align:center}
+  .site-footer ul{align-items:center}
+  .site-footer a{font-size:13px}
+  .foot-lang{justify-content:center}
   .promo-tile{font-size:15.5px;padding:16px 8px}
   .cat-hero{padding:16px}
   .cat-hero .collage{display:none}

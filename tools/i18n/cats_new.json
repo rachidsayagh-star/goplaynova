@@ -1,0 +1,87 @@
+{
+ "girls": {
+  "color": "#ec4899",
+  "desc": {
+   "ar": "ألعاب بنات مجانية على الإنترنت — ألعاب تلبيس وأزياء ومكياج وصالونات وتزيين تلعبينها فورًا في متصفحك دون تحميل ودون تسجيل.",
+   "en": "Free girls games online — dress up, fashion, makeup, salon and decorating games you can play instantly in your browser, no download and no sign-up.",
+   "es": "Juegos para niñas gratis online: vestir, moda, maquillaje, salón de belleza y decoración para jugar al instante en tu navegador, sin descargar y sin registrarse.",
+   "fr": "Jeux de filles gratuits en ligne — habillage, mode, maquillage, salon et décoration, à jouer instantanément dans votre navigateur, sans téléchargement ni inscription.",
+   "pt": "Jogos para meninas grátis online: vestir, moda, maquiagem, salão de beleza e decoração para jogar na hora no navegador, sem baixar e sem cadastro."
+  },
+  "name": {
+   "en": "Girls",
+   "ar": "البنات",
+   "fr": "Filles",
+   "es": "Niñas",
+   "pt": "Meninas"
+  }
+ },
+ "hidden-object": {
+  "color": "#f59e0b",
+  "desc": {
+   "ar": "ألعاب أشياء مخفية مجانية على الإنترنت — ابحث في مشاهد جميلة واعثر على كل عنصر مخفي وحلّ ألغازًا هادئة في متصفحك دون تحميل ودون تسجيل.",
+   "en": "Free hidden object games online — search beautiful scenes, find every hidden item and solve gentle mysteries in your browser, no download and no sign-up.",
+   "es": "Juegos de objetos ocultos gratis online: explora escenas hermosas, encuentra cada objeto escondido y resuelve misterios tranquilos en tu navegador, sin descargar y sin registrarse.",
+   "fr": "Jeux d'objets cachés gratuits en ligne — explorez de belles scènes, trouvez chaque objet caché et résolvez de doux mystères dans votre navigateur, sans téléchargement ni inscription.",
+   "pt": "Jogos de objetos escondidos grátis online: explore cenários bonitos, encontre cada item escondido e resolva mistérios tranquilos no navegador, sem baixar e sem cadastro."
+  },
+  "name": {
+   "en": "Hidden Object",
+   "ar": "الأشياء المخفية",
+   "fr": "Objets Cachés",
+   "es": "Objetos Ocultos",
+   "pt": "Objetos Escondidos"
+  }
+ },
+ "sports": {
+  "color": "#22c55e",
+  "desc": {
+   "ar": "ألعاب رياضية مجانية على الإنترنت — كرة سلة وكرة قدم وتنس وغيرها. العب فورًا في متصفحك على الهاتف والحاسوب دون تحميل ودون تسجيل.",
+   "en": "Free sports games online — basketball, soccer, tennis and more. Play instantly in your browser on mobile and desktop, no download and no sign-up.",
+   "es": "Juegos de deportes gratis online: baloncesto, fútbol, tenis y más. Juega al instante en tu navegador, en móvil y computadora, sin descargar y sin registrarse.",
+   "fr": "Jeux de sport gratuits en ligne — basket, football, tennis et plus. Jouez instantanément dans votre navigateur sur mobile et ordinateur, sans téléchargement ni inscription.",
+   "pt": "Jogos de esportes grátis online: basquete, futebol, tênis e mais. Jogue na hora no navegador, no celular e no computador, sem baixar e sem cadastro."
+  },
+  "name": {
+   "en": "Sports",
+   "ar": "رياضة",
+   "fr": "Sport",
+   "es": "Deportes",
+   "pt": "Esportes"
+  }
+ },
+ "strategy": {
+  "color": "#3b82f6",
+  "desc": {
+   "ar": "ألعاب استراتيجية مجانية على الإنترنت — دفاع عن الأبراج وتكتيكات شطرنجية وبناء ممالك. العب فورًا في متصفحك دون تحميل ودون تسجيل.",
+   "en": "Free strategy games online — tower defense, chess-style tactics and kingdom building. Play instantly in your browser, no download and no sign-up.",
+   "es": "Juegos de estrategia gratis online: defensa de torres, tácticas de ajedrez y construcción de reinos. Juega al instante en tu navegador, sin descargar y sin registrarse.",
+   "fr": "Jeux de stratégie gratuits en ligne — tower defense, tactiques façon échecs et construction de royaumes. Jouez instantanément dans votre navigateur, sans téléchargement ni inscription.",
+   "pt": "Jogos de estratégia grátis online: defesa de torres, táticas de xadrez e construção de reinos. Jogue na hora no navegador, sem baixar e sem cadastro."
+  },
+  "name": {
+   "en": "Strategy",
+   "ar": "استراتيجية",
+   "fr": "Stratégie",
+   "es": "Estrategia",
+   "pt": "Estratégia"
+  }
+ },
+ "word": {
+  "color": "#a855f7",
+  "desc": {
+   "ar": "ألعاب كلمات مجانية على الإنترنت — توصيل الكلمات والكلمات المتقاطعة وألغاز الحروف بخمس لغات. العب فورًا في متصفحك دون تحميل ودون تسجيل.",
+   "en": "Free word games online — word connect, crosswords and letter puzzles in five languages. Play instantly in your browser, no download and no sign-up.",
+   "es": "Juegos de palabras gratis online: conectar palabras, crucigramas y rompecabezas de letras en cinco idiomas. Juega al instante en tu navegador, sin descargar y sin registrarse.",
+   "fr": "Jeux de mots gratuits en ligne — mots connectés, mots croisés et puzzles de lettres en cinq langues. Jouez instantanément dans votre navigateur, sans téléchargement ni inscription.",
+   "pt": "Jogos de palavras grátis online: conectar palavras, palavras cruzadas e quebra-cabeças de letras em cinco idiomas. Jogue na hora no navegador, sem baixar e sem cadastro."
+  },
+  "name": {
+   "en": "Word",
+   "ar": "الكلمات",
+   "fr": "Mots",
+   "es": "Palabras",
+   "pt": "Palavras"
+  }
+ }
+}
