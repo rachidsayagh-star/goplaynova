@@ -192,6 +192,17 @@
     .game-wrap{padding:0!important}
     #stage{border:0!important;border-radius:0!important;margin-top:0!important}
   }
+  /* declutter pass: bottom action bar + controls, consistent capsules, no truncation */
+  .actionbar{background:var(--header-bg);border-top:1px solid var(--line)}
+  .actionbar button{background:var(--panel);border-color:var(--line);color:var(--text);border-radius:12px;height:42px;padding:4px 2px;font-size:11px;display:flex;align-items:center;justify-content:center;gap:3px;text-overflow:clip}
+  .actionbar button b{color:var(--gold)}
+  #tabs{background:var(--header-bg)}
+  #tabs button{background:var(--panel);border-color:var(--line);color:var(--text);border-radius:12px;font-size:11.5px}
+  #tabs button.sel{background:var(--grad);color:#fff;border-color:transparent}
+  .controls{gap:8px}
+  .controls button{border-radius:999px;padding:9px 14px;font-size:13.5px;min-height:40px}
+  .controls button.ghost{background:var(--panel);color:var(--text);border-color:var(--line)}
+  @media (max-width:380px){.actionbar button{font-size:10px}}
   @media (max-width:430px){
     .hud span{font-size:11px;padding:0 7px;height:25px}
     .hud-pills{padding-inline:50px 4px;gap:4px}
