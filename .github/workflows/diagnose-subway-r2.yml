@@ -1,0 +1,35 @@
+name: Diagnose Subway R2 public delivery
+on:
+  push:
+    branches: [migration/subway-r2-v8]
+    paths: ['.github/workflows/diagnose-subway-r2.yml']
+permissions:
+  contents: read
+jobs:
+  inspect:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Inspect R2 public domain, CORS and media status
+        env:
+          R2_TOKEN: ${{ secrets.CLOUDFLARE_R2_TOKEN }}
+        run: |
+          python3 - <<'PY'
+          import os,json,urllib.request,urllib.error
+          base='https://api.cloudflare.com/client/v4/accounts/45d3531f1dd2e0ed428f6b0e0cb4156c/r2/buckets/goplaynova-media'
+          token=os.environ['R2_TOKEN']
+          for route in ('/domains/managed','/domains/custom','/cors'):
+              try:
+                  with urllib.request.urlopen(urllib.request.Request(base+route,headers={'Authorization':'Bearer '+token}),timeout=30) as r:
+                      data=json.load(r)
+                      print(route,r.status,json.dumps(data.get('result')),flush=True)
+              except urllib.error.HTTPError as e:
+                  print(route,e.code,flush=True)
+          public='https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev'
+          for key in ('assets/images/subway-sprint/v8/thumbnail.webp','assets/models/subway-sprint/v8/nova.glb','assets/images/jewel-quest/thumbnail.webp'):
+              for method,headers in [('HEAD',{}),('HEAD',{'Origin':'https://goplaynova.com'}),('GET',{'Origin':'https://goplaynova.com'})]:
+                  try:
+                      with urllib.request.urlopen(urllib.request.Request(public+'/'+key,headers=headers,method=method),timeout=30) as r:
+                          print(key,method,bool(headers),r.status,'type',r.headers.get('Content-Type'),'cache',r.headers.get('Cache-Control'),'cors',r.headers.get('Access-Control-Allow-Origin'),flush=True)
+                  except urllib.error.HTTPError as e:
+                      print(key,method,bool(headers),e.code,'server',e.headers.get('Server'),'body',e.read(256).decode(errors='replace'),flush=True)
+          PY
