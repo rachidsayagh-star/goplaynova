@@ -1,0 +1,1514 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+<title>Mahjong Garden — Jeu de mahjong gratuit en ligne, sans téléchargement | GoPlayNova</title>
+<meta name="description" content="Jouez à Mahjong Garden gratuitement en ligne — un mahjong connect relaxant avec 90 niveaux de jardin. Reliez deux tuiles identiques par un chemin de deux virages maximum, videz le plateau avant la fin du temps et gagnez jusqu&#x27;à 3 étoiles. Jeu HTML5 gratuit, sans téléchargement ni inscription.">
+<meta name="keywords" content="mahjong gratuit, mahjong connect, jeu de tuiles, onet">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://rachidsayagh-star.github.io/goplaynova/fr/games/mahjong-garden/">
+<link rel="alternate" hreflang="en" href="https://rachidsayagh-star.github.io/goplaynova/games/mahjong-garden/">
+<link rel="alternate" hreflang="ar" href="https://rachidsayagh-star.github.io/goplaynova/ar/games/mahjong-garden/">
+<link rel="alternate" hreflang="fr" href="https://rachidsayagh-star.github.io/goplaynova/fr/games/mahjong-garden/">
+<link rel="alternate" hreflang="x-default" href="https://rachidsayagh-star.github.io/goplaynova/games/mahjong-garden/">>
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="GoPlayNova">
+<meta property="og:title" content="Mahjong Garden — Jeu de mahjong gratuit en ligne, sans téléchargement | GoPlayNova">
+<meta property="og:description" content="Jouez à Mahjong Garden gratuitement en ligne — un mahjong connect relaxant avec 90 niveaux de jardin. Reliez deux tuiles identiques par un chemin de deux virages maximum, videz le plateau avant la fin du temps et gagnez jusqu&#x27;à 3 étoiles. Jeu HTML5 gratuit, sans téléchargement ni inscription.">
+<meta property="og:url" content="https://rachidsayagh-star.github.io/goplaynova/fr/games/mahjong-garden/">
+<meta property="og:image" content="https://rachidsayagh-star.github.io/goplaynova/assets/images/mahjong-garden/thumbnail.webp">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:locale:alternate" content="ar_AR">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Mahjong Garden — Jeu de mahjong gratuit en ligne, sans téléchargement | GoPlayNova">
+<meta name="twitter:description" content="Jouez à Mahjong Garden gratuitement en ligne — un mahjong connect relaxant avec 90 niveaux de jardin. Reliez deux tuiles identiques par un chemin de deux virages maximum, videz le plateau avant la fin du temps et gagnez jusqu&#x27;à 3 étoiles. Jeu HTML5 gratuit, sans téléchargement ni inscription.">
+<meta name="twitter:image" content="https://rachidsayagh-star.github.io/goplaynova/assets/images/mahjong-garden/thumbnail.webp">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "VideoGame",
+  "name": "Mahjong Garden",
+  "url": "https://rachidsayagh-star.github.io/goplaynova/fr/games/mahjong-garden/",
+  "image": "https://rachidsayagh-star.github.io/goplaynova/assets/images/mahjong-garden/thumbnail.webp",
+  "description": "Jouez à Mahjong Garden gratuitement en ligne — un mahjong connect relaxant avec 90 niveaux de jardin. Reliez deux tuiles identiques par un chemin de deux virages maximum, videz le plateau avant la fin du temps et gagnez jusqu'à 3 étoiles. Jeu HTML5 gratuit, sans téléchargement ni inscription.",
+  "genre": [
+    "Mahjong",
+    "Puzzle",
+    "Connect"
+  ],
+  "gamePlatform": [
+    "Web browser",
+    "Mobile",
+    "Desktop"
+  ],
+  "applicationCategory": "Game",
+  "operatingSystem": "Any (HTML5)",
+  "inLanguage": [
+    "fr"
+  ],
+  "isAccessibleForFree": true,
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD",
+    "availability": "https://schema.org/InStock"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "GoPlayNova",
+    "url": "https://rachidsayagh-star.github.io/goplaynova/"
+  }
+}
+</script>
+<link rel="icon" href="../../../assets/images/ui/favicon.png">
+<link rel="apple-touch-icon" href="../../../assets/images/ui/apple-touch-icon.png">
+<link rel="manifest" href="../../../manifest.json">
+<meta name="theme-color" content="#0b1026">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<script>(function(){try{if(localStorage.getItem('gpn-theme')==='light')document.documentElement.setAttribute('data-theme','light');}catch(e){}})();</script>
+<link rel="stylesheet" href="../../../assets/css/style.css">
+<style>
+  .game-wrap{max-width:1000px;margin:0 auto;padding:16px;display:flex;flex-direction:column;min-height:calc(100dvh - 130px)}
+  .game-head{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+  .lang-btns button{background:#18204a;color:#cfd6ff;border:1px solid #2a3565;border-radius:8px;padding:6px 12px;cursor:pointer;font-weight:700}
+  .lang-btns button.active{background:linear-gradient(90deg,#8b5cf6,#22d3ee);color:#fff;border-color:transparent}
+  .desc{color:#cfd6ff;line-height:1.7}
+  #stage{position:relative;display:flex;flex-direction:column;border-radius:14px;overflow:hidden;background:#0b1026;border:1px solid #2a3565;aspect-ratio:9/16;width:min(96vw,52.875dvh);max-width:100%;max-height:100dvh;margin:auto;padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left)}
+  .hud{flex:0 0 64px;height:64px;display:flex;flex-direction:column;justify-content:center;gap:2px;background:rgba(10,14,38,.97);padding:6px 8px;z-index:3;overflow:hidden}
+  .hud-pills{display:flex;gap:6px;flex-wrap:nowrap;align-items:center;justify-content:center;width:100%}
+  .hud span{background:#18204a;border:1px solid #2a3565;border-radius:999px;padding:4px 10px;font-size:12px;font-weight:700;white-space:nowrap;min-width:0;overflow:hidden;text-overflow:ellipsis}
+  .hud span.hot{border-color:#ff5d5d;color:#ff8a8a}
+  .timebar{height:7px;background:#131a3d;flex:none}
+  #timeFill{height:100%;width:100%;background:linear-gradient(90deg,#37d67a,#a8e063);transition:width .25s linear}
+  #timeFill.low{background:linear-gradient(90deg,#ff5d5d,#ffb35d)}
+  .board{position:relative;flex:1;min-height:0;display:flex}
+  #game{display:block;flex:1;width:100%;height:100%;touch-action:none}
+  #stage:fullscreen{width:100vw;height:100dvh;max-height:none;aspect-ratio:auto;border-radius:0;border:0}
+  #hudNote{text-align:center;height:18px;font-size:13px;font-weight:700;color:#ffd94d;line-height:18px;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+  @media (max-width:640px) and (orientation:portrait){
+    .game-wrap{padding:0;min-height:0}
+    #stage{width:100vw;height:100dvh;max-height:none;aspect-ratio:auto;border-radius:0;border-left:0;border-right:0}
+  }
+  #splash{position:absolute;inset:0;z-index:60;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;background:#0b1026;cursor:pointer;animation:splashIn .45s ease both;transition:opacity .45s ease;padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left)}
+  #splash.hide{opacity:0;pointer-events:none}
+  #splash .splash-art{width:76%;max-width:400px;border-radius:16px;box-shadow:0 14px 44px rgba(0,0,0,.55);animation:splashZoom 2s ease both}
+  #splash .splash-title{font-size:clamp(24px,7vw,34px);font-weight:900;color:#fff;letter-spacing:.5px;text-shadow:0 3px 14px rgba(0,0,0,.65)}
+  #splash .splash-brand{display:flex;align-items:center;gap:8px;color:#cfd6ff;font-weight:800;font-size:15px}
+  #splash .splash-brand img{width:26px;height:26px}
+  @keyframes splashIn{from{opacity:0}to{opacity:1}}
+  @keyframes splashZoom{from{transform:scale(1.07)}to{transform:scale(1)}}
+  .overlay:not(.hidden){animation:panelIn .38s cubic-bezier(.2,1.4,.4,1) both}
+  @keyframes panelIn{from{transform:scale(.86);opacity:0}to{transform:scale(1);opacity:1}}
+  .stars-big span{display:inline-block;animation:starBounce .7s cubic-bezier(.2,2.4,.4,1) both}
+  .stars-big span:nth-child(2){animation-delay:.16s}
+  .stars-big span:nth-child(3){animation-delay:.32s}
+  @keyframes starBounce{0%{transform:scale(0) rotate(-30deg);opacity:0}60%{transform:scale(1.45) rotate(8deg);opacity:1}100%{transform:scale(1) rotate(0deg);opacity:1}}
+  .controls{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px;justify-content:center}
+  .controls button{background:linear-gradient(90deg,#8b5cf6,#22d3ee);color:#fff;border:0;border-radius:10px;padding:11px 16px;font-weight:800;cursor:pointer}
+  .controls button.ghost{background:#18204a;color:#fff;border:1px solid #2a3565}
+  .controls button:disabled{opacity:.45;cursor:default}
+  .overlay{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;background:rgba(7,10,28,.86);text-align:center;padding:20px;z-index:5;overflow:auto}
+  .overlay.hidden{display:none}
+  .overlay h2{margin:0;color:#ffd94d}
+  .overlay p{margin:0;color:#cfd6ff;max-width:540px;line-height:1.6}
+  .overlay .big-btn{background:linear-gradient(90deg,#8b5cf6,#22d3ee);color:#fff;border:0;border-radius:10px;padding:12px 26px;font-weight:800;cursor:pointer;font-size:16px}
+  .overlay .ghost-btn{background:#18204a;color:#fff;border:1px solid #2a3565;border-radius:10px;padding:11px 20px;font-weight:700;cursor:pointer}
+  .stars-big{font-size:38px;letter-spacing:6px;color:#ffd94d;text-shadow:0 2px 10px rgba(0,0,0,.6)}
+  .lvl-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(52px,1fr));gap:8px;width:100%;max-width:560px;max-height:46vh;overflow:auto;padding:4px}
+  .lvl-grid button{background:#18204a;color:#fff;border:1px solid #2a3565;border-radius:10px;padding:7px 2px 5px;cursor:pointer;font-weight:800;font-size:14px;line-height:1.25}
+  .lvl-grid button small{display:block;font-size:10px;color:#ffd94d;letter-spacing:1px}
+  .lvl-grid button.cur{border-color:#ffd94d;box-shadow:0 0 0 1px #ffd94d}
+  .lvl-grid button.locked{opacity:.45;cursor:default}
+  .note{color:#9aa3d0;font-size:13px;line-height:1.6}
+  .panel{width:100%;max-width:560px;background:rgba(24,32,74,.55);border:1px solid #2a3565;border-radius:12px;padding:10px 12px}
+  .panel-title{margin:2px 0 8px;color:#ffd94d;font-size:16px}
+  .cal-grid{display:grid;grid-template-columns:repeat(7,1fr);gap:4px;max-width:330px;margin:0 auto}
+  .cal-grid span{display:flex;align-items:center;justify-content:center;height:30px;border-radius:8px;background:#18204a;border:1px solid #2a3565;color:#cfd6ff;font-size:12px;font-weight:700}
+  .cal-grid span.cal-head{background:transparent;border:0;color:#9aa3d0;font-size:10px;height:16px}
+  .cal-grid span.done{background:#14532d;border-color:#37d67a;color:#bbf7d0}
+  .cal-grid span.today{box-shadow:0 0 0 2px #ffd94d}
+  .cal-grid span.future{opacity:.35}
+  .set-row{display:flex;align-items:center;gap:8px;padding:5px 2px;flex-wrap:wrap}
+  .set-row .set-imgs{display:flex;gap:3px}
+  .set-row img{width:26px;height:32px;object-fit:cover;border-radius:5px}
+  .set-row.locked img{filter:grayscale(1);opacity:.4}
+  .set-row.locked strong{opacity:.55}
+  #badgeRow{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+  .badge{display:flex;flex-direction:column;align-items:center;gap:3px;width:104px}
+  .badge img{width:38px;height:48px;object-fit:cover;border-radius:7px}
+  .badge.locked img{filter:grayscale(1);opacity:.4}
+  .badge.locked strong{opacity:.55}
+  a.back{color:#7dd3fc}
+</style>
+<style id="play-shell-style">
+  /* Immersive play shell: pure game screen, no portal chrome above the stage */
+  .game-wrap{min-height:100dvh}
+  .hud{position:relative}
+  .hud-pills,.hud-row{padding-inline:60px}
+  .hud-corner{position:absolute;top:50%;transform:translateY(-50%);z-index:6;display:flex;align-items:center;justify-content:center;gap:4px;height:38px;min-width:38px;padding:0 9px;border-radius:999px;background:#18204a;border:1px solid #2a3565;color:#fff;font-weight:800;cursor:pointer;font-size:13px;line-height:1;font-family:inherit}
+  .hud-back{inset-inline-start:8px;font-size:26px;padding-bottom:4px}
+  .hud-lang{inset-inline-end:8px}
+  [dir="rtl"] .hud-back{transform:translateY(-50%) scaleX(-1)}
+  .hud-corner:active{transform:translateY(-50%) scale(.94)}
+  [dir="rtl"] .hud-back:active{transform:translateY(-50%) scaleX(-1) scale(.94)}
+  .game-info{max-width:760px;margin:26px auto 4px;padding:0 4px;text-align:start}
+  .game-info h1{font-size:26px;margin:0 0 8px;color:#fff}
+</style>
+</head>
+<body>
+<div class="game-wrap">
+
+  <div id="stage">
+    <div id="splash" role="presentation">
+      <img class="splash-art" src="../../../assets/images/mahjong-garden/thumbnail.webp" alt="">
+      <div class="splash-title">Mahjong Garden</div>
+      <div class="splash-brand"><img src="../../../assets/images/ui/logo.png" alt="">GoPlayNova</div>
+    </div>
+    <div class="hud">
+      <button id="backBtn" class="hud-corner hud-back" type="button" aria-label="Back to all games">&#8249;</button>
+      <button id="langBtn" class="hud-corner hud-lang" type="button" aria-label="Switch language">&#127760; EN</button>
+      <div class="hud-pills">
+      <span id="hudLevel">Level 1</span>
+      <span id="hudScore">Score: 0</span>
+      <span id="hudTime">Time: 0:00</span>
+      <span id="hudTiles">Tiles: 0</span>
+      </div>
+      <div id="hudNote" aria-live="polite"></div>
+    </div>
+    <div class="timebar"><div id="timeFill"></div></div>
+    <div class="board">
+    <canvas id="game" width="816" height="624"></canvas>
+
+    <div class="overlay" id="levelsOverlay">
+      <h2 data-i18n="startTitle">Ready to play Mahjong Garden?</h2>
+      <p data-i18n="startText">Tap two identical tiles that can be linked by a path with at most two turns. Clear the whole board before the time runs out!</p>
+      <button class="big-btn" id="playBtn" data-i18n="play">▶ Play</button>
+      <div class="lvl-grid" id="lvlGrid"></div>
+      <p class="note" id="bestLine"></p>
+      <div class="panel">
+        <div style="display:flex;gap:8px;flex-wrap:wrap;justify-content:center">
+          <button class="big-btn" id="dailyBtn">📅 Daily board</button>
+          <button class="big-btn" id="zenBtn">🧘 Zen mode</button>
+        </div>
+        <p class="note" id="dailyLine"></p>
+        <p class="note" id="zenLine"></p>
+        <p class="note" id="streakLine"></p>
+        <p class="note" id="giftNote" style="color:#ffd94d;font-weight:700"></p>
+      </div>
+      <div class="panel">
+        <h3 class="panel-title" id="calTitle"></h3>
+        <div class="cal-grid" id="calGrid"></div>
+      </div>
+      <div class="panel">
+        <h3 class="panel-title" data-i18n="setsTitle">Seasonal tile sets</h3>
+        <div id="setsList"></div>
+      </div>
+      <div class="panel">
+        <h3 class="panel-title" data-i18n="badgesTitle">Combo badges</h3>
+        <div id="badgeRow"></div>
+      </div>
+    </div>
+
+    <div class="overlay hidden" id="winOverlay">
+      <h2 data-i18n="winTitle">Level complete!</h2>
+      <div class="stars-big" id="winStars">★☆☆</div>
+      <p id="winText"></p>
+      <div style="display:flex;gap:10px;flex-wrap:wrap;justify-content:center">
+        <button class="big-btn" id="nextBtn" data-i18n="next">Next level ▶</button>
+        <button class="big-btn" id="zenNextBtn" style="display:none">New board ▶</button>
+        <button class="ghost-btn" id="replayBtn" data-i18n="again">↻ Replay</button>
+        <button class="ghost-btn" id="winLevelsBtn" data-i18n="levelsBtn">Levels</button>
+      </div>
+    </div>
+
+    <div class="overlay hidden" id="loseOverlay">
+      <h2 data-i18n="loseTitle">Time is up!</h2>
+      <p id="loseText"></p>
+      <div style="display:flex;gap:10px;flex-wrap:wrap;justify-content:center">
+        <button class="big-btn" id="retryBtn" data-i18n="again2">↻ Try again</button>
+        <button class="ghost-btn" id="loseLevelsBtn" data-i18n="levelsBtn">Levels</button>
+      </div>
+    </div>
+
+    <div class="overlay hidden" id="pauseOverlay">
+      <h2 data-i18n="pauseTitle">Paused</h2>
+      <div style="display:flex;gap:10px;flex-wrap:wrap;justify-content:center">
+        <button class="big-btn" id="resumeBtn" data-i18n="resume">▶ Resume</button>
+        <button class="ghost-btn" id="pauseLevelsBtn" data-i18n="levelsBtn">Levels</button>
+      </div>
+    </div>
+    </div>
+  </div>
+
+  <div class="controls">
+    <button id="hintBtn" class="ghost">💡 <span data-i18n="hint">Hint</span> · <span id="hintCount">3</span></button>
+    <button id="shuffleBtn" class="ghost">🔀 <span data-i18n="shuffle">Shuffle</span> · <span id="shuffleCount">2</span></button>
+    <button id="undoBtn" class="ghost">↩ <span data-i18n="undo">Undo</span> · <span id="undoCount">3</span></button>
+    <button id="pauseBtn" class="ghost">⏸ <span data-i18n="pause">Pause</span></button>
+    <button id="levelsBtn" class="ghost">▦ <span data-i18n="levelsBtn">Levels</span></button>
+    <button id="fullBtn" class="ghost">⛶ <span data-i18n="full">Full screen</span></button>
+    <button id="soundBtn" class="ghost">🔊 <span data-i18n="soundOn">Sound: on</span></button>
+  </div>
+  <p class="note" data-i18n="how">Comment jouer : touchez ou cliquez une tuile, puis une seconde tuile portant la même image. La paire disparaît si les deux tuiles peuvent être reliées par une ligne qui tourne au plus deux fois et ne traverse aucune autre tuile — la bordure vide autour du plateau compte comme un espace libre. Enchaînez les paires rapidement pour construire des combos et gagner des points bonus. Si plus aucune paire ne peut être reliée, le jardin mélange les tuiles restantes pour vous. Terminez avant la fin du chronomètre : plus il reste de temps, plus vous gagnez d&#x27;étoiles !</p>
+  <section class="game-info">
+    <h1 style="margin:8px 0">Mahjong Garden</h1>
+    <p class="desc" data-i18n="long">Entrez dans le Jardin de Mahjong, un jeu de connexion mahjong gratuit en ligne composé de 90 plateaux de jardin faits main : bambous, fleurs, oiseaux et papillons. Reliez deux tuiles identiques par un chemin d&#x27;au plus trois segments droits — deux virages maximum — qui ne traverse aucune autre tuile, et videz tout le plateau avant la fin du chronomètre. Bloqué ? Utilisez un indice, mélangez les tuiles ou annulez votre dernière paire. Vos étoiles et votre progression sont sauvegardées dans votre navigateur — sans téléchargement, sans compte, appuyez simplement sur Jouer.</p>
+  </section>
+</div>
+<footer class="site-footer">
+  <div class="footer-in">
+    <div>
+      <div class="footer-brand"><img src="../../../assets/images/ui/logo.png" alt="GoPlayNova logo" width="34" height="34"><span class="logo">GoPlayNova</span></div>
+      <p class="footer-about">Free online games in your browser — no download, no sign-up. Play on mobile and desktop, in English, Arabic and French.</p>
+    </div>
+    <nav aria-label="Game categories">
+      <h4>Categories</h4>
+      <ul>
+        <li><a href="../../../fr/#most-played">Most Played</a></li>
+        <li><a href="../../../fr/#puzzle">Puzzle</a></li>
+        <li><a href="../../../fr/#match-3">Match-3</a></li>
+        <li><a href="../../../fr/#mahjong">Mahjong</a></li>
+        <li><a href="../../../fr/#cards">Cards</a></li>
+        <li><a href="../../../fr/#racing">Racing</a></li>
+        <li><a href="../../../fr/#arcade">Arcade</a></li>
+        <li><a href="../../../fr/#sports">Sports</a></li>
+      </ul>
+    </nav>
+    <nav aria-label="Legal">
+      <h4>Legal</h4>
+      <ul>
+        <li><a class="legal-link" data-page="privacy" data-i18n="privacy" href="../../../fr/privacy.html">Privacy Policy</a></li>
+        <li><a class="legal-link" data-page="terms" data-i18n="terms" href="../../../fr/terms.html">Terms of Service</a></li>
+        <li><a class="legal-link" data-page="about" data-i18n="about" href="../../../fr/about.html">About Us</a></li>
+        <li><a class="legal-link" data-page="contact" data-i18n="contact" href="../../../fr/contact.html">Contact</a></li>
+        <li><a class="legal-link" data-page="cookies" data-i18n="cookies" href="../../../fr/cookies.html">Cookie Policy</a></li>
+      </ul>
+    </nav>
+    <nav aria-label="Language">
+      <h4>Languages</h4>
+      <ul>
+        <li><a href="../../../">English</a></li>
+        <li><a href="../../../ar/">العربية</a></li>
+        <li><a href="../../../fr/">Français</a></li>
+      </ul>
+    </nav>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2026 GoPlayNova. All rights reserved.</span>
+    <span>Free online games — no download, no sign-up.</span>
+  </div>
+</footer>
+
+<script>
+"use strict";
+/* Mahjong Garden v1 — original mahjong-connect (Onet/Kyodai) code. Real media in
+   assets/images/mahjong-garden/ (16 generated garden tile faces, 5 garden
+   backgrounds, thumbnail) and assets/audio/mahjong-garden/ MP3s.
+   Canvas shapes remain only as a hidden fallback if an image fails to load. */
+const I18N = {
+  en: { back:"← All games",
+    long:"Stroll into the Mahjong Garden, a free mahjong connect game you can play online — 90 handcrafted garden boards of bamboo, blossoms, birds and butterflies. Link two identical tiles with a path of at most three straight segments — no more than two turns — that never crosses another tile, and clear the whole board before the clock runs out. Stuck? Spend a hint, shuffle the tiles or undo your last match. Your stars and progress are saved in your browser — no download, no account, just press Play.",
+    startTitle:"Ready to play Mahjong Garden?", startText:"Tap two identical tiles that can be linked by a path with at most two turns. Clear the whole board before the time runs out!",
+    play:"▶ Play", winTitle:"Level complete!", loseTitle:"Time is up!", pauseTitle:"Paused", resume:"▶ Resume",
+    next:"Next level ▶", again:"↻ Replay", again2:"↻ Try again", levelsBtn:"Levels", pause:"Pause", full:"Full screen",
+    hint:"Hint", shuffle:"Shuffle", undo:"Undo",
+    soundOn:"Sound: on", soundOff:"Sound: off",
+    how:"How to play: tap or click a tile, then tap a second tile with the same picture. The pair disappears if the two tiles can be connected by a line that turns at most twice and does not pass through other tiles — the empty border around the board counts as open space. Match quickly to build combos and bonus points. If no pair can be connected, the garden shuffles the remaining tiles for you. Finish before the timer ends: the more time left, the more stars you earn!",
+    level:"Level", score:"Score", time:"Time", tiles:"Tiles",
+    winText:"Score: {s} · Time bonus: +{b}", loseText:"So close! Score: {s}. The garden tiles are still waiting…",
+    noMoves:"No moves left — shuffling!", combo:"Combo x{c}! +{s}", shuffled:"Tiles shuffled!", hintUsed:"Hint used", undone:"Match undone",
+    blitz:"⚡ Blitz level — the clock is fast!",
+    bestLine:"Levels completed: {n} / 90 · Total stars: {s} / 270",
+    daily:"📅 Daily board", zen:"🧘 Zen mode", zenLocked:"🧘 Zen (complete level 10 to unlock)",
+    dailyDoneToday:"Today's daily board is complete ✓ — come back tomorrow for a new one!",
+    dailyTodo:"A new board every day — today's is waiting for you!",
+    zenInfo:"Endless untimed boards. Zen boards completed: {n} · Best combo: x{c} · Total pairs: {p}",
+    zenLockedInfo:"Zen mode unlocks when you complete campaign level 10. Progress: {n} / 10 levels completed.",
+    zenWinTitle:"Zen board complete!", dailyWinTitle:"Daily board complete!",
+    zenWinText:"Pairs: {p} · Score: {s}. A fresh board is ready when you are.",
+    dailyWinText:"Score: {s}. See you tomorrow for the next daily board!",
+    nextZen:"New board ▶",
+    setsTitle:"Seasonal tile sets", badgesTitle:"Combo badges",
+    setSpring:"Spring", setSummer:"Summer", setAutumn:"Autumn", setWinter:"Winter",
+    setUnlocked:"Unlocked", setLocked:"Unlocks at {s} total stars",
+    badge3:"Combo x3", badge5:"Combo x5", badge8:"Combo x8",
+    badgeEarned:"Earned", badgeLocked:"Not yet — reach combo x{n} in one chain",
+    streakGift:"🔥 {d}-day streak! Daily gift: +{h} hints",
+    streakLine:"Play streak: {d} day(s) · Hints: {h}",
+    calTitle:"Daily boards — {m}", calDays:"Mo Tu We Th Fr Sa Su",
+    privacy:"Privacy Policy", terms:"Terms of Service", about:"About Us", contact:"Contact", cookies:"Cookie Policy" },
+  ar: { back:"← جميع الألعاب",
+    long:"ادخل إلى حديقة الماهجونغ، وهي لعبة ربط ماهجونغ مجانية على الإنترنت تضم 90 لوحة حديقة مصممة بعناية من الخيزران والأزهار والطيور والفراشات. اربط بلاطتين متطابقتين بمسار لا يتجاوز ثلاث قطع مستقيمة — أي منعطفين على الأكثر — ولا يعبر أي بلاطة أخرى، وأفرغ اللوحة كاملة قبل نفاد الوقت. هل علقت؟ استخدم تلميحًا، أو اخلط البلاطات، أو تراجع عن آخر مطابقة. تُحفَظ نجومك وتقدّمك في متصفحك — دون تحميل ودون حساب، ما عليك سوى الضغط على «العب».",
+    startTitle:"هل أنت مستعد للعب Mahjong Garden؟", startText:"المس بلاطتين متطابقتين يمكن ربطهما بمسار ذي منعطفين على الأكثر. أفرغ اللوحة كاملة قبل نفاد الوقت!",
+    play:"▶ العب", winTitle:"أحسنت! أكملت المستوى!", loseTitle:"انتهى الوقت!", pauseTitle:"إيقاف مؤقت", resume:"▶ استئناف",
+    next:"المستوى التالي ▶", again:"↻ إعادة اللعب", again2:"↻ حاول مجددًا", levelsBtn:"المستويات", pause:"إيقاف مؤقت", full:"ملء الشاشة",
+    hint:"تلميح", shuffle:"خلط", undo:"تراجع",
+    soundOn:"الصوت: مفعّل", soundOff:"الصوت: مكتوم",
+    how:"طريقة اللعب: المس بلاطة أو انقر عليها، ثم المس بلاطة ثانية تحمل الصورة نفسها. يختفي الزوج إذا أمكن ربط البلاطتين بخط ينعطف مرتين على الأكثر ولا يمر عبر بلاطات أخرى — والحد الفارغ حول اللوحة يُعَدّ مساحة مفتوحة. طابِق بسرعة لبناء السلاسل وكسب نقاط إضافية. وإذا لم يعد بالإمكان ربط أي زوج، تخلط الحديقة البلاطات المتبقية نيابة عنك. أنهِ اللوحة قبل انتهاء المؤقّت: كلما تبقّى وقت أكثر، حصدت نجومًا أكثر!",
+    level:"المستوى", score:"النقاط", time:"الوقت", tiles:"البلاطات",
+    winText:"النقاط: {s} · مكافأة الوقت: +{b}", loseText:"كنت قريبًا جدًا! النقاط: {s}. بلاطات الحديقة ما تزال في انتظارك…",
+    noMoves:"لا حركات متبقية — جارٍ الخلط!", combo:"سلسلة x{c}! +{s}", shuffled:"خُلطت البلاطات!", hintUsed:"استُخدم التلميح", undone:"تُراجع عن المطابقة",
+    blitz:"⚡ مستوى خاطف — الساعة سريعة!",
+    bestLine:"المستويات المكتملة: {n} / 90 · مجموع النجوم: {s} / 270",
+    daily:"📅 لوحة اليوم", zen:"🧘 وضع الزِن", zenLocked:"🧘 وضع الزِن (أكمل المستوى 10 للفتح)",
+    dailyDoneToday:"أكملت لوحة اليوم ✓ — عد غدًا للوحة جديدة!",
+    dailyTodo:"لوحة جديدة كل يوم — لوحة اليوم في انتظارك!",
+    zenInfo:"لوحات لا نهائية دون مؤقّت. لوحات الزِن المكتملة: {n} · أفضل سلسلة: x{c} · مجموع الأزواج: {p}",
+    zenLockedInfo:"يُفتح وضع الزِن عند إكمال المستوى 10 من الحملة. التقدّم: {n} / 10 مستويات مكتملة.",
+    zenWinTitle:"اكتملت لوحة الزِن!", dailyWinTitle:"اكتملت لوحة اليوم!",
+    zenWinText:"الأزواج: {p} · النقاط: {s}. لوحة جديدة جاهزة متى شئت.",
+    dailyWinText:"النقاط: {s}. نراك غدًا في لوحة اليوم التالية!",
+    nextZen:"لوحة جديدة ▶",
+    setsTitle:"مجموعات البلاطات الموسمية", badgesTitle:"شارات السلاسل",
+    setSpring:"الربيع", setSummer:"الصيف", setAutumn:"الخريف", setWinter:"الشتاء",
+    setUnlocked:"مفتوحة", setLocked:"تُفتح عند {s} نجمة إجمالًا",
+    badge3:"سلسلة x3", badge5:"سلسلة x5", badge8:"سلسلة x8",
+    badgeEarned:"محقّقة", badgeLocked:"ليس بعد — حقّق سلسلة x{n} في ربط واحد",
+    streakGift:"🔥 سلسلة {d} أيام! هدية اليوم: +{h} تلميحات",
+    streakLine:"سلسلة اللعب: {d} يوم · التلميحات: {h}",
+    calTitle:"لوحات اليوم — {m}", calDays:"إث ثلا أرب خم جم سبت أحد",
+    privacy:"سياسة الخصوصية", terms:"شروط الاستخدام", about:"من نحن", contact:"اتصل بنا", cookies:"سياسة ملفات تعريف الارتباط" },
+  fr: { back:"← Tous les jeux",
+    long:"Entrez dans le Jardin de Mahjong, un jeu de connexion mahjong gratuit en ligne composé de 90 plateaux de jardin faits main : bambous, fleurs, oiseaux et papillons. Reliez deux tuiles identiques par un chemin d'au plus trois segments droits — deux virages maximum — qui ne traverse aucune autre tuile, et videz tout le plateau avant la fin du chronomètre. Bloqué ? Utilisez un indice, mélangez les tuiles ou annulez votre dernière paire. Vos étoiles et votre progression sont sauvegardées dans votre navigateur — sans téléchargement, sans compte, appuyez simplement sur Jouer.",
+    startTitle:"Prêt à jouer à Mahjong Garden ?", startText:"Touchez deux tuiles identiques pouvant être reliées par un chemin à deux virages maximum. Videz tout le plateau avant la fin du temps imparti !",
+    play:"▶ Jouer", winTitle:"Niveau terminé !", loseTitle:"Temps écoulé !", pauseTitle:"Pause", resume:"▶ Reprendre",
+    next:"Niveau suivant ▶", again:"↻ Rejouer", again2:"↻ Réessayer", levelsBtn:"Niveaux", pause:"Pause", full:"Plein écran",
+    hint:"Indice", shuffle:"Mélanger", undo:"Annuler",
+    soundOn:"Son : activé", soundOff:"Son : coupé",
+    how:"Comment jouer : touchez ou cliquez une tuile, puis une seconde tuile portant la même image. La paire disparaît si les deux tuiles peuvent être reliées par une ligne qui tourne au plus deux fois et ne traverse aucune autre tuile — la bordure vide autour du plateau compte comme un espace libre. Enchaînez les paires rapidement pour construire des combos et gagner des points bonus. Si plus aucune paire ne peut être reliée, le jardin mélange les tuiles restantes pour vous. Terminez avant la fin du chronomètre : plus il reste de temps, plus vous gagnez d'étoiles !",
+    level:"Niveau", score:"Score", time:"Temps", tiles:"Tuiles",
+    winText:"Score : {s} · Bonus de temps : +{b}", loseText:"Si près ! Score : {s}. Les tuiles du jardin vous attendent encore…",
+    noMoves:"Plus aucun coup — mélange !", combo:"Combo x{c} ! +{s}", shuffled:"Tuiles mélangées !", hintUsed:"Indice utilisé", undone:"Paire annulée",
+    blitz:"⚡ Niveau éclair — le chrono va vite !",
+    bestLine:"Niveaux terminés : {n} / 90 · Étoiles totales : {s} / 270",
+    daily:"📅 Plateau du jour", zen:"🧘 Mode Zen", zenLocked:"🧘 Zen (terminez le niveau 10 pour débloquer)",
+    dailyDoneToday:"Plateau du jour terminé ✓ — revenez demain pour un nouveau plateau !",
+    dailyTodo:"Un nouveau plateau chaque jour — celui d'aujourd'hui vous attend !",
+    zenInfo:"Plateaux infinis sans chronomètre. Plateaux Zen terminés : {n} · Meilleur combo : x{c} · Paires totales : {p}",
+    zenLockedInfo:"Le mode Zen se débloque après le niveau 10 de la campagne. Progression : {n} / 10 niveaux terminés.",
+    zenWinTitle:"Plateau Zen terminé !", dailyWinTitle:"Plateau du jour terminé !",
+    zenWinText:"Paires : {p} · Score : {s}. Un nouveau plateau vous attend.",
+    dailyWinText:"Score : {s}. À demain pour le prochain plateau du jour !",
+    nextZen:"Nouveau plateau ▶",
+    setsTitle:"Collections de tuiles saisonnières", badgesTitle:"Badges de combos",
+    setSpring:"Printemps", setSummer:"Été", setAutumn:"Automne", setWinter:"Hiver",
+    setUnlocked:"Débloquée", setLocked:"Se débloque à {s} étoiles au total",
+    badge3:"Combo x3", badge5:"Combo x5", badge8:"Combo x8",
+    badgeEarned:"Obtenu", badgeLocked:"Pas encore — atteignez un combo x{n} en une chaîne",
+    streakGift:"🔥 Série de {d} jours ! Cadeau du jour : +{h} indices",
+    streakLine:"Série de jeu : {d} jour(s) · Indices : {h}",
+    calTitle:"Plateaux du jour — {m}", calDays:"Lu Ma Me Je Ve Sa Di",
+    privacy:"Politique de confidentialité", terms:"Conditions d'utilisation", about:"À propos", contact:"Contact", cookies:"Politique relative aux cookies" }
+};
+let lang = "fr";
+let W = 816, H = 624, DPR = 1; // W/H become the canvas CSS-pixel size in resize()
+const MAX_LEVEL = 90;
+const TILE_NAMES = ["bamboo","peony","rose","sunflower","lotus","blossom","bird","butterfly","dragonfly","koi","frog","bee","plum","pine","chrysanthemum","can"];
+const TILE_COLORS = ["#3f9e4d","#ef7fb1","#d92b2b","#f2b705","#8e5bd6","#f49ac1","#3a86d9","#f07d18","#2aa198","#f06423","#58b947","#e8b400","#c62f45","#2e6b34","#ef7d1a","#d4a017"];
+
+/*LOGIC-START*/
+/* Pure game logic — no DOM. Extracted by the node test harness. */
+function mulberry(seed){ return function(){ seed |= 0; seed = seed + 0x6D2B79F5 | 0; let t = Math.imul(seed ^ seed >>> 15, 1 | seed); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; }; }
+function shuffleArr(a, rng){ for (let i = a.length - 1; i > 0; i--){ const j = Math.floor(rng() * (i + 1)); const t = a[i]; a[i] = a[j]; a[j] = t; } return a; }
+
+function levelConfig(n){
+  let cols, rows, faces, tpt;
+  // Portrait bands (transposed for the 9:16 stage): max 8 cols x 12 rows,
+  // same tile counts, faces and time-per-tile as the original landscape bands.
+  if (n <= 10){ cols = 5; rows = 8; faces = 8; tpt = 5.2; }
+  else if (n <= 20){ cols = 6; rows = 8; faces = 9; tpt = 4.9; }
+  else if (n <= 30){ cols = 6; rows = 10; faces = 10; tpt = 4.6; }
+  else if (n <= 45){ cols = 7; rows = 10; faces = 12; tpt = 4.2; }
+  else if (n <= 60){ cols = 7; rows = 12; faces = 13; tpt = 3.9; }
+  else if (n <= 75){ cols = 8; rows = 12; faces = 15; tpt = 3.5; }
+  else { cols = 8; rows = 12; faces = 16; tpt = 3.1; }
+  const ALL_LAYOUTS = ["full","ring","diamond","cross","columns","scatter","frame","checker"];
+  let layout;
+  if (n <= 10) layout = ["full","ring"][(n - 1) % 2];
+  else layout = ALL_LAYOUTS[(n - 1) % ALL_LAYOUTS.length];
+  const blitz = (n % 9 === 0);
+  if (blitz) tpt *= 0.62;
+  const cells = maskCells(cols, rows, layout, mulberry(n * 31 + 7));
+  return { n:n, cols:cols, rows:rows, faces:faces, layout:layout, blitz:blitz,
+    tiles:cells.length, timeLimit: Math.round(cells.length * tpt),
+    hints: 3, shuffles: 2, undos: 3 };
+}
+
+function maskCells(cols, rows, layout, rng){
+  const cells = [];
+  const cx = (cols - 1) / 2, cy = (rows - 1) / 2;
+  for (let r = 0; r < rows; r++) for (let c = 0; c < cols; c++){
+    let on = true;
+    if (layout === "ring") on = (r === 0 || r === rows - 1 || c === 0 || c === cols - 1 || r === 1 || r === rows - 2 || c === 1 || c === cols - 2) && !(r >= 2 && r <= rows - 3 && c >= 2 && c <= cols - 3);
+    else if (layout === "diamond") on = (Math.abs(c - cx) / (cols / 2) + Math.abs(r - cy) / (rows / 2)) <= 1.02;
+    else if (layout === "cross") on = (Math.abs(r - cy) <= 1.1 || Math.abs(c - cx) <= 1.1);
+    else if (layout === "columns") on = (c % 3 !== 2) || r === 0 || r === rows - 1;
+    else if (layout === "scatter") on = rng() > 0.22;
+    else if (layout === "frame") on = (r === 0 || r === rows - 1 || c === 0 || c === cols - 1 || ((r === 2 || r === rows - 3 || c === 2 || c === cols - 3) && r >= 2 && r <= rows - 3 && c >= 2 && c <= cols - 3));
+    else if (layout === "checker") on = ((r + c) % 4 !== 3);
+    if (on) cells.push({ x: c + 1, y: r + 1 });
+  }
+  if (cells.length % 2 === 1) cells.pop();
+  if (cells.length < 20){ // degenerate mask fallback: full board
+    cells.length = 0;
+    for (let r = 0; r < rows; r++) for (let c = 0; c < cols; c++) cells.push({ x: c + 1, y: r + 1 });
+    if (cells.length % 2 === 1) cells.pop();
+  }
+  return cells;
+}
+
+/* Path between a and b through empty cells of the extended grid
+   (0..cols+1, 0..rows+1), at most 2 turns. occ: Map key->face, key = x + y*(cols+2).
+   Returns corner points [{x,y},...] from a to b, or null. */
+function findPath(a, b, occ, cols, rows){
+  if (a.x === b.x && a.y === b.y) return null;
+  const W2 = cols + 2, H2 = rows + 2;
+  const blockedGrid = new Uint8Array(W2 * H2);
+  for (const k of occ.keys()) blockedGrid[k] = 1;
+  blockedGrid[a.x + a.y * W2] = 0;
+  blockedGrid[b.x + b.y * W2] = 0;
+  const DIRS = [[1,0],[-1,0],[0,1],[0,-1]];
+  const best = new Int16Array(W2 * H2 * 4).fill(99);
+  const parent = new Int32Array(W2 * H2 * 4).fill(-2);
+  const buckets = [[], [], []];
+  for (let d = 0; d < 4; d++){
+    const nx = a.x + DIRS[d][0], ny = a.y + DIRS[d][1];
+    if (nx < 0 || ny < 0 || nx >= W2 || ny >= H2 || blockedGrid[nx + ny * W2]) continue;
+    const sk = (ny * W2 + nx) * 4 + d;
+    if (best[sk] > 0){ best[sk] = 0; parent[sk] = -1; buckets[0].push(sk); }
+  }
+  let found = -1;
+  for (let turn = 0; turn <= 2 && found < 0; turn++){
+    const q = buckets[turn];
+    while (q.length){
+      const sk = q.pop();
+      if (best[sk] < turn) continue;
+      const d = sk % 4, ci = (sk - d) / 4;
+      const x = ci % W2, y = (ci - x) / W2;
+      if (x === b.x && y === b.y){ found = sk; break; }
+      for (let nd = 0; nd < 4; nd++){
+        const nt = turn + (nd === d ? 0 : 1);
+        if (nt > 2) continue;
+        const nx = x + DIRS[nd][0], ny = y + DIRS[nd][1];
+        if (nx < 0 || ny < 0 || nx >= W2 || ny >= H2 || blockedGrid[nx + ny * W2]) continue;
+        const nsk = (ny * W2 + nx) * 4 + nd;
+        if (best[nsk] <= nt) continue;
+        best[nsk] = nt; parent[nsk] = sk;
+        buckets[nt].push(nsk);
+      }
+    }
+  }
+  if (found < 0) return null;
+  const cells = [];
+  let sk = found;
+  while (sk !== -1){
+    const ci = Math.floor(sk / 4);
+    cells.push({ x: ci % W2, y: Math.floor(ci / W2) });
+    sk = parent[sk];
+  }
+  cells.reverse();
+  const pts = [{ x: a.x, y: a.y }].concat(cells);
+  const corners = [pts[0]];
+  for (let i = 1; i < pts.length - 1; i++){
+    const p0 = corners[corners.length - 1], p1 = pts[i], p2 = pts[i + 1];
+    if (!((p0.x === p1.x && p1.x === p2.x) || (p0.y === p1.y && p1.y === p2.y))) corners.push(p1);
+  }
+  corners.push(pts[pts.length - 1]);
+  return corners;
+}
+
+function pathLength(pts){
+  let L = 0;
+  for (let i = 1; i < pts.length; i++) L += Math.abs(pts[i].x - pts[i-1].x) + Math.abs(pts[i].y - pts[i-1].y);
+  return L;
+}
+
+/* Find any connectable identical pair; prefers the shortest path. */
+function findMove(occ, cols, rows){
+  const byFace = new Map();
+  for (const [k, f] of occ){
+    if (!byFace.has(f)) byFace.set(f, []);
+    byFace.get(f).push(k);
+  }
+  const W2 = cols + 2;
+  let bestMove = null, bestLen = Infinity;
+  for (const list of byFace.values()){
+    if (list.length < 2) continue;
+    for (let i = 0; i < list.length; i++) for (let j = i + 1; j < list.length; j++){
+      const a = { x: list[i] % W2, y: Math.floor(list[i] / W2) };
+      const b = { x: list[j] % W2, y: Math.floor(list[j] / W2) };
+      const p = findPath(a, b, occ, cols, rows);
+      if (p){
+        const L = pathLength(p);
+        if (L < bestLen){ bestLen = L; bestMove = { a: a, b: b, path: p }; }
+      }
+    }
+  }
+  return bestMove;
+}
+
+/* Constructive placement: pairs are placed one by one, each connectable given
+   the pairs placed before it. Removing pairs in reverse placement order is
+   therefore always a valid full solution. Returns {occ, order} or null. */
+function buildSolvable(cells, pairFaces, cols, rows, rng){
+  const W2 = cols + 2;
+  const K = (x, y) => x + y * W2;
+  const depth = c => Math.min(c.x, c.y, cols + 1 - c.x, rows + 1 - c.y);
+  const pairs = shuffleArr(pairFaces.slice(), rng);
+  const occ = new Map();
+  // Deepest cells first (ties shuffled): interior pairs are placed while the
+  // board is still open and easy to route through; the edge pairs placed last
+  // can always route around the border ring.
+  let empties = shuffleArr(cells.slice(), rng);
+  empties.sort((p, q) => depth(q) - depth(p));
+  const order = [];
+  for (let pi = 0; pi < pairs.length; pi++){
+    const f = pairs[pi];
+    let placed = null;
+    const maxAnchors = Math.min(empties.length, 14);
+    for (let ai = 0; ai < maxAnchors && !placed; ai++){
+      const a = empties[ai];
+      const maxPartners = Math.min(empties.length, 48);
+      for (let bi = 0; bi < maxPartners; bi++){
+        if (bi === ai) continue;
+        const b = empties[bi];
+        if (findPath(a, b, occ, cols, rows)){ placed = [a, b]; break; }
+      }
+    }
+    if (!placed){
+      // exhaustive fallback over all remaining pairs
+      outer:
+      for (let i = 0; i < empties.length; i++) for (let j = i + 1; j < empties.length; j++){
+        if (findPath(empties[i], empties[j], occ, cols, rows)){ placed = [empties[i], empties[j]]; break outer; }
+      }
+    }
+    if (!placed) return null;
+    occ.set(K(placed[0].x, placed[0].y), f);
+    occ.set(K(placed[1].x, placed[1].y), f);
+    order.push(placed);
+    empties = empties.filter(c => c !== placed[0] && c !== placed[1]);
+  }
+  return { occ: occ, order: order };
+}
+
+function genBoard(n, pool){
+  const cfg = levelConfig(n);
+  if (!pool || !pool.length) pool = [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15];
+  // Distinct faces are capped at what the unlocked seasonal sets provide;
+  // pairs are drawn only from the allowed pool, so boards stay solvable.
+  const useFaces = Math.max(2, Math.min(cfg.faces, pool.length));
+  const cells = maskCells(cfg.cols, cfg.rows, cfg.layout, mulberry(n * 31 + 7));
+  const pairFaces = [];
+  for (let i = 0; i < cells.length / 2; i++) pairFaces.push(pool[i % useFaces]);
+  for (let attempt = 0; attempt < 120; attempt++){
+    const rng = mulberry(n * 104729 + 7 + attempt * 131);
+    const res = buildSolvable(cells, pairFaces, cfg.cols, cfg.rows, rng);
+    if (res) return { cfg: cfg, occ: res.occ, order: res.order, cells: cells };
+  }
+  // last-resort: full rectangular board
+  const full = maskCells(cfg.cols, cfg.rows, "full", mulberry(1));
+  const pf = [];
+  for (let i = 0; i < full.length / 2; i++) pf.push(pool[i % useFaces]);
+  for (let attempt = 0; attempt < 120; attempt++){
+    const rng = mulberry(n * 7717 + attempt * 17);
+    const res = buildSolvable(full, pf, cfg.cols, cfg.rows, rng);
+    if (res) return { cfg: cfg, occ: res.occ, order: res.order, cells: full };
+  }
+  return null;
+}
+
+/* Re-place the remaining faces onto the remaining cells (shuffle), solvable
+   by the same construction. facesArr: one entry per remaining tile. */
+function reshuffleBoard(cells, facesArr, cols, rows, rng){
+  const counts = new Map();
+  facesArr.forEach(f => counts.set(f, (counts.get(f) || 0) + 1));
+  const pairFaces = [];
+  for (const [f, c] of counts) for (let i = 0; i < c / 2; i++) pairFaces.push(f);
+  for (let attempt = 0; attempt < 60; attempt++){
+    const res = buildSolvable(cells, pairFaces, cols, rows, rng);
+    if (res) return res.occ;
+  }
+  return null;
+}
+
+/* ---------- retention pack: pure logic ---------- */
+/* Seasonal tile sets: the 16 faces grouped in 4 sets of 4, unlocked by
+   total campaign stars. Set 1 (Spring) is available from the start. */
+const TILE_SETS = [
+  { key: "setSpring", faces: [1, 5, 6, 11], stars: 0 },    // peony, blossom, bird, bee
+  { key: "setSummer", faces: [3, 7, 8, 10], stars: 30 },   // sunflower, butterfly, dragonfly, frog
+  { key: "setAutumn", faces: [2, 4, 12, 14], stars: 90 },  // rose, lotus, plum, chrysanthemum
+  { key: "setWinter", faces: [0, 9, 13, 15], stars: 180 } // bamboo, koi, pine, watering can
+];
+function unlockedSets(totalStarsCount){
+  return TILE_SETS.filter(s => totalStarsCount >= s.stars);
+}
+function unlockedFacePool(totalStarsCount){
+  const p = [];
+  for (const s of unlockedSets(totalStarsCount)) for (const f of s.faces) p.push(f);
+  return p.sort((a, b) => a - b);
+}
+
+/* Dates (local calendar, "YYYY-MM-DD") */
+function dateStrOf(d){
+  return d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0") + "-" + String(d.getDate()).padStart(2, "0");
+}
+function shiftDateStr(ds, delta){
+  const p = ds.split("-").map(Number);
+  return dateStrOf(new Date(p[0], p[1] - 1, p[2] + delta));
+}
+
+/* Seeded board for Daily / Zen modes, built by the same constructive
+   solvable generator; faces come only from the allowed pool. */
+function genBoardSeeded(seed, cols, rows, faces, layouts, pool){
+  if (!pool || !pool.length) pool = [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15];
+  const rng0 = mulberry(seed >>> 0);
+  const layout = layouts[Math.floor(rng0() * layouts.length) % layouts.length];
+  const cells = maskCells(cols, rows, layout, mulberry((seed ^ 0x9e3779b9) >>> 0));
+  const useFaces = Math.max(2, Math.min(faces, pool.length));
+  const pairFaces = [];
+  for (let i = 0; i < cells.length / 2; i++) pairFaces.push(pool[i % useFaces]);
+  for (let attempt = 0; attempt < 120; attempt++){
+    const rng = mulberry((seed >>> 0) + attempt * 7919 + 13);
+    const res = buildSolvable(cells, pairFaces, cols, rows, rng);
+    if (res) return { cfg: { n: 0, cols: cols, rows: rows, faces: useFaces, layout: layout, blitz: false,
+      tiles: cells.length, timeLimit: 300, hints: 3, shuffles: 2, undos: 3 },
+      occ: res.occ, order: res.order, cells: cells };
+  }
+  return null;
+}
+function dailySeedFor(dateStr){
+  let h = 2166136261;
+  for (let i = 0; i < dateStr.length; i++){ h ^= dateStr.charCodeAt(i); h = Math.imul(h, 16777619); }
+  return h >>> 0;
+}
+function genDailyBoard(dateStr, pool){
+  return genBoardSeeded(dailySeedFor(dateStr), 7, 10, 11,
+    ["full","ring","diamond","cross","columns","frame"], pool);
+}
+function genZenBoard(seed, pool){
+  return genBoardSeeded(seed >>> 0, 7, 10, 10,
+    ["full","ring","diamond","cross","columns","scatter","frame","checker"], pool);
+}
+
+/* Zen gate: unlocked once 10 campaign levels are completed. */
+const ZEN_UNLOCK_LEVELS = 10;
+function zenUnlocked(completedCount){ return completedCount >= ZEN_UNLOCK_LEVELS; }
+
+/* Combo badges: earned the first time a single chain reaches x3 / x5 / x8.
+   Badge visuals reuse existing tile faces (butterfly, bird, koi). */
+const COMBO_BADGES = [
+  { id: "combo3", need: 3, face: 7, label: "badge3" },
+  { id: "combo5", need: 5, face: 6, label: "badge5" },
+  { id: "combo8", need: 8, face: 9, label: "badge8" }
+];
+function newBadgesForChain(chain, earned){
+  return COMBO_BADGES.filter(b => chain >= b.need && !(earned && earned[b.id])).map(b => b.id);
+}
+
+/* Daily streak gift of hints: the first board started on a new day claims
+   the gift automatically — +1 hint per current streak day, capped at +5.
+   A missed day resets the streak to 1. Mutates st; returns hints granted
+   (0 when today was already claimed). */
+const STREAK_GIFT_CAP = 5;
+function nextStreakState(st, today){
+  if (st.lastPlayDate === today) return 0;
+  st.streak = (st.lastPlayDate === shiftDateStr(today, -1)) ? (st.streak || 0) + 1 : 1;
+  st.lastPlayDate = today;
+  const gift = Math.min(st.streak, STREAK_GIFT_CAP);
+  st.hintBalance = Math.max(0, st.hintBalance || 0) + gift;
+  st.lastGiftDate = today;
+  st.lastGiftAmount = gift;
+  return gift;
+}
+/* Spend one hint; returns the new balance, or -1 when the balance is empty. */
+function spendHint(balance){ return balance > 0 ? balance - 1 : -1; }
+/*LOGIC-END*/
+
+const canvas = document.getElementById("game");
+const ctx = canvas.getContext("2d");
+const SAVE_KEY = "mahjongGardenSaveV1";
+let save = { stars: {}, unlocked: 1, sound: true,
+  dailyDone: {}, zen: { boards: 0, bestCombo: 0, totalPairs: 0 },
+  badges: {}, streak: 0, lastPlayDate: null, lastGiftDate: null, lastGiftAmount: 0,
+  hintBalance: 5 };
+try { const s = JSON.parse(localStorage.getItem(SAVE_KEY) || "null"); if (s) save = Object.assign(save, s); } catch(e) {}
+/* migrate older saves: fill any missing retention fields, never wipe progress */
+if (!save.dailyDone || typeof save.dailyDone !== "object") save.dailyDone = {};
+if (!save.zen || typeof save.zen !== "object") save.zen = { boards: 0, bestCombo: 0, totalPairs: 0 };
+save.zen = Object.assign({ boards: 0, bestCombo: 0, totalPairs: 0 }, save.zen);
+if (!save.badges || typeof save.badges !== "object") save.badges = {};
+if (typeof save.hintBalance !== "number" || save.hintBalance < 0) save.hintBalance = 5;
+if (typeof save.streak !== "number" || save.streak < 0) save.streak = 0;
+function persist(){ try { localStorage.setItem(SAVE_KEY, JSON.stringify(save)); } catch(e) {} }
+let soundOn = save.sound !== false;
+
+/* ---------- assets ---------- */
+const ASSET_BASE = "../../../assets/";
+function loadImg(rel){ const i = new Image(); i.src = ASSET_BASE + rel; return i; }
+const TILE_IMGS = TILE_NAMES.map(n => loadImg("images/mahjong-garden/tile-" + n + ".png"));
+const BG_COUNT = 5;
+const BG_IMGS = [];
+function bgIndexForLevel(n){ return Math.min(BG_COUNT, Math.floor((n - 1) / 18) + 1); }
+function bgImage(idx){
+  if (!BG_IMGS[idx]) BG_IMGS[idx] = loadImg("images/mahjong-garden/bg-" + String(idx).padStart(2, "0") + ".webp");
+  return BG_IMGS[idx];
+}
+let bgShown = null, bgPrev = null, bgFadeStart = 0;
+function setBackgroundForLevel(n){
+  const img = bgImage(bgIndexForLevel(n));
+  if (img !== bgShown){ bgPrev = bgShown; bgShown = img; bgFadeStart = performance.now(); }
+  const next = bgIndexForLevel(n) + 1;
+  if (next <= BG_COUNT) bgImage(next);
+}
+function imgReady(im){ return im && im.complete && im.naturalWidth > 0; }
+const SFX = {};
+["click","select","match","error","hint","undo","shuffle","win","lose"].forEach(n => { const a = new Audio(ASSET_BASE + "audio/mahjong-garden/" + n + ".mp3"); a.preload = "auto"; SFX[n] = a; });
+const MUSIC = new Audio(ASSET_BASE + "audio/mahjong-garden/music.mp3");
+MUSIC.loop = true; MUSIC.volume = 0.3; MUSIC.preload = "auto";
+let audioCtx = null;
+function beep(freq, dur, type){
+  if (!soundOn) return;
+  try {
+    audioCtx = audioCtx || new (window.AudioContext||window.webkitAudioContext)();
+    const o = audioCtx.createOscillator(), g = audioCtx.createGain();
+    o.type = type || "sine"; o.frequency.value = freq;
+    g.gain.setValueAtTime(0.1, audioCtx.currentTime);
+    g.gain.exponentialRampToValueAtTime(0.001, audioCtx.currentTime + dur);
+    o.connect(g); g.connect(audioCtx.destination); o.start(); o.stop(audioCtx.currentTime + dur);
+  } catch(e) {}
+}
+function playSfx(name, freq, dur, type){
+  if (!soundOn) return;
+  const a = SFX[name];
+  if (a) { try { a.currentTime = 0; const pr = a.play(); if (pr && pr.catch) pr.catch(()=>beep(freq, dur, type)); return; } catch(e) {} }
+  beep(freq, dur, type);
+}
+
+/* ---------- game state ---------- */
+let cfg = null, curLevel = 1;
+let board = new Map();       // key -> face ; key = x + y*(cols+2), x in 1..cols, y in 1..rows
+let score = 0, timeLeft = 0, timeTotal = 1;
+let hintsLeft = 0, shufflesLeft = 0, undosLeft = 0;
+let playing = false, paused = false, busy = false, won = false;
+let selected = null;         // {x, y}
+let mode = "campaign";       // "campaign" | "daily" | "zen"
+let curDailyDate = null;     // "YYYY-MM-DD" while playing the daily board
+let pairsThisBoard = 0;
+let hintPair = null, hintUntil = 0;
+let undoStack = [];          // {a, b, face, scoreBefore}
+let chain = 0, lastMatchAt = 0;
+let anim = null;             // {a, b, face, path, t0}
+let floaters = [];           // {x, y, text, t0}
+const K = (x, y) => x + y * (cfg.cols + 2);
+function fmt(s, o){ return s.replace(/\{(\w)\}/g, (m, k) => o[k] !== undefined ? o[k] : m); }
+let noteTimer = null;
+function hudNote(msg){
+  const el = document.getElementById("hudNote");
+  if (!el) return;
+  el.textContent = msg;
+  clearTimeout(noteTimer);
+  noteTimer = setTimeout(() => { el.textContent = ""; }, 2200);
+}
+
+/* ---------- geometry ---------- */
+function geom(){
+  const cols = cfg.cols, rows = cfg.rows;
+  const unitX = (W - 12) / (cols + 1), unitY = (H - 12) / (rows + 1);
+  let tw = unitX * 0.94, th = tw * 1.25;
+  if (th > unitY * 0.96){ th = unitY * 0.96; tw = th / 1.25; }
+  const ox = (W - unitX * (cols + 1)) / 2, oy = (H - unitY * (rows + 1)) / 2;
+  return { unitX: unitX, unitY: unitY, tw: tw, th: th, ox: ox, oy: oy };
+}
+function cellCenter(gx, gy){
+  const g = geom();
+  return { x: g.ox + (gx + 0.5) * g.unitX, y: g.oy + (gy + 0.5) * g.unitY };
+}
+function resize(){
+  const r = canvas.getBoundingClientRect();
+  DPR = Math.min(2, window.devicePixelRatio || 1);
+  W = Math.max(280, Math.floor(r.width));
+  H = Math.max(320, Math.floor(r.height));
+  canvas.width = W * DPR; canvas.height = H * DPR;
+  ctx.setTransform(DPR, 0, 0, DPR, 0, 0);
+}
+window.addEventListener("resize", resize);
+document.addEventListener("fullscreenchange", resize);
+
+/* ---------- level flow ---------- */
+function completedLevels(){ return Object.keys(save.stars).length; }
+function currentFacePool(){ return unlockedFacePool(totalStars()); }
+function todayStr(){ return dateStrOf(new Date()); }
+/* First board started on a new day claims the streak gift of hints. */
+function claimDailyGift(){
+  const g = nextStreakState(save, todayStr());
+  if (g > 0) persist();
+  return g;
+}
+function startBoard(gen, opts){
+  if (!gen){ hudNote("…"); return; }
+  mode = opts.mode;
+  if (opts.level) curLevel = opts.level;
+  curDailyDate = opts.dailyDate || null;
+  cfg = gen.cfg;
+  board = gen.occ;
+  score = 0; chain = 0; lastMatchAt = 0; pairsThisBoard = 0;
+  if (mode === "zen"){ timeTotal = 1; timeLeft = 1; } // untimed
+  else {
+    timeTotal = Math.max(30, Math.round(board.size * cfg.timeLimit / cfg.tiles));
+    timeLeft = timeTotal;
+  }
+  hintsLeft = cfg.hints; shufflesLeft = cfg.shuffles; undosLeft = cfg.undos;
+  selected = null; hintPair = null; undoStack = []; anim = null; floaters = [];
+  playing = true; paused = false; busy = false; won = false;
+  const bgLevel = mode === "campaign" ? curLevel
+    : mode === "daily" ? (parseInt((curDailyDate || "2026-01-01").slice(8, 10), 10) || 1)
+    : (save.zen.boards % MAX_LEVEL) + 1;
+  setBackgroundForLevel(bgLevel);
+  hideOverlays();
+  const gift = claimDailyGift();
+  updateHud();
+  if (cfg.blitz) hudNote(I18N[lang].blitz);
+  else if (gift > 0) hudNote(fmt(I18N[lang].streakGift, { d: save.streak, h: gift }));
+  if (soundOn){ MUSIC.currentTime = 0; MUSIC.play().catch(()=>{}); }
+}
+function startLevel(n){
+  startBoard(genBoard(n, currentFacePool()), { mode: "campaign", level: n });
+}
+function startDaily(){
+  const ds = todayStr();
+  startBoard(genDailyBoard(ds, currentFacePool()), { mode: "daily", dailyDate: ds });
+}
+function startZen(){
+  if (!zenUnlocked(completedLevels())) return;
+  const seed = (Date.now() % 2147483647) ^ Math.imul(save.zen.boards + 1, 2654435761);
+  startBoard(genZenBoard(seed, currentFacePool()), { mode: "zen" });
+}
+function restartCurrent(){
+  if (mode === "daily") startDaily();
+  else if (mode === "zen") startZen();
+  else startLevel(curLevel);
+}
+function endLevel(win){
+  playing = false; won = win;
+  if (soundOn) MUSIC.pause();
+  if (win){
+    playSfx("win", 880, .4, "triangle");
+    spawnConfetti();
+    const T = I18N[lang];
+    let title = T.winTitle, text = "";
+    document.getElementById("nextBtn").style.display = "none";
+    document.getElementById("zenNextBtn").style.display = "none";
+    if (mode === "zen"){
+      save.zen.boards++;
+      save.zen.totalPairs += pairsThisBoard;
+      persist();
+      title = T.zenWinTitle;
+      text = fmt(T.zenWinText, { p: pairsThisBoard, s: score });
+      document.getElementById("winStars").innerHTML = starSpans(3);
+      document.getElementById("zenNextBtn").textContent = T.nextZen;
+      document.getElementById("zenNextBtn").style.display = "";
+    } else if (mode === "daily"){
+      if (curDailyDate) save.dailyDone[curDailyDate] = true;
+      persist();
+      title = T.dailyWinTitle;
+      text = fmt(T.dailyWinText, { s: score });
+      document.getElementById("winStars").innerHTML = starSpans(3);
+    } else {
+      const bonus = Math.ceil(timeLeft) * 5;
+      score += bonus;
+      const frac = timeLeft / timeTotal;
+      const stars = frac >= 0.38 ? 3 : frac >= 0.18 ? 2 : 1;
+      const prev = save.stars[curLevel] || 0;
+      if (stars > prev) save.stars[curLevel] = stars;
+      if (curLevel >= save.unlocked && save.unlocked < MAX_LEVEL) save.unlocked = curLevel + 1;
+      save.hintBalance += 1; // +1 hint on every campaign level completion
+      persist();
+      document.getElementById("winStars").innerHTML = starSpans(stars);
+      text = fmt(T.winText, { s: score, b: bonus });
+      document.getElementById("nextBtn").style.display = curLevel >= MAX_LEVEL ? "none" : "";
+    }
+    document.querySelector("#winOverlay h2").textContent = title;
+    document.getElementById("winText").textContent = text;
+    setTimeout(() => { if (won && document.getElementById("levelsOverlay").classList.contains("hidden")) showOverlay("winOverlay"); }, 950);
+  } else {
+    playSfx("lose", 220, .5, "sawtooth");
+    document.getElementById("loseText").textContent = fmt(I18N[lang].loseText, { s: score });
+    showOverlay("loseOverlay");
+  }
+  updateBestLine();
+  renderPanels();
+}
+function tilesLeft(){ return board.size; }
+function doShuffle(manual){
+  if (!board.size) return;
+  const W2 = cfg.cols + 2;
+  const cells = [], faces = [];
+  for (const [k, f] of board){ cells.push({ x: k % W2, y: Math.floor(k / W2) }); faces.push(f); }
+  const rng = mulberry(Date.now() % 2147483647);
+  let occ = reshuffleBoard(cells, faces, cfg.cols, cfg.rows, rng);
+  if (!occ){
+    // emergency: random permutations until a move exists
+    for (let t = 0; t < 300 && !occ; t++){
+      const perm = shuffleArr(faces.slice(), rng);
+      const m = new Map();
+      cells.forEach((c, i) => m.set(K(c.x, c.y), perm[i]));
+      if (findMove(m, cfg.cols, cfg.rows)) occ = m;
+    }
+    if (!occ) occ = board;
+  }
+  board = occ;
+  selected = null; hintPair = null;
+  playSfx("shuffle", 500, .2, "triangle");
+  hudNote(I18N[lang].shuffled);
+  updateHud();
+}
+function afterMatch(){
+  if (!board.size){ endLevel(true); return; }
+  if (!findMove(board, cfg.cols, cfg.rows)){
+    hudNote(I18N[lang].noMoves);
+    setTimeout(() => { if (playing && board.size && !findMove(board, cfg.cols, cfg.rows)) doShuffle(false); }, 450);
+  }
+}
+function tryMatch(a, b){
+  const path = findPath(a, b, board, cfg.cols, cfg.rows);
+  if (!path) return false;
+  const face = board.get(K(a.x, a.y));
+  const scoreBefore = score;
+  const now = performance.now();
+  chain = (now - lastMatchAt < 4000) ? chain + 1 : 1;
+  lastMatchAt = now;
+  const gained = 100 + Math.min(100, (chain - 1) * 20);
+  score += gained;
+  pairsThisBoard++;
+  if (mode === "zen" && chain > save.zen.bestCombo){ save.zen.bestCombo = chain; persist(); }
+  const nb = newBadgesForChain(chain, save.badges);
+  if (nb.length){ nb.forEach(id => { save.badges[id] = true; }); persist(); }
+  undoStack.push({ a: a, b: b, face: face, scoreBefore: scoreBefore });
+  board.delete(K(a.x, a.y)); board.delete(K(b.x, b.y));
+  anim = { a: a, b: b, face: face, path: path, t0: now };
+  busy = true;
+  setTimeout(() => { busy = false; anim = null; afterMatch(); }, 300);
+  const ca = cellCenter(a.x, a.y), cb = cellCenter(b.x, b.y);
+  floaters.push({ x: (ca.x + cb.x) / 2, y: (ca.y + cb.y) / 2, text: "+" + gained, t0: now });
+  if (chain >= 3) hudNote(fmt(I18N[lang].combo, { c: chain, s: gained }));
+  playSfx("match", 990, .25, "sine");
+  selected = null; hintPair = null;
+  updateHud();
+  return true;
+}
+function onTileTap(gx, gy){
+  if (!playing || paused || busy) return;
+  const k = K(gx, gy);
+  if (!board.has(k)) { selected = null; return; }
+  playSfx("select", 740, .08, "sine");
+  if (!selected){ selected = { x: gx, y: gy }; return; }
+  if (selected.x === gx && selected.y === gy){ selected = null; return; }
+  const faceA = board.get(K(selected.x, selected.y));
+  const faceB = board.get(k);
+  if (faceA === faceB){
+    if (!tryMatch(selected, { x: gx, y: gy })){
+      playSfx("error", 175, .15, "square");
+      selected = { x: gx, y: gy };
+    }
+  } else {
+    selected = { x: gx, y: gy };
+  }
+}
+
+/* ---------- drawing ---------- */
+function roundRectPath(x, y, w, h, r){
+  ctx.beginPath();
+  ctx.moveTo(x + r, y);
+  ctx.arcTo(x + w, y, x + w, y + h, r);
+  ctx.arcTo(x + w, y + h, x, y + h, r);
+  ctx.arcTo(x, y + h, x, y, r);
+  ctx.arcTo(x, y, x + w, y, r);
+  ctx.closePath();
+}
+function drawTile(cx, cy, w, h, face, scale, alpha){
+  const img = TILE_IMGS[face];
+  ctx.save();
+  ctx.globalAlpha = alpha;
+  ctx.translate(cx, cy);
+  ctx.scale(scale, scale);
+  // soft shadow (UI depth cue under the artwork)
+  ctx.fillStyle = "rgba(0,0,0,.30)";
+  roundRectPath(-w/2 + 2, -h/2 + 4, w, h, w * 0.13); ctx.fill();
+  if (imgReady(img)){
+    roundRectPath(-w/2, -h/2, w, h, w * 0.13);
+    ctx.clip();
+    ctx.drawImage(img, -w/2, -h/2, w, h);
+  } else {
+    // hidden fallback, only if the artwork file failed to load
+    ctx.fillStyle = "#f5edd8";
+    roundRectPath(-w/2, -h/2, w, h, w * 0.13); ctx.fill();
+    ctx.fillStyle = TILE_COLORS[face];
+    ctx.beginPath(); ctx.arc(0, 0, w * 0.22, 0, Math.PI * 2); ctx.fill();
+  }
+  ctx.restore();
+}
+function draw(now, dt){
+  // background with cross-fade
+  const drawBg = (im, alpha) => {
+    if (!imgReady(im)) return;
+    const s = Math.max(W / im.naturalWidth, H / im.naturalHeight);
+    const dw = im.naturalWidth * s, dh = im.naturalHeight * s;
+    ctx.save(); ctx.globalAlpha = alpha;
+    ctx.drawImage(im, (W - dw) / 2, (H - dh) / 2, dw, dh);
+    ctx.restore();
+  };
+  ctx.fillStyle = "#0d2818"; ctx.fillRect(0, 0, W, H);
+  if (bgPrev && now - bgFadeStart < 650){
+    drawBg(bgPrev, 1);
+    drawBg(bgShown, Math.min(1, (now - bgFadeStart) / 650));
+  } else drawBg(bgShown, 1);
+  ctx.fillStyle = "rgba(5,24,14,.38)"; ctx.fillRect(0, 0, W, H);
+  if (!cfg) return;
+  const g = geom();
+  // tiles
+  for (const [k, f] of board){
+    const gx = k % (cfg.cols + 2), gy = Math.floor(k / (cfg.cols + 2));
+    const c = cellCenter(gx, gy);
+    let lift = 0, scale = 1;
+    if (selected && selected.x === gx && selected.y === gy){ lift = -5; scale = 1.07; }
+    drawTile(c.x, c.y + lift, g.tw, g.th, f, scale, 1);
+    if (selected && selected.x === gx && selected.y === gy){
+      ctx.save();
+      ctx.strokeStyle = "#ffd94d"; ctx.lineWidth = 3.5;
+      ctx.shadowColor = "#ffd94d"; ctx.shadowBlur = 14;
+      roundRectPath(c.x - g.tw/2 - 2, c.y + lift - g.th/2 - 2, g.tw + 4, g.th + 4, g.tw * 0.14);
+      ctx.stroke(); ctx.restore();
+    }
+    if (hintPair && now < hintUntil && ((hintPair.a.x === gx && hintPair.a.y === gy) || (hintPair.b.x === gx && hintPair.b.y === gy))){
+      const pulse = 0.65 + 0.35 * Math.sin(now / 110);
+      ctx.save();
+      ctx.strokeStyle = "rgba(80,255,170," + pulse.toFixed(3) + ")"; ctx.lineWidth = 4;
+      ctx.shadowColor = "#50ffaa"; ctx.shadowBlur = 16;
+      roundRectPath(c.x - g.tw/2 - 3, c.y - g.th/2 - 3, g.tw + 6, g.th + 6, g.tw * 0.15);
+      ctx.stroke(); ctx.restore();
+    }
+  }
+  // match animation: path + shrinking tiles
+  if (anim){
+    const t = (now - anim.t0) / 300;
+    if (t < 1){
+      ctx.save();
+      ctx.strokeStyle = "rgba(255,217,77," + (1 - t * 0.6).toFixed(3) + ")";
+      ctx.lineWidth = 5; ctx.lineJoin = "round"; ctx.lineCap = "round";
+      ctx.shadowColor = "#ffd94d"; ctx.shadowBlur = 12;
+      ctx.beginPath();
+      anim.path.forEach((p, i) => {
+        const c = cellCenter(p.x, p.y);
+        if (i === 0) ctx.moveTo(c.x, c.y); else ctx.lineTo(c.x, c.y);
+      });
+      ctx.stroke(); ctx.restore();
+      const s = 1 + 0.3 * Math.sin(Math.min(1, t) * Math.PI);
+      const ca = cellCenter(anim.a.x, anim.a.y), cb = cellCenter(anim.b.x, anim.b.y);
+      drawTile(ca.x, ca.y, g.tw, g.th, anim.face, s, 1 - t);
+      drawTile(cb.x, cb.y, g.tw, g.th, anim.face, s, 1 - t);
+    }
+  }
+  // floating score texts
+  for (let i = floaters.length - 1; i >= 0; i--){
+    const f = floaters[i];
+    const age = (now - f.t0) / 900;
+    if (age >= 1){ floaters.splice(i, 1); continue; }
+    ctx.save();
+    ctx.globalAlpha = 1 - age;
+    ctx.fillStyle = "#ffd94d";
+    ctx.font = "800 21px sans-serif"; ctx.textAlign = "center";
+    ctx.shadowColor = "rgba(0,0,0,.7)"; ctx.shadowBlur = 6;
+    ctx.fillText(f.text, f.x, f.y - age * 42);
+    ctx.restore();
+  }
+  drawConfetti(dt);
+}
+
+/* ---------- win celebration: falling tile confetti (the game's own sprites) ---------- */
+function starSpans(n){
+  let s = "";
+  for (let i = 0; i < 3; i++) s += "<span>" + (i < n ? "★" : "☆") + "</span>";
+  return s;
+}
+let confetti = [];
+function spawnConfetti(){
+  const imgs = TILE_IMGS.filter(imgReady);
+  if (!imgs.length) return;
+  for (let i = 0; i < 64; i++){
+    confetti.push({ x: Math.random() * W, y: -34 - Math.random() * H * 0.35,
+      vx: (Math.random() * 2 - 1) * 24, vy: 55 + Math.random() * 100,
+      rot: Math.random() * Math.PI * 2, vr: (Math.random() * 2 - 1) * 2.6,
+      w: 22 + Math.random() * 16, img: imgs[i % imgs.length],
+      sway: Math.random() * Math.PI * 2, life: 4 + Math.random() });
+  }
+}
+function drawConfetti(dt){
+  if (!dt) return;
+  for (let i = confetti.length - 1; i >= 0; i--){
+    const c = confetti[i];
+    c.life -= dt;
+    c.x += (c.vx + Math.sin(performance.now() / 300 + c.sway) * 20) * dt;
+    c.y += c.vy * dt; c.rot += c.vr * dt;
+    if (c.life <= 0 || c.y > H + 50){ confetti.splice(i, 1); continue; }
+    if (!imgReady(c.img)) continue;
+    ctx.save();
+    ctx.translate(c.x, c.y); ctx.rotate(c.rot);
+    ctx.globalAlpha = Math.min(1, c.life);
+    ctx.drawImage(c.img, -c.w / 2, -c.w * 0.625, c.w, c.w * 1.25);
+    ctx.restore();
+  }
+  ctx.globalAlpha = 1;
+}
+let lastNow = 0;
+function loop(now){
+  const dt = Math.min(0.05, (now - lastNow) / 1000 || 0.016);
+  lastNow = now;
+  if (playing && !paused && !won && mode !== "zen"){
+    timeLeft -= dt;
+    if (timeLeft <= 0){
+      timeLeft = 0;
+      updateHud();
+      endLevel(false);
+    } else if ((now | 0) % 4 === 0) updateHud();
+  }
+  draw(now, dt);
+  requestAnimationFrame(loop);
+}
+
+/* ---------- HUD / overlays ---------- */
+function fmtTime(s){
+  s = Math.max(0, Math.ceil(s));
+  return Math.floor(s / 60) + ":" + String(s % 60).padStart(2, "0");
+}
+function updateHud(){
+  if (!cfg) return;
+  document.getElementById("hudLevel").textContent = mode === "daily" ? I18N[lang].daily
+    : mode === "zen" ? I18N[lang].zen
+    : I18N[lang].level + " " + curLevel;
+  document.getElementById("hudScore").textContent = I18N[lang].score + ": " + score;
+  const ht = document.getElementById("hudTime");
+  ht.textContent = mode === "zen" ? I18N[lang].time + ": ∞" : I18N[lang].time + ": " + fmtTime(timeLeft);
+  ht.classList.toggle("hot", playing && mode !== "zen" && timeLeft <= 20);
+  document.getElementById("hudTiles").textContent = I18N[lang].tiles + ": " + tilesLeft();
+  const fill = document.getElementById("timeFill");
+  const pct = Math.max(0, Math.min(100, timeLeft / timeTotal * 100));
+  fill.style.width = pct + "%";
+  fill.classList.toggle("low", pct <= 22);
+  const hintAvail = mode === "campaign" ? save.hintBalance : hintsLeft;
+  document.getElementById("hintCount").textContent = hintAvail;
+  document.getElementById("shuffleCount").textContent = shufflesLeft;
+  document.getElementById("undoCount").textContent = undosLeft;
+  document.getElementById("hintBtn").disabled = !playing || hintAvail <= 0;
+  document.getElementById("shuffleBtn").disabled = !playing || shufflesLeft <= 0;
+  document.getElementById("undoBtn").disabled = !playing || undosLeft <= 0 || !undoStack.length;
+}
+function totalStars(){ return Object.values(save.stars).reduce((a, b) => a + b, 0); }
+function updateBestLine(){
+  const done = Object.keys(save.stars).length;
+  document.getElementById("bestLine").textContent = fmt(I18N[lang].bestLine, { n: done, s: totalStars() });
+}
+function showOverlay(id){
+  ["levelsOverlay","winOverlay","loseOverlay","pauseOverlay"].forEach(o => {
+    document.getElementById(o).classList.toggle("hidden", o !== id);
+  });
+}
+function hideOverlays(){
+  ["levelsOverlay","winOverlay","loseOverlay","pauseOverlay"].forEach(o => document.getElementById(o).classList.add("hidden"));
+}
+function buildLevelGrid(){
+  const grid = document.getElementById("lvlGrid");
+  grid.innerHTML = "";
+  for (let n = 1; n <= MAX_LEVEL; n++){
+    const b = document.createElement("button");
+    const st = save.stars[n] || 0;
+    b.innerHTML = n + (st ? "<small>" + "★".repeat(st) + "</small>" : "<small>&nbsp;</small>");
+    if (n > save.unlocked){ b.classList.add("locked"); b.disabled = true; }
+    if (n === curLevel) b.classList.add("cur");
+    b.addEventListener("click", () => { if (n <= save.unlocked) startLevel(n); });
+    grid.appendChild(b);
+  }
+  updateBestLine();
+  renderPanels();
+}
+
+/* ---------- retention panels (level-select screen) ---------- */
+function renderPanels(){
+  const T = I18N[lang];
+  const ds = todayStr();
+  document.getElementById("dailyBtn").textContent = T.daily + (save.dailyDone[ds] ? " ✓" : "");
+  document.getElementById("dailyLine").textContent = save.dailyDone[ds] ? T.dailyDoneToday : T.dailyTodo;
+  const done = completedLevels();
+  const un = zenUnlocked(done);
+  const zenBtn = document.getElementById("zenBtn");
+  zenBtn.textContent = un ? T.zen : T.zenLocked;
+  zenBtn.disabled = !un;
+  document.getElementById("zenLine").textContent = un
+    ? fmt(T.zenInfo, { n: save.zen.boards, c: save.zen.bestCombo, p: save.zen.totalPairs })
+    : fmt(T.zenLockedInfo, { n: Math.min(done, ZEN_UNLOCK_LEVELS) });
+  document.getElementById("streakLine").textContent = fmt(T.streakLine, { d: save.streak, h: save.hintBalance });
+  document.getElementById("giftNote").textContent =
+    (save.lastGiftDate === ds && save.lastGiftAmount > 0)
+      ? fmt(T.streakGift, { d: save.streak, h: save.lastGiftAmount }) : "";
+  buildCalendar();
+  buildSetsPanel();
+  buildBadgePanel();
+}
+function buildCalendar(){
+  const T = I18N[lang];
+  const now = new Date();
+  const y = now.getFullYear(), m = now.getMonth();
+  const locale = lang === "ar" ? "ar" : lang === "fr" ? "fr-FR" : "en-US";
+  const monthName = new Intl.DateTimeFormat(locale, { month: "long", year: "numeric" }).format(now);
+  document.getElementById("calTitle").textContent = fmt(T.calTitle, { m: monthName });
+  const grid = document.getElementById("calGrid");
+  grid.innerHTML = "";
+  T.calDays.split(" ").forEach(d => {
+    const s = document.createElement("span");
+    s.className = "cal-head"; s.textContent = d;
+    grid.appendChild(s);
+  });
+  const offset = (new Date(y, m, 1).getDay() + 6) % 7; // Monday-first
+  const daysInMonth = new Date(y, m + 1, 0).getDate();
+  const todayD = now.getDate();
+  for (let i = 0; i < offset; i++) grid.appendChild(document.createElement("span"));
+  for (let d = 1; d <= daysInMonth; d++){
+    const s = document.createElement("span");
+    s.textContent = d;
+    if (save.dailyDone[dateStrOf(new Date(y, m, d))]) s.classList.add("done");
+    if (d === todayD) s.classList.add("today");
+    if (d > todayD) s.classList.add("future");
+    grid.appendChild(s);
+  }
+}
+function buildSetsPanel(){
+  const T = I18N[lang];
+  const ts = totalStars();
+  const wrap = document.getElementById("setsList");
+  wrap.innerHTML = "";
+  TILE_SETS.forEach(set => {
+    const un = ts >= set.stars;
+    const row = document.createElement("div");
+    row.className = "set-row" + (un ? "" : " locked");
+    let imgs = "";
+    set.faces.forEach(f => { imgs += '<img src="' + TILE_IMGS[f].src + '" alt="">'; });
+    row.innerHTML = "<strong>" + T[set.key] + '</strong><span class="set-imgs">' + imgs + '</span><span class="note">'
+      + (un ? T.setUnlocked + " ✓" : fmt(T.setLocked, { s: set.stars })) + "</span>";
+    wrap.appendChild(row);
+  });
+}
+function buildBadgePanel(){
+  const T = I18N[lang];
+  const row = document.getElementById("badgeRow");
+  row.innerHTML = "";
+  COMBO_BADGES.forEach(b => {
+    const earned = !!save.badges[b.id];
+    const d = document.createElement("div");
+    d.className = "badge" + (earned ? "" : " locked");
+    d.innerHTML = '<img src="' + TILE_IMGS[b.face].src + '" alt=""><strong>' + T[b.label] + '</strong><span class="note">'
+      + (earned ? T.badgeEarned + " ✓" : fmt(T.badgeLocked, { n: b.need })) + "</span>";
+    row.appendChild(d);
+  });
+}
+
+/* ---------- input ---------- */
+function pointerCell(e){
+  const r = canvas.getBoundingClientRect();
+  const x = (e.clientX - r.left) * (W / r.width);
+  const y = (e.clientY - r.top) * (H / r.height);
+  const g = geom();
+  const gx = Math.floor((x - g.ox) / g.unitX);
+  const gy = Math.floor((y - g.oy) / g.unitY);
+  if (gx < 1 || gy < 1 || gx > cfg.cols || gy > cfg.rows) return null;
+  return { x: gx, y: gy };
+}
+canvas.addEventListener("pointerdown", e => {
+  if (!cfg) return;
+  const cell = pointerCell(e);
+  if (cell) onTileTap(cell.x, cell.y);
+});
+
+/* ---------- controls / i18n ---------- */
+function setLang(l){
+  lang = l;
+  document.querySelectorAll(".lang-btns button").forEach(b => b.classList.toggle("active", b.dataset.lang === l));
+  document.querySelectorAll("[data-i18n]").forEach(el => {
+    const k = el.dataset.i18n;
+    if (I18N[l][k]) el.textContent = I18N[l][k];
+  });
+  document.querySelectorAll(".legal-link").forEach(a => {
+    a.href = (l === "en" ? "../../../" : "../../../" + l + "/") + a.dataset.page + ".html";
+  });
+  document.getElementById("soundBtn").innerHTML = soundOn ? "🔊 <span>" + I18N[l].soundOn + "</span>" : "🔇 <span>" + I18N[l].soundOff + "</span>";
+  document.getElementById("playBtn").textContent = I18N[l].play + " · " + I18N[l].level + " " + save.unlocked;
+  document.documentElement.lang = l;
+  document.documentElement.dir = l === "ar" ? "rtl" : "ltr";
+  updateHud(); updateBestLine(); renderPanels();
+}
+document.querySelectorAll(".lang-btns button").forEach(b => b.addEventListener("click", () => setLang(b.dataset.lang)));
+document.getElementById("playBtn").addEventListener("click", () => startLevel(save.unlocked));
+document.getElementById("nextBtn").addEventListener("click", () => startLevel(Math.min(MAX_LEVEL, curLevel + 1)));
+document.getElementById("replayBtn").addEventListener("click", () => restartCurrent());
+document.getElementById("retryBtn").addEventListener("click", () => restartCurrent());
+document.getElementById("dailyBtn").addEventListener("click", () => startDaily());
+document.getElementById("zenBtn").addEventListener("click", () => startZen());
+document.getElementById("zenNextBtn").addEventListener("click", () => startZen());
+["winLevelsBtn","loseLevelsBtn","pauseLevelsBtn","levelsBtn"].forEach(id => {
+  document.getElementById(id).addEventListener("click", () => {
+    playing = false; paused = false; if (soundOn) MUSIC.pause();
+    buildLevelGrid(); showOverlay("levelsOverlay");
+  });
+});
+document.getElementById("hintBtn").addEventListener("click", () => {
+  if (!playing || paused || busy) return;
+  if (mode === "campaign" ? save.hintBalance <= 0 : hintsLeft <= 0) return;
+  const mv = findMove(board, cfg.cols, cfg.rows);
+  if (!mv) return;
+  if (mode === "campaign"){
+    const nb = spendHint(save.hintBalance);
+    if (nb < 0) return;
+    save.hintBalance = nb;
+    persist();
+  } else hintsLeft--;
+  hintPair = mv; hintUntil = performance.now() + 1800;
+  playSfx("hint", 1320, .2, "sine");
+  hudNote(I18N[lang].hintUsed);
+  updateHud();
+});
+document.getElementById("shuffleBtn").addEventListener("click", () => {
+  if (!playing || paused || busy || shufflesLeft <= 0) return;
+  shufflesLeft--;
+  doShuffle(true);
+  updateHud();
+});
+document.getElementById("undoBtn").addEventListener("click", () => {
+  if (!playing || paused || busy || undosLeft <= 0 || !undoStack.length) return;
+  const last = undoStack.pop();
+  board.set(K(last.a.x, last.a.y), last.face);
+  board.set(K(last.b.x, last.b.y), last.face);
+  score = last.scoreBefore;
+  undosLeft--;
+  selected = null; hintPair = null;
+  playSfx("undo", 660, .15, "triangle");
+  hudNote(I18N[lang].undone);
+  updateHud();
+});
+document.getElementById("pauseBtn").addEventListener("click", () => {
+  if (!playing) return;
+  paused = true; if (soundOn) MUSIC.pause();
+  showOverlay("pauseOverlay");
+});
+document.getElementById("resumeBtn").addEventListener("click", () => {
+  paused = false; hideOverlays();
+  if (soundOn && playing) MUSIC.play().catch(()=>{});
+});
+document.getElementById("fullBtn").addEventListener("click", () => {
+  const st = document.getElementById("stage");
+  if (document.fullscreenElement) document.exitFullscreen();
+  else if (st.requestFullscreen) st.requestFullscreen();
+});
+document.getElementById("soundBtn").addEventListener("click", function(){
+  soundOn = !soundOn; save.sound = soundOn; persist();
+  this.innerHTML = soundOn ? "🔊 <span>" + I18N[lang].soundOn + "</span>" : "🔇 <span>" + I18N[lang].soundOff + "</span>";
+  if (soundOn && playing && !paused) MUSIC.play().catch(()=>{});
+  else MUSIC.pause();
+});
+
+/* ---------- splash screen: brand moment, the game preloads behind it ---------- */
+(function(){
+  const sp = document.getElementById("splash");
+  if (!sp) return;
+  let hidden = false;
+  function hideSplash(){
+    if (hidden) return; hidden = true;
+    sp.classList.add("hide");
+    setTimeout(() => { sp.style.display = "none"; }, 500);
+  }
+  sp.addEventListener("pointerdown", hideSplash);
+  setTimeout(hideSplash, 1600);
+})();
+
+/* ---------- boot ---------- */
+(function boot(){
+  const gen = genBoard(1, currentFacePool());
+  cfg = gen.cfg; curLevel = 1;
+  board = gen.occ;
+  timeTotal = cfg.timeLimit; timeLeft = timeTotal;
+  hintsLeft = cfg.hints; shufflesLeft = cfg.shuffles; undosLeft = cfg.undos;
+  setBackgroundForLevel(1);
+  resize();
+  setLang("fr"); buildLevelGrid(); updateBestLine(); updateHud();
+  requestAnimationFrame(loop);
+})();
+</script>
+<script>
+/* GoPlayNova immersive play shell: in-game back button, language cycle,
+   fullscreen-on-Play. Uses each game's existing i18n (setLang/lang). */
+(function(){
+  "use strict";
+  var LANGS = ["en", "ar", "fr"];
+  var HOMES = { en: "../../../index.html", ar: "../../../ar/index.html", fr: "../../../fr/index.html" };
+  function curLang(){
+    try { if (typeof lang === "string" && LANGS.indexOf(lang) >= 0) return lang; } catch (e) {}
+    var l = document.documentElement.lang || "en";
+    return LANGS.indexOf(l) >= 0 ? l : "en";
+  }
+  var backBtn = document.getElementById("backBtn");
+  var langBtn = document.getElementById("langBtn");
+  function syncLangBtn(){ if (langBtn) langBtn.textContent = "\uD83C\uDF10 " + curLang().toUpperCase(); }
+  if (backBtn) backBtn.addEventListener("click", function(){
+    var url = HOMES[curLang()];
+    var done = false;
+    function go(){ if (!done) { done = true; window.location.href = url; } }
+    if (document.fullscreenElement && document.exitFullscreen) {
+      try { document.exitFullscreen(); } catch (e) {}
+      setTimeout(go, 250);
+    } else { go(); }
+  });
+  if (langBtn) langBtn.addEventListener("click", function(){
+    var next = LANGS[(LANGS.indexOf(curLang()) + 1) % LANGS.length];
+    if (typeof setLang === "function") setLang(next);
+    syncLangBtn();
+  });
+  syncLangBtn();
+  function enterFullscreen(){
+    if (document.fullscreenElement) return;
+    var st = document.getElementById("stage") || document.documentElement;
+    try {
+      if (st.requestFullscreen) {
+        var p = st.requestFullscreen();
+        if (p && p.catch) p.catch(function(){});
+      }
+    } catch (e) {}
+  }
+  ["playBtn", "playDailyBtn", "nextBtn", "retryBtn", "replayBtn", "dailyBtn", "zenBtn", "zenNextBtn"].forEach(function(id){
+    var el = document.getElementById(id);
+    if (el) el.addEventListener("click", enterFullscreen);
+  });
+})();
+</script>
+<script>
+/* GoPlayNova: one-button language cycle navigates to the localized game page. */
+(function(){
+  document.addEventListener('click', function(e){
+    var b = e.target && e.target.closest ? e.target.closest('#langBtn') : null;
+    if (!b) return;
+    e.preventDefault(); e.stopPropagation();
+    var p = location.pathname;
+    var m = p.match(/\/(ar|fr)\/games\/([^\/]+)\//);
+    var cur = m ? m[1] : 'en';
+    var slug = m ? m[2] : (p.match(/\/games\/([^\/]+)\//) || [])[1];
+    if (!slug) return;
+    var order = ['en','ar','fr'];
+    var next = order[(order.indexOf(cur) + 1) % 3];
+    var base = p.replace(/\/(ar|fr)?\/?games\/[^\/]+\/.*/, '/');
+    location.href = base + (next === 'en' ? '' : next + '/') + 'games/' + slug + '/';
+  }, true);
+})();
+</script>
+</body>
+</html>

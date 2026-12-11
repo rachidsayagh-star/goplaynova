@@ -1,0 +1,1291 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+<title>Fruit Sort — Jeu de tri de fruits gratuit en ligne, sans téléchargement | GoPlayNova</title>
+<meta name="description" content="Jouez à Fruit Sort gratuitement en ligne — le puzzle de tri en tubes tendance, 100 niveaux garantis solubles. Versez les fruits brillants entre les tubes jusqu&#x27;à ce que chacun ne contienne qu&#x27;une sorte. Niveaux quotidiens, cadeaux, coffres d&#x27;étoiles et bonus. Jeu HTML5 gratuit, sans téléchargement ni inscription.">
+<meta name="keywords" content="tri de fruits, water sort, puzzle de tri, jeu de tubes gratuit">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://rachidsayagh-star.github.io/goplaynova/fr/games/fruit-sort/">
+<link rel="alternate" hreflang="en" href="https://rachidsayagh-star.github.io/goplaynova/games/fruit-sort/">
+<link rel="alternate" hreflang="ar" href="https://rachidsayagh-star.github.io/goplaynova/ar/games/fruit-sort/">
+<link rel="alternate" hreflang="fr" href="https://rachidsayagh-star.github.io/goplaynova/fr/games/fruit-sort/">
+<link rel="alternate" hreflang="x-default" href="https://rachidsayagh-star.github.io/goplaynova/games/fruit-sort/">>
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="GoPlayNova">
+<meta property="og:title" content="Fruit Sort — Jeu de tri de fruits gratuit en ligne, sans téléchargement | GoPlayNova">
+<meta property="og:description" content="Jouez à Fruit Sort gratuitement en ligne — le puzzle de tri en tubes tendance, 100 niveaux garantis solubles. Versez les fruits brillants entre les tubes jusqu&#x27;à ce que chacun ne contienne qu&#x27;une sorte. Niveaux quotidiens, cadeaux, coffres d&#x27;étoiles et bonus. Jeu HTML5 gratuit, sans téléchargement ni inscription.">
+<meta property="og:url" content="https://rachidsayagh-star.github.io/goplaynova/fr/games/fruit-sort/">
+<meta property="og:image" content="https://rachidsayagh-star.github.io/goplaynova/assets/images/fruit-sort/thumbnail.webp">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:locale:alternate" content="ar_AR">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Fruit Sort — Jeu de tri de fruits gratuit en ligne, sans téléchargement | GoPlayNova">
+<meta name="twitter:description" content="Jouez à Fruit Sort gratuitement en ligne — le puzzle de tri en tubes tendance, 100 niveaux garantis solubles. Versez les fruits brillants entre les tubes jusqu&#x27;à ce que chacun ne contienne qu&#x27;une sorte. Niveaux quotidiens, cadeaux, coffres d&#x27;étoiles et bonus. Jeu HTML5 gratuit, sans téléchargement ni inscription.">
+<meta name="twitter:image" content="https://rachidsayagh-star.github.io/goplaynova/assets/images/fruit-sort/thumbnail.webp">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "VideoGame",
+  "name": "Fruit Sort",
+  "url": "https://rachidsayagh-star.github.io/goplaynova/fr/games/fruit-sort/",
+  "image": "https://rachidsayagh-star.github.io/goplaynova/assets/images/fruit-sort/thumbnail.webp",
+  "description": "Jouez à Fruit Sort gratuitement en ligne — le puzzle de tri en tubes tendance, 100 niveaux garantis solubles. Versez les fruits brillants entre les tubes jusqu'à ce que chacun ne contienne qu'une sorte. Niveaux quotidiens, cadeaux, coffres d'étoiles et bonus. Jeu HTML5 gratuit, sans téléchargement ni inscription.",
+  "genre": [
+    "Puzzle",
+    "Logic",
+    "Sorting"
+  ],
+  "gamePlatform": [
+    "Web browser",
+    "Mobile",
+    "Desktop"
+  ],
+  "applicationCategory": "Game",
+  "operatingSystem": "Any (HTML5)",
+  "inLanguage": [
+    "fr"
+  ],
+  "isAccessibleForFree": true,
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "GoPlayNova"
+  }
+}
+</script>
+<link rel="icon" href="../../../assets/images/ui/favicon.png">
+<link rel="apple-touch-icon" href="../../../assets/images/ui/apple-touch-icon.png">
+<link rel="manifest" href="../../../manifest.json">
+<meta name="theme-color" content="#0b1026">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<script>(function(){try{if(localStorage.getItem('gpn-theme')==='light')document.documentElement.setAttribute('data-theme','light');}catch(e){}})();</script>
+<link rel="stylesheet" href="../../../assets/css/style.css">
+<style>
+  .game-wrap{max-width:1060px;margin:0 auto;padding:16px;display:flex;flex-direction:column;min-height:calc(100dvh - 130px)}
+  .game-head{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+  .lang-btns button{background:#18204a;color:#cfd6ff;border:1px solid #2a3565;border-radius:8px;padding:6px 12px;cursor:pointer;font-weight:700}
+  .lang-btns button.active{background:linear-gradient(90deg,#8b5cf6,#22d3ee);color:#fff;border-color:transparent}
+  .desc{color:#cfd6ff;line-height:1.7}
+  /* Stage: 9:16 portrait frame. The HUD lives in its own fixed-height band at the
+     top of the frame; the play area is laid out strictly below it. */
+  #stage{position:relative;display:flex;flex-direction:column;border-radius:14px;overflow:hidden;background:#0b1026;border:1px solid #2a3565;width:min(97vw,470px,calc((100dvh - 215px)*0.6 + 30px));min-width:min(97vw,280px);margin:auto}
+  .hud{flex:0 0 56px;height:56px;display:flex;flex-direction:column;justify-content:center;gap:2px;background:rgba(10,14,38,.98);padding:5px 8px;z-index:4;box-sizing:border-box}
+  .hud-row{display:flex;gap:6px;flex-wrap:nowrap;align-items:center;justify-content:center;overflow:hidden}
+  .hud span{background:#18204a;border:1px solid #2a3565;border-radius:999px;padding:3px 10px;font-size:12.5px;font-weight:700;white-space:nowrap}
+  .hud span.hot{border-color:#ffd94d;color:#ffd94d}
+  .hud span.boost{border-color:#8b5cf6;color:#e9d5ff}
+  #hudNote{flex:0 0 15px;text-align:center;font-size:11.5px;font-weight:700;color:#ffd94d;line-height:15px;min-height:15px;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+  .board{position:relative;flex:1}
+  #game{display:block;width:100%;aspect-ratio:9/15;touch-action:none}
+  #stage:fullscreen{width:100vw;height:100dvh;border-radius:0;border:0;padding-top:env(safe-area-inset-top,0px);padding-left:env(safe-area-inset-left,0px);padding-right:env(safe-area-inset-right,0px);padding-bottom:env(safe-area-inset-bottom,0px);box-sizing:border-box;align-items:center}
+  #stage:fullscreen .hud{width:min(100vw,calc((100dvh - 56px)*0.6))}
+  #stage:fullscreen .board{width:min(100vw,calc((100dvh - 56px)*0.6))}
+  .controls{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px;justify-content:center}
+  .controls button{background:linear-gradient(90deg,#8b5cf6,#22d3ee);color:#fff;border:0;border-radius:10px;padding:11px 16px;font-weight:800;cursor:pointer}
+  .controls button.ghost{background:#18204a;color:#fff;border:1px solid #2a3565}
+  .controls button:disabled{opacity:.45;cursor:default}
+  .overlay{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;background:rgba(7,10,28,.9);text-align:center;padding:20px;z-index:6;overflow:auto}
+  .overlay.hidden{display:none}
+  .overlay h2{margin:0;color:#ffd94d}
+  .overlay p{margin:0;color:#cfd6ff;max-width:520px;line-height:1.6}
+  .overlay .big-btn{background:linear-gradient(90deg,#8b5cf6,#22d3ee);color:#fff;border:0;border-radius:10px;padding:12px 26px;font-weight:800;cursor:pointer;font-size:16px}
+  .overlay .ghost-btn{background:#18204a;color:#fff;border:1px solid #2a3565;border-radius:10px;padding:11px 20px;font-weight:700;cursor:pointer}
+  .overlay .ghost-btn:disabled{opacity:.45;cursor:default}
+  .btn-row{display:flex;gap:10px;flex-wrap:wrap;justify-content:center}
+  .note{color:#9aa3d0;font-size:13px;line-height:1.6}
+  a.back{color:#7dd3fc}
+  /* Splash screen */
+  #splash{position:absolute;inset:0;z-index:20;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;background:#0b1026;cursor:pointer;overflow:hidden}
+  #splash img.art{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;animation:splashZoom 2.2s ease-out both}
+  #splash .shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(7,10,28,.05) 40%,rgba(7,10,28,.88) 82%)}
+  #splash .splash-in{position:relative;z-index:2;display:flex;flex-direction:column;align-items:center;gap:6px;padding:22px 16px calc(20px + env(safe-area-inset-bottom,0px));animation:splashFade 1.2s ease-out both}
+  #splash h2{margin:0;font-size:30px;color:#fff;text-shadow:0 3px 14px rgba(0,0,0,.65);letter-spacing:.5px}
+  #splash .brand{display:flex;align-items:center;gap:8px;color:#ffd94d;font-weight:800;font-size:15px;text-shadow:0 2px 8px rgba(0,0,0,.6)}
+  #splash .brand img{width:26px;height:26px}
+  #splash .tap{color:#cfd6ff;font-size:13px;font-weight:700;animation:tapPulse 1.1s ease-in-out infinite}
+  #splash.gone{opacity:0;pointer-events:none;transition:opacity .45s ease}
+  @keyframes splashZoom{from{transform:scale(1.12)}to{transform:scale(1)}}
+  @keyframes splashFade{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+  @keyframes tapPulse{0%,100%{opacity:.55}50%{opacity:1}}
+  /* Win celebration */
+  .win-stars{display:flex;gap:8px;justify-content:center;font-size:46px;line-height:1}
+  .win-stars span{display:inline-block;color:#ffd94d;text-shadow:0 3px 10px rgba(255,180,0,.45);animation:starPop .55s cubic-bezier(.2,2.2,.4,1) backwards}
+  .win-stars span.s2{animation-delay:.18s}.win-stars span.s3{animation-delay:.36s}
+  .win-stars span.off{color:#39406e;text-shadow:none}
+  @keyframes starPop{from{transform:scale(0) rotate(-40deg);opacity:0}to{transform:scale(1) rotate(0);opacity:1}}
+  .win-panel{animation:panelIn .45s ease-out both}
+  @keyframes panelIn{from{opacity:0;transform:scale(.92) translateY(10px)}to{opacity:1;transform:none}}
+  /* Level select */
+  .lvl-grid{display:grid;grid-template-columns:repeat(6,1fr);gap:8px;width:100%;max-width:430px;max-height:44dvh;overflow:auto;padding:2px}
+  .lvl-grid button{background:#18204a;color:#fff;border:1px solid #2a3565;border-radius:10px;padding:7px 2px 5px;font-weight:800;cursor:pointer;font-size:14px;line-height:1.25}
+  .lvl-grid button .st{display:block;font-size:10px;color:#ffd94d;letter-spacing:1px}
+  .lvl-grid button .st .off{color:#39406e}
+  .lvl-grid button:disabled{opacity:.45;cursor:default}
+  .lvl-grid button.cur{border-color:#ffd94d}
+  .skin-row{display:flex;gap:8px;justify-content:center;flex-wrap:wrap}
+  .skin-row button{background:#18204a;border:1px solid #2a3565;border-radius:10px;padding:6px 10px;cursor:pointer;color:#cfd6ff;font-weight:700;display:flex;flex-direction:column;align-items:center;gap:2px;font-size:11px;min-width:64px}
+  .skin-row button img{width:30px;height:52px;object-fit:contain}
+  .skin-row button.sel{border-color:#ffd94d;color:#ffd94d}
+  .skin-row button:disabled{opacity:.45;cursor:default}
+  .chest-row{display:flex;align-items:center;gap:10px;justify-content:center;color:#cfd6ff;font-size:13.5px;font-weight:700}
+  .chest-row img{width:44px;height:38px;object-fit:contain}
+  .chest-ready{animation:chestPulse 1s ease-in-out infinite;cursor:pointer}
+  @keyframes chestPulse{0%,100%{transform:scale(1)}50%{transform:scale(1.13) rotate(-2deg)}}
+  .chest-big{width:130px;height:113px;object-fit:contain;animation:chestOpen .8s ease-in-out infinite alternate}
+  @keyframes chestOpen{from{transform:scale(1) rotate(-2deg)}to{transform:scale(1.07) rotate(2deg)}}
+  /* Daily calendar */
+  .cal-head{display:flex;gap:14px;align-items:center;justify-content:center;color:#ffd94d;font-weight:800}
+  .cal-grid{display:grid;grid-template-columns:repeat(7,1fr);gap:6px;width:100%;max-width:400px}
+  .cal-grid .dow{font-size:10.5px;color:#9aa3d0;font-weight:800;text-align:center;padding:2px 0}
+  .cal-grid button{border-radius:9px;padding:7px 1px 5px;font-weight:800;cursor:pointer;font-size:13px;line-height:1.3;border:1px solid #2a3565;background:#18204a;color:#fff}
+  .cal-grid button .sub{display:block;font-size:10px;font-weight:700;color:#ffd94d}
+  .cal-grid button.done{border-color:#3f9e57;background:#14301f;cursor:default}
+  .cal-grid button.today{border-color:#ffd94d;background:#2a2140}
+  .cal-grid button.locked{opacity:.4;cursor:default}
+  .cal-grid .blank{visibility:hidden}
+  .reward-line{color:#ffd94d;font-weight:800}
+  .stats-box{background:#101736;border:1px solid #2a3565;border-radius:12px;padding:10px 18px;color:#cfd6ff;font-size:14px;line-height:1.75;max-width:520px}
+  .stats-box b{color:#ffd94d}
+  .stats-box button{background:linear-gradient(90deg,#8b5cf6,#22d3ee);color:#fff;border:0;border-radius:8px;padding:7px 14px;font-weight:800;cursor:pointer;margin-top:6px}
+</style>
+<style id="play-shell-style">
+  /* Immersive play shell: pure game screen, no portal chrome above the stage */
+  .game-wrap{min-height:100dvh}
+  .hud{position:relative}
+  .hud-pills,.hud-row{padding-inline:60px}
+  .hud-corner{position:absolute;top:50%;transform:translateY(-50%);z-index:6;display:flex;align-items:center;justify-content:center;gap:4px;height:38px;min-width:38px;padding:0 9px;border-radius:999px;background:#18204a;border:1px solid #2a3565;color:#fff;font-weight:800;cursor:pointer;font-size:13px;line-height:1;font-family:inherit}
+  .hud-back{inset-inline-start:8px;font-size:26px;padding-bottom:4px}
+  .hud-lang{inset-inline-end:8px}
+  [dir="rtl"] .hud-back{transform:translateY(-50%) scaleX(-1)}
+  .hud-corner:active{transform:translateY(-50%) scale(.94)}
+  [dir="rtl"] .hud-back:active{transform:translateY(-50%) scaleX(-1) scale(.94)}
+  .game-info{max-width:760px;margin:26px auto 4px;padding:0 4px;text-align:start}
+  .game-info h1{font-size:26px;margin:0 0 8px;color:#fff}
+</style>
+</head>
+<body>
+<div class="game-wrap">
+
+  <div id="stage">
+    <div class="hud">
+      <button id="backBtn" class="hud-corner hud-back" type="button" aria-label="Back to all games">&#8249;</button>
+      <button id="langBtn" class="hud-corner hud-lang" type="button" aria-label="Switch language">&#127760; EN</button>
+      <div class="hud-row">
+        <span id="hudLevel">Level 1</span>
+        <span id="hudMoves">Moves: 0</span>
+        <span id="hudPar">Par: 10</span>
+        <span id="hudBoost" class="boost">💡 3 · 🧪 1</span>
+      </div>
+      <div id="hudNote" aria-live="polite"></div>
+    </div>
+    <div class="board">
+    <canvas id="game" width="540" height="900"></canvas>
+
+    <div id="splash">
+      <img class="art" src="../../../assets/images/fruit-sort/thumbnail.webp" alt="Fruit Sort">
+      <div class="shade"></div>
+      <div class="splash-in">
+        <div class="brand"><img src="../../../assets/images/ui/logo.png" alt="">GoPlayNova</div>
+        <h2>Fruit Sort</h2>
+        <div class="tap" data-i18n="tapStart">Tap to start</div>
+      </div>
+    </div>
+
+    <div class="overlay" id="startOverlay">
+      <h2 data-i18n="startTitle">Ready to sort the harvest?</h2>
+      <p data-i18n="startText">Pour fruits between the tubes until every tube holds a single kind. A fruit can only be poured onto the same kind or into an empty tube.</p>
+      <div class="btn-row">
+        <button class="big-btn" id="playBtn" data-i18n="play">▶ Play</button>
+        <button class="ghost-btn" id="levelsBtn" data-i18n="levels">Levels</button>
+      </div>
+      <div class="btn-row">
+        <button class="ghost-btn" id="dailyBtn">📅 <span data-i18n="daily">Daily level</span></button>
+        <button class="ghost-btn" id="giftBtn">🎁 <span data-i18n="gifts">Gifts &amp; calendar</span></button>
+        <button class="ghost-btn" id="chestBtn" style="display:none">🧰 <span data-i18n="chestReady">Chest ready!</span></button>
+      </div>
+      <div class="stats-box" id="statsBox"></div>
+    </div>
+
+    <div class="overlay hidden" id="levelsOverlay">
+      <h2 data-i18n="levels">Levels</h2>
+      <div class="skin-row" id="skinRow"></div>
+      <div class="chest-row" id="chestRow"></div>
+      <div class="lvl-grid" id="lvlGrid"></div>
+      <div class="btn-row">
+        <button class="ghost-btn" id="levelsGiftBtn">🎁 <span data-i18n="gifts">Gifts &amp; calendar</span></button>
+        <button class="big-btn" id="levelsCloseBtn" data-i18n="close">Close</button>
+      </div>
+    </div>
+
+    <div class="overlay hidden" id="winOverlay">
+      <div class="win-panel" style="display:flex;flex-direction:column;align-items:center;gap:12px">
+        <h2 data-i18n="winTitle">🎉 Level complete!</h2>
+        <div class="win-stars" id="winStars"></div>
+        <p id="winText"></p>
+        <div class="btn-row">
+          <button class="big-btn" id="nextBtn" data-i18n="next">▶ Next level</button>
+          <button class="ghost-btn" id="winRetryBtn" data-i18n="retry">↻ Retry</button>
+          <button class="ghost-btn" id="winMenuBtn" data-i18n="menu">Menu</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="overlay hidden" id="pauseOverlay">
+      <h2 data-i18n="pauseTitle">Paused</h2>
+      <div class="btn-row">
+        <button class="big-btn" id="resumeBtn" data-i18n="resume">▶ Resume</button>
+        <button class="ghost-btn" id="pauseRetryBtn" data-i18n="retry">↻ Retry</button>
+        <button class="ghost-btn" id="pauseMenuBtn" data-i18n="menu">Menu</button>
+      </div>
+    </div>
+
+    <div class="overlay hidden" id="giftOverlay">
+      <h2 id="giftTitle">🎁 Daily Gifts</h2>
+      <p id="giftText"></p>
+      <div class="cal-head" id="calHead"></div>
+      <div class="cal-grid" id="calGrid"></div>
+      <div class="stats-box" id="giftBox" style="display:none"></div>
+      <div class="btn-row">
+        <button class="big-btn" id="giftCloseBtn" data-i18n="close">Close</button>
+      </div>
+    </div>
+
+    <div class="overlay hidden" id="chestOverlay">
+      <h2 data-i18n="chestTitle">⭐ Star Chest!</h2>
+      <img class="chest-big" id="chestImg" src="../../../assets/images/fruit-sort/chest.png" alt="Star chest">
+      <p id="chestText"></p>
+      <div class="btn-row">
+        <button class="big-btn" id="chestClaimBtn" data-i18n="claim">🎁 Claim</button>
+        <button class="ghost-btn" id="chestCloseBtn" data-i18n="close">Close</button>
+      </div>
+    </div>
+    </div>
+  </div>
+
+  <div class="controls">
+    <button id="undoBtn" class="ghost">↩ <span data-i18n="undo">Undo</span></button>
+    <button id="hintBtn" class="ghost">💡 <span data-i18n="hint">Hint</span></button>
+    <button id="tubeBtn" class="ghost">🧪 <span data-i18n="extraTube">Extra tube</span></button>
+    <button id="restartBtn" class="ghost">↻ <span data-i18n="retry">Retry</span></button>
+    <button id="menuBtn" class="ghost">▦ <span data-i18n="levels">Levels</span></button>
+    <button id="pauseBtn" class="ghost">⏸ <span data-i18n="pause">Pause</span></button>
+    <button id="fullBtn" class="ghost">⛶ <span data-i18n="full">Full screen</span></button>
+    <button id="soundBtn" class="ghost">🔊 <span data-i18n="soundOn">Sound: on</span></button>
+  </div>
+  <p class="note" data-i18n="how">Comment jouer : touchez un tube pour le soulever, puis touchez un second tube pour verser. Seuls les fruits du dessus bougent, et seulement autant qu&#x27;il y a de place — ils peuvent atterrir sur la même espèce ou dans un tube vide. Un tube contient 4 fruits. Triez chaque espèce dans son propre tube pour gagner : battez le nombre de versements de référence pour décrocher 3 étoiles. Bloqué ? L&#x27;annulation est gratuite, le booster Indice montre le prochain versement du solveur, et le booster Tube bonus ajoute un tube de réserve pour ce niveau. Revenez chaque jour pour un nouveau niveau à graine quotidienne, des cadeaux de série et des coffres d&#x27;étoiles !</p>
+
+  <section class="details">
+    <h2 data-i18n="detailsTitle">About Fruit Sort</h2>
+    <p data-i18n="details">Fruit Sort is a free tube sorting puzzle game in the style of the classic water sort — but with glossy orchard fruit. Across 100 levels the orchard grows from 4 kinds of fruit to 10, spare tubes get scarcer and the par climbs, and every single level is generated and then proven solvable by the game's own solver before it ships. Features: solver-driven hints, free undo, an extra-tube booster, a seeded daily level with a monthly calendar, consecutive-day streak gifts, star chests every few dozen stars, and five unlockable tube designs from classic glass to royal ruby. Your progress, stars and boosters are saved in your browser. No download, no sign-up — play free on mobile and desktop.</p>
+  </section>
+  <section class="game-info">
+    <h1 style="margin:8px 0">Fruit Sort</h1>
+    <p class="desc" data-i18n="long">La récolte du verger est toute mélangée ! Fruit Sort est un jeu de tri de fruits gratuit à jouer en ligne : touchez un tube en verre, puis un autre pour y verser les fruits du dessus. Un fruit ne peut atterrir que sur la même espèce — ou dans un tube vide — alors planifiez chaque versement. Cent niveaux, chacun généré et vérifié par un solveur intégré, plus un niveau quotidien inédit, des cadeaux de série, des coffres d&#x27;étoiles, des boosters et des designs de tubes à débloquer, le tout enregistré dans votre navigateur — sans téléchargement, sans compte, appuyez simplement sur Jouer.</p>
+  </section>
+</div>
+<footer class="site-footer">
+  <div class="footer-in">
+    <div>
+      <div class="footer-brand"><img src="../../../assets/images/ui/logo.png" alt="GoPlayNova logo" width="34" height="34"><span class="logo">GoPlayNova</span></div>
+      <p class="footer-about">Free online games in your browser — no download, no sign-up. Play on mobile and desktop, in English, Arabic and French.</p>
+    </div>
+    <nav aria-label="Game categories">
+      <h4>Categories</h4>
+      <ul>
+        <li><a href="../../../fr/#most-played">Most Played</a></li>
+        <li><a href="../../../fr/#puzzle">Puzzle</a></li>
+        <li><a href="../../../fr/#match-3">Match-3</a></li>
+        <li><a href="../../../fr/#mahjong">Mahjong</a></li>
+        <li><a href="../../../fr/#cards">Cards</a></li>
+        <li><a href="../../../fr/#racing">Racing</a></li>
+        <li><a href="../../../fr/#arcade">Arcade</a></li>
+        <li><a href="../../../fr/#sports">Sports</a></li>
+      </ul>
+    </nav>
+    <nav aria-label="Legal">
+      <h4>Legal</h4>
+      <ul>
+        <li><a class="legal-link" data-page="privacy" data-i18n="privacy" href="../../../fr/privacy.html">Privacy Policy</a></li>
+        <li><a class="legal-link" data-page="terms" data-i18n="terms" href="../../../fr/terms.html">Terms of Service</a></li>
+        <li><a class="legal-link" data-page="about" data-i18n="about" href="../../../fr/about.html">About Us</a></li>
+        <li><a class="legal-link" data-page="contact" data-i18n="contact" href="../../../fr/contact.html">Contact</a></li>
+        <li><a class="legal-link" data-page="cookies" data-i18n="cookies" href="../../../fr/cookies.html">Cookie Policy</a></li>
+      </ul>
+    </nav>
+    <nav aria-label="Language">
+      <h4>Languages</h4>
+      <ul>
+        <li><a href="../../../">English</a></li>
+        <li><a href="../../../ar/">العربية</a></li>
+        <li><a href="../../../fr/">Français</a></li>
+      </ul>
+    </nav>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2026 GoPlayNova. All rights reserved.</span>
+    <span>Free online games — no download, no sign-up.</span>
+  </div>
+</footer>
+<script>
+"use strict";
+/* ================= Assets ================= */
+const IMG_DIR = "../../../assets/images/fruit-sort/";
+const AUD_DIR = "../../../assets/audio/fruit-sort/";
+const FRUITS = ["apple","orange","lemon","strawberry","grapes","banana","kiwi","watermelon","peach","plum","cherry","pineapple"];
+const SKINS = [
+  { id: "glass", stars: 0 }, { id: "bamboo", stars: 30 }, { id: "golden", stars: 90 },
+  { id: "crystal", stars: 170 }, { id: "ruby", stars: 260 }
+];
+const CHEST_AT = [25, 50, 80, 120, 170, 230, 300];
+const STREAK_GIFTS = { 3: { hints: 2, tubes: 1 }, 7: { hints: 3, tubes: 1 }, 14: { hints: 4, tubes: 2 }, 30: { hints: 6, tubes: 3 } };
+
+const IMGS = {};
+function loadImg(key, src) { const im = new Image(); im.src = src; IMGS[key] = im; return im; }
+FRUITS.forEach(f => loadImg("fruit-" + f, IMG_DIR + "fruit-" + f + ".png"));
+SKINS.forEach(s => loadImg("tube-" + s.id, IMG_DIR + "tube-" + s.id + ".png"));
+[1, 2, 3].forEach(i => loadImg("bg" + i, IMG_DIR + "bg-0" + i + ".webp"));
+loadImg("thumb", IMG_DIR + "thumbnail.webp");
+loadImg("chest", IMG_DIR + "chest.png");
+
+const SFX = {};
+["click","select","pour","undo","complete","win","chest","gift"].forEach(n => { const a = new Audio(AUD_DIR + n + ".mp3"); a.preload = "auto"; SFX[n] = a; });
+const music = new Audio(AUD_DIR + "music.mp3");
+music.loop = true; music.volume = 0.45;
+
+/* ================= i18n ================= */
+const I18N = {
+en: {
+  back: "← All games",
+  long: "The orchard harvest is all mixed up! Fruit Sort is a free fruit sorting puzzle game you can play online: tap a glass tube, then tap another to pour its top fruits across. A fruit can only land on the same kind — or in an empty tube — so plan every pour. One hundred levels, each one generated and verified by a built-in solver, plus a fresh daily level, streak gifts, star chests, boosters and unlockable tube designs, all saved in your browser — no download, no account, just press Play.",
+  tapStart: "Tap to start",
+  startTitle: "Ready to sort the harvest?",
+  startText: "Pour fruits between the tubes until every tube holds a single kind. A fruit can only be poured onto the same kind or into an empty tube.",
+  play: "▶ Play", levels: "Levels", daily: "Daily level", gifts: "Gifts & calendar", chestReady: "Chest ready!",
+  close: "Close", winTitle: "🎉 Level complete!", next: "▶ Next level", retry: "↻ Retry", menu: "Menu",
+  pauseTitle: "Paused", resume: "▶ Resume", pause: "Pause", claim: "🎁 Claim", chestTitle: "⭐ Star Chest!",
+  undo: "Undo", hint: "Hint", extraTube: "Extra tube", full: "Full screen",
+  soundOn: "Sound: on", soundOff: "Sound: off",
+  how: "How to play: tap a tube to lift it, then tap a second tube to pour. Only the top fruits move, and only as many as fit — they can land on the same kind of fruit or in an empty tube. A tube holds 4 fruits. Sort every kind into its own tube to win: beat the par number of pours for 3 stars. Stuck? Undo is free, the Hint booster shows the solver's next pour, and an Extra Tube booster adds a spare tube for this level. Come back daily for a fresh seeded level, streak gifts and star chests!",
+  detailsTitle: "About Fruit Sort",
+  details: "Fruit Sort is a free tube sorting puzzle game in the style of the classic water sort — but with glossy orchard fruit. Across 100 levels the orchard grows from 4 kinds of fruit to 10, spare tubes get scarcer and the par climbs, and every single level is generated and then proven solvable by the game's own solver before it ships. Features: solver-driven hints, free undo, an extra-tube booster, a seeded daily level with a monthly calendar, consecutive-day streak gifts, star chests every few dozen stars, and five unlockable tube designs from classic glass to royal ruby. Your progress, stars and boosters are saved in your browser. No download, no sign-up — play free on mobile and desktop.",
+  privacy: "Privacy Policy", terms: "Terms of Service", about: "About Us", contact: "Contact", cookies: "Cookie Policy",
+  levelW: "Level", dailyW: "Daily", movesW: "Moves", parW: "Par",
+  starsW: "Stars", doneW: "Levels done", streakW: "Day streak",
+  noteHint: (a, b) => `Solver: pour tube ${a} into tube ${b}`,
+  noteNoSol: "No solution from here — undo or restart",
+  noteNoHints: "No hints left — earn more from chests and streaks",
+  noteNoTubes: "No extra-tube tokens — earn them from chests and streaks",
+  noteTubeAdded: "Extra tube added!",
+  noteMaxTubes: "This level already has the maximum tubes",
+  noteSelect: "Now tap the tube to pour into",
+  winMoves: (m, p) => `Finished in ${m} moves · par ${p}`,
+  winDaily: "Daily level complete! +2 hints earned",
+  chestText: t => `You reached ${t} total stars! This chest holds +2 hints and +1 extra-tube token.`,
+  giftTitle: "🎁 Daily Gifts & Calendar",
+  giftText: "Play the seeded daily level every day to grow your streak. Green days are done — tap today or any earlier day this month to play its level. Each daily completion earns +2 hints!",
+  streakReady: d => `🔥 ${d}-day streak gift ready!`,
+  claimGift: "Claim gift", claimedW: "Claimed ✓",
+  giftReward: (h, t) => `+${h} hints · +${t} extra tube${t > 1 ? "s" : ""}`,
+  skins: { glass: "Classic Glass", bamboo: "Bamboo", golden: "Golden", crystal: "Crystal", ruby: "Royal Ruby" },
+  needStars: n => `🔒 ${n}★`
+},
+ar: {
+  back: "← كل الألعاب",
+  long: "اختلط حصاد البستان كله! لعبة فرز الفاكهة هي لعبة ألغاز مجانية لفرز الفاكهة يمكنك لعبها على الإنترنت: انقر أنبوبًا زجاجيًا، ثم انقر آخر لصبّ ثماره العلوية إليه. لا يمكن للثمرة أن تستقر إلا فوق النوع نفسه — أو في أنبوب فارغ — لذا خطط لكل صبّة. مائة مستوى، كل واحد منها مولّد ومتحقق من قابليته للحل بواسطة حلّال مدمج، إضافة إلى مستوى يومي جديد وهدايا التتابع اليومي وصناديق النجوم والمعززات وتصاميم أنابيب قابلة للفتح، وكلها محفوظة في متصفحك — بلا تحميل وبلا حساب، فقط اضغط «العب».",
+  tapStart: "انقر للبدء",
+  startTitle: "هل أنت مستعد لفرز الحصاد؟",
+  startText: "صُبّ الفاكهة بين الأنابيب حتى يحتوي كل أنبوب على نوع واحد فقط. لا يمكن صبّ الثمرة إلا فوق النوع نفسه أو في أنبوب فارغ.",
+  play: "▶ العب", levels: "المستويات", daily: "مستوى اليوم", gifts: "الهدايا والتقويم", chestReady: "الصندوق جاهز!",
+  close: "إغلاق", winTitle: "🎉 أكملت المستوى!", next: "▶ المستوى التالي", retry: "↻ إعادة", menu: "القائمة",
+  pauseTitle: "إيقاف مؤقت", resume: "▶ متابعة", pause: "إيقاف", claim: "🎁 استلام", chestTitle: "⭐ صندوق النجوم!",
+  undo: "تراجع", hint: "تلميح", extraTube: "أنبوب إضافي", full: "ملء الشاشة",
+  soundOn: "الصوت: يعمل", soundOff: "الصوت: صامت",
+  how: "طريقة اللعب: انقر أنبوبًا لرفعه، ثم انقر أنبوبًا ثانيًا للصبّ. تتحرك الثمار العلوية فقط، وبعدد ما يتسع له الأنبوب — ويمكنها أن تستقر فوق النوع نفسه أو في أنبوب فارغ. يتسع الأنبوب لأربع ثمار. افرز كل نوع في أنبوبه الخاص للفوز: تجاوز العدد القياسي للصبّات لتحصل على 3 نجوم. علقت؟ التراجع مجاني، ومعزز التلميح يعرض لك الصبّة التالية من الحلّال، ومعزز الأنبوب الإضافي يضيف أنبوبًا احتياطيًا لهذا المستوى. عد كل يوم للحصول على مستوى جديد مولّد ببذرة اليوم وهدايا التتابع وصناديق النجوم!",
+  detailsTitle: "حول لعبة فرز الفاكهة",
+  details: "لعبة فرز الفاكهة هي لعبة ألغاز مجانية لفرز الأنابيب على طراز لعبة فرز الماء الكلاسيكية — لكن بفاكهة بستان لامعة. عبر مائة مستوى ينمو البستان من 4 أنواع من الفاكهة إلى 10، وتقلّ الأنابيب الاحتياطية ويرتفع العدد القياسي، وكل مستوى على حدة مولّد ثم مثبتة قابليته للحل بواسطة حلّال اللعبة نفسه قبل نشره. الميزات: تلميحات يقودها الحلّال، وتراجع مجاني، ومعزز أنبوب إضافي، ومستوى يومي مولّد ببذرة مع تقويم شهري، وهدايا تتابع الأيام المتتالية، وصناديق نجوم كل بضع عشرات من النجوم، وخمسة تصاميم أنابيب قابلة للفتح من الزجاج الكلاسيكي إلى الياقوت الملكي. تقدمك ونجومك ومعززاتك محفوظة في متصفحك. بلا تحميل وبلا تسجيل — العب مجانًا على الهاتف والحاسوب.",
+  privacy: "سياسة الخصوصية", terms: "شروط الخدمة", about: "من نحن", contact: "اتصل بنا", cookies: "سياسة ملفات تعريف الارتباط",
+  levelW: "المستوى", dailyW: "اليومي", movesW: "الحركات", parW: "القياسي",
+  starsW: "النجوم", doneW: "مستويات منجزة", streakW: "تتابع الأيام",
+  noteHint: (a, b) => `الحلّال: صُبّ الأنبوب ${a} في الأنبوب ${b}`,
+  noteNoSol: "لا يوجد حل من هنا — تراجع أو أعد المحاولة",
+  noteNoHints: "لا تلميحات متبقية — اكسب المزيد من الصناديق والتتابع",
+  noteNoTubes: "لا رموز أنابيب إضافية — اكسبها من الصناديق والتتابع",
+  noteTubeAdded: "أُضيف أنبوب إضافي!",
+  noteMaxTubes: "هذا المستوى يحتوي على الحد الأقصى من الأنابيب",
+  noteSelect: "الآن انقر الأنبوب الذي تريد الصبّ فيه",
+  winMoves: (m, p) => `أنهيت في ${m} حركة · القياسي ${p}`,
+  winDaily: "أكملت مستوى اليوم! حصلت على تلميحين إضافيين",
+  chestText: t => `وصلت إلى ${t} نجمة في المجموع! يحتوي هذا الصندوق على تلميحين إضافيين ورمز أنبوب إضافي واحد.`,
+  giftTitle: "🎁 الهدايا اليومية والتقويم",
+  giftText: "العب مستوى اليوم المولّد بالبذرة كل يوم لتنمية تتابعك. الأيام الخضراء منجزة — انقر اليوم أو أي يوم سابق من هذا الشهر للعب مستواه. كل مستوى يومي منجز يمنحك تلميحين إضافيين!",
+  streakReady: d => `🔥 هدية تتابع ${d} أيام جاهزة!`,
+  claimGift: "استلم الهدية", claimedW: "تم الاستلام ✓",
+  giftReward: (h, t) => `+${h} تلميحات · +${t} أنبوب إضافي`,
+  skins: { glass: "زجاج كلاسيكي", bamboo: "خيزران", golden: "ذهبي", crystal: "كريستال", ruby: "ياقوت ملكي" },
+  needStars: n => `🔒 ${n}★`
+},
+fr: {
+  back: "← Tous les jeux",
+  long: "La récolte du verger est toute mélangée ! Fruit Sort est un jeu de tri de fruits gratuit à jouer en ligne : touchez un tube en verre, puis un autre pour y verser les fruits du dessus. Un fruit ne peut atterrir que sur la même espèce — ou dans un tube vide — alors planifiez chaque versement. Cent niveaux, chacun généré et vérifié par un solveur intégré, plus un niveau quotidien inédit, des cadeaux de série, des coffres d'étoiles, des boosters et des designs de tubes à débloquer, le tout enregistré dans votre navigateur — sans téléchargement, sans compte, appuyez simplement sur Jouer.",
+  tapStart: "Touchez pour commencer",
+  startTitle: "Prêt à trier la récolte ?",
+  startText: "Versez les fruits entre les tubes jusqu'à ce que chaque tube ne contienne qu'une seule espèce. Un fruit ne peut être versé que sur la même espèce ou dans un tube vide.",
+  play: "▶ Jouer", levels: "Niveaux", daily: "Niveau du jour", gifts: "Cadeaux & calendrier", chestReady: "Coffre prêt !",
+  close: "Fermer", winTitle: "🎉 Niveau terminé !", next: "▶ Niveau suivant", retry: "↻ Réessayer", menu: "Menu",
+  pauseTitle: "Pause", resume: "▶ Reprendre", pause: "Pause", claim: "🎁 Récupérer", chestTitle: "⭐ Coffre d'étoiles !",
+  undo: "Annuler", hint: "Indice", extraTube: "Tube bonus", full: "Plein écran",
+  soundOn: "Son : activé", soundOff: "Son : coupé",
+  how: "Comment jouer : touchez un tube pour le soulever, puis touchez un second tube pour verser. Seuls les fruits du dessus bougent, et seulement autant qu'il y a de place — ils peuvent atterrir sur la même espèce ou dans un tube vide. Un tube contient 4 fruits. Triez chaque espèce dans son propre tube pour gagner : battez le nombre de versements de référence pour décrocher 3 étoiles. Bloqué ? L'annulation est gratuite, le booster Indice montre le prochain versement du solveur, et le booster Tube bonus ajoute un tube de réserve pour ce niveau. Revenez chaque jour pour un nouveau niveau à graine quotidienne, des cadeaux de série et des coffres d'étoiles !",
+  detailsTitle: "À propos de Fruit Sort",
+  details: "Fruit Sort est un jeu de puzzle de tri en tubes gratuit dans le style du classique tri d'eau — mais avec des fruits de verger brillants. Au fil de 100 niveaux, le verger passe de 4 espèces de fruits à 10, les tubes de réserve se raréfient et le score de référence grimpe, et chaque niveau est généré puis prouvé résoluble par le solveur du jeu avant sa publication. Fonctionnalités : indices guidés par le solveur, annulation gratuite, booster tube bonus, niveau quotidien à graine avec calendrier mensuel, cadeaux de jours consécutifs, coffres d'étoiles toutes les quelques dizaines d'étoiles, et cinq designs de tubes à débloquer, du verre classique au rubis royal. Votre progression, vos étoiles et vos boosters sont enregistrés dans votre navigateur. Sans téléchargement, sans inscription — jouez gratuitement sur mobile et ordinateur.",
+  privacy: "Politique de confidentialité", terms: "Conditions d'utilisation", about: "À propos", contact: "Contact", cookies: "Politique relative aux cookies",
+  levelW: "Niveau", dailyW: "Quotidien", movesW: "Coups", parW: "Réf.",
+  starsW: "Étoiles", doneW: "Niveaux finis", streakW: "Série de jours",
+  noteHint: (a, b) => `Solveur : versez le tube ${a} dans le tube ${b}`,
+  noteNoSol: "Aucune solution d'ici — annulez ou recommencez",
+  noteNoHints: "Plus d'indices — gagnez-en via les coffres et les séries",
+  noteNoTubes: "Plus de jetons tube — gagnez-en via les coffres et les séries",
+  noteTubeAdded: "Tube bonus ajouté !",
+  noteMaxTubes: "Ce niveau a déjà le maximum de tubes",
+  noteSelect: "Touchez maintenant le tube de destination",
+  winMoves: (m, p) => `Terminé en ${m} coups · référence ${p}`,
+  winDaily: "Niveau du jour terminé ! +2 indices gagnés",
+  chestText: t => `Vous avez atteint ${t} étoiles au total ! Ce coffre contient +2 indices et +1 jeton tube bonus.`,
+  giftTitle: "🎁 Cadeaux quotidiens & calendrier",
+  giftText: "Jouez chaque jour le niveau quotidien à graine pour faire grandir votre série. Les jours verts sont terminés — touchez aujourd'hui ou un jour passé de ce mois pour jouer son niveau. Chaque niveau quotidien terminé rapporte +2 indices !",
+  streakReady: d => `🔥 Cadeau de série de ${d} jours prêt !`,
+  claimGift: "Récupérer le cadeau", claimedW: "Récupéré ✓",
+  giftReward: (h, t) => `+${h} indices · +${t} tube${t > 1 ? "s" : ""} bonus`,
+  skins: { glass: "Verre classique", bamboo: "Bambou", golden: "Doré", crystal: "Cristal", ruby: "Rubis royal" },
+  needStars: n => `🔒 ${n}★`
+}
+};
+let lang = "fr";
+function t(k) { return I18N[lang][k] || I18N.en[k] || k; }
+
+/* ================= Save ================= */
+const SAVE_KEY = "fruitSortSaveV1";
+let save = {
+  unlocked: 1, stars: {}, best: {}, hints: 3, tubes: 1, skin: "glass",
+  chestsClaimed: [], dailyDone: {}, streakLast: "", streakCount: 0, streakClaimed: [],
+  sound: true, lang: "en"
+};
+try { const s = JSON.parse(localStorage.getItem(SAVE_KEY) || "null"); if (s) save = Object.assign(save, s); } catch (e) {}
+function persist() { try { localStorage.setItem(SAVE_KEY, JSON.stringify(save)); } catch (e) {} }
+let soundOn = save.sound !== false;
+lang = "fr";
+function totalStars() { return Object.values(save.stars).reduce((a, b) => a + b, 0); }
+function levelsDone() { return Object.keys(save.stars).length; }
+
+/* ================= Shared puzzle logic (identical to the build-time verifier) ================= */
+// === LOGIC START ===
+const CAP = 4;
+function topRun(tube) {
+  if (!tube.length) return { kind: -1, count: 0 };
+  const k = tube[tube.length - 1];
+  let c = 0;
+  for (let i = tube.length - 1; i >= 0 && tube[i] === k; i--) c++;
+  return { kind: k, count: c };
+}
+function isUniform(tube) { return tube.length > 0 && tube.every(v => v === tube[0]); }
+function isComplete(tube) { return tube.length === CAP && isUniform(tube); }
+function canPour(state, i, j) {
+  if (i === j) return 0;
+  const s = state[i], d = state[j];
+  if (!s.length || d.length >= CAP) return 0;
+  const run = topRun(s);
+  if (d.length && d[d.length - 1] !== run.kind) return 0;
+  return Math.min(run.count, CAP - d.length);
+}
+function applyPour(state, i, j) {
+  const n = canPour(state, i, j);
+  if (!n) return null;
+  const ns = state.map(x => x.slice());
+  for (let k = 0; k < n; k++) ns[j].push(ns[i].pop());
+  return ns;
+}
+function isWin(state) { return state.every(x => x.length === 0 || isComplete(x)); }
+function stateKey(state) { return state.map(x => x.join(",")).sort().join("|"); }
+function legalMoves(state) {
+  const moves = [];
+  const n = state.length;
+  for (let i = 0; i < n; i++) {
+    const s = state[i];
+    if (!s.length || isComplete(s)) continue;
+    const uniform = isUniform(s);
+    for (let j = 0; j < n; j++) {
+      if (i === j) continue;
+      if (!canPour(state, i, j)) continue;
+      if (!state[j].length && uniform) continue;
+      moves.push([i, j]);
+    }
+  }
+  return moves;
+}
+function solve(state, maxNodes = 120000) {
+  if (isWin(state)) return [];
+  const startKey = stateKey(state);
+  const prev = new Map();
+  prev.set(startKey, null);
+  const queue = [{ state, key: startKey }];
+  let head = 0, nodes = 0;
+  while (head < queue.length) {
+    const { state: cur, key: curKey } = queue[head++];
+    if (++nodes > maxNodes) return null;
+    for (const [i, j] of legalMoves(cur)) {
+      const ns = applyPour(cur, i, j);
+      const k = stateKey(ns);
+      if (prev.has(k)) continue;
+      prev.set(k, { fromKey: curKey, move: [i, j] });
+      if (isWin(ns)) {
+        const path = [];
+        let kk = k;
+        while (prev.get(kk)) { path.push(prev.get(kk).move); kk = prev.get(kk).fromKey; }
+        return path.reverse();
+      }
+      queue.push({ state: ns, key: k });
+    }
+  }
+  return null;
+}
+function mulberry32(seed) {
+  let a = seed >>> 0;
+  return function () {
+    a |= 0; a = (a + 0x6D2B79F5) | 0;
+    let x = Math.imul(a ^ (a >>> 15), 1 | a);
+    x = (x + Math.imul(x ^ (x >>> 7), 61 | x)) ^ x;
+    return ((x ^ (x >>> 14)) >>> 0) / 4294967296;
+  };
+}
+function randomDeal(rng, K, spares) {
+  const fruits = [];
+  for (let k = 0; k < K; k++) for (let c = 0; c < CAP; c++) fruits.push(k);
+  for (let i = fruits.length - 1; i > 0; i--) {
+    const j = Math.floor(rng() * (i + 1));
+    [fruits[i], fruits[j]] = [fruits[j], fruits[i]];
+  }
+  const tubes = [];
+  for (let x = 0; x < K; x++) tubes.push(fruits.slice(x * CAP, x * CAP + CAP));
+  for (let s = 0; s < spares; s++) tubes.push([]);
+  return tubes;
+}
+function dealOk(tubes) {
+  let uniformCount = 0;
+  for (const x of tubes) {
+    if (isComplete(x)) return false;
+    if (isUniform(x)) uniformCount++;
+  }
+  return uniformCount <= 1;
+}
+// === LOGIC END ===
+
+const CH = "0123456789ab";
+const LEVELS = [["0133/0132/2003/1122//",10],["1302/1023/0110/3322//",10],["2103/2233/1300/0112//",10],["1220/3302/1320/0311//",11],["1120/0301/3332/2102//",11],["0122/1041/4310/4342/0332//",15],["3141/2001/4304/3242/0312//",16],["1232/4011/4122/0043/0343//",14],["2013/4420/1042/3433/0211//",14],["1412/4134/2300/1432/0203//",16],["2142/0114/4013/3202/3034//",16],["1324/1424/0321/0304/3012//",17],["3125/4102/3103/0455/2431/5042//",19],["1025/3444/5025/3340/1013/2125//",18],["4201/3034/2245/0015/4213/5351//",18],["2430/0552/0103/2413/5513/4421//",17],["3215/1302/3112/4004/4554/0532//",18],["5315/4345/2015/4123/2201/0304//",20],["4530/2441/3135/1020/0531/5224//",18],["5041/0322/1134/0245/3035/2415//",18],["2440/3141/3205/3505/1312/4205//",19],["3355/2524/0111/0512/4024/0433//",15],["3302/1545/5230/0425/4012/1314//",19],["0201/3440/0213/4552/1352/3541//",18],["3245/0355/2341/5141/3014/2002//",18],["4124/2143/6055/4605/0266/0131/2533//",21],["0342/3166/1063/5004/6245/5125/4213//",21],["3301/4350/5462/5012/5166/3246/4102//",23],["5432/4056/6610/0021/2124/3436/5315//",21],["6511/0132/6422/6425/3331/4045/0506//",20],["3212/0261/3525/1005/5661/6404/3443//",21],["1014/6262/5515/3045/6624/4020/3133//",21],["6210/6230/5404/2053/5466/1213/4351//",22],["6664/2030/3055/4123/1613/5022/4154//",19],["6126/2155/0153/1422/4033/4063/4605//",20],["3124/2425/5656/0133/2341/0054/1660//",20],["5305/5541/6031/0132/1430/2464/2626//",22],["2423/0165/5362/4620/0301/1531/4564//",24],["6312/0140/4633/1650/4562/1225/3540//",22],["5065/3201/2431/1034/4202/4361/5665//",24],["2374/1661/3005/6432/5305/7776/2101/4524//",23],["5267/7201/4345/0130/6154/4623/7760/3152//",26],["5413/5022/0653/4161/3562/7237/4006/7174//",25],["2106/6455/3341/4160/7172/0273/3745/2065//",24],["6346/3522/5330/7144/2162/0674/1071/0557//",22],["2106/3712/4237/4461/0653/0016/2537/4557//",25],["4726/0571/5726/3363/1242/4741/0516/5003//",26],["3161/0754/2025/7320/2453/1736/4157/6640/",25],["3724/1701/0071/1567/4253/0264/2645/3536//",26],["1626/5017/2013/5463/3155/6034/0472/2477//",24],["7444/5507/1301/0632/6713/7065/4256/3122/",22],["1276/5240/4617/2234/7063/3534/7510/5160//",25],["0135/2435/4516/7237/7201/1652/6760/0344//",25],["7221/0417/6304/5702/4711/3532/4565/6063/",24],["2744/1530/6072/5516/6323/7010/2647/1534//",25],["5603/4051/3713/5176/7042/4312/6420/6275//",27],["1354/4661/2231/5504/2214/6053/7677/0730/",21],["0330/1634/4526/7613/1451/4602/2577/7025//",25],["0712/3688/6760/8163/4215/3021/0235/8455/4477//",27],["1176/3427/7810/6102/3555/8326/2454/8780/0643/",28],["5283/3361/7483/2452/6075/0481/1840/0567/7612//",29],["7542/4530/8112/7106/2660/5172/8837/5338/4604//",27],["4468/3306/5656/1750/0377/2025/1832/7281/8144/",24],["7545/2177/8240/4430/8367/6831/0182/1505/3626//",27],["8672/1510/8484/7201/5033/7133/5476/6502/8624//",29],["7557/6171/2532/4360/5413/6888/6200/1304/8742/",25],["0125/6775/3107/8486/2341/4855/3180/6023/7624//",28],["5431/6051/8270/4258/5674/6683/2332/4701/7081/",28],["8817/3543/1238/0481/6530/4475/6072/7610/2265//",26],["1787/1421/6400/3534/8258/2367/0146/5035/6872/",28],["5354/6643/7013/7622/5188/1420/8750/8172/3460//",27],["4851/6431/0788/1172/3656/2030/7244/6328/5507/",25],["4688/2670/1532/7615/4740/1235/4571/2338/0806//",30],["3811/0010/6255/5833/4478/8361/2606/7472/7245/",23],["7162/4053/4724/3511/8031/8765/8622/7860/3504//",30],["5311/7660/5408/3673/6752/2440/4838/0281/7152/",26],["8017/7631/3286/4165/4384/5554/9273/8000/9679/1292//",30],["8603/0293/5022/7947/4515/0763/5414/7129/8963/1868/",33],["1326/0250/5267/9755/4394/1173/4887/9364/0812/0968//",32],["4851/0089/8512/2276/3774/1109/3799/5240/6538/6463/",27],["1528/6230/9407/5803/9171/3912/6785/0328/4764/4569//",33],["3681/5841/7065/6321/7951/2836/5427/4899/0973/4200/",32],["2717/0439/2856/1082/9554/8703/9208/6461/5346/3917//",32],["9317/1292/0504/2610/7088/8774/5135/2964/8964/3563/",30],["1037/3923/6795/7880/4098/0847/4562/4312/1651/5296//",32],["1894/0425/8073/6320/1965/4462/1517/3356/9278/0987//",31],["5536/1162/5847/3262/8798/8050/1749/6201/3307/9944/",29],["0042/0786/2190/6389/5425/6579/8692/8357/7434/1113//",30],["3514/4680/9725/6159/5288/3713/3477/2496/6019/2008//",31],["9038/8816/0503/6227/9743/2165/4917/6180/5297/4543/",31],["3486/1717/2874/0240/7035/4209/5321/5866/6839/1959//",31],["7648/1622/3873/0930/1762/6409/1885/2093/5594/1745//",30],["5381/4319/5670/8756/6492/0449/7856/7122/1902/3830/",30],["7613/0849/6221/4366/0349/7837/5159/2958/4005/8217//",30],["8490/4582/7952/8401/7981/0376/3731/6962/5465/2130//",32],["3232/6074/2555/1987/4517/8093/1209/1666/7880/9443/",27],["0468/5774/2134/9302/9607/6281/5891/0961/4857/3253//",32],["6613/8578/3159/9856/7482/2701/3440/2390/1429/6750//",31],["9575/4648/1303/2057/4762/1082/7634/8912/5316/0998/",32],["4106/8825/7040/5524/9738/2695/7310/7864/3621/9391//",31]].map(([enc, p]) => ({
+  tubes: enc.split("/").map(s => s === "" ? [] : [...s].map(c => CH.indexOf(c))),
+  par: p
+}));
+function dateSeed(str) {
+  let h = 2166136261;
+  for (let i = 0; i < str.length; i++) h = Math.imul(h ^ str.charCodeAt(i), 16777619);
+  return h >>> 0;
+}
+function genDaily(dateStr) {
+  const rng = mulberry32(dateSeed("fruit-sort-" + dateStr));
+  for (let a = 0; a < 80; a++) {
+    const deal = randomDeal(rng, 7, 2);
+    if (!dealOk(deal)) continue;
+    const sol = solve(deal, 150000);
+    if (sol && sol.length >= 10) return { tubes: deal, par: sol.length };
+  }
+  return { tubes: randomDeal(mulberry32(dateSeed("fruit-sort-fallback")), 7, 2), par: 14 };
+}
+function dateStrOf(d) {
+  return d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0") + "-" + String(d.getDate()).padStart(2, "0");
+}
+function todayStr() { return dateStrOf(new Date()); }
+
+/* ================= Game state ================= */
+const canvas = document.getElementById("game");
+const ctx = canvas.getContext("2d");
+const W = 540, H = 900;
+let mode = "level";               // "level" | "daily"
+let curLevel = 1;
+let curDailyDate = null;
+let state = [];
+let par = 10;
+let moves = 0;
+let undoStack = [];
+let selected = -1;
+let extraUsed = 0;
+let playing = false;
+let anim = null;                  // pour animation
+let particles = [];
+let hintPair = null, hintUntil = 0;
+let positions = [];
+let bgIdx = 1;
+
+function bgForLevel(n) { return ((Math.ceil(n / 20) - 1) % 3) + 1; }
+
+function computeLayout() {
+  const T = state.length;
+  if (!T) { positions = []; return; }
+  const cols = T <= 6 ? T : Math.ceil(T / 2);
+  const rows = T <= 6 ? 1 : 2;
+  const slotW = W / cols;
+  const tubeW = Math.min(slotW * 0.84, 94);
+  const tubeH = tubeW * 620 / 149;
+  const gap = 52;
+  const totalH = rows * tubeH + (rows - 1) * gap;
+  const y0 = Math.max(36, (H - totalH) / 2 + 18);
+  positions = state.map((_, i) => {
+    const r = Math.floor(i / cols);
+    const inRow = r < rows - 1 ? cols : T - cols * (rows - 1);
+    const rowW = inRow * slotW;
+    const c = i % cols;
+    return { x: (W - rowW) / 2 + c * slotW + (slotW - tubeW) / 2, y: y0 + r * (tubeH + gap), w: tubeW, h: tubeH };
+  });
+}
+
+function fruitGeom(pos) {
+  const d = pos.w * 0.84;               // fruit draw width
+  const step = d * 0.86;
+  const bottom = pos.y + pos.h * 0.965; // stack baseline (inside bottom)
+  return { d, step, bottom, cx: pos.x + pos.w / 2 };
+}
+function fruitCenter(pos, idx) {
+  const g = fruitGeom(pos);
+  return { x: g.cx, y: g.bottom - g.step * idx - g.d * 0.5, d: g.d };
+}
+function drawFruit(kind, cx, cy, d, rot = 0, alpha = 1) {
+  const img = IMGS["fruit-" + FRUITS[kind]];
+  if (!img || !img.complete || !img.naturalWidth) return;
+  const h = d * img.naturalHeight / img.naturalWidth;
+  ctx.save();
+  ctx.globalAlpha = alpha;
+  ctx.translate(cx, cy);
+  ctx.rotate(rot);
+  ctx.drawImage(img, -d / 2, -h / 2, d, h);
+  ctx.restore();
+}
+function drawTube(idx, lift = 0, transform = null) {
+  const pos = positions[idx];
+  const img = IMGS["tube-" + save.skin] || IMGS["tube-glass"];
+  ctx.save();
+  if (transform) {
+    ctx.translate(transform.px, transform.py);
+    ctx.rotate(transform.rot);
+    ctx.translate(-transform.px, -transform.py);
+    ctx.translate(transform.ox, transform.oy);
+  }
+  if (idx === selected && !transform) {
+    ctx.shadowColor = "rgba(255,217,77,.95)";
+    ctx.shadowBlur = 22;
+  }
+  if (img && img.complete && img.naturalWidth) {
+    ctx.drawImage(img, pos.x, pos.y - lift, pos.w, pos.h);
+  }
+  ctx.restore();
+  // fruits (skip ones currently being poured out of the source tube)
+  const tube = state[idx];
+  for (let i = 0; i < tube.length; i++) {
+    if (anim && anim.from === idx && i >= tube.length - (anim.hideTop || 0)) continue;
+    if (transform) {
+      // draw fruit inside the tilted source group
+      ctx.save();
+      ctx.translate(transform.px, transform.py);
+      ctx.rotate(transform.rot);
+      ctx.translate(-transform.px, -transform.py);
+      ctx.translate(transform.ox, transform.oy);
+      const c = fruitCenter(pos, i);
+      drawFruit(tube[i], c.x, c.y - lift, c.d);
+      ctx.restore();
+    } else {
+      const c = fruitCenter(pos, i);
+      drawFruit(tube[i], c.x, c.y - lift, c.d);
+    }
+  }
+  // hint pulse ring
+  if (hintPair && (hintPair[0] === idx || hintPair[1] === idx) && performance.now() < hintUntil) {
+    const pulse = 3 + 2.5 * Math.sin(performance.now() / 130);
+    ctx.save();
+    ctx.strokeStyle = "rgba(255,217,77,.95)";
+    ctx.lineWidth = pulse;
+    ctx.beginPath();
+    ctx.roundRect(pos.x - 6, pos.y - lift - 6, pos.w + 12, pos.h + 12, 16);
+    ctx.stroke();
+    ctx.restore();
+  }
+}
+
+function draw() {
+  ctx.clearRect(0, 0, W, H);
+  const bg = IMGS["bg" + bgIdx];
+  if (bg && bg.complete && bg.naturalWidth) {
+    const s = Math.max(W / bg.naturalWidth, H / bg.naturalHeight);
+    const dw = bg.naturalWidth * s, dh = bg.naturalHeight * s;
+    ctx.drawImage(bg, (W - dw) / 2, (H - dh) / 2, dw, dh);
+  } else {
+    ctx.fillStyle = "#16204a";
+    ctx.fillRect(0, 0, W, H);
+  }
+  ctx.fillStyle = "rgba(8,10,28,.20)";
+  ctx.fillRect(0, 0, W, H);
+
+  if (state.length) {
+    if (anim) tubeTransformAt(anim, performance.now());
+    // destination tube first, then others, animated source last (on top)
+    const order = state.map((_, i) => i).filter(i => !anim || i !== anim.from);
+    for (const i of order) {
+      drawTube(i, i === selected && !anim ? 20 : 0);
+      // landed fruits on destination during animation
+      if (anim && anim.to === i && anim.landed > 0) {
+        const pos = positions[i];
+        for (let k = 0; k < anim.landed; k++) {
+          const c = fruitCenter(pos, state[i].length + k);
+          drawFruit(anim.kind, c.x, c.y, c.d);
+        }
+      }
+    }
+    if (anim) drawTube(anim.from, 0, anim._tr);
+    drawTransitFruits();
+  }
+  // particles
+  particles = particles.filter(p => p.life > 0);
+  for (const p of particles) {
+    p.x += p.vx; p.y += p.vy; p.vy += 0.16; p.rot += p.vr; p.life--;
+    drawFruit(p.kind, p.x, p.y, p.d, p.rot, Math.min(1, p.life / 22));
+  }
+  requestAnimationFrame(draw);
+}
+
+function tubeTransformAt(a, now) {
+  const src = positions[a.from], dst = positions[a.to];
+  const srcCx = src.x + src.w / 2;
+  const dstCx = dst.x + dst.w / 2;
+  const mouthY = src.y + src.h * 0.04;
+  const dx = dstCx - srcCx;
+  const dy = (dst.y - src.h * 0.30) - src.y;
+  const p = Math.min(1, (now - a.t0) / a.dur);
+  let ox = 0, oy = 0, rot = 0;
+  const ease = x => x * x * (3 - 2 * x);
+  if (p < 0.22) { const q = ease(p / 0.22); ox = dx * q; oy = dy * q; a.phase = 1; }
+  else if (p < 0.45) { ox = dx; oy = dy; rot = (dx >= 0 ? 1.9 : -1.9) * ease((p - 0.22) / 0.23); a.phase = 2; }
+  else if (p < 0.78) { ox = dx; oy = dy; rot = dx >= 0 ? 1.9 : -1.9; a.phase = 3; }
+  else { const q = ease((p - 0.78) / 0.22); ox = dx * (1 - q); oy = dy * (1 - q); rot = (dx >= 0 ? 1.9 : -1.9) * (1 - q); a.phase = 4; }
+  // fruits leave the source one by one during the transfer phase
+  if (a.phase >= 3) {
+    const local = Math.min(1, Math.max(0, (p - 0.45) / 0.33));
+    a.departed = Math.min(a.count, Math.floor(local * a.count + 0.0001));
+    a.landed = 0;
+    for (let k = 0; k < a.departed; k++) {
+      if (Math.min(1, Math.max(0, local * a.count - k)) >= 1) a.landed++;
+    }
+  } else { a.departed = 0; a.landed = 0; }
+  a.hideTop = a.departed;
+  a._tr = { ox, oy, rot, px: srcCx, py: mouthY, p };
+  return a._tr;
+}
+function drawTransitFruits() {
+  const a = anim;
+  if (!a || a.phase < 3 || !a._tr) return;
+  const src = positions[a.from], dst = positions[a.to];
+  const local = Math.min(1, Math.max(0, (a._tr.p - 0.45) / 0.33));
+  // world position of the tilted source mouth (pivot + rotated local offset)
+  const cos = Math.cos(a._tr.rot), sin = Math.sin(a._tr.rot);
+  const lx = a._tr.ox, ly = a._tr.oy - src.h * 0.02;
+  const startX = a._tr.px + lx * cos - ly * sin, startY = a._tr.py + lx * sin + ly * cos;
+  for (let k = 0; k < a.departed; k++) {
+    const fp = Math.min(1, Math.max(0, local * a.count - k));
+    if (fp >= 1) continue; // landed — drawn with destination tube
+    const target = fruitCenter(dst, state[a.to].length + k);
+    const mx = (startX + target.x) / 2, my = Math.min(startY, target.y) - 90;
+    const ix = (1 - fp) * (1 - fp) * startX + 2 * (1 - fp) * fp * mx + fp * fp * target.x;
+    const iy = (1 - fp) * (1 - fp) * startY + 2 * (1 - fp) * fp * my + fp * fp * target.y;
+    drawFruit(a.kind, ix, iy, target.d, fp * 0.7);
+  }
+}
+
+function burst(cx, cy, n, kinds) {
+  for (let i = 0; i < n; i++) {
+    particles.push({
+      kind: kinds[i % kinds.length],
+      x: cx + (Math.random() - 0.5) * 60, y: cy,
+      vx: (Math.random() - 0.5) * 7, vy: -4 - Math.random() * 6,
+      rot: Math.random() * 6.28, vr: (Math.random() - 0.5) * 0.3,
+      d: 26 + Math.random() * 26, life: 55 + Math.random() * 30
+    });
+  }
+}
+
+/* ================= HUD / notes ================= */
+const $ = id => document.getElementById(id);
+let noteTimer = null;
+function showNote(msg, sticky = false) {
+  $("hudNote").textContent = msg || "";
+  if (noteTimer) clearTimeout(noteTimer);
+  if (msg && !sticky) noteTimer = setTimeout(() => { $("hudNote").textContent = ""; }, 3400);
+}
+function updateHUD() {
+  $("hudLevel").textContent = mode === "daily" ? `${t("dailyW")} · ${curDailyDate || ""}` : `${t("levelW")} ${curLevel}`;
+  $("hudMoves").textContent = `${t("movesW")}: ${moves}`;
+  $("hudPar").textContent = `${t("parW")}: ${par}`;
+  $("hudPar").classList.toggle("hot", moves > par);
+  $("hudBoost").textContent = `💡 ${save.hints} · 🧪 ${save.tubes}`;
+  $("hintBtn").disabled = !playing || !!anim;
+  $("tubeBtn").disabled = !playing || !!anim;
+  $("undoBtn").disabled = !playing || !!anim || !undoStack.length;
+}
+
+/* ================= Game flow ================= */
+function loadLevelData(data) {
+  state = data.tubes.map(x => x.slice());
+  par = data.par;
+  moves = 0; undoStack = []; selected = -1; extraUsed = 0; anim = null; hintPair = null;
+  computeLayout();
+  updateHUD();
+}
+function startLevel(n) {
+  mode = "level"; curLevel = n; curDailyDate = null;
+  bgIdx = bgForLevel(n);
+  loadLevelData(LEVELS[n - 1]);
+  playing = true;
+  showOverlay(null);
+  showNote("");
+}
+function startDaily(dateStr) {
+  const data = genDaily(dateStr);
+  mode = "daily"; curDailyDate = dateStr;
+  bgIdx = bgForLevel(1 + (dateSeed(dateStr) % 100));
+  loadLevelData(data);
+  playing = true;
+  showOverlay(null);
+  showNote("");
+}
+function starsFor(m, p) { return m <= p ? 3 : (m <= Math.ceil(p * 1.35) + 1 ? 2 : 1); }
+
+function onTubeTap(i) {
+  if (!playing || anim) return;
+  if (selected === -1) {
+    if (!state[i].length) return;
+    selected = i;
+    sfx("select");
+    showNote(t("noteSelect"));
+    return;
+  }
+  if (selected === i) { selected = -1; showNote(""); return; }
+  const from = selected;
+  const n = canPour(state, from, i);
+  if (!n) { selected = i; sfx("select"); return; }
+  selected = -1;
+  showNote("");
+  const kind = topRun(state[from]).kind;
+  anim = { from, to: i, count: n, kind, t0: performance.now(), dur: 560, phase: 0, departed: 0, landed: 0 };
+  sfx("pour");
+  setTimeout(finishPour, 575);
+}
+function finishPour() {
+  if (!anim) return;
+  const { from, to } = anim;
+  undoStack.push({ state: state.map(x => x.slice()), moves });
+  state = applyPour(state, from, to);
+  moves++;
+  anim = null;
+  computeLayout();
+  if (isComplete(state[to])) {
+    const pos = positions[to];
+    burst(pos.x + pos.w / 2, pos.y + 26, 9, [state[to][0]]);
+    sfx("complete");
+  }
+  updateHUD();
+  if (isWin(state)) onWin();
+}
+function onWin() {
+  playing = false;
+  sfx("win");
+  startMusic();
+  const kinds = [...new Set(state.flat())];
+  for (let i = 0; i < 3; i++) {
+    setTimeout(() => burst(90 + i * 180 + Math.random() * 60, 120, 12, kinds), i * 160);
+  }
+  let stars = starsFor(moves, par);
+  let dailyMsg = "";
+  if (mode === "level") {
+    const prev = save.stars[curLevel] || 0;
+    if (stars > prev) save.stars[curLevel] = stars;
+    if (!save.best[curLevel] || moves < save.best[curLevel]) save.best[curLevel] = moves;
+    if (prev === 0) save.hints += 1; // first-clear bonus hint
+    if (curLevel >= save.unlocked && curLevel < 100) save.unlocked = curLevel + 1;
+    if (curLevel === 100) save.unlocked = 100;
+  } else {
+    if (!save.dailyDone[curDailyDate]) {
+      save.dailyDone[curDailyDate] = true;
+      save.hints += 2;
+      if (curDailyDate === todayStr()) updateStreak();
+      dailyMsg = t("winDaily");
+    }
+    stars = starsFor(moves, par);
+  }
+  persist();
+  updateHUD();
+  setTimeout(() => {
+    $("winStars").innerHTML = [1, 2, 3].map(k =>
+      `<span class="${k <= stars ? "s" + k : "off"}">★</span>`).join("");
+    $("winText").textContent = dailyMsg || t("winMoves")(moves, par);
+    $("nextBtn").style.display = mode === "level" && curLevel < 100 ? "" : "none";
+    showOverlay("winOverlay");
+    refreshStartStats();
+  }, 650);
+}
+function updateStreak() {
+  const today = todayStr();
+  if (save.streakLast === today) return;
+  const y = new Date(); y.setDate(y.getDate() - 1);
+  save.streakCount = save.streakLast === dateStrOf(y) ? save.streakCount + 1 : 1;
+  save.streakLast = today;
+}
+function undo() {
+  if (!playing || anim || !undoStack.length) return;
+  const prev = undoStack.pop();
+  state = prev.state; moves = prev.moves;
+  selected = -1; hintPair = null;
+  computeLayout();
+  sfx("undo");
+  updateHUD();
+}
+function restart() {
+  if (anim) return;
+  const ex = extraUsed;
+  if (mode === "level") loadLevelData(LEVELS[curLevel - 1]);
+  else loadLevelData(genDaily(curDailyDate));
+  // re-add extra tubes the player bought this attempt
+  for (let i = 0; i < ex; i++) state.push([]);
+  extraUsed = ex;
+  computeLayout();
+  sfx("click");
+  updateHUD();
+}
+function useHint() {
+  if (!playing || anim) return;
+  if (save.hints <= 0) { showNote(t("noteNoHints")); return; }
+  const sol = solve(state.map(x => x.slice()), 120000);
+  if (!sol || !sol.length) { showNote(t("noteNoSol")); return; }
+  save.hints--;
+  persist();
+  hintPair = sol[0];
+  hintUntil = performance.now() + 2600;
+  showNote(t("noteHint")(sol[0][0] + 1, sol[0][1] + 1));
+  sfx("select");
+  updateHUD();
+}
+function useExtraTube() {
+  if (!playing || anim) return;
+  if (state.length >= 12) { showNote(t("noteMaxTubes")); return; }
+  if (save.tubes <= 0) { showNote(t("noteNoTubes")); return; }
+  save.tubes--;
+  extraUsed++;
+  state.push([]);
+  persist();
+  computeLayout();
+  showNote(t("noteTubeAdded"));
+  sfx("gift");
+  updateHUD();
+}
+
+/* ================= Overlays ================= */
+const OVERLAYS = ["startOverlay", "levelsOverlay", "winOverlay", "pauseOverlay", "giftOverlay", "chestOverlay"];
+function showOverlay(id) {
+  OVERLAYS.forEach(o => $(o).classList.toggle("hidden", o !== id));
+}
+function refreshStartStats() {
+  $("statsBox").innerHTML =
+    `⭐ <b>${totalStars()}</b> ${t("starsW")} · 🏆 <b>${levelsDone()}</b>/100 ${t("doneW")} · 🔥 <b>${save.streakCount}</b> ${t("streakW")}<br>💡 <b>${save.hints}</b> · 🧪 <b>${save.tubes}</b>`;
+  $("chestBtn").style.display = nextChest() ? "" : "none";
+}
+function buildLevels() {
+  // skins
+  $("skinRow").innerHTML = "";
+  SKINS.forEach(s => {
+    const unlockedSkin = totalStars() >= s.stars;
+    const b = document.createElement("button");
+    b.innerHTML = `<img src="${IMG_DIR}tube-${s.id}.png" alt="">${t("skins")[s.id]}<span>${unlockedSkin ? (save.skin === s.id ? "✓" : "") : t("needStars")(s.stars)}</span>`;
+    b.classList.toggle("sel", save.skin === s.id);
+    b.disabled = !unlockedSkin;
+    b.onclick = () => { save.skin = s.id; persist(); sfx("select"); buildLevels(); };
+    $("skinRow").appendChild(b);
+  });
+  // chest row
+  const nc = nextChest();
+  $("chestRow").innerHTML = nc
+    ? `<img class="chest-ready" id="chestRowImg" src="${IMG_DIR}chest.png" alt=""> ${t("chestReady")} ⭐ ${nc}`
+    : `<img src="${IMG_DIR}chest.png" alt=""> ⭐ ${totalStars()} / ${CHEST_AT[CHEST_AT.length - 1]}`;
+  const ci = $("chestRowImg");
+  if (ci) ci.onclick = openChest;
+  // level grid
+  $("lvlGrid").innerHTML = "";
+  for (let n = 1; n <= 100; n++) {
+    const b = document.createElement("button");
+    const st = save.stars[n] || 0;
+    b.innerHTML = `${n}<span class="st">${[1, 2, 3].map(k => k <= st ? "★" : '<span class="off">★</span>').join("")}</span>`;
+    b.disabled = n > save.unlocked;
+    b.classList.toggle("cur", n === curLevel && mode === "level");
+    b.onclick = () => { sfx("click"); startLevel(n); };
+    $("lvlGrid").appendChild(b);
+  }
+}
+function nextChest() {
+  return CHEST_AT.find(x => totalStars() >= x && !save.chestsClaimed.includes(x)) || null;
+}
+function openChest() {
+  const nc = nextChest();
+  if (!nc) return;
+  $("chestText").textContent = t("chestText")(nc);
+  $("chestOverlay").dataset.at = nc;
+  showOverlay("chestOverlay");
+  sfx("chest");
+}
+function claimChest() {
+  const at = parseInt($("chestOverlay").dataset.at || "0", 10);
+  if (!at || save.chestsClaimed.includes(at)) return;
+  save.chestsClaimed.push(at);
+  save.hints += 2; save.tubes += 1;
+  persist();
+  sfx("gift");
+  updateHUD(); refreshStartStats();
+  showOverlay(playing ? null : "startOverlay");
+  showNote(t("giftReward")(2, 1));
+}
+
+/* ---- Daily gifts & calendar ---- */
+function buildGift() {
+  $("giftTitle").textContent = t("giftTitle");
+  $("giftText").textContent = t("giftText");
+  const now = new Date();
+  const year = now.getFullYear(), month = now.getMonth();
+  const locale = lang === "ar" ? "ar-EG" : lang === "fr" ? "fr-FR" : "en-US";
+  $("calHead").textContent = now.toLocaleDateString(locale, { month: "long", year: "numeric" });
+  const grid = $("calGrid");
+  grid.innerHTML = "";
+  const dowNames = [];
+  for (let d = 1; d <= 7; d++) {
+    const dt = new Date(2024, 0, d); // Jan 1 2024 was a Monday
+    dowNames.push(dt.toLocaleDateString(locale, { weekday: "narrow" }));
+  }
+  dowNames.forEach(d => { const s = document.createElement("span"); s.className = "dow"; s.textContent = d; grid.appendChild(s); });
+  const firstDow = (new Date(year, month, 1).getDay() + 6) % 7; // Monday-first
+  const daysInMonth = new Date(year, month + 1, 0).getDate();
+  const today = now.getDate();
+  for (let i = 0; i < firstDow; i++) { const s = document.createElement("span"); s.className = "blank"; grid.appendChild(s); }
+  for (let d = 1; d <= daysInMonth; d++) {
+    const ds = dateStrOf(new Date(year, month, d));
+    const b = document.createElement("button");
+    const done = !!save.dailyDone[ds];
+    b.innerHTML = `${d}${done ? '<span class="sub">★</span>' : ""}`;
+    if (done) { b.className = "done"; b.disabled = true; }
+    else if (d > today) { b.className = "locked"; b.disabled = true; }
+    else {
+      if (d === today) b.className = "today";
+      b.onclick = () => { sfx("click"); startDaily(ds); };
+    }
+    grid.appendChild(b);
+  }
+  // streak gifts
+  const box = $("giftBox");
+  const claimable = Object.keys(STREAK_GIFTS).map(Number).filter(m => save.streakCount >= m && !save.streakClaimed.includes(m));
+  const nextM = Object.keys(STREAK_GIFTS).map(Number).find(m => !save.streakClaimed.includes(m));
+  let html = `🔥 <b>${save.streakCount}</b> ${t("streakW")}`;
+  if (nextM) html += `<br>${t("streakReady")(nextM)} — ${t("giftReward")(STREAK_GIFTS[nextM].hints, STREAK_GIFTS[nextM].tubes)}`;
+  if (claimable.length) {
+    html += `<br><button id="streakClaimBtn">${t("claimGift")} (${t("giftReward")(STREAK_GIFTS[claimable[0]].hints, STREAK_GIFTS[claimable[0]].tubes)})</button>`;
+  }
+  box.innerHTML = html;
+  box.style.display = "";
+  const cb = $("streakClaimBtn");
+  if (cb) cb.onclick = () => {
+    const m = claimable[0];
+    save.streakClaimed.push(m);
+    save.hints += STREAK_GIFTS[m].hints;
+    save.tubes += STREAK_GIFTS[m].tubes;
+    persist();
+    sfx("gift");
+    updateHUD(); refreshStartStats(); buildGift();
+  };
+}
+
+/* ================= Language ================= */
+function setLang(l) {
+  lang = l; save.lang = l; persist();
+  document.documentElement.lang = l;
+  document.documentElement.dir = l === "ar" ? "rtl" : "ltr";
+  document.querySelectorAll("[data-i18n]").forEach(el => {
+    const v = t(el.dataset.i18n);
+    if (typeof v === "string") el.textContent = v;
+  });
+  document.querySelectorAll(".lang-btns button").forEach(b => b.classList.toggle("active", b.dataset.lang === l));
+  document.querySelectorAll(".legal-link").forEach(a => {
+    a.href = "../../../" + (l === "en" ? "" : l + "/") + a.dataset.page + ".html";
+  });
+  $("soundBtn").innerHTML = soundOn ? `🔊 <span>${t("soundOn")}</span>` : `🔇 <span>${t("soundOff")}</span>`;
+  updateHUD(); refreshStartStats();
+}
+
+/* ================= Audio helpers ================= */
+function sfx(name) {
+  if (!soundOn) return;
+  const a = SFX[name];
+  if (!a) return;
+  try { a.currentTime = 0; a.play().catch(() => {}); } catch (e) {}
+}
+function startMusic() { if (soundOn) music.play().catch(() => {}); }
+
+/* ================= Wiring ================= */
+function canvasPos(evt) {
+  const r = canvas.getBoundingClientRect();
+  const cx = (evt.touches ? evt.touches[0].clientX : evt.clientX);
+  const cy = (evt.touches ? evt.touches[0].clientY : evt.clientY);
+  return { x: (cx - r.left) * W / r.width, y: (cy - r.top) * H / r.height };
+}
+canvas.addEventListener("pointerdown", e => {
+  e.preventDefault();
+  if (!playing || anim) return;
+  const p = canvasPos(e);
+  for (let i = 0; i < positions.length; i++) {
+    const pos = positions[i];
+    if (p.x >= pos.x - 4 && p.x <= pos.x + pos.w + 4 && p.y >= pos.y - 34 && p.y <= pos.y + pos.h + 6) {
+      onTubeTap(i);
+      return;
+    }
+  }
+});
+$("playBtn").onclick = () => { sfx("click"); startMusic(); startLevel(Math.min(save.unlocked, 100)); };
+$("levelsBtn").onclick = () => { sfx("click"); buildLevels(); showOverlay("levelsOverlay"); };
+$("menuBtn").onclick = () => { sfx("click"); buildLevels(); showOverlay("levelsOverlay"); };
+$("levelsCloseBtn").onclick = () => { sfx("click"); showOverlay(playing ? null : "startOverlay"); };
+$("dailyBtn").onclick = () => { sfx("click"); startMusic(); startDaily(todayStr()); };
+$("giftBtn").onclick = () => { sfx("click"); buildGift(); showOverlay("giftOverlay"); };
+$("levelsGiftBtn").onclick = () => { sfx("click"); buildGift(); showOverlay("giftOverlay"); };
+$("giftCloseBtn").onclick = () => { sfx("click"); showOverlay(playing ? null : "startOverlay"); };
+$("chestBtn").onclick = () => openChest();
+$("chestClaimBtn").onclick = () => claimChest();
+$("chestCloseBtn").onclick = () => { sfx("click"); showOverlay(playing ? null : "startOverlay"); };
+$("nextBtn").onclick = () => { sfx("click"); if (curLevel < 100) startLevel(curLevel + 1); };
+$("winRetryBtn").onclick = () => { sfx("click"); restart(); showOverlay(null); playing = true; };
+$("winMenuBtn").onclick = () => { sfx("click"); playing = false; refreshStartStats(); showOverlay("startOverlay"); };
+$("pauseBtn").onclick = () => { if (playing) { sfx("click"); showOverlay("pauseOverlay"); } };
+$("resumeBtn").onclick = () => { sfx("click"); showOverlay(null); };
+$("pauseRetryBtn").onclick = () => { sfx("click"); restart(); showOverlay(null); playing = true; };
+$("pauseMenuBtn").onclick = () => { sfx("click"); playing = false; refreshStartStats(); showOverlay("startOverlay"); };
+$("undoBtn").onclick = undo;
+$("hintBtn").onclick = useHint;
+$("tubeBtn").onclick = useExtraTube;
+$("restartBtn").onclick = () => { if (playing && !anim) restart(); };
+$("soundBtn").onclick = () => {
+  soundOn = !soundOn;
+  save.sound = soundOn; persist();
+  if (!soundOn) music.pause(); else if (playing) startMusic();
+  setLang(lang);
+};
+$("fullBtn").onclick = () => {
+  const st = $("stage");
+  if (document.fullscreenElement) document.exitFullscreen().catch(() => {});
+  else if (st.requestFullscreen) st.requestFullscreen().catch(() => {});
+};
+document.querySelectorAll(".lang-btns button").forEach(b => {
+  b.onclick = () => { setLang(b.dataset.lang); sfx("click"); };
+});
+
+/* ================= Splash & init ================= */
+let splashDone = false;
+function dismissSplash() {
+  if (splashDone) return;
+  splashDone = true;
+  $("splash").classList.add("gone");
+  setTimeout(() => $("splash").remove(), 500);
+}
+$("splash").addEventListener("pointerdown", () => { dismissSplash(); startMusic(); });
+setTimeout(dismissSplash, 1850);
+
+setLang(lang);
+loadLevelData(LEVELS[Math.min(save.unlocked, 100) - 1]);
+mode = "level"; curLevel = Math.min(save.unlocked, 100);
+playing = false;
+refreshStartStats();
+showOverlay("startOverlay");
+requestAnimationFrame(draw);
+</script>
+<script>
+/* GoPlayNova immersive play shell: in-game back button, language cycle,
+   fullscreen-on-Play. Uses each game's existing i18n (setLang/lang). */
+(function(){
+  "use strict";
+  var LANGS = ["en", "ar", "fr"];
+  var HOMES = { en: "../../../index.html", ar: "../../../ar/index.html", fr: "../../../fr/index.html" };
+  function curLang(){
+    try { if (typeof lang === "string" && LANGS.indexOf(lang) >= 0) return lang; } catch (e) {}
+    var l = document.documentElement.lang || "en";
+    return LANGS.indexOf(l) >= 0 ? l : "en";
+  }
+  var backBtn = document.getElementById("backBtn");
+  var langBtn = document.getElementById("langBtn");
+  function syncLangBtn(){ if (langBtn) langBtn.textContent = "\uD83C\uDF10 " + curLang().toUpperCase(); }
+  if (backBtn) backBtn.addEventListener("click", function(){
+    var url = HOMES[curLang()];
+    var done = false;
+    function go(){ if (!done) { done = true; window.location.href = url; } }
+    if (document.fullscreenElement && document.exitFullscreen) {
+      try { document.exitFullscreen(); } catch (e) {}
+      setTimeout(go, 250);
+    } else { go(); }
+  });
+  if (langBtn) langBtn.addEventListener("click", function(){
+    var next = LANGS[(LANGS.indexOf(curLang()) + 1) % LANGS.length];
+    if (typeof setLang === "function") setLang(next);
+    syncLangBtn();
+  });
+  syncLangBtn();
+  function enterFullscreen(){
+    if (document.fullscreenElement) return;
+    var st = document.getElementById("stage") || document.documentElement;
+    try {
+      if (st.requestFullscreen) {
+        var p = st.requestFullscreen();
+        if (p && p.catch) p.catch(function(){});
+      }
+    } catch (e) {}
+  }
+  ["playBtn", "playDailyBtn", "nextBtn", "retryBtn", "replayBtn", "dailyBtn", "zenBtn", "zenNextBtn"].forEach(function(id){
+    var el = document.getElementById(id);
+    if (el) el.addEventListener("click", enterFullscreen);
+  });
+})();
+</script>
+<script>
+/* GoPlayNova: one-button language cycle navigates to the localized game page. */
+(function(){
+  document.addEventListener('click', function(e){
+    var b = e.target && e.target.closest ? e.target.closest('#langBtn') : null;
+    if (!b) return;
+    e.preventDefault(); e.stopPropagation();
+    var p = location.pathname;
+    var m = p.match(/\/(ar|fr)\/games\/([^\/]+)\//);
+    var cur = m ? m[1] : 'en';
+    var slug = m ? m[2] : (p.match(/\/games\/([^\/]+)\//) || [])[1];
+    if (!slug) return;
+    var order = ['en','ar','fr'];
+    var next = order[(order.indexOf(cur) + 1) % 3];
+    var base = p.replace(/\/(ar|fr)?\/?games\/[^\/]+\/.*/, '/');
+    location.href = base + (next === 'en' ? '' : next + '/') + 'games/' + slug + '/';
+  }, true);
+})();
+</script>
+</body>
+</html>
+

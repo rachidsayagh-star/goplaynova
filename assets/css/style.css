@@ -111,3 +111,48 @@ main{padding-bottom:10px}
   .footer-in{grid-template-columns:1fr}
   .grid{grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:12px}
 }
+
+/* ---------- design overhaul part 1: slim header, themes, compact cards ---------- */
+:root{--header-bg:rgba(11,16,38,.96);--shadow:0 10px 30px rgba(139,92,246,.28)}
+:root[data-theme="light"]{
+  --bg:#f3f5ff; --bg2:#e7ebff; --panel:#ffffff; --panel2:#eef1ff;
+  --line:#d3daf6; --text:#141a38; --muted:#5b6494; --soft:#39406e;
+  --gold:#f5b301; --violet:#7c3aed; --violet-soft:#6d28d9; --cyan:#0891b2; --cyan-soft:#0369a1;
+  --header-bg:rgba(255,255,255,.94); --shadow:0 10px 26px rgba(80,70,200,.16);
+}
+.site-header{background:var(--header-bg)}
+.header-in{flex-wrap:nowrap;gap:10px;padding:6px 14px;min-height:52px}
+.brand{gap:8px;flex:0 0 auto}
+.brand img{width:34px;height:34px;border-radius:8px}
+.logo{font-size:19px;white-space:nowrap}
+.cat-nav{flex:1 1 auto;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch;margin-inline-start:6px;padding:2px}
+.cat-nav::-webkit-scrollbar{display:none}
+.cat-nav a{white-space:nowrap;font-size:13.5px;padding:5px 10px}
+.header-actions{display:flex;gap:6px;align-items:center;flex:0 0 auto;margin-inline-start:auto}
+.icon-btn{appearance:none;border:1px solid var(--line);background:var(--panel);color:var(--soft);border-radius:999px;min-width:38px;height:34px;padding:0 10px;font-weight:700;font-size:13.5px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:5px}
+.icon-btn:hover{color:var(--cyan-soft);border-color:var(--cyan)}
+.langs{display:none}
+.card:hover{box-shadow:var(--shadow)}
+.card-body{padding:11px 13px 13px;gap:6px}
+.card-body h3{font-size:16.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.card-body p{font-size:13.5px;line-height:1.45;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;min-height:2.9em;flex:0 0 auto}
+.grid{grid-template-columns:repeat(auto-fill,minmax(208px,1fr));gap:14px}
+.grid.dense{grid-template-columns:repeat(auto-fill,minmax(168px,1fr));gap:12px}
+.section{margin:26px 0 6px;scroll-margin-top:64px}
+.hero{margin:14px 0 6px}
+:root[data-theme="light"] .badge{color:#8a5a00;border-color:rgba(245,179,1,.65)}
+:root[data-theme="light"] .stars{color:#d9930d}
+:root[data-theme="light"] .rank{background:var(--gold);color:#231a00}
+:root[data-theme="light"] .desc{color:var(--soft)!important}
+:root[data-theme="light"] .game-info h1{color:var(--text)!important}
+:root[data-theme="light"] .note{color:var(--muted)}
+@media (max-width:860px){
+  .cat-nav{order:0;width:auto;margin-inline-start:2px}
+  .header-in{gap:6px;padding:5px 10px;min-height:50px}
+  .logo{font-size:16.5px}
+  .brand img{width:30px;height:30px}
+}
+@media (max-width:430px){
+  .logo{display:none}
+  .icon-btn{min-width:34px;padding:0 7px}
+}

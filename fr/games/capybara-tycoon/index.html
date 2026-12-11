@@ -1,0 +1,1098 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+<title>Capybara Tycoon — Jeu idle clicker gratuit en ligne, sans téléchargement | GoPlayNova</title>
+<meta name="description" content="Jouez à Capybara Tycoon gratuitement en ligne — l&#x27;adorable jeu idle clicker ! Touchez le capybara pour gagner des melons, construisez bambouseraies, sources chaudes, cafés et une ville entière, attrapez les capybaras dorés, passez en prestige et gagnez même hors ligne. Jeu HTML5 gratuit, sans téléchargement ni inscription.">
+<meta name="keywords" content="capybara clicker, jeu idle, jeu de clic, tycoon gratuit, jeu capybara">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://rachidsayagh-star.github.io/goplaynova/fr/games/capybara-tycoon/">
+<link rel="alternate" hreflang="en" href="https://rachidsayagh-star.github.io/goplaynova/games/capybara-tycoon/">
+<link rel="alternate" hreflang="ar" href="https://rachidsayagh-star.github.io/goplaynova/ar/games/capybara-tycoon/">
+<link rel="alternate" hreflang="fr" href="https://rachidsayagh-star.github.io/goplaynova/fr/games/capybara-tycoon/">
+<link rel="alternate" hreflang="x-default" href="https://rachidsayagh-star.github.io/goplaynova/games/capybara-tycoon/">>
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="GoPlayNova">
+<meta property="og:title" content="Capybara Tycoon — Jeu idle clicker gratuit en ligne, sans téléchargement | GoPlayNova">
+<meta property="og:description" content="Jouez à Capybara Tycoon gratuitement en ligne — l&#x27;adorable jeu idle clicker ! Touchez le capybara pour gagner des melons, construisez bambouseraies, sources chaudes, cafés et une ville entière, attrapez les capybaras dorés, passez en prestige et gagnez même hors ligne. Jeu HTML5 gratuit, sans téléchargement ni inscription.">
+<meta property="og:url" content="https://rachidsayagh-star.github.io/goplaynova/fr/games/capybara-tycoon/">
+<meta property="og:image" content="https://rachidsayagh-star.github.io/goplaynova/assets/images/capybara-tycoon/thumbnail.webp">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:locale:alternate" content="ar_AR">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Capybara Tycoon — Jeu idle clicker gratuit en ligne, sans téléchargement | GoPlayNova">
+<meta name="twitter:description" content="Jouez à Capybara Tycoon gratuitement en ligne — l&#x27;adorable jeu idle clicker ! Touchez le capybara pour gagner des melons, construisez bambouseraies, sources chaudes, cafés et une ville entière, attrapez les capybaras dorés, passez en prestige et gagnez même hors ligne. Jeu HTML5 gratuit, sans téléchargement ni inscription.">
+<meta name="twitter:image" content="https://rachidsayagh-star.github.io/goplaynova/assets/images/capybara-tycoon/thumbnail.webp">
+<meta name="theme-color" content="#0b1026">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="manifest" href="../../../manifest.json">
+<link rel="apple-touch-icon" href="../../../assets/images/ui/logo.png">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "VideoGame",
+  "name": "Capybara Tycoon",
+  "url": "https://rachidsayagh-star.github.io/goplaynova/fr/games/capybara-tycoon/",
+  "image": "https://rachidsayagh-star.github.io/goplaynova/assets/images/capybara-tycoon/thumbnail.webp",
+  "description": "Jouez à Capybara Tycoon gratuitement en ligne — l'adorable jeu idle clicker ! Touchez le capybara pour gagner des melons, construisez bambouseraies, sources chaudes, cafés et une ville entière, attrapez les capybaras dorés, passez en prestige et gagnez même hors ligne. Jeu HTML5 gratuit, sans téléchargement ni inscription.",
+  "genre": [
+    "Idle",
+    "Clicker",
+    "Tycoon",
+    "Arcade"
+  ],
+  "gamePlatform": [
+    "Web browser",
+    "Mobile",
+    "Desktop"
+  ],
+  "applicationCategory": "Game",
+  "operatingSystem": "Any (HTML5)",
+  "inLanguage": [
+    "fr"
+  ],
+  "isAccessibleForFree": true,
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "GoPlayNova"
+  }
+}
+</script>
+<link rel="icon" href="../../../assets/images/ui/favicon.png">
+<script>(function(){try{if(localStorage.getItem('gpn-theme')==='light')document.documentElement.setAttribute('data-theme','light');}catch(e){}})();</script>
+<link rel="stylesheet" href="../../../assets/css/style.css">
+<style>
+  .game-wrap{max-width:1060px;margin:0 auto;padding:10px 16px 16px;display:flex;flex-direction:column;min-height:100dvh}
+  .desc{color:#cfd6ff;line-height:1.7}
+  /* Stage: 9:16 portrait frame. HUD safe band on top, pond scene below it,
+     tab bar + scrolling panel in their own bands at the bottom. */
+  #stage{position:relative;display:flex;flex-direction:column;border-radius:14px;overflow:hidden;background:#0b1026;border:1px solid #2a3565;width:min(97vw,470px,calc(94dvh*0.5625));min-width:min(97vw,280px);aspect-ratio:9/16;max-height:94dvh;margin:0 auto}
+  .hud{flex:0 0 72px;height:72px;display:flex;flex-direction:column;justify-content:center;gap:2px;background:rgba(10,14,38,.98);padding:5px 8px;z-index:5;box-sizing:border-box}
+  .hud-row{display:flex;gap:6px;flex-wrap:nowrap;align-items:center;justify-content:flex-start;overflow:hidden}
+  .hud span{background:#18204a;border:1px solid #2a3565;border-radius:999px;padding:3px 10px;font-size:12.5px;font-weight:700;white-space:nowrap;display:inline-flex;align-items:center;gap:4px}
+  .hud span img{width:17px;height:17px;object-fit:contain}
+  #hudMelons{color:#ffd94d;flex:0 1 auto;min-width:0;overflow:hidden}
+  #hudRate{color:#7ef0c1;flex:0 1 auto;min-width:0;overflow:hidden}
+  .hud .icon-btn{display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;flex:0 0 34px;border-radius:50%;background:#18204a;border:1px solid #2a3565;color:#fff;font-size:16px;font-weight:800;cursor:pointer;text-decoration:none;padding:0}
+  .hud .icon-btn:active{transform:scale(.93)}
+  #hudNote{flex:0 0 15px;text-align:center;font-size:11.5px;font-weight:700;color:#ffd94d;line-height:15px;min-height:15px;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+  .scene{position:relative;flex:0 0 37%;overflow:hidden;touch-action:manipulation;-webkit-tap-highlight-color:transparent;user-select:none}
+  .scene .bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+  #capyWrap{position:absolute;left:50%;bottom:4%;width:56%;transform:translateX(-50%);cursor:pointer;touch-action:manipulation}
+  #capyImg{width:100%;display:block;filter:drop-shadow(0 10px 16px rgba(0,0,0,.35));animation:bob 2.6s ease-in-out infinite;pointer-events:none}
+  #capyWrap.squash #capyImg{animation:squash .22s ease-out}
+  @keyframes bob{0%,100%{transform:translateY(0) scale(1,1)}50%{transform:translateY(-6px) scale(1.01,.99)}}
+  @keyframes squash{0%{transform:scale(1.14,.82)}55%{transform:scale(.94,1.08)}100%{transform:scale(1,1)}}
+  #hatImg{position:absolute;left:50%;top:-9%;width:52%;transform:translateX(-50%) rotate(-4deg);pointer-events:none;filter:drop-shadow(0 4px 6px rgba(0,0,0,.3))}
+  #hatImg.hat-flowers{width:62%;top:-4%}
+  #hatImg.hat-bamboo{width:78%;top:-13%}
+  #hatImg.hat-tophat{width:48%;top:-24%}
+  #hatImg.hat-tiara{width:56%;top:-6%}
+  #hatImg.hat-cap{width:60%;top:-8%}
+  #tapHint{position:absolute;left:50%;top:6%;transform:translateX(-50%);background:rgba(10,14,38,.72);color:#ffd94d;font-weight:800;font-size:13px;padding:5px 14px;border-radius:999px;pointer-events:none;animation:tapPulse 1.2s ease-in-out infinite;white-space:nowrap}
+  #frenzyBar{position:absolute;left:8px;right:8px;top:8px;height:10px;border-radius:999px;background:rgba(10,14,38,.65);overflow:hidden;display:none;z-index:3}
+  #frenzyFill{height:100%;background:linear-gradient(90deg,#ffd94d,#ff8a3d);width:100%}
+  .float-num{position:absolute;font-weight:900;color:#fff;text-shadow:0 2px 6px rgba(0,0,0,.55);pointer-events:none;z-index:4;font-size:20px;transform:translate(-50%,-50%)}
+  .burst-img{position:absolute;width:30px;height:30px;object-fit:contain;pointer-events:none;z-index:4;transform:translate(-50%,-50%)}
+  #goldenCapy{position:absolute;width:92px;z-index:4;cursor:pointer;filter:drop-shadow(0 0 14px rgba(255,205,40,.95));display:none}
+  .tabs{flex:0 0 46px;display:flex;gap:5px;background:rgba(10,14,38,.98);padding:6px 8px;box-sizing:border-box;z-index:5}
+  .tabs button{flex:1;background:#18204a;color:#cfd6ff;border:1px solid #2a3565;border-radius:10px;font-weight:800;cursor:pointer;font-size:12.5px;position:relative;padding:0 2px;white-space:nowrap;overflow:hidden}
+  .tabs button.sel{background:linear-gradient(90deg,#8b5cf6,#22d3ee);color:#fff;border-color:transparent}
+  .tabs button .dot{position:absolute;top:4px;inset-inline-end:6px;width:9px;height:9px;border-radius:50%;background:#ffd94d;display:none}
+  .panel{flex:1;overflow-y:auto;background:#0e1434;padding:8px;box-sizing:border-box;z-index:5;scrollbar-width:thin}
+  .buy-row{display:flex;gap:5px;align-items:center;margin:0 2px 8px}
+  .buy-row span{color:#9aa3d0;font-size:12px;font-weight:700;margin-inline-end:auto}
+  .buy-row button{background:#18204a;color:#cfd6ff;border:1px solid #2a3565;border-radius:8px;padding:5px 12px;font-weight:800;cursor:pointer}
+  .buy-row button.sel{background:#ffd94d;color:#231a00;border-color:transparent}
+  .item{display:flex;gap:10px;align-items:center;width:100%;text-align:start;background:#18204a;border:1px solid #2a3565;border-radius:12px;padding:7px 10px;margin-bottom:7px;color:#fff;cursor:pointer;box-sizing:border-box}
+  .item img{width:52px;height:52px;object-fit:contain;flex:0 0 52px}
+  .item .info{flex:1;min-width:0}
+  .item .name{font-weight:800;font-size:14.5px;display:flex;gap:6px;align-items:baseline}
+  .item .own{color:#ffd94d;font-size:15px}
+  .item .sub{color:#9aa3d0;font-size:12px;line-height:1.45}
+  .item .cost{font-weight:900;color:#ffd94d;font-size:13.5px;white-space:nowrap;display:flex;align-items:center;gap:3px}
+  .item .cost img{width:18px;height:18px}
+  .item.cant{opacity:.48}
+  .item:active{transform:scale(.985)}
+  .item.owned-item{border-color:#3f9e57}
+  .item.sel-item{border-color:#ffd94d}
+  .panel h3{margin:4px 2px 8px;color:#ffd94d;font-size:15px}
+  .panel .note{color:#9aa3d0;font-size:12.5px;line-height:1.6;margin:2px 2px 10px}
+  .ach-grid{display:grid;grid-template-columns:1fr 1fr;gap:7px}
+  .ach{background:#18204a;border:1px solid #2a3565;border-radius:11px;padding:8px;display:flex;gap:8px;align-items:center;opacity:.5}
+  .ach img{width:34px;height:34px;object-fit:contain;flex:0 0 34px}
+  .ach .an{font-weight:800;font-size:12px;color:#fff;line-height:1.3}
+  .ach .ad{font-size:11px;color:#9aa3d0;line-height:1.35}
+  .ach.got{opacity:1;border-color:#ffd94d}
+  .stats-box{background:#101736;border:1px solid #2a3565;border-radius:12px;padding:10px 16px;color:#cfd6ff;font-size:13.5px;line-height:1.8}
+  .stats-box b{color:#ffd94d}
+  .big-btn{background:linear-gradient(90deg,#8b5cf6,#22d3ee);color:#fff;border:0;border-radius:10px;padding:12px 26px;font-weight:800;cursor:pointer;font-size:16px}
+  .ghost-btn{background:#18204a;color:#fff;border:1px solid #2a3565;border-radius:10px;padding:11px 20px;font-weight:700;cursor:pointer}
+  .ghost-btn:disabled,.big-btn:disabled{opacity:.45;cursor:default}
+  .btn-row{display:flex;gap:10px;flex-wrap:wrap;justify-content:center}
+  .prestige-hero{display:flex;align-items:center;gap:12px;background:#18204a;border:1px solid #8a6d1f;border-radius:12px;padding:10px;margin-bottom:8px}
+  .prestige-hero img{width:72px;height:72px;object-fit:contain}
+  #stage:fullscreen{width:100vw;height:100dvh;max-height:none;aspect-ratio:auto;border-radius:0;border:0;padding-top:env(safe-area-inset-top,0px);padding-left:env(safe-area-inset-left,0px);padding-right:env(safe-area-inset-right,0px);padding-bottom:env(safe-area-inset-bottom,0px);box-sizing:border-box;align-items:center}
+  #stage:fullscreen .hud,#stage:fullscreen .scene,#stage:fullscreen .tabs,#stage:fullscreen .panel{width:min(100vw,calc(100dvh*0.5625))}
+  .overlay{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;background:rgba(7,10,28,.9);text-align:center;padding:20px;z-index:8;overflow:auto}
+  .overlay.hidden{display:none}
+  .overlay h2{margin:0;color:#ffd94d}
+  .overlay p{margin:0;color:#cfd6ff;max-width:520px;line-height:1.6}
+  .hero-art{width:150px;object-fit:contain;filter:drop-shadow(0 8px 18px rgba(0,0,0,.5))}
+  .reward-line{color:#ffd94d;font-weight:800}
+  #splash{position:absolute;inset:0;z-index:20;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;background:#0b1026;cursor:pointer;overflow:hidden}
+  #splash img.art{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;animation:splashZoom 2.2s ease-out both}
+  #splash .shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(7,10,28,.05) 40%,rgba(7,10,28,.88) 82%)}
+  #splash .splash-in{position:relative;z-index:2;display:flex;flex-direction:column;align-items:center;gap:6px;padding:22px 16px calc(20px + env(safe-area-inset-bottom,0px));animation:splashFade 1.2s ease-out both}
+  #splash h2{margin:0;font-size:30px;color:#fff;text-shadow:0 3px 14px rgba(0,0,0,.65);letter-spacing:.5px}
+  #splash .brand{display:flex;align-items:center;gap:8px;color:#ffd94d;font-weight:800;font-size:15px;text-shadow:0 2px 8px rgba(0,0,0,.6)}
+  #splash .brand img{width:26px;height:26px}
+  #splash .tap{color:#cfd6ff;font-size:13px;font-weight:700;animation:tapPulse 1.1s ease-in-out infinite}
+  #splash.gone{opacity:0;pointer-events:none;transition:opacity .45s ease}
+  @keyframes splashZoom{from{transform:scale(1.12)}to{transform:scale(1)}}
+  @keyframes splashFade{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+  @keyframes tapPulse{0%,100%{opacity:.55}50%{opacity:1}}
+  #celebrate{position:absolute;inset:0;z-index:9;display:none;align-items:center;justify-content:center;pointer-events:none}
+  #celebrate .card{background:rgba(14,20,52,.94);border:2px solid #ffd94d;border-radius:16px;padding:16px 26px;text-align:center;animation:panelIn .45s ease-out both;max-width:82%}
+  #celebrate .card img{width:64px;height:64px;object-fit:contain}
+  #celebrate .card h3{margin:6px 0 2px;color:#ffd94d}
+  #celebrate .card p{margin:0;color:#cfd6ff;font-size:13.5px}
+  @keyframes panelIn{from{opacity:0;transform:scale(.92) translateY(10px)}to{opacity:1;transform:none}}
+  .gift-grid{display:grid;grid-template-columns:repeat(7,1fr);gap:5px;width:100%;max-width:430px}
+  .gift-grid .day{background:#18204a;border:1px solid #2a3565;border-radius:10px;padding:7px 2px;text-align:center;color:#cfd6ff;font-size:11px;font-weight:800;line-height:1.5}
+  .gift-grid .day img{width:26px;height:26px;object-fit:contain;display:block;margin:0 auto}
+  .gift-grid .day.today{border-color:#ffd94d;color:#ffd94d}
+  .gift-grid .day.done{border-color:#3f9e57;background:#14301f}
+  .page-under{max-width:720px;margin:18px auto 0;width:100%}
+  .page-under h1{margin:6px 0 8px;font-size:26px}
+</style>
+</head>
+<body>
+<div class="game-wrap">
+  <div id="stage">
+    <div class="hud">
+      <div class="hud-row">
+        <a class="icon-btn" id="backBtn" href="../../../" aria-label="Back to all games">←</a>
+        <span id="hudMelons"><img src="../../../assets/images/capybara-tycoon/melon.png" alt=""><b id="melonN">0</b></span>
+        <span id="hudRate">0/s</span>
+        <span id="hudGems"><img src="../../../assets/images/capybara-tycoon/gem.png" alt=""><b id="gemN">0</b></span>
+        <button class="icon-btn" id="langBtn" aria-label="Language">EN</button>
+        <button class="icon-btn" id="soundBtn" aria-label="Sound">🔊</button>
+        <button class="icon-btn" id="fullBtn" aria-label="Full screen">⛶</button>
+      </div>
+      <div id="hudNote" aria-live="polite"></div>
+    </div>
+    <div class="scene" id="scene">
+      <img class="bg" id="sceneBg" src="../../../assets/images/capybara-tycoon/bg-day.webp" alt="">
+      <div id="frenzyBar"><div id="frenzyFill"></div></div>
+      <div id="tapHint" data-i18n="tapHint">Tap the capybara!</div>
+      <div id="capyWrap">
+        <img id="capyImg" src="../../../assets/images/capybara-tycoon/capybara.png" alt="Capybara">
+        <img id="hatImg" src="" alt="" style="display:none">
+      </div>
+      <img id="goldenCapy" src="../../../assets/images/capybara-tycoon/capybara-golden.png" alt="Golden capybara">
+    </div>
+    <div class="tabs" id="tabs">
+      <button data-tab="build" class="sel">🏗️ <span data-i18n="tabBuild">Build</span></button>
+      <button data-tab="upgrades">⬆️ <span data-i18n="tabUp">Upgrades</span><i class="dot" id="upDot"></i></button>
+      <button data-tab="style">🎩 <span data-i18n="tabStyle">Style</span></button>
+      <button data-tab="tycoon">👑 <span data-i18n="tabTycoon">Tycoon</span><i class="dot" id="giftDot"></i></button>
+    </div>
+    <div class="panel" id="panel"></div>
+
+    <div id="celebrate"><div class="card"><img id="celImg" src="../../../assets/images/capybara-tycoon/star.png" alt=""><h3 id="celTitle"></h3><p id="celText"></p></div></div>
+
+    <div id="splash">
+      <img class="art" src="../../../assets/images/capybara-tycoon/thumbnail.webp" alt="Capybara Tycoon">
+      <div class="shade"></div>
+      <div class="splash-in">
+        <div class="brand"><img src="../../../assets/images/ui/logo.png" alt="">GoPlayNova</div>
+        <h2>Capybara Tycoon</h2>
+        <div class="tap" data-i18n="tapStart">Tap to start</div>
+      </div>
+    </div>
+
+    <div class="overlay" id="startOverlay">
+      <img class="hero-art" src="../../../assets/images/capybara-tycoon/capybara.png" alt="">
+      <h2 data-i18n="startTitle">Build a capybara empire!</h2>
+      <p data-i18n="startText">Tap the capybara to earn melons, then automate your empire with friends, bamboo groves, hot springs and cafés. Catch golden capybaras, prestige for permanent boosts — your empire keeps earning even while you are away!</p>
+      <div class="stats-box" id="startStats"></div>
+      <div class="btn-row">
+        <button class="big-btn" id="playBtn">▶ <span data-i18n="play">Play</span></button>
+        <button class="ghost-btn" id="startGiftBtn">🎁 <span data-i18n="dailyGift">Daily gift</span></button>
+      </div>
+    </div>
+
+    <div class="overlay hidden" id="welcomeOverlay">
+      <img class="hero-art" src="../../../assets/images/capybara-tycoon/chest.png" alt="">
+      <h2 data-i18n="welcomeTitle">Welcome back!</h2>
+      <p id="welcomeText"></p>
+      <p class="reward-line" id="welcomeReward"></p>
+      <div class="btn-row">
+        <button class="big-btn" id="welcomeClaimBtn">🎁 <span data-i18n="claimPlay">Claim &amp; play</span></button>
+        <button class="ghost-btn" id="welcomeDoubleBtn"></button>
+      </div>
+    </div>
+
+    <div class="overlay hidden" id="giftOverlay">
+      <h2 data-i18n="giftTitle">🎁 Daily Gift</h2>
+      <p id="giftText"></p>
+      <div class="gift-grid" id="giftGrid"></div>
+      <p class="reward-line" id="giftReward"></p>
+      <div class="btn-row">
+        <button class="big-btn" id="giftClaimBtn" data-i18n="claim">Claim</button>
+        <button class="ghost-btn" id="giftCloseBtn" data-i18n="close">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="page-under">
+    <h1>Capybara Tycoon</h1>
+    <p class="desc" data-i18n="long">La mare est calme, les melons sont mûrs et un capybara très ambitieux est prêt à devenir tycoon ! Capybara Tycoon est un jeu idle clicker gratuit à jouer en ligne : touchez le capybara pour gagner des melons, puis dépensez-les dans dix niveaux de générateurs automatiques — amis capybaras, bambouseraies, sources chaudes, fermes de melons, cafés, stations thermales, une ville capybara entière, une statue dorée, des vergers de mandarines et enfin une île paradisiaque. Attrapez le capybara doré quand il passe pour une frénésie ou un jackpot de melons, débloquez de jolis chapeaux, complétez 30 succès et récupérez un cadeau chaque jour. Quand la croissance ralentit, passez en prestige : réinitialisez votre empire contre des Capybaras Dorés qui augmentent définitivement chaque melon gagné, et dépensez-les en avantages permanents puissants. Mieux encore, votre empire continue de gagner des melons pendant votre absence — revenez vers un coffre de bienvenue. Sans téléchargement, sans compte, appuyez simplement sur Jouer.</p>
+    <p class="note" data-i18n="how">Comment jouer : touchez ou cliquez le grand capybara pour gagner des melons. Achetez des générateurs dans l&#x27;onglet Construire — ils gagnent des melons chaque seconde, même hors ligne. Utilisez le sélecteur ×1 / ×10 / ×100 pour acheter en gros, et consultez l&#x27;onglet Améliorations pour la puissance de touche et les doubleurs. Des capybaras dorés dérivent parfois sur la mare : touchez-en un pour une frénésie ×7 ou des melons instantanés. Gagnez des gemmes grâce aux succès et aux cadeaux quotidiens, puis dépensez-les en chapeaux dans l&#x27;onglet Style. Dans l&#x27;onglet Tycoon, passez en prestige pour des Capybaras Dorés, achetez des avantages permanents, voyez vos succès et statistiques, et récupérez votre cadeau du jour.</p>
+    <section class="details">
+      <h2 data-i18n="detailsTitle">About Capybara Tycoon</h2>
+      <p data-i18n="details">Capybara Tycoon is a free incremental idle game built for long, satisfying sessions: numbers grow from single melons to trillions as your empire expands through ten generator tiers, each with its own artwork, milestone doublers and bulk-buy pricing. A deep upgrade tree boosts your taps and every generator, thirty achievements reward every style of play with gems, and six unlockable hats dress your capybara from baseball cap to diamond tiara. The prestige system lets you reset for Golden Capybaras — a permanent earnings multiplier plus a perk shop with offline-earnings upgrades, a stronger tap, more frequent golden capybaras and more. Offline earnings mean your empire never sleeps: leave for hours and return to a welcome-back reward. Daily gifts with streak bonuses, golden capybara events and a day–sunset–night pond keep every visit fresh. Your progress is saved in your browser. No download, no sign-up — play free on mobile and desktop.</p>
+    </section>
+  </div>
+</div>
+<footer class="site-footer">
+  <div class="footer-in">
+    <div>
+      <div class="footer-brand"><img src="../../../assets/images/ui/logo.png" alt="GoPlayNova logo" width="34" height="34"><span class="logo">GoPlayNova</span></div>
+      <p class="footer-about">Free online games in your browser — no download, no sign-up. Play on mobile and desktop, in English, Arabic and French.</p>
+    </div>
+    <nav aria-label="Game categories">
+      <h4>Categories</h4>
+      <ul>
+        <li><a href="../../../fr/#most-played">Most Played</a></li>
+        <li><a href="../../../fr/#puzzle">Puzzle</a></li>
+        <li><a href="../../../fr/#match-3">Match-3</a></li>
+        <li><a href="../../../fr/#mahjong">Mahjong</a></li>
+        <li><a href="../../../fr/#cards">Cards</a></li>
+        <li><a href="../../../fr/#racing">Racing</a></li>
+        <li><a href="../../../fr/#arcade">Arcade</a></li>
+        <li><a href="../../../fr/#sports">Sports</a></li>
+      </ul>
+    </nav>
+    <nav aria-label="Legal">
+      <h4>Legal</h4>
+      <ul>
+        <li><a class="legal-link" data-page="privacy" data-i18n="privacy" href="../../../fr/privacy.html">Privacy Policy</a></li>
+        <li><a class="legal-link" data-page="terms" data-i18n="terms" href="../../../fr/terms.html">Terms of Service</a></li>
+        <li><a class="legal-link" data-page="about" data-i18n="about" href="../../../fr/about.html">About Us</a></li>
+        <li><a class="legal-link" data-page="contact" data-i18n="contact" href="../../../fr/contact.html">Contact</a></li>
+        <li><a class="legal-link" data-page="cookies" data-i18n="cookies" href="../../../fr/cookies.html">Cookie Policy</a></li>
+      </ul>
+    </nav>
+    <nav aria-label="Language">
+      <h4>Languages</h4>
+      <ul>
+        <li><a href="../../../">English</a></li>
+        <li><a href="../../../ar/">العربية</a></li>
+        <li><a href="../../../fr/">Français</a></li>
+      </ul>
+    </nav>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2026 GoPlayNova. All rights reserved.</span>
+    <span>Free online games — no download, no sign-up.</span>
+  </div>
+</footer>
+<script>
+"use strict";
+const IMG = "../../../assets/images/capybara-tycoon/";
+const AUD = "../../../assets/audio/capybara-tycoon/";
+const $ = id => document.getElementById(id);
+
+/*LOGIC-START*/
+/* Pure economy logic (unit-tested offline). */
+const GROWTH = 1.15;
+const SUFFIX = ["", "K", "M", "B", "T", "Qa", "Qi", "Sx", "Sp", "Oc", "No", "Dc"];
+function fmt(n) {
+  if (!isFinite(n)) return "∞";
+  if (n < 0) return "-" + fmt(-n);
+  if (n < 1000) return n < 100 && n % 1 !== 0 ? n.toFixed(1) : String(Math.floor(n));
+  let tier = Math.floor(Math.log10(n) / 3);
+  if (tier >= SUFFIX.length) tier = SUFFIX.length - 1;
+  const v = n / Math.pow(10, tier * 3);
+  return (v >= 100 ? v.toFixed(0) : v >= 10 ? v.toFixed(1) : v.toFixed(2)) + SUFFIX[tier];
+}
+/* Cost of buying qty more of a generator whose first unit costs base. */
+function bulkCost(base, owned, qty) {
+  const first = base * Math.pow(GROWTH, owned);
+  return Math.ceil(first * (Math.pow(GROWTH, qty) - 1) / (GROWTH - 1));
+}
+/* How many units money can buy (capped). */
+function maxAffordable(base, owned, money, cap) {
+  cap = cap || 1000;
+  const first = base * Math.pow(GROWTH, owned);
+  if (money < first) return 0;
+  let q = Math.floor(Math.log(1 + money * (GROWTH - 1) / first) / Math.log(GROWTH));
+  if (q > cap) q = cap;
+  while (q > 0 && bulkCost(base, owned, q) > money) q--;
+  while (q < cap && bulkCost(base, owned, q + 1) <= money) q++;
+  return q;
+}
+/* Golden Capybaras earned by prestiging with runMelons earned this run. */
+function prestigeGain(runMelons) {
+  if (runMelons < 1e7) return 0;
+  return Math.floor(12 * Math.cbrt(runMelons / 1e7));
+}
+/* Offline earnings: rate of mps, elapsed clamped to [0, capHours], skew-safe. */
+function offlineGain(mps, elapsedSec, capHours, rate) {
+  const sec = Math.max(0, Math.min(elapsedSec || 0, capHours * 3600));
+  return Math.floor(mps * sec * rate);
+}
+function goldenInstant(mps, tap) { return Math.floor(60 * mps + 50 * tap + 25); }
+const GENS = [
+  { id: "friend",  base: 15,     rate: 0.2 },
+  { id: "bamboo",  base: 100,    rate: 1.2 },
+  { id: "spring",  base: 1100,   rate: 9 },
+  { id: "farm",    base: 12000,  rate: 55 },
+  { id: "cafe",    base: 130000, rate: 320 },
+  { id: "spa",     base: 1.4e6,  rate: 1700 },
+  { id: "city",    base: 2e7,    rate: 9500 },
+  { id: "statue",  base: 3.3e8,  rate: 54000 },
+  { id: "tangerine", base: 5.1e9, rate: 450000 },
+  { id: "island",  base: 7.5e10, rate: 4e6 }
+];
+const GEN_IMG = { friend:"gen-friend", bamboo:"gen-bamboo", spring:"gen-spring", farm:"gen-farm",
+  cafe:"gen-cafe", spa:"gen-spa", city:"gen-city", statue:"gen-statue", tangerine:"tangerine", island:"gen-island" };
+/* Upgrades: tap doublers, per-generator doublers at 10/25/50 owned, global charms. */
+const TAP_UPS = [100, 1000, 15000, 200000, 3e6, 5e7].map((c, i) => ({ id: "tap" + i, kind: "tap", cost: c, need: 0 }));
+const GEN_UPS = [];
+GENS.forEach((g, gi) => [10, 25, 50].forEach((need, k) =>
+  GEN_UPS.push({ id: "gen" + gi + "_" + k, kind: "gen", gen: gi, need, cost: Math.ceil(g.base * [12, 60, 300][k]) })));
+const GLOBAL_UPS = [5e6, 5e8, 5e10].map((c, i) => ({ id: "glob" + i, kind: "global", cost: c, need: 0 }));
+const UPGRADES = TAP_UPS.concat(GEN_UPS, GLOBAL_UPS);
+const PERKS = [
+  { id: "welcome", cost: 5 },   /* start each run with 500 melons */
+  { id: "offline", cost: 10 },  /* offline cap 2h -> 6h */
+  { id: "touch",   cost: 15 },  /* tap +50% */
+  { id: "lucky",   cost: 20 },  /* golden capybaras twice as often */
+  { id: "gift2",   cost: 25 },  /* daily gift x2 */
+  { id: "aura",    cost: 30 },  /* all production +25% */
+  { id: "sleep",   cost: 40 }   /* offline rate 50% -> 100% */
+];
+const HATS = [
+  { id: "cap", gems: 5 }, { id: "flowers", gems: 8 }, { id: "bamboo", gems: 12 },
+  { id: "tophat", gems: 20 }, { id: "crown", gems: 35 }, { id: "tiara", gems: 50 }
+];
+/* 30 achievements: [id, metric, threshold, gem reward] */
+const ACHS = [
+  ["tap10","taps",10,1],["tap100","taps",100,1],["tap1k","taps",1000,2],["tap10k","taps",10000,3],["tap50k","taps",50000,5],
+  ["mel1k","totalAll",1e3,1],["mel100k","totalAll",1e5,1],["mel10m","totalAll",1e7,2],["mel1b","totalAll",1e9,3],["mel100b","totalAll",1e11,4],["mel10t","totalAll",1e13,5],
+  ["mps10","mps",10,1],["mps1k","mps",1000,2],["mps100k","mps",1e5,3],["mps10m","mps",1e7,5],
+  ["gen10","genTotal",10,1],["gen50","genTotal",50,2],["gen150","genTotal",150,3],["gen300","genTotal",300,5],
+  ["pres1","prestiges",1,3],["pres5","prestiges",5,5],
+  ["gold1","goldenCaught",1,1],["gold10","goldenCaught",10,3],["gold50","goldenCaught",50,5],
+  ["hat3","hatsOwned",3,2],["hat6","hatsOwned",6,4],
+  ["streak3","bestStreak",3,2],["streak7","bestStreak",7,4],
+  ["up5","upBought",5,2],["up20","upBought",20,4]
+].map(a => ({ id: a[0], metric: a[1], need: a[2], gems: a[3] }));
+function achEarned(def, snap) { return (snap[def.metric] || 0) >= def.need; }
+/* Daily gift table (day 1..7): melon minutes of production + gems. */
+const GIFT_TABLE = [
+  { min: 5, gems: 0 }, { min: 10, gems: 1 }, { min: 15, gems: 0 }, { min: 25, gems: 1 },
+  { min: 40, gems: 0 }, { min: 60, gems: 2 }, { min: 120, gems: 5 }
+];
+function giftReward(dayIdx, mps, tap, doubled) {
+  const g = GIFT_TABLE[dayIdx % 7];
+  const melons = Math.max(50 * (dayIdx + 1), Math.floor(g.min * 60 * mps) + 20 * tap);
+  return { melons: doubled ? melons * 2 : melons, gems: doubled ? g.gems * 2 : g.gems };
+}
+/*LOGIC-END*/
+
+const I18N = {
+en: {
+  tapStart:"Tap to start", tapHint:"Tap the capybara!", play:"Play", dailyGift:"Daily gift",
+  startTitle:"Build a capybara empire!",
+  startText:"Tap the capybara to earn melons, then automate your empire with friends, bamboo groves, hot springs and cafés. Catch golden capybaras, prestige for permanent boosts — your empire keeps earning even while you are away!",
+  welcomeTitle:"Welcome back!", claimPlay:"Claim & play", claim:"Claim", close:"Close",
+  giftTitle:"🎁 Daily Gift", tabBuild:"Build", tabUp:"Upgrades", tabStyle:"Style", tabTycoon:"Tycoon",
+  perSec:"/s", buy:"Buy", each:"each", owned:"owned",
+  gens:{friend:"Capybara Friend",bamboo:"Bamboo Grove",spring:"Hot Spring",farm:"Melon Farm",cafe:"Capybara Café",spa:"Spa Resort",city:"Capybara City",statue:"Golden Statue",tangerine:"Tangerine Grove",island:"Island Paradise"},
+  genDesc:{friend:"A loyal friend who gathers melons for you.",bamboo:"Shady bamboo that attracts melon pickers.",spring:"Capybaras soak, tourists pay in melons.",farm:"Rows of sweet, heavy melons.",cafe:"Melon smoothies served all day.",spa:"Five-star soaking for rich capybaras.",city:"A whole city working for your empire.",statue:"Pilgrims leave melons at its feet.",tangerine:"Golden fruit, golden profits.",island:"Your own melon paradise island."},
+  upTap:"Stronger Paws", upTapD:"Tap power ×2",
+  upGen:"{g} Mastery", upGenD:"{g} production ×2",
+  upGlob:"Golden Melon Charm", upGlobD:"All production +25%",
+  upNeed:"Own {n} {g}", upNone:"No upgrades available yet — keep growing your empire!",
+  hats:{none:"No hat",cap:"Baseball Cap",flowers:"Flower Wreath",bamboo:"Bamboo Hat",tophat:"Top Hat",crown:"Royal Crown",tiara:"Diamond Tiara"},
+  hatWear:"Tap to wear", hatWearing:"Wearing", hatFree:"Free",
+  prestige:"Prestige", prestigeD:"Reset melons, generators and upgrades to earn Golden Capybaras. Each one permanently boosts all earnings by +2%.",
+  goldenHave:"Golden Capybaras", goldenBonus:"Permanent bonus", prestigeGain:"Prestige now for",
+  prestigeBtn:"Prestige!", prestigeConfirm:"Really reset? Tap again!", prestigeNeed:"Earn {n} melons this run to prestige.",
+  perks:"Permanent Perks",
+  perk:{welcome:["Warm Welcome","Start every run with 500 melons"],offline:["Long Siesta","Offline earnings cap 2h → 6h"],touch:["Golden Touch","Tap power +50%"],lucky:["Lucky Pond","Golden capybaras appear twice as often"],gift2:["Generous Days","Daily gifts ×2"],aura:["Tycoon Aura","All production +25%"],sleep:["Deep Sleep","Offline earnings at 100% rate"]},
+  perkOwned:"Owned",
+  achievements:"Achievements", achGot:"Achievement unlocked!",
+  ach:{tap10:["First Taps","Tap 10 times"],tap100:["Warm Paws","Tap 100 times"],tap1k:["Tap Happy","Tap 1,000 times"],tap10k:["Tap Machine","Tap 10,000 times"],tap50k:["Legendary Paws","Tap 50,000 times"],
+  mel1k:["Melon Starter","Earn 1K melons in total"],mel100k:["Melon Merchant","Earn 100K melons in total"],mel10m:["Melon Millionaire","Earn 10M melons in total"],mel1b:["Melon Billionaire","Earn 1B melons in total"],mel100b:["Melon Magnate","Earn 100B melons in total"],mel10t:["Melon Emperor","Earn 10T melons in total"],
+  mps10:["Getting Going","Reach 10 melons/sec"],mps1k:["Busy Pond","Reach 1K melons/sec"],mps100k:["Melon River","Reach 100K melons/sec"],mps10m:["Melon Tsunami","Reach 10M melons/sec"],
+  gen10:["Small Team","Own 10 generators"],gen50:["Growing Empire","Own 50 generators"],gen150:["Capybara Kingdom","Own 150 generators"],gen300:["Capybara Civilization","Own 300 generators"],
+  pres1:["Reborn in Gold","Prestige once"],pres5:["Eternal Tycoon","Prestige 5 times"],
+  gold1:["Golden Touch","Catch a golden capybara"],gold10:["Gold Hunter","Catch 10 golden capybaras"],gold50:["Midas Pond","Catch 50 golden capybaras"],
+  hat3:["Fashion Fan","Own 3 hats"],hat6:["Style Icon","Own all 6 hats"],
+  streak3:["Regular Visitor","3-day gift streak"],streak7:["Loyal Tycoon","7-day gift streak"],
+  up5:["Upgrader","Buy 5 upgrades"],up20:["Master Engineer","Buy 20 upgrades"]},
+  stats:"Statistics", stMelons:"Melons", stRate:"Production", stTap:"Per tap", stTotal:"Lifetime melons",
+  stRun:"This run", stTaps:"Taps", stGens:"Generators", stGolden:"Golden capybaras", stPrestiges:"Prestiges",
+  stAch:"Achievements", stStreak:"Gift streak", stDays:"days",
+  giftReady:"Your daily gift is ready!", giftClaimed:"Come back tomorrow for the next gift.",
+  giftStreak:"Streak: {n} day(s)", giftDay:"Day {n}",
+  welcomeAway:"While you were away for {t}, your empire kept working!",
+  doubleGems:"Double for {n} 💎", frenzy:"FRENZY ×7!", goldenJackpot:"Golden jackpot!",
+  noteBought:"{g} +{n}", noteUp:"Upgrade bought!", noteHat:"New hat!", notePerk:"Perk unlocked!",
+  notePrestige:"Prestiged! +{n} Golden Capybaras", noteGift:"Daily gift claimed!",
+  resetSave:"Reset save", resetConfirm:"Really erase everything? Tap again!",
+  privacy:"Privacy Policy", terms:"Terms of Service", about:"About Us", contact:"Contact", cookies:"Cookie Policy",
+  long:"The pond is calm, the melons are ripe and one very ambitious capybara is ready to become a tycoon! Capybara Tycoon is a free idle clicker game you can play online: tap the capybara to earn melons, then spend them on ten tiers of auto-generators — capybara friends, bamboo groves, hot springs, melon farms, cafés, spa resorts, a whole capybara city, a golden statue, tangerine groves and finally an island paradise. Catch the golden capybara when it floats by for a frenzy or a melon jackpot, unlock cute hats, complete 30 achievements and claim a daily gift every day. When growth slows down, prestige: reset your empire in exchange for Golden Capybaras that permanently boost every melon you earn, and spend them on powerful permanent perks. Best of all, your empire keeps earning melons while you are away — come back to a welcome-back chest. No download, no account, just press Play.",
+  how:"How to play: tap or click the big capybara to earn melons. Buy generators in the Build tab — they earn melons every second, even offline. Use the ×1 / ×10 / ×100 toggle to buy in bulk, and check the Upgrades tab for tap power and generator doublers. Golden capybaras drift across the pond from time to time: tap one for a ×7 frenzy or instant melons. Earn gems from achievements and daily gifts, then spend them on hats in the Style tab. In the Tycoon tab you can prestige for Golden Capybaras, buy permanent perks, view achievements and stats, and claim your daily gift.",
+  detailsTitle:"About Capybara Tycoon",
+  details:"Capybara Tycoon is a free incremental idle game built for long, satisfying sessions: numbers grow from single melons to trillions as your empire expands through ten generator tiers, each with its own artwork, milestone doublers and bulk-buy pricing. A deep upgrade tree boosts your taps and every generator, thirty achievements reward every style of play with gems, and six unlockable hats dress your capybara from baseball cap to diamond tiara. The prestige system lets you reset for Golden Capybaras — a permanent earnings multiplier plus a perk shop with offline-earnings upgrades, a stronger tap, more frequent golden capybaras and more. Offline earnings mean your empire never sleeps: leave for hours and return to a welcome-back reward. Daily gifts with streak bonuses, golden capybara events and a day–sunset–night pond keep every visit fresh. Your progress is saved in your browser. No download, no sign-up — play free on mobile and desktop."
+},
+ar: {
+  tapStart:"المس للبدء", tapHint:"المس الكابيبارا!", play:"العب", dailyGift:"الهدية اليومية",
+  startTitle:"ابنِ إمبراطورية الكابيبارا!",
+  startText:"المس الكابيبارا لتكسب البطيخ، ثم اجعل إمبراطوريتك تعمل تلقائيا بالأصدقاء وبساتين الخيزران والينابيع الساخنة والمقاهي. اصطد الكابيبارا الذهبية، وارتقِ من أجل مكافآت دائمة — إمبراطوريتك تواصل الكسب حتى أثناء غيابك!",
+  welcomeTitle:"مرحبا بعودتك!", claimPlay:"استلم والعب", claim:"استلم", close:"إغلاق",
+  giftTitle:"🎁 الهدية اليومية", tabBuild:"البناء", tabUp:"الترقيات", tabStyle:"الأزياء", tabTycoon:"القطب",
+  perSec:"/ث", buy:"شراء", each:"للواحدة", owned:"مملوكة",
+  gens:{friend:"صديق الكابيبارا",bamboo:"بستان الخيزران",spring:"الينبوع الساخن",farm:"مزرعة البطيخ",cafe:"مقهى الكابيبارا",spa:"منتجع الاستجمام",city:"مدينة الكابيبارا",statue:"التمثال الذهبي",tangerine:"بستان اليوسفي",island:"جزيرة الفردوس"},
+  genDesc:{friend:"صديق وفيّ يجمع لك البطيخ.",bamboo:"خيزران ظليل يجذب جامعي البطيخ.",spring:"الكابيبارا تستحم والسياح يدفعون بالبطيخ.",farm:"صفوف من البطيخ الحلو الثقيل.",cafe:"عصير البطيخ يُقدَّم طوال اليوم.",spa:"استجمام فاخر للكابيبارا الغنية.",city:"مدينة كاملة تعمل لإمبراطوريتك.",statue:"الزوار يتركون البطيخ عند قدميه.",tangerine:"فاكهة ذهبية وأرباح ذهبية.",island:"جزيرة فردوس البطيخ الخاصة بك."},
+  upTap:"مخالب أقوى", upTapD:"قوة اللمس ×2",
+  upGen:"إتقان {g}", upGenD:"إنتاج {g} ×2",
+  upGlob:"تميمة البطيخ الذهبي", upGlobD:"كل الإنتاج +25%",
+  upNeed:"امتلك {n} من {g}", upNone:"لا توجد ترقيات متاحة بعد — واصل تنمية إمبراطوريتك!",
+  hats:{none:"بدون قبعة",cap:"قبعة رياضية",flowers:"إكليل الزهور",bamboo:"قبعة الخيزران",tophat:"القبعة العالية",crown:"التاج الملكي",tiara:"تاج الألماس"},
+  hatWear:"المس للارتداء", hatWearing:"يُرتدي الآن", hatFree:"مجاني",
+  prestige:"الارتقاء", prestigeD:"أعد تعيين البطيخ والمولدات والترقيات لتكسب الكابيبارا الذهبية. كل واحدة تعزز كل أرباحك بنسبة +2% بصفة دائمة.",
+  goldenHave:"الكابيبارا الذهبية", goldenBonus:"المكافأة الدائمة", prestigeGain:"ارتقِ الآن مقابل",
+  prestigeBtn:"ارتقِ!", prestigeConfirm:"إعادة تعيين حقا؟ المس مجددا!", prestigeNeed:"اكسب {n} بطيخة في هذه الجولة للارتقاء.",
+  perks:"المزايا الدائمة",
+  perk:{welcome:["ترحيب دافئ","ابدأ كل جولة بـ500 بطيخة"],offline:["قيلولة طويلة","حد أرباح الغياب من ساعتين إلى 6 ساعات"],touch:["اللمسة الذهبية","قوة اللمس +50%"],lucky:["البركة المحظوظة","الكابيبارا الذهبية تظهر بضعف التكرار"],gift2:["أيام سخية","الهدايا اليومية ×2"],aura:["هالة القطب","كل الإنتاج +25%"],sleep:["نوم عميق","أرباح الغياب بمعدل 100%"]},
+  perkOwned:"مملوكة",
+  achievements:"الإنجازات", achGot:"تم فتح إنجاز!",
+  ach:{tap10:["أول اللمسات","المس 10 مرات"],tap100:["مخالب دافئة","المس 100 مرة"],tap1k:["سعيد باللمس","المس 1,000 مرة"],tap10k:["آلة اللمس","المس 10,000 مرة"],tap50k:["مخالب أسطورية","المس 50,000 مرة"],
+  mel1k:["بداية البطيخ","اكسب 1K بطيخة في المجموع"],mel100k:["تاجر البطيخ","اكسب 100K بطيخة في المجموع"],mel10m:["مليونير البطيخ","اكسب 10M بطيخة في المجموع"],mel1b:["ملياردير البطيخ","اكسب 1B بطيخة في المجموع"],mel100b:["قطب البطيخ","اكسب 100B بطيخة في المجموع"],mel10t:["إمبراطور البطيخ","اكسب 10T بطيخة في المجموع"],
+  mps10:["الانطلاق","بلغ 10 بطيخات/ثانية"],mps1k:["بركة نشيطة","بلغ 1K بطيخة/ثانية"],mps100k:["نهر البطيخ","بلغ 100K بطيخة/ثانية"],mps10m:["تسونامي البطيخ","بلغ 10M بطيخة/ثانية"],
+  gen10:["فريق صغير","امتلك 10 مولدات"],gen50:["إمبراطورية نامية","امتلك 50 مولدا"],gen150:["مملكة الكابيبارا","امتلك 150 مولدا"],gen300:["حضارة الكابيبارا","امتلك 300 مولد"],
+  pres1:["وُلد من ذهب","ارتقِ مرة واحدة"],pres5:["القطب الأبدي","ارتقِ 5 مرات"],
+  gold1:["اللمسة الذهبية","اصطد كابيبارا ذهبية"],gold10:["صياد الذهب","اصطد 10 كابيبارا ذهبية"],gold50:["بركة ميداس","اصطد 50 كابيبارا ذهبية"],
+  hat3:["محب الموضة","امتلك 3 قبعات"],hat6:["أيقونة الأناقة","امتلك القبعات الست كلها"],
+  streak3:["زائر منتظم","سلسلة هدايا 3 أيام"],streak7:["القطب الوفي","سلسلة هدايا 7 أيام"],
+  up5:["المطوِّر","اشترِ 5 ترقيات"],up20:["المهندس الخبير","اشترِ 20 ترقية"]},
+  stats:"الإحصائيات", stMelons:"البطيخ", stRate:"الإنتاج", stTap:"لكل لمسة", stTotal:"بطيخ العمر كله",
+  stRun:"هذه الجولة", stTaps:"اللمسات", stGens:"المولدات", stGolden:"الكابيبارا الذهبية", stPrestiges:"الارتقاءات",
+  stAch:"الإنجازات", stStreak:"سلسلة الهدايا", stDays:"أيام",
+  giftReady:"هديتك اليومية جاهزة!", giftClaimed:"عد غدا من أجل الهدية التالية.",
+  giftStreak:"السلسلة: {n} يوم", giftDay:"اليوم {n}",
+  welcomeAway:"أثناء غيابك لمدة {t}، واصلت إمبراطوريتك العمل!",
+  doubleGems:"ضاعف مقابل {n} 💎", frenzy:"هيجان ×7!", goldenJackpot:"الجائزة الذهبية!",
+  noteBought:"{g} +{n}", noteUp:"تم شراء الترقية!", noteHat:"قبعة جديدة!", notePerk:"تم فتح الميزة!",
+  notePrestige:"ارتقيت! +{n} كابيبارا ذهبية", noteGift:"تم استلام الهدية اليومية!",
+  resetSave:"حذف الحفظ", resetConfirm:"حذف كل شيء حقا؟ المس مجددا!",
+  privacy:"سياسة الخصوصية", terms:"شروط الخدمة", about:"من نحن", contact:"اتصل بنا", cookies:"سياسة الكوكيز",
+  long:"البركة هادئة والبطيخ ناضج وكابيبارا طموحة جدا مستعدة لتصبح قطبا! لعبة Capybara Tycoon هي لعبة نقر خاملة مجانية يمكنك لعبها على الإنترنت: المس الكابيبارا لتكسب البطيخ، ثم أنفقه على عشر طبقات من المولدات التلقائية — أصدقاء الكابيبارا وبساتين الخيزران والينابيع الساخنة ومزارع البطيخ والمقاهي ومنتجعات الاستجمام ومدينة كابيبارا كاملة وتمثال ذهبي وبساتين اليوسفي وأخيرا جزيرة فردوس. اصطد الكابيبارا الذهبية عندما تطفو بجوارك من أجل هيجان أو جائزة بطيخ، وافتح قبعات لطيفة، وأكمل 30 إنجازا واستلم هدية يومية كل يوم. وعندما يتباطأ النمو، ارتقِ: أعد تعيين إمبراطوريتك مقابل كابيبارا ذهبية تعزز كل بطيخة تكسبها بصفة دائمة، وأنفقها على مزايا دائمة قوية. والأفضل من كل ذلك أن إمبراطوريتك تواصل كسب البطيخ أثناء غيابك — عد لتجد صندوق ترحيب. بدون تحميل وبدون حساب، فقط اضغط العب.",
+  how:"طريقة اللعب: المس أو انقر الكابيبارا الكبيرة لتكسب البطيخ. اشترِ المولدات في تبويب البناء — فهي تكسب البطيخ كل ثانية حتى أثناء غيابك. استخدم مبدل ×1 / ×10 / ×100 للشراء بالجملة، وتحقق من تبويب الترقيات لقوة اللمس ومضاعفات المولدات. تنجرف الكابيبارا الذهبية عبر البركة من حين لآخر: المس واحدة من أجل هيجان ×7 أو بطيخ فوري. اكسب الجواهر من الإنجازات والهدايا اليومية، ثم أنفقها على القبعات في تبويب الأزياء. وفي تبويب القطب يمكنك الارتقاء من أجل الكابيبارا الذهبية وشراء المزايا الدائمة وعرض الإنجازات والإحصائيات واستلام هديتك اليومية.",
+  detailsTitle:"عن Capybara Tycoon",
+  details:"لعبة Capybara Tycoon هي لعبة خاملة تراكمية مجانية مصممة لجلسات طويلة ومُرضية: تنمو الأرقام من بطيخات مفردة إلى التريليونات مع توسع إمبراطوريتك عبر عشر طبقات من المولدات، لكل منها رسومها الخاصة ومضاعفات المراحل وأسعار الشراء بالجملة. شجرة ترقيات عميقة تعزز لمساتك وكل مولد، وثلاثون إنجازا تكافئ كل أسلوب لعب بالجواهر، وست قبعات قابلة للفتح تلبس كابيباراك من القبعة الرياضية إلى تاج الألماس. نظام الارتقاء يتيح لك إعادة التعيين مقابل كابيبارا ذهبية — مضاعف أرباح دائم ومتجر مزايا فيه ترقيات أرباح الغياب ولمسة أقوى وكابيبارا ذهبية أكثر تكرارا والمزيد. أرباح الغياب تعني أن إمبراطوريتك لا تنام أبدا: غادر لساعات وعد إلى مكافأة ترحيب. الهدايا اليومية بمكافآت السلسلة وأحداث الكابيبارا الذهبية وبركة النهار والغروب والليل تجعل كل زيارة جديدة. تقدمك محفوظ في متصفحك. بدون تحميل وبدون تسجيل — العب مجانا على الهاتف والحاسوب."
+},
+fr: {
+  tapStart:"Touchez pour commencer", tapHint:"Touchez le capybara !", play:"Jouer", dailyGift:"Cadeau du jour",
+  startTitle:"Bâtissez un empire de capybaras !",
+  startText:"Touchez le capybara pour gagner des melons, puis automatisez votre empire avec des amis, des bambouseraies, des sources chaudes et des cafés. Attrapez les capybaras dorés, passez en prestige pour des bonus permanents — votre empire continue de gagner même pendant votre absence !",
+  welcomeTitle:"Bon retour !", claimPlay:"Récupérer et jouer", claim:"Récupérer", close:"Fermer",
+  giftTitle:"🎁 Cadeau du jour", tabBuild:"Construire", tabUp:"Améliorations", tabStyle:"Style", tabTycoon:"Tycoon",
+  perSec:"/s", buy:"Acheter", each:"chacun", owned:"possédés",
+  gens:{friend:"Ami Capybara",bamboo:"Bambouseraie",spring:"Source Chaude",farm:"Ferme de Melons",cafe:"Café Capybara",spa:"Station Thermale",city:"Ville Capybara",statue:"Statue Dorée",tangerine:"Verger de Mandarines",island:"Île Paradisiaque"},
+  genDesc:{friend:"Un ami fidèle qui récolte des melons pour vous.",bamboo:"Un bambou ombragé qui attire les cueilleurs.",spring:"Les capybaras se baignent, les touristes paient en melons.",farm:"Des rangées de melons doux et lourds.",cafe:"Des smoothies au melon toute la journée.",spa:"Baignade cinq étoiles pour capybaras riches.",city:"Une ville entière au service de votre empire.",statue:"Les visiteurs déposent des melons à ses pieds.",tangerine:"Fruit doré, profits dorés.",island:"Votre propre île paradis du melon."},
+  upTap:"Pattes Plus Fortes", upTapD:"Puissance de touche ×2",
+  upGen:"Maîtrise {g}", upGenD:"Production {g} ×2",
+  upGlob:"Charme du Melon Doré", upGlobD:"Toute la production +25 %",
+  upNeed:"Posséder {n} {g}", upNone:"Aucune amélioration disponible pour le moment — continuez à grandir !",
+  hats:{none:"Sans chapeau",cap:"Casquette",flowers:"Couronne de Fleurs",bamboo:"Chapeau de Bambou",tophat:"Haut-de-Forme",crown:"Couronne Royale",tiara:"Diadème de Diamant"},
+  hatWear:"Toucher pour porter", hatWearing:"Porté", hatFree:"Gratuit",
+  prestige:"Prestige", prestigeD:"Réinitialisez melons, générateurs et améliorations pour gagner des Capybaras Dorés. Chacun augmente définitivement tous vos gains de +2 %.",
+  goldenHave:"Capybaras Dorés", goldenBonus:"Bonus permanent", prestigeGain:"Prestige maintenant pour",
+  prestigeBtn:"Prestige !", prestigeConfirm:"Tout réinitialiser ? Touchez encore !", prestigeNeed:"Gagnez {n} melons cette partie pour le prestige.",
+  perks:"Avantages Permanents",
+  perk:{welcome:["Accueil Chaleureux","Commencez chaque partie avec 500 melons"],offline:["Longue Sieste","Plafond hors ligne 2 h → 6 h"],touch:["Touche Dorée","Puissance de touche +50 %"],lucky:["Mare Chanceuse","Capybaras dorés deux fois plus fréquents"],gift2:["Jours Généreux","Cadeaux quotidiens ×2"],aura:["Aura de Tycoon","Toute la production +25 %"],sleep:["Sommeil Profond","Gains hors ligne à 100 %"]},
+  perkOwned:"Possédé",
+  achievements:"Succès", achGot:"Succès débloqué !",
+  ach:{tap10:["Premiers Touches","Touchez 10 fois"],tap100:["Pattes Chaudes","Touchez 100 fois"],tap1k:["Fou de Touches","Touchez 1 000 fois"],tap10k:["Machine à Toucher","Touchez 10 000 fois"],tap50k:["Pattes Légendaires","Touchez 50 000 fois"],
+  mel1k:["Début Melon","Gagnez 1K melons au total"],mel100k:["Marchand de Melons","Gagnez 100K melons au total"],mel10m:["Millionnaire du Melon","Gagnez 10M melons au total"],mel1b:["Milliardaire du Melon","Gagnez 1B melons au total"],mel100b:["Magnat du Melon","Gagnez 100B melons au total"],mel10t:["Empereur du Melon","Gagnez 10T melons au total"],
+  mps10:["C'est Parti","Atteignez 10 melons/s"],mps1k:["Mare Active","Atteignez 1K melons/s"],mps100k:["Rivière de Melons","Atteignez 100K melons/s"],mps10m:["Tsunami de Melons","Atteignez 10M melons/s"],
+  gen10:["Petite Équipe","Possédez 10 générateurs"],gen50:["Empire Grandissant","Possédez 50 générateurs"],gen150:["Royaume Capybara","Possédez 150 générateurs"],gen300:["Civilisation Capybara","Possédez 300 générateurs"],
+  pres1:["Renaître en Or","Prestige une fois"],pres5:["Tycoon Éternel","Prestige 5 fois"],
+  gold1:["Touche Dorée","Attrapez un capybara doré"],gold10:["Chasseur d'Or","Attrapez 10 capybaras dorés"],gold50:["Mare de Midas","Attrapez 50 capybaras dorés"],
+  hat3:["Fan de Mode","Possédez 3 chapeaux"],hat6:["Icône de Style","Possédez les 6 chapeaux"],
+  streak3:["Visiteur Régulier","Série de cadeaux de 3 jours"],streak7:["Tycoon Fidèle","Série de cadeaux de 7 jours"],
+  up5:["Améliorateur","Achetez 5 améliorations"],up20:["Ingénieur Expert","Achetez 20 améliorations"]},
+  stats:"Statistiques", stMelons:"Melons", stRate:"Production", stTap:"Par touche", stTotal:"Melons à vie",
+  stRun:"Cette partie", stTaps:"Touches", stGens:"Générateurs", stGolden:"Capybaras dorés", stPrestiges:"Prestiges",
+  stAch:"Succès", stStreak:"Série de cadeaux", stDays:"jours",
+  giftReady:"Votre cadeau du jour est prêt !", giftClaimed:"Revenez demain pour le prochain cadeau.",
+  giftStreak:"Série : {n} jour(s)", giftDay:"Jour {n}",
+  welcomeAway:"Pendant votre absence de {t}, votre empire a continué de travailler !",
+  doubleGems:"Doubler pour {n} 💎", frenzy:"FRÉNÉSIE ×7 !", goldenJackpot:"Jackpot doré !",
+  noteBought:"{g} +{n}", noteUp:"Amélioration achetée !", noteHat:"Nouveau chapeau !", notePerk:"Avantage débloqué !",
+  notePrestige:"Prestige ! +{n} Capybaras Dorés", noteGift:"Cadeau du jour récupéré !",
+  resetSave:"Effacer la sauvegarde", resetConfirm:"Tout effacer ? Touchez encore !",
+  privacy:"Politique de Confidentialité", terms:"Conditions d'Utilisation", about:"À Propos", contact:"Contact", cookies:"Politique des Cookies",
+  long:"La mare est calme, les melons sont mûrs et un capybara très ambitieux est prêt à devenir tycoon ! Capybara Tycoon est un jeu idle clicker gratuit à jouer en ligne : touchez le capybara pour gagner des melons, puis dépensez-les dans dix niveaux de générateurs automatiques — amis capybaras, bambouseraies, sources chaudes, fermes de melons, cafés, stations thermales, une ville capybara entière, une statue dorée, des vergers de mandarines et enfin une île paradisiaque. Attrapez le capybara doré quand il passe pour une frénésie ou un jackpot de melons, débloquez de jolis chapeaux, complétez 30 succès et récupérez un cadeau chaque jour. Quand la croissance ralentit, passez en prestige : réinitialisez votre empire contre des Capybaras Dorés qui augmentent définitivement chaque melon gagné, et dépensez-les en avantages permanents puissants. Mieux encore, votre empire continue de gagner des melons pendant votre absence — revenez vers un coffre de bienvenue. Sans téléchargement, sans compte, appuyez simplement sur Jouer.",
+  how:"Comment jouer : touchez ou cliquez le grand capybara pour gagner des melons. Achetez des générateurs dans l'onglet Construire — ils gagnent des melons chaque seconde, même hors ligne. Utilisez le sélecteur ×1 / ×10 / ×100 pour acheter en gros, et consultez l'onglet Améliorations pour la puissance de touche et les doubleurs. Des capybaras dorés dérivent parfois sur la mare : touchez-en un pour une frénésie ×7 ou des melons instantanés. Gagnez des gemmes grâce aux succès et aux cadeaux quotidiens, puis dépensez-les en chapeaux dans l'onglet Style. Dans l'onglet Tycoon, passez en prestige pour des Capybaras Dorés, achetez des avantages permanents, voyez vos succès et statistiques, et récupérez votre cadeau du jour.",
+  detailsTitle:"À propos de Capybara Tycoon",
+  details:"Capybara Tycoon est un jeu idle incrémental gratuit conçu pour de longues sessions satisfaisantes : les nombres passent de quelques melons à des billions à mesure que votre empire s'étend sur dix niveaux de générateurs, chacun avec ses propres illustrations, ses doubleurs de paliers et ses prix d'achat en gros. Un arbre d'améliorations profond renforce vos touches et chaque générateur, trente succès récompensent tous les styles de jeu avec des gemmes, et six chapeaux débloquables habillent votre capybara de la casquette au diadème de diamant. Le système de prestige vous permet de réinitialiser pour des Capybaras Dorés — un multiplicateur de gains permanent plus une boutique d'avantages avec gains hors ligne améliorés, touche plus forte, capybaras dorés plus fréquents et plus encore. Les gains hors ligne signifient que votre empire ne dort jamais : partez des heures et revenez vers une récompense de bienvenue. Cadeaux quotidiens avec bonus de série, événements de capybara doré et mare jour–coucher de soleil–nuit gardent chaque visite fraîche. Votre progression est sauvegardée dans votre navigateur. Sans téléchargement, sans inscription — jouez gratuitement sur mobile et ordinateur."
+}
+};
+
+/* ================= State ================= */
+const SAVE_KEY = "capybara-tycoon-save-v1";
+let S = null;
+function freshState() {
+  return { melons: 0, totalRun: 0, totalAll: 0, taps: 0, gems: 0,
+    gens: GENS.map(() => 0), upgrades: {}, perks: {}, hats: {}, hat: null,
+    golden: 0, goldenTotal: 0, prestiges: 0, ach: {}, goldenCaught: 0, upBought: 0,
+    lastSeen: Date.now(), lastGiftDay: "", streak: 0, bestStreak: 0,
+    lang: "en", sound: true, startedAt: Date.now() };
+}
+function load() {
+  S = freshState();
+  try {
+    const s = JSON.parse(localStorage.getItem(SAVE_KEY) || "null");
+    if (s) { const d = freshState(); S = Object.assign(d, s);
+      if (!Array.isArray(S.gens) || S.gens.length !== GENS.length) S.gens = GENS.map((_, i) => (s.gens && s.gens[i]) || 0); }
+  } catch (e) {}
+}
+function persist() { S.lastSeen = Date.now(); try { localStorage.setItem(SAVE_KEY, JSON.stringify(S)); } catch (e) {} }
+let lang = "fr";
+const T = () => I18N[lang];
+const tpl = (s, o) => s.replace(/\{(\w+)\}/g, (_, k) => o[k] !== undefined ? o[k] : "{" + k + "}");
+
+/* ================= Derived economy ================= */
+let frenzyUntil = 0;
+const frenzyMult = () => Date.now() < frenzyUntil ? 7 : 1;
+const prestigeMult = () => 1 + 0.02 * S.goldenTotal;
+function genMult(i) {
+  let m = 1;
+  for (let k = 0; k < 3; k++) if (S.upgrades["gen" + i + "_" + k]) m *= 2;
+  return m;
+}
+function globalMult() {
+  let m = 1;
+  for (let i = 0; i < 3; i++) if (S.upgrades["glob" + i]) m *= 1.25;
+  if (S.perks.aura) m *= 1.25;
+  return m;
+}
+function baseMps() {
+  let s = 0;
+  GENS.forEach((g, i) => { s += g.rate * S.gens[i] * genMult(i); });
+  return s * globalMult() * prestigeMult();
+}
+const mps = () => baseMps() * frenzyMult();
+function tapValue() {
+  let v = 1;
+  for (let i = 0; i < 6; i++) if (S.upgrades["tap" + i]) v *= 2;
+  if (S.perks.touch) v *= 1.5;
+  return v * prestigeMult() * frenzyMult();
+}
+const genTotal = () => S.gens.reduce((a, b) => a + b, 0);
+function snapshot() {
+  return { taps: S.taps, totalAll: S.totalAll, mps: baseMps(), genTotal: genTotal(),
+    prestiges: S.prestiges, goldenCaught: S.goldenCaught,
+    hatsOwned: Object.keys(S.hats).length, bestStreak: S.bestStreak, upBought: S.upBought };
+}
+function earn(n) { S.melons += n; S.totalRun += n; S.totalAll += n; }
+
+/* ================= Audio ================= */
+const sounds = {};
+["tap","click","buy","upgrade","achievement","golden","frenzy","prestige","gift","win"].forEach(n => {
+  const a = new Audio(AUD + n + ".mp3"); a.preload = "auto"; sounds[n] = a;
+});
+const music = new Audio(AUD + "music.mp3"); music.loop = true; music.volume = 0.45; music.preload = "auto";
+function sfx(n) { if (!S.sound) return; const a = sounds[n]; if (!a) return;
+  try { a.currentTime = 0; a.play().catch(() => {}); } catch (e) {} }
+function musicSync() { if (S.sound && started) music.play().catch(() => {}); else music.pause(); }
+
+/* ================= UI helpers ================= */
+let tab = "build", buyQty = 1, started = false;
+function note(msg) { $("hudNote").textContent = msg; }
+let celTimer = null;
+function celebrate(img, title, text) {
+  $("celImg").src = IMG + img; $("celTitle").textContent = title; $("celText").textContent = text;
+  const c = $("celebrate"); c.style.display = "flex";
+  confettiBurst(16);
+  clearTimeout(celTimer); celTimer = setTimeout(() => { c.style.display = "none"; }, 2400);
+}
+function confettiBurst(n) {
+  const scene = $("scene"), imgs = ["heart.png", "star.png", "melon-slice.png", "tangerine.png"];
+  for (let i = 0; i < n; i++) {
+    const im = document.createElement("img");
+    im.src = IMG + imgs[i % imgs.length]; im.className = "burst-img"; im.alt = "";
+    const x = 15 + Math.random() * 70, y = 30 + Math.random() * 30;
+    im.style.left = x + "%"; im.style.top = y + "%";
+    scene.appendChild(im);
+    const dx = (Math.random() - 0.5) * 220, dy = 120 + Math.random() * 180, rot = (Math.random() - 0.5) * 540;
+    im.animate([
+      { transform: "translate(-50%,-50%) rotate(0deg) scale(1)", opacity: 1 },
+      { transform: `translate(calc(-50% + ${dx}px), calc(-50% + ${dy}px)) rotate(${rot}deg) scale(.6)`, opacity: 0 }
+    ], { duration: 1300 + Math.random() * 700, easing: "cubic-bezier(.2,.8,.4,1)" }).onfinish = () => im.remove();
+  }
+}
+function updateHud() {
+  $("melonN").textContent = fmt(S.melons);
+  $("hudRate").textContent = fmt(mps()) + T().perSec;
+  $("gemN").textContent = fmt(S.gems);
+  $("tapHint").style.display = S.taps < 5 ? "" : "none";
+  const left = frenzyUntil - Date.now();
+  $("frenzyBar").style.display = left > 0 ? "block" : "none";
+  if (left > 0) $("frenzyFill").style.width = (left / 300) + "%";
+  $("giftDot").style.display = giftAvailable() ? "block" : "none";
+  $("upDot").style.display = UPGRADES.some(u => upgradeAvailable(u) && S.melons >= u.cost) ? "block" : "none";
+}
+function updateHat() {
+  const h = $("hatImg");
+  if (S.hat) { h.src = IMG + "hat-" + S.hat + ".png"; h.className = "hat-" + S.hat; h.style.display = ""; }
+  else h.style.display = "none";
+}
+function sceneBg() {
+  const h = new Date().getHours();
+  $("sceneBg").src = IMG + (h >= 7 && h < 17 ? "bg-day.webp" : h >= 17 && h < 20 ? "bg-sunset.webp" : "bg-night.webp");
+}
+
+/* ================= Achievements ================= */
+function checkAchievements() {
+  const snap = snapshot();
+  ACHS.forEach(a => {
+    if (!S.ach[a.id] && achEarned(a, snap)) {
+      S.ach[a.id] = 1; S.gems += a.gems; sfx("achievement");
+      celebrate("star.png", T().achGot, T().ach[a.id][0] + "  +" + a.gems + " 💎");
+      persist();
+    }
+  });
+}
+
+/* ================= Daily gift ================= */
+const dayKey = d => { d = d || new Date(); return d.getFullYear() + "-" + (d.getMonth() + 1) + "-" + d.getDate(); };
+function giftAvailable() { return S.lastGiftDay !== dayKey(); }
+function giftDayIdx() { return (Math.max(1, S.streak + (giftAvailable() ? 1 : 0)) - 1) % 7; }
+function claimGift() {
+  if (!giftAvailable()) return;
+  const yesterday = dayKey(new Date(Date.now() - 864e5));
+  S.streak = S.lastGiftDay === yesterday ? S.streak + 1 : 1;
+  S.bestStreak = Math.max(S.bestStreak, S.streak);
+  const r = giftReward((S.streak - 1) % 7, baseMps(), tapValue() / frenzyMult(), !!S.perks.gift2);
+  earn(r.melons); S.gems += r.gems; S.lastGiftDay = dayKey();
+  sfx("gift"); note(T().noteGift);
+  celebrate("chest.png", T().giftTitle, "+" + fmt(r.melons) + " 🍉" + (r.gems ? "  +" + r.gems + " 💎" : ""));
+  persist(); checkAchievements(); renderPanel(); updateHud();
+}
+function openGift() {
+  const t = T(), idx = giftDayIdx();
+  $("giftText").textContent = giftAvailable() ? t.giftReady : t.giftClaimed;
+  $("giftGrid").innerHTML = GIFT_TABLE.map((g, i) => {
+    const r = giftReward(i, baseMps(), tapValue() / frenzyMult(), !!S.perks.gift2);
+    const cls = i === idx && giftAvailable() ? "today" : (i < idx || (!giftAvailable() && i === idx) ? "done" : "");
+    return `<div class="day ${cls}">${tpl(t.giftDay, { n: i + 1 })}<img src="${IMG}${i === 6 ? "chest.png" : "melon.png"}" alt="">${fmt(r.melons)}${r.gems ? "<br>+" + r.gems + " 💎" : ""}</div>`;
+  }).join("");
+  const r = giftReward(idx, baseMps(), tapValue() / frenzyMult(), !!S.perks.gift2);
+  $("giftReward").textContent = tpl(t.giftStreak, { n: S.streak }) + " · +" + fmt(r.melons) + " 🍉" + (r.gems ? " +" + r.gems + " 💎" : "");
+  $("giftClaimBtn").disabled = !giftAvailable();
+  $("giftOverlay").classList.remove("hidden");
+}
+
+/* ================= Panels ================= */
+function upgradeAvailable(u) {
+  if (S.upgrades[u.id]) return false;
+  if (u.kind === "gen") return S.gens[u.gen] >= u.need;
+  if (u.kind === "tap") { const i = +u.id.slice(3); return i === 0 || !!S.upgrades["tap" + (i - 1)]; }
+  const i = +u.id.slice(4); return i === 0 || !!S.upgrades["glob" + (i - 1)];
+}
+function upgradeName(u) {
+  const t = T();
+  if (u.kind === "tap") return [t.upTap, t.upTapD, "melon-slice.png"];
+  if (u.kind === "global") return [t.upGlob, t.upGlobD, "capybara-golden.png"];
+  const g = t.gens[GENS[u.gen].id];
+  return [tpl(t.upGen, { g }), tpl(t.upGenD, { g }) + " · " + tpl(t.upNeed, { n: u.need, g }), GEN_IMG[GENS[u.gen].id] + ".png"];
+}
+function renderPanel() {
+  const t = T(), p = $("panel");
+  document.querySelectorAll("#tabs button").forEach(b => b.classList.toggle("sel", b.dataset.tab === tab));
+  if (tab === "build") {
+    let html = `<div class="buy-row"><span>${t.buy}</span>` +
+      [1, 10, 100].map(q => `<button data-q="${q}" class="${buyQty === q ? "sel" : ""}">×${q}</button>`).join("") + "</div>";
+    GENS.forEach((g, i) => {
+      const cost = bulkCost(g.base, S.gens[i], buyQty);
+      const locked = S.gens[i] === 0 && i > 0 && S.totalAll < g.base * 0.35;
+      html += `<button class="item ${S.melons < cost ? "cant" : ""}" data-gen="${i}">
+        <img src="${IMG}${GEN_IMG[g.id]}.png" alt="">
+        <span class="info"><span class="name">${locked ? "???" : t.gens[g.id]} <span class="own">${S.gens[i] || ""}</span></span>
+        <span class="sub">${locked ? "???" : t.genDesc[g.id]}<br>${fmt(g.rate * genMult(i) * globalMult() * prestigeMult())}${t.perSec} ${t.each}${S.gens[i] ? " · " + fmt(g.rate * S.gens[i] * genMult(i) * globalMult() * prestigeMult()) + t.perSec : ""}</span></span>
+        <span class="cost"><img src="${IMG}melon.png" alt="">${fmt(cost)}</span></button>`;
+    });
+    p.innerHTML = html;
+    p.querySelectorAll("[data-q]").forEach(b => b.onclick = () => { buyQty = +b.dataset.q; sfx("click"); renderPanel(); });
+    p.querySelectorAll("[data-gen]").forEach(b => b.onclick = () => buyGen(+b.dataset.gen));
+  } else if (tab === "upgrades") {
+    const avail = UPGRADES.filter(upgradeAvailable).sort((a, b) => a.cost - b.cost);
+    let html = `<h3>⬆️ ${t.tabUp}</h3>`;
+    if (!avail.length) html += `<p class="note">${t.upNone}</p>`;
+    avail.forEach(u => {
+      const [name, desc, img] = upgradeName(u);
+      html += `<button class="item ${S.melons < u.cost ? "cant" : ""}" data-up="${u.id}">
+        <img src="${IMG}${img}" alt="">
+        <span class="info"><span class="name">${name}</span><span class="sub">${desc}</span></span>
+        <span class="cost"><img src="${IMG}melon.png" alt="">${fmt(u.cost)}</span></button>`;
+    });
+    p.innerHTML = html;
+    p.querySelectorAll("[data-up]").forEach(b => b.onclick = () => buyUpgrade(b.dataset.up));
+  } else if (tab === "style") {
+    let html = `<h3>🎩 ${t.tabStyle} · 💎 ${fmt(S.gems)}</h3>`;
+    html += `<button class="item ${!S.hat ? "sel-item" : ""}" data-hat="">
+      <img src="${IMG}capybara-baby.png" alt="">
+      <span class="info"><span class="name">${t.hats.none}</span><span class="sub">${!S.hat ? t.hatWearing : t.hatWear}</span></span>
+      <span class="cost">${t.hatFree}</span></button>`;
+    HATS.forEach(h => {
+      const owned = !!S.hats[h.id], wearing = S.hat === h.id;
+      html += `<button class="item ${wearing ? "sel-item" : owned ? "owned-item" : S.gems < h.gems ? "cant" : ""}" data-hat="${h.id}">
+        <img src="${IMG}hat-${h.id}.png" alt="">
+        <span class="info"><span class="name">${t.hats[h.id]}</span><span class="sub">${wearing ? t.hatWearing : t.hatWear}</span></span>
+        <span class="cost">${owned ? "✓" : "💎 " + h.gems}</span></button>`;
+    });
+    p.innerHTML = html;
+    p.querySelectorAll("[data-hat]").forEach(b => b.onclick = () => wearHat(b.dataset.hat || null));
+  } else {
+    const gain = prestigeGain(S.totalRun);
+    let html = `<h3>👑 ${t.prestige}</h3>
+      <div class="prestige-hero"><img src="${IMG}capybara-golden.png" alt="">
+      <span class="info"><span class="name" style="font-weight:800">${t.goldenHave}: ${fmt(S.golden)}</span>
+      <span class="sub" style="color:#9aa3d0;font-size:12px;display:block">${t.goldenBonus}: +${fmt(S.goldenTotal * 2)}%<br>${t.prestigeD}</span></span></div>`;
+    if (gain > 0) html += `<button class="item" id="prestigeBtn">
+      <img src="${IMG}star.png" alt="">
+      <span class="info"><span class="name">${t.prestigeGain} +${fmt(gain)} ✨</span>
+      <span class="sub">${t.stRun}: ${fmt(S.totalRun)} 🍉</span></span>
+      <span class="cost">${t.prestigeBtn}</span></button>`;
+    else html += `<p class="note">${tpl(t.prestigeNeed, { n: fmt(1e7) })} (${fmt(S.totalRun)} 🍉)</p>`;
+    html += `<h3>✨ ${t.perks}</h3>`;
+    PERKS.forEach(pk => {
+      const owned = !!S.perks[pk.id];
+      html += `<button class="item ${owned ? "owned-item" : S.golden < pk.cost ? "cant" : ""}" data-perk="${pk.id}">
+        <img src="${IMG}capybara-golden.png" alt="">
+        <span class="info"><span class="name">${t.perk[pk.id][0]}</span><span class="sub">${t.perk[pk.id][1]}</span></span>
+        <span class="cost">${owned ? "✓ " + t.perkOwned : "✨ " + pk.cost}</span></button>`;
+    });
+    html += `<h3>🎁 ${t.dailyGift}</h3>
+      <button class="item" id="giftBtn2"><img src="${IMG}chest.png" alt="">
+      <span class="info"><span class="name">${giftAvailable() ? t.giftReady : t.giftClaimed}</span>
+      <span class="sub">${tpl(t.giftStreak, { n: S.streak })}</span></span>
+      <span class="cost">${giftAvailable() ? "🎁" : "✓"}</span></button>`;
+    const got = ACHS.filter(a => S.ach[a.id]).length;
+    html += `<h3>🏆 ${t.achievements} ${got}/${ACHS.length}</h3><div class="ach-grid">`;
+    ACHS.forEach(a => {
+      html += `<div class="ach ${S.ach[a.id] ? "got" : ""}"><img src="${IMG}${S.ach[a.id] ? "star.png" : "heart.png"}" alt="">
+        <span><span class="an">${t.ach[a.id][0]}</span><br><span class="ad">${t.ach[a.id][1]} · +${a.gems} 💎</span></span></div>`;
+    });
+    html += `</div><h3>📊 ${t.stats}</h3><div class="stats-box">${statsHtml()}</div>
+      <div class="btn-row" style="margin-top:10px"><button class="ghost-btn" id="resetBtn">${t.resetSave}</button></div>`;
+    p.innerHTML = html;
+    const pb = $("prestigeBtn");
+    if (pb) pb.onclick = () => {
+      if (!pb.dataset.arm) { pb.dataset.arm = "1"; pb.querySelector(".cost").textContent = t.prestigeConfirm; sfx("click"); return; }
+      doPrestige(gain);
+    };
+    p.querySelectorAll("[data-perk]").forEach(b => b.onclick = () => buyPerk(b.dataset.perk));
+    $("giftBtn2").onclick = () => { sfx("click"); openGift(); };
+    $("resetBtn").onclick = e => {
+      const b = e.currentTarget;
+      if (!b.dataset.arm) { b.dataset.arm = "1"; b.textContent = t.resetConfirm; return; }
+      const keepLang = S.lang, keepSound = S.sound;
+      S = freshState(); S.lang = keepLang; S.sound = keepSound;
+      persist(); updateHat(); renderPanel(); updateHud(); note("");
+    };
+  }
+}
+function statsHtml() {
+  const t = T();
+  const rows = [
+    [t.stMelons, fmt(S.melons) + " 🍉"], [t.stRate, fmt(mps()) + t.perSec],
+    [t.stTap, fmt(tapValue()) + " 🍉"], [t.stTotal, fmt(S.totalAll) + " 🍉"],
+    [t.stRun, fmt(S.totalRun) + " 🍉"], [t.stTaps, fmt(S.taps)],
+    [t.stGens, fmt(genTotal())], [t.stGolden, fmt(S.golden) + " ✨"],
+    [t.stPrestiges, fmt(S.prestiges)],
+    [t.stAch, ACHS.filter(a => S.ach[a.id]).length + "/" + ACHS.length],
+    [t.stStreak, S.streak + " " + t.stDays]
+  ];
+  return rows.map(r => `${r[0]}: <b>${r[1]}</b>`).join("<br>");
+}
+
+/* ================= Actions ================= */
+function buyGen(i) {
+  const g = GENS[i], cost = bulkCost(g.base, S.gens[i], buyQty);
+  if (S.melons < cost) { sfx("click"); return; }
+  S.melons -= cost; S.gens[i] += buyQty;
+  sfx("buy"); note(tpl(T().noteBought, { g: T().gens[g.id], n: buyQty }));
+  persist(); renderPanel(); updateHud(); checkAchievements();
+}
+function buyUpgrade(id) {
+  const u = UPGRADES.find(x => x.id === id);
+  if (!u || S.upgrades[id] || S.melons < u.cost) { sfx("click"); return; }
+  S.melons -= u.cost; S.upgrades[id] = 1; S.upBought++;
+  sfx("upgrade"); note(T().noteUp); confettiBurst(8);
+  persist(); renderPanel(); updateHud(); checkAchievements();
+}
+function wearHat(id) {
+  if (id && !S.hats[id]) {
+    const h = HATS.find(x => x.id === id);
+    if (S.gems < h.gems) { sfx("click"); return; }
+    S.gems -= h.gems; S.hats[id] = 1; note(T().noteHat); confettiBurst(12);
+  }
+  S.hat = id; sfx("buy"); updateHat();
+  persist(); renderPanel(); updateHud(); checkAchievements();
+}
+function buyPerk(id) {
+  const pk = PERKS.find(x => x.id === id);
+  if (!pk || S.perks[id] || S.golden < pk.cost) { sfx("click"); return; }
+  S.golden -= pk.cost; S.perks[id] = 1;
+  sfx("upgrade"); note(T().notePerk); confettiBurst(12);
+  persist(); renderPanel(); updateHud();
+}
+function doPrestige(gain) {
+  S.golden += gain; S.goldenTotal += gain; S.prestiges++;
+  S.melons = S.perks.welcome ? 500 : 0;
+  S.totalRun = 0; S.gens = GENS.map(() => 0); S.upgrades = {};
+  frenzyUntil = 0;
+  sfx("prestige");
+  celebrate("capybara-golden.png", T().prestige, tpl(T().notePrestige, { n: fmt(gain) }));
+  persist(); renderPanel(); updateHud(); checkAchievements();
+}
+
+/* Tap the capybara */
+let lastTapSfx = 0;
+function tapCapy(clientX, clientY) {
+  if (!started) return;
+  const v = tapValue(); earn(v); S.taps++;
+  const wrap = $("capyWrap");
+  wrap.classList.remove("squash"); void wrap.offsetWidth; wrap.classList.add("squash");
+  const scene = $("scene"), r = scene.getBoundingClientRect();
+  const x = clientX !== undefined ? clientX - r.left : r.width / 2;
+  const y = clientY !== undefined ? clientY - r.top : r.height * 0.45;
+  const num = document.createElement("div");
+  num.className = "float-num"; num.textContent = "+" + fmt(v);
+  num.style.left = x + "px"; num.style.top = y + "px";
+  scene.appendChild(num);
+  num.animate([
+    { transform: "translate(-50%,-50%) scale(1)", opacity: 1 },
+    { transform: `translate(-50%,-190%) scale(1.15)`, opacity: 0 }
+  ], { duration: 850, easing: "ease-out" }).onfinish = () => num.remove();
+  for (let i = 0; i < 3; i++) {
+    const im = document.createElement("img");
+    im.src = IMG + ["heart.png", "melon-slice.png", "star.png"][i];
+    im.className = "burst-img"; im.alt = "";
+    im.style.left = x + "px"; im.style.top = y + "px"; im.style.width = "26px"; im.style.height = "26px";
+    scene.appendChild(im);
+    const dx = (Math.random() - 0.5) * 150, dy = -60 - Math.random() * 110;
+    im.animate([
+      { transform: "translate(-50%,-50%) scale(.6)", opacity: 1 },
+      { transform: `translate(calc(-50% + ${dx}px), calc(-50% + ${dy}px)) scale(1.05) rotate(${(Math.random() - .5) * 160}deg)`, opacity: 0 }
+    ], { duration: 750 + Math.random() * 300, easing: "ease-out" }).onfinish = () => im.remove();
+  }
+  if (Date.now() - lastTapSfx > 90) { sfx("tap"); lastTapSfx = Date.now(); }
+  updateHud();
+  if (S.taps % 10 === 0) checkAchievements();
+}
+
+/* Golden capybara events */
+let goldenTimer = null;
+function scheduleGolden() {
+  clearTimeout(goldenTimer);
+  const base = S.perks.lucky ? 45000 : 90000, spread = S.perks.lucky ? 75000 : 150000;
+  goldenTimer = setTimeout(spawnGolden, base + Math.random() * spread);
+}
+function spawnGolden() {
+  if (!started || document.hidden) { scheduleGolden(); return; }
+  const g = $("goldenCapy"), scene = $("scene");
+  const fromLeft = Math.random() < 0.5;
+  const y = 12 + Math.random() * 45;
+  g.style.display = "block"; g.style.top = y + "%";
+  g.style.left = fromLeft ? "-100px" : "calc(100% + 8px)";
+  sfx("golden");
+  const anim = g.animate([
+    { left: fromLeft ? "-100px" : "calc(100% + 8px)", transform: "translateY(0)" },
+    { left: "45%", transform: "translateY(-14px)", offset: 0.5 },
+    { left: fromLeft ? "calc(100% + 8px)" : "-100px", transform: "translateY(0)" }
+  ], { duration: 12000, easing: "linear" });
+  g.dataset.live = "1";
+  anim.onfinish = () => { g.style.display = "none"; g.dataset.live = ""; scheduleGolden(); };
+  g._anim = anim;
+}
+function catchGolden() {
+  const g = $("goldenCapy");
+  if (!g.dataset.live) return;
+  g.dataset.live = ""; if (g._anim) g._anim.cancel();
+  g.style.display = "none";
+  S.goldenCaught++;
+  if (Math.random() < 0.5) {
+    frenzyUntil = Date.now() + 30000; sfx("frenzy");
+    celebrate("capybara-golden.png", T().frenzy, "×7 · 30s");
+  } else {
+    const reward = goldenInstant(baseMps(), tapValue() / frenzyMult());
+    earn(reward); sfx("win");
+    celebrate("capybara-golden.png", T().goldenJackpot, "+" + fmt(reward) + " 🍉");
+  }
+  persist(); updateHud(); checkAchievements(); scheduleGolden();
+}
+
+/* ================= Language ================= */
+function setLang(l) {
+  lang = l; S.lang = l;
+  document.documentElement.lang = l;
+  document.documentElement.dir = l === "ar" ? "rtl" : "ltr";
+  document.querySelectorAll("[data-i18n]").forEach(el => {
+    const v = T()[el.dataset.i18n]; if (v) el.textContent = v;
+  });
+  document.querySelectorAll(".legal-link").forEach(a => {
+    a.href = "../../../" + (l === "en" ? "" : l + "/") + a.dataset.page + ".html";
+  });
+  $("backBtn").href = "../../../" + (l === "en" ? "" : l + "/");
+  $("langBtn").textContent = l === "ar" ? "ع" : l.toUpperCase();
+  renderPanel(); updateHud(); renderStartStats();
+}
+function renderStartStats() {
+  $("startStats").innerHTML = statsHtml();
+}
+
+/* ================= Boot ================= */
+load();
+lang = "fr";
+sceneBg(); updateHat();
+$("soundBtn").textContent = S.sound ? "🔊" : "🔇";
+
+/* Offline earnings (computed before lastSeen is refreshed) */
+const offlineCapH = S.perks.offline ? 6 : 2;
+const offlineRate = S.perks.sleep ? 1 : 0.5;
+const awaySec = (Date.now() - (S.lastSeen || Date.now())) / 1000;
+const offlineReward = offlineGain(baseMps(), awaySec, offlineCapH, offlineRate);
+let pendingOffline = (awaySec > 120 && offlineReward > 0) ? offlineReward : 0;
+
+setLang(lang);
+updateHud();
+
+/* Splash 1.85s, skippable */
+let splashGone = false;
+function hideSplash() {
+  if (splashGone) return; splashGone = true;
+  $("splash").classList.add("gone");
+  setTimeout(() => $("splash").remove(), 500);
+  if (pendingOffline > 0) {
+    const t = T();
+    const hrs = Math.floor(Math.min(awaySec, offlineCapH * 3600) / 3600);
+    const mins = Math.floor((Math.min(awaySec, offlineCapH * 3600) % 3600) / 60);
+    $("welcomeText").textContent = tpl(t.welcomeAway, { t: (hrs ? hrs + "h " : "") + mins + "m" });
+    $("welcomeReward").textContent = "+" + fmt(pendingOffline) + " 🍉";
+    const dbl = $("welcomeDoubleBtn");
+    dbl.textContent = tpl(t.doubleGems, { n: 3 });
+    dbl.disabled = S.gems < 3;
+    $("welcomeOverlay").classList.remove("hidden");
+    $("startOverlay").classList.add("hidden");
+  }
+}
+setTimeout(hideSplash, 1850);
+$("splash").addEventListener("click", hideSplash);
+
+function requestFs() {
+  const st = $("stage");
+  try { if (!document.fullscreenElement && st.requestFullscreen) st.requestFullscreen().catch(() => {}); } catch (e) {}
+}
+function beginPlay() {
+  started = true;
+  $("startOverlay").classList.add("hidden");
+  $("welcomeOverlay").classList.add("hidden");
+  requestFs(); musicSync(); scheduleGolden();
+  checkAchievements();
+}
+$("playBtn").onclick = () => { sfx("click"); beginPlay(); };
+$("welcomeClaimBtn").onclick = () => {
+  if (pendingOffline > 0) { earn(pendingOffline); pendingOffline = 0; }
+  sfx("gift"); confettiBurst(14); persist(); updateHud(); beginPlay();
+};
+$("welcomeDoubleBtn").onclick = () => {
+  if (pendingOffline > 0 && S.gems >= 3) { S.gems -= 3; earn(pendingOffline * 2); pendingOffline = 0; }
+  sfx("gift"); confettiBurst(20); persist(); updateHud(); beginPlay();
+};
+$("startGiftBtn").onclick = () => { sfx("click"); openGift(); };
+$("giftClaimBtn").onclick = () => { claimGift(); openGift(); };
+$("giftCloseBtn").onclick = () => { sfx("click"); $("giftOverlay").classList.add("hidden"); };
+$("capyWrap").addEventListener("pointerdown", e => { e.preventDefault(); tapCapy(e.clientX, e.clientY); });
+$("goldenCapy").addEventListener("pointerdown", e => { e.stopPropagation(); catchGolden(); });
+document.querySelectorAll("#tabs button").forEach(b => b.onclick = () => { tab = b.dataset.tab; sfx("click"); renderPanel(); });
+$("langBtn").onclick = () => {
+  const order = ["en", "ar", "fr"];
+  setLang(order[(order.indexOf(lang) + 1) % 3]); sfx("click"); persist();
+};
+$("soundBtn").onclick = () => {
+  S.sound = !S.sound;
+  $("soundBtn").textContent = S.sound ? "🔊" : "🔇";
+  musicSync(); persist();
+};
+$("fullBtn").onclick = () => {
+  if (document.fullscreenElement) document.exitFullscreen().catch(() => {});
+  else requestFs();
+};
+$("backBtn").addEventListener("click", e => {
+  persist();
+  if (document.fullscreenElement) {
+    e.preventDefault();
+    const href = $("backBtn").href;
+    document.exitFullscreen().catch(() => {});
+    setTimeout(() => { location.href = href; }, 250);
+  }
+});
+document.addEventListener("keydown", e => {
+  if (e.code === "Space" && started && !$("giftOverlay").offsetParent) { e.preventDefault(); tapCapy(); }
+});
+
+/* Main tick */
+let lastTick = Date.now(), hudTick = 0, panelTick = 0, saveTick = 0, achTick = 0;
+setInterval(() => {
+  const now = Date.now(), dt = Math.min(2, (now - lastTick) / 1000); lastTick = now;
+  if (started && dt > 0) earn(mps() * dt);
+  if (++hudTick >= 3) { hudTick = 0; updateHud(); }
+  if (++panelTick >= 20) { panelTick = 0; if (started && tab === "build") renderPanel(); }
+  if (++achTick >= 50) { achTick = 0; if (started) checkAchievements(); sceneBg(); }
+  if (++saveTick >= 30) { saveTick = 0; persist(); }
+}, 100);
+document.addEventListener("visibilitychange", () => { if (document.hidden) persist(); });
+window.addEventListener("beforeunload", persist);
+</script>
+<script>
+/* GoPlayNova: one-button language cycle navigates to the localized game page. */
+(function(){
+  document.addEventListener('click', function(e){
+    var b = e.target && e.target.closest ? e.target.closest('#langBtn') : null;
+    if (!b) return;
+    e.preventDefault(); e.stopPropagation();
+    var p = location.pathname;
+    var m = p.match(/\/(ar|fr)\/games\/([^\/]+)\//);
+    var cur = m ? m[1] : 'en';
+    var slug = m ? m[2] : (p.match(/\/games\/([^\/]+)\//) || [])[1];
+    if (!slug) return;
+    var order = ['en','ar','fr'];
+    var next = order[(order.indexOf(cur) + 1) % 3];
+    var base = p.replace(/\/(ar|fr)?\/?games\/[^\/]+\/.*/, '/');
+    location.href = base + (next === 'en' ? '' : next + '/') + 'games/' + slug + '/';
+  }, true);
+})();
+</script>
+</body>
+</html>

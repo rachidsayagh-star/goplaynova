@@ -1,0 +1,1438 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+<title>Traffic Racer — Jeu de course automobile gratuit en ligne, sans téléchargement | GoPlayNova</title>
+<meta name="description" content="Jouez à Traffic Racer gratuitement en ligne — un jeu de course sur autoroute rapide. Slalomez dans le trafic, gagnez des bonus de dépassement, déclenchez le nitro et débloquez 6 voitures de sport sur 40 missions, un mode infini et un défi quotidien. Jeu HTML5 gratuit, sans téléchargement ni inscription.">
+<meta name="keywords" content="course automobile, jeu de voiture gratuit, traffic racer, autoroute">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://rachidsayagh-star.github.io/goplaynova/fr/games/traffic-racer/">
+<link rel="alternate" hreflang="en" href="https://rachidsayagh-star.github.io/goplaynova/games/traffic-racer/">
+<link rel="alternate" hreflang="ar" href="https://rachidsayagh-star.github.io/goplaynova/ar/games/traffic-racer/">
+<link rel="alternate" hreflang="fr" href="https://rachidsayagh-star.github.io/goplaynova/fr/games/traffic-racer/">
+<link rel="alternate" hreflang="x-default" href="https://rachidsayagh-star.github.io/goplaynova/games/traffic-racer/">>
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="GoPlayNova">
+<meta property="og:title" content="Traffic Racer — Jeu de course automobile gratuit en ligne, sans téléchargement | GoPlayNova">
+<meta property="og:description" content="Jouez à Traffic Racer gratuitement en ligne — un jeu de course sur autoroute rapide. Slalomez dans le trafic, gagnez des bonus de dépassement, déclenchez le nitro et débloquez 6 voitures de sport sur 40 missions, un mode infini et un défi quotidien. Jeu HTML5 gratuit, sans téléchargement ni inscription.">
+<meta property="og:url" content="https://rachidsayagh-star.github.io/goplaynova/fr/games/traffic-racer/">
+<meta property="og:image" content="https://rachidsayagh-star.github.io/goplaynova/assets/images/traffic-racer/thumbnail.webp">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:locale:alternate" content="ar_AR">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Traffic Racer — Jeu de course automobile gratuit en ligne, sans téléchargement | GoPlayNova">
+<meta name="twitter:description" content="Jouez à Traffic Racer gratuitement en ligne — un jeu de course sur autoroute rapide. Slalomez dans le trafic, gagnez des bonus de dépassement, déclenchez le nitro et débloquez 6 voitures de sport sur 40 missions, un mode infini et un défi quotidien. Jeu HTML5 gratuit, sans téléchargement ni inscription.">
+<meta name="twitter:image" content="https://rachidsayagh-star.github.io/goplaynova/assets/images/traffic-racer/thumbnail.webp">
+<meta name="theme-color" content="#0b1026">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="manifest" href="../../../manifest.json">
+<link rel="apple-touch-icon" href="../../../assets/images/ui/logo.png">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "VideoGame",
+  "name": "Traffic Racer",
+  "url": "https://rachidsayagh-star.github.io/goplaynova/fr/games/traffic-racer/",
+  "image": "https://rachidsayagh-star.github.io/goplaynova/assets/images/traffic-racer/thumbnail.webp",
+  "description": "Jouez à Traffic Racer gratuitement en ligne — un jeu de course sur autoroute rapide. Slalomez dans le trafic, gagnez des bonus de dépassement, déclenchez le nitro et débloquez 6 voitures de sport sur 40 missions, un mode infini et un défi quotidien. Jeu HTML5 gratuit, sans téléchargement ni inscription.",
+  "genre": [
+    "Racing",
+    "Arcade",
+    "Driving"
+  ],
+  "gamePlatform": [
+    "Web browser",
+    "Mobile",
+    "Desktop"
+  ],
+  "applicationCategory": "Game",
+  "operatingSystem": "Any (HTML5)",
+  "inLanguage": [
+    "fr"
+  ],
+  "isAccessibleForFree": true,
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "GoPlayNova"
+  }
+}
+</script>
+<link rel="icon" href="../../../assets/images/ui/favicon.png">
+<script>(function(){try{if(localStorage.getItem('gpn-theme')==='light')document.documentElement.setAttribute('data-theme','light');}catch(e){}})();</script>
+<link rel="stylesheet" href="../../../assets/css/style.css">
+<style>
+  .game-wrap{max-width:1060px;margin:0 auto;padding:10px 16px 16px;display:flex;flex-direction:column;min-height:100dvh}
+  .desc{color:#cfd6ff;line-height:1.7}
+  /* Stage: 9:16 portrait frame. The HUD lives in its own fixed-height safe band
+     at the top of the frame; the play area is laid out strictly below it, and a
+     control action bar sits in its own band at the bottom. */
+  #stage{position:relative;display:flex;flex-direction:column;border-radius:14px;overflow:hidden;background:#0b1026;border:1px solid #2a3565;width:min(97vw,470px,calc((100dvh - 90px)*0.558 + 24px));min-width:min(97vw,280px);margin:0 auto}
+  .hud{flex:0 0 76px;height:76px;display:flex;flex-direction:column;justify-content:center;gap:2px;background:rgba(10,14,38,.98);padding:5px 8px;z-index:4;box-sizing:border-box}
+  .hud-row{display:flex;gap:6px;flex-wrap:nowrap;align-items:center;justify-content:flex-start;overflow:hidden}
+  .hud span{background:#18204a;border:1px solid #2a3565;border-radius:999px;padding:3px 10px;font-size:12.5px;font-weight:700;white-space:nowrap}
+  .hud span.hot{border-color:#ff5d5d;color:#ffb3b3}
+  .hud span.boost{border-color:#8b5cf6;color:#e9d5ff}
+  .hud .icon-btn{display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;flex:0 0 34px;border-radius:50%;background:#18204a;border:1px solid #2a3565;color:#fff;font-size:16px;font-weight:800;cursor:pointer;text-decoration:none;padding:0}
+  .hud .icon-btn:active{transform:scale(.93)}
+  #hudNote{flex:0 0 15px;text-align:center;font-size:11.5px;font-weight:700;color:#ffd94d;line-height:15px;min-height:15px;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+  .board{position:relative;flex:1}
+  #game{display:block;width:100%;aspect-ratio:540/842;touch-action:none}
+  .actionbar{flex:0 0 54px;height:54px;display:flex;gap:6px;align-items:center;justify-content:center;background:rgba(10,14,38,.98);padding:5px 8px;box-sizing:border-box;z-index:4}
+  .actionbar button{flex:1 1 0;min-width:0;overflow:hidden;text-overflow:ellipsis;background:#18204a;color:#fff;border:1px solid #2a3565;border-radius:10px;padding:8px 4px;font-weight:800;cursor:pointer;font-size:13px;white-space:nowrap;touch-action:none;user-select:none;-webkit-user-select:none}
+  .actionbar button:active,.actionbar button.held{background:linear-gradient(90deg,#8b5cf6,#22d3ee);border-color:transparent}
+  .actionbar button:disabled{opacity:.45;cursor:default}
+  #stage:fullscreen{width:100vw;height:100dvh;border-radius:0;border:0;padding-top:env(safe-area-inset-top,0px);padding-left:env(safe-area-inset-left,0px);padding-right:env(safe-area-inset-right,0px);padding-bottom:env(safe-area-inset-bottom,0px);box-sizing:border-box;align-items:center}
+  #stage:fullscreen .hud{width:min(100vw,calc((100dvh - 130px)*0.6413))}
+  #stage:fullscreen .board{width:min(100vw,calc((100dvh - 130px)*0.6413))}
+  #stage:fullscreen .actionbar{width:min(100vw,calc((100dvh - 130px)*0.6413))}
+  .overlay{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;background:rgba(7,10,28,.9);text-align:center;padding:20px;z-index:6;overflow:auto}
+  .overlay.hidden{display:none}
+  .overlay h2{margin:0;color:#ffd94d}
+  .overlay p{margin:0;color:#cfd6ff;max-width:520px;line-height:1.6}
+  .overlay .big-btn{background:linear-gradient(90deg,#8b5cf6,#22d3ee);color:#fff;border:0;border-radius:10px;padding:12px 26px;font-weight:800;cursor:pointer;font-size:16px}
+  .overlay .ghost-btn{background:#18204a;color:#fff;border:1px solid #2a3565;border-radius:10px;padding:11px 20px;font-weight:700;cursor:pointer}
+  .overlay .ghost-btn:disabled{opacity:.45;cursor:default}
+  .btn-row{display:flex;gap:10px;flex-wrap:wrap;justify-content:center}
+  .note{color:#9aa3d0;font-size:13px;line-height:1.6}
+  .hero-car{height:150px;object-fit:contain;filter:drop-shadow(0 8px 16px rgba(0,0,0,.5))}
+  /* Splash screen */
+  #splash{position:absolute;inset:0;z-index:20;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;background:#0b1026;cursor:pointer;overflow:hidden}
+  #splash img.art{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;animation:splashZoom 2.2s ease-out both}
+  #splash .shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(7,10,28,.05) 40%,rgba(7,10,28,.88) 82%)}
+  #splash .splash-in{position:relative;z-index:2;display:flex;flex-direction:column;align-items:center;gap:6px;padding:22px 16px calc(20px + env(safe-area-inset-bottom,0px));animation:splashFade 1.2s ease-out both}
+  #splash h2{margin:0;font-size:30px;color:#fff;text-shadow:0 3px 14px rgba(0,0,0,.65);letter-spacing:.5px}
+  #splash .brand{display:flex;align-items:center;gap:8px;color:#ffd94d;font-weight:800;font-size:15px;text-shadow:0 2px 8px rgba(0,0,0,.6)}
+  #splash .brand img{width:26px;height:26px}
+  #splash .tap{color:#cfd6ff;font-size:13px;font-weight:700;animation:tapPulse 1.1s ease-in-out infinite}
+  #splash.gone{opacity:0;pointer-events:none;transition:opacity .45s ease}
+  @keyframes splashZoom{from{transform:scale(1.12)}to{transform:scale(1)}}
+  @keyframes splashFade{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+  @keyframes tapPulse{0%,100%{opacity:.55}50%{opacity:1}}
+  /* Win celebration */
+  .win-stars{display:flex;gap:8px;justify-content:center;font-size:46px;line-height:1}
+  .win-stars span{display:inline-block;color:#ffd94d;text-shadow:0 3px 10px rgba(255,180,0,.45);animation:starPop .55s cubic-bezier(.2,2.2,.4,1) backwards}
+  .win-stars span.s2{animation-delay:.18s}.win-stars span.s3{animation-delay:.36s}
+  .win-stars span.off{color:#39406e;text-shadow:none}
+  @keyframes starPop{from{transform:scale(0) rotate(-40deg);opacity:0}to{transform:scale(1) rotate(0);opacity:1}}
+  .win-panel{animation:panelIn .45s ease-out both}
+  @keyframes panelIn{from{opacity:0;transform:scale(.92) translateY(10px)}to{opacity:1;transform:none}}
+  /* Mission select */
+  .lvl-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;width:100%;max-width:430px;max-height:44dvh;overflow:auto;padding:2px}
+  .lvl-grid button{background:#18204a;color:#fff;border:1px solid #2a3565;border-radius:10px;padding:6px 2px 5px;font-weight:800;cursor:pointer;font-size:14px;line-height:1.3}
+  .lvl-grid button .goal{display:block;font-size:10px;color:#9aa3d0;font-weight:700}
+  .lvl-grid button .st{display:block;font-size:10px;color:#ffd94d;letter-spacing:1px}
+  .lvl-grid button .st .off{color:#39406e}
+  .lvl-grid button:disabled{opacity:.45;cursor:default}
+  .lvl-grid button.cur{border-color:#ffd94d}
+  /* Garage */
+  .car-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;width:100%;max-width:450px}
+  .car-card{background:#101736;border:1px solid #2a3565;border-radius:12px;padding:8px 4px 7px;cursor:pointer;color:#cfd6ff;display:flex;flex-direction:column;align-items:center;gap:2px}
+  .car-card img{height:74px;object-fit:contain}
+  .car-card .nm{font-weight:800;font-size:12.5px;color:#fff}
+  .car-card .stat{font-size:10.5px;color:#9aa3d0;font-weight:700;line-height:1.45}
+  .car-card .price{font-size:12px;font-weight:800;color:#ffd94d}
+  .car-card.sel{border-color:#ffd94d;box-shadow:0 0 0 1px #ffd94d inset}
+  .car-card.locked img{filter:grayscale(.55) brightness(.75)}
+  .chest-row{display:flex;align-items:center;gap:10px;justify-content:center;color:#cfd6ff;font-size:13.5px;font-weight:700}
+  .chest-row img{width:44px;height:38px;object-fit:contain}
+  .chest-ready{animation:chestPulse 1s ease-in-out infinite;cursor:pointer}
+  @keyframes chestPulse{0%,100%{transform:scale(1)}50%{transform:scale(1.13) rotate(-2deg)}}
+  .chest-big{width:130px;height:98px;object-fit:contain;animation:chestOpen .8s ease-in-out infinite alternate}
+  @keyframes chestOpen{from{transform:scale(1) rotate(-2deg)}to{transform:scale(1.07) rotate(2deg)}}
+  /* Daily calendar */
+  .cal-head{display:flex;gap:14px;align-items:center;justify-content:center;color:#ffd94d;font-weight:800}
+  .cal-grid{display:grid;grid-template-columns:repeat(7,1fr);gap:6px;width:100%;max-width:400px}
+  .cal-grid .dow{font-size:10.5px;color:#9aa3d0;font-weight:800;text-align:center;padding:2px 0}
+  .cal-grid button{border-radius:9px;padding:7px 1px 5px;font-weight:800;cursor:pointer;font-size:13px;line-height:1.3;border:1px solid #2a3565;background:#18204a;color:#fff}
+  .cal-grid button .sub{display:block;font-size:10px;font-weight:700;color:#ffd94d}
+  .cal-grid button.done{border-color:#3f9e57;background:#14301f;cursor:default}
+  .cal-grid button.today{border-color:#ffd94d;background:#2a2140}
+  .cal-grid button.locked{opacity:.4;cursor:default}
+  .cal-grid .blank{visibility:hidden}
+  .reward-line{color:#ffd94d;font-weight:800}
+  .stats-box{background:#101736;border:1px solid #2a3565;border-radius:12px;padding:10px 18px;color:#cfd6ff;font-size:14px;line-height:1.75;max-width:520px}
+  .stats-box b{color:#ffd94d}
+  .page-under{max-width:720px;margin:18px auto 0;width:100%}
+  .page-under h1{margin:6px 0 8px;font-size:26px}
+</style>
+</head>
+<body>
+<div class="game-wrap">
+  <div id="stage">
+    <div class="hud">
+      <div class="hud-row">
+        <a class="icon-btn" id="backBtn" href="../../../" aria-label="Back to all games">←</a>
+        <span id="hudSpeed">0 km/h</span>
+        <span id="hudScore">Score: 0</span>
+        <span id="hudCoins">🪙 0</span>
+        <button class="icon-btn" id="langBtn" aria-label="Language">EN</button>
+        <button class="icon-btn" id="soundBtn" aria-label="Sound">🔊</button>
+        <button class="icon-btn" id="fullBtn" aria-label="Full screen">⛶</button>
+      </div>
+      <div id="hudNote" aria-live="polite"></div>
+    </div>
+    <div class="board">
+    <canvas id="game" width="540" height="842"></canvas>
+
+    <div id="splash">
+      <img class="art" src="../../../assets/images/traffic-racer/thumbnail.webp" alt="Traffic Racer">
+      <div class="shade"></div>
+      <div class="splash-in">
+        <div class="brand"><img src="../../../assets/images/ui/logo.png" alt="">GoPlayNova</div>
+        <h2>Traffic Racer</h2>
+        <div class="tap" data-i18n="tapStart">Tap to start</div>
+      </div>
+    </div>
+
+    <div class="overlay" id="startOverlay">
+      <img class="hero-car" id="heroCar" src="../../../assets/images/traffic-racer/car-red.png" alt="">
+      <h2 data-i18n="startTitle">Weave through the traffic!</h2>
+      <p data-i18n="startText">Dodge cars and trucks on the highway, shave past them for near-miss bonuses, grab coins and burn nitro. Unlock six sports cars and clear 40 missions from sunny countryside to the neon night city.</p>
+      <div class="btn-row">
+        <button class="big-btn" id="endlessBtn">▶ <span data-i18n="endless">Endless</span></button>
+        <button class="ghost-btn" id="missionsBtn">🎯 <span data-i18n="missions">Missions</span></button>
+        <button class="ghost-btn" id="garageBtn">🏎 <span data-i18n="garage">Garage</span></button>
+      </div>
+      <div class="btn-row">
+        <button class="ghost-btn" id="dailyBtn">📅 <span data-i18n="daily">Daily challenge</span></button>
+        <button class="ghost-btn" id="giftBtn">🎁 <span data-i18n="gifts">Gifts &amp; calendar</span></button>
+        <button class="ghost-btn" id="chestBtn" style="display:none">🧰 <span data-i18n="chestReady">Chest ready!</span></button>
+      </div>
+      <div class="chest-row" id="chestRow"></div>
+      <div class="stats-box" id="statsBox"></div>
+    </div>
+
+    <div class="overlay hidden" id="missionsOverlay">
+      <h2 data-i18n="missions">Missions</h2>
+      <div class="chest-row" id="chestRow2"></div>
+      <div class="lvl-grid" id="lvlGrid"></div>
+      <div class="btn-row">
+        <button class="ghost-btn" id="missionsGiftBtn">🎁 <span data-i18n="gifts">Gifts &amp; calendar</span></button>
+        <button class="big-btn" id="missionsCloseBtn" data-i18n="close">Close</button>
+      </div>
+    </div>
+
+    <div class="overlay hidden" id="garageOverlay">
+      <h2 data-i18n="garage">Garage</h2>
+      <p id="garageCoins"></p>
+      <div class="car-grid" id="carGrid"></div>
+      <div class="btn-row">
+        <button class="ghost-btn" id="nitroPackBtn"></button>
+        <button class="big-btn" id="garageCloseBtn" data-i18n="close">Close</button>
+      </div>
+    </div>
+
+    <div class="overlay hidden" id="winOverlay">
+      <div class="win-panel" style="display:flex;flex-direction:column;align-items:center;gap:12px">
+        <h2 id="winTitle">🎉 Mission complete!</h2>
+        <div class="win-stars" id="winStars"></div>
+        <p id="winText"></p>
+        <div class="btn-row">
+          <button class="big-btn" id="nextBtn">▶ <span data-i18n="nextMission">Next mission</span></button>
+          <button class="ghost-btn" id="winRetryBtn" data-i18n="retry">↻ Retry</button>
+          <button class="ghost-btn" id="winMenuBtn" data-i18n="menu">Menu</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="overlay hidden" id="overOverlay">
+      <div class="win-panel" style="display:flex;flex-direction:column;align-items:center;gap:12px">
+        <h2 id="overTitle">💥 Crash!</h2>
+        <p id="overText"></p>
+        <div class="btn-row">
+          <button class="big-btn" id="overRetryBtn" data-i18n="retry">↻ Retry</button>
+          <button class="ghost-btn" id="overMenuBtn" data-i18n="menu">Menu</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="overlay hidden" id="pauseOverlay">
+      <h2 data-i18n="pauseTitle">Paused</h2>
+      <div class="btn-row">
+        <button class="big-btn" id="resumeBtn" data-i18n="resume">▶ Resume</button>
+        <button class="ghost-btn" id="pauseRetryBtn" data-i18n="retry">↻ Retry</button>
+        <button class="ghost-btn" id="pauseMissionsBtn">🎯 <span data-i18n="missions">Missions</span></button>
+        <button class="ghost-btn" id="pauseMenuBtn" data-i18n="menu">Menu</button>
+      </div>
+    </div>
+
+    <div class="overlay hidden" id="giftOverlay">
+      <h2 id="giftTitle">🎁 Daily Gifts</h2>
+      <p id="giftText"></p>
+      <div class="cal-head" id="calHead"></div>
+      <div class="cal-grid" id="calGrid"></div>
+      <div class="stats-box" id="giftBox" style="display:none"></div>
+      <div class="btn-row">
+        <button class="big-btn" id="giftCloseBtn" data-i18n="close">Close</button>
+      </div>
+    </div>
+
+    <div class="overlay hidden" id="chestOverlay">
+      <h2 data-i18n="chestTitle">⭐ Star Chest!</h2>
+      <img class="chest-big" id="chestImg" src="../../../assets/images/traffic-racer/chest.png" alt="Star chest">
+      <p id="chestText"></p>
+      <div class="btn-row">
+        <button class="big-btn" id="chestClaimBtn" data-i18n="claim">🎁 Claim</button>
+        <button class="ghost-btn" id="chestCloseBtn" data-i18n="close">Close</button>
+      </div>
+    </div>
+    </div>
+    <div class="actionbar">
+      <button id="leftBtn" aria-label="Steer left">◀</button>
+      <button id="brakeBtn">🛑 <span data-i18n="brake">Brake</span></button>
+      <button id="nitroBtn">🔥 <span data-i18n="nitro">Nitro</span> · <b id="nitroN">1</b></button>
+      <button id="pauseBtn">⏸ <span data-i18n="pause">Pause</span></button>
+      <button id="rightBtn" aria-label="Steer right">▶</button>
+    </div>
+  </div>
+
+  <div class="page-under">
+    <h1>Traffic Racer</h1>
+    <p class="desc" data-i18n="long">L&#x27;autoroute vous appelle ! Traffic Racer est un jeu de course sur autoroute gratuit à jouer en ligne : pilotez votre voiture de sport sur quatre voies de trafic, frôlez berlines, taxis, camions et bus pour des bonus de frôlement, ramassez des lignes de pièces et brûlez des boosts nitro. Relevez 40 missions sur les autoroutes de la campagne ensoleillée, du désert au couchant et de la ville de nuit néon, chassez les records de distance en mode sans fin, battez un défi du jour ensemencé et dépensez vos pièces pour six voitures de sport à débloquer — tout est sauvegardé dans votre navigateur, sans téléchargement, sans compte, appuyez sur Jouer.</p>
+    <p class="note" data-i18n="how">Comment jouer : faites glisser votre doigt ou la souris pour diriger, maintenez les boutons ◀ ▶ ou utilisez les flèches. Votre voiture accélère toute seule — maintenez Frein (ou ↓) pour ralentir avant les passages étroits, et touchez Nitro (ou Espace) pour un boost enflammé avec score doublé. Frôler un véhicule de très près à plus de 80 km/h rapporte un bonus ; le toucher, c&#x27;est le crash. En mission, vous avez deux vies : atteignez l&#x27;objectif — distance, dépassements, frôlements, temps de survie ou score — avant de les perdre. Les pièces achètent des voitures plus rapides et des packs nitro au garage.</p>
+    <section class="details">
+      <h2 data-i18n="detailsTitle">About Traffic Racer</h2>
+      <p data-i18n="details">Traffic Racer is a free endless highway racer in the style of the trending traffic-dodging games, rebuilt for the browser with hand-made top-down car art. Traffic is generated fairly — there is always a survivable gap — but speed and density keep climbing, so every run is a fresh test of nerve. Forty missions rotate five goal types over three highway themes, each verified beatable before release, while the endless mode is pure score chasing with personal bests. A seeded daily challenge gives every player the same traffic and the same target each day, with a monthly calendar, consecutive-day streak coin gifts and star chests at mission milestones. Six cars from the trusty red coupe to the black-and-gold hypercar unlock with coins earned from near-misses, missions and coin lines. Your progress is saved in your browser. No download, no sign-up — play free on mobile and desktop.</p>
+    </section>
+  </div>
+</div>
+<footer class="site-footer">
+  <div class="footer-in">
+    <div>
+      <div class="footer-brand"><img src="../../../assets/images/ui/logo.png" alt="GoPlayNova logo" width="34" height="34"><span class="logo">GoPlayNova</span></div>
+      <p class="footer-about">Free online games in your browser — no download, no sign-up. Play on mobile and desktop, in English, Arabic and French.</p>
+    </div>
+    <nav aria-label="Game categories">
+      <h4>Categories</h4>
+      <ul>
+        <li><a href="../../../fr/#most-played">Most Played</a></li>
+        <li><a href="../../../fr/#puzzle">Puzzle</a></li>
+        <li><a href="../../../fr/#match-3">Match-3</a></li>
+        <li><a href="../../../fr/#mahjong">Mahjong</a></li>
+        <li><a href="../../../fr/#cards">Cards</a></li>
+        <li><a href="../../../fr/#racing">Racing</a></li>
+        <li><a href="../../../fr/#arcade">Arcade</a></li>
+        <li><a href="../../../fr/#sports">Sports</a></li>
+      </ul>
+    </nav>
+    <nav aria-label="Legal">
+      <h4>Legal</h4>
+      <ul>
+        <li><a class="legal-link" data-page="privacy" data-i18n="privacy" href="../../../fr/privacy.html">Privacy Policy</a></li>
+        <li><a class="legal-link" data-page="terms" data-i18n="terms" href="../../../fr/terms.html">Terms of Service</a></li>
+        <li><a class="legal-link" data-page="about" data-i18n="about" href="../../../fr/about.html">About Us</a></li>
+        <li><a class="legal-link" data-page="contact" data-i18n="contact" href="../../../fr/contact.html">Contact</a></li>
+        <li><a class="legal-link" data-page="cookies" data-i18n="cookies" href="../../../fr/cookies.html">Cookie Policy</a></li>
+      </ul>
+    </nav>
+    <nav aria-label="Language">
+      <h4>Languages</h4>
+      <ul>
+        <li><a href="../../../">English</a></li>
+        <li><a href="../../../ar/">العربية</a></li>
+        <li><a href="../../../fr/">Français</a></li>
+      </ul>
+    </nav>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2026 GoPlayNova. All rights reserved.</span>
+    <span>Free online games — no download, no sign-up.</span>
+  </div>
+</footer>
+<script>
+"use strict";
+/* ================= Assets ================= */
+const IMG_DIR = "../../../assets/images/traffic-racer/";
+const AUD_DIR = "../../../assets/audio/traffic-racer/";
+const CAR_IDS = ["car-red","car-blue","car-green","car-purple","car-orange","car-gold"];
+const VEH_IDS = ["veh-sedan","veh-taxi","veh-hatch","veh-suv","veh-truck","veh-bus"];
+const IMGS = {};
+function loadImg(key, src) { const im = new Image(); im.src = src; IMGS[key] = im; return im; }
+CAR_IDS.concat(VEH_IDS).forEach(id => loadImg(id, IMG_DIR + id + ".png"));
+["prop-palm","prop-pine","prop-tree","prop-cone","coin","nitro","chest","prop-sign","prop-barrier"].forEach(id => loadImg(id, IMG_DIR + id + ".png"));
+loadImg("road", IMG_DIR + "road.webp");
+loadImg("bg-day", IMG_DIR + "bg-day.webp");
+loadImg("bg-sunset", IMG_DIR + "bg-sunset.webp");
+loadImg("bg-night", IMG_DIR + "bg-night.webp");
+loadImg("thumb", IMG_DIR + "thumbnail.webp");
+
+const SFX = {};
+["click","whoosh","crash","coin","nitro","beep","go","win","gameover","chest","horn"].forEach(n => { const a = new Audio(AUD_DIR + n + ".mp3"); a.preload = "auto"; SFX[n] = a; });
+const music = new Audio(AUD_DIR + "music.mp3");
+music.loop = true; music.volume = 0.4;
+const engineSnd = new Audio(AUD_DIR + "engine.mp3");
+engineSnd.loop = true; engineSnd.volume = 0.0;
+
+/* ================= i18n ================= */
+const I18N = {
+en: {
+  tapStart: "Tap to start",
+  startTitle: "Weave through the traffic!",
+  startText: "Dodge cars and trucks on the highway, shave past them for near-miss bonuses, grab coins and burn nitro. Unlock six sports cars and clear 40 missions from sunny countryside to the neon night city.",
+  endless: "Endless", missions: "Missions", garage: "Garage", daily: "Daily challenge", gifts: "Gifts & calendar", chestReady: "Chest ready!",
+  close: "Close", menu: "Menu", retry: "↻ Retry", nextMission: "Next mission",
+  pauseTitle: "Paused", resume: "▶ Resume", pause: "Pause", claim: "🎁 Claim", chestTitle: "⭐ Star Chest!",
+  brake: "Brake", nitro: "Nitro",
+  scoreW: "Score", bestW: "Best", coinsW: "coins",
+  carNames: ["Red Coupe","Blue Muscle","Green Racer","Purple Supercar","Orange Roadster","Gold Hypercar"],
+  speedW: "Top speed", handlingW: "Handling", selectedW: "Selected ✓", selectW: "Select",
+  nitroPack: n => `🔥 Nitro ×3 — ${n} 🪙`,
+  goalDist: m => `Drive ${m} m`, goalOver: n => `Overtake ${n} vehicles`, goalNear: n => `${n} near-misses`, goalSurvive: s => `Survive ${s} s`, goalScore: n => `Score ${n}`,
+  missionW: n => `Mission ${n}`,
+  hudGoal: (cur, tgt, unit) => `🎯 ${cur} / ${tgt}${unit}`,
+  nearMiss: n => `😱 Near miss +${n}!`, comboW: n => `🔥 Combo ×${n}`,
+  crashLife: n => `💥 Crash! Lives left: ${n}`,
+  winTitle: "🎉 Mission complete!", dailyWinTitle: "🎉 Daily challenge complete!",
+  winText: (score, coins) => `Score ${score} · +${coins} 🪙 earned. The highway bows to you!`,
+  overTitle: "💥 Crash!",
+  overText: (score, dist, best) => `Score ${score} · Distance ${dist} m · Best ${best}. The tow truck is on its way…`,
+  missionFail: (cur, tgt, unit) => `So close: ${cur} / ${tgt}${unit}. One more run?`,
+  newBest: "🏆 New personal best!",
+  statsLine: (best, dist, over, near, stars) => `🏆 Best score <b>${best}</b> · 🛣 Best distance <b>${dist} m</b><br>🚗 Overtakes <b>${over}</b> · 😱 Near-misses <b>${near}</b> · ⭐ Mission stars <b>${stars}/120</b>`,
+  giftTitle: "🎁 Daily Gifts",
+  giftIntro: "Come back every day: streak gifts of coins and nitro, and a fresh daily challenge with the same traffic for everyone.",
+  streakLine: (d, next) => `🔥 Current streak: <b>${d} day${d === 1 ? "" : "s"}</b>${next ? ` · next gift at ${next} days` : ""}`,
+  streakReady: d => `🔥 ${d}-day streak gift ready!`,
+  claimGift: "Claim gift", claimedW: "Claimed ✓",
+  giftReward: (c, n) => `+${c} 🪙 · +${n} 🔥 nitro`,
+  dailyDoneW: "Done ✓", dailyGoalW: m => `Drive ${m} m today`,
+  chestText: (stars, coins, nitro) => `You reached ${stars} mission stars! Inside: +${coins} 🪙 and +${nitro} 🔥 nitro.`,
+  chestNext: (stars, next) => `⭐ ${stars} mission stars · next chest at ${next}★`,
+  chestAll: stars => `⭐ ${stars} mission stars · all chests opened!`,
+  notEnough: "Not enough coins yet — race more!",
+  boughtCar: name => `🏎 ${name} is yours!`,
+  countdownGo: "GO!",
+  long: "The highway is calling! Traffic Racer is a free highway racing game you can play online: steer your sports car through four lanes of traffic, shave past sedans, taxis, trucks and buses for near-miss bonuses, grab coin lines and burn nitro boosts. Clear 40 missions across sunny countryside, desert sunset and neon night highways, chase endless distance records, beat a seeded daily challenge and spend your coins on six unlockable sports cars — all saved in your browser, no download, no account, just press Play.",
+  how: "How to play: drag your finger or mouse to steer, hold the ◀ ▶ buttons or use the arrow keys. Your car accelerates on its own — hold Brake (or ↓) to slow down before tight gaps, and tap Nitro (or Space) for a fiery boost with double score. Passing a vehicle very closely above 80 km/h earns a near-miss bonus; touching one crashes you. In missions you have two lives: reach the goal — distance, overtakes, near-misses, survival time or score — before they run out. Coins buy faster cars and nitro packs in the garage.",
+  detailsTitle: "About Traffic Racer",
+  details: "Traffic Racer is a free endless highway racer in the style of the trending traffic-dodging games, rebuilt for the browser with hand-made top-down car art. Traffic is generated fairly — there is always a survivable gap — but speed and density keep climbing, so every run is a fresh test of nerve. Forty missions rotate five goal types over three highway themes, each verified beatable before release, while the endless mode is pure score chasing with personal bests. A seeded daily challenge gives every player the same traffic and the same target each day, with a monthly calendar, consecutive-day streak coin gifts and star chests at mission milestones. Six cars from the trusty red coupe to the black-and-gold hypercar unlock with coins earned from near-misses, missions and coin lines. Your progress is saved in your browser. No download, no sign-up — play free on mobile and desktop.",
+  privacy: "Privacy Policy", terms: "Terms of Service", about: "About Us", contact: "Contact", cookies: "Cookie Policy"
+},
+ar: {
+  tapStart: "المس للبدء",
+  startTitle: "تسلّل بين السيارات!",
+  startText: "تفادَ السيارات والشاحنات على الطريق السريع، ومرّ بمحاذاتها عن قرب لنيل مكافآت الاقتراب الخطر، واجمع العملات وأشعل النيترو. افتح ست سيارات رياضية وأنجز 40 مهمة من الريف المشمس إلى مدينة الليل المضيئة.",
+  endless: "لا نهائي", missions: "المهمات", garage: "المرآب", daily: "التحدي اليومي", gifts: "الهدايا والتقويم", chestReady: "الصندوق جاهز!",
+  close: "إغلاق", menu: "القائمة", retry: "↻ إعادة", nextMission: "المهمة التالية",
+  pauseTitle: "إيقاف مؤقت", resume: "▶ استئناف", pause: "إيقاف", claim: "🎁 استلام", chestTitle: "⭐ صندوق النجوم!",
+  brake: "فرامل", nitro: "نيترو",
+  scoreW: "النقاط", bestW: "الأفضل", coinsW: "عملة",
+  carNames: ["الكوبيه الحمراء","العضلية الزرقاء","المتسابقة الخضراء","الخارقة البنفسجية","المكشوفة البرتقالية","الذهبية الخارقة"],
+  speedW: "السرعة القصوى", handlingW: "التحكم", selectedW: "مختارة ✓", selectW: "اختيار",
+  nitroPack: n => `🔥 نيترو ×3 — ${n} 🪙`,
+  goalDist: m => `قُد ${m} متر`, goalOver: n => `تجاوز ${n} مركبة`, goalNear: n => `${n} اقترابًا خطرًا`, goalSurvive: s => `اصمد ${s} ثانية`, goalScore: n => `اجمع ${n} نقطة`,
+  missionW: n => `المهمة ${n}`,
+  hudGoal: (cur, tgt, unit) => `🎯 ${cur} / ${tgt}${unit}`,
+  nearMiss: n => `😱 اقتراب خطر +${n}!`, comboW: n => `🔥 سلسلة ×${n}`,
+  crashLife: n => `💥 اصطدام! الأرواح المتبقية: ${n}`,
+  winTitle: "🎉 اكتملت المهمة!", dailyWinTitle: "🎉 اكتمل التحدي اليومي!",
+  winText: (score, coins) => `النقاط ${score} · ربحت +${coins} 🪙. الطريق السريع ينحني لك!`,
+  overTitle: "💥 اصطدام!",
+  overText: (score, dist, best) => `النقاط ${score} · المسافة ${dist} متر · الأفضل ${best}. شاحنة السحب في الطريق…`,
+  missionFail: (cur, tgt, unit) => `كنت قريبًا: ${cur} / ${tgt}${unit}. محاولة أخرى؟`,
+  newBest: "🏆 رقم قياسي جديد!",
+  statsLine: (best, dist, over, near, stars) => `🏆 أفضل نقاط <b>${best}</b> · 🛣 أفضل مسافة <b>${dist} متر</b><br>🚗 التجاوزات <b>${over}</b> · 😱 الاقترابات الخطرة <b>${near}</b> · ⭐ نجوم المهمات <b>${stars}/120</b>`,
+  giftTitle: "🎁 الهدايا اليومية",
+  giftIntro: "عُد كل يوم: هدايا سلسلة من العملات والنيترو، وتحدٍّ يومي جديد بحركة المرور نفسها للجميع.",
+  streakLine: (d, next) => `🔥 السلسلة الحالية: <b>${d} يوم</b>${next ? ` · الهدية التالية عند ${next} أيام` : ""}`,
+  streakReady: d => `🔥 هدية سلسلة ${d} أيام جاهزة!`,
+  claimGift: "استلام الهدية", claimedW: "تم الاستلام ✓",
+  giftReward: (c, n) => `+${c} 🪙 · +${n} 🔥 نيترو`,
+  dailyDoneW: "تم ✓", dailyGoalW: m => `قُد ${m} متر اليوم`,
+  chestText: (stars, coins, nitro) => `بلغت ${stars} نجمة مهمات! في الداخل: +${coins} 🪙 و+${nitro} 🔥 نيترو.`,
+  chestNext: (stars, next) => `⭐ ${stars} نجمة مهمات · الصندوق التالي عند ${next}★`,
+  chestAll: stars => `⭐ ${stars} نجمة مهمات · فُتحت كل الصناديق!`,
+  notEnough: "العملات غير كافية بعد — سابِق أكثر!",
+  boughtCar: name => `🏎 أصبحت ${name} لك!`,
+  countdownGo: "انطلق!",
+  long: "الطريق السريع يناديك! «Traffic Racer» لعبة سباق طرق سريعة مجانية تلعبها على الإنترنت: قُد سيارتك الرياضية بين أربعة مسارات من حركة المرور، ومرّ بمحاذاة السيارات وسيارات الأجرة والشاحنات والحافلات عن قرب لنيل مكافآت الاقتراب الخطر، واجمع صفوف العملات وأشعل دفعات النيترو. أنجز 40 مهمة على طرق الريف المشمس وغروب الصحراء وليل المدينة المضيء، وطارد أرقام المسافة في الوضع اللا نهائي، وتغلّب على تحدي يومي مزروع، وأنفق عملاتك على ست سيارات رياضية قابلة للفتح — كل ذلك محفوظ في متصفحك، دون تحميل ودون حساب، اضغط «العب» فقط.",
+  how: "طريقة اللعب: اسحب إصبعك أو الفأرة للتوجيه، أو اضغط مطولًا على زري ◀ ▶ أو استخدم مفاتيح الأسهم. تتسارع سيارتك من تلقاء نفسها — اضغط مطولًا على الفرامل (أو ↓) للإبطاء قبل الفجوات الضيقة، والمس النيترو (أو المسافة) لدفعة نارية بنقاط مضاعفة. تجاوز مركبة عن قرب شديد بسرعة تفوق 80 كم/ساعة يمنحك مكافأة اقتراب خطر؛ ولمسها يعني الاصطدام. في المهمات لديك روحان: حقّق الهدف — المسافة أو التجاوزات أو الاقترابات الخطرة أو زمن الصمود أو النقاط — قبل نفادهما. العملات تشتري سيارات أسرع وحزم نيترو من المرآب.",
+  detailsTitle: "حول Traffic Racer",
+  details: "«Traffic Racer» لعبة سباق طرق سريعة لا نهائية مجانية على غرار ألعاب تفادي حركة المرور الرائجة، أُعيد بناؤها للمتصفح برسوم سيارات مصنوعة يدويًا من الأعلى. تُولَّد حركة المرور بعدالة — توجد دائمًا فجوة قابلة للنجاة — لكن السرعة والكثافة تواصلان التصاعد، فكل جولة اختبار جديد للأعصاب. أربعون مهمة تدير خمسة أنواع من الأهداف على ثلاثة موضوعات للطرق، تحقّقنا من قابلية إنجاز كل منها قبل الإصدار، بينما الوضع اللا نهائي مطاردة خالصة للنقاط مع أفضل الأرقام الشخصية. تحدٍّ يومي مزروع يمنح كل لاعب حركة المرور نفسها والهدف نفسه كل يوم، مع تقويم شهري وهدايا عملات لأيام متتالية وصناديق نجوم عند محطات المهمات. ست سيارات من الكوبيه الحمراء الموثوقة إلى الخارقة السوداء والذهبية تُفتح بعملات تُكتسب من الاقترابات الخطرة والمهمات وصفوف العملات. تقدّمك محفوظ في متصفحك. دون تحميل ودون تسجيل — العب مجانًا على الهاتف والحاسوب.",
+  privacy: "سياسة الخصوصية", terms: "شروط الخدمة", about: "من نحن", contact: "اتصل بنا", cookies: "سياسة ملفات تعريف الارتباط"
+},
+fr: {
+  tapStart: "Touchez pour commencer",
+  startTitle: "Faufilez-vous dans le trafic !",
+  startText: "Évitez voitures et camions sur l'autoroute, frôlez-les pour des bonus de frôlement, ramassez des pièces et brûlez du nitro. Débloquez six voitures de sport et relevez 40 missions, de la campagne ensoleillée à la ville de nuit néon.",
+  endless: "Sans fin", missions: "Missions", garage: "Garage", daily: "Défi du jour", gifts: "Cadeaux & calendrier", chestReady: "Coffre prêt !",
+  close: "Fermer", menu: "Menu", retry: "↻ Réessayer", nextMission: "Mission suivante",
+  pauseTitle: "Pause", resume: "▶ Reprendre", pause: "Pause", claim: "🎁 Récupérer", chestTitle: "⭐ Coffre d'étoiles !",
+  brake: "Frein", nitro: "Nitro",
+  scoreW: "Score", bestW: "Record", coinsW: "pièces",
+  carNames: ["Coupé Rouge","Muscle Bleue","Racer Verte","Supercar Violette","Roadster Orange","Hypercar Dorée"],
+  speedW: "Vitesse max", handlingW: "Tenue de route", selectedW: "Choisie ✓", selectW: "Choisir",
+  nitroPack: n => `🔥 Nitro ×3 — ${n} 🪙`,
+  goalDist: m => `Parcourez ${m} m`, goalOver: n => `Dépassez ${n} véhicules`, goalNear: n => `${n} frôlements`, goalSurvive: s => `Survivez ${s} s`, goalScore: n => `Score ${n}`,
+  missionW: n => `Mission ${n}`,
+  hudGoal: (cur, tgt, unit) => `🎯 ${cur} / ${tgt}${unit}`,
+  nearMiss: n => `😱 Frôlement +${n} !`, comboW: n => `🔥 Combo ×${n}`,
+  crashLife: n => `💥 Crash ! Vies restantes : ${n}`,
+  winTitle: "🎉 Mission accomplie !", dailyWinTitle: "🎉 Défi du jour accompli !",
+  winText: (score, coins) => `Score ${score} · +${coins} 🪙 gagnées. L'autoroute s'incline devant vous !`,
+  overTitle: "💥 Crash !",
+  overText: (score, dist, best) => `Score ${score} · Distance ${dist} m · Record ${best}. La dépanneuse arrive…`,
+  missionFail: (cur, tgt, unit) => `Si proche : ${cur} / ${tgt}${unit}. Encore un essai ?`,
+  newBest: "🏆 Nouveau record personnel !",
+  statsLine: (best, dist, over, near, stars) => `🏆 Meilleur score <b>${best}</b> · 🛣 Meilleure distance <b>${dist} m</b><br>🚗 Dépassements <b>${over}</b> · 😱 Frôlements <b>${near}</b> · ⭐ Étoiles de missions <b>${stars}/120</b>`,
+  giftTitle: "🎁 Cadeaux quotidiens",
+  giftIntro: "Revenez chaque jour : cadeaux de série en pièces et nitro, et un défi du jour avec le même trafic pour tout le monde.",
+  streakLine: (d, next) => `🔥 Série actuelle : <b>${d} jour${d === 1 ? "" : "s"}</b>${next ? ` · prochain cadeau à ${next} jours` : ""}`,
+  streakReady: d => `🔥 Cadeau de série de ${d} jours prêt !`,
+  claimGift: "Récupérer le cadeau", claimedW: "Récupéré ✓",
+  giftReward: (c, n) => `+${c} 🪙 · +${n} 🔥 nitro`,
+  dailyDoneW: "Terminé ✓", dailyGoalW: m => `Parcourez ${m} m aujourd'hui`,
+  chestText: (stars, coins, nitro) => `Vous avez atteint ${stars} étoiles de missions ! Dedans : +${coins} 🪙 et +${nitro} 🔥 nitro.`,
+  chestNext: (stars, next) => `⭐ ${stars} étoiles de missions · prochain coffre à ${next}★`,
+  chestAll: stars => `⭐ ${stars} étoiles de missions · tous les coffres ouverts !`,
+  notEnough: "Pas encore assez de pièces — roulez plus !",
+  boughtCar: name => `🏎 La ${name} est à vous !`,
+  countdownGo: "GO !",
+  long: "L'autoroute vous appelle ! Traffic Racer est un jeu de course sur autoroute gratuit à jouer en ligne : pilotez votre voiture de sport sur quatre voies de trafic, frôlez berlines, taxis, camions et bus pour des bonus de frôlement, ramassez des lignes de pièces et brûlez des boosts nitro. Relevez 40 missions sur les autoroutes de la campagne ensoleillée, du désert au couchant et de la ville de nuit néon, chassez les records de distance en mode sans fin, battez un défi du jour ensemencé et dépensez vos pièces pour six voitures de sport à débloquer — tout est sauvegardé dans votre navigateur, sans téléchargement, sans compte, appuyez sur Jouer.",
+  how: "Comment jouer : faites glisser votre doigt ou la souris pour diriger, maintenez les boutons ◀ ▶ ou utilisez les flèches. Votre voiture accélère toute seule — maintenez Frein (ou ↓) pour ralentir avant les passages étroits, et touchez Nitro (ou Espace) pour un boost enflammé avec score doublé. Frôler un véhicule de très près à plus de 80 km/h rapporte un bonus ; le toucher, c'est le crash. En mission, vous avez deux vies : atteignez l'objectif — distance, dépassements, frôlements, temps de survie ou score — avant de les perdre. Les pièces achètent des voitures plus rapides et des packs nitro au garage.",
+  detailsTitle: "À propos de Traffic Racer",
+  details: "Traffic Racer est un jeu de course d'autoroute sans fin gratuit, dans le style des jeux d'évitement de trafic tendance, reconstruit pour le navigateur avec des voitures dessinées à la main vues du dessus. Le trafic est généré équitablement — il existe toujours un passage survivable — mais la vitesse et la densité ne cessent de monter, chaque manche est un nouveau test de nerfs. Quarante missions font tourner cinq types d'objectifs sur trois thèmes d'autoroute, chacune vérifiée faisable avant publication, tandis que le mode sans fin est une pure chasse au score avec records personnels. Un défi du jour ensemencé donne à chaque joueur le même trafic et le même objectif chaque jour, avec calendrier mensuel, cadeaux de pièces pour jours consécutifs et coffres d'étoiles aux paliers de missions. Six voitures, du fidèle coupé rouge à l'hypercar noir et or, se débloquent avec des pièces gagnées par frôlements, missions et lignes de pièces. Votre progression est sauvegardée dans votre navigateur. Sans téléchargement, sans inscription — jouez gratuitement sur mobile et ordinateur.",
+  privacy: "Politique de confidentialité", terms: "Conditions d'utilisation", about: "À propos", contact: "Contact", cookies: "Politique de cookies"
+}
+};
+let lang = "fr";
+function t(k) { return I18N[lang][k] || I18N.en[k] || k; }
+
+/* ================= Save ================= */
+const SAVE_KEY = "trafficRacerSaveV1";
+let save = {
+  missionStars: {}, missionUnlocked: 1,
+  coins: 0, nitro: 1, carsOwned: [0], car: 0,
+  bestScore: 0, bestDist: 0, games: 0, totalOvertakes: 0, totalNear: 0,
+  chestsClaimed: [], dailyDone: {}, streakLast: "", streakCount: 0, streakClaimed: [],
+  sound: true, lang: "en"
+};
+try { const s = JSON.parse(localStorage.getItem(SAVE_KEY) || "null"); if (s) save = Object.assign(save, s); } catch (e) {}
+function persist() { try { localStorage.setItem(SAVE_KEY, JSON.stringify(save)); } catch (e) {} }
+let soundOn = save.sound !== false;
+lang = "fr";
+function totalStars() { return Object.values(save.missionStars).reduce((a, b) => a + b, 0); }
+
+// === LOGIC START ===
+/* Pure game logic — identical code is exercised by the build-time test suite. */
+const LANE_U = [-1.5, -0.5, 0.5, 1.5];      // lane centres, in lane units
+const ROAD_HALF = 2;                          // road spans u in [-2, 2]
+const PLAYER_HALF_W = 0.34, VEH_HALF_W = 0.33, PLAYER_LEN = 4.4; // lane units / metres
+const SPAWN_Z = 230, DESPAWN_Z = -14;
+const VEH_TYPES = [
+  { id: "veh-sedan", len: 4.6, minKmh: 72, maxKmh: 98 },
+  { id: "veh-taxi",  len: 4.6, minKmh: 76, maxKmh: 104 },
+  { id: "veh-hatch", len: 4.1, minKmh: 70, maxKmh: 96 },
+  { id: "veh-suv",   len: 5.0, minKmh: 74, maxKmh: 102 },
+  { id: "veh-truck", len: 9.5, minKmh: 62, maxKmh: 82 },
+  { id: "veh-bus",   len: 11.0, minKmh: 64, maxKmh: 84 }
+];
+const CARS = [
+  { id: "car-red",    top: 178, accel: 34, handling: 2.5, price: 0 },
+  { id: "car-blue",   top: 192, accel: 38, handling: 2.4, price: 300 },
+  { id: "car-green",  top: 186, accel: 42, handling: 3.0, price: 700 },
+  { id: "car-purple", top: 212, accel: 46, handling: 2.9, price: 1400 },
+  { id: "car-orange", top: 204, accel: 50, handling: 3.3, price: 2600 },
+  { id: "car-gold",   top: 236, accel: 56, handling: 3.5, price: 4500 }
+];
+const CHEST_AT = [15, 35, 60, 90, 120];
+const STREAK_GIFTS = { 3: { coins: 60, nitro: 1 }, 7: { coins: 150, nitro: 2 }, 14: { coins: 320, nitro: 3 }, 30: { coins: 800, nitro: 5 } };
+const NITRO_PACK_PRICE = 60;
+
+function mulberry32(seed) {
+  let a = seed >>> 0;
+  return function () {
+    a |= 0; a = (a + 0x6D2B79F5) | 0;
+    let x = Math.imul(a ^ (a >>> 15), 1 | a);
+    x = (x + Math.imul(x ^ (x >>> 7), 61 | x)) ^ x;
+    return ((x ^ (x >>> 14)) >>> 0) / 4294967296;
+  };
+}
+function hashStr(s) {
+  let h = 2166136261;
+  for (let i = 0; i < s.length; i++) { h ^= s.charCodeAt(i); h = Math.imul(h, 16777619); }
+  return h >>> 0;
+}
+
+/* 40 missions: goal types cycle, themes cycle day/sunset/night, density and
+   target scale with the mission number. */
+function missionConfig(n) {
+  const types = ["dist", "over", "near", "survive", "score"];
+  const type = types[(n - 1) % 5];
+  const tier = Math.ceil(n / 5);                       // 1..8
+  const theme = ["day", "sunset", "night"][(n - 1) % 3];
+  let target;
+  if (type === "dist") target = 1200 + tier * 700;
+  else if (type === "over") target = 12 + tier * 7;
+  else if (type === "near") target = 3 + tier * 2;
+  else if (type === "survive") target = 35 + tier * 12;
+  else target = 2500 + tier * 2200;
+  return {
+    n, type, target, theme,
+    density: Math.min(0.74, 0.30 + n * 0.011),          // spawn probability scale
+    trafficKmh: 4 + Math.floor(n / 4),                  // traffic gets quicker
+    reward: 40 + n * 6                                  // coins on completion
+  };
+}
+function missionProgress(cfg, run) {
+  if (cfg.type === "dist") return Math.floor(run.dist);
+  if (cfg.type === "over") return run.overtakes;
+  if (cfg.type === "near") return run.nearMisses;
+  if (cfg.type === "survive") return Math.floor(run.time);
+  return run.score;
+}
+function missionStars(cfg, run) {
+  if (missionProgress(cfg, run) < cfg.target) return 0;
+  let stars = 1;
+  if (run.crashes === 0) stars++;
+  if (run.nearMisses >= 4 || run.score >= cfg.target * 1.6) stars++;
+  return stars;
+}
+
+/* Collision & near-miss geometry, in lane units / metres. */
+function collides(playerU, veh) {
+  return Math.abs(veh.z) < (PLAYER_LEN + veh.len) / 2 * 0.78 &&
+         Math.abs(playerU - LANE_U[veh.lane]) < PLAYER_HALF_W + VEH_HALF_W;
+}
+function isNearMiss(playerU, veh, speedKmh) {
+  const gap = Math.abs(playerU - LANE_U[veh.lane]);
+  return speedKmh > 80 && gap >= PLAYER_HALF_W + VEH_HALF_W && gap <= 1.28;
+}
+
+/* Spawn fairness: a new vehicle may only appear if its lane is clear near the
+   spawn line AND at least one lane stays completely free in the spawn window,
+   so a survivable gap always exists. */
+function canSpawn(vehicles, lane) {
+  const blocked = [false, false, false, false];
+  for (const v of vehicles) {
+    if (v.z > SPAWN_Z - 85 && v.z < SPAWN_Z + 30) {
+      if (v.lane === lane && Math.abs(v.z - SPAWN_Z) < 34) return false;
+      blocked[v.lane] = true;
+    }
+  }
+  blocked[lane] = true;
+  if (!blocked.some(b => !b)) return false;
+  // Wall prevention: the candidate must not complete a 4-lane wall in any
+  // 45 m window down the road, so a survivable gap always exists ahead.
+  const all = vehicles.concat([{ lane, z: SPAWN_Z }]);
+  for (const v of all) {
+    if (v.z < 70 || v.z > SPAWN_Z + 30) continue;
+    const lanes = [false, false, false, false];
+    for (const o of all) if (Math.abs(o.z - v.z) <= 22) lanes[o.lane] = true;
+    if (lanes.every(Boolean)) return false;
+  }
+  return true;
+}
+/* Advance traffic relative to the player. Same-lane vehicles match the speed
+   of the vehicle ahead of them, so traffic never overlaps itself and platoons
+   stay coherent — a wall of four cannot form by convergence. */
+function stepTraffic(vehicles, playerMs, dt) {
+  const sorted = vehicles.slice().sort((a, b) => b.z - a.z);
+  const ahead = [null, null, null, null];
+  for (const v of sorted) {
+    const lead = ahead[v.lane];
+    if (lead && lead.z - v.z < 20) v.kmh = Math.min(v.kmh, lead.kmh);
+    ahead[v.lane] = v;
+  }
+  for (const v of vehicles) v.z -= (playerMs - v.kmh / 3.6) * dt;
+}
+function pickSpawn(rng, vehicles, density, kmhBonus) {
+  if (rng() > density) return null;
+  const order = [0, 1, 2, 3].sort(() => rng() - 0.5);
+  for (const lane of order) {
+    if (!canSpawn(vehicles, lane)) continue;
+    const ti = Math.floor(rng() * VEH_TYPES.length);
+    const vt = VEH_TYPES[ti];
+    return {
+      lane, z: SPAWN_Z + rng() * 18, type: ti, len: vt.len,
+      kmh: vt.minKmh + rng() * (vt.maxKmh - vt.minKmh) + kmhBonus,
+      passed: false
+    };
+  }
+  return null;
+}
+
+/* Economy helpers — pure, so coin integrity is testable. */
+function buyCar(saveObj, idx) {
+  const car = CARS[idx];
+  if (!car || saveObj.carsOwned.includes(idx)) return false;
+  if (saveObj.coins < car.price) return false;
+  saveObj.coins -= car.price;
+  saveObj.carsOwned.push(idx);
+  saveObj.car = idx;
+  return true;
+}
+function buyNitroPack(saveObj) {
+  if (saveObj.coins < NITRO_PACK_PRICE) return false;
+  saveObj.coins -= NITRO_PACK_PRICE;
+  saveObj.nitro += 3;
+  return true;
+}
+function chestReward(starsAt) { return { coins: starsAt * 4, nitro: 2 }; }
+function dailyConfig(dateStr) {
+  return { seed: hashStr("traffic-racer-" + dateStr), target: 2600, theme: ["day", "sunset", "night"][hashStr(dateStr) % 3] };
+}
+// === LOGIC END ===
+
+/* ================= Game state ================= */
+const $ = id => document.getElementById(id);
+const canvas = $("game"), ctx = canvas.getContext("2d");
+const W = 540, H = 842;
+const HORIZON_Y = 150, BOTTOM_Y = 858, BOTTOM_HALF = 296;
+
+let mode = "menu";            // menu | endless | mission | daily
+let playing = false, paused = false, runOver = false;
+let curMission = 1, curDailyDate = "";
+let theme = "day";
+let rng = Math.random;
+let run = null;
+let keys = {};
+let steerTouch = 0;           // -1 / 0 / 1 from buttons
+let dragU = null;             // target u while dragging
+let countdown = 0;            // seconds remaining before GO
+let shake = 0, flashNote = "", flashUntil = 0;
+let particles = [], floaters = [];
+let scenery = [], sceneryTimer = 0;
+let lastTs = 0;
+
+function todayStr(d) {
+  d = d || new Date();
+  return d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0") + "-" + String(d.getDate()).padStart(2, "0");
+}
+function fmt(n) { return Math.round(n).toLocaleString("en-US"); }
+
+function newRun(cfg) {
+  return {
+    u: -0.5, steerVis: 0, speed: 0, dist: 0, time: 0, score: 0,
+    overtakes: 0, nearMisses: 0, coinsGot: 0, crashes: 0,
+    lives: cfg.lives, vehicles: [], pickups: [], spawnTimer: 0.6, pickupTimer: 4,
+    nitroT: 0, invulnT: 0, combo: 0, comboT: 0, density: cfg.density, kmhBonus: cfg.trafficKmh,
+    finished: false
+  };
+}
+function car() { return CARS[save.car] || CARS[0]; }
+
+function startRun(m, opts) {
+  mode = m; opts = opts || {};
+  theme = opts.theme || "day";
+  rng = opts.seed != null ? mulberry32(opts.seed) : Math.random;
+  run = newRun({ lives: m === "endless" ? 1 : 2, density: opts.density != null ? opts.density : 0.45, trafficKmh: opts.trafficKmh || 0 });
+  playing = true; paused = false; runOver = false;
+  countdown = 3.2; particles = []; floaters = []; scenery = [];
+  showOverlay(null);
+  updateHUD();
+}
+function startEndless() { startRun("endless", { theme: ["day", "sunset", "night"][Math.floor(Math.random() * 3)], density: 0.38 }); }
+function startMission(n) {
+  curMission = n;
+  const cfg = missionConfig(n);
+  startRun("mission", { theme: cfg.theme, density: cfg.density, trafficKmh: cfg.trafficKmh });
+}
+function startDaily(dateStr) {
+  curDailyDate = dateStr;
+  const cfg = dailyConfig(dateStr);
+  startRun("daily", { theme: cfg.theme, density: 0.52, trafficKmh: 8, seed: cfg.seed });
+}
+
+function goalText() {
+  if (mode === "mission") {
+    const cfg = missionConfig(curMission);
+    const unit = cfg.type === "dist" ? " m" : cfg.type === "survive" ? " s" : "";
+    return t("hudGoal")(fmt(missionProgress(cfg, run)), fmt(cfg.target), unit);
+  }
+  if (mode === "daily") return t("hudGoal")(fmt(run.dist), fmt(dailyConfig(curDailyDate).target), " m");
+  return t("bestW") + ": " + fmt(save.bestScore);
+}
+
+function updateHUD() {
+  $("hudSpeed").textContent = Math.round(run ? run.speed : 0) + " km/h";
+  $("hudScore").textContent = t("scoreW") + ": " + fmt(run ? run.score : 0);
+  $("hudCoins").textContent = "🪙 " + fmt(save.coins);
+  $("nitroN").textContent = save.nitro;
+  $("heroCar").src = IMG_DIR + car().id + ".png";
+  if (performance.now() < flashUntil) $("hudNote").textContent = flashNote;
+  else if (playing && run) $("hudNote").textContent = goalText() + (mode !== "endless" ? " · ❤️".repeat(Math.max(0, run.lives)) : "");
+  else $("hudNote").textContent = "";
+}
+function flash(msg) { flashNote = msg; flashUntil = performance.now() + 1600; updateHUD(); }
+
+/* ================= Simulation ================= */
+function stepRun(dt) {
+  const c = car();
+  // steering
+  let steer = steerTouch;
+  if (keys.ArrowLeft || keys.KeyA) steer -= 1;
+  if (keys.ArrowRight || keys.KeyD) steer += 1;
+  if (dragU != null) {
+    const diff = dragU - run.u;
+    steer = Math.max(-1, Math.min(1, diff * 2.4));
+    if (Math.abs(diff) < 0.02) steer = 0;
+  }
+  const steerRate = c.handling * (0.55 + Math.min(1, run.speed / 160) * 0.75);
+  run.u = Math.max(-1.62, Math.min(1.62, run.u + steer * steerRate * dt));
+  run.steerVis += ((steer * 0.16) - run.steerVis) * Math.min(1, dt * 8);
+
+  // speed
+  const braking = keys.ArrowDown || keys.KeyS || brakeHeld;
+  const boosting = run.nitroT > 0;
+  if (boosting) run.nitroT -= dt;
+  const topSpeed = c.top + (boosting ? 48 : 0);
+  if (braking) run.speed = Math.max(38, run.speed - 95 * dt);
+  else if (run.speed < topSpeed) run.speed = Math.min(topSpeed, run.speed + c.accel * (boosting ? 1.7 : 1) * dt);
+  else run.speed = Math.max(topSpeed, run.speed - 26 * dt);
+  const v = run.speed / 3.6;                       // m/s
+  run.dist += v * dt;
+  run.time += dt;
+  run.score += v * dt * (run.speed / 55) * (boosting ? 2 : 1);
+  if (run.invulnT > 0) run.invulnT -= dt;
+  if (run.comboT > 0) { run.comboT -= dt; if (run.comboT <= 0) run.combo = 0; }
+
+  // difficulty ramp in endless
+  const density = mode === "endless" ? Math.min(0.8, 0.38 + run.dist / 12000) : run.density;
+
+  // spawning traffic
+  run.spawnTimer -= dt * (0.55 + run.speed / 130);
+  if (run.spawnTimer <= 0) {
+    run.spawnTimer = 1.15 + rng() * 0.9;
+    const veh = pickSpawn(rng, run.vehicles, density, run.kmhBonus);
+    if (veh) run.vehicles.push(veh);
+  }
+  // pickups: coin lines and nitro cans
+  run.pickupTimer -= dt;
+  if (run.pickupTimer <= 0) {
+    run.pickupTimer = 5 + rng() * 6;
+    const lane = Math.floor(rng() * 4);
+    if (rng() < 0.22) run.pickups.push({ kind: "nitro", lane, z: SPAWN_Z });
+    else for (let i = 0; i < 5; i++) run.pickups.push({ kind: "coin", lane, z: SPAWN_Z + i * 7 });
+  }
+
+  // move traffic relative to player (with same-lane speed matching)
+  const prevZs = new Map(run.vehicles.map(veh => [veh, veh.z]));
+  stepTraffic(run.vehicles, v, dt);
+  for (const veh of run.vehicles) {
+    const prevZ = prevZs.get(veh);
+    if (!veh.passed && prevZ > 0 && veh.z <= 0) {
+      veh.passed = true;
+      run.overtakes++;
+      run.score += 50 * (boosting ? 2 : 1);
+      if (isNearMiss(run.u, veh, run.speed) && run.invulnT <= 0) {
+        run.nearMisses++;
+        run.combo++; run.comboT = 4;
+        const bonus = 150 * Math.min(5, run.combo) * (boosting ? 2 : 1);
+        run.score += bonus;
+        flash(t("nearMiss")(bonus) + (run.combo > 1 ? " " + t("comboW")(run.combo) : ""));
+        sfx("whoosh");
+        spawnFloater(run.u, 6, "+" + bonus, "#ffd94d");
+      }
+    }
+    if (run.invulnT <= 0 && collides(run.u, veh)) { onCrash(veh); return; }
+  }
+  run.vehicles = run.vehicles.filter(veh => veh.z > DESPAWN_Z && veh.z < SPAWN_Z + 90);
+
+  // pickups
+  for (const p of run.pickups) {
+    p.z -= v * dt;
+    if (!p.got && Math.abs(p.z) < 2.4 && Math.abs(run.u - LANE_U[p.lane]) < 0.58) {
+      p.got = true;
+      if (p.kind === "coin") { run.coinsGot++; save.coins++; run.score += 25; sfx("coin"); spawnFloater(run.u, 5, "+1 🪙", "#ffe98a"); }
+      else { save.nitro++; flash("🔥 +1 " + t("nitro")); sfx("nitro"); spawnFloater(run.u, 5, "🔥", "#7dd3fc"); }
+      persist();
+    }
+  }
+  run.pickups = run.pickups.filter(p => !p.got && p.z > DESPAWN_Z);
+
+  // scenery
+  sceneryTimer -= dt * (0.4 + run.speed / 90);
+  if (sceneryTimer <= 0) {
+    sceneryTimer = 0.5 + rng() * 0.8;
+    const kinds = theme === "day" ? ["prop-palm", "prop-tree", "prop-pine", "prop-sign"]
+      : theme === "sunset" ? ["prop-palm", "prop-cone", "prop-sign", "prop-barrier"]
+      : ["prop-sign", "prop-barrier", "prop-cone", "prop-pine"];
+    scenery.push({ kind: kinds[Math.floor(rng() * kinds.length)], side: rng() < 0.5 ? -1 : 1, off: 2.45 + rng() * 0.9, z: SPAWN_Z });
+  }
+  for (const s of scenery) s.z -= v * dt;
+  scenery = scenery.filter(s => s.z > DESPAWN_Z);
+
+  // engine sound pitch
+  if (soundOn && playing) {
+    engineSnd.playbackRate = 0.75 + (run.speed / 240) * 1.15;
+    engineSnd.volume = 0.16;
+  }
+
+  // win checks
+  if (mode === "mission") {
+    const cfg = missionConfig(curMission);
+    if (missionProgress(cfg, run) >= cfg.target) { finishMission(cfg); return; }
+  } else if (mode === "daily") {
+    if (run.dist >= dailyConfig(curDailyDate).target) { finishDaily(); return; }
+  }
+}
+
+function onCrash(veh) {
+  run.crashes++;
+  run.combo = 0;
+  shake = 14;
+  sfx("crash");
+  burst(run.u, 2, 26);
+  run.vehicles = run.vehicles.filter(x => x !== veh);
+  if (run.lives > 1) {
+    run.lives--;
+    run.invulnT = 2.2;
+    run.speed = Math.min(run.speed, 62);
+    flash(t("crashLife")(run.lives));
+    updateHUD();
+    return;
+  }
+  endRun(false);
+}
+
+function bankRun() {
+  save.games++;
+  save.totalOvertakes += run.overtakes;
+  save.totalNear += run.nearMisses;
+  const isBest = run.score > save.bestScore;
+  if (isBest) save.bestScore = Math.floor(run.score);
+  if (run.dist > save.bestDist) save.bestDist = Math.floor(run.dist);
+  persist();
+  return isBest;
+}
+
+function endRun(won) {
+  if (runOver) return;
+  runOver = true; playing = false;
+  engineSnd.volume = 0;
+  const isBest = bankRun();
+  if (mode === "mission" && !won) {
+    const cfg = missionConfig(curMission);
+    const unit = cfg.type === "dist" ? " m" : cfg.type === "survive" ? " s" : "";
+    $("overTitle").textContent = t("overTitle");
+    $("overText").textContent = t("missionFail")(fmt(missionProgress(cfg, run)), fmt(cfg.target), unit);
+  } else {
+    $("overTitle").textContent = t("overTitle");
+    $("overText").textContent = t("overText")(fmt(run.score), fmt(run.dist), fmt(save.bestScore)) + (isBest ? " " + t("newBest") : "");
+  }
+  sfx("gameover");
+  updateHUD(); refreshStartStats();
+  setTimeout(() => showOverlay("overOverlay"), 650);
+}
+
+function finishMission(cfg) {
+  if (runOver) return;
+  runOver = true; playing = false;
+  engineSnd.volume = 0;
+  const stars = missionStars(cfg, run);
+  const prev = save.missionStars[curMission] || 0;
+  if (stars > prev) save.missionStars[curMission] = stars;
+  if (curMission >= save.missionUnlocked && curMission < 40) save.missionUnlocked = curMission + 1;
+  const coinsEarned = cfg.reward + (stars - prev > 0 ? (stars - prev) * 25 : 0);
+  save.coins += coinsEarned;
+  bankRun();
+  $("winTitle").textContent = t("winTitle");
+  $("winStars").innerHTML = [1, 2, 3].map(i => `<span class="s${i}${i <= stars ? "" : " off"}">★</span>`).join("");
+  $("winText").textContent = t("winText")(fmt(run.score), coinsEarned);
+  $("nextBtn").style.display = curMission < 40 ? "" : "none";
+  sfx("win");
+  celebrate();
+  updateHUD(); refreshStartStats();
+  setTimeout(() => showOverlay("winOverlay"), 950);
+}
+
+function finishDaily() {
+  if (runOver) return;
+  runOver = true; playing = false;
+  engineSnd.volume = 0;
+  const first = !save.dailyDone[curDailyDate];
+  save.dailyDone[curDailyDate] = Math.max(save.dailyDone[curDailyDate] || 0, Math.floor(run.score));
+  const coinsEarned = first ? 100 : 25;
+  save.coins += coinsEarned;
+  bankRun();
+  $("winTitle").textContent = t("dailyWinTitle");
+  $("winStars").innerHTML = [1, 2, 3].map(i => `<span class="s${i}">★</span>`).join("");
+  $("winText").textContent = t("winText")(fmt(run.score), coinsEarned);
+  $("nextBtn").style.display = "none";
+  sfx("win");
+  celebrate();
+  updateHUD(); refreshStartStats();
+  setTimeout(() => showOverlay("winOverlay"), 950);
+}
+
+/* ================= Particles & floaters ================= */
+function burst(u, z, n) {
+  for (let i = 0; i < n; i++) {
+    particles.push({
+      u: u + (Math.random() - 0.5) * 0.7, z: z + (Math.random() - 0.5) * 3,
+      vu: (Math.random() - 0.5) * 2.4, vz: (Math.random() - 0.5) * 14,
+      life: 0.7 + Math.random() * 0.6, img: Math.random() < 0.6 ? "coin" : "prop-cone", spin: Math.random() * 6.28
+    });
+  }
+}
+function celebrate() {
+  for (let i = 0; i < 46; i++) {
+    particles.push({
+      u: (Math.random() - 0.5) * 3.6, z: 4 + Math.random() * 46,
+      vu: (Math.random() - 0.5) * 0.8, vz: -(6 + Math.random() * 10),
+      life: 1.4 + Math.random(), img: ["coin", "nitro", "chest"][i % 3], spin: Math.random() * 6.28
+    });
+  }
+}
+function spawnFloater(u, z, text, color) { floaters.push({ u, z, text, color, life: 1.1 }); }
+
+/* ================= Rendering ================= */
+function proj(z) {
+  const p = z / (z + 40), tt = Math.pow(Math.max(0, p), 0.85);
+  return {
+    y: BOTTOM_Y - (BOTTOM_Y - HORIZON_Y) * tt,
+    halfW: BOTTOM_HALF * (1 - 0.76 * tt),
+    scale: 1 - 0.86 * tt
+  };
+}
+function xAt(u, halfW) { return W / 2 + (u / ROAD_HALF) * halfW; }
+
+function drawRoad() {
+  const road = IMGS.road;
+  const dist = run ? run.dist : (performance.now() / 90);
+  const sliceH = 7;
+  for (let y = HORIZON_Y; y < H + sliceH; y += sliceH) {
+    const q = Math.pow(Math.max(0, Math.min(1, (BOTTOM_Y - y) / (BOTTOM_Y - HORIZON_Y))), 1 / 0.85);
+    const z = q >= 0.999 ? 400 : 40 * q / (1 - q);
+    const pr = proj(Math.min(z, 400));
+    const v = ((dist + z) / 14) % 1;
+    const texY = v * road.height;
+    const texH = Math.max(2, road.height * (sliceH / (H - HORIZON_Y)) * (1.6 - q));
+    if (road.complete && road.naturalWidth) {
+      ctx.drawImage(road, 0, texY, road.width, Math.min(texH, road.height - texY),
+        W / 2 - pr.halfW, y, pr.halfW * 2, sliceH + 1);
+    }
+  }
+}
+
+function drawSprite(img, u, z, wPx, rot) {
+  if (!img || !img.complete || !img.naturalWidth) return;
+  const pr = proj(Math.max(0, z));
+  const w = wPx * pr.scale, h = w * img.naturalHeight / img.naturalWidth;
+  const x = xAt(u, pr.halfW), y = pr.y;
+  ctx.save();
+  ctx.translate(x, y - h / 2);
+  if (rot) ctx.rotate(rot);
+  ctx.drawImage(img, -w / 2, -h / 2, w, h);
+  ctx.restore();
+}
+
+function draw() {
+  ctx.clearRect(0, 0, W, H);
+  ctx.save();
+  if (shake > 0) { ctx.translate((Math.random() - 0.5) * shake, (Math.random() - 0.5) * shake); shake *= 0.86; if (shake < 0.4) shake = 0; }
+  const bg = IMGS["bg-" + theme];
+  if (bg && bg.complete && bg.naturalWidth) ctx.drawImage(bg, 0, 0, W, H);
+  else { ctx.fillStyle = "#16204a"; ctx.fillRect(0, 0, W, H); }
+  drawRoad();
+
+  // world objects sorted far -> near
+  const items = [];
+  for (const s of scenery) items.push({ z: s.z, draw: () => drawSprite(IMGS[s.kind], s.side * s.off, s.z, 118) });
+  if (run) {
+    for (const p of run.pickups) items.push({ z: p.z, draw: () => {
+      const bob = Math.sin(performance.now() / 220 + p.z) * 0.12;
+      drawSprite(IMGS[p.kind], LANE_U[p.lane], p.z, p.kind === "coin" ? 44 : 52, bob * 0.4);
+    }});
+    for (const veh of run.vehicles) items.push({ z: veh.z, draw: () => {
+      const wPx = veh.type >= 4 ? 122 : 116;
+      drawSprite(IMGS[VEH_TYPES[veh.type].id], LANE_U[veh.lane], veh.z, wPx);
+    }});
+  }
+  items.sort((a, b) => b.z - a.z).forEach(it => it.draw());
+
+  // player
+  if (run && (playing || runOver)) {
+    const blink = run.invulnT > 0 && Math.floor(performance.now() / 110) % 2 === 0;
+    if (!blink) {
+      if (run.nitroT > 0) {  // nitro flames from generated nitro sprite
+        drawSprite(IMGS.nitro, run.u - 0.2, -2.6, 34, Math.PI);
+        drawSprite(IMGS.nitro, run.u + 0.2, -2.6, 34, Math.PI);
+      }
+      drawSprite(IMGS[car().id], run.u, 0, 122, run.steerVis);
+    }
+  }
+
+  // particles & floaters
+  for (const p of particles) drawSprite(IMGS[p.img], p.u, Math.max(0, p.z), 30, p.spin);
+  ctx.textAlign = "center";
+  for (const f of floaters) {
+    const pr = proj(Math.max(0, f.z));
+    ctx.font = "800 " + Math.round(21 * pr.scale + 6) + "px system-ui, sans-serif";
+    ctx.fillStyle = f.color;
+    ctx.strokeStyle = "rgba(7,10,28,.75)"; ctx.lineWidth = 4;
+    const x = xAt(f.u, pr.halfW), y = pr.y - 90 * pr.scale - (1.1 - f.life) * 46;
+    ctx.strokeText(f.text, x, y); ctx.fillText(f.text, x, y);
+  }
+
+  // nitro speed streaks (VFX)
+  if (run && run.nitroT > 0 && playing) {
+    ctx.strokeStyle = "rgba(160,225,255,.5)"; ctx.lineWidth = 3;
+    for (let i = 0; i < 14; i++) {
+      const x = Math.random() * W, y = Math.random() * H, l = 40 + Math.random() * 90;
+      ctx.beginPath(); ctx.moveTo(x, y); ctx.lineTo(x, y + l); ctx.stroke();
+    }
+  }
+
+  // countdown
+  if (playing && countdown > 0) {
+    const n = Math.ceil(countdown - 0.2);
+    ctx.font = "900 92px system-ui, sans-serif";
+    ctx.fillStyle = n <= 0 ? "#7CFC9A" : "#ffd94d";
+    ctx.strokeStyle = "rgba(7,10,28,.8)"; ctx.lineWidth = 10;
+    const label = n <= 0 ? t("countdownGo") : String(n);
+    ctx.strokeText(label, W / 2, H * 0.42); ctx.fillText(label, W / 2, H * 0.42);
+  }
+  ctx.restore();
+}
+
+let brakeHeld = false;
+function loop(ts) {
+  requestAnimationFrame(loop);
+  const dt = Math.min(0.05, lastTs ? (ts - lastTs) / 1000 : 0.016);
+  lastTs = ts;
+  if (playing && !paused && !runOver) {
+    if (countdown > 0) {
+      const before = Math.ceil(countdown - 0.2);
+      countdown -= dt;
+      const after = Math.ceil(countdown - 0.2);
+      if (after !== before) sfx(after <= 0 ? "go" : "beep");
+      if (countdown <= 0) { countdown = 0; flash(t("countdownGo")); }
+    } else {
+      stepRun(dt);
+    }
+    updateHUD();
+  }
+  for (const p of particles) { p.life -= dt; p.u += p.vu * dt; p.z += p.vz * dt; p.spin += dt * 5; }
+  particles = particles.filter(p => p.life > 0);
+  for (const f of floaters) f.life -= dt;
+  floaters = floaters.filter(f => f.life > 0);
+  draw();
+}
+
+/* ================= Overlays & retention UI ================= */
+const OVERLAYS = ["startOverlay", "missionsOverlay", "garageOverlay", "winOverlay", "overOverlay", "pauseOverlay", "giftOverlay", "chestOverlay"];
+function showOverlay(id) {
+  OVERLAYS.forEach(o => $(o).classList.toggle("hidden", o !== id));
+  if (id === "startOverlay") refreshStartStats();
+}
+
+function refreshStartStats() {
+  $("statsBox").innerHTML = t("statsLine")(fmt(save.bestScore), fmt(save.bestDist), fmt(save.totalOvertakes), fmt(save.totalNear), totalStars());
+  const nextChest = CHEST_AT.find(s => totalStars() >= s && !save.chestsClaimed.includes(s));
+  $("chestBtn").style.display = nextChest ? "" : "none";
+  const upcoming = CHEST_AT.find(s => !save.chestsClaimed.includes(s));
+  const line = upcoming != null ? t("chestNext")(totalStars(), upcoming) : t("chestAll")(totalStars());
+  $("chestRow").innerHTML = `<img src="${IMG_DIR}chest.png" alt="" class="${nextChest ? "chest-ready" : ""}"><span>${line}</span>`;
+  $("chestRow2").innerHTML = $("chestRow").innerHTML;
+  updateHUD();
+}
+
+function goalLabel(cfg) {
+  if (cfg.type === "dist") return t("goalDist")(fmt(cfg.target));
+  if (cfg.type === "over") return t("goalOver")(cfg.target);
+  if (cfg.type === "near") return t("goalNear")(cfg.target);
+  if (cfg.type === "survive") return t("goalSurvive")(cfg.target);
+  return t("goalScore")(fmt(cfg.target));
+}
+function buildMissions() {
+  const grid = $("lvlGrid");
+  grid.innerHTML = "";
+  for (let n = 1; n <= 40; n++) {
+    const cfg = missionConfig(n);
+    const stars = save.missionStars[n] || 0;
+    const btn = document.createElement("button");
+    btn.disabled = n > save.missionUnlocked;
+    if (n === save.missionUnlocked) btn.className = "cur";
+    btn.innerHTML = `${n}<span class="goal">${goalLabel(cfg)}</span><span class="st">${"★".repeat(stars)}<span class="off">${"★".repeat(3 - stars)}</span></span>`;
+    btn.onclick = () => { sfx("click"); startMusic(); goFullscreen(); startMission(n); };
+    grid.appendChild(btn);
+  }
+  refreshStartStats();
+}
+
+function buildGarage() {
+  $("garageCoins").innerHTML = `🪙 <b>${fmt(save.coins)}</b> ${t("coinsW")}`;
+  const grid = $("carGrid");
+  grid.innerHTML = "";
+  CARS.forEach((c, i) => {
+    const owned = save.carsOwned.includes(i);
+    const card = document.createElement("div");
+    card.className = "car-card" + (save.car === i ? " sel" : "") + (owned ? "" : " locked");
+    card.innerHTML = `<img src="${IMG_DIR}${c.id}.png" alt="">
+      <span class="nm">${t("carNames")[i]}</span>
+      <span class="stat">${t("speedW")} ${c.top} km/h<br>${t("handlingW")} ${"●".repeat(Math.round(c.handling))}${"○".repeat(4 - Math.round(c.handling))}</span>
+      <span class="price">${save.car === i ? t("selectedW") : owned ? t("selectW") : "🪙 " + fmt(c.price)}</span>`;
+    card.onclick = () => {
+      sfx("click");
+      if (owned) { save.car = i; persist(); }
+      else if (buyCar(save, i)) { persist(); flash(t("boughtCar")(t("carNames")[i])); sfx("chest"); celebrate(); }
+      else { flash(t("notEnough")); return; }
+      buildGarage(); updateHUD();
+    };
+    grid.appendChild(card);
+  });
+  $("nitroPackBtn").textContent = t("nitroPack")(NITRO_PACK_PRICE) + ` · 🔥 ${save.nitro}`;
+}
+
+let calOffset = 0;
+function buildGift() {
+  const now = new Date();
+  $("giftTitle").textContent = t("giftTitle");
+  // streak bookkeeping: touching the gift panel on a new day advances the streak
+  const today = todayStr(now);
+  if (save.streakLast !== today) {
+    const yest = todayStr(new Date(now.getTime() - 86400000));
+    save.streakCount = save.streakLast === yest ? save.streakCount + 1 : 1;
+    save.streakLast = today;
+    persist();
+  }
+  const claimable = Object.keys(STREAK_GIFTS).map(Number).filter(d => save.streakCount >= d && !save.streakClaimed.includes(d));
+  const nextGift = Object.keys(STREAK_GIFTS).map(Number).find(d => save.streakCount < d);
+  let html = `<p>${t("giftIntro")}</p><p>${t("streakLine")(save.streakCount, nextGift)}</p>`;
+  if (claimable.length) {
+    const d = claimable[0], g = STREAK_GIFTS[d];
+    html += `<p class="reward-line">${t("streakReady")(d)} ${t("giftReward")(g.coins, g.nitro)}</p>
+             <button class="big-btn" id="claimStreakBtn">${t("claimGift")}</button>`;
+  }
+  $("giftText").innerHTML = html;
+  const claimBtn = $("claimStreakBtn");
+  if (claimBtn) claimBtn.onclick = () => {
+    const d = claimable[0], g = STREAK_GIFTS[d];
+    save.streakClaimed.push(d);
+    save.coins += g.coins; save.nitro += g.nitro;
+    persist(); sfx("chest"); celebrate();
+    buildGift(); updateHUD();
+  };
+  // month calendar of daily completions
+  const base = new Date(now.getFullYear(), now.getMonth() + calOffset, 1);
+  const y = base.getFullYear(), m = base.getMonth();
+  const monthName = base.toLocaleDateString(lang === "ar" ? "ar" : lang === "fr" ? "fr-FR" : "en-US", { month: "long", year: "numeric" });
+  $("calHead").innerHTML = `<button class="icon-btn" id="calPrev" style="background:#18204a;border:1px solid #2a3565;color:#fff;border-radius:50%;width:32px;height:32px;cursor:pointer">‹</button>
+    <span>${monthName}</span>
+    <button class="icon-btn" id="calNext" style="background:#18204a;border:1px solid #2a3565;color:#fff;border-radius:50%;width:32px;height:32px;cursor:pointer">›</button>`;
+  $("calPrev").onclick = () => { calOffset--; buildGift(); };
+  $("calNext").onclick = () => { if (calOffset < 0) { calOffset++; buildGift(); } };
+  const grid = $("calGrid");
+  grid.innerHTML = "";
+  const firstDow = (new Date(y, m, 1).getDay() + 6) % 7;
+  const days = new Date(y, m + 1, 0).getDate();
+  for (let i = 0; i < firstDow; i++) grid.innerHTML += `<span class="blank"></span>`;
+  for (let d = 1; d <= days; d++) {
+    const ds = todayStr(new Date(y, m, d));
+    const done = save.dailyDone[ds] != null;
+    const isToday = ds === today;
+    const future = ds > today;
+    const btn = document.createElement("button");
+    btn.className = done ? "done" : isToday ? "today" : future ? "locked" : "";
+    btn.disabled = future;
+    btn.innerHTML = `${d}<span class="sub">${done ? "👑 " + fmt(save.dailyDone[ds]) : isToday ? "▶" : ""}</span>`;
+    if (!future) btn.onclick = () => { sfx("click"); startMusic(); goFullscreen(); startDaily(ds); };
+    grid.appendChild(btn);
+  }
+  const box = $("giftBox");
+  box.style.display = "";
+  box.innerHTML = `📅 ${t("dailyGoalW")(fmt(dailyConfig(today).target))}${save.dailyDone[today] != null ? " · " + t("dailyDoneW") : ""}`;
+}
+
+function openChest() {
+  const at = CHEST_AT.find(s => totalStars() >= s && !save.chestsClaimed.includes(s));
+  if (at == null) return;
+  const r = chestReward(at);
+  $("chestText").textContent = t("chestText")(at, r.coins, r.nitro);
+  showOverlay("chestOverlay");
+  $("chestClaimBtn").onclick = () => {
+    save.chestsClaimed.push(at);
+    save.coins += r.coins; save.nitro += r.nitro;
+    persist(); sfx("chest"); celebrate();
+    showOverlay("startOverlay");
+  };
+}
+
+/* ================= Language ================= */
+const LANG_CYCLE = ["en", "ar", "fr"];
+function setLang(l) {
+  lang = l; save.lang = l; persist();
+  document.documentElement.lang = l;
+  document.documentElement.dir = l === "ar" ? "rtl" : "ltr";
+  document.querySelectorAll("[data-i18n]").forEach(el => {
+    const v = t(el.dataset.i18n);
+    if (typeof v === "string") el.textContent = v;
+  });
+  document.querySelectorAll(".legal-link").forEach(a => {
+    a.href = "../../../" + (l === "en" ? "" : l + "/") + a.dataset.page + ".html";
+  });
+  $("backBtn").href = "../../../" + (l === "en" ? "" : l + "/");
+  $("langBtn").textContent = l === "ar" ? "ع" : l.toUpperCase();
+  $("soundBtn").textContent = soundOn ? "🔊" : "🔇";
+  updateHUD(); refreshStartStats();
+}
+
+/* ================= Audio helpers ================= */
+function sfx(name) {
+  if (!soundOn) return;
+  const a = SFX[name];
+  if (!a) return;
+  try { a.playbackRate = 1; a.currentTime = 0; a.play().catch(() => {}); } catch (e) {}
+}
+function startMusic() {
+  if (!soundOn) return;
+  music.play().catch(() => {});
+  engineSnd.play().catch(() => {});
+}
+
+/* ================= Fullscreen ================= */
+function goFullscreen() {
+  const st = $("stage");
+  try {
+    if (!document.fullscreenElement && st.requestFullscreen) st.requestFullscreen().catch(() => {});
+  } catch (e) {}
+}
+function toggleFullscreen() {
+  if (document.fullscreenElement) document.exitFullscreen().catch(() => {});
+  else goFullscreen();
+}
+
+function useNitro() {
+  if (!playing || paused || runOver || countdown > 0) return;
+  if (run.nitroT > 0) return;
+  if (save.nitro <= 0) { flash(t("notEnough")); return; }
+  save.nitro--; persist();
+  run.nitroT = 3.5;
+  sfx("nitro");
+  updateHUD();
+}
+function retryRun() {
+  if (mode === "mission") startMission(curMission);
+  else if (mode === "daily") startDaily(curDailyDate);
+  else startEndless();
+}
+
+/* ================= Wiring ================= */
+$("endlessBtn").onclick = () => { sfx("click"); startMusic(); goFullscreen(); startEndless(); };
+$("missionsBtn").onclick = () => { sfx("click"); buildMissions(); showOverlay("missionsOverlay"); };
+$("garageBtn").onclick = () => { sfx("click"); buildGarage(); showOverlay("garageOverlay"); };
+$("dailyBtn").onclick = () => { sfx("click"); startMusic(); goFullscreen(); startDaily(todayStr()); };
+$("giftBtn").onclick = () => { sfx("click"); buildGift(); showOverlay("giftOverlay"); };
+$("missionsGiftBtn").onclick = () => { sfx("click"); buildGift(); showOverlay("giftOverlay"); };
+$("chestBtn").onclick = () => openChest();
+$("chestRow").onclick = () => openChest();
+$("chestRow2").onclick = () => openChest();
+$("chestCloseBtn").onclick = () => { sfx("click"); showOverlay(playing && !runOver ? null : "startOverlay"); };
+$("missionsCloseBtn").onclick = () => { sfx("click"); showOverlay(playing && !runOver ? null : "startOverlay"); };
+$("garageCloseBtn").onclick = () => { sfx("click"); showOverlay(playing && !runOver ? null : "startOverlay"); };
+$("giftCloseBtn").onclick = () => { sfx("click"); showOverlay(playing && !runOver ? null : "startOverlay"); };
+$("nitroPackBtn").onclick = () => {
+  sfx("click");
+  if (buyNitroPack(save)) { persist(); sfx("coin"); } else flash(t("notEnough"));
+  buildGarage(); updateHUD();
+};
+$("nextBtn").onclick = () => { sfx("click"); if (curMission < 40) startMission(curMission + 1); };
+$("winRetryBtn").onclick = () => { sfx("click"); retryRun(); };
+$("winMenuBtn").onclick = () => { sfx("click"); playing = false; refreshStartStats(); showOverlay("startOverlay"); };
+$("overRetryBtn").onclick = () => { sfx("click"); startMusic(); retryRun(); };
+$("overMenuBtn").onclick = () => { sfx("click"); playing = false; refreshStartStats(); showOverlay("startOverlay"); };
+$("pauseBtn").onclick = () => { if (playing && !runOver) { sfx("click"); paused = true; engineSnd.volume = 0; showOverlay("pauseOverlay"); } };
+$("resumeBtn").onclick = () => { sfx("click"); paused = false; showOverlay(null); };
+$("pauseRetryBtn").onclick = () => { sfx("click"); paused = false; retryRun(); };
+$("pauseMissionsBtn").onclick = () => { sfx("click"); paused = false; playing = false; buildMissions(); showOverlay("missionsOverlay"); };
+$("pauseMenuBtn").onclick = () => { sfx("click"); playing = false; paused = false; refreshStartStats(); showOverlay("startOverlay"); };
+$("nitroBtn").onclick = () => useNitro();
+$("langBtn").onclick = () => {
+  const nxt = LANG_CYCLE[(LANG_CYCLE.indexOf(lang) + 1) % LANG_CYCLE.length];
+  setLang(nxt);
+  sfx("click");
+};
+$("soundBtn").onclick = () => {
+  soundOn = !soundOn;
+  save.sound = soundOn; persist();
+  if (!soundOn) { music.pause(); engineSnd.volume = 0; }
+  else if (playing) startMusic();
+  $("soundBtn").textContent = soundOn ? "🔊" : "🔇";
+};
+$("fullBtn").onclick = () => toggleFullscreen();
+$("backBtn").addEventListener("click", e => {
+  if (document.fullscreenElement) {
+    e.preventDefault();
+    const href = $("backBtn").href;
+    document.exitFullscreen().catch(() => {});
+    setTimeout(() => { window.location.href = href; }, 60);
+  }
+});
+
+/* Steering input: drag on canvas, hold buttons, keyboard. */
+function canvasU(clientX) {
+  const r = canvas.getBoundingClientRect();
+  const x = (clientX - r.left) / r.width * W;
+  return Math.max(-1.62, Math.min(1.62, (x - W / 2) / (BOTTOM_HALF / ROAD_HALF)));
+}
+let dragging = false;
+canvas.addEventListener("pointerdown", e => { dragging = true; dragU = canvasU(e.clientX); canvas.setPointerCapture(e.pointerId); });
+canvas.addEventListener("pointermove", e => { if (dragging) dragU = canvasU(e.clientX); });
+["pointerup", "pointercancel"].forEach(ev => canvas.addEventListener(ev, () => { dragging = false; dragU = null; }));
+function holdButton(id, on, off) {
+  const el = $(id);
+  const start = e => { e.preventDefault(); el.classList.add("held"); on(); };
+  const end = () => { el.classList.remove("held"); off(); };
+  el.addEventListener("pointerdown", start);
+  ["pointerup", "pointerleave", "pointercancel"].forEach(ev => el.addEventListener(ev, end));
+}
+holdButton("leftBtn", () => steerTouch = -1, () => { if (steerTouch === -1) steerTouch = 0; });
+holdButton("rightBtn", () => steerTouch = 1, () => { if (steerTouch === 1) steerTouch = 0; });
+holdButton("brakeBtn", () => brakeHeld = true, () => brakeHeld = false);
+window.addEventListener("keydown", e => {
+  keys[e.code] = true;
+  if (e.code === "Space") { e.preventDefault(); useNitro(); }
+  if (e.code === "KeyP" || e.code === "Escape") $("pauseBtn").click();
+});
+window.addEventListener("keyup", e => { keys[e.code] = false; });
+
+/* ================= Splash & init ================= */
+let splashDone = false;
+function dismissSplash() {
+  if (splashDone) return;
+  splashDone = true;
+  $("splash").classList.add("gone");
+  setTimeout(() => $("splash").remove(), 500);
+}
+$("splash").addEventListener("pointerdown", () => { dismissSplash(); startMusic(); });
+setTimeout(dismissSplash, 1850);
+
+run = newRun({ lives: 1, density: 0.42, trafficKmh: 0 });
+setLang(lang);
+updateHUD();
+refreshStartStats();
+showOverlay("startOverlay");
+requestAnimationFrame(loop);
+</script>
+<script>
+/* GoPlayNova: one-button language cycle navigates to the localized game page. */
+(function(){
+  document.addEventListener('click', function(e){
+    var b = e.target && e.target.closest ? e.target.closest('#langBtn') : null;
+    if (!b) return;
+    e.preventDefault(); e.stopPropagation();
+    var p = location.pathname;
+    var m = p.match(/\/(ar|fr)\/games\/([^\/]+)\//);
+    var cur = m ? m[1] : 'en';
+    var slug = m ? m[2] : (p.match(/\/games\/([^\/]+)\//) || [])[1];
+    if (!slug) return;
+    var order = ['en','ar','fr'];
+    var next = order[(order.indexOf(cur) + 1) % 3];
+    var base = p.replace(/\/(ar|fr)?\/?games\/[^\/]+\/.*/, '/');
+    location.href = base + (next === 'en' ? '' : next + '/') + 'games/' + slug + '/';
+  }, true);
+})();
+</script>
+</body>
+</html>

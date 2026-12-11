@@ -1,0 +1,1367 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+<title>Santa Gift Rescue — Jeu pull-the-pin gratuit en ligne, sans téléchargement | GoPlayNova</title>
+<meta name="description" content="Jouez à Santa Gift Rescue gratuitement en ligne — un puzzle pull-the-pin festif avec 60 niveaux faits main. Retirez les goupilles dorées dans le bon ordre, faites tomber les cadeaux jusqu&#x27;au Père Noël, refroidissez la lave et éloignez le voleur. Jeu HTML5 gratuit, sans téléchargement ni inscription.">
+<meta name="keywords" content="pull the pin, jeu du Père Noël, puzzle de Noël gratuit">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://rachidsayagh-star.github.io/goplaynova/fr/games/santa-gift-rescue/">
+<link rel="alternate" hreflang="en" href="https://rachidsayagh-star.github.io/goplaynova/games/santa-gift-rescue/">
+<link rel="alternate" hreflang="ar" href="https://rachidsayagh-star.github.io/goplaynova/ar/games/santa-gift-rescue/">
+<link rel="alternate" hreflang="fr" href="https://rachidsayagh-star.github.io/goplaynova/fr/games/santa-gift-rescue/">
+<link rel="alternate" hreflang="x-default" href="https://rachidsayagh-star.github.io/goplaynova/games/santa-gift-rescue/">>
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="GoPlayNova">
+<meta property="og:title" content="Santa Gift Rescue — Jeu pull-the-pin gratuit en ligne, sans téléchargement | GoPlayNova">
+<meta property="og:description" content="Jouez à Santa Gift Rescue gratuitement en ligne — un puzzle pull-the-pin festif avec 60 niveaux faits main. Retirez les goupilles dorées dans le bon ordre, faites tomber les cadeaux jusqu&#x27;au Père Noël, refroidissez la lave et éloignez le voleur. Jeu HTML5 gratuit, sans téléchargement ni inscription.">
+<meta property="og:url" content="https://rachidsayagh-star.github.io/goplaynova/fr/games/santa-gift-rescue/">
+<meta property="og:image" content="https://rachidsayagh-star.github.io/goplaynova/assets/images/santa-gift-rescue/thumbnail.webp">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:locale:alternate" content="ar_AR">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Santa Gift Rescue — Jeu pull-the-pin gratuit en ligne, sans téléchargement | GoPlayNova">
+<meta name="twitter:description" content="Jouez à Santa Gift Rescue gratuitement en ligne — un puzzle pull-the-pin festif avec 60 niveaux faits main. Retirez les goupilles dorées dans le bon ordre, faites tomber les cadeaux jusqu&#x27;au Père Noël, refroidissez la lave et éloignez le voleur. Jeu HTML5 gratuit, sans téléchargement ni inscription.">
+<meta name="twitter:image" content="https://rachidsayagh-star.github.io/goplaynova/assets/images/santa-gift-rescue/thumbnail.webp">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "VideoGame",
+  "name": "Santa Gift Rescue",
+  "url": "https://rachidsayagh-star.github.io/goplaynova/fr/games/santa-gift-rescue/",
+  "image": "https://rachidsayagh-star.github.io/goplaynova/assets/images/santa-gift-rescue/thumbnail.webp",
+  "description": "Jouez à Santa Gift Rescue gratuitement en ligne — un puzzle pull-the-pin festif avec 60 niveaux faits main. Retirez les goupilles dorées dans le bon ordre, faites tomber les cadeaux jusqu'au Père Noël, refroidissez la lave et éloignez le voleur. Jeu HTML5 gratuit, sans téléchargement ni inscription.",
+  "genre": [
+    "Puzzle",
+    "Logic",
+    "Christmas"
+  ],
+  "gamePlatform": [
+    "Web browser",
+    "Mobile",
+    "Desktop"
+  ],
+  "applicationCategory": "Game",
+  "operatingSystem": "Any (HTML5)",
+  "inLanguage": [
+    "fr"
+  ],
+  "isAccessibleForFree": true,
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD",
+    "availability": "https://schema.org/InStock"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "GoPlayNova",
+    "url": "https://rachidsayagh-star.github.io/goplaynova/"
+  }
+}
+</script>
+<link rel="icon" href="../../../assets/images/ui/favicon.png">
+<link rel="apple-touch-icon" href="../../../assets/images/ui/apple-touch-icon.png">
+<link rel="manifest" href="../../../manifest.json">
+<meta name="theme-color" content="#0b1026">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<script>(function(){try{if(localStorage.getItem('gpn-theme')==='light')document.documentElement.setAttribute('data-theme','light');}catch(e){}})();</script>
+<link rel="stylesheet" href="../../../assets/css/style.css">
+<style>
+  .game-wrap{max-width:1060px;margin:0 auto;padding:16px;display:flex;flex-direction:column;min-height:calc(100dvh - 130px)}
+  .game-head{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+  .lang-btns button{background:#18204a;color:#cfd6ff;border:1px solid #2a3565;border-radius:8px;padding:6px 12px;cursor:pointer;font-weight:700}
+  .lang-btns button.active{background:linear-gradient(90deg,#8b5cf6,#22d3ee);color:#fff;border-color:transparent}
+  .desc{color:#cfd6ff;line-height:1.7}
+  /* Stage: 9:16 portrait frame. The HUD lives in its own fixed-height band at the
+     top of the frame; the play area is laid out strictly below it. */
+  #stage{position:relative;display:flex;flex-direction:column;border-radius:14px;overflow:hidden;background:#0b1026;border:1px solid #2a3565;width:min(97vw,470px,calc((100dvh - 215px)*0.6 + 30px));min-width:min(97vw,280px);margin:auto}
+  .hud{flex:0 0 56px;height:56px;display:flex;flex-direction:column;justify-content:center;gap:2px;background:rgba(10,14,38,.98);padding:5px 8px calc(5px + env(safe-area-inset-bottom,0px)*0);z-index:4;box-sizing:border-box}
+  .hud-row{display:flex;gap:6px;flex-wrap:nowrap;align-items:center;justify-content:center;overflow:hidden}
+  .hud span{background:#18204a;border:1px solid #2a3565;border-radius:999px;padding:3px 10px;font-size:12.5px;font-weight:700;white-space:nowrap}
+  .hud span.hot{border-color:#ffd94d;color:#ffd94d}
+  .hud span.boost{border-color:#8b5cf6;color:#e9d5ff}
+  #hudNote{flex:0 0 15px;text-align:center;font-size:11.5px;font-weight:700;color:#ffd94d;line-height:15px;min-height:15px;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+  .board{position:relative;flex:1}
+  #game{display:block;width:100%;aspect-ratio:9/15;touch-action:none}
+  #stage:fullscreen{width:100vw;height:100dvh;border-radius:0;border:0;padding-top:env(safe-area-inset-top,0px);padding-left:env(safe-area-inset-left,0px);padding-right:env(safe-area-inset-right,0px);padding-bottom:env(safe-area-inset-bottom,0px);box-sizing:border-box;align-items:center}
+  #stage:fullscreen .hud{width:min(100vw,calc((100dvh - 56px)*0.6))}
+  #stage:fullscreen .board{width:min(100vw,calc((100dvh - 56px)*0.6))}
+  .controls{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px;justify-content:center}
+  .controls button{background:linear-gradient(90deg,#8b5cf6,#22d3ee);color:#fff;border:0;border-radius:10px;padding:11px 16px;font-weight:800;cursor:pointer}
+  .controls button.ghost{background:#18204a;color:#fff;border:1px solid #2a3565}
+  .controls button:disabled{opacity:.45;cursor:default}
+  .overlay{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;background:rgba(7,10,28,.9);text-align:center;padding:20px;z-index:6;overflow:auto}
+  .overlay.hidden{display:none}
+  .overlay h2{margin:0;color:#ffd94d}
+  .overlay p{margin:0;color:#cfd6ff;max-width:520px;line-height:1.6}
+  .overlay .big-btn{background:linear-gradient(90deg,#8b5cf6,#22d3ee);color:#fff;border:0;border-radius:10px;padding:12px 26px;font-weight:800;cursor:pointer;font-size:16px}
+  .overlay .ghost-btn{background:#18204a;color:#fff;border:1px solid #2a3565;border-radius:10px;padding:11px 20px;font-weight:700;cursor:pointer}
+  .overlay .ghost-btn:disabled{opacity:.45;cursor:default}
+  .btn-row{display:flex;gap:10px;flex-wrap:wrap;justify-content:center}
+  .note{color:#9aa3d0;font-size:13px;line-height:1.6}
+  a.back{color:#7dd3fc}
+  /* Splash screen */
+  #splash{position:absolute;inset:0;z-index:20;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;background:#0b1026;cursor:pointer;overflow:hidden}
+  #splash img.art{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;animation:splashZoom 2.2s ease-out both}
+  #splash .shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(7,10,28,.05) 40%,rgba(7,10,28,.88) 82%)}
+  #splash .splash-in{position:relative;z-index:2;display:flex;flex-direction:column;align-items:center;gap:6px;padding:22px 16px calc(20px + env(safe-area-inset-bottom,0px));animation:splashFade 1.2s ease-out both}
+  #splash h2{margin:0;font-size:30px;color:#fff;text-shadow:0 3px 14px rgba(0,0,0,.65);letter-spacing:.5px}
+  #splash .brand{display:flex;align-items:center;gap:8px;color:#ffd94d;font-weight:800;font-size:15px;text-shadow:0 2px 8px rgba(0,0,0,.6)}
+  #splash .brand img{width:26px;height:26px}
+  #splash .tap{color:#cfd6ff;font-size:13px;font-weight:700;animation:tapPulse 1.1s ease-in-out infinite}
+  #splash.gone{opacity:0;pointer-events:none;transition:opacity .45s ease}
+  @keyframes splashZoom{from{transform:scale(1.12)}to{transform:scale(1)}}
+  @keyframes splashFade{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+  @keyframes tapPulse{0%,100%{opacity:.55}50%{opacity:1}}
+  /* Win celebration */
+  .win-stars{display:flex;gap:8px;justify-content:center;font-size:46px;line-height:1}
+  .win-stars span{display:inline-block;color:#ffd94d;text-shadow:0 3px 10px rgba(255,180,0,.45);animation:starPop .55s cubic-bezier(.2,2.2,.4,1) backwards}
+  .win-stars span.s2{animation-delay:.18s}.win-stars span.s3{animation-delay:.36s}
+  .win-stars span.off{color:#39406e;text-shadow:none}
+  @keyframes starPop{from{transform:scale(0) rotate(-40deg);opacity:0}to{transform:scale(1) rotate(0);opacity:1}}
+  .win-panel{animation:panelIn .45s ease-out both}
+  @keyframes panelIn{from{opacity:0;transform:scale(.92) translateY(10px)}to{opacity:1;transform:none}}
+  /* Level select */
+  .lvl-grid{display:grid;grid-template-columns:repeat(6,1fr);gap:8px;width:100%;max-width:430px;max-height:44dvh;overflow:auto;padding:2px}
+  .lvl-grid button{background:#18204a;color:#fff;border:1px solid #2a3565;border-radius:10px;padding:7px 2px 5px;font-weight:800;cursor:pointer;font-size:14px;line-height:1.25}
+  .lvl-grid button .st{display:block;font-size:10px;color:#ffd94d;letter-spacing:1px}
+  .lvl-grid button .st .off{color:#39406e}
+  .lvl-grid button:disabled{opacity:.45;cursor:default}
+  .lvl-grid button.cur{border-color:#ffd94d}
+  .hat-row{display:flex;gap:8px;justify-content:center;flex-wrap:wrap}
+  .hat-row button{background:#18204a;border:1px solid #2a3565;border-radius:10px;padding:6px 10px;cursor:pointer;color:#cfd6ff;font-weight:700;display:flex;flex-direction:column;align-items:center;gap:2px;font-size:11px;min-width:64px}
+  .hat-row button img{width:36px;height:30px;object-fit:contain}
+  .hat-row button.sel{border-color:#ffd94d;color:#ffd94d}
+  .hat-row button:disabled{opacity:.45;cursor:default}
+  .chest-row{display:flex;align-items:center;gap:10px;justify-content:center;color:#cfd6ff;font-size:13.5px;font-weight:700}
+  .chest-row img{width:44px;height:38px;object-fit:contain}
+  .chest-ready{animation:chestPulse 1s ease-in-out infinite;cursor:pointer}
+  @keyframes chestPulse{0%,100%{transform:scale(1)}50%{transform:scale(1.13) rotate(-2deg)}}
+  .chest-big{width:130px;height:113px;object-fit:contain;animation:chestOpen .8s ease-in-out infinite alternate}
+  @keyframes chestOpen{from{transform:scale(1) rotate(-2deg)}to{transform:scale(1.07) rotate(2deg)}}
+  /* Advent / daily gift */
+  .adv-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:7px;width:100%;max-width:400px}
+  .adv-grid button{border-radius:10px;padding:8px 2px 6px;font-weight:800;cursor:pointer;font-size:13px;line-height:1.3;border:1px solid #2a3565;background:#18204a;color:#fff}
+  .adv-grid button .sub{display:block;font-size:10px;font-weight:700;color:#9aa3d0}
+  .adv-grid button.open{border-color:#ffd94d;background:#2a2140}
+  .adv-grid button.claimed{opacity:.5;cursor:default}
+  .adv-grid button.locked{opacity:.45;cursor:default}
+  .reward-line{color:#ffd94d;font-weight:800}
+  .stats-box{background:#101736;border:1px solid #2a3565;border-radius:12px;padding:10px 18px;color:#cfd6ff;font-size:14px;line-height:1.75;max-width:520px}
+  .stats-box b{color:#ffd94d}
+</style>
+<style id="play-shell-style">
+  /* Immersive play shell: pure game screen, no portal chrome above the stage */
+  .game-wrap{min-height:100dvh}
+  .hud{position:relative}
+  .hud-pills,.hud-row{padding-inline:60px}
+  .hud-corner{position:absolute;top:50%;transform:translateY(-50%);z-index:6;display:flex;align-items:center;justify-content:center;gap:4px;height:38px;min-width:38px;padding:0 9px;border-radius:999px;background:#18204a;border:1px solid #2a3565;color:#fff;font-weight:800;cursor:pointer;font-size:13px;line-height:1;font-family:inherit}
+  .hud-back{inset-inline-start:8px;font-size:26px;padding-bottom:4px}
+  .hud-lang{inset-inline-end:8px}
+  [dir="rtl"] .hud-back{transform:translateY(-50%) scaleX(-1)}
+  .hud-corner:active{transform:translateY(-50%) scale(.94)}
+  [dir="rtl"] .hud-back:active{transform:translateY(-50%) scaleX(-1) scale(.94)}
+  .game-info{max-width:760px;margin:26px auto 4px;padding:0 4px;text-align:start}
+  .game-info h1{font-size:26px;margin:0 0 8px;color:#fff}
+</style>
+</head>
+<body>
+<div class="game-wrap">
+
+  <div id="stage">
+    <div class="hud">
+      <button id="backBtn" class="hud-corner hud-back" type="button" aria-label="Back to all games">&#8249;</button>
+      <button id="langBtn" class="hud-corner hud-lang" type="button" aria-label="Switch language">&#127760; EN</button>
+      <div class="hud-row">
+        <span id="hudLevel">Level 1</span>
+        <span id="hudGifts">🎁 0/3</span>
+        <span id="hudPins">📌 1</span>
+        <span id="hudBoost" class="boost">💡 2 · ↩ 1</span>
+      </div>
+      <div id="hudNote" aria-live="polite"></div>
+    </div>
+    <div class="board">
+    <canvas id="game" width="540" height="900"></canvas>
+
+    <div id="splash">
+      <img class="art" src="../../../assets/images/santa-gift-rescue/thumbnail.webp" alt="Santa Gift Rescue">
+      <div class="shade"></div>
+      <div class="splash-in">
+        <div class="brand"><img src="../../../assets/images/ui/logo.png" alt="">GoPlayNova</div>
+        <h2>Santa Gift Rescue</h2>
+        <div class="tap" data-i18n="tapStart">Tap to start</div>
+      </div>
+    </div>
+
+    <div class="overlay" id="startOverlay">
+      <h2 data-i18n="startTitle">Ready to rescue the gifts?</h2>
+      <p data-i18n="startText">Pull the golden pins in the right order so every gift reaches Santa. Keep lava and the thief away from him — snow and water turn lava harmless!</p>
+      <div class="btn-row">
+        <button class="big-btn" id="playBtn" data-i18n="play">▶ Play</button>
+        <button class="ghost-btn" id="levelsBtn" data-i18n="levels">Levels</button>
+      </div>
+      <div class="btn-row">
+        <button class="ghost-btn" id="giftBtn">🎁 <span data-i18n="gifts">Gifts &amp; calendar</span></button>
+        <button class="ghost-btn" id="chestBtn" style="display:none">🧰 <span data-i18n="chestReady">Chest ready!</span></button>
+      </div>
+      <div class="stats-box" id="statsBox"></div>
+    </div>
+
+    <div class="overlay hidden" id="levelsOverlay">
+      <h2 data-i18n="levels">Levels</h2>
+      <div class="hat-row" id="hatRow"></div>
+      <div class="chest-row" id="chestRow"></div>
+      <div class="lvl-grid" id="lvlGrid"></div>
+      <div class="btn-row">
+        <button class="ghost-btn" id="levelsGiftBtn">🎁 <span data-i18n="gifts">Gifts &amp; calendar</span></button>
+        <button class="big-btn" id="levelsCloseBtn" data-i18n="close">Close</button>
+      </div>
+    </div>
+
+    <div class="overlay hidden" id="winOverlay">
+      <div class="win-panel" style="display:flex;flex-direction:column;align-items:center;gap:12px">
+        <h2 data-i18n="winTitle">🎉 Level complete!</h2>
+        <div class="win-stars" id="winStars"></div>
+        <p id="winText"></p>
+        <div class="btn-row">
+          <button class="big-btn" id="nextBtn" data-i18n="next">▶ Next level</button>
+          <button class="ghost-btn" id="winRetryBtn" data-i18n="retry">↻ Retry</button>
+          <button class="ghost-btn" id="winMenuBtn" data-i18n="menu">Menu</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="overlay hidden" id="loseOverlay">
+      <h2 data-i18n="loseTitle">Oh no!</h2>
+      <p id="loseText"></p>
+      <div class="btn-row">
+        <button class="big-btn" id="loseRetryBtn" data-i18n="retry">↻ Retry</button>
+        <button class="ghost-btn" id="losePinbackBtn">↩ <span data-i18n="pinback">Put a pin back</span></button>
+        <button class="ghost-btn" id="loseMenuBtn" data-i18n="menu">Menu</button>
+      </div>
+    </div>
+
+    <div class="overlay hidden" id="pauseOverlay">
+      <h2 data-i18n="pauseTitle">Paused</h2>
+      <div class="btn-row">
+        <button class="big-btn" id="resumeBtn" data-i18n="resume">▶ Resume</button>
+        <button class="ghost-btn" id="pauseRetryBtn" data-i18n="retry">↻ Retry</button>
+        <button class="ghost-btn" id="pauseMenuBtn" data-i18n="menu">Menu</button>
+      </div>
+    </div>
+
+    <div class="overlay hidden" id="giftOverlay">
+      <h2 id="giftTitle">🎁 Daily Gift</h2>
+      <p id="giftText"></p>
+      <div class="adv-grid" id="advGrid" style="display:none"></div>
+      <div class="stats-box" id="giftBox" style="display:none"></div>
+      <div class="btn-row">
+        <button class="big-btn" id="giftClaimBtn" data-i18n="claim">🎁 Claim</button>
+        <button class="ghost-btn" id="giftCloseBtn" data-i18n="close">Close</button>
+      </div>
+    </div>
+
+    <div class="overlay hidden" id="chestOverlay">
+      <h2 data-i18n="chestTitle">⭐ Star Chest!</h2>
+      <img class="chest-big" id="chestImg" src="../../../assets/images/santa-gift-rescue/chest.png" alt="Star chest">
+      <p id="chestText"></p>
+      <div class="btn-row">
+        <button class="big-btn" id="chestClaimBtn" data-i18n="claim">🎁 Claim</button>
+        <button class="ghost-btn" id="chestCloseBtn" data-i18n="close">Close</button>
+      </div>
+    </div>
+    </div>
+  </div>
+
+  <div class="controls">
+    <button id="hintBtn" class="ghost">💡 <span data-i18n="hint">Hint</span></button>
+    <button id="pinbackBtn" class="ghost">↩ <span data-i18n="pinback">Put a pin back</span></button>
+    <button id="restartBtn" class="ghost">↻ <span data-i18n="retry">Retry</span></button>
+    <button id="menuBtn" class="ghost">▦ <span data-i18n="levels">Levels</span></button>
+    <button id="pauseBtn" class="ghost">⏸ <span data-i18n="pause">Pause</span></button>
+    <button id="fullBtn" class="ghost">⛶ <span data-i18n="full">Full screen</span></button>
+    <button id="soundBtn" class="ghost">🔊 <span data-i18n="soundOn">Sound: on</span></button>
+  </div>
+  <p class="note" data-i18n="how">Comment jouer : touchez ou cliquez une broche dorée pour la retirer, puis regardez la gravité agir. Chaque cadeau doit atteindre le Père Noël — il ramasse tout cadeau qui tombe à côté de lui. La lave brûle les cadeaux et ne doit jamais toucher le Père Noël : refroidissez-la d&#x27;abord avec de la neige ou de l&#x27;eau, qui la transforment en vapeur inoffensive. Le voleur de cadeaux ne doit pas non plus atteindre le Père Noël — gardez sa broche fermée, faites-le tomber dans une fosse ou écrasez-le avec un rocher. Terminez avec des broches en réserve pour gagner 3 étoiles. Bloqué ? Dépensez un indice pour voir la prochaine bonne broche, ou remettez une broche pour annuler votre dernier tirage.</p>
+  <section class="game-info">
+    <h1 style="margin:8px 0">Santa Gift Rescue</h1>
+    <p class="desc" data-i18n="long">Les cadeaux du Père Noël sont piégés derrière des broches dorées — tout comme des flaques de lave, des congères et un voleur de cadeaux très sournois. Santa Gift Rescue est un jeu d&#x27;énigmes gratuit à broches, jouable en ligne : étudiez chaque salle, tirez les broches dans le bon ordre et laissez la gravité faire le reste. Faites tomber les cadeaux en sécurité dans les mains du Père Noël, refroidissez la lave bouillonnante avec la neige et l&#x27;eau, écrasez le voleur avec un rocher lâché au bon moment — ou gardez-le enfermé. Soixante niveaux faits main, cadeaux quotidiens, calendrier de l&#x27;Avent, coffres d&#x27;étoiles et chapeaux déblocables, le tout sauvegardé dans votre navigateur — sans téléchargement, sans compte, appuyez simplement sur Jouer.</p>
+  </section>
+</div>
+<footer class="site-footer">
+  <div class="footer-in">
+    <div>
+      <div class="footer-brand"><img src="../../../assets/images/ui/logo.png" alt="GoPlayNova logo" width="34" height="34"><span class="logo">GoPlayNova</span></div>
+      <p class="footer-about">Free online games in your browser — no download, no sign-up. Play on mobile and desktop, in English, Arabic and French.</p>
+    </div>
+    <nav aria-label="Game categories">
+      <h4>Categories</h4>
+      <ul>
+        <li><a href="../../../fr/#most-played">Most Played</a></li>
+        <li><a href="../../../fr/#puzzle">Puzzle</a></li>
+        <li><a href="../../../fr/#match-3">Match-3</a></li>
+        <li><a href="../../../fr/#mahjong">Mahjong</a></li>
+        <li><a href="../../../fr/#cards">Cards</a></li>
+        <li><a href="../../../fr/#racing">Racing</a></li>
+        <li><a href="../../../fr/#arcade">Arcade</a></li>
+        <li><a href="../../../fr/#sports">Sports</a></li>
+      </ul>
+    </nav>
+    <nav aria-label="Legal">
+      <h4>Legal</h4>
+      <ul>
+        <li><a class="legal-link" data-page="privacy" data-i18n="privacy" href="../../../fr/privacy.html">Privacy Policy</a></li>
+        <li><a class="legal-link" data-page="terms" data-i18n="terms" href="../../../fr/terms.html">Terms of Service</a></li>
+        <li><a class="legal-link" data-page="about" data-i18n="about" href="../../../fr/about.html">About Us</a></li>
+        <li><a class="legal-link" data-page="contact" data-i18n="contact" href="../../../fr/contact.html">Contact</a></li>
+        <li><a class="legal-link" data-page="cookies" data-i18n="cookies" href="../../../fr/cookies.html">Cookie Policy</a></li>
+      </ul>
+    </nav>
+    <nav aria-label="Language">
+      <h4>Languages</h4>
+      <ul>
+        <li><a href="../../../">English</a></li>
+        <li><a href="../../../ar/">العربية</a></li>
+        <li><a href="../../../fr/">Français</a></li>
+      </ul>
+    </nav>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2026 GoPlayNova. All rights reserved.</span>
+    <span>Free online games — no download, no sign-up.</span>
+  </div>
+</footer>
+<script>
+"use strict";
+// ==CORE==
+// Santa Gift Rescue — deterministic pull-the-pin simulation core (DOM-free).
+// Grid 9x15. Chars: # wall, S santa, G gift, L lava, W water, N snow,
+// R rock, T thief, 1-9/a-c pin cells (solid until pulled).
+var GW = 9, GH = 15;
+function isPinCh(ch) { return /[1-9a-c]/.test(ch); }
+function isFluidCh(ch) { return ch === 'L' || ch === 'W' || ch === 'N'; }
+function isObjectCh(ch) { return ch === 'G' || ch === 'R' || ch === 'T'; }
+
+function parseLevel(def) {
+  var grid = [], pins = {}, giftsTotal = 0, santa = null;
+  for (var y = 0; y < GH; y++) {
+    var row = [];
+    for (var x = 0; x < GW; x++) {
+      var ch = def.map[y][x];
+      if (ch === '.') { row.push(null); continue; }
+      var o = { t: ch, rx: x, ry: y };
+      if (isFluidCh(ch)) { o.dir = 0; o.hot = false; }
+      row.push(o);
+      if (ch === 'G') giftsTotal++;
+      if (ch === 'S') santa = { x: x, y: y };
+      if (isPinCh(ch)) {
+        if (!pins[ch]) pins[ch] = { id: ch, cells: [], pulled: false };
+        pins[ch].cells.push([x, y]);
+      }
+    }
+    grid.push(row);
+  }
+  return {
+    grid: grid, pins: pins, giftsTotal: giftsTotal, giftsGot: 0,
+    santa: santa, outcome: null, loseReason: null, events: [], tick: 0,
+    pulledCount: 0, dirty: {}
+  };
+}
+function cellAt(st, x, y) {
+  if (x < 0 || x >= GW || y < 0 || y >= GH) return { t: '#' };
+  return st.grid[y][x];
+}
+function pullPin(st, id) {
+  var p = st.pins[id];
+  if (!p || p.pulled || st.outcome) return false;
+  p.pulled = true; st.pulledCount++;
+  for (var i = 0; i < p.cells.length; i++) {
+    var c = p.cells[i];
+    if (st.grid[c[1]][c[0]] && st.grid[c[1]][c[0]].t === id) st.grid[c[1]][c[0]] = null;
+    st.dirty[c[0] + ',' + c[1]] = 1;
+  }
+  st.events.push({ type: 'pull', id: id });
+  return true;
+}
+// One simulation tick: interactions (neutralize/hazards/collect) then movement.
+// Returns true if anything changed. Sets st.outcome on win/lose via evaluate().
+function simStep(st) {
+  if (st.outcome) return false;
+  var changed = false, ev = st.events, x, y, o, n;
+  var consumed = {};
+  function key(x, y) { return x + ',' + y; }
+  var newDirty = {};
+  function mark(x, y) { newDirty[key(x, y)] = 1; }
+  // wake fluids whose neighbourhood changed since last tick (or by a pin pull)
+  for (y = 0; y < GH; y++) for (x = 0; x < GW; x++) {
+    o = st.grid[y][x];
+    if (o && isFluidCh(o.t) && !o.hot) {
+      if (st.dirty[key(x, y - 1)] || st.dirty[key(x, y + 1)] || st.dirty[key(x - 1, y)] || st.dirty[key(x + 1, y)]) o.hot = true;
+    }
+  }
+  // 1a. lava + water/snow neutralization
+  for (y = 0; y < GH; y++) for (x = 0; x < GW; x++) {
+    o = st.grid[y][x];
+    if (!o || o.t !== 'L' || consumed[key(x, y)]) continue;
+    var dirs = [[0, -1], [-1, 0], [1, 0], [0, 1]];
+    for (var d = 0; d < 4; d++) {
+      var nx = x + dirs[d][0], ny = y + dirs[d][1];
+      n = cellAt(st, nx, ny);
+      if (n && (n.t === 'W' || n.t === 'N') && !consumed[key(nx, ny)]) {
+        consumed[key(x, y)] = 1; consumed[key(nx, ny)] = 1;
+        st.grid[y][x] = null; st.grid[ny][nx] = null; mark(x, y); mark(nx, ny);
+        ev.push({ type: 'steam', x: x, y: y }, { type: 'sizzle' });
+        changed = true; break;
+      }
+    }
+  }
+  // 1b. collections first (a gift landing next to Santa is saved before hazards)
+  for (y = 0; y < GH; y++) for (x = 0; x < GW; x++) {
+    o = st.grid[y][x];
+    if (!o || o.t !== 'G') continue;
+    if (Math.abs(st.santa.x - x) + Math.abs(st.santa.y - y) === 1) {
+      st.grid[y][x] = null; st.giftsGot++; mark(x, y);
+      ev.push({ type: 'collect', x: x, y: y });
+      changed = true;
+    }
+  }
+  // 1c. hazards
+  for (y = 0; y < GH && !st.outcome; y++) for (x = 0; x < GW; x++) {
+    o = st.grid[y][x];
+    if (!o) continue;
+    var adjSanta = Math.abs(st.santa.x - x) + Math.abs(st.santa.y - y) === 1;
+    if (o.t === 'L') {
+      if (adjSanta) { st.outcome = 'lose'; st.loseReason = 'lava'; }
+      else {
+        var dirs2 = [[0, -1], [-1, 0], [1, 0], [0, 1]];
+        for (var d2 = 0; d2 < 4; d2++) {
+          n = cellAt(st, x + dirs2[d2][0], y + dirs2[d2][1]);
+          if (n && n.t === 'G') { st.outcome = 'lose'; st.loseReason = 'gift'; break; }
+        }
+      }
+    } else if (o.t === 'T' && adjSanta) { st.outcome = 'lose'; st.loseReason = 'thief'; }
+    else if (o.t === 'R' && x === st.santa.x && y === st.santa.y - 1) { st.outcome = 'lose'; st.loseReason = 'crush'; }
+    if (st.outcome) { ev.push({ type: 'lose', reason: st.loseReason }); return changed; }
+  }
+  // 2. movement (bottom-up; each object moves at most once per tick)
+  var moved = {};
+  var lat = (st.tick % 2 === 0) ? [-1, 1] : [1, -1];
+  for (y = GH - 2; y >= 0; y--) for (x = 0; x < GW; x++) {
+    o = st.grid[y][x];
+    if (!o || moved[key(x, y)]) continue;
+    var t = o.t;
+    if (isObjectCh(t)) {
+      var below = cellAt(st, x, y + 1);
+      if (!below) {
+        st.grid[y + 1][x] = o; st.grid[y][x] = null; moved[key(x, y + 1)] = 1; changed = true; mark(x, y); mark(x, y + 1);
+      } else if (isFluidCh(below.t)) {
+        if (t === 'G' && below.t === 'L') { st.outcome = 'lose'; st.loseReason = 'gift'; ev.push({ type: 'lose', reason: 'gift' }); return changed; }
+        if (t === 'T' && below.t === 'L') {
+          st.grid[y][x] = null; mark(x, y); ev.push({ type: 'die', x: x, y: y + 1 }, { type: 'splash' }); changed = true;
+        } else { // swap: object sinks, fluid rises
+          st.grid[y][x] = below; st.grid[y + 1][x] = o; below.hot = true;
+          moved[key(x, y)] = 1; moved[key(x, y + 1)] = 1; changed = true; mark(x, y); mark(x, y + 1);
+          if (t === 'R') ev.push({ type: 'splash' });
+        }
+      } else if (t === 'R' && below.t === 'T') {
+        st.grid[y + 1][x] = o; st.grid[y][x] = null; moved[key(x, y + 1)] = 1; mark(x, y); mark(x, y + 1);
+        ev.push({ type: 'crushFx', x: x, y: y + 1 }, { type: 'thud' }); changed = true;
+      }
+    } else if (isFluidCh(t)) {
+      var b2 = cellAt(st, x, y + 1);
+      if (!b2) {
+        st.grid[y + 1][x] = o; st.grid[y][x] = null; moved[key(x, y + 1)] = 1; changed = true; o.hot = true; mark(x, y); mark(x, y + 1);
+      } else if (o.hot) {
+        // flow with momentum: keep the committed direction, else pick an open side
+        var dirs = o.dir !== 0 ? [o.dir, -o.dir] : lat;
+        var doneMove = false;
+        for (var i2 = 0; i2 < 2 && !doneMove; i2++) {
+          var dx2 = dirs[i2], nx2 = x + dx2;
+          if (nx2 >= 0 && nx2 < GW && !st.grid[y][nx2] && cellAt(st, nx2, y + 1)) {
+            st.grid[y][nx2] = o; st.grid[y][x] = null; moved[key(nx2, y)] = 1; changed = true; doneMove = true;
+            o.dir = dx2; mark(x, y); mark(nx2, y);
+          }
+        }
+        if (!doneMove) { o.hot = false; o.dir = 0; }
+      }
+    }
+  }
+  st.dirty = newDirty;
+  st.tick++;
+  return changed;
+}
+function evaluate(st) {
+  if (st.outcome) return st.outcome;
+  if (st.giftsGot >= st.giftsTotal) { st.outcome = 'win'; st.events.push({ type: 'win' }); }
+  else {
+    var anyPin = false;
+    for (var id in st.pins) if (!st.pins[id].pulled) { anyPin = true; break; }
+    if (!anyPin) { st.outcome = 'lose'; st.loseReason = 'stuck'; st.events.push({ type: 'lose', reason: 'stuck' }); }
+  }
+  return st.outcome;
+}
+function runToRest(st) {
+  var guard = 0;
+  while (!st.outcome && guard++ < 600) { if (!simStep(st)) break; }
+  return evaluate(st);
+}
+function playOrder(def, order) {
+  var st = parseLevel(def);
+  for (var i = 0; i < order.length; i++) {
+    if (st.outcome) break;
+    pullPin(st, order[i]);
+    runToRest(st);
+  }
+  return st;
+}
+function starsForPulls(par, pulled) { return pulled <= par ? 3 : (pulled === par + 1 ? 2 : 1); }
+
+// ---- retention: pure state helpers (dates are 'YYYY-MM-DD' local keys) ----
+function dailyReward(streak) {
+  var d = ((Math.max(1, streak) - 1) % 7) + 1;
+  var table = { 1: { hints: 1, pinbacks: 0 }, 2: { hints: 0, pinbacks: 1 }, 3: { hints: 2, pinbacks: 0 },
+    4: { hints: 1, pinbacks: 1 }, 5: { hints: 0, pinbacks: 2 }, 6: { hints: 3, pinbacks: 0 }, 7: { hints: 3, pinbacks: 2 } };
+  return table[d];
+}
+function dailyState(lastClaim, streak, todayKey, yesterdayKey) {
+  if (lastClaim === todayKey) return { canClaim: false, streak: streak };
+  var s = (lastClaim === yesterdayKey) ? (streak || 0) + 1 : 1;
+  return { canClaim: true, streak: s };
+}
+function adventReward(day) {
+  if (day === 25) return { hints: 2, pinbacks: 2, skin: 'gold' };
+  if (day === 24) return { hints: 3, pinbacks: 2 };
+  if (day % 5 === 0) return { hints: 2, pinbacks: 1 };
+  return (day % 2 === 1) ? { hints: 1, pinbacks: 0 } : { hints: 0, pinbacks: 1 };
+}
+function adventDayState(day, todayDay, isDecember, claimed) {
+  if (!isDecember) return 'offseason';
+  if (claimed) return 'claimed';
+  return day <= todayDay ? 'open' : 'locked';
+}
+function chestsAvailable(completed, opened) { return Math.floor(completed / 10) - opened; }
+function chestReward(index) { return { hints: 2 + (index % 3 === 2 ? 1 : 0), pinbacks: 1 }; }
+var HATS = [
+  { id: 'elf', need: 30 }, { id: 'antlers', need: 90 }, { id: 'crown', need: 180 }
+];
+function hatUnlocked(hatId, totalStars) {
+  for (var i = 0; i < HATS.length; i++) if (HATS[i].id === hatId) return totalStars >= HATS[i].need;
+  return hatId === 'none';
+}
+// ==/CORE==
+
+// ==LEVELS==
+// 60 handcrafted levels. sol = intended pin order (par = sol.length).
+// trap = list of wrong orders that must NOT win.
+var LEVELS = [
+{ name:"First Drop", sol:['1'], trap:[], map:[
+".........",".........",".........",".........",".........",".........",".........",".........",".........","...GGG...","...111...",".........",".........","....S....","#########"]},
+{ name:"Twin Stacks", sol:['1','2'], trap:[], map:[
+".........",".........",".........",".........",".........",".........",".........","...G.G...","...G.G...","...G.G...","...1.2...",".........",".........","....S....","#########"]},
+{ name:"Triple Treat", sol:['1','2','3'], trap:[], map:[
+".........",".........",".........",".........",".........",".........",".........",".........","...GGG...","...GGG...","...123...",".........",".........","....S....","#########"]},
+{ name:"Two Floors", sol:['1','2'], trap:[], map:[
+".........",".........",".........","...GGG...","...111...",".........",".........",".........",".........",".........","...222...",".........",".........","....S....","#########"]},
+{ name:"The Decoy Rock", sol:['1'], trap:[], map:[
+".........",".........",".........",".........",".........",".........",".........",".........",".........","...GGG.R.","...111.2.",".........",".........","....S....","#########"]},
+{ name:"Full House", sol:['1','2','3'], trap:[], map:[
+".........",".........",".........",".........",".........",".........",".........","...G.G...","...G.G...","...GGG...","...132...",".........",".........","....S....","#########"]},
+{ name:"Lava Pond", sol:['1'], trap:[], map:[
+".........",".........",".........",".........",".........",".........",".........",".........",".GGG.....",".GGG.....",".111.....",".........",".........","..S..#LL#","#########"]},
+{ name:"Water Pond", sol:['1'], trap:[], map:[
+".........",".........",".........",".........",".........",".........",".........",".........","....GGG..","....GGG..","....111..",".........",".........","WW#..S...","#########"]},
+{ name:"Snow Pond", sol:['1'], trap:[], map:[
+".........",".........",".........",".........",".........",".........",".........",".........","..GGG....","..GGG....","..111....",".........",".........","...S..#NN","#########"]},
+{ name:"Ponds & Floors", sol:['1','2'], trap:[], map:[
+".........",".........",".........","...GGG...","...111...",".........",".........",".........",".........",".........","...222...",".........",".........","....S.#LL","#########"]},
+{ name:"The Tank Trap", sol:['1'], trap:[['2']], map:[
+".........","......G..","......G..","......G..","......1..",".........",".........",".........",".........","..LLL....","..222....",".........",".........","......S..","#########"]},
+{ name:"Tank Trap Mirror", sol:['1'], trap:[['2']], map:[
+".........","..G......","..G......","..G......","..1......",".........",".........",".........",".........","....LLL..","....222..",".........",".........","..S......","#########"]},
+{ name:"Cool It Down", sol:['2','1','3'], trap:[['1'],['3']], map:[
+".........","...GG....","...GG....","...11....",".........","...NN....","...22....","..#LL#...","..#33#...",".........",".........",".........",".........","...S.....","#########"]},
+{ name:"Water Works", sol:['2','1','3'], trap:[['1'],['3']], map:[
+".........","...GGG...","...GGG...","...111...",".........","...WWW...","...222...","..#LLL#..","..#333#..",".........",".........",".........",".........","....S....","#########"]},
+{ name:"Cool & Stage", sol:['2','1','3','4'], trap:[['1']], map:[
+".........","...GG....","...GG....","...11....",".........","...NN....","...22....","..#LL#...","..#33#...",".........",".........","...44....",".........","...S.....","#########"]},
+{ name:"Snow Sandwich", sol:['2','1','3'], trap:[['1']], map:[
+".........","...GGG...","...111...",".........","...NNN...","...222...",".........","..#LLL#..","..#333#..",".........",".........",".........",".........","....S....","#########"]},
+{ name:"Double Boiler", sol:['2','1','4','3','5'], trap:[['1']], map:[
+".........","...GG....","...GG....","...11....","...NN....","...22....","..#LL#...","..#33#...",".........","...NN....","...44....","..#LL#...","..#55#...","...S.....","#########"]},
+{ name:"Side Stream", sol:['1','3','2'], trap:[['3']], map:[
+".........",".........",".........","...GG....","...GG....","...33....",".........",".........","WW1LL#...","###22#...",".........",".........",".........","...S.....","#########"]},
+{ name:"Wide Stream", sol:['1','3','2'], trap:[['3']], map:[
+".........",".........",".........","....GGG..","....GGG..","....333..",".........",".........","WWW1LLL#.","####222##",".........",".........",".........",".....S...","#########"]},
+{ name:"Stream Mirror", sol:['1','3','2'], trap:[['3']], map:[
+".........",".........",".........","....GG...","....GG...","....GG...","....33...",".........","..##LL1WW","...#22###",".........",".........",".........","....S....","#########"]},
+{ name:"Stream & Stage", sol:['1','3','2','4'], trap:[['3']], map:[
+".........",".........",".........","...GG....","...GG....","...33....",".........",".........","WW1LL#...","###22#...",".........",".........","...44....","...S.....","#########"]},
+{ name:"Decoy Tank", sol:['2','1','3'], trap:[['1']], map:[
+".........","...GGG...","...GGG...","...111...",".......L.","...WWW.4.","...222...","..#LLL#..","..#333#..",".........",".........",".........",".........","....S.#..","#########"]},
+{ name:"Locked Away", sol:['1'], trap:[], map:[
+".........",".........",".........",".........",".........",".........",".........",".........",".........","...GGG...","...111...","......###","......#T.","....S.#..","#########"]},
+{ name:"Don't Wake Him", sol:['1'], trap:[['2']], map:[
+".........",".........","....GG...","...TGG...","...211...",".........",".........",".........",".........",".........",".........",".........",".........","....S....","#########"]},
+{ name:"Rockfall Justice", sol:['2','1'], trap:[['1']], map:[
+".........","....R....","....2....",".........",".........","..GGT....","..111....",".........",".........",".........",".........",".........",".........","...S.....","#########"]},
+{ name:"Into the Pit", sol:['1'], trap:[], map:[
+".........",".........",".........",".........",".........","..GGGT...","..1111...",".........",".........",".........",".........",".........",".........","...S.....","#####.###"]},
+{ name:"The Hitchhiker", sol:['2'], trap:[['1','2']], map:[
+".........",".........","....T....","....1....",".........","....G....","....G....","....2....",".........",".........",".........",".........",".........","....S....","#########"]},
+{ name:"Two Thieves", sol:['1'], trap:[['3']], map:[
+".........",".........","....GG...","...TGGT..","...311.2.",".........",".........",".........",".........",".........",".........",".........",".........","....S....","#######.#"]},
+{ name:"Rockfall Mirror", sol:['2','1'], trap:[['1']], map:[
+".........","....R....","....2....",".........",".........","....TGG..","....111..",".........",".........",".........",".........",".........",".........",".....S...","#########"]},
+{ name:"Cool & Locked", sol:['2','1','3'], trap:[['1']], map:[
+".........","...GGG...","...GGG...","...111...",".........","...WWW...","...222...","..#LLL#..","..#333#..",".........",".........","......###","......#T.","....S.#..","#########"]},
+{ name:"Stream, Stage, Thief", sol:['1','3','2','5'], trap:[['3']], map:[
+".........",".........",".........","...GG....","...GG....","...33..T.",".......4.",".........","WW1LL#...","###22#...",".........",".........","...55....","...S.....","#######.#"]},
+{ name:"Cool, Stage & Pit", sol:['2','1','3','4'], trap:[['1']], map:[
+".......R.","...GG..5.","...GG....","...11....",".........","...NN....","...22....","..#LL#...","..#33#...",".........",".........","...44....",".........","...S.....","#######.#"]},
+{ name:"Two Ways Down", sol:['2','1','4','3','5'], trap:[['1']], map:[
+".........","...GG....","...GG....","...11....","...NN....","...22....","..#LL#...","..#33#...",".........","WW4LL#...","###55#...",".........",".........","...S.....","#########"]},
+{ name:"Stream & Locked", sol:['1','3','2'], trap:[['3']], map:[
+".........",".........",".........","....GGG..","....GGG..","....333..",".........",".........","WWW1LLL#.","####222##",".........",".......##",".......#T",".....S...","#########"]},
+{ name:"Guarded Treasure", sol:['2','1','3'], trap:[['1']], map:[
+".........","...GG....","...GG....","...11....",".........","...NN....","...22....","..#LL#...","..#33#...","......R..","......T..","......4..",".........","...S.....","#########"]},
+{ name:"The Long Way Down", sol:['1','2','3','4'], trap:[], map:[
+".........","...GGG...","...GGG...","...111...",".........","...GGG...","...222...",".........",".........","...333...",".........",".........","...444...","....S....","#########"]},
+{ name:"Gauntlet Ponds", sol:['1','2','3','4'], trap:[], map:[
+".........","...GGG...","...GGG...","...111...",".........","...GGG...","...222...",".........",".........","...333...",".........",".........","...444...","LL#.S.#LL","#########"]},
+{ name:"Fire & Ice", sol:['2','4','1','3'], trap:[['1']], map:[
+".........","...GGG...","...GGG...","...111...","...NN....","...22....",".........","WW4LLLL#.","###3333#.",".........",".........",".........",".........","....S....","#########"]},
+{ name:"Double Trouble", sol:['1'], trap:[['2']], map:[
+".........",".........",".........","...T.T...","...2.3...",".........","...GGG...","...111...",".........",".........",".........",".........",".........","....S....","#########"]},
+{ name:"Rockfall & Pond", sol:['2','1'], trap:[['1']], map:[
+".........","....R....","....2....",".........",".........","....TGG..","....111..",".........",".........",".........",".........",".........",".........","WW#..S...","#########"]},
+{ name:"Grand Boiler", sol:['2','1','4','3','5'], trap:[['1']], map:[
+".........","...GGG...","...GGG...","...111...","...NNN...","...222...","..#LLL#..","..#333#..",".........","...NNN...","...444...","..#LLL#..","..#555#..","....S....","#########"]},
+{ name:"Cross Streams", sol:['1','2','4','3'], trap:[['4']], map:[
+".........",".........",".........","....GG...","....GG...","....GG...","....44...",".........",".WW1LL2WW","####33###",".........",".........",".........","....S....","#########"]},
+{ name:"The Gauntlet", sol:['2'], trap:[['1','2']], map:[
+".........",".........","....T....","....1....",".........","....G....","...GGG...","...222...",".........",".........",".........",".........",".........","....S....","#########"]},
+{ name:"Sink the Rock", sol:['2','1','3'], trap:[['1']], map:[
+".......R.","...GGG.4.","...GGG...","...111...",".........","...WWW...","...222...","..#LLL#..","..#333#..",".........",".........","......###","......#T.","....S.#..","########."]},
+{ name:"Five Gates", sol:['2','1','3','4'], trap:[['5'],['1']], map:[
+".........","...GG....","..TGG....","..511....",".........","...NN....","...22....","..#LL#...","..#33#...",".........",".........","...44....",".........","...S.....","#########"]},
+{ name:"Crush & Cool", sol:['2','1','3'], trap:[['1']], map:[
+".........","...GG.R..","...GG....","...11....","......T..","...WW.4..","...22....","..#LL#...","..#33#...",".........",".........",".........",".........","...S.....","#########"]},
+{ name:"Twin Streams", sol:['1','6','3','2','4'], trap:[['6']], map:[
+".........","...GG....","...GG....","...66....",".........","WW1LL#...","###22#...",".........",".........","WW3LL#...","###44#...",".........",".........","...S.....","#########"]},
+{ name:"Tank on the Tower", sol:['2','1','4','3','5'], trap:[['1']], map:[
+".........","...GG....","...GG....","...11..L.","...NN..6.","...22....","..#LL#...","..#33#...",".........","WW4LL#...","###55#...",".........",".........","...S..#..","#########"]},
+{ name:"Santa's Workshop", sol:['2','1','3','4'], trap:[['1']], map:[
+".......R.","...GGG...","...GGG...","...111...",".......T.","...WWW.5.","...222...","..#LLL#..","..#333#..",".........",".........","...444...",".........","....S....","#########"]},
+{ name:"Basin at the Bottom", sol:['1','3','2','4'], trap:[['2']], map:[
+".........","...GGG...","...111...",".........",".........","...222...",".........","...NNN...","...333...",".........","..#LLL#..","..#444#..",".........","....S....","#########"]},
+{ name:"Wet Finale", sol:['1','3','2','4'], trap:[['2']], map:[
+".........","...GGG.T.","...111.5.",".........",".........","...222...",".........","...WWW...","...333...",".........","..#LLL#..","..#444#..",".........","....S....","#########"]},
+{ name:"Crush & Stream", sol:['1','3','2','5'], trap:[['3']], map:[
+".........",".........",".......R.","...GG....","...GG.T..","...33.4..",".........",".........","WW1LL#...","###22#...",".........",".........","...55....","...S.....","#########"]},
+{ name:"Twin Tanks", sol:['2','1','4','3','5'], trap:[['1']], map:[
+".........","...GG....","...GG....","...11....","...NN....","...22....","L.#LL#..L","6.#33#..7",".........","...NN....","...44....","..#LL#...","..#55#...",".#.S..#..","#########"]},
+{ name:"The Vault", sol:['3','2','1','5'], trap:[['2']], map:[
+".........",".........","...WWW...","...333...",".........","...LLL...","...222...",".........","...GGG...","...111...",".........",".........","...555...","....S....","#########"]},
+{ name:"Vault Mirror", sol:['3','2','1','5'], trap:[['2']], map:[
+".........",".........","...WW....","...33....",".........","...LL....","...22....",".........","...GG....","...11....",".........","...55....",".........","...S.....","#########"]},
+{ name:"Stream Tower", sol:['1','6','3','2','4','5'], trap:[['6']], map:[
+".........","...GG....","...GG....","...66....",".........","WW1LL#...","###22#...",".........",".........","WW3LL#...","###44#...",".........","...55....","...S.....","#########"]},
+{ name:"Snow Plug", sol:['3','2'], trap:[], map:[
+".........","...GGG...","...333...",".........",".........","...NNN...","...222...",".........",".........",".........",".........",".........",".........","....S.#LL","#########"]},
+{ name:"Three Gates", sol:['1','2','3'], trap:[['4']], map:[
+".........","...GGG...","...GGG...","...111...",".........",".........",".......LL","...222.44",".........",".........","...333...",".........",".........","....S....","#########"]},
+{ name:"Grand Stream Tower", sol:['2','1','4','3','5'], trap:[['1']], map:[
+".........","...GGG...","...GGG...","...111...","...NNN...","...222...","..#LLL#..","..#333#..","W........","WW4LLL#..","###555#..",".........",".........","....S....","#########"]},
+{ name:"The Grand Rescue", sol:['2','1','4','3','5'], trap:[['1']], map:[
+".........","...RGG...","...TGG...","...111...","...NNN...","...222...","..#LLL#..","..#333#..",".........","...NNN...","...444...","..#LLL#..","..#555#..","....S....","#########"]}
+];
+// ==/LEVELS==
+
+
+const I18N = {
+  en: { back:"← All games",
+    long:"Santa's gifts are trapped behind golden pins — and so are pools of lava, drifts of snow and one very sneaky gift thief. Santa Gift Rescue is a free pull-the-pin puzzle game you can play online: study each chamber, pull the pins in the right order, and let gravity do the rest. Drop the gifts safely into Santa's hands, cool bubbling lava with snow and water, crush the thief with a well-timed boulder — or keep him locked away. Sixty handcrafted levels, daily gifts, an advent calendar, star chests and unlockable Santa hats, all saved in your browser — no download, no account, just press Play.",
+    tapStart:"Tap to start",
+    startTitle:"Ready to rescue the gifts?", startText:"Pull the golden pins in the right order so every gift reaches Santa. Keep lava and the thief away from him — snow and water turn lava harmless!",
+    play:"▶ Play", levels:"Levels", gifts:"Gifts & calendar", chestReady:"Chest ready!", close:"Close", claim:"🎁 Claim",
+    winTitle:"🎉 Level complete!", loseTitle:"Oh no!", pauseTitle:"Paused", resume:"▶ Resume", menu:"Menu",
+    next:"▶ Next level", retry:"↻ Retry", hint:"Hint", pinback:"Put a pin back", pause:"Pause", full:"Full screen",
+    soundOn:"Sound: on", soundOff:"Sound: off",
+    how:"How to play: tap or click a golden pin to pull it out, then watch gravity work. Every gift must reach Santa — he collects any gift that lands next to him. Lava burns gifts and must never touch Santa: cool it first with snow or water, which turn lava into harmless steam. The gift thief must never reach Santa either — keep his pin closed, drop him in a pit, or crush him with a boulder. Finish with pins to spare to earn 3 stars. Stuck? Spend a hint to see the next right pin, or put a pin back to undo your last pull.",
+    privacy:"Privacy Policy", terms:"Terms of Service", about:"About Us", contact:"Contact", cookies:"Cookie Policy",
+    level:"Level", giftsWord:"gifts",
+    loseLava:"The lava reached Santa! Cool it with snow or water first.",
+    loseGift:"A gift was destroyed! Keep the gifts away from the lava.",
+    loseThief:"The thief caught Santa! Keep him locked away — or drop him somewhere safe.",
+    loseCrush:"A boulder landed on Santa! Watch what rests above him.",
+    loseStuck:"No pins left and the gifts are stuck. Try a different order!",
+    winText:"Level {l} complete — {g} gifts rescued!",
+    statsLine:"Stars: {s}/180 · Levels complete: {c}/60 · Streak: {d} day(s)",
+    hintNext:"Try the glowing pin next!", hintNone:"No hint available here.", noBoost:"No boosters left — earn more from daily gifts and chests!",
+    pinbackDone:"Pin restored — one more chance!", pulledAll:"All pins are out.",
+    dailyTitle:"🎁 Daily Gift", adventTitle:"🎄 Advent Calendar",
+    dailyText:"Welcome back! Your day {d} streak gift is ready.",
+    dailyDone:"You already claimed today's gift. Come back tomorrow to grow your streak!",
+    streakLine:"Current streak: {d} day(s) · Next gift at midnight",
+    adventText:"A new gift unlocks every December day. Past days stay claimable — future days are locked!",
+    skinReward:"You unlocked the golden market skin! Select it below any level background.",
+    chestTitle:"⭐ Star Chest!", chestText:"You completed {c} levels — a star chest is yours!",
+    chestProgress:"Star chest: {c}/10 levels towards the next chest",
+    hatElf:"Elf Hat", hatAntlers:"Antlers", hatCrown:"Crown", hatNone:"Classic", hatNeeds:"{s}★",
+    skinAuto:"Auto scene", skinGold:"Golden market",
+    rewardLine:"+{h} hint(s), +{p} pin-back(s)",
+    newBest:"New best — 3 stars!",
+  },
+  ar: { back:"← كل الألعاب",
+    long:"هدايا سانتا محتجزة خلف مسامير ذهبية — وكذلك برك من الحمم المنصهرة وأكوام من الثلج ولصّ هدايا ماكر. لعبة «إنقاذ هدايا سانتا» هي لعبة ألغاز مجانية بسحب المسامير يمكنك لعبها عبر الإنترنت: ادرس كل غرفة بعناية، واسحب المسامير بالترتيب الصحيح، ودع الجاذبية تقوم بالباقي. أسقط الهدايا بأمان في يدي سانتا، وبرّد الحمم المتأججة بالثلج والماء، واسحق اللص بصخرة في التوقيت المناسب — أو أبقه محبوسًا بعيدًا. ستون مستوى مصنوعًا بعناية، وهدايا يومية، وتقويم مجيء، وصناديق نجوم، وقبعات سانتا قابلة للفتح، وكل ذلك محفوظ في متصفحك — دون تحميل ودون حساب، فقط اضغط «العب».",
+    tapStart:"اضغط للبدء",
+    startTitle:"هل أنت مستعد لإنقاذ الهدايا؟", startText:"اسحب المسامير الذهبية بالترتيب الصحيح حتى تصل كل هدية إلى سانتا. أبعد الحمم واللص عنه — فالثلج والماء يحوّلان الحمم إلى بخار غير مؤذٍ!",
+    play:"▶ العب", levels:"المستويات", gifts:"الهدايا والتقويم", chestReady:"الصندوق جاهز!", close:"إغلاق", claim:"🎁 استلام",
+    winTitle:"🎉 أكملت المستوى!", loseTitle:"يا للأسف!", pauseTitle:"إيقاف مؤقت", resume:"▶ استئناف", menu:"القائمة",
+    next:"▶ المستوى التالي", retry:"↻ إعادة المحاولة", hint:"تلميح", pinback:"إعادة مسمار", pause:"إيقاف مؤقت", full:"ملء الشاشة",
+    soundOn:"الصوت: يعمل", soundOff:"الصوت: متوقف",
+    how:"طريقة اللعب: اضغط على مسمار ذهبي أو انقره لسحبه، ثم راقب عمل الجاذبية. يجب أن تصل كل هدية إلى سانتا — فهو يجمع أي هدية تسقط بجواره. الحمم تحرق الهدايا ويجب ألا تلمس سانتا أبدًا: برّدها أولًا بالثلج أو الماء اللذين يحوّلانها إلى بخار غير مؤذٍ. ويجب ألا يصل لص الهدايا إلى سانتا أيضًا — أبقِ مسماره مغلقًا، أو أسقطه في حفرة، أو اسحقه بصخرة. أَنهِ المستوى بمسامير متبقية لتحصل على ثلاث نجوم. هل علقت؟ أنفق تلميحًا لترى المسمار الصحيح التالي، أو أعد مسمارًا للتراجع عن آخر سحب قمت به.",
+    privacy:"سياسة الخصوصية", terms:"شروط الاستخدام", about:"من نحن", contact:"اتصل بنا", cookies:"سياسة ملفات تعريف الارتباط",
+    level:"المستوى", giftsWord:"هدايا",
+    loseLava:"وصلت الحمم إلى سانتا! برّدها بالثلج أو الماء أولًا.",
+    loseGift:"دُمّرت إحدى الهدايا! أبعد الهدايا عن الحمم.",
+    loseThief:"أمسك اللص بسانتا! أبقه محبوسًا — أو أسقطه في مكان آمن.",
+    loseCrush:"سقطت صخرة على سانتا! انتبه لما يستقر فوقه.",
+    loseStuck:"نفدت المسامير والهدايا عالقة. جرّب ترتيبًا مختلفًا!",
+    winText:"أكملت المستوى {l} — أنقذت {g} هدايا!",
+    statsLine:"النجوم: {s}/180 · المستويات المكتملة: {c}/60 · سلسلة الأيام: {d}",
+    hintNext:"جرّب المسمار المتوهج التالي!", hintNone:"لا يوجد تلميح متاح هنا.", noBoost:"نفدت المعززات — اكسب المزيد من الهدايا اليومية والصناديق!",
+    pinbackDone:"أُعيد المسمار — فرصة أخرى!", pulledAll:"سُحبت كل المسامير.",
+    dailyTitle:"🎁 الهدية اليومية", adventTitle:"🎄 تقويم المجيء",
+    dailyText:"مرحبًا بعودتك! هدية سلسلة اليوم {d} جاهزة لك.",
+    dailyDone:"لقد استلمت هدية اليوم بالفعل. عد غدًا لتنمية سلسلتك!",
+    streakLine:"السلسلة الحالية: {d} يوم · الهدية التالية عند منتصف الليل",
+    adventText:"تُفتح هدية جديدة كل يوم من أيام ديسمبر. الأيام الماضية تبقى قابلة للاستلام — والأيام القادمة مقفلة!",
+    skinReward:"لقد فتحت مظهر السوق الذهبي! اختره من أسفل أي خلفية مستوى.",
+    chestTitle:"⭐ صندوق النجوم!", chestText:"لقد أكملت {c} مستويات — صندوق نجوم في انتظارك!",
+    chestProgress:"صندوق النجوم: {c}/10 مستويات نحو الصندوق التالي",
+    hatElf:"قبعة القزم", hatAntlers:"قرنا الرنة", hatCrown:"التاج", hatNone:"الكلاسيكية", hatNeeds:"{s}★",
+    skinAuto:"المشهد التلقائي", skinGold:"السوق الذهبي",
+    rewardLine:"+{h} تلميح، +{p} إعادة مسمار",
+    newBest:"أداء جديد الأفضل — ثلاث نجوم!",
+  },
+  fr: { back:"← Tous les jeux",
+    long:"Les cadeaux du Père Noël sont piégés derrière des broches dorées — tout comme des flaques de lave, des congères et un voleur de cadeaux très sournois. Santa Gift Rescue est un jeu d'énigmes gratuit à broches, jouable en ligne : étudiez chaque salle, tirez les broches dans le bon ordre et laissez la gravité faire le reste. Faites tomber les cadeaux en sécurité dans les mains du Père Noël, refroidissez la lave bouillonnante avec la neige et l'eau, écrasez le voleur avec un rocher lâché au bon moment — ou gardez-le enfermé. Soixante niveaux faits main, cadeaux quotidiens, calendrier de l'Avent, coffres d'étoiles et chapeaux déblocables, le tout sauvegardé dans votre navigateur — sans téléchargement, sans compte, appuyez simplement sur Jouer.",
+    tapStart:"Touchez pour commencer",
+    startTitle:"Prêt à sauver les cadeaux ?", startText:"Tirez les broches dorées dans le bon ordre pour que chaque cadeau atteigne le Père Noël. Éloignez la lave et le voleur — la neige et l'eau rendent la lave inoffensive !",
+    play:"▶ Jouer", levels:"Niveaux", gifts:"Cadeaux & calendrier", chestReady:"Coffre prêt !", close:"Fermer", claim:"🎁 Recevoir",
+    winTitle:"🎉 Niveau terminé !", loseTitle:"Oh non !", pauseTitle:"Pause", resume:"▶ Reprendre", menu:"Menu",
+    next:"▶ Niveau suivant", retry:"↻ Réessayer", hint:"Indice", pinback:"Remettre une broche", pause:"Pause", full:"Plein écran",
+    soundOn:"Son : activé", soundOff:"Son : coupé",
+    how:"Comment jouer : touchez ou cliquez une broche dorée pour la retirer, puis regardez la gravité agir. Chaque cadeau doit atteindre le Père Noël — il ramasse tout cadeau qui tombe à côté de lui. La lave brûle les cadeaux et ne doit jamais toucher le Père Noël : refroidissez-la d'abord avec de la neige ou de l'eau, qui la transforment en vapeur inoffensive. Le voleur de cadeaux ne doit pas non plus atteindre le Père Noël — gardez sa broche fermée, faites-le tomber dans une fosse ou écrasez-le avec un rocher. Terminez avec des broches en réserve pour gagner 3 étoiles. Bloqué ? Dépensez un indice pour voir la prochaine bonne broche, ou remettez une broche pour annuler votre dernier tirage.",
+    privacy:"Politique de confidentialité", terms:"Conditions d'utilisation", about:"À propos", contact:"Contact", cookies:"Politique de cookies",
+    level:"Niveau", giftsWord:"cadeaux",
+    loseLava:"La lave a atteint le Père Noël ! Refroidissez-la avec de la neige ou de l'eau d'abord.",
+    loseGift:"Un cadeau a été détruit ! Éloignez les cadeaux de la lave.",
+    loseThief:"Le voleur a attrapé le Père Noël ! Gardez-le enfermé — ou faites-le tomber en lieu sûr.",
+    loseCrush:"Un rocher est tombé sur le Père Noël ! Attention à ce qui repose au-dessus de lui.",
+    loseStuck:"Plus de broches et les cadeaux sont coincés. Essayez un autre ordre !",
+    winText:"Niveau {l} terminé — {g} cadeaux sauvés !",
+    statsLine:"Étoiles : {s}/180 · Niveaux terminés : {c}/60 · Série : {d} jour(s)",
+    hintNext:"Essayez la broche brillante ensuite !", hintNone:"Aucun indice disponible ici.", noBoost:"Plus de bonus — gagnez-en avec les cadeaux quotidiens et les coffres !",
+    pinbackDone:"Broche remise — une chance de plus !", pulledAll:"Toutes les broches sont retirées.",
+    dailyTitle:"🎁 Cadeau quotidien", adventTitle:"🎄 Calendrier de l'Avent",
+    dailyText:"Bon retour ! Votre cadeau de série du jour {d} est prêt.",
+    dailyDone:"Vous avez déjà reçu le cadeau du jour. Revenez demain pour continuer votre série !",
+    streakLine:"Série actuelle : {d} jour(s) · Prochain cadeau à minuit",
+    adventText:"Un nouveau cadeau se débloque chaque jour de décembre. Les jours passés restent réclamables — les jours futurs sont verrouillés !",
+    skinReward:"Vous avez débloqué le décor du marché doré ! Choisissez-le sous le fond d'un niveau.",
+    chestTitle:"⭐ Coffre d'étoiles !", chestText:"Vous avez terminé {c} niveaux — un coffre d'étoiles vous attend !",
+    chestProgress:"Coffre d'étoiles : {c}/10 niveaux vers le prochain coffre",
+    hatElf:"Chapeau d'elfe", hatAntlers:"Bois de renne", hatCrown:"Couronne", hatNone:"Classique", hatNeeds:"{s}★",
+    skinAuto:"Scène auto", skinGold:"Marché doré",
+    rewardLine:"+{h} indice(s), +{p} remise(s) de broche",
+    newBest:"Nouveau record — 3 étoiles !",
+  }
+};
+function fmt(s, o) { return s.replace(/\{(\w)\}/g, (m, k) => o[k] !== undefined ? o[k] : m); }
+
+const SAVE_KEY = "santaGiftRescueV1";
+let save = { unlocked: 1, stars: {}, hints: 2, pinbacks: 1, lastClaim: "", streak: 0,
+  adventYear: 0, advent: {}, chestsOpened: 0, hat: "none", skinGold: false, skinSel: "auto",
+  sound: true, lang: "en" };
+try { const s = JSON.parse(localStorage.getItem(SAVE_KEY) || "null"); if (s) save = Object.assign(save, s); } catch (e) {}
+function persist() { try { localStorage.setItem(SAVE_KEY, JSON.stringify(save)); } catch (e) {} }
+let lang = "fr";
+function totalStars() { return Object.values(save.stars).reduce((a, b) => a + b, 0); }
+function completedCount() { return Object.keys(save.stars).filter(k => save.stars[k] > 0).length; }
+
+const IMG = {};
+const IMG_SRC = {
+  santa: "santa.png", thief: "thief.png", giftRed: "gift-red.png", giftBlue: "gift-blue.png",
+  pinBar: "pin-bar.png", pinKnob: "pin-knob.png", rock: "rock.png", steam: "steam.png",
+  sparkle: "sparkle.png", chest: "chest.png", hatElf: "hat-elf.png", hatAntlers: "hat-antlers.png",
+  hatCrown: "hat-crown.png", lava: "lava.webp", water: "water.webp", snow: "snow.webp", wall: "wall.webp",
+  bg1: "bg-01.webp", bg2: "bg-02.webp", bg3: "bg-03.webp", bg4: "bg-04.webp", bg5: "bg-05.webp"
+};
+for (const k in IMG_SRC) { const im = new Image(); im.src = "../../../assets/images/santa-gift-rescue/" + IMG_SRC[k]; IMG[k] = im; }
+const SFX = {};
+for (const n of ["pull","click","collect","splash","sizzle","thud","thief","win","lose"]) {
+  const a = new Audio("../../../assets/audio/santa-gift-rescue/" + n + ".mp3"); a.preload = "auto"; SFX[n] = a;
+}
+const music = new Audio("../../../assets/audio/santa-gift-rescue/music.mp3");
+music.loop = true; music.volume = 0.45; music.preload = "auto";
+let soundOn = save.sound !== false;
+function sfx(name) { if (!soundOn) return; const a = SFX[name]; if (!a) return; try { a.currentTime = 0; a.play().catch(() => {}); } catch (e) {} }
+function startMusic() { if (soundOn) music.play().catch(() => {}); }
+
+const cv = document.getElementById("game"), ctx = cv.getContext("2d");
+const CELL = 60;
+let level = 1, state = null, pullHistory = [], animating = false, simTimer = null;
+let hintPin = null, hintUntil = 0, celebrating = 0, particles = [], floaters = [];
+let paused = false;
+
+function bgForLevel(n) {
+  if (save.skinSel === "gold" && save.skinGold) return IMG.bg5;
+  return [IMG.bg1, IMG.bg2, IMG.bg3, IMG.bg4][Math.floor((n - 1) / 15) % 4];
+}
+function loadLevel(n, silent) {
+  level = n;
+  state = parseLevel(LEVELS[n - 1]);
+  pullHistory = []; hintPin = null; particles = []; floaters = []; celebrating = 0;
+  let gi = 0;
+  for (let y = 0; y < GH; y++) for (let x = 0; x < GW; x++) {
+    const o = state.grid[y][x];
+    if (o && o.t === 'G') o.variant = (gi++) % 2;
+  }
+  updateHud();
+  if (!silent) hudNote("");
+}
+function pinsLeft() { return Object.values(state.pins).filter(p => !p.pulled).length; }
+function updateHud() {
+  const t = I18N[lang];
+  document.getElementById("hudLevel").textContent = t.level + " " + level + " · " + LEVELS[level - 1].name;
+  document.getElementById("hudGifts").textContent = "🎁 " + state.giftsGot + "/" + state.giftsTotal;
+  const pl = pinsLeft();
+  const hp = document.getElementById("hudPins");
+  hp.textContent = "📌 " + pl;
+  hp.className = pl === 0 ? "hot" : "";
+  document.getElementById("hudBoost").textContent = "💡 " + save.hints + " · ↩ " + save.pinbacks;
+  document.getElementById("pinbackBtn").disabled = !pullHistory.length || animating;
+  document.getElementById("losePinbackBtn").disabled = !(save.pinbacks > 0 && pullHistory.length);
+}
+let noteTimer = null;
+function hudNote(msg, sticky) {
+  const el = document.getElementById("hudNote");
+  el.textContent = msg || "";
+  if (noteTimer) clearTimeout(noteTimer);
+  if (msg && !sticky) noteTimer = setTimeout(() => { el.textContent = ""; }, 2600);
+}
+
+function drainEvents() {
+  const evs = state.events.splice(0, state.events.length);
+  for (const e of evs) {
+    if (e.type === 'collect') { sfx('collect'); burst(e.x, e.y, ['sparkle'], 6, 0.5); }
+    else if (e.type === 'steam') floaters.push({ img: IMG.steam, x: e.x, y: e.y, t: 0, life: 40 });
+    else if (e.type === 'sizzle') sfx('sizzle');
+    else if (e.type === 'splash') sfx('splash');
+    else if (e.type === 'thud') sfx('thud');
+    else if (e.type === 'crushFx') { sfx('thief'); burst(e.x, e.y, ['steam'], 5, 0.6); }
+    else if (e.type === 'die') { sfx('splash'); burst(e.x, e.y, ['steam'], 5, 0.6); }
+    else if (e.type === 'pull') sfx('pull');
+  }
+}
+function startSim() {
+  if (simTimer) clearInterval(simTimer);
+  animating = true; updateHud();
+  simTimer = setInterval(() => {
+    if (paused) return;
+    const changed = simStep(state);
+    drainEvents();
+    updateHud();
+    if (!changed || state.outcome) {
+      clearInterval(simTimer); simTimer = null; animating = false;
+      evaluate(state); drainEvents(); updateHud();
+      onSettled();
+    }
+  }, 115);
+}
+function onSettled() {
+  if (!state.outcome) return;
+  if (state.outcome === 'win') doWin();
+  else doLose();
+}
+function doWin() {
+  const def = LEVELS[level - 1];
+  const stars = starsForPulls(def.sol.length, state.pulledCount);
+  const prev = save.stars[level] || 0;
+  if (stars > prev) save.stars[level] = stars;
+  if (level >= save.unlocked && level < 60) save.unlocked = level + 1;
+  persist();
+  sfx('win'); startMusic();
+  celebrating = 95;
+  const sx = state.santa.x, sy = state.santa.y;
+  burst(sx, sy - 1, ['giftRed', 'giftBlue', 'sparkle'], 26, 1.6);
+  burst(1, 0, ['sparkle', 'steam'], 10, 1.2); burst(7, 0, ['sparkle', 'steam'], 10, 1.2);
+  updateStats();
+  setTimeout(() => {
+    const ws = document.getElementById("winStars");
+    ws.innerHTML = [1, 2, 3].map(i => `<span class="s${i}${i <= stars ? "" : " off"}">★</span>`).join("");
+    document.getElementById("winText").textContent =
+      fmt(I18N[lang].winText, { l: level, g: state.giftsTotal }) + (stars === 3 && prev < 3 ? " " + I18N[lang].newBest : "");
+    document.getElementById("nextBtn").style.display = level < 60 ? "" : "none";
+    showOverlay('winOverlay');
+  }, 1250);
+}
+function doLose() {
+  sfx('lose');
+  const t = I18N[lang];
+  const map = { lava: t.loseLava, gift: t.loseGift, thief: t.loseThief, crush: t.loseCrush, stuck: t.loseStuck };
+  document.getElementById("loseText").textContent = map[state.loseReason] || t.loseStuck;
+  updateHud();
+  setTimeout(() => showOverlay('loseOverlay'), 650);
+}
+
+// ---- particles & floaters (celebration + effects, all sprite-based) ----
+function burst(cx, cy, kinds, n, power) {
+  for (let i = 0; i < n; i++) {
+    const img = IMG[kinds[Math.floor(Math.random() * kinds.length)]];
+    particles.push({ img, x: cx + 0.5, y: cy + 0.5, vx: (Math.random() - 0.5) * 0.16 * power,
+      vy: -(0.08 + Math.random() * 0.13) * power, rot: Math.random() * 6.28, vr: (Math.random() - 0.5) * 0.25,
+      life: 55 + Math.random() * 40, t: 0, s: 0.35 + Math.random() * 0.4, grav: 0.0035 });
+  }
+}
+function stepFx() {
+  for (const p of particles) { p.t++; p.x += p.vx; p.y += p.vy; p.vy += p.grav; p.rot += p.vr; }
+  particles = particles.filter(p => p.t < p.life && p.y < GH + 1);
+  for (const f of floaters) f.t++;
+  floaters = floaters.filter(f => f.t < f.life);
+  if (celebrating > 0) {
+    celebrating--;
+    if (celebrating % 9 === 0) burst(Math.random() * 8, -0.5, ['steam', 'sparkle'], 3, 0.7);
+  }
+}
+
+// ---- rendering ----
+function drawImg(img, x, y, w, h) { if (img && img.complete && img.naturalWidth) ctx.drawImage(img, x, y, w, h); }
+function render(now) {
+  ctx.clearRect(0, 0, cv.width, cv.height);
+  drawImg(bgForLevel(level), 0, 0, cv.width, cv.height);
+  ctx.fillStyle = "rgba(7,9,26,0.34)"; ctx.fillRect(0, 0, cv.width, cv.height);
+  if (!state) { requestAnimationFrame(render); return; }
+  // lerp render positions
+  for (let y = 0; y < GH; y++) for (let x = 0; x < GW; x++) {
+    const o = state.grid[y][x];
+    if (o) { o.rx += (x - o.rx) * 0.4; o.ry += (y - o.ry) * 0.4; }
+  }
+  // walls
+  for (let y = 0; y < GH; y++) for (let x = 0; x < GW; x++) {
+    const o = state.grid[y][x];
+    if (o && o.t === '#') drawImg(IMG.wall, x * CELL, y * CELL, CELL, CELL);
+  }
+  // fluids (textures)
+  for (let y = 0; y < GH; y++) for (let x = 0; x < GW; x++) {
+    const o = state.grid[y][x];
+    if (o && isFluidCh(o.t)) {
+      const img = o.t === 'L' ? IMG.lava : o.t === 'W' ? IMG.water : IMG.snow;
+      drawImg(img, o.rx * CELL + 1, o.ry * CELL + 1, CELL - 2, CELL - 2);
+    }
+  }
+  // pins
+  for (const id in state.pins) {
+    const p = state.pins[id];
+    if (p.pulled) continue;
+    const xs = p.cells.map(c => c[0]), ys = p.cells.map(c => c[1]);
+    const x0 = Math.min(...xs), x1 = Math.max(...xs), y0 = Math.min(...ys), y1 = Math.max(...ys);
+    const horiz = y0 === y1;
+    const hinted = hintPin === id && now < hintUntil;
+    ctx.save();
+    if (hinted) { ctx.shadowColor = "#ffd94d"; ctx.shadowBlur = 22 + 10 * Math.sin(now / 90); }
+    if (horiz) {
+      const wpx = (x1 - x0 + 1) * CELL, hpx = CELL * 0.4, px = x0 * CELL, py = (y0 + 0.3) * CELL;
+      drawImg(IMG.pinBar, px, py, wpx, hpx);
+      const kw = CELL * 0.62;
+      const kx = (x1 + 1 >= GW) ? px - kw * 0.55 : px + wpx - kw * 0.45;
+      drawImg(IMG.pinKnob, kx, (y0 + 0.5) * CELL - kw / 2 + (hinted ? Math.sin(now / 120) * 3 : 0), kw, kw);
+    } else {
+      ctx.translate((x0 + 0.5) * CELL, (y0 + 0.5) * CELL); ctx.rotate(Math.PI / 2);
+      const wpx = (y1 - y0 + 1) * CELL, hpx = CELL * 0.4;
+      drawImg(IMG.pinBar, -wpx / 2 + CELL / 2 - CELL / 2, -hpx / 2, wpx, hpx);
+      ctx.restore(); ctx.save();
+      const kw = CELL * 0.62;
+      drawImg(IMG.pinKnob, (x0 + 0.5) * CELL - kw / 2, y0 * CELL - kw * 0.4, kw, kw);
+    }
+    ctx.restore();
+  }
+  // objects & characters
+  for (let y = 0; y < GH; y++) for (let x = 0; x < GW; x++) {
+    const o = state.grid[y][x];
+    if (!o) continue;
+    const px = o.rx * CELL, py = o.ry * CELL;
+    if (o.t === 'G') drawImg(o.variant ? IMG.giftBlue : IMG.giftRed, px + 5, py + 5, CELL - 10, CELL - 10);
+    else if (o.t === 'R') drawImg(IMG.rock, px + 3, py + 3, CELL - 6, CELL - 6);
+    else if (o.t === 'T') drawImg(IMG.thief, px + 4, py - CELL * 0.32, CELL - 8, CELL * 1.32);
+    else if (o.t === 'S') {
+      let sc = 1;
+      if (celebrating > 0) sc = 1 + 0.09 * Math.abs(Math.sin(now / 95));
+      const w = CELL * 1.06 * sc, h = CELL * 1.5 * sc;
+      drawImg(IMG.santa, px + (CELL - w) / 2, py + CELL - h, w, h);
+      const hatImg = save.hat === 'elf' ? IMG.hatElf : save.hat === 'antlers' ? IMG.hatAntlers : save.hat === 'crown' ? IMG.hatCrown : null;
+      if (hatImg) { const hw = w * 0.8; drawImg(hatImg, px + (CELL - hw) / 2, py + CELL - h - 2, hw, hw * 0.72); }
+    }
+  }
+  // floaters (steam)
+  for (const f of floaters) {
+    ctx.save(); ctx.globalAlpha = 1 - f.t / f.life;
+    const s = CELL * (0.8 + f.t / f.life * 0.5);
+    drawImg(f.img, (f.x + 0.5) * CELL - s / 2, (f.y + 0.5) * CELL - s / 2 - f.t * 0.7, s, s);
+    ctx.restore();
+  }
+  // particles
+  for (const p of particles) {
+    ctx.save();
+    ctx.globalAlpha = Math.max(0, 1 - p.t / p.life);
+    ctx.translate(p.x * CELL, p.y * CELL); ctx.rotate(p.rot);
+    const s = CELL * p.s;
+    drawImg(p.img, -s / 2, -s / 2, s, s);
+    ctx.restore();
+  }
+  stepFx();
+  requestAnimationFrame(render);
+}
+requestAnimationFrame(render);
+
+// ---- overlays ----
+const OVERLAYS = ['startOverlay','levelsOverlay','winOverlay','loseOverlay','pauseOverlay','giftOverlay','chestOverlay'];
+function showOverlay(id) { OVERLAYS.forEach(o => document.getElementById(o).classList.toggle('hidden', o !== id)); }
+function hideOverlays() { OVERLAYS.forEach(o => document.getElementById(o).classList.add('hidden')); }
+function anyOverlayOpen() { return OVERLAYS.some(o => !document.getElementById(o).classList.contains('hidden')); }
+
+// ---- input: tap a pin to pull it ----
+function canvasPos(evt) {
+  const r = cv.getBoundingClientRect();
+  const cx = (evt.touches ? evt.touches[0].clientX : evt.clientX) - r.left;
+  const cy = (evt.touches ? evt.touches[0].clientY : evt.clientY) - r.top;
+  return { x: Math.floor(cx / r.width * GW), y: Math.floor(cy / r.height * GH) };
+}
+function tryPullAt(cx, cy) {
+  if (!state || animating || state.outcome || paused || anyOverlayOpen()) return;
+  let best = null, bestD = 1e9;
+  for (const id in state.pins) {
+    const p = state.pins[id];
+    if (p.pulled) continue;
+    for (const c of p.cells) {
+      const d = Math.abs(c[0] - cx) + Math.abs(c[1] - cy);
+      if ((c[0] === cx && c[1] === cy) || d <= 1) { if (d < bestD) { bestD = d; best = id; } }
+    }
+  }
+  if (best) {
+    if (hintPin === best) hintPin = null;
+    pullPin(state, best); pullHistory.push(best);
+    drainEvents(); updateHud(); startSim();
+  }
+}
+cv.addEventListener('pointerdown', e => { const p = canvasPos(e); tryPullAt(p.x, p.y); });
+
+// ---- boosters ----
+document.getElementById("hintBtn").addEventListener("click", () => {
+  if (!state || animating || state.outcome) return;
+  const t = I18N[lang];
+  const next = LEVELS[level - 1].sol.find(id => !state.pins[id].pulled);
+  if (!next) { hudNote(t.hintNone); return; }
+  if (save.hints <= 0) { hudNote(t.noBoost); sfx('lose'); return; }
+  save.hints--; persist();
+  hintPin = next; hintUntil = performance.now() + 4000;
+  hudNote(t.hintNext); sfx('click'); updateHud();
+});
+function doPinback() {
+  if (!pullHistory.length || animating) return;
+  if (save.pinbacks <= 0) { hudNote(I18N[lang].noBoost); return; }
+  save.pinbacks--; persist();
+  pullHistory.pop();
+  const order = pullHistory.slice();
+  state = parseLevel(LEVELS[level - 1]);
+  let gi = 0;
+  for (let y = 0; y < GH; y++) for (let x = 0; x < GW; x++) { const o = state.grid[y][x]; if (o && o.t === 'G') o.variant = (gi++) % 2; }
+  for (const id of order) { pullPin(state, id); runToRest(state); state.events.length = 0; }
+  hintPin = null; hideOverlays(); updateHud();
+  hudNote(I18N[lang].pinbackDone); sfx('click');
+}
+document.getElementById("pinbackBtn").addEventListener("click", doPinback);
+document.getElementById("losePinbackBtn").addEventListener("click", doPinback);
+document.getElementById("restartBtn").addEventListener("click", () => { hideOverlays(); loadLevel(level); sfx('click'); });
+document.getElementById("pauseBtn").addEventListener("click", () => { if (!state.outcome) { paused = true; showOverlay('pauseOverlay'); } });
+document.getElementById("resumeBtn").addEventListener("click", () => { paused = false; hideOverlays(); });
+document.getElementById("pauseRetryBtn").addEventListener("click", () => { paused = false; hideOverlays(); loadLevel(level); });
+document.getElementById("pauseMenuBtn").addEventListener("click", () => { paused = false; openLevels(); });
+document.getElementById("fullBtn").addEventListener("click", () => {
+  const st = document.getElementById("stage");
+  if (document.fullscreenElement) document.exitFullscreen().catch(() => {});
+  else if (st.requestFullscreen) st.requestFullscreen().catch(() => {});
+});
+document.getElementById("soundBtn").addEventListener("click", function () {
+  soundOn = !soundOn; save.sound = soundOn; persist();
+  this.innerHTML = soundOn ? "🔊 <span>" + I18N[lang].soundOn + "</span>" : "🔇 <span>" + I18N[lang].soundOff + "</span>";
+  if (soundOn) startMusic(); else music.pause();
+});
+
+// ---- start / win / lose wiring ----
+document.getElementById("playBtn").addEventListener("click", () => {
+  hideOverlays(); startMusic(); sfx('click');
+  loadLevel(Math.min(save.unlocked, 60));
+});
+document.getElementById("levelsBtn").addEventListener("click", openLevels);
+document.getElementById("menuBtn").addEventListener("click", openLevels);
+document.getElementById("levelsCloseBtn").addEventListener("click", () => { hideOverlays(); sfx('click'); });
+document.getElementById("nextBtn").addEventListener("click", () => { hideOverlays(); if (level < 60) loadLevel(level + 1); sfx('click'); });
+document.getElementById("winRetryBtn").addEventListener("click", () => { hideOverlays(); loadLevel(level); });
+document.getElementById("winMenuBtn").addEventListener("click", openLevels);
+document.getElementById("loseRetryBtn").addEventListener("click", () => { hideOverlays(); loadLevel(level); });
+document.getElementById("loseMenuBtn").addEventListener("click", openLevels);
+
+// ---- level select + hats + chest row ----
+function starStr(n) { return [1,2,3].map(i => i <= n ? '★' : '<span class="off">★</span>').join(''); }
+function openLevels() {
+  hideOverlays(); buildLevels(); showOverlay('levelsOverlay');
+}
+function buildLevels() {
+  const grid = document.getElementById("lvlGrid");
+  grid.innerHTML = "";
+  for (let i = 1; i <= 60; i++) {
+    const b = document.createElement("button");
+    const locked = i > save.unlocked;
+    b.disabled = locked;
+    if (i === level) b.className = "cur";
+    b.innerHTML = locked ? "🔒" : i + '<span class="st">' + starStr(save.stars[i] || 0) + "</span>";
+    if (!locked) b.addEventListener("click", () => { hideOverlays(); loadLevel(i); sfx('click'); });
+    grid.appendChild(b);
+  }
+  // hats
+  const hr = document.getElementById("hatRow");
+  hr.innerHTML = "";
+  const t = I18N[lang];
+  const hatDefs = [ { id: 'none', name: t.hatNone, img: null, need: 0 },
+    { id: 'elf', name: t.hatElf, img: IMG.hatElf, need: 30 },
+    { id: 'antlers', name: t.hatAntlers, img: IMG.hatAntlers, need: 90 },
+    { id: 'crown', name: t.hatCrown, img: IMG.hatCrown, need: 180 } ];
+  for (const h of hatDefs) {
+    const b = document.createElement("button");
+    const un = hatUnlocked(h.id, totalStars());
+    b.disabled = !un;
+    if (save.hat === h.id) b.className = "sel";
+    b.innerHTML = (h.img ? '<img src="' + h.img.src + '" alt="">' : '<span style="font-size:26px">🎅</span>') +
+      "<span>" + h.name + "</span>" + (un ? "" : "<span>" + fmt(t.hatNeeds, { s: h.need }) + "</span>");
+    if (un) b.addEventListener("click", () => { save.hat = h.id; persist(); buildLevels(); sfx('click'); });
+    hr.appendChild(b);
+  }
+  // skin selector (only if golden skin unlocked)
+  if (save.skinGold) {
+    const b = document.createElement("button");
+    b.innerHTML = "<span style=\"font-size:26px\">🌆</span><span>" + (save.skinSel === 'gold' ? t.skinAuto : t.skinGold) + "</span>";
+    b.addEventListener("click", () => { save.skinSel = save.skinSel === 'gold' ? 'auto' : 'gold'; persist(); buildLevels(); });
+    hr.appendChild(b);
+  }
+  // chest row
+  const cr = document.getElementById("chestRow");
+  const avail = chestsAvailable(completedCount(), save.chestsOpened);
+  if (avail > 0) {
+    cr.innerHTML = "";
+    const im = document.createElement("img"); im.src = IMG.chest.src; im.className = "chest-ready"; im.alt = "chest";
+    im.addEventListener("click", openChest);
+    const sp = document.createElement("span"); sp.textContent = I18N[lang].chestReady + " ×" + avail;
+    cr.appendChild(im); cr.appendChild(sp);
+  } else {
+    cr.textContent = fmt(I18N[lang].chestProgress, { c: completedCount() % 10 });
+  }
+  updateStats();
+}
+function updateStats() {
+  document.getElementById("statsBox").innerHTML =
+    fmt(I18N[lang].statsLine, { s: totalStars(), c: completedCount(), d: save.streak || 0 });
+  const avail = chestsAvailable(completedCount(), save.chestsOpened);
+  document.getElementById("chestBtn").style.display = avail > 0 ? "" : "none";
+}
+
+// ---- star chest ----
+function openChest() {
+  const avail = chestsAvailable(completedCount(), save.chestsOpened);
+  if (avail <= 0) return;
+  hideOverlays();
+  document.getElementById("chestText").textContent = fmt(I18N[lang].chestText, { c: completedCount() });
+  showOverlay('chestOverlay');
+}
+document.getElementById("chestBtn").addEventListener("click", openChest);
+document.getElementById("chestCloseBtn").addEventListener("click", () => hideOverlays());
+document.getElementById("chestClaimBtn").addEventListener("click", () => {
+  const r = chestReward(save.chestsOpened);
+  save.chestsOpened++; save.hints += r.hints; save.pinbacks += r.pinbacks; persist();
+  burst(state.santa.x, state.santa.y - 1, ['sparkle', 'giftRed', 'giftBlue'], 22, 1.4);
+  sfx('win'); hideOverlays(); updateHud(); updateStats();
+  hudNote(fmt(I18N[lang].rewardLine, { h: r.hints, p: r.pinbacks }));
+});
+
+// ---- daily gift & advent calendar ----
+function dateKey(d) { return d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0") + "-" + String(d.getDate()).padStart(2, "0"); }
+function openGifts(autoDaily) {
+  hideOverlays();
+  const t = I18N[lang], now = new Date();
+  const isDec = now.getMonth() === 11, todayDay = now.getDate();
+  const title = document.getElementById("giftTitle"), text = document.getElementById("giftText");
+  const grid = document.getElementById("advGrid"), box = document.getElementById("giftBox");
+  const claimBtn = document.getElementById("giftClaimBtn");
+  grid.style.display = "none"; box.style.display = "none"; claimBtn.style.display = "none";
+  if (save.adventYear !== now.getFullYear()) { save.adventYear = now.getFullYear(); save.advent = {}; persist(); }
+  if (isDec) {
+    title.textContent = t.adventTitle;
+    text.textContent = t.adventText;
+    grid.style.display = "grid"; grid.innerHTML = "";
+    for (let d = 1; d <= 25; d++) {
+      const b = document.createElement("button");
+      const stt = adventDayState(d, todayDay, true, !!save.advent[d]);
+      b.className = stt;
+      b.innerHTML = d + '<span class="sub">' + (stt === 'claimed' ? "✓" : stt === 'locked' ? "🔒" : "🎁") + "</span>";
+      if (stt === 'open') b.addEventListener("click", () => claimAdvent(d));
+      grid.appendChild(b);
+    }
+  } else {
+    title.textContent = t.dailyTitle;
+    const today = dateKey(now), yest = dateKey(new Date(now.getTime() - 86400000));
+    const ds = dailyState(save.lastClaim, save.streak, today, yest);
+    if (ds.canClaim) {
+      text.textContent = fmt(t.dailyText, { d: ds.streak });
+      claimBtn.style.display = "";
+      claimBtn.onclick = () => {
+        const r = dailyReward(ds.streak);
+        save.hints += r.hints; save.pinbacks += r.pinbacks;
+        save.lastClaim = today; save.streak = ds.streak; persist();
+        sfx('win'); updateHud(); openGifts(false);
+        hudNote(fmt(t.rewardLine, { h: r.hints, p: r.pinbacks }));
+      };
+    } else {
+      text.textContent = t.dailyDone;
+    }
+    box.style.display = "";
+    box.innerHTML = fmt(t.streakLine, { d: save.streak || 0 }) + "<br>" +
+      [1,2,3,4,5,6,7].map(d => { const r = dailyReward(d); return "🎁 " + d + ": " + fmt(t.rewardLine, { h: r.hints, p: r.pinbacks }); }).join("<br>");
+  }
+  showOverlay('giftOverlay');
+}
+function claimAdvent(d) {
+  const r = adventReward(d);
+  save.advent[d] = true;
+  save.hints += r.hints || 0; save.pinbacks += r.pinbacks || 0;
+  if (r.skin) { save.skinGold = true; hudNote(I18N[lang].skinReward, true); }
+  else hudNote(fmt(I18N[lang].rewardLine, { h: r.hints || 0, p: r.pinbacks || 0 }));
+  persist(); sfx('win'); updateHud(); openGifts(false);
+}
+document.getElementById("giftBtn").addEventListener("click", () => openGifts(false));
+document.getElementById("levelsGiftBtn").addEventListener("click", () => openGifts(false));
+document.getElementById("giftCloseBtn").addEventListener("click", () => hideOverlays());
+function maybeDailyPopup() {
+  const now = new Date();
+  if (now.getMonth() === 11) return; // advent is browsed manually in December
+  const ds = dailyState(save.lastClaim, save.streak, dateKey(now), dateKey(new Date(now.getTime() - 86400000)));
+  if (ds.canClaim) openGifts(true);
+}
+
+// ---- language ----
+function setLang(l) {
+  lang = l; save.lang = l; persist();
+  document.documentElement.lang = l === 'ar' ? 'ar' : l;
+  document.documentElement.dir = l === 'ar' ? 'rtl' : 'ltr';
+  document.querySelectorAll("[data-i18n]").forEach(el => { const k = el.getAttribute("data-i18n"); if (I18N[l][k]) el.textContent = I18N[l][k]; });
+  document.querySelectorAll(".legal-link").forEach(a => {
+    const page = a.getAttribute("data-page");
+    a.href = "../../../" + (l === 'en' ? '' : l + '/') + page + ".html";
+  });
+  document.querySelectorAll(".lang-btns button").forEach(b => b.classList.toggle("active", b.getAttribute("data-lang") === l));
+  document.getElementById("soundBtn").innerHTML = soundOn ? "🔊 <span>" + I18N[l].soundOn + "</span>" : "🔇 <span>" + I18N[l].soundOff + "</span>";
+  if (state) updateHud();
+  updateStats();
+}
+document.querySelectorAll(".lang-btns button").forEach(b => b.addEventListener("click", () => { setLang(b.getAttribute("data-lang")); sfx('click'); }));
+
+// ---- splash & init ----
+loadLevel(1, true);
+setLang(lang);
+updateStats();
+showOverlay('startOverlay');
+(function splash() {
+  const sp = document.getElementById("splash");
+  let gone = false;
+  const dismiss = () => {
+    if (gone) return; gone = true;
+    sp.classList.add('gone');
+    setTimeout(() => { sp.style.display = "none"; maybeDailyPopup(); }, 480);
+  };
+  sp.addEventListener('pointerdown', dismiss);
+  setTimeout(dismiss, 1900);
+})();
+</script>
+<script>
+/* GoPlayNova immersive play shell: in-game back button, language cycle,
+   fullscreen-on-Play. Uses each game's existing i18n (setLang/lang). */
+(function(){
+  "use strict";
+  var LANGS = ["en", "ar", "fr"];
+  var HOMES = { en: "../../../index.html", ar: "../../../ar/index.html", fr: "../../../fr/index.html" };
+  function curLang(){
+    try { if (typeof lang === "string" && LANGS.indexOf(lang) >= 0) return lang; } catch (e) {}
+    var l = document.documentElement.lang || "en";
+    return LANGS.indexOf(l) >= 0 ? l : "en";
+  }
+  var backBtn = document.getElementById("backBtn");
+  var langBtn = document.getElementById("langBtn");
+  function syncLangBtn(){ if (langBtn) langBtn.textContent = "\uD83C\uDF10 " + curLang().toUpperCase(); }
+  if (backBtn) backBtn.addEventListener("click", function(){
+    var url = HOMES[curLang()];
+    var done = false;
+    function go(){ if (!done) { done = true; window.location.href = url; } }
+    if (document.fullscreenElement && document.exitFullscreen) {
+      try { document.exitFullscreen(); } catch (e) {}
+      setTimeout(go, 250);
+    } else { go(); }
+  });
+  if (langBtn) langBtn.addEventListener("click", function(){
+    var next = LANGS[(LANGS.indexOf(curLang()) + 1) % LANGS.length];
+    if (typeof setLang === "function") setLang(next);
+    syncLangBtn();
+  });
+  syncLangBtn();
+  function enterFullscreen(){
+    if (document.fullscreenElement) return;
+    var st = document.getElementById("stage") || document.documentElement;
+    try {
+      if (st.requestFullscreen) {
+        var p = st.requestFullscreen();
+        if (p && p.catch) p.catch(function(){});
+      }
+    } catch (e) {}
+  }
+  ["playBtn", "playDailyBtn", "nextBtn", "retryBtn", "replayBtn", "dailyBtn", "zenBtn", "zenNextBtn"].forEach(function(id){
+    var el = document.getElementById(id);
+    if (el) el.addEventListener("click", enterFullscreen);
+  });
+})();
+</script>
+<script>
+/* GoPlayNova: one-button language cycle navigates to the localized game page. */
+(function(){
+  document.addEventListener('click', function(e){
+    var b = e.target && e.target.closest ? e.target.closest('#langBtn') : null;
+    if (!b) return;
+    e.preventDefault(); e.stopPropagation();
+    var p = location.pathname;
+    var m = p.match(/\/(ar|fr)\/games\/([^\/]+)\//);
+    var cur = m ? m[1] : 'en';
+    var slug = m ? m[2] : (p.match(/\/games\/([^\/]+)\//) || [])[1];
+    if (!slug) return;
+    var order = ['en','ar','fr'];
+    var next = order[(order.indexOf(cur) + 1) % 3];
+    var base = p.replace(/\/(ar|fr)?\/?games\/[^\/]+\/.*/, '/');
+    location.href = base + (next === 'en' ? '' : next + '/') + 'games/' + slug + '/';
+  }, true);
+})();
+</script>
+</body>
+</html>

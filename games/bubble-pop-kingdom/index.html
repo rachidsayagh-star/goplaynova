@@ -8,6 +8,10 @@
 <meta name="keywords" content="bubble pop kingdom, bubble shooter game, free bubble shooter online, pop bubbles game, play bubble shooter no download, HTML5 puzzle game">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="https://rachidsayagh-star.github.io/goplaynova/games/bubble-pop-kingdom/">
+<link rel="alternate" hreflang="en" href="https://rachidsayagh-star.github.io/goplaynova/games/bubble-pop-kingdom/">
+<link rel="alternate" hreflang="ar" href="https://rachidsayagh-star.github.io/goplaynova/ar/games/bubble-pop-kingdom/">
+<link rel="alternate" hreflang="fr" href="https://rachidsayagh-star.github.io/goplaynova/fr/games/bubble-pop-kingdom/">
+<link rel="alternate" hreflang="x-default" href="https://rachidsayagh-star.github.io/goplaynova/games/bubble-pop-kingdom/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="GoPlayNova">
 <meta property="og:title" content="Bubble Pop Kingdom — Free Bubble Shooter Game Online, No Download | GoPlayNova">
@@ -33,18 +37,20 @@
   "gamePlatform": ["Web browser", "Mobile", "Desktop"],
   "applicationCategory": "Game",
   "operatingSystem": "Any (HTML5)",
-  "inLanguage": ["en", "ar", "fr"],
+  "inLanguage": ["en"],
   "isAccessibleForFree": true,
   "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD", "availability": "https://schema.org/InStock" },
   "publisher": { "@type": "Organization", "name": "GoPlayNova", "url": "https://rachidsayagh-star.github.io/goplaynova/" }
 }
 </script>
 <link rel="icon" href="../../assets/images/ui/favicon.png">
+<link rel="apple-touch-icon" href="../../assets/images/ui/apple-touch-icon.png">
 <link rel="manifest" href="../../manifest.json">
 <meta name="theme-color" content="#0b1026">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<script>(function(){try{if(localStorage.getItem('gpn-theme')==='light')document.documentElement.setAttribute('data-theme','light');}catch(e){}})();</script>
 <link rel="stylesheet" href="../../assets/css/style.css">
 <style>
   .game-wrap{max-width:1000px;margin:0 auto;padding:16px;display:flex;flex-direction:column;min-height:calc(100dvh - 130px)}
@@ -1596,6 +1602,25 @@ requestAnimationFrame(loop);
     var el = document.getElementById(id);
     if (el) el.addEventListener("click", enterFullscreen);
   });
+})();
+</script>
+<script>
+/* GoPlayNova: one-button language cycle navigates to the localized game page. */
+(function(){
+  document.addEventListener('click', function(e){
+    var b = e.target && e.target.closest ? e.target.closest('#langBtn') : null;
+    if (!b) return;
+    e.preventDefault(); e.stopPropagation();
+    var p = location.pathname;
+    var m = p.match(/\/(ar|fr)\/games\/([^\/]+)\//);
+    var cur = m ? m[1] : 'en';
+    var slug = m ? m[2] : (p.match(/\/games\/([^\/]+)\//) || [])[1];
+    if (!slug) return;
+    var order = ['en','ar','fr'];
+    var next = order[(order.indexOf(cur) + 1) % 3];
+    var base = p.replace(/\/(ar|fr)?\/?games\/[^\/]+\/.*/, '/');
+    location.href = base + (next === 'en' ? '' : next + '/') + 'games/' + slug + '/';
+  }, true);
 })();
 </script>
 </body>

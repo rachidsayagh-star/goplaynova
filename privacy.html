@@ -12,28 +12,19 @@
 <link rel="alternate" hreflang="fr" href="https://rachidsayagh-star.github.io/goplaynova/fr/privacy.html">
 <link rel="alternate" hreflang="x-default" href="https://rachidsayagh-star.github.io/goplaynova/privacy.html">
 <link rel="icon" href="assets/images/ui/favicon.png">
+<link rel="apple-touch-icon" href="assets/images/ui/apple-touch-icon.png">
+<script>(function(){try{if(localStorage.getItem('gpn-theme')==='light')document.documentElement.setAttribute('data-theme','light');}catch(e){}})();</script>
 <link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
 <header class="site-header">
   <div class="header-in">
-    <a class="brand" href="./"><img src="assets/images/ui/logo.png" alt="GoPlayNova logo" width="38" height="38"><span class="logo">GoPlayNova</span></a>
-    <nav class="cat-nav" aria-label="Game categories">
-      <a href="./#most-played">Most Played</a>
-      <a href="./#all-games">All Games</a>
-      <a href="./#puzzle">Puzzle</a>
-      <a href="./#match-3">Match-3</a>
-      <a href="./#mahjong">Mahjong</a>
-      <a href="./#cards">Cards</a>
-      <a href="./#racing">Racing</a>
-      <a href="./#arcade">Arcade</a>
-      <a href="./#sports">Sports</a>
-    </nav>
-    <nav class="langs" aria-label="Language">
-      <a href="privacy.html" class="active">EN</a>
-      <a href="ar/privacy.html">عربي</a>
-      <a href="fr/privacy.html">FR</a>
-    </nav>
+    <a class="brand" href="./"><img src="assets/images/ui/logo.png" alt="GoPlayNova logo" width="34" height="34"><span class="logo">GoPlayNova</span></a>
+    <nav class="cat-nav" aria-label="Game categories"><a href="./#most-played">Most Played</a><a href="./#all-games">All Games</a><a href="./#puzzle">Puzzle</a><a href="./#match-3">Match-3</a><a href="./#mahjong">Mahjong</a><a href="./#cards">Cards</a><a href="./#racing">Racing</a><a href="./#arcade">Arcade</a><a href="./#sports">Sports</a></nav>
+    <div class="header-actions">
+      <button class="icon-btn" id="themeBtn" type="button" aria-label="Light mode" title="Light mode">☀️</button>
+      <button class="icon-btn" id="langCycle" type="button" data-next="ar/privacy.html" aria-label="Switch language">🌐 EN</button>
+    </div>
   </div>
 </header>
 
@@ -125,5 +116,6 @@
     <span>Free online games — no download, no sign-up.</span>
   </div>
 </footer>
+<script src="assets/js/site.js"></script>
 </body>
 </html>
