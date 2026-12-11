@@ -161,13 +161,18 @@ GAMES = [
      {"en": "Dress the model with 42 outfits, match 12 fashion themes and shine on the runway.",
       "ar": "ألبسي العارضة 42 قطعة ملابس وطابقي 12 موضوع أزياء وتألقي على منصة العرض.",
       "fr": "Habillez le mannequin avec 42 tenues, respectez 12 thèmes de mode et brillez sur le podium."}),
+    ("hidden-treasure", "Hidden Treasure", ["hidden-object", "puzzle"], 5, True,
+     {"en": ["Hidden Object", "Seek & Find", "36 levels"], "ar": ["أشياء مخفية", "ابحث واعثر", "36 مستوى"], "fr": ["Objets Cachés", "Cherche et Trouve", "36 niveaux"]},
+     {"en": "Search 6 magical scenes and find every hidden treasure across 36 levels.",
+      "ar": "ابحث في 6 مشاهد سحرية واعثر على كل كنز مخفي عبر 36 مستوى.",
+      "fr": "Explorez 6 scènes magiques et trouvez chaque trésor caché sur 36 niveaux."}),
 ]
 GAME = {g[0]: g for g in GAMES}
 SELECTION = ["jewel-quest", "subway-sprint", "bubble-pop-kingdom", "capybara-tycoon",
              "snake-arena", "knife-master", "fruit-merge", "mahjong-garden"]
 MOST_PLAYED = ["jewel-quest", "subway-sprint", "bubble-pop-kingdom", "mahjong-garden",
                "solitaire-royal", "snake-arena", "knife-master", "capybara-tycoon"]
-NEWEST = ["fashion-studio", "parking-master", "basketball-duel", "word-quest", "capybara-tycoon", "screw-sort-master", "snake-arena",
+NEWEST = ["hidden-treasure", "fashion-studio", "parking-master", "basketball-duel", "word-quest", "capybara-tycoon", "screw-sort-master", "snake-arena",
           "knife-master", "traffic-racer", "fruit-merge", "block-nova"]
 
 # slug -> tint, icon svg path, names, short desc, long desc per lang

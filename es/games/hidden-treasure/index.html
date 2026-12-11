@@ -1,0 +1,709 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+<title>Hidden Treasure — Juego de Objetos Ocultos Gratis Online | GoPlayNova</title>
+<meta name="description" content="Juega a Hidden Treasure gratis online: explora 6 escenas mágicas, encuentra cada objeto oculto en 36 niveles, usa pistas y zoom y abre cofres de estrellas. ¡Sin descargar!">
+<meta name="keywords" content="juego de objetos ocultos, objetos ocultos, busca y encuentra, tesoro escondido, juego de observación, aventura puzzle, juegos gratis online">
+<meta name="robots" content="index, follow">
+<link rel="alternate" hreflang="en" href="https://rachidsayagh-star.github.io/goplaynova/games/hidden-treasure/">
+<link rel="alternate" hreflang="ar" href="https://rachidsayagh-star.github.io/goplaynova/ar/games/hidden-treasure/">
+<link rel="alternate" hreflang="fr" href="https://rachidsayagh-star.github.io/goplaynova/fr/games/hidden-treasure/">
+<link rel="alternate" hreflang="es" href="https://rachidsayagh-star.github.io/goplaynova/es/games/hidden-treasure/">
+<link rel="alternate" hreflang="pt" href="https://rachidsayagh-star.github.io/goplaynova/pt/games/hidden-treasure/">
+<link rel="alternate" hreflang="x-default" href="https://rachidsayagh-star.github.io/goplaynova/games/hidden-treasure/">
+<link rel="canonical" href="https://rachidsayagh-star.github.io/goplaynova/es/games/hidden-treasure/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="GoPlayNova">
+<meta property="og:title" content="Hidden Treasure — Juego de Objetos Ocultos Gratis Online | GoPlayNova">
+<meta property="og:description" content="Juega a Hidden Treasure gratis online: explora 6 escenas mágicas, encuentra cada objeto oculto en 36 niveles, usa pistas y zoom y abre cofres de estrellas. ¡Sin descargar!">
+<meta property="og:url" content="https://rachidsayagh-star.github.io/goplaynova/es/games/hidden-treasure/">
+<meta property="og:image" content="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/hidden-treasure/thumbnail.webp">
+<meta property="og:locale" content="es_ES">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Hidden Treasure — Juego de Objetos Ocultos Gratis Online | GoPlayNova">
+<meta name="twitter:description" content="Juega a Hidden Treasure gratis online: explora 6 escenas mágicas, encuentra cada objeto oculto en 36 niveles, usa pistas y zoom y abre cofres de estrellas. ¡Sin descargar!">
+<meta name="twitter:image" content="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/hidden-treasure/thumbnail.webp">
+<meta name="theme-color" content="#0b1026">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="manifest" href="../../../manifest.json">
+<link rel="apple-touch-icon" href="../../../assets/images/ui/logo.png">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"VideoGame","name":"Hidden Treasure","url":"https://rachidsayagh-star.github.io/goplaynova/es/games/hidden-treasure/","image":"https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/hidden-treasure/thumbnail.webp","description":"Juega a Hidden Treasure gratis online: explora 6 escenas mágicas, encuentra cada objeto oculto en 36 niveles, usa pistas y zoom y abre cofres de estrellas. ¡Sin descargar!","genre":["Hidden Object","Puzzle","Adventure"],"gamePlatform":["Web browser","Mobile","Desktop"],"applicationCategory":"Game","operatingSystem":"Any (HTML5)","inLanguage":["es"],"isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"GoPlayNova"}}
+</script>
+<link rel="icon" href="../../../assets/images/ui/favicon.png">
+<script>(function(){try{if(localStorage.getItem('gpn-theme')==='light'){document.documentElement.setAttribute('data-theme','light');var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute('content','#f3f5ff');}}catch(e){}})();</script>
+<link rel="stylesheet" href="../../../assets/css/style.css?v=10">
+<style>
+.game-wrap{max-width:1060px;margin:0 auto;padding:10px 16px 16px;display:flex;flex-direction:column;min-height:100dvh}
+#stage{position:relative;display:flex;flex-direction:column;border-radius:14px;overflow:hidden;background:#0b1026;border:1px solid #2a3565;width:min(97vw,470px,calc((100dvh - 205px)*0.5625));min-width:min(97vw,270px);margin:0 auto}
+.hud{flex:0 0 auto;display:flex;flex-direction:column;justify-content:center;gap:2px;background:rgba(10,14,38,.98);padding:6px 8px;z-index:4;box-sizing:border-box}
+.hud-row{display:flex;gap:6px;flex-wrap:wrap;align-items:center}
+.hud .cap{background:#18204a;border:1px solid #2a3565;border-radius:999px;padding:3px 10px;font-size:12.5px;font-weight:700;white-space:nowrap;color:#fff;display:inline-flex;align-items:center;gap:4px}
+.hud .cap img{width:16px;height:16px}
+.hud .icon-btn{display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;flex:0 0 34px;border-radius:50%;background:#18204a;border:1px solid #2a3565;color:#fff;font-size:16px;font-weight:800;cursor:pointer;text-decoration:none;padding:0}
+.hud .icon-btn:active{transform:scale(.93)}
+#hudNote{flex:0 0 15px;text-align:center;font-size:11.5px;font-weight:700;color:#ffd94d;line-height:15px;min-height:15px;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+.board{position:relative;display:flex;flex-direction:column;background:#160f2e}
+#sceneWrap{position:relative;width:100%;aspect-ratio:9/16;overflow:hidden;touch-action:none;cursor:pointer;background:#1a1233}
+#sceneInner{position:absolute;inset:0;transform-origin:0 0;will-change:transform}
+#sceneImg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;pointer-events:none;user-select:none;-webkit-user-drag:none}
+.obj{position:absolute;transform:translate(-50%,-50%);pointer-events:none;user-select:none;-webkit-user-drag:none;filter:brightness(.95) saturate(.96) drop-shadow(2px 3px 3px rgba(0,0,0,.45))}
+.obj.found{animation:foundPop .55s ease both}
+@keyframes foundPop{0%{filter:brightness(1.9) drop-shadow(0 0 14px #ffd94d)}45%{scale:1.35}100%{scale:1;opacity:.25;filter:brightness(1.15) drop-shadow(0 0 8px #ffd94d)}}
+.obj.hinting{animation:hintPulse .5s ease-in-out 4}
+@keyframes hintPulse{0%,100%{filter:brightness(.95)}50%{filter:brightness(2) drop-shadow(0 0 16px #ffd94d);scale:1.18}}
+.spark{position:absolute;width:16%;aspect-ratio:1;transform:translate(-50%,-50%);pointer-events:none;z-index:5;animation:sparkA .7s ease-out both}
+@keyframes sparkA{0%{opacity:0;scale:.3;rotate:0deg}35%{opacity:1}100%{opacity:0;scale:1.5;rotate:70deg}}
+.missX{position:absolute;transform:translate(-50%,-50%);color:#ff5d5d;font-size:26px;font-weight:900;pointer-events:none;z-index:5;text-shadow:0 2px 6px #000;animation:missA .6s ease both}
+@keyframes missA{0%{opacity:0;scale:.5}30%{opacity:1;scale:1.15}100%{opacity:0;scale:1}}
+#zoomBar{position:absolute;inset-inline-end:8px;bottom:8px;display:flex;flex-direction:column;gap:6px;z-index:6}
+#zoomBar button{width:38px;height:38px;border-radius:50%;background:rgba(16,20,52,.88);border:1.5px solid #4c3a8f;color:#fff;font-size:19px;font-weight:900;cursor:pointer}
+#zoomBar button:active{transform:scale(.92)}
+#listBar{background:rgba(13,10,38,.97);border-top:2px solid #f59e0b;padding:7px 8px calc(8px + env(safe-area-inset-bottom));z-index:3}
+#findList{display:flex;flex-wrap:wrap;gap:5px;justify-content:center;min-height:30px}
+.chip-item{background:#241a52;border:1.5px solid #4c3a8f;color:#e8ecff;border-radius:999px;padding:4px 10px;font-weight:800;font-size:12.5px;white-space:nowrap;display:inline-flex;align-items:center;gap:5px}
+.chip-item img{width:18px;height:18px;object-fit:contain}
+.chip-item.done{opacity:.45;text-decoration:line-through;border-color:#2f9e5f}
+#toolBar{display:flex;gap:7px;margin-top:7px}
+.tool-btn{flex:1;display:flex;align-items:center;justify-content:center;gap:6px;background:#18204a;border:1.5px solid #2a3565;color:#fff;border-radius:12px;padding:9px 4px;font-weight:800;font-size:13px;cursor:pointer;white-space:nowrap}
+.tool-btn img{width:20px;height:20px}
+.tool-btn:active{transform:scale(.96)}
+.tool-btn.pulse{animation:btnPulse .6s ease-in-out 4;border-color:#ffd94d}
+@keyframes btnPulse{50%{box-shadow:0 0 16px rgba(255,217,77,.8)}}
+#splash{position:absolute;inset:0;z-index:8;cursor:pointer;background:#0b1026}
+#splash .art{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;animation:zoom 2s ease}
+@keyframes zoom{from{transform:scale(1.12)}to{transform:scale(1)}}
+#splash .shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(5,8,25,.15),rgba(5,8,25,.75))}
+.splash-in{position:absolute;inset:auto 0 9% 0;text-align:center;color:#fff}
+.splash-in .brand{display:flex;align-items:center;justify-content:center;gap:7px;font-weight:800;font-size:15px}
+.splash-in .brand img{width:26px;height:26px}
+.splash-in h2{margin:6px 0 2px;font-size:34px;text-shadow:0 3px 14px rgba(0,0,0,.6)}
+.splash-in .tap{color:#ffd94d;font-weight:800;animation:pulse 1s infinite alternate}
+@keyframes pulse{from{opacity:.55}to{opacity:1}}
+.overlay{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:11px;background:rgba(7,10,28,.94);text-align:center;padding:18px;z-index:7;overflow:auto;color:#fff}
+.overlay.hidden{display:none}
+.overlay h2{margin:0;color:#ffd94d}
+.overlay p{margin:0;color:#cfd6ff;max-width:520px;line-height:1.6}
+.big-btn{background:linear-gradient(90deg,#f59e0b,#ec4899);color:#fff;border:0;border-radius:12px;padding:13px 28px;font-weight:800;cursor:pointer;font-size:16px;box-shadow:0 6px 16px rgba(245,158,11,.45);min-width:min(78%,300px)}
+.big-btn:active{transform:scale(.96)}
+.ghost-btn{background:#18204a;color:#fff;border:1px solid #2a3565;border-radius:12px;padding:11px 16px;font-weight:700;cursor:pointer;font-size:14px}
+.btn-row{display:flex;gap:8px;flex-wrap:wrap;justify-content:center}
+.menu-art{width:min(92%,400px);border-radius:14px;box-shadow:0 10px 30px rgba(0,0,0,.5)}
+.mode-row{display:flex;gap:8px}
+.mode-btn{background:#241a52;border:2px solid #4c3a8f;color:#e8ecff;border-radius:12px;padding:10px 16px;font-weight:800;cursor:pointer;font-size:14px}
+.mode-btn.on{background:linear-gradient(90deg,#f59e0b,#ec4899);border-color:#fff;color:#fff}
+.level-grid{display:grid;grid-template-columns:repeat(6,1fr);gap:8px;width:min(96%,430px)}
+.lvl{position:relative;border:2px solid #3b2d78;border-radius:12px;overflow:hidden;cursor:pointer;background:#1d1547;color:#fff;padding:0;font-weight:900;font-size:15px;aspect-ratio:.82}
+.lvl img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.75}
+.lvl span{position:relative;display:block;text-shadow:0 2px 6px #000;padding-top:16%}
+.lvl .lstars{position:relative;color:#ffd94d;font-size:11px;letter-spacing:1px;text-shadow:0 2px 6px #000}
+.lvl.locked{opacity:.45;cursor:default}
+.lvl.locked img{filter:grayscale(.8)}
+.cal-grid{display:grid;grid-template-columns:repeat(7,1fr);gap:6px;width:min(94%,380px)}
+.cal-cell{background:#101736;border:1px solid #2a3565;border-radius:10px;padding:7px 0;color:#cfd6ff;font-weight:700;font-size:13px}
+.cal-cell.done{background:#14532d;color:#bbf7d0}
+.cal-cell.today{outline:2px solid #ffd94d;color:#fff}
+.ach-list{display:flex;flex-direction:column;gap:8px;width:min(94%,400px);text-align:start}
+.ach{background:#101736;border:1px solid #2a3565;border-radius:12px;padding:9px 13px;color:#cfd6ff;font-weight:700}
+.ach.done{color:#fff;border-color:#ffd94d}
+.confetti{position:absolute;top:-4%;pointer-events:none;z-index:9;animation:fall linear both}
+@keyframes fall{to{transform:translateY(112%) rotate(560deg);opacity:.15}}
+#resultOv{background:rgba(7,10,28,.85);justify-content:center}
+.stars-big{font-size:52px;letter-spacing:8px;color:#3a4470}
+.stars-big .lit{color:#ffd94d;text-shadow:0 0 22px rgba(255,217,77,.8);display:inline-block;animation:pop .5s both}
+@keyframes pop{from{transform:scale(.2)}to{transform:scale(1.15)}}
+#scoreLine{font-size:19px;font-weight:900;color:#fff}
+.reward-line{display:flex;align-items:center;gap:6px;font-weight:900;color:#ffd94d;font-size:17px}
+.reward-line img{width:24px;height:24px}
+.game-info{max-width:1060px;margin:14px auto 0;width:100%}
+@media (max-width:420px){.splash-in h2{font-size:28px}.chip-item{font-size:11.5px;padding:3px 8px}}
+</style>
+</head>
+<body>
+<div class="game-wrap">
+  <div id="stage">
+    <div class="hud">
+      <div class="hud-row">
+        <a class="icon-btn" id="backBtn" href="../../" aria-label="Back">←</a>
+        <span class="cap" id="hudLevel"></span>
+        <span class="cap" id="hudTimer"></span>
+        <span class="cap"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/hidden-treasure/coin.png" alt=""><span id="hudCoins">0</span></span>
+        <span class="cap"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/hidden-treasure/star.png" alt=""><span id="hudStars">0</span></span>
+        <button class="icon-btn" id="menuBtn" aria-label="Menu">☰</button>
+        <button class="icon-btn" id="soundBtn" aria-label="Sound">🔊</button>
+        <button class="icon-btn" id="fullBtn" aria-label="Full screen">⛶</button>
+      </div>
+      <div id="hudNote" aria-live="polite"></div>
+    </div>
+    <div class="board" id="board">
+      <div id="sceneWrap">
+        <div id="sceneInner"><img id="sceneImg" alt=""></div>
+        <div id="zoomBar"><button id="zoomIn" aria-label="Zoom in">+</button><button id="zoomOut" aria-label="Zoom out">−</button></div>
+      </div>
+      <div id="listBar">
+        <div id="findList"></div>
+        <div id="toolBar">
+          <button class="tool-btn" id="hintBtn"></button>
+          <button class="tool-btn" id="revealBtn"></button>
+          <button class="tool-btn" id="restartBtn"></button>
+        </div>
+      </div>
+      <div class="overlay hidden" id="menuOv">
+        <img class="menu-art" src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/hidden-treasure/thumbnail.webp" alt="Hidden Treasure">
+        <h2>Hidden Treasure</h2>
+        <p id="menuSub"></p>
+        <div class="mode-row">
+          <button class="mode-btn" id="modeTimed"></button>
+          <button class="mode-btn" id="modeRelaxed"></button>
+        </div>
+        <button class="big-btn" id="continueBtn"></button>
+        <button class="big-btn" id="levelsBtn"></button>
+        <button class="big-btn" id="dailyBtn"></button>
+        <div class="btn-row">
+          <button class="ghost-btn" id="giftBtn"></button>
+          <button class="ghost-btn" id="achBtn"></button>
+          <button class="ghost-btn" id="howBtn"></button>
+        </div>
+        <p id="progressLine"></p>
+      </div>
+      <div class="overlay hidden" id="levelsOv">
+        <h2 id="levelsTitle"></h2>
+        <div class="level-grid" id="levelGrid"></div>
+        <button class="ghost-btn" data-close id="levelsBack"></button>
+      </div>
+      <div class="overlay hidden" id="giftOv">
+        <h2 id="giftTitle"></h2>
+        <p id="giftSub"></p>
+        <button class="big-btn" id="claimBtn"></button>
+        <div class="cal-grid" id="calGrid"></div>
+        <button class="ghost-btn" data-close id="giftBack"></button>
+      </div>
+      <div class="overlay hidden" id="achOv">
+        <h2 id="achTitle"></h2>
+        <div class="ach-list" id="achList"></div>
+        <button class="ghost-btn" data-close id="achBack"></button>
+      </div>
+      <div class="overlay hidden" id="howOv">
+        <h2 id="howTitle"></h2>
+        <p id="howText"></p>
+        <button class="ghost-btn" data-close id="howBack"></button>
+      </div>
+      <div class="overlay hidden" id="resultOv">
+        <h2 id="resultTitle"></h2>
+        <div class="stars-big" id="resultStars"></div>
+        <div id="scoreLine"></div>
+        <div class="reward-line" id="rewardLine"></div>
+        <div class="btn-row">
+          <button class="big-btn" id="nextBtn" style="min-width:0"></button>
+          <button class="ghost-btn" id="againBtn"></button>
+          <button class="ghost-btn" id="resultMenuBtn"></button>
+        </div>
+      </div>
+      <div id="splash">
+        <img class="art" src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/hidden-treasure/thumbnail.webp" alt="">
+        <div class="shade"></div>
+        <div class="splash-in">
+          <div class="brand"><img src="../../../assets/images/ui/logo.png" alt="">GoPlayNova</div>
+          <h2>Hidden Treasure</h2>
+          <div class="tap" id="splashTap"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <section class="game-info">
+    <h1>Hidden Treasure — Aventura de Objetos Ocultos</h1>
+    <p>Hidden Treasure es un juego de objetos ocultos gratuito que puedes jugar al instante en tu navegador. Explora seis escenas llenas de detalles — Caleta Pirata, Templo Antiguo, Palacio Real, Bosque Encantado, Barco Hundido y Gran Bazar — y encuentra cada objeto de la lista, desde llaves doradas y mapas del tesoro hasta bolas de cristal y lámparas mágicas.</p>
+    <h2>Cómo jugar a Hidden Treasure</h2>
+    <p>Mira la lista bajo la escena y toca cada objeto oculto cuando lo veas. Pellizca o toca dos veces para acercar y arrastra para explorar la escena. Completa 36 niveles en modo Con tiempo para ganar estrellas, o cambia al modo Relajado y busca a tu ritmo. ¿Atascado con un objeto? Usa una Pista para iluminarlo o Revelar para mostrar todo lo que queda. Juega la Escena del Día cada día, mantén tu racha de regalos, abre cofres de estrellas y colecciona logros.</p>
+    <p>Hidden Treasure es 100 % gratuito, sin descargar y sin registrarse, y tu progreso se guarda en tu navegador. Funciona de maravilla en móviles, tabletas y ordenador.</p>
+    <!--gpn-below-->
+    <div class="details-card"><h2>Detalles del juego</h2><h3>¿Qué es Hidden Treasure?</h3><p>Explora 6 escenas mágicas y encuentra cada tesoro escondido en 36 niveles.</p><h3>¿Puedo jugar a Hidden Treasure en el móvil?</h3><p>Sí: Hidden Treasure está diseñado para el teléfono, con controles táctiles y modo de pantalla completa, y también funciona en tableta y computadora.</p><h3>¿Hidden Treasure es gratis?</h3><p>Sí, Hidden Treasure es completamente gratis: sin descargar, sin registrarte y sin cuenta. Tu progreso se guarda en tu navegador.</p><h3>¿Puedo jugar a Hidden Treasure en pantalla completa?</h3><p>Sí. Pulsa Jugar y el juego se abre en pantalla completa para una experiencia como la de una app; usa el botón de volver del juego para regresar aquí.</p></div>
+    <h2 class="tags-h">Etiquetas</h2>
+    <div class="chips"><a class="chip" href="../../categories/hidden-object/">Objetos Ocultos</a><a class="chip" href="../../categories/puzzle/">Rompecabezas</a><span class="chip static">Objetos Ocultos</span><span class="chip static">Busca y Encuentra</span><span class="chip static">36 niveles</span></div>
+    <div class="tabs" role="tablist"><button class="tab-btn active" type="button" role="tab" data-tab="related" aria-selected="true">Relacionados</button><button class="tab-btn" type="button" role="tab" data-tab="popular" aria-selected="false">Populares</button><button class="tab-btn" type="button" role="tab" data-tab="new" aria-selected="false">Juegos nuevos</button></div>
+    <div class="tab-panel" data-panel="related"><div class="grid"><article class="card" data-tags="match-3 joyas 100 niveles"><a class="thumb" href="../jewel-quest/"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/jewel-quest/thumbnail.webp" alt="Jewel Quest — Intercambia gemas brillantes y crea bombas de colores en 100 niveles del templo." width="1280" height="720" loading="lazy"></a><div class="card-body"><h3><a href="../jewel-quest/">Jewel Quest</a></h3><span class="stars" aria-hidden="true">★★★★★</span><p>Intercambia gemas brillantes y crea bombas de colores en 100 niveles del templo.</p><span class="cat-tag">Match-3</span></div></article><article class="card" data-tags="lanzaburbujas 120 niveles"><a class="thumb" href="../bubble-pop-kingdom/"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/bubble-pop-kingdom/thumbnail.webp" alt="Bubble Pop Kingdom — Apunta, dispara y revienta las burbujas iguales en 120 niveles llenos de color." width="1280" height="720" loading="lazy"></a><div class="card-body"><h3><a href="../bubble-pop-kingdom/">Bubble Pop Kingdom</a></h3><span class="stars" aria-hidden="true">★★★★★</span><p>Apunta, dispara y revienta las burbujas iguales en 120 niveles llenos de color.</p><span class="cat-tag">Rompecabezas</span></div></article><article class="card" data-tags="mahjong connect fichas 90 niveles"><a class="thumb" href="../mahjong-garden/"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/mahjong-garden/thumbnail.webp" alt="Mahjong Garden — Une las fichas iguales con dos giros o menos en 90 niveles del jardín." width="1280" height="720" loading="lazy"></a><div class="card-body"><h3><a href="../mahjong-garden/">Mahjong Garden</a></h3><span class="stars" aria-hidden="true">★★★★★</span><p>Une las fichas iguales con dos giros o menos en 90 niveles del jardín.</p><span class="cat-tag">Mahjong</span></div></article><article class="card" data-tags="solitario klondike desafío diario"><a class="thumb" href="../solitaire-royal/"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/solitaire-royal/thumbnail.webp" alt="Solitaire Royal — El clásico solitario Klondike con arte real, desafío diario y pistas." width="1280" height="720" loading="lazy"></a><div class="card-body"><h3><a href="../solitaire-royal/">Solitaire Royal</a></h3><span class="stars" aria-hidden="true">★★★★★</span><p>El clásico solitario Klondike con arte real, desafío diario y pistas.</p><span class="cat-tag">Cartas</span></div></article><article class="card" data-tags="quita los pasadores navidad 60 niveles"><a class="thumb" href="../santa-gift-rescue/"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/santa-gift-rescue/thumbnail.webp" alt="Santa Gift Rescue — Quita los pasadores dorados en el orden correcto para dejar caer los regalos a Papá Noel." width="1280" height="720" loading="lazy"></a><div class="card-body"><h3><a href="../santa-gift-rescue/">Santa Gift Rescue</a></h3><span class="stars" aria-hidden="true">★★★★☆</span><p>Quita los pasadores dorados en el orden correcto para dejar caer los regalos a Papá Noel.</p><span class="cat-tag">Rompecabezas</span></div></article><article class="card" data-tags="ordenar tubos 100 niveles"><a class="thumb" href="../fruit-sort/"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/fruit-sort/thumbnail.webp" alt="Fruit Sort — Vierte las frutas entre los tubos hasta que cada tubo tenga un solo tipo: 100 niveles." width="1280" height="720" loading="lazy"></a><div class="card-body"><h3><a href="../fruit-sort/">Fruit Sort</a></h3><span class="stars" aria-hidden="true">★★★★☆</span><p>Vierte las frutas entre los tubos hasta que cada tubo tenga un solo tipo: 100 niveles.</p><span class="cat-tag">Rompecabezas</span></div></article></div></div><div class="tab-panel" data-panel="popular" hidden><div class="grid"><article class="card" data-tags="match-3 joyas 100 niveles"><a class="thumb" href="../jewel-quest/"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/jewel-quest/thumbnail.webp" alt="Jewel Quest — Intercambia gemas brillantes y crea bombas de colores en 100 niveles del templo." width="1280" height="720" loading="lazy"></a><div class="card-body"><h3><a href="../jewel-quest/">Jewel Quest</a></h3><span class="stars" aria-hidden="true">★★★★★</span><p>Intercambia gemas brillantes y crea bombas de colores en 100 niveles del templo.</p><span class="cat-tag">Match-3</span></div></article><article class="card" data-tags="runner 3d trenes"><a class="thumb" href="../../../games/subway-sprint/"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/subway-sprint/thumb-v2.webp" alt="Subway Sprint — Esquiva trenes, salta barreras y recoge monedas en 3D en tiempo real." width="1280" height="720" loading="lazy"><span class="ribbon">NUEVO</span></a><div class="card-body"><h3><a href="../../../games/subway-sprint/">Subway Sprint</a></h3><span class="stars" aria-hidden="true">★★★★★</span><p>Esquiva trenes, salta barreras y recoge monedas en 3D en tiempo real.</p><span class="cat-tag">Arcade</span></div></article><article class="card" data-tags="lanzaburbujas 120 niveles"><a class="thumb" href="../bubble-pop-kingdom/"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/bubble-pop-kingdom/thumbnail.webp" alt="Bubble Pop Kingdom — Apunta, dispara y revienta las burbujas iguales en 120 niveles llenos de color." width="1280" height="720" loading="lazy"></a><div class="card-body"><h3><a href="../bubble-pop-kingdom/">Bubble Pop Kingdom</a></h3><span class="stars" aria-hidden="true">★★★★★</span><p>Apunta, dispara y revienta las burbujas iguales en 120 niveles llenos de color.</p><span class="cat-tag">Rompecabezas</span></div></article><article class="card" data-tags="mahjong connect fichas 90 niveles"><a class="thumb" href="../mahjong-garden/"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/mahjong-garden/thumbnail.webp" alt="Mahjong Garden — Une las fichas iguales con dos giros o menos en 90 niveles del jardín." width="1280" height="720" loading="lazy"></a><div class="card-body"><h3><a href="../mahjong-garden/">Mahjong Garden</a></h3><span class="stars" aria-hidden="true">★★★★★</span><p>Une las fichas iguales con dos giros o menos en 90 niveles del jardín.</p><span class="cat-tag">Mahjong</span></div></article><article class="card" data-tags="solitario klondike desafío diario"><a class="thumb" href="../solitaire-royal/"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/solitaire-royal/thumbnail.webp" alt="Solitaire Royal — El clásico solitario Klondike con arte real, desafío diario y pistas." width="1280" height="720" loading="lazy"></a><div class="card-body"><h3><a href="../solitaire-royal/">Solitaire Royal</a></h3><span class="stars" aria-hidden="true">★★★★★</span><p>El clásico solitario Klondike con arte real, desafío diario y pistas.</p><span class="cat-tag">Cartas</span></div></article><article class="card" data-tags="serpiente .io arena bots"><a class="thumb" href="../snake-arena/"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/snake-arena/thumbnail.webp" alt="Snake Arena — Come orbes brillantes, crece sin parar y atrapa a las serpientes rivales en la arena." width="1280" height="720" loading="lazy"><span class="ribbon">NUEVO</span></a><div class="card-body"><h3><a href="../snake-arena/">Snake Arena</a></h3><span class="stars" aria-hidden="true">★★★★☆</span><p>Come orbes brillantes, crece sin parar y atrapa a las serpientes rivales en la arena.</p><span class="cat-tag">Arcade</span></div></article></div></div><div class="tab-panel" data-panel="new" hidden><div class="grid"><article class="card" data-tags="vestir moda 12 temas"><a class="thumb" href="../fashion-studio/"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/fashion-studio/thumbnail.webp" alt="Fashion Studio — Viste a la modelo con 42 prendas, sigue 12 temas de moda y brilla en la pasarela." width="1280" height="720" loading="lazy"><span class="ribbon">NUEVO</span></a><div class="card-body"><h3><a href="../fashion-studio/">Fashion Studio</a></h3><span class="stars" aria-hidden="true">★★★★★</span><p>Viste a la modelo con 42 prendas, sigue 12 temas de moda y brilla en la pasarela.</p><span class="cat-tag">Niñas</span></div></article><article class="card" data-tags="aparcamiento conducción 60 niveles"><a class="thumb" href="../parking-master/"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/parking-master/thumbnail.webp" alt="Parking Master — Gira, frena y entra en la plaza brillante en 60 niveles de aparcamiento." width="1280" height="720" loading="lazy"><span class="ribbon">NUEVO</span></a><div class="card-body"><h3><a href="../parking-master/">Parking Master</a></h3><span class="stars" aria-hidden="true">★★★★★</span><p>Gira, frena y entra en la plaza brillante en 60 niveles de aparcamiento.</p><span class="cat-tag">Carreras</span></div></article><article class="card" data-tags="baloncesto duelo 1v1 60 niveles"><a class="thumb" href="../basketball-duel/"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/basketball-duel/thumbnail.webp" alt="Basketball Duel — Desliza para tirar, supera 60 niveles y vence al rival en duelos 1v1 contra la IA." width="1280" height="720" loading="lazy"><span class="ribbon">NUEVO</span></a><div class="card-body"><h3><a href="../basketball-duel/">Basketball Duel</a></h3><span class="stars" aria-hidden="true">★★★★★</span><p>Desliza para tirar, supera 60 niveles y vence al rival en duelos 1v1 contra la IA.</p><span class="cat-tag">Deportes</span></div></article><article class="card" data-tags="palabras rueda de letras 100 niveles"><a class="thumb" href="../word-quest/"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/word-quest/thumbnail.webp" alt="Word Quest — Desliza las letras en la rueda, encuentra todas las palabras ocultas y supera 100 niveles." width="1280" height="720" loading="lazy"><span class="ribbon">NUEVO</span></a><div class="card-body"><h3><a href="../word-quest/">Word Quest</a></h3><span class="stars" aria-hidden="true">★★★★★</span><p>Desliza las letras en la rueda, encuentra todas las palabras ocultas y supera 100 niveles.</p><span class="cat-tag">Palabras</span></div></article><article class="card" data-tags="clicker idle tycoon ganancias sin conexión"><a class="thumb" href="../capybara-tycoon/"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/capybara-tycoon/thumbnail.webp" alt="Capybara Tycoon — Toca la capibara, construye su ciudad y gana melones incluso cuando no estás." width="1280" height="720" loading="lazy"><span class="ribbon">NUEVO</span></a><div class="card-body"><h3><a href="../capybara-tycoon/">Capybara Tycoon</a></h3><span class="stars" aria-hidden="true">★★★★★</span><p>Toca la capibara, construye su ciudad y gana melones incluso cuando no estás.</p><span class="cat-tag">Arcade</span></div></article><article class="card" data-tags="ordena tornillos tuercas 100 niveles"><a class="thumb" href="../screw-sort-master/"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/screw-sort-master/thumbnail.webp" alt="Screw Sort Master — Desatornilla los tornillos de colores en las cajas de herramientas de su color en 100 niveles." width="1280" height="720" loading="lazy"><span class="ribbon">NUEVO</span></a><div class="card-body"><h3><a href="../screw-sort-master/">Screw Sort Master</a></h3><span class="stars" aria-hidden="true">★★★★☆</span><p>Desatornilla los tornillos de colores en las cajas de herramientas de su color en 100 niveles.</p><span class="cat-tag">Rompecabezas</span></div></article></div></div>
+    <!--/gpn-below-->
+  </section>
+</div>
+<script>
+"use strict";
+const $=id=>document.getElementById(id);
+const LANG=document.documentElement.lang||"en";
+const LI={en:0,ar:1,fr:2,es:3,pt:4}[LANG]??0;
+const MB="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/hidden-treasure/";
+const AB="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/audio/hidden-treasure/";
+const OBJ_NAMES={
+key:["Golden Key","المفتاح الذهبي","Clé Dorée","Llave Dorada","Chave Dourada"],
+scroll:["Treasure Map","خريطة الكنز","Carte au Trésor","Mapa del Tesoro","Mapa do Tesouro"],
+compass:["Compass","البوصلة","Boussole","Brújula","Bússola"],
+spyglass:["Spyglass","المنظار","Longue-vue","Catalejo","Luneta"],
+ruby:["Ruby","الياقوتة","Rubis","Rubí","Rubi"],
+crown:["Crown","التاج","Couronne","Corona","Coroa"],
+pearls:["Pearl Necklace","عقد اللؤلؤ","Collier de Perles","Collar de Perlas","Colar de Pérolas"],
+coins:["Gold Coins","عملات ذهبية","Pièces d'Or","Monedas de Oro","Moedas de Ouro"],
+lantern:["Lantern","الفانوس","Lanterne","Farol","Lanterna"],
+rope:["Rope","الحبل","Corde","Cuerda","Corda"],
+anchor:["Anchor","المرساة","Ancre","Ancla","Âncora"],
+skull:["Pirate Skull","جمجمة القرصان","Crâne Pirate","Calavera Pirata","Caveira Pirata"],
+watch:["Pocket Watch","ساعة الجيب","Montre à Gousset","Reloj de Bolsillo","Relógio de Bolso"],
+candle:["Candle","الشمعة","Bougie","Vela","Vela"],
+teapot:["Teapot","إبريق الشاي","Théière","Tetera","Bule"],
+goblet:["Golden Goblet","الكأس الذهبية","Coupe Dorée","Copa Dorada","Taça Dourada"],
+violin:["Violin","الكمان","Violon","Violín","Violino"],
+butterfly:["Butterfly","الفراشة","Papillon","Mariposa","Borboleta"],
+mushroom:["Mushroom","الفطر","Champignon","Seta","Cogumelo"],
+acorn:["Acorn","البلوطة","Gland","Bellota","Bolota"],
+owl:["Owl","البومة","Hibou","Búho","Coruja"],
+frog:["Frog","الضفدع","Grenouille","Rana","Sapo"],
+crystal:["Crystal Ball","الكرة البلورية","Boule de Cristal","Bola de Cristal","Bola de Cristal"],
+wand:["Magic Wand","العصا السحرية","Baguette Magique","Varita Mágica","Varinha Mágica"],
+bottle:["Ship in a Bottle","سفينة في زجاجة","Bateau en Bouteille","Barco en Botella","Navio na Garrafa"],
+shell:["Seashell","الصدفة","Coquillage","Concha","Concha"],
+starfish:["Starfish","نجم البحر","Étoile de Mer","Estrella de Mar","Estrela-do-mar"],
+amphora:["Amphora","الجرة القديمة","Amphore","Ánfora","Ânfora"],
+carpet:["Magic Carpet","السجادة السحرية","Tapis Volant","Alfombra Mágica","Tapete Mágico"],
+lamp:["Genie Lamp","مصباح علاء الدين","Lampe Magique","Lámpara Mágica","Lâmpada Mágica"],
+hourglass:["Hourglass","الساعة الرملية","Sablier","Reloj de Arena","Ampulheta"],
+"magnifier-obj":["Magnifying Glass","العدسة المكبرة","Loupe","Lupa","Lupa"],
+quill:["Feather Quill","ريشة الكتابة","Plume d'Oie","Pluma de Escribir","Pena de Escrever"],
+padlock:["Padlock","القفل","Cadenas","Candado","Cadeado"],
+"chest-obj":["Treasure Chest","صندوق الكنز","Coffre au Trésor","Cofre del Tesoro","Baú do Tesouro"],
+sapphire:["Sapphire","الياقوت الأزرق","Saphir","Zafiro","Safira"]};
+const SCENE_NAMES=[["Pirate Cove","خليج القراصنة","Crique des Pirates","Caleta Pirata","Enseada Pirata"],
+["Ancient Temple","المعبد القديم","Temple Ancien","Templo Antiguo","Templo Antigo"],
+["Royal Palace","القصر الملكي","Palais Royal","Palacio Real","Palácio Real"],
+["Enchanted Forest","الغابة المسحورة","Forêt Enchantée","Bosque Encantado","Floresta Encantada"],
+["Sunken Ship","السفينة الغارقة","Navire Coulé","Barco Hundido","Navio Afundado"],
+["Grand Bazaar","البازار الكبير","Grand Bazar","Gran Bazar","Grande Bazar"]];
+const I18N={
+en:{tap:"Tap to play",sub:"Search 6 magical scenes and find every hidden treasure!",timed:"⏱ Timed",relaxed:"🌿 Relaxed",cont:"▶ Continue · Level ",levels:"🗺 Levels",daily:"📅 Daily Scene",gifts:"🎁 Daily Gift",ach:"🏆 Achievements",how:"❓ How to Play",back:"Back",level:"Level",find:"Find",hint:"Hint",reveal:"Reveal",restart:"Restart",giftT:"Daily Gift",giftSub:"Come back every day to grow your streak and earn more coins and hints!",claim:"Claim",claimed:"Claimed today ✓",streak:"day streak",achT:"Achievements",howT:"How to Play",howX:"Look at the list under the scene and tap each hidden object when you spot it. Pinch or double-tap to zoom in and drag to look around. Finish fast with few mistakes for 3 stars. Stuck? Use a Hint to make one object glow, or Reveal to flash everything left. Clear 36 levels across the Pirate Cove, Ancient Temple, Royal Palace, Enchanted Forest, Sunken Ship and Grand Bazaar, play the Daily Scene, open star chests and collect achievements!",win:"Scene Complete!",next:"Next Level ▶",again:"Replay",menu:"Menu",time:"Time",mistakes:"mistakes",chest:"Star chest opened!",notEnough:"Not enough coins yet — clear scenes to earn more!",noHints:"No hints left — buy one for 30 coins?",dailyDone:"Daily Scene complete! Bonus coins!",found:"Found!",progress:"stars · levels cleared",achNames:["Find your first object","Clear 6 levels","Clear 18 levels","Clear all 36 levels","Earn 36 stars","Earn 72 stars","Earn 108 stars (perfect seeker!)","Complete 5 Daily Scenes"]},
+ar:{tap:"اضغط للعب",sub:"ابحث في 6 مشاهد سحرية واعثر على كل كنز مخفي!",timed:"⏱ بالمؤقّت",relaxed:"🌿 هادئ",cont:"▶ أكمل · المستوى ",levels:"🗺 المستويات",daily:"📅 مشهد اليوم",gifts:"🎁 الهدية اليومية",ach:"🏆 الإنجازات",how:"❓ طريقة اللعب",back:"رجوع",level:"المستوى",find:"ابحث عن",hint:"تلميح",reveal:"إظهار",restart:"إعادة",giftT:"الهدية اليومية",giftSub:"عُد كل يوم لزيادة سلسلتك وكسب المزيد من العملات والتلميحات!",claim:"استلم",claimed:"تم الاستلام اليوم ✓",streak:"أيام متتالية",achT:"الإنجازات",howT:"طريقة اللعب",howX:"انظر إلى القائمة أسفل المشهد واضغط كل عنصر مخفي عندما ترصده. قرّب بإصبعين أو اضغط مرتين للتكبير واسحب للنظر حولك. أنهِ بسرعة وبأخطاء قليلة لتحصل على 3 نجوم. علقت؟ استخدم التلميح ليُضيء عنصرًا واحدًا، أو الإظهار ليومض كل ما تبقى. أكمل 36 مستوى عبر خليج القراصنة والمعبد القديم والقصر الملكي والغابة المسحورة والسفينة الغارقة والبازار الكبير، والعب مشهد اليوم، وافتح صناديق النجوم واجمع الإنجازات!",win:"اكتمل المشهد!",next:"المستوى التالي ▶",again:"إعادة اللعب",menu:"القائمة",time:"الوقت",mistakes:"أخطاء",chest:"فُتح صندوق النجوم!",notEnough:"العملات غير كافية بعد — أكمل المشاهد لكسب المزيد!",noHints:"لا تلميحات متبقية — اشترِ واحدًا بـ30 عملة؟",dailyDone:"اكتمل مشهد اليوم! عملات إضافية!",found:"وجدته!",progress:"نجوم · مستويات مكتملة",achNames:["اعثر على أول عنصر","أكمل 6 مستويات","أكمل 18 مستوى","أكمل جميع المستويات الـ36","اكسب 36 نجمة","اكسب 72 نجمة","اكسب 108 نجوم (باحث مثالي!)","أكمل 5 مشاهد يومية"]},
+fr:{tap:"Touchez pour jouer",sub:"Explorez 6 scènes magiques et trouvez chaque trésor caché !",timed:"⏱ Chrono",relaxed:"🌿 Détente",cont:"▶ Continuer · Niveau ",levels:"🗺 Niveaux",daily:"📅 Scène du Jour",gifts:"🎁 Cadeau Quotidien",ach:"🏆 Succès",how:"❓ Comment jouer",back:"Retour",level:"Niveau",find:"Trouvez",hint:"Indice",reveal:"Révéler",restart:"Recommencer",giftT:"Cadeau Quotidien",giftSub:"Revenez chaque jour pour prolonger votre série et gagner pièces et indices !",claim:"Réclamer",claimed:"Réclamé aujourd'hui ✓",streak:"jours de série",achT:"Succès",howT:"Comment jouer",howX:"Regardez la liste sous la scène et touchez chaque objet caché dès que vous le repérez. Pincez ou touchez deux fois pour zoomer et glissez pour explorer. Terminez vite avec peu d'erreurs pour 3 étoiles. Bloqué ? Utilisez un Indice pour faire briller un objet, ou Révéler pour faire clignoter tout ce qui reste. Terminez 36 niveaux dans la Crique des Pirates, le Temple Ancien, le Palais Royal, la Forêt Enchantée, le Navire Coulé et le Grand Bazar, jouez la Scène du Jour, ouvrez des coffres d'étoiles et collectionnez les succès !",win:"Scène Terminée !",next:"Niveau Suivant ▶",again:"Rejouer",menu:"Menu",time:"Temps",mistakes:"erreurs",chest:"Coffre d'étoiles ouvert !",notEnough:"Pas assez de pièces — terminez des scènes pour en gagner !",noHints:"Plus d'indices — en acheter un pour 30 pièces ?",dailyDone:"Scène du Jour terminée ! Pièces bonus !",found:"Trouvé !",progress:"étoiles · niveaux terminés",achNames:["Trouver votre premier objet","Terminer 6 niveaux","Terminer 18 niveaux","Terminer les 36 niveaux","Gagner 36 étoiles","Gagner 72 étoiles","Gagner 108 étoiles (chercheur parfait !)","Terminer 5 Scènes du Jour"]},
+es:{tap:"Toca para jugar",sub:"¡Explora 6 escenas mágicas y encuentra cada tesoro escondido!",timed:"⏱ Con tiempo",relaxed:"🌿 Relajado",cont:"▶ Continuar · Nivel ",levels:"🗺 Niveles",daily:"📅 Escena del Día",gifts:"🎁 Regalo Diario",ach:"🏆 Logros",how:"❓ Cómo jugar",back:"Atrás",level:"Nivel",find:"Encuentra",hint:"Pista",reveal:"Revelar",restart:"Reiniciar",giftT:"Regalo Diario",giftSub:"¡Vuelve cada día para aumentar tu racha y ganar más monedas y pistas!",claim:"Reclamar",claimed:"Reclamado hoy ✓",streak:"días de racha",achT:"Logros",howT:"Cómo jugar",howX:"Mira la lista bajo la escena y toca cada objeto escondido cuando lo veas. Pellizca o toca dos veces para acercar y arrastra para explorar. Termina rápido y con pocos errores para ganar 3 estrellas. ¿Atascado? Usa una Pista para iluminar un objeto o Revelar para mostrar todo lo que queda. Completa 36 niveles en la Caleta Pirata, el Templo Antiguo, el Palacio Real, el Bosque Encantado, el Barco Hundido y el Gran Bazar, juega la Escena del Día, abre cofres de estrellas y colecciona logros.",win:"¡Escena Completada!",next:"Siguiente Nivel ▶",again:"Repetir",menu:"Menú",time:"Tiempo",mistakes:"errores",chest:"¡Cofre de estrellas abierto!",notEnough:"Aún no tienes monedas suficientes: ¡completa escenas para ganar más!",noHints:"Sin pistas: ¿comprar una por 30 monedas?",dailyDone:"¡Escena del Día completada! ¡Monedas extra!",found:"¡Encontrado!",progress:"estrellas · niveles completados",achNames:["Encuentra tu primer objeto","Completa 6 niveles","Completa 18 niveles","Completa los 36 niveles","Gana 36 estrellas","Gana 72 estrellas","Gana 108 estrellas (¡buscador perfecto!)","Completa 5 Escenas del Día"]},
+pt:{tap:"Toque para jogar",sub:"Explore 6 cenários mágicos e encontre cada tesouro escondido!",timed:"⏱ Com tempo",relaxed:"🌿 Relaxado",cont:"▶ Continuar · Nível ",levels:"🗺 Níveis",daily:"📅 Cena do Dia",gifts:"🎁 Presente Diário",ach:"🏆 Conquistas",how:"❓ Como jogar",back:"Voltar",level:"Nível",find:"Encontre",hint:"Dica",reveal:"Revelar",restart:"Reiniciar",giftT:"Presente Diário",giftSub:"Volte todos os dias para aumentar sua sequência e ganhar mais moedas e dicas!",claim:"Resgatar",claimed:"Resgatado hoje ✓",streak:"dias de sequência",achT:"Conquistas",howT:"Como jogar",howX:"Veja a lista abaixo do cenário e toque em cada objeto escondido quando o encontrar. Aperte com dois dedos ou toque duas vezes para ampliar e arraste para explorar. Termine rápido e com poucos erros para ganhar 3 estrelas. Travou? Use uma Dica para iluminar um objeto ou Revelar para mostrar tudo o que resta. Complete 36 níveis na Enseada Pirata, no Templo Antigo, no Palácio Real, na Floresta Encantada, no Navio Afundado e no Grande Bazar, jogue a Cena do Dia, abra baús de estrelas e colecione conquistas!",win:"Cena Completa!",next:"Próximo Nível ▶",again:"Repetir",menu:"Menu",time:"Tempo",mistakes:"erros",chest:"Baú de estrelas aberto!",notEnough:"Moedas insuficientes — complete cenários para ganhar mais!",noHints:"Sem dicas — comprar uma por 30 moedas?",dailyDone:"Cena do Dia completa! Moedas bônus!",found:"Encontrou!",progress:"estrelas · níveis completos",achNames:["Encontre seu primeiro objeto","Complete 6 níveis","Complete 18 níveis","Complete todos os 36 níveis","Ganhe 36 estrelas","Ganhe 72 estrelas","Ganhe 108 estrelas (buscador perfeito!)","Complete 5 Cenas do Dia"]}
+};
+const T=I18N[LANG]||I18N.en;
+const SCENES=[{"id":"pirate","items":[["spyglass",16,30,13,-8],["lantern",38,16,9,0],["scroll",84,47,12,10],["compass",30,90,10,0],["key",62,83,8,24],["ruby",47,66,8,0],["pearls",24,57,10,0],["coins",80,68,11,0],["rope",71,46,12,0],["anchor",90,84,11,-12],["skull",12,72,11,0],["bottle",52,36,8,6],["shell",66,93,9,0],["starfish",57,95,10,14],["padlock",36,76,8,0],["chest-obj",85,39,13,0],["sapphire",44,88,8,0],["hourglass",63,78,8,0]]},{"id":"temple","items":[["amphora",9,63,11,0],["goblet",33,72,9,0],["crystal",55,68,9,0],["crown",76,44,11,-6],["key",68,94,8,30],["scroll",22,84,13,-14],["ruby",88,76,8,0],["coins",45,78,11,0],["lantern",92,36,8,0],["quill",58,60,10,18],["padlock",84,88,8,0],["chest-obj",90,66,12,0],["sapphire",30,92,8,0],["hourglass",14,46,8,0],["candle",66,52,8,0],["acorn",48,44,8,12],["butterfly",90,56,9,-10],["mushroom",38,55,9,0]]},{"id":"palace","items":[["crown",14,55,11,0],["teapot",88,66,11,0],["goblet",70,44,9,0],["violin",24,38,9,10],["watch",58,82,9,0],["candle",92,80,8,0],["pearls",42,68,10,0],["coins",30,80,11,0],["key",46,87,8,40],["ruby",36,90,8,0],["sapphire",62,92,8,0],["crystal",80,58,9,0],["quill",18,70,10,-16],["magnifier-obj",74,74,11,0],["padlock",54,58,8,0],["hourglass",10,66,8,0],["lamp",86,36,10,0],["butterfly",8,76,9,8]]},{"id":"forest","items":[["owl",84,24,10,0],["frog",30,60,10,0],["mushroom",90,42,11,0],["acorn",58,86,9,14],["butterfly",70,34,10,-12],["crystal",82,66,10,0],["wand",44,76,10,24],["key",14,48,8,-20],["scroll",84,80,12,8],["lantern",80,57,9,0],["hourglass",72,88,8,0],["quill",66,90,10,0],["sapphire",24,76,8,0],["ruby",52,68,8,0],["coins",50,84,11,0],["chest-obj",14,64,12,0],["candle",38,40,8,0],["pearls",62,50,9,0]]},{"id":"ship","items":[["anchor",74,72,13,-8],["bottle",16,52,9,10],["shell",56,90,10,0],["starfish",12,78,11,12],["compass",44,58,10,0],["spyglass",84,56,12,-14],["pearls",30,70,10,0],["coins",88,86,11,0],["skull",58,70,10,0],["chest-obj",42,68,13,0],["sapphire",82,92,8,0],["ruby",24,84,8,0],["goblet",36,60,8,0],["crown",68,51,11,8],["key",52,84,8,36],["rope",62,56,11,0],["padlock",90,64,8,0],["hourglass",18,64,8,0]]},{"id":"bazaar","items":[["carpet",16,26,14,-4],["lamp",86,64,11,0],["teapot",92,72,11,0],["amphora",10,72,11,0],["goblet",76,48,9,0],["pearls",84,40,9,0],["coins",44,88,11,0],["key",58,84,8,28],["ruby",70,78,8,0],["sapphire",30,92,8,0],["lantern",12,40,9,0],["scroll",36,58,11,-10],["quill",64,66,10,16],["padlock",48,72,8,0],["candle",90,54,8,0],["watch",24,82,9,0],["magnifier-obj",56,94,11,0],["crystal",78,88,9,0]]}];
+const LEVELS=36, CHEST_STARS=[15,30,45,60,80,100];
+let save=null;
+try{save=JSON.parse(localStorage.getItem("hiddenTreasureSaveV1"))||null}catch(e){save=null}
+if(!save)save={coins:60,hints:3,stars:{},unlocked:1,streak:0,lastGift:"",dailyDone:{},chests:[],ach:[],sound:true,mode:"timed",foundTotal:0};
+function persist(){try{localStorage.setItem("hiddenTreasureSaveV1",JSON.stringify(save))}catch(e){}}
+const AU={};
+["click","pop","sparkle","coin","wrong","hint","whoosh","chest","win","music"].forEach(n=>{const a=new Audio(AB+n+".mp3");a.preload="auto";AU[n]=a});
+AU.music.loop=true;AU.music.volume=.5;
+function sfx(n){if(!save.sound)return;try{const a=AU[n];a.currentTime=0;a.play().catch(()=>{})}catch(e){}}
+function totalStars(){return Object.values(save.stars).reduce((a,b)=>a+b,0)}
+function todayKey(d){d=d||new Date();return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0")}
+function seededRand(seed){let s=seed>>>0;return()=>{s=(s*1664525+1013904223)>>>0;return s/4294967296}}
+function shuffled(arr,rand){const a=arr.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(rand()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
+let noteTimer=null;
+function note(msg){const el=$("hudNote");el.textContent=msg;clearTimeout(noteTimer);noteTimer=setTimeout(()=>{el.textContent=""},2600)}
+function refreshHud(){
+  $("hudCoins").textContent=save.coins;
+  $("hudStars").textContent=totalStars();
+  $("soundBtn").textContent=save.sound?"🔊":"🔇";
+  $("hintBtn").innerHTML='<img src="'+MB+'magnifier.png" alt="">'+T.hint+" ×"+save.hints;
+  $("revealBtn").innerHTML='<img src="'+MB+'sparkle.png" alt="">'+T.reveal+" · 40";
+  $("restartBtn").textContent="↻ "+T.restart;
+}
+// ---- game state ----
+let cur=null; // {kind:'level'|'daily', level, sceneIdx, targets:[itemIdx], found:Set, mistakes, hintsUsed, startTs, elapsed, timerInt, done}
+let view={scale:1,x:0,y:0};
+function applyView(){
+  const w=$("sceneWrap"),iw=w.clientWidth,ih=w.clientHeight;
+  view.scale=Math.max(1,Math.min(3.2,view.scale));
+  view.x=Math.min(0,Math.max(iw-iw*view.scale,view.x));
+  view.y=Math.min(0,Math.max(ih-ih*view.scale,view.y));
+  if(view.scale===1){view.x=0;view.y=0}
+  $("sceneInner").style.transform="translate("+view.x+"px,"+view.y+"px) scale("+view.scale+")";
+}
+function levelSetup(level){
+  const sceneIdx=(level-1)%6, chapter=Math.floor((level-1)/6);
+  const count=Math.min(5+chapter,10);
+  const rand=seededRand(level*7919+13);
+  const order=shuffled(SCENES[sceneIdx].items.map((_,i)=>i),rand);
+  return {sceneIdx,targets:order.slice(0,count)};
+}
+function startGame(kind,level){
+  let sceneIdx,targets;
+  if(kind==="daily"){
+    const d=new Date(),seed=d.getFullYear()*10000+(d.getMonth()+1)*100+d.getDate();
+    const rand=seededRand(seed);
+    sceneIdx=Math.floor(rand()*6);
+    targets=shuffled(SCENES[sceneIdx].items.map((_,i)=>i),rand).slice(0,8);
+  }else{const s=levelSetup(level);sceneIdx=s.sceneIdx;targets=s.targets}
+  cur={kind,level:level||0,sceneIdx,targets,found:new Set(),mistakes:0,hintsUsed:0,
+       startTs:Date.now(),elapsed:0,done:false,missStreak:0};
+  view={scale:1,x:0,y:0};applyView();
+  const scene=SCENES[sceneIdx];
+  $("sceneImg").src=MB+"scene-"+scene.id+".webp";
+  const inner=$("sceneInner");
+  inner.querySelectorAll(".obj,.spark,.missX").forEach(e=>e.remove());
+  scene.items.forEach((it,i)=>{
+    const img=document.createElement("img");
+    img.className="obj";img.alt="";img.draggable=false;
+    img.src=MB+"obj-"+it[0]+".png";
+    img.style.left=it[1]+"%";img.style.top=it[2]+"%";img.style.width=it[3]+"%";
+    img.style.rotate=(it[4]||0)+"deg";
+    img.dataset.idx=i;
+    inner.appendChild(img);
+  });
+  // find list
+  const list=$("findList");list.innerHTML="";
+  targets.forEach(i=>{
+    const name=scene.items[i][0];
+    const chip=document.createElement("span");
+    chip.className="chip-item";chip.id="chip-"+i;
+    chip.innerHTML='<img src="'+MB+"obj-"+name+'.png" alt="">'+OBJ_NAMES[name][LI];
+    list.appendChild(chip);
+  });
+  $("hudLevel").textContent=(kind==="daily"?T.daily:T.level+" "+level)+" · "+SCENE_NAMES[sceneIdx][LI];
+  hideOverlays();
+  clearInterval(cur.timerInt);
+  const tick=()=>{
+    if(!cur||cur.done)return;
+    cur.elapsed=Math.floor((Date.now()-cur.startTs)/1000);
+    $("hudTimer").textContent=save.mode==="timed"?("⏱ "+fmtTime(cur.elapsed)):"🌿";
+  };
+  tick();cur.timerInt=setInterval(tick,500);
+  refreshHud();
+}
+function fmtTime(s){return Math.floor(s/60)+":"+String(s%60).padStart(2,"0")}
+function hideOverlays(){document.querySelectorAll(".overlay").forEach(o=>o.classList.add("hidden"))}
+function showOv(id){hideOverlays();$(id).classList.remove("hidden")}
+function sparkleAt(x,y){
+  const img=document.createElement("img");
+  img.className="spark";img.src=MB+"sparkle.png";img.alt="";
+  img.style.left=x+"%";img.style.top=y+"%";
+  $("sceneInner").appendChild(img);
+  setTimeout(()=>img.remove(),750);
+}
+function onSceneTap(px,py){
+  if(!cur||cur.done)return;
+  const scene=SCENES[cur.sceneIdx];
+  let best=-1,bestD=1e9;
+  cur.targets.forEach(i=>{
+    if(cur.found.has(i))return;
+    const it=scene.items[i];
+    const dx=(px-it[1]),dy=(py-it[2])*0.5625; // y in width units
+    const d=Math.hypot(dx,dy),r=it[3]*0.62;
+    if(d<r&&d<bestD){best=i;bestD=d}
+  });
+  if(best>=0){
+    cur.found.add(best);cur.missStreak=0;save.foundTotal++;
+    const it=scene.items[best];
+    const el=$("sceneInner").querySelector('.obj[data-idx="'+best+'"]');
+    if(el)el.classList.add("found");
+    sparkleAt(it[1],it[2]);
+    const chip=$("chip-"+best);if(chip)chip.classList.add("done");
+    sfx("sparkle");setTimeout(()=>sfx("pop"),60);
+    note("✓ "+OBJ_NAMES[it[0]][LI]+" — "+T.found+" "+cur.found.size+"/"+cur.targets.length);
+    if(navigator.vibrate)navigator.vibrate(25);
+    persist();
+    if(cur.found.size===cur.targets.length)setTimeout(finishLevel,650);
+  }else{
+    cur.mistakes++;cur.missStreak++;
+    const x=document.createElement("span");
+    x.className="missX";x.textContent="✕";
+    x.style.left=px+"%";x.style.top=py+"%";
+    $("sceneInner").appendChild(x);setTimeout(()=>x.remove(),650);
+    sfx("wrong");
+    if(cur.missStreak>=3){$("hintBtn").classList.remove("pulse");void $("hintBtn").offsetWidth;$("hintBtn").classList.add("pulse");cur.missStreak=0}
+  }
+}
+function finishLevel(){
+  if(!cur||cur.done)return;
+  cur.done=true;clearInterval(cur.timerInt);
+  const secs=cur.elapsed,par=cur.targets.length*28;
+  let stars=1;
+  if(save.mode==="timed"){
+    if(secs<=par*0.65&&cur.mistakes<=2&&cur.hintsUsed<=1)stars=3;
+    else if(secs<=par*1.25&&cur.mistakes<=5)stars=2;
+  }else{
+    if(cur.mistakes<=1&&cur.hintsUsed===0)stars=3;
+    else if(cur.mistakes<=4&&cur.hintsUsed<=1)stars=2;
+  }
+  let coins=20+10*stars;
+  if(cur.kind==="daily"){
+    const key=todayKey();
+    if(!save.dailyDone[key]){coins+=80;save.dailyDone[key]=true;note(T.dailyDone)}
+  }else{
+    const prev=save.stars[cur.level]||0;
+    if(stars>prev)save.stars[cur.level]=stars;
+    if(cur.level>=save.unlocked&&cur.level<LEVELS)save.unlocked=cur.level+1;
+  }
+  save.coins+=coins;
+  sfx("win");setTimeout(()=>sfx("coin"),350);
+  confetti();
+  // star chests
+  const ts=totalStars();let chestMsg="";
+  CHEST_STARS.forEach(m=>{
+    if(ts>=m&&!save.chests.includes(m)){
+      save.chests.push(m);save.coins+=100;save.hints+=2;chestMsg=T.chest+" +100 🪙 +2 🔍";
+      setTimeout(()=>sfx("chest"),700);
+    }
+  });
+  checkAch();persist();refreshHud();
+  $("resultTitle").textContent=T.win;
+  $("resultStars").innerHTML=[1,2,3].map(i=>'<span class="'+(i<=stars?"lit":"")+'" style="animation-delay:'+(i*0.22)+'s">★</span>').join("");
+  $("scoreLine").textContent=T.time+" "+fmtTime(secs)+" · "+cur.mistakes+" "+T.mistakes;
+  $("rewardLine").innerHTML='<img src="'+MB+'coin.png" alt="">+'+coins+(chestMsg?' <span style="font-size:14px">'+chestMsg+"</span>":"");
+  $("nextBtn").textContent=cur.kind==="daily"||cur.level>=LEVELS?T.menu:T.next;
+  showOv("resultOv");
+}
+function confetti(){
+  const board=$("board");
+  for(let i=0;i<26;i++){
+    const img=document.createElement("img");
+    img.className="confetti";img.alt="";
+    img.src=MB+(i%3===0?"coin.png":i%3===1?"star.png":"sparkle.png");
+    const s=16+Math.random()*22;
+    img.style.width=s+"px";img.style.left=(Math.random()*96)+"%";
+    img.style.animationDuration=(1.4+Math.random()*1.4)+"s";
+    img.style.animationDelay=(Math.random()*0.5)+"s";
+    board.appendChild(img);setTimeout(()=>img.remove(),3600);
+  }
+}
+const ACH_CHECKS=[
+  ()=>save.foundTotal>=1,
+  ()=>Object.keys(save.stars).length>=6,
+  ()=>Object.keys(save.stars).length>=18,
+  ()=>Object.keys(save.stars).length>=36,
+  ()=>totalStars()>=36,
+  ()=>totalStars()>=72,
+  ()=>totalStars()>=108,
+  ()=>Object.keys(save.dailyDone).length>=5];
+function checkAch(){
+  ACH_CHECKS.forEach((fn,i)=>{
+    if(fn()&&!save.ach.includes(i)){save.ach.push(i);save.coins+=30;note("🏆 "+T.achNames[i]+" +30 🪙")}
+  });
+}
+// ---- pointer: tap / drag pan / pinch zoom / double-tap ----
+(function(){
+  const wrap=$("sceneWrap");
+  const pointers=new Map();
+  let downAt=0,downPos=null,moved=0,lastTap=0,pinchD=0,pinchScale=1;
+  wrap.addEventListener("pointerdown",e=>{
+    wrap.setPointerCapture(e.pointerId);
+    pointers.set(e.pointerId,{x:e.clientX,y:e.clientY});
+    if(pointers.size===1){downAt=Date.now();downPos={x:e.clientX,y:e.clientY};moved=0}
+    if(pointers.size===2){
+      const p=[...pointers.values()];
+      pinchD=Math.hypot(p[0].x-p[1].x,p[0].y-p[1].y);pinchScale=view.scale;
+    }
+  });
+  wrap.addEventListener("pointermove",e=>{
+    if(!pointers.has(e.pointerId))return;
+    const prev=pointers.get(e.pointerId);
+    pointers.set(e.pointerId,{x:e.clientX,y:e.clientY});
+    if(pointers.size===2){
+      const p=[...pointers.values()];
+      const d=Math.hypot(p[0].x-p[1].x,p[0].y-p[1].y);
+      if(pinchD>0){
+        const rect=wrap.getBoundingClientRect();
+        const cx=(p[0].x+p[1].x)/2-rect.left,cy=(p[0].y+p[1].y)/2-rect.top;
+        zoomAt(cx,cy,pinchScale*d/pinchD);
+      }
+      moved=99;
+    }else if(pointers.size===1&&view.scale>1){
+      const dx=e.clientX-prev.x,dy=e.clientY-prev.y;
+      moved+=Math.abs(dx)+Math.abs(dy);
+      view.x+=dx;view.y+=dy;applyView();
+    }else if(pointers.size===1){
+      moved+=Math.abs(e.clientX-prev.x)+Math.abs(e.clientY-prev.y);
+    }
+  });
+  function up(e){
+    const was=pointers.get(e.pointerId);
+    pointers.delete(e.pointerId);
+    if(!was||pointers.size>0)return;
+    const dt=Date.now()-downAt;
+    if(moved<12&&dt<450){
+      const now=Date.now(),rect=wrap.getBoundingClientRect();
+      const cx=e.clientX-rect.left,cy=e.clientY-rect.top;
+      if(now-lastTap<320){ // double tap zoom toggle
+        lastTap=0;
+        zoomAt(cx,cy,view.scale>1.05?1:2.2);
+        sfx("whoosh");
+        return;
+      }
+      lastTap=now;
+      setTimeout(()=>{
+        if(lastTap!==now)return; // was a double tap
+        const px=((cx-view.x)/view.scale)/rect.width*100;
+        const py=((cy-view.y)/view.scale)/rect.height*100;
+        onSceneTap(px,py);
+      },330);
+    }
+  }
+  wrap.addEventListener("pointerup",up);
+  wrap.addEventListener("pointercancel",e=>pointers.delete(e.pointerId));
+  wrap.addEventListener("wheel",e=>{
+    e.preventDefault();
+    const rect=wrap.getBoundingClientRect();
+    zoomAt(e.clientX-rect.left,e.clientY-rect.top,view.scale*(e.deltaY<0?1.15:0.87));
+  },{passive:false});
+  function zoomAt(cx,cy,newScale){
+    newScale=Math.max(1,Math.min(3.2,newScale));
+    const k=newScale/view.scale;
+    view.x=cx-(cx-view.x)*k;view.y=cy-(cy-view.y)*k;
+    view.scale=newScale;applyView();
+  }
+  $("zoomIn").addEventListener("click",e=>{e.stopPropagation();const r=wrap.getBoundingClientRect();zoomAt(r.width/2,r.height/2,view.scale*1.4);sfx("click")});
+  $("zoomOut").addEventListener("click",e=>{e.stopPropagation();const r=wrap.getBoundingClientRect();zoomAt(r.width/2,r.height/2,view.scale/1.4);sfx("click")});
+})();
+// ---- tools ----
+$("hintBtn").addEventListener("click",()=>{
+  if(!cur||cur.done)return;
+  const left=cur.targets.filter(i=>!cur.found.has(i));
+  if(!left.length)return;
+  if(save.hints<=0){
+    if(save.coins>=30){save.coins-=30;save.hints++;note(T.hint+" +1 · −30 🪙");sfx("coin")}
+    else{note(T.notEnough);sfx("wrong");refreshHud();return}
+  }
+  save.hints--;cur.hintsUsed++;
+  const i=left[Math.floor(Math.random()*left.length)];
+  const el=$("sceneInner").querySelector('.obj[data-idx="'+i+'"]');
+  if(el){el.classList.remove("hinting");void el.offsetWidth;el.classList.add("hinting");
+    setTimeout(()=>el.classList.remove("hinting"),2100)}
+  const it=SCENES[cur.sceneIdx].items[i];
+  sparkleAt(it[1],it[2]);sfx("hint");
+  persist();refreshHud();
+});
+$("revealBtn").addEventListener("click",()=>{
+  if(!cur||cur.done)return;
+  if(save.coins<40){note(T.notEnough);sfx("wrong");return}
+  save.coins-=40;cur.hintsUsed+=2;
+  cur.targets.forEach(i=>{
+    if(cur.found.has(i))return;
+    const el=$("sceneInner").querySelector('.obj[data-idx="'+i+'"]');
+    if(el){el.classList.remove("hinting");void el.offsetWidth;el.classList.add("hinting");
+      setTimeout(()=>el.classList.remove("hinting"),2100)}
+  });
+  sfx("hint");persist();refreshHud();
+});
+$("restartBtn").addEventListener("click",()=>{if(cur){sfx("click");startGame(cur.kind,cur.level)}});
+// ---- menu / overlays ----
+function refreshMenu(){
+  $("menuSub").textContent=T.sub;
+  $("modeTimed").textContent=T.timed;$("modeRelaxed").textContent=T.relaxed;
+  $("modeTimed").classList.toggle("on",save.mode==="timed");
+  $("modeRelaxed").classList.toggle("on",save.mode==="relaxed");
+  const next=Math.min(save.unlocked,LEVELS);
+  $("continueBtn").textContent=T.cont+next;
+  $("levelsBtn").textContent=T.levels;
+  $("dailyBtn").textContent=T.daily+(save.dailyDone[todayKey()]?" ✓":"");
+  $("giftBtn").textContent=T.gifts;$("achBtn").textContent=T.ach;$("howBtn").textContent=T.how;
+  $("progressLine").textContent="⭐ "+totalStars()+" "+T.progress+" "+Object.keys(save.stars).length+"/"+LEVELS;
+}
+function openMenu(){if(cur&&!cur.done&&!cur.pauseStart)cur.pauseStart=Date.now();refreshMenu();refreshHud();showOv("menuOv")}
+function resumeGame(){hideOverlays();if(cur&&cur.pauseStart){cur.startTs+=Date.now()-cur.pauseStart;cur.pauseStart=0}}
+$("menuBtn").addEventListener("click",()=>{sfx("click");if(!$("menuOv").classList.contains("hidden")&&cur&&!cur.done)resumeGame();else openMenu()});
+$("modeTimed").addEventListener("click",()=>{save.mode="timed";persist();refreshMenu();sfx("click")});
+$("modeRelaxed").addEventListener("click",()=>{save.mode="relaxed";persist();refreshMenu();sfx("click")});
+$("continueBtn").addEventListener("click",()=>{sfx("click");startGame("level",Math.min(save.unlocked,LEVELS))});
+$("dailyBtn").addEventListener("click",()=>{sfx("click");startGame("daily",0)});
+$("levelsBtn").addEventListener("click",()=>{
+  sfx("click");$("levelsTitle").textContent=T.levels;
+  const grid=$("levelGrid");grid.innerHTML="";
+  for(let n=1;n<=LEVELS;n++){
+    const sceneIdx=(n-1)%6,st=save.stars[n]||0,locked=n>save.unlocked;
+    const b=document.createElement("button");
+    b.className="lvl"+(locked?" locked":"");
+    b.innerHTML='<img src="'+MB+"scene-"+SCENES[sceneIdx].id+'.webp" alt=""><span>'+(locked?"🔒":n)+'</span><div class="lstars">'+"★".repeat(st)+"☆".repeat(3-st)+"</div>";
+    if(!locked)b.addEventListener("click",()=>{sfx("click");startGame("level",n)});
+    grid.appendChild(b);
+  }
+  showOv("levelsOv");
+});
+$("giftBtn").addEventListener("click",()=>{
+  sfx("click");$("giftTitle").textContent=T.giftT;$("giftSub").textContent=T.giftSub;
+  const claimed=save.lastGift===todayKey();
+  $("claimBtn").textContent=claimed?T.claimed:T.claim+" · "+(40+save.streak*10)+" 🪙 +1 🔍";
+  $("claimBtn").disabled=claimed;
+  const grid=$("calGrid");grid.innerHTML="";
+  const now=new Date(),y=now.getFullYear(),m=now.getMonth();
+  const days=new Date(y,m+1,0).getDate();
+  for(let d=1;d<=days;d++){
+    const key=y+"-"+String(m+1).padStart(2,"0")+"-"+String(d).padStart(2,"0");
+    const c=document.createElement("div");
+    c.className="cal-cell"+(save.dailyDone[key]?" done":"")+(d===now.getDate()?" today":"");
+    c.textContent=d;grid.appendChild(c);
+  }
+  showOv("giftOv");
+});
+$("claimBtn").addEventListener("click",()=>{
+  const key=todayKey();
+  if(save.lastGift===key)return;
+  const yest=todayKey(new Date(Date.now()-864e5));
+  save.streak=save.lastGift===yest?save.streak+1:1;
+  save.lastGift=key;
+  save.coins+=40+save.streak*10;save.hints+=1;
+  note("🎁 "+save.streak+" "+T.streak);
+  sfx("chest");persist();refreshHud();
+  $("claimBtn").textContent=T.claimed;$("claimBtn").disabled=true;
+});
+$("achBtn").addEventListener("click",()=>{
+  sfx("click");$("achTitle").textContent=T.achT;
+  const list=$("achList");list.innerHTML="";
+  T.achNames.forEach((name,i)=>{
+    const d=document.createElement("div");
+    d.className="ach"+(save.ach.includes(i)?" done":"");
+    d.textContent=(save.ach.includes(i)?"🏆 ":"🔒 ")+name;
+    list.appendChild(d);
+  });
+  showOv("achOv");
+});
+$("howBtn").addEventListener("click",()=>{
+  sfx("click");$("howTitle").textContent=T.howT;$("howText").textContent=T.howX;showOv("howOv");
+});
+document.querySelectorAll("[data-close]").forEach(b=>{
+  b.textContent=T.back;
+  b.addEventListener("click",()=>{sfx("click");openMenu()});
+});
+$("nextBtn").addEventListener("click",()=>{
+  sfx("click");
+  if(cur&&cur.kind==="level"&&cur.level<LEVELS)startGame("level",cur.level+1);
+  else openMenu();
+});
+$("againBtn").textContent=T.again;
+$("againBtn").addEventListener("click",()=>{if(cur){sfx("click");startGame(cur.kind,cur.level)}});
+$("resultMenuBtn").textContent=T.menu;
+$("resultMenuBtn").addEventListener("click",()=>{sfx("click");openMenu()});
+$("soundBtn").addEventListener("click",()=>{
+  save.sound=!save.sound;persist();refreshHud();
+  if(save.sound){AU.music.play().catch(()=>{})}else AU.music.pause();
+});
+$("fullBtn").addEventListener("click",()=>{
+  const el=$("stage");
+  if(document.fullscreenElement)document.exitFullscreen().catch(()=>{});
+  else if(el.requestFullscreen)el.requestFullscreen().catch(()=>{});
+});
+$("backBtn").addEventListener("click",()=>{if(document.fullscreenElement)document.exitFullscreen().catch(()=>{})});
+let splashDone=false;
+function endSplash(){
+  if(splashDone)return;splashDone=true;
+  $("splash").style.display="none";
+  if(save.sound)AU.music.play().catch(()=>{});
+  if(cur)cur.startTs=Date.now();
+  openMenu();
+}
+$("splash").addEventListener("click",endSplash);
+setTimeout(endSplash,1900);
+// preload first scene + objects behind splash
+SCENES.forEach(s=>{const i=new Image();i.src=MB+"scene-"+s.id+".webp"});
+$("splashTap").textContent=T.tap;
+$("hudLevel").textContent="Hidden Treasure";
+$("hudTimer").textContent="🌿";
+refreshHud();
+startGame("level",Math.min(save.unlocked,LEVELS));
+hideOverlays();
+</script>
+<script src="../../../assets/js/portal.js?v=3"></script>
+</body>
+</html>

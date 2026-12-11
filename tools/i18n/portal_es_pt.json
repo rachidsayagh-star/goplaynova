@@ -383,6 +383,24 @@
      "12 temas"
     ]
    }
+  },
+  "hidden-treasure": {
+   "desc": {
+    "es": "Explora 6 escenas mágicas y encuentra cada tesoro escondido en 36 niveles.",
+    "pt": "Explore 6 cenários mágicos e encontre cada tesouro escondido em 36 níveis."
+   },
+   "tags": {
+    "es": [
+     "Objetos Ocultos",
+     "Busca y Encuentra",
+     "36 niveles"
+    ],
+    "pt": [
+     "Objetos Escondidos",
+     "Procure e Ache",
+     "36 níveis"
+    ]
+   }
   }
  },
  "lang_names": {
