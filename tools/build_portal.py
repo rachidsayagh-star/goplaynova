@@ -21,6 +21,18 @@ BASE = "https://goplaynova.com"
 # its thumbnail keeps a local path. Change MEDIA_BASE when a custom media
 # domain is connected.
 MEDIA_BASE = "https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev"
+# Google Analytics 4 (owner connected 2026-12-11); async, non-blocking.
+GA_ID = "G-JJ5V0YMNY5"
+GA_SNIPPET = ('<script async src="https://www.googletagmanager.com/gtag/js?id=%s"></script>\n'
+              "<script>window.dataLayer=window.dataLayer||[];"
+              "function gtag(){dataLayer.push(arguments);}"
+              "gtag('js',new Date());gtag('config','%s');</script>\n" % (GA_ID, GA_ID))
+
+def ensure_ga(s):
+    """Insert the GA4 snippet once, just before </head>."""
+    if GA_ID in s or "</head>" not in s:
+        return s
+    return s.replace("</head>", GA_SNIPPET + "</head>", 1)
 LOCAL_MEDIA_GAMES = {"subway-sprint"}
 LOCAL_THUMB_GAMES = set()  # Beat Maker media migrated to R2 2026-12-11 after token reconnect
 # New Nova thumbnail lives on R2 (cache-busted name); game files untouched.
@@ -683,7 +695,7 @@ def head_of(path):
         n[0] += 1
         return '"position": %d,' % n[0]
     s = re.sub(r'"position": \d+,', _renum, s)
-    return version_css(s)
+    return ensure_ga(version_css(s))
 
 def count_label(lang, n):
     return "%d %s" % (n, UI[lang]["game_word"] if n == 1 else UI[lang]["games_word"])
@@ -852,7 +864,7 @@ def build_category(lang, cat):
 <meta name="theme-color" content="#0b1026">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
-</head>"""
+{GA_SNIPPET}</head>"""
     collage = "".join('<img src="%s" alt="" loading="lazy">' % thumb_url(g[0], from_dir)
                       for g in games[:4])
     tags = []
@@ -961,7 +973,7 @@ def patch_game_page(lang, slug):
     if "portal.js" not in s:
         s = s.replace("</body>", '<script src="%s"></script>\n</body>'
                       % (rel(from_dir, "assets/js/portal.js") + "?v=4"), 1)
-    write(path, s)
+    write(path, ensure_ga(s))
 
 def patch_legal(lang, page):
     path = legal_path(lang, page)
@@ -978,7 +990,7 @@ def patch_legal(lang, page):
     if "portal.js" not in s:
         s = s.replace("</body>", '<script src="%s"></script>\n</body>'
                       % (rel(from_dir, "assets/js/portal.js") + "?v=4"), 1)
-    write(path, s)
+    write(path, ensure_ga(s))
 
 def article_head(lang, from_dir, equiv, title, desc, og_img, ld, og_type="website"):
     ui = UI[lang]
@@ -1011,7 +1023,7 @@ def article_head(lang, from_dir, equiv, title, desc, og_img, ld, og_type="websit
 <meta name="theme-color" content="#0b1026">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
-</head>"""
+{GA_SNIPPET}</head>"""
 
 def build_articles_index(lang):
     ui = UI[lang]
