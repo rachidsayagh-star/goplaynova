@@ -419,6 +419,24 @@
      "30 níveis"
     ]
    }
+  },
+  "monster-survivors": {
+   "desc": {
+    "es": "Guía a tu héroe, dispara automáticamente a las hordas, recoge gemas XP y evoluciona 5 armas: ¡sobrevive 10 minutos!",
+    "pt": "Guie seu herói, atire automaticamente nas hordas, recolha gemas XP e evolua 5 armas — sobreviva 10 minutos!"
+   },
+   "tags": {
+    "es": [
+     "Supervivencia",
+     "Arena de disparos",
+     "Disparo automático"
+    ],
+    "pt": [
+     "Sobrevivência",
+     "Arena de tiros",
+     "Tiro automático"
+    ]
+   }
   }
  },
  "lang_names": {

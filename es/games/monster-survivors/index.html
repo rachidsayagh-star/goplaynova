@@ -1,0 +1,581 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+<title>Monster Survivors — Juego de supervivencia contra monstruos gratis online | GoPlayNova</title>
+<meta name="description" content="Juega a Monster Survivors gratis online: muévete, dispara automáticamente a hordas de monstruos, recoge gemas XP y evoluciona 5 armas. ¡Sobrevive 10 minutos! Sin descargar.">
+<meta name="keywords" content="monster survivors, juego de supervivencia, juego de monstruos, arena shooter, disparo automático, juego arcade, juegos gratis online, jugar en línea gratis">
+<meta name="robots" content="index, follow">
+<link rel="alternate" hreflang="en" href="https://rachidsayagh-star.github.io/goplaynova/games/monster-survivors/">
+<link rel="alternate" hreflang="ar" href="https://rachidsayagh-star.github.io/goplaynova/ar/games/monster-survivors/">
+<link rel="alternate" hreflang="fr" href="https://rachidsayagh-star.github.io/goplaynova/fr/games/monster-survivors/">
+<link rel="alternate" hreflang="es" href="https://rachidsayagh-star.github.io/goplaynova/es/games/monster-survivors/">
+<link rel="alternate" hreflang="pt" href="https://rachidsayagh-star.github.io/goplaynova/pt/games/monster-survivors/">
+<link rel="alternate" hreflang="x-default" href="https://rachidsayagh-star.github.io/goplaynova/games/monster-survivors/">
+<link rel="canonical" href="https://rachidsayagh-star.github.io/goplaynova/es/games/monster-survivors/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="GoPlayNova">
+<meta property="og:title" content="Monster Survivors — Juego de supervivencia contra monstruos gratis online | GoPlayNova">
+<meta property="og:description" content="Juega a Monster Survivors gratis online: muévete, dispara automáticamente a hordas de monstruos, recoge gemas XP y evoluciona 5 armas. ¡Sobrevive 10 minutos! Sin descargar.">
+<meta property="og:url" content="https://rachidsayagh-star.github.io/goplaynova/es/games/monster-survivors/">
+<meta property="og:image" content="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/monster-survivors/thumbnail.webp">
+<meta property="og:locale" content="es_ES">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Monster Survivors — Juego de supervivencia contra monstruos gratis online | GoPlayNova">
+<meta name="twitter:description" content="Juega a Monster Survivors gratis online: muévete, dispara automáticamente a hordas de monstruos, recoge gemas XP y evoluciona 5 armas. ¡Sobrevive 10 minutos! Sin descargar.">
+<meta name="twitter:image" content="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/monster-survivors/thumbnail.webp">
+<meta name="theme-color" content="#0b1026">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="manifest" href="../../../manifest.json">
+<link rel="apple-touch-icon" href="../../../assets/images/ui/logo.png">
+<link rel="icon" href="../../../assets/images/ui/favicon.png">
+<script>(function(){try{if(localStorage.getItem('gpn-theme')==='light'){document.documentElement.setAttribute('data-theme','light');var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute('content','#f3f5ff');}}catch(e){}})();</script>
+<link rel="stylesheet" href="../../../assets/css/style.css?v=10">
+<style>
+.game-wrap{max-width:1060px;margin:0 auto;padding:10px 16px 16px;display:flex;flex-direction:column;min-height:100dvh;box-sizing:border-box}
+#stage{position:relative;display:flex;flex-direction:column;border-radius:14px;overflow:hidden;background:#0b1026;border:1px solid #2a3565;width:min(97vw,470px,calc((100dvh - 175px)*0.692));min-width:min(97vw,270px);margin:0 auto;max-height:100dvh}
+.hud{flex:0 0 auto;display:flex;flex-direction:column;justify-content:center;gap:2px;background:rgba(10,14,38,.98);padding:6px 8px;z-index:4;box-sizing:border-box}
+.hud-row{display:flex;gap:6px;flex-wrap:wrap;align-items:center}
+.hud .cap{background:#18204a;border:1px solid #2a3565;border-radius:999px;padding:3px 10px;font-size:12.5px;font-weight:700;white-space:nowrap;color:#fff;display:inline-flex;align-items:center;gap:4px}
+.hud .cap img{width:16px;height:16px}
+.hud .icon-btn{display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;flex:0 0 34px;border-radius:50%;background:#18204a;border:1px solid #2a3565;color:#fff;font-size:16px;font-weight:800;cursor:pointer;text-decoration:none;padding:0}
+.hud .icon-btn:active{transform:scale(.93)}
+#xpBar{height:8px;background:#141b3d;border-radius:99px;overflow:hidden;border:1px solid #2a3565}
+#xpFill{height:100%;width:0%;background:linear-gradient(90deg,#22d3ee,#a78bfa);transition:width .2s}
+#hpBar{height:8px;background:#2a1030;border-radius:99px;overflow:hidden;border:1px solid #2a3565}
+#hpFill{height:100%;width:100%;background:linear-gradient(90deg,#f43f5e,#fb923c);transition:width .15s}
+.bars{display:flex;flex-direction:column;gap:3px;margin-top:4px}
+.board{position:relative;display:flex;flex-direction:column;background:#160f2e;min-height:0}
+#cvWrap{position:relative;width:100%;aspect-ratio:9/13;overflow:hidden;touch-action:none;background:#1b1440}
+#cv{position:absolute;inset:0;width:100%;height:100%;display:block}
+#botBar{background:rgba(13,10,38,.97);border-top:2px solid #7c3aed;padding:7px 8px calc(8px + env(safe-area-inset-bottom));z-index:3;display:flex;gap:7px;align-items:center}
+#weapSlots{display:flex;gap:5px;flex:1;min-height:40px;align-items:center;flex-wrap:wrap}
+.wslot{position:relative;width:40px;height:40px;background:#241a52;border:2px solid #4c3a8f;border-radius:10px;display:flex;align-items:center;justify-content:center}
+.wslot img{width:30px;height:30px;object-fit:contain}
+.wslot .wl{position:absolute;bottom:-4px;inset-inline-end:-4px;background:#f59e0b;color:#1a1000;font-size:10px;font-weight:900;border-radius:99px;padding:0 5px}
+.wslot.evo{border-color:#ffd94d;box-shadow:0 0 10px rgba(255,217,77,.7)}
+.tool-btn{display:flex;align-items:center;justify-content:center;gap:6px;background:#18204a;border:1.5px solid #2a3565;color:#fff;border-radius:12px;padding:9px 12px;font-weight:800;font-size:13px;cursor:pointer;white-space:nowrap}
+.tool-btn:active{transform:scale(.96)}
+#splash{position:absolute;inset:0;z-index:8;cursor:pointer;background:#0b1026}
+#splash .art{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;animation:zoom 2s ease}
+@keyframes zoom{from{transform:scale(1.12)}to{transform:scale(1)}}
+#splash .shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(5,8,25,.15),rgba(5,8,25,.75))}
+.splash-in{position:absolute;inset:auto 0 9% 0;text-align:center;color:#fff}
+.splash-in .brand{display:flex;align-items:center;justify-content:center;gap:7px;font-weight:800;font-size:15px}
+.splash-in .brand img{width:26px;height:26px}
+.splash-in h2{margin:6px 0 2px;font-size:32px;text-shadow:0 3px 14px rgba(0,0,0,.6)}
+.splash-in .tap{color:#ffd94d;font-weight:800;animation:pulse 1s infinite alternate}
+@keyframes pulse{from{opacity:.55}to{opacity:1}}
+.overlay{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:11px;background:rgba(7,10,28,.94);text-align:center;padding:18px;z-index:7;overflow:auto;color:#fff}
+.overlay.hidden{display:none}
+.overlay h2{margin:0;color:#ffd94d}
+.overlay p{margin:0;color:#cfd6ff;max-width:520px;line-height:1.6}
+.big-btn{background:linear-gradient(90deg,#7c3aed,#06b6d4);border:0;color:#fff;font-size:19px;font-weight:900;border-radius:14px;padding:13px 34px;cursor:pointer;box-shadow:0 6px 20px rgba(124,58,237,.5)}
+.big-btn:active{transform:scale(.96)}
+.menu-btn{width:min(88%,320px);background:#18204a;border:1.5px solid #2a3565;color:#fff;border-radius:12px;padding:11px;font-weight:800;font-size:15px;cursor:pointer}
+.menu-btn:active{transform:scale(.97)}
+.cards{display:flex;gap:9px;width:100%;justify-content:center}
+.ucard{flex:1;max-width:150px;background:linear-gradient(180deg,#2a1e63,#1a1440);border:2px solid #7c3aed;border-radius:16px;padding:12px 7px;cursor:pointer;color:#fff;text-align:center;animation:pop .3s ease}
+.ucard:active{transform:scale(.95)}
+.ucard img{width:56px;height:56px;object-fit:contain}
+.ucard .un{font-weight:900;font-size:14px;margin:5px 0 2px;color:#ffd94d}
+.ucard .ud{font-size:11.5px;color:#cfd6ff;line-height:1.45}
+.ucard .ul{font-size:11px;font-weight:800;color:#22d3ee;margin-top:5px}
+@keyframes pop{from{transform:scale(.7);opacity:0}to{transform:scale(1);opacity:1}}
+#banner{position:absolute;top:16%;inset-inline:0;text-align:center;font-size:24px;font-weight:900;color:#ffd94d;text-shadow:0 3px 12px #000;z-index:6;pointer-events:none;opacity:0;transition:opacity .25s;padding:0 10px}
+.shop-row{display:flex;gap:9px;align-items:center;width:min(94%,400px);background:#141b3d;border:1.5px solid #2a3565;border-radius:14px;padding:8px 11px;text-align:start}
+.shop-row img{width:52px;height:52px;object-fit:contain;flex:0 0 52px}
+.shop-row .grow{flex:1;min-width:0}
+.shop-row .nm{font-weight:900;color:#fff}
+.shop-row .ds{font-size:12px;color:#aeb8e8;line-height:1.4}
+.buy-btn{background:linear-gradient(90deg,#f59e0b,#ec4899);border:0;color:#fff;font-weight:900;border-radius:10px;padding:9px 13px;cursor:pointer;white-space:nowrap}
+.buy-btn:disabled{opacity:.45}
+.buy-btn.sel{background:#14532d}
+.cal{display:flex;gap:6px;flex-wrap:wrap;justify-content:center}
+.cal .day{width:52px;background:#141b3d;border:1.5px solid #2a3565;border-radius:12px;padding:8px 2px;color:#cfd6ff;font-size:11px;font-weight:800}
+.cal .day img{width:26px;height:26px;display:block;margin:3px auto}
+.cal .day.done{border-color:#22c55e;color:#86efac}
+.cal .day.today{border-color:#ffd94d;box-shadow:0 0 12px rgba(255,217,77,.5)}
+.achv-row{width:min(94%,400px);background:#141b3d;border:1.5px solid #2a3565;border-radius:12px;padding:9px 12px;color:#aeb8e8;font-weight:700;font-size:13.5px;text-align:start}
+.achv-row.done{color:#ffd94d;border-color:#f59e0b}
+.stat-line{font-size:16px;font-weight:800;color:#fff}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "VideoGame", "name": "Monster Survivors", "url": "https://rachidsayagh-star.github.io/goplaynova/es/games/monster-survivors/", "image": "https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/monster-survivors/thumbnail.webp", "description": "Juega a Monster Survivors gratis online: muévete, dispara automáticamente a hordas de monstruos, recoge gemas XP y evoluciona 5 armas. ¡Sobrevive 10 minutos! Sin descargar.", "genre": ["Arcade", "Supervivencia"], "gamePlatform": ["Web browser", "Mobile", "Desktop"], "applicationCategory": "Game", "operatingSystem": "Any (HTML5)", "inLanguage": ["es"], "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "GoPlayNova"}}</script>
+</head>
+<body>
+<div class="game-wrap">
+ <div id="stage">
+  <div class="hud">
+   <div class="hud-row">
+    <a class="icon-btn" id="backBtn" href="../../../es/" aria-label="Back">←</a>
+    <span class="cap">⏱ <span id="hudTime">0:00</span></span>
+    <span class="cap">💀 <span id="hudKills">0</span></span>
+    <span class="cap"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/monster-survivors/item-coin.png" alt=""> <span id="hudCoins">0</span></span>
+    <span class="cap">⭐ <span id="hudLvl">Nv. 1</span></span>
+    <span style="flex:1"></span>
+    <button class="icon-btn" id="soundBtn" aria-label="Sound">🔊</button>
+    <button class="icon-btn" id="fsBtn" aria-label="Fullscreen">⛶</button>
+   </div>
+   <div class="bars"><div id="xpBar"><div id="xpFill"></div></div><div id="hpBar"><div id="hpFill"></div></div></div>
+  </div>
+  <div class="board">
+   <div id="cvWrap"><canvas id="cv" width="540" height="780"></canvas><div id="banner"></div></div>
+   <div id="botBar"><div id="weapSlots"></div><button class="tool-btn" id="pauseBtn">⏸ Pausa</button></div>
+  </div>
+  <div id="splash"><img class="art" src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/monster-survivors/thumbnail.webp" alt="Monster Survivors"><div class="shade"></div>
+   <div class="splash-in"><div class="brand"><img src="../../../assets/images/ui/logo.png" alt="">GoPlayNova</div><h2>Monster Survivors</h2><div class="tap">Toca para empezar</div></div></div>
+  <div class="overlay hidden" id="menuOv">
+   <h2>👹 Monster Survivors</h2><p id="menuBest"></p>
+   <button class="big-btn" id="playBtn">▶ Jugar</button>
+   <button class="menu-btn" id="dailyBtn"></button>
+   <button class="menu-btn" id="giftsBtn">🎁 Regalos y calendario</button>
+   <button class="menu-btn" id="heroesBtn">🦸 Héroes</button>
+   <button class="menu-btn" id="upgBtn">⬆️ Mejoras permanentes</button>
+   <button class="menu-btn" id="achvBtn">🏅 Logros</button>
+   <p style="font-size:13px">Arrastra para moverte: ¡las armas disparan solas!</p>
+  </div>
+  <div class="overlay hidden" id="panelOv"><h2 id="panelTitle"></h2><div id="panelBody" style="display:flex;flex-direction:column;gap:9px;align-items:center;width:100%"></div>
+   <button class="menu-btn" id="panelClose">Cerrar</button></div>
+  <div class="overlay hidden" id="lvlOv"><h2 id="lvlTitle"></h2><div class="cards" id="lvlCards"></div></div>
+  <div class="overlay hidden" id="endOv"><h2 id="endTitle"></h2><p id="endText"></p><div id="endStats"></div>
+   <button class="big-btn hidden" id="endlessBtn">∞ Modo infinito</button>
+   <button class="menu-btn" id="retryBtn">↻ Reintentar</button>
+   <button class="menu-btn" id="endMenuBtn">Menú</button></div>
+  <div class="overlay hidden" id="pauseOv"><h2>⏸ Pausa</h2>
+   <button class="big-btn" id="resumeBtn">▶ Continuar</button>
+   <button class="menu-btn" id="pauseMenuBtn">Menú</button></div>
+ </div>
+ <section class="game-info">
+  <h1>Monster Survivors — Sobrevive en la arena de monstruos</h1>
+  <p>¡La horda de monstruos viene de todas partes y tus armas disparan solas! En Monster Survivors, un juego de supervivencia en arena gratis online, solo guías a tu héroe mientras rayos mágicos, hachas giratorias, novas de fuego y fragmentos de hielo despedazan slimes, esqueletos, murciélagos, orcos y arañas. Recoge las gemas XP brillantes, sube de nivel y elige 1 mejora de 3: armas nuevas, más daño, botas rápidas o un imán mayor. Lleva un arma al nivel 5 y EVOLUCIONA a una forma devastadora. Los élites sueltan cofres, un jefe demonio llega al minuto cinco y sobrevivir 10 minutos gana la partida; luego empieza el modo infinito. Desbloquea 3 héroes, compra mejoras permanentes, supera el desafío diario, reclama regalos y cofres de estrellas y consigue 8 logros. Todo se guarda en tu navegador: sin descargar, sin cuenta, solo pulsa Jugar.</p>
+  <p>Cómo jugar: arrastra en cualquier parte (o usa las flechas) para moverte; tus armas apuntan y disparan automáticamente. Pasa sobre las gemas XP para subir de nivel y elegir una carta. Gira alrededor de la horda, recoge pociones y cofres de los élites y sobrevive hasta 10:00. En el móvil, Jugar abre pantalla completa como un juego de Android.</p>
+    <!--gpn-below-->
+    <div class="details-card"><h2>Detalles del juego</h2><h3>¿Qué es Monster Survivors?</h3><p>Guía a tu héroe, dispara automáticamente a las hordas, recoge gemas XP y evoluciona 5 armas: ¡sobrevive 10 minutos!</p><h3>¿Puedo jugar a Monster Survivors en el móvil?</h3><p>Sí: Monster Survivors está diseñado para el teléfono, con controles táctiles y modo de pantalla completa, y también funciona en tableta y computadora.</p><h3>¿Monster Survivors es gratis?</h3><p>Sí, Monster Survivors es completamente gratis: sin descargar, sin registrarte y sin cuenta. Tu progreso se guarda en tu navegador.</p><h3>¿Puedo jugar a Monster Survivors en pantalla completa?</h3><p>Sí. Pulsa Jugar y el juego se abre en pantalla completa para una experiencia como la de una app; usa el botón de volver del juego para regresar aquí.</p></div>
+    <h2 class="tags-h">Etiquetas</h2>
+    <div class="chips"><a class="chip" href="../../categories/arcade/">Arcade</a><span class="chip static">Supervivencia</span><span class="chip static">Arena de disparos</span><span class="chip static">Disparo automático</span></div>
+    <div class="tabs" role="tablist"><button class="tab-btn active" type="button" role="tab" data-tab="related" aria-selected="true">Relacionados</button><button class="tab-btn" type="button" role="tab" data-tab="popular" aria-selected="false">Populares</button><button class="tab-btn" type="button" role="tab" data-tab="new" aria-selected="false">Juegos nuevos</button></div>
+    <div class="tab-panel" data-panel="related"><div class="grid"><article class="card" data-tags="lanzaburbujas 120 niveles"><a class="thumb" href="../bubble-pop-kingdom/"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/bubble-pop-kingdom/thumbnail.webp" alt="Bubble Pop Kingdom — Apunta, dispara y revienta las burbujas iguales en 120 niveles llenos de color." width="1280" height="720" loading="lazy"></a><div class="card-body"><h3><a href="../bubble-pop-kingdom/">Bubble Pop Kingdom</a></h3><span class="stars" aria-hidden="true">★★★★★</span><p>Apunta, dispara y revienta las burbujas iguales en 120 niveles llenos de color.</p><span class="cat-tag">Rompecabezas</span></div></article><article class="card" data-tags="lanzamiento de cuchillos precisión 75 etapas"><a class="thumb" href="../knife-master/"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/knife-master/thumbnail.webp" alt="Knife Master — Calcula tus lanzamientos al tronco giratorio: 75 etapas con objetivos jefe." width="1280" height="720" loading="lazy"></a><div class="card-body"><h3><a href="../knife-master/">Knife Master</a></h3><span class="stars" aria-hidden="true">★★★★☆</span><p>Calcula tus lanzamientos al tronco giratorio: 75 etapas con objetivos jefe.</p><span class="cat-tag">Arcade</span></div></article><article class="card" data-tags="runner 3d trenes"><a class="thumb" href="../../../games/subway-sprint/"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/subway-sprint/thumb-v2.webp" alt="Subway Sprint — Esquiva trenes, salta barreras y recoge monedas en 3D en tiempo real." width="1280" height="720" loading="lazy"><span class="ribbon">NUEVO</span></a><div class="card-body"><h3><a href="../../../games/subway-sprint/">Subway Sprint</a></h3><span class="stars" aria-hidden="true">★★★★★</span><p>Esquiva trenes, salta barreras y recoge monedas en 3D en tiempo real.</p><span class="cat-tag">Arcade</span></div></article><article class="card" data-tags="serpiente .io arena bots"><a class="thumb" href="../snake-arena/"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/snake-arena/thumbnail.webp" alt="Snake Arena — Come orbes brillantes, crece sin parar y atrapa a las serpientes rivales en la arena." width="1280" height="720" loading="lazy"><span class="ribbon">NUEVO</span></a><div class="card-body"><h3><a href="../snake-arena/">Snake Arena</a></h3><span class="stars" aria-hidden="true">★★★★☆</span><p>Come orbes brillantes, crece sin parar y atrapa a las serpientes rivales en la arena.</p><span class="cat-tag">Arcade</span></div></article><article class="card" data-tags="clicker idle tycoon ganancias sin conexión"><a class="thumb" href="../capybara-tycoon/"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/capybara-tycoon/thumbnail.webp" alt="Capybara Tycoon — Toca la capibara, construye su ciudad y gana melones incluso cuando no estás." width="1280" height="720" loading="lazy"><span class="ribbon">NUEVO</span></a><div class="card-body"><h3><a href="../capybara-tycoon/">Capybara Tycoon</a></h3><span class="stars" aria-hidden="true">★★★★★</span><p>Toca la capibara, construye su ciudad y gana melones incluso cuando no estás.</p><span class="cat-tag">Arcade</span></div></article><article class="card" data-tags="baloncesto duelo 1v1 60 niveles"><a class="thumb" href="../basketball-duel/"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/basketball-duel/thumbnail.webp" alt="Basketball Duel — Desliza para tirar, supera 60 niveles y vence al rival en duelos 1v1 contra la IA." width="1280" height="720" loading="lazy"><span class="ribbon">NUEVO</span></a><div class="card-body"><h3><a href="../basketball-duel/">Basketball Duel</a></h3><span class="stars" aria-hidden="true">★★★★★</span><p>Desliza para tirar, supera 60 niveles y vence al rival en duelos 1v1 contra la IA.</p><span class="cat-tag">Deportes</span></div></article></div></div><div class="tab-panel" data-panel="popular" hidden><div class="grid"><article class="card" data-tags="match-3 joyas 100 niveles"><a class="thumb" href="../jewel-quest/"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/jewel-quest/thumbnail.webp" alt="Jewel Quest — Intercambia gemas brillantes y crea bombas de colores en 100 niveles del templo." width="1280" height="720" loading="lazy"></a><div class="card-body"><h3><a href="../jewel-quest/">Jewel Quest</a></h3><span class="stars" aria-hidden="true">★★★★★</span><p>Intercambia gemas brillantes y crea bombas de colores en 100 niveles del templo.</p><span class="cat-tag">Match-3</span></div></article><article class="card" data-tags="runner 3d trenes"><a class="thumb" href="../../../games/subway-sprint/"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/subway-sprint/thumb-v2.webp" alt="Subway Sprint — Esquiva trenes, salta barreras y recoge monedas en 3D en tiempo real." width="1280" height="720" loading="lazy"><span class="ribbon">NUEVO</span></a><div class="card-body"><h3><a href="../../../games/subway-sprint/">Subway Sprint</a></h3><span class="stars" aria-hidden="true">★★★★★</span><p>Esquiva trenes, salta barreras y recoge monedas en 3D en tiempo real.</p><span class="cat-tag">Arcade</span></div></article><article class="card" data-tags="lanzaburbujas 120 niveles"><a class="thumb" href="../bubble-pop-kingdom/"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/bubble-pop-kingdom/thumbnail.webp" alt="Bubble Pop Kingdom — Apunta, dispara y revienta las burbujas iguales en 120 niveles llenos de color." width="1280" height="720" loading="lazy"></a><div class="card-body"><h3><a href="../bubble-pop-kingdom/">Bubble Pop Kingdom</a></h3><span class="stars" aria-hidden="true">★★★★★</span><p>Apunta, dispara y revienta las burbujas iguales en 120 niveles llenos de color.</p><span class="cat-tag">Rompecabezas</span></div></article><article class="card" data-tags="mahjong connect fichas 90 niveles"><a class="thumb" href="../mahjong-garden/"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/mahjong-garden/thumbnail.webp" alt="Mahjong Garden — Une las fichas iguales con dos giros o menos en 90 niveles del jardín." width="1280" height="720" loading="lazy"></a><div class="card-body"><h3><a href="../mahjong-garden/">Mahjong Garden</a></h3><span class="stars" aria-hidden="true">★★★★★</span><p>Une las fichas iguales con dos giros o menos en 90 niveles del jardín.</p><span class="cat-tag">Mahjong</span></div></article><article class="card" data-tags="solitario klondike desafío diario"><a class="thumb" href="../solitaire-royal/"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/solitaire-royal/thumbnail.webp" alt="Solitaire Royal — El clásico solitario Klondike con arte real, desafío diario y pistas." width="1280" height="720" loading="lazy"></a><div class="card-body"><h3><a href="../solitaire-royal/">Solitaire Royal</a></h3><span class="stars" aria-hidden="true">★★★★★</span><p>El clásico solitario Klondike con arte real, desafío diario y pistas.</p><span class="cat-tag">Cartas</span></div></article><article class="card" data-tags="serpiente .io arena bots"><a class="thumb" href="../snake-arena/"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/snake-arena/thumbnail.webp" alt="Snake Arena — Come orbes brillantes, crece sin parar y atrapa a las serpientes rivales en la arena." width="1280" height="720" loading="lazy"><span class="ribbon">NUEVO</span></a><div class="card-body"><h3><a href="../snake-arena/">Snake Arena</a></h3><span class="stars" aria-hidden="true">★★★★☆</span><p>Come orbes brillantes, crece sin parar y atrapa a las serpientes rivales en la arena.</p><span class="cat-tag">Arcade</span></div></article></div></div><div class="tab-panel" data-panel="new" hidden><div class="grid"><article class="card" data-tags="defensa de torres estrategia 30 niveles"><a class="thumb" href="../tower-defense-kingdom/"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/tower-defense-kingdom/thumbnail.webp" alt="Tower Defense Kingdom — Construye 5 tipos de torres, detén hordas y jefes y defiende tu castillo en 30 niveles." width="1280" height="720" loading="lazy"><span class="ribbon">NUEVO</span></a><div class="card-body"><h3><a href="../tower-defense-kingdom/">Tower Defense Kingdom</a></h3><span class="stars" aria-hidden="true">★★★★★</span><p>Construye 5 tipos de torres, detén hordas y jefes y defiende tu castillo en 30 niveles.</p><span class="cat-tag">Estrategia</span></div></article><article class="card" data-tags="objetos ocultos busca y encuentra 36 niveles"><a class="thumb" href="../hidden-treasure/"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/hidden-treasure/thumbnail.webp" alt="Hidden Treasure — Explora 6 escenas mágicas y encuentra cada tesoro escondido en 36 niveles." width="1280" height="720" loading="lazy"><span class="ribbon">NUEVO</span></a><div class="card-body"><h3><a href="../hidden-treasure/">Hidden Treasure</a></h3><span class="stars" aria-hidden="true">★★★★★</span><p>Explora 6 escenas mágicas y encuentra cada tesoro escondido en 36 niveles.</p><span class="cat-tag">Objetos Ocultos</span></div></article><article class="card" data-tags="vestir moda 12 temas"><a class="thumb" href="../fashion-studio/"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/fashion-studio/thumbnail.webp" alt="Fashion Studio — Viste a la modelo con 42 prendas, sigue 12 temas de moda y brilla en la pasarela." width="1280" height="720" loading="lazy"><span class="ribbon">NUEVO</span></a><div class="card-body"><h3><a href="../fashion-studio/">Fashion Studio</a></h3><span class="stars" aria-hidden="true">★★★★★</span><p>Viste a la modelo con 42 prendas, sigue 12 temas de moda y brilla en la pasarela.</p><span class="cat-tag">Niñas</span></div></article><article class="card" data-tags="aparcamiento conducción 60 niveles"><a class="thumb" href="../parking-master/"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/parking-master/thumbnail.webp" alt="Parking Master — Gira, frena y entra en la plaza brillante en 60 niveles de aparcamiento." width="1280" height="720" loading="lazy"><span class="ribbon">NUEVO</span></a><div class="card-body"><h3><a href="../parking-master/">Parking Master</a></h3><span class="stars" aria-hidden="true">★★★★★</span><p>Gira, frena y entra en la plaza brillante en 60 niveles de aparcamiento.</p><span class="cat-tag">Carreras</span></div></article><article class="card" data-tags="baloncesto duelo 1v1 60 niveles"><a class="thumb" href="../basketball-duel/"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/basketball-duel/thumbnail.webp" alt="Basketball Duel — Desliza para tirar, supera 60 niveles y vence al rival en duelos 1v1 contra la IA." width="1280" height="720" loading="lazy"><span class="ribbon">NUEVO</span></a><div class="card-body"><h3><a href="../basketball-duel/">Basketball Duel</a></h3><span class="stars" aria-hidden="true">★★★★★</span><p>Desliza para tirar, supera 60 niveles y vence al rival en duelos 1v1 contra la IA.</p><span class="cat-tag">Deportes</span></div></article><article class="card" data-tags="palabras rueda de letras 100 niveles"><a class="thumb" href="../word-quest/"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/word-quest/thumbnail.webp" alt="Word Quest — Desliza las letras en la rueda, encuentra todas las palabras ocultas y supera 100 niveles." width="1280" height="720" loading="lazy"><span class="ribbon">NUEVO</span></a><div class="card-body"><h3><a href="../word-quest/">Word Quest</a></h3><span class="stars" aria-hidden="true">★★★★★</span><p>Desliza las letras en la rueda, encuentra todas las palabras ocultas y supera 100 niveles.</p><span class="cat-tag">Palabras</span></div></article></div></div>
+    <!--/gpn-below-->
+  </section>
+</div>
+<script>
+"use strict";
+const LANG="es", MEDIA="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/monster-survivors/", AUDIO="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/audio/monster-survivors/";
+const T={"tapStart": "Toca para empezar", "play": "▶ Jugar", "daily": "Desafío diario", "gifts": "Regalos y calendario", "heroes": "Héroes", "upgrades": "Mejoras permanentes", "achv": "Logros", "close": "Cerrar", "menu": "Menú", "retry": "↻ Reintentar", "pause": "Pausa", "resume": "▶ Continuar", "level": "Nv.", "kills": "Bajas", "best": "Récord", "drag": "Arrastra para moverte: ¡las armas disparan solas!", "levelUp": "⭐ ¡SUBISTE DE NIVEL! Elige una mejora", "evolved": "¡EVOLUCIONÓ!", "newWeapon": "ARMA NUEVA", "win": "🏆 ¡SOBREVIVISTE 10 MINUTOS!", "winText": "¡La arena es tuya, campeón! Sigue en modo infinito o reclama tu gloria.", "endless": "∞ Modo infinito", "dead": "💀 La horda te atrapó…", "survived": "Sobreviviste", "coinsEarned": "Monedas ganadas", "bossWarn": "⚠️ ¡VIENE EL JEFE DEMONIO!", "eliteWarn": "👑 ¡Apareció un monstruo élite!", "chest": "🎁 ¡Cofre del tesoro!", "claim": "🎁 Reclamar", "streakDay": "Día", "dailyDone": "¡Desafío diario hecho! Vuelve mañana.", "dailyGoal": "Meta de hoy: sobrevive", "unlock": "Desbloquear", "selected": "Seleccionado ✓", "select": "Elegir", "maxed": "MÁX", "starChest": "⭐ ¡Cofre de estrellas!", "achvUnlocked": "🏅 ¡Logro!", "w_bolt": "Rayo mágico", "w_bolt_d": "Dispara orbes mágicos al monstruo más cercano.", "w_bolt_e": "Tormenta arcana", "w_axe": "Hacha giratoria", "w_axe_d": "Hachas orbitan a tu alrededor destrozando todo.", "w_axe_e": "Rueda de la muerte", "w_fire": "Nova de fuego", "w_fire_d": "Explosión de fuego periódica a tu alrededor.", "w_fire_e": "Supernova", "w_ice": "Fragmentos de hielo", "w_ice_d": "Fragmentos de hielo perforantes que ralentizan monstruos.", "w_ice_e": "Ventisca", "w_arrow": "Lluvia de flechas", "w_arrow_d": "Flechas rápidas cazan a los monstruos cercanos.", "w_arrow_e": "Flechas del cielo", "p_might": "Poder", "p_might_d": "+12 % de daño de armas.", "p_boots": "Botas veloces", "p_boots_d": "+8 % de velocidad.", "p_magnet": "Imán de gemas", "p_magnet_d": "Atrae gemas XP desde más lejos.", "p_heart": "Vitalidad", "p_heart_d": "+25 PV máx. y cura 25.", "p_regen": "Regeneración", "p_regen_d": "Regenera PV con el tiempo.", "p_greed": "Codicia", "p_greed_d": "+25 % de monedas de monstruos.", "h_knight": "Sir Nova", "h_knight_d": "Caballero equilibrado. Empieza con Rayo mágico.", "h_mage": "Luna la Maga", "h_mage_d": "Frágil pero ardiente. Empieza con Nova de fuego.", "h_archer": "Robin Swift", "h_archer_d": "Pies rápidos, flechas más rápidas. Empieza con Lluvia de flechas.", "u_might": "Poder", "u_hp": "Salud", "u_speed": "Velocidad", "u_magnet": "Imán", "perTier": "por nivel", "a1": "Primera sangre: mata 100 monstruos", "a2": "Cazador de monstruos: mata 1.000", "a3": "Superviviente: sobrevive 3 minutos", "a4": "Campeón: sobrevive 10 minutos", "a5": "Poder total: llega al nivel 15 en una partida", "a6": "Evolución: evoluciona un arma", "a7": "Cazador de jefes: derrota al jefe demonio", "a8": "Héroe rico: gana 1.000 monedas en total"};
+const $=id=>document.getElementById(id);
+const cv=$("cv"),ctx=cv.getContext("2d"),W=540,H=780;
+const IMGS={};let imgReady=0;const IMG_LIST=["arena-bg.webp","hero-knight.png","hero-mage.png","hero-archer.png","mon-slime.png","mon-skeleton.png","mon-bat.png","mon-orc.png","mon-spider.png","mon-boss.png","item-gem.png","item-coin.png","item-potion.png","item-chest.png","fx-orb.png","fx-axe.png","fx-fire.png","fx-ice.png"];
+IMG_LIST.forEach(n=>{const i=new Image();i.crossOrigin="anonymous";i.onload=()=>imgReady++;i.src=MEDIA+n;IMGS[n]=i;});
+const img=n=>IMGS[n]&&IMGS[n].complete&&IMGS[n].naturalWidth?IMGS[n]:null;
+/* ---------- save ---------- */
+let save;try{save=JSON.parse(localStorage.getItem("monsterSurvivorsSaveV1"))||{}}catch(e){save={}}
+save=Object.assign({coins:150,hero:"knight",heroes:{knight:1},meta:{might:0,hp:0,speed:0,magnet:0},best:0,bestKills:0,totalKills:0,totalCoins:0,achv:{},streak:0,lastGift:"",dailyDone:"",chests:{},sound:1},save);
+function persist(){try{localStorage.setItem("monsterSurvivorsSaveV1",JSON.stringify(save))}catch(e){}}
+/* ---------- audio ---------- */
+let AC=null,musicEl=null;
+function sfx(name,vol){if(!save.sound)return;try{const a=new Audio(AUDIO+name+".mp3");a.volume=vol||.5;a.play().catch(()=>{})}catch(e){}}
+function music(on){if(on&&save.sound){if(!musicEl){musicEl=new Audio(AUDIO+"music.mp3");musicEl.loop=true;musicEl.volume=.32}musicEl.play().catch(()=>{})}else if(musicEl)musicEl.pause()}
+/* ---------- data ---------- */
+const HEROES={knight:{img:"hero-knight.png",hp:120,speed:185,weapon:"bolt",cost:0},
+ mage:{img:"hero-mage.png",hp:95,speed:180,weapon:"fire",cost:500},
+ archer:{img:"hero-archer.png",hp:105,speed:205,weapon:"arrow",cost:1200}};
+const WEAPONS={
+ bolt:{icon:"fx-orb.png"},axe:{icon:"fx-axe.png"},fire:{icon:"fx-fire.png"},ice:{icon:"fx-ice.png"},arrow:{icon:"fx-orb.png"}};
+const PASSIVES={might:{icon:"fx-fire.png"},boots:{icon:"item-gem.png"},magnet:{icon:"item-gem.png"},heart:{icon:"item-potion.png"},regen:{icon:"item-potion.png"},greed:{icon:"item-coin.png"}};
+const MTYPES={
+ slime:{img:"mon-slime.png",hp:16,sp:62,dmg:8,r:24,xp:1,from:0,w:10},
+ bat:{img:"mon-bat.png",hp:11,sp:108,dmg:7,r:20,xp:1,from:45,w:6},
+ skeleton:{img:"mon-skeleton.png",hp:34,sp:72,dmg:12,r:24,xp:2,from:110,w:6},
+ spider:{img:"mon-spider.png",hp:26,sp:128,dmg:11,r:22,xp:2,from:200,w:5},
+ orc:{img:"mon-orc.png",hp:95,sp:56,dmg:18,r:32,xp:4,from:300,w:4},
+ boss:{img:"mon-boss.png",hp:2600,sp:66,dmg:30,r:58,xp:60,from:1e9,w:0}};
+const META_COST=[100,200,400,700,1100];
+const STREAK_REWARDS=[30,50,80,120,180,250,400];
+/* ---------- state ---------- */
+let G=null,raf=0,lastTs=0,mode="menu"; // menu|play|levelup|pause|end|panel
+let rngState=1234567;
+function rng(){rngState=(rngState*1103515245+12345)&0x7fffffff;return rngState/0x7fffffff}
+function seedRng(s){rngState=s>>>0||1}
+function todayStr(){const d=new Date();return d.getFullYear()+"-"+(d.getMonth()+1)+"-"+d.getDate()}
+function dailySeed(){const s=todayStr();let h=7;for(const c of s)h=(h*31+c.charCodeAt(0))>>>0;return h}
+function newRun(daily){
+ const hero=HEROES[save.hero]||HEROES.knight;
+ seedRng(daily?dailySeed():(Math.random()*1e9)>>>0);
+ G={t:0,kills:0,coins:0,level:1,xp:0,xpNeed:6,daily:!!daily,dailyGoal:daily?180+(dailySeed()%4)*60:0,
+  px:0,py:0,vx:0,vy:0,hp:hero.hp+save.meta.hp*15,maxhp:hero.hp+save.meta.hp*15,
+  speed:hero.speed*(1+save.meta.speed*.04),might:1+save.meta.might*.06,magnet:85+save.meta.magnet*22,
+  regen:0,greed:1,weapons:{},passives:{},monsters:[],projs:[],gems:[],pickups:[],parts:[],floats:[],
+  spawnT:0,eliteT:55,bossAt:300,bossSpawned:false,won:false,endless:false,hurtT:0,shake:0,axeAng:0,fireT:1,boltT:0,iceT:0,arrowT:0,arrowQueue:0,arrowQT:0,contactCd:0};
+ G.weapons[hero.weapon]=1;updateSlots();updateHud();
+}
+function fmt(t){t=Math.max(0,Math.floor(t));return Math.floor(t/60)+":"+String(t%60).padStart(2,"0")}
+function banner(txt){const b=$("banner");b.textContent=txt;b.style.opacity=1;clearTimeout(b._t);b._t=setTimeout(()=>b.style.opacity=0,1900)}
+function updateHud(){if(!G)return;$("hudTime").textContent=fmt(G.t);$("hudKills").textContent=G.kills;
+ $("hudCoins").textContent=save.coins+G.coins;$("hudLvl").textContent=T.level+" "+G.level;
+ $("xpFill").style.width=Math.min(100,G.xp/G.xpNeed*100)+"%";
+ $("hpFill").style.width=Math.max(0,G.hp/G.maxhp*100)+"%";}
+function updateSlots(){const el=$("weapSlots");el.innerHTML="";
+ if(!G)return;for(const k in G.weapons){const d=document.createElement("div");d.className="wslot"+(G.weapons[k]>=5?" evo":"");
+  d.innerHTML='<img src="'+MEDIA+WEAPONS[k].icon+'" alt=""><span class="wl">'+Math.min(G.weapons[k],5)+"</span>";el.appendChild(d)}
+ for(const k in G.passives){const d=document.createElement("div");d.className="wslot";
+  d.innerHTML='<img src="'+MEDIA+PASSIVES[k].icon+'" alt=""><span class="wl">'+G.passives[k]+"</span>";el.appendChild(d)}}
+/* ---------- spawning ---------- */
+function hpScale(){const m=G.t/60;return 1+m*.55+m*m*.07}
+function spawnMonster(type,elite){
+ const a=rng()*Math.PI*2,d=520+rng()*140,base=MTYPES[type];
+ const hp=base.hp*hpScale()*(elite?16:1);
+ G.monsters.push({type,x:G.px+Math.cos(a)*d,y:G.py+Math.sin(a)*d,hp,maxhp:hp,
+  sp:base.sp*(0.9+rng()*.25),dmg:base.dmg*(1+G.t/240),r:base.r*(elite?1.65:1),xp:base.xp*(elite?10:1),
+  elite:!!elite,boss:type==="boss",slow:0,slowT:0,hitT:0,axeCd:0,wob:rng()*9});
+}
+function spawnStep(dt){
+ G.spawnT-=dt;
+ const interval=Math.max(.26,1.15-G.t*.0021);
+ if(G.spawnT<=0&&G.monsters.length<90){G.spawnT=interval;
+  const batch=1+Math.floor(G.t/75);
+  for(let i=0;i<batch&&G.monsters.length<90;i++){
+   let tot=0;const pool=[];
+   for(const k in MTYPES){const m=MTYPES[k];if(G.t>=m.from&&m.w>0){pool.push([k,m.w]);tot+=m.w}}
+   let r=rng()*tot,type="slime";for(const [k,w] of pool){r-=w;if(r<=0){type=k;break}}
+   spawnMonster(type,false);}}
+ G.eliteT-=dt;
+ if(G.eliteT<=0){G.eliteT=60;const types=Object.keys(MTYPES).filter(k=>G.t>=MTYPES[k].from&&MTYPES[k].w>0);
+  spawnMonster(types[Math.floor(rng()*types.length)],true);banner(T.eliteWarn);sfx("elite",.6)}
+ if(!G.bossSpawned&&G.t>=G.bossAt){G.bossSpawned=true;spawnMonster("boss",false);banner(T.bossWarn);sfx("boss",.8);G.shake=14}
+}
+/* ---------- combat ---------- */
+function nearest(x,y,maxD){let best=null,bd=maxD?maxD*maxD:1e18;for(const m of G.monsters){const d=(m.x-x)**2+(m.y-y)**2;if(d<bd){bd=d;best=m}}return best}
+function shoot(x,y,tx,ty,speed,dmg,icon,size,pierce,slow,life){
+ const a=Math.atan2(ty-y,tx-x);
+ G.projs.push({x,y,vx:Math.cos(a)*speed,vy:Math.sin(a)*speed,dmg,icon,size,pierce:pierce||0,slow:slow||0,life:life||1.6,ang:a,hit:new Set()});}
+function damage(m,dmg,kx,ky){
+ m.hp-=dmg;m.hitT=.12;if(kx){m.x+=kx;m.y+=ky}
+ G.floats.push({x:m.x,y:m.y-m.r,txt:Math.round(dmg),t:.55,c:"#fff"});
+ if(m.hp<=0&&!m.dead){m.dead=true;G.kills++;save.totalKills++;
+  burst(m.x,m.y,m.boss?"#ffd94d":"#a78bfa",m.boss?42:m.elite?26:9);
+  dropGem(m.x,m.y,m.xp);
+  if(rng()<.09)G.pickups.push({kind:"coin",x:m.x,y:m.y,v:1});
+  if(rng()<.012)G.pickups.push({kind:"potion",x:m.x,y:m.y,v:30});
+  if(m.elite||m.boss){G.pickups.push({kind:"chest",x:m.x,y:m.y,v:m.boss?220:60});
+   if(m.boss)unlockAchv("a7");}
+  sfx("kill",.22);}}
+function dropGem(x,y,v){
+ if(G.gems.length>260){const g=G.gems[0];g.v+=v;return}
+ G.gems.push({x:x+(rng()-.5)*24,y:y+(rng()-.5)*24,v});}
+function burst(x,y,color,n){for(let i=0;i<n;i++){const a=rng()*6.28,s=40+rng()*190;
+ G.parts.push({x,y,vx:Math.cos(a)*s,vy:Math.sin(a)*s,t:.5+rng()*.5,c:color,r:2+rng()*4})}}
+function weaponsStep(dt){
+ const w=G.weapons;
+ if(w.bolt){G.boltT-=dt;const lv=w.bolt,evo=lv>=5;
+  if(G.boltT<=0){const m=nearest(G.px,G.py,560);if(m){G.boltT=evo?.3:Math.max(.34,.58-lv*.045);
+   const count=evo?5:1+Math.floor(lv/2);
+   const targets=[...G.monsters].sort((a,b)=>((a.x-G.px)**2+(a.y-G.py)**2)-((b.x-G.px)**2+(b.y-G.py)**2)).slice(0,count);
+   for(const t of targets)shoot(G.px,G.py-14,t.x,t.y,540,(evo?27:11+lv*4)*G.might,"fx-orb.png",evo?30:23,evo?2:0,0,1.3);
+   sfx("shoot",.16)}}}
+ if(w.ice){G.iceT-=dt;const lv=w.ice,evo=lv>=5;
+  if(G.iceT<=0){const m=nearest(G.px,G.py,520);if(m){G.iceT=evo?.75:1.15-lv*.07;
+   const n=evo?9:2+lv,base=Math.atan2(m.y-G.py,m.x-G.px);
+   for(let i=0;i<n;i++){const a=base+(i-(n-1)/2)*.17;
+    shoot(G.px,G.py-14,G.px+Math.cos(a)*100,G.py+Math.sin(a)*100,470,(evo?17:8+lv*3)*G.might,"fx-ice.png",24,evo?5:3,.45,1.25)}
+   sfx("ice",.18)}}}
+ if(w.arrow){G.arrowT-=dt;const lv=w.arrow,evo=lv>=5;
+  if(G.arrowT<=0&&nearest(G.px,G.py,580)){G.arrowT=evo?1.15:1.5-lv*.08;G.arrowQueue=evo?14:3+lv*2;G.arrowQT=0}
+  if(G.arrowQueue>0){G.arrowQT-=dt;if(G.arrowQT<=0){G.arrowQT=.07;G.arrowQueue--;
+   const m=nearest(G.px,G.py,600);if(m){shoot(G.px,G.py-16,m.x,m.y,720,(evo?16:9+lv*3)*G.might,"fx-orb.png",17,evo?1:0,0,1);sfx("arrow",.13)}}}}
+ if(w.fire){G.fireT-=dt;const lv=w.fire,evo=lv>=5;
+  if(G.fireT<=0){G.fireT=evo?1.9:3.3-lv*.22;const R=evo?195:118+lv*16,dmg=(evo?46:17+lv*8)*G.might;
+   G.parts.push({ring:1,x:G.px,y:G.py,r:20,maxR:R,t:.38,c:"#fb923c"});
+   burst(G.px,G.py,"#fb923c",evo?34:20);sfx("nova",.4);G.shake=Math.max(G.shake,4);
+   for(const m of G.monsters){const d=Math.hypot(m.x-G.px,m.y-G.py);
+    if(d<R+m.r){const a=Math.atan2(m.y-G.py,m.x-G.px);damage(m,dmg,Math.cos(a)*26,Math.sin(a)*26)}}}}
+ if(w.axe){const lv=w.axe,evo=lv>=5;G.axeAng+=dt*(evo?4.4:3.1);
+  const count=evo?6:1+Math.floor(lv*.8),R=evo?118:84+lv*6,dmg=(evo?30:13+lv*5)*G.might;
+  G.axePos=[];for(let i=0;i<count;i++){const a=G.axeAng+i/count*6.283;
+   G.axePos.push({x:G.px+Math.cos(a)*R,y:G.py+Math.sin(a)*R})}
+  for(const m of G.monsters){m.axeCd-=dt;if(m.axeCd>0)continue;
+   for(const p of G.axePos)if(Math.hypot(m.x-p.x,m.y-p.y)<m.r+26){m.axeCd=.38;damage(m,dmg);break}}}
+}
+/* ---------- level up ---------- */
+function gainXp(v){G.xp+=v;sfx("gem",.14);
+ while(G.xp>=G.xpNeed){G.xp-=G.xpNeed;G.level++;G.xpNeed=Math.round(6+G.level*4+Math.pow(G.level,1.55));
+  G.pendingLevels=(G.pendingLevels||0)+1}
+ if(G.pendingLevels&&mode==="play")openLevelUp();}
+function upgradePool(){
+ const pool=[];
+ for(const k in WEAPONS){const lv=G.weapons[k]||0;
+  if(lv<5&&(lv>0||Object.keys(G.weapons).length<4))pool.push({kind:"weapon",key:k,lv:lv+1,icon:WEAPONS[k].icon,
+   name:T["w_"+k]+(lv+1>=5?" → "+T["w_"+k+"_e"]:""),desc:T["w_"+k+"_d"],tag:lv===0?T.newWeapon:T.level+" "+(lv+1)+(lv+1>=5?" · "+T.evolved:"")})}
+ for(const k in PASSIVES){const lv=G.passives[k]||0;
+  if(lv<5)pool.push({kind:"passive",key:k,lv:lv+1,icon:PASSIVES[k].icon,name:T["p_"+k],desc:T["p_"+k+"_d"],tag:T.level+" "+(lv+1)})}
+ pool.push({kind:"heal",key:"heal",icon:"item-potion.png",name:"❤️ +50 HP",desc:T["p_heart_d"],tag:""});
+ pool.push({kind:"coins",key:"coins",icon:"item-coin.png",name:"🪙 +40",desc:T["p_greed_d"],tag:""});
+ return pool;}
+function openLevelUp(){
+ mode="levelup";sfx("levelup",.6);burst(G.px,G.py,"#ffd94d",36);
+ $("lvlTitle").textContent=T.levelUp;
+ const pool=upgradePool(),picks=[];
+ while(picks.length<3&&pool.length){picks.push(pool.splice(Math.floor(rng()*pool.length),1)[0])}
+ const box=$("lvlCards");box.innerHTML="";
+ picks.forEach(p=>{const d=document.createElement("button");d.className="ucard";
+  d.innerHTML='<img src="'+MEDIA+p.icon+'" alt=""><div class="un">'+p.name+'</div><div class="ud">'+p.desc+'</div><div class="ul">'+p.tag+"</div>";
+  d.onclick=()=>applyUpgrade(p);box.appendChild(d)});
+ show("lvlOv");}
+function applyUpgrade(p){
+ if(p.kind==="weapon"){G.weapons[p.key]=p.lv;
+  if(p.lv>=5){banner("✨ "+T["w_"+p.key+"_e"]+" — "+T.evolved);sfx("evolve",.7);unlockAchv("a6");burst(G.px,G.py,"#ffd94d",50)}}
+ else if(p.kind==="passive"){G.passives[p.key]=p.lv;
+  if(p.key==="might")G.might*=1.12;if(p.key==="boots")G.speed*=1.08;
+  if(p.key==="magnet")G.magnet+=55;if(p.key==="heart"){G.maxhp+=25;G.hp=Math.min(G.maxhp,G.hp+25)}
+  if(p.key==="regen")G.regen+=.7;if(p.key==="greed")G.greed*=1.25;}
+ else if(p.kind==="heal")G.hp=Math.min(G.maxhp,G.hp+50);
+ else if(p.kind==="coins")G.coins+=40;
+ G.pendingLevels--;updateSlots();updateHud();
+ if(G.level>=15)unlockAchv("a5");
+ if(G.pendingLevels>0)openLevelUp();else{hide("lvlOv");mode="play"}}
+/* ---------- achievements / chests ---------- */
+function unlockAchv(id){if(save.achv[id])return;save.achv[id]=1;save.coins+=50;persist();
+ banner(T.achvUnlocked+" "+T[id]+" (+50🪙)");sfx("chest",.6)}
+function checkMilestones(){
+ if(G.t>=180)unlockAchv("a3");if(G.t>=600)unlockAchv("a4");
+ if(save.totalKills>=100)unlockAchv("a1");if(save.totalKills>=1000)unlockAchv("a2");
+ if(save.totalCoins>=1000)unlockAchv("a8");
+ [[120,"c2",80],[300,"c5",180],[600,"c10",400]].forEach(([sec,key,coins])=>{
+  if(G.t>=sec&&!save.chests[key]){save.chests[key]=1;G.coins+=coins;persist();
+   banner(T.starChest+" +"+coins+"🪙");sfx("chest",.7);burst(G.px,G.py,"#ffd94d",40)}});}
+/* ---------- update ---------- */
+let joy={on:false,id:null,sx:0,sy:0,dx:0,dy:0};const keys={};
+function step(dt){
+ if(!G||mode!=="play")return;
+ G.t+=dt;
+ let mx=joy.dx,my=joy.dy;
+ if(keys.left)mx-=1;if(keys.right)mx+=1;if(keys.up)my-=1;if(keys.down)my+=1;
+ const ml=Math.hypot(mx,my);if(ml>1){mx/=ml;my/=ml}
+ G.px+=mx*G.speed*dt;G.py+=my*G.speed*dt;G.moving=ml>.12;G.face=mx<-0.1?-1:mx>0.1?1:(G.face||1);
+ if(G.regen)G.hp=Math.min(G.maxhp,G.hp+G.regen*dt);
+ spawnStep(dt);weaponsStep(dt);
+ // projectiles
+ for(const p of G.projs){p.x+=p.vx*dt;p.y+=p.vy*dt;p.life-=dt;
+  for(const m of G.monsters){if(m.dead||p.hit.has(m))continue;
+   if(Math.hypot(m.x-p.x,m.y-p.y)<m.r+p.size*.55){p.hit.add(m);
+    if(p.slow){m.slow=p.slow;m.slowT=1.5}
+    damage(m,p.dmg);if(p.pierce>0)p.pierce--;else{p.life=0;break}}}}
+ G.projs=G.projs.filter(p=>p.life>0);
+ // monsters move + contact
+ G.contactCd-=dt;
+ for(const m of G.monsters){if(m.dead)continue;
+  if(m.slowT>0)m.slowT-=dt;else m.slow=0;m.hitT-=dt;
+  const a=Math.atan2(G.py-m.y,G.px-m.x),sp=m.sp*(1-(m.slow||0));
+  m.x+=Math.cos(a)*sp*dt;m.y+=Math.sin(a)*sp*dt;
+  if(Math.hypot(m.x-G.px,m.y-G.py)<m.r+22&&G.contactCd<=0){
+   G.contactCd=.45;G.hp-=m.dmg;G.hurtT=.25;G.shake=Math.max(G.shake,6);sfx("hurt",.5);
+   burst(G.px,G.py,"#f43f5e",10);
+   if(G.hp<=0){G.hp=0;endRun(false);return}}}
+ G.monsters=G.monsters.filter(m=>!m.dead);
+ // gems
+ for(const g of G.gems){const d=Math.hypot(g.x-G.px,g.y-G.py);
+  if(d<G.magnet){const a=Math.atan2(G.py-g.y,G.px-g.x),pull=420*(1-d/(G.magnet+1))+160;
+   g.x+=Math.cos(a)*pull*dt;g.y+=Math.sin(a)*pull*dt}
+  if(d<30){g.got=true;gainXp(g.v)}}
+ G.gems=G.gems.filter(g=>!g.got);
+ // pickups
+ for(const p of G.pickups){const d=Math.hypot(p.x-G.px,p.y-G.py);
+  if(d<G.magnet*.8){const a=Math.atan2(G.py-p.y,G.px-p.x);p.x+=Math.cos(a)*300*dt;p.y+=Math.sin(a)*300*dt}
+  if(d<34){p.got=true;
+   if(p.kind==="coin"){G.coins+=Math.round(p.v*G.greed);sfx("coin",.3)}
+   if(p.kind==="potion"){G.hp=Math.min(G.maxhp,G.hp+p.v);banner("❤️ +"+p.v);sfx("heal",.5)}
+   if(p.kind==="chest"){const c=Math.round(p.v*G.greed);G.coins+=c;G.hp=Math.min(G.maxhp,G.hp+25);
+    banner(T.chest+" +"+c+"🪙 ❤️+25");sfx("chest",.7);burst(G.px,G.py,"#ffd94d",44)}}}
+ G.pickups=G.pickups.filter(p=>!p.got);
+ for(const p of G.parts){p.t-=dt;if(p.ring)p.r+=(p.maxR-p.r)*dt*9;else{p.x+=p.vx*dt;p.y+=p.vy*dt;p.vx*=.92;p.vy*=.92}}
+ G.parts=G.parts.filter(p=>p.t>0);
+ for(const f of G.floats){f.t-=dt;f.y-=44*dt}
+ G.floats=G.floats.filter(f=>f.t>0);
+ G.hurtT-=dt;G.shake*=Math.pow(.001,dt);if(G.shake<.2)G.shake=0;
+ checkMilestones();
+ if(G.daily&&!G.dailyRewarded&&G.t>=G.dailyGoal){G.dailyRewarded=true;
+  if(save.dailyDone!==todayStr()){save.dailyDone=todayStr();G.coins+=150;persist();
+   banner("📅 "+T.daily+" ✓ +150🪙");sfx("chest",.7)}}
+ if(!G.won&&G.t>=600){G.won=true;endRun(true);return}
+ updateHud();
+}
+/* ---------- render ---------- */
+function draw(){
+ ctx.clearRect(0,0,W,H);
+ if(!G){const bg=img("arena-bg.webp");if(bg)ctx.drawImage(bg,0,0,W,H);return}
+ const camX=G.px-W/2+(G.shake?(Math.random()-.5)*G.shake:0),camY=G.py-H/2+(G.shake?(Math.random()-.5)*G.shake:0);
+ const bg=img("arena-bg.webp");
+ if(bg){const S=512,ox=-((camX%S)+S)%S,oy=-((camY%S)+S)%S;
+  for(let x=ox-S;x<W+S;x+=S)for(let y=oy-S;y<H+S;y+=S)ctx.drawImage(bg,x,y,S,S);}
+ else{ctx.fillStyle="#241a52";ctx.fillRect(0,0,W,H)}
+ ctx.fillStyle="rgba(10,6,32,.28)";ctx.fillRect(0,0,W,H);
+ const gem=img("item-gem.png");
+ for(const g of G.gems){const x=g.x-camX,y=g.y-camY;if(x<-30||y<-30||x>W+30||y>H+30)continue;
+  const s=g.v>=10?30:g.v>=4?24:18;
+  if(gem)ctx.drawImage(gem,x-s/2,y-s/2+Math.sin(G.t*5+g.x)*2,s,s);
+  else{ctx.fillStyle="#22d3ee";ctx.beginPath();ctx.arc(x,y,7,0,7);ctx.fill()}}
+ for(const p of G.pickups){const x=p.x-camX,y=p.y-camY,im=img(p.kind==="coin"?"item-coin.png":p.kind==="potion"?"item-potion.png":"item-chest.png");
+  const s=p.kind==="chest"?52:30,bob=Math.sin(G.t*4+p.x)*3;
+  if(im)ctx.drawImage(im,x-s/2,y-s/2+bob,s,s)}
+ // monsters sorted by y
+ const sorted=[...G.monsters].sort((a,b)=>a.y-b.y);
+ for(const m of sorted){const x=m.x-camX,y=m.y-camY;if(x<-90||y<-90||x>W+90||y>H+90)continue;
+  const im=img(MTYPES[m.type].img),s=m.r*2.5,sw=im?s*im.naturalWidth/im.naturalHeight:s,wob=Math.sin(G.t*7+m.wob)*3;
+  ctx.fillStyle="rgba(0,0,0,.35)";ctx.beginPath();ctx.ellipse(x,y+m.r*.85,m.r*.8,m.r*.3,0,0,7);ctx.fill();
+  if(im){if(m.hitT>0){ctx.save();ctx.globalCompositeOperation="lighter";ctx.globalAlpha=.85}
+   ctx.drawImage(im,x-sw/2,y-s/2+wob,sw,s);if(m.hitT>0)ctx.restore()}
+  else{ctx.fillStyle="#7c3aed";ctx.beginPath();ctx.arc(x,y,m.r,0,7);ctx.fill()}
+  if(m.elite||m.boss){const bw=m.r*2;ctx.fillStyle="rgba(0,0,0,.55)";ctx.fillRect(x-bw/2,y-m.r-20,bw,7);
+   ctx.fillStyle=m.boss?"#f43f5e":"#ffd94d";ctx.fillRect(x-bw/2,y-m.r-20,bw*Math.max(0,m.hp/m.maxhp),7);
+   ctx.font="16px sans-serif";ctx.textAlign="center";ctx.fillText(m.boss?"👑":"⭐",x,y-m.r-26)}}
+ // axes
+ if(G.axePos&&G.weapons.axe){const im=img("fx-axe.png");
+  for(const p of G.axePos){const x=p.x-camX,y=p.y-camY;
+   ctx.save();ctx.translate(x,y);ctx.rotate(G.t*11);
+   if(im)ctx.drawImage(im,-24,-24,48,48);ctx.restore()}}
+ // hero
+ const hx=W/2+(G.shake?(Math.random()-.5)*G.shake:0),hy=H/2+(G.shake?(Math.random()-.5)*G.shake:0);
+ const him=img(HEROES[save.hero].img),bob=G.moving?Math.abs(Math.sin(G.t*11))*6:Math.sin(G.t*2.4)*2;
+ ctx.fillStyle="rgba(0,0,0,.4)";ctx.beginPath();ctx.ellipse(hx,hy+34,26,9,0,0,7);ctx.fill();
+ if(G.hurtT>0){ctx.fillStyle="rgba(244,63,94,.25)";ctx.beginPath();ctx.arc(hx,hy,52,0,7);ctx.fill()}
+ ctx.save();ctx.translate(hx,hy-bob);ctx.scale(G.face||1,1);
+ if(him)ctx.drawImage(him,-46,-52,92,104);else{ctx.fillStyle="#22d3ee";ctx.beginPath();ctx.arc(0,0,26,0,7);ctx.fill()}
+ ctx.restore();
+ // projectiles
+ for(const p of G.projs){const x=p.x-camX,y=p.y-camY,im=img(p.icon);
+  ctx.save();ctx.translate(x,y);ctx.rotate(p.ang);
+  if(im)ctx.drawImage(im,-p.size/2,-p.size/2,p.size,p.size);
+  else{ctx.fillStyle="#a78bfa";ctx.beginPath();ctx.arc(0,0,8,0,7);ctx.fill()}
+  ctx.restore()}
+ for(const p of G.parts){const x=p.x-camX,y=p.y-camY;
+  if(p.ring){ctx.strokeStyle=p.c;ctx.globalAlpha=Math.max(0,p.t*2);ctx.lineWidth=10;
+   ctx.beginPath();ctx.arc(x,y,p.r,0,7);ctx.stroke();ctx.globalAlpha=1}
+  else{ctx.fillStyle=p.c;ctx.globalAlpha=Math.min(1,p.t*2.4);
+   ctx.beginPath();ctx.arc(x,y,p.r,0,7);ctx.fill();ctx.globalAlpha=1}}
+ ctx.font="800 15px sans-serif";ctx.textAlign="center";
+ for(const f of G.floats){ctx.globalAlpha=Math.min(1,f.t*2.4);ctx.fillStyle=f.c;
+  ctx.fillText(f.txt,f.x-camX,f.y-camY);ctx.globalAlpha=1}
+ if(joy.on){ctx.strokeStyle="rgba(255,255,255,.5)";ctx.lineWidth=3;
+  ctx.beginPath();ctx.arc(joy.sx,joy.sy,52,0,7);ctx.stroke();
+  ctx.fillStyle="rgba(255,255,255,.65)";ctx.beginPath();
+  ctx.arc(joy.sx+joy.dx*40,joy.sy+joy.dy*40,24,0,7);ctx.fill()}
+}
+function loop(ts){raf=requestAnimationFrame(loop);
+ const dt=Math.min(.05,(ts-lastTs)/1000||0);lastTs=ts;
+ if(mode==="play")step(dt);
+ draw();}
+/* ---------- flow ---------- */
+function show(id){$(id).classList.remove("hidden")}function hide(id){$(id).classList.add("hidden")}
+function hideAll(){["menuOv","panelOv","lvlOv","endOv","pauseOv"].forEach(hide)}
+function toMenu(){mode="menu";music(false);hideAll();show("menuOv");refreshMenu()}
+function refreshMenu(){
+ $("menuBest").textContent="🪙 "+save.coins+" · 🏆 "+T.best+": "+fmt(save.best)+" · 💀 "+save.bestKills;
+ const done=save.dailyDone===todayStr();
+ $("dailyBtn").textContent="📅 "+T.daily+(done?" ✓":" · "+T.dailyGoal+" "+fmt(180+(dailySeed()%4)*60));
+ $("soundBtn").textContent=save.sound?"🔊":"🔇";}
+function startRun(daily){
+ hideAll();newRun(daily);mode="play";music(true);
+ banner(T.drag);
+ const st=$("stage");if(st.requestFullscreen&&matchMedia("(pointer:coarse)").matches)st.requestFullscreen().catch(()=>{});}
+function endRun(won){
+ mode="end";music(false);
+ checkMilestones();
+ save.coins+=G.coins;save.totalCoins+=G.coins;
+ if(G.t>save.best)save.best=Math.floor(G.t);
+ if(G.kills>save.bestKills)save.bestKills=G.kills;
+ persist();
+ $("endTitle").textContent=won?T.win:T.dead;
+ $("endText").textContent=won?T.winText:"";
+ $("endStats").innerHTML='<div class="stat-line">⏱ '+T.survived+": "+fmt(G.t)+"</div>"+
+  '<div class="stat-line">💀 '+T.kills+": "+G.kills+"</div>"+
+  '<div class="stat-line">⭐ '+T.level+" "+G.level+"</div>"+
+  '<div class="stat-line">🪙 '+T.coinsEarned+": +"+G.coins+"</div>";
+ $("endlessBtn").classList.toggle("hidden",!won);
+ if(won){sfx("win",.8);burst(G.px,G.py,"#ffd94d",70);burst(G.px,G.py,"#22d3ee",50)}
+ else sfx("lose",.7);
+ show("endOv");updateHud();}
+/* ---------- panels ---------- */
+function openPanel(title,build){$("panelTitle").textContent=title;const b=$("panelBody");b.innerHTML="";build(b);
+ hide("menuOv");show("panelOv");mode="panel"}
+function coinBtn(label,cost,disabled,onclick,sel){const btn=document.createElement("button");
+ btn.className="buy-btn"+(sel?" sel":"");btn.innerHTML=label;btn.disabled=!!disabled;btn.onclick=onclick;return btn}
+function shopRow(icon,name,desc,btn){const d=document.createElement("div");d.className="shop-row";
+ d.innerHTML='<img src="'+MEDIA+icon+'" alt=""><div class="grow"><div class="nm">'+name+'</div><div class="ds">'+desc+"</div></div>";
+ d.appendChild(btn);return d}
+function heroesPanel(){openPanel("🦸 "+T.heroes,b=>{
+ for(const k in HEROES){const h=HEROES[k],owned=save.heroes[k],sel=save.hero===k;
+  const btn=coinBtn(sel?T.selected:owned?T.select:"🪙 "+h.cost,!owned&&save.coins<h.cost,()=>{
+   if(!owned){save.coins-=h.cost;save.heroes[k]=1}save.hero=k;persist();heroesPanel();refreshMenu()},sel);
+  b.appendChild(shopRow(h.img,T["h_"+k],T["h_"+k+"_d"],btn))}})}
+function upgradesPanel(){openPanel("⬆️ "+T.upgrades+" · 🪙 "+save.coins,b=>{
+ const icons={might:"fx-fire.png",hp:"item-potion.png",speed:"item-gem.png",magnet:"item-gem.png"};
+ const per={might:"+6%",hp:"+15 HP",speed:"+4%",magnet:"+22"};
+ for(const k in save.meta){const tier=save.meta[k],maxed=tier>=5,cost=maxed?0:META_COST[tier];
+  const btn=coinBtn(maxed?T.maxed:"🪙 "+cost,maxed||save.coins<cost,()=>{
+   save.coins-=cost;save.meta[k]++;persist();upgradesPanel();refreshMenu()});
+  b.appendChild(shopRow(icons[k],T["u_"+k]+" "+"★".repeat(tier)+"☆".repeat(5-tier),per[k]+" "+T.perTier,btn))}})}
+function giftsPanel(){openPanel("🎁 "+T.gifts,b=>{
+ const today=todayStr(),claimed=save.lastGift===today;
+ const cal=document.createElement("div");cal.className="cal";
+ STREAK_REWARDS.forEach((r,i)=>{const d=document.createElement("div");
+  const idx=claimed?save.streak-1:save.streak;
+  d.className="day"+(i<idx?" done":i===idx?" today":"");
+  d.innerHTML=T.streakDay+" "+(i+1)+'<img src="'+MEDIA+'item-coin.png" alt="">'+r+"🪙";cal.appendChild(d)});
+ b.appendChild(cal);
+ const btn=coinBtn(claimed?"✓":T.claim+" 🪙 "+STREAK_REWARDS[save.streak%7],claimed,()=>{
+  const y=new Date(Date.now()-864e5),ys=y.getFullYear()+"-"+(y.getMonth()+1)+"-"+y.getDate();
+  if(save.lastGift!==ys)save.streak=0;
+  save.coins+=STREAK_REWARDS[save.streak%7];save.streak=(save.streak+1)%7;save.lastGift=today;
+  persist();sfx("chest",.6);giftsPanel();refreshMenu()});
+ btn.style.fontSize="16px";b.appendChild(btn)})}
+function achvPanel(){openPanel("🏅 "+T.achv,b=>{
+ for(let i=1;i<=8;i++){const d=document.createElement("div");
+  d.className="achv-row"+(save.achv["a"+i]?" done":"");
+  d.textContent=(save.achv["a"+i]?"🏅 ":"🔒 ")+T["a"+i]+" · +50🪙";b.appendChild(d)}})}
+/* ---------- input ---------- */
+function cvPos(e){const r=cv.getBoundingClientRect();
+ return{x:(e.clientX-r.left)/r.width*W,y:(e.clientY-r.top)/r.height*H}}
+cv.addEventListener("pointerdown",e=>{if(mode!=="play")return;const p=cvPos(e);
+ joy={on:true,id:e.pointerId,sx:p.x,sy:p.y,dx:0,dy:0};cv.setPointerCapture(e.pointerId)});
+cv.addEventListener("pointermove",e=>{if(!joy.on||e.pointerId!==joy.id)return;const p=cvPos(e);
+ let dx=p.x-joy.sx,dy=p.y-joy.sy;const d=Math.hypot(dx,dy);
+ if(d>8){const m=Math.min(1,d/55);joy.dx=dx/d*m;joy.dy=dy/d*m}else{joy.dx=0;joy.dy=0}});
+const joyEnd=e=>{if(e.pointerId===joy.id){joy.on=false;joy.dx=0;joy.dy=0}};
+cv.addEventListener("pointerup",joyEnd);cv.addEventListener("pointercancel",joyEnd);
+addEventListener("keydown",e=>{const k=e.key.toLowerCase();
+ if(k==="arrowleft"||k==="a")keys.left=1;if(k==="arrowright"||k==="d")keys.right=1;
+ if(k==="arrowup"||k==="w")keys.up=1;if(k==="arrowdown"||k==="s")keys.down=1;
+ if(k===" "||k==="escape"){if(mode==="play")pauseGame();else if(mode==="pause")resumeGame()}});
+addEventListener("keyup",e=>{const k=e.key.toLowerCase();
+ if(k==="arrowleft"||k==="a")keys.left=0;if(k==="arrowright"||k==="d")keys.right=0;
+ if(k==="arrowup"||k==="w")keys.up=0;if(k==="arrowdown"||k==="s")keys.down=0});
+function pauseGame(){if(mode!=="play")return;mode="pause";music(false);show("pauseOv")}
+function resumeGame(){hide("pauseOv");mode="play";music(true)}
+$("pauseBtn").onclick=pauseGame;$("resumeBtn").onclick=resumeGame;
+$("pauseMenuBtn").onclick=()=>{if(G){save.coins+=G.coins;save.totalCoins+=G.coins;persist()}toMenu()};
+$("playBtn").onclick=()=>startRun(false);
+$("dailyBtn").onclick=()=>startRun(true);
+$("giftsBtn").onclick=giftsPanel;$("heroesBtn").onclick=heroesPanel;
+$("upgBtn").onclick=upgradesPanel;$("achvBtn").onclick=achvPanel;
+$("panelClose").onclick=toMenu;
+$("retryBtn").onclick=()=>startRun(G&&G.daily);
+$("endMenuBtn").onclick=toMenu;
+$("endlessBtn").onclick=()=>{hide("endOv");G.endless=true;G.bossSpawned=false;G.bossAt=G.t+300;mode="play";music(true)};
+$("soundBtn").onclick=()=>{save.sound=save.sound?0:1;persist();refreshMenu();music(mode==="play")};
+$("fsBtn").onclick=()=>{const st=$("stage");
+ if(document.fullscreenElement)document.exitFullscreen().catch(()=>{});
+ else if(st.requestFullscreen)st.requestFullscreen().catch(()=>{})};
+$("backBtn").onclick=()=>{if(document.fullscreenElement)document.exitFullscreen().catch(()=>{})};
+/* splash */
+newRun(false);mode="menu";refreshMenu();updateHud();
+let splashDone=false;function endSplash(){if(splashDone)return;splashDone=true;
+ $("splash").style.display="none";show("menuOv")}
+$("splash").onclick=endSplash;setTimeout(endSplash,1900);
+raf=requestAnimationFrame(loop);
+window.__MS={get G(){return G},get mode(){return mode},startRun,step,applyUpgrade,upgradePool,save};
+</script>
+<script src="../../../assets/js/portal.js?v=3"></script>
+</body>
+</html>

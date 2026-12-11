@@ -171,13 +171,18 @@ GAMES = [
      {"en": "Build 5 tower types, stop goblin hordes and bosses, and defend your castle across 30 levels.",
       "ar": "ابنِ 5 أنواع من الأبراج وأوقف جحافل العفاريت والزعماء ودافع عن قلعتك عبر 30 مستوى.",
       "fr": "Construisez 5 types de tours, arrêtez les hordes et les boss, et défendez votre château sur 30 niveaux."}),
+    ("monster-survivors", "Monster Survivors", ["arcade"], 5, True,
+     {"en": ["Survivors", "Arena Shooter", "Auto-fire"], "ar": ["النجاة من الوحوش", "ساحة إطلاق نار", "إطلاق تلقائي"], "fr": ["Survie", "Arène de tir", "Tir auto"]},
+     {"en": "Steer your hero, auto-shoot monster hordes, collect XP gems and evolve 5 weapons — survive 10 minutes!",
+      "ar": "وجّه بطلك وأطلق النار تلقائيًا على جحافل الوحوش واجمع جواهر الخبرة وطوّر 5 أسلحة — انجُ 10 دقائق!",
+      "fr": "Guidez votre héros, tirez automatiquement sur les hordes, ramassez les gemmes XP et faites évoluer 5 armes — survivez 10 minutes !"}),
 ]
 GAME = {g[0]: g for g in GAMES}
 SELECTION = ["jewel-quest", "subway-sprint", "bubble-pop-kingdom", "capybara-tycoon",
              "snake-arena", "knife-master", "fruit-merge", "mahjong-garden"]
 MOST_PLAYED = ["jewel-quest", "subway-sprint", "bubble-pop-kingdom", "mahjong-garden",
                "solitaire-royal", "snake-arena", "knife-master", "capybara-tycoon"]
-NEWEST = ["tower-defense-kingdom", "hidden-treasure", "fashion-studio", "parking-master", "basketball-duel", "word-quest", "capybara-tycoon", "screw-sort-master", "snake-arena",
+NEWEST = ["monster-survivors", "tower-defense-kingdom", "hidden-treasure", "fashion-studio", "parking-master", "basketball-duel", "word-quest", "capybara-tycoon", "screw-sort-master", "snake-arena",
           "knife-master", "traffic-racer", "fruit-merge", "block-nova"]
 
 # slug -> tint, icon svg path, names, short desc, long desc per lang
