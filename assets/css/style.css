@@ -20,7 +20,7 @@
 html{scroll-behavior:smooth}
 body{font-family:system-ui,-apple-system,"Segoe UI",Arial,sans-serif;margin:0;background:var(--bg);color:var(--text);line-height:1.55}
 a{color:var(--cyan-soft)}
-img{max-width:100%}
+img{max-width:100%;height:auto}
 button{font-family:inherit}
 :focus-visible{outline:2px solid var(--cyan);outline-offset:2px}
 .wrap{max-width:1180px;margin:0 auto;padding:0 16px}
@@ -43,7 +43,7 @@ button{font-family:inherit}
 .search-results:empty{margin-top:0}
 .search-hit{display:flex;align-items:center;gap:12px;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:7px 12px 7px 7px;text-decoration:none;color:var(--text)}
 [dir="rtl"] .search-hit{padding:7px 7px 7px 12px}
-.search-hit img{width:64px;height:48px;object-fit:cover;border-radius:9px}
+.search-hit img{flex:0 0 auto;width:64px;height:48px;object-fit:cover;border-radius:9px}
 .search-hit b{font-size:15px}
 .search-hit span{color:var(--muted);font-size:13px;margin-inline-start:auto}
 .search-hit:hover,.search-hit.active{border-color:var(--cyan)}
@@ -81,19 +81,19 @@ main{padding-bottom:10px}
 [dir="rtl"] .row-scroll{-webkit-mask-image:linear-gradient(-90deg,#000 92%,transparent);mask-image:linear-gradient(-90deg,#000 92%,transparent)}
 .row-scroll::-webkit-scrollbar{display:none}
 .row-track{display:flex;gap:14px;width:max-content}
-.row-track .card{flex:0 0 196px}
+.row-track .card{flex:0 0 min(44vw,196px)}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(208px,1fr));gap:14px}
 .card{background:var(--panel);border:1px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column;transition:transform .15s ease,border-color .15s ease,box-shadow .15s ease}
 .card:hover{transform:translateY(-3px);border-color:var(--violet);box-shadow:var(--shadow)}
-.card .thumb{position:relative;display:block;overflow:hidden}
-.card .thumb img{width:100%;display:block;aspect-ratio:4/3;object-fit:cover;transition:transform .25s ease}
+.card .thumb{position:relative;display:block;overflow:hidden;aspect-ratio:4/3}
+.card .thumb img{width:100%;height:100%;display:block;object-fit:cover;transition:transform .25s ease}
 .card:hover .thumb img{transform:scale(1.05)}
 .ribbon{position:absolute;top:14px;inset-inline-start:-34px;transform:rotate(-38deg);background:linear-gradient(90deg,#f97316,#f59e0b);color:#fff;font-weight:800;font-size:11px;letter-spacing:1px;padding:3px 40px;box-shadow:0 3px 10px rgba(0,0,0,.35)}
 [dir="rtl"] .ribbon{transform:rotate(38deg)}
 .card-body{padding:11px 13px 13px;display:flex;flex-direction:column;gap:5px;flex:1;align-items:flex-start}
 .card-body h3{margin:0;font-size:16.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%}
 .card-body h3 a{color:var(--text);text-decoration:none}
-.card-body p{margin:0;color:var(--soft);font-size:13.5px;line-height:1.45;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;min-height:2.9em}
+.card-body p{margin:0;color:var(--soft);font-size:13.5px;line-height:1.45;display:-webkit-box;-webkit-line-clamp:1;-webkit-box-orient:vertical;overflow:hidden;min-height:1.45em}
 .stars{color:var(--gold);font-size:14px;letter-spacing:2px;line-height:1}
 :root[data-theme="light"] .stars{color:#d9930d}
 .cat-tag{background:var(--bg2);border:1px solid var(--line);color:var(--violet-soft);border-radius:999px;padding:2px 10px;font-size:12px;font-weight:700}
@@ -108,7 +108,7 @@ main{padding-bottom:10px}
 .cat-banner .cat-ico svg{width:27px;height:27px}
 .cat-banner-text h2{margin:0;font-size:23px;font-weight:800}
 .collage{margin-inline-start:auto;display:flex}
-.collage img{width:74px;height:56px;object-fit:cover;border-radius:12px;border:2px solid var(--bg2);margin-inline-start:-16px;box-shadow:0 4px 14px rgba(0,0,0,.3)}
+.collage img{flex:0 0 auto;width:74px;height:56px;object-fit:cover;border-radius:12px;border:2px solid var(--bg2);margin-inline-start:-16px;box-shadow:0 4px 14px rgba(0,0,0,.3)}
 .collage img:first-child{margin-inline-start:0}
 .cat-hero{display:flex;align-items:center;gap:16px;margin:20px 0 16px;border-radius:28px;padding:22px;background:color-mix(in srgb,var(--tint) var(--tint-mix),var(--bg2));border:1px solid color-mix(in srgb,var(--tint) 35%,var(--line))}
 .cat-hero .cat-ico{width:60px;height:60px;border-radius:18px}
@@ -181,7 +181,6 @@ main{padding-bottom:10px}
 }
 @media (max-width:560px){
   .grid{grid-template-columns:repeat(2,1fr);gap:11px}
-  .row-track .card{flex-basis:158px}
   .footer-in{grid-template-columns:1fr}
   .promo-tile{font-size:15.5px;padding:16px 8px}
   .cat-hero{padding:16px}

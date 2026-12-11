@@ -381,7 +381,7 @@ def write(path, content):
 
 def head_of(path):
     s = read(path)
-    return s[:s.index("</head>") + len("</head>")]
+    return version_css(s[:s.index("</head>") + len("</head>")])
 
 def count_label(lang, n):
     return "%d %s" % (n, UI[lang]["game_word"] if n == 1 else UI[lang]["games_word"])
@@ -494,7 +494,7 @@ def build_category(lang, cat):
 <link rel="icon" href="{rel(from_dir, 'assets/images/ui/favicon.png')}">
 <link rel="apple-touch-icon" href="{rel(from_dir, 'assets/images/ui/apple-touch-icon.png')}">
 <script>(function(){{try{{if(localStorage.getItem('gpn-theme')==='light')document.documentElement.setAttribute('data-theme','light');}}catch(e){{}}}})();</script>
-<link rel="stylesheet" href="{rel(from_dir, 'assets/css/style.css')}">
+<link rel="stylesheet" href="{rel(from_dir, 'assets/css/style.css')}?v=2">
 <script type="application/ld+json">{ld}</script>
 <link rel="manifest" href="{rel(from_dir, 'manifest.json')}">
 <meta name="theme-color" content="#0b1026">
@@ -570,10 +570,14 @@ def below_stage(lang, slug, from_dir):
     {tab_panels}
     <!--/gpn-below-->"""
 
+def version_css(s):
+    return re.sub(r'(assets/css/style\.css)(\?v=\d+)?"', r'\1?v=2"', s)
+
+
 def patch_game_page(lang, slug):
     path = game_dir(lang, slug) + "index.html"
     from_dir = game_dir(lang, slug)
-    s = read(path)
+    s = version_css(read(path))
     # refresh below-stage additions inside game-info (keep original h1 + long desc)
     s = re.sub(r"<!--gpn-below-->.*?<!--/gpn-below-->\s*", "", s, flags=re.S)
     m = re.search(r'(<section class="game-info">.*?)(\s*</section>)', s, flags=re.S)
@@ -598,7 +602,7 @@ def patch_legal(lang, page):
     path = legal_path(lang, page)
     from_dir = home_dir(lang)
     equiv = {l: legal_path(l, page) for l in LANGS}
-    s = read(path)
+    s = version_css(read(path))
     s = re.sub(r'<header class="site-header">.*?</header>\s*'
                r'(?:<div class="scrim".*?</aside>\s*)?'
                r'(?:<script type="application/json" id="gpn-search-index">.*?</script>\s*)?',
