@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+<title>Escape Room Mysteries — Free Escape Room Game Online | GoPlayNova</title>
+<meta name="description" content="Play Escape Room Mysteries free online: point-and-click escape rooms — haunted library, pirate cabin, mad scientist lab, pharaoh tomb, space station and detective office. Find clues, combine items, crack codes! No download.">
+<meta name="keywords" content="escape room game, escape game, point and click, puzzle adventure, room escape, hidden clues, code lock puzzle, free online games, play online free">
+<meta name="robots" content="index, follow">
+<link rel="alternate" hreflang="en" href="https://rachidsayagh-star.github.io/goplaynova/games/escape-room-mysteries/">
+<link rel="alternate" hreflang="ar" href="https://rachidsayagh-star.github.io/goplaynova/ar/games/escape-room-mysteries/">
+<link rel="alternate" hreflang="fr" href="https://rachidsayagh-star.github.io/goplaynova/fr/games/escape-room-mysteries/">
+<link rel="alternate" hreflang="es" href="https://rachidsayagh-star.github.io/goplaynova/es/games/escape-room-mysteries/">
+<link rel="alternate" hreflang="pt" href="https://rachidsayagh-star.github.io/goplaynova/pt/games/escape-room-mysteries/">
+<link rel="alternate" hreflang="x-default" href="https://rachidsayagh-star.github.io/goplaynova/games/escape-room-mysteries/">
+<link rel="canonical" href="https://rachidsayagh-star.github.io/goplaynova/games/escape-room-mysteries/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="GoPlayNova">
+<meta property="og:title" content="Escape Room Mysteries — Free Escape Room Game Online | GoPlayNova">
+<meta property="og:description" content="Play Escape Room Mysteries free online: point-and-click escape rooms — haunted library, pirate cabin, mad scientist lab, pharaoh tomb, space station and detective office. Find clues, combine items, crack codes! No download.">
+<meta property="og:url" content="https://rachidsayagh-star.github.io/goplaynova/games/escape-room-mysteries/">
+<meta property="og:image" content="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/escape-room-mysteries/thumbnail.webp">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Escape Room Mysteries — Free Escape Room Game Online | GoPlayNova">
+<meta name="twitter:description" content="Play Escape Room Mysteries free online: point-and-click escape rooms — haunted library, pirate cabin, mad scientist lab, pharaoh tomb, space station and detective office. Find clues, combine items, crack codes! No download.">
+<meta name="twitter:image" content="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/escape-room-mysteries/thumbnail.webp">
+<meta name="theme-color" content="#1b1035">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="manifest" href="../../manifest.json">
+<link rel="apple-touch-icon" href="../../assets/images/ui/logo.png">
+<link rel="icon" href="../../assets/images/ui/favicon.png">
+<script>(function(){try{if(localStorage.getItem('gpn-theme')==='light'){document.documentElement.setAttribute('data-theme','light');var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute('content','#f3f5ff');}}catch(e){}})();</script>
+<link rel="stylesheet" href="../../assets/css/style.css?v=10">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "VideoGame", "name": "Escape Room Mysteries", "url": "https://rachidsayagh-star.github.io/goplaynova/games/escape-room-mysteries/", "inLanguage": "en", "description": "Play Escape Room Mysteries free online: point-and-click escape rooms — haunted library, pirate cabin, mad scientist lab, pharaoh tomb, space station and detective office. Find clues, combine items, crack codes! No download.", "genre": "Escape Room Puzzle", "gamePlatform": "Web browser", "applicationCategory": "Game", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}</script>
+<style>
+.game-wrap{max-width:1060px;margin:0 auto;padding:10px 16px 16px;display:flex;flex-direction:column;min-height:100dvh;box-sizing:border-box}
+#stage{position:relative;display:flex;flex-direction:column;border-radius:14px;overflow:hidden;background:#1b1035;border:1px solid #4c2a85;width:min(97vw,470px,calc((100dvh - 215px)*0.625));min-width:min(97vw,270px);margin:0 auto;max-height:100dvh}
+:fullscreen #stage{width:min(100vw,calc((100dvh - 200px)*0.625));max-height:100dvh;border-radius:0}
+.hud{flex:0 0 auto;background:rgba(24,12,48,.98);padding:6px 8px;z-index:4;box-sizing:border-box;padding-top:calc(6px + env(safe-area-inset-top))}
+.hud-row{display:flex;gap:6px;flex-wrap:wrap;align-items:center}
+.hud .cap{background:#2c1854;border:1px solid #5b3a9e;border-radius:999px;padding:3px 10px;font-size:12.5px;font-weight:700;white-space:nowrap;color:#fff;display:inline-flex;align-items:center;gap:4px}
+.hud .cap img{width:16px;height:16px}
+.hud .icon-btn{display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;flex:0 0 34px;border-radius:50%;background:#2c1854;border:1px solid #5b3a9e;color:#fff;font-size:16px;font-weight:800;cursor:pointer;text-decoration:none;padding:0}
+.hud .icon-btn:active{transform:scale(.93)}
+#goalWrap{margin-top:6px;background:#2c1854;border:1px solid #5b3a9e;border-radius:10px;padding:4px 9px;color:#fff;font-size:12px;font-weight:800}
+#goalTrack{height:8px;background:#1b1035;border-radius:99px;margin-top:3px;overflow:hidden}
+#goalBar{height:100%;width:0;background:linear-gradient(90deg,#f59e0b,#22c55e);border-radius:99px;transition:width .4s}
+#sceneWrap{position:relative;width:100%;aspect-ratio:5/8;overflow:hidden;background:#120826;flex:0 0 auto}
+#sceneImg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+#hotspots{position:absolute;inset:0}
+.hotspot{position:absolute;background:transparent;border:0;cursor:pointer;padding:0;border-radius:14px;-webkit-tap-highlight-color:transparent}
+.hotspot:active{background:rgba(255,217,77,.18)}
+.hotspot.hint-pulse{animation:hintPulse .55s ease-in-out 5 alternate;border:3px solid #ffd94d;background:rgba(255,217,77,.22)}
+@keyframes hintPulse{from{transform:scale(1)}to{transform:scale(1.06)}}
+.hotspot.shake{animation:shk .35s}
+@keyframes shk{0%,100%{transform:translateX(0)}25%{transform:translateX(-4px)}75%{transform:translateX(4px)}}
+.spark{position:absolute;width:22px;height:22px;pointer-events:none;z-index:3;animation:sparkFly .9s ease-out forwards}
+@keyframes sparkFly{to{transform:translate(var(--dx),var(--dy)) scale(.3);opacity:0}}
+#msg{flex:0 0 auto;min-height:38px;display:flex;align-items:center;justify-content:center;text-align:center;background:rgba(24,12,48,.98);color:#ffe9a8;font-size:13.5px;font-weight:700;padding:5px 12px;box-sizing:border-box}
+#invBar{flex:0 0 auto;display:flex;gap:7px;align-items:center;overflow-x:auto;background:rgba(24,12,48,.98);padding:6px 9px;box-sizing:border-box;min-height:62px}
+.inv-empty{font-size:24px;opacity:.6;margin:0 auto}
+.inv-item{flex:0 0 auto;display:flex;flex-direction:column;align-items:center;gap:1px;background:#2c1854;border:2px solid #5b3a9e;border-radius:12px;color:#fff;padding:4px 7px;cursor:pointer;min-width:56px}
+.inv-item img{width:34px;height:34px;object-fit:contain}
+.inv-item small{font-size:9.5px;font-weight:800;white-space:nowrap}
+.inv-item.sel{border-color:#ffd94d;background:#4c2a85;transform:translateY(-3px)}
+#bottomBar{flex:0 0 auto;display:flex;gap:8px;padding:9px 10px;background:rgba(24,12,48,.98);border-top:1px solid #4c2a85;box-sizing:border-box;padding-bottom:calc(9px + env(safe-area-inset-bottom))}
+.tool-btn{position:relative;flex:1;display:flex;flex-direction:column;align-items:center;gap:2px;background:#2c1854;border:1px solid #5b3a9e;border-radius:13px;color:#fff;font-size:12px;font-weight:800;padding:7px 2px;cursor:pointer;min-width:0}
+.tool-btn img{width:26px;height:26px;object-fit:contain}
+.tool-btn:active{transform:scale(.95)}
+.badge{position:absolute;top:-6px;inset-inline-end:-4px;background:#ef4444;color:#fff;border-radius:99px;min-width:20px;height:20px;display:none;align-items:center;justify-content:center;font-size:12px;font-weight:900;padding:0 5px}
+#splash{position:absolute;inset:0;z-index:8;cursor:pointer;background:#1b1035}
+#splash .art{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;animation:zoom 2s ease}
+@keyframes zoom{from{transform:scale(1.08)}to{transform:scale(1)}}
+#splash .shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(15,5,35,.1),rgba(15,5,35,.78))}
+.splash-in{position:absolute;inset:auto 0 9% 0;text-align:center;color:#fff}
+.splash-in .brand{display:flex;align-items:center;justify-content:center;gap:7px;font-weight:800;font-size:15px}
+.splash-in .brand img{width:26px;height:26px}
+.splash-in h2{margin:6px 0 2px;font-size:32px;text-shadow:0 3px 14px rgba(0,0,0,.6)}
+.splash-in .tap{color:#ffd94d;font-weight:800;animation:pulse 1s infinite alternate}
+@keyframes pulse{from{opacity:.55}to{opacity:1}}
+.overlay{position:absolute;inset:0;z-index:6;background:rgba(20,9,44,.94);display:flex;flex-direction:column;align-items:center;justify-content:flex-start;gap:9px;padding:18px 16px;overflow-y:auto;color:#fff;text-align:center;box-sizing:border-box}
+.overlay.hidden{display:none}
+.overlay h2{margin:4px 0 0;font-size:26px}
+.overlay h3{margin:10px 0 0;font-size:17px;color:#ffd94d}
+.overlay p{margin:0;font-size:14px;opacity:.92}
+.big-btn{background:linear-gradient(90deg,#7c3aed,#06b6d4);color:#fff;border:0;border-radius:14px;padding:13px 32px;font-size:19px;font-weight:900;cursor:pointer;box-shadow:0 6px 18px rgba(6,182,212,.4)}
+.big-btn:active{transform:scale(.96)}
+.menu-btn{background:#2c1854;color:#fff;border:1px solid #5b3a9e;border-radius:12px;padding:11px 18px;font-size:15px;font-weight:800;cursor:pointer;width:min(340px,92%)}
+.menu-btn:active{transform:scale(.97)}
+.room-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:9px;width:100%}
+.room-card{position:relative;background:#2c1854;border:2px solid #5b3a9e;border-radius:12px;padding:4px;cursor:pointer;color:#fff;font-weight:800;font-size:11.5px}
+.room-card img{width:100%;aspect-ratio:5/8;object-fit:cover;border-radius:8px;display:block}
+.room-card span{display:block;padding:4px 0 0}
+.room-stars{display:block;font-style:normal;color:#ffd94d;font-size:13px;letter-spacing:2px}
+.lock-badge,.best-badge{position:absolute;top:7px;font-style:normal;background:rgba(24,12,48,.88);color:#ffd94d;border-radius:99px;padding:2px 7px;font-size:11.5px}
+.lock-badge{inset-inline-end:7px}.best-badge{inset-inline-start:7px}
+.row-item{display:flex;align-items:center;gap:9px;background:#2c1854;border:1px solid #5b3a9e;border-radius:12px;padding:9px 12px;width:min(380px,96%);box-sizing:border-box;text-align:start;color:#fff;cursor:pointer}
+.row-item img{width:42px;height:42px;object-fit:contain}
+.row-item .grow{flex:1;min-width:0}
+.row-item b{font-size:14.5px;display:block}
+.row-item small{font-size:12px;opacity:.85;display:block}
+.buy-btn{background:linear-gradient(90deg,#f59e0b,#f97316);color:#fff;border:0;border-radius:10px;padding:9px 16px;font-weight:900;font-size:14px;cursor:pointer;white-space:nowrap}
+.buy-btn:disabled{filter:grayscale(.8);opacity:.55}
+.confetti{position:absolute;top:-30px;z-index:7;pointer-events:none;animation:fall linear forwards}
+@keyframes fall{to{transform:translateY(115vh) rotate(560deg)}}
+.cal{display:grid;grid-template-columns:repeat(7,1fr);gap:5px;width:min(340px,94%)}
+.cal div{background:#2c1854;border:1px solid #5b3a9e;border-radius:9px;padding:7px 0;font-size:12px;font-weight:800}
+.cal div.done{background:#14532d;border-color:#22c55e}
+.cal div.today{border-color:#ffd94d;color:#ffd94d}
+.hero-img{width:120px;height:120px;object-fit:contain}
+.stars{font-size:42px;letter-spacing:6px;color:#ffd94d;text-shadow:0 3px 10px rgba(0,0,0,.5)}
+#codeDots{font-size:30px;letter-spacing:10px;color:#ffd94d;direction:ltr}
+.pad{display:grid;grid-template-columns:repeat(3,74px);gap:9px;direction:ltr}
+.pad-key{background:#2c1854;border:1px solid #5b3a9e;border-radius:14px;color:#fff;font-size:23px;font-weight:900;padding:13px 0;cursor:pointer}
+.pad-key:active{transform:scale(.94);background:#4c2a85}
+</style>
+</head>
+<body>
+<div class="game-wrap">
+ <div id="stage">
+  <div class="hud">
+   <div class="hud-row">
+    <a class="icon-btn" id="backBtn" href="../../" aria-label="Back">←</a>
+    <span class="cap"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/escape-room-mysteries/icon-coin.png" alt=""> <span id="hudCoins">0</span></span>
+    <span class="cap"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/escape-room-mysteries/icon-star.png" alt=""> <span id="hudStars">0</span></span>
+    <span class="cap">⏱ <span id="hudTime">0:00</span></span>
+    <span class="cap" id="hudRoom"></span>
+    <span style="flex:1"></span>
+    <button class="icon-btn" id="menuBtn" aria-label="Menu">☰</button>
+    <button class="icon-btn" id="soundBtn" aria-label="Sound">🔊</button>
+   </div>
+   <div id="goalWrap">🚪 <span id="goalTxt"></span><div id="goalTrack"><div id="goalBar"></div></div></div>
+  </div>
+  <div id="sceneWrap"><img id="sceneImg" src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/escape-room-mysteries/room-library.webp" alt="Escape Room Mysteries"><div id="hotspots"></div></div>
+  <div id="msg"></div>
+  <div id="invBar"></div>
+  <div id="bottomBar">
+   <button class="tool-btn" id="hintBtn"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/escape-room-mysteries/icon-hint.png" alt=""><span data-t="hint"></span></button>
+   <button class="tool-btn" id="giftsBtn"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/escape-room-mysteries/icon-gift.png" alt=""><span data-t="gifts"></span><span class="badge" id="giftBadge"></span><span class="badge" id="chestBadge" style="inset-inline-end:22px"></span></button>
+   <button class="tool-btn" id="achvBtn"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/escape-room-mysteries/icon-trophy.png" alt=""><span data-t="achv"></span></button>
+  </div>
+  <div id="splash"><img class="art" src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/escape-room-mysteries/thumbnail.webp" alt="Escape Room Mysteries"><div class="shade"></div>
+   <div class="splash-in"><div class="brand"><img src="../../assets/images/ui/logo.png" alt="">GoPlayNova</div><h2>Escape Room Mysteries</h2><div class="tap" data-t="tapStart"></div></div></div>
+  <div class="overlay" id="menuOv">
+   <h2>🗝️ Escape Room Mysteries</h2>
+   <button class="row-item" id="dailyBtn"></button>
+   <div class="room-grid" id="roomGrid"></div>
+   <button class="big-btn" id="playBtn" data-t="play"></button>
+   <p data-t="how"></p>
+  </div>
+  <div class="overlay hidden" id="giftsOv">
+   <img class="hero-img" src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/escape-room-mysteries/icon-gift.png" alt="">
+   <h2 data-t="dailyGift"></h2><p id="giftInfo"></p>
+   <div class="cal" id="giftCal"></div>
+   <button class="buy-btn" id="claimBtn"></button>
+   <h3 data-t="starChest"></h3>
+   <img class="hero-img" src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/escape-room-mysteries/icon-chest.png" alt="">
+   <p id="chestInfo"></p>
+   <button class="buy-btn" id="chestBtn" data-t="claim"></button>
+   <button class="menu-btn close-ov" data-t="close"></button>
+  </div>
+  <div class="overlay hidden" id="achvOv">
+   <h2 data-t="achv"></h2><div id="achvList" style="display:flex;flex-direction:column;gap:9px;align-items:center;width:100%"></div>
+   <button class="menu-btn close-ov" data-t="close"></button>
+  </div>
+  <div class="overlay hidden" id="codeOv" style="justify-content:center">
+   <img class="hero-img" src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/escape-room-mysteries/item-padlock.png" alt="">
+   <h2 id="codeTitle"></h2><div id="codeDots">○○○○</div>
+   <div class="pad">
+    <button class="pad-key" data-k="1">1</button><button class="pad-key" data-k="2">2</button><button class="pad-key" data-k="3">3</button>
+    <button class="pad-key" data-k="4">4</button><button class="pad-key" data-k="5">5</button><button class="pad-key" data-k="6">6</button>
+    <button class="pad-key" data-k="7">7</button><button class="pad-key" data-k="8">8</button><button class="pad-key" data-k="9">9</button>
+    <button class="pad-key" data-k="C">C</button><button class="pad-key" data-k="0">0</button><button class="pad-key" data-k="⌫">⌫</button>
+   </div>
+   <button class="menu-btn close-ov" data-t="close"></button>
+  </div>
+  <div class="overlay hidden" id="winOv" style="justify-content:center">
+   <img class="hero-img" src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/escape-room-mysteries/icon-door.png" alt="">
+   <div class="stars" id="winStars"></div>
+   <h2 data-t="escaped"></h2><p id="winText"></p>
+   <button class="big-btn" id="nextBtn" data-t="nextRoom"></button>
+   <button class="menu-btn" id="replayBtn" data-t="replay"></button>
+   <button class="menu-btn" id="winMenuBtn" data-t="menu"></button>
+  </div>
+ </div>
+ <section class="game-info">
+  <h1>Escape Room Mysteries — Search, Solve and Escape 6 Rooms</h1>
+  <p>Welcome to Escape Room Mysteries, a free point-and-click escape room game you play online in your browser! You are locked inside six beautifully illustrated rooms: a haunted library, a pirate captain's cabin, a mad scientist laboratory, a pharaoh's tomb, a space station and a 1940s detective office. Tap objects to search them, collect keys, candles, crowbars and potions, combine items in your bag, read the clues and crack the 4-digit code locks to open every door.</p>
+  <p>How to play: tap anything that looks interesting — bookshelves, barrels, machines, statues. Items you find go into your bag; tap one item then another to combine them, like lighting a candle with matches. Stuck? Spend coins on a hint that highlights the next object. Escape fast with few hints to earn 3 stars, unlock the next room, come back daily for the Daily Room remix with new codes, claim streak gifts, open star chests and earn 8 achievements. Progress saves in your browser: no download, no sign-up, just press Play. On phone, Play opens fullscreen like an Android game.</p>
+    <!--gpn-below-->
+    <div class="details-card"><h2>Game details</h2><h3>What is Escape Room Mysteries?</h3><p>Search 6 locked rooms, combine items, crack code locks and escape!</p><h3>Can I play Escape Room Mysteries on mobile?</h3><p>Yes — Escape Room Mysteries is designed for phones with touch controls and a fullscreen play mode, and it also works on tablet and desktop.</p><h3>Is Escape Room Mysteries free?</h3><p>Yes, Escape Room Mysteries is completely free: no download, no sign-up, no account. Your progress is saved in your browser.</p><h3>Can I play Escape Room Mysteries in fullscreen?</h3><p>Yes. Press Play and the game opens in fullscreen for an app-like experience; use the back button in the game to return here.</p></div>
+    <h2 class="tags-h">Tags</h2>
+    <div class="chips"><a class="chip" href="../../categories/puzzle/">Puzzle</a><a class="chip" href="../../categories/hidden-object/">Hidden Object</a><span class="chip static">Escape Room</span><span class="chip static">Point &amp; Click</span><span class="chip static">6 rooms</span></div>
+    <div class="tabs" role="tablist"><button class="tab-btn active" type="button" role="tab" data-tab="related" aria-selected="true">Related</button><button class="tab-btn" type="button" role="tab" data-tab="popular" aria-selected="false">Popular</button><button class="tab-btn" type="button" role="tab" data-tab="new" aria-selected="false">New games</button></div>
+    <div class="tab-panel" data-panel="related"><div class="grid"><article class="card" data-tags="match-3 jewels 100 levels"><a class="thumb" href="../jewel-quest/"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/jewel-quest/thumbnail.webp" alt="Jewel Quest — Swap sparkling gems and forge color bombs across 100 temple levels." width="1280" height="720" loading="lazy"></a><div class="card-body"><h3><a href="../jewel-quest/">Jewel Quest</a></h3><span class="stars" aria-hidden="true">★★★★★</span><p>Swap sparkling gems and forge color bombs across 100 temple levels.</p><span class="cat-tag">Match-3</span></div></article><article class="card" data-tags="bubble shooter 120 levels"><a class="thumb" href="../bubble-pop-kingdom/"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/bubble-pop-kingdom/thumbnail.webp" alt="Bubble Pop Kingdom — Aim, shoot and pop matching bubbles across 120 colorful levels." width="1280" height="720" loading="lazy"></a><div class="card-body"><h3><a href="../bubble-pop-kingdom/">Bubble Pop Kingdom</a></h3><span class="stars" aria-hidden="true">★★★★★</span><p>Aim, shoot and pop matching bubbles across 120 colorful levels.</p><span class="cat-tag">Puzzle</span></div></article><article class="card" data-tags="mahjong connect tiles 90 levels"><a class="thumb" href="../mahjong-garden/"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/mahjong-garden/thumbnail.webp" alt="Mahjong Garden — Link matching tiles with two turns or less across 90 garden levels." width="1280" height="720" loading="lazy"></a><div class="card-body"><h3><a href="../mahjong-garden/">Mahjong Garden</a></h3><span class="stars" aria-hidden="true">★★★★★</span><p>Link matching tiles with two turns or less across 90 garden levels.</p><span class="cat-tag">Mahjong</span></div></article><article class="card" data-tags="solitaire klondike daily challenge"><a class="thumb" href="../solitaire-royal/"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/solitaire-royal/thumbnail.webp" alt="Solitaire Royal — Classic Klondike solitaire with royal art, daily challenge and hints." width="1280" height="720" loading="lazy"></a><div class="card-body"><h3><a href="../solitaire-royal/">Solitaire Royal</a></h3><span class="stars" aria-hidden="true">★★★★★</span><p>Classic Klondike solitaire with royal art, daily challenge and hints.</p><span class="cat-tag">Cards</span></div></article><article class="card" data-tags="pull the pin christmas 60 levels"><a class="thumb" href="../santa-gift-rescue/"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/santa-gift-rescue/thumbnail.webp" alt="Santa Gift Rescue — Pull the golden pins in the right order to drop gifts to Santa." width="1280" height="720" loading="lazy"></a><div class="card-body"><h3><a href="../santa-gift-rescue/">Santa Gift Rescue</a></h3><span class="stars" aria-hidden="true">★★★★☆</span><p>Pull the golden pins in the right order to drop gifts to Santa.</p><span class="cat-tag">Puzzle</span></div></article><article class="card" data-tags="sorting tubes 100 levels"><a class="thumb" href="../fruit-sort/"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/fruit-sort/thumbnail.webp" alt="Fruit Sort — Pour fruits between tubes until each tube holds one kind — 100 levels." width="1280" height="720" loading="lazy"></a><div class="card-body"><h3><a href="../fruit-sort/">Fruit Sort</a></h3><span class="stars" aria-hidden="true">★★★★☆</span><p>Pour fruits between tubes until each tube holds one kind — 100 levels.</p><span class="cat-tag">Puzzle</span></div></article></div></div><div class="tab-panel" data-panel="popular" hidden><div class="grid"><article class="card" data-tags="match-3 jewels 100 levels"><a class="thumb" href="../jewel-quest/"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/jewel-quest/thumbnail.webp" alt="Jewel Quest — Swap sparkling gems and forge color bombs across 100 temple levels." width="1280" height="720" loading="lazy"></a><div class="card-body"><h3><a href="../jewel-quest/">Jewel Quest</a></h3><span class="stars" aria-hidden="true">★★★★★</span><p>Swap sparkling gems and forge color bombs across 100 temple levels.</p><span class="cat-tag">Match-3</span></div></article><article class="card" data-tags="runner 3d trains"><a class="thumb" href="../subway-sprint/"><img src="../../assets/images/subway-sprint/thumbnail.webp" alt="Subway Sprint — Dodge trains, jump barriers and grab coins in real-time 3D." width="1280" height="720" loading="lazy"><span class="ribbon">NEW</span></a><div class="card-body"><h3><a href="../subway-sprint/">Subway Sprint</a></h3><span class="stars" aria-hidden="true">★★★★★</span><p>Dodge trains, jump barriers and grab coins in real-time 3D.</p><span class="cat-tag">Arcade</span></div></article><article class="card" data-tags="bubble shooter 120 levels"><a class="thumb" href="../bubble-pop-kingdom/"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/bubble-pop-kingdom/thumbnail.webp" alt="Bubble Pop Kingdom — Aim, shoot and pop matching bubbles across 120 colorful levels." width="1280" height="720" loading="lazy"></a><div class="card-body"><h3><a href="../bubble-pop-kingdom/">Bubble Pop Kingdom</a></h3><span class="stars" aria-hidden="true">★★★★★</span><p>Aim, shoot and pop matching bubbles across 120 colorful levels.</p><span class="cat-tag">Puzzle</span></div></article><article class="card" data-tags="mahjong connect tiles 90 levels"><a class="thumb" href="../mahjong-garden/"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/mahjong-garden/thumbnail.webp" alt="Mahjong Garden — Link matching tiles with two turns or less across 90 garden levels." width="1280" height="720" loading="lazy"></a><div class="card-body"><h3><a href="../mahjong-garden/">Mahjong Garden</a></h3><span class="stars" aria-hidden="true">★★★★★</span><p>Link matching tiles with two turns or less across 90 garden levels.</p><span class="cat-tag">Mahjong</span></div></article><article class="card" data-tags="solitaire klondike daily challenge"><a class="thumb" href="../solitaire-royal/"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/solitaire-royal/thumbnail.webp" alt="Solitaire Royal — Classic Klondike solitaire with royal art, daily challenge and hints." width="1280" height="720" loading="lazy"></a><div class="card-body"><h3><a href="../solitaire-royal/">Solitaire Royal</a></h3><span class="stars" aria-hidden="true">★★★★★</span><p>Classic Klondike solitaire with royal art, daily challenge and hints.</p><span class="cat-tag">Cards</span></div></article><article class="card" data-tags=".io snake arena bots"><a class="thumb" href="../snake-arena/"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/snake-arena/thumbnail.webp" alt="Snake Arena — Eat glowing orbs, grow huge and trap rival snakes in the arena." width="1280" height="720" loading="lazy"><span class="ribbon">NEW</span></a><div class="card-body"><h3><a href="../snake-arena/">Snake Arena</a></h3><span class="stars" aria-hidden="true">★★★★☆</span><p>Eat glowing orbs, grow huge and trap rival snakes in the arena.</p><span class="cat-tag">Arcade</span></div></article></div></div><div class="tab-panel" data-panel="new" hidden><div class="grid"><article class="card" data-tags="coloring pages princess &amp; unicorn 12 pages"><a class="thumb" href="../coloring-book-studio/"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/coloring-book-studio/thumbnail.webp" alt="Coloring Book Studio — Tap to color 12 cute pages — princess, unicorn, mermaid and mandala — with gradient and glitter paints." width="1280" height="720" loading="lazy"><span class="ribbon">NEW</span></a><div class="card-body"><h3><a href="../coloring-book-studio/">Coloring Book Studio</a></h3><span class="stars" aria-hidden="true">★★★★★</span><p>Tap to color 12 cute pages — princess, unicorn, mermaid and mandala — with gradient and glitter paints.</p><span class="cat-tag">Girls</span></div></article><article class="card" data-tags="penalty kick soccer tournament"><a class="thumb" href="../penalty-kings/"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/penalty-kings/thumbnail.webp" alt="Penalty Kings — Swipe to shoot penalties with curve, beat AI keepers and win the 8-team Tournament." width="1280" height="720" loading="lazy"><span class="ribbon">NEW</span></a><div class="card-body"><h3><a href="../penalty-kings/">Penalty Kings</a></h3><span class="stars" aria-hidden="true">★★★★★</span><p>Swipe to shoot penalties with curve, beat AI keepers and win the 8-team Tournament.</p><span class="cat-tag">Sports</span></div></article><article class="card" data-tags="idle tycoon supermarket monkey"><a class="thumb" href="../monkey-mart-tycoon/"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/monkey-mart-tycoon/thumbnail.webp" alt="Monkey Mart Tycoon — Stock shelves, serve animal customers, hire monkey helpers and expand your supermarket empire." width="1280" height="720" loading="lazy"><span class="ribbon">NEW</span></a><div class="card-body"><h3><a href="../monkey-mart-tycoon/">Monkey Mart Tycoon</a></h3><span class="stars" aria-hidden="true">★★★★★</span><p>Stock shelves, serve animal customers, hire monkey helpers and expand your supermarket empire.</p><span class="cat-tag">Arcade</span></div></article><article class="card" data-tags="arrow puzzle logic 100 levels"><a class="thumb" href="../arrow-escape/"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/arrow-escape/thumbnail.webp" alt="Arrow Escape — Tap arrow tiles to slide them out in the right order and reveal hidden pictures across 100 levels." width="1280" height="720" loading="lazy"><span class="ribbon">NEW</span></a><div class="card-body"><h3><a href="../arrow-escape/">Arrow Escape</a></h3><span class="stars" aria-hidden="true">★★★★★</span><p>Tap arrow tiles to slide them out in the right order and reveal hidden pictures across 100 levels.</p><span class="cat-tag">Puzzle</span></div></article><article class="card" data-tags="territory .io arena claim land"><a class="thumb" href="../territory-io-arena/"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/territory-io-arena/thumbnail.webp" alt="Territory.io Arena — Draw trails, close loops to claim land and cut rival trails to rule the arena." width="1280" height="720" loading="lazy"><span class="ribbon">NEW</span></a><div class="card-body"><h3><a href="../territory-io-arena/">Territory.io Arena</a></h3><span class="stars" aria-hidden="true">★★★★★</span><p>Draw trails, close loops to claim land and cut rival trails to rule the arena.</p><span class="cat-tag">Arcade</span></div></article><article class="card" data-tags="hill climb physics driving flips"><a class="thumb" href="../hill-climb-nova/"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/hill-climb-nova/thumbnail.webp" alt="Hill Climb Nova — Climb endless hills, grab fuel, flip for bonuses and unlock 6 vehicles and 4 stages." width="1280" height="720" loading="lazy"><span class="ribbon">NEW</span></a><div class="card-body"><h3><a href="../hill-climb-nova/">Hill Climb Nova</a></h3><span class="stars" aria-hidden="true">★★★★★</span><p>Climb endless hills, grab fuel, flip for bonuses and unlock 6 vehicles and 4 stages.</p><span class="cat-tag">Racing</span></div></article></div></div>
+    <!--/gpn-below-->
+  </section>
+</div>
+<script>const LANG="en";const T={"tapStart": "Tap to start", "play": "Play", "rooms": "Rooms", "gifts": "Gifts", "achv": "Awards", "menu": "Menu", "daily": "Daily Room", "close": "Close", "hint": "Hint", "locked": "Locked", "escaped": "You Escaped!", "how": "Tap objects in the room to search them. Collect items, combine them in your bag (tap one, then another), crack code locks with clues, and find the way out of 6 themed rooms!", "goal": "Rooms escaped: {n}/6", "time": "Time", "best": "Best", "needCoins": "You need {n} coins", "hintCost": "Hint costs 30 coins", "hintNext": "Look here: {x}", "got": "You got: {x}", "nothing": "Nothing useful here.", "doorLocked": "Locked tight! Find the key or mechanism to open it.", "codeTitle": "Enter the 4-digit code", "codeWrong": "Wrong code…", "codeRight": "Click! It opens!", "combineOk": "You combined them: {x}", "combineNo": "These don't go together.", "selectFirst": "Tap an item, then tap another to combine.", "winText": "Escaped in {t} with {h} hints — you earned {c} coins!", "nextRoom": "Next room ▶", "replay": "Replay", "dailyDone": "Daily room bonus: +100 coins!", "dailyAgain": "Daily room done — come back tomorrow!", "starChest": "Star chest", "chestReady": "{n} chest ready to open!", "chestHint": "Earn stars to fill chests (every 6 stars)", "dailyGift": "Daily gift", "streakDays": "Day streak: {n}", "comeTomorrow": "Come back tomorrow", "claim": "Claim", "lockedRoom": "Escape the previous room to unlock", "unlocked": "Unlocked ✓", "lockedAchv": "Locked", "a1": "First Escape — leave 1 room", "a2": "Escape Artist — leave 3 rooms", "a3": "Master of Rooms — escape all 6", "a4": "Sharp Mind — escape with no hints", "a5": "Speed Runner — escape under 2 minutes", "a6": "Daily Detective — finish a daily room", "a7": "Loyal — 7-day gift streak", "a8": "Star Collector — earn 15 stars", "r0": "Haunted Library", "r1": "Pirate Cabin", "r2": "Mad Scientist Lab", "r3": "Pharaoh's Tomb", "r4": "Space Station", "r5": "Detective Office", "r0i": "The library door slammed shut behind you. Search the shelves, light the dark corner and crack the safe!", "r1i": "Locked in the captain's cabin! Follow the treasure map, pry the barrel and open the chest.", "r2i": "The lab door sealed itself. Power the machine, brew the potion and escape before the experiment wakes!", "r3i": "The stone door sealed the tomb. Honor the scarab, wake the sun disc and claim the golden key.", "r4i": "The airlock is jammed. Fix the console, power the robot arm and grab the keycard.", "r5i": "Someone locked you in the office. Read the board, open the files and crack the safe.", "it_silverkey": "Silver Key", "it_brasskey": "Brass Key", "it_goldenkey": "Golden Key", "it_matches": "Matches", "it_candle": "Candle", "it_litcandle": "Lit Candle", "it_crowbar": "Crowbar", "it_oilcan": "Oil Can", "it_battery": "Battery", "it_potion": "Green Potion", "it_fuse": "Fuse", "it_scarab": "Scarab Amulet", "it_gem": "Crystal Gem", "it_screwdriver": "Screwdriver", "it_chip": "Microchip", "it_keycard": "Keycard", "it_magnifier": "Magnifying Glass", "lib_shelf": "Behind the dusty books you find a Silver Key!", "lib_globe": "The silver key opens the globe cabinet — Matches inside!", "lib_globe_fail": "A locked globe cabinet. It needs a small silver key.", "lib_desk": "You take the Candle from the desk.", "lib_corner": "Candlelight reveals numbers carved in the wall: {c1}", "lib_corner_fail": "Too dark to see anything in this corner. You need light.", "lib_safe": "The safe swings open — the Golden Key!", "lib_clock": "The grandfather clock stopped at midnight. Tick… tock… nothing.", "lib_fire": "Warm flames dance in the fireplace. Cozy, but no key here.", "pir_map": "The map shows an X over a barrel in the corner.", "pir_hammock": "Under the hammock you find a Crowbar!", "pir_barrel": "You pry the barrel open: an Oil Can and a note — 'the captain's year: {c1}'.", "pir_barrel_fail": "The barrel lid is nailed shut. You need a tool to pry it.", "pir_chest": "The oiled lock clicks and the code works — the Golden Key inside!", "pir_chest_fail": "The chest lock is rusty and coded. Oil it first, then enter the code.", "pir_wheel": "The ship wheel spins freely. Land ahoy… not yet.", "pir_port": "Waves and seagulls outside the porthole.", "lab_bench": "You take a Battery from the bench.", "lab_machine": "The machine hums to life! Its dials show: {c1}", "lab_machine_fail": "A strange machine with an empty battery slot.", "lab_cabinet": "Inside the cabinet: a bubbling Green Potion!", "lab_plant": "The potion makes the plant grow wild — a Silver Key hangs in its leaves!", "lab_plant_fail": "A sleepy little plant. It looks thirsty for something… magical.", "lab_locker": "The silver key opens the locker — a Fuse!", "lab_locker_fail": "A locked locker with a silver keyhole.", "lab_door_use": "You slot the Fuse into the door panel — power restored, door open!", "lab_jars": "Jars of glowing goo. Better not touch those.", "tom_statue": "The Anubis statue holds a Scarab Amulet. You take it carefully.", "tom_sarco": "The scarab fits the slot! The sarcophagus opens — a Crystal Gem inside!", "tom_sarco_fail": "The sarcophagus has a scarab-shaped slot.", "tom_wall": "Hieroglyphs whisper a number: {c1}", "tom_chest": "The stone chest opens — the Golden Key!", "tom_jars": "Clay jars full of ancient grain. No key.", "tom_gold": "Piles of gold coins! Tempting… but the door matters more.", "spa_locker": "You take a Screwdriver from the tool wall.", "spa_panel": "You unscrew the panel and pull out a Microchip!", "spa_panel_fail": "A screwed-shut wall panel.", "spa_console": "The chip clicks in. The screen flashes a code: {c1}", "spa_console_fail": "The console screen is dead. A chip slot is empty.", "spa_cabinet": "The code opens the cabinet — a Battery!", "spa_robot": "The robot arm powers up and lifts the crate — a Keycard beneath!", "spa_robot_fail": "A robot arm, powered down. Its battery slot is empty.", "spa_window": "Earth glows below. Beautiful… and far away.", "det_board": "Photos and red string… one photo is dated {c1}.", "det_files": "The code opens the filing cabinet — a Brass Key!", "det_desk": "The brass key unlocks the desk drawer — a Magnifying Glass!", "det_desk_fail": "A locked desk drawer with a brass keyhole.", "det_photo": "Under the magnifier, tiny digits appear on the photo: {c1}", "det_photo_fail": "A blurry photo. You need something to magnify it.", "det_safe": "The safe opens — the Golden Key!", "det_phone": "The rotary phone is dead. No dial tone.", "det_hat": "A detective hat on the stand. Stylish, but not a key.", "tom_disc": "The gem slots into the sun disc — a beam of light points at the stone chest!", "tom_disc_fail": "A sun disc above the door with an empty gem socket.", "tom_chest_fail": "The stone chest is sealed in shadow. It needs light… and a code."};</script>
+<script>
+"use strict";
+const MEDIA="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/escape-room-mysteries/";
+const AUDIO="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/audio/escape-room-mysteries/";
+const $=id=>document.getElementById(id);
+const fmt=(s,o)=>s.replace(/\{(\w+)\}/g,(m,k)=>o[k]!==undefined?o[k]:m);
+const todayStr=()=>{const d=new Date();return d.getFullYear()+"-"+(d.getMonth()+1)+"-"+d.getDate();};
+function seedRand(str){let h=2166136261;for(let i=0;i<str.length;i++){h^=str.charCodeAt(i);h=Math.imul(h,16777619);}return()=>{h=Math.imul(h^h>>>15,2246822507);h=Math.imul(h^h>>>13,3266489909);return((h^=h>>>16)>>>0)/4294967296;};}
+
+/* ---------- room data ----------
+ act: examine|take|use|code|door ; use: item needed (auto-used if held, consumed if eat)
+ code: reqFlag must be set before keypad; give: item granted; flag: set on success */
+const ROOMS=[
+{img:"room-library.webp",code:"4729",steps:["shelf","globe","desk","combine","corner","safe","door"],hs:[
+ {id:"shelf",x:2,y:38,w:20,h:17,act:"examine",give:"silverkey",txt:"lib_shelf"},
+ {id:"globe",x:11,y:86,w:21,h:14,act:"use",item:"silverkey",eat:1,give:"matches",txt:"lib_globe",fail:"lib_globe_fail"},
+ {id:"desk",x:27,y:78,w:17,h:14,act:"take",give:"candle",txt:"lib_desk"},
+ {id:"corner",x:52,y:66,w:17,h:17,act:"use",item:"litcandle",txt:"lib_corner",fail:"lib_corner_fail"},
+ {id:"safe",x:46,y:88,w:20,h:12,act:"code",reqFlag:"corner",give:"goldenkey",txt:"lib_safe",fail:"lib_corner_fail"},
+ {id:"clock",x:19,y:6,w:19,h:18,act:"examine",decoy:1,txt:"lib_clock"},
+ {id:"fire",x:1,y:80,w:19,h:15,act:"examine",decoy:1,txt:"lib_fire"},
+ {id:"door",x:69,y:42,w:30,h:50,act:"door",item:"goldenkey"}]},
+{img:"room-pirate.webp",code:"1835",steps:["hammock","barrel","chest","door"],hs:[
+ {id:"map",x:27,y:60,w:30,h:17,act:"examine",decoy:1,txt:"pir_map"},
+ {id:"hammock",x:2,y:30,w:42,h:20,act:"examine",give:"crowbar",txt:"pir_hammock"},
+ {id:"barrel",x:0,y:58,w:17,h:18,act:"use",item:"crowbar",give:"oilcan",txt:"pir_barrel",fail:"pir_barrel_fail"},
+ {id:"chest",x:2,y:84,w:40,h:16,act:"code",reqItem:"oilcan",give:"goldenkey",txt:"pir_chest",fail:"pir_chest_fail"},
+ {id:"wheel",x:44,y:5,w:31,h:18,act:"examine",decoy:1,txt:"pir_wheel"},
+ {id:"port",x:74,y:2,w:26,h:17,act:"examine",decoy:1,txt:"pir_port"},
+ {id:"door",x:64,y:42,w:35,h:52,act:"door",item:"goldenkey"}]},
+{img:"room-lab.webp",code:"6250",steps:["bench","machine","cabinet","plant","locker","door"],hs:[
+ {id:"bench",x:72,y:86,w:26,h:14,act:"take",give:"battery",txt:"lab_bench"},
+ {id:"machine",x:4,y:7,w:36,h:22,act:"use",item:"battery",eat:1,txt:"lab_machine",fail:"lab_machine_fail"},
+ {id:"cabinet",x:37,y:32,w:20,h:14,act:"code",reqFlag:"machine",give:"potion",txt:"lab_cabinet",fail:"lab_machine_fail"},
+ {id:"plant",x:0,y:54,w:15,h:15,act:"use",item:"potion",eat:1,give:"silverkey",txt:"lab_plant",fail:"lab_plant_fail"},
+ {id:"locker",x:2,y:78,w:22,h:15,act:"use",item:"silverkey",eat:1,give:"fuse",txt:"lab_locker",fail:"lab_locker_fail"},
+ {id:"jars",x:0,y:42,w:32,h:11,act:"examine",decoy:1,txt:"lab_jars"},
+ {id:"door",x:55,y:3,w:43,h:36,act:"door",item:"fuse",txt:"lab_door_use"}]},
+{img:"room-tomb.webp",code:"3071",steps:["statue","sarco","disc","wall","chest","door"],hs:[
+ {id:"statue",x:8,y:32,w:26,h:20,act:"examine",give:"scarab",txt:"tom_statue"},
+ {id:"sarco",x:20,y:52,w:48,h:24,act:"use",item:"scarab",eat:1,give:"gem",txt:"tom_sarco",fail:"tom_sarco_fail"},
+ {id:"disc",x:36,y:0,w:42,h:13,act:"use",item:"gem",eat:1,txt:"tom_disc",fail:"tom_disc_fail"},
+ {id:"wall",x:19,y:6,w:17,h:20,act:"examine",txt:"tom_wall"},
+ {id:"chest",x:66,y:60,w:34,h:20,act:"code",reqFlag:"disc",give:"goldenkey",txt:"tom_chest",fail:"tom_chest_fail"},
+ {id:"jars",x:72,y:43,w:27,h:15,act:"examine",decoy:1,txt:"tom_jars"},
+ {id:"door",x:42,y:20,w:30,h:27,act:"door",item:"goldenkey"}]},
+{img:"room-space.webp",code:"8842",steps:["tools","panel","console","cabinet","robot","door"],hs:[
+ {id:"tools",x:8,y:70,w:20,h:15,act:"take",give:"screwdriver",txt:"spa_locker"},
+ {id:"panel",x:20,y:20,w:18,h:15,act:"use",item:"screwdriver",give:"chip",txt:"spa_panel",fail:"spa_panel_fail"},
+ {id:"console",x:0,y:5,w:20,h:24,act:"use",item:"chip",eat:1,txt:"spa_console",fail:"spa_console_fail"},
+ {id:"cabinet",x:24,y:86,w:20,h:14,act:"code",reqFlag:"console",give:"battery",txt:"spa_cabinet",fail:"spa_console_fail"},
+ {id:"robot",x:0,y:44,w:28,h:20,act:"use",item:"battery",eat:1,give:"keycard",txt:"spa_robot",fail:"spa_robot_fail"},
+ {id:"window",x:42,y:6,w:56,h:36,act:"examine",decoy:1,txt:"spa_window"},
+ {id:"door",x:45,y:58,w:42,h:42,act:"door",item:"keycard"}]},
+{img:"room-detective.webp",code:"1947",code2:"2212",steps:["board","files","desk","photo","safe","door"],hs:[
+ {id:"board",x:2,y:48,w:36,h:22,act:"examine",txt:"det_board"},
+ {id:"files",x:0,y:70,w:34,h:17,act:"code",reqFlag:"board",give:"brasskey",txt:"det_files",fail:"det_board"},
+ {id:"desk",x:44,y:86,w:24,h:14,act:"use",item:"brasskey",eat:1,give:"magnifier",txt:"det_desk",fail:"det_desk_fail"},
+ {id:"photo",x:50,y:80,w:26,h:13,act:"use",item:"magnifier",txt:"det_photo",fail:"det_photo_fail"},
+ {id:"safe",x:36,y:62,w:20,h:17,act:"code",codeId:"code2",reqFlag:"photo",give:"goldenkey",txt:"det_safe",fail:"det_photo_fail"},
+ {id:"phone",x:29,y:79,w:20,h:13,act:"examine",decoy:1,txt:"det_phone"},
+ {id:"hat",x:2,y:70,w:14,h:12,act:"examine",decoy:1,txt:"det_hat"},
+ {id:"door",x:57,y:50,w:28,h:32,act:"door",item:"goldenkey"}]},
+];
+const COMBINES={"candle+matches":"litcandle","matches+candle":"litcandle"};
+
+/* ---------- save ---------- */
+let S;
+try{S=JSON.parse(localStorage.getItem("escapeRoomSaveV1"))||null;}catch(e){S=null;}
+if(!S)S={coins:150,stars:[0,0,0,0,0,0],best:[0,0,0,0,0,0],achv:{},streak:0,lastGift:"",giftDays:{},
+ dailyDone:"",dailyCount:0,chestsClaimed:0,sound:true};
+const save=()=>{try{localStorage.setItem("escapeRoomSaveV1",JSON.stringify(S));}catch(e){}};
+const totalStars=()=>S.stars.reduce((a,b)=>a+b,0);
+const escapedCount=()=>S.stars.filter(s=>s>0).length;
+
+/* ---------- audio ---------- */
+const AU={};let musicEl=null;
+function sfx(n){if(!S.sound)return;try{if(!AU[n])AU[n]=new Audio(AUDIO+n+".mp3");AU[n].currentTime=0;AU[n].play().catch(()=>{});}catch(e){}}
+function music(on){if(on&&S.sound){if(!musicEl){musicEl=new Audio(AUDIO+"music.mp3");musicEl.loop=true;musicEl.volume=.5;}musicEl.play().catch(()=>{});}
+ else if(musicEl)musicEl.pause();}
+
+/* ---------- state ---------- */
+let room=-1,isDaily=false,flags={},inv=[],sel=null,codes={},hintsUsed=0,t0=0,timerInt=null,playing=false;
+const roomCode=(r,id)=>codes[id||"code"]||r[id||"code"]||r.code;
+function msg(t){$("msg").textContent=t;}
+function subCodes(t){return t.replace("{c1}",codes.code).replace("{c2}",codes.code2||"");}
+function hud(){$("hudCoins").textContent=S.coins;$("hudStars").textContent=totalStars();
+ $("hudRoom").textContent=room>=0?T["r"+room]:T.rooms;
+ $("goalTxt").textContent=fmt(T.goal,{n:escapedCount()});
+ $("goalBar").style.width=(escapedCount()/6*100)+"%";
+ const chests=Math.floor(totalStars()/6)-S.chestsClaimed;
+ $("chestBadge").style.display=chests>0?"flex":"none";$("chestBadge").textContent=chests;
+ const gift=S.lastGift!==todayStr();
+ $("giftBadge").style.display=gift?"flex":"none";$("giftBadge").textContent="1";
+ $("soundBtn").textContent=S.sound?"🔊":"🔇";}
+function show(id){["menuOv","giftsOv","achvOv","winOv","codeOv"].forEach(o=>$(o).classList.toggle("hidden",o!==id));}
+
+/* ---------- menu ---------- */
+function buildMenu(){const g=$("roomGrid");g.innerHTML="";
+ ROOMS.forEach((r,i)=>{const locked=i>0&&S.stars[i-1]===0;
+  const b=document.createElement("button");b.className="room-card";
+  b.innerHTML=`<img src="${MEDIA}${r.img}" alt=""><span>${T["r"+i]}</span>
+   <em class="room-stars">${"★".repeat(S.stars[i])}${"☆".repeat(3-S.stars[i])}</em>
+   ${locked?`<em class="lock-badge">🔒</em>`:""}
+   ${S.best[i]?`<em class="best-badge">⏱ ${fmtTime(S.best[i])}</em>`:""}`;
+  b.onclick=()=>{if(locked){msg(T.lockedRoom);sfx("error");return;}startRoom(i,false);};
+  g.appendChild(b);});
+ const rnd=seedRand(todayStr());const di=Math.floor(rnd()*6);
+ $("dailyBtn").innerHTML=`<img src="${MEDIA}icon-calendar.png" alt=""><span class="grow"><b>${T.daily}: ${T["r"+di]}</b><small>${S.dailyDone===todayStr()?T.dailyAgain:T.play}</small></span>`;
+ $("dailyBtn").onclick=()=>startRoom(di,true);
+ hud();}
+function fmtTime(s){return Math.floor(s/60)+":"+String(s%60).padStart(2,"0");}
+
+/* ---------- gameplay ---------- */
+function startRoom(i,daily){room=i;isDaily=daily;flags={};inv=[];sel=null;hintsUsed=0;playing=true;
+ const r=ROOMS[i];
+ if(daily){const rnd=seedRand(todayStr()+"room"+i);
+  const mk=()=>String(1000+Math.floor(rnd()*9000));
+  codes={code:mk(),code2:mk()};}
+ else codes={code:r.code,code2:r.code2||""};
+ $("sceneImg").src=MEDIA+r.img;
+ const hs=$("hotspots");hs.innerHTML="";
+ r.hs.forEach(h=>{const b=document.createElement("button");b.className="hotspot";b.id="hs-"+h.id;
+  b.style.left=h.x+"%";b.style.top=h.y+"%";b.style.width=h.w+"%";b.style.height=h.h+"%";
+  b.setAttribute("aria-label",h.id);b.onclick=()=>tapHotspot(h);hs.appendChild(b);});
+ renderInv();show(null);msg(T["r"+i+"i"]);hud();
+ t0=Date.now();clearInterval(timerInt);
+ timerInt=setInterval(()=>{if(playing)$("hudTime").textContent=fmtTime(Math.floor((Date.now()-t0)/1000));},500);
+ $("hudTime").textContent="0:00";sfx("click");music(true);
+ try{if(document.fullscreenEnabled&&!document.fullscreenElement)document.documentElement.requestFullscreen().catch(()=>{});}catch(e){}}
+function renderInv(){const bar=$("invBar");bar.innerHTML="";
+ if(!inv.length){bar.innerHTML=`<span class="inv-empty">🎒</span>`;return;}
+ inv.forEach(it=>{const b=document.createElement("button");b.className="inv-item"+(sel===it?" sel":"");
+  b.innerHTML=`<img src="${MEDIA}item-${it}.png" alt=""><small>${T["it_"+it]}</small>`;
+  b.onclick=()=>tapItem(it);bar.appendChild(b);});}
+function give(it){if(!inv.includes(it)){inv.push(it);renderInv();sfx("pickup");}}
+function tapItem(it){sfx("click");
+ if(sel&&sel!==it){const res=COMBINES[sel+"+"+it];
+  if(res){inv=inv.filter(x=>x!==sel&&x!==it);sel=null;give(res);
+   msg(fmt(T.combineOk,{x:T["it_"+res]}));sfx("unlock");renderInv();return;}
+  msg(T.combineNo);sel=it;renderInv();return;}
+ sel=(sel===it?null:it);renderInv();
+ if(sel)msg(T["it_"+it]+" — "+T.selectFirst);}
+function tapHotspot(h){if(!playing)return;const r=ROOMS[room];
+ if(flags[h.id]&&!h.decoy){msg(T.nothing);return;}
+ if(h.act==="door"){
+  if(inv.includes(h.item)){if(h.txt)msg(T[h.txt]);winRoom();}
+  else{msg(T.doorLocked);sfx("error");shake(h.id);}return;}
+ if(h.act==="code"){
+  if(h.reqFlag&&!flags[h.reqFlag]){msg(subCodes(T[h.fail]));sfx("error");return;}
+  if(h.reqItem&&!inv.includes(h.reqItem)){msg(subCodes(T[h.fail]));sfx("error");return;}
+  openKeypad(h);return;}
+ if(h.act==="use"){
+  if(!inv.includes(h.item)){msg(subCodes(T[h.fail]));sfx("error");shake(h.id);return;}
+  flags[h.id]=1;if(h.eat)inv=inv.filter(x=>x!==h.item);
+  msg(subCodes(T[h.txt]));sfx("unlock");
+  if(h.give)give(h.give);renderInv();sparkle(h);return;}
+ /* examine / take */
+ msg(subCodes(T[h.txt]));sfx("click");
+ if(!h.decoy){flags[h.id]=1;if(h.give)give(h.give);sparkle(h);}}
+function shake(id){const el=$("hs-"+id);if(!el)return;el.classList.remove("shake");void el.offsetWidth;el.classList.add("shake");}
+function sparkle(h){const sc=$("sceneWrap");
+ for(let i=0;i<8;i++){const s=document.createElement("img");s.src=MEDIA+"icon-star.png";s.className="spark";
+  s.style.left=(h.x+h.w/2)+"%";s.style.top=(h.y+h.h/2)+"%";
+  s.style.setProperty("--dx",(Math.random()*90-45)+"px");s.style.setProperty("--dy",(Math.random()*-70-10)+"px");
+  sc.appendChild(s);setTimeout(()=>s.remove(),900);}}
+/* keypad */
+let padTarget=null,padVal="";
+function openKeypad(h){padTarget=h;padVal="";$("codeTitle").textContent=T.codeTitle;padDraw();show("codeOv");sfx("click");}
+function padDraw(){$("codeDots").textContent="●".repeat(padVal.length)+"○".repeat(4-padVal.length);}
+function padKey(k){sfx("click");
+ if(k==="C")padVal="";else if(k==="⌫")padVal=padVal.slice(0,-1);
+ else if(padVal.length<4)padVal+=k;
+ padDraw();
+ if(padVal.length===4){const want=roomCode(ROOMS[room],padTarget.codeId);
+  if(padVal===want){const h=padTarget;flags[h.id]=1;show(null);msg(subCodes(T[h.txt]));sfx("unlock");
+   if(h.give)give(h.give);sparkle(h);}
+  else{msg(T.codeWrong);sfx("error");padVal="";setTimeout(padDraw,350);}}}
+/* hint */
+function useHint(){if(!playing)return;
+ if(S.coins<30){msg(fmt(T.needCoins,{n:30}));sfx("error");return;}
+ const r=ROOMS[room];let target=null;
+ for(const st of r.steps){
+  if(st==="combine"){if(!inv.includes("litcandle")&&!flags.corner){target="desk";break;}continue;}
+  if(!flags[st]&&st!=="door"){target=st;break;}
+  if(st==="door"&&!flags.door){target="door";break;}}
+ if(!target)return;
+ S.coins-=30;hintsUsed++;save();hud();sfx("pickup");
+ msg(fmt(T.hintNext,{x:T["r"+room]}));
+ const el=$("hs-"+target);if(el){el.classList.remove("hint-pulse");void el.offsetWidth;el.classList.add("hint-pulse");
+  setTimeout(()=>el.classList.remove("hint-pulse"),2600);}}
+/* win */
+function winRoom(){playing=false;clearInterval(timerInt);sfx("door");setTimeout(()=>sfx("win"),350);
+ const secs=Math.floor((Date.now()-t0)/1000);
+ const stars=(secs<180&&hintsUsed<=1)?3:(secs<360&&hintsUsed<=3)?2:1;
+ const coins=60+stars*20+(isDaily&&S.dailyDone!==todayStr()?100:0);
+ S.coins+=coins;
+ if(!isDaily){if(stars>S.stars[room])S.stars[room]=stars;
+  if(!S.best[room]||secs<S.best[room])S.best[room]=secs;}
+ if(isDaily&&S.dailyDone!==todayStr()){S.dailyDone=todayStr();S.dailyCount++;}
+ checkAchv(secs);save();hud();confetti();
+ $("winStars").textContent="★".repeat(stars)+"☆".repeat(3-stars);
+ $("winText").textContent=fmt(T.winText,{t:fmtTime(secs),h:hintsUsed,c:coins});
+ $("nextBtn").style.display=(!isDaily&&room<5)?"":"none";
+ show("winOv");}
+function confetti(){const st=$("stage");
+ for(let i=0;i<36;i++){const c=document.createElement("img");
+  c.src=MEDIA+(i%3?"icon-star.png":"icon-coin.png");c.className="confetti";
+  c.style.left=Math.random()*96+"%";c.style.width=(16+Math.random()*18)+"px";
+  c.style.animationDuration=(1.6+Math.random()*1.6)+"s";c.style.animationDelay=(Math.random()*.5)+"s";
+  st.appendChild(c);setTimeout(()=>c.remove(),3800);}}
+function checkAchv(secs){const un=(id,cond)=>{if(cond&&!S.achv[id])S.achv[id]=1;};
+ un("a1",escapedCount()>=1||isDaily);un("a2",escapedCount()>=3);un("a3",escapedCount()>=6);
+ un("a4",hintsUsed===0);un("a5",secs<120);un("a6",S.dailyCount>=1);
+ un("a7",S.streak>=7);un("a8",totalStars()>=15);}
+
+/* ---------- gifts / chests / achievements ---------- */
+function buildGifts(){const today=todayStr();const can=S.lastGift!==today;
+ const reward=50+((S.streak)%7)*10;
+ $("giftInfo").textContent=fmt(T.streakDays,{n:S.streak})+(can?"":" — "+T.comeTomorrow);
+ $("claimBtn").disabled=!can;$("claimBtn").textContent=T.claim+" 🪙"+reward;
+ const cal=$("giftCal");cal.innerHTML="";
+ for(let i=6;i>=0;i--){const d=new Date();d.setDate(d.getDate()-i);
+  const key=d.getFullYear()+"-"+(d.getMonth()+1)+"-"+d.getDate();
+  const div=document.createElement("div");div.textContent=d.getDate();
+  if(S.giftDays[key])div.className="done";if(i===0)div.className+=" today";cal.appendChild(div);}
+ const chests=Math.floor(totalStars()/6)-S.chestsClaimed;
+ $("chestInfo").textContent=chests>0?fmt(T.chestReady,{n:chests}):T.chestHint;
+ $("chestBtn").disabled=chests<=0;}
+function claimGift(){const today=todayStr();if(S.lastGift===today)return;
+ const y=new Date();y.setDate(y.getDate()-1);
+ const yk=y.getFullYear()+"-"+(y.getMonth()+1)+"-"+y.getDate();
+ S.streak=(S.lastGift===yk)?S.streak+1:1;
+ S.coins+=50+((S.streak-1)%7)*10;S.lastGift=today;S.giftDays[today]=1;
+ if(S.streak>=7)S.achv.a7=1;save();hud();buildGifts();sfx("win");confetti();}
+function openChest(){const chests=Math.floor(totalStars()/6)-S.chestsClaimed;
+ if(chests<=0)return;S.chestsClaimed++;S.coins+=150;save();hud();buildGifts();sfx("win");confetti();}
+function buildAchv(){const list=$("achvList");list.innerHTML="";
+ for(let i=1;i<=8;i++){const got=!!S.achv["a"+i];
+  const d=document.createElement("div");d.className="row-item";
+  d.innerHTML=`<img src="${MEDIA}icon-trophy.png" alt="" style="${got?"":"filter:grayscale(1);opacity:.45"}">
+   <span class="grow"><b>${T["a"+i]}</b><small>${got?T.unlocked:T.lockedAchv}</small></span>`;
+  list.appendChild(d);}}
+
+/* ---------- wire up ---------- */
+function init(){
+ document.querySelectorAll("[data-t]").forEach(el=>{el.textContent=T[el.dataset.t]||el.dataset.t;});
+ buildMenu();msg(T.how);hud();
+ let splashGone=false;
+ const hideSplash=()=>{if(splashGone)return;splashGone=true;$("splash").style.display="none";music(true);};
+ $("splash").onclick=hideSplash;setTimeout(hideSplash,1900);
+ $("menuBtn").onclick=()=>{playing=false;clearInterval(timerInt);buildMenu();show("menuOv");msg(T.how);hud();sfx("click");};
+ $("playBtn").onclick=()=>{show(null);sfx("click");music(true);
+  try{if(document.fullscreenEnabled&&!document.fullscreenElement)document.documentElement.requestFullscreen().catch(()=>{});}catch(e){}};
+ $("giftsBtn").onclick=()=>{buildGifts();show("giftsOv");sfx("click");};
+ $("achvBtn").onclick=()=>{buildAchv();show("achvOv");sfx("click");};
+ $("claimBtn").onclick=claimGift;$("chestBtn").onclick=openChest;
+ $("hintBtn").onclick=useHint;
+ $("soundBtn").onclick=()=>{S.sound=!S.sound;save();hud();music(S.sound);};
+ $("nextBtn").onclick=()=>startRoom(Math.min(5,room+1),false);
+ $("replayBtn").onclick=()=>startRoom(room,isDaily);
+ $("winMenuBtn").onclick=()=>{buildMenu();show("menuOv");msg(T.how);};
+ document.querySelectorAll(".close-ov").forEach(b=>b.onclick=()=>{show(playing?null:"menuOv");sfx("click");});
+ document.querySelectorAll(".pad-key").forEach(b=>b.onclick=()=>padKey(b.dataset.k));
+ $("backBtn").addEventListener("click",()=>{if(document.fullscreenElement)document.exitFullscreen().catch(()=>{});});
+ ROOMS.forEach(r=>{const im=new Image();im.src=MEDIA+r.img;});
+}
+document.addEventListener("DOMContentLoaded",init);
+
+</script>
+<script src="../../assets/js/portal.js?v=3"></script>
+</body>
+</html>

@@ -563,6 +563,24 @@
     "es": "Toca para colorear 12 páginas adorables — princesa, unicornio y sirena — con pinturas degradadas y con purpurina.",
     "pt": "Toque para colorir 12 páginas adoráveis — princesa, unicórnio e sereia — com tintas em degradê e glitter."
    }
+  },
+  "escape-room-mysteries": {
+   "tags": {
+    "es": [
+     "Escape Room",
+     "Point & Click",
+     "6 salas"
+    ],
+    "pt": [
+     "Escape Room",
+     "Point & Click",
+     "6 salas"
+    ]
+   },
+   "desc": {
+    "es": "Busca en 6 salas cerradas, combina objetos, descifra códigos y escapa.",
+    "pt": "Procure em 6 salas trancadas, combine itens, decifre códigos e escape."
+   }
   }
  },
  "lang_names": {

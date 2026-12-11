@@ -211,13 +211,18 @@ GAMES = [
      {"en": "Tap to color 12 cute pages — princess, unicorn, mermaid and mandala — with gradient and glitter paints.",
       "ar": "انقر لتلوين 12 صفحة لطيفة — أميرة ووحيد قرن وحورية بحر وماندالا — بألوان متدرجة ولامعة.",
       "fr": "Touchez pour colorier 12 pages adorables — princesse, licorne, sirène et mandala — en dégradés et paillettes."}),
+    ("escape-room-mysteries", "Escape Room Mysteries", ["puzzle", "hidden-object"], 5, True,
+     {"en": ["Escape Room", "Point & Click", "6 rooms"], "ar": ["غرف الهروب", "انقر وابحث", "6 غرف"], "fr": ["Escape Room", "Point & Click", "6 pièces"]},
+     {"en": "Search 6 locked rooms, combine items, crack code locks and escape!",
+      "ar": "ابحث في 6 غرف مقفلة وادمج العناصر وفك أقفال الرموز واهرب!",
+      "fr": "Fouillez 6 pièces verrouillées, combinez les objets, décodez les cadenas et sortez !"}),
 ]
 GAME = {g[0]: g for g in GAMES}
 SELECTION = ["jewel-quest", "subway-sprint", "bubble-pop-kingdom", "capybara-tycoon",
              "snake-arena", "knife-master", "fruit-merge", "mahjong-garden"]
 MOST_PLAYED = ["jewel-quest", "subway-sprint", "bubble-pop-kingdom", "mahjong-garden",
                "solitaire-royal", "snake-arena", "knife-master", "capybara-tycoon"]
-NEWEST = ["coloring-book-studio", "penalty-kings", "monkey-mart-tycoon", "arrow-escape", "territory-io-arena", "hill-climb-nova", "burger-empire", "monster-survivors", "tower-defense-kingdom", "hidden-treasure", "fashion-studio", "parking-master", "basketball-duel", "word-quest", "capybara-tycoon", "screw-sort-master", "snake-arena",
+NEWEST = ["escape-room-mysteries", "coloring-book-studio", "penalty-kings", "monkey-mart-tycoon", "arrow-escape", "territory-io-arena", "hill-climb-nova", "burger-empire", "monster-survivors", "tower-defense-kingdom", "hidden-treasure", "fashion-studio", "parking-master", "basketball-duel", "word-quest", "capybara-tycoon", "screw-sort-master", "snake-arena",
           "knife-master", "traffic-racer", "fruit-merge", "block-nova"]
 
 # slug -> tint, icon svg path, names, short desc, long desc per lang
