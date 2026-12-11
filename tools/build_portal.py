@@ -561,12 +561,12 @@ def chrome(lang, from_dir, equiv):
         '<a class="drawer-link" href="%s">%s<span>%s</span><span class="count">%d</span></a>'
         % (rel(from_dir, cat_dir(lang, c)), icon(c, CATS[c][0]),
            esc(CATS[c][2][lang]), len(cat_games(c)))
-        for c in CAT_ORDER)
+        for c in sorted(CAT_ORDER, key=lambda c: -len(CATS[c][2][lang])))
     legal = "".join('<a class="drawer-link plain" href="%s">%s</a>'
-                    % (rel(from_dir, legal_path(lang, p)), esc(ui[p])) for p in LEGAL_PAGES)
+                    % (rel(from_dir, legal_path(lang, p)), esc(ui[p])) for p in sorted(LEGAL_PAGES, key=lambda p: -len(ui[p])))
     langs = "".join('<a class="drawer-link plain%s" href="%s" hreflang="%s">%s<span>%s</span></a>'
                     % (" active" if l == lang else "", rel(from_dir, equiv[l]), l,
-                       FLAGS[l], LANG_NAMES[lang][l]) for l in LANGS)
+                       FLAGS[l], LANG_NAMES[lang][l]) for l in sorted(LANGS, key=lambda l: -len(LANG_NAMES[lang][l])))
     return f"""<header class="site-header">
   <div class="header-in">
     <button class="icon-btn" id="menuBtn" type="button" aria-label="{esc(ui['menu'])}" aria-expanded="false" aria-controls="drawer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z" fill="currentColor"/></svg></button>
@@ -595,11 +595,11 @@ def chrome(lang, from_dir, equiv):
     <a class="drawer-link" href="{home}#most-played">{section_icon('most_played')}<span>{esc(ui['most_played'])}</span></a>
     <a class="drawer-link" href="{home}#all-games">{section_icon('all_games')}<span>{esc(ui['all_games'])}</span><span class="count">{len(GAMES)}</span></a>
     <a class="drawer-link" href="{rel(from_dir, articles_dir(lang))}">{section_icon('articles')}<span>{esc(ui['articles'])}</span><span class="count">{len(ARTICLES)}</span></a>
-    <h4>{esc(ui['categories'])}</h4>
+    <div class="drawer-head-row"><span class="orn" aria-hidden="true"></span><h4>{esc(ui['categories'])}</h4><span class="orn" aria-hidden="true"></span></div>
     {drawer_cats}
-    <h4>{esc(ui['legal'])}</h4>
+    <div class="drawer-head-row"><span class="orn" aria-hidden="true"></span><h4>{esc(ui['legal'])}</h4><span class="orn" aria-hidden="true"></span></div>
     {legal}
-    <h4>{esc(ui['languages'])}</h4>
+    <div class="drawer-head-row"><span class="orn" aria-hidden="true"></span><h4>{esc(ui['languages'])}</h4><span class="orn" aria-hidden="true"></span></div>
     {langs}
   </nav>
   <p class="drawer-foot">{esc(ui['rights'])}</p>
@@ -838,7 +838,7 @@ def build_category(lang, cat):
 <link rel="icon" href="{rel(from_dir, 'assets/images/ui/favicon.png')}">
 <link rel="apple-touch-icon" href="{rel(from_dir, 'assets/images/ui/apple-touch-icon.png')}">
 <script>(function(){{try{{if(localStorage.getItem('gpn-theme')==='light')document.documentElement.setAttribute('data-theme','light');}}catch(e){{}}}})();</script>
-<link rel="stylesheet" href="{rel(from_dir, 'assets/css/style.css')}?v=11">
+<link rel="stylesheet" href="{rel(from_dir, 'assets/css/style.css')}?v=12">
 <script type="application/ld+json">{ld}</script>
 <link rel="manifest" href="{rel(from_dir, 'manifest.json')}">
 <meta name="theme-color" content="#0b1026">
@@ -926,7 +926,7 @@ def refresh_hreflang(s, equiv):
         if 'hreflang="x-default"' not in s else s
 
 def version_css(s):
-    return re.sub(r'(assets/css/style.css)(\?v=\d+)?"', r'\1?v=11"', s)
+    return re.sub(r'(assets/css/style.css)(\?v=\d+)?"', r'\1?v=12"', s)
 
 
 def patch_game_page(lang, slug):
@@ -997,7 +997,7 @@ def article_head(lang, from_dir, equiv, title, desc, og_img, ld, og_type="websit
 <link rel="icon" href="{rel(from_dir, 'assets/images/ui/favicon.png')}">
 <link rel="apple-touch-icon" href="{rel(from_dir, 'assets/images/ui/apple-touch-icon.png')}">
 <script>(function(){{try{{if(localStorage.getItem('gpn-theme')==='light')document.documentElement.setAttribute('data-theme','light');}}catch(e){{}}}})();</script>
-<link rel="stylesheet" href="{rel(from_dir, 'assets/css/style.css')}?v=11">
+<link rel="stylesheet" href="{rel(from_dir, 'assets/css/style.css')}?v=12">
 <script type="application/ld+json">{ld}</script>
 <link rel="manifest" href="{rel(from_dir, 'manifest.json')}">
 <meta name="theme-color" content="#0b1026">
