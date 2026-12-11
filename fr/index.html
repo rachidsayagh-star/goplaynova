@@ -141,480 +141,122 @@
 <body>
 <header class="site-header">
   <div class="header-in">
-    <a class="brand" href="./"><img src="../assets/images/ui/logo.png" alt="Logo GoPlayNova" width="34" height="34"><span class="logo">GoPlayNova</span></a>
-    <nav class="cat-nav" aria-label="Catégories de jeux"><a href="#most-played">Les plus joués</a><a href="#all-games">Tous les jeux</a><a href="#puzzle">Puzzle</a><a href="#match-3">Match-3</a><a href="#mahjong">Mahjong</a><a href="#cards">Cartes</a><a href="#racing">Course</a><a href="#arcade">Arcade</a><a href="#girls">Filles</a><a href="#sports">Sports</a></nav>
+    <button class="icon-btn" id="menuBtn" type="button" aria-label="Menu" aria-expanded="false" aria-controls="drawer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z" fill="currentColor"/></svg></button>
+    <a class="brand" href="./"><img src="../assets/images/ui/logo.png" alt="GoPlayNova logo" width="34" height="34"><span class="logo">GoPlayNova</span></a>
     <div class="header-actions">
+      <button class="icon-btn" id="searchBtn" type="button" aria-label="Rechercher des jeux" aria-expanded="false" aria-controls="searchBar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 2a8 8 0 1 0 4.9 14.3l5 5 1.4-1.4-5-5A8 8 0 0 0 10 2zm0 2a6 6 0 1 1 0 12 6 6 0 0 1 0-12z" fill="currentColor"/></svg></button>
       <button class="icon-btn" id="themeBtn" type="button" aria-label="Light mode" title="Light mode">☀️</button>
       <button class="icon-btn" id="langCycle" type="button" data-next="../" aria-label="Switch language">🌐 FR</button>
     </div>
   </div>
-</header>
-
-<main class="wrap">
-  <section class="hero">
-    <div class="hero-in">
-      <div class="hero-text">
-        <span class="hero-kicker">100 % gratuit · Sans téléchargement · Sans inscription</span>
-        <h1>Jeux Gratuits en Ligne — Jouez Sans Téléchargement</h1>
-        <p>Bienvenue sur GoPlayNova — votre destination pour les jeux gratuits par navigateur. Chaque jeu démarre instantanément dans votre navigateur, sur mobile, tablette et ordinateur, et de nouveaux jeux sont ajoutés régulièrement.</p>
-        <div class="hero-badges">
-          <span class="badge">★ Jeu à la une</span>
-          <span class="badge">Match-3</span>
-          <span class="badge">100 niveaux</span>
-        </div>
-        <h2 style="margin:0;font-size:22px">Jewel Quest — le temple des gemmes</h2>
-        <a class="play-btn" href="games/jewel-quest/">▶ Jouer à Jewel Quest</a>
-      </div>
-      <a class="hero-media" href="games/jewel-quest/"><img src="../assets/images/jewel-quest/thumbnail.webp" alt="Jewel Quest — jeu de match-3 gratuit en ligne, gemmes éclatantes devant une porte de temple dorée" width="1280" height="720"></a>
+  <div class="search-bar" id="searchBar" hidden>
+    <div class="search-in">
+      <input type="search" id="searchInput" placeholder="Rechercher un jeu…" aria-label="Rechercher des jeux" autocomplete="off">
+      <div class="search-results" id="searchResults" role="listbox" aria-label="Résultats"></div>
     </div>
-  </section>
-
-  <div class="value-strip" aria-label="Pourquoi jouer sur GoPlayNova">
-    <span><b>⚡ Jeu instantané</b> — sans attente</span>
-    <span><b>✓ Jeux 100 % gratuits</b></span>
-    <span><b>✓ Sans téléchargement</b>, sans inscription</span>
-    <span><b>✓ Sans pop-ups</b></span>
-    <span><b>📱 Mobile, tablette et ordinateur</b></span>
   </div>
-
+</header>
+<div class="scrim" id="scrim" hidden></div>
+<aside class="drawer" id="drawer" aria-label="Menu">
+  <div class="drawer-head">
+    <a class="brand" href="./"><img src="../assets/images/ui/logo.png" alt="" width="32" height="32"><span class="logo">GoPlayNova</span></a>
+    <button class="icon-btn" id="drawerClose" type="button" aria-label="Fermer">✕</button>
+  </div>
+  <nav class="drawer-nav">
+    <a class="drawer-link" href="./#new-games"><span class="cat-ico" style="--ico:#ffd94d"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.4 7.2L22 12l-7.6 2.8L12 22l-2.4-7.2L2 12l7.6-2.8L12 2z" fill="currentColor"/></svg></span><span>Nouveaux jeux</span></a>
+    <a class="drawer-link" href="./#most-played"><span class="cat-ico" style="--ico:#fb7185"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h14v2h3v4a5 5 0 0 1-5 5h-.4A6 6 0 0 1 13 17.9V20h4v2H7v-2h4v-2.1A6 6 0 0 1 7.4 14H7a5 5 0 0 1-5-5V5h3V3zm0 4H4v2a3 3 0 0 0 3 3V7zm14 0v5a3 3 0 0 0 3-3V7h-3z" fill="currentColor"/></svg></span><span>Les plus joués</span></a>
+    <a class="drawer-link" href="./#all-games"><span class="cat-ico" style="--ico:#22d3ee"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h7v7H4zm9 0h7v7h-7zM4 13h7v7H4zm9 0h7v7h-7z" fill="currentColor"/></svg></span><span>Tous les jeux</span><span class="count">14</span></a>
+    <h4>Catégories</h4>
+    <a class="drawer-link" href="categories/puzzle/"><span class="cat-ico" style="--ico:#8b5cf6"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 3a2 2 0 0 1 4 0v2h5a2 2 0 0 1 2 2v5h-2a2 2 0 1 0 0 4h2v5a2 2 0 0 1-2 2h-5v-2a2 2 0 1 0-4 0v2H4a2 2 0 0 1-2-2v-5h2a2 2 0 1 0 0-4H2V7a2 2 0 0 1 2-2h5V3z" fill="currentColor"/></svg></span><span>Puzzle</span><span class="count">9</span></a><a class="drawer-link" href="categories/arcade/"><span class="cat-ico" style="--ico:#22d3ee"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 11a5 5 0 0 1 10 0v3h3a2 2 0 0 1 2 2v3a3 3 0 0 1-3 3H5a3 3 0 0 1-3-3v-3a2 2 0 0 1 2-2h3v-3zm5-9a3 3 0 0 1 3 3v6h-6V5a3 3 0 0 1 3-3z" fill="currentColor"/></svg></span><span>Arcade</span><span class="count">5</span></a><a class="drawer-link" href="categories/match-3/"><span class="cat-ico" style="--ico:#ec4899"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l7 6-7 14L5 8l7-6zm0 3.2L8.6 8h6.8L12 5.2zM7 10l5 8.4L17 10H7z" fill="currentColor"/></svg></span><span>Match-3</span><span class="count">1</span></a><a class="drawer-link" href="categories/mahjong/"><span class="cat-ico" style="--ico:#34d399"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h14a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2zm7 4l4 5-4 5-4-5 4-5z" fill="currentColor"/></svg></span><span>Mahjong</span><span class="count">1</span></a><a class="drawer-link" href="categories/cards/"><span class="cat-ico" style="--ico:#f59e0b"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2zm6 4l2.2 4.4L19 12l-4.8.6L12 17l-2.2-4.4L5 12l4.8-.6L12 7z" fill="currentColor"/></svg></span><span>Cartes</span><span class="count">1</span></a><a class="drawer-link" href="categories/racing/"><span class="cat-ico" style="--ico:#fb7185"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 21V4a1 1 0 0 1 1-1h11l-2.5 4L17 11H7v10H5z" fill="currentColor"/></svg></span><span>Course</span><span class="count">1</span></a>
+    <h4>Légal</h4>
+    <a class="drawer-link plain" href="privacy.html">Politique de confidentialité</a><a class="drawer-link plain" href="terms.html">Conditions d&#x27;utilisation</a><a class="drawer-link plain" href="about.html">À propos</a><a class="drawer-link plain" href="contact.html">Contact</a><a class="drawer-link plain" href="cookies.html">Politique relative aux cookies</a>
+    <h4>Langues</h4>
+    <a class="drawer-link plain" href="../">English</a><a class="drawer-link plain" href="../ar/">العربية</a><a class="drawer-link plain active" href="./">Français</a>
+  </nav>
+  <p class="drawer-foot">© 2026 GoPlayNova. Tous droits réservés.</p>
+</aside>
+<script type="application/json" id="gpn-search-index">[{"t": "Jewel Quest", "h": "games/jewel-quest/", "i": "../assets/images/jewel-quest/thumbnail.webp", "k": "jewel quest match-3 puzzle match-3 joyaux 100 niveaux jewel quest", "c": "Match-3"}, {"t": "Bubble Pop Kingdom", "h": "games/bubble-pop-kingdom/", "i": "../assets/images/bubble-pop-kingdom/thumbnail.webp", "k": "bubble pop kingdom puzzle arcade tir de bulles 120 niveaux bubble pop kingdom", "c": "Puzzle"}, {"t": "Mahjong Garden", "h": "games/mahjong-garden/", "i": "../assets/images/mahjong-garden/thumbnail.webp", "k": "mahjong garden mahjong puzzle mahjong connect tuiles 90 niveaux mahjong garden", "c": "Mahjong"}, {"t": "Solitaire Royal", "h": "games/solitaire-royal/", "i": "../assets/images/solitaire-royal/thumbnail.webp", "k": "solitaire royal cartes puzzle solitaire klondike défi quotidien solitaire royal", "c": "Cartes"}, {"t": "Santa Gift Rescue", "h": "games/santa-gift-rescue/", "i": "../assets/images/santa-gift-rescue/thumbnail.webp", "k": "santa gift rescue puzzle goupilles noël 60 niveaux santa gift rescue", "c": "Puzzle"}, {"t": "Fruit Sort", "h": "games/fruit-sort/", "i": "../assets/images/fruit-sort/thumbnail.webp", "k": "fruit sort puzzle tri tubes 100 niveaux fruit sort", "c": "Puzzle"}, {"t": "Block Nova", "h": "games/block-nova/", "i": "../assets/images/block-nova/thumbnail.webp", "k": "block nova puzzle blocs 10×10 sans fin block nova", "c": "Puzzle"}, {"t": "Fruit Merge", "h": "games/fruit-merge/", "i": "../assets/images/fruit-merge/thumbnail.webp", "k": "fruit merge puzzle fusion pastèque sans fin fruit merge", "c": "Puzzle"}, {"t": "Traffic Racer", "h": "games/traffic-racer/", "i": "../assets/images/traffic-racer/thumbnail.webp", "k": "traffic racer course course conduite nitro traffic racer", "c": "Course"}, {"t": "Knife Master", "h": "games/knife-master/", "i": "../assets/images/knife-master/thumbnail.webp", "k": "knife master arcade lancer de couteaux timing 75 étapes knife master", "c": "Arcade"}, {"t": "Subway Sprint", "h": "games/subway-sprint/", "i": "../assets/images/subway-sprint/thumbnail.webp", "k": "subway sprint arcade runner 3d trains subway sprint", "c": "Arcade"}, {"t": "Snake Arena", "h": "games/snake-arena/", "i": "../assets/images/snake-arena/thumbnail.webp", "k": "snake arena arcade serpent .io arène bots snake arena", "c": "Arcade"}, {"t": "Screw Sort Master", "h": "games/screw-sort-master/", "i": "../assets/images/screw-sort-master/thumbnail.webp", "k": "screw sort master puzzle tri de vis boulons 100 niveaux screw sort master", "c": "Puzzle"}, {"t": "Capybara Tycoon", "h": "games/capybara-tycoon/", "i": "../assets/images/capybara-tycoon/thumbnail.webp", "k": "capybara tycoon arcade idle clicker tycoon gains hors ligne capybara tycoon", "c": "Arcade"}]</script>
+<main class="wrap">
+  <section class="section selection">
+    <div class="section-head"><h2>Notre sélection</h2><span class="free-badge">100 % gratuit · Sans téléchargement · Sans inscription</span></div>
+    <div class="row-scroll"><div class="row-track"><article class="card" data-tags="match-3 joyaux 100 niveaux"><a class="thumb" href="games/jewel-quest/"><img src="../assets/images/jewel-quest/thumbnail.webp" alt="Jewel Quest — Échangez les gemmes et créez des bombes de couleur sur 100 niveaux." width="1280" height="720"></a><div class="card-body"><h3><a href="games/jewel-quest/">Jewel Quest</a></h3><span class="stars" aria-hidden="true">★★★★★</span><p>Échangez les gemmes et créez des bombes de couleur sur 100 niveaux.</p><span class="cat-tag">Match-3</span></div></article><article class="card" data-tags="runner 3d trains"><a class="thumb" href="games/subway-sprint/"><img src="../assets/images/subway-sprint/thumbnail.webp" alt="Subway Sprint — Esquivez les trains, sautez les barrières et ramassez les pièces en 3D." width="1280" height="720"><span class="ribbon">NOUVEAU</span></a><div class="card-body"><h3><a href="games/subway-sprint/">Subway Sprint</a></h3><span class="stars" aria-hidden="true">★★★★★</span><p>Esquivez les trains, sautez les barrières et ramassez les pièces en 3D.</p><span class="cat-tag">Arcade</span></div></article><article class="card" data-tags="tir de bulles 120 niveaux"><a class="thumb" href="games/bubble-pop-kingdom/"><img src="../assets/images/bubble-pop-kingdom/thumbnail.webp" alt="Bubble Pop Kingdom — Visez, tirez et éclatez les bulles assorties sur 120 niveaux colorés." width="1280" height="720"></a><div class="card-body"><h3><a href="games/bubble-pop-kingdom/">Bubble Pop Kingdom</a></h3><span class="stars" aria-hidden="true">★★★★★</span><p>Visez, tirez et éclatez les bulles assorties sur 120 niveaux colorés.</p><span class="cat-tag">Puzzle</span></div></article><article class="card" data-tags="idle clicker tycoon gains hors ligne"><a class="thumb" href="games/capybara-tycoon/"><img src="../assets/images/capybara-tycoon/thumbnail.webp" alt="Capybara Tycoon — Touchez le capybara, bâtissez sa ville et gagnez même hors ligne." width="1280" height="720"><span class="ribbon">NOUVEAU</span></a><div class="card-body"><h3><a href="games/capybara-tycoon/">Capybara Tycoon</a></h3><span class="stars" aria-hidden="true">★★★★★</span><p>Touchez le capybara, bâtissez sa ville et gagnez même hors ligne.</p><span class="cat-tag">Arcade</span></div></article><article class="card" data-tags="serpent .io arène bots"><a class="thumb" href="games/snake-arena/"><img src="../assets/images/snake-arena/thumbnail.webp" alt="Snake Arena — Mangez les orbes, devenez énorme et piégez les serpents rivaux." width="1280" height="720"><span class="ribbon">NOUVEAU</span></a><div class="card-body"><h3><a href="games/snake-arena/">Snake Arena</a></h3><span class="stars" aria-hidden="true">★★★★☆</span><p>Mangez les orbes, devenez énorme et piégez les serpents rivaux.</p><span class="cat-tag">Arcade</span></div></article><article class="card" data-tags="lancer de couteaux timing 75 étapes"><a class="thumb" href="games/knife-master/"><img src="../assets/images/knife-master/thumbnail.webp" alt="Knife Master — Lancez vos couteaux dans la bûche tournante — 75 étapes avec boss." width="1280" height="720"></a><div class="card-body"><h3><a href="games/knife-master/">Knife Master</a></h3><span class="stars" aria-hidden="true">★★★★☆</span><p>Lancez vos couteaux dans la bûche tournante — 75 étapes avec boss.</p><span class="cat-tag">Arcade</span></div></article><article class="card" data-tags="fusion pastèque sans fin"><a class="thumb" href="games/fruit-merge/"><img src="../assets/images/fruit-merge/thumbnail.webp" alt="Fruit Merge — Laissez tomber les fruits, fusionnez-les et créez la pastèque géante." width="1280" height="720"></a><div class="card-body"><h3><a href="games/fruit-merge/">Fruit Merge</a></h3><span class="stars" aria-hidden="true">★★★★★</span><p>Laissez tomber les fruits, fusionnez-les et créez la pastèque géante.</p><span class="cat-tag">Puzzle</span></div></article><article class="card" data-tags="mahjong connect tuiles 90 niveaux"><a class="thumb" href="games/mahjong-garden/"><img src="../assets/images/mahjong-garden/thumbnail.webp" alt="Mahjong Garden — Reliez les tuiles identiques en deux virages max sur 90 niveaux." width="1280" height="720"></a><div class="card-body"><h3><a href="games/mahjong-garden/">Mahjong Garden</a></h3><span class="stars" aria-hidden="true">★★★★★</span><p>Reliez les tuiles identiques en deux virages max sur 90 niveaux.</p><span class="cat-tag">Mahjong</span></div></article></div></div>
+  </section>
+  <section class="cat-block" style="--tint:#8b5cf6">
+      <div class="cat-banner"><span class="cat-ico" style="--ico:#8b5cf6"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 3a2 2 0 0 1 4 0v2h5a2 2 0 0 1 2 2v5h-2a2 2 0 1 0 0 4h2v5a2 2 0 0 1-2 2h-5v-2a2 2 0 1 0-4 0v2H4a2 2 0 0 1-2-2v-5h2a2 2 0 1 0 0-4H2V7a2 2 0 0 1 2-2h5V3z" fill="currentColor"/></svg></span>
+        <div class="cat-banner-text"><h2>Puzzle</h2><span class="game-count">9 jeux</span></div>
+        <div class="collage" aria-hidden="true"><img src="../assets/images/jewel-quest/thumbnail.webp" alt="" loading="lazy"><img src="../assets/images/bubble-pop-kingdom/thumbnail.webp" alt="" loading="lazy"><img src="../assets/images/mahjong-garden/thumbnail.webp" alt="" loading="lazy"><img src="../assets/images/solitaire-royal/thumbnail.webp" alt="" loading="lazy"></div>
+      </div>
+      <div class="row-scroll"><div class="row-track"><article class="card" data-tags="match-3 joyaux 100 niveaux"><a class="thumb" href="games/jewel-quest/"><img src="../assets/images/jewel-quest/thumbnail.webp" alt="Jewel Quest — Échangez les gemmes et créez des bombes de couleur sur 100 niveaux." width="1280" height="720" loading="lazy"></a><div class="card-body"><h3><a href="games/jewel-quest/">Jewel Quest</a></h3><span class="stars" aria-hidden="true">★★★★★</span><p>Échangez les gemmes et créez des bombes de couleur sur 100 niveaux.</p><span class="cat-tag">Match-3</span></div></article><article class="card" data-tags="tir de bulles 120 niveaux"><a class="thumb" href="games/bubble-pop-kingdom/"><img src="../assets/images/bubble-pop-kingdom/thumbnail.webp" alt="Bubble Pop Kingdom — Visez, tirez et éclatez les bulles assorties sur 120 niveaux colorés." width="1280" height="720" loading="lazy"></a><div class="card-body"><h3><a href="games/bubble-pop-kingdom/">Bubble Pop Kingdom</a></h3><span class="stars" aria-hidden="true">★★★★★</span><p>Visez, tirez et éclatez les bulles assorties sur 120 niveaux colorés.</p><span class="cat-tag">Puzzle</span></div></article><article class="card" data-tags="mahjong connect tuiles 90 niveaux"><a class="thumb" href="games/mahjong-garden/"><img src="../assets/images/mahjong-garden/thumbnail.webp" alt="Mahjong Garden — Reliez les tuiles identiques en deux virages max sur 90 niveaux." width="1280" height="720" loading="lazy"></a><div class="card-body"><h3><a href="games/mahjong-garden/">Mahjong Garden</a></h3><span class="stars" aria-hidden="true">★★★★★</span><p>Reliez les tuiles identiques en deux virages max sur 90 niveaux.</p><span class="cat-tag">Mahjong</span></div></article><article class="card" data-tags="solitaire klondike défi quotidien"><a class="thumb" href="games/solitaire-royal/"><img src="../assets/images/solitaire-royal/thumbnail.webp" alt="Solitaire Royal — Le solitaire Klondike classique, défi quotidien et indices." width="1280" height="720" loading="lazy"></a><div class="card-body"><h3><a href="games/solitaire-royal/">Solitaire Royal</a></h3><span class="stars" aria-hidden="true">★★★★★</span><p>Le solitaire Klondike classique, défi quotidien et indices.</p><span class="cat-tag">Cartes</span></div></article><article class="card" data-tags="goupilles noël 60 niveaux"><a class="thumb" href="games/santa-gift-rescue/"><img src="../assets/images/santa-gift-rescue/thumbnail.webp" alt="Santa Gift Rescue — Retirez les goupilles dorées dans le bon ordre pour livrer les cadeaux." width="1280" height="720" loading="lazy"></a><div class="card-body"><h3><a href="games/santa-gift-rescue/">Santa Gift Rescue</a></h3><span class="stars" aria-hidden="true">★★★★☆</span><p>Retirez les goupilles dorées dans le bon ordre pour livrer les cadeaux.</p><span class="cat-tag">Puzzle</span></div></article><article class="card" data-tags="tri tubes 100 niveaux"><a class="thumb" href="games/fruit-sort/"><img src="../assets/images/fruit-sort/thumbnail.webp" alt="Fruit Sort — Versez les fruits entre les tubes jusqu&#x27;à trier chaque sorte — 100 niveaux." width="1280" height="720" loading="lazy"></a><div class="card-body"><h3><a href="games/fruit-sort/">Fruit Sort</a></h3><span class="stars" aria-hidden="true">★★★★☆</span><p>Versez les fruits entre les tubes jusqu&#x27;à trier chaque sorte — 100 niveaux.</p><span class="cat-tag">Puzzle</span></div></article><article class="card" data-tags="blocs 10×10 sans fin"><a class="thumb" href="games/block-nova/"><img src="../assets/images/block-nova/thumbnail.webp" alt="Block Nova — Glissez les blocs sur la grille 10×10 et effacez lignes, colonnes et carrés." width="1280" height="720" loading="lazy"></a><div class="card-body"><h3><a href="games/block-nova/">Block Nova</a></h3><span class="stars" aria-hidden="true">★★★★☆</span><p>Glissez les blocs sur la grille 10×10 et effacez lignes, colonnes et carrés.</p><span class="cat-tag">Puzzle</span></div></article><article class="card" data-tags="fusion pastèque sans fin"><a class="thumb" href="games/fruit-merge/"><img src="../assets/images/fruit-merge/thumbnail.webp" alt="Fruit Merge — Laissez tomber les fruits, fusionnez-les et créez la pastèque géante." width="1280" height="720" loading="lazy"></a><div class="card-body"><h3><a href="games/fruit-merge/">Fruit Merge</a></h3><span class="stars" aria-hidden="true">★★★★★</span><p>Laissez tomber les fruits, fusionnez-les et créez la pastèque géante.</p><span class="cat-tag">Puzzle</span></div></article><article class="card" data-tags="tri de vis boulons 100 niveaux"><a class="thumb" href="games/screw-sort-master/"><img src="../assets/images/screw-sort-master/thumbnail.webp" alt="Screw Sort Master — Dévissez les vis colorées dans les boîtes assorties sur 100 niveaux." width="1280" height="720" loading="lazy"><span class="ribbon">NOUVEAU</span></a><div class="card-body"><h3><a href="games/screw-sort-master/">Screw Sort Master</a></h3><span class="stars" aria-hidden="true">★★★★☆</span><p>Dévissez les vis colorées dans les boîtes assorties sur 100 niveaux.</p><span class="cat-tag">Puzzle</span></div></article><a class="plus-tile" href="categories/puzzle/"><span class="plus-ico">＋</span><span>PLUS</span></a></div></div>
+    </section><section class="cat-block" style="--tint:#22d3ee">
+      <div class="cat-banner"><span class="cat-ico" style="--ico:#22d3ee"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 11a5 5 0 0 1 10 0v3h3a2 2 0 0 1 2 2v3a3 3 0 0 1-3 3H5a3 3 0 0 1-3-3v-3a2 2 0 0 1 2-2h3v-3zm5-9a3 3 0 0 1 3 3v6h-6V5a3 3 0 0 1 3-3z" fill="currentColor"/></svg></span>
+        <div class="cat-banner-text"><h2>Arcade</h2><span class="game-count">5 jeux</span></div>
+        <div class="collage" aria-hidden="true"><img src="../assets/images/bubble-pop-kingdom/thumbnail.webp" alt="" loading="lazy"><img src="../assets/images/knife-master/thumbnail.webp" alt="" loading="lazy"><img src="../assets/images/subway-sprint/thumbnail.webp" alt="" loading="lazy"><img src="../assets/images/snake-arena/thumbnail.webp" alt="" loading="lazy"></div>
+      </div>
+      <div class="row-scroll"><div class="row-track"><article class="card" data-tags="tir de bulles 120 niveaux"><a class="thumb" href="games/bubble-pop-kingdom/"><img src="../assets/images/bubble-pop-kingdom/thumbnail.webp" alt="Bubble Pop Kingdom — Visez, tirez et éclatez les bulles assorties sur 120 niveaux colorés." width="1280" height="720" loading="lazy"></a><div class="card-body"><h3><a href="games/bubble-pop-kingdom/">Bubble Pop Kingdom</a></h3><span class="stars" aria-hidden="true">★★★★★</span><p>Visez, tirez et éclatez les bulles assorties sur 120 niveaux colorés.</p><span class="cat-tag">Puzzle</span></div></article><article class="card" data-tags="lancer de couteaux timing 75 étapes"><a class="thumb" href="games/knife-master/"><img src="../assets/images/knife-master/thumbnail.webp" alt="Knife Master — Lancez vos couteaux dans la bûche tournante — 75 étapes avec boss." width="1280" height="720" loading="lazy"></a><div class="card-body"><h3><a href="games/knife-master/">Knife Master</a></h3><span class="stars" aria-hidden="true">★★★★☆</span><p>Lancez vos couteaux dans la bûche tournante — 75 étapes avec boss.</p><span class="cat-tag">Arcade</span></div></article><article class="card" data-tags="runner 3d trains"><a class="thumb" href="games/subway-sprint/"><img src="../assets/images/subway-sprint/thumbnail.webp" alt="Subway Sprint — Esquivez les trains, sautez les barrières et ramassez les pièces en 3D." width="1280" height="720" loading="lazy"><span class="ribbon">NOUVEAU</span></a><div class="card-body"><h3><a href="games/subway-sprint/">Subway Sprint</a></h3><span class="stars" aria-hidden="true">★★★★★</span><p>Esquivez les trains, sautez les barrières et ramassez les pièces en 3D.</p><span class="cat-tag">Arcade</span></div></article><article class="card" data-tags="serpent .io arène bots"><a class="thumb" href="games/snake-arena/"><img src="../assets/images/snake-arena/thumbnail.webp" alt="Snake Arena — Mangez les orbes, devenez énorme et piégez les serpents rivaux." width="1280" height="720" loading="lazy"><span class="ribbon">NOUVEAU</span></a><div class="card-body"><h3><a href="games/snake-arena/">Snake Arena</a></h3><span class="stars" aria-hidden="true">★★★★☆</span><p>Mangez les orbes, devenez énorme et piégez les serpents rivaux.</p><span class="cat-tag">Arcade</span></div></article><article class="card" data-tags="idle clicker tycoon gains hors ligne"><a class="thumb" href="games/capybara-tycoon/"><img src="../assets/images/capybara-tycoon/thumbnail.webp" alt="Capybara Tycoon — Touchez le capybara, bâtissez sa ville et gagnez même hors ligne." width="1280" height="720" loading="lazy"><span class="ribbon">NOUVEAU</span></a><div class="card-body"><h3><a href="games/capybara-tycoon/">Capybara Tycoon</a></h3><span class="stars" aria-hidden="true">★★★★★</span><p>Touchez le capybara, bâtissez sa ville et gagnez même hors ligne.</p><span class="cat-tag">Arcade</span></div></article><a class="plus-tile" href="categories/arcade/"><span class="plus-ico">＋</span><span>PLUS</span></a></div></div>
+    </section><section class="cat-block" style="--tint:#ec4899">
+      <div class="cat-banner"><span class="cat-ico" style="--ico:#ec4899"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l7 6-7 14L5 8l7-6zm0 3.2L8.6 8h6.8L12 5.2zM7 10l5 8.4L17 10H7z" fill="currentColor"/></svg></span>
+        <div class="cat-banner-text"><h2>Match-3</h2><span class="game-count">1 jeu</span></div>
+        <div class="collage" aria-hidden="true"><img src="../assets/images/jewel-quest/thumbnail.webp" alt="" loading="lazy"></div>
+      </div>
+      <div class="row-scroll"><div class="row-track"><article class="card" data-tags="match-3 joyaux 100 niveaux"><a class="thumb" href="games/jewel-quest/"><img src="../assets/images/jewel-quest/thumbnail.webp" alt="Jewel Quest — Échangez les gemmes et créez des bombes de couleur sur 100 niveaux." width="1280" height="720" loading="lazy"></a><div class="card-body"><h3><a href="games/jewel-quest/">Jewel Quest</a></h3><span class="stars" aria-hidden="true">★★★★★</span><p>Échangez les gemmes et créez des bombes de couleur sur 100 niveaux.</p><span class="cat-tag">Match-3</span></div></article><a class="plus-tile" href="categories/match-3/"><span class="plus-ico">＋</span><span>PLUS</span></a></div></div>
+    </section><section class="cat-block" style="--tint:#34d399">
+      <div class="cat-banner"><span class="cat-ico" style="--ico:#34d399"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h14a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2zm7 4l4 5-4 5-4-5 4-5z" fill="currentColor"/></svg></span>
+        <div class="cat-banner-text"><h2>Mahjong</h2><span class="game-count">1 jeu</span></div>
+        <div class="collage" aria-hidden="true"><img src="../assets/images/mahjong-garden/thumbnail.webp" alt="" loading="lazy"></div>
+      </div>
+      <div class="row-scroll"><div class="row-track"><article class="card" data-tags="mahjong connect tuiles 90 niveaux"><a class="thumb" href="games/mahjong-garden/"><img src="../assets/images/mahjong-garden/thumbnail.webp" alt="Mahjong Garden — Reliez les tuiles identiques en deux virages max sur 90 niveaux." width="1280" height="720" loading="lazy"></a><div class="card-body"><h3><a href="games/mahjong-garden/">Mahjong Garden</a></h3><span class="stars" aria-hidden="true">★★★★★</span><p>Reliez les tuiles identiques en deux virages max sur 90 niveaux.</p><span class="cat-tag">Mahjong</span></div></article><a class="plus-tile" href="categories/mahjong/"><span class="plus-ico">＋</span><span>PLUS</span></a></div></div>
+    </section><section class="cat-block" style="--tint:#f59e0b">
+      <div class="cat-banner"><span class="cat-ico" style="--ico:#f59e0b"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2zm6 4l2.2 4.4L19 12l-4.8.6L12 17l-2.2-4.4L5 12l4.8-.6L12 7z" fill="currentColor"/></svg></span>
+        <div class="cat-banner-text"><h2>Cartes</h2><span class="game-count">1 jeu</span></div>
+        <div class="collage" aria-hidden="true"><img src="../assets/images/solitaire-royal/thumbnail.webp" alt="" loading="lazy"></div>
+      </div>
+      <div class="row-scroll"><div class="row-track"><article class="card" data-tags="solitaire klondike défi quotidien"><a class="thumb" href="games/solitaire-royal/"><img src="../assets/images/solitaire-royal/thumbnail.webp" alt="Solitaire Royal — Le solitaire Klondike classique, défi quotidien et indices." width="1280" height="720" loading="lazy"></a><div class="card-body"><h3><a href="games/solitaire-royal/">Solitaire Royal</a></h3><span class="stars" aria-hidden="true">★★★★★</span><p>Le solitaire Klondike classique, défi quotidien et indices.</p><span class="cat-tag">Cartes</span></div></article><a class="plus-tile" href="categories/cards/"><span class="plus-ico">＋</span><span>PLUS</span></a></div></div>
+    </section><section class="cat-block" style="--tint:#fb7185">
+      <div class="cat-banner"><span class="cat-ico" style="--ico:#fb7185"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 21V4a1 1 0 0 1 1-1h11l-2.5 4L17 11H7v10H5z" fill="currentColor"/></svg></span>
+        <div class="cat-banner-text"><h2>Course</h2><span class="game-count">1 jeu</span></div>
+        <div class="collage" aria-hidden="true"><img src="../assets/images/traffic-racer/thumbnail.webp" alt="" loading="lazy"></div>
+      </div>
+      <div class="row-scroll"><div class="row-track"><article class="card" data-tags="course conduite nitro"><a class="thumb" href="games/traffic-racer/"><img src="../assets/images/traffic-racer/thumbnail.webp" alt="Traffic Racer — Slalomez dans le trafic, activez le nitro et débloquez 6 voitures." width="1280" height="720" loading="lazy"></a><div class="card-body"><h3><a href="games/traffic-racer/">Traffic Racer</a></h3><span class="stars" aria-hidden="true">★★★★☆</span><p>Slalomez dans le trafic, activez le nitro et débloquez 6 voitures.</p><span class="cat-tag">Course</span></div></article><a class="plus-tile" href="categories/racing/"><span class="plus-ico">＋</span><span>PLUS</span></a></div></div>
+    </section>
+  <div class="promo-tiles">
+    <a class="promo-tile promo-new" href="#new-games"><span class="promo-ico">✦</span>Nouveaux jeux</a>
+    <a class="promo-tile promo-pop" href="#most-played"><span class="promo-ico">★</span>Les plus joués</a>
+  </div>
+  <section class="section" id="new-games">
+    <div class="section-head"><h2>Nouveaux jeux</h2></div>
+    <div class="row-scroll"><div class="row-track"><article class="card" data-tags="idle clicker tycoon gains hors ligne"><a class="thumb" href="games/capybara-tycoon/"><img src="../assets/images/capybara-tycoon/thumbnail.webp" alt="Capybara Tycoon — Touchez le capybara, bâtissez sa ville et gagnez même hors ligne." width="1280" height="720" loading="lazy"><span class="ribbon">NOUVEAU</span></a><div class="card-body"><h3><a href="games/capybara-tycoon/">Capybara Tycoon</a></h3><span class="stars" aria-hidden="true">★★★★★</span><p>Touchez le capybara, bâtissez sa ville et gagnez même hors ligne.</p><span class="cat-tag">Arcade</span></div></article><article class="card" data-tags="tri de vis boulons 100 niveaux"><a class="thumb" href="games/screw-sort-master/"><img src="../assets/images/screw-sort-master/thumbnail.webp" alt="Screw Sort Master — Dévissez les vis colorées dans les boîtes assorties sur 100 niveaux." width="1280" height="720" loading="lazy"><span class="ribbon">NOUVEAU</span></a><div class="card-body"><h3><a href="games/screw-sort-master/">Screw Sort Master</a></h3><span class="stars" aria-hidden="true">★★★★☆</span><p>Dévissez les vis colorées dans les boîtes assorties sur 100 niveaux.</p><span class="cat-tag">Puzzle</span></div></article><article class="card" data-tags="serpent .io arène bots"><a class="thumb" href="games/snake-arena/"><img src="../assets/images/snake-arena/thumbnail.webp" alt="Snake Arena — Mangez les orbes, devenez énorme et piégez les serpents rivaux." width="1280" height="720" loading="lazy"><span class="ribbon">NOUVEAU</span></a><div class="card-body"><h3><a href="games/snake-arena/">Snake Arena</a></h3><span class="stars" aria-hidden="true">★★★★☆</span><p>Mangez les orbes, devenez énorme et piégez les serpents rivaux.</p><span class="cat-tag">Arcade</span></div></article><article class="card" data-tags="runner 3d trains"><a class="thumb" href="games/subway-sprint/"><img src="../assets/images/subway-sprint/thumbnail.webp" alt="Subway Sprint — Esquivez les trains, sautez les barrières et ramassez les pièces en 3D." width="1280" height="720" loading="lazy"><span class="ribbon">NOUVEAU</span></a><div class="card-body"><h3><a href="games/subway-sprint/">Subway Sprint</a></h3><span class="stars" aria-hidden="true">★★★★★</span><p>Esquivez les trains, sautez les barrières et ramassez les pièces en 3D.</p><span class="cat-tag">Arcade</span></div></article><article class="card" data-tags="lancer de couteaux timing 75 étapes"><a class="thumb" href="games/knife-master/"><img src="../assets/images/knife-master/thumbnail.webp" alt="Knife Master — Lancez vos couteaux dans la bûche tournante — 75 étapes avec boss." width="1280" height="720" loading="lazy"></a><div class="card-body"><h3><a href="games/knife-master/">Knife Master</a></h3><span class="stars" aria-hidden="true">★★★★☆</span><p>Lancez vos couteaux dans la bûche tournante — 75 étapes avec boss.</p><span class="cat-tag">Arcade</span></div></article><article class="card" data-tags="course conduite nitro"><a class="thumb" href="games/traffic-racer/"><img src="../assets/images/traffic-racer/thumbnail.webp" alt="Traffic Racer — Slalomez dans le trafic, activez le nitro et débloquez 6 voitures." width="1280" height="720" loading="lazy"></a><div class="card-body"><h3><a href="games/traffic-racer/">Traffic Racer</a></h3><span class="stars" aria-hidden="true">★★★★☆</span><p>Slalomez dans le trafic, activez le nitro et débloquez 6 voitures.</p><span class="cat-tag">Course</span></div></article><article class="card" data-tags="fusion pastèque sans fin"><a class="thumb" href="games/fruit-merge/"><img src="../assets/images/fruit-merge/thumbnail.webp" alt="Fruit Merge — Laissez tomber les fruits, fusionnez-les et créez la pastèque géante." width="1280" height="720" loading="lazy"></a><div class="card-body"><h3><a href="games/fruit-merge/">Fruit Merge</a></h3><span class="stars" aria-hidden="true">★★★★★</span><p>Laissez tomber les fruits, fusionnez-les et créez la pastèque géante.</p><span class="cat-tag">Puzzle</span></div></article><article class="card" data-tags="blocs 10×10 sans fin"><a class="thumb" href="games/block-nova/"><img src="../assets/images/block-nova/thumbnail.webp" alt="Block Nova — Glissez les blocs sur la grille 10×10 et effacez lignes, colonnes et carrés." width="1280" height="720" loading="lazy"></a><div class="card-body"><h3><a href="games/block-nova/">Block Nova</a></h3><span class="stars" aria-hidden="true">★★★★☆</span><p>Glissez les blocs sur la grille 10×10 et effacez lignes, colonnes et carrés.</p><span class="cat-tag">Puzzle</span></div></article></div></div>
+  </section>
   <section class="section" id="most-played">
-    <div class="section-head"><span class="tag">Top</span><h2>Jeux les Plus Joués</h2></div>
-    <div class="grid">
-      <article class="card">
-        <a class="thumb" href="games/jewel-quest/"><img src="../assets/images/jewel-quest/thumbnail.webp" alt="Jewel Quest — jeu de match-3 gratuit en ligne" width="1280" height="720" loading="lazy"><span class="rank">#1</span></a>
-        <div class="card-body">
-          <h3><a href="games/jewel-quest/">Jewel Quest</a></h3>
-          <div class="stars" aria-label="Jeu le mieux noté">★★★★★</div>
-          <p>Échangez les gemmes et créez des bombes de couleur sur 100 niveaux.</p>
-          <div class="card-meta"><span class="cat-tag">Match-3</span><span class="cat-tag">Puzzle</span></div>
-          <a class="play-btn small" href="games/jewel-quest/">Jouer</a>
-        </div>
-      </article>
-      <article class="card">
-        <a class="thumb" href="games/subway-sprint/"><img src="../assets/images/subway-sprint/thumbnail.webp" alt="Subway Sprint — jeu d'arcade de course sans fin gratuit en ligne, sans téléchargement" width="1280" height="720" loading="lazy"></a>
-        <div class="card-body">
-          <h3><a href="games/subway-sprint/">Subway Sprint</a></h3>
-          <p>Esquivez les trains, sautez les barrières et ramassez les pièces en 3D.</p><div class="card-meta"><span class="cat-tag">Arcade</span></div>
-          <a class="play-btn small" href="games/subway-sprint/">Jouer</a>
-        </div>
-      </article></article>
-    </div>
+    <div class="section-head"><h2>Les plus joués</h2></div>
+    <div class="row-scroll"><div class="row-track"><article class="card" data-tags="match-3 joyaux 100 niveaux"><a class="thumb" href="games/jewel-quest/"><img src="../assets/images/jewel-quest/thumbnail.webp" alt="Jewel Quest — Échangez les gemmes et créez des bombes de couleur sur 100 niveaux." width="1280" height="720" loading="lazy"></a><div class="card-body"><h3><a href="games/jewel-quest/">Jewel Quest</a></h3><span class="stars" aria-hidden="true">★★★★★</span><p>Échangez les gemmes et créez des bombes de couleur sur 100 niveaux.</p><span class="cat-tag">Match-3</span></div></article><article class="card" data-tags="runner 3d trains"><a class="thumb" href="games/subway-sprint/"><img src="../assets/images/subway-sprint/thumbnail.webp" alt="Subway Sprint — Esquivez les trains, sautez les barrières et ramassez les pièces en 3D." width="1280" height="720" loading="lazy"><span class="ribbon">NOUVEAU</span></a><div class="card-body"><h3><a href="games/subway-sprint/">Subway Sprint</a></h3><span class="stars" aria-hidden="true">★★★★★</span><p>Esquivez les trains, sautez les barrières et ramassez les pièces en 3D.</p><span class="cat-tag">Arcade</span></div></article><article class="card" data-tags="tir de bulles 120 niveaux"><a class="thumb" href="games/bubble-pop-kingdom/"><img src="../assets/images/bubble-pop-kingdom/thumbnail.webp" alt="Bubble Pop Kingdom — Visez, tirez et éclatez les bulles assorties sur 120 niveaux colorés." width="1280" height="720" loading="lazy"></a><div class="card-body"><h3><a href="games/bubble-pop-kingdom/">Bubble Pop Kingdom</a></h3><span class="stars" aria-hidden="true">★★★★★</span><p>Visez, tirez et éclatez les bulles assorties sur 120 niveaux colorés.</p><span class="cat-tag">Puzzle</span></div></article><article class="card" data-tags="mahjong connect tuiles 90 niveaux"><a class="thumb" href="games/mahjong-garden/"><img src="../assets/images/mahjong-garden/thumbnail.webp" alt="Mahjong Garden — Reliez les tuiles identiques en deux virages max sur 90 niveaux." width="1280" height="720" loading="lazy"></a><div class="card-body"><h3><a href="games/mahjong-garden/">Mahjong Garden</a></h3><span class="stars" aria-hidden="true">★★★★★</span><p>Reliez les tuiles identiques en deux virages max sur 90 niveaux.</p><span class="cat-tag">Mahjong</span></div></article><article class="card" data-tags="solitaire klondike défi quotidien"><a class="thumb" href="games/solitaire-royal/"><img src="../assets/images/solitaire-royal/thumbnail.webp" alt="Solitaire Royal — Le solitaire Klondike classique, défi quotidien et indices." width="1280" height="720" loading="lazy"></a><div class="card-body"><h3><a href="games/solitaire-royal/">Solitaire Royal</a></h3><span class="stars" aria-hidden="true">★★★★★</span><p>Le solitaire Klondike classique, défi quotidien et indices.</p><span class="cat-tag">Cartes</span></div></article><article class="card" data-tags="serpent .io arène bots"><a class="thumb" href="games/snake-arena/"><img src="../assets/images/snake-arena/thumbnail.webp" alt="Snake Arena — Mangez les orbes, devenez énorme et piégez les serpents rivaux." width="1280" height="720" loading="lazy"><span class="ribbon">NOUVEAU</span></a><div class="card-body"><h3><a href="games/snake-arena/">Snake Arena</a></h3><span class="stars" aria-hidden="true">★★★★☆</span><p>Mangez les orbes, devenez énorme et piégez les serpents rivaux.</p><span class="cat-tag">Arcade</span></div></article><article class="card" data-tags="lancer de couteaux timing 75 étapes"><a class="thumb" href="games/knife-master/"><img src="../assets/images/knife-master/thumbnail.webp" alt="Knife Master — Lancez vos couteaux dans la bûche tournante — 75 étapes avec boss." width="1280" height="720" loading="lazy"></a><div class="card-body"><h3><a href="games/knife-master/">Knife Master</a></h3><span class="stars" aria-hidden="true">★★★★☆</span><p>Lancez vos couteaux dans la bûche tournante — 75 étapes avec boss.</p><span class="cat-tag">Arcade</span></div></article><article class="card" data-tags="idle clicker tycoon gains hors ligne"><a class="thumb" href="games/capybara-tycoon/"><img src="../assets/images/capybara-tycoon/thumbnail.webp" alt="Capybara Tycoon — Touchez le capybara, bâtissez sa ville et gagnez même hors ligne." width="1280" height="720" loading="lazy"><span class="ribbon">NOUVEAU</span></a><div class="card-body"><h3><a href="games/capybara-tycoon/">Capybara Tycoon</a></h3><span class="stars" aria-hidden="true">★★★★★</span><p>Touchez le capybara, bâtissez sa ville et gagnez même hors ligne.</p><span class="cat-tag">Arcade</span></div></article></div></div>
   </section>
-
   <section class="section" id="all-games">
-    <div class="section-head"><span class="tag">Catalogue</span><h2>Tous les Jeux</h2><span class="game-count">14 jeux — d'autres ajoutés régulièrement</span></div>
-    <div class="grid dense">
-      <article class="card">
-        <a class="thumb" href="games/jewel-quest/"><img src="../assets/images/jewel-quest/thumbnail.webp" alt="Jewel Quest — jeu de match-3 gratuit en ligne, sans téléchargement" width="1280" height="720" loading="lazy"></a>
-        <div class="card-body">
-          <h3><a href="games/jewel-quest/">Jewel Quest</a></h3>
-          <p>Échangez les gemmes et créez des bombes de couleur sur 100 niveaux.</p><div class="card-meta"><span class="cat-tag">Match-3</span></div>
-          <a class="play-btn small" href="games/jewel-quest/">Jouer</a>
-        </div>
-      </article>
-      <article class="card">
-        <a class="thumb" href="games/bubble-pop-kingdom/"><img src="../assets/images/bubble-pop-kingdom/thumbnail.webp" alt="Bubble Pop Kingdom — jeu de tir de bulles gratuit en ligne, sans téléchargement" width="1280" height="720" loading="lazy"></a>
-        <div class="card-body">
-          <h3><a href="games/bubble-pop-kingdom/">Bubble Pop Kingdom</a></h3>
-          <p>Visez, tirez et éclatez les bulles assorties sur 120 niveaux colorés.</p><div class="card-meta"><span class="cat-tag">Tir de bulles</span></div>
-          <a class="play-btn small" href="games/bubble-pop-kingdom/">Jouer</a>
-        </div>
-      </article>
-      <article class="card">
-        <a class="thumb" href="games/mahjong-garden/"><img src="../assets/images/mahjong-garden/thumbnail.webp" alt="Mahjong Garden — jeu de mahjong connect gratuit en ligne, sans téléchargement" width="1280" height="720" loading="lazy"></a>
-        <div class="card-body">
-          <h3><a href="games/mahjong-garden/">Mahjong Garden</a></h3>
-          <p>Reliez les tuiles identiques en deux virages max sur 90 niveaux.</p><div class="card-meta"><span class="cat-tag">Mahjong</span></div>
-          <a class="play-btn small" href="games/mahjong-garden/">Jouer</a>
-        </div>
-      </article>
-      <article class="card">
-        <a class="thumb" href="games/solitaire-royal/"><img src="../assets/images/solitaire-royal/thumbnail.webp" alt="Solitaire Royal — jeu de solitaire Klondike gratuit en ligne, sans téléchargement" width="1280" height="720" loading="lazy"></a>
-        <div class="card-body">
-          <h3><a href="games/solitaire-royal/">Solitaire Royal</a></h3>
-          <p>Le solitaire Klondike classique, défi quotidien et indices.</p><div class="card-meta"><span class="cat-tag">Solitaire</span></div>
-          <a class="play-btn small" href="games/solitaire-royal/">Jouer</a>
-        </div>
-      </article>
-      <article class="card">
-        <a class="thumb" href="games/santa-gift-rescue/"><img src="../assets/images/santa-gift-rescue/thumbnail.webp" alt="Santa Gift Rescue — jeu d’énigmes à broches gratuit en ligne, sans téléchargement" width="1280" height="720" loading="lazy"></a>
-        <div class="card-body">
-          <h3><a href="games/santa-gift-rescue/">Santa Gift Rescue</a></h3>
-          <p>Retirez les goupilles dorées dans le bon ordre pour livrer les cadeaux.</p><div class="card-meta"><span class="cat-tag">Puzzle</span></div>
-          <a class="play-btn small" href="games/santa-gift-rescue/">Jouer</a>
-        </div>
-      </article>
-      <article class="card">
-        <a class="thumb" href="games/fruit-sort/"><img src="../assets/images/fruit-sort/thumbnail.webp" alt="Fruit Sort — jeu de tri de fruits gratuit en ligne, sans téléchargement" width="1280" height="720" loading="lazy"></a>
-        <div class="card-body">
-          <h3><a href="games/fruit-sort/">Fruit Sort</a></h3>
-          <p>Versez les fruits entre les tubes jusqu&#x27;à trier chaque sorte — 100 niveaux.</p><div class="card-meta"><span class="cat-tag">Tri</span></div>
-          <a class="play-btn small" href="games/fruit-sort/">Jouer</a>
-        </div>
-      </article>
-      <article class="card">
-        <a class="thumb" href="games/block-nova/"><img src="../assets/images/block-nova/thumbnail.webp" alt="Block Nova — jeu de puzzle de blocs gratuit en ligne, sans téléchargement" width="1280" height="720" loading="lazy"></a>
-        <div class="card-body">
-          <h3><a href="games/block-nova/">Block Nova</a></h3>
-          <p>Glissez les blocs sur la grille 10×10 et effacez lignes, colonnes et carrés.</p><div class="card-meta"><span class="cat-tag">Blocs</span></div>
-          <a class="play-btn small" href="games/block-nova/">Jouer</a>
-        </div>
-      </article>
-      <article class="card">
-        <a class="thumb" href="games/fruit-merge/"><img src="../assets/images/fruit-merge/thumbnail.webp" alt="Fruit Merge — jeu de fusion de fruits gratuit en ligne, sans téléchargement" width="1280" height="720" loading="lazy"></a>
-        <div class="card-body">
-          <h3><a href="games/fruit-merge/">Fruit Merge</a></h3>
-          <p>Laissez tomber les fruits, fusionnez-les et créez la pastèque géante.</p><div class="card-meta"><span class="cat-tag">Fusion</span></div>
-          <a class="play-btn small" href="games/fruit-merge/">Jouer</a>
-        </div>
-      </article>
-      <article class="card">
-        <a class="thumb" href="games/traffic-racer/"><img src="../assets/images/traffic-racer/thumbnail.webp" alt="Traffic Racer — jeu de course sur autoroute gratuit en ligne, sans téléchargement" width="1280" height="720" loading="lazy"></a>
-        <div class="card-body">
-          <h3><a href="games/traffic-racer/">Traffic Racer</a></h3>
-          <p>Slalomez dans le trafic, activez le nitro et débloquez 6 voitures.</p><div class="card-meta"><span class="cat-tag">Course</span></div>
-          <a class="play-btn small" href="games/traffic-racer/">Jouer</a>
-        </div>
-      </article>
-      <article class="card">
-        <a class="thumb" href="games/knife-master/"><img src="../assets/images/knife-master/thumbnail.webp" alt="Knife Master — jeu d'arcade de lancer de couteaux gratuit en ligne, sans téléchargement" width="1280" height="720" loading="lazy"></a>
-        <div class="card-body">
-          <h3><a href="games/knife-master/">Knife Master</a></h3>
-          <p>Lancez vos couteaux dans la bûche tournante — 75 étapes avec boss.</p><div class="card-meta"><span class="cat-tag">Arcade</span></div>
-          <a class="play-btn small" href="games/knife-master/">Jouer</a>
-        </div>
-      </article>
-      <article class="card">
-        <a class="thumb" href="games/subway-sprint/"><img src="../assets/images/subway-sprint/thumbnail.webp" alt="Subway Sprint — jeu d'arcade de course sans fin gratuit en ligne" width="1280" height="720" loading="lazy"></a>
-        <div class="card-body">
-          <h3><a href="games/subway-sprint/">Subway Sprint</a></h3>
-          <p>Esquivez les trains, sautez les barrières et ramassez les pièces en 3D.</p>
-          <div class="card-meta"><span class="cat-tag">Arcade</span><span class="cat-tag">Course</span></div>
-          <a class="play-btn small" href="games/subway-sprint/">Jouer</a>
-        </div>
-      </article>
-      <article class="card">
-        <a class="thumb" href="games/snake-arena/"><img src="../assets/images/snake-arena/thumbnail.webp" alt="Snake Arena — jeu d'arcade de serpent .io gratuit en ligne, sans téléchargement" width="1280" height="720" loading="lazy"></a>
-        <div class="card-body">
-          <h3><a href="games/snake-arena/">Snake Arena</a></h3>
-          <p>Mangez les orbes, devenez énorme et piégez les serpents rivaux.</p>
-          <div class="card-meta"><span class="cat-tag">Arcade</span><span class="cat-tag">Serpent .io</span></div>
-          <a class="play-btn small" href="games/snake-arena/">Jouer</a>
-        </div>
-      </article>
-      <article class="card">
-        <a class="thumb" href="games/screw-sort-master/"><img src="../assets/images/screw-sort-master/thumbnail.webp" alt="Screw Sort Master — jeu de puzzle de tri de vis gratuit en ligne, sans téléchargement" width="1280" height="720" loading="lazy"></a>
-        <div class="card-body">
-          <h3><a href="games/screw-sort-master/">Screw Sort Master</a></h3>
-          <p>Dévissez les vis colorées dans les boîtes assorties sur 100 niveaux.</p>
-          <div class="card-meta"><span class="cat-tag">Puzzle</span><span class="cat-tag">Tri de vis</span></div>
-          <a class="play-btn small" href="games/screw-sort-master/">Jouer</a>
-        </div>
-      </article>
-      <article class="card">
-        <a class="thumb" href="games/capybara-tycoon/"><img src="../assets/images/capybara-tycoon/thumbnail.webp" alt="Capybara Tycoon — jeu idle clicker gratuit en ligne, sans téléchargement" width="1280" height="720" loading="lazy"></a>
-        <div class="card-body">
-          <h3><a href="games/capybara-tycoon/">Capybara Tycoon</a></h3>
-          <p>Touchez le capybara, bâtissez sa ville et gagnez même hors ligne.</p>
-          <div class="card-meta"><span class="cat-tag">Arcade</span><span class="cat-tag">Idle Clicker</span></div>
-          <a class="play-btn small" href="games/capybara-tycoon/">Jouer</a>
-        </div>
-      </article>
-
-    </div>
+    <div class="section-head"><h2>Tous les jeux</h2><span class="game-count">14 jeux</span></div>
+    <div class="grid"><article class="card" data-tags="match-3 joyaux 100 niveaux"><a class="thumb" href="games/jewel-quest/"><img src="../assets/images/jewel-quest/thumbnail.webp" alt="Jewel Quest — Échangez les gemmes et créez des bombes de couleur sur 100 niveaux." width="1280" height="720" loading="lazy"></a><div class="card-body"><h3><a href="games/jewel-quest/">Jewel Quest</a></h3><span class="stars" aria-hidden="true">★★★★★</span><p>Échangez les gemmes et créez des bombes de couleur sur 100 niveaux.</p><span class="cat-tag">Match-3</span></div></article><article class="card" data-tags="tir de bulles 120 niveaux"><a class="thumb" href="games/bubble-pop-kingdom/"><img src="../assets/images/bubble-pop-kingdom/thumbnail.webp" alt="Bubble Pop Kingdom — Visez, tirez et éclatez les bulles assorties sur 120 niveaux colorés." width="1280" height="720" loading="lazy"></a><div class="card-body"><h3><a href="games/bubble-pop-kingdom/">Bubble Pop Kingdom</a></h3><span class="stars" aria-hidden="true">★★★★★</span><p>Visez, tirez et éclatez les bulles assorties sur 120 niveaux colorés.</p><span class="cat-tag">Puzzle</span></div></article><article class="card" data-tags="mahjong connect tuiles 90 niveaux"><a class="thumb" href="games/mahjong-garden/"><img src="../assets/images/mahjong-garden/thumbnail.webp" alt="Mahjong Garden — Reliez les tuiles identiques en deux virages max sur 90 niveaux." width="1280" height="720" loading="lazy"></a><div class="card-body"><h3><a href="games/mahjong-garden/">Mahjong Garden</a></h3><span class="stars" aria-hidden="true">★★★★★</span><p>Reliez les tuiles identiques en deux virages max sur 90 niveaux.</p><span class="cat-tag">Mahjong</span></div></article><article class="card" data-tags="solitaire klondike défi quotidien"><a class="thumb" href="games/solitaire-royal/"><img src="../assets/images/solitaire-royal/thumbnail.webp" alt="Solitaire Royal — Le solitaire Klondike classique, défi quotidien et indices." width="1280" height="720" loading="lazy"></a><div class="card-body"><h3><a href="games/solitaire-royal/">Solitaire Royal</a></h3><span class="stars" aria-hidden="true">★★★★★</span><p>Le solitaire Klondike classique, défi quotidien et indices.</p><span class="cat-tag">Cartes</span></div></article><article class="card" data-tags="goupilles noël 60 niveaux"><a class="thumb" href="games/santa-gift-rescue/"><img src="../assets/images/santa-gift-rescue/thumbnail.webp" alt="Santa Gift Rescue — Retirez les goupilles dorées dans le bon ordre pour livrer les cadeaux." width="1280" height="720" loading="lazy"></a><div class="card-body"><h3><a href="games/santa-gift-rescue/">Santa Gift Rescue</a></h3><span class="stars" aria-hidden="true">★★★★☆</span><p>Retirez les goupilles dorées dans le bon ordre pour livrer les cadeaux.</p><span class="cat-tag">Puzzle</span></div></article><article class="card" data-tags="tri tubes 100 niveaux"><a class="thumb" href="games/fruit-sort/"><img src="../assets/images/fruit-sort/thumbnail.webp" alt="Fruit Sort — Versez les fruits entre les tubes jusqu&#x27;à trier chaque sorte — 100 niveaux." width="1280" height="720" loading="lazy"></a><div class="card-body"><h3><a href="games/fruit-sort/">Fruit Sort</a></h3><span class="stars" aria-hidden="true">★★★★☆</span><p>Versez les fruits entre les tubes jusqu&#x27;à trier chaque sorte — 100 niveaux.</p><span class="cat-tag">Puzzle</span></div></article><article class="card" data-tags="blocs 10×10 sans fin"><a class="thumb" href="games/block-nova/"><img src="../assets/images/block-nova/thumbnail.webp" alt="Block Nova — Glissez les blocs sur la grille 10×10 et effacez lignes, colonnes et carrés." width="1280" height="720" loading="lazy"></a><div class="card-body"><h3><a href="games/block-nova/">Block Nova</a></h3><span class="stars" aria-hidden="true">★★★★☆</span><p>Glissez les blocs sur la grille 10×10 et effacez lignes, colonnes et carrés.</p><span class="cat-tag">Puzzle</span></div></article><article class="card" data-tags="fusion pastèque sans fin"><a class="thumb" href="games/fruit-merge/"><img src="../assets/images/fruit-merge/thumbnail.webp" alt="Fruit Merge — Laissez tomber les fruits, fusionnez-les et créez la pastèque géante." width="1280" height="720" loading="lazy"></a><div class="card-body"><h3><a href="games/fruit-merge/">Fruit Merge</a></h3><span class="stars" aria-hidden="true">★★★★★</span><p>Laissez tomber les fruits, fusionnez-les et créez la pastèque géante.</p><span class="cat-tag">Puzzle</span></div></article><article class="card" data-tags="course conduite nitro"><a class="thumb" href="games/traffic-racer/"><img src="../assets/images/traffic-racer/thumbnail.webp" alt="Traffic Racer — Slalomez dans le trafic, activez le nitro et débloquez 6 voitures." width="1280" height="720" loading="lazy"></a><div class="card-body"><h3><a href="games/traffic-racer/">Traffic Racer</a></h3><span class="stars" aria-hidden="true">★★★★☆</span><p>Slalomez dans le trafic, activez le nitro et débloquez 6 voitures.</p><span class="cat-tag">Course</span></div></article><article class="card" data-tags="lancer de couteaux timing 75 étapes"><a class="thumb" href="games/knife-master/"><img src="../assets/images/knife-master/thumbnail.webp" alt="Knife Master — Lancez vos couteaux dans la bûche tournante — 75 étapes avec boss." width="1280" height="720" loading="lazy"></a><div class="card-body"><h3><a href="games/knife-master/">Knife Master</a></h3><span class="stars" aria-hidden="true">★★★★☆</span><p>Lancez vos couteaux dans la bûche tournante — 75 étapes avec boss.</p><span class="cat-tag">Arcade</span></div></article><article class="card" data-tags="runner 3d trains"><a class="thumb" href="games/subway-sprint/"><img src="../assets/images/subway-sprint/thumbnail.webp" alt="Subway Sprint — Esquivez les trains, sautez les barrières et ramassez les pièces en 3D." width="1280" height="720" loading="lazy"><span class="ribbon">NOUVEAU</span></a><div class="card-body"><h3><a href="games/subway-sprint/">Subway Sprint</a></h3><span class="stars" aria-hidden="true">★★★★★</span><p>Esquivez les trains, sautez les barrières et ramassez les pièces en 3D.</p><span class="cat-tag">Arcade</span></div></article><article class="card" data-tags="serpent .io arène bots"><a class="thumb" href="games/snake-arena/"><img src="../assets/images/snake-arena/thumbnail.webp" alt="Snake Arena — Mangez les orbes, devenez énorme et piégez les serpents rivaux." width="1280" height="720" loading="lazy"><span class="ribbon">NOUVEAU</span></a><div class="card-body"><h3><a href="games/snake-arena/">Snake Arena</a></h3><span class="stars" aria-hidden="true">★★★★☆</span><p>Mangez les orbes, devenez énorme et piégez les serpents rivaux.</p><span class="cat-tag">Arcade</span></div></article><article class="card" data-tags="tri de vis boulons 100 niveaux"><a class="thumb" href="games/screw-sort-master/"><img src="../assets/images/screw-sort-master/thumbnail.webp" alt="Screw Sort Master — Dévissez les vis colorées dans les boîtes assorties sur 100 niveaux." width="1280" height="720" loading="lazy"><span class="ribbon">NOUVEAU</span></a><div class="card-body"><h3><a href="games/screw-sort-master/">Screw Sort Master</a></h3><span class="stars" aria-hidden="true">★★★★☆</span><p>Dévissez les vis colorées dans les boîtes assorties sur 100 niveaux.</p><span class="cat-tag">Puzzle</span></div></article><article class="card" data-tags="idle clicker tycoon gains hors ligne"><a class="thumb" href="games/capybara-tycoon/"><img src="../assets/images/capybara-tycoon/thumbnail.webp" alt="Capybara Tycoon — Touchez le capybara, bâtissez sa ville et gagnez même hors ligne." width="1280" height="720" loading="lazy"><span class="ribbon">NOUVEAU</span></a><div class="card-body"><h3><a href="games/capybara-tycoon/">Capybara Tycoon</a></h3><span class="stars" aria-hidden="true">★★★★★</span><p>Touchez le capybara, bâtissez sa ville et gagnez même hors ligne.</p><span class="cat-tag">Arcade</span></div></article></div>
   </section>
-
-  <section class="section" id="puzzle">
-    <div class="section-head"><span class="tag">Catégorie</span><h2>Jeux de Puzzle</h2><span class="game-count">9 jeux</span></div>
-    <div class="chips">
-      <a class="chip" href="#match-3">Match 3</a>
-      <a class="chip" href="#mahjong">Mahjong</a>
-      <a class="chip" href="#cards">Cartes</a>
-      <a class="chip" href="#cards">Solitaire</a>
-      <a class="chip" href="#puzzle">Puzzle</a>
-      <a class="chip" href="#arcade">Blocs</a>
-    </div>
-    <div class="grid">
-      <article class="card">
-        <a class="thumb" href="games/jewel-quest/"><img src="../assets/images/jewel-quest/thumbnail.webp" alt="Jewel Quest — jeu de puzzle gratuit en ligne" width="1280" height="720" loading="lazy"></a>
-        <div class="card-body">
-          <h3><a href="games/jewel-quest/">Jewel Quest</a></h3>
-          <p>Échangez les gemmes et créez des bombes de couleur sur 100 niveaux.</p>
-          <div class="card-meta"><span class="cat-tag">Puzzle</span><span class="cat-tag">Match-3</span></div>
-          <a class="play-btn small" href="games/jewel-quest/">Jouer</a>
-        </div>
-      </article>
-      <article class="card">
-        <a class="thumb" href="games/bubble-pop-kingdom/"><img src="../assets/images/bubble-pop-kingdom/thumbnail.webp" alt="Bubble Pop Kingdom — jeu de puzzle de tir de bulles gratuit en ligne" width="1280" height="720" loading="lazy"></a>
-        <div class="card-body">
-          <h3><a href="games/bubble-pop-kingdom/">Bubble Pop Kingdom</a></h3>
-          <p>Visez, tirez et éclatez les bulles assorties sur 120 niveaux colorés.</p>
-          <div class="card-meta"><span class="cat-tag">Puzzle</span><span class="cat-tag">Tir de bulles</span></div>
-          <a class="play-btn small" href="games/bubble-pop-kingdom/">Jouer</a>
-        </div>
-      </article>
-      <article class="card">
-        <a class="thumb" href="games/mahjong-garden/"><img src="../assets/images/mahjong-garden/thumbnail.webp" alt="Mahjong Garden — jeu de puzzle mahjong connect gratuit en ligne" width="1280" height="720" loading="lazy"></a>
-        <div class="card-body">
-          <h3><a href="games/mahjong-garden/">Mahjong Garden</a></h3>
-          <p>Reliez les tuiles identiques en deux virages max sur 90 niveaux.</p>
-          <div class="card-meta"><span class="cat-tag">Puzzle</span><span class="cat-tag">Mahjong</span></div>
-          <a class="play-btn small" href="games/mahjong-garden/">Jouer</a>
-        </div>
-      </article>
-      <article class="card">
-        <a class="thumb" href="games/solitaire-royal/"><img src="../assets/images/solitaire-royal/thumbnail.webp" alt="Solitaire Royal — jeu de puzzle solitaire gratuit en ligne" width="1280" height="720" loading="lazy"></a>
-        <div class="card-body">
-          <h3><a href="games/solitaire-royal/">Solitaire Royal</a></h3>
-          <p>Le solitaire Klondike classique, défi quotidien et indices.</p>
-          <div class="card-meta"><span class="cat-tag">Puzzle</span><span class="cat-tag">Solitaire</span></div>
-          <a class="play-btn small" href="games/solitaire-royal/">Jouer</a>
-        </div>
-      </article>
-      <article class="card">
-        <a class="thumb" href="games/santa-gift-rescue/"><img src="../assets/images/santa-gift-rescue/thumbnail.webp" alt="Santa Gift Rescue — jeu d’énigmes à broches de Noël gratuit en ligne" width="1280" height="720" loading="lazy"></a>
-        <div class="card-body">
-          <h3><a href="games/santa-gift-rescue/">Santa Gift Rescue</a></h3>
-          <p>Retirez les goupilles dorées dans le bon ordre pour livrer les cadeaux.</p>
-          <div class="card-meta"><span class="cat-tag">Puzzle</span><span class="cat-tag">Broches</span></div>
-          <a class="play-btn small" href="games/santa-gift-rescue/">Jouer</a>
-        </div>
-      </article>
-      <article class="card">
-        <a class="thumb" href="games/fruit-sort/"><img src="../assets/images/fruit-sort/thumbnail.webp" alt="Fruit Sort — jeu de puzzle de tri de fruits gratuit en ligne" width="1280" height="720" loading="lazy"></a>
-        <div class="card-body">
-          <h3><a href="games/fruit-sort/">Fruit Sort</a></h3>
-          <p>Versez les fruits entre les tubes jusqu&#x27;à trier chaque sorte — 100 niveaux.</p>
-          <div class="card-meta"><span class="cat-tag">Puzzle</span><span class="cat-tag">Tri</span></div>
-          <a class="play-btn small" href="games/fruit-sort/">Jouer</a>
-        </div>
-      </article>
-      <article class="card">
-        <a class="thumb" href="games/block-nova/"><img src="../assets/images/block-nova/thumbnail.webp" alt="Block Nova — jeu de puzzle de blocs gratuit en ligne" width="1280" height="720" loading="lazy"></a>
-        <div class="card-body">
-          <h3><a href="games/block-nova/">Block Nova</a></h3>
-          <p>Glissez les blocs sur la grille 10×10 et effacez lignes, colonnes et carrés.</p>
-          <div class="card-meta"><span class="cat-tag">Puzzle</span><span class="cat-tag">Blocs</span></div>
-          <a class="play-btn small" href="games/block-nova/">Jouer</a>
-        </div>
-      </article>
-      <article class="card">
-        <a class="thumb" href="games/fruit-merge/"><img src="../assets/images/fruit-merge/thumbnail.webp" alt="Fruit Merge — jeu de puzzle de fusion de fruits gratuit en ligne" width="1280" height="720" loading="lazy"></a>
-        <div class="card-body">
-          <h3><a href="games/fruit-merge/">Fruit Merge</a></h3>
-          <p>Laissez tomber les fruits, fusionnez-les et créez la pastèque géante.</p>
-          <div class="card-meta"><span class="cat-tag">Puzzle</span><span class="cat-tag">Fusion</span></div>
-          <a class="play-btn small" href="games/fruit-merge/">Jouer</a>
-        </div>
-      </article>
-      <article class="card">
-        <a class="thumb" href="games/screw-sort-master/"><img src="../assets/images/screw-sort-master/thumbnail.webp" alt="Screw Sort Master — jeu de puzzle de tri de vis gratuit en ligne, sans téléchargement" width="1280" height="720" loading="lazy"></a>
-        <div class="card-body">
-          <h3><a href="games/screw-sort-master/">Screw Sort Master</a></h3>
-          <p>Dévissez les vis colorées dans les boîtes assorties sur 100 niveaux.</p>
-          <div class="card-meta"><span class="cat-tag">Puzzle</span><span class="cat-tag">Tri de vis</span></div>
-          <a class="play-btn small" href="games/screw-sort-master/">Jouer</a>
-        </div>
-      </article>
-    </div>
-    <p class="coming-soon" style="margin-top:16px">Plus de jeux de puzzle très bientôt — de nouveaux titres sont ajoutés régulièrement.</p>
-  </section>
-
-  <section class="section" id="match-3">
-    <div class="section-head"><span class="tag">Catégorie</span><h2>Jeux de Match-3</h2><span class="game-count">1 jeu</span></div>
-    <div class="chips">
-      <a class="chip" href="#match-3">Joyaux</a>
-      <a class="chip" href="#match-3">Gemmes</a>
-      <a class="chip" href="#puzzle">Puzzle</a>
-      <a class="chip" href="#mahjong">Mahjong</a>
-    </div>
-    <div class="grid">
-      <article class="card">
-        <a class="thumb" href="games/jewel-quest/"><img src="../assets/images/jewel-quest/thumbnail.webp" alt="Jewel Quest — jeu de match-3 gratuit, sans téléchargement" width="1280" height="720" loading="lazy"></a>
-        <div class="card-body">
-          <h3><a href="games/jewel-quest/">Jewel Quest</a></h3>
-          <p>Échangez les gemmes et créez des bombes de couleur sur 100 niveaux.</p>
-          <div class="card-meta"><span class="cat-tag">Match-3</span><span class="cat-tag">100 niveaux</span></div>
-          <a class="play-btn small" href="games/jewel-quest/">Jouer</a>
-        </div>
-      </article>
-    </div>
-  </section>
-
-  <section class="section" id="mahjong">
-    <div class="section-head"><span class="tag">Catégorie</span><h2>Jeux de Mahjong</h2><span class="game-count">1 jeu</span></div>
-    <div class="chips">
-      <a class="chip" href="#mahjong">Mahjong Connect</a>
-      <a class="chip" href="#mahjong">Mahjong Solitaire</a>
-      <a class="chip" href="#puzzle">Tuiles</a>
-    </div>
-    <div class="grid">
-      <article class="card">
-        <a class="thumb" href="games/mahjong-garden/"><img src="../assets/images/mahjong-garden/thumbnail.webp" alt="Mahjong Garden — jeu de mahjong connect gratuit en ligne" width="1280" height="720" loading="lazy"></a>
-        <div class="card-body">
-          <h3><a href="games/mahjong-garden/">Mahjong Garden</a></h3>
-          <p>Reliez les tuiles identiques en deux virages max sur 90 niveaux.</p>
-          <div class="card-meta"><span class="cat-tag">Mahjong</span><span class="cat-tag">90 niveaux</span></div>
-          <a class="play-btn small" href="games/mahjong-garden/">Jouer</a>
-        </div>
-      </article>
-    </div>
-    <p class="coming-soon" style="margin-top:16px">Plus de jeux de mahjong très bientôt — de nouveaux titres sont ajoutés régulièrement.</p>
-  </section>
-
-  <section class="section" id="cards">
-    <div class="section-head"><span class="tag">Catégorie</span><h2>Jeux de Cartes</h2><span class="game-count">1 jeu</span></div>
-    <div class="chips">
-      <a class="chip" href="#cards">Solitaire</a>
-      <a class="chip" href="#cards">Klondike</a>
-      <a class="chip" href="#puzzle">Puzzle</a>
-    </div>
-        <div class="grid">
-      <article class="card">
-        <a class="thumb" href="games/solitaire-royal/"><img src="../assets/images/solitaire-royal/thumbnail.webp" alt="Solitaire Royal — jeu de solitaire Klondike gratuit en ligne" width="1280" height="720" loading="lazy"></a>
-        <div class="card-body">
-          <h3><a href="games/solitaire-royal/">Solitaire Royal</a></h3>
-          <p>Le solitaire Klondike classique, défi quotidien et indices.</p>
-          <div class="card-meta"><span class="cat-tag">Cartes</span><span class="cat-tag">Solitaire</span></div>
-          <a class="play-btn small" href="games/solitaire-royal/">Jouer</a>
-        </div>
-      </article>
-    </div>
-    <p class="coming-soon" style="margin-top:16px">Plus de jeux de cartes très bientôt — de nouveaux titres sont ajoutés régulièrement.</p>
-  </section>
-
-  <section class="section" id="racing">
-    <div class="section-head"><span class="tag">Catégorie</span><h2>Jeux de Course</h2><span class="game-count">1 jeu</span></div>
-    <div class="grid">
-      <article class="card">
-        <a class="thumb" href="games/traffic-racer/"><img src="../assets/images/traffic-racer/thumbnail.webp" alt="Traffic Racer — jeu de course sur autoroute gratuit en ligne" width="1280" height="720" loading="lazy"></a>
-        <div class="card-body">
-          <h3><a href="games/traffic-racer/">Traffic Racer</a></h3>
-          <p>Slalomez dans le trafic, activez le nitro et débloquez 6 voitures.</p>
-          <div class="card-meta"><span class="cat-tag">Course</span><span class="cat-tag">Conduite</span></div>
-          <a class="play-btn small" href="games/traffic-racer/">Jouer</a>
-        </div>
-      </article>
-    </div>
-    <p class="coming-soon" style="margin-top:16px">Plus de jeux de course très bientôt — de nouveaux titres sont ajoutés régulièrement.</p>
-  </section>
-
-  <section class="section" id="arcade">
-    <div class="section-head"><span class="tag">Catégorie</span><h2>Jeux d'Arcade</h2><span class="game-count">5 jeux</span></div>
-    <div class="grid">
-      <article class="card">
-        <a class="thumb" href="games/bubble-pop-kingdom/"><img src="../assets/images/bubble-pop-kingdom/thumbnail.webp" alt="Bubble Pop Kingdom — jeu d'arcade de tir de bulles gratuit en ligne" width="1280" height="720" loading="lazy"></a>
-        <div class="card-body">
-          <h3><a href="games/bubble-pop-kingdom/">Bubble Pop Kingdom</a></h3>
-          <p>Visez, tirez et éclatez les bulles assorties sur 120 niveaux colorés.</p>
-          <div class="card-meta"><span class="cat-tag">Arcade</span><span class="cat-tag">Tir de bulles</span></div>
-          <a class="play-btn small" href="games/bubble-pop-kingdom/">Jouer</a>
-        </div>
-      </article>
-      <article class="card">
-        <a class="thumb" href="games/knife-master/"><img src="../assets/images/knife-master/thumbnail.webp" alt="Knife Master — jeu d'arcade de lancer de couteaux gratuit en ligne" width="1280" height="720" loading="lazy"></a>
-        <div class="card-body">
-          <h3><a href="games/knife-master/">Knife Master</a></h3>
-          <p>Lancez vos couteaux dans la bûche tournante — 75 étapes avec boss.</p>
-          <div class="card-meta"><span class="cat-tag">Arcade</span><span class="cat-tag">Lancer de couteaux</span></div>
-          <a class="play-btn small" href="games/knife-master/">Jouer</a>
-        </div>
-      </article>
-      <article class="card">
-        <a class="thumb" href="games/subway-sprint/"><img src="../assets/images/subway-sprint/thumbnail.webp" alt="Subway Sprint — jeu d'arcade de course infinie gratuit en ligne" width="1280" height="720" loading="lazy"></a>
-        <div class="card-body">
-          <h3><a href="games/subway-sprint/">Subway Sprint</a></h3>
-          <p>Esquivez les trains, sautez les barrières et ramassez les pièces en 3D.</p>
-          <div class="card-meta"><span class="cat-tag">Arcade</span><span class="cat-tag">Course</span></div>
-          <a class="play-btn small" href="games/subway-sprint/">Jouer</a>
-        </div>
-      </article>
-      <article class="card">
-        <a class="thumb" href="games/snake-arena/"><img src="../assets/images/snake-arena/thumbnail.webp" alt="Snake Arena — jeu d'arcade de serpent .io gratuit en ligne, sans téléchargement" width="1280" height="720" loading="lazy"></a>
-        <div class="card-body">
-          <h3><a href="games/snake-arena/">Snake Arena</a></h3>
-          <p>Mangez les orbes, devenez énorme et piégez les serpents rivaux.</p>
-          <div class="card-meta"><span class="cat-tag">Arcade</span><span class="cat-tag">Serpent .io</span></div>
-          <a class="play-btn small" href="games/snake-arena/">Jouer</a>
-        </div>
-      </article>
-      <article class="card">
-        <a class="thumb" href="games/capybara-tycoon/"><img src="../assets/images/capybara-tycoon/thumbnail.webp" alt="Capybara Tycoon — jeu idle clicker gratuit en ligne, sans téléchargement" width="1280" height="720" loading="lazy"></a>
-        <div class="card-body">
-          <h3><a href="games/capybara-tycoon/">Capybara Tycoon</a></h3>
-          <p>Touchez le capybara, bâtissez sa ville et gagnez même hors ligne.</p>
-          <div class="card-meta"><span class="cat-tag">Arcade</span><span class="cat-tag">Idle Clicker</span></div>
-          <a class="play-btn small" href="games/capybara-tycoon/">Jouer</a>
-        </div>
-      </article>
-
-    </div>
-    <p class="coming-soon" style="margin-top:16px">Plus de jeux d'arcade très bientôt — de nouveaux titres sont ajoutés régulièrement.</p>
-  </section>
-
-  <section class="section" id="girls">
-    <div class="section-head"><span class="tag">Catégorie</span><h2>Jeux de Filles</h2></div>
-    <p class="coming-soon">Plus de jeux très bientôt — de nouveaux titres pour tous les goûts sont ajoutés régulièrement.</p>
-  </section>
-
-  <section class="section" id="sports">
-    <div class="section-head"><span class="tag">Catégorie</span><h2>Jeux de Sports</h2></div>
-    <p class="coming-soon">Plus de jeux très bientôt — les jeux de sports arrivent. De nouveaux jeux sont ajoutés régulièrement.</p>
-  </section>
-
-  <section class="about-block" id="about-goplaynova">
-    <h2>Qu'est-ce que GoPlayNova ?</h2>
+  <section class="seo-card">
+    <h1>Jeux Gratuits en Ligne — Jouez Sans Téléchargement</h1>
     <p>GoPlayNova est un portail de jeux gratuits en ligne où vous pouvez jouer à des jeux HTML5 par navigateur, instantanément — sans téléchargement, sans installation et sans inscription. Chaque jeu fonctionne directement dans votre navigateur : vous pouvez commencer à jouer en quelques secondes sur votre téléphone, votre tablette ou votre ordinateur, à la maison ou en déplacement.</p>
-    <p>Notre catalogue grandit semaine après semaine, à commencer par Jewel Quest, une aventure puzzle en match-3 de 100 niveaux, Bubble Pop Kingdom, un jeu de tir de bulles de 120 niveaux, et Mahjong Garden, un jeu de mahjong connect de 90 niveaux, et Solitaire Royal, un solitaire Klondike classique avec un défi quotidien, et Santa Gift Rescue, un jeu d’énigmes à broches de Noël en 60 niveaux, et Fruit Sort, un puzzle de tri de fruits en tubes de 100 niveaux, et Block Nova, un puzzle de blocs de 60 niveaux avec un mode infini, Fruit Merge, un jeu de fusion de fruits avec un mode infini et 30 niveaux de défi, Traffic Racer, un jeu de course sur autoroute avec un mode infini, 40 missions et six voitures de sport à débloquer, Knife Master, un jeu d'arcade de lancer de couteaux avec 75 niveaux, des cibles boss et 10 couteaux à collectionner, Subway Sprint, un runner sans fin à 3 voies avec 40 missions, un défi quotidien et 6 coureurs à débloquer, et Snake Arena, un jeu d'arène de serpent .io avec 30 missions, un défi quotidien et 10 skins à débloquer. Nous nous concentrons sur les catégories que les joueurs préfèrent : match-3 et jeux de joyaux, mahjong, solitaire et classiques des cartes, jeux de bulles, puzzles de blocs, jeux de fusion, course et arcade — et chaque jeu est entièrement gratuit, avec votre progression sauvegardée dans votre propre navigateur. Screw Sort Master, un puzzle de tri de vis avec 100 niveaux, des vis verrouillées et gelées et des thèmes de plaques à débloquer, et Capybara Tycoon, un mignon idle clicker avec 10 niveaux de générateurs, des événements de capybara doré, du prestige et des gains hors ligne, ont également rejoint la bibliothèque.</p>
-    <p>GoPlayNova est disponible en anglais, arabe et français. Choisissez un jeu, appuyez sur Jouer, et amusez-vous — c'est tout.</p>
+    <div class="seo-more" id="seoMore" hidden><p>Notre catalogue grandit semaine après semaine : Jewel Quest, aventure match-3 de 100 niveaux ; Bubble Pop Kingdom, tir de bulles de 120 niveaux ; Mahjong Garden, 90 niveaux ; Solitaire Royal et son défi quotidien ; Santa Gift Rescue, Fruit Sort, Block Nova, Fruit Merge, Traffic Racer, Knife Master, le runner 3D Subway Sprint, Snake Arena, Screw Sort Master et l&#x27;idle clicker Capybara Tycoon. Nous misons sur les catégories préférées des joueurs — puzzle, match-3, mahjong, cartes, course et arcade — et chaque jeu est gratuit, progression sauvegardée dans votre navigateur.</p><p>GoPlayNova est disponible en anglais, arabe et français. Choisissez un jeu, appuyez sur Jouer, et amusez-vous — c&#x27;est tout.</p></div>
+    <button class="read-more" id="seoToggle" type="button" aria-expanded="false"
+      data-more="Lire la suite" data-less="Réduire">Lire la suite</button>
   </section>
 </main>
-
 <footer class="site-footer">
   <div class="footer-in">
     <div>
-      <div class="footer-brand"><img src="../assets/images/ui/logo.png" alt="Logo GoPlayNova" width="34" height="34"><span class="logo">GoPlayNova</span></div>
+      <div class="footer-brand"><img src="../assets/images/ui/logo.png" alt="GoPlayNova logo" width="34" height="34"><span class="logo">GoPlayNova</span></div>
       <p class="footer-about">Des jeux gratuits en ligne dans votre navigateur — sans téléchargement ni inscription. Jouez sur mobile et ordinateur, en anglais, arabe et français.</p>
     </div>
-    <nav aria-label="Catégories de jeux">
-      <h4>Catégories</h4>
-      <ul>
-        <li><a href="#most-played">Les plus joués</a></li>
-        <li><a href="#all-games">Tous les jeux</a></li>
-        <li><a href="#puzzle">Puzzle</a></li>
-        <li><a href="#match-3">Match-3</a></li>
-        <li><a href="#mahjong">Mahjong</a></li>
-        <li><a href="#cards">Cartes</a></li>
-        <li><a href="#racing">Course</a></li>
-        <li><a href="#arcade">Arcade</a></li>
-        <li><a href="#sports">Sports</a></li>
-      </ul>
-    </nav>
-    <nav aria-label="Légal">
-      <h4>Légal</h4>
-      <ul>
-        <li><a href="privacy.html">Politique de confidentialité</a></li>
-        <li><a href="terms.html">Conditions d'utilisation</a></li>
-        <li><a href="about.html">À propos</a></li>
-        <li><a href="contact.html">Contact</a></li>
-        <li><a href="cookies.html">Politique relative aux cookies</a></li>
-      </ul>
-    </nav>
-    <nav aria-label="Langues">
-      <h4>Langues</h4>
-      <ul>
-        <li><a href="../">English</a></li>
-        <li><a href="../ar/">العربية</a></li>
-        <li><a href="./">Français</a></li>
-      </ul>
-    </nav>
+    <nav aria-label="Catégories"><h4>Catégories</h4><ul>
+      <li><a href="./#most-played">Les plus joués</a></li>
+      <li><a href="./#all-games">Tous les jeux</a></li><li><a href="categories/puzzle/">Puzzle</a></li><li><a href="categories/arcade/">Arcade</a></li><li><a href="categories/match-3/">Match-3</a></li><li><a href="categories/mahjong/">Mahjong</a></li><li><a href="categories/cards/">Cartes</a></li><li><a href="categories/racing/">Course</a></li></ul></nav>
+    <nav aria-label="Légal"><h4>Légal</h4><ul><li><a href="privacy.html">Politique de confidentialité</a></li><li><a href="terms.html">Conditions d&#x27;utilisation</a></li><li><a href="about.html">À propos</a></li><li><a href="contact.html">Contact</a></li><li><a href="cookies.html">Politique relative aux cookies</a></li></ul></nav>
+    <nav aria-label="Langues"><h4>Langues</h4><ul><li><a href="../">English</a></li><li><a href="../ar/">العربية</a></li><li><a href="./">Français</a></li></ul></nav>
   </div>
-  <div class="footer-bottom">
-    <span>© 2026 GoPlayNova. Tous droits réservés.</span>
-    <span>Jeux gratuits en ligne — sans téléchargement ni inscription.</span>
-  </div>
+  <div class="footer-bottom"><span>© 2026 GoPlayNova. Tous droits réservés.</span><span>Jeux gratuits en ligne — sans téléchargement, sans inscription.</span></div>
 </footer>
-<script src="../assets/js/main.js"></script>
 <script src="../assets/js/site.js"></script>
+<script src="../assets/js/portal.js"></script>
 </body>
 </html>

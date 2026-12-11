@@ -19,15 +19,41 @@
 <body>
 <header class="site-header">
   <div class="header-in">
-    <a class="brand" href="./"><img src="../assets/images/ui/logo.png" alt="Logo GoPlayNova" width="34" height="34"><span class="logo">GoPlayNova</span></a>
-    <nav class="cat-nav" aria-label="Catégories de jeux"><a href="./#most-played">Les plus joués</a><a href="./#all-games">Tous les jeux</a><a href="./#puzzle">Puzzle</a><a href="./#match-3">Match-3</a><a href="./#mahjong">Mahjong</a><a href="./#cards">Cartes</a><a href="./#racing">Course</a><a href="./#arcade">Arcade</a><a href="./#sports">Sports</a></nav>
+    <button class="icon-btn" id="menuBtn" type="button" aria-label="Menu" aria-expanded="false" aria-controls="drawer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z" fill="currentColor"/></svg></button>
+    <a class="brand" href="./"><img src="../assets/images/ui/logo.png" alt="GoPlayNova logo" width="34" height="34"><span class="logo">GoPlayNova</span></a>
     <div class="header-actions">
+      <button class="icon-btn" id="searchBtn" type="button" aria-label="Rechercher des jeux" aria-expanded="false" aria-controls="searchBar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 2a8 8 0 1 0 4.9 14.3l5 5 1.4-1.4-5-5A8 8 0 0 0 10 2zm0 2a6 6 0 1 1 0 12 6 6 0 0 1 0-12z" fill="currentColor"/></svg></button>
       <button class="icon-btn" id="themeBtn" type="button" aria-label="Light mode" title="Light mode">☀️</button>
       <button class="icon-btn" id="langCycle" type="button" data-next="../cookies.html" aria-label="Switch language">🌐 FR</button>
     </div>
   </div>
+  <div class="search-bar" id="searchBar" hidden>
+    <div class="search-in">
+      <input type="search" id="searchInput" placeholder="Rechercher un jeu…" aria-label="Rechercher des jeux" autocomplete="off">
+      <div class="search-results" id="searchResults" role="listbox" aria-label="Résultats"></div>
+    </div>
+  </div>
 </header>
-
+<div class="scrim" id="scrim" hidden></div>
+<aside class="drawer" id="drawer" aria-label="Menu">
+  <div class="drawer-head">
+    <a class="brand" href="./"><img src="../assets/images/ui/logo.png" alt="" width="32" height="32"><span class="logo">GoPlayNova</span></a>
+    <button class="icon-btn" id="drawerClose" type="button" aria-label="Fermer">✕</button>
+  </div>
+  <nav class="drawer-nav">
+    <a class="drawer-link" href="./#new-games"><span class="cat-ico" style="--ico:#ffd94d"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.4 7.2L22 12l-7.6 2.8L12 22l-2.4-7.2L2 12l7.6-2.8L12 2z" fill="currentColor"/></svg></span><span>Nouveaux jeux</span></a>
+    <a class="drawer-link" href="./#most-played"><span class="cat-ico" style="--ico:#fb7185"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h14v2h3v4a5 5 0 0 1-5 5h-.4A6 6 0 0 1 13 17.9V20h4v2H7v-2h4v-2.1A6 6 0 0 1 7.4 14H7a5 5 0 0 1-5-5V5h3V3zm0 4H4v2a3 3 0 0 0 3 3V7zm14 0v5a3 3 0 0 0 3-3V7h-3z" fill="currentColor"/></svg></span><span>Les plus joués</span></a>
+    <a class="drawer-link" href="./#all-games"><span class="cat-ico" style="--ico:#22d3ee"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h7v7H4zm9 0h7v7h-7zM4 13h7v7H4zm9 0h7v7h-7z" fill="currentColor"/></svg></span><span>Tous les jeux</span><span class="count">14</span></a>
+    <h4>Catégories</h4>
+    <a class="drawer-link" href="categories/puzzle/"><span class="cat-ico" style="--ico:#8b5cf6"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 3a2 2 0 0 1 4 0v2h5a2 2 0 0 1 2 2v5h-2a2 2 0 1 0 0 4h2v5a2 2 0 0 1-2 2h-5v-2a2 2 0 1 0-4 0v2H4a2 2 0 0 1-2-2v-5h2a2 2 0 1 0 0-4H2V7a2 2 0 0 1 2-2h5V3z" fill="currentColor"/></svg></span><span>Puzzle</span><span class="count">9</span></a><a class="drawer-link" href="categories/arcade/"><span class="cat-ico" style="--ico:#22d3ee"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 11a5 5 0 0 1 10 0v3h3a2 2 0 0 1 2 2v3a3 3 0 0 1-3 3H5a3 3 0 0 1-3-3v-3a2 2 0 0 1 2-2h3v-3zm5-9a3 3 0 0 1 3 3v6h-6V5a3 3 0 0 1 3-3z" fill="currentColor"/></svg></span><span>Arcade</span><span class="count">5</span></a><a class="drawer-link" href="categories/match-3/"><span class="cat-ico" style="--ico:#ec4899"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l7 6-7 14L5 8l7-6zm0 3.2L8.6 8h6.8L12 5.2zM7 10l5 8.4L17 10H7z" fill="currentColor"/></svg></span><span>Match-3</span><span class="count">1</span></a><a class="drawer-link" href="categories/mahjong/"><span class="cat-ico" style="--ico:#34d399"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h14a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2zm7 4l4 5-4 5-4-5 4-5z" fill="currentColor"/></svg></span><span>Mahjong</span><span class="count">1</span></a><a class="drawer-link" href="categories/cards/"><span class="cat-ico" style="--ico:#f59e0b"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2zm6 4l2.2 4.4L19 12l-4.8.6L12 17l-2.2-4.4L5 12l4.8-.6L12 7z" fill="currentColor"/></svg></span><span>Cartes</span><span class="count">1</span></a><a class="drawer-link" href="categories/racing/"><span class="cat-ico" style="--ico:#fb7185"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 21V4a1 1 0 0 1 1-1h11l-2.5 4L17 11H7v10H5z" fill="currentColor"/></svg></span><span>Course</span><span class="count">1</span></a>
+    <h4>Légal</h4>
+    <a class="drawer-link plain" href="privacy.html">Politique de confidentialité</a><a class="drawer-link plain" href="terms.html">Conditions d&#x27;utilisation</a><a class="drawer-link plain" href="about.html">À propos</a><a class="drawer-link plain" href="contact.html">Contact</a><a class="drawer-link plain" href="cookies.html">Politique relative aux cookies</a>
+    <h4>Langues</h4>
+    <a class="drawer-link plain" href="../cookies.html">English</a><a class="drawer-link plain" href="../ar/cookies.html">العربية</a><a class="drawer-link plain active" href="cookies.html">Français</a>
+  </nav>
+  <p class="drawer-foot">© 2026 GoPlayNova. Tous droits réservés.</p>
+</aside>
+<script type="application/json" id="gpn-search-index">[{"t": "Jewel Quest", "h": "games/jewel-quest/", "i": "../assets/images/jewel-quest/thumbnail.webp", "k": "jewel quest match-3 puzzle match-3 joyaux 100 niveaux jewel quest", "c": "Match-3"}, {"t": "Bubble Pop Kingdom", "h": "games/bubble-pop-kingdom/", "i": "../assets/images/bubble-pop-kingdom/thumbnail.webp", "k": "bubble pop kingdom puzzle arcade tir de bulles 120 niveaux bubble pop kingdom", "c": "Puzzle"}, {"t": "Mahjong Garden", "h": "games/mahjong-garden/", "i": "../assets/images/mahjong-garden/thumbnail.webp", "k": "mahjong garden mahjong puzzle mahjong connect tuiles 90 niveaux mahjong garden", "c": "Mahjong"}, {"t": "Solitaire Royal", "h": "games/solitaire-royal/", "i": "../assets/images/solitaire-royal/thumbnail.webp", "k": "solitaire royal cartes puzzle solitaire klondike défi quotidien solitaire royal", "c": "Cartes"}, {"t": "Santa Gift Rescue", "h": "games/santa-gift-rescue/", "i": "../assets/images/santa-gift-rescue/thumbnail.webp", "k": "santa gift rescue puzzle goupilles noël 60 niveaux santa gift rescue", "c": "Puzzle"}, {"t": "Fruit Sort", "h": "games/fruit-sort/", "i": "../assets/images/fruit-sort/thumbnail.webp", "k": "fruit sort puzzle tri tubes 100 niveaux fruit sort", "c": "Puzzle"}, {"t": "Block Nova", "h": "games/block-nova/", "i": "../assets/images/block-nova/thumbnail.webp", "k": "block nova puzzle blocs 10×10 sans fin block nova", "c": "Puzzle"}, {"t": "Fruit Merge", "h": "games/fruit-merge/", "i": "../assets/images/fruit-merge/thumbnail.webp", "k": "fruit merge puzzle fusion pastèque sans fin fruit merge", "c": "Puzzle"}, {"t": "Traffic Racer", "h": "games/traffic-racer/", "i": "../assets/images/traffic-racer/thumbnail.webp", "k": "traffic racer course course conduite nitro traffic racer", "c": "Course"}, {"t": "Knife Master", "h": "games/knife-master/", "i": "../assets/images/knife-master/thumbnail.webp", "k": "knife master arcade lancer de couteaux timing 75 étapes knife master", "c": "Arcade"}, {"t": "Subway Sprint", "h": "games/subway-sprint/", "i": "../assets/images/subway-sprint/thumbnail.webp", "k": "subway sprint arcade runner 3d trains subway sprint", "c": "Arcade"}, {"t": "Snake Arena", "h": "games/snake-arena/", "i": "../assets/images/snake-arena/thumbnail.webp", "k": "snake arena arcade serpent .io arène bots snake arena", "c": "Arcade"}, {"t": "Screw Sort Master", "h": "games/screw-sort-master/", "i": "../assets/images/screw-sort-master/thumbnail.webp", "k": "screw sort master puzzle tri de vis boulons 100 niveaux screw sort master", "c": "Puzzle"}, {"t": "Capybara Tycoon", "h": "games/capybara-tycoon/", "i": "../assets/images/capybara-tycoon/thumbnail.webp", "k": "capybara tycoon arcade idle clicker tycoon gains hors ligne capybara tycoon", "c": "Arcade"}]</script>
 <main class="page">
   <h1>Politique relative aux cookies</h1>
   <p class="updated">Dernière mise à jour : 10 décembre 2026</p>
@@ -61,47 +87,18 @@
 <footer class="site-footer">
   <div class="footer-in">
     <div>
-      <div class="footer-brand"><img src="../assets/images/ui/logo.png" alt="Logo GoPlayNova" width="34" height="34"><span class="logo">GoPlayNova</span></div>
+      <div class="footer-brand"><img src="../assets/images/ui/logo.png" alt="GoPlayNova logo" width="34" height="34"><span class="logo">GoPlayNova</span></div>
       <p class="footer-about">Des jeux gratuits en ligne dans votre navigateur — sans téléchargement ni inscription. Jouez sur mobile et ordinateur, en anglais, arabe et français.</p>
     </div>
-    <nav aria-label="Catégories de jeux">
-      <h4>Catégories</h4>
-      <ul>
-        <li><a href="./#most-played">Les plus joués</a></li>
-        <li><a href="./#all-games">Tous les jeux</a></li>
-        <li><a href="./#puzzle">Puzzle</a></li>
-        <li><a href="./#match-3">Match-3</a></li>
-        <li><a href="./#mahjong">Mahjong</a></li>
-        <li><a href="./#cards">Cartes</a></li>
-        <li><a href="./#racing">Course</a></li>
-        <li><a href="./#arcade">Arcade</a></li>
-        <li><a href="./#sports">Sports</a></li>
-      </ul>
-    </nav>
-    <nav aria-label="Légal">
-      <h4>Légal</h4>
-      <ul>
-        <li><a href="privacy.html">Politique de confidentialité</a></li>
-        <li><a href="terms.html">Conditions d'utilisation</a></li>
-        <li><a href="about.html">À propos</a></li>
-        <li><a href="contact.html">Contact</a></li>
-        <li><a href="cookies.html">Politique relative aux cookies</a></li>
-      </ul>
-    </nav>
-    <nav aria-label="Langues">
-      <h4>Langues</h4>
-      <ul>
-        <li><a href="../cookies.html">English</a></li>
-        <li><a href="../ar/cookies.html">العربية</a></li>
-        <li><a href="cookies.html">Français</a></li>
-      </ul>
-    </nav>
+    <nav aria-label="Catégories"><h4>Catégories</h4><ul>
+      <li><a href="./#most-played">Les plus joués</a></li>
+      <li><a href="./#all-games">Tous les jeux</a></li><li><a href="categories/puzzle/">Puzzle</a></li><li><a href="categories/arcade/">Arcade</a></li><li><a href="categories/match-3/">Match-3</a></li><li><a href="categories/mahjong/">Mahjong</a></li><li><a href="categories/cards/">Cartes</a></li><li><a href="categories/racing/">Course</a></li></ul></nav>
+    <nav aria-label="Légal"><h4>Légal</h4><ul><li><a href="privacy.html">Politique de confidentialité</a></li><li><a href="terms.html">Conditions d&#x27;utilisation</a></li><li><a href="about.html">À propos</a></li><li><a href="contact.html">Contact</a></li><li><a href="cookies.html">Politique relative aux cookies</a></li></ul></nav>
+    <nav aria-label="Langues"><h4>Langues</h4><ul><li><a href="../">English</a></li><li><a href="../ar/">العربية</a></li><li><a href="./">Français</a></li></ul></nav>
   </div>
-  <div class="footer-bottom">
-    <span>© 2026 GoPlayNova. Tous droits réservés.</span>
-    <span>Jeux gratuits en ligne — sans téléchargement ni inscription.</span>
-  </div>
+  <div class="footer-bottom"><span>© 2026 GoPlayNova. Tous droits réservés.</span><span>Jeux gratuits en ligne — sans téléchargement, sans inscription.</span></div>
 </footer>
 <script src="../assets/js/site.js"></script>
+<script src="../assets/js/portal.js"></script>
 </body>
 </html>

@@ -1,0 +1,655 @@
+#!/usr/bin/env python3
+"""GoPlayNova portal generator — Y8-inspired layout, GoPlayNova identity.
+
+One template source -> homepages, category pages, legal-page chrome and
+game-page below-stage sections in EN / AR (Fusha) / FR.
+Game play code is never touched: on game pages only the <section
+class="game-info"> additions (between gpn-below markers), the footer and a
+portal.js include are managed here.
+
+Run from repo root:  python3 tools/build_portal.py
+"""
+import html
+import json
+import os
+import re
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+BASE = "https://rachidsayagh-star.github.io/goplaynova"
+LANGS = ["en", "ar", "fr"]
+TODAY = "2026-12-11"
+
+# ---------------------------------------------------------------- data ----
+# slug, title, categories, stars (editorial), is_new, genre tags per lang,
+# short description per lang
+GAMES = [
+    ("jewel-quest", "Jewel Quest", ["match-3", "puzzle"], 5, False,
+     {"en": ["Match-3", "Jewels", "100 levels"], "ar": ["مطابقة ثلاثية", "جواهر", "100 مستوى"], "fr": ["Match-3", "Joyaux", "100 niveaux"]},
+     {"en": "Swap sparkling gems and forge color bombs across 100 temple levels.",
+      "ar": "بادِل الجواهر المتلألئة واصنع قنابل الألوان عبر 100 مستوى في المعبد.",
+      "fr": "Échangez les gemmes et créez des bombes de couleur sur 100 niveaux."}),
+    ("bubble-pop-kingdom", "Bubble Pop Kingdom", ["puzzle", "arcade"], 5, False,
+     {"en": ["Bubble Shooter", "120 levels"], "ar": ["إطلاق فقاعات", "120 مستوى"], "fr": ["Tir de bulles", "120 niveaux"]},
+     {"en": "Aim, shoot and pop matching bubbles across 120 colorful levels.",
+      "ar": "صوّب وأطلق وفرقع الفقاعات المتطابقة عبر 120 مستوى ملونًا.",
+      "fr": "Visez, tirez et éclatez les bulles assorties sur 120 niveaux colorés."}),
+    ("mahjong-garden", "Mahjong Garden", ["mahjong", "puzzle"], 5, False,
+     {"en": ["Mahjong Connect", "Tiles", "90 levels"], "ar": ["ربط ماهجونغ", "بلاطات", "90 مستوى"], "fr": ["Mahjong Connect", "Tuiles", "90 niveaux"]},
+     {"en": "Link matching tiles with two turns or less across 90 garden levels.",
+      "ar": "صِل البلاطات المتطابقة بمنعطفين أو أقل عبر 90 مستوى في الحديقة.",
+      "fr": "Reliez les tuiles identiques en deux virages max sur 90 niveaux."}),
+    ("solitaire-royal", "Solitaire Royal", ["cards", "puzzle"], 5, False,
+     {"en": ["Solitaire", "Klondike", "Daily challenge"], "ar": ["سوليتير", "كلوندايك", "تحدٍّ يومي"], "fr": ["Solitaire", "Klondike", "Défi quotidien"]},
+     {"en": "Classic Klondike solitaire with royal art, daily challenge and hints.",
+      "ar": "سوليتير كلوندايك الكلاسيكية برسوم ملكية وتحدٍّ يومي وتلميحات.",
+      "fr": "Le solitaire Klondike classique, défi quotidien et indices."}),
+    ("santa-gift-rescue", "Santa Gift Rescue", ["puzzle"], 4, False,
+     {"en": ["Pull the Pin", "Christmas", "60 levels"], "ar": ["سحب المسامير", "عيد الميلاد", "60 مستوى"], "fr": ["Goupilles", "Noël", "60 niveaux"]},
+     {"en": "Pull the golden pins in the right order to drop gifts to Santa.",
+      "ar": "اسحب المسامير الذهبية بالترتيب الصحيح لإسقاط الهدايا إلى بابا نويل.",
+      "fr": "Retirez les goupilles dorées dans le bon ordre pour livrer les cadeaux."}),
+    ("fruit-sort", "Fruit Sort", ["puzzle"], 4, False,
+     {"en": ["Sorting", "Tubes", "100 levels"], "ar": ["فرز", "أنابيب", "100 مستوى"], "fr": ["Tri", "Tubes", "100 niveaux"]},
+     {"en": "Pour fruits between tubes until each tube holds one kind — 100 levels.",
+      "ar": "اسكب الفواكه بين الأنابيب حتى يحتوي كل أنبوب على نوع واحد — 100 مستوى.",
+      "fr": "Versez les fruits entre les tubes jusqu'à trier chaque sorte — 100 niveaux."}),
+    ("block-nova", "Block Nova", ["puzzle"], 4, False,
+     {"en": ["Blocks", "10×10", "Endless"], "ar": ["مكعبات", "10×10", "لا نهائي"], "fr": ["Blocs", "10×10", "Sans fin"]},
+     {"en": "Drag gem blocks onto the 10×10 board and clear rows, columns and squares.",
+      "ar": "اسحب المكعبات إلى لوحة 10×10 وامسح الصفوف والأعمدة والمربعات.",
+      "fr": "Glissez les blocs sur la grille 10×10 et effacez lignes, colonnes et carrés."}),
+    ("fruit-merge", "Fruit Merge", ["puzzle"], 5, False,
+     {"en": ["Merge", "Watermelon", "Endless"], "ar": ["دمج", "بطيخ", "لا نهائي"], "fr": ["Fusion", "Pastèque", "Sans fin"]},
+     {"en": "Drop fruits, merge pairs and grow the giant watermelon.",
+      "ar": "أسقط الفواكه وادمج المتشابهة حتى تصنع البطيخة العملاقة.",
+      "fr": "Laissez tomber les fruits, fusionnez-les et créez la pastèque géante."}),
+    ("traffic-racer", "Traffic Racer", ["racing"], 4, False,
+     {"en": ["Racing", "Driving", "Nitro"], "ar": ["سباقات", "قيادة", "نيترو"], "fr": ["Course", "Conduite", "Nitro"]},
+     {"en": "Weave through highway traffic, hit nitro and unlock 6 sports cars.",
+      "ar": "تغلغل بين سيارات الطريق السريع وفعّل النيترو وافتح 6 سيارات رياضية.",
+      "fr": "Slalomez dans le trafic, activez le nitro et débloquez 6 voitures."}),
+    ("knife-master", "Knife Master", ["arcade"], 4, False,
+     {"en": ["Knife Throwing", "Timing", "75 stages"], "ar": ["رمي سكاكين", "توقيت", "75 مرحلة"], "fr": ["Lancer de couteaux", "Timing", "75 étapes"]},
+     {"en": "Time your throws into the spinning log — 75 stages with boss targets.",
+      "ar": "وقّت رمياتك في الجذع الدوّار — 75 مرحلة بأهداف زعماء.",
+      "fr": "Lancez vos couteaux dans la bûche tournante — 75 étapes avec boss."}),
+    ("subway-sprint", "Subway Sprint", ["arcade"], 5, True,
+     {"en": ["Runner", "3D", "Trains"], "ar": ["عدّاء", "ثلاثي الأبعاد", "قطارات"], "fr": ["Runner", "3D", "Trains"]},
+     {"en": "Dodge trains, jump barriers and grab coins in real-time 3D.",
+      "ar": "تفادَ القطارات واقفز فوق الحواجز واجمع العملات بثلاثة أبعاد حقيقية.",
+      "fr": "Esquivez les trains, sautez les barrières et ramassez les pièces en 3D."}),
+    ("snake-arena", "Snake Arena", ["arcade"], 4, True,
+     {"en": [".io Snake", "Arena", "Bots"], "ar": ["ثعبان", "ساحة", "بوتات"], "fr": ["Serpent .io", "Arène", "Bots"]},
+     {"en": "Eat glowing orbs, grow huge and trap rival snakes in the arena.",
+      "ar": "كُل الكرات المتوهجة واكبر واحبس الثعابين المنافسة في الساحة.",
+      "fr": "Mangez les orbes, devenez énorme et piégez les serpents rivaux."}),
+    ("screw-sort-master", "Screw Sort Master", ["puzzle"], 4, True,
+     {"en": ["Screw Sort", "Bolts", "100 levels"], "ar": ["فرز براغي", "مسامير", "100 مستوى"], "fr": ["Tri de vis", "Boulons", "100 niveaux"]},
+     {"en": "Unscrew colored screws into matching toolboxes across 100 levels.",
+      "ar": "فكّ البراغي الملونة في صناديق الأدوات المطابقة عبر 100 مستوى.",
+      "fr": "Dévissez les vis colorées dans les boîtes assorties sur 100 niveaux."}),
+    ("capybara-tycoon", "Capybara Tycoon", ["arcade"], 5, True,
+     {"en": ["Idle Clicker", "Tycoon", "Offline earnings"], "ar": ["نقر وخمول", "إمبراطورية", "أرباح الغياب"], "fr": ["Idle Clicker", "Tycoon", "Gains hors ligne"]},
+     {"en": "Tap the capybara, build its city and earn melons even while away.",
+      "ar": "انقر الكابيبارا وابنِ مدينتها واكسب البطيخ حتى أثناء غيابك.",
+      "fr": "Touchez le capybara, bâtissez sa ville et gagnez même hors ligne."}),
+]
+GAME = {g[0]: g for g in GAMES}
+SELECTION = ["jewel-quest", "subway-sprint", "bubble-pop-kingdom", "capybara-tycoon",
+             "snake-arena", "knife-master", "fruit-merge", "mahjong-garden"]
+MOST_PLAYED = ["jewel-quest", "subway-sprint", "bubble-pop-kingdom", "mahjong-garden",
+               "solitaire-royal", "snake-arena", "knife-master", "capybara-tycoon"]
+NEWEST = ["capybara-tycoon", "screw-sort-master", "snake-arena", "subway-sprint",
+          "knife-master", "traffic-racer", "fruit-merge", "block-nova"]
+
+# slug -> tint, icon svg path, names, short desc, long desc per lang
+CATS = {
+    "puzzle": ("#8b5cf6", "M9 3a2 2 0 0 1 4 0v2h5a2 2 0 0 1 2 2v5h-2a2 2 0 1 0 0 4h2v5a2 2 0 0 1-2 2h-5v-2a2 2 0 1 0-4 0v2H4a2 2 0 0 1-2-2v-5h2a2 2 0 1 0 0-4H2V7a2 2 0 0 1 2-2h5V3z",
+        {"en": "Puzzle", "ar": "ألغاز", "fr": "Puzzle"},
+        {"en": "Brain-teasing puzzles for every taste — match, sort, merge and solve.",
+         "ar": "ألغاز ممتعة لكل الأذواق — طابِق وافرز وادمج وحلّ.",
+         "fr": "Des puzzles pour tous les goûts — associez, triez, fusionnez, résolvez."}),
+    "arcade": ("#22d3ee", "M7 11a5 5 0 0 1 10 0v3h3a2 2 0 0 1 2 2v3a3 3 0 0 1-3 3H5a3 3 0 0 1-3-3v-3a2 2 0 0 1 2-2h3v-3zm5-9a3 3 0 0 1 3 3v6h-6V5a3 3 0 0 1 3-3z",
+        {"en": "Arcade", "ar": "آركيد", "fr": "Arcade"},
+        {"en": "Fast, fun arcade action — runners, snakes, knives and clickers.",
+         "ar": "أكشن آركيد سريع وممتع — عدّاؤون وثعابين وسكاكين ونقر.",
+         "fr": "De l'arcade rapide et fun — runners, serpents, couteaux et clickers."}),
+    "match-3": ("#ec4899", "M12 2l7 6-7 14L5 8l7-6zm0 3.2L8.6 8h6.8L12 5.2zM7 10l5 8.4L17 10H7z",
+        {"en": "Match-3", "ar": "المطابقة الثلاثية", "fr": "Match-3"},
+        {"en": "Swap, match and blast sparkling gems in colorful match-3 levels.",
+         "ar": "بادِل وطابِق وفجّر الجواهر المتلألئة في مستويات ملونة.",
+         "fr": "Échangez, associez et faites exploser les gemmes sur des niveaux colorés."}),
+    "mahjong": ("#34d399", "M5 3h14a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2zm7 4l4 5-4 5-4-5 4-5z",
+        {"en": "Mahjong", "ar": "ماهجونغ", "fr": "Mahjong"},
+        {"en": "Relaxing mahjong tile games — link matching tiles and clear the garden.",
+         "ar": "ألعاب بلاطات ماهجونغ مريحة — صِل البلاطات المتطابقة وأخلِ الحديقة.",
+         "fr": "Des jeux de tuiles mahjong relaxants — reliez les tuiles et videz le jardin."}),
+    "cards": ("#f59e0b", "M6 3h12a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2zm6 4l2.2 4.4L19 12l-4.8.6L12 17l-2.2-4.4L5 12l4.8-.6L12 7z",
+        {"en": "Cards", "ar": "ألعاب الورق", "fr": "Cartes"},
+        {"en": "Classic card games in your browser — solitaire and more, free forever.",
+         "ar": "ألعاب ورق كلاسيكية في متصفحك — سوليتير والمزيد، مجانًا دائمًا.",
+         "fr": "Des jeux de cartes classiques dans le navigateur — solitaire et plus, gratuits."}),
+    "racing": ("#fb7185", "M5 21V4a1 1 0 0 1 1-1h11l-2.5 4L17 11H7v10H5z",
+        {"en": "Racing", "ar": "سباقات", "fr": "Course"},
+        {"en": "Highway racing thrills — dodge traffic, hit nitro, unlock sports cars.",
+         "ar": "إثارة سباقات الطريق السريع — تفادَ السيارات وفعّل النيترو وافتح سيارات رياضية.",
+         "fr": "Frissons de course sur autoroute — esquivez le trafic, activez le nitro."}),
+}
+CAT_ORDER = ["puzzle", "arcade", "match-3", "mahjong", "cards", "racing"]
+
+UI = {
+    "en": dict(dir="ltr", lang_label="🌐 EN", selection="Our selection", new_games="New games",
+        most_played="Most Played", all_games="All Games", games_word="games", game_word="game",
+        plus="PLUS", search_ph="Search games…", search_label="Search games", menu="Menu",
+        close="Close", categories="Categories", legal="Legal", languages="Languages",
+        privacy="Privacy Policy", terms="Terms of Service", about="About Us", contact="Contact",
+        cookies="Cookie Policy", footer_about="Free online games in your browser — no download, no sign-up. Play on mobile and desktop, in English, Arabic and French.",
+        rights="© 2026 GoPlayNova. All rights reserved.", tagline="Free online games — no download, no sign-up.",
+        read_more="Read more", read_less="Read less", new_ribbon="NEW", related="Related", popular="Popular",
+        details="Game details", tags="Tags", play="Play", free_badge="100% free · No download · No sign-up",
+        seo_h1="Play Free Online Games",
+        seo_p1="GoPlayNova is a free online games portal where you can play fun HTML5 browser games instantly — no download, no installation and no sign-up. Every game runs right in your browser, so you can start playing in seconds on your phone, tablet or computer, at home or on the go.",
+        seo_p2="Our library is growing week by week: Jewel Quest, a match-3 adventure with 100 levels; Bubble Pop Kingdom, a bubble shooter with 120 levels; Mahjong Garden with 90 levels; Solitaire Royal with a daily challenge; Santa Gift Rescue, Fruit Sort, Block Nova, Fruit Merge, Traffic Racer, Knife Master, the 3D endless runner Subway Sprint, Snake Arena, Screw Sort Master and the idle clicker Capybara Tycoon. We focus on the categories players love most — puzzle, match-3, mahjong, cards, racing and arcade — and every title is free, with progress saved in your own browser.",
+        seo_p3="GoPlayNova is available in English, Arabic and French. Pick a game, press Play, and enjoy — that is all there is to it.",
+        cat_title="{cat} Games — Play Free Online | GoPlayNova",
+        cat_desc="Play free {cat} games online on GoPlayNova — no download, no sign-up. {desc} Instant play on mobile, tablet and desktop.",
+        faq_h="About {cat} games",
+        faq_q1="What are {cat} games?", faq_q2="Are these games really free?",
+        faq_q3="Can I play on my phone?", faq_q4="Do I need to download or sign up?",
+        faq_a2="Yes — every game on GoPlayNova is 100% free to play in your browser.",
+        faq_a3="Yes. All our games are built for phones first and also play great on tablet and desktop.",
+        faq_a4="No download and no sign-up. Press Play and the game starts instantly; your progress is saved in your browser.",
+        gq1="What is {title}?", gq2="Can I play {title} on mobile?", gq3="Is {title} free?",
+        gq4="Can I play {title} in fullscreen?",
+        ga2="Yes — {title} is designed for phones with touch controls and a fullscreen play mode, and it also works on tablet and desktop.",
+        ga3="Yes, {title} is completely free: no download, no sign-up, no account. Your progress is saved in your browser.",
+        ga4="Yes. Press Play and the game opens in fullscreen for an app-like experience; use the back button in the game to return here.",
+        no_results="No games found", results_for="Results"),
+    "ar": dict(dir="rtl", lang_label="🌐 عربي", selection="مختاراتنا", new_games="ألعاب جديدة",
+        most_played="الأكثر لعبًا", all_games="جميع الألعاب", games_word="ألعاب", game_word="لعبة",
+        plus="المزيد", search_ph="ابحث عن لعبة…", search_label="البحث عن الألعاب", menu="القائمة",
+        close="إغلاق", categories="التصنيفات", legal="روابط قانونية", languages="اللغات",
+        privacy="سياسة الخصوصية", terms="شروط الاستخدام", about="من نحن", contact="اتصل بنا",
+        cookies="سياسة ملفات تعريف الارتباط", footer_about="ألعاب مجانية على الإنترنت في متصفحك — بدون تحميل وبدون تسجيل. العب على الهاتف والحاسوب بالإنجليزية والعربية والفرنسية.",
+        rights="© 2026 GoPlayNova. جميع الحقوق محفوظة.", tagline="ألعاب مجانية على الإنترنت — بدون تحميل وبدون تسجيل.",
+        read_more="اقرأ المزيد", read_less="اقرأ أقل", new_ribbon="جديد", related="ذات صلة", popular="الأكثر شعبية",
+        details="تفاصيل اللعبة", tags="الوسوم", play="العب", free_badge="مجاني 100% · بدون تحميل · بدون تسجيل",
+        seo_h1="العب ألعابًا مجانية على الإنترنت",
+        seo_p1="GoPlayNova هو موقع ألعاب مجانية على الإنترنت يتيح لك لعب ألعاب متصفح HTML5 ممتعة فورًا — بدون تحميل وبدون تثبيت وبدون تسجيل. تعمل كل لعبة مباشرة في متصفحك، لتبدأ اللعب خلال ثوانٍ على هاتفك أو جهازك اللوحي أو حاسوبك، في المنزل أو أثناء التنقل.",
+        seo_p2="تتنامى مكتبتنا أسبوعًا بعد أسبوع: Jewel Quest مغامرة المطابقة الثلاثية بـ100 مستوى، وBubble Pop Kingdom لعبة إطلاق الفقاعات بـ120 مستوى، وMahjong Garden بـ90 مستوى، وSolitaire Royal بتحدٍّ يومي، وSanta Gift Rescue وFruit Sort وBlock Nova وFruit Merge وTraffic Racer وKnife Master والعدّاء ثلاثي الأبعاد Subway Sprint وSnake Arena وScrew Sort Master ولعبة النقر Capybara Tycoon. نركز على التصنيفات التي يحبها اللاعبون — الألغاز والمطابقة الثلاثية والماهجونغ والورق والسباقات والآركيد — وكل لعبة مجانية وتقدمك محفوظ في متصفحك.",
+        seo_p3="يتوفر GoPlayNova بالإنجليزية والعربية والفرنسية. اختر لعبة واضغط العب واستمتع — هذا كل ما في الأمر.",
+        cat_title="ألعاب {cat} — العب مجانًا على الإنترنت | GoPlayNova",
+        cat_desc="العب ألعاب {cat} مجانًا على الإنترنت في GoPlayNova — بدون تحميل وبدون تسجيل. {desc} لعب فوري على الهاتف والجهاز اللوحي والحاسوب.",
+        faq_h="حول ألعاب {cat}",
+        faq_q1="ما هي ألعاب {cat}؟", faq_q2="هل هذه الألعاب مجانية فعلًا؟",
+        faq_q3="هل يمكنني اللعب على هاتفي؟", faq_q4="هل أحتاج إلى التحميل أو التسجيل؟",
+        faq_a2="نعم — كل لعبة في GoPlayNova مجانية 100% في متصفحك.",
+        faq_a3="نعم. جميع ألعابنا مصممة للهواتف أولًا وتعمل بشكل رائع على الجهاز اللوحي والحاسوب أيضًا.",
+        faq_a4="بدون تحميل وبدون تسجيل. اضغط العب وتبدأ اللعبة فورًا، وتقدمك محفوظ في متصفحك.",
+        gq1="ما هي لعبة {title}؟", gq2="هل يمكنني لعب {title} على الهاتف؟", gq3="هل لعبة {title} مجانية؟",
+        gq4="هل يمكنني لعب {title} بملء الشاشة؟",
+        ga2="نعم — لعبة {title} مصممة للهواتف بتحكم باللمس ووضع ملء الشاشة، وتعمل أيضًا على الجهاز اللوحي والحاسوب.",
+        ga3="نعم، لعبة {title} مجانية تمامًا: بدون تحميل وبدون تسجيل وبدون حساب. تقدمك محفوظ في متصفحك.",
+        ga4="نعم. اضغط العب وتفتح اللعبة بملء الشاشة لتجربة تشبه التطبيقات، واستخدم زر الرجوع داخل اللعبة للعودة إلى هنا.",
+        no_results="لا توجد ألعاب مطابقة", results_for="النتائج"),
+    "fr": dict(dir="ltr", lang_label="🌐 FR", selection="Notre sélection", new_games="Nouveaux jeux",
+        most_played="Les plus joués", all_games="Tous les jeux", games_word="jeux", game_word="jeu",
+        plus="PLUS", search_ph="Rechercher un jeu…", search_label="Rechercher des jeux", menu="Menu",
+        close="Fermer", categories="Catégories", legal="Légal", languages="Langues",
+        privacy="Politique de confidentialité", terms="Conditions d'utilisation", about="À propos", contact="Contact",
+        cookies="Politique relative aux cookies", footer_about="Des jeux gratuits en ligne dans votre navigateur — sans téléchargement ni inscription. Jouez sur mobile et ordinateur, en anglais, arabe et français.",
+        rights="© 2026 GoPlayNova. Tous droits réservés.", tagline="Jeux gratuits en ligne — sans téléchargement, sans inscription.",
+        read_more="Lire la suite", read_less="Réduire", new_ribbon="NOUVEAU", related="Similaires", popular="Populaires",
+        details="Détails du jeu", tags="Étiquettes", play="Jouer", free_badge="100 % gratuit · Sans téléchargement · Sans inscription",
+        seo_h1="Jeux Gratuits en Ligne — Jouez Sans Téléchargement",
+        seo_p1="GoPlayNova est un portail de jeux gratuits en ligne où vous pouvez jouer à des jeux HTML5 par navigateur, instantanément — sans téléchargement, sans installation et sans inscription. Chaque jeu fonctionne directement dans votre navigateur : vous pouvez commencer à jouer en quelques secondes sur votre téléphone, votre tablette ou votre ordinateur, à la maison ou en déplacement.",
+        seo_p2="Notre catalogue grandit semaine après semaine : Jewel Quest, aventure match-3 de 100 niveaux ; Bubble Pop Kingdom, tir de bulles de 120 niveaux ; Mahjong Garden, 90 niveaux ; Solitaire Royal et son défi quotidien ; Santa Gift Rescue, Fruit Sort, Block Nova, Fruit Merge, Traffic Racer, Knife Master, le runner 3D Subway Sprint, Snake Arena, Screw Sort Master et l'idle clicker Capybara Tycoon. Nous misons sur les catégories préférées des joueurs — puzzle, match-3, mahjong, cartes, course et arcade — et chaque jeu est gratuit, progression sauvegardée dans votre navigateur.",
+        seo_p3="GoPlayNova est disponible en anglais, arabe et français. Choisissez un jeu, appuyez sur Jouer, et amusez-vous — c'est tout.",
+        cat_title="Jeux de {cat} — Gratuits en Ligne | GoPlayNova",
+        cat_desc="Jouez gratuitement à des jeux de {cat} en ligne sur GoPlayNova — sans téléchargement ni inscription. {desc} Jeu instantané sur mobile, tablette et ordinateur.",
+        faq_h="À propos des jeux de {cat}",
+        faq_q1="Que sont les jeux de {cat} ?", faq_q2="Ces jeux sont-ils vraiment gratuits ?",
+        faq_q3="Puis-je jouer sur mon téléphone ?", faq_q4="Faut-il télécharger ou s'inscrire ?",
+        faq_a2="Oui — chaque jeu sur GoPlayNova est 100 % gratuit dans votre navigateur.",
+        faq_a3="Oui. Tous nos jeux sont pensés pour le mobile d'abord et fonctionnent aussi très bien sur tablette et ordinateur.",
+        faq_a4="Sans téléchargement ni inscription. Appuyez sur Jouer et le jeu démarre instantanément ; votre progression est sauvegardée dans votre navigateur.",
+        gq1="Qu'est-ce que {title} ?", gq2="Puis-je jouer à {title} sur mobile ?", gq3="{title} est-il gratuit ?",
+        gq4="Puis-je jouer à {title} en plein écran ?",
+        ga2="Oui — {title} est conçu pour le mobile avec des contrôles tactiles et un mode plein écran, et fonctionne aussi sur tablette et ordinateur.",
+        ga3="Oui, {title} est entièrement gratuit : sans téléchargement, sans inscription, sans compte. Votre progression est sauvegardée dans votre navigateur.",
+        ga4="Oui. Appuyez sur Jouer et le jeu s'ouvre en plein écran pour une expérience proche d'une application ; utilisez le bouton retour du jeu pour revenir ici.",
+        no_results="Aucun jeu trouvé", results_for="Résultats"),
+}
+LEGAL_PAGES = ["privacy", "terms", "about", "contact", "cookies"]
+
+# ------------------------------------------------------------- helpers ----
+def esc(s):
+    return html.escape(s, quote=True)
+
+def cat_games(cat):
+    return [g for g in GAMES if cat in g[2]]
+
+def home_dir(lang):
+    return "" if lang == "en" else lang + "/"
+
+def game_dir(lang, slug):
+    return home_dir(lang) + "games/" + slug + "/"
+
+def cat_dir(lang, cat):
+    return home_dir(lang) + "categories/" + cat + "/"
+
+def legal_path(lang, page):
+    return home_dir(lang) + page + ".html"
+
+def rel(from_dir, target):
+    """Relative href from a page directory (root-relative, '' = root) to a
+    root-relative target path (dir targets end with '/')."""
+    if target == "" or target.endswith("/"):
+        r = os.path.relpath(target.rstrip("/") or ".", from_dir.rstrip("/") or ".")
+        return "./" if r == "." else r + "/"
+    return os.path.relpath(target, from_dir.rstrip("/") or ".")
+
+def thumb(slug):
+    return "assets/images/%s/thumbnail.webp" % slug
+
+def stars_html(n):
+    return '<span class="stars" aria-hidden="true">' + "★" * n + "☆" * (5 - n) + "</span>"
+
+def card(g, lang, from_dir, lazy=True):
+    slug, title, cats, stars, is_new, tags, desc = g
+    href = rel(from_dir, game_dir(lang, slug))
+    img = rel(from_dir, thumb(slug))
+    ribbon = ('<span class="ribbon">%s</span>' % esc(UI[lang]["new_ribbon"])) if is_new else ""
+    return (
+        '<article class="card" data-tags="%s">'
+        '<a class="thumb" href="%s"><img src="%s" alt="%s" width="1280" height="720"%s>%s</a>'
+        '<div class="card-body"><h3><a href="%s">%s</a></h3>%s<p>%s</p>'
+        '<span class="cat-tag">%s</span></div></article>'
+    ) % (esc(" ".join(tags[lang]).lower()), href, img,
+         esc("%s — %s" % (title, desc[lang])), ' loading="lazy"' if lazy else "",
+         ribbon, href, esc(title), stars_html(stars), esc(desc[lang]),
+         esc(CATS[cats[0]][2][lang]))
+
+def icon(path, color):
+    return ('<span class="cat-ico" style="--ico:%s"><svg viewBox="0 0 24 24" aria-hidden="true">'
+            '<path d="%s" fill="currentColor"/></svg></span>') % (color, path)
+
+def search_index(lang, from_dir):
+    entries = []
+    for g in GAMES:
+        slug, title, cats, stars, is_new, tags, desc = g
+        entries.append({
+            "t": title,
+            "h": rel(from_dir, game_dir(lang, slug)),
+            "i": rel(from_dir, thumb(slug)),
+            "k": (title + " " + " ".join(CATS[c][2][lang] for c in cats) + " " +
+                  " ".join(tags[lang]) + " " + slug.replace("-", " ")).lower(),
+            "c": CATS[cats[0]][2][lang],
+        })
+    return json.dumps(entries, ensure_ascii=False)
+
+def chrome(lang, from_dir, equiv):
+    """Header + drawer + search. equiv: {lang: root-relative path of this page}."""
+    ui = UI[lang]
+    nxt = LANGS[(LANGS.index(lang) + 1) % 3]
+    home = rel(from_dir, home_dir(lang))
+    drawer_cats = "".join(
+        '<a class="drawer-link" href="%s">%s<span>%s</span><span class="count">%d</span></a>'
+        % (rel(from_dir, cat_dir(lang, c)), icon(CATS[c][1], CATS[c][0]),
+           esc(CATS[c][2][lang]), len(cat_games(c)))
+        for c in CAT_ORDER)
+    legal = "".join('<a class="drawer-link plain" href="%s">%s</a>'
+                    % (rel(from_dir, legal_path(lang, p)), esc(ui[p])) for p in LEGAL_PAGES)
+    langs = "".join('<a class="drawer-link plain%s" href="%s">%s</a>'
+                    % (" active" if l == lang else "", rel(from_dir, equiv[l]),
+                       {"en": "English", "ar": "العربية", "fr": "Français"}[l]) for l in LANGS)
+    return f"""<header class="site-header">
+  <div class="header-in">
+    <button class="icon-btn" id="menuBtn" type="button" aria-label="{esc(ui['menu'])}" aria-expanded="false" aria-controls="drawer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z" fill="currentColor"/></svg></button>
+    <a class="brand" href="{home}"><img src="{rel(from_dir, 'assets/images/ui/logo.png')}" alt="GoPlayNova logo" width="34" height="34"><span class="logo">GoPlayNova</span></a>
+    <div class="header-actions">
+      <button class="icon-btn" id="searchBtn" type="button" aria-label="{esc(ui['search_label'])}" aria-expanded="false" aria-controls="searchBar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 2a8 8 0 1 0 4.9 14.3l5 5 1.4-1.4-5-5A8 8 0 0 0 10 2zm0 2a6 6 0 1 1 0 12 6 6 0 0 1 0-12z" fill="currentColor"/></svg></button>
+      <button class="icon-btn" id="themeBtn" type="button" aria-label="Light mode" title="Light mode">☀️</button>
+      <button class="icon-btn" id="langCycle" type="button" data-next="{rel(from_dir, equiv[nxt])}" aria-label="Switch language">{ui['lang_label']}</button>
+    </div>
+  </div>
+  <div class="search-bar" id="searchBar" hidden>
+    <div class="search-in">
+      <input type="search" id="searchInput" placeholder="{esc(ui['search_ph'])}" aria-label="{esc(ui['search_label'])}" autocomplete="off">
+      <div class="search-results" id="searchResults" role="listbox" aria-label="{esc(ui['results_for'])}"></div>
+    </div>
+  </div>
+</header>
+<div class="scrim" id="scrim" hidden></div>
+<aside class="drawer" id="drawer" aria-label="{esc(ui['menu'])}">
+  <div class="drawer-head">
+    <a class="brand" href="{home}"><img src="{rel(from_dir, 'assets/images/ui/logo.png')}" alt="" width="32" height="32"><span class="logo">GoPlayNova</span></a>
+    <button class="icon-btn" id="drawerClose" type="button" aria-label="{esc(ui['close'])}">✕</button>
+  </div>
+  <nav class="drawer-nav">
+    <a class="drawer-link" href="{home}#new-games">{icon('M12 2l2.4 7.2L22 12l-7.6 2.8L12 22l-2.4-7.2L2 12l7.6-2.8L12 2z', '#ffd94d')}<span>{esc(ui['new_games'])}</span></a>
+    <a class="drawer-link" href="{home}#most-played">{icon('M5 3h14v2h3v4a5 5 0 0 1-5 5h-.4A6 6 0 0 1 13 17.9V20h4v2H7v-2h4v-2.1A6 6 0 0 1 7.4 14H7a5 5 0 0 1-5-5V5h3V3zm0 4H4v2a3 3 0 0 0 3 3V7zm14 0v5a3 3 0 0 0 3-3V7h-3z', '#fb7185')}<span>{esc(ui['most_played'])}</span></a>
+    <a class="drawer-link" href="{home}#all-games">{icon('M4 4h7v7H4zm9 0h7v7h-7zM4 13h7v7H4zm9 0h7v7h-7z', '#22d3ee')}<span>{esc(ui['all_games'])}</span><span class="count">{len(GAMES)}</span></a>
+    <h4>{esc(ui['categories'])}</h4>
+    {drawer_cats}
+    <h4>{esc(ui['legal'])}</h4>
+    {legal}
+    <h4>{esc(ui['languages'])}</h4>
+    {langs}
+  </nav>
+  <p class="drawer-foot">{esc(ui['rights'])}</p>
+</aside>
+<script type="application/json" id="gpn-search-index">{search_index(lang, from_dir)}</script>"""
+
+def footer(lang, from_dir):
+    ui = UI[lang]
+    home = rel(from_dir, home_dir(lang))
+    cats = "".join('<li><a href="%s">%s</a></li>' % (rel(from_dir, cat_dir(lang, c)), esc(CATS[c][2][lang]))
+                   for c in CAT_ORDER)
+    legal = "".join('<li><a href="%s">%s</a></li>' % (rel(from_dir, legal_path(lang, p)), esc(ui[p]))
+                    for p in LEGAL_PAGES)
+    langs = "".join('<li><a href="%s">%s</a></li>' % (rel(from_dir, home_dir(l)),
+                    {"en": "English", "ar": "العربية", "fr": "Français"}[l]) for l in LANGS)
+    return f"""<footer class="site-footer">
+  <div class="footer-in">
+    <div>
+      <div class="footer-brand"><img src="{rel(from_dir, 'assets/images/ui/logo.png')}" alt="GoPlayNova logo" width="34" height="34"><span class="logo">GoPlayNova</span></div>
+      <p class="footer-about">{esc(ui['footer_about'])}</p>
+    </div>
+    <nav aria-label="{esc(ui['categories'])}"><h4>{esc(ui['categories'])}</h4><ul>
+      <li><a href="{home}#most-played">{esc(ui['most_played'])}</a></li>
+      <li><a href="{home}#all-games">{esc(ui['all_games'])}</a></li>{cats}</ul></nav>
+    <nav aria-label="{esc(ui['legal'])}"><h4>{esc(ui['legal'])}</h4><ul>{legal}</ul></nav>
+    <nav aria-label="{esc(ui['languages'])}"><h4>{esc(ui['languages'])}</h4><ul>{langs}</ul></nav>
+  </div>
+  <div class="footer-bottom"><span>{esc(ui['rights'])}</span><span>{esc(ui['tagline'])}</span></div>
+</footer>"""
+
+def scripts(from_dir):
+    return ('<script src="%s"></script>\n<script src="%s"></script>'
+            % (rel(from_dir, "assets/js/site.js"), rel(from_dir, "assets/js/portal.js")))
+
+def read(path):
+    with open(os.path.join(ROOT, path), encoding="utf-8") as f:
+        return f.read()
+
+def write(path, content):
+    full = os.path.join(ROOT, path)
+    os.makedirs(os.path.dirname(full), exist_ok=True)
+    with open(full, "w", encoding="utf-8") as f:
+        f.write(content)
+
+def head_of(path):
+    s = read(path)
+    return s[:s.index("</head>") + len("</head>")]
+
+def count_label(lang, n):
+    return "%d %s" % (n, UI[lang]["game_word"] if n == 1 else UI[lang]["games_word"])
+
+# --------------------------------------------------------------- pages ----
+def scroll_row(cards_html):
+    return '<div class="row-scroll"><div class="row-track">%s</div></div>' % cards_html
+
+def build_home(lang):
+    ui = UI[lang]
+    from_dir = home_dir(lang)
+    equiv = {l: home_dir(l) for l in LANGS}
+    sel = "".join(card(GAME[s], lang, from_dir, lazy=False) for s in SELECTION)
+    blocks = []
+    for c in CAT_ORDER:
+        games = cat_games(c)
+        collage = "".join('<img src="%s" alt="" loading="lazy">' % rel(from_dir, thumb(g[0]))
+                          for g in games[:4])
+        row = "".join(card(g, lang, from_dir) for g in games)
+        plus = ('<a class="plus-tile" href="%s"><span class="plus-ico">＋</span><span>%s</span></a>'
+                % (rel(from_dir, cat_dir(lang, c)), esc(ui["plus"])))
+        blocks.append(f"""<section class="cat-block" style="--tint:{CATS[c][0]}">
+      <div class="cat-banner">{icon(CATS[c][1], CATS[c][0])}
+        <div class="cat-banner-text"><h2>{esc(CATS[c][2][lang])}</h2><span class="game-count">{count_label(lang, len(games))}</span></div>
+        <div class="collage" aria-hidden="true">{collage}</div>
+      </div>
+      {scroll_row(row + plus)}
+    </section>""")
+    new_row = "".join(card(GAME[s], lang, from_dir) for s in NEWEST)
+    pop_row = "".join(card(GAME[s], lang, from_dir) for s in MOST_PLAYED)
+    all_grid = "".join(card(g, lang, from_dir) for g in GAMES)
+    body = f"""<body>
+{chrome(lang, from_dir, equiv)}
+<main class="wrap">
+  <section class="section selection">
+    <div class="section-head"><h2>{esc(ui['selection'])}</h2><span class="free-badge">{esc(ui['free_badge'])}</span></div>
+    {scroll_row(sel)}
+  </section>
+  {''.join(blocks)}
+  <div class="promo-tiles">
+    <a class="promo-tile promo-new" href="#new-games"><span class="promo-ico">✦</span>{esc(ui['new_games'])}</a>
+    <a class="promo-tile promo-pop" href="#most-played"><span class="promo-ico">★</span>{esc(ui['most_played'])}</a>
+  </div>
+  <section class="section" id="new-games">
+    <div class="section-head"><h2>{esc(ui['new_games'])}</h2></div>
+    {scroll_row(new_row)}
+  </section>
+  <section class="section" id="most-played">
+    <div class="section-head"><h2>{esc(ui['most_played'])}</h2></div>
+    {scroll_row(pop_row)}
+  </section>
+  <section class="section" id="all-games">
+    <div class="section-head"><h2>{esc(ui['all_games'])}</h2><span class="game-count">{count_label(lang, len(GAMES))}</span></div>
+    <div class="grid">{all_grid}</div>
+  </section>
+  <section class="seo-card">
+    <h1>{esc(ui['seo_h1'])}</h1>
+    <p>{esc(ui['seo_p1'])}</p>
+    <div class="seo-more" id="seoMore" hidden><p>{esc(ui['seo_p2'])}</p><p>{esc(ui['seo_p3'])}</p></div>
+    <button class="read-more" id="seoToggle" type="button" aria-expanded="false"
+      data-more="{esc(ui['read_more'])}" data-less="{esc(ui['read_less'])}">{esc(ui['read_more'])}</button>
+  </section>
+</main>
+{footer(lang, from_dir)}
+{scripts(from_dir)}
+</body>
+</html>
+"""
+    write(from_dir + "index.html", head_of(from_dir + "index.html") + "\n" + body)
+
+def build_category(lang, cat):
+    ui = UI[lang]
+    tint, path, names, descs = CATS[cat]
+    from_dir = cat_dir(lang, cat)
+    equiv = {l: cat_dir(l, cat) for l in LANGS}
+    games = cat_games(cat)
+    title = ui["cat_title"].format(cat=names[lang])
+    desc = ui["cat_desc"].format(cat=names[lang], desc=descs[lang])
+    url = "%s/%s" % (BASE, from_dir)
+    hreflang = "".join('<link rel="alternate" hreflang="%s" href="%s/%s">\n' % (l, BASE, equiv[l])
+                       for l in LANGS)
+    hreflang += '<link rel="alternate" hreflang="x-default" href="%s/%s">\n' % (BASE, equiv["en"])
+    items = [{"@type": "ListItem", "position": i + 1,
+              "url": "%s/%s" % (BASE, game_dir(lang, g[0])), "name": g[1]}
+             for i, g in enumerate(games)]
+    ld = json.dumps({"@context": "https://schema.org", "@type": "CollectionPage",
+                     "name": title, "description": desc, "url": url, "inLanguage": lang,
+                     "mainEntity": {"@type": "ItemList", "itemListElement": items}},
+                    ensure_ascii=False)
+    og_img = "%s/%s" % (BASE, thumb(games[0][0]))
+    head = f"""<!DOCTYPE html>
+<html lang="{lang}"{' dir="rtl"' if ui['dir'] == 'rtl' else ''}>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>{esc(title)}</title>
+<meta name="description" content="{esc(desc)}">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="{url}">
+{hreflang}<meta property="og:type" content="website">
+<meta property="og:site_name" content="GoPlayNova">
+<meta property="og:title" content="{esc(title)}">
+<meta property="og:description" content="{esc(desc)}">
+<meta property="og:url" content="{url}">
+<meta property="og:image" content="{og_img}">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="{esc(title)}">
+<meta name="twitter:description" content="{esc(desc)}">
+<meta name="twitter:image" content="{og_img}">
+<link rel="icon" href="{rel(from_dir, 'assets/images/ui/favicon.png')}">
+<link rel="apple-touch-icon" href="{rel(from_dir, 'assets/images/ui/apple-touch-icon.png')}">
+<script>(function(){{try{{if(localStorage.getItem('gpn-theme')==='light')document.documentElement.setAttribute('data-theme','light');}}catch(e){{}}}})();</script>
+<link rel="stylesheet" href="{rel(from_dir, 'assets/css/style.css')}">
+<script type="application/ld+json">{ld}</script>
+<link rel="manifest" href="{rel(from_dir, 'manifest.json')}">
+<meta name="theme-color" content="#0b1026">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+</head>"""
+    collage = "".join('<img src="%s" alt="" loading="lazy">' % rel(from_dir, thumb(g[0]))
+                      for g in games[:4])
+    tags = []
+    for g in games:
+        for t in g[5][lang]:
+            if t not in tags:
+                tags.append(t)
+    chips = "".join('<button class="chip" type="button" data-filter="%s">%s</button>'
+                    % (esc(t.lower()), esc(t)) for t in tags[:10])
+    grid = "".join(card(g, lang, from_dir) for g in games)
+    faq = "".join("<h3>%s</h3><p>%s</p>" % (esc(q), esc(a)) for q, a in [
+        (ui["faq_q1"].format(cat=names[lang]), descs[lang]),
+        (ui["faq_q2"], ui["faq_a2"]), (ui["faq_q3"], ui["faq_a3"]), (ui["faq_q4"], ui["faq_a4"])])
+    body = f"""<body>
+{chrome(lang, from_dir, equiv)}
+<main class="wrap">
+  <section class="cat-hero" style="--tint:{tint}">
+    {icon(path, tint)}
+    <div class="cat-hero-text"><h1>{esc(names[lang])}</h1>
+      <p>{esc(descs[lang])}</p><span class="game-count">{count_label(lang, len(games))}</span></div>
+    <div class="collage" aria-hidden="true">{collage}</div>
+  </section>
+  <div class="chips chips-scroll" id="tagChips">{chips}</div>
+  <section class="section"><div class="grid" id="catGrid">{grid}</div></section>
+  <section class="seo-card"><h2>{esc(ui['faq_h'].format(cat=names[lang]))}</h2>{faq}</section>
+</main>
+{footer(lang, from_dir)}
+{scripts(from_dir)}
+</body>
+</html>
+"""
+    write(from_dir + "index.html", head + "\n" + body)
+
+def below_stage(lang, slug, from_dir):
+    ui = UI[lang]
+    g = GAME[slug]
+    title = g[1]
+    tag_links = "".join('<a class="chip" href="%s">%s</a>'
+                        % (rel(from_dir, cat_dir(lang, c)), esc(CATS[c][2][lang])) for c in g[2])
+    tag_links += "".join('<span class="chip static">%s</span>' % esc(t) for t in g[5][lang])
+    related = [x for x in GAMES if x[0] != slug and set(x[2]) & set(g[2])]
+    for s in SELECTION:
+        if len(related) >= 6:
+            break
+        if s != slug and GAME[s] not in related:
+            related.append(GAME[s])
+    tabs = []
+    for key, label, slugs in [("related", ui["related"], [x[0] for x in related[:6]]),
+                              ("popular", ui["popular"], [s for s in MOST_PLAYED if s != slug][:6]),
+                              ("new", ui["new_games"], [s for s in NEWEST if s != slug][:6])]:
+        cards = "".join(card(GAME[s], lang, from_dir) for s in slugs)
+        tabs.append((key, label, cards))
+    tab_btns = "".join('<button class="tab-btn%s" type="button" role="tab" data-tab="%s" aria-selected="%s">%s</button>'
+                       % (" active" if i == 0 else "", k, "true" if i == 0 else "false", esc(label))
+                       for i, (k, label, _) in enumerate(tabs))
+    tab_panels = "".join('<div class="tab-panel" data-panel="%s"%s><div class="grid">%s</div></div>'
+                         % (k, "" if i == 0 else " hidden", cards)
+                         for i, (k, label, cards) in enumerate(tabs))
+    faq = "".join("<h3>%s</h3><p>%s</p>" % (esc(q.format(title=title)), esc(a.format(title=title)))
+                  for q, a in [(ui["gq1"], g[6][lang]), (ui["gq2"], ui["ga2"]),
+                               (ui["gq3"], ui["ga3"]), (ui["gq4"], ui["ga4"])])
+    return f"""<!--gpn-below-->
+    <div class="details-card"><h2>{esc(ui['details'])}</h2>{faq}</div>
+    <h2 class="tags-h">{esc(ui['tags'])}</h2>
+    <div class="chips">{tag_links}</div>
+    <div class="tabs" role="tablist">{tab_btns}</div>
+    {tab_panels}
+    <!--/gpn-below-->"""
+
+def patch_game_page(lang, slug):
+    path = game_dir(lang, slug) + "index.html"
+    from_dir = game_dir(lang, slug)
+    s = read(path)
+    # refresh below-stage additions inside game-info (keep original h1 + long desc)
+    s = re.sub(r"<!--gpn-below-->.*?<!--/gpn-below-->\s*", "", s, flags=re.S)
+    m = re.search(r'(<section class="game-info">.*?)(\s*</section>)', s, flags=re.S)
+    if m:
+        s = s[:m.start()] + m.group(1).rstrip() + "\n    " + below_stage(lang, slug, from_dir) + "\n  " + m.group(2).strip() + s[m.end():]
+    else:  # page-under variant: add a game-info section before the footer
+        block = '<section class="game-info">\n    ' + below_stage(lang, slug, from_dir) + "\n  </section>\n"
+        if '<footer class="site-footer">' in s:
+            s = s.replace('<footer class="site-footer">', block + '<footer class="site-footer">', 1)
+        else:  # no footer at all (Subway Sprint): add block + footer before scripts end
+            s = s.replace("</body>", block + footer(lang, from_dir) + "\n</body>", 1)
+    # footer
+    s = re.sub(r'<footer class="site-footer">.*?</footer>', lambda _: footer(lang, from_dir),
+               s, count=1, flags=re.S)
+    # portal.js include (tabs) — once
+    if "portal.js" not in s:
+        s = s.replace("</body>", '<script src="%s"></script>\n</body>'
+                      % rel(from_dir, "assets/js/portal.js"), 1)
+    write(path, s)
+
+def patch_legal(lang, page):
+    path = legal_path(lang, page)
+    from_dir = home_dir(lang)
+    equiv = {l: legal_path(l, page) for l in LANGS}
+    s = read(path)
+    s = re.sub(r'<header class="site-header">.*?</header>\s*'
+               r'(?:<div class="scrim".*?</aside>\s*)?'
+               r'(?:<script type="application/json" id="gpn-search-index">.*?</script>\s*)?',
+               lambda _: chrome(lang, from_dir, equiv) + "\n", s, count=1, flags=re.S)
+    s = re.sub(r'<footer class="site-footer">.*?</footer>', lambda _: footer(lang, from_dir),
+               s, count=1, flags=re.S)
+    if "portal.js" not in s:
+        s = s.replace("</body>", '<script src="%s"></script>\n</body>'
+                      % rel(from_dir, "assets/js/portal.js"), 1)
+    write(path, s)
+
+def build_sitemap():
+    groups = []
+    groups.append(({l: home_dir(l) for l in LANGS}, "1.0"))
+    for c in CAT_ORDER:
+        groups.append(({l: cat_dir(l, c) for l in LANGS}, "0.8"))
+    for g in GAMES:
+        groups.append(({l: game_dir(l, g[0]) for l in LANGS}, "0.9"))
+    for p in LEGAL_PAGES:
+        groups.append(({l: legal_path(l, p) for l in LANGS}, "0.4"))
+    out = ['<?xml version="1.0" encoding="UTF-8"?>',
+           '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" '
+           'xmlns:xhtml="http://www.w3.org/1999/xhtml">']
+    for equiv, prio in groups:
+        for lang in LANGS:
+            out.append("  <url>")
+            out.append("    <loc>%s/%s</loc>" % (BASE, equiv[lang]))
+            for l in LANGS:
+                out.append('    <xhtml:link rel="alternate" hreflang="%s" href="%s/%s"/>'
+                           % (l, BASE, equiv[l]))
+            out.append('    <xhtml:link rel="alternate" hreflang="x-default" href="%s/%s"/>'
+                       % (BASE, equiv["en"]))
+            out.append("    <lastmod>%s</lastmod>" % TODAY)
+            out.append("    <priority>%s</priority>" % prio)
+            out.append("  </url>")
+    out.append("</urlset>")
+    write("sitemap.xml", "\n".join(out) + "\n")
+    return len(groups) * 3
+
+def main():
+    for lang in LANGS:
+        build_home(lang)
+        for cat in CAT_ORDER:
+            build_category(lang, cat)
+        for page in LEGAL_PAGES:
+            patch_legal(lang, page)
+        for g in GAMES:
+            patch_game_page(lang, g[0])
+    n = build_sitemap()
+    print("portal built: 3 homes, %d category pages, %d legal, %d game pages, sitemap %d urls"
+          % (len(CAT_ORDER) * 3, len(LEGAL_PAGES) * 3, len(GAMES) * 3, n))
+
+if __name__ == "__main__":
+    main()
