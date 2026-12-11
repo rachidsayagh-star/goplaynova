@@ -103,56 +103,57 @@ class StreetRunner {
     const mode=state.mode,smooth=x=>{x=THREE.MathUtils.clamp(x,0,1);return x*x*(3-2*x);};
     if(mode==='crash'){
       if(this.mode!=='crash'){
-        this.crashTime=0;
-        this.crashWeights={...this.weights};
-        this.crashDirection=state.crashDirection||1;
+        this.crashTime=0;this.crashDirection=state.crashDirection||1;
         this.crashStart=this.pivot.rotation.clone();
-        const styles={
-          side:{pitch:-.12,roll:1.48,yaw:.44,z:.08},
-          direct:{pitch:.64,roll:1.12,yaw:.20,z:.39},
-          trip:{pitch:-.76,roll:1.33,yaw:.22,z:-.48},
-          head:{pitch:.54,roll:1.44,yaw:.25,z:.29},
-          air:{pitch:-.40,roll:1.55,yaw:.34,z:-.18}
-        };
-        this.fallStyle=styles[state.fallKind]||styles.trip;
         this.fallKind=state.fallKind||'trip';
-        this.fallDuration=THREE.MathUtils.clamp(1.08-(state.impactSpeed-13.5)*.007,.89,1.08);
+        this.fallDuration=THREE.MathUtils.clamp(1.05-(state.impactSpeed-13.5)*.005,.92,1.05);
+        // Hold exactly the running pose at impact; don't cut to the slide clip.
+        this.crashPose={};
+        for(const [name,bone] of Object.entries(this.bones))this.crashPose[name]=bone.quaternion.clone();
+        for(const name of Object.keys(this.actions))this.actions[name].setEffectiveWeight(0);
+        this.fallLift=0;
       }
       this.mode=mode;
-      this.crashTime=Math.min(1.4,this.crashTime+dt);
-      const t=this.crashTime/this.fallDuration,impact=smooth(t/.23),settle=smooth((t-.13)/.69);
-      const blend=smooth((t-.025)/.5);
-      for(const name of Object.keys(this.weights)){
-        this.weights[name]=THREE.MathUtils.lerp(this.crashWeights[name],name==='Slide'?1:0,blend);
-        this.actions[name].setEffectiveWeight(this.weights[name]);
-      }
-      this.actions.Run.setEffectiveTimeScale(0);this.mixer.update(dt);
-      const d=this.crashDirection,pose=smooth(t/.32)*(1-.30*settle);
-      const armNear=d>0?'Right':'Left',armFar=d>0?'Left':'Right';
-      const limb=(name,x,z)=>{
+      this.crashTime=Math.min(1.5,this.crashTime+dt);
+      const t=this.crashTime/this.fallDuration;
+      const recoil=smooth(t/.19),collapse=smooth((t-.14)/.58),settle=smooth((t-.66)/.34);
+      const d=this.crashDirection;
+      for(const [name,q] of Object.entries(this.crashPose))this.bones[name].quaternion.copy(q);
+      const bend=(name,x,y,z,amount)=>{
         const bone=this.bones['mixamorig'+name];if(!bone)return;
-        bone.quaternion.multiply(new THREE.Quaternion().setFromEuler(new THREE.Euler(x*pose,0,z*pose)));
+        bone.quaternion.multiply(new THREE.Quaternion().setFromEuler(new THREE.Euler(x*amount,y*amount,z*amount)));
       };
-      // Different protective reactions before settling: brace, tuck or protect the head.
-      if(this.fallKind==='head'){
-        limb(armNear+'Arm',-.36,.50*d);limb(armNear+'ForeArm',.65,0);limb(armFar+'Arm',-.17,-.24*d);
-      }else if(this.fallKind==='side'){
-        limb(armNear+'Arm',-.24,.37*d);limb(armFar+'Arm',.25,-.22*d);
-      }else if(this.fallKind==='direct'){
-        limb('LeftArm',-.24,-.28);limb('RightArm',-.24,.28);limb('RightUpLeg',.18,0);
-      }else if(this.fallKind==='air'){
-        limb('LeftUpLeg',-.25,0);limb('RightUpLeg',-.19,0);limb('LeftForeArm',.35,0);
-      }else{
-        limb('LeftArm',-.25,-.25);limb('RightArm',-.28,.25);limb('LeftUpLeg',.22,0);
-      }
-      const style=this.fallStyle;
+      const side=this.fallKind==='side',head=this.fallKind==='head',direct=this.fallKind==='direct';
+      // Arms brace toward the track before the shoulder or torso reaches it.
+      bend('LeftArm',-.20-(head?.70:.40),0,-.25,collapse);
+      bend('RightArm',-.20-(head?.70:.40),0,.25,collapse);
+      bend('LeftForeArm',.65,0,-.10,collapse);
+      bend('RightForeArm',.65,0,.10,collapse);
+      bend('LeftUpLeg',direct?-.48:.47,0,-.08,collapse);
+      bend('RightUpLeg',direct?.38:-.37,0,.08,collapse);
+      bend('LeftLeg',-.64,0,0,collapse);
+      bend('RightLeg',-.56,0,0,collapse);
+      bend('Head',head?-.32:.14,0,side?d*.25:0,collapse);
+      // Rotate about the hips; keep the fall close to the rails instead of launching upward.
       this.model.position.y=.035-.94;
-      this.pivot.position.set(d*.29*settle,.94,style.z*settle);
+      const pitch=direct?-.92:head?1.18:side?.32:1.02;
+      const roll=side?-d*1.06:direct?-d*.33:-d*.22;
       this.pivot.rotation.set(
-        THREE.MathUtils.lerp(THREE.MathUtils.lerp(this.crashStart.x,style.pitch,impact),d>0?-.20:.40,settle),
-        style.yaw*d*settle, -d*style.roll*settle);
-      const min=this.lowestPoint();
-      if(Number.isFinite(min))this.pivot.position.y+=.06-min;
+        THREE.MathUtils.lerp(this.crashStart.x,pitch,collapse),
+        d*(side?.16:.07)*collapse,
+        THREE.MathUtils.lerp(this.crashStart.z,roll,collapse));
+      this.pivot.position.set(d*(side?.21:.07)*collapse,.94+this.fallLift,
+        (direct?.13:-.38)*collapse);
+      // Floor constraint is one-sided and eased: no upward teleport at the instant of impact.
+      if(t>.16){
+        const floor=this.lowestPoint();
+        if(Number.isFinite(floor)){
+          const correction=THREE.MathUtils.clamp(.045-floor,-dt*1.5,dt*2.5);
+          this.fallLift+=correction;
+          this.pivot.position.y+=correction;
+        }
+      }
+      this.pivot.position.z-=.12*settle;
       this.pivot.parent.updateMatrixWorld(true);
       return;
     }
