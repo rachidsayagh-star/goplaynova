@@ -43,6 +43,16 @@ SOCIAL_META = {
     "tiktok": ("TikTok", "#fe2c55", "M16.6 3c.4 2 1.8 3.6 3.9 3.9v3c-1.5 0-2.9-.5-3.9-1.3v6.6c0 3.4-2.4 5.8-5.6 5.8A5.5 5.5 0 0 1 5.5 15.5c0-3.2 2.7-5.7 6-5.4v3.1c-1.5-.3-2.9.7-2.9 2.3 0 1.3 1 2.4 2.4 2.4 1.5 0 2.5-1.1 2.5-2.8V3h3.1z"),
     "youtube": ("YouTube", "#ff0000", "M21.6 7.2a2.8 2.8 0 0 0-2-2C17.9 4.8 12 4.8 12 4.8s-5.9 0-7.6.4a2.8 2.8 0 0 0-2 2A29 29 0 0 0 2 12a29 29 0 0 0 .4 4.8 2.8 2.8 0 0 0 2 2c1.7.4 7.6.4 7.6.4s5.9 0 7.6-.4a2.8 2.8 0 0 0 2-2A29 29 0 0 0 22 12a29 29 0 0 0-.4-4.8zM10 15.2V8.8L15.5 12 10 15.2z"),
 }
+
+# Language flags (owner choices 2026-12-11): ar=Saudi Arabia, en=USA,
+# fr=France, es=Spain, pt=Portugal. Inline SVG for consistent rendering.
+FLAGS = {
+ "en": '<svg class="flag" viewBox="0 0 24 16" aria-hidden="true"><rect width="24" height="16" fill="#fff"/><path d="M0 0h24v2.3H0zm0 4.6h24v2.3H0zm0 4.6h24v2.3H0zm0 4.6h24V16H0z" fill="#b22234"/><rect width="11" height="8" fill="#3c3b6e"/><g fill="#fff"><circle cx="2" cy="2" r=".8"/><circle cx="5.5" cy="2" r=".8"/><circle cx="9" cy="2" r=".8"/><circle cx="3.7" cy="4" r=".8"/><circle cx="7.3" cy="4" r=".8"/><circle cx="2" cy="6" r=".8"/><circle cx="5.5" cy="6" r=".8"/><circle cx="9" cy="6" r=".8"/></g></svg>',
+ "ar": '<svg class="flag" viewBox="0 0 24 16" aria-hidden="true"><rect width="24" height="16" fill="#165d31"/><g stroke="#fff" stroke-width="1.1" stroke-linecap="round"><path d="M4 5.2c2-1.4 4 .8 6-.4s4 .6 6-.2M5 7.6c2.4-1.2 4.6.8 7-.2 2.2-.9 4 .4 6-.2" fill="none"/><path d="M4 11.4h13.5M17.5 11.4l2-1M17.5 11.4l2 1"/></g></svg>',
+ "fr": '<svg class="flag" viewBox="0 0 24 16" aria-hidden="true"><rect width="8" height="16" fill="#0055a4"/><rect x="8" width="8" height="16" fill="#fff"/><rect x="16" width="8" height="16" fill="#ef4135"/></svg>',
+ "es": '<svg class="flag" viewBox="0 0 24 16" aria-hidden="true"><rect width="24" height="16" fill="#aa151b"/><rect y="4" width="24" height="8" fill="#f1bf00"/><rect x="5" y="6.4" width="3" height="3.6" rx=".6" fill="#aa151b"/></svg>',
+ "pt": '<svg class="flag" viewBox="0 0 24 16" aria-hidden="true"><rect width="9.6" height="16" fill="#046a38"/><rect x="9.6" width="14.4" height="16" fill="#da291c"/><circle cx="9.6" cy="8" r="3.4" fill="#ffe900" stroke="#000" stroke-width=".4"/><circle cx="9.6" cy="8" r="1.7" fill="#da291c"/></svg>',
+}
 TODAY = "2026-12-11"
 
 # ---------------------------------------------------------------- data ----
@@ -333,9 +343,9 @@ def chrome(lang, from_dir, equiv):
     home = rel(from_dir, home_dir(lang))
     lang_names = LANG_NAMES[lang]
     lang_pop = "".join(
-        '<a href="%s" hreflang="%s"%s><span>%s</span>%s</a>'
+        '<a href="%s" hreflang="%s"%s>%s<span>%s</span>%s</a>'
         % (rel(from_dir, equiv[l]), l,
-           ' aria-current="true"' if l == lang else "", lang_names[l],
+           ' aria-current="true"' if l == lang else "", FLAGS[l], lang_names[l],
            '<span class="tick" aria-hidden="true">✓</span>' if l == lang else "")
         for l in LANGS)
     drawer_cats = "".join(
@@ -345,9 +355,9 @@ def chrome(lang, from_dir, equiv):
         for c in CAT_ORDER)
     legal = "".join('<a class="drawer-link plain" href="%s">%s</a>'
                     % (rel(from_dir, legal_path(lang, p)), esc(ui[p])) for p in LEGAL_PAGES)
-    langs = "".join('<a class="drawer-link plain%s" href="%s" hreflang="%s">%s</a>'
+    langs = "".join('<a class="drawer-link plain%s" href="%s" hreflang="%s">%s<span>%s</span></a>'
                     % (" active" if l == lang else "", rel(from_dir, equiv[l]), l,
-                       LANG_NAMES[lang][l]) for l in LANGS)
+                       FLAGS[l], LANG_NAMES[lang][l]) for l in LANGS)
     return f"""<header class="site-header">
   <div class="header-in">
     <button class="icon-btn" id="menuBtn" type="button" aria-label="{esc(ui['menu'])}" aria-expanded="false" aria-controls="drawer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z" fill="currentColor"/></svg></button>
@@ -418,8 +428,8 @@ def footer(lang, from_dir, social=True):
                    for c in CAT_ORDER)
     legal = "".join('<li><a href="%s">%s</a></li>' % (rel(from_dir, legal_path(lang, p)), esc(ui[p]))
                     for p in LEGAL_PAGES)
-    langs = "".join('<li><a href="%s" hreflang="%s">%s</a></li>' % (rel(from_dir, home_dir(l)), l,
-                    LANG_NAMES[lang][l]) for l in LANGS)
+    langs = "".join('<li><a class="foot-lang" href="%s" hreflang="%s">%s<span>%s</span></a></li>' % (rel(from_dir, home_dir(l)), l,
+                    FLAGS[l], LANG_NAMES[lang][l]) for l in LANGS)
     return f"""<footer class="site-footer">
   <div class="footer-in">
     <div>
@@ -603,7 +613,7 @@ def build_category(lang, cat):
 <link rel="icon" href="{rel(from_dir, 'assets/images/ui/favicon.png')}">
 <link rel="apple-touch-icon" href="{rel(from_dir, 'assets/images/ui/apple-touch-icon.png')}">
 <script>(function(){{try{{if(localStorage.getItem('gpn-theme')==='light')document.documentElement.setAttribute('data-theme','light');}}catch(e){{}}}})();</script>
-<link rel="stylesheet" href="{rel(from_dir, 'assets/css/style.css')}?v=5">
+<link rel="stylesheet" href="{rel(from_dir, 'assets/css/style.css')}?v=6">
 <script type="application/ld+json">{ld}</script>
 <link rel="manifest" href="{rel(from_dir, 'manifest.json')}">
 <meta name="theme-color" content="#0b1026">
@@ -681,7 +691,7 @@ def below_stage(lang, slug, from_dir):
     <!--/gpn-below-->"""
 
 def version_css(s):
-    return re.sub(r'(assets/css/style\.css)(\?v=\d+)?"', r'\1?v=5"', s)
+    return re.sub(r'(assets/css/style\.css)(\?v=\d+)?"', r'\1?v=6"', s)
 
 
 def patch_game_page(lang, slug):
