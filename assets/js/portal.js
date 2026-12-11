@@ -35,67 +35,6 @@
     if (raw) index = JSON.parse(raw.textContent);
   } catch (e) { index = []; }
   var activeIdx = -1, currentHits = [];
-  var language = document.documentElement.lang || "en";
-  var labels = {
-    en:{add:"Add to favorites",remove:"Remove from favorites"},
-    ar:{add:"أضف إلى المفضلة",remove:"أزل من المفضلة"},
-    fr:{add:"Ajouter aux favoris",remove:"Retirer des favoris"}
-  }[language] || {add:"Add to favorites",remove:"Remove from favorites"};
-  var isPortal = document.body.classList.contains("portal-page");
-  var readList = function(key){
-    try { var data=JSON.parse(localStorage.getItem(key)||"[]"); return Array.isArray(data)?data.filter(function(v){return typeof v==="string";}):[]; }
-    catch(e){return [];}
-  };
-  var writeList = function(key,list){try{localStorage.setItem(key,JSON.stringify(list));}catch(e){}};
-  var gameId = function(url){var hit=new URL(url,location.href).pathname.match(/\/games\/([^/]+)\/(?:index\.html)?$/);return hit?hit[1]:null;};
-  var favorites=readList("gpn-favorites"), recent=readList("gpn-recent");
-  var currentGame=gameId(location.href);
-  if(currentGame){
-    recent=[currentGame].concat(recent.filter(function(id){return id!==currentGame;})).slice(0,8);
-    writeList("gpn-recent",recent);
-  }
-  function favoriteButtons(){
-    document.querySelectorAll(".card").forEach(function(card){
-      var link=card.querySelector(".thumb"); if(!link)return;
-      var id=gameId(link.href); if(!id)return;
-      var btn=card.querySelector(".favorite-btn");
-      if(!btn){
-        btn=document.createElement("button");btn.className="favorite-btn";btn.type="button";
-        btn.addEventListener("click",function(){
-          favorites=favorites.includes(id)?favorites.filter(function(v){return v!==id;}):[id].concat(favorites);
-          writeList("gpn-favorites",favorites);renderLibrary();favoriteButtons();
-        });
-        card.appendChild(btn);
-      }
-      var selected=favorites.includes(id);
-      btn.textContent=selected?"♥":"♡";
-      btn.setAttribute("aria-pressed",String(selected));
-      btn.setAttribute("aria-label",selected?labels.remove:labels.add);
-      btn.title=btn.getAttribute("aria-label");
-    });
-  }
-  function renderLibrary(){
-    [["recent-games","recentTrack",recent],["favorite-games","favoriteTrack",favorites]].forEach(function(entry){
-      var section=document.getElementById(entry[0]),track=document.getElementById(entry[1]),grid=document.querySelector("#all-games .grid");
-      if(!section||!track||!grid)return;
-      var cards=Array.from(grid.querySelectorAll(".card"));
-      track.replaceChildren();
-      entry[2].forEach(function(id){
-        var source=cards.find(function(card){return gameId(card.querySelector(".thumb").href)===id;});
-        if(source){var copy=source.cloneNode(true);var btn=copy.querySelector(".favorite-btn");if(btn)btn.remove();track.appendChild(copy);}
-      });
-      section.hidden=!track.children.length;
-    });
-  }
-  // Portal views share favorites and recent history across languages.
-  if(isPortal){
-    renderLibrary();favoriteButtons();
-    window.addEventListener("pageshow",function(){
-      favorites=readList("gpn-favorites");recent=readList("gpn-recent");renderLibrary();favoriteButtons();
-    });
-  }
-  if(drawer)drawer.addEventListener("click",function(e){if(e.target.closest("a"))setDrawer(false);});
-
 
   function setSearch(open) {
     if (!searchBar) return;
@@ -112,9 +51,6 @@
   function renderHits(hits) {
     currentHits = hits; activeIdx = hits.length ? 0 : -1;
     if (!results) return;
-    if (!hits.length && input && input.value.trim()) {
-      var empty=document.createElement("p");empty.className="search-empty";empty.textContent=results.dataset.empty||"No games found";results.replaceChildren(empty);return;
-    }
     results.innerHTML = hits.map(function (g, i) {
       return '<a class="search-hit' + (i === activeIdx ? " active" : "") + '" role="option" href="' +
         g.h + '"><img src="' + g.i + '" alt=""><b>' + g.t + "</b><span>" + g.c + "</span></a>";
@@ -178,5 +114,28 @@
     seoToggle.setAttribute("aria-expanded", open ? "true" : "false");
     seoToggle.textContent = open ? seoToggle.getAttribute("data-less")
                                  : seoToggle.getAttribute("data-more");
+  });
+
+  /* ---------- row scroll chevrons (homepage) ---------- */
+  var reducedMotion = window.matchMedia &&
+    window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  Array.prototype.forEach.call(document.querySelectorAll(".row-wrap"), function (wrap) {
+    var scroller = wrap.querySelector(".row-scroll");
+    var btn = wrap.querySelector(".row-arrow");
+    if (!scroller || !btn) return;
+    function update() {
+      var max = scroller.scrollWidth - scroller.clientWidth;
+      btn.classList.toggle("no-overflow", max <= 4);
+      btn.classList.toggle("at-end", max > 4 && Math.abs(scroller.scrollLeft) >= max - 8);
+    }
+    btn.addEventListener("click", function () {
+      var dir = document.documentElement.getAttribute("dir") === "rtl" ? -1 : 1;
+      scroller.scrollBy({ left: dir * scroller.clientWidth * 0.8,
+                          behavior: reducedMotion ? "auto" : "smooth" });
+    });
+    scroller.addEventListener("scroll", update, { passive: true });
+    window.addEventListener("resize", update);
+    window.addEventListener("load", update);
+    update();
   });
 })();

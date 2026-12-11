@@ -220,3 +220,27 @@ main{padding-bottom:10px}
   .icon-btn{min-width:35px;padding:0 7px}
   .brand img{width:30px;height:30px}
 }
+
+/* row scroll chevron (new players see the row scrolls sideways) */
+.row-wrap{position:relative}
+.row-arrow{position:absolute;top:50%;inset-inline-end:2px;transform:translateY(-62%);z-index:3;width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:color-mix(in srgb,var(--panel) 72%,transparent);backdrop-filter:blur(4px);color:var(--soft);cursor:pointer;display:flex;align-items:center;justify-content:center;opacity:.94;transition:opacity .2s ease,color .15s ease,border-color .15s ease}
+.row-arrow svg{width:22px;height:22px}
+[dir="rtl"] .row-arrow svg{transform:scaleX(-1)}
+.row-arrow:hover{color:var(--cyan-soft);border-color:var(--cyan)}
+.row-arrow.at-end{opacity:0;pointer-events:none}
+.row-arrow.no-overflow{display:none}
+
+/* footer social card (hidden until accounts exist) */
+.social-card{max-width:1180px;margin:6px auto 0;padding:0 16px 22px}
+.social-card[hidden]{display:none}
+.social-in{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;background:var(--panel);border:1px solid var(--line);border-radius:20px;padding:16px 20px}
+.social-in h4{margin:0;font-size:16px;color:var(--text)}
+.social-btns{display:flex;gap:12px}
+.social-btn{width:46px;height:46px;border-radius:50%;border:1px solid var(--line);background:var(--bg2);color:var(--soft);display:inline-flex;align-items:center;justify-content:center;transition:transform .15s ease,color .15s ease,border-color .15s ease}
+.social-btn svg{width:22px;height:22px}
+a.social-btn:hover{transform:translateY(-3px);color:var(--brand);border-color:var(--brand)}
+
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .row-arrow,.social-btn,.card,.card .thumb img{transition:none}
+}

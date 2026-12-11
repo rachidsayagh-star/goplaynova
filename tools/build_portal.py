@@ -25,6 +25,17 @@ LOCAL_MEDIA_GAMES = {"subway-sprint"}
 # New Nova thumbnail lives on R2 (cache-busted name); game files untouched.
 THUMB_OVERRIDE = {"subway-sprint": "assets/images/subway-sprint/thumb-v2.webp"}
 LANGS = ["en", "ar", "fr"]
+ROW_CAP = 10  # max game cards per homepage row, then the PLUS/More tile
+# Social accounts (owner, 2026-12-11): fill a URL here and re-run the
+# generator — that icon activates in the footer card on all portal pages
+# and joins the Organization sameAs JSON-LD. Empty = card stays hidden.
+SOCIAL_LINKS = {"facebook": "", "instagram": "", "tiktok": "", "youtube": ""}
+SOCIAL_META = {
+    "facebook": ("Facebook", "#1877f2", "M13.5 21v-7h2.4l.4-3h-2.8V9.1c0-.9.3-1.5 1.6-1.5h1.3V4.9c-.3 0-1.1-.1-2-.1-2 0-3.4 1.2-3.4 3.5V11H8.5v3H11v7h2.5z"),
+    "instagram": ("Instagram", "#e1306c", "M12 8.8A3.2 3.2 0 1 0 12 15.2 3.2 3.2 0 0 0 12 8.8zm0-2.1a5.3 5.3 0 1 1 0 10.6 5.3 5.3 0 0 1 0-10.6zm6.9-.3a1.2 1.2 0 1 1-2.4 0 1.2 1.2 0 0 1 2.4 0zM12 4.2c2.5 0 2.8 0 3.8.1 2.6.1 3.8 1.3 3.9 3.9 0 1 .1 1.3.1 3.8s0 2.8-.1 3.8c-.1 2.6-1.3 3.8-3.9 3.9-1 .1-1.3.1-3.8.1s-2.8 0-3.8-.1c-2.6-.1-3.8-1.3-3.9-3.9-.1-1-.1-1.3-.1-3.8s0-2.8.1-3.8c.1-2.6 1.3-3.8 3.9-3.9 1-.1 1.3-.1 3.8-.1M12 2.5c-2.6 0-2.9 0-3.9.1-3.4.2-5.2 2-5.4 5.4 0 1-.1 1.3-.1 4s0 3 .1 4c.2 3.4 2 5.2 5.4 5.4 1 .1 1.3.1 3.9.1s2.9 0 3.9-.1c3.4-.2 5.2-2 5.4-5.4.1-1 .1-1.3.1-4s0-3-.1-4c-.2-3.4-2-5.2-5.4-5.4-1-.1-1.3-.1-3.9-.1z"),
+    "tiktok": ("TikTok", "#fe2c55", "M16.6 3c.4 2 1.8 3.6 3.9 3.9v3c-1.5 0-2.9-.5-3.9-1.3v6.6c0 3.4-2.4 5.8-5.6 5.8A5.5 5.5 0 0 1 5.5 15.5c0-3.2 2.7-5.7 6-5.4v3.1c-1.5-.3-2.9.7-2.9 2.3 0 1.3 1 2.4 2.4 2.4 1.5 0 2.5-1.1 2.5-2.8V3h3.1z"),
+    "youtube": ("YouTube", "#ff0000", "M21.6 7.2a2.8 2.8 0 0 0-2-2C17.9 4.8 12 4.8 12 4.8s-5.9 0-7.6.4a2.8 2.8 0 0 0-2 2A29 29 0 0 0 2 12a29 29 0 0 0 .4 4.8 2.8 2.8 0 0 0 2 2c1.7.4 7.6.4 7.6.4s5.9 0 7.6-.4a2.8 2.8 0 0 0 2-2A29 29 0 0 0 22 12a29 29 0 0 0-.4-4.8zM10 15.2V8.8L15.5 12 10 15.2z"),
+}
 TODAY = "2026-12-11"
 
 # ---------------------------------------------------------------- data ----
@@ -173,7 +184,8 @@ UI = {
         ga2="Yes — {title} is designed for phones with touch controls and a fullscreen play mode, and it also works on tablet and desktop.",
         ga3="Yes, {title} is completely free: no download, no sign-up, no account. Your progress is saved in your browser.",
         ga4="Yes. Press Play and the game opens in fullscreen for an app-like experience; use the back button in the game to return here.",
-        no_results="No games found", results_for="Results"),
+        no_results="No games found", results_for="Results",
+        follow_us="Follow us", scroll_more="Show more games"),
     "ar": dict(dir="rtl", lang_label="🌐 عربي", play_now="العب الآن", featured="اللعبة المميزة",
         lang_aria="اللغة", selection="مختاراتنا", new_games="ألعاب جديدة",
         most_played="الأكثر لعبًا", all_games="جميع الألعاب", games_word="ألعاب", game_word="لعبة",
@@ -201,7 +213,8 @@ UI = {
         ga2="نعم — لعبة {title} مصممة للهواتف بتحكم باللمس ووضع ملء الشاشة، وتعمل أيضًا على الجهاز اللوحي والحاسوب.",
         ga3="نعم، لعبة {title} مجانية تمامًا: بدون تحميل وبدون تسجيل وبدون حساب. تقدمك محفوظ في متصفحك.",
         ga4="نعم. اضغط العب وتفتح اللعبة بملء الشاشة لتجربة تشبه التطبيقات، واستخدم زر الرجوع داخل اللعبة للعودة إلى هنا.",
-        no_results="لا توجد ألعاب مطابقة", results_for="النتائج"),
+        no_results="لا توجد ألعاب مطابقة", results_for="النتائج",
+        follow_us="تابعنا", scroll_more="عرض المزيد من الألعاب"),
     "fr": dict(dir="ltr", lang_label="🌐 FR", play_now="Jouer", featured="Jeu à la une",
         lang_aria="Langue", selection="Notre sélection", new_games="Nouveaux jeux",
         most_played="Les plus joués", all_games="Tous les jeux", games_word="jeux", game_word="jeu",
@@ -229,7 +242,8 @@ UI = {
         ga2="Oui — {title} est conçu pour le mobile avec des contrôles tactiles et un mode plein écran, et fonctionne aussi sur tablette et ordinateur.",
         ga3="Oui, {title} est entièrement gratuit : sans téléchargement, sans inscription, sans compte. Votre progression est sauvegardée dans votre navigateur.",
         ga4="Oui. Appuyez sur Jouer et le jeu s'ouvre en plein écran pour une expérience proche d'une application ; utilisez le bouton retour du jeu pour revenir ici.",
-        no_results="Aucun jeu trouvé", results_for="Résultats"),
+        no_results="Aucun jeu trouvé", results_for="Résultats",
+        follow_us="Suivez-nous", scroll_more="Voir plus de jeux"),
 }
 LEGAL_PAGES = ["privacy", "terms", "about", "contact", "cookies"]
 
@@ -365,7 +379,32 @@ def chrome(lang, from_dir, equiv):
 </aside>
 <script type="application/json" id="gpn-search-index">{search_index(lang, from_dir)}</script>"""
 
-def footer(lang, from_dir):
+def social_card(lang):
+    """Footer social card. Hidden while SOCIAL_LINKS are empty (no dead
+    links); filling a URL activates that icon on the next generator run."""
+    ui = UI[lang]
+    active = [(k, SOCIAL_LINKS[k]) for k in SOCIAL_META if SOCIAL_LINKS.get(k)]
+    btns = []
+    for key, (name, color, path) in SOCIAL_META.items():
+        svg = ('<svg viewBox="0 0 24 24" aria-hidden="true"><path d="%s" fill="currentColor"/></svg>' % path)
+        url = SOCIAL_LINKS.get(key, "")
+        if url:
+            btns.append('<a class="social-btn" style="--brand:%s" href="%s" target="_blank" '
+                        'rel="noopener" aria-label="%s">%s</a>' % (color, esc(url), name, svg))
+        else:
+            btns.append('<span class="social-btn" style="--brand:%s" aria-hidden="true">%s</span>'
+                        % (color, svg))
+    ld = ""
+    if active:
+        ld = ('<script type="application/ld+json">%s</script>' % json.dumps(
+            {"@context": "https://schema.org", "@type": "Organization",
+             "name": "GoPlayNova", "url": BASE + "/",
+             "sameAs": [u for _, u in active]}, ensure_ascii=False))
+    return ('<div class="social-card"%s><div class="social-in">'
+            '<h4>%s</h4><div class="social-btns">%s</div></div></div>%s'
+            % ("" if active else " hidden", esc(ui["follow_us"]), "".join(btns), ld))
+
+def footer(lang, from_dir, social=True):
     ui = UI[lang]
     home = rel(from_dir, home_dir(lang))
     cats = "".join('<li><a href="%s">%s</a></li>' % (rel(from_dir, cat_dir(lang, c)), esc(CATS[c][2][lang]))
@@ -386,12 +425,13 @@ def footer(lang, from_dir):
     <nav aria-label="{esc(ui['legal'])}"><h4>{esc(ui['legal'])}</h4><ul>{legal}</ul></nav>
     <nav aria-label="{esc(ui['languages'])}"><h4>{esc(ui['languages'])}</h4><ul>{langs}</ul></nav>
   </div>
+  {social_card(lang) if social else ""}
   <div class="footer-bottom"><span>{esc(ui['rights'])}</span><span>{esc(ui['tagline'])}</span></div>
 </footer>"""
 
 def scripts(from_dir):
     return ('<script src="%s"></script>\n<script src="%s"></script>'
-            % (rel(from_dir, "assets/js/site.js"), rel(from_dir, "assets/js/portal.js")))
+            % (rel(from_dir, "assets/js/site.js"), rel(from_dir, "assets/js/portal.js") + "?v=2"))
 
 def read(path):
     with open(os.path.join(ROOT, path), encoding="utf-8") as f:
@@ -411,14 +451,28 @@ def count_label(lang, n):
     return "%d %s" % (n, UI[lang]["game_word"] if n == 1 else UI[lang]["games_word"])
 
 # --------------------------------------------------------------- pages ----
-def scroll_row(cards_html):
-    return '<div class="row-scroll"><div class="row-track">%s</div></div>' % cards_html
+def scroll_row(cards_html, lang):
+    """Horizontal row + transparent chevron button at the end edge so new
+    players see it scrolls sideways (flips in RTL via CSS logical props)."""
+    arrow = ('<button class="row-arrow" type="button" aria-label="%s">'
+             '<svg viewBox="0 0 24 24" aria-hidden="true">'
+             '<path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" '
+             'stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>'
+             % esc(UI[lang]["scroll_more"]))
+    return ('<div class="row-wrap"><div class="row-scroll"><div class="row-track">%s</div></div>%s</div>'
+            % (cards_html, arrow))
+
+def more_tile(lang, href):
+    return ('<a class="plus-tile" href="%s"><span class="plus-ico">＋</span><span>%s</span></a>'
+            % (href, esc(UI[lang]["plus"])))
 
 def build_home(lang):
     ui = UI[lang]
     from_dir = home_dir(lang)
     equiv = {l: home_dir(l) for l in LANGS}
-    sel = "".join(card(GAME[s], lang, from_dir, lazy=False) for s in SELECTION)
+    sel = "".join(card(GAME[s], lang, from_dir, lazy=False) for s in SELECTION[:ROW_CAP])
+    if len(SELECTION) > ROW_CAP:
+        sel += more_tile(lang, "#all-games")
     fg = GAME["subway-sprint"]
     hero = f"""<section class="hero">
     <img class="hero-art" src="{thumb_url(fg[0], from_dir)}" alt="{esc(fg[1])}" width="1280" height="720" fetchpriority="high">
@@ -435,18 +489,21 @@ def build_home(lang):
         games = cat_games(c)
         collage = "".join('<img src="%s" alt="" loading="lazy">' % thumb_url(g[0], from_dir)
                           for g in games[:4])
-        row = "".join(card(g, lang, from_dir) for g in games)
-        plus = ('<a class="plus-tile" href="%s"><span class="plus-ico">＋</span><span>%s</span></a>'
-                % (rel(from_dir, cat_dir(lang, c)), esc(ui["plus"])))
+        row = "".join(card(g, lang, from_dir) for g in games[:ROW_CAP])
+        plus = more_tile(lang, rel(from_dir, cat_dir(lang, c)))
         blocks.append(f"""<section class="cat-block" style="--tint:{CATS[c][0]}">
       <div class="cat-banner">{icon(CATS[c][1], CATS[c][0])}
         <div class="cat-banner-text"><h2>{esc(CATS[c][2][lang])}</h2><span class="game-count">{count_label(lang, len(games))}</span></div>
         <div class="collage" aria-hidden="true">{collage}</div>
       </div>
-      {scroll_row(row + plus)}
+      {scroll_row(row + plus, lang)}
     </section>""")
-    new_row = "".join(card(GAME[s], lang, from_dir) for s in NEWEST)
-    pop_row = "".join(card(GAME[s], lang, from_dir) for s in MOST_PLAYED)
+    new_row = "".join(card(GAME[s], lang, from_dir) for s in NEWEST[:ROW_CAP])
+    if len(NEWEST) > ROW_CAP:
+        new_row += more_tile(lang, "#all-games")
+    pop_row = "".join(card(GAME[s], lang, from_dir) for s in MOST_PLAYED[:ROW_CAP])
+    if len(MOST_PLAYED) > ROW_CAP:
+        pop_row += more_tile(lang, "#all-games")
     all_grid = "".join(card(g, lang, from_dir) for g in GAMES)
     body = f"""<body>
 {chrome(lang, from_dir, equiv)}
@@ -454,7 +511,7 @@ def build_home(lang):
   {hero}
   <section class="section selection">
     <div class="section-head"><h2>{esc(ui['selection'])}</h2><span class="free-badge">{esc(ui['free_badge'])}</span></div>
-    {scroll_row(sel)}
+    {scroll_row(sel, lang)}
   </section>
   {''.join(blocks)}
   <div class="promo-tiles">
@@ -463,11 +520,11 @@ def build_home(lang):
   </div>
   <section class="section" id="new-games">
     <div class="section-head"><h2>{esc(ui['new_games'])}</h2></div>
-    {scroll_row(new_row)}
+    {scroll_row(new_row, lang)}
   </section>
   <section class="section" id="most-played">
     <div class="section-head"><h2>{esc(ui['most_played'])}</h2></div>
-    {scroll_row(pop_row)}
+    {scroll_row(pop_row, lang)}
   </section>
   <section class="section" id="all-games">
     <div class="section-head"><h2>{esc(ui['all_games'])}</h2><span class="game-count">{count_label(lang, len(GAMES))}</span></div>
@@ -530,7 +587,7 @@ def build_category(lang, cat):
 <link rel="icon" href="{rel(from_dir, 'assets/images/ui/favicon.png')}">
 <link rel="apple-touch-icon" href="{rel(from_dir, 'assets/images/ui/apple-touch-icon.png')}">
 <script>(function(){{try{{if(localStorage.getItem('gpn-theme')==='light')document.documentElement.setAttribute('data-theme','light');}}catch(e){{}}}})();</script>
-<link rel="stylesheet" href="{rel(from_dir, 'assets/css/style.css')}?v=3">
+<link rel="stylesheet" href="{rel(from_dir, 'assets/css/style.css')}?v=4">
 <script type="application/ld+json">{ld}</script>
 <link rel="manifest" href="{rel(from_dir, 'manifest.json')}">
 <meta name="theme-color" content="#0b1026">
@@ -607,7 +664,7 @@ def below_stage(lang, slug, from_dir):
     <!--/gpn-below-->"""
 
 def version_css(s):
-    return re.sub(r'(assets/css/style\.css)(\?v=\d+)?"', r'\1?v=3"', s)
+    return re.sub(r'(assets/css/style\.css)(\?v=\d+)?"', r'\1?v=4"', s)
 
 
 def patch_game_page(lang, slug):
@@ -624,14 +681,15 @@ def patch_game_page(lang, slug):
         if '<footer class="site-footer">' in s:
             s = s.replace('<footer class="site-footer">', block + '<footer class="site-footer">', 1)
         else:  # no footer at all (Subway Sprint): add block + footer before scripts end
-            s = s.replace("</body>", block + footer(lang, from_dir) + "\n</body>", 1)
+            s = s.replace("</body>", block + footer(lang, from_dir, social=False) + "\n</body>", 1)
     # footer
-    s = re.sub(r'<footer class="site-footer">.*?</footer>', lambda _: footer(lang, from_dir),
-               s, count=1, flags=re.S)
+    s = re.sub(r'<footer class="site-footer">.*?</footer>',
+               lambda _: footer(lang, from_dir, social=False), s, count=1, flags=re.S)
+    s = re.sub(r'(assets/js/portal\.js)(\?v=\d+)?"', r'\1?v=2"', s)
     # portal.js include (tabs) — once
     if "portal.js" not in s:
         s = s.replace("</body>", '<script src="%s"></script>\n</body>'
-                      % rel(from_dir, "assets/js/portal.js"), 1)
+                      % (rel(from_dir, "assets/js/portal.js") + "?v=2"), 1)
     write(path, s)
 
 def patch_legal(lang, page):
@@ -645,9 +703,10 @@ def patch_legal(lang, page):
                lambda _: chrome(lang, from_dir, equiv) + "\n", s, count=1, flags=re.S)
     s = re.sub(r'<footer class="site-footer">.*?</footer>', lambda _: footer(lang, from_dir),
                s, count=1, flags=re.S)
+    s = re.sub(r'(assets/js/portal\.js)(\?v=\d+)?"', r'\1?v=2"', s)
     if "portal.js" not in s:
         s = s.replace("</body>", '<script src="%s"></script>\n</body>'
-                      % rel(from_dir, "assets/js/portal.js"), 1)
+                      % (rel(from_dir, "assets/js/portal.js") + "?v=2"), 1)
     write(path, s)
 
 def build_sitemap():
