@@ -161,7 +161,7 @@
   }
   .page-under{max-width:720px;margin:18px auto 0;width:100%}
   .page-under h1{margin:6px 0 8px;font-size:26px}
-  .hud-row{display:grid;grid-template-columns:auto minmax(0,1fr) auto auto auto auto auto;gap:4px;overflow:visible}
+  .hud-row{display:grid;grid-template-columns:auto minmax(0,1fr) auto auto auto auto;gap:4px;overflow:visible}
   .hud-row #hudPow{grid-row:2;grid-column:1/-1;max-width:none;border:0;padding:0;min-height:0}
   .hud-row #hudPow:empty{display:none}
   .hud-row #hudScore{min-width:0;padding-inline:5px;font-size:11px;white-space:normal;overflow-wrap:anywhere}
@@ -169,6 +169,19 @@
   .hud .icon-btn{width:28px;height:30px;min-width:28px;padding:0;font-size:13px}
   .hud{flex:0 0 76px;height:76px}
   .hud-row #hudPow{font-size:11px;line-height:15px}
+  :root[data-theme="light"] #stage{background:#f7f9ff;border-color:#cbd5ee}
+  :root[data-theme="light"] .hud{background:#f4f7ff;color:#17254d}
+  :root[data-theme="light"] .hud span{background:#fff;border-color:#cbd5ee;color:#1b2a55}
+  :root[data-theme="light"] .hud #hudScore{background:#284379;color:#fff!important;border-color:#5575bb}
+  :root[data-theme="light"] .hud #hudCoins{color:#8b6300}
+  :root[data-theme="light"] .hud #hudPow{color:#075e80}
+  :root[data-theme="light"] .hud .icon-btn{background:#e6ecfa;color:#17254d;border-color:#b9c9e6}
+  :root[data-theme="light"] #hudNote{color:#815500}
+  :root[data-theme="light"] #startOverlay{background:linear-gradient(180deg,rgba(248,250,255,.08) 0%,rgba(248,250,255,.2) 36%,rgba(248,250,255,.96) 76%)}
+  :root[data-theme="light"] #startOverlay h2,:root[data-theme="light"] #startOverlay p{text-shadow:none;color:#1d2d56}
+  :root[data-theme="light"] .overlay:not(#startOverlay){background:rgba(244,247,255,.96)}
+  :root[data-theme="light"] .overlay p{color:#354265}
+  :root[data-theme="light"] .overlay h2{color:#725000}
 </style>
 </head>
 <body>
@@ -181,7 +194,6 @@
         <span id="hudCoins">🪙 0</span>
         <span id="hudPow"></span>
         <button class="icon-btn" id="pauseBtn" aria-label="Pause">⏸</button>
-        <button class="icon-btn" id="langBtn" aria-label="Language">EN</button>
         <button class="icon-btn" id="soundBtn" aria-label="Sound">🔊</button>
         <button class="icon-btn" id="fullBtn" aria-label="Full screen">⛶</button>
       </div>
@@ -294,8 +306,8 @@
 <script src="../../assets/js/GLTFLoader.js"></script>
 <script src="../../assets/js/subway-scenery.js"></script>
 <script src="../../assets/js/street-runner.js?v=6"></script>
-<script src="../../assets/js/subway-chase.js?v=2"></script>
-<script src="../../assets/js/subway-game.js?v=6" data-asset-root="../../assets/"></script>
+<script src="../../assets/js/subway-chase.js?v=3"></script>
+<script src="../../assets/js/subway-game.js?v=7" data-asset-root="../../assets/"></script>
 <script src="../../assets/js/portal.js"></script>
 <section class="game-info">
     <!--gpn-below-->
