@@ -345,6 +345,20 @@ def icon(slug, color):
     return ('<span class="cat-ico" style="--ico:%s"><img src="%s/assets/images/ui/%s.png" '
             'alt="" width="96" height="96" loading="lazy"></span>') % (color, MEDIA_BASE, f)
 
+# Real generated PNG icons (owner order 2026-12-11) for the three
+# non-category drawer/section entries, same style as category icons, on R2.
+SECTION_ICONS = {"new_games": ("icon-new-games", "#ffd94d"),
+                 "most_played": ("icon-most-played", "#fb7185"),
+                 "all_games": ("icon-all-games", "#22d3ee")}
+def section_icon(key):
+    f, color = SECTION_ICONS[key]
+    return ('<span class="cat-ico" style="--ico:%s"><img src="%s/assets/images/ui/%s.png" '
+            'alt="" width="96" height="96" loading="lazy"></span>') % (color, MEDIA_BASE, f)
+def section_icon_img(key, cls="sec-ico"):
+    f, _ = SECTION_ICONS[key]
+    return ('<img class="%s" src="%s/assets/images/ui/%s.png" alt="" '
+            'width="96" height="96" loading="lazy">') % (cls, MEDIA_BASE, f)
+
 def search_index(lang, from_dir):
     entries = []
     for g in GAMES:
@@ -404,9 +418,9 @@ def chrome(lang, from_dir, equiv):
     <button class="icon-btn" id="drawerClose" type="button" aria-label="{esc(ui['close'])}">✕</button>
   </div>
   <nav class="drawer-nav">
-    <a class="drawer-link" href="{home}#new-games"><span class="cat-ico" style="--ico:#ffd94d">✦</span><span>{esc(ui['new_games'])}</span></a>
-    <a class="drawer-link" href="{home}#most-played"><span class="cat-ico" style="--ico:#fb7185">★</span><span>{esc(ui['most_played'])}</span></a>
-    <a class="drawer-link" href="{home}#all-games"><span class="cat-ico" style="--ico:#22d3ee">▦</span><span>{esc(ui['all_games'])}</span><span class="count">{len(GAMES)}</span></a>
+    <a class="drawer-link" href="{home}#new-games">{section_icon('new_games')}<span>{esc(ui['new_games'])}</span></a>
+    <a class="drawer-link" href="{home}#most-played">{section_icon('most_played')}<span>{esc(ui['most_played'])}</span></a>
+    <a class="drawer-link" href="{home}#all-games">{section_icon('all_games')}<span>{esc(ui['all_games'])}</span><span class="count">{len(GAMES)}</span></a>
     <h4>{esc(ui['categories'])}</h4>
     {drawer_cats}
     <h4>{esc(ui['legal'])}</h4>
@@ -507,13 +521,15 @@ def more_tile(lang, href):
     return ('<a class="plus-tile" href="%s"><span class="plus-ico">＋</span><span>%s</span></a>'
             % (href, esc(UI[lang]["plus"])))
 
-def section_head(title, extra=""):
+def section_head(title, extra="", icon_key=None):
     """Centered section title flanked by decorative ornaments (owner order
-    2026-12-11). Extra (free badge / game count) sits centered under it."""
+    2026-12-11), optionally with a real PNG icon beside the title.
+    Extra (free badge / game count) sits centered under it."""
+    ico = section_icon_img(icon_key) if icon_key else ""
     return ('<div class="section-head"><div class="title-row">'
-            '<span class="orn" aria-hidden="true"></span><h2>%s</h2>'
+            '<span class="orn" aria-hidden="true"></span>%s<h2>%s</h2>'
             '<span class="orn" aria-hidden="true"></span></div>%s</div>'
-            % (esc(title), extra))
+            % (ico, esc(title), extra))
 
 def build_home(lang):
     ui = UI[lang]
@@ -567,19 +583,19 @@ def build_home(lang):
   </section>
   {''.join(blocks)}
   <div class="promo-tiles">
-    <a class="promo-tile promo-new" href="#new-games"><span class="promo-ico">✦</span>{esc(ui['new_games'])}</a>
-    <a class="promo-tile promo-pop" href="#most-played"><span class="promo-ico">★</span>{esc(ui['most_played'])}</a>
+    <a class="promo-tile promo-new" href="#new-games">{section_icon_img('new_games', 'promo-ico')}{esc(ui['new_games'])}</a>
+    <a class="promo-tile promo-pop" href="#most-played">{section_icon_img('most_played', 'promo-ico')}{esc(ui['most_played'])}</a>
   </div>
   <section class="section" id="new-games">
-    {section_head(ui['new_games'])}
+    {section_head(ui['new_games'], icon_key='new_games')}
     {scroll_row(new_row, lang)}
   </section>
   <section class="section" id="most-played">
-    {section_head(ui['most_played'])}
+    {section_head(ui['most_played'], icon_key='most_played')}
     {scroll_row(pop_row, lang)}
   </section>
   <section class="section" id="all-games">
-    {section_head(ui['all_games'], '<span class="game-count">' + count_label(lang, len(GAMES)) + '</span>')}
+    {section_head(ui['all_games'], '<span class="game-count">' + count_label(lang, len(GAMES)) + '</span>', icon_key='all_games')}
     <div class="grid">{all_grid}</div>
   </section>
   <section class="seo-card">
@@ -641,7 +657,7 @@ def build_category(lang, cat):
 <link rel="icon" href="{rel(from_dir, 'assets/images/ui/favicon.png')}">
 <link rel="apple-touch-icon" href="{rel(from_dir, 'assets/images/ui/apple-touch-icon.png')}">
 <script>(function(){{try{{if(localStorage.getItem('gpn-theme')==='light')document.documentElement.setAttribute('data-theme','light');}}catch(e){{}}}})();</script>
-<link rel="stylesheet" href="{rel(from_dir, 'assets/css/style.css')}?v=6">
+<link rel="stylesheet" href="{rel(from_dir, 'assets/css/style.css')}?v=8">
 <script type="application/ld+json">{ld}</script>
 <link rel="manifest" href="{rel(from_dir, 'manifest.json')}">
 <meta name="theme-color" content="#0b1026">
@@ -729,7 +745,7 @@ def refresh_hreflang(s, equiv):
         if 'hreflang="x-default"' not in s else s
 
 def version_css(s):
-    return re.sub(r'(assets/css/style.css)(\?v=\d+)?"', r'\1?v=6"', s)
+    return re.sub(r'(assets/css/style.css)(\?v=\d+)?"', r'\1?v=8"', s)
 
 
 def patch_game_page(lang, slug):

@@ -71,7 +71,7 @@
 </script>
 <link rel="icon" href="../../../assets/images/ui/favicon.png">
 <script>(function(){try{if(localStorage.getItem('gpn-theme')==='light'){document.documentElement.setAttribute('data-theme','light');var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute('content','#f3f5ff');}}catch(e){}})();</script>
-<link rel="stylesheet" href="../../../assets/css/style.css?v=7">
+<link rel="stylesheet" href="../../../assets/css/style.css?v=8">
 <style>
   .game-wrap{max-width:1060px;margin:0 auto;padding:10px 16px 16px;display:flex;flex-direction:column;min-height:100dvh}
   .desc{color:#cfd6ff;line-height:1.7}
@@ -243,6 +243,36 @@
     .hud span{font-size:11px;padding:0 8px;height:25px}
     .hud-pills{padding-inline:50px 2px;gap:4px}
   }
+  /* 2026-12-11 round 4 (owner screenshots): HUD capsules never overlap/clip
+     in any of 5 languages; no white strip above the stage; readable menu
+     overlays/panels in both themes. Supersedes round 2 equal-width flex
+     (squeezed Arabic labels) and play-shell symmetric 60px row padding. */
+  html,body{overflow-x:hidden;max-width:100%}
+  body{background:var(--bg)}
+  .hud{height:auto;flex:0 0 auto;min-height:52px;padding:6px 8px;position:relative}
+  .hud-pills,.hud-row{display:flex;flex-wrap:wrap;row-gap:5px;column-gap:5px;align-items:center;justify-content:center;overflow:visible;width:100%}
+  .hud-pills span,.hud-row span{flex:0 1 auto;min-width:0;max-width:100%;overflow:hidden;text-overflow:ellipsis}
+  .hud span{font-size:11.5px;padding:0 9px;height:26px;line-height:1}
+  .hud .icon-btn{flex:0 0 auto}
+  #hudCoins{min-width:0}
+  .overlay{justify-content:flex-start;justify-content:safe center;background:rgba(7,10,28,.92);padding:max(18px,env(safe-area-inset-top)) 16px max(18px,env(safe-area-inset-bottom))}
+  .overlay>*{flex:0 0 auto;max-width:100%}
+  .overlay .hero-art{max-height:20dvh;width:auto;object-fit:contain}
+  .overlay .stats-box{width:min(440px,100%)}
+  .overlay .panel{background:rgba(13,18,48,.97);border:1px solid #46539b;color:#eef1ff;box-shadow:0 10px 30px rgba(0,0,0,.45)}
+  .overlay .panel-title{color:#ffd94d}
+  .overlay .cal-grid span{background:#1e2757;border-color:#46539b;color:#eef1ff}
+  @media (orientation:portrait) and (max-width:900px){
+    .game-wrap{padding:0!important}
+    #stage{margin:0 auto!important;border-top:0!important;border-radius:0!important;max-width:100vw}
+  }
+  @media (max-width:430px){
+    .hud span{font-size:11px;padding:0 8px;height:25px}
+  }
+
+  /* back/sound/full buttons are inline in the row: no reserved padding */
+  .hud-row{padding-inline:0}
+
 </style>
 </head>
 <body>
