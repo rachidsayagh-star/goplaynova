@@ -31,7 +31,10 @@ function createRunnerCharacter(options) {
   // Lambert keeps lighting inexpensive on mobile. Canvas paint supplies the
   // stitch, weave, panel and highlight detail without normal or roughness maps.
   function material(color, map) {
-    return new T.MeshLambertMaterial({ color: color, map: map || null });
+    // Matte fabric read: Lambert has no specular; slight desaturation keeps
+    // the palette from looking like glossy plastic under bright lights.
+    const c = new T.Color(color); c.offsetHSL(0, -0.09, -0.015);
+    return new T.MeshLambertMaterial({ color: c, map: map || null });
   }
   function painted(name) {
     const c = document.createElement("canvas");
@@ -379,7 +382,7 @@ function createRunnerCharacter(options) {
       if((mode==="roll"||crash) && mode!==lastMode) {
         // Offset from the current orientation even if a crash interrupts a roll.
         restAngle=spin.rotation.x;
-        flipTime=0; flipLength=crash?rollDuration*1.28:rollDuration;
+        flipTime=0; flipLength=crash?rollDuration*1.5:rollDuration;
         flipTurns=crash?.82:1; flipKind=mode;
       }
       lastMode=mode;
@@ -461,7 +464,11 @@ function createRunnerCharacter(options) {
           hx=.24+s*.13+.055*Math.sin(time*4+i);
           kx=.55-s*.12; footPitch=.44; ax=-.42; ex=-1.09; spread=.22;
         } else if(crash) {
-          hx=-.32+s*.25; kx=.94; ax=-.74+s*.42; ex=-.73; spread=.55;
+          // Arms flail and legs kick with the tumble's momentum, then settle.
+          const flail=Math.max(0,1-flipTime/Math.max(flipLength,.001));
+          hx=-.32+s*.25+Math.sin(time*17+s*2.4)*.34*flail; kx=.94+Math.sin(time*13+s)*.3*flail;
+          ax=-.74+s*.42+Math.sin(time*21+s*3.1)*.55*flail; ex=-.73+Math.cos(time*19+s)*.4*flail;
+          spread=.55+.3*flail;
         } else {
           hx=-.07; ax+=.025*breath*s;
         }
