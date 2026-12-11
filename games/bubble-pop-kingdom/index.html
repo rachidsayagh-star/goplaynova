@@ -180,6 +180,17 @@
     .hud span{font-size:11px;padding:0 7px;height:25px}
     .hud-pills{padding-inline:50px 4px;gap:4px}
   }
+
+  /* 2026-12-11 round 2: equal HUD capsules (coin capsule was squeezed),
+     no white strip above the stage, theme-matched page background */
+  body{background:var(--bg)}
+  .hud-pills span,.hud-row span{flex:1 1 0;min-width:0}
+  .hud-pills span:last-child{flex:1 1 0}
+  #hudCoins{min-width:56px}
+  @media (orientation:portrait) and (max-width:900px){
+    .game-wrap{padding:0!important}
+    #stage{margin-top:0!important}
+  }
 </style>
 </head>
 <body>
@@ -334,7 +345,7 @@ const I18N = {
   en: { back:"← All games",
     long:"Aim, shoot and pop your way through the Bubble Pop Kingdom, a free bubble shooter game you can play online — an adventure with 120 levels. Match three or more bubbles of the same colour to burst them, drop whole clusters, rescue the golden stars and crack the frozen bubbles before the ceiling pushes you down. Rainbow bubbles match any colour and bomb bubbles blast everything nearby. Your stars and progress are saved in your browser — no download, no account, just press Play.",
     startTitle:"Ready to play Bubble Pop Kingdom?", startText:"Aim with your mouse or finger and release to shoot. Match 3 or more bubbles of the same colour to pop them. Pop everything — or reach the level goal — before your bubbles run out!",
-    play:"▶ Play", winTitle:"Level complete!", loseTitle:"Out of bubbles!", loseTitle2:"The bubbles reached the line!", pauseTitle:"Paused", resume:"▶ Resume",
+    play:"▶ Play", cont:"▶ Continue", winTitle:"Level complete!", loseTitle:"Out of bubbles!", loseTitle2:"The bubbles reached the line!", pauseTitle:"Paused", resume:"▶ Resume",
     next:"Next level ▶", again:"↻ Replay", again2:"↻ Try again", levelsBtn:"Levels", swap:"Swap bubble", pause:"Pause", full:"Full screen",
     soundOn:"Sound: on", soundOff:"Sound: off",
     how:"How to play: move your mouse or finger to aim — the dotted line shows where your bubble will fly, and it bounces off the side walls. Release or click to shoot. Match 3 or more bubbles of the same colour to pop them; bubbles left hanging with nothing above them fall down for bonus points. Rainbow bubbles match any colour, bomb bubbles blast the bubbles around them, and the Swap button exchanges your bubble with the next one. Clear the board or reach the goal before your bubbles run out, and watch out: every few shots the ceiling drops a row lower!",
@@ -360,7 +371,7 @@ const I18N = {
   ar: { back:"← جميع الألعاب",
     long:"صوّب وأطلق وفقّع الفقاعات في طريقك عبر مملكة الفقاعات، وهي لعبة إطلاق فقاعات مجانية على الإنترنت تضم 120 مستوى. طابِق ثلاث فقاعات أو أكثر من اللون نفسه لتفجيرها، وأسقط المجموعات المعلّقة، وأنقذ النجوم الذهبية، وحطّم الفقاعات المتجمدة قبل أن ينزل السقف ويدفعك نحو الأسفل. فقاعات قوس قزح تطابق أي لون، وفقاعات القنابل تفجّر كل ما حولها. تُحفَظ نجومك وتقدّمك في متصفحك — دون تحميل ودون حساب، ما عليك سوى الضغط على «العب».",
     startTitle:"هل أنت مستعد للعب Bubble Pop Kingdom؟", startText:"صوّب بالفأرة أو بإصبعك ثم أفلت لتطلق. طابِق ثلاث فقاعات أو أكثر من اللون نفسه لتفجيرها. فقّع كل شيء — أو حقّق هدف المستوى — قبل نفاد فقاعاتك!",
-    play:"▶ العب", winTitle:"أحسنت! أكملت المستوى!", loseTitle:"نفدت الفقاعات!", loseTitle2:"وصلت الفقاعات إلى الخط!", pauseTitle:"إيقاف مؤقت", resume:"▶ استئناف",
+    play:"▶ العب", cont:"▶ أكمل", winTitle:"أحسنت! أكملت المستوى!", loseTitle:"نفدت الفقاعات!", loseTitle2:"وصلت الفقاعات إلى الخط!", pauseTitle:"إيقاف مؤقت", resume:"▶ استئناف",
     next:"المستوى التالي ▶", again:"↻ إعادة اللعب", again2:"↻ حاول مجددًا", levelsBtn:"المستويات", swap:"تبديل الفقاعة", pause:"إيقاف مؤقت", full:"ملء الشاشة",
     soundOn:"الصوت: مفعّل", soundOff:"الصوت: مكتوم",
     how:"طريقة اللعب: حرّك الفأرة أو إصبعك للتصويب — الخط المنقّط يبيّن مسار فقاعتك، وهي ترتد عن الجدارين الجانبيين. أفلت أو انقر لتطلق. طابِق ثلاث فقاعات أو أكثر من اللون نفسه لتفجيرها؛ والفقاعات التي تبقى معلّقة دون ما يمسكها من الأعلى تسقط وتمنحك نقاطًا إضافية. فقاعات قوس قزح تطابق أي لون، وفقاعات القنابل تفجّر الفقاعات من حولها، وزر التبديل يبادل فقاعتك بالفقاعة التالية. أفرغ اللوحة أو حقّق الهدف قبل نفاد فقاعاتك، واحذر: كل بضع طلقات ينزل السقف صفًا نحو الأسفل!",
@@ -386,7 +397,7 @@ const I18N = {
   fr: { back:"← Tous les jeux",
     long:"Visez, tirez et éclatez des bulles dans le Royaume des Bulles, un jeu de tir de bulles gratuit en ligne de 120 niveaux. Alignez trois bulles ou plus de la même couleur pour les faire éclater, faites tomber des grappes entières, sauvez les étoiles dorées et brisez les bulles gelées avant que le plafond ne descende. Les bulles arc-en-ciel s'accordent à toutes les couleurs et les bulles bombes font exploser tout ce qui les entoure. Vos étoiles et votre progression sont sauvegardées dans votre navigateur — sans téléchargement, sans compte, appuyez simplement sur Jouer.",
     startTitle:"Prêt à jouer à Bubble Pop Kingdom ?", startText:"Visez avec la souris ou le doigt, puis relâchez pour tirer. Alignez au moins 3 bulles de la même couleur pour les éclater. Éclatez tout — ou atteignez l'objectif du niveau — avant de manquer de bulles !",
-    play:"▶ Jouer", winTitle:"Niveau terminé !", loseTitle:"Plus de bulles !", loseTitle2:"Les bulles ont atteint la ligne !", pauseTitle:"Pause", resume:"▶ Reprendre",
+    play:"▶ Jouer", cont:"▶ Continuer", winTitle:"Niveau terminé !", loseTitle:"Plus de bulles !", loseTitle2:"Les bulles ont atteint la ligne !", pauseTitle:"Pause", resume:"▶ Reprendre",
     next:"Niveau suivant ▶", again:"↻ Rejouer", again2:"↻ Réessayer", levelsBtn:"Niveaux", swap:"Échanger la bulle", pause:"Pause", full:"Plein écran",
     soundOn:"Son : activé", soundOff:"Son : coupé",
     how:"Comment jouer : déplacez la souris ou le doigt pour viser — la ligne pointillée montre où volera votre bulle, qui rebondit sur les parois latérales. Relâchez ou cliquez pour tirer. Alignez au moins 3 bulles de la même couleur pour les éclater ; les bulles qui restent suspendues sans rien au-dessus tombent et rapportent des points bonus. Les bulles arc-en-ciel s'accordent à toutes les couleurs, les bulles bombes font exploser les bulles autour d'elles, et le bouton Échanger permute votre bulle avec la suivante. Videz le plateau ou atteignez l'objectif avant de manquer de bulles, et attention : toutes les quelques tirs, le plafond descend d'une rangée !",
@@ -571,7 +582,7 @@ function playSfx(name, freq, dur, type){
 
 /* ---------- game state ---------- */
 let grid = [];            // grid[r][c] = bubble | null ; bubble = {type, ice, gx, gy, scale, alpha}
-let cfg = null, curLevel = 1;
+let cfg = null, curLevel = (save && save.unlocked) || 1;
 let score = 0, shotsLeft = 0, collected = 0, starsLeft = 0, shotsSincePush = 0;
 let playing = false, paused = false, busy = false, won = false, session = 0;
 let aimAngle = 0;         // radians from vertical, -1.36..1.36
@@ -1041,7 +1052,7 @@ function startLevel(n, daily){
   nextBubble = rollBubble();
   playing = true; busy = false;
   hideOverlays();
-  document.getElementById("playBtn").textContent = I18N[lang].play + " · " + I18N[lang].level + " " + (save.unlocked);
+  document.getElementById("playBtn").textContent = (save.unlocked > 1 ? I18N[lang].cont : I18N[lang].play) + " · " + I18N[lang].level + " " + (save.unlocked);
   updateHud(); buildLevelGrid(); updateBestLine(); refreshMeta();
   const bk = dailyMode ? "daily-" + dailyMode : String(curLevel);
   if (save.best[bk]) hudNote(fmt(I18N[lang].beatBest, { s: save.best[bk] }));
@@ -1377,7 +1388,7 @@ function setLang(l){
     a.href = (l === "en" ? "../../" : "../../" + l + "/") + a.dataset.page + ".html";
   });
   document.getElementById("soundBtn").innerHTML = soundOn ? "🔊 <span>" + I18N[l].soundOn + "</span>" : "🔇 <span>" + I18N[l].soundOff + "</span>";
-  document.getElementById("playBtn").textContent = I18N[l].play + " · " + I18N[l].level + " " + save.unlocked;
+  document.getElementById("playBtn").textContent = (save.unlocked > 1 ? I18N[l].cont : I18N[l].play) + " · " + I18N[l].level + " " + save.unlocked;
   document.documentElement.lang = l;
   document.documentElement.dir = l === "ar" ? "rtl" : "ltr";
   updateHud(); updateBestLine(); refreshMeta();

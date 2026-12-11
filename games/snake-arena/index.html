@@ -171,6 +171,17 @@
     .hud span{font-size:11px;padding:0 7px;height:25px}
     .hud-pills{padding-inline:50px 4px;gap:4px}
   }
+
+  /* 2026-12-11 round 2: equal HUD capsules (coin capsule was squeezed),
+     no white strip above the stage, theme-matched page background */
+  body{background:var(--bg)}
+  .hud-pills span,.hud-row span{flex:1 1 0;min-width:0}
+  .hud-pills span:last-child{flex:1 1 0}
+  #hudCoins{min-width:56px}
+  @media (orientation:portrait) and (max-width:900px){
+    .game-wrap{padding:0!important}
+    #stage{margin-top:0!important}
+  }
 </style>
 </head>
 <body>
