@@ -24,7 +24,7 @@ MEDIA_BASE = "https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev"
 LOCAL_MEDIA_GAMES = {"subway-sprint"}
 # New Nova thumbnail lives on R2 (cache-busted name); game files untouched.
 THUMB_OVERRIDE = {"subway-sprint": "assets/images/subway-sprint/thumb-v2.webp"}
-LANGS = ["en", "ar", "fr"]
+LANGS = ["en", "ar", "fr", "es", "pt"]
 # Language option labels written IN the current page language (owner order
 # 2026-12-11): Arabic pages show الإنجليزية/العربية/الفرنسية, etc.
 LANG_NAMES = {
@@ -180,14 +180,14 @@ UI = {
         plus="PLUS", search_ph="Search games…", search_label="Search games", menu="Menu",
         close="Close", categories="Categories", legal="Legal", languages="Languages",
         privacy="Privacy Policy", terms="Terms of Service", about="About Us", contact="Contact",
-        cookies="Cookie Policy", footer_about="Free online games in your browser — no download, no sign-up. Play on mobile and desktop, in English, Arabic and French.",
+        cookies="Cookie Policy", footer_about="Free online games in your browser — no download, no sign-up. Play on mobile and desktop, in English, Arabic, French, Spanish and Portuguese.",
         rights="© 2026 GoPlayNova. All rights reserved.", tagline="Free online games — no download, no sign-up.",
         read_more="Read more", read_less="Read less", new_ribbon="NEW", related="Related", popular="Popular",
         details="Game details", tags="Tags", play="Play", free_badge="100% free · No download · No sign-up",
         seo_h1="Play Free Online Games",
         seo_p1="GoPlayNova is a free online games portal where you can play fun HTML5 browser games instantly — no download, no installation and no sign-up. Every game runs right in your browser, so you can start playing in seconds on your phone, tablet or computer, at home or on the go.",
         seo_p2="Our library is growing week by week: Jewel Quest, a match-3 adventure with 100 levels; Bubble Pop Kingdom, a bubble shooter with 120 levels; Mahjong Garden with 90 levels; Solitaire Royal with a daily challenge; Santa Gift Rescue, Fruit Sort, Block Nova, Fruit Merge, Traffic Racer, Knife Master, the 3D endless runner Subway Sprint, Snake Arena, Screw Sort Master and the idle clicker Capybara Tycoon. We focus on the categories players love most — puzzle, match-3, mahjong, cards, racing and arcade — and every title is free, with progress saved in your own browser.",
-        seo_p3="GoPlayNova is available in English, Arabic and French. Pick a game, press Play, and enjoy — that is all there is to it.",
+        seo_p3="GoPlayNova is available in English, Arabic, French, Spanish and Portuguese. Pick a game, press Play, and enjoy — that is all there is to it.",
         cat_title="{cat} Games — Play Free Online | GoPlayNova",
         cat_desc="Play free {cat} games online on GoPlayNova — no download, no sign-up. {desc} Instant play on mobile, tablet and desktop.",
         faq_h="About {cat} games",
@@ -209,14 +209,14 @@ UI = {
         plus="المزيد", search_ph="ابحث عن لعبة…", search_label="البحث عن الألعاب", menu="القائمة",
         close="إغلاق", categories="التصنيفات", legal="روابط قانونية", languages="اللغات",
         privacy="سياسة الخصوصية", terms="شروط الاستخدام", about="من نحن", contact="اتصل بنا",
-        cookies="سياسة ملفات تعريف الارتباط", footer_about="ألعاب مجانية على الإنترنت في متصفحك — بدون تحميل وبدون تسجيل. العب على الهاتف والحاسوب بالإنجليزية والعربية والفرنسية.",
+        cookies="سياسة ملفات تعريف الارتباط", footer_about="ألعاب مجانية على الإنترنت في متصفحك — بدون تحميل وبدون تسجيل. العب على الهاتف والحاسوب بالإنجليزية والعربية والفرنسية والإسبانية والبرتغالية.",
         rights="© 2026 GoPlayNova. جميع الحقوق محفوظة.", tagline="ألعاب مجانية على الإنترنت — بدون تحميل وبدون تسجيل.",
         read_more="اقرأ المزيد", read_less="اقرأ أقل", new_ribbon="جديد", related="ذات صلة", popular="الأكثر شعبية",
         details="تفاصيل اللعبة", tags="الوسوم", play="العب", free_badge="مجاني 100% · بدون تحميل · بدون تسجيل",
         seo_h1="العب ألعابًا مجانية على الإنترنت",
         seo_p1="GoPlayNova هو موقع ألعاب مجانية على الإنترنت يتيح لك لعب ألعاب متصفح HTML5 ممتعة فورًا — بدون تحميل وبدون تثبيت وبدون تسجيل. تعمل كل لعبة مباشرة في متصفحك، لتبدأ اللعب خلال ثوانٍ على هاتفك أو جهازك اللوحي أو حاسوبك، في المنزل أو أثناء التنقل.",
         seo_p2="تتنامى مكتبتنا أسبوعًا بعد أسبوع: Jewel Quest مغامرة المطابقة الثلاثية بـ100 مستوى، وBubble Pop Kingdom لعبة إطلاق الفقاعات بـ120 مستوى، وMahjong Garden بـ90 مستوى، وSolitaire Royal بتحدٍّ يومي، وSanta Gift Rescue وFruit Sort وBlock Nova وFruit Merge وTraffic Racer وKnife Master والعدّاء ثلاثي الأبعاد Subway Sprint وSnake Arena وScrew Sort Master ولعبة النقر Capybara Tycoon. نركز على التصنيفات التي يحبها اللاعبون — الألغاز والمطابقة الثلاثية والماهجونغ والورق والسباقات والآركيد — وكل لعبة مجانية وتقدمك محفوظ في متصفحك.",
-        seo_p3="يتوفر GoPlayNova بالإنجليزية والعربية والفرنسية. اختر لعبة واضغط العب واستمتع — هذا كل ما في الأمر.",
+        seo_p3="يتوفر GoPlayNova بالإنجليزية والعربية والفرنسية والإسبانية والبرتغالية. اختر لعبة واضغط العب واستمتع — هذا كل ما في الأمر.",
         cat_title="ألعاب {cat} — العب مجانًا على الإنترنت | GoPlayNova",
         cat_desc="العب ألعاب {cat} مجانًا على الإنترنت في GoPlayNova — بدون تحميل وبدون تسجيل. {desc} لعب فوري على الهاتف والجهاز اللوحي والحاسوب.",
         faq_h="حول ألعاب {cat}",
@@ -238,14 +238,14 @@ UI = {
         plus="PLUS", search_ph="Rechercher un jeu…", search_label="Rechercher des jeux", menu="Menu",
         close="Fermer", categories="Catégories", legal="Légal", languages="Langues",
         privacy="Politique de confidentialité", terms="Conditions d'utilisation", about="À propos", contact="Contact",
-        cookies="Politique relative aux cookies", footer_about="Des jeux gratuits en ligne dans votre navigateur — sans téléchargement ni inscription. Jouez sur mobile et ordinateur, en anglais, arabe et français.",
+        cookies="Politique relative aux cookies", footer_about="Des jeux gratuits en ligne dans votre navigateur — sans téléchargement ni inscription. Jouez sur mobile et ordinateur, en anglais, arabe, français, espagnol et portugais.",
         rights="© 2026 GoPlayNova. Tous droits réservés.", tagline="Jeux gratuits en ligne — sans téléchargement, sans inscription.",
         read_more="Lire la suite", read_less="Réduire", new_ribbon="NOUVEAU", related="Similaires", popular="Populaires",
         details="Détails du jeu", tags="Étiquettes", play="Jouer", free_badge="100 % gratuit · Sans téléchargement · Sans inscription",
         seo_h1="Jeux Gratuits en Ligne — Jouez Sans Téléchargement",
         seo_p1="GoPlayNova est un portail de jeux gratuits en ligne où vous pouvez jouer à des jeux HTML5 par navigateur, instantanément — sans téléchargement, sans installation et sans inscription. Chaque jeu fonctionne directement dans votre navigateur : vous pouvez commencer à jouer en quelques secondes sur votre téléphone, votre tablette ou votre ordinateur, à la maison ou en déplacement.",
         seo_p2="Notre catalogue grandit semaine après semaine : Jewel Quest, aventure match-3 de 100 niveaux ; Bubble Pop Kingdom, tir de bulles de 120 niveaux ; Mahjong Garden, 90 niveaux ; Solitaire Royal et son défi quotidien ; Santa Gift Rescue, Fruit Sort, Block Nova, Fruit Merge, Traffic Racer, Knife Master, le runner 3D Subway Sprint, Snake Arena, Screw Sort Master et l'idle clicker Capybara Tycoon. Nous misons sur les catégories préférées des joueurs — puzzle, match-3, mahjong, cartes, course et arcade — et chaque jeu est gratuit, progression sauvegardée dans votre navigateur.",
-        seo_p3="GoPlayNova est disponible en anglais, arabe et français. Choisissez un jeu, appuyez sur Jouer, et amusez-vous — c'est tout.",
+        seo_p3="GoPlayNova est disponible en anglais, arabe, français, espagnol et portugais. Choisissez un jeu, appuyez sur Jouer, et amusez-vous — c'est tout.",
         cat_title="Jeux de {cat} — Gratuits en Ligne | GoPlayNova",
         cat_desc="Jouez gratuitement à des jeux de {cat} en ligne sur GoPlayNova — sans téléchargement ni inscription. {desc} Jeu instantané sur mobile, tablette et ordinateur.",
         faq_h="À propos des jeux de {cat}",
@@ -262,6 +262,20 @@ UI = {
         no_results="Aucun jeu trouvé", results_for="Résultats",
         follow_us="Suivez-nous", scroll_more="Voir plus de jeux"),
 }
+
+# ES/PT translations (hand-written, tools/i18n/portal_es_pt.json)
+import json as _json
+with open(os.path.join(ROOT, "tools/i18n/portal_es_pt.json"), encoding="utf-8") as _f:
+    _I18N = _json.load(_f)
+for _l in ("es", "pt"):
+    UI[_l] = _I18N["ui"][_l]
+    for _c in CATS:
+        CATS[_c][2][_l] = _I18N["cats"][_c]["name"][_l]
+        CATS[_c][3][_l] = _I18N["cats"][_c]["desc"][_l]
+    for _g in GAMES:
+        _g[5][_l] = _I18N["games"][_g[0]]["tags"][_l]
+        _g[6][_l] = _I18N["games"][_g[0]]["desc"][_l]
+LANG_NAMES = _I18N["lang_names"]
 LEGAL_PAGES = ["privacy", "terms", "about", "contact", "cookies"]
 
 # ------------------------------------------------------------- helpers ----
@@ -275,6 +289,8 @@ def home_dir(lang):
     return "" if lang == "en" else lang + "/"
 
 def game_dir(lang, slug):
+    if slug in LOCAL_MEDIA_GAMES and lang in ("es", "pt"):
+        return "games/" + slug + "/"  # no ES/PT Subway page yet (owner order)
     return home_dir(lang) + "games/" + slug + "/"
 
 def cat_dir(lang, cat):
@@ -569,7 +585,7 @@ def build_home(lang):
 </body>
 </html>
 """
-    write(from_dir + "index.html", head_of(from_dir + "index.html") + "\n" + body)
+    write(from_dir + "index.html", refresh_hreflang(head_of(from_dir + "index.html"), equiv) + "\n" + body)
 
 def build_category(lang, cat):
     ui = UI[lang]
@@ -690,6 +706,16 @@ def below_stage(lang, slug, from_dir):
     {tab_panels}
     <!--/gpn-below-->"""
 
+def hreflang_block(equiv):
+    out = "".join('<link rel="alternate" hreflang="%s" href="%s/%s">\n' % (l, BASE, equiv[l])
+                  for l in equiv)
+    return out + '<link rel="alternate" hreflang="x-default" href="%s/%s">\n' % (BASE, equiv["en"])
+
+def refresh_hreflang(s, equiv):
+    s = re.sub(r'<link rel="alternate" hreflang="[^"]*" href="[^"]*">>?\n?', "", s)
+    return s.replace('<link rel="canonical"', hreflang_block(equiv) + '<link rel="canonical"', 1) \
+        if 'hreflang="x-default"' not in s else s
+
 def version_css(s):
     return re.sub(r'(assets/css/style\.css)(\?v=\d+)?"', r'\1?v=6"', s)
 
@@ -697,7 +723,8 @@ def version_css(s):
 def patch_game_page(lang, slug):
     path = game_dir(lang, slug) + "index.html"
     from_dir = game_dir(lang, slug)
-    s = version_css(read(path))
+    s = refresh_hreflang(version_css(read(path)),
+                         {l: game_dir(l, slug) for l in LANGS})
     # refresh below-stage additions inside game-info (keep original h1 + long desc)
     s = re.sub(r"<!--gpn-below-->.*?<!--/gpn-below-->\s*", "", s, flags=re.S)
     m = re.search(r'(<section class="game-info">.*?)(\s*</section>)', s, flags=re.S)
@@ -723,7 +750,7 @@ def patch_legal(lang, page):
     path = legal_path(lang, page)
     from_dir = home_dir(lang)
     equiv = {l: legal_path(l, page) for l in LANGS}
-    s = version_css(read(path))
+    s = refresh_hreflang(version_css(read(path)), equiv)
     s = re.sub(r'<header class="site-header">.*?</header>\s*'
                r'(?:<div class="scrim".*?</aside>\s*)?'
                r'(?:<script type="application/json" id="gpn-search-index">.*?</script>\s*)?',
@@ -742,17 +769,18 @@ def build_sitemap():
     for c in CAT_ORDER:
         groups.append(({l: cat_dir(l, c) for l in LANGS}, "0.8"))
     for g in GAMES:
-        groups.append(({l: game_dir(l, g[0]) for l in LANGS}, "0.9"))
+        gl = ["en", "ar", "fr"] if g[0] in LOCAL_MEDIA_GAMES else LANGS
+        groups.append(({l: game_dir(l, g[0]) for l in gl}, "0.9"))
     for p in LEGAL_PAGES:
         groups.append(({l: legal_path(l, p) for l in LANGS}, "0.4"))
     out = ['<?xml version="1.0" encoding="UTF-8"?>',
            '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" '
            'xmlns:xhtml="http://www.w3.org/1999/xhtml">']
     for equiv, prio in groups:
-        for lang in LANGS:
+        for lang in equiv:
             out.append("  <url>")
             out.append("    <loc>%s/%s</loc>" % (BASE, equiv[lang]))
-            for l in LANGS:
+            for l in equiv:
                 out.append('    <xhtml:link rel="alternate" hreflang="%s" href="%s/%s"/>'
                            % (l, BASE, equiv[l]))
             out.append('    <xhtml:link rel="alternate" hreflang="x-default" href="%s/%s"/>'
@@ -762,7 +790,7 @@ def build_sitemap():
             out.append("  </url>")
     out.append("</urlset>")
     write("sitemap.xml", "\n".join(out) + "\n")
-    return len(groups) * 3
+    return sum(len(e) for e, _ in groups)
 
 def main():
     for lang in LANGS:
@@ -776,7 +804,7 @@ def main():
                 continue  # Subway Sprint: untouched until last (owner order)
             patch_game_page(lang, g[0])
     n = build_sitemap()
-    print("portal built: 3 homes, %d category pages, %d legal, %d game pages, sitemap %d urls"
+    print("portal built: 5 homes, %d category pages, %d legal, %d game pages, sitemap %d urls"
           % (len(CAT_ORDER) * 3, len(LEGAL_PAGES) * 3, len(GAMES) * 3, n))
 
 if __name__ == "__main__":

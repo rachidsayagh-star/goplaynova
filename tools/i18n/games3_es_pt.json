@@ -1,0 +1,890 @@
+{
+ "snake-arena": {
+  "es": {
+   "tapStart": "Toca para empezar",
+   "startTitle": "¡Crece enorme y atrápalas a todas!",
+   "startText": "Come orbes brillantes para crecer, mantén el impulso para lanzarte por la arena y cruza el camino de las serpientes rivales para que choquen contigo. ¡Si tu cabeza toca a otra serpiente, estallarás en orbes!",
+   "endless": "Arena sin fin",
+   "missions": "Misiones",
+   "daily": "Desafío diario",
+   "gifts": "Regalos y calendario",
+   "chestReady": "¡Cofre listo!",
+   "close": "Cerrar",
+   "menu": "Menú",
+   "retry": "↻ Reintentar",
+   "nextMission": "Siguiente misión",
+   "pauseTitle": "Pausa",
+   "resume": "▶ Continuar",
+   "pause": "Pausa",
+   "claim": "🎁 Reclamar",
+   "chestTitle": "⭐ ¡Cofre de misiones!",
+   "boost": "Impulso",
+   "long": "¡Las puertas de la arena están abiertas! Snake Arena es un juego de serpientes .io gratuito que puedes jugar online: guía a tu serpiente por una arena llena de vida con serpientes rivales controladas por la IA, come orbes brillantes para crecer más larga y gruesa, mantén el impulso para salir disparado y cruza el camino de una rival para que su cabeza choque contra tu cuerpo y estalle en un festín de orbes. Persigue récords de longitud sin fin, supera 30 misiones, vence el desafío diario con semilla, colecciona 10 aspectos brillantes y sube en los títulos de rango: todo se guarda en tu navegador, sin descargar, sin cuenta, solo pulsa Jugar.",
+   "how": "Cómo jugar: arrastra el dedo, mueve el ratón o usa las flechas del teclado para dirigir: tu serpiente sigue tu dirección. Mantén pulsado el botón de impulso, la barra espaciadora o el ratón para acelerar; impulsar te quita longitud poco a poco, así que úsalo con cabeza. Come orbes para crecer. Si tu cabeza toca el cuerpo de otra serpiente, mueres y estallas en orbes; si la cabeza de una rival te toca a ti, muere ella: la trampa clásica es impulsar cruzando el camino de una serpiente más pequeña. En un choque frontal gana la serpiente más grande. Quédate dentro del borde brillante de la arena, vigila la clasificación en vivo y usa las misiones y el desafío diario para ganar monedas para aspectos y longitud inicial extra.",
+   "detailsTitle": "Sobre Snake Arena",
+   "details": "Snake Arena es un juego de serpientes estilo .io gratuito creado para el navegador: una gran arena circular, una cámara que sigue a tu serpiente y de 15 a 25 serpientes rivales con IA que deambulan, cazan comida, huyen de las cabezas más grandes y a veces cruzan el camino de serpientes más pequeñas, así que cada partida se siente viva. El modo sin fin es pura caza de longitud con récords personales y títulos de rango; las 30 misiones mezclan objetivos de longitud, orbes, eliminaciones, supervivencia y clasificación con puntuación de estrellas; un desafío diario con semilla da a cada jugador la misma arena y el mismo objetivo cada día, con calendario mensual y regalos por racha. Las monedas ganadas en misiones, eliminaciones y cofres desbloquean 10 aspectos generados y longitud inicial extra. Tu progreso se guarda en tu navegador. Sin descargar, sin registro: juega gratis en móvil y ordenador.",
+   "privacy": "Política de privacidad",
+   "terms": "Términos del servicio",
+   "about": "Sobre nosotros",
+   "contact": "Contacto",
+   "cookies": "Política de cookies",
+   "lengthW": "Longitud",
+   "rankW": "Puesto",
+   "bestW": "Mejor longitud",
+   "bestScoreW": "Mejor puntuación",
+   "killsW": "Eliminaciones",
+   "gamesW": "Partidas",
+   "starsW": "Estrellas de misión",
+   "streakW": "Racha de días",
+   "titleW": "Título de rango",
+   "coinsW": "Monedas",
+   "leaderW": "🏆 Mayores longitudes",
+   "skins": [
+    "Esmeralda",
+    "Rubí",
+    "Zafiro",
+    "Miel",
+    "Galaxia",
+    "Arcoíris",
+    "Caramelo",
+    "Cristal de hielo",
+    "Selva",
+    "Oro real"
+   ],
+   "ranks": [
+    "Cría recién nacida",
+    "Deslizante",
+    "Cazadora",
+    "Víbora",
+    "Estrella de la arena",
+    "Señora serpiente",
+    "Leyenda de la arena"
+   ],
+   "goalLength": "Alcanza una longitud de ${n}",
+   "goalOrbs": "Come ${n} orbes",
+   "goalKills": "Atrapa ${n} serpiente${n>1?\"s\":\"\"}",
+   "goalSurvive": "Sobrevive ${n}s",
+   "goalRank": "Llega al top ${n}",
+   "missionW": "Misión ${n}",
+   "dailyGoal": "Diario: alcanza una longitud de ${n} en ${s}s",
+   "winMission": "🎉 ¡Misión completada!",
+   "winDaily": "🎉 ¡Desafío diario completado!",
+   "overTitle": "💥 ¡Estallaste en orbes!",
+   "failTitle": "Misión fallida",
+   "winText": "Longitud ${len} · ¡+${coins} monedas ganadas!",
+   "overText": "Longitud final ${len} · Puesto n.º ${rank} · Récord ${best} · +${coins} monedas",
+   "newBest": "🏆 ¡Nueva mejor longitud!",
+   "noteKill": "💥 ¡Atrapaste a ${name}!",
+   "noteDanger": "⚠ ¡Borde de la arena! ¡Da la vuelta!",
+   "noteBoost": "⚡ El impulso te quita longitud",
+   "noteDailyLeft": "Objetivo diario ${n} · quedan ${s}s",
+   "noteMission": "${g} · ${p}",
+   "chestText": "¡Tus misiones ganaron ${n} estrellas! Este cofre contiene +250 monedas y +1 ventaja inicial.",
+   "giftTitle": "🎁 Regalos diarios y calendario",
+   "giftText": "Juega cada día para hacer crecer tu racha y vence el desafío diario con semilla: todos reciben la misma arena y el mismo objetivo. Los días verdes están completados; toca hoy o cualquier día anterior de este mes para jugar su desafío.",
+   "streakReady": "🔥 ¡Regalo por racha de ${d} días listo!",
+   "claimGift": "Reclamar regalo",
+   "claimedW": "Reclamado ✓",
+   "giftReward": "+${c} monedas${h?` · +${h} ventaja inicial`:\"\"}",
+   "shopHead": "Ventaja inicial +${HEAD_START_BONUS} de longitud ×${n} · comprar por ${c}🪙",
+   "armHead": "Usar en la próxima partida",
+   "armedHead": "Activada ✓",
+   "notEnough": "Aún no tienes monedas suficientes: ¡supera misiones y atrapa serpientes!",
+   "youW": "Tú",
+   "dailyDoneW": "Hecho ✓",
+   "lockedW": "Bloqueado"
+  },
+  "pt": {
+   "tapStart": "Toque para começar",
+   "startTitle": "Cresça muito. Prenda todas elas!",
+   "startText": "Coma orbes brilhantes para crescer, segure o turbo para disparar pela arena e cruze o caminho das cobras rivais para que elas batam em você. Se a sua cabeça tocar outra cobra, você explode em orbes!",
+   "endless": "Arena infinita",
+   "missions": "Missões",
+   "daily": "Desafio diário",
+   "gifts": "Presentes e calendário",
+   "chestReady": "Baú pronto!",
+   "close": "Fechar",
+   "menu": "Menu",
+   "retry": "↻ Tentar de novo",
+   "nextMission": "Próxima missão",
+   "pauseTitle": "Pausado",
+   "resume": "▶ Continuar",
+   "pause": "Pausar",
+   "claim": "🎁 Resgatar",
+   "chestTitle": "⭐ Baú de Missões!",
+   "boost": "Turbo",
+   "long": "Os portões da arena estão abertos! Snake Arena é um jogo de cobra .io grátis para jogar online: guie sua cobra por uma arena cheia de vida com cobras rivais controladas por IA, coma orbes brilhantes para ficar mais longa e grossa, segure o turbo para disparar à frente e cruze o caminho de uma rival para que a cabeça dela bata no seu corpo e exploda em um banquete de orbes. Busque recordes de comprimento sem fim, vença 30 missões, supere o desafio diário com semente, colecione 10 visuais brilhantes e suba nos títulos de patente — tudo salvo no seu navegador, sem baixar, sem conta, é só apertar Jogar.",
+   "how": "Como jogar: arraste o dedo, mova o mouse ou use as setas do teclado para guiar — sua cobra segue a sua direção. Segure o botão de turbo, a barra de espaço ou o mouse para acelerar; o turbo consome comprimento aos poucos, então use com sabedoria. Coma orbes para crescer. Se a sua cabeça tocar o corpo de outra cobra, você morre e explode em orbes; se a cabeça de uma rival tocar em você, é ela que morre — a armadilha clássica é usar o turbo cruzando o caminho de uma cobra menor. Em uma batida de frente, a cobra maior vence. Fique dentro da borda brilhante da arena, fique de olho no placar ao vivo e use as missões e o desafio diário para ganhar moedas para visuais e comprimento inicial extra.",
+   "detailsTitle": "Sobre Snake Arena",
+   "details": "Snake Arena é um jogo de cobra estilo .io grátis feito para o navegador: uma grande arena circular, uma câmera que segue a sua cobra e de 15 a 25 cobras rivais com IA que vagam, caçam comida, fogem de cabeças maiores e às vezes cruzam o caminho de cobras menores — assim, cada partida parece viva. O modo infinito é pura busca por comprimento, com recordes pessoais e títulos de patente; as 30 missões misturam metas de comprimento, orbes, eliminações, sobrevivência e placar, com avaliação em estrelas; um desafio diário com semente dá a cada jogador a mesma arena e a mesma meta todos os dias, com calendário mensal e presentes por sequência de dias. As moedas ganhas em missões, eliminações e baús desbloqueiam 10 visuais gerados e comprimento inicial extra. Seu progresso fica salvo no navegador. Sem baixar, sem cadastro — jogue grátis no celular e no computador.",
+   "privacy": "Política de Privacidade",
+   "terms": "Termos de Serviço",
+   "about": "Sobre Nós",
+   "contact": "Contato",
+   "cookies": "Política de Cookies",
+   "lengthW": "Comprimento",
+   "rankW": "Posição",
+   "bestW": "Melhor comprimento",
+   "bestScoreW": "Melhor pontuação",
+   "killsW": "Eliminações",
+   "gamesW": "Partidas",
+   "starsW": "Estrelas de missão",
+   "streakW": "Sequência de dias",
+   "titleW": "Título de patente",
+   "coinsW": "Moedas",
+   "leaderW": "🏆 Maiores comprimentos",
+   "skins": [
+    "Esmeralda",
+    "Rubi",
+    "Safira",
+    "Mel",
+    "Galáxia",
+    "Arco-íris",
+    "Doce",
+    "Cristal de Gelo",
+    "Selva",
+    "Ouro Real"
+   ],
+   "ranks": [
+    "Filhote",
+    "Deslizante",
+    "Caçadora",
+    "Víbora",
+    "Estrela da Arena",
+    "Rainha Cobra",
+    "Lenda da Arena"
+   ],
+   "goalLength": "Alcance o comprimento ${n}",
+   "goalOrbs": "Coma ${n} orbes",
+   "goalKills": "Prenda ${n} cobra${n>1?\"s\":\"\"}",
+   "goalSurvive": "Sobreviva por ${n}s",
+   "goalRank": "Chegue ao top ${n}",
+   "missionW": "Missão ${n}",
+   "dailyGoal": "Diário: alcance o comprimento ${n} em ${s}s",
+   "winMission": "🎉 Missão concluída!",
+   "winDaily": "🎉 Desafio diário concluído!",
+   "overTitle": "💥 Você explodiu em orbes!",
+   "failTitle": "Missão fracassada",
+   "winText": "Comprimento ${len} · +${coins} moedas ganhas!",
+   "overText": "Comprimento final ${len} · Posição #${rank} · Recorde ${best} · +${coins} moedas",
+   "newBest": "🏆 Novo recorde de comprimento!",
+   "noteKill": "💥 Você prendeu ${name}!",
+   "noteDanger": "⚠ Borda da arena! Volte!",
+   "noteBoost": "⚡ O turbo consome comprimento",
+   "noteDailyLeft": "Meta diária ${n} · faltam ${s}s",
+   "noteMission": "${g} · ${p}",
+   "chestText": "Suas missões renderam ${n} estrelas! Este baú tem +250 moedas e +1 vantagem inicial.",
+   "giftTitle": "🎁 Presentes Diários e Calendário",
+   "giftText": "Jogue todos os dias para aumentar sua sequência e vença o desafio diário com semente — todo mundo recebe a mesma arena e a mesma meta. Os dias verdes já foram concluídos; toque em hoje ou em qualquer dia anterior deste mês para jogar o desafio dele.",
+   "streakReady": "🔥 Presente de sequência de ${d} dias pronto!",
+   "claimGift": "Resgatar presente",
+   "claimedW": "Resgatado ✓",
+   "giftReward": "+${c} moedas${h?` · +${h} vantagem inicial`:\"\"}",
+   "shopHead": "Vantagem inicial +${HEAD_START_BONUS} de comprimento ×${n} · comprar por ${c}🪙",
+   "armHead": "Usar na próxima partida",
+   "armedHead": "Ativada ✓",
+   "notEnough": "Moedas insuficientes por enquanto — vença missões e prenda cobras!",
+   "youW": "Você",
+   "dailyDoneW": "Feito ✓",
+   "lockedW": "Bloqueado"
+  }
+ },
+ "screw-sort-master": {
+  "es": {
+   "tapStart": "Toca para empezar",
+   "startTitle": "¡Desatornilla, clasifica y deja caer las placas!",
+   "startText": "Toca un tornillo de color para desatornillarlo y enviarlo a la caja de herramientas del mismo color. Cuando una placa pierde su último tornillo, cae. ¡Cuidado con la bandeja intermedia: si se llena y no hay salida, pierdes el nivel!",
+   "play": "Jugar",
+   "levels": "Niveles",
+   "daily": "Nivel diario",
+   "gifts": "Regalos y calendario",
+   "chestReady": "¡Cofre listo!",
+   "close": "Cerrar",
+   "menu": "Menú",
+   "retry": "↻ Reintentar",
+   "nextLevel": "Siguiente nivel",
+   "pauseTitle": "Pausa",
+   "resume": "▶ Continuar",
+   "pause": "Pausa",
+   "claim": "🎁 Reclamar",
+   "chestTitle": "⭐ ¡Cofre de estrellas!",
+   "undo": "Deshacer",
+   "hint": "Pista",
+   "slot": "Espacio",
+   "long": "¡El taller está abierto y las placas están apiladas! Screw Sort Master es un juego de puzles gratuito de clasificar tornillos que puedes jugar online, al estilo de los populares juegos de clasificar pernos: toca un tornillo de color para sacarlo girando y enviarlo a la caja de herramientas del mismo color, y cuando una placa pierde su último tornillo se desploma, revelando los tornillos ocultos debajo. Supera 100 niveles ajustados a mano, rompe tornillos bloqueados y congelados, vence un nuevo nivel diario con semilla y gana potenciadores de pista, deshacer y espacio extra, cofres de estrellas y temas de placas doradas, de caramelo y neón desbloqueables: todo se guarda en tu navegador, sin descargar, sin cuenta, solo pulsa Jugar.",
+   "how": "Cómo jugar: toca cualquier tornillo que no esté tapado por una placa encima. Si hay una caja de herramientas de su color abierta, el tornillo vuela hasta ella; tres tornillos cierran la caja y entra la siguiente. Si no hay ninguna caja del mismo color abierta, el tornillo espera en la bandeja intermedia, pero si la bandeja se llena y ningún tornillo puede llegar a una caja, el nivel se atasca, ¡así que planifica el orden! Los tornillos con candado quedan bloqueados hasta que retires su tornillo de llave dorada, y los tornillos congelados necesitan dos toques: uno para romper el hielo y otro para desatornillar. Termina con la bandeja casi vacía para ganar tres estrellas.",
+   "detailsTitle": "Sobre Screw Sort Master",
+   "details": "Screw Sort Master es un puzle gratuito de clasificar pernos con mucha profundidad: placas de acero y madera superpuestas se sujetan entre sí, un solo tornillo puede sujetar dos placas a la vez, y cada nivel se genera y luego se verifica con un solucionador antes de servirse: nunca hay tableros imposibles. Los cien niveles crecen desde cuatro placas y tres colores hasta trece placas, siete colores, una bandeja intermedia más ajustada, tornillos con candado y tornillos congelados. Un nivel diario con semilla da a cada jugador el mismo tablero cada día, con calendario mensual y regalos por racha de días consecutivos. Las monedas ganadas con estrellas, niveles diarios y cofres por hitos compran potenciadores de pista, deshacer y espacio extra, y tus estrellas totales desbloquean temas de placas de caramelo, doradas y neón. Tu progreso se guarda en tu navegador. Sin descargar, sin registro: juega gratis en móvil y ordenador.",
+   "privacy": "Política de privacidad",
+   "terms": "Términos del servicio",
+   "about": "Sobre nosotros",
+   "contact": "Contacto",
+   "cookies": "Política de cookies",
+   "levelW": "Nivel ${n}",
+   "dailyW": "Nivel diario",
+   "starsW": "Estrellas",
+   "coinsW": "Monedas",
+   "doneW": "Niveles completados",
+   "streakW": "Racha de días",
+   "themeNames": [
+    "Clásico",
+    "Caramelo",
+    "Dorado",
+    "Neón"
+   ],
+   "themeNeed": "🔒 ${n}★",
+   "shopW": "Tienda de potenciadores",
+   "buyHint": "💡 Pista · 30🪙",
+   "buyUndo": "↩ Deshacer · 30🪙",
+   "buySlot": "➕ Espacio · 50🪙",
+   "winTitle": "🎉 ¡Nivel completado!",
+   "winDaily": "🎉 ¡Nivel diario completado!",
+   "winText": "+${coins} monedas · ${time} · ${moves} movimientos",
+   "failTitle": "😖 ¡Bandeja atascada!",
+   "failText": "La bandeja intermedia está llena y ningún tornillo puede llegar a una caja de herramientas. ¡Deshaz un movimiento, añade un espacio extra o reintenta el nivel!",
+   "noteLocked": "🔒 ¡Bloqueado! Retira primero el tornillo de llave dorada",
+   "noteFrozen": "🧊 ¡Congelado! Toca otra vez para desatornillar",
+   "noteCovered": "Ese tornillo está tapado por una placa encima",
+   "noteBoxClosed": "🧰 ¡Caja de herramientas cerrada! Buena clasificación",
+   "noteHint": "💡 Prueba el tornillo brillante",
+   "noteNoHint": "No te quedan pistas: compra una en la tienda",
+   "noteNoUndo": "No te quedan deshacer: compra uno en la tienda",
+   "noteNoSlot": "No te quedan espacios extra: compra uno en la tienda",
+   "noteSlotAdded": "➕ ¡Espacio extra de bandeja añadido!",
+   "noteBought": "¡Potenciador añadido a tu caja de herramientas!",
+   "noteNoCoins": "Aún no tienes monedas suficientes: completa niveles para ganar más",
+   "noteDailyDone": "📅 Nivel diario ya completado hoy: ¡juégalo otra vez por diversión!",
+   "noteTrayFull": "🧺 ¡La bandeja está llena! Envía primero un tornillo a una caja de herramientas",
+   "chestText": "¡Superaste el nivel ${n}! Este cofre contiene +60 monedas, +2 pistas, +1 deshacer y +1 espacio extra.",
+   "giftTitle": "🎁 Regalos diarios y calendario",
+   "giftText": "Juega cada día para hacer crecer tu racha y reclamar un regalo, y vence el nivel diario con semilla: todos reciben el mismo tablero. Los días verdes están completados; toca hoy o cualquier día anterior de este mes para jugar su nivel.",
+   "giftClaimed": "🎁 Regalo de racha reclamado: ${r}",
+   "giftRewards": [
+    "+20 monedas",
+    "+1 pista",
+    "+30 monedas",
+    "+1 deshacer",
+    "+40 monedas",
+    "+1 espacio extra",
+    "+80 monedas y +1 pista"
+   ],
+   "nextW": "Siguiente"
+  },
+  "pt": {
+   "tapStart": "Toque para começar",
+   "startTitle": "Desparafuse, organize e derrube as placas!",
+   "startText": "Toque em um parafuso colorido para desparafusá-lo e mandá-lo para a caixa de ferramentas da mesma cor. Quando uma placa perde o último parafuso, ela cai. Cuidado com a bandeja intermediária — se ela encher e não houver saída, você perde a fase!",
+   "play": "Jogar",
+   "levels": "Fases",
+   "daily": "Fase diária",
+   "gifts": "Presentes e calendário",
+   "chestReady": "Baú pronto!",
+   "close": "Fechar",
+   "menu": "Menu",
+   "retry": "↻ Tentar de novo",
+   "nextLevel": "Próxima fase",
+   "pauseTitle": "Pausado",
+   "resume": "▶ Continuar",
+   "pause": "Pausar",
+   "claim": "🎁 Resgatar",
+   "chestTitle": "⭐ Baú de Estrelas!",
+   "undo": "Desfazer",
+   "hint": "Dica",
+   "slot": "Espaço",
+   "long": "A oficina está aberta e as placas estão empilhadas! Screw Sort Master é um jogo de quebra-cabeça grátis de organizar parafusos para jogar online, no estilo dos jogos populares de organizar pinos: toque em um parafuso colorido para girá-lo para fora e mandá-lo para a caixa de ferramentas da mesma cor, e quando uma placa perde o último parafuso ela desaba, revelando os parafusos escondidos embaixo. Vença 100 fases ajustadas à mão, quebre parafusos trancados e congelados, supere uma nova fase diária com semente e ganhe potencializadores de dica, desfazer e espaço extra, baús de estrelas e temas de placas douradas, de doce e neon desbloqueáveis — tudo salvo no seu navegador, sem baixar, sem conta, é só apertar Jogar.",
+   "how": "Como jogar: toque em qualquer parafuso que não esteja coberto por uma placa acima dele. Se uma caixa de ferramentas da cor dele estiver aberta, o parafuso voa para dentro; três parafusos fecham a caixa e a próxima entra. Se nenhuma caixa da mesma cor estiver aberta, o parafuso espera na bandeja intermediária — mas se a bandeja encher e nenhum parafuso conseguir chegar a uma caixa, a fase trava, então planeje a ordem! Parafusos com cadeado ficam presos até você remover o parafuso de chave dourada deles, e parafusos congelados precisam de dois toques: um para quebrar o gelo e outro para desparafusar. Termine com a bandeja quase vazia para ganhar três estrelas.",
+   "detailsTitle": "Sobre Screw Sort Master",
+   "details": "Screw Sort Master é um quebra-cabeça grátis de organizar pinos com muita profundidade: placas de aço e madeira sobrepostas seguram umas às outras, um único parafuso pode segurar duas placas ao mesmo tempo, e cada fase é gerada e depois verificada por um solucionador antes de ser entregue — nunca há tabuleiros impossíveis. As cem fases crescem de quatro placas e três cores até treze placas, sete cores, uma bandeja intermediária mais apertada, parafusos com cadeado e parafusos congelados. Uma fase diária com semente dá a cada jogador o mesmo tabuleiro todos os dias, com calendário mensal e presentes por sequência de dias consecutivos. As moedas ganhas com estrelas, fases diárias e baús de marcos compram potencializadores de dica, desfazer e espaço extra, e o seu total de estrelas desbloqueia temas de placas de doce, douradas e neon. Seu progresso fica salvo no navegador. Sem baixar, sem cadastro — jogue grátis no celular e no computador.",
+   "privacy": "Política de Privacidade",
+   "terms": "Termos de Serviço",
+   "about": "Sobre Nós",
+   "contact": "Contato",
+   "cookies": "Política de Cookies",
+   "levelW": "Nível ${n}",
+   "dailyW": "Fase diária",
+   "starsW": "Estrelas",
+   "coinsW": "Moedas",
+   "doneW": "Fases concluídas",
+   "streakW": "Sequência de dias",
+   "themeNames": [
+    "Clássico",
+    "Doce",
+    "Dourado",
+    "Neon"
+   ],
+   "themeNeed": "🔒 ${n}★",
+   "shopW": "Loja de potencializadores",
+   "buyHint": "💡 Dica · 30🪙",
+   "buyUndo": "↩ Desfazer · 30🪙",
+   "buySlot": "➕ Espaço · 50🪙",
+   "winTitle": "🎉 Fase concluída!",
+   "winDaily": "🎉 Fase diária concluída!",
+   "winText": "+${coins} moedas · ${time} · ${moves} movimentos",
+   "failTitle": "😖 Bandeja travada!",
+   "failText": "A bandeja intermediária está cheia e nenhum parafuso consegue chegar a uma caixa de ferramentas. Desfaça um movimento, adicione um espaço extra ou tente a fase de novo!",
+   "noteLocked": "🔒 Trancado! Remova primeiro o parafuso de chave dourada",
+   "noteFrozen": "🧊 Congelado! Toque de novo para desparafusar",
+   "noteCovered": "Esse parafuso está coberto por uma placa acima",
+   "noteBoxClosed": "🧰 Caixa de ferramentas fechada! Boa organização",
+   "noteHint": "💡 Experimente o parafuso brilhante",
+   "noteNoHint": "Sem dicas restantes — compre uma na loja",
+   "noteNoUndo": "Sem desfazer restantes — compre um na loja",
+   "noteNoSlot": "Sem espaços extras restantes — compre um na loja",
+   "noteSlotAdded": "➕ Espaço extra da bandeja adicionado!",
+   "noteBought": "Potencializador adicionado à sua caixa de ferramentas!",
+   "noteNoCoins": "Moedas insuficientes por enquanto — conclua fases para ganhar mais",
+   "noteDailyDone": "📅 Fase diária já concluída hoje — jogue de novo por diversão!",
+   "noteTrayFull": "🧺 A bandeja está cheia! Mande primeiro um parafuso para uma caixa de ferramentas",
+   "chestText": "Você venceu a fase ${n}! Este baú tem +60 moedas, +2 dicas, +1 desfazer e +1 espaço extra.",
+   "giftTitle": "🎁 Presentes Diários e Calendário",
+   "giftText": "Jogue todos os dias para aumentar sua sequência e resgatar um presente, e vença a fase diária com semente — todo mundo recebe o mesmo tabuleiro. Os dias verdes já foram concluídos; toque em hoje ou em qualquer dia anterior deste mês para jogar a fase dele.",
+   "giftClaimed": "🎁 Presente de sequência resgatado: ${r}",
+   "giftRewards": [
+    "+20 moedas",
+    "+1 dica",
+    "+30 moedas",
+    "+1 desfazer",
+    "+40 moedas",
+    "+1 espaço extra",
+    "+80 moedas e +1 dica"
+   ],
+   "nextW": "Próximo"
+  }
+ },
+ "capybara-tycoon": {
+  "es": {
+   "tapStart": "Toca para empezar",
+   "tapHint": "¡Toca el capibara!",
+   "play": "Jugar",
+   "dailyGift": "Regalo diario",
+   "startTitle": "¡Construye un imperio de capibaras!",
+   "startText": "Toca el capibara para ganar melones y luego automatiza tu imperio con amigos, bosques de bambú, aguas termales y cafés. Atrapa capibaras dorados, haz prestigio para obtener mejoras permanentes: ¡tu imperio sigue ganando incluso cuando no estás!",
+   "welcomeTitle": "¡Bienvenido de nuevo!",
+   "claimPlay": "Reclamar y jugar",
+   "claim": "Reclamar",
+   "close": "Cerrar",
+   "giftTitle": "🎁 Regalo diario",
+   "tabBuild": "Construir",
+   "tabUp": "Mejoras",
+   "tabStyle": "Estilo",
+   "tabTycoon": "Magnate",
+   "perSec": "/s",
+   "buy": "Comprar",
+   "each": "cada uno",
+   "owned": "en propiedad",
+   "gens": {
+    "friend": "Amigo capibara",
+    "bamboo": "Bosque de bambú",
+    "spring": "Aguas termales",
+    "farm": "Granja de melones",
+    "cafe": "Café capibara",
+    "spa": "Complejo spa",
+    "city": "Ciudad capibara",
+    "statue": "Estatua dorada",
+    "tangerine": "Bosque de mandarinas",
+    "island": "Isla paraíso"
+   },
+   "genDesc": {
+    "friend": "Un amigo fiel que recoge melones para ti.",
+    "bamboo": "Bambú con sombra que atrae a recolectores de melones.",
+    "spring": "Los capibaras se remojan y los turistas pagan en melones.",
+    "farm": "Hileras de melones dulces y pesados.",
+    "cafe": "Batidos de melón servidos todo el día.",
+    "spa": "Remojo de cinco estrellas para capibaras ricos.",
+    "city": "Una ciudad entera trabajando para tu imperio.",
+    "statue": "Los peregrinos dejan melones a sus pies.",
+    "tangerine": "Fruta dorada, beneficios dorados.",
+    "island": "Tu propia isla paraíso de melones."
+   },
+   "upTap": "Patas más fuertes",
+   "upTapD": "Poder de toque ×2",
+   "upGen": "Maestría: {g}",
+   "upGenD": "Producción de {g} ×2",
+   "upGlob": "Amuleto de melón dorado",
+   "upGlobD": "Toda la producción +25%",
+   "upNeed": "Ten {n} de {g}",
+   "upNone": "Aún no hay mejoras disponibles: ¡sigue haciendo crecer tu imperio!",
+   "hats": {
+    "none": "Sin sombrero",
+    "cap": "Gorra de béisbol",
+    "flowers": "Corona de flores",
+    "bamboo": "Sombrero de bambú",
+    "tophat": "Sombrero de copa",
+    "crown": "Corona real",
+    "tiara": "Tiara de diamantes"
+   },
+   "hatWear": "Toca para ponértelo",
+   "hatWearing": "Puesto",
+   "hatFree": "Gratis",
+   "prestige": "Prestigio",
+   "prestigeD": "Reinicia melones, generadores y mejoras para ganar capibaras dorados. Cada uno aumenta permanentemente todas las ganancias en +2%.",
+   "goldenHave": "Capibaras dorados",
+   "goldenBonus": "Bonificación permanente",
+   "prestigeGain": "Haz prestigio ahora por",
+   "prestigeBtn": "¡Prestigio!",
+   "prestigeConfirm": "¿Seguro que quieres reiniciar? ¡Toca otra vez!",
+   "prestigeNeed": "Gana {n} melones en esta partida para hacer prestigio.",
+   "perks": "Ventajas permanentes",
+   "perk": {
+    "welcome": [
+     "Bienvenida cálida",
+     "Empieza cada partida con 500 melones"
+    ],
+    "offline": [
+     "Siesta larga",
+     "Límite de ganancias sin conexión 2 h → 6 h"
+    ],
+    "touch": [
+     "Toque dorado",
+     "Poder de toque +50%"
+    ],
+    "lucky": [
+     "Estanque de la suerte",
+     "Los capibaras dorados aparecen el doble de veces"
+    ],
+    "gift2": [
+     "Días generosos",
+     "Regalos diarios ×2"
+    ],
+    "aura": [
+     "Aura de magnate",
+     "Toda la producción +25%"
+    ],
+    "sleep": [
+     "Sueño profundo",
+     "Ganancias sin conexión al 100%"
+    ]
+   },
+   "perkOwned": "En propiedad",
+   "achievements": "Logros",
+   "achGot": "¡Logro desbloqueado!",
+   "ach": {
+    "tap10": [
+     "Primeros toques",
+     "Toca 10 veces"
+    ],
+    "tap100": [
+     "Patas calientes",
+     "Toca 100 veces"
+    ],
+    "tap1k": [
+     "Feliz tocando",
+     "Toca 1.000 veces"
+    ],
+    "tap10k": [
+     "Máquina de tocar",
+     "Toca 10.000 veces"
+    ],
+    "tap50k": [
+     "Patas legendarias",
+     "Toca 50.000 veces"
+    ],
+    "mel1k": [
+     "Inicio melón",
+     "Gana 1K melones en total"
+    ],
+    "mel100k": [
+     "Comerciante de melones",
+     "Gana 100K melones en total"
+    ],
+    "mel10m": [
+     "Millonario de melones",
+     "Gana 10M melones en total"
+    ],
+    "mel1b": [
+     "Multimillonario de melones",
+     "Gana 1B melones en total"
+    ],
+    "mel100b": [
+     "Magnate de melones",
+     "Gana 100B melones en total"
+    ],
+    "mel10t": [
+     "Emperador de melones",
+     "Gana 10T melones en total"
+    ],
+    "mps10": [
+     "En marcha",
+     "Alcanza 10 melones/s"
+    ],
+    "mps1k": [
+     "Estanque concurrido",
+     "Alcanza 1K melones/s"
+    ],
+    "mps100k": [
+     "Río de melones",
+     "Alcanza 100K melones/s"
+    ],
+    "mps10m": [
+     "Tsunami de melones",
+     "Alcanza 10M melones/s"
+    ],
+    "gen10": [
+     "Equipo pequeño",
+     "Ten 10 generadores"
+    ],
+    "gen50": [
+     "Imperio en crecimiento",
+     "Ten 50 generadores"
+    ],
+    "gen150": [
+     "Reino capibara",
+     "Ten 150 generadores"
+    ],
+    "gen300": [
+     "Civilización capibara",
+     "Ten 300 generadores"
+    ],
+    "pres1": [
+     "Renacido en oro",
+     "Haz prestigio una vez"
+    ],
+    "pres5": [
+     "Magnate eterno",
+     "Haz prestigio 5 veces"
+    ],
+    "gold1": [
+     "Toque dorado",
+     "Atrapa un capibara dorado"
+    ],
+    "gold10": [
+     "Cazador de oro",
+     "Atrapa 10 capibaras dorados"
+    ],
+    "gold50": [
+     "Estanque de Midas",
+     "Atrapa 50 capibaras dorados"
+    ],
+    "hat3": [
+     "Fan de la moda",
+     "Ten 3 sombreros"
+    ],
+    "hat6": [
+     "Icono de estilo",
+     "Ten los 6 sombreros"
+    ],
+    "streak3": [
+     "Visitante habitual",
+     "Racha de regalos de 3 días"
+    ],
+    "streak7": [
+     "Magnate fiel",
+     "Racha de regalos de 7 días"
+    ],
+    "up5": [
+     "Mejorador",
+     "Compra 5 mejoras"
+    ],
+    "up20": [
+     "Ingeniero maestro",
+     "Compra 20 mejoras"
+    ]
+   },
+   "stats": "Estadísticas",
+   "stMelons": "Melones",
+   "stRate": "Producción",
+   "stTap": "Por toque",
+   "stTotal": "Melones de por vida",
+   "stRun": "Esta partida",
+   "stTaps": "Toques",
+   "stGens": "Generadores",
+   "stGolden": "Capibaras dorados",
+   "stPrestiges": "Prestigios",
+   "stAch": "Logros",
+   "stStreak": "Racha de regalos",
+   "stDays": "días",
+   "giftReady": "¡Tu regalo diario está listo!",
+   "giftClaimed": "Vuelve mañana por el siguiente regalo.",
+   "giftStreak": "Racha: {n} día(s)",
+   "giftDay": "Día {n}",
+   "welcomeAway": "¡Mientras estuviste fuera durante {t}, tu imperio siguió trabajando!",
+   "doubleGems": "Duplicar por {n} 💎",
+   "frenzy": "¡FRENESÍ ×7!",
+   "goldenJackpot": "¡Premio mayor dorado!",
+   "noteBought": "{g} +{n}",
+   "noteUp": "¡Mejora comprada!",
+   "noteHat": "¡Sombrero nuevo!",
+   "notePerk": "¡Ventaja desbloqueada!",
+   "notePrestige": "¡Prestigio hecho! +{n} capibaras dorados",
+   "noteGift": "¡Regalo diario reclamado!",
+   "resetSave": "Borrar partida guardada",
+   "resetConfirm": "¿Seguro que quieres borrar todo? ¡Toca otra vez!",
+   "privacy": "Política de privacidad",
+   "terms": "Términos del servicio",
+   "about": "Sobre nosotros",
+   "contact": "Contacto",
+   "cookies": "Política de cookies",
+   "long": "El estanque está tranquilo, los melones están maduros y un capibara muy ambicioso está listo para convertirse en magnate. Capybara Tycoon es un juego clicker idle gratuito que puedes jugar online: toca el capibara para ganar melones y luego gástalos en diez niveles de generadores automáticos: amigos capibara, bosques de bambú, aguas termales, granjas de melones, cafés, complejos spa, una ciudad capibara entera, una estatua dorada, bosques de mandarinas y, por fin, una isla paraíso. Atrapa el capibara dorado cuando pase flotando para conseguir un frenesí o un premio mayor de melones, desbloquea sombreros adorables, completa 30 logros y reclama un regalo diario cada día. Cuando el crecimiento se frene, haz prestigio: reinicia tu imperio a cambio de capibaras dorados que aumentan permanentemente cada melón que ganes, y gástalos en poderosas ventajas permanentes. Y lo mejor: tu imperio sigue ganando melones mientras no estás; vuelve y encontrarás un cofre de bienvenida. Sin descargar, sin cuenta, solo pulsa Jugar.",
+   "how": "Cómo jugar: toca o haz clic en el capibara grande para ganar melones. Compra generadores en la pestaña Construir: ganan melones cada segundo, incluso sin conexión. Usa el selector ×1 / ×10 / ×100 para comprar en cantidad y revisa la pestaña Mejoras para aumentar el poder de toque y duplicar generadores. De vez en cuando, capibaras dorados cruzan el estanque flotando: toca uno para conseguir un frenesí ×7 o melones al instante. Gana gemas con logros y regalos diarios, y luego gástalas en sombreros en la pestaña Estilo. En la pestaña Magnate puedes hacer prestigio por capibaras dorados, comprar ventajas permanentes, ver logros y estadísticas, y reclamar tu regalo diario.",
+   "detailsTitle": "Sobre Capybara Tycoon",
+   "details": "Capybara Tycoon es un juego idle incremental gratuito creado para sesiones largas y satisfactorias: los números crecen desde melones sueltos hasta billones a medida que tu imperio se expande por diez niveles de generadores, cada uno con su propio arte, duplicadores por hitos y precios de compra en cantidad. Un profundo árbol de mejoras potencia tus toques y cada generador, treinta logros recompensan cada estilo de juego con gemas, y seis sombreros desbloqueables visten a tu capibara desde una gorra de béisbol hasta una tiara de diamantes. El sistema de prestigio te permite reiniciar por capibaras dorados: un multiplicador permanente de ganancias más una tienda de ventajas con mejoras de ganancias sin conexión, un toque más fuerte, capibaras dorados más frecuentes y mucho más. Las ganancias sin conexión hacen que tu imperio nunca duerma: vete durante horas y vuelve a una recompensa de bienvenida. Los regalos diarios con bonificaciones por racha, los eventos de capibara dorado y un estanque que pasa del día al atardecer y a la noche mantienen fresca cada visita. Tu progreso se guarda en tu navegador. Sin descargar, sin registro: juega gratis en móvil y ordenador."
+  },
+  "pt": {
+   "tapStart": "Toque para começar",
+   "tapHint": "Toque na capivara!",
+   "play": "Jogar",
+   "dailyGift": "Presente diário",
+   "startTitle": "Construa um império de capivaras!",
+   "startText": "Toque na capivara para ganhar melões e depois automatize seu império com amigos, bosques de bambu, fontes termais e cafés. Pegue capivaras douradas, faça prestígio para bônus permanentes — seu império continua ganhando mesmo quando você está fora!",
+   "welcomeTitle": "Bem-vindo de volta!",
+   "claimPlay": "Resgatar e jogar",
+   "claim": "Resgatar",
+   "close": "Fechar",
+   "giftTitle": "🎁 Presente Diário",
+   "tabBuild": "Construir",
+   "tabUp": "Melhorias",
+   "tabStyle": "Estilo",
+   "tabTycoon": "Magnata",
+   "perSec": "/s",
+   "buy": "Comprar",
+   "each": "cada",
+   "owned": "em posse",
+   "gens": {
+    "friend": "Amiga Capivara",
+    "bamboo": "Bosque de Bambu",
+    "spring": "Fonte Termal",
+    "farm": "Fazenda de Melões",
+    "cafe": "Café Capivara",
+    "spa": "Resort Spa",
+    "city": "Cidade Capivara",
+    "statue": "Estátua Dourada",
+    "tangerine": "Bosque de Tangerinas",
+    "island": "Ilha Paraíso"
+   },
+   "genDesc": {
+    "friend": "Uma amiga fiel que colhe melões para você.",
+    "bamboo": "Bambu com sombra que atrai colhedores de melões.",
+    "spring": "As capivaras relaxam na água, os turistas pagam em melões.",
+    "farm": "Fileiras de melões doces e pesados.",
+    "cafe": "Vitaminas de melão servidas o dia todo.",
+    "spa": "Banho cinco estrelas para capivaras ricas.",
+    "city": "Uma cidade inteira trabalhando para o seu império.",
+    "statue": "Peregrinos deixam melões aos pés dela.",
+    "tangerine": "Fruta dourada, lucros dourados.",
+    "island": "Sua própria ilha paraíso de melões."
+   },
+   "upTap": "Patinhas Mais Fortes",
+   "upTapD": "Poder do toque ×2",
+   "upGen": "Maestria: {g}",
+   "upGenD": "Produção de {g} ×2",
+   "upGlob": "Amuleto do Melão Dourado",
+   "upGlobD": "Toda a produção +25%",
+   "upNeed": "Tenha {n} de {g}",
+   "upNone": "Nenhuma melhoria disponível ainda — continue fazendo seu império crescer!",
+   "hats": {
+    "none": "Sem chapéu",
+    "cap": "Boné de Beisebol",
+    "flowers": "Coroa de Flores",
+    "bamboo": "Chapéu de Bambu",
+    "tophat": "Cartola",
+    "crown": "Coroa Real",
+    "tiara": "Tiara de Diamantes"
+   },
+   "hatWear": "Toque para usar",
+   "hatWearing": "Usando",
+   "hatFree": "Grátis",
+   "prestige": "Prestígio",
+   "prestigeD": "Reinicie melões, geradores e melhorias para ganhar Capivaras Douradas. Cada uma aumenta permanentemente todos os ganhos em +2%.",
+   "goldenHave": "Capivaras Douradas",
+   "goldenBonus": "Bônus permanente",
+   "prestigeGain": "Faça prestígio agora por",
+   "prestigeBtn": "Prestígio!",
+   "prestigeConfirm": "Reiniciar mesmo? Toque de novo!",
+   "prestigeNeed": "Ganhe {n} melões nesta partida para fazer prestígio.",
+   "perks": "Vantagens Permanentes",
+   "perk": {
+    "welcome": [
+     "Boas-Vindas Calorosas",
+     "Comece cada partida com 500 melões"
+    ],
+    "offline": [
+     "Soneca Longa",
+     "Limite de ganhos offline de 2h → 6h"
+    ],
+    "touch": [
+     "Toque Dourado",
+     "Poder do toque +50%"
+    ],
+    "lucky": [
+     "Lago da Sorte",
+     "Capivaras douradas aparecem duas vezes mais"
+    ],
+    "gift2": [
+     "Dias Generosos",
+     "Presentes diários ×2"
+    ],
+    "aura": [
+     "Aura de Magnata",
+     "Toda a produção +25%"
+    ],
+    "sleep": [
+     "Sono Profundo",
+     "Ganhos offline a 100%"
+    ]
+   },
+   "perkOwned": "Em posse",
+   "achievements": "Conquistas",
+   "achGot": "Conquista desbloqueada!",
+   "ach": {
+    "tap10": [
+     "Primeiros Toques",
+     "Toque 10 vezes"
+    ],
+    "tap100": [
+     "Patinhas Quentes",
+     "Toque 100 vezes"
+    ],
+    "tap1k": [
+     "Feliz Tocando",
+     "Toque 1.000 vezes"
+    ],
+    "tap10k": [
+     "Máquina de Tocar",
+     "Toque 10.000 vezes"
+    ],
+    "tap50k": [
+     "Patinhas Lendárias",
+     "Toque 50.000 vezes"
+    ],
+    "mel1k": [
+     "Início Melão",
+     "Ganhe 1K melões no total"
+    ],
+    "mel100k": [
+     "Comerciante de Melões",
+     "Ganhe 100K melões no total"
+    ],
+    "mel10m": [
+     "Milionário de Melões",
+     "Ganhe 10M melões no total"
+    ],
+    "mel1b": [
+     "Bilionário de Melões",
+     "Ganhe 1B melões no total"
+    ],
+    "mel100b": [
+     "Magnata de Melões",
+     "Ganhe 100B melões no total"
+    ],
+    "mel10t": [
+     "Imperador de Melões",
+     "Ganhe 10T melões no total"
+    ],
+    "mps10": [
+     "Pegando o Ritmo",
+     "Alcance 10 melões/s"
+    ],
+    "mps1k": [
+     "Lago Movimentado",
+     "Alcance 1K melões/s"
+    ],
+    "mps100k": [
+     "Rio de Melões",
+     "Alcance 100K melões/s"
+    ],
+    "mps10m": [
+     "Tsunami de Melões",
+     "Alcance 10M melões/s"
+    ],
+    "gen10": [
+     "Equipe Pequena",
+     "Tenha 10 geradores"
+    ],
+    "gen50": [
+     "Império Crescendo",
+     "Tenha 50 geradores"
+    ],
+    "gen150": [
+     "Reino Capivara",
+     "Tenha 150 geradores"
+    ],
+    "gen300": [
+     "Civilização Capivara",
+     "Tenha 300 geradores"
+    ],
+    "pres1": [
+     "Renascido em Ouro",
+     "Faça prestígio uma vez"
+    ],
+    "pres5": [
+     "Magnata Eterno",
+     "Faça prestígio 5 vezes"
+    ],
+    "gold1": [
+     "Toque Dourado",
+     "Pegue uma capivara dourada"
+    ],
+    "gold10": [
+     "Caçador de Ouro",
+     "Pegue 10 capivaras douradas"
+    ],
+    "gold50": [
+     "Lago de Midas",
+     "Pegue 50 capivaras douradas"
+    ],
+    "hat3": [
+     "Fã de Moda",
+     "Tenha 3 chapéus"
+    ],
+    "hat6": [
+     "Ícone de Estilo",
+     "Tenha todos os 6 chapéus"
+    ],
+    "streak3": [
+     "Visitante Frequente",
+     "Sequência de presentes de 3 dias"
+    ],
+    "streak7": [
+     "Magnata Fiel",
+     "Sequência de presentes de 7 dias"
+    ],
+    "up5": [
+     "Melhorador",
+     "Compre 5 melhorias"
+    ],
+    "up20": [
+     "Engenheiro Mestre",
+     "Compre 20 melhorias"
+    ]
+   },
+   "stats": "Estatísticas",
+   "stMelons": "Melões",
+   "stRate": "Produção",
+   "stTap": "Por toque",
+   "stTotal": "Melões na vida toda",
+   "stRun": "Esta partida",
+   "stTaps": "Toques",
+   "stGens": "Geradores",
+   "stGolden": "Capivaras douradas",
+   "stPrestiges": "Prestígios",
+   "stAch": "Conquistas",
+   "stStreak": "Sequência de presentes",
+   "stDays": "dias",
+   "giftReady": "Seu presente diário está pronto!",
+   "giftClaimed": "Volte amanhã para o próximo presente.",
+   "giftStreak": "Sequência: {n} dia(s)",
+   "giftDay": "Dia {n}",
+   "welcomeAway": "Enquanto você ficou fora por {t}, seu império continuou trabalhando!",
+   "doubleGems": "Dobrar por {n} 💎",
+   "frenzy": "FRENESI ×7!",
+   "goldenJackpot": "Prêmio máximo dourado!",
+   "noteBought": "{g} +{n}",
+   "noteUp": "Melhoria comprada!",
+   "noteHat": "Chapéu novo!",
+   "notePerk": "Vantagem desbloqueada!",
+   "notePrestige": "Prestígio feito! +{n} Capivaras Douradas",
+   "noteGift": "Presente diário resgatado!",
+   "resetSave": "Apagar progresso salvo",
+   "resetConfirm": "Apagar tudo mesmo? Toque de novo!",
+   "privacy": "Política de Privacidade",
+   "terms": "Termos de Serviço",
+   "about": "Sobre Nós",
+   "contact": "Contato",
+   "cookies": "Política de Cookies",
+   "long": "O lago está calmo, os melões estão maduros e uma capivara muito ambiciosa está pronta para virar magnata! Capybara Tycoon é um jogo clicker idle grátis para jogar online: toque na capivara para ganhar melões e depois gaste-os em dez níveis de geradores automáticos — amigas capivaras, bosques de bambu, fontes termais, fazendas de melões, cafés, resorts spa, uma cidade capivara inteira, uma estátua dourada, bosques de tangerinas e, por fim, uma ilha paraíso. Pegue a capivara dourada quando ela passar flutuando para ganhar um frenesi ou um prêmio máximo de melões, desbloqueie chapéus fofos, complete 30 conquistas e resgate um presente diário todos os dias. Quando o crescimento desacelerar, faça prestígio: reinicie seu império em troca de Capivaras Douradas que aumentam permanentemente cada melão que você ganha, e gaste-as em poderosas vantagens permanentes. E o melhor: seu império continua ganhando melões enquanto você está fora — volte e encontre um baú de boas-vindas. Sem baixar, sem conta, é só apertar Jogar.",
+   "how": "Como jogar: toque ou clique na capivara grande para ganhar melões. Compre geradores na aba Construir — eles ganham melões a cada segundo, mesmo offline. Use o seletor ×1 / ×10 / ×100 para comprar em quantidade e confira a aba Melhorias para poder do toque e duplicadores de geradores. Capivaras douradas atravessam o lago de vez em quando: toque em uma para ganhar um frenesi ×7 ou melões na hora. Ganhe gemas com conquistas e presentes diários e gaste-as em chapéus na aba Estilo. Na aba Magnata, você pode fazer prestígio por Capivaras Douradas, comprar vantagens permanentes, ver conquistas e estatísticas e resgatar seu presente diário.",
+   "detailsTitle": "Sobre Capybara Tycoon",
+   "details": "Capybara Tycoon é um jogo idle incremental grátis feito para sessões longas e satisfatórias: os números crescem de melões soltos até trilhões conforme seu império se expande por dez níveis de geradores, cada um com sua própria arte, duplicadores por marcos e preços de compra em quantidade. Uma árvore de melhorias profunda potencializa seus toques e cada gerador, trinta conquistas recompensam todos os estilos de jogo com gemas, e seis chapéus desbloqueáveis vestem sua capivara do boné de beisebol à tiara de diamantes. O sistema de prestígio permite reiniciar por Capivaras Douradas — um multiplicador permanente de ganhos mais uma loja de vantagens com melhorias de ganhos offline, toque mais forte, capivaras douradas mais frequentes e muito mais. Os ganhos offline fazem seu império nunca dormir: saia por horas e volte para uma recompensa de boas-vindas. Presentes diários com bônus por sequência, eventos de capivara dourada e um lago que passa do dia ao pôr do sol e à noite mantêm cada visita fresca. Seu progresso fica salvo no navegador. Sem baixar, sem cadastro — jogue grátis no celular e no computador."
+  }
+ }
+}
