@@ -446,6 +446,24 @@ def rel(from_dir, target):
         return "./" if r == "." else r + "/"
     return os.path.relpath(target, from_dir.rstrip("/") or ".")
 
+def favicon_links(from_dir):
+    """Full favicon set (owner 2026-12-11): root .ico for Google/browsers
+    that probe /favicon.ico, PNG 16/32/48, apple-touch 180."""
+    return ('<link rel="icon" href="%s" sizes="48x48">\n'
+            '<link rel="icon" href="%s" sizes="32x32" type="image/png">\n'
+            '<link rel="icon" href="%s" sizes="16x16" type="image/png">\n'
+            '<link rel="apple-touch-icon" href="%s">\n'
+            % (rel(from_dir, "favicon.ico"),
+               rel(from_dir, "assets/images/ui/favicon-32.png"),
+               rel(from_dir, "assets/images/ui/favicon-16.png"),
+               rel(from_dir, "assets/images/ui/apple-touch-icon.png")))
+
+def ensure_favicon(s, from_dir):
+    s = re.sub(r'<link rel="(?:icon|apple-touch-icon)"[^>]*>\n?', "", s)
+    if "</head>" not in s:
+        return s
+    return s.replace("</head>", favicon_links(from_dir) + "</head>", 1)
+
 def thumb(slug):
     return THUMB_OVERRIDE.get(slug, "assets/images/%s/thumbnail.webp" % slug)
 
@@ -695,7 +713,7 @@ def head_of(path):
         n[0] += 1
         return '"position": %d,' % n[0]
     s = re.sub(r'"position": \d+,', _renum, s)
-    return ensure_ga(version_css(s))
+    return ensure_favicon(ensure_ga(version_css(s)), os.path.dirname(path) + ("/" if os.path.dirname(path) else ""))
 
 def count_label(lang, n):
     return "%d %s" % (n, UI[lang]["game_word"] if n == 1 else UI[lang]["games_word"])
@@ -855,8 +873,7 @@ def build_category(lang, cat):
 <meta name="twitter:title" content="{esc(title)}">
 <meta name="twitter:description" content="{esc(desc)}">
 <meta name="twitter:image" content="{og_img}">
-<link rel="icon" href="{rel(from_dir, 'assets/images/ui/favicon.png')}">
-<link rel="apple-touch-icon" href="{rel(from_dir, 'assets/images/ui/apple-touch-icon.png')}">
+{favicon_links(from_dir)}
 <script>(function(){{try{{if(localStorage.getItem('gpn-theme')==='light')document.documentElement.setAttribute('data-theme','light');}}catch(e){{}}}})();</script>
 <link rel="stylesheet" href="{rel(from_dir, 'assets/css/style.css')}?v=13">
 <script type="application/ld+json">{ld}</script>
@@ -973,7 +990,7 @@ def patch_game_page(lang, slug):
     if "portal.js" not in s:
         s = s.replace("</body>", '<script src="%s"></script>\n</body>'
                       % (rel(from_dir, "assets/js/portal.js") + "?v=4"), 1)
-    write(path, ensure_ga(s))
+    write(path, ensure_favicon(ensure_ga(s), from_dir))
 
 def patch_legal(lang, page):
     path = legal_path(lang, page)
@@ -990,7 +1007,7 @@ def patch_legal(lang, page):
     if "portal.js" not in s:
         s = s.replace("</body>", '<script src="%s"></script>\n</body>'
                       % (rel(from_dir, "assets/js/portal.js") + "?v=4"), 1)
-    write(path, ensure_ga(s))
+    write(path, ensure_favicon(ensure_ga(s), from_dir))
 
 def article_head(lang, from_dir, equiv, title, desc, og_img, ld, og_type="website"):
     ui = UI[lang]
@@ -1014,8 +1031,7 @@ def article_head(lang, from_dir, equiv, title, desc, og_img, ld, og_type="websit
 <meta name="twitter:title" content="{esc(title)}">
 <meta name="twitter:description" content="{esc(desc)}">
 <meta name="twitter:image" content="{og_img}">
-<link rel="icon" href="{rel(from_dir, 'assets/images/ui/favicon.png')}">
-<link rel="apple-touch-icon" href="{rel(from_dir, 'assets/images/ui/apple-touch-icon.png')}">
+{favicon_links(from_dir)}
 <script>(function(){{try{{if(localStorage.getItem('gpn-theme')==='light')document.documentElement.setAttribute('data-theme','light');}}catch(e){{}}}})();</script>
 <link rel="stylesheet" href="{rel(from_dir, 'assets/css/style.css')}?v=13">
 <script type="application/ld+json">{ld}</script>
