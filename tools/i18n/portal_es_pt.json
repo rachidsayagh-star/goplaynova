@@ -401,6 +401,24 @@
      "36 níveis"
     ]
    }
+  },
+  "tower-defense-kingdom": {
+   "desc": {
+    "es": "Construye 5 tipos de torres, detén hordas y jefes y defiende tu castillo en 30 niveles.",
+    "pt": "Construa 5 tipos de torres, pare hordas e chefões e defenda seu castelo em 30 níveis."
+   },
+   "tags": {
+    "es": [
+     "Defensa de Torres",
+     "Estrategia",
+     "30 niveles"
+    ],
+    "pt": [
+     "Defesa de Torres",
+     "Estratégia",
+     "30 níveis"
+    ]
+   }
   }
  },
  "lang_names": {

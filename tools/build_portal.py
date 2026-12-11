@@ -166,13 +166,18 @@ GAMES = [
      {"en": "Search 6 magical scenes and find every hidden treasure across 36 levels.",
       "ar": "ابحث في 6 مشاهد سحرية واعثر على كل كنز مخفي عبر 36 مستوى.",
       "fr": "Explorez 6 scènes magiques et trouvez chaque trésor caché sur 36 niveaux."}),
+    ("tower-defense-kingdom", "Tower Defense Kingdom", ["strategy"], 5, True,
+     {"en": ["Tower Defense", "Strategy", "30 levels"], "ar": ["الدفاع عن الأبراج", "استراتيجية", "30 مستوى"], "fr": ["Tower Defense", "Stratégie", "30 niveaux"]},
+     {"en": "Build 5 tower types, stop goblin hordes and bosses, and defend your castle across 30 levels.",
+      "ar": "ابنِ 5 أنواع من الأبراج وأوقف جحافل العفاريت والزعماء ودافع عن قلعتك عبر 30 مستوى.",
+      "fr": "Construisez 5 types de tours, arrêtez les hordes et les boss, et défendez votre château sur 30 niveaux."}),
 ]
 GAME = {g[0]: g for g in GAMES}
 SELECTION = ["jewel-quest", "subway-sprint", "bubble-pop-kingdom", "capybara-tycoon",
              "snake-arena", "knife-master", "fruit-merge", "mahjong-garden"]
 MOST_PLAYED = ["jewel-quest", "subway-sprint", "bubble-pop-kingdom", "mahjong-garden",
                "solitaire-royal", "snake-arena", "knife-master", "capybara-tycoon"]
-NEWEST = ["hidden-treasure", "fashion-studio", "parking-master", "basketball-duel", "word-quest", "capybara-tycoon", "screw-sort-master", "snake-arena",
+NEWEST = ["tower-defense-kingdom", "hidden-treasure", "fashion-studio", "parking-master", "basketball-duel", "word-quest", "capybara-tycoon", "screw-sort-master", "snake-arena",
           "knife-master", "traffic-racer", "fruit-merge", "block-nova"]
 
 # slug -> tint, icon svg path, names, short desc, long desc per lang
