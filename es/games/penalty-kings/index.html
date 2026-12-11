@@ -157,10 +157,10 @@ const A="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/audio/penalt
 function mulberry32(a){return function(){a|=0;a=a+0x6D2B79F5|0;let t=Math.imul(a^a>>>15,1|a);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296}}
 /* ---- scene calibration (logical 540x720) ---- */
 const LW=540,LH=720;
-const GOAL={x0:88,x1:452,y0:138,y1:378};           // goal mouth
-const GOAL_SPRITE={x:270,y:240,w:440};             // goal.png center + width
+const GOAL={x0:88,x1:452,y0:190,y1:430};           // goal mouth
+const GOAL_SPRITE={x:270,y:292,w:440};             // goal.png center + width
 const BALL0={x:270,y:628,r:33};
-const KEEPER={x:270,feetY:380,h:192};
+const KEEPER={x:270,feetY:432,h:192};
 const PLAYER={x:168,feetY:668,h:228};
 const WALL={x:270,feetY:472,w:222,h:150};
 const TIERS=[ // keeper AI by difficulty
@@ -208,7 +208,7 @@ let mode=null; // 'tourn' | 'fk' | 'daily'
 let kicksLeft=0,kicksTotal=0,scored=0,points=0,tier=0,target=3,curStreak=0;
 let phase="menu"; // menu | aim | flight | result
 let ball={x:BALL0.x,y:BALL0.y,r:BALL0.r,rot:0};
-let flight=null,keeper={x:KEEPER.x,y:KEEPER.feetY,pose:"idle",t:0,tx:KEEPER.x,ty:KEEPER.feetY,gloveX:KEEPER.x,gloveY:302};
+let flight=null,keeper={x:KEEPER.x,y:KEEPER.feetY,pose:"idle",t:0,tx:KEEPER.x,ty:KEEPER.feetY,gloveX:KEEPER.x,gloveY:354};
 let swipe=null,parts=[],floats=[],bannerT=null,lastTs=0,shake=0;
 function banner(txt,color){const b=$("banner");b.textContent=txt;b.style.color=color||"#ffd94d";
  b.style.opacity=1;clearTimeout(bannerT);bannerT=setTimeout(()=>b.style.opacity=0,1700)}
@@ -230,7 +230,7 @@ function updateHUD(){$("hudCoins").textContent=fmt(S.coins);$("hudGoals").textCo
  $("chestBadge").textContent=S.chests>0?S.chests:"";
  $("chestBadge").style.display=S.chests>0?"flex":"none"}
 function resetKick(){ball={x:BALL0.x,y:BALL0.y,r:BALL0.r,rot:0};flight=null;swipe=null;
- keeper={x:KEEPER.x,y:KEEPER.feetY,pose:"idle",t:0,tx:KEEPER.x,ty:KEEPER.feetY,gloveX:KEEPER.x,gloveY:302};
+ keeper={x:KEEPER.x,y:KEEPER.feetY,pose:"idle",t:0,tx:KEEPER.x,ty:KEEPER.feetY,gloveX:KEEPER.x,gloveY:354};
  phase="aim";$("hint").textContent=T.swipeHint;$("hint").style.display="block"}
 function startMode(m){mode=m;scored=0;points=0;curStreak=0;
  if(m==="tourn"){const team=TEAMS[Math.min(S.round,7)];tier=team[2];target=team[3];kicksTotal=kicksLeft=5;
@@ -251,8 +251,8 @@ function resolveShot(aimX,aimY,curve,rng){
  if(mode==="fk"){ // wall blocks low central shots
   const t=0.55,bx=BALL0.x+(aimX-BALL0.x)*t+Math.sin(Math.PI*t)*curve,
         by=BALL0.y+(aimY-BALL0.y)*t-90*Math.sin(Math.PI*t);
-  if(Math.abs(bx-WALL.x)<WALL.w/2&&by>WALL.feetY-WALL.h)return{result:"wall",gloveX:KEEPER.x,gloveY:302,pose:"idle"};}
- if(!inX||!inY)return{result:(nearPost||nearBar)?"post":"miss",gloveX:KEEPER.x,gloveY:302,
+  if(Math.abs(bx-WALL.x)<WALL.w/2&&by>WALL.feetY-WALL.h)return{result:"wall",gloveX:KEEPER.x,gloveY:354,pose:"idle"};}
+ if(!inX||!inY)return{result:(nearPost||nearBar)?"post":"miss",gloveX:KEEPER.x,gloveY:354,
   pose:aimX<KEEPER.x?"dive-l":"dive-r",diveX:aimX<KEEPER.x?150:390};
  const T_ =TIERS[tier];
  let gx,gy;
@@ -350,6 +350,10 @@ function draw(){ctx.clearRect(0,0,LW,LH);ctx.save();
  // goal frame behind keeper/ball-in-net
  const gh=GOAL_SPRITE.w*(IMGS["goal.png"]&&IMGS["goal.png"].naturalWidth?IMGS["goal.png"].naturalHeight/IMGS["goal.png"].naturalWidth:0.74);
  drawImg("goal.png",GOAL_SPRITE.x,GOAL_SPRITE.y,GOAL_SPRITE.w,gh);
+ // contact shadows: post bases + keeper feet grounded on pitch
+ ctx.save();ctx.fillStyle="rgba(0,0,0,.32)";
+ for(const px of [72,468]){ctx.beginPath();ctx.ellipse(px,GOAL_SPRITE.y+gh/2,36,8,0,0,7);ctx.fill()}
+ ctx.beginPath();ctx.ellipse(keeper.x,KEEPER.feetY,96,9,0,0,7);ctx.fill();ctx.restore();
  // keeper
  const kPose=keeper.pose==="idle"?"keeper-idle.png":(keeper.pose==="dive-l"?"keeper-dive-l.png":"keeper-dive-r.png");
  const kImg=IMGS[kPose];let kw=KEEPER.h*0.62,kh=KEEPER.h;

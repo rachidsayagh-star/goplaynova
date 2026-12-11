@@ -132,6 +132,7 @@
     <span style="flex:1"></span>
     <button class="icon-btn" id="menuBtn" aria-label="Menu">☰</button>
     <button class="icon-btn" id="soundBtn" aria-label="Sound">🔊</button>
+    <button class="icon-btn" id="fsBtn" aria-label="Fullscreen">⛶</button>
    </div>
    <div id="goalWrap">🚪 <span id="goalTxt"></span><div id="goalTrack"><div id="goalBar"></div></div></div>
   </div>
@@ -459,7 +460,7 @@ function init(){
  $("achvBtn").onclick=()=>{buildAchv();show("achvOv");sfx("click");};
  $("claimBtn").onclick=claimGift;$("chestBtn").onclick=openChest;
  $("hintBtn").onclick=useHint;
- $("soundBtn").onclick=()=>{S.sound=!S.sound;save();hud();music(S.sound);};
+ $("soundBtn").onclick=()=>{S.sound=!S.sound;save();hud();music(S.sound);}; $("fsBtn").onclick=()=>{const el=$("stage");try{if(document.fullscreenElement)document.exitFullscreen();else if(el.requestFullscreen)el.requestFullscreen().catch(()=>{});}catch(e){}};
  $("nextBtn").onclick=()=>startRoom(Math.min(5,room+1),false);
  $("replayBtn").onclick=()=>startRoom(room,isDaily);
  $("winMenuBtn").onclick=()=>{buildMenu();show("menuOv");msg(T.how);};
