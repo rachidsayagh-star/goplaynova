@@ -1,4 +1,4 @@
-/* GoPlayNova portal behaviour: theme toggle + one-button language cycle. */
+/* GoPlayNova portal behaviour: theme toggle + language popup. */
 (function () {
   "use strict";
   var KEY = "gpn-theme";
@@ -24,9 +24,31 @@
     try { localStorage.setItem(KEY, next); } catch (e) {}
     apply(next);
   });
-  var lb = document.getElementById("langCycle");
-  if (lb) lb.addEventListener("click", function () {
-    var href = lb.getAttribute("data-next");
-    if (href) window.location.href = href;
-  });
+  /* language popup: globe button opens a small menu of the 3 languages */
+  var langBtn = document.getElementById("langBtn");
+  var langPop = document.getElementById("langPop");
+  function setLangPop(open) {
+    if (!langPop || !langBtn) return;
+    langPop.hidden = !open;
+    langBtn.setAttribute("aria-expanded", open ? "true" : "false");
+    if (open) {
+      var cur = langPop.querySelector('[aria-current="true"]') || langPop.querySelector("a");
+      if (cur) cur.focus();
+    }
+  }
+  if (langBtn && langPop) {
+    langBtn.addEventListener("click", function (e) {
+      e.stopPropagation();
+      setLangPop(langPop.hidden);
+    });
+    document.addEventListener("click", function (e) {
+      if (!langPop.hidden && !langPop.contains(e.target)) setLangPop(false);
+    });
+    document.addEventListener("keydown", function (e) {
+      if (e.key === "Escape" && !langPop.hidden) {
+        setLangPop(false);
+        langBtn.focus();
+      }
+    });
+  }
 })();

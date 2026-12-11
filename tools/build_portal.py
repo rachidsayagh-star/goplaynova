@@ -144,7 +144,8 @@ CATS = {
 CAT_ORDER = ["puzzle", "arcade", "match-3", "mahjong", "cards", "racing"]
 
 UI = {
-    "en": dict(dir="ltr", lang_label="🌐 EN", selection="Our selection", new_games="New games",
+    "en": dict(dir="ltr", lang_label="🌐 EN", play_now="Play now", featured="Featured game",
+        lang_aria="Language", selection="Our selection", new_games="New games",
         most_played="Most Played", all_games="All Games", games_word="games", game_word="game",
         plus="PLUS", search_ph="Search games…", search_label="Search games", menu="Menu",
         close="Close", categories="Categories", legal="Legal", languages="Languages",
@@ -171,7 +172,8 @@ UI = {
         ga3="Yes, {title} is completely free: no download, no sign-up, no account. Your progress is saved in your browser.",
         ga4="Yes. Press Play and the game opens in fullscreen for an app-like experience; use the back button in the game to return here.",
         no_results="No games found", results_for="Results"),
-    "ar": dict(dir="rtl", lang_label="🌐 عربي", selection="مختاراتنا", new_games="ألعاب جديدة",
+    "ar": dict(dir="rtl", lang_label="🌐 عربي", play_now="العب الآن", featured="اللعبة المميزة",
+        lang_aria="اللغة", selection="مختاراتنا", new_games="ألعاب جديدة",
         most_played="الأكثر لعبًا", all_games="جميع الألعاب", games_word="ألعاب", game_word="لعبة",
         plus="المزيد", search_ph="ابحث عن لعبة…", search_label="البحث عن الألعاب", menu="القائمة",
         close="إغلاق", categories="التصنيفات", legal="روابط قانونية", languages="اللغات",
@@ -198,7 +200,8 @@ UI = {
         ga3="نعم، لعبة {title} مجانية تمامًا: بدون تحميل وبدون تسجيل وبدون حساب. تقدمك محفوظ في متصفحك.",
         ga4="نعم. اضغط العب وتفتح اللعبة بملء الشاشة لتجربة تشبه التطبيقات، واستخدم زر الرجوع داخل اللعبة للعودة إلى هنا.",
         no_results="لا توجد ألعاب مطابقة", results_for="النتائج"),
-    "fr": dict(dir="ltr", lang_label="🌐 FR", selection="Notre sélection", new_games="Nouveaux jeux",
+    "fr": dict(dir="ltr", lang_label="🌐 FR", play_now="Jouer", featured="Jeu à la une",
+        lang_aria="Langue", selection="Notre sélection", new_games="Nouveaux jeux",
         most_played="Les plus joués", all_games="Tous les jeux", games_word="jeux", game_word="jeu",
         plus="PLUS", search_ph="Rechercher un jeu…", search_label="Rechercher des jeux", menu="Menu",
         close="Fermer", categories="Catégories", legal="Légal", languages="Langues",
@@ -302,8 +305,14 @@ def search_index(lang, from_dir):
 def chrome(lang, from_dir, equiv):
     """Header + drawer + search. equiv: {lang: root-relative path of this page}."""
     ui = UI[lang]
-    nxt = LANGS[(LANGS.index(lang) + 1) % 3]
     home = rel(from_dir, home_dir(lang))
+    lang_names = {"en": "English", "ar": "العربية", "fr": "Français"}
+    lang_pop = "".join(
+        '<a href="%s" hreflang="%s" lang="%s"%s><span>%s</span>%s</a>'
+        % (rel(from_dir, equiv[l]), l, l,
+           ' aria-current="true"' if l == lang else "", lang_names[l],
+           '<span class="tick" aria-hidden="true">✓</span>' if l == lang else "")
+        for l in LANGS)
     drawer_cats = "".join(
         '<a class="drawer-link" href="%s">%s<span>%s</span><span class="count">%d</span></a>'
         % (rel(from_dir, cat_dir(lang, c)), icon(CATS[c][1], CATS[c][0]),
@@ -321,7 +330,7 @@ def chrome(lang, from_dir, equiv):
     <div class="header-actions">
       <button class="icon-btn" id="searchBtn" type="button" aria-label="{esc(ui['search_label'])}" aria-expanded="false" aria-controls="searchBar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 2a8 8 0 1 0 4.9 14.3l5 5 1.4-1.4-5-5A8 8 0 0 0 10 2zm0 2a6 6 0 1 1 0 12 6 6 0 0 1 0-12z" fill="currentColor"/></svg></button>
       <button class="icon-btn" id="themeBtn" type="button" aria-label="Light mode" title="Light mode">☀️</button>
-      <button class="icon-btn" id="langCycle" type="button" data-next="{rel(from_dir, equiv[nxt])}" aria-label="Switch language">{ui['lang_label']}</button>
+      <span class="lang-wrap"><button class="icon-btn" id="langBtn" type="button" aria-label="{esc(ui['lang_aria'])}" aria-haspopup="true" aria-expanded="false" aria-controls="langPop"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm7.9 6h-3.2a15.6 15.6 0 0 0-1.5-3.4A8 8 0 0 1 19.9 8zM12 4.1c.9 1.1 1.7 2.5 2.2 3.9H9.8c.5-1.4 1.3-2.8 2.2-3.9zM4.1 8a8 8 0 0 1 4.7-3.4A15.6 15.6 0 0 0 7.3 8H4.1zm-.1 2h2.9a16.7 16.7 0 0 0 0 4H4a8 8 0 0 1 0-4zm.1 6h3.2c.3 1.2.8 2.4 1.5 3.4A8 8 0 0 1 4.1 16zm7.9 3.9c-.9-1.1-1.7-2.5-2.2-3.9h4.4c-.5 1.4-1.3 2.8-2.2 3.9zm2.5-5.9H9.5a14.8 14.8 0 0 1 0-4h5a14.8 14.8 0 0 1 0 4zm.7 5.4c.7-1 1.2-2.2 1.5-3.4h3.2a8 8 0 0 1-4.7 3.4zm1.5-5.4a16.7 16.7 0 0 0 0-4h2.9a8 8 0 0 1 0 4h-2.9z" fill="currentColor"/></svg></button><span class="lang-pop" id="langPop" role="menu" aria-label="{esc(ui['languages'])}" hidden>{lang_pop}</span></span>
     </div>
   </div>
   <div class="search-bar" id="searchBar" hidden>
@@ -406,6 +415,17 @@ def build_home(lang):
     from_dir = home_dir(lang)
     equiv = {l: home_dir(l) for l in LANGS}
     sel = "".join(card(GAME[s], lang, from_dir, lazy=False) for s in SELECTION)
+    fg = GAME["subway-sprint"]
+    hero = f"""<section class="hero">
+    <img class="hero-art" src="{thumb_url(fg[0], from_dir)}" alt="{esc(fg[1])}" width="1280" height="720" fetchpriority="high">
+    <div class="hero-shade" aria-hidden="true"></div>
+    <div class="hero-body">
+      <span class="hero-kicker">★ {esc(ui['featured'])}</span>
+      <h2>{esc(fg[1])}</h2>
+      <p>{esc(fg[6][lang])}</p>
+      <div class="hero-row"><a class="hero-play" href="{rel(from_dir, game_dir(lang, fg[0]))}">▶ {esc(ui['play_now'])}</a>{stars_html(fg[3])}</div>
+    </div>
+  </section>"""
     blocks = []
     for c in CAT_ORDER:
         games = cat_games(c)
@@ -427,6 +447,7 @@ def build_home(lang):
     body = f"""<body>
 {chrome(lang, from_dir, equiv)}
 <main class="wrap">
+  {hero}
   <section class="section selection">
     <div class="section-head"><h2>{esc(ui['selection'])}</h2><span class="free-badge">{esc(ui['free_badge'])}</span></div>
     {scroll_row(sel)}
@@ -505,7 +526,7 @@ def build_category(lang, cat):
 <link rel="icon" href="{rel(from_dir, 'assets/images/ui/favicon.png')}">
 <link rel="apple-touch-icon" href="{rel(from_dir, 'assets/images/ui/apple-touch-icon.png')}">
 <script>(function(){{try{{if(localStorage.getItem('gpn-theme')==='light')document.documentElement.setAttribute('data-theme','light');}}catch(e){{}}}})();</script>
-<link rel="stylesheet" href="{rel(from_dir, 'assets/css/style.css')}?v=2">
+<link rel="stylesheet" href="{rel(from_dir, 'assets/css/style.css')}?v=3">
 <script type="application/ld+json">{ld}</script>
 <link rel="manifest" href="{rel(from_dir, 'manifest.json')}">
 <meta name="theme-color" content="#0b1026">
@@ -582,7 +603,7 @@ def below_stage(lang, slug, from_dir):
     <!--/gpn-below-->"""
 
 def version_css(s):
-    return re.sub(r'(assets/css/style\.css)(\?v=\d+)?"', r'\1?v=2"', s)
+    return re.sub(r'(assets/css/style\.css)(\?v=\d+)?"', r'\1?v=3"', s)
 
 
 def patch_game_page(lang, slug):
@@ -661,6 +682,8 @@ def main():
         for page in LEGAL_PAGES:
             patch_legal(lang, page)
         for g in GAMES:
+            if g[0] in LOCAL_MEDIA_GAMES:
+                continue  # Subway Sprint: untouched until last (owner order)
             patch_game_page(lang, g[0])
     n = build_sitemap()
     print("portal built: 3 homes, %d category pages, %d legal, %d game pages, sitemap %d urls"

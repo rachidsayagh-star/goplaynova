@@ -67,8 +67,8 @@
 }
 </script>
 <link rel="icon" href="../../../assets/images/ui/favicon.png">
-<script>(function(){try{if(localStorage.getItem('gpn-theme')==='light')document.documentElement.setAttribute('data-theme','light');}catch(e){}})();</script>
-<link rel="stylesheet" href="../../../assets/css/style.css?v=2">
+<script>(function(){try{if(localStorage.getItem('gpn-theme')==='light'){document.documentElement.setAttribute('data-theme','light');var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute('content','#f3f5ff');}}catch(e){}})();</script>
+<link rel="stylesheet" href="../../../assets/css/style.css?v=3">
 <style>
   .game-wrap{max-width:1060px;margin:0 auto;padding:10px 16px 16px;display:flex;flex-direction:column;min-height:100dvh}
   .desc{color:#cfd6ff;line-height:1.7}
@@ -162,6 +162,31 @@
   .page-under{max-width:720px;margin:18px auto 0;width:100%}
   .page-under h1{margin:6px 0 8px;font-size:26px}
 </style>
+<style id="gpn-hud-fix">
+  /* 2026-12-11 owner notes: theme-aware HUD capsules, consistent sizing,
+     no in-game language button, no stray strip above the stage */
+  html{background:var(--bg)}
+  html,body{overflow-x:hidden}
+  .hud{background:var(--header-bg);border-bottom:1px solid var(--line);color:var(--text)}
+  .hud span{background:var(--panel);border-color:var(--line);color:var(--text);display:inline-flex;align-items:center;justify-content:center;gap:4px;height:27px;padding:0 10px;font-size:12px;line-height:1;flex:0 1 auto;min-width:0}
+  .hud span.hot{color:var(--gold);border-color:var(--gold)}
+  .hud-pills{gap:5px;padding-inline:54px 6px}
+  .hud-pills span{flex:0 0 auto}
+  .hud-pills span:last-child{flex:0 1 auto}
+  .hud-row{gap:5px}
+  .hud-corner,.hud .icon-btn{background:var(--panel);border-color:var(--line);color:var(--text)}
+  [data-theme="light"] #splash{background:var(--bg2)}
+  [data-theme="light"] #splash .splash-title{color:var(--text);text-shadow:none}
+  [data-theme="light"] #splash .splash-brand{color:var(--soft)}
+  @media (max-width:640px) and (orientation:portrait){
+    .game-wrap{padding:0!important}
+    #stage{border:0!important;border-radius:0!important;margin-top:0!important}
+  }
+  @media (max-width:430px){
+    .hud span{font-size:11px;padding:0 7px;height:25px}
+    .hud-pills{padding-inline:50px 4px;gap:4px}
+  }
+</style>
 </head>
 <body>
 <div class="game-wrap">
@@ -171,7 +196,6 @@
         <a class="icon-btn" id="backBtn" href="../../../" aria-label="Back to all games">←</a>
         <span id="hudStage">Stage 1</span>
         <span id="hudApples">🍎 0</span>
-        <button class="icon-btn" id="langBtn" aria-label="Language">EN</button>
         <button class="icon-btn" id="soundBtn" aria-label="Sound">🔊</button>
         <button class="icon-btn" id="fullBtn" aria-label="Full screen">⛶</button>
       </div>
@@ -1145,7 +1169,7 @@ function setLang(l) {
     a.href = "../../../" + (l === "en" ? "" : l + "/") + a.dataset.page + ".html";
   });
   $("backBtn").href = "../../../" + (l === "en" ? "" : l + "/");
-  $("langBtn").textContent = l === "ar" ? "ع" : l.toUpperCase();
+  ($("langBtn")||{}).textContent = l === "ar" ? "ع" : l.toUpperCase();
   $("soundBtn").textContent = soundOn ? "🔊" : "🔇";
   updateHUD(); refreshStartStats();
 }
@@ -1204,7 +1228,7 @@ $("pauseRetryBtn").onclick = () => {
 };
 $("pauseStagesBtn").onclick = () => { sfx("click"); paused = false; buildStages(); showOverlay("stagesOverlay"); };
 $("pauseMenuBtn").onclick = () => { sfx("click"); playing = false; paused = false; refreshStartStats(); showOverlay("startOverlay"); };
-$("langBtn").onclick = () => {
+($("langBtn")||{}).onclick = () => {
   const nxt = LANG_CYCLE[(LANG_CYCLE.indexOf(lang) + 1) % LANG_CYCLE.length];
   setLang(nxt);
   sfx("click");
