@@ -381,31 +381,31 @@ ARTICLES_UI = {
    art_index_title="Gaming Articles — News, Guides & Industry | GoPlayNova",
    art_index_desc="Daily gaming articles on GoPlayNova: free online games, new Android games, trending titles, PlayStation, Xbox, PC gaming, esports competitions, the gaming market and development tools.",
    art_intro="Everything gaming, A to Z — published daily: free online games and new Android releases, trending titles, PlayStation, Xbox and PC gaming, global esports competitions, game companies, market budgets, profits and revenues, HTML5 technology and development tools.",
-   art_more_h="More articles", art_play_h="Play free now"),
+   art_more_h="More articles", art_play_h="Play free now", art_cta="Discover all free online games"),
  "ar": dict(articles="المقالات", discover_more="اكتشف المزيد", views="مشاهدة",
    read_article="اقرأ المقال", published="نُشر في",
    art_index_title="مقالات الألعاب — أخبار وأدلة وصناعة الجيمينج | GoPlayNova",
    art_index_desc="مقالات ألعاب يومية في GoPlayNova: ألعاب مجانية على الإنترنت وألعاب أندرويد جديدة وألعاب رائجة وبلايستيشن وإكس بوكس وألعاب الحاسوب ومنافسات الرياضات الإلكترونية وسوق الألعاب وأدوات التطوير.",
    art_intro="كل ما يتعلق بعالم الألعاب من الألف إلى الياء — يُنشر يوميًا: ألعاب مجانية على الإنترنت وإصدارات أندرويد جديدة وألعاب رائجة وبلايستيشن وإكس بوكس وألعاب الحاسوب والمنافسات العالمية للرياضات الإلكترونية وشركات الألعاب وميزانيات السوق وأرباحه ومداخيله وتقنية HTML5 وأدوات التطوير.",
-   art_more_h="مقالات أخرى", art_play_h="العب مجانًا الآن"),
+   art_more_h="مقالات أخرى", art_play_h="العب مجانًا الآن", art_cta="اكتشف جميع الألعاب المجانية على الإنترنت"),
  "fr": dict(articles="Articles", discover_more="Découvrir plus", views="vues",
    read_article="Lire l'article", published="Publié le",
    art_index_title="Articles jeux vidéo — actus, guides et industrie | GoPlayNova",
    art_index_desc="Articles jeux vidéo quotidiens sur GoPlayNova : jeux gratuits en ligne, nouveaux jeux Android, titres tendance, PlayStation, Xbox, jeux PC, compétitions esport, marché du jeu et outils de développement.",
    art_intro="Tout l'univers du jeu vidéo, de A à Z — publié chaque jour : jeux gratuits en ligne et nouveautés Android, titres tendance, PlayStation, Xbox et jeux PC, compétitions esport mondiales, entreprises du jeu, budgets, profits et revenus du marché, technologie HTML5 et outils de développement.",
-   art_more_h="Plus d'articles", art_play_h="Jouez gratuitement"),
+   art_more_h="Plus d'articles", art_play_h="Jouez gratuitement", art_cta="Découvrez tous les jeux gratuits en ligne"),
  "es": dict(articles="Artículos", discover_more="Descubrir más", views="visitas",
    read_article="Leer artículo", published="Publicado el",
    art_index_title="Artículos de videojuegos — noticias, guías e industria | GoPlayNova",
    art_index_desc="Artículos diarios de videojuegos en GoPlayNova: juegos gratis online, nuevos juegos Android, títulos en tendencia, PlayStation, Xbox, juegos de PC, competiciones de esports, el mercado del videojuego y herramientas de desarrollo.",
    art_intro="Todo sobre videojuegos, de la A a la Z — publicado a diario: juegos gratis online y novedades de Android, títulos en tendencia, PlayStation, Xbox y juegos de PC, competiciones mundiales de esports, empresas de videojuegos, presupuestos, beneficios e ingresos del mercado, tecnología HTML5 y herramientas de desarrollo.",
-   art_more_h="Más artículos", art_play_h="Juega gratis ahora"),
+   art_more_h="Más artículos", art_play_h="Juega gratis ahora", art_cta="Descubre todos los juegos gratis online"),
  "pt": dict(articles="Artigos", discover_more="Descobrir mais", views="visualizações",
    read_article="Ler artigo", published="Publicado em",
    art_index_title="Artigos de games — notícias, guias e indústria | GoPlayNova",
    art_index_desc="Artigos diários de games no GoPlayNova: jogos grátis online, novos jogos Android, títulos em alta, PlayStation, Xbox, jogos de PC, competições de esports, o mercado de games e ferramentas de desenvolvimento.",
    art_intro="Tudo sobre games, de A a Z — publicado diariamente: jogos grátis online e novidades de Android, títulos em alta, PlayStation, Xbox e jogos de PC, competições mundiais de esports, empresas de games, orçamentos, lucros e receitas do mercado, tecnologia HTML5 e ferramentas de desenvolvimento.",
-   art_more_h="Mais artigos", art_play_h="Jogue grátis agora"),
+   art_more_h="Mais artigos", art_play_h="Jogue grátis agora", art_cta="Descubra todos os jogos grátis online"),
 }
 for _l in LANGS:
     UI[_l].update(ARTICLES_UI[_l])
@@ -838,7 +838,7 @@ def build_category(lang, cat):
 <link rel="icon" href="{rel(from_dir, 'assets/images/ui/favicon.png')}">
 <link rel="apple-touch-icon" href="{rel(from_dir, 'assets/images/ui/apple-touch-icon.png')}">
 <script>(function(){{try{{if(localStorage.getItem('gpn-theme')==='light')document.documentElement.setAttribute('data-theme','light');}}catch(e){{}}}})();</script>
-<link rel="stylesheet" href="{rel(from_dir, 'assets/css/style.css')}?v=10">
+<link rel="stylesheet" href="{rel(from_dir, 'assets/css/style.css')}?v=11">
 <script type="application/ld+json">{ld}</script>
 <link rel="manifest" href="{rel(from_dir, 'manifest.json')}">
 <meta name="theme-color" content="#0b1026">
@@ -926,7 +926,7 @@ def refresh_hreflang(s, equiv):
         if 'hreflang="x-default"' not in s else s
 
 def version_css(s):
-    return re.sub(r'(assets/css/style.css)(\?v=\d+)?"', r'\1?v=10"', s)
+    return re.sub(r'(assets/css/style.css)(\?v=\d+)?"', r'\1?v=11"', s)
 
 
 def patch_game_page(lang, slug):
@@ -997,7 +997,7 @@ def article_head(lang, from_dir, equiv, title, desc, og_img, ld, og_type="websit
 <link rel="icon" href="{rel(from_dir, 'assets/images/ui/favicon.png')}">
 <link rel="apple-touch-icon" href="{rel(from_dir, 'assets/images/ui/apple-touch-icon.png')}">
 <script>(function(){{try{{if(localStorage.getItem('gpn-theme')==='light')document.documentElement.setAttribute('data-theme','light');}}catch(e){{}}}})();</script>
-<link rel="stylesheet" href="{rel(from_dir, 'assets/css/style.css')}?v=10">
+<link rel="stylesheet" href="{rel(from_dir, 'assets/css/style.css')}?v=11">
 <script type="application/ld+json">{ld}</script>
 <link rel="manifest" href="{rel(from_dir, 'manifest.json')}">
 <meta name="theme-color" content="#0b1026">
@@ -1051,6 +1051,16 @@ def render_article_body(art, lang, from_dir):
         out.append("<h2>%s</h2>" % t if kind == "h2" else "<p>%s</p>" % t)
     return "\n".join(out)
 
+
+def article_cta(lang, from_dir):
+    """Prominent portal CTA on article pages (owner order 2026-12-11):
+    Google arrivals via an article must discover this is a games portal."""
+    href = rel(from_dir, home_dir(lang)) + "#all-games"
+    return ('<div class="art-cta"><a class="all-games-btn" href="%s">%s'
+            '<span>%s</span><span class="all-games-count">%d</span></a></div>'
+            % (href, section_icon_img('all_games', 'all-games-ico'),
+               esc(UI[lang]['art_cta']), len(GAMES)))
+
 def build_article(lang, art):
     ui = UI[lang]
     t = art["i18n"][lang]
@@ -1081,9 +1091,11 @@ def build_article(lang, art):
       <div class="art-meta"><span>{esc(ui['published'])} <time datetime="{art['date']}">{art['date']}</time></span>{views_html(art['slug'], lang)}</div>
       <p class="art-lead">{esc(t['excerpt'])}</p>
     </div>
+    {article_cta(lang, from_dir)}
     <div class="art-content">
 {render_article_body(art, lang, from_dir)}
     </div>
+    {article_cta(lang, from_dir)}
   </article>
   <section class="section">
     {section_head(ui['art_play_h'])}
