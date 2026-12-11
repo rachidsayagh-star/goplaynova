@@ -72,8 +72,8 @@
 #chBar{display:none;gap:8px;padding:7px 10px;background:rgba(24,12,48,.96);box-sizing:border-box}
 #chBar button{flex:1}
 #msg{flex:0 0 auto;min-height:36px;display:flex;align-items:center;justify-content:center;text-align:center;background:rgba(24,12,48,.96);color:#ffe9a8;font-size:13px;font-weight:700;padding:4px 12px;box-sizing:border-box}
-#bottomBar{flex:0 0 auto;display:flex;gap:6px;padding:8px 8px;background:rgba(24,12,48,.98);border-top:1px solid #4c2a85;box-sizing:border-box;padding-bottom:calc(8px + env(safe-area-inset-bottom))}
-.tool-btn{position:relative;flex:1;display:flex;flex-direction:column;align-items:center;gap:2px;background:#2c1854;border:1px solid #5b3a9e;border-radius:13px;color:#fff;font-size:11px;font-weight:800;padding:6px 1px;cursor:pointer;min-width:0}
+#bottomBar{flex:0 0 auto;display:flex;flex-wrap:wrap;gap:6px;padding:8px 8px;background:rgba(24,12,48,.98);border-top:1px solid #4c2a85;box-sizing:border-box;padding-bottom:calc(8px + env(safe-area-inset-bottom))}
+.tool-btn{position:relative;flex:1 1 21%;display:flex;flex-direction:column;align-items:center;gap:2px;background:#2c1854;border:1px solid #5b3a9e;border-radius:13px;color:#fff;font-size:11px;font-weight:800;padding:6px 1px;cursor:pointer;min-width:0}
 .tool-btn img{width:24px;height:24px;object-fit:contain}
 .tool-btn:active{transform:scale(.95)}
 .badge{position:absolute;top:-6px;inset-inline-end:-4px;background:#ef4444;color:#fff;border-radius:99px;min-width:20px;height:20px;display:none;align-items:center;justify-content:center;font-size:12px;font-weight:900;padding:0 5px}
@@ -129,6 +129,7 @@
     <span class="cap"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/beat-maker-studio/icon-coin.png" alt=""> <span id="hudCoins">0</span></span>
     <span class="cap"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/beat-maker-studio/icon-star.png" alt=""> <span id="hudStars">0</span></span>
     <span style="flex:1"></span>
+    <button class="icon-btn" id="fsBtn" aria-label="Fullscreen">⛶</button>
     <button class="icon-btn" id="menuBtn" aria-label="Menu">☰</button>
     <button class="icon-btn" id="soundBtn" aria-label="Sound">🔊</button>
    </div>
@@ -418,6 +419,7 @@ $("clearBtn").onclick=()=>{grid=ROWS.map(()=>Array(16).fill(0));refreshGrid();ui
 $("randomBtn").onclick=()=>{const r=Math.random;grid=ROWS.map((_,y)=>Array.from({length:16},(_,x)=>{
  let p=y===0?0.32:y===1?0.22:0.14;if(x%4===0&&y<2)p+=0.4;return r()<p?1:0;}));
  refreshGrid();ui("click");if(!playing)startPlay(false);};
+$("fsBtn").onclick=()=>{try{if(document.fullscreenElement)document.exitFullscreen();else document.documentElement.requestFullscreen().catch(()=>{});}catch(e){}};
 $("menuBtn").onclick=openMenu;$("kitsBtn").onclick=openKits;$("chBtn").onclick=openChallenges;
 $("shareBtn").onclick=openShare;$("giftsBtn").onclick=openGifts;$("achvBtn").onclick=openAchv;
 $("listenBtn").onclick=()=>{if(playing&&listening)stopPlay();else startPlay(true);};

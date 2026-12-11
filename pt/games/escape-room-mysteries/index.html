@@ -37,8 +37,8 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "VideoGame", "name": "Escape Room Mysteries", "url": "https://rachidsayagh-star.github.io/goplaynova/pt/games/escape-room-mysteries/", "inLanguage": "pt", "description": "Jogue Escape Room Mysteries grátis online: salas de fuga point-and-click — biblioteca assombrada, cabine do pirata, laboratório do cientista louco, túmulo do faraó, estação espacial e escritório do detetive. Pistas, itens e códigos! Sem download.", "genre": "Escape Room Puzzle", "gamePlatform": "Web browser", "applicationCategory": "Game", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}</script>
 <style>
 .game-wrap{max-width:1060px;margin:0 auto;padding:10px 16px 16px;display:flex;flex-direction:column;min-height:100dvh;box-sizing:border-box}
-#stage{position:relative;display:flex;flex-direction:column;border-radius:14px;overflow:hidden;background:#1b1035;border:1px solid #4c2a85;width:min(97vw,470px,calc((100dvh - 215px)*0.625));min-width:min(97vw,270px);margin:0 auto;max-height:100dvh}
-:fullscreen #stage{width:min(100vw,calc((100dvh - 200px)*0.625));max-height:100dvh;border-radius:0}
+#stage{position:relative;display:flex;flex-direction:column;border-radius:14px;overflow:hidden;background:#1b1035;border:1px solid #4c2a85;width:min(calc(100vw - 8px),470px,calc((100dvh - 215px)*0.625));min-width:min(97vw,270px);margin:0 auto;max-height:100dvh}
+:fullscreen #stage{width:min(100vw,calc((100dvh - 190px)*0.625));max-height:100dvh;border-radius:0}
 .hud{flex:0 0 auto;background:rgba(24,12,48,.98);padding:6px 8px;z-index:4;box-sizing:border-box;padding-top:calc(6px + env(safe-area-inset-top))}
 .hud-row{display:flex;gap:6px;flex-wrap:wrap;align-items:center}
 .hud .cap{background:#2c1854;border:1px solid #5b3a9e;border-radius:999px;padding:3px 10px;font-size:12.5px;font-weight:700;white-space:nowrap;color:#fff;display:inline-flex;align-items:center;gap:4px}
@@ -116,6 +116,7 @@
 .pad{display:grid;grid-template-columns:repeat(3,74px);gap:9px;direction:ltr}
 .pad-key{background:#2c1854;border:1px solid #5b3a9e;border-radius:14px;color:#fff;font-size:23px;font-weight:900;padding:13px 0;cursor:pointer}
 .pad-key:active{transform:scale(.94);background:#4c2a85}
+@media(max-width:560px){.game-wrap{padding:6px 4px 10px}}
 </style>
 </head>
 <body>
