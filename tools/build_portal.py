@@ -25,6 +25,13 @@ LOCAL_MEDIA_GAMES = {"subway-sprint"}
 # New Nova thumbnail lives on R2 (cache-busted name); game files untouched.
 THUMB_OVERRIDE = {"subway-sprint": "assets/images/subway-sprint/thumb-v2.webp"}
 LANGS = ["en", "ar", "fr"]
+# Language option labels written IN the current page language (owner order
+# 2026-12-11): Arabic pages show الإنجليزية/العربية/الفرنسية, etc.
+LANG_NAMES = {
+    "en": {"en": "English", "ar": "Arabic", "fr": "French"},
+    "ar": {"en": "الإنجليزية", "ar": "العربية", "fr": "الفرنسية"},
+    "fr": {"en": "Anglais", "ar": "Arabe", "fr": "Français"},
+}
 ROW_CAP = 10  # max game cards per homepage row, then the PLUS/More tile
 # Social accounts (owner, 2026-12-11): fill a URL here and re-run the
 # generator — that icon activates in the footer card on all portal pages
@@ -324,10 +331,10 @@ def chrome(lang, from_dir, equiv):
     """Header + drawer + search. equiv: {lang: root-relative path of this page}."""
     ui = UI[lang]
     home = rel(from_dir, home_dir(lang))
-    lang_names = {"en": "English", "ar": "العربية", "fr": "Français"}
+    lang_names = LANG_NAMES[lang]
     lang_pop = "".join(
-        '<a href="%s" hreflang="%s" lang="%s"%s><span>%s</span>%s</a>'
-        % (rel(from_dir, equiv[l]), l, l,
+        '<a href="%s" hreflang="%s"%s><span>%s</span>%s</a>'
+        % (rel(from_dir, equiv[l]), l,
            ' aria-current="true"' if l == lang else "", lang_names[l],
            '<span class="tick" aria-hidden="true">✓</span>' if l == lang else "")
         for l in LANGS)
@@ -338,9 +345,9 @@ def chrome(lang, from_dir, equiv):
         for c in CAT_ORDER)
     legal = "".join('<a class="drawer-link plain" href="%s">%s</a>'
                     % (rel(from_dir, legal_path(lang, p)), esc(ui[p])) for p in LEGAL_PAGES)
-    langs = "".join('<a class="drawer-link plain%s" href="%s">%s</a>'
-                    % (" active" if l == lang else "", rel(from_dir, equiv[l]),
-                       {"en": "English", "ar": "العربية", "fr": "Français"}[l]) for l in LANGS)
+    langs = "".join('<a class="drawer-link plain%s" href="%s" hreflang="%s">%s</a>'
+                    % (" active" if l == lang else "", rel(from_dir, equiv[l]), l,
+                       LANG_NAMES[lang][l]) for l in LANGS)
     return f"""<header class="site-header">
   <div class="header-in">
     <button class="icon-btn" id="menuBtn" type="button" aria-label="{esc(ui['menu'])}" aria-expanded="false" aria-controls="drawer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z" fill="currentColor"/></svg></button>
@@ -411,8 +418,8 @@ def footer(lang, from_dir, social=True):
                    for c in CAT_ORDER)
     legal = "".join('<li><a href="%s">%s</a></li>' % (rel(from_dir, legal_path(lang, p)), esc(ui[p]))
                     for p in LEGAL_PAGES)
-    langs = "".join('<li><a href="%s">%s</a></li>' % (rel(from_dir, home_dir(l)),
-                    {"en": "English", "ar": "العربية", "fr": "Français"}[l]) for l in LANGS)
+    langs = "".join('<li><a href="%s" hreflang="%s">%s</a></li>' % (rel(from_dir, home_dir(l)), l,
+                    LANG_NAMES[lang][l]) for l in LANGS)
     return f"""<footer class="site-footer">
   <div class="footer-in">
     <div>
@@ -431,7 +438,7 @@ def footer(lang, from_dir, social=True):
 
 def scripts(from_dir):
     return ('<script src="%s"></script>\n<script src="%s"></script>'
-            % (rel(from_dir, "assets/js/site.js"), rel(from_dir, "assets/js/portal.js") + "?v=2"))
+            % (rel(from_dir, "assets/js/site.js"), rel(from_dir, "assets/js/portal.js") + "?v=3"))
 
 def read(path):
     with open(os.path.join(ROOT, path), encoding="utf-8") as f:
@@ -466,6 +473,14 @@ def more_tile(lang, href):
     return ('<a class="plus-tile" href="%s"><span class="plus-ico">＋</span><span>%s</span></a>'
             % (href, esc(UI[lang]["plus"])))
 
+def section_head(title, extra=""):
+    """Centered section title flanked by decorative ornaments (owner order
+    2026-12-11). Extra (free badge / game count) sits centered under it."""
+    return ('<div class="section-head"><div class="title-row">'
+            '<span class="orn" aria-hidden="true"></span><h2>%s</h2>'
+            '<span class="orn" aria-hidden="true"></span></div>%s</div>'
+            % (esc(title), extra))
+
 def build_home(lang):
     ui = UI[lang]
     from_dir = home_dir(lang)
@@ -493,7 +508,8 @@ def build_home(lang):
         plus = more_tile(lang, rel(from_dir, cat_dir(lang, c)))
         blocks.append(f"""<section class="cat-block" style="--tint:{CATS[c][0]}">
       <div class="cat-banner">{icon(CATS[c][1], CATS[c][0])}
-        <div class="cat-banner-text"><h2>{esc(CATS[c][2][lang])}</h2><span class="game-count">{count_label(lang, len(games))}</span></div>
+        <div class="title-row"><span class="orn" aria-hidden="true"></span><h2>{esc(CATS[c][2][lang])}</h2><span class="orn" aria-hidden="true"></span></div>
+        <span class="game-count">{count_label(lang, len(games))}</span>
         <div class="collage" aria-hidden="true">{collage}</div>
       </div>
       {scroll_row(row + plus, lang)}
@@ -510,7 +526,7 @@ def build_home(lang):
 <main class="wrap">
   {hero}
   <section class="section selection">
-    <div class="section-head"><h2>{esc(ui['selection'])}</h2><span class="free-badge">{esc(ui['free_badge'])}</span></div>
+    {section_head(ui['selection'], '<span class="free-badge">' + esc(ui['free_badge']) + '</span>')}
     {scroll_row(sel, lang)}
   </section>
   {''.join(blocks)}
@@ -519,15 +535,15 @@ def build_home(lang):
     <a class="promo-tile promo-pop" href="#most-played"><span class="promo-ico">★</span>{esc(ui['most_played'])}</a>
   </div>
   <section class="section" id="new-games">
-    <div class="section-head"><h2>{esc(ui['new_games'])}</h2></div>
+    {section_head(ui['new_games'])}
     {scroll_row(new_row, lang)}
   </section>
   <section class="section" id="most-played">
-    <div class="section-head"><h2>{esc(ui['most_played'])}</h2></div>
+    {section_head(ui['most_played'])}
     {scroll_row(pop_row, lang)}
   </section>
   <section class="section" id="all-games">
-    <div class="section-head"><h2>{esc(ui['all_games'])}</h2><span class="game-count">{count_label(lang, len(GAMES))}</span></div>
+    {section_head(ui['all_games'], '<span class="game-count">' + count_label(lang, len(GAMES)) + '</span>')}
     <div class="grid">{all_grid}</div>
   </section>
   <section class="seo-card">
@@ -587,7 +603,7 @@ def build_category(lang, cat):
 <link rel="icon" href="{rel(from_dir, 'assets/images/ui/favicon.png')}">
 <link rel="apple-touch-icon" href="{rel(from_dir, 'assets/images/ui/apple-touch-icon.png')}">
 <script>(function(){{try{{if(localStorage.getItem('gpn-theme')==='light')document.documentElement.setAttribute('data-theme','light');}}catch(e){{}}}})();</script>
-<link rel="stylesheet" href="{rel(from_dir, 'assets/css/style.css')}?v=4">
+<link rel="stylesheet" href="{rel(from_dir, 'assets/css/style.css')}?v=5">
 <script type="application/ld+json">{ld}</script>
 <link rel="manifest" href="{rel(from_dir, 'manifest.json')}">
 <meta name="theme-color" content="#0b1026">
@@ -612,8 +628,9 @@ def build_category(lang, cat):
 <main class="wrap">
   <section class="cat-hero" style="--tint:{tint}">
     {icon(path, tint)}
-    <div class="cat-hero-text"><h1>{esc(names[lang])}</h1>
-      <p>{esc(descs[lang])}</p><span class="game-count">{count_label(lang, len(games))}</span></div>
+    <div class="title-row"><span class="orn" aria-hidden="true"></span><h1>{esc(names[lang])}</h1><span class="orn" aria-hidden="true"></span></div>
+    <p class="cat-hero-desc">{esc(descs[lang])}</p>
+    <span class="game-count">{count_label(lang, len(games))}</span>
     <div class="collage" aria-hidden="true">{collage}</div>
   </section>
   <div class="chips chips-scroll" id="tagChips">{chips}</div>
@@ -664,7 +681,7 @@ def below_stage(lang, slug, from_dir):
     <!--/gpn-below-->"""
 
 def version_css(s):
-    return re.sub(r'(assets/css/style\.css)(\?v=\d+)?"', r'\1?v=4"', s)
+    return re.sub(r'(assets/css/style\.css)(\?v=\d+)?"', r'\1?v=5"', s)
 
 
 def patch_game_page(lang, slug):
@@ -685,11 +702,11 @@ def patch_game_page(lang, slug):
     # footer
     s = re.sub(r'<footer class="site-footer">.*?</footer>',
                lambda _: footer(lang, from_dir, social=False), s, count=1, flags=re.S)
-    s = re.sub(r'(assets/js/portal\.js)(\?v=\d+)?"', r'\1?v=2"', s)
+    s = re.sub(r'(assets/js/portal\.js)(\?v=\d+)?"', r'\1?v=3"', s)
     # portal.js include (tabs) — once
     if "portal.js" not in s:
         s = s.replace("</body>", '<script src="%s"></script>\n</body>'
-                      % (rel(from_dir, "assets/js/portal.js") + "?v=2"), 1)
+                      % (rel(from_dir, "assets/js/portal.js") + "?v=3"), 1)
     write(path, s)
 
 def patch_legal(lang, page):
@@ -703,10 +720,10 @@ def patch_legal(lang, page):
                lambda _: chrome(lang, from_dir, equiv) + "\n", s, count=1, flags=re.S)
     s = re.sub(r'<footer class="site-footer">.*?</footer>', lambda _: footer(lang, from_dir),
                s, count=1, flags=re.S)
-    s = re.sub(r'(assets/js/portal\.js)(\?v=\d+)?"', r'\1?v=2"', s)
+    s = re.sub(r'(assets/js/portal\.js)(\?v=\d+)?"', r'\1?v=3"', s)
     if "portal.js" not in s:
         s = s.replace("</body>", '<script src="%s"></script>\n</body>'
-                      % (rel(from_dir, "assets/js/portal.js") + "?v=2"), 1)
+                      % (rel(from_dir, "assets/js/portal.js") + "?v=3"), 1)
     write(path, s)
 
 def build_sitemap():
