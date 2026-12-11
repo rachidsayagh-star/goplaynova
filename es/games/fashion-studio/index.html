@@ -1,0 +1,559 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+<title>Fashion Studio — Juego de Vestir Gratis para Niñas Online | GoPlayNova</title>
+<meta name="description" content="Juega a Fashion Studio gratis online: viste a la modelo con 42 prendas, peinados, maquillaje y accesorios, sigue 12 temas de moda y brilla en la pasarela. ¡Sin descargar!">
+<meta name="keywords" content="juego de vestir, juego de moda, juegos para niñas, vestir gratis online, juego de maquillaje, fashion studio, pasarela, vestido de princesa">
+<meta name="robots" content="index, follow">
+<link rel="alternate" hreflang="en" href="https://rachidsayagh-star.github.io/goplaynova/games/fashion-studio/">
+<link rel="alternate" hreflang="ar" href="https://rachidsayagh-star.github.io/goplaynova/ar/games/fashion-studio/">
+<link rel="alternate" hreflang="fr" href="https://rachidsayagh-star.github.io/goplaynova/fr/games/fashion-studio/">
+<link rel="alternate" hreflang="es" href="https://rachidsayagh-star.github.io/goplaynova/es/games/fashion-studio/">
+<link rel="alternate" hreflang="pt" href="https://rachidsayagh-star.github.io/goplaynova/pt/games/fashion-studio/">
+<link rel="alternate" hreflang="x-default" href="https://rachidsayagh-star.github.io/goplaynova/games/fashion-studio/">
+<link rel="canonical" href="https://rachidsayagh-star.github.io/goplaynova/es/games/fashion-studio/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="GoPlayNova">
+<meta property="og:title" content="Fashion Studio — Juego de Vestir Gratis para Niñas Online | GoPlayNova">
+<meta property="og:description" content="Juega a Fashion Studio gratis online: viste a la modelo con 42 prendas, peinados, maquillaje y accesorios, sigue 12 temas de moda y brilla en la pasarela. ¡Sin descargar!">
+<meta property="og:url" content="https://rachidsayagh-star.github.io/goplaynova/es/games/fashion-studio/">
+<meta property="og:image" content="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/fashion-studio/thumbnail.webp">
+<meta property="og:locale" content="es_ES">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Fashion Studio — Juego de Vestir Gratis para Niñas Online | GoPlayNova">
+<meta name="twitter:description" content="Juega a Fashion Studio gratis online: viste a la modelo con 42 prendas, peinados, maquillaje y accesorios, sigue 12 temas de moda y brilla en la pasarela. ¡Sin descargar!">
+<meta name="twitter:image" content="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/fashion-studio/thumbnail.webp">
+<meta name="theme-color" content="#0b1026">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="manifest" href="../../../manifest.json">
+<link rel="apple-touch-icon" href="../../../assets/images/ui/logo.png">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"VideoGame","name":"Fashion Studio","url":"https://rachidsayagh-star.github.io/goplaynova/es/games/fashion-studio/","image":"https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/fashion-studio/thumbnail.webp","description":"Juega a Fashion Studio gratis online: viste a la modelo con 42 prendas, peinados, maquillaje y accesorios, sigue 12 temas de moda y brilla en la pasarela. ¡Sin descargar!","genre":["Dress Up","Fashion","Girls"],"gamePlatform":["Web browser","Mobile","Desktop"],"applicationCategory":"Game","operatingSystem":"Any (HTML5)","inLanguage":["es"],"isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"GoPlayNova"}}
+</script>
+<link rel="icon" href="../../../assets/images/ui/favicon.png">
+<script>(function(){try{if(localStorage.getItem('gpn-theme')==='light'){document.documentElement.setAttribute('data-theme','light');var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute('content','#f3f5ff');}}catch(e){}})();</script>
+<link rel="stylesheet" href="../../../assets/css/style.css?v=10">
+<style>
+.game-wrap{max-width:1060px;margin:0 auto;padding:10px 16px 16px;display:flex;flex-direction:column;min-height:100dvh}
+#stage{position:relative;display:flex;flex-direction:column;border-radius:14px;overflow:hidden;background:#0b1026;border:1px solid #2a3565;width:min(97vw,470px,calc((100dvh - 90px)*0.558 + 24px));min-width:min(97vw,280px);margin:0 auto}
+.hud{flex:0 0 auto;display:flex;flex-direction:column;justify-content:center;gap:2px;background:rgba(10,14,38,.98);padding:6px 8px;z-index:4;box-sizing:border-box}
+.hud-row{display:flex;gap:6px;flex-wrap:wrap;align-items:center}
+.hud .cap{background:#18204a;border:1px solid #2a3565;border-radius:999px;padding:3px 10px;font-size:12.5px;font-weight:700;white-space:nowrap;color:#fff;display:inline-flex;align-items:center;gap:4px}
+.hud .cap img{width:16px;height:16px}
+.hud .icon-btn{display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;flex:0 0 34px;border-radius:50%;background:#18204a;border:1px solid #2a3565;color:#fff;font-size:16px;font-weight:800;cursor:pointer;text-decoration:none;padding:0}
+.hud .icon-btn:active{transform:scale(.93)}
+#hudNote{flex:0 0 15px;text-align:center;font-size:11.5px;font-weight:700;color:#ffd94d;line-height:15px;min-height:15px;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+.board{position:relative;flex:1;aspect-ratio:540/900;overflow:hidden;background:#2a1440}
+#bgImg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+#dollZone{position:absolute;inset:0 0 41% 0;display:flex;align-items:flex-end;justify-content:center;overflow:hidden}
+#doll{position:relative;height:99%;aspect-ratio:286/840}
+#doll img{position:absolute;left:50%;transform:translateX(-50%);pointer-events:none;user-select:none;-webkit-user-drag:none}
+#doll .base{top:0;height:100%}
+#wardrobe{position:absolute;inset:auto 0 0 0;height:41%;background:rgba(13,10,38,.94);border-top:2px solid #ec4899;display:flex;flex-direction:column;z-index:3}
+#tabs{display:flex;gap:5px;padding:7px 8px 5px;overflow-x:auto;scrollbar-width:none}
+#tabs::-webkit-scrollbar{display:none}
+.tab-btn{flex:0 0 auto;background:#241a52;border:1.5px solid #4c3a8f;color:#e8ecff;border-radius:999px;padding:6px 12px;font-weight:800;font-size:13px;cursor:pointer;white-space:nowrap}
+.tab-btn.on{background:linear-gradient(90deg,#ec4899,#8b5cf6);border-color:#fff;color:#fff}
+#items{flex:1;overflow-y:auto;display:grid;grid-template-columns:repeat(4,1fr);gap:8px;padding:6px 10px calc(10px + env(safe-area-inset-bottom));align-content:start}
+.item-card{position:relative;background:#1d1547;border:2px solid #3b2d78;border-radius:12px;padding:6px 4px 4px;cursor:pointer;color:#fff;text-align:center;font-size:10.5px;font-weight:700;line-height:1.25}
+.item-card img{width:100%;height:64px;object-fit:contain;pointer-events:none}
+.item-card.sel{border-color:#ffd94d;background:#2c1e63;box-shadow:0 0 12px rgba(255,217,77,.45)}
+.item-card .price{color:#ffd94d;display:flex;align-items:center;justify-content:center;gap:3px;font-size:11.5px}
+.item-card .price img{width:14px;height:14px}
+.item-card.locked img.main{filter:saturate(.55) brightness(.8)}
+#actionBar{display:flex;gap:8px;padding:0 10px 9px}
+#runwayBtn{flex:1;background:linear-gradient(90deg,#ec4899,#f59e0b);color:#fff;border:0;border-radius:12px;padding:12px;font-weight:900;font-size:16px;cursor:pointer;box-shadow:0 6px 16px rgba(236,72,153,.5)}
+#runwayBtn:active{transform:scale(.97)}
+#photoBtn{flex:0 0 54px;background:#241a52;border:1.5px solid #4c3a8f;border-radius:12px;cursor:pointer;display:flex;align-items:center;justify-content:center}
+#photoBtn img{width:30px;height:30px}
+#splash{position:absolute;inset:0;z-index:8;cursor:pointer;background:#0b1026}
+#splash .art{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;animation:zoom 2s ease}
+@keyframes zoom{from{transform:scale(1.12)}to{transform:scale(1)}}
+#splash .shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(5,8,25,.15),rgba(5,8,25,.75))}
+.splash-in{position:absolute;inset:auto 0 9% 0;text-align:center;color:#fff}
+.splash-in .brand{display:flex;align-items:center;justify-content:center;gap:7px;font-weight:800;font-size:15px}
+.splash-in .brand img{width:26px;height:26px}
+.splash-in h2{margin:6px 0 2px;font-size:34px;text-shadow:0 3px 14px rgba(0,0,0,.6)}
+.splash-in .tap{color:#ffd94d;font-weight:800;animation:pulse 1s infinite alternate}
+@keyframes pulse{from{opacity:.55}to{opacity:1}}
+.overlay{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:11px;background:rgba(7,10,28,.93);text-align:center;padding:18px;z-index:6;overflow:auto;color:#fff}
+.overlay.hidden{display:none}
+.overlay h2{margin:0;color:#ffd94d}
+.overlay p{margin:0;color:#cfd6ff;max-width:520px;line-height:1.6}
+.big-btn{background:linear-gradient(90deg,#ec4899,#8b5cf6);color:#fff;border:0;border-radius:12px;padding:13px 28px;font-weight:800;cursor:pointer;font-size:16px;box-shadow:0 6px 16px rgba(236,72,153,.45);min-width:min(78%,300px)}
+.big-btn:active{transform:scale(.96)}
+.ghost-btn{background:#18204a;color:#fff;border:1px solid #2a3565;border-radius:12px;padding:11px 16px;font-weight:700;cursor:pointer;font-size:14px}
+.btn-row{display:flex;gap:8px;flex-wrap:wrap;justify-content:center}
+.menu-art{width:min(88%,380px);border-radius:14px;box-shadow:0 10px 30px rgba(0,0,0,.5)}
+.theme-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:9px;width:min(96%,430px)}
+.theme-card{position:relative;border:2px solid #3b2d78;border-radius:12px;overflow:hidden;cursor:pointer;background:#1d1547;color:#fff;padding:0;font-weight:800;font-size:12px}
+.theme-card img{width:100%;height:74px;object-fit:cover;display:block}
+.theme-card span{display:block;padding:5px 3px;line-height:1.3}
+.theme-card .tstars{color:#ffd94d;letter-spacing:2px;font-size:12px;padding:0 0 5px}
+.cal-grid{display:grid;grid-template-columns:repeat(7,1fr);gap:6px;width:min(94%,380px)}
+.cal-cell{background:#101736;border:1px solid #2a3565;border-radius:10px;padding:7px 0;color:#cfd6ff;font-weight:700;font-size:13px}
+.cal-cell.done{background:#14532d;color:#bbf7d0}
+.cal-cell.today{outline:2px solid #ffd94d;color:#fff}
+.ach-list{display:flex;flex-direction:column;gap:8px;width:min(94%,400px);text-align:start}
+.ach{background:#101736;border:1px solid #2a3565;border-radius:12px;padding:9px 13px;color:#cfd6ff;font-weight:700}
+.ach.done{color:#fff;border-color:#ffd94d}
+#runway{position:absolute;inset:0;z-index:7;display:none;overflow:hidden;background:#160a2e}
+#runway.show{display:block}
+#runwayBg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+#runwayDoll{position:absolute;bottom:4%;left:50%;height:82%;aspect-ratio:286/840;transform:translateX(-50%)}
+#runwayDoll img{position:absolute;left:50%;transform:translateX(-50%);pointer-events:none}
+#runwayDoll .base{top:0;height:100%}
+#runway.walk #runwayDoll{animation:walk 2.6s ease both}
+@keyframes walk{0%{transform:translateX(-50%) scale(.55) translateY(-16%);opacity:.4}55%{transform:translateX(-50%) scale(1) translateY(0);opacity:1}70%{transform:translateX(-50%) scale(1.02) rotate(-1.2deg)}85%{transform:translateX(-50%) scale(1.02) rotate(1.2deg)}100%{transform:translateX(-50%) scale(1)}}
+.flash{position:absolute;width:90px;height:90px;pointer-events:none;animation:flashA .45s ease-out both;z-index:8}
+@keyframes flashA{0%{opacity:0;transform:scale(.4)}25%{opacity:1}100%{opacity:0;transform:scale(1.5)}}
+.confetti{position:absolute;top:-4%;pointer-events:none;z-index:8;animation:fall linear both}
+@keyframes fall{to{transform:translateY(112%) rotate(560deg);opacity:.15}}
+#resultOv{background:rgba(7,10,28,.82);justify-content:flex-end;padding-bottom:26px}
+.stars-big{font-size:52px;letter-spacing:8px;color:#3a4470}
+.stars-big .lit{color:#ffd94d;text-shadow:0 0 22px rgba(255,217,77,.8);display:inline-block;animation:pop .5s both}
+@keyframes pop{from{transform:scale(.2)}to{transform:scale(1.15)}}
+#scoreLine{font-size:19px;font-weight:900;color:#fff}
+#judgeLine{font-style:italic}
+.reward-line{display:flex;align-items:center;gap:6px;font-weight:900;color:#ffd94d;font-size:17px}
+.reward-line img{width:24px;height:24px}
+.game-info{max-width:1060px;margin:14px auto 0;width:100%}
+@media (max-width:420px){.splash-in h2{font-size:28px}.item-card img{height:56px}}
+</style>
+</head>
+<body>
+<div class="game-wrap">
+  <div id="stage">
+    <div class="hud">
+      <div class="hud-row">
+        <a class="icon-btn" id="backBtn" href="../../" aria-label="Back">←</a>
+        <span class="cap" id="hudTheme"></span>
+        <span class="cap"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/fashion-studio/coin.png" alt=""><span id="hudCoins">0</span></span>
+        <span class="cap"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/fashion-studio/star.png" alt=""><span id="hudStars">0</span></span>
+        <button class="icon-btn" id="menuBtn" aria-label="Menu">☰</button>
+        <button class="icon-btn" id="soundBtn" aria-label="Sound">🔊</button>
+        <button class="icon-btn" id="fullBtn" aria-label="Full screen">⛶</button>
+      </div>
+      <div id="hudNote" aria-live="polite"></div>
+    </div>
+    <div class="board" id="board">
+      <img id="bgImg" alt="">
+      <div id="dollZone"><div id="doll"></div></div>
+      <div id="wardrobe">
+        <div id="tabs" role="tablist"></div>
+        <div id="items"></div>
+        <div id="actionBar">
+          <button id="runwayBtn"></button>
+          <button id="photoBtn" aria-label="Photo"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/fashion-studio/camera.png" alt=""></button>
+        </div>
+      </div>
+      <div id="runway"><img id="runwayBg" alt=""><div id="runwayDoll"></div></div>
+      <div class="overlay hidden" id="menuOv">
+        <img class="menu-art" src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/fashion-studio/thumbnail.webp" alt="Fashion Studio">
+        <h2>Fashion Studio</h2>
+        <p id="menuSub"></p>
+        <button class="big-btn" id="themesBtn"></button>
+        <button class="big-btn" id="freeBtn"></button>
+        <button class="big-btn" id="dailyBtn"></button>
+        <div class="btn-row">
+          <button class="ghost-btn" id="giftBtn"></button>
+          <button class="ghost-btn" id="achBtn"></button>
+          <button class="ghost-btn" id="howBtn"></button>
+        </div>
+        <p id="collectionLine"></p>
+      </div>
+      <div class="overlay hidden" id="themesOv">
+        <h2 id="themesTitle"></h2>
+        <div class="theme-grid" id="themeGrid"></div>
+        <button class="ghost-btn" data-close id="themesBack"></button>
+      </div>
+      <div class="overlay hidden" id="giftOv">
+        <h2 id="giftTitle"></h2>
+        <p id="giftSub"></p>
+        <button class="big-btn" id="claimBtn"></button>
+        <div class="cal-grid" id="calGrid"></div>
+        <button class="ghost-btn" data-close id="giftBack"></button>
+      </div>
+      <div class="overlay hidden" id="achOv">
+        <h2 id="achTitle"></h2>
+        <div class="ach-list" id="achList"></div>
+        <button class="ghost-btn" data-close id="achBack"></button>
+      </div>
+      <div class="overlay hidden" id="howOv">
+        <h2 id="howTitle"></h2>
+        <p id="howText"></p>
+        <button class="ghost-btn" data-close id="howBack"></button>
+      </div>
+      <div class="overlay hidden" id="resultOv">
+        <div class="stars-big" id="resultStars"></div>
+        <div id="scoreLine"></div>
+        <p id="judgeLine"></p>
+        <div class="reward-line" id="rewardLine"></div>
+        <div class="btn-row">
+          <button class="big-btn" id="againBtn" style="min-width:0"></button>
+          <button class="ghost-btn" id="resultMenuBtn"></button>
+        </div>
+      </div>
+      <div id="splash">
+        <img class="art" src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/fashion-studio/thumbnail.webp" alt="">
+        <div class="shade"></div>
+        <div class="splash-in">
+          <div class="brand"><img src="../../../assets/images/ui/logo.png" alt="">GoPlayNova</div>
+          <h2>Fashion Studio</h2>
+          <div class="tap" id="splashTap"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <section class="game-info">
+    <h1>Fashion Studio — Juego de Vestir y Pasarela</h1>
+    <p>Fashion Studio es un juego de vestir gratuito para niñas que puedes jugar al instante en tu navegador. Crea el look de la modelo con 42 prendas: peinados, maquillaje, blusas, faldas, vaqueros, vestidos, zapatos y accesorios. Después camina por la pasarela y deja que los jueces puntúen tu look.</p>
+    <h2>Cómo jugar a Fashion Studio</h2>
+    <p>Elige uno de los 12 temas de desafío de moda, como Alfombra Roja, Fiesta en la Playa, Gala de Invierno, Noche Disco o Baile de Princesa. Viste a la modelo con prendas que combinen con el tema y pulsa <strong>Desfile</strong>: flashes de cámaras, aplausos y una puntuación con estrellas y monedas. Gana monedas para desbloquear todas las prendas, completa el Look del Día, abre cofres de estrellas y colecciona logros. En el modo Estilo Libre no hay reglas: crea el look que más te guste y guarda una foto.</p>
+    <p>Fashion Studio es 100 % gratuito, sin descargar y sin registrarse, y tu armario y tu progreso se guardan en tu navegador. Funciona de maravilla en móviles, tabletas y ordenador.</p>
+    <!--gpn-below-->
+    <div class="details-card"><h2>Detalles del juego</h2><h3>¿Qué es Fashion Studio?</h3><p>Viste a la modelo con 42 prendas, sigue 12 temas de moda y brilla en la pasarela.</p><h3>¿Puedo jugar a Fashion Studio en el móvil?</h3><p>Sí: Fashion Studio está diseñado para el teléfono, con controles táctiles y modo de pantalla completa, y también funciona en tableta y computadora.</p><h3>¿Fashion Studio es gratis?</h3><p>Sí, Fashion Studio es completamente gratis: sin descargar, sin registrarte y sin cuenta. Tu progreso se guarda en tu navegador.</p><h3>¿Puedo jugar a Fashion Studio en pantalla completa?</h3><p>Sí. Pulsa Jugar y el juego se abre en pantalla completa para una experiencia como la de una app; usa el botón de volver del juego para regresar aquí.</p></div>
+    <h2 class="tags-h">Etiquetas</h2>
+    <div class="chips"><a class="chip" href="../../categories/girls/">Niñas</a><span class="chip static">Vestir</span><span class="chip static">Moda</span><span class="chip static">12 temas</span></div>
+    <div class="tabs" role="tablist"><button class="tab-btn active" type="button" role="tab" data-tab="related" aria-selected="true">Relacionados</button><button class="tab-btn" type="button" role="tab" data-tab="popular" aria-selected="false">Populares</button><button class="tab-btn" type="button" role="tab" data-tab="new" aria-selected="false">Juegos nuevos</button></div>
+    <div class="tab-panel" data-panel="related"><div class="grid"><article class="card" data-tags="match-3 joyas 100 niveles"><a class="thumb" href="../jewel-quest/"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/jewel-quest/thumbnail.webp" alt="Jewel Quest — Intercambia gemas brillantes y crea bombas de colores en 100 niveles del templo." width="1280" height="720" loading="lazy"></a><div class="card-body"><h3><a href="../jewel-quest/">Jewel Quest</a></h3><span class="stars" aria-hidden="true">★★★★★</span><p>Intercambia gemas brillantes y crea bombas de colores en 100 niveles del templo.</p><span class="cat-tag">Match-3</span></div></article><article class="card" data-tags="runner 3d trenes"><a class="thumb" href="../../../games/subway-sprint/"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/subway-sprint/thumb-v2.webp" alt="Subway Sprint — Esquiva trenes, salta barreras y recoge monedas en 3D en tiempo real." width="1280" height="720" loading="lazy"><span class="ribbon">NUEVO</span></a><div class="card-body"><h3><a href="../../../games/subway-sprint/">Subway Sprint</a></h3><span class="stars" aria-hidden="true">★★★★★</span><p>Esquiva trenes, salta barreras y recoge monedas en 3D en tiempo real.</p><span class="cat-tag">Arcade</span></div></article><article class="card" data-tags="lanzaburbujas 120 niveles"><a class="thumb" href="../bubble-pop-kingdom/"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/bubble-pop-kingdom/thumbnail.webp" alt="Bubble Pop Kingdom — Apunta, dispara y revienta las burbujas iguales en 120 niveles llenos de color." width="1280" height="720" loading="lazy"></a><div class="card-body"><h3><a href="../bubble-pop-kingdom/">Bubble Pop Kingdom</a></h3><span class="stars" aria-hidden="true">★★★★★</span><p>Apunta, dispara y revienta las burbujas iguales en 120 niveles llenos de color.</p><span class="cat-tag">Rompecabezas</span></div></article><article class="card" data-tags="clicker idle tycoon ganancias sin conexión"><a class="thumb" href="../capybara-tycoon/"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/capybara-tycoon/thumbnail.webp" alt="Capybara Tycoon — Toca la capibara, construye su ciudad y gana melones incluso cuando no estás." width="1280" height="720" loading="lazy"><span class="ribbon">NUEVO</span></a><div class="card-body"><h3><a href="../capybara-tycoon/">Capybara Tycoon</a></h3><span class="stars" aria-hidden="true">★★★★★</span><p>Toca la capibara, construye su ciudad y gana melones incluso cuando no estás.</p><span class="cat-tag">Arcade</span></div></article><article class="card" data-tags="serpiente .io arena bots"><a class="thumb" href="../snake-arena/"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/snake-arena/thumbnail.webp" alt="Snake Arena — Come orbes brillantes, crece sin parar y atrapa a las serpientes rivales en la arena." width="1280" height="720" loading="lazy"><span class="ribbon">NUEVO</span></a><div class="card-body"><h3><a href="../snake-arena/">Snake Arena</a></h3><span class="stars" aria-hidden="true">★★★★☆</span><p>Come orbes brillantes, crece sin parar y atrapa a las serpientes rivales en la arena.</p><span class="cat-tag">Arcade</span></div></article><article class="card" data-tags="lanzamiento de cuchillos precisión 75 etapas"><a class="thumb" href="../knife-master/"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/knife-master/thumbnail.webp" alt="Knife Master — Calcula tus lanzamientos al tronco giratorio: 75 etapas con objetivos jefe." width="1280" height="720" loading="lazy"></a><div class="card-body"><h3><a href="../knife-master/">Knife Master</a></h3><span class="stars" aria-hidden="true">★★★★☆</span><p>Calcula tus lanzamientos al tronco giratorio: 75 etapas con objetivos jefe.</p><span class="cat-tag">Arcade</span></div></article></div></div><div class="tab-panel" data-panel="popular" hidden><div class="grid"><article class="card" data-tags="match-3 joyas 100 niveles"><a class="thumb" href="../jewel-quest/"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/jewel-quest/thumbnail.webp" alt="Jewel Quest — Intercambia gemas brillantes y crea bombas de colores en 100 niveles del templo." width="1280" height="720" loading="lazy"></a><div class="card-body"><h3><a href="../jewel-quest/">Jewel Quest</a></h3><span class="stars" aria-hidden="true">★★★★★</span><p>Intercambia gemas brillantes y crea bombas de colores en 100 niveles del templo.</p><span class="cat-tag">Match-3</span></div></article><article class="card" data-tags="runner 3d trenes"><a class="thumb" href="../../../games/subway-sprint/"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/subway-sprint/thumb-v2.webp" alt="Subway Sprint — Esquiva trenes, salta barreras y recoge monedas en 3D en tiempo real." width="1280" height="720" loading="lazy"><span class="ribbon">NUEVO</span></a><div class="card-body"><h3><a href="../../../games/subway-sprint/">Subway Sprint</a></h3><span class="stars" aria-hidden="true">★★★★★</span><p>Esquiva trenes, salta barreras y recoge monedas en 3D en tiempo real.</p><span class="cat-tag">Arcade</span></div></article><article class="card" data-tags="lanzaburbujas 120 niveles"><a class="thumb" href="../bubble-pop-kingdom/"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/bubble-pop-kingdom/thumbnail.webp" alt="Bubble Pop Kingdom — Apunta, dispara y revienta las burbujas iguales en 120 niveles llenos de color." width="1280" height="720" loading="lazy"></a><div class="card-body"><h3><a href="../bubble-pop-kingdom/">Bubble Pop Kingdom</a></h3><span class="stars" aria-hidden="true">★★★★★</span><p>Apunta, dispara y revienta las burbujas iguales en 120 niveles llenos de color.</p><span class="cat-tag">Rompecabezas</span></div></article><article class="card" data-tags="mahjong connect fichas 90 niveles"><a class="thumb" href="../mahjong-garden/"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/mahjong-garden/thumbnail.webp" alt="Mahjong Garden — Une las fichas iguales con dos giros o menos en 90 niveles del jardín." width="1280" height="720" loading="lazy"></a><div class="card-body"><h3><a href="../mahjong-garden/">Mahjong Garden</a></h3><span class="stars" aria-hidden="true">★★★★★</span><p>Une las fichas iguales con dos giros o menos en 90 niveles del jardín.</p><span class="cat-tag">Mahjong</span></div></article><article class="card" data-tags="solitario klondike desafío diario"><a class="thumb" href="../solitaire-royal/"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/solitaire-royal/thumbnail.webp" alt="Solitaire Royal — El clásico solitario Klondike con arte real, desafío diario y pistas." width="1280" height="720" loading="lazy"></a><div class="card-body"><h3><a href="../solitaire-royal/">Solitaire Royal</a></h3><span class="stars" aria-hidden="true">★★★★★</span><p>El clásico solitario Klondike con arte real, desafío diario y pistas.</p><span class="cat-tag">Cartas</span></div></article><article class="card" data-tags="serpiente .io arena bots"><a class="thumb" href="../snake-arena/"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/snake-arena/thumbnail.webp" alt="Snake Arena — Come orbes brillantes, crece sin parar y atrapa a las serpientes rivales en la arena." width="1280" height="720" loading="lazy"><span class="ribbon">NUEVO</span></a><div class="card-body"><h3><a href="../snake-arena/">Snake Arena</a></h3><span class="stars" aria-hidden="true">★★★★☆</span><p>Come orbes brillantes, crece sin parar y atrapa a las serpientes rivales en la arena.</p><span class="cat-tag">Arcade</span></div></article></div></div><div class="tab-panel" data-panel="new" hidden><div class="grid"><article class="card" data-tags="aparcamiento conducción 60 niveles"><a class="thumb" href="../parking-master/"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/parking-master/thumbnail.webp" alt="Parking Master — Gira, frena y entra en la plaza brillante en 60 niveles de aparcamiento." width="1280" height="720" loading="lazy"><span class="ribbon">NUEVO</span></a><div class="card-body"><h3><a href="../parking-master/">Parking Master</a></h3><span class="stars" aria-hidden="true">★★★★★</span><p>Gira, frena y entra en la plaza brillante en 60 niveles de aparcamiento.</p><span class="cat-tag">Carreras</span></div></article><article class="card" data-tags="baloncesto duelo 1v1 60 niveles"><a class="thumb" href="../basketball-duel/"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/basketball-duel/thumbnail.webp" alt="Basketball Duel — Desliza para tirar, supera 60 niveles y vence al rival en duelos 1v1 contra la IA." width="1280" height="720" loading="lazy"><span class="ribbon">NUEVO</span></a><div class="card-body"><h3><a href="../basketball-duel/">Basketball Duel</a></h3><span class="stars" aria-hidden="true">★★★★★</span><p>Desliza para tirar, supera 60 niveles y vence al rival en duelos 1v1 contra la IA.</p><span class="cat-tag">Deportes</span></div></article><article class="card" data-tags="palabras rueda de letras 100 niveles"><a class="thumb" href="../word-quest/"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/word-quest/thumbnail.webp" alt="Word Quest — Desliza las letras en la rueda, encuentra todas las palabras ocultas y supera 100 niveles." width="1280" height="720" loading="lazy"><span class="ribbon">NUEVO</span></a><div class="card-body"><h3><a href="../word-quest/">Word Quest</a></h3><span class="stars" aria-hidden="true">★★★★★</span><p>Desliza las letras en la rueda, encuentra todas las palabras ocultas y supera 100 niveles.</p><span class="cat-tag">Palabras</span></div></article><article class="card" data-tags="clicker idle tycoon ganancias sin conexión"><a class="thumb" href="../capybara-tycoon/"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/capybara-tycoon/thumbnail.webp" alt="Capybara Tycoon — Toca la capibara, construye su ciudad y gana melones incluso cuando no estás." width="1280" height="720" loading="lazy"><span class="ribbon">NUEVO</span></a><div class="card-body"><h3><a href="../capybara-tycoon/">Capybara Tycoon</a></h3><span class="stars" aria-hidden="true">★★★★★</span><p>Toca la capibara, construye su ciudad y gana melones incluso cuando no estás.</p><span class="cat-tag">Arcade</span></div></article><article class="card" data-tags="ordena tornillos tuercas 100 niveles"><a class="thumb" href="../screw-sort-master/"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/screw-sort-master/thumbnail.webp" alt="Screw Sort Master — Desatornilla los tornillos de colores en las cajas de herramientas de su color en 100 niveles." width="1280" height="720" loading="lazy"><span class="ribbon">NUEVO</span></a><div class="card-body"><h3><a href="../screw-sort-master/">Screw Sort Master</a></h3><span class="stars" aria-hidden="true">★★★★☆</span><p>Desatornilla los tornillos de colores en las cajas de herramientas de su color en 100 niveles.</p><span class="cat-tag">Rompecabezas</span></div></article><article class="card" data-tags="serpiente .io arena bots"><a class="thumb" href="../snake-arena/"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/snake-arena/thumbnail.webp" alt="Snake Arena — Come orbes brillantes, crece sin parar y atrapa a las serpientes rivales en la arena." width="1280" height="720" loading="lazy"><span class="ribbon">NUEVO</span></a><div class="card-body"><h3><a href="../snake-arena/">Snake Arena</a></h3><span class="stars" aria-hidden="true">★★★★☆</span><p>Come orbes brillantes, crece sin parar y atrapa a las serpientes rivales en la arena.</p><span class="cat-tag">Arcade</span></div></article></div></div>
+    <!--/gpn-below-->
+  </section>
+</div>
+<script>
+"use strict";
+const $=id=>document.getElementById(id);
+const LANG=document.documentElement.lang||"en";
+const LI={en:0,ar:1,fr:2,es:3,pt:4}[LANG]??0;
+const MB="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/fashion-studio/";
+const AB="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/audio/fashion-studio/";
+const I18N={
+en:{tap:"Tap to play",sub:"Dress the model, match the theme and shine on the runway!",themes:"👗 Fashion Challenges",free:"✨ Free Style",daily:"📅 Daily Look",gifts:"🎁 Daily Gift",ach:"🏆 Achievements",how:"❓ How to Play",back:"Back",themesT:"Choose a Theme",runway:"✨ Runway Show!",freeStyle:"Free Style",dailyLook:"Daily Look",collection:"Wardrobe collection",giftT:"Daily Gift",giftSub:"Come back every day to grow your streak and earn more coins!",claim:"Claim",claimed:"Claimed today ✓",streak:"day streak",achT:"Achievements",howT:"How to Play",howX:"Pick a fashion challenge theme, then dress the model with hairstyles, makeup, tops, bottoms, dresses, shoes and accessories that match the theme. Press Runway Show to walk the catwalk — the judges score your look with stars and coins. Earn coins to unlock all 42 wardrobe pieces, complete the Daily Look every day, collect star chests and achievements. In Free Style there are no rules: create any look and save a photo!",score:"Style score",again:"Style Again",menu:"Menu",judge3:["Absolutely stunning! The crowd goes wild!","A perfect look — pure runway magic!","Flawless! You are a true fashion star!"],judge2:["Lovely look! Almost perfect.","Great style! The judges smile.","Chic and charming — well done!"],judge1:["Nice try! A few pieces clash with the theme.","Sweet look, but the theme needs more matching pieces.","Good start — try pieces that fit the theme better."],judge0:["Hmm… this look misses the theme. Try again!","The judges are confused. Match the theme!","Bold, but not on theme. Restyle and retry!"],chest:"Star chest opened!",notEnough:"Not enough coins yet — play challenges to earn more!",bought:"Unlocked!",dailyDone:"Daily Look complete! Bonus coins!",tabs:{hair:"Hair",makeup:"Makeup",top:"Tops",bottom:"Bottoms",dress:"Dresses",shoes:"Shoes",acc:"Extras"},achNames:["First Runway Show","Earn 3 stars in a challenge","Earn 12 stars total","Earn 24 stars total","Earn 36 stars (perfect stylist!)","Own 20 wardrobe pieces","Own all 42 wardrobe pieces","Complete 5 Daily Looks"]},
+ar:{tap:"اضغط للعب",sub:"ألبسي العارضة وطابقي الموضوع وتألقي على منصة العرض!",themes:"👗 تحديات الأزياء",free:"✨ أسلوب حر",daily:"📅 إطلالة اليوم",gifts:"🎁 الهدية اليومية",ach:"🏆 الإنجازات",how:"❓ طريقة اللعب",back:"رجوع",themesT:"اختاري الموضوع",runway:"✨ عرض الأزياء!",freeStyle:"أسلوب حر",dailyLook:"إطلالة اليوم",collection:"مجموعة الملابس",giftT:"الهدية اليومية",giftSub:"عودي كل يوم لزيادة سلسلتك وكسب المزيد من العملات!",claim:"استلمي",claimed:"تم الاستلام اليوم ✓",streak:"أيام متتالية",achT:"الإنجازات",howT:"طريقة اللعب",howX:"اختاري موضوع تحدي أزياء، ثم ألبسي العارضة تسريحات ومكياجًا وبلوزات وتنانير وفساتين وأحذية وإكسسوارات تناسب الموضوع. اضغطي عرض الأزياء للمشي على المنصة — سيقيّم الحكام إطلالتك بالنجوم والعملات. اكسبي العملات لفتح جميع قطع الملابس الـ42، وأكملي إطلالة اليوم كل يوم، واجمعي صناديق النجوم والإنجازات. في الأسلوب الحر لا توجد قواعد: ابتكري أي إطلالة واحفظي صورة!",score:"نقاط الأناقة",again:"غيّري الإطلالة",menu:"القائمة",judge3:["مذهلة تمامًا! الجمهور متحمس جدًا!","إطلالة مثالية — سحر حقيقي على المنصة!","بلا عيوب! أنت نجمة أزياء حقيقية!"],judge2:["إطلالة جميلة! شبه مثالية.","أسلوب رائع! الحكام يبتسمون.","أنيقة وساحرة — أحسنت!"],judge1:["محاولة جيدة! بعض القطع لا تناسب الموضوع.","إطلالة لطيفة، لكن الموضوع يحتاج قطعًا أكثر ملاءمة.","بداية جيدة — جرّبي قطعًا تناسب الموضوع أكثر."],judge0:["همم… هذه الإطلالة لا تناسب الموضوع. حاولي مجددًا!","الحكام محتارون. طابقي الموضوع!","جريئة، لكنها ليست على الموضوع. أعيدي التنسيق!"],chest:"فُتح صندوق النجوم!",notEnough:"العملات غير كافية بعد — العبي التحديات لكسب المزيد!",bought:"تم الفتح!",dailyDone:"اكتملت إطلالة اليوم! عملات إضافية!",tabs:{hair:"الشعر",makeup:"المكياج",top:"البلوزات",bottom:"التنانير",dress:"الفساتين",shoes:"الأحذية",acc:"إكسسوارات"},achNames:["أول عرض أزياء","اكسبي 3 نجوم في تحدي","اكسبي 12 نجمة في المجموع","اكسبي 24 نجمة في المجموع","اكسبي 36 نجمة (مصممة مثالية!)","امتلكي 20 قطعة ملابس","امتلكي جميع القطع الـ42","أكملي 5 إطلالات يومية"]},
+fr:{tap:"Touchez pour jouer",sub:"Habillez le mannequin, respectez le thème et brillez sur le podium !",themes:"👗 Défis Mode",free:"✨ Style Libre",daily:"📅 Look du Jour",gifts:"🎁 Cadeau Quotidien",ach:"🏆 Succès",how:"❓ Comment jouer",back:"Retour",themesT:"Choisissez un thème",runway:"✨ Défilé !",freeStyle:"Style Libre",dailyLook:"Look du Jour",collection:"Collection garde-robe",giftT:"Cadeau Quotidien",giftSub:"Revenez chaque jour pour prolonger votre série et gagner plus de pièces !",claim:"Réclamer",claimed:"Réclamé aujourd'hui ✓",streak:"jours de série",achT:"Succès",howT:"Comment jouer",howX:"Choisissez un thème de défi mode, puis habillez le mannequin avec coiffures, maquillage, hauts, bas, robes, chaussures et accessoires assortis au thème. Appuyez sur Défilé pour marcher sur le podium — les juges notent votre look en étoiles et en pièces. Gagnez des pièces pour débloquer les 42 pièces de la garde-robe, terminez le Look du Jour chaque jour, collectionnez coffres d'étoiles et succès. En Style Libre, aucune règle : créez le look de vos rêves et enregistrez une photo !",score:"Score de style",again:"Restyliser",menu:"Menu",judge3:["Absolument magnifique ! La foule est en délire !","Un look parfait — magie pure sur le podium !","Impeccable ! Vous êtes une vraie star de la mode !"],judge2:["Joli look ! Presque parfait.","Super style ! Les juges sourient.","Chic et charmant — bravo !"],judge1:["Bel essai ! Certaines pièces jurent avec le thème.","Look mignon, mais il faut plus de pièces assorties.","Bon début — essayez des pièces plus dans le thème."],judge0:["Hmm… ce look rate le thème. Réessayez !","Les juges sont perplexes. Respectez le thème !","Audacieux, mais hors thème. Restylisez !"],chest:"Coffre d'étoiles ouvert !",notEnough:"Pas assez de pièces — jouez aux défis pour en gagner !",bought:"Débloqué !",dailyDone:"Look du Jour terminé ! Pièces bonus !",tabs:{hair:"Cheveux",makeup:"Maquillage",top:"Hauts",bottom:"Bas",dress:"Robes",shoes:"Chaussures",acc:"Accessoires"},achNames:["Premier défilé","Gagner 3 étoiles dans un défi","Gagner 12 étoiles au total","Gagner 24 étoiles au total","Gagner 36 étoiles (styliste parfaite !)","Posséder 20 pièces de garde-robe","Posséder les 42 pièces","Terminer 5 Looks du Jour"]},
+es:{tap:"Toca para jugar",sub:"¡Viste a la modelo, sigue el tema y brilla en la pasarela!",themes:"👗 Desafíos de Moda",free:"✨ Estilo Libre",daily:"📅 Look del Día",gifts:"🎁 Regalo Diario",ach:"🏆 Logros",how:"❓ Cómo jugar",back:"Atrás",themesT:"Elige un tema",runway:"✨ ¡Desfile!",freeStyle:"Estilo Libre",dailyLook:"Look del Día",collection:"Colección de armario",giftT:"Regalo Diario",giftSub:"¡Vuelve cada día para aumentar tu racha y ganar más monedas!",claim:"Reclamar",claimed:"Reclamado hoy ✓",streak:"días de racha",achT:"Logros",howT:"Cómo jugar",howX:"Elige un tema de desafío de moda y viste a la modelo con peinados, maquillaje, blusas, faldas, vestidos, zapatos y accesorios que combinen con el tema. Pulsa Desfile para caminar por la pasarela: los jueces puntúan tu look con estrellas y monedas. Gana monedas para desbloquear las 42 prendas, completa el Look del Día cada día y colecciona cofres de estrellas y logros. En Estilo Libre no hay reglas: ¡crea cualquier look y guarda una foto!",score:"Puntos de estilo",again:"Cambiar look",menu:"Menú",judge3:["¡Absolutamente impresionante! ¡El público enloquece!","¡Un look perfecto, pura magia en la pasarela!","¡Impecable! ¡Eres una verdadera estrella de la moda!"],judge2:["¡Bonito look! Casi perfecto.","¡Gran estilo! Los jueces sonríen.","Elegante y encantador. ¡Bien hecho!"],judge1:["¡Buen intento! Algunas prendas no combinan con el tema.","Look lindo, pero el tema necesita prendas más acordes.","Buen comienzo: prueba prendas que encajen mejor."],judge0:["Mmm… este look no sigue el tema. ¡Inténtalo otra vez!","Los jueces están confundidos. ¡Sigue el tema!","Atrevido, pero fuera de tema. ¡Cambia el look!"],chest:"¡Cofre de estrellas abierto!",notEnough:"Aún no tienes monedas suficientes: ¡juega desafíos para ganar más!",bought:"¡Desbloqueado!",dailyDone:"¡Look del Día completado! ¡Monedas extra!",tabs:{hair:"Pelo",makeup:"Maquillaje",top:"Blusas",bottom:"Faldas",dress:"Vestidos",shoes:"Zapatos",acc:"Accesorios"},achNames:["Primer desfile","Ganar 3 estrellas en un desafío","Ganar 12 estrellas en total","Ganar 24 estrellas en total","Ganar 36 estrellas (¡estilista perfecta!)","Tener 20 prendas","Tener las 42 prendas","Completar 5 Looks del Día"]},
+pt:{tap:"Toque para jogar",sub:"Vista a modelo, siga o tema e brilhe na passarela!",themes:"👗 Desafios de Moda",free:"✨ Estilo Livre",daily:"📅 Look do Dia",gifts:"🎁 Presente Diário",ach:"🏆 Conquistas",how:"❓ Como jogar",back:"Voltar",themesT:"Escolha um tema",runway:"✨ Desfile!",freeStyle:"Estilo Livre",dailyLook:"Look do Dia",collection:"Coleção do guarda-roupa",giftT:"Presente Diário",giftSub:"Volte todos os dias para aumentar sua sequência e ganhar mais moedas!",claim:"Resgatar",claimed:"Resgatado hoje ✓",streak:"dias de sequência",achT:"Conquistas",howT:"Como jogar",howX:"Escolha um tema de desafio de moda e vista a modelo com penteados, maquiagem, blusas, saias, vestidos, sapatos e acessórios que combinem com o tema. Toque em Desfile para andar na passarela — os jurados avaliam seu look com estrelas e moedas. Ganhe moedas para desbloquear as 42 peças, complete o Look do Dia todos os dias e colecione baús de estrelas e conquistas. No Estilo Livre não há regras: crie qualquer look e salve uma foto!",score:"Pontos de estilo",again:"Mudar look",menu:"Menu",judge3:["Absolutamente deslumbrante! O público vai à loucura!","Um look perfeito — pura magia na passarela!","Impecável! Você é uma verdadeira estrela da moda!"],judge2:["Look lindo! Quase perfeito.","Ótimo estilo! Os jurados sorriem.","Chique e charmoso — muito bem!"],judge1:["Boa tentativa! Algumas peças não combinam com o tema.","Look fofo, mas o tema pede peças mais adequadas.","Bom começo — tente peças que combinem mais."],judge0:["Hmm… este look foge do tema. Tente de novo!","Os jurados estão confusos. Siga o tema!","Ousado, mas fora do tema. Mude o look!"],chest:"Baú de estrelas aberto!",notEnough:"Moedas insuficientes — jogue desafios para ganhar mais!",bought:"Desbloqueado!",dailyDone:"Look do Dia concluído! Moedas bônus!",tabs:{hair:"Cabelo",makeup:"Maquiagem",top:"Blusas",bottom:"Saias",dress:"Vestidos",shoes:"Sapatos",acc:"Acessórios"},achNames:["Primeiro desfile","Ganhar 3 estrelas num desafio","Ganhar 12 estrelas no total","Ganhar 24 estrelas no total","Ganhar 36 estrelas (estilista perfeita!)","Ter 20 peças","Ter todas as 42 peças","Completar 5 Looks do Dia"]}
+};
+const T=I18N[LANG]||I18N.en;
+// themes: id, bg, names[en,ar,fr,es,pt]
+const THEMES=[
+["redcarpet","bg-redcarpet.webp",["Red Carpet","السجادة الحمراء","Tapis Rouge","Alfombra Roja","Tapete Vermelho"]],
+["beach","bg-beach.webp",["Beach Party","حفلة الشاطئ","Fête à la Plage","Fiesta en la Playa","Festa na Praia"]],
+["gala","bg-gala.webp",["Winter Gala","حفل الشتاء","Gala d'Hiver","Gala de Invierno","Gala de Inverno"]],
+["disco","bg-disco.webp",["Disco Night","ليلة الديسكو","Nuit Disco","Noche Disco","Noite Disco"]],
+["picnic","bg-garden.webp",["Spring Picnic","نزهة الربيع","Pique-nique de Printemps","Picnic de Primavera","Piquenique de Primavera"]],
+["princess","bg-studio.webp",["Princess Ball","حفل الأميرة","Bal de Princesse","Baile de Princesa","Baile da Princesa"]],
+["rock","bg-disco.webp",["Rock Concert","حفل الروك","Concert Rock","Concierto de Rock","Show de Rock"]],
+["wedding","bg-gala.webp",["Wedding Guest","ضيفة زفاف","Invitée de Mariage","Invitada de Boda","Convidada de Casamento"]],
+["school","bg-garden.webp",["School Day","يوم المدرسة","Journée d'École","Día de Escuela","Dia de Escola"]],
+["sporty","bg-beach.webp",["Sporty Day","اليوم الرياضي","Journée Sportive","Día Deportivo","Dia Esportivo"]],
+["office","bg-studio.webp",["Office Chic","أناقة المكتب","Chic au Bureau","Elegancia de Oficina","Chique no Escritório"]],
+["halloween","bg-redcarpet.webp",["Halloween Party","حفلة الهالوين","Fête d'Halloween","Fiesta de Halloween","Festa de Halloween"]]
+];
+// items: id, slot, img, price, themes[], anchor[cx,top,wfrac], z, names
+const ITEMS=[
+["hair-blonde","hair","hair-blonde.png",0,["redcarpet","princess","wedding","picnic"],[.5,-.015,.78],6,["Blonde Waves","تموجات شقراء","Ondulations Blondes","Ondas Rubias","Ondas Loiras"]],
+["hair-ponytail","hair","hair-ponytail.png",0,["sporty","school","beach","office"],[.5,-.03,.70],6,["Ponytail","ذيل الحصان","Queue de Cheval","Coleta","Rabo de Cavalo"]],
+["hair-bob","hair","hair-bob.png",120,["office","redcarpet","disco","school"],[.5,-.005,.68],6,["Black Bob","بوب أسود","Carré Noir","Bob Negro","Bob Preto"]],
+["hair-pink","hair","hair-pink.png",180,["disco","halloween","picnic","beach"],[.5,-.02,.88],6,["Pink Twin-Tails","ضفيرتان ورديتان","Couettes Roses","Coletas Rosas","Maria-Chiquinha Rosa"]],
+["hair-red","hair","hair-red.png",220,["halloween","rock","disco","redcarpet"],[.5,-.02,.82],6,["Red Curls","تجعيدات حمراء","Boucles Rouges","Rizos Rojos","Cachos Vermelhos"]],
+["hair-purple","hair","hair-purple.png",260,["disco","halloween","rock","gala"],[.5,-.015,.72],6,["Purple Straight","بنفسجي مستقيم","Violet Lisse","Liso Morado","Liso Roxo"]],
+["makeup-pink","makeup","makeup-pink.png",0,["picnic","princess","beach","school"],[.5,.105,.34],5,["Pink Glow","توهج وردي","Éclat Rose","Brillo Rosa","Brilho Rosa"]],
+["makeup-red","makeup","makeup-red.png",100,["redcarpet","gala","disco","wedding"],[.5,.105,.34],5,["Red Glam","أحمر فاخر","Rouge Glamour","Rojo Glamour","Vermelho Glamour"]],
+["makeup-purple","makeup","makeup-purple.png",160,["disco","halloween","rock","gala"],[.5,.105,.34],5,["Purple Dream","حلم بنفسجي","Rêve Violet","Sueño Morado","Sonho Roxo"]],
+["makeup-peach","makeup","makeup-peach.png",80,["office","school","picnic","sporty"],[.5,.105,.34],5,["Peach Natural","خوخي طبيعي","Pêche Naturelle","Melocotón Natural","Pêssego Natural"]],
+["top-tee","top","top-tee.png",0,["sporty","school","beach","picnic"],[.5,.20,.90],4,["Star Tee","تيشيرت النجمة","T-shirt Étoile","Camiseta Estrella","Camiseta Estrela"]],
+["top-sailor","top","top-sailor.png",90,["beach","school","picnic","sporty"],[.5,.20,.92],4,["Sailor Top","بلوزة بحرية","Haut Marin","Blusa Marinera","Blusa Marinheira"]],
+["top-denim","top","top-denim.png",150,["school","rock","picnic","sporty"],[.5,.20,.94],4,["Denim Jacket","سترة جينز","Veste en Jean","Chaqueta Vaquera","Jaqueta Jeans"]],
+["top-floral","top","top-floral.png",140,["picnic","beach","wedding","school"],[.5,.20,.92],4,["Floral Blouse","بلوزة مزهرة","Blouse Fleurie","Blusa Floral","Blusa Floral"]],
+["top-leather","top","top-leather.png",240,["rock","disco","halloween","office"],[.5,.20,.95],4,["Leather Jacket","سترة جلدية","Veste en Cuir","Chaqueta de Cuero","Jaqueta de Couro"]],
+["top-sweater","top","top-sweater.png",130,["gala","school","office","picnic"],[.5,.20,.95],4,["Yellow Sweater","كنزة صفراء","Pull Jaune","Suéter Amarillo","Suéter Amarelo"]],
+["bottom-jeans","bottom","bottom-jeans.png",0,["school","sporty","rock","office"],[.5,.415,.70],3,["Blue Jeans","جينز أزرق","Jean Bleu","Vaqueros Azules","Jeans Azul"]],
+["bottom-skirt","bottom","bottom-skirt.png",0,["picnic","beach","school","disco"],[.5,.40,.98],3,["Coral Skirt","تنورة مرجانية","Jupe Corail","Falda Coral","Saia Coral"]],
+["bottom-leggings","bottom","bottom-leggings.png",110,["sporty","rock","office","disco"],[.5,.415,.70],3,["Black Leggings","ليغينغ أسود","Legging Noir","Leggings Negros","Legging Preta"]],
+["bottom-shorts","bottom","bottom-shorts.png",100,["beach","sporty","picnic","school"],[.5,.415,.78],3,["White Shorts","شورت أبيض","Short Blanc","Shorts Blancos","Shorts Branco"]],
+["bottom-plaid","bottom","bottom-plaid.png",150,["school","gala","office","picnic"],[.5,.40,.95],3,["Plaid Skirt","تنورة مخططة","Jupe Écossaise","Falda Escocesa","Saia Xadrez"]],
+["bottom-gold","bottom","bottom-gold.png",280,["disco","redcarpet","gala","rock"],[.5,.415,.70],3,["Gold Pants","بنطال ذهبي","Pantalon Doré","Pantalón Dorado","Calça Dourada"]],
+["dress-red","dress","dress-red.png",320,["redcarpet","gala","wedding","disco"],[.5,.20,1.25],3,["Red Gown","فستان أحمر","Robe Rouge","Vestido Rojo","Vestido Vermelho"]],
+["dress-princess","dress","dress-princess.png",380,["princess","gala","wedding","redcarpet"],[.5,.205,1.55],3,["Princess Gown","فستان الأميرة","Robe de Princesse","Vestido de Princesa","Vestido de Princesa"]],
+["dress-floral","dress","dress-floral.png",0,["picnic","beach","wedding","school"],[.5,.20,1.00],3,["Floral Sundress","فستان صيفي مزهر","Robe Fleurie","Vestido Floral","Vestido Floral"]],
+["dress-black","dress","dress-black.png",200,["redcarpet","office","disco","halloween"],[.5,.20,1.05],3,["Black Cocktail","فستان أسود","Robe Noire","Vestido Negro","Vestido Preto"]],
+["dress-wedding","dress","dress-wedding.png",420,["wedding","princess","gala","redcarpet"],[.5,.20,1.45],3,["Wedding Dress","فستان زفاف","Robe de Mariée","Vestido de Novia","Vestido de Noiva"]],
+["dress-rainbow","dress","dress-rainbow.png",240,["disco","halloween","beach","picnic"],[.5,.20,1.35],3,["Rainbow Dress","فستان قوس قزح","Robe Arc-en-ciel","Vestido Arcoíris","Vestido Arco-Íris"]],
+["shoes-heels","shoes","shoes-heels.png",0,["redcarpet","gala","office","wedding","halloween"],[.5,.925,.54],4,["Red Heels","كعب أحمر","Talons Rouges","Tacones Rojos","Saltos Vermelhos"]],
+["shoes-sneakers","shoes","shoes-sneakers.png",0,["sporty","school","beach","picnic"],[.5,.93,.56],4,["Sneakers","حذاء رياضي","Baskets","Zapatillas","Tênis"]],
+["shoes-sandals","shoes","shoes-sandals.png",90,["beach","picnic","sporty","school"],[.5,.93,.56],4,["Beach Sandals","صندل الشاطئ","Sandales de Plage","Sandalias de Playa","Sandálias de Praia"]],
+["shoes-boots","shoes","shoes-boots.png",160,["gala","rock","school","office"],[.5,.905,.60],4,["Winter Boots","حذاء شتوي","Bottes d'Hiver","Botas de Invierno","Botas de Inverno"]],
+["shoes-ballet","shoes","shoes-ballet.png",130,["princess","picnic","school","wedding"],[.5,.93,.54],4,["Ballet Flats","حذاء باليه","Ballerines","Bailarinas","Sapatilhas"]],
+["shoes-gold","shoes","shoes-gold.png",300,["disco","redcarpet","gala","princess"],[.5,.925,.54],4,["Gold Heels","كعب ذهبي","Talons Dorés","Tacones Dorados","Saltos Dourados"]],
+["acc-hat","acc","acc-hat.png",120,["beach","picnic","sporty","school"],[.5,-.045,.70],8,["Sun Hat","قبعة شمس","Chapeau de Soleil","Sombrero de Sol","Chapéu de Sol"]],
+["acc-sunglasses","acc","acc-sunglasses.png",0,["beach","sporty","disco","rock","halloween"],[.5,.088,.44],8,["Heart Sunglasses","نظارة قلب","Lunettes Cœur","Gafas de Corazón","Óculos de Coração"]],
+["acc-necklace","acc","acc-necklace.png",200,["redcarpet","gala","wedding","princess"],[.5,.185,.28],7,["Pearl Necklace","عقد لؤلؤ","Collier de Perles","Collar de Perlas","Colar de Pérolas"]],
+["acc-bag","acc","acc-bag.png",170,["office","school","picnic","redcarpet"],[.88,.44,.42],7,["Coral Handbag","حقيبة مرجانية","Sac Corail","Bolso Coral","Bolsa Coral"]],
+["acc-bow","acc","acc-bow.png",90,["school","princess","picnic","wedding"],[.5,-.035,.44],8,["Bow Headband","طوق فيونكة","Serre-tête Nœud","Diadema con Lazo","Tiara de Laço"]],
+["acc-crown","acc","acc-crown.png",350,["princess","gala","redcarpet","halloween"],[.5,-.03,.50],8,["Princess Crown","تاج الأميرة","Couronne de Princesse","Corona de Princesa","Coroa de Princesa"]],
+["acc-scarf","acc","acc-scarf.png",110,["gala","office","school","picnic"],[.5,.175,.40],7,["Cozy Scarf","وشاح دافئ","Écharpe Douillette","Bufanda Acogedora","Cachecol Aconchegante"]],
+["acc-earrings","acc","acc-earrings.png",150,["disco","redcarpet","gala","rock"],[.5,.115,.34],7,["Star Earrings","أقراط نجمة","Boucles Étoile","Pendientes Estrella","Brincos Estrela"]]
+];
+const ITEM={};ITEMS.forEach(i=>ITEM[i[0]]=i);
+const SLOTS=["hair","makeup","top","bottom","dress","shoes","acc"];
+const CHESTS=[6,12,18,24,30,36];
+// save
+let save;
+try{save=JSON.parse(localStorage.getItem("fashionStudioSaveV1"))||null}catch(e){save=null}
+if(!save)save={coins:150,owned:{},stars:{},chests:{},ach:{},sound:true,lastGift:"",streak:0,dailyDone:"",dailyCount:0,shows:0,equipped:{hair:"hair-blonde",makeup:"makeup-pink",top:"top-tee",bottom:"bottom-skirt",dress:null,shoes:"shoes-heels",acc:null}};
+ITEMS.forEach(i=>{if(i[3]===0)save.owned[i[0]]=true});
+function persist(){try{localStorage.setItem("fashionStudioSaveV1",JSON.stringify(save))}catch(e){}}
+// audio
+const AU={};
+["click","pop","sparkle","coin","shutter","applause","win","low","whoosh","music"].forEach(n=>{const a=new Audio(AB+n+".mp3");a.preload="auto";AU[n]=a});
+AU.music.loop=true;AU.music.volume=.5;
+function sfx(n){if(!save.sound)return;try{const a=AU[n];a.currentTime=0;a.play().catch(()=>{})}catch(e){}}
+function setSoundIcon(){$("soundBtn").textContent=save.sound?"🔊":"🔇"}
+// state
+let mode="free",theme=null,tab="hair";
+function totalStars(){return Object.values(save.stars).reduce((a,b)=>a+b,0)}
+function note(msg){$("hudNote").textContent=msg||""}
+function refreshHud(){
+  $("hudCoins").textContent=save.coins;
+  $("hudStars").textContent=totalStars();
+  $("hudTheme").textContent=mode==="daily"?T.dailyLook:(theme?theme[2][LI]:T.freeStyle);
+}
+function dollHTML(){
+  let h='<img class="base" src="'+MB+'model.png" alt="">';
+  const eq=save.equipped;
+  SLOTS.forEach(slot=>{
+    const id=eq[slot];if(!id)return;
+    const it=ITEM[id],a=it[5];
+    h+='<img src="'+MB+it[2]+'" alt="" style="z-index:'+it[6]+';top:'+(a[1]*100)+'%;width:'+(a[2]*100)+'%;left:'+(a[0]*100)+'%">'.replace('left:','margin-left:0;left:');
+  });
+  return h;
+}
+function renderDoll(){$("doll").innerHTML=dollHTML();$("runwayDoll").innerHTML=dollHTML()}
+function setBg(){
+  const bg=theme?theme[1]:"bg-studio.webp";
+  $("bgImg").src=MB+bg;$("runwayBg").src=MB+bg;
+}
+function buildTabs(){
+  $("tabs").innerHTML=SLOTS.map(s=>'<button class="tab-btn'+(s===tab?" on":"")+'" data-tab="'+s+'">'+T.tabs[s]+'</button>').join("");
+  document.querySelectorAll("[data-tab]").forEach(b=>b.onclick=()=>{tab=b.dataset.tab;sfx("click");buildTabs();buildItems()});
+}
+function buildItems(){
+  const list=ITEMS.filter(i=>i[1]===tab);
+  $("items").innerHTML=list.map(it=>{
+    const owned=!!save.owned[it[0]],sel=save.equipped[it[1]]===it[0];
+    return '<button class="item-card'+(sel?" sel":"")+(owned?"":" locked")+'" data-item="'+it[0]+'">'+
+      '<img class="main" src="'+MB+it[2]+'" alt="" loading="lazy">'+
+      '<div>'+it[7][LI]+'</div>'+
+      (owned?"":'<div class="price"><img src="'+MB+'coin.png" alt="">'+it[3]+'</div>')+
+      '</button>';
+  }).join("");
+  document.querySelectorAll("[data-item]").forEach(b=>b.onclick=()=>tapItem(b.dataset.item));
+}
+function tapItem(id){
+  const it=ITEM[id];
+  if(!save.owned[id]){
+    if(save.coins<it[3]){note(T.notEnough);sfx("low");return}
+    save.coins-=it[3];save.owned[id]=true;note(T.bought+" "+it[7][LI]);sfx("coin");checkAch();
+  }
+  const slot=it[1];
+  if(slot==="dress"){save.equipped.dress=id;save.equipped.top=null;save.equipped.bottom=null}
+  else if(slot==="top"||slot==="bottom"){save.equipped[slot]=id;save.equipped.dress=null;
+    if(!save.equipped.top)save.equipped.top="top-tee";
+    if(!save.equipped.bottom)save.equipped.bottom="bottom-skirt"}
+  else if(slot==="acc"&&save.equipped.acc===id){save.equipped.acc=null}
+  else save.equipped[slot]=id;
+  sfx("sparkle");persist();renderDoll();buildItems();refreshHud();
+}
+function scoreLook(){
+  if(!theme)return null;
+  let pts=0,max=0;
+  const eq=save.equipped;
+  const slots=eq.dress?["hair","makeup","dress","shoes","acc"]:["hair","makeup","top","bottom","shoes","acc"];
+  slots.forEach(slot=>{
+    const w=slot==="dress"?20:10;max+=w;
+    const id=eq[slot];
+    if(id&&ITEM[id][4].includes(theme[0]))pts+=w;
+    else if(id)pts+=Math.round(w*.3);
+  });
+  return{pts,max,pct:Math.round(pts/max*100)};
+}
+function starsFor(pct){return pct>=85?3:pct>=60?2:pct>=35?1:0}
+function showOv(id){
+  ["menuOv","themesOv","giftOv","achOv","howOv","resultOv"].forEach(o=>$(o).classList.add("hidden"));
+  if(id)$(id).classList.remove("hidden");
+}
+function toMenu(){
+  $("runway").classList.remove("show","walk");
+  $("collectionLine").textContent=T.collection+": "+Object.keys(save.owned).length+" / "+ITEMS.length+" · ⭐ "+totalStars()+" / 36";
+  showOv("menuOv");refreshHud();
+}
+function startLook(m,th){
+  mode=m;theme=th;setBg();renderDoll();buildTabs();buildItems();refreshHud();showOv(null);
+  $("runway").classList.remove("show","walk");note("");
+}
+function buildThemes(){
+  $("themeGrid").innerHTML=THEMES.map((th,i)=>{
+    const st=save.stars[th[0]]||0;
+    return '<button class="theme-card" data-theme="'+i+'"><img src="'+MB+th[1]+'" alt="" loading="lazy"><span>'+th[2][LI]+'</span><div class="tstars">'+"★".repeat(st)+"☆".repeat(3-st)+'</div></button>';
+  }).join("");
+  document.querySelectorAll("[data-theme]").forEach(b=>b.onclick=()=>{sfx("pop");startLook("theme",THEMES[+b.dataset.theme])});
+}
+function confettiBurst(container){
+  const imgs=["star.png","heart.png","coin.png"];
+  for(let i=0;i<26;i++){
+    const im=document.createElement("img");
+    im.src=MB+imgs[i%3];im.className="confetti";
+    im.style.left=(Math.random()*94)+"%";
+    im.style.width=(16+Math.random()*20)+"px";
+    im.style.animationDuration=(1.6+Math.random()*1.4)+"s";
+    container.appendChild(im);setTimeout(()=>im.remove(),3200);
+  }
+}
+function cameraFlashes(){
+  const rw=$("runway");
+  for(let i=0;i<7;i++){
+    setTimeout(()=>{
+      const im=document.createElement("img");
+      im.src=MB+"star.png";im.className="flash";
+      im.style.left=(Math.random()*82)+"%";im.style.top=(Math.random()*55)+"%";
+      rw.appendChild(im);sfx("shutter");setTimeout(()=>im.remove(),500);
+    },500+i*330);
+  }
+}
+function runway(){
+  renderDoll();setBg();
+  const rw=$("runway");rw.classList.add("show");rw.classList.remove("walk");
+  void rw.offsetWidth;rw.classList.add("walk");
+  sfx("whoosh");cameraFlashes();
+  setTimeout(()=>{if(save.sound)AU.applause.play().catch(()=>{})},1500);
+  save.shows++;persist();
+  setTimeout(showResult,2900);
+}
+function showResult(){
+  const sc=scoreLook();
+  let stars,reward,line;
+  if(!sc){stars=3;reward=30;line=T.judge3[Math.floor(Math.random()*3)]}
+  else{
+    stars=starsFor(sc.pct);
+    reward=15+sc.pts+(stars===3?40:stars===2?20:0);
+    const pool=stars===3?T.judge3:stars===2?T.judge2:stars===1?T.judge1:T.judge0;
+    line=pool[Math.floor(Math.random()*pool.length)];
+    const prev=save.stars[theme[0]]||0;
+    if(stars>prev)save.stars[theme[0]]=stars;
+    if(mode==="daily"){
+      const today=new Date().toISOString().slice(0,10);
+      if(save.dailyDone!==today){save.dailyDone=today;save.dailyCount++;reward+=60;note(T.dailyDone)}
+    }
+  }
+  save.coins+=reward;
+  // star chests
+  const ts=totalStars();let chestMsg="";
+  CHESTS.forEach(c=>{if(ts>=c&&!save.chests[c]){save.chests[c]=true;save.coins+=100;chestMsg=T.chest+" +100"}});
+  persist();refreshHud();checkAch();
+  $("resultStars").innerHTML=[1,2,3].map(i=>'<span class="'+(i<=stars?"lit":"")+'" style="animation-delay:'+(i*.28)+'s">★</span>').join("");
+  $("scoreLine").textContent=sc?(T.score+": "+sc.pct+"%"):"";
+  $("judgeLine").textContent=line;
+  $("rewardLine").innerHTML='<img src="'+MB+'coin.png" alt="">+'+reward+(chestMsg?' · <img src="'+MB+'chest.png" alt="">'+chestMsg:"");
+  showOv("resultOv");
+  if(stars>=2){sfx("win");confettiBurst($("board"))}else sfx("low");
+  sfx("coin");
+}
+function checkAch(){
+  const cond=[save.shows>=1,Object.values(save.stars).some(s=>s>=3),totalStars()>=12,totalStars()>=24,totalStars()>=36,Object.keys(save.owned).length>=20,Object.keys(save.owned).length>=42,save.dailyCount>=5];
+  let changed=false;
+  cond.forEach((c,i)=>{if(c&&!save.ach[i]){save.ach[i]=true;save.coins+=50;changed=true}});
+  if(changed){persist();refreshHud()}
+}
+function buildAch(){
+  $("achList").innerHTML=T.achNames.map((n,i)=>'<div class="ach'+(save.ach[i]?" done":"")+'">'+(save.ach[i]?"🏆 ":"🔒 ")+n+" · +50 🪙</div>").join("");
+}
+function buildGifts(){
+  const today=new Date().toISOString().slice(0,10);
+  const ready=save.lastGift!==today;
+  $("claimBtn").textContent=ready?T.claim+" +"+(30+save.streak*10):T.claimed;
+  $("claimBtn").disabled=!ready;
+  $("giftSub").textContent=T.giftSub+" ("+save.streak+" "+T.streak+")";
+  $("claimBtn").onclick=()=>{
+    if(!ready)return;
+    const y=new Date(Date.now()-864e5).toISOString().slice(0,10);
+    save.streak=save.lastGift===y?save.streak+1:1;
+    save.coins+=30+(save.streak-1)*10;save.lastGift=today;persist();refreshHud();buildGifts();sfx("coin");
+  };
+  const cal=$("calGrid");cal.innerHTML="";
+  const now=new Date(),days=new Date(now.getFullYear(),now.getMonth()+1,0).getDate();
+  for(let d=1;d<=days;d++){
+    const c=document.createElement("div");c.className="cal-cell";
+    if(d===now.getDate())c.classList.add(ready?"today":"done");
+    else if(d<now.getDate())c.classList.add("done");
+    c.textContent=d;cal.appendChild(c);
+  }
+}
+function dailyTheme(){
+  const d=new Date();const seed=d.getFullYear()*372+(d.getMonth()+1)*31+d.getDate();
+  return THEMES[seed%THEMES.length];
+}
+function photo(){
+  sfx("shutter");
+  const cv=document.createElement("canvas");cv.width=540;cv.height=900;
+  const ctx=cv.getContext("2d");
+  const load=src=>new Promise(res=>{const im=new Image();im.crossOrigin="anonymous";im.onload=()=>res(im);im.onerror=()=>res(null);im.src=src});
+  (async()=>{
+    const bg=await load(MB+(theme?theme[1]:"bg-studio.webp"));
+    if(bg){const s=Math.max(540/bg.width,900/bg.height);ctx.drawImage(bg,(540-bg.width*s)/2,(900-bg.height*s)/2,bg.width*s,bg.height*s)}
+    const model=await load(MB+"model.png");
+    const dh=840,dw=dh*286/840,dx=(540-dw)/2,dy=900-dh-24;
+    if(model)ctx.drawImage(model,dx,dy,dw,dh);
+    const eq=save.equipped;
+    const order=SLOTS.filter(s=>eq[s]).sort((a,b)=>ITEM[eq[a]][6]-ITEM[eq[b]][6]);
+    for(const slot of order){
+      const it=ITEM[eq[slot]],a=it[5];
+      const im=await load(MB+it[2]);if(!im)continue;
+      const w=dw*a[2],h=im.height*w/im.width;
+      ctx.drawImage(im,dx+dw*a[0]-w/2,dy+dh*a[1],w,h);
+    }
+    const a=document.createElement("a");
+    a.download="fashion-studio-look.png";a.href=cv.toDataURL("image/png");a.click();
+  })();
+}
+// init text
+$("splashTap").textContent=T.tap;$("menuSub").textContent=T.sub;
+$("themesBtn").textContent=T.themes;$("freeBtn").textContent=T.free;$("dailyBtn").textContent=T.daily;
+$("giftBtn").textContent=T.gifts;$("achBtn").textContent=T.ach;$("howBtn").textContent=T.how;
+$("themesTitle").textContent=T.themesT;$("themesBack").textContent=T.back;
+$("giftTitle").textContent=T.giftT;$("giftBack").textContent=T.back;
+$("achTitle").textContent=T.achT;$("achBack").textContent=T.back;
+$("howTitle").textContent=T.howT;$("howText").textContent=T.howX;$("howBack").textContent=T.back;
+$("runwayBtn").textContent=T.runway;$("againBtn").textContent=T.again;$("resultMenuBtn").textContent=T.menu;
+// wiring
+$("themesBtn").onclick=()=>{sfx("click");buildThemes();showOv("themesOv")};
+$("freeBtn").onclick=()=>{sfx("pop");startLook("free",null)};
+$("dailyBtn").onclick=()=>{sfx("pop");startLook("daily",dailyTheme())};
+$("giftBtn").onclick=()=>{sfx("click");buildGifts();showOv("giftOv")};
+$("achBtn").onclick=()=>{sfx("click");buildAch();showOv("achOv")};
+$("howBtn").onclick=()=>{sfx("click");showOv("howOv")};
+document.querySelectorAll("[data-close]").forEach(b=>b.onclick=()=>{sfx("click");toMenu()});
+$("runwayBtn").onclick=()=>{if(save.sound)AU.music.play().catch(()=>{});runway()};
+$("photoBtn").onclick=photo;
+$("againBtn").onclick=()=>{$("runway").classList.remove("show","walk");showOv(null);buildItems()};
+$("resultMenuBtn").onclick=toMenu;
+$("menuBtn").onclick=()=>{sfx("click");toMenu()};
+$("soundBtn").onclick=()=>{save.sound=!save.sound;persist();setSoundIcon();if(!save.sound)AU.music.pause()};
+$("fullBtn").onclick=()=>{const el=$("stage");
+  if(document.fullscreenElement)document.exitFullscreen().catch(()=>{});
+  else if(el.requestFullscreen)el.requestFullscreen().catch(()=>{})};
+$("backBtn").addEventListener("click",()=>{if(document.fullscreenElement)document.exitFullscreen().catch(()=>{})});
+let splashDone=false;
+function endSplash(){if(splashDone)return;splashDone=true;$("splash").style.display="none";
+  if(save.sound)AU.music.play().catch(()=>{});toMenu()}
+$("splash").addEventListener("click",endSplash);
+setTimeout(endSplash,1900);
+setBg();renderDoll();buildTabs();buildItems();setSoundIcon();refreshHud();
+</script>
+<script src="../../../assets/js/portal.js?v=3"></script>
+</body>
+</html>

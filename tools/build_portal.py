@@ -156,13 +156,18 @@ GAMES = [
      {"en": "Steer, brake and slide into the glowing spot across 60 parking levels.",
       "ar": "وجّه وافرمل وانزلق إلى مكان الركن المتوهج عبر 60 مستوى.",
       "fr": "Tournez, freinez et glissez dans la place lumineuse sur 60 niveaux."}),
+    ("fashion-studio", "Fashion Studio", ["girls"], 5, True,
+     {"en": ["Dress Up", "Fashion", "12 themes"], "ar": ["تلبيس", "أزياء", "12 موضوعًا"], "fr": ["Habillage", "Mode", "12 thèmes"]},
+     {"en": "Dress the model with 42 outfits, match 12 fashion themes and shine on the runway.",
+      "ar": "ألبسي العارضة 42 قطعة ملابس وطابقي 12 موضوع أزياء وتألقي على منصة العرض.",
+      "fr": "Habillez le mannequin avec 42 tenues, respectez 12 thèmes de mode et brillez sur le podium."}),
 ]
 GAME = {g[0]: g for g in GAMES}
 SELECTION = ["jewel-quest", "subway-sprint", "bubble-pop-kingdom", "capybara-tycoon",
              "snake-arena", "knife-master", "fruit-merge", "mahjong-garden"]
 MOST_PLAYED = ["jewel-quest", "subway-sprint", "bubble-pop-kingdom", "mahjong-garden",
                "solitaire-royal", "snake-arena", "knife-master", "capybara-tycoon"]
-NEWEST = ["parking-master", "basketball-duel", "word-quest", "capybara-tycoon", "screw-sort-master", "snake-arena",
+NEWEST = ["fashion-studio", "parking-master", "basketball-duel", "word-quest", "capybara-tycoon", "screw-sort-master", "snake-arena",
           "knife-master", "traffic-racer", "fruit-merge", "block-nova"]
 
 # slug -> tint, icon svg path, names, short desc, long desc per lang

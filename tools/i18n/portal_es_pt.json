@@ -365,6 +365,24 @@
      "60 fases"
     ]
    }
+  },
+  "fashion-studio": {
+   "desc": {
+    "es": "Viste a la modelo con 42 prendas, sigue 12 temas de moda y brilla en la pasarela.",
+    "pt": "Vista a modelo com 42 peças, siga 12 temas de moda e brilhe na passarela."
+   },
+   "tags": {
+    "es": [
+     "Vestir",
+     "Moda",
+     "12 temas"
+    ],
+    "pt": [
+     "Vestir",
+     "Moda",
+     "12 temas"
+    ]
+   }
   }
  },
  "lang_names": {
