@@ -146,13 +146,18 @@ GAMES = [
      {"en": "Swipe the letter wheel, find every hidden word and clear 100 levels.",
       "ar": "مرّر عجلة الحروف واعثر على كل الكلمات المخفية وأكمل 100 مستوى.",
       "fr": "Glissez la roue de lettres, trouvez tous les mots cachés sur 100 niveaux."}),
+    ("basketball-duel", "Basketball Duel", ["sports", "arcade"], 5, True,
+     {"en": ["Basketball", "1v1 Duel", "60 stages"], "ar": ["كرة سلة", "نزال فردي", "60 مرحلة"], "fr": ["Basket", "Duel 1v1", "60 étapes"]},
+     {"en": "Swipe to shoot, clear 60 stages and beat the rival in 1v1 AI duels.",
+      "ar": "مرّر للتسديد وأكمل 60 مرحلة واهزم المنافس في نزالات فردية ضد الذكاء الاصطناعي.",
+      "fr": "Glissez pour tirer, terminez 60 étapes et battez le rival en duels 1v1 contre l'IA."}),
 ]
 GAME = {g[0]: g for g in GAMES}
 SELECTION = ["jewel-quest", "subway-sprint", "bubble-pop-kingdom", "capybara-tycoon",
              "snake-arena", "knife-master", "fruit-merge", "mahjong-garden"]
 MOST_PLAYED = ["jewel-quest", "subway-sprint", "bubble-pop-kingdom", "mahjong-garden",
                "solitaire-royal", "snake-arena", "knife-master", "capybara-tycoon"]
-NEWEST = ["word-quest", "capybara-tycoon", "screw-sort-master", "snake-arena",
+NEWEST = ["basketball-duel", "word-quest", "capybara-tycoon", "screw-sort-master", "snake-arena",
           "knife-master", "traffic-racer", "fruit-merge", "block-nova"]
 
 # slug -> tint, icon svg path, names, short desc, long desc per lang

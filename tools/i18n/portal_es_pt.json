@@ -329,6 +329,24 @@
      "100 níveis"
     ]
    }
+  },
+  "basketball-duel": {
+   "desc": {
+    "es": "Desliza para tirar, supera 60 niveles y vence al rival en duelos 1v1 contra la IA.",
+    "pt": "Deslize para arremessar, vença 60 fases e derrote o rival em duelos 1v1 contra a IA."
+   },
+   "tags": {
+    "es": [
+     "Baloncesto",
+     "Duelo 1v1",
+     "60 niveles"
+    ],
+    "pt": [
+     "Basquete",
+     "Duelo 1v1",
+     "60 fases"
+    ]
+   }
   }
  },
  "lang_names": {
