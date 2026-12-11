@@ -1,0 +1,30 @@
+name: Verify Cloudflare R2 connection
+on:
+  push:
+    branches: [test/cloudflare-r2-connection]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - name: Check token and bucket access
+        env:
+          R2_TOKEN: ${{ secrets.CLOUDFLARE_R2_TOKEN }}
+        shell: bash
+        run: |
+          set -eu
+          if [ -z "$R2_TOKEN" ]; then
+            echo "::error::CLOUDFLARE_R2_TOKEN is missing or unavailable"
+            exit 1
+          fi
+          code=$(curl --silent --show-error --max-time 30 --output /tmp/r2-result.json --write-out '%{http_code}' --header "Authorization: Bearer $R2_TOKEN" 'https://api.cloudflare.com/client/v4/accounts/45d3531f1dd2e0ed428f6b0e0cb4156c/r2/buckets/goplaynova-media/objects?per_page=1')
+          echo "Cloudflare HTTP status: $code"
+          if [ "$code" != "200" ]; then
+            echo "::error::Cloudflare authorization or bucket access failed"
+            exit 1
+          fi
+          python3 -c 'import json; d=json.load(open("/tmp/r2-result.json")); assert d.get("success") is True; print("R2 bucket access verified")'
+          rm -f /tmp/r2-result.json
