@@ -22,6 +22,8 @@ BASE = "https://rachidsayagh-star.github.io/goplaynova"
 # domain is connected.
 MEDIA_BASE = "https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev"
 LOCAL_MEDIA_GAMES = {"subway-sprint"}
+# New Nova thumbnail lives on R2 (cache-busted name); game files untouched.
+THUMB_OVERRIDE = {"subway-sprint": "assets/images/subway-sprint/thumb-v2.webp"}
 LANGS = ["en", "ar", "fr"]
 TODAY = "2026-12-11"
 
@@ -259,9 +261,11 @@ def rel(from_dir, target):
     return os.path.relpath(target, from_dir.rstrip("/") or ".")
 
 def thumb(slug):
-    return "assets/images/%s/thumbnail.webp" % slug
+    return THUMB_OVERRIDE.get(slug, "assets/images/%s/thumbnail.webp" % slug)
 
 def thumb_url(slug, from_dir):
+    if slug in THUMB_OVERRIDE:
+        return MEDIA_BASE + "/" + thumb(slug)
     if slug in LOCAL_MEDIA_GAMES:
         return rel(from_dir, thumb(slug))
     return MEDIA_BASE + "/" + thumb(slug)
@@ -503,7 +507,7 @@ def build_category(lang, cat):
                      "name": title, "description": desc, "url": url, "inLanguage": lang,
                      "mainEntity": {"@type": "ItemList", "itemListElement": items}},
                     ensure_ascii=False)
-    og_img = (BASE + "/" + thumb(games[0][0])) if games[0][0] in LOCAL_MEDIA_GAMES else (MEDIA_BASE + "/" + thumb(games[0][0]))
+    og_img = (BASE + "/" + thumb(games[0][0])) if (games[0][0] in LOCAL_MEDIA_GAMES and games[0][0] not in THUMB_OVERRIDE) else (MEDIA_BASE + "/" + thumb(games[0][0]))
     head = f"""<!DOCTYPE html>
 <html lang="{lang}"{' dir="rtl"' if ui['dir'] == 'rtl' else ''}>
 <head>
