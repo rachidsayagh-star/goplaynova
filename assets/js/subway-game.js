@@ -152,9 +152,9 @@ const siteRoot=assetRoot.replace(/assets\/$/,'');
 const IMG=assetRoot+'images/subway-sprint/', AUD=assetRoot+'audio/subway-sprint/';
 const MODELS=assetRoot+'models/subway-sprint/';
 const I18N={
-en:{tapStart:'Tap to start',tagline:'Dodge the trains, grab the coins, and sprint as far as you can!',play:'Play',missions:'Missions',daily:'Daily challenge',runners:'Runners',gifts:'Gifts & calendar',chestReady:'Chest ready!',missionsNote:'Complete missions in any run to earn coins. A chest opens every 10 missions!',yourCoins:'Your coins',close:'Close',retry:'↻ Run again',menu:'Menu',pauseTitle:'Paused',resume:'Resume',chestTitle:'⭐ Mission Chest!',claim:'🎁 Claim',
+en:{loadingRunner:'Loading runner…',chaseStarted:'Police pursuit! Avoid another collision',escapedChase:'You escaped the police!',tapStart:'Tap to start',tagline:'Dodge the trains, grab the coins, and sprint as far as you can!',play:'Play',missions:'Missions',daily:'Daily challenge',runners:'Runners',gifts:'Gifts & calendar',chestReady:'Chest ready!',missionsNote:'Complete missions in any run to earn coins. A chest opens every 10 missions!',yourCoins:'Your coins',close:'Close',retry:'↻ Run again',menu:'Menu',pauseTitle:'Paused',resume:'Resume',chestTitle:'⭐ Mission Chest!',claim:'🎁 Claim',
 score:'Score',best:'Best',dist:'Distance',coinsEarned:'Coins',newBest:'🎉 New personal best!',runOver:'🏁 Run over!',crashed:'💥 Crash!',dailyWin:'🏆 Daily challenge complete!',dailyTarget:'Daily target',target:'Target',nearMiss:'Near miss +25',shieldSaved:'🛡 Shield saved you!',powerNames:{magnet:'🧲 Magnet',shield:'🛡 Shield',sneakers:'👟 Sneakers',jetpack:'🚀 Jetpack'},
-charNames:['Nova','Violet','Sunny','Ginger','Robo','Whiskers'],owned:'Selected',select:'Select',
+charNames:['Nova','Violet','Sunny','Ginger','Azure','Jade'],owned:'Selected',select:'Select',
 missionText:{distRun:'Run {n} m in one run',coinsRun:'Collect {n} coins in one run',scoreRun:'Score {n} in one run',nearRun:'{n} near-misses in one run',powerRun:'Use {n} power-ups in one run',distTotal:'Run {n} m in total',coinsTotal:'Collect {n} coins in total',runs:'Finish {n} runs'},
 missionDone:'🎯 Mission complete! +{n} 🪙',chestText:'You completed {n} missions! The chest holds {c} coins and a head-start power-up.',chestClaimed:'+{c} 🪙 and a head-start power-up!',
 giftReady:'Your daily gift is ready — day {n} of your streak!',giftClaimed:'+{n} 🪙 claimed! Come back tomorrow to grow your streak.',giftDone:'Today\'s gift is claimed. Streak: {n} day(s). Daily challenge target: {t}.',
@@ -162,9 +162,9 @@ statsLine:'Best score <b>{b}</b> · Best distance <b>{d} m</b> · Runs <b>{r}</b
 overLine:'Score <b>{s}</b> · Distance <b>{d} m</b> · Coins <b>+{c} 🪙</b><br>Best <b>{b}</b>',
 headstart:'Head-start',notEnough:'Not enough coins!',bought:'{n} armed for your next run!',go:'GO!',getReady:'Get ready…',
 long:document.querySelector('[data-i18n="long"]').textContent,how:document.querySelector('[data-i18n="how"]').textContent,detailsTitle:'About Subway Sprint',details:document.querySelector('[data-i18n="details"]').textContent},
-ar:{tapStart:'انقر للبدء',tagline:'تفادَ القطارات، اجمع العملات، واركض إلى أبعد مسافة ممكنة!',play:'العب',missions:'المهام',daily:'التحدي اليومي',runners:'العدّاؤون',gifts:'الهدايا والتقويم',chestReady:'الصندوق جاهز!',missionsNote:'أكمل المهام في أي جولة لتكسب العملات. يفتح صندوق كل 10 مهام!',yourCoins:'عملاتك',close:'إغلاق',retry:'↻ اركض مجددًا',menu:'القائمة',pauseTitle:'إيقاف مؤقت',resume:'استئناف',chestTitle:'⭐ صندوق المهام!',claim:'🎁 استلم',
+ar:{loadingRunner:'جارٍ تحميل العدّاء…',chaseStarted:'الشرطة تطاردك! تفادَ اصطدامًا آخر',escapedChase:'نجحت في الإفلات من الشرطة!',tapStart:'انقر للبدء',tagline:'تفادَ القطارات، اجمع العملات، واركض إلى أبعد مسافة ممكنة!',play:'العب',missions:'المهام',daily:'التحدي اليومي',runners:'العدّاؤون',gifts:'الهدايا والتقويم',chestReady:'الصندوق جاهز!',missionsNote:'أكمل المهام في أي جولة لتكسب العملات. يفتح صندوق كل 10 مهام!',yourCoins:'عملاتك',close:'إغلاق',retry:'↻ اركض مجددًا',menu:'القائمة',pauseTitle:'إيقاف مؤقت',resume:'استئناف',chestTitle:'⭐ صندوق المهام!',claim:'🎁 استلم',
 score:'النقاط',best:'الأفضل',dist:'المسافة',coinsEarned:'العملات',newBest:'🎉 رقم قياسي جديد!',runOver:'🏁 انتهت الجولة!',crashed:'💥 اصطدام!',dailyWin:'🏆 اكتمل التحدي اليومي!',dailyTarget:'هدف اليوم',target:'الهدف',nearMiss:'نجاة قريبة +25',shieldSaved:'🛡 أنقذك الدرع!',powerNames:{magnet:'🧲 مغناطيس',shield:'🛡 درع',sneakers:'👟 حذاء خارق',jetpack:'🚀 حقيبة نفاثة'},
-charNames:['نوفا','بنفسج','شمسي','زنجبيل','روبو','شوارب'],owned:'مختار',select:'اختيار',
+charNames:['نوفا','فيوليت','صني','جينجر','أزور','جايد'],owned:'مختار',select:'اختيار',
 missionText:{distRun:'اركض {n} متر في جولة واحدة',coinsRun:'اجمع {n} عملة في جولة واحدة',scoreRun:'حقق {n} نقطة في جولة واحدة',nearRun:'{n} نجاة قريبة في جولة واحدة',powerRun:'استخدم {n} قوى خارقة في جولة واحدة',distTotal:'اركض {n} متر في المجموع',coinsTotal:'اجمع {n} عملة في المجموع',runs:'أنهِ {n} جولة'},
 missionDone:'🎯 اكتملت المهمة! +{n} 🪙',chestText:'أكملت {n} مهمة! في الصندوق {c} عملة وقوة بداية.',chestClaimed:'+{c} 🪙 وقوة بداية!',
 giftReady:'هديتك اليومية جاهزة — اليوم {n} من سلسلتك!',giftClaimed:'استلمت +{n} 🪙! عُد غدًا لتكبر سلسلتك.',giftDone:'استُلمت هدية اليوم. السلسلة: {n} يوم. هدف التحدي اليومي: {t}.',
@@ -172,11 +172,11 @@ statsLine:'أفضل نقاط <b>{b}</b> · أفضل مسافة <b>{d} م</b> · 
 overLine:'النقاط <b>{s}</b> · المسافة <b>{d} م</b> · العملات <b>+{c} 🪙</b><br>الأفضل <b>{b}</b>',
 headstart:'قوة بداية',notEnough:'عملات غير كافية!',bought:'{n} جاهزة لجولتك القادمة!',go:'انطلق!',getReady:'استعد…',
 long:'مسارات المدينة تناديك! «سباق المترو» لعبة ركض لا نهائي مجانية تلعبها على الإنترنت: اركض على ثلاثة مسارات، بدّل المسار لتتفادى القطارات، اقفز فوق الحواجز، انزلق تحت اللافتات، واجمع كل عملة تستطيعها. كلما ركضت أبعد ازدادت السرعة — اجمع نقاط النجاة القريبة، وحلّق بالحقيبة النفاثة عبر خطوط العملات، ودع المغناطيس يشفط الذهب. طارِد رقمك القياسي، وأكمل 40 مهمة عبر أجواء النهار والغروب والليل، وتغلّب على تحدٍّ يومي جديد، وأنفق عملاتك على 6 عدّائين — كل شيء محفوظ في متصفحك، بلا تحميل وبلا حساب، فقط اضغط العب.',
-how:'طريقة اللعب: اسحب أو استخدم الأسهم لتبديل المسار، اسحب لأعلى أو اضغط المسافة للقفز، واسحب لأسفل للانزلاق. الحواجز والأقماع تُقفز فوقها، واللافتات العلوية يُانزلق تحتها، والقطارات تسدّ مسارها كاملًا — بدّل المسار أو خذ درعًا! العملات تزيد نقاطك ومحفظتك. القوى على المسار تمنحك مغناطيس عملات ودرعًا ضد الاصطدام وحذاءً خارقًا لقفزات عملاقة أو طيرانًا بالحقيبة النفاثة. النجاة القريبة ووقت الطيران الطويل يمنحان نقاطًا إضافية. تُكمل المهام داخل أي جولة، وكل 10 مهام تفتح صندوق عملات.',
+how:'طريقة اللعب: اسحب أو استخدم الأسهم لتبديل المسار، اسحب لأعلى أو اضغط المسافة للقفز، واسحب لأسفل للانزلاق. يبدأ الشرطي وكلبه بمطاردتك عند الاصطدام الأول؛ تفادَ أي اصطدام آخر لمدة 12 ثانية للإفلات منهما. الحواجز والأقماع تُقفز فوقها، واللافتات العلوية يُانزلق تحتها، والقطارات تسدّ مسارها كاملًا — بدّل المسار أو خذ درعًا! العملات تزيد نقاطك ومحفظتك. القوى على المسار تمنحك مغناطيس عملات ودرعًا ضد الاصطدام وحذاءً خارقًا لقفزات عملاقة أو طيرانًا بالحقيبة النفاثة. النجاة القريبة ووقت الطيران الطويل يمنحان نقاطًا إضافية. تُكمل المهام داخل أي جولة، وكل 10 مهام تفتح صندوق عملات.',
 detailsTitle:'عن سباق المترو',details:'«سباق المترو» لعبة ركض لا نهائي بثلاثة مسارات على طراز ألعاب المترو الشهيرة، أعيد بناؤها للمتصفح بثلاثي أبعاد حقيقي: ست شخصيات عدّاءة متحركة بالكامل وقطارات مجسّمة وحواجز ومدينة نيون ذات عمق حقيقي تتنقل بين النهار والغروب والليل أثناء الركض. تُولَّد أنماط العوائق بضمان العدالة — يوجد دائمًا مسار للنجاة — فكل اصطدام سببه توقيتك لا جدار مستحيل. الوضع اللا نهائي مطاردة خالصة للأرقام، و40 مهمة تطلب المسافة والعملات والنجاة القريبة والقوى والنقاط الكبيرة، وتحدٍّ يومي يمنح كل لاعب المسار والهدف نفسيهما كل يوم مع تقويم شهري وهدايا سلسلة الأيام. العملات تشتري عدّائين جددًا وقوى بداية، وصناديق المهام تبقي المكافآت متدفقة. تقدمك محفوظ في متصفحك. بلا تحميل وبلا تسجيل — العب مجانًا على الهاتف والحاسوب.'},
-fr:{tapStart:'Touche pour commencer',tagline:'Évite les trains, ramasse les pièces et cours le plus loin possible !',play:'Jouer',missions:'Missions',daily:'Défi du jour',runners:'Coureurs',gifts:'Cadeaux & calendrier',chestReady:'Coffre prêt !',missionsNote:'Termine des missions pendant tes courses pour gagner des pièces. Un coffre s\'ouvre toutes les 10 missions !',yourCoins:'Tes pièces',close:'Fermer',retry:'↻ Recourir',menu:'Menu',pauseTitle:'Pause',resume:'Reprendre',chestTitle:'⭐ Coffre de missions !',claim:'🎁 Récupérer',
+fr:{loadingRunner:'Chargement du coureur…',chaseStarted:'Police à vos trousses ! Évitez un autre choc',escapedChase:'Vous avez semé la police !',tapStart:'Touche pour commencer',tagline:'Évite les trains, ramasse les pièces et cours le plus loin possible !',play:'Jouer',missions:'Missions',daily:'Défi du jour',runners:'Coureurs',gifts:'Cadeaux & calendrier',chestReady:'Coffre prêt !',missionsNote:'Termine des missions pendant tes courses pour gagner des pièces. Un coffre s\'ouvre toutes les 10 missions !',yourCoins:'Tes pièces',close:'Fermer',retry:'↻ Recourir',menu:'Menu',pauseTitle:'Pause',resume:'Reprendre',chestTitle:'⭐ Coffre de missions !',claim:'🎁 Récupérer',
 score:'Score',best:'Record',dist:'Distance',coinsEarned:'Pièces',newBest:'🎉 Nouveau record !',runOver:'🏁 Course terminée !',crashed:'💥 Crash !',dailyWin:'🏆 Défi du jour réussi !',dailyTarget:'Objectif du jour',target:'Objectif',nearMiss:'Frôlé +25',shieldSaved:'🛡 Le bouclier t\'a sauvé !',powerNames:{magnet:'🧲 Aimant',shield:'🛡 Bouclier',sneakers:'👟 Super baskets',jetpack:'🚀 Jetpack'},
-charNames:['Nova','Violette','Soleil','Gingembre','Robo','Moustache'],owned:'Choisi',select:'Choisir',
+charNames:['Nova','Violette','Sunny','Ginger','Azure','Jade'],owned:'Choisi',select:'Choisir',
 missionText:{distRun:'Cours {n} m en une course',coinsRun:'Ramasse {n} pièces en une course',scoreRun:'Marque {n} points en une course',nearRun:'{n} frôlements en une course',powerRun:'Utilise {n} pouvoirs en une course',distTotal:'Cours {n} m au total',coinsTotal:'Ramasse {n} pièces au total',runs:'Termine {n} courses'},
 missionDone:'🎯 Mission terminée ! +{n} 🪙',chestText:'Tu as terminé {n} missions ! Le coffre contient {c} pièces et un pouvoir de départ.',chestClaimed:'+{c} 🪙 et un pouvoir de départ !',
 giftReady:'Ton cadeau du jour est prêt — jour {n} de ta série !',giftClaimed:'+{n} 🪙 récupérées ! Reviens demain pour agrandir ta série.',giftDone:'Cadeau du jour récupéré. Série : {n} jour(s). Objectif du défi : {t}.',
@@ -184,7 +184,7 @@ statsLine:'Record <b>{b}</b> · Distance max <b>{d} m</b> · Courses <b>{r}</b> 
 overLine:'Score <b>{s}</b> · Distance <b>{d} m</b> · Pièces <b>+{c} 🪙</b><br>Record <b>{b}</b>',
 headstart:'Pouvoir de départ',notEnough:'Pas assez de pièces !',bought:'{n} prêt pour ta prochaine course !',go:'GO !',getReady:'Prêt…',
 long:'Les voies de la ville t\'appellent ! Subway Sprint est un jeu de course sans fin gratuit à jouer en ligne : cours sur trois voies de métro, change de voie pour éviter les trains, saute les barrières, glisse sous les panneaux et ramasse toutes les pièces. Plus tu cours, plus ça va vite — enchaîne les frôlements, vole au jetpack dans les traînées de pièces et laisse l\'aimant aspirer l\'or. Bats ton record, termine 40 missions de jour, au coucher du soleil et de nuit, relève un défi quotidien et dépense tes pièces pour 6 coureurs — tout est sauvegardé dans ton navigateur, sans téléchargement ni compte, appuie sur Jouer.',
-how:'Comment jouer : glisse ou utilise les flèches pour changer de voie, glisse vers le haut ou appuie sur Espace pour sauter, glisse vers le bas pour glisser. Les barrières et les cônes se sautent, les panneaux suspendus se passent en glissant, et les trains bloquent toute leur voie — change de voie ou prends un bouclier ! Les pièces augmentent ton score et ton portefeuille. Les pouvoirs sur la voie donnent un aimant à pièces, un bouclier anti-crash, des super baskets pour des sauts géants ou un vol en jetpack. Les frôlements et les longs vols rapportent des bonus. Les missions se terminent pendant n\'importe quelle course, et toutes les 10 missions un coffre de pièces s\'ouvre.',
+how:'Comment jouer : glisse ou utilise les flèches pour changer de voie, glisse vers le haut ou appuie sur Espace pour sauter, glisse vers le bas pour glisser. Après un premier choc, évite un autre choc pendant 12 secondes pour semer la police et son chien. Les barrières et les cônes se sautent, les panneaux suspendus se passent en glissant, et les trains bloquent toute leur voie — change de voie ou prends un bouclier ! Les pièces augmentent ton score et ton portefeuille. Les pouvoirs sur la voie donnent un aimant à pièces, un bouclier anti-crash, des super baskets pour des sauts géants ou un vol en jetpack. Les frôlements et les longs vols rapportent des bonus. Les missions se terminent pendant n\'importe quelle course, et toutes les 10 missions un coffre de pièces s\'ouvre.',
 detailsTitle:'À propos de Subway Sprint',details:'Subway Sprint est un runner sans fin à 3 voies dans le style des célèbres jeux de métro, reconstruit pour le navigateur en vraie 3D temps réel : six coureurs entièrement animés, des trains volumétriques et une ville néon avec une vraie profondeur qui passe du jour au coucher du soleil puis à la nuit pendant ta course. Les obstacles sont générés avec une garantie d\'équité — un chemin de survie existe toujours — donc chaque crash vient de ton timing, jamais d\'un mur impossible. Le mode sans fin est une pure chasse au record ; 40 missions demandent distance, pièces, frôlements, pouvoirs et gros scores ; et un défi quotidien donne à chaque joueur la même piste et le même objectif chaque jour, avec calendrier mensuel et cadeaux de série. Les pièces achètent de nouveaux coureurs et des pouvoirs de départ, et les coffres de missions font pleuvoir les récompenses. Ta progression est sauvegardée dans ton navigateur. Sans téléchargement ni inscription — joue gratuitement sur mobile et ordinateur.'}
 };
 let lang='en';
@@ -203,9 +203,9 @@ lang=['en','ar','fr'].includes(document.documentElement.lang)?document.documentE
 
 // ---------- Assets & audio ----------
 const SFX={};
-const enhanced=new Set(['step','jump','slide','land','crash']);
-const volumes={step:.38,jump:.54,slide:.62,land:.57,crash:.82,coin:.65,horn:.52,whoosh:.48};
-['coin','jump','slide','whoosh','crash','powerup','click','chest','win','gameover','shield','step','land','horn'].forEach(n=>{
+const enhanced=new Set(['step','jump','slide','land','crash','pain']);
+const volumes={step:.38,jump:.54,slide:.62,land:.57,crash:.70,pain:.64,coin:.65,horn:.52,whoosh:.48};
+['coin','jump','slide','whoosh','crash','powerup','click','chest','win','gameover','shield','step','land','horn','pain'].forEach(n=>{
   const count=n==='coin'||n==='step'?3:1;
   SFX[n]={next:0,pool:Array.from({length:count},()=>{
     const a=new Audio(AUD+n+(enhanced.has(n)?'-v2':'')+'.mp3');a.preload='auto';a.volume=volumes[n]??.72;return a;
@@ -269,7 +269,7 @@ let lane=1,lanePos=1,laneVel=0,jumpH=0,vy=0,rolling=0,menuScroll=0;
 let rows=[],coinsArr=[],powersArr=[],nextRowDist=60,nextCoinDist=30;
 let pow={magnet:0,shield:false,sneakers:0,jetpack:0};
 let themeIdx=0,trailT=0,readyT=0,dailyTargetScore=0,themeLock=-1;
-let dead=false,dtScale=1,crashType='',crashDirection=1,crashTravel=0;
+let dead=false,dtScale=1,crashType='',crashDirection=1,crashTravel=0,fallKind='',impactSpeed=13.5,chaseTime=0,stumbleT=0,hitGrace=0;
 let inputBuf=makeBuffer(),clockT=0,fovPulse=0,camDip=0,landSquash=0;
 let view=null;
 
@@ -312,10 +312,14 @@ function spawnCoins(d){
   }
 }
 function startRun(m){
+  if(!view||!view.streetRunner.mixer){
+    if(view&&view.streetRunner.loadError)view.streetRunner.load();
+    note(t('loadingRunner'));return;
+  }
   mode=m;
   rng=(m==='daily')?mulberry32(hashStr('subway-track-'+dailySeedStr)):Math.random;
   playerDist=0;speed=13.5;score=0;runCoins=0;runNear=0;runPowers=0;airTime=0;
-  lane=1;lanePos=1;laneVel=0;jumpH=0;vy=0;rolling=0;dead=false;dtScale=1;crashType="";crashTravel=0;inputBuf=makeBuffer();touchStart=null;
+  lane=1;lanePos=1;laneVel=0;jumpH=0;vy=0;rolling=0;dead=false;dtScale=1;crashType="";crashTravel=0;fallKind="";chaseTime=0;stumbleT=0;hitGrace=0;inputBuf=makeBuffer();touchStart=null;
   rows=[];coinsArr=[];powersArr=[];
   nextRowDist=55;nextCoinDist=24;
   if(m==='endless'){
@@ -347,18 +351,33 @@ function applyPower(type,headstart){
   else if(type==='jetpack')pow.jetpack=4.2;
   if(!headstart){runPowers++;save.life.powers++;}
 }
-function crash(){
-  if(pow.jetpack>0)return false;
+function hitObstacle(type,row,hitLane){
+  if(pow.jetpack>0||hitGrace>0)return false;
   if(pow.shield){
     pow.shield=false;sfx('shield');note(t('shieldSaved'));buzz(60);
-    if(view){view.shake(0.14,0.25);view.burst(0x7dd3fc,16);}
+    if(view){view.shake(.14,.25);view.burst(0x7dd3fc,16);}
+    row.cells[hitLane]=null;
     return false;
   }
-  return true;
+  impactSpeed=speed;
+  crashDirection=laneVel<-.15?-1:laneVel>.15?1:hitLane===2?-1:1;
+  fallKind=Math.abs(laneVel)>1.2?'side':jumpH>.35?'air':type==='train'?'direct':type==='overhead'?'head':'trip';
+  if(chaseTime>0)return true;
+  chaseTime=12;stumbleT=.42;hitGrace=.78;
+  speed=Math.max(13.5,speed*.78);
+  inputBuf=makeBuffer();sfx('pain',1.08);sfx('crash',1.15);buzz([45,30,45]);
+  note(t('chaseStarted'));
+  if(view){view.impact(type);view.shake(.16,.3);}
+  if(type==='train'){
+    // Preserve the train and move to a genuinely open neighboring lane.
+    const safe=[0,1,2].filter(l=>row.cells[l]!=='train').sort((a,b)=>Math.abs(a-hitLane)-Math.abs(b-hitLane))[0];
+    if(safe!==undefined){lane=safe;laneVel=(safe-lanePos)*4;}
+  }else row.cells[hitLane]=null;
+  return false;
 }
 function endRun(crashed,type){
-  state='over';dead=crashed;crashType=type||'';crashDirection=laneVel<-.1?-1:laneVel>.1?1:lane===2?-1:1;crashTravel=0;inputBuf=makeBuffer();touchStart=null;musicOn(false);
-  sfx(crashed?'crash':'gameover');
+  state='over';dead=crashed;crashType=type||'';crashTravel=0;inputBuf=makeBuffer();touchStart=null;musicOn(false);
+  sfx(crashed?'crash':'gameover');if(crashed)sfx('pain',.90);
   if(crashed){buzz([50,35,90]);dtScale=1;
     if(view){view.deadAt=view.time;view.shake(type==='train'?.32:.21,.40);view.impact(type);}
 
@@ -397,7 +416,7 @@ function endRun(crashed,type){
   if(mode==='daily')html+='<br>'+t('dailyTarget')+': <b>'+dailyTargetScore+'</b>';
   for(const def of newly)html+='<br>'+fmt(t('missionDone'),{n:def.reward});
   $('overText').innerHTML=html;
-  setTimeout(()=>{if(state==='over'){showOverlay('overOverlay');if(crashed&&(newBest||dailyWin||newly.length)){sfx('win');confetti();}}},crashed?1250:650);
+  setTimeout(()=>{if(state==='over'){showOverlay('overOverlay');if(crashed&&(newBest||dailyWin||newly.length)){sfx('win');confetti();}}},crashed?1500:650);
   refreshMenu();
 }
 function confetti(){if(view)view.confettiRain();}
@@ -451,6 +470,9 @@ function update(dt){
     return;
   }
   if(state!=='running')return;
+  const wasChased=chaseTime>0;
+  chaseTime=Math.max(0,chaseTime-dt);stumbleT=Math.max(0,stumbleT-dt);hitGrace=Math.max(0,hitGrace-dt);
+  if(wasChased&&chaseTime===0)note(t('escapedChase'));
   const act=bufferTake(inputBuf,clockT,canExecute);
   if(act)execute(act);
   speed=Math.min(33,speed+dt*0.32);
@@ -498,7 +520,7 @@ function update(dt){
     if(Math.abs(rel)<1.3&&Math.abs(p.lane-lanePos)<0.6&&jumpH<2.6){
       p.got=true;applyPower(p.type,false);sfx('powerup');buzz(40);
       note(t('powerNames')[p.type]);
-      if(view)view.burst(0xffd94d,16);
+      if(view){view.burst(0xffd94d,16);view.pulse(0xffd94d);}
     }
   }
   for(const r of rows){
@@ -512,8 +534,7 @@ function update(dt){
       const inZone=front<0.7&&front>-len-0.2;
       if(inZone&&Math.abs(l-lanePos)<0.52){
         if(collides(type,jumpH,rolling>0,flying)){
-          if(crash()){endRun(true,type);return;}
-          else{r.cells[l]=null;}
+          if(hitObstacle(type,r,l)){endRun(true,type);return;}
         }
       }
       if(!r['nm'+l]&&front<-0.4&&front>-2&&Math.abs(l-lanePos)>=0.6&&Math.abs(l-lanePos)<1.6&&type!=='train'){
@@ -566,14 +587,21 @@ function softDot(){
 class ParticlePool{
   constructor(scene,n,size,additive,soft){
     this.n=n;this.pos=new Float32Array(n*3);this.col=new Float32Array(n*3);
-    this.vel=new Float32Array(n*3);this.life=new Float32Array(n);this.maxLife=new Float32Array(n);
+    this.vel=new Float32Array(n*3);this.life=new Float32Array(n);this.maxLife=new Float32Array(n);this.opacity=new Float32Array(n);
     this.grav=new Float32Array(n);this.head=0;
     const g=new THREE.BufferGeometry();
     g.setAttribute('position',new THREE.BufferAttribute(this.pos,3));
     g.setAttribute('color',new THREE.BufferAttribute(this.col,3));
+    g.setAttribute('particleAlpha',new THREE.BufferAttribute(this.opacity,1));
     const m=new THREE.PointsMaterial({size:size,vertexColors:true,transparent:true,opacity:0.95,
       map:soft?softDot():null,alphaTest:soft?0.01:0,
       depthWrite:false,blending:additive?THREE.AdditiveBlending:THREE.NormalBlending,sizeAttenuation:true});
+    m.onBeforeCompile=shader=>{
+      shader.vertexShader='attribute float particleAlpha; varying float vParticleAlpha;\n'+shader.vertexShader;
+      shader.vertexShader=shader.vertexShader.replace('#include <color_vertex>','#include <color_vertex>\nvParticleAlpha=particleAlpha;');
+      shader.fragmentShader='varying float vParticleAlpha;\n'+shader.fragmentShader;
+      shader.fragmentShader=shader.fragmentShader.replace('#include <color_fragment>','#include <color_fragment>\ndiffuseColor.a*=vParticleAlpha;');
+    };
     this.points=new THREE.Points(g,m);this.points.frustumCulled=false;
     for(let i=0;i<n;i++){this.pos[i*3+1]=-50;}
     scene.add(this.points);
@@ -581,14 +609,15 @@ class ParticlePool{
   spawn(x,y,z,vx,vy,vz,life,color,grav){
     const i=this.head;this.head=(this.head+1)%this.n;
     this.pos.set([x,y,z],i*3);this.vel.set([vx,vy,vz],i*3);
-    const c=new THREE.Color(color);this.col.set([c.r,c.g,c.b],i*3);
+    const c=new THREE.Color(color);this.col.set([c.r,c.g,c.b],i*3);this.opacity[i]=1;
     this.life[i]=life;this.maxLife[i]=life;this.grav[i]=grav||0;
   }
   update(dt){
     for(let i=0;i<this.n;i++){
       if(this.life[i]<=0)continue;
       this.life[i]-=dt;
-      if(this.life[i]<=0){this.pos[i*3+1]=-50;continue;}
+      if(this.life[i]<=0){this.pos[i*3+1]=-50;this.opacity[i]=0;continue;}
+      this.opacity[i]=Math.min(1,this.life[i]/.18);
       this.vel[i*3+1]-=this.grav[i]*dt;
       this.pos[i*3]+=this.vel[i*3]*dt;
       this.pos[i*3+1]+=this.vel[i*3+1]*dt;
@@ -596,6 +625,7 @@ class ParticlePool{
     }
     this.points.geometry.attributes.position.needsUpdate=true;
     this.points.geometry.attributes.color.needsUpdate=true;
+    this.points.geometry.attributes.particleAlpha.needsUpdate=true;
   }
 }
 
@@ -621,7 +651,7 @@ class View3D{
     this.themeCur=JSON.parse(JSON.stringify(THEMES3[0]));
     this.themeFrom=null;this.themeTo=THEMES3[0];this.themeT=1;
     this.shakeMag=0;this.shakeT=0;this.phase=0;this.prevStepSin=0;this.time=0;
-    this.floaters=[];this.impactFlash=0;
+    this.floaters=[];this.impactFlash=0;this.chaseZoom=0;
     this.flashEl=document.createElement('div');
     this.flashEl.style.cssText='position:absolute;inset:0;pointer-events:none;opacity:0;z-index:4;background:radial-gradient(ellipse at center,transparent 35%,#c14c3a99 100%);';
     container.appendChild(this.flashEl);
@@ -717,6 +747,7 @@ class View3D{
     this.footbridge=RailScenery.footbridge();
     S.add(this.footbridge);
     this.streetDetails=[];this.cityCars=[];
+    this.chase=new SubwayChase(S,MODELS);
     const roadMat=new THREE.MeshLambertMaterial({color:0x333b43});
     const stripeMat=new THREE.MeshLambertMaterial({color:0xa8aeac});
     for(const side of [-1,1]){
@@ -733,6 +764,21 @@ class View3D{
         this.cityCars.push({car,side,phase:i*44+ (side>0?8:0),speed:5+i*1.4});
       }
     }
+    new THREE.GLTFLoader().load(MODELS+'city-car.glb',gltf=>{
+      const bounds=new THREE.Box3().setFromObject(gltf.scene),size=bounds.getSize(new THREE.Vector3());
+      const scale=1.72/Math.max(size.x,.1);
+      const palette=[0x718dba,0xd1a15c,0xbabfc2,0x9a4349,0x567f73,0x494e5e];
+      for(const [index,item] of this.cityCars.entries()){
+        const model=gltf.scene.clone(true);model.scale.setScalar(scale);
+        model.position.y=-bounds.min.y*scale+.04;
+        model.traverse(o=>{
+          if(!o.isMesh)return;
+          if(Array.isArray(o.material))o.material=o.material.map(m=>{const copy=m.clone();if(copy.name.startsWith('Car_Paint'))copy.color.setHex(palette[index]);return copy;});
+          else{const copy=o.material.clone();if(copy.name.startsWith('Car_Paint'))copy.color.setHex(palette[index]);o.material=copy;}
+        });
+        item.car.clear();item.car.add(model);
+      }
+    },undefined,error=>console.warn('Traffic model unavailable',error));
     // distant skyline silhouettes
     this.skylineMat=new THREE.MeshBasicMaterial({color:0x3a4a7a});
     for(let i=0;i<14;i++){
@@ -843,6 +889,10 @@ class View3D{
     this.sparkP=new ParticlePool(S,220,0.18,true,true);
     this.flameP=new ParticlePool(S,220,0.55,true,true);
     this.confettiP=new ParticlePool(S,320,0.22,false);
+    this.impactRings=Array.from({length:3},()=>{
+      const ring=new THREE.Mesh(new THREE.RingGeometry(.78,1,36),new THREE.MeshBasicMaterial({transparent:true,opacity:0,depthWrite:false,side:THREE.DoubleSide,color:0xffb66b}));
+      ring.rotation.x=-Math.PI/2;ring.visible=false;S.add(ring);return {ring,age:1};
+    });
     // wind streaks
     this.windN=42;this.windPos=new Float32Array(this.windN*6);this.windSeed=[];
     for(let i=0;i<this.windN;i++)this.windSeed.push({x:(Math.random()-0.5)*11,y:0.4+Math.random()*4.6,z:-Math.random()*40});
@@ -857,78 +907,13 @@ class View3D{
     this.blob.rotation.x=-Math.PI/2;this.blob.position.y=0.03;S.add(this.blob);
   }
   makeTrain(){return RailScenery.train(this.tex.glow);}
-  loadModel(idx){
-    if(!this.models)this.models={};
-    if(this.models[idx]!==undefined)return;
-    this.models[idx]=null; // loading
-    const loader=new THREE.GLTFLoader();
-    loader.load(MODELS+'runner-'+(idx+1)+'.glb',gltf=>{
-      const holder=new THREE.Group(); // lean/squash/flip applied here
-      const model=gltf.scene;
-      // Kenney Mini Characters (CC0): face +Z, 0.72 units tall. Travel is
-      // -Z, so rotate PI to show the back to the chase camera; scale to
-      // ~1.5 units to match the previous character's framing.
-      model.rotation.y=Math.PI;
-      model.scale.setScalar(2.05);
-      model.traverse(o=>{if(o.isMesh){o.frustumCulled=false;
-        if(o.material){o.material=o.material.clone();
-          // matte finish: kill the plastic-doll shine the owner flagged
-          if('roughness' in o.material)o.material.roughness=0.95;
-          if('metalness' in o.material)o.material.metalness=0;}}});
-      holder.add(model);
-      holder.visible=false;
-      this.char.root.add(holder);
-      const mixer=new THREE.AnimationMixer(model);
-      const actions={};
-      for(const clip of gltf.animations)actions[clip.name]=mixer.clipAction(clip);
-      this.models[idx]={holder,model,mixer,actions,current:null,flipT:1};
-      if(this.char.idx===idx)this.showModel(idx);
-    },undefined,()=>{this.models[idx]=false;}); // error: keep procedural fallback
-  }
-  showModel(idx){
-    for(let i=0;i<6;i++){const m=this.models&&this.models[i];
-      if(m&&m.holder)m.holder.visible=(i===idx);}
-    const m=this.models&&this.models[idx];
-    if(m&&m.holder)this.runner.group.visible=false;
-  }
-  setClip(m,name,loop,timeScale){
-    const next=m.actions[name];if(!next)return;
-    next.timeScale=timeScale||1;
-    if(m.current===next)return;
-    next.reset();
-    next.setLoop(loop?THREE.LoopRepeat:THREE.LoopOnce,loop?Infinity:1);
-    next.clampWhenFinished=!loop;
-    next.fadeIn(0.12);next.play();
-    if(m.current)m.current.fadeOut(0.12);
-    m.current=next;
-  }
   buildCharacter(idx){
-    if(this.runner){ // one character instance; outfits swap in place
-      this.runner.setOutfit(OUTFITS[idx]);
-      this.char.idx=idx;
-      this.char.tail.visible=(idx===5);
-      this.runner.group.visible=true;
-      this.streetRunner.setEnabled(idx===0);
-      for(let i=1;i<6;i++){
-        const m=this.models&&this.models[i];
-        if(m&&m.holder)m.holder.visible=false;
-      }
-      if(idx!==0){
-        if(this.models&&this.models[idx]&&this.models[idx].holder)this.showModel(idx);
-        else this.loadModel(idx);
-      }
-      return;
+    if(this.streetRunner){
+      this.char.idx=idx;this.streetRunner.setOutfit(idx);return;
     }
     const root=new THREE.Group();
-    // ChatGPT-generated articulated character (assets/js/runner-character.js).
-    // It faces +Z locally; our travel is -Z, so rotate PI to show the
-    // backpack/hood/cap to the chase camera. Roll flip matches gameplay 0.62s.
-    this.runner=createRunnerCharacter({outfit:OUTFITS[idx],rollDuration:0.62});
-    this.runner.group.rotation.y=Math.PI;
-    this.runner.group.scale.setScalar(1.07);
-    root.add(this.runner.group);
-    this.streetRunner=new StreetRunner(root,this.runner,MODELS+"nova.glb");
-    this.streetRunner.setEnabled(idx===0);
+    this.streetRunner=new StreetRunner(root,MODELS+"nova.glb");
+    this.streetRunner.setOutfit(idx);
     const mat=c=>new THREE.MeshLambertMaterial({color:c});
     // jetpack tanks on the back (world +Z, toward camera)
     const jet=new THREE.Group();jet.visible=false;
@@ -942,10 +927,6 @@ class View3D{
       noz.rotation.x=Math.PI;noz.position.set(sx,0.98,0.4);jet.add(noz);
     }
     root.add(jet);
-    // Whiskers tail (only for the cat runner)
-    const tail=new THREE.Mesh(new THREE.CylinderGeometry(0.045,0.07,0.8,8),mat(0x9aa3b2));
-    tail.position.set(0.14,0.62,0.42);tail.rotation.x=1.0;
-    tail.visible=(idx===5);root.add(tail);
     // shield bubble + magnet ring
     const bubble=new THREE.Mesh(new THREE.SphereGeometry(1.08,24,18),
       new THREE.MeshPhongMaterial({color:0x7dd3fc,transparent:true,opacity:0.28,
@@ -956,8 +937,8 @@ class View3D{
     ring.rotation.x=Math.PI/2.3;ring.position.y=0.98;ring.visible=false;root.add(ring);
     this.scene.add(root);
     this.stepT=0;this.stepSide=0;
-    this.char={root,jet,bubble,ring,tail,idx};
-    if(idx!==0)this.loadModel(idx);
+    this.char={root,jet,bubble,ring,idx};
+
   }
   setTheme(idx){this.themeFrom=JSON.parse(JSON.stringify(this.themeCur));this.themeTo=THEMES3[idx];this.themeT=0;}
   onRunStart(){this.setTheme(themeIdx);this.themeT=1;this.applyTheme(THEMES3[themeIdx]);this.buildCharacter(save.char);}
@@ -972,12 +953,16 @@ class View3D{
   burst(color,n){const p=this.playerPos();
     for(let i=0;i<n;i++){const a=Math.random()*6.28,v=1.6+Math.random()*3.2;
       this.sparkP.spawn(p.x,1+jumpH,0,Math.cos(a)*v,Math.random()*3.4,Math.sin(a)*v,0.5+Math.random()*0.4,color,6);}}
+  pulse(color){
+    const item=this.impactRings.find(x=>x.age>=.5)||this.impactRings[0],p=this.playerPos();
+    item.ring.position.set(p.x,.13,0);item.ring.material.color.setHex(color);item.ring.scale.setScalar(.18);item.ring.visible=true;item.age=0;
+  }
   impact(type){
-    this.impactFlash=1;this.dust(22);
+    this.impactFlash=1;this.dust(22);this.pulse(0xffb66b);
     const p=this.playerPos(),count=type==='train'?30:16;
     for(let i=0;i<count;i++){
       const angle=Math.random()*Math.PI*2,velocity=1.5+Math.random()*3.8;
-      this.sparkP.spawn(p.x,.5+jumpH+Math.random()*.5,0,Math.cos(angle)*velocity,1+Math.random()*3,Math.sin(angle)*velocity,.3+Math.random()*.35,0xffb85d,8);
+      this.sparkP.spawn(p.x,.32+jumpH+Math.random()*.45,0,Math.cos(angle)*velocity,1+Math.random()*3,Math.sin(angle)*velocity,.3+Math.random()*.35,0xffb85d,8);
     }
   }
   confettiRain(){
@@ -1139,6 +1124,12 @@ class View3D{
     this.coinStar.instanceMatrix.needsUpdate=true;
     this.animateCharacter(rawDt,t,spdF);
     // particles
+    for(const item of this.impactRings){
+      if(!item.ring.visible)continue;
+      item.age+=rawDt;const f=Math.min(1,item.age/.5);
+      item.ring.scale.setScalar(.18+f*1.9);item.ring.material.opacity=.60*(1-f);
+      item.ring.visible=f<1;
+    }
     this.impactFlash=Math.max(0,this.impactFlash-rawDt*3);
     this.flashEl.style.opacity=(this.impactFlash*.8).toFixed(3);
     this.dustP.update(rawDt);this.sparkP.update(rawDt);
@@ -1179,7 +1170,8 @@ class View3D{
     }
     const px=laneX3(lanePos);
     const camY=3.15+jumpH*0.42-camDip+(state==='menu'?Math.sin(t*0.7)*0.14:0);
-    this.camera.position.set(px*0.58+shX,camY+shY,6.6);
+    this.chaseZoom+=((chaseTime>0?1:0)-this.chaseZoom)*Math.min(1,rawDt*5);
+    this.camera.position.set(px*.58+shX,camY+shY+.26*this.chaseZoom,6.6+1.45*this.chaseZoom);
     this.camera.lookAt(px*0.86,1.25+jumpH*0.3,-9);
     this.camera.rotation.z+=-laneVel*0.02;
     // blob shadow
@@ -1205,6 +1197,7 @@ class View3D{
     // map gameplay state -> runner-character animation state
     let mode='idle',speedIn=0;
     if(dead&&state==='over')mode='crash';
+    else if(stumbleT>0&&state==='running'&&grounded){mode='stumble';speedIn=5.2;}
     else if(pow.jetpack>0&&state==='running')mode='jetpack';
     else if(rolling>0&&state==='running')mode='roll';
     else if(jumpH>0.04&&state==='running')mode='jump';
@@ -1212,7 +1205,7 @@ class View3D{
     else if(state==='menu'||state==='ready'){mode='run';speedIn=5.2;}
     else if(state==='over'){mode='idle';}
     // footsteps + foot dust synced to the character's stride cadence
-    if(state==='running'&&grounded&&rolling<=0){
+    if(state==='running'&&grounded&&rolling<=0&&stumbleT<=0){
       const cycles=Math.max(1.22,Math.min(2.45,1.22+speedIn*0.085));
       this.stepT-=rawDt;
       if(this.stepT<=0){
@@ -1229,31 +1222,13 @@ class View3D{
     if(pow.shield)ch.bubble.scale.setScalar(1+Math.sin(t*7)*0.05);
     ch.ring.visible=pow.magnet>0;
     if(pow.magnet>0)ch.ring.rotation.z=t*6;
-    const ankleS=pow.sneakers>0?1.35:1;
-    for(const leg of this.runner.joints.legs)leg.ankle.scale.setScalar(ankleS);
-    if(ch.tail.visible)ch.tail.rotation.z=Math.sin(t*6)*0.35;
-    // laneLean is character-local X; the character is rotated PI, so world
-    // lane velocity flips sign in local space.
     const motion={
-      mode:mode,
-      speed:speedIn,
-      laneLean:THREE.MathUtils.clamp(-laneVel*0.55,-1,1),
-      verticalVelocity:vy,
-      grounded:grounded,crashType,crashDirection
+      mode:mode,speed:speedIn,laneLean:THREE.MathUtils.clamp(-laneVel*.55,-1,1),
+      verticalVelocity:vy,grounded,crashType,crashDirection,fallKind,impactSpeed,stumbleT
     };
     const animationDt=state==='paused'?0:rawDt;
-    const m=this.models&&this.models[ch.idx];
-    if(m&&m.holder.visible){
-      if(mode==='crash')this.setClip(m,'die',false,1.05);
-      else if(mode==='jetpack')this.setClip(m,'fall',true,.7);
-      else if(mode==='roll')this.setClip(m,'crouch',true,1);
-      else if(mode==='jump')this.setClip(m,vy>.5?'jump':'fall',true,1);
-      else if(mode==='run')this.setClip(m,'sprint',true,Math.max(1.25,1.35+Math.max(0,speed-13.5)*.045));
-      else this.setClip(m,'idle',true,1);
-      m.mixer.update(animationDt);
-      m.holder.rotation.x=mode==='jetpack'?-.28:0;
-    }else if(this.runner.group.visible)this.runner.update(animationDt,motion);
     this.streetRunner.update(animationDt,motion,pow.sneakers>0);
+    this.chase.update(animationDt,chaseTime>0&&(state==='running'||state==='paused'||state==='over'),chaseTime,laneX3(lanePos),speed,state);
   }
 }
 
@@ -1279,6 +1254,7 @@ function updateHUD(){
   if(pow.sneakers>0)act.push('👟 '+Math.ceil(pow.sneakers));
   if(pow.jetpack>0)act.push('🚀 '+Math.ceil(pow.jetpack));
   if(mode==='daily'&&(state==='running'||state==='ready'))act.push('🎯 '+dailyTargetScore);
+  if(chaseTime>0)act.unshift('🚨 '+Math.ceil(chaseTime)+'s');
   $('hudPow').textContent=act.join(' · ');
 }
 function refreshMenu(){
@@ -1442,7 +1418,7 @@ function pauseGame(){
 $('pauseBtn').onclick=()=>{if(state==='running')pauseGame();};
 $('resumeBtn').onclick=()=>{hideOverlays();state='running';musicOn(true);};
 $('pauseRetryBtn').onclick=()=>startRun(mode);
-$('pauseMenuBtn').onclick=()=>{state='menu';menuScroll=playerDist;dead=false;pow={magnet:0,shield:false,sneakers:0,jetpack:0};showOverlay('startOverlay');refreshMenu();};
+$('pauseMenuBtn').onclick=()=>{state='menu';menuScroll=playerDist;dead=false;chaseTime=0;stumbleT=0;hitGrace=0;pow={magnet:0,shield:false,sneakers:0,jetpack:0};showOverlay('startOverlay');refreshMenu();};
 
 // ---------- Menu buttons ----------
 $('playBtn').onclick=()=>{goFullscreen();startRun('endless');};
@@ -1456,7 +1432,7 @@ $('charsCloseBtn').onclick=()=>{showOverlay('startOverlay');refreshMenu();};
 $('giftBtn').onclick=()=>{buildGifts();showOverlay('giftOverlay');};
 $('giftCloseBtn').onclick=()=>{showOverlay('startOverlay');refreshMenu();};
 $('overRetryBtn').onclick=()=>startRun(mode);
-$('overMenuBtn').onclick=()=>{state='menu';menuScroll=playerDist;dead=false;pow={magnet:0,shield:false,sneakers:0,jetpack:0};showOverlay('startOverlay');refreshMenu();};
+$('overMenuBtn').onclick=()=>{state='menu';menuScroll=playerDist;dead=false;chaseTime=0;stumbleT=0;hitGrace=0;pow={magnet:0,shield:false,sneakers:0,jetpack:0};showOverlay('startOverlay');refreshMenu();};
 
 // ---------- Input (low threshold, fires mid-swipe, buffered) ----------
 let touchStart=null;

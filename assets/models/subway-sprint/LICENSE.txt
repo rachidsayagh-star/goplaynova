@@ -6,3 +6,10 @@ Credit appreciated but not required: Kenney (kenney.nl).
 
 Nova: Michelle character from the Three.js Mixamo sample model, with retargeted run/idle clips from the Three.js Vanguard sample and original slide pose. Adobe Mixamo assets are used as part of the playable game.
 Source: https://github.com/mrdoob/three.js/tree/dev/examples/models/gltf
+
+City car: adapted from Car Concept © Eric Chadwick / Darmstadt Graphics Group GmbH (2024), Creative Commons Attribution 4.0. Exterior geometry simplified, interior/logo details removed and materials repainted.
+https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/CarConcept
+Dog: Belgian Malinois Dog, Mint, CC0 1.0; original static model rigged for an animated chase.
+https://mint.gg/free-3d-models/belgian-malinois-dog
+Officer: Vanguard model and Run clip from Three.js Mixamo sample, recolored as tactical police.
+https://github.com/mrdoob/three.js/tree/r128/examples/models/gltf
