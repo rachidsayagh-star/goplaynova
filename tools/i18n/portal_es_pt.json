@@ -1607,6 +1607,26 @@
      "Drag Diário"
     ]
    }
+  },
+  "perfume-atelier": {
+   "desc": {
+    "es": "Mezcla 16 esencias para crear perfumes de ensueño en 90 pedidos en 6 boutiques.",
+    "pt": "Mistura 16 essências para criar perfumes de sonho em 90 pedidos em 6 boutiques."
+   },
+   "tags": {
+    "es": [
+     "Juego de Perfume",
+     "Juego de Chicas",
+     "90 pedidos",
+     "Perfume del Día"
+    ],
+    "pt": [
+     "Jogo de Perfume",
+     "Jogo de Meninas",
+     "90 pedidos",
+     "Perfume do Dia"
+    ]
+   }
   }
  },
  "lang_names": {
