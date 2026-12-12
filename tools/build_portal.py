@@ -256,13 +256,16 @@ GAMES = [
      {"en": 'Restore 6 blooming gardens in a match-3 adventure: 120 levels, flower bombs, rainbow orbs and a daily puzzle.',
       "ar": 'رمّم 6 حدائق مزهرة في مغامرة مطابقة ثلاثية: 120 مستوى وقنابل زهور وكرات قوس قزح ولغز يومي.',
       "fr": 'Restaurez 6 jardins fleuris dans une aventure match-3 : 120 niveaux, bombes florales, orbes arc-en-ciel et puzzle quotidien.'}),
+    ("nova-golf-masters", "Nova Golf Masters", ["sports"], 5, True,
+     {"en": ['Golf', 'Sports', '60 Holes', 'Daily Hole', 'Tournament'], "ar": ['غولف', 'رياضة', '60 حفرة', 'حفرة يومية', 'بطولة'], "fr": ['Golf', 'Sport', '60 Trous', 'Trou du Jour', 'Tournoi']},
+     {"en": 'Swipe-aim golf across 60 holes and 6 courses: wind, spin, sand, water, slopes and tournament cups.', "ar": 'غولف بالسحب والتصويب عبر 60 حفرة و6 ملاعب: رياح ودوران ورمال وماء ومنحدرات وكؤوس بطولة.', "fr": 'Golf au glisser-viser sur 60 trous et 6 parcours : vent, effet, sable, eau, pentes et coupes de tournoi.'}),
 ]
 GAME = {g[0]: g for g in GAMES}
 SELECTION = ["jewel-quest", "subway-sprint", "bubble-pop-kingdom", "capybara-tycoon",
              "snake-arena", "knife-master", "fruit-merge", "mahjong-garden"]
 MOST_PLAYED = ["jewel-quest", "subway-sprint", "bubble-pop-kingdom", "mahjong-garden",
                "solitaire-royal", "snake-arena", "knife-master", "capybara-tycoon"]
-NEWEST = ["garden-gems", "mahjong-temple", "crystal-kingdoms", "museum-of-secrets", "word-groups", "nova-party-cards", "canyon-rally", "beat-maker-studio", "escape-room-mysteries", "coloring-book-studio", "penalty-kings", "monkey-mart-tycoon", "arrow-escape", "territory-io-arena", "hill-climb-nova", "burger-empire", "monster-survivors", "tower-defense-kingdom", "hidden-treasure", "fashion-studio", "parking-master", "basketball-duel", "word-quest", "capybara-tycoon", "screw-sort-master", "snake-arena",
+NEWEST = ["nova-golf-masters", "garden-gems", "mahjong-temple", "crystal-kingdoms", "museum-of-secrets", "word-groups", "nova-party-cards", "canyon-rally", "beat-maker-studio", "escape-room-mysteries", "coloring-book-studio", "penalty-kings", "monkey-mart-tycoon", "arrow-escape", "territory-io-arena", "hill-climb-nova", "burger-empire", "monster-survivors", "tower-defense-kingdom", "hidden-treasure", "fashion-studio", "parking-master", "basketball-duel", "word-quest", "capybara-tycoon", "screw-sort-master", "snake-arena",
           "knife-master", "fruit-merge", "block-nova"]
 
 # slug -> tint, icon svg path, names, short desc, long desc per lang

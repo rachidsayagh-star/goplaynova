@@ -723,6 +723,28 @@
     "es": "Restaura 6 jardines en flor en una aventura match-3: 120 niveles, bombas florales, orbes arcoíris y puzle diario.",
     "pt": "Restaure 6 jardins floridos numa aventura match-3: 120 níveis, bombas florais, orbes arco-íris e quebra-cabeça diário."
    }
+  },
+  "nova-golf-masters": {
+   "tags": {
+    "es": [
+     "Golf",
+     "Deportes",
+     "60 Hoyos",
+     "Hoyo Diario",
+     "Torneo"
+    ],
+    "pt": [
+     "Golfe",
+     "Esporte",
+     "60 Buracos",
+     "Buraco Diário",
+     "Torneio"
+    ]
+   },
+   "desc": {
+    "es": "Golf de arrastrar y apuntar en 60 hoyos y 6 campos: viento, efecto, arena, agua, pendientes y copas.",
+    "pt": "Golfe de arrastar e mirar em 60 buracos e 6 campos: vento, efeito, areia, água, inclinações e taças."
+   }
   }
  },
  "lang_names": {
