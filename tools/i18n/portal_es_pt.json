@@ -1853,6 +1853,26 @@
      "Caça Diária"
     ]
    }
+  },
+  "aqua-flow-pipe-puzzles": {
+   "desc": {
+    "es": "Gira las tuberías y guía el agua hasta cada desagüe: 120 niveles, 6 mundos, reto diario.",
+    "pt": "Gire os canos e guie a água até cada ralo: 120 níveis, 6 mundos, desafio diário."
+   },
+   "tags": {
+    "es": [
+     "Puzzle",
+     "Tuberías",
+     "120 niveles",
+     "Reto diario"
+    ],
+    "pt": [
+     "Puzzle",
+     "Canos",
+     "120 níveis",
+     "Desafio diário"
+    ]
+   }
   }
  },
  "lang_names": {
