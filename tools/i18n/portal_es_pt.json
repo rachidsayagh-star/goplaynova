@@ -1627,6 +1627,26 @@
      "Perfume do Dia"
     ]
    }
+  },
+  "mahjong-rivers": {
+   "desc": {
+    "es": "Combina parejas de fichas de mahjong en columnas de río en 120 niveles y 6 ríos ilustrados.",
+    "pt": "Combine pares de peças de mahjong em colunas de rio em 120 níveis e 6 rios ilustrados."
+   },
+   "tags": {
+    "es": [
+     "Juego de Mahjong",
+     "Combinar Fichas",
+     "120 Niveles",
+     "Tablero Diario"
+    ],
+    "pt": [
+     "Jogo de Mahjong",
+     "Combinar Peças",
+     "120 Níveis",
+     "Tabuleiro Diário"
+    ]
+   }
   }
  },
  "lang_names": {
