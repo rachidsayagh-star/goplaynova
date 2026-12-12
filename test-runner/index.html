@@ -52,7 +52,7 @@
     <p id="finalScore">Score 0</p>
     <button class="bigBtn" id="againBtn">▶ Run again</button>
   </div>
-  <div id="license">Prototype v5 · “Ziko” original character design by Baxter · PNG city · Cars: Kenney CC0 · Three.js MIT</div>
+  <div id="license">Prototype v6 · “Ziko” clothed character (hoodie, trousers, cap, backpack) · PNG city · Cars: Kenney CC0 · Three.js MIT</div>
 </div></div>
 
 <script src="../assets/js/three.min.js"></script>
@@ -484,72 +484,129 @@ var sfx={
 var pivot=new THREE.Group();scene.add(pivot);
 var mixer=null,actions={},weights={idle:1,run:0},modelReady=false;
 function addAccessories(model){
-  // "Ziko" — Baxter's invented character: original design dressed onto a
-  // Mixamo skeleton (base body only; identity = outfit/accessories/colors).
-  // Teal hoodie torso shell, backwards orange cap, violet backpack with
-  // yellow star, magenta sneakers, wristband. Bone space is centimetres
-  // (armature scale 0.01), so accessory groups scale x100. Xbot faces +z
-  // natively and the model is turned 180deg, so in bone-local space the
-  // character's BACK is local -z (bone +z maps to world -z after the turn).
-  function bone(name){var f=null;model.traverse(function(o){if(o.name===name)f=o});return f}
+  // "Ziko" v6 — original outfit built as garment meshes on the skeleton.
+  // ROOT CAUSE of v5 nude mannequin: GLTFLoader sanitizes node names
+  // (THREE.PropertyBinding.sanitizeNodeName strips ':'), so looking up
+  // 'mixamorig:Head' found NOTHING and zero garments were ever added.
+  // Lookup here is punctuation-insensitive.
+  // Bone-local space: centimetres, identity bind rotations; arms run
+  // along +/-X, legs along -Y, spine +Y, character faces native +Z
+  // (back = native -Z). Accessory groups scale x100 (armature is 0.01),
+  // so garment sizes below are in metres.
+  function bone(name){
+    var want=name.replace(/[^a-z0-9]/gi,'').toLowerCase(),f=null;
+    model.traverse(function(o){
+      if(o.name&&o.name.replace(/[^a-z0-9]/gi,'').toLowerCase()===want)f=o;
+    });
+    return f;
+  }
   function acc(parent){var g=new THREE.Group();g.scale.setScalar(100);parent.add(g);return g}
-  var teal=lam(0x00a8a8),orange=lam(0xff7b1c),violet=lam(0x7c3aed),
-      magenta=lam(0xec008c),yellow=lam(0xffc400),white=lam(0xffffff),dark=lam(0x232946);
+  function mesh(parent,geo,mat,x,y,z,rx,ry,rz){
+    var m=new THREE.Mesh(geo,mat);m.position.set(x||0,y||0,z||0);
+    m.rotation.set(rx||0,ry||0,rz||0);m.frustumCulled=false;parent.add(m);return m;
+  }
+  var teal=lam(0x0097a7),tealD=lam(0x006978),orange=lam(0xff7b1c),
+      violet=lam(0x7c3aed),violetD=lam(0x5b21b6),magenta=lam(0xec008c),
+      yellow=lam(0xffc400),white=lam(0xffffff),navy=lam(0x1e2a78),
+      navyD=lam(0x171d38),brown=lam(0x4a2c17),cyan=lam(0x06b6d4);
+  var added=0;
+  // ---- head: backwards cap + hair at the back ----
   var head=bone('mixamorig:Head');
-  if(head){var cap=acc(head);
-    var dome=new THREE.Mesh(new THREE.SphereGeometry(0.135,18,12,0,Math.PI*2,0,Math.PI*0.55),orange);
-    dome.position.set(0,0.145,0);cap.add(dome);
-    var brim=new THREE.Mesh(new THREE.BoxGeometry(0.17,0.02,0.16),magenta); // backwards cap
-    brim.position.set(0,0.165,-0.17);brim.rotation.x=0.18;cap.add(brim);
-    var button=new THREE.Mesh(new THREE.SphereGeometry(0.032,10,8),yellow);
-    button.position.set(0,0.285,0);cap.add(button);
+  if(head){added++;var cap=acc(head);
+    mesh(cap,new THREE.SphereGeometry(0.148,20,14,0,Math.PI*2,0,Math.PI*0.58),orange,0,0.105,0);
+    mesh(cap,new THREE.CylinderGeometry(0.15,0.155,0.045,20),magenta,0,0.105,0); // cap band
+    mesh(cap,new THREE.BoxGeometry(0.19,0.022,0.19),magenta,0,0.125,-0.20,0.22,0,0); // backwards brim
+    mesh(cap,new THREE.SphereGeometry(0.035,10,8),yellow,0,0.25,0); // button
+    mesh(cap,new THREE.BoxGeometry(0.21,0.20,0.07),brown,0,-0.06,-0.115); // hair back panel (face stays clear)
+    [-0.125,0.125].forEach(function(x){mesh(cap,new THREE.BoxGeometry(0.045,0.16,0.14),brown,x,-0.04,-0.03)}); // side hair
   }
+  // ---- torso: hoodie shell + folds + backpack ----
   var spine=bone('mixamorig:Spine2');
-  if(spine){var torso=acc(spine);
-    var hoodie=new THREE.Mesh(new THREE.CylinderGeometry(0.205,0.235,0.52,14),teal);
-    hoodie.position.set(0,-0.08,0);hoodie.scale.z=0.78;torso.add(hoodie);
-    var hem=new THREE.Mesh(new THREE.CylinderGeometry(0.24,0.245,0.09,14),orange);
-    hem.position.set(0,-0.33,0);hem.scale.z=0.78;torso.add(hem);
-    var hood=new THREE.Mesh(new THREE.TorusGeometry(0.13,0.055,10,18),orange);
-    hood.position.set(0,0.24,-0.05);hood.rotation.x=Math.PI/2.4;torso.add(hood);
-    var bag=new THREE.Mesh(new THREE.BoxGeometry(0.34,0.46,0.19),violet);
-    bag.position.set(0,-0.02,-0.27);torso.add(bag);
-    var flap=new THREE.Mesh(new THREE.BoxGeometry(0.36,0.17,0.21),magenta);
-    flap.position.set(0,0.19,-0.27);torso.add(flap);
-    var star=new THREE.Mesh(new THREE.CylinderGeometry(0.075,0.075,0.03,5),yellow);
-    star.position.set(0,-0.05,-0.375);star.rotation.x=Math.PI/2;torso.add(star);
-    var pocket=new THREE.Mesh(new THREE.BoxGeometry(0.22,0.16,0.05),cyanPocket());
-    pocket.position.set(0,-0.24,-0.36);torso.add(pocket);
-    function cyanPocket(){return lam(0x06b6d4)}
+  if(spine){added++;var torso=acc(spine);
+    var hoodie=mesh(torso,new THREE.CylinderGeometry(0.235,0.275,0.60,18),teal,0,-0.10,0);
+    hoodie.scale.z=0.80;
+    var chest=mesh(torso,new THREE.SphereGeometry(0.245,18,12),teal,0,0.16,0);
+    chest.scale.set(1.08,0.72,0.82); // shoulders/chest volume
+    // fabric fold rings (bends/folds Rachid asked to inspect)
+    [[0.10,0.252],[-0.02,0.262],[-0.15,0.272]].forEach(function(f){
+      var ring=mesh(torso,new THREE.TorusGeometry(f[1],0.016,8,24),tealD,0,f[0],0,Math.PI/2,0,0);
+      ring.scale.y=0.80;
+    });
+    var hem=mesh(torso,new THREE.CylinderGeometry(0.278,0.285,0.10,18),orange,0,-0.38,0);
+    hem.scale.z=0.80; // ribbed hem band
+    var hood=mesh(torso,new THREE.TorusGeometry(0.145,0.065,10,20),orange,0,0.27,-0.06,Math.PI/2.3,0,0);
+    mesh(torso,new THREE.BoxGeometry(0.045,0.52,0.03),yellow,0,-0.08,0.205); // front zipper
+    mesh(torso,new THREE.BoxGeometry(0.24,0.15,0.05),tealD,0,-0.28,0.19,0.15,0,0); // kangaroo pocket
+    // backpack (native -Z = back, faces camera)
+    mesh(torso,new THREE.BoxGeometry(0.36,0.46,0.22),violet,0,-0.12,-0.31);
+    mesh(torso,new THREE.BoxGeometry(0.38,0.15,0.24),magenta,0,0.10,-0.31); // flap
+    mesh(torso,new THREE.BoxGeometry(0.38,0.07,0.24),violetD,0,-0.33,-0.31); // base band
+    mesh(torso,new THREE.CylinderGeometry(0.08,0.08,0.035,5),yellow,0,-0.08,-0.435,Math.PI/2,0,0); // star
+    mesh(torso,new THREE.BoxGeometry(0.24,0.16,0.06),cyan,0,-0.24,-0.43); // front pocket
+    [-0.17,0.17].forEach(function(x){ // shoulder straps over the hoodie
+      mesh(torso,new THREE.BoxGeometry(0.07,0.055,0.36),violetD,x,0.285,-0.07,0.18,0,0);
+      mesh(torso,new THREE.BoxGeometry(0.07,0.30,0.04),violetD,x,0.10,0.20,0.08,0,0);
+    });
   }
-  var hips=bone('mixamorig:Hips');
-  if(hips){var shorts=acc(hips);
-    var sh=new THREE.Mesh(new THREE.CylinderGeometry(0.235,0.26,0.34,14),dark);
-    sh.position.set(0,-0.16,0);sh.scale.z=0.8;shorts.add(sh);
-    var belt=new THREE.Mesh(new THREE.CylinderGeometry(0.24,0.24,0.07,14),yellow);
-    belt.position.set(0,0.02,0);belt.scale.z=0.8;shorts.add(belt);
-  }
-  ['mixamorig:LeftFoot','mixamorig:RightFoot'].forEach(function(fn){
-    var foot=bone(fn);if(!foot)return;var shoe=acc(foot);
-    var fq=new THREE.Quaternion();foot.getWorldQuaternion(fq);
-    shoe.quaternion.copy(fq.invert());
-    var sole=new THREE.Mesh(new THREE.BoxGeometry(0.12,0.05,0.32),white);
-    sole.position.set(0,-0.075,-0.05);shoe.add(sole);
-    var upper=new THREE.Mesh(new THREE.BoxGeometry(0.115,0.085,0.26),magenta);
-    upper.position.set(0,-0.02,-0.04);shoe.add(upper);
-    var toe=new THREE.Mesh(new THREE.BoxGeometry(0.12,0.06,0.09),yellow);
-    toe.position.set(0,-0.035,-0.19);shoe.add(toe);
+  // ---- sleeves: upper arm + forearm + cuffs, following each arm bone ----
+  [['mixamorig:LeftArm','mixamorig:LeftForeArm',1],
+   ['mixamorig:RightArm','mixamorig:RightForeArm',-1]].forEach(function(cfg){
+    var up=bone(cfg[0]),fo=bone(cfg[1]),sg=cfg[2];
+    if(up){added++;var sl=acc(up);
+      mesh(sl,new THREE.SphereGeometry(0.125,16,12),teal,0,0,0); // shoulder cap
+      mesh(sl,new THREE.CylinderGeometry(0.098,0.088,0.32,14),teal,sg*0.15,0,0,0,0,Math.PI/2);
+      [0.07,0.16,0.24].forEach(function(d){ // sleeve fold rings
+        mesh(sl,new THREE.TorusGeometry(0.096-d*0.03,0.013,8,18),tealD,sg*d,0,0,0,Math.PI/2,0);
+      });
+    }
+    if(fo){added++;var fs=acc(fo);
+      mesh(fs,new THREE.SphereGeometry(0.09,14,10),teal,0,0,0); // elbow volume, no skin poke-through
+      mesh(fs,new THREE.CylinderGeometry(0.082,0.072,0.28,14),teal,sg*0.13,0,0,0,0,Math.PI/2);
+      mesh(fs,new THREE.CylinderGeometry(0.078,0.078,0.07,14),orange,sg*0.26,0,0,0,0,Math.PI/2); // cuff
+      mesh(fs,new THREE.TorusGeometry(0.080,0.012,8,18),tealD,sg*0.10,0,0,0,Math.PI/2,0); // elbow fold
+    }
   });
-  var wrist=bone('mixamorig:RightHand');
-  if(wrist){var band=acc(wrist);
-    var tor=new THREE.Mesh(new THREE.TorusGeometry(0.05,0.02,8,16),yellow);
-    tor.rotation.x=Math.PI/2;band.add(tor);
+  // ---- hips: trousers top + belt ----
+  var hips=bone('mixamorig:Hips');
+  if(hips){added++;var hp=acc(hips);
+    var top=mesh(hp,new THREE.CylinderGeometry(0.265,0.285,0.34,18),navy,0,-0.10,0);
+    top.scale.z=0.82;
+    var belt=mesh(hp,new THREE.CylinderGeometry(0.272,0.272,0.08,18),yellow,0,0.06,0);
+    belt.scale.z=0.82;
+    mesh(hp,new THREE.BoxGeometry(0.10,0.07,0.04),orange,0,0.06,0.225); // buckle
+    [-0.13,0.13].forEach(function(x){ // back pockets
+      mesh(hp,new THREE.BoxGeometry(0.13,0.14,0.04),navyD,x,-0.12,-0.225);
+    });
   }
-  var wristL=bone('mixamorig:LeftHand');
-  if(wristL){var bandL=acc(wristL);
-    var torL=new THREE.Mesh(new THREE.TorusGeometry(0.05,0.02,8,16),orange);
-    torL.rotation.x=Math.PI/2;bandL.add(torL);
-  }
+  // ---- trouser legs: thigh + shin + cuffs, following each leg bone ----
+  [['mixamorig:LeftUpLeg','mixamorig:LeftLeg'],['mixamorig:RightUpLeg','mixamorig:RightLeg']]
+  .forEach(function(cfg){
+    var th=bone(cfg[0]),sh2=bone(cfg[1]);
+    if(th){added++;var tl=acc(th);
+      mesh(tl,new THREE.CylinderGeometry(0.125,0.105,0.48,14),navy,0,-0.22,0);
+      [-0.12,-0.26,-0.38].forEach(function(y){ // thigh fold rings
+        mesh(tl,new THREE.TorusGeometry(0.118+y*0.03,0.013,8,18),navyD,0,y,0,Math.PI/2,0,0);
+      });
+      mesh(tl,new THREE.BoxGeometry(0.05,0.40,0.03),cyan,0.115,-0.22,0); // side stripe
+    }
+    if(sh2){added++;var sn=acc(sh2);
+      mesh(sn,new THREE.SphereGeometry(0.108,14,10),navy,0,0,0); // knee volume, no skin poke-through
+      mesh(sn,new THREE.CylinderGeometry(0.098,0.082,0.46,14),navy,0,-0.22,0);
+      mesh(sn,new THREE.CylinderGeometry(0.088,0.088,0.08,14),orange,0,-0.42,0); // cuff
+      mesh(sn,new THREE.TorusGeometry(0.100,0.013,8,18),navyD,0,-0.06,0,Math.PI/2,0,0); // knee fold
+      mesh(sn,new THREE.BoxGeometry(0.045,0.38,0.03),cyan,0.09,-0.22,0);
+    }
+  });
+  // ---- sneakers (native +Z = toe direction) ----
+  ['mixamorig:LeftFoot','mixamorig:RightFoot'].forEach(function(fn){
+    var foot=bone(fn);if(!foot)return;added++;var shoe=acc(foot);
+    mesh(shoe,new THREE.BoxGeometry(0.125,0.04,0.30),white,0,-0.08,0.04); // sole
+    mesh(shoe,new THREE.BoxGeometry(0.12,0.095,0.25),magenta,0,-0.018,0.03); // upper
+    mesh(shoe,new THREE.BoxGeometry(0.125,0.065,0.10),yellow,0,-0.038,0.165); // toe cap
+    mesh(shoe,new THREE.BoxGeometry(0.10,0.04,0.16),white,0,0.035,0.08,0.35,0,0); // laces panel
+    mesh(shoe,new THREE.BoxGeometry(0.13,0.12,0.06),violet,0,-0.01,-0.11); // heel counter
+  });
+  console.log('Ziko garments attached to',added,'bones');
 }
 function onModelLoaded(gltf){
   var model=gltf.scene;
@@ -560,8 +617,8 @@ function onModelLoaded(gltf){
       mats.forEach(function(m){
         if('roughness' in m){m.roughness=0.92;m.metalness=0;if(m.roughnessMap)m.roughnessMap=null}
         // original skin/outfit palette, not the base mannequin colors
-        if(m.name&&m.name.indexOf('Joints')>=0)m.color.setHex(0x8a5a3b);       // warm skin joints
-        else if(m.color)m.color.setHex(0xc68642);                              // warm skin limbs
+        if(m.name&&m.name.indexOf('Joints')>=0)m.color.setHex(0x7a4a2b);       // warm skin joints
+        else if(m.color)m.color.setHex(0x9c6642);                              // warm skin limbs
       });
     }
   });
@@ -854,8 +911,17 @@ function animate(){
   // camera + dynamic FOV + shake
   S.shake=Math.max(0,S.shake-dt*2.4);
   var shx=(Math.random()-0.5)*S.shake*0.35,shy=(Math.random()-0.5)*S.shake*0.3;
-  camera.position.set(S.x*0.55+shx,5.15+S.y*0.22+shy,7.6);
-  camera.lookAt(S.x*0.72,1.35,-11);
+  var qa=(location.search.match(/qa=(back|side|front)/)||[])[1];
+  if(qa){ // clothing close-up QA: character fills frame, city untouched
+    var qy=1.15+S.y*0.55;
+    if(qa==='back')camera.position.set(S.x,qy+0.15,S.y>0.05?4.1:3.8);
+    else if(qa==='side')camera.position.set(S.x+3.9,qy+0.15,0.4);
+    else camera.position.set(S.x,qy+0.15,-4.0);
+    camera.lookAt(S.x,0.92+S.y*0.55,0);
+  }else{
+    camera.position.set(S.x*0.55+shx,5.15+S.y*0.22+shy,7.6);
+    camera.lookAt(S.x*0.72,1.35,-11);
+  }
   var targetFov=62+(S.mode==='run'?(S.speed-13)/17*8:0);
   if(Math.abs(camera.fov-targetFov)>0.05){camera.fov+=(targetFov-camera.fov)*Math.min(1,dt*3);camera.updateProjectionMatrix()}
   document.getElementById('flash').style.opacity*=Math.pow(0.02,dt);
