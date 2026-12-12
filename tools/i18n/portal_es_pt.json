@@ -1431,6 +1431,28 @@
      "Pedido do dia"
     ]
    }
+  },
+  "mahjong-honeycomb": {
+   "desc": {
+    "es": "Elimina fichas hexagonales de un panal dorado en 120 niveles y 6 jardines.",
+    "pt": "Elimine peças hexagonais de um favo dourado em 120 níveis e 6 jardins."
+   },
+   "tags": {
+    "es": [
+     "Mahjong",
+     "120 niveles",
+     "Fichas hexa",
+     "Parejas doradas",
+     "Colmena diaria"
+    ],
+    "pt": [
+     "Mahjong",
+     "120 níveis",
+     "Peças hexa",
+     "Pares dourados",
+     "Colmeia diária"
+    ]
+   }
   }
  },
  "lang_names": {
