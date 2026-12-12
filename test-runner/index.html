@@ -260,7 +260,8 @@ var pivot=new THREE.Group();scene.add(pivot);
 var mixer=null,actions={},weights={idle:1,run:0},modelReady=false;
 function onModelLoaded(gltf){
   var model=gltf.scene;
-  model.rotation.y=Math.PI; // face away from camera, run toward -z
+  model.rotation.y=0; // Soldier.glb faces -z natively: back to camera (at +z), runs toward -z.
+  // (Math.PI showed his FACE to the camera — Rachid's phone test, 2026-12-12.)
   model.traverse(function(o){
     if(o.isMesh){o.frustumCulled=false;
       var mats=Array.isArray(o.material)?o.material:[o.material];
@@ -461,7 +462,8 @@ function animate(){
   // player transform + animation blending
   if(S.mode!=='crash'&&S.mode!=='over'){
     pivot.position.set(S.x,S.y-(S.sliding>0?0.42:0),0);
-    var targetPitch=S.sliding>0?1.02:(S.y>0.05?-0.16:0);
+    // facing -z: negative pitch leans forward (jump), positive leans back (slide)
+    var targetPitch=(S.sliding>0&&S.y<=0.05)?1.02:(S.y>0.05?(S.vy>0?-0.24:-0.08):0);
     pivot.rotation.x+=(targetPitch-pivot.rotation.x)*Math.min(1,dt*13);
     pivot.rotation.z=THREE.MathUtils.clamp(-S.xVel*0.028,-0.4,0.4);
     pivot.rotation.y=THREE.MathUtils.clamp(-S.xVel*0.05,-0.5,0.5);
@@ -473,8 +475,28 @@ function animate(){
     var alpha=1-Math.exp(-dt*19);
     weights.run+=(wantRun-weights.run)*alpha;
     weights.idle=1-weights.run;
-    if(actions.run){actions.run.setEffectiveWeight(weights.run);
-      actions.run.timeScale=S.mode==='run'?Math.max(0.85,S.speed/8.5):0.4}
+    if(actions.run){
+      actions.run.setEffectiveWeight(weights.run);
+      // Distinct air/slide poses: the Run clip must STOP cycling off the ground
+      // (Rachid: legs kept running mid-jump/slide). Ease clip time to a frozen
+      // pose frame, then hold it (timeScale 0); pivot pitch sells the pose:
+      // jump = frame 23% + forward lean, slide = frame 68% + lean back + drop.
+      var airborne=S.mode==='run'&&S.y>0.05;
+      var slidingPose=S.mode==='run'&&!airborne&&S.sliding>0;
+      if(airborne||slidingPose){
+        var dur=actions.run.getClip().duration;
+        var target=dur*(airborne?0.23:0.68);
+        var cur=((actions.run.time%dur)+dur)%dur;
+        var delta=((target-cur+dur*1.5)%dur)-dur/2; // shortest way round the loop
+        var step=THREE.MathUtils.clamp(delta,-dt*2.8,dt*2.8);
+        actions.run.time=((cur+step)%dur+dur)%dur;
+        actions.run.timeScale=0; // legs frozen in pose until landing / slide end
+      }else if(S.mode==='run'){
+        actions.run.timeScale=Math.max(0.85,S.speed/8.5); // resume cycling from pose frame
+      }else{
+        actions.run.timeScale=0; // crash/menu: no leg cycling while falling/idle blends in
+      }
+    }
     if(actions.idle)actions.idle.setEffectiveWeight(weights.idle);
     mixer.update(dt);
   }
