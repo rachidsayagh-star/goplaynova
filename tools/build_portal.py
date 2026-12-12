@@ -1013,7 +1013,7 @@ def footer(lang, from_dir, social=True):
 
 def scripts(from_dir):
     return ('<script src="%s"></script>\n<script src="%s"></script>'
-            % (rel(from_dir, "assets/js/site.js"), rel(from_dir, "assets/js/portal.js") + "?v=4"))
+            % (rel(from_dir, "assets/js/site.js"), rel(from_dir, "assets/js/portal.js") + "?v=5"))
 
 def read(path):
     with open(os.path.join(ROOT, path), encoding="utf-8") as f:
@@ -1200,7 +1200,7 @@ def build_category(lang, cat):
 <meta name="twitter:image" content="{og_img}">
 {favicon_links(from_dir)}
 <script>(function(){{try{{if(localStorage.getItem('gpn-theme')==='light')document.documentElement.setAttribute('data-theme','light');}}catch(e){{}}}})();</script>
-<link rel="stylesheet" href="{rel(from_dir, 'assets/css/style.css')}?v=14">
+<link rel="stylesheet" href="{rel(from_dir, 'assets/css/style.css')}?v=15">
 <script type="application/ld+json">{ld}</script>
 <link rel="manifest" href="{rel(from_dir, 'manifest.json')}">
 <meta name="theme-color" content="#0b1026">
@@ -1288,7 +1288,7 @@ def refresh_hreflang(s, equiv):
         if 'hreflang="x-default"' not in s else s
 
 def version_css(s):
-    return re.sub(r'(assets/css/style.css)(\?v=\d+)?"', r'\1?v=14"', s)
+    return re.sub(r'(assets/css/style.css)(\?v=\d+)?"', r'\1?v=15"', s)
 
 
 def ensure_root_links(s, from_dir):
@@ -1298,9 +1298,9 @@ def ensure_root_links(s, from_dir):
     s = re.sub(r'href="(?:\.\./)*manifest\.json"',
                'href="%s"' % rel(from_dir, "manifest.json"), s)
     s = re.sub(r'href="(?:\.\./)*assets/css/style\.css(?:\?v=\d+)?"',
-               'href="%s?v=14"' % rel(from_dir, "assets/css/style.css"), s)
+               'href="%s?v=15"' % rel(from_dir, "assets/css/style.css"), s)
     s = re.sub(r'src="(?:\.\./)*assets/js/portal\.js(?:\?v=\d+)?"',
-               'src="%s?v=4"' % rel(from_dir, "assets/js/portal.js"), s)
+               'src="%s?v=5"' % rel(from_dir, "assets/js/portal.js"), s)
     return s
 
 def patch_game_page(lang, slug):
@@ -1322,11 +1322,11 @@ def patch_game_page(lang, slug):
     # footer
     s = re.sub(r'<footer class="site-footer">.*?</footer>',
                lambda _: footer(lang, from_dir, social=False), s, count=1, flags=re.S)
-    s = re.sub(r'(assets/js/portal\.js)(\?v=\d+)?"', r'\1?v=4"', s)
+    s = re.sub(r'(assets/js/portal\.js)(\?v=\d+)?"', r'\1?v=5"', s)
     # portal.js include (tabs) — once
     if "portal.js" not in s:
         s = s.replace("</body>", '<script src="%s"></script>\n</body>'
-                      % (rel(from_dir, "assets/js/portal.js") + "?v=4"), 1)
+                      % (rel(from_dir, "assets/js/portal.js") + "?v=5"), 1)
     write(path, ensure_favicon(ensure_ga(s), from_dir))
 
 def patch_legal(lang, page):
@@ -1340,10 +1340,10 @@ def patch_legal(lang, page):
                lambda _: chrome(lang, from_dir, equiv) + "\n", s, count=1, flags=re.S)
     s = re.sub(r'<footer class="site-footer">.*?</footer>', lambda _: footer(lang, from_dir),
                s, count=1, flags=re.S)
-    s = re.sub(r'(assets/js/portal\.js)(\?v=\d+)?"', r'\1?v=4"', s)
+    s = re.sub(r'(assets/js/portal\.js)(\?v=\d+)?"', r'\1?v=5"', s)
     if "portal.js" not in s:
         s = s.replace("</body>", '<script src="%s"></script>\n</body>'
-                      % (rel(from_dir, "assets/js/portal.js") + "?v=4"), 1)
+                      % (rel(from_dir, "assets/js/portal.js") + "?v=5"), 1)
     write(path, ensure_favicon(ensure_ga(s), from_dir))
 
 def article_head(lang, from_dir, equiv, title, desc, og_img, ld, og_type="website"):
@@ -1370,7 +1370,7 @@ def article_head(lang, from_dir, equiv, title, desc, og_img, ld, og_type="websit
 <meta name="twitter:image" content="{og_img}">
 {favicon_links(from_dir)}
 <script>(function(){{try{{if(localStorage.getItem('gpn-theme')==='light')document.documentElement.setAttribute('data-theme','light');}}catch(e){{}}}})();</script>
-<link rel="stylesheet" href="{rel(from_dir, 'assets/css/style.css')}?v=14">
+<link rel="stylesheet" href="{rel(from_dir, 'assets/css/style.css')}?v=15">
 <script type="application/ld+json">{ld}</script>
 <link rel="manifest" href="{rel(from_dir, 'manifest.json')}">
 <meta name="theme-color" content="#0b1026">

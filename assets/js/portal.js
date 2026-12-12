@@ -3,6 +3,17 @@
 (function () {
   "use strict";
 
+
+  /* ---------- long-press guard (owner 2026-12-12) ----------
+     Holding a control button must not open the Android copy/paste
+     context menu or start a text selection inside the game stage. */
+  var stageEl = document.getElementById("stage");
+  if (stageEl) {
+    ["contextmenu", "selectstart", "dragstart"].forEach(function (ev) {
+      stageEl.addEventListener(ev, function (e) { e.preventDefault(); });
+    });
+  }
+
   /* ---------- drawer ---------- */
   var drawer = document.getElementById("drawer");
   var scrim = document.getElementById("scrim");

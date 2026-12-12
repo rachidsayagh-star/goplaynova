@@ -362,3 +362,10 @@ img.promo-ico{width:34px;height:34px;object-fit:contain;flex:0 0 auto;filter:dro
 .scroll-fab:hover{transform:translateY(-2px);filter:brightness(1.08)}
 .scroll-fab:active{transform:scale(.95)}
 @media (prefers-reduced-motion:reduce){.scroll-fab,.scroll-fab svg{transition:none}}
+
+/* long-press guard (owner 2026-12-12): holding a game button (gas/steering/etc.)
+   must never trigger the Android copy/paste callout or text selection */
+#stage,#stage *{-webkit-user-select:none!important;user-select:none!important;-webkit-touch-callout:none!important;-webkit-tap-highlight-color:transparent}
+#stage button,#stage [role="button"]{touch-action:manipulation}
+#stage canvas{touch-action:none}
+#stage img{-webkit-user-drag:none}
