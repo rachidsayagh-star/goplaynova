@@ -20,7 +20,7 @@ jobs:
           src=p.read_text()
           needle='menuDraw();init();\n})();'
           assert needle in src
-          hook="""window.__rallyTest={go(){state='run';countdown=0;speed=24;updateHud()},check(kind){const a=opponents[0];for(const b of opponents){b.s=dist+450;b.l=0;b.v=0}state='run';speed=30;latV=0;offroadT=0;recoveryT=0;hitCooldown=0;impactCount=0;dist=240;lat=0;if(kind==='car'){a.s=241.5;a.l=0;a.v=0}if(kind==='rail'){lat=5.6;latV=10}if(kind==='rock'){const r=colliders[0];dist=r.s-3;lat=r.l}if(kind==='offroad')lat=12;for(let i=0;i<8;i++)step(1/120);return {kind,dist,lat,speed,impactCount,recoveryT,overlap:RallyPhysics.overlap({s:dist,l:lat},a),other:{s:a.s,l:a.l}}}};"""
+          hook="""window.__rallyTest={go(){state='run';countdown=0;speed=24;updateHud()},check(kind){const a=opponents[0];for(const b of opponents){b.s=dist+450;b.l=0;b.v=0}state='run';speed=30;latV=0;offroadT=0;recoveryT=0;hitCooldown=0;impactCount=0;dist=240;lat=0;if(kind==='car'){a.s=241.5;a.l=0;a.v=0}if(kind==='rail'){lat=5.6;latV=10}if(kind==='rock'){const r=colliders[0];dist=r.s-3;lat=r.l}if(kind==='offroad'){dist=30;lat=12};for(let i=0;i<8;i++)step(1/120);return {kind,dist,lat,speed,impactCount,recoveryT,overlap:RallyPhysics.overlap({s:dist,l:lat},a),other:{s:a.s,l:a.l}}}};"""
           p.write_text(src.replace(needle,hook+needle))
           PYHOOK
       - name: Test mobile browser and capture game

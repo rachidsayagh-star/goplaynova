@@ -3,7 +3,7 @@
 function overlap(a,b){return Math.abs(a.s-b.s)<HALF_LENGTH*2&&Math.abs(a.l-b.l)<HALF_WIDTH*2;}
 function carContact(a,b){const dx=a.l-b.l,ds=a.s-b.s,ox=HALF_WIDTH*2-Math.abs(dx),oz=HALF_LENGTH*2-Math.abs(ds);if(ox<=0||oz<=0)return null;
  const side=ox<oz,approach=Math.abs((a.v||0)-(b.v||0)),sign=side?(dx>=0?1:-1):(ds>=0?1:-1),push=(side?ox:oz)+.025;
- if(side){a.l+=sign*push*.5;b.l-=sign*push*.5;a.lv=sign*Math.min(3,1+approach*.12);b.lv=-a.lv;}
+ if(side){a.l+=sign*push*.5;b.l-=sign*push*.5;a.lv=sign*Math.min(3,1+approach*.12);b.lv=-a.lv;a.v=Math.max(0,(a.v||0)*.72);b.v=Math.max(0,(b.v||0)*.88);}
  else{a.s+=sign*push*.5;b.s-=sign*push*.5;const ahead=sign>0?a:b,behind=sign>0?b:a;behind.v=Math.max(0,Math.min(behind.v,ahead.v)*.80);ahead.v=Math.max(0,ahead.v-approach*.06);}
  return {side,strength:Math.max(approach,4)};
 }
