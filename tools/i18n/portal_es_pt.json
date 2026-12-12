@@ -1913,6 +1913,26 @@
     "es": "Construye secuencias del Rey al As: 120 repartos reales, 6 mesas, reparto diario y modo zen.",
     "pt": "Construa sequências do Rei ao Ás: 120 distribuições reais, 6 mesas, distribuição diária e modo zen."
    }
+  },
+  "orchard-hexa-match": {
+   "desc": {
+    "es": "Match-3 de frutas hexagonal: intercambia en el panal, 120 niveles, 6 huertos.",
+    "pt": "Match-3 de frutas hexagonal: troque no favo, 120 níveis, 6 pomares."
+   },
+   "tags": {
+    "es": [
+     "Combina 3",
+     "Hexagonal",
+     "120 niveles",
+     "Reto diario"
+    ],
+    "pt": [
+     "Combine 3",
+     "Hexagonal",
+     "120 níveis",
+     "Desafio diário"
+    ]
+   }
   }
  },
  "lang_names": {
