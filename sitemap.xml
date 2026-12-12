@@ -3037,4 +3037,9 @@
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
+  <url><loc>https://goplaynova.com/games/museum-of-secrets/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://goplaynova.com/ar/games/museum-of-secrets/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://goplaynova.com/fr/games/museum-of-secrets/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://goplaynova.com/es/games/museum-of-secrets/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://goplaynova.com/pt/games/museum-of-secrets/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
 </urlset>

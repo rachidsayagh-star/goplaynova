@@ -639,6 +639,26 @@
     "es": "Ordena 16 palabras en 4 grupos ocultos en 120 niveles y un puzle diario.",
     "pt": "Ordena 16 palavras em 4 grupos escondidos em 120 níveis e um puzzle diário."
    }
+  },
+  "museum-of-secrets": {
+   "tags": {
+    "es": [
+     "Objetos Ocultos",
+     "Busca y Encuentra",
+     "48 niveles",
+     "Diferencias"
+    ],
+    "pt": [
+     "Objetos Escondidos",
+     "Procure e Ache",
+     "48 níveis",
+     "Diferenças"
+    ]
+   },
+   "desc": {
+    "es": "Busca en 8 salas de museo, empareja siluetas y encuentra diferencias en 48 niveles.",
+    "pt": "Procura em 8 salas de museu, combina silhuetas e encontra diferenças em 48 níveis."
+   }
   }
  },
  "lang_names": {

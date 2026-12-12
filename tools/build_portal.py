@@ -242,13 +242,16 @@ GAMES = [
      {"en": 'Sort 16 words into 4 hidden groups across 120 levels and a daily puzzle.',
       "ar": 'رتّب 16 كلمة في 4 مجموعات مخفية عبر 120 مستوى ولغز يومي.',
       "fr": 'Triez 16 mots en 4 groupes cachés sur 120 niveaux et un puzzle quotidien.'}),
+    ("museum-of-secrets", "Museum of Secrets", ["hidden-object"], 5, True,
+     {"en": ['Hidden Object', 'Seek & Find', '48 Levels', 'Spot the Difference'], "ar": ['أشياء مخفية', 'ابحث واعثر', '48 مستوى', 'اكتشف الفروق'], "fr": ['Objets Cachés', 'Cherche et Trouve', '48 niveaux', 'Différences']},
+     {"en": 'Search 8 museum halls, match silhouettes and spot differences across 48 levels.', "ar": 'ابحث في 8 قاعات متحف وطابِق الظلال واكتشف الفروق عبر 48 مستوى.', "fr": 'Fouillez 8 salles de musée, associez les silhouettes et trouvez les différences sur 48 niveaux.'}),
 ]
 GAME = {g[0]: g for g in GAMES}
 SELECTION = ["jewel-quest", "subway-sprint", "bubble-pop-kingdom", "capybara-tycoon",
              "snake-arena", "knife-master", "fruit-merge", "mahjong-garden"]
 MOST_PLAYED = ["jewel-quest", "subway-sprint", "bubble-pop-kingdom", "mahjong-garden",
                "solitaire-royal", "snake-arena", "knife-master", "capybara-tycoon"]
-NEWEST = ["word-groups", "nova-party-cards", "canyon-rally", "beat-maker-studio", "escape-room-mysteries", "coloring-book-studio", "penalty-kings", "monkey-mart-tycoon", "arrow-escape", "territory-io-arena", "hill-climb-nova", "burger-empire", "monster-survivors", "tower-defense-kingdom", "hidden-treasure", "fashion-studio", "parking-master", "basketball-duel", "word-quest", "capybara-tycoon", "screw-sort-master", "snake-arena",
+NEWEST = ["museum-of-secrets", "word-groups", "nova-party-cards", "canyon-rally", "beat-maker-studio", "escape-room-mysteries", "coloring-book-studio", "penalty-kings", "monkey-mart-tycoon", "arrow-escape", "territory-io-arena", "hill-climb-nova", "burger-empire", "monster-survivors", "tower-defense-kingdom", "hidden-treasure", "fashion-studio", "parking-master", "basketball-duel", "word-quest", "capybara-tycoon", "screw-sort-master", "snake-arena",
           "knife-master", "fruit-merge", "block-nova"]
 
 # slug -> tint, icon svg path, names, short desc, long desc per lang
