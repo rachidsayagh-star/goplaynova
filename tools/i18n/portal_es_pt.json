@@ -1267,6 +1267,28 @@
      "Sem Descarregar"
     ]
    }
+  },
+  "nova-bowling-masters": {
+   "desc": {
+    "es": "Bowling real con strikes, spares y efecto curva: 60 partidos en 6 boleras de neón, diario y zen.",
+    "pt": "Boliche real com strikes, spares e efeito curva: 60 partidas em 6 boliches de néon, diário e zen."
+   },
+   "tags": {
+    "es": [
+     "Bowling",
+     "Strike",
+     "Spare",
+     "Deporte",
+     "Juegos Gratis"
+    ],
+    "pt": [
+     "Boliche",
+     "Strike",
+     "Spare",
+     "Esporte",
+     "Jogos Grátis"
+    ]
+   }
   }
  },
  "lang_names": {
