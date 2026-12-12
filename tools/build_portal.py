@@ -625,6 +625,32 @@ def article_dir(lang, slug):
 def article_hero(art):
     return MEDIA_BASE + "/assets/images/articles/" + art["hero"]
 
+def article_inline(art):
+    return MEDIA_BASE + "/assets/images/articles/" + art["inline"]
+
+def validate_article_images(art):
+    """Owner rule 2026-12-11: every NEW article has exactly two images —
+    two real, or one real + one AI-generated, never two generated.
+    Legacy articles without an inline image stay valid/unchanged."""
+    kinds = {k: art.get(k) for k in ("hero_kind", "inline_kind")}
+    for name, kind in kinds.items():
+        if kind is not None and kind not in ("real", "generated"):
+            raise ValueError("%s: %s must be 'real' or 'generated', got %r"
+                             % (art.get("slug", "?"), name, kind))
+    if not art.get("inline"):
+        return
+    if not kinds["hero_kind"] or not kinds["inline_kind"]:
+        raise ValueError("%s: inline image requires hero_kind and inline_kind"
+                         % art.get("slug", "?"))
+    if kinds["hero_kind"] == kinds["inline_kind"] == "generated":
+        raise ValueError("%s: two AI-generated images are forbidden; use "
+                         "real+real or real+generated" % art.get("slug", "?"))
+    alt = art.get("inline_alt") or {}
+    missing = [l for l in LANGS if not str(alt.get(l, "")).strip()]
+    if missing:
+        raise ValueError("%s: inline_alt missing for %s"
+                         % (art.get("slug", "?"), ", ".join(missing)))
+
 def views_html(slug, lang):
     """Real view count placeholder; filled by views JS, hidden on failure.
     Never seeded with a fake number."""
@@ -976,7 +1002,7 @@ def build_category(lang, cat):
 <meta name="twitter:image" content="{og_img}">
 {favicon_links(from_dir)}
 <script>(function(){{try{{if(localStorage.getItem('gpn-theme')==='light')document.documentElement.setAttribute('data-theme','light');}}catch(e){{}}}})();</script>
-<link rel="stylesheet" href="{rel(from_dir, 'assets/css/style.css')}?v=13">
+<link rel="stylesheet" href="{rel(from_dir, 'assets/css/style.css')}?v=14">
 <script type="application/ld+json">{ld}</script>
 <link rel="manifest" href="{rel(from_dir, 'manifest.json')}">
 <meta name="theme-color" content="#0b1026">
@@ -1064,7 +1090,8 @@ def refresh_hreflang(s, equiv):
         if 'hreflang="x-default"' not in s else s
 
 def version_css(s):
-    return re.sub(r'(assets/css/style.css)(\?v=\d+)?"', r'\1?v=13"', s)
+    return re.sub(r'(assets/css/style.css)(\?v=\d+)?"', r'\1?v=14"', s)
+
 
 def ensure_root_links(s, from_dir):
     """Normalize root asset links to the page depth (non-EN game pages are
@@ -1073,11 +1100,10 @@ def ensure_root_links(s, from_dir):
     s = re.sub(r'href="(?:\.\./)*manifest\.json"',
                'href="%s"' % rel(from_dir, "manifest.json"), s)
     s = re.sub(r'href="(?:\.\./)*assets/css/style\.css(?:\?v=\d+)?"',
-               'href="%s?v=13"' % rel(from_dir, "assets/css/style.css"), s)
+               'href="%s?v=14"' % rel(from_dir, "assets/css/style.css"), s)
     s = re.sub(r'src="(?:\.\./)*assets/js/portal\.js(?:\?v=\d+)?"',
                'src="%s?v=4"' % rel(from_dir, "assets/js/portal.js"), s)
     return s
-
 
 def patch_game_page(lang, slug):
     path = game_dir(lang, slug) + "index.html"
@@ -1146,7 +1172,7 @@ def article_head(lang, from_dir, equiv, title, desc, og_img, ld, og_type="websit
 <meta name="twitter:image" content="{og_img}">
 {favicon_links(from_dir)}
 <script>(function(){{try{{if(localStorage.getItem('gpn-theme')==='light')document.documentElement.setAttribute('data-theme','light');}}catch(e){{}}}})();</script>
-<link rel="stylesheet" href="{rel(from_dir, 'assets/css/style.css')}?v=13">
+<link rel="stylesheet" href="{rel(from_dir, 'assets/css/style.css')}?v=14">
 <script type="application/ld+json">{ld}</script>
 <link rel="manifest" href="{rel(from_dir, 'manifest.json')}">
 <meta name="theme-color" content="#0b1026">
@@ -1231,7 +1257,9 @@ def build_articles_index(lang):
     write(from_dir + "index.html", head + "\n" + body)
 
 def render_article_body(art, lang, from_dir):
+    validate_article_images(art)
     out = []
+    h2_seen = 0
     for kind, text in art["i18n"][lang]["body"]:
         t = esc(text)
         t = re.sub(r"\{game:([a-z0-9-]+)\|([^}]+)\}",
@@ -1241,6 +1269,14 @@ def render_article_body(art, lang, from_dir):
         t = re.sub(r"\{articles\|([^}]+)\}",
                    lambda m: '<a href="%s">%s</a>' % (rel(from_dir, articles_dir(lang)), m.group(1)), t)
         out.append("<h2>%s</h2>" % t if kind == "h2" else "<p>%s</p>" % t)
+        if kind == "h2":
+            h2_seen += 1
+            if h2_seen == 2 and art.get("inline"):
+                out.append(
+                    '<figure class="art-inline"><img src="%s" alt="%s" '
+                    'width="1280" height="720" loading="lazy" decoding="async">'
+                    "</figure>"
+                    % (article_inline(art), esc(art["inline_alt"][lang])))
     return "\n".join(out)
 
 
@@ -1254,6 +1290,7 @@ def article_cta(lang, from_dir):
                esc(UI[lang]['art_cta']), len(GAMES)))
 
 def build_article(lang, art):
+    validate_article_images(art)
     ui = UI[lang]
     t = art["i18n"][lang]
     from_dir = article_dir(lang, art["slug"])
@@ -1340,6 +1377,8 @@ def build_sitemap():
     return sum(len(e) for e, _ in groups)
 
 def main():
+    for a in ARTICLES:
+        validate_article_images(a)
     for lang in LANGS:
         build_home(lang)
         build_all_games(lang)

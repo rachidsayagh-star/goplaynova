@@ -346,6 +346,8 @@ img.promo-ico{width:34px;height:34px;object-fit:contain;flex:0 0 auto;filter:dro
 .art-content h2{font-size:24px;margin:30px 0 10px;line-height:1.4}
 .art-content p{margin:0 0 16px;color:var(--soft)}
 .art-content a{color:var(--cyan-soft);font-weight:700}
+.art-inline{margin:22px 0}
+.art-inline img{width:100%;height:auto;display:block;border-radius:20px;border:1px solid var(--line);aspect-ratio:16/9;object-fit:cover}
 @media (prefers-reduced-motion:reduce){.art-card,.art-thumb img,.art-read,.art-more{transition:none}}
 
 /* play counter on cards + floating scroll button (owner 2026-12-11) */

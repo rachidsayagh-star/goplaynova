@@ -1,7 +1,17 @@
 # GoPlayNova articles data — daily publishing = append one dict here (newest
-# first), upload its hero image to R2 (assets/images/articles/<hero>), then
+# first), upload its images to R2 (assets/images/articles/<file>), then
 # run: python3 tools/build_portal.py  (regenerates homepages, drawer, footer,
 # articles index + article pages x5 languages, and the sitemap).
+# IMAGE RULE (owner order 2026-12-11): every NEW article has EXACTLY two
+# images — two real, or one real + one AI-generated, NEVER two generated.
+# Required fields: 'hero' (cover/card/OG + under-title), 'inline' (second
+# image, rendered mid-body after the second h2), 'hero_kind'/'inline_kind'
+# ('real'|'generated'), 'inline_alt' {en,ar,fr,es,pt}. Alternate the style
+# article to article: real hero + generated inline, then generated hero +
+# real inline (real+real also allowed). Real photos: royalty-free sources
+# (Unsplash/Pexels/Pixabay), licence verified, on-topic. build_portal.py
+# rejects generated+generated and missing inline_alt. Log the style in
+# articles_log.md as a trailing field, e.g. 'images: real-hero+generated-inline'.
 # Body blocks: ("h2", text) / ("p", text). Inline internal links:
 #   {game:<slug>|<label>}  {cat:<slug>|<label>}  {articles|<label>}
 # Arabic copy is Fusha (owner order). No invented statistics or fake news.
