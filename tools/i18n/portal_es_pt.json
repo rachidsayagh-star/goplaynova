@@ -867,6 +867,30 @@
      "Problema diário"
     ]
    }
+  },
+  "hidden-cats-cozy-city": {
+   "desc": {
+    "es": "Encuentra todos los gatos escondidos en 8 escenas acogedoras ilustradas en 120 niveles, una búsqueda diaria y modo zen.",
+    "pt": "Encontre todos os gatos escondidos em 8 cenários acolhedores ilustrados em 120 níveis, uma busca diária e modo zen."
+   },
+   "tags": {
+    "es": [
+     "Gatos Escondidos",
+     "Objetos Ocultos",
+     "Busca y Encuentra",
+     "120 Niveles",
+     "Búsqueda Diaria",
+     "Acogedor"
+    ],
+    "pt": [
+     "Gatos Escondidos",
+     "Objetos Escondidos",
+     "Procure e Ache",
+     "120 Níveis",
+     "Busca Diária",
+     "Acolhedor"
+    ]
+   }
   }
  },
  "lang_names": {
