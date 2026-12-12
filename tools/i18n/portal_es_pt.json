@@ -1001,6 +1001,26 @@
      "Desafio Diário"
     ]
    }
+  },
+  "word-balloon-rescue": {
+   "desc": {
+    "es": "¡Adivina la palabra oculta letra a letra y mantén volando el globo del búho en 120 vuelos de palabras!",
+    "pt": "Adivinhe a palavra escondida letra a letra e mantenha o balão da coruja a voar em 120 voos de palavras!"
+   },
+   "tags": {
+    "es": [
+     "Ahorcado",
+     "Adivina la Palabra",
+     "120 Niveles",
+     "Palabra del Día"
+    ],
+    "pt": [
+     "Forca",
+     "Adivinhar Palavra",
+     "120 Níveis",
+     "Palavra do Dia"
+    ]
+   }
   }
  },
  "lang_names": {
