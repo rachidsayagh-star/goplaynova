@@ -381,7 +381,7 @@ function startRoom(i,daily){room=i;isDaily=daily;flags={};inv=[];sel=null;hintsU
 function renderInv(){const bar=$("invBar");bar.innerHTML="";
  if(!inv.length){bar.innerHTML=`<span class="inv-empty">🎒</span>`;return;}
  inv.forEach(it=>{const b=document.createElement("button");b.className="inv-item"+(sel===it?" sel":"");
-  b.innerHTML=`<img src="${MEDIA}item-${it}.png" alt=""><small>${T["it_"+it]}</small>`;
+  b.innerHTML=`<img src="${MEDIA}item-${it}.png" alt="" onerror="if(!this.dataset.r){this.dataset.r=1;this.src=this.src.split('?')[0]+'?r='+Date.now()}"><small>${T["it_"+it]}</small>`;
   b.onclick=()=>tapItem(it);bar.appendChild(b);});}
 function give(it){if(!inv.includes(it)){inv.push(it);renderInv();sfx("pickup");}}
 function tapItem(it){sfx("click");
