@@ -1793,6 +1793,26 @@
      "Corrida Diária"
     ]
    }
+  },
+  "blossom-bouquet-atelier": {
+   "tags": {
+    "es": [
+     "Juego de Flores",
+     "Juego de Niñas",
+     "90 pedidos",
+     "Ramo del Día"
+    ],
+    "pt": [
+     "Jogo de Flores",
+     "Jogo de Meninas",
+     "90 encomendas",
+     "Buquê do Dia"
+    ]
+   },
+   "desc": {
+    "es": "Crea ramos de ensueño con 16 flores en 90 pedidos en 6 floristerías.",
+    "pt": "Monte buquês dos sonhos com 16 flores em 90 encomendas em 6 floristas."
+   }
   }
  },
  "lang_names": {
