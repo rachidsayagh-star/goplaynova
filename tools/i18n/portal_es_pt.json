@@ -1541,6 +1541,28 @@
      "Vs IA"
     ]
    }
+  },
+  "marble-serpent-temple": {
+   "desc": {
+    "es": "Dispara canicas desde el ídolo de piedra, combina 3 y explota la serpiente en 120 niveles.",
+    "pt": "Atire bolinhas do ídolo de pedra, combine 3 e estoure a serpente em 120 níveis."
+   },
+   "tags": {
+    "es": [
+     "Canicas",
+     "Match 3",
+     "120 Niveles",
+     "Templo",
+     "Cadena Diaria"
+    ],
+    "pt": [
+     "Bolinhas",
+     "Match 3",
+     "120 Níveis",
+     "Templo",
+     "Cadeia Diária"
+    ]
+   }
   }
  },
  "lang_names": {
