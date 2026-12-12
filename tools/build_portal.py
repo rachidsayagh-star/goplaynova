@@ -251,13 +251,18 @@ GAMES = [
     ("crystal-kingdoms", "Crystal Kingdoms", ["strategy"], 5, True,
      {"en": ['Strategy', 'Turn-Based', 'Vs AI', '40 Missions', 'Kingdom Conquest'], "ar": ['استراتيجية', 'بالأدوار', 'ضد الذكاء الاصطناعي', '40 مهمة', 'غزو الممالك'], "fr": ['Stratégie', 'Tour par Tour', "Contre l'IA", '40 Missions', 'Conquête de Royaume']},
      {"en": 'Turn-based strategy vs AI: claim crystal mines, build keeps and conquer 40 missions across 4 realms.', "ar": 'استراتيجية بالأدوار ضد الذكاء الاصطناعي: استولِ على مناجم الكريستال وابنِ الحصون واغزُ 40 مهمة عبر 4 ممالك.', "fr": 'Stratégie au tour par tour vs IA : prenez les mines de cristal, bâtissez des donjons, 40 missions sur 4 royaumes.'}),
+    ("garden-gems", "Garden Gems", ["match-3"], 5, True,
+     {"en": ['Match-3', 'Garden Puzzle', '120 Levels', 'Daily Puzzle'], "ar": ['مطابقة ثلاثية', 'ألغاز حديقة', '120 مستوى', 'لغز يومي'], "fr": ['Match-3', 'Puzzle Jardin', '120 Niveaux', 'Puzzle Quotidien']},
+     {"en": 'Restore 6 blooming gardens in a match-3 adventure: 120 levels, flower bombs, rainbow orbs and a daily puzzle.',
+      "ar": 'رمّم 6 حدائق مزهرة في مغامرة مطابقة ثلاثية: 120 مستوى وقنابل زهور وكرات قوس قزح ولغز يومي.',
+      "fr": 'Restaurez 6 jardins fleuris dans une aventure match-3 : 120 niveaux, bombes florales, orbes arc-en-ciel et puzzle quotidien.'}),
 ]
 GAME = {g[0]: g for g in GAMES}
 SELECTION = ["jewel-quest", "subway-sprint", "bubble-pop-kingdom", "capybara-tycoon",
              "snake-arena", "knife-master", "fruit-merge", "mahjong-garden"]
 MOST_PLAYED = ["jewel-quest", "subway-sprint", "bubble-pop-kingdom", "mahjong-garden",
                "solitaire-royal", "snake-arena", "knife-master", "capybara-tycoon"]
-NEWEST = ["mahjong-temple", "crystal-kingdoms", "museum-of-secrets", "word-groups", "nova-party-cards", "canyon-rally", "beat-maker-studio", "escape-room-mysteries", "coloring-book-studio", "penalty-kings", "monkey-mart-tycoon", "arrow-escape", "territory-io-arena", "hill-climb-nova", "burger-empire", "monster-survivors", "tower-defense-kingdom", "hidden-treasure", "fashion-studio", "parking-master", "basketball-duel", "word-quest", "capybara-tycoon", "screw-sort-master", "snake-arena",
+NEWEST = ["garden-gems", "mahjong-temple", "crystal-kingdoms", "museum-of-secrets", "word-groups", "nova-party-cards", "canyon-rally", "beat-maker-studio", "escape-room-mysteries", "coloring-book-studio", "penalty-kings", "monkey-mart-tycoon", "arrow-escape", "territory-io-arena", "hill-climb-nova", "burger-empire", "monster-survivors", "tower-defense-kingdom", "hidden-treasure", "fashion-studio", "parking-master", "basketball-duel", "word-quest", "capybara-tycoon", "screw-sort-master", "snake-arena",
           "knife-master", "fruit-merge", "block-nova"]
 
 # slug -> tint, icon svg path, names, short desc, long desc per lang

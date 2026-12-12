@@ -681,6 +681,48 @@
     "es": "Estrategia por turnos vs IA: conquista minas de cristal, construye fortalezas y supera 40 misiones en 4 reinos.",
     "pt": "Estratégia por turnos vs IA: conquiste minas de cristal, construa fortalezas e vença 40 missões em 4 reinos."
    }
+  },
+  "mahjong-temple": {
+   "tags": {
+    "es": [
+     "Mahjong Solitaire",
+     "Combinar Fichas",
+     "120 Tableros",
+     "Puzle Diario",
+     "Modo Zen"
+    ],
+    "pt": [
+     "Mahjong Solitaire",
+     "Combinar Peças",
+     "120 Tabuleiros",
+     "Quebra-Cabeça Diário",
+     "Modo Zen"
+    ]
+   },
+   "desc": {
+    "es": "Mahjong Solitaire clásico de fichas apiladas: despeja 120 tableros siempre solubles en 6 templos.",
+    "pt": "Mahjong Solitaire clássico de peças empilhadas: limpe 120 tabuleiros sempre solucionáveis em 6 templos."
+   }
+  },
+  "garden-gems": {
+   "tags": {
+    "es": [
+     "Match-3",
+     "Puzle de Jardín",
+     "120 Niveles",
+     "Puzle Diario"
+    ],
+    "pt": [
+     "Match-3",
+     "Quebra-Cabeça de Jardim",
+     "120 Níveis",
+     "Quebra-Cabeça Diário"
+    ]
+   },
+   "desc": {
+    "es": "Restaura 6 jardines en flor en una aventura match-3: 120 niveles, bombas florales, orbes arcoíris y puzle diario.",
+    "pt": "Restaure 6 jardins floridos numa aventura match-3: 120 níveis, bombas florais, orbes arco-íris e quebra-cabeça diário."
+   }
   }
  },
  "lang_names": {
