@@ -1359,6 +1359,30 @@
      "Ortografia"
     ]
    }
+  },
+  "gem-chain-prism-voyage": {
+   "desc": {
+    "es": "Arrastra cadenas brillantes por gemas iguales: 120 niveles, 6 mundos de cristal, bucles prisma y tablero diario.",
+    "pt": "Arraste correntes brilhantes por gemas iguais: 120 níveis, 6 mundos de cristal, círculos prisma e tabuleiro diário."
+   },
+   "tags": {
+    "es": [
+     "Match 3",
+     "Cadena de Gemas",
+     "Puzle de Joyas",
+     "Conectar Gemas",
+     "Puzle Diario",
+     "120 Niveles"
+    ],
+    "pt": [
+     "Match 3",
+     "Corrente de Gemas",
+     "Puzzle de Joias",
+     "Ligar Gemas",
+     "Puzzle Diário",
+     "120 Níveis"
+    ]
+   }
   }
  },
  "lang_names": {
