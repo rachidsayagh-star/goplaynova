@@ -2037,6 +2037,26 @@
      "Caça diária"
     ]
    }
+  },
+  "prism-breaker-nova-bricks": {
+   "desc": {
+    "es": "Destroza 120 muros de gemas en 6 mundos con explosiones prisma, láseres y escudos.",
+    "pt": "Destrua 120 muros de gemas em 6 mundos com explosões prisma, lasers e escudos."
+   },
+   "tags": {
+    "es": [
+     "Rompe Ladrillos",
+     "Juego Arcade",
+     "120 Niveles",
+     "Muro Diario"
+    ],
+    "pt": [
+     "Quebra Tijolos",
+     "Jogo Arcade",
+     "120 Níveis",
+     "Muro Diário"
+    ]
+   }
   }
  },
  "lang_names": {
