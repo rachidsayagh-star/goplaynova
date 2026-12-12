@@ -1020,6 +1020,11 @@ def read(path):
         return f.read()
 
 def write(path, content):
+    # Owner 2026-12-12: a stray game card was appended after </html> on the
+    # homepages during rapid publishes and rendered below the footer.
+    # Never write anything after the closing </html> tag.
+    if path.endswith(".html") and "</html>" in content:
+        content = content[:content.rfind("</html>") + len("</html>")] + "\n"
     full = os.path.join(ROOT, path)
     os.makedirs(os.path.dirname(full), exist_ok=True)
     with open(full, "w", encoding="utf-8") as f:
