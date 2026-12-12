@@ -237,13 +237,18 @@ GAMES = [
      {"en": 'Match colors and numbers, stack Storm cards and shout Nova against 3 AI rivals across 12 tournament tables.',
       "ar": 'طابِق الألوان والأرقام وكدّس بطاقات العاصفة واصح نوفا ضد 3 منافسين عبر 12 طاولة بطولة.',
       "fr": 'Associez couleurs et nombres, empilez les Tempêtes et criez Nova contre 3 rivaux IA sur 12 tables de tournoi.'}),
+    ("word-groups", "Word Groups", ["word"], 5, True,
+     {"en": ['Word Puzzle', 'Daily Challenge', '120 Levels'], "ar": ['ألغاز كلمات', 'تحدٍّ يومي', '120 مستوى'], "fr": ['Jeu de mots', 'Défi quotidien', '120 niveaux']},
+     {"en": 'Sort 16 words into 4 hidden groups across 120 levels and a daily puzzle.',
+      "ar": 'رتّب 16 كلمة في 4 مجموعات مخفية عبر 120 مستوى ولغز يومي.',
+      "fr": 'Triez 16 mots en 4 groupes cachés sur 120 niveaux et un puzzle quotidien.'}),
 ]
 GAME = {g[0]: g for g in GAMES}
 SELECTION = ["jewel-quest", "subway-sprint", "bubble-pop-kingdom", "capybara-tycoon",
              "snake-arena", "knife-master", "fruit-merge", "mahjong-garden"]
 MOST_PLAYED = ["jewel-quest", "subway-sprint", "bubble-pop-kingdom", "mahjong-garden",
                "solitaire-royal", "snake-arena", "knife-master", "capybara-tycoon"]
-NEWEST = ["nova-party-cards", "canyon-rally", "beat-maker-studio", "escape-room-mysteries", "coloring-book-studio", "penalty-kings", "monkey-mart-tycoon", "arrow-escape", "territory-io-arena", "hill-climb-nova", "burger-empire", "monster-survivors", "tower-defense-kingdom", "hidden-treasure", "fashion-studio", "parking-master", "basketball-duel", "word-quest", "capybara-tycoon", "screw-sort-master", "snake-arena",
+NEWEST = ["word-groups", "nova-party-cards", "canyon-rally", "beat-maker-studio", "escape-room-mysteries", "coloring-book-studio", "penalty-kings", "monkey-mart-tycoon", "arrow-escape", "territory-io-arena", "hill-climb-nova", "burger-empire", "monster-survivors", "tower-defense-kingdom", "hidden-treasure", "fashion-studio", "parking-master", "basketball-duel", "word-quest", "capybara-tycoon", "screw-sort-master", "snake-arena",
           "knife-master", "fruit-merge", "block-nova"]
 
 # slug -> tint, icon svg path, names, short desc, long desc per lang

@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="%%LANG%%" dir="%%DIR%%">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+<title>%%TITLE%%</title>
+<meta name="description" content="%%DESC%%">
+<meta name="keywords" content="%%KEYWORDS%%">
+<meta name="robots" content="index, follow">
+%%HREFLANG%%
+<link rel="canonical" href="%%CANONICAL%%">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="GoPlayNova">
+<meta property="og:title" content="%%TITLE%%">
+<meta property="og:description" content="%%DESC%%">
+<meta property="og:url" content="%%CANONICAL%%">
+<meta property="og:image" content="%%MEDIA%%thumbnail.webp">
+<meta property="og:locale" content="%%LOCALE%%">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="%%TITLE%%">
+<meta name="twitter:description" content="%%DESC%%">
+<meta name="twitter:image" content="%%MEDIA%%thumbnail.webp">
+<meta name="theme-color" content="#241047">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="manifest" href="%%REL%%manifest.json">
+<script>(function(){try{if(localStorage.getItem('gpn-theme')==='light'){document.documentElement.setAttribute('data-theme','light');var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute('content','#f3f5ff');}}catch(e){}})();</script>
+<link rel="stylesheet" href="%%REL%%assets/css/style.css?v=13">
+<link rel="icon" href="%%REL%%favicon.ico" sizes="48x48">
+<link rel="icon" href="%%REL%%assets/images/ui/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="icon" href="%%REL%%assets/images/ui/favicon-16.png" sizes="16x16" type="image/png">
+<link rel="apple-touch-icon" href="%%REL%%assets/images/ui/apple-touch-icon.png">
+<script type="application/ld+json">%%JSONLD%%</script>
+%%GA%%
+<style>
+.game-wrap{max-width:1060px;margin:0 auto;padding:10px 16px 16px;display:flex;flex-direction:column;min-height:100dvh;box-sizing:border-box}
+#stage{position:relative;display:flex;flex-direction:column;border-radius:16px;overflow:hidden;background:#241047;width:min(100%,470px,calc((100dvh - 40px)*0.5625));margin:0 auto;height:min(97dvh,calc(min(97vw,470px)/0.5625));min-height:560px;box-shadow:0 18px 50px rgba(0,0,0,.45)}
+:fullscreen #stage{width:min(100vw,calc(100dvh*0.5625));height:100dvh;border-radius:0}
+#bgImg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:0}
+.hud{position:relative;z-index:5;flex:0 0 auto;background:rgba(28,12,58,.94);padding:calc(6px + env(safe-area-inset-top)) 8px 6px;display:flex;align-items:center;gap:6px}
+.cap{background:#3a1c72;border:1px solid #6d45c9;border-radius:999px;padding:4px 10px;font-size:13px;font-weight:800;color:#fff;display:inline-flex;align-items:center;gap:5px;white-space:nowrap}
+.cap img{width:17px;height:17px;object-fit:contain}
+.icon-btn{display:inline-flex;align-items:center;justify-content:center;width:36px;height:36px;flex:0 0 36px;border-radius:50%;background:#3a1c72;border:1px solid #6d45c9;color:#fff;font-size:16px;font-weight:800;cursor:pointer;text-decoration:none;padding:0}
+.icon-btn:active{transform:scale(.93)}
+.hud .spacer{flex:1}
+#playArea{position:relative;z-index:2;flex:1;display:flex;flex-direction:column;padding:8px 10px 4px;min-height:0;gap:7px}
+#titleRow{display:flex;align-items:center;gap:9px;background:rgba(28,12,58,.82);border:1px solid #6d45c9;border-radius:15px;padding:5px 11px;color:#fff}
+#mascotImg{width:46px;height:46px;object-fit:contain;flex:0 0 46px}
+#levelLabel{font-weight:900;font-size:16px}
+#msg{font-size:13px;font-weight:700;opacity:.95;line-height:1.3}
+#hearts{margin-inline-start:auto;display:flex;gap:2px;flex:0 0 auto}
+#hearts img{width:19px;height:19px;object-fit:contain}
+#hearts img.off{filter:grayscale(1);opacity:.35}
+#solved{display:flex;flex-direction:column;gap:6px}
+.solved-row{border-radius:13px;padding:7px 10px;color:#241047;text-align:center;box-shadow:0 4px 12px rgba(0,0,0,.35);animation:pop .45s ease}
+.solved-row b{display:block;font-size:14.5px}
+.solved-row span{font-size:13px;font-weight:700}
+.g0{background:linear-gradient(180deg,#ffe066,#f7b731)}.g1{background:linear-gradient(180deg,#b8f1cc,#51cf66)}
+.g2{background:linear-gradient(180deg,#a5d8ff,#4dabf7)}.g3{background:linear-gradient(180deg,#e5dbff,#9775fa)}
+@keyframes pop{from{transform:scale(.85);opacity:0}to{transform:scale(1);opacity:1}}
+#board{display:grid;grid-template-columns:repeat(4,1fr);gap:7px;flex:1;align-content:center}
+.tile{border:2px solid rgba(255,255,255,.65);border-radius:14px;background:linear-gradient(180deg,#fff8e7,#ffe9c4);color:#3a2400;font-weight:900;cursor:pointer;padding:6px 2px;min-height:58px;display:flex;align-items:center;justify-content:center;text-align:center;line-height:1.15;box-shadow:0 4px 10px rgba(0,0,0,.35);word-break:break-word;hyphens:auto}
+.tile.sel{background:linear-gradient(180deg,#5b2ea6,#3f1d7d);color:#fff;border-color:#ffd94d;transform:scale(1.04)}
+.tile.hintGlow{outline:3px solid #ffd94d;outline-offset:1px}
+.tile.shake{animation:shake .4s}
+@keyframes shake{0%,100%{transform:translateX(0)}25%{transform:translateX(-5px)}75%{transform:translateX(5px)}}
+#controls{position:relative;z-index:5;display:flex;gap:6px;padding:6px 8px calc(8px + env(safe-area-inset-bottom));background:rgba(28,12,58,.94)}
+.ctl-btn{flex:1;display:flex;flex-direction:column;align-items:center;gap:1px;background:#3a1c72;border:1px solid #6d45c9;color:#fff;border-radius:13px;padding:6px 2px;font-size:12px;font-weight:900;cursor:pointer;min-width:0}
+.ctl-btn img{width:24px;height:24px;object-fit:contain}
+.ctl-btn span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%}
+.ctl-btn:active{transform:scale(.96)}
+.ctl-btn.primary{background:linear-gradient(180deg,#ff9f1a,#f15bb5);border-color:#ffd94d}
+.ctl-btn:disabled{opacity:.45}
+.ov{position:absolute;inset:0;z-index:10;display:none;flex-direction:column;align-items:center;justify-content:flex-start;gap:9px;padding:18px 16px calc(14px + env(safe-area-inset-bottom));background:rgba(24,9,52,.93);overflow-y:auto;color:#fff;text-align:center}
+.ov h2{margin:4px 0 0;font-size:25px;color:#ffd94d;text-shadow:0 2px 8px #000}
+.ov p{margin:0;font-size:14px;line-height:1.45}
+.menu-hero{width:100%;max-width:380px;border-radius:16px;box-shadow:0 10px 26px rgba(0,0,0,.5)}
+.menu-wallet{display:flex;gap:8px;flex-wrap:wrap;justify-content:center}
+.big-btn{width:100%;max-width:360px;display:flex;align-items:center;gap:11px;background:linear-gradient(180deg,#5b2ea6,#3f1d7d);border:2px solid #8d64e6;color:#fff;border-radius:16px;padding:11px 15px;font-size:17px;font-weight:900;cursor:pointer;text-align:start;position:relative}
+.big-btn img{width:38px;height:38px;object-fit:contain}
+.big-btn small{display:block;font-size:12px;font-weight:700;opacity:.88}
+.big-btn:active{transform:scale(.98)}
+.big-btn.primary{background:linear-gradient(180deg,#ff9f1a,#f15bb5);border-color:#ffd94d}
+.dot-badge{position:absolute;top:8px;inset-inline-end:12px;width:13px;height:13px;border-radius:50%;background:#ff4757;border:2px solid #fff;display:none}
+.menu-row{display:flex;gap:8px;width:100%;max-width:360px}
+.menu-row .big-btn{flex:1;justify-content:center;font-size:12.5px;padding:9px 3px;text-align:center;flex-direction:column;gap:3px}
+.menu-row .big-btn img{width:30px;height:30px}
+#levelGrid{display:grid;grid-template-columns:repeat(5,1fr);gap:7px;width:100%}
+.lvl-btn{background:#341a68;border:2px solid #6d45c9;color:#fff;border-radius:13px;padding:8px 2px;font-weight:900;font-size:15px;cursor:pointer}
+.lvl-btn small{display:block;color:#ffd94d;font-size:11px;letter-spacing:1px;min-height:14px}
+.lvl-btn.locked{opacity:.45}
+.lvl-btn.current{border-color:#ffd94d}
+.row-item{width:100%;max-width:380px;display:flex;align-items:center;gap:11px;background:#341a68;border:1px solid #6d45c9;color:#fff;border-radius:14px;padding:8px 13px;font-size:14.5px;text-align:start}
+.row-item img{width:42px;height:42px;object-fit:contain}
+.row-item img.thumb{width:64px;height:64px;object-fit:cover;border-radius:10px}
+.row-item .grow{flex:1}
+.row-item button{background:#f7b731;border:none;border-radius:10px;padding:7px 12px;font-weight:900;cursor:pointer;color:#4a2c00;white-space:nowrap}
+.row-item button:disabled{opacity:.5}
+.locked-row{opacity:.65}
+.shop-h{margin:10px 0 0;color:#ffd94d;font-size:17px}
+#calGrid{display:grid;grid-template-columns:repeat(6,1fr);gap:6px;width:100%;max-width:360px}
+.cal-day{background:#341a68;border:1px solid #6d45c9;color:#fff;border-radius:10px;padding:8px 0;font-weight:800;font-size:12.5px;cursor:pointer}
+.cal-day.done{background:#f7b731;color:#5b3a00}
+.cal-day.today{outline:2px solid #ffd94d}
+#giftCal{display:flex;gap:5px}
+#giftCal div{background:#341a68;border:1px solid #6d45c9;border-radius:11px;padding:6px 3px;display:flex;flex-direction:column;align-items:center;font-size:11px;font-weight:800}
+#giftCal img{width:30px;height:30px;object-fit:contain}
+#giftCal div.done{background:#f7b731;color:#5b3a00}
+.how-card{width:100%;max-width:380px;background:#341a68;border:1px solid #6d45c9;border-radius:15px;padding:12px 15px;text-align:start;font-size:14.5px;line-height:1.55}
+.onb-dots{display:flex;gap:6px}.onb-dots i{width:10px;height:10px;border-radius:50%;background:#6d45c9}.onb-dots i.on{background:#ffd94d}
+#onbImg{width:130px;height:130px;object-fit:contain}
+#splash{position:absolute;inset:0;z-index:20;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;background:#241047;cursor:pointer}
+#splash img{width:94%;border-radius:18px;animation:splashZoom 1.8s ease}
+@keyframes splashZoom{from{transform:scale(.92);opacity:.4}to{transform:scale(1);opacity:1}}
+#splash .brand{color:#ffd94d;font-weight:900;letter-spacing:2px}
+#confetti{position:absolute;inset:0;z-index:15;pointer-events:none;overflow:hidden;display:none}
+#confetti img{position:absolute;top:-50px;animation:fall 2.8s ease-in forwards}
+@keyframes fall{to{transform:translateY(115vh) rotate(540deg)}}
+#endImg{width:110px;height:110px;object-fit:contain;animation:splashZoom .6s ease}
+#endBody{white-space:pre-line;font-weight:800;line-height:1.6}
+.end-stars{font-size:38px;color:#ffd94d;letter-spacing:6px;text-shadow:0 3px 10px #000}
+@media (max-height:640px){.tile{min-height:48px}#mascotImg{width:38px;height:38px;flex-basis:38px}}
+</style>
+</head>
+<body>
+<div class="game-wrap">
+ <div id="stage">
+  <img id="bgImg" src="%%MEDIA%%bg-library.webp" alt="">
+  <div class="hud">
+   <a class="icon-btn" id="backBtn" href="%%HOME%%" aria-label="%%BACK_LABEL%%">←</a>
+   <span class="cap"><img src="%%MEDIA%%icon-coin.png" alt=""><span id="coinN">0</span></span>
+   <span class="cap"><img src="%%MEDIA%%icon-star.png" alt=""><span id="starN">0</span></span>
+   <span class="spacer"></span>
+   <button class="icon-btn" id="soundBtn" aria-label="%%SOUND_LABEL%%">🔊</button>
+   <button class="icon-btn" id="fsBtn" aria-label="%%FS_LABEL%%">⛶</button>
+  </div>
+  <div id="playArea">
+   <div id="titleRow"><img id="mascotImg" src="%%MEDIA%%mascot-owl.png" alt="">
+    <div><div id="levelLabel"></div><div id="msg"></div></div>
+    <div id="hearts"></div>
+   </div>
+   <div id="solved"></div>
+   <div id="board"></div>
+  </div>
+  <div id="controls">
+   <button class="ctl-btn" id="shuffleBtn"><img src="%%MEDIA%%icon-shuffle.png" alt=""><span data-t="shuffle"></span></button>
+   <button class="ctl-btn" id="clearBtn"><img src="%%MEDIA%%icon-shuffle2.png" alt=""><span data-t="deselect"></span></button>
+   <button class="ctl-btn" id="hintBtn"><img src="%%MEDIA%%icon-hint.png" alt=""><span data-t="hint"></span></button>
+   <button class="ctl-btn primary" id="submitBtn"><img src="%%MEDIA%%icon-star.png" alt=""><span data-t="submit"></span></button>
+   <button class="ctl-btn" id="menuBtn"><img src="%%MEDIA%%icon-trophy.png" alt=""><span data-t="menu"></span></button>
+  </div>
+  <div id="confetti"></div>
+  <div class="ov" id="menuOv">
+   <img class="menu-hero" src="%%MEDIA%%thumbnail.webp" alt="Word Groups">
+   <div class="menu-wallet"><span class="cap"><img src="%%MEDIA%%icon-coin.png" alt=""><span id="menuCoins">0</span></span><span class="cap"><img src="%%MEDIA%%icon-star.png" alt=""><span id="menuStars">0</span></span><span class="cap"><img src="%%MEDIA%%icon-calendar.png" alt=""><span id="menuStreak">0</span></span></div>
+   <p data-t="tagline"></p>
+   <button class="big-btn primary" id="playBtn"><img src="%%MEDIA%%mascot-owl.png" alt=""><span><span id="playLabel"></span><small data-t="tagline"></small></span></button>
+   <button class="big-btn" id="dailyBtn"><img src="%%MEDIA%%icon-calendar.png" alt=""><span><span data-t="daily"></span><small data-t="daily_how"></small></span><span class="dot-badge" id="dailyDot"></span></button>
+   <button class="big-btn" id="practiceBtn"><img src="%%MEDIA%%icon-shuffle.png" alt=""><span><span data-t="practice"></span><small data-t="practice_how"></small></span></button>
+   <div class="menu-row">
+    <button class="big-btn" id="levelsBtn"><img src="%%MEDIA%%icon-star.png" alt=""><span data-t="levels"></span></button>
+    <button class="big-btn" id="archiveBtn"><img src="%%MEDIA%%icon-calendar.png" alt=""><span data-t="archive"></span></button>
+    <button class="big-btn" id="giftsBtn"><img src="%%MEDIA%%icon-chest.png" alt=""><span data-t="gifts"></span><span class="dot-badge" id="giftDot"></span></button>
+    <button class="big-btn" id="achvBtn"><img src="%%MEDIA%%icon-trophy.png" alt=""><span data-t="achievements"></span></button>
+   </div>
+   <div class="menu-row">
+    <button class="big-btn" id="collectionBtn"><img src="%%MEDIA%%mascot-fox.png" alt=""><span data-t="collection"></span></button>
+    <button class="big-btn" id="howBtn"><img src="%%MEDIA%%icon-hint.png" alt=""><span data-t="how"></span></button>
+    <button class="big-btn" id="fsBtn2"><img src="%%MEDIA%%icon-star.png" alt=""><span data-t="fullscreen"></span></button>
+   </div>
+  </div>
+  <div class="ov" id="levelsOv"><h2 data-t="levels"></h2><div id="levelGrid"></div>
+   <button class="big-btn close-ov" style="justify-content:center"><span data-t="close"></span></button></div>
+  <div class="ov" id="archiveOv"><h2 data-t="archive"></h2><p data-t="archive_how"></p><div id="calGrid"></div>
+   <button class="big-btn close-ov" style="justify-content:center"><span data-t="close"></span></button></div>
+  <div class="ov" id="giftsOv"><h2 data-t="gifts"></h2><p id="giftInfo"></p><div id="giftCal"></div>
+   <button class="big-btn primary" id="claimBtn" style="justify-content:center"><span data-t="claim"></span></button>
+   <img src="%%MEDIA%%icon-chest.png" alt="" style="width:96px;height:96px;object-fit:contain">
+   <p id="chestInfo"></p>
+   <button class="big-btn" id="chestBtn" style="justify-content:center"><span data-t="open_chest"></span></button>
+   <button class="big-btn close-ov" style="justify-content:center"><span data-t="close"></span></button></div>
+  <div class="ov" id="achvOv"><h2 data-t="achievements"></h2><div id="achvList" style="display:flex;flex-direction:column;gap:8px;width:100%;align-items:center"></div>
+   <button class="big-btn close-ov" style="justify-content:center"><span data-t="close"></span></button></div>
+  <div class="ov" id="collectionOv"><h2 data-t="collection"></h2><div id="collectionList" style="display:flex;flex-direction:column;gap:8px;width:100%;align-items:center"></div>
+   <button class="big-btn close-ov" style="justify-content:center"><span data-t="close"></span></button></div>
+  <div class="ov" id="howOv"><h2 data-t="how"></h2>
+   <div class="how-card" data-t="h1"></div><div class="how-card" data-t="h2"></div>
+   <div class="how-card" data-t="h3"></div><div class="how-card" data-t="h4"></div>
+   <div class="how-card" data-t="example"></div>
+   <button class="big-btn primary close-ov" style="justify-content:center"><span data-t="play"></span></button></div>
+  <div class="ov" id="onbOv" style="justify-content:center"><img id="onbImg" src="%%MEDIA%%mascot-owl.png" alt="">
+   <h2 id="onbTitle"></h2><p id="onbBody" style="max-width:340px"></p>
+   <div class="onb-dots"><i></i><i></i><i></i></div>
+   <button class="big-btn primary" id="onbBtn" style="justify-content:center"><span data-t="onb_next"></span></button></div>
+  <div class="ov" id="endOv" style="justify-content:center">
+   <img id="endImg" src="%%MEDIA%%icon-trophy.png" alt=""><h2 id="endTitle"></h2>
+   <div class="end-stars" id="endStars"></div><p id="endBody"></p>
+   <button class="big-btn primary" id="nextBtn" style="justify-content:center"><span data-t="next"></span></button>
+   <button class="big-btn" id="retryBtn" style="justify-content:center"><span data-t="retry"></span></button>
+   <button class="big-btn" id="endMenuBtn" style="justify-content:center"><span data-t="menu"></span></button></div>
+  <div id="splash"><img src="%%MEDIA%%thumbnail.webp" alt="Word Groups"><div class="brand">GoPlayNova</div></div>
+ </div>
+ <section class="game-info">
+  <h1>%%H1%%</h1>
+  %%BELOW%%
+ </section>
+</div>
+<script>window.WG_STRINGS=%%STRINGS%%;window.WG_LANG="%%LANG%%";window.WG_MEDIA="%%MEDIA%%";window.WG_AUDIO="%%AUDIO%%";</script>
+<script>
+%%CORE%%
+</script>
+<script>
+%%GAMEJS%%
+</script>
+<script src="%%REL%%assets/js/portal.js?v=4"></script>
+</body>
+</html>

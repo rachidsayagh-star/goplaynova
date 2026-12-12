@@ -1,0 +1,572 @@
+<!DOCTYPE html>
+<html lang="es" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+<title>Word Groups — Juego de palabras diario gratis online | GoPlayNova</title>
+<meta name="description" content="Juega a Word Groups gratis online: ordena 16 palabras en 4 grupos ocultos en 120 niveles, un puzle de palabras diario, rachas, pistas, cofres de estrellas y temas desbloqueables. Sin descarga ni registro.">
+<meta name="keywords" content="juegos gratis, juegos online gratis, juego de palabras, puzle de palabras, juego diario, vocabulario, juegos de ingenio, agrupar palabras, jugar gratis">
+<meta name="robots" content="index, follow">
+<link rel="alternate" hreflang="en" href="https://goplaynova.com/games/word-groups/">
+<link rel="alternate" hreflang="ar" href="https://goplaynova.com/ar/games/word-groups/">
+<link rel="alternate" hreflang="fr" href="https://goplaynova.com/fr/games/word-groups/">
+<link rel="alternate" hreflang="es" href="https://goplaynova.com/es/games/word-groups/">
+<link rel="alternate" hreflang="pt" href="https://goplaynova.com/pt/games/word-groups/">
+<link rel="alternate" hreflang="x-default" href="https://goplaynova.com/games/word-groups/">
+<link rel="canonical" href="https://goplaynova.com/es/games/word-groups/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="GoPlayNova">
+<meta property="og:title" content="Word Groups — Juego de palabras diario gratis online | GoPlayNova">
+<meta property="og:description" content="Juega a Word Groups gratis online: ordena 16 palabras en 4 grupos ocultos en 120 niveles, un puzle de palabras diario, rachas, pistas, cofres de estrellas y temas desbloqueables. Sin descarga ni registro.">
+<meta property="og:url" content="https://goplaynova.com/es/games/word-groups/">
+<meta property="og:image" content="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/word-groups/thumbnail.webp">
+<meta property="og:locale" content="es_ES">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Word Groups — Juego de palabras diario gratis online | GoPlayNova">
+<meta name="twitter:description" content="Juega a Word Groups gratis online: ordena 16 palabras en 4 grupos ocultos en 120 niveles, un puzle de palabras diario, rachas, pistas, cofres de estrellas y temas desbloqueables. Sin descarga ni registro.">
+<meta name="twitter:image" content="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/word-groups/thumbnail.webp">
+<meta name="theme-color" content="#241047">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="manifest" href="../../../manifest.json">
+<script>(function(){try{if(localStorage.getItem('gpn-theme')==='light'){document.documentElement.setAttribute('data-theme','light');var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute('content','#f3f5ff');}}catch(e){}})();</script>
+<link rel="stylesheet" href="../../../assets/css/style.css?v=13">
+<link rel="icon" href="../../../favicon.ico" sizes="48x48">
+<link rel="icon" href="../../../assets/images/ui/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="icon" href="../../../assets/images/ui/favicon-16.png" sizes="16x16" type="image/png">
+<link rel="apple-touch-icon" href="../../../assets/images/ui/apple-touch-icon.png">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "VideoGame", "name": "Word Groups", "url": "https://goplaynova.com/es/games/word-groups/", "inLanguage": "es", "description": "Juega a Word Groups gratis online: ordena 16 palabras en 4 grupos ocultos en 120 niveles, un puzle de palabras diario, rachas, pistas, cofres de estrellas y temas desbloqueables. Sin descarga ni registro.", "genre": "Word Puzzle", "gamePlatform": "Web browser", "applicationCategory": "Game", "operatingSystem": "Any", "image": "https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/word-groups/thumbnail.webp", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-JJ5V0YMNY5"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-JJ5V0YMNY5');</script>
+<style>
+.game-wrap{max-width:1060px;margin:0 auto;padding:10px 16px 16px;display:flex;flex-direction:column;min-height:100dvh;box-sizing:border-box}
+#stage{position:relative;display:flex;flex-direction:column;border-radius:16px;overflow:hidden;background:#241047;width:min(100%,470px,calc((100dvh - 40px)*0.5625));margin:0 auto;height:min(97dvh,calc(min(97vw,470px)/0.5625));min-height:560px;box-shadow:0 18px 50px rgba(0,0,0,.45)}
+:fullscreen #stage{width:min(100vw,calc(100dvh*0.5625));height:100dvh;border-radius:0}
+#bgImg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:0}
+.hud{position:relative;z-index:5;flex:0 0 auto;background:rgba(28,12,58,.94);padding:calc(6px + env(safe-area-inset-top)) 8px 6px;display:flex;align-items:center;gap:6px}
+.cap{background:#3a1c72;border:1px solid #6d45c9;border-radius:999px;padding:4px 10px;font-size:13px;font-weight:800;color:#fff;display:inline-flex;align-items:center;gap:5px;white-space:nowrap}
+.cap img{width:17px;height:17px;object-fit:contain}
+.icon-btn{display:inline-flex;align-items:center;justify-content:center;width:36px;height:36px;flex:0 0 36px;border-radius:50%;background:#3a1c72;border:1px solid #6d45c9;color:#fff;font-size:16px;font-weight:800;cursor:pointer;text-decoration:none;padding:0}
+.icon-btn:active{transform:scale(.93)}
+.hud .spacer{flex:1}
+#playArea{position:relative;z-index:2;flex:1;display:flex;flex-direction:column;padding:8px 10px 4px;min-height:0;gap:7px}
+#titleRow{display:flex;align-items:center;gap:9px;background:rgba(28,12,58,.82);border:1px solid #6d45c9;border-radius:15px;padding:5px 11px;color:#fff}
+#mascotImg{width:46px;height:46px;object-fit:contain;flex:0 0 46px}
+#levelLabel{font-weight:900;font-size:16px}
+#msg{font-size:13px;font-weight:700;opacity:.95;line-height:1.3}
+#hearts{margin-inline-start:auto;display:flex;gap:2px;flex:0 0 auto}
+#hearts img{width:19px;height:19px;object-fit:contain}
+#hearts img.off{filter:grayscale(1);opacity:.35}
+#solved{display:flex;flex-direction:column;gap:6px}
+.solved-row{border-radius:13px;padding:7px 10px;color:#241047;text-align:center;box-shadow:0 4px 12px rgba(0,0,0,.35);animation:pop .45s ease}
+.solved-row b{display:block;font-size:14.5px}
+.solved-row span{font-size:13px;font-weight:700}
+.g0{background:linear-gradient(180deg,#ffe066,#f7b731)}.g1{background:linear-gradient(180deg,#b8f1cc,#51cf66)}
+.g2{background:linear-gradient(180deg,#a5d8ff,#4dabf7)}.g3{background:linear-gradient(180deg,#e5dbff,#9775fa)}
+@keyframes pop{from{transform:scale(.85);opacity:0}to{transform:scale(1);opacity:1}}
+#board{display:grid;grid-template-columns:repeat(4,1fr);gap:7px;flex:1;align-content:center}
+.tile{border:2px solid rgba(255,255,255,.65);border-radius:14px;background:linear-gradient(180deg,#fff8e7,#ffe9c4);color:#3a2400;font-weight:900;cursor:pointer;padding:6px 2px;min-height:58px;display:flex;align-items:center;justify-content:center;text-align:center;line-height:1.15;box-shadow:0 4px 10px rgba(0,0,0,.35);word-break:break-word;hyphens:auto}
+.tile.sel{background:linear-gradient(180deg,#5b2ea6,#3f1d7d);color:#fff;border-color:#ffd94d;transform:scale(1.04)}
+.tile.hintGlow{outline:3px solid #ffd94d;outline-offset:1px}
+.tile.shake{animation:shake .4s}
+@keyframes shake{0%,100%{transform:translateX(0)}25%{transform:translateX(-5px)}75%{transform:translateX(5px)}}
+#controls{position:relative;z-index:5;display:flex;gap:6px;padding:6px 8px calc(8px + env(safe-area-inset-bottom));background:rgba(28,12,58,.94)}
+.ctl-btn{flex:1;display:flex;flex-direction:column;align-items:center;gap:1px;background:#3a1c72;border:1px solid #6d45c9;color:#fff;border-radius:13px;padding:6px 2px;font-size:12px;font-weight:900;cursor:pointer;min-width:0}
+.ctl-btn img{width:24px;height:24px;object-fit:contain}
+.ctl-btn span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%}
+.ctl-btn:active{transform:scale(.96)}
+.ctl-btn.primary{background:linear-gradient(180deg,#ff9f1a,#f15bb5);border-color:#ffd94d}
+.ctl-btn:disabled{opacity:.45}
+.ov{position:absolute;inset:0;z-index:10;display:none;flex-direction:column;align-items:center;justify-content:flex-start;gap:9px;padding:18px 16px calc(14px + env(safe-area-inset-bottom));background:rgba(24,9,52,.93);overflow-y:auto;color:#fff;text-align:center}
+.ov h2{margin:4px 0 0;font-size:25px;color:#ffd94d;text-shadow:0 2px 8px #000}
+.ov p{margin:0;font-size:14px;line-height:1.45}
+.menu-hero{width:100%;max-width:380px;border-radius:16px;box-shadow:0 10px 26px rgba(0,0,0,.5)}
+.menu-wallet{display:flex;gap:8px;flex-wrap:wrap;justify-content:center}
+.big-btn{width:100%;max-width:360px;display:flex;align-items:center;gap:11px;background:linear-gradient(180deg,#5b2ea6,#3f1d7d);border:2px solid #8d64e6;color:#fff;border-radius:16px;padding:11px 15px;font-size:17px;font-weight:900;cursor:pointer;text-align:start;position:relative}
+.big-btn img{width:38px;height:38px;object-fit:contain}
+.big-btn small{display:block;font-size:12px;font-weight:700;opacity:.88}
+.big-btn:active{transform:scale(.98)}
+.big-btn.primary{background:linear-gradient(180deg,#ff9f1a,#f15bb5);border-color:#ffd94d}
+.dot-badge{position:absolute;top:8px;inset-inline-end:12px;width:13px;height:13px;border-radius:50%;background:#ff4757;border:2px solid #fff;display:none}
+.menu-row{display:flex;gap:8px;width:100%;max-width:360px}
+.menu-row .big-btn{flex:1;justify-content:center;font-size:12.5px;padding:9px 3px;text-align:center;flex-direction:column;gap:3px}
+.menu-row .big-btn img{width:30px;height:30px}
+#levelGrid{display:grid;grid-template-columns:repeat(5,1fr);gap:7px;width:100%}
+.lvl-btn{background:#341a68;border:2px solid #6d45c9;color:#fff;border-radius:13px;padding:8px 2px;font-weight:900;font-size:15px;cursor:pointer}
+.lvl-btn small{display:block;color:#ffd94d;font-size:11px;letter-spacing:1px;min-height:14px}
+.lvl-btn.locked{opacity:.45}
+.lvl-btn.current{border-color:#ffd94d}
+.row-item{width:100%;max-width:380px;display:flex;align-items:center;gap:11px;background:#341a68;border:1px solid #6d45c9;color:#fff;border-radius:14px;padding:8px 13px;font-size:14.5px;text-align:start}
+.row-item img{width:42px;height:42px;object-fit:contain}
+.row-item img.thumb{width:64px;height:64px;object-fit:cover;border-radius:10px}
+.row-item .grow{flex:1}
+.row-item button{background:#f7b731;border:none;border-radius:10px;padding:7px 12px;font-weight:900;cursor:pointer;color:#4a2c00;white-space:nowrap}
+.row-item button:disabled{opacity:.5}
+.locked-row{opacity:.65}
+.shop-h{margin:10px 0 0;color:#ffd94d;font-size:17px}
+#calGrid{display:grid;grid-template-columns:repeat(6,1fr);gap:6px;width:100%;max-width:360px}
+.cal-day{background:#341a68;border:1px solid #6d45c9;color:#fff;border-radius:10px;padding:8px 0;font-weight:800;font-size:12.5px;cursor:pointer}
+.cal-day.done{background:#f7b731;color:#5b3a00}
+.cal-day.today{outline:2px solid #ffd94d}
+#giftCal{display:flex;gap:5px}
+#giftCal div{background:#341a68;border:1px solid #6d45c9;border-radius:11px;padding:6px 3px;display:flex;flex-direction:column;align-items:center;font-size:11px;font-weight:800}
+#giftCal img{width:30px;height:30px;object-fit:contain}
+#giftCal div.done{background:#f7b731;color:#5b3a00}
+.how-card{width:100%;max-width:380px;background:#341a68;border:1px solid #6d45c9;border-radius:15px;padding:12px 15px;text-align:start;font-size:14.5px;line-height:1.55}
+.onb-dots{display:flex;gap:6px}.onb-dots i{width:10px;height:10px;border-radius:50%;background:#6d45c9}.onb-dots i.on{background:#ffd94d}
+#onbImg{width:130px;height:130px;object-fit:contain}
+#splash{position:absolute;inset:0;z-index:20;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;background:#241047;cursor:pointer}
+#splash img{width:94%;border-radius:18px;animation:splashZoom 1.8s ease}
+@keyframes splashZoom{from{transform:scale(.92);opacity:.4}to{transform:scale(1);opacity:1}}
+#splash .brand{color:#ffd94d;font-weight:900;letter-spacing:2px}
+#confetti{position:absolute;inset:0;z-index:15;pointer-events:none;overflow:hidden;display:none}
+#confetti img{position:absolute;top:-50px;animation:fall 2.8s ease-in forwards}
+@keyframes fall{to{transform:translateY(115vh) rotate(540deg)}}
+#endImg{width:110px;height:110px;object-fit:contain;animation:splashZoom .6s ease}
+#endBody{white-space:pre-line;font-weight:800;line-height:1.6}
+.end-stars{font-size:38px;color:#ffd94d;letter-spacing:6px;text-shadow:0 3px 10px #000}
+@media (max-height:640px){.tile{min-height:48px}#mascotImg{width:38px;height:38px;flex-basis:38px}}
+</style>
+</head>
+<body>
+<div class="game-wrap">
+ <div id="stage">
+  <img id="bgImg" src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/word-groups/bg-library.webp" alt="">
+  <div class="hud">
+   <a class="icon-btn" id="backBtn" href="../../../es/" aria-label="Volver">←</a>
+   <span class="cap"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/word-groups/icon-coin.png" alt=""><span id="coinN">0</span></span>
+   <span class="cap"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/word-groups/icon-star.png" alt=""><span id="starN">0</span></span>
+   <span class="spacer"></span>
+   <button class="icon-btn" id="soundBtn" aria-label="Sonido">🔊</button>
+   <button class="icon-btn" id="fsBtn" aria-label="Pantalla completa">⛶</button>
+  </div>
+  <div id="playArea">
+   <div id="titleRow"><img id="mascotImg" src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/word-groups/mascot-owl.png" alt="">
+    <div><div id="levelLabel"></div><div id="msg"></div></div>
+    <div id="hearts"></div>
+   </div>
+   <div id="solved"></div>
+   <div id="board"></div>
+  </div>
+  <div id="controls">
+   <button class="ctl-btn" id="shuffleBtn"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/word-groups/icon-shuffle.png" alt=""><span data-t="shuffle"></span></button>
+   <button class="ctl-btn" id="clearBtn"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/word-groups/icon-shuffle2.png" alt=""><span data-t="deselect"></span></button>
+   <button class="ctl-btn" id="hintBtn"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/word-groups/icon-hint.png" alt=""><span data-t="hint"></span></button>
+   <button class="ctl-btn primary" id="submitBtn"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/word-groups/icon-star.png" alt=""><span data-t="submit"></span></button>
+   <button class="ctl-btn" id="menuBtn"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/word-groups/icon-trophy.png" alt=""><span data-t="menu"></span></button>
+  </div>
+  <div id="confetti"></div>
+  <div class="ov" id="menuOv">
+   <img class="menu-hero" src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/word-groups/thumbnail.webp" alt="Word Groups">
+   <div class="menu-wallet"><span class="cap"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/word-groups/icon-coin.png" alt=""><span id="menuCoins">0</span></span><span class="cap"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/word-groups/icon-star.png" alt=""><span id="menuStars">0</span></span><span class="cap"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/word-groups/icon-calendar.png" alt=""><span id="menuStreak">0</span></span></div>
+   <p data-t="tagline"></p>
+   <button class="big-btn primary" id="playBtn"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/word-groups/mascot-owl.png" alt=""><span><span id="playLabel"></span><small data-t="tagline"></small></span></button>
+   <button class="big-btn" id="dailyBtn"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/word-groups/icon-calendar.png" alt=""><span><span data-t="daily"></span><small data-t="daily_how"></small></span><span class="dot-badge" id="dailyDot"></span></button>
+   <button class="big-btn" id="practiceBtn"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/word-groups/icon-shuffle.png" alt=""><span><span data-t="practice"></span><small data-t="practice_how"></small></span></button>
+   <div class="menu-row">
+    <button class="big-btn" id="levelsBtn"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/word-groups/icon-star.png" alt=""><span data-t="levels"></span></button>
+    <button class="big-btn" id="archiveBtn"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/word-groups/icon-calendar.png" alt=""><span data-t="archive"></span></button>
+    <button class="big-btn" id="giftsBtn"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/word-groups/icon-chest.png" alt=""><span data-t="gifts"></span><span class="dot-badge" id="giftDot"></span></button>
+    <button class="big-btn" id="achvBtn"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/word-groups/icon-trophy.png" alt=""><span data-t="achievements"></span></button>
+   </div>
+   <div class="menu-row">
+    <button class="big-btn" id="collectionBtn"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/word-groups/mascot-fox.png" alt=""><span data-t="collection"></span></button>
+    <button class="big-btn" id="howBtn"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/word-groups/icon-hint.png" alt=""><span data-t="how"></span></button>
+    <button class="big-btn" id="fsBtn2"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/word-groups/icon-star.png" alt=""><span data-t="fullscreen"></span></button>
+   </div>
+  </div>
+  <div class="ov" id="levelsOv"><h2 data-t="levels"></h2><div id="levelGrid"></div>
+   <button class="big-btn close-ov" style="justify-content:center"><span data-t="close"></span></button></div>
+  <div class="ov" id="archiveOv"><h2 data-t="archive"></h2><p data-t="archive_how"></p><div id="calGrid"></div>
+   <button class="big-btn close-ov" style="justify-content:center"><span data-t="close"></span></button></div>
+  <div class="ov" id="giftsOv"><h2 data-t="gifts"></h2><p id="giftInfo"></p><div id="giftCal"></div>
+   <button class="big-btn primary" id="claimBtn" style="justify-content:center"><span data-t="claim"></span></button>
+   <img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/word-groups/icon-chest.png" alt="" style="width:96px;height:96px;object-fit:contain">
+   <p id="chestInfo"></p>
+   <button class="big-btn" id="chestBtn" style="justify-content:center"><span data-t="open_chest"></span></button>
+   <button class="big-btn close-ov" style="justify-content:center"><span data-t="close"></span></button></div>
+  <div class="ov" id="achvOv"><h2 data-t="achievements"></h2><div id="achvList" style="display:flex;flex-direction:column;gap:8px;width:100%;align-items:center"></div>
+   <button class="big-btn close-ov" style="justify-content:center"><span data-t="close"></span></button></div>
+  <div class="ov" id="collectionOv"><h2 data-t="collection"></h2><div id="collectionList" style="display:flex;flex-direction:column;gap:8px;width:100%;align-items:center"></div>
+   <button class="big-btn close-ov" style="justify-content:center"><span data-t="close"></span></button></div>
+  <div class="ov" id="howOv"><h2 data-t="how"></h2>
+   <div class="how-card" data-t="h1"></div><div class="how-card" data-t="h2"></div>
+   <div class="how-card" data-t="h3"></div><div class="how-card" data-t="h4"></div>
+   <div class="how-card" data-t="example"></div>
+   <button class="big-btn primary close-ov" style="justify-content:center"><span data-t="play"></span></button></div>
+  <div class="ov" id="onbOv" style="justify-content:center"><img id="onbImg" src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/word-groups/mascot-owl.png" alt="">
+   <h2 id="onbTitle"></h2><p id="onbBody" style="max-width:340px"></p>
+   <div class="onb-dots"><i></i><i></i><i></i></div>
+   <button class="big-btn primary" id="onbBtn" style="justify-content:center"><span data-t="onb_next"></span></button></div>
+  <div class="ov" id="endOv" style="justify-content:center">
+   <img id="endImg" src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/word-groups/icon-trophy.png" alt=""><h2 id="endTitle"></h2>
+   <div class="end-stars" id="endStars"></div><p id="endBody"></p>
+   <button class="big-btn primary" id="nextBtn" style="justify-content:center"><span data-t="next"></span></button>
+   <button class="big-btn" id="retryBtn" style="justify-content:center"><span data-t="retry"></span></button>
+   <button class="big-btn" id="endMenuBtn" style="justify-content:center"><span data-t="menu"></span></button></div>
+  <div id="splash"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/word-groups/thumbnail.webp" alt="Word Groups"><div class="brand">GoPlayNova</div></div>
+ </div>
+ <section class="game-info">
+  <h1>Word Groups — Juego de palabras diario gratis online</h1>
+  <p>Word Groups es un juego de palabras gratis online para quienes disfrutan descubriendo conexiones ingeniosas. Dieciséis palabras ocupan el tablero y dentro se esconden cuatro grupos secretos de cuatro palabras. Tu misión es descubrir qué las une: quizá cuatro frutas, cuatro capitales, cuatro cosas de la playa o un grupo astuto de sinónimos. Toca cuatro palabras, pulsa Enviar y mira cómo el grupo correcto se ilumina con su color y el nombre de su categoría. Es uno de esos juegos de palabras gratuitos que se aprenden en diez segundos y sorprenden durante horas.</p><p>Hay 120 niveles hechos a mano que se vuelven más difíciles al avanzar, desde categorías cotidianas hasta sinónimos, hierbas, instrumentos de viento y juegos de palabras. Cada nivel nace de un gran banco de grupos originales y ningún tablero se repite. Tienes cuatro errores por puzle; si tres de tus palabras van juntas, el juego te avisa de que estás casi, convirtiendo los intentos cercanos en pistas útiles. Mezcla el tablero, borra tu selección o gasta monedas en una pista que revele una categoría o dos palabras unidas.</p><p>Vuelve cada día por el puzle diario: el mismo desafío para todos, un calendario de los últimos 30 días en el archivo, regalos diarios y una racha que proteger. Resolver da estrellas y monedas, los cofres se abren cada 30 estrellas y ocho logros siguen tu progreso. Las estrellas también desbloquean cinco temas ilustrados, de una biblioteca acogedora a una noche estrellada, y cuatro mascotas lideradas por el Profesor Búho. El modo práctica ofrece puzles relajantes sin fin.</p><p>Word Groups se juega al instante en tu navegador en móvil, tableta y ordenador, sin descarga ni cuenta. El tablero está diseñado para el móvil en vertical, con fichas grandes y pantalla completa. Si te gustan los puzles de palabras diarios y entrenar la mente, añade Word Groups a tu rutina y mira cuánto crece tu racha. Entre los juegos gratis online, pocos ofrecen un ejercicio mental tan satisfactorio en solo unos minutos al día.</p>
+<!--gpn-below-->
+<div class="details-card"><h2>Guía de Word Groups y preguntas frecuentes</h2><h3>¿Cómo se juega a Word Groups?</h3><p>Toca cuatro de las dieciséis palabras que creas que comparten una conexión oculta y pulsa Enviar. El grupo correcto se fija en color con su categoría. Encuentra los cuatro grupos antes de agotar tus cuatro errores.</p><h3>¿Qué significa «casi»?</h3><p>Tres de tus cuatro palabras pertenecen al mismo grupo y solo una es incorrecta. Es una pista gratis: cambia una palabra y reintenta, aunque el intento cuesta un error.</p><h3>¿Word Groups es gratis?</h3><p>Sí, totalmente gratis online, sin descarga ni registro. Monedas, pistas, cofres y temas se ganan jugando.</p><h3>¿Cuántos niveles y puzles diarios hay?</h3><p>120 niveles, un puzle diario nuevo cada día, archivo de 30 días y modo práctica sin fin.</p><h3>¿Puedo jugar en el móvil?</h3><p>Sí, está diseñado para el móvil en vertical con fichas grandes y pantalla completa, y también funciona en tableta y ordenador.</p></div>
+<h2 class="tags-h">Etiquetas</h2><div class="chips"><a class="chip" href="../../../es/categories/word/">Juegos de palabras</a><span class="chip static">Juego de palabras</span><span class="chip static">Desafío diario</span><span class="chip static">120 niveles</span><span class="chip static">Ingenio</span></div>
+<div class="tabs" role="tablist"><button class="tab-btn active" type="button" role="tab" data-tab="related" aria-selected="true">Juegos relacionados</button></div><div class="tab-panel" data-panel="related"><div class="grid"><article class="card" data-game="word-quest"><a class="thumb" href="../word-quest/"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/word-quest/thumbnail.webp" alt="Word Quest — Desliza las letras en la rueda, encuentra todas las palabras ocultas y supera 100 niveles." width="1280" height="720" loading="lazy"></a><div class="card-body"><h3><a href="../word-quest/">Word Quest</a></h3><span class="stars" aria-hidden="true">★★★★★</span><p>Desliza las letras en la rueda, encuentra todas las palabras ocultas y supera 100 niveles.</p><span class="card-meta"><span class="cat-tag">Juegos de palabras</span><span class="plays" data-plays="game-word-quest" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z" fill="currentColor"/></svg><b class="plays-n"></b><span>partidas</span></span></span></div></article><article class="card" data-game="jewel-quest"><a class="thumb" href="../jewel-quest/"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/jewel-quest/thumbnail.webp" alt="Jewel Quest — Intercambia gemas brillantes y crea bombas de colores en 100 niveles del templo." width="1280" height="720" loading="lazy"></a><div class="card-body"><h3><a href="../jewel-quest/">Jewel Quest</a></h3><span class="stars" aria-hidden="true">★★★★★</span><p>Intercambia gemas brillantes y crea bombas de colores en 100 niveles del templo.</p><span class="card-meta"><span class="cat-tag">Match-3</span><span class="plays" data-plays="game-jewel-quest" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z" fill="currentColor"/></svg><b class="plays-n"></b><span>partidas</span></span></span></div></article><article class="card" data-game="mahjong-garden"><a class="thumb" href="../mahjong-garden/"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/mahjong-garden/thumbnail.webp" alt="Mahjong Garden — Une las fichas iguales con dos giros o menos en 90 niveles del jardín." width="1280" height="720" loading="lazy"></a><div class="card-body"><h3><a href="../mahjong-garden/">Mahjong Garden</a></h3><span class="stars" aria-hidden="true">★★★★★</span><p>Une las fichas iguales con dos giros o menos en 90 niveles del jardín.</p><span class="card-meta"><span class="cat-tag">Mahjong</span><span class="plays" data-plays="game-mahjong-garden" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z" fill="currentColor"/></svg><b class="plays-n"></b><span>partidas</span></span></span></div></article><article class="card" data-game="solitaire-royal"><a class="thumb" href="../solitaire-royal/"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/solitaire-royal/thumbnail.webp" alt="Solitaire Royal — El clásico solitario Klondike con arte real, desafío diario y pistas." width="1280" height="720" loading="lazy"></a><div class="card-body"><h3><a href="../solitaire-royal/">Solitaire Royal</a></h3><span class="stars" aria-hidden="true">★★★★★</span><p>El clásico solitario Klondike con arte real, desafío diario y pistas.</p><span class="card-meta"><span class="cat-tag">Cartas</span><span class="plays" data-plays="game-solitaire-royal" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z" fill="currentColor"/></svg><b class="plays-n"></b><span>partidas</span></span></span></div></article></div></div>
+<!--/gpn-below-->
+ </section>
+</div>
+<script>window.WG_STRINGS={"back": "Volver", "sound": "Sonido", "fullscreen": "Pantalla completa", "tagline": "¡Encuentra los cuatro grupos ocultos de cuatro palabras!", "play": "Jugar", "continue_btn": "Continuar", "level": "Nivel", "levels": "Niveles", "daily": "Puzle diario", "daily_how": "Un puzle nuevo cada día", "practice": "Práctica", "practice_how": "Puzles relajantes sin fin", "archive": "Archivo", "calendar": "Calendario", "gifts": "Regalos", "achievements": "Logros", "collection": "Colección", "how": "Cómo jugar", "close": "Cerrar", "menu": "Menú", "shuffle": "Mezclar", "deselect": "Borrar", "submit": "Enviar", "hint": "Pista", "mistakes": "Errores restantes", "one_away": "¡Casi! Tres de esas palabras van juntas.", "wrong": "No es un grupo. ¡Inténtalo otra vez!", "correct": "¡Grupo encontrado!", "pick4": "Elige exactamente 4 palabras.", "win": "¡Brillante!", "lose": "¡Sin errores!", "next": "Nivel siguiente", "retry": "Reintentar", "coins_earned": "monedas ganadas", "stars_earned": "estrellas", "daily_done": "¡Puzle diario resuelto! Vuelve mañana.", "streak": "días seguidos", "claim": "Reclamar", "come_tomorrow": "Vuelve mañana por el próximo regalo.", "chest": "Cofre de estrellas", "open_chest": "Abrir cofre", "chest_hint": "Gana estrellas: un cofre cada 30 estrellas.", "chest_ready": "¡Un cofre de estrellas está listo!", "gift_ready": "¡Tu regalo diario está listo!", "themes": "Temas", "mascots": "Mascotas", "equip": "Usar", "equipped": "En uso", "locked_stars": "estrellas necesarias", "need_coins": "No tienes monedas suficientes.", "hint_cost": "La pista cuesta 20 monedas.", "hint_cat": "Un grupo es:", "hint_words": "Estas dos van juntas:", "h1": "Dieciséis palabras esconden cuatro grupos secretos de cuatro. Toca 4 palabras que vayan juntas y pulsa Enviar.", "h2": "Tienes 4 errores. Si tres palabras comparten grupo, te decimos: ¡casi!", "h3": "Mezcla para ver el tablero con ojos nuevos y gasta monedas en pistas cuando te atasques.", "h4": "Resuelve el puzle diario, mantén tu racha, gana estrellas y desbloquea temas y mascotas.", "a1": "Primeros pasos — resuelve tu primer puzle", "a2": "Mente perfecta — sin errores", "a3": "Nivel 25 — llega al nivel 25", "a4": "Nivel 60 — llega al nivel 60", "a5": "Nivel 120 — termina todos los niveles", "a6": "Fiel diario — racha de 7 días", "a7": "Coleccionista — 100 estrellas", "a8": "Maestro sin pistas — 10 puzles sin pistas", "mascot_owl": "Profesor Búho", "mascot_fox": "Félix el Zorro", "mascot_cat": "Mimi la Gata", "mascot_robot": "Robo Palabra", "theme_library": "Biblioteca acogedora", "theme_garden": "Jardín de flores", "theme_ocean": "Playa oceánica", "theme_desert": "Oasis al atardecer", "theme_night": "Noche estrellada", "archive_how": "Repite los puzles de los últimos 30 días", "solved": "Resuelto", "today": "Hoy", "onb_next": "Siguiente", "onb_start": "Empezar", "onb1_t": "Encuentra los grupos", "onb1": "16 palabras, 4 grupos secretos de 4. Toca cuatro palabras que vayan juntas.", "onb2_t": "Cuatro errores", "onb2": "Un fallo cuesta un corazón. ¿Tres aciertos? Decimos: ¡casi!", "onb3_t": "Racha diaria", "onb3": "Resuelve el puzle diario, gana estrellas y monedas y desbloquea temas y mascotas.", "example": "Ejemplo: manzana, plátano, uva, mango = Frutas", "free_hint": "¡Pista gratis!", "practice_done": "¡Práctica superada!", "level_done": "¡Nivel completado!", "group_names": "Los grupos eran:"};window.WG_LANG="es";window.WG_MEDIA="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/word-groups/";window.WG_AUDIO="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/audio/word-groups/";</script>
+<script>
+// Word Groups core logic (original). BANKS injected by build_pages.py.
+var WG_BANKS = {"en": [{"c": "Fruits", "w": ["apple", "banana", "grape", "mango"], "t": 1, "f": "food"}, {"c": "Vegetables", "w": ["carrot", "potato", "onion", "pepper"], "t": 1, "f": "food"}, {"c": "Farm animals", "w": ["cow", "pig", "sheep", "goat"], "t": 1, "f": "animal"}, {"c": "Wild animals", "w": ["lion", "tiger", "elephant", "zebra"], "t": 1, "f": "animal"}, {"c": "Birds", "w": ["eagle", "owl", "penguin", "duck"], "t": 1, "f": "animal"}, {"c": "Sea creatures", "w": ["shark", "whale", "octopus", "crab"], "t": 1, "f": "animal"}, {"c": "Colors", "w": ["red", "blue", "green", "yellow"], "t": 1, "f": "abstract"}, {"c": "Planets", "w": ["Mars", "Venus", "Jupiter", "Saturn"], "t": 1, "f": "nature"}, {"c": "Instruments", "w": ["piano", "guitar", "violin", "drum"], "t": 1, "f": "music"}, {"c": "Sports", "w": ["soccer", "tennis", "golf", "boxing"], "t": 1, "f": "sport"}, {"c": "Professions", "w": ["doctor", "teacher", "baker", "pilot"], "t": 1, "f": "people"}, {"c": "Vehicles", "w": ["car", "bus", "train", "bicycle"], "t": 1, "f": "object"}, {"c": "Kitchen items", "w": ["spoon", "fork", "knife", "plate"], "t": 1, "f": "object"}, {"c": "Clothes", "w": ["shirt", "dress", "hat", "shoes"], "t": 1, "f": "object"}, {"c": "Weather", "w": ["rain", "snow", "wind", "storm"], "t": 1, "f": "nature"}, {"c": "Seasons", "w": ["spring", "summer", "autumn", "winter"], "t": 1, "f": "nature"}, {"c": "Body parts", "w": ["hand", "eye", "nose", "mouth"], "t": 1, "f": "people"}, {"c": "Family", "w": ["mother", "father", "sister", "brother"], "t": 1, "f": "people"}, {"c": "School items", "w": ["book", "pen", "ruler", "bag"], "t": 1, "f": "object"}, {"c": "Furniture", "w": ["table", "chair", "bed", "sofa"], "t": 1, "f": "object"}, {"c": "Drinks", "w": ["coffee", "tea", "juice", "milk"], "t": 1, "f": "food"}, {"c": "Desserts", "w": ["cake", "cookie", "candy", "ice cream"], "t": 1, "f": "food"}, {"c": "Flowers", "w": ["rose", "tulip", "daisy", "sunflower"], "t": 1, "f": "nature"}, {"c": "Trees", "w": ["oak", "pine", "palm", "olive"], "t": 2, "f": "nature"}, {"c": "Gemstones", "w": ["ruby", "diamond", "emerald", "sapphire"], "t": 2, "f": "object"}, {"c": "Metals", "w": ["gold", "silver", "copper", "iron"], "t": 2, "f": "object"}, {"c": "European countries", "w": ["France", "Spain", "Italy", "Portugal"], "t": 1, "f": "place"}, {"c": "Capital cities", "w": ["Paris", "Madrid", "Rome", "Lisbon"], "t": 1, "f": "place"}, {"c": "Oceans", "w": ["Atlantic", "Pacific", "Indian", "Arctic"], "t": 2, "f": "place"}, {"c": "Rivers", "w": ["Nile", "Amazon", "Danube", "Thames"], "t": 2, "f": "place"}, {"c": "Feelings", "w": ["happy", "sad", "angry", "calm"], "t": 1, "f": "abstract"}, {"c": "Shapes", "w": ["circle", "square", "triangle", "rectangle"], "t": 1, "f": "abstract"}, {"c": "Number words", "w": ["one", "two", "three", "four"], "t": 1, "f": "abstract"}, {"c": "Days of the week", "w": ["Monday", "Tuesday", "Friday", "Sunday"], "t": 1, "f": "time"}, {"c": "Months", "w": ["January", "March", "June", "October"], "t": 1, "f": "time"}, {"c": "Tools", "w": ["hammer", "saw", "drill", "wrench"], "t": 2, "f": "object"}, {"c": "Electronics", "w": ["phone", "computer", "camera", "television"], "t": 1, "f": "object"}, {"c": "Breakfast foods", "w": ["bread", "cheese", "egg", "butter"], "t": 1, "f": "food"}, {"c": "Spices and flavors", "w": ["cinnamon", "ginger", "garlic", "basil"], "t": 2, "f": "food"}, {"c": "Nuts", "w": ["almond", "walnut", "peanut", "hazelnut"], "t": 2, "f": "food"}, {"c": "Insects", "w": ["bee", "butterfly", "ant", "spider"], "t": 1, "f": "animal"}, {"c": "Pets", "w": ["dog", "cat", "rabbit", "hamster"], "t": 1, "f": "animal"}, {"c": "Reptiles", "w": ["snake", "lizard", "turtle", "crocodile"], "t": 2, "f": "animal"}, {"c": "At the beach", "w": ["beach", "shell", "wave", "sand"], "t": 1, "f": "nature"}, {"c": "Winter things", "w": ["scarf", "gloves", "snowman", "fireplace"], "t": 2, "f": "object"}, {"c": "Music genres", "w": ["jazz", "rock", "pop", "classical"], "t": 2, "f": "music"}, {"c": "Board games", "w": ["chess", "domino", "cards", "dice"], "t": 2, "f": "object"}, {"c": "Fairy tales", "w": ["dragon", "castle", "princess", "wizard"], "t": 1, "f": "abstract"}, {"c": "Space", "w": ["rocket", "astronaut", "moon", "star"], "t": 1, "f": "nature"}, {"c": "In the sky", "w": ["cloud", "rainbow", "thunder", "lightning"], "t": 2, "f": "nature"}, {"c": "More jobs", "w": ["farmer", "nurse", "artist", "singer"], "t": 2, "f": "people"}, {"c": "Rooms and spaces", "w": ["kitchen", "bedroom", "bathroom", "garden"], "t": 1, "f": "place"}, {"c": "Buildings", "w": ["school", "hospital", "museum", "library"], "t": 1, "f": "place"}, {"c": "Boats and aircraft", "w": ["boat", "ship", "airplane", "helicopter"], "t": 2, "f": "object"}, {"c": "Salad ingredients", "w": ["tomato", "cucumber", "lettuce", "avocado"], "t": 2, "f": "food"}, {"c": "More fruits", "w": ["peach", "pear", "plum", "cherry"], "t": 2, "f": "food"}, {"c": "Berries", "w": ["strawberry", "raspberry", "blueberry", "blackberry"], "t": 2, "f": "food"}, {"c": "Bakery treats", "w": ["croissant", "muffin", "pancake", "waffle"], "t": 2, "f": "food"}, {"c": "Fast food", "w": ["pizza", "pasta", "burger", "taco"], "t": 1, "f": "food"}, {"c": "Dances", "w": ["tango", "salsa", "ballet", "waltz"], "t": 2, "f": "music"}, {"c": "Martial arts and more", "w": ["judo", "karate", "swimming", "running"], "t": 2, "f": "sport"}, {"c": "Ball sports", "w": ["basketball", "volleyball", "baseball", "rugby"], "t": 2, "f": "sport"}, {"c": "Winter sports", "w": ["skiing", "skating", "hockey", "snowboard"], "t": 2, "f": "sport"}, {"c": "Garden tools", "w": ["shovel", "rake", "hose", "seeds"], "t": 2, "f": "object"}, {"c": "Camping", "w": ["tent", "campfire", "backpack", "lantern"], "t": 2, "f": "nature"}, {"c": "Pirate adventure", "w": ["treasure", "map", "island", "parrot"], "t": 2, "f": "abstract"}, {"c": "At the circus", "w": ["clown", "juggler", "acrobat", "trapeze"], "t": 2, "f": "people"}, {"c": "Books and writing", "w": ["novel", "poem", "story", "author"], "t": 2, "f": "object"}, {"c": "Art forms", "w": ["painting", "sculpture", "drawing", "photograph"], "t": 2, "f": "abstract"}, {"c": "Cinema", "w": ["actor", "director", "movie", "popcorn"], "t": 2, "f": "abstract"}, {"c": "Money", "w": ["coin", "bank", "wallet", "purse"], "t": 2, "f": "object"}, {"c": "Time words", "w": ["hour", "minute", "second", "clock"], "t": 2, "f": "time"}, {"c": "Directions", "w": ["north", "south", "east", "west"], "t": 1, "f": "place"}, {"c": "Materials", "w": ["wood", "glass", "plastic", "paper"], "t": 2, "f": "object"}, {"c": "Fabrics", "w": ["cotton", "silk", "wool", "linen"], "t": 3, "f": "object"}, {"c": "Words for joyful", "w": ["joyful", "glad", "cheerful", "merry"], "t": 3, "f": "abstract"}, {"c": "Words for big", "w": ["huge", "giant", "massive", "enormous"], "t": 3, "f": "abstract"}, {"c": "Words for fast", "w": ["quick", "swift", "rapid", "speedy"], "t": 3, "f": "abstract"}, {"c": "Baby animals", "w": ["puppy", "kitten", "calf", "lamb"], "t": 2, "f": "animal"}, {"c": "Animal sounds", "w": ["bark", "meow", "roar", "neigh"], "t": 3, "f": "animal"}, {"c": "String instruments", "w": ["cello", "harp", "banjo", "ukulele"], "t": 3, "f": "music"}, {"c": "Wind instruments", "w": ["flute", "trumpet", "clarinet", "saxophone"], "t": 3, "f": "music"}, {"c": "Kitchen appliances", "w": ["oven", "fridge", "blender", "toaster"], "t": 2, "f": "object"}, {"c": "Bathroom items", "w": ["towel", "soap", "mirror", "toothbrush"], "t": 2, "f": "object"}, {"c": "Bedroom items", "w": ["pillow", "blanket", "lamp", "alarm"], "t": 2, "f": "object"}, {"c": "Office items", "w": ["desk", "printer", "stapler", "notebook"], "t": 2, "f": "object"}, {"c": "Grains and crops", "w": ["wheat", "corn", "rice", "barley"], "t": 3, "f": "food"}, {"c": "Herbs", "w": ["mint", "parsley", "coriander", "thyme"], "t": 3, "f": "food"}, {"c": "Citrus fruits", "w": ["lemon", "orange", "grapefruit", "lime"], "t": 2, "f": "food"}, {"c": "___ball", "w": ["football", "basketball", "baseball", "snowball"], "t": 3, "f": "wordplay"}, {"c": "___fish", "w": ["starfish", "jellyfish", "catfish", "goldfish"], "t": 3, "f": "wordplay"}, {"c": "___cake", "w": ["pancake", "cupcake", "cheesecake", "birthday cake"], "t": 3, "f": "wordplay"}, {"c": "fire___", "w": ["firefly", "firework", "fireplace", "firetruck"], "t": 3, "f": "wordplay"}, {"c": "Girls' names", "w": ["Emma", "Olivia", "Ava", "Sophia"], "t": 3, "f": "wordplay"}, {"c": "Boys' names", "w": ["Liam", "Noah", "Oliver", "Elijah"], "t": 3, "f": "wordplay"}, {"c": "Cities to visit", "w": ["Austin", "Denver", "Miami", "Seattle"], "t": 3, "f": "place"}], "ar": [{"c": "فواكه", "w": ["تفاح", "موز", "عنب", "مانجو"], "t": 1, "f": "food"}, {"c": "خضروات", "w": ["جزر", "بطاطس", "بصل", "فلفل"], "t": 1, "f": "food"}, {"c": "حيوانات المزرعة", "w": ["بقرة", "خنزير", "خروف", "ماعز"], "t": 1, "f": "animal"}, {"c": "حيوانات برية", "w": ["أسد", "نمر", "فيل", "زرافة"], "t": 1, "f": "animal"}, {"c": "طيور", "w": ["نسر", "بومة", "بطريق", "بطة"], "t": 1, "f": "animal"}, {"c": "كائنات بحرية", "w": ["قرش", "حوت", "أخطبوط", "سلطعون"], "t": 1, "f": "animal"}, {"c": "ألوان", "w": ["أحمر", "أزرق", "أخضر", "أصفر"], "t": 1, "f": "abstract"}, {"c": "كواكب", "w": ["المريخ", "الزهرة", "المشتري", "زحل"], "t": 1, "f": "nature"}, {"c": "آلات موسيقية", "w": ["بيانو", "غيتار", "كمان", "طبل"], "t": 1, "f": "music"}, {"c": "رياضات", "w": ["كرة القدم", "تنس", "غولف", "ملاكمة"], "t": 1, "f": "sport"}, {"c": "مهن", "w": ["طبيب", "معلم", "خباز", "طيار"], "t": 1, "f": "people"}, {"c": "وسائل نقل", "w": ["سيارة", "حافلة", "قطار", "دراجة"], "t": 1, "f": "object"}, {"c": "أدوات المطبخ", "w": ["ملعقة", "شوكة", "سكين", "صحن"], "t": 1, "f": "object"}, {"c": "ملابس", "w": ["قميص", "فستان", "قبعة", "حذاء"], "t": 1, "f": "object"}, {"c": "طقس", "w": ["مطر", "ثلج", "رياح", "عاصفة"], "t": 1, "f": "nature"}, {"c": "فصول السنة", "w": ["ربيع", "صيف", "خريف", "شتاء"], "t": 1, "f": "nature"}, {"c": "أعضاء الجسم", "w": ["يد", "عين", "أنف", "فم"], "t": 1, "f": "people"}, {"c": "العائلة", "w": ["أم", "أب", "أخت", "أخ"], "t": 1, "f": "people"}, {"c": "أدوات مدرسية", "w": ["كتاب", "قلم", "مسطرة", "حقيبة"], "t": 1, "f": "object"}, {"c": "أثاث", "w": ["طاولة", "كرسي", "سرير", "أريكة"], "t": 1, "f": "object"}, {"c": "مشروبات", "w": ["قهوة", "شاي", "عصير", "حليب"], "t": 1, "f": "food"}, {"c": "حلويات", "w": ["كعكة", "بسكويت", "حلوى", "مثلجات"], "t": 1, "f": "food"}, {"c": "أزهار", "w": ["وردة", "توليب", "أقحوان", "زنبق"], "t": 1, "f": "nature"}, {"c": "أشجار", "w": ["بلوط", "صنوبر", "نخلة", "زيتون"], "t": 2, "f": "nature"}, {"c": "أحجار كريمة", "w": ["ياقوت", "ألماس", "زمرد", "عقيق"], "t": 2, "f": "object"}, {"c": "معادن", "w": ["ذهب", "فضة", "نحاس", "حديد"], "t": 2, "f": "object"}, {"c": "دول أوروبية", "w": ["فرنسا", "إسبانيا", "إيطاليا", "البرتغال"], "t": 1, "f": "place"}, {"c": "عواصم", "w": ["باريس", "مدريد", "روما", "لشبونة"], "t": 1, "f": "place"}, {"c": "محيطات", "w": ["الأطلسي", "الهادئ", "الهندي", "المتجمد"], "t": 2, "f": "place"}, {"c": "أنهار", "w": ["النيل", "الأمازون", "الدانوب", "التايمز"], "t": 2, "f": "place"}, {"c": "مشاعر", "w": ["سعيد", "حزين", "غاضب", "هادئ"], "t": 1, "f": "abstract"}, {"c": "أشكال هندسية", "w": ["دائرة", "مربع", "مثلث", "مستطيل"], "t": 1, "f": "abstract"}, {"c": "أعداد", "w": ["واحد", "اثنان", "ثلاثة", "أربعة"], "t": 1, "f": "abstract"}, {"c": "أيام الأسبوع", "w": ["الاثنين", "الثلاثاء", "الجمعة", "الأحد"], "t": 1, "f": "time"}, {"c": "شهور", "w": ["يناير", "مارس", "يونيو", "أكتوبر"], "t": 1, "f": "time"}, {"c": "أدوات", "w": ["مطرقة", "منشار", "مثقاب", "مفتاح ربط"], "t": 2, "f": "object"}, {"c": "إلكترونيات", "w": ["هاتف", "حاسوب", "كاميرا", "تلفاز"], "t": 1, "f": "object"}, {"c": "أطعمة الفطور", "w": ["خبز", "جبن", "بيض", "زبدة"], "t": 1, "f": "food"}, {"c": "توابل ونكهات", "w": ["قرفة", "زنجبيل", "ثوم", "ريحان"], "t": 2, "f": "food"}, {"c": "مكسرات", "w": ["لوز", "جوز", "فول سوداني", "بندق"], "t": 2, "f": "food"}, {"c": "حشرات", "w": ["نحلة", "فراشة", "نملة", "عنكبوت"], "t": 1, "f": "animal"}, {"c": "حيوانات أليفة", "w": ["كلب", "قطة", "أرنب", "هامستر"], "t": 1, "f": "animal"}, {"c": "زواحف", "w": ["ثعبان", "سحلية", "سلحفاة", "تمساح"], "t": 2, "f": "animal"}, {"c": "على الشاطئ", "w": ["شاطئ", "صدفة", "موجة", "رمل"], "t": 1, "f": "nature"}, {"c": "أشياء شتوية", "w": ["وشاح", "قفازات", "رجل الثلج", "مدفأة"], "t": 2, "f": "object"}, {"c": "أنواع الموسيقى", "w": ["جاز", "روك", "بوب", "كلاسيك"], "t": 2, "f": "music"}, {"c": "ألعاب لوحية", "w": ["شطرنج", "دومينو", "ورق", "نرد"], "t": 2, "f": "object"}, {"c": "حكايات خيالية", "w": ["تنين", "قلعة", "أميرة", "ساحر"], "t": 1, "f": "abstract"}, {"c": "الفضاء", "w": ["صاروخ", "رائد فضاء", "قمر", "نجمة"], "t": 1, "f": "nature"}, {"c": "في السماء", "w": ["سحابة", "قوس قزح", "رعد", "برق"], "t": 2, "f": "nature"}, {"c": "مهن أخرى", "w": ["مزارع", "ممرض", "فنان", "مغني"], "t": 2, "f": "people"}, {"c": "غرف وأماكن", "w": ["مطبخ", "غرفة نوم", "حمام", "حديقة"], "t": 1, "f": "place"}, {"c": "مبانٍ", "w": ["مدرسة", "مستشفى", "متحف", "مكتبة"], "t": 1, "f": "place"}, {"c": "سفن وطائرات", "w": ["قارب", "سفينة", "طائرة", "مروحية"], "t": 2, "f": "object"}, {"c": "مكونات السلطة", "w": ["طماطم", "خيار", "خس", "أفوكادو"], "t": 2, "f": "food"}, {"c": "فواكه أخرى", "w": ["خوخ", "كمثرى", "برقوق", "كرز"], "t": 2, "f": "food"}, {"c": "ثمار توتية", "w": ["فراولة", "عليق", "توت أزرق", "توت أسود"], "t": 2, "f": "food"}, {"c": "مخبوزات", "w": ["كرواسون", "مافن", "فطائر", "وافل"], "t": 2, "f": "food"}, {"c": "أكلات سريعة", "w": ["بيتزا", "معكرونة", "برغر", "تاكو"], "t": 1, "f": "food"}, {"c": "رقصات", "w": ["تانغو", "سالسا", "باليه", "فالس"], "t": 2, "f": "music"}, {"c": "فنون قتالية وغيرها", "w": ["جودو", "كاراتيه", "سباحة", "جري"], "t": 2, "f": "sport"}, {"c": "رياضات الكرة", "w": ["كرة سلة", "كرة طائرة", "بيسبول", "رغبي"], "t": 2, "f": "sport"}, {"c": "رياضات شتوية", "w": ["تزلج", "هوكي", "زلاجة", "لوح ثلج"], "t": 2, "f": "sport"}, {"c": "أدوات الحديقة", "w": ["مجرفة", "مشط", "خرطوم", "بذور"], "t": 2, "f": "object"}, {"c": "تخييم", "w": ["خيمة", "نار المخيم", "حقيبة ظهر", "فانوس"], "t": 2, "f": "nature"}, {"c": "مغامرة القراصنة", "w": ["كنز", "خريطة", "جزيرة", "ببغاء"], "t": 2, "f": "abstract"}, {"c": "في السيرك", "w": ["مهرج", "لاعب خفة", "بهلوان", "أرجوحة"], "t": 2, "f": "people"}, {"c": "كتب وكتابة", "w": ["رواية", "قصيدة", "قصة", "مؤلف"], "t": 2, "f": "object"}, {"c": "فنون", "w": ["لوحة", "منحوتة", "رسم", "صورة"], "t": 2, "f": "abstract"}, {"c": "سينما", "w": ["ممثل", "مخرج", "فيلم", "فشار"], "t": 2, "f": "abstract"}, {"c": "نقود", "w": ["عملة", "بنك", "محفظة", "حقيبة يد"], "t": 2, "f": "object"}, {"c": "كلمات الوقت", "w": ["ساعة", "دقيقة", "ثانية", "تقويم"], "t": 2, "f": "time"}, {"c": "اتجاهات", "w": ["شمال", "جنوب", "شرق", "غرب"], "t": 1, "f": "place"}, {"c": "مواد", "w": ["خشب", "زجاج", "بلاستيك", "ورق"], "t": 2, "f": "object"}, {"c": "أقمشة", "w": ["قطن", "حرير", "صوف", "كتان"], "t": 3, "f": "object"}, {"c": "مرادفات الفرح", "w": ["مسرور", "مبتهج", "فرحان", "منشرح"], "t": 3, "f": "abstract"}, {"c": "مرادفات الضخم", "w": ["ضخم", "عملاق", "هائل", "جسيم"], "t": 3, "f": "abstract"}, {"c": "مرادفات السريع", "w": ["سريع", "عاجل", "خاطف", "مستعجل"], "t": 3, "f": "abstract"}, {"c": "صغار الحيوانات", "w": ["جرو", "هريرة", "عجل", "حمل"], "t": 2, "f": "animal"}, {"c": "أصوات الحيوانات", "w": ["نباح", "مواء", "زئير", "صهيل"], "t": 3, "f": "animal"}, {"c": "آلات وترية", "w": ["تشيلو", "قيثارة", "بانجو", "أوكليلي"], "t": 3, "f": "music"}, {"c": "آلات نفخ", "w": ["ناي", "بوق", "كلارينيت", "ساكسفون"], "t": 3, "f": "music"}, {"c": "أجهزة المطبخ", "w": ["فرن", "ثلاجة", "خلاط", "محمصة"], "t": 2, "f": "object"}, {"c": "أدوات الحمام", "w": ["منشفة", "صابون", "مرآة", "فرشاة أسنان"], "t": 2, "f": "object"}, {"c": "أشياء غرفة النوم", "w": ["وسادة", "بطانية", "مصباح", "منبه"], "t": 2, "f": "object"}, {"c": "أدوات المكتب", "w": ["مكتب", "طابعة", "دباسة", "دفتر"], "t": 2, "f": "object"}, {"c": "حبوب ومحاصيل", "w": ["قمح", "ذرة", "أرز", "شعير"], "t": 3, "f": "food"}, {"c": "أعشاب عطرية", "w": ["نعناع", "بقدونس", "كزبرة", "زعتر"], "t": 3, "f": "food"}, {"c": "حمضيات", "w": ["ليمون", "برتقال", "جريب فروت", "ليمون أخضر"], "t": 2, "f": "food"}, {"c": "أسماء بنات", "w": ["ليلى", "سارة", "مريم", "نور"], "t": 3, "f": "wordplay"}, {"c": "أسماء أولاد", "w": ["عمر", "يوسف", "كريم", "سامي"], "t": 3, "f": "wordplay"}, {"c": "مدن مغربية", "w": ["مراكش", "أكادير", "طنجة", "فاس"], "t": 3, "f": "wordplay"}, {"c": "أنهار عربية", "w": ["الفرات", "دجلة", "الأردن", "العاصي"], "t": 3, "f": "wordplay"}, {"c": "أسماء بنات أخرى", "w": ["هند", "ريم", "دانا", "لينا"], "t": 3, "f": "wordplay"}, {"c": "أسماء أولاد أخرى", "w": ["آدم", "ليث", "زين", "طارق"], "t": 3, "f": "wordplay"}, {"c": "مدن عربية", "w": ["القاهرة", "بغداد", "دمشق", "الرياض"], "t": 3, "f": "place"}], "fr": [{"c": "Fruits", "w": ["pomme", "banane", "raisin", "mangue"], "t": 1, "f": "food"}, {"c": "Légumes", "w": ["carotte", "patate", "oignon", "poivron"], "t": 1, "f": "food"}, {"c": "Animaux de ferme", "w": ["vache", "cochon", "mouton", "chèvre"], "t": 1, "f": "animal"}, {"c": "Animaux sauvages", "w": ["lion", "tigre", "éléphant", "zèbre"], "t": 1, "f": "animal"}, {"c": "Oiseaux", "w": ["aigle", "hibou", "pingouin", "canard"], "t": 1, "f": "animal"}, {"c": "Créatures marines", "w": ["requin", "baleine", "poulpe", "crabe"], "t": 1, "f": "animal"}, {"c": "Couleurs", "w": ["rouge", "bleu", "vert", "jaune"], "t": 1, "f": "abstract"}, {"c": "Planètes", "w": ["Mars", "Vénus", "Jupiter", "Saturne"], "t": 1, "f": "nature"}, {"c": "Instruments", "w": ["piano", "guitare", "violon", "tambour"], "t": 1, "f": "music"}, {"c": "Sports", "w": ["foot", "tennis", "golf", "boxe"], "t": 1, "f": "sport"}, {"c": "Métiers", "w": ["médecin", "prof", "boulanger", "pilote"], "t": 1, "f": "people"}, {"c": "Véhicules", "w": ["voiture", "bus", "train", "vélo"], "t": 1, "f": "object"}, {"c": "Cuisine", "w": ["cuillère", "fourchette", "couteau", "assiette"], "t": 1, "f": "object"}, {"c": "Vêtements", "w": ["chemise", "robe", "chapeau", "souliers"], "t": 1, "f": "object"}, {"c": "Météo", "w": ["pluie", "neige", "vent", "orage"], "t": 1, "f": "nature"}, {"c": "Saisons", "w": ["printemps", "été", "automne", "hiver"], "t": 1, "f": "nature"}, {"c": "Corps", "w": ["main", "œil", "nez", "bouche"], "t": 1, "f": "people"}, {"c": "Famille", "w": ["mère", "père", "sœur", "frère"], "t": 1, "f": "people"}, {"c": "École", "w": ["livre", "stylo", "règle", "sac"], "t": 1, "f": "object"}, {"c": "Meubles", "w": ["table", "chaise", "lit", "canapé"], "t": 1, "f": "object"}, {"c": "Boissons", "w": ["café", "thé", "jus", "lait"], "t": 1, "f": "food"}, {"c": "Desserts", "w": ["gâteau", "biscuit", "bonbon", "glace"], "t": 1, "f": "food"}, {"c": "Fleurs", "w": ["rose", "tulipe", "marguerite", "tournesol"], "t": 1, "f": "nature"}, {"c": "Arbres", "w": ["chêne", "pin", "palmier", "olivier"], "t": 2, "f": "nature"}, {"c": "Pierres précieuses", "w": ["rubis", "diamant", "émeraude", "saphir"], "t": 2, "f": "object"}, {"c": "Métaux", "w": ["or", "argent", "cuivre", "fer"], "t": 2, "f": "object"}, {"c": "Pays d'Europe", "w": ["France", "Espagne", "Italie", "Portugal"], "t": 1, "f": "place"}, {"c": "Capitales", "w": ["Paris", "Madrid", "Rome", "Lisbonne"], "t": 1, "f": "place"}, {"c": "Océans", "w": ["Atlantique", "Pacifique", "Indien", "Arctique"], "t": 2, "f": "place"}, {"c": "Fleuves", "w": ["Nil", "Amazone", "Danube", "Tamise"], "t": 2, "f": "place"}, {"c": "Émotions", "w": ["joyeux", "triste", "fâché", "calme"], "t": 1, "f": "abstract"}, {"c": "Formes", "w": ["cercle", "carré", "triangle", "rectangle"], "t": 1, "f": "abstract"}, {"c": "Nombres", "w": ["un", "deux", "trois", "quatre"], "t": 1, "f": "abstract"}, {"c": "Jours", "w": ["lundi", "mardi", "vendredi", "dimanche"], "t": 1, "f": "time"}, {"c": "Mois", "w": ["janvier", "mars", "juin", "octobre"], "t": 1, "f": "time"}, {"c": "Outils", "w": ["marteau", "scie", "perceuse", "clé"], "t": 2, "f": "object"}, {"c": "Électronique", "w": ["téléphone", "ordinateur", "appareil", "télé"], "t": 1, "f": "object"}, {"c": "Petit déjeuner", "w": ["pain", "fromage", "œuf", "beurre"], "t": 1, "f": "food"}, {"c": "Épices", "w": ["cannelle", "gingembre", "ail", "basilic"], "t": 2, "f": "food"}, {"c": "Fruits secs", "w": ["amande", "noix", "cacahuète", "noisette"], "t": 2, "f": "food"}, {"c": "Insectes", "w": ["abeille", "papillon", "fourmi", "araignée"], "t": 1, "f": "animal"}, {"c": "Animaux de compagnie", "w": ["chien", "chat", "lapin", "hamster"], "t": 1, "f": "animal"}, {"c": "Reptiles", "w": ["serpent", "lézard", "tortue", "crocodile"], "t": 2, "f": "animal"}, {"c": "À la plage", "w": ["plage", "coquillage", "vague", "sable"], "t": 1, "f": "nature"}, {"c": "Hiver", "w": ["écharpe", "gants", "bonhomme", "cheminée"], "t": 2, "f": "object"}, {"c": "Genres musicaux", "w": ["jazz", "rock", "pop", "classique"], "t": 2, "f": "music"}, {"c": "Jeux de société", "w": ["échecs", "dominos", "cartes", "dés"], "t": 2, "f": "object"}, {"c": "Contes", "w": ["dragon", "château", "princesse", "sorcier"], "t": 1, "f": "abstract"}, {"c": "Espace", "w": ["fusée", "astronaute", "lune", "étoile"], "t": 1, "f": "nature"}, {"c": "Dans le ciel", "w": ["nuage", "arc-en-ciel", "tonnerre", "éclair"], "t": 2, "f": "nature"}, {"c": "Autres métiers", "w": ["fermier", "infirmier", "artiste", "chanteur"], "t": 2, "f": "people"}, {"c": "Pièces", "w": ["cuisine", "chambre", "salle de bain", "jardin"], "t": 1, "f": "place"}, {"c": "Bâtiments", "w": ["école", "hôpital", "musée", "bibliothèque"], "t": 1, "f": "place"}, {"c": "Bateaux et avions", "w": ["bateau", "navire", "avion", "hélicoptère"], "t": 2, "f": "object"}, {"c": "Salade", "w": ["tomate", "concombre", "laitue", "avocat"], "t": 2, "f": "food"}, {"c": "Autres fruits", "w": ["pêche", "poire", "prune", "cerise"], "t": 2, "f": "food"}, {"c": "Baies", "w": ["fraise", "framboise", "myrtille", "mûre"], "t": 2, "f": "food"}, {"c": "Boulangerie", "w": ["croissant", "muffin", "pancake", "gaufre"], "t": 2, "f": "food"}, {"c": "Fast-food", "w": ["pizza", "pâtes", "burger", "taco"], "t": 1, "f": "food"}, {"c": "Danses", "w": ["tango", "salsa", "ballet", "valse"], "t": 2, "f": "music"}, {"c": "Arts martiaux et plus", "w": ["judo", "karaté", "natation", "course"], "t": 2, "f": "sport"}, {"c": "Sports de ballon", "w": ["basket", "volley", "baseball", "rugby"], "t": 2, "f": "sport"}, {"c": "Sports d'hiver", "w": ["ski", "patinage", "hockey", "snowboard"], "t": 2, "f": "sport"}, {"c": "Jardinage", "w": ["pelle", "râteau", "tuyau", "graines"], "t": 2, "f": "object"}, {"c": "Camping", "w": ["tente", "feu de camp", "sac à dos", "lanterne"], "t": 2, "f": "nature"}, {"c": "Pirates", "w": ["trésor", "carte", "île", "perroquet"], "t": 2, "f": "abstract"}, {"c": "Au cirque", "w": ["clown", "jongleur", "acrobate", "trapèze"], "t": 2, "f": "people"}, {"c": "Livres", "w": ["roman", "poème", "histoire", "auteur"], "t": 2, "f": "object"}, {"c": "Arts", "w": ["peinture", "sculpture", "dessin", "photo"], "t": 2, "f": "abstract"}, {"c": "Cinéma", "w": ["acteur", "réalisateur", "film", "pop-corn"], "t": 2, "f": "abstract"}, {"c": "Argent", "w": ["pièce", "banque", "portefeuille", "sac à main"], "t": 2, "f": "object"}, {"c": "Temps", "w": ["heure", "minute", "seconde", "horloge"], "t": 2, "f": "time"}, {"c": "Directions", "w": ["nord", "sud", "est", "ouest"], "t": 1, "f": "place"}, {"c": "Matériaux", "w": ["bois", "verre", "plastique", "papier"], "t": 2, "f": "object"}, {"c": "Tissus", "w": ["coton", "soie", "laine", "lin"], "t": 3, "f": "object"}, {"c": "Synonymes de heureux", "w": ["heureux", "content", "gai", "ravi"], "t": 3, "f": "abstract"}, {"c": "Synonymes de grand", "w": ["énorme", "géant", "immense", "colossal"], "t": 3, "f": "abstract"}, {"c": "Synonymes de rapide", "w": ["rapide", "vif", "prompt", "véloce"], "t": 3, "f": "abstract"}, {"c": "Bébés animaux", "w": ["chiot", "chaton", "veau", "agneau"], "t": 2, "f": "animal"}, {"c": "Cris d'animaux", "w": ["aboiement", "miaulement", "rugissement", "hennissement"], "t": 3, "f": "animal"}, {"c": "Instruments à cordes", "w": ["violoncelle", "harpe", "banjo", "ukulélé"], "t": 3, "f": "music"}, {"c": "Instruments à vent", "w": ["flûte", "trompette", "clarinette", "saxophone"], "t": 3, "f": "music"}, {"c": "Électroménager", "w": ["four", "frigo", "mixeur", "grille-pain"], "t": 2, "f": "object"}, {"c": "Salle de bain", "w": ["serviette", "savon", "miroir", "brosse à dents"], "t": 2, "f": "object"}, {"c": "Chambre", "w": ["oreiller", "couverture", "lampe", "réveil"], "t": 2, "f": "object"}, {"c": "Bureau", "w": ["bureau", "imprimante", "agrafeuse", "cahier"], "t": 2, "f": "object"}, {"c": "Céréales", "w": ["blé", "maïs", "riz", "orge"], "t": 3, "f": "food"}, {"c": "Herbes", "w": ["menthe", "persil", "coriandre", "thym"], "t": 3, "f": "food"}, {"c": "Agrumes", "w": ["citron", "orange", "pamplemousse", "citron vert"], "t": 2, "f": "food"}, {"c": "Prénoms de filles", "w": ["Marie", "Léa", "Emma", "Chloé"], "t": 3, "f": "wordplay"}, {"c": "Prénoms de garçons", "w": ["Louis", "Hugo", "Jules", "Noah"], "t": 3, "f": "wordplay"}, {"c": "Villes de France", "w": ["Lyon", "Lille", "Nantes", "Bordeaux"], "t": 3, "f": "wordplay"}, {"c": "Fromages", "w": ["brie", "comté", "roquefort", "camembert"], "t": 3, "f": "wordplay"}, {"c": "Autres prénoms de filles", "w": ["Jade", "Louise", "Ambre", "Anna"], "t": 3, "f": "wordplay"}, {"c": "Autres prénoms de garçons", "w": ["Gabriel", "Raphaël", "Arthur", "Maël"], "t": 3, "f": "wordplay"}, {"c": "Villes à visiter", "w": ["Nice", "Toulouse", "Strasbourg", "Montpellier"], "t": 3, "f": "place"}], "es": [{"c": "Frutas", "w": ["manzana", "plátano", "uva", "mango"], "t": 1, "f": "food"}, {"c": "Verduras", "w": ["zanahoria", "patata", "cebolla", "pimiento"], "t": 1, "f": "food"}, {"c": "Animales de granja", "w": ["vaca", "cerdo", "oveja", "cabra"], "t": 1, "f": "animal"}, {"c": "Animales salvajes", "w": ["león", "tigre", "elefante", "cebra"], "t": 1, "f": "animal"}, {"c": "Aves", "w": ["águila", "búho", "pingüino", "pato"], "t": 1, "f": "animal"}, {"c": "Criaturas marinas", "w": ["tiburón", "ballena", "pulpo", "cangrejo"], "t": 1, "f": "animal"}, {"c": "Colores", "w": ["rojo", "azul", "verde", "amarillo"], "t": 1, "f": "abstract"}, {"c": "Planetas", "w": ["Marte", "Venus", "Júpiter", "Saturno"], "t": 1, "f": "nature"}, {"c": "Instrumentos", "w": ["piano", "guitarra", "violín", "tambor"], "t": 1, "f": "music"}, {"c": "Deportes", "w": ["fútbol", "tenis", "golf", "boxeo"], "t": 1, "f": "sport"}, {"c": "Profesiones", "w": ["médico", "maestro", "panadero", "piloto"], "t": 1, "f": "people"}, {"c": "Vehículos", "w": ["coche", "autobús", "tren", "bicicleta"], "t": 1, "f": "object"}, {"c": "Cocina", "w": ["cuchara", "tenedor", "cuchillo", "plato"], "t": 1, "f": "object"}, {"c": "Ropa", "w": ["camisa", "vestido", "sombrero", "zapatos"], "t": 1, "f": "object"}, {"c": "Clima", "w": ["lluvia", "nieve", "viento", "tormenta"], "t": 1, "f": "nature"}, {"c": "Estaciones", "w": ["primavera", "verano", "otoño", "invierno"], "t": 1, "f": "nature"}, {"c": "Cuerpo", "w": ["mano", "ojo", "nariz", "boca"], "t": 1, "f": "people"}, {"c": "Familia", "w": ["madre", "padre", "hermana", "hermano"], "t": 1, "f": "people"}, {"c": "Escuela", "w": ["libro", "bolígrafo", "regla", "mochila"], "t": 1, "f": "object"}, {"c": "Muebles", "w": ["mesa", "silla", "cama", "sofá"], "t": 1, "f": "object"}, {"c": "Bebidas", "w": ["café", "té", "zumo", "leche"], "t": 1, "f": "food"}, {"c": "Postres", "w": ["pastel", "galleta", "caramelo", "helado"], "t": 1, "f": "food"}, {"c": "Flores", "w": ["rosa", "tulipán", "margarita", "girasol"], "t": 1, "f": "nature"}, {"c": "Árboles", "w": ["roble", "pino", "palmera", "olivo"], "t": 2, "f": "nature"}, {"c": "Gemas", "w": ["rubí", "diamante", "esmeralda", "zafiro"], "t": 2, "f": "object"}, {"c": "Metales", "w": ["oro", "plata", "cobre", "hierro"], "t": 2, "f": "object"}, {"c": "Países de Europa", "w": ["Francia", "España", "Italia", "Portugal"], "t": 1, "f": "place"}, {"c": "Capitales", "w": ["París", "Madrid", "Roma", "Lisboa"], "t": 1, "f": "place"}, {"c": "Océanos", "w": ["Atlántico", "Pacífico", "Índico", "Ártico"], "t": 2, "f": "place"}, {"c": "Ríos", "w": ["Nilo", "Amazonas", "Danubio", "Támesis"], "t": 2, "f": "place"}, {"c": "Emociones", "w": ["feliz", "triste", "enfadado", "tranquilo"], "t": 1, "f": "abstract"}, {"c": "Formas", "w": ["círculo", "cuadrado", "triángulo", "rectángulo"], "t": 1, "f": "abstract"}, {"c": "Números", "w": ["uno", "dos", "tres", "cuatro"], "t": 1, "f": "abstract"}, {"c": "Días", "w": ["lunes", "martes", "viernes", "domingo"], "t": 1, "f": "time"}, {"c": "Meses", "w": ["enero", "marzo", "junio", "octubre"], "t": 1, "f": "time"}, {"c": "Herramientas", "w": ["martillo", "sierra", "taladro", "llave"], "t": 2, "f": "object"}, {"c": "Electrónica", "w": ["teléfono", "ordenador", "cámara", "tele"], "t": 1, "f": "object"}, {"c": "Desayuno", "w": ["pan", "queso", "huevo", "mantequilla"], "t": 1, "f": "food"}, {"c": "Especias", "w": ["canela", "jengibre", "ajo", "albahaca"], "t": 2, "f": "food"}, {"c": "Frutos secos", "w": ["almendra", "nuez", "cacahuete", "avellana"], "t": 2, "f": "food"}, {"c": "Insectos", "w": ["abeja", "mariposa", "hormiga", "araña"], "t": 1, "f": "animal"}, {"c": "Mascotas", "w": ["perro", "gato", "conejo", "hámster"], "t": 1, "f": "animal"}, {"c": "Reptiles", "w": ["serpiente", "lagarto", "tortuga", "cocodrilo"], "t": 2, "f": "animal"}, {"c": "En la playa", "w": ["playa", "concha", "ola", "arena"], "t": 1, "f": "nature"}, {"c": "Invierno", "w": ["bufanda", "guantes", "muñeco", "chimenea"], "t": 2, "f": "object"}, {"c": "Géneros musicales", "w": ["jazz", "rock", "pop", "clásica"], "t": 2, "f": "music"}, {"c": "Juegos de mesa", "w": ["ajedrez", "dominó", "cartas", "dados"], "t": 2, "f": "object"}, {"c": "Cuentos", "w": ["dragón", "castillo", "princesa", "mago"], "t": 1, "f": "abstract"}, {"c": "Espacio", "w": ["cohete", "astronauta", "luna", "estrella"], "t": 1, "f": "nature"}, {"c": "En el cielo", "w": ["nube", "arcoíris", "trueno", "relámpago"], "t": 2, "f": "nature"}, {"c": "Más trabajos", "w": ["granjero", "enfermero", "artista", "cantante"], "t": 2, "f": "people"}, {"c": "Habitaciones", "w": ["cocina", "dormitorio", "baño", "jardín"], "t": 1, "f": "place"}, {"c": "Edificios", "w": ["escuela", "hospital", "museo", "biblioteca"], "t": 1, "f": "place"}, {"c": "Barcos y aviones", "w": ["barco", "buque", "avión", "helicóptero"], "t": 2, "f": "object"}, {"c": "Ensalada", "w": ["tomate", "pepino", "lechuga", "aguacate"], "t": 2, "f": "food"}, {"c": "Más frutas", "w": ["melocotón", "pera", "ciruela", "cereza"], "t": 2, "f": "food"}, {"c": "Bayas", "w": ["fresa", "frambuesa", "arándano", "mora"], "t": 2, "f": "food"}, {"c": "Repostería", "w": ["cruasán", "magdalena", "tortita", "gofre"], "t": 2, "f": "food"}, {"c": "Comida rápida", "w": ["pizza", "pasta", "hamburguesa", "taco"], "t": 1, "f": "food"}, {"c": "Bailes", "w": ["tango", "salsa", "ballet", "vals"], "t": 2, "f": "music"}, {"c": "Artes marciales y más", "w": ["judo", "kárate", "natación", "carrera"], "t": 2, "f": "sport"}, {"c": "Deportes de balón", "w": ["baloncesto", "voleibol", "béisbol", "rugby"], "t": 2, "f": "sport"}, {"c": "Deportes de invierno", "w": ["esquí", "patinaje", "hockey", "snowboard"], "t": 2, "f": "sport"}, {"c": "Jardinería", "w": ["pala", "rastrillo", "manguera", "semillas"], "t": 2, "f": "object"}, {"c": "Acampada", "w": ["tienda", "hoguera", "mochila", "linterna"], "t": 2, "f": "nature"}, {"c": "Piratas", "w": ["tesoro", "mapa", "isla", "loro"], "t": 2, "f": "abstract"}, {"c": "En el circo", "w": ["payaso", "malabarista", "acróbata", "trapecio"], "t": 2, "f": "people"}, {"c": "Libros", "w": ["novela", "poema", "cuento", "autor"], "t": 2, "f": "object"}, {"c": "Artes", "w": ["pintura", "escultura", "dibujo", "foto"], "t": 2, "f": "abstract"}, {"c": "Cine", "w": ["actor", "director", "película", "palomitas"], "t": 2, "f": "abstract"}, {"c": "Dinero", "w": ["moneda", "banco", "cartera", "bolso"], "t": 2, "f": "object"}, {"c": "Tiempo", "w": ["hora", "minuto", "segundo", "reloj"], "t": 2, "f": "time"}, {"c": "Direcciones", "w": ["norte", "sur", "este", "oeste"], "t": 1, "f": "place"}, {"c": "Materiales", "w": ["madera", "vidrio", "plástico", "papel"], "t": 2, "f": "object"}, {"c": "Tejidos", "w": ["algodón", "seda", "lana", "lino"], "t": 3, "f": "object"}, {"c": "Sinónimos de alegre", "w": ["alegre", "contento", "dichoso", "radiante"], "t": 3, "f": "abstract"}, {"c": "Sinónimos de grande", "w": ["enorme", "gigante", "inmenso", "colosal"], "t": 3, "f": "abstract"}, {"c": "Sinónimos de rápido", "w": ["rápido", "veloz", "ágil", "ligero"], "t": 3, "f": "abstract"}, {"c": "Crías", "w": ["cachorro", "gatito", "ternero", "cordero"], "t": 2, "f": "animal"}, {"c": "Sonidos animales", "w": ["ladrido", "maullido", "rugido", "relincho"], "t": 3, "f": "animal"}, {"c": "Instrumentos de cuerda", "w": ["violonchelo", "arpa", "banjo", "ukelele"], "t": 3, "f": "music"}, {"c": "Instrumentos de viento", "w": ["flauta", "trompeta", "clarinete", "saxofón"], "t": 3, "f": "music"}, {"c": "Electrodomésticos", "w": ["horno", "nevera", "batidora", "tostadora"], "t": 2, "f": "object"}, {"c": "Baño", "w": ["toalla", "jabón", "espejo", "cepillo"], "t": 2, "f": "object"}, {"c": "Dormitorio", "w": ["almohada", "manta", "lámpara", "despertador"], "t": 2, "f": "object"}, {"c": "Oficina", "w": ["escritorio", "impresora", "grapadora", "cuaderno"], "t": 2, "f": "object"}, {"c": "Cereales", "w": ["trigo", "maíz", "arroz", "cebada"], "t": 3, "f": "food"}, {"c": "Hierbas", "w": ["menta", "perejil", "cilantro", "tomillo"], "t": 3, "f": "food"}, {"c": "Cítricos", "w": ["limón", "naranja", "pomelo", "lima"], "t": 2, "f": "food"}, {"c": "Nombres de niña", "w": ["Lucía", "Sofía", "Martina", "Valeria"], "t": 3, "f": "wordplay"}, {"c": "Nombres de niño", "w": ["Mateo", "Hugo", "Lucas", "Leo"], "t": 3, "f": "wordplay"}, {"c": "Ciudades de España", "w": ["Sevilla", "Valencia", "Bilbao", "Granada"], "t": 3, "f": "wordplay"}, {"c": "Platos españoles", "w": ["paella", "tortilla", "gazpacho", "cocido"], "t": 3, "f": "wordplay"}, {"c": "Más nombres de niña", "w": ["Carmen", "Alba", "Noa", "Julia"], "t": 3, "f": "wordplay"}, {"c": "Más nombres de niño", "w": ["Alejandro", "Manuel", "Pablo", "Álvaro"], "t": 3, "f": "wordplay"}, {"c": "Ciudades para visitar", "w": ["Málaga", "Zaragoza", "Alicante", "Córdoba"], "t": 3, "f": "place"}], "pt": [{"c": "Frutas", "w": ["maçã", "banana", "uva", "manga"], "t": 1, "f": "food"}, {"c": "Legumes", "w": ["cenoura", "batata", "cebola", "pimento"], "t": 1, "f": "food"}, {"c": "Animais da quinta", "w": ["vaca", "porco", "ovelha", "cabra"], "t": 1, "f": "animal"}, {"c": "Animais selvagens", "w": ["leão", "tigre", "elefante", "zebra"], "t": 1, "f": "animal"}, {"c": "Aves", "w": ["águia", "coruja", "pinguim", "pato"], "t": 1, "f": "animal"}, {"c": "Criaturas marinhas", "w": ["tubarão", "baleia", "polvo", "caranguejo"], "t": 1, "f": "animal"}, {"c": "Cores", "w": ["vermelho", "azul", "verde", "amarelo"], "t": 1, "f": "abstract"}, {"c": "Planetas", "w": ["Marte", "Vénus", "Júpiter", "Saturno"], "t": 1, "f": "nature"}, {"c": "Instrumentos", "w": ["piano", "guitarra", "violino", "tambor"], "t": 1, "f": "music"}, {"c": "Desportos", "w": ["futebol", "ténis", "golfe", "boxe"], "t": 1, "f": "sport"}, {"c": "Profissões", "w": ["médico", "professor", "padeiro", "piloto"], "t": 1, "f": "people"}, {"c": "Veículos", "w": ["carro", "autocarro", "comboio", "bicicleta"], "t": 1, "f": "object"}, {"c": "Cozinha", "w": ["colher", "garfo", "faca", "prato"], "t": 1, "f": "object"}, {"c": "Roupa", "w": ["camisa", "vestido", "chapéu", "sapatos"], "t": 1, "f": "object"}, {"c": "Tempo", "w": ["chuva", "neve", "vento", "tempestade"], "t": 1, "f": "nature"}, {"c": "Estações", "w": ["primavera", "verão", "outono", "inverno"], "t": 1, "f": "nature"}, {"c": "Corpo", "w": ["mão", "olho", "nariz", "boca"], "t": 1, "f": "people"}, {"c": "Família", "w": ["mãe", "pai", "irmã", "irmão"], "t": 1, "f": "people"}, {"c": "Escola", "w": ["livro", "caneta", "régua", "mochila"], "t": 1, "f": "object"}, {"c": "Móveis", "w": ["mesa", "cadeira", "cama", "sofá"], "t": 1, "f": "object"}, {"c": "Bebidas", "w": ["café", "chá", "sumo", "leite"], "t": 1, "f": "food"}, {"c": "Sobremesas", "w": ["bolo", "bolacha", "doce", "gelado"], "t": 1, "f": "food"}, {"c": "Flores", "w": ["rosa", "tulipa", "margarida", "girassol"], "t": 1, "f": "nature"}, {"c": "Árvores", "w": ["carvalho", "pinheiro", "palmeira", "oliveira"], "t": 2, "f": "nature"}, {"c": "Gemas", "w": ["rubi", "diamante", "esmeralda", "safira"], "t": 2, "f": "object"}, {"c": "Metais", "w": ["ouro", "prata", "cobre", "ferro"], "t": 2, "f": "object"}, {"c": "Países da Europa", "w": ["França", "Espanha", "Itália", "Portugal"], "t": 1, "f": "place"}, {"c": "Capitais", "w": ["Paris", "Madrid", "Roma", "Lisboa"], "t": 1, "f": "place"}, {"c": "Oceanos", "w": ["Atlântico", "Pacífico", "Índico", "Ártico"], "t": 2, "f": "place"}, {"c": "Rios", "w": ["Nilo", "Amazonas", "Danúbio", "Tamisa"], "t": 2, "f": "place"}, {"c": "Emoções", "w": ["feliz", "triste", "zangado", "calmo"], "t": 1, "f": "abstract"}, {"c": "Formas", "w": ["círculo", "quadrado", "triângulo", "retângulo"], "t": 1, "f": "abstract"}, {"c": "Números", "w": ["um", "dois", "três", "quatro"], "t": 1, "f": "abstract"}, {"c": "Dias", "w": ["segunda", "terça", "sexta", "domingo"], "t": 1, "f": "time"}, {"c": "Meses", "w": ["janeiro", "março", "junho", "outubro"], "t": 1, "f": "time"}, {"c": "Ferramentas", "w": ["martelo", "serra", "berbequim", "chave"], "t": 2, "f": "object"}, {"c": "Eletrónica", "w": ["telemóvel", "computador", "câmara", "televisão"], "t": 1, "f": "object"}, {"c": "Pequeno-almoço", "w": ["pão", "queijo", "ovo", "manteiga"], "t": 1, "f": "food"}, {"c": "Especiarias", "w": ["canela", "gengibre", "alho", "manjericão"], "t": 2, "f": "food"}, {"c": "Frutos secos", "w": ["amêndoa", "noz", "amendoim", "avelã"], "t": 2, "f": "food"}, {"c": "Insetos", "w": ["abelha", "borboleta", "formiga", "aranha"], "t": 1, "f": "animal"}, {"c": "Animais de estimação", "w": ["cão", "gato", "coelho", "hamster"], "t": 1, "f": "animal"}, {"c": "Répteis", "w": ["cobra", "lagarto", "tartaruga", "crocodilo"], "t": 2, "f": "animal"}, {"c": "Na praia", "w": ["praia", "concha", "onda", "areia"], "t": 1, "f": "nature"}, {"c": "Inverno", "w": ["cachecol", "luvas", "boneco", "lareira"], "t": 2, "f": "object"}, {"c": "Géneros musicais", "w": ["jazz", "rock", "pop", "clássica"], "t": 2, "f": "music"}, {"c": "Jogos de tabuleiro", "w": ["xadrez", "dominó", "cartas", "dados"], "t": 2, "f": "object"}, {"c": "Contos", "w": ["dragão", "castelo", "princesa", "feiticeiro"], "t": 1, "f": "abstract"}, {"c": "Espaço", "w": ["foguetão", "astronauta", "lua", "estrela"], "t": 1, "f": "nature"}, {"c": "No céu", "w": ["nuvem", "arco-íris", "trovão", "relâmpago"], "t": 2, "f": "nature"}, {"c": "Mais profissões", "w": ["agricultor", "enfermeiro", "artista", "cantor"], "t": 2, "f": "people"}, {"c": "Divisões", "w": ["cozinha", "quarto", "casa de banho", "jardim"], "t": 1, "f": "place"}, {"c": "Edifícios", "w": ["escola", "hospital", "museu", "biblioteca"], "t": 1, "f": "place"}, {"c": "Barcos e aviões", "w": ["barco", "navio", "avião", "helicóptero"], "t": 2, "f": "object"}, {"c": "Salada", "w": ["tomate", "pepino", "alface", "abacate"], "t": 2, "f": "food"}, {"c": "Mais frutas", "w": ["pêssego", "pera", "ameixa", "cereja"], "t": 2, "f": "food"}, {"c": "Bagas", "w": ["morango", "framboesa", "mirtilo", "amora"], "t": 2, "f": "food"}, {"c": "Pastelaria", "w": ["croissant", "queque", "panqueca", "waffle"], "t": 2, "f": "food"}, {"c": "Comida rápida", "w": ["pizza", "massa", "hambúrguer", "taco"], "t": 1, "f": "food"}, {"c": "Danças", "w": ["tango", "salsa", "balé", "valsa"], "t": 2, "f": "music"}, {"c": "Artes marciais e mais", "w": ["judo", "karaté", "natação", "corrida"], "t": 2, "f": "sport"}, {"c": "Desportos de bola", "w": ["basquetebol", "voleibol", "basebol", "râguebi"], "t": 2, "f": "sport"}, {"c": "Desportos de inverno", "w": ["esqui", "patinagem", "hóquei", "snowboard"], "t": 2, "f": "sport"}, {"c": "Jardinagem", "w": ["pá", "ancinho", "mangueira", "sementes"], "t": 2, "f": "object"}, {"c": "Campismo", "w": ["tenda", "fogueira", "mochila", "lanterna"], "t": 2, "f": "nature"}, {"c": "Piratas", "w": ["tesouro", "mapa", "ilha", "papagaio"], "t": 2, "f": "abstract"}, {"c": "No circo", "w": ["palhaço", "malabarista", "acrobata", "trapézio"], "t": 2, "f": "people"}, {"c": "Livros", "w": ["romance", "poema", "conto", "autor"], "t": 2, "f": "object"}, {"c": "Artes", "w": ["pintura", "escultura", "desenho", "foto"], "t": 2, "f": "abstract"}, {"c": "Cinema", "w": ["ator", "realizador", "filme", "pipocas"], "t": 2, "f": "abstract"}, {"c": "Dinheiro", "w": ["moeda", "banco", "carteira", "bolsa"], "t": 2, "f": "object"}, {"c": "Tempo", "w": ["hora", "minuto", "segundo", "relógio"], "t": 2, "f": "time"}, {"c": "Direções", "w": ["norte", "sul", "este", "oeste"], "t": 1, "f": "place"}, {"c": "Materiais", "w": ["madeira", "vidro", "plástico", "papel"], "t": 2, "f": "object"}, {"c": "Tecidos", "w": ["algodão", "seda", "lã", "linho"], "t": 3, "f": "object"}, {"c": "Sinónimos de alegre", "w": ["alegre", "contente", "radiante", "jubiloso"], "t": 3, "f": "abstract"}, {"c": "Sinónimos de grande", "w": ["enorme", "gigante", "imenso", "colossal"], "t": 3, "f": "abstract"}, {"c": "Sinónimos de rápido", "w": ["rápido", "veloz", "ágil", "ligeiro"], "t": 3, "f": "abstract"}, {"c": "Crias", "w": ["cachorrinho", "gatinho", "bezerro", "cordeiro"], "t": 2, "f": "animal"}, {"c": "Sons de animais", "w": ["latido", "miado", "rugido", "relincho"], "t": 3, "f": "animal"}, {"c": "Instrumentos de corda", "w": ["violoncelo", "harpa", "banjo", "ukulele"], "t": 3, "f": "music"}, {"c": "Instrumentos de sopro", "w": ["flauta", "trompete", "clarinete", "saxofone"], "t": 3, "f": "music"}, {"c": "Eletrodomésticos", "w": ["forno", "frigorífico", "liquidificador", "torradeira"], "t": 2, "f": "object"}, {"c": "Casa de banho", "w": ["toalha", "sabonete", "espelho", "escova"], "t": 2, "f": "object"}, {"c": "Quarto", "w": ["almofada", "cobertor", "candeeiro", "despertador"], "t": 2, "f": "object"}, {"c": "Escritório", "w": ["secretária", "impressora", "agrafador", "caderno"], "t": 2, "f": "object"}, {"c": "Cereais", "w": ["trigo", "milho", "arroz", "cevada"], "t": 3, "f": "food"}, {"c": "Ervas", "w": ["hortelã", "salsa", "coentros", "tomilho"], "t": 3, "f": "food"}, {"c": "Citrinos", "w": ["limão", "laranja", "toranja", "lima"], "t": 2, "f": "food"}, {"c": "Nomes de menina", "w": ["Maria", "Leonor", "Alice", "Beatriz"], "t": 3, "f": "wordplay"}, {"c": "Nomes de menino", "w": ["João", "Miguel", "Francisco", "Afonso"], "t": 3, "f": "wordplay"}, {"c": "Cidades de Portugal", "w": ["Porto", "Braga", "Coimbra", "Faro"], "t": 3, "f": "wordplay"}, {"c": "Pratos portugueses", "w": ["bacalhau", "francesinha", "açorda", "cataplana"], "t": 3, "f": "wordplay"}, {"c": "Mais nomes de menina", "w": ["Matilde", "Carolina", "Francisca", "Inês"], "t": 3, "f": "wordplay"}, {"c": "Mais nomes de menino", "w": ["Tomás", "Simão", "Duarte", "Rodrigo"], "t": 3, "f": "wordplay"}, {"c": "Cidades para visitar", "w": ["Aveiro", "Évora", "Viseu", "Guimarães"], "t": 3, "f": "place"}]};
+var WG_LEVELS = 120;
+function wgHash(s){var h=2166136261;for(var i=0;i<s.length;i++){h^=s.charCodeAt(i);h=Math.imul(h,16777619);}return h>>>0;}
+function wgRng(seed){var a=seed>>>0;return function(){a|=0;a=a+0x6D2B79F5|0;var t=Math.imul(a^a>>>15,1|a);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296;};}
+function wgShuffle(arr,rng){var a=arr.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(rng()*(i+1));var t=a[i];a[i]=a[j];a[j]=t;}return a;}
+// difficulty: level 1-30 mostly tier1, 31-80 tier<=2, 81+ all tiers with tier3 presence
+function wgPickGroups(lang,seed,level){
+  var bank=WG_BANKS[lang]||WG_BANKS.en, rng=wgRng(seed);
+  var maxTier = level<=30?1:(level<=80?2:3);
+  var pool=bank.map(function(g,i){return i;}).filter(function(i){return bank[i].t<=maxTier;});
+  for(var attempt=0;attempt<200;attempt++){
+    var order=wgShuffle(pool,rng), picked=[], fams={}, words={};
+    for(var k=0;k<order.length&&picked.length<4;k++){
+      var g=bank[order[k]];
+      if(fams[g.f])continue;
+      var clash=g.w.some(function(w){return words[w.toLowerCase()];});
+      if(clash)continue;
+      picked.push(order[k]);fams[g.f]=1;
+      g.w.forEach(function(w){words[w.toLowerCase()]=1;});
+    }
+    if(picked.length===4){
+      if(level>80 && !picked.some(function(i){return bank[i].t===3;}))continue;
+      return picked;
+    }
+  }
+  return [0,2,6,8];
+}
+function wgLevel(lang,level){
+  var seed=wgHash(lang+"-level-"+level);
+  var gi=wgPickGroups(lang,seed,level), bank=WG_BANKS[lang]||WG_BANKS.en;
+  var groups=gi.map(function(i){return bank[i];});
+  var tiles=[];groups.forEach(function(g,gi2){g.w.forEach(function(w){tiles.push({w:w,g:gi2});});});
+  tiles=wgShuffle(tiles,wgRng(seed^0x9e3779b9));
+  return {groups:groups,tiles:tiles,seed:seed};
+}
+function wgDaily(lang,dateStr){
+  var seed=wgHash(lang+"-daily-"+dateStr);
+  var lvl=1+(seed%120);
+  var gi=wgPickGroups(lang,seed,Math.max(31,lvl)), bank=WG_BANKS[lang]||WG_BANKS.en;
+  var groups=gi.map(function(i){return bank[i];});
+  var tiles=[];groups.forEach(function(g,gi2){g.w.forEach(function(w){tiles.push({w:w,g:gi2});});});
+  tiles=wgShuffle(tiles,wgRng(seed^0x51ab));
+  return {groups:groups,tiles:tiles,seed:seed};
+}
+function wgPractice(lang,seed){
+  var gi=wgPickGroups(lang,seed,60), bank=WG_BANKS[lang]||WG_BANKS.en;
+  var groups=gi.map(function(i){return bank[i];});
+  var tiles=[];groups.forEach(function(g,gi2){g.w.forEach(function(w){tiles.push({w:w,g:gi2});});});
+  return {groups:groups,tiles:wgShuffle(tiles,wgRng(seed^0x77)),seed:seed};
+}
+// judge a selection of 4 tile group ids: {win, oneAway, group}
+function wgJudge(sel){
+  if(sel.length!==4)return{win:false,oneAway:false};
+  var counts={};sel.forEach(function(g){counts[g]=(counts[g]||0)+1;});
+  var keys=Object.keys(counts);
+  if(keys.length===1)return{win:true,oneAway:false,group:+keys[0]};
+  var max=Math.max.apply(null,keys.map(function(k){return counts[k];}));
+  return{win:false,oneAway:max===3};
+}
+function wgStars(mistakes){return mistakes===0?3:(mistakes<=2?2:1);}
+if(typeof module!=="undefined"&&module.exports){module.exports={WG_BANKS:WG_BANKS,WG_LEVELS:WG_LEVELS,wgHash:wgHash,wgRng:wgRng,wgShuffle:wgShuffle,wgLevel:wgLevel,wgDaily:wgDaily,wgPractice:wgPractice,wgJudge:wgJudge,wgStars:wgStars};}
+
+</script>
+<script>
+(function(){
+"use strict";
+var T=window.WG_STRINGS, LANG=window.WG_LANG, MEDIA=window.WG_MEDIA, AUDIO=window.WG_AUDIO;
+var $=function(id){return document.getElementById(id);};
+document.querySelectorAll("[data-t]").forEach(function(el){var k=el.getAttribute("data-t");if(T[k])el.textContent=T[k];});
+var SAVE_KEY="wordGroupsSaveV1";
+var save;
+try{save=JSON.parse(localStorage.getItem(SAVE_KEY))||{};}catch(e){save={};}
+save=Object.assign({coins:60,stars:{},unlocked:1,dailyDone:{},lastGift:"",streak:0,lastDaily:"",chestsClaimed:0,theme:"library",mascot:"owl",sound:true,seenOnb:false,solved:0,perfect:0,noHint:0},save);
+function persist(){try{localStorage.setItem(SAVE_KEY,JSON.stringify(save));}catch(e){}}
+function totalStars(){return Object.values(save.stars).reduce(function(a,b){return a+b;},0);}
+var THEMES=[["library",0],["garden",30],["ocean",80],["desert",150],["night",240]];
+var MASCOTS=[["owl",0],["fox",40],["cat",110],["robot",200]];
+// audio
+var sounds={},music=null;
+function sfx(name){if(!save.sound)return;try{if(!sounds[name])sounds[name]=new Audio(AUDIO+name+".mp3");sounds[name].currentTime=0;var pr=sounds[name].play();if(pr&&pr.catch)pr.catch(function(){});}catch(e){}}
+function startMusic(){if(!save.sound||music)return;try{music=new Audio(AUDIO+"music.mp3");music.loop=true;music.volume=.35;var pr=music.play();if(pr&&pr.catch)pr.catch(function(){});}catch(e){}}
+function todayStr(d){d=d||new Date();return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0");}
+function addDays(str,n){var d=new Date(str+"T12:00:00");d.setDate(d.getDate()+n);return todayStr(d);}
+// state
+var mode="level", level=1, puzzle=null, remaining=[], solvedGroups=[], selected=[], mistakes=0, hintsUsed=0, hintStep=0, dailyDate="";
+function refreshWallet(){
+  $("coinN").textContent=save.coins;$("starN").textContent=totalStars();
+  $("menuCoins").textContent=save.coins;$("menuStars").textContent=totalStars();
+  $("menuStreak").textContent=save.streak+" "+T.streak;
+  $("playLabel").textContent=(save.unlocked>1?T.continue_btn:T.play)+" · "+T.level+" "+Math.min(save.unlocked,WG_LEVELS);
+  $("soundBtn").textContent=save.sound?"🔊":"🔇";
+  $("bgImg").src=MEDIA+"bg-"+save.theme+".webp";
+  $("mascotImg").src=MEDIA+"mascot-"+save.mascot+".png";
+  var giftReady=save.lastGift!==todayStr();
+  var chestReady=Math.floor(totalStars()/30)>save.chestsClaimed;
+  $("giftDot").style.display=(giftReady||chestReady)?"block":"none";
+  $("dailyDot").style.display=save.dailyDone[todayStr()]?"none":"block";
+}
+function showOv(id){document.querySelectorAll(".ov").forEach(function(o){o.style.display="none";});if(id)$(id).style.display="flex";}
+function fs(){var st=$("stage");try{if(document.fullscreenElement)document.exitFullscreen();else if(st.requestFullscreen)st.requestFullscreen();}catch(e){}}
+$("fsBtn").onclick=function(){sfx("click");fs();};
+$("fsBtn2").onclick=function(){sfx("click");fs();};
+$("soundBtn").onclick=function(){save.sound=!save.sound;persist();refreshWallet();if(save.sound){sfx("click");startMusic();}else if(music){music.pause();music=null;}};
+$("backBtn").addEventListener("click",function(){try{if(document.fullscreenElement)document.exitFullscreen();}catch(e){}});
+function confetti(){
+  var c=$("confetti");c.innerHTML="";c.style.display="block";
+  var imgs=["icon-star.png","icon-coin.png","icon-heart.png","mascot-"+save.mascot+".png"];
+  for(var i=0;i<36;i++){var im=document.createElement("img");im.src=MEDIA+imgs[i%imgs.length];
+    im.style.left=(Math.random()*94)+"%";im.style.width=(18+Math.random()*26)+"px";
+    im.style.animationDelay=(Math.random()*.7)+"s";c.appendChild(im);}
+  setTimeout(function(){c.style.display="none";c.innerHTML="";},3800);
+}
+function tileFont(w){var n=w.length;return n<=5?"17px":n<=7?"15px":n<=9?"13.5px":n<=11?"12px":"10.5px";}
+function renderBoard(){
+  var board=$("board");board.innerHTML="";
+  remaining.forEach(function(tile,idx){
+    var b=document.createElement("button");b.className="tile"+(selected.indexOf(idx)>=0?" sel":"");
+    b.textContent=tile.w;b.style.fontSize=tileFont(tile.w);
+    if(tile.glow)b.classList.add("hintGlow");
+    b.onclick=function(){toggleTile(idx);};
+    board.appendChild(b);
+  });
+  var sv=$("solved");sv.innerHTML="";
+  solvedGroups.forEach(function(gi){
+    var g=puzzle.groups[gi],d=document.createElement("div");
+    d.className="solved-row g"+gi;
+    d.innerHTML="<b></b><span></span>";
+    d.querySelector("b").textContent=g.c;
+    d.querySelector("span").textContent=g.w.join(" · ");
+    sv.appendChild(d);
+  });
+  var hearts=$("hearts");hearts.innerHTML="";
+  for(var i=0;i<4;i++){var im=document.createElement("img");im.src=MEDIA+"icon-heart.png";im.alt="";if(i>=4-mistakes)im.className="off";hearts.appendChild(im);}
+  $("submitBtn").disabled=selected.length!==4;
+}
+function setMsg(m){$("msg").textContent=m;}
+function toggleTile(idx){
+  var p=selected.indexOf(idx);
+  if(p>=0){selected.splice(p,1);sfx("tap");}
+  else{if(selected.length>=4)return;selected.push(idx);sfx("select");}
+  renderBoard();
+}
+function startPuzzle(p,label){
+  puzzle=p;remaining=p.tiles.map(function(t){return{w:t.w,g:t.g};});
+  solvedGroups=[];selected=[];mistakes=0;hintsUsed=0;hintStep=0;
+  $("levelLabel").textContent=label;setMsg(T.tagline);
+  showOv(null);renderBoard();startMusic();
+}
+function startLevel(n){mode="level";level=n;startPuzzle(wgLevel(LANG,n),T.level+" "+n);}
+function startDaily(date){mode="daily";dailyDate=date;startPuzzle(wgDaily(LANG,date),T.daily+" · "+date);}
+function startPractice(){mode="practice";startPuzzle(wgPractice(LANG,(Math.random()*1e9)|0),T.practice);}
+function endGame(won){
+  var stars=won?wgStars(mistakes):0, coins=0;
+  if(won){
+    save.solved++;if(mistakes===0)save.perfect++;if(hintsUsed===0)save.noHint++;
+    coins=20+stars*10;
+    if(mode==="level"){
+      if(!save.stars[level]||stars>save.stars[level])save.stars[level]=stars;
+      if(level>=save.unlocked&&save.unlocked<WG_LEVELS)save.unlocked=level+1;
+    }else if(mode==="daily"){
+      if(!save.dailyDone[dailyDate]){
+        save.dailyDone[dailyDate]=stars;coins+=30;
+        if(dailyDate===todayStr()){
+          save.streak=(save.lastDaily===addDays(todayStr(),-1))?save.streak+1:1;
+          save.lastDaily=todayStr();
+        }
+      }
+    }
+    save.coins+=coins;
+  }
+  persist();refreshWallet();
+  $("endImg").src=MEDIA+(won?"icon-trophy.png":"mascot-"+save.mascot+".png");
+  $("endTitle").textContent=won?(mode==="daily"?T.daily_done:mode==="practice"?T.practice_done:T.level_done):T.lose;
+  $("endStars").textContent=won?("★★★".slice(0,stars)+"☆☆☆".slice(0,3-stars)):"";
+  var body="";
+  if(won)body="+"+coins+" "+T.coins_earned+(mode==="daily"?"\n"+save.streak+" "+T.streak:"");
+  else body=T.group_names+"\n"+puzzle.groups.map(function(g){return g.c+": "+g.w.join(", ");}).join("\n");
+  $("endBody").textContent=body;
+  $("nextBtn").style.display=(won&&mode==="level"&&level<WG_LEVELS)||(won&&mode==="practice")?"flex":"none";
+  $("nextBtn").querySelector("span").textContent=mode==="practice"?T.practice:T.next;
+  $("retryBtn").style.display=won&&mode!=="level"?"none":"flex";
+  showOv("endOv");
+  if(won){sfx("win");setTimeout(function(){sfx("coin");},350);confetti();}else sfx("lose");
+}
+$("submitBtn").onclick=function(){
+  if(selected.length!==4){setMsg(T.pick4);return;}
+  var selGroups=selected.map(function(i){return remaining[i].g;});
+  var res=wgJudge(selGroups);
+  if(res.win){
+    solvedGroups.push(res.group);
+    remaining=remaining.filter(function(t){return t.g!==res.group;});
+    selected=[];sfx("group");setMsg(T.correct+" "+puzzle.groups[res.group].c);
+    renderBoard();
+    if(solvedGroups.length===4)setTimeout(function(){endGame(true);},650);
+  }else{
+    mistakes++;sfx(res.oneAway?"oneaway":"invalid");
+    setMsg(res.oneAway?T.one_away:T.wrong);
+    document.querySelectorAll(".tile.sel").forEach(function(el){el.classList.add("shake");});
+    selected=[];setTimeout(renderBoard,420);
+    if(mistakes>=4)setTimeout(function(){endGame(false);},700);
+  }
+};
+$("shuffleBtn").onclick=function(){sfx("shuffle");remaining=wgShuffle(remaining,Math.random);selected=[];renderBoard();};
+$("clearBtn").onclick=function(){sfx("tap");selected=[];renderBoard();};
+$("hintBtn").onclick=function(){
+  var left=puzzle.groups.map(function(g,i){return i;}).filter(function(i){return solvedGroups.indexOf(i)<0;});
+  if(!left.length)return;
+  if(save.coins<20){setMsg(T.need_coins+" "+T.hint_cost);sfx("invalid");return;}
+  save.coins-=20;hintsUsed++;persist();refreshWallet();sfx("hint");
+  var gi=left[hintStep%left.length];
+  if(hintStep%2===0){setMsg(T.hint_cat+" "+puzzle.groups[gi].c);}
+  else{
+    var words=remaining.filter(function(t){return t.g===gi;}).slice(0,2);
+    remaining.forEach(function(t){t.glow=words.indexOf(t)>=0;});
+    setMsg(T.hint_words+" "+words.map(function(t){return t.w;}).join(" · "));
+    setTimeout(function(){remaining.forEach(function(t){t.glow=false;});renderBoard();},3500);
+  }
+  hintStep++;renderBoard();
+};
+$("menuBtn").onclick=function(){sfx("click");refreshWallet();showOv("menuOv");};
+$("playBtn").onclick=function(){sfx("click");startLevel(Math.min(save.unlocked,WG_LEVELS));};
+$("dailyBtn").onclick=function(){sfx("click");startDaily(todayStr());};
+$("practiceBtn").onclick=function(){sfx("click");startPractice();};
+$("nextBtn").onclick=function(){sfx("click");if(mode==="practice")startPractice();else startLevel(level+1);};
+$("retryBtn").onclick=function(){sfx("click");if(mode==="daily")startDaily(dailyDate);else if(mode==="practice")startPractice();else startLevel(level);};
+$("endMenuBtn").onclick=function(){sfx("click");refreshWallet();showOv("menuOv");};
+document.querySelectorAll(".close-ov").forEach(function(b){b.onclick=function(){sfx("click");refreshWallet();showOv("menuOv");};});
+$("levelsBtn").onclick=function(){
+  sfx("click");var g=$("levelGrid");g.innerHTML="";
+  for(var n=1;n<=WG_LEVELS;n++){(function(n){
+    var b=document.createElement("button");b.className="lvl-btn"+(n>save.unlocked?" locked":"")+(n===save.unlocked?" current":"");
+    b.innerHTML=n+"<small>"+(save.stars[n]?"★".repeat(save.stars[n]):"")+"</small>";
+    b.onclick=function(){if(n<=save.unlocked){sfx("click");startLevel(n);}};
+    g.appendChild(b);
+  })(n);}
+  showOv("levelsOv");
+};
+$("archiveBtn").onclick=function(){
+  sfx("click");var g=$("calGrid");g.innerHTML="";
+  for(var i=29;i>=0;i--){(function(i){
+    var date=addDays(todayStr(),-i),d=new Date(date+"T12:00:00");
+    var b=document.createElement("button");
+    b.className="cal-day"+(save.dailyDone[date]?" done":"")+(i===0?" today":"");
+    b.textContent=(i===0?T.today:d.getDate()+"/"+(d.getMonth()+1))+(save.dailyDone[date]?" ★":"");
+    b.onclick=function(){sfx("click");startDaily(date);};
+    g.appendChild(b);
+  })(i);}
+  showOv("archiveOv");
+};
+function renderGifts(){
+  var today=todayStr(),ready=save.lastGift!==today;
+  $("giftInfo").textContent=ready?T.gift_ready:T.come_tomorrow;
+  $("claimBtn").disabled=!ready;$("claimBtn").style.opacity=ready?1:.5;
+  var gc=$("giftCal");gc.innerHTML="";
+  var cycle=((save.streak)%7);
+  for(var i=0;i<7;i++){var d=document.createElement("div");if(i<cycle)d.className="done";
+    d.innerHTML="<img src='"+MEDIA+"icon-coin.png' alt=''>"+(30+i*10);gc.appendChild(d);}
+  var chests=Math.floor(totalStars()/30),chestReady=chests>save.chestsClaimed;
+  $("chestInfo").textContent=chestReady?T.chest_ready:(T.chest_hint+" "+totalStars()+" ★");
+  $("chestBtn").disabled=!chestReady;$("chestBtn").style.opacity=chestReady?1:.5;
+}
+$("giftsBtn").onclick=function(){sfx("click");renderGifts();showOv("giftsOv");};
+$("claimBtn").onclick=function(){
+  if(save.lastGift===todayStr())return;
+  save.lastGift=todayStr();save.coins+=30+((save.streak)%7)*10;
+  persist();refreshWallet();renderGifts();sfx("coin");confetti();
+};
+$("chestBtn").onclick=function(){
+  if(Math.floor(totalStars()/30)<=save.chestsClaimed)return;
+  save.chestsClaimed++;save.coins+=100;persist();refreshWallet();renderGifts();sfx("unlock");confetti();
+};
+var ACHV=[
+ ["a1",function(){return save.solved>=1;}],["a2",function(){return save.perfect>=1;}],
+ ["a3",function(){return save.unlocked>=25;}],["a4",function(){return save.unlocked>=60;}],
+ ["a5",function(){return Object.keys(save.stars).length>=WG_LEVELS;}],
+ ["a6",function(){return save.streak>=7;}],["a7",function(){return totalStars()>=100;}],
+ ["a8",function(){return save.noHint>=10;}]];
+$("achvBtn").onclick=function(){
+  sfx("click");var list=$("achvList");list.innerHTML="";
+  ACHV.forEach(function(a){
+    var done=a[1](),d=document.createElement("div");
+    d.className="row-item"+(done?"":" locked-row");
+    d.innerHTML="<img src='"+MEDIA+(done?"icon-trophy.png":"icon-star.png")+"' alt=''><span class='grow'></span><b>"+(done?"✓":"")+"</b>";
+    d.querySelector(".grow").textContent=T[a[0]];list.appendChild(d);
+  });
+  showOv("achvOv");
+};
+function renderCollection(){
+  var list=$("collectionList");list.innerHTML="";
+  var h=document.createElement("div");h.className="shop-h";h.textContent=T.themes;list.appendChild(h);
+  THEMES.forEach(function(th){
+    var unlocked=totalStars()>=th[1],d=document.createElement("div");
+    d.className="row-item"+(unlocked?"":" locked-row");
+    d.innerHTML="<img class='thumb' src='"+MEDIA+"bg-"+th[0]+".webp' alt=''><span class='grow'></span>";
+    d.querySelector(".grow").textContent=T["theme_"+th[0]]+(unlocked?"":" · "+th[1]+" "+T.locked_stars);
+    var b=document.createElement("button");
+    b.textContent=save.theme===th[0]?T.equipped:T.equip;b.disabled=!unlocked||save.theme===th[0];
+    b.onclick=function(){save.theme=th[0];persist();refreshWallet();renderCollection();sfx("unlock");};
+    d.appendChild(b);list.appendChild(d);
+  });
+  var h2=document.createElement("div");h2.className="shop-h";h2.textContent=T.mascots;list.appendChild(h2);
+  MASCOTS.forEach(function(m){
+    var unlocked=totalStars()>=m[1],d=document.createElement("div");
+    d.className="row-item"+(unlocked?"":" locked-row");
+    d.innerHTML="<img src='"+MEDIA+"mascot-"+m[0]+".png' alt=''><span class='grow'></span>";
+    d.querySelector(".grow").textContent=T["mascot_"+m[0]]+(unlocked?"":" · "+m[1]+" "+T.locked_stars);
+    var b=document.createElement("button");
+    b.textContent=save.mascot===m[0]?T.equipped:T.equip;b.disabled=!unlocked||save.mascot===m[0];
+    b.onclick=function(){save.mascot=m[0];persist();refreshWallet();renderCollection();sfx("unlock");};
+    d.appendChild(b);list.appendChild(d);
+  });
+}
+$("collectionBtn").onclick=function(){sfx("click");renderCollection();showOv("collectionOv");};
+$("howBtn").onclick=function(){sfx("click");showOv("howOv");};
+// onboarding
+var onbStep=0;
+function renderOnb(){
+  var steps=[[T.onb1_t,T.onb1+" "+T.example,"mascot-owl.png"],[T.onb2_t,T.onb2,"icon-heart.png"],[T.onb3_t,T.onb3,"icon-calendar.png"]];
+  $("onbTitle").textContent=steps[onbStep][0];
+  $("onbBody").textContent=steps[onbStep][1];
+  $("onbImg").src=MEDIA+steps[onbStep][2];
+  document.querySelectorAll(".onb-dots i").forEach(function(d,i){d.className=i===onbStep?"on":"";});
+  $("onbBtn").querySelector("span").textContent=onbStep===2?T.onb_start:T.onb_next;
+}
+$("onbBtn").onclick=function(){
+  sfx("click");
+  if(onbStep<2){onbStep++;renderOnb();}
+  else{save.seenOnb=true;persist();refreshWallet();showOv("menuOv");}
+};
+// splash
+var splashDone=false;
+function hideSplash(){
+  if(splashDone)return;splashDone=true;
+  $("splash").style.display="none";
+  refreshWallet();
+  if(!save.seenOnb){onbStep=0;renderOnb();showOv("onbOv");}
+  else showOv("menuOv");
+}
+$("splash").addEventListener("click",hideSplash);
+setTimeout(hideSplash,1800);
+// preload a level behind splash/menu so board is never empty
+mode="level";level=Math.min(save.unlocked,WG_LEVELS);
+puzzle=wgLevel(LANG,level);remaining=puzzle.tiles.slice();solvedGroups=[];selected=[];mistakes=0;
+$("levelLabel").textContent=T.level+" "+level;setMsg(T.tagline);renderBoard();refreshWallet();
+})();
+
+</script>
+<script src="../../../assets/js/portal.js?v=4"></script>
+</body>
+</html>

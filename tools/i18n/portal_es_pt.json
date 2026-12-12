@@ -619,6 +619,26 @@
     "es": "Iguala colores y números, apila Tormentas y grita Nova contra 3 rivales de IA en 12 mesas de torneo.",
     "pt": "Combine cores e números, empilhe Tempestades e grite Nova contra 3 rivais de IA em 12 mesas de torneio."
    }
+  },
+  "word-groups": {
+   "tags": {
+    "es": [
+     "Juego de palabras",
+     "Desafío diario",
+     "120 niveles",
+     "Ingenio"
+    ],
+    "pt": [
+     "Jogo de palavras",
+     "Desafio diário",
+     "120 níveis",
+     "Raciocínio"
+    ]
+   },
+   "desc": {
+    "es": "Ordena 16 palabras en 4 grupos ocultos en 120 niveles y un puzle diario.",
+    "pt": "Ordena 16 palavras em 4 grupos escondidos em 120 níveis e um puzzle diário."
+   }
   }
  },
  "lang_names": {
