@@ -1121,6 +1121,26 @@
      "Torneio"
     ]
    }
+  },
+  "dream-room-designer": {
+   "desc": {
+    "es": "Decora habitaciones de ensueño para 72 clientes: estilos, acentos y presupuestos en 6 barrios.",
+    "pt": "Decore quartos dos sonhos para 72 clientes: estilos, destaques e orçamentos em 6 bairros."
+   },
+   "tags": {
+    "es": [
+     "Decoración",
+     "72 Pedidos",
+     "Habitación del Día",
+     "Estudio Libre"
+    ],
+    "pt": [
+     "Decoração",
+     "72 Pedidos",
+     "Quarto do Dia",
+     "Estúdio Livre"
+    ]
+   }
   }
  },
  "lang_names": {

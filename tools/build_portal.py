@@ -316,13 +316,16 @@ GAMES = [
     ("nova-archery-masters", "Nova Archery Masters", ["sports"], 5, True,
      {"en": ['Archery', '60 Levels', 'Daily Target', 'Tournament'], "ar": ['رماية', '60 مستوى', 'هدف اليوم', 'بطولة'], "fr": ["Tir à l'Arc", '60 Niveaux', 'Cible du Jour', 'Tournoi']},
      {"en": 'Drag, aim and hit bullseyes across 60 levels, 6 ranges and 6 tournament rivals.', "ar": 'اسحب وصوّب وأصِب المركز في 60 مستوى و6 ميادين وبطولة ضد 6 منافسين.', "fr": "Vise le plein centre sur 60 niveaux, 6 terrains et un tournoi contre 6 rivaux."}),
+    ("dream-room-designer", "Dream Room Designer", ["girls"], 5, True,
+     {"en": ['Room Decor', '72 Orders', 'Daily Room', 'Free Studio'], "ar": ['تزيين الغرف', '72 طلبًا', 'غرفة اليوم', 'استوديو حر'], "fr": ['Décoration', '72 Commandes', 'Chambre du Jour', 'Studio Libre']},
+     {"en": 'Decorate dream rooms for 72 clients: match styles, accents and budgets in 6 neighborhoods.', "ar": 'زيّن غرف الأحلام لـ72 عميلًا: طابق الأساليب واللمسات والميزانيات في 6 أحياء.', "fr": "Décore des chambres de rêve pour 72 clients : styles, accents et budgets dans 6 quartiers."}),
 ]
 GAME = {g[0]: g for g in GAMES}
 SELECTION = ["jewel-quest", "subway-sprint", "bubble-pop-kingdom", "capybara-tycoon",
              "snake-arena", "knife-master", "fruit-merge", "mahjong-garden"]
 MOST_PLAYED = ["jewel-quest", "subway-sprint", "bubble-pop-kingdom", "mahjong-garden",
                "solitaire-royal", "snake-arena", "knife-master", "capybara-tycoon"]
-NEWEST = ["nova-archery-masters", "moto-trials-nova", "difference-detective-world-wonders", "mahjong-memory-lantern-pairs", "crystal-columns-gem-drop", "word-balloon-rescue", "royal-checkers-masters", "tripeaks-treasure-solitaire", "cake-atelier-studio", "nova-pool-masters", "mahjong-cube-crystal-dimensions", "hidden-cats-cozy-city", "chess-kingdom-masters", "tile-trio-treasures", "pyramid-peaks", "word-search-voyage", "salon-makeover-studio", "nova-drift-trials", "nova-golf-masters", "garden-gems", "mahjong-temple", "crystal-kingdoms", "museum-of-secrets", "word-groups", "nova-party-cards", "canyon-rally", "beat-maker-studio", "escape-room-mysteries", "coloring-book-studio", "penalty-kings", "monkey-mart-tycoon", "arrow-escape", "territory-io-arena", "hill-climb-nova", "burger-empire", "monster-survivors", "tower-defense-kingdom", "hidden-treasure", "fashion-studio", "parking-master", "basketball-duel", "word-quest", "capybara-tycoon", "screw-sort-master", "snake-arena",
+NEWEST = ["dream-room-designer", "nova-archery-masters", "moto-trials-nova", "difference-detective-world-wonders", "mahjong-memory-lantern-pairs", "crystal-columns-gem-drop", "word-balloon-rescue", "royal-checkers-masters", "tripeaks-treasure-solitaire", "cake-atelier-studio", "nova-pool-masters", "mahjong-cube-crystal-dimensions", "hidden-cats-cozy-city", "chess-kingdom-masters", "tile-trio-treasures", "pyramid-peaks", "word-search-voyage", "salon-makeover-studio", "nova-drift-trials", "nova-golf-masters", "garden-gems", "mahjong-temple", "crystal-kingdoms", "museum-of-secrets", "word-groups", "nova-party-cards", "canyon-rally", "beat-maker-studio", "escape-room-mysteries", "coloring-book-studio", "penalty-kings", "monkey-mart-tycoon", "arrow-escape", "territory-io-arena", "hill-climb-nova", "burger-empire", "monster-survivors", "tower-defense-kingdom", "hidden-treasure", "fashion-studio", "parking-master", "basketball-duel", "word-quest", "capybara-tycoon", "screw-sort-master", "snake-arena",
           "knife-master", "fruit-merge", "block-nova"]
 
 def latest_games(limit=None):
