@@ -1289,6 +1289,28 @@
      "Jogos Grátis"
     ]
    }
+  },
+  "nova-rummy-masters": {
+   "desc": {
+    "es": "Gin rummy contra la IA: combinaciones, toque y gin en 60 mesas de 6 salones reales.",
+    "pt": "Gin rummy contra a IA: combinações, batida e gin em 60 mesas de 6 salões reais."
+   },
+   "tags": {
+    "es": [
+     "Rummy",
+     "Gin Rummy",
+     "Cartas",
+     "Combinaciones",
+     "Juegos Gratis"
+    ],
+    "pt": [
+     "Rummy",
+     "Gin Rummy",
+     "Cartas",
+     "Combinações",
+     "Jogos Grátis"
+    ]
+   }
   }
  },
  "lang_names": {
