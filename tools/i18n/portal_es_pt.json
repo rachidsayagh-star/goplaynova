@@ -1773,6 +1773,26 @@
      "Desafio diário"
     ]
    }
+  },
+  "nova-kart-grand-prix": {
+   "desc": {
+    "es": "Compite contra 5 rivales en 60 circuitos de kart: cajas de objetos, turbos, plátanos y 8 karts desbloqueables.",
+    "pt": "Enfrenta 5 rivais em 60 circuitos de kart: caixas de itens, turbos, bananas e 8 karts desbloqueáveis."
+   },
+   "tags": {
+    "es": [
+     "Karts",
+     "Gran Premio",
+     "60 Carreras",
+     "Carrera Diaria"
+    ],
+    "pt": [
+     "Kart",
+     "Grande Prémio",
+     "60 Corridas",
+     "Corrida Diária"
+    ]
+   }
   }
  },
  "lang_names": {
