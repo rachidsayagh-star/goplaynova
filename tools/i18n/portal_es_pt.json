@@ -975,6 +975,32 @@
      "Pico Diário"
     ]
    }
+  },
+  "royal-checkers-masters": {
+   "desc": {
+    "es": "Damas clásicas contra 6 rivales reales, 120 puzles de captura, desafío diario y modo de 2 jugadores.",
+    "pt": "Damas clássicas contra 6 rivais reais, 120 quebra-cabeças de captura, desafio diário e modo de 2 jogadores."
+   },
+   "tags": {
+    "es": [
+     "Damas",
+     "Checkers",
+     "Juego de Mesa",
+     "Estrategia",
+     "2 Jugadores",
+     "Puzles",
+     "Desafío Diario"
+    ],
+    "pt": [
+     "Damas",
+     "Checkers",
+     "Jogo de Tabuleiro",
+     "Estratégia",
+     "2 Jogadores",
+     "Quebra-Cabeças",
+     "Desafio Diário"
+    ]
+   }
   }
  },
  "lang_names": {
