@@ -1335,6 +1335,30 @@
      "Rival IA"
     ]
    }
+  },
+  "hangman-legends": {
+   "desc": {
+    "es": "Adivina letras y protege 7 faroles: 96 niveles, 8 mundos, palabra diaria y blitz.",
+    "pt": "Adivinhe letras e proteja 7 lanternas: 96 níveis, 8 mundos, palavra diária e blitz."
+   },
+   "tags": {
+    "es": [
+     "Ahorcado",
+     "Juego de Palabras",
+     "Adivina la Palabra",
+     "Vocabulario",
+     "Palabra del Día",
+     "Ortografía"
+    ],
+    "pt": [
+     "Forca",
+     "Jogo de Palavras",
+     "Adivinhe a Palavra",
+     "Vocabulário",
+     "Palavra do Dia",
+     "Ortografia"
+    ]
+   }
   }
  },
  "lang_names": {
