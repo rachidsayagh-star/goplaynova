@@ -15,7 +15,843 @@
 # Body blocks: ("h2", text) / ("p", text). Inline internal links:
 #   {game:<slug>|<label>}  {cat:<slug>|<label>}  {articles|<label>}
 # Arabic copy is Fusha (owner order). No invented statistics or fake news.
-ARTICLES = [{'slug': 'game-awards-2026-gta-6-game-of-the-year',
+ARTICLES = [{'slug': 'game-awards-2026-announcements-biggest-reveals-2027',
+ 'date': '2026-12-12',
+ 'hero': 'game-awards-2026-reveals-neon-arcade.webp',
+ 'inline': 'game-awards-2026-announcements-stage-2027.webp',
+ 'hero_kind': 'real',
+ 'inline_kind': 'generated',
+ 'inline_alt': {'en': 'Illustration of a game awards stage showing fantasy, mech, courtroom and '
+                      'lighthouse game worlds to a cheering crowd',
+                'ar': 'رسم توضيحي لمسرح جوائز ألعاب يعرض عوالم خيالية وروبوتات عملاقة وقاعة محكمة '
+                      'ومنارة أمام جمهور متحمس',
+                'fr': 'Illustration d’une scène de récompenses de jeux montrant des mondes '
+                      'fantastiques, un robot géant, un tribunal et un phare devant une foule en '
+                      'liesse',
+                'es': 'Ilustración de un escenario de premios de videojuegos con mundos de '
+                      'fantasía, un robot gigante, un tribunal y un faro ante un público '
+                      'entusiasmado',
+                'pt': 'Ilustração de um palco de prémios de jogos com mundos de fantasia, um robô '
+                      'gigante, um tribunal e um farol perante um público animado'},
+ 'related': ['monster-survivors',
+             'escape-room-mysteries',
+             'territory-io-arena',
+             'nova-party-cards'],
+ 'i18n': {'en': {'title': 'The Game Awards 2026 Announcements: BioShock, Injustice 3, Ace Attorney '
+                          'and the Biggest Reveals for 2027',
+                 'excerpt': 'The Game Awards 2026 on 10 December was not only about trophies: '
+                            'BioShock returned twice, Injustice 3 got a date, Ace Attorney closed '
+                            'the show, and 2027 filled up fast. Here are the biggest announcements '
+                            'and what they mean for free online games fans.',
+                 'seo_title': 'Game Awards 2026 Announcements: BioShock, Injustice 3, Ace Attorney '
+                              '| Free Online Games News',
+                 'seo_desc': 'All the biggest Game Awards 2026 announcements: BioShock Memento '
+                             'Mori, Injustice 3 release date, Ace Attorney Next Chapter, Armored '
+                             'Core and the 2027 games calendar — plus free online games to play '
+                             'now.',
+                 'body': [('p',
+                           'If you love trending games and free online games, The Game Awards 2026 '
+                           'was the night the next two years of gaming were sketched out in '
+                           'public. Held on 10 December at the Peacock Theater in Los Angeles and '
+                           'hosted by Geoff Keighley, the show mixed its famous trophies with '
+                           'dozens of announcements, trailers and world premieres. Some reveals '
+                           'were pure nostalgia, others were brand-new worlds, and several came '
+                           'with firm 2027 release dates that players can already circle on the '
+                           'calendar. Here is everything that matters, explained clearly.'),
+                          ('h2', 'BioShock is back — twice in one night'),
+                          ('p',
+                           'The loudest gasp of the evening belonged to BioShock. 2K announced '
+                           'BioShock: Memento Mori, the next mainline entry in the series from '
+                           'Cloud Chamber, with a teaser showing a man waking beside a frozen '
+                           'lighthouse and a promise to confront the true costs of life, death and '
+                           'human ambition. No release date or platforms were shared yet, which '
+                           'only made the mystery bigger. In the same segment, a ground-up remake '
+                           'of the original BioShock was revealed for 2028, handled by Certain '
+                           'Affinity, while owners of BioShock: The Collection received a free '
+                           'update with new collectibles, achievements and quality-of-life '
+                           'improvements across all three games.'),
+                          ('p',
+                           'For the industry, the double announcement is a clear signal: beloved '
+                           'story-driven franchises are being rebuilt for a new generation while '
+                           'their sequels aim higher. It is the same appetite for rich worlds that '
+                           'keeps story-rich browser adventures popular, and players who enjoy '
+                           'uncovering secrets room by room can get that feeling instantly in '
+                           '{game:escape-room-mysteries|Escape Room Mysteries}, one of our '
+                           'most-loved free online puzzle games.'),
+                          ('h2', 'Injustice 3 gets a date, Ace Attorney steals the finale'),
+                          ('p',
+                           'NetherRealm Studios officially announced Injustice 3, its DC fighting '
+                           'game, nearly a decade after Injustice 2. The trailer showed familiar '
+                           'faces such as Superman, Batman and Supergirl alongside newcomers '
+                           'including Static, Beast Boy and Constantine, and the launch date is '
+                           'set: 27 April 2027 for PS5, Xbox Series X|S, Nintendo Switch 2 and PC, '
+                           'with pre-orders including beta access and Harley Quinn as a playable '
+                           'character. Fighting fans rarely get dates this precise on reveal '
+                           'night, so the confidence behind the announcement stood out.'),
+                          ('p',
+                           'Capcom then closed the show with the surprise many thought would never '
+                           'come: Ace Attorney: Next Chapter, the first new mainline entry in a '
+                           'decade and the seventh in the series, led by creator Shu Takumi. The '
+                           'teaser shows a younger Phoenix Wright meeting a mysterious barman '
+                           'before ending on the line “Development is now in session!” It is '
+                           'coming to Nintendo Switch 2, PS5, Xbox Series X|S and PC, with '
+                           'wishlists open and no release window yet. A courtroom visual novel '
+                           'sharing the spotlight with superhero fighters says everything about '
+                           'how wide gaming tastes have become.'),
+                          ('h2', 'Co-op, zombies and horror legends return'),
+                          ('p',
+                           'Playing together was the second great theme of the night. Hazelight '
+                           'teased It Takes Another Two, the sequel to It Takes Two, in which Cody '
+                           'and his daughter Rose journey through the world beyond their doorstep; '
+                           'it arrives in 2028 on PS5, Xbox Series X|S, Nintendo Switch 2 and PC. '
+                           'Turtle Rock announced Back 4 Blood 2, set fifteen years after the '
+                           'Collapse, launching 27 May 2027 for PS5, Xbox and PC with closed-beta '
+                           'sign-ups already open. Capcom also revealed Dead Rising: Wreckoning, '
+                           'bringing Frank West back for a zombie outbreak inside a film-studio '
+                           'lot in 2028.'),
+                          ('p',
+                           'Horror royalty appeared too: Shinji Mikami, creator of Resident Evil, '
+                           'debuted Project Sanguis from his new studio UNBOUND, alongside '
+                           'Codename: Rain and Lufona: Lior’s Nocturne, the last of which launches '
+                           'in 2027 across PS5, Xbox Series X|S, Nintendo Switch 2 and PC. '
+                           'Meanwhile Crystal Dynamics revealed The Lord of the Rings: Legolas, a '
+                           'third-person action-adventure set before the elf archer joins the '
+                           'Fellowship. If surviving waves with friends is your idea of fun, our '
+                           '{game:monster-survivors|Monster Survivors} delivers that auto-shooter '
+                           'rush free in your browser, no download needed.'),
+                          ('h2', 'Mechs, strategy and a strong indie opening act'),
+                          ('p',
+                           'FromSoftware announced Armored Core: Prisoner’s Vigil, described as '
+                           'the largest entry in the franchise, putting players in a penal labour '
+                           'unit with giant mechs and the series’ first cross-play multiplayer; it '
+                           'lands in 2027 on PS5, Xbox Series X|S and PC, coinciding with the '
+                           'franchise’s 30th anniversary. Strategy fans got Lost Order, a '
+                           'free-to-play fantasy action game from Final Fantasy Tactics veterans '
+                           'Yasumi Matsuno and Akihiko Yoshida, launching in 2027 on PC, iOS and '
+                           'Android — a reminder that free-to-play and mobile now share the '
+                           'biggest stage in gaming.'),
+                          ('p',
+                           'The show opened with indie premieres that deserved their spotlight: '
+                           'C2135 from French studio ArkRep, with wall-running and grappling-hook '
+                           'traversal; Besiege Together, a multiplayer physics siege-builder for '
+                           'PC; The Fall of Sil Myrrha, a cel-shaded puzzle adventure from the '
+                           'makers of Chants of Sennaar; Veera from the Venba team; and Ovates of '
+                           'the Wheel, a fully 3D adventure from Sea of Stars developer Sabotage '
+                           'Studio. Add remakes and returns such as Tales of the Abyss: Reprise in '
+                           '2027 and The Simpsons: Hit & Run remaster in summer 2027, and the '
+                           'message is unmistakable: every size of studio now gets a global '
+                           'audience on the same night.'),
+                          ('h2', 'The 2027 calendar filled up in one evening'),
+                          ('p',
+                           'Beyond the brand-new reveals, the show locked in a crowded 2027. Until '
+                           'Dawn 2 launches on 28 January, Tomb Raider: Legacy of Atlantis on 12 '
+                           'February, Metro 2039 on 4 February, The Duskbloods on 18 March as a '
+                           'Nintendo Switch 2 exclusive, Final Fantasy VII Revelation on 8 April, '
+                           'Injustice 3 on 27 April and Back 4 Blood 2 on 27 May. The Witcher 4 '
+                           'showed a new cinematic, “World on the Brink”, with Ciri leading the '
+                           'story and Lady Gaga revealed in the cast, targeting 2028. Kingdom '
+                           'Hearts IV is set for late 2027, and Monster Hunter Wilds: Ascendance '
+                           'was announced with an open beta running 10–14 December 2026 on PS5, '
+                           'Xbox Series X|S and PC.'),
+                          ('p',
+                           'Live games used the stage too: Street Fighter 6 adds Tifa Lockhart on '
+                           '26 January 2027, Marvel Rivals welcomes Doctor Doom on 8 January, '
+                           'Fortnite revealed a Final Fantasy VII collaboration, and Resident Evil '
+                           'Requiem gets the Echoes of Spencer story DLC on 19 March. In other '
+                           'words, 2027 will not be a quiet year on any platform — PlayStation, '
+                           'Xbox, PC, Switch 2, Android or browser.'),
+                          ('h2', 'What it means for free online games players'),
+                          ('p',
+                           'Look closely and the announcements mirror what already works in free '
+                           'online games: co-op adventures, survivors-style action, '
+                           'courtroom-style logic puzzles, card duels and instant free-to-play '
+                           'titles. Big studios are chasing the same habits browser players have '
+                           'had for years — short sessions, playing with friends, and games that '
+                           'respect your time and your wallet. That is exactly the world '
+                           'GoPlayNova is built for: hundreds of {cat:arcade|arcade games}, '
+                           'puzzle, card and strategy titles that start in seconds on phone or '
+                           'computer.'),
+                          ('p',
+                           'While you wait for 2027, you do not need a console or a download to '
+                           'join the trend. Battle for territory in '
+                           '{game:territory-io-arena|Territory.io Arena}, outwit friends and AI '
+                           'rivals in {game:nova-party-cards|Nova Party Cards}, or browse our '
+                           '{articles|latest gaming articles} for more trend reports like this '
+                           'one. The biggest night in gaming just proved the future is varied, '
+                           'social and increasingly free to start — and that future is already '
+                           'playable here.'),
+                          ('h2', 'Frequently asked questions'),
+                          ('p',
+                           'What was the biggest announcement at The Game Awards 2026? Most '
+                           'reports point to the double BioShock reveal — BioShock: Memento Mori '
+                           'plus a remake of the original — with Injustice 3 and Ace Attorney: '
+                           'Next Chapter close behind. When does Injustice 3 come out? On 27 April '
+                           '2027 for PS5, Xbox Series X|S, Nintendo Switch 2 and PC. Is Ace '
+                           'Attorney: Next Chapter a new game? Yes, it is the seventh mainline '
+                           'entry and the first in a decade, led by creator Shu Takumi, though no '
+                           'release window was announced.'),
+                          ('p',
+                           'Which announced games are free to play? Lost Order was announced as '
+                           'free-to-play for PC, iOS and Android in 2027, and live games such as '
+                           'Fortnite and Marvel Rivals continue with free updates. For completely '
+                           'free online games you can play right now with no download, '
+                           'GoPlayNova’s whole catalogue is open in your browser on any device.')]},
+          'ar': {'title': 'إعلانات The Game Awards 2026: عودة BioShock وInjustice 3 وAce Attorney '
+                          'وأكبر ألعاب 2027',
+                 'excerpt': 'لم يكن حفل The Game Awards 2026 في 10 ديسمبر للجوائز فقط: عادت '
+                            'BioShock مرتين، وحصلت Injustice 3 على تاريخ إصدار، واختتمت Ace '
+                            'Attorney الليلة، وامتلأ جدول 2027 بسرعة. إليك أكبر الإعلانات وما '
+                            'تعنيه لمحبي الألعاب المجانية على الإنترنت.',
+                 'seo_title': 'إعلانات The Game Awards 2026: BioShock وInjustice 3 وAce Attorney | '
+                              'أخبار الألعاب المجانية',
+                 'seo_desc': 'أكبر إعلانات The Game Awards 2026: لعبة BioShock Memento Mori وتاريخ '
+                             'إصدار Injustice 3 وAce Attorney Next Chapter وArmored Core وجدول '
+                             'ألعاب 2027، مع ألعاب مجانية على الإنترنت للعب الآن.',
+                 'body': [('p',
+                           'إذا كنت تحب الألعاب الرائجة والألعاب المجانية على الإنترنت، فقد كان '
+                           'حفل The Game Awards 2026 الليلة التي رُسمت فيها ملامح عامين قادمين من '
+                           'عالم الألعاب أمام الجميع. أُقيم الحفل في 10 ديسمبر في مسرح Peacock في '
+                           'لوس أنجلوس وقدمه Geoff Keighley، ومزج بين الجوائز الشهيرة وعشرات '
+                           'الإعلانات والعروض الأولى العالمية. بعض الإعلانات كان حنينًا خالصًا، '
+                           'وبعضها عوالم جديدة تمامًا، وعدد منها جاء بتواريخ إصدار مؤكدة في 2027 '
+                           'يمكن للاعبين وضع علامة عليها في التقويم من الآن. إليك كل ما يهم، بشرح '
+                           'واضح.'),
+                          ('h2', 'عودة BioShock مرتين في ليلة واحدة'),
+                          ('p',
+                           'كانت الصدمة الأكبر في الأمسية من نصيب BioShock. أعلنت 2K عن BioShock: '
+                           'Memento Mori، الجزء الرئيسي التالي من السلسلة من تطوير Cloud Chamber، '
+                           'بعرض تشويقي يظهر رجلًا يستيقظ بجانب منارة متجمدة ووعد بمواجهة التكاليف '
+                           'الحقيقية للحياة والموت والطموح البشري. لم يُعلن تاريخ إصدار أو منصات '
+                           'بعد، ما زاد الغموض. وفي الفقرة نفسها كُشف عن إعادة بناء كاملة للعبة '
+                           'BioShock الأصلية تصدر في 2028 من تطوير Certain Affinity، بينما حصل '
+                           'مالكو BioShock: The Collection على تحديث مجاني يضم مقتنيات وإنجازات '
+                           'وتحسينات لجودة الحياة في الألعاب الثلاث.'),
+                          ('p',
+                           'بالنسبة إلى الصناعة، الإعلان المزدوج إشارة واضحة: السلاسل القصصية '
+                           'المحبوبة تُعاد بناؤها لجيل جديد بينما تطمح أجزاؤها التالية إلى مستوى '
+                           'أعلى. وهو الشغف نفسه بالعوالم الغنية الذي يُبقي مغامرات المتصفح '
+                           'القصصية رائجة، ويمكن للاعبين الذين يحبون كشف الأسرار غرفة بعد غرفة أن '
+                           'يعيشوا هذا الشعور فورًا في {game:escape-room-mysteries|Escape Room '
+                           'Mysteries}، إحدى ألعاب الألغاز المجانية الأكثر محبة لدينا.'),
+                          ('h2', 'Injustice 3 تحصل على تاريخ، وAce Attorney تخطف الختام'),
+                          ('p',
+                           'أعلن استوديو NetherRealm رسميًا عن Injustice 3، لعبة القتال من عالم '
+                           'DC، بعد نحو عقد من Injustice 2. أظهر العرض وجوهًا مألوفة مثل Superman '
+                           'وBatman وSupergirl إلى جانب وافدين جدد منهم Static وBeast Boy '
+                           'وConstantine، وتاريخ الإصدار محدد: 27 أبريل 2027 على PS5 وXbox Series '
+                           'X|S وNintendo Switch 2 والحاسوب، مع إتاحة تجريبية وشخصية Harley Quinn '
+                           'لمن يطلب مسبقًا. نادرًا ما يحصل محبو ألعاب القتال على تواريخ بهذه '
+                           'الدقة ليلة الكشف، فبرزت الثقة خلف الإعلان.'),
+                          ('p',
+                           'ثم اختتمت Capcom الحفل بالمفاجأة التي ظن كثيرون أنها لن تأتي أبدًا: '
+                           'Ace Attorney: Next Chapter، أول جزء رئيسي جديد منذ عقد والسابع في '
+                           'السلسلة، بقيادة المبتكر Shu Takumi. يظهر العرض Phoenix Wright شابًا '
+                           'يلتقي بنادل غامض قبل أن ينتهي بعبارة «بدأ التطوير الآن في الجلسة!» '
+                           'ستصدر اللعبة على Nintendo Switch 2 وPS5 وXbox Series X|S والحاسوب، '
+                           'وقوائم الأمنيات مفتوحة دون نافذة إصدار بعد. أن تتقاسم رواية بصرية في '
+                           'قاعة محكمة الأضواء مع مقاتلي الأبطال الخارقين يقول كل شيء عن اتساع '
+                           'أذواق اللاعبين اليوم.'),
+                          ('h2', 'عودة اللعب التعاوني والزومبي وأساطير الرعب'),
+                          ('p',
+                           'كان اللعب معًا الموضوع الكبير الثاني في الليلة. لمّح استوديو Hazelight '
+                           'إلى It Takes Another Two، تتمة It Takes Two، حيث يسافر Cody وابنته '
+                           'Rose في العالم خلف باب منزلهما؛ وتصدر في 2028 على PS5 وXbox Series X|S '
+                           'وNintendo Switch 2 والحاسوب. وأعلن Turtle Rock عن Back 4 Blood 2 التي '
+                           'تدور بعد خمسة عشر عامًا من الانهيار، وتصدر في 27 مايو 2027 على PS5 '
+                           'وXbox والحاسوب مع فتح التسجيل للتجربة المغلقة. كما كشفت Capcom عن Dead '
+                           'Rising: Wreckoning التي تعيد Frank West إلى تفشٍّ للزومبي داخل استوديو '
+                           'سينمائي في 2028.'),
+                          ('p',
+                           'حضر ملوك الرعب أيضًا: قدّم Shinji Mikami، مبتكر Resident Evil، لعبة '
+                           'Project Sanguis من استوديوه الجديد UNBOUND، إلى جانب Codename: Rain '
+                           'وLufona: Lior’s Nocturne التي تصدر الأخيرة في 2027 على PS5 وXbox '
+                           'Series X|S وNintendo Switch 2 والحاسوب. وفي المقابل كشف Crystal '
+                           'Dynamics عن The Lord of the Rings: Legolas، مغامرة أكشن من منظور الشخص '
+                           'الثالث تدور قبل انضمام الرامي الإلفي إلى الرفقة. وإذا كان صمودك أمام '
+                           'الموجات مع الأصدقاء هو متعتك، فإن {game:monster-survivors|Monster '
+                           'Survivors} تمنحك إثارة التصويب التلقائي مجانًا في متصفحك دون تنزيل.'),
+                          ('h2', 'روبوتات عملاقة واستراتيجية وافتتاحية قوية للمستقلين'),
+                          ('p',
+                           'أعلنت FromSoftware عن Armored Core: Prisoner’s Vigil، الموصوفة بأنها '
+                           'أكبر أجزاء السلسلة، حيث يلعب اللاعبون ضمن وحدة عمل عقابية بروبوتات '
+                           'عملاقة وأول لعب جماعي عبر المنصات في السلسلة؛ وتصدر في 2027 على PS5 '
+                           'وXbox Series X|S والحاسوب تزامنًا مع الذكرى الثلاثين للسلسلة. وحصل '
+                           'محبو الاستراتيجية على Lost Order، لعبة أكشن خيالية مجانية من مخضرمي '
+                           'Final Fantasy Tactics وهما Yasumi Matsuno وAkihiko Yoshida، تصدر في '
+                           '2027 على الحاسوب وiOS وAndroid — تذكير بأن اللعب المجاني والهاتف '
+                           'يتقاسمان اليوم أكبر مسرح في عالم الألعاب.'),
+                          ('p',
+                           'افتُتح الحفل بعروض مستقلة استحقت أضواءها: C2135 من الاستوديو الفرنسي '
+                           'ArkRep بالجري على الجدران وخطافات التسلق؛ وBesiege Together لعبة بناء '
+                           'آلات حصار فيزيائية جماعية للحاسوب؛ وThe Fall of Sil Myrrha مغامرة '
+                           'ألغاز مرسومة من صانعي Chants of Sennaar؛ وVeera من فريق Venba؛ وOvates '
+                           'of the Wheel مغامرة ثلاثية الأبعاد كاملة من مطور Sea of Stars وهو '
+                           'Sabotage Studio. أضف إلى ذلك إعادات وإصدارات مثل Tales of the Abyss: '
+                           'Reprise في 2027 ونسخة The Simpsons: Hit & Run المحسّنة في صيف 2027، '
+                           'وتصبح الرسالة واضحة: كل استوديو مهما كان حجمه يحصل اليوم على جمهور '
+                           'عالمي في الليلة نفسها.'),
+                          ('h2', 'جدول 2027 امتلأ في أمسية واحدة'),
+                          ('p',
+                           'إلى جانب الإعلانات الجديدة كليًا، ثبّت الحفل جدولًا مزدحمًا لعام 2027. '
+                           'تصدر Until Dawn 2 في 28 يناير، وTomb Raider: Legacy of Atlantis في 12 '
+                           'فبراير، وMetro 2039 في 4 فبراير، وThe Duskbloods في 18 مارس حصرية على '
+                           'Nintendo Switch 2، وFinal Fantasy VII Revelation في 8 أبريل، '
+                           'وInjustice 3 في 27 أبريل، وBack 4 Blood 2 في 27 مايو. وعرضت The '
+                           'Witcher 4 مشهدًا سينمائيًا جديدًا بعنوان «العالم على الحافة» تقود فيه '
+                           'Ciri القصة مع الكشف عن Lady Gaga ضمن الطاقم، مستهدفة عام 2028. أما '
+                           'Kingdom Hearts IV فمقررة أواخر 2027، وأُعلنت Monster Hunter Wilds: '
+                           'Ascendance مع تجربة مفتوحة من 10 إلى 14 ديسمبر 2026 على PS5 وXbox '
+                           'Series X|S والحاسوب.'),
+                          ('p',
+                           'استخدمت الألعاب الحية المسرح أيضًا: تضيف Street Fighter 6 شخصية Tifa '
+                           'Lockhart في 26 يناير 2027، وترحب Marvel Rivals بـDoctor Doom في 8 '
+                           'يناير، وكشفت Fortnite عن تعاون مع Final Fantasy VII، وتحصل Resident '
+                           'Evil Requiem على إضافة قصصية Echoes of Spencer في 19 مارس. بمعنى آخر، '
+                           'لن يكون 2027 عامًا هادئًا على أي منصة — PlayStation أو Xbox أو الحاسوب '
+                           'أو Switch 2 أو Android أو المتصفح.'),
+                          ('h2', 'ماذا يعني هذا لمحبي الألعاب المجانية على الإنترنت؟'),
+                          ('p',
+                           'انظر عن قرب وستجد أن الإعلانات تعكس ما ينجح أصلًا في الألعاب المجانية '
+                           'على الإنترنت: مغامرات تعاونية، وأكشن بأسلوب الناجين، وألغاز منطق '
+                           'كقاعات المحاكم، ومبارزات بطاقات، وألعاب مجانية فورية. تطارد '
+                           'الاستوديوهات الكبرى العادات نفسها التي يعرفها لاعبو المتصفح منذ سنوات '
+                           '— جلسات قصيرة، ولعب مع الأصدقاء، وألعاب تحترم وقتك ومحفظتك. وهذا '
+                           'بالضبط العالم الذي بُني من أجله GoPlayNova: مئات من {cat:arcade|ألعاب '
+                           'الأركيد} والألغاز والبطاقات والاستراتيجية التي تبدأ في ثوانٍ على '
+                           'الهاتف أو الحاسوب.'),
+                          ('p',
+                           'وبينما تنتظر 2027، لا تحتاج إلى جهاز ألعاب أو تنزيل لتنضم إلى الموجة. '
+                           'قاتل على الأراضي في {game:territory-io-arena|Territory.io Arena}، '
+                           'وتفوّق على الأصدقاء وخصوم الذكاء الاصطناعي في '
+                           '{game:nova-party-cards|Nova Party Cards}، أو تصفح {articles|أحدث '
+                           'مقالاتنا عن الألعاب} لمزيد من تقارير الترند مثل هذا. لقد أثبتت أكبر '
+                           'ليلة في عالم الألعاب أن المستقبل متنوع واجتماعي ومجاني البداية أكثر '
+                           'فأكثر — وهذا المستقبل قابل للعب هنا من الآن.'),
+                          ('h2', 'أسئلة شائعة'),
+                          ('p',
+                           'ما أكبر إعلان في The Game Awards 2026؟ تشير معظم التقارير إلى إعلان '
+                           'BioShock المزدوج — BioShock: Memento Mori مع إعادة بناء الأصلية — '
+                           'وتليهما Injustice 3 وAce Attorney: Next Chapter. متى تصدر Injustice 3؟ '
+                           'في 27 أبريل 2027 على PS5 وXbox Series X|S وNintendo Switch 2 والحاسوب. '
+                           'هل Ace Attorney: Next Chapter لعبة جديدة؟ نعم، هي الجزء الرئيسي السابع '
+                           'والأول منذ عقد بقيادة المبتكر Shu Takumi، وإن لم تُعلن نافذة إصدار '
+                           'بعد.'),
+                          ('p',
+                           'ما الألعاب المعلنة المجانية؟ أُعلنت Lost Order لعبة مجانية للحاسوب '
+                           'وiOS وAndroid في 2027، وتواصل ألعاب حية مثل Fortnite وMarvel Rivals '
+                           'تحديثاتها المجانية. أما الألعاب المجانية على الإنترنت التي يمكنك لعبها '
+                           'الآن دون تنزيل، فمكتبة GoPlayNova كاملة مفتوحة في متصفحك على أي '
+                           'جهاز.')]},
+          'fr': {'title': 'Annonces des Game Awards 2026 : BioShock, Injustice 3, Ace Attorney et '
+                          'les plus grandes révélations pour 2027',
+                 'excerpt': 'Les Game Awards 2026 du 10 décembre n’étaient pas qu’une affaire de '
+                            'trophées : BioShock est revenu deux fois, Injustice 3 a une date, Ace '
+                            'Attorney a fermé la soirée et 2027 s’est rempli très vite. Voici les '
+                            'plus grandes annonces et ce qu’elles signifient pour les fans de jeux '
+                            'gratuits en ligne.',
+                 'seo_title': 'Annonces Game Awards 2026 : BioShock, Injustice 3, Ace Attorney | '
+                              'Jeux gratuits en ligne',
+                 'seo_desc': 'Toutes les grandes annonces des Game Awards 2026 : BioShock Memento '
+                             'Mori, date de sortie d’Injustice 3, Ace Attorney Next Chapter, '
+                             'Armored Core et le calendrier 2027 — plus des jeux gratuits en ligne '
+                             'à jouer maintenant.',
+                 'body': [('p',
+                           'Si vous aimez les jeux tendance et les jeux gratuits en ligne, les '
+                           'Game Awards 2026 ont été la soirée où les deux prochaines années du '
+                           'jeu vidéo se sont dessinées en public. Organisée le 10 décembre au '
+                           'Peacock Theater de Los Angeles et animée par Geoff Keighley, la '
+                           'cérémonie a mêlé ses fameux trophées à des dizaines d’annonces, de '
+                           'bandes-annonces et de premières mondiales. Certaines révélations '
+                           'relevaient de la pure nostalgie, d’autres de mondes entièrement '
+                           'nouveaux, et plusieurs sont arrivées avec des dates de sortie fermes '
+                           'en 2027 que les joueurs peuvent déjà entourer sur leur calendrier. '
+                           'Voici tout ce qui compte, expliqué clairement.'),
+                          ('h2', 'BioShock est de retour — deux fois en une soirée'),
+                          ('p',
+                           'Le plus grand frisson de la soirée appartient à BioShock. 2K a annoncé '
+                           'BioShock: Memento Mori, le prochain épisode principal de la série par '
+                           'Cloud Chamber, avec un teaser montrant un homme se réveillant près '
+                           'd’un phare gelé et la promesse d’affronter les vrais coûts de la vie, '
+                           'de la mort et de l’ambition humaine. Aucune date ni plateforme n’a '
+                           'encore été partagée, ce qui n’a fait qu’amplifier le mystère. Dans le '
+                           'même segment, un remake complet du BioShock original a été révélé pour '
+                           '2028, confié à Certain Affinity, tandis que les possesseurs de '
+                           'BioShock: The Collection recevaient une mise à jour gratuite avec de '
+                           'nouveaux objets à collectionner, succès et améliorations de confort '
+                           'sur les trois jeux.'),
+                          ('p',
+                           'Pour l’industrie, cette double annonce est un signal clair : les '
+                           'franchises narratives bien-aimées sont reconstruites pour une nouvelle '
+                           'génération pendant que leurs suites visent plus haut. C’est le même '
+                           'appétit pour les mondes riches qui rend les aventures narratives sur '
+                           'navigateur si populaires, et les joueurs qui aiment découvrir des '
+                           'secrets pièce par pièce retrouveront ce plaisir immédiatement dans '
+                           '{game:escape-room-mysteries|Escape Room Mysteries}, l’un de nos jeux '
+                           'de puzzle gratuits en ligne les plus appréciés.'),
+                          ('h2', 'Injustice 3 a une date, Ace Attorney vole la finale'),
+                          ('p',
+                           'NetherRealm Studios a officiellement annoncé Injustice 3, son jeu de '
+                           'combat DC, près d’une décennie après Injustice 2. La bande-annonce '
+                           'montrait des visages familiers comme Superman, Batman et Supergirl aux '
+                           'côtés de nouveaux venus dont Static, Beast Boy et Constantine, et la '
+                           'date de lancement est fixée : le 27 avril 2027 sur PS5, Xbox Series '
+                           'X|S, Nintendo Switch 2 et PC, avec un accès bêta et Harley Quinn en '
+                           'personnage jouable pour les précommandes. Les fans de jeux de combat '
+                           'obtiennent rarement des dates aussi précises le soir de la révélation, '
+                           'et la confiance derrière l’annonce a marqué les esprits.'),
+                          ('p',
+                           'Capcom a ensuite fermé la soirée avec la surprise que beaucoup '
+                           'croyaient impossible : Ace Attorney: Next Chapter, premier nouvel '
+                           'épisode principal depuis une décennie et septième de la série, dirigé '
+                           'par son créateur Shu Takumi. Le teaser montre un Phoenix Wright plus '
+                           'jeune rencontrant un barman mystérieux avant de se terminer sur la '
+                           'phrase « Le développement est maintenant en session ! » Le jeu arrive '
+                           'sur Nintendo Switch 2, PS5, Xbox Series X|S et PC, listes de souhaits '
+                           'ouvertes et aucune fenêtre de sortie pour l’instant. Un roman visuel '
+                           'de tribunal partageant la vedette avec des combattants super-héros dit '
+                           'tout de l’élargissement des goûts des joueurs.'),
+                          ('h2', 'Coopération, zombies et légendes de l’horreur de retour'),
+                          ('p',
+                           'Jouer ensemble était le deuxième grand thème de la soirée. Hazelight a '
+                           'teasé It Takes Another Two, la suite d’It Takes Two, où Cody et sa '
+                           'fille Rose voyagent dans le monde au-delà de leur porte ; sortie en '
+                           '2028 sur PS5, Xbox Series X|S, Nintendo Switch 2 et PC. Turtle Rock a '
+                           'annoncé Back 4 Blood 2, situé quinze ans après l’Effondrement, pour le '
+                           '27 mai 2027 sur PS5, Xbox et PC, inscriptions à la bêta fermée déjà '
+                           'ouvertes. Capcom a aussi révélé Dead Rising: Wreckoning, qui ramène '
+                           'Frank West dans une épidémie zombie au cœur d’un studio de cinéma en '
+                           '2028.'),
+                          ('p',
+                           'La royauté de l’horreur était aussi présente : Shinji Mikami, créateur '
+                           'de Resident Evil, a présenté Project Sanguis de son nouveau studio '
+                           'UNBOUND, aux côtés de Codename: Rain et de Lufona: Lior’s Nocturne, ce '
+                           'dernier prévu en 2027 sur PS5, Xbox Series X|S, Nintendo Switch 2 et '
+                           'PC. De son côté, Crystal Dynamics a révélé The Lord of the Rings: '
+                           'Legolas, une aventure-action à la troisième personne située avant que '
+                           'l’archer elfe ne rejoigne la Communauté. Si survivre à des vagues avec '
+                           'des amis est votre idée du plaisir, notre '
+                           '{game:monster-survivors|Monster Survivors} offre ce frisson '
+                           'd’auto-shooter gratuitement dans votre navigateur, sans '
+                           'téléchargement.'),
+                          ('h2', 'Méchas, stratégie et une ouverture indie réussie'),
+                          ('p',
+                           'FromSoftware a annoncé Armored Core: Prisoner’s Vigil, décrit comme le '
+                           'plus grand épisode de la franchise, plaçant les joueurs dans une unité '
+                           'de travaux forcés avec des méchas géants et le premier multijoueur '
+                           'cross-play de la série ; sortie en 2027 sur PS5, Xbox Series X|S et '
+                           'PC, en coïncidence avec les 30 ans de la franchise. Les fans de '
+                           'stratégie ont eu Lost Order, un jeu d’action fantastique gratuit par '
+                           'les vétérans de Final Fantasy Tactics Yasumi Matsuno et Akihiko '
+                           'Yoshida, prévu en 2027 sur PC, iOS et Android — un rappel que le '
+                           'free-to-play et le mobile partagent désormais la plus grande scène du '
+                           'jeu vidéo.'),
+                          ('p',
+                           'La soirée s’est ouverte sur des premières indépendantes qui méritaient '
+                           'leur lumière : C2135 du studio français ArkRep, avec course murale et '
+                           'grappin ; Besiege Together, un constructeur d’engins de siège physique '
+                           'multijoueur pour PC ; The Fall of Sil Myrrha, une aventure puzzle en '
+                           'cel-shading par les créateurs de Chants of Sennaar ; Veera par '
+                           'l’équipe de Venba ; et Ovates of the Wheel, une aventure entièrement '
+                           'en 3D par Sabotage Studio, développeur de Sea of Stars. Ajoutez des '
+                           'remakes et retours comme Tales of the Abyss: Reprise en 2027 et le '
+                           'remaster de The Simpsons: Hit & Run à l’été 2027, et le message est '
+                           'limpide : chaque studio, quelle que soit sa taille, obtient désormais '
+                           'un public mondial le même soir.'),
+                          ('h2', 'Le calendrier 2027 s’est rempli en une soirée'),
+                          ('p',
+                           'Au-delà des révélations inédites, la soirée a verrouillé un 2027 bien '
+                           'chargé. Until Dawn 2 sort le 28 janvier, Tomb Raider: Legacy of '
+                           'Atlantis le 12 février, Metro 2039 le 4 février, The Duskbloods le 18 '
+                           'mars en exclusivité Nintendo Switch 2, Final Fantasy VII Revelation le '
+                           '8 avril, Injustice 3 le 27 avril et Back 4 Blood 2 le 27 mai. The '
+                           'Witcher 4 a montré une nouvelle cinématique, « World on the Brink », '
+                           'avec Ciri en tête d’affiche et Lady Gaga révélée au casting, pour un '
+                           'objectif 2028. Kingdom Hearts IV est prévu fin 2027, et Monster Hunter '
+                           'Wilds: Ascendance a été annoncé avec une bêta ouverte du 10 au 14 '
+                           'décembre 2026 sur PS5, Xbox Series X|S et PC.'),
+                          ('p',
+                           'Les jeux en direct ont aussi utilisé la scène : Street Fighter 6 '
+                           'ajoute Tifa Lockhart le 26 janvier 2027, Marvel Rivals accueille '
+                           'Doctor Doom le 8 janvier, Fortnite a révélé une collaboration Final '
+                           'Fantasy VII, et Resident Evil Requiem reçoit le DLC scénarisé Echoes '
+                           'of Spencer le 19 mars. Autrement dit, 2027 ne sera une année calme sur '
+                           'aucune plateforme — PlayStation, Xbox, PC, Switch 2, Android ou '
+                           'navigateur.'),
+                          ('h2', 'Ce que cela signifie pour les joueurs de jeux gratuits en ligne'),
+                          ('p',
+                           'Regardez de près et les annonces reflètent ce qui fonctionne déjà dans '
+                           'les jeux gratuits en ligne : aventures coopératives, action façon '
+                           'survivors, puzzles de logique dignes d’un tribunal, duels de cartes et '
+                           'titres gratuits instantanés. Les grands studios poursuivent les mêmes '
+                           'habitudes que les joueurs navigateur connaissent depuis des années — '
+                           'sessions courtes, jeu entre amis, et des jeux qui respectent votre '
+                           'temps et votre portefeuille. C’est exactement le monde pour lequel '
+                           'GoPlayNova est construit : des centaines de {cat:arcade|jeux '
+                           'd’arcade}, de puzzle, de cartes et de stratégie qui démarrent en '
+                           'quelques secondes sur téléphone ou ordinateur.'),
+                          ('p',
+                           'En attendant 2027, nul besoin d’une console ou d’un téléchargement '
+                           'pour rejoindre la tendance. Battez-vous pour le territoire dans '
+                           '{game:territory-io-arena|Territory.io Arena}, surpassez amis et rivaux '
+                           'IA dans {game:nova-party-cards|Nova Party Cards}, ou parcourez nos '
+                           '{articles|derniers articles sur les jeux} pour d’autres rapports de '
+                           'tendances comme celui-ci. La plus grande soirée du jeu vidéo vient de '
+                           'prouver que l’avenir est varié, social et de plus en plus gratuit au '
+                           'départ — et cet avenir est déjà jouable ici.'),
+                          ('h2', 'Questions fréquentes'),
+                          ('p',
+                           'Quelle a été la plus grande annonce des Game Awards 2026 ? La plupart '
+                           'des rapports désignent la double révélation BioShock — BioShock: '
+                           'Memento Mori plus un remake de l’original — suivie de près par '
+                           'Injustice 3 et Ace Attorney: Next Chapter. Quand sort Injustice 3 ? Le '
+                           '27 avril 2027 sur PS5, Xbox Series X|S, Nintendo Switch 2 et PC. Ace '
+                           'Attorney: Next Chapter est-il un nouveau jeu ? Oui, c’est le septième '
+                           'épisode principal et le premier depuis une décennie, dirigé par son '
+                           'créateur Shu Takumi, sans fenêtre de sortie annoncée pour l’instant.'),
+                          ('p',
+                           'Quels jeux annoncés sont gratuits ? Lost Order a été annoncé en '
+                           'free-to-play sur PC, iOS et Android en 2027, et les jeux en direct '
+                           'comme Fortnite et Marvel Rivals poursuivent leurs mises à jour '
+                           'gratuites. Pour des jeux gratuits en ligne jouables dès maintenant '
+                           'sans téléchargement, tout le catalogue de GoPlayNova est ouvert dans '
+                           'votre navigateur sur n’importe quel appareil.')]},
+          'es': {'title': 'Anuncios de The Game Awards 2026: BioShock, Injustice 3, Ace Attorney y '
+                          'las mayores revelaciones para 2027',
+                 'excerpt': 'The Game Awards 2026 del 10 de diciembre no fue solo cosa de trofeos: '
+                            'BioShock volvió dos veces, Injustice 3 consiguió fecha, Ace Attorney '
+                            'cerró la gala y 2027 se llenó muy rápido. Aquí están los mayores '
+                            'anuncios y lo que significan para los fans de los juegos gratis en '
+                            'línea.',
+                 'seo_title': 'Anuncios Game Awards 2026: BioShock, Injustice 3, Ace Attorney | '
+                              'Juegos gratis en línea',
+                 'seo_desc': 'Todos los grandes anuncios de The Game Awards 2026: BioShock Memento '
+                             'Mori, fecha de Injustice 3, Ace Attorney Next Chapter, Armored Core '
+                             'y el calendario de 2027, además de juegos gratis en línea para jugar '
+                             'ahora.',
+                 'body': [('p',
+                           'Si te gustan los juegos en tendencia y los juegos gratis en línea, The '
+                           'Game Awards 2026 fue la noche en que los próximos dos años del '
+                           'videojuego se dibujaron en público. Celebrada el 10 de diciembre en el '
+                           'Peacock Theater de Los Ángeles y presentada por Geoff Keighley, la '
+                           'gala mezcló sus famosos trofeos con decenas de anuncios, tráileres y '
+                           'estrenos mundiales. Algunas revelaciones fueron pura nostalgia, otras '
+                           'mundos completamente nuevos, y varias llegaron con fechas firmes de '
+                           '2027 que los jugadores ya pueden marcar en el calendario. Aquí está '
+                           'todo lo importante, explicado con claridad.'),
+                          ('h2', 'BioShock regresa, dos veces en una noche'),
+                          ('p',
+                           'El mayor sobresalto de la velada fue para BioShock. 2K anunció '
+                           'BioShock: Memento Mori, la próxima entrega principal de la saga a '
+                           'cargo de Cloud Chamber, con un teaser que muestra a un hombre '
+                           'despertando junto a un faro congelado y la promesa de afrontar los '
+                           'verdaderos costes de la vida, la muerte y la ambición humana. Aún no '
+                           'se compartieron fecha ni plataformas, lo que solo aumentó el misterio. '
+                           'En el mismo segmento se reveló un remake desde cero del BioShock '
+                           'original para 2028, a cargo de Certain Affinity, mientras los dueños '
+                           'de BioShock: The Collection recibieron una actualización gratuita con '
+                           'nuevos coleccionables, logros y mejoras de calidad de vida en los tres '
+                           'juegos.'),
+                          ('p',
+                           'Para la industria, el doble anuncio es una señal clara: las queridas '
+                           'sagas narrativas se reconstruyen para una nueva generación mientras '
+                           'sus secuelas apuntan más alto. Es el mismo apetito por mundos ricos '
+                           'que mantiene populares las aventuras narrativas de navegador, y los '
+                           'jugadores que disfrutan descubriendo secretos sala a sala pueden '
+                           'sentirlo al instante en {game:escape-room-mysteries|Escape Room '
+                           'Mysteries}, uno de nuestros juegos de puzles gratis en línea más '
+                           'queridos.'),
+                          ('h2', 'Injustice 3 consigue fecha y Ace Attorney se roba el final'),
+                          ('p',
+                           'NetherRealm Studios anunció oficialmente Injustice 3, su juego de '
+                           'lucha de DC, casi una década después de Injustice 2. El tráiler mostró '
+                           'rostros conocidos como Superman, Batman y Supergirl junto a recién '
+                           'llegados como Static, Beast Boy y Constantine, y la fecha de '
+                           'lanzamiento está fijada: 27 de abril de 2027 para PS5, Xbox Series '
+                           'X|S, Nintendo Switch 2 y PC, con acceso a la beta y Harley Quinn como '
+                           'personaje jugable para las reservas. Los fans de la lucha rara vez '
+                           'reciben fechas tan precisas la noche de la revelación, así que la '
+                           'confianza detrás del anuncio destacó.'),
+                          ('p',
+                           'Capcom cerró entonces la gala con la sorpresa que muchos creían '
+                           'imposible: Ace Attorney: Next Chapter, la primera entrega principal '
+                           'nueva en una década y la séptima de la saga, liderada por su creador '
+                           'Shu Takumi. El teaser muestra a un Phoenix Wright más joven conociendo '
+                           'a un misterioso camarero antes de terminar con la frase «¡El '
+                           'desarrollo ya está en sesión!». Llegará a Nintendo Switch 2, PS5, Xbox '
+                           'Series X|S y PC, con listas de deseos abiertas y sin ventana de '
+                           'lanzamiento todavía. Que una novela visual de juicios comparta '
+                           'protagonismo con luchadores superhéroes dice todo sobre lo amplios que '
+                           'se han vuelto los gustos de los jugadores.'),
+                          ('h2', 'Vuelven el cooperativo, los zombis y las leyendas del terror'),
+                          ('p',
+                           'Jugar juntos fue el segundo gran tema de la noche. Hazelight adelantó '
+                           'It Takes Another Two, la secuela de It Takes Two, en la que Cody y su '
+                           'hija Rose viajan por el mundo más allá de su puerta; llega en 2028 a '
+                           'PS5, Xbox Series X|S, Nintendo Switch 2 y PC. Turtle Rock anunció Back '
+                           '4 Blood 2, ambientado quince años después del Colapso, con lanzamiento '
+                           'el 27 de mayo de 2027 para PS5, Xbox y PC e inscripciones a la beta '
+                           'cerrada ya abiertas. Capcom también reveló Dead Rising: Wreckoning, '
+                           'que trae de vuelta a Frank West para un brote zombi dentro de un '
+                           'estudio de cine en 2028.'),
+                          ('p',
+                           'También apareció la realeza del terror: Shinji Mikami, creador de '
+                           'Resident Evil, presentó Project Sanguis de su nuevo estudio UNBOUND, '
+                           'junto a Codename: Rain y Lufona: Lior’s Nocturne, este último con '
+                           'lanzamiento en 2027 en PS5, Xbox Series X|S, Nintendo Switch 2 y PC. '
+                           'Por su parte, Crystal Dynamics reveló The Lord of the Rings: Legolas, '
+                           'una aventura de acción en tercera persona ambientada antes de que el '
+                           'arquero elfo se una a la Comunidad. Si sobrevivir a oleadas con amigos '
+                           'es tu idea de diversión, nuestro {game:monster-survivors|Monster '
+                           'Survivors} ofrece esa emoción de disparos automáticos gratis en tu '
+                           'navegador, sin descargas.'),
+                          ('h2', 'Mechas, estrategia y una gran apertura indie'),
+                          ('p',
+                           'FromSoftware anunció Armored Core: Prisoner’s Vigil, descrito como la '
+                           'entrega más grande de la franquicia, que pone a los jugadores en una '
+                           'unidad de trabajos forzados con mechas gigantes y el primer '
+                           'multijugador con juego cruzado de la saga; llega en 2027 a PS5, Xbox '
+                           'Series X|S y PC, coincidiendo con el 30.º aniversario de la '
+                           'franquicia. Los fans de la estrategia recibieron Lost Order, un juego '
+                           'de acción fantástica gratuito de los veteranos de Final Fantasy '
+                           'Tactics Yasumi Matsuno y Akihiko Yoshida, con lanzamiento en 2027 en '
+                           'PC, iOS y Android: un recordatorio de que el free-to-play y el móvil '
+                           'ya comparten el escenario más grande del videojuego.'),
+                          ('p',
+                           'La gala se abrió con estrenos independientes que merecieron su foco: '
+                           'C2135 del estudio francés ArkRep, con carreras por paredes y gancho; '
+                           'Besiege Together, un constructor multijugador de máquinas de asedio '
+                           'con físicas para PC; The Fall of Sil Myrrha, una aventura de puzles '
+                           'con cel-shading de los creadores de Chants of Sennaar; Veera, del '
+                           'equipo de Venba; y Ovates of the Wheel, una aventura totalmente en 3D '
+                           'de Sabotage Studio, desarrollador de Sea of Stars. Suma remakes y '
+                           'regresos como Tales of the Abyss: Reprise en 2027 y la remasterización '
+                           'de The Simpsons: Hit & Run en el verano de 2027, y el mensaje es '
+                           'inconfundible: cada estudio, sea del tamaño que sea, consigue ahora '
+                           'una audiencia global en la misma noche.'),
+                          ('h2', 'El calendario de 2027 se llenó en una velada'),
+                          ('p',
+                           'Más allá de las revelaciones nuevas, la gala aseguró un 2027 muy '
+                           'cargado. Until Dawn 2 se lanza el 28 de enero, Tomb Raider: Legacy of '
+                           'Atlantis el 12 de febrero, Metro 2039 el 4 de febrero, The Duskbloods '
+                           'el 18 de marzo como exclusivo de Nintendo Switch 2, Final Fantasy VII '
+                           'Revelation el 8 de abril, Injustice 3 el 27 de abril y Back 4 Blood 2 '
+                           'el 27 de mayo. The Witcher 4 mostró una nueva cinemática, «World on '
+                           'the Brink», con Ciri liderando la historia y Lady Gaga revelada en el '
+                           'reparto, apuntando a 2028. Kingdom Hearts IV está previsto para '
+                           'finales de 2027, y Monster Hunter Wilds: Ascendance se anunció con una '
+                           'beta abierta del 10 al 14 de diciembre de 2026 en PS5, Xbox Series X|S '
+                           'y PC.'),
+                          ('p',
+                           'Los juegos en vivo también usaron el escenario: Street Fighter 6 añade '
+                           'a Tifa Lockhart el 26 de enero de 2027, Marvel Rivals da la bienvenida '
+                           'a Doctor Doom el 8 de enero, Fortnite reveló una colaboración con '
+                           'Final Fantasy VII y Resident Evil Requiem recibe el DLC de historia '
+                           'Echoes of Spencer el 19 de marzo. En otras palabras, 2027 no será un '
+                           'año tranquilo en ninguna plataforma: PlayStation, Xbox, PC, Switch 2, '
+                           'Android o navegador.'),
+                          ('h2', 'Qué significa para los jugadores de juegos gratis en línea'),
+                          ('p',
+                           'Míralo de cerca y los anuncios reflejan lo que ya funciona en los '
+                           'juegos gratis en línea: aventuras cooperativas, acción estilo '
+                           'survivors, puzles de lógica dignos de un juicio, duelos de cartas y '
+                           'títulos gratuitos instantáneos. Los grandes estudios persiguen los '
+                           'mismos hábitos que los jugadores de navegador conocen desde hace años: '
+                           'sesiones cortas, jugar con amigos y juegos que respetan tu tiempo y tu '
+                           'bolsillo. Ese es exactamente el mundo para el que está construido '
+                           'GoPlayNova: cientos de {cat:arcade|juegos arcade}, de puzles, cartas y '
+                           'estrategia que empiezan en segundos en el móvil o el ordenador.'),
+                          ('p',
+                           'Mientras esperas 2027, no necesitas consola ni descargas para unirte a '
+                           'la tendencia. Lucha por el territorio en '
+                           '{game:territory-io-arena|Territory.io Arena}, supera a amigos y '
+                           'rivales de IA en {game:nova-party-cards|Nova Party Cards} o explora '
+                           'nuestros {articles|últimos artículos de videojuegos} para más informes '
+                           'de tendencias como este. La noche más grande del videojuego acaba de '
+                           'demostrar que el futuro es variado, social y cada vez más gratuito al '
+                           'empezar, y ese futuro ya se puede jugar aquí.'),
+                          ('h2', 'Preguntas frecuentes'),
+                          ('p',
+                           '¿Cuál fue el mayor anuncio de The Game Awards 2026? La mayoría de los '
+                           'informes señalan la doble revelación de BioShock —BioShock: Memento '
+                           'Mori más un remake del original—, seguida de cerca por Injustice 3 y '
+                           'Ace Attorney: Next Chapter. ¿Cuándo sale Injustice 3? El 27 de abril '
+                           'de 2027 para PS5, Xbox Series X|S, Nintendo Switch 2 y PC. ¿Ace '
+                           'Attorney: Next Chapter es un juego nuevo? Sí, es la séptima entrega '
+                           'principal y la primera en una década, liderada por su creador Shu '
+                           'Takumi, aunque aún no se anunció ventana de lanzamiento.'),
+                          ('p',
+                           '¿Qué juegos anunciados son gratuitos? Lost Order se anunció como '
+                           'free-to-play para PC, iOS y Android en 2027, y juegos en vivo como '
+                           'Fortnite y Marvel Rivals continúan con actualizaciones gratuitas. Para '
+                           'juegos gratis en línea que puedes jugar ahora mismo sin descargas, '
+                           'todo el catálogo de GoPlayNova está abierto en tu navegador en '
+                           'cualquier dispositivo.')]},
+          'pt': {'title': 'Anúncios dos The Game Awards 2026: BioShock, Injustice 3, Ace Attorney '
+                          'e as maiores revelações para 2027',
+                 'excerpt': 'Os The Game Awards 2026 de 10 de dezembro não foram só troféus: '
+                            'BioShock voltou duas vezes, Injustice 3 ganhou data, Ace Attorney '
+                            'fechou a noite e 2027 encheu depressa. Aqui estão os maiores anúncios '
+                            'e o que significam para os fãs de jogos grátis online.',
+                 'seo_title': 'Anúncios Game Awards 2026: BioShock, Injustice 3, Ace Attorney | '
+                              'Jogos grátis online',
+                 'seo_desc': 'Todos os grandes anúncios dos The Game Awards 2026: BioShock Memento '
+                             'Mori, data de Injustice 3, Ace Attorney Next Chapter, Armored Core e '
+                             'o calendário de 2027 — mais jogos grátis online para jogar agora.',
+                 'body': [('p',
+                           'Se gosta de jogos em tendência e de jogos grátis online, os The Game '
+                           'Awards 2026 foram a noite em que os próximos dois anos dos videojogos '
+                           'foram desenhados em público. Realizada a 10 de dezembro no Peacock '
+                           'Theater, em Los Angeles, e apresentada por Geoff Keighley, a gala '
+                           'misturou os seus famosos troféus com dezenas de anúncios, trailers e '
+                           'estreias mundiais. Algumas revelações foram pura nostalgia, outras '
+                           'mundos completamente novos, e várias chegaram com datas firmes de 2027 '
+                           'que os jogadores já podem marcar no calendário. Aqui está tudo o que '
+                           'importa, explicado com clareza.'),
+                          ('h2', 'BioShock está de volta — duas vezes numa noite'),
+                          ('p',
+                           'O maior sobressalto da noite pertenceu a BioShock. A 2K anunciou '
+                           'BioShock: Memento Mori, o próximo capítulo principal da série pela '
+                           'Cloud Chamber, com um teaser que mostra um homem a acordar junto a um '
+                           'farol congelado e a promessa de enfrentar os verdadeiros custos da '
+                           'vida, da morte e da ambição humana. Ainda não foram partilhadas data '
+                           'nem plataformas, o que só aumentou o mistério. No mesmo segmento foi '
+                           'revelado um remake de raiz do BioShock original para 2028, a cargo da '
+                           'Certain Affinity, enquanto os donos de BioShock: The Collection '
+                           'receberam uma atualização gratuita com novos colecionáveis, conquistas '
+                           'e melhorias de qualidade de vida nos três jogos.'),
+                          ('p',
+                           'Para a indústria, o anúncio duplo é um sinal claro: as sagas '
+                           'narrativas adoradas estão a ser reconstruídas para uma nova geração '
+                           'enquanto as suas sequelas apontam mais alto. É o mesmo apetite por '
+                           'mundos ricos que mantém populares as aventuras narrativas no '
+                           'navegador, e os jogadores que gostam de descobrir segredos sala a sala '
+                           'podem sentir isso de imediato em {game:escape-room-mysteries|Escape '
+                           'Room Mysteries}, um dos nossos jogos de puzzles grátis online mais '
+                           'queridos.'),
+                          ('h2', 'Injustice 3 ganha data e Ace Attorney rouba o final'),
+                          ('p',
+                           'A NetherRealm Studios anunciou oficialmente Injustice 3, o seu jogo de '
+                           'luta da DC, quase uma década depois de Injustice 2. O trailer mostrou '
+                           'rostos familiares como Superman, Batman e Supergirl ao lado de '
+                           'estreantes como Static, Beast Boy e Constantine, e a data de '
+                           'lançamento está marcada: 27 de abril de 2027 para PS5, Xbox Series '
+                           'X|S, Nintendo Switch 2 e PC, com acesso à beta e Harley Quinn como '
+                           'personagem jogável nas pré-reservas. Os fãs de jogos de luta raramente '
+                           'recebem datas tão precisas na noite da revelação, por isso a confiança '
+                           'por trás do anúncio destacou-se.'),
+                          ('p',
+                           'A Capcom fechou então a gala com a surpresa que muitos julgavam '
+                           'impossível: Ace Attorney: Next Chapter, o primeiro capítulo principal '
+                           'novo numa década e o sétimo da série, liderado pelo criador Shu '
+                           'Takumi. O teaser mostra um Phoenix Wright mais jovem a conhecer um '
+                           'barman misterioso antes de terminar com a frase «O desenvolvimento '
+                           'está agora em sessão!» Chega à Nintendo Switch 2, PS5, Xbox Series X|S '
+                           'e PC, com listas de desejos abertas e ainda sem janela de lançamento. '
+                           'Uma novela visual de tribunal a partilhar o destaque com lutadores '
+                           'super-heróis diz tudo sobre como os gostos dos jogadores se '
+                           'alargaram.'),
+                          ('h2', 'Regressam o cooperativo, os zombies e as lendas do terror'),
+                          ('p',
+                           'Jogar juntos foi o segundo grande tema da noite. A Hazelight mostrou '
+                           'It Takes Another Two, a sequela de It Takes Two, em que Cody e a filha '
+                           'Rose viajam pelo mundo além da sua porta; chega em 2028 à PS5, Xbox '
+                           'Series X|S, Nintendo Switch 2 e PC. A Turtle Rock anunciou Back 4 '
+                           'Blood 2, passado quinze anos depois do Colapso, com lançamento a 27 de '
+                           'maio de 2027 para PS5, Xbox e PC e inscrições para a beta fechada já '
+                           'abertas. A Capcom também revelou Dead Rising: Wreckoning, que traz '
+                           'Frank West de volta para um surto zombie dentro de um estúdio de '
+                           'cinema em 2028.'),
+                          ('p',
+                           'A realeza do terror também apareceu: Shinji Mikami, criador de '
+                           'Resident Evil, apresentou Project Sanguis do seu novo estúdio UNBOUND, '
+                           'ao lado de Codename: Rain e Lufona: Lior’s Nocturne, este último com '
+                           'lançamento em 2027 na PS5, Xbox Series X|S, Nintendo Switch 2 e PC. Já '
+                           'a Crystal Dynamics revelou The Lord of the Rings: Legolas, uma '
+                           'aventura de ação na terceira pessoa passada antes de o arqueiro elfo '
+                           'se juntar à Irmandade. Se sobreviver a vagas com amigos é a sua ideia '
+                           'de diversão, o nosso {game:monster-survivors|Monster Survivors} '
+                           'oferece essa emoção de tiros automáticos grátis no navegador, sem '
+                           'downloads.'),
+                          ('h2', 'Robôs gigantes, estratégia e uma forte abertura indie'),
+                          ('p',
+                           'A FromSoftware anunciou Armored Core: Prisoner’s Vigil, descrito como '
+                           'o maior capítulo da franquia, colocando os jogadores numa unidade de '
+                           'trabalhos forçados com robôs gigantes e o primeiro multijogador '
+                           'cross-play da série; chega em 2027 à PS5, Xbox Series X|S e PC, '
+                           'coincidindo com o 30.º aniversário da franquia. Os fãs de estratégia '
+                           'receberam Lost Order, um jogo de ação fantástica gratuito dos '
+                           'veteranos de Final Fantasy Tactics Yasumi Matsuno e Akihiko Yoshida, '
+                           'com lançamento em 2027 em PC, iOS e Android — um lembrete de que o '
+                           'free-to-play e o telemóvel já partilham o maior palco dos videojogos.'),
+                          ('p',
+                           'A gala abriu com estreias independentes que mereceram o seu destaque: '
+                           'C2135 do estúdio francês ArkRep, com corrida em paredes e gancho; '
+                           'Besiege Together, um construtor multijogador de máquinas de cerco com '
+                           'física para PC; The Fall of Sil Myrrha, uma aventura de puzzles em '
+                           'cel-shading dos criadores de Chants of Sennaar; Veera, da equipa de '
+                           'Venba; e Ovates of the Wheel, uma aventura totalmente em 3D da '
+                           'Sabotage Studio, criadora de Sea of Stars. Junte remakes e regressos '
+                           'como Tales of the Abyss: Reprise em 2027 e a remasterização de The '
+                           'Simpsons: Hit & Run no verão de 2027, e a mensagem é inequívoca: cada '
+                           'estúdio, seja qual for o tamanho, consegue agora uma audiência global '
+                           'na mesma noite.'),
+                          ('h2', 'O calendário de 2027 encheu numa noite'),
+                          ('p',
+                           'Além das revelações novas, a gala assegurou um 2027 bem cheio. Until '
+                           'Dawn 2 sai a 28 de janeiro, Tomb Raider: Legacy of Atlantis a 12 de '
+                           'fevereiro, Metro 2039 a 4 de fevereiro, The Duskbloods a 18 de março '
+                           'como exclusivo Nintendo Switch 2, Final Fantasy VII Revelation a 8 de '
+                           'abril, Injustice 3 a 27 de abril e Back 4 Blood 2 a 27 de maio. The '
+                           'Witcher 4 mostrou uma nova cinemática, «World on the Brink», com Ciri '
+                           'a liderar a história e Lady Gaga revelada no elenco, apontando para '
+                           '2028. Kingdom Hearts IV está previsto para o final de 2027, e Monster '
+                           'Hunter Wilds: Ascendance foi anunciado com uma beta aberta de 10 a 14 '
+                           'de dezembro de 2026 na PS5, Xbox Series X|S e PC.'),
+                          ('p',
+                           'Os jogos ao vivo também usaram o palco: Street Fighter 6 adiciona Tifa '
+                           'Lockhart a 26 de janeiro de 2027, Marvel Rivals recebe Doctor Doom a 8 '
+                           'de janeiro, Fortnite revelou uma colaboração com Final Fantasy VII e '
+                           'Resident Evil Requiem recebe o DLC de história Echoes of Spencer a 19 '
+                           'de março. Por outras palavras, 2027 não será um ano calmo em nenhuma '
+                           'plataforma — PlayStation, Xbox, PC, Switch 2, Android ou navegador.'),
+                          ('h2', 'O que isto significa para quem joga jogos grátis online'),
+                          ('p',
+                           'Olhe de perto e os anúncios refletem o que já funciona nos jogos '
+                           'grátis online: aventuras cooperativas, ação ao estilo survivors, '
+                           'puzzles de lógica dignos de um tribunal, duelos de cartas e títulos '
+                           'gratuitos instantâneos. Os grandes estúdios perseguem os mesmos '
+                           'hábitos que os jogadores de navegador conhecem há anos — sessões '
+                           'curtas, jogar com amigos e jogos que respeitam o seu tempo e a sua '
+                           'carteira. É exatamente o mundo para o qual o GoPlayNova foi '
+                           'construído: centenas de {cat:arcade|jogos arcade}, de puzzles, cartas '
+                           'e estratégia que começam em segundos no telemóvel ou no computador.'),
+                          ('p',
+                           'Enquanto espera por 2027, não precisa de consola nem de downloads para '
+                           'se juntar à tendência. Lute por território em '
+                           '{game:territory-io-arena|Territory.io Arena}, supere amigos e rivais '
+                           'de IA em {game:nova-party-cards|Nova Party Cards} ou explore os nossos '
+                           '{articles|artigos de jogos mais recentes} para mais relatórios de '
+                           'tendências como este. A maior noite dos videojogos acabou de provar '
+                           'que o futuro é variado, social e cada vez mais gratuito a começar — e '
+                           'esse futuro já pode ser jogado aqui.'),
+                          ('h2', 'Perguntas frequentes'),
+                          ('p',
+                           'Qual foi o maior anúncio dos The Game Awards 2026? A maioria dos '
+                           'relatórios aponta para a dupla revelação de BioShock — BioShock: '
+                           'Memento Mori mais um remake do original — seguida de perto por '
+                           'Injustice 3 e Ace Attorney: Next Chapter. Quando sai Injustice 3? A 27 '
+                           'de abril de 2027 para PS5, Xbox Series X|S, Nintendo Switch 2 e PC. '
+                           'Ace Attorney: Next Chapter é um jogo novo? Sim, é o sétimo capítulo '
+                           'principal e o primeiro numa década, liderado pelo criador Shu Takumi, '
+                           'embora ainda não tenha janela de lançamento anunciada.'),
+                          ('p',
+                           'Que jogos anunciados são gratuitos? Lost Order foi anunciado como '
+                           'free-to-play para PC, iOS e Android em 2027, e jogos ao vivo como '
+                           'Fortnite e Marvel Rivals continuam com atualizações gratuitas. Para '
+                           'jogos grátis online que pode jogar agora mesmo sem downloads, todo o '
+                           'catálogo do GoPlayNova está aberto no seu navegador em qualquer '
+                           'dispositivo.')]}}},
+{'slug': 'game-awards-2026-gta-6-game-of-the-year',
  'date': '2026-12-12',
  'hero': 'game-awards-2026-gta6-game-of-the-year.webp',
  'inline': 'gamer-controller-neon-awards-night.webp',
