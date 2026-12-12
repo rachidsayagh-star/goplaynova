@@ -1081,6 +1081,26 @@
      "Cérebro"
     ]
    }
+  },
+  "moto-trials-nova": {
+   "desc": {
+    "es": "60 pistas salvajes de trial, volteretas y 6 motos para desbloquear.",
+    "pt": "60 pistas selvagens de trial, mortais e 6 motos para desbloquear."
+   },
+   "tags": {
+    "es": [
+     "Motocross",
+     "Moto Cross",
+     "Trial",
+     "Acrobacias"
+    ],
+    "pt": [
+     "Motocross",
+     "Moto Cross",
+     "Trial",
+     "Manobras"
+    ]
+   }
   }
  },
  "lang_names": {

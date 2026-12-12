@@ -310,13 +310,16 @@ GAMES = [
     ("difference-detective-world-wonders", "Difference Detective: World Wonders", ["hidden-object"], 5, True,
      {"en": ['Spot the Difference', '120 Cases', 'Daily Case', 'Zen Mode'], "ar": ['اكتشاف الفروقات', '120 قضية', 'قضية اليوم', 'الوضع الهادئ'], "fr": ['Trouve les Différences', '120 Enquêtes', 'Enquête du Jour', 'Mode Zen']},
      {"en": 'Spot sneaky differences between two pictures across 120 cases in six world cities.', "ar": 'اكتشف الفروقات الماكرة بين صورتين في 120 قضية بست مدن عالمية.', "fr": "Repère les différences sournoises entre deux images dans 120 enquêtes à travers six villes du monde."}),
+    ("moto-trials-nova", "Moto Trials Nova", ["racing"], 5, True,
+     {"en": ['Motocross', '60 Tracks', 'Daily Track', 'Zen Ride'], "ar": ['موتوكروس', '60 مسارًا', 'مسار اليوم', 'قيادة هادئة'], "fr": ['Motocross', '60 Pistes', 'Piste du Jour', 'Balade Zen']},
+     {"en": 'Ride 60 wild motocross trials tracks, flip for coins and unlock 6 dirt bikes.', "ar": 'قد في 60 مسار تحديات بريًا، نفّذ الشقلبات وافتح 6 دراجات ترابية.', "fr": "60 pistes de trial sauvages, des saltos et 6 motos à débloquer."}),
 ]
 GAME = {g[0]: g for g in GAMES}
 SELECTION = ["jewel-quest", "subway-sprint", "bubble-pop-kingdom", "capybara-tycoon",
              "snake-arena", "knife-master", "fruit-merge", "mahjong-garden"]
 MOST_PLAYED = ["jewel-quest", "subway-sprint", "bubble-pop-kingdom", "mahjong-garden",
                "solitaire-royal", "snake-arena", "knife-master", "capybara-tycoon"]
-NEWEST = ["mahjong-memory-lantern-pairs", "crystal-columns-gem-drop", "word-balloon-rescue", "royal-checkers-masters", "tripeaks-treasure-solitaire", "cake-atelier-studio", "nova-pool-masters", "mahjong-cube-crystal-dimensions", "hidden-cats-cozy-city", "chess-kingdom-masters", "tile-trio-treasures", "pyramid-peaks", "word-search-voyage", "salon-makeover-studio", "nova-drift-trials", "nova-golf-masters", "garden-gems", "mahjong-temple", "crystal-kingdoms", "museum-of-secrets", "word-groups", "nova-party-cards", "canyon-rally", "beat-maker-studio", "escape-room-mysteries", "coloring-book-studio", "penalty-kings", "monkey-mart-tycoon", "arrow-escape", "territory-io-arena", "hill-climb-nova", "burger-empire", "monster-survivors", "tower-defense-kingdom", "hidden-treasure", "fashion-studio", "parking-master", "basketball-duel", "word-quest", "capybara-tycoon", "screw-sort-master", "snake-arena",
+NEWEST = ["moto-trials-nova", "difference-detective-world-wonders", "mahjong-memory-lantern-pairs", "crystal-columns-gem-drop", "word-balloon-rescue", "royal-checkers-masters", "tripeaks-treasure-solitaire", "cake-atelier-studio", "nova-pool-masters", "mahjong-cube-crystal-dimensions", "hidden-cats-cozy-city", "chess-kingdom-masters", "tile-trio-treasures", "pyramid-peaks", "word-search-voyage", "salon-makeover-studio", "nova-drift-trials", "nova-golf-masters", "garden-gems", "mahjong-temple", "crystal-kingdoms", "museum-of-secrets", "word-groups", "nova-party-cards", "canyon-rally", "beat-maker-studio", "escape-room-mysteries", "coloring-book-studio", "penalty-kings", "monkey-mart-tycoon", "arrow-escape", "territory-io-arena", "hill-climb-nova", "burger-empire", "monster-survivors", "tower-defense-kingdom", "hidden-treasure", "fashion-studio", "parking-master", "basketball-duel", "word-quest", "capybara-tycoon", "screw-sort-master", "snake-arena",
           "knife-master", "fruit-merge", "block-nova"]
 
 def latest_games(limit=None):
