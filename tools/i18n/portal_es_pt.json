@@ -1933,6 +1933,26 @@
      "Desafio diário"
     ]
    }
+  },
+  "word-ladder-voyage": {
+   "desc": {
+    "es": "Cambia una letra cada vez: 120 escaleras de palabras, 6 mundos, reto diario.",
+    "pt": "Muda uma letra de cada vez: 120 escadas de palavras, 6 mundos, desafio diário."
+   },
+   "tags": {
+    "es": [
+     "Juego de Palabras",
+     "Escalera de Palabras",
+     "120 niveles",
+     "Reto diario"
+    ],
+    "pt": [
+     "Jogo de Palavras",
+     "Escada de Palavras",
+     "120 níveis",
+     "Desafio diário"
+    ]
+   }
   }
  },
  "lang_names": {
