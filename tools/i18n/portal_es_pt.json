@@ -1407,6 +1407,30 @@
      "Grande Prêmio"
     ]
    }
+  },
+  "royal-jewel-atelier": {
+   "desc": {
+    "es": "Crea collares, tiaras y anillos según pedidos reales: copia patrones de gemas, elige metales y dijes en 72 pedidos y 6 talleres.",
+    "pt": "Cria colares, tiaras e anéis segundo pedidos reais: copia padrões de gemas, escolhe metais e berloques em 72 pedidos e 6 ateliês."
+   },
+   "tags": {
+    "es": [
+     "Diseño de joyas",
+     "72 pedidos",
+     "Patrones de gemas",
+     "Rondas de memoria",
+     "Estudio libre",
+     "Pedido del día"
+    ],
+    "pt": [
+     "Design de joias",
+     "72 pedidos",
+     "Padrões de gemas",
+     "Rondas de memória",
+     "Estúdio livre",
+     "Pedido do dia"
+    ]
+   }
   }
  },
  "lang_names": {
