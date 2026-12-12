@@ -1587,6 +1587,26 @@
      "treino mental"
     ]
    }
+  },
+  "drag-strip-legends": {
+   "desc": {
+    "es": "Sal en verde, cambia perfecto y usa el nitro contra 60 rivales en 6 pistas.",
+    "pt": "Arranca no verde, muda perfeito e usa o nitro contra 60 rivais em 6 pistas."
+   },
+   "tags": {
+    "es": [
+     "Carreras Drag",
+     "Juego de Coches",
+     "60 Carreras",
+     "Drag Diario"
+    ],
+    "pt": [
+     "Corridas Drag",
+     "Jogo de Carros",
+     "60 Corridas",
+     "Drag Diário"
+    ]
+   }
   }
  },
  "lang_names": {
