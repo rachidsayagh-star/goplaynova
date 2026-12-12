@@ -15,7 +15,632 @@
 # Body blocks: ("h2", text) / ("p", text). Inline internal links:
 #   {game:<slug>|<label>}  {cat:<slug>|<label>}  {articles|<label>}
 # Arabic copy is Fusha (owner order). No invented statistics or fake news.
-ARTICLES = [{'slug': 'game-awards-2026-announcements-biggest-reveals-2027',
+ARTICLES = [{'slug': 'candy-crush-15-billion-match-3-games-2026',
+ 'date': '2026-12-12',
+ 'hero': 'candy-crush-15-billion-match-3-hero.webp',
+ 'inline': 'colorful-lollipops-candy-shop.webp',
+ 'hero_kind': 'generated',
+ 'inline_kind': 'real',
+ 'inline_alt': {'en': 'Colorful swirl lollipops and wrapped candies in a sweet shop',
+                'ar': 'مصاصات ملونة ملفوفة وحلويات مغلفة في متجر للحلويات',
+                'fr': 'Sucettes tourbillon colorées et bonbons emballés dans une confiserie',
+                'es': 'Piruletas de colores y caramelos envueltos en una tienda de dulces',
+                'pt': 'Chupa-chupas coloridos e doces embalados numa loja de guloseimas'},
+ 'related': ['jewel-quest', 'garden-gems', 'tile-trio-treasures', 'fruit-merge'],
+ 'i18n': {'en': {'title': 'Candy Crush Saga Passes $15 Billion: Match-3 Games Are Still the Kings '
+                          'of Mobile',
+                 'excerpt': 'Sensor Tower estimates Candy Crush Saga crossed $15 billion in '
+                            'lifetime in-app revenue on 23 November 2026, joining a club of only '
+                            'five apps. Why match-3 puzzle games still rule mobile — and where to '
+                            'play them free online.',
+                 'seo_title': 'Candy Crush $15 Billion: Match-3 Games Still Rule | Free Online '
+                              'Games',
+                 'seo_desc': 'Candy Crush Saga passed an estimated $15 billion in lifetime mobile '
+                             'revenue in November 2026. The numbers, the five-app club, and the '
+                             'best free online match-3 games to play now with no download.',
+                 'body': [('p',
+                           'If you love free online games, match-3 puzzle games and trending '
+                           'mobile games, one number from November 2026 says everything about '
+                           'where gaming really lives. According to estimates by market '
+                           'intelligence firm Sensor Tower, Candy Crush Saga crossed $15 billion '
+                           'in lifetime gross in-app purchase revenue on the App Store and Google '
+                           'Play on 23 November 2026. Fourteen years after launch, a simple game '
+                           'about swapping colorful candies is still one of the biggest '
+                           'money-makers in the entire history of apps — and its success explains '
+                           'why match-3 boards remain the beating heart of casual gaming on '
+                           'phones, tablets and browsers alike.'),
+                          ('h2', 'A $15 billion milestone fourteen years in the making'),
+                          ('p',
+                           'Sensor Tower lead gaming insights analyst Sam Aune dates the milestone '
+                           'to 23 November 2026, roughly 14.1 years after Candy Crush Saga first '
+                           'launched on mobile. The figures are third-party estimates of gross '
+                           'consumer spending inside the two big app stores, not numbers published '
+                           'by developer King itself, and they exclude advertising revenue and '
+                           'anything spent outside the App Store and Google Play. Even with that '
+                           'narrower scope, the scale is staggering: the game passed $10 billion '
+                           'in September 2023 and then added roughly five billion more in just '
+                           'over three years.'),
+                          ('p',
+                           'The audience behind that money is just as remarkable. Sensor Tower '
+                           'estimates about 1.94 billion lifetime downloads, on track to reach two '
+                           'billion around July 2027, and roughly 120 million monthly active users '
+                           'through 2025 and 2026 — making Candy Crush Saga the second-biggest '
+                           'puzzle game by audience, behind only Block Blast. Annual gross in-app '
+                           'revenue held at about $1.6 billion in both 2024 and 2025, and at a '
+                           'trailing run rate of roughly $1.5 billion a year, Sensor Tower '
+                           'projects the game could reach $20 billion in lifetime store revenue '
+                           'around March 2030. For context, King announced back in 2023 that the '
+                           'wider Candy Crush series had already passed $20 billion across all '
+                           'platforms and revenue streams combined.'),
+                          ('h2', 'The five-app club: only one puzzle game, only one Western game'),
+                          ('p',
+                           'What makes the milestone historic is the company it keeps. In Sensor '
+                           'Tower estimates, only five apps and games in history have passed $15 '
+                           'billion in lifetime in-app revenue: TikTok, Honor of Kings, YouTube, '
+                           'Google One — and now Candy Crush Saga. It is the only Western game on '
+                           'that list and the only puzzle game. It was also the slowest to get '
+                           'there: Google One needed about 8.4 years, Honor of Kings about 9.5, '
+                           'TikTok about 10.4 and YouTube about 13.8, against Candy Crush at '
+                           'roughly 14.1 years. Slow, steady, and still growing is exactly the '
+                           'match-3 story.'),
+                          ('p',
+                           'The timing makes the achievement even more striking. November 2026 '
+                           'was, by AppMagic estimates reported in the industry press, the weakest '
+                           'month for mobile game revenue on the two stores since November 2019, '
+                           'at about $3.2 billion net, down sharply year on year — partly because '
+                           'more spending is moving to direct-to-consumer web shops that store '
+                           'figures do not capture. In a month when the whole market looked soft, '
+                           'a fourteen-year-old candy puzzle quietly crossed one of the biggest '
+                           'revenue lines in app history. Longevity, not novelty, is the real '
+                           'superpower of the genre.'),
+                          ('h2', 'Why match-3 games never die'),
+                          ('p',
+                           'Match-3 survives every trend cycle because its design fits real life '
+                           'perfectly. The rules take five seconds to learn — swap two neighbors, '
+                           'match three or more, clear the board — yet the depth is endless: '
+                           'cascades, special candies, timed goals, limited moves and thousands of '
+                           'hand-tuned levels. Sessions last two minutes or two hours, the game '
+                           'works one-handed on a bus, and the bright, juicy feedback of a big '
+                           'combo never gets old. That is why the genre keeps reinventing itself '
+                           'in new costumes: royal kingdoms, gardens, farms, and now the cozy '
+                           'sorting and tile-matching waves topping the December 2026 charts.'),
+                          ('p',
+                           'It is also a genre built for the browser. A match-3 board needs no '
+                           'giant download, no gaming PC and no account — exactly the instant-play '
+                           'formula that free online games do best. On GoPlayNova you can feel the '
+                           'same magic in {game:jewel-quest|Jewel Quest}, with 100 temple levels '
+                           'of gem swapping and color bombs, restore a garden level by level in '
+                           '{game:garden-gems|Garden Gems}, or try the triple-tile twist of '
+                           '{game:tile-trio-treasures|Tile Trio Treasures}. Browse the whole '
+                           '{cat:match-3|match-3 games} category and every title starts in seconds '
+                           'on phone, tablet or computer.'),
+                          ('h2', 'Free to play, built to last: the business behind the candies'),
+                          ('p',
+                           'Candy Crush Saga is free to download, and the $15 billion came from '
+                           'optional purchases: extra moves, boosters, lives and bundles bought by '
+                           'a minority of its enormous audience. That model only works when the '
+                           'free experience is genuinely generous — hundreds of levels that anyone '
+                           'can finish without paying — and when live events, seasonal boards and '
+                           'constant new levels give loyal players a reason to return every day. '
+                           'It is the same lesson every successful free game now follows, from '
+                           'mobile blockbusters to browser portals: respect the player time first, '
+                           'and the revenue follows.'),
+                          ('p',
+                           'For players, the good news is choice. You no longer need an app store '
+                           'account or a hundred-megabyte install to enjoy a great match-3 '
+                           'session. Free online puzzle games in the browser offer the same '
+                           'cascades and combos with zero friction, and they sit alongside '
+                           '{cat:puzzle|puzzle games}, card games, word games and arcade hits in '
+                           'one place. If the Candy Crush milestone made you hungry for one more '
+                           'board, our {articles|gaming articles} and game library are ready — '
+                           'press play and the candies are already falling.'),
+                          ('h2', 'Frequently asked questions about Candy Crush and match-3 games'),
+                          ('p',
+                           'How much money has Candy Crush Saga made? Sensor Tower estimates it '
+                           'passed $15 billion in lifetime gross in-app revenue on the App Store '
+                           'and Google Play on 23 November 2026, excluding ads and off-store '
+                           'spending. King said in 2023 that the full Candy Crush series had '
+                           'passed $20 billion across all platforms. How many people still play? '
+                           'Around 120 million monthly active users in 2025 and 2026, with about '
+                           '1.94 billion lifetime downloads. Which apps have made more? Only '
+                           'TikTok, Honor of Kings, YouTube and Google One share the $15 billion '
+                           'club. Where can I play match-3 games free online? Right here on '
+                           'GoPlayNova — Jewel Quest, Garden Gems and Tile Trio Treasures run '
+                           'instantly in your browser, free, with no download and no sign-up.')]},
+          'ar': {'title': 'Candy Crush Saga تتجاوز 15 مليار دولار: ألعاب المطابقة الثلاثية ما تزال '
+                          'ملكة الهاتف',
+                 'excerpt': 'تقدّر Sensor Tower أن لعبة Candy Crush Saga تجاوزت 15 مليار دولار من '
+                            'إيرادات المشتريات داخل التطبيق في 23 نوفمبر 2026، لتنضم إلى نادٍ لا '
+                            'يضم سوى خمسة تطبيقات. لماذا ما تزال ألعاب الألغاز والمطابقة تسيطر على '
+                            'الهاتف، وأين تلعبها مجانًا على الإنترنت؟',
+                 'seo_title': 'Candy Crush تتجاوز 15 مليار دولار | ألعاب مجانية على الإنترنت',
+                 'seo_desc': 'تجاوزت Candy Crush Saga نحو 15 مليار دولار من إيرادات الهاتف في '
+                             'نوفمبر 2026. الأرقام كاملة، ونادي التطبيقات الخمسة، وأفضل ألعاب '
+                             'المطابقة الثلاثية المجانية على الإنترنت دون تحميل.',
+                 'body': [('p',
+                           'إذا كنت تحب الألعاب المجانية على الإنترنت وألعاب ألغاز المطابقة '
+                           'الثلاثية والألعاب الرائجة على الهاتف، فإن رقمًا واحدًا من نوفمبر 2026 '
+                           'يلخّص أين يعيش عالم الألعاب حقًا. فبحسب تقديرات شركة أبحاث السوق '
+                           'Sensor Tower، تجاوزت لعبة Candy Crush Saga مبلغ 15 مليار دولار من '
+                           'إجمالي إيرادات المشتريات داخل التطبيق على متجري App Store وGoogle Play '
+                           'في 23 نوفمبر 2026. وبعد أربعة عشر عامًا على إطلاقها، ما تزال لعبة '
+                           'بسيطة عن تبديل الحلويات الملونة واحدة من أكبر مصادر الربح في تاريخ '
+                           'التطبيقات كله، ونجاحها يفسّر لماذا تبقى لوحات المطابقة الثلاثية قلب '
+                           'ألعاب التسلية على الهواتف والأجهزة اللوحية والمتصفحات.'),
+                          ('h2', 'إنجاز 15 مليار دولار بعد أربعة عشر عامًا'),
+                          ('p',
+                           'يؤرّخ سام أون، كبير محللي رؤى الألعاب في Sensor Tower، هذا الإنجاز في '
+                           '23 نوفمبر 2026، أي بعد نحو 14.1 عامًا على إطلاق Candy Crush Saga على '
+                           'الهاتف. والأرقام تقديرات من طرف ثالث لإجمالي إنفاق اللاعبين داخل '
+                           'المتجرين الكبيرين، وليست أرقامًا نشرتها شركة King المطوّرة بنفسها، وهي '
+                           'لا تشمل إيرادات الإعلانات ولا أي إنفاق خارج App Store وGoogle Play. '
+                           'وحتى بهذا النطاق الضيق، يبقى الحجم مذهلًا: فقد تجاوزت اللعبة 10 '
+                           'مليارات دولار في سبتمبر 2023 ثم أضافت نحو خمسة مليارات أخرى في ما يزيد '
+                           'قليلًا على ثلاث سنوات.'),
+                          ('p',
+                           'والجمهور وراء هذا المال لا يقل إثارة للإعجاب. إذ تقدّر Sensor Tower '
+                           'نحو 1.94 مليار عملية تحميل منذ الإطلاق، في طريقها إلى ملياري تحميل نحو '
+                           'يوليو 2027، ونحو 120 مليون لاعب نشط شهريًا خلال عامي 2025 و2026، ما '
+                           'يجعل Candy Crush Saga ثاني أكبر لعبة ألغاز من حيث الجمهور بعد Block '
+                           'Blast فقط. واستقرت إيرادات المشتريات السنوية عند نحو 1.6 مليار دولار '
+                           'في كل من 2024 و2025، وبمعدل يقارب 1.5 مليار دولار سنويًا تتوقع Sensor '
+                           'Tower أن تبلغ اللعبة 20 مليار دولار من إيرادات المتاجر نحو مارس 2030. '
+                           'وللمقارنة، أعلنت King عام 2023 أن سلسلة Candy Crush بأكملها تجاوزت '
+                           'أصلًا 20 مليار دولار عبر جميع المنصات ومصادر الدخل مجتمعة.'),
+                          ('h2', 'نادي التطبيقات الخمسة: لعبة ألغاز واحدة ولعبة غربية واحدة'),
+                          ('p',
+                           'ما يجعل هذا الإنجاز تاريخيًا هو الرفقة التي انضمت إليها اللعبة. ففي '
+                           'تقديرات Sensor Tower، لم يتجاوز 15 مليار دولار من إيرادات المشتريات '
+                           'طوال العمر سوى خمسة تطبيقات وألعاب في التاريخ: TikTok وHonor of Kings '
+                           'وYouTube وGoogle One، والآن Candy Crush Saga. وهي اللعبة الغربية '
+                           'الوحيدة في القائمة ولعبة الألغاز الوحيدة أيضًا. وكانت الأبطأ وصولًا: '
+                           'احتاج Google One إلى نحو 8.4 أعوام، وHonor of Kings إلى 9.5، وTikTok '
+                           'إلى 10.4، وYouTube إلى 13.8، مقابل نحو 14.1 عامًا لـCandy Crush. البطء '
+                           'والثبات والنمو المستمر هي قصة المطابقة الثلاثية بالضبط.'),
+                          ('p',
+                           'والتوقيت يجعل الإنجاز أبرز. فقد كان نوفمبر 2026، بحسب تقديرات AppMagic '
+                           'التي نقلتها صحافة القطاع، أضعف شهر لإيرادات ألعاب الهاتف على المتجرين '
+                           'منذ نوفمبر 2019، بنحو 3.2 مليار دولار صافية وانخفاض حاد على أساس سنوي، '
+                           'ويرجع ذلك جزئيًا إلى انتقال مزيد من الإنفاق إلى متاجر ويب مباشرة لا '
+                           'تلتقطها أرقام المتاجر. وفي شهر بدا فيه السوق كله متراجعًا، عبرت لعبة '
+                           'حلويات عمرها أربعة عشر عامًا بهدوء أحد أكبر خطوط الإيرادات في تاريخ '
+                           'التطبيقات. فطول العمر، لا الجِدّة، هو القوة الخارقة الحقيقية لهذا '
+                           'النوع.'),
+                          ('h2', 'لماذا لا تموت ألعاب المطابقة الثلاثية أبدًا؟'),
+                          ('p',
+                           'تنجو ألعاب المطابقة الثلاثية من كل موجات الترند لأن تصميمها يناسب '
+                           'الحياة الحقيقية تمامًا. فالقواعد تُتعلّم في خمس ثوانٍ: بدّل قطعتين '
+                           'متجاورتين، طابِق ثلاثًا أو أكثر، ونظّف اللوحة، ومع ذلك فالعمق لا '
+                           'ينتهي: سلاسل متتابعة، وحلويات خاصة، وأهداف مؤقتة، وحركات محدودة، وآلاف '
+                           'المستويات المصممة بعناية. وتدوم الجلسة دقيقتين أو ساعتين، وتعمل اللعبة '
+                           'بيد واحدة في الحافلة، ولا يفقد انفجار المجموعة الكبيرة بريقه أبدًا. '
+                           'ولهذا يعيد هذا النوع اختراع نفسه في أثواب جديدة: ممالك ملكية وحدائق '
+                           'ومزارع، والآن موجات الترتيب المريح ومطابقة البلاط التي تتصدر قوائم '
+                           'ديسمبر 2026.'),
+                          ('p',
+                           'وهو أيضًا نوع وُلد للمتصفح. فلوحة المطابقة الثلاثية لا تحتاج إلى تحميل '
+                           'ضخم ولا حاسوب ألعاب ولا حساب، وهي بالضبط وصفة اللعب الفوري التي تتقنها '
+                           'الألعاب المجانية على الإنترنت. وعلى GoPlayNova يمكنك أن تشعر بالسحر '
+                           'نفسه في {game:jewel-quest|Jewel Quest} بمستوياتها المئة في المعبد '
+                           'وتبديل الجواهر وقنابل الألوان، أو ترمّم حديقة مستوى بعد مستوى في '
+                           '{game:garden-gems|Garden Gems}، أو تجرّب لمسة البلاط الثلاثي في '
+                           '{game:tile-trio-treasures|Tile Trio Treasures}. تصفّح قسم '
+                           '{cat:match-3|ألعاب المطابقة الثلاثية} كاملًا، وكل لعبة تبدأ في ثوانٍ '
+                           'على الهاتف أو الجهاز اللوحي أو الحاسوب.'),
+                          ('h2', 'مجانية للعب ومبنية لتدوم: التجارة وراء الحلويات'),
+                          ('p',
+                           'لعبة Candy Crush Saga مجانية التحميل، وجاءت المليارات الخمسة عشر من '
+                           'مشتريات اختيارية: حركات إضافية ومعززات وأرواح وحزم اشترتها أقلية من '
+                           'جمهورها الهائل. ولا ينجح هذا النموذج إلا حين تكون التجربة المجانية '
+                           'سخية حقًا، بمئات المستويات التي يستطيع أي لاعب إنهاءها دون دفع، وحين '
+                           'تمنح الفعاليات الحية واللوحات الموسمية والمستويات الجديدة المستمرة '
+                           'اللاعبين الأوفياء سببًا للعودة كل يوم. وهو الدرس نفسه الذي تتبعه كل '
+                           'لعبة مجانية ناجحة اليوم، من ألعاب الهاتف الضخمة إلى بوابات المتصفح: '
+                           'احترم وقت اللاعب أولًا، وستتبع الإيرادات.'),
+                          ('p',
+                           'والخبر السار للاعبين هو الاختيار. فلم تعد بحاجة إلى حساب في متجر '
+                           'التطبيقات ولا تثبيت بمئة ميغابايت للاستمتاع بجلسة مطابقة ثلاثية رائعة. '
+                           'فألعاب الألغاز المجانية على الإنترنت في المتصفح تقدم السلاسل '
+                           'والمجموعات نفسها دون أي احتكاك، وتجلس إلى جانب {cat:puzzle|ألعاب '
+                           'الألغاز} وألعاب البطاقات والكلمات والأركيد في مكان واحد. وإذا جعلك '
+                           'إنجاز Candy Crush تشتهي لوحة أخرى، فإن {articles|مقالات الألعاب} '
+                           'ومكتبة ألعابنا جاهزتان: اضغط العب، والحلويات تتساقط أصلًا.'),
+                          ('h2', 'أسئلة شائعة عن Candy Crush وألعاب المطابقة الثلاثية'),
+                          ('p',
+                           'كم ربحت Candy Crush Saga؟ تقدّر Sensor Tower أنها تجاوزت 15 مليار '
+                           'دولار من إجمالي إيرادات المشتريات داخل التطبيق على App Store وGoogle '
+                           'Play في 23 نوفمبر 2026، دون الإعلانات والإنفاق خارج المتاجر. وقالت '
+                           'King عام 2023 إن سلسلة Candy Crush كاملة تجاوزت 20 مليار دولار عبر '
+                           'جميع المنصات. وكم لاعبًا ما يزال يلعبها؟ نحو 120 مليون لاعب نشط شهريًا '
+                           'في 2025 و2026، مع نحو 1.94 مليار تحميل منذ الإطلاق. وما التطبيقات التي '
+                           'ربحت أكثر؟ لا يشاركها نادي 15 مليار دولار سوى TikTok وHonor of Kings '
+                           'وYouTube وGoogle One. وأين ألعب ألعاب المطابقة الثلاثية مجانًا على '
+                           'الإنترنت؟ هنا على GoPlayNova، حيث تعمل Jewel Quest وGarden Gems وTile '
+                           'Trio Treasures فورًا في متصفحك مجانًا دون تحميل أو تسجيل.')]},
+          'fr': {'title': 'Candy Crush Saga dépasse 15 milliards de dollars : les jeux match-3 '
+                          'restent les rois du mobile',
+                 'excerpt': 'Sensor Tower estime que Candy Crush Saga a franchi 15 milliards de '
+                            'dollars de revenus d’achats intégrés le 23 novembre 2026, rejoignant '
+                            'un club de cinq applications seulement. Pourquoi les puzzles match-3 '
+                            'dominent encore le mobile, et où y jouer gratuitement en ligne.',
+                 'seo_title': 'Candy Crush 15 milliards : le match-3 règne | Jeux gratuits en '
+                              'ligne',
+                 'seo_desc': 'Candy Crush Saga a dépassé environ 15 milliards de dollars de '
+                             'revenus mobiles en novembre 2026. Les chiffres, le club des cinq '
+                             'applications, et les meilleurs jeux match-3 gratuits en ligne sans '
+                             'téléchargement.',
+                 'body': [('p',
+                           'Si vous aimez les jeux gratuits en ligne, les puzzles match-3 et les '
+                           'jeux mobiles tendance, un seul chiffre de novembre 2026 résume où vit '
+                           'vraiment le jeu vidéo. Selon les estimations du cabinet Sensor Tower, '
+                           'Candy Crush Saga a franchi 15 milliards de dollars de revenus bruts '
+                           'd’achats intégrés sur l’App Store et Google Play le 23 novembre 2026. '
+                           'Quatorze ans après son lancement, un jeu simple où l’on échange des '
+                           'bonbons colorés reste l’une des plus grandes machines à revenus de '
+                           'toute l’histoire des applications, et son succès explique pourquoi les '
+                           'plateaux match-3 demeurent le cœur battant du jeu casual sur '
+                           'téléphone, tablette et navigateur.'),
+                          ('h2', 'Un cap de 15 milliards atteint en quatorze ans'),
+                          ('p',
+                           'Sam Aune, analyste principal chez Sensor Tower, date le cap au 23 '
+                           'novembre 2026, environ 14,1 ans après le lancement mobile de Candy '
+                           'Crush Saga. Ces chiffres sont des estimations tierces des dépenses '
+                           'brutes des joueurs dans les deux grandes boutiques, et non des nombres '
+                           'publiés par King, le développeur ; ils excluent la publicité et tout '
+                           'ce qui est dépensé hors de l’App Store et de Google Play. Même dans ce '
+                           'périmètre réduit, l’échelle est stupéfiante : le jeu a dépassé 10 '
+                           'milliards en septembre 2023, puis ajouté environ cinq milliards en un '
+                           'peu plus de trois ans.'),
+                          ('p',
+                           'Le public derrière cet argent est tout aussi remarquable. Sensor Tower '
+                           'estime environ 1,94 milliard de téléchargements depuis le lancement, '
+                           'en route vers deux milliards vers juillet 2027, et près de 120 '
+                           'millions de joueurs actifs mensuels en 2025 et 2026, ce qui fait de '
+                           'Candy Crush Saga le deuxième jeu de puzzle par audience, derrière '
+                           'Block Blast seulement. Les revenus annuels d’achats intégrés se sont '
+                           'maintenus autour de 1,6 milliard de dollars en 2024 comme en 2025, et '
+                           'à un rythme d’environ 1,5 milliard par an, Sensor Tower projette un '
+                           'cap de 20 milliards de revenus boutiques vers mars 2030. À titre de '
+                           'comparaison, King avait annoncé dès 2023 que la série Candy Crush '
+                           'entière avait déjà dépassé 20 milliards toutes plateformes et sources '
+                           'de revenus confondues.'),
+                          ('h2',
+                           'Le club des cinq applications : un seul puzzle, un seul jeu '
+                           'occidental'),
+                          ('p',
+                           'Ce qui rend le cap historique, c’est la compagnie. Dans les '
+                           'estimations de Sensor Tower, seules cinq applications et jeux ont '
+                           'dépassé 15 milliards de dollars de revenus d’achats intégrés dans '
+                           'l’histoire : TikTok, Honor of Kings, YouTube, Google One, et désormais '
+                           'Candy Crush Saga. C’est le seul jeu occidental de la liste et le seul '
+                           'jeu de puzzle. C’est aussi le plus lent : Google One a mis environ 8,4 '
+                           'ans, Honor of Kings 9,5, TikTok 10,4 et YouTube 13,8, contre environ '
+                           '14,1 ans pour Candy Crush. Lent, régulier et toujours en croissance : '
+                           'c’est exactement l’histoire du match-3.'),
+                          ('p',
+                           'Le moment rend l’exploit encore plus frappant. Novembre 2026 a été, '
+                           'selon les estimations d’AppMagic rapportées par la presse spécialisée, '
+                           'le mois le plus faible pour les revenus des jeux mobiles sur les deux '
+                           'boutiques depuis novembre 2019, avec environ 3,2 milliards de dollars '
+                           'nets, en forte baisse sur un an, en partie parce que davantage de '
+                           'dépenses partent vers des boutiques web directes que les chiffres des '
+                           'stores ne capturent pas. Dans un mois où tout le marché semblait mou, '
+                           'un puzzle de bonbons vieux de quatorze ans a franchi en silence l’une '
+                           'des plus grandes lignes de revenus de l’histoire des applications. La '
+                           'longévité, pas la nouveauté, est le vrai super-pouvoir du genre.'),
+                          ('h2', 'Pourquoi les jeux match-3 ne meurent jamais'),
+                          ('p',
+                           'Le match-3 survit à tous les cycles de tendance parce que son design '
+                           'épouse la vie réelle. Les règles s’apprennent en cinq secondes — '
+                           'échanger deux voisins, aligner trois bonbons ou plus, nettoyer le '
+                           'plateau — et pourtant la profondeur est infinie : cascades, bonbons '
+                           'spéciaux, objectifs chronométrés, coups limités et des milliers de '
+                           'niveaux peaufinés. Une session dure deux minutes ou deux heures, le '
+                           'jeu se joue d’une main dans le bus, et le plaisir pétillant d’un gros '
+                           'combo ne vieillit jamais. C’est pourquoi le genre se réinvente sans '
+                           'cesse sous de nouveaux costumes : royaumes, jardins, fermes, et '
+                           'maintenant les vagues de rangement cosy et de tuiles qui dominent les '
+                           'classements de décembre 2026.'),
+                          ('p',
+                           'C’est aussi un genre fait pour le navigateur. Un plateau match-3 '
+                           'n’exige ni gros téléchargement, ni PC de jeu, ni compte : exactement '
+                           'la formule d’accès instantané que les jeux gratuits en ligne '
+                           'maîtrisent le mieux. Sur GoPlayNova, retrouvez la même magie dans '
+                           '{game:jewel-quest|Jewel Quest} et ses 100 niveaux de temple, restaurez '
+                           'un jardin niveau après niveau dans {game:garden-gems|Garden Gems}, ou '
+                           'essayez la variante tuiles triples de {game:tile-trio-treasures|Tile '
+                           'Trio Treasures}. Parcourez toute la catégorie {cat:match-3|jeux '
+                           'match-3} : chaque titre démarre en quelques secondes sur téléphone, '
+                           'tablette ou ordinateur.'),
+                          ('h2', 'Gratuit et fait pour durer : le modèle derrière les bonbons'),
+                          ('p',
+                           'Candy Crush Saga est gratuit au téléchargement, et les 15 milliards '
+                           'viennent d’achats facultatifs : coups supplémentaires, boosters, vies '
+                           'et packs achetés par une minorité de son immense public. Ce modèle ne '
+                           'fonctionne que si l’expérience gratuite est vraiment généreuse — des '
+                           'centaines de niveaux que chacun peut terminer sans payer — et si les '
+                           'événements en direct, plateaux saisonniers et nouveaux niveaux '
+                           'constants donnent aux fidèles une raison de revenir chaque jour. C’est '
+                           'la leçon que suit désormais tout jeu gratuit qui réussit, des '
+                           'blockbusters mobiles aux portails navigateur : respecter d’abord le '
+                           'temps du joueur, et les revenus suivent.'),
+                          ('p',
+                           'Pour les joueurs, la bonne nouvelle est le choix. Plus besoin d’un '
+                           'compte de boutique d’applications ni d’une installation de cent '
+                           'mégaoctets pour une belle session match-3. Les puzzles gratuits en '
+                           'ligne dans le navigateur offrent les mêmes cascades et combos sans '
+                           'aucune friction, aux côtés des {cat:puzzle|jeux de puzzle}, jeux de '
+                           'cartes, jeux de mots et succès d’arcade au même endroit. Si le cap de '
+                           'Candy Crush vous a donné faim d’un plateau de plus, nos '
+                           '{articles|articles gaming} et notre bibliothèque sont prêts : appuyez '
+                           'sur jouer, les bonbons tombent déjà.'),
+                          ('h2', 'Questions fréquentes sur Candy Crush et les jeux match-3'),
+                          ('p',
+                           'Combien Candy Crush Saga a-t-il rapporté ? Sensor Tower estime qu’il a '
+                           'dépassé 15 milliards de dollars de revenus bruts d’achats intégrés sur '
+                           'l’App Store et Google Play le 23 novembre 2026, hors publicité et '
+                           'dépenses hors boutiques. King a déclaré en 2023 que la série complète '
+                           'avait dépassé 20 milliards toutes plateformes. Combien de joueurs '
+                           'encore ? Environ 120 millions d’actifs mensuels en 2025 et 2026, pour '
+                           '1,94 milliard de téléchargements. Quelles applications ont rapporté '
+                           'davantage ? Seules TikTok, Honor of Kings, YouTube et Google One '
+                           'partagent le club des 15 milliards. Où jouer au match-3 gratuitement '
+                           'en ligne ? Ici sur GoPlayNova : Jewel Quest, Garden Gems et Tile Trio '
+                           'Treasures tournent instantanément dans votre navigateur, gratuitement, '
+                           'sans téléchargement ni inscription.')]},
+          'es': {'title': 'Candy Crush Saga supera los 15.000 millones de dólares: los juegos '
+                          'match-3 siguen siendo los reyes del móvil',
+                 'excerpt': 'Sensor Tower estima que Candy Crush Saga cruzó los 15.000 millones de '
+                            'dólares en ingresos por compras dentro de la app el 23 de noviembre '
+                            'de 2026, uniéndose a un club de solo cinco aplicaciones. Por qué los '
+                            'puzles match-3 aún dominan el móvil y dónde jugarlos gratis en línea.',
+                 'seo_title': 'Candy Crush 15.000 millones: el match-3 manda | Juegos gratis '
+                              'online',
+                 'seo_desc': 'Candy Crush Saga superó unos 15.000 millones de dólares en ingresos '
+                             'móviles en noviembre de 2026. Las cifras, el club de las cinco apps '
+                             'y los mejores juegos match-3 gratis en línea sin descargar.',
+                 'body': [('p',
+                           'Si te gustan los juegos gratis en línea, los puzles match-3 y los '
+                           'juegos móviles de tendencia, una sola cifra de noviembre de 2026 '
+                           'resume dónde vive realmente el videojuego. Según estimaciones de la '
+                           'firma Sensor Tower, Candy Crush Saga cruzó los 15.000 millones de '
+                           'dólares en ingresos brutos por compras dentro de la aplicación en App '
+                           'Store y Google Play el 23 de noviembre de 2026. Catorce años después '
+                           'de su lanzamiento, un juego sencillo de intercambiar caramelos de '
+                           'colores sigue siendo una de las mayores máquinas de ingresos de toda '
+                           'la historia de las aplicaciones, y su éxito explica por qué los '
+                           'tableros match-3 siguen siendo el corazón del juego casual en '
+                           'teléfonos, tabletas y navegadores.'),
+                          ('h2', 'Un hito de 15.000 millones alcanzado en catorce años'),
+                          ('p',
+                           'Sam Aune, analista principal de Sensor Tower, fecha el hito el 23 de '
+                           'noviembre de 2026, unos 14,1 años después del lanzamiento móvil de '
+                           'Candy Crush Saga. Las cifras son estimaciones de terceros del gasto '
+                           'bruto de los jugadores en las dos grandes tiendas, no números '
+                           'publicados por King, su desarrolladora, y excluyen la publicidad y '
+                           'todo gasto fuera de App Store y Google Play. Aun con ese alcance '
+                           'reducido, la escala asombra: el juego superó los 10.000 millones en '
+                           'septiembre de 2023 y añadió unos cinco mil millones más en poco más de '
+                           'tres años.'),
+                          ('p',
+                           'El público detrás de ese dinero es igual de notable. Sensor Tower '
+                           'estima unos 1.940 millones de descargas desde el lanzamiento, camino '
+                           'de los dos mil millones hacia julio de 2027, y cerca de 120 millones '
+                           'de jugadores activos mensuales en 2025 y 2026, lo que convierte a '
+                           'Candy Crush Saga en el segundo juego de puzles por audiencia, solo por '
+                           'detrás de Block Blast. Los ingresos anuales por compras se mantuvieron '
+                           'en torno a 1.600 millones de dólares tanto en 2024 como en 2025, y a '
+                           'un ritmo de unos 1.500 millones al año, Sensor Tower proyecta que '
+                           'alcanzará 20.000 millones en ingresos de tiendas hacia marzo de 2030. '
+                           'Como referencia, King anunció ya en 2023 que la serie Candy Crush '
+                           'completa había superado los 20.000 millones entre todas las '
+                           'plataformas y fuentes de ingresos.'),
+                          ('h2',
+                           'El club de las cinco aplicaciones: un solo puzle, un solo juego '
+                           'occidental'),
+                          ('p',
+                           'Lo que hace histórico el hito es la compañía. En las estimaciones de '
+                           'Sensor Tower, solo cinco aplicaciones y juegos han superado los 15.000 '
+                           'millones de dólares en ingresos por compras en la historia: TikTok, '
+                           'Honor of Kings, YouTube, Google One y ahora Candy Crush Saga. Es el '
+                           'único juego occidental de la lista y el único puzle. También fue el '
+                           'más lento: Google One tardó unos 8,4 años, Honor of Kings 9,5, TikTok '
+                           '10,4 y YouTube 13,8, frente a unos 14,1 años de Candy Crush. Lento, '
+                           'constante y aún creciendo: esa es exactamente la historia del '
+                           'match-3.'),
+                          ('p',
+                           'El momento hace la hazaña aún más llamativa. Noviembre de 2026 fue, '
+                           'según estimaciones de AppMagic recogidas por la prensa del sector, el '
+                           'mes más débil para los ingresos de juegos móviles en las dos tiendas '
+                           'desde noviembre de 2019, con unos 3.200 millones de dólares netos y '
+                           'una fuerte caída interanual, en parte porque más gasto se mueve a '
+                           'tiendas web directas que las cifras de las tiendas no capturan. En un '
+                           'mes en que todo el mercado parecía flojo, un puzle de caramelos de '
+                           'catorce años cruzó en silencio una de las mayores líneas de ingresos '
+                           'de la historia de las aplicaciones. La longevidad, no la novedad, es '
+                           'el verdadero superpoder del género.'),
+                          ('h2', 'Por qué los juegos match-3 nunca mueren'),
+                          ('p',
+                           'El match-3 sobrevive a todos los ciclos de tendencia porque su diseño '
+                           'encaja perfectamente con la vida real. Las reglas se aprenden en cinco '
+                           'segundos —intercambia dos vecinos, combina tres o más, limpia el '
+                           'tablero— y sin embargo la profundidad es infinita: cascadas, caramelos '
+                           'especiales, objetivos con tiempo, movimientos limitados y miles de '
+                           'niveles ajustados a mano. Una sesión dura dos minutos o dos horas, se '
+                           'juega con una mano en el autobús y la satisfacción de un gran combo '
+                           'nunca envejece. Por eso el género se reinventa con trajes nuevos: '
+                           'reinos, jardines, granjas y ahora las olas de orden acogedor y fichas '
+                           'que encabezan las listas de diciembre de 2026.'),
+                          ('p',
+                           'También es un género hecho para el navegador. Un tablero match-3 no '
+                           'necesita una descarga gigante, un PC gaming ni una cuenta: exactamente '
+                           'la fórmula de acceso instantáneo que los juegos gratis en línea '
+                           'dominan. En GoPlayNova sentirás la misma magia en '
+                           '{game:jewel-quest|Jewel Quest}, con 100 niveles de templo, restaura un '
+                           'jardín nivel a nivel en {game:garden-gems|Garden Gems} o prueba el '
+                           'giro de fichas triples de {game:tile-trio-treasures|Tile Trio '
+                           'Treasures}. Explora toda la categoría de {cat:match-3|juegos match-3} '
+                           'y cada título arranca en segundos en teléfono, tableta u ordenador.'),
+                          ('h2',
+                           'Gratis para jugar, construido para durar: el negocio tras los '
+                           'caramelos'),
+                          ('p',
+                           'Candy Crush Saga es gratis de descargar, y los 15.000 millones '
+                           'vinieron de compras opcionales: movimientos extra, potenciadores, '
+                           'vidas y paquetes comprados por una minoría de su enorme público. Ese '
+                           'modelo solo funciona cuando la experiencia gratuita es de verdad '
+                           'generosa —cientos de niveles que cualquiera puede terminar sin pagar— '
+                           'y cuando los eventos en vivo, tableros de temporada y niveles nuevos '
+                           'constantes dan a los fieles un motivo para volver cada día. Es la '
+                           'lección que sigue hoy todo juego gratuito exitoso, de los superventas '
+                           'móviles a los portales de navegador: respeta primero el tiempo del '
+                           'jugador y los ingresos llegan.'),
+                          ('p',
+                           'Para los jugadores, la buena noticia es la elección. Ya no necesitas '
+                           'una cuenta en la tienda de aplicaciones ni una instalación de cien '
+                           'megas para una gran sesión match-3. Los puzles gratis en línea en el '
+                           'navegador ofrecen las mismas cascadas y combos sin fricción, junto a '
+                           '{cat:puzzle|juegos de puzles}, cartas, palabras y éxitos arcade en un '
+                           'solo lugar. Si el hito de Candy Crush te dejó con hambre de un tablero '
+                           'más, nuestros {articles|artículos de gaming} y la biblioteca están '
+                           'listos: pulsa jugar y los caramelos ya están cayendo.'),
+                          ('h2', 'Preguntas frecuentes sobre Candy Crush y los juegos match-3'),
+                          ('p',
+                           '¿Cuánto dinero ha ganado Candy Crush Saga? Sensor Tower estima que '
+                           'superó los 15.000 millones de dólares en ingresos brutos por compras '
+                           'en App Store y Google Play el 23 de noviembre de 2026, sin publicidad '
+                           'ni gasto fuera de tiendas. King dijo en 2023 que la serie completa '
+                           'superó los 20.000 millones en todas las plataformas. ¿Cuánta gente '
+                           'sigue jugando? Unos 120 millones de activos mensuales en 2025 y 2026, '
+                           'con unos 1.940 millones de descargas. ¿Qué aplicaciones han ganado '
+                           'más? Solo TikTok, Honor of Kings, YouTube y Google One comparten el '
+                           'club de los 15.000 millones. ¿Dónde juego match-3 gratis en línea? '
+                           'Aquí en GoPlayNova: Jewel Quest, Garden Gems y Tile Trio Treasures '
+                           'funcionan al instante en tu navegador, gratis, sin descargar ni '
+                           'registrarte.')]},
+          'pt': {'title': 'Candy Crush Saga passa dos 15 mil milhões de dólares: os jogos match-3 '
+                          'continuam reis do telemóvel',
+                 'excerpt': 'A Sensor Tower estima que Candy Crush Saga cruzou 15 mil milhões de '
+                            'dólares em receitas de compras na app a 23 de novembro de 2026, '
+                            'juntando-se a um clube de apenas cinco aplicações. Porque os puzzles '
+                            'match-3 ainda dominam o telemóvel e onde jogá-los grátis online.',
+                 'seo_title': 'Candy Crush 15 mil milhões: o match-3 manda | Jogos grátis online',
+                 'seo_desc': 'Candy Crush Saga passou cerca de 15 mil milhões de dólares em '
+                             'receitas móveis em novembro de 2026. Os números, o clube das cinco '
+                             'apps e os melhores jogos match-3 grátis online sem descarregar.',
+                 'body': [('p',
+                           'Se gosta de jogos grátis online, puzzles match-3 e jogos móveis em '
+                           'tendência, um único número de novembro de 2026 resume onde o gaming '
+                           'realmente vive. Segundo estimativas da Sensor Tower, Candy Crush Saga '
+                           'cruzou 15 mil milhões de dólares em receitas brutas de compras dentro '
+                           'da aplicação na App Store e no Google Play a 23 de novembro de 2026. '
+                           'Catorze anos depois do lançamento, um jogo simples de trocar doces '
+                           'coloridos continua a ser uma das maiores máquinas de receita de toda a '
+                           'história das aplicações, e o seu sucesso explica porque os tabuleiros '
+                           'match-3 continuam o coração do jogo casual em telemóveis, tablets e '
+                           'navegadores.'),
+                          ('h2', 'Um marco de 15 mil milhões alcançado em catorze anos'),
+                          ('p',
+                           'Sam Aune, analista principal da Sensor Tower, data o marco a 23 de '
+                           'novembro de 2026, cerca de 14,1 anos após o lançamento móvel de Candy '
+                           'Crush Saga. Os valores são estimativas de terceiros da despesa bruta '
+                           'dos jogadores nas duas grandes lojas, não números publicados pela '
+                           'King, a produtora, e excluem publicidade e qualquer despesa fora da '
+                           'App Store e do Google Play. Mesmo com esse âmbito reduzido, a escala '
+                           'espanta: o jogo passou dos 10 mil milhões em setembro de 2023 e juntou '
+                           'cerca de cinco mil milhões em pouco mais de três anos.'),
+                          ('p',
+                           'O público por trás desse dinheiro é igualmente notável. A Sensor Tower '
+                           'estima cerca de 1,94 mil milhões de descargas desde o lançamento, a '
+                           'caminho dos dois mil milhões por volta de julho de 2027, e perto de '
+                           '120 milhões de jogadores ativos mensais em 2025 e 2026, tornando Candy '
+                           'Crush Saga o segundo maior jogo de puzzle em audiência, atrás apenas '
+                           'de Block Blast. As receitas anuais de compras mantiveram-se em cerca '
+                           'de 1,6 mil milhões de dólares em 2024 e em 2025, e a um ritmo de cerca '
+                           'de 1,5 mil milhões por ano, a Sensor Tower projeta 20 mil milhões em '
+                           'receitas de lojas por volta de março de 2030. Para referência, a King '
+                           'anunciou já em 2023 que a série Candy Crush completa tinha passado dos '
+                           '20 mil milhões entre todas as plataformas e fontes de receita.'),
+                          ('h2',
+                           'O clube das cinco aplicações: um só puzzle, um só jogo ocidental'),
+                          ('p',
+                           'O que torna o marco histórico é a companhia. Nas estimativas da Sensor '
+                           'Tower, apenas cinco aplicações e jogos passaram dos 15 mil milhões de '
+                           'dólares em receitas de compras na história: TikTok, Honor of Kings, '
+                           'YouTube, Google One e agora Candy Crush Saga. É o único jogo ocidental '
+                           'da lista e o único puzzle. Foi também o mais lento: o Google One levou '
+                           'cerca de 8,4 anos, Honor of Kings 9,5, TikTok 10,4 e YouTube 13,8, '
+                           'contra cerca de 14,1 anos de Candy Crush. Lento, constante e ainda a '
+                           'crescer: é exatamente a história do match-3.'),
+                          ('p',
+                           'O momento torna o feito ainda mais impressionante. Novembro de 2026 '
+                           'foi, segundo estimativas da AppMagic citadas pela imprensa do setor, o '
+                           'mês mais fraco para receitas de jogos móveis nas duas lojas desde '
+                           'novembro de 2019, com cerca de 3,2 mil milhões de dólares líquidos e '
+                           'uma queda forte homóloga, em parte porque mais despesa migra para '
+                           'lojas web diretas que os números das lojas não captam. Num mês em que '
+                           'todo o mercado parecia fraco, um puzzle de doces com catorze anos '
+                           'cruzou em silêncio uma das maiores linhas de receita da história das '
+                           'aplicações. A longevidade, não a novidade, é o verdadeiro superpoder '
+                           'do género.'),
+                          ('h2', 'Porque os jogos match-3 nunca morrem'),
+                          ('p',
+                           'O match-3 sobrevive a todos os ciclos de tendência porque o seu design '
+                           'encaixa perfeitamente na vida real. As regras aprendem-se em cinco '
+                           'segundos — trocar dois vizinhos, combinar três ou mais, limpar o '
+                           'tabuleiro — e no entanto a profundidade é infinita: cascatas, doces '
+                           'especiais, objetivos com tempo, movimentos limitados e milhares de '
+                           'níveis afinados à mão. Uma sessão dura dois minutos ou duas horas, '
+                           'joga-se com uma mão no autocarro e a satisfação de um grande combo '
+                           'nunca envelhece. É por isso que o género se reinventa com roupagens '
+                           'novas: reinos, jardins, quintas e agora as vagas de arrumação '
+                           'acolhedora e peças que lideram as tabelas de dezembro de 2026.'),
+                          ('p',
+                           'É também um género feito para o navegador. Um tabuleiro match-3 não '
+                           'precisa de uma descarga gigante, um PC gaming nem uma conta: '
+                           'exatamente a fórmula de acesso instantâneo que os jogos grátis online '
+                           'dominam. No GoPlayNova sente a mesma magia em {game:jewel-quest|Jewel '
+                           'Quest}, com 100 níveis de templo, restaura um jardim nível a nível em '
+                           '{game:garden-gems|Garden Gems} ou experimenta a variante de peças '
+                           'triplas de {game:tile-trio-treasures|Tile Trio Treasures}. Explore '
+                           'toda a categoria de {cat:match-3|jogos match-3} e cada título arranca '
+                           'em segundos no telemóvel, tablet ou computador.'),
+                          ('h2', 'Grátis para jogar, feito para durar: o negócio atrás dos doces'),
+                          ('p',
+                           'Candy Crush Saga é grátis de descarregar, e os 15 mil milhões vieram '
+                           'de compras opcionais: movimentos extra, potenciadores, vidas e pacotes '
+                           'comprados por uma minoria do seu enorme público. Esse modelo só '
+                           'funciona quando a experiência gratuita é verdadeiramente generosa — '
+                           'centenas de níveis que qualquer pessoa pode terminar sem pagar — e '
+                           'quando eventos ao vivo, tabuleiros de época e níveis novos constantes '
+                           'dão aos fiéis um motivo para voltar todos os dias. É a lição que hoje '
+                           'segue todo o jogo gratuito de sucesso, dos êxitos móveis aos portais '
+                           'de navegador: respeite primeiro o tempo do jogador e a receita vem a '
+                           'seguir.'),
+                          ('p',
+                           'Para os jogadores, a boa notícia é a escolha. Já não precisa de conta '
+                           'na loja de aplicações nem de uma instalação de cem megabytes para uma '
+                           'grande sessão match-3. Os puzzles grátis online no navegador oferecem '
+                           'as mesmas cascatas e combos sem fricção, ao lado de {cat:puzzle|jogos '
+                           'de puzzle}, cartas, palavras e êxitos arcade num só lugar. Se o marco '
+                           'de Candy Crush lhe abriu o apetite para mais um tabuleiro, os nossos '
+                           '{articles|artigos de gaming} e a biblioteca estão prontos: carregue em '
+                           'jogar e os doces já estão a cair.'),
+                          ('h2', 'Perguntas frequentes sobre Candy Crush e jogos match-3'),
+                          ('p',
+                           'Quanto dinheiro ganhou Candy Crush Saga? A Sensor Tower estima que '
+                           'passou dos 15 mil milhões de dólares em receitas brutas de compras na '
+                           'App Store e no Google Play a 23 de novembro de 2026, sem publicidade '
+                           'nem despesa fora das lojas. A King disse em 2023 que a série completa '
+                           'passou dos 20 mil milhões em todas as plataformas. Quantas pessoas '
+                           'ainda jogam? Cerca de 120 milhões de ativos mensais em 2025 e 2026, '
+                           'com cerca de 1,94 mil milhões de descargas. Que aplicações ganharam '
+                           'mais? Apenas TikTok, Honor of Kings, YouTube e Google One partilham o '
+                           'clube dos 15 mil milhões. Onde jogo match-3 grátis online? Aqui no '
+                           'GoPlayNova: Jewel Quest, Garden Gems e Tile Trio Treasures funcionam '
+                           'instantaneamente no seu navegador, grátis, sem descarregar nem '
+                           'registar.')]}}},
+{'slug': 'game-awards-2026-announcements-biggest-reveals-2027',
  'date': '2026-12-12',
  'hero': 'game-awards-2026-reveals-neon-arcade.webp',
  'inline': 'game-awards-2026-announcements-stage-2027.webp',
