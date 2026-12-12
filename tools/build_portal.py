@@ -394,6 +394,9 @@ GAMES = [
     ("nova-tennis-masters", "Nova Tennis Masters", ["sports"], 5, True,
      {"en": ['Tennis', 'Sports', '60 Matches', 'Daily Match'], "ar": ['تنس', 'رياضة', '60 مباراة', 'مباراة يومية'], "fr": ['Tennis', 'Sport', '60 matchs', 'Match quotidien']},
      {"en": 'Drag your racket, hit perfect shots and win 60 tennis matches on 6 courts.', "ar": 'حرّك مضربك وحقّق ضربات مثالية وافز بـ60 مباراة تنس على 6 ملاعب.', "fr": "Glissez votre raquette, frappez des coups parfaits et gagnez 60 matchs sur 6 courts."}),
+    ("durak-duel-royal", "Durak Duel Royal", ["cards"], 5, True,
+     {"en": ['Durak', 'Trump Suit', '60 Duels', 'Vs AI'], "ar": ['دوراك', 'ورقة رابحة', '60 مبارزة', 'ضد الذكاء'], "fr": ['Durak', 'Atout', '60 duels', 'Vs IA']},
+     {"en": 'Attack, defend and empty your hand across 60 royal Durak duels vs AI.', "ar": 'هاجم ودافع وأفرغ يدك عبر 60 مبارزة دوراك ملكية ضد الذكاء الاصطناعي.', "fr": "Attaquez, défendez et videz votre main sur 60 duels Durak royaux vs IA."}),
 ]
 GAME = {g[0]: g for g in GAMES}
 SELECTION = ["jewel-quest", "subway-sprint", "bubble-pop-kingdom", "capybara-tycoon",

@@ -1689,6 +1689,28 @@
      "Raquete"
     ]
    }
+  },
+  "durak-duel-royal": {
+   "desc": {
+    "es": "Ataca, defiende y vacía tu mano en 60 duelos reales de Durak vs IA.",
+    "pt": "Ataque, defenda e esvazie a sua mão em 60 duelos reais de Durak vs IA."
+   },
+   "tags": {
+    "es": [
+     "Durak",
+     "Cartas",
+     "Triunfo",
+     "60 Duelos",
+     "Vs IA"
+    ],
+    "pt": [
+     "Durak",
+     "Cartas",
+     "Trunfo",
+     "60 Duelos",
+     "Vs IA"
+    ]
+   }
   }
  },
  "lang_names": {
