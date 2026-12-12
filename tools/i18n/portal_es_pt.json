@@ -1833,6 +1833,26 @@
      "Desafio diário"
     ]
    }
+  },
+  "impostor-hunt-odd-one-out": {
+   "desc": {
+    "es": "Descubre a los impostores disfrazados entre multitudes: 120 niveles, 6 mundos, caza diaria.",
+    "pt": "Descubra os impostores disfarçados nas multidões: 120 níveis, 6 mundos, caça diária."
+   },
+   "tags": {
+    "es": [
+     "Objetos Ocultos",
+     "El Diferente",
+     "120 niveles",
+     "Caza Diaria"
+    ],
+    "pt": [
+     "Objetos Escondidos",
+     "O Diferente",
+     "120 níveis",
+     "Caça Diária"
+    ]
+   }
   }
  },
  "lang_names": {
