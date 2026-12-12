@@ -7,12 +7,15 @@
 <meta name="theme-color" content="#c2410c">
 <title>Marrakech Star Runner — Preview</title>
 <style>
-*{margin:0;padding:0;box-sizing:border-box;-webkit-tap-highlight-color:transparent}
-html,body{height:100%;background:#431407;overflow:hidden;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:#fff}
-#wrap{height:100dvh;display:flex;align-items:center;justify-content:center;background:radial-gradient(120% 90% at 50% 0%,#7c2d12 0%,#431407 75%)}
-#stage{position:relative;width:min(100vw,calc(100dvh*9/16));height:min(100dvh,calc(100vw*16/9));overflow:hidden;background:#38bdf8;touch-action:none;user-select:none;-webkit-user-select:none}
+*{margin:0;padding:0;box-sizing:border-box;-webkit-tap-highlight-color:transparent;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none;-webkit-user-drag:none}
+html,body{position:fixed;inset:0;width:100dvw;height:100dvh;max-width:100dvw;max-height:100dvh;background:#431407;overflow:hidden;overscroll-behavior:none;touch-action:none;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:#fff}
+#wrap{position:fixed;inset:0;width:100dvw;height:100dvh;overflow:hidden;overscroll-behavior:none;touch-action:none;display:flex;align-items:center;justify-content:center;background:radial-gradient(120% 90% at 50% 0%,#7c2d12 0%,#431407 75%)}
+#stage{position:relative;width:100dvw;height:100dvh;overflow:hidden;overscroll-behavior:none;background:#38bdf8;touch-action:none;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}
+html:fullscreen,html:fullscreen body,html:fullscreen #wrap,html:fullscreen #stage{width:100dvw;height:100dvh;overflow:hidden;overscroll-behavior:none}
+img{pointer-events:none;-webkit-user-drag:none}
+.panel{touch-action:pan-y;overscroll-behavior:contain}
 canvas{display:block;width:100%;height:100%}
-#hud{position:absolute;top:calc(env(safe-area-inset-top,0px) + 8px);left:8px;right:8px;display:flex;gap:6px;align-items:flex-start;pointer-events:none;z-index:5}
+#hud{position:absolute;top:calc(env(safe-area-inset-top,0px) + 8px);left:calc(env(safe-area-inset-left,0px) + 8px);right:calc(env(safe-area-inset-right,0px) + 8px);display:flex;gap:6px;align-items:flex-start;pointer-events:none;z-index:5}
 .cap{background:rgba(67,20,7,.66);backdrop-filter:blur(6px);border:1.5px solid rgba(255,214,165,.55);border-radius:999px;padding:5px 12px;font-weight:800;font-size:15px;white-space:nowrap;box-shadow:0 4px 14px rgba(0,0,0,.3);min-height:38px;display:flex;align-items:center;gap:5px}
 .cap small{font-size:8.5px;font-weight:800;letter-spacing:.12em;opacity:.85;text-transform:uppercase}
 #starCap{color:#fde68a}#starCap img{width:19px;height:19px}
@@ -84,7 +87,7 @@ canvas{display:block;width:100%;height:100%}
     <div class="statGrid">
       <div class="cap"><img id="bankIco" style="width:19px;height:19px" alt=""> <span id="bankStars">0</span></div>
       <div class="cap"><small id="bestLbl">Best</small><span id="bestScore">0</span></div>
-      <div class="cap"><small id="misLbl">Mission</small><span id="misNum">1/40</span></div>
+      <div class="cap"><small id="misLbl">Mission</small><span id="misNum">1/60</span></div>
     </div>
     <button class="bigBtn" id="playBtn" disabled>…</button>
     <div class="rowBtns">
@@ -141,15 +144,21 @@ function mulberry32(a){return function(){a|=0;a=a+0x6D2B79F5|0;var t=Math.imul(a
 function hashStr(s){var h=2166136261;for(var i=0;i<s.length;i++){h^=s.charCodeAt(i);h=Math.imul(h,16777619)}return h>>>0}
 // Obstacle kinds: jump (barrier/crates), slide (awning), block (cart/caleche/stall: must change lane)
 function genRow(rng,diff){
+  diff=Math.max(0,Math.min(1,diff||0));
   var r=rng(),lanes=[0,1,2],i,j,t;
   for(i=2;i>0;i--){j=(rng()*(i+1))|0;t=lanes[i];lanes[i]=lanes[j];lanes[j]=t}
   var jumpTy=function(){return rng()<0.5?'barrier':'crates'};
-  if(r<0.26)return[{lane:lanes[0],type:rng()<0.6?jumpTy():'awning'}];
-  if(r<0.44){var ty=rng()<0.55?jumpTy():'awning';return[{lane:lanes[0],type:ty},{lane:lanes[1],type:ty}]}
-  if(r<0.56){var ty2=rng()<0.55?jumpTy():'awning';return lanes.map(function(l){return{lane:l,type:ty2}})}
-  if(r<0.74)return[{lane:lanes[0],type:rng()<0.5?'cart':'caleche'}];
-  if(r<0.86)return[{lane:lanes[0],type:'stall'},{lane:lanes[1],type:jumpTy()}];
-  if(diff>0.3&&r<0.95)return[{lane:lanes[0],type:'cart'},{lane:lanes[1],type:'awning'}];
+  var pSingle=0.30-0.16*diff;              // fewer lone obstacles as difficulty rises
+  var pDouble=pSingle+0.20+0.08*diff;      // more two-lane rows
+  var pTriple=pDouble+0.10+0.06*diff;      // more full-width jump/slide rows
+  var pBlock=pTriple+0.17;                 // cart / caleche lane blockers
+  var pStall=pBlock+0.11;
+  if(r<pSingle)return[{lane:lanes[0],type:rng()<0.6?jumpTy():'awning'}];
+  if(r<pDouble){var ty=rng()<0.55?jumpTy():'awning';return[{lane:lanes[0],type:ty},{lane:lanes[1],type:ty}]}
+  if(r<pTriple){var ty2=rng()<0.55?jumpTy():'awning';return lanes.map(function(l){return{lane:l,type:ty2}})}
+  if(r<pBlock)return[{lane:lanes[0],type:rng()<0.5?'cart':'caleche'}];
+  if(r<pStall)return[{lane:lanes[0],type:'stall'},{lane:lanes[1],type:jumpTy()}];
+  if(r<0.96)return[{lane:lanes[0],type:'cart'},{lane:lanes[1],type:'awning'}];
   return[{lane:lanes[0],type:'cart'},{lane:lanes[1],type:'caleche'}];
 }
 function kindOf(type){return type==='awning'?'slide':(type==='barrier'||type==='crates')?'jump':'block'}
@@ -159,13 +168,17 @@ function rowSurvivable(row){
   var ks=row.map(function(o){return kindOf(o.type)});
   return ks.every(function(k){return k===ks[0]&&k!=='block'});
 }
-// 40 missions, formula-driven; metric cycles, targets scale with index
-function missionDef(i){ // i: 0..39
+// 60 missions (+50% challenge), formula-driven; metric cycles, targets
+// scale with index. First 40 keep the original curve; 41-60 continue it
+// at a gentler slope so every target stays reachable in one strong run.
+var TOTAL_MISSIONS=60;
+function missionDef(i){ // i: 0..59
   var kinds=['dist','stars','score','jumps','dist','slides','stars','power'];
   var k=kinds[i%kinds.length],tier=Math.floor(i/kinds.length);
+  var tierEff=tier<=4?tier:4+(tier-4)*0.6;
   var base={dist:600,stars:35,score:2500,jumps:14,slides:10,power:3}[k];
   var step={dist:450,stars:25,score:1800,jumps:8,slides:6,power:2}[k];
-  return{idx:i,kind:k,target:base+step*tier+((i%3)*Math.round(step*0.3))};
+  return{idx:i,kind:k,target:Math.round(base+step*tierEff+((i%3)*step*0.3))};
 }
 function dailySeed(dateStr){return hashStr('marrakech-daily-'+dateStr)}
 /*CORE-END*/
@@ -177,11 +190,11 @@ var $=function(id){return document.getElementById(id)};
 
 /* ---------- i18n (EN default, AR Fusha, FR, ES, PT) ---------- */
 var I18N={
-en:{sub:'Dash through the medina, dodge carts and calèches, and collect the golden stars of Marrakech!',play:'▶ Play',loading:'Loading runner…',daily:'🌅 Daily run',missions:'🎯 Missions',gift:'🎁 Daily gift',how:'❓ How to play',best:'Best',mission:'Mission',score:'Score',pause:'Paused',resume:'▶ Resume',restart:'↻ Restart',quit:'Menu',over:'Ouch! Run over',again:'▶ Run again',menu:'Menu',win:'⭐ Mission complete!',next:'▶ Keep running',close:'Close',howT:'How to play',howX:'Swipe left / right to change lane, swipe up to jump over barriers and crates, swipe down to slide under awnings. Dodge vendor carts, market stalls and horse calèches — they block the whole lane! Collect golden stars, grab magnets, shields and magic shoes, cross the bridges and finish 40 missions through the medina alleys.',misT:'40 Missions',hintL:'⬅ Swipe to move',hintJ:'⬆ Swipe up to jump!',hintS:'⬇ Swipe down to slide!',giftGot:'🎁 +{n} stars! Streak: {s} day(s)',giftWait:'🎁 Come back tomorrow',dailyGoal:'Daily goal: run {n} m',dailyWin:'🌅 Daily challenge complete!',final:'Score {s} · ⭐ {st} · {d} m',chest:'🎁 Star chest +{n}!',mDist:'Run {n} m in one run',mStars:'Collect {n} stars in one run',mScore:'Score {n} in one run',mJumps:'Jump {n} times in one run',mSlides:'Slide {n} times in one run',mPower:'Grab {n} power-ups in one run',done:'Done ✓',current:'▶ Now',locked:'🔒'},
-ar:{sub:'اركض في أزقة المدينة القديمة، وتفادَ العربات والكوتشيات، واجمع نجوم مراكش الذهبية!',play:'▶ العب',loading:'جارٍ تحميل العدّاء…',daily:'🌅 تحدّي اليوم',missions:'🎯 المهام',gift:'🎁 هدية اليوم',how:'❓ كيف تلعب',best:'الأفضل',mission:'المهمة',score:'النقاط',pause:'إيقاف مؤقت',resume:'▶ أكمل',restart:'↻ إعادة',quit:'القائمة',over:'انتهت الجولة!',again:'▶ العب مجددًا',menu:'القائمة',win:'⭐ أُنجزت المهمة!',next:'▶ واصل الركض',close:'إغلاق',howT:'كيف تلعب',howX:'اسحب يمينًا ويسارًا لتغيير المسار، واسحب إلى الأعلى للقفز فوق الحواجز والصناديق، واسحب إلى الأسفل للانزلاق تحت المظلات. تفادَ عربات الباعة وأكشاك السوق والكوتشيات التي تجرّها الخيول، فهي تسدّ المسار كاملًا! اجمع النجوم الذهبية والمغناطيس والدروع والأحذية السحرية، واعبر الجسور وأنجز ٤٠ مهمة في أزقة المدينة القديمة.',misT:'٤٠ مهمة',hintL:'⬅ اسحب للتحرك',hintJ:'⬆ اسحب إلى الأعلى للقفز!',hintS:'⬇ اسحب إلى الأسفل للانزلاق!',giftGot:'🎁 ‎+{n} نجمة! سلسلة: {s} يوم',giftWait:'🎁 عد غدًا',dailyGoal:'هدف اليوم: اركض {n} متر',dailyWin:'🌅 أُنجز تحدّي اليوم!',final:'النقاط {s} · ⭐ {st} · {d} متر',chest:'🎁 صندوق النجوم ‎+{n}!',mDist:'اركض {n} متر في جولة واحدة',mStars:'اجمع {n} نجمة في جولة واحدة',mScore:'حقّق {n} نقطة في جولة واحدة',mJumps:'اقفز {n} مرة في جولة واحدة',mSlides:'انزلق {n} مرة في جولة واحدة',mPower:'خذ {n} قوى خارقة في جولة واحدة',done:'تم ✓',current:'▶ الآن',locked:'🔒'},
-fr:{sub:'Cours dans la médina, évite les charrettes et les calèches, et ramasse les étoiles dorées de Marrakech !',play:'▶ Jouer',loading:'Chargement du coureur…',daily:'🌅 Course du jour',missions:'🎯 Missions',gift:'🎁 Cadeau du jour',how:'❓ Comment jouer',best:'Record',mission:'Mission',score:'Score',pause:'Pause',resume:'▶ Reprendre',restart:'↻ Recommencer',quit:'Menu',over:'Aïe ! Course terminée',again:'▶ Rejouer',menu:'Menu',win:'⭐ Mission réussie !',next:'▶ Continuer',close:'Fermer',howT:'Comment jouer',howX:'Glisse à gauche / droite pour changer de voie, vers le haut pour sauter par-dessus les barrières et les caisses, vers le bas pour glisser sous les auvents. Évite les charrettes, les étals et les calèches : ils bloquent toute la voie ! Ramasse les étoiles dorées, les aimants, les boucliers et les chaussures magiques, traverse les ponts et termine 40 missions dans les ruelles de la médina.',misT:'40 missions',hintL:'⬅ Glisse pour bouger',hintJ:'⬆ Glisse vers le haut pour sauter !',hintS:'⬇ Glisse vers le bas pour glisser !',giftGot:'🎁 +{n} étoiles ! Série : {s} jour(s)',giftWait:'🎁 Reviens demain',dailyGoal:'Objectif du jour : courir {n} m',dailyWin:'🌅 Défi du jour réussi !',final:'Score {s} · ⭐ {st} · {d} m',chest:'🎁 Coffre d’étoiles +{n} !',mDist:'Courir {n} m en une course',mStars:'Ramasser {n} étoiles en une course',mScore:'Marquer {n} points en une course',mJumps:'Sauter {n} fois en une course',mSlides:'Glisser {n} fois en une course',mPower:'Prendre {n} bonus en une course',done:'Fait ✓',current:'▶ En cours',locked:'🔒'},
-es:{sub:'¡Corre por la medina, esquiva carros y calesas y recoge las estrellas doradas de Marrakech!',play:'▶ Jugar',loading:'Cargando corredor…',daily:'🌅 Carrera diaria',missions:'🎯 Misiones',gift:'🎁 Regalo diario',how:'❓ Cómo jugar',best:'Récord',mission:'Misión',score:'Puntos',pause:'Pausa',resume:'▶ Seguir',restart:'↻ Reiniciar',quit:'Menú',over:'¡Ay! Fin de la carrera',again:'▶ Otra vez',menu:'Menú',win:'⭐ ¡Misión cumplida!',next:'▶ Seguir corriendo',close:'Cerrar',howT:'Cómo jugar',howX:'Desliza a izquierda / derecha para cambiar de carril, hacia arriba para saltar barreras y cajas, hacia abajo para deslizarte bajo los toldos. Esquiva carros de vendedores, puestos y calesas: ¡bloquean todo el carril! Recoge estrellas doradas, imanes, escudos y zapatos mágicos, cruza los puentes y completa 40 misiones por los callejones de la medina.',misT:'40 misiones',hintL:'⬅ Desliza para moverte',hintJ:'⬆ ¡Desliza hacia arriba para saltar!',hintS:'⬇ ¡Desliza hacia abajo para deslizarte!',giftGot:'🎁 +{n} estrellas. Racha: {s} día(s)',giftWait:'🎁 Vuelve mañana',dailyGoal:'Meta de hoy: correr {n} m',dailyWin:'🌅 ¡Reto diario cumplido!',final:'Puntos {s} · ⭐ {st} · {d} m',chest:'🎁 Cofre de estrellas +{n}',mDist:'Corre {n} m en una carrera',mStars:'Recoge {n} estrellas en una carrera',mScore:'Consigue {n} puntos en una carrera',mJumps:'Salta {n} veces en una carrera',mSlides:'Deslízate {n} veces en una carrera',mPower:'Coge {n} potenciadores en una carrera',done:'Hecho ✓',current:'▶ Ahora',locked:'🔒'},
-pt:{sub:'Corre pela medina, desvia de carrinhos e calèches e apanha as estrelas douradas de Marraquexe!',play:'▶ Jogar',loading:'A carregar corredor…',daily:'🌅 Corrida diária',missions:'🎯 Missões',gift:'🎁 Presente diário',how:'❓ Como jogar',best:'Recorde',mission:'Missão',score:'Pontos',pause:'Pausa',resume:'▶ Continuar',restart:'↻ Reiniciar',quit:'Menu',over:'Ai! Fim da corrida',again:'▶ Jogar outra vez',menu:'Menu',win:'⭐ Missão cumprida!',next:'▶ Continuar a correr',close:'Fechar',howT:'Como jogar',howX:'Desliza para a esquerda / direita para mudar de faixa, para cima para saltar barreiras e caixas, para baixo para deslizar sob os toldos. Desvia de carrinhos de vendedores, bancas e calèches: bloqueiam a faixa inteira! Apanha estrelas douradas, ímanes, escudos e sapatos mágicos, atravessa as pontes e completa 40 missões pelas ruelas da medina.',misT:'40 missões',hintL:'⬅ Desliza para te moveres',hintJ:'⬆ Desliza para cima para saltar!',hintS:'⬇ Desliza para baixo para deslizar!',giftGot:'🎁 +{n} estrelas. Sequência: {s} dia(s)',giftWait:'🎁 Volta amanhã',dailyGoal:'Meta de hoje: correr {n} m',dailyWin:'🌅 Desafio diário cumprido!',final:'Pontos {s} · ⭐ {st} · {d} m',chest:'🎁 Baú de estrelas +{n}',mDist:'Corre {n} m numa corrida',mStars:'Apanha {n} estrelas numa corrida',mScore:'Faz {n} pontos numa corrida',mJumps:'Salta {n} vezes numa corrida',mSlides:'Desliza {n} vezes numa corrida',mPower:'Apanha {n} bónus numa corrida',done:'Feito ✓',current:'▶ Agora',locked:'🔒'}};
+en:{sub:'Dash through the medina, dodge carts and calèches, and collect the golden stars of Marrakech!',play:'▶ Play',loading:'Loading runner…',daily:'🌅 Daily run',missions:'🎯 Missions',gift:'🎁 Daily gift',how:'❓ How to play',best:'Best',mission:'Mission',score:'Score',pause:'Paused',resume:'▶ Resume',restart:'↻ Restart',quit:'Menu',over:'Ouch! Run over',again:'▶ Run again',menu:'Menu',win:'⭐ Mission complete!',next:'▶ Keep running',close:'Close',howT:'How to play',howX:'Swipe left / right to change lane, swipe up to jump over barriers and crates, swipe down to slide under awnings. Dodge vendor carts, market stalls and horse calèches — they block the whole lane! Collect golden stars, grab magnets, shields and magic shoes, cross the bridges and finish 60 missions through the medina alleys.',misT:'60 Missions',hintL:'⬅ Swipe to move',hintJ:'⬆ Swipe up to jump!',hintS:'⬇ Swipe down to slide!',giftGot:'🎁 +{n} stars! Streak: {s} day(s)',giftWait:'🎁 Come back tomorrow',dailyGoal:'Daily goal: run {n} m',dailyWin:'🌅 Daily challenge complete!',final:'Score {s} · ⭐ {st} · {d} m',chest:'🎁 Star chest +{n}!',mDist:'Run {n} m in one run',mStars:'Collect {n} stars in one run',mScore:'Score {n} in one run',mJumps:'Jump {n} times in one run',mSlides:'Slide {n} times in one run',mPower:'Grab {n} power-ups in one run',done:'Done ✓',current:'▶ Now',locked:'🔒'},
+ar:{sub:'اركض في أزقة المدينة القديمة، وتفادَ العربات والكوتشيات، واجمع نجوم مراكش الذهبية!',play:'▶ العب',loading:'جارٍ تحميل العدّاء…',daily:'🌅 تحدّي اليوم',missions:'🎯 المهام',gift:'🎁 هدية اليوم',how:'❓ كيف تلعب',best:'الأفضل',mission:'المهمة',score:'النقاط',pause:'إيقاف مؤقت',resume:'▶ أكمل',restart:'↻ إعادة',quit:'القائمة',over:'انتهت الجولة!',again:'▶ العب مجددًا',menu:'القائمة',win:'⭐ أُنجزت المهمة!',next:'▶ واصل الركض',close:'إغلاق',howT:'كيف تلعب',howX:'اسحب يمينًا ويسارًا لتغيير المسار، واسحب إلى الأعلى للقفز فوق الحواجز والصناديق، واسحب إلى الأسفل للانزلاق تحت المظلات. تفادَ عربات الباعة وأكشاك السوق والكوتشيات التي تجرّها الخيول، فهي تسدّ المسار كاملًا! اجمع النجوم الذهبية والمغناطيس والدروع والأحذية السحرية، واعبر الجسور وأنجز ٦٠ مهمة في أزقة المدينة القديمة.',misT:'٦٠ مهمة',hintL:'⬅ اسحب للتحرك',hintJ:'⬆ اسحب إلى الأعلى للقفز!',hintS:'⬇ اسحب إلى الأسفل للانزلاق!',giftGot:'🎁 ‎+{n} نجمة! سلسلة: {s} يوم',giftWait:'🎁 عد غدًا',dailyGoal:'هدف اليوم: اركض {n} متر',dailyWin:'🌅 أُنجز تحدّي اليوم!',final:'النقاط {s} · ⭐ {st} · {d} متر',chest:'🎁 صندوق النجوم ‎+{n}!',mDist:'اركض {n} متر في جولة واحدة',mStars:'اجمع {n} نجمة في جولة واحدة',mScore:'حقّق {n} نقطة في جولة واحدة',mJumps:'اقفز {n} مرة في جولة واحدة',mSlides:'انزلق {n} مرة في جولة واحدة',mPower:'خذ {n} قوى خارقة في جولة واحدة',done:'تم ✓',current:'▶ الآن',locked:'🔒'},
+fr:{sub:'Cours dans la médina, évite les charrettes et les calèches, et ramasse les étoiles dorées de Marrakech !',play:'▶ Jouer',loading:'Chargement du coureur…',daily:'🌅 Course du jour',missions:'🎯 Missions',gift:'🎁 Cadeau du jour',how:'❓ Comment jouer',best:'Record',mission:'Mission',score:'Score',pause:'Pause',resume:'▶ Reprendre',restart:'↻ Recommencer',quit:'Menu',over:'Aïe ! Course terminée',again:'▶ Rejouer',menu:'Menu',win:'⭐ Mission réussie !',next:'▶ Continuer',close:'Fermer',howT:'Comment jouer',howX:'Glisse à gauche / droite pour changer de voie, vers le haut pour sauter par-dessus les barrières et les caisses, vers le bas pour glisser sous les auvents. Évite les charrettes, les étals et les calèches : ils bloquent toute la voie ! Ramasse les étoiles dorées, les aimants, les boucliers et les chaussures magiques, traverse les ponts et termine 60 missions dans les ruelles de la médina.',misT:'60 missions',hintL:'⬅ Glisse pour bouger',hintJ:'⬆ Glisse vers le haut pour sauter !',hintS:'⬇ Glisse vers le bas pour glisser !',giftGot:'🎁 +{n} étoiles ! Série : {s} jour(s)',giftWait:'🎁 Reviens demain',dailyGoal:'Objectif du jour : courir {n} m',dailyWin:'🌅 Défi du jour réussi !',final:'Score {s} · ⭐ {st} · {d} m',chest:'🎁 Coffre d’étoiles +{n} !',mDist:'Courir {n} m en une course',mStars:'Ramasser {n} étoiles en une course',mScore:'Marquer {n} points en une course',mJumps:'Sauter {n} fois en une course',mSlides:'Glisser {n} fois en une course',mPower:'Prendre {n} bonus en une course',done:'Fait ✓',current:'▶ En cours',locked:'🔒'},
+es:{sub:'¡Corre por la medina, esquiva carros y calesas y recoge las estrellas doradas de Marrakech!',play:'▶ Jugar',loading:'Cargando corredor…',daily:'🌅 Carrera diaria',missions:'🎯 Misiones',gift:'🎁 Regalo diario',how:'❓ Cómo jugar',best:'Récord',mission:'Misión',score:'Puntos',pause:'Pausa',resume:'▶ Seguir',restart:'↻ Reiniciar',quit:'Menú',over:'¡Ay! Fin de la carrera',again:'▶ Otra vez',menu:'Menú',win:'⭐ ¡Misión cumplida!',next:'▶ Seguir corriendo',close:'Cerrar',howT:'Cómo jugar',howX:'Desliza a izquierda / derecha para cambiar de carril, hacia arriba para saltar barreras y cajas, hacia abajo para deslizarte bajo los toldos. Esquiva carros de vendedores, puestos y calesas: ¡bloquean todo el carril! Recoge estrellas doradas, imanes, escudos y zapatos mágicos, cruza los puentes y completa 60 misiones por los callejones de la medina.',misT:'60 misiones',hintL:'⬅ Desliza para moverte',hintJ:'⬆ ¡Desliza hacia arriba para saltar!',hintS:'⬇ ¡Desliza hacia abajo para deslizarte!',giftGot:'🎁 +{n} estrellas. Racha: {s} día(s)',giftWait:'🎁 Vuelve mañana',dailyGoal:'Meta de hoy: correr {n} m',dailyWin:'🌅 ¡Reto diario cumplido!',final:'Puntos {s} · ⭐ {st} · {d} m',chest:'🎁 Cofre de estrellas +{n}',mDist:'Corre {n} m en una carrera',mStars:'Recoge {n} estrellas en una carrera',mScore:'Consigue {n} puntos en una carrera',mJumps:'Salta {n} veces en una carrera',mSlides:'Deslízate {n} veces en una carrera',mPower:'Coge {n} potenciadores en una carrera',done:'Hecho ✓',current:'▶ Ahora',locked:'🔒'},
+pt:{sub:'Corre pela medina, desvia de carrinhos e calèches e apanha as estrelas douradas de Marraquexe!',play:'▶ Jogar',loading:'A carregar corredor…',daily:'🌅 Corrida diária',missions:'🎯 Missões',gift:'🎁 Presente diário',how:'❓ Como jogar',best:'Recorde',mission:'Missão',score:'Pontos',pause:'Pausa',resume:'▶ Continuar',restart:'↻ Reiniciar',quit:'Menu',over:'Ai! Fim da corrida',again:'▶ Jogar outra vez',menu:'Menu',win:'⭐ Missão cumprida!',next:'▶ Continuar a correr',close:'Fechar',howT:'Como jogar',howX:'Desliza para a esquerda / direita para mudar de faixa, para cima para saltar barreiras e caixas, para baixo para deslizar sob os toldos. Desvia de carrinhos de vendedores, bancas e calèches: bloqueiam a faixa inteira! Apanha estrelas douradas, ímanes, escudos e sapatos mágicos, atravessa as pontes e completa 60 missões pelas ruelas da medina.',misT:'60 missões',hintL:'⬅ Desliza para te moveres',hintJ:'⬆ Desliza para cima para saltar!',hintS:'⬇ Desliza para baixo para deslizar!',giftGot:'🎁 +{n} estrelas. Sequência: {s} dia(s)',giftWait:'🎁 Volta amanhã',dailyGoal:'Meta de hoje: correr {n} m',dailyWin:'🌅 Desafio diário cumprido!',final:'Pontos {s} · ⭐ {st} · {d} m',chest:'🎁 Baú de estrelas +{n}',mDist:'Corre {n} m numa corrida',mStars:'Apanha {n} estrelas numa corrida',mScore:'Faz {n} pontos numa corrida',mJumps:'Salta {n} vezes numa corrida',mSlides:'Desliza {n} vezes numa corrida',mPower:'Apanha {n} bónus numa corrida',done:'Feito ✓',current:'▶ Agora',locked:'🔒'}};
 var LANGS=[['en','English'],['ar','العربية'],['fr','Français'],['es','Español'],['pt','Português']];
 var lang=(location.search.match(/lang=(en|ar|fr|es|pt)/)||[])[1]||localStorage.getItem('msr-lang')||'en';
 function T(k,vars){var s=(I18N[lang]&&I18N[lang][k])||I18N.en[k]||k;if(vars)for(var v in vars)s=s.replace('{'+v+'}',vars[v]);return s}
@@ -637,8 +650,12 @@ stage.addEventListener('pointerup',function(e){
 });
 
 /* ---------- spawning (fair rows, stars on arcs/lines, power-ups) ---------- */
+function missionFactor(){return Math.min(Math.max(save.mission,0),TOTAL_MISSIONS-1)/(TOTAL_MISSIONS-1)}
+function difficulty(){return Math.min(1,Math.max(0,(S.dist-(QA.at||0))/3200)*0.62+missionFactor()*0.48)}
+function startSpeed(){return 12.5+missionFactor()*3.2}
+function maxSpeed(){return 29+missionFactor()*3}
 function spawnRow(d){
-  var diff=Math.min(1,S.dist/2600);
+  var diff=difficulty();
   var row=genRow(rng,diff),used={};
   row.forEach(function(o){
     used[o.lane]=o.type;
@@ -671,7 +688,7 @@ function clearEntities(){
 }
 function resetRun(type){
   clearEntities();
-  S.runType=type;S.lane=1;S.x=0;S.xVel=0;S.y=0;S.vy=0;S.sliding=0;S.speed=12.5;
+  S.runType=type;S.lane=1;S.x=0;S.xVel=0;S.y=0;S.vy=0;S.sliding=0;S.speed=startSpeed();
   S.dist=QA.at||0;S.stars=0;S.score=0;S.nextRow=S.dist+42;S.crashT=0;S.shake=0;
   S.jumps=0;S.slides=0;S.powers=0;S.combo=0;S.invuln=0;
   S.magnetT=0;S.shield=false;S.shoeT=0;S.missionDone=false;S.winShown=false;
@@ -692,7 +709,7 @@ function refreshMenu(){
   $('menuSub').textContent=T('sub');
   $('bankStars').textContent=save.bank;
   $('bestScore').textContent=save.best;
-  $('misNum').textContent=Math.min(save.mission+1,40)+'/40';
+  $('misNum').textContent=Math.min(save.mission+1,TOTAL_MISSIONS)+'/'+TOTAL_MISSIONS;
   $('bestLbl').textContent=T('best');$('misLbl').textContent=T('mission');
   $('scoreLbl').textContent=T('score');
   $('dailyBtn').textContent=T('daily');
@@ -719,7 +736,7 @@ function refreshMenu(){
     lr.appendChild(b);
   });
 }
-function currentMission(){return save.mission<40?missionDef(save.mission):null}
+function currentMission(){return save.mission<TOTAL_MISSIONS?missionDef(save.mission):null}
 function missionProgress(m){
   if(!m)return 0;
   return {dist:Math.floor(S.dist-(QA.at||0)),stars:S.stars,score:Math.floor(S.score),
@@ -731,7 +748,7 @@ function updateMissionBar(){
   bar.classList.remove('hidden');
   if(S.runType==='daily'){bar.textContent='🌅 '+Math.min(Math.floor(S.dist),S.dailyTarget)+' / '+S.dailyTarget+' m';return}
   var m=currentMission();
-  bar.textContent=m?('🎯 '+missionText(m)+' · '+Math.min(missionProgress(m),m.target)+'/'+m.target):'🎯 40/40 ✓';
+  bar.textContent=m?('🎯 '+missionText(m)+' · '+Math.min(missionProgress(m),m.target)+'/'+m.target):'🎯 '+TOTAL_MISSIONS+'/'+TOTAL_MISSIONS+' ✓';
 }
 function updateHUD(){
   $('score').textContent=Math.floor(S.score);
@@ -768,7 +785,7 @@ function celebrate(n){
 function startRun(type){
   if(!modelReady)return;
   resetRun(type);S.mode='run';hintStage=0;hideHint();
-  hideAllOverlays();setHud(true);sfx.click();startMusic();
+  hideAllOverlays();setHud(true);sfx.click();startMusic();armPhoneBack();lockScroll();
   var el=document.documentElement;
   if(!QA.mode&&el.requestFullscreen&&!document.fullscreenElement)el.requestFullscreen().catch(function(){});
 }
@@ -823,9 +840,44 @@ function checkMission(){
     persist();celebrate(30);sfx.win();
     $('winTitle').textContent=T('win')+(chest?' '+T('chest',{n:chest}):'');
     var nm=currentMission();
-    $('winText').textContent=nm?('🎯 '+missionText(nm)):'🎯 40/40 ✓';
+    $('winText').textContent=nm?('🎯 '+missionText(nm)):'🎯 '+TOTAL_MISSIONS+'/'+TOTAL_MISSIONS+' ✓';
     S.mode='winpause';stopMusic();show('winOv',true);refreshMenu();
   }
+}
+
+
+/* ---------- strict fullscreen lock + long-press guard ---------- */
+var historyArmed=false,ignorePop=false;
+function lockScroll(){if(window.scrollX||window.scrollY)window.scrollTo(0,0)}
+['contextmenu','selectstart','dragstart'].forEach(function(ev){
+  document.addEventListener(ev,function(e){e.preventDefault()},{passive:false});
+});
+document.addEventListener('touchmove',function(e){
+  if(e.target&&e.target.closest&&e.target.closest('.panel'))return; // missions list may scroll internally
+  e.preventDefault();
+},{passive:false});
+document.addEventListener('wheel',function(e){
+  if(e.target&&e.target.closest&&e.target.closest('.panel'))return;
+  e.preventDefault();
+},{passive:false});
+window.addEventListener('scroll',lockScroll,{passive:true});
+document.addEventListener('fullscreenchange',function(){lockScroll();setTimeout(resize,60);setTimeout(resize,300)});
+if(window.visualViewport)window.visualViewport.addEventListener('resize',function(){lockScroll();resize()});
+function armPhoneBack(){
+  if(QA.mode||historyArmed)return;
+  try{history.pushState({msrRun:1},'');historyArmed=true}catch(e){}
+}
+window.addEventListener('popstate',function(){
+  if(ignorePop){ignorePop=false;historyArmed=false;return}
+  if(!historyArmed)return;
+  historyArmed=false;
+  if(document.fullscreenElement)document.exitFullscreen().catch(function(){});
+  if(S.mode!=='menu')endToMenu();
+});
+function exitViaBackButton(){
+  if(document.fullscreenElement)document.exitFullscreen().catch(function(){});
+  if(S.mode!=='menu')endToMenu();
+  if(historyArmed){ignorePop=true;historyArmed=false;try{history.back()}catch(e){ignorePop=false}}
 }
 
 /* ---------- buttons ---------- */
@@ -846,10 +898,7 @@ $('nextBtn').addEventListener('click',function(){
   if(S.mode==='winpause'){S.mode='run';S.missionDone=false;startMusic()} // keep running, next mission live
   else startRun(S.runType);
 });
-$('backBtn').addEventListener('click',function(){
-  if(document.fullscreenElement)document.exitFullscreen();
-  if(S.mode!=='menu')endToMenu();
-});
+$('backBtn').addEventListener('click',exitViaBackButton);
 $('fsBtn').addEventListener('click',function(){
   if(document.fullscreenElement)document.exitFullscreen();
   else document.documentElement.requestFullscreen().catch(function(){});
@@ -862,7 +911,7 @@ $('soundBtn').addEventListener('click',function(){
 $('missionsBtn').addEventListener('click',function(){
   sfx.click();
   var list=$('missionsList');list.innerHTML='';
-  for(var i=0;i<40;i++){
+  for(var i=0;i<TOTAL_MISSIONS;i++){
     var m=missionDef(i),div=document.createElement('div');div.className='mItem';
     var st=i<save.mission?T('done'):i===save.mission?T('current'):T('locked');
     div.innerHTML='<span>'+(i+1)+'.</span><span>'+missionText(m)+'</span><span class="st">'+st+'</span>';
@@ -911,7 +960,7 @@ function animate(){
   menuT+=dt;
   if(S.mode==='run'){
     processBuffer();
-    S.speed=Math.min(29,S.speed+dt*0.26);
+    S.speed=Math.min(maxSpeed(),S.speed+dt*(0.24+missionFactor()*0.14));
     S.dist+=S.speed*dt;
     var targetX=LANES[S.lane];
     S.xVel+=((targetX-S.x)*110-S.xVel*15)*dt;
@@ -923,7 +972,7 @@ function animate(){
     if(S.magnetT>0)S.magnetT-=dt;
     if(S.shoeT>0)S.shoeT-=dt;
     while(S.nextRow<S.dist+125){spawnRow(S.nextRow);
-      S.nextRow+=Math.max(13.5,20-Math.min(1,S.dist/2600)*5)+rng()*5}
+      S.nextRow+=Math.max(12.8,20.5-difficulty()*6.2)+rng()*4.2}
     for(var i=obstacles.length-1;i>=0;i--){
       var o=obstacles[i];
       if(o.d<S.dist-14){o.mesh.visible=false;obstacles.splice(i,1);continue}
@@ -1019,7 +1068,7 @@ function animate(){
     pivot.position.set(S.x,S.y,0);
     pivot.rotation.z=lean+curveLean;
     pivot.rotation.y=THREE.MathUtils.clamp(S.xVel*0.05,-0.45,0.45);
-    if(S.sliding>0){pivot.rotation.x=0.95;pivot.position.y=S.y-0.42}
+    if(S.sliding>0){pivot.rotation.x=0.72;pivot.position.y=S.y-0.30}
     else if(S.y>0.05)pivot.rotation.x=-0.28;
     else pivot.rotation.x=0;
     var squash=(S.y===0&&S.mode==='run')?1+Math.sin(menuT*11)*0.015:1;
@@ -1040,7 +1089,7 @@ function animate(){
   renderer.render(scene,camera);
 }
 animate();
-window.__msr={S:S,save:save,zoneAt:zoneAt,trackToWorld:trackToWorld};
+window.__msr={S:S,save:save,zoneAt:zoneAt,trackToWorld:trackToWorld,missionDef:missionDef,TOTAL_MISSIONS:TOTAL_MISSIONS,genRow:genRow,rowSurvivable:rowSurvivable,difficulty:difficulty,startSpeed:startSpeed,maxSpeed:maxSpeed};
 </script>
 </body>
 </html>
