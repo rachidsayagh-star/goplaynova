@@ -1753,6 +1753,26 @@
      "Lanternas"
     ]
    }
+  },
+  "letter-lagoon-word-trails": {
+   "desc": {
+    "es": "Traza caminos de letras para encontrar palabras ocultas: 120 niveles, 6 mundos, reto diario.",
+    "pt": "Traça caminhos de letras para encontrar palavras escondidas: 120 níveis, 6 mundos, desafio diário."
+   },
+   "tags": {
+    "es": [
+     "Juego de Palabras",
+     "Caminos de Letras",
+     "120 niveles",
+     "Reto diario"
+    ],
+    "pt": [
+     "Jogo de Palavras",
+     "Caminhos de Letras",
+     "120 níveis",
+     "Desafio diário"
+    ]
+   }
   }
  },
  "lang_names": {
