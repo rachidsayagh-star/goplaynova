@@ -1733,6 +1733,26 @@
      "Vs IA"
     ]
    }
+  },
+  "lantern-blast-festival": {
+   "desc": {
+    "es": "Match-3 de explosión táctil: cohetes, bombas, orbes, 120 niveles, 6 mundos.",
+    "pt": "Match-3 de explosão por toque: foguetes, bombas, orbes, 120 níveis, 6 mundos."
+   },
+   "tags": {
+    "es": [
+     "Combina 3",
+     "Explosión",
+     "Rompecabezas",
+     "Faroles"
+    ],
+    "pt": [
+     "Combine 3",
+     "Explosão",
+     "Quebra-cabeça",
+     "Lanternas"
+    ]
+   }
   }
  },
  "lang_names": {
