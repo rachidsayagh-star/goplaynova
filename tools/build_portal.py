@@ -271,13 +271,16 @@ GAMES = [
     ("word-search-voyage", "Word Search Voyage", ["word"], 5, True,
      {"en": ['Word Search', 'Daily Puzzle', '120 Levels', 'Brain Game'], "ar": ['البحث عن الكلمات', 'لغز يومي', '120 مستوى', 'لعبة ذكاء'], "fr": ['Mots mêlés', 'Puzzle du jour', '120 niveaux', 'Réflexion']},
      {"en": 'Find hidden words in letter grids across 120 levels, 6 worlds and a daily puzzle.', "ar": 'اعثر على الكلمات المخفية في شبكات الحروف عبر 120 مستوى وستة عوالم ولغز يومي.', "fr": 'Trouve les mots cachés dans des grilles de lettres : 120 niveaux, 6 mondes et un puzzle du jour.'}),
+    ("pyramid-peaks", "Pyramid Peaks", ["cards"], 5, True,
+     {"en": ['Pyramid Solitaire', 'Card Game', '120 Levels', 'Daily Deal'], "ar": ['سوليتير الهرم', 'لعبة بطاقات', '120 مستوى', 'توزيعة يومية'], "fr": ['Solitaire pyramide', 'Jeu de cartes', '120 niveaux', 'Donne du jour']},
+     {"en": 'Pair cards that add up to 13 and clear the pyramid across 120 levels and 6 ancient worlds.', "ar": 'زاوج البطاقات التي مجموعها 13 وأخلِ الهرم عبر 120 مستوى وستة عوالم قديمة.', "fr": 'Associez les cartes qui font 13 et videz la pyramide sur 120 niveaux et 6 mondes anciens.'}),
 ]
 GAME = {g[0]: g for g in GAMES}
 SELECTION = ["jewel-quest", "subway-sprint", "bubble-pop-kingdom", "capybara-tycoon",
              "snake-arena", "knife-master", "fruit-merge", "mahjong-garden"]
 MOST_PLAYED = ["jewel-quest", "subway-sprint", "bubble-pop-kingdom", "mahjong-garden",
                "solitaire-royal", "snake-arena", "knife-master", "capybara-tycoon"]
-NEWEST = ["word-search-voyage", "salon-makeover-studio", "nova-drift-trials", "nova-golf-masters", "garden-gems", "mahjong-temple", "crystal-kingdoms", "museum-of-secrets", "word-groups", "nova-party-cards", "canyon-rally", "beat-maker-studio", "escape-room-mysteries", "coloring-book-studio", "penalty-kings", "monkey-mart-tycoon", "arrow-escape", "territory-io-arena", "hill-climb-nova", "burger-empire", "monster-survivors", "tower-defense-kingdom", "hidden-treasure", "fashion-studio", "parking-master", "basketball-duel", "word-quest", "capybara-tycoon", "screw-sort-master", "snake-arena",
+NEWEST = ["pyramid-peaks", "word-search-voyage", "salon-makeover-studio", "nova-drift-trials", "nova-golf-masters", "garden-gems", "mahjong-temple", "crystal-kingdoms", "museum-of-secrets", "word-groups", "nova-party-cards", "canyon-rally", "beat-maker-studio", "escape-room-mysteries", "coloring-book-studio", "penalty-kings", "monkey-mart-tycoon", "arrow-escape", "territory-io-arena", "hill-climb-nova", "burger-empire", "monster-survivors", "tower-defense-kingdom", "hidden-treasure", "fashion-studio", "parking-master", "basketball-duel", "word-quest", "capybara-tycoon", "screw-sort-master", "snake-arena",
           "knife-master", "fruit-merge", "block-nova"]
 
 # slug -> tint, icon svg path, names, short desc, long desc per lang

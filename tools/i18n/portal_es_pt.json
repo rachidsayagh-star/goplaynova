@@ -807,6 +807,26 @@
      "Jogo de raciocínio"
     ]
    }
+  },
+  "pyramid-peaks": {
+   "desc": {
+    "es": "Empareja cartas que sumen 13 y vacía la pirámide en 120 niveles y 6 mundos antiguos.",
+    "pt": "Combine cartas que somam 13 e esvazie a pirâmide em 120 níveis e 6 mundos antigos."
+   },
+   "tags": {
+    "es": [
+     "Solitario pirámide",
+     "Juego de cartas",
+     "120 niveles",
+     "Reparto diario"
+    ],
+    "pt": [
+     "Paciência pirâmide",
+     "Jogo de cartas",
+     "120 níveis",
+     "Distribuição diária"
+    ]
+   }
   }
  },
  "lang_names": {
