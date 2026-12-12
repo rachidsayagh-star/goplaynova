@@ -192,7 +192,8 @@
 @keyframes floatUp{to{transform:translate(-50%,-190%);opacity:0}}
 
 #board{position:absolute;inset:0;display:block;direction:ltr;touch-action:none}
-#board .pin{position:absolute;transform:translate(-50%,-100%);object-fit:contain;filter:drop-shadow(0 3px 3px rgba(0,0,0,.5));pointer-events:none}
+#board .pin{position:absolute;transform:translate(-50%,-100%);object-fit:contain;filter:drop-shadow(0 2px 2px rgba(0,0,0,.45));pointer-events:none}
+#board .pin-shadow{position:absolute;transform:translate(-50%,-50%);border-radius:50%;background:radial-gradient(ellipse at center,rgba(0,0,0,.55) 0%,rgba(0,0,0,.28) 55%,rgba(0,0,0,0) 78%);pointer-events:none}
 #board .pin.falling{animation:pinFall .55s ease forwards}
 @keyframes pinFall{40%{transform:translate(-50%,-110%) rotate(38deg)}100%{transform:translate(-50%,-70%) rotate(88deg);opacity:.25}}
 #ballImg{position:absolute;object-fit:contain;filter:drop-shadow(0 6px 8px rgba(0,0,0,.55));pointer-events:none;z-index:20}
@@ -495,7 +496,7 @@ function renderStatus(){
 }
 /* perspective mapping */
 function sx(x,z){return 50+x*(40-21*z);}
-function sy(z){return 96-z*58;}
+function sy(z){return 95-z*44;} /* pin bases land on lane wood: front 57.2%, back 51.3% */
 function renderLane(falling){
  const el=$("board");let html="";
  if(guideOn&&ballZ<0){
@@ -508,9 +509,9 @@ function renderLane(falling){
    const isStanding=standing.includes(i);
    const isFalling=falling&&falling.includes(i);
    if(!isStanding&&!isFalling)return;
-   const sz=58-p.row*7;
+   const sz=52-p.row*6;
    const img=isFalling?(i%2?"pin-tilt.png":"pin-fall.png"):"pin.png";
-   html+=`<img class="pin${isFalling?" falling":""}" src="${MEDIA}${img}" style="left:${sx(p.x,p.z)}%;top:${sy(p.z)}%;width:${sz}px;height:${sz*1.55}px;z-index:${10-p.row}" alt="">`;
+   html+=`<span class="pin-shadow" style="left:${sx(p.x,p.z)}%;top:${sy(p.z)}%;width:${sz*0.95}px;height:${sz*0.24}px;z-index:${9-p.row}"></span><img class="pin${isFalling?" falling":""}" src="${MEDIA}${img}" style="left:${sx(p.x,p.z)}%;top:${sy(p.z)+0.6}%;width:${sz}px;height:${sz*1.55}px;z-index:${10-p.row}" alt="">`;
  });
  const bz=ballZ<0?0.02:ballZ,bx=C.ballX(aim,Math.max(0,bz));
  const bsz=86-Math.max(0,bz)*52;
