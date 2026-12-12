@@ -1101,6 +1101,26 @@
      "Manobras"
     ]
    }
+  },
+  "nova-archery-masters": {
+   "desc": {
+    "es": "Apunta a la diana en 60 niveles, 6 campos y un torneo contra 6 rivales.",
+    "pt": "Acerte na mosca em 60 níveis, 6 campos e um torneio contra 6 rivais."
+   },
+   "tags": {
+    "es": [
+     "Tiro con Arco",
+     "60 Niveles",
+     "Blanco del Día",
+     "Torneo"
+    ],
+    "pt": [
+     "Tiro com Arco",
+     "60 Níveis",
+     "Alvo do Dia",
+     "Torneio"
+    ]
+   }
   }
  },
  "lang_names": {
