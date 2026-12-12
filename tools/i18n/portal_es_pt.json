@@ -847,6 +847,26 @@
      "Trio diário"
     ]
    }
+  },
+  "chess-kingdom-masters": {
+   "desc": {
+    "es": "Ajedrez real contra 6 rivales reales, 120 problemas de mate, problema diario y modo de 2 jugadores.",
+    "pt": "Xadrez de verdade contra 6 rivais reais, 120 problemas de mate, problema diário e modo de 2 jogadores."
+   },
+   "tags": {
+    "es": [
+     "Ajedrez",
+     "Contra la computadora",
+     "120 problemas",
+     "Problema diario"
+    ],
+    "pt": [
+     "Xadrez",
+     "Contra o computador",
+     "120 problemas",
+     "Problema diário"
+    ]
+   }
   }
  },
  "lang_names": {

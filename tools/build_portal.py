@@ -277,13 +277,16 @@ GAMES = [
     ("tile-trio-treasures", "Tile Trio Treasures", ["match-3"], 5, True,
      {"en": ['Match-3', 'Tile Puzzle', '120 Levels', 'Daily Trio'], "ar": ['مطابقة ثلاثية', 'ألغاز بلاطات', '120 مستوى', 'ثلاثي يومي'], "fr": ['Match-3', 'Puzzle tuiles', '120 niveaux', 'Trio du jour']},
      {"en": 'Match 3 identical tiles in your tray and clear treasure piles across 120 levels and 6 magical worlds.', "ar": 'طابِق ثلاث بلاطات متطابقة في صينيتك وأخلِ أكوام الكنوز عبر 120 مستوى وستة عوالم سحرية.', "fr": 'Associez 3 tuiles identiques dans votre plateau et videz les piles de trésors sur 120 niveaux et 6 mondes magiques.'}),
+    ("chess-kingdom-masters", "Chess Kingdom Masters", ["strategy"], 5, True,
+     {"en": ['Chess', 'Vs Computer', '120 Puzzles', 'Daily Puzzle'], "ar": ['شطرنج', 'ضد الحاسوب', '120 لغزًا', 'لغز يومي'], "fr": ['Échecs', "Contre l'ordinateur", '120 problèmes', 'Problème du jour']},
+     {"en": 'Real chess vs 6 royal opponents plus 120 mate puzzles, a daily puzzle and 2-player mode.', "ar": 'شطرنج حقيقي ضد ستة خصوم ملكيين مع 120 لغز كش مات ولغز يومي ووضع لاعبين.', "fr": 'De vrais échecs contre 6 adversaires royaux, 120 problèmes de mat, un problème quotidien et un mode 2 joueurs.'}),
 ]
 GAME = {g[0]: g for g in GAMES}
 SELECTION = ["jewel-quest", "subway-sprint", "bubble-pop-kingdom", "capybara-tycoon",
              "snake-arena", "knife-master", "fruit-merge", "mahjong-garden"]
 MOST_PLAYED = ["jewel-quest", "subway-sprint", "bubble-pop-kingdom", "mahjong-garden",
                "solitaire-royal", "snake-arena", "knife-master", "capybara-tycoon"]
-NEWEST = ["tile-trio-treasures", "pyramid-peaks", "word-search-voyage", "salon-makeover-studio", "nova-drift-trials", "nova-golf-masters", "garden-gems", "mahjong-temple", "crystal-kingdoms", "museum-of-secrets", "word-groups", "nova-party-cards", "canyon-rally", "beat-maker-studio", "escape-room-mysteries", "coloring-book-studio", "penalty-kings", "monkey-mart-tycoon", "arrow-escape", "territory-io-arena", "hill-climb-nova", "burger-empire", "monster-survivors", "tower-defense-kingdom", "hidden-treasure", "fashion-studio", "parking-master", "basketball-duel", "word-quest", "capybara-tycoon", "screw-sort-master", "snake-arena",
+NEWEST = ["chess-kingdom-masters", "tile-trio-treasures", "pyramid-peaks", "word-search-voyage", "salon-makeover-studio", "nova-drift-trials", "nova-golf-masters", "garden-gems", "mahjong-temple", "crystal-kingdoms", "museum-of-secrets", "word-groups", "nova-party-cards", "canyon-rally", "beat-maker-studio", "escape-room-mysteries", "coloring-book-studio", "penalty-kings", "monkey-mart-tycoon", "arrow-escape", "territory-io-arena", "hill-climb-nova", "burger-empire", "monster-survivors", "tower-defense-kingdom", "hidden-treasure", "fashion-studio", "parking-master", "basketball-duel", "word-quest", "capybara-tycoon", "screw-sort-master", "snake-arena",
           "knife-master", "fruit-merge", "block-nova"]
 
 def latest_games(limit=None):
