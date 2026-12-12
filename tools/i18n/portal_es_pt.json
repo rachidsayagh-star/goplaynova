@@ -1161,6 +1161,26 @@
      "Mão Diária"
     ]
    }
+  },
+  "nova-fleet-command": {
+   "desc": {
+    "es": "Batalla naval: 60 misiones en 6 mares, duelos de almirantes IA, sonar, torpedos y batallas diarias.",
+    "pt": "Batalha naval: 60 missões em 6 mares, duelos de almirantes IA, sonar, torpedos e batalhas diárias."
+   },
+   "tags": {
+    "es": [
+     "Batalla Naval",
+     "60 Misiones",
+     "Almirantes IA",
+     "Batalla Diaria"
+    ],
+    "pt": [
+     "Batalha Naval",
+     "60 Missões",
+     "Almirantes IA",
+     "Batalha Diária"
+    ]
+   }
   }
  },
  "lang_names": {
