@@ -82,7 +82,7 @@ function rowSurvivable(row){
 }
 /*CORE-END*/
 
-var MODEL_URL='https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/test-runner/v1/soldier-run.glb';
+var MODEL_URLS=['https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/test-runner/v2/soldier.glb','https://threejs.org/examples/models/gltf/Soldier.glb'];
 var LANES=[-2.3,0,2.3];
 var stage=document.getElementById('stage');
 var renderer=new THREE.WebGLRenderer({antialias:true,powerPreference:'high-performance'});
@@ -258,7 +258,7 @@ var sfx={
 /* ---------- player ---------- */
 var pivot=new THREE.Group();scene.add(pivot);
 var mixer=null,actions={},weights={idle:1,run:0},modelReady=false;
-new THREE.GLTFLoader().load(MODEL_URL,function(gltf){
+function onModelLoaded(gltf){
   var model=gltf.scene;
   model.rotation.y=Math.PI; // face away from camera, run toward -z
   model.traverse(function(o){
@@ -270,7 +270,6 @@ new THREE.GLTFLoader().load(MODEL_URL,function(gltf){
       });
     }
   });
-  // normalize height to ~1.78m
   var box=new THREE.Box3().setFromObject(model),h=box.max.y-box.min.y;
   if(h>0.1)model.scale.setScalar(1.78/h);
   pivot.add(model);
@@ -282,12 +281,29 @@ new THREE.GLTFLoader().load(MODEL_URL,function(gltf){
   if(actions.idle)actions.idle.setEffectiveWeight(1);
   modelReady=true;
   var btn=document.getElementById('playBtn');
-  btn.disabled=false;btn.textContent='▶ Play';
-},function(xhr){
-  if(xhr.total)document.getElementById('playBtn').textContent='Loading runner… '+Math.round(xhr.loaded/xhr.total*100)+'%';
-},function(){
-  document.getElementById('playBtn').textContent='Model failed to load — check connection';
-});
+  btn.disabled=false;btn.textContent='\u25B6 Play';
+}
+var modelAttempt=0;
+function loadModel(){
+  var url=MODEL_URLS[Math.min(modelAttempt,MODEL_URLS.length-1)];
+  new THREE.GLTFLoader().load(url,onModelLoaded,function(xhr){
+    if(xhr.total)document.getElementById('playBtn').textContent='Loading runner\u2026 '+Math.round(xhr.loaded/xhr.total*100)+'%';
+  },function(err){
+    console.error('Model load failed (attempt '+(modelAttempt+1)+', '+url+'):',err);
+    modelAttempt++;
+    if(modelAttempt<3){ // retry primary once, then fallback CDN
+      document.getElementById('playBtn').textContent='Retrying\u2026';
+      setTimeout(loadModel,800);
+    }else{
+      var msg=(err&&err.message)?err.message:String(err);
+      document.getElementById('playBtn').textContent='Model failed to load — tap to retry';
+      var btn=document.getElementById('playBtn');btn.disabled=false;
+      btn.onclick=function(){modelAttempt=0;btn.disabled=true;btn.onclick=null;loadModel()};
+      var lic=document.getElementById('license');if(lic)lic.textContent='Load error: '+msg.slice(0,120);
+    }
+  });
+}
+loadModel();
 
 /* ---------- game state ---------- */
 var S={mode:'menu',lane:1,x:0,xVel:0,y:0,vy:0,sliding:0,speed:13,dist:0,coins:0,score:0,
