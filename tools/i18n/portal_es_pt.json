@@ -1453,6 +1453,28 @@
      "Colmeia diária"
     ]
    }
+  },
+  "hidden-count-seek-tally": {
+   "desc": {
+    "es": "Busca, cuenta y suma objetos ocultos en 120 niveles y 6 mundos: ¡cuidado con los señuelos!",
+    "pt": "Procure, conte e some itens escondidos em 120 níveis e 6 mundos — cuidado com os chamarizes!"
+   },
+   "tags": {
+    "es": [
+     "Objetos ocultos",
+     "Conteo",
+     "120 niveles",
+     "Cacería diaria",
+     "Busca y encuentra"
+    ],
+    "pt": [
+     "Objetos escondidos",
+     "Contagem",
+     "120 níveis",
+     "Caçada diária",
+     "Procura e encontra"
+    ]
+   }
   }
  },
  "lang_names": {
