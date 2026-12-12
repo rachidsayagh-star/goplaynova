@@ -283,13 +283,16 @@ GAMES = [
     ("hidden-cats-cozy-city", "Hidden Cats: Cozy City", ["hidden-object"], 5, True,
      {"en": ['Hidden Cats', '120 Levels', 'Daily Hunt', 'Zen Mode'], "ar": ['قطط مختبئة', '120 مستوى', 'بحث يومي', 'وضع هادئ'], "fr": ['Chats cachés', '120 niveaux', 'Chasse du jour', 'Mode zen']},
      {"en": 'Find every cat hiding in 8 cozy illustrated scenes across 120 levels, a daily hunt and zen mode.', "ar": 'اعثر على كل القطط المختبئة في 8 مشاهد دافئة مرسومة عبر 120 مستوى وبحث يومي ووضع هادئ.', "fr": 'Trouvez tous les chats cachés dans 8 scènes douillettes illustrées sur 120 niveaux, une chasse quotidienne et un mode zen.'}),
+    ("mahjong-cube-crystal-dimensions", "Mahjong Cube: Crystal Dimensions", ["mahjong"], 5, True,
+     {"en": ['Mahjong Cube', '3D Mahjong', '120 Levels', 'Daily Cube'], "ar": ['مكعب الماهجونغ', 'ماهجونغ ثلاثي الأبعاد', '120 مستوى', 'مكعب يومي'], "fr": ['Cube Mahjong', 'Mahjong 3D', '120 niveaux', 'Cube du jour']},
+     {"en": 'Rotate the crystal cube and match mahjong tile pairs on all six faces across 120 levels and 6 magical worlds.', "ar": 'أدر المكعب البلوري وطابق أزواج بلاطات الماهجونغ على وجوهه الستة عبر 120 مستوى و6 عوالم سحرية.', "fr": 'Tournez le cube de cristal et associez les paires de tuiles de mahjong sur ses six faces sur 120 niveaux et 6 mondes magiques.'}),
 ]
 GAME = {g[0]: g for g in GAMES}
 SELECTION = ["jewel-quest", "subway-sprint", "bubble-pop-kingdom", "capybara-tycoon",
              "snake-arena", "knife-master", "fruit-merge", "mahjong-garden"]
 MOST_PLAYED = ["jewel-quest", "subway-sprint", "bubble-pop-kingdom", "mahjong-garden",
                "solitaire-royal", "snake-arena", "knife-master", "capybara-tycoon"]
-NEWEST = ["hidden-cats-cozy-city", "chess-kingdom-masters", "tile-trio-treasures", "pyramid-peaks", "word-search-voyage", "salon-makeover-studio", "nova-drift-trials", "nova-golf-masters", "garden-gems", "mahjong-temple", "crystal-kingdoms", "museum-of-secrets", "word-groups", "nova-party-cards", "canyon-rally", "beat-maker-studio", "escape-room-mysteries", "coloring-book-studio", "penalty-kings", "monkey-mart-tycoon", "arrow-escape", "territory-io-arena", "hill-climb-nova", "burger-empire", "monster-survivors", "tower-defense-kingdom", "hidden-treasure", "fashion-studio", "parking-master", "basketball-duel", "word-quest", "capybara-tycoon", "screw-sort-master", "snake-arena",
+NEWEST = ["mahjong-cube-crystal-dimensions", "hidden-cats-cozy-city", "chess-kingdom-masters", "tile-trio-treasures", "pyramid-peaks", "word-search-voyage", "salon-makeover-studio", "nova-drift-trials", "nova-golf-masters", "garden-gems", "mahjong-temple", "crystal-kingdoms", "museum-of-secrets", "word-groups", "nova-party-cards", "canyon-rally", "beat-maker-studio", "escape-room-mysteries", "coloring-book-studio", "penalty-kings", "monkey-mart-tycoon", "arrow-escape", "territory-io-arena", "hill-climb-nova", "burger-empire", "monster-survivors", "tower-defense-kingdom", "hidden-treasure", "fashion-studio", "parking-master", "basketball-duel", "word-quest", "capybara-tycoon", "screw-sort-master", "snake-arena",
           "knife-master", "fruit-merge", "block-nova"]
 
 def latest_games(limit=None):

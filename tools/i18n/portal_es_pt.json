@@ -891,6 +891,30 @@
      "Acolhedor"
     ]
    }
+  },
+  "mahjong-cube-crystal-dimensions": {
+   "desc": {
+    "es": "Gira el cubo de cristal y empareja fichas de mahjong en sus seis caras en 120 niveles y 6 mundos mágicos.",
+    "pt": "Gire o cubo de cristal e combine pares de peças de mahjong nas seis faces em 120 níveis e 6 mundos mágicos."
+   },
+   "tags": {
+    "es": [
+     "Cubo Mahjong",
+     "Mahjong 3D",
+     "Emparejar Fichas",
+     "120 Niveles",
+     "Cubo Diario",
+     "Modo Zen"
+    ],
+    "pt": [
+     "Cubo Mahjong",
+     "Mahjong 3D",
+     "Combinar Peças",
+     "120 Níveis",
+     "Cubo Diário",
+     "Modo Zen"
+    ]
+   }
   }
  },
  "lang_names": {
