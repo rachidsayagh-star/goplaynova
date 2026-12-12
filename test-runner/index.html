@@ -125,51 +125,185 @@ function layoutSleepers(dist){
   }
   sleepers.instanceMatrix.needsUpdate=true;
 }
-// facade texture (canvas windows) — one texture, many tinted buildings
-function facadeTexture(){
-  var c=document.createElement('canvas');c.width=128;c.height=256;var g=c.getContext('2d');
-  g.fillStyle='#ffffff';g.fillRect(0,0,128,256);
-  for(var y=0;y<8;y++)for(var x=0;x<4;x++){
-    g.fillStyle=(x+y)%3?'#2c4a66':'#7fb6d9';
-    g.fillRect(12+x*29,14+y*30,19,20);
-    g.fillStyle='rgba(255,255,255,.35)';g.fillRect(12+x*29,14+y*30,19,5);
+// ---------- batched vertex-color geometry (detail without draw-call cost) ----------
+function Batch(){this.pos=[];this.norm=[];this.col=[]}
+Batch.prototype.add=function(geo,x,y,z,color,rx,ry,rz){
+  var m=new THREE.Matrix4().compose(
+    new THREE.Vector3(x,y,z),
+    new THREE.Quaternion().setFromEuler(new THREE.Euler(rx||0,ry||0,rz||0)),
+    new THREE.Vector3(1,1,1));
+  var g=geo.clone().applyMatrix4(m).toNonIndexed();
+  var p=g.attributes.position.array,n=g.attributes.normal.array,c=new THREE.Color(color);
+  for(var i=0;i<p.length;i+=3){this.pos.push(p[i],p[i+1],p[i+2]);this.norm.push(n[i],n[i+1],n[i+2]);this.col.push(c.r,c.g,c.b)}
+};
+Batch.prototype.box=function(w,h,d,x,y,z,color,rx,ry,rz){this.add(new THREE.BoxGeometry(w,h,d),x,y,z,color,rx,ry,rz)};
+Batch.prototype.cyl=function(r1,r2,h,seg,x,y,z,color,rx,ry,rz){this.add(new THREE.CylinderGeometry(r1,r2,h,seg),x,y,z,color,rx,ry,rz)};
+Batch.prototype.build=function(){
+  var g=new THREE.BufferGeometry();
+  g.setAttribute('position',new THREE.Float32BufferAttribute(this.pos,3));
+  g.setAttribute('normal',new THREE.Float32BufferAttribute(this.norm,3));
+  g.setAttribute('color',new THREE.Float32BufferAttribute(this.col,3));
+  return new THREE.Mesh(g,new THREE.MeshLambertMaterial({vertexColors:true}));
+};
+var scrollers=[]; // {obj,wrap,limit} recycled scenery
+function addScroller(obj,wrap,limit){scene.add(obj);scrollers.push({obj:obj,wrap:wrap,limit:limit})}
+
+// sky gradient dome + sun disc
+var sky=new THREE.Mesh(new THREE.SphereGeometry(280,16,12),new THREE.ShaderMaterial({
+  side:THREE.BackSide,depthWrite:false,fog:false,
+  vertexShader:'varying vec3 vP;void main(){vP=position;gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.0);}',
+  fragmentShader:'varying vec3 vP;void main(){float t=clamp(normalize(vP).y*1.6+0.25,0.0,1.0);'+
+    'vec3 c=mix(vec3(0.98,0.85,0.62),vec3(0.35,0.62,0.92),t);gl_FragColor=vec4(c,1.0);}'
+}));
+sky.position.z=-60;scene.add(sky);
+var sunDisc=new THREE.Mesh(new THREE.CircleGeometry(14,24),
+  new THREE.MeshBasicMaterial({color:0xfff3c4,fog:false}));
+sunDisc.position.set(38,52,-190);scene.add(sunDisc);
+
+// platforms with yellow safety edge + tactile strip
+[-1,1].forEach(function(side){
+  var pb=new Batch();
+  pb.box(3.4,0.55,260,side*6.6,0.28,-90,0x9aa0a8);            // platform slab
+  pb.box(3.4,0.06,260,side*6.6,0.58,-90,0xb8bec6);            // platform top
+  pb.box(0.28,0.07,260,side*5.05,0.59,-90,0xfacc15);          // yellow edge line
+  pb.box(0.5,0.07,260,side*5.55,0.59,-90,0x8a8f98);           // tactile strip
+  pb.box(0.18,0.5,260,side*4.95,0.3,-90,0x6b7280);            // platform face
+  scene.add(pb.build());
+});
+
+// detailed buildings: one merged mesh each (windows, shopfront, awning, parapet, AC, antenna, balconies)
+var buildingColors=[0xf2c49b,0xe8a2a2,0xa8c6e8,0xf7e3a1,0xb5dfb0,0xd9b8e6,0xf5f0e6,0x9fd8d2,0xf0b8c8,0xc9d6e8];
+var awningColors=[0xdc2626,0x2563eb,0x059669,0xd97706,0x7c3aed,0xdb2777];
+var brng=mulberry32(12345);
+for(var bi=0;bi<22;bi++){
+  var side=bi%2?1:-1,h=10+((bi*37)%15),w=6.5+((bi*53)%4),dep=7;
+  var col=buildingColors[bi%buildingColors.length];
+  var bb=new Batch();
+  bb.box(w,h,dep,0,h/2,0,col);                                            // tower
+  bb.box(w+0.5,0.45,dep+0.5,0,h+0.2,0,0x6b5a4e);                         // parapet cap
+  bb.box(w+0.24,0.3,dep+0.24,0,h-0.15,0,0xffffff);                       // cornice
+  bb.box(1.6,0.9,1.4,-w/4,h+0.85,0.8,0x9aa0a8);                          // roof AC unit
+  bb.box(1.1,0.7,1.1,w/4,h+0.7,-1,0x8a8f98);                             // roof box
+  if(bi%3===0){bb.cyl(0.05,0.05,3.2,5,w/3,h+2,1.6,0x4b5563);              // antenna
+    bb.box(1.1,0.06,0.06,w/3,h+3.1,1.6,0x4b5563)}
+  if(bi%4===1)bb.cyl(0.85,0.95,1.5,10,-w/3,h+1.15,-1.4,0xb08968);        // water tank
+  // window grid on track-facing (inner) side + camera-facing end, some lit warm
+  var floors=Math.floor((h-3.4)/2.1),cols=4;
+  for(var fy=0;fy<floors;fy++)for(var fx=0;fx<cols;fx++){
+    var wz=-dep/2+(fx+0.5)*(dep/cols), wy=3.6+fy*2.1;
+    var lit=brng()<0.22;
+    bb.box(0.1,1.3,0.95,-side*(w/2+0.03),wy,wz,lit?0xffd98a:0x2c4a66);
+    bb.box(0.16,0.12,1.05,-side*(w/2+0.05),wy+0.72,wz,0xffffff);          // lintel
+    if(bi%3===0&&fx%2===0){                                               // balcony
+      bb.box(0.85,0.14,1.5,-side*(w/2+0.45),wy-0.78,wz,0xd8d2c8);
+      bb.box(0.07,0.5,1.5,-side*(w/2+0.85),wy-0.45,wz,0x6b7280);
+    }
+    if(fx<3)bb.box(0.95,1.3,0.1,-w/2+(fx+0.5)*(w/3),wy,dep/2+0.03,brng()<0.2?0xffd98a:0x2c4a66);
   }
+  // shopfront at street level on inner side: glass, sign band, striped awning, door
+  var awn=awningColors[bi%awningColors.length];
+  bb.box(0.14,2.5,dep*0.92,-side*(w/2+0.04),1.45,0,0x1e3a4c);            // shop glass
+  bb.box(0.2,0.62,dep*0.92,-side*(w/2+0.08),3.0,0,awn);                  // sign band
+  for(var st=0;st<6;st++)                                                 // awning stripes
+    bb.box(1.15,0.08,dep*0.92/6,-side*(w/2+0.62),2.62,-dep*0.46+(st+0.5)*(dep*0.92/6),
+      st%2?0xffffff:awn,0,0,side*0.42);
+  bb.box(0.18,2.2,1.0,-side*(w/2+0.06),1.25,dep*0.32,0x374151);          // door
+  var bmesh=bb.build();
+  bmesh.position.set(side*(11.6+((bi*29)%3)),0,6-Math.floor(bi/2)*13);
+  addScroller(bmesh,11*13,20);
+}
+// street lamps (double-arm) on platforms
+for(var li=0;li<12;li++){
+  var ls=li%2?1:-1,lb=new Batch();
+  lb.cyl(0.07,0.1,5.0,6,0,2.5,0,0x3c4652);
+  lb.box(1.5,0.09,0.09,-ls*0.7,5.0,0,0x3c4652);
+  lb.box(0.55,0.14,0.3,-ls*1.35,4.92,0,0x2f3742);
+  lb.box(0.45,0.07,0.22,-ls*1.35,4.84,0,0xfff3b0);
+  lb.cyl(0.32,0.4,0.5,8,0,0.25,0,0x2f3742);
+  var lamp=lb.build();lamp.position.set(ls*7.6,0.55,4-Math.floor(li/2)*22);
+  addScroller(lamp,6*22,16);
+}
+// catenary gantries + static wires over the tracks
+for(var gi=0;gi<7;gi++){
+  var gb=new Batch();
+  [-5.4,5.4].forEach(function(x){gb.cyl(0.09,0.12,6.6,6,x,3.3,0,0x4b5563);
+    gb.box(0.5,0.4,0.5,x,0.2,0,0x374151)});
+  gb.box(11.4,0.22,0.22,0,6.55,0,0x4b5563);
+  gb.box(11.4,0.14,0.14,0,6.05,0,0x6b7280);
+  LANES.forEach(function(x){gb.box(0.07,0.55,0.07,x,6.3,0,0x374151)});
+  var gantry=gb.build();gantry.position.z=-gi*22;
+  addScroller(gantry,7*22,16);
+}
+LANES.forEach(function(x){
+  var wireGeo=new THREE.BufferGeometry().setFromPoints(
+    [new THREE.Vector3(x,6.05,12),new THREE.Vector3(x,6.05,-140)]);
+  scene.add(new THREE.Line(wireGeo,new THREE.LineBasicMaterial({color:0x2f3742})));
+});
+// track signals with blinking lights
+var signalLights=[];
+for(var si=0;si<6;si++){
+  var ss=si%2?1:-1,sb=new Batch();
+  sb.cyl(0.06,0.08,3.1,6,0,1.55,0,0x374151);
+  sb.box(0.44,0.95,0.3,0,3.25,0,0x1f2937);
+  sb.box(0.5,0.1,0.42,0,3.78,0,0x111827);
+  var sig=sb.build();
+  var red=new THREE.Mesh(new THREE.CircleGeometry(0.13,12),new THREE.MeshBasicMaterial({color:0xff4444}));
+  red.position.set(0,3.48,0.17);sig.add(red);
+  var grn=new THREE.Mesh(new THREE.CircleGeometry(0.13,12),new THREE.MeshBasicMaterial({color:0x14532d}));
+  grn.position.set(0,3.05,0.17);sig.add(grn);
+  signalLights.push({red:red.material,grn:grn.material,phase:si});
+  sig.position.set(ss*4.35,0.1,-8-Math.floor(si/2)*44);
+  addScroller(sig,3*44,14);
+}
+// billboards with poster art
+function posterTexture(title,sub,c1,c2){
+  var c=document.createElement('canvas');c.width=512;c.height=256;var g=c.getContext('2d');
+  var gr=g.createLinearGradient(0,0,512,256);gr.addColorStop(0,c1);gr.addColorStop(1,c2);
+  g.fillStyle=gr;g.fillRect(0,0,512,256);
+  g.fillStyle='rgba(255,255,255,.18)';
+  for(var i=0;i<7;i++){g.beginPath();g.arc(60+i*70,215-(i%3)*36,26+(i%4)*9,0,7);g.fill()}
+  g.fillStyle='#ffffff';g.textAlign='center';
+  g.font='900 64px system-ui,sans-serif';g.fillText(title,256,118);
+  g.font='800 34px system-ui,sans-serif';g.fillText(sub,256,172);
   var t=new THREE.CanvasTexture(c);t.encoding=THREE.sRGBEncoding;return t;
 }
-var facade=facadeTexture();
-var buildingColors=[0xf2c49b,0xe8a2a2,0xa8c6e8,0xf7e3a1,0xb5dfb0,0xd9b8e6,0xf5f0e6,0x9fd8d2];
-var buildings=[];
-for(var bi=0;bi<26;bi++){
-  var side=bi%2?1:-1,h=9+((bi*37)%14),w=6+((bi*53)%5);
-  var b=new THREE.Mesh(new THREE.BoxGeometry(w,h,7),
-    new THREE.MeshLambertMaterial({map:facade,color:buildingColors[bi%buildingColors.length]}));
-  b.position.set(side*(10.5+((bi*29)%4)),h/2-0.1,-bi*9.5);
-  scene.add(b);buildings.push(b);
-  var roof=new THREE.Mesh(new THREE.BoxGeometry(w+0.4,0.35,7.4),lam(0x6b5a4e));
-  roof.position.set(b.position.x,h+0.05,b.position.z);scene.add(roof);buildings.push(roof);
+var posters=[posterTexture('GO PLAY NOVA','FREE ONLINE GAMES','#7c3aed','#06b6d4'),
+             posterTexture('TEST RUNNER','RUN · JUMP · SLIDE','#dc2626','#f59e0b'),
+             posterTexture('PLAY FREE','NO DOWNLOAD','#059669','#22d3ee')];
+for(var bbi=0;bbi<6;bbi++){
+  var bs2=bbi%2?1:-1,grp2=new THREE.Group();
+  var pb2=new Batch();
+  pb2.cyl(0.14,0.18,4.6,7,0,2.3,0,0x4b5563);
+  pb2.box(5.6,2.9,0.22,0,6.1,0,0x1f2937);
+  grp2.add(pb2.build());
+  var face=new THREE.Mesh(new THREE.PlaneGeometry(5.3,2.65),
+    new THREE.MeshLambertMaterial({map:posters[bbi%3]}));
+  face.position.set(0,6.1,0.13);grp2.add(face);
+  grp2.position.set(bs2*10.2,0,-16-Math.floor(bbi/2)*46);
+  grp2.rotation.y=bs2*-0.16;
+  addScroller(grp2,3*46,18);
 }
-var lamps=[];
-for(var li=0;li<12;li++){
-  var grp=new THREE.Group(),ls=li%2?1:-1;
-  var pole=new THREE.Mesh(new THREE.CylinderGeometry(0.06,0.08,4.6,6),lam(0x3c4652));
-  pole.position.y=2.3;grp.add(pole);
-  var bulb=new THREE.Mesh(new THREE.SphereGeometry(0.22,10,8),new THREE.MeshBasicMaterial({color:0xfff3b0}));
-  bulb.position.set(-ls*0.7,4.6,0);grp.add(bulb);
-  var arm=new THREE.Mesh(new THREE.BoxGeometry(0.8,0.07,0.07),lam(0x3c4652));
-  arm.position.set(-ls*0.35,4.62,0);grp.add(arm);
-  grp.position.set(ls*5.6,0,-li*11);scene.add(grp);lamps.push(grp);
+// planter trees on platforms
+for(var ti=0;ti<14;ti++){
+  var ts=ti%2?1:-1,tb=new Batch();
+  tb.box(1.1,0.65,1.1,0,0.32,0,0x8a5a3b);
+  tb.cyl(0.09,0.13,1.5,6,0,1.35,0,0x6b4a2f);
+  tb.add(new THREE.SphereGeometry(1.05,9,7),0,2.75,0,ti%3?0x3e8e4f:0x57a85e);
+  tb.add(new THREE.SphereGeometry(0.72,8,6),0.55,2.25,0.25,0x4c9a58);
+  tb.add(new THREE.SphereGeometry(0.62,8,6),-0.55,2.35,-0.2,0x357a44);
+  var tree=tb.build();tree.position.set(ts*7.9,0.55,-2-Math.floor(ti/2)*19);
+  addScroller(tree,7*19,16);
 }
 var clouds=[];
 for(var ci=0;ci<10;ci++){
-  var cl=new THREE.Group();
-  for(var s=0;s<4;s++){
-    var puff=new THREE.Mesh(new THREE.SphereGeometry(1.6+((ci+s)%3),10,8),
-      new THREE.MeshLambertMaterial({color:0xffffff,transparent:true,opacity:0.92}));
-    puff.position.set(s*2.1-3,(s%2)*0.5,0);puff.scale.y=0.55;cl.add(puff);
-  }
+  var cb=new Batch();
+  for(var s=0;s<4;s++)
+    cb.add(new THREE.SphereGeometry(1.6+((ci+s)%3),9,7),s*2.1-3,(s%2)*0.5,0,0xffffff);
+  var cl=cb.build();cl.scale.y=0.55;
   cl.position.set(-26+((ci*47)%52),17+((ci*31)%9),-30-ci*13);
   scene.add(cl);clouds.push(cl);
 }
+
 // blob shadow
 var shadowC=document.createElement('canvas');shadowC.width=shadowC.height=128;
 var sg=shadowC.getContext('2d'),grad=sg.createRadialGradient(64,64,4,64,64,62);
@@ -181,46 +315,107 @@ blob.rotation.x=-Math.PI/2;blob.position.y=0.09;scene.add(blob);
 
 /* ---------- obstacles & coins (pooled) ---------- */
 function barrierMesh(){
-  var g=new THREE.Group();
-  var bar=new THREE.Mesh(new THREE.BoxGeometry(2.0,0.55,0.18),lam(0xf97316));bar.position.y=0.72;g.add(bar);
-  var stripe=new THREE.Mesh(new THREE.BoxGeometry(2.0,0.16,0.2),lam(0xffffff));stripe.position.y=0.72;g.add(stripe);
-  [-0.85,0.85].forEach(function(x){
-    var leg=new THREE.Mesh(new THREE.BoxGeometry(0.12,0.72,0.12),lam(0x374151));
-    leg.position.set(x,0.36,0);g.add(leg);
+  var b=new Batch();
+  // striped hurdle board with frame, legs, feet and warning lights
+  b.box(2.05,0.62,0.14,0,0.78,0,0xf8fafc);
+  for(var i=0;i<5;i++)b.box(0.34,0.66,0.16,-0.82+i*0.41,0.78,0,i%2?0xf8fafc:0xf97316,0,0,0.5);
+  b.box(2.15,0.1,0.2,0,1.13,0,0x374151);
+  b.box(2.15,0.1,0.2,0,0.43,0,0x374151);
+  [-0.9,0.9].forEach(function(x){
+    b.box(0.13,0.85,0.13,x,0.42,0,0x374151);
+    b.box(0.5,0.09,0.62,x,0.05,0,0x1f2937);
+    b.box(0.13,0.6,0.13,x,0.3,0.28,0x4b5563,0.6,0,0);
+  });
+  var g=new THREE.Group();g.add(b.build());
+  [-0.62,0.62].forEach(function(x){
+    var light=new THREE.Mesh(new THREE.SphereGeometry(0.09,8,8),
+      new THREE.MeshBasicMaterial({color:0xffb020}));
+    light.position.set(x,1.24,0);g.add(light);
   });
   return g;
 }
 function overheadMesh(){
-  var g=new THREE.Group();
-  var sign=new THREE.Mesh(new THREE.BoxGeometry(2.1,1.15,0.16),lam(0x2563eb));sign.position.y=1.85;g.add(sign);
-  var band=new THREE.Mesh(new THREE.BoxGeometry(2.1,0.3,0.18),lam(0xfacc15));band.position.y=1.42;g.add(band);
-  [-1.0,1.0].forEach(function(x){
-    var post=new THREE.Mesh(new THREE.BoxGeometry(0.12,2.5,0.12),lam(0x374151));
-    post.position.set(x,1.25,0);g.add(post);
+  var b=new Batch();
+  // gantry sign you slide under: posts, panel, chevrons, under-lights
+  [-1.05,1.05].forEach(function(x){
+    b.cyl(0.07,0.09,2.6,7,x,1.3,0,0x374151);
+    b.box(0.44,0.12,0.44,x,0.06,0,0x1f2937);
+  });
+  b.box(2.3,1.05,0.16,0,1.92,0,0x2563eb);
+  b.box(2.3,0.16,0.2,0,2.48,0,0xfacc15);
+  b.box(2.3,0.3,0.18,0,1.46,0,0xfacc15);
+  for(var i=0;i<4;i++)b.box(0.34,0.5,0.19,-0.78+i*0.52,1.98,0,0xffffff,0,0,-0.55);
+  var g=new THREE.Group();g.add(b.build());
+  [-0.7,0,0.7].forEach(function(x){
+    var light=new THREE.Mesh(new THREE.SphereGeometry(0.07,8,8),
+      new THREE.MeshBasicMaterial({color:0xfff3b0}));
+    light.position.set(x,1.34,0);g.add(light);
   });
   return g;
 }
 function trainMesh(color){
-  var g=new THREE.Group();
-  var body=new THREE.Mesh(new THREE.BoxGeometry(2.15,2.5,14),lam(color));body.position.y=1.55;g.add(body);
-  var nose=new THREE.Mesh(new THREE.BoxGeometry(2.15,1.5,1.6),lam(color));
-  nose.position.set(0,1.05,7.6);nose.rotation.x=0.32;g.add(nose);
-  var shield=new THREE.Mesh(new THREE.BoxGeometry(1.8,0.95,0.1),
-    new THREE.MeshPhongMaterial({color:0x1e3a4c,shininess:120,specular:0xaaccdd}));
-  shield.position.set(0,2.15,7.05);g.add(shield);
-  var stripe=new THREE.Mesh(new THREE.BoxGeometry(2.17,0.4,14.02),lam(0xfacc15));stripe.position.y=1.0;g.add(stripe);
-  for(var i=0;i<6;i++){
-    var win=new THREE.Mesh(new THREE.BoxGeometry(2.17,0.62,1.3),
-      new THREE.MeshPhongMaterial({color:0x274b63,shininess:100,specular:0x99bbcc}));
-    win.position.set(0,2.1,-5.4+i*2.15);g.add(win);
-  }
-  [-0.85,0.85].forEach(function(x){
-    var light=new THREE.Mesh(new THREE.SphereGeometry(0.14,8,8),new THREE.MeshBasicMaterial({color:0xfff7cc}));
-    light.position.set(x,0.95,8.25);g.add(light);
+  // Detailed train assembled from batched geometry: beveled nose, cab windshield,
+  // destination sign, headlights, doors, window band, livery stripe, roof units,
+  // vents, bogies with wheels. Front faces +z (toward player), length 14.
+  var b=new Batch(),dark=0x1f2937,glass=0x274b63;
+  b.box(2.15,2.15,12.6,0,1.72,-0.7,color);                        // main body
+  b.box(2.15,1.5,1.7,0,1.32,6.35,color,0.34,0,0);                 // sloped nose
+  b.box(2.0,0.75,0.9,0,0.62,6.75,color,0.5,0,0);                  // lower nose
+  b.cyl(1.08,1.08,12.4,12,0,2.78,-0.7,0xe5e7eb,Math.PI/2,0,0);    // rounded roof
+  b.box(2.17,0.42,12.65,0,1.02,-0.7,0xfacc15);                    // livery stripe
+  b.box(2.17,0.14,12.65,0,2.52,-0.7,0xffffff);                    // pinstripe
+  b.box(1.9,0.55,13.2,0,0.38,-0.4,0x2f3742);                      // skirt
+  // cab front
+  b.box(1.78,0.92,0.12,0,2.18,6.62,glass,0.34,0,0);               // windshield
+  b.box(0.07,0.92,0.14,0,2.18,6.64,dark,0.34,0,0);                // windshield divider
+  b.box(1.15,0.34,0.1,0,2.86,6.28,dark,0.34,0,0);                 // destination sign
+  b.box(0.95,0.2,0.11,0,2.86,6.3,0xffb020,0.34,0,0);              // sign glow
+  [-0.78,0.78].forEach(function(x){
+    b.cyl(0.17,0.17,0.1,12,x,1.18,7.12,dark,Math.PI/2-0.34,0,0);  // headlight housing
+    b.box(0.34,0.2,0.08,x,0.78,7.28,0xdc2626,0.5,0,0);           // tail marker
   });
-  var skirt=new THREE.Mesh(new THREE.BoxGeometry(1.9,0.5,13.6),lam(0x2f3742));skirt.position.y=0.25;g.add(skirt);
+  b.box(0.5,0.34,0.5,0,0.42,7.15,dark);                            // coupler
+  // sides: window band, doors with windows, vents, handles
+  [-1,1].forEach(function(s){
+    for(var i=0;i<6;i++){
+      var wz=-5.6+i*2.05;
+      b.box(0.08,0.72,1.35,s*1.09,2.08,wz,glass);
+      b.box(0.09,0.08,1.45,s*1.09,2.48,wz,0xffffff);
+    }
+    [-3.4,1.4].forEach(function(dz){
+      b.box(0.09,1.95,1.25,s*1.09,1.42,dz,0xd8dde3);              // double door
+      b.box(0.1,0.8,0.48,s*1.1,1.92,dz-0.3,glass);
+      b.box(0.1,0.8,0.48,s*1.1,1.92,dz+0.3,glass);
+      b.box(0.1,1.95,0.06,s*1.1,1.42,dz,dark);                    // door seam
+      b.box(0.1,0.3,0.08,s*1.1,1.25,dz-0.12,0x9aa0a8);            // handles
+      b.box(0.1,0.3,0.08,s*1.1,1.25,dz+0.12,0x9aa0a8);
+    });
+    for(var v=0;v<5;v++)b.box(0.07,0.07,0.85,s*1.09,0.72,-6.2+v*0.16,0x4b5563); // vents
+    b.box(0.07,0.5,2.2,s*1.09,0.68,3.6,0x4b5563);                 // equipment panel
+  });
+  // roof equipment + pantograph
+  [-4.2,-0.6,3.0].forEach(function(rz){b.box(1.25,0.34,2.0,0,3.62,rz,0x9aa0a8);
+    b.box(1.05,0.1,1.8,0,3.82,rz,0x6b7280)});
+  b.box(0.08,0.85,0.08,-0.45,3.95,-2.4,dark,0,0,0.5);
+  b.box(0.08,0.85,0.08,0.45,3.95,-2.4,dark,0,0,-0.5);
+  b.box(1.5,0.07,0.34,0,4.38,-2.4,dark);
+  // bogies + wheels
+  [-4.9,4.4].forEach(function(bz){
+    b.box(1.8,0.5,2.6,0,0.42,bz,dark);
+    [-0.85,0.85].forEach(function(bx){[-0.85,0.85].forEach(function(oz){
+      b.cyl(0.34,0.34,0.16,12,bx,0.34,bz+oz,0x111827,0,0,Math.PI/2);
+      b.cyl(0.14,0.14,0.18,8,bx,0.34,bz+oz,0x6b7280,0,0,Math.PI/2);
+    })});
+  });
+  var g=new THREE.Group();g.add(b.build());
+  [-0.78,0.78].forEach(function(x){                                // glowing headlights
+    var hl=new THREE.Mesh(new THREE.CircleGeometry(0.13,12),
+      new THREE.MeshBasicMaterial({color:0xfff7cc}));
+    hl.position.set(x,1.2,7.18);hl.rotation.x=-0.34;g.add(hl);
+  });
   return g;
 }
+
 var pools={barrier:[],overhead:[],train:[]};
 var trainColors=[0xdc2626,0x2563eb,0x059669,0x7c3aed];
 for(var pi=0;pi<10;pi++){var bm=barrierMesh();bm.visible=false;scene.add(bm);pools.barrier.push(bm)}
@@ -506,13 +701,15 @@ function animate(){
   // scenery recycle
   var scroll=S.mode==='run'?S.dist:menuT*2.2;
   layoutSleepers(scroll);
-  buildings.forEach(function(b){
-    b.position.z+= (S.mode==='run'?S.speed*dt:dt*2.2);
-    if(b.position.z>26)b.position.z-=26*9.5/2+40;
+  var dz=S.mode==='run'?S.speed*dt:dt*2.2;
+  scrollers.forEach(function(sc){
+    sc.obj.position.z+=dz;
+    if(sc.obj.position.z>sc.limit)sc.obj.position.z-=sc.wrap;
   });
-  lamps.forEach(function(l){
-    l.position.z+=(S.mode==='run'?S.speed*dt:dt*2.2);
-    if(l.position.z>16)l.position.z-=132;
+  signalLights.forEach(function(sl){
+    var on=Math.floor(menuT*1.4+sl.phase)%2===0;
+    sl.red.color.setHex(on?0xff4444:0x7f1d1d);
+    sl.grn.color.setHex(on?0x14532d:0x22ff88);
   });
   clouds.forEach(function(cl){
     cl.position.z+=dt*1.1;if(cl.position.z>24)cl.position.z=-140;
