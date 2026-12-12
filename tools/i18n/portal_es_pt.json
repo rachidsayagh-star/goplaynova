@@ -935,6 +935,26 @@
      "Esporte"
     ]
    }
+  },
+  "cake-atelier-studio": {
+   "desc": {
+    "es": "Decora pasteles de ensueño en 72 pedidos en 6 pastelerías, desbloquea glaseados y adornos y guarda tus creaciones libres.",
+    "pt": "Decore bolos de sonho em 72 encomendas em 6 pastelarias, desbloqueie coberturas e decorações e guarde criações livres."
+   },
+   "tags": {
+    "es": [
+     "Decorar Pasteles",
+     "72 Pedidos",
+     "6 Pastelerías",
+     "Estilo Libre"
+    ],
+    "pt": [
+     "Decorar Bolos",
+     "72 Encomendas",
+     "6 Pastelarias",
+     "Estilo Livre"
+    ]
+   }
   }
  },
  "lang_names": {
