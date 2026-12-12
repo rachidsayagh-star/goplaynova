@@ -262,13 +262,18 @@ GAMES = [
     ("nova-drift-trials", "Nova Drift Trials", ["racing"], 5, True,
      {"en": ['Drift Racing', 'Time Trial', '60 Tracks', 'Ghost Lap', 'Daily Track'], "ar": ['سباق انزلاق', 'ضد الساعة', '60 مسارًا', 'لفة شبحية', 'مسار يومي'], "fr": ['Course Drift', 'Contre-la-montre', '60 Circuits', 'Tour Fantôme', 'Circuit du Jour']},
      {"en": 'Top-down drift time trials: 60 tracks, 6 worlds, ghost laps, medals and cups.', "ar": 'سباقات انزلاق ضد الساعة من الأعلى: 60 مسارًا و6 عوالم ولفات شبحية وميداليات وكؤوس.', "fr": 'Contre-la-montre de dérapage vu du dessus : 60 circuits, 6 mondes, fantômes, médailles et coupes.'}),
+    ("salon-makeover-studio", "Salon Makeover Studio", ["girls"], 5, True,
+     {"en": ['Makeup Salon', 'Hair Salon', '48 Clients', 'Daily Look'], "ar": ['مكياج', 'صالون شعر', '48 زبونة', 'إطلالة يومية'], "fr": ['Maquillage', 'Salon de coiffure', '48 clientes', 'Look du jour']},
+     {"en": 'Style 48 clients across 6 salons: hairstyles, makeup, nails, outfits and a daily look.',
+      "ar": 'صمّمي إطلالات 48 زبونة في 6 صالونات: تسريحات شعر ومكياج وأظافر وأزياء وإطلالة يومية.',
+      "fr": 'Coiffez et maquillez 48 clientes dans 6 salons : coiffures, maquillage, ongles, tenues et look du jour.'}),
 ]
 GAME = {g[0]: g for g in GAMES}
 SELECTION = ["jewel-quest", "subway-sprint", "bubble-pop-kingdom", "capybara-tycoon",
              "snake-arena", "knife-master", "fruit-merge", "mahjong-garden"]
 MOST_PLAYED = ["jewel-quest", "subway-sprint", "bubble-pop-kingdom", "mahjong-garden",
                "solitaire-royal", "snake-arena", "knife-master", "capybara-tycoon"]
-NEWEST = ["nova-drift-trials", "nova-golf-masters", "garden-gems", "mahjong-temple", "crystal-kingdoms", "museum-of-secrets", "word-groups", "nova-party-cards", "canyon-rally", "beat-maker-studio", "escape-room-mysteries", "coloring-book-studio", "penalty-kings", "monkey-mart-tycoon", "arrow-escape", "territory-io-arena", "hill-climb-nova", "burger-empire", "monster-survivors", "tower-defense-kingdom", "hidden-treasure", "fashion-studio", "parking-master", "basketball-duel", "word-quest", "capybara-tycoon", "screw-sort-master", "snake-arena",
+NEWEST = ["salon-makeover-studio", "nova-drift-trials", "nova-golf-masters", "garden-gems", "mahjong-temple", "crystal-kingdoms", "museum-of-secrets", "word-groups", "nova-party-cards", "canyon-rally", "beat-maker-studio", "escape-room-mysteries", "coloring-book-studio", "penalty-kings", "monkey-mart-tycoon", "arrow-escape", "territory-io-arena", "hill-climb-nova", "burger-empire", "monster-survivors", "tower-defense-kingdom", "hidden-treasure", "fashion-studio", "parking-master", "basketball-duel", "word-quest", "capybara-tycoon", "screw-sort-master", "snake-arena",
           "knife-master", "fruit-merge", "block-nova"]
 
 # slug -> tint, icon svg path, names, short desc, long desc per lang

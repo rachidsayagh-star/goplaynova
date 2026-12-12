@@ -767,6 +767,26 @@
     "es": "Contrarreloj de derapes cenital: 60 circuitos, 6 mundos, fantasmas, medallas y copas.",
     "pt": "Contrarrelógio de derape visto de cima: 60 pistas, 6 mundos, fantasmas, medalhas e taças."
    }
+  },
+  "salon-makeover-studio": {
+   "tags": {
+    "es": [
+     "Maquillaje",
+     "Peluquería",
+     "48 clientas",
+     "Look diario"
+    ],
+    "pt": [
+     "Maquilhagem",
+     "Cabeleireiro",
+     "48 clientes",
+     "Look diário"
+    ]
+   },
+   "desc": {
+    "es": "Peina y maquilla a 48 clientas en 6 salones: peinados, maquillaje, uñas, atuendos y look diario.",
+    "pt": "Penteia e maquila 48 clientes em 6 salões: penteados, maquilhagem, unhas, roupas e look diário."
+   }
   }
  },
  "lang_names": {

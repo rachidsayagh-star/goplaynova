@@ -1,0 +1,123 @@
+# -*- coding: utf-8 -*-
+SEO = {
+'en': dict(
+ title='Salon Makeover Studio — Free Makeup & Hair Salon Game for Girls Online | GoPlayNova',
+ desc='Play Salon Makeover Studio free online: style 48 clients with hairstyles, makeup, nails and accessories across 6 beautiful salons. Free girls game, no download, no sign-up!',
+ keywords='free online games, free games for girls, makeup game, hair salon game, makeover game, dress up game, beauty salon game, play free online',
+ h1='Salon Makeover Studio — Hair & Makeup Salon Game',
+ intro=[
+  'Welcome to Salon Makeover Studio, a free online makeover game for girls where you run your own beauty salon. Forty-eight clients visit your studio across six themed salons — from a pastel Parisian parlour to a royal palace — and each one dreams of a special look. Choose her hairstyle and hair colour, apply makeup, paint her nails, add accessories and outfit accents, then reveal the finished look and earn up to three stars.',
+  'Every client card gives you hints about the look she wants: maybe blonde waves with glam red lipstick for Hollywood, or purple braids and freckle-coral makeup for the beach. Match the request closely to score a perfect 100, earn coins, and unlock new hairstyles, makeup palettes, nail colours and salon decor. With 41 styling options to combine, no two looks ever need to be the same.',
+  'Salon Makeover Studio is one of the free games on GoPlayNova that you can play instantly in your browser — no download, no installation and no sign-up. A seeded daily client arrives every day with a calendar and streak gifts, star chests reward your progress, and Free Style mode lets you create any look you love and save a photo of it. Your progress is saved automatically on your device.'],
+ how_title='How to play Salon Makeover Studio',
+ how=[
+  'Pick a client from the Client Book, or press Continue to meet the next guest. Read her request card: the hint chips tell you part of the look she is dreaming of.',
+  'Use the five tools at the bottom — Hair, Makeup, Nails, Style and Salon — and tap options to try them on your model instantly. Locked items can be unlocked with coins you earn.',
+  'When the look feels right, press Reveal Look. You are scored on hair, makeup, nails, style and salon match, from one to three stars, with coins for every happy client.',
+  'Come back daily for the Daily Client, keep your streak alive for gifts, open star chests as your star total grows, and use Free Style to design looks freely and save photos to your gallery.'],
+ faq_title='Frequently asked questions',
+ faq=[
+  ('What is Salon Makeover Studio?', 'It is a free hair and makeup salon game for girls: style 48 clients across 6 themed salons, match their requested looks, earn stars and coins, and unlock new hairstyles, makeup, nail colours, accessories and decor.'),
+  ('Is Salon Makeover Studio free to play?', 'Yes. Like all free online games on GoPlayNova, it costs nothing, needs no download and no account. Just open the page and start styling.'),
+  ('Can I play on my phone?', 'Yes — the game is designed for phones with touch controls and a fullscreen mode, and it also works beautifully on tablet and desktop.'),
+  ('How do I earn three stars?', 'Match the client’s request as closely as possible in all five categories: hair, makeup, nails, style and salon. The hint chips on her card point you toward her dream look, and matching colour families also earns partial points.'),
+  ('What is the Daily Client?', 'Every day a new seeded client arrives with a unique request. Finish her look to grow your streak, earn gift coins, and fill your monthly calendar.'),
+  ('Can I save my looks?', 'Yes. In Free Style — and after any client reveal — you can save a photo of the look to your device or keep it in your in-game gallery.')],
+ related='More free games for girls'),
+'ar': dict(
+ title='استوديو تغيير الإطلالة — لعبة مكياج وصالون شعر مجانية للبنات أونلاين | GoPlayNova',
+ desc='العب استوديو تغيير الإطلالة مجانا أونلاين: صمم إطلالات 48 زبونة بتسريحات الشعر والمكياج والأظافر والإكسسوارات في 6 صالونات جميلة. لعبة مجانية للبنات بلا تحميل وبلا تسجيل!',
+ keywords='ألعاب مجانية, لعبة مجانية أونلاين, ألعاب بنات, لعبة مكياج, لعبة صالون شعر, لعبة تغيير إطلالة, لعبة تلبيس, ألعاب مجانية أونلاين',
+ h1='استوديو تغيير الإطلالة — لعبة صالون الشعر والمكياج',
+ intro=[
+  'مرحبا بك في استوديو تغيير الإطلالة، لعبة مجانية أونلاين للبنات تديرين فيها صالون الجمال الخاص بك. تزورك ثمان وأربعون زبونة في ستة صالونات ذات طابع خاص — من صالون باريسي وردي إلى قصر ملكي — وكل واحدة تحلم بإطلالة مميزة. اختاري تسريحة شعرها ولونه، وضعي المكياج، واطلي أظافرها، وأضيفي الإكسسوارات ولمسات الزي، ثم اكشفي الإطلالة النهائية واربحي حتى ثلاث نجوم.',
+  'تمنحك بطاقة كل زبونة تلميحات عن الإطلالة التي تريدها: ربما تموجات شقراء مع أحمر شفاه ساحر لهوليوود، أو ضفائر بنفسجية ومكياج مرجاني بالنمش للشاطئ. طابقي الطلب بدقة لتحققي 100 نقطة كاملة، واربحي العملات، وافتحي تسريحات ولوحات مكياج وألوان أظافر وديكورات صالون جديدة. ومع 41 خيار تصميم للدمج، لن تتشابه إطلالتان أبدا.',
+  'استوديو تغيير الإطلالة من الألعاب المجانية على GoPlayNova التي تلعبينها فورا في متصفحك — بلا تحميل وبلا تثبيت وبلا تسجيل. تصل زبونة يومية جديدة كل يوم مع تقويم وهدايا للسلسلة، وتكافئك صناديق النجوم على تقدمك، ويتيح لك الأسلوب الحر صنع أي إطلالة تحبينها وحفظ صورتها. ويُحفظ تقدمك تلقائيا على جهازك.'],
+ how_title='طريقة لعب استوديو تغيير الإطلالة',
+ how=[
+  'اختاري زبونة من دفتر الزبونات، أو اضغطي أكمل لمقابلة الضيفة التالية. اقرئي بطاقة طلبها: شرائح التلميح تخبرك بجزء من الإطلالة التي تحلم بها.',
+  'استخدمي الأدوات الخمس في الأسفل — الشعر والمكياج والأظافر والأسلوب والصالون — واضغطي الخيارات لتجربتها على عارضتك فورا. العناصر المقفلة تُفتح بالعملات التي تربحينها.',
+  'عندما تبدو الإطلالة مناسبة، اضغطي اكشف الإطلالة. تُقيَّمين على تطابق الشعر والمكياج والأظافر والأسلوب والصالون، من نجمة إلى ثلاث نجوم، مع عملات عن كل زبونة سعيدة.',
+  'عودي يوميا من أجل زبونة اليوم، وحافظي على سلسلتك من أجل الهدايا، وافتحي صناديق النجوم مع نمو مجموع نجومك، واستخدمي الأسلوب الحر لتصميم الإطلالات بحرية وحفظ الصور في معرضك.'],
+ faq_title='الأسئلة الشائعة',
+ faq=[
+  ('ما هي لعبة استوديو تغيير الإطلالة؟', 'هي لعبة صالون شعر ومكياج مجانية للبنات: صممي إطلالات 48 زبونة في 6 صالونات، وطابقي الإطلالات المطلوبة، واربحي النجوم والعملات، وافتحي تسريحات ومكياجا وألوان أظافر وإكسسوارات وديكورات جديدة.'),
+  ('هل اللعبة مجانية؟', 'نعم. ككل الألعاب المجانية أونلاين على GoPlayNova، لا تكلف شيئا ولا تحتاج تحميلا ولا حسابا. افتحي الصفحة وابدئي التصفيف.'),
+  ('هل أستطيع اللعب على هاتفي؟', 'نعم — اللعبة مصممة للهواتف باللمس مع وضع ملء الشاشة، وتعمل أيضا بشكل جميل على الجهاز اللوحي والحاسوب.'),
+  ('كيف أربح ثلاث نجوم؟', 'طابقي طلب الزبونة بأقرب ما يمكن في الفئات الخمس: الشعر والمكياج والأظافر والأسلوب والصالون. شرائح التلميح على بطاقتها ترشدك إلى إطلالة أحلامها، ومطابقة عائلات الألوان تمنحك نقاطا جزئية أيضا.'),
+  ('ما هي زبونة اليوم؟', 'كل يوم تصل زبونة جديدة بطلب فريد. أكملي إطلالتها لتنمية سلسلتك وربح عملات الهدايا وملء تقويمك الشهري.'),
+  ('هل أستطيع حفظ إطلالاتي؟', 'نعم. في الأسلوب الحر — وبعد كشف أي إطلالة — تستطيعين حفظ صورة الإطلالة على جهازك أو الاحتفاظ بها في معرض اللعبة.')],
+ related='المزيد من الألعاب المجانية للبنات'),
+'fr': dict(
+ title='Salon Makeover Studio — Jeu de maquillage et salon de coiffure gratuit pour filles | GoPlayNova',
+ desc='Joue à Salon Makeover Studio gratuitement en ligne : coiffe et maquille 48 clientes avec coiffures, maquillage, ongles et accessoires dans 6 salons magnifiques. Jeu gratuit pour filles, sans téléchargement ni inscription !',
+ keywords='jeux gratuits en ligne, jeux gratuits pour filles, jeu de maquillage, jeu de salon de coiffure, jeu de relooking, jeu d’habillage, jouer gratuitement',
+ h1='Salon Makeover Studio — Salon de coiffure et maquillage',
+ intro=[
+  'Bienvenue dans Salon Makeover Studio, un jeu de relooking gratuit en ligne pour filles où tu tiens ton propre salon de beauté. Quarante-huit clientes visitent ton studio dans six salons à thème — d’un salon parisien pastel à un palais royal — et chacune rêve d’un look spécial. Choisis sa coiffure et sa couleur de cheveux, applique le maquillage, vernis ses ongles, ajoute accessoires et touches de tenue, puis révèle le look final et gagne jusqu’à trois étoiles.',
+  'La carte de chaque cliente te donne des indices sur le look souhaité : peut-être des ondes blondes avec un rouge à lèvres glamour pour Hollywood, ou des tresses violettes et un maquillage corail pour la plage. Réponds précisément à la demande pour marquer 100 points, gagner des pièces et débloquer nouvelles coiffures, palettes de maquillage, couleurs d’ongles et décors. Avec 41 options à combiner, aucun look ne se ressemble.',
+  'Salon Makeover Studio fait partie des jeux gratuits de GoPlayNova, jouables instantanément dans ton navigateur — sans téléchargement, sans installation et sans inscription. Une cliente quotidienne arrive chaque jour avec calendrier et cadeaux de série, les coffres étoilés récompensent ta progression, et le style libre te laisse créer le look que tu aimes et en enregistrer une photo. Ta progression est sauvegardée automatiquement.'],
+ how_title='Comment jouer à Salon Makeover Studio',
+ how=[
+  'Choisis une cliente dans le Livre des clientes, ou appuie sur Continuer pour rencontrer la prochaine invitée. Lis sa carte de demande : les indices révèlent une partie du look de ses rêves.',
+  'Utilise les cinq outils en bas — Cheveux, Maquillage, Ongles, Style et Salon — et touche les options pour les essayer instantanément. Les objets verrouillés se débloquent avec les pièces gagnées.',
+  'Quand le look te semble parfait, appuie sur Révéler le look. Tu es notée sur les cheveux, le maquillage, les ongles, le style et le salon, d’une à trois étoiles, avec des pièces pour chaque cliente ravie.',
+  'Reviens chaque jour pour la cliente du jour, garde ta série pour les cadeaux, ouvre les coffres étoilés et utilise le style libre pour créer librement et sauvegarder tes photos.'],
+ faq_title='Questions fréquentes',
+ faq=[
+  ('Qu’est-ce que Salon Makeover Studio ?', 'Un jeu gratuit de salon de coiffure et maquillage pour filles : 48 clientes dans 6 salons à thème, des looks à assortir, des étoiles et pièces à gagner, et de nouvelles coiffures, maquillages, ongles, accessoires et décors à débloquer.'),
+  ('Le jeu est-il gratuit ?', 'Oui. Comme tous les jeux gratuits en ligne de GoPlayNova, il ne coûte rien, sans téléchargement ni compte. Ouvre la page et commence à coiffer.'),
+  ('Puis-je jouer sur mon téléphone ?', 'Oui — le jeu est conçu pour le tactile avec un mode plein écran, et fonctionne aussi très bien sur tablette et ordinateur.'),
+  ('Comment gagner trois étoiles ?', 'Réponds au plus près à la demande dans les cinq catégories : cheveux, maquillage, ongles, style et salon. Les indices sur la carte te guident, et les familles de couleurs assorties rapportent aussi des points.'),
+  ('Qu’est-ce que la cliente du jour ?', 'Chaque jour, une nouvelle cliente arrive avec une demande unique. Termine son look pour allonger ta série, gagner des pièces cadeau et remplir ton calendrier mensuel.'),
+  ('Puis-je enregistrer mes looks ?', 'Oui. En style libre — et après chaque révélation — tu peux enregistrer une photo du look sur ton appareil ou la garder dans ta galerie.')],
+ related='Plus de jeux gratuits pour filles'),
+'es': dict(
+ title='Salon Makeover Studio — Juego gratis de maquillaje y peluquería para chicas online | GoPlayNova',
+ desc='Juega a Salon Makeover Studio gratis online: peina y maquilla a 48 clientas con peinados, maquillaje, uñas y accesorios en 6 salones preciosos. ¡Juego gratis para chicas, sin descargar y sin registro!',
+ keywords='juegos gratis online, juegos gratis para chicas, juego de maquillaje, juego de peluquería, juego de cambio de imagen, juego de vestir, jugar gratis',
+ h1='Salon Makeover Studio — Salón de peluquería y maquillaje',
+ intro=[
+  'Bienvenida a Salon Makeover Studio, un juego gratis online de cambio de imagen para chicas donde diriges tu propio salón de belleza. Cuarenta y ocho clientas visitan tu estudio en seis salones temáticos — de un salón parisino pastel a un palacio real — y cada una sueña con un look especial. Elige su peinado y color de pelo, aplica el maquillaje, pinta sus uñas, añade accesorios y detalles de atuendo, revela el look final y gana hasta tres estrellas.',
+  'La tarjeta de cada clienta te da pistas sobre el look que quiere: quizá ondas rubias con labial rojo glamour para Hollywood, o trenzas moradas y maquillaje coral con pecas para la playa. Cumple la petición con precisión para lograr 100 puntos, ganar monedas y desbloquear nuevos peinados, paletas de maquillaje, colores de uñas y decoración. Con 41 opciones para combinar, ningún look tiene que repetirse.',
+  'Salon Makeover Studio es uno de los juegos gratis de GoPlayNova que juegas al instante en tu navegador, sin descargar, sin instalar y sin registrarte. Cada día llega una clienta diaria con calendario y regalos de racha, los cofres de estrellas premian tu progreso y el estilo libre te deja crear el look que te encante y guardar una foto. Tu progreso se guarda automáticamente en tu dispositivo.'],
+ how_title='Cómo jugar a Salon Makeover Studio',
+ how=[
+  'Elige una clienta del Libro de clientas o pulsa Continuar para conocer a la siguiente invitada. Lee su tarjeta de petición: las pistas te cuentan parte del look que sueña.',
+  'Usa las cinco herramientas de abajo — Pelo, Maquillaje, Uñas, Estilo y Salón — y toca las opciones para probarlas al instante. Los objetos bloqueados se desbloquean con las monedas que ganes.',
+  'Cuando el look te convenza, pulsa Revelar look. Se puntúa pelo, maquillaje, uñas, estilo y salón, de una a tres estrellas, con monedas por cada clienta feliz.',
+  'Vuelve cada día por la clienta del día, mantén tu racha para los regalos, abre cofres de estrellas y usa el estilo libre para diseñar sin límites y guardar fotos en tu galería.'],
+ faq_title='Preguntas frecuentes',
+ faq=[
+  ('¿Qué es Salon Makeover Studio?', 'Es un juego gratis de peluquería y maquillaje para chicas: 48 clientas en 6 salones temáticos, looks que combinar, estrellas y monedas que ganar, y nuevos peinados, maquillaje, uñas, accesorios y decoración que desbloquear.'),
+  ('¿Es gratis jugar?', 'Sí. Como todos los juegos gratis online de GoPlayNova, no cuesta nada y no necesita descarga ni cuenta. Abre la página y empieza a peinar.'),
+  ('¿Puedo jugar en el móvil?', 'Sí: está diseñado para pantallas táctiles con modo de pantalla completa, y también funciona de maravilla en tableta y ordenador.'),
+  ('¿Cómo gano tres estrellas?', 'Cumple la petición de la clienta lo mejor posible en las cinco categorías: pelo, maquillaje, uñas, estilo y salón. Las pistas de su tarjeta te guían, y combinar familias de colores también da puntos parciales.'),
+  ('¿Qué es la clienta del día?', 'Cada día llega una clienta nueva con una petición única. Termina su look para alargar tu racha, ganar monedas de regalo y llenar tu calendario mensual.'),
+  ('¿Puedo guardar mis looks?', 'Sí. En estilo libre — y tras revelar cualquier look — puedes guardar una foto en tu dispositivo o conservarla en tu galería del juego.')],
+ related='Más juegos gratis para chicas'),
+'pt': dict(
+ title='Salon Makeover Studio — Jogo grátis de maquilhagem e salão de cabeleireiro para meninas online | GoPlayNova',
+ desc='Joga Salon Makeover Studio grátis online: penteia e maquila 48 clientes com penteados, maquilhagem, unhas e acessórios em 6 salões lindos. Jogo grátis para meninas, sem descarregar e sem registo!',
+ keywords='jogos grátis online, jogos grátis para meninas, jogo de maquilhagem, jogo de cabeleireiro, jogo de mudança de visual, jogo de vestir, jogar grátis',
+ h1='Salon Makeover Studio — Salão de cabeleireiro e maquilhagem',
+ intro=[
+  'Bem-vinda ao Salon Makeover Studio, um jogo grátis online de mudança de visual para meninas onde geres o teu próprio salão de beleza. Quarenta e oito clientes visitam o teu estúdio em seis salões temáticos — de um salão parisiense pastel a um palácio real — e cada uma sonha com um visual especial. Escolhe o penteado e a cor do cabelo, aplica a maquilhagem, pinta as unhas, junta acessórios e detalhes de roupa, revela o visual final e ganha até três estrelas.',
+  'O cartão de cada cliente dá-te dicas do visual que ela quer: talvez ondas loiras com batom vermelho glamour para Hollywood, ou tranças roxas e maquilhagem coral com sardas para a praia. Cumpre o pedido com precisão para marcares 100 pontos, ganhares moedas e desbloqueares novos penteados, paletas de maquilhagem, cores de unhas e decoração. Com 41 opções para combinar, nenhum visual precisa de se repetir.',
+  'Salon Makeover Studio é um dos jogos grátis da GoPlayNova que jogas instantaneamente no navegador — sem descarregar, sem instalar e sem registo. Todos os dias chega uma cliente diária com calendário e presentes de sequência, os baús de estrelas recompensam o teu progresso e o estilo livre deixa-te criar o visual que adorares e guardar uma foto. O teu progresso fica guardado automaticamente no dispositivo.'],
+ how_title='Como jogar Salon Makeover Studio',
+ how=[
+  'Escolhe uma cliente do Livro de clientes ou prime Continuar para conheceres a próxima convidada. Lê o cartão de pedido: as dicas contam parte do visual com que ela sonha.',
+  'Usa as cinco ferramentas em baixo — Cabelo, Maquilhagem, Unhas, Estilo e Salão — e toca nas opções para as experimentares de imediato. Os itens bloqueados desbloqueiam-se com as moedas que ganhares.',
+  'Quando o visual te parecer certo, prime Revelar visual. És avaliada em cabelo, maquilhagem, unhas, estilo e salão, de uma a três estrelas, com moedas por cada cliente feliz.',
+  'Volta todos os dias para a cliente do dia, mantém a sequência para os presentes, abre baús de estrelas e usa o estilo livre para criares sem limites e guardares fotos na galeria.'],
+ faq_title='Perguntas frequentes',
+ faq=[
+  ('O que é Salon Makeover Studio?', 'É um jogo grátis de cabeleireiro e maquilhagem para meninas: 48 clientes em 6 salões temáticos, visuais para combinar, estrelas e moedas para ganhar, e novos penteados, maquilhagem, unhas, acessórios e decoração para desbloquear.'),
+  ('É grátis jogar?', 'Sim. Como todos os jogos grátis online da GoPlayNova, não custa nada e não precisa de descarga nem conta. Abre a página e começa a pentear.'),
+  ('Posso jogar no telemóvel?', 'Sim — foi desenhado para ecrãs táteis com modo de ecrã inteiro, e também funciona lindamente em tablet e computador.'),
+  ('Como ganho três estrelas?', 'Cumpre o pedido da cliente o melhor possível nas cinco categorias: cabelo, maquilhagem, unhas, estilo e salão. As dicas do cartão guiam-te, e combinar famílias de cores também dá pontos parciais.'),
+  ('O que é a cliente do dia?', 'Todos os dias chega uma cliente nova com um pedido único. Termina o visual dela para alongares a sequência, ganhares moedas de presente e preencheres o calendário mensal.'),
+  ('Posso guardar os meus visuais?', 'Sim. No estilo livre — e depois de revelares qualquer visual — podes guardar uma foto no dispositivo ou mantê-la na galeria do jogo.')],
+ related='Mais jogos grátis para meninas'),
+}
