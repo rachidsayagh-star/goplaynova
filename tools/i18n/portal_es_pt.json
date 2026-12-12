@@ -1667,6 +1667,28 @@
      "Busca Diária"
     ]
    }
+  },
+  "nova-tennis-masters": {
+   "desc": {
+    "es": "Arrastra tu raqueta, logra golpes perfectos y gana 60 partidos en 6 pistas.",
+    "pt": "Arraste sua raquete, acerte golpes perfeitos e vença 60 partidas em 6 quadras."
+   },
+   "tags": {
+    "es": [
+     "Tenis",
+     "Deporte",
+     "60 partidos",
+     "Partido diario",
+     "Raqueta"
+    ],
+    "pt": [
+     "Tênis",
+     "Esporte",
+     "60 partidas",
+     "Partida diária",
+     "Raquete"
+    ]
+   }
   }
  },
  "lang_names": {
