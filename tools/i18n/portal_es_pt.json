@@ -1021,6 +1021,26 @@
      "Palavra do Dia"
     ]
    }
+  },
+  "crystal-columns-gem-drop": {
+   "desc": {
+    "es": "¡Guía columnas de tres gemas, combina 3 en cualquier dirección y encadena combos en 120 cavernas de cristal!",
+    "pt": "Guie colunas de três gemas, combine 3 em qualquer direção e encadeie combos em 120 cavernas de cristal!"
+   },
+   "tags": {
+    "es": [
+     "Match 3",
+     "Caída de Gemas",
+     "120 Niveles",
+     "Cadenas"
+    ],
+    "pt": [
+     "Match 3",
+     "Queda de Gemas",
+     "120 Níveis",
+     "Cadeias"
+    ]
+   }
   }
  },
  "lang_names": {
