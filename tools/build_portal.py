@@ -46,6 +46,7 @@ LANG_NAMES = {
     "fr": {"en": "Anglais", "ar": "Arabe", "fr": "Français"},
 }
 ROW_CAP = 10  # max game cards per homepage row, then the PLUS/More tile
+ALL_GAMES_HOME_CAP = 20  # owner 2026-12-12: homepage All Games never grows past 20
 # Social accounts (owner, 2026-12-11): fill a URL here and re-run the
 # generator — that icon activates in the footer card on all portal pages
 # and joins the Organization sameAs JSON-LD. Empty = card stays hidden.
@@ -455,6 +456,63 @@ ARTICLES_UI = {
 for _l in LANGS:
     UI[_l].update(ARTICLES_UI[_l])
 
+# Dedicated All Games page (owner order 2026-12-12): homepage section is
+# capped at ALL_GAMES_HOME_CAP; the full catalogue lives on its own page.
+ALL_GAMES_UI = {
+ "en": dict(discover_all="Discover all games",
+   all_title="All Free Online Games — Play Instantly, No Download | GoPlayNova",
+   all_desc="Browse every free online game on GoPlayNova: puzzle, match-3, mahjong, cards, racing, arcade, girls, sports, strategy, hidden-object and word games. Play instantly in your browser — no download, no sign-up.",
+   all_intro="The complete GoPlayNova catalogue in one place: free online games for phone, tablet and desktop, from relaxing puzzles and match-3 adventures to racing, sports, strategy and word games. Every title plays instantly in your browser with no download and no sign-up, and new games are added all the time.",
+   all_faq_h="About our free online games",
+   all_q1="How many free games can I play here?", all_q2="Do the games work on mobile?",
+   all_q3="Are new games added regularly?",
+   all_a1="This page lists the whole catalogue, and it grows as new games are published. Use the categories or search to find a favourite fast.",
+   all_a2="Yes — every game is built phone-first with touch controls and a fullscreen mode, and also plays well on tablet and desktop.",
+   all_a3="Yes. We publish new free browser games regularly across all categories, so check back often for fresh titles."),
+ "ar": dict(discover_all="اكتشف جميع الألعاب",
+   all_title="جميع الألعاب المجانية على الإنترنت — العب فورًا بدون تحميل | GoPlayNova",
+   all_desc="تصفح جميع الألعاب المجانية على الإنترنت في GoPlayNova: ألغاز ومطابقة ثلاثية وماهجونغ وألعاب ورق وسباقات وآركيد وألعاب بنات ورياضة واستراتيجية وأشياء مخفية وكلمات. العب فورًا في متصفحك بدون تحميل وبدون تسجيل.",
+   all_intro="كتالوج GoPlayNova الكامل في مكان واحد: ألعاب مجانية على الإنترنت للهاتف والجهاز اللوحي والحاسوب، من الألغاز المريحة ومغامرات المطابقة الثلاثية إلى السباقات والرياضة والاستراتيجية وألعاب الكلمات. تعمل كل لعبة فورًا في متصفحك بدون تحميل وبدون تسجيل، وتُضاف ألعاب جديدة باستمرار.",
+   all_faq_h="حول ألعابنا المجانية على الإنترنت",
+   all_q1="كم عدد الألعاب المجانية التي يمكنني لعبها هنا؟", all_q2="هل تعمل الألعاب على الهاتف؟",
+   all_q3="هل تُضاف ألعاب جديدة بانتظام؟",
+   all_a1="تعرض هذه الصفحة الكتالوج كاملًا، ويكبر مع نشر ألعاب جديدة. استخدم التصنيفات أو البحث للوصول إلى لعبتك المفضلة بسرعة.",
+   all_a2="نعم — كل لعبة مصممة للهاتف أولًا بتحكم باللمس ووضع ملء الشاشة، وتعمل جيدًا على الجهاز اللوحي والحاسوب أيضًا.",
+   all_a3="نعم. ننشر ألعاب متصفح مجانية جديدة بانتظام في جميع التصنيفات، فعد إلينا كثيرًا لاكتشاف عناوين جديدة."),
+ "fr": dict(discover_all="Découvrez tous les jeux",
+   all_title="Tous les jeux gratuits en ligne — Jouez sans téléchargement | GoPlayNova",
+   all_desc="Parcourez tous les jeux gratuits en ligne de GoPlayNova : puzzle, match-3, mahjong, cartes, course, arcade, filles, sport, stratégie, objets cachés et jeux de mots. Jouez instantanément dans votre navigateur, sans téléchargement ni inscription.",
+   all_intro="Le catalogue complet de GoPlayNova au même endroit : des jeux gratuits en ligne pour mobile, tablette et ordinateur, des puzzles relaxants et aventures match-3 à la course, au sport, à la stratégie et aux jeux de mots. Chaque titre se joue instantanément dans votre navigateur, sans téléchargement ni inscription, et de nouveaux jeux arrivent régulièrement.",
+   all_faq_h="À propos de nos jeux gratuits en ligne",
+   all_q1="Combien de jeux gratuits puis-je jouer ici ?", all_q2="Les jeux fonctionnent-ils sur mobile ?",
+   all_q3="De nouveaux jeux sont-ils ajoutés régulièrement ?",
+   all_a1="Cette page présente tout le catalogue, qui grandit à chaque nouveau jeu publié. Utilisez les catégories ou la recherche pour trouver vite un favori.",
+   all_a2="Oui — chaque jeu est pensé mobile d'abord, avec contrôles tactiles et plein écran, et fonctionne aussi très bien sur tablette et ordinateur.",
+   all_a3="Oui. Nous publions régulièrement de nouveaux jeux de navigateur gratuits dans toutes les catégories, revenez souvent découvrir les nouveautés."),
+ "es": dict(discover_all="Descubre todos los juegos",
+   all_title="Todos los juegos gratis online — Juega sin descargar | GoPlayNova",
+   all_desc="Explora todos los juegos gratis online de GoPlayNova: puzles, match-3, mahjong, cartas, carreras, arcade, chicas, deportes, estrategia, objetos ocultos y juegos de palabras. Juega al instante en tu navegador, sin descargar y sin registrarte.",
+   all_intro="El catálogo completo de GoPlayNova en un solo lugar: juegos gratis online para móvil, tableta y ordenador, desde puzles relajantes y aventuras match-3 hasta carreras, deportes, estrategia y juegos de palabras. Cada título se juega al instante en tu navegador, sin descargar y sin registrarte, y añadimos juegos nuevos continuamente.",
+   all_faq_h="Sobre nuestros juegos gratis online",
+   all_q1="¿Cuántos juegos gratis puedo jugar aquí?", all_q2="¿Funcionan los juegos en el móvil?",
+   all_q3="¿Se añaden juegos nuevos con regularidad?",
+   all_a1="Esta página muestra todo el catálogo, que crece con cada juego nuevo publicado. Usa las categorías o el buscador para encontrar tu favorito rápidamente.",
+   all_a2="Sí: cada juego está pensado primero para el móvil, con controles táctiles y pantalla completa, y también funciona muy bien en tableta y ordenador.",
+   all_a3="Sí. Publicamos juegos de navegador gratis nuevos con regularidad en todas las categorías, así que vuelve a menudo para descubrir novedades."),
+ "pt": dict(discover_all="Descubra todos os jogos",
+   all_title="Todos os jogos grátis online — Jogue sem baixar | GoPlayNova",
+   all_desc="Explore todos os jogos grátis online do GoPlayNova: quebra-cabeças, match-3, mahjong, cartas, corrida, arcade, meninas, esportes, estratégia, objetos escondidos e jogos de palavras. Jogue instantaneamente no navegador, sem baixar e sem cadastro.",
+   all_intro="O catálogo completo do GoPlayNova em um só lugar: jogos grátis online para celular, tablet e computador, de quebra-cabeças relaxantes e aventuras match-3 a corrida, esportes, estratégia e jogos de palavras. Cada título joga instantaneamente no seu navegador, sem baixar e sem cadastro, e novos jogos são adicionados continuamente.",
+   all_faq_h="Sobre nossos jogos grátis online",
+   all_q1="Quantos jogos grátis posso jogar aqui?", all_q2="Os jogos funcionam no celular?",
+   all_q3="Novos jogos são adicionados regularmente?",
+   all_a1="Esta página lista todo o catálogo, que cresce a cada novo jogo publicado. Use as categorias ou a busca para encontrar um favorito rapidamente.",
+   all_a2="Sim — cada jogo é feito primeiro para celular, com controles de toque e tela cheia, e também funciona muito bem em tablet e computador.",
+   all_a3="Sim. Publicamos novos jogos de navegador grátis regularmente em todas as categorias, então volte sempre para descobrir novidades."),
+}
+for _l in LANGS:
+    UI[_l].update(ALL_GAMES_UI[_l])
+
 # ------------------------------------------------------------- helpers ----
 def esc(s):
     return html.escape(s, quote=True)
@@ -472,6 +530,9 @@ def game_dir(lang, slug):
 
 def cat_dir(lang, cat):
     return home_dir(lang) + "categories/" + cat + "/"
+
+def all_games_dir(lang):
+    return home_dir(lang) + "all-games/"
 
 def legal_path(lang, page):
     return home_dir(lang) + page + ".html"
@@ -660,7 +721,7 @@ def chrome(lang, from_dir, equiv):
   <nav class="drawer-nav">
     <a class="drawer-link" href="{home}#new-games">{section_icon('new_games')}<span>{esc(ui['new_games'])}</span></a>
     <a class="drawer-link" href="{home}#most-played">{section_icon('most_played')}<span>{esc(ui['most_played'])}</span></a>
-    <a class="drawer-link" href="{home}#all-games">{section_icon('all_games')}<span>{esc(ui['all_games'])}</span><span class="count">{len(GAMES)}</span></a>
+    <a class="drawer-link" href="{rel(from_dir, all_games_dir(lang))}">{section_icon('all_games')}<span>{esc(ui['all_games'])}</span><span class="count">{len(GAMES)}</span></a>
     <a class="drawer-link" href="{rel(from_dir, articles_dir(lang))}">{section_icon('articles')}<span>{esc(ui['articles'])}</span><span class="count">{len(ARTICLES)}</span></a>
     <div class="drawer-head-row"><span class="orn" aria-hidden="true"></span><h4>{esc(ui['categories'])}</h4><span class="orn" aria-hidden="true"></span></div>
     {drawer_cats}
@@ -701,7 +762,7 @@ def social_card(lang):
 def footer(lang, from_dir, social=True):
     ui = UI[lang]
     home = rel(from_dir, home_dir(lang))
-    cat_links = [(ui['most_played'], home + "#most-played"), (ui['all_games'], home + "#all-games"),
+    cat_links = [(ui['most_played'], home + "#most-played"), (ui['all_games'], rel(from_dir, all_games_dir(lang))),
                  (ui['articles'], rel(from_dir, articles_dir(lang)))] + \
         [(CATS[c][2][lang], rel(from_dir, cat_dir(lang, c))) for c in CAT_ORDER]
     cat_links.sort(key=lambda x: -len(x[0]))
@@ -789,7 +850,7 @@ def build_home(lang):
     equiv = {l: home_dir(l) for l in LANGS}
     sel = "".join(card(GAME[s], lang, from_dir, lazy=False) for s in SELECTION[:ROW_CAP])
     if len(SELECTION) > ROW_CAP:
-        sel += more_tile(lang, "#all-games")
+        sel += more_tile(lang, rel(from_dir, all_games_dir(lang)))
     fg = GAME["subway-sprint"]
     hero = f"""<section class="hero">
     <img class="hero-art" src="{thumb_url(fg[0], from_dir)}" alt="{esc(fg[1])}" width="1280" height="720" fetchpriority="high">
@@ -820,16 +881,16 @@ def build_home(lang):
     </section>""")
     new_row = "".join(card(GAME[s], lang, from_dir) for s in NEWEST[:ROW_CAP])
     if len(NEWEST) > ROW_CAP:
-        new_row += more_tile(lang, "#all-games")
+        new_row += more_tile(lang, rel(from_dir, all_games_dir(lang)))
     pop_row = "".join(card(GAME[s], lang, from_dir) for s in MOST_PLAYED[:ROW_CAP])
     if len(MOST_PLAYED) > ROW_CAP:
-        pop_row += more_tile(lang, "#all-games")
-    all_grid = "".join(card(g, lang, from_dir) for g in GAMES)
+        pop_row += more_tile(lang, rel(from_dir, all_games_dir(lang)))
+    all_grid = "".join(card(g, lang, from_dir) for g in GAMES[:ALL_GAMES_HOME_CAP])
     body = f"""<body>
 {chrome(lang, from_dir, equiv)}
 <main class="wrap">
   {hero}
-  <div class="all-games-cta"><a class="all-games-btn" href="#all-games">{section_icon_img('all_games', 'all-games-ico')}<span>{esc(ui['all_games'])}</span><span class="all-games-count">{len(GAMES)}</span></a></div>
+  <div class="all-games-cta"><a class="all-games-btn" href="{rel(from_dir, all_games_dir(lang))}">{section_icon_img('all_games', 'all-games-ico')}<span>{esc(ui['all_games'])}</span><span class="all-games-count">{len(GAMES)}</span></a></div>
   <section class="section selection">
     {section_head(ui['selection'], '<span class="free-badge">' + esc(ui['free_badge']) + '</span>')}
     {scroll_row(sel, lang)}
@@ -854,6 +915,7 @@ def build_home(lang):
   <section class="section" id="all-games">
     {section_head(ui['all_games'], '<span class="game-count">' + count_label(lang, len(GAMES)) + '</span>', icon_key='all_games')}
     <div class="grid">{all_grid}</div>
+    <div class="all-games-cta"><a class="all-games-btn" href="{rel(from_dir, all_games_dir(lang))}">{section_icon_img('all_games', 'all-games-ico')}<span>{esc(ui['discover_all'])}</span><span class="all-games-count">{len(GAMES)}</span></a></div>
   </section>
   <section class="seo-card">
     <h1>{esc(ui['seo_h1'])}</h1>
@@ -1080,6 +1142,49 @@ def article_head(lang, from_dir, equiv, title, desc, og_img, ld, og_type="websit
 <meta name="apple-mobile-web-app-capable" content="yes">
 {GA_SNIPPET}</head>"""
 
+def build_all_games(lang):
+    """Dedicated full-catalogue page (owner 2026-12-12). Homepage All Games
+    is capped at ALL_GAMES_HOME_CAP; every game lives here."""
+    ui = UI[lang]
+    from_dir = all_games_dir(lang)
+    equiv = {l: all_games_dir(l) for l in LANGS}
+    items = [{"@type": "ListItem", "position": i + 1,
+              "url": "%s/%s" % (BASE, game_dir(lang, g[0])), "name": g[1]}
+             for i, g in enumerate(GAMES)]
+    ld = json.dumps({"@context": "https://schema.org", "@type": "CollectionPage",
+                     "name": ui["all_title"], "description": ui["all_desc"],
+                     "url": "%s/%s" % (BASE, from_dir), "inLanguage": lang,
+                     "mainEntity": {"@type": "ItemList", "itemListElement": items}},
+                    ensure_ascii=False)
+    og_img = MEDIA_BASE + "/" + thumb(GAMES[0][0])
+    head = article_head(lang, from_dir, equiv, ui["all_title"], ui["all_desc"], og_img, ld)
+    chips = "".join('<a class="chip" href="%s">%s</a>' % (rel(from_dir, cat_dir(lang, c)), esc(CATS[c][2][lang]))
+                    for c in CAT_ORDER if cat_games(c))
+    grid = "".join(card(g, lang, from_dir) for g in GAMES)
+    faq = "".join("<h3>%s</h3><p>%s</p>" % (esc(q), esc(a)) for q, a in [
+        (ui["all_q1"], ui["all_a1"]), (ui["all_q2"], ui["all_a2"]),
+        (ui["all_q3"], ui["all_a3"]), (ui["faq_q4"], ui["faq_a4"])])
+    body = f"""<body>
+{chrome(lang, from_dir, equiv)}
+<main class="wrap">
+  <section class="cat-hero" style="--tint:#22d3ee">
+    {section_icon('all_games')}
+    <div class="title-row"><span class="orn" aria-hidden="true"></span><h1>{esc(ui['all_games'])}</h1><span class="orn" aria-hidden="true"></span></div>
+    <p class="cat-hero-desc">{esc(ui['all_intro'])}</p>
+    <span class="game-count">{count_label(lang, len(GAMES))}</span>
+  </section>
+  <div class="chips chips-scroll">{chips}</div>
+  <section class="section"><div class="grid">{grid}</div></section>
+  <section class="seo-card"><h2>{esc(ui['all_faq_h'])}</h2>{faq}</section>
+</main>
+{footer(lang, from_dir)}
+{scripts(from_dir)}
+{views_script()}
+</body>
+</html>
+"""
+    write(from_dir + "index.html", head + "\n" + body)
+
 def build_articles_index(lang):
     ui = UI[lang]
     from_dir = articles_dir(lang)
@@ -1130,7 +1235,7 @@ def render_article_body(art, lang, from_dir):
 def article_cta(lang, from_dir):
     """Prominent portal CTA on article pages (owner order 2026-12-11):
     Google arrivals via an article must discover this is a games portal."""
-    href = rel(from_dir, home_dir(lang)) + "#all-games"
+    href = rel(from_dir, all_games_dir(lang))
     return ('<div class="art-cta"><a class="all-games-btn" href="%s">%s'
             '<span>%s</span><span class="all-games-count">%d</span></a></div>'
             % (href, section_icon_img('all_games', 'all-games-ico'),
@@ -1192,6 +1297,7 @@ def build_article(lang, art):
 def build_sitemap():
     groups = []
     groups.append(({l: home_dir(l) for l in LANGS}, "1.0"))
+    groups.append(({l: all_games_dir(l) for l in LANGS}, "0.9"))
     for c in CAT_ORDER:
         groups.append(({l: cat_dir(l, c) for l in LANGS}, "0.8"))
     for g in GAMES:
@@ -1224,6 +1330,7 @@ def build_sitemap():
 def main():
     for lang in LANGS:
         build_home(lang)
+        build_all_games(lang)
         for cat in CAT_ORDER:
             build_category(lang, cat)
         for page in LEGAL_PAGES:
