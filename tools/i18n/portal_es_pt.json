@@ -1497,6 +1497,28 @@
      "Partida diária"
     ]
    }
+  },
+  "hearts-royal-masters": {
+   "desc": {
+    "es": "Esquiva corazones y la Reina de Picas en 60 mesas reales contra 3 rivales IA.",
+    "pt": "Desvie das copas e da Dama de Espadas em 60 mesas reais contra 3 rivais IA."
+   },
+   "tags": {
+    "es": [
+     "Corazones",
+     "Cartas",
+     "Reina de Picas",
+     "60 Mesas",
+     "Vs IA"
+    ],
+    "pt": [
+     "Copas",
+     "Cartas",
+     "Dama de Espadas",
+     "60 Mesas",
+     "Vs IA"
+    ]
+   }
   }
  },
  "lang_names": {
