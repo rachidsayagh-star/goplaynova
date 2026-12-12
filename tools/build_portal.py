@@ -304,13 +304,16 @@ GAMES = [
     ("crystal-columns-gem-drop", "Crystal Columns: Gem Drop", ["match-3"], 5, True,
      {"en": ['Match 3', '120 Caverns', 'Daily Drop', 'Chain Combos'], "ar": ['مطابقة 3', '120 كهفًا', 'إسقاط اليوم', 'سلاسل'], "fr": ['Match 3', '120 Cavernes', 'Chute du Jour', 'Chaînes']},
      {"en": 'Guide falling columns of three gems, match 3 in any direction and chain combos across 120 crystal caverns.', "ar": 'وجّه أعمدة ساقطة من ثلاث جواهر، وطابِق 3 في أي اتجاه، وسلسِل المجموعات عبر 120 كهفًا بلوريًا.', "fr": "Guidez des colonnes de trois gemmes, alignez-en 3 dans toutes les directions et enchaînez les combos dans 120 cavernes de cristal."}),
+    ("mahjong-memory-lantern-pairs", "Mahjong Memory: Lantern Pairs", ["mahjong"], 5, True,
+     {"en": ['Memory Pairs', '120 Levels', 'Daily Board', 'Golden Pair'], "ar": ['أزواج الذاكرة', '120 مستوى', 'لوحة اليوم', 'الزوج الذهبي'], "fr": ['Paires Mémoire', '120 Niveaux', 'Plateau du Jour', 'Paire Dorée']},
+     {"en": 'Flip mahjong tiles, memorize the board and match every pair across 120 lantern-lit levels.', "ar": 'اقلب بلاطات الماهجونغ، احفظ اللوحة وطابِق كل الأزواج عبر 120 مستوى مضاء بالفوانيس.', "fr": "Retournez les tuiles de mahjong, mémorisez le plateau et associez toutes les paires sur 120 niveaux aux lanternes."}),
 ]
 GAME = {g[0]: g for g in GAMES}
 SELECTION = ["jewel-quest", "subway-sprint", "bubble-pop-kingdom", "capybara-tycoon",
              "snake-arena", "knife-master", "fruit-merge", "mahjong-garden"]
 MOST_PLAYED = ["jewel-quest", "subway-sprint", "bubble-pop-kingdom", "mahjong-garden",
                "solitaire-royal", "snake-arena", "knife-master", "capybara-tycoon"]
-NEWEST = ["crystal-columns-gem-drop", "word-balloon-rescue", "royal-checkers-masters", "tripeaks-treasure-solitaire", "cake-atelier-studio", "nova-pool-masters", "mahjong-cube-crystal-dimensions", "hidden-cats-cozy-city", "chess-kingdom-masters", "tile-trio-treasures", "pyramid-peaks", "word-search-voyage", "salon-makeover-studio", "nova-drift-trials", "nova-golf-masters", "garden-gems", "mahjong-temple", "crystal-kingdoms", "museum-of-secrets", "word-groups", "nova-party-cards", "canyon-rally", "beat-maker-studio", "escape-room-mysteries", "coloring-book-studio", "penalty-kings", "monkey-mart-tycoon", "arrow-escape", "territory-io-arena", "hill-climb-nova", "burger-empire", "monster-survivors", "tower-defense-kingdom", "hidden-treasure", "fashion-studio", "parking-master", "basketball-duel", "word-quest", "capybara-tycoon", "screw-sort-master", "snake-arena",
+NEWEST = ["mahjong-memory-lantern-pairs", "crystal-columns-gem-drop", "word-balloon-rescue", "royal-checkers-masters", "tripeaks-treasure-solitaire", "cake-atelier-studio", "nova-pool-masters", "mahjong-cube-crystal-dimensions", "hidden-cats-cozy-city", "chess-kingdom-masters", "tile-trio-treasures", "pyramid-peaks", "word-search-voyage", "salon-makeover-studio", "nova-drift-trials", "nova-golf-masters", "garden-gems", "mahjong-temple", "crystal-kingdoms", "museum-of-secrets", "word-groups", "nova-party-cards", "canyon-rally", "beat-maker-studio", "escape-room-mysteries", "coloring-book-studio", "penalty-kings", "monkey-mart-tycoon", "arrow-escape", "territory-io-arena", "hill-climb-nova", "burger-empire", "monster-survivors", "tower-defense-kingdom", "hidden-treasure", "fashion-studio", "parking-master", "basketball-duel", "word-quest", "capybara-tycoon", "screw-sort-master", "snake-arena",
           "knife-master", "fruit-merge", "block-nova"]
 
 def latest_games(limit=None):

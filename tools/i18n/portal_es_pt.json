@@ -1041,6 +1041,26 @@
      "Cadeias"
     ]
    }
+  },
+  "mahjong-memory-lantern-pairs": {
+   "desc": {
+    "es": "¡Gira fichas de mahjong, memoriza el tablero y empareja todas las parejas en 120 niveles con faroles!",
+    "pt": "Vire peças de mahjong, memorize o tabuleiro e combine todos os pares em 120 níveis com lanternas!"
+   },
+   "tags": {
+    "es": [
+     "Mahjong",
+     "Memoria",
+     "Parejas",
+     "Entrenamiento cerebral"
+    ],
+    "pt": [
+     "Mahjong",
+     "Memória",
+     "Pares",
+     "Treino cerebral"
+    ]
+   }
   }
  },
  "lang_names": {
