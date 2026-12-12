@@ -1977,6 +1977,26 @@
      "Corrida diária"
     ]
    }
+  },
+  "paws-hearts-adoption": {
+   "desc": {
+    "es": "Empareja 16 gatos y perros adorables con 90 familias en 6 refugios leyendo cada deseo.",
+    "pt": "Combine 16 gatos e cães adoráveis com 90 famílias em 6 abrigos lendo cada desejo."
+   },
+   "tags": {
+    "es": [
+     "Juego de Mascotas",
+     "Juego de Chicas",
+     "90 Familias",
+     "Familia del Día"
+    ],
+    "pt": [
+     "Jogo de Animais",
+     "Jogo de Meninas",
+     "90 Famílias",
+     "Família do Dia"
+    ]
+   }
   }
  },
  "lang_names": {
