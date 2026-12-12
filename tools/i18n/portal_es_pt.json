@@ -1813,6 +1813,26 @@
     "es": "Crea ramos de ensueño con 16 flores en 90 pedidos en 6 floristerías.",
     "pt": "Monte buquês dos sonhos com 16 flores em 90 encomendas em 6 floristas."
    }
+  },
+  "mahjong-constellations": {
+   "desc": {
+    "es": "Mahjong en puntas de ramas sobre mapas de estrellas: 120 constelaciones, 6 cielos, reto diario.",
+    "pt": "Mahjong nas pontas dos ramos em mapas de estrelas: 120 constelações, 6 céus, desafio diário."
+   },
+   "tags": {
+    "es": [
+     "Mahjong",
+     "Constelaciones",
+     "120 niveles",
+     "Reto diario"
+    ],
+    "pt": [
+     "Mahjong",
+     "Constelações",
+     "120 níveis",
+     "Desafio diário"
+    ]
+   }
   }
  },
  "lang_names": {
