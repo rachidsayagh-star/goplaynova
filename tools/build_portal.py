@@ -66,7 +66,7 @@ FLAGS = {
  "es": '<svg class="flag" viewBox="0 0 24 16" aria-hidden="true"><rect width="24" height="16" fill="#aa151b"/><rect y="4" width="24" height="8" fill="#f1bf00"/><rect x="5" y="6.4" width="3" height="3.6" rx=".6" fill="#aa151b"/></svg>',
  "pt": '<svg class="flag" viewBox="0 0 24 16" aria-hidden="true"><rect width="9.6" height="16" fill="#046a38"/><rect x="9.6" width="14.4" height="16" fill="#da291c"/><circle cx="9.6" cy="8" r="3.4" fill="#ffe900" stroke="#000" stroke-width=".4"/><circle cx="9.6" cy="8" r="1.7" fill="#da291c"/></svg>',
 }
-TODAY = "2026-12-11"
+TODAY = "2026-12-12"
 # Articles (owner order 2026-12-11): daily gaming articles A-to-Z.
 # Data lives in tools/articles_data.py; newest first.
 sys_path_added = False
@@ -232,13 +232,18 @@ GAMES = [
     ("canyon-rally", "Canyon Rally 3D", ["racing"], 0, True,
      {"en": ["Rally", "3D", "Drift", "3 routes"], "ar": ["رالي", "ثلاثي الأبعاد", "انزلاق", "3 مسارات"], "fr": ["Rallye", "3D", "Dérapage", "3 parcours"]},
      {"en": "Race three mountain routes against rivals, drift around curves and boost with nitro.", "ar": "تسابق في ثلاثة مسارات جبلية، وانزلق في المنعطفات واستخدم النيترو لتجاوز منافسيك.", "fr": "Affrontez vos rivaux sur trois parcours de montagne, dérapez et utilisez le nitro."}),
+    ("nova-party-cards", "Nova Party Cards", ["cards"], 5, True,
+     {"en": ['Card Game', 'Vs AI', '12 Tables'], "ar": ['لعبة ورق', 'ضد الذكاء الاصطناعي', '12 طاولة'], "fr": ['Jeu de Cartes', "Contre l'IA", '12 Tables']},
+     {"en": 'Match colors and numbers, stack Storm cards and shout Nova against 3 AI rivals across 12 tournament tables.',
+      "ar": 'طابِق الألوان والأرقام وكدّس بطاقات العاصفة واصح نوفا ضد 3 منافسين عبر 12 طاولة بطولة.',
+      "fr": 'Associez couleurs et nombres, empilez les Tempêtes et criez Nova contre 3 rivaux IA sur 12 tables de tournoi.'}),
 ]
 GAME = {g[0]: g for g in GAMES}
 SELECTION = ["jewel-quest", "subway-sprint", "bubble-pop-kingdom", "capybara-tycoon",
              "snake-arena", "knife-master", "fruit-merge", "mahjong-garden"]
 MOST_PLAYED = ["jewel-quest", "subway-sprint", "bubble-pop-kingdom", "mahjong-garden",
                "solitaire-royal", "snake-arena", "knife-master", "capybara-tycoon"]
-NEWEST = ["canyon-rally", "beat-maker-studio", "escape-room-mysteries", "coloring-book-studio", "penalty-kings", "monkey-mart-tycoon", "arrow-escape", "territory-io-arena", "hill-climb-nova", "burger-empire", "monster-survivors", "tower-defense-kingdom", "hidden-treasure", "fashion-studio", "parking-master", "basketball-duel", "word-quest", "capybara-tycoon", "screw-sort-master", "snake-arena",
+NEWEST = ["nova-party-cards", "canyon-rally", "beat-maker-studio", "escape-room-mysteries", "coloring-book-studio", "penalty-kings", "monkey-mart-tycoon", "arrow-escape", "territory-io-arena", "hill-climb-nova", "burger-empire", "monster-survivors", "tower-defense-kingdom", "hidden-treasure", "fashion-studio", "parking-master", "basketball-duel", "word-quest", "capybara-tycoon", "screw-sort-master", "snake-arena",
           "knife-master", "fruit-merge", "block-nova"]
 
 # slug -> tint, icon svg path, names, short desc, long desc per lang

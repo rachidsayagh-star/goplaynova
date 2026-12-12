@@ -1,0 +1,854 @@
+<!DOCTYPE html>
+<html lang="pt" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+<title>Nova Party Cards — Jogo de Cartas Grátis Online contra a IA | GoPlayNova</title>
+<meta name="description" content="Jogue Nova Party Cards grátis online: o jogo de cartas colorido contra 3 rivais de IA. Empilhe Tempestades, grite Nova, suba 12 mesas de torneio e vença a festa do dia. Sem download nem registo!">
+<meta name="keywords" content="jogo de cartas, jogos de cartas grátis online, jogo de cartas contra o computador, jogos grátis online, jogo de cartas colorido, jogar cartas grátis">
+<meta name="robots" content="index, follow">
+<link rel="alternate" hreflang="en" href="https://goplaynova.com/games/nova-party-cards/">
+<link rel="alternate" hreflang="ar" href="https://goplaynova.com/ar/games/nova-party-cards/">
+<link rel="alternate" hreflang="fr" href="https://goplaynova.com/fr/games/nova-party-cards/">
+<link rel="alternate" hreflang="es" href="https://goplaynova.com/es/games/nova-party-cards/">
+<link rel="alternate" hreflang="pt" href="https://goplaynova.com/pt/games/nova-party-cards/">
+<link rel="alternate" hreflang="x-default" href="https://goplaynova.com/games/nova-party-cards/">
+<link rel="canonical" href="https://goplaynova.com/pt/games/nova-party-cards/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="GoPlayNova">
+<meta property="og:title" content="Nova Party Cards — Jogo de Cartas Grátis Online contra a IA | GoPlayNova">
+<meta property="og:description" content="Jogue Nova Party Cards grátis online: o jogo de cartas colorido contra 3 rivais de IA. Empilhe Tempestades, grite Nova, suba 12 mesas de torneio e vença a festa do dia. Sem download nem registo!">
+<meta property="og:url" content="https://goplaynova.com/pt/games/nova-party-cards/">
+<meta property="og:image" content="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/nova-party-cards/thumbnail.webp">
+<meta property="og:locale" content="pt_PT">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Nova Party Cards — Jogo de Cartas Grátis Online contra a IA | GoPlayNova">
+<meta name="twitter:description" content="Jogue Nova Party Cards grátis online: o jogo de cartas colorido contra 3 rivais de IA. Empilhe Tempestades, grite Nova, suba 12 mesas de torneio e vença a festa do dia. Sem download nem registo!">
+<meta name="twitter:image" content="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/nova-party-cards/thumbnail.webp">
+<meta name="theme-color" content="#241047">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="manifest" href="../../../manifest.json">
+<script>(function(){try{if(localStorage.getItem('gpn-theme')==='light'){document.documentElement.setAttribute('data-theme','light');var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute('content','#f3f5ff');}}catch(e){}})();</script>
+<link rel="stylesheet" href="../../../assets/css/style.css?v=13">
+<link rel="icon" href="../../../favicon.ico" sizes="48x48">
+<link rel="icon" href="../../../assets/images/ui/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="icon" href="../../../assets/images/ui/favicon-16.png" sizes="16x16" type="image/png">
+<link rel="apple-touch-icon" href="../../../assets/images/ui/apple-touch-icon.png">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "VideoGame", "name": "Nova Party Cards", "url": "https://goplaynova.com/pt/games/nova-party-cards/", "inLanguage": "pt", "description": "Jogue Nova Party Cards grátis online: o jogo de cartas colorido contra 3 rivais de IA. Empilhe Tempestades, grite Nova, suba 12 mesas de torneio e vença a festa do dia. Sem download nem registo!", "genre": "Card Game", "gamePlatform": "Web browser", "applicationCategory": "Game", "operatingSystem": "Any", "image": "https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/nova-party-cards/thumbnail.webp", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-JJ5V0YMNY5"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-JJ5V0YMNY5');</script>
+<style>
+.game-wrap{max-width:1060px;margin:0 auto;padding:10px 16px 16px;display:flex;flex-direction:column;min-height:100dvh;box-sizing:border-box}
+#stage{position:relative;display:flex;flex-direction:column;border-radius:16px;overflow:hidden;background:#241047;width:min(100%,470px,calc((100dvh - 40px)*0.5625));margin:0 auto;height:min(97dvh,calc(min(97vw,470px)/0.5625));min-height:560px;box-shadow:0 18px 50px rgba(0,0,0,.45)}
+:fullscreen #stage{width:min(100vw,calc(100dvh*0.5625));height:100dvh;border-radius:0}
+#bgImg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:0}
+.hud{position:relative;z-index:5;flex:0 0 auto;background:rgba(28,12,58,.94);padding:calc(6px + env(safe-area-inset-top)) 8px 6px;display:flex;align-items:center;gap:6px}
+.cap{background:#3a1c72;border:1px solid #6d45c9;border-radius:999px;padding:4px 10px;font-size:13px;font-weight:800;color:#fff;display:inline-flex;align-items:center;gap:5px;white-space:nowrap}
+.cap img{width:17px;height:17px}
+.icon-btn{display:inline-flex;align-items:center;justify-content:center;width:36px;height:36px;flex:0 0 36px;border-radius:50%;background:#3a1c72;border:1px solid #6d45c9;color:#fff;font-size:16px;font-weight:800;cursor:pointer;text-decoration:none;padding:0}
+.icon-btn:active{transform:scale(.93)}
+.hud .spacer{flex:1}
+#playArea{position:relative;z-index:2;flex:1;display:flex;flex-direction:column;padding:8px 10px 4px;min-height:0}
+#opps{display:flex;gap:6px}
+.opp{flex:1;background:rgba(28,12,58,.78);border:2px solid rgba(141,100,230,.55);border-radius:14px;padding:5px 4px 4px;text-align:center;color:#fff;min-width:0;transition:border-color .2s,box-shadow .2s}
+.opp.active{border-color:#ffd94d;box-shadow:0 0 14px rgba(255,217,77,.75)}
+.opp-av{width:46px;height:46px;object-fit:contain}
+.opp-name{font-size:11.5px;font-weight:800;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.opp-meta{font-size:10.5px;opacity:.9;font-weight:700}
+.mini-backs{display:flex;justify-content:center;margin-top:2px;min-height:22px}
+.mini-backs img{width:15px;height:21px;margin-inline-start:-7px;border-radius:2px}
+.mini-backs img:first-child{margin-inline-start:0}
+#center{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;min-height:0}
+#tableRow{display:flex;align-items:center;gap:18px}
+#deckBtn{position:relative;background:none;border:none;padding:0;cursor:pointer}
+#deckBtn img{width:84px;height:118px;border-radius:9px;box-shadow:0 8px 18px rgba(0,0,0,.5);display:block}
+#deckCount{position:absolute;bottom:-8px;inset-inline-end:-8px;background:#ffd94d;color:#4a2c00;border-radius:999px;font-weight:900;font-size:12px;padding:2px 8px;border:2px solid #fff3}
+#discard .pcard.big{width:100px;height:140px;cursor:default}
+#centerInfo{display:flex;align-items:center;gap:8px;background:rgba(28,12,58,.82);border:1px solid #6d45c9;border-radius:999px;padding:4px 12px;color:#fff;font-weight:800;font-size:13px}
+.color-chip{width:18px;height:18px;border-radius:50%;border:2px solid #fff;display:inline-block}
+.dot-red{background:#e63946}.dot-blue{background:#2470e0}.dot-green{background:#22b573}.dot-yellow{background:#f7b731}
+#dirArrow{font-size:18px;color:#ffd94d}
+#pendingBadge{background:#e63946;color:#fff;border-radius:999px;padding:1px 9px;font-weight:900}
+#msg{min-height:22px;text-align:center;color:#fff;font-weight:800;font-size:14.5px;text-shadow:0 2px 6px rgba(0,0,0,.8);padding:0 6px}
+#roundInfo{text-align:center;color:#ffe9a8;font-weight:700;font-size:12px;text-shadow:0 1px 4px #000}
+#playerRow{display:flex;align-items:center;gap:8px;color:#fff;font-weight:800;text-shadow:0 1px 4px #000}
+#playerAv{width:40px;height:40px;object-fit:contain;background:rgba(28,12,58,.7);border-radius:50%;border:2px solid #ffd94d}
+#hand{display:flex;justify-content:safe center;align-items:flex-end;padding:16px 2px 4px;min-height:110px;overflow-x:auto;overflow-y:visible;scrollbar-width:none}
+#hand::-webkit-scrollbar{display:none}
+.pcard{position:relative;flex:0 0 auto;width:64px;height:90px;background:none;border:none;padding:0;cursor:pointer;margin-inline-start:-16px;transition:transform .16s,filter .16s;border-radius:8px}
+.pcard:first-child{margin-inline-start:0}
+.pcard img{width:100%;height:100%;display:block;border-radius:8px;box-shadow:0 5px 12px rgba(0,0,0,.45)}
+.pcard .pnum{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-size:34px;font-weight:900;color:#333;text-shadow:0 1px 0 #fff}
+.pcard .pnum.small{inset:auto;font-size:14px;color:#fff;text-shadow:0 1px 3px rgba(0,0,0,.55)}
+.pcard .pnum.tl{top:3px;inset-inline-start:6px}
+.pcard .pnum.br{bottom:3px;inset-inline-end:6px;transform:rotate(180deg)}
+.pcard .pact{direction:ltr;position:absolute;bottom:5px;inset-inline-start:0;inset-inline-end:0;text-align:center;font-size:19px;font-weight:900;color:#ffd94d;text-shadow:0 2px 4px #000}
+.pcard .pdot{position:absolute;top:5px;inset-inline-end:5px;width:15px;height:15px;border-radius:50%;border:2px solid #fff}
+.pcard.playable{transform:translateY(-13px);filter:drop-shadow(0 0 7px rgba(255,217,77,.95))}
+.pcard.playable:hover{transform:translateY(-19px) scale(1.05)}
+.pcard.dim{filter:brightness(.72) saturate(.8)}
+.pcard.drawn{outline:3px solid #ffd94d;outline-offset:1px}
+.pcard.hinted{transform:translateY(-24px) scale(1.12);filter:drop-shadow(0 0 13px #7CFC00)}
+#controls{position:relative;z-index:5;flex:0 0 auto;display:flex;gap:6px;padding:6px 8px calc(8px + env(safe-area-inset-bottom));background:rgba(28,12,58,.94)}
+.ctl-btn{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;background:#3a1c72;border:1px solid #6d45c9;color:#fff;border-radius:13px;padding:6px 2px;font-size:12.5px;font-weight:800;cursor:pointer;min-height:52px}
+.ctl-btn img{width:23px;height:23px;object-fit:contain}
+.ctl-btn:disabled{opacity:.45}
+.ctl-btn:active{transform:scale(.96)}
+#novaBtn{background:linear-gradient(180deg,#ff9f1a,#f15bb5);border-color:#ffd94d}
+#novaBtn.pulse{animation:novaPulse .55s infinite alternate}
+@keyframes novaPulse{from{transform:scale(1)}to{transform:scale(1.09);box-shadow:0 0 20px #ffd94d}}
+.ov{position:absolute;inset:0;z-index:10;display:none;flex-direction:column;align-items:center;justify-content:flex-start;gap:9px;padding:18px 16px calc(14px + env(safe-area-inset-bottom));background:rgba(24,9,52,.93);overflow-y:auto;color:#fff;text-align:center}
+.ov h2{margin:4px 0 0;font-size:25px;color:#ffd94d;text-shadow:0 2px 8px #000}
+.ov p{margin:0;font-size:14px;line-height:1.45}
+.menu-hero{width:100%;max-width:380px;border-radius:16px;box-shadow:0 10px 26px rgba(0,0,0,.5)}
+.menu-wallet{display:flex;gap:8px}
+.big-btn{width:100%;max-width:360px;display:flex;align-items:center;gap:11px;background:linear-gradient(180deg,#5b2ea6,#3f1d7d);border:2px solid #8d64e6;color:#fff;border-radius:16px;padding:11px 15px;font-size:17px;font-weight:900;cursor:pointer;text-align:start;position:relative}
+.big-btn img{width:38px;height:38px;object-fit:contain}
+.big-btn small{display:block;font-size:12px;font-weight:700;opacity:.88}
+.big-btn:active{transform:scale(.98)}
+.big-btn.primary{background:linear-gradient(180deg,#ff9f1a,#f15bb5);border-color:#ffd94d}
+.dot-badge{position:absolute;top:8px;inset-inline-end:12px;width:13px;height:13px;border-radius:50%;background:#ff4757;border:2px solid #fff;display:none}
+.menu-row{display:flex;gap:8px;width:100%;max-width:360px}
+.menu-row .big-btn{flex:1;justify-content:center;font-size:13.5px;padding:9px 4px;text-align:center;flex-direction:column;gap:3px}
+.menu-row .big-btn img{width:30px;height:30px}
+#tableGrid{display:grid;grid-template-columns:1fr 1fr;gap:8px;width:100%}
+.table-card{background:#341a68;border:2px solid #6d45c9;color:#fff;border-radius:15px;padding:9px 6px;display:flex;flex-direction:column;align-items:center;gap:2px;cursor:pointer;font-size:13px}
+.table-card img{width:52px;height:52px;object-fit:contain}
+.table-card small{font-size:11px;opacity:.92;line-height:1.3}
+.table-card.locked{opacity:.55}
+.tstars{color:#ffd94d;font-size:16px;letter-spacing:2px}
+.row-item{width:100%;max-width:380px;display:flex;align-items:center;gap:11px;background:#341a68;border:1px solid #6d45c9;color:#fff;border-radius:14px;padding:8px 13px;font-size:14.5px;text-align:start}
+.row-item img{width:42px;height:42px;object-fit:contain}
+.row-item .grow{flex:1}
+.locked-row{opacity:.6}
+.shop-h{margin:10px 0 0;color:#ffd94d;font-size:17px}
+#calGrid{display:grid;grid-template-columns:repeat(7,1fr);gap:5px;width:100%;max-width:340px}
+.cal-day{background:#341a68;border:1px solid #6d45c9;border-radius:9px;padding:8px 0;font-weight:800;font-size:13px}
+.cal-day.done{background:#f7b731;color:#5b3a00}
+.cal-day.today{outline:2px solid #ffd94d}
+#giftCal{display:flex;gap:5px}
+#giftCal div{background:#341a68;border:1px solid #6d45c9;border-radius:11px;padding:6px 3px;display:flex;flex-direction:column;align-items:center;font-size:11px;font-weight:800}
+#giftCal img{width:30px;height:30px}
+#giftCal div.done{background:#f7b731;color:#5b3a00}
+.color-pick{width:74px;height:104px;border-radius:12px;border:3px solid #fff;cursor:pointer;color:#fff;font-weight:900;font-size:15px;text-shadow:0 1px 3px #000}
+#colorRow{display:flex;gap:10px;flex-wrap:wrap;justify-content:center}
+.how-card{width:100%;max-width:380px;background:#341a68;border:1px solid #6d45c9;border-radius:15px;padding:12px 15px;text-align:start;font-size:14.5px;line-height:1.55}
+.legend{display:flex;align-items:center;gap:11px;width:100%;max-width:380px;background:#341a68;border:1px solid #6d45c9;border-radius:14px;padding:7px 13px;text-align:start}
+.legend img{width:38px;height:53px;border-radius:5px}
+#splash{position:absolute;inset:0;z-index:20;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;background:#241047;cursor:pointer}
+#splash img{width:94%;border-radius:18px;animation:splashZoom 1.8s ease}
+@keyframes splashZoom{from{transform:scale(.92);opacity:.4}to{transform:scale(1);opacity:1}}
+#splash .brand{color:#ffd94d;font-weight:900;letter-spacing:2px}
+#confetti{position:absolute;inset:0;z-index:15;pointer-events:none;overflow:hidden;display:none}
+#confetti img{position:absolute;top:-50px;animation:fall 2.8s ease-in forwards}
+@keyframes fall{to{transform:translateY(115vh) rotate(540deg)}}
+#endImg{width:110px;height:110px;object-fit:contain;animation:splashZoom .6s ease}
+#endBody{white-space:pre-line;font-weight:800}
+@media (max-height:640px){.opp-av{width:36px;height:36px}#discard .pcard.big{width:76px;height:106px}#deckBtn img{width:64px;height:90px}#hand{min-height:104px}.pcard{width:57px;height:80px}}
+</style>
+</head>
+<body>
+<div class="game-wrap">
+ <div id="stage">
+  <img id="bgImg" src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/nova-party-cards/bg-table.webp" alt="">
+  <div class="hud">
+   <a class="icon-btn" id="backBtn" href="../../../pt/" aria-label="Voltar">←</a>
+   <span class="cap"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/nova-party-cards/icon-coin.png" alt=""><span id="coinN">0</span></span>
+   <span class="cap"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/nova-party-cards/icon-star.png" alt=""><span id="starN">0</span></span>
+   <span class="spacer"></span>
+   <button class="icon-btn" id="soundBtn" aria-label="Som">🔊</button>
+   <button class="icon-btn" id="fsBtn" aria-label="Ecrã inteiro">⛶</button>
+  </div>
+  <div id="playArea">
+   <div id="opps"></div>
+   <div id="center">
+    <div id="roundInfo"></div>
+    <div id="tableRow">
+     <button id="deckBtn" aria-label="Comprar"><img id="deckImg" src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/nova-party-cards/back-purple.png" alt=""><span id="deckCount">0</span></button>
+     <div id="discard"></div>
+    </div>
+    <div id="centerInfo"><span class="color-chip dot-red" id="colorChip"></span><span id="colorName"></span><span id="dirArrow">⟳</span><span id="pendingBadge" style="display:none"></span></div>
+    <div id="msg"></div>
+   </div>
+   <div id="playerRow"><img id="playerAv" src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/nova-party-cards/avatar-girl.png" alt=""><span id="playerName"></span></div>
+   <div id="hand"></div>
+  </div>
+  <div id="controls">
+   <button class="ctl-btn" id="drawBtn"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/nova-party-cards/back-purple.png" alt=""><span data-t="draw"></span></button>
+   <button class="ctl-btn" id="hintBtn"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/nova-party-cards/icon-hint.png" alt=""><span data-t="hint"></span></button>
+   <button class="ctl-btn" id="novaBtn"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/nova-party-cards/icon-star.png" alt=""><span data-t="nova"></span></button>
+   <button class="ctl-btn" id="passBtn" style="display:none"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/nova-party-cards/icon-balloons.png" alt=""><span data-t="pass_btn"></span></button>
+   <button class="ctl-btn" id="menuBtn"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/nova-party-cards/icon-crown.png" alt=""><span data-t="menu"></span></button>
+  </div>
+  <div id="confetti"></div>
+  <div class="ov" id="menuOv">
+   <img class="menu-hero" src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/nova-party-cards/thumbnail.webp" alt="Nova Party Cards">
+   <div class="menu-wallet"><span class="cap"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/nova-party-cards/icon-coin.png" alt=""><span id="menuCoins">0</span></span><span class="cap"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/nova-party-cards/icon-star.png" alt=""><span id="menuStars">0</span></span></div>
+   <p data-t="tagline"></p>
+   <button class="big-btn primary" id="quickBtn"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/nova-party-cards/icon-balloons.png" alt=""><span><span data-t="quick"></span><small data-t="quick_how"></small></span></button>
+   <button class="big-btn" id="tourneyBtn"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/nova-party-cards/icon-trophy.png" alt=""><span><span data-t="tournament"></span><small data-t="tourney_how"></small></span></button>
+   <button class="big-btn" id="dailyBtn"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/nova-party-cards/icon-gift.png" alt=""><span><span data-t="daily"></span><small data-t="daily_how"></small></span></button>
+   <div class="menu-row">
+    <button class="big-btn" id="giftsBtn"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/nova-party-cards/icon-gift.png" alt=""><span data-t="gifts"></span><span class="dot-badge" id="giftDot"></span></button>
+    <button class="big-btn" id="achvBtn"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/nova-party-cards/icon-trophy.png" alt=""><span data-t="achievements"></span></button>
+    <button class="big-btn" id="shopBtn"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/nova-party-cards/icon-chest.png" alt=""><span data-t="shop"></span></button>
+    <button class="big-btn" id="howBtn"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/nova-party-cards/icon-hint.png" alt=""><span data-t="how"></span></button>
+   </div>
+   <button class="big-btn" id="playFab" style="justify-content:center"><span>⛶ <span data-t="fullscreen"></span></span></button>
+  </div>
+  <div class="ov" id="tablesOv"><h2 data-t="tables"></h2><div id="tableGrid"></div>
+   <button class="big-btn close-ov" style="justify-content:center"><span data-t="close"></span></button></div>
+  <div class="ov" id="dailyOv"><h2 data-t="daily"></h2><p id="dailyInfo"></p>
+   <h3 data-t="calendar"></h3><div id="calGrid"></div>
+   <button class="big-btn primary" id="dailyPlayBtn" style="justify-content:center"><span data-t="play"></span></button>
+   <button class="big-btn close-ov" style="justify-content:center"><span data-t="close"></span></button></div>
+  <div class="ov" id="giftsOv"><h2 data-t="gifts"></h2><p id="giftInfo"></p><div id="giftCal"></div>
+   <button class="big-btn primary" id="claimBtn" style="justify-content:center"><span data-t="claim"></span></button>
+   <img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/nova-party-cards/icon-chest.png" alt="" style="width:96px;height:96px;object-fit:contain">
+   <p id="chestInfo"></p>
+   <button class="big-btn" id="chestBtn" style="justify-content:center"><span data-t="open_chest"></span></button>
+   <button class="big-btn close-ov" style="justify-content:center"><span data-t="close"></span></button></div>
+  <div class="ov" id="achvOv"><h2 data-t="achievements"></h2><div id="achvList" style="display:flex;flex-direction:column;gap:8px;width:100%;align-items:center"></div>
+   <button class="big-btn close-ov" style="justify-content:center"><span data-t="close"></span></button></div>
+  <div class="ov" id="shopOv"><h2 data-t="shop"></h2><div id="shopList" style="display:flex;flex-direction:column;gap:8px;width:100%;align-items:center"></div>
+   <button class="big-btn close-ov" style="justify-content:center"><span data-t="close"></span></button></div>
+  <div class="ov" id="howOv"><h2 data-t="how"></h2>
+   <div class="how-card" data-t="h1"></div><div class="how-card" data-t="h2"></div>
+   <div class="how-card" data-t="h3"></div><div class="how-card" data-t="h4"></div>
+   <div class="legend"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/nova-party-cards/card-shield.png" alt=""><b data-t="shield"></b></div>
+   <div class="legend"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/nova-party-cards/card-reverse.png" alt=""><b data-t="reverse"></b></div>
+   <div class="legend"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/nova-party-cards/card-storm.png" alt=""><b data-t="storm"></b></div>
+   <div class="legend"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/nova-party-cards/card-wild.png" alt=""><b><span data-t="wild"></span> · <span data-t="wildstorm"></span></b></div>
+   <button class="big-btn primary close-ov" style="justify-content:center"><span data-t="play"></span></button></div>
+  <div class="ov" id="colorOv" style="justify-content:center"><h2 data-t="choose_color"></h2>
+   <div id="colorRow">
+    <button class="color-pick dot-red" data-color="red" data-t="red"></button>
+    <button class="color-pick dot-blue" data-color="blue" data-t="blue"></button>
+    <button class="color-pick dot-green" data-color="green" data-t="green"></button>
+    <button class="color-pick dot-yellow" data-color="yellow" data-t="yellow"></button>
+   </div></div>
+  <div class="ov" id="endOv" style="justify-content:center">
+   <img id="endImg" src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/nova-party-cards/icon-trophy.png" alt=""><h2 id="endTitle"></h2><p id="endBody"></p>
+   <button class="big-btn primary" id="nextBtn" style="justify-content:center"><span data-t="next_round"></span></button>
+   <button class="big-btn primary" id="rematchBtn" style="justify-content:center;display:none"><span data-t="rematch"></span></button>
+   <button class="big-btn" id="endMenuBtn" style="justify-content:center"><span data-t="menu"></span></button></div>
+  <div id="splash"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/nova-party-cards/thumbnail.webp" alt="Nova Party Cards"><div class="brand">GoPlayNova</div></div>
+ </div>
+ <section class="game-info">
+  <h1>Nova Party Cards — O Jogo de Cartas Grátis contra Rivais de IA</h1>
+  <p>Bem-vindo ao Nova Party Cards, um alegre jogo de cartas grátis para jogar online diretamente no seu navegador — sem download nem registo. Você senta-se a uma mesa de festa brilhante contra três rivais de computador com personalidades reais: Pip o Panda joga amigável e imprevisível, Foxy ataca com truques, a Professora Coruja conta cada cor e o Robo-Gato quase nunca erra. Combine a carta do topo por cor, número ou símbolo, guarde as cartas arco-íris para o momento perfeito e seja o primeiro a esvaziar a mão. Quando restar uma carta, grite Nova! antes de o tempo acabar para ganhar moedas bónus.</p><p>Como jogar: toque numa carta brilhante para jogá-la. O Escudo faz o próximo rival perder a vez, a Inversão muda a direção do jogo e a Tempestade +2 obriga o próximo jogador a comprar — a menos que empilhe outra Tempestade e passe o trovão, fazendo a penalidade crescer para +4, +6 e mais. A Tempestade Nova +4 é a carta mais louca do baralho: serve para qualquer cor, deixa você escolher a nova cor e bate forte. Sem cartas jogáveis? Toque no baralho para comprar e depois jogue a carta comprada se servir ou passe. O vencedor da ronda ganha todos os pontos que restarem nas mãos dos rivais, por isso livrar-se cedo das cartas altas é uma defesa inteligente.</p><p>Há sempre um motivo para voltar a este jogo de cartas grátis online: suba um torneio de 12 mesas com rivais mais espertos e prémios maiores, jogue a Festa do Dia igual para todos hoje, mantenha a sequência de presentes, abra baús de estrelas, conquiste 8 troféus e desbloqueie versos de cartas, temas de mesa e avatares na loja. As dicas destacam a sua melhor jogada, o progresso fica guardado no navegador e no telemóvel o jogo abre em ecrã inteiro como uma app Android. Entre os jogos grátis online, este é o jogo de cartas de festa para guardar nos favoritos.</p>
+<!--gpn-below-->
+<div class="details-card"><h2>Detalhes do jogo</h2><h3>O que é Nova Party Cards?</h3><p>Um jogo de cartas de festa original de combinar cores e números, para um jogador contra três rivais de IA, com cartas de ação, torneio de 12 mesas, desafio diário e versos, temas e avatares desbloqueáveis.</p><h3>Posso jogar este jogo de cartas no telemóvel?</h3><p>Sim — foi feito primeiro para o telemóvel, com botões de toque grandes, ecrã 9:16 e ecrã inteiro, e também funciona em tablet e computador.</p><h3>Nova Party Cards é mesmo grátis?</h3><p>Sim, totalmente grátis: sem download, sem registo e sem conta. Moedas, estrelas e desbloqueios ganham-se a jogar e ficam guardados no seu navegador.</p><h3>Como funcionam as cartas Tempestade?</h3><p>A Tempestade +2 faz o próximo jogador comprar 2 cartas — ou empilhar a sua própria Tempestade para passar uma penalidade maior. A Tempestade Nova +4 faz o mesmo e ainda deixa você escolher a cor.</p></div>
+<h2 class="tags-h">Etiquetas</h2><div class="chips"><a class="chip" href="../../../pt/categories/cards/">Cartas</a><span class="chip static">Jogo de Cartas</span><span class="chip static">Contra a IA</span><span class="chip static">12 Mesas</span></div>
+<div class="tabs" role="tablist"><button class="tab-btn active" type="button" role="tab" data-tab="related" aria-selected="true">Relacionados</button></div><div class="tab-panel" data-panel="related"><div class="grid"><article class="card" data-game="solitaire-royal"><a class="thumb" href="../solitaire-royal/"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/solitaire-royal/thumbnail.webp" alt="Solitaire Royal — A clássica paciência Klondike com arte real, desafio diário e dicas." width="1280" height="720" loading="lazy"></a><div class="card-body"><h3><a href="../solitaire-royal/">Solitaire Royal</a></h3><span class="stars" aria-hidden="true">★★★★★</span><p>A clássica paciência Klondike com arte real, desafio diário e dicas.</p><span class="card-meta"><span class="cat-tag">Cartas</span><span class="plays" data-plays="game-solitaire-royal" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z" fill="currentColor"/></svg><b class="plays-n"></b><span>jogadas</span></span></span></div></article><article class="card" data-game="jewel-quest"><a class="thumb" href="../jewel-quest/"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/jewel-quest/thumbnail.webp" alt="Jewel Quest — Troque gemas brilhantes e crie bombas de cores em 100 fases do templo." width="1280" height="720" loading="lazy"></a><div class="card-body"><h3><a href="../jewel-quest/">Jewel Quest</a></h3><span class="stars" aria-hidden="true">★★★★★</span><p>Troque gemas brilhantes e crie bombas de cores em 100 fases do templo.</p><span class="card-meta"><span class="cat-tag">Match-3</span><span class="plays" data-plays="game-jewel-quest" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z" fill="currentColor"/></svg><b class="plays-n"></b><span>jogadas</span></span></span></div></article><article class="card" data-game="mahjong-garden"><a class="thumb" href="../mahjong-garden/"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/mahjong-garden/thumbnail.webp" alt="Mahjong Garden — Ligue as peças iguais com no máximo duas curvas em 90 fases do jardim." width="1280" height="720" loading="lazy"></a><div class="card-body"><h3><a href="../mahjong-garden/">Mahjong Garden</a></h3><span class="stars" aria-hidden="true">★★★★★</span><p>Ligue as peças iguais com no máximo duas curvas em 90 fases do jardim.</p><span class="card-meta"><span class="cat-tag">Mahjong</span><span class="plays" data-plays="game-mahjong-garden" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z" fill="currentColor"/></svg><b class="plays-n"></b><span>jogadas</span></span></span></div></article><article class="card" data-game="bubble-pop-kingdom"><a class="thumb" href="../bubble-pop-kingdom/"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/bubble-pop-kingdom/thumbnail.webp" alt="Bubble Pop Kingdom — Mire, atire e estoure as bolhas iguais em 120 fases cheias de cor." width="1280" height="720" loading="lazy"></a><div class="card-body"><h3><a href="../bubble-pop-kingdom/">Bubble Pop Kingdom</a></h3><span class="stars" aria-hidden="true">★★★★★</span><p>Mire, atire e estoure as bolhas iguais em 120 fases cheias de cor.</p><span class="card-meta"><span class="cat-tag">Quebra-cabeças</span><span class="plays" data-plays="game-bubble-pop-kingdom" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z" fill="currentColor"/></svg><b class="plays-n"></b><span>jogadas</span></span></span></div></article></div></div>
+<!--/gpn-below-->
+ </section>
+</div>
+<script>window.NPC_STRINGS={"quick": "Partida Rápida", "tournament": "Torneio", "daily": "Festa do Dia", "gifts": "Presentes", "achievements": "Troféus", "shop": "Loja", "how": "Como Jogar", "draw": "Comprar", "hint": "Dica", "nova": "Nova!", "menu": "Menu", "pass_btn": "Passar", "your_turn": "Sua vez — toque numa carta brilhante", "ai_turn": "{name} está a pensar…", "choose_color": "Escolha uma cor", "round_win": "Você venceu a ronda! +{n} pts", "round_lose": "{name} venceu a ronda", "match_win": "Campeão da Festa!", "match_lose": "Fim do jogo — {name} venceu", "next_round": "Próxima Ronda", "rematch": "Revanche", "tables": "Mesas da Festa", "table": "Mesa {n}", "target": "Primeiro a {n} pts", "reward": "Prémio {n}", "locked": "Vença a mesa anterior", "claim": "Receber Presente", "chest": "Baú de Estrelas", "open_chest": "Abrir Baú", "streak": "Sequência: {n} dias", "come_tomorrow": "Volte amanhã!", "daily_done": "Festa do dia concluída!", "calendar": "Calendário Diário", "backs": "Versos das Cartas", "themes": "Temas da Mesa", "avatars": "Avatares", "buy": "Comprar", "equip": "Equipar", "equipped": "Equipado", "need_coins": "Você precisa de {n} moedas", "you": "Você", "score": "Pontos", "cards_left": "{n} cartas", "draw_penalty": "Compre {n} ou empilhe uma Tempestade!", "skipped": "{name} foi saltado!", "reversed": "Direção invertida!", "storm_hit": "{name} compra {n}!", "nova_shout": "{name}: Nova! Uma carta!", "nova_bonus": "Bónus Nova +20 moedas!", "nova_missed": "Esqueceu de gritar Nova! Compre 2.", "hint_none": "Sem cartas jogáveis — compre uma!", "hint_cost": "Dica usada", "free_hints": "Dicas grátis hoje: {n}", "gift_ready": "Seu presente diário está pronto!", "chest_ready": "{n} baú(s) pronto(s)!", "chest_hint": "Ganhe estrelas para encher um baú (a cada 6 estrelas)", "win_coins": "+{n} moedas", "stars_earned": "Você ganhou {n} estrela(s)", "close": "Fechar", "play": "Jogar", "red": "Vermelho", "blue": "Azul", "green": "Verde", "yellow": "Amarelo", "reverse": "Inversão", "shield": "Escudo", "storm": "Tempestade +2", "wild": "Arco-íris", "wildstorm": "Tempestade Nova +4", "h1": "Combine a carta do topo por cor, número ou símbolo. Toque numa carta brilhante para jogá-la.", "h2": "Sem cartas jogáveis? Toque no baralho para comprar. Se a carta comprada servir, jogue-a ou passe.", "h3": "O Escudo salta o próximo jogador, a Inversão muda a direção e a Tempestade faz comprar — ou empilhe outra Tempestade!", "h4": "As cartas arco-íris servem para qualquer cor — você escolhe a nova cor. Com uma só carta, grite Nova! O primeiro a esvaziar a mão vence a ronda e ganha os pontos dos rivais.", "a1": "Primeira Vitória", "a2": "Vença 10 Rondas", "a3": "Vença 50 Rondas", "a4": "Mesa 4 do Torneio", "a5": "Campeão do Torneio", "a6": "Sequência de 7 Dias", "a7": "Grite Nova 10 Vezes", "a8": "Colecione 30 Estrelas", "panda": "Pip o Panda", "frog": "Fredo o Sapo", "fox": "Foxy a Raposa", "penguin": "Pingu o Pinguim", "owl": "Professora Coruja", "robot": "Robo-Gato", "panda_t": "Amigável e imprevisível", "frog_t": "Alegre e arriscado", "fox_t": "Atacante astuto", "penguin_t": "Defensor calmo", "owl_t": "Conta cada cor", "robot_t": "Máquina perfeita", "theme_party": "Noite de Festa", "theme_ocean": "Brilho do Oceano", "theme_candy": "Pôr do Sol Doce", "back_purple": "Roxo Estrelado", "back_teal": "Ondas do Oceano", "back_pink": "Corações Doces", "back_royal": "Ouro Real", "daily_how": "A mesma festa para todos hoje — vença a ronda!", "quick_how": "Um jogo contra 3 rivais, primeiro a 200 pts", "tourney_how": "12 mesas, rivais mais espertos, prémios maiores", "round": "Ronda {n}", "total_score": "Pontos do jogo", "continue_btn": "Continuar", "new_match": "Novo Jogo", "quit": "Sair do Jogo", "paused": "Pausa", "resume": "Continuar", "girl": "Lina", "boy": "Omar", "sound": "Som", "fullscreen": "Ecrã inteiro", "back": "Voltar", "tagline": "Combine cores, empilhe tempestades, grite Nova!"};</script>
+<script>
+/* Nova Party Cards — original core logic (pure, testable). */
+"use strict";
+const NPC_COLORS = ["red", "blue", "green", "yellow"];
+function npcRng(seed) {
+  let a = (seed >>> 0) || 1;
+  return function () {
+    a |= 0; a = (a + 0x6D2B79F5) | 0;
+    let t = Math.imul(a ^ (a >>> 15), 1 | a);
+    t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t;
+    return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+  };
+}
+function npcHash(str) {
+  let h = 2166136261;
+  for (let i = 0; i < str.length; i++) { h ^= str.charCodeAt(i); h = Math.imul(h, 16777619); }
+  return h >>> 0;
+}
+function npcBuildDeck() {
+  const deck = []; let id = 0;
+  for (const color of NPC_COLORS) {
+    deck.push({ id: id++, color, type: "num", value: 0 });
+    for (let v = 1; v <= 9; v++) for (let k = 0; k < 2; k++)
+      deck.push({ id: id++, color, type: "num", value: v });
+    for (const type of ["reverse", "shield", "storm"]) for (let k = 0; k < 2; k++)
+      deck.push({ id: id++, color, type, value: 20 });
+  }
+  for (let k = 0; k < 4; k++) deck.push({ id: id++, color: "wild", type: "wild", value: 50 });
+  for (let k = 0; k < 4; k++) deck.push({ id: id++, color: "wild", type: "wildstorm", value: 50 });
+  return deck;
+}
+function npcShuffle(arr, rng) {
+  for (let i = arr.length - 1; i > 0; i--) {
+    const j = Math.floor(rng() * (i + 1)); const t = arr[i]; arr[i] = arr[j]; arr[j] = t;
+  }
+  return arr;
+}
+function npcCardPoints(card) { return card.type === "num" ? card.value : card.value; }
+function npcHandValue(hand) { return hand.reduce((s, c) => s + npcCardPoints(c), 0); }
+function npcPlayable(card, top, activeColor, pending) {
+  if (pending > 0) return card.type === "storm" || card.type === "wildstorm";
+  if (card.color === "wild") return true;
+  if (card.color === activeColor) return true;
+  if (card.type === "num" && top.type === "num" && card.value === top.value) return true;
+  if (card.type !== "num" && card.type === top.type) return true;
+  return false;
+}
+function npcCreateRound(seed, handSize) {
+  const rng = npcRng(seed);
+  const deck = npcShuffle(npcBuildDeck(), rng);
+  const hands = [[], [], [], []];
+  const hs = handSize || 7;
+  for (let r = 0; r < hs; r++) for (let p = 0; p < 4; p++) hands[p].push(deck.pop());
+  // flip a starting number card (deterministic search)
+  let startIdx = deck.findIndex(c => c.type === "num");
+  const start = deck.splice(startIdx, 1)[0];
+  return {
+    seed, rngState: null, deck, discard: [start], hands,
+    activeColor: start.color, turn: 0, dir: 1, pending: 0,
+    drewCardId: null, winner: -1, turns: 0, lastAction: null, finished: false
+  };
+}
+function npcNext(state, from, steps) {
+  return ((from + state.dir * (steps || 1)) % 4 + 4) % 4;
+}
+function npcEnsureDeck(state, rng) {
+  if (state.deck.length > 0) return true;
+  if (state.discard.length <= 1) return false;
+  const top = state.discard.pop();
+  state.deck = npcShuffle(state.discard, rng);
+  state.discard = [top];
+  return true;
+}
+function npcDrawCards(state, player, n, rng) {
+  const drawn = [];
+  for (let i = 0; i < n; i++) {
+    if (!npcEnsureDeck(state, rng)) break;
+    const c = state.deck.pop();
+    state.hands[player].push(c); drawn.push(c);
+  }
+  return drawn;
+}
+/* Play a card. Returns {ok, events:[...]} ; chosenColor required for wilds. */
+function npcPlay(state, player, cardId, chosenColor, rng) {
+  const events = [];
+  if (state.finished || state.turn !== player) return { ok: false, events };
+  const hand = state.hands[player];
+  const idx = hand.findIndex(c => c.id === cardId);
+  if (idx < 0) return { ok: false, events };
+  const card = hand[idx];
+  const top = state.discard[state.discard.length - 1];
+  if (!npcPlayable(card, top, state.activeColor, state.pending)) return { ok: false, events };
+  if (state.drewCardId !== null && state.drewCardId !== cardId) return { ok: false, events };
+  hand.splice(idx, 1);
+  state.discard.push(card);
+  state.drewCardId = null;
+  state.turns++;
+  state.activeColor = card.color === "wild" ? (NPC_COLORS.includes(chosenColor) ? chosenColor : "red") : card.color;
+  state.lastAction = { player, card, color: state.activeColor };
+  events.push({ type: "play", player, card });
+  if (hand.length === 0) {
+    state.winner = player; state.finished = true;
+    events.push({ type: "roundEnd", winner: player });
+    return { ok: true, events };
+  }
+  if (hand.length === 1) events.push({ type: "nova", player });
+  let steps = 1;
+  if (card.type === "reverse") { state.dir *= -1; events.push({ type: "reverse" }); }
+  else if (card.type === "shield") { steps = 2; events.push({ type: "shield", target: npcNext(state, player, 1) }); }
+  else if (card.type === "storm") { state.pending += 2; events.push({ type: "storm", pending: state.pending }); }
+  else if (card.type === "wildstorm") { state.pending += 4; events.push({ type: "storm", pending: state.pending }); }
+  state.turn = npcNext(state, player, steps);
+  if (state.turns > 900) { // anti soft-lock: lowest hand value wins
+    let best = 0;
+    for (let p = 1; p < 4; p++) if (npcHandValue(state.hands[p]) < npcHandValue(state.hands[best])) best = p;
+    state.winner = best; state.finished = true;
+    events.push({ type: "roundEnd", winner: best, capped: true });
+  }
+  return { ok: true, events };
+}
+/* Draw action: pending penalty, or single draw (then may play it or pass). */
+function npcDraw(state, player, rng) {
+  const events = [];
+  if (state.finished || state.turn !== player) return { ok: false, events };
+  if (state.drewCardId !== null) return { ok: false, events };
+  state.turns++;
+  if (state.pending > 0) {
+    const n = state.pending; state.pending = 0;
+    const drawn = npcDrawCards(state, player, n, rng);
+    events.push({ type: "penaltyDraw", player, count: drawn.length });
+    state.turn = npcNext(state, player, 1);
+    return { ok: true, events };
+  }
+  const drawn = npcDrawCards(state, player, 1, rng);
+  if (!drawn.length) { state.turn = npcNext(state, player, 1); return { ok: true, events }; }
+  const card = drawn[0];
+  const top = state.discard[state.discard.length - 1];
+  events.push({ type: "draw", player, card });
+  if (npcPlayable(card, top, state.activeColor, 0)) state.drewCardId = card.id;
+  else state.turn = npcNext(state, player, 1);
+  return { ok: true, events };
+}
+function npcPass(state, player) {
+  if (state.finished || state.turn !== player || state.drewCardId === null) return { ok: false, events: [] };
+  state.drewCardId = null;
+  state.turn = npcNext(state, player, 1);
+  return { ok: true, events: [{ type: "pass", player }] };
+}
+function npcRoundScores(state) {
+  const scores = [0, 0, 0, 0];
+  if (state.winner < 0) return scores;
+  let total = 0;
+  for (let p = 0; p < 4; p++) if (p !== state.winner) total += npcHandValue(state.hands[p]);
+  scores[state.winner] = total;
+  return scores;
+}
+const NPC_PERSONALITIES = {
+  panda:   { mistake: 0.35, aggression: 0.2, wildSave: 0.2, colorSense: 0.2 },
+  frog:    { mistake: 0.22, aggression: 0.5, wildSave: 0.1, colorSense: 0.3 },
+  fox:     { mistake: 0.14, aggression: 0.9, wildSave: 0.5, colorSense: 0.6 },
+  penguin: { mistake: 0.10, aggression: 0.4, wildSave: 0.6, colorSense: 0.7 },
+  owl:     { mistake: 0.05, aggression: 0.6, wildSave: 0.85, colorSense: 1.0 },
+  robot:   { mistake: 0.0,  aggression: 1.0, wildSave: 0.9, colorSense: 1.0 }
+};
+function npcBestColor(hand, excludeId) {
+  const counts = { red: 0, blue: 0, green: 0, yellow: 0 };
+  for (const c of hand) if (c.color !== "wild" && c.id !== excludeId) counts[c.color] += (c.type === "num" ? 1 : 1.6);
+  return NPC_COLORS.reduce((a, b) => counts[b] > counts[a] ? b : a, "red");
+}
+function npcScoreChoice(state, player, card, pers) {
+  const hand = state.hands[player];
+  const nextP = npcNext(state, player, 1);
+  const nextCount = state.hands[nextP].length;
+  let s = npcCardPoints(card); // shed points
+  const colorCount = hand.filter(c => c.color === card.color).length;
+  s += colorCount * 9 * pers.colorSense;
+  if (card.type !== 'num' && card.color !== 'wild' && nextCount > 3 && hand.length > 3) s -= 26 * pers.aggression;
+  if (card.type === "storm" || card.type === "wildstorm") s += (nextCount <= 2 ? 60 : 12) * pers.aggression;
+  if (card.type === "shield" || card.type === "reverse") s += (nextCount <= 2 ? 45 : 8) * pers.aggression;
+  if (card.color === "wild") {
+    s -= 55 * pers.wildSave;
+    if (hand.length <= 2) s += 80; // finish with it
+    if (state.pending > 0) s += 70; // must stack
+  }
+  if (hand.length === 2 && card.type !== "num") s += 10;
+  return s;
+}
+/* Returns {action:'play',cardId,color} | {action:'draw'} | {action:'pass'} */
+function npcAiChoose(state, player, personality, rng) {
+  const pers = NPC_PERSONALITIES[personality] || NPC_PERSONALITIES.panda;
+  const hand = state.hands[player];
+  const top = state.discard[state.discard.length - 1];
+  let options = hand.filter(c => npcPlayable(c, top, state.activeColor, state.pending));
+  if (state.drewCardId !== null) options = options.filter(c => c.id === state.drewCardId);
+  if (!options.length) return state.drewCardId !== null ? { action: "pass" } : { action: "draw" };
+  let card;
+  if (rng() < pers.mistake) card = options[Math.floor(rng() * options.length)];
+  else card = options.reduce((a, b) => npcScoreChoice(state, player, b, pers) > npcScoreChoice(state, player, a, pers) ? b : a, options[0]);
+  // after drawing a playable card, sometimes keep it (only non-wild, low value)
+  if (state.drewCardId !== null && card.color !== "wild" && card.type === "num" && rng() < pers.mistake * 0.5)
+    return { action: "pass" };
+  return { action: "play", cardId: card.id, color: card.color === "wild" ? npcBestColor(hand, card.id) : card.color };
+}
+function npcHint(state, player) {
+  const hand = state.hands[player];
+  const top = state.discard[state.discard.length - 1];
+  const options = hand.filter(c => npcPlayable(c, top, state.activeColor, state.pending));
+  if (!options.length) return null;
+  const pers = NPC_PERSONALITIES.owl;
+  return options.reduce((a, b) => npcScoreChoice(state, player, b, pers) > npcScoreChoice(state, player, a, pers) ? b : a, options[0]).id;
+}
+const NPC_TABLES = [
+  { roster: ["panda", "frog", "panda"], target: 150, reward: 60 },
+  { roster: ["panda", "frog", "fox"], target: 175, reward: 70 },
+  { roster: ["frog", "fox", "penguin"], target: 200, reward: 80 },
+  { roster: ["fox", "penguin", "frog"], target: 200, reward: 90 },
+  { roster: ["penguin", "fox", "owl"], target: 225, reward: 100 },
+  { roster: ["fox", "owl", "penguin"], target: 250, reward: 120 },
+  { roster: ["owl", "fox", "frog"], target: 250, reward: 140 },
+  { roster: ["owl", "penguin", "fox"], target: 275, reward: 160 },
+  { roster: ["robot", "owl", "fox"], target: 300, reward: 190 },
+  { roster: ["owl", "robot", "penguin"], target: 300, reward: 220 },
+  { roster: ["robot", "owl", "fox"], target: 325, reward: 260 },
+  { roster: ["robot", "owl", "robot"], target: 350, reward: 400 }
+];
+if (typeof module !== "undefined" && module.exports) {
+  module.exports = { NPC_COLORS, NPC_PERSONALITIES, NPC_TABLES, npcRng, npcHash, npcBuildDeck, npcShuffle,
+    npcPlayable, npcCreateRound, npcPlay, npcDraw, npcPass, npcRoundScores, npcHandValue,
+    npcAiChoose, npcHint, npcBestColor, npcNext };
+}
+
+</script>
+<script>
+/* Nova Party Cards — UI */
+(function(){
+"use strict";
+const $=id=>document.getElementById(id);
+const MEDIA="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/nova-party-cards/";
+const AUDIO="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/audio/nova-party-cards/";
+const T=window.NPC_STRINGS, LANG=document.documentElement.lang||"en";
+const fmt=(s,o)=>s.replace(/\{(\w+)\}/g,(m,k)=>o&&o[k]!==undefined?o[k]:m);
+const todayStr=()=>{const d=new Date();return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0");};
+const ydayStr=()=>{const d=new Date(Date.now()-864e5);return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0");};
+let S;
+try{S=JSON.parse(localStorage.getItem("novaPartySaveV1"))||null;}catch(e){S=null;}
+if(!S)S={coins:150,stars:{},tableStars:{},unlockedTable:1,achv:{},streak:0,lastGift:"",chests:0,
+ dailyDone:{},sound:1,back:"purple",backs:{purple:1},theme:"party",themes:{party:1},
+ avatar:"girl",avatars:{girl:1,boy:1,fox:1,penguin:1},roundsWon:0,novaCount:0,hintsDay:"",hintsUsed:0,seenHow:0};
+function save(){try{localStorage.setItem("novaPartySaveV1",JSON.stringify(S));}catch(e){}}
+const totalStars=()=>Object.values(S.tableStars).reduce((a,b)=>a+b,0)+(S.dailyStars||0);
+const AVATARS=["girl","boy","fox","penguin","panda","frog","owl","robot"];
+const AV_PRICE={panda:150,frog:200,owl:350,robot:600};
+const BACKS=["purple","teal","pink","royal"]; const BACK_PRICE={teal:200,pink:400,royal:800};
+const THEMES=["party","ocean","candy"]; const THEME_PRICE={ocean:250,candy:450};
+const THEME_FILTER={party:"none",ocean:"hue-rotate(55deg) saturate(1.15)",candy:"hue-rotate(-65deg) saturate(1.25)"};
+/* audio */
+let actx=null,master=null;const buffers={};
+function audioInit(){if(actx)return;try{actx=new (window.AudioContext||window.webkitAudioContext)();
+ master=actx.createGain();master.gain.value=S.sound?0.9:0;master.connect(actx.destination);}catch(e){}}
+async function loadSnd(name){if(buffers[name]||!actx)return buffers[name];
+ try{const r=await fetch(AUDIO+name+".mp3");buffers[name]=await actx.decodeAudioData(await r.arrayBuffer());}catch(e){}
+ return buffers[name];}
+async function snd(name,vol){if(!S.sound)return;audioInit();if(!actx)return;
+ if(actx.state==="suspended")actx.resume();
+ const b=await loadSnd(name);if(!b)return;
+ const src=actx.createBufferSource();src.buffer=b;
+ const g=actx.createGain();g.gain.value=vol||0.8;src.connect(g);g.connect(master);src.start();}
+let musicSrc=null;
+async function music(){if(musicSrc||!S.sound)return;audioInit();if(!actx)return;
+ const b=await loadSnd("music");if(!b||musicSrc)return;
+ musicSrc=actx.createBufferSource();musicSrc.buffer=b;musicSrc.loop=true;
+ const g=actx.createGain();g.gain.value=0.35;musicSrc.connect(g);g.connect(master);musicSrc.start();}
+function buzz(ms){try{if(navigator.vibrate)navigator.vibrate(ms);}catch(e){}}
+/* game state */
+let mode=null,tableIdx=0,roster=["panda","fox","owl"],target=200,matchScores=[0,0,0,0],roundNo=0;
+let st=null,rng=npcRng(Date.now()%2147483647),busy=false,novaTimer=null,novaPending=false,pendingWild=null;
+const names=()=>[T.you,...roster.map(r=>T[r])];
+const avatarOf=p=>p===0?S.avatar:roster[p-1];
+function msg(t){$("msg").textContent=t;}
+function hud(){$("coinN").textContent=S.coins;$("starN").textContent=totalStars();
+ $("soundBtn").textContent=S.sound?"🔊":"🔇";
+ $("menuCoins").textContent=S.coins;$("menuStars").textContent=totalStars();}
+function show(id){document.querySelectorAll(".ov").forEach(o=>o.style.display=o.id===id?"flex":"none");}
+function cardImg(card){
+ if(card.type==="wild")return MEDIA+"card-wild.png";
+ if(card.type==="wildstorm")return MEDIA+"card-wild.png";
+ if(card.type==="storm")return MEDIA+"card-storm.png";
+ if(card.type==="reverse")return MEDIA+"card-reverse.png";
+ if(card.type==="shield")return MEDIA+"card-shield.png";
+ return MEDIA+"card-"+card.color+".png";}
+function cardLabel(card){
+ if(card.type==="num")return String(card.value);
+ if(card.type==="storm")return "+2"; if(card.type==="wildstorm")return "+4";
+ if(card.type==="wild")return "★"; return "";}
+function cardEl(card,opts){
+ opts=opts||{};const b=document.createElement("button");b.className="pcard"+(opts.cls?" "+opts.cls:"");
+ b.setAttribute("aria-label",(card.color!=="wild"?T[card.color]+" ":"")+(card.type==="num"?card.value:T[card.type]));
+ b.innerHTML='<img src="'+cardImg(card)+'" alt="">'+
+  (card.type==="num"?'<span class="pnum">'+card.value+'</span><span class="pnum small tl">'+card.value+'</span><span class="pnum small br">'+card.value+"</span>":"")+
+  (cardLabel(card)&&card.type!=="num"?'<span class="pact">'+cardLabel(card)+"</span>":"")+
+  (card.color!=="wild"&&card.type!=="num"?'<span class="pdot dot-'+card.color+'"></span>':"");
+ if(opts.onClick)b.onclick=opts.onClick;
+ return b;}
+function render(){
+ if(!st)return;
+ // opponents
+ const opp=$("opps");opp.innerHTML="";
+ for(let p=1;p<4;p++){
+  const d=document.createElement("div");d.className="opp"+(st.turn===p&&!st.finished?" active":"");
+  const backs=Math.min(st.hands[p].length,10);
+  d.innerHTML='<img class="opp-av" src="'+MEDIA+"avatar-"+avatarOf(p)+'.png" alt="">'+
+   '<div class="opp-name">'+names()[p]+'</div>'+
+   '<div class="opp-meta">'+fmt(T.cards_left,{n:st.hands[p].length})+" · "+matchScores[p]+"</div>"+
+   '<div class="mini-backs">'+("<img src=\""+MEDIA+"back-"+S.back+'.png" alt="">').repeat(backs)+"</div>";
+  opp.appendChild(d);}
+ // center
+ const top=st.discard[st.discard.length-1];
+ const disc=$("discard");disc.innerHTML="";disc.appendChild(cardEl(top,{cls:"big"}));
+ $("deckCount").textContent=st.deck.length;
+ $("deckImg").src=MEDIA+"back-"+S.back+".png";
+ const chip=$("colorChip");chip.className="color-chip dot-"+st.activeColor;
+ $("colorName").textContent=T[st.activeColor];
+ $("dirArrow").textContent=st.dir===1?"⟳":"⟲";
+ $("pendingBadge").style.display=st.pending>0?"inline-flex":"none";
+ $("pendingBadge").textContent="+"+st.pending;
+ $("roundInfo").textContent=fmt(T.round,{n:roundNo})+" · "+T.total_score+": "+matchScores[0]+" / "+target;
+ // player
+ $("playerAv").src=MEDIA+"avatar-"+S.avatar+".png";
+ $("playerName").textContent=T.you+" · "+matchScores[0];
+ const hand=$("hand");hand.innerHTML="";
+ const myTurn=st.turn===0&&!st.finished&&!busy;
+ st.hands[0].forEach((card,i)=>{
+  const playable=myTurn&&npcPlayable(card,top,st.activeColor,st.pending)&&(st.drewCardId===null||st.drewCardId===card.id);
+  const el=cardEl(card,{cls:(playable?"playable":"")+(st.drewCardId===card.id?" drawn":""),
+    onClick:()=>playerPlay(card)});
+  el.style.zIndex=i;el.dataset.cardId=card.id;
+  if(!playable&&myTurn)el.classList.add("dim");
+  hand.appendChild(el);});
+ $("drawBtn").disabled=!myTurn||st.drewCardId!==null;
+ $("passBtn").style.display=(myTurn&&st.drewCardId!==null)?"flex":"none";
+ $("hintBtn").disabled=!myTurn;
+ $("novaBtn").classList.toggle("pulse",novaPending);
+ hud();}
+function confetti(){
+ const layer=$("confetti");layer.innerHTML="";layer.style.display="block";
+ const imgs=["icon-star.png","icon-balloons.png","icon-coin.png","icon-crown.png"];
+ for(let i=0;i<36;i++){const im=document.createElement("img");im.src=MEDIA+imgs[i%4];im.alt="";
+  im.style.left=(Math.random()*96)+"%";im.style.animationDelay=(Math.random()*0.7)+"s";
+  im.style.width=(18+Math.random()*26)+"px";layer.appendChild(im);}
+ setTimeout(()=>{layer.style.display="none";layer.innerHTML="";},3400);}
+function checkAchv(){
+ const cond={a1:S.roundsWon>=1,a2:S.roundsWon>=10,a3:S.roundsWon>=50,
+  a4:S.unlockedTable>=4,a5:!!S.tableStars[11],a6:S.streak>=7,a7:S.novaCount>=10,a8:totalStars()>=30};
+ for(const k in cond)if(cond[k]&&!S.achv[k]){S.achv[k]=1;S.coins+=50;snd("unlock");msg(T[k]+" +50 🪙");}
+ save();}
+function startMatch(m,tIdx){
+ mode=m;tableIdx=tIdx||0;matchScores=[0,0,0,0];roundNo=0;
+ if(m==="tournament"){const tb=NPC_TABLES[tableIdx];roster=tb.roster.slice();target=tb.target;}
+ else if(m==="daily"){const seed=npcHash("nova-daily-"+todayStr());const r=npcRng(seed);
+  const pool=["panda","frog","fox","penguin","owl"];roster=[0,1,2].map(()=>pool[Math.floor(r()*pool.length)]);target=1;}
+ else{roster=["panda","fox","owl"];target=200;}
+ show(null);music();startRound();}
+function startRound(){
+ roundNo++;busy=false;novaPending=false;pendingWild=null;
+ const seed=mode==="daily"?npcHash("nova-daily-"+todayStr()+"-round"+roundNo):(Date.now()%2147483647)+roundNo*7919;
+ st=npcCreateRound(seed);rng=npcRng(seed^0x9e3779b9);
+ snd("shuffle");render();msg(T.your_turn);
+ if(st.turn!==0)aiLoop();}
+function playerPlay(card){
+ if(!st||busy||st.turn!==0||st.finished)return;
+ const top=st.discard[st.discard.length-1];
+ if(!npcPlayable(card,top,st.activeColor,st.pending)||(st.drewCardId!==null&&st.drewCardId!==card.id)){
+  snd("invalid");buzz(40);msg(st.pending>0?fmt(T.draw_penalty,{n:st.pending}):T.hint_none);return;}
+ if(card.color==="wild"){pendingWild=card;show("colorOv");snd("click");return;}
+ doPlay(0,card.id,card.color);}
+function doPlay(p,cardId,color){
+ const before=st.hands[p].length;
+ const r=npcPlay(st,p,cardId,color,rng);if(!r.ok)return;
+ const card=st.discard[st.discard.length-1];
+ snd(card.color==="wild"?"wild":card.type==="num"?"card":"special");buzz(18);
+ handleEvents(r.events,p);render();
+ if(st.finished){roundEnd();return;}
+ if(p===0&&st.hands[0].length===1&&before>1)armNova();
+ afterTurn();}
+function armNova(){
+ novaPending=true;render();
+ clearTimeout(novaTimer);
+ novaTimer=setTimeout(()=>{
+  if(novaPending&&st&&!st.finished&&st.hands[0].length===1){
+   novaPending=false;msg(T.nova_missed);snd("invalid");buzz([60,40,60]);
+   npcDrawCardsSafe(0,2);render();}
+ },4500);}
+function npcDrawCardsSafe(p,n){
+ // use core draw mechanics via pending trick
+ const oldPending=st.pending,oldTurn=st.turn;
+ st.pending=n;st.turn=p;const keepDrew=st.drewCardId;st.drewCardId=null;
+ npcDraw(st,p,rng);st.pending=oldPending;st.turn=oldTurn;st.drewCardId=keepDrew;}
+function handleEvents(events,p){
+ for(const e of events){
+  if(e.type==="shield")msg(fmt(T.skipped,{name:names()[e.target]}));
+  else if(e.type==="reverse")msg(T.reversed);
+  else if(e.type==="storm")msg(fmt(T.draw_penalty,{n:e.pending}));
+  else if(e.type==="nova"&&e.player!==0){msg(fmt(T.nova_shout,{name:names()[e.player]}));snd("nova");}
+  else if(e.type==="penaltyDraw")msg(fmt(T.storm_hit,{name:names()[e.player],n:e.count}));}}
+function afterTurn(){
+ if(st.finished)return;
+ if(st.turn===0){msg(st.pending>0?fmt(T.draw_penalty,{n:st.pending}):T.your_turn);render();}
+ else aiLoop();}
+async function aiLoop(){
+ if(busy)return;busy=true;render();
+ while(st&&!st.finished&&st.turn!==0){
+  const p=st.turn;msg(fmt(T.ai_turn,{name:names()[p]}));render();
+  await new Promise(r=>setTimeout(r,750+Math.random()*550));
+  if(!st||st.finished)break;
+  const mv=npcAiChoose(st,p,roster[p-1],rng);
+  if(mv.action==="play"){const r=npcPlay(st,p,mv.cardId,mv.color,rng);
+   const card=st.discard[st.discard.length-1];
+   snd(card.color==="wild"?"wild":card.type==="num"?"card":"special");
+   handleEvents(r.events,p);}
+  else if(mv.action==="draw"){const r=npcDraw(st,p,rng);snd("draw");handleEvents(r.events,p);
+   render();await new Promise(r2=>setTimeout(r2,450));
+   if(st.turn===p&&st.drewCardId!==null){const mv2=npcAiChoose(st,p,roster[p-1],rng);
+    if(mv2.action==="play"){const r2=npcPlay(st,p,mv2.cardId,mv2.color,rng);snd("card");handleEvents(r2.events,p);}
+    else npcPass(st,p);}}
+  else npcPass(st,p);
+  render();}
+ busy=false;render();
+ if(st&&st.finished)roundEnd();
+ else if(st&&st.turn===0)msg(st.pending>0?fmt(T.draw_penalty,{n:st.pending}):T.your_turn);}
+function roundEnd(){
+ clearTimeout(novaTimer);novaPending=false;
+ const scores=npcRoundScores(st);
+ for(let p=0;p<4;p++)matchScores[p]+=scores[p];
+ const iWon=st.winner===0;
+ if(iWon){S.roundsWon++;snd("win");confetti();buzz([60,40,120]);}
+ else snd("lose");
+ render();
+ const matchOver=mode==="daily"||matchScores.some(s=>s>=target);
+ setTimeout(()=>{
+  $("endTitle").textContent=iWon?T.round_win.replace("{n}",scores[0]):fmt(T.round_lose,{name:names()[st.winner]});
+  let body=names().map((n,p)=>n+": "+matchScores[p]).join(" · ");
+  let coins=0,stars=0;
+  if(matchOver){
+   const champ=matchScores.indexOf(Math.max(...matchScores));
+   const iChamp=champ===0;
+   $("endTitle").textContent=iChamp?T.match_win:fmt(T.match_lose,{name:names()[champ]});
+   if(iChamp){
+    if(mode==="tournament"){const tb=NPC_TABLES[tableIdx];coins=tb.reward;
+     const margin=matchScores[0]-Math.max(matchScores[1],matchScores[2],matchScores[3]);
+     stars=margin>=150?3:margin>=70?2:1;
+     if(stars>(S.tableStars[tableIdx]||0))S.tableStars[tableIdx]=stars;
+     if(tableIdx+2>S.unlockedTable&&tableIdx<11)S.unlockedTable=tableIdx+2;}
+    else if(mode==="daily"){coins=120;stars=3;
+     if(!S.dailyDone[todayStr()]){S.dailyDone[todayStr()]=1;S.dailyStars=(S.dailyStars||0)+1;}}
+    else{coins=80;stars=matchScores[0]>=300?3:2;}
+    S.coins+=coins;confetti();snd("unlock");}
+   else if(mode==="daily"&&iWon){coins=60;S.coins+=coins;}
+   body+="\n"+(coins?fmt(T.win_coins,{n:coins})+" ":"")+(stars?fmt(T.stars_earned,{n:stars}):"");
+   $("nextBtn").style.display="none";$("rematchBtn").style.display="flex";
+  }else{$("nextBtn").style.display="flex";$("rematchBtn").style.display="none";}
+  $("endBody").textContent=body;
+  $("endImg").src=MEDIA+(iWon||matchScores[0]===Math.max(...matchScores)?"icon-trophy.png":"icon-balloons.png");
+  save();checkAchv();hud();show("endOv");
+ },900);}
+/* menu builders */
+function openMenu(){hud();$("giftDot").style.display=S.lastGift!==todayStr()?"block":"none";show("menuOv");}
+function openTables(){
+ const g=$("tableGrid");g.innerHTML="";
+ NPC_TABLES.forEach((tb,i)=>{
+  const locked=i+1>S.unlockedTable;const stars=S.tableStars[i]||0;
+  const b=document.createElement("button");b.className="table-card"+(locked?" locked":"");
+  b.innerHTML='<img src="'+MEDIA+"avatar-"+tb.roster[2]+'.png" alt=""><b>'+fmt(T.table,{n:i+1})+"</b>"+
+   "<small>"+tb.roster.map(r=>T[r]).join(" · ")+"</small>"+
+   "<small>"+fmt(T.target,{n:tb.target})+" · "+fmt(T.reward,{n:tb.reward})+" 🪙</small>"+
+   '<span class="tstars">'+"★".repeat(stars)+"☆".repeat(3-stars)+"</span>"+
+   (locked?"<small>🔒 "+T.locked+"</small>":"");
+  b.onclick=()=>{if(locked){snd("invalid");return;}snd("click");startMatch("tournament",i);};
+  g.appendChild(b);});
+ show("tablesOv");}
+function openDaily(){
+ const cal=$("calGrid");cal.innerHTML="";
+ const now=new Date(),y=now.getFullYear(),m=now.getMonth();
+ const first=new Date(y,m,1).getDay(),days=new Date(y,m+1,0).getDate();
+ for(let i=0;i<first;i++)cal.appendChild(document.createElement("span"));
+ for(let d=1;d<=days;d++){
+  const key=y+"-"+String(m+1).padStart(2,"0")+"-"+String(d).padStart(2,"0");
+  const s=document.createElement("span");s.className="cal-day"+(S.dailyDone[key]?" done":"")+(d===now.getDate()?" today":"");
+  s.textContent=S.dailyDone[key]?"★":d;cal.appendChild(s);}
+ $("dailyInfo").textContent=S.dailyDone[todayStr()]?T.daily_done:T.daily_how;
+ show("dailyOv");}
+function openGifts(){
+ const ready=S.lastGift!==todayStr();
+ $("giftInfo").textContent=fmt(T.streak,{n:S.streak})+(ready?" · "+T.gift_ready:" · "+T.come_tomorrow);
+ const cal=$("giftCal");cal.innerHTML="";
+ for(let i=1;i<=7;i++){const d=document.createElement("div");
+  d.innerHTML='<img src="'+MEDIA+'icon-gift.png" alt=""><span>'+i+"</span>";
+  if(i<=((S.streak-1)%7)+1&&S.streak>0)d.className="done";cal.appendChild(d);}
+ $("claimBtn").disabled=!ready;
+ const chests=Math.floor(totalStars()/6)-S.chests;
+ $("chestInfo").textContent=chests>0?fmt(T.chest_ready,{n:chests}):T.chest_hint;
+ $("chestBtn").disabled=chests<=0;show("giftsOv");}
+function openAchv(){
+ const w=$("achvList");w.innerHTML="";
+ for(let i=1;i<=8;i++){const got=S.achv["a"+i];
+  const d=document.createElement("div");d.className="row-item"+(got?"":" locked-row");
+  d.innerHTML='<img src="'+MEDIA+(got?"icon-trophy.png":"icon-star.png")+'" alt=""><span class="grow"><b>'+T["a"+i]+"</b></span><span>"+(got?"+50 🪙":"🔒")+"</span>";
+  w.appendChild(d);}
+ show("achvOv");}
+function shopRow(img,title,price,owned,equipped,onClick){
+ const d=document.createElement("button");d.className="row-item shop-row";
+ d.innerHTML='<img src="'+img+'" alt=""><span class="grow"><b>'+title+"</b></span><span>"+
+  (equipped?"✔ "+T.equipped:owned?T.equip:price+" 🪙")+"</span>";
+ d.onclick=onClick;return d;}
+function openShop(){
+ const w=$("shopList");w.innerHTML="";
+ const h=t=>{const e=document.createElement("h3");e.className="shop-h";e.textContent=t;w.appendChild(e);};
+ h(T.backs);
+ BACKS.forEach(b=>w.appendChild(shopRow(MEDIA+"back-"+b+".png",T["back_"+b],BACK_PRICE[b]||0,!!S.backs[b],S.back===b,()=>{
+  if(S.backs[b]){S.back=b;}else if(S.coins>=BACK_PRICE[b]){S.coins-=BACK_PRICE[b];S.backs[b]=1;S.back=b;snd("unlock");confetti();}
+  else{msg(fmt(T.need_coins,{n:BACK_PRICE[b]}));snd("invalid");return;}
+  save();hud();openShop();if(st)render();})));
+ h(T.themes);
+ THEMES.forEach(t=>w.appendChild(shopRow(MEDIA+"bg-table.webp",T["theme_"+t],THEME_PRICE[t]||0,!!S.themes[t],S.theme===t,()=>{
+  if(S.themes[t]){S.theme=t;}else if(S.coins>=THEME_PRICE[t]){S.coins-=THEME_PRICE[t];S.themes[t]=1;S.theme=t;snd("unlock");confetti();}
+  else{msg(fmt(T.need_coins,{n:THEME_PRICE[t]}));snd("invalid");return;}
+  save();applyTheme();hud();openShop();})));
+ h(T.avatars);
+ AVATARS.forEach(a=>w.appendChild(shopRow(MEDIA+"avatar-"+a+".png",T[a]||a,AV_PRICE[a]||0,!!S.avatars[a],S.avatar===a,()=>{
+  if(S.avatars[a]){S.avatar=a;}else if(S.coins>=AV_PRICE[a]){S.coins-=AV_PRICE[a];S.avatars[a]=1;S.avatar=a;snd("unlock");confetti();}
+  else{msg(fmt(T.need_coins,{n:AV_PRICE[a]}));snd("invalid");return;}
+  save();hud();openShop();if(st)render();})));
+ show("shopOv");}
+function applyTheme(){$("bgImg").style.filter=THEME_FILTER[S.theme]||"none";}
+/* wiring */
+document.querySelectorAll("[data-t]").forEach(e=>{e.textContent=T[e.dataset.t]||"";});
+$("quickBtn").onclick=()=>{snd("click");startMatch("quick");};
+$("tourneyBtn").onclick=()=>{snd("click");openTables();};
+$("dailyBtn").onclick=()=>{snd("click");openDaily();};
+$("dailyPlayBtn").onclick=()=>{snd("click");startMatch("daily");};
+$("giftsBtn").onclick=()=>{snd("click");openGifts();};
+$("achvBtn").onclick=()=>{snd("click");openAchv();};
+$("shopBtn").onclick=()=>{snd("click");openShop();};
+$("howBtn").onclick=()=>{snd("click");show("howOv");};
+document.querySelectorAll(".close-ov").forEach(b=>b.onclick=()=>{snd("click");if(st&&!st.finished)show(null);else openMenu();});
+$("menuBtn").onclick=()=>{snd("click");openMenu();};
+$("drawBtn").onclick=drawAction;$("deckBtn").onclick=drawAction;
+function drawAction(){
+ if(!st||busy||st.turn!==0||st.finished||st.drewCardId!==null)return;
+ const r=npcDraw(st,0,rng);snd("draw");handleEvents(r.events,0);render();
+ if(st.drewCardId!==null)msg(T.your_turn);else afterTurn();}
+$("passBtn").onclick=()=>{if(npcPass(st,0).ok){snd("click");render();afterTurn();}};
+$("hintBtn").onclick=()=>{
+ if(!st||busy||st.turn!==0)return;
+ if(S.hintsDay!==todayStr()){S.hintsDay=todayStr();S.hintsUsed=0;}
+ if(S.hintsUsed>=3){if(S.coins<10){msg(fmt(T.need_coins,{n:10}));return;}S.coins-=10;}
+ S.hintsUsed++;save();hud();
+ const id=npcHint(st,0);
+ if(id===null){msg(T.hint_none);snd("invalid");return;}
+ snd("special");msg(T.hint_cost+" · "+fmt(T.free_hints,{n:Math.max(0,3-S.hintsUsed)}));
+ const el=document.querySelector('[data-card-id="'+id+'"]');
+ if(el){el.classList.add("hinted");setTimeout(()=>el.classList.remove("hinted"),1800);}};
+$("novaBtn").onclick=()=>{
+ if(novaPending){novaPending=false;clearTimeout(novaTimer);S.novaCount++;S.coins+=20;save();
+  snd("nova");confetti();msg(T.nova_bonus);checkAchv();render();}
+ else snd("click");};
+document.querySelectorAll(".color-pick").forEach(b=>b.onclick=()=>{
+ const c=b.dataset.color;show(null);
+ if(pendingWild){const card=pendingWild;pendingWild=null;doPlay(0,card.id,c);}});
+$("nextBtn").onclick=()=>{show(null);startRound();};
+$("rematchBtn").onclick=()=>{show(null);startMatch(mode,tableIdx);};
+$("endMenuBtn").onclick=openMenu;
+$("claimBtn").onclick=()=>{
+ if(S.lastGift===todayStr())return;
+ S.streak=S.lastGift===ydayStr()?S.streak+1:1;S.lastGift=todayStr();
+ S.coins+=40+Math.min(S.streak,7)*15;save();snd("coin");confetti();checkAchv();hud();openGifts();};
+$("chestBtn").onclick=()=>{
+ const chests=Math.floor(totalStars()/6)-S.chests;if(chests<=0)return;
+ S.chests+=chests;S.coins+=chests*150;save();snd("unlock");confetti();hud();openGifts();};
+$("soundBtn").onclick=()=>{S.sound=S.sound?0:1;save();hud();
+ if(master)master.gain.value=S.sound?0.9:0;
+ if(S.sound){snd("click");music();}};
+$("fsBtn").onclick=()=>{try{if(document.fullscreenElement)document.exitFullscreen();
+ else document.documentElement.requestFullscreen().catch(()=>{});}catch(e){}};
+$("backBtn").onclick=e=>{if(document.fullscreenElement){e.preventDefault();
+ document.exitFullscreen().then(()=>location.href=$("backBtn").href).catch(()=>location.href=$("backBtn").href);}};
+$("playFab").onclick=()=>{audioInit();music();
+ try{if(!document.fullscreenElement&&window.innerWidth<900)document.documentElement.requestFullscreen().catch(()=>{});}catch(e){}
+ openMenu();};
+/* splash */
+applyTheme();hud();
+let splashGone=false;
+function hideSplash(){if(splashGone)return;splashGone=true;$("splash").style.display="none";
+ if(!S.seenHow){S.seenHow=1;save();show("howOv");}else openMenu();}
+$("splash").onclick=hideSplash;setTimeout(hideSplash,1900);
+/* preload key media */
+["bg-table.webp","thumbnail.webp","card-red.png","card-blue.png","card-green.png","card-yellow.png",
+ "card-wild.png","card-storm.png","card-reverse.png","card-shield.png","back-"+S.back+".png"].forEach(f=>{
+ const i=new Image();i.src=MEDIA+f;});
+window.__npc={get st(){return st;},startMatch,render,S};
+})();
+
+</script>
+<script src="../../../assets/js/portal.js?v=4"></script>
+</body>
+</html>

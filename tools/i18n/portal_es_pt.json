@@ -601,6 +601,24 @@
     "es": "Compite en tres rutas de montaña, derrapa y adelanta con nitro.",
     "pt": "Corra em três percursos de montanha, derrape e ultrapasse com nitro."
    }
+  },
+  "nova-party-cards": {
+   "tags": {
+    "es": [
+     "Juego de Cartas",
+     "Contra la IA",
+     "12 Mesas"
+    ],
+    "pt": [
+     "Jogo de Cartas",
+     "Contra a IA",
+     "12 Mesas"
+    ]
+   },
+   "desc": {
+    "es": "Iguala colores y números, apila Tormentas y grita Nova contra 3 rivales de IA en 12 mesas de torneo.",
+    "pt": "Combine cores e números, empilhe Tempestades e grite Nova contra 3 rivais de IA em 12 mesas de torneio."
+   }
   }
  },
  "lang_names": {
