@@ -1519,6 +1519,28 @@
      "Vs IA"
     ]
    }
+  },
+  "backgammon-royal-masters": {
+   "desc": {
+    "es": "Lleva tus fichas a casa contra 6 rivales IA en 60 mesas reales con el cubo doblador.",
+    "pt": "Leve suas peças para casa contra 6 rivais IA em 60 mesas reais com o cubo dobrador."
+   },
+   "tags": {
+    "es": [
+     "Backgammon",
+     "Juego de Mesa",
+     "Cubo Doblador",
+     "60 Mesas",
+     "Vs IA"
+    ],
+    "pt": [
+     "Gamão",
+     "Jogo de Tabuleiro",
+     "Cubo Dobrador",
+     "60 Mesas",
+     "Vs IA"
+    ]
+   }
   }
  },
  "lang_names": {
