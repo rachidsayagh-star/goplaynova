@@ -292,13 +292,16 @@ GAMES = [
     ("cake-atelier-studio", "Cake Atelier: Sweet Decor Studio", ["girls"], 5, True,
      {"en": ['Cake Decorating', '72 Orders', '6 Patisseries', 'Free Style'], "ar": ['تزيين الكعك', '72 طلبًا', '6 محلات', 'أسلوب حر'], "fr": ['Décoration de Gâteau', '72 Commandes', '6 Pâtisseries', 'Style Libre']},
      {"en": 'Decorate dream cakes for 72 orders in 6 patisseries, unlock frostings and toppings, and save free-style creations.', "ar": 'زيّن كعكات الأحلام في 72 طلبًا عبر 6 محلات حلويات، وافتح الكريمات والزينة واحفظ إبداعاتك الحرة.', "fr": 'Décorez des gâteaux de rêve pour 72 commandes dans 6 pâtisseries, débloquez glaçages et décorations, gardez vos créations libres.'}),
+    ("tripeaks-treasure-solitaire", "TriPeaks Treasure Solitaire", ["cards"], 5, True,
+     {"en": ['TriPeaks Solitaire', '120 Levels', '6 Worlds', 'Daily Peak'], "ar": ['سوليتير القمم', '120 مستوى', '6 عوالم', 'قمة يومية'], "fr": ['Solitaire TriPeaks', '120 Niveaux', '6 Mondes', 'Pic Quotidien']},
+     {"en": 'Clear three card peaks in 120 levels across 6 mountain worlds, chain streaks and grab golden cards.', "ar": 'أزل ثلاث قمم من البطاقات في 120 مستوى عبر 6 عوالم جبلية، وابنِ السلاسل واجمع البطاقات الذهبية.', "fr": 'Effacez trois pics de cartes en 120 niveaux dans 6 mondes montagneux, enchaînez les séries et prenez les cartes dorées.'}),
 ]
 GAME = {g[0]: g for g in GAMES}
 SELECTION = ["jewel-quest", "subway-sprint", "bubble-pop-kingdom", "capybara-tycoon",
              "snake-arena", "knife-master", "fruit-merge", "mahjong-garden"]
 MOST_PLAYED = ["jewel-quest", "subway-sprint", "bubble-pop-kingdom", "mahjong-garden",
                "solitaire-royal", "snake-arena", "knife-master", "capybara-tycoon"]
-NEWEST = ["cake-atelier-studio", "nova-pool-masters", "mahjong-cube-crystal-dimensions", "hidden-cats-cozy-city", "chess-kingdom-masters", "tile-trio-treasures", "pyramid-peaks", "word-search-voyage", "salon-makeover-studio", "nova-drift-trials", "nova-golf-masters", "garden-gems", "mahjong-temple", "crystal-kingdoms", "museum-of-secrets", "word-groups", "nova-party-cards", "canyon-rally", "beat-maker-studio", "escape-room-mysteries", "coloring-book-studio", "penalty-kings", "monkey-mart-tycoon", "arrow-escape", "territory-io-arena", "hill-climb-nova", "burger-empire", "monster-survivors", "tower-defense-kingdom", "hidden-treasure", "fashion-studio", "parking-master", "basketball-duel", "word-quest", "capybara-tycoon", "screw-sort-master", "snake-arena",
+NEWEST = ["tripeaks-treasure-solitaire", "cake-atelier-studio", "nova-pool-masters", "mahjong-cube-crystal-dimensions", "hidden-cats-cozy-city", "chess-kingdom-masters", "tile-trio-treasures", "pyramid-peaks", "word-search-voyage", "salon-makeover-studio", "nova-drift-trials", "nova-golf-masters", "garden-gems", "mahjong-temple", "crystal-kingdoms", "museum-of-secrets", "word-groups", "nova-party-cards", "canyon-rally", "beat-maker-studio", "escape-room-mysteries", "coloring-book-studio", "penalty-kings", "monkey-mart-tycoon", "arrow-escape", "territory-io-arena", "hill-climb-nova", "burger-empire", "monster-survivors", "tower-defense-kingdom", "hidden-treasure", "fashion-studio", "parking-master", "basketball-duel", "word-quest", "capybara-tycoon", "screw-sort-master", "snake-arena",
           "knife-master", "fruit-merge", "block-nova"]
 
 def latest_games(limit=None):

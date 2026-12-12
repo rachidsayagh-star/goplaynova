@@ -955,6 +955,26 @@
      "Estilo Livre"
     ]
    }
+  },
+  "tripeaks-treasure-solitaire": {
+   "desc": {
+    "es": "Borra tres picos de cartas en 120 niveles en 6 mundos montañosos, encadena rachas y toma cartas doradas.",
+    "pt": "Apague três picos de cartas em 120 níveis em 6 mundos montanhosos, encadeie sequências e apanhe cartas douradas."
+   },
+   "tags": {
+    "es": [
+     "Solitario TriPeaks",
+     "120 Niveles",
+     "6 Mundos",
+     "Pico Diario"
+    ],
+    "pt": [
+     "Paciência TriPeaks",
+     "120 Níveis",
+     "6 Mundos",
+     "Pico Diário"
+    ]
+   }
   }
  },
  "lang_names": {
