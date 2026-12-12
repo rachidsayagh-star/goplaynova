@@ -268,13 +268,16 @@ GAMES = [
      {"en": 'Style 48 clients across 6 salons: hairstyles, makeup, nails, outfits and a daily look.',
       "ar": 'صمّمي إطلالات 48 زبونة في 6 صالونات: تسريحات شعر ومكياج وأظافر وأزياء وإطلالة يومية.',
       "fr": 'Coiffez et maquillez 48 clientes dans 6 salons : coiffures, maquillage, ongles, tenues et look du jour.'}),
+    ("word-search-voyage", "Word Search Voyage", ["word"], 5, True,
+     {"en": ['Word Search', 'Daily Puzzle', '120 Levels', 'Brain Game'], "ar": ['البحث عن الكلمات', 'لغز يومي', '120 مستوى', 'لعبة ذكاء'], "fr": ['Mots mêlés', 'Puzzle du jour', '120 niveaux', 'Réflexion']},
+     {"en": 'Find hidden words in letter grids across 120 levels, 6 worlds and a daily puzzle.', "ar": 'اعثر على الكلمات المخفية في شبكات الحروف عبر 120 مستوى وستة عوالم ولغز يومي.', "fr": 'Trouve les mots cachés dans des grilles de lettres : 120 niveaux, 6 mondes et un puzzle du jour.'}),
 ]
 GAME = {g[0]: g for g in GAMES}
 SELECTION = ["jewel-quest", "subway-sprint", "bubble-pop-kingdom", "capybara-tycoon",
              "snake-arena", "knife-master", "fruit-merge", "mahjong-garden"]
 MOST_PLAYED = ["jewel-quest", "subway-sprint", "bubble-pop-kingdom", "mahjong-garden",
                "solitaire-royal", "snake-arena", "knife-master", "capybara-tycoon"]
-NEWEST = ["salon-makeover-studio", "nova-drift-trials", "nova-golf-masters", "garden-gems", "mahjong-temple", "crystal-kingdoms", "museum-of-secrets", "word-groups", "nova-party-cards", "canyon-rally", "beat-maker-studio", "escape-room-mysteries", "coloring-book-studio", "penalty-kings", "monkey-mart-tycoon", "arrow-escape", "territory-io-arena", "hill-climb-nova", "burger-empire", "monster-survivors", "tower-defense-kingdom", "hidden-treasure", "fashion-studio", "parking-master", "basketball-duel", "word-quest", "capybara-tycoon", "screw-sort-master", "snake-arena",
+NEWEST = ["word-search-voyage", "salon-makeover-studio", "nova-drift-trials", "nova-golf-masters", "garden-gems", "mahjong-temple", "crystal-kingdoms", "museum-of-secrets", "word-groups", "nova-party-cards", "canyon-rally", "beat-maker-studio", "escape-room-mysteries", "coloring-book-studio", "penalty-kings", "monkey-mart-tycoon", "arrow-escape", "territory-io-arena", "hill-climb-nova", "burger-empire", "monster-survivors", "tower-defense-kingdom", "hidden-treasure", "fashion-studio", "parking-master", "basketball-duel", "word-quest", "capybara-tycoon", "screw-sort-master", "snake-arena",
           "knife-master", "fruit-merge", "block-nova"]
 
 # slug -> tint, icon svg path, names, short desc, long desc per lang
