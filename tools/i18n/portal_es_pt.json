@@ -1181,6 +1181,26 @@
      "Batalha Diária"
     ]
    }
+  },
+  "crossword-kingdoms": {
+   "desc": {
+    "es": "Crucigramas entrelazados: 120 niveles, 6 reinos, letras doradas y diario.",
+    "pt": "Palavras cruzadas: 120 níveis, 6 reinos, letras douradas e diário."
+   },
+   "tags": {
+    "es": [
+     "Crucigramas",
+     "120 Niveles",
+     "Crucigrama Diario",
+     "Juego de Palabras"
+    ],
+    "pt": [
+     "Palavras Cruzadas",
+     "120 Níveis",
+     "Cruzadas Diárias",
+     "Jogo de Palavras"
+    ]
+   }
   }
  },
  "lang_names": {
