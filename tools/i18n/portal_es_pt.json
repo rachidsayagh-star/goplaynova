@@ -1241,6 +1241,32 @@
      "Silhuetas"
     ]
    }
+  },
+  "mahjong-cascade-dragon-falls": {
+   "desc": {
+    "es": "Toca grupos de fichas de mahjong iguales y baja la cascada: 120 niveles, perlas del dragón, piedras, diario y zen.",
+    "pt": "Toque em grupos de peças de mahjong iguais e desça a cascata: 120 níveis, pérolas do dragão, pedras, diário e zen."
+   },
+   "tags": {
+    "es": [
+     "Mahjong",
+     "Fichas",
+     "Rompecabezas Cascada",
+     "Dragón",
+     "Lógica",
+     "Desafío Diario",
+     "Sin Descargar"
+    ],
+    "pt": [
+     "Mahjong",
+     "Peças",
+     "Quebra-Cabeças Cascata",
+     "Dragão",
+     "Lógica",
+     "Desafio Diário",
+     "Sem Descarregar"
+    ]
+   }
   }
  },
  "lang_names": {
