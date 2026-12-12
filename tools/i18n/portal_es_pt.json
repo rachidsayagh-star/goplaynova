@@ -1997,6 +1997,26 @@
      "Família do Dia"
     ]
    }
+  },
+  "mahjong-dominoes-dragon-trail": {
+   "desc": {
+    "es": "Construye un sendero de dominós de mahjong: empareja un extremo, 120 niveles, 6 mundos, sendero diario.",
+    "pt": "Constrói um trilho de dominós de mahjong: combina uma ponta, 120 níveis, 6 mundos, trilho diário."
+   },
+   "tags": {
+    "es": [
+     "Mahjong",
+     "Dominó",
+     "120 niveles",
+     "Sendero diario"
+    ],
+    "pt": [
+     "Mahjong",
+     "Dominó",
+     "120 níveis",
+     "Trilho diário"
+    ]
+   }
   }
  },
  "lang_names": {
