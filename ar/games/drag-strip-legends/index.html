@@ -118,7 +118,16 @@
 
 
 #boardWrap{position:relative;flex:1;min-height:0;border-radius:18px;overflow:hidden;border:3px solid #ffd94d;box-shadow:0 12px 30px rgba(0,0,0,.5);touch-action:none;background:#1b1440;direction:ltr}
-#boardImg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center bottom;transform:scale(1.18);will-change:transform}
+#bgTrack{position:absolute;top:0;left:0;width:200%;height:100%;display:flex;will-change:transform}
+#bgTrack img{width:50%;height:100%;object-fit:cover;object-position:center bottom;flex:0 0 50%}
+#bgTrack img.mirror{transform:scaleX(-1)}
+#roadDash{position:absolute;left:0;right:0;bottom:15.5%;height:7px;z-index:2;opacity:.85;background:repeating-linear-gradient(90deg,#ffd94d 0 46px,transparent 46px 92px);will-change:background-position}
+#roadDash2{position:absolute;left:0;right:0;bottom:1.2%;height:9px;z-index:2;opacity:.55;background:repeating-linear-gradient(90deg,#fff 0 60px,transparent 60px 120px);will-change:background-position}
+#speedLines{position:absolute;inset:0;z-index:3;pointer-events:none;opacity:0;background:repeating-linear-gradient(90deg,transparent 0 90px,rgba(255,255,255,.20) 90px 150px,transparent 150px 260px);background-size:260px 100%;will-change:background-position,opacity}
+.carWrap{position:absolute;bottom:0;width:46%;max-width:230px;will-change:left}
+.carWrap .carImg{position:relative;width:100%;display:block}
+.wheelSpin{position:absolute;bottom:1%;width:29%;aspect-ratio:1;border-radius:50%;pointer-events:none;background:conic-gradient(from 0deg,transparent 0 35deg,rgba(255,255,255,.16) 35deg 52deg,transparent 52deg 125deg,rgba(255,255,255,.16) 125deg 142deg,transparent 142deg 215deg,rgba(255,255,255,.16) 215deg 232deg,transparent 232deg 305deg,rgba(255,255,255,.16) 305deg 322deg,transparent 322deg);will-change:transform}
+.wheelSpin.w1{left:16%}.wheelSpin.w2{left:69%}
 .lane{position:absolute;left:0;right:0;height:19%}
 #laneOpp{bottom:23%}#laneMe{bottom:3%}
 .carImg{position:absolute;bottom:0;width:46%;max-width:230px;object-fit:contain;filter:drop-shadow(0 6px 6px rgba(0,0,0,.55));transition:none}
@@ -161,11 +170,11 @@
     <span class="cap" id="timerCap"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/drag-strip-legends/watch.png" alt=""><span id="timerN"></span></span>
    </div>
    <div id="boardWrap">
-    <img id="boardImg" src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/drag-strip-legends/bg-desert.webp" alt="">
+    <div id="bgTrack"><img id="boardImg" src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/drag-strip-legends/bg-desert.webp" alt=""><img id="boardImg2" class="mirror" src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/drag-strip-legends/bg-desert.webp" alt=""></div><div id="roadDash"></div><div id="roadDash2"></div><div id="speedLines"></div>
     <div id="lights"><i></i><i></i><i></i><i></i></div>
     <div id="passBar"></div>
-    <div class="lane" id="laneOpp"><span class="laneTag" id="oppTag"></span><img class="carImg" id="oppCar" src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/drag-strip-legends/car-1.png" alt=""></div>
-    <div class="lane" id="laneMe"><span class="laneTag" id="meTag"></span><img class="carImg" id="meCar" src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/drag-strip-legends/car-1.png" alt=""></div>
+    <div class="lane" id="laneOpp"><span class="laneTag" id="oppTag"></span><div class="carWrap" id="oppWrap"><img class="carImg" id="oppCar" src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/drag-strip-legends/car-1.png" alt=""><i class="wheelSpin w1"></i><i class="wheelSpin w2"></i></div></div>
+    <div class="lane" id="laneMe"><span class="laneTag" id="meTag"></span><div class="carWrap" id="meWrap"><img class="carImg" id="meCar" src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/drag-strip-legends/car-1.png" alt=""><i class="wheelSpin w1"></i><i class="wheelSpin w2"></i></div></div>
    </div>
    <div id="rpmWrap"><div id="rpmBar"><div id="rpmZone"></div><div id="rpmNeedle"></div></div>
     <div id="rpmMeta"><span id="gearTxt"></span><span id="speedTxt"></span></div></div>
@@ -297,7 +306,16 @@ var R=null,raf=null;
 function setLights(n,cls){var ls=$("lights").children;for(var i=0;i<4;i++){ls[i].className=i<n?cls:"";}}
 function carLeft(dist){return (2+Math.min(1,dist/402)*52)+"%";}
 function renderRace(){
- $("meCar").style.left=carLeft(R.dist);$("oppCar").style.left=carLeft(R.oppDist);$("boardImg").style.transform="scale(1.18) translateX("+(-Math.min(1,R.dist/402)*6)+"%)";$("meCar").style.marginBottom=(R.phase==="run"?Math.sin(R.t*40)*1.5:0)+"px";
+ $("meWrap").style.left=carLeft(R.dist);$("oppWrap").style.left=carLeft(R.oppDist);
+ var bw=$("boardWrap").clientWidth||360,bgOff=(R.dist*6)%bw;
+ $("bgTrack").style.transform="translateX("+(-bgOff)+"px)";
+ $("roadDash").style.backgroundPositionX=(-(R.dist*18)%92)+"px";
+ $("roadDash2").style.backgroundPositionX=(-(R.dist*24)%120)+"px";
+ var sl=$("speedLines");sl.style.opacity=R.phase==="run"?Math.min(.85,R.v/55):0;sl.style.backgroundPositionX=(-(R.dist*34)%260)+"px";
+ var rot="rotate("+((R.dist*220)%360)+"deg)",orot="rotate("+((R.oppDist*220)%360)+"deg)";
+ document.querySelectorAll("#meWrap .wheelSpin").forEach(function(w){w.style.transform=rot;});
+ document.querySelectorAll("#oppWrap .wheelSpin").forEach(function(w){w.style.transform=orot;});
+ var vib=R.phase==="run"?Math.sin(R.t*55)*2.2:0;$("meWrap").style.marginBottom=vib+"px";$("oppWrap").style.marginBottom=(R.phase==="run"?Math.cos(R.t*52)*2:0)+"px";
  var top=[26,38,52,68,86,120][R.gear],rpm=Math.min(1.05,R.v/top);
  $("rpmNeedle").style.left=(Math.min(1,rpm)*97)+"%";
  $("gearTxt").textContent=S.gear+" "+(R.gear+1)+" / 6";
@@ -308,7 +326,7 @@ function startRace(mode,idx){
  showOv(null);startMusic();
  var def=mode==="daily"?C.dailyDef(todayStr()):mode==="zen"?C.raceDef(20):C.raceDef(idx);
  R={mode:mode,idx:def.idx,def:def,phase:"lights",dist:0,oppDist:0,v:0,t:0,gear:0,q:1,nitroAt:-1,nitroUsed:false,greenAt:0,reaction:0,perfect:0,lastTs:0};
- $("boardImg").src=MEDIA+BGS[def.world]+".webp";
+ $("boardImg").src=MEDIA+BGS[def.world]+".webp";$("boardImg2").src=MEDIA+BGS[def.world]+".webp";
  $("meCar").src=MEDIA+"car-"+(save.car+1)+".png";
  $("oppCar").src=MEDIA+"car-"+(def.oppCar+1)+".png";
  $("laneOpp").style.display=mode==="zen"?"none":"block";
