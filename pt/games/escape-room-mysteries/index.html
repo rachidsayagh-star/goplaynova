@@ -114,9 +114,6 @@
 .pad{display:grid;grid-template-columns:repeat(3,74px);gap:9px;direction:ltr}
 .pad-key{background:#2c1854;border:1px solid #5b3a9e;border-radius:14px;color:#fff;font-size:23px;font-weight:900;padding:13px 0;cursor:pointer}
 .pad-key:active{transform:scale(.94);background:#4c2a85}
-#stage:fullscreen{width:100vw;height:100dvh;max-height:none}#stage:fullscreen #sceneWrap{flex:1 1 0;min-height:0;aspect-ratio:auto}#stage:fullscreen #sceneImg{object-position:50% 80%}#stage:fullscreen #invBar{min-height:0;padding:4px 9px}#stage:fullscreen .inv-empty{font-size:15px;line-height:1.2}
-#stage:fullscreen #msg{padding-top:7px;padding-bottom:7px}
-#stage:fullscreen #bottomBar{padding-bottom:calc(12px + env(safe-area-inset-bottom))}
 /* fullscreen fit (owner 2026-12-12): HUD compact at top (no empty band), one row; msg/inventory/bottom bar fully visible */
 #stage:fullscreen .hud,:fullscreen #stage .hud{padding:6px 8px 5px}
 #stage:fullscreen .hud-row,:fullscreen #stage .hud-row{flex-wrap:nowrap;gap:4px}
@@ -134,6 +131,32 @@
 /* whole scene visible in fullscreen: desk/objects never cropped or hidden behind the text bar */
 #stage:fullscreen #sceneImg,:fullscreen #stage #sceneImg{object-fit:contain;object-position:50% 50%}
 @media(max-width:560px){.game-wrap{padding:6px 4px 10px}}
+
+/* compact layout: full room visible, no crop, no empty gap */
+#sceneBox{position:relative;width:100%;height:100%}
+#msg{min-height:34px;line-height:1.35;font-size:12.5px;padding:4px 10px}
+#invBar{min-height:52px;padding:4px 9px}
+.inv-item{padding:3px 7px}.inv-item img{width:27px;height:27px}
+#bottomBar{padding:6px 10px;padding-bottom:calc(6px + env(safe-area-inset-bottom))}
+.tool-btn{padding:5px 2px;font-size:11.5px}.tool-btn img{width:22px;height:22px}
+#goalWrap{display:flex;align-items:center;gap:8px;margin-top:5px;padding:3px 9px;font-size:11.5px}
+#goalTrack{flex:1;margin-top:0;height:7px}
+:is(#stage:fullscreen,:fullscreen #stage){width:100vw;height:100dvh;max-height:100dvh;margin:0;border:0;border-radius:0;touch-action:none;-webkit-touch-callout:none;-webkit-user-select:none;user-select:none}
+html:fullscreen{overflow:hidden;overscroll-behavior:none}
+html:fullscreen body{margin:0;overflow:hidden;overscroll-behavior:none}
+:fullscreen .game-wrap{padding:0;min-height:100dvh}
+:is(#stage:fullscreen,:fullscreen #stage) .hud{padding:4px 7px;padding-top:calc(4px + env(safe-area-inset-top))}
+:is(#stage:fullscreen,:fullscreen #stage) .hud-row{flex-wrap:nowrap;gap:5px}
+:is(#stage:fullscreen,:fullscreen #stage) .hud .icon-btn{width:31px;height:31px;flex-basis:31px;font-size:15px}
+:is(#stage:fullscreen,:fullscreen #stage) .hud .cap{padding:2px 7px;font-size:11.5px}
+:is(#stage:fullscreen,:fullscreen #stage) #hudRoom{display:none}
+:is(#stage:fullscreen,:fullscreen #stage) #sceneWrap{flex:1 1 auto;min-height:0;aspect-ratio:auto;display:flex;align-items:center;justify-content:center;container-type:size;background:radial-gradient(120% 90% at 50% 40%,#2a1650 0%,#120826 70%)}
+:is(#stage:fullscreen,:fullscreen #stage) #sceneBox{flex:0 0 auto;width:min(100cqw,62.5cqh);height:auto;aspect-ratio:5/8}
+:is(#stage:fullscreen,:fullscreen #stage) #sceneImg{object-fit:fill}
+:is(#stage:fullscreen,:fullscreen #stage) #msg{padding-top:5px;padding-bottom:5px}
+:is(#stage:fullscreen,:fullscreen #stage) #invBar{touch-action:pan-x}
+:is(#stage:fullscreen,:fullscreen #stage) .overlay{touch-action:pan-y}
+:is(#stage:fullscreen,:fullscreen #stage) #bottomBar{padding-bottom:calc(8px + env(safe-area-inset-bottom))}
 </style>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-JJ5V0YMNY5"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-JJ5V0YMNY5');</script>
@@ -159,7 +182,7 @@
    </div>
    <div id="goalWrap">🚪 <span id="goalTxt"></span><div id="goalTrack"><div id="goalBar"></div></div></div>
   </div>
-  <div id="sceneWrap"><img id="sceneImg" src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/escape-room-mysteries/room-library.webp" alt="Escape Room Mysteries"><div id="hotspots"></div></div>
+  <div id="sceneWrap"><div id="sceneBox"><img id="sceneImg" src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/escape-room-mysteries/room-library.webp" alt="Escape Room Mysteries"><div id="hotspots"></div></div></div>
   <div id="msg"></div>
   <div id="invBar"></div>
   <div id="bottomBar">
@@ -386,7 +409,7 @@ function tapHotspot(h){if(!playing)return;const r=ROOMS[room];
  msg(subCodes(T[h.txt]));sfx("click");
  if(!h.decoy){flags[h.id]=1;if(h.give)give(h.give);sparkle(h);}}
 function shake(id){const el=$("hs-"+id);if(!el)return;el.classList.remove("shake");void el.offsetWidth;el.classList.add("shake");}
-function sparkle(h){const sc=$("sceneWrap");
+function sparkle(h){const sc=$("sceneBox");
  for(let i=0;i<8;i++){const s=document.createElement("img");s.src=MEDIA+"icon-star.png";s.className="spark";
   s.style.left=(h.x+h.w/2)+"%";s.style.top=(h.y+h.h/2)+"%";
   s.style.setProperty("--dx",(Math.random()*90-45)+"px");s.style.setProperty("--dy",(Math.random()*-70-10)+"px");
@@ -472,11 +495,11 @@ function buildAchv(){const list=$("achvList");list.innerHTML="";
 /* ---------- wire up ---------- */
 function init(){
  document.querySelectorAll("[data-t]").forEach(el=>{el.textContent=T[el.dataset.t]||el.dataset.t;});
- buildMenu();msg(T.how);hud();
+ buildMenu();msg(T.howShort);hud();
  let splashGone=false;
  const hideSplash=()=>{if(splashGone)return;splashGone=true;$("splash").style.display="none";music(true);};
  $("splash").onclick=hideSplash;setTimeout(hideSplash,1900);
- $("menuBtn").onclick=()=>{playing=false;clearInterval(timerInt);buildMenu();show("menuOv");msg(T.how);hud();sfx("click");};
+ $("menuBtn").onclick=()=>{playing=false;clearInterval(timerInt);buildMenu();show("menuOv");msg(T.howShort);hud();sfx("click");};
  $("playBtn").onclick=()=>{show(null);sfx("click");music(true);
   try{if(document.fullscreenEnabled&&!document.fullscreenElement)document.documentElement.requestFullscreen().catch(()=>{});}catch(e){}};
  $("giftsBtn").onclick=()=>{buildGifts();show("giftsOv");sfx("click");};
@@ -486,7 +509,7 @@ function init(){
  $("soundBtn").onclick=()=>{S.sound=!S.sound;save();hud();music(S.sound);}; $("fsBtn").onclick=()=>{const el=$("stage");try{if(document.fullscreenElement)document.exitFullscreen();else if(el.requestFullscreen)el.requestFullscreen().catch(()=>{});}catch(e){}};
  $("nextBtn").onclick=()=>startRoom(Math.min(5,room+1),false);
  $("replayBtn").onclick=()=>startRoom(room,isDaily);
- $("winMenuBtn").onclick=()=>{buildMenu();show("menuOv");msg(T.how);};
+ $("winMenuBtn").onclick=()=>{buildMenu();show("menuOv");msg(T.howShort);};
  document.querySelectorAll(".close-ov").forEach(b=>b.onclick=()=>{show(playing?null:"menuOv");sfx("click");});
  document.querySelectorAll(".pad-key").forEach(b=>b.onclick=()=>padKey(b.dataset.k));
  $("backBtn").addEventListener("click",()=>{if(document.fullscreenElement)document.exitFullscreen().catch(()=>{});});
