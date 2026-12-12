@@ -286,13 +286,16 @@ GAMES = [
     ("mahjong-cube-crystal-dimensions", "Mahjong Cube: Crystal Dimensions", ["mahjong"], 5, True,
      {"en": ['Mahjong Cube', '3D Mahjong', '120 Levels', 'Daily Cube'], "ar": ['مكعب الماهجونغ', 'ماهجونغ ثلاثي الأبعاد', '120 مستوى', 'مكعب يومي'], "fr": ['Cube Mahjong', 'Mahjong 3D', '120 niveaux', 'Cube du jour']},
      {"en": 'Rotate the crystal cube and match mahjong tile pairs on all six faces across 120 levels and 6 magical worlds.', "ar": 'أدر المكعب البلوري وطابق أزواج بلاطات الماهجونغ على وجوهه الستة عبر 120 مستوى و6 عوالم سحرية.', "fr": 'Tournez le cube de cristal et associez les paires de tuiles de mahjong sur ses six faces sur 120 niveaux et 6 mondes magiques.'}),
+    ("nova-pool-masters", "Nova Pool Masters", ["sports"], 5, True,
+     {"en": ['8 Ball Pool', 'Billiards', '60 Racks', 'Vs AI'], "ar": ['بلياردو الكرة 8', 'بلياردو', '60 رفًا', 'ضد الذكاء الاصطناعي'], "fr": ['Billard 8-Ball', 'Billard', '60 Racks', 'Vs IA']},
+     {"en": 'Pocket every ball across 60 racks and 6 clubs, then beat AI rivals at 8-ball pool.', "ar": 'أدخل كل الكرات عبر 60 رفًا و6 نوادٍ، ثم اهزم المنافسين في مباريات الكرة 8.', "fr": 'Empochez toutes les billes sur 60 racks et 6 clubs, puis battez les rivaux IA au 8-ball.'}),
 ]
 GAME = {g[0]: g for g in GAMES}
 SELECTION = ["jewel-quest", "subway-sprint", "bubble-pop-kingdom", "capybara-tycoon",
              "snake-arena", "knife-master", "fruit-merge", "mahjong-garden"]
 MOST_PLAYED = ["jewel-quest", "subway-sprint", "bubble-pop-kingdom", "mahjong-garden",
                "solitaire-royal", "snake-arena", "knife-master", "capybara-tycoon"]
-NEWEST = ["mahjong-cube-crystal-dimensions", "hidden-cats-cozy-city", "chess-kingdom-masters", "tile-trio-treasures", "pyramid-peaks", "word-search-voyage", "salon-makeover-studio", "nova-drift-trials", "nova-golf-masters", "garden-gems", "mahjong-temple", "crystal-kingdoms", "museum-of-secrets", "word-groups", "nova-party-cards", "canyon-rally", "beat-maker-studio", "escape-room-mysteries", "coloring-book-studio", "penalty-kings", "monkey-mart-tycoon", "arrow-escape", "territory-io-arena", "hill-climb-nova", "burger-empire", "monster-survivors", "tower-defense-kingdom", "hidden-treasure", "fashion-studio", "parking-master", "basketball-duel", "word-quest", "capybara-tycoon", "screw-sort-master", "snake-arena",
+NEWEST = ["nova-pool-masters", "mahjong-cube-crystal-dimensions", "hidden-cats-cozy-city", "chess-kingdom-masters", "tile-trio-treasures", "pyramid-peaks", "word-search-voyage", "salon-makeover-studio", "nova-drift-trials", "nova-golf-masters", "garden-gems", "mahjong-temple", "crystal-kingdoms", "museum-of-secrets", "word-groups", "nova-party-cards", "canyon-rally", "beat-maker-studio", "escape-room-mysteries", "coloring-book-studio", "penalty-kings", "monkey-mart-tycoon", "arrow-escape", "territory-io-arena", "hill-climb-nova", "burger-empire", "monster-survivors", "tower-defense-kingdom", "hidden-treasure", "fashion-studio", "parking-master", "basketball-duel", "word-quest", "capybara-tycoon", "screw-sort-master", "snake-arena",
           "knife-master", "fruit-merge", "block-nova"]
 
 def latest_games(limit=None):

@@ -915,6 +915,26 @@
      "Modo Zen"
     ]
    }
+  },
+  "nova-pool-masters": {
+   "desc": {
+    "es": "Emboca todas las bolas en 60 racks y 6 clubes, y vence a rivales IA en bola 8.",
+    "pt": "Encaçape todas as bolas em 60 racks e 6 clubes e vença rivais IA na bola 8."
+   },
+   "tags": {
+    "es": [
+     "Billar Bola 8",
+     "60 Racks",
+     "Vs IA",
+     "Deporte"
+    ],
+    "pt": [
+     "Bilhar Bola 8",
+     "60 Racks",
+     "Vs IA",
+     "Esporte"
+    ]
+   }
   }
  },
  "lang_names": {
