@@ -1,0 +1,48 @@
+name: Review Canyon Rally v2
+on:
+  push:
+    branches: [test/canyon-rally-v2]
+    paths: ['.github/workflows/review-canyon-v2.yml']
+permissions:
+  contents: read
+jobs:
+  browser:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - run: npm install --no-save playwright
+      - name: Test mobile browser and capture game
+        run: |
+          python3 -m http.server 8710 --bind 127.0.0.1 >/tmp/canyon-server.log 2>&1 &
+          cat >/tmp/review.cjs <<'JS'
+          const {chromium}=require(process.cwd()+'/node_modules/playwright');
+          const fs=require('fs');
+          (async()=>{
+            const browser=await chromium.launch({executablePath:'/usr/bin/google-chrome',headless:true,args:['--no-sandbox','--disable-dev-shm-usage','--use-gl=angle','--use-angle=swiftshader','--enable-unsafe-swiftshader','--autoplay-policy=no-user-gesture-required']});
+            const page=await browser.newPage({viewport:{width:393,height:852},deviceScaleFactor:1,isMobile:true,hasTouch:true});
+            const errors=[];page.on('pageerror',e=>errors.push(e.message));page.on('requestfailed',r=>{if(/r2.dev|canyon-rally/.test(r.url()))errors.push(r.url()+' '+r.failure()?.errorText)});
+            await page.goto('http://127.0.0.1:8710/ar/games/canyon-rally/',{waitUntil:'domcontentloaded',timeout:45000});
+            await page.waitForFunction(()=>!document.querySelector('#rallyPlay').disabled,null,{timeout:70000});
+            console.log('MODEL READY',await page.locator('#rallyStatus').textContent());
+            await page.locator('#rallyPlay').click();await page.waitForTimeout(15000);
+            const result=await page.evaluate(()=>({hud:document.querySelector('#rallySpeed').textContent,stage:document.querySelector('#rally').getBoundingClientRect().toJSON(),audio:document.querySelector('#rally').dataset.audio}));
+            console.log('PLAY',JSON.stringify(result));
+            await page.screenshot({path:'/tmp/canyon-v2-mobile.webp',type:'jpeg',quality:85});
+            await page.locator('#rallyFull').click();await page.waitForTimeout(650);
+            const full=await page.evaluate(()=>({full:!!document.fullscreenElement,exitVisible:!document.querySelector('#rallyExitFull').hidden}));
+            console.log('FULLSCREEN',JSON.stringify(full));if(!full.full||!full.exitVisible)throw Error('Fullscreen exit button unavailable');
+            await page.locator('#rallyExitFull').click();await page.waitForTimeout(400);
+            if(await page.evaluate(()=>!!document.fullscreenElement))throw Error('Fullscreen cannot exit');
+            console.log('ERRORS',JSON.stringify(errors));if(errors.length)throw Error(errors.join('; '));
+            await browser.close();
+          })().catch(e=>{console.error(e);process.exit(1)});
+          JS
+          node /tmp/review.cjs
+      - name: Upload visual evidence to R2
+        env:
+          R2_TOKEN: ${{ secrets.CLOUDFLARE_R2_TOKEN }}
+        run: |
+          test -n "$R2_TOKEN"
+          curl -fsS -X PUT 'https://api.cloudflare.com/client/v4/accounts/45d3531f1dd2e0ed428f6b0e0cb4156c/r2/buckets/goplaynova-media/objects/assets/images/canyon-rally/review-mobile-v2.jpg' -H "Authorization: Bearer $R2_TOKEN" -H 'Content-Type: image/jpeg' -H 'Cache-Control: public, max-age=31536000, immutable' --data-binary @/tmp/canyon-v2-mobile.webp | python3 -c 'import json,sys; assert json.load(sys.stdin)["success"]'
+          test "$(curl -sL -o /dev/null -w '%{http_code}' -I 'https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/canyon-rally/review-mobile-v2.jpg')" = 200
