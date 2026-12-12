@@ -495,7 +495,7 @@ function renderStatus(){
 }
 /* perspective mapping */
 function sx(x,z){return 50+x*(40-21*z);}
-function sy(z){return 94-z*74;}
+function sy(z){return 96-z*58;}
 function renderLane(falling){
  const el=$("board");let html="";
  if(guideOn&&ballZ<0){
@@ -508,7 +508,7 @@ function renderLane(falling){
    const isStanding=standing.includes(i);
    const isFalling=falling&&falling.includes(i);
    if(!isStanding&&!isFalling)return;
-   const sz=64-p.row*8;
+   const sz=58-p.row*7;
    const img=isFalling?(i%2?"pin-tilt.png":"pin-fall.png"):"pin.png";
    html+=`<img class="pin${isFalling?" falling":""}" src="${MEDIA}${img}" style="left:${sx(p.x,p.z)}%;top:${sy(p.z)}%;width:${sz}px;height:${sz*1.55}px;z-index:${10-p.row}" alt="">`;
  });
