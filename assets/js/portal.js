@@ -14,6 +14,87 @@
     });
   }
 
+
+  /* ---------- fullscreen lock (owner 2026-12-12) ----------
+     In fullscreen the game alone fills the screen: no scrolling down to
+     the description, no stage bigger than the screen shifting under the
+     finger. Games that request fullscreen on <html> are redirected to
+     the stage element; page scroll is locked while fullscreen lasts. */
+  var fsStage = document.getElementById("stage") ||
+                document.getElementById("frame") ||
+                document.getElementById("rally");
+  if (fsStage) {
+    var fsStyle = document.createElement("style");
+    fsStyle.textContent =
+      "html.gpn-fs-lock,html.gpn-fs-lock body{overflow:hidden!important;" +
+      "overscroll-behavior:none!important;height:100dvh!important}" +
+      "body.gpn-fs-lock{position:fixed!important;inset:0!important;" +
+      "width:100%!important;touch-action:none}" +
+      "#stage:fullscreen,#frame:fullscreen,#rally:fullscreen{" +
+      "width:100dvw!important;height:100dvh!important;" +
+      "max-width:100dvw!important;max-height:100dvh!important;" +
+      "min-width:0!important;min-height:0!important;margin:0!important;" +
+      "border-radius:0!important;border:0!important;overflow:hidden!important;" +
+      "touch-action:none;box-sizing:border-box}";
+    document.head.appendChild(fsStyle);
+    if (window.Element && Element.prototype.requestFullscreen &&
+        !Element.prototype.__gpnFsPatched) {
+      var origFs = Element.prototype.requestFullscreen;
+      Element.prototype.requestFullscreen = function (opts) {
+        if ((this === document.documentElement || this === document.body) &&
+            fsStage && fsStage !== this) {
+          try { return origFs.call(fsStage, opts); }
+          catch (e) { return origFs.call(fsStage); }
+        }
+        return origFs.call(this, opts);
+      };
+      Element.prototype.__gpnFsPatched = true;
+    }
+    var savedScrollY = 0;
+    document.addEventListener("fullscreenchange", function () {
+      var on = !!document.fullscreenElement;
+      if (on) {
+        savedScrollY = window.scrollY || 0;
+        document.documentElement.classList.add("gpn-fs-lock");
+        document.body.classList.add("gpn-fs-lock");
+        document.documentElement.dataset.gpnFs = "1";
+      } else {
+        document.documentElement.classList.remove("gpn-fs-lock");
+        document.body.classList.remove("gpn-fs-lock");
+        delete document.documentElement.dataset.gpnFs;
+        window.scrollTo(0, savedScrollY);
+      }
+    });
+    document.addEventListener("touchmove", function (e) {
+      if (!document.fullscreenElement) return;
+      var t = e.target;
+      var sc = t && t.closest &&
+        t.closest("[data-gpn-scroll],.scrollable,[class*=\"scroll\"]");
+      if (sc && sc.scrollHeight > sc.clientHeight + 4) return;
+      if (e.cancelable) e.preventDefault();
+    }, { passive: false });
+
+    /* Strict lock: no sideways/vertical movement, no wheel/gesture scroll;
+       exit only via in-game back button or the phone back button, so the
+       fullscreen toggle itself is inert while fullscreen is active. */
+    document.addEventListener("wheel", function (e) {
+      if (document.fullscreenElement && e.cancelable) e.preventDefault();
+    }, { passive: false });
+    ["gesturestart", "gesturechange"].forEach(function (ev) {
+      document.addEventListener(ev, function (e) {
+        if (document.fullscreenElement && e.cancelable) e.preventDefault();
+      }, { passive: false });
+    });
+    document.addEventListener("click", function (e) {
+      if (!document.fullscreenElement) return;
+      var t = e.target;
+      if (t && t.closest && t.closest("#fsBtn,#fsBtn2,#fullBtn,#rallyFull")) {
+        e.preventDefault(); e.stopPropagation(); e.stopImmediatePropagation();
+      }
+    }, true);
+    document.documentElement.dataset.gpnFsStrict = "1";
+  }
+
   /* ---------- drawer ---------- */
   var drawer = document.getElementById("drawer");
   var scrim = document.getElementById("scrim");

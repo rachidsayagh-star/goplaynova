@@ -369,3 +369,13 @@ img.promo-ico{width:34px;height:34px;object-fit:contain;flex:0 0 auto;filter:dro
 #stage button,#stage [role="button"]{touch-action:manipulation}
 #stage canvas{touch-action:none}
 #stage img{-webkit-user-drag:none}
+
+/* fullscreen lock (owner 2026-12-12): in fullscreen the game alone fills
+   the screen — no scrolling to the description below, no shifting under
+   the finger. Stage is exactly the viewport, page scroll is locked. */
+html.gpn-fs-lock,html.gpn-fs-lock body{overflow:hidden!important;overscroll-behavior:none!important;height:100dvh!important}
+body.gpn-fs-lock{position:fixed!important;inset:0!important;width:100%!important;touch-action:none}
+html:fullscreen,html:fullscreen body{overflow:hidden!important;overscroll-behavior:none!important;height:100dvh!important}
+html:fullscreen .game-info,html:fullscreen .site-footer,html:fullscreen .site-header,html:fullscreen .drawer,html:fullscreen .scrim{display:none!important}
+html:fullscreen .game-wrap{min-height:100dvh!important;height:100dvh!important;padding:0!important;overflow:hidden!important}
+#stage:fullscreen,#frame:fullscreen,#rally:fullscreen{width:100dvw!important;height:100dvh!important;max-width:100dvw!important;max-height:100dvh!important;min-width:0!important;min-height:0!important;margin:0!important;border-radius:0!important;border:0!important;overflow:hidden!important;touch-action:none;box-sizing:border-box}
