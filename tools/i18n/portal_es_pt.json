@@ -1221,6 +1221,26 @@
      "Jogo de Poções"
     ]
    }
+  },
+  "shadow-seekers-silhouette-hunt": {
+   "desc": {
+    "es": "Encuentra objetos ocultos solo por sus sombras: 120 niveles, 6 escenas, bonus dorado, diario y zen.",
+    "pt": "Encontre objetos escondidos só pelas sombras: 120 níveis, 6 cenas, bónus dourado, diário e zen."
+   },
+   "tags": {
+    "es": [
+     "Objetos Ocultos",
+     "120 Niveles",
+     "Cacería Diaria",
+     "Siluetas"
+    ],
+    "pt": [
+     "Objetos Escondidos",
+     "120 Níveis",
+     "Caça Diária",
+     "Silhuetas"
+    ]
+   }
   }
  },
  "lang_names": {

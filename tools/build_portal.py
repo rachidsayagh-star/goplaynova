@@ -331,6 +331,9 @@ GAMES = [
     ("potion-cascade-lab", "Potion Cascade Lab", ["match-3"], 5, True,
      {"en": ['Match 3', '120 Levels', 'Daily Puzzle', 'Potion Game'], "ar": ['مطابقة 3', '120 مستوى', 'لغز يومي', 'لعبة جرعات'], "fr": ['Match 3', '120 Niveaux', 'Puzzle Quotidien', 'Jeu de Potions']},
      {"en": 'Magical match-3 potions: 120 levels, 6 labs, rainbow orbs, daily puzzle and zen mode.', "ar": 'مطابقة جرعات سحرية: 120 مستوى و6 مختبرات وكرات قوس قزح ولغز يومي ووضع هادئ.', "fr": 'Match-3 de potions magiques : 120 niveaux, 6 labos, orbes arc-en-ciel, quotidien et zen.'}),
+    ("shadow-seekers-silhouette-hunt", "Shadow Seekers: Silhouette Hunt", ["hidden-object"], 5, True,
+     {"en": ['Hidden Object', '120 Levels', 'Daily Hunt', 'Silhouette Game'], "ar": ['أشياء مخفية', '120 مستوى', 'بحث يومي', 'لعبة ظلال'], "fr": ['Objets Cachés', '120 Niveaux', 'Chasse Quotidienne', 'Silhouettes']},
+     {"en": 'Find hidden objects from their shadows only: 120 levels, 6 scenes, golden bonus, daily hunt and zen mode.', "ar": 'اعثر على الأشياء المخفية من ظلالها فقط: 120 مستوى و6 مشاهد ومكافأة ذهبية وبحث يومي ووضع هادئ.', "fr": "Retrouvez les objets cachés grâce à leurs ombres : 120 niveaux, 6 scènes, bonus doré, quotidien et zen."}),
 ]
 GAME = {g[0]: g for g in GAMES}
 SELECTION = ["jewel-quest", "subway-sprint", "bubble-pop-kingdom", "capybara-tycoon",
