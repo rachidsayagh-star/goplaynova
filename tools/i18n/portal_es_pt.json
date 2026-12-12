@@ -1383,6 +1383,30 @@
      "120 Níveis"
     ]
    }
+  },
+  "turbo-wave-riders": {
+   "desc": {
+    "es": "Haz eslalon en moto de agua entre boyas en 60 circuitos y 6 mundos acuáticos: plataformas turbo, rampas, remolinos y carrera diaria.",
+    "pt": "Faça slalom de jet ski entre boias em 60 pistas e 6 mundos aquáticos: plataformas turbo, rampas, redemoinhos e corrida diária."
+   },
+   "tags": {
+    "es": [
+     "Carreras Jet Ski",
+     "60 Circuitos",
+     "Eslalon de Boyas",
+     "Carrera Diaria",
+     "Carreras Acuáticas",
+     "Gran Premio"
+    ],
+    "pt": [
+     "Corrida Jet Ski",
+     "60 Pistas",
+     "Slalom de Boias",
+     "Corrida Diária",
+     "Corrida Aquática",
+     "Grande Prêmio"
+    ]
+   }
   }
  },
  "lang_names": {
