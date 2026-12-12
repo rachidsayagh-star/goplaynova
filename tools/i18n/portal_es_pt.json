@@ -1201,6 +1201,26 @@
      "Jogo de Palavras"
     ]
    }
+  },
+  "potion-cascade-lab": {
+   "desc": {
+    "es": "Match-3 de pociones mágicas: 120 niveles, 6 labs, orbes arcoíris, diario y zen.",
+    "pt": "Match-3 de poções mágicas: 120 níveis, 6 labs, orbes arco-íris, diário e zen."
+   },
+   "tags": {
+    "es": [
+     "Match 3",
+     "120 Niveles",
+     "Puzle Diario",
+     "Juego de Pociones"
+    ],
+    "pt": [
+     "Match 3",
+     "120 Níveis",
+     "Diário",
+     "Jogo de Poções"
+    ]
+   }
   }
  },
  "lang_names": {
