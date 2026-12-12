@@ -1061,6 +1061,26 @@
      "Treino cerebral"
     ]
    }
+  },
+  "difference-detective-world-wonders": {
+   "desc": {
+    "es": "Encuentra diferencias escurridizas en 120 casos por el mundo con Foxy.",
+    "pt": "Encontra diferenças matreiras em 120 casos pelo mundo com o Foxy."
+   },
+   "tags": {
+    "es": [
+     "Diferencias",
+     "Objetos Ocultos",
+     "Observación",
+     "Cerebro"
+    ],
+    "pt": [
+     "Diferenças",
+     "Objetos Escondidos",
+     "Observação",
+     "Cérebro"
+    ]
+   }
   }
  },
  "lang_names": {

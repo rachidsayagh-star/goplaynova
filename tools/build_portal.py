@@ -307,6 +307,9 @@ GAMES = [
     ("mahjong-memory-lantern-pairs", "Mahjong Memory: Lantern Pairs", ["mahjong"], 5, True,
      {"en": ['Memory Pairs', '120 Levels', 'Daily Board', 'Golden Pair'], "ar": ['أزواج الذاكرة', '120 مستوى', 'لوحة اليوم', 'الزوج الذهبي'], "fr": ['Paires Mémoire', '120 Niveaux', 'Plateau du Jour', 'Paire Dorée']},
      {"en": 'Flip mahjong tiles, memorize the board and match every pair across 120 lantern-lit levels.', "ar": 'اقلب بلاطات الماهجونغ، احفظ اللوحة وطابِق كل الأزواج عبر 120 مستوى مضاء بالفوانيس.', "fr": "Retournez les tuiles de mahjong, mémorisez le plateau et associez toutes les paires sur 120 niveaux aux lanternes."}),
+    ("difference-detective-world-wonders", "Difference Detective: World Wonders", ["hidden-object"], 5, True,
+     {"en": ['Spot the Difference', '120 Cases', 'Daily Case', 'Zen Mode'], "ar": ['اكتشاف الفروقات', '120 قضية', 'قضية اليوم', 'الوضع الهادئ'], "fr": ['Trouve les Différences', '120 Enquêtes', 'Enquête du Jour', 'Mode Zen']},
+     {"en": 'Spot sneaky differences between two pictures across 120 cases in six world cities.', "ar": 'اكتشف الفروقات الماكرة بين صورتين في 120 قضية بست مدن عالمية.', "fr": "Repère les différences sournoises entre deux images dans 120 enquêtes à travers six villes du monde."}),
 ]
 GAME = {g[0]: g for g in GAMES}
 SELECTION = ["jewel-quest", "subway-sprint", "bubble-pop-kingdom", "capybara-tycoon",
