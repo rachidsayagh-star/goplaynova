@@ -245,6 +245,9 @@ GAMES = [
     ("museum-of-secrets", "Museum of Secrets", ["hidden-object"], 5, True,
      {"en": ['Hidden Object', 'Seek & Find', '48 Levels', 'Spot the Difference'], "ar": ['أشياء مخفية', 'ابحث واعثر', '48 مستوى', 'اكتشف الفروق'], "fr": ['Objets Cachés', 'Cherche et Trouve', '48 niveaux', 'Différences']},
      {"en": 'Search 8 museum halls, match silhouettes and spot differences across 48 levels.', "ar": 'ابحث في 8 قاعات متحف وطابِق الظلال واكتشف الفروق عبر 48 مستوى.', "fr": 'Fouillez 8 salles de musée, associez les silhouettes et trouvez les différences sur 48 niveaux.'}),
+    ("mahjong-temple", "Mahjong Temple", ["mahjong"], 5, True,
+     {"en": ['Mahjong Solitaire', 'Tile Matching', '120 Layouts', 'Daily Puzzle', 'Zen Mode'], "ar": ['ماهجونغ سوليتير', 'مطابقة بلاطات', '120 تخطيطًا', 'لغز يومي', 'وضع الزن'], "fr": ['Mahjong Solitaire', 'Tuiles à associer', '120 plateaux', 'Puzzle quotidien', 'Mode zen']},
+     {"en": 'Classic stacked-tile Mahjong Solitaire: clear 120 guaranteed-solvable layouts across 6 temples.', "ar": 'ماهجونغ سوليتير كلاسيكية بالبلاطات المكدّسة: أخلِ 120 تخطيطًا مضمون الحل عبر 6 معابد.', "fr": 'Mahjong Solitaire classique aux tuiles empilées : videz 120 plateaux toujours solubles dans 6 temples.'}),
     ("crystal-kingdoms", "Crystal Kingdoms", ["strategy"], 5, True,
      {"en": ['Strategy', 'Turn-Based', 'Vs AI', '40 Missions', 'Kingdom Conquest'], "ar": ['استراتيجية', 'بالأدوار', 'ضد الذكاء الاصطناعي', '40 مهمة', 'غزو الممالك'], "fr": ['Stratégie', 'Tour par Tour', "Contre l'IA", '40 Missions', 'Conquête de Royaume']},
      {"en": 'Turn-based strategy vs AI: claim crystal mines, build keeps and conquer 40 missions across 4 realms.', "ar": 'استراتيجية بالأدوار ضد الذكاء الاصطناعي: استولِ على مناجم الكريستال وابنِ الحصون واغزُ 40 مهمة عبر 4 ممالك.', "fr": 'Stratégie au tour par tour vs IA : prenez les mines de cristal, bâtissez des donjons, 40 missions sur 4 royaumes.'}),
@@ -254,7 +257,7 @@ SELECTION = ["jewel-quest", "subway-sprint", "bubble-pop-kingdom", "capybara-tyc
              "snake-arena", "knife-master", "fruit-merge", "mahjong-garden"]
 MOST_PLAYED = ["jewel-quest", "subway-sprint", "bubble-pop-kingdom", "mahjong-garden",
                "solitaire-royal", "snake-arena", "knife-master", "capybara-tycoon"]
-NEWEST = ["crystal-kingdoms", "museum-of-secrets", "word-groups", "nova-party-cards", "canyon-rally", "beat-maker-studio", "escape-room-mysteries", "coloring-book-studio", "penalty-kings", "monkey-mart-tycoon", "arrow-escape", "territory-io-arena", "hill-climb-nova", "burger-empire", "monster-survivors", "tower-defense-kingdom", "hidden-treasure", "fashion-studio", "parking-master", "basketball-duel", "word-quest", "capybara-tycoon", "screw-sort-master", "snake-arena",
+NEWEST = ["mahjong-temple", "crystal-kingdoms", "museum-of-secrets", "word-groups", "nova-party-cards", "canyon-rally", "beat-maker-studio", "escape-room-mysteries", "coloring-book-studio", "penalty-kings", "monkey-mart-tycoon", "arrow-escape", "territory-io-arena", "hill-climb-nova", "burger-empire", "monster-survivors", "tower-defense-kingdom", "hidden-treasure", "fashion-studio", "parking-master", "basketball-duel", "word-quest", "capybara-tycoon", "screw-sort-master", "snake-arena",
           "knife-master", "fruit-merge", "block-nova"]
 
 # slug -> tint, icon svg path, names, short desc, long desc per lang
