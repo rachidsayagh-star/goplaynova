@@ -117,6 +117,22 @@
 #stage:fullscreen{width:100vw;height:100dvh;max-height:none}#stage:fullscreen #sceneWrap{flex:1 1 0;min-height:0;aspect-ratio:auto}#stage:fullscreen #sceneImg{object-position:50% 80%}#stage:fullscreen #invBar{min-height:0;padding:4px 9px}#stage:fullscreen .inv-empty{font-size:15px;line-height:1.2}
 #stage:fullscreen #msg{padding-top:7px;padding-bottom:7px}
 #stage:fullscreen #bottomBar{padding-bottom:calc(12px + env(safe-area-inset-bottom))}
+/* fullscreen fit (owner 2026-12-12): HUD compact at top (no empty band), one row; msg/inventory/bottom bar fully visible */
+#stage:fullscreen .hud,:fullscreen #stage .hud{padding:6px 8px 5px}
+#stage:fullscreen .hud-row,:fullscreen #stage .hud-row{flex-wrap:nowrap;gap:4px}
+#stage:fullscreen .hud .icon-btn,:fullscreen #stage .hud .icon-btn{width:31px;height:31px;flex:0 0 31px;font-size:14px}
+#stage:fullscreen .hud .cap,:fullscreen #stage .hud .cap{padding:2px 7px;font-size:11.5px;gap:3px}
+#stage:fullscreen #hudRoom,:fullscreen #stage #hudRoom{display:none}
+#stage:fullscreen #goalWrap,:fullscreen #stage #goalWrap{margin-top:5px;padding:3px 8px;font-size:11.5px}
+#stage:fullscreen #msg,:fullscreen #stage #msg{min-height:34px;font-size:12.5px;line-height:1.35;padding:4px 10px}
+#stage:fullscreen #invBar,:fullscreen #stage #invBar{min-height:44px;padding:4px 8px}
+#stage:fullscreen .inv-item,:fullscreen #stage .inv-item{min-width:50px;padding:3px 6px}
+#stage:fullscreen .inv-item img,:fullscreen #stage .inv-item img{width:28px;height:28px}
+#stage:fullscreen #bottomBar,:fullscreen #stage #bottomBar{padding:6px 8px calc(6px + env(safe-area-inset-bottom))}
+#stage:fullscreen .tool-btn,:fullscreen #stage .tool-btn{padding:5px 2px;font-size:11.5px}
+#stage:fullscreen .tool-btn img,:fullscreen #stage .tool-btn img{width:22px;height:22px}
+/* whole scene visible in fullscreen: desk/objects never cropped or hidden behind the text bar */
+#stage:fullscreen #sceneImg,:fullscreen #stage #sceneImg{object-fit:contain;object-position:50% 50%}
 @media(max-width:560px){.game-wrap{padding:6px 4px 10px}}
 </style>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-JJ5V0YMNY5"></script>
@@ -474,8 +490,12 @@ function init(){
  document.querySelectorAll(".close-ov").forEach(b=>b.onclick=()=>{show(playing?null:"menuOv");sfx("click");});
  document.querySelectorAll(".pad-key").forEach(b=>b.onclick=()=>padKey(b.dataset.k));
  $("backBtn").addEventListener("click",()=>{if(document.fullscreenElement)document.exitFullscreen().catch(()=>{});});
- ROOMS.forEach(r=>{const im=new Image();im.src=MEDIA+r.img;});
+ ROOMS.forEach(r=>{const im=new Image();im.src=MEDIA+r.img;}); fitScene();setTimeout(fitScene,300);
 }
+/* keep hotspots aligned with the fully-visible (contain) scene image */
+function fitScene(){var w=$("sceneWrap"),h=$("hotspots");if(!w||!h)return;var W=w.clientWidth,H=w.clientHeight;if(!W||!H)return;var r=0.625,dw=Math.min(W,H*r),dh=dw/r;h.style.left=((W-dw)/2)+"px";h.style.top=((H-dh)/2)+"px";h.style.width=dw+"px";h.style.height=dh+"px";h.style.right="auto";h.style.bottom="auto";}
+window.addEventListener("resize",fitScene);
+document.addEventListener("fullscreenchange",function(){setTimeout(fitScene,60);setTimeout(fitScene,350);});
 document.addEventListener("DOMContentLoaded",init);
 
 </script>
