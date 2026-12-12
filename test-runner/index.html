@@ -763,9 +763,9 @@ function animate(){
   }
   // player transform + animation blending
   if(S.mode!=='crash'&&S.mode!=='over'){
-    pivot.position.set(S.x,S.y-(S.sliding>0?0.42:0),0);
+    pivot.position.set(S.x,S.y+(S.sliding>0&&S.y<=0.05?0.42:0),(S.sliding>0&&S.y<=0.05)?-0.55:0);
     // facing -z: negative pitch leans forward (jump), positive leans back (slide)
-    var targetPitch=(S.sliding>0&&S.y<=0.05)?1.02:(S.y>0.05?(S.vy>0?-0.24:-0.08):0);
+    var targetPitch=(S.sliding>0&&S.y<=0.05)?1.25:(S.y>0.05?(S.vy>0?-0.24:-0.08):0);
     pivot.rotation.x+=(targetPitch-pivot.rotation.x)*Math.min(1,dt*13);
     pivot.rotation.z=THREE.MathUtils.clamp(-S.xVel*0.028,-0.4,0.4);
     pivot.rotation.y=THREE.MathUtils.clamp(-S.xVel*0.05,-0.5,0.5);
