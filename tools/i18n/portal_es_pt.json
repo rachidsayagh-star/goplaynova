@@ -1711,6 +1711,28 @@
      "Vs IA"
     ]
    }
+  },
+  "gomoku-royal-masters": {
+   "desc": {
+    "es": "Alinea cinco piedras antes que la IA en 60 partidas reales de Gomoku y 60 puzles.",
+    "pt": "Alinhe cinco pedras antes da IA em 60 partidas reais de Gomoku e 60 puzzles."
+   },
+   "tags": {
+    "es": [
+     "Gomoku",
+     "Cinco en Raya",
+     "60 partidas",
+     "Estrategia",
+     "Vs IA"
+    ],
+    "pt": [
+     "Gomoku",
+     "Cinco em Linha",
+     "60 partidas",
+     "Estratégia",
+     "Vs IA"
+    ]
+   }
   }
  },
  "lang_names": {
