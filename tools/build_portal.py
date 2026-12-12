@@ -46,7 +46,7 @@ LANG_NAMES = {
     "fr": {"en": "Anglais", "ar": "Arabe", "fr": "Français"},
 }
 ROW_CAP = 10  # max game cards per homepage row, then the PLUS/More tile
-ALL_GAMES_HOME_CAP = 20  # owner 2026-12-12: homepage All Games never grows past 20
+ALL_GAMES_HOME_CAP = 20  # owner 2026-12-12: homepage All Games = latest 20 only
 # Social accounts (owner, 2026-12-11): fill a URL here and re-run the
 # generator — that icon activates in the footer card on all portal pages
 # and joins the Organization sameAs JSON-LD. Empty = card stays hidden.
@@ -282,6 +282,21 @@ MOST_PLAYED = ["jewel-quest", "subway-sprint", "bubble-pop-kingdom", "mahjong-ga
                "solitaire-royal", "snake-arena", "knife-master", "capybara-tycoon"]
 NEWEST = ["pyramid-peaks", "word-search-voyage", "salon-makeover-studio", "nova-drift-trials", "nova-golf-masters", "garden-gems", "mahjong-temple", "crystal-kingdoms", "museum-of-secrets", "word-groups", "nova-party-cards", "canyon-rally", "beat-maker-studio", "escape-room-mysteries", "coloring-book-studio", "penalty-kings", "monkey-mart-tycoon", "arrow-escape", "territory-io-arena", "hill-climb-nova", "burger-empire", "monster-survivors", "tower-defense-kingdom", "hidden-treasure", "fashion-studio", "parking-master", "basketball-duel", "word-quest", "capybara-tycoon", "screw-sort-master", "snake-arena",
           "knife-master", "fruit-merge", "block-nova"]
+
+def latest_games(limit=None):
+    """Newest-first catalogue order (owner rule 2026-12-12).
+
+    NEWEST is the explicit publish-order list: every new game is prepended
+    there, so the homepage All Games section (capped at
+    ALL_GAMES_HOME_CAP) always shows the latest games and older ones are
+    pushed out automatically, remaining on the dedicated All Games page.
+    Games not listed in NEWEST are the oldest titles; they follow in
+    reverse catalogue order so the full ordering stays complete.
+    """
+    slugs = [s for s in NEWEST if s in GAME]
+    slugs += [g[0] for g in reversed(GAMES) if g[0] not in slugs]
+    games = [GAME[s] for s in slugs]
+    return games[:limit] if limit else games
 
 # slug -> tint, icon svg path, names, short desc, long desc per lang
 CATS = {
@@ -917,7 +932,7 @@ def build_home(lang):
     pop_row = "".join(card(GAME[s], lang, from_dir) for s in MOST_PLAYED[:ROW_CAP])
     if len(MOST_PLAYED) > ROW_CAP:
         pop_row += more_tile(lang, rel(from_dir, all_games_dir(lang)))
-    all_grid = "".join(card(g, lang, from_dir) for g in GAMES[:ALL_GAMES_HOME_CAP])
+    all_grid = "".join(card(g, lang, from_dir) for g in latest_games(ALL_GAMES_HOME_CAP))
     body = f"""<body>
 {chrome(lang, from_dir, equiv)}
 <main class="wrap">
