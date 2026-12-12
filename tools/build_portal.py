@@ -1066,11 +1066,23 @@ def refresh_hreflang(s, equiv):
 def version_css(s):
     return re.sub(r'(assets/css/style.css)(\?v=\d+)?"', r'\1?v=13"', s)
 
+def ensure_root_links(s, from_dir):
+    """Normalize root asset links to the page depth (non-EN game pages are
+    one level deeper than EN; copied templates carry the EN ../../ depth,
+    which 404s manifest/CSS/portal.js - Mahjong Temple, 2026-12-12)."""
+    s = re.sub(r'href="(?:\.\./)*manifest\.json"',
+               'href="%s"' % rel(from_dir, "manifest.json"), s)
+    s = re.sub(r'href="(?:\.\./)*assets/css/style\.css(?:\?v=\d+)?"',
+               'href="%s?v=13"' % rel(from_dir, "assets/css/style.css"), s)
+    s = re.sub(r'src="(?:\.\./)*assets/js/portal\.js(?:\?v=\d+)?"',
+               'src="%s?v=4"' % rel(from_dir, "assets/js/portal.js"), s)
+    return s
+
 
 def patch_game_page(lang, slug):
     path = game_dir(lang, slug) + "index.html"
     from_dir = game_dir(lang, slug)
-    s = refresh_hreflang(version_css(read(path)),
+    s = refresh_hreflang(ensure_root_links(version_css(read(path)), from_dir),
                          {l: game_dir(l, slug) for l in LANGS})
     # refresh below-stage additions inside game-info (keep original h1 + long desc)
     s = re.sub(r"<!--gpn-below-->.*?<!--/gpn-below-->\s*", "", s, flags=re.S)
@@ -1097,7 +1109,7 @@ def patch_legal(lang, page):
     path = legal_path(lang, page)
     from_dir = home_dir(lang)
     equiv = {l: legal_path(l, page) for l in LANGS}
-    s = refresh_hreflang(version_css(read(path)), equiv)
+    s = refresh_hreflang(ensure_root_links(version_css(read(path)), from_dir), equiv)
     s = re.sub(r'<header class="site-header">.*?</header>\s*'
                r'(?:<div class="scrim".*?</aside>\s*)?'
                r'(?:<script type="application/json" id="gpn-search-index">.*?</script>\s*)?',
