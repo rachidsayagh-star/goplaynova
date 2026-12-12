@@ -1141,6 +1141,26 @@
      "Estúdio Livre"
     ]
    }
+  },
+  "freecell-royal-oasis": {
+   "desc": {
+    "es": "Solitario FreeCell clásico: 120 manos verificadas resolubles en 6 mundos oasis, mano diaria y modo zen.",
+    "pt": "Paciência FreeCell clássica: 120 mãos verificadas resolúveis em 6 mundos oásis, mão diária e modo zen."
+   },
+   "tags": {
+    "es": [
+     "Solitario FreeCell",
+     "120 Niveles",
+     "6 Mundos",
+     "Mano Diaria"
+    ],
+    "pt": [
+     "Paciência FreeCell",
+     "120 Níveis",
+     "6 Mundos",
+     "Mão Diária"
+    ]
+   }
   }
  },
  "lang_names": {
