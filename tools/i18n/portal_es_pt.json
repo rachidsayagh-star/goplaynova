@@ -827,6 +827,26 @@
      "Distribuição diária"
     ]
    }
+  },
+  "tile-trio-treasures": {
+   "desc": {
+    "es": "Combina 3 fichas idénticas en tu bandeja y vacía pilas de tesoros en 120 niveles y 6 mundos mágicos.",
+    "pt": "Combine 3 peças idênticas na sua bandeja e limpe pilhas de tesouros em 120 níveis e 6 mundos mágicos."
+   },
+   "tags": {
+    "es": [
+     "Match-3",
+     "Puzzle de fichas",
+     "120 niveles",
+     "Trío diario"
+    ],
+    "pt": [
+     "Match-3",
+     "Puzzle de peças",
+     "120 níveis",
+     "Trio diário"
+    ]
+   }
   }
  },
  "lang_names": {
