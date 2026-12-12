@@ -1475,6 +1475,28 @@
      "Procura e encontra"
     ]
    }
+  },
+  "nova-darts-masters": {
+   "desc": {
+    "es": "Apunta, domina el balanceo y acierta el triple 20: 90 partidas y duelos 501.",
+    "pt": "Mire, domine o balanço e acerte o triplo 20 — 90 partidas e duelos 501."
+   },
+   "tags": {
+    "es": [
+     "Dardos",
+     "501",
+     "90 partidas",
+     "Vs Rival",
+     "Partida diaria"
+    ],
+    "pt": [
+     "Dardos",
+     "501",
+     "90 partidas",
+     "Vs Rival",
+     "Partida diária"
+    ]
+   }
   }
  },
  "lang_names": {
