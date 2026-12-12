@@ -1893,6 +1893,26 @@
      "60 rodadas"
     ]
    }
+  },
+  "spider-solitaire-royal": {
+   "tags": {
+    "es": [
+     "Cartas",
+     "Solitario Spider",
+     "120 repartos",
+     "Reparto diario"
+    ],
+    "pt": [
+     "Cartas",
+     "Paciência Spider",
+     "120 distribuições",
+     "Distribuição diária"
+    ]
+   },
+   "desc": {
+    "es": "Construye secuencias del Rey al As: 120 repartos reales, 6 mesas, reparto diario y modo zen.",
+    "pt": "Construa sequências do Rei ao Ás: 120 distribuições reais, 6 mesas, distribuição diária e modo zen."
+   }
   }
  },
  "lang_names": {
