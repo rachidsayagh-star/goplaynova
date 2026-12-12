@@ -12,6 +12,17 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: npm install --no-save playwright
+      - name: Add temporary physics inspection hooks to the checkout
+        run: |
+          python3 - <<'PYHOOK'
+          from pathlib import Path
+          p=Path('assets/js/canyon-rally.js')
+          src=p.read_text()
+          needle='menuDraw();init();\n})();'
+          assert needle in src
+          hook="""window.__rallyTest={go(){state='run';countdown=0;speed=24;updateHud()},check(kind){const a=opponents[0];for(const b of opponents){b.s=dist+450;b.l=0;b.v=0}state='run';speed=30;latV=0;offroadT=0;recoveryT=0;hitCooldown=0;impactCount=0;dist=240;lat=0;if(kind==='car'){a.s=241.5;a.l=0;a.v=0}if(kind==='rail'){lat=5.6;latV=10}if(kind==='rock'){const r=colliders[0];dist=r.s-3;lat=r.l}if(kind==='offroad')lat=12;for(let i=0;i<8;i++)step(1/120);return {kind,dist,lat,speed,impactCount,recoveryT,overlap:RallyPhysics.overlap({s:dist,l:lat},a),other:{s:a.s,l:a.l}}}};"""
+          p.write_text(src.replace(needle,hook+needle))
+          PYHOOK
       - name: Test mobile browser and capture game
         run: |
           python3 -m http.server 8710 --bind 127.0.0.1 >/tmp/canyon-server.log 2>&1 &
@@ -25,7 +36,7 @@ jobs:
             await page.goto('http://127.0.0.1:8710/ar/games/canyon-rally/',{waitUntil:'domcontentloaded',timeout:45000});
             await page.waitForFunction(()=>!document.querySelector('#rallyPlay').disabled,null,{timeout:70000});
             console.log('MODEL READY',await page.locator('#rallyStatus').textContent());
-            await page.locator('#rallyPlay').click();await page.waitForTimeout(15000);
+            await page.locator('#rallyPlay').click();await page.evaluate(()=>window.__rallyTest.go());await page.waitForTimeout(4500);
             const result=await page.evaluate(()=>({hud:document.querySelector('#rallySpeed').textContent,stage:document.querySelector('#rally').getBoundingClientRect().toJSON(),audio:document.querySelector('#rally').dataset.audio}));
             console.log('PLAY',JSON.stringify(result));
             await page.screenshot({path:'/tmp/canyon-v2-mobile.webp',type:'jpeg',quality:85});
@@ -34,7 +45,7 @@ jobs:
             console.log('FULLSCREEN',JSON.stringify(full));if(!full.full||!full.exitVisible)throw Error('Fullscreen exit button unavailable');
             await page.locator('#rallyExitFull').click();await page.waitForTimeout(400);
             if(await page.evaluate(()=>!!document.fullscreenElement))throw Error('Fullscreen cannot exit');
-            console.log('ERRORS',JSON.stringify(errors));if(errors.length)throw Error(errors.join('; '));
+            const tests=await page.evaluate(()=>['car','rail','rock','offroad'].map(k=>window.__rallyTest.check(k)));console.log('CONTACTS',JSON.stringify(tests));if(tests[0].overlap||tests[0].impactCount<1||tests[1].lat>5.5||tests[1].impactCount<1||tests[2].impactCount<1||tests[3].recoveryT<=0)throw Error('Physics contact test failed');console.log('ERRORS',JSON.stringify(errors));if(errors.length)throw Error(errors.join('; '));
             await browser.close();
           })().catch(e=>{console.error(e);process.exit(1)});
           JS
@@ -44,5 +55,5 @@ jobs:
           R2_TOKEN: ${{ secrets.CLOUDFLARE_R2_TOKEN }}
         run: |
           test -n "$R2_TOKEN"
-          curl -fsS -X PUT 'https://api.cloudflare.com/client/v4/accounts/45d3531f1dd2e0ed428f6b0e0cb4156c/r2/buckets/goplaynova-media/objects/assets/images/canyon-rally/review-mobile-v2.jpg' -H "Authorization: Bearer $R2_TOKEN" -H 'Content-Type: image/jpeg' -H 'Cache-Control: public, max-age=31536000, immutable' --data-binary @/tmp/canyon-v2-mobile.webp | python3 -c 'import json,sys; assert json.load(sys.stdin)["success"]'
-          test "$(curl -sL -o /dev/null -w '%{http_code}' -I 'https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/canyon-rally/review-mobile-v2.jpg')" = 200
+          curl -fsS -X PUT 'https://api.cloudflare.com/client/v4/accounts/45d3531f1dd2e0ed428f6b0e0cb4156c/r2/buckets/goplaynova-media/objects/assets/images/canyon-rally/review-mobile-v2b.jpg' -H "Authorization: Bearer $R2_TOKEN" -H 'Content-Type: image/jpeg' -H 'Cache-Control: public, max-age=31536000, immutable' --data-binary @/tmp/canyon-v2-mobile.webp | python3 -c 'import json,sys; assert json.load(sys.stdin)["success"]'
+          test "$(curl -sL -o /dev/null -w '%{http_code}' -I 'https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/canyon-rally/review-mobile-v2b.jpg')" = 200
