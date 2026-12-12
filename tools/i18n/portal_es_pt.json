@@ -1647,6 +1647,26 @@
      "Tabuleiro Diário"
     ]
    }
+  },
+  "twin-hunt-hidden-pairs": {
+   "desc": {
+    "es": "Cada objeto esconde su gemelo idéntico: encuentra todas las parejas ocultas en 120 niveles y 6 mundos ilustrados, esquiva los señuelos y caza la pareja dorada.",
+    "pt": "Cada objeto esconde o seu gémeo idêntico: encontre todos os pares escondidos em 120 níveis e 6 mundos ilustrados, evite os chamarizes e cace o par dourado."
+   },
+   "tags": {
+    "es": [
+     "Objetos Ocultos",
+     "120 Niveles",
+     "Parejas Gemelas",
+     "Búsqueda Diaria"
+    ],
+    "pt": [
+     "Objetos Escondidos",
+     "120 Níveis",
+     "Pares Gémeos",
+     "Busca Diária"
+    ]
+   }
   }
  },
  "lang_names": {
