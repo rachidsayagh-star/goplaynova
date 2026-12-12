@@ -1563,6 +1563,30 @@
      "Cadeia Diária"
     ]
    }
+  },
+  "anagram-atlas": {
+   "desc": {
+    "es": "Desenreda fichas de letras en 120 niveles, 6 mundos y un atlas diario.",
+    "pt": "Desembaralhe peças de letras em 120 níveis, 6 mundos e um atlas diário."
+   },
+   "tags": {
+    "es": [
+     "anagrama",
+     "juego de palabras",
+     "letras",
+     "vocabulario",
+     "puzzle diario",
+     "entrenamiento mental"
+    ],
+    "pt": [
+     "anagrama",
+     "jogo de palavras",
+     "letras",
+     "vocabulário",
+     "puzzle diário",
+     "treino mental"
+    ]
+   }
   }
  },
  "lang_names": {
