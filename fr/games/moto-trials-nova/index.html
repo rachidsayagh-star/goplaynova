@@ -442,6 +442,7 @@ function refreshWallet(){$("coinN").textContent=save.coins;$("starN").textConten
 /* ---------- images ---------- */
 var IMG={};
 ["star","coin","crate","barrel","cone","rock","tires","flag-check","flag-finish","mascot"].forEach(function(n){var i=new Image();i.src=MEDIA+n+".png";IMG[n]=i;});
+var ri=new Image();ri.src=MEDIA+"rider.png";IMG.rider=ri;
 for(var b=0;b<6;b++){var bi=new Image();bi.src=MEDIA+"bike-"+b+".png";IMG["bike"+b]=bi;
  var bg=new Image();bg.src=MEDIA+"bg-"+b+".webp";IMG["bg"+b]=bg;
  var te=new Image();te.src=MEDIA+"terrain-"+b+".webp";IMG["terrain"+b]=te;}
@@ -607,8 +608,9 @@ function draw(dt){
  });
  ctx.globalAlpha=1;
  // bike
- var bike=IMG["bike"+save.bike];
+ var bike=IMG["bike"+save.bike],rider=IMG.rider;
  ctx.save();ctx.translate(st.x,st.y);ctx.rotate(st.angle);
+ if(rider.complete&&rider.naturalWidth){var rh=104,rw=rh*rider.naturalWidth/rider.naturalHeight;ctx.save();ctx.translate(-42+rw/2,-104+rh/2);ctx.rotate((input.leanBack?-0.06:0)+(input.leanFwd?0.06:0));ctx.drawImage(rider,-rw/2,-rh/2,rw,rh);ctx.restore();}
  if(bike.complete&&bike.naturalWidth)ctx.drawImage(bike,-58,-52,116,116*bike.naturalHeight/bike.naturalWidth);
  ctx.restore();
  ctx.restore();
