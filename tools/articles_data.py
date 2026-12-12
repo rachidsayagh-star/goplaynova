@@ -15,7 +15,756 @@
 # Body blocks: ("h2", text) / ("p", text). Inline internal links:
 #   {game:<slug>|<label>}  {cat:<slug>|<label>}  {articles|<label>}
 # Arabic copy is Fusha (owner order). No invented statistics or fake news.
-ARTICLES = [{'slug': 'roblox-web-play-browser-games-2026',
+ARTICLES = [{'slug': 'game-awards-2026-gta-6-game-of-the-year',
+ 'date': '2026-12-12',
+ 'hero': 'game-awards-2026-gta6-game-of-the-year.webp',
+ 'inline': 'gamer-controller-neon-awards-night.webp',
+ 'hero_kind': 'generated',
+ 'inline_kind': 'real',
+ 'inline_alt': {'en': 'A gamer holding a controller under neon lights on awards night',
+                'ar': 'لاعب يمسك يد تحكم تحت أضواء النيون في ليلة الجوائز',
+                'fr': 'Un joueur tenant une manette sous des néons le soir des récompenses',
+                'es': 'Un jugador con un mando bajo luces de neón en la noche de premios',
+                'pt': 'Um jogador segurando um comando sob luzes de néon na noite de prémios'},
+ 'related': ['nova-drift-trials',
+             'territory-io-arena',
+             'monster-survivors',
+             'chess-kingdom-masters'],
+ 'i18n': {'en': {'title': 'The Game Awards 2026: GTA VI Wins Game of the Year in a Record Night',
+                 'excerpt': 'Grand Theft Auto VI took Game of the Year and eight trophies at The '
+                            'Game Awards 2026 on 10 December in Los Angeles. Full winners list, '
+                            'the records it broke, and what the night means for free online games '
+                            'players.',
+                 'seo_title': 'The Game Awards 2026 Winners: GTA VI Game of the Year | Free Online '
+                              'Games News',
+                 'seo_desc': 'GTA VI won Game of the Year at The Game Awards 2026 with a record '
+                             'eight trophies. See all the winners — Zelda, Pokémon Pokopia, Big '
+                             'Walk, esports — plus the best free online games to play now.',
+                 'body': [('p',
+                           'The biggest night in gaming delivered a result that will be quoted for '
+                           'years. At The Game Awards 2026, held on Thursday 10 December at the '
+                           'Peacock Theatre in Los Angeles, Grand Theft Auto VI was crowned Game '
+                           'of the Year and walked away with eight trophies from its nine '
+                           'nominations. For fans of free online games, trending games and '
+                           'blockbuster releases alike, it was a ceremony that showed exactly '
+                           'where the whole industry is heading: giant open worlds at one end, '
+                           'cozy indie hits and instant browser play at the other, and millions of '
+                           'players moving happily between all of them.'),
+                          ('h2', 'A record-breaking sweep for GTA VI'),
+                          ('p',
+                           'Rockstar Games arrived as the clear favourite and left with history. '
+                           'GTA VI won Game of the Year, Best Game Direction, Best Narrative, Best '
+                           'Score and Music, Best Audio Design and Best Action/Adventure, while '
+                           'Manni L. Perez won Best Performance for playing Lucia Caminos. It also '
+                           'took the fan-voted Players’ Voice award, which means the jury and the '
+                           'public agreed completely. The only category it lost was Best Art '
+                           'Direction, which went to Nintendo’s remake of The Legend of Zelda: '
+                           'Ocarina of Time.'),
+                          ('p',
+                           'Add the two Most Anticipated Game trophies GTA VI won in 2024 and 2025 '
+                           'and the total reaches ten Game Awards — more than any other title in '
+                           'the show’s history, passing the nine won by Clair Obscur: Expedition '
+                           '33 in 2025. Remarkably, it is also Rockstar’s first ever Game of the '
+                           'Year win at the ceremony; Red Dead Redemption 2 famously lost to God '
+                           'of War back in 2018. The timing made the sweep even more striking: '
+                           'nominations were announced on 17 November and the game itself only '
+                           'launched on 19 November, so voters had barely three weeks with it '
+                           'before the ceremony.'),
+                          ('h2', 'The Game of the Year race and the other big winners'),
+                          ('p',
+                           'The six Game of the Year nominees were 007 First Light, Control '
+                           'Resonant, Grand Theft Auto VI, Phantom Blade Zero, Resident Evil '
+                           'Requiem and The Legend of Zelda: Ocarina of Time. It was a strong, '
+                           'varied field — a spy adventure, a supernatural thriller, a wuxia '
+                           'action game, survival horror and a beloved remake — yet several '
+                           'heavyweights, including Control Resonant, Resident Evil Requiem and '
+                           '007 First Light, went home without a single win despite multiple '
+                           'nominations. Phantom Blade Zero at least claimed Best Action Game, one '
+                           'of the night’s most competitive categories.'),
+                          ('p',
+                           'Elsewhere the trophies spread nicely. The Blood of Dawnwalker won Best '
+                           'RPG, Marvel Tōkon: Fighting Souls took Best Fighting Game, Star Wars: '
+                           'Galactic Racer won Best Sports/Racing, and Where Winds Meet was named '
+                           'Best Mobile Game — a reminder that Android and mobile gaming now stand '
+                           'on the same stage as PlayStation, Xbox and PC. The Witcher 3: Wild '
+                           'Hunt won Best Ongoing Game and Crimson Desert took Best Community '
+                           'Support, rewarding studios that keep improving their games years after '
+                           'launch. The Witcher 4 was voted Most Anticipated Game, setting up '
+                           '2027’s story already.'),
+                          ('h2', 'Indie, cozy and family games had their own moment'),
+                          ('p',
+                           'Not everything belonged to the giants. Pokémon Pokopia, Nintendo’s '
+                           'cozy life sim, won both Best Family Game and Best Sim/Strategy — proof '
+                           'that gentle, relaxing games are now a headline trend, not a side '
+                           'category. Big Walk, the co-op adventure from independent studio House '
+                           'House, won Best Multiplayer Game and Games for Impact. Mina the '
+                           'Hollower from Yacht Club Games was named Best Independent Game, and '
+                           'the co-op puzzle title Orbitals won Best Debut Indie Game. For players '
+                           'who love short, clever sessions, this side of the winners list matters '
+                           'as much as the main event.'),
+                          ('p',
+                           'That same taste is exactly what drives the world of free online games. '
+                           'Cozy sorting puzzles, hidden-object hunts, match-3 boards and relaxing '
+                           'card games top the browser charts for the same reason Pokopia topped '
+                           'the awards: people want games that fit real life, start instantly and '
+                           'respect their time. On GoPlayNova you can feel that trend in our '
+                           '{cat:puzzle|puzzle games} and in relaxing titles you can open in '
+                           'seconds, with no download and no account — the browser equivalent of '
+                           'the cozy movement the awards just celebrated.'),
+                          ('h2', 'Esports and creators: the other half of the show'),
+                          ('p',
+                           'The Game Awards also honoured competitive gaming. League of Legends '
+                           'won Best Esports Game ahead of Counter-Strike 2, Dota 2, Mobile '
+                           'Legends: Bang Bang and Valorant. Team Vitality’s Counter-Strike 2 '
+                           'roster was named Best Esports Team, and Yatoro of Team Spirit took '
+                           'Best Esports Athlete in a field that included Chovy, Donk, Erde and '
+                           'ZywOo. Content Creator of the Year went to iShowSpeed, underlining how '
+                           'streamers now shape what millions of people play next.'),
+                          ('p',
+                           'If watching finals makes you want to compete yourself, you do not need '
+                           'a gaming PC to start. Fast browser arenas give you the same adrenaline '
+                           'in miniature: claim territory against rivals in '
+                           '{game:territory-io-arena|Territory.io Arena}, outlast waves of '
+                           'monsters in {game:monster-survivors|Monster Survivors}, or test your '
+                           'strategy brain in {game:chess-kingdom-masters|Chess Kingdom Masters}. '
+                           'These free online games run on phone, tablet and computer, and a match '
+                           'lasts minutes instead of hours.'),
+                          ('h2', 'What this night says about gaming in 2027'),
+                          ('p',
+                           'Three lessons stand out. First, the blockbuster is bigger than ever: '
+                           'one open-world release can dominate sales charts, streams and awards '
+                           'at the same time, and every publisher will study how Rockstar did it. '
+                           'Second, the audience has split into healthy extremes — huge cinematic '
+                           'adventures on one side, cozy, mobile and browser games on the other — '
+                           'and both sides are growing. Third, longevity wins: ongoing games, '
+                           'community support and user creations had their own categories, because '
+                           'modern games are services and communities, not just boxes on a shelf.'),
+                          ('p',
+                           'For players, the practical conclusion is simple: you have never had '
+                           'more good options, at more prices, on more devices. A Game of the Year '
+                           'epic, a cozy life sim, an esports final and a five-minute browser '
+                           'session can all be part of the same week. Keep following the trend '
+                           'coverage in our {articles|articles section}, and when you just want to '
+                           'play right now, the {cat:arcade|arcade games} and {cat:racing|racing '
+                           'games} on GoPlayNova are free, instant and waiting — including the '
+                           'drift time-trials of {game:nova-drift-trials|Nova Drift Trials}.'),
+                          ('h2', 'Frequently asked questions about The Game Awards 2026'),
+                          ('p',
+                           'Who won Game of the Year at The Game Awards 2026? Grand Theft Auto VI '
+                           'by Rockstar Games, at the ceremony held on 10 December 2026 in Los '
+                           'Angeles. How many awards did GTA VI win? Eight on the night from nine '
+                           'nominations, including the fan-voted Players’ Voice; with its two '
+                           'earlier Most Anticipated Game wins, it now holds ten Game Awards in '
+                           'total, a record for the show.'),
+                          ('p',
+                           'Which game beat GTA VI in a category? The Legend of Zelda: Ocarina of '
+                           'Time remake won Best Art Direction, the only award GTA VI was '
+                           'nominated for and did not win. What were the other big winners? '
+                           'Pokémon Pokopia won Best Family Game and Best Sim/Strategy, Big Walk '
+                           'won Best Multiplayer and Games for Impact, Phantom Blade Zero won Best '
+                           'Action, and The Witcher 4 was voted Most Anticipated Game.'),
+                          ('p',
+                           'Where can I play free games like these right now? You cannot play GTA '
+                           'VI in a browser, but you can play hundreds of free online games '
+                           'instantly on GoPlayNova — racing, puzzle, arcade, cards, strategy and '
+                           'more — on any phone or computer, with no download and no sign-up. '
+                           'Start from the homepage, pick a category, and you are playing in '
+                           'seconds.')]},
+          'ar': {'title': 'جوائز الألعاب 2026: GTA VI تفوز بلعبة العام في ليلة قياسية',
+                 'excerpt': 'حصدت Grand Theft Auto VI جائزة لعبة العام وثماني جوائز في حفل The '
+                            'Game Awards 2026 يوم 10 ديسمبر في لوس أنجلوس. إليك قائمة الفائزين '
+                            'الكاملة والأرقام القياسية وما تعنيه الليلة لمحبي الألعاب المجانية على '
+                            'الإنترنت.',
+                 'seo_title': 'الفائزون في The Game Awards 2026: GTA VI لعبة العام | أخبار ألعاب '
+                              'أونلاين مجانية',
+                 'seo_desc': 'فازت GTA VI بلعبة العام في The Game Awards 2026 بثماني جوائز قياسية. '
+                             'تعرف على جميع الفائزين — زيلدا وبوكيمون بوكوبيا والرياضات '
+                             'الإلكترونية — وأفضل ألعاب أونلاين مجانية للعب الآن.',
+                 'body': [('p',
+                           'قدّمت أكبر ليلة في عالم الألعاب نتيجة ستُروى لسنوات. ففي حفل The Game '
+                           'Awards 2026 الذي أُقيم يوم الخميس 10 ديسمبر في مسرح بيكوك في لوس '
+                           'أنجلوس، تُوّجت Grand Theft Auto VI بلقب لعبة العام وغادرت بثماني جوائز '
+                           'من أصل تسعة ترشيحات. وبالنسبة لمحبي ألعاب أونلاين مجانية والألعاب '
+                           'الرائجة والإصدارات الضخمة على حد سواء، كان الحفل صورة واضحة لاتجاه '
+                           'الصناعة كلها: عوالم مفتوحة عملاقة في طرف، وألعاب مستقلة مريحة ولعب '
+                           'فوري في المتصفح في الطرف الآخر، وملايين اللاعبين يتنقلون بسعادة بين '
+                           'الجميع.'),
+                          ('h2', 'اكتساح قياسي للعبة GTA VI'),
+                          ('p',
+                           'وصلت Rockstar Games وهي المرشح الأبرز وغادرت وهي تصنع التاريخ. فقد '
+                           'فازت GTA VI بجوائز لعبة العام وأفضل إخراج وأفضل سرد قصصي وأفضل موسيقى '
+                           'وأفضل تصميم صوتي وأفضل لعبة أكشن ومغامرات، بينما فازت ماني إل. بيريز '
+                           'بجائزة أفضل أداء عن دور لوسيا كامينوس. كما حصدت جائزة اختيار اللاعبين '
+                           'التي يصوّت عليها الجمهور، ما يعني أن لجنة التحكيم والجمهور اتفقا '
+                           'تماماً. والفئة الوحيدة التي خسرتها هي أفضل اتجاه فني، وذهبت إلى نسخة '
+                           'Nintendo المُعاد صنعها من The Legend of Zelda: Ocarina of Time.'),
+                          ('p',
+                           'وإذا أضفنا جائزتي «اللعبة الأكثر ترقباً» اللتين فازت بهما GTA VI في '
+                           '2024 و2025، يصل المجموع إلى عشر جوائز — أكثر من أي لعبة أخرى في تاريخ '
+                           'الحفل، متجاوزة الجوائز التسع التي حصدتها Clair Obscur: Expedition 33 '
+                           'في 2025. والمدهش أنها أول مرة تفوز فيها Rockstar بجائزة لعبة العام في '
+                           'هذا الحفل؛ فقد خسرت Red Dead Redemption 2 أمام God of War في 2018. '
+                           'وزاد التوقيت من حدة الاكتساح: أُعلنت الترشيحات في 17 نوفمبر وصدرت '
+                           'اللعبة نفسها في 19 نوفمبر، فلم يكن لدى المصوّتين سوى نحو ثلاثة أسابيع '
+                           'معها قبل الحفل.'),
+                          ('h2', 'سباق لعبة العام وبقية الفائزين الكبار'),
+                          ('p',
+                           'كانت الألعاب الست المرشحة للعبة العام هي 007 First Light وControl '
+                           'Resonant وGrand Theft Auto VI وPhantom Blade Zero وResident Evil '
+                           'Requiem وThe Legend of Zelda: Ocarina of Time. كانت قائمة قوية ومتنوعة '
+                           '— مغامرة تجسس وإثارة خارقة للطبيعة ولعبة أكشن بأسلوب الووشيا ورعب بقاء '
+                           'ونسخة مُعاد صنعها محبوبة — ومع ذلك عادت أسماء ثقيلة مثل Control '
+                           'Resonant وResident Evil Requiem و007 First Light إلى بيوتها دون أي فوز '
+                           'رغم ترشيحات متعددة. أما Phantom Blade Zero فحصدت على الأقل جائزة أفضل '
+                           'لعبة أكشن، إحدى أكثر فئات الليلة تنافسية.'),
+                          ('p',
+                           'وفي بقية الفئات توزعت الجوائز بشكل جميل. فازت The Blood of Dawnwalker '
+                           'بجائزة أفضل لعبة تقمص أدوار، وMarvel Tōkon: Fighting Souls بأفضل لعبة '
+                           'قتال، وStar Wars: Galactic Racer بأفضل لعبة رياضة وسباقات، وWhere '
+                           'Winds Meet بأفضل لعبة هاتف — تذكير بأن ألعاب أندرويد والهواتف تقف الآن '
+                           'على المسرح نفسه مع PlayStation وXbox والحاسوب. وفازت The Witcher 3: '
+                           'Wild Hunt بجائزة أفضل لعبة مستمرة، وCrimson Desert بجائزة أفضل دعم '
+                           'مجتمع، مكافأة للاستوديوهات التي تواصل تحسين ألعابها بعد سنوات من '
+                           'الإطلاق. أما The Witcher 4 فاختيرت اللعبة الأكثر ترقباً، لتبدأ قصة '
+                           '2027 من الآن.'),
+                          ('h2', 'الألعاب المستقلة والمريحة والعائلية نالت لحظتها'),
+                          ('p',
+                           'لم يكن كل شيء من نصيب العمالقة. فقد فازت Pokémon Pokopia، لعبة محاكاة '
+                           'الحياة المريحة من Nintendo، بجائزتي أفضل لعبة عائلية وأفضل محاكاة '
+                           'واستراتيجية — دليل على أن الألعاب الهادئة والمريحة أصبحت اتجاهاً '
+                           'رئيسياً لا فئة جانبية. وفازت Big Walk، مغامرة اللعب التعاوني من '
+                           'الاستوديو المستقل House House، بجائزتي أفضل لعبة جماعية وألعاب ذات '
+                           'تأثير. واختيرت Mina the Hollower من Yacht Club Games أفضل لعبة مستقلة، '
+                           'ولعبة الألغاز التعاونية Orbitals أفضل لعبة مستقلة أولى. وبالنسبة لمن '
+                           'يحبون الجلسات القصيرة الذكية، لا يقل هذا الجانب من قائمة الفائزين '
+                           'أهمية عن الحدث الرئيسي.'),
+                          ('p',
+                           'وهذا الذوق نفسه هو ما يحرّك عالم ألعاب أونلاين مجانية. فألغاز الفرز '
+                           'المريحة وألعاب البحث عن الأشياء المخفية ولوحات المطابقة الثلاثية '
+                           'وألعاب الورق الهادئة تتصدر قوائم المتصفح للسبب نفسه الذي تصدّرت به '
+                           'بوكوبيا الجوائز: الناس يريدون ألعاباً تناسب حياتهم الحقيقية، تبدأ '
+                           'فوراً وتحترم وقتهم. وفي GoPlayNova يمكنك أن تشعر بهذا الاتجاه في '
+                           '{cat:puzzle|ألعاب الألغاز} وفي ألعاب مريحة تفتحها في ثوانٍ، دون تحميل '
+                           'ودون حساب — وهي المعادل في المتصفح لحركة الألعاب المريحة التي احتفلت '
+                           'بها الجوائز للتو.'),
+                          ('h2', 'الرياضات الإلكترونية وصنّاع المحتوى: النصف الآخر من الحفل'),
+                          ('p',
+                           'كرّم الحفل أيضاً اللعب التنافسي. فقد فازت League of Legends بجائزة '
+                           'أفضل لعبة رياضات إلكترونية متفوقة على Counter-Strike 2 وDota 2 وMobile '
+                           'Legends: Bang Bang وValorant. واختير فريق Team Vitality في '
+                           'Counter-Strike 2 أفضل فريق رياضات إلكترونية، ونال ياتورو من Team '
+                           'Spirit جائزة أفضل رياضي إلكتروني في قائمة ضمت تشوفي ودونك وإيردي '
+                           'وزايوو. أما جائزة صانع المحتوى لهذا العام فذهبت إلى iShowSpeed، '
+                           'تأكيداً على أن صنّاع البث أصبحوا يشكّلون ما سيلعبه الملايين لاحقاً.'),
+                          ('p',
+                           'وإذا جعلتك مشاهدة النهائيات ترغب في المنافسة بنفسك، فلست بحاجة إلى '
+                           'حاسوب ألعاب قوي للبدء. فحلبات المتصفح السريعة تمنحك الأدرينالين نفسه '
+                           'بصورة مصغرة: استولِ على الأراضي ضد منافسين في '
+                           '{game:territory-io-arena|Territory.io Arena}، واصمد أمام موجات الوحوش '
+                           'في {game:monster-survivors|Monster Survivors}، أو اختبر عقلك '
+                           'الاستراتيجي في {game:chess-kingdom-masters|Chess Kingdom Masters}. '
+                           'تعمل هذه الألعاب المجانية على الإنترنت على الهاتف واللوحة والحاسوب، '
+                           'وتدوم المباراة دقائق بدل ساعات.'),
+                          ('h2', 'ماذا تقول هذه الليلة عن الألعاب في 2027؟'),
+                          ('p',
+                           'تبرز ثلاثة دروس. أولاً، الإصدارات الضخمة أكبر من أي وقت مضى: لعبة عالم '
+                           'مفتوح واحدة تستطيع أن تهيمن على قوائم المبيعات والبث والجوائز في الوقت '
+                           'نفسه، وكل ناشر سيدرس كيف فعلتها Rockstar. ثانياً، انقسم الجمهور إلى '
+                           'طرفين صحيين — مغامرات سينمائية ضخمة في جانب، وألعاب مريحة وهاتف ومتصفح '
+                           'في الجانب الآخر — وكلا الجانبين ينمو. ثالثاً، طول العمر يفوز: الألعاب '
+                           'المستمرة ودعم المجتمع وإبداعات المستخدمين نالت فئاتها الخاصة، لأن '
+                           'الألعاب الحديثة خدمات ومجتمعات، لا مجرد علب على رف.'),
+                          ('p',
+                           'وبالنسبة للاعبين، الخلاصة العملية بسيطة: لم تكن لديك يوماً خيارات جيدة '
+                           'بهذا العدد، وبأسعار وأجهزة بهذا التنوع. ملحمة لعبة العام ومحاكاة حياة '
+                           'مريحة ونهائي رياضات إلكترونية وجلسة متصفح من خمس دقائق يمكن أن تكون '
+                           'كلها جزءاً من الأسبوع نفسه. تابع تغطية الاتجاهات في {articles|قسم '
+                           'المقالات}، وعندما تريد اللعب الآن فوراً، فإن {cat:arcade|ألعاب '
+                           'الأركيد} و{cat:racing|ألعاب السباقات} في GoPlayNova مجانية وفورية '
+                           'وبانتظارك — بما فيها سباقات الانجراف ضد الوقت في '
+                           '{game:nova-drift-trials|Nova Drift Trials}.'),
+                          ('h2', 'أسئلة شائعة عن جوائز الألعاب 2026'),
+                          ('p',
+                           'من فاز بلعبة العام في The Game Awards 2026؟ لعبة Grand Theft Auto VI '
+                           'من Rockstar Games، في الحفل الذي أُقيم في 10 ديسمبر 2026 في لوس '
+                           'أنجلوس. وكم جائزة فازت بها GTA VI؟ ثماني جوائز في الليلة من تسعة '
+                           'ترشيحات، بينها جائزة اختيار اللاعبين بتصويت الجمهور؛ ومع جائزتي اللعبة '
+                           'الأكثر ترقباً السابقتين، تحمل الآن عشر جوائز في المجموع، وهو رقم قياسي '
+                           'في الحفل.'),
+                          ('p',
+                           'أي لعبة تفوقت على GTA VI في فئة ما؟ فازت نسخة The Legend of Zelda: '
+                           'Ocarina of Time المُعاد صنعها بجائزة أفضل اتجاه فني، وهي الجائزة '
+                           'الوحيدة التي رُشحت لها GTA VI ولم تفز بها. ومن بقية الفائزين الكبار؟ '
+                           'فازت Pokémon Pokopia بأفضل لعبة عائلية وأفضل محاكاة واستراتيجية، وBig '
+                           'Walk بأفضل لعبة جماعية وألعاب ذات تأثير، وPhantom Blade Zero بأفضل '
+                           'لعبة أكشن، واختيرت The Witcher 4 اللعبة الأكثر ترقباً.'),
+                          ('p',
+                           'أين يمكنني لعب ألعاب مجانية مثل هذه الآن؟ لا يمكنك لعب GTA VI في '
+                           'المتصفح، لكن يمكنك لعب مئات ألعاب أونلاين مجانية فوراً على GoPlayNova '
+                           '— سباقات وألغاز وأركيد وورق واستراتيجية والمزيد — على أي هاتف أو '
+                           'حاسوب، دون تحميل ودون تسجيل. ابدأ من الصفحة الرئيسية، اختر تصنيفاً، '
+                           'وستلعب في ثوانٍ.')]},
+          'fr': {'title': 'The Game Awards 2026 : GTA VI sacré jeu de l’année lors d’une nuit '
+                          'record',
+                 'excerpt': 'Grand Theft Auto VI a remporté le jeu de l’année et huit trophées aux '
+                            'Game Awards 2026, le 10 décembre à Los Angeles. Liste complète des '
+                            'gagnants, records battus et ce que cette nuit signifie pour les fans '
+                            'de jeux en ligne gratuits.',
+                 'seo_title': 'Gagnants des Game Awards 2026 : GTA VI jeu de l’année | Jeux en '
+                              'ligne gratuits',
+                 'seo_desc': 'GTA VI a gagné le jeu de l’année aux Game Awards 2026 avec huit '
+                             'trophées record. Tous les gagnants — Zelda, Pokémon Pokopia, Big '
+                             'Walk, esport — et les meilleurs jeux en ligne gratuits à jouer '
+                             'maintenant.',
+                 'body': [('p',
+                           'La plus grande nuit du jeu vidéo a livré un résultat dont on parlera '
+                           'pendant des années. Aux Game Awards 2026, organisés le jeudi 10 '
+                           'décembre au Peacock Theatre de Los Angeles, Grand Theft Auto VI a été '
+                           'couronné jeu de l’année et est reparti avec huit trophées sur ses neuf '
+                           'nominations. Pour les fans de jeux en ligne gratuits, de jeux tendance '
+                           'et de grosses productions, la cérémonie a montré exactement où va '
+                           'l’industrie : des mondes ouverts géants d’un côté, des succès '
+                           'indépendants cosy et le jeu instantané dans le navigateur de l’autre, '
+                           'et des millions de joueurs qui passent joyeusement de l’un à l’autre.'),
+                          ('h2', 'Un triomphe record pour GTA VI'),
+                          ('p',
+                           'Rockstar Games est arrivé en grand favori et reparti dans l’histoire. '
+                           'GTA VI a remporté le jeu de l’année, la meilleure réalisation, le '
+                           'meilleur scénario, la meilleure musique, le meilleur design sonore et '
+                           'le meilleur jeu d’action-aventure, tandis que Manni L. Perez a gagné '
+                           'la meilleure interprétation pour le rôle de Lucia Caminos. Le jeu a '
+                           'aussi décroché le Players’ Voice, voté par le public : le jury et les '
+                           'joueurs étaient donc parfaitement d’accord. Sa seule défaite concerne '
+                           'la meilleure direction artistique, revenue au remake de The Legend of '
+                           'Zelda: Ocarina of Time par Nintendo.'),
+                          ('p',
+                           'En ajoutant les deux trophées du jeu le plus attendu gagnés en 2024 et '
+                           '2025, GTA VI totalise dix Game Awards — plus que n’importe quel autre '
+                           'titre dans l’histoire de la cérémonie, devant les neuf de Clair '
+                           'Obscur: Expedition 33 en 2025. C’est aussi, fait remarquable, le tout '
+                           'premier jeu de l’année de Rockstar dans cette cérémonie ; Red Dead '
+                           'Redemption 2 avait perdu face à God of War en 2018. Le calendrier rend '
+                           'l’exploit encore plus frappant : les nominations ont été annoncées le '
+                           '17 novembre et le jeu n’est sorti que le 19 novembre, laissant à peine '
+                           'trois semaines aux votants avant la soirée.'),
+                          ('h2', 'La course au jeu de l’année et les autres grands gagnants'),
+                          ('p',
+                           'Les six nommés au jeu de l’année étaient 007 First Light, Control '
+                           'Resonant, Grand Theft Auto VI, Phantom Blade Zero, Resident Evil '
+                           'Requiem et The Legend of Zelda: Ocarina of Time. Un plateau fort et '
+                           'varié — aventure d’espionnage, thriller surnaturel, action wuxia, '
+                           'survival horror et remake bien-aimé — et pourtant plusieurs poids '
+                           'lourds, dont Control Resonant, Resident Evil Requiem et 007 First '
+                           'Light, sont repartis sans la moindre victoire malgré de multiples '
+                           'nominations. Phantom Blade Zero a au moins remporté le meilleur jeu '
+                           'd’action, l’une des catégories les plus disputées de la soirée.'),
+                          ('p',
+                           'Ailleurs, les trophées se sont joliment répartis. The Blood of '
+                           'Dawnwalker a gagné le meilleur RPG, Marvel Tōkon: Fighting Souls le '
+                           'meilleur jeu de combat, Star Wars: Galactic Racer le meilleur jeu de '
+                           'sport/course, et Where Winds Meet le meilleur jeu mobile — rappel '
+                           'qu’Android et le mobile siègent désormais sur la même scène que '
+                           'PlayStation, Xbox et le PC. The Witcher 3: Wild Hunt a remporté le '
+                           'meilleur jeu en continu et Crimson Desert le meilleur soutien '
+                           'communautaire, récompensant les studios qui améliorent leurs jeux des '
+                           'années après la sortie. The Witcher 4 a été élu jeu le plus attendu, '
+                           'lançant déjà l’histoire de 2027.'),
+                          ('h2', 'Les jeux indépendants, cosy et familiaux ont eu leur moment'),
+                          ('p',
+                           'Tout n’appartenait pas aux géants. Pokémon Pokopia, la simulation de '
+                           'vie cosy de Nintendo, a remporté le meilleur jeu familial et le '
+                           'meilleur jeu de simulation/stratégie — preuve que les jeux doux et '
+                           'relaxants sont devenus une tendance majeure, pas une catégorie '
+                           'secondaire. Big Walk, l’aventure coopérative du studio indépendant '
+                           'House House, a gagné le meilleur jeu multijoueur et Games for Impact. '
+                           'Mina the Hollower de Yacht Club Games a été nommé meilleur jeu '
+                           'indépendant, et le jeu de puzzle coopératif Orbitals meilleur premier '
+                           'jeu indépendant. Pour ceux qui aiment les sessions courtes et malines, '
+                           'ce côté du palmarès compte autant que l’événement principal.'),
+                          ('p',
+                           'C’est exactement ce goût qui anime le monde des jeux en ligne '
+                           'gratuits. Les puzzles de tri cosy, les objets cachés, les plateaux '
+                           'match-3 et les jeux de cartes relaxants dominent les classements du '
+                           'navigateur pour la même raison que Pokopia a dominé les prix : les '
+                           'gens veulent des jeux qui s’intègrent à la vraie vie, démarrent '
+                           'instantanément et respectent leur temps. Sur GoPlayNova, on ressent '
+                           'cette tendance dans nos {cat:puzzle|jeux de puzzle} et dans des titres '
+                           'relaxants que l’on ouvre en quelques secondes, sans téléchargement ni '
+                           'compte — l’équivalent navigateur du mouvement cosy que la cérémonie '
+                           'vient de célébrer.'),
+                          ('h2', 'Esport et créateurs : l’autre moitié du spectacle'),
+                          ('p',
+                           'Les Game Awards ont aussi honoré le jeu compétitif. League of Legends '
+                           'a remporté le meilleur jeu esport devant Counter-Strike 2, Dota 2, '
+                           'Mobile Legends: Bang Bang et Valorant. L’équipe Counter-Strike 2 de '
+                           'Team Vitality a été nommée meilleure équipe esport, et Yatoro de Team '
+                           'Spirit a décroché le meilleur athlète esport face à Chovy, Donk, Erde '
+                           'et ZywOo. Le créateur de contenu de l’année est iShowSpeed, soulignant '
+                           'à quel point les streamers façonnent désormais ce que des millions de '
+                           'personnes joueront ensuite.'),
+                          ('p',
+                           'Si regarder des finales vous donne envie de concourir vous-même, pas '
+                           'besoin d’un PC gamer pour commencer. Les arènes rapides du navigateur '
+                           'offrent la même adrénaline en miniature : conquête de territoire '
+                           'contre des rivaux dans {game:territory-io-arena|Territory.io Arena}, '
+                           'survie face à des vagues de monstres dans '
+                           '{game:monster-survivors|Monster Survivors}, ou test de votre cerveau '
+                           'stratégique dans {game:chess-kingdom-masters|Chess Kingdom Masters}. '
+                           'Ces jeux en ligne gratuits tournent sur téléphone, tablette et '
+                           'ordinateur, et une partie dure des minutes, pas des heures.'),
+                          ('h2', 'Ce que cette nuit dit du jeu vidéo en 2027'),
+                          ('p',
+                           'Trois leçons se dégagent. D’abord, le blockbuster est plus grand que '
+                           'jamais : une seule sortie en monde ouvert peut dominer ventes, streams '
+                           'et prix en même temps, et chaque éditeur étudiera la méthode Rockstar. '
+                           'Ensuite, le public s’est partagé en extrêmes sains — d’énormes '
+                           'aventures cinématographiques d’un côté, des jeux cosy, mobiles et '
+                           'navigateur de l’autre — et les deux côtés grandissent. Enfin, la '
+                           'longévité gagne : jeux en continu, soutien communautaire et créations '
+                           'd’utilisateurs avaient leurs propres catégories, car les jeux modernes '
+                           'sont des services et des communautés, pas de simples boîtes sur une '
+                           'étagère.'),
+                          ('p',
+                           'Pour les joueurs, la conclusion pratique est simple : vous n’avez '
+                           'jamais eu autant de bons choix, à autant de prix, sur autant '
+                           'd’appareils. Une épopée jeu de l’année, une simulation de vie cosy, '
+                           'une finale esport et une session navigateur de cinq minutes peuvent '
+                           'faire partie de la même semaine. Continuez à suivre les tendances dans '
+                           'notre {articles|section articles}, et quand vous voulez simplement '
+                           'jouer tout de suite, les {cat:arcade|jeux d’arcade} et '
+                           '{cat:racing|jeux de course} de GoPlayNova sont gratuits, instantanés '
+                           'et vous attendent — y compris les contre-la-montre en drift de '
+                           '{game:nova-drift-trials|Nova Drift Trials}.'),
+                          ('h2', 'Questions fréquentes sur les Game Awards 2026'),
+                          ('p',
+                           'Qui a gagné le jeu de l’année aux Game Awards 2026 ? Grand Theft Auto '
+                           'VI de Rockstar Games, lors de la cérémonie du 10 décembre 2026 à Los '
+                           'Angeles. Combien de prix GTA VI a-t-il remportés ? Huit dans la soirée '
+                           'sur neuf nominations, dont le Players’ Voice voté par le public ; avec '
+                           'ses deux précédents prix du jeu le plus attendu, il détient désormais '
+                           'dix Game Awards au total, un record pour la cérémonie.'),
+                          ('p',
+                           'Quel jeu a battu GTA VI dans une catégorie ? Le remake de The Legend '
+                           'of Zelda: Ocarina of Time a remporté la meilleure direction '
+                           'artistique, le seul prix pour lequel GTA VI était nommé sans le '
+                           'gagner. Quels sont les autres grands gagnants ? Pokémon Pokopia a '
+                           'gagné le meilleur jeu familial et la meilleure simulation/stratégie, '
+                           'Big Walk le meilleur multijoueur et Games for Impact, Phantom Blade '
+                           'Zero la meilleure action, et The Witcher 4 a été élu jeu le plus '
+                           'attendu.'),
+                          ('p',
+                           'Où puis-je jouer gratuitement à des jeux comme ceux-ci dès maintenant '
+                           '? Vous ne pouvez pas jouer à GTA VI dans un navigateur, mais vous '
+                           'pouvez jouer instantanément à des centaines de jeux en ligne gratuits '
+                           'sur GoPlayNova — course, puzzle, arcade, cartes, stratégie et plus — '
+                           'sur n’importe quel téléphone ou ordinateur, sans téléchargement ni '
+                           'inscription. Partez de la page d’accueil, choisissez une catégorie, et '
+                           'vous jouez en quelques secondes.')]},
+          'es': {'title': 'The Game Awards 2026: GTA VI gana el Juego del Año en una noche récord',
+                 'excerpt': 'Grand Theft Auto VI se llevó el Juego del Año y ocho trofeos en The '
+                            'Game Awards 2026, el 10 de diciembre en Los Ángeles. Lista completa '
+                            'de ganadores, récords rotos y lo que la noche significa para los fans '
+                            'de los juegos gratis online.',
+                 'seo_title': 'Ganadores de The Game Awards 2026: GTA VI Juego del Año | Juegos '
+                              'gratis online',
+                 'seo_desc': 'GTA VI ganó el Juego del Año en The Game Awards 2026 con ocho '
+                             'trofeos récord. Todos los ganadores — Zelda, Pokémon Pokopia, Big '
+                             'Walk, esports — y los mejores juegos gratis online para jugar ahora.',
+                 'body': [('p',
+                           'La noche más grande de los videojuegos dejó un resultado que se citará '
+                           'durante años. En The Game Awards 2026, celebrados el jueves 10 de '
+                           'diciembre en el Peacock Theatre de Los Ángeles, Grand Theft Auto VI '
+                           'fue coronado Juego del Año y se marchó con ocho trofeos de sus nueve '
+                           'nominaciones. Para los fans de los juegos gratis online, los juegos de '
+                           'tendencia y los grandes lanzamientos, fue una ceremonia que mostró '
+                           'exactamente hacia dónde va la industria: mundos abiertos gigantes en '
+                           'un extremo, éxitos independientes acogedores y juego instantáneo en el '
+                           'navegador en el otro, y millones de jugadores moviéndose felices entre '
+                           'todos ellos.'),
+                          ('h2', 'Un triunfo récord para GTA VI'),
+                          ('p',
+                           'Rockstar Games llegó como claro favorito y se marchó haciendo '
+                           'historia. GTA VI ganó Juego del Año, Mejor Dirección, Mejor Narrativa, '
+                           'Mejor Música, Mejor Diseño de Audio y Mejor Acción/Aventura, mientras '
+                           'que Manni L. Perez ganó Mejor Interpretación por su papel de Lucia '
+                           'Caminos. También se llevó el premio Players’ Voice, votado por el '
+                           'público, lo que significa que el jurado y los jugadores coincidieron '
+                           'por completo. La única categoría que perdió fue Mejor Dirección '
+                           'Artística, que fue para el remake de Nintendo de The Legend of Zelda: '
+                           'Ocarina of Time.'),
+                          ('p',
+                           'Si sumamos los dos trofeos al Juego Más Esperado que GTA VI ganó en '
+                           '2024 y 2025, el total llega a diez Game Awards, más que cualquier otro '
+                           'título en la historia del evento, superando los nueve de Clair Obscur: '
+                           'Expedition 33 en 2025. Además, es el primer Juego del Año de Rockstar '
+                           'en la ceremonia; Red Dead Redemption 2 perdió ante God of War en 2018. '
+                           'El calendario hizo el triunfo aún más llamativo: las nominaciones se '
+                           'anunciaron el 17 de noviembre y el juego se lanzó el 19 de noviembre, '
+                           'así que los votantes apenas tuvieron tres semanas con él antes de la '
+                           'gala.'),
+                          ('h2', 'La carrera por el Juego del Año y los demás grandes ganadores'),
+                          ('p',
+                           'Los seis nominados a Juego del Año fueron 007 First Light, Control '
+                           'Resonant, Grand Theft Auto VI, Phantom Blade Zero, Resident Evil '
+                           'Requiem y The Legend of Zelda: Ocarina of Time. Era un grupo fuerte y '
+                           'variado — aventura de espías, thriller sobrenatural, acción wuxia, '
+                           'terror de supervivencia y un remake querido — y aun así varios pesos '
+                           'pesados, como Control Resonant, Resident Evil Requiem y 007 First '
+                           'Light, se fueron sin ninguna victoria pese a sus múltiples '
+                           'nominaciones. Phantom Blade Zero al menos se llevó Mejor Juego de '
+                           'Acción, una de las categorías más competitivas de la noche.'),
+                          ('p',
+                           'En el resto de categorías los trofeos se repartieron muy bien. The '
+                           'Blood of Dawnwalker ganó Mejor RPG, Marvel Tōkon: Fighting Souls Mejor '
+                           'Juego de Lucha, Star Wars: Galactic Racer Mejor Deporte/Carreras y '
+                           'Where Winds Meet Mejor Juego Móvil, un recordatorio de que Android y '
+                           'el móvil ya están en el mismo escenario que PlayStation, Xbox y PC. '
+                           'The Witcher 3: Wild Hunt ganó Mejor Juego en Curso y Crimson Desert '
+                           'Mejor Apoyo a la Comunidad, premiando a los estudios que siguen '
+                           'mejorando sus juegos años después del lanzamiento. The Witcher 4 fue '
+                           'elegido Juego Más Esperado, poniendo ya en marcha la historia de '
+                           '2027.'),
+                          ('h2',
+                           'Los juegos independientes, acogedores y familiares tuvieron su '
+                           'momento'),
+                          ('p',
+                           'No todo fue para los gigantes. Pokémon Pokopia, el simulador de vida '
+                           'acogedor de Nintendo, ganó Mejor Juego Familiar y Mejor '
+                           'Simulación/Estrategia, prueba de que los juegos suaves y relajantes '
+                           'son ahora una tendencia principal, no una categoría secundaria. Big '
+                           'Walk, la aventura cooperativa del estudio independiente House House, '
+                           'ganó Mejor Multijugador y Games for Impact. Mina the Hollower, de '
+                           'Yacht Club Games, fue nombrado Mejor Juego Independiente, y el título '
+                           'de puzles cooperativo Orbitals ganó Mejor Debut Indie. Para quienes '
+                           'aman las sesiones cortas e ingeniosas, esta parte de la lista importa '
+                           'tanto como el evento principal.'),
+                          ('p',
+                           'Ese mismo gusto es el que mueve el mundo de los juegos gratis online. '
+                           'Los puzles de ordenar acogedores, los objetos ocultos, los tableros '
+                           'match-3 y los juegos de cartas relajantes encabezan las listas del '
+                           'navegador por la misma razón por la que Pokopia encabezó los premios: '
+                           'la gente quiere juegos que encajen en la vida real, empiecen al '
+                           'instante y respeten su tiempo. En GoPlayNova puedes sentir esa '
+                           'tendencia en nuestros {cat:puzzle|juegos de puzles} y en títulos '
+                           'relajantes que se abren en segundos, sin descarga ni cuenta: el '
+                           'equivalente en el navegador del movimiento acogedor que los premios '
+                           'acaban de celebrar.'),
+                          ('h2', 'Esports y creadores: la otra mitad del espectáculo'),
+                          ('p',
+                           'The Game Awards también honró el juego competitivo. League of Legends '
+                           'ganó Mejor Juego de Esports por delante de Counter-Strike 2, Dota 2, '
+                           'Mobile Legends: Bang Bang y Valorant. El equipo de Counter-Strike 2 de '
+                           'Team Vitality fue nombrado Mejor Equipo de Esports, y Yatoro, de Team '
+                           'Spirit, se llevó Mejor Atleta de Esports en una lista con Chovy, Donk, '
+                           'Erde y ZywOo. El Creador de Contenido del Año fue iShowSpeed, '
+                           'subrayando cómo los streamers moldean ahora lo que millones de '
+                           'personas jugarán después.'),
+                          ('p',
+                           'Si ver finales te da ganas de competir, no necesitas un PC gaming para '
+                           'empezar. Las arenas rápidas del navegador ofrecen la misma adrenalina '
+                           'en miniatura: conquista territorio contra rivales en '
+                           '{game:territory-io-arena|Territory.io Arena}, sobrevive a oleadas de '
+                           'monstruos en {game:monster-survivors|Monster Survivors} o pon a prueba '
+                           'tu cerebro estratégico en {game:chess-kingdom-masters|Chess Kingdom '
+                           'Masters}. Estos juegos gratis online funcionan en móvil, tableta y '
+                           'ordenador, y una partida dura minutos en lugar de horas.'),
+                          ('h2', 'Lo que esta noche dice sobre los videojuegos en 2027'),
+                          ('p',
+                           'Destacan tres lecciones. Primero, el blockbuster es más grande que '
+                           'nunca: un solo lanzamiento de mundo abierto puede dominar ventas, '
+                           'directos y premios al mismo tiempo, y cada editora estudiará cómo lo '
+                           'hizo Rockstar. Segundo, el público se ha dividido en extremos '
+                           'saludables — enormes aventuras cinematográficas por un lado, juegos '
+                           'acogedores, móviles y de navegador por el otro — y ambos lados crecen. '
+                           'Tercero, la longevidad gana: los juegos en curso, el apoyo a la '
+                           'comunidad y las creaciones de usuarios tuvieron sus propias '
+                           'categorías, porque los juegos modernos son servicios y comunidades, no '
+                           'solo cajas en una estantería.'),
+                          ('p',
+                           'Para los jugadores, la conclusión práctica es simple: nunca has tenido '
+                           'tantas buenas opciones, a tantos precios y en tantos dispositivos. Una '
+                           'epopeya Juego del Año, un simulador de vida acogedor, una final de '
+                           'esports y una sesión de navegador de cinco minutos pueden formar parte '
+                           'de la misma semana. Sigue la cobertura de tendencias en nuestra '
+                           '{articles|sección de artículos} y, cuando solo quieras jugar ahora '
+                           'mismo, los {cat:arcade|juegos arcade} y {cat:racing|juegos de '
+                           'carreras} de GoPlayNova son gratis, instantáneos y te esperan, '
+                           'incluidos los contrarreloj de derrapes de {game:nova-drift-trials|Nova '
+                           'Drift Trials}.'),
+                          ('h2', 'Preguntas frecuentes sobre The Game Awards 2026'),
+                          ('p',
+                           '¿Quién ganó el Juego del Año en The Game Awards 2026? Grand Theft Auto '
+                           'VI, de Rockstar Games, en la ceremonia celebrada el 10 de diciembre de '
+                           '2026 en Los Ángeles. ¿Cuántos premios ganó GTA VI? Ocho en la noche de '
+                           'nueve nominaciones, incluido el Players’ Voice votado por el público; '
+                           'con sus dos premios anteriores al Juego Más Esperado, suma ahora diez '
+                           'Game Awards en total, un récord del evento.'),
+                          ('p',
+                           '¿Qué juego venció a GTA VI en una categoría? El remake de The Legend '
+                           'of Zelda: Ocarina of Time ganó Mejor Dirección Artística, el único '
+                           'premio al que GTA VI estaba nominado y no ganó. ¿Quiénes fueron los '
+                           'demás grandes ganadores? Pokémon Pokopia ganó Mejor Juego Familiar y '
+                           'Mejor Simulación/Estrategia, Big Walk Mejor Multijugador y Games for '
+                           'Impact, Phantom Blade Zero Mejor Acción, y The Witcher 4 fue elegido '
+                           'Juego Más Esperado.'),
+                          ('p',
+                           '¿Dónde puedo jugar gratis a juegos como estos ahora mismo? No puedes '
+                           'jugar a GTA VI en el navegador, pero sí a cientos de juegos gratis '
+                           'online al instante en GoPlayNova — carreras, puzles, arcade, cartas, '
+                           'estrategia y más — en cualquier móvil u ordenador, sin descarga ni '
+                           'registro. Empieza en la página principal, elige una categoría y '
+                           'estarás jugando en segundos.')]},
+          'pt': {'title': 'The Game Awards 2026: GTA VI vence o Jogo do Ano numa noite de recordes',
+                 'excerpt': 'Grand Theft Auto VI levou o Jogo do Ano e oito troféus nos The Game '
+                            'Awards 2026, a 10 de dezembro em Los Angeles. Lista completa de '
+                            'vencedores, recordes batidos e o que a noite significa para os fãs de '
+                            'jogos grátis online.',
+                 'seo_title': 'Vencedores dos The Game Awards 2026: GTA VI Jogo do Ano | Jogos '
+                              'grátis online',
+                 'seo_desc': 'GTA VI venceu o Jogo do Ano nos The Game Awards 2026 com oito '
+                             'troféus recorde. Todos os vencedores — Zelda, Pokémon Pokopia, Big '
+                             'Walk, esports — e os melhores jogos grátis online para jogar já.',
+                 'body': [('p',
+                           'A maior noite dos videojogos entregou um resultado que será citado '
+                           'durante anos. Nos The Game Awards 2026, realizados na quinta-feira, 10 '
+                           'de dezembro, no Peacock Theatre de Los Angeles, Grand Theft Auto VI '
+                           'foi coroado Jogo do Ano e saiu com oito troféus das suas nove '
+                           'nomeações. Para os fãs de jogos grátis online, jogos em tendência e '
+                           'grandes lançamentos, foi uma cerimónia que mostrou exatamente para '
+                           'onde vai a indústria: mundos abertos gigantes num extremo, sucessos '
+                           'independentes acolhedores e jogo instantâneo no navegador no outro, e '
+                           'milhões de jogadores a moverem-se felizes entre todos eles.'),
+                          ('h2', 'Um triunfo recorde para GTA VI'),
+                          ('p',
+                           'A Rockstar Games chegou como clara favorita e saiu a fazer história. '
+                           'GTA VI venceu Jogo do Ano, Melhor Direção, Melhor Narrativa, Melhor '
+                           'Música, Melhor Design de Áudio e Melhor Ação/Aventura, enquanto Manni '
+                           'L. Perez ganhou Melhor Interpretação pelo papel de Lucia Caminos. '
+                           'Também levou o Players’ Voice, votado pelo público, o que significa '
+                           'que o júri e os jogadores concordaram por completo. A única categoria '
+                           'que perdeu foi Melhor Direção Artística, que foi para o remake da '
+                           'Nintendo de The Legend of Zelda: Ocarina of Time.'),
+                          ('p',
+                           'Somando os dois troféus de Jogo Mais Aguardado que GTA VI venceu em '
+                           '2024 e 2025, o total chega a dez Game Awards — mais do que qualquer '
+                           'outro título na história do evento, ultrapassando os nove de Clair '
+                           'Obscur: Expedition 33 em 2025. É também o primeiro Jogo do Ano da '
+                           'Rockstar na cerimónia; Red Dead Redemption 2 perdeu para God of War em '
+                           '2018. O calendário tornou o triunfo ainda mais impressionante: as '
+                           'nomeações foram anunciadas a 17 de novembro e o jogo só foi lançado a '
+                           '19 de novembro, deixando aos votantes apenas cerca de três semanas com '
+                           'ele antes da gala.'),
+                          ('h2', 'A corrida ao Jogo do Ano e os outros grandes vencedores'),
+                          ('p',
+                           'Os seis nomeados para Jogo do Ano foram 007 First Light, Control '
+                           'Resonant, Grand Theft Auto VI, Phantom Blade Zero, Resident Evil '
+                           'Requiem e The Legend of Zelda: Ocarina of Time. Era um grupo forte e '
+                           'variado — aventura de espionagem, thriller sobrenatural, ação wuxia, '
+                           'terror de sobrevivência e um remake amado — e mesmo assim vários pesos '
+                           'pesados, como Control Resonant, Resident Evil Requiem e 007 First '
+                           'Light, saíram sem qualquer vitória apesar de múltiplas nomeações. '
+                           'Phantom Blade Zero pelo menos levou Melhor Jogo de Ação, uma das '
+                           'categorias mais competitivas da noite.'),
+                          ('p',
+                           'Nas restantes categorias, os troféus distribuíram-se muito bem. The '
+                           'Blood of Dawnwalker venceu Melhor RPG, Marvel Tōkon: Fighting Souls '
+                           'Melhor Jogo de Luta, Star Wars: Galactic Racer Melhor '
+                           'Desporto/Corridas e Where Winds Meet Melhor Jogo Móvel — um lembrete '
+                           'de que Android e o telemóvel já estão no mesmo palco que PlayStation, '
+                           'Xbox e PC. The Witcher 3: Wild Hunt venceu Melhor Jogo em Curso e '
+                           'Crimson Desert Melhor Apoio à Comunidade, premiando os estúdios que '
+                           'continuam a melhorar os seus jogos anos após o lançamento. The Witcher '
+                           '4 foi eleito Jogo Mais Aguardado, dando já início à história de 2027.'),
+                          ('h2',
+                           'Os jogos independentes, acolhedores e familiares tiveram o seu '
+                           'momento'),
+                          ('p',
+                           'Nem tudo pertenceu aos gigantes. Pokémon Pokopia, o simulador de vida '
+                           'acolhedor da Nintendo, venceu Melhor Jogo Familiar e Melhor '
+                           'Simulação/Estratégia — prova de que os jogos suaves e relaxantes são '
+                           'agora uma tendência principal, não uma categoria secundária. Big Walk, '
+                           'a aventura cooperativa do estúdio independente House House, venceu '
+                           'Melhor Multijogador e Games for Impact. Mina the Hollower, da Yacht '
+                           'Club Games, foi nomeado Melhor Jogo Independente, e o título de '
+                           'puzzles cooperativo Orbitals venceu Melhor Estreia Indie. Para quem '
+                           'adora sessões curtas e inteligentes, este lado da lista importa tanto '
+                           'como o evento principal.'),
+                          ('p',
+                           'É esse mesmo gosto que move o mundo dos jogos grátis online. Os '
+                           'puzzles de organizar acolhedores, os objetos escondidos, os tabuleiros '
+                           'match-3 e os jogos de cartas relaxantes lideram as tabelas do '
+                           'navegador pela mesma razão que Pokopia liderou os prémios: as pessoas '
+                           'querem jogos que caibam na vida real, comecem instantaneamente e '
+                           'respeitem o seu tempo. No GoPlayNova pode sentir essa tendência nos '
+                           'nossos {cat:puzzle|jogos de puzzles} e em títulos relaxantes que se '
+                           'abrem em segundos, sem download nem conta — o equivalente no navegador '
+                           'do movimento acolhedor que os prémios acabaram de celebrar.'),
+                          ('h2', 'Esports e criadores: a outra metade do espetáculo'),
+                          ('p',
+                           'Os The Game Awards também homenagearam o jogo competitivo. League of '
+                           'Legends venceu Melhor Jogo de Esports à frente de Counter-Strike 2, '
+                           'Dota 2, Mobile Legends: Bang Bang e Valorant. A equipa de '
+                           'Counter-Strike 2 da Team Vitality foi nomeada Melhor Equipa de '
+                           'Esports, e Yatoro, da Team Spirit, levou Melhor Atleta de Esports numa '
+                           'lista com Chovy, Donk, Erde e ZywOo. O Criador de Conteúdo do Ano foi '
+                           'iShowSpeed, sublinhando como os streamers moldam agora o que milhões '
+                           'de pessoas vão jogar a seguir.'),
+                          ('p',
+                           'Se ver finais lhe dá vontade de competir, não precisa de um PC gaming '
+                           'para começar. As arenas rápidas do navegador oferecem a mesma '
+                           'adrenalina em miniatura: conquiste território contra rivais em '
+                           '{game:territory-io-arena|Territory.io Arena}, sobreviva a vagas de '
+                           'monstros em {game:monster-survivors|Monster Survivors} ou teste o seu '
+                           'cérebro estratégico em {game:chess-kingdom-masters|Chess Kingdom '
+                           'Masters}. Estes jogos grátis online funcionam em telemóvel, tablet e '
+                           'computador, e uma partida dura minutos em vez de horas.'),
+                          ('h2', 'O que esta noite diz sobre os videojogos em 2027'),
+                          ('p',
+                           'Destacam-se três lições. Primeiro, o blockbuster é maior do que nunca: '
+                           'um único lançamento de mundo aberto pode dominar vendas, transmissões '
+                           'e prémios ao mesmo tempo, e cada editora vai estudar como a Rockstar o '
+                           'fez. Segundo, o público dividiu-se em extremos saudáveis — enormes '
+                           'aventuras cinematográficas de um lado, jogos acolhedores, móveis e de '
+                           'navegador do outro — e ambos os lados estão a crescer. Terceiro, a '
+                           'longevidade vence: jogos em curso, apoio à comunidade e criações de '
+                           'utilizadores tiveram as suas próprias categorias, porque os jogos '
+                           'modernos são serviços e comunidades, não apenas caixas numa '
+                           'prateleira.'),
+                          ('p',
+                           'Para os jogadores, a conclusão prática é simples: nunca teve tantas '
+                           'boas opções, a tantos preços e em tantos dispositivos. Uma epopeia '
+                           'Jogo do Ano, um simulador de vida acolhedor, uma final de esports e '
+                           'uma sessão de navegador de cinco minutos podem fazer parte da mesma '
+                           'semana. Continue a acompanhar a cobertura de tendências na nossa '
+                           '{articles|secção de artigos} e, quando só quiser jogar agora mesmo, os '
+                           '{cat:arcade|jogos arcade} e {cat:racing|jogos de corridas} do '
+                           'GoPlayNova são grátis, instantâneos e estão à sua espera — incluindo '
+                           'os contrarrelógios de drift de {game:nova-drift-trials|Nova Drift '
+                           'Trials}.'),
+                          ('h2', 'Perguntas frequentes sobre os The Game Awards 2026'),
+                          ('p',
+                           'Quem venceu o Jogo do Ano nos The Game Awards 2026? Grand Theft Auto '
+                           'VI, da Rockstar Games, na cerimónia realizada a 10 de dezembro de 2026 '
+                           'em Los Angeles. Quantos prémios venceu GTA VI? Oito na noite, de nove '
+                           'nomeações, incluindo o Players’ Voice votado pelo público; com os dois '
+                           'prémios anteriores de Jogo Mais Aguardado, soma agora dez Game Awards '
+                           'no total, um recorde do evento.'),
+                          ('p',
+                           'Que jogo venceu GTA VI numa categoria? O remake de The Legend of '
+                           'Zelda: Ocarina of Time venceu Melhor Direção Artística, o único prémio '
+                           'para o qual GTA VI estava nomeado e não ganhou. Quem foram os outros '
+                           'grandes vencedores? Pokémon Pokopia venceu Melhor Jogo Familiar e '
+                           'Melhor Simulação/Estratégia, Big Walk Melhor Multijogador e Games for '
+                           'Impact, Phantom Blade Zero Melhor Ação, e The Witcher 4 foi eleito '
+                           'Jogo Mais Aguardado.'),
+                          ('p',
+                           'Onde posso jogar grátis a jogos como estes agora mesmo? Não pode jogar '
+                           'GTA VI no navegador, mas pode jogar centenas de jogos grátis online '
+                           'instantaneamente no GoPlayNova — corridas, puzzles, arcade, cartas, '
+                           'estratégia e mais — em qualquer telemóvel ou computador, sem download '
+                           'nem registo. Comece na página inicial, escolha uma categoria e estará '
+                           'a jogar em segundos.')]}}},
+{'slug': 'roblox-web-play-browser-games-2026',
  'date': '2026-12-11',
  'hero': 'roblox-web-play-browser-games.webp',
  'related': ['snake-arena', 'territory-io-arena', 'monster-survivors', 'capybara-tycoon'],
