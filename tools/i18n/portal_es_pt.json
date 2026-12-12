@@ -1873,6 +1873,26 @@
      "Desafio diário"
     ]
    }
+  },
+  "nova-home-run-derby": {
+   "desc": {
+    "es": "Batea en el momento justo y manda jonrones: 60 rondas, 6 estadios, rivales y desafíos diarios.",
+    "pt": "Rebata no momento certo e mande home runs: 60 rodadas, 6 estádios, rivais e desafios diários."
+   },
+   "tags": {
+    "es": [
+     "Deporte",
+     "Béisbol",
+     "Jonrón",
+     "60 rondas"
+    ],
+    "pt": [
+     "Esporte",
+     "Beisebol",
+     "Home Run",
+     "60 rodadas"
+    ]
+   }
   }
  },
  "lang_names": {
