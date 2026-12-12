@@ -1311,6 +1311,30 @@
      "Jogos Grátis"
     ]
    }
+  },
+  "reversi-royal-masters": {
+   "desc": {
+    "es": "Voltea fichas y captura esquinas contra la IA: 60 partidas, 120 puzles, 6 salones reales.",
+    "pt": "Vire peças e capture cantos contra a IA: 60 partidas, 120 desafios, 6 salões reais."
+   },
+   "tags": {
+    "es": [
+     "Reversi",
+     "Juego de Tablero",
+     "Estrategia",
+     "Voltear Fichas",
+     "Puzles",
+     "Rival IA"
+    ],
+    "pt": [
+     "Reversi",
+     "Jogo de Tabuleiro",
+     "Estratégia",
+     "Virar Peças",
+     "Desafios",
+     "Rival IA"
+    ]
+   }
   }
  },
  "lang_names": {
