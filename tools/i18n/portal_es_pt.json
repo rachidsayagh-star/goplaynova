@@ -2017,6 +2017,26 @@
      "Trilho diário"
     ]
    }
+  },
+  "lantern-hunt-midnight-seek": {
+   "desc": {
+    "es": "Recorre escenas oscuras con tu farol y encuentra objetos ocultos: 120 niveles, 6 mundos nocturnos, caza diaria.",
+    "pt": "Percorre cenas escuras com a lanterna e encontra objetos escondidos: 120 níveis, 6 mundos noturnos, caça diária."
+   },
+   "tags": {
+    "es": [
+     "Objetos Ocultos",
+     "Lantern Hunt",
+     "120 niveles",
+     "Caza diaria"
+    ],
+    "pt": [
+     "Objetos Escondidos",
+     "Lantern Hunt",
+     "120 níveis",
+     "Caça diária"
+    ]
+   }
   }
  },
  "lang_names": {
