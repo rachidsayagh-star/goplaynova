@@ -1953,6 +1953,30 @@
      "Desafio diário"
     ]
    }
+  },
+  "balloon-grand-prix": {
+   "name": {
+    "es": "Balloon Grand Prix: Sky Racers",
+    "pt": "Balloon Grand Prix: Sky Racers"
+   },
+   "desc": {
+    "es": "Compite contra 5 globos rivales por anillos dorados: 60 carreras, 6 mundos, carrera diaria.",
+    "pt": "Compete contra 5 balões rivais por anéis dourados: 60 corridas, 6 mundos, corrida diária."
+   },
+   "tags": {
+    "es": [
+     "Juego de carreras",
+     "Carrera de globos",
+     "60 carreras",
+     "Carrera diaria"
+    ],
+    "pt": [
+     "Jogo de corridas",
+     "Corrida de balões",
+     "60 corridas",
+     "Corrida diária"
+    ]
+   }
   }
  },
  "lang_names": {
