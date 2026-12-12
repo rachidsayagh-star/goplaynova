@@ -745,6 +745,28 @@
     "es": "Golf de arrastrar y apuntar en 60 hoyos y 6 campos: viento, efecto, arena, agua, pendientes y copas.",
     "pt": "Golfe de arrastar e mirar em 60 buracos e 6 campos: vento, efeito, areia, água, inclinações e taças."
    }
+  },
+  "nova-drift-trials": {
+   "tags": {
+    "es": [
+     "Carreras Drift",
+     "Contrarreloj",
+     "60 Circuitos",
+     "Vuelta Fantasma",
+     "Circuito Diario"
+    ],
+    "pt": [
+     "Corrida Drift",
+     "Contrarrelógio",
+     "60 Pistas",
+     "Volta Fantasma",
+     "Pista Diária"
+    ]
+   },
+   "desc": {
+    "es": "Contrarreloj de derapes cenital: 60 circuitos, 6 mundos, fantasmas, medallas y copas.",
+    "pt": "Contrarrelógio de derape visto de cima: 60 pistas, 6 mundos, fantasmas, medalhas e taças."
+   }
   }
  },
  "lang_names": {
