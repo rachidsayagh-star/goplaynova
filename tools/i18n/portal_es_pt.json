@@ -659,6 +659,28 @@
     "es": "Busca en 8 salas de museo, empareja siluetas y encuentra diferencias en 48 niveles.",
     "pt": "Procura em 8 salas de museu, combina silhuetas e encontra diferenças em 48 níveis."
    }
+  },
+  "crystal-kingdoms": {
+   "tags": {
+    "es": [
+     "Estrategia",
+     "Por Turnos",
+     "Vs IA",
+     "40 Misiones",
+     "Conquista de Reinos"
+    ],
+    "pt": [
+     "Estratégia",
+     "Por Turnos",
+     "Vs IA",
+     "40 Missões",
+     "Conquista de Reinos"
+    ]
+   },
+   "desc": {
+    "es": "Estrategia por turnos vs IA: conquista minas de cristal, construye fortalezas y supera 40 misiones en 4 reinos.",
+    "pt": "Estratégia por turnos vs IA: conquiste minas de cristal, construa fortalezas e vença 40 missões em 4 reinos."
+   }
   }
  },
  "lang_names": {

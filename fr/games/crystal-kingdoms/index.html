@@ -1,0 +1,778 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+<title>Crystal Kingdoms — Jeu de Stratégie Gratuit en Ligne vs IA | GoPlayNova</title>
+<meta name="description" content="Jouez à Crystal Kingdoms gratuitement en ligne : stratégie au tour par tour vs IA, 40 missions de campagne, mines de cristal, donjons, chevaliers, archers, mages et catapultes. Sans téléchargement !">
+<meta name="keywords" content="jeux gratuits, jeu gratuit en ligne, jeu de stratégie, stratégie au tour par tour, jeux de guerre, jeu de royaume, jouer gratuitement, stratégie navigateur, jeu de conquête">
+<meta name="robots" content="index, follow">
+<link rel="alternate" hreflang="en" href="https://goplaynova.com/games/crystal-kingdoms/">
+<link rel="alternate" hreflang="ar" href="https://goplaynova.com/ar/games/crystal-kingdoms/">
+<link rel="alternate" hreflang="fr" href="https://goplaynova.com/fr/games/crystal-kingdoms/">
+<link rel="alternate" hreflang="es" href="https://goplaynova.com/es/games/crystal-kingdoms/">
+<link rel="alternate" hreflang="pt" href="https://goplaynova.com/pt/games/crystal-kingdoms/">
+<link rel="alternate" hreflang="x-default" href="https://goplaynova.com/games/crystal-kingdoms/">
+<link rel="canonical" href="https://goplaynova.com/fr/games/crystal-kingdoms/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="GoPlayNova">
+<meta property="og:title" content="Crystal Kingdoms — Jeu de Stratégie Gratuit en Ligne vs IA | GoPlayNova">
+<meta property="og:description" content="Jouez à Crystal Kingdoms gratuitement en ligne : stratégie au tour par tour vs IA, 40 missions de campagne, mines de cristal, donjons, chevaliers, archers, mages et catapultes. Sans téléchargement !">
+<meta property="og:url" content="https://goplaynova.com/fr/games/crystal-kingdoms/">
+<meta property="og:image" content="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/crystal-kingdoms/thumbnail.webp">
+<meta property="og:locale" content="fr_FR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Crystal Kingdoms — Jeu de Stratégie Gratuit en Ligne vs IA | GoPlayNova">
+<meta name="twitter:description" content="Jouez à Crystal Kingdoms gratuitement en ligne : stratégie au tour par tour vs IA, 40 missions de campagne, mines de cristal, donjons, chevaliers, archers, mages et catapultes. Sans téléchargement !">
+<meta name="twitter:image" content="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/crystal-kingdoms/thumbnail.webp">
+<meta name="theme-color" content="#160f2e">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="manifest" href="../../../manifest.json">
+<link rel="icon" href="../../../favicon.ico" sizes="48x48">
+<link rel="icon" href="../../../assets/images/ui/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="icon" href="../../../assets/images/ui/favicon-16.png" sizes="16x16" type="image/png">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "VideoGame", "name": "Crystal Kingdoms", "url": "https://goplaynova.com/fr/games/crystal-kingdoms/", "inLanguage": "fr", "description": "Jouez à Crystal Kingdoms gratuitement en ligne : stratégie au tour par tour vs IA, 40 missions de campagne, mines de cristal, donjons, chevaliers, archers, mages et catapultes. Sans téléchargement !", "genre": ["Strategy", "Turn-Based", "Kingdom"], "gamePlatform": ["Web browser", "Mobile", "Desktop"], "applicationCategory": "Game", "operatingSystem": "Any (HTML5)", "image": "https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/crystal-kingdoms/thumbnail.webp", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "GoPlayNova"}}</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-JJ5V0YMNY5"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-JJ5V0YMNY5');</script>
+<script>(function(){try{if(localStorage.getItem('gpn-theme')==='light'){document.documentElement.setAttribute('data-theme','light');var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute('content','#f3f5ff');}}catch(e){}})();</script>
+<link rel="stylesheet" href="../../../assets/css/style.css?v=13">
+<style>
+*{box-sizing:border-box}body{margin:0}
+.game-wrap{max-width:1060px;margin:0 auto;padding:10px 16px 16px;display:flex;flex-direction:column;min-height:100dvh}
+#stage{position:relative;display:flex;flex-direction:column;border-radius:14px;overflow:hidden;background:#160f2e;border:1px solid #3b2a6b;width:min(97vw,470px,calc((100dvh - 40px)*0.5625));min-width:min(97vw,270px);aspect-ratio:9/16;max-height:calc(100dvh - 20px);margin:0 auto}
+#stage:fullscreen{width:100vw;height:100dvh;max-width:none;aspect-ratio:auto;border:0;border-radius:0;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+.hud{flex:0 0 auto;display:flex;flex-direction:column;justify-content:center;gap:2px;background:rgba(22,15,46,.98);padding:6px 8px;z-index:6;box-sizing:border-box}
+.hud-row{display:flex;gap:6px;flex-wrap:wrap;align-items:center}
+.hud .cap{background:#241a4d;border:1px solid #4a3685;border-radius:999px;padding:3px 10px;font-size:12.5px;font-weight:700;white-space:nowrap;color:#fff;display:inline-flex;align-items:center;gap:4px;min-height:26px;box-sizing:border-box}
+.hud .cap img{width:16px;height:16px}
+.hud .icon-btn{display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;flex:0 0 34px;border-radius:50%;background:#241a4d;border:1px solid #4a3685;color:#fff;font-size:16px;font-weight:800;cursor:pointer;text-decoration:none;padding:0}
+.hud .icon-btn:active{transform:scale(.93)}
+.hud .mode-btn{width:auto;flex:0 0 auto;border-radius:999px;padding:0 10px;font-size:12px}
+#hudNote{flex:0 0 16px;text-align:center;font-size:11.5px;font-weight:700;color:#ffd94d;line-height:16px;overflow:hidden;white-space:nowrap;text-overflow:ellipsis;padding:0 6px}
+.board{position:relative;flex:1 1 auto;min-height:0;display:flex;flex-direction:column;background:#160f2e}
+#menu{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;gap:7px;padding:12px;background-size:cover;background-position:center;z-index:3}
+#menu::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(22,15,46,.25),rgba(22,15,46,.88) 62%)}
+#menu>*{position:relative;z-index:1}
+#menu .mascot{width:70px;filter:drop-shadow(0 8px 16px rgba(0,0,0,.55))}
+#menu h1{margin:0;color:#ffd94d;font-size:clamp(26px,7.5vw,38px);text-align:center;text-shadow:0 3px 0 #5b3410,0 6px 18px rgba(0,0,0,.7);line-height:1.1}
+#menuSub{margin:0;color:#fff;font-weight:700;text-align:center;font-size:14px;text-shadow:0 2px 8px #000}
+.big-btn{display:flex;align-items:center;justify-content:center;gap:8px;width:min(92%,340px);min-height:48px;border:0;border-radius:999px;background:linear-gradient(180deg,#ffb020,#f97316);color:#fff;font-size:17px;font-weight:900;cursor:pointer;box-shadow:0 5px 0 #9a3412,0 10px 22px rgba(0,0,0,.45);padding:8px 14px;box-sizing:border-box}
+.big-btn:active{transform:translateY(3px);box-shadow:0 2px 0 #9a3412}
+.big-btn.ghost{background:#241a4d;box-shadow:0 4px 0 #120a2e;border:1px solid #4a3685;font-size:15px;min-height:42px}
+.big-btn img{width:24px;height:24px}
+.menu-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px;width:min(94%,360px)}
+.menu-grid .big-btn{width:100%;font-size:13.5px;min-height:40px;padding:6px 8px}
+#gameView{position:absolute;inset:0;display:none;flex-direction:column;z-index:2;background:#160f2e}
+#gridWrap{flex:1 1 auto;min-height:0;display:flex;align-items:center;justify-content:center;padding:4px;box-sizing:border-box;background-size:cover;background-position:center;direction:ltr}
+#grid{display:grid;grid-template-columns:repeat(7,1fr);grid-template-rows:repeat(9,1fr);gap:2px;width:min(84%,340px);aspect-ratio:7/9}
+.cell{position:relative;border-radius:7px;background-size:cover;background-position:center;overflow:hidden;cursor:pointer;box-shadow:inset 0 0 0 1px rgba(0,0,0,.25)}
+.cell .tint{position:absolute;inset:0;pointer-events:none}
+.cell.own0 .tint{background:rgba(37,99,235,.40);box-shadow:inset 0 0 0 2px rgba(96,165,250,.75)}
+.cell.own1 .tint{background:rgba(220,38,38,.40);box-shadow:inset 0 0 0 2px rgba(248,113,113,.75)}
+.cell.hl{box-shadow:inset 0 0 0 3px #ffd94d,0 0 10px rgba(255,217,77,.8)}
+.cell.atk{box-shadow:inset 0 0 0 3px #ff5d7a,0 0 10px rgba(255,93,122,.85)}
+.cell.sel{box-shadow:inset 0 0 0 3px #fff,0 0 12px #fff}
+.cell img.spr{position:absolute;left:50%;bottom:8%;transform:translateX(-50%);height:88%;max-width:96%;object-fit:contain;pointer-events:none;filter:drop-shadow(0 3px 3px rgba(0,0,0,.55));user-select:none;-webkit-user-drag:none}
+.cell img.spr.small{height:72%}
+.cell .hp{position:absolute;left:8%;right:8%;bottom:2px;height:5px;border-radius:3px;background:rgba(0,0,0,.55);pointer-events:none;z-index:3}
+.cell .hp i{display:block;height:100%;border-radius:3px;background:#4ade80}
+.cell .hp.enemy i{background:#f87171}
+.cell .hp.keep i{background:#ffd94d}
+.cell .klvl{position:absolute;top:1px;inset-inline-start:3px;color:#ffd94d;font-size:11px;font-weight:900;text-shadow:0 1px 3px #000;z-index:3;pointer-events:none}
+.cell .acted{position:absolute;inset:0;background:rgba(10,6,28,.45);pointer-events:none;z-index:2}
+.cell .flag{position:absolute;top:0;inset-inline-end:0;width:34%;z-index:3;pointer-events:none}
+#actionBar{flex:0 0 auto;background:rgba(22,15,46,.98);padding:6px 8px 8px;display:flex;flex-direction:column;gap:6px}
+#selInfo{color:#fff;font-size:11.5px;font-weight:700;text-align:center;min-height:17px;line-height:1.3}
+.act-row{display:flex;gap:6px}
+.act-btn{flex:1;min-width:0;overflow-wrap:break-word;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px;min-height:52px;border-radius:13px;border:1px solid #4a3685;background:#241a4d;color:#fff;font-weight:800;font-size:11px;cursor:pointer;padding:4px 2px;box-sizing:border-box;line-height:1.15}
+.act-btn img{width:26px;height:26px;object-fit:contain}
+.act-btn small{color:#ffd94d;font-size:10px}
+.act-btn:disabled{opacity:.42}
+.act-btn.end{background:linear-gradient(180deg,#ffb020,#f97316);border:0;font-size:14px;box-shadow:0 4px 0 #9a3412}
+.act-btn.armed{border-color:#ffd94d;background:#4a3203}
+#panel{position:absolute;inset:0;display:none;align-items:center;justify-content:center;background:rgba(10,6,28,.78);z-index:8;padding:14px;box-sizing:border-box}
+#panelBody{background:linear-gradient(180deg,#2b1e5c,#1a113d);border:2px solid #6d4fc2;border-radius:20px;padding:16px;width:min(94%,400px);max-height:92%;overflow-y:auto;display:flex;flex-direction:column;align-items:center;gap:9px;color:#fff;box-sizing:border-box}
+#panelBody h3{margin:2px 0;color:#ffd94d;font-size:21px;text-align:center}
+#panelBody h4{margin:8px 0 0;color:#cdb8ff;align-self:flex-start}
+#panelBody .big-btn{width:100%}
+.mascot-sm{width:104px}
+.how-p{margin:0;font-size:14px;line-height:1.55;text-align:center}
+.win-stars{font-size:44px;color:#ffd94d;letter-spacing:6px;line-height:1}
+.win-stars .dim{color:#574a85}
+.lvl-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:7px;width:100%}
+.lvl{position:relative;border:2px solid #4a3685;border-radius:12px;overflow:hidden;padding:0;cursor:pointer;background:#241a4d;aspect-ratio:3/4;color:#fff}
+.lvl img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.75}
+.lvl span{position:relative;display:block;font-weight:900;font-size:16px;text-shadow:0 2px 6px #000;margin-top:4px}
+.lvl small{position:relative;color:#ffd94d;font-size:12px;text-shadow:0 2px 6px #000}
+.lvl.locked{opacity:.4}
+.cal-grid{display:grid;grid-template-columns:repeat(7,1fr);gap:6px;width:100%}
+.cal{min-height:40px;border-radius:10px;border:1px solid #4a3685;background:#241a4d;color:#fff;font-weight:800;cursor:pointer}
+.cal.done{background:#7c4a03;color:#ffd94d}
+.cal.today{border-color:#ffd94d;border-width:2px}
+.cal:disabled{opacity:.35}
+.col-row{display:grid;grid-template-columns:repeat(4,1fr);gap:7px;width:100%}
+.col-item{display:flex;flex-direction:column;align-items:center;gap:2px;background:#241a4d;border:2px solid #4a3685;border-radius:12px;padding:7px 3px;color:#fff;cursor:pointer;box-sizing:border-box}
+.col-item img{width:42px;height:42px;object-fit:contain}
+.col-item img.scene-thumb{width:100%;height:52px;object-fit:cover;border-radius:8px}
+.col-item span{font-size:11px;font-weight:800;text-align:center}
+.col-item small{font-size:10px;color:#cdb8ff;text-align:center}
+.col-item.sel{border-color:#ffd94d}
+.col-item:disabled{opacity:.45}
+.ach{display:flex;align-items:center;gap:10px;width:100%;background:#241a4d;border:1px solid #4a3685;border-radius:12px;padding:8px 10px;box-sizing:border-box;opacity:.55}
+.ach.un{opacity:1;border-color:#ffd94d}
+.ach img{width:36px;height:36px}
+.ach div{flex:1;display:flex;flex-direction:column}
+.ach small{color:#cdb8ff}
+.ach span{color:#ffd94d;font-size:20px}
+#splash{position:absolute;inset:0;z-index:20;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;background:radial-gradient(circle at 50% 35%,#3b2a6b,#160f2e 75%);transition:opacity .5s;cursor:pointer}
+#splash.hide{opacity:0;pointer-events:none}
+#splash img{width:150px;animation:splashZoom 1.6s ease}
+#splash .s-title{color:#ffd94d;font-size:32px;font-weight:900;text-align:center;text-shadow:0 3px 0 #5b3410}
+#splash .s-brand{color:#cdb8ff;font-weight:800;letter-spacing:2px}
+@keyframes splashZoom{from{transform:scale(.8);opacity:0}to{transform:scale(1);opacity:1}}
+#onboard{position:absolute;inset:0;z-index:15;display:none;align-items:center;justify-content:center;background:rgba(10,6,28,.82);padding:16px;box-sizing:border-box}
+#onboard .card{background:linear-gradient(180deg,#2b1e5c,#1a113d);border:2px solid #6d4fc2;border-radius:20px;padding:18px;display:flex;flex-direction:column;align-items:center;gap:10px;color:#fff;width:min(94%,390px);box-sizing:border-box}
+#onboard p{margin:0;font-size:14.5px;line-height:1.55;text-align:center}
+.confetti{position:absolute;top:-40px;z-index:9;pointer-events:none;animation:fall 2.8s ease-in forwards}
+@keyframes fall{to{transform:translateY(110dvh) rotate(540deg);opacity:.2}}
+#gameView .hud-row{flex-wrap:nowrap}#gameView .cap{font-size:11.5px;padding:3px 7px;overflow:hidden;text-overflow:ellipsis;max-width:44%}#gameView .icon-btn{width:30px;height:30px;flex-basis:30px}
+</style>
+</head>
+<body>
+<main class="game-wrap">
+<div id="stage">
+  <div class="hud">
+    <div class="hud-row">
+      <a class="icon-btn" href="../../../fr/" aria-label="Retour à GoPlayNova">‹</a>
+      <span class="cap" id="capCoins"></span>
+      <span class="cap" id="capStars"></span>
+      <span class="cap" id="capStreak"></span>
+      <span style="flex:1"></span>
+      <button class="icon-btn" id="btnSound" onclick="CK.toggleSound()" aria-label="Son">🔊</button>
+      <button class="icon-btn" onclick="CK.fullscreen()" aria-label="Fullscreen">⛶</button>
+    </div>
+    <div id="hudNote"></div>
+  </div>
+  <div class="board">
+    <div id="menu" style="background-image:url(https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/crystal-kingdoms/bg-menu.webp)">
+      <img class="mascot" src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/crystal-kingdoms/mascot.png" alt="">
+      <h1>Crystal Kingdoms</h1>
+      <p id="menuSub"></p>
+      <button class="big-btn" id="btnContinue" onclick="CK.continueCampaign()"></button>
+      <div class="menu-grid">
+        <button class="big-btn ghost" onclick="CK.campaignGrid()"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/crystal-kingdoms/icon-swords.png" alt="">Campagne</button>
+        <button class="big-btn ghost" onclick="CK.skirmishPanel()"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/crystal-kingdoms/icon-banner.png" alt="">Escarmouche vs IA</button>
+        <button class="big-btn ghost" id="btnDaily" onclick="CK.daily()"></button>
+        <button class="big-btn ghost" onclick="CK.calendar()"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/crystal-kingdoms/icon-calendar.png" alt="">Calendrier</button>
+        <button class="big-btn ghost" id="btnGift" onclick="CK.claimGift()"></button>
+        <button class="big-btn ghost" id="btnChest" onclick="CK.claimChest()"></button>
+        <button class="big-btn ghost" onclick="CK.collection()"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/crystal-kingdoms/banner-blue.png" alt="">Bannières &amp; Cartes</button>
+        <button class="big-btn ghost" onclick="CK.achievements()"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/crystal-kingdoms/icon-trophy.png" alt="">Succès</button>
+        <button class="big-btn ghost" onclick="CK.howto()"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/crystal-kingdoms/icon-crystal.png" alt="">Comment jouer</button>
+        <button class="big-btn ghost" id="btnMenuBack" onclick="CK.toMenu()" style="display:none"></button>
+      </div>
+    </div>
+    <div id="gameView">
+      <div class="hud" style="padding:4px 8px">
+        <div class="hud-row">
+          <span class="cap" id="capMission"></span>
+          <span class="cap" id="capGold"></span>
+          <span class="cap" id="capCrys"></span>
+          <span style="flex:1"></span>
+          <span class="cap" id="capTurn"></span>
+          <button class="icon-btn" onclick="CK.pauseGame()" aria-label="Pause">❚❚</button>
+        </div>
+      </div>
+      <div id="gridWrap"><div id="grid"></div></div>
+      <div id="actionBar">
+        <div id="selInfo"></div>
+        <div class="act-row" id="actRow"></div>
+        <div class="act-row" id="powerRow"></div>
+      </div>
+    </div>
+    <div id="panel"><div id="panelBody"></div></div>
+    <div id="onboard"><div class="card">
+      <img class="mascot-sm" src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/crystal-kingdoms/mascot.png" alt="">
+      <p>Touchez une unité puis une case lumineuse pour bouger. Terminez sur une mine de cristal pour la prendre — elle paie des cristaux chaque tour !</p><p>Attaquez unités et donjons ennemis. Prenez des donjons pour l&#x27;or, bâtissez-en sur vos terres et montez-les au niveau 3.</p><p>Gagnez en prenant la capitale ennemie avant la limite de tours. Dépensez vos cristaux en Météore, Soin et Inspiration !</p>
+      <button class="big-btn" onclick="CK.startOnboard()">Jouer</button>
+    </div></div>
+    <div id="splash">
+      <img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/crystal-kingdoms/mascot.png" alt="">
+      <div class="s-title">Crystal Kingdoms</div>
+      <div class="s-brand">GoPlayNova</div>
+    </div>
+  </div>
+</div>
+<section class="game-info">
+<h1>Crystal Kingdoms</h1>
+<p>Crystal Kingdoms est un jeu de stratégie gratuit en ligne au tour par tour où chaque mouvement compte. Commandez chevaliers, archers, mages et catapultes de siège sur un champ de bataille peint, prenez les mines de cristal lumineuses pour un revenu régulier, capturez donjons neutres et ennemis pour l&#x27;or, et étendez votre territoire case par case jusqu&#x27;à prendre la capitale ennemie. C&#x27;est l&#x27;un des jeux de stratégie gratuits les plus complets à jouer instantanément dans le navigateur — sans téléchargement, sans inscription, sur mobile ou ordinateur.</p><p>La campagne couvre 40 missions dans quatre royaumes : le Val Émeraude, les Dunes d&#x27;Or, Givrefall enneigé et la Faille Arcanique violette. Chaque royaume change le terrain, les obstacles et la force du commandant rival : les premières batailles enseignent l&#x27;économie, les dernières exigent une vraie planification — quand recruter, quand monter un donjon au niveau 3, quand bâtir une forteresse avancée, et quand garder ses cristaux pour un Météore, une Vague de Soin ou une Inspiration décisive.</p><p>Votre économie est le cœur de la guerre. Les donjons paient de l&#x27;or chaque tour, les mines des cristaux, et le territoire conquis augmente discrètement vos revenus : l&#x27;expansion audacieuse crée des armées toujours plus grandes. Les chevaliers tiennent la ligne, archers et mages frappent à deux cases (la magie du mage éclabousse les voisins), et la catapulte écrase les donjons de loin mais doit être protégée. Les forêts ralentissent le mouvement mais abritent les défenseurs : le placement compte autant que le nombre.</p><p>Au-delà de la campagne, affrontez quatre commandants IA de l&#x27;Écuyer au Chef de Guerre en escarmouche, livrez une nouvelle Bataille du Jour chaque jour avec calendrier d&#x27;archive, gardez votre série de connexion pour des cadeaux, ouvrez des coffres d&#x27;étoiles, gagnez 8 succès et débloquez bannières royales et thèmes de carte avec vos étoiles. Si vous aimez les jeux gratuits en ligne avec une vraie profondeur — conquête de royaume, gestion de ressources et batailles tactiques — Crystal Kingdoms est votre prochaine salle de guerre.</p>
+<!--gpn-below-->
+<div class="details-card"><h2>Détails du Jeu &amp; FAQ</h2><h3>Comment gagner une bataille dans Crystal Kingdoms ?</h3><p>Prenez le donjon capitale ennemi avant la limite de tours, ou terminez avec le meilleur score. Le score compte donjons, mines, territoire et santé des unités survivantes.</p><h3>Crystal Kingdoms est-il vraiment gratuit ?</h3><p>Oui. C&#x27;est un jeu de stratégie gratuit en ligne dans votre navigateur, sur mobile, tablette et ordinateur. Aucun téléchargement ni compte ; la progression est sauvegardée sur votre appareil.</p><h3>À quoi servent mines de cristal et donjons ?</h3><p>Les mines paient des cristaux chaque tour pour mages, engins de siège, améliorations et pouvoirs. Les donjons paient de l&#x27;or, recrutent des unités et soignent les troupes proches ; les améliorer augmente revenu et défense.</p><h3>Combien de missions et de modes ?</h3><p>40 missions de campagne sur 4 royaumes, des escarmouches contre 4 niveaux d&#x27;IA, et une nouvelle Bataille du Jour quotidienne avec calendrier.</p></div>
+<h2 class="tags-h">Tags</h2><div class="chips"><a class="chip" href="../../../fr/categories/strategy/">Stratégie</a><span class="chip static">Stratégie</span><span class="chip static">Tour par Tour</span><span class="chip static">Contre l&#x27;IA</span><span class="chip static">40 Missions</span><span class="chip static">Conquête de Royaume</span></div>
+<div class="tabs" role="tablist"><button class="tab-btn active" type="button" role="tab" data-tab="related" aria-selected="true">Jeux Similaires</button></div><div class="tab-panel" data-panel="related"><div class="grid"><article class="card" data-game="tower-defense-kingdom"><a class="thumb" href="../tower-defense-kingdom/"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/tower-defense-kingdom/thumbnail.webp" alt="Tower Defense Kingdom — Construisez 5 types de tours, arrêtez les hordes et les boss, et défendez votre château sur 30 niveaux." width="1280" height="720" loading="lazy"></a><div class="card-body"><h3><a href="../tower-defense-kingdom/">Tower Defense Kingdom</a></h3><span class="stars" aria-hidden="true">★★★★★</span><p>Construisez 5 types de tours, arrêtez les hordes et les boss, et défendez votre château sur 30 niveaux.</p><span class="card-meta"><span class="cat-tag">Stratégie</span><span class="plays" data-plays="game-tower-defense-kingdom" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z" fill="currentColor"/></svg><b class="plays-n"></b><span>parties</span></span></span></div></article><article class="card" data-game="territory-io-arena"><a class="thumb" href="../territory-io-arena/"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/territory-io-arena/thumbnail.webp" alt="Territory.io Arena — Tracez des lignes, fermez des boucles et coupez les lignes rivales pour dominer l&#x27;arène." width="1280" height="720" loading="lazy"></a><div class="card-body"><h3><a href="../territory-io-arena/">Territory.io Arena</a></h3><span class="stars" aria-hidden="true">★★★★★</span><p>Tracez des lignes, fermez des boucles et coupez les lignes rivales pour dominer l&#x27;arène.</p><span class="card-meta"><span class="cat-tag">Arcade</span><span class="plays" data-plays="game-territory-io-arena" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z" fill="currentColor"/></svg><b class="plays-n"></b><span>parties</span></span></span></div></article><article class="card" data-game="snake-arena"><a class="thumb" href="../snake-arena/"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/snake-arena/thumbnail.webp" alt="Snake Arena — Mangez les orbes, devenez énorme et piégez les serpents rivaux." width="1280" height="720" loading="lazy"></a><div class="card-body"><h3><a href="../snake-arena/">Snake Arena</a></h3><span class="stars" aria-hidden="true">★★★★★</span><p>Mangez les orbes, devenez énorme et piégez les serpents rivaux.</p><span class="card-meta"><span class="cat-tag">Arcade</span><span class="plays" data-plays="game-snake-arena" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z" fill="currentColor"/></svg><b class="plays-n"></b><span>parties</span></span></span></div></article><article class="card" data-game="jewel-quest"><a class="thumb" href="../jewel-quest/"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/jewel-quest/thumbnail.webp" alt="Jewel Quest — Échangez les gemmes et créez des bombes de couleur sur 100 niveaux." width="1280" height="720" loading="lazy"></a><div class="card-body"><h3><a href="../jewel-quest/">Jewel Quest</a></h3><span class="stars" aria-hidden="true">★★★★★</span><p>Échangez les gemmes et créez des bombes de couleur sur 100 niveaux.</p><span class="card-meta"><span class="cat-tag">Match-3</span><span class="plays" data-plays="game-jewel-quest" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z" fill="currentColor"/></svg><b class="plays-n"></b><span>parties</span></span></span></div></article></div></div><!--/gpn-below-->
+</section>
+</main>
+<script>window.CK_LANG="fr";window.CK_T={"title": "Crystal Kingdoms", "sub": "Stratégie au tour par tour : prenez les mines de cristal, bâtissez des donjons et conquérez 4 royaumes !", "campaign": "Campagne", "continue": "Continuer · Mission {n}", "skirmish": "Escarmouche vs IA", "daily": "Bataille du Jour", "calendar": "Calendrier", "collection": "Bannières & Cartes", "achievements": "Succès", "howto": "Comment jouer", "sound": "Son", "menu": "Retour à GoPlayNova", "mission": "Mission {n}", "turn": "Tour {n}", "endTurn": "Fin du Tour", "yourTurn": "À vous — touchez une unité", "enemyTurn": "L'ennemi bouge…", "recruit": "Recruter", "build": "Bâtir un Donjon", "upgrade": "Améliorer", "powers": "Pouvoirs", "victory": "Victoire !", "defeat": "Défaite", "next": "Mission Suivante", "retry": "Réessayer", "menuBtn": "Menu", "claim": "Réclamer", "gift": "Cadeau du Jour", "streak": "Série de {n} jours", "chest": "Coffre d'Étoiles", "locked": "Verrouillé", "selected": "Choisi", "unlockStars": "Débloqué à {n} étoiles", "start": "Jouer", "units": ["Chevalier", "Archer", "Mage", "Catapulte de Siège"], "unitDesc": ["Combattant robuste au corps à corps", "Tire à 2 cases", "Magie de cristal, dégâts de zone", "Écrase les donjons de loin"], "powerNames": ["Météore", "Vague de Soin", "Inspiration"], "powerDesc": ["3 dégâts sur une case et ses voisines", "Soigne vos unités de 2", "Vos unités agissent encore"], "realms": ["Val Émeraude", "Dunes d'Or", "Givrefall", "Faille Arcanique"], "tiers": ["Écuyer", "Chevalier", "Seigneur", "Chef de Guerre"], "keep": "Donjon", "capital": "Capitale", "mine": "Mine de Cristal", "level": "Niv. {n}", "income": "+{g} or · +{c} cristaux / tour", "territory": "Territoire {n}%", "cost": "{g} or · {c} cristaux", "buildHint": "Touchez une case lumineuse de votre territoire (85 or · 3 cristaux)", "meteorHint": "Touchez une case à frapper au météore", "tapKeep": "Touchez votre donjon pour recruter ou améliorer", "onb1": "Touchez une unité puis une case lumineuse pour bouger. Terminez sur une mine de cristal pour la prendre — elle paie des cristaux chaque tour !", "onb2": "Attaquez unités et donjons ennemis. Prenez des donjons pour l'or, bâtissez-en sur vos terres et montez-les au niveau 3.", "onb3": "Gagnez en prenant la capitale ennemie avant la limite de tours. Dépensez vos cristaux en Météore, Soin et Inspiration !", "ach": [["Première Conquête", "Gagnez votre première bataille"], ["Baron des Mines", "Prenez 10 mines de cristal"], ["Bâtisseur", "Prenez 5 donjons"], ["Voyageur", "Atteignez les Dunes d'Or"], ["Seigneur du Givre", "Atteignez Givrefall"], ["Maître Arcanique", "Terminez la campagne"], ["Héros du Jour", "Gagnez 5 batailles du jour"], ["Collectionneur", "Gagnez 60 étoiles de campagne"]], "banners": ["Bannière Cristal", "Bannière Arbre", "Bannière Lion", "Bannière Dragon"], "themes": ["Carte Émeraude", "Carte Dunes", "Carte Givre", "Carte Arcanique"], "bannerH": "Bannières Royales", "themeH": "Thèmes de Carte", "winSub": "Le royaume brille sous votre bannière !", "loseSub": "Votre bannière tombe… regroupez-vous et réessayez, commandant.", "scoreWin": "Victoire aux points à la limite de tours !", "dailyDone": "Bataille du jour gagnée ! Revenez demain.", "giftSub": "Un cadeau de la Cour de Cristal pour votre fidélité.", "chestSub": "Vos étoiles ont ouvert un coffre royal !"};window.CK_MEDIA="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/crystal-kingdoms/";window.CK_AUDIO="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/audio/crystal-kingdoms/";</script>
+<script>/* Crystal Kingdoms core logic — pure, testable in Node and browser. */
+(function(root){
+"use strict";
+var W=7,H=9;
+var UNITS={
+ knight:{hp:7,atk:3,move:3,range:1,gold:30,crys:0},
+ archer:{hp:5,atk:2,move:3,range:2,gold:35,crys:0},
+ mage:{hp:4,atk:3,move:2,range:2,gold:25,crys:2},
+ siege:{hp:8,atk:2,move:2,range:2,gold:60,crys:2,keepBonus:4}
+};
+var POWERS={meteor:{crys:3,cd:4},heal:{crys:2,cd:4},inspire:{crys:2,cd:5}};
+function rng(seed){var a=seed>>>0;return function(){a|=0;a=a+0x6D2B79F5|0;var t=Math.imul(a^a>>>15,1|a);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296;};}
+function idx(x,y){return y*W+x;} function inB(x,y){return x>=0&&y>=0&&x<W&&y<H;}
+function dist(a,b){return Math.abs(a.x-b.x)+Math.abs(a.y-b.y);}
+function missionParams(m){var realm=Math.floor((m-1)/10),t=(m-1)%10;
+ return {mission:m,realm:realm,turnLimit:36,mines:4+(m%3),neutral:1+Math.floor(m/14),
+  obstacles:5+realm+(t>6?1:0),aiSkill:0.42+m*0.013,aiIncome:0.70+m*0.012,
+  aiGold:55+m*3,aiUnits:2+Math.floor(m/9),playerGold:100};}
+function skirmishParams(tier,seed){var m=[4,14,26,40][tier];
+ var p=missionParams(m);p.mission=0;p.realm=seed%4;p.aiSkill=[0.38,0.6,0.84,1.1][tier];
+ p.aiIncome=[0.68,0.88,1.08,1.42][tier];p.aiGold=[50,80,120,200][tier];p.aiUnits=[2,3,4,6][tier];return p;}
+function connected(tiles,a,b){var seen={},q=[a];seen[idx(a.x,a.y)]=1;
+ while(q.length){var c=q.shift();if(c.x===b.x&&c.y===b.y)return true;
+  [[1,0],[-1,0],[0,1],[0,-1]].forEach(function(d){var x=c.x+d[0],y=c.y+d[1];
+   if(inB(x,y)&&!seen[idx(x,y)]&&tiles[idx(x,y)]!==2){seen[idx(x,y)]=1;q.push({x:x,y:y});}});}
+ return false;}
+function newGame(seed,params){
+ var R=rng(seed),tiles=[],owner=[],i;
+ for(i=0;i<W*H;i++){tiles.push(0);owner.push(-1);}
+ var pCap={x:1,y:8},aCap={x:5,y:0};
+ var reserved={};[pCap,aCap,{x:0,y:8},{x:2,y:8},{x:1,y:7},{x:4,y:0},{x:6,y:0},{x:5,y:1}].forEach(function(p){reserved[idx(p.x,p.y)]=1;});
+ var mines=[],keeps=[{x:pCap.x,y:pCap.y,owner:0,level:2,hp:16,max:16,capital:true},
+                     {x:aCap.x,y:aCap.y,owner:1,level:2,hp:16,max:16,capital:true}];
+ function freeSpot(minD,maxD,from){for(var tries=0;tries<300;tries++){var x=Math.floor(R()*W),y=Math.floor(R()*H);
+   if(reserved[idx(x,y)])continue;var d=dist({x:x,y:y},from||{x:3,y:4});
+   if(d<minD||d>maxD)continue;reserved[idx(x,y)]=1;return{x:x,y:y};}return null;}
+ for(i=0;i<params.mines;i++){var ms=freeSpot(2,7);if(ms)mines.push({x:ms.x,y:ms.y,owner:-1});}
+ for(i=0;i<params.neutral;i++){var ks=freeSpot(3,6);if(ks)keeps.push({x:ks.x,y:ks.y,owner:-1,level:1,hp:10,max:10,capital:false});}
+ var placed=0,guard=0;
+ while(placed<params.obstacles&&guard++<400){var x=Math.floor(R()*W),y=Math.floor(R()*H);
+  if(reserved[idx(x,y)]||tiles[idx(x,y)]!==0)continue;
+  tiles[idx(x,y)]=2;
+  if(!connected(tiles,pCap,aCap)||mines.some(function(mn){return !connected(tiles,pCap,mn);})){tiles[idx(x,y)]=0;continue;}
+  placed++;}
+ // forests (passable, slow, defensive)
+ for(i=0;i<7;i++){var fx=Math.floor(R()*W),fy=Math.floor(R()*H);
+  if(!reserved[idx(fx,fy)]&&tiles[idx(fx,fy)]===0)tiles[idx(fx,fy)]=1;}
+ var units=[],id=1;
+ function addUnit(side,type,x,y){units.push({id:id++,side:side,type:type,x:x,y:y,hp:UNITS[type].hp,acted:false});}
+ addUnit(0,"knight",2,8);addUnit(0,"archer",1,7);addUnit(0,"knight",0,8);
+ var aiTypes=["knight","archer","knight","mage","siege","archer"],aiSpots=[{x:4,y:0},{x:5,y:1},{x:6,y:0},{x:6,y:1},{x:4,y:1},{x:3,y:0}];
+ for(i=0;i<Math.min(params.aiUnits,aiSpots.length);i++)addUnit(1,aiTypes[i],aiSpots[i].x,aiSpots[i].y);
+ // starting territory around capitals
+ [[1,8],[0,8],[2,8],[1,7],[0,7],[2,7]].forEach(function(p){owner[idx(p[0],p[1])]=0;});
+ [[5,0],[4,0],[6,0],[5,1],[4,1],[6,1]].forEach(function(p){owner[idx(p[0],p[1])]=1;});
+ return {seed:seed,params:params,tiles:tiles,owner:owner,mines:mines,keeps:keeps,units:units,
+  res:[{gold:params.playerGold,crys:3},{gold:params.aiGold,crys:3}],
+  turn:1,side:0,winner:-1,powerCd:[{meteor:0,heal:0,inspire:0},{meteor:0,heal:0,inspire:0}],
+  stats:{kills:0,captures:0,minesTaken:0,powers:0}};
+}
+function unitAt(s,x,y){return s.units.filter(function(u){return u.x===x&&u.y===y;})[0]||null;}
+function keepAt(s,x,y){return s.keeps.filter(function(k){return k.x===x&&k.y===y;})[0]||null;}
+function mineAt(s,x,y){return s.mines.filter(function(m){return m.x===x&&m.y===y;})[0]||null;}
+function territory(s,side){return s.owner.filter(function(o){return o===side;}).length;}
+function income(s,side){var keeps=s.keeps.filter(function(k){return k.owner===side;});
+ var mines=s.mines.filter(function(m){return m.owner===side;}).length;
+ var gold=16+keeps.reduce(function(a,k){return a+8+k.level*4;},0)+Math.floor(territory(s,side)/5);
+ var crys=mines+keeps.filter(function(k){return k.level>=3;}).length;
+ if(side===1)gold=Math.round(gold*s.params.aiIncome);
+ return {gold:gold,crys:crys};}
+function reachable(s,u){var mp=UNITS[u.type].move,cost={},prev={},q=[{x:u.x,y:u.y,c:0}];
+ cost[idx(u.x,u.y)]=0;
+ while(q.length){q.sort(function(a,b){return a.c-b.c;});var c=q.shift();
+  [[1,0],[-1,0],[0,1],[0,-1]].forEach(function(d){var x=c.x+d[0],y=c.y+d[1];
+   if(!inB(x,y))return;var t=s.tiles[idx(x,y)];if(t===2)return;
+   if(keepAt(s,x,y))return;
+   var occ=unitAt(s,x,y);if(occ&&occ.side!==u.side)return;
+   var nc=c.c+(t===1?2:1);if(nc>mp)return;
+   if(cost[idx(x,y)]===undefined||nc<cost[idx(x,y)]){cost[idx(x,y)]=nc;prev[idx(x,y)]=idx(c.x,c.y);q.push({x:x,y:y,c:nc});}});}
+ var out=[];Object.keys(cost).forEach(function(k){var i=+k,x=i%W,y=Math.floor(i/W);
+  if(unitAt(s,x,y)&&!(x===u.x&&y===u.y))return;
+  out.push({x:x,y:y,cost:cost[k]});});
+ return out;}
+function claim(s,side,x,y){[[0,0],[1,0],[-1,0],[0,1],[0,-1]].forEach(function(d){
+ var nx=x+d[0],ny=y+d[1];if(inB(nx,ny)&&s.tiles[idx(nx,ny)]!==2&&!keepAt(s,nx,ny))s.owner[idx(nx,ny)]=side;});}
+function moveUnit(s,u,x,y){u.x=x;u.y=y;claim(s,u.side,x,y);
+ var m=mineAt(s,x,y);if(m&&m.owner!==u.side){m.owner=u.side;if(u.side===0)s.stats.minesTaken++;return "mine";}
+ return "move";}
+function targetsFrom(s,u,x,y){var r=UNITS[u.type].range,out=[];
+ s.units.forEach(function(e){if(e.side!==u.side&&Math.abs(e.x-x)+Math.abs(e.y-y)<=r)out.push({kind:"unit",unit:e,x:e.x,y:e.y});});
+ s.keeps.forEach(function(k){if(k.owner!==u.side&&Math.abs(k.x-x)+Math.abs(k.y-y)<=r)out.push({kind:"keep",keep:k,x:k.x,y:k.y});});
+ return out;}
+function damage(s,attacker,defTile){var d=UNITS[attacker.type].atk;
+ if(s.tiles[defTile]===1)d=Math.max(1,d-1);return d;}
+function attack(s,u,t){var ev={kind:"attack",by:u.side};
+ if(t.kind==="unit"){var e=t.unit,d=damage(s,u,idx(e.x,e.y));e.hp-=d;ev.dmg=d;ev.x=e.x;ev.y=e.y;
+  if(u.type==="mage"){s.units.slice().forEach(function(o){if(o.side!==u.side&&o!==e&&dist(o,e)===1){o.hp-=1;}});}
+  s.units=s.units.filter(function(o){if(o.hp<=0&&o.side===1&&u.side===0)s.stats.kills++;return o.hp>0;});
+  if(e.hp>0&&dist(e,u)<=UNITS[e.type].range&&!(UNITS[u.type].range>1&&UNITS[e.type].range===1)){
+   var cd=Math.max(1,Math.floor(UNITS[e.type].atk/2));u.hp-=cd;ev.counter=cd;
+   s.units=s.units.filter(function(o){return o.hp>0;});}
+ }else{var k=t.keep,d2=UNITS[u.type].atk+(UNITS[u.type].keepBonus||0);
+  if(k.level>=3)d2=Math.max(1,d2-1);k.hp-=d2;ev.dmg=d2;ev.x=k.x;ev.y=k.y;
+  if(k.hp<=0){var wasCap=k.capital;k.owner=u.side;k.level=Math.max(1,k.level-1);
+   k.max=10+k.level*3;k.hp=Math.ceil(k.max/2);claim(s,u.side,k.x,k.y);
+   ev.captured=true;if(u.side===0)s.stats.captures++;
+   if(wasCap)s.winner=u.side;}}
+ u.acted=true;return ev;}
+function canAfford(s,side,c){return s.res[side].gold>=c.gold&&s.res[side].crys>=(c.crys||0);}
+function pay(s,side,c){s.res[side].gold-=c.gold;s.res[side].crys-=(c.crys||0);}
+function unitCap(s,side){return 5+s.keeps.filter(function(k){return k.owner===side;}).length*2;}
+function recruit(s,side,type,keep){var c=UNITS[type];
+ if(!keep||keep.owner!==side||!canAfford(s,side,c))return null;
+ if(s.units.filter(function(u){return u.side===side;}).length>=unitCap(s,side))return null;
+ var spots=[[1,0],[-1,0],[0,1],[0,-1],[1,1],[-1,-1],[1,-1],[-1,1]].map(function(d){return{x:keep.x+d[0],y:keep.y+d[1]};})
+  .filter(function(p){return inB(p.x,p.y)&&s.tiles[idx(p.x,p.y)]!==2&&!unitAt(s,p.x,p.y)&&!keepAt(s,p.x,p.y);});
+ if(!spots.length)return null;pay(s,side,c);
+ var u={id:Math.max.apply(null,s.units.map(function(o){return o.id;}).concat([0]))+1,
+  side:side,type:type,x:spots[0].x,y:spots[0].y,hp:c.hp,acted:true};
+ s.units.push(u);claim(s,side,u.x,u.y);return u;}
+function upgradeKeep(s,side,k){if(!k||k.owner!==side||k.level>=3)return false;
+ var c=k.level===1?{gold:55,crys:2}:{gold:95,crys:4};
+ if(!canAfford(s,side,c))return false;pay(s,side,c);k.level++;k.max=10+k.level*3;k.hp=Math.min(k.max,k.hp+5);return true;}
+function buildKeep(s,side,x,y){var c={gold:85,crys:3};
+ if(!canAfford(s,side,c)||!inB(x,y)||s.tiles[idx(x,y)]!==0||unitAt(s,x,y)||keepAt(s,x,y)||mineAt(s,x,y))return false;
+ if(s.owner[idx(x,y)]!==side)return false;
+ var near=s.keeps.some(function(k){return k.owner===side&&dist(k,{x:x,y:y})<=2;})||
+          s.units.some(function(u){return u.side===side&&dist(u,{x:x,y:y})<=1;});
+ if(!near)return false;pay(s,side,c);
+ s.keeps.push({x:x,y:y,owner:side,level:1,hp:13,max:13,capital:false});claim(s,side,x,y);return true;}
+function usePower(s,side,name,x,y){var p=POWERS[name];
+ if(!p||s.powerCd[side][name]>0||s.res[side].crys<p.crys)return false;
+ if(name==="meteor"&&(x===undefined))return false;
+ s.res[side].crys-=p.crys;s.powerCd[side][name]=p.cd;
+ if(side===0)s.stats.powers++;
+ if(name==="meteor"){s.units.slice().forEach(function(u){if(u.side!==side&&Math.abs(u.x-x)+Math.abs(u.y-y)<=1)u.hp-=3;});
+  s.units=s.units.filter(function(u){return u.hp>0;});
+  var k=keepAt(s,x,y);if(k&&k.owner!==side&&!k.capital){k.hp-=2;if(k.hp<=0){k.owner=side;k.level=1;k.max=13;k.hp=7;claim(s,side,k.x,k.y);}}}
+ if(name==="heal")s.units.forEach(function(u){if(u.side===side)u.hp=Math.min(UNITS[u.type].hp,u.hp+2);});
+ if(name==="inspire")s.units.forEach(function(u){if(u.side===side)u.acted=false;});
+ return true;}
+function score(s,side){return s.keeps.filter(function(k){return k.owner===side;}).length*30+
+ s.mines.filter(function(m){return m.owner===side;}).length*12+territory(s,side)+
+ s.units.filter(function(u){return u.side===side;}).reduce(function(a,u){return a+u.hp;},0);}
+function startTurn(s,side){s.side=side;var inc=income(s,side);
+ s.res[side].gold+=inc.gold;s.res[side].crys+=inc.crys;
+ s.units.forEach(function(u){if(u.side===side)u.acted=false;});
+ Object.keys(s.powerCd[side]).forEach(function(k){if(s.powerCd[side][k]>0)s.powerCd[side][k]--;});
+ // keep aura heals
+ s.units.forEach(function(u){if(u.side===side&&s.keeps.some(function(k){return k.owner===side&&dist(k,u)<=1;}))
+  u.hp=Math.min(UNITS[u.type].hp,u.hp+1);});
+ return inc;}
+function endTurn(s){if(s.winner>=0)return s.winner;
+ if(s.side===0){startTurn(s,1);}else{s.turn++;
+  if(s.turn>s.params.turnLimit){s.winner=score(s,0)>score(s,1)?0:1;return s.winner;}
+  startTurn(s,0);}
+ return s.winner;}
+/* AI / bot: plays one full turn for `side` at given skill 0..1.1 */
+function aiTurn(s,side,skill,R){var events=[];R=R||rng(s.seed+s.turn*77+side*131);
+ var myKeeps=function(){return s.keeps.filter(function(k){return k.owner===side;});};
+ // powers
+ if(skill>0.55&&s.powerCd[side].meteor===0&&s.res[side].crys>=POWERS.meteor.crys){
+  var best=null,bn=0;
+  s.units.filter(function(u){return u.side!==side;}).forEach(function(e){
+   var n=s.units.filter(function(o){return o.side!==side&&dist(o,e)<=1;}).length;
+   if(n>bn){bn=n;best=e;}});
+  if(best&&bn>=2&&usePower(s,side,"meteor",best.x,best.y))events.push({kind:"power",name:"meteor",x:best.x,y:best.y,by:side});}
+ if(s.powerCd[side].heal===0&&s.res[side].crys>=POWERS.heal.crys&&
+    s.units.filter(function(u){return u.side===side&&u.hp<=UNITS[u.type].hp-2;}).length>=2){
+  if(usePower(s,side,"heal"))events.push({kind:"power",name:"heal",by:side});}
+ // recruit: keep army growing, mix by need
+ var guard=0;
+ while(guard++<4){var mine=s.units.filter(function(u){return u.side===side;});
+  if(mine.length>=unitCap(s,side))break;
+  var want=mine.length<3?"knight":(R()<0.35?"archer":(R()<0.3&&s.res[side].crys>=4?"mage":(R()<0.25?"siege":"knight")));
+  if(!canAfford(s,side,UNITS[want]))want="knight";
+  if(!canAfford(s,side,UNITS[want]))break;
+  var ks=myKeeps().sort(function(a,b){return (b.capital?1:0)-(a.capital?1:0);});
+  var done=false;for(var i=0;i<ks.length;i++){var u=recruit(s,side,want,ks[i]);
+   if(u){events.push({kind:"recruit",type:want,x:u.x,y:u.y,by:side});done=true;break;}}
+  if(!done)break;}
+ // upgrade / build occasionally
+ if(R()<skill*0.5){var up=myKeeps().filter(function(k){return k.level<3;})[0];
+  if(up&&upgradeKeep(s,side,up))events.push({kind:"upgrade",x:up.x,y:up.y,by:side});}
+ // units act
+ var actors=s.units.filter(function(u){return u.side===side&&!u.acted;});
+ actors.forEach(function(u){if(s.winner>=0||u.hp<=0||u.acted)return;
+  var reach=reachable(s,u),bestScore=-1e9,best=null;
+  var objectives=[];
+  s.mines.forEach(function(m){if(m.owner!==side)objectives.push({x:m.x,y:m.y,w:m.owner===-1?26:34});});
+  s.keeps.forEach(function(k){if(k.owner!==side)objectives.push({x:k.x,y:k.y,w:k.capital?30+skill*26:(k.owner===-1?24:32)});});
+  s.units.forEach(function(e){if(e.side!==side)objectives.push({x:e.x,y:e.y,w:14});});
+  reach.forEach(function(p){var sc=0;
+   var m=mineAt(s,p.x,p.y);if(m&&m.owner!==side)sc+=m.owner===-1?60:85;
+   if(s.owner[idx(p.x,p.y)]!==side)sc+=4;
+   if(s.tiles[idx(p.x,p.y)]===1)sc+=3;
+   var nearest=1e9,nw=0;
+   objectives.forEach(function(o){var d=Math.abs(o.x-p.x)+Math.abs(o.y-p.y);
+    var v=o.w-d*(7+skill*5);if(v>nw){nw=v;nearest=d;}});
+   sc+=nw;
+   // attacks available from p
+   targetsFrom(s,u,p.x,p.y).forEach(function(t){var v=0;
+    if(t.kind==="unit"){var d=damage(s,u,idx(t.x,t.y));v=22+d*7+(t.unit.hp<=d?55:0);
+     if(UNITS[t.unit.type].range>1)v+=8;}
+    else{var d2=UNITS[u.type].atk+(UNITS[u.type].keepBonus||0);
+     v=26+d2*6+(t.keep.hp<=d2?(t.keep.capital?500:90):0);}
+    sc+=v*(0.55+skill*0.6);});
+   // danger: standing next to many enemies when weak
+   var danger=s.units.filter(function(e){return e.side!==side&&dist(e,p)<=1;}).length;
+   if(u.hp<=3)sc-=danger*10*(1.1-skill*0.5);
+   sc+=(R()-0.5)*(14-skill*10);
+   if(sc>bestScore){bestScore=sc;best=p;}});
+  if(!best){u.acted=true;return;}
+  var from={x:u.x,y:u.y};
+  var mv=moveUnit(s,u,best.x,best.y);
+  events.push({kind:mv,by:side,from:from,to:{x:best.x,y:best.y},type:u.type});
+  var ts=targetsFrom(s,u,u.x,u.y);
+  if(ts.length){ts.sort(function(a,b){
+    function val(t){if(t.kind==="unit")return damage(s,u,idx(t.x,t.y))*7+(t.unit.hp<=damage(s,u,idx(t.x,t.y))?55:0);
+     return 20+(t.keep.capital?200:40)+(t.keep.hp<=UNITS[u.type].atk+(UNITS[u.type].keepBonus||0)?90:0);}
+    return val(b)-val(a);});
+   if(R()<0.25+skill*0.75){var ev=attack(s,u,ts[0]);events.push(ev);}else u.acted=true;
+  }else u.acted=true;});
+ return events;}
+function starsFor(s){if(s.winner!==0)return 0;
+ if(s.turn<=s.params.turnLimit*0.45)return 3;
+ if(s.turn<=s.params.turnLimit*0.72)return 2;return 1;}
+function dailySeed(dateStr){var h=2166136261;for(var i=0;i<dateStr.length;i++){h^=dateStr.charCodeAt(i);h=Math.imul(h,16777619);}return h>>>0;}
+var api={W:W,H:H,UNITS:UNITS,POWERS:POWERS,rng:rng,missionParams:missionParams,skirmishParams:skirmishParams,
+ newGame:newGame,reachable:reachable,targetsFrom:targetsFrom,moveUnit:moveUnit,attack:attack,
+ recruit:recruit,upgradeKeep:upgradeKeep,buildKeep:buildKeep,usePower:usePower,canAfford:canAfford,
+ income:income,territory:territory,score:score,startTurn:startTurn,endTurn:endTurn,aiTurn:aiTurn,
+ starsFor:starsFor,dailySeed:dailySeed,unitAt:unitAt,keepAt:keepAt,mineAt:mineAt,unitCap:unitCap,idx:idx};
+if(typeof module!=="undefined"&&module.exports)module.exports=api;root.CKCore=api;
+})(typeof window!=="undefined"?window:globalThis);
+</script>
+<script>/* Crystal Kingdoms UI */
+(function(){
+"use strict";
+var T=window.CK_T,M=window.CK_MEDIA,A=window.CK_AUDIO,C=window.CKCore;
+var $=function(id){return document.getElementById(id);};
+var UNIT_TYPES=["knight","archer","mage","siege"];
+var BANNER_FILES=["banner-blue.png","banner-red.png","banner-green.png","banner-violet.png"];
+var BANNER_STARS=[0,15,40,75],THEME_STARS=[0,25,55,90];
+var REALM_TILES=["tile-grass.webp","tile-desert.webp","tile-snow.webp","tile-arcane.webp"];
+var BLOCK_TILES=["tile-mountain.webp","tile-mountain.webp","tile-water.webp","tile-lava.webp"];
+var REALM_BG=["realm-emerald.webp","realm-desert.webp","realm-frost.webp","realm-arcane.webp"];
+var save;
+try{save=JSON.parse(localStorage.getItem("crystalKingdomsV1")||"null");}catch(e){}
+if(!save)save={coins:120,stars:{},unlocked:1,banner:0,theme:0,streak:0,lastGift:"",dailyDone:{},
+ ach:{},stats:{wins:0,mines:0,keeps:0,dailyWins:0},chests:0,sound:true,onboarded:false};
+function persist(){try{localStorage.setItem("crystalKingdomsV1",JSON.stringify(save));}catch(e){}}
+function totalStars(){return Object.keys(save.stars).reduce(function(a,k){return a+save.stars[k];},0);}
+function fmt(s,o){return s.replace(/\{(\w+)\}/g,function(_,k){return o[k];});}
+function todayStr(d){d=d||new Date();return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0");}
+var audio={},music=null;
+function snd(n){if(!save.sound)return;try{if(!audio[n])audio[n]=new Audio(A+n+".mp3");
+ audio[n].currentTime=0;audio[n].play().catch(function(){});}catch(e){}}
+function startMusic(){if(!save.sound||music)return;try{music=new Audio(A+"music.mp3");
+ music.loop=true;music.volume=0.35;music.play().catch(function(){});}catch(e){}}
+var battle=null,mode=null,selUnit=null,selKeep=null,reach=[],phase="idle",armed=null,busy=false;
+function note(s){$("hudNote").textContent=s||"";}
+function cap(id,img,txt){$(id).innerHTML='<img src="'+M+img+'" alt="">'+txt;}
+function refreshHud(){
+ cap("capCoins","icon-coin.png",save.coins);
+ cap("capStars","icon-star.png",totalStars()+" / 120");
+ cap("capStreak","icon-calendar.png",save.streak);
+ $("btnSound").textContent=save.sound?"🔊":"🔇";
+ $("menuSub").textContent=T.sub;
+ $("btnContinue").innerHTML='<img src="'+M+'icon-swords.png" alt="">'+
+   (save.unlocked>1?fmt(T.continue,{n:Math.min(save.unlocked,40)}):T.campaign+" · "+fmt(T.mission,{n:1}));
+ var td=todayStr();
+ $("btnDaily").innerHTML='<img src="'+M+'icon-crystal.png" alt="">'+T.daily+(save.dailyDone[td]?" ✓":"");
+ $("btnGift").innerHTML='<img src="'+M+'icon-chest.png" alt="">'+T.gift+(save.lastGift!==td?" ●":"");
+ var chestsAvail=Math.floor(totalStars()/30)-save.chests;
+ $("btnChest").innerHTML='<img src="'+M+'icon-star.png" alt="">'+T.chest+(chestsAvail>0?" ●":"");
+}
+function showPanel(html){$("panelBody").innerHTML=html;$("panel").style.display="flex";}
+function hidePanel(){$("panel").style.display="none";}
+function toMenu(){battle=null;$("gameView").style.display="none";$("menu").style.display="flex";
+ hidePanel();refreshHud();note("");}
+function fullscreen(){try{var st=$("stage");
+ if(document.fullscreenElement)document.exitFullscreen();
+ else if(st.requestFullscreen)st.requestFullscreen().catch(function(){});}catch(e){}}
+function tryFs(){try{var st=$("stage");if(!document.fullscreenElement&&st.requestFullscreen)
+ st.requestFullscreen().catch(function(){});}catch(e){}}
+/* ---------- battle setup ---------- */
+function startBattle(kind,seed,params,label){
+ mode={kind:kind,seed:seed,params:params,label:label};
+ battle=C.newGame(seed,params);selUnit=null;selKeep=null;reach=[];phase="idle";armed=null;busy=false;
+ $("menu").style.display="none";$("gameView").style.display="flex";hidePanel();
+ startMusic();snd("click");render();note(T.yourTurn);
+}
+function missionSeed(m){return 900001+m*7919;}
+function playMission(m){tryFs();startBattle("campaign",missionSeed(m),C.missionParams(m),
+ fmt(T.mission,{n:m})+" · "+T.realms[C.missionParams(m).realm].split(" ")[0]);mode.mission=m;}
+function continueCampaign(){playMission(Math.min(save.unlocked,40));}
+function daily(dateStr){dateStr=dateStr||todayStr();tryFs();
+ var p=C.missionParams(12+(C.dailySeed(dateStr)%18));p.realm=C.dailySeed(dateStr)%4;p.mission=0;
+ startBattle("daily",C.dailySeed(dateStr),p,T.daily);mode.date=dateStr;}
+function skirmish(tier){tryFs();var seed=(Date.now()%100000000)>>>0;
+ startBattle("skirmish",seed,C.skirmishParams(tier,seed),T.tiers[tier]);mode.tier=tier;}
+/* ---------- rendering ---------- */
+function tileImg(x,y){var t=battle.tiles[C.idx(x,y)],realm=save.themeSet?save.theme:battle.params.realm;
+ if(t===2)return BLOCK_TILES[battle.params.realm];
+ if(t===1)return "tile-forest.webp";
+ return REALM_TILES[realm];}
+function render(){
+ if(!battle)return;
+ cap("capMission","icon-banner.png",mode.label);
+ cap("capGold","icon-coin.png",battle.res[0].gold);
+ cap("capCrys","icon-crystal.png",battle.res[0].crys);
+ cap("capTurn","icon-swords.png",fmt(T.turn,{n:battle.turn})+"/"+battle.params.turnLimit);
+ $("gridWrap").style.backgroundImage="url("+M+REALM_BG[battle.params.realm]+")";
+ var hl={},atk={};
+ if(phase==="move")reach.forEach(function(p){hl[C.idx(p.x,p.y)]=1;});
+ if(selUnit&&(phase==="move"||phase==="attack"))
+  C.targetsFrom(battle,selUnit,selUnit.x,selUnit.y).forEach(function(t){atk[C.idx(t.x,t.y)]=t;});
+ if(armed==="build")buildTiles().forEach(function(p){hl[C.idx(p.x,p.y)]=1;});
+ var html="";
+ for(var y=0;y<C.H;y++)for(var x=0;x<C.W;x++){
+  var i=C.idx(x,y),own=battle.owner[i],u=C.unitAt(battle,x,y),k=C.keepAt(battle,x,y),mn=C.mineAt(battle,x,y);
+  var cls="cell"+(own===0?" own0":own===1?" own1":"")+(hl[i]?" hl":"")+(atk[i]?" atk":"")+
+    (selUnit&&u===selUnit?" sel":"");
+  html+='<div class="'+cls+'" data-x="'+x+'" data-y="'+y+'" style="background-image:url('+M+tileImg(x,y)+')"><div class="tint"></div>';
+  if(mn)html+='<img class="spr small" src="'+M+'mine.png" alt="">';
+  if(k){var kf=k.owner===-1?"keep-neutral.png":"keep-"+k.level+(k.owner===1?"-red":"")+".png";
+   html+='<img class="spr" src="'+M+kf+'" alt="">';
+   if(k.owner===0)html+='<img class="flag" src="'+M+BANNER_FILES[save.banner]+'" alt="">';
+   html+='<span class="klvl">'+(k.capital?"♛ ":"")+"★".repeat(k.level)+'</span>';
+   html+='<div class="hp keep"><i style="width:'+Math.max(0,k.hp/k.max*100)+'%"></i></div>';}
+  if(u){html+='<img class="spr" src="'+M+"unit-"+u.type+(u.side===1?"-red":"")+'.png" alt="">';
+   if(u.side===0&&u.acted)html+='<div class="acted"></div>';
+   html+='<div class="hp'+(u.side===1?" enemy":"")+'"><i style="width:'+Math.max(0,u.hp/C.UNITS[u.type].hp*100)+'%"></i></div>';}
+  html+="</div>";
+ }
+ $("grid").innerHTML=html;
+ Array.prototype.forEach.call($("grid").children,function(cell){
+  cell.onclick=function(){tapCell(+cell.getAttribute("data-x"),+cell.getAttribute("data-y"));};});
+ renderActions();
+}
+function buildTiles(){var out=[];
+ for(var y=0;y<C.H;y++)for(var x=0;x<C.W;x++){
+  if(battle.tiles[C.idx(x,y)]===0&&battle.owner[C.idx(x,y)]===0&&!C.unitAt(battle,x,y)&&
+     !C.keepAt(battle,x,y)&&!C.mineAt(battle,x,y)&&
+     (battle.keeps.some(function(k){return k.owner===0&&Math.abs(k.x-x)+Math.abs(k.y-y)<=2;})||
+      battle.units.some(function(u){return u.side===0&&Math.abs(u.x-x)+Math.abs(u.y-y)<=1;})))
+   out.push({x:x,y:y});}
+ return out;}
+function actBtn(img,label,sub,fn,dis,cls){return '<button class="act-btn '+(cls||"")+'" '+(dis?"disabled":"")+
+ ' onclick="CK.'+fn+'"><img src="'+M+img+'" alt="">'+label+(sub?"<small>"+sub+"</small>":"")+"</button>";}
+function renderActions(){
+ if(!battle)return;
+ var info=T.tapKeep,row="",prow="";
+ var keep=selKeep||battle.keeps.filter(function(k){return k.owner===0&&k.capital;})[0];
+ if(selUnit){var ui=UNIT_TYPES.indexOf(selUnit.type);
+  info=T.units[ui]+" · HP "+selUnit.hp+"/"+C.UNITS[selUnit.type].hp;}
+ else if(selKeep)info=(selKeep.capital?T.capital:T.keep)+" · "+fmt(T.level,{n:selKeep.level})+
+   " · HP "+selKeep.hp+"/"+selKeep.max;
+ var inc=C.income(battle,0);
+ info+=" · "+fmt(T.income,{g:inc.gold,c:inc.crys})+" · "+fmt(T.territory,{n:Math.round(C.territory(battle,0)/63*100)});
+ $("selInfo").textContent=armed==="meteor"?T.meteorHint:armed==="build"?T.buildHint:info;
+ UNIT_TYPES.forEach(function(type,i){var c=C.UNITS[type];
+  row+=actBtn("unit-"+type+".png",T.units[i],c.gold+"g"+(c.crys?" · "+c.crys+"c":""),
+   "recruit('"+type+"')",busy||!C.canAfford(battle,0,c));});
+ $("actRow").innerHTML=row;
+ var upCost=keep&&keep.level===1?"55g · 2c":keep&&keep.level===2?"95g · 4c":"MAX";
+ prow+=actBtn("keep-1.png",T.upgrade,upCost,"upgrade()",busy||!keep||keep.level>=3);
+ prow+=actBtn("keep-3.png",T.build,"85g · 3c","armBuild()",busy,false);
+ ["meteor","heal","inspire"].forEach(function(p,i){var pw=C.POWERS[p],cd=battle.powerCd[0][p];
+  prow+=actBtn(["icon-meteor.png","icon-heal.png","icon-horn.png"][i],T.powerNames[i],
+   cd>0?("⏳"+cd):pw.crys+"c","power('"+p+"')",busy||cd>0||battle.res[0].crys<pw.crys,
+   armed===p?"armed":"");});
+ prow+='<button class="act-btn end" '+(busy?"disabled":"")+' onclick="CK.endTurn()">'+T.endTurn+"</button>";
+ $("powerRow").innerHTML=prow;
+}
+/* ---------- interactions ---------- */
+function clearSel(){selUnit=null;reach=[];phase="idle";}
+function tapCell(x,y){
+ if(!battle||busy||battle.winner>=0)return;
+ if(armed==="meteor"){armed=null;
+  if(C.usePower(battle,0,"meteor",x,y)){snd("power");afterAction();}render();return;}
+ if(armed==="build"){armed=null;
+  if(C.buildKeep(battle,0,x,y)){snd("capture");afterAction();}else snd("click");render();return;}
+ var u=C.unitAt(battle,x,y),k=C.keepAt(battle,x,y);
+ // attack target?
+ if(selUnit&&(phase==="move"||phase==="attack")){
+  var ts=C.targetsFrom(battle,selUnit,selUnit.x,selUnit.y)
+    .filter(function(t){return t.x===x&&t.y===y;});
+  if(ts.length){var ev=C.attack(battle,selUnit,ts[0]);snd(ev.captured?"capture":"attack");
+   clearSel();afterAction();render();return;}
+ }
+ // move?
+ if(selUnit&&phase==="move"&&reach.some(function(p){return p.x===x&&p.y===y;})){
+  var mv=C.moveUnit(battle,selUnit,x,y);snd(mv==="mine"?"capture":"move");
+  if(C.targetsFrom(battle,selUnit,x,y).length){phase="attack";reach=[];}
+  else{selUnit.acted=true;clearSel();}
+  afterAction();render();return;
+ }
+ if(u&&u.side===0&&!u.acted){selUnit=u;selKeep=null;reach=C.reachable(battle,u);phase="move";snd("click");render();return;}
+ if(k&&k.owner===0){selKeep=k;clearSel();snd("click");render();return;}
+ clearSel();selKeep=null;render();
+}
+function recruit(type){
+ if(busy||!battle)return;
+ var keeps=battle.keeps.filter(function(k){return k.owner===0;});
+ if(selKeep)keeps=[selKeep].concat(keeps.filter(function(k){return k!==selKeep;}));
+ for(var i=0;i<keeps.length;i++){var u=C.recruit(battle,0,type,keeps[i]);
+  if(u){snd("recruit");render();return;}}
+ snd("click");
+}
+function upgrade(){if(busy||!battle)return;
+ var keep=selKeep||battle.keeps.filter(function(k){return k.owner===0&&k.capital;})[0];
+ if(C.upgradeKeep(battle,0,keep))snd("capture");render();}
+function armBuild(){armed=armed==="build"?null:"build";clearSel();render();}
+function power(p){if(busy||!battle)return;
+ if(p==="meteor"){armed=armed==="meteor"?null:"meteor";clearSel();render();return;}
+ if(C.usePower(battle,0,p)){snd("power");afterAction();}render();}
+function afterAction(){checkAch();if(battle.winner>=0)finishBattle();}
+function endTurn(){
+ if(busy||!battle||battle.winner>=0)return;
+ clearSel();armed=null;busy=true;note(T.enemyTurn);render();
+ C.endTurn(battle);
+ if(battle.winner>=0){busy=false;finishBattle();render();return;}
+ setTimeout(function(){
+  var evs=C.aiTurn(battle,1,battle.params.aiSkill,C.rng(battle.seed+battle.turn*999));
+  snd(evs.some(function(e){return e.kind==="attack";})?"attack":"move");
+  C.endTurn(battle);busy=false;
+  if(battle.winner>=0){finishBattle();render();return;}
+  note(T.yourTurn);render();
+ },650);
+}
+function finishBattle(){
+ var won=battle.winner===0;
+ save.stats.mines+=battle.stats.minesTaken;save.stats.keeps+=battle.stats.captures;
+ var stars=0,reward=0;
+ if(won){save.stats.wins++;reward=40+battle.turn;
+  if(mode.kind==="campaign"){stars=C.starsFor(battle);
+   if(stars>(save.stars[mode.mission]||0))save.stars[mode.mission]=stars;
+   if(mode.mission>=save.unlocked&&save.unlocked<40)save.unlocked=mode.mission+1;
+   reward+=stars*25;}
+  if(mode.kind==="daily"&&!save.dailyDone[mode.date]){save.dailyDone[mode.date]=1;save.stats.dailyWins++;reward+=60;}
+  if(mode.kind==="skirmish")reward+=mode.tier*30;
+  save.coins+=reward;}
+ checkAch();persist();refreshHud();snd(won?"win":"lose");
+ if(won)confetti();
+ var starHtml=mode.kind==="campaign"&&won?'<div class="win-stars">'+"★".repeat(stars)+
+   '<span class="dim">'+"★".repeat(3-stars)+"</span></div>":"";
+ var nextBtn=won&&mode.kind==="campaign"&&mode.mission<40?
+   '<button class="big-btn" onclick="CK.playMission('+(mode.mission+1)+')">'+T.next+"</button>":"";
+ var retryFn=mode.kind==="campaign"?"CK.playMission("+mode.mission+")":
+   mode.kind==="daily"?"CK.daily('"+mode.date+"')":"CK.skirmish("+mode.tier+")";
+ showPanel('<img class="mascot-sm" src="'+M+'mascot.png" alt=""><h3>'+(won?T.victory:T.defeat)+"</h3>"+
+  starHtml+'<p class="how-p">'+(won?(mode.kind==="daily"?T.dailyDone:T.winSub):T.loseSub)+"</p>"+
+  (won?'<p class="how-p"><img src="'+M+'icon-coin.png" style="width:20px;vertical-align:-4px"> +'+reward+"</p>":"")+
+  nextBtn+'<button class="big-btn ghost" onclick="'+retryFn+'">'+T.retry+"</button>"+
+  '<button class="big-btn ghost" onclick="CK.toMenu()">'+T.menuBtn+"</button>");
+}
+function confetti(){var stage=$("stage");
+ for(var i=0;i<26;i++){var im=document.createElement("img");
+  im.src=M+(i%2?"icon-star.png":"icon-crystal.png");im.className="confetti";
+  im.style.left=(Math.random()*94)+"%";im.style.width=(18+Math.random()*20)+"px";
+  im.style.animationDelay=(Math.random()*0.7)+"s";stage.appendChild(im);
+  (function(el){setTimeout(function(){el.remove();},3800);})(im);}}
+function pauseGame(){if(!battle)return;
+ showPanel('<h3>'+mode.label+'</h3><p class="how-p">'+T.onb1+"</p>"+
+ '<button class="big-btn" onclick="CK.hidePanel()">▶</button>'+
+ '<button class="big-btn ghost" onclick="CK.howto()">'+T.howto+"</button>"+
+ '<button class="big-btn ghost" onclick="CK.toMenu()">'+T.menuBtn+"</button>");}
+/* ---------- meta panels ---------- */
+function campaignGrid(){snd("click");var html="<h3>"+T.campaign+"</h3>";
+ for(var r=0;r<4;r++){html+="<h4>"+T.realms[r]+"</h4><div class=\"lvl-grid\">";
+  for(var i=1;i<=10;i++){var m=r*10+i,locked=m>save.unlocked,st=save.stars[m]||0;
+   html+='<button class="lvl'+(locked?" locked":"")+'" '+(locked?"disabled":"")+
+    ' onclick="CK.playMission('+m+')"><img src="'+M+REALM_BG[r]+'" alt=""><span>'+m+
+    "</span><small>"+(locked?"🔒":"★".repeat(st)+"☆".repeat(3-st))+"</small></button>";}
+  html+="</div>";}
+ html+='<button class="big-btn ghost" onclick="CK.hidePanel()">'+T.menuBtn+"</button>";
+ showPanel(html);}
+function skirmishPanel(){var html="<h3>"+T.skirmish+"</h3>";
+ T.tiers.forEach(function(t,i){html+='<button class="big-btn'+(i?" ghost":"")+
+  '" onclick="CK.skirmish('+i+')"><img src="'+M+'icon-swords.png" alt="">'+t+" "+"★".repeat(i+1)+"</button>";});
+ html+='<button class="big-btn ghost" onclick="CK.hidePanel()">'+T.menuBtn+"</button>";showPanel(html);}
+function calendar(){var now=new Date(),y=now.getFullYear(),mo=now.getMonth();
+ var days=new Date(y,mo+1,0).getDate(),html="<h3>"+T.calendar+"</h3><div class=\"cal-grid\">";
+ for(var d=1;d<=days;d++){var ds=y+"-"+String(mo+1).padStart(2,"0")+"-"+String(d).padStart(2,"0");
+  var future=d>now.getDate();
+  html+='<button class="cal'+(save.dailyDone[ds]?" done":"")+(d===now.getDate()?" today":"")+'" '+
+   (future?"disabled":"")+' onclick="CK.daily(\''+ds+'\')">'+d+(save.dailyDone[ds]?" ★":"")+"</button>";}
+ html+='</div><button class="big-btn ghost" onclick="CK.hidePanel()">'+T.menuBtn+"</button>";showPanel(html);}
+function claimGift(){var td=todayStr();if(save.lastGift===td){note(fmt(T.streak,{n:save.streak}));return;}
+ var yest=todayStr(new Date(Date.now()-86400000));
+ save.streak=save.lastGift===yest?save.streak+1:1;save.lastGift=td;
+ var reward=30+save.streak*10;save.coins+=reward;persist();refreshHud();snd("gift");confetti();
+ showPanel('<img class="mascot-sm" src="'+M+'icon-chest.png" alt=""><h3>'+T.gift+"</h3>"+
+  '<p class="how-p">'+T.giftSub+"<br>"+fmt(T.streak,{n:save.streak})+"</p>"+
+  '<p class="how-p"><img src="'+M+'icon-coin.png" style="width:20px;vertical-align:-4px"> +'+reward+"</p>"+
+  '<button class="big-btn" onclick="CK.hidePanel()">'+T.claim+"</button>");}
+function claimChest(){var avail=Math.floor(totalStars()/30)-save.chests;
+ if(avail<=0){note(T.chest+" · "+totalStars()+"/"+(Math.floor(totalStars()/30)*30+30)+" ★");return;}
+ save.chests++;var reward=150;save.coins+=reward;persist();refreshHud();snd("chest");confetti();
+ showPanel('<img class="mascot-sm" src="'+M+'icon-chest.png" alt=""><h3>'+T.chest+"</h3>"+
+  '<p class="how-p">'+T.chestSub+"</p>"+
+  '<p class="how-p"><img src="'+M+'icon-coin.png" style="width:20px;vertical-align:-4px"> +'+reward+"</p>"+
+  '<button class="big-btn" onclick="CK.hidePanel()">'+T.claim+"</button>");}
+function collection(){var ts=totalStars(),html="<h3>"+T.collection+"</h3><h4>"+T.bannerH+'</h4><div class="col-row">';
+ BANNER_FILES.forEach(function(f,i){var un=ts>=BANNER_STARS[i];
+  html+='<button class="col-item'+(save.banner===i?" sel":"")+'" '+(un?"":"disabled")+
+   ' onclick="CK.pickBanner('+i+')"><img src="'+M+f+'" alt=""><span>'+T.banners[i]+"</span><small>"+
+   (save.banner===i?T.selected:un?"":fmt(T.unlockStars,{n:BANNER_STARS[i]}))+"</small></button>";});
+ html+='</div><h4>'+T.themeH+'</h4><div class="col-row">';
+ REALM_BG.forEach(function(f,i){var un=ts>=THEME_STARS[i];
+  html+='<button class="col-item'+(save.theme===i?" sel":"")+'" '+(un?"":"disabled")+
+   ' onclick="CK.pickTheme('+i+')"><img class="scene-thumb" src="'+M+f+'" alt=""><span>'+T.themes[i]+"</span><small>"+
+   (save.theme===i?T.selected:un?"":fmt(T.unlockStars,{n:THEME_STARS[i]}))+"</small></button>";});
+ html+='</div><button class="big-btn ghost" onclick="CK.hidePanel()">'+T.menuBtn+"</button>";showPanel(html);}
+function pickBanner(i){save.banner=i;persist();snd("click");collection();}
+function pickTheme(i){save.theme=i;save.themeSet=true;persist();snd("click");collection();}
+function achState(){var ts=totalStars();return [
+ save.stats.wins>=1,save.stats.mines>=10,save.stats.keeps>=5,save.unlocked>10,
+ save.unlocked>20,(save.stars[40]||0)>0,save.stats.dailyWins>=5,ts>=60];}
+function checkAch(){var st=achState(),changed=false;
+ st.forEach(function(un,i){if(un&&!save.ach[i]){save.ach[i]=1;changed=true;save.coins+=50;}});
+ if(changed){persist();refreshHud();}}
+function achievements(){var st=achState(),html="<h3>"+T.achievements+"</h3>";
+ T.ach.forEach(function(a,i){html+='<div class="ach'+(st[i]?" un":"")+'"><img src="'+M+
+  ["icon-swords.png","icon-crystal.png","keep-1.png","icon-banner.png","icon-star.png","icon-trophy.png","icon-calendar.png","icon-chest.png"][i]+
+  '" alt=""><div><b>'+a[0]+"</b><small>"+a[1]+"</small></div><span>"+(st[i]?"★":"☆")+"</span></div>";});
+ html+='<button class="big-btn ghost" onclick="CK.hidePanel()">'+T.menuBtn+"</button>";showPanel(html);}
+function howto(){showPanel('<img class="mascot-sm" src="'+M+'mascot.png" alt=""><h3>'+T.howto+"</h3>"+
+ '<p class="how-p">'+T.onb1+'</p><p class="how-p">'+T.onb2+'</p><p class="how-p">'+T.onb3+"</p>"+
+ '<div class="col-row">'+UNIT_TYPES.map(function(t,i){return '<div class="col-item"><img src="'+M+"unit-"+t+
+  '.png" alt=""><span>'+T.units[i]+"</span><small>"+T.unitDesc[i]+"</small></div>";}).join("")+"</div>"+
+ '<button class="big-btn" onclick="CK.hidePanel()">'+T.start+"</button>");}
+function toggleSound(){save.sound=!save.sound;persist();refreshHud();
+ if(!save.sound&&music){music.pause();music=null;}else startMusic();}
+function startOnboard(){save.onboarded=true;persist();$("onboard").style.display="none";snd("click");}
+window.CK={continueCampaign:continueCampaign,campaignGrid:campaignGrid,skirmishPanel:skirmishPanel,
+ skirmish:skirmish,daily:daily,calendar:calendar,claimGift:claimGift,claimChest:claimChest,
+ collection:collection,pickBanner:pickBanner,pickTheme:pickTheme,achievements:achievements,
+ howto:howto,toMenu:toMenu,hidePanel:hidePanel,playMission:playMission,recruit:recruit,
+ upgrade:upgrade,armBuild:armBuild,power:power,endTurn:endTurn,pauseGame:pauseGame,
+ toggleSound:toggleSound,fullscreen:fullscreen,startOnboard:startOnboard};
+refreshHud();
+setTimeout(function(){$("splash").classList.add("hide");
+ if(!save.onboarded)$("onboard").style.display="flex";},1600);
+$("splash").onclick=function(){$("splash").classList.add("hide");
+ if(!save.onboarded)$("onboard").style.display="flex";};
+/* QA hooks */
+window.CK._state=function(){return{battle:battle,mode:mode,save:save};};
+var q=new URLSearchParams(location.search);
+if(q.get("qa")==="battle"){save.onboarded=true;playMission(+(q.get("m")||3));$("splash").classList.add("hide");}
+if(q.get("qa")==="win"){save.onboarded=true;playMission(1);$("splash").classList.add("hide");
+ battle.winner=0;finishBattle();}
+if(q.get("qa")){save.onboarded=true;$("onboard").style.display="none";}
+})();
+</script>
+<script src="../../../assets/js/portal.js?v=4"></script>
+</body>
+</html>
+
