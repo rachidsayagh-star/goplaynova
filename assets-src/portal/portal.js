@@ -913,12 +913,19 @@ function starsText(avg){var f=Math.round(avg);return "★".repeat(f)+"☆".repea
 function myRating(slug){try{return parseInt(localStorage.getItem("gpn-rate-"+slug)||"0",10)||0;}catch(e){return 0;}}
 function paintBox(box,r,justRated,preview){
   var slug=box.getAttribute("data-rate-box"),mine=preview||myRating(slug);
+  if(r)box._gpnR=r;
+  var rr=r||box._gpnR;
   Array.prototype.forEach.call(box.querySelectorAll(".rate-star"),function(b){
     var n=parseInt(b.getAttribute("data-stars"),10);
     b.classList.toggle("on",n<=mine);b.setAttribute("aria-checked",n===mine?"true":"false");});
-  var st=box.querySelector("[data-rate-status]");if(!st)return;
-  if(r&&r.count>0){st.textContent=starsText(r.avg)+" "+r.avg.toFixed(1)+" · "+r.count+" "+(r.count===1?L.one:L.many)+(mine?" · "+L.yours+": "+mine+"★":"")+(justRated?" · "+L.thanks:"");}
-  else{st.textContent=L.none;}
+  var txt;
+  if(rr&&rr.count>0){txt=starsText(rr.avg)+" "+rr.avg.toFixed(1)+" · "+rr.count+" "+(rr.count===1?L.one:L.many)+(mine?" · "+L.yours+": "+mine+"★":"")+(justRated?" · "+L.thanks:"");}
+  else if(mine&&!preview){txt=L.yours+": "+mine+"★"+(justRated?" · "+L.thanks:"");}
+  else{txt=L.none;}
+  /* Sync every status line on the page (some pages carry a stray duplicate
+     above the widget; it must never stay frozen on "no ratings yet"). */
+  Array.prototype.forEach.call(document.querySelectorAll("[data-rate-status]"),function(st){
+    st.textContent=txt;});
 }
 var cardEls=document.querySelectorAll("[data-rating]");
 var boxes=document.querySelectorAll("[data-rate-box]");
@@ -991,7 +998,7 @@ if(boxes.length){
     if(!myRating(slug0))return !seen;
     return Date.now()-seen>7*864e5;}
   function showPrompt(){
-    if(document.querySelector(".rate-prompt")||!shouldShowPrompt())return;
+    if(document.querySelector(".rate-prompt")||!shouldShowPrompt())return false;
     markPrompt();
     var mine=myRating(slug0);
     var el=document.createElement("div");el.className="rate-prompt";el.setAttribute("role","dialog");
@@ -1007,7 +1014,11 @@ if(boxes.length){
         var target=box0.querySelector('[data-stars="'+n+'"]');
         if(target)target.click();
         txt.textContent=P.thanks;
-        setTimeout(function(){if(el.parentNode)el.parentNode.removeChild(el);},2500);});
+        /* gpn-pause freezes page timers while auto-paused on scroll, so
+           dismiss via Web Animations (not frozen) with timer fallback. */
+        try{var anim=el.animate([{opacity:1},{opacity:1,offset:.85},{opacity:0}],{duration:2500,easing:"ease"});
+          anim.onfinish=function(){if(el.parentNode)el.parentNode.removeChild(el);};}
+        catch(e){setTimeout(function(){if(el.parentNode)el.parentNode.removeChild(el);},2500);}});
       row.appendChild(b);})(i);}
     fill(mine);
     var x=document.createElement("button");x.type="button";x.className="rate-prompt-x";
@@ -1015,11 +1026,30 @@ if(boxes.length){
     x.addEventListener("click",function(){markPrompt();
       if(el.parentNode)el.parentNode.removeChild(el);});
     el.appendChild(x);document.body.appendChild(el);
+    return true;
   }
   var wasFs=false;
   document.addEventListener("fullscreenchange",function(){
     if(document.fullscreenElement){wasFs=true;}
     else if(wasFs){wasFs=false;setTimeout(showPrompt,600);}});
+  /* Owner 2026-12-13: prompt must also appear after finishing/leaving the
+     game in normal mode, not only on fullscreen exit. Triggers (all still
+     capped once per 2.5h globally): scrolling down past the stage to the
+     text after having touched the game, or tapping the game back button
+     (first tap shows the in-place prompt, second tap leaves). */
+  var played=false,promptTried=false;
+  var stageEl=document.querySelector("#stage,.stage,.game-wrap");
+  if(stageEl)stageEl.addEventListener("pointerdown",function(){played=true;},{passive:true,capture:true});
+  function maybePrompt(){
+    if(promptTried||!played||document.fullscreenElement)return;
+    var r=box0.getBoundingClientRect();
+    if(r.top<window.innerHeight*0.95&&window.scrollY>120){
+      promptTried=true;showPrompt();}}
+  window.addEventListener("scroll",maybePrompt,{passive:true});
+  var backEl=document.querySelector(".hud-back");
+  if(backEl)backEl.addEventListener("click",function(ev){
+    if(played&&!promptTried&&showPrompt()){
+      promptTried=true;ev.preventDefault();ev.stopPropagation();}},true);
 }
 })();
 
