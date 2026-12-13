@@ -161,7 +161,7 @@
 #tableWrap{position:relative;border-radius:20px;overflow:hidden;margin:auto;width:min(84%,300px);aspect-ratio:480/699;flex:0 0 auto;touch-action:none;filter:drop-shadow(0 14px 28px rgba(0,0,0,.55))}
 #tableImg{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;user-select:none;-webkit-user-drag:none}
 #guideCv{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:3}
-.ball-el{position:absolute;transform:translate(-50%,-50%);pointer-events:none;user-select:none;-webkit-user-drag:none;z-index:2;filter:drop-shadow(0 3px 3px rgba(0,0,0,.45))}
+.ball-el{position:absolute;transform:translate(-50%,-50%);pointer-events:none;user-select:none;-webkit-user-drag:none;z-index:2;filter:drop-shadow(0 0 2px rgba(0,0,0,.85)) drop-shadow(0 3px 3px rgba(0,0,0,.55)) saturate(1.15) contrast(1.05)}
 .ball-el.target{filter:drop-shadow(0 0 7px #ffd94d) saturate(1.25)}
 #shootRow{display:flex;gap:7px;align-items:center}
 #powerWrap{flex:1;background:rgba(8,46,34,.9);border:1px solid #34d399;border-radius:13px;padding:6px 10px;color:#fff;font-size:11px;font-weight:900}
@@ -627,7 +627,7 @@ function renderBalls() {
   balls.forEach(function (b) {
     var img = document.createElement("img");
     img.className = "ball-el" + (hintBall === b.n ? " target" : "");
-    img.src = MEDIA + "ball-" + b.n + ".png"; img.alt = "";
+    img.src = MEDIA + "ball-" + b.n + ((b.n===4||b.n===12)?"-v2":"") + ".png"; /* purple balls v2: band was transparent (owner 2026-12-13) */ img.alt = "";
     img.style.width = (POOL.R * 2 / POOL.W * 100) + "%";
     layer.appendChild(img); ballEls[b.n] = img;
   });
@@ -1112,7 +1112,7 @@ $("collectionBtn").onclick = function () {
   for (var n = 1; n <= 15; n++) {
     var cell = document.createElement("div");
     cell.className = "ball-cell" + (save.collection[n] ? "" : " miss");
-    cell.innerHTML = '<img src="' + MEDIA + "ball-" + n + '.png" alt=""><div>' + n + " · ×" + (save.collection[n] || 0) + "</div>";
+    cell.innerHTML = '<img src="' + MEDIA + "ball-" + n + ((n===4||n===12)?"-v2":"") + '.png" alt=""><div>' + n + " · ×" + (save.collection[n] || 0) + "</div>";
     grid.appendChild(cell);
   }
   list.appendChild(grid); show("collectionOv");
