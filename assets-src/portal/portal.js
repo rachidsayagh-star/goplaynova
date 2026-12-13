@@ -1,3 +1,4 @@
+(function(){try{var d=CanvasRenderingContext2D.prototype.drawImage;CanvasRenderingContext2D.prototype.drawImage=function(img){if(img&&img.complete!==undefined&&img.naturalWidth===0)return;try{return d.apply(this,arguments)}catch(e){}}}catch(e){}})();
 /* GoPlayNova portal behaviour: drawer, live search, tabs, tag filter, SEO expand.
    Theme + language cycle live in site.js. No login anywhere. */
 (function () {
@@ -53,7 +54,14 @@
       "max-width:100dvw!important;max-height:100dvh!important;" +
       "min-width:0!important;min-height:0!important;margin:0!important;" +
       "border-radius:0!important;border:0!important;overflow:hidden!important;" +
-      "touch-action:none!important;box-sizing:border-box}";
+      "touch-action:none!important;box-sizing:border-box}" +
+      /* Owner 2026-12-13: HUD (back/fullscreen) must stay tappable above
+         menu overlays, which otherwise cover it and kill both buttons. */
+      "#stage #hud,#frame #hud,#rally #hud,#stage .hud,#frame .hud," +
+      "#rally .hud,#stage .topbar,.rally-bar{position:relative;z-index:40!important}" +
+      "#fsBtn,#fsBtn2,#fullBtn,#rallyFull,#rallyExitFull,#backBtn," +
+      "button[onclick*=\"fullscreen\"]{" +
+      "pointer-events:auto!important;position:relative;z-index:41!important}";
     document.head.appendChild(fsStyle);
     if (window.Element && Element.prototype.requestFullscreen &&
         !Element.prototype.__gpnFsPatched) {
@@ -93,10 +101,11 @@
     }, { passive: false });
 
     /* Strict lock: no sideways/vertical movement, no wheel/gesture scroll.
-       Exit via the fullscreen toggle itself, the in-game back button, or
-       the phone back button (owner 2026-12-13: the toggle entered
-       fullscreen but its exit tap was swallowed here, leaving only the
-       Android back button; both directions must work). */
+       Owner 2026-12-13: the fullscreen button must toggle BOTH ways
+       (enter and exit), and the in-game back button must land on the
+       same-language homepage. Both are handled here in capture phase so
+       no per-game handler, overlay, or stale data-home/HOMES value can
+       break them (double-language /ar/ar/ 404 lesson). */
     document.addEventListener("wheel", function (e) {
       if (document.fullscreenElement && e.cancelable) e.preventDefault();
     }, { passive: false });
@@ -106,21 +115,34 @@
       }, { passive: false });
     });
     document.addEventListener("click", function (e) {
-      if (!document.fullscreenElement) return;
       var t = e.target;
       if (!t || !t.closest) return;
-      var b = t.closest("#fsBtn,#fsBtn2,#fullBtn,#rallyFull,button");
-      if (!b) return;
-      var label = (b.getAttribute && b.getAttribute("aria-label")) || "";
-      var isFsBtn = /^(fsBtn|fsBtn2|fullBtn|rallyFull)$/.test(b.id || "") ||
-        (b.textContent || "").trim() === "\u26F6" ||
-        /full ?screen|plein \u00e9cran|pantalla completa|tela cheia|\u0645\u0644\u0621 \u0627\u0644\u0634\u0627\u0634\u0629/i.test(label);
-      if (!isFsBtn) return;
-      e.preventDefault(); e.stopPropagation(); e.stopImmediatePropagation();
-      try {
-        var p = document.exitFullscreen();
-        if (p && p.catch) p.catch(function () {});
-      } catch (err) {}
+      if (t.closest("#fsBtn,#fsBtn2,#fullBtn,#rallyFull,#rallyExitFull,button[onclick*=\"fullscreen\"]")) {
+        e.preventDefault(); e.stopPropagation(); e.stopImmediatePropagation();
+        try {
+          if (document.fullscreenElement) {
+            var xp = document.exitFullscreen();
+            if (xp && xp.catch) xp.catch(function () {});
+          } else if (fsStage.requestFullscreen) {
+            var rp = fsStage.requestFullscreen();
+            if (rp && rp.catch) rp.catch(function () {});
+          }
+        } catch (err) {}
+        return;
+      }
+      if (t.closest("#backBtn")) {
+        e.preventDefault(); e.stopPropagation(); e.stopImmediatePropagation();
+        var m = location.pathname.match(/^\/(ar|fr|es|pt)\/games\//);
+        var home = m ? "/" + m[1] + "/" : "/";
+        var go = function () { location.href = home; };
+        if (document.fullscreenElement && document.exitFullscreen) {
+          try {
+            var ep = document.exitFullscreen();
+            if (ep && ep.then) { ep.then(go, go); setTimeout(go, 400); }
+            else setTimeout(go, 250);
+          } catch (err) { go(); }
+        } else { go(); }
+      }
     }, true);
     document.documentElement.dataset.gpnFsStrict = "1";
   }

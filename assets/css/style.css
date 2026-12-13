@@ -393,6 +393,7 @@ html:fullscreen .game-wrap{min-height:100dvh!important;height:100dvh!important;p
    vertical pan scrolls page to description, overlay chains; ONLY
    fullscreen locks. Canvas/drag boards keep touch-action:none. */
 #stage,#frame,#rally{touch-action:pan-y!important;overscroll-behavior:auto!important}
+html:not(.gpn-fs-lock):not(:fullscreen) body:not(.gpn-fs-lock){overflow-y:auto!important;overscroll-behavior-y:auto!important}
 #stage .ov,#frame .ov,#rally .ov{overscroll-behavior:auto!important}
 #stage:fullscreen,#frame:fullscreen,#rally:fullscreen{width:100dvw!important;height:100dvh!important;max-width:100dvw!important;max-height:100dvh!important;min-width:0!important;min-height:0!important;margin:0!important;border-radius:0!important;border:0!important;overflow:hidden!important;touch-action:none!important;box-sizing:border-box}
 
@@ -488,3 +489,5 @@ html:fullscreen .game-wrap{min-height:100dvh!important;height:100dvh!important;p
 [dir="rtl"] .game-info .tab-panel .grid{-webkit-mask-image:linear-gradient(-90deg,#000 92%,transparent);mask-image:linear-gradient(-90deg,#000 92%,transparent)}
 .game-info .tab-panel .grid::-webkit-scrollbar{display:none}
 .game-info .tab-panel .card{flex:0 0 min(44vw,196px)!important}
+
+@media (max-width:380px){#hud{gap:4px!important;max-width:100vw;box-sizing:border-box;padding-inline:6px!important}#hud .cap,.cap{font-size:11px!important;padding:4px 7px!important;min-width:0!important;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}#hud .hbtn{width:34px!important;height:34px!important;flex:0 0 auto}#titleRow{max-width:100vw;box-sizing:border-box;padding-inline:6px!important;gap:4px!important}.cap img{width:14px!important;height:14px!important}}
