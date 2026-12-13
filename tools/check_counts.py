@@ -40,8 +40,10 @@ def main():
     errors = []
     if sum(cats.values()) != total:
         errors.append("category sum %d != total %d" % (sum(cats.values()), total))
-    pj = open(os.path.join(ROOT, "assets/js/portal.js"), encoding="utf-8").read()
-    if "fetchCounts" not in pj or "i += 40" not in pj:
+    # Check the readable SOURCE: the served portal.js is minified, so
+    # identifiers/spacing there are not stable (false positive iter5/6).
+    pj = open(os.path.join(ROOT, "assets-src/portal/portal.js"), encoding="utf-8").read()
+    if "fetchCounts" not in pj or "COUNTS_CHUNK = 40" not in pj:
         errors.append("portal.js: chunked fetchCounts missing (Worker caps /counts at 50)")
     bp = open(os.path.join(ROOT, "tools/build_portal.py"), encoding="utf-8").read()
     want_refs = {}

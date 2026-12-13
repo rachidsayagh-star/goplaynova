@@ -43,7 +43,11 @@ GA_SNIPPET = ('<script>window.dataLayer=window.dataLayer||[];'
               "</script>\n" % (GA_ID, GA_ID))
 # Preconnect to the media origin (LCP hero + every card thumb) and dns-prefetch
 # GA; inserted in generated heads and by ensure_ga on patched game pages.
-RESOURCE_HINTS = ('<link rel="preconnect" href="' + MEDIA_BASE + '" crossorigin>\n'
+# PageSpeed iter6: NO crossorigin on the media preconnect. Plain <img>
+# and image preloads are no-cors requests; a crossorigin preconnect
+# warms a separate connection they cannot reuse, so the LCP hero paid
+# full DNS+TCP+TLS anyway.
+RESOURCE_HINTS = ('<link rel="preconnect" href="' + MEDIA_BASE + '">\n'
                   '<link rel="dns-prefetch" href="https://www.googletagmanager.com">\n')
 
 # Shared-asset cache-busting (owner phone check 2026-12-13: hearts/counters
@@ -79,6 +83,8 @@ def ensure_ga(s):
                + GA_ID + r"\'\);</script>\n?", GA_SNIPPET, s, count=1, flags=re.S)
     if GA_ID not in s:
         s = s.replace("</head>", GA_SNIPPET + "</head>", 1)
+    s = s.replace('<link rel="preconnect" href="' + MEDIA_BASE + '" crossorigin>',
+                  '<link rel="preconnect" href="' + MEDIA_BASE + '">')
     for hint in RESOURCE_HINTS.splitlines():
         if hint and hint not in s:
             s = s.replace("</head>", hint + "\n</head>", 1)
@@ -890,15 +896,19 @@ def card(g, lang, from_dir, lazy=True):
     ribbon = ('<span class="ribbon">%s</span>' % esc(UI[lang]["new_ribbon"])) if is_new else ""
     return (
         '<article class="card" data-tags="%s" data-game="%s">'
-        '<a class="thumb" href="%s"><img src="%s" srcset="%s 336w, %s 480w, %s 1280w" '
+        '<a class="thumb" href="%s"><picture><source type="image/avif" '
+        'srcset="%s 336w" sizes="(max-width:640px) 45vw, 220px">'
+        '<img src="%s" srcset="%s 336w, %s 480w, %s 1280w" '
         'sizes="(max-width:640px) 45vw, 220px" alt="%s" width="480" height="270" '
-        'decoding="async"%s>%s</a>'
+        'decoding="async"%s></picture>%s</a>'
         '<div class="card-body"><h3><a href="%s">%s</a></h3>%s<p>%s</p>'
         '<span class="card-meta"><span class="cat-tag">%s</span>'
         '<span class="plays" data-plays="game-%s" hidden>'
         '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z" fill="currentColor"/></svg>'
         '<b class="plays-n"></b><span>%s</span></span></span></div></article>'
     ) % (esc(" ".join(tags[lang]).lower()), slug, href,
+         re.sub(r"\.webp$", ".avif",
+                thumb_variant_url(slug, from_dir, "card-336")),
          thumb_variant_url(slug, from_dir, "card-336b"),
          thumb_variant_url(slug, from_dir, "card-336b"),
          thumb_variant_url(slug, from_dir, "card"), img,
@@ -911,7 +921,7 @@ def icon(slug, color):
     f = CAT_ICON_FILE.get(slug, "cat-" + slug)
     return ('<span class="cat-ico" style="--ico:%s"><img src="%s/assets/images/ui/%s-112.webp" '
             'srcset="%s/assets/images/ui/%s-112.webp 112w, %s/assets/images/ui/%s-160.webp 160w" '
-            'sizes="56px" alt="" width="96" height="96" loading="lazy"></span>') % (color, MEDIA_BASE, f, MEDIA_BASE, f, MEDIA_BASE, f)
+            'sizes="56px" alt="" width="96" height="96" loading="lazy" decoding="async" fetchpriority="low"></span>') % (color, MEDIA_BASE, f, MEDIA_BASE, f, MEDIA_BASE, f)
 
 # Real generated PNG icons (owner order 2026-12-11) for the three
 # non-category drawer/section entries, same style as category icons, on R2.
@@ -923,12 +933,12 @@ def section_icon(key):
     f, color = SECTION_ICONS[key]
     return ('<span class="cat-ico" style="--ico:%s"><img src="%s/assets/images/ui/%s-112.webp" '
             'srcset="%s/assets/images/ui/%s-112.webp 112w, %s/assets/images/ui/%s-160.webp 160w" '
-            'sizes="56px" alt="" width="96" height="96" loading="lazy"></span>') % (color, MEDIA_BASE, f, MEDIA_BASE, f, MEDIA_BASE, f)
+            'sizes="56px" alt="" width="96" height="96" loading="lazy" decoding="async" fetchpriority="low"></span>') % (color, MEDIA_BASE, f, MEDIA_BASE, f, MEDIA_BASE, f)
 def section_icon_img(key, cls="sec-ico"):
     f, _ = SECTION_ICONS[key]
     return ('<img class="%s" src="%s/assets/images/ui/%s-112.webp" '
             'srcset="%s/assets/images/ui/%s-112.webp 112w, %s/assets/images/ui/%s-160.webp 160w" '
-            'sizes="56px" alt="" width="96" height="96" loading="lazy">') % (cls, MEDIA_BASE, f, MEDIA_BASE, f, MEDIA_BASE, f)
+            'sizes="56px" alt="" width="96" height="96" loading="lazy" decoding="async" fetchpriority="low">') % (cls, MEDIA_BASE, f, MEDIA_BASE, f, MEDIA_BASE, f)
 
 def articles_dir(lang):
     return home_dir(lang) + "articles/"
@@ -1010,20 +1020,39 @@ fetch('%s/hit',{method:'POST',keepalive:true,priority:'low',headers:{'Content-Ty
 .then(function(r){return r.json();}).then(function(d){var m={};m[d.slug]=d.views;show(m);}).catch(function(){});}}catch(e){}}
 })();</script>""" % (VIEWS_API, VIEWS_API)
 
-def search_index(lang, from_dir):
+def search_index_json(lang):
+    """PageSpeed iter6: one shared JSON per language instead of inlining
+    33-47KB of index into every portal page. Entries carry no href;
+    portal.js builds it from the slug + page language. Written to
+    assets/search-index-{lang}.json by main(); chrome() references it
+    with a content-hash query so catalogue changes bust the cache."""
     entries = []
     for g in GAMES:
         slug, title, cats, stars, is_new, tags, desc = g
         entries.append({
             "t": title,
-            "h": rel(from_dir, game_dir(lang, slug)),
-            "i": thumb_variant_url(slug, from_dir, "card-160"),
+            "i": thumb_variant_url(slug, "", "card-160"),
             "k": (title + " " + " ".join(CATS[c][2][lang] for c in cats) + " " +
                   " ".join(tags[lang]) + " " + slug.replace("-", " ")).lower(),
             "c": CATS[cats[0]][2][lang],
             "s": slug, "d": desc[lang], "n": 1 if is_new else 0,
         })
-    return json.dumps(entries, ensure_ascii=False)
+    return json.dumps(entries, ensure_ascii=False, separators=(",", ":"))
+
+_SEARCH_INDEX_CACHE = {}
+def search_index_ref(lang, from_dir):
+    if lang not in _SEARCH_INDEX_CACHE:
+        body = search_index_json(lang)
+        _SEARCH_INDEX_CACHE[lang] = (
+            body, hashlib.sha256(body.encode("utf-8")).hexdigest()[:8])
+    return (rel(from_dir, "assets/search-index-%s.json" % lang)
+            + "?v=" + _SEARCH_INDEX_CACHE[lang][1])
+
+def write_search_indexes():
+    for lang in LANGS:
+        search_index_ref(lang, "")
+        write("assets/search-index-%s.json" % lang,
+              _SEARCH_INDEX_CACHE[lang][0])
 
 def chrome(lang, from_dir, equiv):
     """Header + drawer + search. equiv: {lang: root-relative path of this page}."""
@@ -1084,7 +1113,7 @@ def chrome(lang, from_dir, equiv):
   <div class="play-stats play-stats-drawer" data-play-stats hidden></div>
   <p class="drawer-foot">{esc(ui['rights'])}</p>
 </aside>
-<script type="application/json" id="gpn-search-index">{search_index(lang, from_dir)}</script>"""
+<script type="application/json" id="gpn-search-index" data-src="{search_index_ref(lang, from_dir)}"></script>"""
 
 def social_card(lang):
     """Footer social card. Hidden while SOCIAL_LINKS are empty (no dead
@@ -1194,11 +1223,12 @@ def head_of(path):
         s = re.sub(r'<noscript><link rel="stylesheet" href="[^"]*assets/css/style\.css\?v=[A-Za-z0-9]+"></noscript>\n?', "", s)
         def _trio(m):
             href = m.group(1)
+            # iter6: no <link rel=preload as=style> — it competed with
+            # the LCP hero image; the async sheet fetches on its own.
             return ('<style id="gpn-critical" data-css-v="%s">%s</style>\n'
-                    '<link rel="preload" href="%s" as="style">\n'
                     '<link rel="stylesheet" href="%s" media="print" onload="this.media=\'all\'">\n'
                     '<noscript><link rel="stylesheet" href="%s"></noscript>'
-                    % (CSS_Q[3:], critical_css(), href, href, href))
+                    % (CSS_Q[3:], critical_css(), href, href))
         s = re.sub(r'<link rel="stylesheet" href="([^"]*assets/css/style\.css\?v=[A-Za-z0-9]+)">', _trio, s, count=1)
         # hero preload (was hand-patched drift, lost on regen): rebuild exact
         fg = GAME["subway-sprint"]
@@ -1770,11 +1800,19 @@ def build_llms():
            "- [New games](%s/#new-games)" % BASE,
            "- [Most played games](%s/#most-played)" % BASE, "",
            "## Game categories", ""]
+    _cat_label = {"cards": "Card games", "girls": "Games for girls",
+                  "hidden-object": "Hidden object games"}
     for c in CAT_ORDER:
-        out.append("- [%s games](%s/categories/%s/)" % (CATS[c][2]["en"], BASE, c))
+        out.append("- [%s](%s/categories/%s/)" % (
+            _cat_label.get(c, CATS[c][2]["en"] + " games"), BASE, c))
     out += ["", "## Popular games", ""]
-    for g in GAMES[:13]:
-        out.append("- [%s](%s/games/%s/)" % (g[1], BASE, g[0]))
+    _seen = set()
+    for slug in NEWEST[:3] + MOST_PLAYED[:10]:
+        if slug in _seen or slug not in GAME:
+            continue
+        _seen.add(slug)
+        g = GAME[slug]
+        out.append("- [%s](%s/games/%s/): %s" % (g[1], BASE, g[0], g[6]["en"]))
     out += ["", "## Articles", "",
             "Gaming news, trends and guides, published daily in five languages:",
             "", "- [Articles](%s/articles/)" % BASE]
@@ -1808,6 +1846,7 @@ def validate_counts():
 
 def main():
     validate_counts()
+    write_search_indexes()
     for a in ARTICLES:
         validate_article_images(a)
     for lang in LANGS:
