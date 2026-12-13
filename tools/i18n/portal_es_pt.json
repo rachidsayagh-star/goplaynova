@@ -2405,6 +2405,26 @@
      "Pista do Dia"
     ]
    }
+  },
+  "neon-lane-racer-coin-rush": {
+   "desc": {
+    "es": "Conduce tu descapotable entre el tráfico neón, recoge monedas y nitro en 180 niveles, 6 mundos, diario y zen.",
+    "pt": "Conduz o teu descapotável no trânsito néon, apanha moedas e nitro em 180 níveis, 6 mundos, diário e zen."
+   },
+   "tags": {
+    "es": [
+     "Carrera de Monedas",
+     "180 Niveles",
+     "Carrera Tráfico",
+     "Carrera del Día"
+    ],
+    "pt": [
+     "Corrida das Moedas",
+     "180 Níveis",
+     "Corrida Trânsito",
+     "Corrida do Dia"
+    ]
+   }
   }
  },
  "lang_names": {
