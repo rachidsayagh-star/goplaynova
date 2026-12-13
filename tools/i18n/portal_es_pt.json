@@ -2097,6 +2097,28 @@
      "Rápidos Diários"
     ]
    }
+  },
+  "bracelet-atelier-bead-studio": {
+   "desc": {
+    "es": "Copia patrones exactos de cuentas en 135 pedidos de clientas en 6 boutiques de joyas.",
+    "pt": "Copie padrões exatos de contas em 135 encomendas de clientes em 6 boutiques de joias."
+   },
+   "tags": {
+    "es": [
+     "Creadora Pulseras",
+     "135 Pedidos",
+     "6 Boutiques",
+     "Patrones Cuentas",
+     "Diseño Diario"
+    ],
+    "pt": [
+     "Criadora Pulseiras",
+     "135 Encomendas",
+     "6 Boutiques",
+     "Padrões Contas",
+     "Design Diário"
+    ]
+   }
   }
  },
  "lang_names": {
