@@ -17,10 +17,9 @@ import re
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 BASE = "https://goplaynova.com"
-# Heavy media lives on Cloudflare R2 (migrated 2026-12-11); keys mirror repo
-# paths. Subway Sprint media stays in the repo for now (owner's order), so
-# its thumbnail keeps a local path. Change MEDIA_BASE when a custom media
-# domain is connected.
+# Heavy media lives on Cloudflare R2 (migrated 2026-12-11; Subway Sprint
+# assets followed via ChatGPT, normalized 2026-12-13); keys mirror repo
+# paths. Change MEDIA_BASE when a custom media domain is connected.
 MEDIA_BASE = "https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev"
 # Google Analytics 4 (owner connected 2026-12-11); async, non-blocking.
 GA_ID = "G-JJ5V0YMNY5"
@@ -50,7 +49,7 @@ def ensure_ga(s):
 
 # Long-press guard (Rachid, 2026-12-13): holding buttons/HUD/board must never
 # open the Android copy/selection callout. Inlined into every game page head
-# by patch_game_page (Subway Sprint excluded in main) so a cached shared
+# by patch_game_page so a cached shared
 # stylesheet cannot lose it and future games inherit it on first regen.
 # Inputs/textareas/contenteditable stay selectable. Idempotent: pages that
 # already carry the guard (104 games x5, inline batch 2026-12-13) are kept
@@ -68,7 +67,7 @@ def ensure_lp_guard(s):
     if "gpn-lp-guard" in s or "</head>" not in s:
         return s
     return s.replace("</head>", LP_GUARD + "</head>", 1)
-LOCAL_MEDIA_GAMES = {"subway-sprint"}
+LOCAL_MEDIA_GAMES = set()  # Subway Sprint normalized 2026-12-13 (owner: ChatGPT work done, media on R2)
 LOCAL_THUMB_GAMES = set()  # Beat Maker media migrated to R2 2026-12-11 after token reconnect
 # New Nova thumbnail lives on R2 (cache-busted name); game files untouched.
 THUMB_OVERRIDE = {"subway-sprint": "assets/images/subway-sprint/v8/thumbnail.webp", "canyon-rally": "assets/images/canyon-rally/thumbnail-v3.webp"}
@@ -775,8 +774,6 @@ def home_dir(lang):
     return "" if lang == "en" else lang + "/"
 
 def game_dir(lang, slug):
-    if slug in LOCAL_MEDIA_GAMES and lang in ("es", "pt"):
-        return "games/" + slug + "/"  # no ES/PT Subway page yet (owner order)
     return home_dir(lang) + "games/" + slug + "/"
 
 def cat_dir(lang, cat):
@@ -1607,7 +1604,7 @@ def build_sitemap():
     for c in CAT_ORDER:
         groups.append(({l: cat_dir(l, c) for l in LANGS}, "0.8"))
     for g in GAMES:
-        gl = ["en", "ar", "fr"] if g[0] in LOCAL_MEDIA_GAMES else LANGS
+        gl = LANGS
         groups.append(({l: game_dir(l, g[0]) for l in gl}, "0.9"))
     groups.append(({l: articles_dir(l) for l in LANGS}, "0.8"))
     for a in ARTICLES:
@@ -1665,8 +1662,6 @@ def main():
         for a in ARTICLES:
             build_article(lang, a)
         for g in GAMES:
-            if g[0] in LOCAL_MEDIA_GAMES:
-                continue  # Subway Sprint: untouched until last (owner order)
             patch_game_page(lang, g[0])
     n = build_sitemap()
     print("portal built: 5 homes, %d category pages, %d legal, %d game pages, sitemap %d urls"
