@@ -92,9 +92,11 @@
       if (e.cancelable) e.preventDefault();
     }, { passive: false });
 
-    /* Strict lock: no sideways/vertical movement, no wheel/gesture scroll;
-       exit only via in-game back button or the phone back button, so the
-       fullscreen toggle itself is inert while fullscreen is active. */
+    /* Strict lock: no sideways/vertical movement, no wheel/gesture scroll.
+       Exit via the fullscreen toggle itself, the in-game back button, or
+       the phone back button (owner 2026-12-13: the toggle entered
+       fullscreen but its exit tap was swallowed here, leaving only the
+       Android back button; both directions must work). */
     document.addEventListener("wheel", function (e) {
       if (document.fullscreenElement && e.cancelable) e.preventDefault();
     }, { passive: false });
@@ -106,9 +108,19 @@
     document.addEventListener("click", function (e) {
       if (!document.fullscreenElement) return;
       var t = e.target;
-      if (t && t.closest && t.closest("#fsBtn,#fsBtn2,#fullBtn,#rallyFull")) {
-        e.preventDefault(); e.stopPropagation(); e.stopImmediatePropagation();
-      }
+      if (!t || !t.closest) return;
+      var b = t.closest("#fsBtn,#fsBtn2,#fullBtn,#rallyFull,button");
+      if (!b) return;
+      var label = (b.getAttribute && b.getAttribute("aria-label")) || "";
+      var isFsBtn = /^(fsBtn|fsBtn2|fullBtn|rallyFull)$/.test(b.id || "") ||
+        (b.textContent || "").trim() === "\u26F6" ||
+        /full ?screen|plein \u00e9cran|pantalla completa|tela cheia|\u0645\u0644\u0621 \u0627\u0644\u0634\u0627\u0634\u0629/i.test(label);
+      if (!isFsBtn) return;
+      e.preventDefault(); e.stopPropagation(); e.stopImmediatePropagation();
+      try {
+        var p = document.exitFullscreen();
+        if (p && p.catch) p.catch(function () {});
+      } catch (err) {}
     }, true);
     document.documentElement.dataset.gpnFsStrict = "1";
   }

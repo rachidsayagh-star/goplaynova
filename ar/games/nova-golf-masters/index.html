@@ -887,7 +887,7 @@ const api = {
 };
 function fullscreen(){
   const st = $("stage");
-  if (document.fullscreenElement) return;
+  if (document.fullscreenElement) { document.exitFullscreen().catch(() => {}); return; }
   if (st.requestFullscreen) st.requestFullscreen().catch(() => {});
 }
 /* ---------- init ---------- */
@@ -909,6 +909,6 @@ document.addEventListener("pointerdown", () => music(true), { once: true });
 return api;
 })();
 </script>
-<script src="../../../assets/js/portal.js?v=a565f816"></script>
+<script src="../../../assets/js/portal.js?v=967210a8"></script>
 </body>
 </html>

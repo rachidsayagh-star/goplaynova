@@ -92,7 +92,7 @@ html,body{overscroll-behavior:none}:fullscreen{overflow:hidden}
  <div id="stage">
   <img id="bgImg" src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/comet-catcher-star-basket/bg-1.webp" alt="" width="540" height="960">
   <div class="hud">
-   <a class="icon-btn" id="backBtn" href="../../../" aria-label="Back">→</a>
+   <a class="icon-btn" id="backBtn" href="../../" aria-label="Back">→</a>
    <span class="cap"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/comet-catcher-star-basket/gem.webp" alt="" width="17" height="17"><span id="coinN">0</span></span>
    <span class="cap"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/comet-catcher-star-basket/star.webp" alt="" width="17" height="17"><span id="starN">0</span></span>
    <span class="cap">⏱ <span id="timerN">0</span></span>
@@ -279,6 +279,6 @@ setTimeout(()=>{const s=$('splash');if(s){s.style.opacity='0';setTimeout(()=>s.r
 $('splash').addEventListener('click',()=>{const s=$('splash');if(s){s.remove();menu()}});
 hud();placeBasket();
 </script>
-<script src="../../../assets/js/portal.js?v=a565f816" defer></script>
+<script src="../../../assets/js/portal.js?v=967210a8" defer></script>
 <script id="gpn-fs-exit">(function(){var leaving=false;window.__gpnFsExitBack=function(b){if(!document.fullscreenElement)return false;var home=(b.dataset&&b.dataset.home)||b.getAttribute('href')||'../../';var done=false,go=function(){if(!done){done=true;location.href=home}};try{var p=document.exitFullscreen();if(p&&p.then){p.then(go,go);setTimeout(go,450)}else go()}catch(_){go()}return true};document.addEventListener('click',function(e){var b=e.target.closest&&e.target.closest('#backBtn');if(!b||!document.fullscreenElement)return;e.preventDefault();e.stopPropagation();window.__gpnFsExitBack(b)},true);document.addEventListener('fullscreenchange',function(){if(document.fullscreenElement){try{window.history.pushState({gpnFs:1},'')}catch(_){}}else if(!leaving&&window.history.state&&window.history.state.gpnFs){leaving=true;window.history.back();setTimeout(function(){leaving=false},300)}});window.addEventListener('popstate',function(){if(document.fullscreenElement){leaving=true;try{document.exitFullscreen()}catch(_){}setTimeout(function(){leaving=false},300)}})})();</script></body>
 </html>
