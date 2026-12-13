@@ -2385,6 +2385,26 @@
      "Salão Diário"
     ]
    }
+  },
+  "curling-kings-ice-target": {
+   "desc": {
+    "es": "Arrastra para apuntar y desliza la piedra de curling hasta la casa brillante en 180 niveles, 6 mundos invernales, diario y zen.",
+    "pt": "Arraste para mirar e deslize a pedra de curling até à casa brilhante em 180 níveis, 6 mundos de inverno, diário e zen."
+   },
+   "tags": {
+    "es": [
+     "Objetivo de Hielo",
+     "180 Niveles",
+     "Deporte Invernal",
+     "Pista del Día"
+    ],
+    "pt": [
+     "Alvo de Gelo",
+     "180 Níveis",
+     "Desporto de Inverno",
+     "Pista do Dia"
+    ]
+   }
   }
  },
  "lang_names": {

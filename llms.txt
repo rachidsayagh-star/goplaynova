@@ -1,6 +1,6 @@
 # GoPlayNova
 
-> GoPlayNova is a free online games portal with 115 games. All games play instantly in the browser on phone, tablet and desktop — no downloads, no sign-up, no login. The site is published in five languages: English (default), Arabic, French, Spanish and Portuguese.
+> GoPlayNova is a free online games portal with 116 games. All games play instantly in the browser on phone, tablet and desktop — no downloads, no sign-up, no login. The site is published in five languages: English (default), Arabic, French, Spanish and Portuguese.
 
 ## Languages
 
@@ -64,3 +64,4 @@ Gaming news, trends and guides, published daily in five languages:
 - [Terms](https://goplaynova.com/terms.html)
 - [Cookie Policy](https://goplaynova.com/cookies.html)
 - [Sitemap](https://goplaynova.com/sitemap.xml)
+- [Curling Kings: Ice Target](https://goplaynova.com/games/curling-kings-ice-target/): Drag to aim and slide the curling stone into the glowing house across 180 levels, 6 winter worlds, daily and zen.
