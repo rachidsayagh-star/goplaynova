@@ -1,0 +1,57 @@
+name: Review Canyon Rally ten routes
+on:
+  push:
+    branches: [test/canyon-rally-v3-browser]
+    paths: ['.github/workflows/review-canyon-v3.yml']
+permissions:
+  contents: read
+jobs:
+  browser:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - run: npm install --no-save playwright
+      - name: Insert checkout-only inspection hooks
+        run: |
+          python3 - <<'PYHOOK'
+          from pathlib import Path
+          p=Path('assets/js/canyon-rally.js');s=p.read_text();needle='menuDraw();init();\n})();'
+          assert needle in s
+          hooks="""window.__rallyTest={preview(i){activeStage=i;buildStage(i);dist=48;lat=0;speed=25;state='run';countdown=0;menu.hidden=true;hud.hidden=false;root.classList.add('playing');updateHud()},inspect(){return {stage:activeStage,wheels:car.userData.wheels.length,frontHubs:car.userData.hubs.length,angles:car.userData.wheels.map(w=>w.rotation.x),positions:car.userData.hubs.map(h=>h.position.toArray()),routeCount:stages.length}}};"""
+          p.write_text(s.replace(needle,hooks+needle))
+          PYHOOK
+      - name: Review mobile game in Chromium
+        run: |
+          python3 -m http.server 8710 --bind 127.0.0.1 >/tmp/server.log 2>&1 &
+          cat >/tmp/review-v3.cjs <<'JS'
+          const {chromium}=require(process.cwd()+'/node_modules/playwright');
+          (async()=>{
+           const browser=await chromium.launch({executablePath:'/usr/bin/google-chrome',headless:true,args:['--no-sandbox','--disable-dev-shm-usage','--use-gl=angle','--use-angle=swiftshader','--enable-unsafe-swiftshader']});
+           const page=await browser.newPage({viewport:{width:393,height:852},deviceScaleFactor:1,isMobile:true,hasTouch:true});
+           const errors=[];page.on('pageerror',e=>errors.push(e.message));page.on('requestfailed',r=>{if(/r2.dev|canyon-rally/.test(r.url()))errors.push(r.url()+' '+r.failure()?.errorText)});
+           await page.goto('http://127.0.0.1:8710/ar/games/canyon-rally/',{waitUntil:'domcontentloaded',timeout:50000});
+           await page.waitForFunction(()=>!document.querySelector('#rallyPlay').disabled,null,{timeout:90000});
+           const menu=await page.evaluate(()=>({routes:document.querySelectorAll('#rallyRoutes .route').length,menuHeight:document.querySelector('#rallyMenu').scrollHeight,stageHeight:document.querySelector('#rally').clientHeight}));console.log('MENU',JSON.stringify(menu));if(menu.routes!==10)throw Error('Ten routes not rendered');
+           await page.screenshot({path:'/tmp/canyon-menu-v3.jpg',type:'jpeg',quality:83});
+           for(const [i,label] of [[0,'canyon'],[3,'coast'],[4,'dunes'],[6,'volcano'],[7,'glacier'],[9,'moonlit']]){
+            await page.evaluate(i=>window.__rallyTest.preview(i),i);await page.waitForTimeout(1650);
+            const result=await page.evaluate(()=>window.__rallyTest.inspect());console.log('STAGE',label,JSON.stringify(result));
+            if(result.wheels!==4||result.frontHubs!==2||result.angles.some(v=>!Number.isFinite(v)))throw Error('Wheel rig '+label);
+            await page.screenshot({path:'/tmp/canyon-'+label+'-v3.jpg',type:'jpeg',quality:84});
+           }
+           await page.keyboard.down('ArrowRight');await page.waitForTimeout(800);await page.keyboard.up('ArrowRight');
+           console.log('ERRORS',JSON.stringify(errors));if(errors.length)throw Error(errors.join('; '));
+           await browser.close();
+          })().catch(e=>{console.error(e);process.exit(1)});
+          JS
+          node /tmp/review-v3.cjs
+      - name: Upload versioned review images to R2
+        env:
+          R2_TOKEN: ${{ secrets.CLOUDFLARE_R2_TOKEN }}
+        run: |
+          test -n "$R2_TOKEN"
+          for name in menu canyon coast dunes volcano glacier moonlit; do
+            curl -fsS -X PUT "https://api.cloudflare.com/client/v4/accounts/45d3531f1dd2e0ed428f6b0e0cb4156c/r2/buckets/goplaynova-media/objects/assets/images/canyon-rally/review-${name}-v3.jpg" -H "Authorization: Bearer $R2_TOKEN" -H 'Content-Type: image/jpeg' -H 'Cache-Control: public, max-age=31536000, immutable' --data-binary @"/tmp/canyon-${name}-v3.jpg" | python3 -c 'import json,sys; assert json.load(sys.stdin)["success"]'
+            test "$(curl -sL -o /dev/null -w '%{http_code}' -I "https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/canyon-rally/review-${name}-v3.jpg")" = 200
+          done
