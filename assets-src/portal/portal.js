@@ -3,6 +3,17 @@
 (function () {
   "use strict";
 
+  /* PageSpeed iter6: run non-critical init in idle time, after LCP.
+     Long tasks from portal init (hearts on ~155 cards, index parse,
+     stats) were competing with the hero paint on slow phones. */
+  function onIdle(fn, timeout) {
+    if ("requestIdleCallback" in window) {
+      requestIdleCallback(fn, { timeout: timeout || 2000 });
+    } else {
+      setTimeout(fn, 350);
+    }
+  }
+
 
   /* ---------- long-press guard (owner 2026-12-12) ----------
      Holding a control button must not open the Android copy/paste
@@ -121,18 +132,53 @@
   var searchBar = document.getElementById("searchBar");
   var input = document.getElementById("searchInput");
   var results = document.getElementById("searchResults");
-  var index = [];
-  try {
+  /* PageSpeed iter6: the search index used to be inlined in every portal
+     page (33-47KB of HTML, parsed on every load). It now lives in one
+     shared JSON per language (assets/search-index-{lang}.json), fetched
+     at low priority in idle time and cached across pages. Search opens
+     it urgently if the user gets there first. Inline JSON (old cached
+     pages) is still honoured as a fallback. */
+  var index = [], indexReady = null;
+  function indexHref(slug) {
+    var lang = document.documentElement.lang || "en";
+    return (lang === "en" ? "/" : "/" + lang + "/") +
+           "games/" + slug + "/";
+  }
+  function loadIndex(urgent) {
+    if (indexReady) return indexReady;
     var raw = document.getElementById("gpn-search-index");
-    if (raw) index = JSON.parse(raw.textContent);
-  } catch (e) { index = []; }
+    var inline = raw && raw.textContent.trim();
+    if (inline) {
+      try { index = JSON.parse(inline); } catch (e) { index = []; }
+      indexReady = Promise.resolve(index);
+      return indexReady;
+    }
+    var src = raw && raw.getAttribute("data-src");
+    if (!src) { indexReady = Promise.resolve(index); return indexReady; }
+    indexReady = fetch(src, { priority: urgent ? "high" : "low" })
+      .then(function (r) { if (!r.ok) throw 0; return r.json(); })
+      .then(function (data) {
+        index = (data || []).map(function (g) {
+          if (!g.h && g.s) g.h = indexHref(g.s);
+          return g;
+        });
+        return index;
+      })
+      .catch(function () { index = []; return index; });
+    return indexReady;
+  }
   var activeIdx = -1, currentHits = [];
 
   function setSearch(open) {
     if (!searchBar) return;
     searchBar.hidden = !open;
     if (searchBtn) searchBtn.setAttribute("aria-expanded", open ? "true" : "false");
-    if (open && input) input.focus();
+    if (open) {
+      loadIndex(true).then(function () {
+        if (input && input.value) renderHits(search(input.value));
+      });
+      if (input) input.focus();
+    }
     if (!open && input) { input.value = ""; renderHits([]); }
   }
   function search(q) {
@@ -220,38 +266,74 @@
      only schedule that rAF. Personal rows register here too. */
   var reducedMotion = window.matchMedia &&
     window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-  var rowRegistry = [], rowRaf = 0;
-  function scheduleRows() {
-    if (rowRaf) return;
-    rowRaf = requestAnimationFrame(measureRows);
+  /* PageSpeed iter6: forced reflow was still 67ms. Iter4 batched reads,
+     but measuring every row (scrollWidth on a ~3.8k-element DOM) right
+     after init writes still forced one big synchronous layout, and each
+     scroll re-read layout. Now a row is measured only when it nears the
+     viewport (IntersectionObserver, idle fallback), its max scroll is
+     cached, and scroll handling reads scrollLeft only (no layout read)
+     against the cache. Resize/load invalidate the cache. */
+  var rowRegistry = [], rowRaf = 0, rowIO = null;
+  function measureRow(r) {
+    var max = r.scroller.scrollWidth - r.scroller.clientWidth; /* read */
+    r.max = max;
+    r.btn.classList.toggle("no-overflow", max <= 4);            /* writes */
+    r.btn.classList.toggle("at-end",
+      max > 4 && Math.abs(r.scroller.scrollLeft) >= max - 8);
   }
-  function measureRows() {
-    rowRaf = 0;
-    rowRegistry = rowRegistry.filter(function (r) {
-      return r[0].isConnected !== false;
-    });
-    var reads = rowRegistry.map(function (r) {          /* reads only */
-      return [r[1], r[0].scrollWidth - r[0].clientWidth,
-              Math.abs(r[0].scrollLeft)];
-    });
-    reads.forEach(function (r) {                        /* writes only */
-      r[0].classList.toggle("no-overflow", r[1] <= 4);
-      r[0].classList.toggle("at-end", r[1] > 4 && r[2] >= r[1] - 8);
+  function scheduleRowUpdate(r) {
+    if (r.raf) return;
+    r.raf = requestAnimationFrame(function () {
+      r.raf = 0;
+      if (r.max == null) { measureRow(r); return; }
+      var left = Math.abs(r.scroller.scrollLeft);               /* read */
+      r.btn.classList.toggle("at-end",
+        r.max > 4 && left >= r.max - 8);                       /* write */
     });
   }
   function registerRow(scroller, btn) {
     if (!scroller || !btn) return;
-    rowRegistry.push([scroller, btn]);
+    var r = { scroller: scroller, btn: btn, max: null, raf: 0 };
+    rowRegistry.push(r);
     btn.addEventListener("click", function () {
       var dir = document.documentElement.getAttribute("dir") === "rtl" ? -1 : 1;
       scroller.scrollBy({ left: dir * scroller.clientWidth * 0.8,
                           behavior: reducedMotion ? "auto" : "smooth" });
     });
-    scroller.addEventListener("scroll", scheduleRows, { passive: true });
-    scheduleRows();
+    scroller.addEventListener("scroll", function () {
+      scheduleRowUpdate(r);
+    }, { passive: true });
+    if ("IntersectionObserver" in window) {
+      if (!rowIO) {
+        rowIO = new IntersectionObserver(function (entries) {
+          entries.forEach(function (en) {
+            if (!en.isIntersecting) return;
+            rowIO.unobserve(en.target);
+            var row = en.target.__gpnRow;
+            if (row) onIdle(function () { measureRow(row); }, 1200);
+          });
+        }, { rootMargin: "480px 0px" });
+      }
+      scroller.__gpnRow = r;
+      rowIO.observe(scroller);
+    } else {
+      onIdle(function () { measureRow(r); }, 1500);
+    }
   }
-  window.addEventListener("resize", scheduleRows);
-  window.addEventListener("load", scheduleRows);
+  var rowResizeTimer = 0;
+  window.addEventListener("resize", function () {
+    clearTimeout(rowResizeTimer);
+    rowResizeTimer = setTimeout(function () {
+      rowRegistry.forEach(function (r) {
+        if (r.max != null) { r.max = null; scheduleRowUpdate(r); }
+      });
+    }, 200);
+  });
+  window.addEventListener("load", function () {
+    rowRegistry.forEach(function (r) {
+      if (r.max != null) { r.max = null; scheduleRowUpdate(r); }
+    });
+  });
   Array.prototype.forEach.call(document.querySelectorAll(".row-wrap"), function (wrap) {
     registerRow(wrap.querySelector(".row-scroll"), wrap.querySelector(".row-arrow"));
   });
@@ -451,15 +533,16 @@
     pt: { total: "Jogadas no total", top: "O mais jogado", visitors: "Visitantes do site" }
   };
   (function playStats() {
-    var idxEl = document.getElementById("gpn-search-index");
-    if (!idxEl) return;
+    if (!document.getElementById("gpn-search-index")) return;
+    onIdle(function () { loadIndex(false).then(playStatsReady); }, 2500);
+  })();
+  function playStatsReady(data) {
     var games = [];
-    try {
-      JSON.parse(idxEl.textContent).forEach(function (g) {
-        var m = /games\/([a-z0-9-]+)\//.exec(g.h || "");
-        if (m) games.push({ slug: m[1], title: g.t || m[1], href: g.h });
-      });
-    } catch (e) { return; }
+    (data || []).forEach(function (g) {
+      var slug = g.s || ((/games\/([a-z0-9-]+)\//.exec(g.h || "") || [])[1]);
+      if (slug) games.push({ slug: slug, title: g.t || slug,
+                             href: g.h || indexHref(slug) });
+    });
     if (!games.length) return;
     var spots = [];
     var d = document.querySelector(".play-stats-drawer");
@@ -517,7 +600,7 @@
           el.hidden = false;
         });
       }).catch(function () { /* stay hidden, never fake */ });
-  })();
+  }
 
   /* Count one play per session when a game page opens. */
   var gm = location.pathname.match(/\/games\/([a-z0-9-]+)\//);
@@ -689,8 +772,57 @@
     if (favSec) ref.parentNode.insertBefore(favSec, ref.nextSibling);
     if (contSec) ref.parentNode.insertBefore(contSec, ref.nextSibling);
   }
-  decorateHearts(document);
-  buildPersonalSections();
+  /* Hearts are absolutely positioned (no CLS), so decorate in idle
+     slices instead of one long task over every card. Personal rows
+     insert near the top: build immediately when the player actually
+     has history/favorites (returning user, avoids late shift), using
+     on-page cards; clone-from-index needs the index, so if any slug
+     is not on this page, wait for the idle index load first. */
+  (function decorateHeartsChunked() {
+    var cards = Array.prototype.slice.call(
+      document.querySelectorAll(".card[data-game]"));
+    var i = 0;
+    function slice() {
+      var end = Math.min(cards.length, i + 40);
+      for (; i < end; i++) {
+        var card = cards[i];
+        if (card.querySelector(".fav-btn")) continue;
+        var b = document.createElement("button");
+        b.type = "button";
+        b.className = "fav-btn";
+        b.setAttribute("data-fav", card.getAttribute("data-game"));
+        b.innerHTML = HEART;
+        b.addEventListener("click", function (e) {
+          e.preventDefault();
+          e.stopPropagation();
+          var slug = this.getAttribute("data-fav");
+          if (favorites.indexOf(slug) !== -1) {
+            favorites = favorites.filter(function (x) { return x !== slug; });
+          } else {
+            favorites = [slug].concat(favorites).slice(0, 60);
+          }
+          lsSet("gpn-favorites", favorites);
+          paintHearts();
+          buildPersonalSections();
+        });
+        card.appendChild(b);
+      }
+      paintHearts();
+      if (i < cards.length) onIdle(slice, 1500);
+    }
+    if (cards.length) onIdle(slice, 1200);
+  })();
+  if (recent.length || favorites.length) {
+    var needIndex = recent.concat(favorites).some(function (slug) {
+      return !document.querySelector(
+        '.card[data-game="' + slug + '"]:not(.gpn-clone)');
+    });
+    if (needIndex) {
+      loadIndex(false).then(buildPersonalSections);
+    } else {
+      buildPersonalSections();
+    }
+  }
 
   /* ---------- floating scroll button (portal pages only) ---------- */
   if (!gm) {
