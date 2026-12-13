@@ -469,3 +469,13 @@ html:fullscreen .game-wrap{min-height:100dvh!important;height:100dvh!important;p
 .game-info .tab-panel .cat-tag{background:var(--bg2)!important;border:1px solid var(--line)!important;color:var(--violet-soft)!important;border-radius:999px!important;padding:2px 10px!important;font-size:12px!important;font-weight:700!important;white-space:nowrap!important}
 .game-info .tab-panel .plays{display:inline-flex!important;align-items:center!important;gap:5px!important;color:var(--muted)!important;font-size:12.5px!important;font-weight:700!important;white-space:nowrap!important}
 .game-info .tab-panel .plays[hidden]{display:none!important}
+
+/* Real player star ratings */
+.rate-box{background:var(--bg2);border:1px solid var(--line);border-radius:22px;padding:18px 22px;margin:20px 0;text-align:center}
+.rate-box h2{margin:0 0 8px;font-size:20px}
+.rate-stars{display:flex;justify-content:center;gap:6px;direction:ltr}
+.rate-star{background:none;border:0;cursor:pointer;font-size:38px;line-height:1;padding:6px 8px;color:#9aa3b2;transition:transform .15s,color .15s;-webkit-tap-highlight-color:transparent}
+.rate-star:hover,.rate-star:focus-visible{transform:scale(1.15);color:var(--gold,#f5b301)}
+.rate-star.on{color:var(--gold,#f5b301)}
+.rate-status{margin:8px 0 0;opacity:.85;font-size:15px}
+.stars[data-rating]{white-space:nowrap}

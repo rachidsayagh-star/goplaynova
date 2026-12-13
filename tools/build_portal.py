@@ -906,9 +906,28 @@ def thumb_variant_url(slug, from_dir, variant):
                    "thumbnail-%s.webp" % variant, path)
     return MEDIA_BASE + "/" + vpath
 
-def stars_html(n):
-    if not n: return ""
-    return '<span class="stars" aria-hidden="true">' + "★" * n + "☆" * (5 - n) + "</span>"
+def stars_html(slug):
+    # Real player ratings only (owner 2026-12-13): hidden placeholder,
+    # portal.js fills it from the counters worker once ratings exist.
+    # No editorial/fake stars.
+    return '<span class="stars" data-rating="%s" hidden></span>' % slug
+
+RATE_LABELS = {
+    "en": ("Rate this game", "No ratings yet — be the first to rate it"),
+    "ar": ("قيّم هذه اللعبة", "لا توجد تقييمات بعد — كن أول من يقيّم هذه اللعبة"),
+    "fr": ("Notez ce jeu", "Aucune note pour le moment — soyez le premier à noter ce jeu"),
+    "es": ("Valora este juego", "Aún no hay valoraciones — sé el primero en valorar este juego"),
+    "pt": ("Avalie este jogo", "Ainda sem avaliações — seja o primeiro a avaliar este jogo"),
+}
+
+def rate_box_html(lang, slug):
+    h, none = RATE_LABELS.get(lang, RATE_LABELS["en"])
+    btns = "".join(
+        '<button type="button" class="rate-star" data-stars="%d" aria-label="%d">★</button>' % (i, i)
+        for i in range(1, 6))
+    return ('<div class="rate-box" data-rate-box="%s"><h2>%s</h2>'
+            '<div class="rate-stars" role="radiogroup" aria-label="%s">%s</div>'
+            '<p class="rate-status" data-rate-status>%s</p></div>') % (slug, h, h, btns, none)
 
 def card(g, lang, from_dir, lazy=True):
     slug, title, cats, stars, is_new, tags, desc = g
@@ -934,7 +953,7 @@ def card(g, lang, from_dir, lazy=True):
          thumb_variant_url(slug, from_dir, "card-336b"),
          thumb_variant_url(slug, from_dir, "card"), img,
          esc("%s — %s" % (title, desc[lang])), ' loading="lazy" fetchpriority="low"' if lazy else ' fetchpriority="high"',
-         ribbon, href, esc(title), stars_html(stars), esc(desc[lang]),
+         ribbon, href, esc(title), stars_html(slug), esc(desc[lang]),
          esc(CATS[cats[0]][2][lang]), slug, esc(UI[lang]["plays"]))
 
 CAT_ICON_FILE = {"match-3": "cat-match3", "hidden-object": "cat-hidden", "word": "cat-word"}
@@ -1304,7 +1323,7 @@ def build_home(lang):
       <span class="hero-kicker">★ {esc(ui['featured'])}</span>
       <h2>{esc(fg[1])}</h2>
       <p>{esc(fg[6][lang])}</p>
-      <div class="hero-row"><a class="hero-play" href="{rel(from_dir, game_dir(lang, fg[0]))}">▶ {esc(ui['play_now'])}</a>{stars_html(fg[3])}</div>
+      <div class="hero-row"><a class="hero-play" href="{rel(from_dir, game_dir(lang, fg[0]))}">▶ {esc(ui['play_now'])}</a>{stars_html(fg[0])}</div>
     </div>
   </section>"""
     blocks = []
@@ -1512,6 +1531,7 @@ def below_stage(lang, slug, from_dir):
                   for q, a in [(ui["gq1"], g[6][lang]), (ui["gq2"], ui["ga2"]),
                                (ui["gq3"], ui["ga3"]), (ui["gq4"], ui["ga4"])])
     return f"""<!--gpn-below-->
+    {rate_box_html(lang, slug)}
     <div class="details-card"><h2>{esc(ui['details'])}</h2>{faq}</div>
     <h2 class="tags-h">{esc(ui['tags'])}</h2>
     <div class="chips">{tag_links}</div>

@@ -861,3 +861,66 @@
     fabUpdate();
   }
 })();
+
+/* Real player star ratings (owner 2026-12-13): stored in the same
+   Cloudflare counters worker (/ratings + /rate). One rating per browser
+   per game (localStorage), changeable; no account, no fake stars. */
+(function(){
+var RL={en:{none:"No ratings yet — be the first to rate it",yours:"Your rating",one:"rating",many:"ratings",thanks:"Thanks for rating!"},
+ar:{none:"لا توجد تقييمات بعد — كن أول من يقيّم هذه اللعبة",yours:"تقييمك",one:"تقييم",many:"تقييمات",thanks:"شكرًا على تقييمك!"},
+fr:{none:"Aucune note pour le moment — soyez le premier à noter ce jeu",yours:"Votre note",one:"note",many:"notes",thanks:"Merci pour votre note !"},
+es:{none:"Aún no hay valoraciones — sé el primero en valorar este juego",yours:"Tu valoración",one:"valoración",many:"valoraciones",thanks:"¡Gracias por tu valoración!"},
+pt:{none:"Ainda sem avaliações — seja o primeiro a avaliar este jogo",yours:"A sua avaliação",one:"avaliação",many:"avaliações",thanks:"Obrigado pela sua avaliação!"}};
+var L=RL[document.documentElement.lang]||RL.en;
+function starsText(avg){var f=Math.round(avg);return "★".repeat(f)+"☆".repeat(5-f);}
+function myRating(slug){try{return parseInt(localStorage.getItem("gpn-rate-"+slug)||"0",10)||0;}catch(e){return 0;}}
+function paintBox(box,r,justRated){
+  var slug=box.getAttribute("data-rate-box"),mine=myRating(slug);
+  Array.prototype.forEach.call(box.querySelectorAll(".rate-star"),function(b){
+    var n=parseInt(b.getAttribute("data-stars"),10);
+    b.classList.toggle("on",n<=mine);b.setAttribute("aria-checked",n===mine?"true":"false");});
+  var st=box.querySelector("[data-rate-status]");if(!st)return;
+  if(r&&r.count>0){st.textContent=starsText(r.avg)+" "+r.avg.toFixed(1)+" · "+r.count+" "+(r.count===1?L.one:L.many)+(mine?" · "+L.yours+": "+mine+"★":"")+(justRated?" · "+L.thanks:"");}
+  else{st.textContent=L.none;}
+}
+var cardEls=document.querySelectorAll("[data-rating]");
+var boxes=document.querySelectorAll("[data-rate-box]");
+if(!cardEls.length&&!boxes.length)return;
+var slugs=[];
+Array.prototype.forEach.call(cardEls,function(e){var s=e.getAttribute("data-rating");if(slugs.indexOf(s)<0)slugs.push(s);});
+Array.prototype.forEach.call(boxes,function(e){var s=e.getAttribute("data-rate-box");if(slugs.indexOf(s)<0)slugs.push(s);});
+function loadRatings(){
+  var chunks=[];for(var i=0;i<slugs.length;i+=40)chunks.push(slugs.slice(i,i+40));
+  return Promise.all(chunks.map(function(c){
+    return fetch(VIEWS_API+"/ratings?slugs="+encodeURIComponent(c.join(",")),{priority:"low"})
+      .then(function(r){return r.ok?r.json():{};}).catch(function(){return{};});
+  })).then(function(parts){
+    var map={};parts.forEach(function(p){for(var k in p)map[k]=p[k];});
+    requestAnimationFrame(function(){
+      Array.prototype.forEach.call(cardEls,function(e){
+        var r=map[e.getAttribute("data-rating")];
+        if(r&&r.count>0){e.textContent=starsText(r.avg)+" "+r.avg.toFixed(1)+" ("+r.count+")";e.hidden=false;}
+      });
+      Array.prototype.forEach.call(boxes,function(box){paintBox(box,map[box.getAttribute("data-rate-box")],false);});
+    });
+    return map;
+  });
+}
+if(boxes.length){loadRatings();}else{onIdle(loadRatings,2500);}
+Array.prototype.forEach.call(boxes,function(box){
+  var slug=box.getAttribute("data-rate-box");
+  paintBox(box,null,false);
+  Array.prototype.forEach.call(box.querySelectorAll(".rate-star"),function(b){
+    b.addEventListener("click",function(){
+      var stars=parseInt(b.getAttribute("data-stars"),10),prev=myRating(slug);
+      if(stars===prev)return;
+      fetch(VIEWS_API+"/rate",{method:"POST",headers:{"Content-Type":"application/json"},
+        body:JSON.stringify({slug:slug,stars:stars,prev:prev})})
+      .then(function(r){if(!r.ok)throw 0;return r.json();})
+      .then(function(r){try{localStorage.setItem("gpn-rate-"+slug,String(stars));}catch(e){}
+        paintBox(box,r,true);})
+      .catch(function(){});
+    });
+  });
+});
+})();
