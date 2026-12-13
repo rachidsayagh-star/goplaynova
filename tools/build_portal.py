@@ -106,10 +106,31 @@ LP_GUARD = """<style id="gpn-lp-guard">/* GoPlayNova long-press guard: holding b
 <script id="gpn-lp-guard-js">(function(){var S="#stage,.game-wrap,#frame,#wrap,.rally-wrap";["contextmenu","selectstart","dragstart"].forEach(function(ev){document.addEventListener(ev,function(e){var t=e.target;if(t&&t.closest&&!t.closest("input,textarea,[contenteditable]")&&t.closest(S))e.preventDefault();},true);});})();</script>
 """
 
+
+FS_EXIT = '<script id="gpn-fs-exit">(function(){var leaving=false;window.__gpnFsExitBack=function(b){if(!document.fullscreenElement)return false;var home=(b.dataset&&b.dataset.home)||b.getAttribute(\'href\')||\'../../\';var done=false,go=function(){if(!done){done=true;location.href=home}};try{var p=document.exitFullscreen();if(p&&p.then){p.then(go,go);setTimeout(go,450)}else go()}catch(_){go()}return true};document.addEventListener(\'click\',function(e){var f=e.target.closest&&e.target.closest(\'#fsBtn\');if(f&&document.fullscreenElement){e.preventDefault();e.stopPropagation();try{document.exitFullscreen()}catch(_){}return}var b=e.target.closest&&e.target.closest(\'#backBtn\');if(!b||!document.fullscreenElement)return;e.preventDefault();e.stopPropagation();window.__gpnFsExitBack(b)},true);document.addEventListener(\'fullscreenchange\',function(){if(document.fullscreenElement){try{window.history.pushState({gpnFs:1},\'\')}catch(_){}}else if(!leaving&&window.history.state&&window.history.state.gpnFs){leaving=true;window.history.back();setTimeout(function(){leaving=false},300)}});window.addEventListener(\'popstate\',function(){if(document.fullscreenElement){leaving=true;try{document.exitFullscreen()}catch(_){}setTimeout(function(){leaving=false},300)}})})();</script>'
+def ensure_fs_exit(s):
+    """Lesson L5: fullscreen exit on EVERY game (audit 2026-12-13)."""
+    if "</body>" not in s: return s
+    s = re.sub(r'<script id="gpn-fs-exit">.*?</script>\s*', "", s, flags=re.S)
+    return s.replace("</body>", FS_EXIT + "\n</body>", 1)
+BACK_LABEL = {"en":"Back","ar":"رجوع","fr":"Retour","es":"Atrás","pt":"Voltar"}
+def normalize_back(s, lang, from_dir):
+    """Lesson L18: back to language-matching home, localized label."""
+    home = rel(from_dir, home_dir(lang))
+    def fix(m):
+        tag=m.group(0)
+        tag=re.sub(r'href="[^"]*"','href="%s"'%home,tag)
+        tag=re.sub(r'data-home="[^"]*"','data-home="%s"'%home,tag)
+        if 'href=' not in tag and 'data-home=' not in tag:
+            tag=tag[:-1]+' data-home="%s">'%home
+        return re.sub(r'aria-label="[^"]*"','aria-label="%s"'%BACK_LABEL[lang],tag)
+    return re.sub(r'<(?:a|button)[^>]*id="backBtn"[^>]*>',fix,s)
 def ensure_lp_guard(s):
     """Insert the long-press guard once, just before </head>."""
-    if "gpn-lp-guard" in s or "</head>" not in s:
+    if "</head>" not in s:
         return s
+    s = re.sub(r'<style id="gpn-lp-guard">.*?</style>\s*', "", s, flags=re.S)
+    s = re.sub(r'<script id="gpn-lp-guard-js">.*?</script>\s*', "", s, flags=re.S)
     return s.replace("</head>", LP_GUARD + "</head>", 1)
 # Subway Sprint normalized 2026-12-13 (owner: ChatGPT work done, assets on
 # Cloudflare, treat it like every other game in every fix/procedure).
@@ -1531,6 +1552,7 @@ def below_stage(lang, slug, from_dir):
                   for q, a in [(ui["gq1"], g[6][lang]), (ui["gq2"], ui["ga2"]),
                                (ui["gq3"], ui["ga3"]), (ui["gq4"], ui["ga4"])])
     return f"""<!--gpn-below-->
+    {rate_box_html(lang, slug)}
     <div class="details-card"><h2>{esc(ui['details'])}</h2>{faq}</div>
     <h2 class="tags-h">{esc(ui['tags'])}</h2>
     <div class="chips">{tag_links}</div>
@@ -1595,18 +1617,11 @@ def patch_game_page(lang, slug):
     # refresh below-stage additions inside game-info (keep original h1 + long desc)
     s = re.sub(r"<!--gpn-below-->.*?<!--/gpn-below-->\s*", "", s, flags=re.S)
     s = re.sub(r"<!--gpn-extra-desc-->.*?<!--/gpn-extra-desc-->\s*", "", s, flags=re.S)
-    # rate-first (owner 2026-12-13): rating widget is the first section
-    # below the stage, before the descriptive text.
-    s = re.sub(r'<div class="rate-box" data-rate-box="[^"]*">.*?</div>\s*', "", s, flags=re.S)
-    _anchors = [a for a in ('<div class="page-under">', '<section class="game-info">') if a in s]
-    if _anchors:
-        _a = min(_anchors, key=lambda a: s.find(a))
-        s = s.replace(_a, rate_box_html(lang, slug) + "\n  " + _a, 1)
     m = re.search(r'(<section class="game-info">.*?)(\s*</section>)', s, flags=re.S)
     if m:
         s = s[:m.start()] + m.group(1).rstrip() + "\n    " + extra_desc_block(lang, slug) + "\n    " + below_stage(lang, slug, from_dir) + "\n  " + m.group(2).strip() + s[m.end():]
     else:  # page-under variant: add a game-info section before the footer
-        block = rate_box_html(lang, slug) + '\n<section class="game-info">\n    ' + below_stage(lang, slug, from_dir) + "\n  </section>\n"
+        block = '<section class="game-info">\n    ' + below_stage(lang, slug, from_dir) + "\n  </section>\n"
         if '<footer class="site-footer">' in s:
             s = s.replace('<footer class="site-footer">', block + '<footer class="site-footer">', 1)
         else:  # no footer at all (Subway Sprint): add block + footer before scripts end
@@ -1619,7 +1634,7 @@ def patch_game_page(lang, slug):
     if "portal.js" not in s:
         s = s.replace("</body>", '<script src="%s"></script>\n</body>'
                       % (rel(from_dir, "assets/js/portal.js") + JS_Q), 1)
-    write(path, ensure_lp_guard(ensure_favicon(ensure_ga(ensure_theme(s, from_dir)), from_dir)))
+    write(path, ensure_fs_exit(ensure_lp_guard(ensure_favicon(ensure_ga(ensure_theme(normalize_back(s, lang, from_dir), from_dir)), from_dir))))
 
 def patch_legal(lang, page):
     path = legal_path(lang, page)
