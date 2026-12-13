@@ -100,7 +100,7 @@ main{padding-bottom:10px}
 .row-track{display:flex;gap:14px;width:max-content}
 .row-track .card{flex:0 0 min(44vw,196px)}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(208px,1fr));gap:14px}
-.card{background:var(--panel);border:1px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column;transition:transform .15s ease,border-color .15s ease,box-shadow .15s ease}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column;transition:transform .15s ease}
 .card:hover{transform:translateY(-3px);border-color:var(--violet);box-shadow:var(--shadow)}
 .card .thumb{position:relative;display:block;overflow:hidden;aspect-ratio:4/3}
 .card .thumb img{width:100%;height:100%;display:block;object-fit:cover;transition:transform .25s ease}
@@ -213,7 +213,7 @@ main{padding-bottom:10px}
 .hero-body h2{margin:0 0 6px;font-size:clamp(28px,5.4vw,44px);font-weight:900;line-height:1.12;text-shadow:0 3px 16px rgba(0,0,0,.55)}
 .hero-body p{margin:0 0 12px;color:#e6eaff;font-size:15.5px;line-height:1.55;max-width:440px;text-shadow:0 2px 10px rgba(0,0,0,.6)}
 .hero-row{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
-.hero-play{display:inline-flex;align-items:center;gap:9px;background:linear-gradient(90deg,#22c55e,#14b8a6);color:#fff;text-decoration:none;font-weight:900;font-size:17px;border-radius:999px;padding:13px 30px;box-shadow:0 10px 26px rgba(20,184,166,.45);transition:transform .15s ease,filter .15s ease}
+.hero-play{display:inline-flex;align-items:center;gap:9px;background:linear-gradient(90deg,#22c55e,#14b8a6);color:#fff;text-decoration:none;font-weight:900;font-size:17px;border-radius:999px;padding:13px 30px;box-shadow:0 10px 26px rgba(20,184,166,.45);transition:transform .15s ease}
 .hero-play:hover{filter:brightness(1.08);transform:translateY(-2px)}
 .hero .stars{font-size:17px}
 @media (max-width:640px){
@@ -254,7 +254,7 @@ main{padding-bottom:10px}
 
 /* row scroll chevron (new players see the row scrolls sideways) */
 .row-wrap{position:relative}
-.row-arrow{position:absolute;top:50%;inset-inline-end:2px;transform:translateY(-62%);z-index:3;width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:color-mix(in srgb,var(--panel) 72%,transparent);backdrop-filter:blur(4px);color:var(--soft);cursor:pointer;display:flex;align-items:center;justify-content:center;opacity:.94;transition:opacity .2s ease,color .15s ease,border-color .15s ease}
+.row-arrow{position:absolute;top:50%;inset-inline-end:2px;transform:translateY(-62%);z-index:3;width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:color-mix(in srgb,var(--panel) 72%,transparent);backdrop-filter:blur(4px);color:var(--soft);cursor:pointer;display:flex;align-items:center;justify-content:center;opacity:.94;transition:opacity .2s ease}
 .row-arrow svg{width:22px;height:22px}
 [dir="rtl"] .row-arrow svg{transform:scaleX(-1)}
 .row-arrow:hover{color:var(--cyan-soft);border-color:var(--cyan)}
@@ -307,10 +307,10 @@ img.promo-ico{width:34px;height:34px;object-fit:contain;flex:0 0 auto;filter:dro
    fill). Brand violet->cyan gradient pill, real PNG icon, soft shadow,
    hover lift + shine sweep, press feedback, gentle entrance. */
 .all-games-cta{display:flex;justify-content:center;margin:18px 0 2px;animation:agcIn .55s cubic-bezier(.2,1.2,.3,1) both}
-.all-games-btn{position:relative;overflow:hidden;display:inline-flex;align-items:center;justify-content:center;gap:11px;width:min(520px,100%);padding:13px 26px;border-radius:999px;background:linear-gradient(100deg,#8b5cf6,#6366f1 45%,#22d3ee);color:#fff;text-decoration:none;font-weight:900;font-size:18px;line-height:1.2;box-shadow:0 12px 30px rgba(99,102,241,.42),inset 0 1px 0 rgba(255,255,255,.35);transition:transform .18s ease,box-shadow .18s ease,filter .18s ease}
-.all-games-btn::after{content:"";position:absolute;top:0;bottom:0;left:-70%;width:45%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.45),transparent);transform:skewX(-20deg);transition:left .55s ease;pointer-events:none}
+.all-games-btn{position:relative;overflow:hidden;display:inline-flex;align-items:center;justify-content:center;gap:11px;width:min(520px,100%);padding:13px 26px;border-radius:999px;background:linear-gradient(100deg,#8b5cf6,#6366f1 45%,#22d3ee);color:#fff;text-decoration:none;font-weight:900;font-size:18px;line-height:1.2;box-shadow:0 12px 30px rgba(99,102,241,.42),inset 0 1px 0 rgba(255,255,255,.35);transition:transform .18s ease}
+.all-games-btn::after{content:"";position:absolute;top:0;bottom:0;left:0;width:45%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.45),transparent);transform:translateX(-170%) skewX(-20deg);transition:transform .55s ease;pointer-events:none}
 .all-games-btn:hover{transform:translateY(-2px);filter:brightness(1.07);box-shadow:0 18px 38px rgba(99,102,241,.5),inset 0 1px 0 rgba(255,255,255,.4)}
-.all-games-btn:hover::after{left:125%}
+.all-games-btn:hover::after{transform:translateX(280%) skewX(-20deg)}
 .all-games-btn:active{transform:translateY(0) scale(.98);box-shadow:0 7px 18px rgba(99,102,241,.4)}
 .all-games-ico{width:34px;height:34px;object-fit:contain;flex:0 0 auto;filter:drop-shadow(0 2px 5px rgba(0,0,0,.35))}
 .all-games-count{background:rgba(255,255,255,.22);border:1px solid rgba(255,255,255,.35);border-radius:999px;padding:2px 10px;font-size:13.5px;font-weight:800}
@@ -320,7 +320,7 @@ img.promo-ico{width:34px;height:34px;object-fit:contain;flex:0 0 auto;filter:dro
 /* Articles (owner order 2026-12-11): BIG cards near hero-card size,
    homepage = horizontal scroll row (next card peeks, snap, side arrow),
    index = large stacked grid. Real view counts under each article. */
-.art-card{background:var(--panel);border:1px solid var(--line);border-radius:22px;overflow:hidden;display:flex;flex-direction:column;transition:transform .15s ease,border-color .15s ease,box-shadow .15s ease}
+.art-card{background:var(--panel);border:1px solid var(--line);border-radius:22px;overflow:hidden;display:flex;flex-direction:column;transition:transform .15s ease}
 .art-card:hover{transform:translateY(-3px);border-color:var(--violet);box-shadow:var(--shadow)}
 .row-track .art-card{flex:0 0 min(86vw,560px);scroll-snap-align:start}
 .row-scroll:has(.art-card){scroll-snap-type:x mandatory}
@@ -337,7 +337,7 @@ img.promo-ico{width:34px;height:34px;object-fit:contain;flex:0 0 auto;filter:dro
 .views[hidden]{display:none}
 .views svg{width:19px;height:19px;color:var(--cyan-soft)}
 .views b{color:var(--text);font-variant-numeric:tabular-nums}
-.art-read{margin-inline-start:auto;color:#fff;text-decoration:none;font-weight:800;font-size:14px;padding:8px 18px;border-radius:999px;background:linear-gradient(100deg,#8b5cf6,#6366f1 45%,#22d3ee);box-shadow:0 8px 20px rgba(99,102,241,.35);transition:transform .15s ease,filter .15s ease}
+.art-read{margin-inline-start:auto;color:#fff;text-decoration:none;font-weight:800;font-size:14px;padding:8px 18px;border-radius:999px;background:linear-gradient(100deg,#8b5cf6,#6366f1 45%,#22d3ee);box-shadow:0 8px 20px rgba(99,102,241,.35);transition:transform .15s ease}
 .art-read:hover{transform:translateY(-1px);filter:brightness(1.08)}
 .art-more{flex:0 0 min(62vw,300px);scroll-snap-align:start;border:2px dashed var(--line);border-radius:22px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;color:var(--cyan-soft);text-decoration:none;font-weight:900;font-size:19px;background:var(--bg2);padding:24px;text-align:center;transition:border-color .15s ease,transform .15s ease}
 .art-more:hover{border-color:var(--violet);transform:translateY(-3px)}
@@ -392,7 +392,7 @@ html:fullscreen .game-wrap{min-height:100dvh!important;height:100dvh!important;p
 /* Continue Playing + Favorites (owner 2026-12-13): heart toggle on every
    game card; homepage personal rows render only with real history. */
 .card{position:relative}
-.fav-btn{position:absolute;top:8px;inset-inline-end:8px;z-index:3;width:36px;height:36px;border-radius:50%;border:1px solid rgba(255,255,255,.35);background:rgba(10,12,32,.55);color:#fff;display:flex;align-items:center;justify-content:center;cursor:pointer;padding:0;-webkit-tap-highlight-color:transparent;touch-action:manipulation;transition:transform .15s ease,background .15s ease,color .15s ease}
+.fav-btn{position:absolute;top:8px;inset-inline-end:8px;z-index:3;width:36px;height:36px;border-radius:50%;border:1px solid rgba(255,255,255,.35);background:rgba(10,12,32,.55);color:#fff;display:flex;align-items:center;justify-content:center;cursor:pointer;padding:0;-webkit-tap-highlight-color:transparent;touch-action:manipulation;transition:transform .15s ease}
 .fav-btn svg{width:19px;height:19px;pointer-events:none}
 .fav-btn:hover{transform:scale(1.1)}
 .fav-btn:active{transform:scale(.94)}
