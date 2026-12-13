@@ -44,7 +44,6 @@ GA_SNIPPET = ('<script>window.dataLayer=window.dataLayer||[];'
 # Preconnect to the media origin (LCP hero + every card thumb) and dns-prefetch
 # GA; inserted in generated heads and by ensure_ga on patched game pages.
 RESOURCE_HINTS = ('<link rel="preconnect" href="' + MEDIA_BASE + '" crossorigin>\n'
-                  '<link rel="preconnect" href="https://goplaynova-views.goplaynova.workers.dev" crossorigin>\n'
                   '<link rel="dns-prefetch" href="https://www.googletagmanager.com">\n')
 
 # Shared-asset cache-busting (owner phone check 2026-12-13: hearts/counters
@@ -900,8 +899,8 @@ def card(g, lang, from_dir, lazy=True):
         '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z" fill="currentColor"/></svg>'
         '<b class="plays-n"></b><span>%s</span></span></span></div></article>'
     ) % (esc(" ".join(tags[lang]).lower()), slug, href,
-         thumb_variant_url(slug, from_dir, "card-336"),
-         thumb_variant_url(slug, from_dir, "card-336"),
+         thumb_variant_url(slug, from_dir, "card-336b"),
+         thumb_variant_url(slug, from_dir, "card-336b"),
          thumb_variant_url(slug, from_dir, "card"), img,
          esc("%s — %s" % (title, desc[lang])), ' loading="lazy" fetchpriority="low"' if lazy else ' fetchpriority="high"',
          ribbon, href, esc(title), stars_html(stars), esc(desc[lang]),
@@ -1141,7 +1140,7 @@ def footer(lang, from_dir, social=True):
 </footer>"""
 
 def scripts(from_dir):
-    return ('<script src="%s"></script>\n<script src="%s"></script>'
+    return ('<script defer src="%s"></script>\n<script defer src="%s"></script>'
             % (rel(from_dir, "assets/js/site.js") + SITE_Q, rel(from_dir, "assets/js/portal.js") + JS_Q))
 
 def read(path):
@@ -1203,11 +1202,9 @@ def head_of(path):
         s = re.sub(r'<link rel="stylesheet" href="([^"]*assets/css/style\.css\?v=[A-Za-z0-9]+)">', _trio, s, count=1)
         # hero preload (was hand-patched drift, lost on regen): rebuild exact
         fg = GAME["subway-sprint"]
-        pre = ('<link rel="preload" as="image" href="%s" imagesrcset="%s 640w, %s 768w, %s 960w, %s 1280w" '
-               'imagesizes="(max-width:640px) calc(100vw - 32px), 1148px" fetchpriority="high">'
-               % (thumb_variant_url(fg[0], "", "hero-sm"), thumb_variant_url(fg[0], "", "hero-sm"),
-                  thumb_variant_url(fg[0], "", "hero-768"), thumb_variant_url(fg[0], "", "hero"),
-                  thumb_url(fg[0], "")))
+        _hb = MEDIA_BASE + "/assets/images/subway-sprint/v8/thumbnail-hero-672.avif"
+        pre = ('<link rel="preload" as="image" type="image/avif" href="%s" imagesrcset="%s 672w" '
+               'imagesizes="(max-width:640px) calc(100vw - 32px), 1148px" fetchpriority="high">' % (_hb, _hb))
         s = re.sub(r'<link rel="preload" as="image"[^>]*>\n?', "", s)
         s = s.replace("</head>", pre + "\n</head>", 1)
     return s
@@ -1245,12 +1242,12 @@ def build_home(lang):
     ui = UI[lang]
     from_dir = home_dir(lang)
     equiv = {l: home_dir(l) for l in LANGS}
-    sel = "".join(card(GAME[s], lang, from_dir, lazy=False) for s in SELECTION[:ROW_CAP])
+    sel = "".join(card(GAME[s], lang, from_dir) for s in SELECTION[:ROW_CAP])
     if len(SELECTION) > ROW_CAP:
         sel += more_tile(lang, rel(from_dir, all_games_dir(lang)))
     fg = GAME["subway-sprint"]
     hero = f"""<section class="hero">
-    <img class="hero-art" src="{thumb_variant_url(fg[0], from_dir, 'hero-sm')}" srcset="{thumb_variant_url(fg[0], from_dir, 'hero-sm')} 640w, {thumb_variant_url(fg[0], from_dir, 'hero-768')} 768w, {thumb_variant_url(fg[0], from_dir, 'hero')} 960w, {thumb_url(fg[0], from_dir)} 1280w" sizes="(max-width:640px) calc(100vw - 32px), 1148px" alt="{esc(fg[1])}" width="960" height="540" fetchpriority="high">
+    <picture><source type="image/avif" srcset="{MEDIA_BASE}/assets/images/subway-sprint/v8/thumbnail-hero-672.avif 672w" sizes="(max-width:640px) calc(100vw - 32px), 1148px"><img class="hero-art" src="{thumb_variant_url(fg[0], from_dir, 'hero-672')}" srcset="{thumb_variant_url(fg[0], from_dir, 'hero-672')} 672w, {thumb_variant_url(fg[0], from_dir, 'hero-768')} 768w, {thumb_variant_url(fg[0], from_dir, 'hero')} 960w, {thumb_url(fg[0], from_dir)} 1280w" sizes="(max-width:640px) calc(100vw - 32px), 1148px" alt="{esc(fg[1])}" width="960" height="540" fetchpriority="high"></picture>
     <div class="hero-shade" aria-hidden="true"></div>
     <div class="hero-body">
       <span class="hero-kicker">★ {esc(ui['featured'])}</span>
