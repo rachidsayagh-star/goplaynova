@@ -444,3 +444,28 @@ html:fullscreen .game-wrap{min-height:100dvh!important;height:100dvh!important;p
 :root[data-theme="light"] .details-card{background:var(--bg2)!important;border-color:var(--line)!important}
 :root[data-theme="light"] .details-card h3{color:var(--cyan-soft)!important}
 :root[data-theme="light"] .seo details{background:var(--panel2)!important;border-color:var(--line)!important;color:var(--soft)!important}
+
+/* Related/Popular/New cards shield (owner 2026-12-13: cards squeezed into
+   narrow pills on game pages). Root cause: game inline <style> sits AFTER
+   this sheet and reuses generic class names (.grid level select 6 columns,
+   .card, .thumb 64px, .stars 42px), overriding portal card layout below
+   the stage. Scope portal cards under .game-info .tab-panel with
+   !important so no game inline style can distort them. Lesson: generic
+   class names in game inline CSS collide with portal classes. */
+.game-info .tabs{display:flex!important;flex-wrap:wrap!important;gap:8px!important;height:auto!important;background:transparent!important;padding:0!important}
+.game-info .tab-panel .grid{display:grid!important;grid-template-columns:repeat(auto-fill,minmax(208px,1fr))!important;gap:14px!important;max-height:none!important;overflow:visible!important;width:auto!important;padding:0!important}
+@media (max-width:560px){
+  .game-info .tab-panel .grid{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:11px!important}
+}
+.game-info .tab-panel .card{position:relative!important;left:auto!important;top:auto!important;width:auto!important;height:auto!important;max-width:none!important;aspect-ratio:auto!important;background:var(--panel)!important;color:var(--text)!important;border:1px solid var(--line)!important;border-radius:18px!important;padding:0!important;display:flex!important;flex-direction:column!important;align-items:stretch!important;text-align:start!important;overflow:hidden!important;animation:none!important}
+.game-info .tab-panel .card .thumb{position:relative!important;display:block!important;width:auto!important;height:auto!important;aspect-ratio:4/3!important;overflow:hidden!important;border-radius:0!important;background:none!important;filter:none!important;flex:none!important}
+.game-info .tab-panel .card .thumb img{width:100%!important;height:100%!important;display:block!important;object-fit:cover!important;border-radius:0!important}
+.game-info .tab-panel .card-body{padding:11px 13px 13px!important;display:flex!important;flex-direction:column!important;gap:5px!important;flex:1!important;align-items:flex-start!important}
+.game-info .tab-panel .card-body h3{margin:0!important;font-size:16.5px!important;white-space:nowrap!important;overflow:hidden!important;text-overflow:ellipsis!important;max-width:100%!important;color:var(--text)!important}
+.game-info .tab-panel .card-body p{margin:0!important;color:var(--soft)!important;font-size:13.5px!important;line-height:1.45!important;display:-webkit-box!important;-webkit-line-clamp:1!important;-webkit-box-orient:vertical!important;overflow:hidden!important;min-height:1.45em!important}
+.game-info .tab-panel .stars{color:var(--gold)!important;font-size:14px!important;letter-spacing:2px!important;line-height:1!important;text-shadow:none!important}
+:root[data-theme="light"] .game-info .tab-panel .stars{color:#d9930d!important}
+.game-info .tab-panel .card-meta{display:flex!important;align-items:center!important;gap:8px!important;flex-wrap:wrap!important}
+.game-info .tab-panel .cat-tag{background:var(--bg2)!important;border:1px solid var(--line)!important;color:var(--violet-soft)!important;border-radius:999px!important;padding:2px 10px!important;font-size:12px!important;font-weight:700!important;white-space:nowrap!important}
+.game-info .tab-panel .plays{display:inline-flex!important;align-items:center!important;gap:5px!important;color:var(--muted)!important;font-size:12.5px!important;font-weight:700!important;white-space:nowrap!important}
+.game-info .tab-panel .plays[hidden]{display:none!important}

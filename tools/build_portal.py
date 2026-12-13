@@ -1503,7 +1503,9 @@ def below_stage(lang, slug, from_dir):
     tab_btns = "".join('<button class="tab-btn%s" type="button" role="tab" data-tab="%s" aria-selected="%s">%s</button>'
                        % (" active" if i == 0 else "", k, "true" if i == 0 else "false", esc(label))
                        for i, (k, label, _) in enumerate(tabs))
-    tab_panels = "".join('<div class="tab-panel" data-panel="%s"%s><div class="grid">%s</div></div>'
+    # related-grid: game inline CSS reuses .grid/.card/.thumb/.stars and
+    # sits after style.css; shield rules in style.css scope .tab-panel cards.
+    tab_panels = "".join('<div class="tab-panel" data-panel="%s"%s><div class="grid related-grid">%s</div></div>'
                          % (k, "" if i == 0 else " hidden", cards)
                          for i, (k, label, cards) in enumerate(tabs))
     faq = "".join("<h3>%s</h3><p>%s</p>" % (esc(q.format(title=title)), esc(a.format(title=title)))
