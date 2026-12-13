@@ -413,14 +413,27 @@ function draw(){
   ctx.drawImage(bg,(canvas.width-bg.naturalWidth*s)/2,(canvas.height-bg.naturalHeight*s)/2,bg.naturalWidth*s,bg.naturalHeight*s);}
  ctx.fillStyle="rgba(4,40,18,.35)";ctx.fillRect(0,0,canvas.width,canvas.height);
  ctx.setTransform(sx,0,0,sy,0,0);
- /* fairway */
+ /* fairway: the scenic course art stays as the rim/backdrop only.
+    The playing surface is the ground-green area cropped from that same
+    artwork, so the cup, flag base, tee and ball always sit ON the green
+    and never over trees, sky or water painted in the scenery. */
  var grad=ctx.createLinearGradient(0,0,0,C.H);grad.addColorStop(0,"#3fae4e");grad.addColorStop(1,"#2b8a3e");
- rr(8,8,C.W-16,C.H-16,26);ctx.fillStyle=grad;ctx.fill();
- ctx.save();rr(8,8,C.W-16,C.H-16,26);ctx.clip();
- if(bg.complete&&bg.naturalWidth)ctx.drawImage(bg,0,0,C.W,C.H);
- ctx.fillStyle="rgba(34,150,64,.52)";ctx.fillRect(8,8,C.W-16,C.H-16);
+ rr(14,14,C.W-28,C.H-28,26);ctx.fillStyle=grad;ctx.fill();
+ ctx.save();rr(14,14,C.W-28,C.H-28,26);ctx.clip();
+ if(bg.complete&&bg.naturalWidth){var bw=bg.naturalWidth,bh=bg.naturalHeight;
+  ctx.drawImage(bg,bw*0.45,bh*0.46,bw*0.10,bh*0.14,14,14,C.W-28,C.H-28);}
  ctx.fillStyle="rgba(255,255,255,.07)";
- for(var i=0;i<6;i++)if(i%2===0)ctx.fillRect(8+i*(C.W-16)/6,8,(C.W-16)/6,C.H-16);
+ for(var i=0;i<6;i++)if(i%2===0)ctx.fillRect(14+i*(C.W-28)/6,14,(C.W-28)/6,C.H-28);
+ var vg=ctx.createRadialGradient(C.W/2,C.H/2,C.H*0.28,C.W/2,C.H/2,C.H*0.72);
+ vg.addColorStop(0,"rgba(0,0,0,0)");vg.addColorStop(1,"rgba(0,40,16,.28)");
+ ctx.fillStyle=vg;ctx.fillRect(14,14,C.W-28,C.H-28);
+ /* putting green around the cup + tee box: both grounded on the surface */
+ ctx.beginPath();ctx.ellipse(h.hole.x,h.hole.y,48,36,0,0,Math.PI*2);
+ ctx.fillStyle="rgba(255,255,220,.14)";ctx.fill();
+ ctx.strokeStyle="rgba(255,255,255,.28)";ctx.lineWidth=2;ctx.stroke();
+ ctx.beginPath();ctx.ellipse(h.tee.x,h.tee.y,36,26,0,0,Math.PI*2);
+ ctx.fillStyle="rgba(255,255,220,.11)";ctx.fill();
+ ctx.strokeStyle="rgba(255,255,255,.22)";ctx.stroke();
  /* slopes */
  h.slopes.forEach(function(sl){
   ctx.beginPath();ctx.ellipse(sl.x,sl.y,sl.rx,sl.ry,0,0,Math.PI*2);
@@ -433,10 +446,11 @@ function draw(){
    ctx.beginPath();ctx.moveTo(9,0);ctx.lineTo(-6,-7);ctx.lineTo(-6,7);ctx.closePath();ctx.fill();ctx.restore();}
  });
  /* sand + water sprites */
- h.sands.forEach(function(e){var im=IMG.sand;if(im.complete)ctx.drawImage(im,e.x-e.rx,e.y-e.ry,e.rx*2,e.ry*2);});
- h.waters.forEach(function(e){var im=IMG.water;if(im.complete)ctx.drawImage(im,e.x-e.rx,e.y-e.ry,e.rx*2,e.ry*2);});
+ h.sands.forEach(function(e){var im=IMG.sand;if(im.complete&&im.naturalWidth)ctx.drawImage(im,e.x-e.rx,e.y-e.ry,e.rx*2,e.ry*2);});
+ h.waters.forEach(function(e){var im=IMG.water;if(im.complete&&im.naturalWidth)ctx.drawImage(im,e.x-e.rx,e.y-e.ry,e.rx*2,e.ry*2);});
  /* tee marker */
  ctx.beginPath();ctx.arc(h.tee.x,h.tee.y,13,0,Math.PI*2);
+ ctx.fillStyle="rgba(255,255,255,.18)";ctx.fill();
  ctx.strokeStyle="rgba(255,255,255,.75)";ctx.lineWidth=2.5;ctx.setLineDash([5,4]);ctx.stroke();ctx.setLineDash([]);
  /* walls: wooden bridge planks */
  h.walls.forEach(function(w){
@@ -448,13 +462,13 @@ function draw(){
  });
  /* hole + flag grounded */
  var him=IMG.hole;
- ctx.beginPath();ctx.ellipse(h.hole.x,h.hole.y+4,17,7,0,0,Math.PI*2);ctx.fillStyle="rgba(0,0,0,.35)";ctx.fill();
- if(him.complete)ctx.drawImage(him,h.hole.x-19,h.hole.y-19,38,38);
+ ctx.beginPath();ctx.ellipse(h.hole.x,h.hole.y+5,18,7.5,0,0,Math.PI*2);ctx.fillStyle="rgba(0,0,0,.45)";ctx.fill();
+ if(him.complete&&him.naturalWidth)ctx.drawImage(him,h.hole.x-19,h.hole.y-19,38,38);
  /* trees / rocks with contact shadow */
  h.trees.forEach(function(t){
   ctx.beginPath();ctx.ellipse(t.x,t.y+t.r*0.82,t.r*0.95,t.r*0.34,0,0,Math.PI*2);
   ctx.fillStyle="rgba(0,0,0,.32)";ctx.fill();
-  var im=IMG[t.kind];if(im.complete)ctx.drawImage(im,t.x-t.r*1.35,t.y-t.r*1.35,t.r*2.7,t.r*2.7);
+  var im=IMG[t.kind];if(im.complete&&im.naturalWidth)ctx.drawImage(im,t.x-t.r*1.35,t.y-t.r*1.35,t.r*2.7,t.r*2.7);
  });
  /* aim preview dots */
  if(G.aim&&G.aim.power>40){
@@ -470,16 +484,19 @@ function draw(){
   ctx.beginPath();ctx.ellipse(G.ball.x+3,G.ball.y+8,10,4.5,0,0,Math.PI*2);
   ctx.fillStyle="rgba(0,0,0,.38)";ctx.fill();
   var bim=IMG[C.BALLS[save.ball]||C.BALLS[0]];
-  if(bim.complete){ctx.save();ctx.translate(G.ball.x,G.ball.y);ctx.rotate(G.roll);
+  if(bim.complete&&bim.naturalWidth){ctx.save();ctx.translate(G.ball.x,G.ball.y);ctx.rotate(G.roll);
    ctx.drawImage(bim,-12,-12,24,24);ctx.restore();}
   else{ctx.beginPath();ctx.arc(G.ball.x,G.ball.y,10,0,Math.PI*2);ctx.fillStyle="#fff";ctx.fill();}
  }
- /* flag above ball layer, pole base at hole center */
- var fim=IMG.flag;
- if(fim.complete)ctx.drawImage(fim,h.hole.x-5,h.hole.y-56,34,56);
  ctx.restore();
+ /* flag above ball layer (unclipped so the cloth is never cut by the
+    fairway edge), pole base planted at the cup center, with pole shadow */
+ ctx.beginPath();ctx.ellipse(h.hole.x+7,h.hole.y+6,13,4,0.35,0,Math.PI*2);
+ ctx.fillStyle="rgba(0,0,0,.28)";ctx.fill();
+ var fim=IMG.flag;
+ if(fim.complete&&fim.naturalWidth)ctx.drawImage(fim,h.hole.x-5,h.hole.y-56,34,56);
  /* fairway border */
- rr(8,8,C.W-16,C.H-16,26);ctx.strokeStyle="rgba(255,255,255,.55)";ctx.lineWidth=3;ctx.stroke();
+ rr(14,14,C.W-28,C.H-28,26);ctx.strokeStyle="rgba(255,255,255,.55)";ctx.lineWidth=3;ctx.stroke();
 }
 function putt(angle,power){
  if(G.animating||G.done)return;
