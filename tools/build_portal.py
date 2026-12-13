@@ -9,6 +9,7 @@ portal.js include are managed here.
 
 Run from repo root:  python3 tools/build_portal.py
 """
+import hashlib
 import html
 import json
 import os
@@ -27,6 +28,19 @@ GA_SNIPPET = ('<script async src="https://www.googletagmanager.com/gtag/js?id=%s
               "<script>window.dataLayer=window.dataLayer||[];"
               "function gtag(){dataLayer.push(arguments);}"
               "gtag('js',new Date());gtag('config','%s');</script>\n" % (GA_ID, GA_ID))
+
+# Shared-asset cache-busting (owner phone check 2026-12-13: hearts/counters
+# invisible because pages pointed at old ?v= while portal.js/style.css had
+# changed). Version = content hash, computed at build time, so any change to
+# a shared asset automatically busts phone cache on regenerated pages.
+# After editing portal.js/style.css/site.js WITHOUT a full regen, run
+# tools/bump_asset_versions.py to rewrite the query on every page.
+def _asset_q(relpath):
+    with open(os.path.join(ROOT, relpath), "rb") as f:
+        return "?v=" + hashlib.sha256(f.read()).hexdigest()[:8]
+CSS_Q = _asset_q("assets/css/style.css")
+JS_Q = _asset_q("assets/js/portal.js")
+SITE_Q = _asset_q("assets/js/site.js")
 
 def ensure_ga(s):
     """Insert the GA4 snippet once, just before </head>."""
@@ -1029,7 +1043,7 @@ def footer(lang, from_dir, social=True):
 
 def scripts(from_dir):
     return ('<script src="%s"></script>\n<script src="%s"></script>'
-            % (rel(from_dir, "assets/js/site.js"), rel(from_dir, "assets/js/portal.js") + "?v=9"))
+            % (rel(from_dir, "assets/js/site.js") + SITE_Q, rel(from_dir, "assets/js/portal.js") + JS_Q))
 
 def read(path):
     with open(os.path.join(ROOT, path), encoding="utf-8") as f:
@@ -1221,7 +1235,7 @@ def build_category(lang, cat):
 <meta name="twitter:image" content="{og_img}">
 {favicon_links(from_dir)}
 <script>(function(){{try{{if(localStorage.getItem('gpn-theme')==='light')document.documentElement.setAttribute('data-theme','light');}}catch(e){{}}}})();</script>
-<link rel="stylesheet" href="{rel(from_dir, 'assets/css/style.css')}?v=18">
+<link rel="stylesheet" href="{rel(from_dir, 'assets/css/style.css')}{CSS_Q}">
 <script type="application/ld+json">{ld}</script>
 <link rel="manifest" href="{rel(from_dir, 'manifest.json')}">
 <meta name="theme-color" content="#0b1026">
@@ -1309,7 +1323,7 @@ def refresh_hreflang(s, equiv):
         if 'hreflang="x-default"' not in s else s
 
 def version_css(s):
-    return re.sub(r'(assets/css/style.css)(\?v=\d+)?"', r'\1?v=18"', s)
+    return re.sub(r'(assets/css/style.css)(\?v=[A-Za-z0-9]+)?"', r'\1' + CSS_Q + '"', s)
 
 
 def ensure_root_links(s, from_dir):
@@ -1318,10 +1332,10 @@ def ensure_root_links(s, from_dir):
     which 404s manifest/CSS/portal.js - Mahjong Temple, 2026-12-12)."""
     s = re.sub(r'href="(?:\.\./)*manifest\.json"',
                'href="%s"' % rel(from_dir, "manifest.json"), s)
-    s = re.sub(r'href="(?:\.\./)*assets/css/style\.css(?:\?v=\d+)?"',
-               'href="%s?v=18"' % rel(from_dir, "assets/css/style.css"), s)
-    s = re.sub(r'src="(?:\.\./)*assets/js/portal\.js(?:\?v=\d+)?"',
-               'src="%s?v=9"' % rel(from_dir, "assets/js/portal.js"), s)
+    s = re.sub(r'href="(?:\.\./)*assets/css/style\.css(?:\?v=[A-Za-z0-9]+)?"',
+               'href="%s' + CSS_Q + '"' % rel(from_dir, "assets/css/style.css"), s)
+    s = re.sub(r'src="(?:\.\./)*assets/js/portal\.js(?:\?v=[A-Za-z0-9]+)?"',
+               'src="%s' + JS_Q + '"' % rel(from_dir, "assets/js/portal.js"), s)
     return s
 
 def patch_game_page(lang, slug):
@@ -1343,11 +1357,11 @@ def patch_game_page(lang, slug):
     # footer
     s = re.sub(r'<footer class="site-footer">.*?</footer>',
                lambda _: footer(lang, from_dir, social=False), s, count=1, flags=re.S)
-    s = re.sub(r'(assets/js/portal\.js)(\?v=\d+)?"', r'\1?v=9"', s)
+    s = re.sub(r'(assets/js/portal\.js)(\?v=[A-Za-z0-9]+)?"', r'\1' + JS_Q + '"', s)
     # portal.js include (tabs) — once
     if "portal.js" not in s:
         s = s.replace("</body>", '<script src="%s"></script>\n</body>'
-                      % (rel(from_dir, "assets/js/portal.js") + "?v=9"), 1)
+                      % (rel(from_dir, "assets/js/portal.js") + JS_Q), 1)
     write(path, ensure_favicon(ensure_ga(s), from_dir))
 
 def patch_legal(lang, page):
@@ -1361,10 +1375,10 @@ def patch_legal(lang, page):
                lambda _: chrome(lang, from_dir, equiv) + "\n", s, count=1, flags=re.S)
     s = re.sub(r'<footer class="site-footer">.*?</footer>', lambda _: footer(lang, from_dir),
                s, count=1, flags=re.S)
-    s = re.sub(r'(assets/js/portal\.js)(\?v=\d+)?"', r'\1?v=9"', s)
+    s = re.sub(r'(assets/js/portal\.js)(\?v=[A-Za-z0-9]+)?"', r'\1' + JS_Q + '"', s)
     if "portal.js" not in s:
         s = s.replace("</body>", '<script src="%s"></script>\n</body>'
-                      % (rel(from_dir, "assets/js/portal.js") + "?v=9"), 1)
+                      % (rel(from_dir, "assets/js/portal.js") + JS_Q), 1)
     write(path, ensure_favicon(ensure_ga(s), from_dir))
 
 def article_head(lang, from_dir, equiv, title, desc, og_img, ld, og_type="website"):
@@ -1391,7 +1405,7 @@ def article_head(lang, from_dir, equiv, title, desc, og_img, ld, og_type="websit
 <meta name="twitter:image" content="{og_img}">
 {favicon_links(from_dir)}
 <script>(function(){{try{{if(localStorage.getItem('gpn-theme')==='light')document.documentElement.setAttribute('data-theme','light');}}catch(e){{}}}})();</script>
-<link rel="stylesheet" href="{rel(from_dir, 'assets/css/style.css')}?v=18">
+<link rel="stylesheet" href="{rel(from_dir, 'assets/css/style.css')}{CSS_Q}">
 <script type="application/ld+json">{ld}</script>
 <link rel="manifest" href="{rel(from_dir, 'manifest.json')}">
 <meta name="theme-color" content="#0b1026">
