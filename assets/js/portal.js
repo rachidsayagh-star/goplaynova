@@ -317,6 +317,88 @@
         }
     }).catch(function () {});
   }
+  /* ---------- small live play stats (owner 2026-12-13) ----------
+     Total plays (sum of every game) + most-played game, real counter
+     numbers only. Small pills: drawer bottom above the drawer footer,
+     and under the homepage Most Played heading. Hidden if API fails. */
+  var statsLabels = {
+    en: { total: "Total plays", top: "Most played", visitors: "Site visitors" },
+    ar: { total: "\u0625\u062c\u0645\u0627\u0644\u064a \u0645\u0631\u0627\u062a \u0627\u0644\u0644\u0639\u0628", top: "\u0627\u0644\u0623\u0643\u062b\u0631 \u0644\u0639\u0628\u064b\u0627", visitors: "\u0632\u0648\u0627\u0631 \u0627\u0644\u0645\u0648\u0642\u0639" },
+    fr: { total: "Parties au total", top: "Le plus joué", visitors: "Visiteurs du site" },
+    es: { total: "Partidas totales", top: "El más jugado", visitors: "Visitantes del sitio" },
+    pt: { total: "Jogadas no total", top: "O mais jogado", visitors: "Visitantes do site" }
+  };
+  (function playStats() {
+    var idxEl = document.getElementById("gpn-search-index");
+    if (!idxEl) return;
+    var games = [];
+    try {
+      JSON.parse(idxEl.textContent).forEach(function (g) {
+        var m = /games\/([a-z0-9-]+)\//.exec(g.h || "");
+        if (m) games.push({ slug: m[1], title: g.t || m[1], href: g.h });
+      });
+    } catch (e) { return; }
+    if (!games.length) return;
+    var spots = [];
+    var d = document.querySelector(".play-stats-drawer");
+    if (!d) {
+      var drawerFoot = document.querySelector(".drawer-foot");
+      if (drawerFoot) {
+        d = document.createElement("div");
+        d.className = "play-stats play-stats-drawer"; d.hidden = true;
+        drawerFoot.parentNode.insertBefore(d, drawerFoot);
+      }
+    }
+    if (d) spots.push(d);
+    var h = document.querySelector("#most-played .play-stats");
+    if (!h) {
+      var mpHead = document.querySelector("#most-played .section-head");
+      if (mpHead) {
+        h = document.createElement("div");
+        h.className = "play-stats"; h.hidden = true;
+        mpHead.appendChild(h);
+      }
+    }
+    if (h) spots.push(h);
+    if (!spots.length) return;
+    /* Site visitors: anonymous, counted ONCE per browser via a
+       localStorage flag (no personal data). Starts at deployment —
+       no backfilled/invented past visitors. */
+    try {
+      if (!localStorage.getItem("gpn-visitor-counted")) {
+        localStorage.setItem("gpn-visitor-counted", "1");
+        fetch(VIEWS_API + "/hit", { method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ slug: "site-visitor" }) }).catch(function () {});
+      }
+    } catch (e) {}
+    fetchCounts(games.map(function (g) { return "game-" + g.slug; })
+      .concat(["site-visitor"]))
+      .then(function (map) {
+        var total = 0, top = null;
+        games.forEach(function (g) {
+          var n = map["game-" + g.slug];
+          if (typeof n !== "number") return;
+          total += n;
+          if (!top || n > top.n) top = { g: g, n: n };
+        });
+        if (!top) return;
+        var L = statsLabels[document.documentElement.lang] || statsLabels.en;
+        spots.forEach(function (el) {
+          el.innerHTML =
+            '<span class="stat-pill">\u25b6 ' + L.total +
+            ' <b>' + fmtN(total) + "</b></span>" +
+            '<a class="stat-pill stat-top" href="' + top.g.href + '">\u2605 ' +
+            L.top + ": " + top.g.title + " <b>" + fmtN(top.n) + "</b></a>" +
+            (typeof map["site-visitor"] === "number"
+              ? '<span class="stat-pill">\u25cf ' + L.visitors +
+                ' <b>' + fmtN(map["site-visitor"]) + "</b></span>"
+              : "");
+          el.hidden = false;
+        });
+      }).catch(function () { /* stay hidden, never fake */ });
+  })();
+
   /* Count one play per session when a game page opens. */
   var gm = location.pathname.match(/\/games\/([a-z0-9-]+)\//);
   if (gm) {
