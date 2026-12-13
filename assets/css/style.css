@@ -305,11 +305,61 @@ main{padding-bottom:10px}
   .hero-body{height:146px;padding:9px 13px 11px;margin:8px;width:calc(100% - 16px)}
   .hero-body h2{font-size:20px}
   .hero-body p{font-size:13px;margin-bottom:8px}
-  .hero-play{font-size:15px;padding:10px 24px}
+  .hero-play{font-size:14.5px;padding:9px 18px}
   .hero-kicker{font-size:10.5px;padding:1px 8px}
 }
 @media (prefers-reduced-motion:reduce){
   .hero-track{transition:none}
+}
+
+/* Split featured card (owner 2026-12-13 18:45): image on top, info
+   attached directly below it as ONE card — no overlay panel on the
+   artwork, shorter image so the section takes less space. Root cause of
+   the empty panels: the old fixed-height (146px) flex panel squeezed
+   h2/p to 2px whenever rating+plays chips wrapped the action row to two
+   lines (overflow:hidden flex items may shrink to zero). Info height is
+   now auto with a minimum, text never shrinks, equal slide heights via
+   stretch + flex:1 info. */
+.hero{aspect-ratio:auto;min-height:0;display:block;background:var(--panel)}
+.hero-carousel .hero-track{position:relative;inset:auto;height:auto;align-items:stretch}
+.hero-slide{flex-direction:column;align-items:stretch;height:auto;background:var(--panel)}
+.hero-slide picture{display:block}
+.hero img.hero-art{position:static;display:block;width:100%;
+  height:min(280px,40vw);object-fit:cover}
+.hero-shade{display:none}
+.hero-body{width:100%;max-width:none;margin:0;height:auto;min-height:140px;min-width:0;overflow:hidden;
+  flex:1 1 auto;justify-content:flex-start;background:var(--panel);
+  color:var(--text);border:0;border-top:1px solid var(--line);
+  border-radius:0;box-shadow:none;
+  -webkit-backdrop-filter:none;backdrop-filter:none;
+  padding:10px 16px 12px}
+.hero-kicker{align-self:flex-start;margin-bottom:5px}
+.hero-body h2{color:var(--text);flex:0 0 auto;unicode-bidi:plaintext;
+  font-size:clamp(20px,4vw,27px);margin:0 0 3px}
+.hero-body p{color:var(--soft);flex:0 0 auto;unicode-bidi:plaintext;
+  margin:0}
+.hero-row{margin-top:auto;padding-top:9px;gap:7px;flex-wrap:nowrap;min-width:0}
+.hero-play,.hero .stars,.hero .plays{white-space:nowrap}
+.hero-play{font-size:15.5px;padding:11px 28px}
+.hero .stars,.hero .plays{background:var(--panel2);
+  border:1px solid var(--line);color:var(--text);
+  padding:6px 11px;font-size:13px}
+.hero .plays,.hero .plays b,.hero .plays svg{color:var(--text)}
+.hero .stars{color:var(--gold);letter-spacing:.5px;flex:0 1 auto;overflow:hidden;text-overflow:ellipsis}
+.hero .plays{flex:0 1 auto;overflow:hidden}
+.hero-play{flex:0 0 auto}
+:root[data-theme="light"] .hero .stars{color:#a86a00}
+.hero-arrow{top:calc(min(280px,40vw)/2);transform:translateY(-50%)}
+.hero-dots{top:12px;bottom:auto}
+@media (max-width:640px){
+  .hero{min-height:0}
+  .hero img.hero-art{height:40vw}
+  .hero-arrow{top:20vw}
+  .hero-body{min-height:140px;padding:10px 14px 12px;margin:0;width:100%}
+  .hero-body h2{font-size:20px}
+  .hero-body p{font-size:13px}
+  .hero-play{font-size:14.5px;padding:9px 18px}
+  .hero .stars,.hero .plays{padding:5px 8px;font-size:12px}
 }
 
 /* responsive */
