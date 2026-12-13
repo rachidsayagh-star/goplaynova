@@ -148,7 +148,7 @@
     <span class="cap" id="strokesCap"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/nova-golf-greens/putter.png" alt=""><span id="strokesN">0</span></span>
     <span class="cap" id="parCap"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/nova-golf-greens/flag.png" alt=""><span id="parN">Par 2</span></span>
    </div>
-   <div id="boardWrap"><canvas id="gameCanvas" dir="ltr"></canvas><div id="powerWrap"><div id="powerBar"></div></div></div>
+   <div id="boardWrap"><canvas id="gameCanvas" dir="ltr"></canvas><div id="powerWrap" dir="ltr"><div id="powerBar"></div></div></div>
   </div>
   <div id="controls">
    <button class="ctl-btn" id="guideBtn"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/nova-golf-greens/target.png" alt=""><span data-t="guide"></span></button>
@@ -328,6 +328,15 @@ function simulate(holeDef,sx,sy,angle,power,wantPath){
  if(path)path.push([x,y]);
  return {x:x,y:y,sunk:false,water:false,bounces:bounces,path:path,steps:steps};
 }
+/* Slingshot aim: drag AWAY from the target, ball launches opposite the
+   finger. One pure function feeds preview, power bar and launch, so all
+   three always agree. Dead zone only for tap jitter; any real drag putts. */
+function aimFromDrag(sx,sy,px,py){
+ var dx=sx-px,dy=sy-py,d=Math.sqrt(dx*dx+dy*dy);
+ if(d<12)return null;
+ return {angle:Math.atan2(dy,dx),power:Math.min(MAXP,60+(d-12)*2.7),
+  dx:dx,dy:dy,d:d,fx:px,fy:py};
+}
 function starsFor(par,strokes){
  if(strokes<=par)return 3;
  if(strokes<=par+2)return 2;
@@ -338,7 +347,7 @@ function scoreFor(par,strokes,hints){
 }
 g.GreensCore={W:W,H:H,BR:BR,HR:HR,MAXP:MAXP,COURSES:COURSES,BALLS:BALLS,rng:rng,hash:hash,
  courseOf:courseOf,makeHole:makeHole,levelHole:levelHole,dailyHole:dailyHole,zenHole:zenHole,
- simulate:simulate,starsFor:starsFor,scoreFor:scoreFor,inEllipse:inEllipse,TOTAL:90};
+ simulate:simulate,aimFromDrag:aimFromDrag,starsFor:starsFor,scoreFor:scoreFor,inEllipse:inEllipse,TOTAL:90};
 })(typeof window!=="undefined"?window:globalThis);
 
 </script>
@@ -470,15 +479,6 @@ function draw(){
   ctx.fillStyle="rgba(0,0,0,.32)";ctx.fill();
   var im=IMG[t.kind];if(im.complete&&im.naturalWidth)ctx.drawImage(im,t.x-t.r*1.35,t.y-t.r*1.35,t.r*2.7,t.r*2.7);
  });
- /* aim preview dots */
- if(G.aim&&G.aim.power>40){
-  var res=C.simulate(h,G.ball.x,G.ball.y,G.aim.angle,G.aim.power,true);
-  var pts=res.path||[],limit=G.guide?pts.length:Math.min(pts.length,16);
-  for(i=2;i<limit;i+=2){var p=pts[i];
-   ctx.beginPath();ctx.arc(p[0],p[1],4.6,0,Math.PI*2);
-   ctx.fillStyle=res.sunk?"rgba(255,217,77,.95)":"rgba(255,255,255,.92)";ctx.fill();
-   ctx.strokeStyle="rgba(10,80,35,.8)";ctx.lineWidth=1.2;ctx.stroke();}
- }
  /* ball shadow + ball */
  if(!G.done||G.animating){
   ctx.beginPath();ctx.ellipse(G.ball.x+3,G.ball.y+8,10,4.5,0,0,Math.PI*2);
@@ -487,6 +487,34 @@ function draw(){
   if(bim.complete&&bim.naturalWidth){ctx.save();ctx.translate(G.ball.x,G.ball.y);ctx.rotate(G.roll);
    ctx.drawImage(bim,-12,-12,24,24);ctx.restore();}
   else{ctx.beginPath();ctx.arc(G.ball.x,G.ball.y,10,0,Math.PI*2);ctx.fillStyle="#fff";ctx.fill();}
+ }
+ /* aim layer ABOVE the ball: elastic band to the finger, direction arrow
+    and preview dots starting clear of ball+finger, all from the same
+    angle/power the launch will use */
+ if(G.aim){
+  var ax=Math.cos(G.aim.angle),ay=Math.sin(G.aim.angle);
+  ctx.beginPath();ctx.arc(G.ball.x,G.ball.y,16,0,Math.PI*2);
+  ctx.strokeStyle="rgba(255,217,77,.95)";ctx.lineWidth=2.5;ctx.stroke();
+  ctx.beginPath();ctx.moveTo(G.ball.x,G.ball.y);ctx.lineTo(G.aim.fx,G.aim.fy);
+  ctx.strokeStyle="rgba(255,140,0,.85)";ctx.lineWidth=3;ctx.setLineDash([6,5]);ctx.stroke();ctx.setLineDash([]);
+  ctx.beginPath();ctx.arc(G.aim.fx,G.aim.fy,9,0,Math.PI*2);
+  ctx.strokeStyle="rgba(255,140,0,.9)";ctx.lineWidth=2.5;ctx.stroke();
+  var res=C.simulate(h,G.ball.x,G.ball.y,G.aim.angle,G.aim.power,true);
+  var pts=res.path||[],limit=G.guide?pts.length:Math.min(pts.length,22);
+  for(i=1;i<limit;i++){
+   var p=pts[i];
+   if(Math.hypot(p[0]-G.ball.x,p[1]-G.ball.y)<22)continue;
+   ctx.beginPath();ctx.arc(p[0],p[1],5,0,Math.PI*2);
+   ctx.fillStyle=res.sunk?"rgba(255,217,77,.98)":"rgba(255,255,255,.95)";ctx.fill();
+   ctx.strokeStyle="rgba(10,80,35,.85)";ctx.lineWidth=1.4;ctx.stroke();}
+  var alen=40+G.aim.power/C.MAXP*44;
+  var ex=G.ball.x+ax*alen,ey=G.ball.y+ay*alen;
+  ctx.beginPath();ctx.moveTo(G.ball.x+ax*18,G.ball.y+ay*18);ctx.lineTo(ex,ey);
+  ctx.strokeStyle="rgba(255,217,77,.95)";ctx.lineWidth=4;ctx.lineCap="round";ctx.stroke();
+  ctx.save();ctx.translate(ex,ey);ctx.rotate(G.aim.angle);
+  ctx.beginPath();ctx.moveTo(11,0);ctx.lineTo(-7,-8);ctx.lineTo(-7,8);ctx.closePath();
+  ctx.fillStyle="rgba(255,217,77,.98)";ctx.fill();
+  ctx.strokeStyle="rgba(10,80,35,.85)";ctx.lineWidth=1.4;ctx.stroke();ctx.restore();
  }
  ctx.restore();
  /* flag above ball layer (unclipped so the cloth is never cut by the
@@ -533,27 +561,36 @@ function putt(angle,power){
  requestAnimationFrame(frame);
 }
 /* drag-back aiming */
-var dragStart=null;
+var dragStart=null,dragSmooth=null,aimHist=[];
 function toField(e){var r=canvas.getBoundingClientRect();
  return {x:(e.clientX-r.left)/r.width*C.W,y:(e.clientY-r.top)/r.height*C.H};}
 canvas.addEventListener("pointerdown",function(e){
  if(G.animating||G.done)return;e.preventDefault();
  canvas.setPointerCapture&&e.pointerId!==undefined&&canvas.setPointerCapture(e.pointerId);
- dragStart=toField(e);G.aim=null;});
+ dragStart=toField(e);dragSmooth=null;aimHist=[];G.aim=null;});
 canvas.addEventListener("pointermove",function(e){
  if(!dragStart||G.animating||G.done)return;e.preventDefault();
- var p=toField(e),dx=dragStart.x-p.x,dy=dragStart.y-p.y;
- var d=Math.hypot(dx,dy);
- if(d<8){G.aim=null;$("powerWrap").style.display="none";draw();return;}
- var power=Math.min(C.MAXP,d*2.7);
- G.aim={angle:Math.atan2(dy,dx),power:power};
+ var p=toField(e);
+ /* light smoothing kills finger jitter without lagging direction changes */
+ if(!dragSmooth)dragSmooth=p;
+ else dragSmooth={x:dragSmooth.x+(p.x-dragSmooth.x)*0.5,
+                  y:dragSmooth.y+(p.y-dragSmooth.y)*0.5};
+ G.aim=C.aimFromDrag(dragStart.x,dragStart.y,dragSmooth.x,dragSmooth.y);
+ if(G.aim){aimHist.push({t:performance.now(),aim:G.aim});
+  if(aimHist.length>16)aimHist.shift();}
+ if(!G.aim){$("powerWrap").style.display="none";draw();return;}
  $("powerWrap").style.display="block";
- $("powerBar").style.width=(power/C.MAXP*100)+"%";
+ $("powerBar").style.width=(G.aim.power/C.MAXP*100)+"%";
  draw();});
 function endDrag(e){
- if(!dragStart)return;var aim=G.aim;dragStart=null;G.aim=null;
+ if(!dragStart)return;var aim=G.aim;
+ /* lift-off jitter guard: launch with the aim held ~80ms before release,
+    so the finger leaving the glass cannot swing the direction */
+ var cutoff=performance.now()-80;
+ for(var i=aimHist.length-1;i>=0;i--)if(aimHist[i].t<=cutoff){aim=aimHist[i].aim;break;}
+ dragStart=null;dragSmooth=null;aimHist=[];G.aim=null;
  $("powerWrap").style.display="none";
- if(aim&&aim.power>=75&&!G.animating&&!G.done)putt(aim.angle,aim.power);else draw();}
+ if(aim&&!G.animating&&!G.done)putt(aim.angle,aim.power);else draw();}
 canvas.addEventListener("pointerup",endDrag);
 canvas.addEventListener("pointercancel",endDrag);
 $("guideBtn").addEventListener("click",function(){
@@ -715,7 +752,7 @@ window.addEventListener("resize",function(){if(G.hole)fitCanvas();});
 G.hole=C.levelHole(1);G.ball={x:G.hole.tee.x,y:G.hole.tee.y};updateHud();
 Object.values(IMG).forEach(function(i){i.onload=function(){draw();};});
 refreshWallet();fitCanvas();
-window.__qa={G:G,startHole:startHole,save:save,putt:putt,draw:draw};
+window.__qa={G:G,startHole:startHole,save:save,putt:putt,draw:draw,aimFromDrag:C.aimFromDrag,simulate:C.simulate};
 })();
 
 </script>
