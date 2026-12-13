@@ -44,6 +44,7 @@ GA_SNIPPET = ('<script>window.dataLayer=window.dataLayer||[];'
 # Preconnect to the media origin (LCP hero + every card thumb) and dns-prefetch
 # GA; inserted in generated heads and by ensure_ga on patched game pages.
 RESOURCE_HINTS = ('<link rel="preconnect" href="' + MEDIA_BASE + '" crossorigin>\n'
+                  '<link rel="preconnect" href="https://goplaynova-views.goplaynova.workers.dev" crossorigin>\n'
                   '<link rel="dns-prefetch" href="https://www.googletagmanager.com">\n')
 
 # Shared-asset cache-busting (owner phone check 2026-12-13: hearts/counters
@@ -55,6 +56,17 @@ RESOURCE_HINTS = ('<link rel="preconnect" href="' + MEDIA_BASE + '" crossorigin>
 def _asset_q(relpath):
     with open(os.path.join(ROOT, relpath), "rb") as f:
         return "?v=" + hashlib.sha256(f.read()).hexdigest()[:8]
+# PageSpeed iter4: served portal/site JS are minified build outputs of the
+# readable sources in assets-src/portal/ (never hand-edit assets/js/*.js).
+import sys as _sys
+_sys.path.insert(0, os.path.join(ROOT, "tools"))
+from minify_js import minify as _minify_js
+for _src, _out in (("assets-src/portal/portal.js", "assets/js/portal.js"),
+                   ("assets-src/portal/site.js", "assets/js/site.js")):
+    with open(os.path.join(ROOT, _src), encoding="utf-8") as _f:
+        _code = _f.read()
+    with open(os.path.join(ROOT, _out), "w", encoding="utf-8") as _f:
+        _f.write(_minify_js(_code))
 CSS_Q = _asset_q("assets/css/style.css")
 JS_Q = _asset_q("assets/js/portal.js")
 SITE_Q = _asset_q("assets/js/site.js")
@@ -68,8 +80,9 @@ def ensure_ga(s):
                + GA_ID + r"\'\);</script>\n?", GA_SNIPPET, s, count=1, flags=re.S)
     if GA_ID not in s:
         s = s.replace("</head>", GA_SNIPPET + "</head>", 1)
-    if 'rel="preconnect" href="' + MEDIA_BASE not in s:
-        s = s.replace("</head>", RESOURCE_HINTS + "</head>", 1)
+    for hint in RESOURCE_HINTS.splitlines():
+        if hint and hint not in s:
+            s = s.replace("</head>", hint + "\n</head>", 1)
     return s
 
 # Long-press guard (Rachid, 2026-12-13): holding buttons/HUD/board must never
@@ -878,7 +891,7 @@ def card(g, lang, from_dir, lazy=True):
     ribbon = ('<span class="ribbon">%s</span>' % esc(UI[lang]["new_ribbon"])) if is_new else ""
     return (
         '<article class="card" data-tags="%s" data-game="%s">'
-        '<a class="thumb" href="%s"><img src="%s" srcset="%s 360w, %s 480w, %s 1280w" '
+        '<a class="thumb" href="%s"><img src="%s" srcset="%s 336w, %s 480w, %s 1280w" '
         'sizes="(max-width:640px) 45vw, 220px" alt="%s" width="480" height="270" '
         'decoding="async"%s>%s</a>'
         '<div class="card-body"><h3><a href="%s">%s</a></h3>%s<p>%s</p>'
@@ -887,8 +900,8 @@ def card(g, lang, from_dir, lazy=True):
         '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z" fill="currentColor"/></svg>'
         '<b class="plays-n"></b><span>%s</span></span></span></div></article>'
     ) % (esc(" ".join(tags[lang]).lower()), slug, href,
-         thumb_variant_url(slug, from_dir, "card-sm"),
-         thumb_variant_url(slug, from_dir, "card-sm"),
+         thumb_variant_url(slug, from_dir, "card-336"),
+         thumb_variant_url(slug, from_dir, "card-336"),
          thumb_variant_url(slug, from_dir, "card"), img,
          esc("%s — %s" % (title, desc[lang])), ' loading="lazy" fetchpriority="low"' if lazy else ' fetchpriority="high"',
          ribbon, href, esc(title), stars_html(stars), esc(desc[lang]),
@@ -897,8 +910,9 @@ def card(g, lang, from_dir, lazy=True):
 CAT_ICON_FILE = {"match-3": "cat-match3", "hidden-object": "cat-hidden", "word": "cat-word"}
 def icon(slug, color):
     f = CAT_ICON_FILE.get(slug, "cat-" + slug)
-    return ('<span class="cat-ico" style="--ico:%s"><img src="%s/assets/images/ui/%s.png" '
-            'alt="" width="96" height="96" loading="lazy"></span>') % (color, MEDIA_BASE, f)
+    return ('<span class="cat-ico" style="--ico:%s"><img src="%s/assets/images/ui/%s-112.webp" '
+            'srcset="%s/assets/images/ui/%s-112.webp 112w, %s/assets/images/ui/%s-160.webp 160w" '
+            'sizes="56px" alt="" width="96" height="96" loading="lazy"></span>') % (color, MEDIA_BASE, f, MEDIA_BASE, f, MEDIA_BASE, f)
 
 # Real generated PNG icons (owner order 2026-12-11) for the three
 # non-category drawer/section entries, same style as category icons, on R2.
@@ -908,12 +922,14 @@ SECTION_ICONS = {"new_games": ("icon-new-games", "#ffd94d"),
                  "articles": ("icon-articles", "#a78bfa")}
 def section_icon(key):
     f, color = SECTION_ICONS[key]
-    return ('<span class="cat-ico" style="--ico:%s"><img src="%s/assets/images/ui/%s.png" '
-            'alt="" width="96" height="96" loading="lazy"></span>') % (color, MEDIA_BASE, f)
+    return ('<span class="cat-ico" style="--ico:%s"><img src="%s/assets/images/ui/%s-112.webp" '
+            'srcset="%s/assets/images/ui/%s-112.webp 112w, %s/assets/images/ui/%s-160.webp 160w" '
+            'sizes="56px" alt="" width="96" height="96" loading="lazy"></span>') % (color, MEDIA_BASE, f, MEDIA_BASE, f, MEDIA_BASE, f)
 def section_icon_img(key, cls="sec-ico"):
     f, _ = SECTION_ICONS[key]
-    return ('<img class="%s" src="%s/assets/images/ui/%s.png" alt="" '
-            'width="96" height="96" loading="lazy">') % (cls, MEDIA_BASE, f)
+    return ('<img class="%s" src="%s/assets/images/ui/%s-112.webp" '
+            'srcset="%s/assets/images/ui/%s-112.webp 112w, %s/assets/images/ui/%s-160.webp 160w" '
+            'sizes="56px" alt="" width="96" height="96" loading="lazy">') % (cls, MEDIA_BASE, f, MEDIA_BASE, f, MEDIA_BASE, f)
 
 def articles_dir(lang):
     return home_dir(lang) + "articles/"
@@ -968,15 +984,16 @@ def article_card(art, lang, from_dir):
     href = rel(from_dir, article_dir(lang, art["slug"]))
     return (
         '<article class="art-card">'
-        '<a class="art-thumb" href="%s"><img src="%s" srcset="%s 640w, %s 960w, %s 1280w" '
-        'sizes="(max-width:640px) 92vw, 560px" alt="%s" width="960" height="540" '
+        '<a class="art-thumb" href="%s"><img src="%s" srcset="%s 480w, %s 640w, %s 960w, %s 1280w" '
+        'sizes="(max-width:640px) 86vw, 560px" alt="%s" width="960" height="540" '
         'loading="lazy" decoding="async" fetchpriority="low"></a>'
         '<div class="art-body"><time datetime="%s">%s</time>'
         '<h3><a href="%s">%s</a></h3><p>%s</p>'
         '<div class="art-meta">%s<a class="art-read" href="%s">%s</a></div>'
         '</div></article>'
-    ) % (href, article_variant(article_hero(art), "hero-sm"),
-         article_variant(article_hero(art), "hero-sm"),
+    ) % (href, article_variant(article_hero(art), "card-640"),
+         article_variant(article_hero(art), "card"),
+         article_variant(article_hero(art), "card-640"),
          article_variant(article_hero(art), "hero"), article_hero(art),
          esc(t["title"]), art["date"], art["date"],
          href, esc(t["title"]), esc(t["excerpt"]),
@@ -987,10 +1004,10 @@ def views_script():
 var slugs=[];els.forEach(function(e){if(slugs.indexOf(e.dataset.views)<0)slugs.push(e.dataset.views);});
 function fmt(n){try{return new Intl.NumberFormat(document.documentElement.lang).format(n);}catch(e){return String(n);}}
 function show(map){els.forEach(function(e){var n=map[e.dataset.views];if(typeof n==='number'){e.querySelector('.views-n').textContent=fmt(n);e.hidden=false;}});}
-var chunks=[];for(var i=0;i<slugs.length;i+=40)chunks.push(slugs.slice(i,i+40));Promise.all(chunks.map(function(c){return fetch('%s/counts?slugs='+encodeURIComponent(c.join(','))).then(function(r){if(!r.ok)throw 0;return r.json();});})).then(function(maps){var m={};maps.forEach(function(x){for(var k in x)m[k]=x[k];});show(m);}).catch(function(){});
+var get=(window.__gpnCounts&&window.__gpnCounts.fetch)||function(sl){return fetch('%s/counts?slugs='+encodeURIComponent(sl.join(','))).then(function(r){if(!r.ok)throw 0;return r.json();});};get(slugs).then(show).catch(function(){});
 var hit=document.body&&document.body.dataset.hitArticle;
 if(hit){try{if(!sessionStorage.getItem('gpn-view-'+hit)){sessionStorage.setItem('gpn-view-'+hit,'1');
-fetch('%s/hit',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({slug:hit})})
+fetch('%s/hit',{method:'POST',keepalive:true,priority:'low',headers:{'Content-Type':'application/json'},body:JSON.stringify({slug:hit})})
 .then(function(r){return r.json();}).then(function(d){var m={};m[d.slug]=d.views;show(m);}).catch(function(){});}}catch(e){}}
 })();</script>""" % (VIEWS_API, VIEWS_API)
 
@@ -1001,7 +1018,7 @@ def search_index(lang, from_dir):
         entries.append({
             "t": title,
             "h": rel(from_dir, game_dir(lang, slug)),
-            "i": thumb_variant_url(slug, from_dir, "card-sm"),
+            "i": thumb_variant_url(slug, from_dir, "card-160"),
             "k": (title + " " + " ".join(CATS[c][2][lang] for c in cats) + " " +
                   " ".join(tags[lang]) + " " + slug.replace("-", " ")).lower(),
             "c": CATS[cats[0]][2][lang],
@@ -1033,7 +1050,7 @@ def chrome(lang, from_dir, equiv):
     return f"""<header class="site-header">
   <div class="header-in">
     <button class="icon-btn" id="menuBtn" type="button" aria-label="{esc(ui['menu'])}" aria-expanded="false" aria-controls="drawer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z" fill="currentColor"/></svg></button>
-    <a class="brand" href="{home}"><img src="{rel(from_dir, 'assets/images/ui/logo.png')}" alt="GoPlayNova logo" width="34" height="34"><span class="logo">GoPlayNova</span></a>
+    <a class="brand" href="{home}"><img src="{rel(from_dir, 'assets/images/ui/logo-96.webp')}" alt="GoPlayNova logo" width="34" height="34"><span class="logo">GoPlayNova</span></a>
     <div class="header-actions">
       <button class="icon-btn" id="searchBtn" type="button" aria-label="{esc(ui['search_label'])}" aria-expanded="false" aria-controls="searchBar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 2a8 8 0 1 0 4.9 14.3l5 5 1.4-1.4-5-5A8 8 0 0 0 10 2zm0 2a6 6 0 1 1 0 12 6 6 0 0 1 0-12z" fill="currentColor"/></svg></button>
       <button class="icon-btn" id="themeBtn" type="button" aria-label="Light mode" title="Light mode">☀️</button>
@@ -1050,7 +1067,7 @@ def chrome(lang, from_dir, equiv):
 <div class="scrim" id="scrim" hidden></div>
 <aside class="drawer" id="drawer" aria-label="{esc(ui['menu'])}">
   <div class="drawer-head">
-    <a class="brand" href="{home}"><img src="{rel(from_dir, 'assets/images/ui/logo.png')}" alt="" width="32" height="32"><span class="logo">GoPlayNova</span></a>
+    <a class="brand" href="{home}"><img src="{rel(from_dir, 'assets/images/ui/logo-96.webp')}" alt="" width="32" height="32"><span class="logo">GoPlayNova</span></a>
     <button class="icon-btn" id="drawerClose" type="button" aria-label="{esc(ui['close'])}">✕</button>
   </div>
   <nav class="drawer-nav">
@@ -1111,7 +1128,7 @@ def footer(lang, from_dir, social=True):
     return f"""<footer class="site-footer">
   <div class="footer-in">
     <div>
-      <div class="footer-brand"><img src="{rel(from_dir, 'assets/images/ui/logo.png')}" alt="GoPlayNova logo" width="34" height="34"><span class="logo">GoPlayNova</span></div>
+      <div class="footer-brand"><img src="{rel(from_dir, 'assets/images/ui/logo-96.webp')}" alt="GoPlayNova logo" width="34" height="34"><span class="logo">GoPlayNova</span></div>
       <p class="footer-about">{esc(ui['footer_about'])}</p>
     </div>
     <nav aria-label="{esc(ui['categories'])}"><p class="footer-title">{esc(ui['categories'])}</p><ul>
@@ -1142,6 +1159,21 @@ def write(path, content):
     with open(full, "w", encoding="utf-8") as f:
         f.write(content)
 
+# PageSpeed iter4: inline critical CSS on homepages, full sheet async.
+# Extracted from style.css at build time (allowlist, source order kept) so
+# it can never drift from the real sheet; data-css-v stamps the sheet hash.
+_CRITICAL_ALLOW = None
+def critical_css():
+    global _CRITICAL_ALLOW
+    if _CRITICAL_ALLOW is not None:
+        return _CRITICAL_ALLOW
+    import importlib.util
+    spec = importlib.util.spec_from_file_location(
+        "extract_critical", os.path.join(ROOT, "tools", "extract_critical.py"))
+    mod = importlib.util.module_from_spec(spec); spec.loader.exec_module(mod)
+    _CRITICAL_ALLOW = mod.extract(read("assets/css/style.css"))
+    return _CRITICAL_ALLOW
+
 def head_of(path):
     s = read(path)
     s = s[:s.index("</head>") + len("</head>")]
@@ -1154,7 +1186,31 @@ def head_of(path):
         n[0] += 1
         return '"position": %d,' % n[0]
     s = re.sub(r'"position": \d+,', _renum, s)
-    return ensure_favicon(ensure_ga(version_css(s)), os.path.dirname(path) + ("/" if os.path.dirname(path) else ""))
+    s = ensure_favicon(ensure_ga(version_css(s)), os.path.dirname(path) + ("/" if os.path.dirname(path) else ""))
+    if os.path.basename(path) == "index.html" and os.path.dirname(path) in ("", "ar", "fr", "es", "pt"):
+        # homepage: critical inline + async full sheet (idempotent)
+        s = re.sub(r'<style id="gpn-critical"[^>]*>.*?</style>\n?', "", s, flags=re.S)
+        s = re.sub(r'<link rel="preload" href="[^"]*assets/css/style\.css\?v=[A-Za-z0-9]+" as="style">\n?', "", s)
+        s = re.sub(r'<link rel="stylesheet" href="([^"]*assets/css/style\.css\?v=[A-Za-z0-9]+)" media="print"[^>]*>\n?', r'<link rel="stylesheet" href="\1">', s)
+        s = re.sub(r'<noscript><link rel="stylesheet" href="[^"]*assets/css/style\.css\?v=[A-Za-z0-9]+"></noscript>\n?', "", s)
+        def _trio(m):
+            href = m.group(1)
+            return ('<style id="gpn-critical" data-css-v="%s">%s</style>\n'
+                    '<link rel="preload" href="%s" as="style">\n'
+                    '<link rel="stylesheet" href="%s" media="print" onload="this.media=\'all\'">\n'
+                    '<noscript><link rel="stylesheet" href="%s"></noscript>'
+                    % (CSS_Q[3:], critical_css(), href, href, href))
+        s = re.sub(r'<link rel="stylesheet" href="([^"]*assets/css/style\.css\?v=[A-Za-z0-9]+)">', _trio, s, count=1)
+        # hero preload (was hand-patched drift, lost on regen): rebuild exact
+        fg = GAME["subway-sprint"]
+        pre = ('<link rel="preload" as="image" href="%s" imagesrcset="%s 640w, %s 768w, %s 960w, %s 1280w" '
+               'imagesizes="(max-width:640px) calc(100vw - 32px), 1148px" fetchpriority="high">'
+               % (thumb_variant_url(fg[0], "", "hero-sm"), thumb_variant_url(fg[0], "", "hero-sm"),
+                  thumb_variant_url(fg[0], "", "hero-768"), thumb_variant_url(fg[0], "", "hero"),
+                  thumb_url(fg[0], "")))
+        s = re.sub(r'<link rel="preload" as="image"[^>]*>\n?', "", s)
+        s = s.replace("</head>", pre + "\n</head>", 1)
+    return s
 
 def count_label(lang, n):
     return "%d %s" % (n, UI[lang]["game_word"] if n == 1 else UI[lang]["games_word"])
@@ -1194,7 +1250,7 @@ def build_home(lang):
         sel += more_tile(lang, rel(from_dir, all_games_dir(lang)))
     fg = GAME["subway-sprint"]
     hero = f"""<section class="hero">
-    <img class="hero-art" src="{thumb_variant_url(fg[0], from_dir, 'hero-sm')}" srcset="{thumb_variant_url(fg[0], from_dir, 'hero-sm')} 640w, {thumb_variant_url(fg[0], from_dir, 'hero')} 960w, {thumb_url(fg[0], from_dir)} 1280w" sizes="(max-width:640px) 100vw, 1180px" alt="{esc(fg[1])}" width="960" height="540" fetchpriority="high">
+    <img class="hero-art" src="{thumb_variant_url(fg[0], from_dir, 'hero-sm')}" srcset="{thumb_variant_url(fg[0], from_dir, 'hero-sm')} 640w, {thumb_variant_url(fg[0], from_dir, 'hero-768')} 768w, {thumb_variant_url(fg[0], from_dir, 'hero')} 960w, {thumb_url(fg[0], from_dir)} 1280w" sizes="(max-width:640px) calc(100vw - 32px), 1148px" alt="{esc(fg[1])}" width="960" height="540" fetchpriority="high">
     <div class="hero-shade" aria-hidden="true"></div>
     <div class="hero-body">
       <span class="hero-kicker">★ {esc(ui['featured'])}</span>
@@ -1208,7 +1264,7 @@ def build_home(lang):
         games = cat_games(c)
         if not games:
             continue
-        collage = "".join('<img src="%s" alt="" width="480" height="270" loading="lazy" decoding="async" fetchpriority="low">' % thumb_variant_url(g[0], from_dir, "card-sm")
+        collage = "".join('<img src="%s" alt="" width="480" height="270" loading="lazy" decoding="async" fetchpriority="low">' % thumb_variant_url(g[0], from_dir, "card-160")
                           for g in games[:4])
         row = "".join(card(g, lang, from_dir) for g in games[:ROW_CAP])
         plus = more_tile(lang, rel(from_dir, cat_dir(lang, c)))
@@ -1324,7 +1380,7 @@ def build_category(lang, cat):
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
 {GA_SNIPPET}</head>"""
-    collage = "".join('<img src="%s" alt="" width="480" height="270" loading="lazy" decoding="async" fetchpriority="low">' % thumb_variant_url(g[0], from_dir, "card-sm")
+    collage = "".join('<img src="%s" alt="" width="480" height="270" loading="lazy" decoding="async" fetchpriority="low">' % thumb_variant_url(g[0], from_dir, "card-160")
                       for g in games[:4])
     tags = []
     for g in games:
@@ -1588,12 +1644,13 @@ def render_article_body(art, lang, from_dir):
             h2_seen += 1
             if h2_seen == 2 and art.get("inline"):
                 out.append(
-                    '<figure class="art-inline"><img src="%s" srcset="%s 640w, %s 960w, %s 1280w" '
+                    '<figure class="art-inline"><img src="%s" srcset="%s 640w, %s 768w, %s 960w, %s 1280w" '
                     'sizes="(max-width:640px) 92vw, 860px" alt="%s" '
                     'width="960" height="540" loading="lazy" decoding="async" fetchpriority="low">'
                     "</figure>"
                     % (article_variant(article_inline(art), "hero-sm"),
                        article_variant(article_inline(art), "hero-sm"),
+                       article_variant(article_inline(art), "hero-768"),
                        article_variant(article_inline(art), "hero"),
                        article_inline(art), esc(art["inline_alt"][lang])))
     return "\n".join(out)
@@ -1633,7 +1690,7 @@ def build_article(lang, art):
 {chrome(lang, from_dir, equiv)}
 <main class="wrap">
   <article class="art-page">
-    <img class="art-hero" src="{article_variant(article_hero(art), 'hero-sm')}" srcset="{article_variant(article_hero(art), 'hero-sm')} 640w, {article_variant(article_hero(art), 'hero')} 960w, {article_hero(art)} 1280w" sizes="(max-width:640px) 92vw, 860px" alt="{esc(t['title'])}" width="960" height="540" fetchpriority="high">
+    <img class="art-hero" src="{article_variant(article_hero(art), 'hero-sm')}" srcset="{article_variant(article_hero(art), 'hero-sm')} 640w, {article_variant(article_hero(art), 'hero-768')} 768w, {article_variant(article_hero(art), 'hero')} 960w, {article_hero(art)} 1280w" sizes="(max-width:640px) 92vw, 860px" alt="{esc(t['title'])}" width="960" height="540" fetchpriority="high">
     <div class="art-page-head">
       <h1>{esc(t['title'])}</h1>
       <div class="art-meta"><span>{esc(ui['published'])} <time datetime="{art['date']}">{art['date']}</time></span>{views_html(art['slug'], lang)}</div>
