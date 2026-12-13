@@ -859,8 +859,8 @@ var splashDone=false;
 function endSplash(){
  if(splashDone)return;splashDone=true;
  $("splash").style.display="none";
- if(!save.seenOnb){onbStep=0;showOnb();}
- else openMenu();
+ /* Cold-load fix (Rachid 2026-12-13): menu + Play first on first visit; onboarding must not hide Play. How-to stays in menu. */
+ save.seenOnb=true;persist();openMenu();
 }
 $("splash").addEventListener("click",endSplash);
 setTimeout(endSplash,1900);

@@ -763,10 +763,9 @@ window.CK={continueCampaign:continueCampaign,campaignGrid:campaignGrid,skirmishP
  upgrade:upgrade,armBuild:armBuild,power:power,endTurn:endTurn,pauseGame:pauseGame,
  toggleSound:toggleSound,fullscreen:fullscreen,startOnboard:startOnboard};
 refreshHud();
-setTimeout(function(){$("splash").classList.add("hide");
- if(!save.onboarded)$("onboard").style.display="flex";},1600);
-$("splash").onclick=function(){$("splash").classList.add("hide");
- if(!save.onboarded)$("onboard").style.display="flex";};
+/* Cold-load fix (Rachid 2026-12-13): menu + Play first on first visit; onboarding card must not cover Play. How-to stays in menu. */
+setTimeout(function(){$("splash").classList.add("hide");save.onboarded=true;persist();},1600);
+$("splash").onclick=function(){$("splash").classList.add("hide");save.onboarded=true;persist();};
 /* QA hooks */
 window.CK._state=function(){return{battle:battle,mode:mode,save:save};};
 var q=new URLSearchParams(location.search);

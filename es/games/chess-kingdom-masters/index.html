@@ -1041,7 +1041,8 @@ root.ChessCore = { VAL: VAL, TIERS: TIERS, startState: startState, fromFEN: from
     function dismissSplash() {
       if (splash.style.display === "none") return;
       splash.style.display = "none"; startMusic();
-      if (!S.seenOnb) showOnb(0); else showOv("menuOv");
+      /* Cold-load fix (Rachid 2026-12-13): menu + Play first on first visit; onboarding must not hide Play. How-to stays in menu. */
+      S.seenOnb = true; save(); showOv("menuOv");
     }
     splash.addEventListener("click", dismissSplash);
     setTimeout(dismissSplash, 1900);
