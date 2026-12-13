@@ -390,16 +390,27 @@ var POOL = (function () {
     return balls;
   }
   function cloneBalls(balls) {
-    return balls.map(function (b) { return { n: b.n, x: b.x, y: b.y, vx: b.vx, vy: b.vy, active: b.active }; });
+    return balls.map(function (b) { return { n: b.n, x: b.x, y: b.y, vx: b.vx, vy: b.vy, active: b.active, falling: b.falling ? { x: b.falling.x, y: b.falling.y, t: b.falling.t } : null }; });
   }
   function anyMoving(balls) {
-    return balls.some(function (b) { return b.active && (Math.abs(b.vx) > 0.5 || Math.abs(b.vy) > 0.5); });
+    return balls.some(function (b) { return b.active && (b.falling || Math.abs(b.vx) > 0.5 || Math.abs(b.vy) > 0.5); });
   }
   /* one physics step; events: {pocketed:[], firstHit, cushion, ballHit} mutated */
   function step(balls, dt, events, spinState) {
     var i, j, b;
     for (i = 0; i < balls.length; i++) {
       b = balls[i]; if (!b.active) continue;
+      if (b.falling) { /* visibly roll to pocket centre, then sink in */
+        b.falling.t += dt;
+        var fk = Math.min(1, dt * 11);
+        b.x += (b.falling.x - b.x) * fk; b.y += (b.falling.y - b.y) * fk;
+        b.vx = 0; b.vy = 0;
+        if (b.falling.t > 0.42 || Math.hypot(b.falling.x - b.x, b.falling.y - b.y) < 1.6) {
+          b.active = false; b.x = b.falling.x; b.y = b.falling.y; b.falling = null;
+          if (events) { (events.drops = events.drops || []).push(b.n); }
+        }
+        continue;
+      }
       b.x += b.vx * dt; b.y += b.vy * dt;
       var sp = Math.hypot(b.vx, b.vy);
       if (sp > 0) {
@@ -408,17 +419,24 @@ var POOL = (function () {
         if (ns < 7) ns = 0;
         b.vx *= ns / sp; b.vy *= ns / sp;
       }
-      /* pockets */
+      /* pockets: ball must roll to the centre and drop in — no early vanish.
+         Over the mouth a gravity well pulls it in; fast off-centre balls
+         rattle across the jaws and can still escape. */
       for (j = 0; j < POCKETS.length; j++) {
         var p = POCKETS[j], dx = b.x - p.x, dy = b.y - p.y;
-        var pd2 = dx * dx + dy * dy;
-        var toward = pd2 > 0 && (b.vx * -dx + b.vy * -dy) / Math.sqrt(pd2) > 55;
-        if (pd2 < p.r * p.r || (toward && pd2 < 39 * 39)) {
-          b.active = false; b.vx = 0; b.vy = 0;
+        var pd = Math.hypot(dx, dy);
+        if (pd < p.r + 4 && pd > 0.01) {
+          var pull = (1 - pd / (p.r + 4)) * 1500;
+          b.vx += (-dx / pd) * pull * dt; b.vy += (-dy / pd) * pull * dt;
+        }
+        var toward = pd > 0.01 ? (b.vx * -dx + b.vy * -dy) / pd : 0;
+        if (pd < p.r * 0.6 || (toward > 130 && pd < p.r * 0.82)) {
+          b.falling = { x: p.x, y: p.y, t: 0 };
           if (events) events.pocketed.push(b.n);
           break;
         }
       }
+      if (b.falling) continue;
       if (!b.active) continue;
       /* cushions (skip near a pocket mouth so balls can drop) */
       var nearPocket = POCKETS.some(function (p) {
@@ -426,10 +444,10 @@ var POOL = (function () {
         return pd < 46 && (b.vx * pdx + b.vy * pdy) > 0;
       });
       if (!nearPocket) {
-        if (b.x < BOUNDS.l) { b.x = BOUNDS.l; b.vx = Math.abs(b.vx) * 0.84; if (events && Math.abs(b.vx) > 40) events.cushion = true; }
-        if (b.x > BOUNDS.r) { b.x = BOUNDS.r; b.vx = -Math.abs(b.vx) * 0.84; if (events && Math.abs(b.vx) > 40) events.cushion = true; }
-        if (b.y < BOUNDS.t) { b.y = BOUNDS.t; b.vy = Math.abs(b.vy) * 0.84; if (events && Math.abs(b.vy) > 40) events.cushion = true; }
-        if (b.y > BOUNDS.b) { b.y = BOUNDS.b; b.vy = -Math.abs(b.vy) * 0.84; if (events && Math.abs(b.vy) > 40) events.cushion = true; }
+        if (b.x < BOUNDS.l) { b.x = BOUNDS.l; b.vx = Math.abs(b.vx) * 0.84; if (events && Math.abs(b.vx) > 40) { events.cushion = true; (events.cushions = events.cushions || []).push(Math.abs(b.vx)); } }
+        if (b.x > BOUNDS.r) { b.x = BOUNDS.r; b.vx = -Math.abs(b.vx) * 0.84; if (events && Math.abs(b.vx) > 40) { events.cushion = true; (events.cushions = events.cushions || []).push(Math.abs(b.vx)); } }
+        if (b.y < BOUNDS.t) { b.y = BOUNDS.t; b.vy = Math.abs(b.vy) * 0.84; if (events && Math.abs(b.vy) > 40) { events.cushion = true; (events.cushions = events.cushions || []).push(Math.abs(b.vy)); } }
+        if (b.y > BOUNDS.b) { b.y = BOUNDS.b; b.vy = -Math.abs(b.vy) * 0.84; if (events && Math.abs(b.vy) > 40) { events.cushion = true; (events.cushions = events.cushions || []).push(Math.abs(b.vy)); } }
       } else {
         b.x = Math.max(30, Math.min(450, b.x)); b.y = Math.max(32, Math.min(667, b.y));
       }
@@ -437,7 +455,7 @@ var POOL = (function () {
     /* ball collisions: equal mass elastic */
     for (i = 0; i < balls.length; i++) for (j = i + 1; j < balls.length; j++) {
       var a = balls[i], c = balls[j];
-      if (!a.active || !c.active) continue;
+      if (!a.active || !c.active || a.falling || c.falling) continue;
       var dx2 = c.x - a.x, dy2 = c.y - a.y, d2 = dx2 * dx2 + dy2 * dy2, min = R * 2;
       if (d2 > 0 && d2 < min * min) {
         var d = Math.sqrt(d2), nx = dx2 / d, ny = dy2 / d;
@@ -450,6 +468,7 @@ var POOL = (function () {
           a.vx -= imp * nx; a.vy -= imp * ny; c.vx += imp * nx; c.vy += imp * ny;
           if (events) {
             events.ballHit = true;
+            (events.hits = events.hits || []).push(-vn);
             if (events.firstHit === null || events.firstHit === undefined) {
               if (a.n === 0) events.firstHit = c.n;
               else if (c.n === 0) events.firstHit = a.n;
@@ -476,7 +495,7 @@ var POOL = (function () {
   }
   function simulate(ballsIn, angle, power, spin) {
     var balls = cloneBalls(ballsIn);
-    var events = { pocketed: [], firstHit: null, cushion: false, ballHit: false };
+    var events = { pocketed: [], drops: [], hits: [], cushions: [], firstHit: null, cushion: false, ballHit: false };
     var spinState = shoot(balls, angle, power, spin);
     var dt = 1 / 240, t = 0;
     while (anyMoving(balls) && t < 14) { step(balls, dt, events, spinState); t += dt; }
@@ -571,7 +590,7 @@ var sounds = {};
   if (n === "music") { a.loop = true; a.volume = 0.3; } sounds[n] = a;
 });
 var musicStarted = false;
-function sfx(n) { if (!save.sound) return; try { var a = sounds[n]; a.currentTime = 0; a.play().catch(function () {}); } catch (e) {} }
+function sfx(n, vol, rate) { if (!save.sound) return; try { var a = sounds[n].cloneNode(); a.volume = Math.max(0, Math.min(1, vol == null ? 1 : vol)); a.playbackRate = rate || 1; a.play().catch(function () {}); } catch (e) {} }
 function startMusic() { if (musicStarted || !save.sound) return; musicStarted = true; sounds.music.play().catch(function () {}); }
 document.addEventListener("pointerdown", startMusic, { once: true });
 
@@ -620,9 +639,15 @@ function positionBalls() {
     el.style.display = b.active ? "block" : "none";
     el.style.left = (b.x / POOL.W * 100) + "%";
     el.style.top = (b.y / POOL.H * 100) + "%";
+    if (b.falling) { var fp = Math.min(1, b.falling.t / 0.42);
+      el.style.transform = "translate(-50%,-50%) scale(" + (1 - 0.78 * fp * fp) + ")";
+      el.style.opacity = String(1 - 0.55 * fp);
+      el.style.filter = "brightness(" + (1 - 0.45 * fp) + ") drop-shadow(0 " + (3 - 3 * fp) + "px " + (3 - 2 * fp) + "px rgba(0,0,0,.45))";
+      el.style.zIndex = "1";
+    } else { el.style.transform = ""; el.style.opacity = ""; el.style.filter = ""; el.style.zIndex = ""; }
   });
 }
-function remaining() { return balls.filter(function (b) { return b.active && b.n !== 0; }); }
+function remaining() { return balls.filter(function (b) { return b.active && !b.falling && b.n !== 0; }); }
 function updateHud() {
   var label;
   if (mode === "career") label = S.level + " " + level + " · " + S.clubs[cfg.club];
@@ -698,7 +723,7 @@ function freeSpot(x, y) {
 function respot(n, x, y) {
   var b = balls.find(function (bb) { return bb.n === n; });
   var spot = freeSpot(x, y);
-  b.active = true; b.x = spot.x; b.y = spot.y; b.vx = 0; b.vy = 0;
+  b.active = true; b.falling = null; b.x = spot.x; b.y = spot.y; b.vx = 0; b.vy = 0;
 }
 function startRack(m, opts) {
   opts = opts || {}; mode = m; moving = false; power = 0; hintBall = null; snapshot = null;
@@ -862,15 +887,16 @@ function doShoot(shotAngle, shotPower, who) {
   if (moving) return;
   if (who === "player") snapshot = { balls: POOL.cloneBalls(balls), shotsUsed: shotsUsed, shotsLimit: shotsLimit, groups: JSON.parse(JSON.stringify(groups)), turn: turn };
   moving = true; power = 0; $("powerFill").style.width = "0%";
-  var events = { pocketed: [], firstHit: null, cushion: false, ballHit: false };
+  var events = { pocketed: [], drops: [], hits: [], cushions: [], firstHit: null, cushion: false, ballHit: false };
   var spinState = POOL.shoot(balls, shotAngle, shotPower, who === "player" ? spin : "none");
-  sfx("cue"); updateHud(); drawGuide();
-  var last = performance.now(), acc = 0, heardHit = false, heardPocket = 0;
+  sfx("cue", 0.35 + 0.65 * Math.min(1, shotPower), 0.92 + 0.18 * Math.min(1, shotPower)); updateHud(); drawGuide();
+  var last = performance.now(), acc = 0, heardHits = 0, heardCushions = 0, heardDrops = 0;
   function frame(now) {
     var dt = Math.min(0.05, (now - last) / 1000); last = now; acc += dt;
     while (acc >= 1 / 240) { POOL.step(balls, 1 / 240, events, spinState); acc -= 1 / 240; }
-    if (events.ballHit && !heardHit) { heardHit = true; sfx("ballhit"); }
-    if (events.pocketed.length > heardPocket) { heardPocket = events.pocketed.length; sfx("pocket"); }
+    while (heardHits < events.hits.length) { var imp = events.hits[heardHits++]; if (imp > 25) sfx("ballhit", Math.min(1, 0.15 + imp / 620), 0.9 + Math.min(0.25, imp / 2400)); }
+    while (heardCushions < events.cushions.length) { var cimp = events.cushions[heardCushions++]; sfx("cushion", Math.min(0.9, 0.12 + cimp / 700), 0.9 + Math.min(0.2, cimp / 3000)); }
+    while (heardDrops < events.drops.length) { heardDrops++; sfx("pocket", 1, 0.95); setTimeout(function () { sfx("cushion", 0.35, 0.55); }, 90); }
     positionBalls();
     if (POOL.anyMoving(balls)) requestAnimationFrame(frame);
     else {
