@@ -1023,22 +1023,31 @@ if(boxes.length){
 }
 })();
 
-/* Featured carousel (owner 2026-12-13): 10 featured games auto-rotating
-   continuously; swipe/drag, arrows, dots; pauses on touch/hover/focus,
+/* Featured carousel (owner 2026-12-13): featured games auto-rotating
+   continuously with a SEAMLESS infinite loop: clones of the last/first
+   slides sit at both ends, motion always continues in the same direction
+   and the wrap jump happens invisibly on an identical clone (no rewind),
+   in RTL and LTR. Swipe/drag, arrows, dots; pauses on touch/hover/focus,
    hidden tab, and prefers-reduced-motion. Transform-only motion. */
 (function(){
 var root=document.querySelector("[data-hero-carousel]");
 if(!root)return;
 var track=root.querySelector(".hero-track");
-var slides=root.querySelectorAll("[data-hero-slide]");
-var dots=root.querySelectorAll("[data-hero-dot]");
-var n=slides.length;if(!track||n<2)return;
+if(!track)return;
 var rtl=document.documentElement.dir==="rtl"||getComputedStyle(root).direction==="rtl";
-var idx=0,timer=0,holdUntil=0;
+var slides=[],dots=[],n=0,idx=0,pos=1,timer=0,holdUntil=0,jumpTimer=0;
 var reduced=window.matchMedia&&window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-function go(i){
-  idx=((i%n)+n)%n;
-  track.style.transform="translateX("+((rtl?1:-1)*idx*100)+"%)";
+function setPos(p,animate){
+  pos=p;
+  track.style.transition=animate?"":"none";
+  track.style.transform="translateX("+((rtl?1:-1)*pos*100)+"%)";
+  if(!animate){
+    /* force reflow so the next animated move transitions again */
+    void track.offsetWidth;
+    track.style.transition="";
+  }
+}
+function paint(){
   Array.prototype.forEach.call(slides,function(s,j){
     s.classList.toggle("is-active",j===idx);
     s.setAttribute("aria-hidden",j===idx?"false":"true");
@@ -1048,8 +1057,50 @@ function go(i){
   Array.prototype.forEach.call(dots,function(d,j){
     d.classList.toggle("is-active",j===idx);
   });
-  var next=slides[(idx+1)%n].querySelector("img.hero-art");
+  var next=slides[(idx+1)%n]&&slides[(idx+1)%n].querySelector("img.hero-art");
   if(next&&next.loading==="lazy")next.loading="eager";
+}
+function settle(){
+  if(pos===n+1)setPos(1,false);
+  else if(pos===0)setPos(n,false);
+}
+track.addEventListener("transitionend",function(e){
+  if(e.propertyName==="transform")settle();
+});
+function go(i){
+  if(n<2)return;
+  var target=((i%n)+n)%n;
+  if(i===idx+1){idx=target;setPos(pos+1,true);}
+  else if(i===idx-1){idx=target;setPos(pos-1,true);}
+  else{idx=target;setPos(idx+1,true);}
+  paint();
+  if(jumpTimer)clearTimeout(jumpTimer);
+  jumpTimer=setTimeout(settle,700);
+}
+function rebuild(){
+  Array.prototype.forEach.call(
+    track.querySelectorAll("[data-hero-clone]"),
+    function(c){c.parentNode.removeChild(c);});
+  slides=Array.prototype.slice.call(track.querySelectorAll("[data-hero-slide]"));
+  dots=Array.prototype.filter.call(
+    root.querySelectorAll("[data-hero-dot]"),
+    function(d){return d.style.display!=="none";});
+  n=Math.min(slides.length,dots.length||slides.length);
+  slides=slides.slice(0,n);
+  if(n<2)return;
+  var firstClone=slides[0].cloneNode(true);
+  var lastClone=slides[n-1].cloneNode(true);
+  [firstClone,lastClone].forEach(function(c){
+    c.setAttribute("data-hero-clone","1");
+    c.removeAttribute("data-hero-slide");
+    c.setAttribute("aria-hidden","true");
+    var a=c.querySelector(".hero-play");if(a)a.tabIndex=-1;
+    var img=c.querySelector("img.hero-art");
+    if(img){img.loading="lazy";img.removeAttribute("fetchpriority");}
+  });
+  track.insertBefore(lastClone,track.firstChild);
+  track.appendChild(firstClone);
+  idx=0;setPos(1,false);paint();
 }
 function stop(){if(timer){clearInterval(timer);timer=0;}}
 function start(){
@@ -1065,7 +1116,7 @@ var prev=root.querySelector("[data-hero-prev]");
 var next=root.querySelector("[data-hero-next]");
 if(prev)prev.addEventListener("click",function(){hold();go(idx-1);});
 if(next)next.addEventListener("click",function(){hold();go(idx+1);});
-Array.prototype.forEach.call(dots,function(d){
+Array.prototype.forEach.call(root.querySelectorAll("[data-hero-dot]"),function(d){
   d.addEventListener("click",function(){
     hold();go(parseInt(d.getAttribute("data-hero-dot"),10)||0);
   });
@@ -1090,7 +1141,9 @@ root.addEventListener("pointercancel",function(){startX=startY=null;});
 document.addEventListener("visibilitychange",function(){
   if(document.hidden)stop();else start();
 });
-window.__gpnHeroGo=go;go(0);start();
+window.__gpnHeroGo=go;
+window.__gpnHeroRebuild=rebuild;
+rebuild();start();
 })();
 
 /* Owner featured picks (2026-12-13): saved privately via the hidden owner
@@ -1100,8 +1153,10 @@ window.__gpnHeroGo=go;go(0);start();
 var root=document.querySelector("[data-hero-carousel]");
 if(!root||!window.fetch)return;
 var API="https://goplaynova-views.goplaynova.workers.dev";
-function apply(picks){
-  if(!picks||!picks.length)return;
+function apply(picks,cap){
+  cap=Math.min(10,Math.max(3,cap||10));
+  if((!picks||!picks.length)&&cap>=10)return;
+  picks=picks||[];
   var track=root.querySelector(".hero-track");
   var slides=Array.prototype.slice.call(track.querySelectorAll("[data-hero-slide]"));
   var bySlug={};
@@ -1111,7 +1166,7 @@ function apply(picks){
     var ordered=[];
     picks.forEach(function(s){if(bySlug[s]&&ordered.indexOf(bySlug[s])<0)ordered.push(bySlug[s]);});
     slides.forEach(function(s){if(ordered.indexOf(s)<0)ordered.push(s);});
-    ordered=ordered.slice(0,10);
+    ordered=ordered.slice(0,cap);
     slides.forEach(function(s){if(ordered.indexOf(s)<0&&s.parentNode)s.parentNode.removeChild(s);});
     ordered.forEach(function(s,i){
       track.appendChild(s);
@@ -1121,7 +1176,7 @@ function apply(picks){
     Array.prototype.forEach.call(dots,function(d,i){d.style.display=i<ordered.length?"":"none";});
     var first=ordered[0].querySelector("img.hero-art");
     if(first&&first.loading==="lazy")first.loading="eager";
-    if(window.__gpnHeroGo)window.__gpnHeroGo(0);
+    if(window.__gpnHeroRebuild)window.__gpnHeroRebuild();
   }
   if(!missing.length){finish();return;}
   var raw=document.getElementById("gpn-search-index");
@@ -1158,6 +1213,128 @@ function apply(picks){
     finish();
   }).catch(finish);
 }
-fetch(API+"/featured",{priority:"low"}).then(function(r){return r.ok?r.json():null;})
-  .then(function(d){if(d)apply(d.games);}).catch(function(){});
+fetch(API+"/config",{priority:"low"}).then(function(r){return r.ok?r.json():null;})
+  .then(function(d){if(d)apply(d.featured,(d.counts&&d.counts.featured)||10);}).catch(function(){});
+})();
+
+/* Owner dashboard config (2026-12-13): one private config saved server-side
+   (worker /config) drives featured picks, homepage section order, drawer
+   category/language order, Our Picks, and first-10 per category. Empty or
+   failed config = baked defaults, no layout shift beyond reorder. */
+(function(){
+var API="https://goplaynova-views.goplaynova.workers.dev";
+if(!window.fetch)return;
+function reorder(parent,items,keyOf,order){
+  if(!parent||!order||!order.length)return;
+  var byKey={};
+  items.forEach(function(el){byKey[keyOf(el)]=el;});
+  var done=[];
+  order.forEach(function(k){if(byKey[k]&&done.indexOf(byKey[k])<0)done.push(byKey[k]);});
+  items.forEach(function(el){if(done.indexOf(el)<0)done.push(el);});
+  done.forEach(function(el){parent.appendChild(el);});
+}
+function applySections(order){
+  var main=document.querySelector("main.wrap");
+  if(!main)return;
+  var items=Array.prototype.slice.call(main.querySelectorAll("[data-section]"));
+  if(!items.length)return;
+  var anchor=items[items.length-1].nextSibling;
+  reorder(main,items,function(el){return el.getAttribute("data-section");},order);
+  /* keep reordered block where it was (before seo card) */
+  items.forEach(function(el){main.insertBefore(el,anchor);});
+}
+function applyDrawer(cfg){
+  var drawer=document.querySelector(".drawer");
+  if(!drawer)return;
+  if(cfg.drawerCats&&cfg.drawerCats.length){
+    var links=Array.prototype.slice.call(drawer.querySelectorAll('a.drawer-link[href*="categories/"]'));
+    if(links.length)reorder(links[0].parentNode,links,function(a){
+      var m=/categories\/([a-z0-9-]+)\//.exec(a.getAttribute("href")||"");
+      return m?m[1]:"";
+    },cfg.drawerCats);
+  }
+  if(cfg.drawerLangs&&cfg.drawerLangs.length){
+    var langs=Array.prototype.slice.call(drawer.querySelectorAll("a.drawer-link[hreflang]"));
+    if(langs.length)reorder(langs[0].parentNode,langs,function(a){
+      return a.getAttribute("hreflang");
+    },cfg.drawerLangs);
+  }
+}
+function loadIndex(){
+  var raw=document.getElementById("gpn-search-index");
+  var src=raw&&raw.getAttribute("data-src");
+  if(!src)return Promise.resolve([]);
+  return fetch(src,{priority:"low"}).then(function(r){return r.json();})
+    .catch(function(){return[];});
+}
+function cardFromIndex(e,template){
+  var lang=document.documentElement.lang||"en";
+  var card=template.cloneNode(true);
+  card.classList.remove("gpn-clone");
+  card.setAttribute("data-game",e.s);
+  var fav=card.querySelector(".fav-btn");if(fav)fav.parentNode.removeChild(fav);
+  var href=(lang==="en"?"/":"/"+lang+"/")+"games/"+e.s+"/";
+  Array.prototype.forEach.call(card.querySelectorAll("a"),function(a){a.href=href;});
+  var img=card.querySelector("img");
+  if(img){
+    var pic=card.querySelector("picture");
+    if(pic){pic.parentNode.replaceChild(img,pic);}
+    img.src=e.i.replace("thumbnail-card-160.webp","thumbnail-card-336b.webp");
+    img.srcset=img.src+" 336w, "+e.i.replace("thumbnail-card-160.webp","thumbnail-card.webp")+" 480w";
+    img.alt=e.t;img.loading="lazy";
+  }
+  var h=card.querySelector("h3 a")||card.querySelector("h3");
+  if(h)h.textContent=e.t;
+  var d=card.querySelector(".card-body p");if(d)d.textContent=e.d||"";
+  var ct=card.querySelector(".cat-tag");if(ct)ct.textContent=e.c;
+  var st=card.querySelector("[data-rating]");
+  if(st){st.setAttribute("data-rating",e.s);st.hidden=true;st.textContent="";}
+  var pl=card.querySelector("[data-plays]");
+  if(pl){pl.setAttribute("data-plays","game-"+e.s);pl.hidden=true;}
+  var rib=card.querySelector(".ribbon");
+  if(rib)rib.style.display=e.n?"":"none";
+  return card;
+}
+function applyCardList(container,picks,index,cap){
+  if(!container||!picks||!picks.length)return;
+  var cards=Array.prototype.slice.call(container.querySelectorAll(".card[data-game]"));
+  if(!cards.length)return;
+  var bySlug={};
+  cards.forEach(function(c){bySlug[c.getAttribute("data-game")]=c;});
+  var byIndex={};
+  index.forEach(function(e){byIndex[e.s]=e;});
+  var ordered=[];
+  picks.slice(0,cap||10).forEach(function(s){
+    if(bySlug[s])ordered.push(bySlug[s]);
+    else if(byIndex[s])ordered.push(cardFromIndex(byIndex[s],cards[0]));
+  });
+  cards.forEach(function(c){if(ordered.indexOf(c)<0)ordered.push(c);});
+  var plus=container.querySelector(".plus-tile");
+  ordered.forEach(function(c){container.insertBefore(c,plus||null);});
+}
+function apply(cfg){
+  if(!cfg)return;
+  applySections(cfg.sections);
+  applyDrawer(cfg);
+  var needIndex=(cfg.picks&&cfg.picks.length)||
+    (cfg.catFirst&&Object.keys(cfg.catFirst).length);
+  if(!needIndex)return;
+  loadIndex().then(function(index){
+    if(cfg.picks&&cfg.picks.length){
+      var sel=document.querySelector(".section.selection .row-track");
+      applyCardList(sel,cfg.picks,index,(cfg.counts&&cfg.counts.picks)||10);
+    }
+    if(cfg.catFirst){
+      Object.keys(cfg.catFirst).forEach(function(cat){
+        var block=document.querySelector('[data-cat="'+cat+'"] .row-track');
+        applyCardList(block,cfg.catFirst[cat],index,(cfg.counts&&cfg.counts.catFirst)||10);
+        var grid=document.querySelector("#catGrid");
+        var onCat=location.pathname.indexOf("/categories/"+cat+"/")>=0;
+        if(grid&&onCat)applyCardList(grid,cfg.catFirst[cat],index,(cfg.counts&&cfg.counts.catFirst)||10);
+      });
+    }
+  });
+}
+fetch(API+"/config",{priority:"low"}).then(function(r){return r.ok?r.json():null;})
+  .then(apply).catch(function(){});
 })();

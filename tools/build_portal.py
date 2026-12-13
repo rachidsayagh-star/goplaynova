@@ -1514,7 +1514,7 @@ def build_home(lang):
                           for g in games[:4])
         row = "".join(card(g, lang, from_dir) for g in games[:ROW_CAP])
         plus = more_tile(lang, rel(from_dir, cat_dir(lang, c)))
-        blocks.append(f"""<section class="cat-block" style="--tint:{CATS[c][0]}">
+        blocks.append(f"""<section class="cat-block" data-section="cat:{c}" data-cat="{c}" style="--tint:{CATS[c][0]}">
       <div class="cat-banner">{icon(c, CATS[c][0])}
         <div class="title-row"><span class="orn" aria-hidden="true"></span><h2>{esc(CATS[c][2][lang])}</h2><span class="orn" aria-hidden="true"></span></div>
         <span class="game-count">{count_label(lang, len(games))}</span>
@@ -1534,29 +1534,29 @@ def build_home(lang):
 <main class="wrap">
   {hero}
   <div class="all-games-cta"><a class="all-games-btn" href="{rel(from_dir, all_games_dir(lang))}">{section_icon_img('all_games', 'all-games-ico')}<span>{esc(ui['all_games'])}</span><span class="all-games-count">{len(GAMES)}</span></a></div>
-  <section class="section selection">
+  <section class="section selection" data-section="selection">
     {section_head(ui['selection'], '<span class="free-badge">' + esc(ui['free_badge']) + '</span>')}
     {scroll_row(sel, lang)}
   </section>
   {''.join(blocks)}
-  <div class="promo-tiles">
+  <div class="promo-tiles" data-section="promo">
     <a class="promo-tile promo-new" href="#new-games">{section_icon_img('new_games', 'promo-ico')}{esc(ui['new_games'])}</a>
     <a class="promo-tile promo-pop" href="#most-played">{section_icon_img('most_played', 'promo-ico')}{esc(ui['most_played'])}</a>
   </div>
-  <section class="section" id="new-games">
+  <section class="section" id="new-games" data-section="new">
     {section_head(ui['new_games'], icon_key='new_games')}
     {scroll_row(new_row, lang)}
   </section>
-  <section class="section" id="most-played">
+  <section class="section" id="most-played" data-section="most">
     {section_head(ui['most_played'], icon_key='most_played')}
     <div class="play-stats" data-play-stats hidden></div>
     {scroll_row(pop_row, lang)}
   </section>
-  <section class="section" id="articles">
+  <section class="section" id="articles" data-section="articles">
     {section_head(ui['articles'], icon_key='articles')}
     {scroll_row(''.join(article_card(a, lang, from_dir) for a in ARTICLES[:10]) + '<a class="art-more" href="' + rel(from_dir, articles_dir(lang)) + '">' + section_icon_img('articles', 'art-more-ico') + '<span>' + esc(ui['discover_more']) + '</span></a>', lang)}
   </section>
-  <section class="section" id="all-games">
+  <section class="section" id="all-games" data-section="all">
     {section_head(ui['all_games'], '<span class="game-count">' + count_label(lang, len(GAMES)) + '</span>', icon_key='all_games')}
     <div class="grid">{all_grid}</div>
     <div class="all-games-cta"><a class="all-games-btn" href="{rel(from_dir, all_games_dir(lang))}">{section_icon_img('all_games', 'all-games-ico')}<span>{esc(ui['discover_all'])}</span><span class="all-games-count">{len(GAMES)}</span></a></div>
