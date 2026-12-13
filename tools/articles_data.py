@@ -15,7 +15,784 @@
 # Body blocks: ("h2", text) / ("p", text). Inline internal links:
 #   {game:<slug>|<label>}  {cat:<slug>|<label>}  {articles|<label>}
 # Arabic copy is Fusha (owner order). No invented statistics or fake news.
-ARTICLES = [{'date': '2026-12-13',
+ARTICLES = [
+{'slug': 'browser-games-comeback-december-2026-html5',
+ 'date': '2026-12-13',
+ 'hero': 'browser-games-comeback-december-2026-friends-laptop.webp',
+ 'inline': 'browser-games-comeback-december-2026-illustration.webp',
+ 'hero_kind': 'real',
+ 'inline_kind': 'generated',
+ 'inline_alt': {'en': 'Illustration of a glowing browser window bursting with puzzle gems, word '
+                      'tiles, a race car and a mahjong tile above a phone and laptop',
+                'ar': 'رسم توضيحي لنافذة متصفح متوهجة تنبثق منها جواهر ألغاز وحروف لعبة كلمات '
+                      'وسيارة سباق وقطعة ماهجونغ فوق هاتف وحاسوب محمول',
+                'fr': "Illustration d'une fenêtre de navigateur lumineuse d'où jaillissent gemmes "
+                      "de puzzle, lettres, voiture de course et tuile de mahjong au-dessus d'un "
+                      "téléphone et d'un portable",
+                'es': 'Ilustración de una ventana de navegador brillante de la que salen gemas de '
+                      'puzle, letras, un coche de carreras y una ficha de mahjong sobre un móvil y '
+                      'un portátil',
+                'pt': 'Ilustração de uma janela de navegador brilhante de onde saem gemas de '
+                      'quebra-cabeça, letras, um carro de corrida e uma peça de mahjong sobre um '
+                      'telemóvel e um portátil'},
+ 'related': ['jewel-quest', 'snake-arena', 'word-quest', 'mahjong-garden'],
+ 'i18n': {'en': {'title': 'Browser Games Are Back: Why Free Online Games Ruled December 2026',
+                 'excerpt': 'December 2026 confirmed it: browser games are booming again. Poki '
+                            'passed 100 million monthly players, HTML5 releases keep multiplying, '
+                            'and idle, puzzle and word games lead the charts. Here is why free '
+                            'online games with no download won the month.',
+                 'seo_title': 'Browser Games Comeback December 2026: HTML5, Poki 100M Players | '
+                              'Free Online Games',
+                 'seo_desc': 'Browser games are back in December 2026: Poki reports 100 million '
+                             'monthly players, HTML5 and WebGPU power instant free online games, '
+                             'and idle, puzzle and word titles trend. Play free, no download.',
+                 'body': [('p',
+                           'If you searched for free online games this December, you were part of '
+                           'one of the biggest gaming stories of 2026: the browser game comeback. '
+                           'Updated trend reports published in the first days of December 2026 — '
+                           'from HTML5 industry coverage on 1 December to fresh analyses of why '
+                           'browser games are back, updated on 5 December — all point the same '
+                           'way. Players are tired of huge downloads, full phone storage and '
+                           'endless account screens. They want to tap a link and play, and modern '
+                           'free online games finally deliver exactly that, on any phone, tablet '
+                           'or computer.'),
+                          ('h2', 'The numbers behind the December 2026 browser boom'),
+                          ('p',
+                           'The scale is no longer small. Poki, the Amsterdam-based web gaming '
+                           'platform, reported more than 100 million monthly active players in '
+                           '2026, up from about 10 million in 2020, with around a billion '
+                           'gameplays a month across its catalogue. Its 2026 State of Web Gaming '
+                           'study, based on surveys of 2,000 web gaming consumers and 400 '
+                           'developers in the US and UK, found that 37% of web gamers play '
+                           'multiple times a day — a habit most mobile apps would envy — and that '
+                           '27% spend more than 50 dollars a month on gaming purchases across the '
+                           'wider ecosystem.'),
+                          ('p',
+                           'Supply is exploding at the same time. Industry research cited by '
+                           'MCV/Develop counted roughly 15,000 HTML5 games released in the first '
+                           'half of 2025 alone, several times the total of the same period two '
+                           'years earlier. December 2026 kept that pace: one catalogue tracking '
+                           'new browser releases verified 148 playable December titles by 13 '
+                           'December, with action, simulation, strategy and puzzle games the '
+                           'strongest genre waves, and HTML5 the dominant technology ahead of '
+                           'Godot and Unity web builds. When both players and developers move at '
+                           'once, a format stops being a nostalgia act and becomes a market.'),
+                          ('h2', 'Zero friction: the real reason players came back'),
+                          ('p',
+                           'Ask why the browser won and the answer is friction — or rather, the '
+                           'lack of it. A browser game skips the app store, the storage check, the '
+                           'account creation and the update download. Click a link and you are '
+                           'playing in seconds, which is exactly how the {cat:puzzle|free puzzle '
+                           "games} and arcade titles on GoPlayNova work. In Poki's survey, players "
+                           'rated easy access and the fact that web games are free among their top '
+                           'reasons for choosing the format. In a world of short videos and '
+                           'instant everything, waiting minutes to start a game feels broken.'),
+                          ('p',
+                           'There is also a discovery effect that publishers now take seriously. '
+                           'Poki describes the web as a discovery layer: a majority of surveyed '
+                           'players said they had downloaded or bought a game after first trying '
+                           'something on the web. That makes free browser games the demo, the '
+                           'trailer and the shop window all at once. For players, the benefit is '
+                           'simpler and better: you can try {game:jewel-quest|Jewel Quest}, a '
+                           '{game:word-quest|word game} or a {game:snake-arena|snake arena} in the '
+                           'time a native app would still be showing its loading bar, and keep '
+                           'only the ones you love.'),
+                          ('h2', 'HTML5, WebGL and WebGPU: the technology caught up'),
+                          ('p',
+                           'None of this would matter if browser games still looked like the Flash '
+                           'era. They do not. HTML5 Canvas and WebGL render smooth 2D and real 3D '
+                           'directly in the tab, WebAssembly lets performance-critical code run at '
+                           'near-native speed, and December 2026 trend coverage highlighted WebGPU '
+                           'adoption as the next step, bringing hardware-accelerated graphics '
+                           'closer to console quality inside a browser window. The Web Audio API '
+                           'handles rich sound, while service workers and progressive web app '
+                           'techniques let games save progress and even work offline after the '
+                           'first visit.'),
+                          ('p',
+                           'Distribution changed too. Instant-play ecosystems such as YouTube '
+                           'Playables, Discord Activities and Telegram Mini Apps run standard '
+                           'HTML5 and WebGL builds with zero installs, and unified bridge SDKs let '
+                           'developers ship one game to dozens of portals at once. That is why the '
+                           'same title can appear on a big portal, inside a chat app and on a site '
+                           'like GoPlayNova on the same day. For players, the practical result is '
+                           'choice: more free online games, in more languages, updated more often, '
+                           'with no storage sacrificed on the phone.'),
+                          ('h2', 'What everyone actually played in December 2026'),
+                          ('p',
+                           'The December charts tell a clear genre story. Trackers of the first '
+                           'week of December put idle and incremental clickers, survivors-style '
+                           'auto-shooters, daily word puzzles, and Christmas and racing games at '
+                           'the top of free browser play. Idle games win because they respect '
+                           'short sessions and reward return visits; daily word games turn a '
+                           'two-minute break into a streak worth protecting; survivors-style '
+                           'arenas deliver the thrill of an action game with one-thumb controls. '
+                           'Seasonal winter and holiday games spike every December, and 2026 was '
+                           'no exception.'),
+                          ('p',
+                           'Puzzle and sorting games remain the quiet giants underneath the '
+                           'trends. Match-3, mahjong, block puzzles and tidy-up sorting titles are '
+                           'easy to learn, hard to put down and perfect for touchscreens, which is '
+                           'why catalogues keep expanding them. If that is your style, start with '
+                           '{game:mahjong-garden|Mahjong Garden}, browse the {cat:match-3|match-3 '
+                           'games} and {cat:word|word games} categories, or follow our '
+                           '{articles|daily gaming articles} to see which genre jumps next. The '
+                           'pattern of 2026 is consistent: simple rules, deep progression, instant '
+                           'start.'),
+                          ('h2', 'What the comeback means for players and developers'),
+                          ('p',
+                           'For players, the browser revival means the best free games of 2026 ask '
+                           'for nothing upfront: no download, no account, no payment, and no '
+                           'powerful hardware. A modest phone with a modern browser is now a '
+                           'complete games machine. For developers, it means a genuinely open '
+                           'distribution channel where a small team can reach millions without '
+                           'negotiating with an app store, and where a game can be updated for '
+                           'everyone the moment a fix is ready. Advertisers have noticed the '
+                           'audience too, which keeps the model sustainable: free for players, '
+                           'funded by the ads around the games.'),
+                          ('p',
+                           'The honest limit is that browser games will not replace console '
+                           'blockbusters or big PC releases, and they do not need to. They own a '
+                           'different moment: the five minutes on the bus, the coffee break, the '
+                           'evening wind-down, the quick match with a friend on another screen. '
+                           'December 2026 showed that moment is enormous — a hundred million '
+                           'monthly players on one platform alone. So bookmark your favourite free '
+                           'online games portal, keep your storage free, and play the way the web '
+                           'always promised: instantly.'),
+                          ('h2', 'Frequently asked questions about browser games in 2026'),
+                          ('p',
+                           'Are browser games really popular again in 2026? Yes. Poki reported '
+                           'over 100 million monthly active players in 2026, up from about 10 '
+                           'million in 2020, and its survey found 37% of web gamers play multiple '
+                           'times a day. December 2026 trend reports from several industry '
+                           'trackers describe the same growth.'),
+                          ('p',
+                           'What technology do modern browser games use? Most run on HTML5 with '
+                           'Canvas or WebGL graphics, WebAssembly for speed, and increasingly '
+                           'WebGPU for advanced 3D. They play in Chrome, Safari, Firefox and Edge '
+                           'on phones and computers with no plugins and no installation.'),
+                          ('p',
+                           'Which free online games are trending in December 2026? Idle and '
+                           'incremental clickers, survivors-style auto-shooters, daily word '
+                           'puzzles, Christmas games and racing games led early-December browser '
+                           'charts, with puzzle, match-3 and mahjong titles strong all month.'),
+                          ('p',
+                           'Do I need to download or pay to play browser games? No. Free online '
+                           'games on GoPlayNova start instantly in your browser with no download, '
+                           'no account and no payment — just tap and play on phone, tablet or '
+                           'computer.')]},
+          'ar': {'title': 'ألعاب المتصفح عادت بقوة: لماذا سيطرت الألعاب المجانية أونلاين على '
+                          'ديسمبر 2026',
+                 'excerpt': 'أكد ديسمبر 2026 الخبر: ألعاب المتصفح تزدهر من جديد. تجاوزت منصة Poki '
+                            'مئة مليون لاعب شهريا، وإصدارات HTML5 تتضاعف، وألعاب الخمول والألغاز '
+                            'والكلمات تتصدر. إليك لماذا فازت الألعاب المجانية أونلاين دون تحميل '
+                            'هذا الشهر.',
+                 'seo_title': 'عودة ألعاب المتصفح ديسمبر 2026: HTML5 ومئة مليون لاعب | ألعاب '
+                              'مجانية أونلاين',
+                 'seo_desc': 'ألعاب المتصفح عادت في ديسمبر 2026: Poki تعلن 100 مليون لاعب شهريا، '
+                             'وتقنيات HTML5 وWebGPU تشغّل ألعابا مجانية أونلاين فورية، وألعاب '
+                             'الخمول والألغاز والكلمات في الصدارة. العب مجانا دون تحميل.',
+                 'body': [('p',
+                           'إذا بحثت عن ألعاب مجانية أونلاين في ديسمبر هذا العام، فقد كنت جزءا من '
+                           'واحدة من أكبر قصص الألعاب في 2026: عودة ألعاب المتصفح. تقارير '
+                           'الاتجاهات المحدثة في الأيام الأولى من ديسمبر 2026، من تغطية صناعة '
+                           'HTML5 في الأول من ديسمبر إلى تحليلات جديدة عن أسباب عودة ألعاب المتصفح '
+                           'حُدّثت في الخامس من ديسمبر، تشير كلها إلى الاتجاه نفسه. لقد تعب '
+                           'اللاعبون من التحميلات الضخمة وامتلاء ذاكرة الهاتف وشاشات إنشاء '
+                           'الحسابات التي لا تنتهي. يريدون الضغط على رابط واللعب فورا، والألعاب '
+                           'المجانية أونلاين الحديثة تقدم ذلك بالضبط، على أي هاتف أو لوحي أو '
+                           'حاسوب.'),
+                          ('h2', 'الأرقام وراء ازدهار ألعاب المتصفح في ديسمبر 2026'),
+                          ('p',
+                           'لم يعد الحجم صغيرا. فقد أعلنت منصة Poki، ومقرها أمستردام، أكثر من 100 '
+                           'مليون لاعب نشط شهريا في 2026، ارتفاعا من نحو 10 ملايين في 2020، مع ما '
+                           'يقارب مليار جلسة لعب شهريا عبر مكتبتها. ووجدت دراستها عن حالة ألعاب '
+                           'الويب في 2026، المبنية على استطلاعين شملا 2000 لاعب و400 مطور في '
+                           'الولايات المتحدة والمملكة المتحدة، أن 37% من لاعبي الويب يلعبون عدة '
+                           'مرات في اليوم، وهي عادة تحسدها معظم تطبيقات الهاتف، وأن 27% ينفقون '
+                           'أكثر من 50 دولارا شهريا على مشتريات الألعاب في المنظومة الأوسع.'),
+                          ('p',
+                           'وفي الوقت نفسه ينفجر العرض. فقد أحصت أبحاث صناعية نقلتها MCV/Develop '
+                           'نحو 15 ألف لعبة HTML5 صدرت في النصف الأول من 2025 وحده، أي عدة أضعاف '
+                           'مجموع الفترة نفسها قبل عامين. وحافظ ديسمبر 2026 على هذا الإيقاع: تحقق '
+                           'أحد الفهارس المتتبعة للإصدارات الجديدة من 148 لعبة متصفح قابلة للعب في '
+                           'ديسمبر حتى الثالث عشر منه، وكانت ألعاب الحركة والمحاكاة والاستراتيجية '
+                           'والألغاز أقوى الموجات، وتقنية HTML5 هي المهيمنة قبل نسخ الويب من Godot '
+                           'وUnity. حين يتحرك اللاعبون والمطورون معا، يتوقف الشكل عن كونه حنينا '
+                           'ويصبح سوقا.'),
+                          ('h2', 'انعدام الاحتكاك: السبب الحقيقي لعودة اللاعبين'),
+                          ('p',
+                           'اسأل لماذا فاز المتصفح وستجد الجواب هو الاحتكاك، أو بالأحرى غيابه. '
+                           'لعبة المتصفح تتجاوز متجر التطبيقات وفحص المساحة وإنشاء الحساب وتحميل '
+                           'التحديثات. اضغط رابطا وستلعب خلال ثوان، وهذا بالضبط أسلوب '
+                           '{cat:puzzle|ألعاب الألغاز المجانية} وألعاب الأركيد على GoPlayNova. وفي '
+                           'استطلاع Poki، وضع اللاعبون سهولة الوصول وكون ألعاب الويب مجانية في '
+                           'مقدمة أسباب اختيارهم لهذا الشكل. في عالم الفيديوهات القصيرة وكل شيء '
+                           'فوري، يبدو انتظار دقائق لبدء لعبة أمرا معطلا.'),
+                          ('p',
+                           'وهناك أيضا أثر الاكتشاف الذي بات الناشرون يأخذونه بجدية. تصف Poki '
+                           'الويب بأنه طبقة اكتشاف: فقد قال أغلب اللاعبين المستطلعين إنهم حمّلوا '
+                           'أو اشتروا لعبة بعد تجربة شيء على الويب أولا. وهذا يجعل ألعاب المتصفح '
+                           'المجانية هي النسخة التجريبية والإعلان وواجهة المتجر في آن واحد. أما '
+                           'فائدة اللاعب فأبسط وأفضل: يمكنك تجربة {game:jewel-quest|Jewel Quest} '
+                           'أو {game:word-quest|لعبة كلمات} أو {game:snake-arena|حلبة الثعبان} في '
+                           'الوقت الذي ما يزال فيه تطبيق أصلي يعرض شريط التحميل، وتحتفظ فقط بما '
+                           'يعجبك.'),
+                          ('h2', 'HTML5 وWebGL وWebGPU: التقنية لحقت بالركب'),
+                          ('p',
+                           'لن يعني هذا شيئا لو بقيت ألعاب المتصفح تبدو كعصر Flash، لكنها لم تعد '
+                           'كذلك. ترسم HTML5 Canvas وWebGL رسومات ثنائية سلسة وثلاثية حقيقية داخل '
+                           'التبويب، وتتيح WebAssembly تشغيل الشيفرة الحساسة للأداء بسرعة قريبة من '
+                           'الأصلية، وأبرزت تغطية اتجاهات ديسمبر 2026 اعتماد WebGPU خطوة تالية '
+                           'تجلب رسومات مسرّعة عتاديا أقرب إلى جودة أجهزة اللعب داخل نافذة متصفح. '
+                           'وتتولى واجهة Web Audio الصوت الغني، بينما تتيح تقنيات تطبيقات الويب '
+                           'التقدمية حفظ التقدم وحتى اللعب دون اتصال بعد الزيارة الأولى.'),
+                          ('p',
+                           'تغير التوزيع أيضا. فمنظومات اللعب الفوري مثل YouTube Playables '
+                           'وDiscord Activities وتطبيقات Telegram المصغرة تشغّل نسخ HTML5 وWebGL '
+                           'القياسية دون أي تثبيت، وحزم الربط الموحدة تتيح للمطورين إصدار لعبة '
+                           'واحدة لعشرات البوابات دفعة واحدة. لهذا قد تظهر اللعبة نفسها على بوابة '
+                           'كبرى وداخل تطبيق محادثة وعلى موقع مثل GoPlayNova في اليوم نفسه. '
+                           'والنتيجة العملية للاعبين هي الاختيار: ألعاب مجانية أونلاين أكثر، بلغات '
+                           'أكثر، تُحدّث بوتيرة أسرع، دون التضحية بمساحة الهاتف.'),
+                          ('h2', 'ما الذي لعبه الجميع فعلا في ديسمبر 2026'),
+                          ('p',
+                           'تحكي قوائم ديسمبر قصة أنواع واضحة. فقد وضعت متتبعات الأسبوع الأول من '
+                           'ديسمبر ألعاب الخمول والنقر التراكمي، وألعاب إطلاق النار التلقائي على '
+                           'نمط الناجين، وألغاز الكلمات اليومية، وألعاب عيد الميلاد والسباقات في '
+                           'صدارة اللعب المجاني على المتصفح. تفوز ألعاب الخمول لأنها تحترم الجلسات '
+                           'القصيرة وتكافئ العودة، وتحول ألعاب الكلمات اليومية استراحة الدقيقتين '
+                           'إلى سلسلة تستحق الحماية، وتقدم حلبات الناجين إثارة لعبة حركة بتحكم '
+                           'بإبهام واحد. وتقفز ألعاب الشتاء والأعياد كل ديسمبر، ولم يكن 2026 '
+                           'استثناء.'),
+                          ('p',
+                           'وتبقى ألعاب الألغاز والفرز هي العمالقة الهادئين تحت الاتجاهات. فألعاب '
+                           'مطابقة الثلاثة والماهجونغ وألغاز المكعبات والترتيب سهلة التعلم وصعبة '
+                           'الترك ومثالية لشاشات اللمس، ولهذا تواصل المكتبات توسيعها. إن كان هذا '
+                           'أسلوبك، فابدأ بـ{game:mahjong-garden|Mahjong Garden}، وتصفح فئتي '
+                           '{cat:match-3|ألعاب مطابقة الثلاثة} و{cat:word|ألعاب الكلمات}، أو تابع '
+                           '{articles|مقالاتنا اليومية عن الألعاب} لترى أي نوع سيقفز تاليا. نمط '
+                           '2026 ثابت: قواعد بسيطة، وتقدم عميق، وبداية فورية.'),
+                          ('h2', 'ماذا تعني العودة للاعبين والمطورين'),
+                          ('p',
+                           'بالنسبة إلى اللاعبين، تعني نهضة المتصفح أن أفضل الألعاب المجانية في '
+                           '2026 لا تطلب شيئا مقدما: لا تحميل، لا حساب، لا دفع، ولا عتاد قوي. '
+                           'فهاتف متواضع بمتصفح حديث أصبح آلة ألعاب كاملة. وبالنسبة إلى المطورين، '
+                           'تعني قناة توزيع مفتوحة حقا يستطيع فيها فريق صغير الوصول إلى الملايين '
+                           'دون التفاوض مع متجر تطبيقات، وتُحدّث فيها اللعبة للجميع لحظة جاهزية '
+                           'الإصلاح. وقد لاحظ المعلنون هذا الجمهور أيضا، ما يبقي النموذج مستداما: '
+                           'مجاني للاعبين، وممول بالإعلانات حول الألعاب.'),
+                          ('p',
+                           'والحد الصادق هو أن ألعاب المتصفح لن تحل محل ألعاب أجهزة اللعب الضخمة '
+                           'أو إصدارات الحاسوب الكبرى، وهي لا تحتاج إلى ذلك. إنها تملك لحظة '
+                           'مختلفة: الدقائق الخمس في الحافلة، واستراحة القهوة، وهدوء المساء، '
+                           'والمباراة السريعة مع صديق على شاشة أخرى. وقد أظهر ديسمبر 2026 أن تلك '
+                           'اللحظة هائلة: مئة مليون لاعب شهريا على منصة واحدة وحدها. فاحفظ بوابة '
+                           'ألعابك المجانية المفضلة، واترك مساحتك حرة، والعب كما وعد الويب دائما: '
+                           'فورا.'),
+                          ('h2', 'أسئلة شائعة عن ألعاب المتصفح في 2026'),
+                          ('p',
+                           'هل ألعاب المتصفح شائعة حقا من جديد في 2026؟ نعم. أعلنت Poki أكثر من '
+                           '100 مليون لاعب نشط شهريا في 2026، ارتفاعا من نحو 10 ملايين في 2020، '
+                           'ووجد استطلاعها أن 37% من لاعبي الويب يلعبون عدة مرات يوميا. وتصف '
+                           'تقارير اتجاهات ديسمبر 2026 من عدة متتبعات صناعية النمو نفسه.'),
+                          ('p',
+                           'ما التقنية التي تستخدمها ألعاب المتصفح الحديثة؟ تعمل معظمها بـHTML5 مع '
+                           'رسومات Canvas أو WebGL، وWebAssembly للسرعة، وبشكل متزايد WebGPU '
+                           'للرسومات الثلاثية المتقدمة. وتعمل في Chrome وSafari وFirefox وEdge على '
+                           'الهواتف والحواسيب دون إضافات ودون تثبيت.'),
+                          ('p',
+                           'ما الألعاب المجانية أونلاين الرائجة في ديسمبر 2026؟ تصدرت ألعاب الخمول '
+                           'والنقر التراكمي وألعاب الناجين وألغاز الكلمات اليومية وألعاب عيد '
+                           'الميلاد والسباقات قوائم المتصفح في أوائل ديسمبر، مع قوة ألعاب الألغاز '
+                           'ومطابقة الثلاثة والماهجونغ طوال الشهر.'),
+                          ('p',
+                           'هل أحتاج إلى تحميل أو دفع للعب ألعاب المتصفح؟ لا. الألعاب المجانية '
+                           'أونلاين على GoPlayNova تبدأ فورا في متصفحك دون تحميل ودون حساب ودون '
+                           'دفع، فقط اضغط والعب على الهاتف أو اللوحي أو الحاسوب.')]},
+          'fr': {'title': 'Les jeux navigateur sont de retour : pourquoi les jeux en ligne '
+                          'gratuits ont dominé décembre 2026',
+                 'excerpt': "Décembre 2026 l'a confirmé : les jeux navigateur explosent à nouveau. "
+                            'Poki a dépassé 100 millions de joueurs mensuels, les sorties HTML5 se '
+                            'multiplient, et les jeux idle, puzzle et de mots mènent les '
+                            'classements. Voici pourquoi les jeux en ligne gratuits sans '
+                            'téléchargement ont gagné le mois.',
+                 'seo_title': 'Retour des jeux navigateur décembre 2026 : HTML5, Poki 100M de '
+                              'joueurs | Jeux en ligne gratuits',
+                 'seo_desc': 'Les jeux navigateur reviennent en décembre 2026 : Poki annonce 100 '
+                             'millions de joueurs mensuels, HTML5 et WebGPU alimentent des jeux en '
+                             'ligne gratuits instantanés, idle, puzzle et mots en tête. Jouez '
+                             'gratuit, sans téléchargement.',
+                 'body': [('p',
+                           'Si vous avez cherché des jeux en ligne gratuits ce mois de décembre, '
+                           "vous faisiez partie d'une des plus grandes histoires du jeu vidéo en "
+                           '2026 : le retour des jeux navigateur. Les rapports de tendances '
+                           'publiés dans les premiers jours de décembre 2026, de la couverture de '
+                           "l'industrie HTML5 le 1er décembre aux nouvelles analyses sur le retour "
+                           'des jeux navigateur mises à jour le 5 décembre, pointent tous dans la '
+                           'même direction. Les joueurs en ont assez des téléchargements énormes, '
+                           'des téléphones pleins et des écrans de création de compte sans fin. '
+                           'Ils veulent toucher un lien et jouer, et les jeux en ligne gratuits '
+                           'modernes offrent exactement cela, sur téléphone, tablette ou '
+                           'ordinateur.'),
+                          ('h2', "Les chiffres derrière l'essor du navigateur en décembre 2026"),
+                          ('p',
+                           "L'échelle n'est plus petite. Poki, la plateforme de jeux web basée à "
+                           'Amsterdam, a annoncé plus de 100 millions de joueurs actifs mensuels '
+                           "en 2026, contre environ 10 millions en 2020, avec près d'un milliard "
+                           "de parties par mois sur son catalogue. Son étude 2026 sur l'état du "
+                           'jeu web, fondée sur des sondages auprès de 2 000 joueurs web et 400 '
+                           'développeurs aux États-Unis et au Royaume-Uni, révèle que 37 % des '
+                           'joueurs web jouent plusieurs fois par jour — une habitude que la '
+                           'plupart des applications mobiles envieraient — et que 27 % dépensent '
+                           "plus de 50 dollars par mois en achats de jeux dans l'écosystème au "
+                           'sens large.'),
+                          ('p',
+                           "L'offre explose en même temps. Des recherches sectorielles citées par "
+                           "MCV/Develop comptaient environ 15 000 jeux HTML5 sortis rien qu'au "
+                           'premier semestre 2025, plusieurs fois le total de la même période deux '
+                           'ans plus tôt. Décembre 2026 a gardé ce rythme : un catalogue suivant '
+                           'les nouvelles sorties navigateur avait vérifié 148 titres jouables de '
+                           "décembre au 13 décembre, avec l'action, la simulation, la stratégie et "
+                           'le puzzle comme vagues de genres les plus fortes, et HTML5 comme '
+                           'technologie dominante devant les versions web Godot et Unity. Quand '
+                           "joueurs et développeurs bougent ensemble, un format cesse d'être "
+                           'nostalgique et devient un marché.'),
+                          ('h2', 'Zéro friction : la vraie raison du retour des joueurs'),
+                          ('p',
+                           'Demandez pourquoi le navigateur a gagné et la réponse est la friction '
+                           '— ou plutôt son absence. Un jeu navigateur saute la boutique '
+                           "d'applications, le contrôle de stockage, la création de compte et le "
+                           'téléchargement des mises à jour. Cliquez un lien et vous jouez en '
+                           'quelques secondes, exactement comme les {cat:puzzle|jeux de puzzle '
+                           "gratuits} et les titres d'arcade de GoPlayNova. Dans le sondage de "
+                           "Poki, les joueurs plaçaient l'accès facile et la gratuité des jeux web "
+                           'parmi leurs principales raisons de choisir ce format. Dans un monde de '
+                           'vidéos courtes et de tout-instantané, attendre des minutes pour '
+                           'commencer un jeu semble cassé.'),
+                          ('p',
+                           'Il y a aussi un effet de découverte que les éditeurs prennent '
+                           'désormais au sérieux. Poki décrit le web comme une couche de '
+                           'découverte : la majorité des joueurs sondés disaient avoir téléchargé '
+                           "ou acheté un jeu après avoir d'abord essayé quelque chose sur le web. "
+                           'Les jeux navigateur gratuits deviennent ainsi la démo, la '
+                           "bande-annonce et la vitrine à la fois. Pour les joueurs, l'avantage "
+                           'est plus simple et meilleur : essayer {game:jewel-quest|Jewel Quest}, '
+                           'un {game:word-quest|jeu de mots} ou une {game:snake-arena|arène de '
+                           'serpent} dans le temps où une application native afficherait encore sa '
+                           "barre de chargement, et ne garder que ceux qu'on aime."),
+                          ('h2', 'HTML5, WebGL et WebGPU : la technologie a rattrapé son retard'),
+                          ('p',
+                           'Rien de tout cela ne compterait si les jeux navigateur ressemblaient '
+                           "encore à l'ère Flash. Ce n'est plus le cas. HTML5 Canvas et WebGL "
+                           "rendent une 2D fluide et une vraie 3D directement dans l'onglet, "
+                           'WebAssembly fait tourner le code critique à une vitesse proche du '
+                           'natif, et la couverture des tendances de décembre 2026 a mis en avant '
+                           "l'adoption de WebGPU comme étape suivante, rapprochant les graphismes "
+                           'accélérés par le matériel de la qualité console dans une fenêtre de '
+                           "navigateur. L'API Web Audio gère un son riche, tandis que les "
+                           "techniques d'application web progressive permettent de sauvegarder la "
+                           'progression et même de jouer hors ligne après la première visite.'),
+                          ('p',
+                           'La distribution a changé aussi. Les écosystèmes de jeu instantané '
+                           'comme YouTube Playables, Discord Activities et les mini-applications '
+                           'Telegram font tourner des versions HTML5 et WebGL standard sans aucune '
+                           'installation, et les SDK de pont unifiés permettent aux développeurs '
+                           "de publier un jeu sur des dizaines de portails à la fois. C'est "
+                           'pourquoi le même titre peut apparaître sur un grand portail, dans une '
+                           'application de messagerie et sur un site comme GoPlayNova le même '
+                           'jour. Pour les joueurs, le résultat pratique est le choix : plus de '
+                           'jeux en ligne gratuits, en plus de langues, mis à jour plus souvent, '
+                           'sans sacrifier le stockage du téléphone.'),
+                          ('h2', 'À quoi tout le monde a vraiment joué en décembre 2026'),
+                          ('p',
+                           'Les classements de décembre racontent une histoire de genres claire. '
+                           'Les observateurs de la première semaine de décembre plaçaient les '
+                           'clickers idle et incrémentaux, les auto-shooters façon survivors, les '
+                           'puzzles de mots quotidiens, et les jeux de Noël et de course en tête '
+                           "du jeu navigateur gratuit. Les jeux idle gagnent parce qu'ils "
+                           'respectent les sessions courtes et récompensent les retours ; les jeux '
+                           'de mots quotidiens transforment une pause de deux minutes en série à '
+                           "protéger ; les arènes survivors livrent le frisson d'un jeu d'action "
+                           "au pouce. Les jeux d'hiver et de fêtes bondissent chaque décembre, et "
+                           "2026 n'a pas fait exception."),
+                          ('p',
+                           'Les jeux de puzzle et de tri restent les géants silencieux sous les '
+                           'tendances. Match-3, mahjong, puzzles de blocs et jeux de rangement '
+                           'sont faciles à apprendre, difficiles à lâcher et parfaits pour les '
+                           "écrans tactiles, c'est pourquoi les catalogues continuent de les "
+                           "étoffer. Si c'est votre style, commencez par "
+                           '{game:mahjong-garden|Mahjong Garden}, parcourez les catégories '
+                           '{cat:match-3|jeux match-3} et {cat:word|jeux de mots}, ou suivez nos '
+                           '{articles|articles quotidiens sur les jeux} pour voir quel genre '
+                           'bondira ensuite. Le motif de 2026 est constant : règles simples, '
+                           'progression profonde, démarrage instantané.'),
+                          ('h2', 'Ce que ce retour signifie pour les joueurs et les développeurs'),
+                          ('p',
+                           'Pour les joueurs, la renaissance du navigateur signifie que les '
+                           "meilleurs jeux gratuits de 2026 ne demandent rien d'avance : ni "
+                           'téléchargement, ni compte, ni paiement, ni matériel puissant. Un '
+                           'téléphone modeste avec un navigateur moderne est désormais une machine '
+                           "de jeu complète. Pour les développeurs, c'est un canal de distribution "
+                           'vraiment ouvert où une petite équipe peut toucher des millions de '
+                           "personnes sans négocier avec une boutique d'applications, et où un jeu "
+                           "peut être mis à jour pour tout le monde dès qu'un correctif est prêt. "
+                           'Les annonceurs ont aussi remarqué ce public, ce qui rend le modèle '
+                           'durable : gratuit pour les joueurs, financé par les publicités autour '
+                           'des jeux.'),
+                          ('p',
+                           "La limite honnête, c'est que les jeux navigateur ne remplaceront pas "
+                           "les blockbusters console ni les grosses sorties PC, et ils n'en ont "
+                           'pas besoin. Ils possèdent un autre moment : les cinq minutes dans le '
+                           'bus, la pause café, la détente du soir, le match rapide avec un ami '
+                           'sur un autre écran. Décembre 2026 a montré que ce moment est immense — '
+                           'cent millions de joueurs mensuels sur une seule plateforme. Alors '
+                           'gardez votre portail de jeux en ligne gratuits préféré en favori, '
+                           "laissez votre stockage libre, et jouez comme le web l'a toujours "
+                           'promis : instantanément.'),
+                          ('h2', 'Questions fréquentes sur les jeux navigateur en 2026'),
+                          ('p',
+                           'Les jeux navigateur sont-ils vraiment populaires à nouveau en 2026 ? '
+                           'Oui. Poki a annoncé plus de 100 millions de joueurs actifs mensuels en '
+                           '2026, contre environ 10 millions en 2020, et son sondage a trouvé que '
+                           '37 % des joueurs web jouent plusieurs fois par jour. Les rapports de '
+                           'tendances de décembre 2026 de plusieurs observateurs décrivent la même '
+                           'croissance.'),
+                          ('p',
+                           'Quelle technologie utilisent les jeux navigateur modernes ? La plupart '
+                           'tournent en HTML5 avec des graphismes Canvas ou WebGL, WebAssembly '
+                           'pour la vitesse, et de plus en plus WebGPU pour la 3D avancée. Ils '
+                           'fonctionnent dans Chrome, Safari, Firefox et Edge sur téléphones et '
+                           'ordinateurs, sans plugins ni installation.'),
+                          ('p',
+                           'Quels jeux en ligne gratuits sont tendance en décembre 2026 ? Les '
+                           'clickers idle, les auto-shooters survivors, les puzzles de mots '
+                           'quotidiens, les jeux de Noël et de course menaient les classements '
+                           'navigateur de début décembre, avec les puzzles, match-3 et mahjong '
+                           'forts tout le mois.'),
+                          ('p',
+                           'Dois-je télécharger ou payer pour jouer aux jeux navigateur ? Non. Les '
+                           'jeux en ligne gratuits de GoPlayNova démarrent instantanément dans '
+                           'votre navigateur, sans téléchargement, sans compte et sans paiement — '
+                           'touchez et jouez sur téléphone, tablette ou ordinateur.')]},
+          'es': {'title': 'Los juegos de navegador han vuelto: por qué los juegos gratis online '
+                          'dominaron diciembre de 2026',
+                 'excerpt': 'Diciembre de 2026 lo confirmó: los juegos de navegador vuelven a '
+                            'despegar. Poki superó los 100 millones de jugadores mensuales, los '
+                            'lanzamientos HTML5 se multiplican y los juegos idle, de puzles y de '
+                            'palabras lideran. Así ganaron el mes los juegos gratis online sin '
+                            'descarga.',
+                 'seo_title': 'Vuelven los juegos de navegador diciembre 2026: HTML5, Poki 100M de '
+                              'jugadores | Juegos gratis online',
+                 'seo_desc': 'Los juegos de navegador vuelven en diciembre de 2026: Poki anuncia '
+                             '100 millones de jugadores mensuales, HTML5 y WebGPU impulsan juegos '
+                             'gratis online instantáneos, con idle, puzles y palabras en cabeza. '
+                             'Juega gratis, sin descargar.',
+                 'body': [('p',
+                           'Si buscaste juegos gratis online este diciembre, formaste parte de una '
+                           'de las mayores historias del videojuego en 2026: el regreso de los '
+                           'juegos de navegador. Los informes de tendencias publicados en los '
+                           'primeros días de diciembre de 2026, desde la cobertura de la industria '
+                           'HTML5 del 1 de diciembre hasta los nuevos análisis sobre por qué '
+                           'vuelven los juegos de navegador, actualizados el 5 de diciembre, '
+                           'apuntan en la misma dirección. Los jugadores están cansados de '
+                           'descargas enormes, móviles llenos y pantallas de registro infinitas. '
+                           'Quieren tocar un enlace y jugar, y los juegos gratis online modernos '
+                           'ofrecen exactamente eso, en cualquier móvil, tableta u ordenador.'),
+                          ('h2', 'Las cifras detrás del auge del navegador en diciembre de 2026'),
+                          ('p',
+                           'La escala ya no es pequeña. Poki, la plataforma de juegos web con sede '
+                           'en Ámsterdam, anunció más de 100 millones de jugadores activos '
+                           'mensuales en 2026, frente a unos 10 millones en 2020, con cerca de mil '
+                           'millones de partidas al mes en su catálogo. Su estudio de 2026 sobre '
+                           'el estado del juego web, basado en encuestas a 2.000 jugadores web y '
+                           '400 desarrolladores en EE. UU. y Reino Unido, halló que el 37 % de los '
+                           'jugadores web juega varias veces al día — un hábito que la mayoría de '
+                           'las apps móviles envidiaría — y que el 27 % gasta más de 50 dólares al '
+                           'mes en compras de juegos en el ecosistema general.'),
+                          ('p',
+                           'La oferta explota al mismo tiempo. Una investigación del sector citada '
+                           'por MCV/Develop contó unos 15.000 juegos HTML5 lanzados solo en la '
+                           'primera mitad de 2025, varias veces el total del mismo periodo dos '
+                           'años antes. Diciembre de 2026 mantuvo el ritmo: un catálogo que sigue '
+                           'los lanzamientos nuevos de navegador había verificado 148 títulos '
+                           'jugables de diciembre a día 13, con acción, simulación, estrategia y '
+                           'puzles como géneros más fuertes, y HTML5 como tecnología dominante por '
+                           'delante de las versiones web de Godot y Unity. Cuando jugadores y '
+                           'desarrolladores se mueven a la vez, un formato deja de ser nostalgia y '
+                           'se convierte en mercado.'),
+                          ('h2', 'Cero fricción: la verdadera razón del regreso de los jugadores'),
+                          ('p',
+                           'Pregunta por qué ganó el navegador y la respuesta es la fricción, o '
+                           'mejor, su ausencia. Un juego de navegador se salta la tienda de apps, '
+                           'la comprobación de almacenamiento, la creación de cuenta y la descarga '
+                           'de actualizaciones. Haz clic en un enlace y estás jugando en segundos, '
+                           'exactamente como los {cat:puzzle|juegos de puzles gratis} y los '
+                           'títulos arcade de GoPlayNova. En la encuesta de Poki, los jugadores '
+                           'situaron el acceso fácil y que los juegos web sean gratis entre sus '
+                           'principales motivos para elegir el formato. En un mundo de vídeos '
+                           'cortos y todo instantáneo, esperar minutos para empezar un juego '
+                           'parece roto.'),
+                          ('p',
+                           'También hay un efecto descubrimiento que las editoras ya se toman en '
+                           'serio. Poki describe la web como una capa de descubrimiento: la '
+                           'mayoría de los jugadores encuestados dijo haber descargado o comprado '
+                           'un juego tras probar primero algo en la web. Eso convierte los juegos '
+                           'de navegador gratis en demo, tráiler y escaparate a la vez. Para los '
+                           'jugadores, la ventaja es más simple y mejor: probar '
+                           '{game:jewel-quest|Jewel Quest}, un {game:word-quest|juego de palabras} '
+                           'o una {game:snake-arena|arena de serpientes} en el tiempo en que una '
+                           'app nativa seguiría mostrando su barra de carga, y quedarse solo con '
+                           'los que gustan.'),
+                          ('h2', 'HTML5, WebGL y WebGPU: la tecnología se puso al día'),
+                          ('p',
+                           'Nada de esto importaría si los juegos de navegador siguieran '
+                           'pareciendo de la era Flash. Ya no es así. HTML5 Canvas y WebGL dibujan '
+                           '2D fluido y 3D real directamente en la pestaña, WebAssembly ejecuta el '
+                           'código crítico a velocidad casi nativa, y la cobertura de tendencias '
+                           'de diciembre de 2026 destacó la adopción de WebGPU como siguiente '
+                           'paso, acercando los gráficos acelerados por hardware a la calidad de '
+                           'consola dentro de una ventana del navegador. La API Web Audio gestiona '
+                           'un sonido rico, mientras las técnicas de aplicación web progresiva '
+                           'permiten guardar el progreso e incluso jugar sin conexión tras la '
+                           'primera visita.'),
+                          ('p',
+                           'La distribución también cambió. Ecosistemas de juego instantáneo como '
+                           'YouTube Playables, Discord Activities y las mini apps de Telegram '
+                           'ejecutan versiones estándar HTML5 y WebGL sin ninguna instalación, y '
+                           'los SDK puente unificados permiten publicar un juego en decenas de '
+                           'portales a la vez. Por eso el mismo título puede aparecer en un gran '
+                           'portal, dentro de una app de chat y en un sitio como GoPlayNova el '
+                           'mismo día. Para los jugadores, el resultado práctico es elección: más '
+                           'juegos gratis online, en más idiomas, actualizados más a menudo, sin '
+                           'sacrificar el almacenamiento del móvil.'),
+                          ('h2', 'A qué jugó todo el mundo en diciembre de 2026'),
+                          ('p',
+                           'Las listas de diciembre cuentan una historia de géneros clara. Los '
+                           'rastreadores de la primera semana de diciembre situaron los clickers '
+                           'idle e incrementales, los auto-shooters estilo survivors, los puzles '
+                           'de palabras diarios y los juegos de Navidad y carreras en lo alto del '
+                           'juego de navegador gratuito. Los idle ganan porque respetan las '
+                           'sesiones cortas y recompensan volver; los juegos de palabras diarios '
+                           'convierten una pausa de dos minutos en una racha que proteger; las '
+                           'arenas survivors dan la emoción de un juego de acción con un pulgar. '
+                           'Los juegos de invierno y fiestas se disparan cada diciembre, y 2026 no '
+                           'fue excepción.'),
+                          ('p',
+                           'Los puzles y los juegos de clasificar siguen siendo los gigantes '
+                           'silenciosos bajo las tendencias. Match-3, mahjong, puzles de bloques y '
+                           'juegos de ordenar son fáciles de aprender, difíciles de soltar y '
+                           'perfectos para pantallas táctiles, por eso los catálogos los siguen '
+                           'ampliando. Si es tu estilo, empieza con {game:mahjong-garden|Mahjong '
+                           'Garden}, explora las categorías de {cat:match-3|juegos match-3} y '
+                           '{cat:word|juegos de palabras}, o sigue nuestros {articles|artículos '
+                           'diarios de juegos} para ver qué género salta después. El patrón de '
+                           '2026 es constante: reglas simples, progreso profundo, inicio '
+                           'instantáneo.'),
+                          ('h2', 'Qué significa el regreso para jugadores y desarrolladores'),
+                          ('p',
+                           'Para los jugadores, el renacer del navegador significa que los mejores '
+                           'juegos gratis de 2026 no piden nada por adelantado: ni descarga, ni '
+                           'cuenta, ni pago, ni hardware potente. Un móvil modesto con un '
+                           'navegador moderno ya es una máquina de juegos completa. Para los '
+                           'desarrolladores, es un canal de distribución realmente abierto donde '
+                           'un equipo pequeño puede llegar a millones sin negociar con una tienda '
+                           'de apps, y donde un juego se actualiza para todos en cuanto el arreglo '
+                           'está listo. Los anunciantes también han notado la audiencia, lo que '
+                           'hace sostenible el modelo: gratis para los jugadores, financiado por '
+                           'los anuncios alrededor de los juegos.'),
+                          ('p',
+                           'El límite honesto es que los juegos de navegador no sustituirán a los '
+                           'grandes títulos de consola ni a los lanzamientos potentes de PC, y no '
+                           'lo necesitan. Poseen otro momento: los cinco minutos en el autobús, la '
+                           'pausa del café, la calma de la noche, la partida rápida con un amigo '
+                           'en otra pantalla. Diciembre de 2026 demostró que ese momento es '
+                           'enorme: cien millones de jugadores mensuales solo en una plataforma. '
+                           'Así que guarda tu portal favorito de juegos gratis online, mantén '
+                           'libre tu almacenamiento y juega como la web siempre prometió: al '
+                           'instante.'),
+                          ('h2', 'Preguntas frecuentes sobre juegos de navegador en 2026'),
+                          ('p',
+                           '¿De verdad vuelven a ser populares los juegos de navegador en 2026? '
+                           'Sí. Poki anunció más de 100 millones de jugadores activos mensuales en '
+                           '2026, frente a unos 10 millones en 2020, y su encuesta halló que el 37 '
+                           '% de los jugadores web juega varias veces al día. Los informes de '
+                           'tendencias de diciembre de 2026 de varios rastreadores describen el '
+                           'mismo crecimiento.'),
+                          ('p',
+                           '¿Qué tecnología usan los juegos de navegador modernos? La mayoría '
+                           'funciona con HTML5 y gráficos Canvas o WebGL, WebAssembly para '
+                           'velocidad y, cada vez más, WebGPU para 3D avanzado. Funcionan en '
+                           'Chrome, Safari, Firefox y Edge en móviles y ordenadores, sin plugins '
+                           'ni instalación.'),
+                          ('p',
+                           '¿Qué juegos gratis online son tendencia en diciembre de 2026? Los '
+                           'clickers idle, los auto-shooters survivors, los puzles de palabras '
+                           'diarios, los juegos de Navidad y de carreras lideraron las listas de '
+                           'navegador a principios de diciembre, con puzles, match-3 y mahjong '
+                           'fuertes todo el mes.'),
+                          ('p',
+                           '¿Necesito descargar o pagar para jugar a juegos de navegador? No. Los '
+                           'juegos gratis online de GoPlayNova empiezan al instante en tu '
+                           'navegador, sin descarga, sin cuenta y sin pago: toca y juega en móvil, '
+                           'tableta u ordenador.')]},
+          'pt': {'title': 'Os jogos de navegador voltaram: porque os jogos grátis online dominaram '
+                          'dezembro de 2026',
+                 'excerpt': 'Dezembro de 2026 confirmou: os jogos de navegador estão em alta outra '
+                            'vez. A Poki passou os 100 milhões de jogadores mensais, os '
+                            'lançamentos HTML5 multiplicam-se e os jogos idle, de quebra-cabeça e '
+                            'de palavras lideram. Eis porque os jogos grátis online sem download '
+                            'venceram o mês.',
+                 'seo_title': 'Regresso dos jogos de navegador dezembro 2026: HTML5, Poki 100M de '
+                              'jogadores | Jogos grátis online',
+                 'seo_desc': 'Os jogos de navegador voltam em dezembro de 2026: a Poki anuncia 100 '
+                             'milhões de jogadores mensais, HTML5 e WebGPU alimentam jogos grátis '
+                             'online instantâneos, com idle, quebra-cabeças e palavras no topo. '
+                             'Jogue grátis, sem download.',
+                 'body': [('p',
+                           'Se procurou jogos grátis online neste dezembro, fez parte de uma das '
+                           'maiores histórias dos videojogos em 2026: o regresso dos jogos de '
+                           'navegador. Os relatórios de tendências publicados nos primeiros dias '
+                           'de dezembro de 2026, da cobertura da indústria HTML5 a 1 de dezembro '
+                           'às novas análises sobre o regresso dos jogos de navegador atualizadas '
+                           'a 5 de dezembro, apontam todos na mesma direção. Os jogadores estão '
+                           'cansados de downloads enormes, telemóveis cheios e ecrãs de registo '
+                           'intermináveis. Querem tocar numa ligação e jogar, e os jogos grátis '
+                           'online modernos oferecem exatamente isso, em qualquer telemóvel, '
+                           'tablet ou computador.'),
+                          ('h2', 'Os números por trás do boom do navegador em dezembro de 2026'),
+                          ('p',
+                           'A escala já não é pequena. A Poki, plataforma de jogos web sediada em '
+                           'Amesterdão, anunciou mais de 100 milhões de jogadores ativos mensais '
+                           'em 2026, contra cerca de 10 milhões em 2020, com perto de mil milhões '
+                           'de partidas por mês no seu catálogo. O seu estudo de 2026 sobre o '
+                           'estado do jogo web, baseado em inquéritos a 2.000 jogadores web e 400 '
+                           'programadores nos EUA e no Reino Unido, concluiu que 37% dos jogadores '
+                           'web jogam várias vezes por dia — um hábito que a maioria das apps '
+                           'móveis invejaria — e que 27% gastam mais de 50 dólares por mês em '
+                           'compras de jogos no ecossistema em geral.'),
+                          ('p',
+                           'A oferta explode ao mesmo tempo. Investigação do setor citada pela '
+                           'MCV/Develop contou cerca de 15.000 jogos HTML5 lançados só no primeiro '
+                           'semestre de 2025, várias vezes o total do mesmo período dois anos '
+                           'antes. Dezembro de 2026 manteve o ritmo: um catálogo que segue os '
+                           'novos lançamentos de navegador tinha verificado 148 títulos jogáveis '
+                           'de dezembro até dia 13, com ação, simulação, estratégia e '
+                           'quebra-cabeça como géneros mais fortes, e HTML5 como tecnologia '
+                           'dominante à frente das versões web de Godot e Unity. Quando jogadores '
+                           'e programadores se movem juntos, um formato deixa de ser nostalgia e '
+                           'torna-se mercado.'),
+                          ('h2', 'Zero fricção: a verdadeira razão do regresso dos jogadores'),
+                          ('p',
+                           'Pergunte porque venceu o navegador e a resposta é a fricção — ou '
+                           'melhor, a sua ausência. Um jogo de navegador salta a loja de apps, a '
+                           'verificação de armazenamento, a criação de conta e o download de '
+                           'atualizações. Clique numa ligação e está a jogar em segundos, '
+                           'exatamente como os {cat:puzzle|jogos de quebra-cabeça grátis} e os '
+                           'títulos arcade do GoPlayNova. No inquérito da Poki, os jogadores '
+                           'colocaram o acesso fácil e o facto de os jogos web serem grátis entre '
+                           'as principais razões para escolher o formato. Num mundo de vídeos '
+                           'curtos e tudo instantâneo, esperar minutos para começar um jogo parece '
+                           'avariado.'),
+                          ('p',
+                           'Há também um efeito de descoberta que as editoras já levam a sério. A '
+                           'Poki descreve a web como uma camada de descoberta: a maioria dos '
+                           'jogadores inquiridos disse ter descarregado ou comprado um jogo depois '
+                           'de experimentar algo na web. Isso torna os jogos de navegador grátis a '
+                           'demo, o trailer e a montra ao mesmo tempo. Para os jogadores, a '
+                           'vantagem é mais simples e melhor: experimentar {game:jewel-quest|Jewel '
+                           'Quest}, um {game:word-quest|jogo de palavras} ou uma '
+                           '{game:snake-arena|arena de cobras} no tempo em que uma app nativa '
+                           'ainda mostraria a barra de carregamento, e ficar só com os de que '
+                           'gosta.'),
+                          ('h2', 'HTML5, WebGL e WebGPU: a tecnologia apanhou o ritmo'),
+                          ('p',
+                           'Nada disto importaria se os jogos de navegador ainda parecessem da era '
+                           'Flash. Já não parecem. HTML5 Canvas e WebGL desenham 2D fluído e 3D '
+                           'real diretamente no separador, o WebAssembly executa código crítico a '
+                           'velocidade quase nativa, e a cobertura de tendências de dezembro de '
+                           '2026 destacou a adoção do WebGPU como passo seguinte, aproximando os '
+                           'gráficos acelerados por hardware da qualidade de consola dentro de uma '
+                           'janela do navegador. A API Web Audio trata de som rico, enquanto as '
+                           'técnicas de aplicação web progressiva permitem guardar o progresso e '
+                           'até jogar offline após a primeira visita.'),
+                          ('p',
+                           'A distribuição também mudou. Ecossistemas de jogo instantâneo como '
+                           'YouTube Playables, Discord Activities e as mini apps do Telegram '
+                           'executam versões padrão HTML5 e WebGL sem qualquer instalação, e SDKs '
+                           'de ponte unificados permitem publicar um jogo em dezenas de portais de '
+                           'uma vez. É por isso que o mesmo título pode surgir num grande portal, '
+                           'dentro de uma app de conversa e num site como o GoPlayNova no mesmo '
+                           'dia. Para os jogadores, o resultado prático é escolha: mais jogos '
+                           'grátis online, em mais línguas, atualizados mais vezes, sem sacrificar '
+                           'o armazenamento do telemóvel.'),
+                          ('h2', 'O que toda a gente jogou mesmo em dezembro de 2026'),
+                          ('p',
+                           'As tabelas de dezembro contam uma história de géneros clara. Os '
+                           'observadores da primeira semana de dezembro colocaram clickers idle e '
+                           'incrementais, auto-shooters estilo survivors, quebra-cabeças de '
+                           'palavras diários e jogos de Natal e corridas no topo do jogo de '
+                           'navegador gratuito. Os idle vencem porque respeitam sessões curtas e '
+                           'recompensam regressos; os jogos de palavras diários transformam uma '
+                           'pausa de dois minutos numa sequência a proteger; as arenas survivors '
+                           'dão a emoção de um jogo de ação com um polegar. Os jogos de inverno e '
+                           'festas disparam todos os dezembros, e 2026 não foi exceção.'),
+                          ('p',
+                           'Os quebra-cabeças e jogos de ordenar continuam os gigantes silenciosos '
+                           'sob as tendências. Match-3, mahjong, quebra-cabeças de blocos e jogos '
+                           'de arrumar são fáceis de aprender, difíceis de largar e perfeitos para '
+                           'ecrãs táteis, por isso os catálogos os continuam a expandir. Se é o '
+                           'seu estilo, comece por {game:mahjong-garden|Mahjong Garden}, explore '
+                           'as categorias de {cat:match-3|jogos match-3} e {cat:word|jogos de '
+                           'palavras}, ou siga os nossos {articles|artigos diários sobre jogos} '
+                           'para ver que género salta a seguir. O padrão de 2026 é constante: '
+                           'regras simples, progressão profunda, início instantâneo.'),
+                          ('h2', 'O que o regresso significa para jogadores e programadores'),
+                          ('p',
+                           'Para os jogadores, o renascimento do navegador significa que os '
+                           'melhores jogos grátis de 2026 não pedem nada adiantado: sem download, '
+                           'sem conta, sem pagamento e sem hardware potente. Um telemóvel modesto '
+                           'com um navegador moderno é agora uma máquina de jogos completa. Para '
+                           'os programadores, é um canal de distribuição verdadeiramente aberto '
+                           'onde uma equipa pequena pode chegar a milhões sem negociar com uma '
+                           'loja de apps, e onde um jogo é atualizado para todos assim que a '
+                           'correção está pronta. Os anunciantes também notaram o público, o que '
+                           'torna o modelo sustentável: grátis para os jogadores, financiado pelos '
+                           'anúncios à volta dos jogos.'),
+                          ('p',
+                           'O limite honesto é que os jogos de navegador não substituirão os '
+                           'grandes títulos de consola nem os lançamentos fortes de PC, e não '
+                           'precisam. Possuem outro momento: os cinco minutos no autocarro, a '
+                           'pausa do café, o sossego da noite, a partida rápida com um amigo '
+                           'noutro ecrã. Dezembro de 2026 mostrou que esse momento é enorme — cem '
+                           'milhões de jogadores mensais numa só plataforma. Por isso guarde o seu '
+                           'portal favorito de jogos grátis online, mantenha o armazenamento livre '
+                           'e jogue como a web sempre prometeu: instantaneamente.'),
+                          ('h2', 'Perguntas frequentes sobre jogos de navegador em 2026'),
+                          ('p',
+                           'Os jogos de navegador estão mesmo populares outra vez em 2026? Sim. A '
+                           'Poki anunciou mais de 100 milhões de jogadores ativos mensais em 2026, '
+                           'contra cerca de 10 milhões em 2020, e o seu inquérito concluiu que 37% '
+                           'dos jogadores web jogam várias vezes por dia. Os relatórios de '
+                           'tendências de dezembro de 2026 de vários observadores descrevem o '
+                           'mesmo crescimento.'),
+                          ('p',
+                           'Que tecnologia usam os jogos de navegador modernos? A maioria funciona '
+                           'com HTML5 e gráficos Canvas ou WebGL, WebAssembly para velocidade e, '
+                           'cada vez mais, WebGPU para 3D avançado. Funcionam no Chrome, Safari, '
+                           'Firefox e Edge em telemóveis e computadores, sem plugins nem '
+                           'instalação.'),
+                          ('p',
+                           'Que jogos grátis online são tendência em dezembro de 2026? Clickers '
+                           'idle, auto-shooters survivors, quebra-cabeças de palavras diários, '
+                           'jogos de Natal e de corridas lideraram as tabelas de navegador no '
+                           'início de dezembro, com quebra-cabeças, match-3 e mahjong fortes todo '
+                           'o mês.'),
+                          ('p',
+                           'Preciso de descarregar ou pagar para jogar jogos de navegador? Não. Os '
+                           'jogos grátis online do GoPlayNova começam instantaneamente no seu '
+                           'navegador, sem download, sem conta e sem pagamento — toque e jogue no '
+                           'telemóvel, tablet ou computador.')]}}},
+{'date': '2026-12-13',
  'hero': 'game-remakes-december-2026-rayman-thief-hero-art.webp',
  'hero_kind': 'generated',
  'i18n': {'ar': {'body': [('p',
