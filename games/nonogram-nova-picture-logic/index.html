@@ -1,0 +1,771 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+<title>Nonogram Nova: Picture Logic — Free Nonogram Picross Puzzle Game Online | GoPlayNova</title>
+<meta name="description" content="Play Nonogram Nova: Picture Logic free online, a relaxing picross logic puzzle with 180 hidden-picture levels in 6 worlds, number clues, daily picture, zen mode, hints and tile colours — no download.">
+<meta name="keywords" content="nonogram game, picross puzzle, picture logic game, grid puzzle, free online games, free puzzle games, logic puzzle, daily puzzle">
+<meta name="robots" content="index, follow">
+<link rel="alternate" hreflang="en" href="https://goplaynova.com/games/nonogram-nova-picture-logic/">
+<link rel="alternate" hreflang="ar" href="https://goplaynova.com/ar/games/nonogram-nova-picture-logic/">
+<link rel="alternate" hreflang="fr" href="https://goplaynova.com/fr/games/nonogram-nova-picture-logic/">
+<link rel="alternate" hreflang="es" href="https://goplaynova.com/es/games/nonogram-nova-picture-logic/">
+<link rel="alternate" hreflang="pt" href="https://goplaynova.com/pt/games/nonogram-nova-picture-logic/">
+<link rel="alternate" hreflang="x-default" href="https://goplaynova.com/games/nonogram-nova-picture-logic/">
+<link rel="canonical" href="https://goplaynova.com/games/nonogram-nova-picture-logic/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="GoPlayNova">
+<meta property="og:title" content="Nonogram Nova: Picture Logic — Free Nonogram Picross Puzzle Game Online | GoPlayNova">
+<meta property="og:description" content="Play Nonogram Nova: Picture Logic free online, a relaxing picross logic puzzle with 180 hidden-picture levels in 6 worlds, number clues, daily picture, zen mode, hints and tile colours — no download.">
+<meta property="og:url" content="https://goplaynova.com/games/nonogram-nova-picture-logic/">
+<meta property="og:image" content="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/nonogram-nova-picture-logic/thumbnail.webp">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Nonogram Nova: Picture Logic — Free Nonogram Picross Puzzle Game Online | GoPlayNova">
+<meta name="twitter:description" content="Play Nonogram Nova: Picture Logic free online, a relaxing picross logic puzzle with 180 hidden-picture levels in 6 worlds, number clues, daily picture, zen mode, hints and tile colours — no download.">
+<meta name="twitter:image" content="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/nonogram-nova-picture-logic/thumbnail.webp">
+<meta name="theme-color" content="#1b1440">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="manifest" href="../../manifest.json">
+<script>(function(){try{if(localStorage.getItem('gpn-theme')==='light'){document.documentElement.setAttribute('data-theme','light');var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute('content','#f3f5ff');}}catch(e){}})();</script>
+<link rel="stylesheet" href="../../assets/css/style.css?v=13">
+<link rel="icon" href="../../favicon.ico" sizes="48x48">
+<link rel="icon" href="../../assets/images/ui/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="icon" href="../../assets/images/ui/favicon-16.png" sizes="16x16" type="image/png">
+<link rel="apple-touch-icon" href="../../assets/images/ui/apple-touch-icon.png">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "VideoGame", "name": "Nonogram Nova: Picture Logic", "url": "https://goplaynova.com/games/nonogram-nova-picture-logic/", "inLanguage": "en", "description": "Play Nonogram Nova: Picture Logic free online, a relaxing picross logic puzzle with 180 hidden-picture levels in 6 worlds, number clues, daily picture, zen mode, hints and tile colours — no download.", "genre": "Puzzle", "gamePlatform": "Web browser", "applicationCategory": "Game", "operatingSystem": "Any", "image": "https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/nonogram-nova-picture-logic/thumbnail.webp", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is Nonogram Nova: Picture Logic free to play?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. It is a free online puzzle game that runs in your browser on phone, tablet and computer, with no download and no account needed."}}, {"@type": "Question", "name": "How many levels and worlds are there?", "acceptedAnswer": {"@type": "Answer", "text": "There are 180 levels across 6 illustrated worlds, with grids growing from 5×5 to 10×10, plus a daily seeded picture with a month archive and an endless zen mode."}}, {"@type": "Question", "name": "Do the puzzles ever need guessing?", "acceptedAnswer": {"@type": "Answer", "text": "No. Every grid is verified to have exactly one solution reachable by pure row-and-column logic, so careful deduction always finishes the picture."}}]}</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-JJ5V0YMNY5"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-JJ5V0YMNY5');</script>
+<style>
+.game-wrap{max-width:1060px;margin:0 auto;padding:10px 16px 16px;display:flex;flex-direction:column;min-height:100dvh;box-sizing:border-box}
+#stage{position:relative;display:flex;flex-direction:column;border-radius:16px;overflow:hidden;background:#1b1440;width:min(100%,470px,calc((100dvh - 40px)*0.5625));margin:0 auto;height:min(97dvh,calc(min(97vw,470px)/0.5625));min-height:560px;box-shadow:0 18px 50px rgba(0,0,0,.45)}
+:fullscreen #stage{width:min(100vw,calc(100dvh*0.5625));height:100dvh;border-radius:0}
+#bgImg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:0;opacity:.35}
+.hud{position:relative;z-index:5;flex:0 0 auto;background:rgba(20,15,51,.95);padding:calc(5px + env(safe-area-inset-top)) 8px 5px;display:flex;align-items:center;gap:6px}
+.cap{background:#3b2a7a;border:1px solid #2dd4bf;border-radius:999px;padding:4px 10px;font-size:13px;font-weight:800;color:#fff;display:inline-flex;align-items:center;gap:5px;white-space:nowrap}
+.cap img{width:17px;height:17px;object-fit:contain}
+.icon-btn{display:inline-flex;align-items:center;justify-content:center;width:36px;height:36px;flex:0 0 36px;border-radius:50%;background:#3b2a7a;border:1px solid #2dd4bf;color:#fff;font-size:16px;font-weight:800;cursor:pointer;text-decoration:none;padding:0}
+.icon-btn:active{transform:scale(.93)}
+.hud .spacer{flex:1}
+#playArea{position:relative;z-index:2;flex:1;display:flex;flex-direction:column;padding:7px 9px 3px;min-height:0;gap:6px}
+#titleRow{display:flex;align-items:center;gap:8px;background:rgba(20,15,51,.92);border:1px solid #2dd4bf;border-radius:15px;padding:4px 10px;color:#fff}
+#mascotImg{width:36px;height:36px;object-fit:contain;flex:0 0 36px}
+#levelLabel{font-weight:900;font-size:12.5px;line-height:1.25;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:150px}
+#msg{font-size:10.5px;font-weight:700;opacity:.95;line-height:1.3;max-width:150px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#timerCap{margin-inline-start:auto;flex:0 0 auto}
+#controls{position:relative;z-index:5;display:flex;gap:6px;padding:5px 8px calc(7px + env(safe-area-inset-bottom));background:rgba(20,15,51,.95)}
+.ctl-btn{flex:1;display:flex;flex-direction:column;align-items:center;gap:1px;background:#3b2a7a;border:1px solid #2dd4bf;color:#fff;border-radius:13px;padding:5px 2px;font-size:10.5px;font-weight:900;cursor:pointer;min-width:0}
+.ctl-btn img{width:21px;height:21px;object-fit:contain}
+.ctl-btn span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%}
+.ctl-btn:active{transform:scale(.96)}
+.ov{position:absolute;inset:0;z-index:10;display:none;flex-direction:column;align-items:center;justify-content:flex-start;gap:7px;padding:12px 16px calc(14px + env(safe-area-inset-bottom));background:#140f33;overflow-y:auto;color:#fff;text-align:center}
+.ov h2{margin:4px 0 0;font-size:24px;color:#2dd4bf;text-shadow:0 2px 8px #000}
+.ov p{margin:0;font-size:14px;line-height:1.45}
+.menu-hero{width:100%;max-width:318px;border-radius:16px;box-shadow:0 10px 26px rgba(0,0,0,.5)}
+.menu-wallet{display:flex;gap:8px;flex-wrap:wrap;justify-content:center}
+.big-btn{width:100%;max-width:360px;display:flex;align-items:center;gap:11px;background:linear-gradient(180deg,#5b3df0,#3b2a7a);border:2px solid #2dd4bf;color:#fff;border-radius:16px;padding:9px 15px;font-size:16.5px;font-weight:900;cursor:pointer;text-align:start;position:relative}
+.big-btn img{width:38px;height:38px;object-fit:contain}
+.big-btn small{display:block;font-size:12px;font-weight:700;opacity:.9}
+.big-btn:active{transform:scale(.98)}
+.big-btn.primary{background:linear-gradient(180deg,#ffb347,#e07b00);border-color:#2dd4bf}
+.dot-badge{position:absolute;top:8px;inset-inline-end:12px;width:13px;height:13px;border-radius:50%;background:#ff4757;border:2px solid #fff;display:none}
+.menu-row{display:flex;gap:8px;width:100%;max-width:360px}
+.menu-row .big-btn{flex:1;justify-content:center;font-size:11.5px;padding:9px 3px;text-align:center;flex-direction:column;gap:3px}
+.menu-row .big-btn img{width:30px;height:30px}
+#levelGrid,#puzzleGrid{display:grid;grid-template-columns:repeat(6,1fr);gap:7px;width:100%}
+.lvl-btn{background:#2a1e5c;border:2px solid #2dd4bf;color:#fff;border-radius:13px;padding:8px 2px;font-weight:900;font-size:15px;cursor:pointer}
+.lvl-btn small{display:block;color:#2dd4bf;font-size:11px;letter-spacing:1px;min-height:14px}
+.lvl-btn.locked{opacity:.45}
+.row-item{width:100%;max-width:380px;display:flex;align-items:center;gap:11px;background:#2a1e5c;border:1px solid #2dd4bf;color:#fff;border-radius:14px;padding:8px 13px;font-size:14.5px;text-align:start}
+.row-item img{width:42px;height:42px;object-fit:contain}
+.row-item img.thumb{width:64px;height:64px;object-fit:cover;border-radius:10px}
+.row-item .grow{flex:1}
+.row-item button{background:#f7b731;border:none;border-radius:10px;padding:7px 12px;font-weight:900;cursor:pointer;color:#4a2c00;white-space:nowrap}
+.row-item button:disabled{opacity:.5}
+.locked-row{opacity:.65}
+#calGrid{display:grid;grid-template-columns:repeat(6,1fr);gap:6px;width:100%;max-width:360px}
+.cal-day{background:#2a1e5c;border:1px solid #2dd4bf;color:#fff;border-radius:10px;padding:8px 0;font-weight:800;font-size:12.5px;cursor:pointer}
+.cal-day.done{background:#f7b731;color:#5b3a00}
+.cal-day.today{outline:2px solid #2dd4bf}
+.cal-day.future{opacity:.35}
+#giftCal{display:flex;gap:5px}
+#giftCal div{background:#2a1e5c;border:1px solid #2dd4bf;border-radius:11px;padding:6px 3px;display:flex;flex-direction:column;align-items:center;font-size:11px;font-weight:800}
+#giftCal img{width:30px;height:30px;object-fit:contain}
+#giftCal div.done{background:#f7b731;color:#5b3a00}
+.how-card{width:100%;max-width:380px;background:#2a1e5c;border:1px solid #2dd4bf;border-radius:15px;padding:12px 15px;text-align:start;font-size:14.5px;line-height:1.55}
+.onb-dots{display:flex;gap:6px}.onb-dots i{width:10px;height:10px;border-radius:50%;background:#5b3df0}.onb-dots i.on{background:#2dd4bf}
+#onbImg{width:130px;height:130px;object-fit:contain}
+#splash{position:absolute;inset:0;z-index:20;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;background:#140f33;cursor:pointer}
+#splash img{width:94%;border-radius:18px;animation:splashZoom 1.8s ease}
+@keyframes splashZoom{from{transform:scale(.92);opacity:.4}to{transform:scale(1);opacity:1}}
+#splash .brand{color:#2dd4bf;font-weight:900;letter-spacing:2px}
+#confetti{position:absolute;inset:0;z-index:15;pointer-events:none;overflow:hidden;display:none}
+#confetti img{position:absolute;top:-50px;animation:fall 2.8s ease-in forwards}
+@keyframes fall{to{transform:translateY(115vh) rotate(540deg)}}
+#endImg{width:110px;height:110px;object-fit:contain;animation:splashZoom .6s ease}
+#endBody{white-space:pre-line;font-weight:800;line-height:1.6}
+.end-stars{font-size:38px;color:#2dd4bf;letter-spacing:6px;text-shadow:0 3px 10px #000}
+.ball-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;width:100%;max-width:360px}
+.ball-cell{background:#2a1e5c;border:1px solid #2dd4bf;border-radius:13px;padding:7px 2px;color:#fff;font-weight:900;font-size:11px;cursor:pointer}
+.ball-cell img{width:44px;height:44px;object-fit:contain}
+.ball-cell.miss{opacity:.4;filter:grayscale(1)}
+.ball-cell.sel{outline:3px solid #7CFC98}
+
+
+
+#stage{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+#boardWrap{position:relative;flex:1;min-height:0;border-radius:16px;overflow:hidden;border:3px solid #2dd4bf;box-shadow:0 12px 30px rgba(0,0,0,.5);background:#140f33;display:flex;align-items:center;justify-content:center;padding:8px;box-sizing:border-box}
+#boardBg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.5}
+#board{position:relative;z-index:2;display:flex;flex-direction:column;gap:2px;direction:ltr;width:min(100%,430px)}
+.brow{display:flex;gap:2px;align-items:stretch}
+.rclue{flex:0 0 58px;display:flex;align-items:center;justify-content:flex-end;gap:3px;background:rgba(20,15,51,.92);border-radius:7px;color:#fff;font-weight:900;font-size:13px;padding:0 6px;box-sizing:border-box}
+.cclue{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;gap:1px;background:rgba(20,15,51,.92);border-radius:7px;color:#fff;font-weight:900;font-size:13px;padding:4px 0;box-sizing:border-box;min-height:52px}
+.clue-done{color:#2dd4bf;opacity:.75}
+.corner{flex:0 0 58px;display:flex;align-items:center;justify-content:center}
+.corner img{width:40px;height:40px;object-fit:contain}
+.cell{flex:1;aspect-ratio:1;background:rgba(255,255,255,.88);border-radius:18%;cursor:pointer;position:relative;touch-action:none;box-shadow:inset 0 0 0 1px rgba(20,15,51,.25)}
+.cell img{position:absolute;inset:3%;width:94%;height:94%;object-fit:contain;pointer-events:none}
+.cell.marked{background:rgba(255,255,255,.55)}
+.cell.hintflash{outline:3px solid #ffd94d;outline-offset:-3px}
+.cell.shake{animation:shake .35s}
+@keyframes shake{25%{transform:translateX(-3px)}75%{transform:translateX(3px)}}
+.cell.pop img{animation:pop .25s}
+@keyframes pop{50%{transform:scale(1.18)}}
+.ctl-btn.active{background:linear-gradient(180deg,#ffb347,#e07b00);color:#fff}
+#heartsRow{display:flex;gap:3px;margin-inline-start:auto;flex:0 0 auto}
+#heartsRow img{width:19px;height:19px;object-fit:contain}
+#heartsRow img.lost{opacity:.25;filter:grayscale(1)}
+.ctl-btn:disabled{opacity:.45}
+#calGrid2{display:grid;grid-template-columns:repeat(6,1fr);gap:6px;width:100%;max-width:360px}
+</style>
+</head>
+<body>
+<div class="game-wrap">
+ <div id="stage">
+  <img id="bgImg" src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/nonogram-nova-picture-logic/hero.webp" alt="">
+  <div class="hud">
+   <a class="icon-btn" id="backBtn" href="../../" aria-label="Back">←</a>
+   <span class="cap"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/nonogram-nova-picture-logic/coin.png" alt=""><span id="coinN">0</span></span>
+   <span class="cap"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/nonogram-nova-picture-logic/star.png" alt=""><span id="starN">0</span></span>
+   <span class="spacer"></span>
+   <button class="icon-btn" id="soundBtn" aria-label="Sound">🔊</button>
+   <button class="icon-btn" id="fsBtn" aria-label="Fullscreen">⛶</button>
+  </div>
+  <div id="playArea">
+   <div id="titleRow"><img id="mascotImg" src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/nonogram-nova-picture-logic/mascot.png" alt="">
+    <div><div id="levelLabel"></div><div id="msg"></div></div>
+    <span class="cap" id="heartsRow"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/nonogram-nova-picture-logic/heart.png" alt=""><span id="livesN">3</span></span>
+    <span class="cap" id="timerCap"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/nonogram-nova-picture-logic/star.png" alt=""><span id="timerN">0</span></span>
+   </div>
+   <div id="boardWrap"><img id="boardBg" src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/nonogram-nova-picture-logic/bg-library.webp" alt="">
+    <div id="board"></div>
+   </div>
+  </div>
+  <div id="controls">
+   <button class="ctl-btn active" id="fillBtn"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/nonogram-nova-picture-logic/pencil.png" alt=""><span data-t="fill"></span></button>
+   <button class="ctl-btn" id="markBtn"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/nonogram-nova-picture-logic/tile-x.png" alt=""><span data-t="mark"></span></button>
+   <button class="ctl-btn" id="hintBtn"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/nonogram-nova-picture-logic/bulb.png" alt=""><span data-t="hint"></span></button>
+   <button class="ctl-btn" id="undoBtn"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/nonogram-nova-picture-logic/undo.png" alt=""><span data-t="undo"></span></button>
+  </div>
+  <div id="confetti"></div>
+  <div class="ov" id="menuOv">
+   <img class="menu-hero" src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/nonogram-nova-picture-logic/thumbnail.webp" alt="Nonogram Nova: Picture Logic">
+   <div class="menu-wallet"><span class="cap"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/nonogram-nova-picture-logic/coin.png" alt=""><span id="menuCoins">0</span></span><span class="cap"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/nonogram-nova-picture-logic/star.png" alt=""><span id="menuStars">0</span></span><span class="cap"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/nonogram-nova-picture-logic/gift.png" alt=""><span id="menuStreak">0</span></span></div>
+   <button class="big-btn primary" id="playBtn"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/nonogram-nova-picture-logic/rocket.png" alt=""><span><span data-t="play"></span><small data-t="playSub"></small></span></button>
+   <button class="big-btn" id="dailyBtn"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/nonogram-nova-picture-logic/calendar.png" alt=""><span><span data-t="daily"></span><small data-t="dailySub"></small></span><span class="dot-badge" id="dailyDot"></span></button>
+   <button class="big-btn" id="zenBtn"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/nonogram-nova-picture-logic/moon.png" alt=""><span><span data-t="zen"></span><small data-t="zenSub"></small></span></button>
+   <div class="menu-row">
+    <button class="big-btn" id="levelsBtn"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/nonogram-nova-picture-logic/star.png" alt=""><span data-t="levels"></span></button>
+    <button class="big-btn" id="garageBtn"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/nonogram-nova-picture-logic/key.png" alt=""><span data-t="garage"></span></button>
+    <button class="big-btn" id="giftsBtn"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/nonogram-nova-picture-logic/gift.png" alt=""><span data-t="gifts"></span><span class="dot-badge" id="giftDot"></span></button>
+    <button class="big-btn" id="achvBtn"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/nonogram-nova-picture-logic/trophy.png" alt=""><span data-t="ach"></span></button>
+   </div>
+   <button class="big-btn" id="calBtn"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/nonogram-nova-picture-logic/calendar.png" alt=""><span data-t="calendar"></span></button>
+   <div class="menu-row">
+    <button class="big-btn" id="howBtn"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/nonogram-nova-picture-logic/bulb.png" alt=""><span data-t="how"></span></button>
+    <button class="big-btn" id="fsBtn2"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/nonogram-nova-picture-logic/bolt.png" alt=""><span data-t="fullscreen"></span></button>
+   </div>
+  </div>
+  <div class="ov" id="levelsOv"><h2 data-t="levels"></h2><div id="levelGrid" style="display:flex;flex-direction:column;gap:6px;width:100%"></div>
+   <button class="big-btn close-ov" style="justify-content:center"><span data-t="close"></span></button></div>
+  <div class="ov" id="garageOv"><h2 data-t="garage"></h2><div class="up-row" id="upRow"></div><div id="garageList" style="display:flex;flex-direction:column;gap:8px;width:100%;align-items:center"></div>
+   <button class="big-btn close-ov" style="justify-content:center"><span data-t="close"></span></button></div>
+  <div class="ov" id="calOv"><h2 data-t="calendar"></h2><div id="calGrid2"></div>
+   <button class="big-btn close-ov" style="justify-content:center"><span data-t="close"></span></button></div>
+  <div class="ov" id="giftsOv"><h2 data-t="gifts"></h2><p id="giftInfo"></p><div id="giftCal"></div>
+   <button class="big-btn primary" id="claimBtn" style="justify-content:center"><span data-t="claim"></span></button>
+   <img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/nonogram-nova-picture-logic/chest.png" alt="" style="width:96px;height:96px;object-fit:contain">
+   <p id="chestInfo"></p>
+   <button class="big-btn" id="chestBtn" style="justify-content:center"><span data-t="chest"></span></button>
+   <button class="big-btn close-ov" style="justify-content:center"><span data-t="close"></span></button></div>
+  <div class="ov" id="achvOv"><h2 data-t="ach"></h2><div id="achvList" style="display:flex;flex-direction:column;gap:8px;width:100%;align-items:center"></div>
+   <button class="big-btn close-ov" style="justify-content:center"><span data-t="close"></span></button></div>
+  <div class="ov" id="howOv"><h2 data-t="how"></h2>
+   <div id="howCards" style="display:flex;flex-direction:column;gap:8px;width:100%;align-items:center"></div>
+   <button class="big-btn primary close-ov" style="justify-content:center"><span data-t="play"></span></button></div>
+  <div class="ov" id="onbOv" style="justify-content:center"><img id="onbImg" src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/nonogram-nova-picture-logic/mascot.png" alt="">
+   <h2 id="onbTitle"></h2><p id="onbBody" style="max-width:340px"></p>
+   <div class="onb-dots"><i></i><i></i><i></i></div>
+   <button class="big-btn primary" id="onbBtn" style="justify-content:center"><span data-t="next"></span></button></div>
+  <div class="ov" id="endOv" style="justify-content:center">
+   <img id="endImg" src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/nonogram-nova-picture-logic/trophy.png" alt=""><h2 id="endTitle"></h2>
+   <div class="end-stars" id="endStars"></div><p id="endBody"></p>
+   <button class="big-btn primary" id="nextBtn" style="justify-content:center"><span data-t="next"></span></button>
+   <button class="big-btn" id="retryBtn" style="justify-content:center"><span data-t="retry"></span></button>
+   <button class="big-btn" id="endMenuBtn" style="justify-content:center"><span data-t="menu"></span></button></div>
+  <div id="splash"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/nonogram-nova-picture-logic/thumbnail.webp" alt="Nonogram Nova: Picture Logic"><div class="brand">GoPlayNova</div></div>
+ </div>
+ <section class="game-info">
+  <h1>Nonogram Nova: Picture Logic — Free Online Nonogram Picross Puzzle Game</h1>
+  <p>Nonogram Nova: Picture Logic is a cosy free online puzzle game built on the classic picross idea: every row and column carries number clues, and those numbers alone are enough to paint a hidden picture. A clue like 3 1 tells you that the line holds a run of three filled cells, at least one empty cell, then a single filled cell. Work through 180 levels across six illustrated worlds — the Owl Library, Lagoon Sunset, Candy Land, Emerald Forest, Galaxy Nebula and Oasis Dunes — as the grids grow from gentle 5×5 pictures to satisfying 10×10 artworks of owls, rockets, castles, cats and crowns.</p><p>Every single grid is generated from a real picture and machine-verified to have exactly one solution that pure line-by-line logic can reach, so you never need to guess. Tap or drag to fill cells with glossy jewel tiles, switch to Mark X to cross out cells that must stay empty, and watch completed lines light up as the picture emerges. A wrong fill costs one of three hearts, while flawless, hint-free solving earns three stars. Spend coins on hints that reveal a correct cell, undo a move, unlock eight tile colours from violet to rainbow, and collect star chests, trophies and daily gift streaks as you play.</p><p>How to play: start with the biggest clues, the ones that nearly fill a whole line, mark the cells that cannot be filled, then re-read the crossing lines with your new information. A seeded Daily Picture with a month archive gives you a fresh 8×8 nonogram every day, and Zen Pictures offers endless calm grids with no hearts to lose. With illustrated onboarding, a picture reveal celebration for every solved grid and hand-written text in five languages, this is one of the most relaxing free puzzle games online — in your browser on phone, tablet or computer, with no download and no sign-up.</p>
+<!--gpn-below-->
+<div class="details-card"><h2>Game Details</h2><h3>Is Nonogram Nova: Picture Logic free to play?</h3><p>Yes. It is a free online puzzle game that runs in your browser on phone, tablet and computer, with no download and no account needed.</p><h3>How many levels and worlds are there?</h3><p>There are 180 levels across 6 illustrated worlds, with grids growing from 5×5 to 10×10, plus a daily seeded picture with a month archive and an endless zen mode.</p><h3>Do the puzzles ever need guessing?</h3><p>No. Every grid is verified to have exactly one solution reachable by pure row-and-column logic, so careful deduction always finishes the picture.</p></div>
+<h2 class="tags-h">Tags</h2><div class="chips"><a class="chip" href="../../categories/puzzle/">Puzzle</a><span class="chip static">Nonogram</span><span class="chip static">Picross Puzzle</span><span class="chip static">180 Levels</span><span class="chip static">Daily Picture</span></div>
+<div class="tabs" role="tablist"><button class="tab-btn active" type="button" role="tab" data-tab="related" aria-selected="true">Related Games</button></div><div class="tab-panel" data-panel="related"><div class="grid"><article class="card" data-game="aqua-flow-pipe-puzzles"><a class="thumb" href="../aqua-flow-pipe-puzzles/"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/aqua-flow-pipe-puzzles/thumbnail.webp" alt="Aqua Flow: Pipe Puzzles — Rotate pipes to guide the water home across 180 relaxing flow puzzles." width="1280" height="720" loading="lazy"></a><div class="card-body"><h3><a href="../aqua-flow-pipe-puzzles/">Aqua Flow: Pipe Puzzles</a></h3><span class="stars" aria-hidden="true">★★★★★</span><p>Rotate pipes to guide the water home across 180 relaxing flow puzzles.</p><span class="card-meta"><span class="cat-tag">Puzzle</span><span class="plays" data-plays="game-aqua-flow-pipe-puzzles" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z" fill="currentColor"/></svg><b class="plays-n"></b><span>plays</span></span></span></div></article><article class="card" data-game="arrow-escape"><a class="thumb" href="../arrow-escape/"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/arrow-escape/thumbnail.webp" alt="Arrow Escape — Slide arrows off the board in the right order to reveal hidden pictures." width="1280" height="720" loading="lazy"></a><div class="card-body"><h3><a href="../arrow-escape/">Arrow Escape</a></h3><span class="stars" aria-hidden="true">★★★★★</span><p>Slide arrows off the board in the right order to reveal hidden pictures.</p><span class="card-meta"><span class="cat-tag">Puzzle</span><span class="plays" data-plays="game-arrow-escape" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z" fill="currentColor"/></svg><b class="plays-n"></b><span>plays</span></span></span></div></article><article class="card" data-game="screw-sort-master"><a class="thumb" href="../screw-sort-master/"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/screw-sort-master/thumbnail.webp" alt="Screw Sort Master — Unscrew colourful bolts into matching boxes in 100 solver-verified levels." width="1280" height="720" loading="lazy"></a><div class="card-body"><h3><a href="../screw-sort-master/">Screw Sort Master</a></h3><span class="stars" aria-hidden="true">★★★★★</span><p>Unscrew colourful bolts into matching boxes in 100 solver-verified levels.</p><span class="card-meta"><span class="cat-tag">Puzzle</span><span class="plays" data-plays="game-screw-sort-master" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z" fill="currentColor"/></svg><b class="plays-n"></b><span>plays</span></span></span></div></article><article class="card" data-game="block-nova"><a class="thumb" href="../block-nova/"><img src="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/block-nova/thumbnail.webp" alt="Block Nova — Drag blocks onto the board, clear lines and chase combos in endless mode." width="1280" height="720" loading="lazy"></a><div class="card-body"><h3><a href="../block-nova/">Block Nova</a></h3><span class="stars" aria-hidden="true">★★★★★</span><p>Drag blocks onto the board, clear lines and chase combos in endless mode.</p><span class="card-meta"><span class="cat-tag">Puzzle</span><span class="plays" data-plays="game-block-nova" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z" fill="currentColor"/></svg><b class="plays-n"></b><span>plays</span></span></span></div></article></div></div>
+<!--/gpn-below-->
+ </section>
+</div>
+<script>window.HC_STRINGS={"play": "Play", "playSub": "180 picture levels · 6 worlds", "daily": "Daily Picture", "dailySub": "A new nonogram every day", "zen": "Zen Pictures", "zenSub": "Endless calm grids, no hearts lost", "levels": "Levels", "garage": "Collection", "gifts": "Gifts", "ach": "Trophies", "calendar": "Calendar", "how": "How to Play", "fullscreen": "Fullscreen", "close": "Close", "next": "Next", "retry": "Retry", "menu": "Menu", "claim": "Claim Gift", "chest": "Open Star Chest", "back": "Back", "sound": "Sound", "fill": "Fill", "mark": "Mark X", "hint": "Hint", "undo": "Undo", "level": "Level", "score": "Cells", "lives": "Hearts", "win": "Picture Revealed!", "lose": "Out of hearts…", "dailyWin": "Daily Picture Revealed!", "zenWin": "Zen Picture Revealed!", "best": "Best", "coins": "coins", "streak": "day streak", "noCoins": "Not enough coins!", "locked": "Locked", "needStars": "Need {n} stars", "worlds": ["Owl Library", "Lagoon Sunset", "Candy Land", "Emerald Forest", "Galaxy Nebula", "Oasis Dunes"], "achNames": ["First Picture", "Logic Learner", "Perfect Grid", "Daily Devotee", "Star Collector", "Picture Master", "Zen Artist", "Galaxy Solver"], "howSteps": ["The numbers beside each row and column tell you the lengths of the filled runs in that line, in order. A clue of 3 1 means three filled cells, at least one empty cell, then one filled cell.", "Tap Fill, then tap or drag across cells to paint them. Switch to Mark X to cross out cells you know must stay empty.", "A wrong fill costs one of your three hearts and turns into an X. Finish the whole hidden picture to win — every puzzle has one unique solution you can reach by pure logic, never guessing.", "Spend coins on a Hint (30) to reveal a correct cell, or Undo (10) to take back a move. The first undo in each level is free."], "onb": [["Welcome to Nonogram Nova!", "Use number clues to paint hidden pictures across 6 illustrated worlds and 180 levels."], ["Read the clues", "Each number is a run of filled cells in that row or column. Big clues that almost fill a line are the best place to start."], ["Mark the empties", "Cross out cells that must stay empty with Mark X. A tidy grid makes the picture appear by pure logic."]], "giftInfo": "Come back every day to grow your streak and claim bigger gifts.", "chestInfo": "Earn a star chest for every 30 stars. Chests hold 120 coins.", "claimed": "Claimed today — see you tomorrow!", "albumBricks": "Tile Colours", "albumThemes": "Worlds", "select": "Select", "selected": "Selected", "totalStars": "Total stars", "wins": "Pictures revealed", "mistake": "Wrong cell!", "lineDone": "Line complete!", "pictureIs": "The picture is: {name}", "shapes": ["Heart", "Star", "Moon", "Sun", "House", "Tree", "Rocket", "Fish", "Flower", "Crown", "Mushroom", "Butterfly", "Cat", "Boat", "Gem", "Apple", "Snowman", "Castle", "Anchor", "Key", "Owl", "Bell", "Cupcake", "Umbrella", "Balloon", "Plane", "Dog", "Rabbit", "Turtle", "Snail", "Leaf", "Snowflake", "Lightning", "Music Note", "Book", "Lamp", "Egg", "Pear"], "tiles": ["Violet", "Teal", "Pink", "Gold", "Coral", "Emerald", "Sky", "Rainbow"], "freeUndo": "Free undo used"};window.HC_LANG="en";window.HC_MEDIA="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/nonogram-nova-picture-logic/";window.HC_AUDIO="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/audio/nonogram-nova-picture-logic/";</script>
+<script>
+var NonogramCore=(function(){
+"use strict";
+var WORLDS=["library","lagoon","candy","forest","galaxy","oasis"];
+var TILES=["violet","teal","pink","gold","coral","emerald","sky","rainbow"];
+function mulberry(a){return function(){a|=0;a=a+0x6D2B79F5|0;var t=Math.imul(a^a>>>15,1|a);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296;};}
+function hashStr(s){var h=2166136261;for(var i=0;i<s.length;i++){h^=s.charCodeAt(i);h=Math.imul(h,16777619);}return h>>>0;}
+var SHAPES={
+heart:function(u,v){var x=u*1.15,y=v*1.15+0.25;return Math.pow(x*x+y*y-1,3)-x*x*y*y*y<0;},
+star:function(u,v){var r=Math.hypot(u,v),a=Math.atan2(v,u),seg=Math.PI/5,aa=(a+Math.PI/2)%(2*seg);if(aa<0)aa+=2*seg;if(aa>seg)aa=2*seg-aa;return r<0.98-(0.98-0.44)*(aa/seg);},
+moon:function(u,v){return u*u+v*v<0.9&&(u-0.48)*(u-0.48)+(v-0.28)*(v-0.28)>0.58;},
+sun:function(u,v){var r=Math.hypot(u,v),a=Math.atan2(v,u);return r<0.52||(r<0.98&&Math.abs(Math.sin(4*a))>0.86);},
+house:function(u,v){var roof=v>0.05&&v<0.98-Math.abs(u)*1.15&&Math.abs(u)<0.88,body=Math.abs(u)<0.62&&v>-0.9&&v<0.12,door=Math.abs(u)<0.2&&v>-0.9&&v<-0.15;return (roof||body)&&!door;},
+tree:function(u,v){return (v>-0.25&&Math.abs(u)<(0.98-v)*0.62)||(Math.abs(u)<0.17&&v>-0.95&&v<-0.2);},
+rocket:function(u,v){var body=Math.pow(u/0.42,2)+Math.pow((v-0.05)/0.95,2)<1,win=u*u+(v-0.3)*(v-0.3)<0.09,fins=Math.abs(u)>0.35&&Math.abs(u)<0.82&&v>-0.95&&v<-0.35,flame=Math.abs(u)<0.22&&v>-1&&v<-0.78;return (body||fins||flame)&&!win;},
+fish:function(u,v){var body=Math.pow(u/0.75,2)+Math.pow(v/0.46,2)<1,tail=u>0.5&&Math.abs(v)<(u-0.45)*1.15&&u<1,eye=(u+0.45)*(u+0.45)+(v-0.15)*(v-0.15)<0.025;return (body||tail)&&!eye;},
+flower:function(u,v){var r=Math.hypot(u,v-0.35),a=Math.atan2(v-0.35,u),head=r<0.4+0.24*Math.cos(5*a),stem=Math.abs(u)<0.1&&v>-0.95&&v<0.12,leaf=Math.pow(u-0.32,2)/0.1+Math.pow(v+0.45,2)/0.035<1;return head||stem||leaf;},
+crown:function(u,v){var base=Math.abs(u)<0.85&&v>-0.78&&v<-0.3,spikes=v>=-0.3&&v<0.85&&Math.abs(u)<0.85&&(v<0.85-Math.abs(Math.abs(u)-0.45)*2.4||v<0.05);return base||spikes;},
+mushroom:function(u,v){var cap=v>0&&Math.pow(u/0.92,2)+Math.pow(v/0.78,2)<1,stem=Math.abs(u)<0.36&&v>-0.92&&v<0.06,dots=(Math.pow(Math.abs(u)-0.42,2)+(v-0.42)*(v-0.42)<0.045);return (cap&&!dots)||stem;},
+butterfly:function(u,v){var w1=Math.pow((Math.abs(u)-0.52)/0.46,2)+Math.pow((v-0.38)/0.42,2)<1,w2=Math.pow((Math.abs(u)-0.46)/0.4,2)+Math.pow((v+0.42)/0.38,2)<1,body=Math.abs(u)<0.13&&Math.abs(v)<0.82;return w1||w2||body;},
+cat:function(u,v){var head=Math.pow(u/0.72,2)+Math.pow((v+0.1)/0.62,2)<1,ears=Math.abs(Math.abs(u)-0.5)<0.29&&v>0.35&&v<0.98-Math.abs(Math.abs(u)-0.5)*1.6,eyes=Math.abs(Math.abs(u)-0.3)<0.12&&Math.abs(v-0.05)<0.14;return (head||ears)&&!eyes;},
+boat:function(u,v){var sail=u>0.02&&u<0.78&&v>-0.02&&v<0.98-u*1.28,sail2=u<-0.14&&u>-0.68&&v>-0.02&&v<0.72+u*1.05,mast=Math.abs(u+0.05)<0.09&&v>-0.1&&v<0.95,hull=v>-0.95&&v<-0.25&&Math.abs(u)<0.92-(-0.25-v)*0.55;return sail||sail2||mast||hull;},
+gem:function(u,v){var top=v>0.25&&v<0.82&&Math.abs(u)<0.87-(v-0.25)*0.5,bot=v>-0.97&&v<=0.25&&Math.abs(u)<0.87*(1-(0.25-v)/1.38);return top||bot;},
+apple:function(u,v){var body=Math.pow((Math.abs(u)-0.32)/0.56,2)+Math.pow((v+0.15)/0.74,2)<1,stem=Math.abs(u-0.05)<0.09&&v>0.45&&v<0.88,leaf=Math.pow(u-0.42,2)/0.13+Math.pow(v-0.74,2)/0.04<1;return body||stem||leaf;},
+snowman:function(u,v){return u*u+(v-0.55)*(v-0.55)<0.17||u*u+(v+0.38)*(v+0.38)<0.38;},
+castle:function(u,v){var towers=Math.abs(Math.abs(u)-0.62)<0.25&&v>-0.92&&v<0.72,mid=Math.abs(u)<0.46&&v>-0.92&&v<0.22,gate=Math.abs(u)<0.19&&v>-0.92&&v<-0.3,bat=Math.abs(Math.abs(u)-0.62)<0.25&&v>=0.72&&v<0.97;return (towers||mid||bat)&&!gate;},
+anchor:function(u,v){var ring=u*u+(v-0.74)*(v-0.74)<0.075&&u*u+(v-0.74)*(v-0.74)>0.028,shaft=Math.abs(u)<0.11&&v>-0.78&&v<0.62,cross=Math.abs(v-0.35)<0.1&&Math.abs(u)<0.52,arc=u*u+(v+0.12)*(v+0.12)<0.88&&u*u+(v+0.12)*(v+0.12)>0.52&&v<-0.35;return ring||shaft||cross||arc;},
+key:function(u,v){var ring=(u+0.5)*(u+0.5)+v*v<0.23&&(u+0.5)*(u+0.5)+v*v>0.085,shaft=Math.abs(v)<0.11&&u>-0.2&&u<0.92,teeth=(Math.abs(u-0.65)<0.1&&v>-0.48&&v<0)||(Math.abs(u-0.89)<0.1&&v>-0.38&&v<0);return ring||shaft||teeth;},
+owl:function(u,v){var body=Math.pow(u/0.68,2)+Math.pow(v/0.86,2)<1,ears=Math.abs(Math.abs(u)-0.48)<0.25&&v>0.55&&v<0.99-Math.abs(Math.abs(u)-0.48)*1.4,eyes=Math.abs(Math.abs(u)-0.3)<0.17&&Math.abs(v-0.28)<0.19,belly=Math.pow(u/0.4,2)+Math.pow((v+0.42)/0.42,2)<1;return (body||ears)&&!eyes&&!belly;},
+bell:function(u,v){var dome=Math.pow(u/0.63,2)+Math.pow((v-0.05)/0.82,2)<1&&v>-0.55,skirt=Math.abs(u)<0.82&&v>-0.78&&v<-0.45,knob=u*u+(v-0.89)*(v-0.89)<0.045,clap=u*u+(v+0.89)*(v+0.89)<0.055;return dome||skirt||knob||clap;},
+cupcake:function(u,v){var top=Math.pow(u/0.76,2)+Math.pow((v-0.35)/0.56,2)<1&&v>0,cherry=u*u+(v-0.9)*(v-0.9)<0.05,cup=v>-0.92&&v<0.06&&Math.abs(u)<0.69-(-v)*0.28;return top||cherry||cup;},
+umbrella:function(u,v){var dome=Math.pow(u/0.96,2)+Math.pow((v-0.08)/0.87,2)<1&&v>0.02,shaft=Math.abs(u)<0.13&&v>-0.78&&v<0.08,hook=Math.pow(u-0.24,2)+Math.pow(v+0.78,2)<0.1&&Math.pow(u-0.24,2)+Math.pow(v+0.78,2)>0.035&&v<-0.62;return dome||shaft||hook;},
+balloon:function(u,v){var body=Math.pow(u/0.63,2)+Math.pow((v-0.3)/0.69,2)<1,knot=Math.abs(u)<0.15&&v>-0.56&&v<-0.3,string=Math.abs(u-0.13*Math.sin(v*6))<0.07&&v>-1&&v<-0.5;return body||knot||string;},
+plane:function(u,v){var body=Math.pow(u/0.96,2)+Math.pow(v/0.25,2)<1,wing=Math.abs(u+0.02)<0.24&&v>-0.88&&v<0.12,tail=u<-0.68&&v>0&&v<0.58&&v<(u+1.02)*1.8;return body||wing||tail;},
+dog:function(u,v){var head=Math.pow(u/0.62,2)+Math.pow((v-0.05)/0.69,2)<1,ears=Math.pow((Math.abs(u)-0.64)/0.31,2)+Math.pow((v-0.22)/0.57,2)<1,eyes=Math.abs(Math.abs(u)-0.26)<0.11&&Math.abs(v-0.18)<0.13,nose=Math.abs(u)<0.17&&Math.abs(v+0.3)<0.13;return (head||ears)&&!eyes&&!nose;},
+rabbit:function(u,v){var head=Math.pow(u/0.6,2)+Math.pow((v+0.36)/0.59,2)<1,ears=Math.pow((Math.abs(u)-0.3)/0.21,2)+Math.pow((v-0.56)/0.5,2)<1,eyes=Math.abs(Math.abs(u)-0.26)<0.11&&Math.abs(v+0.26)<0.12;return (head||ears)&&!eyes;},
+turtle:function(u,v){var shell=Math.pow(u/0.79,2)+Math.pow((v+0.02)/0.57,2)<1&&v>-0.46,head=(u-0.86)*(u-0.86)+(v-0.02)*(v-0.02)<0.065,legs=Math.abs(Math.abs(u)-0.5)<0.17&&v>-0.88&&v<-0.44;return shell||head||legs;},
+snail:function(u,v){var shell=Math.pow((u+0.26)/0.61,2)+Math.pow((v-0.14)/0.61,2)<1,inner=Math.pow((u+0.26)/0.33,2)+Math.pow((v-0.14)/0.33,2)<1&&Math.pow((u+0.26)/0.19,2)+Math.pow((v-0.14)/0.19,2)>1,body=v>-0.88&&v<-0.44&&u>-0.86&&u<0.9,head=u>0.64&&v>-0.52&&v<0.26,ant=Math.abs(u-0.83)<0.07&&v>0.2&&v<0.62;return (shell&&!inner)||body||head||ant;},
+leaf:function(u,v){var x=u*0.707-v*0.707,y=u*0.707+v*0.707,body=Math.pow(x/0.97,2)+Math.pow(y/0.46,2)<1,stem=Math.abs(u+v+0.88)<0.14&&u<-0.52&&v<-0.52;return body||stem;},
+snowflake:function(u,v){var r=Math.hypot(u,v),a=Math.atan2(v,u);return r<0.22||(r<0.97&&Math.abs(Math.sin(3*a))<0.3)||(r>0.4&&r<0.9&&Math.abs(Math.sin(3*a+0.62))<0.22);},
+bolt:function(u,v){return ((u>0.12-0.55*v&&u<0.78-0.55*v&&v>0.05)||(u>-0.78-0.4*v&&u<-0.02-0.4*v&&v<=0.05));},
+music:function(u,v){var head=Math.pow((u+0.36)/0.43,2)+Math.pow((v+0.66)/0.31,2)<1,stem=Math.abs(u-0.04)<0.1&&v>-0.66&&v<0.87,flag=u>0.04&&u<0.67&&v>0.34&&v<0.92-(u-0.04)*0.7;return head||stem||flag;},
+book:function(u,v){var cover=Math.abs(u)<0.73&&Math.abs(v)<0.91,spine=Math.abs(u+0.52)<0.11&&Math.abs(v)<0.91,dot=u*u+(v-0.2)*(v-0.2)<0.1;return cover&&!spine&&!dot;},
+lamp:function(u,v){var shade=v>-0.04&&v<0.87&&Math.abs(u)<0.87-(v+0.04)*0.56,stem=Math.abs(u)<0.13&&v>-0.82&&v<-0.04,base=Math.abs(u)<0.46&&v>-0.97&&v<-0.76;return shade||stem||base;},
+egg:function(u,v){return Math.pow(u/(0.63-0.18*v),2)+Math.pow(v/0.93,2)<1;},
+pear:function(u,v){var top=Math.pow(u/0.43,2)+Math.pow((v-0.36)/0.51,2)<1,bot=Math.pow(u/0.69,2)+Math.pow((v+0.4)/0.59,2)<1,stem=Math.abs(u-0.05)<0.08&&v>0.7&&v<0.99;return top||bot||stem;}
+};
+var SHAPE_NAMES=Object.keys(SHAPES);
+function gridFor(shape,n,scale,dx,dy,flip,deco){
+ var fn=SHAPES[shape],g=[];
+ for(var r=0;r<n;r++){var row=[];
+  for(var c=0;c<n;c++){
+   var u=((c+0.5)/n*2-1)/scale+dx, v=(1-(r+0.5)/n*2)/scale+dy;
+   if(flip)u=-u;
+   var f=fn(u,v)?1:0;
+   if(deco&&!f){ // corner sparkle dots, deterministic pattern by deco seed
+    var corners=(r===0&&c===0)||(r===0&&c===n-1)||(r===n-1&&c===0)||(r===n-1&&c===n-1);
+    if(corners&&((deco>>(r?1:0)+(c?2:0))&1))f=1;
+   }
+   row.push(f);
+  }g.push(row);}
+ return g;
+}
+function cluesOf(line){var out=[],run=0;for(var i=0;i<line.length;i++){if(line[i])run++;else if(run){out.push(run);run=0;}}if(run)out.push(run);return out.length?out:[0];}
+function cluesFor(g){var n=g.length,rows=[],cols=[];
+ for(var r=0;r<n;r++)rows.push(cluesOf(g[r]));
+ for(var c=0;c<n;c++){var col=[];for(var r2=0;r2<n;r2++)col.push(g[r2][c]);cols.push(cluesOf(col));}
+ return {rows:rows,cols:cols};}
+function linePoss(clue,n,known){
+ var res=[];
+ function rec(ci,cur){
+  if(res.length>4000)return;
+  if(ci>=clue.length||(clue.length===1&&clue[0]===0)){
+   var cand=cur.slice();while(cand.length<n)cand.push(0);
+   for(var j=0;j<n;j++)if(known[j]>=0&&known[j]!==cand[j])return;
+   res.push(cand);return;
+  }
+  var L=clue[ci],rem=0,k;
+  for(k=ci;k<clue.length;k++)rem+=clue[k];
+  rem+=(clue.length-ci-1);
+  for(var start=cur.length;start<=n-rem;start++){
+   var cand2=cur.slice(),i;
+   while(cand2.length<start)cand2.push(0);
+   for(i=0;i<L;i++)cand2.push(1);
+   if(ci<clue.length-1)cand2.push(0);
+   var ok=true;
+   for(i=0;i<cand2.length;i++)if(known[i]>=0&&known[i]!==cand2[i]){ok=false;break;}
+   if(ok)rec(ci+1,cand2);
+  }
+ }
+ rec(0,[]);return res;
+}
+function solveInfo(g){
+ var n=g.length,cl=cluesFor(g),count=0,lineOnly=true;
+ function propagate(board){
+  var changed=true,r,c,i;
+  while(changed){changed=false;
+   for(r=0;r<n;r++){var poss=linePoss(cl.rows[r],n,board[r]);if(!poss.length)return null;
+    for(c=0;c<n;c++){var val=poss[0][c],same=true;
+     for(i=1;i<poss.length;i++)if(poss[i][c]!==val){same=false;break;}
+     if(same&&board[r][c]<0){board[r][c]=val;changed=true;}}}
+   for(c=0;c<n;c++){var col=[];for(r=0;r<n;r++)col.push(board[r][c]);
+    var poss2=linePoss(cl.cols[c],n,col);if(!poss2.length)return null;
+    for(r=0;r<n;r++){var val2=poss2[0][r],same2=true;
+     for(i=1;i<poss2.length;i++)if(poss2[i][r]!==val2){same2=false;break;}
+     if(same2&&board[r][c]<0){board[r][c]=val2;changed=true;}}}
+  }
+  return board;
+ }
+ function rec(board,branched){
+  if(count>=2)return;
+  board=propagate(board.map(function(row){return row.slice();}));
+  if(!board)return;
+  var ur=-1,uc=-1,r,c;
+  for(r=0;r<n&&ur<0;r++)for(c=0;c<n;c++)if(board[r][c]<0){ur=r;uc=c;break;}
+  if(ur<0){count++;if(branched)lineOnly=false;return;}
+  [1,0].forEach(function(v){var b=board.map(function(row){return row.slice();});b[ur][uc]=v;rec(b,true);});
+ }
+ var empty=[];for(var r=0;r<n;r++){var row=[];for(var c=0;c<n;c++)row.push(-1);empty.push(row);}
+ rec(empty,false);
+ return {solutions:count,lineSolvable:count===1&&lineOnly};
+}
+function filledCount(g){var s=0;g.forEach(function(row){row.forEach(function(v){s+=v;});});return s;}
+function makePuzzle(seed,size,shapeIdx){
+ var rng=mulberry(seed);
+ var shape=SHAPE_NAMES[((shapeIdx%SHAPE_NAMES.length)+SHAPE_NAMES.length)%SHAPE_NAMES.length];
+ var best=null;
+ for(var attempt=0;attempt<60;attempt++){
+  var scale=0.94+rng()*0.14, dx=(rng()-0.5)*0.14, dy=(rng()-0.5)*0.14;
+  var flip=rng()<0.5, deco=size>=8?Math.floor(rng()*16):0;
+  if(attempt===0){scale=1;dx=0;dy=0;flip=false;deco=0;}
+  var g=gridFor(shape,size,scale,dx,dy,flip,deco);
+  var fc=filledCount(g);
+  if(fc<size*1.2||fc>size*size*0.82)continue;
+  var info=solveInfo(g);
+  if(info.solutions===1&&info.lineSolvable)
+   return {shape:shape,size:size,grid:g,clues:cluesFor(g),filled:fc,unique:true,lineSolvable:true,attempt:attempt};
+  if(info.solutions===1&&!best)
+   best={shape:shape,size:size,grid:g,clues:cluesFor(g),filled:fc,unique:true,lineSolvable:false,attempt:attempt};
+ }
+ if(best)return best;
+ // perturbation fallback: add cells one/two at a time until unique+line-solvable
+ var base=gridFor(shape,size,1,0,0,false,15),cells=[],r,c;
+ for(r=0;r<size;r++)for(c=0;c<size;c++)if(!base[r][c])cells.push([r,c]);
+ for(var i=0;i<cells.length;i++){
+  var g1=base.map(function(row){return row.slice();});g1[cells[i][0]][cells[i][1]]=1;
+  var inf=solveInfo(g1);
+  if(inf.solutions===1&&inf.lineSolvable)
+   return {shape:shape,size:size,grid:g1,clues:cluesFor(g1),filled:filledCount(g1),unique:true,lineSolvable:true,attempt:100+i};
+ }
+ for(var i2=0;i2<cells.length;i2++)for(var j2=i2+1;j2<cells.length;j2++){
+  var g2=base.map(function(row){return row.slice();});
+  g2[cells[i2][0]][cells[i2][1]]=1;g2[cells[j2][0]][cells[j2][1]]=1;
+  var inf2=solveInfo(g2);
+  if(inf2.solutions===1)
+   return {shape:shape,size:size,grid:g2,clues:cluesFor(g2),filled:filledCount(g2),unique:true,lineSolvable:inf2.lineSolvable,attempt:200+i2};
+ }
+ return {shape:shape,size:size,grid:base,clues:cluesFor(base),filled:filledCount(base),unique:false,lineSolvable:false,attempt:-1};
+}
+function genLevel(level){
+ var world=Math.min(5,Math.floor((level-1)/30));
+ var size=5+world; // 5x5 .. 10x10 across 6 worlds, 30 levels each = 180
+ var shapeIdx=(level-1)*7+world*3;
+ var p=makePuzzle(level*7919+104729,size,shapeIdx);
+ p.level=level;p.world=world;return p;
+}
+function dailyPuzzle(dateStr){
+ var seed=hashStr("nonogram-"+dateStr);
+ var p=makePuzzle(seed,8,seed%SHAPE_NAMES.length);
+ p.daily=dateStr;p.world=seed%6;p.level=0;return p;
+}
+function zenPuzzle(seed){
+ var size=5+(Math.abs(seed)%6);
+ var p=makePuzzle(seed*31+17,size,Math.abs(seed*13)%SHAPE_NAMES.length);
+ p.world=Math.abs(seed)%6;p.level=0;p.zen=true;return p;
+}
+function createState(def){
+ var marks=[];for(var r=0;r<def.size;r++){var row=[];for(var c=0;c<def.size;c++)row.push(0);marks.push(row);}
+ return {def:def,marks:marks,mistakes:0,hints:0,undos:0,correct:0,over:false,won:false,history:[]};
+}
+// action: 1 fill, 2 mark X, 0 clear. Returns event string.
+function applyCell(st,r,c,action){
+ if(st.over)return "over";
+ var cur=st.marks[r][c];
+ if(cur===action)return "same";
+ st.history.push({r:r,c:c,prev:cur,correct:st.correct,mistakes:st.mistakes});
+ if(action===1){
+  if(st.def.grid[r][c]===1){st.marks[r][c]=1;st.correct++;
+   if(st.correct>=st.def.filled){st.won=true;st.over=true;return "win";}
+   return "fill";}
+  st.mistakes++;st.marks[r][c]=2; // wrong fill becomes X, costs a heart
+  if(st.mistakes>=3){st.over=true;st.won=false;return "lose";}
+  return "mistake";
+ }
+ st.marks[r][c]=action;
+ return action===2?"mark":"clear";
+}
+function undo(st){
+ var h=st.history.pop();if(!h)return false;
+ st.marks[h.r][h.c]=h.prev;st.correct=h.correct;st.mistakes=h.mistakes;
+ if(st.over&&!st.won){st.over=false;}
+ st.undos++;return true;
+}
+function hintCell(st){
+ for(var r=0;r<st.def.size;r++)for(var c=0;c<st.def.size;c++)
+  if(st.def.grid[r][c]===1&&st.marks[r][c]!==1)return {r:r,c:c};
+ return null;
+}
+function lineDone(st,isRow,idx){
+ var n=st.def.size,i;
+ for(i=0;i<n;i++){var r=isRow?idx:i,c=isRow?i:idx;
+  if(st.def.grid[r][c]===1&&st.marks[r][c]!==1)return false;}
+ return true;
+}
+function starsFor(st){
+ if(!st.won)return 0;
+ var penalty=st.mistakes+st.hints;
+ if(penalty===0)return 3;
+ if(penalty<=2)return 2;
+ return 1;
+}
+return {WORLDS:WORLDS,TILES:TILES,SHAPE_NAMES:SHAPE_NAMES,mulberry:mulberry,hashStr:hashStr,
+ gridFor:gridFor,cluesOf:cluesOf,cluesFor:cluesFor,solveInfo:solveInfo,makePuzzle:makePuzzle,
+ genLevel:genLevel,dailyPuzzle:dailyPuzzle,zenPuzzle:zenPuzzle,createState:createState,
+ applyCell:applyCell,undo:undo,hintCell:hintCell,lineDone:lineDone,starsFor:starsFor,filledCount:filledCount};
+})();
+if(typeof module!=="undefined"&&module.exports)module.exports=NonogramCore;
+
+</script>
+<script>
+(function(){
+"use strict";
+var S=window.HC_STRINGS,MEDIA=window.HC_MEDIA,AUDIO=window.HC_AUDIO,C=NonogramCore;
+var $=function(id){return document.getElementById(id);};
+document.querySelectorAll("[data-t]").forEach(function(el){var k=el.getAttribute("data-t");if(S[k])el.textContent=S[k];});
+var save;
+try{save=JSON.parse(localStorage.getItem("nonogramNovaSaveV1")||"null");}catch(e){save=null;}
+if(!save)save={unlocked:1,stars:{},coins:150,tile:0,dailyDone:{},sound:true,onbSeen:false,lastGift:"",streak:0,chestAt:0,best:0,seen:{},stats:{wins:0,perfect:0,daily:0,zen:0}};
+function persist(){try{localStorage.setItem("nonogramNovaSaveV1",JSON.stringify(save));}catch(e){}}
+function totalStars(){var t=0;for(var k in save.stars)t+=save.stars[k];return t;}
+var sounds={},music=null;
+["click","select","pop","golden","bad","win","chest","gift","coin","hint","fill","mark","lose","mode","reveal","line"].forEach(function(n){var a=new Audio(AUDIO+n+".mp3");a.preload="auto";sounds[n]=a;});
+function snd(n){if(!save.sound)return;try{var a=sounds[n];if(a){a.currentTime=0;var p=a.play();if(p&&p.catch)p.catch(function(){});}}catch(e){}}
+function startMusic(){if(!save.sound||music)return;try{music=new Audio(AUDIO+"music.mp3");music.loop=true;music.volume=0.18;var p=music.play();if(p&&p.catch)p.catch(function(){});}catch(e){}}
+function todayStr(d){d=d||new Date();return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0");}
+function msg(t){$("msg").textContent=t;}
+function updateWallet(){$("coinN").textContent=save.coins;$("starN").textContent=totalStars();
+ $("menuCoins").textContent=save.coins;$("menuStars").textContent=totalStars();$("menuStreak").textContent=save.streak;
+ $("dailyDot").style.display=save.dailyDone[todayStr()]?"none":"block";
+ $("giftDot").style.display=save.lastGift===todayStr()?"none":"block";}
+function showOv(id){document.querySelectorAll(".ov").forEach(function(o){o.style.display="none";});
+ if(id)$(id).style.display="flex";updateWallet();}
+function confetti(){var c=$("confetti");c.innerHTML="";c.style.display="block";
+ var imgs=["star","coin","heart","trophy","gift","pic-star"];
+ for(var i=0;i<42;i++){var im=document.createElement("img");im.src=MEDIA+imgs[i%imgs.length]+".png";
+  im.style.left=(Math.random()*96)+"%";im.style.width=(20+Math.random()*22)+"px";
+  im.style.animationDelay=(Math.random()*0.7)+"s";c.appendChild(im);}
+ setTimeout(function(){c.style.display="none";c.innerHTML="";},3800);}
+var R=null,mode="fill",painting=false,paintAction=null,freeUndo=true;
+function shapeName(def){var i=C.SHAPE_NAMES.indexOf(def.shape);return S.shapes[i]||def.shape;}
+function tileImg(){return MEDIA+"tile-"+C.TILES[save.tile]+".png";}
+function startLevel(m,level,dateStr){
+ var def=m==="daily"?C.dailyPuzzle(dateStr||todayStr()):m==="zen"?C.zenPuzzle(Math.floor(Math.random()*1e9)+1):C.genLevel(level);
+ R={mode:m,level:level,date:dateStr||todayStr(),def:def,st:C.createState(def),ended:false};
+ mode="fill";freeUndo=true;updateModeBtns();
+ $("boardBg").src=MEDIA+"bg-"+C.WORLDS[def.world]+".webp";
+ $("bgImg").src=MEDIA+"bg-"+C.WORLDS[def.world]+".webp";
+ var label=m==="daily"?S.daily+" · "+R.date:m==="zen"?S.zen:S.level+" "+level+" · "+S.worlds[def.world];
+ $("levelLabel").textContent=label;
+ msg(def.size+"×"+def.size+" · "+S.score+" 0/"+def.filled);
+ renderBoard();showOv(null);updateHud();
+}
+function renderBoard(){
+ var def=R.def,st=R.st,board=$("board");board.innerHTML="";
+ var top=document.createElement("div");top.className="brow";
+ var corner=document.createElement("div");corner.className="corner";
+ corner.innerHTML='<img src="'+MEDIA+'mascot.png" alt="">';top.appendChild(corner);
+ for(var c=0;c<def.size;c++){
+  var cc=document.createElement("div");cc.className="cclue"+(C.lineDone(st,false,c)?" clue-done":"");
+  cc.innerHTML=def.clues.cols[c].map(function(n){return "<span>"+n+"</span>";}).join("");
+  top.appendChild(cc);
+ }
+ board.appendChild(top);
+ for(var r=0;r<def.size;r++){
+  var row=document.createElement("div");row.className="brow";
+  var rc=document.createElement("div");rc.className="rclue"+(C.lineDone(st,true,r)?" clue-done":"");
+  rc.textContent=def.clues.rows[r].join(" ");
+  row.appendChild(rc);
+  for(var c2=0;c2<def.size;c2++){
+   var cell=document.createElement("div");cell.className="cell";
+   cell.setAttribute("data-r",r);cell.setAttribute("data-c",c2);
+   var mk=st.marks[r][c2];
+   if(mk===1)cell.innerHTML='<img src="'+tileImg()+'" alt="">';
+   else if(mk===2){cell.classList.add("marked");cell.innerHTML='<img src="'+MEDIA+'tile-x.png" alt="">';}
+   row.appendChild(cell);
+  }
+  board.appendChild(row);
+ }
+}
+function updateHud(){
+ if(!R)return;
+ $("timerN").textContent=R.st.correct+"/"+R.def.filled;
+ $("livesN").textContent=R.mode==="zen"?"∞":Math.max(0,3-R.st.mistakes);
+ updateWallet();
+}
+function cellFromEvent(e){
+ var el=document.elementFromPoint(e.clientX,e.clientY);
+ if(el&&el.classList&&el.classList.contains("cell"))return el;
+ return null;
+}
+function doCell(r,c,action,el){
+ if(!R||R.ended)return;
+ var st=R.st,cur=st.marks[r][c];
+ if(action===1&&cur===1)return;
+ if(action===2&&cur===2)return;
+ if(action===0&&cur===0)return;
+ var wasRow=C.lineDone(st,true,r),wasCol=C.lineDone(st,false,c);
+ var ev=C.applyCell(st,r,c,action);
+ if(ev==="fill"){snd("fill");if(el)el.classList.add("pop");}
+ else if(ev==="mark"){snd("mark");}
+ else if(ev==="clear"){snd("select");}
+ else if(ev==="mistake"||ev==="lose"){
+  if(R.mode==="zen"){ // zen: no hearts lost, undo the mistake penalty
+   st.mistakes=0;st.over=false;snd("bad");msg(S.mistake);
+  }else{snd("bad");msg(S.mistake);if(navigator.vibrate)navigator.vibrate(80);}
+  if(el)el.classList.add("shake");
+ }
+ renderBoard();updateHud();
+ if(ev==="fill"&&((!wasRow&&C.lineDone(st,true,r))||(!wasCol&&C.lineDone(st,false,c)))){
+  snd("line");msg(S.lineDone+" "+R.st.correct+"/"+R.def.filled);
+ }else if(ev==="fill"){msg(S.score+" "+R.st.correct+"/"+R.def.filled);}
+ if(ev==="win"||ev==="lose")endLevel();
+}
+var boardEl=$("board");
+boardEl.addEventListener("pointerdown",function(e){
+ e.preventDefault();startMusic();
+ var el=cellFromEvent(e);if(!el)return;
+ var r=+el.getAttribute("data-r"),c=+el.getAttribute("data-c"),cur=R.st.marks[r][c];
+ // tapping a cell already in current mode clears it
+ paintAction=(mode==="fill"?(cur===1?0:1):(cur===2?0:2));
+ painting=true;doCell(r,c,paintAction,el);
+});
+boardEl.addEventListener("pointermove",function(e){
+ if(!painting)return;e.preventDefault();
+ var el=cellFromEvent(e);if(!el)return;
+ doCell(+el.getAttribute("data-r"),+el.getAttribute("data-c"),paintAction,el);
+});
+window.addEventListener("pointerup",function(){painting=false;});
+boardEl.addEventListener("contextmenu",function(e){e.preventDefault();});
+function updateModeBtns(){
+ $("fillBtn").classList.toggle("active",mode==="fill");
+ $("markBtn").classList.toggle("active",mode==="mark");
+}
+$("fillBtn").onclick=function(){mode="fill";snd("mode");updateModeBtns();};
+$("markBtn").onclick=function(){mode="mark";snd("mode");updateModeBtns();};
+$("hintBtn").onclick=function(){
+ if(!R||R.ended)return;
+ if(save.coins<30){snd("bad");msg(S.noCoins);return;}
+ var h=C.hintCell(R.st);if(!h)return;
+ save.coins-=30;R.st.hints++;persist();snd("hint");
+ var ev=C.applyCell(R.st,h.r,h.c,1);
+ renderBoard();updateHud();
+ var el=boardEl.querySelector('[data-r="'+h.r+'"][data-c="'+h.c+'"]');
+ if(el)el.classList.add("hintflash");
+ msg(S.hint+" · "+R.st.correct+"/"+R.def.filled);
+ if(ev==="win")endLevel();
+};
+$("undoBtn").onclick=function(){
+ if(!R||R.ended||!R.st.history.length)return;
+ if(!freeUndo){
+  if(save.coins<10){snd("bad");msg(S.noCoins);return;}
+  save.coins-=10;persist();
+ }else{freeUndo=false;msg(S.freeUndo);}
+ C.undo(R.st);snd("select");renderBoard();updateHud();
+};
+function endLevel(){
+ if(R.ended)return;R.ended=true;
+ var st=R.st,stars=C.starsFor(st);
+ if(st.won){snd("win");setTimeout(function(){snd("reveal");},350);confetti();if(navigator.vibrate)navigator.vibrate([60,40,120]);}
+ else snd("lose");
+ if(R.mode==="level"&&st.won){
+  if(!save.stars[R.level]||stars>save.stars[R.level])save.stars[R.level]=stars;
+  if(R.level>=save.unlocked&&save.unlocked<180)save.unlocked=R.level+1;
+  save.coins+=20+stars*10;save.stats.wins++;if(stars===3)save.stats.perfect++;
+ }
+ if(R.mode==="daily"&&st.won&&!save.dailyDone[R.date]){save.dailyDone[R.date]=stars;save.coins+=60;save.stats.daily++;}
+ if(R.mode==="zen"&&st.won){save.stats.zen++;save.coins+=25;if(save.stats.zen>save.best)save.best=save.stats.zen;}
+ save.seen[R.def.shape]=true;
+ persist();updateWallet();
+ var pic={heart:"pic-heart",star:"pic-star",cat:"pic-cat",rocket:"pic-rocket"}[R.def.shape];
+ $("endImg").src=MEDIA+(st.won?(pic||"trophy"):"mascot")+".png";
+ $("endTitle").textContent=st.won?(R.mode==="daily"?S.dailyWin:R.mode==="zen"?S.zenWin:S.win):S.lose;
+ $("endStars").textContent=st.won?("★★★".slice(0,stars)+"☆☆☆".slice(0,3-stars)):"";
+ $("endBody").textContent=(st.won?S.pictureIs.replace("{name}",shapeName(R.def))+"\n":"")+
+  S.score+": "+st.correct+"/"+R.def.filled+"\n"+S.coins+": "+save.coins;
+ $("nextBtn").style.display=(R.mode==="zen"&&st.won)||(R.mode==="level"&&st.won&&R.level<180)?"flex":"none";
+ setTimeout(function(){showOv("endOv");},st.won?1100:600);
+}
+// shell buttons
+function fsToggle(){var el=$("stage");
+ try{if(document.fullscreenElement)document.exitFullscreen();
+ else if(el.requestFullscreen)el.requestFullscreen();}catch(e){}}
+$("fsBtn").onclick=function(){snd("click");fsToggle();};
+$("fsBtn2").onclick=function(){snd("click");fsToggle();};
+$("soundBtn").onclick=function(){save.sound=!save.sound;persist();
+ $("soundBtn").textContent=save.sound?"🔊":"🔇";if(save.sound){snd("click");startMusic();}};
+$("soundBtn").textContent=save.sound?"🔊":"🔇";
+$("backBtn").addEventListener("click",function(){try{if(document.fullscreenElement)document.exitFullscreen();}catch(e){}});
+document.addEventListener("gesturestart",function(e){e.preventDefault();});
+$("playBtn").onclick=function(){snd("click");startMusic();fsToggle();startLevel("level",Math.min(save.unlocked,180));};
+$("dailyBtn").onclick=function(){snd("click");startMusic();startLevel("daily",0,todayStr());};
+$("zenBtn").onclick=function(){snd("click");startMusic();startLevel("zen",0);};
+$("nextBtn").onclick=function(){snd("click");
+ if(R.mode==="zen")startLevel("zen",0);else startLevel("level",Math.min(180,R.level+1));};
+$("retryBtn").onclick=function(){snd("click");
+ if(R.mode==="daily")startLevel("daily",0,R.date);
+ else if(R.mode==="zen")startLevel("zen",0);
+ else startLevel("level",R.level);};
+$("endMenuBtn").onclick=function(){snd("click");showOv("menuOv");};
+document.querySelectorAll(".close-ov").forEach(function(b){b.onclick=function(){snd("click");showOv("menuOv");};});
+$("levelsBtn").onclick=function(){snd("click");buildLevels();showOv("levelsOv");};
+function buildLevels(){
+ var box=$("levelGrid");box.innerHTML="";
+ for(var w=0;w<6;w++){
+  var h=document.createElement("div");h.style.cssText="color:#2dd4bf;font-weight:900;text-align:start";
+  h.textContent=S.worlds[w];box.appendChild(h);
+  var g=document.createElement("div");g.style.cssText="display:grid;grid-template-columns:repeat(6,1fr);gap:7px;width:100%";
+  for(var i=1;i<=30;i++){var lvl=w*30+i;
+   var b=document.createElement("button");b.className="lvl-btn"+(lvl>save.unlocked?" locked":"");
+   var st=save.stars[lvl]||0;
+   b.innerHTML=lvl+"<small>"+"★★★".slice(0,st)+"</small>";
+   (function(l){b.onclick=function(){if(l>save.unlocked){snd("bad");return;}snd("click");startMusic();startLevel("level",l);};})(lvl);
+   g.appendChild(b);}
+  box.appendChild(g);}
+}
+$("garageBtn").onclick=function(){snd("click");buildCollection();showOv("garageOv");};
+function buildCollection(){
+ var box=$("garageList");box.innerHTML="";
+ var h1=document.createElement("div");h1.style.cssText="color:#2dd4bf;font-weight:900";
+ h1.textContent=S.albumBricks+" · "+S.totalStars+": "+totalStars();box.appendChild(h1);
+ var g=document.createElement("div");g.className="ball-grid";
+ C.TILES.forEach(function(t,i){
+  var need=i*45,unlocked=totalStars()>=need;
+  var d=document.createElement("div");d.className="ball-cell"+(unlocked?"":" miss")+(save.tile===i?" sel":"");
+  d.innerHTML='<img src="'+MEDIA+"tile-"+t+'.png" alt=""><div>'+S.tiles[i]+"</div>"+
+   (unlocked?(save.tile===i?"<small>"+S.selected+"</small>":""):"<small>"+S.needStars.replace("{n}",need)+"</small>");
+  d.onclick=function(){if(!unlocked){snd("bad");return;}save.tile=i;persist();snd("select");renderBoard();buildCollection();};
+  g.appendChild(d);});
+ box.appendChild(g);
+ var h2=document.createElement("div");h2.style.cssText="color:#2dd4bf;font-weight:900";
+ h2.textContent=S.albumThemes;box.appendChild(h2);
+ C.WORLDS.forEach(function(w,i){
+  var need=i*45,unlocked=totalStars()>=need||save.unlocked>i*30;
+  var d=document.createElement("div");d.className="row-item"+(unlocked?"":" locked-row");
+  d.innerHTML='<img class="thumb" src="'+MEDIA+"bg-"+w+'.webp" alt=""><div class="grow"><b>'+S.worlds[i]+"</b><br><small>"+
+   (unlocked?S.selected:S.needStars.replace("{n}",need))+"</small></div>";
+  var btn=document.createElement("button");btn.textContent=S.select;btn.disabled=!unlocked;
+  btn.onclick=function(){$("boardBg").src=MEDIA+"bg-"+w+".webp";$("bgImg").src=MEDIA+"bg-"+w+".webp";snd("select");};
+  d.appendChild(btn);box.appendChild(d);});
+}
+$("giftsBtn").onclick=function(){snd("click");buildGifts();showOv("giftsOv");};
+function buildGifts(){
+ $("giftInfo").textContent=S.giftInfo+" ("+S.streak+": "+save.streak+")";
+ var cal=$("giftCal");cal.innerHTML="";
+ [50,60,80,100,120,150,250].forEach(function(v,i){
+  var d=document.createElement("div");if(save.streak>i)d.className="done";
+  d.innerHTML='<img src="'+MEDIA+'coin.png" alt="">'+v;cal.appendChild(d);});
+ $("claimBtn").disabled=save.lastGift===todayStr();
+ $("claimBtn").querySelector("span").textContent=save.lastGift===todayStr()?S.claimed:S.claim;
+ var avail=Math.floor(totalStars()/30)-save.chestAt;
+ $("chestInfo").textContent=S.chestInfo+" ("+Math.max(0,avail)+")";
+ $("chestBtn").disabled=avail<=0;
+ updateWallet();
+}
+$("claimBtn").onclick=function(){
+ var today=todayStr();if(save.lastGift===today)return;
+ var y=new Date();y.setDate(y.getDate()-1);
+ save.streak=(save.lastGift===todayStr(y))?save.streak+1:1;
+ var rewards=[50,60,80,100,120,150,250];
+ save.coins+=rewards[Math.min(6,save.streak-1)];save.lastGift=today;persist();
+ snd("gift");confetti();buildGifts();};
+$("chestBtn").onclick=function(){
+ var avail=Math.floor(totalStars()/30)-save.chestAt;if(avail<=0)return;
+ save.chestAt++;save.coins+=120;persist();snd("chest");confetti();buildGifts();};
+$("achvBtn").onclick=function(){snd("click");buildAchv();showOv("achvOv");};
+function buildAchv(){
+ var defs=[[save.stats.wins>=1,save.stats.wins+"/1"],[save.stats.wins>=25,save.stats.wins+"/25"],
+  [save.stats.perfect>=10,save.stats.perfect+"/10"],[save.stats.daily>=3,save.stats.daily+"/3"],
+  [totalStars()>=90,totalStars()+"/90"],[save.stats.wins>=90,save.stats.wins+"/90"],
+  [save.stats.zen>=15,save.stats.zen+"/15"],[totalStars()>=450,totalStars()+"/450"]];
+ var box=$("achvList");box.innerHTML="";
+ defs.forEach(function(d,i){
+  var row=document.createElement("div");row.className="row-item"+(d[0]?"":" locked-row");
+  row.innerHTML='<img src="'+MEDIA+(d[0]?"trophy":"key")+'.png" alt=""><div class="grow"><b>'+S.achNames[i]+"</b><br><small>"+d[1]+"</small></div>"+(d[0]?"★":"");
+  box.appendChild(row);});
+}
+$("calBtn").onclick=function(){snd("click");buildCal();showOv("calOv");};
+function buildCal(){
+ var box=$("calGrid2");box.innerHTML="";
+ var now=new Date(),y=now.getFullYear(),m=now.getMonth(),days=new Date(y,m+1,0).getDate();
+ for(var d=1;d<=days;d++){
+  var ds=y+"-"+String(m+1).padStart(2,"0")+"-"+String(d).padStart(2,"0");
+  var b=document.createElement("button");b.className="cal-day"+(save.dailyDone[ds]?" done":"")+(d===now.getDate()?" today":"")+(d>now.getDate()?" future":"");
+  b.textContent=d;
+  (function(date,day){b.onclick=function(){if(day>now.getDate())return;snd("click");startMusic();startLevel("daily",0,date);};})(ds,d);
+  box.appendChild(b);}
+}
+$("howBtn").onclick=function(){snd("click");
+ var box=$("howCards");box.innerHTML="";
+ S.howSteps.forEach(function(t,i){
+  var d=document.createElement("div");d.className="how-card";
+  d.innerHTML="<b>"+(i+1)+".</b> "+t;box.appendChild(d);});
+ showOv("howOv");};
+var onbStep=0;
+function showOnb(){
+ var o=S.onb[onbStep];$("onbTitle").textContent=o[0];$("onbBody").textContent=o[1];
+ $("onbImg").src=MEDIA+(onbStep===0?"mascot":onbStep===1?"lens":"tile-x")+".png";
+ document.querySelectorAll(".onb-dots i").forEach(function(el,i){el.className=i===onbStep?"on":"";});
+ $("onbBtn").querySelector("span").textContent=onbStep===2?S.play:S.next;
+ showOv("onbOv");
+}
+$("onbBtn").onclick=function(){snd("click");onbStep++;
+ if(onbStep>2){save.onbSeen=true;persist();showOv("menuOv");}else showOnb();};
+startLevel("level",Math.min(save.unlocked,180));
+showOv("menuOv");
+var splash=$("splash"),splashDone=false;
+function hideSplash(){if(splashDone)return;splashDone=true;splash.style.display="none";
+ if(!save.onbSeen)showOnb();}
+splash.addEventListener("click",hideSplash);
+setTimeout(hideSplash,1900);
+updateWallet();
+// QA hooks (used by headless screenshot checks)
+window.__qa={startLevel:startLevel,core:C,get R(){return R;},save:save,endLevel:endLevel};
+})();
+
+</script>
+<script src="../../assets/js/portal.js?v=4"></script>
+</body>
+</html>

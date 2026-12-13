@@ -451,6 +451,9 @@ GAMES = [
     ("prism-breaker-nova-bricks", "Prism Breaker: Nova Bricks", ["arcade"], 5, True,
      {"en": ['Brick Breaker', '120 Levels', 'Daily Wall', '6 Worlds'], "ar": ['تحطيم طوب', '120 مرحلة', 'جدار يومي', '6 عوالم'], "fr": ['Casse-Briques', '120 Niveaux', 'Mur du Jour', '6 Mondes']},
      {"en": 'Shatter 120 gem walls in 6 worlds with prism explosions, lasers and shields.', "ar": 'حطّم 120 جدار جواهر في 6 عوالم بانفجارات منشورية وليزر ودروع.', "fr": 'Brisez 120 murs de gemmes dans 6 mondes avec explosions prisme, lasers et boucliers.'}),
+    ("nonogram-nova-picture-logic", "Nonogram Nova: Picture Logic", ["puzzle"], 5, True,
+     {"en": ['Nonogram', 'Picross Puzzle', '180 Levels', 'Daily Picture'], "ar": ['نونوغرام', 'لغز بيكروس', '180 مرحلة', 'صورة يومية'], "fr": ['Nonogramme', 'Puzzle Picross', '180 Niveaux', 'Image du Jour']},
+     {"en": 'Paint 180 hidden pictures from number clues in 6 worlds, with daily and zen grids.', "ar": 'ارسم 180 صورة مخفية من أدلة الأرقام في 6 عوالم، مع شبكات يومية وهادئة.', "fr": 'Peignez 180 images cachées grâce aux indices chiffrés dans 6 mondes, avec grilles quotidiennes et zen.'}),
 ]
 GAME = {g[0]: g for g in GAMES}
 SELECTION = ["jewel-quest", "subway-sprint", "bubble-pop-kingdom", "capybara-tycoon",

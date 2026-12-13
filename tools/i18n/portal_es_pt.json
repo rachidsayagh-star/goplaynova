@@ -2057,6 +2057,26 @@
      "Muro Diário"
     ]
    }
+  },
+  "nonogram-nova-picture-logic": {
+   "desc": {
+    "es": "Pinta 180 imágenes ocultas desde pistas numéricas en 6 mundos, con cuadrículas diarias y zen.",
+    "pt": "Pinte 180 imagens escondidas a partir de pistas numéricas em 6 mundos, com grelhas diárias e zen."
+   },
+   "tags": {
+    "es": [
+     "Nonograma",
+     "Puzle Picross",
+     "180 Niveles",
+     "Imagen Diaria"
+    ],
+    "pt": [
+     "Nonograma",
+     "Puzzle Picross",
+     "180 Níveis",
+     "Imagem Diária"
+    ]
+   }
   }
  },
  "lang_names": {
