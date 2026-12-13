@@ -331,6 +331,181 @@
     } catch (e) {}
   }
 
+  /* ---------- Continue Playing + Favorites (owner 2026-12-13) ----------
+     No login: recent games + favorites live in localStorage only.
+     Hearts decorate every game card; homepage rows appear only when
+     the player actually has history/favorites (hidden when empty). */
+  var persLabels = {
+    en: { cont: "Continue Playing", favs: "My Favorites",
+          add: "Add to favorites", remove: "Remove from favorites",
+          ribbon: "NEW", scroll: "Scroll" },
+    ar: { cont: "أكمل اللعب", favs: "ألعابي المفضلة",
+          add: "أضف إلى المفضلة", remove: "أزل من المفضلة",
+          ribbon: "جديد", scroll: "التمرير" },
+    fr: { cont: "Continuez à jouer", favs: "Mes favoris",
+          add: "Ajouter aux favoris", remove: "Retirer des favoris",
+          ribbon: "NOUVEAU", scroll: "Défiler" },
+    es: { cont: "Sigue jugando", favs: "Mis favoritos",
+          add: "Añadir a favoritos", remove: "Quitar de favoritos",
+          ribbon: "NUEVO", scroll: "Desplazar" },
+    pt: { cont: "Continue jogando", favs: "Meus favoritos",
+          add: "Adicionar aos favoritos", remove: "Remover dos favoritos",
+          ribbon: "NOVO", scroll: "Rolar" }
+  };
+  var PL = persLabels[document.documentElement.lang] || persLabels.en;
+  function lsGet(key) {
+    try {
+      var v = JSON.parse(localStorage.getItem(key) || "[]");
+      return Array.isArray(v) ? v.filter(function (s) {
+        return typeof s === "string" && /^[a-z0-9-]+$/.test(s);
+      }) : [];
+    } catch (e) { return []; }
+  }
+  function lsSet(key, arr) {
+    try { localStorage.setItem(key, JSON.stringify(arr)); } catch (e) {}
+  }
+  var recent = lsGet("gpn-recent");
+  var favorites = lsGet("gpn-favorites");
+  if (gm) {
+    recent = [gm[1]].concat(recent.filter(function (s) { return s !== gm[1]; }))
+      .slice(0, 12);
+    lsSet("gpn-recent", recent);
+  }
+  var HEART = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="' +
+    'M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3' +
+    'c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 ' +
+    '5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z" ' +
+    'fill="currentColor"/></svg>';
+  function paintHearts() {
+    Array.prototype.forEach.call(
+      document.querySelectorAll(".fav-btn[data-fav]"), function (b) {
+        var on = favorites.indexOf(b.getAttribute("data-fav")) !== -1;
+        b.classList.toggle("on", on);
+        b.setAttribute("aria-pressed", on ? "true" : "false");
+        b.setAttribute("aria-label", on ? PL.remove : PL.add);
+        b.title = on ? PL.remove : PL.add;
+      });
+  }
+  function decorateHearts(scope) {
+    Array.prototype.forEach.call(
+      scope.querySelectorAll(".card[data-game]"), function (card) {
+        if (card.querySelector(".fav-btn")) return;
+        var b = document.createElement("button");
+        b.type = "button";
+        b.className = "fav-btn";
+        b.setAttribute("data-fav", card.getAttribute("data-game"));
+        b.innerHTML = HEART;
+        b.addEventListener("click", function (e) {
+          e.preventDefault();
+          e.stopPropagation();
+          var slug = b.getAttribute("data-fav");
+          if (favorites.indexOf(slug) !== -1) {
+            favorites = favorites.filter(function (s) { return s !== slug; });
+          } else {
+            favorites = [slug].concat(favorites).slice(0, 60);
+          }
+          lsSet("gpn-favorites", favorites);
+          paintHearts();
+          buildPersonalSections();
+        });
+        card.appendChild(b);
+      });
+    paintHearts();
+  }
+  function slugOfHref(h) {
+    var m = (h || "").match(/games\/([a-z0-9-]+)\//);
+    return m ? m[1] : null;
+  }
+  function cardFor(slug) {
+    var existing = document.querySelector(
+      '.card[data-game="' + slug + '"]:not(.gpn-clone)');
+    if (existing) {
+      var clone = existing.cloneNode(true);
+      clone.classList.add("gpn-clone");
+      var old = clone.querySelector(".fav-btn");
+      if (old) old.parentNode.removeChild(old);
+      return clone;
+    }
+    var entry = null;
+    for (var i = 0; i < index.length; i++) {
+      if ((index[i].s || slugOfHref(index[i].h)) === slug) {
+        entry = index[i]; break;
+      }
+    }
+    if (!entry) return null;
+    var art = document.createElement("article");
+    art.className = "card gpn-clone";
+    art.setAttribute("data-game", slug);
+    art.innerHTML =
+      '<a class="thumb" href="' + entry.h + '"><img src="' + entry.i +
+      '" alt="" width="1280" height="720" loading="lazy">' +
+      (entry.n ? '<span class="ribbon">' + PL.ribbon + "</span>" : "") +
+      '</a><div class="card-body"><h3><a href="' + entry.h + '">' +
+      entry.t + "</a></h3>" +
+      (entry.d ? "<p>" + entry.d + "</p>" : "<p></p>") +
+      '<span class="card-meta"><span class="cat-tag">' + entry.c +
+      "</span>" + playsSpan(slug) + "</span></div>";
+    return art;
+  }
+  function personalSection(id, title, slugs) {
+    var cards = [];
+    slugs.forEach(function (s) {
+      var c = cardFor(s);
+      if (c) cards.push(c);
+    });
+    if (!cards.length) return null;
+    var sec = document.createElement("section");
+    sec.className = "section gpn-personal";
+    sec.id = id;
+    sec.innerHTML =
+      '<div class="section-head"><div class="title-row">' +
+      '<span class="orn" aria-hidden="true"></span><h2>' + title +
+      '</h2><span class="orn" aria-hidden="true"></span></div></div>' +
+      '<div class="row-wrap"><div class="row-scroll"><div class="row-track">' +
+      '</div></div><button class="row-arrow" type="button" aria-label="' +
+      PL.scroll + '"><svg viewBox="0 0 24 24" aria-hidden="true">' +
+      '<path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" ' +
+      'stroke-width="2.6" stroke-linecap="round" ' +
+      'stroke-linejoin="round"/></svg></button></div>';
+    var track = sec.querySelector(".row-track");
+    cards.forEach(function (c) { track.appendChild(c); });
+    var scroller = sec.querySelector(".row-scroll");
+    var btn = sec.querySelector(".row-arrow");
+    function upd() {
+      var max = scroller.scrollWidth - scroller.clientWidth;
+      btn.classList.toggle("no-overflow", max <= 4);
+      btn.classList.toggle("at-end",
+        max > 4 && Math.abs(scroller.scrollLeft) >= max - 8);
+    }
+    btn.addEventListener("click", function () {
+      var dir = document.documentElement.getAttribute("dir") === "rtl" ? -1 : 1;
+      scroller.scrollBy({ left: dir * scroller.clientWidth * 0.8,
+        behavior: reducedMotion ? "auto" : "smooth" });
+    });
+    scroller.addEventListener("scroll", upd, { passive: true });
+    window.addEventListener("resize", upd);
+    decorateHearts(sec);
+    fillPlays(sec);
+    requestAnimationFrame(upd);
+    return sec;
+  }
+  function buildPersonalSections() {
+    var anchor = document.querySelector("main .all-games-cta");
+    var hero = document.querySelector("main .hero");
+    if (!anchor && !hero) return;
+    ["continue-playing", "favorites"].forEach(function (id) {
+      var old = document.getElementById(id);
+      if (old) old.parentNode.removeChild(old);
+    });
+    var favSec = personalSection("favorites", PL.favs, favorites);
+    var contSec = personalSection("continue-playing", PL.cont, recent);
+    var ref = anchor || hero;
+    if (favSec) ref.parentNode.insertBefore(favSec, ref.nextSibling);
+    if (contSec) ref.parentNode.insertBefore(contSec, ref.nextSibling);
+  }
+  decorateHearts(document);
+  buildPersonalSections();
+
   /* ---------- floating scroll button (portal pages only) ---------- */
   if (!gm) {
     var fabLabels = { en: "Scroll", ar: "التمرير", fr: "Défiler",

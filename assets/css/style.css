@@ -379,3 +379,14 @@ html:fullscreen,html:fullscreen body{overflow:hidden!important;overscroll-behavi
 html:fullscreen .game-info,html:fullscreen .site-footer,html:fullscreen .site-header,html:fullscreen .drawer,html:fullscreen .scrim{display:none!important}
 html:fullscreen .game-wrap{min-height:100dvh!important;height:100dvh!important;padding:0!important;overflow:hidden!important}
 #stage:fullscreen,#frame:fullscreen,#rally:fullscreen{width:100dvw!important;height:100dvh!important;max-width:100dvw!important;max-height:100dvh!important;min-width:0!important;min-height:0!important;margin:0!important;border-radius:0!important;border:0!important;overflow:hidden!important;touch-action:none;box-sizing:border-box}
+
+/* Continue Playing + Favorites (owner 2026-12-13): heart toggle on every
+   game card; homepage personal rows render only with real history. */
+.card{position:relative}
+.fav-btn{position:absolute;top:8px;inset-inline-end:8px;z-index:3;width:36px;height:36px;border-radius:50%;border:1px solid rgba(255,255,255,.35);background:rgba(10,12,32,.55);color:#fff;display:flex;align-items:center;justify-content:center;cursor:pointer;padding:0;-webkit-tap-highlight-color:transparent;touch-action:manipulation;transition:transform .15s ease,background .15s ease,color .15s ease}
+.fav-btn svg{width:19px;height:19px;pointer-events:none}
+.fav-btn:hover{transform:scale(1.1)}
+.fav-btn:active{transform:scale(.94)}
+.fav-btn.on{background:#e11d48;border-color:#fb7185;color:#fff}
+.fav-btn:focus-visible{outline:2px solid var(--cyan-soft,#22d3ee);outline-offset:2px}
+.gpn-personal{margin-top:6px}
