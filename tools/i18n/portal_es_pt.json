@@ -2325,6 +2325,26 @@
      "Ramo do Dia"
     ]
    }
+  },
+  "number-hive-honey-merge": {
+   "desc": {
+    "es": "Fusiona fichas de números iguales en un panal dorado, 2+2=4 hasta 1024: 180 niveles, 6 mundos de miel, diario y zen.",
+    "pt": "Funda peças de números iguais num favo dourado, 2+2=4 até 1024: 180 níveis, 6 mundos de mel, diário e zen."
+   },
+   "tags": {
+    "es": [
+     "Fusionar Números",
+     "Puzzle de Panal",
+     "180 Niveles",
+     "Colmena del Día"
+    ],
+    "pt": [
+     "Fundir Números",
+     "Puzzle de Favo",
+     "180 Níveis",
+     "Colmeia do Dia"
+    ]
+   }
   }
  },
  "lang_names": {
