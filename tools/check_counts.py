@@ -7,7 +7,9 @@ Run before EVERY publish (including textual per-game patches):
 Checks, all 5 languages: drawer total/articles/category counts, hero and
 discover all-games-count buttons, article CTA counts, category/all-games
 header counts, category sums == total, every game card carries a
-data-plays counter with the localised label, portal.js chunking present.
+data-plays counter with the localised label, portal.js chunking present,
+and portal pages reference the current portal.js/style.css cache versions
+from build_portal.py (stale ?v= keeps returning visitors on old JS/CSS).
 Subway Sprint game pages are excluded (owner: untouched). Exit 1 on any
 mismatch, printing every offending file.
 """
@@ -40,6 +42,12 @@ def main():
     pj = open(os.path.join(ROOT, "assets/js/portal.js"), encoding="utf-8").read()
     if "fetchCounts" not in pj or "i += 40" not in pj:
         errors.append("portal.js: chunked fetchCounts missing (Worker caps /counts at 50)")
+    bp = open(os.path.join(ROOT, "tools/build_portal.py"), encoding="utf-8").read()
+    want_refs = {}
+    for name in ("portal.js", "style.css"):
+        vs = set(re.findall(re.escape(name) + r"\?v=(\d+)", bp))
+        if len(vs) == 1:
+            want_refs[name] = vs.pop()
     for dp, dn, fn in os.walk(ROOT):
         if "/.git" in dp: continue
         for f in fn:
@@ -48,6 +56,11 @@ def main():
             if re.search(r"(^|/)games/subway-sprint/", p): continue
             s = open(os.path.join(dp, f), encoding="utf-8", errors="ignore").read()
             lang = lang_of(p)
+            if not re.search(r"(^|/)games/", p) and not p.startswith("assets-src/"):
+                for name, want_v in want_refs.items():
+                    for v in re.findall(re.escape(name) + r"\?v=(\d+)", s):
+                        if v != want_v:
+                            errors.append("%s: stale %s?v=%s != ?v=%s" % (p, name, v, want_v))
             cards = len(re.findall(r'<article class="card"[^>]*data-game=', s))
             plays = re.findall(r'data-plays="game-[^"]+"[^>]*>.*?<b class="plays-n">[^<]*</b><span>([^<]*)</span>', s, re.S)
             if cards != len(plays):
