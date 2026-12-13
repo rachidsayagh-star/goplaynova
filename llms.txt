@@ -1,6 +1,6 @@
 # GoPlayNova
 
-> GoPlayNova is a free online games portal with 114 games. All games play instantly in the browser on phone, tablet and desktop — no downloads, no sign-up, no login. The site is published in five languages: English (default), Arabic, French, Spanish and Portuguese.
+> GoPlayNova is a free online games portal with 115 games. All games play instantly in the browser on phone, tablet and desktop — no downloads, no sign-up, no login. The site is published in five languages: English (default), Arabic, French, Spanish and Portuguese.
 
 ## Languages
 
@@ -32,6 +32,7 @@
 
 ## Popular games
 
+- [Gem Cards: Royal Rows](https://goplaynova.com/games/gem-cards-royal-rows/): Place each drawn card into a royal row and build pairs, straights and flushes across 180 levels, 6 gem salons, daily and zen.
 - [Mahjong Sum Garden](https://goplaynova.com/games/mahjong-sum-garden/): Pair mahjong tiles whose numbers add up to the target across 180 levels, 6 blooming gardens, daily and zen.
 - [Number Hive: Honey Merge](https://goplaynova.com/games/number-hive-honey-merge/): Merge equal number tiles on a golden honeycomb, 2+2=4 up to 1024, across 180 levels, 6 honey worlds, daily and zen.
 - [Bird Sort: Branch Harmony](https://goplaynova.com/games/bird-sort-branch-harmony/): Hop colorful birds between branches and gather every species on its own branch across 180 levels, 6 forests, daily and zen.

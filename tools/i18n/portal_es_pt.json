@@ -2365,6 +2365,26 @@
      "Jardim Diário"
     ]
    }
+  },
+  "gem-cards-royal-rows": {
+   "desc": {
+    "es": "Coloca cada carta robada en una fila real y forma parejas, escaleras y colores en 180 niveles, 6 salones, diario y zen.",
+    "pt": "Coloque cada carta comprada numa fila real e forme pares, sequências e flushes em 180 níveis, 6 salões, diário e zen."
+   },
+   "tags": {
+    "es": [
+     "Filas Reales",
+     "Puzzle de Cartas",
+     "180 Niveles",
+     "Salón Diario"
+    ],
+    "pt": [
+     "Filas Reais",
+     "Puzzle de Cartas",
+     "180 Níveis",
+     "Salão Diário"
+    ]
+   }
   }
  },
  "lang_names": {
