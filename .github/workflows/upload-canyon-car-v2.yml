@@ -1,0 +1,53 @@
+name: Upload Canyon Rally car v2 to R2
+on:
+  push:
+    branches: [test/canyon-car-v2-upload]
+    paths: ['.github/workflows/upload-canyon-car-v2.yml']
+permissions:
+  contents: read
+jobs:
+  upload:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Install Blender
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq blender
+      - name: Download CC BY 4.0 source model
+        run: |
+          curl -fsSL --retry 3 'https://raw.githubusercontent.com/KhronosGroup/glTF-Sample-Assets/main/Models/CarConcept/glTF-Binary/CarConcept.glb' -o /tmp/carconcept.glb
+          echo 'c272098089d78c5cd9fd9f24ff50ee8acf8d932c55f2d55fc10adb6c8998966b  /tmp/carconcept.glb' | sha256sum -c
+      - name: Optimize model for mobile
+        run: |
+          cat >/tmp/optimize_car.py <<'PYOPT'
+          import bpy, sys
+          bpy.ops.import_scene.gltf(filepath='/tmp/carconcept.glb')
+          for o in list(bpy.data.objects):
+              if o.type=='MESH' and (o.name.startswith('Interior') or o.name.startswith('BodyHoodInterior') or o.name.startswith('Engine')):
+                  bpy.data.objects.remove(o,do_unlink=True)
+          for img in bpy.data.images:
+              if img.source!='FILE' or not img.has_data: continue
+              w,h=img.size
+              if max(w,h)>768:
+                  f=768/max(w,h);img.scale(max(1,round(w*f)),max(1,round(h*f)))
+          for o in list(bpy.data.objects):
+              if o.type!='MESH' or len(o.data.polygons)<600: continue
+              ratio=.22 if 'Wheel' in o.name else .29
+              bpy.ops.object.select_all(action='DESELECT');o.select_set(True);bpy.context.view_layer.objects.active=o
+              m=o.modifiers.new('Mobile LOD','DECIMATE');m.ratio=ratio
+              try:bpy.ops.object.modifier_apply(modifier=m.name)
+              except Exception as e:print('skip',o.name,e)
+          print('OUTPUT TRIANGLES',sum(len(o.data.polygons) for o in bpy.data.objects if o.type=='MESH'))
+          bpy.ops.export_scene.gltf(filepath='/tmp/canyon-rally-car-v2.glb',export_format='GLB',export_image_format='JPEG',export_jpeg_quality=78,export_apply=False)
+          PYOPT
+          blender -b -noaudio --python /tmp/optimize_car.py
+          test "$(stat -c%s /tmp/canyon-rally-car-v2.glb)" -lt 5000000
+      - name: Upload versioned model to Cloudflare R2
+        env:
+          R2_TOKEN: ${{ secrets.CLOUDFLARE_R2_TOKEN }}
+        run: |
+          test -n "$R2_TOKEN"
+          curl -fsS --retry 3 -X PUT 'https://api.cloudflare.com/client/v4/accounts/45d3531f1dd2e0ed428f6b0e0cb4156c/r2/buckets/goplaynova-media/objects/assets/models/canyon-rally/rally-car-v2.glb' -H "Authorization: Bearer $R2_TOKEN" -H 'Content-Type: model/gltf-binary' -H 'Cache-Control: public, max-age=31536000, immutable' --data-binary @/tmp/canyon-rally-car-v2.glb | python3 -c 'import json,sys; assert json.load(sys.stdin)["success"]'
+          test "$(curl -sL -o /dev/null -w '%{http_code}' -I 'https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/models/canyon-rally/rally-car-v2.glb')" = 200
+          curl -fsSL 'https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/models/canyon-rally/rally-car-v2.glb' -o /tmp/verify-car.glb
+          cmp /tmp/canyon-rally-car-v2.glb /tmp/verify-car.glb
+          echo 'R2 car model verified'
