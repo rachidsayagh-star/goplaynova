@@ -70,7 +70,7 @@
 }
 </script>
 <script>(function(){try{if(localStorage.getItem('gpn-theme')==='light'){document.documentElement.setAttribute('data-theme','light');var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute('content','#f3f5ff');}}catch(e){}})();</script>
-<link rel="stylesheet" href="../../../assets/css/style.css?v=2a86200c">
+<link rel="stylesheet" href="../../../assets/css/style.css?v=bd1e8c40">
 <style>
   .game-wrap{max-width:1060px;margin:0 auto;padding:10px 16px 16px;display:flex;flex-direction:column;min-height:100dvh}
   .desc{color:#cfd6ff;line-height:1.7}
@@ -398,7 +398,7 @@
     </div>
   </div>
 
-  <p class="rate-status" data-rate-status>لا توجد تقييمات بعد — كن أول من يقيّم هذه اللعبة</p></div>
+  </div>
   <div class="rate-box" data-rate-box="fruit-merge"><h2>قيّم هذه اللعبة</h2><div class="rate-stars" role="radiogroup" aria-label="قيّم هذه اللعبة"><button type="button" class="rate-star" data-stars="1" aria-label="1">★</button><button type="button" class="rate-star" data-stars="2" aria-label="2">★</button><button type="button" class="rate-star" data-stars="3" aria-label="3">★</button><button type="button" class="rate-star" data-stars="4" aria-label="4">★</button><button type="button" class="rate-star" data-stars="5" aria-label="5">★</button></div><p class="rate-status" data-rate-status>لا توجد تقييمات بعد — كن أول من يقيّم هذه اللعبة</p></div>
   <div class="page-under">
     <h1>Fruit Merge</h1>
@@ -1566,7 +1566,7 @@ requestAnimationFrame(loop);
   }, true);
 })();
 </script>
-<script src="../../../assets/js/portal.js?v=2ffd0220"></script>
+<script src="../../../assets/js/portal.js?v=909a11ae"></script>
 <script id="gpn-fs-exit">(function(){var leaving=false;window.__gpnFsExitBack=function(b){if(!document.fullscreenElement)return false;leaving=true;var home=(b.dataset&&b.dataset.home)||b.getAttribute('href')||'../../';var done=false,go=function(){if(!done){done=true;location.href=home}};try{var p=document.exitFullscreen();if(p&&p.then){p.then(go,go);setTimeout(go,450)}else go()}catch(_){go()}return true};document.addEventListener('click',function(e){var f=e.target.closest&&e.target.closest('#fsBtn');if(f&&document.fullscreenElement){e.preventDefault();e.stopPropagation();try{document.exitFullscreen()}catch(_){}return}var b=e.target.closest&&e.target.closest('#backBtn');if(!b||!document.fullscreenElement)return;e.preventDefault();e.stopPropagation();window.__gpnFsExitBack(b)},true);document.addEventListener('fullscreenchange',function(){if(document.fullscreenElement){try{window.history.pushState({gpnFs:1},'')}catch(_){}}else if(!leaving&&window.history.state&&window.history.state.gpnFs){leaving=true;window.history.back();setTimeout(function(){leaving=false},300)}});window.addEventListener('popstate',function(){if(document.fullscreenElement){leaving=true;try{document.exitFullscreen()}catch(_){}setTimeout(function(){leaving=false},300)}})})();</script>
 </body>
 </html>

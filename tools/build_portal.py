@@ -1799,6 +1799,7 @@ def patch_game_page(lang, slug):
     s = re.sub(r"<!--gpn-extra-desc-->.*?<!--/gpn-extra-desc-->\s*", "", s, flags=re.S)
     # rate-first (owner 2026-12-13): rating widget is the first section
     # below the stage, before the descriptive text.
+    s = re.sub(r'<p class="rate-status" data-rate-status>[^<]*</p>(</div>\s*<div class="rate-box")', r"\1", s)
     s = re.sub(r'<div class="rate-box" data-rate-box="[^"]*">.*?</p></div>\s*', "", s, flags=re.S)
     _anchors = [a for a in ('<div class="page-under">', '<section class="game-info">') if a in s]
     if _anchors:

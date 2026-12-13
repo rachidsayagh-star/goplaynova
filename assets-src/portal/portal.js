@@ -922,10 +922,12 @@ function paintBox(box,r,justRated,preview){
   if(rr&&rr.count>0){txt=starsText(rr.avg)+" "+rr.avg.toFixed(1)+" · "+rr.count+" "+(rr.count===1?L.one:L.many)+(mine?" · "+L.yours+": "+mine+"★":"")+(justRated?" · "+L.thanks:"");}
   else if(mine&&!preview){txt=L.yours+": "+mine+"★"+(justRated?" · "+L.thanks:"");}
   else{txt=L.none;}
-  /* Sync every status line on the page (some pages carry a stray duplicate
-     above the widget; it must never stay frozen on "no ratings yet"). */
+  /* Remove any stray duplicate status line outside the widget (99 pages
+     carried one above it, white-on-light in light mode), then sync the
+     widget's own status line. */
   Array.prototype.forEach.call(document.querySelectorAll("[data-rate-status]"),function(st){
-    st.textContent=txt;});
+    if(st.closest&&st.closest("[data-rate-box]"))st.textContent=txt;
+    else if(st.parentNode)st.parentNode.removeChild(st);});
 }
 var cardEls=document.querySelectorAll("[data-rating]");
 var boxes=document.querySelectorAll("[data-rate-box]");
@@ -993,13 +995,12 @@ if(boxes.length){
     localStorage.setItem("gpn-rate-prompt-"+slug0,now);
     localStorage.setItem("gpn-rate-prompt-global",now);}catch(e){}}
   function shouldShowPrompt(){
-    if(Date.now()-globalSeen()<2.5*36e5)return false;
-    var seen=promptSeen();
-    if(!myRating(slug0))return !seen;
-    return Date.now()-seen>7*864e5;}
+    /* Owner spec: at most once every 2.5 hours per browser. The old
+       per-game once-ever (unrated) and 7-day (rated) gates permanently
+       suppressed the prompt after one unseen trigger, so they are gone. */
+    return Date.now()-globalSeen()>=2.5*36e5;}
   function showPrompt(){
     if(document.querySelector(".rate-prompt")||!shouldShowPrompt())return false;
-    markPrompt();
     var mine=myRating(slug0);
     var el=document.createElement("div");el.className="rate-prompt";el.setAttribute("role","dialog");
     var txt=document.createElement("p");txt.textContent=mine?P.change:P.please;el.appendChild(txt);
@@ -1026,30 +1027,47 @@ if(boxes.length){
     x.addEventListener("click",function(){markPrompt();
       if(el.parentNode)el.parentNode.removeChild(el);});
     el.appendChild(x);document.body.appendChild(el);
+    /* Consume the 2.5h slot only if the rectangle is really on screen
+       (not covered by the pause overlay / off-viewport); otherwise remove
+       it and let a later trigger retry instead of silently eating it. */
+    var r=el.getBoundingClientRect();
+    var cx=r.left+r.width/2,cy=r.top+r.height/2;
+    var hit=(cx>=0&&cy>=0&&cx<window.innerWidth&&cy<window.innerHeight)
+      ?document.elementFromPoint(cx,cy):null;
+    if(!hit||!(hit===el||el.contains(hit))){
+      if(el.parentNode)el.parentNode.removeChild(el);
+      return false;}
+    markPrompt();
     return true;
   }
   var wasFs=false;
   document.addEventListener("fullscreenchange",function(){
     if(document.fullscreenElement){wasFs=true;}
-    else if(wasFs){wasFs=false;setTimeout(showPrompt,600);}});
+    else if(wasFs){wasFs=false;showPrompt();}});
   /* Owner 2026-12-13: prompt must also appear after finishing/leaving the
      game in normal mode, not only on fullscreen exit. Triggers (all still
      capped once per 2.5h globally): scrolling down past the stage to the
      text after having touched the game, or tapping the game back button
      (first tap shows the in-place prompt, second tap leaves). */
-  var played=false,promptTried=false;
-  var stageEl=document.querySelector("#stage,.stage,.game-wrap");
-  if(stageEl)stageEl.addEventListener("pointerdown",function(){played=true;},{passive:true,capture:true});
+  var played=false,promptDone=false;
+  var stageEls=document.querySelectorAll("#stage,#frame,#wrap,.stage,.game-wrap,.rally-wrap");
+  Array.prototype.forEach.call(stageEls,function(el){
+    el.addEventListener("pointerdown",function(){played=true;},{passive:true,capture:true});});
   function maybePrompt(){
-    if(promptTried||!played||document.fullscreenElement)return;
+    if(promptDone||!played||document.fullscreenElement)return;
     var r=box0.getBoundingClientRect();
     if(r.top<window.innerHeight*0.95&&window.scrollY>120){
-      promptTried=true;showPrompt();}}
+      if(showPrompt())promptDone=true;}}
   window.addEventListener("scroll",maybePrompt,{passive:true});
-  var backEl=document.querySelector(".hud-back");
-  if(backEl)backEl.addEventListener("click",function(ev){
-    if(played&&!promptTried&&showPrompt()){
-      promptTried=true;ev.preventDefault();ev.stopPropagation();}},true);
+  if("IntersectionObserver" in window){
+    new IntersectionObserver(function(es){
+      if(es[0]&&es[0].isIntersecting)maybePrompt();
+    },{threshold:0.2}).observe(box0);}
+  var backEls=document.querySelectorAll(".hud-back,#backBtn,.back-btn");
+  Array.prototype.forEach.call(backEls,function(backEl){
+    backEl.addEventListener("click",function(ev){
+      if(played&&!promptDone&&!document.fullscreenElement&&showPrompt()){
+        promptDone=true;ev.preventDefault();ev.stopPropagation();}},true);});
 }
 })();
 

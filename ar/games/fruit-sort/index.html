@@ -70,7 +70,7 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <script>(function(){try{if(localStorage.getItem('gpn-theme')==='light'){document.documentElement.setAttribute('data-theme','light');var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute('content','#f3f5ff');}}catch(e){}})();</script>
-<link rel="stylesheet" href="../../../assets/css/style.css?v=2a86200c">
+<link rel="stylesheet" href="../../../assets/css/style.css?v=bd1e8c40">
 <style>
   .game-wrap{max-width:1060px;margin:0 auto;padding:16px;display:flex;flex-direction:column;min-height:calc(100dvh - 130px)}
   .game-head{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
@@ -399,7 +399,7 @@
     <h2 data-i18n="detailsTitle">About Fruit Sort</h2>
     <p data-i18n="details">Fruit Sort is a free tube sorting puzzle game in the style of the classic water sort — but with glossy orchard fruit. Across 100 levels the orchard grows from 4 kinds of fruit to 10, spare tubes get scarcer and the par climbs, and every single level is generated and then proven solvable by the game's own solver before it ships. Features: solver-driven hints, free undo, an extra-tube booster, a seeded daily level with a monthly calendar, consecutive-day streak gifts, star chests every few dozen stars, and five unlockable tube designs from classic glass to royal ruby. Your progress, stars and boosters are saved in your browser. No download, no sign-up — play free on mobile and desktop.</p>
   </section>
-  <p class="rate-status" data-rate-status>لا توجد تقييمات بعد — كن أول من يقيّم هذه اللعبة</p></div>
+  </div>
   <div class="rate-box" data-rate-box="fruit-sort"><h2>قيّم هذه اللعبة</h2><div class="rate-stars" role="radiogroup" aria-label="قيّم هذه اللعبة"><button type="button" class="rate-star" data-stars="1" aria-label="1">★</button><button type="button" class="rate-star" data-stars="2" aria-label="2">★</button><button type="button" class="rate-star" data-stars="3" aria-label="3">★</button><button type="button" class="rate-star" data-stars="4" aria-label="4">★</button><button type="button" class="rate-star" data-stars="5" aria-label="5">★</button></div><p class="rate-status" data-rate-status>لا توجد تقييمات بعد — كن أول من يقيّم هذه اللعبة</p></div>
   <section class="game-info">
     <h1 style="margin:8px 0">Fruit Sort</h1>
@@ -1379,7 +1379,7 @@ requestAnimationFrame(draw);
   }, true);
 })();
 </script>
-<script src="../../../assets/js/portal.js?v=2ffd0220"></script>
+<script src="../../../assets/js/portal.js?v=909a11ae"></script>
 <script>(function(){try{var sv=JSON.parse(localStorage.getItem("fruitSortSaveV1")||"null");var u=sv&&sv.unlocked;if(u>1){var l=document.documentElement.lang||"en";var w={ar:"▶ أكمل · المستوى ",en:"▶ Continue · Level ",fr:"▶ Continuer · Niveau "}[l]||"▶ Continue · Level ";var b=document.getElementById("playBtn");if(b)b.textContent=w+u;}}catch(e){}})();</script>
 <script id="gpn-fs-exit">(function(){var leaving=false;window.__gpnFsExitBack=function(b){if(!document.fullscreenElement)return false;leaving=true;var home=(b.dataset&&b.dataset.home)||b.getAttribute('href')||'../../';var done=false,go=function(){if(!done){done=true;location.href=home}};try{var p=document.exitFullscreen();if(p&&p.then){p.then(go,go);setTimeout(go,450)}else go()}catch(_){go()}return true};document.addEventListener('click',function(e){var f=e.target.closest&&e.target.closest('#fsBtn');if(f&&document.fullscreenElement){e.preventDefault();e.stopPropagation();try{document.exitFullscreen()}catch(_){}return}var b=e.target.closest&&e.target.closest('#backBtn');if(!b||!document.fullscreenElement)return;e.preventDefault();e.stopPropagation();window.__gpnFsExitBack(b)},true);document.addEventListener('fullscreenchange',function(){if(document.fullscreenElement){try{window.history.pushState({gpnFs:1},'')}catch(_){}}else if(!leaving&&window.history.state&&window.history.state.gpnFs){leaving=true;window.history.back();setTimeout(function(){leaving=false},300)}});window.addEventListener('popstate',function(){if(document.fullscreenElement){leaving=true;try{document.exitFullscreen()}catch(_){}setTimeout(function(){leaving=false},300)}})})();</script>
 </body>

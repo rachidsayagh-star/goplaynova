@@ -610,13 +610,16 @@ html:not(.gpn-fs-lock):not(:fullscreen) body:not(.gpn-fs-lock){overflow-y:auto!i
 .game-info .tab-panel .plays[hidden]{display:none!important}
 
 /* Real player star ratings */
-.rate-box{background:var(--bg2);border:1px solid var(--line);border-radius:22px;padding:18px 22px;margin:20px auto;max-width:760px;text-align:center}
-.rate-box h2{margin:0 0 8px;font-size:20px}
+.rate-box{background:var(--bg2);color:var(--text);border:1px solid var(--line);border-radius:22px;padding:18px 22px;margin:20px auto;max-width:760px;text-align:center}
+.rate-box h2{margin:0 0 8px;font-size:20px;color:var(--text)}
 .rate-stars{display:flex;justify-content:center;gap:6px}
 .rate-star{background:none;border:0;cursor:pointer;font-size:38px;line-height:1;padding:6px 8px;color:#9aa3b2;transition:transform .15s,color .15s;-webkit-tap-highlight-color:transparent}
 .rate-star:hover,.rate-star:focus-visible{transform:scale(1.15)}
 .rate-box .rate-star.on{color:var(--gold,#f5b301)}
-.rate-status{margin:8px 0 0;opacity:.85;font-size:15px}
+.rate-status{margin:8px 0 0;color:var(--soft);font-size:15px}
+:root[data-theme="light"] .rate-box,:root[data-theme="light"] .rate-prompt{background:var(--bg2)!important;color:var(--text)!important;border-color:var(--line)!important}
+:root[data-theme="light"] .rate-box h2,:root[data-theme="light"] .rate-prompt p{color:var(--text)!important}
+:root[data-theme="light"] .rate-status{color:var(--soft)!important;opacity:1!important}
 .stars[data-rating]{white-space:nowrap}
 
 /* Related cards as horizontal row (owner 2026-12-13): 2 cards + peek of
@@ -631,9 +634,9 @@ html:not(.gpn-fs-lock):not(:fullscreen) body:not(.gpn-fs-lock){overflow-y:auto!i
 @media (max-width:380px){#hud{gap:4px!important;max-width:100vw;box-sizing:border-box;padding-inline:6px!important}#hud .cap,.cap{font-size:11px!important;padding:4px 7px!important;min-width:0!important;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}#hud .hbtn{width:34px!important;height:34px!important;flex:0 0 auto}#titleRow{max-width:100vw;box-sizing:border-box;padding-inline:6px!important;gap:4px!important}.cap img{width:14px!important;height:14px!important}}
 
 /* Gentle rating prompt on fullscreen exit */
-.rate-prompt{position:fixed;left:50%;bottom:calc(16px + env(safe-area-inset-bottom));transform:translateX(-50%);z-index:9990;background:var(--bg2);color:inherit;border:1px solid var(--line);border-radius:20px;padding:14px 44px 12px 22px;box-shadow:0 12px 40px rgba(0,0,0,.35);text-align:center;max-width:min(92vw,420px);animation:ratePromptIn .35s ease}
+.rate-prompt{position:fixed;left:50%;bottom:calc(16px + env(safe-area-inset-bottom));transform:translateX(-50%);z-index:10001;background:var(--bg2);color:var(--text);border:1px solid var(--line);border-radius:20px;padding:14px 44px 12px 22px;box-shadow:0 12px 40px rgba(0,0,0,.35);text-align:center;max-width:min(92vw,420px);animation:ratePromptIn .35s ease}
 @keyframes ratePromptIn{from{opacity:0;transform:translate(-50%,16px)}to{opacity:1;transform:translate(-50%,0)}}
-.rate-prompt p{margin:0 0 4px;font-size:16px;font-weight:600}
+.rate-prompt p{margin:0 0 4px;font-size:16px;font-weight:600;color:var(--text)}
 .rate-prompt .rate-star{font-size:34px;padding:4px 6px}
 .rate-prompt .rate-star.on{color:var(--gold,#f5b301)}
 .rate-prompt-x{position:absolute;top:6px;inset-inline-end:10px;background:none;border:0;cursor:pointer;font-size:24px;line-height:1;color:inherit;opacity:.7;padding:6px}
