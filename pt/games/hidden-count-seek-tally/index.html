@@ -351,7 +351,7 @@ function todayStr(d){d=d||new Date();return d.getFullYear()+"-"+(d.getMonth()+1)
 // audio
 var sounds={};
 function snd(name){if(!save.sound)return;try{
- if(!sounds[name]){sounds[name]=new Audio(AUDIO+name+".mp3");if(name==="music"){sounds[name].loop=true;sounds[name].volume=0.5;}}
+ if(!sounds[name]){sounds[name]=new Audio(AUDIO+(name==="music"?"music-v2-20261213":name)+".mp3");if(name==="music"){sounds[name].loop=true;sounds[name].volume=0.5;}}
  var a=sounds[name];a.currentTime=0;var pr=a.play();if(pr&&pr.catch)pr.catch(function(){});
 }catch(e){}}
 function music(on){if(on&&save.sound)snd("music");else if(sounds.music)sounds.music.pause();}

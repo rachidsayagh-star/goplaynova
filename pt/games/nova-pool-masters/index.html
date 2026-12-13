@@ -558,7 +558,7 @@ function persist() { try { localStorage.setItem(KEY, JSON.stringify(save)); } ca
 function totalStars() { return Object.values(save.stars).reduce(function (a, b) { return a + b; }, 0); }
 var sounds = {};
 ["click", "select", "cue", "ballhit", "cushion", "pocket", "foul", "hint", "win", "chest", "gift", "music"].forEach(function (n) {
-  var a = new Audio(AUDIO + n + ".mp3"); a.preload = "auto";
+  var a = new Audio(AUDIO+(n==="music"?"music-v2-20261213":n)+".mp3"); a.preload = "auto";
   if (n === "music") { a.loop = true; a.volume = 0.3; } sounds[n] = a;
 });
 var musicStarted = false;

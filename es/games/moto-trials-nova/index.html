@@ -432,7 +432,7 @@ function persist(){try{localStorage.setItem(KEY,JSON.stringify(save));}catch(e){
 var audioCache={};
 function snd(name){if(!save.sound)return;try{var a=audioCache[name];if(!a){a=new Audio(AUDIO+name+".mp3");audioCache[name]=a;}a.currentTime=0;var pr=a.play();if(pr)pr.catch(function(){});}catch(e){}}
 var music=null;
-function startMusic(){if(!save.sound||music)return;try{music=new Audio(AUDIO+"music.mp3");music.loop=true;music.volume=0.3;var pr=music.play();if(pr)pr.catch(function(){music=null;});}catch(e){}}
+function startMusic(){if(!save.sound||music)return;try{music=new Audio(AUDIO+"music-v2-20261213.mp3");music.loop=true;music.volume=0.3;var pr=music.play();if(pr)pr.catch(function(){music=null;});}catch(e){}}
 function todayStr(d){d=d||new Date();return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0");}
 function refreshWallet(){$("coinN").textContent=save.coins;$("starN").textContent=save.stars;
  $("menuCoins").textContent=save.coins;$("menuStars").textContent=save.stars;$("menuStreak").textContent=save.streak;

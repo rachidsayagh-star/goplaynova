@@ -439,7 +439,7 @@ var sounds={},music=null;
 function snd(name){if(!save.sound)return;try{
   if(!sounds[name]){sounds[name]=new Audio(AUDIO+name+".mp3");sounds[name].preload="auto";}
   var a=sounds[name];a.currentTime=0;a.play().catch(function(){});}catch(e){}}
-function startMusic(){if(!save.sound||music)return;try{music=new Audio(AUDIO+"music.mp3");music.loop=true;music.volume=.28;music.play().catch(function(){});}catch(e){}}
+function startMusic(){if(!save.sound||music)return;try{music=new Audio(AUDIO+"music-v2-20261213.mp3");music.loop=true;music.volume=.28;music.play().catch(function(){});}catch(e){}}
 var SHIP_IDX={carrier:0,battleship:1,cruiser:2,submarine:3,destroyer:4,patrol:5};
 var mode="career",level=1,grid=8,enemy=[],shots={},limit=40,sea=0,dailyDate="";
 var myFleet=[],myShots={},admiral=0,phase="play",busy=false,over=false;

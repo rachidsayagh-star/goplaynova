@@ -376,7 +376,7 @@ function persist(){try{localStorage.setItem(SAVE_KEY,JSON.stringify(save));}catc
 function totalStars(){return Object.values(save.stars).reduce((a,b)=>a+b,0);}
 const audioCache={};
 function play(name){if(!save.sound)return;try{
-  if(!audioCache[name]){audioCache[name]=new Audio(AUDIO+name+".mp3");
+  if(!audioCache[name]){audioCache[name]=new Audio(AUDIO+(name==="music"?"music-v2-20261213":name)+".mp3");
     if(name==="music"){audioCache[name].loop=true;audioCache[name].volume=0.45;}}
   const a=audioCache[name];if(name!=="music")a.currentTime=0;a.play().catch(()=>{});
 }catch(e){}}

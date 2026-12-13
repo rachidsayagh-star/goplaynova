@@ -441,7 +441,7 @@ function persist(){try{localStorage.setItem(SAVE_KEY,JSON.stringify(save));}catc
 function totalStars(){return Object.values(save.stars).reduce((a,b)=>a+b,0);}
 const sounds={};
 function play(name){if(!save.sound)return;try{
- if(!sounds[name]){sounds[name]=new Audio(AUDIO+name+".mp3");if(name==="music"){sounds[name].loop=true;sounds[name].volume=.45;}}
+ if(!sounds[name]){sounds[name]=new Audio(AUDIO+(name==="music"?"music-v2-20261213":name)+".mp3");if(name==="music"){sounds[name].loop=true;sounds[name].volume=.45;}}
  sounds[name].currentTime=0;const p=sounds[name].play();if(p)p.catch(()=>{});}catch(e){}}
 function stopMusic(){if(sounds.music)sounds.music.pause();}
 let mode="campaign",level=1,alley=0,target=80,rolls=[],standing=[0,1,2,3,4,5,6,7,8,9],busy=false,timer=0,timerInt=null,dailyDate="",throwSeed=1;

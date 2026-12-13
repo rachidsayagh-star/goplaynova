@@ -456,7 +456,7 @@ function persist(){try{localStorage.setItem("aquaFlowSaveV1",JSON.stringify(save
 function totalStars(){return Object.values(save.stars).reduce(function(a,b){return a+b;},0);}
 var audioCache={},music=null;
 function snd(name){if(!save.sound)return;try{var a=audioCache[name];if(!a){a=new Audio(A+name+".mp3");audioCache[name]=a;}a.currentTime=0;a.play().catch(function(){});}catch(e){}}
-function startMusic(){if(!save.sound||music)return;try{music=new Audio(A+"music.mp3");music.loop=true;music.volume=0.3;music.play().catch(function(){music=null;});}catch(e){}}
+function startMusic(){if(!save.sound||music)return;try{music=new Audio(A+"music-v2-20261213.mp3");music.loop=true;music.volume=0.3;music.play().catch(function(){music=null;});}catch(e){}}
 document.querySelectorAll("[data-t]").forEach(function(el){var k=el.getAttribute("data-t");if(T[k])el.textContent=T[k];});
 function show(id){document.querySelectorAll(".ov").forEach(function(o){o.style.display="none";});if(id)$(id).style.display="flex";}
 function wallet(){$("coinN").textContent=save.coins;$("starN").textContent=totalStars();

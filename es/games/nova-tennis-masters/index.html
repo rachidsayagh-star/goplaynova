@@ -301,7 +301,7 @@ C.COURTS.forEach(function(c){var i=new Image();i.src=M+"court-"+c+".webp"});
 // audio
 var actx=null,music=null;
 function sfx(name){if(!save.sound)return;try{var a=new Audio(A+name+".mp3");a.volume=.8;a.play()}catch(e){}}
-function startMusic(){if(!save.sound||music)return;try{music=new Audio(A+"music.mp3");music.loop=true;music.volume=.25;music.play()}catch(e){}}
+function startMusic(){if(!save.sound||music)return;try{music=new Audio(A+"music-v2-20261213.mp3");music.loop=true;music.volume=.25;music.play()}catch(e){}}
 function stopMusic(){if(music){music.pause();music=null}}
 // state
 var mode="menu",cfg=C.matchConfig(1),me=0,opp=0,rally=0,perfectsMatch=0;

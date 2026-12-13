@@ -460,7 +460,7 @@ var sounds={},music=null;
 function snd(name){if(!save.sound)return;try{
  if(!sounds[name])sounds[name]=new Audio(AUDIO+name+".mp3");
  sounds[name].currentTime=0;sounds[name].play().catch(function(){});}catch(e){}}
-function startMusic(){if(!save.sound||music)return;try{music=new Audio(AUDIO+"music.mp3");music.loop=true;music.volume=.25;music.play().catch(function(){});}catch(e){}}
+function startMusic(){if(!save.sound||music)return;try{music=new Audio(AUDIO+"music-v2-20261213.mp3");music.loop=true;music.volume=.25;music.play().catch(function(){});}catch(e){}}
 document.querySelectorAll("[data-t]").forEach(function(el){var k=el.getAttribute("data-t");if(S[k])el.textContent=S[k];});
 var mode="career",level=1,puzzle=null,assign=[],locked={},selSlot=-1,bankOrder=[];
 var mistakes=0,hintsUsed=0,over=false,history=[],dailyDate="",zenSeed=1;

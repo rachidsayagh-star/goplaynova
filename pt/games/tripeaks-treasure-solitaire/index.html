@@ -427,7 +427,7 @@ var sounds={},music=null;
 function snd(name){if(!save.sound)return;try{
   if(!sounds[name]){sounds[name]=new Audio(AUDIO+name+".mp3");sounds[name].preload="auto";}
   var a=sounds[name];a.currentTime=0;a.play().catch(function(){});}catch(e){}}
-function startMusic(){if(!save.sound||music)return;try{music=new Audio(AUDIO+"music.mp3");music.loop=true;music.volume=.3;music.play().catch(function(){});}catch(e){}}
+function startMusic(){if(!save.sound||music)return;try{music=new Audio(AUDIO+"music-v2-20261213.mp3");music.loop=true;music.volume=.3;music.play().catch(function(){});}catch(e){}}
 var RANKS=["A","2","3","4","5","6","7","8","9","10","J","Q","K"];
 var SUITS=["♠","♥","♦","♣"];
 var THEME_STARS=[0,20,45,75,110,150];

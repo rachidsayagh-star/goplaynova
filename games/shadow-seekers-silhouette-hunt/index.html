@@ -352,7 +352,7 @@ var sounds={},music=null;
 function snd(name){if(!save.sound)return;try{
  if(!sounds[name])sounds[name]=new Audio(AUDIO+name+".mp3");
  sounds[name].currentTime=0;sounds[name].play().catch(function(){});}catch(e){}}
-function startMusic(){if(!save.sound||music)return;try{music=new Audio(AUDIO+"music.mp3");music.loop=true;music.volume=.2;music.play().catch(function(){});}catch(e){}}
+function startMusic(){if(!save.sound||music)return;try{music=new Audio(AUDIO+"music-v2-20261213.mp3");music.loop=true;music.volume=.2;music.play().catch(function(){});}catch(e){}}
 document.querySelectorAll("[data-t]").forEach(function(el){var k=el.getAttribute("data-t");if(S[k])el.textContent=S[k];});
 var mode="career",level=1,def=null,items=[],score=0,combo=0,wrong=0,heartsLeft=5,timeLeft=0,over=false,dailyDate="";
 var timerInt=null,hintObj=-1,zoom=1,panX=0,panY=0;

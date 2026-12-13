@@ -367,7 +367,7 @@ function persist(){try{localStorage.setItem(SAVE_KEY,JSON.stringify(save));}catc
 function totalStars(){return Object.values(save.stars).reduce((a,b)=>a+b,0);}
 const sounds={};
 function play(name){if(!save.sound)return;try{
- if(!sounds[name]){sounds[name]=new Audio(AUDIO+name+".mp3");if(name==="music"){sounds[name].loop=true;sounds[name].volume=.3;}}
+ if(!sounds[name]){sounds[name]=new Audio(AUDIO+(name==="music"?"music-v2-20261213":name)+".mp3");if(name==="music"){sounds[name].loop=true;sounds[name].volume=.3;}}
  sounds[name].currentTime=0;const p=sounds[name].play();if(p)p.catch(()=>{});}catch(e){}}
 let mode="campaign",level=1,dailyDate="",cfg=null,board=null,rand=null,collected={},movesLeft=0,score=0,over=false,chain=[],dragging=false,hintCells=[];
 function todayStr(d){d=d||new Date();return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0");}

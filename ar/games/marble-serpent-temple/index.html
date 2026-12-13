@@ -443,7 +443,7 @@ function totalStars(){var t=0;for(var k in save.stars)t+=save.stars[k];return t;
 var sounds={},music=null;
 ["click","select","place","pop","match","golden","bad","hint","win","chest","gift","cheer","queen"].forEach(function(n){var a=new Audio(AUDIO+n+".mp3");a.preload="auto";sounds[n]=a;});
 function snd(n){if(!save.sound)return;try{var a=sounds[n];if(a){a.currentTime=0;a.play();}}catch(e){}}
-function startMusic(){if(!save.sound||music)return;try{music=new Audio(AUDIO+"music.mp3");music.loop=true;music.volume=0.35;music.play();}catch(e){}}
+function startMusic(){if(!save.sound||music)return;try{music=new Audio(AUDIO+"music-v2-20261213.mp3");music.loop=true;music.volume=0.35;music.play();}catch(e){}}
 function stopMusic(){if(music){try{music.pause();}catch(e){}music=null;}}
 // images
 var IMG={};

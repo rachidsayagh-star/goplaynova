@@ -334,7 +334,7 @@ var sounds={},music=null;
 function snd(name){if(!save.sound)return;try{
  if(!sounds[name]){sounds[name]=new Audio(AUDIO+name+".mp3");sounds[name].preload="auto";}
  var a=sounds[name];a.currentTime=0;a.play().catch(function(){});}catch(e){}}
-function startMusic(){if(!save.sound||music)return;try{music=new Audio(AUDIO+"music.mp3");music.loop=true;music.volume=.22;music.play().catch(function(){});}catch(e){}}
+function startMusic(){if(!save.sound||music)return;try{music=new Audio(AUDIO+"music-v2-20261213.mp3");music.loop=true;music.volume=.22;music.play().catch(function(){});}catch(e){}}
 var TILES=["tile-dragon","tile-bamboo","tile-sakura","tile-coin","tile-wave","tile-koi","tile-lotus","tile-lantern","tile-sun","tile-moon","tile-pine","tile-butterfly","tile-feather","tile-jade","tile-bell","tile-star"];
 var BACKS=["back-teal","back-crimson","back-purple","back-emerald"];
 var BACK_STARS=[0,60,140,240];

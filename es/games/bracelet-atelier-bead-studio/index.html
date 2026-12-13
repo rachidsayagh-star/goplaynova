@@ -325,7 +325,7 @@ function totalStars(){return Object.values(save.stars).reduce(function(a,b){retu
 var audioCache={};
 function snd(n){if(!save.sound)return;try{var a=audioCache[n];if(!a){a=new Audio(A+n+".mp3");audioCache[n]=a;}a.currentTime=0;a.play().catch(function(){});}catch(e){}}
 var music=null;
-function startMusic(){if(!save.sound||music)return;try{music=new Audio(A+"music.mp3");music.loop=true;music.volume=.35;music.play().catch(function(){});}catch(e){}}
+function startMusic(){if(!save.sound||music)return;try{music=new Audio(A+"music-v2-20261213.mp3");music.loop=true;music.volume=.35;music.play().catch(function(){});}catch(e){}}
 function refreshWallet(){$("coinN").textContent=save.coins;$("starN").textContent=totalStars();
  $("menuCoins").textContent=save.coins;$("menuStars").textContent=totalStars();$("menuStreak").textContent=save.streak;
  $("soundBtn").textContent=save.sound?"🔊":"🔇";

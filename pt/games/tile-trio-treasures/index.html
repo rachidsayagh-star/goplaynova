@@ -384,7 +384,7 @@
   function startMusic() {
     if (!S.sound || musicStarted) return; musicStarted = true;
     try {
-      if (!sounds.music) { sounds.music = new Audio(AUDIO + "music.mp3"); sounds.music.loop = true; sounds.music.volume = 0.45; }
+      if (!sounds.music) { sounds.music = new Audio(AUDIO + "music-v2-20261213.mp3"); sounds.music.loop = true; sounds.music.volume = 0.45; }
       sounds.music.play().catch(function(){ musicStarted = false; });
     } catch (e) {}
   }

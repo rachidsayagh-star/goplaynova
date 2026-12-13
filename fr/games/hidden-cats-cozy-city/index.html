@@ -358,7 +358,7 @@ function totalStars(){return Object.values(save.stars).reduce(function(a,b){retu
 /* ---------- audio ---------- */
 var sounds={};
 ["click","select","capture","wrong","hint","win","chest","gift","meow","purr","music"].forEach(function(n){
-  var a=new Audio(AUDIO+n+".mp3");a.preload="auto";if(n==="music"){a.loop=true;a.volume=0.35;}sounds[n]=a;});
+  var a=new Audio(AUDIO+(n==="music"?"music-v2-20261213":n)+".mp3");a.preload="auto";if(n==="music"){a.loop=true;a.volume=0.35;}sounds[n]=a;});
 var audioStarted=false;
 function sfx(n){if(!save.sound)return;try{var a=sounds[n];a.currentTime=0;a.play().catch(function(){});}catch(e){}}
 function startMusic(){if(audioStarted||!save.sound)return;audioStarted=true;sounds.music.play().catch(function(){});}
