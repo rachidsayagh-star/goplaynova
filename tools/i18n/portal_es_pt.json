@@ -2077,6 +2077,26 @@
      "Imagem Diária"
     ]
    }
+  },
+  "river-rapids-raft-race": {
+   "desc": {
+    "es": "Corre 90 pistas de aguas bravas en 6 mundos fluviales, cruza puertas y esquiva rocas.",
+    "pt": "Corra 90 pistas de águas bravas em 6 mundos fluviais, cruze portas e desvie-se de rochas."
+   },
+   "tags": {
+    "es": [
+     "Carrera Rafting",
+     "90 Pistas",
+     "Puertas de Control",
+     "Rápidos Diarios"
+    ],
+    "pt": [
+     "Corrida Rafting",
+     "90 Pistas",
+     "Portas de Controlo",
+     "Rápidos Diários"
+    ]
+   }
   }
  },
  "lang_names": {
