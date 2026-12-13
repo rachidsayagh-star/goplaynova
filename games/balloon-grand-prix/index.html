@@ -249,14 +249,18 @@ var R=null,raf=0,lastTs=0,holding=false;
 function show(id){["menuView","raceView"].forEach(function(v){$(v).style.display=v===id?"flex":"none";});}
 function openOv(id){$(id).classList.add("open");}
 function closeOv(el){el.classList.remove("open");}
-document.querySelectorAll(".ov").forEach(function(ov){ov.addEventListener("click",function(e){if(e.target===ov)closeOv(ov);});});
+document.querySelectorAll(".ov").forEach(function(ov){ov.addEventListener("click",function(e){if(e.target===ov&&ov.id!=="winOv")closeOv(ov);});});
 document.querySelectorAll("[data-close]").forEach(function(b){b.addEventListener("click",function(){closeOv(b.closest(".ov"));sfx("click");});});
 function confetti(){var c=$("confetti");c.innerHTML="";for(var i=0;i<36;i++){var s=document.createElement("img");s.src=M+(i%3?"star.png":"coin.png");s.className="conf";s.style.left=(Math.random()*96)+"%";s.style.animationDelay=(Math.random()*.5)+"s";s.style.width=(14+Math.random()*16)+"px";c.appendChild(s);}setTimeout(function(){c.innerHTML="";},3400);}
+var autoNextTimer=null,autoNextInt=null;
+function clearAutoNext(){if(autoNextTimer){clearTimeout(autoNextTimer);autoNextTimer=null;}if(autoNextInt){clearInterval(autoNextInt);autoNextInt=null;}$("nextBtn").querySelector("span").textContent=T.next;}
+function goNext(){clearAutoNext();closeOv($("winOv"));startRace({mode:"gp",level:Math.min(60,R.level+1)});}
+function scheduleAutoNext(){clearAutoNext();var left=4;$("nextBtn").querySelector("span").textContent=T.next+" ("+left+")";autoNextInt=setInterval(function(){left--;if(left>0)$("nextBtn").querySelector("span").textContent=T.next+" ("+left+")";},1000);autoNextTimer=setTimeout(function(){if(R&&R.finished&&R.mode==="gp"&&R.level<60&&$("winOv").classList.contains("open"))goNext();},4000);}
 function checkAch(){var st=save.stats,unlocked=BALLOONS.filter(function(b,i){return totalStars()>=UNLOCK[i];}).length;
  var cond=[st.races>=1,st.rings>=50,st.starsGot>=100,st.podiums>=10,st.wins>=15,st.dailyPodiums>=5,st.zenMeters>=5000,unlocked>=5];
  cond.forEach(function(ok,i){if(ok&&!save.ach[i]){save.ach[i]=1;save.coins+=50;}});persist();}
 /* ---------- menu ---------- */
-function toMenu(){cancelAnimationFrame(raf);R=null;show("menuView");setBg(Math.floor((Math.min(save.level,60)-1)/10));
+function toMenu(){clearAutoNext();cancelAnimationFrame(raf);R=null;show("menuView");setBg(Math.floor((Math.min(save.level,60)-1)/10));
  label(T.menu_title);msg(T.menu_text);$("posCap").style.display="none";refreshHud();
  $("playBtnSub").textContent=T.play_sub+" · "+T.race+" "+Math.min(save.level,60);
  $("menuBalloon").src=M+BALLOONS[save.balloon]+".png";
@@ -305,7 +309,7 @@ function buildGarage(){var b=$("collBody");b.innerHTML="";var ts=totalStars();
  openOv("collOv");}
 function toMenuSoft(){$("menuBalloon").src=M+BALLOONS[save.balloon]+".png";}
 /* ---------- race ---------- */
-function startRace(opt){var p,seed;
+function startRace(opt){clearAutoNext();var p,seed;
  if(opt.mode==="gp"){p=levelParams(opt.level);seed=p.seed;}
  else if(opt.mode==="daily"){var r=rng(hash("bgp-daily-"+opt.date));p={world:Math.floor(r()*6),distance:1400,pace:21.4+r()*1.4,storms:6,rings:9};seed=hash("bgp-daily-"+opt.date);}
  else{p={world:Math.floor(Math.random()*6),distance:Infinity,pace:0,storms:0,rings:0};seed=(Math.random()*1e9)|0;}
@@ -409,7 +413,7 @@ function finishRace(place){R.finished=true;var st=save.stats;st.races++;st.rings
  $("winStats").innerHTML="<div><b>"+T.place_of.replace("{p}",place)+"</b><span>"+T.pos+"</span></div><div><b>"+R.time.toFixed(1)+"s</b><span>"+T.time+"</span></div><div><b>"+R.ringsGot+"</b><span>"+T.rings+"</span></div><div><b>"+R.starsGot+"</b><span>"+T.stars+"</span></div>";
  $("winReward").innerHTML='<img src="'+M+'coin.png" alt=""> +'+coins+" "+T.coins;
  $("nextBtn").style.display=R.mode==="gp"&&R.level<60?"flex":"none";
- openOv("winOv");}
+ openOv("winOv");if(R.mode==="gp"&&R.level<60)scheduleAutoNext();}
 function finishZen(){if(R.finished)return;R.finished=true;var st=save.stats;st.races++;st.rings+=R.ringsGot;st.starsGot+=R.starsGot;st.zenMeters+=Math.round(R.dist);
  var score=Math.round(R.dist)+R.starsGot*25+R.ringsGot*50,isBest=score>save.zenBest;
  if(isBest)save.zenBest=score;var coins=Math.floor(score/40);save.coins+=coins;checkAch();persist();refreshHud();
@@ -419,9 +423,9 @@ function finishZen(){if(R.finished)return;R.finished=true;var st=save.stats;st.r
  $("winStats").innerHTML="<div><b>"+fmt(score)+"</b><span>"+T.score+"</span></div><div><b>"+fmt(save.zenBest)+"</b><span>"+T.best+"</span></div><div><b>"+fmt(R.dist)+T.dist+"</b><span>"+T.dist+"</span></div><div><b>"+R.starsGot+"</b><span>"+T.stars+"</span></div>";
  $("winReward").innerHTML='<img src="'+M+'coin.png" alt=""> +'+coins+" "+T.coins;
  $("nextBtn").style.display="none";openOv("winOv");}
-$("nextBtn").addEventListener("click",function(){closeOv($("winOv"));startRace({mode:"gp",level:Math.min(60,R.level+1)});});
-$("replayBtn").addEventListener("click",function(){closeOv($("winOv"));startRace(R.mode==="gp"?{mode:"gp",level:R.level}:R.mode==="daily"?{mode:"daily",date:R.date}:{mode:"zen"});});
-$("winMenuBtn").addEventListener("click",function(){closeOv($("winOv"));toMenu();});
+$("nextBtn").addEventListener("click",goNext);
+$("replayBtn").addEventListener("click",function(){clearAutoNext();closeOv($("winOv"));startRace(R.mode==="gp"?{mode:"gp",level:R.level}:R.mode==="daily"?{mode:"daily",date:R.date}:{mode:"zen"});});
+$("winMenuBtn").addEventListener("click",function(){clearAutoNext();closeOv($("winOv"));toMenu();});
 $("pauseBtn").addEventListener("click",function(){if(R&&!R.finished)openOv("pauseOv");});
 $("resumeBtn").addEventListener("click",function(){closeOv($("pauseOv"));});
 $("quitBtn").addEventListener("click",function(){closeOv($("pauseOv"));toMenu();});
