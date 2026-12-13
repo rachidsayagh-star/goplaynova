@@ -908,8 +908,8 @@ pt:{none:"Ainda sem avaliações — seja o primeiro a avaliar este jogo",yours:
 var L=RL[document.documentElement.lang]||RL.en;
 function starsText(avg){var f=Math.round(avg);return "★".repeat(f)+"☆".repeat(5-f);}
 function myRating(slug){try{return parseInt(localStorage.getItem("gpn-rate-"+slug)||"0",10)||0;}catch(e){return 0;}}
-function paintBox(box,r,justRated){
-  var slug=box.getAttribute("data-rate-box"),mine=myRating(slug);
+function paintBox(box,r,justRated,preview){
+  var slug=box.getAttribute("data-rate-box"),mine=preview||myRating(slug);
   Array.prototype.forEach.call(box.querySelectorAll(".rate-star"),function(b){
     var n=parseInt(b.getAttribute("data-stars"),10);
     b.classList.toggle("on",n<=mine);b.setAttribute("aria-checked",n===mine?"true":"false");});
@@ -944,17 +944,78 @@ if(boxes.length){loadRatings();}else{onIdle(loadRatings,2500);}
 Array.prototype.forEach.call(boxes,function(box){
   var slug=box.getAttribute("data-rate-box");
   paintBox(box,null,false);
+  function paintPreview(n){paintBox(box,null,false,n);}
+  box.addEventListener("pointerleave",function(){paintBox(box,null,false);});
   Array.prototype.forEach.call(box.querySelectorAll(".rate-star"),function(b){
+    var n=parseInt(b.getAttribute("data-stars"),10);
+    b.addEventListener("pointerenter",function(){paintPreview(n);});
+    b.addEventListener("focus",function(){paintPreview(n);});
+    b.addEventListener("blur",function(){paintBox(box,null,false);});
     b.addEventListener("click",function(){
       var stars=parseInt(b.getAttribute("data-stars"),10),prev=myRating(slug);
+      try{localStorage.setItem("gpn-rate-"+slug,String(stars));}catch(e){}
+      paintBox(box,null,true);
       if(stars===prev)return;
       fetch(VIEWS_API+"/rate",{method:"POST",headers:{"Content-Type":"application/json"},
         body:JSON.stringify({slug:slug,stars:stars,prev:prev})})
       .then(function(r){if(!r.ok)throw 0;return r.json();})
       .then(function(r){try{localStorage.setItem("gpn-rate-"+slug,String(stars));}catch(e){}
         paintBox(box,r,true);})
-      .catch(function(){});
+      .catch(function(){paintBox(box,null,true);});
     });
   });
 });
+/* Gentle rating prompt (owner 2026-12-13): on exit from fullscreen
+   (finish/exit/back to page), once per game per browser until rated;
+   if already rated, thanks/change at most once per 7 days. Dismissible,
+   non-blocking, never during gameplay. */
+if(boxes.length){
+  var box0=boxes[0],slug0=box0.getAttribute("data-rate-box");
+  var PL={en:{please:"Enjoyed the game? Please rate it",thanks:"Thank you for rating!",change:"Thanks for your rating — tap to change it",close:"Dismiss"},
+  ar:{please:"هل أعجبتك اللعبة؟ قيّمها من فضلك",thanks:"شكرًا على تقييمك!",change:"شكرًا على تقييمك — انقر لتغييره",close:"إغلاق"},
+  fr:{please:"Le jeu vous a plu ? Notez-le, s'il vous plaît",thanks:"Merci pour votre note !",change:"Merci pour votre note — touchez pour la changer",close:"Fermer"},
+  es:{please:"¿Te gustó el juego? Valóralo, por favor",thanks:"¡Gracias por tu valoración!",change:"Gracias por tu valoración — toca para cambiarla",close:"Cerrar"},
+  pt:{please:"Gostou do jogo? Avalie, por favor",thanks:"Obrigado pela sua avaliação!",change:"Obrigado pela sua avaliação — toque para alterá-la",close:"Fechar"}};
+  var P=PL[document.documentElement.lang]||PL.en;
+  function promptSeen(){try{return parseInt(localStorage.getItem("gpn-rate-prompt-"+slug0)||"0",10)||0;}catch(e){return 0;}}
+  function globalSeen(){try{return parseInt(localStorage.getItem("gpn-rate-prompt-global")||"0",10)||0;}catch(e){return 0;}}
+  function markPrompt(){try{var now=String(Date.now());
+    localStorage.setItem("gpn-rate-prompt-"+slug0,now);
+    localStorage.setItem("gpn-rate-prompt-global",now);}catch(e){}}
+  function shouldShowPrompt(){
+    if(Date.now()-globalSeen()<2.5*36e5)return false;
+    var seen=promptSeen();
+    if(!myRating(slug0))return !seen;
+    return Date.now()-seen>7*864e5;}
+  function showPrompt(){
+    if(document.querySelector(".rate-prompt")||!shouldShowPrompt())return;
+    markPrompt();
+    var mine=myRating(slug0);
+    var el=document.createElement("div");el.className="rate-prompt";el.setAttribute("role","dialog");
+    var txt=document.createElement("p");txt.textContent=mine?P.change:P.please;el.appendChild(txt);
+    var row=document.createElement("div");row.className="rate-stars";el.appendChild(row);
+    function fill(n){Array.prototype.forEach.call(row.children,function(b,i){
+      b.classList.toggle("on",i<n);});}
+    for(var i=1;i<=5;i++){(function(n){
+      var b=document.createElement("button");b.type="button";b.className="rate-star";
+      b.textContent="★";b.setAttribute("aria-label",String(n));
+      b.addEventListener("pointerenter",function(){fill(n);});
+      b.addEventListener("click",function(){fill(n);
+        var target=box0.querySelector('[data-stars="'+n+'"]');
+        if(target)target.click();
+        txt.textContent=P.thanks;
+        setTimeout(function(){if(el.parentNode)el.parentNode.removeChild(el);},2500);});
+      row.appendChild(b);})(i);}
+    fill(mine);
+    var x=document.createElement("button");x.type="button";x.className="rate-prompt-x";
+    x.textContent="×";x.setAttribute("aria-label",P.close);
+    x.addEventListener("click",function(){markPrompt();
+      if(el.parentNode)el.parentNode.removeChild(el);});
+    el.appendChild(x);document.body.appendChild(el);
+  }
+  var wasFs=false;
+  document.addEventListener("fullscreenchange",function(){
+    if(document.fullscreenElement){wasFs=true;}
+    else if(wasFs){wasFs=false;setTimeout(showPrompt,600);}});
+}
 })();

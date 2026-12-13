@@ -1531,7 +1531,6 @@ def below_stage(lang, slug, from_dir):
                   for q, a in [(ui["gq1"], g[6][lang]), (ui["gq2"], ui["ga2"]),
                                (ui["gq3"], ui["ga3"]), (ui["gq4"], ui["ga4"])])
     return f"""<!--gpn-below-->
-    {rate_box_html(lang, slug)}
     <div class="details-card"><h2>{esc(ui['details'])}</h2>{faq}</div>
     <h2 class="tags-h">{esc(ui['tags'])}</h2>
     <div class="chips">{tag_links}</div>
@@ -1596,11 +1595,18 @@ def patch_game_page(lang, slug):
     # refresh below-stage additions inside game-info (keep original h1 + long desc)
     s = re.sub(r"<!--gpn-below-->.*?<!--/gpn-below-->\s*", "", s, flags=re.S)
     s = re.sub(r"<!--gpn-extra-desc-->.*?<!--/gpn-extra-desc-->\s*", "", s, flags=re.S)
+    # rate-first (owner 2026-12-13): rating widget is the first section
+    # below the stage, before the descriptive text.
+    s = re.sub(r'<div class="rate-box" data-rate-box="[^"]*">.*?</div>\s*', "", s, flags=re.S)
+    _anchors = [a for a in ('<div class="page-under">', '<section class="game-info">') if a in s]
+    if _anchors:
+        _a = min(_anchors, key=lambda a: s.find(a))
+        s = s.replace(_a, rate_box_html(lang, slug) + "\n  " + _a, 1)
     m = re.search(r'(<section class="game-info">.*?)(\s*</section>)', s, flags=re.S)
     if m:
         s = s[:m.start()] + m.group(1).rstrip() + "\n    " + extra_desc_block(lang, slug) + "\n    " + below_stage(lang, slug, from_dir) + "\n  " + m.group(2).strip() + s[m.end():]
     else:  # page-under variant: add a game-info section before the footer
-        block = '<section class="game-info">\n    ' + below_stage(lang, slug, from_dir) + "\n  </section>\n"
+        block = rate_box_html(lang, slug) + '\n<section class="game-info">\n    ' + below_stage(lang, slug, from_dir) + "\n  </section>\n"
         if '<footer class="site-footer">' in s:
             s = s.replace('<footer class="site-footer">', block + '<footer class="site-footer">', 1)
         else:  # no footer at all (Subway Sprint): add block + footer before scripts end
