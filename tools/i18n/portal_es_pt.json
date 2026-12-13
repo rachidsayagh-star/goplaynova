@@ -2205,6 +2205,26 @@
      "Diário"
     ]
    }
+  },
+  "aqua-sort-rainbow-bottles": {
+   "desc": {
+    "es": "Vierte agua arcoíris entre botellas y clasifica cada color — 180 niveles, 6 mundos, diario y zen.",
+    "pt": "Despeje água arco-íris entre garrafas e classifique cada cor — 180 fases, 6 mundos, diário e zen."
+   },
+   "tags": {
+    "es": [
+     "Clasificar Agua",
+     "Botellas Arcoíris",
+     "180 Niveles",
+     "Botella Diaria"
+    ],
+    "pt": [
+     "Classificar Água",
+     "Garrafas Arco-Íris",
+     "180 Fases",
+     "Garrafa Diária"
+    ]
+   }
   }
  },
  "lang_names": {

@@ -1,6 +1,6 @@
 # GoPlayNova
 
-> GoPlayNova (https://goplaynova.com/) is a free online games portal. All games play instantly in the browser on phone, tablet and desktop — no downloads, no sign-up, no login. The site is published in five languages: English (default), Arabic, French, Spanish and Portuguese.
+> GoPlayNova (https://goplaynova.com/) is a free online games portal with 107 games. All games play instantly in the browser on phone, tablet and desktop — no downloads, no sign-up, no login. The site is published in five languages: English (default), Arabic, French, Spanish and Portuguese.
 
 ## Languages
 
@@ -25,6 +25,8 @@
 - Word: https://goplaynova.com/categories/word/
 
 ## Popular games
+
+- Aqua Sort: Rainbow Bottles (water sort, 180 levels): https://goplaynova.com/games/aqua-sort-rainbow-bottles/
 
 - Jewel Quest (match-3, 100 levels): https://goplaynova.com/games/jewel-quest/
 - Bubble Pop Kingdom (bubble shooter): https://goplaynova.com/games/bubble-pop-kingdom/
