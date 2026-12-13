@@ -152,6 +152,12 @@
 @keyframes shakeX{20%{transform:translateX(-7px)}45%{transform:translateX(7px)}70%{transform:translateX(-4px)}90%{transform:translateX(4px)}}
 @media (max-height:700px){.hex-btn{width:82px;height:90px}.hex-btn span{font-size:32px}#foundWrap{max-height:58px}#wordDisplay{font-size:24px}}
 </style>
+<style id="gpn-lp-guard">/* GoPlayNova long-press guard: holding buttons/HUD/board must never open the Android copy/selection callout (inline so a cached shared stylesheet cannot lose it) */
+#stage,#stage *,.game-wrap,.game-wrap *,#frame,#frame *,#wrap,#wrap *,.rally-wrap,.rally-wrap *{-webkit-user-select:none!important;user-select:none!important;-webkit-touch-callout:none!important;-webkit-tap-highlight-color:transparent}
+#stage img,.game-wrap img,#frame img,#wrap img,.rally-wrap img{-webkit-user-drag:none}
+#stage input,#stage textarea,.game-wrap input,.game-wrap textarea,#frame input,#frame textarea{-webkit-user-select:text!important;user-select:text!important;-webkit-touch-callout:default!important}
+</style>
+<script id="gpn-lp-guard-js">(function(){var S="#stage,.game-wrap,#frame,#wrap,.rally-wrap";["contextmenu","selectstart","dragstart"].forEach(function(ev){document.addEventListener(ev,function(e){var t=e.target;if(t&&t.closest&&!t.closest("input,textarea,[contenteditable]")&&t.closest(S))e.preventDefault();},true);});})();</script>
 </head>
 <body>
 <div class="game-wrap">
