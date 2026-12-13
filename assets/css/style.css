@@ -421,3 +421,26 @@ html:fullscreen .game-wrap{min-height:100dvh!important;height:100dvh!important;p
     height:min(100dvh,calc(100dvw*16/9))!important;max-height:100dvh!important;
     margin-left:0!important;margin-right:0!important;border-left:0!important;border-right:0!important;border-radius:0!important}
 }
+
+/* theme consistency (owner 2026-12-13): game pages must follow the portal
+   theme toggle (gpn-theme). Some games hard-code a dark body background in
+   their inline <style> (after this sheet) and below-stage text inherits
+   white; in light mode the page around the stage and all descriptive text
+   must turn light/readable. The stage art itself keeps its own colors. */
+.game-info{color:var(--text)}
+.game-info h1,.game-info h2,.tags-h{color:var(--text)}
+.game-info p,.game-info li{color:var(--soft)}
+.details-card{background:var(--bg2);color:var(--text)}
+:root[data-theme="light"] body{background:var(--bg)!important}
+:root[data-theme="light"] .game-info,
+:root[data-theme="light"] .game-info h1,
+:root[data-theme="light"] .game-info h2,
+:root[data-theme="light"] .tags-h,
+:root[data-theme="light"] .details-card h2{color:var(--text)!important}
+:root[data-theme="light"] .game-info p,
+:root[data-theme="light"] .game-info li,
+:root[data-theme="light"] .details-card p,
+:root[data-theme="light"] .desc{color:var(--soft)!important}
+:root[data-theme="light"] .details-card{background:var(--bg2)!important;border-color:var(--line)!important}
+:root[data-theme="light"] .details-card h3{color:var(--cyan-soft)!important}
+:root[data-theme="light"] .seo details{background:var(--panel2)!important;border-color:var(--line)!important;color:var(--soft)!important}

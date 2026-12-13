@@ -1548,6 +1548,24 @@ def ensure_root_links(s, from_dir):
                       % (rel(from_dir, "assets/css/style.css") + CSS_Q), 1)
     return s
 
+THEME_INIT = ("<script>(function(){try{if(localStorage.getItem('gpn-theme')==='light')"
+              "document.documentElement.setAttribute('data-theme','light');}catch(e){}})();</script>")
+
+def ensure_theme(s, from_dir):
+    """Theme consistency (owner 2026-12-13): every game page must read the
+    portal gpn-theme toggle and load the shared stylesheet, so below-stage
+    text/details follow light/dark like the rest of the site. Gomoku and
+    Salon shipped without the init (Salon also without style.css) and
+    stayed dark in light mode."""
+    if "</head>" not in s:
+        return s
+    if "gpn-theme" not in s:
+        s = s.replace("</head>", THEME_INIT + "\n</head>", 1)
+    if "assets/css/style.css" not in s:
+        s = s.replace("</head>", '<link rel="stylesheet" href="%s%s">\n</head>'
+                      % (rel(from_dir, "assets/css/style.css"), CSS_Q), 1)
+    return s
+
 def patch_game_page(lang, slug):
     path = game_dir(lang, slug) + "index.html"
     from_dir = game_dir(lang, slug)
@@ -1573,7 +1591,7 @@ def patch_game_page(lang, slug):
     if "portal.js" not in s:
         s = s.replace("</body>", '<script src="%s"></script>\n</body>'
                       % (rel(from_dir, "assets/js/portal.js") + JS_Q), 1)
-    write(path, ensure_lp_guard(ensure_favicon(ensure_ga(s), from_dir)))
+    write(path, ensure_lp_guard(ensure_favicon(ensure_ga(ensure_theme(s, from_dir)), from_dir)))
 
 def patch_legal(lang, page):
     path = legal_path(lang, page)

@@ -32,10 +32,9 @@
 
 ## Popular games
 
+- [Curling Kings: Ice Target](https://goplaynova.com/games/curling-kings-ice-target/): Drag to aim and slide the curling stone into the glowing house across 180 levels, 6 winter worlds, daily and zen.
 - [Gem Cards: Royal Rows](https://goplaynova.com/games/gem-cards-royal-rows/): Place each drawn card into a royal row and build pairs, straights and flushes across 180 levels, 6 gem salons, daily and zen.
 - [Mahjong Sum Garden](https://goplaynova.com/games/mahjong-sum-garden/): Pair mahjong tiles whose numbers add up to the target across 180 levels, 6 blooming gardens, daily and zen.
-- [Number Hive: Honey Merge](https://goplaynova.com/games/number-hive-honey-merge/): Merge equal number tiles on a golden honeycomb, 2+2=4 up to 1024, across 180 levels, 6 honey worlds, daily and zen.
-- [Bird Sort: Branch Harmony](https://goplaynova.com/games/bird-sort-branch-harmony/): Hop colorful birds between branches and gather every species on its own branch across 180 levels, 6 forests, daily and zen.
 - [Jewel Quest](https://goplaynova.com/games/jewel-quest/): Swap sparkling gems and forge color bombs across 100 temple levels.
 - [Subway Sprint](https://goplaynova.com/games/subway-sprint/): Dodge trains, jump barriers and grab coins in real-time 3D.
 - [Bubble Pop Kingdom](https://goplaynova.com/games/bubble-pop-kingdom/): Aim, shoot and pop matching bubbles across 120 colorful levels.
@@ -64,4 +63,3 @@ Gaming news, trends and guides, published daily in five languages:
 - [Terms](https://goplaynova.com/terms.html)
 - [Cookie Policy](https://goplaynova.com/cookies.html)
 - [Sitemap](https://goplaynova.com/sitemap.xml)
-- [Curling Kings: Ice Target](https://goplaynova.com/games/curling-kings-ice-target/): Drag to aim and slide the curling stone into the glowing house across 180 levels, 6 winter worlds, daily and zen.
