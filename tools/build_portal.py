@@ -892,7 +892,7 @@ def views_script():
 var slugs=[];els.forEach(function(e){if(slugs.indexOf(e.dataset.views)<0)slugs.push(e.dataset.views);});
 function fmt(n){try{return new Intl.NumberFormat(document.documentElement.lang).format(n);}catch(e){return String(n);}}
 function show(map){els.forEach(function(e){var n=map[e.dataset.views];if(typeof n==='number'){e.querySelector('.views-n').textContent=fmt(n);e.hidden=false;}});}
-fetch('%s/counts?slugs='+encodeURIComponent(slugs.join(','))).then(function(r){if(!r.ok)throw 0;return r.json();}).then(show).catch(function(){});
+var chunks=[];for(var i=0;i<slugs.length;i+=40)chunks.push(slugs.slice(i,i+40));Promise.all(chunks.map(function(c){return fetch('%s/counts?slugs='+encodeURIComponent(c.join(','))).then(function(r){if(!r.ok)throw 0;return r.json();});})).then(function(maps){var m={};maps.forEach(function(x){for(var k in x)m[k]=x[k];});show(m);}).catch(function(){});
 var hit=document.body&&document.body.dataset.hitArticle;
 if(hit){try{if(!sessionStorage.getItem('gpn-view-'+hit)){sessionStorage.setItem('gpn-view-'+hit,'1');
 fetch('%s/hit',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({slug:hit})})
@@ -1028,7 +1028,7 @@ def footer(lang, from_dir, social=True):
 
 def scripts(from_dir):
     return ('<script src="%s"></script>\n<script src="%s"></script>'
-            % (rel(from_dir, "assets/js/site.js"), rel(from_dir, "assets/js/portal.js") + "?v=6"))
+            % (rel(from_dir, "assets/js/site.js"), rel(from_dir, "assets/js/portal.js") + "?v=8"))
 
 def read(path):
     with open(os.path.join(ROOT, path), encoding="utf-8") as f:
@@ -1220,7 +1220,7 @@ def build_category(lang, cat):
 <meta name="twitter:image" content="{og_img}">
 {favicon_links(from_dir)}
 <script>(function(){{try{{if(localStorage.getItem('gpn-theme')==='light')document.documentElement.setAttribute('data-theme','light');}}catch(e){{}}}})();</script>
-<link rel="stylesheet" href="{rel(from_dir, 'assets/css/style.css')}?v=16">
+<link rel="stylesheet" href="{rel(from_dir, 'assets/css/style.css')}?v=17">
 <script type="application/ld+json">{ld}</script>
 <link rel="manifest" href="{rel(from_dir, 'manifest.json')}">
 <meta name="theme-color" content="#0b1026">
@@ -1308,7 +1308,7 @@ def refresh_hreflang(s, equiv):
         if 'hreflang="x-default"' not in s else s
 
 def version_css(s):
-    return re.sub(r'(assets/css/style.css)(\?v=\d+)?"', r'\1?v=16"', s)
+    return re.sub(r'(assets/css/style.css)(\?v=\d+)?"', r'\1?v=17"', s)
 
 
 def ensure_root_links(s, from_dir):
@@ -1318,7 +1318,7 @@ def ensure_root_links(s, from_dir):
     s = re.sub(r'href="(?:\.\./)*manifest\.json"',
                'href="%s"' % rel(from_dir, "manifest.json"), s)
     s = re.sub(r'href="(?:\.\./)*assets/css/style\.css(?:\?v=\d+)?"',
-               'href="%s?v=16"' % rel(from_dir, "assets/css/style.css"), s)
+               'href="%s?v=17"' % rel(from_dir, "assets/css/style.css"), s)
     s = re.sub(r'src="(?:\.\./)*assets/js/portal\.js(?:\?v=\d+)?"',
                'src="%s?v=6"' % rel(from_dir, "assets/js/portal.js"), s)
     return s
@@ -1346,7 +1346,7 @@ def patch_game_page(lang, slug):
     # portal.js include (tabs) — once
     if "portal.js" not in s:
         s = s.replace("</body>", '<script src="%s"></script>\n</body>'
-                      % (rel(from_dir, "assets/js/portal.js") + "?v=6"), 1)
+                      % (rel(from_dir, "assets/js/portal.js") + "?v=8"), 1)
     write(path, ensure_favicon(ensure_ga(s), from_dir))
 
 def patch_legal(lang, page):
@@ -1363,7 +1363,7 @@ def patch_legal(lang, page):
     s = re.sub(r'(assets/js/portal\.js)(\?v=\d+)?"', r'\1?v=6"', s)
     if "portal.js" not in s:
         s = s.replace("</body>", '<script src="%s"></script>\n</body>'
-                      % (rel(from_dir, "assets/js/portal.js") + "?v=6"), 1)
+                      % (rel(from_dir, "assets/js/portal.js") + "?v=8"), 1)
     write(path, ensure_favicon(ensure_ga(s), from_dir))
 
 def article_head(lang, from_dir, equiv, title, desc, og_img, ld, og_type="website"):
@@ -1390,7 +1390,7 @@ def article_head(lang, from_dir, equiv, title, desc, og_img, ld, og_type="websit
 <meta name="twitter:image" content="{og_img}">
 {favicon_links(from_dir)}
 <script>(function(){{try{{if(localStorage.getItem('gpn-theme')==='light')document.documentElement.setAttribute('data-theme','light');}}catch(e){{}}}})();</script>
-<link rel="stylesheet" href="{rel(from_dir, 'assets/css/style.css')}?v=16">
+<link rel="stylesheet" href="{rel(from_dir, 'assets/css/style.css')}?v=17">
 <script type="application/ld+json">{ld}</script>
 <link rel="manifest" href="{rel(from_dir, 'manifest.json')}">
 <meta name="theme-color" content="#0b1026">
@@ -1594,7 +1594,25 @@ def build_sitemap():
     write("sitemap.xml", "\n".join(out) + "\n")
     return sum(len(e) for e, _ in groups)
 
+
+# --- counts single source of truth (owner 2026-12-13) -----------------------
+# EVERY total/category count on every page derives from GAMES below:
+# drawer, hero/discover buttons, All Games section+page, category chips and
+# headers, article CTA. Never hard-code a number; production patches that
+# edit pages textually must run tools/check_counts.py before publishing.
+TOTAL_GAMES = len(GAMES)
+CAT_COUNTS = {c: len([g for g in GAMES if g[2] and g[2][0] == c]) for c in CAT_ORDER}
+
+def validate_counts():
+    assert sum(CAT_COUNTS.values()) == TOTAL_GAMES, (CAT_COUNTS, TOTAL_GAMES)
+    slugs = [g[0] for g in GAMES]
+    assert len(set(slugs)) == len(slugs), "duplicate game slug in GAMES"
+    for g in GAMES:
+        assert g[2] and g[2][0] in CAT_COUNTS, g[0]
+    return TOTAL_GAMES
+
 def main():
+    validate_counts()
     for a in ARTICLES:
         validate_article_images(a)
     for lang in LANGS:

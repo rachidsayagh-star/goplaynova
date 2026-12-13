@@ -144,9 +144,12 @@
     currentHits = hits; activeIdx = hits.length ? 0 : -1;
     if (!results) return;
     results.innerHTML = hits.map(function (g, i) {
+      var gm2 = g.h.match(/games\/([a-z0-9-]+)\//);
       return '<a class="search-hit' + (i === activeIdx ? " active" : "") + '" role="option" href="' +
-        g.h + '"><img src="' + g.i + '" alt=""><b>' + g.t + "</b><span>" + g.c + "</span></a>";
+        g.h + '"><img src="' + g.i + '" alt=""><b>' + g.t + "</b><span>" + g.c + "</span>" +
+        (gm2 ? playsSpan(gm2[1]) : "") + "</a>";
     }).join("");
+    if (hits.length && typeof fillPlays === "function") fillPlays(results);
   }
   if (searchBtn) searchBtn.addEventListener("click", function () {
     setSearch(searchBar.hidden);
@@ -239,15 +242,54 @@
     try { return new Intl.NumberFormat(document.documentElement.lang).format(n); }
     catch (e) { return String(n); }
   }
+  /* The Worker caps /counts at 50 slugs per request (owner bug
+     2026-12-13: cards past the first 50 unique games showed no counter).
+     Always chunk at 40 and merge, so every card gets its real count. */
+  function fetchCounts(slugs) {
+    var chunks = [];
+    for (var i = 0; i < slugs.length; i += 40) chunks.push(slugs.slice(i, i + 40));
+    return Promise.all(chunks.map(function (c) {
+      return fetch(VIEWS_API + "/counts?slugs=" + encodeURIComponent(c.join(",")))
+        .then(function (r) { if (!r.ok) throw 0; return r.json(); });
+    })).then(function (maps) {
+      var merged = {};
+      maps.forEach(function (m) { for (var k in m) merged[k] = m[k]; });
+      return merged;
+    });
+  }
+  var playsLabels = { en: "plays", ar: "مرة لعب", fr: "parties",
+                      es: "partidas", pt: "jogadas" };
+  function playsSpan(slug) {
+    return '<span class="plays" data-plays="game-' + slug + '" hidden>' +
+      '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z" fill="currentColor"/></svg>' +
+      '<b class="plays-n"></b><span>' +
+      (playsLabels[document.documentElement.lang] || playsLabels.en) + "</span></span>";
+  }
+  function fillPlays(scope) {
+    var els = scope.querySelectorAll("[data-plays]");
+    var slugs = [];
+    Array.prototype.forEach.call(els, function (e) {
+      if (slugs.indexOf(e.dataset.plays) < 0) slugs.push(e.dataset.plays);
+    });
+    if (!slugs.length) return Promise.resolve({});
+    return fetchCounts(slugs).then(function (map) {
+      Array.prototype.forEach.call(els, function (e) {
+        var n = map[e.dataset.plays];
+        if (typeof n === "number") {
+          e.querySelector(".plays-n").textContent = fmtN(n);
+          e.hidden = false;
+        }
+      });
+      return map;
+    }).catch(function () { return {}; });
+  }
   var playEls = document.querySelectorAll("[data-plays]");
   if (playEls.length) {
     var pslugs = [];
     Array.prototype.forEach.call(playEls, function (e) {
       if (pslugs.indexOf(e.dataset.plays) < 0) pslugs.push(e.dataset.plays);
     });
-    fetch(VIEWS_API + "/counts?slugs=" + encodeURIComponent(pslugs.join(",")))
-      .then(function (r) { if (!r.ok) throw 0; return r.json(); })
-      .then(function (map) {
+    fetchCounts(pslugs).then(function (map) {
         Array.prototype.forEach.call(playEls, function (e) {
           var n = map[e.dataset.plays];
           if (typeof n === "number") {
@@ -273,7 +315,7 @@
               .forEach(function (pair) { track.appendChild(pair[0]); });
           }
         }
-      }).catch(function () {});
+    }).catch(function () {});
   }
   /* Count one play per session when a game page opens. */
   var gm = location.pathname.match(/\/games\/([a-z0-9-]+)\//);

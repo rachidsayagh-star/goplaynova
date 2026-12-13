@@ -58,7 +58,7 @@ button{font-family:inherit}
 .drawer-head-row{display:flex;align-items:center;justify-content:center;gap:10px;margin:20px 2px 8px}
 .drawer-head-row .orn{flex:1 1 18px;max-width:64px}
 .drawer-nav h4{margin:0;font-size:17.5px;font-weight:800;letter-spacing:.2px;color:var(--violet-soft);text-align:center;white-space:nowrap}
-.drawer-link{display:flex;align-items:center;justify-content:center;text-align:center;gap:11px;padding:9px 10px;border-radius:12px;color:var(--soft);text-decoration:none;font-weight:600;font-size:15px}
+.drawer-link{display:flex;align-items:center;justify-content:flex-start;text-align:start;gap:11px;padding:9px 10px;border-radius:12px;color:var(--soft);text-decoration:none;font-weight:600;font-size:15px}
 .drawer-link:hover{background:var(--panel);color:var(--text)}
 .drawer-link.active{background:var(--panel);color:var(--cyan-soft)}
 .drawer-link .count{margin-inline-start:0;color:var(--muted);font-size:13px;font-weight:700;background:var(--panel);border:1px solid var(--line);border-radius:999px;padding:1px 9px}
