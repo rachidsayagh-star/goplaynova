@@ -2345,6 +2345,26 @@
      "Colmeia do Dia"
     ]
    }
+  },
+  "mahjong-sum-garden": {
+   "desc": {
+    "es": "Empareja fichas de mahjong cuyos números sumen el objetivo en 180 niveles, 6 jardines floridos, diario y zen.",
+    "pt": "Combine peças de mahjong cujos números somem o alvo em 180 níveis, 6 jardins floridos, diário e zen."
+   },
+   "tags": {
+    "es": [
+     "Mahjong Suma",
+     "Emparejar Fichas",
+     "180 Niveles",
+     "Jardín Diario"
+    ],
+    "pt": [
+     "Mahjong Soma",
+     "Combinar Peças",
+     "180 Níveis",
+     "Jardim Diário"
+    ]
+   }
   }
  },
  "lang_names": {
