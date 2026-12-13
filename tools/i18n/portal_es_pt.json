@@ -2245,6 +2245,26 @@
      "Estratégia IA"
     ]
    }
+  },
+  "mahjong-rings-lantern-orbit": {
+   "desc": {
+    "es": "Gira anillos brillantes para alinear fichas de mahjong iguales: 180 niveles, 6 mundos de faroles.",
+    "pt": "Gire anéis brilhantes para alinhar peças de mahjong iguais — 180 níveis, 6 mundos de lanternas."
+   },
+   "tags": {
+    "es": [
+     "Mahjong Rings",
+     "Órbita Faroles",
+     "180 Niveles",
+     "Fichas Iguales"
+    ],
+    "pt": [
+     "Mahjong Rings",
+     "Órbita Lanternas",
+     "180 Níveis",
+     "Peças Iguais"
+    ]
+   }
   }
  },
  "lang_names": {

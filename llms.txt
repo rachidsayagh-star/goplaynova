@@ -1,6 +1,6 @@
 # GoPlayNova
 
-> GoPlayNova (https://goplaynova.com/) is a free online games portal with 108 games. All games play instantly in the browser on phone, tablet and desktop — no downloads, no sign-up, no login. The site is published in five languages: English (default), Arabic, French, Spanish and Portuguese.
+> GoPlayNova (https://goplaynova.com/) is a free online games portal with 109 games. All games play instantly in the browser on phone, tablet and desktop — no downloads, no sign-up, no login. The site is published in five languages: English (default), Arabic, French, Spanish and Portuguese.
 
 ## Languages
 
@@ -25,6 +25,8 @@
 - Word: https://goplaynova.com/categories/word/
 
 ## Popular games
+
+- Mahjong Rings: Lantern Orbit (mahjong ring puzzle, 180 levels): https://goplaynova.com/games/mahjong-rings-lantern-orbit/
 
 - Mancala Royal: Seed Stones (mancala vs AI, 180 levels): https://goplaynova.com/games/mancala-royal-seed-stones/
 
