@@ -15,7 +15,852 @@
 # Body blocks: ("h2", text) / ("p", text). Inline internal links:
 #   {game:<slug>|<label>}  {cat:<slug>|<label>}  {articles|<label>}
 # Arabic copy is Fusha (owner order). No invented statistics or fake news.
-ARTICLES = [{'slug': 'mobile-games-november-2026-6-billion-roblox-free-fire', 'date': '2026-12-12', 'hero': 'mobile-games-november-2026-player-sofa.webp', 'inline': 'mobile-games-november-2026-charts-illustration.webp', 'hero_kind': 'real', 'inline_kind': 'generated', 'inline_alt': {'en': 'Illustration of a smartphone surrounded by puzzle pieces, gems, coins and a rising mobile games revenue chart', 'ar': 'رسم توضيحي لهاتف ذكي تحيط به قطع ألغاز وجواهر وعملات ورسم بياني صاعد لإيرادات ألعاب الهاتف', 'fr': "Illustration d'un smartphone entouré de pièces de puzzle, de gemmes, de pièces d'or et d'un graphique de revenus de jeux mobiles en hausse", 'es': 'Ilustración de un teléfono inteligente rodeado de piezas de rompecabezas, gemas, monedas y un gráfico creciente de ingresos de juegos móviles', 'pt': 'Ilustração de um smartphone rodeado por peças de quebra-cabeça, gemas, moedas e um gráfico crescente de receitas de jogos mobile'}, 'related': ['block-nova', 'fruit-sort', 'jewel-quest', 'snake-arena'], 'i18n': {'en': {'title': 'Mobile Games in November 2026: $6 Billion Spent, 3.47 Billion Downloads, Roblox and Free Fire on Top', 'excerpt': "Sensor Tower's November 2026 rankings show players spent $6.0 billion on mobile games and downloaded 3.47 billion titles in a single month. Roblox led revenue, Free Fire led downloads, and a simple block puzzle took second place — here is what it all means for free online games.", 'seo_title': 'Top Mobile Games November 2026: $6 Billion, Roblox, Free Fire, Block Blast | Free Online Games', 'seo_desc': 'Sensor Tower: mobile games earned $6.0 billion with 3.47 billion downloads in November 2026. Roblox topped revenue, Free Fire downloads, Block Blast puzzle No. 2. Full rankings plus free online games to play now, no download.', 'body': [('p', "If you play free online games, trending Android games or browser games on your phone, November 2026 just gave us the clearest snapshot yet of where gaming really happens. According to Sensor Tower's App Performance Insights, published on 2 December 2026, players around the world spent $6.0 billion on mobile games across the App Store and Google Play in November alone, and downloaded an astonishing 3.47 billion games in the same month. Those are estimates, and third-party Android stores are excluded, but the message is unmistakable: the phone in your pocket is now the biggest games machine on the planet, and free-to-play titles you can start in seconds — the same spirit as the {cat:puzzle|free puzzle games} and arcade hits on GoPlayNova — are driving the whole industry."), ('h2', 'Roblox leads revenue, puzzle games chase close behind'), ('p', "Roblox retained its position as the world's highest-grossing mobile game in November, powered by a constant stream of new experiences inside its platform, from anime-inspired football matches to a cooperative survival horror game reaching its 1.0 release, plus a Thanksgiving community building event. Behind it, Gossip Harbor climbed to No. 2 thanks to a rolling calendar of limited-time events, including early holiday festivities and a Christmas-themed card collection. MONOPOLY GO! took third place by borrowing famous entertainment franchises for treasure hunts and cooperative challenges, while Royal Match and Honor of Kings completed the top five. Notice the pattern: three of the five biggest earners are built on simple, instantly understandable gameplay — matching, merging and board-game loops — wrapped in seasonal events that give players a reason to return every day."), ('p', 'The geography of spending is just as revealing. The United States accounted for 28.8% of global mobile game revenue in November, followed by China on iOS only at 14.3% and Japan at 12.6%. Total spending dipped 3.8% compared with October, a reminder that even a $6 billion month has its quieter moments before the year-end holiday rush. For players, the takeaway is friendly: the biggest games in the world are free to start, and the same match-3 and sorting mechanics that top the revenue charts are available instantly, with no installation, in {game:jewel-quest|Jewel Quest} and {game:fruit-sort|Fruit Sort}.'), ('h2', 'Free Fire tops downloads — and a block puzzle is No. 2'), ('p', 'Downloads tell an even more interesting story. Free Fire remained the most downloaded mobile game in the world in November, helped by a Storm Arena campaign tied to the Free Fire World Series Global Finals 2026 in Bangkok and a late-month collaboration with the Ben 10 franchise. But the real surprise sits at No. 2: Block Blast!, a calm block-placement puzzle, climbed one position to become the second most downloaded game on Earth, ahead of Roblox in third, PUBG MOBILE in fourth and the sorting puzzle Bus Fever Party! in fifth. Two of the five most downloaded games of the month are gentle puzzles you can learn in ten seconds — proof that simple, satisfying, free puzzle games are not a niche but the mainstream.'), ('p', 'Global downloads reached 3.47 billion in November, down 4.5% month over month, with India leading at 600 million downloads, or 17.3% of the world total, followed by the United States at 7.9% and Brazil at 6.3%. Sensor Tower also notes strong growth for regionally focused, culturally familiar games across South and Southeast Asia. The lesson for anyone who loves free online games is clear: low barriers to entry win. A game that loads instantly, runs on a modest phone and explains itself in one glance can reach hundreds of millions of players — exactly why browser games and HTML5 titles keep growing alongside the app stores.'), ('h2', 'Events, anniversaries and collaborations move the charts'), ('p', "November's fastest revenue growth came from Pokémon GO, whose annual Wild Area celebration mixed in-person events in Sendai, Japan, and Mexico City with a two-day global event on 14–15 November, followed by more collection events and even a collaboration with the language app Duolingo. Honkai: Star Rail was second in revenue growth after a major version update with a new limited character, while Monster Hunter Outlanders ranked third in its first full month after launching on 28 October. On the download-growth side, PUBG MOBILE led the way with a Norse-mythology winter update and collaborations with Bentley and Godzilla, and Fortnite placed fifth in download growth with a new season, a One Piece collaboration and a music mini-pass."), ('p', 'In other words, modern mobile games are live services: anniversaries, seasonal passes, crossovers and limited-time events are the engine that keeps even decade-old franchises at the top. The good news for browser players is that the same ideas — daily challenges, streak rewards, seasonal themes and unlockable cosmetics — now live in free online games too, without a multi-gigabyte download or an account. You can feel that design in {game:block-nova|Block Nova}, our block puzzle answer to the Block Blast! phenomenon, or chase leaderboard glory in {game:snake-arena|Snake Arena}.'), ('h2', 'What November 2026 means for free online games'), ('p', 'Three trends stand out. First, free-to-play is simply how the world plays: $6.0 billion of spending flowed into games that cost nothing to download. Second, puzzles are powerhouses — Royal Match in the revenue top five, Block Blast! and Bus Fever Party! in the download top five — because they fit every age, language and spare minute. Third, discovery is global and instant: India, Brazil and Southeast Asia drive download growth, and players everywhere increasingly expect to tap and play rather than install and wait. That is precisely the promise of HTML5 browser gaming, and why portals of free online games keep attracting players who want the fun without the friction.'), ('p', 'So whether you are chasing a high score in a block puzzle, sorting fruit against the clock, matching jewels through temple levels or outsmarting rival snakes in the arena, you are part of the same wave that produced 3.47 billion downloads in a single month. Keep exploring our {articles|daily gaming articles} for the next trend, and remember: the best free online games of 2026 need no download, no account and no waiting — just tap and play.'), ('h2', 'Frequently asked questions'), ('p', 'How much did players spend on mobile games in November 2026? Sensor Tower estimates global consumer spending on mobile games across the App Store and Google Play reached $6.0 billion in November 2026, down 3.8% from October, with the United States contributing 28.8% of the total.'), ('p', "What was the most downloaded mobile game in November 2026? Free Fire was the world's most downloaded mobile game, followed by the block puzzle Block Blast! at No. 2, then Roblox, PUBG MOBILE and Bus Fever Party!. Total downloads reached 3.47 billion, led by India with 600 million."), ('p', 'Can I play similar puzzle games for free without downloading? Yes. Block puzzles, match-3 games and sorting games like the chart-toppers are available as free online games on GoPlayNova — Block Nova, Jewel Quest and Fruit Sort run instantly in your browser on phone, tablet or computer, with no installation and no account.')]}, 'ar': {'title': 'ألعاب الهاتف في نوفمبر 2026: 6 مليارات دولار إنفاقاً و3.47 مليار تنزيل وRoblox وFree Fire في الصدارة', 'excerpt': 'تُظهر تصنيفات Sensor Tower لشهر نوفمبر 2026 أن اللاعبين أنفقوا 6.0 مليارات دولار على ألعاب الهاتف ونزّلوا 3.47 مليار لعبة في شهر واحد. تصدّرت Roblox الإيرادات وFree Fire التنزيلات، وجاءت لعبة ألغاز مكعبات بسيطة في المركز الثاني — إليك ما يعنيه ذلك لمحبي ألعاب أونلاين مجانية.', 'seo_title': 'أفضل ألعاب الهاتف نوفمبر 2026: 6 مليارات دولار وRoblox وFree Fire | ألعاب أونلاين مجانية', 'seo_desc': 'وفق Sensor Tower: حققت ألعاب الهاتف 6.0 مليارات دولار و3.47 مليار تنزيل في نوفمبر 2026. Roblox تتصدر الإيرادات وFree Fire التنزيلات ولعبة المكعبات Block Blast في المركز الثاني. التصنيفات الكاملة وألعاب مجانية أونلاين بلا تنزيل.', 'body': [('p', 'إذا كنت تلعب ألعاب أونلاين مجانية أو ألعاب أندرويد رائجة أو ألعاب متصفح على هاتفك، فقد قدّم شهر نوفمبر 2026 أوضح صورة حتى الآن عن مكان اللعب الحقيقي في العالم. فوفق بيانات Sensor Tower المنشورة في 2 ديسمبر 2026، أنفق اللاعبون حول العالم 6.0 مليارات دولار على ألعاب الهاتف عبر متجري App Store وGoogle Play في نوفمبر وحده، ونزّلوا 3.47 مليار لعبة في الشهر نفسه. هذه تقديرات تستثني متاجر أندرويد الخارجية، لكن الرسالة واضحة: الهاتف في جيبك أصبح أكبر منصة ألعاب على الكوكب، والألعاب المجانية التي تبدأ في ثوانٍ — بالروح نفسها التي تجدها في {cat:puzzle|ألعاب الألغاز المجانية} وألعاب الأركيد على GoPlayNova — تقود الصناعة بأكملها.'), ('h2', 'Roblox تتصدر الإيرادات وألعاب الألغاز تلاحقها'), ('p', 'احتفظت Roblox بموقعها كأعلى ألعاب الهاتف إيراداً في العالم خلال نوفمبر، مدعومة بتدفق مستمر من التجارب الجديدة داخل منصتها، من مباريات كرة قدم مستوحاة من الأنمي إلى لعبة رعب تعاونية وصلت إلى إصدارها الكامل، إضافة إلى حدث بناء مجتمعي بمناسبة عيد الشكر. وخلفها صعدت Gossip Harbor إلى المركز الثاني بفضل سلسلة فعاليات محدودة الوقت شملت أجواء احتفالية مبكرة ومجموعة بطاقات بطابع عيد الميلاد. وحلّت MONOPOLY GO! ثالثة بالاعتماد على علامات ترفيهية شهيرة في صيد الكنوز والتحديات التعاونية، بينما أكملت Royal Match وHonor of Kings المراكز الخمسة الأولى. لاحظ النمط: ثلاث من أكبر خمس ألعاب إيراداً تقوم على أسلوب لعب بسيط يُفهم فوراً — المطابقة والدمج وألعاب اللوح — مغلفاً بفعاليات موسمية تمنح اللاعبين سبباً للعودة كل يوم.'), ('p', 'وجغرافيا الإنفاق لا تقل دلالة: استحوذت الولايات المتحدة على 28.8% من إيرادات ألعاب الهاتف عالمياً في نوفمبر، تلتها الصين على نظام iOS فقط بنسبة 14.3% ثم اليابان بنسبة 12.6%. وتراجع إجمالي الإنفاق بنسبة 3.8% مقارنة بأكتوبر، تذكيراً بأن حتى شهر الستة مليارات يعرف لحظات أهدأ قبل موسم عطلات نهاية العام. والخلاصة الودودة للاعبين أن أكبر ألعاب العالم مجانية البداية، وأن ميكانيكيات المطابقة الثلاثية والفرز نفسها التي تتصدر قوائم الإيرادات متاحة فوراً بلا تثبيت في {game:jewel-quest|Jewel Quest} و{game:fruit-sort|Fruit Sort}.'), ('h2', 'Free Fire تتصدر التنزيلات — ولعبة مكعبات في المركز الثاني'), ('p', 'أما التنزيلات فتحكي قصة أكثر إثارة. فقد بقيت Free Fire اللعبة الأكثر تنزيلاً في العالم خلال نوفمبر، مدعومة بحملة مرتبطة بنهائيات بطولة العالم للعبة في بانكوك وتعاون في نهاية الشهر مع علامة Ben 10. لكن المفاجأة الحقيقية في المركز الثاني: Block Blast!، لعبة ألغاز هادئة لوضع المكعبات، صعدت مركزاً لتصبح ثاني أكثر لعبة تنزيلاً على وجه الأرض، متقدمة على Roblox الثالثة وPUBG MOBILE الرابعة ولعبة فرز الحافلات Bus Fever Party! الخامسة. لعبتان من أكثر خمس ألعاب تنزيلاً في الشهر هما ألغاز لطيفة تتعلمها في عشر ثوانٍ — دليل على أن ألعاب الألغاز المجانية البسيطة والمُرضية ليست فئة صغيرة بل هي التيار الرئيسي.'), ('p', 'بلغ إجمالي التنزيلات عالمياً 3.47 مليار في نوفمبر، بانخفاض 4.5% عن الشهر السابق، وتصدّرت الهند بـ600 مليون تنزيل أي 17.3% من الإجمالي العالمي، تلتها الولايات المتحدة بنسبة 7.9% والبرازيل بنسبة 6.3%. وتشير Sensor Tower أيضاً إلى نمو قوي للألعاب ذات الطابع المحلي المألوف ثقافياً في جنوب آسيا وجنوب شرقها. والدرس لكل محبي الألعاب المجانية على الإنترنت واضح: انخفاض حواجز الدخول ينتصر. فاللعبة التي تُحمَّل فوراً وتعمل على هاتف متواضع وتشرح نفسها بنظرة واحدة تستطيع الوصول إلى مئات الملايين — ولهذا بالضبط تواصل ألعاب المتصفح وألعاب HTML5 النمو جنباً إلى جنب مع متاجر التطبيقات.'), ('h2', 'الفعاليات والذكرى السنوية والتعاونات تحرّك القوائم'), ('p', 'جاء أسرع نمو في الإيرادات من Pokémon GO، التي مزج احتفالها السنوي بين فعاليات حضورية في سنداي باليابان ومكسيكو سيتي وحدث عالمي ليومين في 14 و15 نوفمبر، تلته فعاليات جمع أخرى وحتى تعاون مع تطبيق تعليم اللغات Duolingo. وحلّت Honkai: Star Rail ثانية في نمو الإيرادات بعد تحديث كبير بشخصية محدودة جديدة، بينما جاءت Monster Hunter Outlanders ثالثة في أول شهر كامل لها بعد إطلاقها في 28 أكتوبر. وفي نمو التنزيلات تصدّرت PUBG MOBILE بتحديث شتوي مستوحى من الأساطير النوردية وتعاونين مع Bentley وGodzilla، وحلّت Fortnite خامسة بموسم جديد وتعاون مع One Piece وبطاقة موسيقية مصغرة.'), ('p', 'بعبارة أخرى، ألعاب الهاتف الحديثة خدمات حية: الذكرى السنوية والبطاقات الموسمية والتعاونات والفعاليات محدودة الوقت هي المحرك الذي يُبقي حتى العلامات العريقة في القمة. والخبر السار للاعبي المتصفح أن الأفكار نفسها — التحديات اليومية ومكافآت الاستمرارية والمواسم والزخارف القابلة للفتح — تعيش اليوم في الألعاب المجانية على الإنترنت أيضاً، بلا تنزيلات ضخمة ولا حسابات. يمكنك تلمّس هذا التصميم في {game:block-nova|Block Nova}، ردّنا على ظاهرة ألعاب المكعبات، أو مطاردة المجد في {game:snake-arena|Snake Arena}.'), ('h2', 'ماذا يعني نوفمبر 2026 للألعاب المجانية على الإنترنت؟'), ('p', 'تبرز ثلاثة اتجاهات. أولاً، اللعب المجاني هو ببساطة طريقة العالم في اللعب: 6.0 مليارات دولار تدفقت إلى ألعاب لا يكلّف تنزيلها شيئاً. ثانياً، الألغاز قوة عظمى — Royal Match بين الخمسة الأوائل إيراداً وBlock Blast! وBus Fever Party! بين الخمسة الأوائل تنزيلاً — لأنها تناسب كل عمر ولغة ودقيقة فراغ. ثالثاً، الاكتشاف عالمي وفوري: الهند والبرازيل وجنوب شرق آسيا تقود نمو التنزيلات، واللاعبون في كل مكان يتوقعون أكثر فأكثر أن ينقروا ويلعبوا بدل التثبيت والانتظار. وهذا بالضبط وعد ألعاب المتصفح بتقنية HTML5، وسبب استمرار بوابات الألعاب المجانية في جذب من يريد المتعة بلا احتكاك.'), ('p', 'سواء كنت تطارد رقماً قياسياً في لعبة مكعبات، أو تفرز الفاكهة ضد الساعة، أو تطابق الجواهر عبر مستويات المعبد، أو تتفوق على ثعابين منافسة في الساحة، فأنت جزء من الموجة نفسها التي أنتجت 3.47 مليار تنزيل في شهر واحد. تابع {articles|مقالاتنا اليومية عن الألعاب} لاكتشاف الترند المقبل، وتذكّر: أفضل الألعاب المجانية على الإنترنت في 2026 لا تحتاج تنزيلاً ولا حساباً ولا انتظاراً — فقط انقر والعب.'), ('h2', 'أسئلة شائعة'), ('p', 'كم أنفق اللاعبون على ألعاب الهاتف في نوفمبر 2026؟ تقدّر Sensor Tower أن إنفاق المستهلكين عالمياً على ألعاب الهاتف عبر App Store وGoogle Play بلغ 6.0 مليارات دولار في نوفمبر 2026، بانخفاض 3.8% عن أكتوبر، وساهمت الولايات المتحدة بنسبة 28.8% من الإجمالي.'), ('p', 'ما اللعبة الأكثر تنزيلاً في نوفمبر 2026؟ كانت Free Fire الأكثر تنزيلاً في العالم، تلتها لعبة المكعبات Block Blast! في المركز الثاني، ثم Roblox وPUBG MOBILE وBus Fever Party!. وبلغ إجمالي التنزيلات 3.47 مليار تصدّرتها الهند بـ600 مليون.'), ('p', 'هل يمكنني لعب ألعاب ألغاز مشابهة مجاناً دون تنزيل؟ نعم. ألعاب المكعبات والمطابقة الثلاثية والفرز الشبيهة بمتصدرات القوائم متاحة كألعاب مجانية على الإنترنت في GoPlayNova — تعمل Block Nova وJewel Quest وFruit Sort فوراً في متصفحك على الهاتف أو اللوحي أو الحاسوب، بلا تثبيت وبلا حساب.')]}, 'fr': {'title': 'Jeux mobiles en novembre 2026 : 6 milliards de dollars dépensés, 3,47 milliards de téléchargements, Roblox et Free Fire au sommet', 'excerpt': 'Le classement Sensor Tower de novembre 2026 révèle 6,0 milliards de dollars dépensés en jeux mobiles et 3,47 milliards de téléchargements en un seul mois. Roblox domine les revenus, Free Fire les téléchargements, et un simple puzzle de blocs prend la deuxième place — voici ce que cela signifie pour les jeux gratuits en ligne.', 'seo_title': 'Top jeux mobiles novembre 2026 : 6 milliards $, Roblox, Free Fire, Block Blast | Jeux gratuits en ligne', 'seo_desc': 'Sensor Tower : les jeux mobiles ont généré 6,0 milliards de dollars et 3,47 milliards de téléchargements en novembre 2026. Roblox premier en revenus, Free Fire en téléchargements, Block Blast n°2. Classements complets et jeux gratuits en ligne sans téléchargement.', 'body': [('p', "Si vous jouez à des jeux gratuits en ligne, à des jeux Android tendance ou à des jeux navigateur sur votre téléphone, novembre 2026 vient de livrer l'image la plus claire de l'endroit où le jeu vidéo vit vraiment. Selon les données App Performance Insights de Sensor Tower, publiées le 2 décembre 2026, les joueurs du monde entier ont dépensé 6,0 milliards de dollars en jeux mobiles sur l'App Store et Google Play rien qu'en novembre, et téléchargé pas moins de 3,47 milliards de jeux le même mois. Ce sont des estimations, hors boutiques Android tierces, mais le message est sans appel : le téléphone dans votre poche est devenu la plus grande machine de jeu de la planète, et les titres free-to-play que l'on lance en quelques secondes — le même esprit que les {cat:puzzle|jeux de puzzle gratuits} et les hits d'arcade de GoPlayNova — tirent toute l'industrie."), ('h2', 'Roblox domine les revenus, les puzzles suivent de près'), ('p', "Roblox a conservé sa place de jeu mobile le plus rentable au monde en novembre, porté par un flot constant de nouvelles expériences sur sa plateforme, des matchs de football inspirés des anime à un jeu d'horreur coopératif arrivé en version 1.0, sans oublier un événement de construction communautaire pour Thanksgiving. Derrière, Gossip Harbor est monté à la 2e place grâce à un calendrier d'événements limités, dont des festivités de fin d'année précoces et une collection de cartes de Noël. MONOPOLY GO! prend la troisième place en empruntant de célèbres franchises de divertissement pour des chasses au trésor et des défis coopératifs, tandis que Royal Match et Honor of Kings complètent le top cinq. Remarquez le schéma : trois des cinq plus gros revenus reposent sur un gameplay simple et immédiatement compréhensible — associer, fusionner, avancer sur un plateau — enveloppé d'événements saisonniers qui donnent envie de revenir chaque jour."), ('p', 'La géographie des dépenses est tout aussi parlante : les États-Unis représentent 28,8 % des revenus mondiaux des jeux mobiles en novembre, suivis par la Chine sur iOS uniquement avec 14,3 % et le Japon avec 12,6 %. Les dépenses totales ont reculé de 3,8 % par rapport à octobre, rappel que même un mois à 6 milliards connaît des moments plus calmes avant la ruée des fêtes. Pour les joueurs, la conclusion est réjouissante : les plus grands jeux du monde sont gratuits au départ, et les mêmes mécaniques de match-3 et de tri qui dominent les classements sont disponibles instantanément, sans installation, dans {game:jewel-quest|Jewel Quest} et {game:fruit-sort|Fruit Sort}.'), ('h2', 'Free Fire domine les téléchargements — et un puzzle de blocs est n°2'), ('p', "Les téléchargements racontent une histoire encore plus intéressante. Free Fire est resté le jeu mobile le plus téléchargé au monde en novembre, aidé par une campagne liée aux finales mondiales de la Free Fire World Series 2026 à Bangkok et une collaboration fin novembre avec la franchise Ben 10. Mais la vraie surprise est à la 2e place : Block Blast!, un paisible puzzle de placement de blocs, a gagné un rang pour devenir le deuxième jeu le plus téléchargé de la planète, devant Roblox troisième, PUBG MOBILE quatrième et le puzzle de tri Bus Fever Party! cinquième. Deux des cinq jeux les plus téléchargés du mois sont des puzzles doux qui s'apprennent en dix secondes — la preuve que les jeux de puzzle gratuits, simples et satisfaisants, ne sont pas une niche mais le courant dominant."), ('p', "Les téléchargements mondiaux ont atteint 3,47 milliards en novembre, en baisse de 4,5 % sur un mois, avec l'Inde en tête à 600 millions de téléchargements, soit 17,3 % du total mondial, suivie des États-Unis à 7,9 % et du Brésil à 6,3 %. Sensor Tower note aussi une forte croissance des jeux ancrés dans les cultures locales en Asie du Sud et du Sud-Est. La leçon pour tous les amateurs de jeux gratuits en ligne est claire : les barrières d'entrée basses gagnent. Un jeu qui se charge instantanément, tourne sur un téléphone modeste et s'explique d'un coup d'œil peut toucher des centaines de millions de joueurs — exactement pourquoi les jeux navigateur et HTML5 continuent de croître aux côtés des boutiques d'applications."), ('h2', 'Événements, anniversaires et collaborations font bouger les classements'), ('p', "La plus forte croissance de revenus de novembre revient à Pokémon GO, dont la célébration annuelle Wild Area a mêlé des événements en présentiel à Sendai, au Japon, et à Mexico, à un événement mondial de deux jours les 14 et 15 novembre, suivis d'autres événements de collection et même d'une collaboration avec l'application de langues Duolingo. Honkai: Star Rail est deuxième en croissance de revenus après une grande mise à jour avec un nouveau personnage limité, tandis que Monster Hunter Outlanders se classe troisième pour son premier mois complet après son lancement le 28 octobre. Côté croissance des téléchargements, PUBG MOBILE mène la danse avec une mise à jour hivernale inspirée de la mythologie nordique et des collaborations avec Bentley et Godzilla, et Fortnite se classe cinquième avec une nouvelle saison, une collaboration One Piece et un mini-pass musical."), ('p', "Autrement dit, les jeux mobiles modernes sont des services en direct : anniversaires, passes saisonniers, crossovers et événements limités sont le moteur qui maintient même les franchises vieilles de dix ans au sommet. La bonne nouvelle pour les joueurs sur navigateur, c'est que les mêmes idées — défis quotidiens, récompenses de fidélité, thèmes saisonniers et cosmétiques à débloquer — vivent désormais aussi dans les jeux gratuits en ligne, sans téléchargement de plusieurs gigaoctets ni compte. Vous sentirez ce design dans {game:block-nova|Block Nova}, notre réponse puzzle au phénomène Block Blast!, ou en chassant la gloire du classement dans {game:snake-arena|Snake Arena}."), ('h2', 'Ce que novembre 2026 signifie pour les jeux gratuits en ligne'), ('p', "Trois tendances ressortent. D'abord, le free-to-play est tout simplement la façon dont le monde joue : 6,0 milliards de dollars ont afflué vers des jeux gratuits à télécharger. Ensuite, les puzzles sont des puissances — Royal Match dans le top cinq des revenus, Block Blast! et Bus Fever Party! dans celui des téléchargements — car ils conviennent à tout âge, toute langue et toute minute libre. Enfin, la découverte est mondiale et instantanée : l'Inde, le Brésil et l'Asie du Sud-Est tirent la croissance des téléchargements, et les joueurs attendent de plus en plus de toucher et jouer plutôt qu'installer et attendre. C'est précisément la promesse du jeu navigateur HTML5, et la raison pour laquelle les portails de jeux gratuits en ligne continuent d'attirer ceux qui veulent le plaisir sans la friction."), ('p', "Alors, que vous chassiez un record dans un puzzle de blocs, triiez des fruits contre la montre, assortissiez des joyaux dans des niveaux de temple ou déjouiez des serpents rivaux dans l'arène, vous faites partie de la même vague qui a produit 3,47 milliards de téléchargements en un seul mois. Continuez à explorer nos {articles|articles quotidiens sur les jeux} pour la prochaine tendance, et souvenez-vous : les meilleurs jeux gratuits en ligne de 2026 ne demandent ni téléchargement, ni compte, ni attente — juste un toucher, et à vous de jouer."), ('h2', 'Questions fréquentes'), ('p', "Combien les joueurs ont-ils dépensé en jeux mobiles en novembre 2026 ? Sensor Tower estime que les dépenses mondiales des consommateurs en jeux mobiles sur l'App Store et Google Play ont atteint 6,0 milliards de dollars en novembre 2026, en baisse de 3,8 % par rapport à octobre, les États-Unis contribuant à hauteur de 28,8 % du total."), ('p', "Quel a été le jeu mobile le plus téléchargé en novembre 2026 ? Free Fire a été le jeu mobile le plus téléchargé au monde, suivi du puzzle de blocs Block Blast! à la 2e place, puis Roblox, PUBG MOBILE et Bus Fever Party!. Les téléchargements totaux ont atteint 3,47 milliards, menés par l'Inde avec 600 millions."), ('p', 'Puis-je jouer gratuitement à des puzzles similaires sans télécharger ? Oui. Les puzzles de blocs, les jeux match-3 et les jeux de tri comme ceux des classements sont disponibles en jeux gratuits en ligne sur GoPlayNova — Block Nova, Jewel Quest et Fruit Sort fonctionnent instantanément dans votre navigateur sur téléphone, tablette ou ordinateur, sans installation ni compte.')]}, 'es': {'title': 'Juegos móviles en noviembre de 2026: 6.000 millones de dólares gastados, 3.470 millones de descargas, Roblox y Free Fire en lo más alto', 'excerpt': 'Las clasificaciones de Sensor Tower de noviembre de 2026 muestran que los jugadores gastaron 6.000 millones de dólares en juegos móviles y descargaron 3.470 millones de títulos en un solo mes. Roblox lideró los ingresos, Free Fire las descargas, y un sencillo puzle de bloques quedó segundo: esto es lo que significa para los juegos gratis online.', 'seo_title': 'Top juegos móviles noviembre 2026: 6.000 M$, Roblox, Free Fire, Block Blast | Juegos gratis online', 'seo_desc': 'Sensor Tower: los juegos móviles generaron 6.000 millones de dólares y 3.470 millones de descargas en noviembre de 2026. Roblox primero en ingresos, Free Fire en descargas y Block Blast n.º 2. Clasificaciones completas y juegos gratis online sin descargar.', 'body': [('p', 'Si juegas a juegos gratis online, a juegos de Android de moda o a juegos de navegador en tu teléfono, noviembre de 2026 acaba de ofrecernos la imagen más clara de dónde vive realmente el videojuego. Según los datos de App Performance Insights de Sensor Tower, publicados el 2 de diciembre de 2026, los jugadores de todo el mundo gastaron 6.000 millones de dólares en juegos móviles en la App Store y Google Play solo en noviembre, y descargaron la asombrosa cifra de 3.470 millones de juegos en el mismo mes. Son estimaciones que excluyen tiendas Android de terceros, pero el mensaje es inconfundible: el teléfono de tu bolsillo es ya la mayor máquina de juegos del planeta, y los títulos free-to-play que se inician en segundos — el mismo espíritu que los {cat:puzzle|juegos de puzles gratis} y los éxitos arcade de GoPlayNova — impulsan toda la industria.'), ('h2', 'Roblox lidera los ingresos y los puzles le siguen de cerca'), ('p', 'Roblox conservó su posición como el juego móvil con mayores ingresos del mundo en noviembre, impulsado por un flujo constante de nuevas experiencias en su plataforma, desde partidos de fútbol inspirados en el anime hasta un juego de terror cooperativo que alcanzó su versión 1.0, además de un evento comunitario de construcción por Acción de Gracias. Detrás, Gossip Harbor subió al n.º 2 gracias a un calendario de eventos por tiempo limitado, con festividades navideñas anticipadas y una colección de cartas temática. MONOPOLY GO! fue tercero apoyándose en franquicias de entretenimiento famosas para búsquedas del tesoro y desafíos cooperativos, mientras que Royal Match y Honor of Kings completaron los cinco primeros. Fíjate en el patrón: tres de los cinco mayores ingresos se basan en una jugabilidad simple y comprensible al instante — combinar, fusionar, avanzar en un tablero — envuelta en eventos de temporada que dan motivos para volver cada día.'), ('p', 'La geografía del gasto es igual de reveladora: Estados Unidos representó el 28,8 % de los ingresos mundiales de juegos móviles en noviembre, seguido de China solo en iOS con un 14,3 % y Japón con un 12,6 %. El gasto total bajó un 3,8 % respecto a octubre, un recordatorio de que incluso un mes de 6.000 millones tiene momentos más tranquilos antes de la campaña de fin de año. Para los jugadores, la conclusión es amable: los juegos más grandes del mundo son gratis para empezar, y las mismas mecánicas de match-3 y clasificación que encabezan las listas de ingresos están disponibles al instante, sin instalación, en {game:jewel-quest|Jewel Quest} y {game:fruit-sort|Fruit Sort}.'), ('h2', 'Free Fire lidera las descargas — y un puzle de bloques es el n.º 2'), ('p', 'Las descargas cuentan una historia aún más interesante. Free Fire siguió siendo el juego móvil más descargado del mundo en noviembre, ayudado por una campaña vinculada a las finales mundiales de la Free Fire World Series 2026 en Bangkok y una colaboración a fin de mes con la franquicia Ben 10. Pero la verdadera sorpresa está en el n.º 2: Block Blast!, un tranquilo puzle de colocación de bloques, subió un puesto hasta convertirse en el segundo juego más descargado del planeta, por delante de Roblox tercero, PUBG MOBILE cuarto y el puzle de clasificación Bus Fever Party! quinto. Dos de los cinco juegos más descargados del mes son puzles suaves que se aprenden en diez segundos: la prueba de que los juegos de puzles gratis, simples y satisfactorios, no son un nicho sino la corriente principal.'), ('p', 'Las descargas mundiales alcanzaron 3.470 millones en noviembre, un 4,5 % menos que el mes anterior, con la India a la cabeza con 600 millones de descargas, el 17,3 % del total mundial, seguida de Estados Unidos con un 7,9 % y Brasil con un 6,3 %. Sensor Tower también destaca el fuerte crecimiento de juegos con raíces culturales locales en el sur y sureste de Asia. La lección para quienes aman los juegos gratis online es clara: ganan las barreras de entrada bajas. Un juego que carga al instante, funciona en un teléfono modesto y se explica de un vistazo puede llegar a cientos de millones de jugadores, exactamente la razón por la que los juegos de navegador y HTML5 siguen creciendo junto a las tiendas de aplicaciones.'), ('h2', 'Eventos, aniversarios y colaboraciones mueven las clasificaciones'), ('p', 'El mayor crecimiento de ingresos de noviembre fue para Pokémon GO, cuya celebración anual Wild Area combinó eventos presenciales en Sendai, Japón, y Ciudad de México con un evento global de dos días el 14 y 15 de noviembre, seguidos de más eventos de colección e incluso una colaboración con la aplicación de idiomas Duolingo. Honkai: Star Rail fue segundo en crecimiento de ingresos tras una gran actualización con un nuevo personaje limitado, mientras que Monster Hunter Outlanders quedó tercero en su primer mes completo tras lanzarse el 28 de octubre. En crecimiento de descargas, PUBG MOBILE lideró con una actualización invernal de mitología nórdica y colaboraciones con Bentley y Godzilla, y Fortnite fue quinto con una nueva temporada, una colaboración con One Piece y un minipase musical.'), ('p', 'En otras palabras, los juegos móviles modernos son servicios en vivo: aniversarios, pases de temporada, cruces de franquicias y eventos limitados son el motor que mantiene en lo más alto incluso a marcas con una década de historia. La buena noticia para los jugadores de navegador es que las mismas ideas — desafíos diarios, recompensas por racha, temas de temporada y cosméticos desbloqueables — ya viven también en los juegos gratis online, sin descargas de varios gigas ni cuentas. Puedes sentir ese diseño en {game:block-nova|Block Nova}, nuestra respuesta al fenómeno Block Blast!, o perseguir la gloria en {game:snake-arena|Snake Arena}.'), ('h2', 'Qué significa noviembre de 2026 para los juegos gratis online'), ('p', 'Destacan tres tendencias. Primera: el free-to-play es simplemente la forma en que juega el mundo; 6.000 millones de dólares fluyeron hacia juegos que no cuestan nada descargar. Segunda: los puzles son una potencia — Royal Match entre los cinco primeros en ingresos, Block Blast! y Bus Fever Party! entre los cinco primeros en descargas — porque encajan con cualquier edad, idioma y minuto libre. Tercera: el descubrimiento es global e instantáneo; la India, Brasil y el sureste asiático impulsan el crecimiento de descargas, y los jugadores esperan cada vez más tocar y jugar en lugar de instalar y esperar. Esa es precisamente la promesa del juego en navegador con HTML5, y la razón por la que los portales de juegos gratis online siguen atrayendo a quienes quieren diversión sin fricción.'), ('p', 'Así que tanto si persigues un récord en un puzle de bloques, clasificas fruta contrarreloj, combinas joyas en niveles de templo o superas a serpientes rivales en la arena, formas parte de la misma ola que produjo 3.470 millones de descargas en un solo mes. Sigue explorando nuestros {articles|artículos diarios de juegos} para conocer la próxima tendencia y recuerda: los mejores juegos gratis online de 2026 no necesitan descarga, ni cuenta, ni espera; solo toca y juega.'), ('h2', 'Preguntas frecuentes'), ('p', '¿Cuánto gastaron los jugadores en juegos móviles en noviembre de 2026? Sensor Tower estima que el gasto mundial de los consumidores en juegos móviles en la App Store y Google Play alcanzó 6.000 millones de dólares en noviembre de 2026, un 3,8 % menos que en octubre, con Estados Unidos aportando el 28,8 % del total.'), ('p', '¿Cuál fue el juego móvil más descargado en noviembre de 2026? Free Fire fue el juego móvil más descargado del mundo, seguido del puzle de bloques Block Blast! en el n.º 2, y después Roblox, PUBG MOBILE y Bus Fever Party!. Las descargas totales llegaron a 3.470 millones, lideradas por la India con 600 millones.'), ('p', '¿Puedo jugar gratis a puzles similares sin descargar? Sí. Los puzles de bloques, los juegos match-3 y los de clasificación como los de las listas están disponibles como juegos gratis online en GoPlayNova: Block Nova, Jewel Quest y Fruit Sort funcionan al instante en tu navegador en teléfono, tableta u ordenador, sin instalación ni cuenta.')]}, 'pt': {'title': 'Jogos mobile em novembro de 2026: US$ 6 bilhões gastos, 3,47 bilhões de downloads, Roblox e Free Fire no topo', 'excerpt': 'Os rankings da Sensor Tower de novembro de 2026 mostram que os jogadores gastaram US$ 6,0 bilhões em jogos mobile e baixaram 3,47 bilhões de títulos em um único mês. Roblox liderou a receita, Free Fire os downloads, e um simples quebra-cabeça de blocos ficou em segundo — veja o que isso significa para os jogos grátis online.', 'seo_title': 'Top jogos mobile novembro 2026: US$ 6 bilhões, Roblox, Free Fire, Block Blast | Jogos grátis online', 'seo_desc': 'Sensor Tower: os jogos mobile renderam US$ 6,0 bilhões e 3,47 bilhões de downloads em novembro de 2026. Roblox primeiro em receita, Free Fire em downloads e Block Blast em 2.º. Rankings completos e jogos grátis online sem baixar.', 'body': [('p', 'Se você joga jogos grátis online, jogos Android em alta ou jogos de navegador no celular, novembro de 2026 acaba de entregar o retrato mais claro de onde os games realmente vivem. Segundo os dados do App Performance Insights da Sensor Tower, publicados em 2 de dezembro de 2026, jogadores do mundo todo gastaram US$ 6,0 bilhões em jogos mobile na App Store e no Google Play só em novembro, e baixaram impressionantes 3,47 bilhões de jogos no mesmo mês. São estimativas que excluem lojas Android de terceiros, mas a mensagem é inequívoca: o celular no seu bolso é hoje a maior máquina de jogos do planeta, e os títulos free-to-play que começam em segundos — o mesmo espírito dos {cat:puzzle|jogos de quebra-cabeça grátis} e dos sucessos arcade do GoPlayNova — movem toda a indústria.'), ('h2', 'Roblox lidera a receita e os quebra-cabeças vêm logo atrás'), ('p', 'O Roblox manteve a posição de jogo mobile de maior receita do mundo em novembro, impulsionado por um fluxo constante de novas experiências em sua plataforma, de partidas de futebol inspiradas em anime a um jogo de terror cooperativo que chegou à versão 1.0, além de um evento comunitário de construção no Dia de Ação de Graças. Atrás dele, Gossip Harbor subiu para o 2.º lugar graças a um calendário de eventos por tempo limitado, com festividades de fim de ano antecipadas e uma coleção de cartas de Natal. MONOPOLY GO! ficou em terceiro ao pegar franquias famosas de entretenimento para caças ao tesouro e desafios cooperativos, enquanto Royal Match e Honor of Kings completaram os cinco primeiros. Repare no padrão: três dos cinco maiores faturamentos se baseiam em jogabilidade simples e compreensível na hora — combinar, fundir, avançar em tabuleiro — embrulhada em eventos sazonais que dão motivo para voltar todos os dias.'), ('p', 'A geografia dos gastos é igualmente reveladora: os Estados Unidos responderam por 28,8% da receita mundial de jogos mobile em novembro, seguidos pela China apenas no iOS, com 14,3%, e pelo Japão, com 12,6%. Os gastos totais caíram 3,8% em relação a outubro, um lembrete de que até um mês de US$ 6 bilhões tem momentos mais calmos antes da corrida das festas. Para os jogadores, a conclusão é simpática: os maiores jogos do mundo são grátis para começar, e as mesmas mecânicas de match-3 e classificação que lideram os rankings de receita estão disponíveis na hora, sem instalação, em {game:jewel-quest|Jewel Quest} e {game:fruit-sort|Fruit Sort}.'), ('h2', 'Free Fire lidera os downloads — e um quebra-cabeça de blocos é o 2.º'), ('p', 'Os downloads contam uma história ainda mais interessante. Free Fire continuou sendo o jogo mobile mais baixado do mundo em novembro, ajudado por uma campanha ligada às finais mundiais da Free Fire World Series 2026 em Bangkok e por uma colaboração no fim do mês com a franquia Ben 10. Mas a verdadeira surpresa está no 2.º lugar: Block Blast!, um tranquilo quebra-cabeça de posicionar blocos, subiu uma posição e se tornou o segundo jogo mais baixado do planeta, à frente de Roblox em terceiro, PUBG MOBILE em quarto e do quebra-cabeça de classificação Bus Fever Party! em quinto. Dois dos cinco jogos mais baixados do mês são quebra-cabeças suaves que se aprendem em dez segundos — prova de que jogos de quebra-cabeça grátis, simples e satisfatórios, não são um nicho, mas a corrente principal.'), ('p', 'Os downloads mundiais chegaram a 3,47 bilhões em novembro, queda de 4,5% no mês, com a Índia na liderança com 600 milhões de downloads, ou 17,3% do total mundial, seguida pelos Estados Unidos com 7,9% e pelo Brasil com 6,3%. A Sensor Tower também destaca o forte crescimento de jogos com raízes culturais locais no sul e sudeste da Ásia. A lição para quem ama jogos grátis online é clara: barreiras de entrada baixas vencem. Um jogo que carrega na hora, roda num celular modesto e se explica num relance pode alcançar centenas de milhões de jogadores — exatamente por isso os jogos de navegador e HTML5 continuam crescendo ao lado das lojas de aplicativos.'), ('h2', 'Eventos, aniversários e colaborações movimentam os rankings'), ('p', 'O maior crescimento de receita de novembro veio de Pokémon GO, cuja celebração anual Wild Area misturou eventos presenciais em Sendai, no Japão, e na Cidade do México com um evento global de dois dias em 14 e 15 de novembro, seguidos de mais eventos de coleção e até uma colaboração com o aplicativo de idiomas Duolingo. Honkai: Star Rail foi o segundo em crescimento de receita após uma grande atualização com um novo personagem limitado, enquanto Monster Hunter Outlanders ficou em terceiro em seu primeiro mês completo após o lançamento em 28 de outubro. No crescimento de downloads, PUBG MOBILE liderou com uma atualização de inverno inspirada na mitologia nórdica e colaborações com Bentley e Godzilla, e Fortnite ficou em quinto com uma nova temporada, colaboração com One Piece e um minipasse musical.'), ('p', 'Em outras palavras, os jogos mobile modernos são serviços ao vivo: aniversários, passes de temporada, crossovers e eventos limitados são o motor que mantém até franquias com uma década de história no topo. A boa notícia para quem joga no navegador é que as mesmas ideias — desafios diários, recompensas por sequência, temas sazonais e cosméticos desbloqueáveis — já vivem também nos jogos grátis online, sem downloads de vários gigabytes nem conta. Você sente esse design em {game:block-nova|Block Nova}, nossa resposta ao fenômeno Block Blast!, ou perseguindo a glória em {game:snake-arena|Snake Arena}.'), ('h2', 'O que novembro de 2026 significa para os jogos grátis online'), ('p', 'Três tendências se destacam. Primeiro, o free-to-play é simplesmente a forma como o mundo joga: US$ 6,0 bilhões fluíram para jogos que não custam nada para baixar. Segundo, os quebra-cabeças são uma potência — Royal Match entre os cinco primeiros em receita, Block Blast! e Bus Fever Party! entre os cinco primeiros em downloads — porque combinam com qualquer idade, idioma e minuto livre. Terceiro, a descoberta é global e instantânea: Índia, Brasil e sudeste asiático puxam o crescimento dos downloads, e os jogadores esperam cada vez mais tocar e jogar em vez de instalar e esperar. Essa é exatamente a promessa dos jogos de navegador em HTML5, e o motivo pelo qual os portais de jogos grátis online continuam atraindo quem quer diversão sem fricção.'), ('p', 'Então, seja perseguindo um recorde num quebra-cabeça de blocos, classificando frutas contra o relógio, combinando joias em fases de templo ou superando cobras rivais na arena, você faz parte da mesma onda que produziu 3,47 bilhões de downloads em um único mês. Continue explorando nossos {articles|artigos diários sobre jogos} para a próxima tendência e lembre-se: os melhores jogos grátis online de 2026 não precisam de download, conta nem espera — é só tocar e jogar.'), ('h2', 'Perguntas frequentes'), ('p', 'Quanto os jogadores gastaram em jogos mobile em novembro de 2026? A Sensor Tower estima que os gastos mundiais dos consumidores com jogos mobile na App Store e no Google Play chegaram a US$ 6,0 bilhões em novembro de 2026, queda de 3,8% em relação a outubro, com os Estados Unidos contribuindo com 28,8% do total.'), ('p', 'Qual foi o jogo mobile mais baixado em novembro de 2026? Free Fire foi o jogo mobile mais baixado do mundo, seguido pelo quebra-cabeça de blocos Block Blast! em 2.º lugar, depois Roblox, PUBG MOBILE e Bus Fever Party!. Os downloads totais chegaram a 3,47 bilhões, liderados pela Índia com 600 milhões.'), ('p', 'Posso jogar quebra-cabeças parecidos de graça sem baixar? Sim. Quebra-cabeças de blocos, jogos match-3 e de classificação como os dos rankings estão disponíveis como jogos grátis online no GoPlayNova — Block Nova, Jewel Quest e Fruit Sort funcionam na hora no seu navegador no celular, tablet ou computador, sem instalação e sem conta.')]}}},
+ARTICLES = [{'slug': 'path-of-exile-2-free-to-play-2026',
+ 'date': '2026-12-13',
+ 'hero': 'path-of-exile-2-free-to-play-2026.webp',
+ 'inline': 'pc-gamer-keyboard-mouse-arpg.webp',
+ 'hero_kind': 'generated',
+ 'inline_kind': 'real',
+ 'inline_alt': {'en': 'A PC gamer wearing a headset playing an action RPG with keyboard and mouse',
+                'ar': 'لاعب حاسوب يرتدي سماعة ويلعب لعبة تقمّص أدوار وحركة بلوحة المفاتيح والفأرة',
+                'fr': 'Un joueur PC portant un casque joue à un action-RPG au clavier et à la '
+                      'souris',
+                'es': 'Un jugador de PC con auriculares juega a un RPG de acción con teclado y '
+                      'ratón',
+                'pt': 'Um jogador de PC com auscultadores joga um RPG de ação com teclado e rato'},
+ 'related': ['monster-survivors',
+             'crystal-kingdoms',
+             'tower-defense-kingdom',
+             'chess-kingdom-masters'],
+ 'i18n': {'en': {'title': 'Path of Exile 2 Is Now Free to Play: The 1.0 Launch, New Classes and '
+                          'What It Means for Free Online Games',
+                 'excerpt': 'Path of Exile 2 left Early Access on 11 December 2026 and became '
+                            'completely free to play on PC, Mac, PlayStation 5 and Xbox Series '
+                            'X|S, with two new Acts, the Duelist and Shadow classes and a fresh '
+                            'Conquerors of Wraeclast league. Here is everything new players need '
+                            'to know.',
+                 'seo_title': 'Path of Exile 2 Free to Play: 1.0 Launch, Duelist, Shadow, New Acts '
+                              '| Free Online Games News',
+                 'seo_desc': 'Path of Exile 2 is free to play from 11 December 2026: version 1.0 '
+                             'adds Acts 5 and 6, 24 areas, 18 bosses, Duelist and Shadow classes '
+                             'and the Conquerors of Wraeclast league on PC, PS5 and Xbox. Full '
+                             'guide plus free online games to play instantly.',
+                 'body': [('p',
+                           'One of the biggest free online games stories of the year landed this '
+                           'week: Path of Exile 2 has officially left Early Access and become free '
+                           'to play. Grinding Gear Games launched version 1.0 on Friday 11 '
+                           'December 2026 at 11:00 AM Pacific Time, opening the dark action RPG to '
+                           'everyone on PC, Mac, PlayStation 5 and Xbox Series X|S without any '
+                           'supporter pack or entry fee. For players who love free online games, '
+                           'trending PC games and deep loot-driven adventures, this is a landmark '
+                           'moment — a full-price-quality blockbuster that now costs nothing to '
+                           'start, arriving with the complete campaign, two brand-new character '
+                           'classes and a fresh challenge league.'),
+                          ('h2', 'What exactly launched on 11 December?'),
+                          ('p',
+                           'The 1.0 release is far more than a price change. According to the '
+                           'official full-release FAQ from Grinding Gear Games, the update '
+                           'completes the Path of Exile 2 campaign with two new Acts, adding 24 '
+                           'new areas and 18 new bosses to explore and defeat. Two new character '
+                           'classes join the roster — the Duelist and the Shadow — each with two '
+                           'Ascendancy Classes of their own, alongside entirely new weapon types: '
+                           'Swords and Daggers. On top of that comes a massive balance overhaul, '
+                           'with dozens of new and reworked Unique Items and Support Gems, plus '
+                           'changes to existing Ascendancy Classes, so even veteran builds will '
+                           'feel fresh.'),
+                          ('p',
+                           'The launch also introduces a new Challenge League called Conquerors of '
+                           'Wraeclast, with exclusive mechanics and a fresh set of challenges and '
+                           'cosmetic rewards. The studio strongly recommends creating a new '
+                           'character in this league, because leagues usually contain new in-game '
+                           'mechanics that are not yet available in the base game. To join, you '
+                           'simply create a character and select the league banner with the '
+                           'Conquerors of Wraeclast logo. Version 1.0 also adds 25 achievements, '
+                           'available on Steam as well, giving completionists a new checklist from '
+                           'day one.'),
+                          ('h2', 'Where can you play it for free?'),
+                          ('p',
+                           'Path of Exile 2 is free on every supported platform at once. On PC you '
+                           'can choose between the standalone client, Steam and the Epic Games '
+                           'Store, and a Mac client launched the same day. Console players can '
+                           'download it on PlayStation 5 and Xbox Series X|S, and the game is '
+                           'fully supported on Steam Deck for handheld sessions. That '
+                           'simultaneous, everywhere-at-once launch is exactly why the release has '
+                           'dominated gaming conversation this week: nobody has to wait for a '
+                           'port, and friends on different machines can start their journey '
+                           'through Wraeclast on the same evening.'),
+                          ('p',
+                           'There is one practical warning before you click download: the full '
+                           'game weighs in at around 150 GB, according to the developer. That is a '
+                           'serious chunk of any SSD, and the download itself will take a while on '
+                           'slower connections. Grinding Gear Games even closed the realms twelve '
+                           'hours before launch, at 11:00 PM Pacific on 10 December, to give '
+                           'existing players time to download the update in advance. If storage '
+                           'space is tight, or you simply want to play something right now while '
+                           'the download runs, that is where instant browser games shine — our '
+                           '{cat:arcade|free arcade games} start in seconds with no installation '
+                           'at all.'),
+                          ('h2', 'Duelist and Shadow: the two new classes explained'),
+                          ('p',
+                           'New classes are the headline for build crafters. The Duelist is a '
+                           'fast, precise sword fighter, built around the new Swords weapon type, '
+                           'while the Shadow is a stealthy dagger specialist who rewards '
+                           'positioning, critical strikes and shadowy tricks. Each arrives with '
+                           'two Ascendancy Classes, which in Path of Exile terms means two '
+                           'distinct specialisation paths that reshape how the character plays at '
+                           'higher levels. The developers themselves suggest that, because both '
+                           'classes are brand new, they are a great place for newcomers to start — '
+                           'every guide, video and forum thread this week is being written around '
+                           'them, so help is easy to find.'),
+                          ('p',
+                           'That said, the studio’s official advice for new players is '
+                           'refreshingly relaxed: just log in and explore the game at your own '
+                           'pace. Path of Exile 2 has a reputation for depth — huge passive skill '
+                           'trees, gem combinations and crafting systems — but the campaign is '
+                           'designed to teach you gradually. Pick the class that speaks to you, '
+                           'follow the story through the Acts, and let the systems open up one by '
+                           'one. If you enjoy that feeling of a character growing stronger through '
+                           'smart choices, you will also love the tactical depth of our '
+                           '{game:crystal-kingdoms|Crystal Kingdoms} strategy game, which you can '
+                           'play free in your browser between sessions.'),
+                          ('h2', 'What happens to Early Access characters?'),
+                          ('p',
+                           'Players who bought into Early Access have not lost their progress. '
+                           'When the previous leagues ended on 7 December, existing characters '
+                           'moved onto the permanent Early Access leagues, and they remain '
+                           'accessible in 1.0. Characters who were progressing through the '
+                           'Interlude end up in Kingsmarch at the end of Act Four, while endgame '
+                           'characters keep access to the Atlas and all endgame features — and can '
+                           'even run the new Acts 5 and 6 from the beginning if they wish. The one '
+                           'caution from the developers is that the big balance overhaul will '
+                           'likely affect existing builds, so returning heroes may need some '
+                           'retooling before they feel right again.'),
+                          ('h2', 'Why this launch matters for free gaming in 2026'),
+                          ('p',
+                           'Path of Exile 2 going free is the latest proof of where the industry '
+                           'is heading. The biggest games of the moment increasingly ask for your '
+                           'time rather than your money upfront: free-to-play giants dominate '
+                           'mobile charts, browser portals keep growing because they remove every '
+                           'barrier to entry, and now one of the most respected action RPGs on PC '
+                           'and console has removed its price tag entirely, earning instead '
+                           'through optional cosmetic microtransactions. For players, the winner '
+                           'is clear — the quality bar for a game that costs nothing keeps rising, '
+                           'whether it is a 150 GB epic or a five-minute {cat:puzzle|free puzzle '
+                           'game} on your phone.'),
+                          ('p',
+                           'It also underlines a healthy split in how people play. A game like '
+                           'Path of Exile 2 is a long-term hobby: hundreds of hours, seasonal '
+                           'leagues, deep theory-crafting. Around it, players fill the gaps with '
+                           'instant, snackable sessions — a quick match-3 board, a hidden-object '
+                           'hunt, a tower-defense wave. That is precisely the space GoPlayNova is '
+                           'built for, with hundreds of free online games across eleven '
+                           'categories, from {game:monster-survivors|Monster Survivors} arena '
+                           'action to relaxing {cat:match-3|match-3 games}, all playable instantly '
+                           'on phone, tablet or computer with no download and no account.'),
+                          ('h2', 'Tips for your first hours in Wraeclast'),
+                          ('p',
+                           'Start in the Conquerors of Wraeclast league so you experience the '
+                           'newest mechanics and earn the exclusive rewards. Choose Duelist or '
+                           'Shadow if you want the freshest experience, or any class whose fantasy '
+                           'appeals to you — there is no wrong first character. Read skill gems '
+                           'carefully before slotting them, keep your resistances in mind as the '
+                           'Acts progress, and do not be afraid to experiment: the balance '
+                           'overhaul means everyone, veterans included, is relearning parts of the '
+                           'game this week. Finally, pace yourself. The campaign is now complete '
+                           'and long, and the endgame Atlas waits beyond it; this is a marathon, '
+                           'not a sprint.'),
+                          ('p',
+                           'And when you need a breather from the darkness of Wraeclast, remember '
+                           'that some of the best free games of 2026 ask for nothing but a tap. '
+                           'Browse our {articles|daily gaming articles} for the next trend, or '
+                           'jump straight into a quick round of {game:tower-defense-kingdom|Tower '
+                           'Defense Kingdom}. Free gaming has never offered this much choice, at '
+                           'every size and every session length.'),
+                          ('h2', 'Frequently asked questions'),
+                          ('p',
+                           'Is Path of Exile 2 really free now? Yes. It left Early Access on 11 '
+                           'December 2026 and became a free-to-play game on all platforms — PC, '
+                           'Mac, PlayStation 5 and Xbox Series X|S — with optional cosmetic '
+                           'microtransactions.'),
+                          ('p',
+                           'What is new in version 1.0? Two new Acts completing the campaign, 24 '
+                           'new areas, 18 new bosses, the Duelist and Shadow classes with two '
+                           'Ascendancies each, Swords and Daggers weapon types, a major balance '
+                           'overhaul, the Conquerors of Wraeclast challenge league and 25 '
+                           'achievements.'),
+                          ('p',
+                           'How big is the download? Around 150 GB according to Grinding Gear '
+                           'Games, so make sure you have enough free SSD space before installing. '
+                           'If you want to play instantly with no download at all, free browser '
+                           'games on GoPlayNova start in seconds on any device.')]},
+          'ar': {'title': 'Path of Exile 2 أصبحت مجانية: إطلاق النسخة 1.0 والفئات الجديدة وماذا '
+                          'يعني ذلك لألعاب أونلاين مجانية',
+                 'excerpt': 'غادرت Path of Exile 2 مرحلة الوصول المبكر في 11 ديسمبر 2026 وأصبحت '
+                            'مجانية بالكامل على الحاسوب وماك وبلايستيشن 5 وإكس بوكس Series X|S، مع '
+                            'فصلين جديدين وفئتي Duelist وShadow ودوري Conquerors of Wraeclast '
+                            'الجديد. إليك كل ما يحتاج اللاعبون الجدد إلى معرفته.',
+                 'seo_title': 'Path of Exile 2 مجانية الآن: إطلاق 1.0 وفئتا Duelist وShadow وفصول '
+                              'جديدة | ألعاب أونلاين مجانية',
+                 'seo_desc': 'أصبحت Path of Exile 2 مجانية منذ 11 ديسمبر 2026: تضيف النسخة 1.0 '
+                             'الفصلين الخامس والسادس و24 منطقة و18 زعيمًا وفئتي Duelist وShadow '
+                             'ودوري Conquerors of Wraeclast على الحاسوب وبلايستيشن 5 وإكس بوكس. '
+                             'دليل كامل مع ألعاب أونلاين مجانية للعب فورًا.',
+                 'body': [('p',
+                           'وصل هذا الأسبوع أحد أكبر أخبار ألعاب أونلاين مجانية في العام: غادرت '
+                           'Path of Exile 2 رسميًا مرحلة الوصول المبكر وأصبحت مجانية بالكامل. أطلق '
+                           'استوديو Grinding Gear Games النسخة 1.0 يوم الجمعة 11 ديسمبر 2026 في '
+                           'الساعة 11:00 صباحًا بتوقيت المحيط الهادئ، فاتحًا لعبة تقمّص الأدوار '
+                           'والحركة المظلمة أمام الجميع على الحاسوب وماك وبلايستيشن 5 وإكس بوكس '
+                           'Series X|S دون أي حزمة دعم أو رسوم دخول. ولعشاق ألعاب أونلاين مجانية '
+                           'وألعاب الحاسوب الرائجة ومغامرات الغنائم العميقة، هذه لحظة فارقة: لعبة '
+                           'ضخمة بجودة الألعاب المدفوعة الكاملة أصبحت الآن بلا ثمن للبدء، وتصل مع '
+                           'الحملة الكاملة وفئتين جديدتين تمامًا ودوري تحدٍّ جديد.'),
+                          ('h2', 'ما الذي صدر بالضبط في 11 ديسمبر؟'),
+                          ('p',
+                           'إصدار النسخة 1.0 أكبر بكثير من مجرد تغيير في السعر. فبحسب الأسئلة '
+                           'الشائعة الرسمية للإصدار الكامل من Grinding Gear Games، يُكمل التحديث '
+                           'حملة Path of Exile 2 بفصلين جديدين، مضيفًا 24 منطقة جديدة و18 زعيمًا '
+                           'جديدًا للاستكشاف والهزيمة. وتنضم فئتان جديدتان إلى القائمة، هما '
+                           'Duelist وShadow، ولكل منهما فئتا صعود خاصتان بها، إلى جانب أنواع أسلحة '
+                           'جديدة كليًا: السيوف والخناجر. وفوق ذلك تأتي مراجعة شاملة ضخمة للتوازن، '
+                           'مع عشرات العناصر الفريدة وأحجار الدعم الجديدة والمعاد تصميمها، إضافة '
+                           'إلى تغييرات على فئات الصعود الحالية، بحيث ستبدو حتى البنيات القديمة '
+                           'للاعبين المخضرمين جديدة من جديد.'),
+                          ('p',
+                           'ويقدّم الإطلاق أيضًا دوري تحدٍّ جديدًا باسم Conquerors of Wraeclast، '
+                           'بآليات حصرية ومجموعة جديدة من التحديات والمكافآت التجميلية. وينصح '
+                           'الاستوديو بشدة بإنشاء شخصية جديدة في هذا الدوري، لأن الدوريات تحتوي '
+                           'عادة على آليات لعب جديدة غير متاحة بعد في اللعبة الأساسية. وللانضمام، '
+                           'يكفي إنشاء شخصية واختيار راية الدوري التي تحمل شعار Conquerors of '
+                           'Wraeclast. وتضيف النسخة 1.0 أيضًا 25 إنجازًا متاحة على Steam كذلك، '
+                           'لتمنح عشاق الإكمال الكامل قائمة جديدة منذ اليوم الأول.'),
+                          ('h2', 'أين يمكنك لعبها مجانًا؟'),
+                          ('p',
+                           'Path of Exile 2 مجانية على كل المنصات المدعومة في وقت واحد. على '
+                           'الحاسوب يمكنك الاختيار بين العميل المستقل وSteam ومتجر Epic Games، '
+                           'وصدر عميل ماك في اليوم نفسه. ويمكن للاعبي الأجهزة المنزلية تنزيلها على '
+                           'بلايستيشن 5 وإكس بوكس Series X|S، كما أن اللعبة مدعومة بالكامل على '
+                           'Steam Deck لجلسات اللعب المحمولة. هذا الإطلاق المتزامن في كل مكان هو '
+                           'بالضبط سبب هيمنة الإصدار على أحاديث اللاعبين هذا الأسبوع: لا أحد مضطر '
+                           'لانتظار نسخة منقولة، ويمكن للأصدقاء على أجهزة مختلفة بدء رحلتهم في '
+                           'Wraeclast في الأمسية نفسها.'),
+                          ('p',
+                           'وهناك تحذير عملي واحد قبل النقر على التنزيل: يبلغ حجم اللعبة الكاملة '
+                           'نحو 150 غيغابايت بحسب المطوّر. هذه حصة كبيرة من أي قرص SSD، وسيستغرق '
+                           'التنزيل نفسه وقتًا على الاتصالات البطيئة. بل إن Grinding Gear Games '
+                           'أغلق العوالم قبل اثنتي عشرة ساعة من الإطلاق، في الساعة 11:00 مساءً '
+                           'بتوقيت المحيط الهادئ يوم 10 ديسمبر، لمنح اللاعبين الحاليين وقتًا '
+                           'لتنزيل التحديث مسبقًا. فإذا كانت مساحة التخزين ضيقة، أو أردت ببساطة '
+                           'لعب شيء الآن أثناء جريان التنزيل، فهنا تتألق ألعاب المتصفح الفورية: '
+                           '{cat:arcade|ألعاب الأركيد المجانية} لدينا تبدأ في ثوانٍ دون أي تثبيت.'),
+                          ('h2', 'فئتا Duelist وShadow الجديدتان'),
+                          ('p',
+                           'الفئات الجديدة هي العنوان الأبرز لعشاق بناء الشخصيات. فئة Duelist '
+                           'مقاتل سريع ودقيق بالسيف، مبنية حول نوع الأسلحة الجديد وهو السيوف، '
+                           'بينما Shadow متخصص خناجر متخفٍّ يكافئ حسن التموضع والضربات الحرجة '
+                           'والحيل الظلية. وتصل كل منهما مع فئتي صعود، وهو ما يعني بلغة Path of '
+                           'Exile مسارَي تخصص مختلفين يعيدان تشكيل أسلوب لعب الشخصية في المستويات '
+                           'العليا. ويقترح المطوّرون أنفسهم أن الفئتين، لكونهما جديدتين تمامًا، '
+                           'مكان رائع لبدء اللاعبين الجدد، فكل الدلائل والفيديوهات ومواضيع '
+                           'المنتديات هذا الأسبوع تُكتب حولهما، ما يجعل العثور على المساعدة '
+                           'سهلًا.'),
+                          ('p',
+                           'ومع ذلك، فإن نصيحة الاستوديو الرسمية للاعبين الجدد مريحة على نحو منعش: '
+                           'سجّل الدخول واستكشف اللعبة على إيقاعك الخاص. تتمتع Path of Exile 2 '
+                           'بسمعة العمق، من أشجار المهارات السلبية الضخمة إلى تركيبات الأحجار '
+                           'وأنظمة الصناعة، لكن الحملة مصممة لتعليمك تدريجيًا. اختر الفئة التي '
+                           'تخاطبك، وتابع القصة عبر الفصول، ودع الأنظمة تنفتح واحدًا تلو الآخر. '
+                           'وإذا أعجبك شعور شخصية تزداد قوة عبر اختيارات ذكية، فستعشق أيضًا العمق '
+                           'التكتيكي في لعبة الاستراتيجية {game:crystal-kingdoms|Crystal Kingdoms} '
+                           'لدينا، التي يمكنك لعبها مجانًا في متصفحك بين الجلسات.'),
+                          ('h2', 'ماذا يحدث لشخصيات الوصول المبكر؟'),
+                          ('p',
+                           'لم يفقد اللاعبون الذين اشتروا الوصول المبكر تقدمهم. فعندما انتهت '
+                           'الدوريات السابقة في 7 ديسمبر، انتقلت الشخصيات الحالية إلى دوريات '
+                           'الوصول المبكر الدائمة، وما تزال متاحة في النسخة 1.0. والشخصيات التي '
+                           'كانت تتقدم في الفاصل تنتهي في Kingsmarch في نهاية الفصل الرابع، بينما '
+                           'تحتفظ شخصيات نهاية اللعبة بالوصول إلى الأطلس وكل مزايا نهاية اللعبة، '
+                           'بل يمكنها خوض الفصلين الجديدين الخامس والسادس من البداية إن رغبت. '
+                           'والتحذير الوحيد من المطوّرين هو أن مراجعة التوازن الكبيرة ستؤثر على '
+                           'الأرجح في البنيات الحالية، لذا قد تحتاج الأبطال العائدون إلى بعض إعادة '
+                           'الضبط قبل أن يستعيدوا شعورهم الصحيح.'),
+                          ('h2', 'لماذا يهم هذا الإطلاق الألعاب المجانية في 2026؟'),
+                          ('p',
+                           'تحوّل Path of Exile 2 إلى مجانية هو أحدث دليل على اتجاه الصناعة. فأكبر '
+                           'ألعاب اللحظة تطلب وقتك أكثر مما تطلب مالك مقدمًا: عمالقة اللعب المجاني '
+                           'يهيمنون على قوائم الهاتف، وبوابات المتصفح تواصل النمو لأنها تزيل كل '
+                           'حاجز أمام الدخول، والآن أزالت واحدة من أكثر ألعاب تقمّص الأدوار '
+                           'والحركة احترامًا على الحاسوب والأجهزة المنزلية سعرها بالكامل، لتكسب '
+                           'بدلًا من ذلك من المشتريات التجميلية الاختيارية. والرابح بالنسبة إلى '
+                           'اللاعبين واضح: سقف جودة اللعبة التي لا تكلف شيئًا يواصل الارتفاع، سواء '
+                           'أكانت ملحمة بحجم 150 غيغابايت أم {cat:puzzle|لعبة ألغاز مجانية} لخمس '
+                           'دقائق على هاتفك.'),
+                          ('p',
+                           'ويبرز الإطلاق أيضًا انقسامًا صحيًا في طريقة لعب الناس. فلعبة مثل Path '
+                           'of Exile 2 هواية طويلة الأمد: مئات الساعات ودوريات موسمية ونظريات بناء '
+                           'عميقة. وحولها يملأ اللاعبون الفجوات بجلسات فورية خفيفة: لوحة مطابقة '
+                           'ثلاثية سريعة، أو بحث عن أشياء مخفية، أو موجة دفاع عن برج. وهذا بالضبط '
+                           'المجال الذي بُني من أجله GoPlayNova، بمئات ألعاب أونلاين مجانية عبر '
+                           'إحدى عشرة فئة، من حركة ساحة {game:monster-survivors|Monster Survivors} '
+                           'إلى {cat:match-3|ألعاب المطابقة الثلاثية} المريحة، وكلها قابلة للعب '
+                           'فورًا على الهاتف أو الجهاز اللوحي أو الحاسوب دون تنزيل ودون حساب.'),
+                          ('h2', 'نصائح لساعاتك الأولى في Wraeclast'),
+                          ('p',
+                           'ابدأ في دوري Conquerors of Wraeclast لتختبر أحدث الآليات وتكسب '
+                           'المكافآت الحصرية. واختر Duelist أو Shadow إن أردت التجربة الأحدث، أو '
+                           'أي فئة تعجبك قصتها، فلا توجد شخصية أولى خاطئة. واقرأ أحجار المهارات '
+                           'بعناية قبل تركيبها، وانتبه لمقاوماتك مع تقدم الفصول، ولا تخشَ التجربة، '
+                           'فمراجعة التوازن تعني أن الجميع، بمن فيهم المخضرمون، يعيدون تعلّم أجزاء '
+                           'من اللعبة هذا الأسبوع. وأخيرًا، نظّم إيقاعك: الحملة الآن كاملة وطويلة، '
+                           'وأطلس نهاية اللعبة ينتظر بعدها، فهذه ماراثون لا سباق سرعة.'),
+                          ('p',
+                           'وعندما تحتاج إلى استراحة من ظلمة Wraeclast، تذكّر أن بعض أفضل الألعاب '
+                           'المجانية في 2026 لا تطلب سوى نقرة. تصفح {articles|مقالاتنا اليومية عن '
+                           'الألعاب} لاكتشاف الترند التالي، أو اقفز مباشرة إلى جولة سريعة من '
+                           '{game:tower-defense-kingdom|Tower Defense Kingdom}. لم تقدّم الألعاب '
+                           'المجانية يومًا هذا القدر من الخيارات، بكل الأحجام وكل أطوال الجلسات.'),
+                          ('h2', 'الأسئلة الشائعة'),
+                          ('p',
+                           'هل Path of Exile 2 مجانية حقًا الآن؟ نعم. غادرت الوصول المبكر في 11 '
+                           'ديسمبر 2026 وأصبحت لعبة مجانية على كل المنصات، الحاسوب وماك وبلايستيشن '
+                           '5 وإكس بوكس Series X|S، مع مشتريات تجميلية اختيارية.'),
+                          ('p',
+                           'ما الجديد في النسخة 1.0؟ فصلان جديدان يُكملان الحملة، و24 منطقة جديدة، '
+                           'و18 زعيمًا جديدًا، وفئتا Duelist وShadow مع فئتي صعود لكل منهما، ونوعا '
+                           'أسلحة السيوف والخناجر، ومراجعة توازن كبرى، ودوري تحدّي Conquerors of '
+                           'Wraeclast، و25 إنجازًا.'),
+                          ('p',
+                           'ما حجم التنزيل؟ نحو 150 غيغابايت بحسب Grinding Gear Games، فتأكد من '
+                           'توفر مساحة كافية على قرص SSD قبل التثبيت. وإن أردت اللعب فورًا دون أي '
+                           'تنزيل، فألعاب المتصفح المجانية على GoPlayNova تبدأ في ثوانٍ على أي '
+                           'جهاز.')]},
+          'fr': {'title': 'Path of Exile 2 devient gratuit : le lancement 1.0, les nouvelles '
+                          'classes et ce que cela change pour les jeux en ligne gratuits',
+                 'excerpt': 'Path of Exile 2 a quitté l’accès anticipé le 11 décembre 2026 et est '
+                            'devenu entièrement gratuit sur PC, Mac, PlayStation 5 et Xbox Series '
+                            'X|S, avec deux nouveaux Actes, les classes Duelist et Shadow et une '
+                            'nouvelle ligue Conquerors of Wraeclast. Voici tout ce que les '
+                            'nouveaux joueurs doivent savoir.',
+                 'seo_title': 'Path of Exile 2 gratuit : lancement 1.0, Duelist, Shadow, nouveaux '
+                              'Actes | Jeux en ligne gratuits',
+                 'seo_desc': 'Path of Exile 2 est gratuit depuis le 11 décembre 2026 : la version '
+                             '1.0 ajoute les Actes 5 et 6, 24 zones, 18 boss, les classes Duelist '
+                             'et Shadow et la ligue Conquerors of Wraeclast sur PC, PS5 et Xbox. '
+                             'Guide complet et jeux en ligne gratuits à jouer tout de suite.',
+                 'body': [('p',
+                           'L’une des plus grandes histoires de jeux en ligne gratuits de l’année '
+                           'est arrivée cette semaine : Path of Exile 2 a officiellement quitté '
+                           'l’accès anticipé et est devenu gratuit. Grinding Gear Games a lancé la '
+                           'version 1.0 le vendredi 11 décembre 2026 à 11 h, heure du Pacifique, '
+                           'ouvrant cet action-RPG sombre à tout le monde sur PC, Mac, PlayStation '
+                           '5 et Xbox Series X|S, sans pack de soutien ni droit d’entrée. Pour les '
+                           'amateurs de jeux en ligne gratuits, de jeux PC tendance et d’aventures '
+                           'profondes axées sur le butin, c’est un moment historique : un '
+                           'blockbuster de qualité plein tarif qui ne coûte désormais rien à '
+                           'commencer, avec la campagne complète, deux classes toutes nouvelles et '
+                           'une ligue de défi inédite.'),
+                          ('h2', 'Qu’est-ce qui est sorti exactement le 11 décembre ?'),
+                          ('p',
+                           'La version 1.0 est bien plus qu’un changement de prix. Selon la FAQ '
+                           'officielle de lancement de Grinding Gear Games, la mise à jour '
+                           'complète la campagne de Path of Exile 2 avec deux nouveaux Actes, '
+                           'ajoutant 24 nouvelles zones et 18 nouveaux boss à explorer et à '
+                           'vaincre. Deux nouvelles classes rejoignent le casting — le Duelist et '
+                           'le Shadow — chacune avec deux classes d’Ascendance, ainsi que de tout '
+                           'nouveaux types d’armes : les Épées et les Dagues. S’ajoute une refonte '
+                           'massive de l’équilibrage, avec des dizaines d’objets uniques et de '
+                           'gemmes de soutien nouveaux ou retravaillés, plus des changements aux '
+                           'classes d’Ascendance existantes, de sorte que même les builds vétérans '
+                           'paraîtront frais.'),
+                          ('p',
+                           'Le lancement introduit aussi une nouvelle ligue de défi appelée '
+                           'Conquerors of Wraeclast, avec des mécaniques exclusives et un nouvel '
+                           'ensemble de défis et de récompenses cosmétiques. Le studio recommande '
+                           'vivement de créer un nouveau personnage dans cette ligue, car les '
+                           'ligues contiennent généralement de nouvelles mécaniques pas encore '
+                           'disponibles dans le jeu de base. Pour la rejoindre, créez simplement '
+                           'un personnage et sélectionnez la bannière de ligue au logo Conquerors '
+                           'of Wraeclast. La version 1.0 ajoute également 25 succès, disponibles '
+                           'aussi sur Steam, offrant aux complétionnistes une nouvelle liste dès '
+                           'le premier jour.'),
+                          ('h2', 'Où peut-on y jouer gratuitement ?'),
+                          ('p',
+                           'Path of Exile 2 est gratuit sur toutes les plateformes prises en '
+                           'charge en même temps. Sur PC, vous pouvez choisir entre le client '
+                           'autonome, Steam et l’Epic Games Store, et un client Mac est sorti le '
+                           'même jour. Les joueurs console peuvent le télécharger sur PlayStation '
+                           '5 et Xbox Series X|S, et le jeu est entièrement pris en charge sur '
+                           'Steam Deck pour les sessions portables. Ce lancement simultané partout '
+                           'explique pourquoi la sortie domine les conversations de joueurs cette '
+                           'semaine : personne n’attend un portage, et des amis sur des machines '
+                           'différentes peuvent commencer leur voyage dans Wraeclast le même '
+                           'soir.'),
+                          ('p',
+                           'Un avertissement pratique avant de cliquer sur télécharger : le jeu '
+                           'complet pèse environ 150 Go, selon le développeur. C’est une part '
+                           'sérieuse de n’importe quel SSD, et le téléchargement lui-même prendra '
+                           'du temps sur les connexions lentes. Grinding Gear Games a même fermé '
+                           'les royaumes douze heures avant le lancement, à 23 h heure du '
+                           'Pacifique le 10 décembre, pour laisser aux joueurs existants le temps '
+                           'de télécharger la mise à jour à l’avance. Si l’espace de stockage est '
+                           'limité, ou si vous voulez simplement jouer à quelque chose pendant le '
+                           'téléchargement, c’est là que les jeux de navigateur instantanés '
+                           'brillent : nos {cat:arcade|jeux d’arcade gratuits} démarrent en '
+                           'quelques secondes, sans aucune installation.'),
+                          ('h2', 'Duelist et Shadow : les deux nouvelles classes'),
+                          ('p',
+                           'Les nouvelles classes sont la vedette pour les créateurs de builds. Le '
+                           'Duelist est un escrimeur rapide et précis, construit autour du nouveau '
+                           'type d’armes Épées, tandis que le Shadow est un spécialiste furtif de '
+                           'la dague qui récompense le positionnement, les coups critiques et les '
+                           'ruses d’ombre. Chacun arrive avec deux classes d’Ascendance, '
+                           'c’est-à-dire, en langage Path of Exile, deux voies de spécialisation '
+                           'distinctes qui transforment le gameplay du personnage aux niveaux '
+                           'élevés. Les développeurs suggèrent eux-mêmes que, ces deux classes '
+                           'étant toutes nouvelles, elles constituent un excellent point de départ '
+                           'pour les débutants : tous les guides, vidéos et fils de forum de cette '
+                           'semaine s’écrivent autour d’elles, l’aide est donc facile à trouver.'),
+                          ('p',
+                           'Cela dit, le conseil officiel du studio aux nouveaux joueurs est '
+                           'agréablement détendu : connectez-vous et explorez le jeu à votre '
+                           'rythme. Path of Exile 2 a une réputation de profondeur — immenses '
+                           'arbres de compétences passives, combinaisons de gemmes et systèmes '
+                           'd’artisanat — mais la campagne est conçue pour vous enseigner '
+                           'progressivement. Choisissez la classe qui vous parle, suivez '
+                           'l’histoire à travers les Actes et laissez les systèmes s’ouvrir un à '
+                           'un. Si vous aimez ce sentiment d’un personnage qui se renforce par des '
+                           'choix intelligents, vous adorerez aussi la profondeur tactique de '
+                           'notre jeu de stratégie {game:crystal-kingdoms|Crystal Kingdoms}, '
+                           'jouable gratuitement dans votre navigateur entre deux sessions.'),
+                          ('h2', 'Que deviennent les personnages de l’accès anticipé ?'),
+                          ('p',
+                           'Les joueurs qui avaient acheté l’accès anticipé n’ont pas perdu leur '
+                           'progression. Lorsque les ligues précédentes se sont terminées le 7 '
+                           'décembre, les personnages existants ont migré vers les ligues '
+                           'permanentes d’accès anticipé, et ils restent accessibles en 1.0. Les '
+                           'personnages en progression dans l’Interlude se retrouvent à Kingsmarch '
+                           'à la fin de l’Acte quatre, tandis que les personnages de fin de jeu '
+                           'conservent l’accès à l’Atlas et à toutes les fonctionnalités de fin de '
+                           'jeu — et peuvent même refaire les nouveaux Actes 5 et 6 depuis le '
+                           'début s’ils le souhaitent. La seule prudence des développeurs : la '
+                           'grande refonte de l’équilibrage affectera probablement les builds '
+                           'existants, les héros de retour auront donc peut-être besoin '
+                           'd’ajustements avant de retrouver leurs sensations.'),
+                          ('h2', 'Pourquoi ce lancement compte pour le jeu gratuit en 2026'),
+                          ('p',
+                           'Le passage de Path of Exile 2 au gratuit est la dernière preuve de la '
+                           'direction de l’industrie. Les plus grands jeux du moment demandent de '
+                           'plus en plus votre temps plutôt que votre argent d’emblée : les géants '
+                           'free-to-play dominent les classements mobile, les portails de '
+                           'navigateur continuent de croître parce qu’ils suppriment toutes les '
+                           'barrières d’entrée, et voilà qu’un des action-RPG les plus respectés '
+                           'sur PC et console a entièrement supprimé son prix, gagnant à la place '
+                           'grâce à des microtransactions cosmétiques optionnelles. Pour les '
+                           'joueurs, le gagnant est clair : le niveau de qualité d’un jeu qui ne '
+                           'coûte rien ne cesse de monter, qu’il s’agisse d’une épopée de 150 Go '
+                           'ou d’un {cat:puzzle|jeu de puzzle gratuit} de cinq minutes sur votre '
+                           'téléphone.'),
+                          ('p',
+                           'Cela souligne aussi une répartition saine des façons de jouer. Un jeu '
+                           'comme Path of Exile 2 est un loisir de long terme : des centaines '
+                           'd’heures, des ligues saisonnières, de la théorie de builds '
+                           'approfondie. Autour, les joueurs comblent les vides avec des sessions '
+                           'instantanées et légères — un plateau match-3 rapide, une chasse aux '
+                           'objets cachés, une vague de tower defense. C’est précisément l’espace '
+                           'pour lequel GoPlayNova est conçu, avec des centaines de jeux en ligne '
+                           'gratuits dans onze catégories, de l’action d’arène '
+                           '{game:monster-survivors|Monster Survivors} aux {cat:match-3|jeux '
+                           'match-3} relaxants, tous jouables instantanément sur téléphone, '
+                           'tablette ou ordinateur, sans téléchargement ni compte.'),
+                          ('h2', 'Conseils pour vos premières heures dans Wraeclast'),
+                          ('p',
+                           'Commencez dans la ligue Conquerors of Wraeclast pour vivre les '
+                           'mécaniques les plus récentes et gagner les récompenses exclusives. '
+                           'Choisissez Duelist ou Shadow pour l’expérience la plus fraîche, ou '
+                           'toute classe dont l’univers vous attire — il n’y a pas de mauvais '
+                           'premier personnage. Lisez attentivement les gemmes de compétence avant '
+                           'de les équiper, gardez vos résistances à l’esprit au fil des Actes et '
+                           'n’ayez pas peur d’expérimenter : la refonte de l’équilibrage signifie '
+                           'que tout le monde, vétérans compris, réapprend une partie du jeu cette '
+                           'semaine. Enfin, gérez votre rythme : la campagne est désormais '
+                           'complète et longue, et l’Atlas de fin de jeu vous attend au-delà ; '
+                           'c’est un marathon, pas un sprint.'),
+                          ('p',
+                           'Et quand vous aurez besoin d’une pause loin de l’obscurité de '
+                           'Wraeclast, souvenez-vous que certains des meilleurs jeux gratuits de '
+                           '2026 ne demandent qu’un toucher. Parcourez nos {articles|articles '
+                           'quotidiens sur les jeux} pour la prochaine tendance, ou lancez '
+                           'directement une partie rapide de {game:tower-defense-kingdom|Tower '
+                           'Defense Kingdom}. Le jeu gratuit n’a jamais offert autant de choix, à '
+                           'toutes les tailles et toutes les durées de session.'),
+                          ('h2', 'Questions fréquentes'),
+                          ('p',
+                           'Path of Exile 2 est-il vraiment gratuit maintenant ? Oui. Il a quitté '
+                           'l’accès anticipé le 11 décembre 2026 et est devenu un jeu free-to-play '
+                           'sur toutes les plateformes — PC, Mac, PlayStation 5 et Xbox Series X|S '
+                           '— avec des microtransactions cosmétiques optionnelles.'),
+                          ('p',
+                           'Qu’y a-t-il de nouveau dans la version 1.0 ? Deux nouveaux Actes '
+                           'complétant la campagne, 24 nouvelles zones, 18 nouveaux boss, les '
+                           'classes Duelist et Shadow avec deux Ascendances chacune, les types '
+                           'd’armes Épées et Dagues, une grande refonte de l’équilibrage, la ligue '
+                           'de défi Conquerors of Wraeclast et 25 succès.'),
+                          ('p',
+                           'Quelle est la taille du téléchargement ? Environ 150 Go selon Grinding '
+                           'Gear Games, assurez-vous donc d’avoir assez d’espace libre sur votre '
+                           'SSD avant l’installation. Si vous voulez jouer instantanément sans '
+                           'aucun téléchargement, les jeux de navigateur gratuits de GoPlayNova '
+                           'démarrent en quelques secondes sur n’importe quel appareil.')]},
+          'es': {'title': 'Path of Exile 2 ya es gratis: el lanzamiento 1.0, las nuevas clases y '
+                          'lo que significa para los juegos gratis online',
+                 'excerpt': 'Path of Exile 2 dejó el acceso anticipado el 11 de diciembre de 2026 '
+                            'y se volvió completamente gratis en PC, Mac, PlayStation 5 y Xbox '
+                            'Series X|S, con dos Actos nuevos, las clases Duelist y Shadow y una '
+                            'nueva liga Conquerors of Wraeclast. Esto es todo lo que los nuevos '
+                            'jugadores deben saber.',
+                 'seo_title': 'Path of Exile 2 gratis: lanzamiento 1.0, Duelist, Shadow, nuevos '
+                              'Actos | Juegos gratis online',
+                 'seo_desc': 'Path of Exile 2 es gratis desde el 11 de diciembre de 2026: la '
+                             'versión 1.0 añade los Actos 5 y 6, 24 zonas, 18 jefes, las clases '
+                             'Duelist y Shadow y la liga Conquerors of Wraeclast en PC, PS5 y '
+                             'Xbox. Guía completa y juegos gratis online para jugar al instante.',
+                 'body': [('p',
+                           'Una de las mayores historias de juegos gratis online del año llegó '
+                           'esta semana: Path of Exile 2 ha dejado oficialmente el acceso '
+                           'anticipado y se ha vuelto gratis. Grinding Gear Games lanzó la versión '
+                           '1.0 el viernes 11 de diciembre de 2026 a las 11:00, hora del Pacífico, '
+                           'abriendo este oscuro RPG de acción a todo el mundo en PC, Mac, '
+                           'PlayStation 5 y Xbox Series X|S, sin pack de apoyo ni cuota de '
+                           'entrada. Para los fans de los juegos gratis online, los juegos de PC '
+                           'de moda y las aventuras profundas de botín, es un momento histórico: '
+                           'un éxito de calidad de precio completo que ahora no cuesta nada '
+                           'empezar, con la campaña completa, dos clases totalmente nuevas y una '
+                           'liga de desafío inédita.'),
+                          ('h2', '¿Qué salió exactamente el 11 de diciembre?'),
+                          ('p',
+                           'La versión 1.0 es mucho más que un cambio de precio. Según las '
+                           'preguntas frecuentes oficiales del lanzamiento de Grinding Gear Games, '
+                           'la actualización completa la campaña de Path of Exile 2 con dos Actos '
+                           'nuevos, añadiendo 24 zonas nuevas y 18 jefes nuevos para explorar y '
+                           'derrotar. Dos clases nuevas se unen al elenco —el Duelist y el '
+                           'Shadow—, cada una con dos clases de Ascendencia propias, junto a tipos '
+                           'de arma completamente nuevos: Espadas y Dagas. A ello se suma una '
+                           'revisión masiva del equilibrio, con decenas de objetos únicos y gemas '
+                           'de apoyo nuevos o rediseñados, además de cambios en las clases de '
+                           'Ascendencia existentes, de modo que incluso las builds veteranas se '
+                           'sentirán frescas.'),
+                          ('p',
+                           'El lanzamiento también introduce una nueva liga de desafío llamada '
+                           'Conquerors of Wraeclast, con mecánicas exclusivas y un nuevo conjunto '
+                           'de desafíos y recompensas cosméticas. El estudio recomienda '
+                           'encarecidamente crear un personaje nuevo en esta liga, porque las '
+                           'ligas suelen contener mecánicas nuevas aún no disponibles en el juego '
+                           'base. Para unirte, simplemente crea un personaje y selecciona el '
+                           'estandarte de liga con el logotipo de Conquerors of Wraeclast. La '
+                           'versión 1.0 también añade 25 logros, disponibles también en Steam, '
+                           'ofreciendo a los completistas una nueva lista desde el primer día.'),
+                          ('h2', '¿Dónde puedes jugarlo gratis?'),
+                          ('p',
+                           'Path of Exile 2 es gratis en todas las plataformas compatibles a la '
+                           'vez. En PC puedes elegir entre el cliente independiente, Steam y la '
+                           'Epic Games Store, y un cliente de Mac salió el mismo día. Los '
+                           'jugadores de consola pueden descargarlo en PlayStation 5 y Xbox Series '
+                           'X|S, y el juego es totalmente compatible con Steam Deck para sesiones '
+                           'portátiles. Este lanzamiento simultáneo en todas partes es exactamente '
+                           'la razón por la que la salida domina la conversación de los jugadores '
+                           'esta semana: nadie tiene que esperar una conversión, y los amigos en '
+                           'máquinas distintas pueden empezar su viaje por Wraeclast la misma '
+                           'noche.'),
+                          ('p',
+                           'Hay una advertencia práctica antes de pulsar descargar: el juego '
+                           'completo pesa alrededor de 150 GB, según el desarrollador. Es una '
+                           'porción seria de cualquier SSD, y la descarga en sí tardará en '
+                           'conexiones lentas. Grinding Gear Games incluso cerró los reinos doce '
+                           'horas antes del lanzamiento, a las 23:00 hora del Pacífico del 10 de '
+                           'diciembre, para dar tiempo a los jugadores existentes de descargar la '
+                           'actualización por adelantado. Si el espacio de almacenamiento es '
+                           'justo, o simplemente quieres jugar a algo ahora mientras corre la '
+                           'descarga, ahí es donde brillan los juegos de navegador instantáneos: '
+                           'nuestros {cat:arcade|juegos arcade gratis} arrancan en segundos sin '
+                           'instalación alguna.'),
+                          ('h2', 'Duelist y Shadow: las dos clases nuevas'),
+                          ('p',
+                           'Las clases nuevas son el titular para los creadores de builds. El '
+                           'Duelist es un espadachín rápido y preciso, construido en torno al '
+                           'nuevo tipo de arma Espadas, mientras que el Shadow es un especialista '
+                           'sigiloso de la daga que recompensa el posicionamiento, los golpes '
+                           'críticos y los trucos sombríos. Cada uno llega con dos clases de '
+                           'Ascendencia, lo que en lenguaje de Path of Exile significa dos caminos '
+                           'de especialización distintos que transforman cómo juega el personaje '
+                           'en niveles altos. Los propios desarrolladores sugieren que, al ser '
+                           'ambas clases totalmente nuevas, son un gran punto de partida para los '
+                           'recién llegados: todas las guías, vídeos e hilos de foros de esta '
+                           'semana se escriben en torno a ellas, así que la ayuda es fácil de '
+                           'encontrar.'),
+                          ('p',
+                           'Dicho esto, el consejo oficial del estudio para los nuevos jugadores '
+                           'es agradablemente relajado: entra y explora el juego a tu propio '
+                           'ritmo. Path of Exile 2 tiene reputación de profundidad —enormes '
+                           'árboles de habilidades pasivas, combinaciones de gemas y sistemas de '
+                           'fabricación—, pero la campaña está diseñada para enseñarte '
+                           'gradualmente. Elige la clase que te hable, sigue la historia a través '
+                           'de los Actos y deja que los sistemas se abran uno a uno. Si te gusta '
+                           'esa sensación de un personaje que se fortalece con decisiones '
+                           'inteligentes, también te encantará la profundidad táctica de nuestro '
+                           'juego de estrategia {game:crystal-kingdoms|Crystal Kingdoms}, que '
+                           'puedes jugar gratis en tu navegador entre sesiones.'),
+                          ('h2', '¿Qué pasa con los personajes del acceso anticipado?'),
+                          ('p',
+                           'Los jugadores que compraron el acceso anticipado no han perdido su '
+                           'progreso. Cuando las ligas anteriores terminaron el 7 de diciembre, '
+                           'los personajes existentes pasaron a las ligas permanentes de acceso '
+                           'anticipado, y siguen accesibles en la 1.0. Los personajes que '
+                           'avanzaban por el Interludio terminan en Kingsmarch al final del Acto '
+                           'Cuatro, mientras que los personajes de endgame conservan el acceso al '
+                           'Atlas y a todas las funciones de endgame —e incluso pueden jugar los '
+                           'nuevos Actos 5 y 6 desde el principio si lo desean—. La única cautela '
+                           'de los desarrolladores es que la gran revisión del equilibrio '
+                           'probablemente afectará a las builds existentes, así que los héroes que '
+                           'regresan pueden necesitar algunos ajustes antes de volver a sentirse '
+                           'bien.'),
+                          ('h2', 'Por qué este lanzamiento importa para el juego gratis en 2026'),
+                          ('p',
+                           'Que Path of Exile 2 se vuelva gratis es la última prueba de hacia '
+                           'dónde va la industria. Los juegos más grandes del momento piden cada '
+                           'vez más tu tiempo en lugar de tu dinero por adelantado: los gigantes '
+                           'free-to-play dominan las listas móviles, los portales de navegador '
+                           'siguen creciendo porque eliminan toda barrera de entrada, y ahora uno '
+                           'de los RPG de acción más respetados en PC y consola ha eliminado su '
+                           'precio por completo, ganando en su lugar con microtransacciones '
+                           'cosméticas opcionales. Para los jugadores, el ganador está claro: el '
+                           'nivel de calidad de un juego que no cuesta nada sigue subiendo, ya sea '
+                           'una epopeya de 150 GB o un {cat:puzzle|juego de puzles gratis} de '
+                           'cinco minutos en tu teléfono.'),
+                          ('p',
+                           'También subraya una división saludable en cómo juega la gente. Un '
+                           'juego como Path of Exile 2 es una afición a largo plazo: cientos de '
+                           'horas, ligas de temporada, teoría de builds profunda. A su alrededor, '
+                           'los jugadores llenan los huecos con sesiones instantáneas y ligeras: '
+                           'un tablero match-3 rápido, una búsqueda de objetos ocultos, una oleada '
+                           'de defensa de torres. Ese es precisamente el espacio para el que está '
+                           'construido GoPlayNova, con cientos de juegos gratis online en once '
+                           'categorías, desde la acción de arena de '
+                           '{game:monster-survivors|Monster Survivors} hasta los relajantes '
+                           '{cat:match-3|juegos match-3}, todos jugables al instante en teléfono, '
+                           'tableta u ordenador sin descarga ni cuenta.'),
+                          ('h2', 'Consejos para tus primeras horas en Wraeclast'),
+                          ('p',
+                           'Empieza en la liga Conquerors of Wraeclast para vivir las mecánicas '
+                           'más nuevas y ganar las recompensas exclusivas. Elige Duelist o Shadow '
+                           'si quieres la experiencia más fresca, o cualquier clase cuya fantasía '
+                           'te atraiga: no hay un primer personaje equivocado. Lee las gemas de '
+                           'habilidad con atención antes de equiparlas, ten presentes tus '
+                           'resistencias a medida que avanzan los Actos y no temas experimentar: '
+                           'la revisión del equilibrio significa que todo el mundo, veteranos '
+                           'incluidos, está reaprendiendo partes del juego esta semana. Por '
+                           'último, dosifica tu ritmo: la campaña ahora está completa y es larga, '
+                           'y el Atlas de endgame espera más allá; esto es un maratón, no un '
+                           'sprint.'),
+                          ('p',
+                           'Y cuando necesites un respiro de la oscuridad de Wraeclast, recuerda '
+                           'que algunos de los mejores juegos gratis de 2026 no piden más que un '
+                           'toque. Explora nuestros {articles|artículos diarios de juegos} para la '
+                           'próxima tendencia, o salta directamente a una partida rápida de '
+                           '{game:tower-defense-kingdom|Tower Defense Kingdom}. El juego gratis '
+                           'nunca ha ofrecido tanta elección, en todos los tamaños y duraciones de '
+                           'sesión.'),
+                          ('h2', 'Preguntas frecuentes'),
+                          ('p',
+                           '¿Path of Exile 2 es realmente gratis ahora? Sí. Dejó el acceso '
+                           'anticipado el 11 de diciembre de 2026 y se convirtió en un juego '
+                           'free-to-play en todas las plataformas —PC, Mac, PlayStation 5 y Xbox '
+                           'Series X|S— con microtransacciones cosméticas opcionales.'),
+                          ('p',
+                           '¿Qué hay de nuevo en la versión 1.0? Dos Actos nuevos que completan la '
+                           'campaña, 24 zonas nuevas, 18 jefes nuevos, las clases Duelist y Shadow '
+                           'con dos Ascendencias cada una, los tipos de arma Espadas y Dagas, una '
+                           'gran revisión del equilibrio, la liga de desafío Conquerors of '
+                           'Wraeclast y 25 logros.'),
+                          ('p',
+                           '¿Cuánto pesa la descarga? Alrededor de 150 GB según Grinding Gear '
+                           'Games, así que asegúrate de tener suficiente espacio libre en tu SSD '
+                           'antes de instalar. Si quieres jugar al instante sin ninguna descarga, '
+                           'los juegos de navegador gratis de GoPlayNova arrancan en segundos en '
+                           'cualquier dispositivo.')]},
+          'pt': {'title': 'Path of Exile 2 já é grátis: o lançamento 1.0, as novas classes e o que '
+                          'isso significa para os jogos grátis online',
+                 'excerpt': 'Path of Exile 2 deixou o acesso antecipado em 11 de dezembro de 2026 '
+                            'e tornou-se completamente grátis no PC, Mac, PlayStation 5 e Xbox '
+                            'Series X|S, com dois novos Atos, as classes Duelist e Shadow e uma '
+                            'nova liga Conquerors of Wraeclast. Eis tudo o que os novos jogadores '
+                            'precisam de saber.',
+                 'seo_title': 'Path of Exile 2 grátis: lançamento 1.0, Duelist, Shadow, novos Atos '
+                              '| Jogos grátis online',
+                 'seo_desc': 'Path of Exile 2 é grátis desde 11 de dezembro de 2026: a versão 1.0 '
+                             'adiciona os Atos 5 e 6, 24 zonas, 18 chefes, as classes Duelist e '
+                             'Shadow e a liga Conquerors of Wraeclast no PC, PS5 e Xbox. Guia '
+                             'completo e jogos grátis online para jogar já.',
+                 'body': [('p',
+                           'Uma das maiores histórias de jogos grátis online do ano chegou esta '
+                           'semana: Path of Exile 2 deixou oficialmente o acesso antecipado e '
+                           'tornou-se grátis. A Grinding Gear Games lançou a versão 1.0 na '
+                           'sexta-feira, 11 de dezembro de 2026, às 11h00, hora do Pacífico, '
+                           'abrindo este RPG de ação sombrio a toda a gente no PC, Mac, '
+                           'PlayStation 5 e Xbox Series X|S, sem pacote de apoio nem taxa de '
+                           'entrada. Para os fãs de jogos grátis online, jogos de PC em tendência '
+                           'e aventuras profundas de saque, é um momento histórico: um sucesso com '
+                           'qualidade de preço completo que agora não custa nada a começar, com a '
+                           'campanha completa, duas classes totalmente novas e uma liga de desafio '
+                           'inédita.'),
+                          ('h2', 'O que saiu exatamente a 11 de dezembro?'),
+                          ('p',
+                           'A versão 1.0 é muito mais do que uma mudança de preço. Segundo as '
+                           'perguntas frequentes oficiais do lançamento da Grinding Gear Games, a '
+                           'atualização completa a campanha de Path of Exile 2 com dois novos '
+                           'Atos, adicionando 24 novas zonas e 18 novos chefes para explorar e '
+                           'derrotar. Duas novas classes juntam-se ao elenco — o Duelist e o '
+                           'Shadow — cada uma com duas classes de Ascendência próprias, juntamente '
+                           'com tipos de arma totalmente novos: Espadas e Adagas. A isto junta-se '
+                           'uma revisão massiva do equilíbrio, com dezenas de itens únicos e gemas '
+                           'de suporte novos ou redesenhados, além de mudanças nas classes de '
+                           'Ascendência existentes, de modo que até as builds veteranas parecerão '
+                           'frescas.'),
+                          ('p',
+                           'O lançamento introduz também uma nova liga de desafio chamada '
+                           'Conquerors of Wraeclast, com mecânicas exclusivas e um novo conjunto '
+                           'de desafios e recompensas cosméticas. O estúdio recomenda vivamente '
+                           'criar uma personagem nova nesta liga, porque as ligas contêm '
+                           'normalmente mecânicas novas ainda não disponíveis no jogo base. Para '
+                           'entrar, basta criar uma personagem e selecionar o estandarte da liga '
+                           'com o logótipo Conquerors of Wraeclast. A versão 1.0 adiciona ainda 25 '
+                           'conquistas, disponíveis também na Steam, oferecendo aos completistas '
+                           'uma nova lista desde o primeiro dia.'),
+                          ('h2', 'Onde podes jogá-lo grátis?'),
+                          ('p',
+                           'Path of Exile 2 é grátis em todas as plataformas suportadas ao mesmo '
+                           'tempo. No PC podes escolher entre o cliente autónomo, a Steam e a Epic '
+                           'Games Store, e um cliente Mac saiu no mesmo dia. Os jogadores de '
+                           'consola podem descarregá-lo na PlayStation 5 e na Xbox Series X|S, e o '
+                           'jogo é totalmente suportado na Steam Deck para sessões portáteis. Este '
+                           'lançamento simultâneo em todo o lado é exatamente a razão pela qual a '
+                           'saída domina a conversa dos jogadores esta semana: ninguém tem de '
+                           'esperar por uma conversão, e amigos em máquinas diferentes podem '
+                           'começar a viagem por Wraeclast na mesma noite.'),
+                          ('p',
+                           'Há um aviso prático antes de clicares em descarregar: o jogo completo '
+                           'pesa cerca de 150 GB, segundo o programador. É uma fatia séria de '
+                           'qualquer SSD, e o download em si demorará nas ligações mais lentas. A '
+                           'Grinding Gear Games fechou mesmo os reinos doze horas antes do '
+                           'lançamento, às 23h00 hora do Pacífico de 10 de dezembro, para dar aos '
+                           'jogadores existentes tempo de descarregar a atualização '
+                           'antecipadamente. Se o espaço de armazenamento for apertado, ou se '
+                           'quiseres simplesmente jogar algo agora enquanto o download decorre, é '
+                           'aí que os jogos de navegador instantâneos brilham: os nossos '
+                           '{cat:arcade|jogos arcade grátis} arrancam em segundos, sem qualquer '
+                           'instalação.'),
+                          ('h2', 'Duelist e Shadow: as duas novas classes'),
+                          ('p',
+                           'As novas classes são a manchete para os criadores de builds. O Duelist '
+                           'é um espadachim rápido e preciso, construído em torno do novo tipo de '
+                           'arma Espadas, enquanto o Shadow é um especialista furtivo de adaga que '
+                           'recompensa o posicionamento, os golpes críticos e os truques sombrios. '
+                           'Cada um chega com duas classes de Ascendência, o que na linguagem de '
+                           'Path of Exile significa dois caminhos de especialização distintos que '
+                           'transformam a forma de jogar da personagem nos níveis altos. Os '
+                           'próprios programadores sugerem que, por serem ambas totalmente novas, '
+                           'são um ótimo ponto de partida para os recém-chegados: todos os guias, '
+                           'vídeos e tópicos de fóruns desta semana são escritos em torno delas, '
+                           'por isso a ajuda é fácil de encontrar.'),
+                          ('p',
+                           'Dito isto, o conselho oficial do estúdio aos novos jogadores é '
+                           'agradavelmente relaxado: entra e explora o jogo ao teu próprio ritmo. '
+                           'Path of Exile 2 tem reputação de profundidade — enormes árvores de '
+                           'habilidades passivas, combinações de gemas e sistemas de fabrico — mas '
+                           'a campanha foi concebida para te ensinar gradualmente. Escolhe a '
+                           'classe que te fala, segue a história através dos Atos e deixa os '
+                           'sistemas abrirem-se um a um. Se gostas daquela sensação de uma '
+                           'personagem que fica mais forte com escolhas inteligentes, vais adorar '
+                           'também a profundidade tática do nosso jogo de estratégia '
+                           '{game:crystal-kingdoms|Crystal Kingdoms}, que podes jogar grátis no '
+                           'navegador entre sessões.'),
+                          ('h2', 'O que acontece às personagens do acesso antecipado?'),
+                          ('p',
+                           'Os jogadores que compraram o acesso antecipado não perderam o '
+                           'progresso. Quando as ligas anteriores terminaram a 7 de dezembro, as '
+                           'personagens existentes passaram para as ligas permanentes de acesso '
+                           'antecipado e continuam acessíveis na 1.0. As personagens que '
+                           'progrediam no Interlúdio acabam em Kingsmarch no fim do Ato Quatro, '
+                           'enquanto as personagens de endgame mantêm o acesso ao Atlas e a todas '
+                           'as funcionalidades de endgame — e podem até jogar os novos Atos 5 e 6 '
+                           'desde o início, se quiserem. A única cautela dos programadores é que a '
+                           'grande revisão do equilíbrio provavelmente afetará as builds '
+                           'existentes, pelo que os heróis que regressam podem precisar de alguns '
+                           'ajustes antes de voltarem a sentir-se bem.'),
+                          ('h2', 'Porque é que este lançamento importa para o jogo grátis em 2026'),
+                          ('p',
+                           'Path of Exile 2 tornar-se grátis é a prova mais recente da direção da '
+                           'indústria. Os maiores jogos do momento pedem cada vez mais o teu tempo '
+                           'em vez do teu dinheiro adiantado: os gigantes free-to-play dominam as '
+                           'tabelas mobile, os portais de navegador continuam a crescer porque '
+                           'removem todas as barreiras de entrada, e agora um dos RPG de ação mais '
+                           'respeitados no PC e nas consolas removeu o preço por completo, '
+                           'ganhando em vez disso com microtransações cosméticas opcionais. Para '
+                           'os jogadores, o vencedor é claro: o nível de qualidade de um jogo que '
+                           'não custa nada continua a subir, seja uma epopeia de 150 GB ou um '
+                           '{cat:puzzle|jogo de quebra-cabeças grátis} de cinco minutos no '
+                           'telemóvel.'),
+                          ('p',
+                           'Isto sublinha também uma divisão saudável na forma como as pessoas '
+                           'jogam. Um jogo como Path of Exile 2 é um passatempo de longo prazo: '
+                           'centenas de horas, ligas sazonais, teoria de builds profunda. À volta '
+                           'dele, os jogadores preenchem os intervalos com sessões instantâneas e '
+                           'leves — um tabuleiro match-3 rápido, uma caça a objetos escondidos, '
+                           'uma vaga de defesa de torres. É precisamente esse o espaço para o qual '
+                           'o GoPlayNova foi construído, com centenas de jogos grátis online em '
+                           'onze categorias, da ação de arena de {game:monster-survivors|Monster '
+                           'Survivors} aos relaxantes {cat:match-3|jogos match-3}, todos jogáveis '
+                           'instantaneamente no telemóvel, tablet ou computador, sem download nem '
+                           'conta.'),
+                          ('h2', 'Dicas para as tuas primeiras horas em Wraeclast'),
+                          ('p',
+                           'Começa na liga Conquerors of Wraeclast para viveres as mecânicas mais '
+                           'novas e ganhares as recompensas exclusivas. Escolhe Duelist ou Shadow '
+                           'se queres a experiência mais fresca, ou qualquer classe cuja fantasia '
+                           'te atraia — não há uma primeira personagem errada. Lê as gemas de '
+                           'habilidade com atenção antes de as equipares, mantém as resistências '
+                           'em mente à medida que os Atos avançam e não tenhas medo de '
+                           'experimentar: a revisão do equilíbrio significa que toda a gente, '
+                           'veteranos incluídos, está a reaprender partes do jogo esta semana. Por '
+                           'fim, gere o teu ritmo: a campanha está agora completa e é longa, e o '
+                           'Atlas de endgame espera para lá dela; isto é uma maratona, não um '
+                           'sprint.'),
+                          ('p',
+                           'E quando precisares de uma pausa da escuridão de Wraeclast, lembra-te '
+                           'de que alguns dos melhores jogos grátis de 2026 não pedem mais do que '
+                           'um toque. Explora os nossos {articles|artigos diários de jogos} para a '
+                           'próxima tendência, ou salta diretamente para uma partida rápida de '
+                           '{game:tower-defense-kingdom|Tower Defense Kingdom}. O jogo grátis '
+                           'nunca ofereceu tanta escolha, em todos os tamanhos e durações de '
+                           'sessão.'),
+                          ('h2', 'Perguntas frequentes'),
+                          ('p',
+                           'Path of Exile 2 é mesmo grátis agora? Sim. Deixou o acesso antecipado '
+                           'a 11 de dezembro de 2026 e tornou-se um jogo free-to-play em todas as '
+                           'plataformas — PC, Mac, PlayStation 5 e Xbox Series X|S — com '
+                           'microtransações cosméticas opcionais.'),
+                          ('p',
+                           'O que há de novo na versão 1.0? Dois novos Atos que completam a '
+                           'campanha, 24 novas zonas, 18 novos chefes, as classes Duelist e Shadow '
+                           'com duas Ascendências cada, os tipos de arma Espadas e Adagas, uma '
+                           'grande revisão do equilíbrio, a liga de desafio Conquerors of '
+                           'Wraeclast e 25 conquistas.'),
+                          ('p',
+                           'Qual é o tamanho do download? Cerca de 150 GB segundo a Grinding Gear '
+                           'Games, por isso garante espaço livre suficiente no SSD antes de '
+                           'instalar. Se queres jogar instantaneamente sem qualquer download, os '
+                           'jogos de navegador grátis do GoPlayNova arrancam em segundos em '
+                           'qualquer dispositivo.')]}}},
+{'slug': 'mobile-games-november-2026-6-billion-roblox-free-fire', 'date': '2026-12-12', 'hero': 'mobile-games-november-2026-player-sofa.webp', 'inline': 'mobile-games-november-2026-charts-illustration.webp', 'hero_kind': 'real', 'inline_kind': 'generated', 'inline_alt': {'en': 'Illustration of a smartphone surrounded by puzzle pieces, gems, coins and a rising mobile games revenue chart', 'ar': 'رسم توضيحي لهاتف ذكي تحيط به قطع ألغاز وجواهر وعملات ورسم بياني صاعد لإيرادات ألعاب الهاتف', 'fr': "Illustration d'un smartphone entouré de pièces de puzzle, de gemmes, de pièces d'or et d'un graphique de revenus de jeux mobiles en hausse", 'es': 'Ilustración de un teléfono inteligente rodeado de piezas de rompecabezas, gemas, monedas y un gráfico creciente de ingresos de juegos móviles', 'pt': 'Ilustração de um smartphone rodeado por peças de quebra-cabeça, gemas, moedas e um gráfico crescente de receitas de jogos mobile'}, 'related': ['block-nova', 'fruit-sort', 'jewel-quest', 'snake-arena'], 'i18n': {'en': {'title': 'Mobile Games in November 2026: $6 Billion Spent, 3.47 Billion Downloads, Roblox and Free Fire on Top', 'excerpt': "Sensor Tower's November 2026 rankings show players spent $6.0 billion on mobile games and downloaded 3.47 billion titles in a single month. Roblox led revenue, Free Fire led downloads, and a simple block puzzle took second place — here is what it all means for free online games.", 'seo_title': 'Top Mobile Games November 2026: $6 Billion, Roblox, Free Fire, Block Blast | Free Online Games', 'seo_desc': 'Sensor Tower: mobile games earned $6.0 billion with 3.47 billion downloads in November 2026. Roblox topped revenue, Free Fire downloads, Block Blast puzzle No. 2. Full rankings plus free online games to play now, no download.', 'body': [('p', "If you play free online games, trending Android games or browser games on your phone, November 2026 just gave us the clearest snapshot yet of where gaming really happens. According to Sensor Tower's App Performance Insights, published on 2 December 2026, players around the world spent $6.0 billion on mobile games across the App Store and Google Play in November alone, and downloaded an astonishing 3.47 billion games in the same month. Those are estimates, and third-party Android stores are excluded, but the message is unmistakable: the phone in your pocket is now the biggest games machine on the planet, and free-to-play titles you can start in seconds — the same spirit as the {cat:puzzle|free puzzle games} and arcade hits on GoPlayNova — are driving the whole industry."), ('h2', 'Roblox leads revenue, puzzle games chase close behind'), ('p', "Roblox retained its position as the world's highest-grossing mobile game in November, powered by a constant stream of new experiences inside its platform, from anime-inspired football matches to a cooperative survival horror game reaching its 1.0 release, plus a Thanksgiving community building event. Behind it, Gossip Harbor climbed to No. 2 thanks to a rolling calendar of limited-time events, including early holiday festivities and a Christmas-themed card collection. MONOPOLY GO! took third place by borrowing famous entertainment franchises for treasure hunts and cooperative challenges, while Royal Match and Honor of Kings completed the top five. Notice the pattern: three of the five biggest earners are built on simple, instantly understandable gameplay — matching, merging and board-game loops — wrapped in seasonal events that give players a reason to return every day."), ('p', 'The geography of spending is just as revealing. The United States accounted for 28.8% of global mobile game revenue in November, followed by China on iOS only at 14.3% and Japan at 12.6%. Total spending dipped 3.8% compared with October, a reminder that even a $6 billion month has its quieter moments before the year-end holiday rush. For players, the takeaway is friendly: the biggest games in the world are free to start, and the same match-3 and sorting mechanics that top the revenue charts are available instantly, with no installation, in {game:jewel-quest|Jewel Quest} and {game:fruit-sort|Fruit Sort}.'), ('h2', 'Free Fire tops downloads — and a block puzzle is No. 2'), ('p', 'Downloads tell an even more interesting story. Free Fire remained the most downloaded mobile game in the world in November, helped by a Storm Arena campaign tied to the Free Fire World Series Global Finals 2026 in Bangkok and a late-month collaboration with the Ben 10 franchise. But the real surprise sits at No. 2: Block Blast!, a calm block-placement puzzle, climbed one position to become the second most downloaded game on Earth, ahead of Roblox in third, PUBG MOBILE in fourth and the sorting puzzle Bus Fever Party! in fifth. Two of the five most downloaded games of the month are gentle puzzles you can learn in ten seconds — proof that simple, satisfying, free puzzle games are not a niche but the mainstream.'), ('p', 'Global downloads reached 3.47 billion in November, down 4.5% month over month, with India leading at 600 million downloads, or 17.3% of the world total, followed by the United States at 7.9% and Brazil at 6.3%. Sensor Tower also notes strong growth for regionally focused, culturally familiar games across South and Southeast Asia. The lesson for anyone who loves free online games is clear: low barriers to entry win. A game that loads instantly, runs on a modest phone and explains itself in one glance can reach hundreds of millions of players — exactly why browser games and HTML5 titles keep growing alongside the app stores.'), ('h2', 'Events, anniversaries and collaborations move the charts'), ('p', "November's fastest revenue growth came from Pokémon GO, whose annual Wild Area celebration mixed in-person events in Sendai, Japan, and Mexico City with a two-day global event on 14–15 November, followed by more collection events and even a collaboration with the language app Duolingo. Honkai: Star Rail was second in revenue growth after a major version update with a new limited character, while Monster Hunter Outlanders ranked third in its first full month after launching on 28 October. On the download-growth side, PUBG MOBILE led the way with a Norse-mythology winter update and collaborations with Bentley and Godzilla, and Fortnite placed fifth in download growth with a new season, a One Piece collaboration and a music mini-pass."), ('p', 'In other words, modern mobile games are live services: anniversaries, seasonal passes, crossovers and limited-time events are the engine that keeps even decade-old franchises at the top. The good news for browser players is that the same ideas — daily challenges, streak rewards, seasonal themes and unlockable cosmetics — now live in free online games too, without a multi-gigabyte download or an account. You can feel that design in {game:block-nova|Block Nova}, our block puzzle answer to the Block Blast! phenomenon, or chase leaderboard glory in {game:snake-arena|Snake Arena}.'), ('h2', 'What November 2026 means for free online games'), ('p', 'Three trends stand out. First, free-to-play is simply how the world plays: $6.0 billion of spending flowed into games that cost nothing to download. Second, puzzles are powerhouses — Royal Match in the revenue top five, Block Blast! and Bus Fever Party! in the download top five — because they fit every age, language and spare minute. Third, discovery is global and instant: India, Brazil and Southeast Asia drive download growth, and players everywhere increasingly expect to tap and play rather than install and wait. That is precisely the promise of HTML5 browser gaming, and why portals of free online games keep attracting players who want the fun without the friction.'), ('p', 'So whether you are chasing a high score in a block puzzle, sorting fruit against the clock, matching jewels through temple levels or outsmarting rival snakes in the arena, you are part of the same wave that produced 3.47 billion downloads in a single month. Keep exploring our {articles|daily gaming articles} for the next trend, and remember: the best free online games of 2026 need no download, no account and no waiting — just tap and play.'), ('h2', 'Frequently asked questions'), ('p', 'How much did players spend on mobile games in November 2026? Sensor Tower estimates global consumer spending on mobile games across the App Store and Google Play reached $6.0 billion in November 2026, down 3.8% from October, with the United States contributing 28.8% of the total.'), ('p', "What was the most downloaded mobile game in November 2026? Free Fire was the world's most downloaded mobile game, followed by the block puzzle Block Blast! at No. 2, then Roblox, PUBG MOBILE and Bus Fever Party!. Total downloads reached 3.47 billion, led by India with 600 million."), ('p', 'Can I play similar puzzle games for free without downloading? Yes. Block puzzles, match-3 games and sorting games like the chart-toppers are available as free online games on GoPlayNova — Block Nova, Jewel Quest and Fruit Sort run instantly in your browser on phone, tablet or computer, with no installation and no account.')]}, 'ar': {'title': 'ألعاب الهاتف في نوفمبر 2026: 6 مليارات دولار إنفاقاً و3.47 مليار تنزيل وRoblox وFree Fire في الصدارة', 'excerpt': 'تُظهر تصنيفات Sensor Tower لشهر نوفمبر 2026 أن اللاعبين أنفقوا 6.0 مليارات دولار على ألعاب الهاتف ونزّلوا 3.47 مليار لعبة في شهر واحد. تصدّرت Roblox الإيرادات وFree Fire التنزيلات، وجاءت لعبة ألغاز مكعبات بسيطة في المركز الثاني — إليك ما يعنيه ذلك لمحبي ألعاب أونلاين مجانية.', 'seo_title': 'أفضل ألعاب الهاتف نوفمبر 2026: 6 مليارات دولار وRoblox وFree Fire | ألعاب أونلاين مجانية', 'seo_desc': 'وفق Sensor Tower: حققت ألعاب الهاتف 6.0 مليارات دولار و3.47 مليار تنزيل في نوفمبر 2026. Roblox تتصدر الإيرادات وFree Fire التنزيلات ولعبة المكعبات Block Blast في المركز الثاني. التصنيفات الكاملة وألعاب مجانية أونلاين بلا تنزيل.', 'body': [('p', 'إذا كنت تلعب ألعاب أونلاين مجانية أو ألعاب أندرويد رائجة أو ألعاب متصفح على هاتفك، فقد قدّم شهر نوفمبر 2026 أوضح صورة حتى الآن عن مكان اللعب الحقيقي في العالم. فوفق بيانات Sensor Tower المنشورة في 2 ديسمبر 2026، أنفق اللاعبون حول العالم 6.0 مليارات دولار على ألعاب الهاتف عبر متجري App Store وGoogle Play في نوفمبر وحده، ونزّلوا 3.47 مليار لعبة في الشهر نفسه. هذه تقديرات تستثني متاجر أندرويد الخارجية، لكن الرسالة واضحة: الهاتف في جيبك أصبح أكبر منصة ألعاب على الكوكب، والألعاب المجانية التي تبدأ في ثوانٍ — بالروح نفسها التي تجدها في {cat:puzzle|ألعاب الألغاز المجانية} وألعاب الأركيد على GoPlayNova — تقود الصناعة بأكملها.'), ('h2', 'Roblox تتصدر الإيرادات وألعاب الألغاز تلاحقها'), ('p', 'احتفظت Roblox بموقعها كأعلى ألعاب الهاتف إيراداً في العالم خلال نوفمبر، مدعومة بتدفق مستمر من التجارب الجديدة داخل منصتها، من مباريات كرة قدم مستوحاة من الأنمي إلى لعبة رعب تعاونية وصلت إلى إصدارها الكامل، إضافة إلى حدث بناء مجتمعي بمناسبة عيد الشكر. وخلفها صعدت Gossip Harbor إلى المركز الثاني بفضل سلسلة فعاليات محدودة الوقت شملت أجواء احتفالية مبكرة ومجموعة بطاقات بطابع عيد الميلاد. وحلّت MONOPOLY GO! ثالثة بالاعتماد على علامات ترفيهية شهيرة في صيد الكنوز والتحديات التعاونية، بينما أكملت Royal Match وHonor of Kings المراكز الخمسة الأولى. لاحظ النمط: ثلاث من أكبر خمس ألعاب إيراداً تقوم على أسلوب لعب بسيط يُفهم فوراً — المطابقة والدمج وألعاب اللوح — مغلفاً بفعاليات موسمية تمنح اللاعبين سبباً للعودة كل يوم.'), ('p', 'وجغرافيا الإنفاق لا تقل دلالة: استحوذت الولايات المتحدة على 28.8% من إيرادات ألعاب الهاتف عالمياً في نوفمبر، تلتها الصين على نظام iOS فقط بنسبة 14.3% ثم اليابان بنسبة 12.6%. وتراجع إجمالي الإنفاق بنسبة 3.8% مقارنة بأكتوبر، تذكيراً بأن حتى شهر الستة مليارات يعرف لحظات أهدأ قبل موسم عطلات نهاية العام. والخلاصة الودودة للاعبين أن أكبر ألعاب العالم مجانية البداية، وأن ميكانيكيات المطابقة الثلاثية والفرز نفسها التي تتصدر قوائم الإيرادات متاحة فوراً بلا تثبيت في {game:jewel-quest|Jewel Quest} و{game:fruit-sort|Fruit Sort}.'), ('h2', 'Free Fire تتصدر التنزيلات — ولعبة مكعبات في المركز الثاني'), ('p', 'أما التنزيلات فتحكي قصة أكثر إثارة. فقد بقيت Free Fire اللعبة الأكثر تنزيلاً في العالم خلال نوفمبر، مدعومة بحملة مرتبطة بنهائيات بطولة العالم للعبة في بانكوك وتعاون في نهاية الشهر مع علامة Ben 10. لكن المفاجأة الحقيقية في المركز الثاني: Block Blast!، لعبة ألغاز هادئة لوضع المكعبات، صعدت مركزاً لتصبح ثاني أكثر لعبة تنزيلاً على وجه الأرض، متقدمة على Roblox الثالثة وPUBG MOBILE الرابعة ولعبة فرز الحافلات Bus Fever Party! الخامسة. لعبتان من أكثر خمس ألعاب تنزيلاً في الشهر هما ألغاز لطيفة تتعلمها في عشر ثوانٍ — دليل على أن ألعاب الألغاز المجانية البسيطة والمُرضية ليست فئة صغيرة بل هي التيار الرئيسي.'), ('p', 'بلغ إجمالي التنزيلات عالمياً 3.47 مليار في نوفمبر، بانخفاض 4.5% عن الشهر السابق، وتصدّرت الهند بـ600 مليون تنزيل أي 17.3% من الإجمالي العالمي، تلتها الولايات المتحدة بنسبة 7.9% والبرازيل بنسبة 6.3%. وتشير Sensor Tower أيضاً إلى نمو قوي للألعاب ذات الطابع المحلي المألوف ثقافياً في جنوب آسيا وجنوب شرقها. والدرس لكل محبي الألعاب المجانية على الإنترنت واضح: انخفاض حواجز الدخول ينتصر. فاللعبة التي تُحمَّل فوراً وتعمل على هاتف متواضع وتشرح نفسها بنظرة واحدة تستطيع الوصول إلى مئات الملايين — ولهذا بالضبط تواصل ألعاب المتصفح وألعاب HTML5 النمو جنباً إلى جنب مع متاجر التطبيقات.'), ('h2', 'الفعاليات والذكرى السنوية والتعاونات تحرّك القوائم'), ('p', 'جاء أسرع نمو في الإيرادات من Pokémon GO، التي مزج احتفالها السنوي بين فعاليات حضورية في سنداي باليابان ومكسيكو سيتي وحدث عالمي ليومين في 14 و15 نوفمبر، تلته فعاليات جمع أخرى وحتى تعاون مع تطبيق تعليم اللغات Duolingo. وحلّت Honkai: Star Rail ثانية في نمو الإيرادات بعد تحديث كبير بشخصية محدودة جديدة، بينما جاءت Monster Hunter Outlanders ثالثة في أول شهر كامل لها بعد إطلاقها في 28 أكتوبر. وفي نمو التنزيلات تصدّرت PUBG MOBILE بتحديث شتوي مستوحى من الأساطير النوردية وتعاونين مع Bentley وGodzilla، وحلّت Fortnite خامسة بموسم جديد وتعاون مع One Piece وبطاقة موسيقية مصغرة.'), ('p', 'بعبارة أخرى، ألعاب الهاتف الحديثة خدمات حية: الذكرى السنوية والبطاقات الموسمية والتعاونات والفعاليات محدودة الوقت هي المحرك الذي يُبقي حتى العلامات العريقة في القمة. والخبر السار للاعبي المتصفح أن الأفكار نفسها — التحديات اليومية ومكافآت الاستمرارية والمواسم والزخارف القابلة للفتح — تعيش اليوم في الألعاب المجانية على الإنترنت أيضاً، بلا تنزيلات ضخمة ولا حسابات. يمكنك تلمّس هذا التصميم في {game:block-nova|Block Nova}، ردّنا على ظاهرة ألعاب المكعبات، أو مطاردة المجد في {game:snake-arena|Snake Arena}.'), ('h2', 'ماذا يعني نوفمبر 2026 للألعاب المجانية على الإنترنت؟'), ('p', 'تبرز ثلاثة اتجاهات. أولاً، اللعب المجاني هو ببساطة طريقة العالم في اللعب: 6.0 مليارات دولار تدفقت إلى ألعاب لا يكلّف تنزيلها شيئاً. ثانياً، الألغاز قوة عظمى — Royal Match بين الخمسة الأوائل إيراداً وBlock Blast! وBus Fever Party! بين الخمسة الأوائل تنزيلاً — لأنها تناسب كل عمر ولغة ودقيقة فراغ. ثالثاً، الاكتشاف عالمي وفوري: الهند والبرازيل وجنوب شرق آسيا تقود نمو التنزيلات، واللاعبون في كل مكان يتوقعون أكثر فأكثر أن ينقروا ويلعبوا بدل التثبيت والانتظار. وهذا بالضبط وعد ألعاب المتصفح بتقنية HTML5، وسبب استمرار بوابات الألعاب المجانية في جذب من يريد المتعة بلا احتكاك.'), ('p', 'سواء كنت تطارد رقماً قياسياً في لعبة مكعبات، أو تفرز الفاكهة ضد الساعة، أو تطابق الجواهر عبر مستويات المعبد، أو تتفوق على ثعابين منافسة في الساحة، فأنت جزء من الموجة نفسها التي أنتجت 3.47 مليار تنزيل في شهر واحد. تابع {articles|مقالاتنا اليومية عن الألعاب} لاكتشاف الترند المقبل، وتذكّر: أفضل الألعاب المجانية على الإنترنت في 2026 لا تحتاج تنزيلاً ولا حساباً ولا انتظاراً — فقط انقر والعب.'), ('h2', 'أسئلة شائعة'), ('p', 'كم أنفق اللاعبون على ألعاب الهاتف في نوفمبر 2026؟ تقدّر Sensor Tower أن إنفاق المستهلكين عالمياً على ألعاب الهاتف عبر App Store وGoogle Play بلغ 6.0 مليارات دولار في نوفمبر 2026، بانخفاض 3.8% عن أكتوبر، وساهمت الولايات المتحدة بنسبة 28.8% من الإجمالي.'), ('p', 'ما اللعبة الأكثر تنزيلاً في نوفمبر 2026؟ كانت Free Fire الأكثر تنزيلاً في العالم، تلتها لعبة المكعبات Block Blast! في المركز الثاني، ثم Roblox وPUBG MOBILE وBus Fever Party!. وبلغ إجمالي التنزيلات 3.47 مليار تصدّرتها الهند بـ600 مليون.'), ('p', 'هل يمكنني لعب ألعاب ألغاز مشابهة مجاناً دون تنزيل؟ نعم. ألعاب المكعبات والمطابقة الثلاثية والفرز الشبيهة بمتصدرات القوائم متاحة كألعاب مجانية على الإنترنت في GoPlayNova — تعمل Block Nova وJewel Quest وFruit Sort فوراً في متصفحك على الهاتف أو اللوحي أو الحاسوب، بلا تثبيت وبلا حساب.')]}, 'fr': {'title': 'Jeux mobiles en novembre 2026 : 6 milliards de dollars dépensés, 3,47 milliards de téléchargements, Roblox et Free Fire au sommet', 'excerpt': 'Le classement Sensor Tower de novembre 2026 révèle 6,0 milliards de dollars dépensés en jeux mobiles et 3,47 milliards de téléchargements en un seul mois. Roblox domine les revenus, Free Fire les téléchargements, et un simple puzzle de blocs prend la deuxième place — voici ce que cela signifie pour les jeux gratuits en ligne.', 'seo_title': 'Top jeux mobiles novembre 2026 : 6 milliards $, Roblox, Free Fire, Block Blast | Jeux gratuits en ligne', 'seo_desc': 'Sensor Tower : les jeux mobiles ont généré 6,0 milliards de dollars et 3,47 milliards de téléchargements en novembre 2026. Roblox premier en revenus, Free Fire en téléchargements, Block Blast n°2. Classements complets et jeux gratuits en ligne sans téléchargement.', 'body': [('p', "Si vous jouez à des jeux gratuits en ligne, à des jeux Android tendance ou à des jeux navigateur sur votre téléphone, novembre 2026 vient de livrer l'image la plus claire de l'endroit où le jeu vidéo vit vraiment. Selon les données App Performance Insights de Sensor Tower, publiées le 2 décembre 2026, les joueurs du monde entier ont dépensé 6,0 milliards de dollars en jeux mobiles sur l'App Store et Google Play rien qu'en novembre, et téléchargé pas moins de 3,47 milliards de jeux le même mois. Ce sont des estimations, hors boutiques Android tierces, mais le message est sans appel : le téléphone dans votre poche est devenu la plus grande machine de jeu de la planète, et les titres free-to-play que l'on lance en quelques secondes — le même esprit que les {cat:puzzle|jeux de puzzle gratuits} et les hits d'arcade de GoPlayNova — tirent toute l'industrie."), ('h2', 'Roblox domine les revenus, les puzzles suivent de près'), ('p', "Roblox a conservé sa place de jeu mobile le plus rentable au monde en novembre, porté par un flot constant de nouvelles expériences sur sa plateforme, des matchs de football inspirés des anime à un jeu d'horreur coopératif arrivé en version 1.0, sans oublier un événement de construction communautaire pour Thanksgiving. Derrière, Gossip Harbor est monté à la 2e place grâce à un calendrier d'événements limités, dont des festivités de fin d'année précoces et une collection de cartes de Noël. MONOPOLY GO! prend la troisième place en empruntant de célèbres franchises de divertissement pour des chasses au trésor et des défis coopératifs, tandis que Royal Match et Honor of Kings complètent le top cinq. Remarquez le schéma : trois des cinq plus gros revenus reposent sur un gameplay simple et immédiatement compréhensible — associer, fusionner, avancer sur un plateau — enveloppé d'événements saisonniers qui donnent envie de revenir chaque jour."), ('p', 'La géographie des dépenses est tout aussi parlante : les États-Unis représentent 28,8 % des revenus mondiaux des jeux mobiles en novembre, suivis par la Chine sur iOS uniquement avec 14,3 % et le Japon avec 12,6 %. Les dépenses totales ont reculé de 3,8 % par rapport à octobre, rappel que même un mois à 6 milliards connaît des moments plus calmes avant la ruée des fêtes. Pour les joueurs, la conclusion est réjouissante : les plus grands jeux du monde sont gratuits au départ, et les mêmes mécaniques de match-3 et de tri qui dominent les classements sont disponibles instantanément, sans installation, dans {game:jewel-quest|Jewel Quest} et {game:fruit-sort|Fruit Sort}.'), ('h2', 'Free Fire domine les téléchargements — et un puzzle de blocs est n°2'), ('p', "Les téléchargements racontent une histoire encore plus intéressante. Free Fire est resté le jeu mobile le plus téléchargé au monde en novembre, aidé par une campagne liée aux finales mondiales de la Free Fire World Series 2026 à Bangkok et une collaboration fin novembre avec la franchise Ben 10. Mais la vraie surprise est à la 2e place : Block Blast!, un paisible puzzle de placement de blocs, a gagné un rang pour devenir le deuxième jeu le plus téléchargé de la planète, devant Roblox troisième, PUBG MOBILE quatrième et le puzzle de tri Bus Fever Party! cinquième. Deux des cinq jeux les plus téléchargés du mois sont des puzzles doux qui s'apprennent en dix secondes — la preuve que les jeux de puzzle gratuits, simples et satisfaisants, ne sont pas une niche mais le courant dominant."), ('p', "Les téléchargements mondiaux ont atteint 3,47 milliards en novembre, en baisse de 4,5 % sur un mois, avec l'Inde en tête à 600 millions de téléchargements, soit 17,3 % du total mondial, suivie des États-Unis à 7,9 % et du Brésil à 6,3 %. Sensor Tower note aussi une forte croissance des jeux ancrés dans les cultures locales en Asie du Sud et du Sud-Est. La leçon pour tous les amateurs de jeux gratuits en ligne est claire : les barrières d'entrée basses gagnent. Un jeu qui se charge instantanément, tourne sur un téléphone modeste et s'explique d'un coup d'œil peut toucher des centaines de millions de joueurs — exactement pourquoi les jeux navigateur et HTML5 continuent de croître aux côtés des boutiques d'applications."), ('h2', 'Événements, anniversaires et collaborations font bouger les classements'), ('p', "La plus forte croissance de revenus de novembre revient à Pokémon GO, dont la célébration annuelle Wild Area a mêlé des événements en présentiel à Sendai, au Japon, et à Mexico, à un événement mondial de deux jours les 14 et 15 novembre, suivis d'autres événements de collection et même d'une collaboration avec l'application de langues Duolingo. Honkai: Star Rail est deuxième en croissance de revenus après une grande mise à jour avec un nouveau personnage limité, tandis que Monster Hunter Outlanders se classe troisième pour son premier mois complet après son lancement le 28 octobre. Côté croissance des téléchargements, PUBG MOBILE mène la danse avec une mise à jour hivernale inspirée de la mythologie nordique et des collaborations avec Bentley et Godzilla, et Fortnite se classe cinquième avec une nouvelle saison, une collaboration One Piece et un mini-pass musical."), ('p', "Autrement dit, les jeux mobiles modernes sont des services en direct : anniversaires, passes saisonniers, crossovers et événements limités sont le moteur qui maintient même les franchises vieilles de dix ans au sommet. La bonne nouvelle pour les joueurs sur navigateur, c'est que les mêmes idées — défis quotidiens, récompenses de fidélité, thèmes saisonniers et cosmétiques à débloquer — vivent désormais aussi dans les jeux gratuits en ligne, sans téléchargement de plusieurs gigaoctets ni compte. Vous sentirez ce design dans {game:block-nova|Block Nova}, notre réponse puzzle au phénomène Block Blast!, ou en chassant la gloire du classement dans {game:snake-arena|Snake Arena}."), ('h2', 'Ce que novembre 2026 signifie pour les jeux gratuits en ligne'), ('p', "Trois tendances ressortent. D'abord, le free-to-play est tout simplement la façon dont le monde joue : 6,0 milliards de dollars ont afflué vers des jeux gratuits à télécharger. Ensuite, les puzzles sont des puissances — Royal Match dans le top cinq des revenus, Block Blast! et Bus Fever Party! dans celui des téléchargements — car ils conviennent à tout âge, toute langue et toute minute libre. Enfin, la découverte est mondiale et instantanée : l'Inde, le Brésil et l'Asie du Sud-Est tirent la croissance des téléchargements, et les joueurs attendent de plus en plus de toucher et jouer plutôt qu'installer et attendre. C'est précisément la promesse du jeu navigateur HTML5, et la raison pour laquelle les portails de jeux gratuits en ligne continuent d'attirer ceux qui veulent le plaisir sans la friction."), ('p', "Alors, que vous chassiez un record dans un puzzle de blocs, triiez des fruits contre la montre, assortissiez des joyaux dans des niveaux de temple ou déjouiez des serpents rivaux dans l'arène, vous faites partie de la même vague qui a produit 3,47 milliards de téléchargements en un seul mois. Continuez à explorer nos {articles|articles quotidiens sur les jeux} pour la prochaine tendance, et souvenez-vous : les meilleurs jeux gratuits en ligne de 2026 ne demandent ni téléchargement, ni compte, ni attente — juste un toucher, et à vous de jouer."), ('h2', 'Questions fréquentes'), ('p', "Combien les joueurs ont-ils dépensé en jeux mobiles en novembre 2026 ? Sensor Tower estime que les dépenses mondiales des consommateurs en jeux mobiles sur l'App Store et Google Play ont atteint 6,0 milliards de dollars en novembre 2026, en baisse de 3,8 % par rapport à octobre, les États-Unis contribuant à hauteur de 28,8 % du total."), ('p', "Quel a été le jeu mobile le plus téléchargé en novembre 2026 ? Free Fire a été le jeu mobile le plus téléchargé au monde, suivi du puzzle de blocs Block Blast! à la 2e place, puis Roblox, PUBG MOBILE et Bus Fever Party!. Les téléchargements totaux ont atteint 3,47 milliards, menés par l'Inde avec 600 millions."), ('p', 'Puis-je jouer gratuitement à des puzzles similaires sans télécharger ? Oui. Les puzzles de blocs, les jeux match-3 et les jeux de tri comme ceux des classements sont disponibles en jeux gratuits en ligne sur GoPlayNova — Block Nova, Jewel Quest et Fruit Sort fonctionnent instantanément dans votre navigateur sur téléphone, tablette ou ordinateur, sans installation ni compte.')]}, 'es': {'title': 'Juegos móviles en noviembre de 2026: 6.000 millones de dólares gastados, 3.470 millones de descargas, Roblox y Free Fire en lo más alto', 'excerpt': 'Las clasificaciones de Sensor Tower de noviembre de 2026 muestran que los jugadores gastaron 6.000 millones de dólares en juegos móviles y descargaron 3.470 millones de títulos en un solo mes. Roblox lideró los ingresos, Free Fire las descargas, y un sencillo puzle de bloques quedó segundo: esto es lo que significa para los juegos gratis online.', 'seo_title': 'Top juegos móviles noviembre 2026: 6.000 M$, Roblox, Free Fire, Block Blast | Juegos gratis online', 'seo_desc': 'Sensor Tower: los juegos móviles generaron 6.000 millones de dólares y 3.470 millones de descargas en noviembre de 2026. Roblox primero en ingresos, Free Fire en descargas y Block Blast n.º 2. Clasificaciones completas y juegos gratis online sin descargar.', 'body': [('p', 'Si juegas a juegos gratis online, a juegos de Android de moda o a juegos de navegador en tu teléfono, noviembre de 2026 acaba de ofrecernos la imagen más clara de dónde vive realmente el videojuego. Según los datos de App Performance Insights de Sensor Tower, publicados el 2 de diciembre de 2026, los jugadores de todo el mundo gastaron 6.000 millones de dólares en juegos móviles en la App Store y Google Play solo en noviembre, y descargaron la asombrosa cifra de 3.470 millones de juegos en el mismo mes. Son estimaciones que excluyen tiendas Android de terceros, pero el mensaje es inconfundible: el teléfono de tu bolsillo es ya la mayor máquina de juegos del planeta, y los títulos free-to-play que se inician en segundos — el mismo espíritu que los {cat:puzzle|juegos de puzles gratis} y los éxitos arcade de GoPlayNova — impulsan toda la industria.'), ('h2', 'Roblox lidera los ingresos y los puzles le siguen de cerca'), ('p', 'Roblox conservó su posición como el juego móvil con mayores ingresos del mundo en noviembre, impulsado por un flujo constante de nuevas experiencias en su plataforma, desde partidos de fútbol inspirados en el anime hasta un juego de terror cooperativo que alcanzó su versión 1.0, además de un evento comunitario de construcción por Acción de Gracias. Detrás, Gossip Harbor subió al n.º 2 gracias a un calendario de eventos por tiempo limitado, con festividades navideñas anticipadas y una colección de cartas temática. MONOPOLY GO! fue tercero apoyándose en franquicias de entretenimiento famosas para búsquedas del tesoro y desafíos cooperativos, mientras que Royal Match y Honor of Kings completaron los cinco primeros. Fíjate en el patrón: tres de los cinco mayores ingresos se basan en una jugabilidad simple y comprensible al instante — combinar, fusionar, avanzar en un tablero — envuelta en eventos de temporada que dan motivos para volver cada día.'), ('p', 'La geografía del gasto es igual de reveladora: Estados Unidos representó el 28,8 % de los ingresos mundiales de juegos móviles en noviembre, seguido de China solo en iOS con un 14,3 % y Japón con un 12,6 %. El gasto total bajó un 3,8 % respecto a octubre, un recordatorio de que incluso un mes de 6.000 millones tiene momentos más tranquilos antes de la campaña de fin de año. Para los jugadores, la conclusión es amable: los juegos más grandes del mundo son gratis para empezar, y las mismas mecánicas de match-3 y clasificación que encabezan las listas de ingresos están disponibles al instante, sin instalación, en {game:jewel-quest|Jewel Quest} y {game:fruit-sort|Fruit Sort}.'), ('h2', 'Free Fire lidera las descargas — y un puzle de bloques es el n.º 2'), ('p', 'Las descargas cuentan una historia aún más interesante. Free Fire siguió siendo el juego móvil más descargado del mundo en noviembre, ayudado por una campaña vinculada a las finales mundiales de la Free Fire World Series 2026 en Bangkok y una colaboración a fin de mes con la franquicia Ben 10. Pero la verdadera sorpresa está en el n.º 2: Block Blast!, un tranquilo puzle de colocación de bloques, subió un puesto hasta convertirse en el segundo juego más descargado del planeta, por delante de Roblox tercero, PUBG MOBILE cuarto y el puzle de clasificación Bus Fever Party! quinto. Dos de los cinco juegos más descargados del mes son puzles suaves que se aprenden en diez segundos: la prueba de que los juegos de puzles gratis, simples y satisfactorios, no son un nicho sino la corriente principal.'), ('p', 'Las descargas mundiales alcanzaron 3.470 millones en noviembre, un 4,5 % menos que el mes anterior, con la India a la cabeza con 600 millones de descargas, el 17,3 % del total mundial, seguida de Estados Unidos con un 7,9 % y Brasil con un 6,3 %. Sensor Tower también destaca el fuerte crecimiento de juegos con raíces culturales locales en el sur y sureste de Asia. La lección para quienes aman los juegos gratis online es clara: ganan las barreras de entrada bajas. Un juego que carga al instante, funciona en un teléfono modesto y se explica de un vistazo puede llegar a cientos de millones de jugadores, exactamente la razón por la que los juegos de navegador y HTML5 siguen creciendo junto a las tiendas de aplicaciones.'), ('h2', 'Eventos, aniversarios y colaboraciones mueven las clasificaciones'), ('p', 'El mayor crecimiento de ingresos de noviembre fue para Pokémon GO, cuya celebración anual Wild Area combinó eventos presenciales en Sendai, Japón, y Ciudad de México con un evento global de dos días el 14 y 15 de noviembre, seguidos de más eventos de colección e incluso una colaboración con la aplicación de idiomas Duolingo. Honkai: Star Rail fue segundo en crecimiento de ingresos tras una gran actualización con un nuevo personaje limitado, mientras que Monster Hunter Outlanders quedó tercero en su primer mes completo tras lanzarse el 28 de octubre. En crecimiento de descargas, PUBG MOBILE lideró con una actualización invernal de mitología nórdica y colaboraciones con Bentley y Godzilla, y Fortnite fue quinto con una nueva temporada, una colaboración con One Piece y un minipase musical.'), ('p', 'En otras palabras, los juegos móviles modernos son servicios en vivo: aniversarios, pases de temporada, cruces de franquicias y eventos limitados son el motor que mantiene en lo más alto incluso a marcas con una década de historia. La buena noticia para los jugadores de navegador es que las mismas ideas — desafíos diarios, recompensas por racha, temas de temporada y cosméticos desbloqueables — ya viven también en los juegos gratis online, sin descargas de varios gigas ni cuentas. Puedes sentir ese diseño en {game:block-nova|Block Nova}, nuestra respuesta al fenómeno Block Blast!, o perseguir la gloria en {game:snake-arena|Snake Arena}.'), ('h2', 'Qué significa noviembre de 2026 para los juegos gratis online'), ('p', 'Destacan tres tendencias. Primera: el free-to-play es simplemente la forma en que juega el mundo; 6.000 millones de dólares fluyeron hacia juegos que no cuestan nada descargar. Segunda: los puzles son una potencia — Royal Match entre los cinco primeros en ingresos, Block Blast! y Bus Fever Party! entre los cinco primeros en descargas — porque encajan con cualquier edad, idioma y minuto libre. Tercera: el descubrimiento es global e instantáneo; la India, Brasil y el sureste asiático impulsan el crecimiento de descargas, y los jugadores esperan cada vez más tocar y jugar en lugar de instalar y esperar. Esa es precisamente la promesa del juego en navegador con HTML5, y la razón por la que los portales de juegos gratis online siguen atrayendo a quienes quieren diversión sin fricción.'), ('p', 'Así que tanto si persigues un récord en un puzle de bloques, clasificas fruta contrarreloj, combinas joyas en niveles de templo o superas a serpientes rivales en la arena, formas parte de la misma ola que produjo 3.470 millones de descargas en un solo mes. Sigue explorando nuestros {articles|artículos diarios de juegos} para conocer la próxima tendencia y recuerda: los mejores juegos gratis online de 2026 no necesitan descarga, ni cuenta, ni espera; solo toca y juega.'), ('h2', 'Preguntas frecuentes'), ('p', '¿Cuánto gastaron los jugadores en juegos móviles en noviembre de 2026? Sensor Tower estima que el gasto mundial de los consumidores en juegos móviles en la App Store y Google Play alcanzó 6.000 millones de dólares en noviembre de 2026, un 3,8 % menos que en octubre, con Estados Unidos aportando el 28,8 % del total.'), ('p', '¿Cuál fue el juego móvil más descargado en noviembre de 2026? Free Fire fue el juego móvil más descargado del mundo, seguido del puzle de bloques Block Blast! en el n.º 2, y después Roblox, PUBG MOBILE y Bus Fever Party!. Las descargas totales llegaron a 3.470 millones, lideradas por la India con 600 millones.'), ('p', '¿Puedo jugar gratis a puzles similares sin descargar? Sí. Los puzles de bloques, los juegos match-3 y los de clasificación como los de las listas están disponibles como juegos gratis online en GoPlayNova: Block Nova, Jewel Quest y Fruit Sort funcionan al instante en tu navegador en teléfono, tableta u ordenador, sin instalación ni cuenta.')]}, 'pt': {'title': 'Jogos mobile em novembro de 2026: US$ 6 bilhões gastos, 3,47 bilhões de downloads, Roblox e Free Fire no topo', 'excerpt': 'Os rankings da Sensor Tower de novembro de 2026 mostram que os jogadores gastaram US$ 6,0 bilhões em jogos mobile e baixaram 3,47 bilhões de títulos em um único mês. Roblox liderou a receita, Free Fire os downloads, e um simples quebra-cabeça de blocos ficou em segundo — veja o que isso significa para os jogos grátis online.', 'seo_title': 'Top jogos mobile novembro 2026: US$ 6 bilhões, Roblox, Free Fire, Block Blast | Jogos grátis online', 'seo_desc': 'Sensor Tower: os jogos mobile renderam US$ 6,0 bilhões e 3,47 bilhões de downloads em novembro de 2026. Roblox primeiro em receita, Free Fire em downloads e Block Blast em 2.º. Rankings completos e jogos grátis online sem baixar.', 'body': [('p', 'Se você joga jogos grátis online, jogos Android em alta ou jogos de navegador no celular, novembro de 2026 acaba de entregar o retrato mais claro de onde os games realmente vivem. Segundo os dados do App Performance Insights da Sensor Tower, publicados em 2 de dezembro de 2026, jogadores do mundo todo gastaram US$ 6,0 bilhões em jogos mobile na App Store e no Google Play só em novembro, e baixaram impressionantes 3,47 bilhões de jogos no mesmo mês. São estimativas que excluem lojas Android de terceiros, mas a mensagem é inequívoca: o celular no seu bolso é hoje a maior máquina de jogos do planeta, e os títulos free-to-play que começam em segundos — o mesmo espírito dos {cat:puzzle|jogos de quebra-cabeça grátis} e dos sucessos arcade do GoPlayNova — movem toda a indústria.'), ('h2', 'Roblox lidera a receita e os quebra-cabeças vêm logo atrás'), ('p', 'O Roblox manteve a posição de jogo mobile de maior receita do mundo em novembro, impulsionado por um fluxo constante de novas experiências em sua plataforma, de partidas de futebol inspiradas em anime a um jogo de terror cooperativo que chegou à versão 1.0, além de um evento comunitário de construção no Dia de Ação de Graças. Atrás dele, Gossip Harbor subiu para o 2.º lugar graças a um calendário de eventos por tempo limitado, com festividades de fim de ano antecipadas e uma coleção de cartas de Natal. MONOPOLY GO! ficou em terceiro ao pegar franquias famosas de entretenimento para caças ao tesouro e desafios cooperativos, enquanto Royal Match e Honor of Kings completaram os cinco primeiros. Repare no padrão: três dos cinco maiores faturamentos se baseiam em jogabilidade simples e compreensível na hora — combinar, fundir, avançar em tabuleiro — embrulhada em eventos sazonais que dão motivo para voltar todos os dias.'), ('p', 'A geografia dos gastos é igualmente reveladora: os Estados Unidos responderam por 28,8% da receita mundial de jogos mobile em novembro, seguidos pela China apenas no iOS, com 14,3%, e pelo Japão, com 12,6%. Os gastos totais caíram 3,8% em relação a outubro, um lembrete de que até um mês de US$ 6 bilhões tem momentos mais calmos antes da corrida das festas. Para os jogadores, a conclusão é simpática: os maiores jogos do mundo são grátis para começar, e as mesmas mecânicas de match-3 e classificação que lideram os rankings de receita estão disponíveis na hora, sem instalação, em {game:jewel-quest|Jewel Quest} e {game:fruit-sort|Fruit Sort}.'), ('h2', 'Free Fire lidera os downloads — e um quebra-cabeça de blocos é o 2.º'), ('p', 'Os downloads contam uma história ainda mais interessante. Free Fire continuou sendo o jogo mobile mais baixado do mundo em novembro, ajudado por uma campanha ligada às finais mundiais da Free Fire World Series 2026 em Bangkok e por uma colaboração no fim do mês com a franquia Ben 10. Mas a verdadeira surpresa está no 2.º lugar: Block Blast!, um tranquilo quebra-cabeça de posicionar blocos, subiu uma posição e se tornou o segundo jogo mais baixado do planeta, à frente de Roblox em terceiro, PUBG MOBILE em quarto e do quebra-cabeça de classificação Bus Fever Party! em quinto. Dois dos cinco jogos mais baixados do mês são quebra-cabeças suaves que se aprendem em dez segundos — prova de que jogos de quebra-cabeça grátis, simples e satisfatórios, não são um nicho, mas a corrente principal.'), ('p', 'Os downloads mundiais chegaram a 3,47 bilhões em novembro, queda de 4,5% no mês, com a Índia na liderança com 600 milhões de downloads, ou 17,3% do total mundial, seguida pelos Estados Unidos com 7,9% e pelo Brasil com 6,3%. A Sensor Tower também destaca o forte crescimento de jogos com raízes culturais locais no sul e sudeste da Ásia. A lição para quem ama jogos grátis online é clara: barreiras de entrada baixas vencem. Um jogo que carrega na hora, roda num celular modesto e se explica num relance pode alcançar centenas de milhões de jogadores — exatamente por isso os jogos de navegador e HTML5 continuam crescendo ao lado das lojas de aplicativos.'), ('h2', 'Eventos, aniversários e colaborações movimentam os rankings'), ('p', 'O maior crescimento de receita de novembro veio de Pokémon GO, cuja celebração anual Wild Area misturou eventos presenciais em Sendai, no Japão, e na Cidade do México com um evento global de dois dias em 14 e 15 de novembro, seguidos de mais eventos de coleção e até uma colaboração com o aplicativo de idiomas Duolingo. Honkai: Star Rail foi o segundo em crescimento de receita após uma grande atualização com um novo personagem limitado, enquanto Monster Hunter Outlanders ficou em terceiro em seu primeiro mês completo após o lançamento em 28 de outubro. No crescimento de downloads, PUBG MOBILE liderou com uma atualização de inverno inspirada na mitologia nórdica e colaborações com Bentley e Godzilla, e Fortnite ficou em quinto com uma nova temporada, colaboração com One Piece e um minipasse musical.'), ('p', 'Em outras palavras, os jogos mobile modernos são serviços ao vivo: aniversários, passes de temporada, crossovers e eventos limitados são o motor que mantém até franquias com uma década de história no topo. A boa notícia para quem joga no navegador é que as mesmas ideias — desafios diários, recompensas por sequência, temas sazonais e cosméticos desbloqueáveis — já vivem também nos jogos grátis online, sem downloads de vários gigabytes nem conta. Você sente esse design em {game:block-nova|Block Nova}, nossa resposta ao fenômeno Block Blast!, ou perseguindo a glória em {game:snake-arena|Snake Arena}.'), ('h2', 'O que novembro de 2026 significa para os jogos grátis online'), ('p', 'Três tendências se destacam. Primeiro, o free-to-play é simplesmente a forma como o mundo joga: US$ 6,0 bilhões fluíram para jogos que não custam nada para baixar. Segundo, os quebra-cabeças são uma potência — Royal Match entre os cinco primeiros em receita, Block Blast! e Bus Fever Party! entre os cinco primeiros em downloads — porque combinam com qualquer idade, idioma e minuto livre. Terceiro, a descoberta é global e instantânea: Índia, Brasil e sudeste asiático puxam o crescimento dos downloads, e os jogadores esperam cada vez mais tocar e jogar em vez de instalar e esperar. Essa é exatamente a promessa dos jogos de navegador em HTML5, e o motivo pelo qual os portais de jogos grátis online continuam atraindo quem quer diversão sem fricção.'), ('p', 'Então, seja perseguindo um recorde num quebra-cabeça de blocos, classificando frutas contra o relógio, combinando joias em fases de templo ou superando cobras rivais na arena, você faz parte da mesma onda que produziu 3,47 bilhões de downloads em um único mês. Continue explorando nossos {articles|artigos diários sobre jogos} para a próxima tendência e lembre-se: os melhores jogos grátis online de 2026 não precisam de download, conta nem espera — é só tocar e jogar.'), ('h2', 'Perguntas frequentes'), ('p', 'Quanto os jogadores gastaram em jogos mobile em novembro de 2026? A Sensor Tower estima que os gastos mundiais dos consumidores com jogos mobile na App Store e no Google Play chegaram a US$ 6,0 bilhões em novembro de 2026, queda de 3,8% em relação a outubro, com os Estados Unidos contribuindo com 28,8% do total.'), ('p', 'Qual foi o jogo mobile mais baixado em novembro de 2026? Free Fire foi o jogo mobile mais baixado do mundo, seguido pelo quebra-cabeça de blocos Block Blast! em 2.º lugar, depois Roblox, PUBG MOBILE e Bus Fever Party!. Os downloads totais chegaram a 3,47 bilhões, liderados pela Índia com 600 milhões.'), ('p', 'Posso jogar quebra-cabeças parecidos de graça sem baixar? Sim. Quebra-cabeças de blocos, jogos match-3 e de classificação como os dos rankings estão disponíveis como jogos grátis online no GoPlayNova — Block Nova, Jewel Quest e Fruit Sort funcionam na hora no seu navegador no celular, tablet ou computador, sem instalação e sem conta.')]}}},
 {'slug': 'candy-crush-15-billion-match-3-games-2026',
  'date': '2026-12-12',
  'hero': 'candy-crush-15-billion-match-3-hero.webp',
