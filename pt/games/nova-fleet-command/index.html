@@ -147,6 +147,12 @@
 #statusRow{display:flex;gap:6px;align-items:stretch}
 #statusRow .cap{flex:1;justify-content:center;font-size:14px}
 </style>
+<style id="gpn-lp-guard">/* GoPlayNova long-press guard: holding buttons/HUD/board must never open the Android copy/selection callout (inline so a cached shared stylesheet cannot lose it) */
+#stage,#stage *,.game-wrap,.game-wrap *,#frame,#frame *,#wrap,#wrap *,.rally-wrap,.rally-wrap *{-webkit-user-select:none!important;user-select:none!important;-webkit-touch-callout:none!important;-webkit-tap-highlight-color:transparent}
+#stage img,.game-wrap img,#frame img,#wrap img,.rally-wrap img{-webkit-user-drag:none}
+#stage input,#stage textarea,.game-wrap input,.game-wrap textarea,#frame input,#frame textarea{-webkit-user-select:text!important;user-select:text!important;-webkit-touch-callout:default!important}
+</style>
+<script id="gpn-lp-guard-js">(function(){var S="#stage,.game-wrap,#frame,#wrap,.rally-wrap";["contextmenu","selectstart","dragstart"].forEach(function(ev){document.addEventListener(ev,function(e){var t=e.target;if(t&&t.closest&&!t.closest("input,textarea,[contenteditable]")&&t.closest(S))e.preventDefault();},true);});})();</script>
 </head>
 <body>
 <div class="game-wrap">
