@@ -890,7 +890,7 @@ def card(g, lang, from_dir, lazy=True):
          thumb_variant_url(slug, from_dir, "card-sm"),
          thumb_variant_url(slug, from_dir, "card-sm"),
          thumb_variant_url(slug, from_dir, "card"), img,
-         esc("%s — %s" % (title, desc[lang])), ' loading="lazy" fetchpriority="low"' if lazy else "",
+         esc("%s — %s" % (title, desc[lang])), ' loading="lazy" fetchpriority="low"' if lazy else ' fetchpriority="high"',
          ribbon, href, esc(title), stars_html(stars), esc(desc[lang]),
          esc(CATS[cats[0]][2][lang]), slug, esc(UI[lang]["plays"]))
 
@@ -1333,7 +1333,7 @@ def build_category(lang, cat):
                 tags.append(t)
     chips = "".join('<button class="chip" type="button" data-filter="%s">%s</button>'
                     % (esc(t.lower()), esc(t)) for t in tags[:10])
-    grid = "".join(card(g, lang, from_dir) for g in games)
+    grid = "".join(card(g, lang, from_dir, lazy=i >= 4) for i, g in enumerate(games))
     faq = "".join("<h3>%s</h3><p>%s</p>" % (esc(q), esc(a)) for q, a in [
         (ui["faq_q1"].format(cat=names[lang]), descs[lang]),
         (ui["faq_q2"], ui["faq_a2"]), (ui["faq_q3"], ui["faq_a3"]), (ui["faq_q4"], ui["faq_a4"])])
@@ -1348,7 +1348,7 @@ def build_category(lang, cat):
     <div class="collage" aria-hidden="true">{collage}</div>
   </section>
   <div class="chips chips-scroll" id="tagChips">{chips}</div>
-  <section class="section"><div class="grid" id="catGrid">{grid}</div></section>
+  <section class="section"><h2 class="sr-only">{esc(names[lang])}</h2><div class="grid" id="catGrid">{grid}</div></section>
   <section class="seo-card"><h2>{esc(ui['faq_h'].format(cat=names[lang]))}</h2>{faq}</section>
 </main>
 {footer(lang, from_dir)}
@@ -1513,7 +1513,7 @@ def build_all_games(lang):
     head = article_head(lang, from_dir, equiv, ui["all_title"], ui["all_desc"], og_img, ld)
     chips = "".join('<a class="chip" href="%s">%s</a>' % (rel(from_dir, cat_dir(lang, c)), esc(CATS[c][2][lang]))
                     for c in CAT_ORDER if cat_games(c))
-    grid = "".join(card(g, lang, from_dir) for g in GAMES)
+    grid = "".join(card(g, lang, from_dir, lazy=i >= 4) for i, g in enumerate(GAMES))
     faq = "".join("<h3>%s</h3><p>%s</p>" % (esc(q), esc(a)) for q, a in [
         (ui["all_q1"], ui["all_a1"]), (ui["all_q2"], ui["all_a2"]),
         (ui["all_q3"], ui["all_a3"]), (ui["faq_q4"], ui["faq_a4"])])

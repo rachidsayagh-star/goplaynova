@@ -399,3 +399,4 @@ html:fullscreen .game-wrap{min-height:100dvh!important;height:100dvh!important;p
 .fav-btn.on{background:#e11d48;border-color:#fb7185;color:#fff}
 .fav-btn:focus-visible{outline:2px solid var(--cyan-soft,#22d3ee);outline-offset:2px}
 .gpn-personal{margin-top:6px}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
