@@ -1681,7 +1681,16 @@ def main():
             patch_game_page(lang, g[0])
     n = build_sitemap()
     print("portal built: 5 homes, %d category pages, %d legal, %d game pages, sitemap %d urls"
-          % (len(CAT_ORDER) * 3, len(LEGAL_PAGES) * 3, len(GAMES) * 3, n))
+          % (len(CAT_ORDER) * 5, len(LEGAL_PAGES) * 5, len(GAMES) * 5, n))
+    # Root-cause guard (2026-12-13, 373 stale-count violations at 109 games
+    # from partial textual publishes): a build is not done until the counts
+    # guard passes on the whole tree. Textual per-game patches that bypass
+    # this generator must run tools/check_counts.py themselves pre-publish.
+    import subprocess, sys
+    guard = os.path.join(os.path.dirname(os.path.abspath(__file__)), "check_counts.py")
+    rc = subprocess.call([sys.executable, guard])
+    if rc != 0:
+        raise SystemExit("COUNTS GUARD FAILED after build - do not publish")
 
 if __name__ == "__main__":
     main()
