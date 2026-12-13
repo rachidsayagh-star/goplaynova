@@ -36,7 +36,7 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "O que torna uma peça livre em Mahjong Temple?", "acceptedAnswer": {"@type": "Answer", "text": "Uma peça é livre quando nenhuma peça a cobre e pelo menos um dos lados, esquerdo ou direito, está aberto. Só peças livres podem ser combinadas. Peças brilhantes são livres; peças escuras estão bloqueadas, e tocar numa explica porquê."}}, {"@type": "Question", "name": "Os 120 tabuleiros são mesmo todos resolúveis?", "acceptedAnswer": {"@type": "Answer", "text": "Sim. Cada tabuleiro é construído por geração inversa: os pares são colocados na ordem exata em que podem ser retirados, por isso existe sempre uma sequência completa de limpeza. O templo diário e cada baralho usam a mesma garantia."}}, {"@type": "Question", "name": "O que acontece se não restarem pares?", "acceptedAnswer": {"@type": "Answer", "text": "Nunca fica preso. Quando não resta nenhum par livre idêntico, Baralhar torna-se grátis e redistribui as faces restantes por geração inversa, garantindo que o tabuleiro ainda pode ser limpo. Desfazer também está sempre disponível."}}, {"@type": "Question", "name": "Mahjong Temple é grátis?", "acceptedAnswer": {"@type": "Answer", "text": "Sim: é um mahjong solitário grátis online que funciona no navegador em telemóvel, tablet e computador. Sem descarregar e sem conta; o progresso, as estrelas e os desbloqueios ficam guardados no seu dispositivo."}}]}</script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-JJ5V0YMNY5');(function(){var done=false;function load(){if(done)return;done=true;var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-JJ5V0YMNY5';document.head.appendChild(s);}function arm(){if('requestIdleCallback' in window)requestIdleCallback(load,{timeout:3000});else setTimeout(load,1500);}if(document.readyState==='complete')arm();else window.addEventListener('load',arm);['pointerdown','keydown','touchstart'].forEach(function(e){window.addEventListener(e,load,{once:true,passive:true});});})();</script>
 <script>(function(){try{if(localStorage.getItem('gpn-theme')==='light'){document.documentElement.setAttribute('data-theme','light');var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute('content','#f3f5ff');}}catch(e){}})();</script>
-<link rel="stylesheet" href="../../../assets/css/style.css?v=2a86200c">
+<link rel="stylesheet" href="../../../assets/css/style.css?v=bd1e8c40">
 <style>
 *{box-sizing:border-box}body{margin:0}
 .game-wrap{max-width:1060px;margin:0 auto;padding:10px 16px 16px;display:flex;flex-direction:column;min-height:100dvh}
@@ -152,7 +152,7 @@
 @keyframes fall{to{transform:translateY(110vh) rotate(340deg);opacity:.15}}
 @media (max-width:380px){.menu-grid .big-btn{font-size:12.5px}.hud .cap{font-size:11.5px;padding:3px 7px}}
 </style>
-<script src="../../../assets/js/gpn-pause.js?v=7f2fd055"></script>
+<script src="../../../assets/js/gpn-pause.js?v=0ca80dda"></script>
 <link rel="icon" href="../../../favicon.ico" sizes="48x48">
 <link rel="icon" href="../../../assets/images/ui/favicon-32.png" sizes="32x32" type="image/png">
 <link rel="icon" href="../../../assets/images/ui/favicon-16.png" sizes="16x16" type="image/png">
@@ -690,7 +690,7 @@ if(q.get("qa")==="win"){save.onboarded=true;startBoard("level",1);$("splash").cl
 if(q.get("qa")){save.onboarded=true;$("onboard").style.display="none";}
 })();
 </script>
-<script src="../../../assets/js/portal.js?v=2ffd0220"></script>
+<script src="../../../assets/js/portal.js?v=909a11ae"></script>
 <script id="gpn-fs-exit">(function(){var leaving=false;window.__gpnFsExitBack=function(b){if(!document.fullscreenElement)return false;leaving=true;var home=(b.dataset&&b.dataset.home)||b.getAttribute('href')||'../../';var done=false,go=function(){if(!done){done=true;location.href=home}};try{var p=document.exitFullscreen();if(p&&p.then){p.then(go,go);setTimeout(go,450)}else go()}catch(_){go()}return true};document.addEventListener('click',function(e){var f=e.target.closest&&e.target.closest('#fsBtn');if(f&&document.fullscreenElement){e.preventDefault();e.stopPropagation();try{document.exitFullscreen()}catch(_){}return}var b=e.target.closest&&e.target.closest('#backBtn');if(!b||!document.fullscreenElement)return;e.preventDefault();e.stopPropagation();window.__gpnFsExitBack(b)},true);document.addEventListener('fullscreenchange',function(){if(document.fullscreenElement){try{window.history.pushState({gpnFs:1},'')}catch(_){}}else if(!leaving&&window.history.state&&window.history.state.gpnFs){leaving=true;window.history.back();setTimeout(function(){leaving=false},300)}});window.addEventListener('popstate',function(){if(document.fullscreenElement){leaving=true;try{document.exitFullscreen()}catch(_){}setTimeout(function(){leaving=false},300)}})})();</script>
 </body>
 </html>
