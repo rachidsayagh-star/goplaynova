@@ -889,13 +889,27 @@ function pointerAngle(e) {
   var cue = balls[0];
   return Math.atan2(y - cue.y, x - cue.x);
 }
-var aiming = false;
+var aiming = false, aimAnchor = null;
+/* Strict touch (Rachid 2026-12-13): touchstart only anchors — it never moves
+   the aim. Aim follows the drag after a dead-zone, smoothed, and touches
+   right on the cue ball are ignored so the finger never hides it. */
 $("tableWrap").addEventListener("pointerdown", function (e) {
   if (moving || (mode === "vs" && turn !== "player")) return;
-  aiming = true; angle = pointerAngle(e); drawGuide(); e.preventDefault();
+  aiming = true; aimAnchor = { x: e.clientX, y: e.clientY }; e.preventDefault();
 });
-window.addEventListener("pointermove", function (e) { if (aiming) { angle = pointerAngle(e); drawGuide(); } });
-window.addEventListener("pointerup", function () { aiming = false; });
+window.addEventListener("pointermove", function (e) {
+  if (!aiming || !aimAnchor) return;
+  if (Math.hypot(e.clientX - aimAnchor.x, e.clientY - aimAnchor.y) < 8) return;
+  var rect = $("tableWrap").getBoundingClientRect();
+  var x = (e.clientX - rect.left) / rect.width * POOL.W;
+  var y = (e.clientY - rect.top) / rect.height * POOL.H;
+  if (Math.hypot(x - balls[0].x, y - balls[0].y) < 46) return;
+  var target = pointerAngle(e);
+  var d = ((target - angle + Math.PI * 3) % (Math.PI * 2)) - Math.PI;
+  angle += d * 0.45; drawGuide();
+});
+window.addEventListener("pointerup", function () { aiming = false; aimAnchor = null; });
+window.addEventListener("pointercancel", function () { aiming = false; aimAnchor = null; });
 $("fineL").onclick = function () { angle -= 0.006; sfx("select"); drawGuide(); };
 $("fineR").onclick = function () { angle += 0.006; sfx("select"); drawGuide(); };
 var SPINS = ["none", "top", "back", "left", "right"];

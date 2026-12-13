@@ -527,13 +527,19 @@ function endVisitVs(announce){visit=[];clearStuck();
   },res.darts.length*420+250);
  },700);}
 // aiming drag
-var dragging=false;
-function setAim(e){var r=square.getBoundingClientRect();
- aim.x=Math.max(-1.05,Math.min(1.05,((e.clientX-r.left)/r.width-0.5)*2));
- aim.y=Math.max(-1.05,Math.min(1.05,((e.clientY-r.top)/r.height-0.5)*2));}
-wrap.addEventListener("pointerdown",function(e){dragging=true;setAim(e);});
+var dragging=false,dragAnchor=null;
+/* Strict touch: touchstart only anchors — aim moves relatively with the
+   drag after a dead-zone, smoothed, so it never jumps under the finger. */
+function setAim(e){if(!dragAnchor)return;var r=square.getBoundingClientRect();
+ var dx=e.clientX-dragAnchor.x,dy=e.clientY-dragAnchor.y;
+ if(Math.hypot(dx,dy)<6)return;
+ var tx=Math.max(-1.05,Math.min(1.05,dragAnchor.ax+dx/r.width*2));
+ var ty=Math.max(-1.05,Math.min(1.05,dragAnchor.ay+dy/r.height*2));
+ aim.x+=(tx-aim.x)*0.65;aim.y+=(ty-aim.y)*0.65;}
+wrap.addEventListener("pointerdown",function(e){dragging=true;dragAnchor={x:e.clientX,y:e.clientY,ax:aim.x,ay:aim.y};});
 wrap.addEventListener("pointermove",function(e){if(dragging)setAim(e);});
-window.addEventListener("pointerup",function(){dragging=false;});
+window.addEventListener("pointerup",function(){dragging=false;dragAnchor=null;});
+window.addEventListener("pointercancel",function(){dragging=false;dragAnchor=null;});
 $("throwBtn").addEventListener("click",throwDart);
 $("hintBtn").addEventListener("click",function(){if(steady)return;
  if(save.coins<30){msg(S.not_enough);snd("bad");return;}

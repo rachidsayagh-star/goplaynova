@@ -571,8 +571,17 @@ function draw(){
 function toGameX(e){var r=canvas.getBoundingClientRect();
  var s=Math.min(r.width/C.W,r.height/C.H);var ox=(r.width-C.W*s)/2;
  return (e.clientX-r.left-ox)/s;}
-canvas.addEventListener("pointerdown",function(e){pointerDown=true;downAt=Date.now();movedDist=0;pointerX=toGameX(e);canvas.setPointerCapture&&canvas.setPointerCapture(e.pointerId);});
-canvas.addEventListener("pointermove",function(e){var x=toGameX(e);if(pointerX!==null)movedDist+=Math.abs(x-pointerX);pointerX=x;});
+/* Strict touch: paddle never jumps to the finger on touchstart — drag is
+   relative to an anchor with a dead-zone (finger stays off the paddle).
+   Mouse hover still steers on desktop. */
+var dragAnchorX=null,dragPaddle0=null,lastMoveX=null;
+canvas.addEventListener("pointerdown",function(e){pointerDown=true;downAt=Date.now();movedDist=0;dragAnchorX=toGameX(e);lastMoveX=dragAnchorX;dragPaddle0=(R&&R.st)?R.st.paddleX:(pointerX===null?dragAnchorX:pointerX);canvas.setPointerCapture&&canvas.setPointerCapture(e.pointerId);});
+canvas.addEventListener("pointermove",function(e){var x=toGameX(e);
+ if(e.pointerType==="mouse"&&!pointerDown){pointerX=x;return;}
+ if(!pointerDown||dragAnchorX===null)return;
+ movedDist+=Math.abs(x-lastMoveX);lastMoveX=x;
+ var dx=x-dragAnchorX;
+ if(Math.abs(dx)>4)pointerX=dragPaddle0+dx;});
 canvas.addEventListener("pointerup",function(e){pointerDown=false;
  if(R&&Date.now()-downAt<350&&movedDist<24){tryLaunch();}});
 function tryLaunch(){if(!R||R.paused)return;var st=R.st;

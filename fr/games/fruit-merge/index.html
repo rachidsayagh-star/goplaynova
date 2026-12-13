@@ -1247,23 +1247,28 @@ function canvasPos(evt) {
   const cy = evt.touches ? evt.touches[0].clientY : evt.clientY;
   return { x: (cx - r.left) * W / r.width, y: (cy - r.top) * H / r.height };
 }
-let pointerDown = false;
+let pointerDown = false, dragAnchor = null;
+/* Strict touch: touchstart only anchors — the dropper never jumps to the
+   finger. Relative drag with dead-zone; release drops at the last move
+   sample so lift-off jitter cannot shift the drop. Mouse hover aims. */
 canvas.addEventListener("pointermove", e => {
-  const p = canvasPos(e);
-  aimX = p.x;
+  if (e.pointerType === "mouse" && !pointerDown) { aimX = canvasPos(e).x; return; }
+  if (!pointerDown || !dragAnchor) return;
+  const r = canvas.getBoundingClientRect();
+  const dx = (e.clientX - dragAnchor.x) * W / r.width;
+  if (Math.abs(dx) < 6) return;
+  aimX = Math.max(BOX.x0, Math.min(BOX.x1, dragAnchor.a0 + dx));
 });
 canvas.addEventListener("pointerdown", e => {
   e.preventDefault();
   const p = canvasPos(e);
-  aimX = p.x;
   if (targeting) { removeFruitAt(p); return; }
   pointerDown = true;
+  dragAnchor = { x: e.clientX, a0: aimX };
 });
 canvas.addEventListener("pointerup", e => {
   if (!pointerDown) return;
-  pointerDown = false;
-  const p = canvasPos(e);
-  aimX = p.x;
+  pointerDown = false; dragAnchor = null;
   doDrop();
 });
 canvas.addEventListener("pointercancel", () => { pointerDown = false; });

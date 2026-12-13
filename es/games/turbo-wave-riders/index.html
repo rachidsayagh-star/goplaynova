@@ -743,8 +743,9 @@ function init(){
   canvas.addEventListener("pointerdown",e=>{dragX=e.clientX;try{canvas.setPointerCapture(e.pointerId);}catch(err){}e.preventDefault();});
   canvas.addEventListener("pointermove",e=>{
     if(dragX===null)return;
-    const dx=e.clientX-dragX;
-    input.steer=Math.max(-1,Math.min(1,dx/46));
+    const dx=e.clientX-dragX; /* strict touch: dead-zone + smoothing */
+    const t=Math.abs(dx)<7?0:Math.max(-1,Math.min(1,(dx-Math.sign(dx)*7)/46));
+    input.steer+=(t-input.steer)*0.6;
   });
   const endDrag=()=>{dragX=null;input.steer=0;};
   canvas.addEventListener("pointerup",endDrag);

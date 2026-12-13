@@ -329,7 +329,12 @@ cv.addEventListener("pointermove",e=>{if(swipe)swipe.pts.push(toLogical(e))});
 cv.addEventListener("pointerup",e=>{if(!swipe||phase!=="aim"){swipe=null;return}
  const pts=swipe.pts,dt=Math.max(60,performance.now()-swipe.t0);swipe=null;
  if(pts.length<2)return;
- const a=pts[0],b=pts[pts.length-1],dx=b.x-a.x,dy=a.y-b.y;
+ const a=pts[0];
+ /* Strict touch: endpoint = average of the last samples before the final
+    point, so lift-off jitter cannot bend the shot at release. */
+ const tail=pts.length>5?pts.slice(-5,-1):pts.slice(-3);
+ const b={x:tail.reduce((s,p)=>s+p.x,0)/tail.length,y:tail.reduce((s,p)=>s+p.y,0)/tail.length};
+ const dx=b.x-a.x,dy=a.y-b.y;
  if(dy<45)return; // must swipe up
  const speed=Math.hypot(dx,dy)/dt; // px per ms
  const power=Math.max(0,Math.min(1,(speed-0.25)/1.5));

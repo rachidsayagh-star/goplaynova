@@ -1420,28 +1420,28 @@ function pointerAngle(e){
   let a = Math.atan2(dx, dy);
   return Math.max(-1.36, Math.min(1.36, a));
 }
-let aiming = false, aimMoved = false;
+let aiming = false, aimMoved = false, aimAnchor = null;
+/* Strict touch: touchstart only anchors — it never moves the aim or shoots.
+   Drag past the dead-zone to aim (smoothed); release shoots with the last
+   move sample, so lift-off jitter cannot change the shot. Tap = no shot. */
 canvas.addEventListener("pointerdown", e => {
   if (!playing || paused || busy || flying) return;
-  const a = pointerAngle(e);
-  if (a === null) return;
   aiming = true; aimMoved = false;
-  aimAngle = a;
+  aimAnchor = { x: e.clientX, y: e.clientY };
   canvas.setPointerCapture(e.pointerId);
 });
 canvas.addEventListener("pointermove", e => {
-  if (!aiming) return;
+  if (!aiming || !aimAnchor) return;
+  if (Math.hypot(e.clientX - aimAnchor.x, e.clientY - aimAnchor.y) < 10) return;
   const a = pointerAngle(e);
   if (a === null) return;
-  aimAngle = a; aimMoved = true;
+  aimAngle += (a - aimAngle) * 0.55; aimMoved = true;
 });
 canvas.addEventListener("pointerup", e => {
   if (!aiming) return;
-  aiming = false;
+  aiming = false; aimAnchor = null;
   if (!playing || paused || busy || flying) return;
-  const a = pointerAngle(e);
-  if (a !== null) aimAngle = a;
-  shoot();
+  if (aimMoved) shoot();
 });
 canvas.addEventListener("pointercancel", () => { aiming = false; });
 window.addEventListener("keydown", e => {

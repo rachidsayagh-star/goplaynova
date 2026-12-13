@@ -506,11 +506,19 @@ function draw(){
  ctx.restore();
 }
 // input: drag steer
-var dragging=false;
+var dragging=false,dragAnchor=null;
 function pointerX(e){var r=cv.getBoundingClientRect();return Math.max(18,Math.min(82,(e.clientX-r.left)/r.width*100));}
-cv.addEventListener("pointerdown",function(e){dragging=true;targetX=pointerX(e);try{cv.setPointerCapture(e.pointerId);}catch(err){}});
-cv.addEventListener("pointermove",function(e){if(dragging)targetX=pointerX(e);});
-window.addEventListener("pointerup",function(){dragging=false;});
+/* Strict touch: touchstart only anchors — the raft never jumps toward the
+   finger. Steering is relative drag (same direction as the finger) with a
+   dead-zone and smoothing. */
+cv.addEventListener("pointerdown",function(e){dragging=true;dragAnchor={x:e.clientX,t0:targetX};try{cv.setPointerCapture(e.pointerId);}catch(err){}});
+cv.addEventListener("pointermove",function(e){if(!dragging||!dragAnchor)return;
+ var dx=e.clientX-dragAnchor.x;if(Math.abs(dx)<6)return;
+ var r=cv.getBoundingClientRect();
+ var t=Math.max(18,Math.min(82,dragAnchor.t0+dx/r.width*100));
+ targetX+=(t-targetX)*0.7;});
+window.addEventListener("pointerup",function(){dragging=false;dragAnchor=null;});
+window.addEventListener("pointercancel",function(){dragging=false;dragAnchor=null;});
 window.addEventListener("keydown",function(e){
  if(e.key==="ArrowLeft"||e.key==="a")keys.left=true;
  if(e.key==="ArrowRight"||e.key==="d")keys.right=true;});

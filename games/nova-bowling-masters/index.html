@@ -617,19 +617,24 @@ function lanePos(e){
  const r=$("boardWrap").getBoundingClientRect();
  return{x:(e.clientX-r.left)/r.width,y:(e.clientY-r.top)/r.height};
 }
-$("boardWrap").addEventListener("pointerdown",e=>{if(busy)return;drag={...lanePos(e),t:Date.now()};aimFromDrag(e);});
+/* Strict touch: touchstart only anchors (aim never jumps to the finger);
+   drag is relative with a dead-zone, preview angle/power are exactly the
+   throw angle/power, and release uses the last move sample (no lift jitter). */
+$("boardWrap").addEventListener("pointerdown",e=>{if(busy)return;drag={...lanePos(e),t:Date.now(),start0:aim.start,lastDx:0,lastDy:0};});
 $("boardWrap").addEventListener("pointermove",e=>{if(drag&&!busy)aimFromDrag(e);});
 $("boardWrap").addEventListener("pointerup",e=>{
  if(!drag||busy){drag=null;return;}
- const p=lanePos(e),dy=drag.y-p.y,dx=p.x-drag.x;
- if(dy>0.16){aim.angle=Math.max(-0.55,Math.min(0.55,dx*1.5-aim.start*0.35));aim.power=Math.max(0.45,Math.min(1,0.55+dy*0.9));drag=null;doThrow();}
- else drag=null;
+ const dy=drag.lastDy,dx=drag.lastDx;drag=null;
+ if(dy>0.16){aim.angle=Math.max(-0.55,Math.min(0.55,dx*1.5-aim.start*0.35));aim.power=Math.max(0.45,Math.min(1,0.55+dy*0.9));doThrow();}
 });
+$("boardWrap").addEventListener("pointercancel",()=>{drag=null;});
 function aimFromDrag(e){
- const p=lanePos(e);
- aim.start=Math.max(-0.72,Math.min(0.72,(p.x-0.5)*1.7));
- aim.power=Math.max(0.4,Math.min(1,1.08-p.y*0.75));
- aim.angle=-aim.start*0.35;
+ const p=lanePos(e),dx=p.x-drag.x,dy=drag.y-p.y;
+ drag.lastDx=dx;drag.lastDy=dy;
+ if(Math.hypot(dx,dy)<0.02)return;
+ aim.start=Math.max(-0.72,Math.min(0.72,drag.start0+dx*1.7));
+ aim.angle=Math.max(-0.55,Math.min(0.55,dx*1.5-aim.start*0.35));
+ if(dy>0)aim.power=Math.max(0.45,Math.min(1,0.55+dy*0.9));
  renderLane();
 }
 /* overlays */

@@ -1212,15 +1212,23 @@ function pointerAngle(e){
   const x=(e.clientX-r.left)/r.width*VW, y=(e.clientY-r.top)/r.height*VH;
   return Math.atan2(y-VH/2,x-VW/2);
 }
-let activePointers=new Set();
+let activePointers=new Set(),dragAnchor=null;
+/* Strict touch: touchstart only anchors — the snake never snaps toward the
+   touch point. Touch steering follows the drag vector past a dead-zone
+   (re-anchoring for continuous turns); mouse hover aims on desktop. */
 canvas.addEventListener("pointerdown",e=>{
   activePointers.add(e.pointerId);
-  inputAngle=pointerAngle(e);
+  dragAnchor={x:e.clientX,y:e.clientY};
   if(e.pointerType==="mouse"||activePointers.size>1) boostHeld=true;
   canvas.setPointerCapture&&canvas.setPointerCapture(e.pointerId);
 });
 canvas.addEventListener("pointermove",e=>{
-  if(e.pointerType==="mouse"||activePointers.has(e.pointerId)) inputAngle=pointerAngle(e);
+  if(e.pointerType==="mouse"&&!activePointers.has(e.pointerId)){inputAngle=pointerAngle(e);return;}
+  if(!activePointers.has(e.pointerId)||!dragAnchor)return;
+  const dx=e.clientX-dragAnchor.x,dy=e.clientY-dragAnchor.y;
+  if(Math.hypot(dx,dy)<14)return;
+  inputAngle=Math.atan2(dy,dx);
+  dragAnchor={x:e.clientX,y:e.clientY};
 });
 function pointerEnd(e){
   activePointers.delete(e.pointerId);

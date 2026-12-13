@@ -437,11 +437,13 @@ function loop(now){
 }
 requestAnimationFrame(loop);
 // input
-var dragging=false,lastPX=null,lastPT=0;
+var dragging=false,lastPX=null,lastPT=0,dragAnchor=null;
 function pointerX(e){var r=$("courtWrap").getBoundingClientRect();var px=(e.touches?e.touches[0].clientX:e.clientX);return ((px-r.left)/r.width-0.5)/0.46}
-function onDown(e){dragging=true;lastPX=pointerX(e);lastPT=performance.now();racketX=Math.max(-1.05,Math.min(1.05,lastPX));e.preventDefault()}
-function onMove(e){if(!dragging)return;var x=pointerX(e),now=performance.now();var dt=Math.max(8,now-lastPT)/1000;racketVX=Math.max(-2.2,Math.min(2.2,(x-lastPX)/dt*0.55));lastPX=x;lastPT=now;racketX=Math.max(-1.05,Math.min(1.05,x));e.preventDefault()}
-function onUp(){dragging=false}
+/* Strict touch: touchstart only anchors — the racket never jumps to the
+   finger. Relative drag with dead-zone + smoothing, same direction. */
+function onDown(e){dragging=true;lastPX=pointerX(e);lastPT=performance.now();dragAnchor={x:lastPX,r0:racketX};e.preventDefault()}
+function onMove(e){if(!dragging||!dragAnchor)return;var x=pointerX(e),now=performance.now();var dt=Math.max(8,now-lastPT)/1000;var dx=x-dragAnchor.x;lastPX=x;lastPT=now;if(Math.abs(dx)<0.02){e.preventDefault();return}var target=Math.max(-1.05,Math.min(1.05,dragAnchor.r0+dx));var nx=racketX+(target-racketX)*0.65;racketVX=Math.max(-2.2,Math.min(2.2,(nx-racketX)/dt*0.55));racketX=nx;e.preventDefault()}
+function onUp(){dragging=false;dragAnchor=null}
 var cw=$("courtWrap");
 cw.addEventListener("pointerdown",onDown);cw.addEventListener("pointermove",onMove);
 window.addEventListener("pointerup",onUp);

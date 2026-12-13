@@ -580,7 +580,9 @@ cv.addEventListener("pointermove",e=>{
   let vx=(p.x-drag.sx)*4.4, vy=(p.y-drag.sy)*4.4;
   const sp=Math.hypot(vx,vy),max=1680;
   if(sp>max){vx*=max/sp;vy*=max/sp}
-  drag.vx=vx;drag.vy=vy;
+  /* strict touch: smoothed samples — preview and launch share drag.vx/vy,
+     release already uses the last move (no lift-off jitter) */
+  drag.vx+=(vx-drag.vx)*0.65;drag.vy+=(vy-drag.vy)*0.65;
 });
 cv.addEventListener("pointerup",e=>{
   if(!drag||state!=="aim"){drag=null;return}

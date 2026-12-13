@@ -665,7 +665,9 @@ $("itemBtn").addEventListener("click",function(){if(G&&countT<=0){KartCore.useIt
 var dragX=null;
 canvas.addEventListener("pointerdown",function(e){dragX=e.clientX;});
 canvas.addEventListener("pointermove",function(e){if(dragX==null)return;
-  input.steer=Math.max(-1,Math.min(1,(e.clientX-dragX)/55));});
+  var dx=e.clientX-dragX; /* strict touch: dead-zone + smoothing, no jitter steer */
+  var t=Math.abs(dx)<7?0:Math.max(-1,Math.min(1,(dx-Math.sign(dx)*7)/55));
+  input.steer+=(t-input.steer)*0.6;});
 ["pointerup","pointercancel"].forEach(function(ev){canvas.addEventListener(ev,function(){dragX=null;updSteer();});});
 document.addEventListener("keydown",function(e){
   if(e.key==="ArrowLeft"){steerL=true;updSteer();}

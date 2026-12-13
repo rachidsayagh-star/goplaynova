@@ -728,17 +728,30 @@ function canvasPos(e){
 function aimAt(e){
   if(!G)return;var p=canvasPos(e),sp=G.path.shooter;
   var dx=p.x-sp[0],dy=p.y-sp[1];
-  if(Math.hypot(dx,dy)>24)G.aim=Math.atan2(dy,dx);
+  if(Math.hypot(dx,dy)>24){var t=Math.atan2(dy,dx);
+   var d=((t-G.aim+Math.PI*3)%(Math.PI*2))-Math.PI;G.aim+=d*0.55;}
 }
 var downAt=0,downPos=null;
-canvas.addEventListener("pointermove",aimAt);
-canvas.addEventListener("pointerdown",function(e){e.preventDefault();aimAt(e);downAt=Date.now();downPos=canvasPos(e);startMusic();});
-canvas.addEventListener("pointerup",function(e){
-  e.preventDefault();if(!G||G.over)return;
-  var p=canvasPos(e),sp=G.path.shooter;
-  if(Math.hypot(p.x-sp[0],p.y-sp[1])<58){swap();return;}
-  aimAt(e);shoot();
+/* Strict touch: touchstart only anchors — never moves aim or shoots.
+   Mouse hover still aims on desktop; touch/pen must drag past the
+   dead-zone, and release shoots with the last move sample (no jitter). */
+var dragMoved=false;
+canvas.addEventListener("pointermove",function(e){
+ if(e.pointerType==="mouse"&&!downPos){aimAt(e);return;}
+ if(!downPos)return;
+ var p=canvasPos(e);
+ if(Math.hypot(p.x-downPos.x,p.y-downPos.y)<12)return;
+ dragMoved=true;aimAt(e);
 });
+canvas.addEventListener("pointerdown",function(e){e.preventDefault();downAt=Date.now();downPos=canvasPos(e);dragMoved=false;startMusic();});
+canvas.addEventListener("pointerup",function(e){
+ e.preventDefault();var wasDrag=dragMoved;downPos=null;dragMoved=false;
+ if(!G||G.over)return;
+ var p=canvasPos(e),sp=G.path.shooter;
+ if(Math.hypot(p.x-sp[0],p.y-sp[1])<58&&!wasDrag){swap();return;}
+ if(wasDrag)shoot();
+});
+canvas.addEventListener("pointercancel",function(){downPos=null;dragMoved=false;});
 document.addEventListener("keydown",function(e){
   if(!G)return;
   if(e.key==="ArrowLeft")G.aim-=0.09;
