@@ -2425,6 +2425,26 @@
      "Corrida do Dia"
     ]
    }
+  },
+  "melody-ribbons-dance-studio": {
+   "tags": {
+    "es": [
+     "Juego de Ritmo",
+     "180 Niveles",
+     "Estudio de Baile",
+     "Concierto Diario"
+    ],
+    "pt": [
+     "Jogo de Ritmo",
+     "180 Níveis",
+     "Estúdio de Dança",
+     "Concerto Diário"
+    ]
+   },
+   "desc": {
+    "es": "Toca notas de corazón, estrella, flor y corona al ritmo en 180 niveles, 6 estudios de baile, concierto diario y zen.",
+    "pt": "Toque notas de coração, estrela, flor e coroa no ritmo em 180 níveis, 6 estúdios de dança, concerto diário e zen."
+   }
   }
  },
  "lang_names": {
