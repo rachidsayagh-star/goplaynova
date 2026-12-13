@@ -1541,6 +1541,11 @@ def ensure_root_links(s, from_dir):
                ('href="%s' + CSS_Q + '"') % rel(from_dir, "assets/css/style.css"), s)
     s = re.sub(r'src="(?:\.\./)*assets/js/portal\.js(?:\?v=[A-Za-z0-9]+)?"',
                ('src="%s' + JS_Q + '"') % rel(from_dir, "assets/js/portal.js"), s)
+    # Shared style.css carries theme + normal-mode stage-width rules; a game
+    # page without the link (Salon Makeover, 2026-12-13) misses both.
+    if "assets/css/style.css" not in s and "</head>" in s:
+        s = s.replace("</head>", '<link rel="stylesheet" href="%s">\n</head>'
+                      % (rel(from_dir, "assets/css/style.css") + CSS_Q), 1)
     return s
 
 def patch_game_page(lang, slug):
