@@ -1459,6 +1459,25 @@ def build_category(lang, cat):
 """
     write(from_dir + "index.html", head + "\n" + body)
 
+# Extra rich description / how-to-play paragraphs (owner audit 2026-12-13:
+# every game page must carry a rich unique professional description +
+# explicit how-to-play + FAQ below the stage in all 5 languages).
+# Data lives in tools/extra_desc.json so regen always keeps it.
+try:
+    with open(os.path.join(ROOT, "tools", "extra_desc.json"), encoding="utf-8") as _f:
+        EXTRA_DESC = json.load(_f)
+except Exception:
+    EXTRA_DESC = {}
+HOWTO_H = {"en": "How to play", "ar": "طريقة اللعب", "fr": "Comment jouer",
+           "es": "Cómo jugar", "pt": "Como jogar"}
+
+def extra_desc_block(lang, slug):
+    txt = EXTRA_DESC.get(slug, {}).get(lang)
+    if not txt:
+        return ""
+    return ('<!--gpn-extra-desc--><h2>%s</h2><p>%s</p><!--/gpn-extra-desc-->'
+            % (esc(HOWTO_H[lang]), esc(txt)))
+
 def below_stage(lang, slug, from_dir):
     ui = UI[lang]
     g = GAME[slug]
@@ -1528,9 +1547,10 @@ def patch_game_page(lang, slug):
                          {l: game_dir(l, slug) for l in LANGS})
     # refresh below-stage additions inside game-info (keep original h1 + long desc)
     s = re.sub(r"<!--gpn-below-->.*?<!--/gpn-below-->\s*", "", s, flags=re.S)
+    s = re.sub(r"<!--gpn-extra-desc-->.*?<!--/gpn-extra-desc-->\s*", "", s, flags=re.S)
     m = re.search(r'(<section class="game-info">.*?)(\s*</section>)', s, flags=re.S)
     if m:
-        s = s[:m.start()] + m.group(1).rstrip() + "\n    " + below_stage(lang, slug, from_dir) + "\n  " + m.group(2).strip() + s[m.end():]
+        s = s[:m.start()] + m.group(1).rstrip() + "\n    " + extra_desc_block(lang, slug) + "\n    " + below_stage(lang, slug, from_dir) + "\n  " + m.group(2).strip() + s[m.end():]
     else:  # page-under variant: add a game-info section before the footer
         block = '<section class="game-info">\n    ' + below_stage(lang, slug, from_dir) + "\n  </section>\n"
         if '<footer class="site-footer">' in s:
