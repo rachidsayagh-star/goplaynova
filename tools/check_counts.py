@@ -10,7 +10,8 @@ header counts, category sums == total, every game card carries a
 data-plays counter with the localised label, portal.js chunking present,
 and portal pages reference the current portal.js/style.css cache versions
 from build_portal.py (stale ?v= keeps returning visitors on old JS/CSS).
-Subway Sprint game pages are excluded (owner: untouched). Exit 1 on any
+Every game page is checked, Subway Sprint included (normalized
+2026-12-13). Exit 1 on any
 mismatch, printing every offending file.
 """
 import os, re, sys
@@ -53,7 +54,6 @@ def main():
         for f in fn:
             if not f.endswith(".html"): continue
             p = os.path.relpath(os.path.join(dp, f), ROOT)
-            if re.search(r"(^|/)games/subway-sprint/", p): continue
             s = open(os.path.join(dp, f), encoding="utf-8", errors="ignore").read()
             lang = lang_of(p)
             if not re.search(r"(^|/)games/", p) and not p.startswith("assets-src/"):

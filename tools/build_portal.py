@@ -50,7 +50,8 @@ def ensure_ga(s):
 
 # Long-press guard (Rachid, 2026-12-13): holding buttons/HUD/board must never
 # open the Android copy/selection callout. Inlined into every game page head
-# by patch_game_page (Subway Sprint excluded in main) so a cached shared
+# by patch_game_page (every game, Subway Sprint included since its
+# normalization 2026-12-13) so a cached shared
 # stylesheet cannot lose it and future games inherit it on first regen.
 # Inputs/textareas/contenteditable stay selectable. Idempotent: pages that
 # already carry the guard (104 games x5, inline batch 2026-12-13) are kept
@@ -68,7 +69,9 @@ def ensure_lp_guard(s):
     if "gpn-lp-guard" in s or "</head>" not in s:
         return s
     return s.replace("</head>", LP_GUARD + "</head>", 1)
-LOCAL_MEDIA_GAMES = {"subway-sprint"}
+# Subway Sprint normalized 2026-12-13 (owner: ChatGPT work done, assets on
+# Cloudflare, treat it like every other game in every fix/procedure).
+# No game is excluded from full regeneration anymore.
 LOCAL_THUMB_GAMES = set()  # Beat Maker media migrated to R2 2026-12-11 after token reconnect
 # New Nova thumbnail lives on R2 (cache-busted name); game files untouched.
 THUMB_OVERRIDE = {"subway-sprint": "assets/images/subway-sprint/v8/thumbnail.webp", "canyon-rally": "assets/images/canyon-rally/thumbnail-v3.webp"}
@@ -784,8 +787,6 @@ def home_dir(lang):
     return "" if lang == "en" else lang + "/"
 
 def game_dir(lang, slug):
-    if slug in LOCAL_MEDIA_GAMES and lang in ("es", "pt"):
-        return "games/" + slug + "/"  # no ES/PT Subway page yet (owner order)
     return home_dir(lang) + "games/" + slug + "/"
 
 def cat_dir(lang, cat):
@@ -829,7 +830,7 @@ def thumb(slug):
 def thumb_url(slug, from_dir):
     if slug in THUMB_OVERRIDE:
         return MEDIA_BASE + "/" + thumb(slug)
-    if slug in LOCAL_MEDIA_GAMES or slug in LOCAL_THUMB_GAMES:
+    if slug in LOCAL_THUMB_GAMES:
         return rel(from_dir, thumb(slug))
     return MEDIA_BASE + "/" + thumb(slug)
 
@@ -1246,8 +1247,7 @@ def build_category(lang, cat):
                      "name": title, "description": desc, "url": url, "inLanguage": lang,
                      "mainEntity": {"@type": "ItemList", "itemListElement": items}},
                     ensure_ascii=False)
-    og_img = ((BASE + "/" + thumb(games[0][0])) if (games[0][0] in LOCAL_MEDIA_GAMES and games[0][0] not in THUMB_OVERRIDE)
-              else (MEDIA_BASE + "/" + thumb(games[0][0]))) if games else \
+    og_img = (MEDIA_BASE + "/" + thumb(games[0][0])) if games else \
              MEDIA_BASE + "/assets/images/ui/" + CAT_ICON_FILE.get(cat, "cat-" + cat) + ".png"
     head = f"""<!DOCTYPE html>
 <html lang="{lang}"{' dir="rtl"' if ui['dir'] == 'rtl' else ''}>
@@ -1618,8 +1618,7 @@ def build_sitemap():
     for c in CAT_ORDER:
         groups.append(({l: cat_dir(l, c) for l in LANGS}, "0.8"))
     for g in GAMES:
-        gl = ["en", "ar", "fr"] if g[0] in LOCAL_MEDIA_GAMES else LANGS
-        groups.append(({l: game_dir(l, g[0]) for l in gl}, "0.9"))
+        groups.append(({l: game_dir(l, g[0]) for l in LANGS}, "0.9"))
     groups.append(({l: articles_dir(l) for l in LANGS}, "0.8"))
     for a in ARTICLES:
         groups.append(({l: article_dir(l, a["slug"]) for l in LANGS}, "0.7"))
@@ -1676,8 +1675,6 @@ def main():
         for a in ARTICLES:
             build_article(lang, a)
         for g in GAMES:
-            if g[0] in LOCAL_MEDIA_GAMES:
-                continue  # Subway Sprint: untouched until last (owner order)
             patch_game_page(lang, g[0])
     n = build_sitemap()
     print("portal built: 5 homes, %d category pages, %d legal, %d game pages, sitemap %d urls"
