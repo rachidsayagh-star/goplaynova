@@ -47,6 +47,27 @@ def ensure_ga(s):
     if GA_ID in s or "</head>" not in s:
         return s
     return s.replace("</head>", GA_SNIPPET + "</head>", 1)
+
+# Long-press guard (Rachid, 2026-12-13): holding buttons/HUD/board must never
+# open the Android copy/selection callout. Inlined into every game page head
+# by patch_game_page (Subway Sprint excluded in main) so a cached shared
+# stylesheet cannot lose it and future games inherit it on first regen.
+# Inputs/textareas/contenteditable stay selectable. Idempotent: pages that
+# already carry the guard (104 games x5, inline batch 2026-12-13) are kept
+# byte-identical.
+LP_GUARD = """<style id="gpn-lp-guard">/* GoPlayNova long-press guard: holding buttons/HUD/board must never open the Android copy/selection callout (inline so a cached shared stylesheet cannot lose it) */
+#stage,#stage *,.game-wrap,.game-wrap *,#frame,#frame *,#wrap,#wrap *,.rally-wrap,.rally-wrap *{-webkit-user-select:none!important;user-select:none!important;-webkit-touch-callout:none!important;-webkit-tap-highlight-color:transparent}
+#stage img,.game-wrap img,#frame img,#wrap img,.rally-wrap img{-webkit-user-drag:none}
+#stage input,#stage textarea,.game-wrap input,.game-wrap textarea,#frame input,#frame textarea{-webkit-user-select:text!important;user-select:text!important;-webkit-touch-callout:default!important}
+</style>
+<script id="gpn-lp-guard-js">(function(){var S="#stage,.game-wrap,#frame,#wrap,.rally-wrap";["contextmenu","selectstart","dragstart"].forEach(function(ev){document.addEventListener(ev,function(e){var t=e.target;if(t&&t.closest&&!t.closest("input,textarea,[contenteditable]")&&t.closest(S))e.preventDefault();},true);});})();</script>
+"""
+
+def ensure_lp_guard(s):
+    """Insert the long-press guard once, just before </head>."""
+    if "gpn-lp-guard" in s or "</head>" not in s:
+        return s
+    return s.replace("</head>", LP_GUARD + "</head>", 1)
 LOCAL_MEDIA_GAMES = {"subway-sprint"}
 LOCAL_THUMB_GAMES = set()  # Beat Maker media migrated to R2 2026-12-11 after token reconnect
 # New Nova thumbnail lives on R2 (cache-busted name); game files untouched.
@@ -1333,9 +1354,9 @@ def ensure_root_links(s, from_dir):
     s = re.sub(r'href="(?:\.\./)*manifest\.json"',
                'href="%s"' % rel(from_dir, "manifest.json"), s)
     s = re.sub(r'href="(?:\.\./)*assets/css/style\.css(?:\?v=[A-Za-z0-9]+)?"',
-               'href="%s' + CSS_Q + '"' % rel(from_dir, "assets/css/style.css"), s)
+               ('href="%s' + CSS_Q + '"') % rel(from_dir, "assets/css/style.css"), s)
     s = re.sub(r'src="(?:\.\./)*assets/js/portal\.js(?:\?v=[A-Za-z0-9]+)?"',
-               'src="%s' + JS_Q + '"' % rel(from_dir, "assets/js/portal.js"), s)
+               ('src="%s' + JS_Q + '"') % rel(from_dir, "assets/js/portal.js"), s)
     return s
 
 def patch_game_page(lang, slug):
@@ -1362,7 +1383,7 @@ def patch_game_page(lang, slug):
     if "portal.js" not in s:
         s = s.replace("</body>", '<script src="%s"></script>\n</body>'
                       % (rel(from_dir, "assets/js/portal.js") + JS_Q), 1)
-    write(path, ensure_favicon(ensure_ga(s), from_dir))
+    write(path, ensure_lp_guard(ensure_favicon(ensure_ga(s), from_dir)))
 
 def patch_legal(lang, page):
     path = legal_path(lang, page)

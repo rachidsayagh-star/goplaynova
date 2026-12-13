@@ -1914,6 +1914,28 @@
     "pt": "Construa sequências do Rei ao Ás: 120 distribuições reais, 6 mesas, distribuição diária e modo zen."
    }
   },
+  "connect-royal-masters": {
+   "desc": {
+    "es": "Suelta tus fichas y alinea cuatro en raya: 60 partidas reales, 60 puzles de victoria y un desafío diario.",
+    "pt": "Solte suas fichas e alinhe quatro em linha: 60 partidas reais, 60 desafios de vitória e um desafio diário."
+   },
+   "tags": {
+    "es": [
+     "Estrategia",
+     "Cuatro en Raya",
+     "60 partidas",
+     "60 puzles",
+     "Puzle diario"
+    ],
+    "pt": [
+     "Estratégia",
+     "Quatro em Linha",
+     "60 partidas",
+     "60 desafios",
+     "Desafio diário"
+    ]
+   }
+  },
   "orchard-hexa-match": {
    "desc": {
     "es": "Match-3 de frutas hexagonal: intercambia en el panal, 120 niveles, 6 huertos.",
