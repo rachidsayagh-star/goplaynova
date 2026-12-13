@@ -1,6 +1,6 @@
 # GoPlayNova
 
-> GoPlayNova is a free online games portal with 110 games. All games play instantly in the browser on phone, tablet and desktop — no downloads, no sign-up, no login. The site is published in five languages: English (default), Arabic, French, Spanish and Portuguese.
+> GoPlayNova is a free online games portal with 111 games. All games play instantly in the browser on phone, tablet and desktop — no downloads, no sign-up, no login. The site is published in five languages: English (default), Arabic, French, Spanish and Portuguese.
 
 ## Languages
 
@@ -32,6 +32,7 @@
 
 ## Popular games
 
+- [Comet Catcher: Star Basket](https://goplaynova.com/games/comet-catcher-star-basket/): Slide the golden basket, catch falling stars and gems, dodge bombs across 180 stages and 6 skies.
 - [Riddle Relics: Clue Seek](https://goplaynova.com/games/riddle-relics-clue-seek/): Solve riddle clues to find hidden relics in rich illustrated scenes: 180 levels, 6 worlds, daily riddle and zen mode.
 - [Mahjong Rings: Lantern Orbit](https://goplaynova.com/games/mahjong-rings-lantern-orbit/): Rotate glowing rings to align matching mahjong tiles, clear golden pairs and break sealed sectors across 180 levels, 6 lantern worlds, daily and zen.
 - [Mancala Royal: Seed Stones](https://goplaynova.com/games/mancala-royal-seed-stones/): Sow gem seeds, capture opposite pits and outsmart royal rivals across 180 levels, 6 kingdoms, puzzles, daily and zen.

@@ -2285,6 +2285,26 @@
      "Enigma Diário"
     ]
    }
+  },
+  "comet-catcher-star-basket": {
+   "desc": {
+    "es": "Desliza la cesta dorada, atrapa estrellas y gemas, evita las bombas en 180 niveles y 6 cielos.",
+    "pt": "Deslize a cesta dourada, apanhe estrelas e gemas, evite as bombas em 180 níveis e 6 céus."
+   },
+   "tags": {
+    "es": [
+     "Atrapa Estrellas",
+     "180 Niveles",
+     "Arcade Reflejos",
+     "Lluvia Diaria"
+    ],
+    "pt": [
+     "Apanha-Estrelas",
+     "180 Níveis",
+     "Arcade Reflexos",
+     "Chuva Diária"
+    ]
+   }
   }
  },
  "lang_names": {
