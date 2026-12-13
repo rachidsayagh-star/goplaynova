@@ -153,7 +153,13 @@
     + "#gpnPauseOv .gpn-txt{font-size:19px;font-weight:700;margin:10px 0 16px}"
     + "#gpnPauseOv button{font-size:17px;font-weight:800;color:#fff;border:0;cursor:pointer;"
     + "padding:13px 34px;border-radius:999px;background:linear-gradient(90deg,#7c3aed,#06b6d4);"
-    + "touch-action:pan-y;-webkit-tap-highlight-color:transparent}";
+    + "touch-action:pan-y;-webkit-tap-highlight-color:transparent}"
+    /* Owner 2026-12-13 Beacon screenshot: row buttons (flex:1) placed
+       directly in a column overlay stretched into a giant vertical pill
+       and pushed the pause title under the HUD. Direct overlay buttons
+       must always keep their natural height; pause card clears the HUD. */
+    + ".ov>button{flex:0 0 auto!important;height:auto!important;min-height:0!important}"
+    + "#pauseOv,#pauseOverlay{z-index:60!important;padding-top:calc(66px + env(safe-area-inset-top,0px))!important}";
 
   function buildUI() {
     stage = document.querySelector("#stage") || document.querySelector(".stage,.rally-wrap,#frame,#wrap,.game-wrap");
