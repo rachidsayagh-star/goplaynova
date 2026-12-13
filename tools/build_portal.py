@@ -878,7 +878,7 @@ def card(g, lang, from_dir, lazy=True):
     ribbon = ('<span class="ribbon">%s</span>' % esc(UI[lang]["new_ribbon"])) if is_new else ""
     return (
         '<article class="card" data-tags="%s" data-game="%s">'
-        '<a class="thumb" href="%s"><img src="%s" srcset="%s 480w, %s 1280w" '
+        '<a class="thumb" href="%s"><img src="%s" srcset="%s 360w, %s 480w, %s 1280w" '
         'sizes="(max-width:640px) 45vw, 220px" alt="%s" width="480" height="270" '
         'decoding="async"%s>%s</a>'
         '<div class="card-body"><h3><a href="%s">%s</a></h3>%s<p>%s</p>'
@@ -887,7 +887,8 @@ def card(g, lang, from_dir, lazy=True):
         '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z" fill="currentColor"/></svg>'
         '<b class="plays-n"></b><span>%s</span></span></span></div></article>'
     ) % (esc(" ".join(tags[lang]).lower()), slug, href,
-         thumb_variant_url(slug, from_dir, "card"),
+         thumb_variant_url(slug, from_dir, "card-sm"),
+         thumb_variant_url(slug, from_dir, "card-sm"),
          thumb_variant_url(slug, from_dir, "card"), img,
          esc("%s — %s" % (title, desc[lang])), ' loading="lazy" fetchpriority="low"' if lazy else "",
          ribbon, href, esc(title), stars_html(stars), esc(desc[lang]),
@@ -967,14 +968,15 @@ def article_card(art, lang, from_dir):
     href = rel(from_dir, article_dir(lang, art["slug"]))
     return (
         '<article class="art-card">'
-        '<a class="art-thumb" href="%s"><img src="%s" srcset="%s 960w, %s 1280w" '
+        '<a class="art-thumb" href="%s"><img src="%s" srcset="%s 640w, %s 960w, %s 1280w" '
         'sizes="(max-width:640px) 92vw, 560px" alt="%s" width="960" height="540" '
         'loading="lazy" decoding="async" fetchpriority="low"></a>'
         '<div class="art-body"><time datetime="%s">%s</time>'
         '<h3><a href="%s">%s</a></h3><p>%s</p>'
         '<div class="art-meta">%s<a class="art-read" href="%s">%s</a></div>'
         '</div></article>'
-    ) % (href, article_variant(article_hero(art), "hero"),
+    ) % (href, article_variant(article_hero(art), "hero-sm"),
+         article_variant(article_hero(art), "hero-sm"),
          article_variant(article_hero(art), "hero"), article_hero(art),
          esc(t["title"]), art["date"], art["date"],
          href, esc(t["title"]), esc(t["excerpt"]),
@@ -999,7 +1001,7 @@ def search_index(lang, from_dir):
         entries.append({
             "t": title,
             "h": rel(from_dir, game_dir(lang, slug)),
-            "i": thumb_variant_url(slug, from_dir, "card"),
+            "i": thumb_variant_url(slug, from_dir, "card-sm"),
             "k": (title + " " + " ".join(CATS[c][2][lang] for c in cats) + " " +
                   " ".join(tags[lang]) + " " + slug.replace("-", " ")).lower(),
             "c": CATS[cats[0]][2][lang],
@@ -1192,7 +1194,7 @@ def build_home(lang):
         sel += more_tile(lang, rel(from_dir, all_games_dir(lang)))
     fg = GAME["subway-sprint"]
     hero = f"""<section class="hero">
-    <img class="hero-art" src="{thumb_variant_url(fg[0], from_dir, 'hero')}" srcset="{thumb_variant_url(fg[0], from_dir, 'hero')} 960w, {thumb_url(fg[0], from_dir)} 1280w" sizes="(max-width:640px) 100vw, 1180px" alt="{esc(fg[1])}" width="960" height="540" fetchpriority="high">
+    <img class="hero-art" src="{thumb_variant_url(fg[0], from_dir, 'hero-sm')}" srcset="{thumb_variant_url(fg[0], from_dir, 'hero-sm')} 640w, {thumb_variant_url(fg[0], from_dir, 'hero')} 960w, {thumb_url(fg[0], from_dir)} 1280w" sizes="(max-width:640px) 100vw, 1180px" alt="{esc(fg[1])}" width="960" height="540" fetchpriority="high">
     <div class="hero-shade" aria-hidden="true"></div>
     <div class="hero-body">
       <span class="hero-kicker">★ {esc(ui['featured'])}</span>
@@ -1206,7 +1208,7 @@ def build_home(lang):
         games = cat_games(c)
         if not games:
             continue
-        collage = "".join('<img src="%s" alt="" width="480" height="270" loading="lazy" decoding="async" fetchpriority="low">' % thumb_variant_url(g[0], from_dir, "card")
+        collage = "".join('<img src="%s" alt="" width="480" height="270" loading="lazy" decoding="async" fetchpriority="low">' % thumb_variant_url(g[0], from_dir, "card-sm")
                           for g in games[:4])
         row = "".join(card(g, lang, from_dir) for g in games[:ROW_CAP])
         plus = more_tile(lang, rel(from_dir, cat_dir(lang, c)))
@@ -1322,7 +1324,7 @@ def build_category(lang, cat):
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
 {GA_SNIPPET}</head>"""
-    collage = "".join('<img src="%s" alt="" width="480" height="270" loading="lazy" decoding="async" fetchpriority="low">' % thumb_variant_url(g[0], from_dir, "card")
+    collage = "".join('<img src="%s" alt="" width="480" height="270" loading="lazy" decoding="async" fetchpriority="low">' % thumb_variant_url(g[0], from_dir, "card-sm")
                       for g in games[:4])
     tags = []
     for g in games:
@@ -1586,11 +1588,12 @@ def render_article_body(art, lang, from_dir):
             h2_seen += 1
             if h2_seen == 2 and art.get("inline"):
                 out.append(
-                    '<figure class="art-inline"><img src="%s" srcset="%s 960w, %s 1280w" '
+                    '<figure class="art-inline"><img src="%s" srcset="%s 640w, %s 960w, %s 1280w" '
                     'sizes="(max-width:640px) 92vw, 860px" alt="%s" '
                     'width="960" height="540" loading="lazy" decoding="async" fetchpriority="low">'
                     "</figure>"
-                    % (article_variant(article_inline(art), "hero"),
+                    % (article_variant(article_inline(art), "hero-sm"),
+                       article_variant(article_inline(art), "hero-sm"),
                        article_variant(article_inline(art), "hero"),
                        article_inline(art), esc(art["inline_alt"][lang])))
     return "\n".join(out)
@@ -1630,7 +1633,7 @@ def build_article(lang, art):
 {chrome(lang, from_dir, equiv)}
 <main class="wrap">
   <article class="art-page">
-    <img class="art-hero" src="{article_variant(article_hero(art), 'hero')}" srcset="{article_variant(article_hero(art), 'hero')} 960w, {article_hero(art)} 1280w" sizes="(max-width:640px) 92vw, 860px" alt="{esc(t['title'])}" width="960" height="540" fetchpriority="high">
+    <img class="art-hero" src="{article_variant(article_hero(art), 'hero-sm')}" srcset="{article_variant(article_hero(art), 'hero-sm')} 640w, {article_variant(article_hero(art), 'hero')} 960w, {article_hero(art)} 1280w" sizes="(max-width:640px) 92vw, 860px" alt="{esc(t['title'])}" width="960" height="540" fetchpriority="high">
     <div class="art-page-head">
       <h1>{esc(t['title'])}</h1>
       <div class="art-meta"><span>{esc(ui['published'])} <time datetime="{art['date']}">{art['date']}</time></span>{views_html(art['slug'], lang)}</div>

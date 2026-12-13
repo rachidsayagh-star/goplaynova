@@ -83,8 +83,7 @@ a.stat-pill:hover{color:var(--text)}
 
 /* sections, rows, cards */
 main{padding-bottom:10px}
-.section{margin:26px 0 6px;scroll-margin-top:76px;content-visibility:auto;contain-intrinsic-size:auto 760px}
-.section.selection,.section.gpn-personal{content-visibility:visible}
+.section{margin:26px 0 6px;scroll-margin-top:76px;}
 .section-head{display:flex;flex-direction:column;align-items:center;gap:8px;margin-bottom:14px;text-align:center}
 /* centered section title flanked by gradient lines + gold diamond (owner
    order 2026-12-11); symmetric, so identical in RTL and LTR, both themes */
