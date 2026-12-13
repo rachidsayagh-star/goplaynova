@@ -2185,6 +2185,26 @@
      "Jogo Grátis"
     ]
    }
+  },
+  "fairway-cards-golf-solitaire": {
+   "desc": {
+    "es": "Solitario golf con poderes de estación: 180 niveles, 6 campos, reparto diario y zen.",
+    "pt": "Paciência golfe com poderes das estações: 180 níveis, 6 campos, distribuição diária e zen."
+   },
+   "tags": {
+    "es": [
+     "Solitario Golf",
+     "180 Niveles",
+     "Estaciones",
+     "Diario"
+    ],
+    "pt": [
+     "Paciência Golfe",
+     "180 Níveis",
+     "Estações",
+     "Diário"
+    ]
+   }
   }
  },
  "lang_names": {
