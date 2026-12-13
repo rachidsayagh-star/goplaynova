@@ -152,41 +152,60 @@ var ok=true;for(var i=0;i<bumps.length;i++)if(Math.hypot(bx-bumps[i].x,by-bumps[
 if(ok)bumps.push({x:bx,y:by,r:21,mv:p.moving&&bumps.length===0,ph:rnd()*6.28})}
 return{params:p,house:{x:hx,y:112,r:p.houseR},bumps:bumps}}
 function ringScore(d,hr){if(d<=hr*0.24)return 100;if(d<=hr*0.47)return 50;if(d<=hr*0.72)return 25;if(d<=hr)return 10;return 0}
-function simShot(lv,settled,ang,spd,collect){
-var x=180,y=468,vx=Math.sin(ang)*spd,vy=-Math.cos(ang)*spd,dt=1/60,fric=lv.params.fric;
-var pts=collect?[]:null,settledHit=[];
-for(var s=0;s<600;s++){
-var v=Math.hypot(vx,vy);if(v<=0)break;
-var nv=Math.max(0,v-fric*dt);vx*=nv/v;vy*=nv/v;
-x+=vx*dt;y+=vy*dt;
-if(x<24+SR2){x=24+SR2;vx=Math.abs(vx)*0.72}if(x>W-24-SR2){x=W-24-SR2;vx=-Math.abs(vx)*0.72}
-if(y<SR2+8){y=SR2+8;vy=Math.abs(vy)*0.72}
-for(var i=0;i<lv.bumps.length;i++){var b=lv.bumps[i];
-var dx=x-b.x,dy=y-b.y,d=Math.hypot(dx,dy),min=SR2+b.r;
-if(d<min&&d>0.01){var nx=dx/d,ny=dy/d;x=b.x+nx*min;y=b.y+ny*min;
-var dot=vx*nx+vy*ny;if(dot<0){vx-=1.78*dot*nx;vy-=1.78*dot*ny;vx*=0.86;vy*=0.86}}}
-for(var j=0;j<settled.length;j++){var st=settled[j];
-var dx2=x-st.x,dy2=y-st.y,d2=Math.hypot(dx2,dy2),min2=SR2*2;
-if(d2<min2&&d2>0.01){var nx2=dx2/d2,ny2=dy2/d2;x=st.x+nx2*min2;y=st.y+ny2*min2;
-var dot2=vx*nx2+vy*ny2;if(dot2<0){vx-=1.9*dot2*nx2;vy-=1.9*dot2*ny2;vx*=0.82;vy*=0.82;
-if(settledHit.indexOf(j)<0)settledHit.push(j)}}}
-if(collect&&s%5===0)pts.push([x,y]);
-if(y>H+30)break;
-if(nv<=0)break}
-var dH=Math.hypot(x-lv.house.x,y-lv.house.y);
-return{x:x,y:y,score:ringScore(dH,lv.house.r),pts:pts}}
-function bestShot(lv,settled){
+/* house is painted flat on the ice: elliptical rings in lane perspective */
+var HOUSE_RY=0.42,HOUSE_RX=0.88;
+function houseDist(x,y,lv){var dx=(x-lv.house.x)/(lv.house.r*HOUSE_RX),dy=(y-lv.house.y)/(lv.house.r*HOUSE_RY);return Math.hypot(dx,dy)}
+function stoneScore(x,y,lv,gold){if(y>H+20)return 0;var s=ringScore(houseDist(x,y,lv),1);return gold?s*2:s}
+/* equal-mass elastic stone collision: head-on, incoming nearly stops and the
+   struck stone takes its velocity; angled hits deflect realistically */
+function stepBodies(bodies,lv,dt,onHit){
+for(var i=0;i<bodies.length;i++){var a=bodies[i];
+var v=Math.hypot(a.vx,a.vy);
+if(v>0){var nv=Math.max(0,v-lv.params.fric*dt);a.vx*=nv/v;a.vy*=nv/v}
+a.x+=a.vx*dt;a.y+=a.vy*dt;
+if(a.x<24+SR2){a.x=24+SR2;if(a.vx<0){a.vx=-a.vx*0.72;if(onHit)onHit()}}
+if(a.x>W-24-SR2){a.x=W-24-SR2;if(a.vx>0){a.vx=-a.vx*0.72;if(onHit)onHit()}}
+if(a.y<SR2+8){a.y=SR2+8;if(a.vy<0)a.vy=-a.vy*0.72}
+for(var k=0;k<lv.bumps.length;k++){var b=lv.bumps[k];
+var bx=b._x!==undefined?b._x:b.x;
+var dx=a.x-bx,dy=a.y-b.y,d=Math.hypot(dx,dy),min=SR2+b.r;
+if(d<min&&d>0.01){var nx=dx/d,ny=dy/d;a.x=bx+nx*min;a.y=b.y+ny*min;
+var dot=a.vx*nx+a.vy*ny;if(dot<0){a.vx-=1.78*dot*nx;a.vy-=1.78*dot*ny;a.vx*=0.86;a.vy*=0.86;if(onHit)onHit()}}}}
+for(var i2=0;i2<bodies.length;i2++)for(var j=i2+1;j<bodies.length;j++){
+var A=bodies[i2],B=bodies[j];
+var dx2=B.x-A.x,dy2=B.y-A.y,d2=Math.hypot(dx2,dy2),min2=SR2*2;
+if(d2<min2&&d2>0.01){var nx2=dx2/d2,ny2=dy2/d2,ov=(min2-d2)/2;
+A.x-=nx2*ov;A.y-=ny2*ov;B.x+=nx2*ov;B.y+=ny2*ov;
+var rvn=(B.vx-A.vx)*nx2+(B.vy-A.vy)*ny2;
+if(rvn<0){var p=-(1+0.94)*rvn/2;
+A.vx-=p*nx2;A.vy-=p*ny2;B.vx+=p*nx2;B.vy+=p*ny2;if(onHit)onHit()}}}}
+function simShot(lv,settled,ang,spd,collect,gold){
+var bodies=[{x:180,y:468,vx:Math.sin(ang)*spd,vy:-Math.cos(ang)*spd,gold:!!gold,main:true}];
+settled.forEach(function(st){bodies.push({x:st.x,y:st.y,vx:0,vy:0,gold:!!st.gold,skin:st.skin})});
+var pts=collect?[]:null,dt=1/60;
+for(var s=0;s<900;s++){
+stepBodies(bodies,lv,dt,null);
+if(collect&&s%5===0)pts.push([bodies[0].x,bodies[0].y]);
+var moving=false;
+for(var i=0;i<bodies.length;i++)if(Math.hypot(bodies[i].vx,bodies[i].vy)>3){moving=true;break}
+if(!moving)break}
+var total=0,final=[];
+bodies.forEach(function(b){total+=stoneScore(b.x,b.y,lv,b.gold);
+if(b.y<=H+20)final.push({x:b.x,y:b.y,gold:b.gold,skin:b.skin})});
+return{x:bodies[0].x,y:bodies[0].y,score:stoneScore(bodies[0].x,bodies[0].y,lv,false),
+total:total,bodies:final,pts:pts}}
+function bestShot(lv,settled,gold){
 var best=null;
-function tryShot(a,sp){var r=simShot(lv,settled,a*Math.PI/180,sp,false);
-if(!best||r.score>best.score||(r.score===best.score&&Math.hypot(r.x-lv.house.x,r.y-lv.house.y)<Math.hypot(best.x-lv.house.x,best.y-lv.house.y)))
-best={ang:a*Math.PI/180,spd:sp,score:r.score,x:r.x,y:r.y,a:a}}
+function tryShot(a,sp){var r=simShot(lv,settled,a*Math.PI/180,sp,false,gold);
+if(!best||r.total>best.total||(r.total===best.total&&houseDist(r.x,r.y,lv)<houseDist(best.x,best.y,lv)))
+best={ang:a*Math.PI/180,spd:sp,score:r.score,total:r.total,x:r.x,y:r.y,a:a,bodies:r.bodies}}
 for(var a=-52;a<=52;a+=4)for(var sp=240;sp<=640;sp+=35)tryShot(a,sp);
 var ba=best.a,bs=best.spd;
 for(var a2=ba-4;a2<=ba+4;a2+=1)for(var sp2=bs-35;sp2<=bs+35;sp2+=7)if(sp2>=180)tryShot(a2,sp2);
 return best}
 function botTotal(lv,stones){var settled=[],tot=0;
-for(var i=0;i<stones;i++){var b=bestShot(lv,settled);var mult=(i===stones-1&&lv.params.world>=1)?2:1;
-tot+=b.score*mult;settled.push({x:b.x,y:b.y})}
+for(var i=0;i<stones;i++){var gold=(i===stones-1&&lv.params.world>=1);
+var b=bestShot(lv,settled,gold);tot=b.total;settled=b.bodies}
 return tot}
 function levelTarget(n,seed){var lv=makeLevel(n,seed);var bot=botTotal(lv,lv.params.stones);
 return{bot:bot,target:Math.max(10,Math.min(bot,Math.round(bot*lv.params.pct/5)*5))}}
@@ -203,7 +222,7 @@ function persist(){try{localStorage.setItem('curlingKingsSaveV1',JSON.stringify(
 function totalStars(){return Object.values(save.stars).reduce((a,b)=>a+b,0)}
 let mode='level',level=1,seed=0,lv=null,target=0,score=0,stonesLeft=0,settled=[],over=true,anim=null,hintAim=null,zenSeed=1;
 let history=[];
-const imgs={};['target','bumper',...SKINS].forEach(n=>{const i=new Image();i.src=IMG+n+'.webp';imgs[n]=i});
+const imgs={};['bumper',...SKINS].forEach(n=>{const i=new Image();i.src=IMG+n+'.webp';imgs[n]=i});
 let music=null;const sfxCache={};
 function sfx(n){if(!save.sound)return;try{if(!sfxCache[n]){sfxCache[n]=new Audio(AUD+n+'.mp3');sfxCache[n].preload='none'}const a=sfxCache[n].cloneNode();a.volume=.8;a.play()}catch(e){}}
 function startMusic(){if(!save.sound||music)return;try{music=new Audio(AUD+'music-aurora-ice-waltz.mp3');music.loop=true;music.volume=.45;music.preload='none';music.play()}catch(e){}}
@@ -220,16 +239,22 @@ window.addEventListener('resize',fitCanvas);
 function scaleXY(){return{x:cv.width/W,y:cv.height/H}}
 function draw(aimPts){
 if(!lv)return;const s=scaleXY();ctx.clearRect(0,0,cv.width,cv.height);ctx.save();ctx.scale(s.x,s.y);
-const hs=lv.house.r*2.15;
-ctx.fillStyle='rgba(10,40,80,.28)';ctx.beginPath();ctx.ellipse(lv.house.x,lv.house.y+lv.house.r*0.72,hs*0.46,hs*0.13,0,0,7);ctx.fill();
-if(imgs.target.complete)ctx.drawImage(imgs.target,lv.house.x-hs/2,lv.house.y-hs*0.44,hs,hs*0.88);
+/* flat house painted on the ice, rings in lane perspective */
+[[1,'#2f7fe0'],[0.72,'#f4f8ff'],[0.47,'#ef4456'],[0.24,'#ffc93c']].forEach(function(rg){
+ctx.beginPath();ctx.ellipse(lv.house.x,lv.house.y,lv.house.r*HOUSE_RX*rg[0],lv.house.r*HOUSE_RY*rg[0],0,0,7);
+ctx.fillStyle=rg[1];ctx.fill();
+ctx.strokeStyle='rgba(18,58,105,.4)';ctx.lineWidth=1.6;ctx.stroke()});
+ctx.beginPath();ctx.ellipse(lv.house.x,lv.house.y,lv.house.r*HOUSE_RX*0.07,lv.house.r*HOUSE_RY*0.07,0,0,7);
+ctx.fillStyle='#fff7dd';ctx.fill();
+ctx.beginPath();ctx.ellipse(lv.house.x-lv.house.r*0.34,lv.house.y-lv.house.r*HOUSE_RY*0.42,lv.house.r*0.42,lv.house.r*HOUSE_RY*0.3,-0.25,0,7);
+ctx.fillStyle='rgba(255,255,255,.16)';ctx.fill();
 const t=performance.now()/1000;
 lv.bumps.forEach(b=>{const bx=b.mv?b.x+Math.sin(t*1.4+b.ph)*26:b.x;b._x=bx;
 ctx.fillStyle='rgba(10,40,80,.25)';ctx.beginPath();ctx.ellipse(bx,b.y+b.r*0.8,b.r*1.05,b.r*0.32,0,0,7);ctx.fill();
 if(imgs.bumper.complete)ctx.drawImage(imgs.bumper,bx-b.r*1.25,b.y-b.r*1.25,b.r*2.5,b.r*2.5)});
 settled.forEach(st=>drawStone(st.x,st.y,st.skin,st.gold));
 if(!over&&!anim&&stonesLeft>0)drawStone(180,468,save.skin,isGolden());
-if(anim)drawStone(anim.x,anim.y,save.skin,anim.gold);
+if(anim)anim.bodies.forEach(b=>drawStone(b.x,b.y,b.skin!==undefined?b.skin:save.skin,b.gold));
 if(hintAim){ctx.strokeStyle='#4dff9d';ctx.lineWidth=3;ctx.setLineDash([2,7]);ctx.lineCap='round';
 ctx.beginPath();hintAim.forEach((p,i)=>i?ctx.lineTo(p[0],p[1]):ctx.moveTo(p[0],p[1]));ctx.stroke();ctx.setLineDash([])}
 if(aimPts&&aimPts.length){ctx.fillStyle='#ffe27a';
@@ -252,35 +277,25 @@ fitCanvas();refreshMeta();startMusic()}
 function snapshot(){history.push(JSON.stringify({score,stonesLeft,settled}));if(history.length>12)history.shift()}
 function launch(ang,spd){if(over||anim||stonesLeft<=0)return;snapshot();hintAim=null;
 const gold=isGolden();stonesLeft--;sfx('launch');
-anim={x:180,y:468,vx:Math.sin(ang)*spd,vy:-Math.cos(ang)*spd,gold,lastBump:0};
+anim={gold,lastBump:0,bodies:[{x:180,y:468,vx:Math.sin(ang)*spd,vy:-Math.cos(ang)*spd,gold,skin:save.skin,main:true},
+...settled.map(st=>({x:st.x,y:st.y,vx:0,vy:0,gold:st.gold,skin:st.skin}))]};
+settled=[];
 refreshMeta();requestAnimationFrame(stepAnim)}
 let lastTs=0;
 function stepAnim(ts){if(!anim)return;const dt=Math.min(0.033,lastTs?(ts-lastTs)/1000:0.016);lastTs=ts;
 const sub=3,sdt=dt/sub;
-for(let k=0;k<sub;k++){const a=anim;const v=Math.hypot(a.vx,a.vy);
-if(v<=0)break;const nv=Math.max(0,v-lv.params.fric*sdt);a.vx*=nv/v;a.vy*=nv/v;
-a.x+=a.vx*sdt;a.y+=a.vy*sdt;
-if(a.x<24+SR2){a.x=24+SR2;a.vx=Math.abs(a.vx)*0.72;sfx('bump')}
-if(a.x>W-24-SR2){a.x=W-24-SR2;a.vx=-Math.abs(a.vx)*0.72;sfx('bump')}
-if(a.y<SR2+8){a.y=SR2+8;a.vy=Math.abs(a.vy)*0.72}
-lv.bumps.forEach(b=>{const bx=b._x!==undefined?b._x:b.x;
-const dx=a.x-bx,dy=a.y-b.y,d=Math.hypot(dx,dy),min=SR2+b.r;
-if(d<min&&d>0.01){const nx=dx/d,ny=dy/d;a.x=bx+nx*min;a.y=b.y+ny*min;
-const dot=a.vx*nx+a.vy*ny;if(dot<0){a.vx-=1.78*dot*nx;a.vy-=1.78*dot*ny;a.vx*=0.86;a.vy*=0.86;sfx('bump')}}});
-settled.forEach(st=>{const dx=a.x-st.x,dy=a.y-st.y,d=Math.hypot(dx,dy),min=SR2*2;
-if(d<min&&d>0.01){const nx=dx/d,ny=dy/d;a.x=st.x+nx*min;a.y=st.y+ny*min;
-const dot=a.vx*nx+a.vy*ny;if(dot<0){a.vx-=1.9*dot*nx;a.vy-=1.9*dot*ny;a.vx*=0.82;a.vy*=0.82;
-st.x-=nx*7;st.y-=ny*7;sfx('bump')}}});
-if(nv<=0)break}
+for(let k=0;k<sub;k++)stepBodies(anim.bodies,lv,sdt,()=>{const now=performance.now();
+if(now-anim.lastBump>90){anim.lastBump=now;sfx('bump')}});
 draw();
-const sp=Math.hypot(anim.vx,anim.vy);
-if(sp>4&&anim.y<H+40){requestAnimationFrame(stepAnim);return}
+const moving=anim.bodies.some(b=>Math.hypot(b.vx,b.vy)>4);
+if(moving){requestAnimationFrame(stepAnim);return}
 const done=anim;anim=null;lastTs=0;settle(done)}
-function settle(a){const d=Math.hypot(a.x-lv.house.x,a.y-lv.house.y);
-let pts=a.y>H+20?0:ringScore(d,lv.house.r);if(a.gold)pts*=2;
-if(a.y<=H+20)settled.push({x:a.x,y:a.y,skin:save.skin,gold:a.gold});
-score+=pts;
-if(pts>=100){save.bulls++;sfx('bullseye');msg(T.bull.replace('{n}',pts));confetti(26)}
+function settle(a){
+settled=a.bodies.filter(b=>b.y<=H+20).map(b=>({x:b.x,y:b.y,skin:b.skin,gold:b.gold}));
+const main=a.bodies[0];
+const newScore=settled.reduce((t,st)=>t+stoneScore(st.x,st.y,lv,st.gold),0);
+const pts=newScore-score;score=newScore;
+if(stoneScore(main.x,main.y,lv,main.gold)>=100){save.bulls++;sfx('bullseye');msg(T.bull.replace('{n}',pts));confetti(26)}
 else if(pts>0){sfx('score');msg('+'+pts)}
 else sfx('miss');
 persist();draw();refreshMeta();
