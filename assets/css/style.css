@@ -287,6 +287,27 @@ main{padding-bottom:10px}
 .hero-carousel{position:relative}
 .hero-carousel .hero-track{position:absolute;inset:0;height:100%}
 .hero .stars[hidden],.hero .plays[hidden]{display:none!important}
+
+/* Compact fixed-height panel (owner 2026-12-13 17:29): every slide panel
+   exactly the same height, bottom strip only so most of the image and
+   character stay visible; light text/chips on dark glass (17:30). */
+.hero-body{height:150px;box-sizing:border-box;display:flex;flex-direction:column;
+  justify-content:center;padding:10px 16px 12px;margin:10px}
+.hero-kicker{align-self:flex-start;margin-bottom:4px}
+.hero-body h2{font-size:clamp(20px,4vw,28px);line-height:1.15;margin:0 0 2px;
+  display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.hero-body p{font-size:13.5px;margin:0 0 9px}
+.hero-play{font-size:15.5px;padding:10px 26px}
+.hero .plays,.hero .plays b,.hero .plays svg{color:#fff}
+.hero .stars{color:#ffd166}
+@media (max-width:640px){
+  .hero{min-height:320px}
+  .hero-body{height:146px;padding:9px 13px 11px;margin:8px;width:calc(100% - 16px)}
+  .hero-body h2{font-size:20px}
+  .hero-body p{font-size:13px;margin-bottom:8px}
+  .hero-play{font-size:15px;padding:10px 24px}
+  .hero-kicker{font-size:10.5px;padding:1px 8px}
+}
 @media (prefers-reduced-motion:reduce){
   .hero-track{transition:none}
 }
