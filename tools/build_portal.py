@@ -138,7 +138,7 @@ def ensure_lp_guard(s):
 # No game is excluded from full regeneration anymore.
 LOCAL_THUMB_GAMES = set()  # Beat Maker media migrated to R2 2026-12-11 after token reconnect
 # New Nova thumbnail lives on R2 (cache-busted name); game files untouched.
-THUMB_OVERRIDE = {"subway-sprint": "assets/images/subway-sprint/v8/thumbnail.webp", "canyon-rally": "assets/images/canyon-rally/thumbnail-v3.webp"}
+THUMB_OVERRIDE = {"subway-sprint": "assets/images/subway-sprint/v8/thumbnail.webp", "canyon-rally": "assets/images/canyon-rally/thumbnail-v5.webp"}
 LANGS = ["en", "ar", "fr", "es", "pt"]
 # Language option labels written IN the current page language (owner order
 # 2026-12-11): Arabic pages show الإنجليزية/العربية/الفرنسية, etc.
@@ -333,7 +333,7 @@ GAMES = [
       "ar": "انقر الوسادات لصنع الإيقاعات بـ6 آلات وأعد مزج الإيقاعات الجاهزة وافتح المجموعات وشارك رمز إيقاعك.",
       "fr": "Touchez les pads pour créer des beats avec 6 instruments, remixez, débloquez des kits et partagez votre code."}),
     ("canyon-rally", "Canyon Rally 3D", ["racing"], 0, True,
-     {"en": ["Rally", "3D", "Drift", "3 routes"], "ar": ["رالي", "ثلاثي الأبعاد", "انزلاق", "3 مسارات"], "fr": ["Rallye", "3D", "Dérapage", "3 parcours"]},
+     {"en": ["Rally", "3D", "Drift", "10 routes"], "ar": ["رالي", "ثلاثي الأبعاد", "انزلاق", "10 مسارات"], "fr": ["Rallye", "3D", "Dérapage", "10 parcours"]},
      {"en": "Race ten varied circuits against rivals, drift around curves and boost with nitro.", "ar": "تسابق في عشرة مسارات جبلية، وانزلق في المنعطفات واستخدم النيترو لتجاوز منافسيك.", "fr": "Affrontez vos rivaux sur dix parcours de montagne, dérapez et utilisez le nitro."}),
     ("nova-party-cards", "Nova Party Cards", ["cards"], 5, True,
      {"en": ['Card Game', 'Vs AI', '12 Tables'], "ar": ['لعبة ورق', 'ضد الذكاء الاصطناعي', '12 طاولة'], "fr": ['Jeu de Cartes', "Contre l'IA", '12 Tables']},
