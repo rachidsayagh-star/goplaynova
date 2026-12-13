@@ -479,3 +479,12 @@ html:fullscreen .game-wrap{min-height:100dvh!important;height:100dvh!important;p
 .rate-star.on{color:var(--gold,#f5b301)}
 .rate-status{margin:8px 0 0;opacity:.85;font-size:15px}
 .stars[data-rating]{white-space:nowrap}
+
+/* Related cards as horizontal row (owner 2026-12-13): 2 cards + peek of
+   3rd on phone like homepage rows, instead of a 2-column grid. */
+.game-wrap .game-info{min-width:0;width:100%;max-width:min(880px,100%);box-sizing:border-box}
+.game-info .tab-panel{min-width:0;max-width:100%}
+.game-info .tab-panel .grid{display:flex!important;gap:14px!important;overflow-x:auto!important;overflow-y:hidden!important;scrollbar-width:none;-webkit-overflow-scrolling:touch;margin:0 -16px!important;padding:4px 16px 10px!important;width:auto!important;max-width:calc(100% + 32px)!important;box-sizing:border-box;max-height:none!important;grid-template-columns:none!important;-webkit-mask-image:linear-gradient(90deg,#000 92%,transparent);mask-image:linear-gradient(90deg,#000 92%,transparent)}
+[dir="rtl"] .game-info .tab-panel .grid{-webkit-mask-image:linear-gradient(-90deg,#000 92%,transparent);mask-image:linear-gradient(-90deg,#000 92%,transparent)}
+.game-info .tab-panel .grid::-webkit-scrollbar{display:none}
+.game-info .tab-panel .card{flex:0 0 min(44vw,196px)!important}
