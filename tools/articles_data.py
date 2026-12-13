@@ -15,7 +15,1004 @@
 # Body blocks: ("h2", text) / ("p", text). Inline internal links:
 #   {game:<slug>|<label>}  {cat:<slug>|<label>}  {articles|<label>}
 # Arabic copy is Fusha (owner order). No invented statistics or fake news.
-ARTICLES = [{'slug': 'halo-campaign-evolved-firefight-december-15-2026',
+ARTICLES = [{'date': '2026-12-13',
+ 'hero': 'game-remakes-december-2026-rayman-thief-hero-art.webp',
+ 'hero_kind': 'generated',
+ 'i18n': {'ar': {'body': [('p',
+                           'إذا كنت تحب ألعاب أونلاين مجانية وألعاب الريترو وألعاب المنصات '
+                           'الكلاسيكية، فقد قدّم ديسمبر 2026 واحداً من أغرب أسابيع الألعاب الحديثة '
+                           'وأكثرها بهجة. فبين 1 و3 ديسمبر وصلت ستة ريميك وريماستر وإعادة تصور إلى '
+                           'Xbox وحده، وفق إحصاء Pure Xbox لإصدارات بداية ديسمبر، وجلبت الأيام '
+                           'الثلاثة نفسها نسخة Nintendo Switch 2 من لعبة تقمص أدوار يابانية '
+                           'محبوبة. أعادت Rayman Legends Retold بناء تحفة منصات من عام 2013 بثلاثة '
+                           'أبعاد كاملة، وبعثت Thief: The Dark Project Remastered كلاسيكية التخفي '
+                           'من عام 1998 التي علّمت جيلاً كاملاً الاختباء في الظلال، وحصلت '
+                           'Xenoblade Chronicles 3 على ترقية ضخمة لجهاز Switch 2. وبالنسبة لمحبي '
+                           'الألعاب الرائجة على PlayStation وXbox والحاسوب وNintendo، رسالة الشهر '
+                           'واضحة لا لبس فيها: الماضي لم يعد فقط، بل يتصدر موسم العطلات.'),
+                          ('h2', 'ستة إحياءات في ثلاثة أيام: تشكيلة بداية ديسمبر'),
+                          ('p',
+                           'بدأت الموجة في 1 ديسمبر مع Cloudberry Kingdom، نسخة حديثة محسّنة الدقة '
+                           'من لعبة المنصات الشهيرة بقسوتها بسعر 14.99 دولاراً، إلى جانب The '
+                           'Eternal Castle [REMASTERED]، معالجة عصرية لأصل يعود إلى 1987 بالسعر '
+                           'نفسه. وفي 2 ديسمبر أعادت The Falconeer: Revolution Remaster بناء '
+                           'قتالها الجوي مع إصلاح شامل للطيران ومحتوى إضافي مدمج بسعر 19.99 '
+                           'دولاراً. ثم جاء الخميس 3 ديسمبر، يوم مزدحم وصفه المعلقون بأنه من أغرب '
+                           'تواريخ تقويم الألعاب: Rayman Legends Retold وRayman Origins: Enhanced '
+                           'Edition من Ubisoft، وThief: The Dark Project Remastered من Nightdive '
+                           'Studios، وWarhammer 40,000: Dawn of War 4، وXenoblade Chronicles 3: '
+                           'Nintendo Switch 2 Edition، كلها في اليوم نفسه. وقد وصفت معاينة '
+                           'GameSpot لشهر ديسمبر الموسم بأنه فترة ألعاب طويلة لأمسيات الاحتفال، '
+                           'تقودها متعة اللعب التعاوني في Rayman، ولمرة نادرة كانت أكبر الإصدارات '
+                           'الجديدة في معظمها أصدقاء قدامى.'),
+                          ('p',
+                           'ما يجعل هذه الموجة مميزة أنها ليست نسخاً كسولة. فكل إصدار يجيب عن سؤال '
+                           'الريميك بطريقة مختلفة. الريماستر يُبقي اللعبة الأصلية ويمنحها ثوباً '
+                           'ألمع: دقة أعلى ومعدل إطارات أنعم وتحسينات لجودة الحياة. أما الريميك '
+                           'فيعيد بناء اللعبة من الصفر على أسس حديثة: رسوم جديدة وكاميرا جديدة '
+                           'وأحياناً محتوى جديد كلياً. وقد قدّم ديسمبر 2026 كل نقطة على هذا الطيف '
+                           'خلال اثنتين وسبعين ساعة، ولهذا بالضبط صار حديث اللاعبين الذين كبروا مع '
+                           'هذه الكلاسيكيات واللاعبين الأصغر الذين يلتقونها لأول مرة. وإذا كانت '
+                           'روح اللعب الفوري المبهج الذي تلتقطه وتلعب فوراً تروق لك، فإن '
+                           '{cat:arcade|ألعاب الأركيد المجانية} لدينا تمنحك الإحساس نفسه في متصفحك '
+                           'دون أي تنزيل.'),
+                          ('h2',
+                           'Rayman Legends Retold: تحفة ثنائية الأبعاد أُعيد بناؤها بثلاثة أبعاد'),
+                          ('p',
+                           'النجم الرئيسي هو Rayman Legends Retold، إعادة تصور Ubisoft Montpellier '
+                           'وUbisoft Milan للعبة منصات الحركة من عام 2013، صدرت في 3 ديسمبر على '
+                           'PlayStation 5 وXbox Series X|S وNintendo Switch 2 والحاسوب بسعر 39.99 '
+                           'دولاراً، مع تضمين Rayman Origins: Enhanced Edition. تعود كل المراحل '
+                           'الأصلية مبنية برسوم ثلاثية الأبعاد في محرك Snowdrop الخاص بـUbisoft، '
+                           'مع ميلان الكاميرا أثناء الجري، ومشاهد سينمائية مدبلجة بالكامل، وعالم '
+                           'جديد كلياً بنهايته الخاصة، ومراحل ركوب تنانين نحو عمق الشاشة، وأربع '
+                           'مراحل موسيقية جديدة، ونسخ Invaded مؤقتة من مراحل منجزة، ولعبة Kung '
+                           'Foot المصغرة لكرة القدم في القائمة الرئيسية. ويبقى اللعب التعاوني '
+                           'لأربعة لاعبين على الأريكة قلب التجربة، ما يجعلها لعبة عطلات مثالية '
+                           'يستطيع فيها اللاعب القوي حمل الوافد الجديد عبر الفوضى.'),
+                          ('p',
+                           'أحبها النقاد في معظمهم مع تحفظات صادقة. تحمل اللعبة تقييم 83 على '
+                           'Metacritic ونحو 85 على OpenCritic، ومنحت بعض المنابر 90 أو أكثر '
+                           'ووصفتها بإحياء رائع، بينما حذّر تقييم Game Informer البالغ 7 من 10 من '
+                           'أن الخلفيات ثلاثية الأبعاد الغنية قد تجعل الأشواك والمخاطر أصعب في '
+                           'القراءة مقارنة بالأصل الحاد من 2013. وصوّت اللاعبون بمحافظهم: دخلت '
+                           'Rayman Legends Retold قائمة مبيعات البرمجيات البريطانية في المركز '
+                           'السابع في أسبوعها الأول، الوافد الجديد الوحيد إلى المراكز العشرة '
+                           'الأولى، خلف Grand Theft Auto VI وEA Sports FC 27 ومتقدمة على Cyberpunk '
+                           '2077 Ultimate Edition. وبالنسبة لريميك لعبة منصات عمرها ثلاثة عشر '
+                           'عاماً، هذا ظهور لافت يثبت أن تصميم المراحل العظيم لا يشيخ أبداً، وهو '
+                           'درس تعيش به كل لعبة منصات مجانية و{game:monster-survivors|لعبة نجاة '
+                           'أركيد} حتى اليوم.'),
+                          ('h2', 'Thief وXenoblade: ظلال التخفي وترقية Switch 2'),
+                          ('p',
+                           'وفي أضواء 3 ديسمبر نفسها، جلبت Thief: The Dark Project Remastered اللص '
+                           'الأسطوري Garrett إلى أجهزة Xbox لأول مرة. أعاد استوديو Nightdive بناء '
+                           'لعبة التخفي الرائدة من Looking Glass Studios عام 1998 في محرك KEX مع '
+                           'دعم رسوم تصل إلى 4K ونماذج وخامات محدثة ومشاهد محسّنة وحوار معاد '
+                           'تسجيله. وتشمل الحزمة المهمات الأصلية الاثنتي عشرة كلها إضافة إلى مهمات '
+                           'Thief Gold الإضافية الثلاث، وفي أجرأ خطوات الموجة كلها توسعة قصصية '
+                           'جديدة كلياً باسم The Tarnished Mirror طُوّرت مع فريق تعديل المعجبين '
+                           'الشهير Black Parade، لتربط القصة بين اللعبة الأولى وThief II. وبسعر '
+                           '29.99 دولاراً على الحاسوب وPlayStation 5 وNintendo Switch 2 وXbox، هي '
+                           'مشروع حفظ وفصل جديد حقيقي في آن واحد، نوع الإحياء المحترم الذي يحلم به '
+                           'المعجبون.'),
+                          ('p',
+                           'أما Nintendo فاختارت طريق الترقية: وصلت Xenoblade Chronicles 3: '
+                           'Nintendo Switch 2 Edition في 3 ديسمبر أيضاً، تعمل بدقة تصل إلى 4K و60 '
+                           'إطاراً في الثانية في وضع الإرساء و1080p عند 60 إطاراً في الوضع '
+                           'المحمول، مع بطلة هجومية جديدة اسمها Shimmer ومشاهد رئيسية مدبلجة '
+                           'حديثاً وطور معارك من منظور علوي مستوحى من Vampire Survivors. وهذه '
+                           'الإضافة الأخيرة علامة جميلة على العصر: لعبة تقمص أدوار يابانية عملاقة '
+                           'تستعير حلقة لعبة مستقلة فيروسية، صيغة النجاة نفسها التي يمكنك لعبها '
+                           'مجاناً الآن في {game:monster-survivors|Monster Survivors}. وتُظهر '
+                           'الإصدارات الثلاثة الكبيرة في 3 ديسمبر مجتمعة كتاب اللعب الحديث كاملاً: '
+                           'ريميك كامل، وريماستر محب بمحتوى جديد، ونسخة محسّنة لعتاد جديد.'),
+                          ('h2', 'لماذا ينتصر الريميك والريماستر في العطلات؟'),
+                          ('p',
+                           'الناشرون لا يتصرفون بعاطفة بل بذكاء. فالكلاسيكية المحبوبة تصل بجمهور '
+                           'جاهز وتصميم مجرّب وعقود من التسويق الشفهي، ما يخفض المخاطرة كثيراً '
+                           'مقارنة بعلامة جديدة كلياً في سوق مكلفة. ويتتبع المحللون طفرة الريميك '
+                           'الحديثة إلى Resident Evil 2 عام 2019، التي أظهرت أن إعادة بناء كاملة '
+                           'تستطيع البيع كنجاح ضخم جديد مع إثارة حنين قوي. ويضيف ديسمبر ميزة أخرى: '
+                           'الإهداء. يستطيع أب لعب Rayman أو Thief في شبابه أن يسلّم النسخة '
+                           'الجديدة لأطفاله بثقة تامة، واللعب التعاوني لأربعة أو لعبة تقمص أدوار '
+                           'من مئة ساعة يملآن أمسيات الاحتفال الطويلة على أكمل وجه. أضف حجة الحفظ، '
+                           'كلاسيكيات تُنقذ من عتاد ميت وشيفرات مصدرية ضائعة، وستبدو موجة الريميك '
+                           'أقل كترند عابر وأكثر كركيزة دائمة في الصناعة.'),
+                          ('p',
+                           'وهناك مكسب إبداعي أيضاً. فحين يضيف ريميك عالماً جديداً، أو يكتب فريق '
+                           'تعديل معجبين توسعة رسمية، أو تخترع نسخة محسّنة طور نجاة، تعود الألعاب '
+                           'القديمة منصات حية بدل قطع متحف. وأفضل إحياءات ديسمبر 2026 تحترم الأصل '
+                           'وتمنح العائدين شيئاً جديداً حقاً لاكتشافه، وتقدّم تصميماً خالداً لجيل '
+                           'ربما لم يلمس قط لعبة تخفي من 1998 أو لعبة منصات من 2013. وهذا الجسر '
+                           'بين الأجيال هو بالضبط ما يُبقي ثقافة الألعاب سليمة، وهو الجسر نفسه '
+                           'الذي تبنيه ألعاب المتصفح المجانية كل يوم حين تجد حلقة ثعبان أو مطابقة '
+                           'ثلاثية أو دفاع أبراج كلاسيكية لاعباً جديداً كلياً على هاتف.'),
+                          ('h2', 'ماذا تعني موجة الريميك للألعاب المجانية على الإنترنت؟'),
+                          ('p',
+                           'وبالنسبة لمن يحبون الألعاب المجانية على الإنترنت، درس ديسمبر 2026 '
+                           'مشجع. أولاً، أسلوب اللعب البسيط المقروء الممتع فوراً لا يموت أبداً: '
+                           'إيقاع الجري والقفز واللكم في Rayman وتوتر الاختباء والتسلل في Thief '
+                           'قريبان من الحلقات التي تشغّل أفضل ألعاب المتصفح اليوم. ثانياً، اللعب '
+                           'التعاوني ومتعة الشاشة المشتركة في صعود، من فوضى أريكة Rayman إلى أطوار '
+                           'الدفاع عن الموجات المهيمنة على الشهر. ثالثاً، يقدّر اللاعبون بوضوح '
+                           'الألعاب التي تحترم وقتهم ومحفظتهم: حزمة بسعر 39.99 دولاراً بلعبتين '
+                           'كاملتين، وريماستر بسعر 29.99 دولاراً بحملة جديدة، وألعاب متصفح مجانية '
+                           'تبدأ في ثوانٍ، كلها تجيب عن الطلب نفسه بطرق مختلفة. يمكنك مطاردة ذلك '
+                           'الإحساس الكلاسيكي الآن في {game:snake-arena|Snake Arena}، أو الدفاع عن '
+                           'مملكتك في {game:tower-defense-kingdom|Tower Defense Kingdom}، أو ادعاء '
+                           'الأراضي في {game:territory-io-arena|Territory.io Arena}، بلا تنزيل '
+                           'وبلا حساب، فقط انقر والعب.'),
+                          ('p',
+                           'سواء أمضيت العطلات راكباً تنيناً مع Rayman، أو متسللاً كشبح في ظلال '
+                           'Thief، أو مستكشفاً عالم Xenoblade الواسع على Switch 2، أو مستمتعاً '
+                           'بألعاب مجانية على الإنترنت في متصفحك بين عشاءات العائلة، فقد أوضح '
+                           'ديسمبر 2026 شيئاً واحداً: الألعاب العظيمة خالدة، والصناعة تعلّمت '
+                           'أخيراً معاملة تاريخها ككنز. تابع {articles|مقالاتنا اليومية عن '
+                           'الألعاب} لاكتشاف الترند المقبل، وتذكّر أن أفضل الألعاب المجانية على '
+                           'الإنترنت في 2026 لا تحتاج تنزيلاً ولا انتظاراً، فالكلاسيكيات قديمها '
+                           'وجديدها على بُعد نقرة واحدة دائماً.'),
+                          ('h2', 'أسئلة شائعة'),
+                          ('p',
+                           'ما ريميك وريماستر الألعاب التي صدرت في ديسمبر 2026؟ وصلت ستة إحياءات '
+                           'إلى Xbox بين 1 و3 ديسمبر 2026: Cloudberry Kingdom وThe Eternal Castle '
+                           '[REMASTERED] في 1 ديسمبر، وThe Falconeer: Revolution Remaster في 2 '
+                           'ديسمبر، وRayman Legends Retold وRayman Origins: Enhanced Edition '
+                           'وThief: The Dark Project Remastered في 3 ديسمبر، اليوم نفسه الذي صدرت '
+                           'فيه Xenoblade Chronicles 3: Nintendo Switch 2 Edition.'),
+                          ('p',
+                           'كم سعر Rayman Legends Retold وأين يمكنني لعبها؟ صدرت Rayman Legends '
+                           'Retold في 3 ديسمبر 2026 على PlayStation 5 وXbox Series X|S وNintendo '
+                           'Switch 2 والحاسوب بسعر 39.99 دولاراً للنسخة القياسية التي تشمل Rayman '
+                           'Origins: Enhanced Edition. تحمل تقييم 83 على Metacritic وظهرت في '
+                           'المركز السابع في القائمة البريطانية.'),
+                          ('p',
+                           'ما الجديد في Thief: The Dark Project Remastered؟ يشمل ريماستر '
+                           'Nightdive لكلاسيكية التخفي من 1998 المهمات الأصلية الاثنتي عشرة ومهمات '
+                           'Thief Gold الإضافية الثلاث ورسوماً تصل إلى 4K وحواراً معاداً تسجيله '
+                           'وتوسعة جديدة كلياً باسم The Tarnished Mirror صُنعت مع مبدعي تعديل '
+                           'المعجبين Black Parade، بسعر 29.99 دولاراً.'),
+                          ('p',
+                           'هل يمكنني لعب ألعاب بأسلوب كلاسيكي مجاناً دون تنزيل؟ نعم. ألعاب '
+                           'الأركيد والثعبان والدفاع عن الأبراج والأراضي المستوحاة من الكلاسيكيات '
+                           'متاحة كألعاب مجانية على الإنترنت في GoPlayNova وتعمل فوراً في متصفحك '
+                           'على الهاتف أو اللوحي أو الحاسوب، بلا تثبيت وبلا حساب.')],
+                 'excerpt': 'افتُتح ديسمبر 2026 بموجة استثنائية من ريميك وريماستر الألعاب: ستة '
+                            'إحياءات وصلت بين 1 و3 ديسمبر، بقيادة Rayman Legends Retold وThief: '
+                            'The Dark Project Remastered. إليك سبب هيمنة الألعاب الكلاسيكية على '
+                            'موسم العطلات وما يعنيه ذلك لمحبي ألعاب أونلاين مجانية.',
+                 'seo_desc': 'ستة ريميك وريماستر ألعاب صدرت بين 1 و3 ديسمبر 2026 بقيادة Rayman '
+                             'Legends Retold بسعر 39.99 دولاراً وتقييم 83 على Metacritic وThief '
+                             'Remastered. لماذا تسيطر الكلاسيكيات على العطلات، وألعاب مجانية '
+                             'أونلاين للعب الآن.',
+                 'seo_title': 'ريميك الألعاب ديسمبر 2026: Rayman Legends Retold وThief Remastered '
+                              '| ألعاب أونلاين مجانية',
+                 'title': 'موجة الريميك في ديسمبر 2026: Rayman Legends Retold وThief Remastered '
+                          'وست كلاسيكيات تولد من جديد'},
+          'en': {'body': [('p',
+                           'If you love free online games, retro games and classic platformers, '
+                           'December 2026 just delivered one of the strangest and most joyful '
+                           'weeks in modern gaming. Between 1 and 3 December, six remakes, '
+                           'remasters and reimaginings arrived on Xbox alone, according to Pure '
+                           "Xbox's count of the early-December release slate — and the same three "
+                           'days also brought a Nintendo Switch 2 edition of a beloved JRPG. '
+                           'Rayman Legends Retold rebuilt a 2013 platforming masterpiece in full '
+                           '3D, Thief: The Dark Project Remastered resurrected the 1998 stealth '
+                           'classic that taught a generation to hide in the shadows, and Xenoblade '
+                           'Chronicles 3 received a meaty Switch 2 upgrade. For fans of trending '
+                           'games on PlayStation, Xbox, PC and Nintendo, the message of the month '
+                           'is unmistakable: the past is not just back — it is headlining the '
+                           'holiday season.'),
+                          ('h2', 'Six revivals in three days: the early-December line-up'),
+                          ('p',
+                           'The wave began on 1 December with Cloudberry Kingdom, a '
+                           'resolution-enhanced modern port of the famously brutal platformer at '
+                           '$14.99, alongside The Eternal Castle [REMASTERED], a modernised take '
+                           'on a 1987 original, also $14.99. On 2 December, The Falconeer: '
+                           'Revolution Remaster rebuilt its aerial combat with a flight overhaul '
+                           'and bundled DLC for $19.99. Then came Thursday 3 December, a day so '
+                           'packed that commentators called it one of the strangest dates on the '
+                           'gaming calendar: Rayman Legends Retold and Rayman Origins: Enhanced '
+                           'Edition from Ubisoft, Thief: The Dark Project Remastered from '
+                           'Nightdive Studios, Warhammer 40,000: Dawn of War 4, and Xenoblade '
+                           'Chronicles 3: Nintendo Switch 2 Edition all landed together. '
+                           "GameSpot's December preview framed the month as a season of year-end "
+                           'time-sinks for the festive period, with co-op fun in Rayman leading '
+                           'the charge — and for once, the biggest new releases were mostly old '
+                           'friends.'),
+                          ('p',
+                           'What makes this wave special is that these are not lazy ports. Each '
+                           'release answers the remake question differently. A remaster keeps the '
+                           'original game and gives it a shinier coat: higher resolution, smoother '
+                           'frame rates, quality-of-life fixes. A remake rebuilds the game from '
+                           'scratch on modern foundations: new graphics, new camera, sometimes new '
+                           'content entirely. December 2026 offered every point on that spectrum '
+                           'within seventy-two hours, which is exactly why it became such a '
+                           'talking point among players who grew up with these classics — and '
+                           'younger players meeting them for the first time. If that spirit of '
+                           'instant, joyful, pick-up-and-play gaming appeals to you, our '
+                           '{cat:arcade|free arcade games} deliver the same feeling in your '
+                           'browser with no download at all.'),
+                          ('h2', 'Rayman Legends Retold: a 2D masterpiece rebuilt in 3D'),
+                          ('p',
+                           'The headline act is Rayman Legends Retold, Ubisoft Montpellier and '
+                           "Ubisoft Milan's reimagining of the 2013 action-platformer, released on "
+                           '3 December for PlayStation 5, Xbox Series X|S, Nintendo Switch 2 and '
+                           'PC at $39.99, with Rayman Origins: Enhanced Edition bundled in. Every '
+                           'original level returns, rebuilt with three-dimensional visuals in '
+                           "Ubisoft's Snowdrop engine, the camera tilting as you run, plus fully "
+                           'voiced cutscenes, a brand-new realm with its own ending, '
+                           'into-the-screen dragon-riding stages, four new musical levels, timed '
+                           'Invaded remixes of finished levels and the Kung Foot soccer minigame '
+                           'on the main menu. Four-player couch co-op remains the heart of the '
+                           'experience, making it an ideal holiday game where a strong player can '
+                           'carry a newcomer through the chaos.'),
+                          ('p',
+                           'Critics mostly loved it, with honest caveats. The game holds a '
+                           'Metacritic score of 83 and an OpenCritic rating around 85, with some '
+                           'outlets awarding 90 or more and calling it a fantastic revival, while '
+                           "Game Informer's 7 out of 10 warned that the lush 3D backgrounds can "
+                           'make spikes and hazards harder to read than in the crisp 2013 '
+                           'original. Players voted with their wallets: Rayman Legends Retold '
+                           'entered the UK software chart at number seven in its first week, the '
+                           'only new entry in the top ten, sitting behind Grand Theft Auto VI and '
+                           'EA Sports FC 27 but ahead of Cyberpunk 2077 Ultimate Edition. For a '
+                           'remake of a thirteen-year-old platformer, that is a remarkable debut — '
+                           'and proof that great level design never goes out of style, a lesson '
+                           'every free platform game and {game:monster-survivors|arcade survival '
+                           'game} still lives by.'),
+                          ('h2', 'Thief and Xenoblade: stealth shadows and a Switch 2 upgrade'),
+                          ('p',
+                           'Sharing the 3 December spotlight, Thief: The Dark Project Remastered '
+                           'brought Garrett, the master thief, to Xbox consoles for the first '
+                           "time. Nightdive Studios rebuilt Looking Glass Studios' pioneering 1998 "
+                           'stealth game in its KEX Engine with support for up to 4K graphics, '
+                           'updated models and textures, enhanced cutscenes and re-recorded '
+                           'dialogue. The package includes all twelve original missions plus the '
+                           'three bonus missions from Thief Gold — and, in the boldest move of the '
+                           'whole wave, an all-new story expansion called The Tarnished Mirror, '
+                           'developed with the team behind the acclaimed Black Parade fan mod, '
+                           'bridging the story between the first game and Thief II. At $29.99 on '
+                           'PC, PlayStation 5, Nintendo Switch 2 and Xbox, it is both a '
+                           'preservation project and a genuinely new chapter, the kind of '
+                           'respectful revival fans dream about.'),
+                          ('p',
+                           'Nintendo, meanwhile, chose the upgrade path: Xenoblade Chronicles 3: '
+                           'Nintendo Switch 2 Edition also arrived on 3 December, running at up to '
+                           '4K and 60 frames per second docked and 1080p at 60fps in handheld '
+                           'mode, with a new offensive hero named Shimmer, newly voiced major '
+                           'cutscenes and a top-down, Vampire Survivors-inspired battle mode. That '
+                           'last addition is a lovely sign of the times — a giant JRPG borrowing '
+                           'the loop of a viral indie hit, the same survivors formula you can play '
+                           'free right now in {game:monster-survivors|Monster Survivors}. '
+                           'Together, the three big 3 December releases show the full modern '
+                           'playbook: full remake, loving remaster with new content, and enhanced '
+                           'edition for new hardware.'),
+                          ('h2', 'Why remakes and remasters are winning the holidays'),
+                          ('p',
+                           'Publishers are not being sentimental; they are being smart. A beloved '
+                           'classic arrives with a built-in audience, proven design and decades of '
+                           'word of mouth, which dramatically lowers the risk compared with a '
+                           'brand-new franchise in an expensive market. Analysts have traced the '
+                           'modern remake boom to Resident Evil 2 in 2019, which showed that a '
+                           'full-scale rebuild could sell like a new blockbuster while triggering '
+                           'powerful nostalgia. December adds another advantage: gift-giving. A '
+                           'parent who played Rayman or Thief in their youth can hand the new '
+                           'version to their children with total confidence, and four-player co-op '
+                           'or a hundred-hour JRPG fills the long festive evenings perfectly. Add '
+                           'the preservation argument — classics rescued from dead hardware and '
+                           'lost source code — and the remake wave starts to look less like a '
+                           'trend and more like a permanent pillar of the industry.'),
+                          ('p',
+                           'There is a creative upside too. When a remake adds a new realm, a '
+                           'fan-mod team writes an official expansion, or an enhanced edition '
+                           'invents a survivors mode, old games become living platforms again '
+                           'rather than museum pieces. The best revivals of December 2026 respect '
+                           'the original while giving returning players something genuinely new to '
+                           'discover, and they introduce timeless design to a generation that '
+                           'might never have touched a 1998 stealth game or a 2013 platformer. '
+                           'That bridge between generations is exactly what keeps gaming culture '
+                           'healthy — and it is the same bridge free browser games build every day '
+                           'when a classic snake, match-3 or tower-defense loop finds a brand-new '
+                           'player on a phone.'),
+                          ('h2', 'What the remake wave means for free online games'),
+                          ('p',
+                           'For players who love free online games, the lesson of December 2026 is '
+                           'encouraging. First, simple, readable, instantly fun gameplay never '
+                           "dies: Rayman's run-jump-punch rhythm and Thief's hide-and-sneak "
+                           "tension are cousins of the loops that power today's best browser "
+                           "games. Second, co-op and shared-screen fun are surging, from Rayman's "
+                           'couch chaos to the wave-defense modes dominating the month. Third, '
+                           'players clearly value games that respect their time and their wallet — '
+                           'a $39.99 bundle with two full games, a $29.99 remaster with a new '
+                           'campaign, and free browser titles that start in seconds all answer the '
+                           'same demand in different ways. You can chase that classic feeling '
+                           'right now in {game:snake-arena|Snake Arena}, defend your kingdom in '
+                           '{game:tower-defense-kingdom|Tower Defense Kingdom}, or claim territory '
+                           'in {game:territory-io-arena|Territory.io Arena} — no download, no '
+                           'account, just tap and play.'),
+                          ('p',
+                           'So whether you spend the holidays dragon-riding with Rayman, ghosting '
+                           "through Thief's shadows, exploring Xenoblade's vast world on Switch 2, "
+                           'or enjoying free online games in your browser between family dinners, '
+                           'December 2026 has made one thing clear: great games are forever, and '
+                           'the industry has finally learned to treat its own history as treasure. '
+                           'Keep following our {articles|daily gaming articles} for the next '
+                           'trend, and remember that the best free online games of 2026 need no '
+                           'download and no waiting — the classics, old and new, are always one '
+                           'tap away.'),
+                          ('h2', 'Frequently asked questions'),
+                          ('p',
+                           'Which game remakes and remasters launched in December 2026? Six '
+                           'revivals landed on Xbox between 1 and 3 December 2026: Cloudberry '
+                           'Kingdom and The Eternal Castle [REMASTERED] on 1 December, The '
+                           'Falconeer: Revolution Remaster on 2 December, and Rayman Legends '
+                           'Retold, Rayman Origins: Enhanced Edition and Thief: The Dark Project '
+                           'Remastered on 3 December, the same day as Xenoblade Chronicles 3: '
+                           'Nintendo Switch 2 Edition.'),
+                          ('p',
+                           'How much does Rayman Legends Retold cost and where can I play it? '
+                           'Rayman Legends Retold launched on 3 December 2026 for PlayStation 5, '
+                           'Xbox Series X|S, Nintendo Switch 2 and PC at $39.99 for the standard '
+                           'edition, which includes Rayman Origins: Enhanced Edition. It holds a '
+                           'Metacritic score of 83 and debuted at number seven on the UK chart.'),
+                          ('p',
+                           "What is new in Thief: The Dark Project Remastered? Nightdive's "
+                           'remaster of the 1998 stealth classic includes the twelve original '
+                           'missions, the three Thief Gold bonus missions, up to 4K graphics, '
+                           're-recorded dialogue and a brand-new expansion, The Tarnished Mirror, '
+                           'made with the creators of the Black Parade fan mod, for $29.99.'),
+                          ('p',
+                           'Can I play classic-style games free without downloading? Yes. Arcade, '
+                           'snake, tower-defense and territory games inspired by the classics are '
+                           'available as free online games on GoPlayNova and run instantly in your '
+                           'browser on phone, tablet or computer, with no installation and no '
+                           'account.')],
+                 'excerpt': 'December 2026 opened with an extraordinary wave of game remakes and '
+                            'remasters: six revivals landed between 1 and 3 December, led by '
+                            'Rayman Legends Retold and Thief: The Dark Project Remastered. Here is '
+                            'why classic games are dominating the holiday season — and what it '
+                            'means for free online games.',
+                 'seo_desc': 'Six game remakes and remasters launched 1–3 December 2026, led by '
+                             'Rayman Legends Retold ($39.99, Metacritic 83) and Thief Remastered. '
+                             'Why retro revivals rule the holidays, plus free online games to play '
+                             'now.',
+                 'seo_title': 'Game Remakes December 2026: Rayman Legends Retold, Thief Remastered '
+                              '| Free Online Games News',
+                 'title': 'The December 2026 Remake Wave: Rayman Legends Retold, Thief Remastered '
+                          'and Six Classics Reborn'},
+          'es': {'body': [('p',
+                           'Si te gustan los juegos gratis online, los juegos retro y los '
+                           'plataformas clásicos, diciembre de 2026 acaba de entregar una de las '
+                           'semanas más extrañas y alegres del videojuego moderno. Entre el 1 y el '
+                           '3 de diciembre llegaron seis remakes, remasters y reinvenciones solo a '
+                           'Xbox, según el recuento de Pure Xbox de los lanzamientos de principios '
+                           'de diciembre, y esos mismos tres días trajeron también una edición '
+                           'para Nintendo Switch 2 de un querido JRPG. Rayman Legends Retold '
+                           'reconstruyó una obra maestra de plataformas de 2013 en 3D completo, '
+                           'Thief: The Dark Project Remastered resucitó el clásico del sigilo de '
+                           '1998 que enseñó a una generación a esconderse en las sombras, y '
+                           'Xenoblade Chronicles 3 recibió una contundente mejora para Switch 2. '
+                           'Para los fans de los juegos de moda en PlayStation, Xbox, PC y '
+                           'Nintendo, el mensaje del mes es inconfundible: el pasado no solo ha '
+                           'vuelto, encabeza la temporada navideña.'),
+                          ('h2',
+                           'Seis renacimientos en tres días: la alineación de principios de '
+                           'diciembre'),
+                          ('p',
+                           'La ola comenzó el 1 de diciembre con Cloudberry Kingdom, una versión '
+                           'moderna con resolución mejorada del plataformas famoso por su '
+                           'brutalidad, a 14,99 $, junto a The Eternal Castle [REMASTERED], una '
+                           'puesta al día de un original de 1987, también a 14,99 $. El 2 de '
+                           'diciembre, The Falconeer: Revolution Remaster reconstruyó su combate '
+                           'aéreo con una reforma del vuelo y DLC incluido por 19,99 $. Después '
+                           'llegó el jueves 3 de diciembre, un día tan cargado que los '
+                           'comentaristas lo llamaron una de las fechas más extrañas del '
+                           'calendario de juegos: Rayman Legends Retold y Rayman Origins: Enhanced '
+                           'Edition de Ubisoft, Thief: The Dark Project Remastered de Nightdive '
+                           'Studios, Warhammer 40,000: Dawn of War 4 y Xenoblade Chronicles 3: '
+                           'Nintendo Switch 2 Edition, todos el mismo día. El avance de diciembre '
+                           'de GameSpot describía el mes como una temporada de juegos absorbentes '
+                           'para las fiestas, con la diversión cooperativa de Rayman al frente, y '
+                           'por una vez los mayores lanzamientos nuevos eran en su mayoría viejos '
+                           'amigos.'),
+                          ('p',
+                           'Lo que hace especial esta ola es que no son versiones perezosas. Cada '
+                           'lanzamiento responde de forma distinta a la pregunta del remake. Un '
+                           'remaster conserva el juego original y le da un abrigo más brillante: '
+                           'mayor resolución, fotogramas más fluidos, mejoras de comodidad. Un '
+                           'remake reconstruye el juego desde cero sobre cimientos modernos: '
+                           'nuevos gráficos, nueva cámara, a veces contenido totalmente nuevo. '
+                           'Diciembre de 2026 ofreció cada punto de ese espectro en setenta y dos '
+                           'horas, exactamente por eso se convirtió en tema de conversación entre '
+                           'quienes crecieron con estos clásicos y los jugadores más jóvenes que '
+                           'los conocen por primera vez. Si ese espíritu de juego instantáneo y '
+                           'alegre te atrae, nuestros {cat:arcade|juegos arcade gratis} ofrecen la '
+                           'misma sensación en tu navegador sin ninguna descarga.'),
+                          ('h2', 'Rayman Legends Retold: una obra maestra 2D reconstruida en 3D'),
+                          ('p',
+                           'La estrella es Rayman Legends Retold, la reinvención de Ubisoft '
+                           'Montpellier y Ubisoft Milan del plataformas de acción de 2013, lanzada '
+                           'el 3 de diciembre para PlayStation 5, Xbox Series X|S, Nintendo Switch '
+                           '2 y PC a 39,99 $, con Rayman Origins: Enhanced Edition incluido. Todos '
+                           'los niveles originales regresan, reconstruidos con visuales '
+                           'tridimensionales en el motor Snowdrop de Ubisoft, con la cámara '
+                           'inclinándose mientras corres, además de cinemáticas totalmente '
+                           'dobladas, un reino completamente nuevo con su propio final, fases de '
+                           'montar dragones hacia la pantalla, cuatro niveles musicales nuevos, '
+                           'remezclas Invaded cronometradas de niveles completados y el minijuego '
+                           'de fútbol Kung Foot en el menú principal. El cooperativo de sofá para '
+                           'cuatro jugadores sigue siendo el corazón de la experiencia, ideal para '
+                           'las fiestas, donde un jugador fuerte puede llevar a un recién llegado '
+                           'a través del caos.'),
+                          ('p',
+                           'La crítica lo adoró en su mayoría, con reservas honestas. El juego '
+                           'tiene un 83 en Metacritic y alrededor de 85 en OpenCritic, con algunos '
+                           'medios otorgando 90 o más y llamándolo un renacimiento fantástico, '
+                           'mientras que el 7 sobre 10 de Game Informer advirtió que los '
+                           'exuberantes fondos 3D pueden hacer que pinchos y peligros se lean peor '
+                           'que en el nítido original de 2013. Los jugadores votaron con la '
+                           'cartera: Rayman Legends Retold entró en el número siete de la lista '
+                           'británica de software en su primera semana, la única novedad del top '
+                           'diez, detrás de Grand Theft Auto VI y EA Sports FC 27 pero por delante '
+                           'de Cyberpunk 2077 Ultimate Edition. Para el remake de un plataformas '
+                           'de trece años, es un debut notable y la prueba de que un gran diseño '
+                           'de niveles nunca envejece, una lección de la que aún vive cada juego '
+                           'de plataformas gratis y {game:monster-survivors|juego arcade de '
+                           'supervivencia}.'),
+                          ('h2', 'Thief y Xenoblade: sombras de sigilo y mejora para Switch 2'),
+                          ('p',
+                           'Compartiendo los focos del 3 de diciembre, Thief: The Dark Project '
+                           'Remastered llevó a Garrett, el maestro ladrón, a las consolas Xbox por '
+                           'primera vez. Nightdive Studios reconstruyó el pionero juego de sigilo '
+                           'de Looking Glass Studios de 1998 en su motor KEX, con gráficos de '
+                           'hasta 4K, modelos y texturas actualizados, cinemáticas mejoradas y '
+                           'diálogos regrabados. El paquete incluye las doce misiones originales '
+                           'más las tres misiones extra de Thief Gold y, en el movimiento más '
+                           'audaz de toda la ola, una expansión de historia completamente nueva '
+                           'llamada The Tarnished Mirror, desarrollada con el equipo del aclamado '
+                           'mod de fans Black Parade, que tiende un puente entre el primer juego y '
+                           'Thief II. A 29,99 $ en PC, PlayStation 5, Nintendo Switch 2 y Xbox, es '
+                           'a la vez un proyecto de preservación y un capítulo genuinamente nuevo, '
+                           'el tipo de renacimiento respetuoso con el que sueñan los fans.'),
+                          ('p',
+                           'Nintendo, por su parte, eligió la vía de la mejora: Xenoblade '
+                           'Chronicles 3: Nintendo Switch 2 Edition también llegó el 3 de '
+                           'diciembre, funcionando hasta en 4K y 60 fotogramas por segundo en modo '
+                           'sobremesa y 1080p a 60 fps en portátil, con una nueva heroína ofensiva '
+                           'llamada Shimmer, cinemáticas principales ahora dobladas y un modo de '
+                           'batalla cenital inspirado en Vampire Survivors. Esa última '
+                           'incorporación es una bonita señal de los tiempos: un JRPG gigante '
+                           'tomando prestado el bucle de un éxito indie viral, la misma fórmula '
+                           'survivors que puedes jugar gratis ahora mismo en '
+                           '{game:monster-survivors|Monster Survivors}. Juntos, los tres grandes '
+                           'lanzamientos del 3 de diciembre muestran todo el manual moderno: '
+                           'remake completo, remaster cariñoso con contenido nuevo y edición '
+                           'mejorada para hardware nuevo.'),
+                          ('h2', 'Por qué los remakes y remasters ganan las fiestas'),
+                          ('p',
+                           'Las editoras no son sentimentales, son listas. Un clásico querido '
+                           'llega con público incorporado, diseño probado y décadas de boca a '
+                           'boca, lo que reduce enormemente el riesgo frente a una franquicia '
+                           'completamente nueva en un mercado caro. Los analistas remontan el boom '
+                           'moderno del remake a Resident Evil 2 en 2019, que demostró que una '
+                           'reconstrucción completa podía vender como un nuevo éxito de taquilla '
+                           'despertando una poderosa nostalgia. Diciembre añade otra ventaja: los '
+                           'regalos. Un padre que jugó a Rayman o Thief en su juventud puede '
+                           'entregar la nueva versión a sus hijos con total confianza, y el '
+                           'cooperativo para cuatro o un JRPG de cien horas llenan perfectamente '
+                           'las largas noches festivas. Añade el argumento de la preservación '
+                           '—clásicos rescatados de hardware muerto y código fuente perdido— y la '
+                           'ola de remakes parece menos una tendencia y más un pilar permanente de '
+                           'la industria.'),
+                          ('p',
+                           'También hay un beneficio creativo. Cuando un remake añade un reino '
+                           'nuevo, un equipo de modders escribe una expansión oficial o una '
+                           'edición mejorada inventa un modo survivors, los juegos viejos vuelven '
+                           'a ser plataformas vivas en lugar de piezas de museo. Los mejores '
+                           'renacimientos de diciembre de 2026 respetan el original y ofrecen a '
+                           'quienes regresan algo genuinamente nuevo que descubrir, presentando un '
+                           'diseño atemporal a una generación que quizá nunca tocó un juego de '
+                           'sigilo de 1998 o un plataformas de 2013. Ese puente entre generaciones '
+                           'es exactamente lo que mantiene sana la cultura del videojuego, el '
+                           'mismo puente que los juegos de navegador gratis construyen cada día '
+                           'cuando un bucle clásico de serpiente, match-3 o defensa de torres '
+                           'encuentra a un jugador completamente nuevo en un teléfono.'),
+                          ('h2', 'Qué significa la ola de remakes para los juegos gratis online'),
+                          ('p',
+                           'Para quienes aman los juegos gratis online, la lección de diciembre de '
+                           '2026 es alentadora. Primero, una jugabilidad simple, legible y '
+                           'divertida al instante nunca muere: el ritmo de correr, saltar y '
+                           'golpear de Rayman y la tensión de esconderse y escabullirse de Thief '
+                           'son primos de los bucles que impulsan los mejores juegos de navegador '
+                           'de hoy. Segundo, el cooperativo y la diversión en pantalla compartida '
+                           'están en auge, del caos de sofá de Rayman a los modos de defensa por '
+                           'oleadas que dominan el mes. Tercero, los jugadores valoran claramente '
+                           'los juegos que respetan su tiempo y su bolsillo: un pack de 39,99 $ '
+                           'con dos juegos completos, un remaster de 29,99 $ con una campaña nueva '
+                           'y títulos de navegador gratis que arrancan en segundos responden a la '
+                           'misma demanda de formas distintas. Recupera esa sensación clásica '
+                           'ahora mismo en {game:snake-arena|Snake Arena}, defiende tu reino en '
+                           '{game:tower-defense-kingdom|Tower Defense Kingdom} o reclama '
+                           'territorio en {game:territory-io-arena|Territory.io Arena}, sin '
+                           'descarga ni cuenta, solo toca y juega.'),
+                          ('p',
+                           'Así que tanto si pasas las fiestas montando dragones con Rayman, '
+                           'deslizándote como un fantasma por las sombras de Thief, explorando el '
+                           'vasto mundo de Xenoblade en Switch 2 o disfrutando de juegos gratis '
+                           'online en tu navegador entre cenas familiares, diciembre de 2026 ha '
+                           'dejado algo claro: los grandes juegos son para siempre y la industria '
+                           'por fin ha aprendido a tratar su propia historia como un tesoro. Sigue '
+                           'nuestros {articles|artículos diarios de juegos} para la próxima '
+                           'tendencia y recuerda que los mejores juegos gratis online de 2026 no '
+                           'necesitan descarga ni espera: los clásicos, viejos y nuevos, están '
+                           'siempre a un toque.'),
+                          ('h2', 'Preguntas frecuentes'),
+                          ('p',
+                           '¿Qué remakes y remasters se lanzaron en diciembre de 2026? Seis '
+                           'renacimientos llegaron a Xbox entre el 1 y el 3 de diciembre de 2026: '
+                           'Cloudberry Kingdom y The Eternal Castle [REMASTERED] el 1 de '
+                           'diciembre, The Falconeer: Revolution Remaster el 2 de diciembre, y '
+                           'Rayman Legends Retold, Rayman Origins: Enhanced Edition y Thief: The '
+                           'Dark Project Remastered el 3 de diciembre, el mismo día que Xenoblade '
+                           'Chronicles 3: Nintendo Switch 2 Edition.'),
+                          ('p',
+                           '¿Cuánto cuesta Rayman Legends Retold y dónde puedo jugarlo? Rayman '
+                           'Legends Retold se lanzó el 3 de diciembre de 2026 para PlayStation 5, '
+                           'Xbox Series X|S, Nintendo Switch 2 y PC a 39,99 $ la edición estándar, '
+                           'que incluye Rayman Origins: Enhanced Edition. Tiene un 83 en '
+                           'Metacritic y debutó en el número siete de la lista británica.'),
+                          ('p',
+                           '¿Qué hay de nuevo en Thief: The Dark Project Remastered? El remaster '
+                           'de Nightdive del clásico del sigilo de 1998 incluye las doce misiones '
+                           'originales, las tres misiones extra de Thief Gold, gráficos de hasta '
+                           '4K, diálogos regrabados y una expansión completamente nueva, The '
+                           'Tarnished Mirror, hecha con los creadores del mod de fans Black '
+                           'Parade, por 29,99 $.'),
+                          ('p',
+                           '¿Puedo jugar gratis a juegos de estilo clásico sin descargar? Sí. Los '
+                           'juegos arcade, de serpiente, defensa de torres y territorio inspirados '
+                           'en los clásicos están disponibles como juegos gratis online en '
+                           'GoPlayNova y funcionan al instante en tu navegador en teléfono, '
+                           'tableta u ordenador, sin instalación ni cuenta.')],
+                 'excerpt': 'Diciembre de 2026 se abrió con una ola extraordinaria de remakes y '
+                            'remasters: seis renacimientos entre el 1 y el 3 de diciembre, '
+                            'liderados por Rayman Legends Retold y Thief: The Dark Project '
+                            'Remastered. Por qué los clásicos dominan las fiestas y qué significa '
+                            'para los juegos gratis online.',
+                 'seo_desc': 'Seis remakes y remasters lanzados del 1 al 3 de diciembre de 2026, '
+                             'liderados por Rayman Legends Retold (39,99 $, Metacritic 83) y Thief '
+                             'Remastered. Por qué los clásicos reinan en las fiestas y juegos '
+                             'gratis online para jugar ahora.',
+                 'seo_title': 'Remakes de juegos diciembre 2026: Rayman Legends Retold, Thief '
+                              'Remastered | Juegos gratis online',
+                 'title': 'La ola de remakes de diciembre de 2026: Rayman Legends Retold, Thief '
+                          'Remastered y seis clásicos que renacen'},
+          'fr': {'body': [('p',
+                           'Si vous aimez les jeux gratuits en ligne, les jeux rétro et les '
+                           "plateformes classiques, décembre 2026 vient de livrer l'une des "
+                           'semaines les plus étranges et joyeuses du jeu moderne. Entre le 1er et '
+                           'le 3 décembre, six remakes, remasters et réinventions sont arrivés '
+                           'rien que sur Xbox, selon le décompte de Pure Xbox des sorties de début '
+                           'décembre — et ces mêmes trois jours ont aussi vu une édition Nintendo '
+                           "Switch 2 d'un JRPG adoré. Rayman Legends Retold a reconstruit un "
+                           "chef-d'œuvre de plateforme de 2013 en vraie 3D, Thief: The Dark "
+                           "Project Remastered a ressuscité le classique de l'infiltration de 1998 "
+                           "qui a appris à une génération à se cacher dans l'ombre, et Xenoblade "
+                           'Chronicles 3 a reçu une copieuse mise à niveau Switch 2. Pour les fans '
+                           'de jeux tendance sur PlayStation, Xbox, PC et Nintendo, le message du '
+                           "mois est sans appel : le passé n'est pas seulement de retour, il tient "
+                           "la tête d'affiche des fêtes."),
+                          ('h2',
+                           'Six renaissances en trois jours : le programme de début décembre'),
+                          ('p',
+                           'La vague a commencé le 1er décembre avec Cloudberry Kingdom, portage '
+                           'moderne à résolution améliorée du platformer célèbre pour sa brutalité '
+                           'à 14,99 $, aux côtés de The Eternal Castle [REMASTERED], version '
+                           "modernisée d'un original de 1987, également 14,99 $. Le 2 décembre, "
+                           'The Falconeer: Revolution Remaster a reconstruit son combat aérien '
+                           'avec une refonte du vol et des DLC inclus pour 19,99 $. Puis vint le '
+                           "jeudi 3 décembre, une journée si chargée que les commentateurs l'ont "
+                           "qualifiée de l'une des dates les plus étranges du calendrier "
+                           'vidéoludique : Rayman Legends Retold et Rayman Origins: Enhanced '
+                           "Edition d'Ubisoft, Thief: The Dark Project Remastered de Nightdive "
+                           'Studios, Warhammer 40,000: Dawn of War 4 et Xenoblade Chronicles 3: '
+                           "Nintendo Switch 2 Edition, tous le même jour. L'aperçu de décembre de "
+                           'GameSpot décrivait le mois comme une saison de jeux chronophages pour '
+                           'les fêtes, avec le fun coopératif de Rayman en tête — et pour une '
+                           'fois, les plus grosses nouveautés étaient surtout de vieux amis.'),
+                          ('p',
+                           "Ce qui rend cette vague spéciale, c'est qu'il ne s'agit pas de "
+                           'portages paresseux. Chaque sortie répond différemment à la question du '
+                           'remake. Un remaster garde le jeu original et lui offre un manteau plus '
+                           'brillant : résolution supérieure, framerate plus fluide, correctifs de '
+                           'confort. Un remake reconstruit le jeu de zéro sur des fondations '
+                           'modernes : nouveaux graphismes, nouvelle caméra, parfois du contenu '
+                           'entièrement nouveau. Décembre 2026 a offert chaque point de ce spectre '
+                           'en soixante-douze heures, exactement pourquoi le sujet a tant fait '
+                           'parler les joueurs qui ont grandi avec ces classiques — et les plus '
+                           'jeunes qui les découvrent. Si cet esprit de jeu instantané et joyeux '
+                           "vous parle, nos {cat:arcade|jeux d'arcade gratuits} offrent la même "
+                           'sensation dans votre navigateur, sans aucun téléchargement.'),
+                          ('h2', "Rayman Legends Retold : un chef-d'œuvre 2D reconstruit en 3D"),
+                          ('p',
+                           "La tête d'affiche est Rayman Legends Retold, la réinvention par "
+                           "Ubisoft Montpellier et Ubisoft Milan du platformer d'action de 2013, "
+                           'sortie le 3 décembre sur PlayStation 5, Xbox Series X|S, Nintendo '
+                           'Switch 2 et PC à 39,99 $, avec Rayman Origins: Enhanced Edition '
+                           'inclus. Tous les niveaux originaux reviennent, reconstruits en visuels '
+                           "tridimensionnels dans le moteur Snowdrop d'Ubisoft, la caméra "
+                           'basculant pendant la course, plus des cinématiques entièrement '
+                           'doublées, un tout nouveau royaume avec sa propre fin, des stages de '
+                           "dragon vers la profondeur de l'écran, quatre nouveaux niveaux "
+                           'musicaux, des remixes Invaded chronométrés de niveaux terminés et le '
+                           'mini-jeu de football Kung Foot au menu principal. La coopération '
+                           "canapé à quatre reste le cœur de l'expérience, idéale pour les fêtes "
+                           'où un joueur fort peut porter un débutant à travers le chaos.'),
+                          ('p',
+                           'Les critiques ont globalement adoré, avec des réserves honnêtes. Le '
+                           'jeu affiche 83 sur Metacritic et environ 85 sur OpenCritic, certains '
+                           'médias accordant 90 ou plus et saluant une renaissance fantastique, '
+                           'tandis que le 7 sur 10 de Game Informer avertissait que les décors 3D '
+                           'luxuriants rendent pics et dangers plus difficiles à lire que dans '
+                           "l'original net de 2013. Les joueurs ont voté avec leur portefeuille : "
+                           'Rayman Legends Retold est entré à la septième place du classement '
+                           'britannique des logiciels lors de sa première semaine, seule nouveauté '
+                           'du top dix, derrière Grand Theft Auto VI et EA Sports FC 27 mais '
+                           "devant Cyberpunk 2077 Ultimate Edition. Pour le remake d'un platformer "
+                           "de treize ans, c'est un début remarquable — la preuve qu'un grand "
+                           'level design ne vieillit jamais, leçon dont vit encore chaque jeu de '
+                           'plateforme gratuit et {game:monster-survivors|jeu de survie arcade}.'),
+                          ('h2',
+                           "Thief et Xenoblade : ombres d'infiltration et mise à niveau Switch 2"),
+                          ('p',
+                           'Partageant les projecteurs du 3 décembre, Thief: The Dark Project '
+                           'Remastered a amené Garrett, le maître voleur, sur les consoles Xbox '
+                           'pour la première fois. Nightdive Studios a reconstruit le jeu '
+                           "d'infiltration pionnier de Looking Glass Studios de 1998 dans son "
+                           "moteur KEX, avec des graphismes jusqu'en 4K, des modèles et textures "
+                           'mis à jour, des cinématiques améliorées et des dialogues '
+                           'réenregistrés. Le pack comprend les douze missions originales plus les '
+                           'trois missions bonus de Thief Gold — et, geste le plus audacieux de '
+                           'toute la vague, une toute nouvelle extension scénarisée, The Tarnished '
+                           "Mirror, développée avec l'équipe du célèbre mod de fans Black Parade, "
+                           "reliant l'histoire entre le premier jeu et Thief II. À 29,99 $ sur PC, "
+                           "PlayStation 5, Nintendo Switch 2 et Xbox, c'est à la fois un projet de "
+                           'préservation et un chapitre vraiment nouveau, le genre de renaissance '
+                           'respectueuse dont rêvent les fans.'),
+                          ('p',
+                           'Nintendo, de son côté, a choisi la voie de la mise à niveau : '
+                           'Xenoblade Chronicles 3: Nintendo Switch 2 Edition est aussi arrivé le '
+                           "3 décembre, jusqu'en 4K et 60 images par seconde en mode docké et "
+                           '1080p à 60 fps en portable, avec une nouvelle héroïne offensive nommée '
+                           'Shimmer, des cinématiques majeures désormais doublées et un mode de '
+                           'bataille en vue de dessus inspiré de Vampire Survivors. Ce dernier '
+                           'ajout est un joli signe des temps — un JRPG géant empruntant la boucle '
+                           "d'un hit indépendant viral, la même formule survivors que vous pouvez "
+                           'jouer gratuitement dès maintenant dans {game:monster-survivors|Monster '
+                           'Survivors}. Ensemble, les trois grandes sorties du 3 décembre montrent '
+                           'tout le manuel moderne : remake complet, remaster amoureux avec '
+                           'contenu nouveau, et édition améliorée pour nouveau matériel.'),
+                          ('h2', 'Pourquoi les remakes et remasters gagnent les fêtes'),
+                          ('p',
+                           'Les éditeurs ne sont pas sentimentaux, ils sont malins. Un classique '
+                           'adoré arrive avec un public intégré, un design éprouvé et des '
+                           'décennies de bouche-à-oreille, ce qui réduit considérablement le '
+                           'risque par rapport à une franchise entièrement nouvelle sur un marché '
+                           'coûteux. Les analystes font remonter le boom moderne du remake à '
+                           "Resident Evil 2 en 2019, qui a montré qu'une reconstruction complète "
+                           'pouvait se vendre comme un nouveau blockbuster tout en déclenchant une '
+                           'puissante nostalgie. Décembre ajoute un autre atout : les cadeaux. Un '
+                           'parent qui a joué à Rayman ou Thief dans sa jeunesse peut offrir la '
+                           'nouvelle version à ses enfants en toute confiance, et la coopération à '
+                           'quatre ou un JRPG de cent heures remplissent parfaitement les longues '
+                           "soirées de fête. Ajoutez l'argument de la préservation — des "
+                           'classiques sauvés du matériel mort et du code source perdu — et la '
+                           "vague de remakes ressemble moins à une tendance qu'à un pilier "
+                           "permanent de l'industrie."),
+                          ('p',
+                           'Il y a aussi un bénéfice créatif. Quand un remake ajoute un nouveau '
+                           "royaume, qu'une équipe de moddeurs écrit une extension officielle ou "
+                           "qu'une édition améliorée invente un mode survivors, les vieux jeux "
+                           'redeviennent des plateformes vivantes plutôt que des pièces de musée. '
+                           "Les meilleures renaissances de décembre 2026 respectent l'original "
+                           'tout en offrant aux revenants quelque chose de vraiment nouveau à '
+                           "découvrir, et présentent un design intemporel à une génération qui n'a "
+                           "peut-être jamais touché un jeu d'infiltration de 1998 ou un platformer "
+                           'de 2013. Ce pont entre générations est exactement ce qui garde la '
+                           'culture du jeu en bonne santé — le même pont que les jeux navigateur '
+                           'gratuits construisent chaque jour quand une boucle classique de '
+                           'serpent, match-3 ou tower defense trouve un tout nouveau joueur sur un '
+                           'téléphone.'),
+                          ('h2',
+                           'Ce que la vague de remakes signifie pour les jeux gratuits en ligne'),
+                          ('p',
+                           'Pour les joueurs qui aiment les jeux gratuits en ligne, la leçon de '
+                           "décembre 2026 est encourageante. D'abord, un gameplay simple, lisible "
+                           'et immédiatement amusant ne meurt jamais : le rythme '
+                           'courir-sauter-frapper de Rayman et la tension se cacher-se faufiler de '
+                           'Thief sont cousins des boucles qui animent les meilleurs jeux '
+                           "navigateur d'aujourd'hui. Ensuite, la coopération et le fun sur écran "
+                           'partagé sont en plein essor, du chaos canapé de Rayman aux modes de '
+                           'défense par vagues qui dominent le mois. Enfin, les joueurs valorisent '
+                           'clairement les jeux qui respectent leur temps et leur portefeuille — '
+                           'un pack à 39,99 $ avec deux jeux complets, un remaster à 29,99 $ avec '
+                           'une nouvelle campagne, et des titres navigateur gratuits qui démarrent '
+                           'en quelques secondes répondent tous à la même demande de façons '
+                           'différentes. Retrouvez ce sentiment classique dès maintenant dans '
+                           '{game:snake-arena|Snake Arena}, défendez votre royaume dans '
+                           '{game:tower-defense-kingdom|Tower Defense Kingdom} ou revendiquez du '
+                           'territoire dans {game:territory-io-arena|Territory.io Arena} — sans '
+                           'téléchargement, sans compte, juste un toucher et à vous de jouer.'),
+                          ('p',
+                           'Alors, que vous passiez les fêtes à chevaucher un dragon avec Rayman, '
+                           'à hanter les ombres de Thief, à explorer le vaste monde de Xenoblade '
+                           'sur Switch 2 ou à profiter de jeux gratuits en ligne dans votre '
+                           'navigateur entre les dîners de famille, décembre 2026 a clarifié une '
+                           "chose : les grands jeux sont éternels, et l'industrie a enfin appris à "
+                           'traiter sa propre histoire comme un trésor. Continuez à suivre nos '
+                           '{articles|articles quotidiens sur les jeux} pour la prochaine '
+                           'tendance, et souvenez-vous que les meilleurs jeux gratuits en ligne de '
+                           '2026 ne demandent ni téléchargement ni attente — les classiques, '
+                           'anciens et nouveaux, sont toujours à un toucher.'),
+                          ('h2', 'Questions fréquentes'),
+                          ('p',
+                           'Quels remakes et remasters sont sortis en décembre 2026 ? Six '
+                           'renaissances sont arrivées sur Xbox entre le 1er et le 3 décembre 2026 '
+                           ': Cloudberry Kingdom et The Eternal Castle [REMASTERED] le 1er '
+                           'décembre, The Falconeer: Revolution Remaster le 2 décembre, et Rayman '
+                           'Legends Retold, Rayman Origins: Enhanced Edition et Thief: The Dark '
+                           'Project Remastered le 3 décembre, le même jour que Xenoblade '
+                           'Chronicles 3: Nintendo Switch 2 Edition.'),
+                          ('p',
+                           'Combien coûte Rayman Legends Retold et où y jouer ? Rayman Legends '
+                           'Retold est sorti le 3 décembre 2026 sur PlayStation 5, Xbox Series '
+                           "X|S, Nintendo Switch 2 et PC à 39,99 $ pour l'édition standard, qui "
+                           'inclut Rayman Origins: Enhanced Edition. Il affiche 83 sur Metacritic '
+                           'et a débuté septième du classement britannique.'),
+                          ('p',
+                           'Quoi de neuf dans Thief: The Dark Project Remastered ? Le remaster par '
+                           "Nightdive du classique d'infiltration de 1998 comprend les douze "
+                           'missions originales, les trois missions bonus de Thief Gold, des '
+                           "graphismes jusqu'en 4K, des dialogues réenregistrés et une toute "
+                           'nouvelle extension, The Tarnished Mirror, réalisée avec les créateurs '
+                           'du mod de fans Black Parade, pour 29,99 $.'),
+                          ('p',
+                           'Puis-je jouer gratuitement à des jeux de style classique sans '
+                           "télécharger ? Oui. Les jeux d'arcade, de serpent, de tower defense et "
+                           'de territoire inspirés des classiques sont disponibles en jeux '
+                           'gratuits en ligne sur GoPlayNova et fonctionnent instantanément dans '
+                           'votre navigateur sur téléphone, tablette ou ordinateur, sans '
+                           'installation ni compte.')],
+                 'excerpt': "Décembre 2026 s'est ouvert sur une vague extraordinaire de remakes et "
+                            'remasters : six renaissances entre le 1er et le 3 décembre, menées '
+                            'par Rayman Legends Retold et Thief: The Dark Project Remastered. '
+                            'Voici pourquoi les jeux classiques dominent les fêtes — et ce que '
+                            'cela signifie pour les jeux gratuits en ligne.',
+                 'seo_desc': 'Six remakes et remasters lancés du 1er au 3 décembre 2026, menés par '
+                             'Rayman Legends Retold (39,99 $, Metacritic 83) et Thief Remastered. '
+                             'Pourquoi les classiques règnent sur les fêtes, et des jeux gratuits '
+                             'en ligne à jouer maintenant.',
+                 'seo_title': 'Remakes de jeux décembre 2026 : Rayman Legends Retold, Thief '
+                              'Remastered | Jeux gratuits en ligne',
+                 'title': 'La vague de remakes de décembre 2026 : Rayman Legends Retold, Thief '
+                          'Remastered et six classiques renaissent'},
+          'pt': {'body': [('p',
+                           'Se você gosta de jogos grátis online, jogos retro e plataformas '
+                           'clássicos, dezembro de 2026 acaba de entregar uma das semanas mais '
+                           'estranhas e alegres dos games modernos. Entre 1 e 3 de dezembro, seis '
+                           'remakes, remasters e reimaginações chegaram só ao Xbox, segundo a '
+                           'contagem da Pure Xbox dos lançamentos do início de dezembro — e esses '
+                           'mesmos três dias também trouxeram uma edição para Nintendo Switch 2 de '
+                           'um JRPG amado. Rayman Legends Retold reconstruiu uma obra-prima de '
+                           'plataforma de 2013 em 3D completo, Thief: The Dark Project Remastered '
+                           'ressuscitou o clássico de furtividade de 1998 que ensinou uma geração '
+                           'a se esconder nas sombras, e Xenoblade Chronicles 3 recebeu uma '
+                           'robusta atualização para Switch 2. Para fãs de jogos em alta no '
+                           'PlayStation, Xbox, PC e Nintendo, a mensagem do mês é inequívoca: o '
+                           'passado não apenas voltou, ele lidera a temporada de festas.'),
+                          ('h2',
+                           'Seis renascimentos em três dias: a escalação do início de dezembro'),
+                          ('p',
+                           'A onda começou em 1 de dezembro com Cloudberry Kingdom, uma versão '
+                           'moderna com resolução aprimorada do plataforma famoso pela '
+                           'brutalidade, a US$ 14,99, ao lado de The Eternal Castle [REMASTERED], '
+                           'modernização de um original de 1987, também US$ 14,99. Em 2 de '
+                           'dezembro, The Falconeer: Revolution Remaster reconstruiu seu combate '
+                           'aéreo com reforma do voo e DLC incluído por US$ 19,99. Depois veio a '
+                           'quinta-feira, 3 de dezembro, um dia tão cheio que comentaristas o '
+                           'chamaram de uma das datas mais estranhas do calendário dos games: '
+                           'Rayman Legends Retold e Rayman Origins: Enhanced Edition da Ubisoft, '
+                           'Thief: The Dark Project Remastered da Nightdive Studios, Warhammer '
+                           '40,000: Dawn of War 4 e Xenoblade Chronicles 3: Nintendo Switch 2 '
+                           'Edition, todos no mesmo dia. A prévia de dezembro da GameSpot '
+                           'descreveu o mês como uma temporada de jogos absorventes para as '
+                           'festas, com a diversão cooperativa de Rayman na frente — e, por uma '
+                           'vez, os maiores lançamentos novos eram em sua maioria velhos amigos.'),
+                          ('p',
+                           'O que torna essa onda especial é que não são versões preguiçosas. Cada '
+                           'lançamento responde de forma diferente à pergunta do remake. Um '
+                           'remaster mantém o jogo original e lhe dá um casaco mais brilhante: '
+                           'resolução maior, taxa de quadros mais suave, melhorias de qualidade de '
+                           'vida. Um remake reconstrói o jogo do zero sobre fundações modernas: '
+                           'novos gráficos, nova câmera, às vezes conteúdo totalmente novo. '
+                           'Dezembro de 2026 ofereceu cada ponto desse espectro em setenta e duas '
+                           'horas, exatamente por isso virou assunto entre quem cresceu com esses '
+                           'clássicos e jogadores mais jovens que os conhecem pela primeira vez. '
+                           'Se esse espírito de jogo instantâneo e alegre atrai você, nossos '
+                           '{cat:arcade|jogos arcade grátis} entregam a mesma sensação no '
+                           'navegador, sem nenhum download.'),
+                          ('h2', 'Rayman Legends Retold: uma obra-prima 2D reconstruída em 3D'),
+                          ('p',
+                           'A estrela é Rayman Legends Retold, a reimaginação da Ubisoft '
+                           'Montpellier e da Ubisoft Milan do plataforma de ação de 2013, lançada '
+                           'em 3 de dezembro para PlayStation 5, Xbox Series X|S, Nintendo Switch '
+                           '2 e PC a US$ 39,99, com Rayman Origins: Enhanced Edition incluído. '
+                           'Todas as fases originais voltam, reconstruídas com visuais '
+                           'tridimensionais no motor Snowdrop da Ubisoft, com a câmera inclinando '
+                           'enquanto você corre, além de cenas totalmente dubladas, um reino '
+                           'completamente novo com seu próprio final, fases de montar dragões em '
+                           'direção à tela, quatro novas fases musicais, remixes Invaded '
+                           'cronometrados de fases concluídas e o minijogo de futebol Kung Foot no '
+                           'menu principal. O cooperativo de sofá para quatro jogadores continua '
+                           'sendo o coração da experiência, ideal para as festas, onde um jogador '
+                           'forte pode carregar um novato pelo caos.'),
+                          ('p',
+                           'A crítica adorou em sua maioria, com ressalvas honestas. O jogo tem 83 '
+                           'no Metacritic e cerca de 85 no OpenCritic, com alguns veículos dando '
+                           '90 ou mais e chamando-o de renascimento fantástico, enquanto o 7 de 10 '
+                           'da Game Informer alertou que os fundos 3D exuberantes podem tornar '
+                           'espinhos e perigos mais difíceis de ler do que no nítido original de '
+                           '2013. Os jogadores votaram com a carteira: Rayman Legends Retold '
+                           'entrou em sétimo lugar na parada britânica de software em sua primeira '
+                           'semana, a única novidade no top dez, atrás de Grand Theft Auto VI e EA '
+                           'Sports FC 27, mas à frente de Cyberpunk 2077 Ultimate Edition. Para o '
+                           'remake de um plataforma de treze anos, é uma estreia notável e a prova '
+                           'de que um grande design de fases nunca envelhece, lição da qual ainda '
+                           'vive cada jogo de plataforma grátis e {game:monster-survivors|jogo '
+                           'arcade de sobrevivência}.'),
+                          ('h2', 'Thief e Xenoblade: sombras furtivas e atualização para Switch 2'),
+                          ('p',
+                           'Dividindo os holofotes de 3 de dezembro, Thief: The Dark Project '
+                           'Remastered levou Garrett, o mestre ladrão, aos consoles Xbox pela '
+                           'primeira vez. A Nightdive Studios reconstruiu o pioneiro jogo de '
+                           'furtividade da Looking Glass Studios de 1998 em seu motor KEX, com '
+                           'gráficos de até 4K, modelos e texturas atualizados, cenas aprimoradas '
+                           'e diálogos regravados. O pacote inclui as doze missões originais mais '
+                           'as três missões bônus de Thief Gold e, no movimento mais ousado de '
+                           'toda a onda, uma expansão de história completamente nova chamada The '
+                           'Tarnished Mirror, desenvolvida com a equipe do aclamado mod de fãs '
+                           'Black Parade, ligando a história entre o primeiro jogo e Thief II. A '
+                           'US$ 29,99 no PC, PlayStation 5, Nintendo Switch 2 e Xbox, é ao mesmo '
+                           'tempo um projeto de preservação e um capítulo genuinamente novo, o '
+                           'tipo de renascimento respeitoso com que os fãs sonham.'),
+                          ('p',
+                           'A Nintendo, por sua vez, escolheu o caminho da atualização: Xenoblade '
+                           'Chronicles 3: Nintendo Switch 2 Edition também chegou em 3 de '
+                           'dezembro, rodando até em 4K e 60 quadros por segundo no modo dock e '
+                           '1080p a 60 fps no portátil, com uma nova heroína ofensiva chamada '
+                           'Shimmer, cenas principais agora dubladas e um modo de batalha com '
+                           'vista de cima inspirado em Vampire Survivors. Essa última adição é um '
+                           'belo sinal dos tempos: um JRPG gigante pegando emprestado o loop de um '
+                           'sucesso indie viral, a mesma fórmula survivors que você pode jogar de '
+                           'graça agora mesmo em {game:monster-survivors|Monster Survivors}. '
+                           'Juntos, os três grandes lançamentos de 3 de dezembro mostram todo o '
+                           'manual moderno: remake completo, remaster carinhoso com conteúdo novo '
+                           'e edição aprimorada para hardware novo.'),
+                          ('h2', 'Por que remakes e remasters vencem as festas'),
+                          ('p',
+                           'As editoras não são sentimentais, são espertas. Um clássico amado '
+                           'chega com público embutido, design provado e décadas de boca a boca, o '
+                           'que reduz enormemente o risco em comparação com uma franquia '
+                           'completamente nova num mercado caro. Analistas remontam o boom moderno '
+                           'do remake a Resident Evil 2 em 2019, que mostrou que uma reconstrução '
+                           'completa podia vender como um novo sucesso de bilheteria despertando '
+                           'uma poderosa nostalgia. Dezembro adiciona outra vantagem: os '
+                           'presentes. Um pai que jogou Rayman ou Thief na juventude pode entregar '
+                           'a nova versão aos filhos com total confiança, e o cooperativo para '
+                           'quatro ou um JRPG de cem horas preenchem perfeitamente as longas '
+                           'noites festivas. Adicione o argumento da preservação — clássicos '
+                           'resgatados de hardware morto e código-fonte perdido — e a onda de '
+                           'remakes parece menos uma tendência e mais um pilar permanente da '
+                           'indústria.'),
+                          ('p',
+                           'Também há um benefício criativo. Quando um remake adiciona um reino '
+                           'novo, uma equipe de modders escreve uma expansão oficial ou uma edição '
+                           'aprimorada inventa um modo survivors, os jogos velhos voltam a ser '
+                           'plataformas vivas em vez de peças de museu. Os melhores renascimentos '
+                           'de dezembro de 2026 respeitam o original e oferecem a quem retorna '
+                           'algo genuinamente novo para descobrir, apresentando um design '
+                           'atemporal a uma geração que talvez nunca tenha tocado um jogo de '
+                           'furtividade de 1998 ou um plataforma de 2013. Essa ponte entre '
+                           'gerações é exatamente o que mantém a cultura dos games saudável, a '
+                           'mesma ponte que os jogos de navegador grátis constroem todos os dias '
+                           'quando um loop clássico de cobra, match-3 ou defesa de torres encontra '
+                           'um jogador completamente novo num celular.'),
+                          ('h2', 'O que a onda de remakes significa para os jogos grátis online'),
+                          ('p',
+                           'Para quem ama jogos grátis online, a lição de dezembro de 2026 é '
+                           'encorajadora. Primeiro, uma jogabilidade simples, legível e divertida '
+                           'na hora nunca morre: o ritmo de correr, pular e socar de Rayman e a '
+                           'tensão de se esconder e esgueirar de Thief são primos dos loops que '
+                           'impulsionam os melhores jogos de navegador de hoje. Segundo, o '
+                           'cooperativo e a diversão em tela compartilhada estão em alta, do caos '
+                           'de sofá de Rayman aos modos de defesa por ondas que dominam o mês. '
+                           'Terceiro, os jogadores valorizam claramente jogos que respeitam seu '
+                           'tempo e seu bolso: um pacote de US$ 39,99 com dois jogos completos, um '
+                           'remaster de US$ 29,99 com uma campanha nova e títulos de navegador '
+                           'grátis que começam em segundos respondem à mesma demanda de formas '
+                           'diferentes. Recupere essa sensação clássica agora mesmo em '
+                           '{game:snake-arena|Snake Arena}, defenda seu reino em '
+                           '{game:tower-defense-kingdom|Tower Defense Kingdom} ou reivindique '
+                           'território em {game:territory-io-arena|Territory.io Arena}, sem '
+                           'download nem conta, é só tocar e jogar.'),
+                          ('p',
+                           'Então, seja passando as festas montando dragões com Rayman, deslizando '
+                           'como um fantasma pelas sombras de Thief, explorando o vasto mundo de '
+                           'Xenoblade no Switch 2 ou aproveitando jogos grátis online no navegador '
+                           'entre jantares em família, dezembro de 2026 deixou algo claro: grandes '
+                           'jogos são para sempre e a indústria finalmente aprendeu a tratar sua '
+                           'própria história como um tesouro. Continue seguindo nossos '
+                           '{articles|artigos diários sobre jogos} para a próxima tendência e '
+                           'lembre-se de que os melhores jogos grátis online de 2026 não precisam '
+                           'de download nem espera: os clássicos, velhos e novos, estão sempre a '
+                           'um toque.'),
+                          ('h2', 'Perguntas frequentes'),
+                          ('p',
+                           'Quais remakes e remasters foram lançados em dezembro de 2026? Seis '
+                           'renascimentos chegaram ao Xbox entre 1 e 3 de dezembro de 2026: '
+                           'Cloudberry Kingdom e The Eternal Castle [REMASTERED] em 1 de dezembro, '
+                           'The Falconeer: Revolution Remaster em 2 de dezembro, e Rayman Legends '
+                           'Retold, Rayman Origins: Enhanced Edition e Thief: The Dark Project '
+                           'Remastered em 3 de dezembro, o mesmo dia de Xenoblade Chronicles 3: '
+                           'Nintendo Switch 2 Edition.'),
+                          ('p',
+                           'Quanto custa Rayman Legends Retold e onde posso jogar? Rayman Legends '
+                           'Retold foi lançado em 3 de dezembro de 2026 para PlayStation 5, Xbox '
+                           'Series X|S, Nintendo Switch 2 e PC a US$ 39,99 na edição padrão, que '
+                           'inclui Rayman Origins: Enhanced Edition. Tem 83 no Metacritic e '
+                           'estreou em sétimo lugar na parada britânica.'),
+                          ('p',
+                           'O que há de novo em Thief: The Dark Project Remastered? O remaster da '
+                           'Nightdive do clássico de furtividade de 1998 inclui as doze missões '
+                           'originais, as três missões bônus de Thief Gold, gráficos de até 4K, '
+                           'diálogos regravados e uma expansão completamente nova, The Tarnished '
+                           'Mirror, feita com os criadores do mod de fãs Black Parade, por US$ '
+                           '29,99.'),
+                          ('p',
+                           'Posso jogar de graça jogos de estilo clássico sem baixar? Sim. Jogos '
+                           'arcade, de cobra, defesa de torres e território inspirados nos '
+                           'clássicos estão disponíveis como jogos grátis online no GoPlayNova e '
+                           'funcionam na hora no seu navegador no celular, tablet ou computador, '
+                           'sem instalação e sem conta.')],
+                 'excerpt': 'Dezembro de 2026 abriu com uma onda extraordinária de remakes e '
+                            'remasters: seis renascimentos entre 1 e 3 de dezembro, liderados por '
+                            'Rayman Legends Retold e Thief: The Dark Project Remastered. Por que '
+                            'os clássicos dominam as festas e o que isso significa para os jogos '
+                            'grátis online.',
+                 'seo_desc': 'Seis remakes e remasters lançados de 1 a 3 de dezembro de 2026, '
+                             'liderados por Rayman Legends Retold (US$ 39,99, Metacritic 83) e '
+                             'Thief Remastered. Por que os clássicos reinam nas festas e jogos '
+                             'grátis online para jogar agora.',
+                 'seo_title': 'Remakes de jogos dezembro 2026: Rayman Legends Retold, Thief '
+                              'Remastered | Jogos grátis online',
+                 'title': 'A onda de remakes de dezembro de 2026: Rayman Legends Retold, Thief '
+                          'Remastered e seis clássicos renascidos'}},
+ 'inline': 'retro-arcade-controller-buttons-remakes.webp',
+ 'inline_alt': {'ar': 'صورة مقربة لأزرار حمراء وعصا تحكم في جهاز أركيد كلاسيكي تستحضر ألعاب '
+                      'الريترو القديمة',
+                'en': 'Close-up photograph of red arcade controller buttons and a joystick, '
+                      'evoking classic retro games',
+                'es': 'Fotografía en primer plano de botones rojos y un joystick de recreativa '
+                      'retro',
+                'fr': "Photographie en gros plan de boutons rouges et d'un joystick de borne "
+                      "d'arcade rétro",
+                'pt': 'Fotografia em grande plano de botões vermelhos e um joystick de arcade '
+                      'retro'},
+ 'inline_kind': 'real',
+ 'related': ['monster-survivors', 'tower-defense-kingdom', 'snake-arena', 'territory-io-arena'],
+ 'slug': 'game-remakes-remasters-december-2026-rayman-thief'},
+{'slug': 'halo-campaign-evolved-firefight-december-15-2026',
  'date': '2026-12-13',
  'hero': 'friends-coop-gaming-couch-controllers.webp',
  'inline': 'halo-firefight-coop-wave-defense.webp',
