@@ -73,6 +73,7 @@ for _src, _out in (("assets-src/portal/portal.js", "assets/js/portal.js"),
 CSS_Q = _asset_q("assets/css/style.css")
 JS_Q = _asset_q("assets/js/portal.js")
 SITE_Q = _asset_q("assets/js/site.js")
+PAUSE_Q = _asset_q("assets/js/gpn-pause.js")
 
 def ensure_ga(s):
     """Insert/upgrade the deferred GA4 snippet + resource hints once."""
@@ -107,7 +108,7 @@ LP_GUARD = """<style id="gpn-lp-guard">/* GoPlayNova long-press guard: holding b
 """
 
 
-FS_EXIT = '<script id="gpn-fs-exit">(function(){var leaving=false;window.__gpnFsExitBack=function(b){if(!document.fullscreenElement)return false;leaving=true;var home=(b.dataset&&b.dataset.home)||b.getAttribute(\'href\')||\'../../\';var done=false,go=function(){if(!done){done=true;location.href=home}};try{var p=document.exitFullscreen();if(p&&p.then){p.then(go,go);setTimeout(go,450)}else go()}catch(_){go()}return true};document.addEventListener(\'click\',function(e){var f=e.target.closest&&e.target.closest(\'#fsBtn\');if(f&&document.fullscreenElement){e.preventDefault();e.stopPropagation();try{document.exitFullscreen()}catch(_){}return}var b=e.target.closest&&e.target.closest(\'#backBtn\');if(!b||!document.fullscreenElement)return;e.preventDefault();e.stopPropagation();window.__gpnFsExitBack(b)},true);document.addEventListener(\'fullscreenchange\',function(){if(document.fullscreenElement){try{window.history.pushState({gpnFs:1},\'\')}catch(_){}}else if(!leaving&&window.history.state&&window.history.state.gpnFs){leaving=true;window.history.back();setTimeout(function(){leaving=false},300)}});window.addEventListener(\'popstate\',function(){if(document.fullscreenElement){leaving=true;try{document.exitFullscreen()}catch(_){}setTimeout(function(){leaving=false},300)}})})();</script>'
+FS_EXIT = '<script id="gpn-fs-exit">(function(){var leaving=false;window.__gpnFsExitBack=function(b){if(!document.fullscreenElement)return false;var home=(b.dataset&&b.dataset.home)||b.getAttribute(\'href\')||\'../../\';var done=false,go=function(){if(!done){done=true;location.href=home}};try{var p=document.exitFullscreen();if(p&&p.then){p.then(go,go);setTimeout(go,450)}else go()}catch(_){go()}return true};document.addEventListener(\'click\',function(e){var f=e.target.closest&&e.target.closest(\'#fsBtn\');if(f&&document.fullscreenElement){e.preventDefault();e.stopPropagation();try{document.exitFullscreen()}catch(_){}return}var b=e.target.closest&&e.target.closest(\'#backBtn\');if(!b||!document.fullscreenElement)return;e.preventDefault();e.stopPropagation();window.__gpnFsExitBack(b)},true);document.addEventListener(\'fullscreenchange\',function(){if(document.fullscreenElement){try{window.history.pushState({gpnFs:1},\'\')}catch(_){}}else if(!leaving&&window.history.state&&window.history.state.gpnFs){leaving=true;window.history.back();setTimeout(function(){leaving=false},300)}});window.addEventListener(\'popstate\',function(){if(document.fullscreenElement){leaving=true;try{document.exitFullscreen()}catch(_){}setTimeout(function(){leaving=false},300)}})})();</script>'
 def ensure_fs_exit(s):
     """Lesson L5: fullscreen exit on EVERY game (audit 2026-12-13)."""
     if "</body>" not in s: return s
@@ -603,16 +604,13 @@ GAMES = [
     ("neon-lane-racer-coin-rush", "Neon Lane Racer: Coin Rush", ["racing"], 5, True,
      {"en": ['Coin Rush', '180 Levels', 'Traffic Racer', 'Daily Drive'], "ar": ['اندفاع العملات', '180 مستوى', 'سباق المرور', 'قيادة يومية'], "fr": ['Course aux Pièces', '180 Niveaux', 'Course Trafic', 'Course du Jour']},
      {"en": 'Steer your convertible through neon traffic, grab coin trails and nitro boosts across 180 levels, 6 worlds, daily and zen.', "ar": 'قُد سيارتك المكشوفة وسط حركة مرور نيونية واجمع خطوط العملات وانطلاقات النيترو عبر 180 مستوى و6 عوالم ويومي وهادئ.', "fr": 'Conduisez votre cabriolet dans le trafic néon, ramassez pièces et nitro sur 180 niveaux, 6 mondes, quotidien et zen.'}),
-    ("melody-ribbons-dance-studio", "Melody Ribbons: Dance Studio", ["girls"], 5, True,
-     {"en": ['Rhythm Game', '180 Levels', 'Dance Studio', 'Daily Concert'], "ar": ['لعبة إيقاع', '180 مستوى', 'استوديو رقص', 'حفل يومي'], "fr": ['Jeu de Rythme', '180 Niveaux', 'Studio de Danse', 'Concert Quotidien']},
-     {"en": 'Tap heart, star, flower and crown notes on the beat across 180 rhythm levels, 6 dance studios, daily concert and zen.', "ar": 'انقر نغمات القلب والنجمة والزهرة والتاج على الإيقاع عبر 180 مستوى و6 استوديوهات رقص وحفل يومي ووضع هادئ.', "fr": "Touchez les notes cœur, étoile, fleur et couronne en rythme sur 180 niveaux, 6 studios de danse, concert quotidien et zen."}),
 ]
 GAME = {g[0]: g for g in GAMES}
 SELECTION = ["jewel-quest", "subway-sprint", "bubble-pop-kingdom", "capybara-tycoon",
              "snake-arena", "knife-master", "fruit-merge", "mahjong-garden"]
 MOST_PLAYED = ["jewel-quest", "subway-sprint", "bubble-pop-kingdom", "mahjong-garden",
                "solitaire-royal", "snake-arena", "knife-master", "capybara-tycoon"]
-NEWEST = ["melody-ribbons-dance-studio", "neon-lane-racer-coin-rush", "curling-kings-ice-target", "gem-cards-royal-rows", "mahjong-sum-garden", "number-hive-honey-merge", "bird-sort-branch-harmony", "comet-catcher-star-basket", "riddle-relics-clue-seek", "mahjong-rings-lantern-orbit", "mancala-royal-seed-stones", "aqua-sort-rainbow-bottles", "fairway-cards-golf-solitaire", "honeycomb-spelling-letter-hive", "nova-golf-greens", "bracelet-atelier-bead-studio", "river-rapids-raft-race", "nonogram-nova-picture-logic", "prism-breaker-nova-bricks", "lantern-hunt-midnight-seek", "mahjong-dominoes-dragon-trail", "paws-hearts-adoption", "balloon-grand-prix", "word-ladder-voyage", "orchard-hexa-match", "connect-royal-masters", "spider-solitaire-royal", "nova-home-run-derby", "aqua-flow-pipe-puzzles", "impostor-hunt-odd-one-out", "mahjong-constellations", "blossom-bouquet-atelier", "nova-kart-grand-prix", "letter-lagoon-word-trails", "lantern-blast-festival", "gomoku-royal-masters", "durak-duel-royal", "nova-tennis-masters", "twin-hunt-hidden-pairs", "mahjong-rivers", "perfume-atelier", "drag-strip-legends", "anagram-atlas", "marble-serpent-temple", "backgammon-royal-masters", "hearts-royal-masters", "nova-darts-masters", "hidden-count-seek-tally", "mahjong-honeycomb", "royal-jewel-atelier", "turbo-wave-riders", "gem-chain-prism-voyage", "hangman-legends", "reversi-royal-masters", "nova-rummy-masters", "nova-bowling-masters", "mahjong-cascade-dragon-falls", "shadow-seekers-silhouette-hunt", "potion-cascade-lab", "crossword-kingdoms", "nova-fleet-command", "freecell-royal-oasis", "dream-room-designer", "nova-archery-masters", "moto-trials-nova", "difference-detective-world-wonders", "mahjong-memory-lantern-pairs", "crystal-columns-gem-drop", "word-balloon-rescue", "royal-checkers-masters", "tripeaks-treasure-solitaire", "cake-atelier-studio", "nova-pool-masters", "mahjong-cube-crystal-dimensions", "hidden-cats-cozy-city", "chess-kingdom-masters", "tile-trio-treasures", "pyramid-peaks", "word-search-voyage", "salon-makeover-studio", "nova-drift-trials", "nova-golf-masters", "garden-gems", "mahjong-temple", "crystal-kingdoms", "museum-of-secrets", "word-groups", "nova-party-cards", "canyon-rally", "beat-maker-studio", "escape-room-mysteries", "coloring-book-studio", "penalty-kings", "monkey-mart-tycoon", "arrow-escape", "territory-io-arena", "hill-climb-nova", "burger-empire", "monster-survivors", "tower-defense-kingdom", "hidden-treasure", "fashion-studio", "parking-master", "basketball-duel", "word-quest", "capybara-tycoon", "screw-sort-master", "snake-arena",
+NEWEST = ["neon-lane-racer-coin-rush", "curling-kings-ice-target", "gem-cards-royal-rows", "mahjong-sum-garden", "number-hive-honey-merge", "bird-sort-branch-harmony", "comet-catcher-star-basket", "riddle-relics-clue-seek", "mahjong-rings-lantern-orbit", "mancala-royal-seed-stones", "aqua-sort-rainbow-bottles", "fairway-cards-golf-solitaire", "honeycomb-spelling-letter-hive", "nova-golf-greens", "bracelet-atelier-bead-studio", "river-rapids-raft-race", "nonogram-nova-picture-logic", "prism-breaker-nova-bricks", "lantern-hunt-midnight-seek", "mahjong-dominoes-dragon-trail", "paws-hearts-adoption", "balloon-grand-prix", "word-ladder-voyage", "orchard-hexa-match", "connect-royal-masters", "spider-solitaire-royal", "nova-home-run-derby", "aqua-flow-pipe-puzzles", "impostor-hunt-odd-one-out", "mahjong-constellations", "blossom-bouquet-atelier", "nova-kart-grand-prix", "letter-lagoon-word-trails", "lantern-blast-festival", "gomoku-royal-masters", "durak-duel-royal", "nova-tennis-masters", "twin-hunt-hidden-pairs", "mahjong-rivers", "perfume-atelier", "drag-strip-legends", "anagram-atlas", "marble-serpent-temple", "backgammon-royal-masters", "hearts-royal-masters", "nova-darts-masters", "hidden-count-seek-tally", "mahjong-honeycomb", "royal-jewel-atelier", "turbo-wave-riders", "gem-chain-prism-voyage", "hangman-legends", "reversi-royal-masters", "nova-rummy-masters", "nova-bowling-masters", "mahjong-cascade-dragon-falls", "shadow-seekers-silhouette-hunt", "potion-cascade-lab", "crossword-kingdoms", "nova-fleet-command", "freecell-royal-oasis", "dream-room-designer", "nova-archery-masters", "moto-trials-nova", "difference-detective-world-wonders", "mahjong-memory-lantern-pairs", "crystal-columns-gem-drop", "word-balloon-rescue", "royal-checkers-masters", "tripeaks-treasure-solitaire", "cake-atelier-studio", "nova-pool-masters", "mahjong-cube-crystal-dimensions", "hidden-cats-cozy-city", "chess-kingdom-masters", "tile-trio-treasures", "pyramid-peaks", "word-search-voyage", "salon-makeover-studio", "nova-drift-trials", "nova-golf-masters", "garden-gems", "mahjong-temple", "crystal-kingdoms", "museum-of-secrets", "word-groups", "nova-party-cards", "canyon-rally", "beat-maker-studio", "escape-room-mysteries", "coloring-book-studio", "penalty-kings", "monkey-mart-tycoon", "arrow-escape", "territory-io-arena", "hill-climb-nova", "burger-empire", "monster-survivors", "tower-defense-kingdom", "hidden-treasure", "fashion-studio", "parking-master", "basketball-duel", "word-quest", "capybara-tycoon", "screw-sort-master", "snake-arena",
           "knife-master", "fruit-merge", "block-nova"]
 
 # --- Featured carousel (owner 2026-12-13): 10 rotating featured games ---
@@ -1740,6 +1738,8 @@ def ensure_root_links(s, from_dir):
                ('href="%s' + CSS_Q + '"') % rel(from_dir, "assets/css/style.css"), s)
     s = re.sub(r'src="(?:\.\./)*assets/js/portal\.js(?:\?v=[A-Za-z0-9]+)?"',
                ('src="%s' + JS_Q + '"') % rel(from_dir, "assets/js/portal.js"), s)
+    s = re.sub(r'src="(?:\.\./)*assets/js/gpn-pause\.js(?:\?v=[A-Za-z0-9]+)?"',
+               ('src="%s' + PAUSE_Q + '"') % rel(from_dir, "assets/js/gpn-pause.js"), s)
     # Shared style.css carries theme + normal-mode stage-width rules; a game
     # page without the link (Salon Makeover, 2026-12-13) misses both.
     if "assets/css/style.css" not in s and "</head>" in s:
@@ -1765,6 +1765,21 @@ def ensure_theme(s, from_dir):
                       % (rel(from_dir, "assets/css/style.css"), CSS_Q), 1)
     return s
 
+def ensure_pause(s, from_dir):
+    """Universal pause (owner 2026-12-13): music kept playing when scrolling
+    to the text / going back and there was no pause button. gpn-pause.js is
+    loaded synchronously in <head> (before game code) on every game page:
+    HUD pause button, gameplay timers/rAF + music freeze, auto-pause when
+    the stage scrolls out of view or the page hides, resume only on an
+    explicit tap, back/exit stops music. Fingerprinted like other shared
+    assets; never remove on regen."""
+    if "</head>" not in s:
+        return s
+    if "gpn-pause.js" not in s:
+        s = s.replace("</head>", '<script src="%s%s"></script>\n</head>'
+                      % (rel(from_dir, "assets/js/gpn-pause.js"), PAUSE_Q), 1)
+    return s
+
 def patch_game_page(lang, slug):
     path = game_dir(lang, slug) + "index.html"
     from_dir = game_dir(lang, slug)
@@ -1775,7 +1790,7 @@ def patch_game_page(lang, slug):
     s = re.sub(r"<!--gpn-extra-desc-->.*?<!--/gpn-extra-desc-->\s*", "", s, flags=re.S)
     # rate-first (owner 2026-12-13): rating widget is the first section
     # below the stage, before the descriptive text.
-    s = re.sub(r'<div class="rate-box" data-rate-box="[^"]*">.*?</p></div>\s*', "", s, flags=re.S)
+    s = re.sub(r'<div class="rate-box" data-rate-box="[^"]*">.*?</div>\s*', "", s, flags=re.S)
     _anchors = [a for a in ('<div class="page-under">', '<section class="game-info">') if a in s]
     if _anchors:
         _a = min(_anchors, key=lambda a: s.find(a))
