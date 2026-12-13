@@ -891,31 +891,28 @@ function aiShoot() {
   doShoot(shot.angle + err, pw, "ai");
 }
 /* aiming input */
-function pointerAngle(e) {
-  var rect = $("tableWrap").getBoundingClientRect();
-  var x = (e.clientX - rect.left) / rect.width * POOL.W;
-  var y = (e.clientY - rect.top) / rect.height * POOL.H;
-  var cue = balls[0];
-  return Math.atan2(y - cue.y, x - cue.x);
-}
 var aiming = false, aimAnchor = null;
-/* Strict touch (Rachid 2026-12-13): touchstart only anchors — it never moves
-   the aim. Aim follows the drag after a dead-zone, smoothed, and touches
-   right on the cue ball are ignored so the finger never hides it. */
+/* Relative-drag aiming (Rachid 2026-12-13): first touch changes NOTHING,
+   wherever it lands — even on the cue. Only the drag MOVEMENT rotates the
+   aim, by its component perpendicular to the aim line, so the finger can
+   stay offset and never covers the trajectory or cue ball. Release also
+   changes nothing; shooting is only via the Shoot button. */
 $("tableWrap").addEventListener("pointerdown", function (e) {
   if (moving || (mode === "vs" && turn !== "player")) return;
-  aiming = true; aimAnchor = { x: e.clientX, y: e.clientY }; e.preventDefault();
+  aiming = true;
+  aimAnchor = { lastX: e.clientX, lastY: e.clientY, moved: 0 };
+  e.preventDefault();
 });
 window.addEventListener("pointermove", function (e) {
   if (!aiming || !aimAnchor) return;
-  if (Math.hypot(e.clientX - aimAnchor.x, e.clientY - aimAnchor.y) < 8) return;
+  var dx = e.clientX - aimAnchor.lastX, dy = e.clientY - aimAnchor.lastY;
+  aimAnchor.lastX = e.clientX; aimAnchor.lastY = e.clientY;
+  aimAnchor.moved += Math.hypot(dx, dy);
+  if (aimAnchor.moved < 8) return; /* dead-zone: no jump on first touch */
   var rect = $("tableWrap").getBoundingClientRect();
-  var x = (e.clientX - rect.left) / rect.width * POOL.W;
-  var y = (e.clientY - rect.top) / rect.height * POOL.H;
-  if (Math.hypot(x - balls[0].x, y - balls[0].y) < 46) return;
-  var target = pointerAngle(e);
-  var d = ((target - angle + Math.PI * 3) % (Math.PI * 2)) - Math.PI;
-  angle += d * 0.45; drawGuide();
+  var perp = dx * -Math.sin(angle) + dy * Math.cos(angle);
+  angle += perp / Math.max(140, rect.width * 0.5);
+  drawGuide();
 });
 window.addEventListener("pointerup", function () { aiming = false; aimAnchor = null; });
 window.addEventListener("pointercancel", function () { aiming = false; aimAnchor = null; });
