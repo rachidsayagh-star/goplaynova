@@ -64,6 +64,8 @@ def main():
                         if v != want_v:
                             errors.append("%s: stale %s?v=%s != ?v=%s" % (p, name, v, want_v))
             cards = len(re.findall(r'<article class="card"[^>]*data-game=', s))
+            # featured carousel slides also carry a real play counter each
+            cards += len(re.findall(r'data-hero-slide data-slug=', s))
             plays = re.findall(r'data-plays="game-[^"]+"[^>]*>.*?<b class="plays-n">[^<]*</b><span>([^<]*)</span>', s, re.S)
             if cards != len(plays):
                 errors.append("%s: %d cards but %d play counters" % (p, cards, len(plays)))

@@ -28,6 +28,8 @@ ALLOW_CLASSES = {
  "search-bar","scrim","drawer","lang-wrap","lang-pop","sr-only","scroll-fab",
  # hero + CTA
  "hero","hero-art","hero-shade","hero-body","hero-kicker","hero-row",
+ "hero-carousel","hero-track","hero-slide","hero-dots","hero-dot","hero-arrow",
+ "hero-prev","hero-next","is-active",
  "hero-play","all-games-cta","all-games-btn","all-games-ico","all-games-count",
  # first sections / cards
  "section","section-head","title-row","orn","free-badge","sec-ico",

@@ -612,6 +612,118 @@ MOST_PLAYED = ["jewel-quest", "subway-sprint", "bubble-pop-kingdom", "mahjong-ga
 NEWEST = ["neon-lane-racer-coin-rush", "curling-kings-ice-target", "gem-cards-royal-rows", "mahjong-sum-garden", "number-hive-honey-merge", "bird-sort-branch-harmony", "comet-catcher-star-basket", "riddle-relics-clue-seek", "mahjong-rings-lantern-orbit", "mancala-royal-seed-stones", "aqua-sort-rainbow-bottles", "fairway-cards-golf-solitaire", "honeycomb-spelling-letter-hive", "nova-golf-greens", "bracelet-atelier-bead-studio", "river-rapids-raft-race", "nonogram-nova-picture-logic", "prism-breaker-nova-bricks", "lantern-hunt-midnight-seek", "mahjong-dominoes-dragon-trail", "paws-hearts-adoption", "balloon-grand-prix", "word-ladder-voyage", "orchard-hexa-match", "connect-royal-masters", "spider-solitaire-royal", "nova-home-run-derby", "aqua-flow-pipe-puzzles", "impostor-hunt-odd-one-out", "mahjong-constellations", "blossom-bouquet-atelier", "nova-kart-grand-prix", "letter-lagoon-word-trails", "lantern-blast-festival", "gomoku-royal-masters", "durak-duel-royal", "nova-tennis-masters", "twin-hunt-hidden-pairs", "mahjong-rivers", "perfume-atelier", "drag-strip-legends", "anagram-atlas", "marble-serpent-temple", "backgammon-royal-masters", "hearts-royal-masters", "nova-darts-masters", "hidden-count-seek-tally", "mahjong-honeycomb", "royal-jewel-atelier", "turbo-wave-riders", "gem-chain-prism-voyage", "hangman-legends", "reversi-royal-masters", "nova-rummy-masters", "nova-bowling-masters", "mahjong-cascade-dragon-falls", "shadow-seekers-silhouette-hunt", "potion-cascade-lab", "crossword-kingdoms", "nova-fleet-command", "freecell-royal-oasis", "dream-room-designer", "nova-archery-masters", "moto-trials-nova", "difference-detective-world-wonders", "mahjong-memory-lantern-pairs", "crystal-columns-gem-drop", "word-balloon-rescue", "royal-checkers-masters", "tripeaks-treasure-solitaire", "cake-atelier-studio", "nova-pool-masters", "mahjong-cube-crystal-dimensions", "hidden-cats-cozy-city", "chess-kingdom-masters", "tile-trio-treasures", "pyramid-peaks", "word-search-voyage", "salon-makeover-studio", "nova-drift-trials", "nova-golf-masters", "garden-gems", "mahjong-temple", "crystal-kingdoms", "museum-of-secrets", "word-groups", "nova-party-cards", "canyon-rally", "beat-maker-studio", "escape-room-mysteries", "coloring-book-studio", "penalty-kings", "monkey-mart-tycoon", "arrow-escape", "territory-io-arena", "hill-climb-nova", "burger-empire", "monster-survivors", "tower-defense-kingdom", "hidden-treasure", "fashion-studio", "parking-master", "basketball-duel", "word-quest", "capybara-tycoon", "screw-sort-master", "snake-arena",
           "knife-master", "fruit-merge", "block-nova"]
 
+# --- Featured carousel (owner 2026-12-13): 10 rotating featured games ---
+# MANUAL OVERRIDE: Rachid can pin games here anytime by just telling Baxter
+# their names; pinned slugs come first, in this order. Empty = fully auto.
+FEATURED_MANUAL = []
+FEATURED_LABELS = {
+    "en": ("Featured games", "Previous featured game", "Next featured game"),
+    "ar": ("الألعاب المميزة", "اللعبة المميزة السابقة", "اللعبة المميزة التالية"),
+    "fr": ("Jeux à la une", "Jeu à la une précédent", "Jeu à la une suivant"),
+    "es": ("Juegos destacados", "Juego destacado anterior", "Juego destacado siguiente"),
+    "pt": ("Jogos em destaque", "Jogo em destaque anterior", "Jogo em destaque seguinte"),
+}
+_FEATURED_CACHE = None
+def _featured_data():
+    """Real play counts + real ratings from the counters worker, fetched at
+    build time (chunked 40 like portal.js). Falls back to the last real
+    snapshot in tools/featured_cache.json so an offline regen never breaks
+    or invents numbers. GPN_FEATURED_OFFLINE=1 forces the snapshot."""
+    global _FEATURED_CACHE
+    if _FEATURED_CACHE is not None:
+        return _FEATURED_CACHE
+    import json as _j, os as _o
+    cache_path = _o.path.join(ROOT, "tools", "featured_cache.json")
+    counts, ratings = {}, {}
+    if not _o.environ.get("GPN_FEATURED_OFFLINE"):
+        import urllib.request, urllib.parse
+        def _get(path):
+            for _try in range(2):
+                try:
+                    _req = urllib.request.Request(VIEWS_API + path,
+                            headers={"User-Agent": "GoPlayNova-Build/1.0"})
+                    with urllib.request.urlopen(_req, timeout=6) as r:
+                        return _j.loads(r.read().decode("utf-8"))
+                except Exception:
+                    pass
+            return None
+        slugs = [g[0] for g in GAMES]
+        for i in range(0, len(slugs), 40):
+            chunk = slugs[i:i + 40]
+            m = _get("/counts?slugs=" + urllib.parse.quote(
+                ",".join("game-" + s for s in chunk)))
+            if isinstance(m, dict):
+                for s in chunk:
+                    v = m.get("game-" + s)
+                    if isinstance(v, (int, float)):
+                        counts[s] = v
+            m = _get("/ratings?slugs=" + urllib.parse.quote(",".join(chunk)))
+            if isinstance(m, dict):
+                for s in chunk:
+                    v = m.get(s)
+                    if isinstance(v, dict) and v.get("count"):
+                        ratings[s] = {"avg": float(v["avg"]), "count": int(v["count"])}
+        if counts:
+            try:
+                with open(cache_path, "w", encoding="utf-8") as f:
+                    _j.dump({"counts": counts, "ratings": ratings}, f,
+                            ensure_ascii=False, sort_keys=True)
+            except Exception:
+                pass
+    if not counts and _o.path.exists(cache_path):
+        try:
+            with open(cache_path, encoding="utf-8") as f:
+                snap = _j.load(f)
+            counts, ratings = snap.get("counts", {}), snap.get("ratings", {})
+        except Exception:
+            pass
+    _FEATURED_CACHE = (counts, ratings)
+    return _FEATURED_CACHE
+
+def featured_games(limit=10):
+    """Hybrid selection, no duplicates, category-balanced (max 2/category
+    in the auto fill): owner pins first, then round-robin from most-played
+    (real counters), highest real-rated (Bayesian-smoothed so one 5-star
+    vote cannot dominate), and newest releases."""
+    counts, ratings = _featured_data()
+    picked, cat_count = [], {}
+    def take(slug, cap=True):
+        if slug not in GAME or slug in picked or len(picked) >= limit:
+            return False
+        cat = GAME[slug][2][0]
+        if cap and cat_count.get(cat, 0) >= 2:
+            return False
+        picked.append(slug)
+        cat_count[cat] = cat_count.get(cat, 0) + 1
+        return True
+    for s in FEATURED_MANUAL:
+        take(s, cap=False)
+    played = sorted((s for s in counts if counts[s] > 0),
+                    key=lambda s: -counts[s])
+    rated = sorted(ratings,
+                   key=lambda s: -((ratings[s]["avg"] * ratings[s]["count"] + 10.5)
+                                   / (ratings[s]["count"] + 3)))
+    pools = [played, rated, list(NEWEST)]
+    idx = [0, 0, 0]
+    while len(picked) < limit:
+        progressed = False
+        for pi, pool in enumerate(pools):
+            if len(picked) >= limit:
+                break
+            while idx[pi] < len(pool):
+                slug = pool[idx[pi]]; idx[pi] += 1
+                if take(slug):
+                    progressed = True
+                    break
+        if not progressed:
+            break
+    for s in SELECTION + MOST_PLAYED + [g[0] for g in latest_games()]:
+        if len(picked) >= limit:
+            break
+        take(s, cap=False)
+    return picked[:limit]
+
+
 def latest_games(limit=None):
     """Newest-first catalogue order (owner rule 2026-12-12).
 
@@ -664,7 +776,7 @@ CAT_ORDER = ["puzzle", "arcade", "match-3", "mahjong", "cards", "racing",
              "girls", "sports", "strategy", "hidden-object", "word"]
 
 UI = {
-    "en": dict(dir="ltr", lang_label="🌐 EN", play_now="Play now", featured="Featured game",
+    "en": dict(dir="ltr", lang_label="🌐 EN", play_now="Play now", featured="Featured games",
         lang_aria="Language", selection="Our selection", new_games="New games",
         most_played="Most Played", all_games="All Games", games_word="games", game_word="game",
         plus="PLUS", search_ph="Search games…", search_label="Search games", menu="Menu",
@@ -693,7 +805,7 @@ UI = {
         ga4="Yes. Press Play and the game opens in fullscreen for an app-like experience; use the back button in the game to return here.",
         no_results="No games found", results_for="Results",
         follow_us="Follow us", scroll_more="Show more games"),
-    "ar": dict(dir="rtl", lang_label="🌐 عربي", play_now="العب الآن", featured="اللعبة المميزة",
+    "ar": dict(dir="rtl", lang_label="🌐 عربي", play_now="العب الآن", featured="الألعاب المميزة",
         lang_aria="اللغة", selection="مختاراتنا", new_games="ألعاب جديدة",
         most_played="الأكثر لعبًا", all_games="جميع الألعاب", games_word="ألعاب", game_word="لعبة",
         plus="المزيد", search_ph="ابحث عن لعبة…", search_label="البحث عن الألعاب", menu="القائمة",
@@ -1294,11 +1406,19 @@ def head_of(path):
                     '<noscript><link rel="stylesheet" href="%s"></noscript>'
                     % (CSS_Q[3:], critical_css(), href, href))
         s = re.sub(r'<link rel="stylesheet" href="([^"]*assets/css/style\.css\?v=[A-Za-z0-9]+)">', _trio, s, count=1)
-        # hero preload (was hand-patched drift, lost on regen): rebuild exact
-        fg = GAME["subway-sprint"]
-        _hb = MEDIA_BASE + "/assets/images/subway-sprint/v8/thumbnail-hero-672.avif"
-        pre = ('<link rel="preload" as="image" type="image/avif" href="%s" imagesrcset="%s 672w" '
-               'imagesizes="(max-width:640px) calc(100vw - 32px), 1148px" fetchpriority="high">' % (_hb, _hb))
+        # hero preload: first featured-carousel slide only (LCP); the other
+        # nine slides stay lazy so they never compete with it.
+        _first = featured_games()[0]
+        if _first == "subway-sprint":
+            _hb = MEDIA_BASE + "/assets/images/subway-sprint/v8/thumbnail-hero-672.avif"
+            pre = ('<link rel="preload" as="image" type="image/avif" href="%s" imagesrcset="%s 672w" '
+                   'imagesizes="(max-width:640px) calc(100vw - 32px), 1148px" fetchpriority="high">' % (_hb, _hb))
+        else:
+            _hb = thumb_variant_url(_first, "", "hero-672")
+            pre = ('<link rel="preload" as="image" type="image/webp" href="%s" imagesrcset="%s 672w, %s 768w, %s 960w" '
+                   'imagesizes="(max-width:640px) calc(100vw - 32px), 1148px" fetchpriority="high">'
+                   % (_hb, _hb, thumb_variant_url(_first, "", "hero-768"),
+                      thumb_variant_url(_first, "", "hero")))
         s = re.sub(r'<link rel="preload" as="image"[^>]*>\n?', "", s)
         s = s.replace("</head>", pre + "\n</head>", 1)
     return s
@@ -1339,17 +1459,48 @@ def build_home(lang):
     sel = "".join(card(GAME[s], lang, from_dir) for s in SELECTION[:ROW_CAP])
     if len(SELECTION) > ROW_CAP:
         sel += more_tile(lang, rel(from_dir, all_games_dir(lang)))
-    fg = GAME["subway-sprint"]
-    hero = f"""<section class="hero">
-    <picture><source type="image/avif" srcset="{MEDIA_BASE}/assets/images/subway-sprint/v8/thumbnail-hero-672.avif 672w" sizes="(max-width:640px) calc(100vw - 32px), 1148px"><img class="hero-art" src="{thumb_variant_url(fg[0], from_dir, 'hero-672')}" srcset="{thumb_variant_url(fg[0], from_dir, 'hero-672')} 672w, {thumb_variant_url(fg[0], from_dir, 'hero-768')} 768w, {thumb_variant_url(fg[0], from_dir, 'hero')} 960w, {thumb_url(fg[0], from_dir)} 1280w" sizes="(max-width:640px) calc(100vw - 32px), 1148px" alt="{esc(fg[1])}" width="960" height="540" fetchpriority="high"></picture>
-    <div class="hero-shade" aria-hidden="true"></div>
-    <div class="hero-body">
-      <span class="hero-kicker">★ {esc(ui['featured'])}</span>
-      <h2>{esc(fg[1])}</h2>
-      <p>{esc(fg[6][lang])}</p>
-      <div class="hero-row"><a class="hero-play" href="{rel(from_dir, game_dir(lang, fg[0]))}">▶ {esc(ui['play_now'])}</a>{stars_html(fg[0])}</div>
-    </div>
-  </section>"""
+    flabel, fprev, fnext = FEATURED_LABELS[lang]
+    slides = []
+    for i, slug in enumerate(featured_games()):
+        g = GAME[slug]
+        if slug == "subway-sprint":
+            pic = ('<picture><source type="image/avif" srcset="%s/assets/images/subway-sprint/v8/thumbnail-hero-672.avif 672w" '
+                   'sizes="(max-width:640px) calc(100vw - 32px), 1148px">' % MEDIA_BASE)
+            pic_end = "</picture>"
+        else:
+            pic, pic_end = "", ""
+        loading = 'fetchpriority="high"' if i == 0 else 'loading="lazy" fetchpriority="low" decoding="async"'
+        slides.append(
+            '<article class="hero-slide%s" data-hero-slide data-slug="%s" aria-roledescription="slide" aria-label="%d / 10">'
+            '%s<img class="hero-art" src="%s" srcset="%s 672w, %s 768w, %s 960w, %s 1280w" '
+            'sizes="(max-width:640px) calc(100vw - 32px), 1148px" alt="%s" width="960" height="540" %s>%s'
+            '<div class="hero-shade" aria-hidden="true"></div>'
+            '<div class="hero-body"><span class="hero-kicker">★ %s</span>'
+            '<h2>%s</h2><p>%s</p>'
+            '<div class="hero-row"><a class="hero-play" href="%s">▶ %s</a>%s'
+            '<span class="plays" data-plays="game-%s" hidden>'
+            '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z" fill="currentColor"/></svg>'
+            '<b class="plays-n"></b><span>%s</span></span></div></div></article>'
+            % (" is-active" if i == 0 else "", slug, i + 1, pic,
+               thumb_variant_url(slug, from_dir, "hero-672"),
+               thumb_variant_url(slug, from_dir, "hero-672"),
+               thumb_variant_url(slug, from_dir, "hero-768"),
+               thumb_variant_url(slug, from_dir, "hero"),
+               thumb_url(slug, from_dir), esc(g[1]), loading, pic_end,
+               esc(flabel), esc(g[1]), esc(g[6][lang]),
+               rel(from_dir, game_dir(lang, slug)), esc(ui["play_now"]),
+               stars_html(slug), slug, esc(ui["plays"])))
+    dots = "".join(
+        '<button class="hero-dot%s" type="button" data-hero-dot="%d" aria-label="%s %d"></button>'
+        % (" is-active" if i == 0 else "", i, esc(flabel), i + 1) for i in range(len(slides)))
+    hero = ('<section class="hero hero-carousel" data-hero-carousel aria-roledescription="carousel" aria-label="%s">'
+            '<div class="hero-track">%s</div>'
+            '<button class="hero-arrow hero-prev" type="button" data-hero-prev aria-label="%s">'
+            '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>'
+            '<button class="hero-arrow hero-next" type="button" data-hero-next aria-label="%s">'
+            '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>'
+            '<div class="hero-dots">%s</div></section>'
+            % (esc(flabel), "".join(slides), esc(fprev), esc(fnext), dots))
     blocks = []
     for c in CAT_ORDER:
         games = cat_games(c)

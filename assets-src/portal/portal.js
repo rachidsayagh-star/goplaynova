@@ -1022,3 +1022,142 @@ if(boxes.length){
     else if(wasFs){wasFs=false;setTimeout(showPrompt,600);}});
 }
 })();
+
+/* Featured carousel (owner 2026-12-13): 10 featured games auto-rotating
+   continuously; swipe/drag, arrows, dots; pauses on touch/hover/focus,
+   hidden tab, and prefers-reduced-motion. Transform-only motion. */
+(function(){
+var root=document.querySelector("[data-hero-carousel]");
+if(!root)return;
+var track=root.querySelector(".hero-track");
+var slides=root.querySelectorAll("[data-hero-slide]");
+var dots=root.querySelectorAll("[data-hero-dot]");
+var n=slides.length;if(!track||n<2)return;
+var rtl=document.documentElement.dir==="rtl"||getComputedStyle(root).direction==="rtl";
+var idx=0,timer=0,holdUntil=0;
+var reduced=window.matchMedia&&window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+function go(i){
+  idx=((i%n)+n)%n;
+  track.style.transform="translateX("+((rtl?1:-1)*idx*100)+"%)";
+  Array.prototype.forEach.call(slides,function(s,j){
+    s.classList.toggle("is-active",j===idx);
+    s.setAttribute("aria-hidden",j===idx?"false":"true");
+    var a=s.querySelector(".hero-play");
+    if(a)a.tabIndex=j===idx?0:-1;
+  });
+  Array.prototype.forEach.call(dots,function(d,j){
+    d.classList.toggle("is-active",j===idx);
+  });
+  var next=slides[(idx+1)%n].querySelector("img.hero-art");
+  if(next&&next.loading==="lazy")next.loading="eager";
+}
+function stop(){if(timer){clearInterval(timer);timer=0;}}
+function start(){
+  stop();
+  if(reduced)return;
+  timer=setInterval(function(){
+    if(document.hidden||Date.now()<holdUntil)return;
+    go(idx+1);
+  },4500);
+}
+function hold(ms){holdUntil=Date.now()+(ms||8000);}
+var prev=root.querySelector("[data-hero-prev]");
+var next=root.querySelector("[data-hero-next]");
+if(prev)prev.addEventListener("click",function(){hold();go(idx-1);});
+if(next)next.addEventListener("click",function(){hold();go(idx+1);});
+Array.prototype.forEach.call(dots,function(d){
+  d.addEventListener("click",function(){
+    hold();go(parseInt(d.getAttribute("data-hero-dot"),10)||0);
+  });
+});
+root.addEventListener("pointerenter",function(){hold(60000);});
+root.addEventListener("pointerleave",function(){hold(1200);});
+root.addEventListener("focusin",function(){hold(60000);});
+root.addEventListener("focusout",function(){hold(1200);});
+var startX=null,startY=null;
+root.addEventListener("pointerdown",function(e){
+  startX=e.clientX;startY=e.clientY;hold();
+});
+root.addEventListener("pointerup",function(e){
+  if(startX===null)return;
+  var dx=e.clientX-startX,dy=e.clientY-startY;
+  startX=startY=null;
+  if(Math.abs(dx)<40||Math.abs(dx)<Math.abs(dy))return;
+  var forward=rtl?dx>0:dx<0;
+  go(idx+(forward?1:-1));
+});
+root.addEventListener("pointercancel",function(){startX=startY=null;});
+document.addEventListener("visibilitychange",function(){
+  if(document.hidden)stop();else start();
+});
+window.__gpnHeroGo=go;go(0);start();
+})();
+
+/* Owner featured picks (2026-12-13): saved privately via the hidden owner
+   picker (worker /featured). Picks come first in saved order, auto slides
+   fill the rest; empty list = pure hybrid auto selection baked at build. */
+(function(){
+var root=document.querySelector("[data-hero-carousel]");
+if(!root||!window.fetch)return;
+var API="https://goplaynova-views.goplaynova.workers.dev";
+function apply(picks){
+  if(!picks||!picks.length)return;
+  var track=root.querySelector(".hero-track");
+  var slides=Array.prototype.slice.call(track.querySelectorAll("[data-hero-slide]"));
+  var bySlug={};
+  slides.forEach(function(s){bySlug[s.getAttribute("data-slug")]=s;});
+  var missing=picks.filter(function(s){return !bySlug[s];});
+  function finish(){
+    var ordered=[];
+    picks.forEach(function(s){if(bySlug[s]&&ordered.indexOf(bySlug[s])<0)ordered.push(bySlug[s]);});
+    slides.forEach(function(s){if(ordered.indexOf(s)<0)ordered.push(s);});
+    ordered=ordered.slice(0,10);
+    slides.forEach(function(s){if(ordered.indexOf(s)<0&&s.parentNode)s.parentNode.removeChild(s);});
+    ordered.forEach(function(s,i){
+      track.appendChild(s);
+      s.setAttribute("aria-label",(i+1)+" / "+ordered.length);
+    });
+    var dots=root.querySelectorAll("[data-hero-dot]");
+    Array.prototype.forEach.call(dots,function(d,i){d.style.display=i<ordered.length?"":"none";});
+    var first=ordered[0].querySelector("img.hero-art");
+    if(first&&first.loading==="lazy")first.loading="eager";
+    if(window.__gpnHeroGo)window.__gpnHeroGo(0);
+  }
+  if(!missing.length){finish();return;}
+  var raw=document.getElementById("gpn-search-index");
+  var src=raw&&raw.getAttribute("data-src");
+  if(!src){finish();return;}
+  fetch(src,{priority:"low"}).then(function(r){return r.json();}).then(function(index){
+    var lang=document.documentElement.lang||"en";
+    missing.forEach(function(slug){
+      var e=null;
+      for(var i=0;i<index.length;i++){if(index[i].s===slug){e=index[i];break;}}
+      if(!e)return;
+      var slide=slides[0].cloneNode(true);
+      slide.setAttribute("data-slug",slug);
+      slide.classList.remove("is-active");
+      var img=slide.querySelector("img.hero-art");
+      var hero=e.i.replace("thumbnail-card-160.webp","thumbnail-hero-672.webp");
+      var pic=slide.querySelector("picture");
+      if(pic){var im=pic.querySelector("img");pic.parentNode.replaceChild(im,pic);img=im;}
+      img.src=hero;
+      img.srcset=hero+" 672w, "+hero.replace("hero-672","hero-768")+" 768w, "+
+        hero.replace("hero-672","hero")+" 960w";
+      img.alt=e.t;img.loading="lazy";img.removeAttribute("fetchpriority");
+      slide.querySelector("h2").textContent=e.t;
+      slide.querySelector(".hero-body p").textContent=e.d||"";
+      var play=slide.querySelector(".hero-play");
+      play.href=(lang==="en"?"/":"/"+lang+"/")+"games/"+slug+"/";
+      var st=slide.querySelector("[data-rating]");
+      if(st){st.setAttribute("data-rating",slug);st.hidden=true;st.textContent="";}
+      var pl=slide.querySelector("[data-plays]");
+      if(pl){pl.setAttribute("data-plays","game-"+slug);pl.hidden=true;}
+      track.appendChild(slide);
+      bySlug[slug]=slide;slides.push(slide);
+    });
+    finish();
+  }).catch(finish);
+}
+fetch(API+"/featured",{priority:"low"}).then(function(r){return r.ok?r.json():null;})
+  .then(function(d){if(d)apply(d.games);}).catch(function(){});
+})();
