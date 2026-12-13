@@ -2465,6 +2465,26 @@
     "es": "Toca solo las palabras que caen y pertenecen a la categoría mostrada en 180 niveles, 6 mundos de cascadas, cascada diaria y zen.",
     "pt": "Toque só nas palavras que caem e pertencem à categoria mostrada em 180 níveis, 6 mundos de cascatas, cascata diária e zen."
    }
+  },
+  "beacon-isles-lantern-conquest": {
+   "tags": {
+    "es": [
+     "Conquista de Faroles",
+     "180 Niveles",
+     "Tablero de Estrategia",
+     "Conquista Diaria"
+    ],
+    "pt": [
+     "Conquista das Lanternas",
+     "180 Níveis",
+     "Tabuleiro de Estratégia",
+     "Conquista Diária"
+    ]
+   },
+   "desc": {
+    "es": "Elige un color de farol en cada turno, anexa distritos vecinos y une el archipiélago en 180 niveles, 6 mundos de islas, diario y zen.",
+    "pt": "Escolha uma cor de lanterna a cada turno, anexe distritos vizinhos e una o arquipélago em 180 níveis, 6 mundos de ilhas, diário e zen."
+   }
   }
  },
  "lang_names": {
