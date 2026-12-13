@@ -545,7 +545,7 @@ $("howBtn").addEventListener("click",function(){
  showOv("howOv");
 });
 // strict touch / scroll lock inside the stage: taps only, no drag logic anywhere
-$("sceneBox").addEventListener("touchmove",function(e){e.preventDefault();},{passive:false});
+$("sceneBox").addEventListener("touchmove",function(e){if(document.fullscreenElement)e.preventDefault();},{passive:false});
 // init
 document.querySelectorAll("[data-t]").forEach(function(el){var k=el.getAttribute("data-t");if(S[k])el.textContent=S[k];});
 $("soundBtn").textContent=save.sound?"🔊":"🔇";

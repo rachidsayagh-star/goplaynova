@@ -349,7 +349,7 @@ $("fsBtn").onclick=()=>{try{if(document.fullscreenElement)document.exitFullscree
 else document.documentElement.requestFullscreen()}catch(e){}};
 $("backBtn").onclick=()=>{try{if(document.fullscreenElement)document.exitFullscreen()}catch(e){}
 location.href=$("backBtn").dataset.home};
-$("stage").addEventListener("touchmove",e=>{if(!e.target.closest(".grid,.list"))e.preventDefault()},{passive:false});
+$("stage").addEventListener("touchmove",e=>{if((document.fullscreenElement||e.target.closest("canvas"))&&!e.target.closest(".grid,.list"))e.preventDefault()},{passive:false});
 refreshMeta();
 const sp=$("splash");let spDone=false;
 function hideSplash(){if(spDone)return;spDone=true;sp.style.opacity=0;setTimeout(()=>sp.remove(),450)}
