@@ -598,8 +598,8 @@
     ]
    },
    "desc": {
-    "es": "Compite en tres rutas de montaña, derrapa y adelanta con nitro.",
-    "pt": "Corra em três percursos de montanha, derrape e ultrapasse com nitro."
+    "es": "Compite en diez rutas de montaña, derrapa y adelanta con nitro.",
+    "pt": "Corra em dez percursos de montanha, derrape e ultrapasse com nitro."
    }
   },
   "nova-party-cards": {
@@ -2444,6 +2444,26 @@
    "desc": {
     "es": "Toca notas de corazón, estrella, flor y corona al ritmo en 180 niveles, 6 estudios de baile, concierto diario y zen.",
     "pt": "Toque notas de coração, estrela, flor e coroa no ritmo em 180 níveis, 6 estúdios de dança, concerto diário e zen."
+   }
+  },
+  "category-cascade-word-falls": {
+   "tags": {
+    "es": [
+     "Categorías de Palabras",
+     "180 Niveles",
+     "Palabras que Caen",
+     "Cascada Diaria"
+    ],
+    "pt": [
+     "Categorias de Palavras",
+     "180 Níveis",
+     "Palavras Caindo",
+     "Cascata Diária"
+    ]
+   },
+   "desc": {
+    "es": "Toca solo las palabras que caen y pertenecen a la categoría mostrada en 180 niveles, 6 mundos de cascadas, cascada diaria y zen.",
+    "pt": "Toque só nas palavras que caem e pertencem à categoria mostrada em 180 níveis, 6 mundos de cascatas, cascata diária e zen."
    }
   }
  },
