@@ -183,9 +183,9 @@ return{win:dist>=p.dist&&hearts>0,hearts:hearts,coins:coins,time:t,limit:p.time}
 /*ENDCORE*/
 const $=id=>document.getElementById(id);
 const BGS=['bg-city','bg-coast','bg-sunset','bg-lagoon','bg-violet','bg-dawn'];
-const CARS=['car-red','car-blue','car-yellow','car-purple'];
+const CARS=['car-red','car-blue','car-yellow','car-purple-v2'];
 const CAR_STARS=[0,40,110,210];
-const TRAFFIC=['traffic-taxi','traffic-pickup','traffic-van','traffic-pink'];
+const TRAFFIC=['traffic-taxi','traffic-pickup','traffic-van','traffic-pink-v2'];
 let save;try{save=JSON.parse(localStorage.getItem('neonLaneSaveV1'))||{}}catch(e){save={}}
 save=Object.assign({coins:120,stars:{},unlocked:1,sound:true,car:0,streak:0,lastGift:'',chest:0,wins:0,coinTotal:0,best:0,played:0,nitro:2},save);
 function persist(){try{localStorage.setItem('neonLaneSaveV1',JSON.stringify(save))}catch(e){}}
