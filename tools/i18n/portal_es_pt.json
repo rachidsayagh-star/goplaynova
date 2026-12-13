@@ -2225,6 +2225,26 @@
      "Garrafa Diária"
     ]
    }
+  },
+  "mancala-royal-seed-stones": {
+   "desc": {
+    "es": "Siembra semillas de gemas, captura enfrente y supera a los rivales reales — 180 niveles, 6 reinos.",
+    "pt": "Semeie sementes de gemas, capture em frente e supere os rivais reais — 180 fases, 6 reinos."
+   },
+   "tags": {
+    "es": [
+     "Mancala",
+     "Semillas de Piedra",
+     "180 Niveles",
+     "Estrategia IA"
+    ],
+    "pt": [
+     "Mancala",
+     "Sementes de Pedra",
+     "180 Fases",
+     "Estratégia IA"
+    ]
+   }
   }
  },
  "lang_names": {
