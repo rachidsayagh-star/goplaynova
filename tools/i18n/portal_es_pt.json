@@ -2119,6 +2119,28 @@
      "Design Diário"
     ]
    }
+  },
+  "nova-golf-greens": {
+   "desc": {
+    "es": "Minigolf de arrastre: 90 hoyos, 6 campos, arena, agua, pendientes y retos diarios.",
+    "pt": "Minigolfe de arrasto: 90 buracos, 6 campos, areia, água, encostas e desafios diários."
+   },
+   "tags": {
+    "es": [
+     "Minigolf",
+     "Golf",
+     "Deporte",
+     "Reto Diario",
+     "Juego Gratis"
+    ],
+    "pt": [
+     "Minigolfe",
+     "Golfe",
+     "Desporto",
+     "Desafio Diário",
+     "Jogo Grátis"
+    ]
+   }
   }
  },
  "lang_names": {
