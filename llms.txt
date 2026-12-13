@@ -1,6 +1,6 @@
 # GoPlayNova
 
-> GoPlayNova is a free online games portal with 109 games. All games play instantly in the browser on phone, tablet and desktop — no downloads, no sign-up, no login. The site is published in five languages: English (default), Arabic, French, Spanish and Portuguese.
+> GoPlayNova is a free online games portal with 110 games. All games play instantly in the browser on phone, tablet and desktop — no downloads, no sign-up, no login. The site is published in five languages: English (default), Arabic, French, Spanish and Portuguese.
 
 ## Languages
 
@@ -32,27 +32,28 @@
 
 ## Popular games
 
-- [Mahjong Rings: Lantern Orbit](https://goplaynova.com/games/mahjong-rings-lantern-orbit/): mahjong ring puzzle, 180 levels
-- [Mancala Royal: Seed Stones](https://goplaynova.com/games/mancala-royal-seed-stones/): mancala vs AI, 180 levels
-- [Aqua Sort: Rainbow Bottles](https://goplaynova.com/games/aqua-sort-rainbow-bottles/): water sort, 180 levels
-- [Jewel Quest](https://goplaynova.com/games/jewel-quest/): match-3, 100 levels
-- [Bubble Pop Kingdom](https://goplaynova.com/games/bubble-pop-kingdom/): bubble shooter
-- [Mahjong Garden](https://goplaynova.com/games/mahjong-garden/)
-- [Solitaire Royal](https://goplaynova.com/games/solitaire-royal/): Klondike solitaire
-- [Subway Sprint](https://goplaynova.com/games/subway-sprint/): endless runner
-- [Snake Arena](https://goplaynova.com/games/snake-arena/)
-- [Block Nova](https://goplaynova.com/games/block-nova/): block puzzle
-- [Fruit Merge](https://goplaynova.com/games/fruit-merge/)
-- [Tower Defense Kingdom](https://goplaynova.com/games/tower-defense-kingdom/)
-- [Escape Room Mysteries](https://goplaynova.com/games/escape-room-mysteries/)
+- [Riddle Relics: Clue Seek](https://goplaynova.com/games/riddle-relics-clue-seek/): Solve riddle clues to find hidden relics in rich illustrated scenes: 180 levels, 6 worlds, daily riddle and zen mode.
+- [Mahjong Rings: Lantern Orbit](https://goplaynova.com/games/mahjong-rings-lantern-orbit/): Rotate glowing rings to align matching mahjong tiles, clear golden pairs and break sealed sectors across 180 levels, 6 lantern worlds, daily and zen.
+- [Mancala Royal: Seed Stones](https://goplaynova.com/games/mancala-royal-seed-stones/): Sow gem seeds, capture opposite pits and outsmart royal rivals across 180 levels, 6 kingdoms, puzzles, daily and zen.
+- [Jewel Quest](https://goplaynova.com/games/jewel-quest/): Swap sparkling gems and forge color bombs across 100 temple levels.
+- [Subway Sprint](https://goplaynova.com/games/subway-sprint/): Dodge trains, jump barriers and grab coins in real-time 3D.
+- [Bubble Pop Kingdom](https://goplaynova.com/games/bubble-pop-kingdom/): Aim, shoot and pop matching bubbles across 120 colorful levels.
+- [Mahjong Garden](https://goplaynova.com/games/mahjong-garden/): Link matching tiles with two turns or less across 90 garden levels.
+- [Solitaire Royal](https://goplaynova.com/games/solitaire-royal/): Classic Klondike solitaire with royal art, daily challenge and hints.
+- [Snake Arena](https://goplaynova.com/games/snake-arena/): Eat glowing orbs, grow huge and trap rival snakes in the arena.
+- [Knife Master](https://goplaynova.com/games/knife-master/): Time your throws into the spinning log — 75 stages with boss targets.
+- [Capybara Tycoon](https://goplaynova.com/games/capybara-tycoon/): Tap the capybara, build its city and earn melons even while away.
 
 ## Articles
 
 Gaming news, trends and guides, published daily in five languages:
 
 - [Articles](https://goplaynova.com/articles/)
-- [Best free online games](https://goplaynova.com/articles/best-free-online-games-2026/)
-- [Cozy sorting games trend](https://goplaynova.com/articles/cozy-sorting-games-trend-2026/)
+- [Path of Exile 2 Is Now Free to Play: The 1.0 Launch, New Classes and What It Means for Free Online Games](https://goplaynova.com/articles/path-of-exile-2-free-to-play-2026/)
+- [Mobile Games in November 2026: $6 Billion Spent, 3.47 Billion Downloads, Roblox and Free Fire on Top](https://goplaynova.com/articles/mobile-games-november-2026-6-billion-roblox-free-fire/)
+- [Candy Crush Saga Passes $15 Billion: Match-3 Games Are Still the Kings of Mobile](https://goplaynova.com/articles/candy-crush-15-billion-match-3-games-2026/)
+- [The Game Awards 2026 Announcements: BioShock, Injustice 3, Ace Attorney and the Biggest Reveals for 2027](https://goplaynova.com/articles/game-awards-2026-announcements-biggest-reveals-2027/)
+- [The Game Awards 2026: GTA VI Wins Game of the Year in a Record Night](https://goplaynova.com/articles/game-awards-2026-gta-6-game-of-the-year/)
 
 ## About
 

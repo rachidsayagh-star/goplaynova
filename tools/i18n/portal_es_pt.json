@@ -2265,6 +2265,26 @@
      "Peças Iguais"
     ]
    }
+  },
+  "riddle-relics-clue-seek": {
+   "desc": {
+    "es": "Resuelve enigmas para encontrar reliquias ocultas en escenas ilustradas: 180 niveles, 6 mundos y enigma diario.",
+    "pt": "Resolva enigmas para encontrar relíquias escondidas em cenas ilustradas: 180 níveis, 6 mundos e enigma diário."
+   },
+   "tags": {
+    "es": [
+     "Enigmas",
+     "180 Niveles",
+     "Reliquias Ocultas",
+     "Enigma Diario"
+    ],
+    "pt": [
+     "Enigmas",
+     "180 Níveis",
+     "Relíquias Escondidas",
+     "Enigma Diário"
+    ]
+   }
   }
  },
  "lang_names": {
