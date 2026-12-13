@@ -18,7 +18,7 @@ jobs:
           from pathlib import Path
           p=Path('assets/js/canyon-rally.js');s=p.read_text();needle='menuDraw();init();\n})();'
           assert needle in s
-          hooks="""window.__rallyTest={preview(i){activeStage=i;buildStage(i);dist=48;lat=0;speed=25;state='run';countdown=0;menu.hidden=true;hud.hidden=false;root.classList.add('playing');updateHud()},inspect(){return {stage:activeStage,wheels:car.userData.wheels.length,frontHubs:car.userData.hubs.length,angles:car.userData.wheels.map(w=>w.rotation.x),positions:car.userData.hubs.map(h=>h.position.toArray()),routeCount:stages.length}}};"""
+          hooks="""window.__rallyTest={preview(i){activeStage=i;buildStage(i);dist=48;lat=0;speed=25;camPos.copy(roadPoint(dist-7.8,0,config));camPos.y+=2.85;camera.position.copy(camPos);look.copy(roadPoint(dist+15,0,config));look.y+=1.1;camera.lookAt(look);state='run';countdown=0;menu.hidden=true;hud.hidden=false;root.classList.add('playing');updateHud()},inspect(){return {stage:activeStage,wheels:car.userData.wheels.length,frontHubs:car.userData.hubs.length,angles:car.userData.wheels.map(w=>w.rotation.x),positions:car.userData.hubs.map(h=>h.position.toArray()),routeCount:stages.length}}};"""
           p.write_text(s.replace(needle,hooks+needle))
           PYHOOK
       - name: Review mobile game in Chromium
@@ -52,6 +52,6 @@ jobs:
         run: |
           test -n "$R2_TOKEN"
           for name in menu canyon coast dunes volcano glacier moonlit; do
-            curl -fsS -X PUT "https://api.cloudflare.com/client/v4/accounts/45d3531f1dd2e0ed428f6b0e0cb4156c/r2/buckets/goplaynova-media/objects/assets/images/canyon-rally/review-${name}-v3.jpg" -H "Authorization: Bearer $R2_TOKEN" -H 'Content-Type: image/jpeg' -H 'Cache-Control: public, max-age=31536000, immutable' --data-binary @"/tmp/canyon-${name}-v3.jpg" | python3 -c 'import json,sys; assert json.load(sys.stdin)["success"]'
-            test "$(curl -sL -o /dev/null -w '%{http_code}' -I "https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/canyon-rally/review-${name}-v3.jpg")" = 200
+            curl -fsS -X PUT "https://api.cloudflare.com/client/v4/accounts/45d3531f1dd2e0ed428f6b0e0cb4156c/r2/buckets/goplaynova-media/objects/assets/images/canyon-rally/review-${name}-v3b.jpg" -H "Authorization: Bearer $R2_TOKEN" -H 'Content-Type: image/jpeg' -H 'Cache-Control: public, max-age=31536000, immutable' --data-binary @"/tmp/canyon-${name}-v3.jpg" | python3 -c 'import json,sys; assert json.load(sys.stdin)["success"]'
+            test "$(curl -sL -o /dev/null -w '%{http_code}' -I "https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/canyon-rally/review-${name}-v3b.jpg")" = 200
           done
