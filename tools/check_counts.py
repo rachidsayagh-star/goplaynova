@@ -60,20 +60,27 @@ def main():
                     errors.append("%s: all-games-count %s != %d" % (p, n, total))
             drawer = re.search(r'<aside class="drawer".*?</aside>', s, re.S)
             if drawer:
-                cat_sum = 0
-                for href, n in re.findall(r'drawer-link" href="([^"]*)".*?<span class="count">(\d+)</span>', drawer.group(0), re.S):
-                    n = int(n)
-                    if re.search(r"(^|/)all-games/$", href) and n != total:
-                        errors.append("%s: drawer total %d != %d" % (p, n, total))
-                    elif re.search(r"(^|/)articles/$", href) and n != articles:
-                        errors.append("%s: drawer articles %d != %d" % (p, n, articles))
+                page_cat = None
+                pm = re.search(r"(?:^|/)categories/([a-z0-9-]+)/index\\.html$", p)
+                if pm: page_cat = pm.group(1)
+                cat_sum = 0; cat_seen = 0
+                for href, block in re.findall(r'<a class="drawer-link" href="([^"]*)">(.*?)</a>', drawer.group(0), re.S):
+                    cm2 = re.search(r'<span class="count">(\d+)</span>', block)
+                    if not cm2: continue
+                    n = int(cm2.group(1)); want = None; is_cat = False
+                    if href.endswith("all-games/"): want = total
+                    elif href.endswith("articles/"): want = articles
                     else:
-                        cm = re.search(r"categories/([a-z0-9-]+)/$", href)
-                        if cm:
-                            cat_sum += n
-                            if cats.get(cm.group(1)) != n:
-                                errors.append("%s: drawer %s %d != %d" % (p, cm.group(1), n, cats.get(cm.group(1), -1)))
-                if cat_sum and cat_sum != total:
+                        c = re.search(r"categories/([a-z0-9-]+)/$", href)
+                        if c and c.group(1) in cats: want = cats[c.group(1)]; is_cat = True
+                        elif href == "./" and page_cat: want = cats[page_cat]; is_cat = True
+                        else:
+                            c = re.search(r"^\.\./([a-z0-9-]+)/$", href)
+                            if c and c.group(1) in cats and page_cat: want = cats[c.group(1)]; is_cat = True
+                    if is_cat: cat_sum += n; cat_seen += 1
+                    if want is not None and n != want:
+                        errors.append("%s: drawer %s count %d != %d" % (p, href, n, want))
+                if cat_seen and cat_sum != total:
                     errors.append("%s: drawer category sum %d != %d" % (p, cat_sum, total))
             cm = re.search(r"(?:^|/)categories/([a-z0-9-]+)/index\.html$", p)
             if cm:
