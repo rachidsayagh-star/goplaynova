@@ -38,15 +38,17 @@
 @media(min-width:700px){#stage{height:94dvh;width:calc(94dvh*9/16);border-radius:18px;margin-top:2dvh}}
 #bgImg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 #shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,20,40,.35),transparent 30%,transparent 70%,rgba(10,20,40,.45))}
-#hud{position:absolute;top:0;left:0;right:0;padding:calc(8px + env(safe-area-inset-top)) 10px 6px;display:flex;align-items:center;gap:6px;z-index:5}
+#hud{position:absolute;top:0;left:0;right:0;padding:calc(8px + env(safe-area-inset-top)) 8px 6px;display:flex;align-items:center;gap:5px;z-index:5}
+#levelLabel{flex:0 1 auto;min-width:0;max-width:34vw;overflow:hidden;text-overflow:ellipsis}
+@media(max-width:480px){.hbtn{width:33px!important;height:33px!important;font-size:15px}.cap{font-size:12px!important;padding:6px 7px!important}#hud{gap:4px}}
 .hbtn{width:40px;height:40px;border-radius:50%;border:2px solid rgba(255,255,255,.65);background:rgba(20,16,46,.72);color:#fff;font-size:18px;cursor:pointer;flex:0 0 auto}
 .cap{background:rgba(20,16,46,.72);border:2px solid rgba(255,255,255,.35);border-radius:999px;padding:7px 10px;font-weight:800;font-size:13px;white-space:nowrap}
 #hud .sp{flex:1}
 #board{position:absolute;left:0;right:0;top:13%;bottom:11%;display:grid;align-content:space-evenly;justify-items:center;padding:0 8px;z-index:3}
-.branch{position:relative;width:104px;height:196px;cursor:pointer;border-radius:16px}
+.branch{position:relative;width:min(104px,29vw);height:196px;cursor:pointer;border-radius:16px}
 .branch.sel{background:rgba(255,255,255,.14);outline:2px dashed rgba(255,255,255,.8)}
 .branch.hintTo{outline:3px solid #ffd94d;background:rgba(255,217,77,.18)}
-.branch img.wood{position:absolute;bottom:0;left:50%;transform:translateX(-50%);width:104px;height:34px;object-fit:contain;filter:drop-shadow(0 4px 4px rgba(0,0,0,.45))}
+.branch img.wood{position:absolute;bottom:0;left:50%;transform:translateX(-50%);width:min(104px,29vw);height:34px;object-fit:contain;filter:drop-shadow(0 4px 4px rgba(0,0,0,.45))}
 .bird{position:absolute;left:50%;width:52px;height:52px;object-fit:contain;transform:translateX(-50%);transition:transform .28s ease,bottom .28s ease;filter:drop-shadow(0 3px 3px rgba(0,0,0,.4));pointer-events:none}
 .bird.lift{transform:translateX(-50%) translateY(-16px) scale(1.08)}
 .bird.hop{animation:hop .45s ease}

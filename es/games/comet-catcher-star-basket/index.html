@@ -38,7 +38,9 @@
 html,body{overscroll-behavior:none}:fullscreen{overflow:hidden}
 @media(max-width:640px){.game-wrap{padding:0}#stage{width:100%;height:100dvh;min-height:0;border-radius:0}}
 #bgImg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:0}
-.hud{position:relative;z-index:5;flex:0 0 auto;background:rgba(20,15,51,.92);padding:calc(5px + env(safe-area-inset-top)) 8px 5px;display:flex;align-items:center;gap:6px}
+.hud{position:relative;z-index:5;flex:0 0 auto;background:rgba(20,15,51,.92);padding:calc(5px + env(safe-area-inset-top)) 6px 5px;display:flex;align-items:center;gap:4px}
+.hud .cap{flex:0 1 auto;min-width:0;overflow:hidden}
+@media(max-width:480px){.hud{gap:3px}.hud .icon-btn{width:29px!important;height:29px!important;flex-basis:29px!important;font-size:13px}.hud .cap{font-size:11px!important;padding:3px 5px!important;gap:3px}}
 .cap{background:#3b2a7a;border:1px solid var(--acc);border-radius:999px;padding:4px 10px;font-size:13px;font-weight:800;color:#fff;display:inline-flex;align-items:center;gap:5px;white-space:nowrap}
 .cap img{width:17px;height:17px;object-fit:contain}
 .icon-btn{display:inline-flex;align-items:center;justify-content:center;width:36px;height:36px;flex:0 0 36px;border-radius:50%;background:#3b2a7a;border:1px solid var(--acc);color:#fff;font-size:16px;font-weight:800;cursor:pointer;text-decoration:none;padding:0}
