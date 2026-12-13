@@ -2141,6 +2141,28 @@
      "Jogo Grátis"
     ]
    }
+  },
+  "honeycomb-spelling-letter-hive": {
+   "desc": {
+    "es": "Ortografía en panal: 7 letras, centro obligatorio, pangramas, 180 niveles y colmena diaria.",
+    "pt": "Ortografia em favo: 7 letras, centro obrigatório, pangramas, 180 níveis e colmeia diária."
+   },
+   "tags": {
+    "es": [
+     "Ortografía",
+     "Juego de Palabras",
+     "Pangrama",
+     "Reto Diario",
+     "Juego Gratis"
+    ],
+    "pt": [
+     "Ortografia",
+     "Jogo de Palavras",
+     "Pangrama",
+     "Desafio Diário",
+     "Jogo Grátis"
+    ]
+   }
   }
  },
  "lang_names": {
