@@ -56,6 +56,7 @@
 @keyframes pop{0%{transform:scale(.6)}60%{transform:scale(1.18)}100%{transform:scale(1)}}
 .cell .frz{position:absolute;top:-4px;right:-2px;font-size:15px;z-index:2;text-shadow:0 1px 3px #000}
 #scoreCap{position:absolute;left:50%;top:calc(54px + env(safe-area-inset-top));transform:translateX(-50%);z-index:5}
+@media(max-width:380px){#bar{gap:5px;padding-left:6px;padding-right:6px}.bbtn{font-size:11px;padding:9px 1px;min-width:0}.bbtn small{font-size:10px}}
 #bar{position:absolute;left:0;right:0;bottom:0;padding:8px 10px calc(10px + env(safe-area-inset-bottom));display:flex;gap:8px;z-index:5}
 .bbtn{flex:1;border:0;border-radius:14px;padding:11px 4px;font-weight:800;font-size:14px;cursor:pointer;color:#4a2c00;background:linear-gradient(180deg,#ffe27a,#ffb52e);box-shadow:0 4px 0 #b87700}
 .bbtn:active{transform:translateY(2px);box-shadow:0 2px 0 #b87700}
@@ -315,5 +316,5 @@ sp.addEventListener('pointerdown',killSplash);setTimeout(killSplash,1700);
 G=levelGame(1);render();show('menuOv');
 </script>
 <script src="../../../assets/js/portal.js?v=b5aa0497"></script>
-</body>
+<script id="gpn-fs-exit">(function(){var leaving=false;window.__gpnFsExitBack=function(b){if(!document.fullscreenElement)return false;var home=(b.dataset&&b.dataset.home)||b.getAttribute('href')||'../../';var done=false,go=function(){if(!done){done=true;location.href=home}};try{var p=document.exitFullscreen();if(p&&p.then){p.then(go,go);setTimeout(go,450)}else go()}catch(_){go()}return true};document.addEventListener('click',function(e){var b=e.target.closest&&e.target.closest('#backBtn');if(!b||!document.fullscreenElement)return;e.preventDefault();e.stopPropagation();window.__gpnFsExitBack(b)},true);document.addEventListener('fullscreenchange',function(){if(document.fullscreenElement){try{window.history.pushState({gpnFs:1},'')}catch(_){}}else if(!leaving&&window.history.state&&window.history.state.gpnFs){leaving=true;window.history.back();setTimeout(function(){leaving=false},300)}});window.addEventListener('popstate',function(){if(document.fullscreenElement){leaving=true;try{document.exitFullscreen()}catch(_){}setTimeout(function(){leaving=false},300)}})})();</script></body>
 </html>

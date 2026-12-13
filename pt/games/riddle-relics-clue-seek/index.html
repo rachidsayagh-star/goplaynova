@@ -458,8 +458,8 @@ $("soundBtn").addEventListener("click",function(){
  if(save.sound){ensureMusic();play("click");}else if(music){music.pause();}
 });
 function toggleFs(){try{if(document.fullscreenElement)document.exitFullscreen();else requestFs();}catch(e){}}
-$("fsBtn").addEventListener("click",toggleFs);
-$("fsBtn2").addEventListener("click",toggleFs);
+$("fsBtn").onclick=toggleFs;
+$("fsBtn2").onclick=toggleFs;
 // levels
 $("levelsBtn").addEventListener("click",function(){
  play("click");var g=$("levelGrid");g.innerHTML="";
@@ -561,5 +561,5 @@ window.__RR={makeScene:makeScene,levelCfg:levelCfg,dailyCfg:dailyCfg,zenCfg:zenC
 })();
 </script>
 <script src="../../../assets/js/portal.js?v=b5aa0497"></script>
-</body>
+<script id="gpn-fs-exit">(function(){var leaving=false;window.__gpnFsExitBack=function(b){if(!document.fullscreenElement)return false;var home=(b.dataset&&b.dataset.home)||b.getAttribute('href')||'../../';var done=false,go=function(){if(!done){done=true;location.href=home}};try{var p=document.exitFullscreen();if(p&&p.then){p.then(go,go);setTimeout(go,450)}else go()}catch(_){go()}return true};document.addEventListener('click',function(e){var b=e.target.closest&&e.target.closest('#backBtn');if(!b||!document.fullscreenElement)return;e.preventDefault();e.stopPropagation();window.__gpnFsExitBack(b)},true);document.addEventListener('fullscreenchange',function(){if(document.fullscreenElement){try{window.history.pushState({gpnFs:1},'')}catch(_){}}else if(!leaving&&window.history.state&&window.history.state.gpnFs){leaving=true;window.history.back();setTimeout(function(){leaving=false},300)}});window.addEventListener('popstate',function(){if(document.fullscreenElement){leaving=true;try{document.exitFullscreen()}catch(_){}setTimeout(function(){leaving=false},300)}})})();</script></body>
 </html>
