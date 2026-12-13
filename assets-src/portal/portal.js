@@ -900,6 +900,9 @@
    Cloudflare counters worker (/ratings + /rate). One rating per browser
    per game (localStorage), changeable; no account, no fake stars. */
 (function(){
+/* gpn-rate-scope-fix: own API base + idle helper (portal IIFE scope is separate) */
+var VIEWS_API="https://goplaynova-views.goplaynova.workers.dev";
+function onIdle(fn,timeout){if("requestIdleCallback" in window){requestIdleCallback(fn,{timeout:timeout||2000});}else{setTimeout(fn,350);}}
 var RL={en:{none:"No ratings yet — be the first to rate it",yours:"Your rating",one:"rating",many:"ratings",thanks:"Thanks for rating!"},
 ar:{none:"لا توجد تقييمات بعد — كن أول من يقيّم هذه اللعبة",yours:"تقييمك",one:"تقييم",many:"تقييمات",thanks:"شكرًا على تقييمك!"},
 fr:{none:"Aucune note pour le moment — soyez le premier à noter ce jeu",yours:"Votre note",one:"note",many:"notes",thanks:"Merci pour votre note !"},
