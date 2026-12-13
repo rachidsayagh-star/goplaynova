@@ -55,3 +55,5 @@ jobs:
             curl -fsS -X PUT "https://api.cloudflare.com/client/v4/accounts/45d3531f1dd2e0ed428f6b0e0cb4156c/r2/buckets/goplaynova-media/objects/assets/images/canyon-rally/review-${name}-v3b.jpg" -H "Authorization: Bearer $R2_TOKEN" -H 'Content-Type: image/jpeg' -H 'Cache-Control: public, max-age=31536000, immutable' --data-binary @"/tmp/canyon-${name}-v3.jpg" | python3 -c 'import json,sys; assert json.load(sys.stdin)["success"]'
             test "$(curl -sL -o /dev/null -w '%{http_code}' -I "https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/canyon-rally/review-${name}-v3b.jpg")" = 200
           done
+
+# Review run with updated route lighting
