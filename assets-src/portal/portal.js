@@ -36,7 +36,14 @@
                 document.getElementById("rally");
   if (fsStage) {
     var fsStyle = document.createElement("style");
+    /* Normal mode (owner 2026-12-13): stage fills the viewport and its
+       menu overlay captures swipes, so allow vertical pan to scroll the
+       page to the description and let overlay scroll chain to the page.
+       Fullscreen rules below re-lock everything. */
     fsStyle.textContent =
+      "#stage,#frame,#rally{touch-action:pan-y!important;" +
+      "overscroll-behavior:auto!important}" +
+      "#stage .ov,#frame .ov,#rally .ov{overscroll-behavior:auto!important}" +
       "html.gpn-fs-lock,html.gpn-fs-lock body{overflow:hidden!important;" +
       "overscroll-behavior:none!important;height:100dvh!important}" +
       "body.gpn-fs-lock{position:fixed!important;inset:0!important;" +
@@ -46,7 +53,7 @@
       "max-width:100dvw!important;max-height:100dvh!important;" +
       "min-width:0!important;min-height:0!important;margin:0!important;" +
       "border-radius:0!important;border:0!important;overflow:hidden!important;" +
-      "touch-action:none;box-sizing:border-box}";
+      "touch-action:none!important;box-sizing:border-box}";
     document.head.appendChild(fsStyle);
     if (window.Element && Element.prototype.requestFullscreen &&
         !Element.prototype.__gpnFsPatched) {

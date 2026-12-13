@@ -388,7 +388,13 @@ body.gpn-fs-lock{position:fixed!important;inset:0!important;width:100%!important
 html:fullscreen,html:fullscreen body{overflow:hidden!important;overscroll-behavior:none!important;height:100dvh!important}
 html:fullscreen .game-info,html:fullscreen .site-footer,html:fullscreen .site-header,html:fullscreen .drawer,html:fullscreen .scrim{display:none!important}
 html:fullscreen .game-wrap{min-height:100dvh!important;height:100dvh!important;padding:0!important;overflow:hidden!important}
-#stage:fullscreen,#frame:fullscreen,#rally:fullscreen{width:100dvw!important;height:100dvh!important;max-width:100dvw!important;max-height:100dvh!important;min-width:0!important;min-height:0!important;margin:0!important;border-radius:0!important;border:0!important;overflow:hidden!important;touch-action:none;box-sizing:border-box}
+/* normal-mode scroll (owner 2026-12-13 — Mancala page felt fixed):
+   stage fills ~97dvh and menu overlay captures swipe; normal mode
+   vertical pan scrolls page to description, overlay chains; ONLY
+   fullscreen locks. Canvas/drag boards keep touch-action:none. */
+#stage,#frame,#rally{touch-action:pan-y!important;overscroll-behavior:auto!important}
+#stage .ov,#frame .ov,#rally .ov{overscroll-behavior:auto!important}
+#stage:fullscreen,#frame:fullscreen,#rally:fullscreen{width:100dvw!important;height:100dvh!important;max-width:100dvw!important;max-height:100dvh!important;min-width:0!important;min-height:0!important;margin:0!important;border-radius:0!important;border:0!important;overflow:hidden!important;touch-action:none!important;box-sizing:border-box}
 
 /* Continue Playing + Favorites (owner 2026-12-13): heart toggle on every
    game card; homepage personal rows render only with real history. */
