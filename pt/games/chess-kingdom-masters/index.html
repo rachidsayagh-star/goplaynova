@@ -862,6 +862,7 @@ root.ChessCore = { VAL: VAL, TIERS: TIERS, startState: startState, fromFEN: from
       S.threeStars = Object.values(S.stars).filter(function (v) { return v === 3; }).length;
     } else if (!S.dailyDone[dailyDate]) { S.dailyDone[dailyDate] = stars; S.dailyCount++; }
     checkAchv(); save(); celebrate();
+    $("nextBtn").querySelector("span").textContent = T.next;
     showEnd(mode === "daily" ? T.daily_win : T.puzzle_win, stars, earned, "trophy.png",
       mode === "puzzle" && level < 120);
   }
@@ -875,8 +876,10 @@ root.ChessCore = { VAL: VAL, TIERS: TIERS, startState: startState, fromFEN: from
       celebrate();
     } else snd("wrong");
     checkAchv(); save();
+    $("nextBtn").querySelector("span").textContent =
+      (playerWon && tier < 6) ? ("\u25b6 " + T.opp_names[tier]) : T.next;
     showEnd(note || (playerWon ? T.win : T.lose), stars, earned,
-      playerWon ? "trophy.png" : OPP_AVATARS[tier - 1], false);
+      playerWon ? "trophy.png" : OPP_AVATARS[tier - 1], playerWon && tier < 6);
   }
   function endZen(whiteWon) {
     S.wins++; checkAchv(); save(); celebrate();
@@ -1103,7 +1106,7 @@ root.ChessCore = { VAL: VAL, TIERS: TIERS, startState: startState, fromFEN: from
       if (!chestReady()) return;
       S.chests++; S.coins += 200; save(); snd("chest"); confetti(); renderGifts(); hud();
     };
-    $("nextBtn").onclick = function () { snd("click"); startPuzzle(Math.min(level + 1, 120)); };
+    $("nextBtn").onclick = function () { snd("click"); if (mode === "ai") startAI(Math.min(6, tier + 1), playerColor); else startPuzzle(Math.min(level + 1, 120)); };
     $("retryBtn").onclick = function () {
       snd("click");
       if (mode === "daily") startDaily(dailyDate);

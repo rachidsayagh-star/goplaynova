@@ -707,8 +707,11 @@ function roundEnd(){
     S.coins+=coins;confetti();snd("unlock");}
    else if(mode==="daily"&&iWon){coins=60;S.coins+=coins;}
    body+="\n"+(coins?fmt(T.win_coins,{n:coins})+" ":"")+(stars?fmt(T.stars_earned,{n:stars}):"");
-   $("nextBtn").style.display="none";$("rematchBtn").style.display="flex";
-  }else{$("nextBtn").style.display="flex";$("rematchBtn").style.display="none";}
+   const nxT=(iChamp&&mode==="tournament"&&tableIdx<11);
+   $("nextBtn").dataset.nextTable=nxT?"1":"";
+   if(nxT)$("nextBtn").querySelector("span").textContent=fmt(T.table,{n:tableIdx+2})+" \u25b6";
+   $("nextBtn").style.display=nxT?"flex":"none";$("rematchBtn").style.display="flex";
+  }else{$("nextBtn").dataset.nextTable="";$("nextBtn").querySelector("span").textContent=T.next_round;$("nextBtn").style.display="flex";$("rematchBtn").style.display="none";}
   $("endBody").textContent=body;
   $("endImg").src=MEDIA+(iWon||matchScores[0]===Math.max(...matchScores)?"icon-trophy.png":"icon-balloons.png");
   save();checkAchv();hud();show("endOv");
@@ -817,7 +820,7 @@ $("novaBtn").onclick=()=>{
 document.querySelectorAll(".color-pick").forEach(b=>b.onclick=()=>{
  const c=b.dataset.color;show(null);
  if(pendingWild){const card=pendingWild;pendingWild=null;doPlay(0,card.id,c);}});
-$("nextBtn").onclick=()=>{show(null);startRound();};
+$("nextBtn").onclick=()=>{show(null);if($("nextBtn").dataset.nextTable)startMatch("tournament",Math.min(11,tableIdx+1));else startRound();};
 $("rematchBtn").onclick=()=>{show(null);startMatch(mode,tableIdx);};
 $("endMenuBtn").onclick=openMenu;
 $("claimBtn").onclick=()=>{
