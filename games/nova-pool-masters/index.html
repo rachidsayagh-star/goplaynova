@@ -937,7 +937,7 @@ window.addEventListener("pointermove", function (e) {
   if (aimAnchor.moved < 8) return; /* dead-zone: no jump on first touch */
   var rect = $("tableWrap").getBoundingClientRect();
   var perp = dx * -Math.sin(angle) + dy * Math.cos(angle);
-  angle -= perp / Math.max(140, rect.width * 0.5); /* cue follows finger: drag right = cue right (owner 2026-12-13) */
+  angle += perp / Math.max(140, rect.width * 0.5); /* cue follows finger: drag right = aim right (owner 2026-12-13, sign verified by drag test) */
   drawGuide();
 });
 window.addEventListener("pointerup", function () { aiming = false; aimAnchor = null; });
