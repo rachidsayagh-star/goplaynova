@@ -2305,6 +2305,26 @@
      "Chuva Diária"
     ]
    }
+  },
+  "bird-sort-branch-harmony": {
+   "desc": {
+    "es": "Haz saltar pájaros de colores entre ramas y reúne cada especie en su rama: 180 niveles, 6 bosques, diario y zen.",
+    "pt": "Faça pássaros coloridos saltarem entre ramos e reúna cada espécie no seu ramo: 180 níveis, 6 florestas, diário e zen."
+   },
+   "tags": {
+    "es": [
+     "Clasificar Pájaros",
+     "Puzzle de Ramas",
+     "180 Niveles",
+     "Rama del Día"
+    ],
+    "pt": [
+     "Classificar Pássaros",
+     "Puzzle de Ramos",
+     "180 Níveis",
+     "Ramo do Dia"
+    ]
+   }
   }
  },
  "lang_names": {
