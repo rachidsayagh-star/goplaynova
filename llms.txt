@@ -1,57 +1,64 @@
 # GoPlayNova
 
-> GoPlayNova (https://goplaynova.com/) is a free online games portal with 109 games. All games play instantly in the browser on phone, tablet and desktop — no downloads, no sign-up, no login. The site is published in five languages: English (default), Arabic, French, Spanish and Portuguese.
+> GoPlayNova is a free online games portal with 109 games. All games play instantly in the browser on phone, tablet and desktop — no downloads, no sign-up, no login. The site is published in five languages: English (default), Arabic, French, Spanish and Portuguese.
 
 ## Languages
 
-- English: https://goplaynova.com/
-- Arabic (العربية): https://goplaynova.com/ar/
-- French (Français): https://goplaynova.com/fr/
-- Spanish (Español): https://goplaynova.com/es/
-- Portuguese (Português): https://goplaynova.com/pt/
+- [English](https://goplaynova.com/)
+- [Arabic (العربية)](https://goplaynova.com/ar/)
+- [French (Français)](https://goplaynova.com/fr/)
+- [Spanish (Español)](https://goplaynova.com/es/)
+- [Portuguese (Português)](https://goplaynova.com/pt/)
+
+## Games
+
+- [All games](https://goplaynova.com/all-games/)
+- [New games](https://goplaynova.com/#new-games)
+- [Most played games](https://goplaynova.com/#most-played)
 
 ## Game categories
 
-- Puzzle: https://goplaynova.com/categories/puzzle/
-- Arcade: https://goplaynova.com/categories/arcade/
-- Match-3: https://goplaynova.com/categories/match-3/
-- Mahjong: https://goplaynova.com/categories/mahjong/
-- Cards: https://goplaynova.com/categories/cards/
-- Racing: https://goplaynova.com/categories/racing/
-- Girls: https://goplaynova.com/categories/girls/
-- Sports: https://goplaynova.com/categories/sports/
-- Strategy: https://goplaynova.com/categories/strategy/
-- Hidden Objects: https://goplaynova.com/categories/hidden-object/
-- Word: https://goplaynova.com/categories/word/
+- [Puzzle games](https://goplaynova.com/categories/puzzle/)
+- [Arcade games](https://goplaynova.com/categories/arcade/)
+- [Match-3 games](https://goplaynova.com/categories/match-3/)
+- [Mahjong games](https://goplaynova.com/categories/mahjong/)
+- [Card games](https://goplaynova.com/categories/cards/)
+- [Racing games](https://goplaynova.com/categories/racing/)
+- [Games for girls](https://goplaynova.com/categories/girls/)
+- [Sports games](https://goplaynova.com/categories/sports/)
+- [Strategy games](https://goplaynova.com/categories/strategy/)
+- [Hidden object games](https://goplaynova.com/categories/hidden-object/)
+- [Word games](https://goplaynova.com/categories/word/)
 
 ## Popular games
 
-- Mahjong Rings: Lantern Orbit (mahjong ring puzzle, 180 levels): https://goplaynova.com/games/mahjong-rings-lantern-orbit/
-
-- Mancala Royal: Seed Stones (mancala vs AI, 180 levels): https://goplaynova.com/games/mancala-royal-seed-stones/
-
-- Aqua Sort: Rainbow Bottles (water sort, 180 levels): https://goplaynova.com/games/aqua-sort-rainbow-bottles/
-
-- Jewel Quest (match-3, 100 levels): https://goplaynova.com/games/jewel-quest/
-- Bubble Pop Kingdom (bubble shooter): https://goplaynova.com/games/bubble-pop-kingdom/
-- Mahjong Garden: https://goplaynova.com/games/mahjong-garden/
-- Solitaire Royal (Klondike solitaire): https://goplaynova.com/games/solitaire-royal/
-- Subway Sprint (endless runner): https://goplaynova.com/games/subway-sprint/
-- Snake Arena: https://goplaynova.com/games/snake-arena/
-- Block Nova (block puzzle): https://goplaynova.com/games/block-nova/
-- Fruit Merge: https://goplaynova.com/games/fruit-merge/
-- Tower Defense Kingdom: https://goplaynova.com/games/tower-defense-kingdom/
-- Escape Room Mysteries: https://goplaynova.com/games/escape-room-mysteries/
+- [Mahjong Rings: Lantern Orbit](https://goplaynova.com/games/mahjong-rings-lantern-orbit/): mahjong ring puzzle, 180 levels
+- [Mancala Royal: Seed Stones](https://goplaynova.com/games/mancala-royal-seed-stones/): mancala vs AI, 180 levels
+- [Aqua Sort: Rainbow Bottles](https://goplaynova.com/games/aqua-sort-rainbow-bottles/): water sort, 180 levels
+- [Jewel Quest](https://goplaynova.com/games/jewel-quest/): match-3, 100 levels
+- [Bubble Pop Kingdom](https://goplaynova.com/games/bubble-pop-kingdom/): bubble shooter
+- [Mahjong Garden](https://goplaynova.com/games/mahjong-garden/)
+- [Solitaire Royal](https://goplaynova.com/games/solitaire-royal/): Klondike solitaire
+- [Subway Sprint](https://goplaynova.com/games/subway-sprint/): endless runner
+- [Snake Arena](https://goplaynova.com/games/snake-arena/)
+- [Block Nova](https://goplaynova.com/games/block-nova/): block puzzle
+- [Fruit Merge](https://goplaynova.com/games/fruit-merge/)
+- [Tower Defense Kingdom](https://goplaynova.com/games/tower-defense-kingdom/)
+- [Escape Room Mysteries](https://goplaynova.com/games/escape-room-mysteries/)
 
 ## Articles
 
 Gaming news, trends and guides, published daily in five languages:
-https://goplaynova.com/articles/
+
+- [Articles](https://goplaynova.com/articles/)
+- [Best free online games](https://goplaynova.com/articles/best-free-online-games-2026/)
+- [Cozy sorting games trend](https://goplaynova.com/articles/cozy-sorting-games-trend-2026/)
 
 ## About
 
-- About: https://goplaynova.com/about.html
-- Contact: https://goplaynova.com/contact.html
-- Privacy Policy: https://goplaynova.com/privacy.html
-- Terms: https://goplaynova.com/terms.html
-- Sitemap: https://goplaynova.com/sitemap.xml
+- [About](https://goplaynova.com/about.html)
+- [Contact](https://goplaynova.com/contact.html)
+- [Privacy Policy](https://goplaynova.com/privacy.html)
+- [Terms](https://goplaynova.com/terms.html)
+- [Cookie Policy](https://goplaynova.com/cookies.html)
+- [Sitemap](https://goplaynova.com/sitemap.xml)

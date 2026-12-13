@@ -24,10 +24,27 @@ BASE = "https://goplaynova.com"
 MEDIA_BASE = "https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev"
 # Google Analytics 4 (owner connected 2026-12-11); async, non-blocking.
 GA_ID = "G-JJ5V0YMNY5"
-GA_SNIPPET = ('<script async src="https://www.googletagmanager.com/gtag/js?id=%s"></script>\n'
-              "<script>window.dataLayer=window.dataLayer||[];"
+# PageSpeed (owner 2026-12-13, >=99): gtag.js is ~182KB and was ~600ms of
+# mobile TBT. Queue config immediately (pageview preserved) but load the
+# library only after window load + idle, or on first interaction.
+GA_SNIPPET = ('<script>window.dataLayer=window.dataLayer||[];'
               "function gtag(){dataLayer.push(arguments);}"
-              "gtag('js',new Date());gtag('config','%s');</script>\n" % (GA_ID, GA_ID))
+              "gtag('js',new Date());gtag('config','%s');"
+              "(function(){var done=false;function load(){if(done)return;done=true;"
+              "var s=document.createElement('script');s.async=true;"
+              "s.src='https://www.googletagmanager.com/gtag/js?id=%s';"
+              "document.head.appendChild(s);}"
+              "function arm(){if('requestIdleCallback' in window)"
+              "requestIdleCallback(load,{timeout:3000});else setTimeout(load,1500);}"
+              "if(document.readyState==='complete')arm();"
+              "else window.addEventListener('load',arm);"
+              "['pointerdown','keydown','touchstart'].forEach(function(e){"
+              "window.addEventListener(e,load,{once:true,passive:true});});})();"
+              "</script>\n" % (GA_ID, GA_ID))
+# Preconnect to the media origin (LCP hero + every card thumb) and dns-prefetch
+# GA; inserted in generated heads and by ensure_ga on patched game pages.
+RESOURCE_HINTS = ('<link rel="preconnect" href="' + MEDIA_BASE + '" crossorigin>\n'
+                  '<link rel="dns-prefetch" href="https://www.googletagmanager.com">\n')
 
 # Shared-asset cache-busting (owner phone check 2026-12-13: hearts/counters
 # invisible because pages pointed at old ?v= while portal.js/style.css had
@@ -43,10 +60,17 @@ JS_Q = _asset_q("assets/js/portal.js")
 SITE_Q = _asset_q("assets/js/site.js")
 
 def ensure_ga(s):
-    """Insert the GA4 snippet once, just before </head>."""
-    if GA_ID in s or "</head>" not in s:
+    """Insert/upgrade the deferred GA4 snippet + resource hints once."""
+    if "</head>" not in s:
         return s
-    return s.replace("</head>", GA_SNIPPET + "</head>", 1)
+    s = re.sub(r'<script async src="https://www\.googletagmanager\.com/gtag/js\?id='
+               + GA_ID + r'"></script>\s*<script>window\.dataLayer.*?gtag\(\'config\',\''
+               + GA_ID + r"\'\);</script>\n?", GA_SNIPPET, s, count=1, flags=re.S)
+    if GA_ID not in s:
+        s = s.replace("</head>", GA_SNIPPET + "</head>", 1)
+    if 'rel="preconnect" href="' + MEDIA_BASE not in s:
+        s = s.replace("</head>", RESOURCE_HINTS + "</head>", 1)
+    return s
 
 # Long-press guard (Rachid, 2026-12-13): holding buttons/HUD/board must never
 # open the Android copy/selection callout. Inlined into every game page head
@@ -834,6 +858,15 @@ def thumb_url(slug, from_dir):
         return rel(from_dir, thumb(slug))
     return MEDIA_BASE + "/" + thumb(slug)
 
+def thumb_variant_url(slug, from_dir, variant):
+    """480w card / 960w hero WebP variants on R2 (PageSpeed 2026-12-13:
+    originals are 1280w ~123KB median shown at ~180px; card median 33.6KB).
+    Variants sit beside the original as thumbnail-card/-hero.webp."""
+    path = thumb(slug)
+    vpath = re.sub(r"thumbnail(?:-v\d+)?\.webp$",
+                   "thumbnail-%s.webp" % variant, path)
+    return MEDIA_BASE + "/" + vpath
+
 def stars_html(n):
     if not n: return ""
     return '<span class="stars" aria-hidden="true">' + "★" * n + "☆" * (5 - n) + "</span>"
@@ -845,14 +878,18 @@ def card(g, lang, from_dir, lazy=True):
     ribbon = ('<span class="ribbon">%s</span>' % esc(UI[lang]["new_ribbon"])) if is_new else ""
     return (
         '<article class="card" data-tags="%s" data-game="%s">'
-        '<a class="thumb" href="%s"><img src="%s" alt="%s" width="1280" height="720"%s>%s</a>'
+        '<a class="thumb" href="%s"><img src="%s" srcset="%s 480w, %s 1280w" '
+        'sizes="(max-width:640px) 45vw, 220px" alt="%s" width="480" height="270" '
+        'decoding="async"%s>%s</a>'
         '<div class="card-body"><h3><a href="%s">%s</a></h3>%s<p>%s</p>'
         '<span class="card-meta"><span class="cat-tag">%s</span>'
         '<span class="plays" data-plays="game-%s" hidden>'
         '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z" fill="currentColor"/></svg>'
         '<b class="plays-n"></b><span>%s</span></span></span></div></article>'
-    ) % (esc(" ".join(tags[lang]).lower()), slug, href, img,
-         esc("%s — %s" % (title, desc[lang])), ' loading="lazy"' if lazy else "",
+    ) % (esc(" ".join(tags[lang]).lower()), slug, href,
+         thumb_variant_url(slug, from_dir, "card"),
+         thumb_variant_url(slug, from_dir, "card"), img,
+         esc("%s — %s" % (title, desc[lang])), ' loading="lazy" fetchpriority="low"' if lazy else "",
          ribbon, href, esc(title), stars_html(stars), esc(desc[lang]),
          esc(CATS[cats[0]][2][lang]), slug, esc(UI[lang]["plays"]))
 
@@ -888,6 +925,10 @@ def article_hero(art):
 
 def article_inline(art):
     return MEDIA_BASE + "/assets/images/articles/" + art["inline"]
+
+def article_variant(url, variant):
+    """480w card / 960w hero article variants on R2 (PageSpeed 2026-12-13)."""
+    return re.sub(r"\.webp$", "-%s.webp" % variant, url)
 
 def validate_article_images(art):
     """Owner rule 2026-12-11: every NEW article has exactly two images —
@@ -926,12 +967,16 @@ def article_card(art, lang, from_dir):
     href = rel(from_dir, article_dir(lang, art["slug"]))
     return (
         '<article class="art-card">'
-        '<a class="art-thumb" href="%s"><img src="%s" alt="%s" width="1280" height="720" loading="lazy"></a>'
+        '<a class="art-thumb" href="%s"><img src="%s" srcset="%s 960w, %s 1280w" '
+        'sizes="(max-width:640px) 92vw, 560px" alt="%s" width="960" height="540" '
+        'loading="lazy" decoding="async" fetchpriority="low"></a>'
         '<div class="art-body"><time datetime="%s">%s</time>'
         '<h3><a href="%s">%s</a></h3><p>%s</p>'
         '<div class="art-meta">%s<a class="art-read" href="%s">%s</a></div>'
         '</div></article>'
-    ) % (href, article_hero(art), esc(t["title"]), art["date"], art["date"],
+    ) % (href, article_variant(article_hero(art), "hero"),
+         article_variant(article_hero(art), "hero"), article_hero(art),
+         esc(t["title"]), art["date"], art["date"],
          href, esc(t["title"]), esc(t["excerpt"]),
          views_html(art["slug"], lang), href, esc(UI[lang]["read_article"]))
 
@@ -954,7 +999,7 @@ def search_index(lang, from_dir):
         entries.append({
             "t": title,
             "h": rel(from_dir, game_dir(lang, slug)),
-            "i": thumb_url(slug, from_dir),
+            "i": thumb_variant_url(slug, from_dir, "card"),
             "k": (title + " " + " ".join(CATS[c][2][lang] for c in cats) + " " +
                   " ".join(tags[lang]) + " " + slug.replace("-", " ")).lower(),
             "c": CATS[cats[0]][2][lang],
@@ -1011,11 +1056,11 @@ def chrome(lang, from_dir, equiv):
     <a class="drawer-link" href="{home}#most-played">{section_icon('most_played')}<span>{esc(ui['most_played'])}</span></a>
     <a class="drawer-link" href="{rel(from_dir, all_games_dir(lang))}">{section_icon('all_games')}<span>{esc(ui['all_games'])}</span><span class="count">{len(GAMES)}</span></a>
     <a class="drawer-link" href="{rel(from_dir, articles_dir(lang))}">{section_icon('articles')}<span>{esc(ui['articles'])}</span><span class="count">{len(ARTICLES)}</span></a>
-    <div class="drawer-head-row"><span class="orn" aria-hidden="true"></span><h4>{esc(ui['categories'])}</h4><span class="orn" aria-hidden="true"></span></div>
+    <div class="drawer-head-row"><span class="orn" aria-hidden="true"></span><p class="drawer-head-title">{esc(ui['categories'])}</p><span class="orn" aria-hidden="true"></span></div>
     {drawer_cats}
-    <div class="drawer-head-row"><span class="orn" aria-hidden="true"></span><h4>{esc(ui['legal'])}</h4><span class="orn" aria-hidden="true"></span></div>
+    <div class="drawer-head-row"><span class="orn" aria-hidden="true"></span><p class="drawer-head-title">{esc(ui['legal'])}</p><span class="orn" aria-hidden="true"></span></div>
     {legal}
-    <div class="drawer-head-row"><span class="orn" aria-hidden="true"></span><h4>{esc(ui['languages'])}</h4><span class="orn" aria-hidden="true"></span></div>
+    <div class="drawer-head-row"><span class="orn" aria-hidden="true"></span><p class="drawer-head-title">{esc(ui['languages'])}</p><span class="orn" aria-hidden="true"></span></div>
     {langs}
   </nav>
   <div class="play-stats play-stats-drawer" data-play-stats hidden></div>
@@ -1067,10 +1112,10 @@ def footer(lang, from_dir, social=True):
       <div class="footer-brand"><img src="{rel(from_dir, 'assets/images/ui/logo.png')}" alt="GoPlayNova logo" width="34" height="34"><span class="logo">GoPlayNova</span></div>
       <p class="footer-about">{esc(ui['footer_about'])}</p>
     </div>
-    <nav aria-label="{esc(ui['categories'])}"><h4>{esc(ui['categories'])}</h4><ul>
+    <nav aria-label="{esc(ui['categories'])}"><p class="footer-title">{esc(ui['categories'])}</p><ul>
 {cats}</ul></nav>
-    <nav aria-label="{esc(ui['legal'])}"><h4>{esc(ui['legal'])}</h4><ul>{legal}</ul></nav>
-    <nav aria-label="{esc(ui['languages'])}"><h4>{esc(ui['languages'])}</h4><ul>{langs}</ul></nav>
+    <nav aria-label="{esc(ui['legal'])}"><p class="footer-title">{esc(ui['legal'])}</p><ul>{legal}</ul></nav>
+    <nav aria-label="{esc(ui['languages'])}"><p class="footer-title">{esc(ui['languages'])}</p><ul>{langs}</ul></nav>
   </div>
   {social_card(lang) if social else ""}
   <div class="footer-bottom"><span>{esc(ui['rights'])}</span><span>{esc(ui['tagline'])}</span></div>
@@ -1147,7 +1192,7 @@ def build_home(lang):
         sel += more_tile(lang, rel(from_dir, all_games_dir(lang)))
     fg = GAME["subway-sprint"]
     hero = f"""<section class="hero">
-    <img class="hero-art" src="{thumb_url(fg[0], from_dir)}" alt="{esc(fg[1])}" width="1280" height="720" fetchpriority="high">
+    <img class="hero-art" src="{thumb_variant_url(fg[0], from_dir, 'hero')}" srcset="{thumb_variant_url(fg[0], from_dir, 'hero')} 960w, {thumb_url(fg[0], from_dir)} 1280w" sizes="(max-width:640px) 100vw, 1180px" alt="{esc(fg[1])}" width="960" height="540" fetchpriority="high">
     <div class="hero-shade" aria-hidden="true"></div>
     <div class="hero-body">
       <span class="hero-kicker">★ {esc(ui['featured'])}</span>
@@ -1161,7 +1206,7 @@ def build_home(lang):
         games = cat_games(c)
         if not games:
             continue
-        collage = "".join('<img src="%s" alt="" loading="lazy">' % thumb_url(g[0], from_dir)
+        collage = "".join('<img src="%s" alt="" width="480" height="270" loading="lazy" decoding="async" fetchpriority="low">' % thumb_variant_url(g[0], from_dir, "card")
                           for g in games[:4])
         row = "".join(card(g, lang, from_dir) for g in games[:ROW_CAP])
         plus = more_tile(lang, rel(from_dir, cat_dir(lang, c)))
@@ -1270,14 +1315,14 @@ def build_category(lang, cat):
 <meta name="twitter:image" content="{og_img}">
 {favicon_links(from_dir)}
 <script>(function(){{try{{if(localStorage.getItem('gpn-theme')==='light')document.documentElement.setAttribute('data-theme','light');}}catch(e){{}}}})();</script>
-<link rel="stylesheet" href="{rel(from_dir, 'assets/css/style.css')}{CSS_Q}">
+{RESOURCE_HINTS}<link rel="stylesheet" href="{rel(from_dir, 'assets/css/style.css')}{CSS_Q}">
 <script type="application/ld+json">{ld}</script>
 <link rel="manifest" href="{rel(from_dir, 'manifest.json')}">
 <meta name="theme-color" content="#0b1026">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
 {GA_SNIPPET}</head>"""
-    collage = "".join('<img src="%s" alt="" loading="lazy">' % thumb_url(g[0], from_dir)
+    collage = "".join('<img src="%s" alt="" width="480" height="270" loading="lazy" decoding="async" fetchpriority="low">' % thumb_variant_url(g[0], from_dir, "card")
                       for g in games[:4])
     tags = []
     for g in games:
@@ -1440,7 +1485,7 @@ def article_head(lang, from_dir, equiv, title, desc, og_img, ld, og_type="websit
 <meta name="twitter:image" content="{og_img}">
 {favicon_links(from_dir)}
 <script>(function(){{try{{if(localStorage.getItem('gpn-theme')==='light')document.documentElement.setAttribute('data-theme','light');}}catch(e){{}}}})();</script>
-<link rel="stylesheet" href="{rel(from_dir, 'assets/css/style.css')}{CSS_Q}">
+{RESOURCE_HINTS}<link rel="stylesheet" href="{rel(from_dir, 'assets/css/style.css')}{CSS_Q}">
 <script type="application/ld+json">{ld}</script>
 <link rel="manifest" href="{rel(from_dir, 'manifest.json')}">
 <meta name="theme-color" content="#0b1026">
@@ -1541,10 +1586,13 @@ def render_article_body(art, lang, from_dir):
             h2_seen += 1
             if h2_seen == 2 and art.get("inline"):
                 out.append(
-                    '<figure class="art-inline"><img src="%s" alt="%s" '
-                    'width="1280" height="720" loading="lazy" decoding="async">'
+                    '<figure class="art-inline"><img src="%s" srcset="%s 960w, %s 1280w" '
+                    'sizes="(max-width:640px) 92vw, 860px" alt="%s" '
+                    'width="960" height="540" loading="lazy" decoding="async" fetchpriority="low">'
                     "</figure>"
-                    % (article_inline(art), esc(art["inline_alt"][lang])))
+                    % (article_variant(article_inline(art), "hero"),
+                       article_variant(article_inline(art), "hero"),
+                       article_inline(art), esc(art["inline_alt"][lang])))
     return "\n".join(out)
 
 
@@ -1582,7 +1630,7 @@ def build_article(lang, art):
 {chrome(lang, from_dir, equiv)}
 <main class="wrap">
   <article class="art-page">
-    <img class="art-hero" src="{article_hero(art)}" alt="{esc(t['title'])}" width="1280" height="720" fetchpriority="high">
+    <img class="art-hero" src="{article_variant(article_hero(art), 'hero')}" srcset="{article_variant(article_hero(art), 'hero')} 960w, {article_hero(art)} 1280w" sizes="(max-width:640px) 92vw, 860px" alt="{esc(t['title'])}" width="960" height="540" fetchpriority="high">
     <div class="art-page-head">
       <h1>{esc(t['title'])}</h1>
       <div class="art-meta"><span>{esc(ui['published'])} <time datetime="{art['date']}">{art['date']}</time></span>{views_html(art['slug'], lang)}</div>
@@ -1644,6 +1692,47 @@ def build_sitemap():
     return sum(len(e) for e, _ in groups)
 
 
+def build_llms():
+    """llms.txt (PageSpeed agentic-browsing audit 2026-12-13): Markdown with
+    an H1 and real [text](url) links — bare URLs counted as no links.
+    Generated from portal data so the game total never goes stale."""
+    out = ["# GoPlayNova", "",
+           "> GoPlayNova is a free online games portal with %d games. All games "
+           "play instantly in the browser on phone, tablet and desktop — no "
+           "downloads, no sign-up, no login. The site is published in five "
+           "languages: English (default), Arabic, French, Spanish and "
+           "Portuguese." % len(GAMES), "",
+           "## Languages", "",
+           "- [English](%s/)" % BASE,
+           "- [Arabic (العربية)](%s/ar/)" % BASE,
+           "- [French (Français)](%s/fr/)" % BASE,
+           "- [Spanish (Español)](%s/es/)" % BASE,
+           "- [Portuguese (Português)](%s/pt/)" % BASE, "",
+           "## Games", "",
+           "- [All games](%s/all-games/)" % BASE,
+           "- [New games](%s/#new-games)" % BASE,
+           "- [Most played games](%s/#most-played)" % BASE, "",
+           "## Game categories", ""]
+    for c in CAT_ORDER:
+        out.append("- [%s games](%s/categories/%s/)" % (CATS[c][2]["en"], BASE, c))
+    out += ["", "## Popular games", ""]
+    for g in GAMES[:13]:
+        out.append("- [%s](%s/games/%s/)" % (g[1], BASE, g[0]))
+    out += ["", "## Articles", "",
+            "Gaming news, trends and guides, published daily in five languages:",
+            "", "- [Articles](%s/articles/)" % BASE]
+    for a in ARTICLES[:5]:
+        out.append("- [%s](%s/articles/%s/)" % (a["i18n"]["en"]["title"], BASE, a["slug"]))
+    out += ["", "## About", "",
+            "- [About](%s/about.html)" % BASE,
+            "- [Contact](%s/contact.html)" % BASE,
+            "- [Privacy Policy](%s/privacy.html)" % BASE,
+            "- [Terms](%s/terms.html)" % BASE,
+            "- [Cookie Policy](%s/cookies.html)" % BASE,
+            "- [Sitemap](%s/sitemap.xml)" % BASE, ""]
+    write("llms.txt", "\n".join(out))
+
+
 # --- counts single source of truth (owner 2026-12-13) -----------------------
 # EVERY total/category count on every page derives from GAMES below:
 # drawer, hero/discover buttons, All Games section+page, category chips and
@@ -1677,6 +1766,7 @@ def main():
         for g in GAMES:
             patch_game_page(lang, g[0])
     n = build_sitemap()
+    build_llms()
     print("portal built: 5 homes, %d category pages, %d legal, %d game pages, sitemap %d urls"
           % (len(CAT_ORDER) * 5, len(LEGAL_PAGES) * 5, len(GAMES) * 5, n))
     # Root-cause guard (2026-12-13, 373 stale-count violations at 109 games

@@ -146,7 +146,7 @@
     results.innerHTML = hits.map(function (g, i) {
       var gm2 = g.h.match(/games\/([a-z0-9-]+)\//);
       return '<a class="search-hit' + (i === activeIdx ? " active" : "") + '" role="option" href="' +
-        g.h + '"><img src="' + g.i + '" alt=""><b>' + g.t + "</b><span>" + g.c + "</span>" +
+        g.h + '"><img src="' + g.i + '" alt="" width="96" height="54" loading="lazy" decoding="async"><b>' + g.t + "</b><span>" + g.c + "</span>" +
         (gm2 ? playsSpan(gm2[1]) : "") + "</a>";
     }).join("");
     if (hits.length && typeof fillPlays === "function") fillPlays(results);
@@ -520,7 +520,7 @@
     art.setAttribute("data-game", slug);
     art.innerHTML =
       '<a class="thumb" href="' + entry.h + '"><img src="' + entry.i +
-      '" alt="" width="1280" height="720" loading="lazy">' +
+      '" alt="" width="480" height="270" loading="lazy" decoding="async">' +
       (entry.n ? '<span class="ribbon">' + PL.ribbon + "</span>" : "") +
       '</a><div class="card-body"><h3><a href="' + entry.h + '">' +
       entry.t + "</a></h3>" +
