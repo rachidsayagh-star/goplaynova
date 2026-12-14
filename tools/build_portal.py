@@ -1114,7 +1114,8 @@ def icon(slug, color):
 SECTION_ICONS = {"new_games": ("icon-new-games", "#ffd94d"),
                  "most_played": ("icon-most-played", "#fb7185"),
                  "all_games": ("icon-all-games", "#22d3ee"),
-                 "articles": ("icon-articles", "#a78bfa")}
+                 "articles": ("icon-articles", "#a78bfa"),
+                 "apps_store": ("icon-apps-store", "#22c55e")}
 def section_icon(key):
     f, color = SECTION_ICONS[key]
     return ('<span class="cat-ico" style="--ico:%s"><img src="%s/assets/images/ui/%s-112.webp" '
@@ -1125,6 +1126,26 @@ def section_icon_img(key, cls="sec-ico"):
     return ('<img class="%s" src="%s/assets/images/ui/%s-112.webp" '
             'srcset="%s/assets/images/ui/%s-112.webp 112w, %s/assets/images/ui/%s-160.webp 160w" '
             'sizes="56px" alt="" width="96" height="96" loading="lazy" decoding="async" fetchpriority="low">') % (cls, MEDIA_BASE, f, MEDIA_BASE, f, MEDIA_BASE, f)
+
+APPS_STORE_URL = "https://apps.goplaynova.com"
+APPS_PROMO = {
+ "en": dict(title="Free Open-Source Apps & Games Store", desc="Discover free and open-source apps and games, plus famous apps through their official links — no APK files, just safe official sources.", btn="Visit the store", drawer="Apps Store", alt="Smartphone surrounded by colorful app tiles, a game controller and an open padlock"),
+ "ar": dict(title="متجر التطبيقات والألعاب المجانية مفتوحة المصدر", desc="اكتشف تطبيقات وألعابًا مجانية ومفتوحة المصدر، إضافة إلى تطبيقات مشهورة عبر روابطها الرسمية — دون ملفات APK، ومن مصادر رسمية آمنة فقط.", btn="زيارة المتجر", drawer="متجر التطبيقات", alt="هاتف ذكي تحيط به أيقونات تطبيقات ملونة ويد تحكم وقفل مفتوح"),
+ "fr": dict(title="Boutique d'applications et de jeux gratuits open source", desc="Découvrez des applications et des jeux gratuits et open source, ainsi que des applications célèbres via leurs liens officiels — sans fichiers APK, uniquement des sources officielles sûres.", btn="Visiter la boutique", drawer="Boutique d'apps", alt="Smartphone entouré de tuiles colorées, une manette de jeu et un cadenas ouvert"),
+ "es": dict(title="Tienda de aplicaciones y juegos gratuitos de código abierto", desc="Descubre aplicaciones y juegos gratuitos y de código abierto, además de aplicaciones famosas mediante sus enlaces oficiales: sin archivos APK, solo fuentes oficiales seguras.", btn="Visitar la tienda", drawer="Tienda de apps", alt="Teléfono rodeado de iconos coloridos, un mando de juego y un candado abierto"),
+ "pt": dict(title="Loja de aplicativos e jogos grátis de código aberto", desc="Descubra aplicativos e jogos grátis e de código aberto, além de aplicativos famosos pelos seus links oficiais — sem arquivos APK, apenas fontes oficiais seguras.", btn="Visitar a loja", drawer="Loja de apps", alt="Celular cercado por ícones coloridos, um controle de jogo e um cadeado aberto"),
+}
+def apps_promo_card(lang):
+    t = APPS_PROMO[lang]
+    return ('<section class="apps-promo" data-section="apps-store">'
+      '<a class="apps-promo-art" href="%s" aria-label="%s">'
+      '<img src="%s/assets/images/ui/apps-store-promo-768.webp" '
+      'srcset="%s/assets/images/ui/apps-store-promo-480.webp 480w, %s/assets/images/ui/apps-store-promo-768.webp 768w, %s/assets/images/ui/apps-store-promo-1100.webp 1100w" '
+      'sizes="(max-width:640px) calc(100vw - 32px), 460px" alt="%s" width="1100" height="619" loading="lazy" decoding="async" fetchpriority="low"></a>'
+      '<div class="apps-promo-body"><h2>%s</h2><p>%s</p>'
+      '<a class="apps-promo-btn" href="%s">%s</a></div></section>'
+      % (APPS_STORE_URL, esc(t["btn"]), MEDIA_BASE, MEDIA_BASE, MEDIA_BASE, MEDIA_BASE,
+         esc(t["alt"]), esc(t["title"]), esc(t["desc"]), APPS_STORE_URL, esc(t["btn"])))
 
 def articles_dir(lang):
     return home_dir(lang) + "articles/"
@@ -1289,6 +1310,7 @@ def chrome(lang, from_dir, equiv):
     <a class="drawer-link" href="{home}#most-played">{section_icon('most_played')}<span>{esc(ui['most_played'])}</span></a>
     <a class="drawer-link" href="{rel(from_dir, all_games_dir(lang))}">{section_icon('all_games')}<span>{esc(ui['all_games'])}</span><span class="count">{len(GAMES)}</span></a>
     <a class="drawer-link" href="{rel(from_dir, articles_dir(lang))}">{section_icon('articles')}<span>{esc(ui['articles'])}</span><span class="count">{len(ARTICLES)}</span></a>
+    <a class="drawer-link" href="{APPS_STORE_URL}">{section_icon('apps_store')}<span>{esc(APPS_PROMO[lang]['drawer'])}</span></a>
     <div class="drawer-head-row"><span class="orn" aria-hidden="true"></span><p class="drawer-head-title">{esc(ui['categories'])}</p><span class="orn" aria-hidden="true"></span></div>
     {drawer_cats}
     <div class="drawer-head-row"><span class="orn" aria-hidden="true"></span><p class="drawer-head-title">{esc(ui['legal'])}</p><span class="orn" aria-hidden="true"></span></div>
@@ -1351,7 +1373,7 @@ def footer(lang, from_dir, social=True):
     <nav aria-label="{esc(ui['languages'])}"><p class="footer-title">{esc(ui['languages'])}</p><ul>{langs}</ul></nav>
   </div>
   {social_card(lang) if social else ""}
-  <div class="footer-bottom"><span>{esc(ui['rights'])}</span><span>{esc(ui['tagline'])}</span></div>
+  <div class="footer-bottom"><span>{esc(ui['rights'])}</span><span>{esc(ui['tagline'])}</span><a class="apps-foot-link" href="{APPS_STORE_URL}">{esc(APPS_PROMO[lang]['drawer'])}</a></div>
 </footer>"""
 
 def scripts(from_dir):
@@ -1540,6 +1562,7 @@ def build_home(lang):
 <main class="wrap">
   {hero}
   <div class="all-games-cta"><a class="all-games-btn" href="{rel(from_dir, all_games_dir(lang))}">{section_icon_img('all_games', 'all-games-ico')}<span>{esc(ui['all_games'])}</span><span class="all-games-count">{len(GAMES)}</span></a></div>
+  {apps_promo_card(lang)}
   <section class="section selection" data-section="selection">
     {section_head(ui['selection'], '<span class="free-badge">' + esc(ui['free_badge']) + '</span>')}
     {scroll_row(sel, lang)}

@@ -31,6 +31,7 @@ ALLOW_CLASSES = {
  "hero-carousel","hero-track","hero-slide","hero-dots","hero-dot","hero-arrow",
  "hero-prev","hero-next","is-active",
  "hero-play","all-games-cta","all-games-btn","all-games-ico","all-games-count",
+ "apps-promo","apps-promo-art","apps-promo-body","apps-promo-btn","apps-foot-link",
  # first sections / cards
  "section","section-head","title-row","orn","free-badge","sec-ico",
  "row-wrap","row-scroll","row-track","row-arrow","card","thumb","ribbon",
