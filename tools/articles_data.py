@@ -15,7 +15,866 @@
 # Body blocks: ("h2", text) / ("p", text). Inline internal links:
 #   {game:<slug>|<label>}  {cat:<slug>|<label>}  {articles|<label>}
 # Arabic copy is Fusha (owner order). No invented statistics or fake news.
-ARTICLES = [
+ARTICLES = [{'date': '2026-12-14',
+ 'hero': 'pmgc-2026-friends-mobile-gaming-phones.webp',
+ 'hero_kind': 'real',
+ 'i18n': {'ar': {'body': [('p',
+                           'اختُتمت بطولة العالم في ببجي موبايل 2026، المعروفة اختصارا باسم PMGC '
+                           '2026، يوم الأحد 13 ديسمبر في إسطنبول، واسم البطل مألوف لدى الجماهير. '
+                           'فقد تُوّج فريق Dplus KIA الكوري الجنوبي بطلا للعالم من جديد، بعد عامين '
+                           'من لقبه الأول في 2024، وحقق ذلك بأسلوب حاسم: 172 نقطة وأربعة انتصارات '
+                           '«تشيكن دينر» في مباريات النهائيات الكبرى التسع عشرة. وبالنسبة إلى كل '
+                           'من يتابع الرياضات الإلكترونية على الهاتف والألعاب الرائجة والألعاب '
+                           'المجانية على الإنترنت، كان هذا أكبر عطلة نهاية أسبوع في العام، ونتيجته '
+                           'تعيد رسم قصة موسم 2026.'),
+                          ('p',
+                           'بطولة PMGC هي الحدث الختامي لموسم ببجي موبايل التنافسي، وينظمها كل من '
+                           'Level Infinite وKrafton، وكانت نسخة 2026 هي السابعة في تاريخ البطولة. '
+                           'أقيمت من 26 نوفمبر إلى 13 ديسمبر، وجمعت 39 فريقا من جميع المناطق '
+                           'الكبرى في تركيا، وبلغ مجموع جوائزها 3,000,000 دولار. وحصل Dplus KIA '
+                           'على 545,000 دولار، منها 45,000 دولار من مرحلة المجموعات، بينما نال '
+                           'فريق Gaming Stars Esports التركي، صاحب الأرض والجمهور، مبلغ 303,000 '
+                           'دولار في المركز الثاني، وحصل حامل اللقب Alpha7 Esports البرازيلي على '
+                           '196,000 دولار في المركز الثالث.'),
+                          ('h2', 'كيف حُسمت النهائيات الكبرى: 172 نقطة وأربعة انتصارات'),
+                          ('p',
+                           'وصل ستة عشر فريقا إلى النهائيات الكبرى التي أقيمت من 11 إلى 13 ديسمبر '
+                           'في قاعة Turkcell Basketbol Gelişim Merkezi في إسطنبول: خمسة عشر فريقا '
+                           'تأهل من مرحلة الدوري، إضافة إلى ULF Esports الذي دُعي بصفته ممثل البلد '
+                           'المضيف تركيا. وبدأ كل فريق النهائيات من الصفر، فحُسم اللقب بالكامل عبر '
+                           'تلك المباريات التسع عشرة. وجمع Dplus KIA بين العنصرين اللذين يصنعان '
+                           'أبطال الباتل رويال: ثبات المراكز وكثرة الإقصاءات، وكانت انتصاراته '
+                           'الأربعة هي الأعلى بين فرق النهائي، فبنى تقدما لم يستطع أحد تقليصه في '
+                           'اليوم الأخير.'),
+                          ('p',
+                           'الفارق يروي القصة كاملة. فقد أنهى Gaming Stars Esports المنافسة في '
+                           'المركز الثاني برصيد 152 نقطة وانتصارين، أي بفارق 20 نقطة كاملة عن '
+                           'البطل رغم اللعب أمام جمهوره. وجاء حامل اللقب Alpha7 Esports ثالثا '
+                           'برصيد 144 نقطة وانتصار واحد. وخلفهما حل Nongshim RedForce رابعا برصيد '
+                           '142 نقطة وثلاثة انتصارات، وTeam Flash خامسا بالرصيد نفسه 142 نقطة '
+                           'وانتصارين، وأكمل Nigma Galaxy وAll Gamers و4Thrives Esports المراكز '
+                           'الثمانية الأولى برصيد 131 و127 و122 نقطة. كان نهائيا يمكن فيه لخطأ '
+                           'واحد في التموضع أن يكلف الفريق ثلاثة مراكز، وهذا بالضبط ما يجعل عشاق '
+                           'الألعاب المجانية التنافسية على الإنترنت يحبون هذا النظام.'),
+                          ('h2', 'لقب عالمي ثان ومكانة في تاريخ البطولة'),
+                          ('p',
+                           'الفوز مرة واحدة يصنع الشهرة، أما الفوز مرتين فيصنع السلالة الحاكمة. '
+                           'فانتصار Dplus KIA في إسطنبول يجعله ثاني فريق فقط، بعد Nova Esports، '
+                           'يحقق لقبين في بطولة PMGC العالمية، بعد تتويجه في 2024. وهذا الثبات عبر '
+                           'تشكيلات مختلفة وأساليب لعب متغيرة ومدن مضيفة متنوعة هو أصعب إنجاز في '
+                           'الرياضات الإلكترونية على الهاتف، حيث تغيّر التحديثات اللعبة كل بضعة '
+                           'أشهر وتواصل مناطق جديدة إنتاج منافسين متعطشين. وقد نال قائد الفريق '
+                           'داخل اللعبة FAVIAN جائزة أفضل قائد في النهائيات الكبرى، وهي جائزة تؤكد '
+                           'أن جزءا كبيرا من هذا اللقب حُسم بالقيادة والتموضع لا بمهارة التصويب '
+                           'وحدها.'),
+                          ('p',
+                           'وأظهرت الجوائز الفردية عمق المنافسة أيضا. فقد ذهبت جائزة أفضل لاعب في '
+                           'النهائيات الكبرى إلى يوسف «Yuseph» أوكتان من Gaming Stars Esports، '
+                           'ونال زميله Rolex لقب أفضل مقصٍ، في ثنائية لافتة للوصيف. وحصل LORD من '
+                           'Nigma Galaxy على جائزة العين الصقرية، وكان Kamikaze من S2G Esports سيد '
+                           'القنابل، ونال IQ من 4Thrives Esports لقب المسعف الميداني. وحين يكون '
+                           'أفضل لاعب من الفريق الخاسر في النهائي، تدرك أن البطولة حُسمت بأنظمة '
+                           'الفرق عبر 19 مباراة، لا بأداء نجم واحد.'),
+                          ('h2', 'من 39 فريقا إلى بطل واحد: الطريق عبر إسطنبول'),
+                          ('p',
+                           'أقيمت مرحلة الدوري حضوريا في إسطنبول من 26 نوفمبر إلى 6 ديسمبر على '
+                           'ثلاث مراحل: التحدي الأول، ومرحلة المجموعات، والفرصة الأخيرة، ولهذا '
+                           'جاءت تشكيلة النهائيات الكبرى بهذه القوة. وتأهلت الفرق عبر نقاط PMGC '
+                           'التي جُمعت خلال موسم 2026، بما فيه بطولتا Global Open وكأس العالم في '
+                           'ببجي موبايل، فوصلت كل منطقة بتشكيلات مجربة في المعارك: جنوب شرق آسيا، '
+                           'وجنوب آسيا، والصين، وكوريا واليابان، والأمريكتان، وأوروبا الغربية، '
+                           'وآسيا الوسطى، وأفريقيا، والشرق الأوسط وشمال أفريقيا، ممثلة بأندية مثل '
+                           'Nigma Galaxy وAlUla Club Esports وGeekay Esports وR8 Esports.'),
+                          ('p',
+                           'وكانت بطولة هذا العام أيضا نصف حدث PUBG United 2026، وهو حدث مشترك جمع '
+                           'نهائيات ببجي موبايل الكبرى ونهائيات بطولة العالم في نسخة الحاسوب في '
+                           'القاعة نفسها وفي عطلة نهاية الأسبوع نفسها. ووضع الباتل رويال على '
+                           'الهاتف والحاسوب تحت سقف واحد رسالة واضحة عن اتجاه الألعاب التنافسية: '
+                           'فالهاتف في جيبك يستضيف الآن بطولات عالمية بجوائز من سبعة أرقام ومحللين '
+                           'محترفين وجماهير في القاعات، بينما تواصل ألعاب المتصفح وألعاب أندرويد '
+                           'المجانية ضخ لاعبين جدد في الأنواع نفسها.'),
+                          ('h2',
+                           'ماذا تعني بطولة PMGC 2026 للرياضات الإلكترونية على الهاتف والألعاب '
+                           'المجانية؟'),
+                          ('p',
+                           'تبرز ثلاثة دروس. أولا، أصبحت الرياضات الإلكترونية على الهاتف دائرة '
+                           'عالمية بحق: فالمراكز الثمانية الأولى في إسطنبول جاءت من كوريا وتركيا '
+                           'والبرازيل وفيتنام ومنطقة الشرق الأوسط وشمال أفريقيا والصين وباكستان، '
+                           'ولم تهيمن منطقة واحدة. ثانيا، يواصل الجدول النمو، فقد أُعلن أن نهائيات '
+                           'بطولة العالم 2027 ستقام في مصر في ديسمبر، لتصل أكبر منصة للرياضات '
+                           'الإلكترونية على الهاتف إلى شمال أفريقيا لأول مرة، وتمنح الجماهير '
+                           'الناطقة بالعربية نهائيا في منطقتها تحلم به. ثالثا، لم تكن المسافة بين '
+                           'المشاهدة واللعب أصغر مما هي اليوم: فغرائز الباتل رويال نفسها، من جمع '
+                           'العتاد بسرعة إلى التحرك المبكر واحتلال الزوايا، يمكن التدرب عليها في '
+                           'دقائق في ألعاب مجانية على الإنترنت بلا تنزيل.'),
+                          ('p',
+                           'وهنا يأتي دور GoPlayNova. فإذا جعلتك النهائيات الكبرى ترغب في اختبار '
+                           'غرائز البقاء لديك، فإن {cat:arcade|ألعاب الأركيد} عندنا مصممة لهذا '
+                           'بالضبط: احتل الأرض واقطع الطريق على منافسيك في '
+                           '{game:territory-io-arena|Territory.io Arena}، أو اكبر واحصر خصومك في '
+                           '{game:snake-arena|Snake Arena}، أو اصمد أمام موجات متصاعدة في '
+                           '{game:monster-survivors|Monster Survivors}. تعمل فورا في المتصفح على '
+                           'الهاتف أو الحاسوب، وهي مجانية بالكامل، وكل مباراة تعلمك التموضع '
+                           'والتوقيت نفسيهما اللذين حسما بطولة PMGC 2026، لكن من دون ضغط 3 ملايين '
+                           'دولار.'),
+                          ('h2', 'الجوائز المالية: من ربح ماذا في إسطنبول؟'),
+                          ('p',
+                           'وُزعت جوائز الـ3,000,000 دولار على الفرق التسعة والثلاثين كلها، مكافأة '
+                           'لمرحلة الدوري الطويلة والنهائي معا. فمبلغ Dplus KIA البالغ 545,000 '
+                           'دولار يجمع أرباحه من النهائيات الكبرى ومرحلة المجموعات، وحصل Gaming '
+                           'Stars Esports على 303,000 دولار وAlpha7 Esports على 196,000 دولار. '
+                           'ونال Nongshim RedForce مبلغ 152,500 دولار عن المركز الرابع، وTeam '
+                           'Flash مبلغ 131,000 دولار عن الخامس، وحتى الفرق التي خرجت قبل النهائي '
+                           'عادت بمبالغ من خمسة أرقام. وبالنسبة إلى المنظمات، لا يقل عمق هذا '
+                           'التوزيع أهمية عن الرقم الرئيسي: فهو يبقي التشكيلات عاملة بين المواسم '
+                           'ويمول الأكاديميات التي تنتج نجوم المستقبل.'),
+                          ('p',
+                           'ويجدر تذكر ما لا تشمله هذه الأرقام: الرعايات وعائدات البث والمحتوى '
+                           'داخل اللعبة المرتبط بالبطولة. ويصف المحللون عموما ببجي موبايل بأنها من '
+                           'أعلى عناوين الرياضات الإلكترونية على الهاتف دخلا في العالم، وبطولة '
+                           'عالمية بجوائز 3 ملايين دولار مع نهائي مؤكد في مصر العام المقبل تدل على '
+                           'ناشر يستثمر على المدى الطويل. تابع {articles|قسم المقالات} عندنا مع '
+                           'تشكل موسم 2027، فالطريق إلى مصر يبدأ من بطولة Global Open، وستشعر كل '
+                           'ألعاب أندرويد الرائجة وألعاب المتصفح بآثارها.'),
+                          ('h2', 'أسئلة شائعة عن بطولة PMGC 2026'),
+                          ('h3', 'من فاز ببطولة PMGC 2026؟'),
+                          ('p',
+                           'فاز فريق Dplus KIA الكوري الجنوبي ببطولة العالم في ببجي موبايل 2026 في '
+                           'إسطنبول يوم 13 ديسمبر 2026، برصيد 172 نقطة وأربعة انتصارات «تشيكن '
+                           'دينر» في 19 مباراة بالنهائيات الكبرى، وهو لقبه العالمي الثاني بعد '
+                           '2024.'),
+                          ('h3', 'كم ربح البطل من الجوائز المالية؟'),
+                          ('p',
+                           'ربح Dplus KIA مبلغ 545,000 دولار في المجموع، منها 45,000 دولار من '
+                           'مرحلة المجموعات، من أصل جوائز إجمالية قدرها 3,000,000 دولار تقاسمتها '
+                           '39 فريقا. وحصل الوصيف Gaming Stars Esports على 303,000 دولار وصاحب '
+                           'المركز الثالث Alpha7 Esports على 196,000 دولار.'),
+                          ('h3', 'من كان أفضل لاعب في النهائيات الكبرى؟'),
+                          ('p',
+                           'نال يوسف «Yuseph» أوكتان من Gaming Stars Esports جائزة أفضل لاعب في '
+                           'النهائيات الكبرى، وفاز زميله Rolex بجائزة أفضل مقصٍ، بينما حصل FAVIAN '
+                           'من Dplus KIA على لقب أفضل قائد.'),
+                          ('h3', 'أين ستقام نهائيات بطولة العالم المقبلة في ببجي موبايل؟'),
+                          ('p',
+                           'ستقام نهائيات بطولة العالم 2027 في مصر في ديسمبر 2027. وحتى ذلك الحين، '
+                           'يمكنك صقل غرائز الباتل رويال لديك بألعاب مجانية على الإنترنت في '
+                           'GoPlayNova: بلا تنزيل وبلا حساب، فقط افتح متصفحك والعب.')],
+                 'excerpt': 'فاز فريق Dplus KIA الكوري الجنوبي ببطولة العالم في ببجي موبايل PMGC '
+                            '2026 يوم 13 ديسمبر في إسطنبول، بعدما جمع 172 نقطة وحقق أربعة انتصارات '
+                            '«تشيكن دينر» في 19 مباراة بالنهائيات الكبرى، ليحصد لقبه العالمي '
+                            'الثاني وأكبر حصة من جوائز بلغت 3 ملايين دولار.',
+                 'seo_desc': 'فاز Dplus KIA ببطولة PMGC 2026 في إسطنبول برصيد 172 نقطة وأربعة '
+                             'انتصارات. تعرف على ترتيب النهائيات الكبرى والجوائز المالية وأفضل '
+                             'لاعب، وما يمكن لمحبي الرياضات الإلكترونية لعبه مجانا على الإنترنت '
+                             'الآن.',
+                 'seo_title': 'الفائز ببطولة PMGC 2026: Dplus KIA بطل العالم، النتائج والجوائز | '
+                              'أخبار ألعاب أونلاين مجانية',
+                 'title': 'بطولة PMGC 2026: فريق Dplus KIA يفوز بلقب ببجي موبايل العالمي مجددا في '
+                          'إسطنبول'},
+          'en': {'body': [('p',
+                           'The PUBG Mobile Global Championship 2026 — PMGC 2026 for short — ended '
+                           'on Sunday 13 December in Istanbul with a familiar name on the trophy. '
+                           "South Korea's Dplus KIA are world champions again, two years after "
+                           'their first title in 2024, and they did it in commanding fashion: 172 '
+                           'points and four Winner Winner Chicken Dinners across the 19 matches of '
+                           'the Grand Finals. For anyone who follows mobile esports, trending '
+                           'games or free online games, this was the biggest weekend of the year, '
+                           'and the result reshapes the story of the 2026 season.'),
+                          ('p',
+                           'PMGC is the final event of the PUBG Mobile competitive season, '
+                           'organised by Level Infinite and Krafton, and the 2026 edition was the '
+                           "seventh in the championship's history. It ran from 26 November to 13 "
+                           'December, brought 39 teams from every major region to Turkey, and '
+                           "carried a total prize pool of $3,000,000. Dplus KIA's share came to "
+                           '$545,000, including $45,000 earned during the Group Stage, while '
+                           'Turkish home favourites Gaming Stars Esports took $303,000 as '
+                           'runners-up and defending champions Alpha7 Esports of Brazil earned '
+                           '$196,000 in third place.'),
+                          ('h2',
+                           'How the Grand Finals were won: 172 points and four Chicken Dinners'),
+                          ('p',
+                           'Sixteen teams reached the Grand Finals, played from 11 to 13 December '
+                           'at the Turkcell Basketbol Gelişim Merkezi in Istanbul: fifteen '
+                           'qualifiers from the League Stage plus ULF Esports, the Turkish '
+                           'host-country invitee. Every finalist started again from zero points, '
+                           'so the title was decided purely over those 19 matches. Dplus KIA '
+                           'combined the two things that win battle royale championships — '
+                           'placement consistency and eliminations — and their four Chicken '
+                           'Dinners, the most of any team in the final, built a lead that nobody '
+                           'could close on the last day.'),
+                          ('p',
+                           'The margin tells the story. Gaming Stars Esports finished second with '
+                           '152 points and two Chicken Dinners, a full 20 points behind the '
+                           'champions despite playing in front of a home crowd. Alpha7 Esports, '
+                           'the defending champions, placed third with 144 points and one Chicken '
+                           'Dinner. Behind them, Nongshim RedForce took fourth with 142 points and '
+                           'three Chicken Dinners, Team Flash were fifth also on 142 points with '
+                           'two wins, and Nigma Galaxy, All Gamers and 4Thrives Esports completed '
+                           'the top eight with 131, 127 and 122 points. It was a final where one '
+                           'bad rotation could cost a team three places, which is exactly why fans '
+                           'of competitive free online games love this format.'),
+                          ('h2', 'A second world title, and a place in PMGC history'),
+                          ('p',
+                           'Winning once makes a team famous; winning twice makes it a dynasty. '
+                           "Dplus KIA's victory in Istanbul makes them only the second "
+                           'organisation, after Nova Esports, to capture two PMGC world titles, '
+                           'following their 2024 triumph. That consistency across different '
+                           'rosters, metas and host cities is the hardest achievement in mobile '
+                           'esports, where patches change the game every few months and new '
+                           'regions keep producing hungry challengers. Their in-game leader FAVIAN '
+                           'was named Best IGL of the Grand Finals, an award that underlines how '
+                           'much of this title was won with calling and positioning rather than '
+                           'raw aim alone.'),
+                          ('p',
+                           'The individual awards also showed the depth of the field. Grand Finals '
+                           'MVP went to Yusuf "Yuseph" Oktan of Gaming Stars Esports, whose '
+                           'team-mate Rolex was named Grand Finals Eliminator — a remarkable '
+                           'double for the runners-up. LORD of Nigma Galaxy took the Eagle Eye '
+                           'award, Kamikaze of S2G Esports was Grenade Master, and IQ of 4Thrives '
+                           'Esports was named Field Medic. When the MVP plays for the losing '
+                           'finalist, you know the championship was decided by team systems over '
+                           '19 matches, not by one superstar performance.'),
+                          ('h2', 'From 39 teams to one champion: the road through Istanbul'),
+                          ('p',
+                           'The League Stage ran offline in Istanbul from 26 November to 6 '
+                           'December in three phases — The Gauntlet, the Group Stage and Last '
+                           'Chance — which is why the Grand Finals line-up was so strong. Teams '
+                           'qualified through PMGC Points earned across the 2026 season, including '
+                           'the PUBG Mobile Global Open and the PUBG Mobile World Cup, so every '
+                           'region arrived with battle-tested rosters: Southeast Asia, South Asia, '
+                           'China, Korea and Japan, the Americas, Western Europe, Central Asia, '
+                           'Africa and the Middle East and North Africa, represented by clubs such '
+                           'as Nigma Galaxy, AlUla Club Esports, Geekay Esports and R8 Esports.'),
+                          ('p',
+                           "This year's championship was also one half of PUBG United 2026, a "
+                           'joint event that staged the PUBG Mobile Grand Finals and the PC PUBG: '
+                           'Battlegrounds Global Championship finals in the same venue on the same '
+                           'weekend. Putting mobile and PC battle royale under one roof is a '
+                           'statement about where competitive gaming is heading: the phone in your '
+                           'pocket now hosts world championships with seven-figure prize pools, '
+                           'professional analysts and arena crowds, while browser and Android free '
+                           'games keep feeding new players into the same genres.'),
+                          ('h2', 'What PMGC 2026 means for mobile esports and free games'),
+                          ('p',
+                           'Three lessons stand out. First, mobile esports is now a truly global '
+                           'circuit: the top eight in Istanbul came from Korea, Turkey, Brazil, '
+                           'Vietnam, the MENA region, China and Pakistan, and no single region '
+                           'dominated. Second, the calendar keeps growing — the 2027 Global '
+                           'Championship finale has already been announced for Egypt in December, '
+                           'which will bring the biggest mobile esports stage to North Africa for '
+                           'the first time and give Arabic-speaking fans a home-region final to '
+                           'dream about. Third, the gap between watching and playing has never '
+                           'been smaller: the same battle royale instincts — looting fast, '
+                           'rotating early, holding angles — can be practised in minutes in free '
+                           'online games with no download.'),
+                          ('p',
+                           'That last point is where GoPlayNova comes in. If the Grand Finals made '
+                           'you want to test your own survival instincts, our {cat:arcade|arcade '
+                           'games} are built for exactly that: claim territory and cut off rivals '
+                           'in {game:territory-io-arena|Territory.io Arena}, outgrow and trap '
+                           'opponents in {game:snake-arena|Snake Arena}, or survive escalating '
+                           'waves in {game:monster-survivors|Monster Survivors}. They run '
+                           'instantly in the browser on phone or computer, they are completely '
+                           'free, and every match teaches the same positioning and timing that '
+                           'decided PMGC 2026 — just without the $3 million pressure.'),
+                          ('h2', 'The prize money: who earned what in Istanbul'),
+                          ('p',
+                           'The $3,000,000 pool was spread across all 39 teams, rewarding the long '
+                           "League Stage as well as the final. Dplus KIA's $545,000 total combines "
+                           'their Grand Finals winnings with Group Stage earnings; Gaming Stars '
+                           'Esports collected $303,000 and Alpha7 Esports $196,000. Nongshim '
+                           'RedForce earned $152,500 for fourth, Team Flash $131,000 for fifth, '
+                           'and even the teams eliminated before the final took home five-figure '
+                           'sums. For organisations, that depth of payout matters as much as the '
+                           'headline number: it keeps rosters employed between seasons and funds '
+                           'the academies that produce the next Yuseph or FAVIAN.'),
+                          ('p',
+                           'It is also worth remembering what these figures do not include: '
+                           'sponsorships, streaming revenue and in-game content tied to the '
+                           'championship. Analysts generally describe PUBG Mobile as one of the '
+                           'highest-earning mobile esports titles in the world, and a $3 million '
+                           'world championship with a confirmed Egypt finale next year shows a '
+                           'publisher investing for the long term. Keep following our '
+                           '{articles|articles section} as the 2027 season takes shape — the road '
+                           'to Egypt starts with the Global Open, and every trending Android game '
+                           'and browser title will feel the ripple effects.'),
+                          ('h2', 'Frequently asked questions about PMGC 2026'),
+                          ('h3', 'Who won PMGC 2026?'),
+                          ('p',
+                           'Dplus KIA of South Korea won the PUBG Mobile Global Championship 2026 '
+                           'in Istanbul on 13 December 2026, scoring 172 points with four Chicken '
+                           'Dinners in 19 Grand Finals matches. It is their second world title '
+                           'after 2024.'),
+                          ('h3', 'How much prize money did the champions earn?'),
+                          ('p',
+                           'Dplus KIA earned $545,000 in total, including $45,000 from the Group '
+                           'Stage, out of a $3,000,000 overall prize pool shared by 39 teams. '
+                           'Runners-up Gaming Stars Esports earned $303,000 and third-placed '
+                           'Alpha7 Esports $196,000.'),
+                          ('h3', 'Who was the PMGC 2026 Grand Finals MVP?'),
+                          ('p',
+                           'Yusuf "Yuseph" Oktan of Gaming Stars Esports was named Grand Finals '
+                           'MVP, while his team-mate Rolex won the Eliminator award and Dplus '
+                           "KIA's FAVIAN was named Best IGL."),
+                          ('h3',
+                           'Where will the next PUBG Mobile Global Championship final be held?'),
+                          ('p',
+                           'The 2027 Global Championship finale will be held in Egypt in December '
+                           '2027. Until then, you can sharpen your battle royale instincts with '
+                           'free online games on GoPlayNova — no download, no account, just open '
+                           'your browser and play.')],
+                 'excerpt': "South Korea's Dplus KIA won the PUBG Mobile Global Championship 2026 "
+                            'on 13 December in Istanbul, scoring 172 points and four Chicken '
+                            'Dinners across 19 Grand Finals matches to lift their second world '
+                            'title and the biggest share of a $3 million prize pool.',
+                 'seo_desc': 'Dplus KIA won PMGC 2026 in Istanbul with 172 points and four Chicken '
+                             'Dinners. Full Grand Finals standings, prize money, MVP Yuseph, and '
+                             'what mobile esports fans can play free online now.',
+                 'seo_title': 'PMGC 2026 Winner: Dplus KIA Champions, Results and Prizes | Free '
+                              'Online Games News',
+                 'title': 'PMGC 2026: Dplus KIA Win the PUBG Mobile World Title Again in Istanbul'},
+          'es': {'body': [('p',
+                           'El campeonato mundial de PUBG Mobile 2026, el PMGC 2026, terminó el '
+                           'domingo 13 de diciembre en Estambul con un nombre familiar en el '
+                           'trofeo. El equipo surcoreano Dplus KIA es campeón del mundo otra vez, '
+                           'dos años después de su primer título en 2024, y lo hizo con autoridad: '
+                           '172 puntos y cuatro Winner Winner Chicken Dinners en las 19 partidas '
+                           'de la Gran Final. Para quien sigue los esports móviles, los juegos en '
+                           'tendencia o los juegos gratis online, fue el fin de semana más grande '
+                           'del año, y el resultado reescribe la historia de la temporada 2026.'),
+                          ('p',
+                           'El PMGC es el evento final de la temporada competitiva de PUBG Mobile, '
+                           'organizado por Level Infinite y Krafton, y la edición de 2026 fue la '
+                           'séptima en la historia del campeonato. Se celebró del 26 de noviembre '
+                           'al 13 de diciembre, reunió en Turquía a 39 equipos de todas las '
+                           'grandes regiones y repartió un premio total de 3.000.000 de dólares. '
+                           'La parte de Dplus KIA ascendió a 545.000 dólares, incluidos 45.000 '
+                           'ganados en la fase de grupos, mientras que los favoritos turcos Gaming '
+                           'Stars Esports se llevaron 303.000 dólares como subcampeones y los '
+                           'defensores del título, Alpha7 Esports de Brasil, ganaron 196.000 '
+                           'dólares en tercer lugar.'),
+                          ('h2', 'Cómo se ganó la Gran Final: 172 puntos y cuatro Chicken Dinners'),
+                          ('p',
+                           'Dieciséis equipos llegaron a la Gran Final, disputada del 11 al 13 de '
+                           'diciembre en el Turkcell Basketbol Gelişim Merkezi de Estambul: quince '
+                           'clasificados de la fase de liga más ULF Esports, el invitado del país '
+                           'anfitrión, Turquía. Cada finalista empezó de nuevo desde cero puntos, '
+                           'así que el título se decidió solo en esas 19 partidas. Dplus KIA '
+                           'combinó las dos cosas que ganan campeonatos de battle royale, '
+                           'regularidad en la clasificación y eliminaciones, y sus cuatro Chicken '
+                           'Dinners, la mejor cifra de la final, construyeron una ventaja que '
+                           'nadie pudo recortar en el último día.'),
+                          ('p',
+                           'La diferencia lo cuenta todo. Gaming Stars Esports terminó segundo con '
+                           '152 puntos y dos Chicken Dinners, a 20 puntos completos de los '
+                           'campeones pese a jugar ante su público. Alpha7 Esports, defensor del '
+                           'título, fue tercero con 144 puntos y un Chicken Dinner. Detrás, '
+                           'Nongshim RedForce quedó cuarto con 142 puntos y tres victorias, Team '
+                           'Flash quinto también con 142 puntos y dos victorias, y Nigma Galaxy, '
+                           'All Gamers y 4Thrives Esports completaron los ocho primeros con 131, '
+                           '127 y 122 puntos. Fue una final en la que una mala rotación podía '
+                           'costar tres puestos: exactamente lo que los fans de los juegos gratis '
+                           'online competitivos aman de este formato.'),
+                          ('h2', 'Un segundo título mundial y un lugar en la historia del PMGC'),
+                          ('p',
+                           'Ganar una vez hace famoso a un equipo; ganar dos veces lo convierte en '
+                           'dinastía. La victoria de Dplus KIA en Estambul lo convierte en solo la '
+                           'segunda organización, después de Nova Esports, en conquistar dos '
+                           'títulos mundiales del PMGC, tras su triunfo de 2024. Esa constancia a '
+                           'través de plantillas, metas y ciudades anfitrionas distintas es el '
+                           'logro más difícil de los esports móviles, donde los parches cambian el '
+                           'juego cada pocos meses y nuevas regiones producen aspirantes '
+                           'hambrientos. Su líder en el juego, FAVIAN, fue nombrado mejor IGL de '
+                           'la Gran Final, un premio que subraya cuánto de este título se ganó con '
+                           'decisiones y posicionamiento, no solo con puntería.'),
+                          ('p',
+                           'Los premios individuales también mostraron la profundidad del nivel. '
+                           'El MVP de la Gran Final fue Yusuf «Yuseph» Oktan, de Gaming Stars '
+                           'Esports, cuyo compañero Rolex fue nombrado mejor eliminador: un '
+                           'doblete notable para los subcampeones. LORD, de Nigma Galaxy, recibió '
+                           'el premio Eagle Eye; Kamikaze, de S2G Esports, fue el maestro de '
+                           'granadas; e IQ, de 4Thrives Esports, fue nombrado médico de campo. '
+                           'Cuando el MVP juega en el equipo perdedor de la final, sabes que el '
+                           'campeonato se decidió por los sistemas de equipo en 19 partidas, no '
+                           'por una sola actuación de superestrella.'),
+                          ('h2', 'De 39 equipos a un campeón: el camino por Estambul'),
+                          ('p',
+                           'La fase de liga se jugó presencialmente en Estambul del 26 de '
+                           'noviembre al 6 de diciembre en tres etapas, The Gauntlet, la fase de '
+                           'grupos y Last Chance, y por eso el cartel de la Gran Final fue tan '
+                           'fuerte. Los equipos se clasificaron con los puntos PMGC ganados '
+                           'durante la temporada 2026, incluido el PUBG Mobile Global Open y la '
+                           'Copa del Mundo de PUBG Mobile, así que cada región llegó con '
+                           'plantillas probadas en batalla: Sudeste Asiático, Asia del Sur, China, '
+                           'Corea y Japón, América, Europa Occidental, Asia Central, África y '
+                           'Oriente Medio y Norte de África, representados por clubes como Nigma '
+                           'Galaxy, AlUla Club Esports, Geekay Esports y R8 Esports.'),
+                          ('p',
+                           'El campeonato de este año también fue una mitad de PUBG United 2026, '
+                           'un evento conjunto que acogió la Gran Final de PUBG Mobile y las '
+                           'finales del campeonato mundial de PC PUBG: Battlegrounds en el mismo '
+                           'recinto el mismo fin de semana. Reunir el battle royale móvil y el de '
+                           'PC bajo un mismo techo dice mucho de hacia dónde van los esports: el '
+                           'teléfono de tu bolsillo ya alberga campeonatos mundiales con premios '
+                           'de siete cifras, analistas profesionales y público en arena, mientras '
+                           'los juegos gratis de navegador y Android siguen alimentando los mismos '
+                           'géneros con jugadores nuevos.'),
+                          ('h2',
+                           'Qué significa el PMGC 2026 para los esports móviles y los juegos '
+                           'gratis'),
+                          ('p',
+                           'Destacan tres lecciones. Primera, los esports móviles ya son un '
+                           'circuito verdaderamente global: los ocho primeros en Estambul vinieron '
+                           'de Corea, Turquía, Brasil, Vietnam, la región MENA, China y Pakistán, '
+                           'sin que una sola región dominara. Segunda, el calendario sigue '
+                           'creciendo: la final del campeonato mundial 2027 ya está anunciada en '
+                           'Egipto en diciembre, lo que llevará el mayor escenario de esports '
+                           'móviles al norte de África por primera vez y dará a los fans '
+                           'arabófonos una final en su región. Tercera, la distancia entre mirar y '
+                           'jugar nunca fue tan corta: los mismos instintos de battle royale, '
+                           'saquear rápido, rotar temprano y cubrir ángulos, se pueden practicar '
+                           'en minutos en juegos gratis online sin descarga.'),
+                          ('p',
+                           'Ahí es donde entra GoPlayNova. Si la Gran Final te dio ganas de probar '
+                           'tus propios instintos de supervivencia, nuestros {cat:arcade|juegos '
+                           'arcade} están hechos para eso: conquista territorio y corta el paso a '
+                           'tus rivales en {game:territory-io-arena|Territory.io Arena}, crece y '
+                           'atrapa a tus oponentes en {game:snake-arena|Snake Arena}, o sobrevive '
+                           'a oleadas crecientes en {game:monster-survivors|Monster Survivors}. '
+                           'Funcionan al instante en el navegador, en teléfono u ordenador, son '
+                           'completamente gratis y cada partida enseña el posicionamiento y los '
+                           'tiempos que decidieron el PMGC 2026, sin la presión de los 3 millones '
+                           'de dólares.'),
+                          ('h2', 'El dinero de los premios: quién ganó qué en Estambul'),
+                          ('p',
+                           'El premio de 3.000.000 de dólares se repartió entre los 39 equipos, '
+                           'recompensando la larga fase de liga tanto como la final. Los 545.000 '
+                           'dólares de Dplus KIA combinan sus ganancias de la Gran Final y de la '
+                           'fase de grupos; Gaming Stars Esports cobró 303.000 dólares y Alpha7 '
+                           'Esports 196.000 dólares. Nongshim RedForce ganó 152.500 dólares por el '
+                           'cuarto puesto, Team Flash 131.000 dólares por el quinto, e incluso los '
+                           'equipos eliminados antes de la final se llevaron sumas de cinco '
+                           'cifras. Para las organizaciones, esa profundidad de reparto importa '
+                           'tanto como la cifra principal: mantiene las plantillas empleadas entre '
+                           'temporadas y financia las academias que producen a los próximos Yuseph '
+                           'y FAVIAN.'),
+                          ('p',
+                           'También conviene recordar lo que estas cifras no incluyen: '
+                           'patrocinios, ingresos por streaming y contenido en el juego vinculado '
+                           'al campeonato. Los analistas describen en general PUBG Mobile como uno '
+                           'de los títulos de esports móviles que más ingresan en el mundo, y un '
+                           'campeonato mundial de 3 millones de dólares con final confirmada en '
+                           'Egipto el año que viene muestra a una editora que invierte a largo '
+                           'plazo. Sigue nuestra {articles|sección de artículos} mientras toma '
+                           'forma la temporada 2027: el camino a Egipto empieza con el Global '
+                           'Open, y todos los juegos Android en tendencia y los títulos de '
+                           'navegador sentirán sus efectos.'),
+                          ('h2', 'Preguntas frecuentes sobre el PMGC 2026'),
+                          ('h3', '¿Quién ganó el PMGC 2026?'),
+                          ('p',
+                           'Dplus KIA, de Corea del Sur, ganó el campeonato mundial de PUBG Mobile '
+                           '2026 en Estambul el 13 de diciembre de 2026, con 172 puntos y cuatro '
+                           'Chicken Dinners en 19 partidas de la Gran Final. Es su segundo título '
+                           'mundial tras 2024.'),
+                          ('h3', '¿Cuánto dinero ganaron los campeones?'),
+                          ('p',
+                           'Dplus KIA ganó 545.000 dólares en total, incluidos 45.000 dólares de '
+                           'la fase de grupos, de un premio global de 3.000.000 de dólares '
+                           'repartido entre 39 equipos. Los subcampeones Gaming Stars Esports '
+                           'ganaron 303.000 dólares y Alpha7 Esports, tercero, 196.000 dólares.'),
+                          ('h3', '¿Quién fue el MVP de la Gran Final del PMGC 2026?'),
+                          ('p',
+                           'Yusuf «Yuseph» Oktan, de Gaming Stars Esports, fue nombrado MVP de la '
+                           'Gran Final; su compañero Rolex ganó el premio al mejor eliminador y '
+                           'FAVIAN, de Dplus KIA, el de mejor IGL.'),
+                          ('h3',
+                           '¿Dónde se celebrará la próxima final del campeonato mundial de PUBG '
+                           'Mobile?'),
+                          ('p',
+                           'La final del campeonato mundial 2027 se celebrará en Egipto en '
+                           'diciembre de 2027. Hasta entonces, afina tus instintos de battle '
+                           'royale con los juegos gratis online de GoPlayNova: sin descarga, sin '
+                           'cuenta, solo abre tu navegador y juega.')],
+                 'excerpt': 'El equipo surcoreano Dplus KIA ganó el campeonato mundial de PUBG '
+                            'Mobile 2026 el 13 de diciembre en Estambul, con 172 puntos y cuatro '
+                            'Chicken Dinners en 19 partidas de la Gran Final, logrando su segundo '
+                            'título mundial y la mayor parte de un premio total de 3 millones de '
+                            'dólares.',
+                 'seo_desc': 'Dplus KIA ganó el PMGC 2026 en Estambul con 172 puntos y cuatro '
+                             'Chicken Dinners. Clasificación completa de la Gran Final, premios, '
+                             'MVP Yuseph y juegos gratis online para jugar ahora.',
+                 'seo_title': 'Ganador del PMGC 2026: Dplus KIA campeón, resultados y premios | '
+                              'Juegos gratis online',
+                 'title': 'PMGC 2026: Dplus KIA vuelve a ganar el título mundial de PUBG Mobile en '
+                          'Estambul'},
+          'fr': {'body': [('p',
+                           "Le championnat du monde PUBG Mobile 2026, le PMGC 2026, s'est terminé "
+                           'le dimanche 13 décembre à Istanbul avec un nom familier sur le '
+                           'trophée. Les Sud-Coréens de Dplus KIA sont à nouveau champions du '
+                           "monde, deux ans après leur premier titre en 2024, et ils l'ont fait "
+                           'avec autorité : 172 points et quatre Winner Winner Chicken Dinners '
+                           'lors des 19 matchs de la Grande Finale. Pour tous ceux qui suivent '
+                           "l'esport mobile, les jeux tendance ou les jeux en ligne gratuits, "
+                           "c'était le plus grand week-end de l'année, et ce résultat redessine "
+                           "l'histoire de la saison 2026."),
+                          ('p',
+                           "Le PMGC est l'événement final de la saison compétitive de PUBG Mobile, "
+                           "organisé par Level Infinite et Krafton, et l'édition 2026 était la "
+                           "septième de l'histoire du championnat. Elle s'est déroulée du 26 "
+                           'novembre au 13 décembre, a réuni 39 équipes de toutes les grandes '
+                           'régions en Turquie et offrait un prize pool total de 3 000 000 de '
+                           "dollars. La part de Dplus KIA s'élève à 545 000 dollars, dont 45 000 "
+                           'gagnés pendant la phase de groupes, tandis que les favoris turcs de '
+                           'Gaming Stars Esports ont touché 303 000 dollars comme finalistes et '
+                           'que les champions en titre Alpha7 Esports, du Brésil, ont gagné 196 '
+                           '000 dollars à la troisième place.'),
+                          ('h2',
+                           'Comment la Grande Finale a été gagnée : 172 points et quatre Chicken '
+                           'Dinners'),
+                          ('p',
+                           'Seize équipes ont atteint la Grande Finale, jouée du 11 au 13 décembre '
+                           "au Turkcell Basketbol Gelişim Merkezi d'Istanbul : quinze qualifiées "
+                           "de la phase de ligue plus ULF Esports, l'invitée du pays hôte turc. "
+                           "Chaque finaliste repartait de zéro point, le titre s'est donc joué "
+                           'uniquement sur ces 19 matchs. Dplus KIA a combiné les deux ingrédients '
+                           'qui gagnent les championnats de battle royale, la régularité au '
+                           'classement et les éliminations, et ses quatre Chicken Dinners, le '
+                           "meilleur total de la finale, ont creusé une avance que personne n'a pu "
+                           'combler le dernier jour.'),
+                          ('p',
+                           "L'écart raconte l'histoire. Gaming Stars Esports termine deuxième avec "
+                           '152 points et deux Chicken Dinners, à 20 points complets des champions '
+                           'malgré le public à domicile. Alpha7 Esports, champion en titre, prend '
+                           'la troisième place avec 144 points et un Chicken Dinner. Derrière, '
+                           'Nongshim RedForce est quatrième avec 142 points et trois victoires, '
+                           'Team Flash cinquième avec aussi 142 points et deux victoires, et Nigma '
+                           'Galaxy, All Gamers et 4Thrives Esports complètent le top huit avec '
+                           '131, 127 et 122 points. Une finale où une mauvaise rotation pouvait '
+                           'coûter trois places : exactement ce que les fans de jeux en ligne '
+                           'gratuits compétitifs adorent dans ce format.'),
+                          ('h2', "Un deuxième titre mondial et une place dans l'histoire du PMGC"),
+                          ('p',
+                           'Gagner une fois rend une équipe célèbre ; gagner deux fois en fait une '
+                           'dynastie. La victoire de Dplus KIA à Istanbul en fait seulement la '
+                           'deuxième organisation, après Nova Esports, à décrocher deux titres '
+                           'mondiaux PMGC, après son triomphe de 2024. Cette constance à travers '
+                           "des effectifs, des métas et des villes hôtes différents est l'exploit "
+                           "le plus difficile de l'esport mobile, où les patchs changent le jeu "
+                           'tous les quelques mois et où de nouvelles régions produisent sans '
+                           'cesse des challengers affamés. Leur leader en jeu FAVIAN a été nommé '
+                           'meilleur IGL de la Grande Finale, un prix qui souligne combien ce '
+                           "titre s'est gagné par les calls et le placement plutôt que par la "
+                           'seule visée.'),
+                          ('p',
+                           'Les récompenses individuelles ont aussi montré la profondeur du '
+                           'plateau. Le MVP de la Grande Finale est Yusuf « Yuseph » Oktan, de '
+                           'Gaming Stars Esports, dont le coéquipier Rolex a été nommé meilleur '
+                           'éliminateur : un doublé remarquable pour les finalistes. LORD, de '
+                           'Nigma Galaxy, a reçu le prix Eagle Eye, Kamikaze, de S2G Esports, '
+                           'celui de maître des grenades, et IQ, de 4Thrives Esports, celui de '
+                           'médecin de terrain. Quand le MVP joue pour le finaliste battu, on sait '
+                           "que le championnat s'est décidé sur les systèmes d'équipe en 19 "
+                           'matchs, pas sur une seule performance de superstar.'),
+                          ('h2', "De 39 équipes à un champion : la route d'Istanbul"),
+                          ('p',
+                           "La phase de ligue s'est jouée hors ligne à Istanbul du 26 novembre au "
+                           '6 décembre en trois étapes, The Gauntlet, la phase de groupes et Last '
+                           'Chance, ce qui explique la force du plateau de la Grande Finale. Les '
+                           'équipes se sont qualifiées grâce aux points PMGC gagnés pendant la '
+                           'saison 2026, notamment le PUBG Mobile Global Open et la Coupe du monde '
+                           'PUBG Mobile, si bien que chaque région est arrivée avec des effectifs '
+                           'aguerris : Asie du Sud-Est, Asie du Sud, Chine, Corée et Japon, '
+                           "Amériques, Europe de l'Ouest, Asie centrale, Afrique et "
+                           'Moyen-Orient-Afrique du Nord, représentés par des clubs comme Nigma '
+                           'Galaxy, AlUla Club Esports, Geekay Esports et R8 Esports.'),
+                          ('p',
+                           'Le championnat de cette année était aussi une moitié de PUBG United '
+                           '2026, un événement commun qui a accueilli la Grande Finale PUBG Mobile '
+                           'et les finales du championnat du monde PC PUBG: Battlegrounds dans la '
+                           'même salle le même week-end. Réunir le battle royale mobile et PC sous '
+                           "un même toit dit beaucoup de la direction de l'esport : le téléphone "
+                           'dans votre poche accueille désormais des championnats du monde aux '
+                           'prix à sept chiffres, avec analystes professionnels et public en '
+                           'arène, pendant que les jeux gratuits sur navigateur et Android '
+                           "continuent d'alimenter les mêmes genres en nouveaux joueurs."),
+                          ('h2',
+                           "Ce que le PMGC 2026 signifie pour l'esport mobile et les jeux "
+                           'gratuits'),
+                          ('p',
+                           "Trois leçons ressortent. D'abord, l'esport mobile est désormais un "
+                           "circuit vraiment mondial : le top huit d'Istanbul venait de Corée, de "
+                           'Turquie, du Brésil, du Vietnam, de la région MENA, de Chine et du '
+                           "Pakistan, sans domination d'une seule région. Ensuite, le calendrier "
+                           'continue de grandir : la finale du championnat du monde 2027 est déjà '
+                           'annoncée en Égypte en décembre, ce qui amènera la plus grande scène '
+                           "d'esport mobile en Afrique du Nord pour la première fois et offrira "
+                           'aux fans arabophones une finale dans leur région. Enfin, la distance '
+                           "entre regarder et jouer n'a jamais été aussi courte : les mêmes "
+                           'réflexes de battle royale, looter vite, tourner tôt, tenir les angles, '
+                           'se pratiquent en quelques minutes dans des jeux en ligne gratuits sans '
+                           'téléchargement.'),
+                          ('p',
+                           "C'est là que GoPlayNova entre en jeu. Si la Grande Finale vous a donné "
+                           'envie de tester vos propres réflexes de survie, nos {cat:arcade|jeux '
+                           "d'arcade} sont faits pour cela : revendiquez du territoire et coupez "
+                           'la route de vos rivaux dans {game:territory-io-arena|Territory.io '
+                           'Arena}, grandissez et piégez vos adversaires dans '
+                           '{game:snake-arena|Snake Arena}, ou survivez à des vagues croissantes '
+                           'dans {game:monster-survivors|Monster Survivors}. Ils démarrent '
+                           'instantanément dans le navigateur, sur téléphone ou ordinateur, ils '
+                           'sont entièrement gratuits, et chaque partie enseigne le placement et '
+                           'le timing qui ont décidé le PMGC 2026, sans la pression des 3 millions '
+                           'de dollars.'),
+                          ('h2', 'Les prix : qui a gagné quoi à Istanbul'),
+                          ('p',
+                           'Le prize pool de 3 000 000 de dollars a été réparti entre les 39 '
+                           'équipes, récompensant la longue phase de ligue autant que la finale. '
+                           'Les 545 000 dollars de Dplus KIA combinent ses gains de Grande Finale '
+                           'et de phase de groupes ; Gaming Stars Esports a collecté 303 000 '
+                           'dollars et Alpha7 Esports 196 000 dollars. Nongshim RedForce a gagné '
+                           '152 500 dollars pour la quatrième place, Team Flash 131 000 dollars '
+                           'pour la cinquième, et même les équipes éliminées avant la finale sont '
+                           'reparties avec des sommes à cinq chiffres. Pour les organisations, '
+                           'cette profondeur de distribution compte autant que le chiffre '
+                           'principal : elle garde les effectifs employés entre les saisons et '
+                           'finance les académies qui produisent les futurs Yuseph et FAVIAN.'),
+                          ('p',
+                           "Il faut aussi rappeler ce que ces chiffres n'incluent pas : sponsors, "
+                           'revenus de streaming et contenu en jeu lié au championnat. Les '
+                           "analystes décrivent généralement PUBG Mobile comme l'un des titres "
+                           "d'esport mobile les plus rentables au monde, et un championnat du "
+                           "monde à 3 millions de dollars avec une finale confirmée en Égypte l'an "
+                           'prochain montre un éditeur qui investit sur le long terme. Continuez '
+                           'de suivre notre {articles|section articles} pendant que la saison 2027 '
+                           "prend forme : la route vers l'Égypte commence avec le Global Open, et "
+                           'tous les jeux Android tendance et les titres navigateur en '
+                           'ressentiront les effets.'),
+                          ('h2', 'Questions fréquentes sur le PMGC 2026'),
+                          ('h3', 'Qui a gagné le PMGC 2026 ?'),
+                          ('p',
+                           'Dplus KIA, de Corée du Sud, a gagné le championnat du monde PUBG '
+                           'Mobile 2026 à Istanbul le 13 décembre 2026, avec 172 points et quatre '
+                           "Chicken Dinners en 19 matchs de Grande Finale. C'est son deuxième "
+                           'titre mondial après 2024.'),
+                          ('h3', 'Combien les champions ont-ils gagné ?'),
+                          ('p',
+                           'Dplus KIA a gagné 545 000 dollars au total, dont 45 000 dollars de la '
+                           'phase de groupes, sur un prize pool global de 3 000 000 de dollars '
+                           'partagé par 39 équipes. Les finalistes Gaming Stars Esports ont gagné '
+                           '303 000 dollars et Alpha7 Esports, troisième, 196 000 dollars.'),
+                          ('h3', 'Qui était le MVP de la Grande Finale du PMGC 2026 ?'),
+                          ('p',
+                           'Yusuf « Yuseph » Oktan, de Gaming Stars Esports, a été nommé MVP de la '
+                           'Grande Finale, son coéquipier Rolex a gagné le prix du meilleur '
+                           'éliminateur et FAVIAN, de Dplus KIA, celui du meilleur IGL.'),
+                          ('h3',
+                           'Où aura lieu la prochaine finale du championnat du monde PUBG Mobile '
+                           '?'),
+                          ('p',
+                           'La finale du championnat du monde 2027 aura lieu en Égypte en décembre '
+                           "2027. D'ici là, aiguisez vos réflexes de battle royale avec les jeux "
+                           'en ligne gratuits de GoPlayNova : sans téléchargement, sans compte, '
+                           'ouvrez simplement votre navigateur et jouez.')],
+                 'excerpt': 'Les Sud-Coréens de Dplus KIA ont gagné le championnat du monde PUBG '
+                            'Mobile 2026 le 13 décembre à Istanbul, avec 172 points et quatre '
+                            'Chicken Dinners en 19 matchs de Grande Finale, décrochant leur '
+                            "deuxième titre mondial et la plus grosse part d'un prize pool de 3 "
+                            'millions de dollars.',
+                 'seo_desc': 'Dplus KIA a gagné le PMGC 2026 à Istanbul avec 172 points et quatre '
+                             'Chicken Dinners. Classement complet de la Grande Finale, prix, MVP '
+                             'Yuseph et jeux gratuits à jouer en ligne dès maintenant.',
+                 'seo_title': 'Vainqueur PMGC 2026 : Dplus KIA champion, résultats et prix | Jeux '
+                              'en ligne gratuits',
+                 'title': 'PMGC 2026 : Dplus KIA remporte à nouveau le titre mondial PUBG Mobile à '
+                          'Istanbul'},
+          'pt': {'body': [('p',
+                           'O campeonato mundial de PUBG Mobile 2026, o PMGC 2026, terminou no '
+                           'domingo, 13 de dezembro, em Istambul, com um nome familiar no troféu. '
+                           'A equipa sul-coreana Dplus KIA é campeã do mundo outra vez, dois anos '
+                           'depois do primeiro título em 2024, e fê-lo com autoridade: 172 pontos '
+                           'e quatro Winner Winner Chicken Dinners nos 19 jogos da Grande Final. '
+                           'Para quem segue esports móveis, jogos em tendência ou jogos grátis '
+                           'online, foi o maior fim de semana do ano, e o resultado reescreve a '
+                           'história da época de 2026.'),
+                          ('p',
+                           'O PMGC é o evento final da época competitiva de PUBG Mobile, '
+                           'organizado pela Level Infinite e pela Krafton, e a edição de 2026 foi '
+                           'a sétima na história do campeonato. Decorreu de 26 de novembro a 13 de '
+                           'dezembro, reuniu na Turquia 39 equipas de todas as grandes regiões e '
+                           'distribuiu um prémio total de 3.000.000 de dólares. A fatia da Dplus '
+                           'KIA chegou aos 545.000 dólares, incluindo 45.000 ganhos na fase de '
+                           'grupos, enquanto os favoritos turcos Gaming Stars Esports levaram '
+                           '303.000 dólares como vice-campeões e os detentores do título, Alpha7 '
+                           'Esports do Brasil, ganharam 196.000 dólares no terceiro lugar.'),
+                          ('h2',
+                           'Como se ganhou a Grande Final: 172 pontos e quatro Chicken Dinners'),
+                          ('p',
+                           'Dezasseis equipas chegaram à Grande Final, disputada de 11 a 13 de '
+                           'dezembro no Turkcell Basketbol Gelişim Merkezi, em Istambul: quinze '
+                           'apuradas da fase de liga mais a ULF Esports, convidada do país '
+                           'anfitrião, a Turquia. Cada finalista recomeçou do zero, por isso o '
+                           'título decidiu-se apenas nesses 19 jogos. A Dplus KIA combinou as duas '
+                           'coisas que ganham campeonatos de battle royale, regularidade na '
+                           'classificação e eliminações, e os seus quatro Chicken Dinners, o '
+                           'melhor registo da final, construíram uma vantagem que ninguém '
+                           'conseguiu reduzir no último dia.'),
+                          ('p',
+                           'A diferença conta a história. A Gaming Stars Esports terminou em '
+                           'segundo com 152 pontos e dois Chicken Dinners, a 20 pontos completos '
+                           'dos campeões apesar de jogar perante o seu público. A Alpha7 Esports, '
+                           'detentora do título, ficou em terceiro com 144 pontos e um Chicken '
+                           'Dinner. Atrás, a Nongshim RedForce foi quarta com 142 pontos e três '
+                           'vitórias, a Team Flash quinta também com 142 pontos e duas vitórias, e '
+                           'Nigma Galaxy, All Gamers e 4Thrives Esports completaram os oito '
+                           'primeiros com 131, 127 e 122 pontos. Foi uma final em que uma má '
+                           'rotação podia custar três lugares: exatamente o que os fãs de jogos '
+                           'grátis online competitivos adoram neste formato.'),
+                          ('h2', 'Um segundo título mundial e um lugar na história do PMGC'),
+                          ('p',
+                           'Ganhar uma vez torna uma equipa famosa; ganhar duas vezes torna-a uma '
+                           'dinastia. A vitória da Dplus KIA em Istambul faz dela apenas a segunda '
+                           'organização, depois da Nova Esports, a conquistar dois títulos '
+                           'mundiais do PMGC, após o triunfo de 2024. Essa constância através de '
+                           'plantéis, metas e cidades anfitriãs diferentes é o feito mais difícil '
+                           'dos esports móveis, onde as atualizações mudam o jogo de poucos em '
+                           'poucos meses e novas regiões produzem desafiantes famintos. O seu '
+                           'líder em jogo, FAVIAN, foi nomeado melhor IGL da Grande Final, um '
+                           'prémio que sublinha quanto deste título se ganhou com decisões e '
+                           'posicionamento, e não apenas com pontaria.'),
+                          ('p',
+                           'Os prémios individuais também mostraram a profundidade do nível. O MVP '
+                           'da Grande Final foi Yusuf «Yuseph» Oktan, da Gaming Stars Esports, '
+                           'cujo colega Rolex foi nomeado melhor eliminador: um duplo notável para '
+                           'os vice-campeões. LORD, da Nigma Galaxy, recebeu o prémio Eagle Eye; '
+                           'Kamikaze, da S2G Esports, foi o mestre das granadas; e IQ, da 4Thrives '
+                           'Esports, foi nomeado médico de campo. Quando o MVP joga na equipa '
+                           'derrotada da final, percebe-se que o campeonato se decidiu pelos '
+                           'sistemas de equipa em 19 jogos, e não por uma só atuação de '
+                           'superestrela.'),
+                          ('h2', 'De 39 equipas a um campeão: o caminho por Istambul'),
+                          ('p',
+                           'A fase de liga jogou-se presencialmente em Istambul de 26 de novembro '
+                           'a 6 de dezembro em três etapas, The Gauntlet, a fase de grupos e Last '
+                           'Chance, e foi por isso que o cartaz da Grande Final foi tão forte. As '
+                           'equipas apuraram-se com os pontos PMGC ganhos durante a época de 2026, '
+                           'incluindo o PUBG Mobile Global Open e o Campeonato do Mundo de PUBG '
+                           'Mobile, pelo que cada região chegou com plantéis testados em batalha: '
+                           'Sudeste Asiático, Sul da Ásia, China, Coreia e Japão, Américas, Europa '
+                           'Ocidental, Ásia Central, África e Médio Oriente e Norte de África, '
+                           'representados por clubes como Nigma Galaxy, AlUla Club Esports, Geekay '
+                           'Esports e R8 Esports.'),
+                          ('p',
+                           'O campeonato deste ano foi também uma metade do PUBG United 2026, um '
+                           'evento conjunto que acolheu a Grande Final de PUBG Mobile e as finais '
+                           'do campeonato mundial de PC PUBG: Battlegrounds no mesmo recinto e no '
+                           'mesmo fim de semana. Juntar o battle royale móvel e o de PC debaixo do '
+                           'mesmo teto diz muito sobre o rumo dos esports: o telemóvel no bolso já '
+                           'alberga campeonatos mundiais com prémios de sete dígitos, analistas '
+                           'profissionais e público em arena, enquanto os jogos grátis de '
+                           'navegador e Android continuam a alimentar os mesmos géneros com novos '
+                           'jogadores.'),
+                          ('h2',
+                           'O que o PMGC 2026 significa para os esports móveis e os jogos grátis'),
+                          ('p',
+                           'Destacam-se três lições. Primeiro, os esports móveis são já um '
+                           'circuito verdadeiramente global: os oito primeiros em Istambul vieram '
+                           'da Coreia, Turquia, Brasil, Vietname, região MENA, China e Paquistão, '
+                           'sem domínio de uma só região. Segundo, o calendário continua a '
+                           'crescer: a final do campeonato mundial de 2027 já está anunciada para '
+                           'o Egito em dezembro, o que levará o maior palco de esports móveis ao '
+                           'Norte de África pela primeira vez e dará aos fãs arabófonos uma final '
+                           'na sua região. Terceiro, a distância entre ver e jogar nunca foi tão '
+                           'curta: os mesmos instintos de battle royale, saquear depressa, rodar '
+                           'cedo e cobrir ângulos, podem praticar-se em minutos em jogos grátis '
+                           'online sem descarregar nada.'),
+                          ('p',
+                           'É aí que entra a GoPlayNova. Se a Grande Final lhe deu vontade de '
+                           'testar os seus instintos de sobrevivência, os nossos {cat:arcade|jogos '
+                           'arcade} foram feitos para isso: conquiste território e corte o caminho '
+                           'aos rivais em {game:territory-io-arena|Territory.io Arena}, cresça e '
+                           'encurrale adversários em {game:snake-arena|Snake Arena}, ou sobreviva '
+                           'a vagas crescentes em {game:monster-survivors|Monster Survivors}. '
+                           'Funcionam de imediato no navegador, no telemóvel ou no computador, são '
+                           'completamente grátis e cada partida ensina o posicionamento e os '
+                           'tempos que decidiram o PMGC 2026, sem a pressão dos 3 milhões de '
+                           'dólares.'),
+                          ('h2', 'O dinheiro dos prémios: quem ganhou o quê em Istambul'),
+                          ('p',
+                           'O prémio de 3.000.000 de dólares foi repartido pelas 39 equipas, '
+                           'recompensando a longa fase de liga tanto como a final. Os 545.000 '
+                           'dólares da Dplus KIA combinam os ganhos da Grande Final e da fase de '
+                           'grupos; a Gaming Stars Esports recebeu 303.000 dólares e a Alpha7 '
+                           'Esports 196.000 dólares. A Nongshim RedForce ganhou 152.500 dólares '
+                           'pelo quarto lugar, a Team Flash 131.000 dólares pelo quinto, e até as '
+                           'equipas eliminadas antes da final levaram quantias de cinco dígitos. '
+                           'Para as organizações, essa profundidade de repartição importa tanto '
+                           'como o número principal: mantém os plantéis empregados entre épocas e '
+                           'financia as academias que produzem os próximos Yuseph e FAVIAN.'),
+                          ('p',
+                           'Também vale a pena recordar o que estes números não incluem: '
+                           'patrocínios, receitas de streaming e conteúdo no jogo ligado ao '
+                           'campeonato. Os analistas descrevem em geral o PUBG Mobile como um dos '
+                           'títulos de esports móveis que mais faturam no mundo, e um campeonato '
+                           'mundial de 3 milhões de dólares com final confirmada no Egito no '
+                           'próximo ano mostra uma editora a investir a longo prazo. Acompanhe a '
+                           'nossa {articles|secção de artigos} enquanto a época de 2027 ganha '
+                           'forma: o caminho para o Egito começa com o Global Open, e todos os '
+                           'jogos Android em tendência e títulos de navegador vão sentir os seus '
+                           'efeitos.'),
+                          ('h2', 'Perguntas frequentes sobre o PMGC 2026'),
+                          ('h3', 'Quem venceu o PMGC 2026?'),
+                          ('p',
+                           'A Dplus KIA, da Coreia do Sul, venceu o campeonato mundial de PUBG '
+                           'Mobile 2026 em Istambul a 13 de dezembro de 2026, com 172 pontos e '
+                           'quatro Chicken Dinners em 19 jogos da Grande Final. É o seu segundo '
+                           'título mundial depois de 2024.'),
+                          ('h3', 'Quanto dinheiro ganharam os campeões?'),
+                          ('p',
+                           'A Dplus KIA ganhou 545.000 dólares no total, incluindo 45.000 dólares '
+                           'da fase de grupos, de um prémio global de 3.000.000 de dólares '
+                           'repartido por 39 equipas. Os vice-campeões Gaming Stars Esports '
+                           'ganharam 303.000 dólares e a Alpha7 Esports, terceira, 196.000 '
+                           'dólares.'),
+                          ('h3', 'Quem foi o MVP da Grande Final do PMGC 2026?'),
+                          ('p',
+                           'Yusuf «Yuseph» Oktan, da Gaming Stars Esports, foi nomeado MVP da '
+                           'Grande Final; o seu colega Rolex ganhou o prémio de melhor eliminador '
+                           'e FAVIAN, da Dplus KIA, o de melhor IGL.'),
+                          ('h3',
+                           'Onde se realizará a próxima final do campeonato mundial de PUBG '
+                           'Mobile?'),
+                          ('p',
+                           'A final do campeonato mundial de 2027 realizar-se-á no Egito em '
+                           'dezembro de 2027. Até lá, afine os seus instintos de battle royale com '
+                           'os jogos grátis online da GoPlayNova: sem descarregar, sem conta, '
+                           'basta abrir o navegador e jogar.')],
+                 'excerpt': 'A equipa sul-coreana Dplus KIA venceu o campeonato mundial de PUBG '
+                            'Mobile 2026 a 13 de dezembro em Istambul, com 172 pontos e quatro '
+                            'Chicken Dinners em 19 jogos da Grande Final, conquistando o seu '
+                            'segundo título mundial e a maior fatia de um prémio total de 3 '
+                            'milhões de dólares.',
+                 'seo_desc': 'A Dplus KIA venceu o PMGC 2026 em Istambul com 172 pontos e quatro '
+                             'Chicken Dinners. Classificação completa da Grande Final, prémios, '
+                             'MVP Yuseph e jogos grátis online para jogar já.',
+                 'seo_title': 'Vencedor do PMGC 2026: Dplus KIA campeão, resultados e prémios | '
+                              'Jogos grátis online',
+                 'title': 'PMGC 2026: Dplus KIA volta a vencer o título mundial de PUBG Mobile em '
+                          'Istambul'}},
+ 'inline': 'pmgc-2026-mobile-esports-trophy-istanbul.webp',
+ 'inline_alt': {'ar': 'رسم توضيحي لفريق رياضات إلكترونية على الهاتف بسماعات وهواتف ذكية يحتفل حول '
+                      'كأس ذهبية في قاعة بإسطنبول',
+                'en': 'Illustration of a mobile esports team with headsets and smartphones '
+                      'celebrating around a golden trophy in an Istanbul arena',
+                'es': 'Ilustración de un equipo de esports móvil con auriculares y teléfonos '
+                      'celebrando alrededor de un trofeo dorado en una arena de Estambul',
+                'fr': "Illustration d'une équipe d'esport mobile avec casques et smartphones "
+                      "célébrant autour d'un trophée doré dans une arène d'Istanbul",
+                'pt': 'Ilustração de uma equipa de esports móvel com auscultadores e telemóveis a '
+                      'celebrar à volta de um troféu dourado numa arena em Istambul'},
+ 'inline_kind': 'generated',
+ 'related': ['territory-io-arena', 'snake-arena', 'monster-survivors', 'nova-drift-trials'],
+ 'slug': 'pmgc-2026-dplus-kia-champions-pubg-mobile'},
+
 {'slug': 'silver-palace-launch-december-2026-detective-arpg', 'date': '2026-12-14', 'hero': 'silver-palace-launch-december-2026-hero-art.webp', 'inline': 'silver-palace-prague-cobbled-street-lamps.webp', 'hero_kind': 'generated', 'inline_kind': 'real', 'inline_alt': {'en': 'Photograph of a cobbled street lit by historic lamps between old buildings at night in Prague, evoking a Victorian detective city', 'ar': 'صورة لشارع مرصوف بالحجارة تضيئه مصابيح تاريخية بين مبانٍ قديمة ليلاً في براغ، يستحضر مدينة محققين فيكتورية', 'fr': 'Photographie d’une rue pavée éclairée par des lampadaires historiques entre de vieux bâtiments la nuit à Prague, évoquant une ville de détectives victorienne', 'es': 'Fotografía de una calle empedrada iluminada por farolas históricas entre edificios antiguos de noche en Praga, que evoca una ciudad victoriana de detectives', 'pt': 'Fotografia de uma rua de calçada iluminada por candeeiros históricos entre edifícios antigos à noite em Praga, evocando uma cidade vitoriana de detetives'}, 'related': ['escape-room-mysteries', 'riddle-relics-clue-seek', 'hidden-treasure', 'difference-detective-world-wonders'], 'i18n': {'en': {'title': 'Silver Palace Launches Today: 35 Million Players Enter the Victorian Detective City', 'excerpt': 'Silver Palace officially launched on 14 December 2026 on Android, iOS, PC and PS5 after passing 35 million pre-registrations. Elementa’s Unreal Engine 5 detective ARPG mixes open-world exploration, case solving and real-time combat in the gaslit city of Silvernia.', 'seo_title': 'Silver Palace Launch 14 December 2026: 35M Pre-Registrations, Detective ARPG | Free Online Games', 'seo_desc': 'Silver Palace launched 14 December 2026 on Android, iOS, PC and PS5 with 35 million pre-registrations, 146 free draws and Cynthia II. Explore Silvernia, solve cases and fight in this free-to-play detective ARPG.', 'body': [('p', 'One of the biggest free-to-play launches of December 2026 arrived today, 14 December, as Silver Palace officially opened its servers at 11:00 UTC+8 on Android, iOS, PC and PlayStation 5. Developed by Silver Studio and published by Elementa, this Unreal Engine 5 open-world detective action RPG passed 35 million pre-registrations before launch — a remarkable figure for a brand-new intellectual property with no famous franchise behind it. If you love free online games built around mystery, exploration and clever deduction, Silver Palace is the release everyone will be talking about this week.'), ('p', 'The launch version, titled Burned to Cinders, runs from 14 December 2026 to 24 January 2027, giving new detectives six weeks to settle into the city, claim the celebration rewards and work through the opening chapter. Elementa is marking the global launch with daily login bonuses and in-game events worth up to the equivalent of 146 draws in banner resources, plus the five-star character Cynthia II and her exclusive five-star Motive. For a free-to-play game, that is a generous starting package, and it signals how seriously the publisher wants players to give Silvernia a fair first week.'), ('h2', 'A detective returns to Silvernia, the city built on Silverium'), ('p', 'Silver Palace is set in Silvernia, a classical metropolis inspired by Victorian aesthetics and Art Nouveau design, powered by a mysterious substance called Silverium. Silverium transformed the city’s technology and daily life, brought it glittering prosperity, and — inevitably — attracted factions locked in a struggle for control of it. Beneath the glamorous façade lie secrets and conspiracies, and that tension between beauty and rot is the engine of the whole story.'), ('p', 'You play a once-famous detective returning to the city, joining forces with companions who each possess unique abilities and personalities. Pre-release coverage describes a personal stake as well: the detective is looking into the mystery surrounding a sibling’s sudden death, while street cases, bounties and local events fill the hours between main-story investigations. Fairy-tale figures walk these streets as real people, which gives Silvernia a flavour quite unlike the usual fantasy capital or cyberpunk sprawl.'), ('h2', 'Investigation first: clues, evidence boards and deduction'), ('p', 'What separates Silver Palace from other open-world action RPGs is that investigation is not a cutscene flavour — it is a core loop. Players explore the urban districts, gather clues at crime scenes, question witnesses and suspects, and rebuild events through deduction-based puzzles before confronting whoever would rather the case stayed closed. Launch content includes the full first chapter of the main storyline, Cinderella to Ashes, with three explorable districts of Silvernia, alongside personal character questlines and mini-games.'), ('p', 'That structure will feel familiar to fans of free puzzle games and hidden-object adventures, where progress comes from noticing what others miss. If that is your style, you can warm up right here in the browser with {game:escape-room-mysteries|Escape Room Mysteries}, test your eye for clues in {game:riddle-relics-clue-seek|Riddle Relics: Clue Seek}, or hunt for concealed objects in {game:hidden-treasure|Hidden Treasure} — all free online games with no download, ready in seconds while Silver Palace installs.'), ('h2', 'Real-time combat with character switching'), ('p', 'When deduction ends, action begins. Silver Palace features real-time combat built around character switching, diverse combat styles and dynamic action mechanics, with a party of companions whose abilities combine in battle. Preview coverage highlights a rhythm of tactical assaults, parries and executions, so fights reward timing and team composition rather than simply pressing one button. Because the city is fully open, exploration and combat share the same streets: a quiet clue hunt can turn into a rooftop chase without a loading screen breaking the mood.'), ('p', 'Unreal Engine 5 is doing heavy lifting here. Victorian streets, gaslight, fog and ornate façades are exactly the kind of scene that benefits from modern lighting, and Elementa has leaned into cinematic storytelling to sell the fantasy. The trade-off is size: a full open-world ARPG is a large download on any platform, which is precisely why instant browser games remain so popular alongside blockbuster releases. Both formats now coexist happily in a player’s week.'), ('h2', 'Launch rewards: 146 draws, Cynthia II and a redemption code'), ('p', 'Elementa clearly wants launch week to feel rewarding. Between daily login bonuses and celebration events, players can earn up to the equivalent of 146 draws in banner resources, receive the five-star Cynthia II together with her exclusive five-star Motive, and redeem the launch code SILVERPALACE1214, valid from 14 to 21 December at 23:59 UTC+8 according to the official launch preview. Offline pop-up events and brand collaborations are also planned across multiple countries and regions during the launch window.'), ('p', 'A word of friendly caution applies to every gacha-style launch, however generous: free draws are plentiful at the start and scarcer later, so spend them on characters you genuinely enjoy playing rather than chasing every banner. The detective story is the heart of Silver Palace, and a team that makes investigation and exploration fun will serve you far better than a rushed collection. Players who prefer zero spending pressure can always balance the week with completely free online games here on GoPlayNova, where every one of our 120 titles is playable instantly with no account.'), ('h2', 'Why 35 million pre-registrations matter'), ('p', 'Pre-registration numbers are marketing, but 35 million is marketing on a scale that changes a launch. It means full servers, fast matchmaking where multiplayer applies, a flood of guides and videos, and immediate pressure on the developer to keep the content cadence strong after Burned to Cinders ends on 24 January. It also confirms a wider trend we have tracked all month: free-to-play games with a distinctive identity — a detective city, a cozy sorting puzzle, a browser arena — can now outdraw traditional boxed releases for attention, especially on mobile.'), ('p', 'For the industry, Silver Palace is another sign that the centre of gravity keeps shifting toward games that are free to start and designed to be lived in. For players, the practical question is simpler: is Silvernia a city worth your December evenings? Between the Victorian atmosphere, the case-solving loop and a genuinely generous launch package, the answer for mystery fans looks like yes. And when you want a five-minute case instead of a five-hour session, our {cat:hidden-object|free hidden object games} and {cat:puzzle|free puzzle games} are always one tap away.'), ('h2', 'Frequently asked questions about Silver Palace'), ('h3', 'When did Silver Palace launch and on which platforms?'), ('p', 'Silver Palace launched worldwide on 14 December 2026 at 11:00 UTC+8, on Android, iOS, PC and PlayStation 5. The launch version, Burned to Cinders, runs until 24 January 2027.'), ('h3', 'Is Silver Palace free to play?'), ('p', 'Yes. Silver Palace is a free-to-play action RPG with optional in-game purchases. Launch events offer up to the equivalent of 146 draws, the five-star character Cynthia II and her exclusive Motive through login bonuses and events.'), ('h3', 'What kind of game is Silver Palace?'), ('p', 'It is an open-world detective ARPG powered by Unreal Engine 5. You explore the Victorian-inspired city of Silvernia, investigate cases, gather clues, solve deduction puzzles and fight in real time with character switching alongside your companions.'), ('h3', 'Where can I play free detective and puzzle games right now?'), ('p', 'Right here on GoPlayNova: try {game:escape-room-mysteries|Escape Room Mysteries}, {game:difference-detective-world-wonders|Difference Detective} or hundreds of free online games in our catalogue — no download, no account, just tap and play on any device.')]}, 'ar': {'title': 'إطلاق Silver Palace اليوم: 35 مليون لاعب يدخلون مدينة المحققين الفيكتورية', 'excerpt': 'أُطلقت لعبة Silver Palace رسمياً في 14 ديسمبر 2026 على أندرويد وiOS والحاسوب وبلايستيشن 5 بعد تجاوزها 35 مليون تسجيل مسبق. لعبة تقمّص أدوار وحركة من Elementa بمحرك Unreal Engine 5 تمزج الاستكشاف في عالم مفتوح وحل القضايا والقتال الفوري في مدينة سيلفيرنيا المضيئة بالمصابيح.', 'seo_title': 'إطلاق Silver Palace في 14 ديسمبر 2026: 35 مليون تسجيل مسبق ولعبة محققين | ألعاب مجانية أونلاين', 'seo_desc': 'أُطلقت Silver Palace في 14 ديسمبر 2026 على أندرويد وiOS والحاسوب وبلايستيشن 5 مع 35 مليون تسجيل مسبق و146 سحبة مجانية وشخصية Cynthia II. استكشف سيلفيرنيا وحل القضايا وقاتل في لعبة المحققين المجانية هذه.', 'body': [('p', 'وصل اليوم، 14 ديسمبر، أحد أكبر إطلاقات الألعاب المجانية في ديسمبر 2026، إذ فتحت لعبة Silver Palace خوادمها رسمياً في الساعة 11:00 بتوقيت UTC+8 على أندرويد وiOS والحاسوب وبلايستيشن 5. اللعبة من تطوير Silver Studio ونشر Elementa، وهي لعبة تقمّص أدوار وحركة في عالم مفتوح تعمل بمحرك Unreal Engine 5، وقد تجاوزت 35 مليون تسجيل مسبق قبل الإطلاق، وهو رقم لافت لعنوان جديد كلياً لا يستند إلى سلسلة مشهورة. إذا كنت تحب الألعاب المجانية أونلاين القائمة على الغموض والاستكشاف والاستنتاج الذكي، فهذه هي اللعبة التي سيتحدث عنها الجميع هذا الأسبوع.'), ('p', 'تحمل نسخة الإطلاق عنوان Burned to Cinders وتمتد من 14 ديسمبر 2026 إلى 24 يناير 2027، ما يمنح المحققين الجدد ستة أسابيع للاستقرار في المدينة وجمع مكافآت الاحتفال وإنهاء الفصل الافتتاحي. تحتفل Elementa بالإطلاق العالمي بمكافآت تسجيل دخول يومية وفعاليات داخل اللعبة تصل قيمتها إلى ما يعادل 146 سحبة من موارد الرايات، إضافة إلى الشخصية ذات النجوم الخمس Cynthia II وسلاحها الحصري Motive ذي النجوم الخمس أيضاً. إنها حزمة بداية سخية للعبة مجانية، وتدل على جدية الناشر في منح سيلفيرنيا أسبوعاً أول عادلاً.'), ('h2', 'محقق يعود إلى سيلفيرنيا، المدينة المبنية على السيلفيريوم'), ('p', 'تدور أحداث Silver Palace في سيلفيرنيا، مدينة كلاسيكية مستوحاة من الجماليات الفيكتورية وتصميم الفن الجديد، تعمل بمادة غامضة تسمى السيلفيريوم. لقد غيّر السيلفيريوم تقنية المدينة وحياتها اليومية وجلب لها ازدهاراً براقاً، وجذب في الوقت نفسه فصائل تتصارع على السيطرة عليه. وخلف الواجهة الفاخرة تختبئ أسرار ومؤامرات، وهذا التوتر بين الجمال والفساد هو محرك القصة كلها.'), ('p', 'تلعب دور محقق كان شهيراً في السابق وعاد إلى المدينة، لينضم إلى رفاق يتمتع كل منهم بقدرات وشخصية فريدة. وتشير تغطيات ما قبل الإطلاق إلى دافع شخصي أيضاً: المحقق يبحث في لغز وفاة شقيقه المفاجئة، بينما تملأ قضايا الشوارع والمكافآت والفعاليات المحلية الساعات الفاصلة بين تحقيقات القصة الرئيسية. وتمشي شخصيات من الحكايات الخرافية في هذه الشوارع كأشخاص حقيقيين، ما يمنح سيلفيرنيا نكهة مختلفة تماماً عن عواصم الخيال المعتادة.'), ('h2', 'التحقيق أولاً: الأدلة ولوحات الإثبات والاستنتاج'), ('p', 'ما يميز Silver Palace عن غيرها من ألعاب العالم المفتوح هو أن التحقيق ليس مجرد نكهة في المشاهد السينمائية، بل حلقة لعب أساسية. يستكشف اللاعبون أحياء المدينة، ويجمعون الأدلة من مسارح الجريمة، ويستجوبون الشهود والمشتبه بهم، ويعيدون بناء الأحداث عبر ألغاز الاستنتاج قبل مواجهة من يفضل بقاء القضية مغلقة. ويتضمن محتوى الإطلاق الفصل الأول كاملاً من القصة الرئيسية بعنوان Cinderella to Ashes، مع ثلاثة أحياء قابلة للاستكشاف في سيلفيرنيا، إلى جانب مهام شخصية للرفاق وألعاب مصغرة.'), ('p', 'سيبدو هذا الأسلوب مألوفاً لمحبي ألعاب الألغاز المجانية ومغامرات الأشياء المخفية، حيث يأتي التقدم من ملاحظة ما يفوته الآخرون. وإذا كان هذا أسلوبك، يمكنك الإحماء هنا في المتصفح مع {game:escape-room-mysteries|غرف الهروب الغامضة}، واختبار عينك على الأدلة في {game:riddle-relics-clue-seek|آثار الألغاز: بحث الأدلة}، أو مطاردة الأشياء المخفية في {game:hidden-treasure|الكنز المخفي}، وكلها ألعاب مجانية أونلاين بلا تحميل، جاهزة في ثوانٍ بينما تُثبّت Silver Palace.'), ('h2', 'قتال فوري مع التبديل بين الشخصيات'), ('p', 'حين ينتهي الاستنتاج تبدأ الحركة. تتميز Silver Palace بقتال فوري يقوم على التبديل بين الشخصيات وأساليب قتال متنوعة وآليات حركة ديناميكية، مع فريق من الرفاق تتكامل قدراتهم في المعركة. وتبرز تغطيات المعاينة إيقاعاً من الهجمات التكتيكية والصد والإعدامات الحاسمة، بحيث يكافئ القتال التوقيت وتشكيلة الفريق لا مجرد الضغط على زر واحد. ولأن المدينة مفتوحة بالكامل، يتشارك الاستكشاف والقتال الشوارع نفسها: فقد تتحول مطاردة دليل هادئة إلى مطاردة فوق الأسطح دون شاشة تحميل تكسر الأجواء.'), ('p', 'يقوم محرك Unreal Engine 5 بعمل كبير هنا، فالشوارع الفيكتورية وضوء المصابيح والضباب والواجهات المزخرفة هي بالضبط نوع المشاهد التي تستفيد من الإضاءة الحديثة، وقد راهنت Elementa على السرد السينمائي لبيع الخيال. والمقابل هو الحجم: لعبة عالم مفتوح كاملة تعني تحميلاً كبيراً على أي منصة، وهذا بالضبط سبب بقاء ألعاب المتصفح الفورية شعبية إلى جانب الإطلاقات الضخمة، فالصيغتان تتعايشان اليوم بسعادة في أسبوع اللاعب.'), ('h2', 'مكافآت الإطلاق: 146 سحبة وCynthia II ورمز استبدال'), ('p', 'من الواضح أن Elementa تريد أن يكون أسبوع الإطلاق مجزياً. فبين مكافآت تسجيل الدخول اليومية وفعاليات الاحتفال، يمكن للاعبين كسب ما يعادل 146 سحبة من موارد الرايات، والحصول على Cynthia II ذات النجوم الخمس مع سلاحها الحصري، واستبدال رمز الإطلاق SILVERPALACE1214 الصالح من 14 إلى 21 ديسمبر حتى 23:59 بتوقيت UTC+8 وفق معاينة الإطلاق الرسمية. كما تُخطط فعاليات حضورية وتعاونات مع علامات تجارية في دول ومناطق متعددة خلال فترة الإطلاق.'), ('p', 'وتنطبق نصيحة ودية على كل إطلاق من هذا النوع مهما كان سخياً: السحبات المجانية وفيرة في البداية وأندر لاحقاً، فأنفقها على شخصيات تستمتع فعلاً باللعب بها بدل مطاردة كل راية. قصة المحقق هي قلب Silver Palace، وفريق يجعل التحقيق والاستكشاف ممتعين سيخدمك أفضل بكثير من مجموعة متسرعة. ومن يفضل اللعب بلا أي ضغط إنفاق يمكنه دائماً موازنة الأسبوع بألعاب مجانية أونلاين تماماً هنا في GoPlayNova، حيث ألعابنا الـ120 كلها قابلة للعب فوراً وبلا حساب.'), ('h2', 'لماذا تهم 35 مليون تسجيل مسبق؟'), ('p', 'أرقام التسجيل المسبق تسويق، لكن 35 مليوناً تسويق بحجم يغيّر طبيعة الإطلاق. فهو يعني خوادم ممتلئة وأدلة ومقاطع فيديو تنهال فوراً وضغطاً مباشراً على المطور للحفاظ على وتيرة المحتوى بعد انتهاء نسخة Burned to Cinders في 24 يناير. كما يؤكد اتجاهاً أوسع تابعناه طوال الشهر: الألعاب المجانية ذات الهوية المميزة، كمدينة محققين أو لعبة فرز مريحة أو ساحة متصفح، باتت قادرة على منافسة الإصدارات التقليدية على الانتباه، خاصة على الهاتف.'), ('p', 'بالنسبة إلى الصناعة، تمثل Silver Palace إشارة أخرى إلى أن مركز الثقل يواصل التحول نحو ألعاب مجانية البداية ومصممة لتُعاش. أما بالنسبة إلى اللاعبين فالسؤال أبسط: هل تستحق سيلفيرنيا أمسيات ديسمبر؟ بين الأجواء الفيكتورية وحلقة حل القضايا وحزمة إطلاق سخية فعلاً، تبدو الإجابة لمحبي الغموض نعم. وحين تريد قضية من خمس دقائق بدل جلسة من خمس ساعات، فإن {cat:hidden-object|ألعاب الأشياء المخفية المجانية} و{cat:puzzle|ألعاب الألغاز المجانية} عندنا على بعد نقرة واحدة دائماً.'), ('h2', 'أسئلة شائعة حول Silver Palace'), ('h3', 'متى أُطلقت Silver Palace وعلى أي منصات؟'), ('p', 'أُطلقت Silver Palace عالمياً في 14 ديسمبر 2026 في الساعة 11:00 بتوقيت UTC+8، على أندرويد وiOS والحاسوب وبلايستيشن 5، وتمتد نسخة الإطلاق Burned to Cinders حتى 24 يناير 2027.'), ('h3', 'هل Silver Palace مجانية؟'), ('p', 'نعم، هي لعبة تقمّص أدوار وحركة مجانية مع مشتريات اختيارية داخل اللعبة. وتقدم فعاليات الإطلاق ما يعادل 146 سحبة وشخصية Cynthia II ذات النجوم الخمس وسلاحها الحصري عبر مكافآت تسجيل الدخول والفعاليات.'), ('h3', 'ما نوع لعبة Silver Palace؟'), ('p', 'هي لعبة محققين في عالم مفتوح تعمل بمحرك Unreal Engine 5. تستكشف مدينة سيلفيرنيا المستوحاة من العصر الفيكتوري، وتحقق في القضايا، وتجمع الأدلة، وتحل ألغاز الاستنتاج، وتقاتل فورياً مع التبديل بين الشخصيات إلى جانب رفاقك.'), ('h3', 'أين ألعب ألعاب محققين وألغاز مجانية الآن؟'), ('p', 'هنا في GoPlayNova: جرّب {game:escape-room-mysteries|غرف الهروب الغامضة} أو {game:difference-detective-world-wonders|محقق الفروق} أو مئات الألعاب المجانية أونلاين في كتالوجنا، بلا تحميل وبلا حساب، فقط انقر والعب على أي جهاز.')]}, 'fr': {'title': 'Silver Palace sort aujourd’hui : 35 millions de joueurs entrent dans la ville des détectives victoriens', 'excerpt': 'Silver Palace est officiellement sorti le 14 décembre 2026 sur Android, iOS, PC et PS5 après avoir dépassé 35 millions de préinscriptions. L’ARPG de détective d’Elementa sous Unreal Engine 5 mêle exploration en monde ouvert, enquêtes et combats en temps réel dans Silvernia, cité éclairée au gaz.', 'seo_title': 'Sortie Silver Palace 14 décembre 2026 : 35M de préinscriptions, ARPG détective | Jeux gratuits en ligne', 'seo_desc': 'Silver Palace est sorti le 14 décembre 2026 sur Android, iOS, PC et PS5 avec 35 millions de préinscriptions, 146 tirages gratuits et Cynthia II. Explorez Silvernia, résolvez des affaires et combattez dans cet ARPG gratuit.', 'body': [('p', 'L’un des plus gros lancements gratuits de décembre 2026 est arrivé aujourd’hui, 14 décembre : Silver Palace a officiellement ouvert ses serveurs à 11h00 UTC+8 sur Android, iOS, PC et PlayStation 5. Développé par Silver Studio et édité par Elementa, cet action-RPG de détective en monde ouvert sous Unreal Engine 5 a dépassé 35 millions de préinscriptions avant sa sortie, un chiffre remarquable pour une licence entièrement nouvelle. Si vous aimez les jeux gratuits en ligne fondés sur le mystère, l’exploration et la déduction, c’est la sortie dont tout le monde parlera cette semaine.'), ('p', 'La version de lancement, intitulée Burned to Cinders, court du 14 décembre 2026 au 24 janvier 2027, laissant six semaines aux nouveaux détectives pour s’installer, réclamer les récompenses de célébration et terminer le chapitre d’ouverture. Elementa marque le lancement mondial avec des bonus de connexion quotidiens et des événements valant jusqu’à l’équivalent de 146 tirages en ressources de bannière, plus le personnage cinq étoiles Cynthia II et son Motive exclusif cinq étoiles. Pour un jeu gratuit, le paquet de départ est généreux.'), ('h2', 'Un détective revient à Silvernia, la cité du Silverium'), ('p', 'Silver Palace se déroule à Silvernia, métropole classique inspirée de l’esthétique victorienne et de l’Art nouveau, alimentée par une mystérieuse substance appelée Silverium. Le Silverium a transformé la technologie et la vie quotidienne de la cité, lui a apporté une prospérité étincelante et a attiré des factions qui se disputent son contrôle. Sous la façade glamour se cachent secrets et conspirations, et cette tension entre beauté et corruption fait tourner toute l’histoire.'), ('p', 'Vous incarnez un détective autrefois célèbre qui revient en ville et s’allie à des compagnons aux capacités et personnalités uniques. La couverture d’avant-sortie évoque aussi un enjeu personnel : le détective enquête sur la mort soudaine de son frère ou de sa sœur, tandis que les affaires de rue, primes et événements locaux remplissent les heures entre les enquêtes principales. Des figures de contes de fées arpentent ces rues comme de vraies personnes, donnant à Silvernia une saveur bien différente des capitales fantasy habituelles.'), ('h2', 'L’enquête d’abord : indices, tableaux de preuves et déduction'), ('p', 'Ce qui distingue Silver Palace des autres action-RPG en monde ouvert, c’est que l’enquête n’est pas un décor de cinématique mais une boucle de jeu centrale. On explore les quartiers, on collecte des indices sur les scènes de crime, on interroge témoins et suspects, puis on reconstruit les événements grâce à des énigmes de déduction avant d’affronter ceux qui préféraient que l’affaire reste close. Le contenu de lancement comprend tout le premier chapitre, Cinderella to Ashes, avec trois quartiers explorables, des quêtes personnelles de compagnons et des mini-jeux.'), ('p', 'Cette structure parlera aux fans de jeux de puzzle gratuits et d’objets cachés, où l’on progresse en remarquant ce que les autres manquent. Pour vous échauffer dans le navigateur, essayez {game:escape-room-mysteries|Escape Room Mysteries}, testez votre œil dans {game:riddle-relics-clue-seek|Riddle Relics: Clue Seek} ou chassez les objets dissimulés dans {game:hidden-treasure|Hidden Treasure} : des jeux gratuits en ligne sans téléchargement, prêts en quelques secondes pendant l’installation de Silver Palace.'), ('h2', 'Combats en temps réel et changement de personnage'), ('p', 'Quand la déduction s’arrête, l’action commence. Silver Palace propose des combats en temps réel fondés sur le changement de personnage, des styles variés et des mécaniques dynamiques, avec une équipe dont les capacités se combinent. Les aperçus soulignent un rythme d’assauts tactiques, de parades et d’exécutions : le timing et la composition d’équipe comptent plus que le martèlement d’un bouton. La cité étant entièrement ouverte, exploration et combat partagent les mêmes rues, sans écran de chargement pour briser l’ambiance.'), ('p', 'Unreal Engine 5 fait ici un gros travail : rues victoriennes, réverbères, brouillard et façades ornées profitent pleinement de l’éclairage moderne, et Elementa mise sur une narration cinématographique. La contrepartie est la taille du téléchargement, raison même pour laquelle les jeux de navigateur instantanés restent si populaires à côté des grosses sorties. Les deux formats cohabitent désormais très bien dans la semaine d’un joueur.'), ('h2', 'Récompenses de lancement : 146 tirages, Cynthia II et un code'), ('p', 'Elementa veut visiblement une semaine de lancement gratifiante. Entre bonus quotidiens et événements, les joueurs peuvent gagner jusqu’à l’équivalent de 146 tirages, recevoir Cynthia II cinq étoiles avec son Motive exclusif, et utiliser le code SILVERPALACE1214, valable du 14 au 21 décembre à 23h59 UTC+8 selon l’aperçu officiel. Des événements hors ligne et collaborations de marques sont aussi prévus dans plusieurs pays pendant la fenêtre de lancement.'), ('p', 'Un conseil amical vaut pour tout lancement de ce type, aussi généreux soit-il : les tirages gratuits abondent au début puis se raréfient, alors dépensez-les pour des personnages que vous aimez vraiment jouer. L’histoire de détective est le cœur de Silver Palace. Et pour jouer sans aucune pression d’achat, nos 120 jeux gratuits en ligne sur GoPlayNova restent accessibles instantanément, sans compte.'), ('h2', 'Pourquoi 35 millions de préinscriptions comptent'), ('p', 'Les préinscriptions sont du marketing, mais 35 millions, c’est un marketing qui change un lancement : serveurs pleins, guides et vidéos en avalanche, et pression immédiate pour maintenir le rythme de contenu après le 24 janvier. Cela confirme aussi la tendance suivie tout le mois : les jeux gratuits à identité forte, ville de détectives, puzzle cosy ou arène de navigateur, rivalisent désormais avec les sorties traditionnelles pour l’attention, surtout sur mobile.'), ('p', 'Pour l’industrie, Silver Palace signale encore le déplacement du centre de gravité vers des jeux gratuits à commencer et conçus pour être habités. Pour les joueurs, la question est plus simple : Silvernia mérite-t-elle vos soirées de décembre ? Entre l’atmosphère victorienne, les enquêtes et un paquet de lancement généreux, la réponse semble oui pour les amateurs de mystère. Et pour une affaire de cinq minutes, nos {cat:hidden-object|jeux d’objets cachés gratuits} et {cat:puzzle|jeux de puzzle gratuits} sont toujours à un toucher.'), ('h2', 'Questions fréquentes sur Silver Palace'), ('h3', 'Quand Silver Palace est-il sorti et sur quelles plateformes ?'), ('p', 'Silver Palace est sorti mondialement le 14 décembre 2026 à 11h00 UTC+8 sur Android, iOS, PC et PlayStation 5. La version Burned to Cinders dure jusqu’au 24 janvier 2027.'), ('h3', 'Silver Palace est-il gratuit ?'), ('p', 'Oui, c’est un action-RPG gratuit avec achats optionnels. Les événements de lancement offrent jusqu’à 146 tirages, Cynthia II cinq étoiles et son Motive exclusif via les bonus de connexion et les événements.'), ('h3', 'Quel genre de jeu est Silver Palace ?'), ('p', 'Un ARPG de détective en monde ouvert sous Unreal Engine 5 : explorez Silvernia, enquêtez, collectez des indices, résolvez des énigmes de déduction et combattez en temps réel en changeant de personnage.'), ('h3', 'Où jouer gratuitement à des jeux de détective dès maintenant ?'), ('p', 'Ici sur GoPlayNova : {game:escape-room-mysteries|Escape Room Mysteries}, {game:difference-detective-world-wonders|Difference Detective} et des centaines de jeux gratuits en ligne, sans téléchargement ni compte.')]}, 'es': {'title': 'Silver Palace se lanza hoy: 35 millones de jugadores entran en la ciudad victoriana de detectives', 'excerpt': 'Silver Palace se lanzó oficialmente el 14 de diciembre de 2026 en Android, iOS, PC y PS5 tras superar 35 millones de prerregistros. El ARPG de detectives de Elementa con Unreal Engine 5 mezcla exploración de mundo abierto, resolución de casos y combate en tiempo real en Silvernia.', 'seo_title': 'Lanzamiento Silver Palace 14 diciembre 2026: 35M prerregistros, ARPG detectives | Juegos gratis online', 'seo_desc': 'Silver Palace se lanzó el 14 de diciembre de 2026 en Android, iOS, PC y PS5 con 35 millones de prerregistros, 146 tiradas gratis y Cynthia II. Explora Silvernia, resuelve casos y lucha en este ARPG gratuito.', 'body': [('p', 'Uno de los mayores lanzamientos gratuitos de diciembre de 2026 llegó hoy, 14 de diciembre: Silver Palace abrió oficialmente sus servidores a las 11:00 UTC+8 en Android, iOS, PC y PlayStation 5. Desarrollado por Silver Studio y publicado por Elementa, este RPG de acción y detectives en mundo abierto con Unreal Engine 5 superó los 35 millones de prerregistros antes del lanzamiento, una cifra notable para una licencia completamente nueva. Si te gustan los juegos gratis online de misterio, exploración y deducción, es el estreno del que todos hablarán esta semana.'), ('p', 'La versión de lanzamiento, Burned to Cinders, va del 14 de diciembre de 2026 al 24 de enero de 2027, dando seis semanas a los nuevos detectives para instalarse, reclamar recompensas y completar el capítulo inicial. Elementa celebra el lanzamiento global con bonificaciones diarias y eventos por valor de hasta el equivalente a 146 tiradas en recursos de banner, además del personaje de cinco estrellas Cynthia II y su Motive exclusivo de cinco estrellas. Para un juego gratuito, el paquete inicial es generoso.'), ('h2', 'Un detective regresa a Silvernia, la ciudad del Silverium'), ('p', 'Silver Palace transcurre en Silvernia, una metrópolis clásica inspirada en la estética victoriana y el Art Nouveau, impulsada por una sustancia misteriosa llamada Silverium. El Silverium transformó la tecnología y la vida diaria, trajo prosperidad brillante y atrajo a facciones que luchan por controlarlo. Bajo la fachada glamurosa se esconden secretos y conspiraciones, y esa tensión entre belleza y corrupción mueve toda la historia.'), ('p', 'Interpretas a un detective antes famoso que regresa a la ciudad y se une a compañeros con habilidades y personalidades únicas. La cobertura previa menciona también un motivo personal: investigar la muerte repentina de su hermano o hermana, mientras casos callejeros, recompensas y eventos locales llenan las horas entre investigaciones principales. Personajes de cuentos caminan por estas calles como personas reales, dando a Silvernia un sabor distinto al de las capitales de fantasía habituales.'), ('h2', 'Investigación primero: pistas, tableros de pruebas y deducción'), ('p', 'Lo que distingue a Silver Palace de otros RPG de mundo abierto es que investigar no es adorno de cinemáticas, sino el bucle central. Exploras distritos, recoges pistas en escenas del crimen, interrogas a testigos y sospechosos y reconstruyes los hechos con puzles de deducción antes de enfrentarte a quien prefería que el caso siguiera cerrado. El contenido inicial incluye el primer capítulo completo, Cinderella to Ashes, con tres distritos explorables, misiones personales y minijuegos.'), ('p', 'Esa estructura gustará a los fans de los juegos de puzles gratis y objetos ocultos, donde se avanza notando lo que otros pasan por alto. Para calentar en el navegador prueba {game:escape-room-mysteries|Escape Room Mysteries}, pon a prueba tu ojo en {game:riddle-relics-clue-seek|Riddle Relics: Clue Seek} o busca objetos escondidos en {game:hidden-treasure|Hidden Treasure}: juegos gratis online sin descarga, listos en segundos mientras se instala Silver Palace.'), ('h2', 'Combate en tiempo real con cambio de personaje'), ('p', 'Cuando termina la deducción empieza la acción. Silver Palace ofrece combate en tiempo real con cambio de personaje, estilos variados y mecánicas dinámicas, con un equipo cuyas habilidades se combinan. Los avances destacan asaltos tácticos, paradas y ejecuciones: importan el ritmo y la composición del equipo, no machacar un botón. Como la ciudad es totalmente abierta, exploración y combate comparten las mismas calles sin pantallas de carga que rompan el ambiente.'), ('p', 'Unreal Engine 5 hace aquí un gran trabajo: calles victorianas, farolas, niebla y fachadas ornamentadas aprovechan la iluminación moderna, y Elementa apuesta por una narración cinematográfica. La contrapartida es el tamaño de descarga, justo la razón por la que los juegos instantáneos de navegador siguen tan populares junto a los grandes lanzamientos. Ambos formatos conviven hoy muy bien en la semana de un jugador.'), ('h2', 'Recompensas de lanzamiento: 146 tiradas, Cynthia II y un código'), ('p', 'Elementa quiere una semana de lanzamiento gratificante. Entre bonificaciones diarias y eventos, los jugadores pueden ganar hasta el equivalente a 146 tiradas, recibir a Cynthia II de cinco estrellas con su Motive exclusivo y canjear el código SILVERPALACE1214, válido del 14 al 21 de diciembre a las 23:59 UTC+8 según el avance oficial. También habrá eventos presenciales y colaboraciones en varios países durante el lanzamiento.'), ('p', 'Un consejo amistoso vale para todo lanzamiento así, por generoso que sea: las tiradas gratis abundan al principio y escasean después, así que gástalas en personajes que disfrutes jugando. La historia de detectives es el corazón de Silver Palace. Y para jugar sin presión de gasto, nuestros 120 juegos gratis online en GoPlayNova siguen disponibles al instante, sin cuenta.'), ('h2', 'Por qué importan 35 millones de prerregistros'), ('p', 'Los prerregistros son marketing, pero 35 millones cambian un lanzamiento: servidores llenos, avalancha de guías y vídeos y presión inmediata para mantener el ritmo de contenido tras el 24 de enero. También confirma la tendencia del mes: los juegos gratuitos con identidad fuerte, ciudad de detectives, puzle acogedor o arena de navegador, ya rivalizan con los lanzamientos tradicionales por la atención, sobre todo en móvil.'), ('p', 'Para la industria, Silver Palace señala otra vez el desplazamiento hacia juegos gratuitos para empezar y diseñados para habitarse. Para los jugadores la pregunta es más simple: ¿merece Silvernia tus tardes de diciembre? Entre la atmósfera victoriana, los casos y un paquete generoso, para los amantes del misterio la respuesta parece sí. Y para un caso de cinco minutos, nuestros {cat:hidden-object|juegos de objetos ocultos gratis} y {cat:puzzle|juegos de puzles gratis} están siempre a un toque.'), ('h2', 'Preguntas frecuentes sobre Silver Palace'), ('h3', '¿Cuándo se lanzó Silver Palace y en qué plataformas?'), ('p', 'Silver Palace se lanzó en todo el mundo el 14 de diciembre de 2026 a las 11:00 UTC+8 en Android, iOS, PC y PlayStation 5. La versión Burned to Cinders dura hasta el 24 de enero de 2027.'), ('h3', '¿Silver Palace es gratis?'), ('p', 'Sí, es un RPG de acción gratuito con compras opcionales. Los eventos de lanzamiento ofrecen hasta 146 tiradas, a Cynthia II de cinco estrellas y su Motive exclusivo mediante bonificaciones y eventos.'), ('h3', '¿Qué tipo de juego es Silver Palace?'), ('p', 'Un ARPG de detectives en mundo abierto con Unreal Engine 5: explora Silvernia, investiga casos, recoge pistas, resuelve puzles de deducción y lucha en tiempo real cambiando de personaje.'), ('h3', '¿Dónde juego gratis a detectives ahora mismo?'), ('p', 'Aquí en GoPlayNova: {game:escape-room-mysteries|Escape Room Mysteries}, {game:difference-detective-world-wonders|Difference Detective} y cientos de juegos gratis online, sin descarga ni cuenta.')]}, 'pt': {'title': 'Silver Palace lança hoje: 35 milhões de jogadores entram na cidade vitoriana dos detetives', 'excerpt': 'Silver Palace foi lançado oficialmente a 14 de dezembro de 2026 para Android, iOS, PC e PS5 depois de ultrapassar 35 milhões de pré-registos. O ARPG de detetives da Elementa em Unreal Engine 5 mistura exploração em mundo aberto, resolução de casos e combate em tempo real em Silvernia.', 'seo_title': 'Lançamento Silver Palace 14 dezembro 2026: 35M pré-registos, ARPG detetives | Jogos grátis online', 'seo_desc': 'Silver Palace lançou a 14 de dezembro de 2026 para Android, iOS, PC e PS5 com 35 milhões de pré-registos, 146 sorteios grátis e Cynthia II. Explore Silvernia, resolva casos e lute neste ARPG gratuito.', 'body': [('p', 'Um dos maiores lançamentos gratuitos de dezembro de 2026 chegou hoje, 14 de dezembro: Silver Palace abriu oficialmente os servidores às 11:00 UTC+8 para Android, iOS, PC e PlayStation 5. Desenvolvido pela Silver Studio e publicado pela Elementa, este RPG de ação e detetives em mundo aberto em Unreal Engine 5 ultrapassou 35 milhões de pré-registos antes do lançamento, um número notável para uma licença totalmente nova. Se gosta de jogos grátis online de mistério, exploração e dedução, é a estreia de que todos falarão esta semana.'), ('p', 'A versão de lançamento, Burned to Cinders, decorre de 14 de dezembro de 2026 a 24 de janeiro de 2027, dando seis semanas aos novos detetives para se instalarem, reclamarem recompensas e concluírem o capítulo inicial. A Elementa assinala o lançamento global com bónus diários e eventos no valor de até ao equivalente a 146 sorteios em recursos de banner, além da personagem de cinco estrelas Cynthia II e do seu Motive exclusivo de cinco estrelas. Para um jogo gratuito, o pacote inicial é generoso.'), ('h2', 'Um detetive regressa a Silvernia, a cidade do Silverium'), ('p', 'Silver Palace passa-se em Silvernia, metrópole clássica inspirada na estética vitoriana e na Arte Nova, movida por uma substância misteriosa chamada Silverium. O Silverium transformou a tecnologia e o quotidiano, trouxe prosperidade brilhante e atraiu fações que lutam pelo seu controlo. Sob a fachada glamorosa escondem-se segredos e conspirações, e essa tensão entre beleza e corrupção move toda a história.'), ('p', 'Assume o papel de um detetive outrora famoso que regressa à cidade e se junta a companheiros com capacidades e personalidades únicas. A cobertura prévia refere também um motivo pessoal: investigar a morte súbita de um irmão ou irmã, enquanto casos de rua, recompensas e eventos locais preenchem as horas entre investigações principais. Figuras de contos de fadas andam por estas ruas como pessoas reais, dando a Silvernia um sabor diferente das capitais de fantasia habituais.'), ('h2', 'Investigação primeiro: pistas, quadros de provas e dedução'), ('p', 'O que distingue Silver Palace de outros RPG em mundo aberto é que investigar não é enfeite de cinemáticas, é o ciclo central. Explora distritos, recolhe pistas em cenas de crime, interroga testemunhas e suspeitos e reconstrói os acontecimentos com puzzles de dedução antes de enfrentar quem preferia o caso fechado. O conteúdo inicial inclui o primeiro capítulo completo, Cinderella to Ashes, com três distritos exploráveis, missões pessoais e minijogos.'), ('p', 'Essa estrutura agradará aos fãs de jogos de puzzle grátis e objetos escondidos, onde se avança reparando no que os outros não veem. Para aquecer no navegador, experimente {game:escape-room-mysteries|Escape Room Mysteries}, teste o olhar em {game:riddle-relics-clue-seek|Riddle Relics: Clue Seek} ou procure objetos escondidos em {game:hidden-treasure|Hidden Treasure}: jogos grátis online sem download, prontos em segundos enquanto Silver Palace instala.'), ('h2', 'Combate em tempo real com troca de personagem'), ('p', 'Quando a dedução termina, começa a ação. Silver Palace oferece combate em tempo real com troca de personagem, estilos variados e mecânicas dinâmicas, com uma equipa cujas capacidades se combinam. As antevisões destacam assaltos táticos, aparos e execuções: contam o ritmo e a composição da equipa, não carregar num só botão. Como a cidade é totalmente aberta, exploração e combate partilham as mesmas ruas sem ecrãs de carregamento a quebrar o ambiente.'), ('p', 'O Unreal Engine 5 faz aqui um grande trabalho: ruas vitorianas, candeeiros, nevoeiro e fachadas ornamentadas aproveitam a iluminação moderna, e a Elementa aposta numa narrativa cinematográfica. A contrapartida é o tamanho do download, precisamente a razão pela qual os jogos instantâneos de navegador continuam tão populares ao lado dos grandes lançamentos. Ambos os formatos convivem hoje muito bem na semana de um jogador.'), ('h2', 'Recompensas de lançamento: 146 sorteios, Cynthia II e um código'), ('p', 'A Elementa quer uma semana de lançamento gratificante. Entre bónus diários e eventos, os jogadores podem ganhar até ao equivalente a 146 sorteios, receber Cynthia II de cinco estrelas com o seu Motive exclusivo e resgatar o código SILVERPALACE1214, válido de 14 a 21 de dezembro às 23:59 UTC+8 segundo a antevisão oficial. Também haverá eventos presenciais e colaborações em vários países durante o lançamento.'), ('p', 'Um conselho amigo vale para qualquer lançamento assim, por generoso que seja: os sorteios grátis abundam no início e escasseiam depois, por isso gaste-os em personagens de que goste mesmo de jogar. A história de detetives é o coração de Silver Palace. E para jogar sem pressão de gasto, os nossos 120 jogos grátis online na GoPlayNova continuam disponíveis instantaneamente, sem conta.'), ('h2', 'Porque importam 35 milhões de pré-registos'), ('p', 'Pré-registos são marketing, mas 35 milhões mudam um lançamento: servidores cheios, avalanche de guias e vídeos e pressão imediata para manter o ritmo de conteúdo depois de 24 de janeiro. Também confirma a tendência do mês: jogos gratuitos com identidade forte, cidade de detetives, puzzle acolhedor ou arena de navegador, já rivalizam com lançamentos tradicionais pela atenção, sobretudo no telemóvel.'), ('p', 'Para a indústria, Silver Palace assinala outra vez a deslocação para jogos gratuitos para começar e feitos para serem habitados. Para os jogadores a pergunta é mais simples: Silvernia merece as suas noites de dezembro? Entre a atmosfera vitoriana, os casos e um pacote generoso, para os amantes de mistério a resposta parece sim. E para um caso de cinco minutos, os nossos {cat:hidden-object|jogos de objetos escondidos grátis} e {cat:puzzle|jogos de puzzle grátis} estão sempre a um toque.'), ('h2', 'Perguntas frequentes sobre Silver Palace'), ('h3', 'Quando lançou Silver Palace e em que plataformas?'), ('p', 'Silver Palace lançou mundialmente a 14 de dezembro de 2026 às 11:00 UTC+8 para Android, iOS, PC e PlayStation 5. A versão Burned to Cinders dura até 24 de janeiro de 2027.'), ('h3', 'Silver Palace é grátis?'), ('p', 'Sim, é um RPG de ação gratuito com compras opcionais. Os eventos de lançamento oferecem até 146 sorteios, Cynthia II de cinco estrelas e o seu Motive exclusivo através de bónus e eventos.'), ('h3', 'Que tipo de jogo é Silver Palace?'), ('p', 'Um ARPG de detetives em mundo aberto em Unreal Engine 5: explore Silvernia, investigue casos, recolha pistas, resolva puzzles de dedução e lute em tempo real trocando de personagem.'), ('h3', 'Onde jogo grátis a detetives agora mesmo?'), ('p', 'Aqui na GoPlayNova: {game:escape-room-mysteries|Escape Room Mysteries}, {game:difference-detective-world-wonders|Difference Detective} e centenas de jogos grátis online, sem download nem conta.')]}}},
 {'slug': 'browser-games-comeback-december-2026-html5',
  'date': '2026-12-13',
