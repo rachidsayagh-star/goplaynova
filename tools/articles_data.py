@@ -15,7 +15,847 @@
 # Body blocks: ("h2", text) / ("p", text). Inline internal links:
 #   {game:<slug>|<label>}  {cat:<slug>|<label>}  {articles|<label>}
 # Arabic copy is Fusha (owner order). No invented statistics or fake news.
-ARTICLES = [{'date': '2026-12-14',
+ARTICLES = [
+{'date': '2026-12-14',
+ 'hero': 'fortnite-infinite-season-1-barrier-bay-hero-art.webp',
+ 'hero_kind': 'generated',
+ 'i18n': {'ar': {'body': [('p',
+                           'يُعدّ Fortnite Infinite الموسم الأول أكبر إعادة إطلاق منحتها شركة Epic '
+                           'Games للعبة الباتل رويال منذ سنوات، وقد جاء بأرقام توازي حجمه. انطلق '
+                           'العصر الجديد يوم السبت 5 ديسمبر 2026 مع التحديث v44.00، مباشرة بعد أن '
+                           'أنهى الحدث المباشر Out of Time الفصل السابع. وتقول Epic إن أكثر من 19 '
+                           'مليون لاعب كانوا داخل اللعبة في الوقت نفسه خلال تلك الخاتمة، فيما '
+                           'قدّرت أدوات التتبع الذروة بنحو 19.4 مليون لاعب متزامن، وهو أكبر جمهور '
+                           'مباشر في تاريخ Fortnite متجاوزا أرقام الأحداث السابقة. ولكل من يتابع '
+                           'الألعاب الرائجة وألعاب الباتل رويال والألعاب المجانية عبر الإنترنت، '
+                           'هذه هي قصة ديسمبر 2026.'),
+                          ('p',
+                           'ويكمن التغيير الأبرز في الاسم نفسه؛ فلا يوجد فصل ثامن، إذ تسمّي Epic '
+                           'هذا العصر Fortnite Infinite، وهو مبني على فكرة بسيطة واحدة: الفوز في '
+                           'مباراة لم يعد ينهي قصتك. وحول هذه الفكرة تدور خريطة جديدة كليا اسمها '
+                           'Barrier Bay، ونمط Zero Build بمنظور الشخص الأول، وتذكرة معركة جديدة، '
+                           'وخزانة أزياء تنتقل بكاملها، فلا يخسر اللاعبون شيئا مما يملكونه. وبعد '
+                           'أسبوع ونصف من الإطلاق، ومع تطبيق أول تحديث للتوازن في 10 ديسمبر، بات '
+                           'واضحا ما ينجح فيه النظام الجديد وما يحتاج إلى مزيد من الضبط.'),
+                          ('h2', 'خاتمة قياسية: حدث Out of Time وكشف هوية Captain X'),
+                          ('p',
+                           'انتهى الفصل السابع أمام ذلك الحشد القياسي؛ فقد أُقيم حدث Out of Time '
+                           'في 5 ديسمبر، وفتحت أبوابه عند الساعة 1:20 ظهرا بتوقيت شرق الولايات '
+                           'المتحدة وبدأ العرض عند الثانية، وكان محوره كشف قناع Captain X ليتبين '
+                           'أنه المغني Drake الذي قدّم فقرة قصيرة داخل الحدث. كان ذلك مسرحا على '
+                           'طريقة Fortnite الخالصة، نصف حفل موسيقي ونصف خاتمة موسم، وقد نجح، إذ '
+                           'تجاوزت الذروة المُعلنة البالغة أكثر من 19 مليون لاعب متزامن ذروة عام '
+                           '2024 البالغة نحو 14.3 مليون، وحدث Travis Scott الشهير عام 2020 الذي '
+                           'جمع 12 مليونا.'),
+                          ('p',
+                           'وبعد العرض توقفت الخوادم لإجراء التحديث، وافتُتح الموسم الأول في مساء '
+                           'اليوم نفسه. وشهدت ليلة الإطلاق طوابير تسجيل دخول طويلة كالمعتاد في حدث '
+                           'بهذا الحجم، لكن الموسم استقر في الأيام التالية بما يكفي لتبدأ Epic '
+                           'أنشطتها الموضوعية الأولى: حدث نقاط خبرة مضاعفة في نمط منظور الشخص '
+                           'الأول يوم 11 ديسمبر، وأول فعاليات Infinite Hours في 12 ديسمبر. بعبارة '
+                           'أخرى، لم يكن هذا مجرد محتوى جديد عابر، بل إعادة إطلاق كاملة موقوتة مع '
+                           'موسم العطلات حين يملك ملايين اللاعبين وقت فراغ وأجهزة جديدة.'),
+                          ('h2', 'جولات Infinite: الفوز في مباراة يبدأ المباراة التالية'),
+                          ('p',
+                           'تمنح الآلية الأساسية العصر الجديد اسمه؛ فإذا فزت في مباراة باتل رويال '
+                           'تصبح Infinite، وبدلا من العودة إلى الردهة بانتصار لا يتبعه شيء، تهبط '
+                           'مباشرة في مباراة جارية بالفعل محتفظا بعتادك الفائز وحاصلا على درع '
+                           'إضافي. وكل فوز لاحق يرفع مستواك، وتستمر الجولة حتى يقضي عليك لاعب آخر '
+                           'فتنتهي السلسلة ويصبح الصياد هو العنوان الرئيس. ومن يفضّل الاستراحة '
+                           'يستطيع العودة إلى الردهة ومتابعة جولته لاحقا دون أن يفقد تقدمه.'),
+                          ('p',
+                           'إنها لمسة ذكية على صيغة بدأت تبدو متوقعة؛ فكل ردهة صارت تحمل قصة، إذ '
+                           'يمثّل اللاعب صاحب السلسلة الطويلة جائزة وتهديدا في آن واحد، والقضاء '
+                           'عليه يمنح مكافآت ومظاهر حتى لو لم تكن في جولة بنفسك. وقد ضبطت Epic '
+                           'النظام مرة بالفعل، إذ تفيد التقارير منذ 7 ديسمبر بأن مباريات الفردي '
+                           'والثنائي تضم فريقين من نوع Infinite كحد أقصى، لتبقى الجولات نادرة بما '
+                           'يكفي لتشعر بتميزها. وإذا أعجبك توتر «الفائز يبقى» بجرعات أصغر، فإن '
+                           '{cat:arcade|ألعاب الأركيد المجانية} مثل {game:snake-arena|Snake Arena} '
+                           'و{game:territory-io-arena|Territory.io Arena} تمنحك إثارة آخر لاعب '
+                           'صامد نفسها في متصفحك ودون أي تنزيل.'),
+                          ('h2', 'Barrier Bay: خريطة جديدة قد تنقسم فيها العاصفة إلى منطقتين'),
+                          ('p',
+                           'خريطة الموسم الأول هي Barrier Bay، وتصفها Epic بأنها أراضٍ زراعية '
+                           'وبلدات ساحلية وتضاريس مشبعة بمادة Slurp تتجمع حول بحيرة واسعة، تحيط '
+                           'بها الجبال في الأفق وجدار عملاق عند حافة قارة مجهولة. وما وراء ذلك '
+                           'الجدار لغز في الوقت الحالي بحسب Epic، ما يوحي بقوة بأن الخريطة ستتغير '
+                           'خلال الموسم. وقد رُصدت أربعة عشر موقعا مسمى على الخريطة داخل اللعبة، '
+                           'تمزج مستوطنات ساحلية بأراضٍ زراعية مفتوحة تكافئ تخطيط التنقل أكثر من '
+                           'سرعة البناء وحدها.'),
+                          ('p',
+                           'أما أجرأ أفكار الخريطة فهي العاصفة نفسها؛ ففي نمطي الفردي والثنائي قد '
+                           'تنقسم الجزيرة عشوائيا إلى مناطق آمنة منفصلة، لكل منها فائزها الخاص. '
+                           'يهاجم هذا التغيير الواحد أقدم مشكلة في تصميم الباتل رويال: قمع نهاية '
+                           'اللعبة المتوقع حيث ينتهي الجميع في الدائرة نفسها. فالمناطق المنقسمة '
+                           'تعني نهايات أكثر وفائزين أكثر ووقتا ضائعا أقل لمن يهبط بعيدا عن '
+                           'الأحداث. ومع أسلحة من فئة Infinite مخبأة في خزائن وأبراج خاصة، صُممت '
+                           'Barrier Bay لتجعل كل مباراة مختلفة، وهو بالضبط ما تحتاجه لعبة في عامها '
+                           'التاسع.'),
+                          ('h2', 'نمط منظور الشخص الأول وأسلحة جديدة وتذكرة المعركة'),
+                          ('p',
+                           'لأول مرة تصبح الباتل رويال بمنظور الشخص الأول بالكامل في نمط محدود '
+                           'الوقت: قائمة Zero Build من مئة لاعب تدور فيها كل المواجهات على مستوى '
+                           'العين ويظهر سلاحك أمامك مباشرة. إنه رد مباشر على طلبات اللاعبين منذ '
+                           'سنوات، ويغيّر إحساس Fortnite تماما ليقترب من ألعاب التصويب التقليدية، '
+                           'حيث يهم التمركز والتصويب أكثر من سرعة التحرير. وحول هذا النمط أضاف '
+                           'التحديث v44.00 تشكيلة أسلحة جديدة وردت في ملاحظات Epic، منها Stampede '
+                           'SMG الذي يعيد التلقيم أثناء الركض، وبندقية Knock Tally الأوتوماتيكية '
+                           'بالكامل، وبندقية Shatterpoint التي ترتد طلقاتها، وبندقية Wall Warden '
+                           'DMR بمنظار حراري، إضافة إلى مطرقة Stormbreaker الخاصة بـ Thor كسلاح '
+                           'أسطوري وعشر عائلات جديدة من كائنات Sprites لجمعها.'),
+                          ('p',
+                           'تكلّف تذكرة معركة الموسم الأول 800 من عملة V-Bucks، أو تأتي مع اشتراك '
+                           'Fortnite Crew، وتعيد إليك ما يصل إلى 800 أثناء اللعب بما يكفي لتمويل '
+                           'التذكرة التالية. وتضم ثمانية أزياء جديدة يتقدمها Doomsday Thor '
+                           'وShakira والمسعفة Rosie القابلة للتخصيص التي تُفتح فورا. ويفيد منقّبو '
+                           'البيانات بأن الموسم يمتد حتى مطلع مارس 2027، غير أن Epic لم تؤكد تاريخ '
+                           'الانتهاء، فتعامل مع هذا التوقيت بوصفه تقديرا. وبالنظر إلى الأمام، أكدت '
+                           'Epic في حفل The Game Awards أن سلسلة Final Fantasy VII Remake قادمة '
+                           'إلى Fortnite في عام 2027، ويُفاد بأن Fortnite OG سيعود في أواخر 2027، '
+                           'وهو جدول مصمم لإبقاء عصر Infinite مشغولا طوال العام.'),
+                          ('h2', 'لماذا أعادت Epic ابتكار Fortnite الآن: السوق خلف القرار'),
+                          ('p',
+                           'التوقيت ليس صدفة؛ فتصنيفات شركة Newzoo لشهر نوفمبر 2026 تُظهر Fortnite '
+                           'ما تزال في قمة ألعاب الحاسوب، الأولى في عدد المستخدمين النشطين شهريا '
+                           'وفي الإيرادات على الحاسوب، والثانية في المستخدمين النشطين على أجهزة '
+                           'الألعاب المنزلية خلف GTA VI التي أُطلقت حديثا، مدعومة بأقوى انطلاقة '
+                           'لموسم مصغر في نوفمبر منذ ثلاث سنوات. وفي الوقت نفسه تقدّر Newzoo أن '
+                           'إيرادات Fortnite على الحاسوب والأجهزة المنزلية في الولايات المتحدة '
+                           'وأوروبا تراجعت بنحو 16 بالمئة بين يناير وسبتمبر 2026. ببساطة: الجمهور '
+                           'ضخم، لكن الإنفاق لكل لاعب كان يتراجع، والعصر الجديد الجريء هو رد Epic '
+                           'على ذلك.'),
+                          ('p',
+                           'هذا النمط، جماهير ضخمة في الألعاب المجانية ومنافسة شرسة على الانتباه '
+                           'وإعادة ابتكار مستمرة، صار يعرّف الصناعة كلها من ألعاب الهاتف إلى '
+                           'بوابات المتصفح. وهو أيضا سبب نمو الألعاب الفورية المجانية؛ فاللاعبون '
+                           'يتوقعون أكثر فأكثر أن يبدؤوا اللعب في ثوانٍ على أي جهاز دون تثبيت أو '
+                           'طوابير. وبينما يحتاج Fortnite Infinite إلى تنزيل وحساب، يمكنك استكشاف '
+                           'مئات {articles|المقالات عن الألعاب} ولعب {cat:puzzle|ألعاب الألغاز '
+                           'المجانية} أو {game:monster-survivors|Monster Survivors} هنا على '
+                           'GoPlayNova فورا ومجانا بين جولاتك. درس ديسمبر 2026 واحد في كل مكان: '
+                           'الألعاب التي تحترم وقت اللاعبين هي التي تحتفظ بهم.'),
+                          ('h2', 'أسئلة شائعة عن Fortnite Infinite الموسم الأول'),
+                          ('h3', 'متى انطلق Fortnite Infinite الموسم الأول؟'),
+                          ('p',
+                           'انطلق Fortnite Infinite الموسم الأول يوم السبت 5 ديسمبر 2026 مع '
+                           'التحديث v44.00، بعد أن أنهى حدث Out of Time المباشر الفصل السابع أمام '
+                           'أكثر من 19 مليون لاعب متزامن بحسب Epic.'),
+                          ('h3', 'هل Fortnite Infinite هو الفصل الثامن نفسه؟'),
+                          ('p',
+                           'لا؛ فقد توقفت Epic عن ترقيم الفصول وتسمّي العصر الجديد Fortnite '
+                           'Infinite، لذا فالموسم الأول ليس الفصل الثامن رسميا وإن استخدمت بعض '
+                           'أدلة المعجبين هذا الاسم.'),
+                          ('h3', 'كيف تعمل جولات Infinite؟'),
+                          ('p',
+                           'إذا فزت في مباراة باتل رويال تصبح Infinite وتهبط في مباراة جارية '
+                           'بعتادك الفائز ودرع إضافي. وكل فوز يرفع مستواك، وتنتهي الجولة عندما '
+                           'يقضي عليك لاعب آخر.'),
+                          ('h3', 'كم تكلّف تذكرة معركة الموسم الأول ومتى تنتهي؟'),
+                          ('p',
+                           'تكلّف تذكرة المعركة 800 من عملة V-Bucks أو تأتي مع Fortnite Crew، '
+                           'وتعيد ما يصل إلى 800 أثناء اللعب. ويفيد منقّبو البيانات بانتهائها في '
+                           'مطلع مارس 2027، لكن Epic لم تؤكد التاريخ.')],
+                 'excerpt': 'توقفت Epic عن ترقيم الفصول: يقدّم Fortnite Infinite الموسم الأول '
+                            'جولات فوز متتالية وخريطة Barrier Bay ونمط منظور الشخص الأول، بعد '
+                            'خاتمة قياسية حضرها 19 مليون لاعب.',
+                 'seo_desc': 'انطلق Fortnite Infinite الموسم الأول في 5 ديسمبر 2026 بخريطة Barrier '
+                             'Bay وجولات الفوز المتتالية ونمط منظور الشخص الأول ورقم قياسي بلغ 19 '
+                             'مليون لاعب. كل الجديد مشروحا.',
+                 'seo_title': 'دليل Fortnite Infinite الموسم الأول: خريطة Barrier Bay وجولات '
+                              'Infinite وتذكرة المعركة | GoPlayNova',
+                 'title': 'فورتنايت إنفينيت الموسم الأول: خريطة باريير باي وجولات إنفينيت وإطلاق '
+                          'شاهده 19 مليون لاعب'},
+          'en': {'body': [('p',
+                           'Fortnite Infinite Season 1 is the biggest reset Epic Games has given '
+                           'its battle royale in years, and it arrived with numbers to match. The '
+                           'new era launched on Saturday 5 December 2026 with update v44.00, '
+                           'straight after the Out of Time live event closed Chapter 7. Epic says '
+                           'more than 19 million players were in the game at the same time during '
+                           'that finale, with trackers putting the peak at about 19.4 million '
+                           'concurrent players — the largest live audience in Fortnite history, '
+                           'ahead of the records set by earlier events. For fans of trending '
+                           'games, battle royale games and free online games alike, this is the '
+                           'story of December 2026.'),
+                          ('p',
+                           'The headline change is in the name itself. There is no Chapter 8: Epic '
+                           'calls this Fortnite Infinite, a new era built around one simple idea — '
+                           'winning a match no longer ends your story. Around that idea sit a '
+                           'brand-new map called Barrier Bay, a first-person Zero Build mode, a '
+                           'fresh Battle Pass and a locker that carries over in full, so nothing '
+                           'players owned was lost in the transition. A week and a half after '
+                           'launch, with the first balance hotfix already applied on 10 December, '
+                           'we can see clearly what the new formula does well and where it still '
+                           'needs tuning.'),
+                          ('h2', 'A record-breaking finale: Out of Time and the Captain X reveal'),
+                          ('p',
+                           'Chapter 7 ended in front of that record crowd. The Out of Time event '
+                           'ran on 5 December, with doors opening at 1:20 p.m. ET and the show '
+                           'starting at 2:00 p.m. ET, and its centrepiece was the unmasking of '
+                           'Captain X: the character was revealed to be Drake, who performed a '
+                           'short set inside the event. It was a very Fortnite piece of theatre — '
+                           'part concert, part season finale — and it worked, because the reported '
+                           'peak of more than 19 million concurrent players comfortably passed the '
+                           'roughly 14.3 million peak reported for 2024 and the famous 12 million '
+                           'of the Travis Scott event in 2020.'),
+                          ('p',
+                           'After the show, servers went down for the update and Season 1 opened '
+                           'later the same evening. Launch night brought the usual long login '
+                           'queues for an event of this size, but by the following days the season '
+                           'was stable enough for Epic to start running its first themed '
+                           'activities: a First Person Friday double-XP event on 11 December and '
+                           "the season's first Infinite Hours on 12 December. In other words, this "
+                           'was not a quiet content drop; it was a relaunch, timed for the holiday '
+                           'season when millions of players have free time and new hardware under '
+                           'the tree.'),
+                          ('h2', 'Infinite Runs: winning a match now starts the next one'),
+                          ('p',
+                           'The core mechanic gives the era its name. Win a Battle Royale match '
+                           'and you become an Infinite: instead of returning to the lobby with a '
+                           'Victory Royale and nothing else, you drop straight into a live match '
+                           'already in progress, keeping your winning loadout and gaining extra '
+                           'Shield. Every further win raises your Infinite Level, and the Run '
+                           'continues until another player eliminates you — at which point the '
+                           'streak ends and the hunter becomes the headline. Players who prefer a '
+                           'break can return to the lobby and continue the Run later without '
+                           'losing progress.'),
+                          ('p',
+                           'It is a clever twist on a format that had started to feel predictable. '
+                           'Every lobby now contains a story: an Infinite on a long streak is both '
+                           'a prize and a threat, and eliminating one earns cosmetics and rewards '
+                           'even if you are not on a Run yourself. Epic has already tuned the '
+                           'system once, with reports since 7 December that Solo and Duo matches '
+                           'hold at most two Infinite teams, keeping Runs rare enough to feel '
+                           'special. If you enjoy that escalating, winner-stays-on tension in '
+                           'smaller doses, arena-style {cat:arcade|free arcade games} such as '
+                           '{game:snake-arena|Snake Arena} and '
+                           '{game:territory-io-arena|Territory.io Arena} deliver a similar '
+                           'last-player-standing rush in your browser, with no download at all.'),
+                          ('h2', 'Barrier Bay: a new map where the Storm can split in two'),
+                          ('p',
+                           "Season 1's map is Barrier Bay, described by Epic as farmland, seaside "
+                           'towns and Slurp-soaked terrain gathered around a vast lake, with '
+                           'mountains on the horizon and a giant wall at the edge of an uncharted '
+                           "continent. What lies beyond that wall is, in Epic's words, a mystery "
+                           'for now, which strongly suggests the map will change across the '
+                           'season. Fourteen named locations have been reported from the in-game '
+                           'map, mixing coastal settlements with open farmland that rewards '
+                           'rotation planning over pure building speed.'),
+                          ('p',
+                           'The boldest map idea is the Storm itself. In Solos and Duos, the Storm '
+                           'can now split the island into separate safe zones at random, each '
+                           'producing its own winner. That single change attacks the oldest '
+                           'problem in battle royale design: the predictable late-game funnel '
+                           'where everyone ends up in the same circle. Split zones mean more '
+                           'endgames, more winners and far less dead time for players who land far '
+                           'from the action. Combined with Infinite-tier weapons hidden in '
+                           'Infinite Vaults and Towers, Barrier Bay is built to keep every match '
+                           'feeling different — exactly what a nine-year-old game needs.'),
+                          ('h2', 'First-person Zero Build, new weapons and the Battle Pass'),
+                          ('p',
+                           'For the first time, Battle Royale is fully first-person in a '
+                           'limited-time mode: a 100-player Zero Build queue where every fight '
+                           'happens at eye level and your weapon sits right in front of you. It is '
+                           'a direct answer to years of player requests, and it changes the feel '
+                           'of Fortnite completely — closer to a traditional shooter, with '
+                           'positioning and aim mattering more than editing speed. Around it, '
+                           "update v44.00 added a new weapon lineup reported from Epic's notes, "
+                           'including the Stampede SMG that reloads while sprinting, the fully '
+                           'automatic Knock Tally Shotgun, the ricocheting Shatterpoint Shotgun '
+                           "and the thermal-scoped Wall Warden DMR, plus Thor's Stormbreaker as a "
+                           'Mythic and ten new Sprite families to collect.'),
+                          ('p',
+                           'The Season 1 Battle Pass costs 800 V-Bucks — or comes with Fortnite '
+                           'Crew — and pays back up to 800 V-Bucks as you play, enough to fund the '
+                           'next pass. It carries eight new outfits led by Doomsday Thor, Shakira '
+                           'and the customisable Sprite medic Rosie, who unlocks instantly. Data '
+                           'miners report the season running until early March 2027, although Epic '
+                           'has not confirmed an end date, so treat that timing as an estimate. '
+                           'Looking further ahead, Epic confirmed at The Game Awards that the '
+                           'Final Fantasy VII Remake series comes to Fortnite in 2027, and '
+                           'Fortnite OG is reported to return in late 2027 — a calendar designed '
+                           'to keep the Infinite era busy all year.'),
+                          ('h2', 'Why Epic reinvented Fortnite now: the market behind the move'),
+                          ('p',
+                           "The timing is not an accident. Research firm Newzoo's November 2026 "
+                           'rankings show Fortnite still at the very top of PC gaming — number one '
+                           'in both monthly active users and revenue on PC, and number two in '
+                           'console active users behind the newly launched GTA VI — helped by its '
+                           'strongest November mini-season start in three years. At the same time, '
+                           "Newzoo estimates Fortnite's revenue across PC and console in the US "
+                           'and Europe fell about 16 percent between January and September 2026. '
+                           'In plain terms: the audience is enormous, but the money per player was '
+                           'slipping, and a bold new era is how Epic answers that.'),
+                          ('p',
+                           'That pattern — huge free-to-play audiences, fierce competition for '
+                           'attention, and constant reinvention — now defines the whole industry, '
+                           'from mobile hits to browser portals. It is also why free, instant '
+                           'games keep growing: players increasingly expect to start playing in '
+                           'seconds, on any device, without installs or queues. While Fortnite '
+                           'Infinite needs a download and an account, you can explore hundreds of '
+                           '{articles|gaming articles} and play {cat:puzzle|free puzzle games} or '
+                           '{game:monster-survivors|Monster Survivors} right here on GoPlayNova, '
+                           'instantly and free, between your Infinite Runs. The lesson of December '
+                           "2026 is the same everywhere: the games that respect players' time are "
+                           'the ones that keep them.'),
+                          ('h2', 'Fortnite Infinite Season 1: frequently asked questions'),
+                          ('h3', 'When did Fortnite Infinite Season 1 launch?'),
+                          ('p',
+                           'Fortnite Infinite Season 1 launched on Saturday 5 December 2026 with '
+                           'update v44.00, after the Out of Time live event ended Chapter 7 in '
+                           'front of more than 19 million concurrent players, according to Epic.'),
+                          ('h3', 'Is Fortnite Infinite the same as Chapter 8?'),
+                          ('p',
+                           'No. Epic has stopped numbering chapters and calls the new era Fortnite '
+                           'Infinite, so Season 1 is not officially Chapter 8, even though some '
+                           'fan guides use that label.'),
+                          ('h3', 'How do Infinite Runs work?'),
+                          ('p',
+                           'Win a Battle Royale match and you become an Infinite, dropping into a '
+                           'live match with your winning loadout and extra Shield. Each win raises '
+                           'your Infinite Level, and the Run ends when another player eliminates '
+                           'you.'),
+                          ('h3',
+                           'How much does the Season 1 Battle Pass cost, and when does it end?'),
+                          ('p',
+                           'The Battle Pass costs 800 V-Bucks, or comes with Fortnite Crew, and '
+                           'returns up to 800 V-Bucks as you play. Data miners report an end in '
+                           'early March 2027, but Epic has not confirmed the date.')],
+                 'excerpt': 'Epic has stopped numbering chapters: Fortnite Infinite Season 1 '
+                            'replaces the old formula with win-streak Infinite Runs, the Barrier '
+                            'Bay map and a first-person mode, after a record-breaking '
+                            '19-million-player finale.',
+                 'seo_desc': 'Fortnite Infinite Season 1 launched on 5 December 2026 with the '
+                             'Barrier Bay map, win-streak Infinite Runs, first-person Zero Build '
+                             'and a record 19 million players. Everything new, explained.',
+                 'seo_title': 'Fortnite Infinite Season 1 Guide: Barrier Bay Map, Infinite Runs, '
+                              'Battle Pass | GoPlayNova',
+                 'title': 'Fortnite Infinite Season 1: Barrier Bay, Infinite Runs and the '
+                          '19-Million-Player Launch'},
+          'es': {'body': [('p',
+                           'Fortnite Infinite Temporada 1 es el mayor reinicio que Epic Games ha '
+                           'dado a su battle royale en años, y llegó con cifras a la altura. La '
+                           'nueva era comenzó el sábado 5 de diciembre de 2026 con la '
+                           'actualización v44.00, justo después de que el evento en directo Out of '
+                           'Time cerrara el Capítulo 7. Epic afirma que más de 19 millones de '
+                           'jugadores estaban en el juego a la vez durante ese final, con los '
+                           'rastreadores situando el pico en unos 19,4 millones de jugadores '
+                           'simultáneos, la mayor audiencia en directo de la historia de Fortnite. '
+                           'Para los fans de los juegos de tendencia, el battle royale y los '
+                           'juegos gratuitos en línea, esta es la historia de diciembre de 2026.'),
+                          ('p',
+                           'El cambio principal está en el nombre: no hay Capítulo 8. Epic llama a '
+                           'esta era Fortnite Infinite, construida sobre una idea sencilla: ganar '
+                           'una partida ya no termina tu historia. A su alrededor giran un mapa '
+                           'completamente nuevo llamado Barrier Bay, un modo Zero Build en primera '
+                           'persona, un nuevo Pase de batalla y una taquilla que se traslada '
+                           'íntegra, para que nadie pierda lo que tenía. Semana y media después '
+                           'del lanzamiento, con el primer parche de equilibrio aplicado el 10 de '
+                           'diciembre, ya se ve qué hace bien la nueva fórmula y qué necesita '
+                           'ajustes.'),
+                          ('h2', 'Un final de récord: Out of Time y la revelación de Captain X'),
+                          ('p',
+                           'El Capítulo 7 terminó ante esa multitud récord. El evento Out of Time '
+                           'se celebró el 5 de diciembre, con puertas a la 1:20 p. m. ET y '
+                           'espectáculo a las 2:00 p. m. ET, y su momento central fue '
+                           'desenmascarar a Captain X: era Drake, que ofreció una breve actuación '
+                           'dentro del evento. Fue teatro muy Fortnite, mitad concierto y mitad '
+                           'final de temporada, y funcionó: el pico reportado de más de 19 '
+                           'millones de jugadores simultáneos superó con claridad los cerca de '
+                           '14,3 millones de 2024 y los famosos 12 millones del evento de Travis '
+                           'Scott en 2020.'),
+                          ('p',
+                           'Tras el espectáculo, los servidores cerraron para la actualización y '
+                           'la Temporada 1 abrió esa misma noche. La noche de lanzamiento trajo '
+                           'las habituales colas de acceso de un evento así, pero la temporada se '
+                           'estabilizó pronto y Epic empezó sus primeras actividades: un First '
+                           'Person Friday de doble XP el 11 de diciembre y las primeras Infinite '
+                           'Hours el 12 de diciembre. No fue un simple contenido nuevo, sino un '
+                           'relanzamiento pensado para las fiestas, cuando millones de jugadores '
+                           'tienen tiempo libre y hardware nuevo.'),
+                          ('h2', 'Infinite Runs: ganar una partida ahora empieza la siguiente'),
+                          ('p',
+                           'La mecánica central da nombre a la era. Gana una partida de Battle '
+                           'Royale y te conviertes en un Infinite: en lugar de volver al lobby con '
+                           'un Victory Royale y nada más, caes directamente en una partida ya en '
+                           'curso con tu equipamiento ganador y escudo extra. Cada victoria '
+                           'adicional sube tu nivel Infinite, y la racha continúa hasta que otro '
+                           'jugador te elimina. Quien prefiera descansar puede volver al lobby y '
+                           'seguir su racha más tarde sin perder progreso.'),
+                          ('p',
+                           'Es un giro inteligente para un formato que empezaba a ser previsible: '
+                           'cada lobby contiene ahora una historia, porque un Infinite en racha '
+                           'larga es premio y amenaza a la vez, y eliminarlo da recompensas aunque '
+                           'no estés en racha. Epic ya ajustó el sistema, con un máximo de dos '
+                           'equipos Infinite por partida en Solo y Dúos desde el 7 de diciembre '
+                           'según los informes, para que las rachas sigan siendo especiales. Si te '
+                           'gusta esa tensión de «el ganador se queda» en dosis pequeñas, los '
+                           '{cat:arcade|juegos arcade gratuitos} como {game:snake-arena|Snake '
+                           'Arena} y {game:territory-io-arena|Territory.io Arena} ofrecen la misma '
+                           'emoción del último en pie en tu navegador, sin descargas.'),
+                          ('h2', 'Barrier Bay: un mapa donde la Tormenta puede dividirse en dos'),
+                          ('p',
+                           'El mapa de la Temporada 1 es Barrier Bay, descrito por Epic como '
+                           'tierras de cultivo, pueblos costeros y terreno empapado de Slurp '
+                           'alrededor de un enorme lago, con montañas en el horizonte y un muro '
+                           'gigante al borde de un continente inexplorado. Lo que hay tras ese '
+                           'muro es, en palabras de Epic, un misterio por ahora, lo que sugiere '
+                           'que el mapa cambiará durante la temporada. Se han reportado catorce '
+                           'lugares con nombre en el mapa del juego, mezclando asentamientos '
+                           'costeros con campos abiertos que premian planificar rotaciones más que '
+                           'la pura velocidad de construcción.'),
+                          ('p',
+                           'La idea más audaz es la propia Tormenta: en Solo y Dúos puede dividir '
+                           'la isla en zonas seguras separadas al azar, cada una con su propio '
+                           'ganador. Ese único cambio ataca el problema más viejo del battle '
+                           'royale, el embudo previsible del final donde todos acaban en el mismo '
+                           'círculo. Las zonas divididas significan más finales, más ganadores y '
+                           'menos tiempo muerto para quien cae lejos de la acción. Con armas de '
+                           'nivel Infinite escondidas en bóvedas y torres especiales, Barrier Bay '
+                           'está diseñado para que cada partida se sienta distinta, justo lo que '
+                           'necesita un juego de nueve años.'),
+                          ('h2',
+                           'Zero Build en primera persona, armas nuevas y el Pase de batalla'),
+                          ('p',
+                           'Por primera vez, el Battle Royale es totalmente en primera persona en '
+                           'un modo por tiempo limitado: una cola Zero Build de 100 jugadores '
+                           'donde cada combate ocurre a la altura de los ojos y tu arma está justo '
+                           'frente a ti. Es la respuesta directa a años de peticiones y cambia por '
+                           'completo la sensación de Fortnite, más cercana a un shooter clásico '
+                           'donde la posición y la puntería importan más que la velocidad de '
+                           'edición. A su alrededor, la v44.00 añadió una nueva gama de armas '
+                           'según las notas de Epic: el Stampede SMG que recarga mientras corres, '
+                           'la escopeta automática Knock Tally, la Shatterpoint cuyos perdigones '
+                           'rebotan y el DMR Wall Warden con mira térmica, además del Stormbreaker '
+                           'de Thor como Mítica y diez nuevas familias de Sprites para '
+                           'coleccionar.'),
+                          ('p',
+                           'El Pase de batalla de la Temporada 1 cuesta 800 V-Bucks —o viene con '
+                           'Fortnite Crew— y devuelve hasta 800 V-Bucks jugando, suficiente para '
+                           'financiar el siguiente. Incluye ocho atuendos nuevos liderados por '
+                           'Doomsday Thor, Shakira y la médica Sprite personalizable Rosie, que se '
+                           'desbloquea al instante. Los mineros de datos sitúan el fin de '
+                           'temporada a principios de marzo de 2027, aunque Epic no ha confirmado '
+                           'fecha, así que tómalo como estimación. Más adelante, Epic confirmó en '
+                           'The Game Awards que la serie Final Fantasy VII Remake llega a Fortnite '
+                           'en 2027, y Fortnite OG volvería a finales de 2027: un calendario '
+                           'pensado para mantener ocupada la era Infinite todo el año.'),
+                          ('h2',
+                           'Por qué Epic reinventa Fortnite ahora: el mercado detrás de la '
+                           'decisión'),
+                          ('p',
+                           'El momento no es casualidad. Los rankings de noviembre de 2026 de la '
+                           'firma Newzoo mantienen a Fortnite en lo más alto del juego en PC '
+                           '—número uno en usuarios activos mensuales e ingresos en PC, y número '
+                           'dos en usuarios activos en consola tras el recién lanzado GTA VI— '
+                           'impulsado por su mejor arranque de minitemporada de noviembre en tres '
+                           'años. Al mismo tiempo, Newzoo estima que los ingresos de Fortnite en '
+                           'PC y consola en EE. UU. y Europa cayeron alrededor de un 16 por ciento '
+                           'entre enero y septiembre de 2026. En resumen: la audiencia es enorme, '
+                           'pero el gasto por jugador bajaba, y una era nueva y atrevida es la '
+                           'respuesta de Epic.'),
+                          ('p',
+                           'Ese patrón —audiencias free-to-play gigantes, competencia feroz por la '
+                           'atención y reinvención constante— define hoy toda la industria, de los '
+                           'éxitos móviles a los portales de navegador. También explica por qué '
+                           'crecen los juegos gratuitos e instantáneos: los jugadores esperan '
+                           'empezar en segundos, en cualquier dispositivo, sin instalaciones ni '
+                           'colas. Fortnite Infinite necesita descarga y cuenta, pero puedes '
+                           'explorar cientos de {articles|artículos de juegos} y jugar a '
+                           '{cat:puzzle|juegos de puzles gratuitos} o a '
+                           '{game:monster-survivors|Monster Survivors} aquí en GoPlayNova, al '
+                           'instante y gratis, entre tus Infinite Runs. La lección de diciembre de '
+                           '2026 es la misma en todas partes: los juegos que respetan el tiempo '
+                           'del jugador son los que lo conservan.'),
+                          ('h2', 'Fortnite Infinite Temporada 1: preguntas frecuentes'),
+                          ('h3', '¿Cuándo salió Fortnite Infinite Temporada 1?'),
+                          ('p',
+                           'Fortnite Infinite Temporada 1 salió el sábado 5 de diciembre de 2026 '
+                           'con la actualización v44.00, tras el evento Out of Time que cerró el '
+                           'Capítulo 7 ante más de 19 millones de jugadores simultáneos, según '
+                           'Epic.'),
+                          ('h3', '¿Fortnite Infinite es el Capítulo 8?'),
+                          ('p',
+                           'No. Epic dejó de numerar capítulos y llama a la nueva era Fortnite '
+                           'Infinite, así que la Temporada 1 no es oficialmente el Capítulo 8, '
+                           'aunque algunas guías de fans usen ese nombre.'),
+                          ('h3', '¿Cómo funcionan las Infinite Runs?'),
+                          ('p',
+                           'Gana una partida de Battle Royale y te conviertes en un Infinite, '
+                           'cayendo en una partida en curso con tu equipamiento ganador y escudo '
+                           'extra. Cada victoria sube tu nivel, y la racha termina cuando otro '
+                           'jugador te elimina.'),
+                          ('h3',
+                           '¿Cuánto cuesta el Pase de batalla de la Temporada 1 y cuándo termina?'),
+                          ('p',
+                           'El Pase cuesta 800 V-Bucks, o viene con Fortnite Crew, y devuelve '
+                           'hasta 800 V-Bucks jugando. Los mineros de datos apuntan a principios '
+                           'de marzo de 2027, pero Epic no ha confirmado la fecha.')],
+                 'excerpt': 'Epic deja de numerar capítulos: Fortnite Infinite Temporada 1 apuesta '
+                            'por las Infinite Runs, el mapa Barrier Bay y la primera persona, tras '
+                            'un final récord de 19 millones de jugadores.',
+                 'seo_desc': 'Fortnite Infinite Temporada 1 llegó el 5 de diciembre de 2026 con el '
+                             'mapa Barrier Bay, las Infinite Runs, Zero Build en primera persona y '
+                             'un récord de 19 millones de jugadores. Todo lo nuevo, explicado.',
+                 'seo_title': 'Guía de Fortnite Infinite Temporada 1: mapa Barrier Bay, Infinite '
+                              'Runs, Pase de batalla | GoPlayNova',
+                 'title': 'Fortnite Infinite Temporada 1: Barrier Bay, Infinite Runs y un '
+                          'lanzamiento de 19 millones de jugadores'},
+          'fr': {'body': [('p',
+                           "Fortnite Infinite Saison 1 est le plus grand redémarrage qu'Epic Games "
+                           'ait offert à son battle royale depuis des années, et les chiffres sont '
+                           'à la hauteur. La nouvelle ère a débuté le samedi 5 décembre 2026 avec '
+                           "la mise à jour v44.00, juste après l'événement en direct Out of Time "
+                           'qui a fermé le Chapitre 7. Epic annonce plus de 19 millions de joueurs '
+                           'connectés en même temps pendant cette finale, les traqueurs estimant '
+                           'le pic à environ 19,4 millions de joueurs simultanés — le plus grand '
+                           "public en direct de l'histoire de Fortnite. Pour les fans de jeux "
+                           "tendance, de battle royale et de jeux gratuits en ligne, c'est "
+                           "l'histoire de décembre 2026."),
+                          ('p',
+                           "Le changement principal est dans le nom : il n'y a pas de Chapitre 8. "
+                           "Epic appelle cette ère Fortnite Infinite, construite autour d'une idée "
+                           'simple — gagner une partie ne met plus fin à votre histoire. Autour '
+                           "d'elle gravitent une toute nouvelle carte, Barrier Bay, un mode Zero "
+                           'Build à la première personne, un nouveau Passe de combat et un casier '
+                           'transféré intégralement, pour que personne ne perde ses objets. Une '
+                           'semaine et demie après le lancement, avec un premier correctif '
+                           "d'équilibrage dès le 10 décembre, on voit déjà ce que la formule "
+                           'réussit et ce qui demande encore des réglages.'),
+                          ('h2', 'Une finale record : Out of Time et la révélation de Captain X'),
+                          ('p',
+                           "Le Chapitre 7 s'est terminé devant cette foule record. L'événement Out "
+                           'of Time a eu lieu le 5 décembre, portes ouvertes à 13 h 20 ET et '
+                           'spectacle à 14 h ET, avec pour pièce centrale le démasquage de Captain '
+                           "X : c'était Drake, qui a donné un court concert dans l'événement. Du "
+                           'théâtre très Fortnite, mi-concert mi-finale de saison, et cela a '
+                           'fonctionné : le pic rapporté de plus de 19 millions de joueurs '
+                           'simultanés dépasse nettement les quelque 14,3 millions de 2024 et les '
+                           "célèbres 12 millions de l'événement Travis Scott en 2020."),
+                          ('p',
+                           'Après le spectacle, les serveurs ont fermé pour la mise à jour et la '
+                           'Saison 1 a ouvert le soir même. La nuit de lancement a connu les '
+                           "habituelles files d'attente pour un événement de cette taille, mais la "
+                           "saison s'est stabilisée assez vite pour qu'Epic lance ses premières "
+                           'animations : une First Person Friday à double XP le 11 décembre et les '
+                           "premières Infinite Hours le 12 décembre. Ce n'était donc pas un simple "
+                           'ajout de contenu, mais un relancement calé sur les fêtes, quand des '
+                           'millions de joueurs ont du temps libre et du nouveau matériel.'),
+                          ('h2', 'Infinite Runs : gagner une partie lance désormais la suivante'),
+                          ('p',
+                           "La mécanique centrale donne son nom à l'ère. Gagnez une partie de "
+                           'Battle Royale et vous devenez un Infinite : au lieu de retourner au '
+                           "salon avec un Victory Royale et rien d'autre, vous atterrissez "
+                           'directement dans une partie déjà en cours, avec votre équipement '
+                           'gagnant et du bouclier supplémentaire. Chaque victoire suivante '
+                           "augmente votre niveau Infinite, et la série continue jusqu'à ce qu'un "
+                           'autre joueur vous élimine. Ceux qui préfèrent une pause peuvent '
+                           'revenir au salon et reprendre leur série plus tard sans perdre leur '
+                           'progression.'),
+                          ('p',
+                           "C'est une idée maligne pour un format devenu prévisible : chaque salon "
+                           'contient désormais une histoire, car un Infinite en longue série est à '
+                           "la fois un prix et une menace, et l'éliminer rapporte des récompenses "
+                           'même sans être soi-même en série. Epic a déjà ajusté le système, avec '
+                           'au maximum deux équipes Infinite par partie Solo ou Duo depuis le 7 '
+                           'décembre selon les rapports, pour garder les séries assez rares. Si '
+                           'cette tension du « le vainqueur reste » vous plaît en plus petites '
+                           "doses, les {cat:arcade|jeux d'arcade gratuits} comme "
+                           '{game:snake-arena|Snake Arena} et '
+                           '{game:territory-io-arena|Territory.io Arena} offrent le même frisson '
+                           'du dernier survivant dans votre navigateur, sans aucun '
+                           'téléchargement.'),
+                          ('h2', 'Barrier Bay : une carte où la Tempête peut se diviser en deux'),
+                          ('p',
+                           "La carte de la Saison 1 s'appelle Barrier Bay : des terres agricoles, "
+                           "des villes côtières et un terrain imbibé de Slurp autour d'un vaste "
+                           "lac, avec des montagnes à l'horizon et un mur géant au bord d'un "
+                           'continent inexploré. Ce qui se cache derrière ce mur reste, selon '
+                           "Epic, un mystère pour l'instant, ce qui suggère fortement que la carte "
+                           'évoluera pendant la saison. Quatorze lieux nommés ont été repérés sur '
+                           'la carte en jeu, mêlant villages côtiers et plaines ouvertes qui '
+                           'récompensent la planification des rotations plus que la seule vitesse '
+                           'de construction.'),
+                          ('p',
+                           "L'idée la plus audacieuse concerne la Tempête elle-même : en Solo et "
+                           "en Duo, elle peut désormais diviser l'île en zones sûres séparées, "
+                           "chacune avec son propre vainqueur. Ce seul changement s'attaque au "
+                           "plus vieux problème du battle royale, l'entonnoir prévisible de fin de "
+                           'partie où tout le monde finit dans le même cercle. Des zones divisées '
+                           'signifient plus de fins de partie, plus de vainqueurs et moins de '
+                           "temps mort pour ceux qui atterrissent loin de l'action. Avec des armes "
+                           'de niveau Infinite cachées dans des coffres et tours spéciaux, Barrier '
+                           'Bay est pensée pour que chaque partie soit différente — exactement ce '
+                           "qu'il faut à un jeu de neuf ans."),
+                          ('h2', 'Zero Build en vue FPS, nouvelles armes et Passe de combat'),
+                          ('p',
+                           'Pour la première fois, le Battle Royale passe entièrement à la '
+                           'première personne dans un mode à durée limitée : une file Zero Build '
+                           "de 100 joueurs où chaque combat se joue à hauteur des yeux, l'arme "
+                           "juste devant vous. C'est la réponse directe à des années de demandes, "
+                           "et cela transforme le ressenti de Fortnite, plus proche d'un shooter "
+                           'classique où le placement et la visée comptent plus que la vitesse '
+                           "d'édition. Autour de ce mode, la v44.00 ajoute une nouvelle gamme "
+                           "d'armes rapportée des notes d'Epic : le Stampede SMG qui recharge en "
+                           'sprintant, le fusil automatique Knock Tally, le Shatterpoint dont les '
+                           'plombs ricochent et le DMR Wall Warden à lunette thermique, plus le '
+                           'Stormbreaker de Thor en Mythique et dix nouvelles familles de Sprites '
+                           'à collectionner.'),
+                          ('p',
+                           'Le Passe de combat de la Saison 1 coûte 800 V-Bucks — ou vient avec '
+                           "Fortnite Crew — et rembourse jusqu'à 800 V-Bucks en jouant, de quoi "
+                           'financer le suivant. Il contient huit nouvelles tenues menées par '
+                           'Doomsday Thor, Shakira et la soignante Sprite personnalisable Rosie, '
+                           'débloquée instantanément. Les dataminers annoncent une fin de saison '
+                           "début mars 2027, mais Epic n'a pas confirmé de date : considérez ce "
+                           'calendrier comme une estimation. Plus loin, Epic a confirmé aux Game '
+                           'Awards que la série Final Fantasy VII Remake arrive dans Fortnite en '
+                           '2027, et Fortnite OG reviendrait fin 2027 — un programme conçu pour '
+                           "occuper l'ère Infinite toute l'année."),
+                          ('h2',
+                           'Pourquoi Epic réinvente Fortnite maintenant : le marché derrière le '
+                           'choix'),
+                          ('p',
+                           "Le moment n'est pas un hasard. Les classements de novembre 2026 du "
+                           'cabinet Newzoo placent toujours Fortnite au sommet du jeu PC — numéro '
+                           'un en utilisateurs actifs mensuels et en revenus sur PC, numéro deux '
+                           'en utilisateurs actifs sur console derrière GTA VI fraîchement sorti — '
+                           'porté par son meilleur démarrage de mini-saison de novembre depuis '
+                           'trois ans. En même temps, Newzoo estime que les revenus de Fortnite '
+                           "sur PC et console aux États-Unis et en Europe ont baissé d'environ 16 "
+                           'pour cent entre janvier et septembre 2026. En clair : le public est '
+                           'immense, mais la dépense par joueur glissait, et une ère nouvelle et '
+                           "audacieuse est la réponse d'Epic."),
+                          ('p',
+                           "Ce schéma — d'énormes publics free-to-play, une concurrence féroce "
+                           "pour l'attention et une réinvention permanente — définit désormais "
+                           "toute l'industrie, des succès mobiles aux portails de navigateur. "
+                           "C'est aussi pourquoi les jeux gratuits et instantanés grandissent : "
+                           "les joueurs veulent commencer en quelques secondes, sur n'importe quel "
+                           "appareil, sans installation ni file d'attente. Fortnite Infinite exige "
+                           'un téléchargement et un compte, mais vous pouvez explorer des '
+                           "centaines d'{articles|articles sur les jeux} et jouer à des "
+                           '{cat:puzzle|jeux de puzzle gratuits} ou à '
+                           '{game:monster-survivors|Monster Survivors} ici même sur GoPlayNova, '
+                           'instantanément et gratuitement, entre deux Infinite Runs. La leçon de '
+                           'décembre 2026 est la même partout : les jeux qui respectent le temps '
+                           'des joueurs sont ceux qui les gardent.'),
+                          ('h2', 'Fortnite Infinite Saison 1 : questions fréquentes'),
+                          ('h3', 'Quand Fortnite Infinite Saison 1 est-il sorti ?'),
+                          ('p',
+                           'Fortnite Infinite Saison 1 est sorti le samedi 5 décembre 2026 avec la '
+                           "mise à jour v44.00, après l'événement Out of Time qui a terminé le "
+                           'Chapitre 7 devant plus de 19 millions de joueurs simultanés selon '
+                           'Epic.'),
+                          ('h3', "Fortnite Infinite, c'est le Chapitre 8 ?"),
+                          ('p',
+                           'Non. Epic arrête de numéroter les chapitres et appelle la nouvelle ère '
+                           "Fortnite Infinite ; la Saison 1 n'est donc pas officiellement le "
+                           'Chapitre 8, même si certains guides de fans utilisent ce nom.'),
+                          ('h3', 'Comment fonctionnent les Infinite Runs ?'),
+                          ('p',
+                           'Gagnez une partie de Battle Royale et vous devenez un Infinite, '
+                           'atterrissant dans une partie en cours avec votre équipement gagnant et '
+                           'du bouclier supplémentaire. Chaque victoire augmente votre niveau, et '
+                           'la série se termine quand un autre joueur vous élimine.'),
+                          ('h3',
+                           'Combien coûte le Passe de combat de la Saison 1, et quand se '
+                           'termine-t-il ?'),
+                          ('p',
+                           'Le Passe coûte 800 V-Bucks, ou vient avec Fortnite Crew, et rembourse '
+                           "jusqu'à 800 V-Bucks en jouant. Les dataminers annoncent une fin début "
+                           "mars 2027, mais Epic n'a pas confirmé la date.")],
+                 'excerpt': 'Epic arrête de numéroter les chapitres : Fortnite Infinite Saison 1 '
+                            'mise sur les Infinite Runs, la carte Barrier Bay et une vue à la '
+                            'première personne, après une finale record à 19 millions de joueurs.',
+                 'seo_desc': 'Fortnite Infinite Saison 1 est sorti le 5 décembre 2026 avec la '
+                             'carte Barrier Bay, les Infinite Runs, le Zero Build en vue FPS et un '
+                             'record de 19 millions de joueurs. Tout ce qui change, expliqué.',
+                 'seo_title': 'Guide Fortnite Infinite Saison 1 : carte Barrier Bay, Infinite '
+                              'Runs, Passe de combat | GoPlayNova',
+                 'title': 'Fortnite Infinite Saison 1 : Barrier Bay, les Infinite Runs et un '
+                          'lancement à 19 millions de joueurs'},
+          'pt': {'body': [('p',
+                           'Fortnite Infinite Temporada 1 é o maior reinício que a Epic Games deu '
+                           'ao seu battle royale em anos, e chegou com números à altura. A nova '
+                           'era começou no sábado, 5 de dezembro de 2026, com a atualização '
+                           'v44.00, logo depois de o evento ao vivo Out of Time fechar o Capítulo '
+                           '7. A Epic afirma que mais de 19 milhões de jogadores estavam no jogo '
+                           'ao mesmo tempo durante esse final, com os rastreadores a colocarem o '
+                           'pico em cerca de 19,4 milhões de jogadores simultâneos — o maior '
+                           'público ao vivo da história de Fortnite. Para fãs de jogos em '
+                           'tendência, battle royale e jogos gratuitos online, esta é a história '
+                           'de dezembro de 2026.'),
+                          ('p',
+                           'A mudança principal está no nome: não há Capítulo 8. A Epic chama a '
+                           'esta era Fortnite Infinite, construída sobre uma ideia simples — '
+                           'ganhar uma partida já não termina a sua história. À volta dela giram '
+                           'um mapa totalmente novo chamado Barrier Bay, um modo Zero Build na '
+                           'primeira pessoa, um novo Passe de Batalha e um cacifo que transita por '
+                           'inteiro, para ninguém perder o que tinha. Semana e meia após o '
+                           'lançamento, com o primeiro ajuste de equilíbrio aplicado a 10 de '
+                           'dezembro, já se vê o que a nova fórmula faz bem e o que ainda precisa '
+                           'de afinação.'),
+                          ('h2', 'Um final recorde: Out of Time e a revelação de Captain X'),
+                          ('p',
+                           'O Capítulo 7 terminou perante essa multidão recorde. O evento Out of '
+                           'Time realizou-se a 5 de dezembro, com portas às 13h20 ET e espetáculo '
+                           'às 14h ET, e o momento central foi desmascarar Captain X: era Drake, '
+                           'que deu uma breve atuação dentro do evento. Foi teatro muito Fortnite, '
+                           'meio concerto meio final de temporada, e resultou: o pico reportado de '
+                           'mais de 19 milhões de jogadores simultâneos superou claramente os '
+                           'cerca de 14,3 milhões de 2024 e os famosos 12 milhões do evento Travis '
+                           'Scott em 2020.'),
+                          ('p',
+                           'Depois do espetáculo, os servidores fecharam para a atualização e a '
+                           'Temporada 1 abriu nessa mesma noite. A noite de lançamento trouxe as '
+                           'habituais filas de acesso de um evento desta dimensão, mas a temporada '
+                           'estabilizou depressa e a Epic começou as primeiras atividades: um '
+                           'First Person Friday de XP a dobrar a 11 de dezembro e as primeiras '
+                           'Infinite Hours a 12 de dezembro. Não foi um simples conteúdo novo, mas '
+                           'um relançamento pensado para as festas, quando milhões de jogadores '
+                           'têm tempo livre e hardware novo.'),
+                          ('h2', 'Infinite Runs: ganhar uma partida agora começa a seguinte'),
+                          ('p',
+                           'A mecânica central dá nome à era. Vença uma partida de Battle Royale e '
+                           'torna-se um Infinite: em vez de voltar ao lobby com um Victory Royale '
+                           'e mais nada, cai diretamente numa partida já em curso com o seu '
+                           'equipamento vencedor e escudo extra. Cada vitória seguinte sobe o seu '
+                           'nível Infinite, e a série continua até outro jogador o eliminar. Quem '
+                           'preferir descansar pode voltar ao lobby e continuar a série mais tarde '
+                           'sem perder progresso.'),
+                          ('p',
+                           'É uma reviravolta inteligente num formato que começava a ser '
+                           'previsível: cada lobby contém agora uma história, porque um Infinite '
+                           'em série longa é prémio e ameaça ao mesmo tempo, e eliminá-lo dá '
+                           'recompensas mesmo sem estar em série. A Epic já ajustou o sistema, com '
+                           'um máximo de duas equipas Infinite por partida em Solo e Duos desde 7 '
+                           'de dezembro, segundo os relatos, para as séries continuarem especiais. '
+                           'Se gosta dessa tensão de «o vencedor fica» em doses pequenas, os '
+                           '{cat:arcade|jogos arcade gratuitos} como {game:snake-arena|Snake '
+                           'Arena} e {game:territory-io-arena|Territory.io Arena} oferecem a mesma '
+                           'emoção do último sobrevivente no seu navegador, sem qualquer '
+                           'download.'),
+                          ('h2', 'Barrier Bay: um mapa onde a Tempestade se pode dividir em dois'),
+                          ('p',
+                           'O mapa da Temporada 1 é Barrier Bay, descrito pela Epic como terras '
+                           'agrícolas, vilas costeiras e terreno embebido em Slurp à volta de um '
+                           'enorme lago, com montanhas no horizonte e um muro gigante na orla de '
+                           'um continente inexplorado. O que está para lá desse muro é, nas '
+                           'palavras da Epic, um mistério por agora, o que sugere que o mapa vai '
+                           'mudar durante a temporada. Foram reportados catorze locais com nome no '
+                           'mapa do jogo, misturando povoações costeiras com campos abertos que '
+                           'recompensam planear rotações mais do que a pura velocidade de '
+                           'construção.'),
+                          ('p',
+                           'A ideia mais ousada é a própria Tempestade: em Solo e Duos pode '
+                           'dividir a ilha em zonas seguras separadas ao acaso, cada uma com o seu '
+                           'vencedor. Essa única mudança ataca o problema mais antigo do battle '
+                           'royale, o funil previsível do fim de jogo onde todos acabam no mesmo '
+                           'círculo. Zonas divididas significam mais finais, mais vencedores e '
+                           'menos tempo morto para quem cai longe da ação. Com armas de nível '
+                           'Infinite escondidas em cofres e torres especiais, Barrier Bay foi '
+                           'desenhado para cada partida parecer diferente — exatamente o que um '
+                           'jogo de nove anos precisa.'),
+                          ('h2', 'Zero Build na primeira pessoa, armas novas e o Passe de Batalha'),
+                          ('p',
+                           'Pela primeira vez, o Battle Royale é totalmente na primeira pessoa num '
+                           'modo por tempo limitado: uma fila Zero Build de 100 jogadores onde '
+                           'cada combate acontece à altura dos olhos e a arma fica mesmo à sua '
+                           'frente. É a resposta direta a anos de pedidos e muda por completo a '
+                           'sensação de Fortnite, mais próxima de um shooter clássico onde '
+                           'posicionamento e mira importam mais do que velocidade de edição. À '
+                           'volta dele, a v44.00 acrescentou uma nova gama de armas segundo as '
+                           'notas da Epic: a Stampede SMG que recarrega enquanto corre, a '
+                           'caçadeira automática Knock Tally, a Shatterpoint cujos projéteis fazem '
+                           'ricochete e a DMR Wall Warden com mira térmica, além do Stormbreaker '
+                           'de Thor como Mítica e dez novas famílias de Sprites para colecionar.'),
+                          ('p',
+                           'O Passe de Batalha da Temporada 1 custa 800 V-Bucks — ou vem com o '
+                           'Fortnite Crew — e devolve até 800 V-Bucks ao jogar, o suficiente para '
+                           'financiar o seguinte. Inclui oito fatos novos liderados por Doomsday '
+                           'Thor, Shakira e a médica Sprite personalizável Rosie, desbloqueada de '
+                           'imediato. Os mineradores de dados apontam o fim da temporada para o '
+                           'início de março de 2027, embora a Epic não tenha confirmado data, por '
+                           'isso trate-o como estimativa. Mais à frente, a Epic confirmou nos The '
+                           'Game Awards que a série Final Fantasy VII Remake chega a Fortnite em '
+                           '2027, e Fortnite OG regressaria no fim de 2027 — um calendário pensado '
+                           'para manter a era Infinite ocupada todo o ano.'),
+                          ('h2',
+                           'Porque é que a Epic reinventou Fortnite agora: o mercado por trás da '
+                           'decisão'),
+                          ('p',
+                           'O momento não é coincidência. Os rankings de novembro de 2026 da '
+                           'Newzoo mantêm Fortnite no topo dos jogos de PC — número um em '
+                           'utilizadores ativos mensais e receitas no PC, e número dois em '
+                           'utilizadores ativos nas consolas atrás do recém-lançado GTA VI — '
+                           'impulsionado pelo seu melhor arranque de minitemporada de novembro em '
+                           'três anos. Ao mesmo tempo, a Newzoo estima que as receitas de Fortnite '
+                           'em PC e consolas nos EUA e na Europa caíram cerca de 16 por cento '
+                           'entre janeiro e setembro de 2026. Em resumo: o público é enorme, mas a '
+                           'despesa por jogador estava a cair, e uma era nova e ousada é a '
+                           'resposta da Epic.'),
+                          ('p',
+                           'Esse padrão — públicos free-to-play gigantes, concorrência feroz pela '
+                           'atenção e reinvenção constante — define hoje toda a indústria, dos '
+                           'sucessos mobile aos portais de navegador. Também explica porque '
+                           'crescem os jogos gratuitos e instantâneos: os jogadores esperam '
+                           'começar em segundos, em qualquer aparelho, sem instalações nem filas. '
+                           'Fortnite Infinite precisa de download e conta, mas pode explorar '
+                           'centenas de {articles|artigos sobre jogos} e jogar {cat:puzzle|jogos '
+                           'de puzzle gratuitos} ou {game:monster-survivors|Monster Survivors} '
+                           'aqui no GoPlayNova, instantaneamente e grátis, entre as suas Infinite '
+                           'Runs. A lição de dezembro de 2026 é a mesma em todo o lado: os jogos '
+                           'que respeitam o tempo do jogador são os que o mantêm.'),
+                          ('h2', 'Fortnite Infinite Temporada 1: perguntas frequentes'),
+                          ('h3', 'Quando saiu Fortnite Infinite Temporada 1?'),
+                          ('p',
+                           'Fortnite Infinite Temporada 1 saiu no sábado, 5 de dezembro de 2026, '
+                           'com a atualização v44.00, após o evento Out of Time que fechou o '
+                           'Capítulo 7 perante mais de 19 milhões de jogadores simultâneos, '
+                           'segundo a Epic.'),
+                          ('h3', 'Fortnite Infinite é o Capítulo 8?'),
+                          ('p',
+                           'Não. A Epic deixou de numerar capítulos e chama à nova era Fortnite '
+                           'Infinite, por isso a Temporada 1 não é oficialmente o Capítulo 8, '
+                           'embora alguns guias de fãs usem esse nome.'),
+                          ('h3', 'Como funcionam as Infinite Runs?'),
+                          ('p',
+                           'Vença uma partida de Battle Royale e torna-se um Infinite, caindo numa '
+                           'partida em curso com o seu equipamento vencedor e escudo extra. Cada '
+                           'vitória sobe o seu nível, e a série termina quando outro jogador o '
+                           'elimina.'),
+                          ('h3',
+                           'Quanto custa o Passe de Batalha da Temporada 1 e quando termina?'),
+                          ('p',
+                           'O Passe custa 800 V-Bucks, ou vem com o Fortnite Crew, e devolve até '
+                           '800 V-Bucks ao jogar. Os mineradores de dados apontam para o início de '
+                           'março de 2027, mas a Epic não confirmou a data.')],
+                 'excerpt': 'A Epic deixou de numerar capítulos: Fortnite Infinite Temporada 1 '
+                            'aposta nas Infinite Runs, no mapa Barrier Bay e na primeira pessoa, '
+                            'após um final recorde de 19 milhões de jogadores.',
+                 'seo_desc': 'Fortnite Infinite Temporada 1 chegou a 5 de dezembro de 2026 com o '
+                             'mapa Barrier Bay, as Infinite Runs, Zero Build na primeira pessoa e '
+                             'um recorde de 19 milhões de jogadores. Todas as novidades '
+                             'explicadas.',
+                 'seo_title': 'Guia Fortnite Infinite Temporada 1: mapa Barrier Bay, Infinite '
+                              'Runs, Passe de Batalha | GoPlayNova',
+                 'title': 'Fortnite Infinite Temporada 1: Barrier Bay, Infinite Runs e um '
+                          'lançamento de 19 milhões de jogadores'}},
+ 'inline': 'fortnite-infinite-gamers-pc-neon-room.webp',
+ 'inline_alt': {'ar': 'صورة حقيقية للاعبين يرتدون سماعات ويلعبون ألعاب باتل رويال على حواسيب في '
+                      'غرفة ألعاب مضيئة بالنيون',
+                'en': 'Real photograph of gamers with headsets playing battle royale games on PCs '
+                      'in a neon-lit gaming room',
+                'es': 'Fotografía real de jugadores con auriculares jugando battle royale en PC en '
+                      'una sala de juegos con neón',
+                'fr': 'Photo réelle de joueurs avec casques jouant à des battle royale sur PC dans '
+                      'une salle de jeu aux néons',
+                'pt': 'Fotografia real de jogadores com auscultadores a jogar battle royale em PC '
+                      'numa sala de jogos com néon'},
+ 'inline_kind': 'real',
+ 'related': ['territory-io-arena', 'snake-arena', 'monster-survivors', 'knife-master'],
+ 'slug': 'fortnite-infinite-season-1-barrier-bay-december-2026'},
+{'date': '2026-12-14',
  'hero': 'pmgc-2026-friends-mobile-gaming-phones.webp',
  'hero_kind': 'real',
  'i18n': {'ar': {'body': [('p',
