@@ -1708,6 +1708,94 @@ def extra_desc_block(lang, slug):
     return ('<!--gpn-extra-desc--><h2>%s</h2><p>%s</p><!--/gpn-extra-desc-->'
             % (esc(HOWTO_H[lang]), esc(txt)))
 
+# SEO expansion + internal/external links (owner order 2026-12-14: every
+# game description 600-800 words/lang to help indexing; natural internal
+# links to category + related games inside the text; external block to the
+# open-source apps store). Expansion copy lives in tools/seo_expand.json
+# {slug: {lang: [[heading, para, ...], ...]}} so regen always keeps it.
+try:
+    with open(os.path.join(ROOT, "tools", "seo_expand.json"), encoding="utf-8") as _f:
+        SEO_EXPAND = json.load(_f)
+except Exception:
+    SEO_EXPAND = {}
+
+def seo_expand_block(lang, slug):
+    secs = SEO_EXPAND.get(slug, {}).get(lang)
+    if not secs:
+        return ""
+    out = []
+    for sec in secs:
+        out.append("<h2>%s</h2>" % esc(sec[0]))
+        out += ["<p>%s</p>" % esc(p) for p in sec[1:]]
+    return "<!--gpn-seo-expand-->" + "".join(out) + "<!--/gpn-seo-expand-->"
+
+SEO_LINK_TXT = {
+ "en": dict(
+   more=["For more {cat} games like this one, browse our full {catlink} collection, then try {g1}, {g2} and {g3} — three free online games our players return to again and again.",
+         "If {title} kept you hooked, keep exploring: our {catlink} shelf is packed with free games to play instantly, starting with {g1}, {g2} and {g3}.",
+         "Looking for your next favorite? Dive into more {catlink} on GoPlayNova, or jump straight into {g1}, {g2} and {g3} — all free, no download and no sign-up."],
+   cat="free {cat} games",
+   apps_h="More free open-source apps and games",
+   apps_p="Beyond the browser, our sister store collects free open-source apps and games for Android and beyond, each linking to its official source. Visit {link} to discover privacy-friendly tools and games you can install with confidence.",
+   apps_a="apps.goplaynova.com — free open-source apps and games store"),
+ "ar": dict(
+   more=["للمزيد من ألعاب {cat} المشابهة لهذه اللعبة، تصفّح مجموعتنا الكاملة في {catlink}، ثم جرّب {g1} و{g2} و{g3}، ثلاث ألعاب مجانية أونلاين يعود إليها لاعبونا مرارًا.",
+         "إذا أعجبتك {title}، واصل الاستكشاف: رفّ {catlink} عندنا مليء بالألعاب المجانية الجاهزة للعب فورًا، بدءًا من {g1} و{g2} و{g3}.",
+         "تبحث عن لعبتك المفضلة التالية؟ اكتشف المزيد من {catlink} على GoPlayNova، أو انتقل مباشرة إلى {g1} و{g2} و{g3}، كلها مجانية وبدون تحميل أو تسجيل."],
+   cat="ألعاب {cat} مجانية",
+   apps_h="المزيد من التطبيقات والألعاب المجانية مفتوحة المصدر",
+   apps_p="إلى جانب ألعاب المتصفح، يجمع متجرنا الشقيق تطبيقات وألعابًا مجانية مفتوحة المصدر لأندرويد وغيره، وكل عنصر فيه يرتبط بمصدره الرسمي. زر {link} لاكتشاف أدوات وألعاب تحترم خصوصيتك وتثبّتها بثقة.",
+   apps_a="apps.goplaynova.com — متجر التطبيقات والألعاب المجانية مفتوحة المصدر"),
+ "fr": dict(
+   more=["Pour plus de jeux {cat} comme celui-ci, parcourez notre collection complète de {catlink}, puis essayez {g1}, {g2} et {g3} — trois jeux gratuits en ligne auxquels nos joueurs reviennent sans cesse.",
+         "Si {title} vous a accroché, continuez l'exploration : notre rayon {catlink} regorge de jeux gratuits à lancer instantanément, à commencer par {g1}, {g2} et {g3}.",
+         "En quête de votre prochain favori ? Découvrez d'autres {catlink} sur GoPlayNova, ou lancez directement {g1}, {g2} et {g3} — tous gratuits, sans téléchargement ni inscription."],
+   cat="jeux {cat} gratuits",
+   apps_h="Plus d'applications et de jeux gratuits open source",
+   apps_p="Au-delà du navigateur, notre boutique sœur rassemble des applications et des jeux gratuits open source pour Android et plus, chacun relié à sa source officielle. Visitez {link} pour découvrir des outils et des jeux respectueux de votre vie privée, à installer en confiance.",
+   apps_a="apps.goplaynova.com — boutique d'applications et jeux gratuits open source"),
+ "es": dict(
+   more=["Para más juegos de {cat} como este, explora nuestra colección completa de {catlink} y prueba {g1}, {g2} y {g3}: tres juegos gratis online a los que nuestros jugadores vuelven una y otra vez.",
+         "Si {title} te ha enganchado, sigue explorando: nuestro estante de {catlink} está lleno de juegos gratis listos para jugar al instante, empezando por {g1}, {g2} y {g3}.",
+         "¿Buscas tu próximo favorito? Descubre más {catlink} en GoPlayNova o entra directamente en {g1}, {g2} y {g3}: todos gratis, sin descarga ni registro."],
+   cat="juegos de {cat} gratis",
+   apps_h="Más aplicaciones y juegos gratis de código abierto",
+   apps_p="Más allá del navegador, nuestra tienda hermana reúne aplicaciones y juegos gratis de código abierto para Android y más, cada uno enlazado a su fuente oficial. Visita {link} para descubrir herramientas y juegos que respetan tu privacidad e instalarlos con confianza.",
+   apps_a="apps.goplaynova.com — tienda de aplicaciones y juegos gratis de código abierto"),
+ "pt": dict(
+   more=["Para mais jogos de {cat} como este, explore nossa coleção completa de {catlink} e experimente {g1}, {g2} e {g3} — três jogos grátis online aos quais nossos jogadores voltam sempre.",
+         "Se {title} prendeu você, continue explorando: nossa prateleira de {catlink} está cheia de jogos grátis prontos para jogar na hora, começando por {g1}, {g2} e {g3}.",
+         "Procurando seu próximo favorito? Descubra mais {catlink} no GoPlayNova ou entre direto em {g1}, {g2} e {g3} — todos grátis, sem download e sem cadastro."],
+   cat="jogos de {cat} grátis",
+   apps_h="Mais aplicativos e jogos grátis de código aberto",
+   apps_p="Além do navegador, nossa loja irmã reúne aplicativos e jogos grátis de código aberto para Android e mais, cada um ligado à sua fonte oficial. Visite {link} para descobrir ferramentas e jogos que respeitam sua privacidade e instalá-los com confiança.",
+   apps_a="apps.goplaynova.com — loja de aplicativos e jogos grátis de código aberto"),
+}
+
+def seo_links_block(lang, slug, from_dir):
+    g = GAME[slug]
+    cat = g[2][0]
+    cat_name = CATS[cat][2].get(lang) or CATS[cat][2]["en"]
+    peers = [x[0] for x in GAMES if x[0] != slug and cat in x[2]]
+    if not peers:
+        peers = [s for s in SELECTION if s != slug]
+    start = int(hashlib.md5(slug.encode()).hexdigest(), 16) % len(peers)
+    picks = [peers[(start + i * 3) % len(peers)] for i in range(min(3, len(peers)))]
+    while len(picks) < 3:
+        picks.append(picks[-1])
+    txt = SEO_LINK_TXT[lang]
+    variant = int(hashlib.md5((slug + lang).encode()).hexdigest(), 16) % 3
+    def glink(s):
+        return '<a href="%s">%s</a>' % (rel(from_dir, game_dir(lang, s)), esc(GAME[s][1]))
+    catlink = '<a href="%s">%s</a>' % (rel(from_dir, cat_dir(lang, cat)),
+                                       esc(txt["cat"].format(cat=cat_name)))
+    more = txt["more"][variant].format(cat=cat_name, catlink=catlink, title=esc(g[1]),
+                                       g1=glink(picks[0]), g2=glink(picks[1]), g3=glink(picks[2]))
+    apps = txt["apps_p"].format(
+        link='<a href="https://apps.goplaynova.com" rel="noopener">%s</a>' % esc(txt["apps_a"]))
+    return ("<!--gpn-seo-links--><p>%s</p><h2>%s</h2><p>%s</p><!--/gpn-seo-links-->"
+            % (more, esc(txt["apps_h"]), apps))
+
 def below_stage(lang, slug, from_dir):
     ui = UI[lang]
     g = GAME[slug]
@@ -1820,6 +1908,8 @@ def patch_game_page(lang, slug):
     # refresh below-stage additions inside game-info (keep original h1 + long desc)
     s = re.sub(r"<!--gpn-below-->.*?<!--/gpn-below-->\s*", "", s, flags=re.S)
     s = re.sub(r"<!--gpn-extra-desc-->.*?<!--/gpn-extra-desc-->\s*", "", s, flags=re.S)
+    s = re.sub(r"<!--gpn-seo-expand-->.*?<!--/gpn-seo-expand-->\s*", "", s, flags=re.S)
+    s = re.sub(r"<!--gpn-seo-links-->.*?<!--/gpn-seo-links-->\s*", "", s, flags=re.S)
     # rate-first (owner 2026-12-13): rating widget is the first section
     # below the stage, before the descriptive text.
     s = re.sub(r'<p class="rate-status" data-rate-status>[^<]*</p>(</div>\s*<div class="rate-box")', r"\1", s)
@@ -1830,7 +1920,7 @@ def patch_game_page(lang, slug):
         s = s.replace(_a, rate_box_html(lang, slug) + "\n  " + _a, 1)
     m = re.search(r'(<section class="game-info">.*?)(\s*</section>)', s, flags=re.S)
     if m:
-        s = s[:m.start()] + m.group(1).rstrip() + "\n    " + extra_desc_block(lang, slug) + "\n    " + below_stage(lang, slug, from_dir) + "\n  " + m.group(2).strip() + s[m.end():]
+        s = s[:m.start()] + m.group(1).rstrip() + "\n    " + extra_desc_block(lang, slug) + seo_expand_block(lang, slug) + seo_links_block(lang, slug, from_dir) + "\n    " + below_stage(lang, slug, from_dir) + "\n  " + m.group(2).strip() + s[m.end():]
     else:  # page-under variant: add a game-info section before the footer
         block = rate_box_html(lang, slug) + '\n<section class="game-info">\n    ' + below_stage(lang, slug, from_dir) + "\n  </section>\n"
         if '<footer class="site-footer">' in s:
