@@ -17,6 +17,1030 @@
 # Arabic copy is Fusha (owner order). No invented statistics or fake news.
 ARTICLES = [
 {'date': '2026-12-14',
+ 'hero': 'merge-games-gossip-harbor-cafe-phone.webp',
+ 'hero_kind': 'real',
+ 'i18n': {'ar': {'body': [('p',
+                           'أصبحت ألعاب الدمج بهدوء واحدة من أكبر قصص ألعاب الهواتف في '
+                           'ديسمبر هذا العام. لا تصويب على الرؤوس ولا خطوط سباق ولا '
+                           'هتاف ملاعب، فقط لوحة مرتبة وعنصران متطابقان ومتعة صغيرة في '
+                           'مشاهدتهما يتحولان إلى شيء أفضل. ومع ذلك، حين نشرت Sensor '
+                           'Tower تصنيفاتها العالمية لشهر نوفمبر 2026 في مطلع ديسمبر، '
+                           'وقفت لعبة ألغاز الدمج الثنائي Gossip Harbor: Merge & Story '
+                           'في المركز الثاني من حيث الإيرادات على متجري App Store '
+                           'وGoogle Play، خلف Roblox فقط ومتقدمة على MONOPOLY GO! '
+                           'وRoyal Match. ولكل من يتابع الألعاب الرائجة والألعاب '
+                           'المجانية عبر الإنترنت، فهذه نتيجة لافتة لنوع بهذه '
+                           'الوداعة.'),
+                          ('p',
+                           'ولم يحدث هذا الصعود بين ليلة وضحاها. فقد تجاوزت Gossip '
+                           'Harbor، التي طورتها Microfun وصدرت أول مرة في يونيو 2022، '
+                           'حاجز 170 مليون عملية تحميل تراكمية حول العالم بنهاية '
+                           'أكتوبر 2026، وفق تحليل Sensor Tower المنشور في 8 ديسمبر. '
+                           'ووضعها التقرير نفسه في صدارة نمو إيرادات ألعاب الهواتف '
+                           'عالميا من يناير إلى أكتوبر 2026، بنمو يقارب 700 مليون '
+                           'دولار خلال تلك الفترة. بعبارة أخرى، لعبة ألغاز دافئة عمرها '
+                           'أربع سنوات لا تكتفي بالبقاء أمام ألعاب أندرويد الجديدة '
+                           'والإصدارات الضخمة، بل تنمو أسرع من معظمها.'),
+                          ('h2',
+                           'ما لعبة الدمج بالضبط، ولماذا تمنح هذا الشعور الجميل؟'),
+                          ('p',
+                           'تمنحك لعبة الدمج لوحة مليئة بالعناصر وقاعدة واحدة بسيطة: '
+                           'اسحب عنصرين متطابقين معا فيتحولان إلى عنصر من مستوى أعلى. '
+                           'ليمونتان تصبحان عصير ليمون، وفنجانا قهوة يصبحان مشروبا '
+                           'فاخرا، وأداتان تصبحان صندوق عدة. يطلب الزبائن طلبات، وأنت '
+                           'تدمج صعودا عبر السلاسل لإتمامها، والمكافآت تعيد بناء مطعم '
+                           'أو ترمم بلدة على الميناء أو تفتح الفصل التالي من القصة. '
+                           'وغالبا لا توجد خسارة ولا مؤقت يصرخ في وجهك ولا مرحلة تتطلب '
+                           'ردود فعل مثالية، فالتقدم ظاهر دائما على اللوحة.'),
+                          ('p',
+                           'وهذه الحلقة الهادئة هي سر الجاذبية بالضبط. فكل دمج مكافأة '
+                           'صغيرة مضمونة، واللوحة تريك الهدف التالي باستمرار: زوج واحد '
+                           'آخر وتكتمل الكعكة. الجلسات تناسب استراحة قهوة، ومع ذلك '
+                           'السلاسل عميقة بما يكفي لإبقاء اللاعبين أشهرا. وإذا أردت أن '
+                           'تشعر بالآلية فورا، فالألعاب المجانية عبر الإنترنت في '
+                           'المتصفح تمنح المتعة نفسها دون تحميل: جرّب إسقاط الفواكه '
+                           'ودمجها في {game:fruit-merge|Fruit Merge} أو بناء أرقام '
+                           'خلية النحل في {game:number-hive-honey-merge|Number Hive '
+                           'Honey Merge}، ثم قارن الإيقاع مع عناوين الهواتف الكبيرة.'),
+                          ('h2', 'الأرقام خلف ازدهار ألعاب الدمج'),
+                          ('p',
+                           'ويجعل السوق الأوسع هذا الإنجاز أوضح. تقدّر Sensor Tower أن '
+                           'إنفاق المستهلكين العالمي على ألعاب الهواتف بلغ 6.0 مليارات '
+                           'دولار في نوفمبر 2026، بانخفاض 3.8% عن الشهر السابق، بينما '
+                           'بلغت عمليات التحميل 3.47 مليار بانخفاض 4.5%. وفي شهر منكمش '
+                           'كهذا واصلت ألعاب الدمج الصعود. فقد أظهرت بيانات أكتوبر أن '
+                           'الإيرادات الشهرية العالمية لألعاب الدمج الثنائي تجاوزت 400 '
+                           'مليون دولار، ساهمت Gossip Harbor وحدها بنحو 40% منها، أي '
+                           'عنوان واحد يحمل قرابة نصف دخل نوع كامل.'),
+                          ('p',
+                           'وإذا نظرنا إلى الربع الثالث فالصورة مذهلة بالقدر نفسه. فقد '
+                           'وضع تقرير Sensor Tower لسوق الربع الثالث 2026 إيرادات '
+                           'ألعاب الألغاز عند نحو 4.14 مليار دولار، بزيادة تقارب 13% '
+                           'على أساس سنوي، وكادت تتجاوز ألعاب الاستراتيجية عند نحو '
+                           '4.15 مليار دولار، وكانت ألعاب الدمج محركا كبيرا لهذا '
+                           'النمو: Gossip Harbor بزيادة نحو 69% سنويا وTasty Travels '
+                           'بنحو 300%. وينبغي التعامل مع كل رقم بوصفه تقديرا، '
+                           'فالمتتبعون يختلفون وتقديرات الإيرادات الصافية لنوفمبر أدنى '
+                           'بكثير من إنفاق المستهلكين الإجمالي، لكن الاتجاه ثابت عبر '
+                           'المصادر: نمو الألغاز يسكن في الدمج.'),
+                          ('h2', 'القصة والمواسم والفعاليات الحية: المحرك الحقيقي'),
+                          ('p',
+                           'لا تفسر الآليات وحدها صعودا دام أربع سنوات. فألعاب الدمج '
+                           'الحديثة تلف اللوحة في قصة متسلسلة، وفي حالة Gossip Harbor '
+                           'مطعم وبلدة على الميناء وشخصيات تنكشف أسرارها فصلا بعد فصل. '
+                           'وفوق ذلك تقويم لا يهدأ من الفعاليات محدودة الوقت. فقد جلب '
+                           'نوفمبر فعاليات مغامرات وأعياد مبكرة، منها موضوع حديقة '
+                           'الديناصورات ومجموعة بطاقات عيد الميلاد وفعالية كسارة '
+                           'البندق، بينما أضاف أكتوبر موضوع الهالوين ومساعدا أليفا '
+                           'جديدا يولّد تلقائيا العناصر التي تحتاجها طلباتك، مخففا '
+                           'النقر المتكرر.'),
+                          ('p',
+                           'هذه عمليات حية في أرقى صورها: كل أسبوع سبب للعودة ومجموعة '
+                           'لإكمالها ولحظة قصصية لفتحها، مضبوطة بحيث يتقدم اللاعبون '
+                           'المجانيون بينما يستطيع المستعجلون الدفع للتسريع. إنه منطق '
+                           'الاحتفاظ نفسه خلف أكبر الألعاب الرائجة على كل منصة، من '
+                           'الباتل رويال إلى ألعاب كرة القدم، مطبقا على ألطف نوع ممكن. '
+                           'واليابان توضح الزخم: صنفت Sensor Tower لعبة Gossip Harbor '
+                           'ثانية في إيرادات الألغاز اليابانية خلف Puzzle & Dragons، '
+                           'لكنها الأولى هناك في نمو إيرادات الألغاز.'),
+                          ('h2', 'ماذا يعني ازدهار الدمج للاعبين؟'),
+                          ('p',
+                           'بالنسبة إلى اللاعبين، الازدهار خبر سار في معظمه. فالمنافسة '
+                           'تنتج لوحات أفضل وقصصا أغنى وفعاليات أكرم، والنوع ينتشر في '
+                           'موضوعات جديدة: الطبخ والسفر وترميم المنازل والملاذات '
+                           'البحرية. وتضع Microfun نفسها الآن عدة عناوين دمج في قوائم '
+                           'الإيرادات الخارجية، منها Seaside Escape وFlambé: Merge & '
+                           'Cook، ما يوحي بأن الصيغة ما زالت قادرة على النمو في 2027. '
+                           'والخطر الذي ينبغي الانتباه له مألوف: مؤقتات الطاقة وصعوبة '
+                           'الطلبات مضبوطة لبيع التسريعات، فأصح طريقة للعب هي جلسات '
+                           'قصيرة مسترخية واعتبار الدفع اختياريا لا إلزاميا أبدا.'),
+                          ('p',
+                           'ولا تحتاج أيضا إلى تثبيت أي شيء للاستمتاع بهذا النوع. '
+                           'فالألعاب المجانية عبر الإنترنت في المتصفح تقدم حلقة الدمج '
+                           'المرضية نفسها في ثوان، على الهاتف أو الحاسوب، دون حساب '
+                           'ودون استهلاك مساحة. سخّن بلوحات مطابقة الجواهر في '
+                           '{game:jewel-quest|Jewel Quest}، أو أدر مطبخا ضد الساعة في '
+                           '{game:burger-empire|Burger Empire}، أو تصفح تصنيفي '
+                           '{cat:puzzle|ألعاب الألغاز} و{cat:match-3|ألعاب المطابقة '
+                           'الثلاثية}، وتابع {articles|قسم المقالات} لدينا بينما تواصل '
+                           'قوائم ديسمبر تحركها.'),
+                          ('h2', 'الطريق إلى الأمام: هل يبقى الدمج في القمة في 2027؟'),
+                          ('p',
+                           'الجواب الصادق أن الحفاظ على المركز الثاني عالميا أصعب من '
+                           'بلوغه. فكل من Roblox وMONOPOLY GO! وRoyal Match يدير تقويم '
+                           'فعاليات قويا، وكل استوديو ألغاز كبير يبني الآن ألعابا '
+                           'هجينة بالدمج. ودفاع Gossip Harbor هو قصتها: اللاعبون الذين '
+                           'تابعوا شخصيات الميناء لسنوات لا يدمجون عناصر فحسب، بل '
+                           'يكملون مسلسلا يهتمون به. وهذا الاستثمار العاطفي، الذي '
+                           'تجدده الفعاليات أسبوعيا، هو الخندق الذي على المنافسين '
+                           'عبوره.'),
+                          ('p',
+                           'ومهما حدث في القمة، فقد غيّر النوع نفسه مركز ثقل ألعاب '
+                           'الهواتف نهائيا. ألعاب ألغاز تكاد تعادل إيرادات '
+                           'الاستراتيجية، وعنوان دمج يتفوق في الإيرادات على معظم ألعاب '
+                           'الحركة على الكوكب، ولوحات دافئة تتصدر قوائم التحميل إلى '
+                           'جانب Block Blast! وFree Fire: سيُذكر ديسمبر 2026 بوصفه '
+                           'الشهر الذي أصبح فيه أهدأ نوع في الألعاب واحدا من أعلى '
+                           'أعمالها صوتا. فقد تبين أن فنجاني القهوة الصغيرين كانا '
+                           'إمبراطورية متنكرة.'),
+                          ('h2', 'أسئلة شائعة عن ألعاب الدمج'),
+                          ('h3', 'ما أنجح لعبة دمج في ديسمبر 2026؟'),
+                          ('p',
+                           'وفق أحدث التصنيفات المنشورة، تتصدر Gossip Harbor: Merge & '
+                           'Story المشهد: المركز الثاني عالميا في إيرادات ألعاب '
+                           'الهواتف في نوفمبر 2026 وفق Sensor Tower، خلف Roblox فقط، '
+                           'والمتصدرة عالميا في نمو الإيرادات من يناير إلى أكتوبر '
+                           '2026.'),
+                          ('h3', 'هل ألعاب الدمج مجانية؟'),
+                          ('p',
+                           'نعم، عناوين الدمج الكبيرة مجانية التحميل واللعب، وتكسب من '
+                           'مشتريات اختيارية داخل اللعبة تعيد ملء الطاقة أو تسرّع '
+                           'التقدم. وألعاب الدمج والألغاز في متصفح GoPlayNova ألعاب '
+                           'مجانية عبر الإنترنت دون أي تحميل.'),
+                          ('h3',
+                           'لماذا ألعاب الدمج شعبية مقارنة بألعاب المطابقة الثلاثية؟'),
+                          ('p',
+                           'لأن ألعاب الدمج تلغي الفشل: لا حد للحركات ولا خسارة مرحلة، '
+                           'فقط تقدم ثابت ظاهر، ملفوف في قصة وفعاليات موسمية. أما '
+                           'المطابقة الثلاثية فتقدم تحديات مراحل أحدّ، بينما يقدم '
+                           'الدمج جمعا هادئا مفتوحا. وكثير من اللاعبين يستمتعون '
+                           'بكليهما.'),
+                          ('h3', 'كم تكسب ألعاب الدمج من المال؟'),
+                          ('p',
+                           'تختلف التقديرات بحسب المتتبع والمنهجية، لكن Sensor Tower '
+                           'وضعت إيرادات الدمج الثنائي العالمية فوق 400 مليون دولار في '
+                           'أكتوبر 2026 وحده، ساهمت Gossip Harbor بنحو 40% منها. وكل '
+                           'هذه الأرقام تقديرات طرف ثالث لإنفاق المتاجر، تستثني '
+                           'الإعلانات وإيرادات متاجر الويب.')],
+                 'excerpt': 'لا انفجارات ولا ضجيج تصاريح معركة، فقط فنجانا قهوة '
+                            'يتحولان إلى فنجان ذهبي واحد. ومع ذلك تقف ألعاب الدمج '
+                            'اليوم قرب قمة إيرادات ألعاب الهواتف، وتقود Gossip Harbor '
+                            'هذا الصعود.',
+                 'seo_desc': 'ألعاب الدمج تزدهر في ديسمبر 2026: احتلت Gossip Harbor '
+                             'المركز الثاني عالميا في إيرادات ألعاب الهواتف في نوفمبر. '
+                             'تعرف على الأرقام وسر جاذبية ألغاز الدمج، والعب ألعابا '
+                             'مجانية أونلاين دون تحميل.',
+                 'seo_title': 'ازدهار ألعاب الدمج ديسمبر 2026: Gossip Harbor '
+                              'والإيرادات وألعاب ألغاز مجانية أونلاين | GoPlayNova',
+                 'title': 'ألعاب الدمج إمبراطورية الهواتف الهادئة: Gossip Harbor '
+                          'وازدهار الألغاز في ديسمبر 2026'},
+          'en': {'body': [('p',
+                           'Merge games have quietly become one of the biggest stories '
+                           'in mobile gaming this December. There are no headshots, no '
+                           'racing lines and no stadium crowds — just a tidy board, '
+                           'two identical items and the small satisfaction of watching '
+                           'them become something better. Yet when Sensor Tower '
+                           'published its November 2026 worldwide rankings in early '
+                           'December, the merge-2 puzzle Gossip Harbor: Merge & Story '
+                           'stood at No. 2 by revenue across the App Store and Google '
+                           'Play, behind only Roblox and ahead of MONOPOLY GO! and '
+                           'Royal Match. For anyone who follows trending games and '
+                           'free online games, that is a remarkable result for such a '
+                           'gentle genre.'),
+                          ('p',
+                           'The rise did not happen overnight. Gossip Harbor, '
+                           'developed by Microfun and first released in June 2022, '
+                           'passed 170 million cumulative downloads worldwide by the '
+                           'end of October 2026, according to Sensor Tower’s December '
+                           '8 analysis of the game. The same report put it at the top '
+                           'of global mobile revenue growth for January to October '
+                           '2026, with growth of roughly $700 million over that '
+                           'period. In other words, a four-year-old cozy puzzle is not '
+                           'merely surviving against new Android games and blockbuster '
+                           'launches — it is out-growing almost all of them.'),
+                          ('h2',
+                           'What exactly is a merge game, and why does it feel so '
+                           'good?'),
+                          ('p',
+                           'A merge game gives you a board of items and one simple '
+                           'rule: drag two identical objects together and they '
+                           'transform into a higher-level object. Two lemons become '
+                           'lemonade, two coffee cups become a fancy drink, two tools '
+                           'become a toolbox. Customers place orders, you merge your '
+                           'way up the chains to complete them, and the rewards '
+                           'rebuild a restaurant, restore a harbor town or unlock the '
+                           'next chapter of a story. There is usually no way to lose, '
+                           'no timer screaming at you and no level that demands '
+                           'perfect reflexes — progress is always visible on the '
+                           'board.'),
+                          ('p',
+                           'That calm loop is precisely the appeal. Each merge is a '
+                           'tiny, guaranteed reward, and the board constantly shows '
+                           'you the next goal: one more pair and the cake is finished. '
+                           'Sessions fit into a coffee break, yet the chains are deep '
+                           'enough to hold players for months. If you want to feel the '
+                           'mechanic instantly, free online games in the browser offer '
+                           'the same pleasure with no download — try dropping and '
+                           'combining fruit in {game:fruit-merge|Fruit Merge} or '
+                           'building honeycomb numbers in '
+                           '{game:number-hive-honey-merge|Number Hive Honey Merge}, '
+                           'then compare the rhythm with the big mobile titles.'),
+                          ('h2', 'The numbers behind the merge boom'),
+                          ('p',
+                           'The wider market makes the achievement clearer. Sensor '
+                           'Tower estimates global consumer spending on mobile games '
+                           'reached $6.0 billion in November 2026, down 3.8% month '
+                           'over month, while downloads totalled 3.47 billion, down '
+                           '4.5%. In a shrinking month, merge games kept climbing. '
+                           'Sensor Tower’s October data showed global monthly revenue '
+                           'for merge-two games passing $400 million, with Gossip '
+                           'Harbor alone contributing nearly 40% of that total — one '
+                           'title carrying almost half of an entire genre’s income.'),
+                          ('p',
+                           'Zoom out to the third quarter and the picture is just as '
+                           'striking. Sensor Tower’s Q3 2026 market report put puzzle '
+                           'game revenue at about $4.14 billion, up roughly 13% year '
+                           'over year and nearly overtaking strategy games at about '
+                           '$4.15 billion, with merge titles driving much of that '
+                           'growth: Gossip Harbor up around 69% year over year and '
+                           'Tasty Travels up around 300%. Treat every figure as an '
+                           'estimate — trackers differ, and net-revenue estimates for '
+                           'November come out far lower than gross consumer spending — '
+                           'but the direction is consistent across sources: merge is '
+                           'where puzzle growth lives.'),
+                          ('h2', 'Story, seasons and live events: the real engine'),
+                          ('p',
+                           'Mechanics alone do not explain a four-year climb. Modern '
+                           'merge games wrap the board in a serialized story — in '
+                           'Gossip Harbor’s case, a restaurant, a harbor town and a '
+                           'cast of characters whose secrets unfold chapter by '
+                           'chapter. On top of that sits a relentless calendar of '
+                           'limited-time events. November brought adventure and '
+                           'early-holiday events, including a Dinosaur Park theme, a '
+                           'Christmas card collection and a Nutcracker event, while '
+                           'October added a Halloween theme and a new pet assistant '
+                           'that automatically generates items your orders need, '
+                           'trimming the repetitive tapping.'),
+                          ('p',
+                           'This is live operations at its most polished: every week '
+                           'there is a reason to return, a collection to finish and a '
+                           'story beat to unlock, all tuned so that free players '
+                           'progress while impatient players can pay to speed up. It '
+                           'is the same retention logic behind the biggest trending '
+                           'games on every platform, from battle royales to football '
+                           'titles, applied to the coziest possible genre. Japan '
+                           'illustrates the momentum — Sensor Tower ranked Gossip '
+                           'Harbor second in Japanese puzzle revenue behind Puzzle & '
+                           'Dragons, but first in puzzle revenue growth there.'),
+                          ('h2', 'What the merge boom means for players'),
+                          ('p',
+                           'For players, the boom is mostly good news. Competition is '
+                           'producing better boards, richer stories and more generous '
+                           'events, and the genre is spreading into new themes — '
+                           'cooking, travel, home renovation and seaside escapes. '
+                           'Microfun itself now places several merge titles in '
+                           'overseas revenue charts, including Seaside Escape and '
+                           'Flambé: Merge & Cook, which suggests the formula still has '
+                           'room to grow into 2027. The risk to watch is the familiar '
+                           'one: energy timers and order difficulty are tuned to sell '
+                           'speed-ups, so the healthiest way to play is in short, '
+                           'relaxed sessions and to treat paying as optional, never '
+                           'required.'),
+                          ('p',
+                           'You also do not need to install anything to enjoy the '
+                           'genre. Browser-based free online games deliver the same '
+                           'satisfying combining loop in seconds, on phone or '
+                           'computer, with no account and no storage used. Warm up '
+                           'with the jewel-matching boards of {game:jewel-quest|Jewel '
+                           'Quest}, run a kitchen against the clock in '
+                           '{game:burger-empire|Burger Empire}, or browse our '
+                           '{cat:puzzle|puzzle games} and {cat:match-3|match-3 games} '
+                           'categories — and keep an eye on our {articles|articles '
+                           'section} as the December charts keep moving.'),
+                          ('h2', 'The road ahead: can merge stay on top in 2027?'),
+                          ('p',
+                           'The honest answer is that holding No. 2 worldwide is '
+                           'harder than reaching it. Roblox, MONOPOLY GO! and Royal '
+                           'Match all run powerful event calendars of their own, and '
+                           'every major puzzle studio is now building merge hybrids. '
+                           'Gossip Harbor’s defence is its story: players who have '
+                           'followed the harbor’s characters for years are not just '
+                           'merging items, they are finishing a serial they care '
+                           'about. That emotional investment, renewed weekly by '
+                           'events, is the moat competitors must cross.'),
+                          ('p',
+                           'Whatever happens at the very top, the genre itself has '
+                           'permanently changed mobile gaming’s centre of gravity. '
+                           'Puzzle games nearly matching strategy revenue, a merge '
+                           'title out-earning almost every action game on the planet, '
+                           'and cozy boards dominating download charts alongside Block '
+                           'Blast! and Free Fire — December 2026 will be remembered as '
+                           'the month the quietest genre in gaming became one of its '
+                           'loudest businesses. The two little coffee cups, it turns '
+                           'out, were an empire in disguise.'),
+                          ('h2', 'Frequently asked questions about merge games'),
+                          ('h3',
+                           'What is the most successful merge game in December 2026?'),
+                          ('p',
+                           'By the latest published rankings, Gossip Harbor: Merge & '
+                           'Story is the standout: No. 2 worldwide by mobile game '
+                           'revenue in November 2026 according to Sensor Tower, behind '
+                           'only Roblox, and the global leader in revenue growth from '
+                           'January to October 2026.'),
+                          ('h3', 'Are merge games free to play?'),
+                          ('p',
+                           'Yes, the big merge titles are free to download and play, '
+                           'earning money from optional in-app purchases that refill '
+                           'energy or speed up progress. Browser merge and puzzle '
+                           'games on GoPlayNova are free online games with no download '
+                           'at all.'),
+                          ('h3',
+                           'Why are merge games so popular compared with match-3?'),
+                          ('p',
+                           'Merge games remove failure: there is no move limit and no '
+                           'losing a level, only steady visible progress, wrapped in a '
+                           'story and seasonal events. Match-3 offers sharper '
+                           'level-based challenges; merge offers calm, open-ended '
+                           'collecting. Many players enjoy both.'),
+                          ('h3', 'How much money do merge games make?'),
+                          ('p',
+                           'Estimates vary by tracker and methodology, but Sensor '
+                           'Tower put global merge-two revenue above $400 million in '
+                           'October 2026 alone, with Gossip Harbor contributing nearly '
+                           '40%. All such figures are third-party estimates of store '
+                           'spending, excluding advertising and web-shop revenue.')],
+                 'excerpt': 'No explosions, no battle pass shouting — just two coffee '
+                            'cups becoming one golden cup. Yet merge games now sit '
+                            'near the very top of mobile revenue, and Gossip Harbor is '
+                            'leading the charge.',
+                 'seo_desc': 'Merge games are booming in December 2026: Gossip Harbor '
+                             'ranked No. 2 worldwide by mobile revenue in November. '
+                             'See the numbers, why merge puzzles hook players, and '
+                             'play free online games with no download.',
+                 'seo_title': 'Merge Games Boom December 2026: Gossip Harbor, Revenue '
+                              '& Free Online Puzzle Games | GoPlayNova',
+                 'title': 'Merge Games Are Mobile’s Quiet Empire: Gossip Harbor and '
+                          'the Puzzle Boom of December 2026'},
+          'es': {'body': [('p',
+                           'Los juegos merge se han convertido en silencio en una de '
+                           'las historias más grandes del juego móvil este diciembre. '
+                           'No hay disparos a la cabeza, ni trazadas de carrera, ni '
+                           'multitudes de estadio: solo un tablero ordenado, dos '
+                           'objetos idénticos y el pequeño placer de verlos '
+                           'convertirse en algo mejor. Y sin embargo, cuando Sensor '
+                           'Tower publicó a principios de diciembre sus '
+                           'clasificaciones mundiales de noviembre de 2026, el puzle '
+                           'merge-2 Gossip Harbor: Merge & Story ocupaba el n.º 2 en '
+                           'ingresos en la App Store y Google Play, solo por detrás de '
+                           'Roblox y por delante de MONOPOLY GO! y Royal Match. Para '
+                           'quien sigue los juegos en tendencia y los juegos gratis '
+                           'online, es un resultado notable para un género tan '
+                           'amable.'),
+                          ('p',
+                           'El ascenso no ocurrió de la noche a la mañana. Gossip '
+                           'Harbor, desarrollado por Microfun y lanzado en junio de '
+                           '2022, superó los 170 millones de descargas acumuladas en '
+                           'todo el mundo a finales de octubre de 2026, según el '
+                           'análisis de Sensor Tower publicado el 8 de diciembre. El '
+                           'mismo informe lo situó a la cabeza del crecimiento mundial '
+                           'de ingresos móviles de enero a octubre de 2026, con un '
+                           'aumento de unos 700 millones de dólares en ese periodo. En '
+                           'otras palabras, un puzle acogedor de cuatro años no solo '
+                           'sobrevive frente a los nuevos juegos de Android y los '
+                           'lanzamientos multimillonarios: crece más rápido que casi '
+                           'todos.'),
+                          ('h2',
+                           '¿Qué es exactamente un juego merge y por qué sienta tan '
+                           'bien?'),
+                          ('p',
+                           'Un juego merge te da un tablero de objetos y una regla '
+                           'sencilla: arrastra dos objetos idénticos y se transforman '
+                           'en un objeto de nivel superior. Dos limones se convierten '
+                           'en limonada, dos tazas de café en una bebida elegante, dos '
+                           'herramientas en una caja de herramientas. Los clientes '
+                           'hacen pedidos, tú fusionas subiendo por las cadenas para '
+                           'completarlos, y las recompensas reconstruyen un '
+                           'restaurante, restauran un pueblo portuario o desbloquean '
+                           'el siguiente capítulo de una historia. Normalmente no hay '
+                           'forma de perder, ni temporizador gritándote, ni nivel que '
+                           'exija reflejos perfectos: el progreso siempre se ve en el '
+                           'tablero.'),
+                          ('p',
+                           'Ese bucle tranquilo es precisamente su atractivo. Cada '
+                           'fusión es una diminuta recompensa garantizada, y el '
+                           'tablero te muestra constantemente el siguiente objetivo: '
+                           'una pareja más y el pastel está terminado. Las sesiones '
+                           'caben en una pausa para el café, pero las cadenas son lo '
+                           'bastante profundas para retener a los jugadores durante '
+                           'meses. Si quieres sentir la mecánica al instante, los '
+                           'juegos gratis online en el navegador ofrecen el mismo '
+                           'placer sin descargar: prueba a dejar caer y combinar fruta '
+                           'en {game:fruit-merge|Fruit Merge} o a construir números de '
+                           'panal en {game:number-hive-honey-merge|Number Hive Honey '
+                           'Merge}, y compara el ritmo con los grandes títulos '
+                           'móviles.'),
+                          ('h2', 'Las cifras detrás del auge merge'),
+                          ('p',
+                           'El mercado general hace el logro más claro. Sensor Tower '
+                           'estima que el gasto mundial de los consumidores en juegos '
+                           'móviles alcanzó 6.000 millones de dólares en noviembre de '
+                           '2026, un 3,8 % menos que el mes anterior, mientras las '
+                           'descargas sumaron 3.470 millones, un 4,5 % menos. En un '
+                           'mes en contracción, los juegos merge siguieron subiendo. '
+                           'Los datos de octubre de Sensor Tower mostraron que los '
+                           'ingresos mensuales mundiales de los juegos merge-dos '
+                           'superaron los 400 millones de dólares, con Gossip Harbor '
+                           'aportando casi el 40 % de ese total: un solo título '
+                           'cargando con casi la mitad de los ingresos de todo un '
+                           'género.'),
+                          ('p',
+                           'Si miramos el tercer trimestre, el panorama es igual de '
+                           'llamativo. El informe de mercado del tercer trimestre de '
+                           '2026 de Sensor Tower situó los ingresos de los juegos de '
+                           'puzles en unos 4.140 millones de dólares, un 13 % más '
+                           'interanual y casi alcanzando a los juegos de estrategia, '
+                           'con unos 4.150 millones, con los títulos merge impulsando '
+                           'gran parte de ese crecimiento: Gossip Harbor subiendo '
+                           'alrededor de un 69 % interanual y Tasty Travels alrededor '
+                           'de un 300 %. Trata cada cifra como una estimación —los '
+                           'medidores difieren, y las estimaciones de ingresos netos '
+                           'de noviembre salen muy por debajo del gasto bruto de los '
+                           'consumidores—, pero la dirección es consistente: el '
+                           'crecimiento del puzle vive en el merge.'),
+                          ('h2',
+                           'Historia, temporadas y eventos en vivo: el verdadero '
+                           'motor'),
+                          ('p',
+                           'La mecánica por sí sola no explica cuatro años de ascenso. '
+                           'Los juegos merge modernos envuelven el tablero en una '
+                           'historia por entregas —en el caso de Gossip Harbor, un '
+                           'restaurante, un pueblo portuario y unos personajes cuyos '
+                           'secretos se desvelan capítulo a capítulo—. Encima hay un '
+                           'calendario incesante de eventos por tiempo limitado. '
+                           'Noviembre trajo eventos de aventura y de fiestas '
+                           'anticipadas, incluido un tema de Parque de Dinosaurios, '
+                           'una colección de tarjetas de Navidad y un evento de El '
+                           'Cascanueces, mientras octubre añadió un tema de Halloween '
+                           'y una nueva mascota asistente que genera automáticamente '
+                           'los objetos que necesitan tus pedidos, recortando los '
+                           'toques repetitivos.'),
+                          ('p',
+                           'Esto es operaciones en vivo en su forma más pulida: cada '
+                           'semana una razón para volver, una colección que terminar y '
+                           'un giro de la historia que desbloquear, todo ajustado para '
+                           'que los jugadores gratuitos progresen mientras los '
+                           'impacientes pueden pagar por acelerar. Es la misma lógica '
+                           'de retención detrás de los juegos en tendencia más grandes '
+                           'en cada plataforma, de los battle royale a los títulos de '
+                           'fútbol, aplicada al género más acogedor posible. Japón '
+                           'ilustra el impulso: Sensor Tower clasificó a Gossip Harbor '
+                           'segundo en ingresos de puzles japoneses tras Puzzle & '
+                           'Dragons, pero primero en crecimiento de ingresos de puzles '
+                           'allí.'),
+                          ('h2', 'Qué significa el auge merge para los jugadores'),
+                          ('p',
+                           'Para los jugadores, el auge es sobre todo una buena '
+                           'noticia. La competencia está produciendo mejores tableros, '
+                           'historias más ricas y eventos más generosos, y el género '
+                           'se extiende a nuevos temas: cocina, viajes, reformas del '
+                           'hogar y escapadas junto al mar. La propia Microfun coloca '
+                           'ahora varios títulos merge en las listas de ingresos en el '
+                           'extranjero, incluidos Seaside Escape y Flambé: Merge & '
+                           'Cook, lo que sugiere que la fórmula aún tiene margen de '
+                           'crecimiento en 2027. El riesgo a vigilar es el familiar: '
+                           'los temporizadores de energía y la dificultad de los '
+                           'pedidos están ajustados para vender aceleraciones, así que '
+                           'la forma más sana de jugar es en sesiones cortas y '
+                           'relajadas, tratando el pago como opcional, nunca '
+                           'obligatorio.'),
+                          ('p',
+                           'Tampoco necesitas instalar nada para disfrutar del género. '
+                           'Los juegos gratis online en el navegador ofrecen el mismo '
+                           'bucle de combinación satisfactorio en segundos, en el '
+                           'móvil o el ordenador, sin cuenta ni espacio ocupado. '
+                           'Calienta con los tableros de joyas de '
+                           '{game:jewel-quest|Jewel Quest}, lleva una cocina contra '
+                           'reloj en {game:burger-empire|Burger Empire}, o explora '
+                           'nuestras categorías de {cat:puzzle|juegos de puzles} y '
+                           '{cat:match-3|juegos match-3}, y mantén un ojo en nuestra '
+                           '{articles|sección de artículos} mientras las listas de '
+                           'diciembre siguen moviéndose.'),
+                          ('h2',
+                           'El camino por delante: ¿puede el merge seguir en la cima '
+                           'en 2027?'),
+                          ('p',
+                           'La respuesta honesta es que mantener el n.º 2 mundial es '
+                           'más difícil que alcanzarlo. Roblox, MONOPOLY GO! y Royal '
+                           'Match también gestionan potentes calendarios de eventos, y '
+                           'cada gran estudio de puzles está construyendo ahora '
+                           'híbridos merge. La defensa de Gossip Harbor es su '
+                           'historia: los jugadores que han seguido a los personajes '
+                           'del puerto durante años no solo fusionan objetos, están '
+                           'terminando una serie que les importa. Esa inversión '
+                           'emocional, renovada cada semana por los eventos, es el '
+                           'foso que los competidores deben cruzar.'),
+                          ('p',
+                           'Pase lo que pase en lo más alto, el género ha cambiado '
+                           'para siempre el centro de gravedad del juego móvil. Puzles '
+                           'casi igualando los ingresos de la estrategia, un título '
+                           'merge ganando más que casi cualquier juego de acción del '
+                           'planeta y tableros acogedores dominando las listas de '
+                           'descargas junto a Block Blast! y Free Fire: diciembre de '
+                           '2026 se recordará como el mes en que el género más '
+                           'silencioso de los videojuegos se convirtió en uno de sus '
+                           'negocios más ruidosos. Las dos tacitas de café, resulta, '
+                           'eran un imperio disfrazado.'),
+                          ('h2', 'Preguntas frecuentes sobre los juegos merge'),
+                          ('h3',
+                           '¿Cuál es el juego merge más exitoso en diciembre de 2026?'),
+                          ('p',
+                           'Según las últimas clasificaciones publicadas, Gossip '
+                           'Harbor: Merge & Story destaca: n.º 2 mundial en ingresos '
+                           'de juegos móviles en noviembre de 2026 según Sensor Tower, '
+                           'solo por detrás de Roblox, y líder mundial en crecimiento '
+                           'de ingresos de enero a octubre de 2026.'),
+                          ('h3', '¿Los juegos merge son gratuitos?'),
+                          ('p',
+                           'Sí, los grandes títulos merge son gratuitos de descargar y '
+                           'jugar, y ganan dinero con compras opcionales dentro del '
+                           'juego que recargan la energía o aceleran el progreso. Los '
+                           'juegos merge y de puzles en el navegador de GoPlayNova son '
+                           'juegos gratis online sin ninguna descarga.'),
+                          ('h3',
+                           '¿Por qué los juegos merge son tan populares frente al '
+                           'match-3?'),
+                          ('p',
+                           'Los juegos merge eliminan el fracaso: no hay límite de '
+                           'movimientos ni nivel que perder, solo progreso constante y '
+                           'visible, envuelto en una historia y eventos de temporada. '
+                           'El match-3 ofrece desafíos de niveles más afilados; el '
+                           'merge ofrece coleccionismo tranquilo y abierto. Muchos '
+                           'jugadores disfrutan de ambos.'),
+                          ('h3', '¿Cuánto dinero ganan los juegos merge?'),
+                          ('p',
+                           'Las estimaciones varían según el medidor y la metodología, '
+                           'pero Sensor Tower situó los ingresos mundiales del '
+                           'merge-dos por encima de 400 millones de dólares solo en '
+                           'octubre de 2026, con Gossip Harbor aportando casi el 40 %. '
+                           'Todas estas cifras son estimaciones de terceros del gasto '
+                           'en tiendas, excluyendo publicidad e ingresos de tiendas '
+                           'web.')],
+                 'excerpt': 'Sin explosiones ni pases de batalla estridentes: solo dos '
+                            'tazas de café que se convierten en una taza dorada. Y aun '
+                            'así los juegos merge están cerca de la cima de los '
+                            'ingresos móviles, con Gossip Harbor al frente.',
+                 'seo_desc': 'Los juegos merge están en auge en diciembre de 2026: '
+                             'Gossip Harbor fue el n.º 2 mundial en ingresos de juegos '
+                             'móviles en noviembre. Descubre las cifras, el secreto de '
+                             'los puzles merge y juega a juegos gratis online sin '
+                             'descargar.',
+                 'seo_title': 'Auge de los juegos merge diciembre 2026: Gossip Harbor, '
+                              'ingresos y juegos de puzles gratis online | GoPlayNova',
+                 'title': 'Los juegos merge, el imperio silencioso del móvil: Gossip '
+                          'Harbor y el auge de los puzles en diciembre de 2026'},
+          'fr': {'body': [('p',
+                           'Les jeux merge sont devenus discrètement l’une des plus '
+                           'grandes histoires du jeu mobile en ce mois de décembre. '
+                           'Pas de tirs à la tête, pas de trajectoires de course, pas '
+                           'de foules de stade — juste un plateau bien rangé, deux '
+                           'objets identiques et le petit plaisir de les voir devenir '
+                           'quelque chose de mieux. Pourtant, lorsque Sensor Tower a '
+                           'publié début décembre ses classements mondiaux de novembre '
+                           '2026, le puzzle merge-2 Gossip Harbor: Merge & Story se '
+                           'tenait au 2e rang des revenus sur l’App Store et Google '
+                           'Play, derrière Roblox seulement et devant MONOPOLY GO! et '
+                           'Royal Match. Pour qui suit les jeux tendance et les jeux '
+                           'en ligne gratuits, c’est un résultat remarquable pour un '
+                           'genre aussi doux.'),
+                          ('p',
+                           'Cette ascension ne s’est pas faite en une nuit. Gossip '
+                           'Harbor, développé par Microfun et sorti en juin 2022, a '
+                           'dépassé les 170 millions de téléchargements cumulés dans '
+                           'le monde fin octobre 2026, selon l’analyse de Sensor Tower '
+                           'publiée le 8 décembre. Le même rapport le place en tête de '
+                           'la croissance mondiale des revenus mobiles de janvier à '
+                           'octobre 2026, avec une progression d’environ 700 millions '
+                           'de dollars sur la période. Autrement dit, un puzzle cosy '
+                           'vieux de quatre ans ne survit pas seulement face aux '
+                           'nouveaux jeux Android et aux sorties blockbusters — il '
+                           'croît plus vite que presque tous.'),
+                          ('h2',
+                           'Qu’est-ce qu’un jeu merge, et pourquoi est-ce si '
+                           'satisfaisant ?'),
+                          ('p',
+                           'Un jeu merge vous donne un plateau d’objets et une règle '
+                           'simple : glissez deux objets identiques l’un sur l’autre '
+                           'et ils se transforment en objet de niveau supérieur. Deux '
+                           'citrons deviennent une citronnade, deux tasses de café une '
+                           'boisson raffinée, deux outils une boîte à outils. Des '
+                           'clients passent des commandes, vous fusionnez en remontant '
+                           'les chaînes pour les compléter, et les récompenses '
+                           'reconstruisent un restaurant, restaurent une ville '
+                           'portuaire ou débloquent le chapitre suivant d’une '
+                           'histoire. Il n’y a en général aucun moyen de perdre, aucun '
+                           'minuteur qui vous crie dessus, aucun niveau exigeant des '
+                           'réflexes parfaits — la progression est toujours visible '
+                           'sur le plateau.'),
+                          ('p',
+                           'Cette boucle calme est précisément son attrait. Chaque '
+                           'fusion est une minuscule récompense garantie, et le '
+                           'plateau vous montre constamment le prochain objectif : '
+                           'encore une paire et le gâteau est terminé. Les sessions '
+                           'tiennent dans une pause-café, mais les chaînes sont assez '
+                           'profondes pour retenir les joueurs des mois. Pour '
+                           'ressentir la mécanique immédiatement, les jeux en ligne '
+                           'gratuits dans le navigateur offrent le même plaisir sans '
+                           'téléchargement : essayez de faire tomber et combiner des '
+                           'fruits dans {game:fruit-merge|Fruit Merge} ou de '
+                           'construire des nombres en nid d’abeille dans '
+                           '{game:number-hive-honey-merge|Number Hive Honey Merge}, '
+                           'puis comparez le rythme avec les grands titres mobiles.'),
+                          ('h2', 'Les chiffres derrière l’essor du merge'),
+                          ('p',
+                           'Le marché global rend l’exploit plus clair. Sensor Tower '
+                           'estime les dépenses mondiales des consommateurs en jeux '
+                           'mobiles à 6,0 milliards de dollars en novembre 2026, en '
+                           'baisse de 3,8 % sur un mois, tandis que les '
+                           'téléchargements totalisaient 3,47 milliards, en baisse de '
+                           '4,5 %. Dans un mois en contraction, les jeux merge ont '
+                           'continué de grimper. Les données d’octobre de Sensor Tower '
+                           'montraient les revenus mensuels mondiaux des jeux '
+                           'merge-deux dépasser 400 millions de dollars, Gossip Harbor '
+                           'contribuant à lui seul à près de 40 % de ce total — un '
+                           'seul titre portant presque la moitié des revenus de tout '
+                           'un genre.'),
+                          ('p',
+                           'Sur le troisième trimestre, le tableau est tout aussi '
+                           'frappant. Le rapport de marché T3 2026 de Sensor Tower '
+                           'place les revenus des jeux de puzzle à environ 4,14 '
+                           'milliards de dollars, en hausse d’environ 13 % sur un an '
+                           'et presque au niveau des jeux de stratégie, à environ 4,15 '
+                           'milliards, les titres merge alimentant une grande part de '
+                           'cette croissance : Gossip Harbor en hausse d’environ 69 % '
+                           'sur un an et Tasty Travels d’environ 300 %. Traitez chaque '
+                           'chiffre comme une estimation — les instituts diffèrent, et '
+                           'les estimations de revenus nets pour novembre sont bien '
+                           'inférieures aux dépenses brutes des consommateurs — mais '
+                           'la direction est cohérente : la croissance du puzzle vit '
+                           'dans le merge.'),
+                          ('h2',
+                           'Histoire, saisons et événements live : le vrai moteur'),
+                          ('p',
+                           'La mécanique seule n’explique pas quatre ans d’ascension. '
+                           'Les jeux merge modernes enveloppent le plateau dans une '
+                           'histoire en série — pour Gossip Harbor, un restaurant, une '
+                           'ville portuaire et des personnages dont les secrets se '
+                           'dévoilent chapitre après chapitre. Par-dessus, un '
+                           'calendrier incessant d’événements à durée limitée. '
+                           'Novembre a apporté des événements d’aventure et de '
+                           'pré-fêtes, dont un thème Dinosaur Park, une collection de '
+                           'cartes de Noël et un événement Casse-Noisette, tandis '
+                           'qu’octobre ajoutait un thème Halloween et un nouvel animal '
+                           'assistant qui génère automatiquement les objets dont vos '
+                           'commandes ont besoin, réduisant les tapotements '
+                           'répétitifs.'),
+                          ('p',
+                           'C’est le live-ops dans sa forme la plus aboutie : chaque '
+                           'semaine une raison de revenir, une collection à terminer, '
+                           'un rebondissement à débloquer, le tout réglé pour que les '
+                           'joueurs gratuits progressent pendant que les impatients '
+                           'peuvent payer pour accélérer. C’est la même logique de '
+                           'rétention que derrière les plus grands jeux tendance sur '
+                           'toutes les plateformes, des battle royales aux jeux de '
+                           'football, appliquée au genre le plus cosy possible. Le '
+                           'Japon illustre l’élan : Sensor Tower classait Gossip '
+                           'Harbor deuxième des revenus puzzle japonais derrière '
+                           'Puzzle & Dragons, mais premier en croissance des revenus '
+                           'puzzle là-bas.'),
+                          ('h2', 'Ce que l’essor du merge signifie pour les joueurs'),
+                          ('p',
+                           'Pour les joueurs, cet essor est surtout une bonne '
+                           'nouvelle. La concurrence produit de meilleurs plateaux, '
+                           'des histoires plus riches et des événements plus généreux, '
+                           'et le genre s’étend à de nouveaux thèmes : cuisine, '
+                           'voyage, rénovation, échappées balnéaires. Microfun place '
+                           'lui-même plusieurs titres merge dans les classements de '
+                           'revenus à l’étranger, dont Seaside Escape et Flambé: Merge '
+                           '& Cook, ce qui suggère que la formule a encore de la marge '
+                           'en 2027. Le risque à surveiller est familier : minuteurs '
+                           'd’énergie et difficulté des commandes sont réglés pour '
+                           'vendre des accélérations, donc la façon la plus saine de '
+                           'jouer reste des sessions courtes et détendues, en traitant '
+                           'le paiement comme optionnel, jamais obligatoire.'),
+                          ('p',
+                           'Vous n’avez d’ailleurs rien à installer pour profiter du '
+                           'genre. Les jeux en ligne gratuits dans le navigateur '
+                           'livrent la même boucle de combinaison satisfaisante en '
+                           'quelques secondes, sur téléphone ou ordinateur, sans '
+                           'compte ni stockage. Échauffez-vous avec les plateaux de '
+                           'joyaux de {game:jewel-quest|Jewel Quest}, tenez une '
+                           'cuisine contre la montre dans {game:burger-empire|Burger '
+                           'Empire}, ou parcourez nos catégories {cat:puzzle|jeux de '
+                           'puzzle} et {cat:match-3|jeux match-3} — et gardez un œil '
+                           'sur notre {articles|section articles} pendant que les '
+                           'classements de décembre bougent.'),
+                          ('h2',
+                           'La suite : le merge peut-il rester au sommet en 2027 ?'),
+                          ('p',
+                           'La réponse honnête : garder la 2e place mondiale est plus '
+                           'dur que l’atteindre. Roblox, MONOPOLY GO! et Royal Match '
+                           'gèrent eux aussi de puissants calendriers d’événements, et '
+                           'chaque grand studio de puzzle construit désormais des '
+                           'hybrides merge. La défense de Gossip Harbor, c’est son '
+                           'histoire : les joueurs qui suivent les personnages du port '
+                           'depuis des années ne fusionnent pas seulement des objets, '
+                           'ils terminent une série qui leur tient à cœur. Cet '
+                           'investissement émotionnel, renouvelé chaque semaine par '
+                           'les événements, est le fossé que les concurrents doivent '
+                           'franchir.'),
+                          ('p',
+                           'Quoi qu’il arrive tout en haut, le genre a définitivement '
+                           'déplacé le centre de gravité du jeu mobile. Des puzzles '
+                           'presque au niveau des revenus de la stratégie, un titre '
+                           'merge gagnant plus que presque tous les jeux d’action de '
+                           'la planète, des plateaux cosy dominant les classements de '
+                           'téléchargements aux côtés de Block Blast! et Free Fire : '
+                           'décembre 2026 restera le mois où le genre le plus '
+                           'silencieux du jeu vidéo est devenu l’une de ses affaires '
+                           'les plus bruyantes. Les deux petites tasses de café, en '
+                           'fait, étaient un empire déguisé.'),
+                          ('h2', 'Questions fréquentes sur les jeux merge'),
+                          ('h3',
+                           'Quel est le jeu merge le plus performant en décembre 2026 '
+                           '?'),
+                          ('p',
+                           'D’après les derniers classements publiés, Gossip Harbor: '
+                           'Merge & Story se détache : n°2 mondial des revenus de jeux '
+                           'mobiles en novembre 2026 selon Sensor Tower, derrière '
+                           'Roblox seulement, et leader mondial de la croissance des '
+                           'revenus de janvier à octobre 2026.'),
+                          ('h3', 'Les jeux merge sont-ils gratuits ?'),
+                          ('p',
+                           'Oui, les grands titres merge sont gratuits à télécharger '
+                           'et à jouer, et gagnent de l’argent via des achats '
+                           'optionnels qui rechargent l’énergie ou accélèrent la '
+                           'progression. Les jeux merge et puzzle dans le navigateur '
+                           'sur GoPlayNova sont des jeux en ligne gratuits, sans aucun '
+                           'téléchargement.'),
+                          ('h3',
+                           'Pourquoi les jeux merge sont-ils si populaires face au '
+                           'match-3 ?'),
+                          ('p',
+                           'Les jeux merge suppriment l’échec : pas de limite de '
+                           'coups, pas de niveau perdu, juste une progression '
+                           'constante et visible, enveloppée dans une histoire et des '
+                           'événements saisonniers. Le match-3 offre des défis de '
+                           'niveaux plus tranchants ; le merge offre une collection '
+                           'calme et ouverte. Beaucoup de joueurs aiment les deux.'),
+                          ('h3', 'Combien d’argent rapportent les jeux merge ?'),
+                          ('p',
+                           'Les estimations varient selon l’institut et la méthode, '
+                           'mais Sensor Tower plaçait les revenus mondiaux du '
+                           'merge-deux au-dessus de 400 millions de dollars pour le '
+                           'seul mois d’octobre 2026, Gossip Harbor y contribuant à '
+                           'près de 40 %. Tous ces chiffres sont des estimations '
+                           'tierces des dépenses en boutique, hors publicité et '
+                           'revenus de boutiques web.')],
+                 'excerpt': 'Pas d’explosions, pas de passe de combat criard — juste '
+                            'deux tasses de café qui deviennent une tasse dorée. '
+                            'Pourtant les jeux merge trônent près du sommet des '
+                            'revenus mobiles, et Gossip Harbor mène la danse.',
+                 'seo_desc': 'Les jeux merge explosent en décembre 2026 : Gossip '
+                             'Harbor était n°2 mondial des revenus de jeux mobiles en '
+                             'novembre. Découvrez les chiffres, le secret des puzzles '
+                             'merge et jouez à des jeux en ligne gratuits sans '
+                             'téléchargement.',
+                 'seo_title': 'Essor des jeux merge décembre 2026 : Gossip Harbor, '
+                              'revenus et jeux de puzzle gratuits en ligne | '
+                              'GoPlayNova',
+                 'title': 'Les jeux merge, empire discret du mobile : Gossip Harbor et '
+                          'l’essor des puzzles en décembre 2026'},
+          'pt': {'body': [('p',
+                           'Os jogos merge tornaram-se silenciosamente uma das maiores '
+                           'histórias dos jogos móveis neste dezembro. Não há tiros na '
+                           'cabeça, nem trajetórias de corrida, nem multidões de '
+                           'estádio — só um tabuleiro arrumado, dois objetos idênticos '
+                           'e o pequeno prazer de os ver tornarem-se algo melhor. E no '
+                           'entanto, quando a Sensor Tower publicou no início de '
+                           'dezembro as suas classificações mundiais de novembro de '
+                           '2026, o quebra-cabeça merge-2 Gossip Harbor: Merge & Story '
+                           'ocupava o n.º 2 em receitas na App Store e no Google Play, '
+                           'atrás apenas de Roblox e à frente de MONOPOLY GO! e Royal '
+                           'Match. Para quem segue os jogos em tendência e os jogos '
+                           'grátis online, é um resultado notável para um género tão '
+                           'gentil.'),
+                          ('p',
+                           'A subida não aconteceu de um dia para o outro. Gossip '
+                           'Harbor, desenvolvido pela Microfun e lançado em junho de '
+                           '2022, ultrapassou os 170 milhões de downloads acumulados '
+                           'em todo o mundo no final de outubro de 2026, segundo a '
+                           'análise da Sensor Tower publicada a 8 de dezembro. O mesmo '
+                           'relatório colocou-o no topo do crescimento mundial de '
+                           'receitas móveis de janeiro a outubro de 2026, com um '
+                           'aumento de cerca de 700 milhões de dólares nesse período. '
+                           'Por outras palavras, um quebra-cabeça acolhedor de quatro '
+                           'anos não está apenas a sobreviver frente aos novos jogos '
+                           'Android e aos lançamentos gigantes — está a crescer mais '
+                           'depressa do que quase todos.'),
+                          ('h2',
+                           'O que é exatamente um jogo merge e porque sabe tão bem?'),
+                          ('p',
+                           'Um jogo merge dá-lhe um tabuleiro de objetos e uma regra '
+                           'simples: arraste dois objetos idênticos um para o outro e '
+                           'eles transformam-se num objeto de nível superior. Dois '
+                           'limões tornam-se limonada, duas chávenas de café uma '
+                           'bebida requintada, duas ferramentas uma caixa de '
+                           'ferramentas. Os clientes fazem pedidos, você funde subindo '
+                           'pelas cadeias para os completar, e as recompensas '
+                           'reconstruem um restaurante, restauram uma vila portuária '
+                           'ou desbloqueiam o capítulo seguinte de uma história. '
+                           'Normalmente não há forma de perder, nem temporizador a '
+                           'gritar consigo, nem nível a exigir reflexos perfeitos — o '
+                           'progresso está sempre visível no tabuleiro.'),
+                          ('p',
+                           'Esse ciclo calmo é precisamente o seu atrativo. Cada fusão '
+                           'é uma pequena recompensa garantida, e o tabuleiro '
+                           'mostra-lhe constantemente o próximo objetivo: mais um par '
+                           'e o bolo está terminado. As sessões cabem numa pausa para '
+                           'café, mas as cadeias são profundas o suficiente para reter '
+                           'jogadores durante meses. Se quer sentir a mecânica de '
+                           'imediato, os jogos grátis online no navegador oferecem o '
+                           'mesmo prazer sem descarregar: experimente deixar cair e '
+                           'combinar fruta em {game:fruit-merge|Fruit Merge} ou '
+                           'construir números de favo de mel em '
+                           '{game:number-hive-honey-merge|Number Hive Honey Merge}, e '
+                           'compare o ritmo com os grandes títulos móveis.'),
+                          ('h2', 'Os números por trás do boom merge'),
+                          ('p',
+                           'O mercado mais amplo torna o feito mais claro. A Sensor '
+                           'Tower estima que a despesa mundial dos consumidores em '
+                           'jogos móveis atingiu 6,0 mil milhões de dólares em '
+                           'novembro de 2026, menos 3,8 % do que no mês anterior, '
+                           'enquanto os downloads totalizaram 3,47 mil milhões, menos '
+                           '4,5 %. Num mês em contração, os jogos merge continuaram a '
+                           'subir. Os dados de outubro da Sensor Tower mostraram as '
+                           'receitas mensais mundiais dos jogos merge-dois a '
+                           'ultrapassar os 400 milhões de dólares, com Gossip Harbor a '
+                           'contribuir sozinho com quase 40 % desse total — um único '
+                           'título a carregar quase metade das receitas de todo um '
+                           'género.'),
+                          ('p',
+                           'Olhando para o terceiro trimestre, o quadro é igualmente '
+                           'impressionante. O relatório de mercado do terceiro '
+                           'trimestre de 2026 da Sensor Tower colocou as receitas dos '
+                           'jogos de quebra-cabeça em cerca de 4,14 mil milhões de '
+                           'dólares, mais cerca de 13 % em termos homólogos e quase a '
+                           'alcançar os jogos de estratégia, com cerca de 4,15 mil '
+                           'milhões, com os títulos merge a impulsionar grande parte '
+                           'desse crescimento: Gossip Harbor a subir cerca de 69 % '
+                           'homólogo e Tasty Travels cerca de 300 %. Trate cada número '
+                           'como uma estimativa — os medidores diferem, e as '
+                           'estimativas de receitas líquidas de novembro ficam muito '
+                           'abaixo da despesa bruta dos consumidores — mas a direção é '
+                           'consistente: o crescimento do quebra-cabeça vive no '
+                           'merge.'),
+                          ('h2',
+                           'História, estações e eventos ao vivo: o verdadeiro motor'),
+                          ('p',
+                           'A mecânica sozinha não explica quatro anos de subida. Os '
+                           'jogos merge modernos envolvem o tabuleiro numa história em '
+                           'série — no caso de Gossip Harbor, um restaurante, uma vila '
+                           'portuária e personagens cujos segredos se revelam capítulo '
+                           'a capítulo. Por cima há um calendário incessante de '
+                           'eventos por tempo limitado. Novembro trouxe eventos de '
+                           'aventura e de festas antecipadas, incluindo um tema Parque '
+                           'de Dinossauros, uma coleção de cartões de Natal e um '
+                           'evento Quebra-Nozes, enquanto outubro acrescentou um tema '
+                           'Halloween e um novo animal assistente que gera '
+                           'automaticamente os objetos de que os seus pedidos '
+                           'precisam, cortando os toques repetitivos.'),
+                          ('p',
+                           'Isto são operações ao vivo na sua forma mais polida: cada '
+                           'semana uma razão para voltar, uma coleção para terminar e '
+                           'um momento da história para desbloquear, tudo ajustado '
+                           'para que os jogadores gratuitos progridam enquanto os '
+                           'impacientes podem pagar para acelerar. É a mesma lógica de '
+                           'retenção por trás dos maiores jogos em tendência em cada '
+                           'plataforma, dos battle royale aos títulos de futebol, '
+                           'aplicada ao género mais acolhedor possível. O Japão '
+                           'ilustra o impulso: a Sensor Tower classificou Gossip '
+                           'Harbor em segundo nas receitas de quebra-cabeças japonesas '
+                           'atrás de Puzzle & Dragons, mas em primeiro no crescimento '
+                           'de receitas de quebra-cabeças lá.'),
+                          ('h2', 'O que o boom merge significa para os jogadores'),
+                          ('p',
+                           'Para os jogadores, o boom é sobretudo uma boa notícia. A '
+                           'concorrência está a produzir melhores tabuleiros, '
+                           'histórias mais ricas e eventos mais generosos, e o género '
+                           'está a espalhar-se para novos temas: cozinha, viagens, '
+                           'renovação de casas e escapadelas à beira-mar. A própria '
+                           'Microfun coloca agora vários títulos merge nas listas de '
+                           'receitas no estrangeiro, incluindo Seaside Escape e '
+                           'Flambé: Merge & Cook, o que sugere que a fórmula ainda tem '
+                           'margem para crescer em 2027. O risco a vigiar é o '
+                           'familiar: temporizadores de energia e dificuldade dos '
+                           'pedidos são ajustados para vender acelerações, por isso a '
+                           'forma mais saudável de jogar é em sessões curtas e '
+                           'relaxadas, tratando o pagamento como opcional, nunca '
+                           'obrigatório.'),
+                          ('p',
+                           'Também não precisa de instalar nada para desfrutar do '
+                           'género. Os jogos grátis online no navegador entregam o '
+                           'mesmo ciclo de combinação satisfatório em segundos, no '
+                           'telemóvel ou no computador, sem conta nem espaço ocupado. '
+                           'Aqueça com os tabuleiros de joias de '
+                           '{game:jewel-quest|Jewel Quest}, gira uma cozinha contra o '
+                           'relógio em {game:burger-empire|Burger Empire}, ou explore '
+                           'as nossas categorias de {cat:puzzle|jogos de '
+                           'quebra-cabeça} e {cat:match-3|jogos match-3} — e fique de '
+                           'olho na nossa {articles|secção de artigos} enquanto as '
+                           'listas de dezembro continuam a mexer.'),
+                          ('h2',
+                           'O caminho em frente: pode o merge ficar no topo em 2027?'),
+                          ('p',
+                           'A resposta honesta é que manter o n.º 2 mundial é mais '
+                           'difícil do que lá chegar. Roblox, MONOPOLY GO! e Royal '
+                           'Match também gerem poderosos calendários de eventos, e '
+                           'cada grande estúdio de quebra-cabeças está agora a '
+                           'construir híbridos merge. A defesa de Gossip Harbor é a '
+                           'sua história: os jogadores que seguem as personagens do '
+                           'porto há anos não estão só a fundir objetos, estão a '
+                           'terminar uma série de que gostam. Esse investimento '
+                           'emocional, renovado semanalmente pelos eventos, é o fosso '
+                           'que os concorrentes têm de atravessar.'),
+                          ('p',
+                           'Aconteça o que acontecer no topo, o género mudou para '
+                           'sempre o centro de gravidade dos jogos móveis. '
+                           'Quebra-cabeças quase a igualar as receitas da estratégia, '
+                           'um título merge a ganhar mais do que quase qualquer jogo '
+                           'de ação do planeta e tabuleiros acolhedores a dominar as '
+                           'listas de downloads ao lado de Block Blast! e Free Fire: '
+                           'dezembro de 2026 será lembrado como o mês em que o género '
+                           'mais silencioso dos videojogos se tornou um dos seus '
+                           'negócios mais ruidosos. As duas chaveninhas de café, '
+                           'afinal, eram um império disfarçado.'),
+                          ('h2', 'Perguntas frequentes sobre jogos merge'),
+                          ('h3',
+                           'Qual é o jogo merge mais bem-sucedido em dezembro de '
+                           '2026?'),
+                          ('p',
+                           'Segundo as classificações mais recentes publicadas, Gossip '
+                           'Harbor: Merge & Story destaca-se: n.º 2 mundial em '
+                           'receitas de jogos móveis em novembro de 2026 segundo a '
+                           'Sensor Tower, atrás apenas de Roblox, e líder mundial em '
+                           'crescimento de receitas de janeiro a outubro de 2026.'),
+                          ('h3', 'Os jogos merge são gratuitos?'),
+                          ('p',
+                           'Sim, os grandes títulos merge são gratuitos de descarregar '
+                           'e jogar, e ganham dinheiro com compras opcionais dentro do '
+                           'jogo que recarregam a energia ou aceleram o progresso. Os '
+                           'jogos merge e de quebra-cabeça no navegador da GoPlayNova '
+                           'são jogos grátis online sem qualquer download.'),
+                          ('h3',
+                           'Porque são os jogos merge tão populares face ao match-3?'),
+                          ('p',
+                           'Os jogos merge eliminam o fracasso: não há limite de '
+                           'movimentos nem nível para perder, só progresso constante e '
+                           'visível, envolvido numa história e eventos de estação. O '
+                           'match-3 oferece desafios de níveis mais afiados; o merge '
+                           'oferece colecionismo calmo e aberto. Muitos jogadores '
+                           'gostam de ambos.'),
+                          ('h3', 'Quanto dinheiro ganham os jogos merge?'),
+                          ('p',
+                           'As estimativas variam conforme o medidor e a metodologia, '
+                           'mas a Sensor Tower colocou as receitas mundiais do '
+                           'merge-dois acima de 400 milhões de dólares só em outubro '
+                           'de 2026, com Gossip Harbor a contribuir com quase 40 %. '
+                           'Todos estes números são estimativas de terceiros da '
+                           'despesa nas lojas, excluindo publicidade e receitas de '
+                           'lojas web.')],
+                 'excerpt': 'Sem explosões nem passes de batalha estridentes — só duas '
+                            'chávenas de café a tornarem-se uma chávena dourada. E '
+                            'mesmo assim os jogos merge estão perto do topo das '
+                            'receitas móveis, com Gossip Harbor à frente.',
+                 'seo_desc': 'Os jogos merge estão em alta em dezembro de 2026: Gossip '
+                             'Harbor foi o n.º 2 mundial em receitas de jogos móveis '
+                             'em novembro. Veja os números, o segredo dos '
+                             'quebra-cabeças merge e jogue jogos grátis online sem '
+                             'descarregar.',
+                 'seo_title': 'Boom dos jogos merge dezembro 2026: Gossip Harbor, '
+                              'receitas e jogos de quebra-cabeça grátis online | '
+                              'GoPlayNova',
+                 'title': 'Jogos merge, o império silencioso do telemóvel: Gossip '
+                          'Harbor e o boom dos quebra-cabeças em dezembro de 2026'}},
+ 'inline': 'merge-games-gossip-harbor-merge-board-illustration.webp',
+ 'inline_alt': {'ar': 'رسم توضيحي للوحة ألغاز دمج متوهجة على هاتف ذكي فوق طاولة مقهى '
+                      'على الميناء، تندمج فيها فناجين القهوة والليمون والكرواسون '
+                      'وقوارب صغيرة إلى عناصر أكبر',
+                'en': 'Illustration of a glowing merge puzzle board on a smartphone '
+                      'above a seaside cafe table, with coffee cups, lemons, '
+                      'croissants and toy sailboats merging into bigger items',
+                'es': 'Ilustración de un tablero de puzle merge brillante en un '
+                      'smartphone sobre la mesa de un café junto al puerto, donde '
+                      'tazas de café, limones, cruasanes y veleros de juguete se '
+                      'fusionan en objetos mayores',
+                'fr': 'Illustration d’un plateau de puzzle merge lumineux sur un '
+                      'smartphone au-dessus d’une table de café au bord du port, où '
+                      'tasses de café, citrons, croissants et petits voiliers '
+                      'fusionnent en objets plus grands',
+                'pt': 'Ilustração de um tabuleiro de quebra-cabeça merge brilhante num '
+                      'smartphone sobre a mesa de um café junto ao porto, onde '
+                      'chávenas de café, limões, croissants e veleiros de brinquedo se '
+                      'fundem em itens maiores'},
+ 'inline_kind': 'generated',
+ 'related': ['fruit-merge', 'number-hive-honey-merge', 'jewel-quest', 'burger-empire'],
+ 'slug': 'merge-games-gossip-harbor-december-2026'},
+{'date': '2026-12-14',
  'hero': 'fortnite-infinite-season-1-barrier-bay-hero-art.webp',
  'hero_kind': 'generated',
  'i18n': {'ar': {'body': [('p',
