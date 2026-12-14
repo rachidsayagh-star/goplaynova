@@ -286,6 +286,11 @@
 #stage input,#stage textarea,.game-wrap input,.game-wrap textarea,#frame input,#frame textarea{-webkit-user-select:text!important;user-select:text!important;-webkit-touch-callout:default!important}
 </style>
 <script id="gpn-lp-guard-js">(function(){var S="#stage,.game-wrap,#frame,#wrap,.rally-wrap";["contextmenu","selectstart","dragstart"].forEach(function(ev){document.addEventListener(ev,function(e){var t=e.target;if(t&&t.closest&&!t.closest("input,textarea,[contenteditable]")&&t.closest(S))e.preventDefault();},true);});})();</script>
+<style id="gpn-hud-corner-fix">/* 2026-12-14 owner screenshot: back corner stays compact absolute, capsules natural width, objective never clipped */
+.hud .hud-corner{position:absolute!important;width:38px;max-width:38px;height:38px;flex:0 0 auto}
+.hud-pills span:last-child,.hud-row span:last-child{flex:0 1 auto}
+.hud-pills span,.hud-row span{max-width:100%}
+</style>
 </head>
 <body>
 <div class="game-wrap">
@@ -1186,7 +1191,7 @@ window.addEventListener("beforeunload", persist);
   }, true);
 })();
 </script>
-<script src="../../../assets/js/portal.js?v=909a11ae"></script>
+<script src="../../../assets/js/portal.js?v=4376f27f"></script>
 <script id="gpn-fs-exit">(function(){var leaving=false;window.__gpnFsExitBack=function(b){if(!document.fullscreenElement)return false;leaving=true;var home=(b.dataset&&b.dataset.home)||b.getAttribute('href')||'../../';var done=false,go=function(){if(!done){done=true;location.href=home}};try{var p=document.exitFullscreen();if(p&&p.then){p.then(go,go);setTimeout(go,450)}else go()}catch(_){go()}return true};document.addEventListener('click',function(e){var f=e.target.closest&&e.target.closest('#fsBtn');if(f&&document.fullscreenElement){e.preventDefault();e.stopPropagation();try{document.exitFullscreen()}catch(_){}return}var b=e.target.closest&&e.target.closest('#backBtn');if(!b||!document.fullscreenElement)return;e.preventDefault();e.stopPropagation();window.__gpnFsExitBack(b)},true);document.addEventListener('fullscreenchange',function(){if(document.fullscreenElement){try{window.history.pushState({gpnFs:1},'')}catch(_){}}else if(!leaving&&window.history.state&&window.history.state.gpnFs){leaving=true;window.history.back();setTimeout(function(){leaving=false},300)}});window.addEventListener('popstate',function(){if(document.fullscreenElement){leaving=true;try{document.exitFullscreen()}catch(_){}setTimeout(function(){leaving=false},300)}})})();</script>
 </body>
 </html>

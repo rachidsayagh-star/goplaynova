@@ -61,7 +61,7 @@
       "#rally .hud,#stage .topbar,.rally-bar{position:relative;z-index:40!important}" +
       "#fsBtn,#fsBtn2,#fullBtn,#rallyFull,#rallyExitFull,#backBtn," +
       "button[onclick*=\"fullscreen\"]{" +
-      "pointer-events:auto!important;position:relative;z-index:41!important}";
+      "pointer-events:auto!important;z-index:41!important}"; /* no position:relative: it un-absoluted .hud-corner back buttons in early games, stretching them full-width (owner screenshot 2026-12-14) */
     document.head.appendChild(fsStyle);
     if (window.Element && Element.prototype.requestFullscreen &&
         !Element.prototype.__gpnFsPatched) {
