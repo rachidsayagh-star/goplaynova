@@ -17,6 +17,954 @@
 # Arabic copy is Fusha (owner order). No invented statistics or fake news.
 ARTICLES = [
 {'date': '2026-12-15',
+ 'hero': 'palworld-side-by-side-2026-gamer-pc-photo.webp',
+ 'hero_kind': 'real',
+ 'i18n': {'ar': {'body': [('p',
+                           'صدر تحديث Palworld 1.1 بعنوان Side by Side، وهو يغيّر القاعدة التي ظن '
+                           'اللاعبون أنها لن تتغير أبدا: زعماء الأبراج الذين كانوا يقفون في طريقك '
+                           'يمكنهم الآن القتال إلى جانبك. أصدرت Pocketpair الإصدار 1.1 في 15 '
+                           'ديسمبر 2026، ووصفته بأنه أول تحديث رئيسي منذ الإصدار الكامل للعبة '
+                           'Palworld، والميزة الأبرز هي تماما ما يعد به الاسم: يمكن تجنيد كل زعيم '
+                           'برج رفيقا يرافقك. بالنسبة إلى محبي ألعاب البقاء وجمع المخلوقات، ولكل '
+                           'من يتابع الألعاب الرائجة على الحاسوب وPlayStation وXbox، يُعد هذا من '
+                           'أكبر تحديثات ديسمبر 2026 التي وصلت هذا الأسبوع.'),
+                          ('p',
+                           'التحديث أكبر بكثير من ميزة واحدة. يضيف Side by Side نسخا أقوى من هؤلاء '
+                           'الزعماء للاعبي نهاية اللعبة، وصعوبة Extreme جديدة لاثنتين من أصعب '
+                           'المواجهات، وبيضة غامضة مرتبطة بشجرة العالم، و22 مظهرا جديدا للمخلوقات، '
+                           'وأزياء زعماء الأبراج لشخصيتك، وقائمة إنتاج Production Queue تتيح أخيرا '
+                           'جدولة أعمال قاعدتك قبل اكتمال كل المواد في المخزن. وفي اليوم نفسه، '
+                           'أُطلقت Palworld أيضا على متجر Epic Games Store. فيما يلي الشرح الكامل، '
+                           'وكيف يعمل التجنيد فعليا، وماذا يعني ذلك إن كنت تفضل ألعابا مجانية '
+                           'أونلاين تلعبها فورا في متصفحك.'),
+                          ('h2', 'كيف تجنّد كل زعماء الأبراج في Palworld 1.1'),
+                          ('p',
+                           'حتى الآن، كانت Zoe الاستثناء الشهير: زعيمة البرج الوحيدة التي يمكنها '
+                           'الانضمام إليك بينما يبقى الآخرون أعداء إلى الأبد. يوسّع الإصدار 1.1 '
+                           'هذه الفكرة لتشمل القائمة كلها. العملية مرتبطة بالقصة لا بكرة اصطياد. '
+                           'أولا، أكمل المهمة الرئيسية المرتبطة بهزيمة زعيم البرج. وإنهاء تلك '
+                           'المهمة يمنحك تلقائيا سلسلة مهام جانبية عن ذلك الزعيم. أنجز السلسلة — '
+                           'التي تكشف أيضا خلفية كل زعيم وشخصيته — وفي نهايتها تحصل على فرصة '
+                           'تجنيده رفيقا يسافر ويقاتل معك.'),
+                          ('p',
+                           'هذا التصميم مهم. التجنيد يُكتسب عبر المهام لا عبر الحظ، فيستطيع كل '
+                           'لاعب ينهي محطات القصة بناء فريق الأحلام نفسه، وتحوّل المهام الجانبية '
+                           'الأشرار السابقين إلى شخصيات لها دوافع بدل أن يكونوا مجرد جوائز. أضافت '
+                           'Pocketpair أيضا مهام لنسخ أقوى بكثير من زعماء الأبراج، تصبح متاحة عند '
+                           'وصولك إلى شجرة العالم، ما يمنح لاعبي نهاية اللعبة سببا لإعادة زيارة '
+                           'الطاقم كله. أما Zoe نفسها فتكتسب مهارة إشعال النار Kindling ضمن '
+                           'ملاءمات العمل، فتساعد في القاعدة كما في المعركة. وتكمل تغييرات أصغر '
+                           'النظام: المخلوقات التي يقاتل بها زعماء الأبراج يمكن أن تفقس الآن من '
+                           'بيض المخلوقات، والحد الزمني لمعارك زعماء الأبراج أصبح 10 دقائق. وهزيمة '
+                           'الزعيم تمنحك زيه أيضا، ويمكنك ارتداؤه عبر خزانة الملابس العتيقة '
+                           'Antique Dresser دون تغيير إحصائيات درعك المجهز — فانفصل المظهر عن '
+                           'الوظيفة أخيرا.'),
+                          ('h2', 'صعوبة Extreme وبيضة Astralym ونهاية اللعبة الجديدة'),
+                          ('p',
+                           'واضح أن Side by Side صُمم للاعبين الذين أنهوا كل شيء. أُضيفت صعوبة '
+                           'Extreme جديدة، فوق Hard، لكل من Panthalus وزعيم شجرة العالم، وترتيب '
+                           'فتحها صارم: تُفتح Panthalus على Extreme بعد هزيمة زعيم شجرة العالم على '
+                           'Hard، وتُفتح مواجهة زعيم شجرة العالم على Extreme بعد هزيمة Panthalus '
+                           'على Extreme. إنه سلم مصمم ليُصعد بالتسلسل، ويمنح أقوى الزعماء المجندين '
+                           'وأفضل فرق المخلوقات اختبارا حقيقيا. والجدير بالذكر أن Pocketpair لم '
+                           'ترفع حد المستوى، فيأتي التحدي من المواجهات نفسها ومن بناء فريق أفضل لا '
+                           'من جولة أخرى من طحن المستويات.'),
+                          ('p',
+                           'وهناك مكافأة لإنهاء القصة أيضا. بعد هزيمة زعيم شجرة العالم، تتلقى '
+                           'تلقائيا مهمة جديدة، وإكمالها يمنحك بيضة Astralym — البيضة الغامضة التي '
+                           'لمّحت إليها Pocketpair في الإعلان، وتفقس عن مخلوق خاص مرتبط بتلك '
+                           'المواجهة الأخيرة. ولأنها مقفلة خلف نهاية القصة الرئيسية، اعتبرها جائزة '
+                           'من مستوى الحرق القصصي: إن كنت ما تزال تتقدم عبر الأبراج، فسلاسل '
+                           'التجنيد هي طريقك، وAstralym هو الجائزة المنتظرة في القمة. معا، يحوّل '
+                           'سلم Extreme والنسخ الأقوى من الزعماء ومهمة Astralym الإصدار 1.1 إلى '
+                           'توسعة حقيقية لنهاية اللعبة لا إلى حدث موسمي — فكل ما أُضيف محتوى دائم '
+                           'يبقى في اللعبة بعد العطلات.'),
+                          ('h2', 'ترقيات بناء القاعدة: قائمة الإنتاج والمظاهر وتحسينات الراحة'),
+                          ('p',
+                           'كانت Palworld دائما لعبتين في واحدة: مغامرة لاصطياد المخلوقات، ولعبة '
+                           'مصانع لقواعد تعمل بنفسها. يغذي Side by Side النصف الثاني بقائمة '
+                           'الإنتاج Production Queue، التي تتيح جدولة كمية محددة من العناصر في '
+                           'منشآت الإنتاج حتى عندما لا تملك بعد كل المواد المطلوبة. كل من وقف عند '
+                           'طاولة عمل يحسب السبائك والدوائر ذهنيا سيشعر بالفرق فورا: تخطط الطلب، '
+                           'وتجمع مخلوقاتك وتصنع مع وصول المواد، وتستمر القاعدة في العمل بينما أنت '
+                           'تستكشف في الخارج. وتمنح الأثاثات الجديدة وحوامل الأسلحة والأسوار '
+                           'القطرية البنّائين طرقا أكثر لتشكيل قاعدة تبدو منزلا لا مستودعا.'),
+                          ('p',
+                           'وعلى صعيد المظهر، يضيف التحديث 22 مظهرا جديدا للمخلوقات، يمكن تغييرها '
+                           'في منشأة تلبيس المخلوقات، ومن الأمثلة المذكورة في ملاحظات التحديث Punk '
+                           'Rock Tarantriss وDancer Sekhmet وRescue Squad Herbil. وتشمل لمسات '
+                           'الراحة المذكورة مع التحديث أن السباحة لم تعد تستنزف القدرة على التحمل، '
+                           'وأن حقيبة الأجنحة Wing Pack تواصل الانزلاق حتى عندما تفرغ طاقتك — '
+                           'تغييرات صغيرة تزيل أكثر الاحتكاكات إزعاجا من استكشاف الخريطة. لا شيء '
+                           'من هذه الإضافات يغيّر ماهية Palworld؛ بل تصقل الحلقة التي جعلتها '
+                           'ظاهرة: استكشف، اصطد، ابنِ، أتمت، والآن جنّد الزعماء أنفسهم.'),
+                          ('h2',
+                           'إطلاق متجر Epic وعطلة اللعب المجانية ولماذا تعود Palworld إلى الترند'),
+                          ('p',
+                           'لم يكن التوقيت صدفة. أُطلقت Palworld على متجر Epic Games Store في '
+                           'اليوم نفسه، 15 ديسمبر، وتشمل النسخ المشتراة هناك مكافأة Fortnite — زي '
+                           'Depresso وحركة Depresso’s Espresso — دون كلفة إضافية، وهو تعاون يستهدف '
+                           'جمهور Fortnite الضخم مباشرة. وقبل التحديث، نظمت Pocketpair عطلة لعب '
+                           'مجانية على Steam انتهت في 14 ديسمبر، مع انتقال بيانات الحفظ للاعبين '
+                           'الذين اشتروا اللعبة على حساب Steam نفسه، وذُكر أن خصما بنسبة 30% على '
+                           'Steam يستمر حتى 17 ديسمبر. والتحديث نفسه متاح على منصات اللعبة، بما '
+                           'فيها الحاسوب عبر Steam وPlayStation 5 وXbox وMac، وتنضم نسخة Epic إلى '
+                           'تلك القائمة.'),
+                          ('p',
+                           'هذا هو أسلوب الألعاب الحية الحديث منفذا بإتقان: عطلة مجانية لجذب '
+                           'اللاعبين الفضوليين، وخصم لتحويلهم إلى مشترين، وتحديث محتوى كبير يمنح '
+                           'الجميع سببا للعودة، ومظهر تعاوني لاستعارة أضواء لعبة أخرى. ما يزال جمع '
+                           'المخلوقات والبقاء والصناعة من أقوى ترندات الألعاب، وتقف Palworld تماما '
+                           'حيث يتقاطعان. وديسمبر أيضا هو وقت عطلات اللاعبين للغوص في عالم كبير، '
+                           'ولهذا يجدول كثير من الاستوديوهات أكبر تحديثاتهم الآن. ما إذا كان Side '
+                           'by Side سيحقق موجة لاعبين جديدة سيُقاس خلال الأيام المقبلة، لكن '
+                           'المكونات — زعماء محبوبون صاروا حلفاء، ونهاية لعبة أصعب، وإدارة قاعدة '
+                           'أسهل — هي بالضبط ما طلبه المجتمع الحالي.'),
+                          ('h2',
+                           'تحب فرق المخلوقات وبناء القواعد؟ العب ألعابا مجانية أونلاين الآن'),
+                          ('p',
+                           'لا يريد الجميع تثبيت لعبة بقاء ضخمة، وهنا تتألق الألعاب المجانية '
+                           'أونلاين: بلا تحميل وبلا حساب، فقط انقر والعب في متصفحك على الهاتف أو '
+                           'الحاسوب. إن أعجبتك فكرة النجاة من الموجات ببناء يتطور، فإن '
+                           '{game:monster-survivors|Monster Survivors} تقدم إثارة التصويب التلقائي '
+                           'في دقائق. وإن فضلت جانب الإدارة المريح — مساعدون وترقيات وإمبراطورية '
+                           'تنمو مع النقر — فإن {game:capybara-tycoon|Capybara Tycoon} '
+                           'و{game:monkey-mart-tycoon|Monkey Mart Tycoon} تحققان متعة قاعدة '
+                           'Palworld نفسها في جلسات قصيرة. وإن كان الاستيلاء على الأرض مع فريق هو '
+                           'ما تحبه، فإن {game:territory-io-arena|Territory.io Arena} تحوّل '
+                           'السيطرة على الخريطة إلى معركة سريعة ملونة.'),
+                          ('p',
+                           'يمكنك استكشاف مئات الألعاب المجانية الأخرى في المتصفح ضمن قسمي '
+                           '{cat:arcade|ألعاب الأركيد} و{cat:strategy|ألعاب الاستراتيجية}، وكلها '
+                           'قابلة للعب فورا دون تثبيت. ولمزيد من التغطية اليومية للألعاب الرائجة '
+                           'وألعاب أندرويد الجديدة وPlayStation وXbox والحاسوب والرياضات '
+                           'الإلكترونية، تصفح {articles|أحدث مقالات الألعاب} — ننشر قصص ترند جديدة '
+                           'كل يوم. قد يقاتل زعماء Palworld الآن جنبا إلى جنب مع لاعبيهم؛ وعلى '
+                           'GoPlayNova، لعبتك المفضلة المقبلة تنتظرك على الشاشة نفسها.'),
+                          ('h2', 'أسئلة شائعة عن تحديث Palworld 1.1 Side by Side'),
+                          ('h3', 'متى صدر تحديث Palworld 1.1 Side by Side؟'),
+                          ('p',
+                           'صدر إصدار Palworld 1.1 بعنوان Side by Side في 15 ديسمبر 2026. تسميه '
+                           'Pocketpair أول تحديث رئيسي منذ الإصدار الكامل للعبة، ووصل في اليوم '
+                           'نفسه الذي أُطلقت فيه اللعبة على متجر Epic Games Store.'),
+                          ('h3', 'كيف تجنّد زعماء الأبراج في Palworld؟'),
+                          ('p',
+                           'أكمل المهمة الرئيسية المرتبطة بهزيمة زعيم البرج، ثم أنجز سلسلة المهام '
+                           'الجانبية التي تتلقاها تلقائيا. وفي نهاية السلسلة يمكنك تجنيد الزعيم '
+                           'رفيقا. وتُفتح النسخ الأقوى عبر مهام جديدة عند وصولك إلى شجرة العالم.'),
+                          ('h3', 'ما صعوبة Extreme في Palworld 1.1؟'),
+                          ('p',
+                           'Extreme صعوبة جديدة فوق Hard لمواجهتي Panthalus وزعيم شجرة العالم. '
+                           'تُفتح Panthalus على Extreme بعد هزيمة زعيم شجرة العالم على Hard، '
+                           'وتُفتح مواجهة زعيم شجرة العالم على Extreme بعد هزيمة Panthalus على '
+                           'Extreme. ولم يُرفع حد المستوى.'),
+                          ('h3', 'هل تحديث Palworld 1.1 مجاني، وأين يمكنني اللعب؟'),
+                          ('p',
+                           'Side by Side تحديث مجاني لمالكي Palworld على منصاتها، بما فيها الحاسوب '
+                           'عبر Steam وPlayStation 5 وXbox وMac، كما أُطلقت اللعبة على متجر Epic '
+                           'Games Store في 15 ديسمبر 2026 مع مكافأة مظهر Depresso في Fortnite '
+                           'لمشتريات Epic.')],
+                 'excerpt': 'صدر تحديث Palworld 1.1 بعنوان Side by Side في 15 ديسمبر 2026 مع '
+                            'إمكانية تجنيد زعماء الأبراج، وصعوبة Extreme جديدة، و22 مظهرا جديدا '
+                            'للمخلوقات، وإطلاق اللعبة على متجر Epic. إليك كل تفاصيل أكبر تحديث منذ '
+                            'الإصدار الكامل.',
+                 'seo_desc': 'تحديث Palworld 1.1 Side by Side صدر في 15 ديسمبر 2026: جنّد كل زعماء '
+                             'الأبراج، صعوبة Extreme، بيضة Astralym، 22 مظهرا، قائمة الإنتاج '
+                             'وإطلاق Epic. الدليل الكامل مع ألعاب مجانية أونلاين للعب الآن.',
+                 'seo_title': 'تحديث Palworld 1.1 Side by Side: تجنيد زعماء الأبراج | أخبار ألعاب '
+                              'مجانية أونلاين',
+                 'title': 'تحديث Palworld 1.1 «Side by Side» صدر: كل زعماء الأبراج يمكنهم الآن '
+                          'الانضمام إلى فريقك'},
+          'en': {'body': [('p',
+                           'Palworld 1.1 Side by Side is live, and it changes the one rule players '
+                           'thought would never change: the Tower Bosses who once blocked your '
+                           'path can now fight at your side. Pocketpair released version 1.1 on 15 '
+                           'December 2026, describing it as the first major update since the full '
+                           'release of Palworld, and the headline feature is exactly what the name '
+                           'promises — every Tower Boss can be recruited as a companion. For fans '
+                           'of creature-collecting survival games, and for anyone who follows '
+                           'trending PC, PlayStation and Xbox games, this is one of the biggest '
+                           'December 2026 updates to land this week.'),
+                          ('p',
+                           'The update is much more than a single gimmick. Side by Side adds '
+                           'stronger versions of those bosses for late-game players, a brand-new '
+                           'Extreme difficulty for two of the hardest fights in the game, a '
+                           'mysterious egg tied to the World Tree, 22 new Pal skins, tower-boss '
+                           'outfits for your character, and a Production Queue that finally lets '
+                           'your base crafting line up work before every material is in storage. '
+                           'The same day, Palworld also launched on the Epic Games Store. Below is '
+                           'the complete breakdown, how recruitment actually works, and what it '
+                           'means if you prefer free online games you can play instantly in your '
+                           'browser.'),
+                          ('h2', 'How to recruit every Tower Boss in Palworld 1.1'),
+                          ('p',
+                           'Until now, Zoe was the famous exception: the one Tower Boss who could '
+                           'join you while the others stayed enemies forever. Version 1.1 extends '
+                           'that idea to the whole roster. The process is tied to the story rather '
+                           'than to a capture sphere. First, complete the main mission associated '
+                           'with defeating a Tower Boss. Finishing that mission automatically '
+                           'gives you a chain of side missions about that boss. Work through the '
+                           'chain — which also fills in each boss’s backstory and personality — '
+                           'and at the end you get the opportunity to recruit them as a companion '
+                           'who travels and fights with you.'),
+                          ('p',
+                           'That design choice matters. Recruitment is earned through quests '
+                           'instead of luck, so every player who finishes the story beats can '
+                           'build the same dream team, and the side missions turn former villains '
+                           'into characters with motives rather than trophies. Pocketpair also '
+                           'added missions for significantly more powerful versions of the Tower '
+                           'Bosses, which become available once you reach the World Tree, giving '
+                           'endgame players a reason to revisit the whole cast. Zoe herself gains '
+                           'Kindling as a Work Suitability, so she can help around the base as '
+                           'well as in battle. Two smaller changes round out the system: the Pals '
+                           'that Tower Bosses fight with can now hatch from Pal Eggs, and the time '
+                           'limit for Tower Boss battles is now 10 minutes. Defeating a boss also '
+                           'earns you their outfit, which you can wear through the Antique Dresser '
+                           'without changing the stats of your equipped armour — fashion and '
+                           'function finally separated.'),
+                          ('h2', 'Extreme difficulty, the Astralym egg and the new endgame'),
+                          ('p',
+                           'Side by Side is clearly built for players who have already finished '
+                           'everything. A new Extreme difficulty, sitting above Hard, has been '
+                           'added to both Panthalus and the World Tree Boss, and the unlock order '
+                           'is strict: Panthalus Extreme opens after you defeat the World Tree '
+                           'Boss on Hard, and World Tree Boss Extreme opens after you defeat '
+                           'Panthalus on Extreme. It is a ladder designed to be climbed in '
+                           'sequence, and it gives the strongest recruited bosses and the most '
+                           'optimised Pal teams a genuine test. Notably, Pocketpair did not raise '
+                           'the level cap, so the challenge comes from the fights themselves and '
+                           'from better team building rather than from another round of grinding '
+                           'levels.'),
+                          ('p',
+                           'There is also a reward for finishing the story. After defeating the '
+                           'World Tree Boss, you automatically receive a new mission, and '
+                           'completing it grants an Astralym Egg — the mysterious egg Pocketpair '
+                           'teased in the announcement, hatching into a special Pal connected to '
+                           'that final encounter. Because it is locked behind the end of the main '
+                           'story, consider it a spoiler-tier prize: if you are still progressing '
+                           'through the towers, the recruitment chains are your path, and Astralym '
+                           'is the prize waiting at the top. Together, the Extreme ladder, the '
+                           'stronger boss versions and the Astralym mission turn 1.1 into a true '
+                           'endgame expansion rather than a seasonal event — everything added is '
+                           'permanent content that stays in the game after the holidays.'),
+                          ('h2',
+                           'Base building upgrades: Production Queue, skins and quality of life'),
+                          ('p',
+                           'Palworld has always been two games in one: an adventure about catching '
+                           'creatures, and a factory game about bases that run themselves. Side by '
+                           'Side feeds the second half with the Production Queue, which lets you '
+                           'queue a specified quantity of items at production facilities even when '
+                           'you do not yet have all the required materials. Anyone who has stood '
+                           'at a workbench doing mental arithmetic about ingots and circuits will '
+                           'feel the difference immediately: you plan the order, your Pals gather '
+                           'and craft as materials arrive, and the base keeps moving while you are '
+                           'out exploring. New furniture, weapon mounts and diagonal fences give '
+                           'builders more ways to shape a base that looks like a home instead of a '
+                           'warehouse.'),
+                          ('p',
+                           'On the cosmetic side, the update adds 22 new Pal skins, changeable at '
+                           'the Pal Dressing Facility, with examples reported from the patch notes '
+                           'including Punk Rock Tarantriss, Dancer Sekhmet and Rescue Squad '
+                           'Herbil. Quality-of-life touches reported alongside the patch include '
+                           'swimming no longer draining stamina and the Wing Pack continuing to '
+                           'glide even when your energy is empty — small changes that remove the '
+                           'most annoying friction from exploring the map. None of these additions '
+                           'changes what Palworld is; they polish the loop that made it a '
+                           'phenomenon: explore, catch, build, automate, and now, recruit the '
+                           'bosses themselves.'),
+                          ('h2',
+                           'Epic Games Store launch, free weekend and why Palworld is trending '
+                           'again'),
+                          ('p',
+                           'The timing was no accident. Palworld launched on the Epic Games Store '
+                           'on the same day, 15 December, and copies bought there include a '
+                           'Fortnite bonus — the Depresso Outfit and Depresso’s Espresso Emote — '
+                           'at no extra cost, a crossover aimed squarely at the huge Fortnite '
+                           'audience. Ahead of the update, Pocketpair ran a Steam free weekend '
+                           'that ended on 14 December, with save data carrying over for players '
+                           'who bought the game on the same Steam account, and a 30% Steam '
+                           'discount was reported as running until 17 December. The update itself '
+                           'is available across the game’s platforms, including PC via Steam, '
+                           'PlayStation 5, Xbox and Mac, with the Epic version joining that list.'),
+                          ('p',
+                           'This is the modern live-game playbook executed well: a free weekend to '
+                           'pull in curious players, a discount to convert them, a major content '
+                           'update to give everyone a reason to return, and a crossover cosmetic '
+                           'to borrow another game’s spotlight. Creature-collecting and '
+                           'survival-crafting remain two of the strongest trends in gaming, and '
+                           'Palworld sits exactly where they overlap. December is also when '
+                           'players have holiday time to sink into a big world, which is why so '
+                           'many studios schedule their largest updates now. Whether Side by Side '
+                           'produces another player surge will be measured over the coming days, '
+                           'but the ingredients — beloved bosses turned allies, a harder endgame, '
+                           'and easier base management — are precisely what the existing community '
+                           'asked for.'),
+                          ('h2',
+                           'Love creature teams and base building? Play free online games now'),
+                          ('p',
+                           'Not everyone wants to install a huge survival game, and that is where '
+                           'free online games shine: no download, no account, just click and play '
+                           'in your browser on phone or computer. If the idea of surviving waves '
+                           'with a growing build appeals to you, {game:monster-survivors|Monster '
+                           'Survivors} delivers that auto-shooter thrill in minutes. If you prefer '
+                           'the cosy management side — helpers, upgrades and an empire that grows '
+                           'while you tap — {game:capybara-tycoon|Capybara Tycoon} and '
+                           '{game:monkey-mart-tycoon|Monkey Mart Tycoon} scratch the same itch as '
+                           'a Palworld base, in snack-sized sessions. And if claiming territory '
+                           'with a team is your thing, {game:territory-io-arena|Territory.io '
+                           'Arena} turns map control into a fast, colourful battle.'),
+                          ('p',
+                           'You can explore hundreds more free browser games across our '
+                           '{cat:arcade|arcade games} and {cat:strategy|strategy games} '
+                           'categories, all playable instantly with no installation. For more '
+                           'daily coverage of trending games, new Android games, PlayStation, '
+                           'Xbox, PC and esports, browse our {articles|latest gaming articles} — '
+                           'we publish fresh trend stories every day. Palworld’s bosses may now '
+                           'fight side by side with their players; on GoPlayNova, your next '
+                           'favourite game is already waiting on the same screen.'),
+                          ('h2', 'Palworld 1.1 Side by Side FAQ'),
+                          ('h3', 'When did Palworld 1.1 Side by Side release?'),
+                          ('p',
+                           'Palworld version 1.1, Side by Side, was released on 15 December 2026. '
+                           'Pocketpair calls it the first major update since the full release of '
+                           'Palworld, and it arrived the same day the game launched on the Epic '
+                           'Games Store.'),
+                          ('h3', 'How do you recruit Tower Bosses in Palworld?'),
+                          ('p',
+                           'Complete the main mission tied to defeating a Tower Boss, then finish '
+                           'the chain of side missions you receive automatically. At the end of '
+                           'the chain you can recruit the boss as a companion. Stronger versions '
+                           'unlock through new missions once you reach the World Tree.'),
+                          ('h3', 'What is the Extreme difficulty in Palworld 1.1?'),
+                          ('p',
+                           'Extreme is a new difficulty above Hard for Panthalus and the World '
+                           'Tree Boss. Panthalus Extreme unlocks after defeating the World Tree '
+                           'Boss on Hard, and World Tree Boss Extreme unlocks after defeating '
+                           'Panthalus on Extreme. The level cap was not raised.'),
+                          ('h3', 'Is the Palworld 1.1 update free, and where can I play?'),
+                          ('p',
+                           'Side by Side is a free update for owners of Palworld on its platforms, '
+                           'including PC via Steam, PlayStation 5, Xbox and Mac, and the game also '
+                           'launched on the Epic Games Store on 15 December 2026 with a Fortnite '
+                           'Depresso cosmetic bonus for Epic purchases.')],
+                 'excerpt': 'Palworld version 1.1, Side by Side, launched on 15 December 2026 with '
+                            'recruitable Tower Bosses, an Extreme difficulty, 22 new Pal skins and '
+                            'an Epic Games Store debut. Here is everything in the biggest Palworld '
+                            'update since full release.',
+                 'seo_desc': 'Palworld 1.1 Side by Side is live on 15 December 2026: recruit every '
+                             'Tower Boss, Extreme difficulty, Astralym egg, 22 skins, Production '
+                             'Queue and Epic launch. Full guide plus free online games to play '
+                             'now.',
+                 'seo_title': 'Palworld 1.1 Side by Side Update: Recruit Tower Bosses | Free '
+                              'Online Games News',
+                 'title': 'Palworld 1.1 Side by Side Is Out: Every Tower Boss Can Now Join Your '
+                          'Team'},
+          'es': {'body': [('p',
+                           'Palworld 1.1 Side by Side ya está disponible, y cambia la regla que '
+                           'los jugadores creían inmutable: los Jefes de Torre que antes '
+                           'bloqueaban tu camino ahora pueden luchar a tu lado. Pocketpair publicó '
+                           'la versión 1.1 el 15 de diciembre de 2026, describiéndola como la '
+                           'primera gran actualización desde el lanzamiento completo de Palworld, '
+                           'y la novedad principal es exactamente lo que promete el nombre: cada '
+                           'Jefe de Torre puede ser reclutado como compañero. Para los fans de los '
+                           'juegos de supervivencia y captura de criaturas, y para quien sigue los '
+                           'juegos en tendencia en PC, PlayStation y Xbox, es una de las mayores '
+                           'actualizaciones de diciembre de 2026 de esta semana.'),
+                          ('p',
+                           'La actualización es mucho más que una sola idea. Side by Side añade '
+                           'versiones más fuertes de esos jefes para el final del juego, una nueva '
+                           'dificultad Extreme para dos de los combates más duros, un huevo '
+                           'misterioso ligado al Árbol del Mundo, 22 aspectos nuevos de Pals, los '
+                           'trajes de los Jefes de Torre para tu personaje y una cola de '
+                           'producción que por fin permite planificar el trabajo de tu base antes '
+                           'de tener todos los materiales en el almacén. Ese mismo día, Palworld '
+                           'también se lanzó en Epic Games Store. A continuación, el desglose '
+                           'completo, cómo funciona realmente el reclutamiento y qué significa si '
+                           'prefieres juegos gratis online que puedes jugar al instante en tu '
+                           'navegador.'),
+                          ('h2', 'Cómo reclutar a cada Jefe de Torre en Palworld 1.1'),
+                          ('p',
+                           'Hasta ahora, Zoe era la excepción famosa: la única Jefa de Torre que '
+                           'podía unirse a ti mientras los demás seguían siendo enemigos para '
+                           'siempre. La versión 1.1 extiende esa idea a toda la lista. El proceso '
+                           'está ligado a la historia, no a una esfera de captura. Primero, '
+                           'completa la misión principal asociada a derrotar a un Jefe de Torre. '
+                           'Terminarla te da automáticamente una cadena de misiones secundarias '
+                           'sobre ese jefe. Recorre la cadena — que también revela el pasado y la '
+                           'personalidad de cada jefe — y al final tendrás la oportunidad de '
+                           'reclutarlo como compañero que viaja y lucha contigo.'),
+                          ('p',
+                           'Esa decisión de diseño importa. El reclutamiento se gana con misiones '
+                           'en lugar de suerte, así que cada jugador que termina los momentos de '
+                           'la historia puede construir el mismo equipo soñado, y las misiones '
+                           'secundarias convierten a antiguos villanos en personajes con '
+                           'motivaciones en lugar de trofeos. Pocketpair también añadió misiones '
+                           'para versiones mucho más poderosas de los Jefes de Torre, disponibles '
+                           'al llegar al Árbol del Mundo, dando a los jugadores del final una '
+                           'razón para revisitar a todo el reparto. La propia Zoe gana Encendido '
+                           '(Kindling) como aptitud de trabajo, para ayudar en la base además de '
+                           'en batalla. Dos cambios menores completan el sistema: los Pals con los '
+                           'que luchan los Jefes de Torre ahora pueden nacer de huevos de Pal, y '
+                           'el límite de tiempo de los combates contra Jefes de Torre es ahora de '
+                           '10 minutos. Derrotar a un jefe también te da su traje, que puedes '
+                           'llevar con el Armario Antiguo sin cambiar las estadísticas de tu '
+                           'armadura equipada: moda y función por fin separadas.'),
+                          ('h2',
+                           'Dificultad Extreme, el huevo de Astralym y el nuevo final del juego'),
+                          ('p',
+                           'Side by Side está claramente pensada para jugadores que ya lo han '
+                           'terminado todo. Se ha añadido una nueva dificultad Extreme, por encima '
+                           'de Hard, tanto para Panthalus como para el Jefe del Árbol del Mundo, y '
+                           'el orden de desbloqueo es estricto: Panthalus en Extreme se abre tras '
+                           'derrotar al Jefe del Árbol del Mundo en Hard, y el Jefe del Árbol del '
+                           'Mundo en Extreme se abre tras derrotar a Panthalus en Extreme. Es una '
+                           'escalera pensada para subirse en orden, que da a los jefes reclutados '
+                           'más fuertes y a los equipos de Pals más optimizados una prueba de '
+                           'verdad. Cabe destacar que Pocketpair no subió el nivel máximo, así que '
+                           'el reto viene de los propios combates y de construir mejor tu equipo, '
+                           'no de otra ronda de farmeo de niveles.'),
+                          ('p',
+                           'También hay recompensa por terminar la historia. Tras derrotar al Jefe '
+                           'del Árbol del Mundo, recibes automáticamente una nueva misión, y '
+                           'completarla te concede un huevo de Astralym: el huevo misterioso que '
+                           'Pocketpair anticipó en el anuncio, del que nace un Pal especial ligado '
+                           'a ese encuentro final. Como está bloqueado tras el final de la '
+                           'historia principal, considéralo un premio con spoilers: si aún avanzas '
+                           'por las torres, las cadenas de reclutamiento son tu camino y Astralym '
+                           'es el premio que espera en la cima. Juntos, la escalera Extreme, las '
+                           'versiones más fuertes de los jefes y la misión de Astralym convierten '
+                           'la 1.1 en una verdadera expansión del final del juego y no en un '
+                           'evento de temporada: todo lo añadido es contenido permanente que se '
+                           'queda tras las fiestas.'),
+                          ('h2', 'Mejoras de base: cola de producción, aspectos y calidad de vida'),
+                          ('p',
+                           'Palworld siempre ha sido dos juegos en uno: una aventura de capturar '
+                           'criaturas y un juego de fábricas con bases que funcionan solas. Side '
+                           'by Side alimenta la segunda mitad con la cola de producción '
+                           '(Production Queue), que permite poner en cola una cantidad concreta de '
+                           'objetos en las instalaciones de producción aunque aún no tengas todos '
+                           'los materiales necesarios. Quien haya hecho cálculos mentales de '
+                           'lingotes y circuitos frente a un banco de trabajo notará la diferencia '
+                           'al instante: planificas el pedido, tus Pals recogen y fabrican a '
+                           'medida que llegan los materiales, y la base sigue en marcha mientras '
+                           'exploras. Nuevos muebles, soportes de armas y vallas diagonales dan a '
+                           'los constructores más formas de crear una base que parezca un hogar y '
+                           'no un almacén.'),
+                          ('p',
+                           'En lo cosmético, la actualización añade 22 aspectos nuevos de Pals, '
+                           'cambiables en la instalación de vestuario de Pals, con ejemplos '
+                           'citados en las notas del parche como Punk Rock Tarantriss, Dancer '
+                           'Sekhmet y Rescue Squad Herbil. Los toques de calidad de vida '
+                           'reportados junto al parche incluyen que nadar ya no consume '
+                           'resistencia y que la mochila alada Wing Pack sigue planeando aunque tu '
+                           'energía esté vacía: pequeños cambios que eliminan la fricción más '
+                           'molesta al explorar el mapa. Nada de esto cambia lo que es Palworld; '
+                           'pule el bucle que lo convirtió en fenómeno: explorar, capturar, '
+                           'construir, automatizar y, ahora, reclutar a los propios jefes.'),
+                          ('h2',
+                           'Lanzamiento en Epic Games Store, fin de semana gratis y por qué '
+                           'Palworld vuelve a ser tendencia'),
+                          ('p',
+                           'El momento no fue casualidad. Palworld se lanzó en Epic Games Store el '
+                           'mismo día, 15 de diciembre, y las copias compradas allí incluyen un '
+                           'bonus de Fortnite — el traje Depresso y el gesto Espresso de Depresso '
+                           '— sin coste adicional, un cruce dirigido directamente al enorme '
+                           'público de Fortnite. Antes de la actualización, Pocketpair organizó un '
+                           'fin de semana gratis en Steam que terminó el 14 de diciembre, con '
+                           'transferencia de partidas para quienes compraran el juego en la misma '
+                           'cuenta de Steam, y se informó de un descuento del 30 % en Steam hasta '
+                           'el 17 de diciembre. La actualización en sí está disponible en las '
+                           'plataformas del juego, incluido PC vía Steam, PlayStation 5, Xbox y '
+                           'Mac, con la versión de Epic sumándose a la lista.'),
+                          ('p',
+                           'Es el manual moderno del juego como servicio ejecutado con cuidado: un '
+                           'fin de semana gratis para atraer curiosos, un descuento para '
+                           'convertirlos, una gran actualización de contenido para dar a todos una '
+                           'razón para volver y un cosmético de cruce para tomar prestado el foco '
+                           'de otro juego. La captura de criaturas y la supervivencia con '
+                           'fabricación siguen siendo dos de las tendencias más fuertes del '
+                           'videojuego, y Palworld está justo donde se cruzan. Diciembre también '
+                           'es cuando los jugadores tienen vacaciones para sumergirse en un mundo '
+                           'grande, por eso tantos estudios programan ahora sus mayores '
+                           'actualizaciones. Si Side by Side produce otra oleada de jugadores se '
+                           'medirá en los próximos días, pero los ingredientes — jefes queridos '
+                           'convertidos en aliados, un final más duro y una gestión de base más '
+                           'fácil — son exactamente lo que pedía la comunidad actual.'),
+                          ('h2',
+                           '¿Te gustan los equipos de criaturas y construir bases? Juega gratis '
+                           'online ahora'),
+                          ('p',
+                           'No todo el mundo quiere instalar un enorme juego de supervivencia, y '
+                           'ahí brillan los juegos gratis online: sin descarga, sin cuenta, solo '
+                           'clic y a jugar en tu navegador en el móvil o el ordenador. Si te atrae '
+                           'sobrevivir a oleadas con una build que crece, '
+                           '{game:monster-survivors|Monster Survivors} ofrece esa emoción de '
+                           'shooter automático en minutos. Si prefieres el lado de gestión '
+                           'tranquila — ayudantes, mejoras y un imperio que crece al tocar — '
+                           '{game:capybara-tycoon|Capybara Tycoon} y '
+                           '{game:monkey-mart-tycoon|Monkey Mart Tycoon} dan el mismo gusto que '
+                           'una base de Palworld en sesiones cortas. Y si lo tuyo es conquistar '
+                           'territorio en equipo, {game:territory-io-arena|Territory.io Arena} '
+                           'convierte el control del mapa en una batalla rápida y colorida.'),
+                          ('p',
+                           'Puedes explorar cientos de juegos de navegador gratuitos más en '
+                           'nuestras categorías de {cat:arcade|juegos arcade} y '
+                           '{cat:strategy|juegos de estrategia}, todos jugables al instante sin '
+                           'instalación. Para más cobertura diaria de juegos en tendencia, nuevos '
+                           'juegos de Android, PlayStation, Xbox, PC y esports, visita nuestros '
+                           '{articles|últimos artículos de juegos}: publicamos historias de '
+                           'tendencias nuevas cada día. Los jefes de Palworld ya luchan codo con '
+                           'codo con sus jugadores; en GoPlayNova, tu próximo juego favorito ya te '
+                           'espera en la misma pantalla.'),
+                          ('h2', 'Preguntas frecuentes de Palworld 1.1 Side by Side'),
+                          ('h3', '¿Cuándo salió Palworld 1.1 Side by Side?'),
+                          ('p',
+                           'Palworld versión 1.1, Side by Side, se lanzó el 15 de diciembre de '
+                           '2026. Pocketpair la llama la primera gran actualización desde el '
+                           'lanzamiento completo de Palworld, y llegó el mismo día en que el juego '
+                           'se lanzó en Epic Games Store.'),
+                          ('h3', '¿Cómo se recluta a los Jefes de Torre en Palworld?'),
+                          ('p',
+                           'Completa la misión principal ligada a derrotar a un Jefe de Torre y '
+                           'termina la cadena de misiones secundarias que recibes automáticamente. '
+                           'Al final de la cadena puedes reclutar al jefe como compañero. Las '
+                           'versiones más fuertes se desbloquean con nuevas misiones al llegar al '
+                           'Árbol del Mundo.'),
+                          ('h3', '¿Qué es la dificultad Extreme en Palworld 1.1?'),
+                          ('p',
+                           'Extreme es una nueva dificultad por encima de Hard para Panthalus y el '
+                           'Jefe del Árbol del Mundo. Panthalus en Extreme se desbloquea tras '
+                           'derrotar al Jefe del Árbol del Mundo en Hard, y el Jefe del Árbol del '
+                           'Mundo en Extreme tras derrotar a Panthalus en Extreme. El nivel máximo '
+                           'no subió.'),
+                          ('h3', '¿La actualización Palworld 1.1 es gratis y dónde puedo jugar?'),
+                          ('p',
+                           'Side by Side es una actualización gratuita para los dueños de Palworld '
+                           'en sus plataformas, incluido PC vía Steam, PlayStation 5, Xbox y Mac, '
+                           'y el juego también se lanzó en Epic Games Store el 15 de diciembre de '
+                           '2026 con un bonus cosmético Depresso de Fortnite para las compras en '
+                           'Epic.')],
+                 'excerpt': 'Palworld versión 1.1, Side by Side, se lanzó el 15 de diciembre de '
+                            '2026 con Jefes de Torre reclutables, una dificultad Extreme, 22 '
+                            'aspectos nuevos de Pals y el debut en Epic Games Store. Todo lo que '
+                            'trae la mayor actualización desde el lanzamiento completo.',
+                 'seo_desc': 'Palworld 1.1 Side by Side está disponible el 15 de diciembre de '
+                             '2026: recluta a cada Jefe de Torre, dificultad Extreme, huevo de '
+                             'Astralym, 22 aspectos, cola de producción y lanzamiento en Epic. '
+                             'Guía completa y juegos gratis online para jugar ahora.',
+                 'seo_title': 'Actualización Palworld 1.1 Side by Side: recluta Jefes de Torre | '
+                              'Noticias de juegos gratis online',
+                 'title': 'Palworld 1.1 Side by Side ya está aquí: cada Jefe de Torre puede unirse '
+                          'ahora a tu equipo'},
+          'fr': {'body': [('p',
+                           'Palworld 1.1 Side by Side est disponible, et elle change la règle que '
+                           'les joueurs pensaient immuable : les Boss de Tour qui bloquaient votre '
+                           'route peuvent désormais combattre à vos côtés. Pocketpair a publié la '
+                           'version 1.1 le 15 décembre 2026, présentée comme la première mise à '
+                           'jour majeure depuis la sortie complète de Palworld, et la nouveauté '
+                           'phare est exactement ce que le nom promet — chaque Boss de Tour peut '
+                           'être recruté comme compagnon. Pour les fans de jeux de survie et de '
+                           'capture de créatures, et pour tous ceux qui suivent les jeux tendance '
+                           'sur PC, PlayStation et Xbox, c’est l’une des plus grosses mises à jour '
+                           'de décembre 2026 cette semaine.'),
+                          ('p',
+                           'La mise à jour va bien au-delà d’une seule idée. Side by Side ajoute '
+                           'des versions plus fortes de ces boss pour la fin de partie, une toute '
+                           'nouvelle difficulté Extreme pour deux des combats les plus durs du '
+                           'jeu, un œuf mystérieux lié à l’Arbre-Monde, 22 nouveaux skins de Pals, '
+                           'les tenues des Boss de Tour pour votre personnage, et une file de '
+                           'production qui permet enfin de planifier le travail de votre base '
+                           'avant que tous les matériaux soient en stock. Le même jour, Palworld '
+                           'est aussi sorti sur l’Epic Games Store. Voici le détail complet, '
+                           'comment fonctionne vraiment le recrutement, et ce que cela signifie si '
+                           'vous préférez les jeux en ligne gratuits jouables instantanément dans '
+                           'votre navigateur.'),
+                          ('h2', 'Comment recruter chaque Boss de Tour dans Palworld 1.1'),
+                          ('p',
+                           'Jusqu’ici, Zoe était l’exception célèbre : la seule Boss de Tour '
+                           'pouvant vous rejoindre pendant que les autres restaient des ennemis '
+                           'pour toujours. La version 1.1 étend cette idée à tout le roster. Le '
+                           'processus est lié à l’histoire plutôt qu’à une sphère de capture. '
+                           'D’abord, terminez la mission principale associée à la défaite d’un '
+                           'Boss de Tour. La terminer vous donne automatiquement une chaîne de '
+                           'missions secondaires sur ce boss. Parcourez la chaîne — qui dévoile '
+                           'aussi le passé et la personnalité de chaque boss — et à la fin, vous '
+                           'avez la possibilité de le recruter comme compagnon qui voyage et '
+                           'combat avec vous.'),
+                          ('p',
+                           'Ce choix de design compte. Le recrutement se gagne par des quêtes '
+                           'plutôt que par la chance, donc chaque joueur qui termine les étapes de '
+                           'l’histoire peut construire la même équipe de rêve, et les missions '
+                           'secondaires transforment d’anciens méchants en personnages avec des '
+                           'motivations plutôt qu’en trophées. Pocketpair a aussi ajouté des '
+                           'missions pour des versions nettement plus puissantes des Boss de Tour, '
+                           'disponibles une fois l’Arbre-Monde atteint, donnant aux joueurs de fin '
+                           'de partie une raison de revisiter tout le casting. Zoe elle-même gagne '
+                           'l’aptitude Allumage (Kindling), pour aider à la base comme au combat. '
+                           'Deux changements plus petits complètent le système : les Pals avec '
+                           'lesquels les Boss de Tour combattent peuvent désormais éclore d’œufs '
+                           'de Pals, et la limite de temps des combats de Boss de Tour passe à 10 '
+                           'minutes. Vaincre un boss vous donne aussi sa tenue, portable via '
+                           'l’Armoire Antique sans changer les statistiques de votre armure '
+                           'équipée — le style et la fonction enfin séparés.'),
+                          ('h2', 'Difficulté Extreme, œuf d’Astralym et nouvelle fin de partie'),
+                          ('p',
+                           'Side by Side est clairement conçue pour les joueurs qui ont déjà tout '
+                           'terminé. Une nouvelle difficulté Extreme, au-dessus de Hard, a été '
+                           'ajoutée à Panthalus et au Boss de l’Arbre-Monde, et l’ordre de '
+                           'déblocage est strict : Panthalus Extreme s’ouvre après avoir vaincu le '
+                           'Boss de l’Arbre-Monde en Hard, et le Boss de l’Arbre-Monde Extreme '
+                           's’ouvre après avoir vaincu Panthalus en Extreme. C’est une échelle à '
+                           'gravir dans l’ordre, qui offre aux boss recrutés les plus forts et aux '
+                           'équipes de Pals les plus optimisées un vrai test. Fait notable, '
+                           'Pocketpair n’a pas relevé le niveau maximum : le défi vient des '
+                           'combats eux-mêmes et d’une meilleure construction d’équipe plutôt que '
+                           'd’une nouvelle série de niveaux à farmer.'),
+                          ('p',
+                           'Il y a aussi une récompense pour terminer l’histoire. Après avoir '
+                           'vaincu le Boss de l’Arbre-Monde, vous recevez automatiquement une '
+                           'nouvelle mission, et la terminer vous donne un œuf d’Astralym — l’œuf '
+                           'mystérieux que Pocketpair avait teasé dans l’annonce, qui éclot en un '
+                           'Pal spécial lié à cette rencontre finale. Comme il est verrouillé '
+                           'derrière la fin de l’histoire principale, considérez-le comme un prix '
+                           'de niveau spoiler : si vous progressez encore dans les tours, les '
+                           'chaînes de recrutement sont votre chemin, et Astralym est la '
+                           'récompense qui attend au sommet. Ensemble, l’échelle Extreme, les '
+                           'versions plus fortes des boss et la mission Astralym font de la 1.1 '
+                           'une vraie extension de fin de partie plutôt qu’un événement saisonnier '
+                           '— tout ce qui est ajouté est du contenu permanent qui reste dans le '
+                           'jeu après les fêtes.'),
+                          ('h2',
+                           'Améliorations de base : file de production, skins et confort de jeu'),
+                          ('p',
+                           'Palworld a toujours été deux jeux en un : une aventure de capture de '
+                           'créatures, et un jeu d’usine avec des bases qui fonctionnent toutes '
+                           'seules. Side by Side nourrit la seconde moitié avec la file de '
+                           'production (Production Queue), qui permet de mettre en file une '
+                           'quantité précise d’objets dans les installations de production même '
+                           'sans avoir encore tous les matériaux requis. Quiconque a fait du '
+                           'calcul mental de lingots et de circuits devant un établi sentira '
+                           'immédiatement la différence : vous planifiez la commande, vos Pals '
+                           'récoltent et fabriquent à mesure que les matériaux arrivent, et la '
+                           'base continue de tourner pendant que vous explorez. De nouveaux '
+                           'meubles, des supports d’armes et des clôtures diagonales donnent aux '
+                           'constructeurs plus de façons de façonner une base qui ressemble à un '
+                           'foyer plutôt qu’à un entrepôt.'),
+                          ('p',
+                           'Côté cosmétique, la mise à jour ajoute 22 nouveaux skins de Pals, '
+                           'changeables à l’installation d’habillage des Pals, avec des exemples '
+                           'cités dans les notes de patch comme Punk Rock Tarantriss, Dancer '
+                           'Sekhmet et Rescue Squad Herbil. Les touches de confort rapportées avec '
+                           'le patch incluent la nage qui ne draine plus l’endurance et le Wing '
+                           'Pack qui continue de planer même quand votre énergie est vide — de '
+                           'petits changements qui retirent les frictions les plus agaçantes de '
+                           'l’exploration. Aucun de ces ajouts ne change ce qu’est Palworld ; ils '
+                           'polissent la boucle qui en a fait un phénomène : explorer, capturer, '
+                           'construire, automatiser, et désormais recruter les boss eux-mêmes.'),
+                          ('h2',
+                           'Lancement Epic Games Store, week-end gratuit et pourquoi Palworld '
+                           'redevient tendance'),
+                          ('p',
+                           'Le timing n’était pas un hasard. Palworld est sorti sur l’Epic Games '
+                           'Store le même jour, le 15 décembre, et les exemplaires achetés là-bas '
+                           'incluent un bonus Fortnite — la tenue Depresso et l’emote Espresso de '
+                           'Depresso — sans coût supplémentaire, un crossover visant directement '
+                           'l’immense public de Fortnite. Avant la mise à jour, Pocketpair a '
+                           'organisé un week-end gratuit sur Steam qui s’est terminé le 14 '
+                           'décembre, avec transfert des sauvegardes pour les joueurs ayant acheté '
+                           'le jeu sur le même compte Steam, et une réduction Steam de 30 % était '
+                           'annoncée jusqu’au 17 décembre. La mise à jour elle-même est disponible '
+                           'sur les plateformes du jeu, dont le PC via Steam, la PlayStation 5, '
+                           'Xbox et Mac, la version Epic rejoignant cette liste.'),
+                          ('p',
+                           'C’est le manuel moderne du jeu live-service exécuté avec soin : un '
+                           'week-end gratuit pour attirer les curieux, une réduction pour les '
+                           'convertir, une mise à jour de contenu majeure pour donner à tout le '
+                           'monde une raison de revenir, et un cosmétique crossover pour emprunter '
+                           'les projecteurs d’un autre jeu. La capture de créatures et la '
+                           'survie-craft restent deux des tendances les plus fortes du jeu vidéo, '
+                           'et Palworld se situe exactement à leur croisement. Décembre est aussi '
+                           'le moment où les joueurs ont du temps de vacances à investir dans un '
+                           'grand monde, raison pour laquelle tant de studios y programment leurs '
+                           'plus grosses mises à jour. Que Side by Side produise une nouvelle '
+                           'vague de joueurs se mesurera dans les prochains jours, mais les '
+                           'ingrédients — des boss adorés devenus alliés, une fin de partie plus '
+                           'dure et une gestion de base plus facile — sont précisément ce que la '
+                           'communauté actuelle demandait.'),
+                          ('h2',
+                           'Vous aimez les équipes de créatures et la construction de bases ? '
+                           'Jouez à des jeux en ligne gratuits'),
+                          ('p',
+                           'Tout le monde ne veut pas installer un énorme jeu de survie, et c’est '
+                           'là que les jeux en ligne gratuits brillent : aucun téléchargement, '
+                           'aucun compte, cliquez et jouez dans votre navigateur sur mobile ou '
+                           'ordinateur. Si survivre à des vagues avec un build qui grandit vous '
+                           'attire, {game:monster-survivors|Monster Survivors} offre ce frisson '
+                           'd’auto-shooter en quelques minutes. Si vous préférez le côté gestion '
+                           'cosy — aides, améliorations et un empire qui grandit à chaque tap — '
+                           '{game:capybara-tycoon|Capybara Tycoon} et '
+                           '{game:monkey-mart-tycoon|Monkey Mart Tycoon} procurent le même plaisir '
+                           'qu’une base Palworld, en sessions snack. Et si conquérir du territoire '
+                           'en équipe est votre truc, {game:territory-io-arena|Territory.io Arena} '
+                           'transforme le contrôle de la carte en bataille rapide et colorée.'),
+                          ('p',
+                           'Vous pouvez explorer des centaines d’autres jeux navigateur gratuits '
+                           'dans nos catégories {cat:arcade|jeux d’arcade} et {cat:strategy|jeux '
+                           'de stratégie}, tous jouables instantanément sans installation. Pour '
+                           'plus d’actualité quotidienne sur les jeux tendance, les nouveaux jeux '
+                           'Android, PlayStation, Xbox, PC et l’esport, parcourez nos '
+                           '{articles|derniers articles de jeux} — nous publions de nouvelles '
+                           'histoires de tendances chaque jour. Les boss de Palworld combattent '
+                           'peut-être désormais côte à côte avec leurs joueurs ; sur GoPlayNova, '
+                           'votre prochain jeu préféré vous attend déjà sur le même écran.'),
+                          ('h2', 'FAQ Palworld 1.1 Side by Side'),
+                          ('h3', 'Quand Palworld 1.1 Side by Side est-elle sortie ?'),
+                          ('p',
+                           'Palworld version 1.1, Side by Side, est sortie le 15 décembre 2026. '
+                           'Pocketpair la présente comme la première mise à jour majeure depuis la '
+                           'sortie complète de Palworld, et elle est arrivée le jour même du '
+                           'lancement du jeu sur l’Epic Games Store.'),
+                          ('h3', 'Comment recruter les Boss de Tour dans Palworld ?'),
+                          ('p',
+                           'Terminez la mission principale liée à la défaite d’un Boss de Tour, '
+                           'puis achevez la chaîne de missions secondaires reçue automatiquement. '
+                           'À la fin de la chaîne, vous pouvez recruter le boss comme compagnon. '
+                           'Des versions plus fortes se débloquent via de nouvelles missions une '
+                           'fois l’Arbre-Monde atteint.'),
+                          ('h3', 'Qu’est-ce que la difficulté Extreme dans Palworld 1.1 ?'),
+                          ('p',
+                           'Extreme est une nouvelle difficulté au-dessus de Hard pour Panthalus '
+                           'et le Boss de l’Arbre-Monde. Panthalus Extreme se débloque après avoir '
+                           'vaincu le Boss de l’Arbre-Monde en Hard, et le Boss de l’Arbre-Monde '
+                           'Extreme après avoir vaincu Panthalus en Extreme. Le niveau maximum n’a '
+                           'pas été relevé.'),
+                          ('h3', 'La mise à jour Palworld 1.1 est-elle gratuite, et où jouer ?'),
+                          ('p',
+                           'Side by Side est une mise à jour gratuite pour les possesseurs de '
+                           'Palworld sur ses plateformes, dont le PC via Steam, la PlayStation 5, '
+                           'Xbox et Mac, et le jeu est aussi sorti sur l’Epic Games Store le 15 '
+                           'décembre 2026 avec un bonus cosmétique Depresso Fortnite pour les '
+                           'achats Epic.')],
+                 'excerpt': 'Palworld version 1.1, Side by Side, est sortie le 15 décembre 2026 '
+                            'avec des Boss de Tour recrutables, une difficulté Extreme, 22 '
+                            'nouveaux skins de Pals et des débuts sur l’Epic Games Store. Voici '
+                            'tout ce que contient la plus grosse mise à jour depuis la sortie '
+                            'complète.',
+                 'seo_desc': 'Palworld 1.1 Side by Side est disponible le 15 décembre 2026 : '
+                             'recrutez chaque Boss de Tour, difficulté Extreme, œuf d’Astralym, 22 '
+                             'skins, file de production et lancement Epic. Guide complet et jeux '
+                             'en ligne gratuits à jouer maintenant.',
+                 'seo_title': 'Mise à jour Palworld 1.1 Side by Side : recruter les Boss de Tour | '
+                              'Actu jeux en ligne gratuits',
+                 'title': 'Palworld 1.1 Side by Side est là : chaque Boss de Tour peut désormais '
+                          'rejoindre votre équipe'},
+          'pt': {'body': [('p',
+                           'Palworld 1.1 Side by Side já está disponível, e muda a regra que os '
+                           'jogadores julgavam imutável: os Chefes de Torre que antes bloqueavam o '
+                           'teu caminho podem agora lutar ao teu lado. A Pocketpair lançou a '
+                           'versão 1.1 a 15 de dezembro de 2026, descrevendo-a como a primeira '
+                           'grande atualização desde o lançamento completo de Palworld, e a '
+                           'novidade principal é exatamente o que o nome promete — cada Chefe de '
+                           'Torre pode ser recrutado como companheiro. Para os fãs de jogos de '
+                           'sobrevivência e captura de criaturas, e para quem segue os jogos em '
+                           'tendência no PC, PlayStation e Xbox, é uma das maiores atualizações de '
+                           'dezembro de 2026 desta semana.'),
+                          ('p',
+                           'A atualização é muito mais do que uma só ideia. Side by Side '
+                           'acrescenta versões mais fortes desses chefes para o fim do jogo, uma '
+                           'nova dificuldade Extreme para dois dos combates mais duros, um ovo '
+                           'misterioso ligado à Árvore do Mundo, 22 novos aspetos de Pals, os '
+                           'fatos dos Chefes de Torre para a tua personagem e uma fila de produção '
+                           'que finalmente permite planear o trabalho da tua base antes de teres '
+                           'todos os materiais em armazém. Nesse mesmo dia, Palworld também foi '
+                           'lançado na Epic Games Store. Segue-se a análise completa, como '
+                           'funciona realmente o recrutamento e o que isto significa se preferes '
+                           'jogos grátis online que podes jogar instantaneamente no navegador.'),
+                          ('h2', 'Como recrutar cada Chefe de Torre em Palworld 1.1'),
+                          ('p',
+                           'Até agora, Zoe era a exceção famosa: a única Chefe de Torre que se '
+                           'podia juntar a ti enquanto os outros permaneciam inimigos para sempre. '
+                           'A versão 1.1 estende essa ideia a todo o elenco. O processo está '
+                           'ligado à história e não a uma esfera de captura. Primeiro, completa a '
+                           'missão principal associada a derrotar um Chefe de Torre. Terminá-la '
+                           'dá-te automaticamente uma cadeia de missões secundárias sobre esse '
+                           'chefe. Percorre a cadeia — que também revela o passado e a '
+                           'personalidade de cada chefe — e no fim terás a oportunidade de o '
+                           'recrutar como companheiro que viaja e luta contigo.'),
+                          ('p',
+                           'Essa escolha de design importa. O recrutamento ganha-se com missões em '
+                           'vez de sorte, por isso cada jogador que termina os momentos da '
+                           'história pode construir a mesma equipa de sonho, e as missões '
+                           'secundárias transformam antigos vilões em personagens com motivações '
+                           'em vez de troféus. A Pocketpair também acrescentou missões para '
+                           'versões muito mais poderosas dos Chefes de Torre, disponíveis ao '
+                           'chegar à Árvore do Mundo, dando aos jogadores do fim do jogo uma razão '
+                           'para revisitar todo o elenco. A própria Zoe ganha Ignição (Kindling) '
+                           'como aptidão de trabalho, para ajudar na base além do combate. Duas '
+                           'mudanças menores completam o sistema: os Pals com que os Chefes de '
+                           'Torre lutam podem agora nascer de ovos de Pal, e o limite de tempo dos '
+                           'combates contra Chefes de Torre passa a ser de 10 minutos. Derrotar um '
+                           'chefe também te dá o seu fato, que podes usar através do Guarda-Roupa '
+                           'Antigo sem mudar as estatísticas da armadura equipada — moda e função '
+                           'finalmente separadas.'),
+                          ('h2', 'Dificuldade Extreme, o ovo de Astralym e o novo fim do jogo'),
+                          ('p',
+                           'Side by Side foi claramente pensada para jogadores que já terminaram '
+                           'tudo. Foi acrescentada uma nova dificuldade Extreme, acima de Hard, '
+                           'tanto para Panthalus como para o Chefe da Árvore do Mundo, e a ordem '
+                           'de desbloqueio é rigorosa: Panthalus em Extreme abre após derrotar o '
+                           'Chefe da Árvore do Mundo em Hard, e o Chefe da Árvore do Mundo em '
+                           'Extreme abre após derrotar Panthalus em Extreme. É uma escada pensada '
+                           'para ser subida em ordem, que dá aos chefes recrutados mais fortes e '
+                           'às equipas de Pals mais otimizadas um teste a sério. Vale notar que a '
+                           'Pocketpair não subiu o nível máximo, por isso o desafio vem dos '
+                           'próprios combates e de construir melhor a equipa, não de outra ronda '
+                           'de farm de níveis.'),
+                          ('p',
+                           'Há também recompensa por terminar a história. Após derrotar o Chefe da '
+                           'Árvore do Mundo, recebes automaticamente uma nova missão, e '
+                           'completá-la concede-te um ovo de Astralym — o ovo misterioso que a '
+                           'Pocketpair antecipou no anúncio, do qual nasce um Pal especial ligado '
+                           'a esse encontro final. Como está bloqueado atrás do fim da história '
+                           'principal, considera-o um prémio com spoilers: se ainda estás a '
+                           'avançar pelas torres, as cadeias de recrutamento são o teu caminho e '
+                           'Astralym é o prémio à espera no topo. Juntos, a escada Extreme, as '
+                           'versões mais fortes dos chefes e a missão de Astralym fazem da 1.1 uma '
+                           'verdadeira expansão do fim do jogo e não um evento de época — tudo o '
+                           'que foi acrescentado é conteúdo permanente que fica depois das '
+                           'festas.'),
+                          ('h2',
+                           'Melhorias de base: fila de produção, aspetos e qualidade de vida'),
+                          ('p',
+                           'Palworld sempre foi dois jogos num só: uma aventura de capturar '
+                           'criaturas e um jogo de fábricas com bases que funcionam sozinhas. Side '
+                           'by Side alimenta a segunda metade com a fila de produção (Production '
+                           'Queue), que permite colocar em fila uma quantidade concreta de itens '
+                           'nas instalações de produção mesmo sem teres ainda todos os materiais '
+                           'necessários. Quem já fez contas mentais de lingotes e circuitos frente '
+                           'a uma bancada sentirá a diferença de imediato: planeias a encomenda, '
+                           'os teus Pals recolhem e fabricam à medida que os materiais chegam, e a '
+                           'base continua a funcionar enquanto exploras. Novos móveis, suportes de '
+                           'armas e cercas diagonais dão aos construtores mais formas de criar uma '
+                           'base que pareça um lar e não um armazém.'),
+                          ('p',
+                           'No lado cosmético, a atualização acrescenta 22 novos aspetos de Pals, '
+                           'mudáveis na instalação de vestuário de Pals, com exemplos citados nas '
+                           'notas do patch como Punk Rock Tarantriss, Dancer Sekhmet e Rescue '
+                           'Squad Herbil. Os toques de qualidade de vida relatados com o patch '
+                           'incluem nadar já não consumir resistência e a mochila alada Wing Pack '
+                           'continuar a planar mesmo com a energia vazia — pequenas mudanças que '
+                           'removem a fricção mais irritante ao explorar o mapa. Nada disto muda o '
+                           'que Palworld é; pule o ciclo que o tornou um fenómeno: explorar, '
+                           'capturar, construir, automatizar e, agora, recrutar os próprios '
+                           'chefes.'),
+                          ('h2',
+                           'Lançamento na Epic Games Store, fim de semana grátis e porque Palworld '
+                           'volta a ser tendência'),
+                          ('p',
+                           'O momento não foi coincidência. Palworld foi lançado na Epic Games '
+                           'Store no mesmo dia, 15 de dezembro, e as cópias compradas lá incluem '
+                           'um bónus de Fortnite — o fato Depresso e o emote Espresso do Depresso '
+                           '— sem custo adicional, um crossover dirigido diretamente ao enorme '
+                           'público de Fortnite. Antes da atualização, a Pocketpair organizou um '
+                           'fim de semana grátis na Steam que terminou a 14 de dezembro, com '
+                           'transferência de gravações para quem comprasse o jogo na mesma conta '
+                           'Steam, e foi noticiado um desconto de 30% na Steam até 17 de dezembro. '
+                           'A atualização em si está disponível nas plataformas do jogo, incluindo '
+                           'PC via Steam, PlayStation 5, Xbox e Mac, com a versão da Epic a '
+                           'juntar-se à lista.'),
+                          ('p',
+                           'É o manual moderno do jogo como serviço executado com cuidado: um fim '
+                           'de semana grátis para atrair curiosos, um desconto para os converter, '
+                           'uma grande atualização de conteúdo para dar a todos uma razão para '
+                           'voltar e um cosmético crossover para pedir emprestado o foco de outro '
+                           'jogo. A captura de criaturas e a sobrevivência com fabrico continuam a '
+                           'ser duas das tendências mais fortes dos videojogos, e Palworld está '
+                           'exatamente onde elas se cruzam. Dezembro também é quando os jogadores '
+                           'têm férias para mergulhar num mundo grande, razão pela qual tantos '
+                           'estúdios agendam agora as suas maiores atualizações. Se Side by Side '
+                           'produz outra vaga de jogadores medir-se-á nos próximos dias, mas os '
+                           'ingredientes — chefes queridos transformados em aliados, um fim de '
+                           'jogo mais duro e uma gestão de base mais fácil — são exatamente o que '
+                           'a comunidade atual pediu.'),
+                          ('h2',
+                           'Gostas de equipas de criaturas e de construir bases? Joga grátis '
+                           'online já'),
+                          ('p',
+                           'Nem toda a gente quer instalar um enorme jogo de sobrevivência, e é aí '
+                           'que os jogos grátis online brilham: sem download, sem conta, basta '
+                           'clicar e jogar no navegador no telemóvel ou no computador. Se te atrai '
+                           'sobreviver a vagas com uma build que cresce, '
+                           '{game:monster-survivors|Monster Survivors} oferece essa emoção de '
+                           'shooter automático em minutos. Se preferes o lado de gestão tranquila '
+                           '— ajudantes, melhorias e um império que cresce ao tocar — '
+                           '{game:capybara-tycoon|Capybara Tycoon} e '
+                           '{game:monkey-mart-tycoon|Monkey Mart Tycoon} dão o mesmo gosto de uma '
+                           'base de Palworld em sessões curtas. E se o teu estilo é conquistar '
+                           'território em equipa, {game:territory-io-arena|Territory.io Arena} '
+                           'transforma o controlo do mapa numa batalha rápida e colorida.'),
+                          ('p',
+                           'Podes explorar centenas de outros jogos de navegador gratuitos nas '
+                           'nossas categorias de {cat:arcade|jogos arcade} e {cat:strategy|jogos '
+                           'de estratégia}, todos jogáveis instantaneamente sem instalação. Para '
+                           'mais cobertura diária de jogos em tendência, novos jogos Android, '
+                           'PlayStation, Xbox, PC e esports, visita os nossos {articles|últimos '
+                           'artigos de jogos} — publicamos histórias de tendências novas todos os '
+                           'dias. Os chefes de Palworld já lutam lado a lado com os seus '
+                           'jogadores; na GoPlayNova, o teu próximo jogo favorito já te espera no '
+                           'mesmo ecrã.'),
+                          ('h2', 'Perguntas frequentes de Palworld 1.1 Side by Side'),
+                          ('h3', 'Quando saiu Palworld 1.1 Side by Side?'),
+                          ('p',
+                           'Palworld versão 1.1, Side by Side, foi lançada a 15 de dezembro de '
+                           '2026. A Pocketpair chama-lhe a primeira grande atualização desde o '
+                           'lançamento completo de Palworld, e chegou no mesmo dia em que o jogo '
+                           'foi lançado na Epic Games Store.'),
+                          ('h3', 'Como se recrutam os Chefes de Torre em Palworld?'),
+                          ('p',
+                           'Completa a missão principal ligada a derrotar um Chefe de Torre e '
+                           'termina a cadeia de missões secundárias que recebes automaticamente. '
+                           'No fim da cadeia podes recrutar o chefe como companheiro. As versões '
+                           'mais fortes desbloqueiam-se com novas missões ao chegar à Árvore do '
+                           'Mundo.'),
+                          ('h3', 'O que é a dificuldade Extreme em Palworld 1.1?'),
+                          ('p',
+                           'Extreme é uma nova dificuldade acima de Hard para Panthalus e o Chefe '
+                           'da Árvore do Mundo. Panthalus em Extreme desbloqueia-se após derrotar '
+                           'o Chefe da Árvore do Mundo em Hard, e o Chefe da Árvore do Mundo em '
+                           'Extreme após derrotar Panthalus em Extreme. O nível máximo não subiu.'),
+                          ('h3', 'A atualização Palworld 1.1 é grátis e onde posso jogar?'),
+                          ('p',
+                           'Side by Side é uma atualização gratuita para os donos de Palworld nas '
+                           'suas plataformas, incluindo PC via Steam, PlayStation 5, Xbox e Mac, e '
+                           'o jogo também foi lançado na Epic Games Store a 15 de dezembro de 2026 '
+                           'com um bónus cosmético Depresso de Fortnite para compras na Epic.')],
+                 'excerpt': 'Palworld versão 1.1, Side by Side, foi lançada a 15 de dezembro de '
+                            '2026 com Chefes de Torre recrutáveis, uma dificuldade Extreme, 22 '
+                            'novos aspetos de Pals e a estreia na Epic Games Store. Tudo o que '
+                            'traz a maior atualização desde o lançamento completo.',
+                 'seo_desc': 'Palworld 1.1 Side by Side está disponível a 15 de dezembro de 2026: '
+                             'recruta cada Chefe de Torre, dificuldade Extreme, ovo de Astralym, '
+                             '22 aspetos, fila de produção e lançamento na Epic. Guia completo e '
+                             'jogos grátis online para jogar já.',
+                 'seo_title': 'Atualização Palworld 1.1 Side by Side: recrutar Chefes de Torre | '
+                              'Notícias de jogos grátis online',
+                 'title': 'Palworld 1.1 Side by Side já chegou: cada Chefe de Torre pode agora '
+                          'juntar-se à tua equipa'}},
+ 'inline': 'palworld-side-by-side-2026-creature-companions-art.webp',
+ 'inline_alt': {'ar': 'مغامر يقف جنبا إلى جنب مع مخلوقات رفيقة لطيفة وحارس برج في معسكر قاعدة خشبي',
+                'en': 'An adventurer standing side by side with cute creature companions and a '
+                      'tower guardian at a wooden base camp',
+                'es': 'Un aventurero junto a adorables criaturas compañeras y un guardián de torre '
+                      'en un campamento base de madera',
+                'fr': 'Un aventurier côte à côte avec de mignonnes créatures compagnes et un '
+                      'gardien de tour dans un camp de base en bois',
+                'pt': 'Um aventureiro lado a lado com criaturas companheiras fofas e um guardião '
+                      'de torre num acampamento base de madeira'},
+ 'inline_kind': 'generated',
+ 'related': ['monster-survivors', 'capybara-tycoon', 'territory-io-arena', 'monkey-mart-tycoon'],
+ 'slug': 'palworld-1-1-side-by-side-december-2026-tower-bosses'},
+{'date': '2026-12-15',
  'hero': 'fortnite-winterfest-2026-snowy-cabin-presents-hero-art.webp',
  'hero_kind': 'generated',
  'i18n': {'ar': {'body': [('p',
