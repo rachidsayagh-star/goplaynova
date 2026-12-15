@@ -16,6 +16,1144 @@
 #   {game:<slug>|<label>}  {cat:<slug>|<label>}  {articles|<label>}
 # Arabic copy is Fusha (owner order). No invented statistics or fake news.
 ARTICLES = [
+{'date': '2026-12-15',
+ 'hero': 'fortnite-winterfest-2026-snowy-cabin-presents-hero-art.webp',
+ 'hero_kind': 'generated',
+ 'i18n': {'ar': {'body': [('p',
+                           'أصبح حدث وينترفيست فورتنايت 2026 رسميًا، وسيصل في أحد أكثر أيام تقويم '
+                           'الألعاب ازدحامًا. فقد أكّدت شركة Epic Games حدث العطلات في 12 ديسمبر '
+                           '2026: يبدأ وينترفيست يوم الخميس 17 ديسمبر 2026، مع هدايا مجانية داخل '
+                           'اللعبة تُفتح حتى يوم الجمعة 8 يناير 2027. هذا يعني نحو ثلاثة أسابيع من '
+                           'الأسباب اليومية لتسجيل الدخول، وفي تحديث 17 ديسمبر نفسه ينطلق أيضًا '
+                           'حدث Avengers: Doomsday داخل طور ريلود في فورتنايت، مع دكتور دوم '
+                           'وسايكلوبس وجزيرة جديدة كليًا. إذا كنت تحب ألعاب أونلاين مجانية '
+                           'والفعاليات الموسمية التي تكافئك لمجرد حضورك، فهذا هو الأسبوع الذي '
+                           'يستحق أن تضعه في تقويمك.'),
+                          ('p',
+                           'جاء الإعلان مع مفاجأة: مقطع دعائي متحرك مدته نحو دقيقتين صُنع بالتعاون '
+                           'مع Sony Pictures Animation، يتتبع مخلوقًا أصفر واسع العينين يرتدي قبعة '
+                           'بقرون، تسرق فرقته مزلجة وتُطارد عبر الثلوج. ويضيف وصف Epic داخل اللعبة '
+                           'العبارة التي سيرددها اللاعبون طوال الشهر: «زيّنوا القاعات بالأرواح '
+                           'المرحة!»، قبل تأكيد الهدايا التي تُفتح حتى 8 يناير. في ما يلي نفصل ما '
+                           'أكّدته Epic فعلًا عمّا يتوقعه المسرّبون فقط، ونشرح طور دومزداي ريلود '
+                           'القادم في اليوم نفسه، ونوضح كيف تضمن ألا تفوتك أي هدية مجانية.'),
+                          ('h2', 'مواعيد وينترفيست فورتنايت 2026: من 17 ديسمبر إلى 8 يناير'),
+                          ('p',
+                           'النافذة المؤكدة هي من 17 ديسمبر 2026 إلى 8 يناير 2027. نشرت Epic تاريخ '
+                           'البدء في 12 ديسمبر، وتحمل البطاقة الختامية للمقطع الدعائي النافذة '
+                           'الكاملة «17 ديسمبر – 8 يناير»، أي أطول بيوم واحد من تاريخ الانتهاء في '
+                           '7 يناير الذي تداولته التسريبات السابقة. وبذلك يمتد وينترفيست 2026 على '
+                           '23 يومًا تقويميًا شاملة، تغطي عيد الميلاد ورأس السنة والأسبوع الأول من '
+                           'يناير، وهي نافذة سخية للاعبين الذين يسافرون أو يقضون العطلات مع '
+                           'العائلة ولا يستطيعون تسجيل الدخول كل يوم.'),
+                          ('p',
+                           'ما لم تنشره Epic بعد هو ساعة البدء الدقيقة في 17 ديسمبر. من المتوقع أن '
+                           'يصل وينترفيست مع تحديث اللعبة في 17 ديسمبر، وتتوقع تقارير عدة توقف '
+                           'الخوادم للصيانة في ذلك الصباح، لكن Epic لم تكن قد أكّدت نافذة الصيانة '
+                           'وقت كتابة هذا المقال. الخطة الآمنة بسيطة: تابع قنوات فورتنايت الرسمية '
+                           'في صباح 17 ديسمبر، وحمّل التحديث فور ظهوره، وافتح هديتك الأولى في '
+                           'اليوم نفسه بدل الوثوق بساعة مخمّنة على وسائل التواصل الاجتماعي.'),
+                          ('h2', 'هدايا وينترفيست المجانية: ما هو مؤكد وما هو مسرّب'),
+                          ('p',
+                           'الهدايا المجانية هي قلب وينترفيست، وقد أكّدتها Epic مباشرة: تعد الصورة '
+                           'الرئيسية اللاعبين بأنهم يستطيعون «فتح هدايا مجانية داخل اللعبة»، ويكرر '
+                           'الوصف داخل اللعبة أن الهدايا مستمرة حتى 8 يناير. في السنوات السابقة '
+                           'دار الحدث حول كوخ وينترفيست الدافئ حيث يمكن فتح هدية واحدة كل يوم، '
+                           'وتراوحت المكافآت بين الأزياء وحقائب الظهر والمعاول والأغلفة والطائرات '
+                           'الشراعية والحركات والرسومات. وتتوقع تقارير صحفية عودة صيغة الكوخ، لكن '
+                           'Epic لم تنشر بعد قائمة مكافآت 2026 هديةً بهدية، ولا عدد الهدايا، ولا '
+                           'ما إذا كانت تُفتح واحدة كل يوم أم كلها دفعة واحدة.'),
+                          ('p',
+                           'أما منقّبو البيانات والمسرّبون فيتوقعون شكلًا مألوفًا: تذكر تقارير '
+                           'تستند إلى تسريبات زيّين مجانيين وحقيبتي ظهر ومعولين وغلافًا وأثرًا '
+                           'للطيران ورسومات ورمزًا تعبيريًا وطائرة شراعية وحركة أو حركتين وربما '
+                           'آلات موسيقية أو أحذية، إضافة إلى قوس جليدي مسرّب و«الأرواح المرحة» '
+                           'الغامضة التي لوّحت بها Epic دون شرح. تعامل مع كل عنصر في تلك القائمة '
+                           'على أنه غير مؤكد حتى تنشر Epic مدونتها الخاصة بوينترفيست أو تظهر '
+                           'الهدايا في خزانتك. اليقين الوحيد هو القيمة: وينترفيست تقليديًا هو أكثر '
+                           'فعاليات فورتنايت سخاءً في العناصر التجميلية المجانية خلال العام، '
+                           'وتفويت أيام قد يعني تفويت أزياء قد لا تعود مجانًا.'),
+                          ('h2',
+                           'إطلاق مزدوج في 17 ديسمبر: Avengers: Doomsday يصل إلى ريلود فورتنايت'),
+                          ('p',
+                           'لا يصل وينترفيست وحيدًا. فقد أكّدت Epic أيضًا أن حدث Doomsday x '
+                           'Fortnite Reload يبدأ في 17 ديسمبر، بالتزامن مع عرض فيلم Avengers: '
+                           'Doomsday في ذلك الأسبوع. ريلود هو طور فورتنايت الأسرع والمختصر المبني '
+                           'على مباريات من 40 لاعبًا، وسيحصل في هذا الحدث على جزيرة دومزداي مخصصة '
+                           'تضم مواقع مثل قلعة دوم ودومشتات والطوف وقصر إكس. وعلى جزيرة البدء '
+                           'يختار اللاعبون جانبًا — دكتور دوم أو المنتقمون — ويقاتلون الفريق الخصم '
+                           'في سباق نقاط عبر الخريطة.'),
+                          ('p',
+                           'الحيلة هي نظام الخصم: يُعيَّن لكل لاعب خصم في الفريق العدو، والقضاء '
+                           'على ذلك الخصم يجعل كبسولة إسقاط مليئة بمعدات مارفل تظهر عند قدميك. '
+                           'وعندما يصل فريق إلى هدف الإقصاء، يحصل الجانب الفائز على غنائم خاصة، '
+                           'فيتحول آخر المباراة إلى معركة حرة بترسانة أبطال خارقين. إنه تصميم ذكي '
+                           'لأسبوع العطلات: مباريات ريلود قصيرة، وقوى مارفل فورية، وسبب واضح للعب '
+                           'مع الأصدقاء بين فتح هدايا وينترفيست. وإذا كانت معارك السيطرة على '
+                           'المناطق أسلوبك، فإن لعبتنا {game:territory-io-arena|Territory.io '
+                           'Arena} تلتقط إثارة الاستيلاء والدفاع نفسها ضمن ألعاب أونلاين مجانية '
+                           'تلعبها الآن في متصفحك دون أي تحميل.'),
+                          ('h2', 'ألترا دوم ومجموعة غنائم مارفل'),
+                          ('p',
+                           'الآلية الأبرز هي ألترا دوم. ففي مكان ما على الجزيرة — تضع التقارير '
+                           'مرجل دكتور دوم في مواقع مثل قلعة دوم أو دومشتات أو مسبك دوم — يتحول '
+                           'اللاعب الذي يستولي على المرجل إلى ألترا دوم، نسخة فائقة القوة من '
+                           'الشرير. لكن المقابل هو التوازن عبر الشهرة: ففي اللحظة التي يصبح فيها '
+                           'أحدهم ألترا دوم، تُطلق كبسولات إسقاط المنتقمين للردهة كلها ويأتي '
+                           'الجميع لاصطياد الزعيم الجديد. إنها صيغة فورتنايت الكلاسيكية للفعاليات '
+                           '— لاعب واحد يصبح زعيم الغارة، وبقية الردهة تصبح الغارة — وستنتج بالضبط '
+                           'نوع المقاطع التي تهيمن على وسائل تواصل الألعاب طوال موسم العطلات.'),
+                          ('p',
+                           'تقرأ مجموعة غنائم مارفل المؤكدة كقائمة أمنيات للمعجبين: ستورمبريكر، '
+                           'فأس ثور التي ترميها وتهبط بها بقوة؛ وقناع سايكلوبس لإطلاق الانفجارات '
+                           'البصرية؛ وبطاقات غامبت المشحونة المتفجرة؛ وقوة ماغنيتو؛ ودرع كابتن '
+                           'أمريكا؛ ومخالب شوري؛ وقفازا دكتور دوم السحريان؛ وبندقية كيلسويتش آيرون '
+                           'بمب الجديدة المصممة للتصويب أثناء الطيران. كما يُقال إن عناصر محبوبة '
+                           'من الخزنة ستعود للحدث. وللاعبين الذين يفضلون النجاة من موجات الأعداء '
+                           'على مبارزات الأبطال الخارقين، تقدم {game:monster-survivors|Monster '
+                           'Survivors} خيال القوة المتصاعدة نفسه ضمن ألعاب أونلاين مجانية لدينا، '
+                           'مع تطور الأسلحة وجولة نجاة من عشر دقائق.'),
+                          ('h2', 'زيّا دكتور دوم وسايكلوبس يصلان إلى متجر العناصر في 17 ديسمبر'),
+                          ('p',
+                           'اللاعبون الذين لا يستطيعون أن يصبحوا ألترا دوم في مباراة يمكنهم على '
+                           'الأقل ارتداء مظهره. يصل زيّا دكتور دوم (Avengers: Doomsday) وسايكلوبس '
+                           '(Avengers: Doomsday) إلى متجر العناصر في 17 ديسمبر عند الساعة السابعة '
+                           'مساءً بتوقيت شرق الولايات المتحدة، أي منتصف الليل بتوقيت UTC في بداية '
+                           '18 ديسمبر. ويشير موقع ComicBook إلى أن دكتور دوم هذا يعكس مظهره في '
+                           'فيلم Doomsday، بينما يحمل سايكلوبس ملامح جيمس مارسدن بالبدلة الزرقاء '
+                           'والصفراء التي أرادها المعجبون على الشاشة منذ عقود. ولم تكن Epic قد '
+                           'أعلنت أسعار V-Bucks وقت الكتابة — والتقديرات المتداولة على الإنترنت '
+                           'مجرد تخمينات، فانتظر حتى يعرض المتجر السعر الحقيقي قبل أن تقرر.'),
+                          ('p',
+                           'وتبرز الأمسية نفسها توازن الحدث بين المجاني والمدفوع. هدايا وينترفيست '
+                           'لا تكلف شيئًا سوى تسجيل الدخول؛ أما زيّا دومزداي فعناصر تجميلية '
+                           'مدفوعة. بل يحمل مقطع Epic الدعائي التنبيه المعتاد بأن بعض العناصر '
+                           'الاختيارية تتطلب الشراء. اللاعبون الأذكياء سيفتحون كل هدية مجانية '
+                           'أولًا، ويرون الأزياء المجانية التي ستصل إلى خزانتهم، وبعدها فقط يقررون '
+                           'ما إذا كان دوم أو سايكلوبس يستحق V-Bucks.'),
+                          ('h2', 'كيف تستعد حتى لا يفوتك شيء'),
+                          ('p',
+                           'الاستعداد يتعلق بالعادات أساسًا. أولًا، حدّث فورتنايت قبل 17 ديسمبر '
+                           'إذا أُتيح تحميل مسبق، وحرّر مساحة تخزين حتى لا يتعطل التحديث في الصباح '
+                           'نفسه. ثانيًا، ضع تذكيرًا يوميًا لنافذة 17 ديسمبر إلى 8 يناير كلها: حتى '
+                           'تسجيل دخول لدقيقتين لفتح هدية يحميك إذا كانت الهدايا تُفتح يوميًا كما '
+                           'في السنوات السابقة. ثالثًا، تحقق مما إذا كان يمكن فتح الهدايا بأثر '
+                           'رجعي بمجرد أن تنشر Epic القواعد — ففي بعض الفعاليات السابقة تراكمت '
+                           'الهدايا غير المفتوحة، وفي أخرى كان الانضباط اليومي مهمًا، فلا تراهن '
+                           'بزي مجاني على افتراض. وأخيرًا، إذا كنت تلعب على منصات متعددة، تأكد من '
+                           'ربط حساب Epic بشكل صحيح حتى تصل كل هدية وزي إلى الخزانة نفسها.'),
+                          ('p',
+                           'وبينما تنتظر 17 ديسمبر، يسهل الحفاظ على أجواء العطلات مع ألعاب أونلاين '
+                           'مجانية لا تحتاج تحميلًا ولا حسابًا. أنقذ الهدايا في '
+                           '{game:santa-gift-rescue|Santa Gift Rescue}، أو زلّق الأحجار على الجليد '
+                           'في {game:curling-kings-ice-target|Curling Kings}، أو تصفح '
+                           '{cat:arcade|ألعاب الأركيد} لدينا و{articles|قسم المقالات} الأوسع لمزيد '
+                           'من اتجاهات ألعاب ديسمبر. لقد أصبحت ألعاب المتصفح بهدوء الرفيق المثالي '
+                           'لفعاليات الخدمة الحية الكبيرة: تبدأ فورًا، ومجانية اللعب، وتنتهي متى '
+                           'اتصل فريقك أخيرًا.'),
+                          ('h2', 'لماذا يهم وينترفيست ما وراء فورتنايت'),
+                          ('p',
+                           'وينترفيست دراسة حالة في كيفية استخدام ألعاب اللعب المجاني الحديثة '
+                           'للتقويم. فحدث من ثلاثة أسابيع بمكافآت مجانية يومية يُبقي الردهات '
+                           'ممتلئة خلال الأسابيع نفسها التي يتلقى فيها اللاعبون أجهزة جديدة '
+                           'وبطاقات هدايا ووقت فراغ — وحين تطلق الألعاب المنافسة تحديثات عطلاتها '
+                           'الخاصة. وإقرانه بحدث فيلم مارفل في اليوم نفسه يضاعف الأثر: الفيلم '
+                           'يروّج للعبة، واللعبة تروّج للفيلم، والهدايا المجانية تحوّل القادمين '
+                           'الجدد الفضوليين إلى لاعبين يوميين. وبالنسبة إلى الصناعة الأوسع، أصبح '
+                           'ديسمبر 2026 درسًا متقنًا في توقيت الفعاليات، من إعلانات موسم الجوائز '
+                           'إلى أحداث العطلات المشتركة.'),
+                          ('p',
+                           'أما بالنسبة إلى اللاعبين فالدرس أبسط وأسعد: أفضل مكافآت الموسم لا تكلف '
+                           'غالبًا سوى الانتباه. سجّل الدخول، وافتح الهدايا، والعب بضع مباريات '
+                           'ريلود بدور دوم أو ضده، واستمتع بحدث عطلات يحترم محفظتك. سنحدّث تغطيتنا '
+                           'بمجرد أن تؤكد Epic قائمة الهدايا الكاملة — وحتى ذلك الحين، واصل '
+                           'استكشاف ألعاب أونلاين مجانية هنا على GoPlayNova، حيث تبدأ كل لعبة '
+                           'فورًا في متصفحك.'),
+                          ('h2', 'الأسئلة الشائعة عن وينترفيست فورتنايت 2026'),
+                          ('h3', 'متى يبدأ وينترفيست فورتنايت 2026 ومتى ينتهي؟'),
+                          ('p',
+                           'يبدأ وينترفيست 2026 يوم الخميس 17 ديسمبر 2026 وتستمر الهدايا المجانية '
+                           'حتى يوم الجمعة 8 يناير 2027، كما أكّدت Epic Games في 12 ديسمبر 2026. '
+                           'ولم تكن ساعة البدء الدقيقة في 17 ديسمبر قد أُعلنت وقت الكتابة.'),
+                          ('h3', 'هل هدايا وينترفيست 2026 مجانية حقًا؟'),
+                          ('p',
+                           'نعم. أكّدت Epic هدايا مجانية داخل اللعبة تُفتح خلال الحدث. ولم تكن '
+                           'المحتويات الدقيقة وعدد الهدايا قد نُشرا رسميًا بعد؛ وتبقى القوائم '
+                           'المسرّبة التي تذكر زيّين مجانيين وعناصر تجميلية أخرى غير مؤكدة حتى '
+                           'تكشفها Epic.'),
+                          ('h3', 'ما هو دومزداي ريلود في فورتنايت؟'),
+                          ('p',
+                           'هو طور حدث Avengers: Doomsday داخل ريلود فورتنايت ينطلق في 17 ديسمبر '
+                           '2026، على جزيرة دومزداي تضم قلعة دوم وقصر إكس. يختار اللاعبون دكتور '
+                           'دوم أو المنتقمين، ويطاردون خصومًا معيّنين للحصول على غنائم مارفل، '
+                           'ويمكنهم الاستيلاء على مرجل دوم ليصبحوا ألترا دوم.'),
+                          ('h3', 'متى يصدر زيّا دكتور دوم وسايكلوبس وكم يكلفان؟'),
+                          ('p',
+                           'يصل زيّا Avengers: Doomsday كلاهما إلى متجر العناصر في 17 ديسمبر 2026 '
+                           'عند الساعة السابعة مساءً بتوقيت شرق الولايات المتحدة. ولم تكن Epic قد '
+                           'أعلنت سعريهما بـ V-Bucks وقت الكتابة، فتعامل مع تقديرات الأسعار على '
+                           'الإنترنت كتخمينات.')],
+                 'excerpt': 'أكّدت Epic حدث وينترفيست 2026 من 17 ديسمبر إلى 8 يناير مع هدايا '
+                            'مجانية تُفتح كل يوم، وفي اليوم نفسه يصل حدث Avengers: Doomsday إلى '
+                            'طور ريلود في فورتنايت مع دكتور دوم وسايكلوبس وألترا دوم.',
+                 'seo_desc': 'يستمر وينترفيست فورتنايت 2026 من 17 ديسمبر 2026 إلى 8 يناير 2027 مع '
+                             'هدايا مجانية، إضافة إلى حدث Avengers: Doomsday في ريلود وألترا دوم '
+                             'وأزياء دكتور دوم وسايكلوبس، وألعاب أونلاين مجانية تلعبها الآن.',
+                 'seo_title': 'وينترفيست فورتنايت 2026: المواعيد والهدايا المجانية وحدث دومزداي '
+                              'ريلود | GoPlayNova',
+                 'title': 'وينترفيست فورتنايت 2026 يبدأ في 17 ديسمبر: هدايا مجانية وحدث يوم '
+                          'القيامة في ريلود ودكتور دوم'},
+          'en': {'body': [('p',
+                           'Fortnite Winterfest 2026 is official, and it lands on one of the '
+                           'busiest days of the gaming calendar. Epic Games confirmed the holiday '
+                           'event on December 12, 2026: Winterfest begins on Thursday, December '
+                           '17, 2026, with free in-game presents to unwrap through Friday, January '
+                           '8, 2027. That is roughly three weeks of daily reasons to log in — and, '
+                           'unusually, the same December 17 update also launches the Avengers: '
+                           'Doomsday crossover inside Fortnite Reload, complete with Doctor Doom, '
+                           'Cyclops and a brand-new island. If you love free online games and '
+                           'seasonal events that reward you just for showing up, this is the week '
+                           'to mark in your calendar.'),
+                          ('p',
+                           'The announcement arrived with a surprise: a roughly two-minute '
+                           'animated trailer made with Sony Pictures Animation, following a '
+                           'big-eyed yellow creature in an antlered beanie whose squad steals a '
+                           "sled and gets chased through the snow. Epic's in-game description adds "
+                           'the flavor line players will be quoting all month — "Deck the halls '
+                           'with spirited Sprites!" — before confirming gifts to unwrap through '
+                           'January 8. Below we separate what Epic has actually confirmed from '
+                           'what leakers merely expect, explain the Doomsday Reload mode arriving '
+                           'the same day, and show how to make sure you do not miss a single free '
+                           'present.'),
+                          ('h2', 'Fortnite Winterfest 2026 dates: December 17 to January 8'),
+                          ('p',
+                           'The confirmed window is December 17, 2026 to January 8, 2027. Epic '
+                           "posted the start date on December 12, and the trailer's closing card "
+                           'carries the full "Dec 17 – Jan 8" window, which is one day longer than '
+                           'the January 7 end date that had circulated in earlier leaks. '
+                           'Winterfest 2026 therefore spans 23 calendar days inclusive, covering '
+                           'Christmas, New Year and the first week of January — a generous window '
+                           'for players who travel or spend the holidays with family and cannot '
+                           'log in every single day.'),
+                          ('p',
+                           'What Epic has not published yet is the exact start hour on December '
+                           '17. Winterfest is expected to arrive with the December 17 game update, '
+                           'and several reports anticipate server downtime that morning, but Epic '
+                           'had not confirmed a downtime window at the time of writing. The safe '
+                           "plan is simple: check Fortnite's official channels on the morning of "
+                           'December 17, download the update as soon as it appears, and open your '
+                           'first present the same day rather than trusting a guessed hour from '
+                           'social media.'),
+                          ('h2', 'Free Winterfest presents: what is confirmed and what is leaked'),
+                          ('p',
+                           'Free presents are the heart of Winterfest, and Epic has confirmed them '
+                           'directly: the key art promises players can "unwrap free in-game '
+                           'presents," and the in-game description repeats that gifts run through '
+                           'January 8. In previous years the event revolved around a cozy '
+                           'Winterfest Cabin where one present could be opened each day, with '
+                           'rewards ranging from outfits and back blings to pickaxes, wraps, '
+                           'gliders, emotes and sprays. Press reports expect the cabin format to '
+                           'return, but Epic has not yet published the 2026 present-by-present '
+                           'reward list, the number of presents, or whether they unlock one per '
+                           'day or all at once.'),
+                          ('p',
+                           'Dataminers and leakers, meanwhile, expect a familiar shape: reports '
+                           'citing leaks mention two free skins, two back blings, two pickaxes, a '
+                           'wrap, a contrail, sprays, an emoticon, a glider, one or two emotes and '
+                           'possibly Instruments or Kicks, along with a leaked Icicle Crossbow and '
+                           'the mysterious "spirited Sprites" Epic teased without explaining. '
+                           'Treat every item on that list as unconfirmed until Epic publishes its '
+                           'own Winterfest blog or the presents are visible in your locker. The '
+                           'one certainty is the value: Winterfest is traditionally the most '
+                           'generous free-cosmetics event of the Fortnite year, and missing days '
+                           'can mean missing outfits that may not return for free.'),
+                          ('h2',
+                           'December 17 double launch: Avengers: Doomsday arrives in Fortnite '
+                           'Reload'),
+                          ('p',
+                           'Winterfest does not arrive alone. Epic has also confirmed that '
+                           'Doomsday x Fortnite Reload begins on December 17, tying into the '
+                           "Avengers: Doomsday film release that week. Reload is Fortnite's "
+                           'faster, bite-sized mode built around 40-player matches, and for this '
+                           'event it gets a dedicated Doomsday Island featuring locations such as '
+                           'Castle Doom, Doomstadt, the Raft and the X-Mansion. On the starter '
+                           'island, players choose a side — Doctor Doom or the Avengers — and '
+                           'fight the opposing team in a score race across the map.'),
+                          ('p',
+                           'The twist is the rival system: each player is assigned a rival on the '
+                           'enemy team, and eliminating that rival makes a drop pod of Marvel gear '
+                           'appear at your feet. When a team reaches the elimination goal, the '
+                           'winning side receives special loot, turning the endgame into a '
+                           'superhero arsenal free-for-all. It is a smart design for a holiday '
+                           'week: short Reload matches, instant Marvel power fantasies, and a '
+                           'clear reason to queue with friends between unwrapping Winterfest '
+                           'presents. If team territory battles are your style, our own '
+                           '{game:territory-io-arena|Territory.io Arena} captures a similar '
+                           'claim-and-defend thrill in free online games you can play right now in '
+                           'your browser, no download needed.'),
+                          ('h2', 'Ultra Doom and the Marvel loot pool'),
+                          ('p',
+                           'The headline mechanic is Ultra Doom. Somewhere on the island — reports '
+                           "place Doctor Doom's Cauldron at locations such as Castle Doom, "
+                           "Doomstadt or Doom's Foundry — a player who captures the cauldron "
+                           'transforms into Ultra Doom, an overpowered version of the villain. The '
+                           'catch is balance by popularity: the moment someone becomes Ultra Doom, '
+                           'Avengers drop pods are released for the lobby and everyone comes '
+                           'hunting the new boss. It is a classic Fortnite event formula — one '
+                           'player becomes the raid boss, the rest of the lobby becomes the raid — '
+                           'and it should produce exactly the kind of clips that dominate gaming '
+                           'social media all holiday season.'),
+                          ('p',
+                           "The confirmed Marvel loot pool reads like a fan wishlist: Thor's "
+                           "Stormbreaker, which you can throw and crash down with; Cyclops' Visor "
+                           "for optic blasts; Gambit's charged exploding cards; Magneto Power; "
+                           "Captain America's Shield; Shuri's Claws; Doctor Doom's Arcane "
+                           'Gauntlets; and a new Killswitch Iron Pump Shotgun built for aiming '
+                           'down sights midair. Vaulted favorites are also reported to return for '
+                           'the event. For players who prefer surviving waves of enemies to '
+                           'superhero duels, {game:monster-survivors|Monster Survivors} offers '
+                           'that same escalating-power fantasy among our free online games, with '
+                           'weapon evolutions and a ten-minute survival run.'),
+                          ('h2', 'Doctor Doom and Cyclops skins hit the Item Shop on December 17'),
+                          ('p',
+                           'Players who cannot become Ultra Doom in a match can at least dress the '
+                           'part. Doctor Doom (Avengers: Doomsday) and Cyclops (Avengers: '
+                           'Doomsday) outfits arrive in the Item Shop on December 17 at 7 p.m. '
+                           'Eastern Time, which is midnight UTC at the start of December 18. '
+                           'ComicBook notes this Doctor Doom reflects his look in the Doomsday '
+                           'film, while Cyclops features the likeness of James Marsden in the '
+                           'blue-and-yellow suit fans have wanted on screen for decades. Epic had '
+                           'not announced V-Bucks prices at the time of writing — estimates '
+                           'circulating online are guesses, so wait until the shop listing shows '
+                           'the real price before deciding.'),
+                          ('p',
+                           "That same evening also underlines the event's free-versus-paid "
+                           'balance. Winterfest presents cost nothing but a login; the Doomsday '
+                           "skins are premium cosmetics. Epic's trailer even carries the standard "
+                           'fine print that some optional items require purchase. Smart players '
+                           'will unwrap every free present first, see which free outfits land in '
+                           'their locker, and only then decide whether Doom or Cyclops is worth '
+                           'the V-Bucks.'),
+                          ('h2', 'How to prepare so you miss nothing'),
+                          ('p',
+                           'Preparation is mostly about habits. First, update Fortnite before '
+                           'December 17 if a preload is offered, and free up storage space so the '
+                           'update is not blocked on the morning itself. Second, set a daily '
+                           'reminder for the whole December 17 to January 8 window: even a '
+                           'two-minute login to unwrap a present protects you if presents unlock '
+                           'daily, as in previous years. Third, check whether presents can be '
+                           'opened retroactively once Epic publishes the rules — in some past '
+                           'events unopened presents stacked up, in others daily discipline '
+                           'mattered, so do not gamble a free skin on an assumption. Finally, if '
+                           'you play on multiple platforms, confirm your Epic account is linked '
+                           'correctly so every present and skin lands in the same locker.'),
+                          ('p',
+                           'While you wait for December 17, the holiday mood is easy to keep going '
+                           'with free online games that need no download or account. Rescue '
+                           'presents in {game:santa-gift-rescue|Santa Gift Rescue}, slide stones '
+                           'across the ice in {game:curling-kings-ice-target|Curling Kings}, or '
+                           'browse our {cat:arcade|arcade games} and the wider {articles|articles '
+                           'section} for more December gaming trends. Browser games have quietly '
+                           'become the perfect companion to big live-service events: instant to '
+                           'start, free to play, and finished whenever your squad finally comes '
+                           'online.'),
+                          ('h2', 'Why Winterfest matters beyond Fortnite'),
+                          ('p',
+                           'Winterfest is a case study in how modern free-to-play games use the '
+                           'calendar. A three-week event with daily free rewards keeps lobbies '
+                           'full during the exact weeks when players receive new consoles, gift '
+                           'cards and free time — and when rival games launch their own holiday '
+                           'updates. Pairing it with a Marvel film crossover on the same day '
+                           'multiplies the effect: the movie markets the game, the game markets '
+                           'the movie, and the free presents convert curious newcomers into daily '
+                           'players. For the wider industry, December 2026 has become a '
+                           'masterclass in event timing, from award-season reveals to holiday '
+                           'crossovers.'),
+                          ('p',
+                           'For players, the lesson is simpler and happier: the best rewards of '
+                           'the season often cost nothing but attention. Log in, unwrap, play a '
+                           'few Reload matches as Doom or against him, and enjoy a holiday event '
+                           'that respects your wallet. We will update our coverage as Epic '
+                           'confirms the full present list — and until then, keep exploring free '
+                           'online games here on GoPlayNova, where every game starts instantly in '
+                           'your browser.'),
+                          ('h2', 'Fortnite Winterfest 2026 FAQ'),
+                          ('h3', 'When does Fortnite Winterfest 2026 start and end?'),
+                          ('p',
+                           'Winterfest 2026 starts on Thursday, December 17, 2026 and free '
+                           'presents run through Friday, January 8, 2027, as confirmed by Epic '
+                           'Games on December 12, 2026. The exact start hour on December 17 had '
+                           'not been announced at the time of writing.'),
+                          ('h3', 'Are the Winterfest 2026 presents really free?'),
+                          ('p',
+                           'Yes. Epic confirmed free in-game presents to unwrap during the event. '
+                           'The exact contents and number of presents had not been officially '
+                           'published yet; leaked lists mentioning two free skins and other '
+                           'cosmetics remain unconfirmed until Epic reveals them.'),
+                          ('h3', 'What is Doomsday Reload in Fortnite?'),
+                          ('p',
+                           'It is an Avengers: Doomsday crossover mode inside Fortnite Reload '
+                           'launching December 17, 2026, on a Doomsday Island with Castle Doom and '
+                           'the X-Mansion. Players pick Doctor Doom or the Avengers, hunt assigned '
+                           "rivals for Marvel loot, and can capture Doom's Cauldron to become "
+                           'Ultra Doom.'),
+                          ('h3',
+                           'When do the Doctor Doom and Cyclops skins release, and what do they '
+                           'cost?'),
+                          ('p',
+                           'Both Avengers: Doomsday outfits arrive in the Item Shop on December '
+                           '17, 2026 at 7 p.m. Eastern Time. Epic had not announced their V-Bucks '
+                           'prices at the time of writing, so treat online price estimates as '
+                           'guesses.')],
+                 'excerpt': 'Epic has confirmed Winterfest 2026 for December 17 to January 8 with '
+                            'free presents to unwrap — and the same day brings Avengers: Doomsday '
+                            'to Fortnite Reload with Doctor Doom, Cyclops and Ultra Doom.',
+                 'seo_desc': 'Fortnite Winterfest 2026 runs December 17, 2026 to January 8, 2027 '
+                             'with free presents. Plus Avengers: Doomsday Reload, Ultra Doom, '
+                             'Doctor Doom and Cyclops skins, and free online games to play now.',
+                 'seo_title': 'Fortnite Winterfest 2026: Dates, Free Presents, Doomsday Reload & '
+                              'Skins | GoPlayNova',
+                 'title': 'Fortnite Winterfest 2026 Starts December 17: Free Presents, Doomsday '
+                          'Reload and Doctor Doom'},
+          'es': {'body': [('p',
+                           'El Winterfest 2026 de Fortnite ya es oficial, y cae en uno de los días '
+                           'más ajetreados del calendario de los videojuegos. Epic Games confirmó '
+                           'el evento navideño el 12 de diciembre de 2026: el Winterfest comienza '
+                           'el jueves 17 de diciembre de 2026, con regalos gratis dentro del juego '
+                           'para abrir hasta el viernes 8 de enero de 2027. Son unas tres semanas '
+                           'de motivos diarios para iniciar sesión y, curiosamente, la misma '
+                           'actualización del 17 de diciembre también lanza el crossover de '
+                           'Avengers: Doomsday dentro de Fortnite Reload, con Doctor Doom, Cyclops '
+                           'y una isla completamente nueva. Si te gustan los juegos gratis online '
+                           'y los eventos de temporada que te recompensan solo por presentarte, '
+                           'esta es la semana que debes marcar en tu calendario.'),
+                          ('p',
+                           'El anuncio llegó con una sorpresa: un tráiler animado de unos dos '
+                           'minutos realizado con Sony Pictures Animation, que sigue a una '
+                           'criatura amarilla de ojos grandes con un gorro con cuernos, cuyo '
+                           'escuadrón roba un trineo y es perseguido por la nieve. La descripción '
+                           'de Epic dentro del juego añade la frase que los jugadores citarán todo '
+                           'el mes —«¡Decorad los salones con Sprites llenos de espíritu!»— antes '
+                           'de confirmar regalos para abrir hasta el 8 de enero. A continuación '
+                           'separamos lo que Epic ha confirmado realmente de lo que los '
+                           'filtradores solo esperan, explicamos el modo Doomsday Reload que llega '
+                           'el mismo día y mostramos cómo asegurarte de no perder ni un solo '
+                           'regalo gratis.'),
+                          ('h2',
+                           'Fechas del Winterfest 2026 de Fortnite: del 17 de diciembre al 8 de '
+                           'enero'),
+                          ('p',
+                           'La ventana confirmada va del 17 de diciembre de 2026 al 8 de enero de '
+                           '2027. Epic publicó la fecha de inicio el 12 de diciembre, y la tarjeta '
+                           'final del tráiler muestra la ventana completa «17 dic. – 8 ene.», un '
+                           'día más larga que el final del 7 de enero que había circulado en '
+                           'filtraciones anteriores. El Winterfest 2026 abarca así 23 días '
+                           'naturales inclusive, cubriendo Navidad, Año Nuevo y la primera semana '
+                           'de enero: una ventana generosa para los jugadores que viajan o pasan '
+                           'las fiestas con la familia y no pueden iniciar sesión cada día.'),
+                          ('p',
+                           'Lo que Epic aún no ha publicado es la hora exacta de inicio el 17 de '
+                           'diciembre. Se espera que el Winterfest llegue con la actualización del '
+                           'juego del 17 de diciembre, y varios informes anticipan un '
+                           'mantenimiento de servidores esa mañana, pero Epic no había confirmado '
+                           'una ventana de mantenimiento en el momento de escribir esto. El plan '
+                           'seguro es sencillo: consulta los canales oficiales de Fortnite la '
+                           'mañana del 17 de diciembre, descarga la actualización en cuanto '
+                           'aparezca y abre tu primer regalo ese mismo día en lugar de confiar en '
+                           'una hora adivinada en redes sociales.'),
+                          ('h2',
+                           'Regalos gratis del Winterfest: qué está confirmado y qué se ha '
+                           'filtrado'),
+                          ('p',
+                           'Los regalos gratis son el corazón del Winterfest, y Epic los ha '
+                           'confirmado directamente: el arte principal promete que los jugadores '
+                           'podrán «abrir regalos gratis dentro del juego», y la descripción '
+                           'dentro del juego repite que los regalos duran hasta el 8 de enero. En '
+                           'años anteriores, el evento giraba en torno a una acogedora cabaña del '
+                           'Winterfest donde se podía abrir un regalo cada día, con recompensas '
+                           'que iban de trajes y mochilas a picos, envoltorios, planeadores, '
+                           'gestos y sprays. La prensa espera que vuelva el formato de la cabaña, '
+                           'pero Epic aún no ha publicado la lista de recompensas de 2026 regalo a '
+                           'regalo, ni el número de regalos, ni si se desbloquean uno al día o '
+                           'todos a la vez.'),
+                          ('p',
+                           'Los dataminers y filtradores, por su parte, esperan una forma '
+                           'familiar: informes que citan filtraciones mencionan dos skins gratis, '
+                           'dos mochilas, dos picos, un envoltorio, una estela, sprays, un '
+                           'emoticono, un planeador, uno o dos gestos y posiblemente Instrumentos '
+                           'o Kicks, junto con una ballesta de hielo filtrada y los misteriosos '
+                           '«Sprites llenos de espíritu» que Epic insinuó sin explicar. Trata cada '
+                           'elemento de esa lista como no confirmado hasta que Epic publique su '
+                           'propio blog del Winterfest o los regalos sean visibles en tu '
+                           'casillero. La única certeza es el valor: el Winterfest es '
+                           'tradicionalmente el evento de cosméticos gratis más generoso del año '
+                           'de Fortnite, y perder días puede significar perder trajes que quizá no '
+                           'vuelvan gratis.'),
+                          ('h2',
+                           'Doble lanzamiento el 17 de diciembre: Avengers: Doomsday llega a '
+                           'Fortnite Reload'),
+                          ('p',
+                           'El Winterfest no llega solo. Epic también ha confirmado que Doomsday x '
+                           'Fortnite Reload comienza el 17 de diciembre, vinculado al estreno de '
+                           'la película Avengers: Doomsday esa semana. Reload es el modo más '
+                           'rápido y compacto de Fortnite, construido sobre partidas de 40 '
+                           'jugadores, y para este evento recibe una isla Doomsday dedicada con '
+                           'lugares como el Castillo de Doom, Doomstadt, la Balsa y la Mansión X. '
+                           'En la isla de inicio, los jugadores eligen un bando —Doctor Doom o los '
+                           'Vengadores— y luchan contra el equipo contrario en una carrera de '
+                           'puntos por todo el mapa.'),
+                          ('p',
+                           'El giro es el sistema de rival: a cada jugador se le asigna un rival '
+                           'en el equipo enemigo, y eliminar a ese rival hace que una cápsula de '
+                           'suministro llena de equipo de Marvel aparezca a tus pies. Cuando un '
+                           'equipo alcanza el objetivo de eliminaciones, el bando ganador recibe '
+                           'botín especial, convirtiendo el final de la partida en una batalla '
+                           'campal con arsenal de superhéroes. Es un diseño inteligente para una '
+                           'semana festiva: partidas de Reload cortas, fantasías de poder Marvel '
+                           'instantáneas y un motivo claro para jugar con amigos entre abrir '
+                           'regalos del Winterfest. Si las batallas territoriales por equipos son '
+                           'tu estilo, nuestro {game:territory-io-arena|Territory.io Arena} '
+                           'captura esa misma emoción de conquistar y defender entre los juegos '
+                           'gratis online que puedes jugar ahora mismo en tu navegador, sin '
+                           'descargas.'),
+                          ('h2', 'Ultra Doom y el botín de Marvel'),
+                          ('p',
+                           'La mecánica estrella es Ultra Doom. En algún lugar de la isla —los '
+                           'informes sitúan el Caldero de Doctor Doom en lugares como el Castillo '
+                           'de Doom, Doomstadt o la Forja de Doom— un jugador que capture el '
+                           'caldero se transforma en Ultra Doom, una versión ultrapoderosa del '
+                           'villano. La contrapartida es el equilibrio mediante la popularidad: en '
+                           'el momento en que alguien se convierte en Ultra Doom, se liberan '
+                           'cápsulas de suministro de los Vengadores para toda la sala y todo el '
+                           'mundo viene a cazar al nuevo jefe. Es la fórmula clásica de eventos de '
+                           'Fortnite —un jugador se convierte en el jefe de la incursión y el '
+                           'resto de la sala se convierte en la incursión— y debería producir '
+                           'exactamente el tipo de clips que dominan las redes sociales de '
+                           'videojuegos durante todas las fiestas.'),
+                          ('p',
+                           'El botín de Marvel confirmado se lee como una lista de deseos de fan: '
+                           'Stormbreaker, el hacha de Thor que puedes lanzar y con la que caes en '
+                           'picado; el Visor de Cyclops para rayos ópticos; las cartas explosivas '
+                           'cargadas de Gambit; el Poder de Magneto; el Escudo del Capitán '
+                           'América; las Garras de Shuri; los Guanteletes arcanos de Doctor Doom; '
+                           'y una nueva escopeta Killswitch Iron Pump diseñada para apuntar en '
+                           'pleno vuelo. También se dice que favoritos de la bóveda volverán para '
+                           'el evento. Para los jugadores que prefieren sobrevivir a oleadas de '
+                           'enemigos antes que duelos de superhéroes, '
+                           '{game:monster-survivors|Monster Survivors} ofrece esa misma fantasía '
+                           'de poder creciente entre nuestros juegos gratis online, con '
+                           'evoluciones de armas y una supervivencia de diez minutos.'),
+                          ('h2',
+                           'Las skins de Doctor Doom y Cyclops llegan a la tienda el 17 de '
+                           'diciembre'),
+                          ('p',
+                           'Los jugadores que no puedan convertirse en Ultra Doom en una partida '
+                           'al menos podrán vestir como él. Los trajes de Doctor Doom (Avengers: '
+                           'Doomsday) y Cyclops (Avengers: Doomsday) llegan a la tienda de objetos '
+                           'el 17 de diciembre a las 7 p. m. hora del Este, que es medianoche UTC '
+                           'al inicio del 18 de diciembre. ComicBook señala que este Doctor Doom '
+                           'refleja su aspecto en la película Doomsday, mientras que Cyclops '
+                           'presenta los rasgos de James Marsden con el traje azul y amarillo que '
+                           'los fans llevan décadas queriendo ver en pantalla. Epic no había '
+                           'anunciado los precios en V-Bucks en el momento de escribir esto: las '
+                           'estimaciones que circulan en línea son conjeturas, así que espera '
+                           'hasta que la tienda muestre el precio real antes de decidir.'),
+                          ('p',
+                           'Esa misma noche subraya el equilibrio entre gratis y de pago del '
+                           'evento. Los regalos del Winterfest no cuestan nada más que iniciar '
+                           'sesión; las skins de Doomsday son cosméticos premium. El tráiler de '
+                           'Epic incluso lleva la letra pequeña habitual de que algunos objetos '
+                           'opcionales requieren compra. Los jugadores listos abrirán primero cada '
+                           'regalo gratis, verán qué trajes gratis llegan a su casillero y solo '
+                           'entonces decidirán si Doom o Cyclops merece los V-Bucks.'),
+                          ('h2', 'Cómo prepararte para no perderte nada'),
+                          ('p',
+                           'La preparación es sobre todo cuestión de hábitos. Primero, actualiza '
+                           'Fortnite antes del 17 de diciembre si se ofrece precarga, y libera '
+                           'espacio de almacenamiento para que la actualización no se bloquee esa '
+                           'misma mañana. Segundo, pon un recordatorio diario para toda la ventana '
+                           'del 17 de diciembre al 8 de enero: incluso iniciar sesión dos minutos '
+                           'para abrir un regalo te protege si los regalos se desbloquean a '
+                           'diario, como en años anteriores. Tercero, comprueba si los regalos '
+                           'pueden abrirse retroactivamente una vez que Epic publique las reglas: '
+                           'en algunos eventos pasados los regalos sin abrir se acumulaban y en '
+                           'otros importaba la disciplina diaria, así que no apuestes una skin '
+                           'gratis a una suposición. Por último, si juegas en varias plataformas, '
+                           'confirma que tu cuenta de Epic está vinculada correctamente para que '
+                           'cada regalo y skin llegue al mismo casillero.'),
+                          ('p',
+                           'Mientras esperas el 17 de diciembre, el ambiente festivo se mantiene '
+                           'fácilmente con juegos gratis online que no necesitan descarga ni '
+                           'cuenta. Rescata regalos en {game:santa-gift-rescue|Santa Gift Rescue}, '
+                           'desliza piedras sobre el hielo en '
+                           '{game:curling-kings-ice-target|Curling Kings} o explora nuestros '
+                           '{cat:arcade|juegos arcade} y la {articles|sección de artículos} más '
+                           'amplia para más tendencias de diciembre. Los juegos de navegador se '
+                           'han convertido discretamente en el compañero perfecto de los grandes '
+                           'eventos en vivo: instantáneos de empezar, gratis de jugar y terminados '
+                           'en cuanto tu escuadrón por fin se conecta.'),
+                          ('h2', 'Por qué el Winterfest importa más allá de Fortnite'),
+                          ('p',
+                           'El Winterfest es un caso de estudio de cómo los juegos free-to-play '
+                           'modernos usan el calendario. Un evento de tres semanas con recompensas '
+                           'gratis diarias mantiene las salas llenas durante las semanas exactas '
+                           'en que los jugadores reciben consolas nuevas, tarjetas regalo y tiempo '
+                           'libre, y en que los juegos rivales lanzan sus propias actualizaciones '
+                           'festivas. Combinarlo con un crossover de una película de Marvel el '
+                           'mismo día multiplica el efecto: la película promociona el juego, el '
+                           'juego promociona la película y los regalos gratis convierten a los '
+                           'recién llegados curiosos en jugadores diarios. Para la industria en '
+                           'general, diciembre de 2026 se ha convertido en una clase magistral de '
+                           'sincronización de eventos, desde las revelaciones de la temporada de '
+                           'premios hasta los crossovers navideños.'),
+                          ('p',
+                           'Para los jugadores, la lección es más sencilla y feliz: las mejores '
+                           'recompensas de la temporada a menudo no cuestan nada más que atención. '
+                           'Inicia sesión, abre regalos, juega unas partidas de Reload como Doom o '
+                           'contra él y disfruta de un evento festivo que respeta tu bolsillo. '
+                           'Actualizaremos nuestra cobertura en cuanto Epic confirme la lista '
+                           'completa de regalos y, hasta entonces, sigue explorando juegos gratis '
+                           'online aquí en GoPlayNova, donde cada juego empieza al instante en tu '
+                           'navegador.'),
+                          ('h2', 'Preguntas frecuentes sobre el Winterfest 2026 de Fortnite'),
+                          ('h3', '¿Cuándo empieza y termina el Winterfest 2026 de Fortnite?'),
+                          ('p',
+                           'El Winterfest 2026 empieza el jueves 17 de diciembre de 2026 y los '
+                           'regalos gratis duran hasta el viernes 8 de enero de 2027, como '
+                           'confirmó Epic Games el 12 de diciembre de 2026. La hora exacta de '
+                           'inicio el 17 de diciembre no se había anunciado en el momento de '
+                           'escribir esto.'),
+                          ('h3', '¿Los regalos del Winterfest 2026 son realmente gratis?'),
+                          ('p',
+                           'Sí. Epic confirmó regalos gratis dentro del juego para abrir durante '
+                           'el evento. El contenido exacto y el número de regalos aún no se habían '
+                           'publicado oficialmente; las listas filtradas que mencionan dos skins '
+                           'gratis y otros cosméticos siguen sin confirmar hasta que Epic los '
+                           'revele.'),
+                          ('h3', '¿Qué es Doomsday Reload en Fortnite?'),
+                          ('p',
+                           'Es un modo crossover de Avengers: Doomsday dentro de Fortnite Reload '
+                           'que se lanza el 17 de diciembre de 2026, en una isla Doomsday con el '
+                           'Castillo de Doom y la Mansión X. Los jugadores eligen a Doctor Doom o '
+                           'a los Vengadores, cazan rivales asignados por botín de Marvel y pueden '
+                           'capturar el Caldero de Doom para convertirse en Ultra Doom.'),
+                          ('h3',
+                           '¿Cuándo salen las skins de Doctor Doom y Cyclops y cuánto cuestan?'),
+                          ('p',
+                           'Ambos trajes de Avengers: Doomsday llegan a la tienda de objetos el 17 '
+                           'de diciembre de 2026 a las 7 p. m. hora del Este. Epic no había '
+                           'anunciado sus precios en V-Bucks en el momento de escribir esto, así '
+                           'que trata las estimaciones de precios en línea como conjeturas.')],
+                 'excerpt': 'Epic ha confirmado el Winterfest 2026 del 17 de diciembre al 8 de '
+                            'enero con regalos gratis para abrir, y el mismo día Avengers: '
+                            'Doomsday llega a Fortnite Reload con Doctor Doom, Cyclops y Ultra '
+                            'Doom.',
+                 'seo_desc': 'El Winterfest 2026 de Fortnite se celebra del 17 de diciembre de '
+                             '2026 al 8 de enero de 2027 con regalos gratis. Además, Avengers: '
+                             'Doomsday Reload, Ultra Doom, las skins de Doctor Doom y Cyclops, y '
+                             'juegos gratis online para jugar ahora.',
+                 'seo_title': 'Winterfest 2026 de Fortnite: fechas, regalos gratis, Doomsday '
+                              'Reload y skins | GoPlayNova',
+                 'title': 'El Winterfest 2026 de Fortnite empieza el 17 de diciembre: regalos '
+                          'gratis, Doomsday Reload y Doctor Doom'},
+          'fr': {'body': [('p',
+                           "Le Winterfest 2026 de Fortnite est officiel, et il tombe l'un des "
+                           'jours les plus chargés du calendrier du jeu vidéo. Epic Games a '
+                           "confirmé l'événement des fêtes le 12 décembre 2026 : le Winterfest "
+                           'commence le jeudi 17 décembre 2026, avec des cadeaux gratuits en jeu à '
+                           "déballer jusqu'au vendredi 8 janvier 2027. Cela représente environ "
+                           'trois semaines de raisons quotidiennes de se connecter — et, fait '
+                           'inhabituel, la même mise à jour du 17 décembre lance aussi le '
+                           'crossover Avengers: Doomsday dans Fortnite Reload, avec Doctor Doom, '
+                           'Cyclops et une toute nouvelle île. Si vous aimez les jeux en ligne '
+                           'gratuits et les événements saisonniers qui vous récompensent '
+                           "simplement pour votre présence, c'est la semaine à noter dans votre "
+                           'calendrier.'),
+                          ('p',
+                           "L'annonce est arrivée avec une surprise : une bande-annonce animée "
+                           "d'environ deux minutes réalisée avec Sony Pictures Animation, suivant "
+                           "une créature jaune aux grands yeux coiffée d'un bonnet à bois de cerf, "
+                           "dont l'équipe vole un traîneau et se fait poursuivre dans la neige. La "
+                           "description en jeu d'Epic ajoute la phrase que les joueurs citeront "
+                           "tout le mois — « Décorez les halls avec des Sprites pleins d'entrain ! "
+                           "» — avant de confirmer des cadeaux à déballer jusqu'au 8 janvier. "
+                           "Ci-dessous, nous séparons ce qu'Epic a réellement confirmé de ce que "
+                           'les leakers espèrent seulement, nous expliquons le mode Doomsday '
+                           'Reload qui arrive le même jour, et nous montrons comment ne manquer '
+                           'aucun cadeau gratuit.'),
+                          ('h2',
+                           'Dates du Winterfest 2026 de Fortnite : du 17 décembre au 8 janvier'),
+                          ('p',
+                           'La fenêtre confirmée va du 17 décembre 2026 au 8 janvier 2027. Epic a '
+                           'publié la date de début le 12 décembre, et la carte finale de la '
+                           'bande-annonce porte la fenêtre complète « 17 déc. – 8 janv. », soit un '
+                           'jour de plus que la fin au 7 janvier qui circulait dans les fuites '
+                           "précédentes. Le Winterfest 2026 s'étend donc sur 23 jours calendaires "
+                           'inclus, couvrant Noël, le Nouvel An et la première semaine de janvier '
+                           '— une fenêtre généreuse pour les joueurs qui voyagent ou passent les '
+                           'fêtes en famille et ne peuvent pas se connecter chaque jour.'),
+                          ('p',
+                           "Ce qu'Epic n'a pas encore publié, c'est l'heure exacte de début le 17 "
+                           'décembre. Le Winterfest devrait arriver avec la mise à jour du jeu du '
+                           '17 décembre, et plusieurs rapports anticipent une maintenance des '
+                           "serveurs ce matin-là, mais Epic n'avait pas confirmé de fenêtre de "
+                           "maintenance au moment de l'écriture. Le plan sûr est simple : "
+                           'consultez les canaux officiels de Fortnite le matin du 17 décembre, '
+                           'téléchargez la mise à jour dès son apparition et ouvrez votre premier '
+                           'cadeau le même jour plutôt que de faire confiance à une heure devinée '
+                           'sur les réseaux sociaux.'),
+                          ('h2',
+                           'Cadeaux gratuits du Winterfest : ce qui est confirmé et ce qui a '
+                           'fuité'),
+                          ('p',
+                           'Les cadeaux gratuits sont le cœur du Winterfest, et Epic les a '
+                           "confirmés directement : l'image principale promet que les joueurs "
+                           'pourront « déballer des cadeaux gratuits en jeu », et la description '
+                           "en jeu répète que les cadeaux durent jusqu'au 8 janvier. Les années "
+                           "précédentes, l'événement tournait autour d'un chaleureux chalet du "
+                           'Winterfest où un cadeau pouvait être ouvert chaque jour, avec des '
+                           'récompenses allant des tenues et sacs à dos aux pioches, revêtements, '
+                           "planeurs, emotes et sprays. La presse s'attend au retour du format "
+                           "chalet, mais Epic n'a pas encore publié la liste des récompenses 2026 "
+                           "cadeau par cadeau, ni le nombre de cadeaux, ni s'ils se débloquent un "
+                           'par jour ou tous à la fois.'),
+                          ('p',
+                           "Les dataminers et leakers, eux, s'attendent à une forme familière : "
+                           'des rapports citant des fuites mentionnent deux skins gratuits, deux '
+                           'sacs à dos, deux pioches, un revêtement, une traînée, des sprays, une '
+                           'émoticône, un planeur, une ou deux emotes et peut-être des Instruments '
+                           "ou des Kicks, ainsi qu'une arbalète de glace ayant fuité et les "
+                           "mystérieux « Sprites pleins d'entrain » qu'Epic a évoqués sans les "
+                           'expliquer. Considérez chaque élément de cette liste comme non confirmé '
+                           "jusqu'à ce qu'Epic publie son propre article Winterfest ou que les "
+                           'cadeaux soient visibles dans votre casier. La seule certitude est la '
+                           "valeur : le Winterfest est traditionnellement l'événement de "
+                           "cosmétiques gratuits le plus généreux de l'année Fortnite, et manquer "
+                           'des jours peut signifier manquer des tenues qui ne reviendront '
+                           'peut-être jamais gratuitement.'),
+                          ('h2',
+                           'Double lancement le 17 décembre : Avengers: Doomsday arrive dans '
+                           'Fortnite Reload'),
+                          ('p',
+                           "Le Winterfest n'arrive pas seul. Epic a aussi confirmé que Doomsday x "
+                           'Fortnite Reload commence le 17 décembre, en lien avec la sortie du '
+                           'film Avengers: Doomsday cette semaine-là. Reload est le mode plus '
+                           'rapide et compact de Fortnite, bâti sur des matchs de 40 joueurs, et '
+                           'pour cet événement il reçoit une île Doomsday dédiée avec des lieux '
+                           "comme le Château de Doom, Doomstadt, le Raft et le Manoir X. Sur l'île "
+                           'de départ, les joueurs choisissent un camp — Doctor Doom ou les '
+                           "Avengers — et affrontent l'équipe adverse dans une course aux points à "
+                           'travers la carte.'),
+                          ('p',
+                           "L'astuce est le système de rival : chaque joueur se voit assigner un "
+                           "rival dans l'équipe ennemie, et éliminer ce rival fait apparaître une "
+                           "capsule de largage remplie d'équipement Marvel à vos pieds. Quand une "
+                           "équipe atteint l'objectif d'éliminations, le camp vainqueur reçoit un "
+                           "butin spécial, transformant la fin de partie en mêlée d'arsenal de "
+                           "super-héros. C'est une conception maligne pour une semaine de fêtes : "
+                           'des matchs Reload courts, des fantasmes de pouvoir Marvel instantanés '
+                           'et une raison claire de jouer entre amis entre deux cadeaux du '
+                           'Winterfest. Si les batailles de territoire en équipe sont votre style, '
+                           'notre {game:territory-io-arena|Territory.io Arena} capture le même '
+                           'frisson de conquête et de défense parmi les jeux en ligne gratuits que '
+                           'vous pouvez jouer dès maintenant dans votre navigateur, sans '
+                           'téléchargement.'),
+                          ('h2', 'Ultra Doom et le butin Marvel'),
+                          ('p',
+                           "La mécanique vedette est Ultra Doom. Quelque part sur l'île — les "
+                           'rapports placent le Chaudron de Doctor Doom dans des lieux comme le '
+                           'Château de Doom, Doomstadt ou la Forge de Doom — un joueur qui capture '
+                           'le chaudron se transforme en Ultra Doom, une version surpuissante du '
+                           'méchant. Le revers est un équilibrage par la popularité : dès que '
+                           "quelqu'un devient Ultra Doom, des capsules de largage Avengers sont "
+                           'libérées pour tout le lobby et tout le monde vient chasser le nouveau '
+                           "boss. C'est la formule d'événement classique de Fortnite — un joueur "
+                           'devient le boss de raid, le reste du lobby devient le raid — et elle '
+                           'devrait produire exactement le genre de clips qui dominent les réseaux '
+                           'sociaux du jeu pendant toutes les fêtes.'),
+                          ('p',
+                           'Le butin Marvel confirmé se lit comme une liste de souhaits de fan : '
+                           "Stormbreaker, la hache de Thor que l'on peut lancer et avec laquelle "
+                           "on s'écrase au sol ; la Visière de Cyclops pour les rayons optiques ; "
+                           'les cartes explosives chargées de Gambit ; le Pouvoir de Magneto ; le '
+                           'Bouclier de Captain America ; les Griffes de Shuri ; les Gantelets '
+                           'arcaniques de Doctor Doom ; et un nouveau fusil à pompe Killswitch '
+                           'Iron conçu pour viser en plein vol. Des favoris du coffre-fort '
+                           "reviendraient aussi pour l'événement. Pour les joueurs qui préfèrent "
+                           "survivre à des vagues d'ennemis plutôt qu'aux duels de super-héros, "
+                           '{game:monster-survivors|Monster Survivors} offre le même fantasme de '
+                           'puissance croissante parmi nos jeux en ligne gratuits, avec des '
+                           "évolutions d'armes et une survie de dix minutes."),
+                          ('h2',
+                           'Les skins Doctor Doom et Cyclops arrivent dans la boutique le 17 '
+                           'décembre'),
+                          ('p',
+                           'Les joueurs qui ne peuvent pas devenir Ultra Doom en match pourront au '
+                           "moins en porter l'allure. Les tenues Doctor Doom (Avengers: Doomsday) "
+                           "et Cyclops (Avengers: Doomsday) arrivent dans la boutique d'objets le "
+                           "17 décembre à 19 h, heure de l'Est, soit minuit UTC au début du 18 "
+                           'décembre. ComicBook note que ce Doctor Doom reflète son apparence dans '
+                           'le film Doomsday, tandis que Cyclops porte les traits de James Marsden '
+                           "dans le costume bleu et jaune que les fans veulent à l'écran depuis "
+                           "des décennies. Epic n'avait pas annoncé les prix en V-Bucks au moment "
+                           "de l'écriture — les estimations qui circulent en ligne sont des "
+                           'devinettes, alors attendez que la boutique affiche le vrai prix avant '
+                           'de décider.'),
+                          ('p',
+                           "Cette même soirée souligne l'équilibre gratuit-payant de l'événement. "
+                           "Les cadeaux du Winterfest ne coûtent rien d'autre qu'une connexion ; "
+                           'les skins Doomsday sont des cosmétiques premium. La bande-annonce '
+                           "d'Epic porte même la mention habituelle que certains objets optionnels "
+                           "nécessitent un achat. Les joueurs malins déballeront d'abord chaque "
+                           'cadeau gratuit, verront quelles tenues gratuites arrivent dans leur '
+                           'casier, et décideront seulement ensuite si Doom ou Cyclops vaut les '
+                           'V-Bucks.'),
+                          ('h2', 'Comment se préparer pour ne rien manquer'),
+                          ('p',
+                           "La préparation est surtout une question d'habitudes. D'abord, mettez "
+                           'Fortnite à jour avant le 17 décembre si un préchargement est proposé, '
+                           "et libérez de l'espace de stockage pour que la mise à jour ne soit pas "
+                           'bloquée le matin même. Ensuite, réglez un rappel quotidien pour toute '
+                           'la fenêtre du 17 décembre au 8 janvier : même une connexion de deux '
+                           'minutes pour déballer un cadeau vous protège si les cadeaux se '
+                           'débloquent chaque jour, comme les années précédentes. Troisièmement, '
+                           'vérifiez si les cadeaux peuvent être ouverts rétroactivement une fois '
+                           "qu'Epic publiera les règles — lors de certains événements passés, les "
+                           "cadeaux non ouverts s'accumulaient, lors d'autres la discipline "
+                           'quotidienne comptait, alors ne pariez pas un skin gratuit sur une '
+                           'supposition. Enfin, si vous jouez sur plusieurs plateformes, confirmez '
+                           'que votre compte Epic est correctement lié pour que chaque cadeau et '
+                           'skin arrive dans le même casier.'),
+                          ('p',
+                           "En attendant le 17 décembre, l'ambiance des fêtes se prolonge "
+                           'facilement avec des jeux en ligne gratuits qui ne demandent ni '
+                           'téléchargement ni compte. Sauvez des cadeaux dans '
+                           '{game:santa-gift-rescue|Santa Gift Rescue}, faites glisser des pierres '
+                           'sur la glace dans {game:curling-kings-ice-target|Curling Kings}, ou '
+                           "parcourez nos {cat:arcade|jeux d'arcade} et notre {articles|section "
+                           "d'articles} plus large pour d'autres tendances de décembre. Les jeux "
+                           'de navigateur sont devenus discrètement le compagnon parfait des '
+                           'grands événements en direct : instantanés à lancer, gratuits à jouer, '
+                           'et terminés dès que votre escouade se connecte enfin.'),
+                          ('h2', 'Pourquoi le Winterfest compte au-delà de Fortnite'),
+                          ('p',
+                           'Le Winterfest est une étude de cas sur la façon dont les jeux '
+                           'free-to-play modernes utilisent le calendrier. Un événement de trois '
+                           'semaines avec des récompenses gratuites quotidiennes garde les lobbys '
+                           'pleins pendant les semaines exactes où les joueurs reçoivent de '
+                           'nouvelles consoles, des cartes cadeaux et du temps libre — et où les '
+                           "jeux rivaux lancent leurs propres mises à jour de fêtes. L'associer à "
+                           "un crossover de film Marvel le même jour multiplie l'effet : le film "
+                           'fait la promotion du jeu, le jeu fait la promotion du film, et les '
+                           'cadeaux gratuits transforment les nouveaux venus curieux en joueurs '
+                           "quotidiens. Pour l'industrie au sens large, décembre 2026 est devenu "
+                           "une leçon magistrale de timing d'événements, des révélations de la "
+                           'saison des récompenses aux crossovers de fêtes.'),
+                          ('p',
+                           'Pour les joueurs, la leçon est plus simple et plus joyeuse : les '
+                           "meilleures récompenses de la saison ne coûtent souvent rien d'autre "
+                           "que de l'attention. Connectez-vous, déballez, jouez quelques matchs "
+                           "Reload en Doom ou contre lui, et profitez d'un événement de fêtes qui "
+                           'respecte votre portefeuille. Nous mettrons à jour notre couverture dès '
+                           "qu'Epic confirmera la liste complète des cadeaux — et d'ici là, "
+                           "continuez d'explorer les jeux en ligne gratuits ici sur GoPlayNova, où "
+                           'chaque jeu démarre instantanément dans votre navigateur.'),
+                          ('h2', 'FAQ Winterfest 2026 de Fortnite'),
+                          ('h3',
+                           'Quand le Winterfest 2026 de Fortnite commence-t-il et se termine-t-il '
+                           '?'),
+                          ('p',
+                           'Le Winterfest 2026 commence le jeudi 17 décembre 2026 et les cadeaux '
+                           "gratuits durent jusqu'au vendredi 8 janvier 2027, comme confirmé par "
+                           "Epic Games le 12 décembre 2026. L'heure exacte de début le 17 décembre "
+                           "n'avait pas été annoncée au moment de l'écriture."),
+                          ('h3', 'Les cadeaux du Winterfest 2026 sont-ils vraiment gratuits ?'),
+                          ('p',
+                           'Oui. Epic a confirmé des cadeaux gratuits en jeu à déballer pendant '
+                           "l'événement. Le contenu exact et le nombre de cadeaux n'avaient pas "
+                           'encore été publiés officiellement ; les listes ayant fuité mentionnant '
+                           "deux skins gratuits et d'autres cosmétiques restent non confirmées "
+                           "jusqu'à ce qu'Epic les révèle."),
+                          ('h3', "Qu'est-ce que Doomsday Reload dans Fortnite ?"),
+                          ('p',
+                           "C'est un mode crossover Avengers: Doomsday dans Fortnite Reload qui se "
+                           'lance le 17 décembre 2026, sur une île Doomsday avec le Château de '
+                           'Doom et le Manoir X. Les joueurs choisissent Doctor Doom ou les '
+                           'Avengers, chassent des rivaux assignés pour du butin Marvel, et '
+                           'peuvent capturer le Chaudron de Doom pour devenir Ultra Doom.'),
+                          ('h3',
+                           'Quand les skins Doctor Doom et Cyclops sortent-ils, et combien '
+                           'coûtent-ils ?'),
+                          ('p',
+                           "Les deux tenues Avengers: Doomsday arrivent dans la boutique d'objets "
+                           "le 17 décembre 2026 à 19 h, heure de l'Est. Epic n'avait pas annoncé "
+                           "leurs prix en V-Bucks au moment de l'écriture, alors considérez les "
+                           'estimations de prix en ligne comme des devinettes.')],
+                 'excerpt': 'Epic a confirmé le Winterfest 2026 du 17 décembre au 8 janvier avec '
+                            'des cadeaux gratuits à déballer — et le même jour, Avengers: Doomsday '
+                            'débarque dans Fortnite Reload avec Doctor Doom, Cyclops et Ultra '
+                            'Doom.',
+                 'seo_desc': 'Le Winterfest 2026 de Fortnite se déroule du 17 décembre 2026 au 8 '
+                             'janvier 2027 avec des cadeaux gratuits. Plus Avengers: Doomsday '
+                             'Reload, Ultra Doom, les skins Doctor Doom et Cyclops, et des jeux en '
+                             'ligne gratuits à jouer maintenant.',
+                 'seo_title': 'Winterfest 2026 Fortnite : dates, cadeaux gratuits, Doomsday Reload '
+                              'et skins | GoPlayNova',
+                 'title': 'Le Winterfest 2026 de Fortnite débute le 17 décembre : cadeaux '
+                          'gratuits, Doomsday Reload et Doctor Doom'},
+          'pt': {'body': [('p',
+                           'O Winterfest 2026 do Fortnite é oficial e cai num dos dias mais '
+                           'movimentados do calendário dos videojogos. A Epic Games confirmou o '
+                           'evento festivo a 12 de dezembro de 2026: o Winterfest começa na '
+                           'quinta-feira, 17 de dezembro de 2026, com presentes grátis no jogo '
+                           'para abrir até sexta-feira, 8 de janeiro de 2027. São cerca de três '
+                           'semanas de motivos diários para iniciar sessão — e, curiosamente, a '
+                           'mesma atualização de 17 de dezembro também lança o crossover de '
+                           'Avengers: Doomsday dentro do Fortnite Reload, com Doctor Doom, Cyclops '
+                           'e uma ilha totalmente nova. Se gostas de jogos grátis online e de '
+                           'eventos sazonais que te recompensam só por apareceres, esta é a semana '
+                           'para marcares no calendário.'),
+                          ('p',
+                           'O anúncio chegou com uma surpresa: um trailer animado de cerca de dois '
+                           'minutos feito com a Sony Pictures Animation, que segue uma criatura '
+                           'amarela de olhos grandes com um gorro com chifres, cujo esquadrão '
+                           'rouba um trenó e é perseguido pela neve. A descrição da Epic dentro do '
+                           'jogo acrescenta a frase que os jogadores vão citar todo o mês — '
+                           '«Decorem os salões com Sprites cheios de espírito!» — antes de '
+                           'confirmar presentes para abrir até 8 de janeiro. Abaixo separamos o '
+                           'que a Epic confirmou realmente do que os leakers apenas esperam, '
+                           'explicamos o modo Doomsday Reload que chega no mesmo dia e mostramos '
+                           'como garantir que não perdes nenhum presente grátis.'),
+                          ('h2',
+                           'Datas do Winterfest 2026 do Fortnite: de 17 de dezembro a 8 de '
+                           'janeiro'),
+                          ('p',
+                           'A janela confirmada vai de 17 de dezembro de 2026 a 8 de janeiro de '
+                           '2027. A Epic publicou a data de início a 12 de dezembro, e o cartão '
+                           'final do trailer traz a janela completa «17 dez. – 8 jan.», um dia '
+                           'mais longa do que o fim a 7 de janeiro que tinha circulado em fugas '
+                           'anteriores. O Winterfest 2026 abrange assim 23 dias de calendário '
+                           'inclusive, cobrindo o Natal, o Ano Novo e a primeira semana de janeiro '
+                           '— uma janela generosa para jogadores que viajam ou passam as festas '
+                           'com a família e não conseguem iniciar sessão todos os dias.'),
+                          ('p',
+                           'O que a Epic ainda não publicou é a hora exata de início a 17 de '
+                           'dezembro. Espera-se que o Winterfest chegue com a atualização do jogo '
+                           'de 17 de dezembro, e vários relatórios antecipam manutenção dos '
+                           'servidores nessa manhã, mas a Epic não tinha confirmado uma janela de '
+                           'manutenção no momento da escrita. O plano seguro é simples: consulta '
+                           'os canais oficiais do Fortnite na manhã de 17 de dezembro, transfere a '
+                           'atualização assim que aparecer e abre o teu primeiro presente nesse '
+                           'mesmo dia, em vez de confiares numa hora adivinhada nas redes '
+                           'sociais.'),
+                          ('h2',
+                           'Presentes grátis do Winterfest: o que está confirmado e o que vazou'),
+                          ('p',
+                           'Os presentes grátis são o coração do Winterfest, e a Epic confirmou-os '
+                           'diretamente: a arte principal promete que os jogadores poderão «abrir '
+                           'presentes grátis no jogo», e a descrição dentro do jogo repete que os '
+                           'presentes duram até 8 de janeiro. Nos anos anteriores, o evento girava '
+                           'em torno de uma acolhedora cabana do Winterfest onde se podia abrir um '
+                           'presente por dia, com recompensas que iam de fatos e mochilas a '
+                           'picaretas, revestimentos, planadores, emotes e sprays. A imprensa '
+                           'espera o regresso do formato da cabana, mas a Epic ainda não publicou '
+                           'a lista de recompensas de 2026 presente a presente, nem o número de '
+                           'presentes, nem se desbloqueiam um por dia ou todos de uma vez.'),
+                          ('p',
+                           'Os dataminers e leakers, por sua vez, esperam uma forma familiar: '
+                           'relatórios que citam fugas mencionam duas skins grátis, duas mochilas, '
+                           'duas picaretas, um revestimento, um rasto, sprays, um emoticon, um '
+                           'planador, um ou dois emotes e possivelmente Instrumentos ou Kicks, '
+                           'juntamente com uma besta de gelo vazada e os misteriosos «Sprites '
+                           'cheios de espírito» que a Epic insinuou sem explicar. Trata cada item '
+                           'dessa lista como não confirmado até a Epic publicar o seu próprio '
+                           'blogue do Winterfest ou os presentes estarem visíveis no teu cacifo. A '
+                           'única certeza é o valor: o Winterfest é tradicionalmente o evento de '
+                           'cosméticos grátis mais generoso do ano do Fortnite, e perder dias pode '
+                           'significar perder fatos que talvez nunca voltem grátis.'),
+                          ('h2',
+                           'Lançamento duplo a 17 de dezembro: Avengers: Doomsday chega ao '
+                           'Fortnite Reload'),
+                          ('p',
+                           'O Winterfest não chega sozinho. A Epic também confirmou que Doomsday x '
+                           'Fortnite Reload começa a 17 de dezembro, ligado à estreia do filme '
+                           'Avengers: Doomsday nessa semana. O Reload é o modo mais rápido e '
+                           'compacto do Fortnite, construído sobre partidas de 40 jogadores, e '
+                           'para este evento recebe uma ilha Doomsday dedicada com locais como o '
+                           'Castelo de Doom, Doomstadt, a Jangada e a Mansão X. Na ilha de '
+                           'partida, os jogadores escolhem um lado — Doctor Doom ou os Vingadores '
+                           '— e lutam contra a equipa adversária numa corrida de pontos por todo o '
+                           'mapa.'),
+                          ('p',
+                           'O truque é o sistema de rival: cada jogador recebe um rival na equipa '
+                           'inimiga, e eliminar esse rival faz aparecer uma cápsula de '
+                           'abastecimento cheia de equipamento Marvel aos teus pés. Quando uma '
+                           'equipa atinge o objetivo de eliminações, o lado vencedor recebe saque '
+                           'especial, transformando o fim da partida numa batalha campal com '
+                           'arsenal de super-heróis. É um design inteligente para uma semana '
+                           'festiva: partidas de Reload curtas, fantasias de poder Marvel '
+                           'instantâneas e um motivo claro para jogar com amigos entre abrir '
+                           'presentes do Winterfest. Se as batalhas territoriais em equipa são o '
+                           'teu estilo, o nosso {game:territory-io-arena|Territory.io Arena} '
+                           'captura essa mesma emoção de conquistar e defender entre os jogos '
+                           'grátis online que podes jogar já no teu navegador, sem '
+                           'transferências.'),
+                          ('h2', 'Ultra Doom e o saque Marvel'),
+                          ('p',
+                           'A mecânica de destaque é o Ultra Doom. Algures na ilha — os relatórios '
+                           'colocam o Caldeirão de Doctor Doom em locais como o Castelo de Doom, '
+                           'Doomstadt ou a Forja de Doom — um jogador que capture o caldeirão '
+                           'transforma-se em Ultra Doom, uma versão ultrapoderosa do vilão. A '
+                           'contrapartida é o equilíbrio pela popularidade: no momento em que '
+                           'alguém se torna Ultra Doom, cápsulas de abastecimento dos Vingadores '
+                           'são libertadas para todo o lobby e toda a gente vem caçar o novo '
+                           'chefe. É a fórmula clássica de eventos do Fortnite — um jogador '
+                           'torna-se o chefe da incursão e o resto do lobby torna-se a incursão — '
+                           'e deve produzir exatamente o tipo de clipes que dominam as redes '
+                           'sociais de videojogos durante todas as festas.'),
+                          ('p',
+                           'O saque Marvel confirmado lê-se como uma lista de desejos de fã: '
+                           'Stormbreaker, o machado de Thor que podes atirar e com o qual cais em '
+                           'mergulho; o Visor de Cyclops para raios óticos; as cartas explosivas '
+                           'carregadas de Gambit; o Poder de Magneto; o Escudo do Capitão América; '
+                           'as Garras de Shuri; as Manoplas arcanas de Doctor Doom; e uma nova '
+                           'caçadeira Killswitch Iron Pump desenhada para apontar em pleno voo. '
+                           'Também se diz que favoritos do cofre voltarão para o evento. Para '
+                           'jogadores que preferem sobreviver a ondas de inimigos a duelos de '
+                           'super-heróis, {game:monster-survivors|Monster Survivors} oferece essa '
+                           'mesma fantasia de poder crescente entre os nossos jogos grátis online, '
+                           'com evoluções de armas e uma sobrevivência de dez minutos.'),
+                          ('h2',
+                           'As skins de Doctor Doom e Cyclops chegam à loja a 17 de dezembro'),
+                          ('p',
+                           'Os jogadores que não conseguirem tornar-se Ultra Doom numa partida '
+                           'podem pelo menos vestir-se como ele. Os fatos de Doctor Doom '
+                           '(Avengers: Doomsday) e Cyclops (Avengers: Doomsday) chegam à loja de '
+                           'itens a 17 de dezembro às 19h, hora do Leste, que é meia-noite UTC no '
+                           'início de 18 de dezembro. O ComicBook nota que este Doctor Doom '
+                           'reflete o seu aspeto no filme Doomsday, enquanto Cyclops apresenta as '
+                           'feições de James Marsden com o fato azul e amarelo que os fãs querem '
+                           'ver no ecrã há décadas. A Epic não tinha anunciado os preços em '
+                           'V-Bucks no momento da escrita — as estimativas que circulam online são '
+                           'palpites, por isso espera até a loja mostrar o preço real antes de '
+                           'decidires.'),
+                          ('p',
+                           'Essa mesma noite sublinha o equilíbrio entre grátis e pago do evento. '
+                           'Os presentes do Winterfest não custam nada além de iniciar sessão; as '
+                           'skins de Doomsday são cosméticos premium. O trailer da Epic até traz '
+                           'as letras pequenas habituais de que alguns itens opcionais requerem '
+                           'compra. Os jogadores espertos abrirão primeiro cada presente grátis, '
+                           'verão que fatos grátis chegam ao seu cacifo e só então decidirão se '
+                           'Doom ou Cyclops vale os V-Bucks.'),
+                          ('h2', 'Como preparar-te para não perderes nada'),
+                          ('p',
+                           'A preparação é sobretudo uma questão de hábitos. Primeiro, atualiza o '
+                           'Fortnite antes de 17 de dezembro se for oferecido pré-carregamento, e '
+                           'liberta espaço de armazenamento para que a atualização não fique '
+                           'bloqueada nessa mesma manhã. Segundo, define um lembrete diário para '
+                           'toda a janela de 17 de dezembro a 8 de janeiro: mesmo iniciar sessão '
+                           'por dois minutos para abrir um presente protege-te se os presentes '
+                           'desbloquearem diariamente, como nos anos anteriores. Terceiro, '
+                           'verifica se os presentes podem ser abertos retroativamente assim que a '
+                           'Epic publicar as regras — em alguns eventos passados os presentes por '
+                           'abrir acumulavam-se e noutros a disciplina diária importava, por isso '
+                           'não apostes uma skin grátis numa suposição. Por fim, se jogas em '
+                           'várias plataformas, confirma que a tua conta Epic está ligada '
+                           'corretamente para que cada presente e skin chegue ao mesmo cacifo.'),
+                          ('p',
+                           'Enquanto esperas por 17 de dezembro, o ambiente festivo mantém-se '
+                           'facilmente com jogos grátis online que não precisam de transferência '
+                           'nem de conta. Resgata presentes em {game:santa-gift-rescue|Santa Gift '
+                           'Rescue}, desliza pedras sobre o gelo em '
+                           '{game:curling-kings-ice-target|Curling Kings} ou explora os nossos '
+                           '{cat:arcade|jogos arcade} e a {articles|secção de artigos} mais ampla '
+                           'para mais tendências de dezembro. Os jogos de navegador tornaram-se '
+                           'discretamente o companheiro perfeito dos grandes eventos ao vivo: '
+                           'instantâneos a começar, grátis a jogar e terminados assim que o teu '
+                           'esquadrão finalmente entra online.'),
+                          ('h2', 'Porque o Winterfest importa para além do Fortnite'),
+                          ('p',
+                           'O Winterfest é um estudo de caso de como os jogos free-to-play '
+                           'modernos usam o calendário. Um evento de três semanas com recompensas '
+                           'grátis diárias mantém os lobbies cheios durante as semanas exatas em '
+                           'que os jogadores recebem consolas novas, cartões-presente e tempo '
+                           'livre — e em que os jogos rivais lançam as suas próprias atualizações '
+                           'festivas. Combiná-lo com um crossover de um filme Marvel no mesmo dia '
+                           'multiplica o efeito: o filme promove o jogo, o jogo promove o filme e '
+                           'os presentes grátis convertem recém-chegados curiosos em jogadores '
+                           'diários. Para a indústria em geral, dezembro de 2026 tornou-se uma '
+                           'aula magistral de sincronização de eventos, das revelações da época de '
+                           'prémios aos crossovers festivos.'),
+                          ('p',
+                           'Para os jogadores, a lição é mais simples e feliz: as melhores '
+                           'recompensas da época muitas vezes não custam nada além de atenção. '
+                           'Inicia sessão, abre presentes, joga algumas partidas de Reload como '
+                           'Doom ou contra ele e desfruta de um evento festivo que respeita a tua '
+                           'carteira. Atualizaremos a nossa cobertura assim que a Epic confirmar a '
+                           'lista completa de presentes — e até lá, continua a explorar jogos '
+                           'grátis online aqui no GoPlayNova, onde cada jogo começa '
+                           'instantaneamente no teu navegador.'),
+                          ('h2', 'Perguntas frequentes sobre o Winterfest 2026 do Fortnite'),
+                          ('h3', 'Quando começa e termina o Winterfest 2026 do Fortnite?'),
+                          ('p',
+                           'O Winterfest 2026 começa na quinta-feira, 17 de dezembro de 2026, e os '
+                           'presentes grátis duram até sexta-feira, 8 de janeiro de 2027, como '
+                           'confirmado pela Epic Games a 12 de dezembro de 2026. A hora exata de '
+                           'início a 17 de dezembro não tinha sido anunciada no momento da '
+                           'escrita.'),
+                          ('h3', 'Os presentes do Winterfest 2026 são mesmo grátis?'),
+                          ('p',
+                           'Sim. A Epic confirmou presentes grátis no jogo para abrir durante o '
+                           'evento. O conteúdo exato e o número de presentes ainda não tinham sido '
+                           'publicados oficialmente; as listas vazadas que mencionam duas skins '
+                           'grátis e outros cosméticos continuam por confirmar até a Epic os '
+                           'revelar.'),
+                          ('h3', 'O que é o Doomsday Reload no Fortnite?'),
+                          ('p',
+                           'É um modo crossover de Avengers: Doomsday dentro do Fortnite Reload '
+                           'que se lança a 17 de dezembro de 2026, numa ilha Doomsday com o '
+                           'Castelo de Doom e a Mansão X. Os jogadores escolhem Doctor Doom ou os '
+                           'Vingadores, caçam rivais atribuídos por saque Marvel e podem capturar '
+                           'o Caldeirão de Doom para se tornarem Ultra Doom.'),
+                          ('h3', 'Quando saem as skins de Doctor Doom e Cyclops e quanto custam?'),
+                          ('p',
+                           'Ambos os fatos de Avengers: Doomsday chegam à loja de itens a 17 de '
+                           'dezembro de 2026 às 19h, hora do Leste. A Epic não tinha anunciado os '
+                           'seus preços em V-Bucks no momento da escrita, por isso trata as '
+                           'estimativas de preços online como palpites.')],
+                 'excerpt': 'A Epic confirmou o Winterfest 2026 de 17 de dezembro a 8 de janeiro '
+                            'com presentes grátis para abrir — e no mesmo dia Avengers: Doomsday '
+                            'chega ao Fortnite Reload com Doctor Doom, Cyclops e Ultra Doom.',
+                 'seo_desc': 'O Winterfest 2026 do Fortnite decorre de 17 de dezembro de 2026 a 8 '
+                             'de janeiro de 2027 com presentes grátis. Mais Avengers: Doomsday '
+                             'Reload, Ultra Doom, as skins de Doctor Doom e Cyclops, e jogos '
+                             'grátis online para jogar já.',
+                 'seo_title': 'Winterfest 2026 do Fortnite: datas, presentes grátis, Doomsday '
+                              'Reload e skins | GoPlayNova',
+                 'title': 'O Winterfest 2026 do Fortnite começa a 17 de dezembro: presentes '
+                          'grátis, Doomsday Reload e Doctor Doom'}},
+ 'inline': 'fortnite-winterfest-2026-colorful-gift-boxes-photo.webp',
+ 'inline_alt': {'ar': 'صورة فوتوغرافية لعلب هدايا ملوّنة مغلّفة بأشرطة بنفسجية وحمراء وخضراء '
+                      'ووردية، تشبه الهدايا المجانية التي يفتحها اللاعبون خلال حدث وينترفيست 2026 '
+                      'في فورتنايت',
+                'en': 'Photograph of colorful wrapped gift boxes with ribbons in purple, red, '
+                      'green and pink, like the free presents players unwrap during Fortnite '
+                      'Winterfest 2026',
+                'es': 'Fotografía de cajas de regalo de colores envueltas con lazos morados, '
+                      'rojos, verdes y rosas, como los regalos gratis que se abren durante el '
+                      'Winterfest 2026 de Fortnite',
+                'fr': 'Photographie de coffrets cadeaux colorés emballés avec des rubans violets, '
+                      'rouges, verts et roses, comme les cadeaux gratuits déballés pendant le '
+                      'Winterfest 2026 de Fortnite',
+                'pt': 'Fotografia de caixas de presente coloridas embrulhadas com fitas roxas, '
+                      'vermelhas, verdes e rosas, como os presentes grátis abertos durante o '
+                      'Winterfest 2026 do Fortnite'},
+ 'inline_kind': 'real',
+ 'related': ['santa-gift-rescue',
+             'curling-kings-ice-target',
+             'monster-survivors',
+             'territory-io-arena'],
+ 'slug': 'fortnite-winterfest-2026-free-presents-doomsday-reload-december-17'},
 {'date': '2026-12-14',
  'hero': 'merge-games-gossip-harbor-cafe-phone.webp',
  'hero_kind': 'real',
