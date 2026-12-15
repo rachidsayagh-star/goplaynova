@@ -15,7 +15,764 @@
 # Body blocks: ("h2", text) / ("p", text). Inline internal links:
 #   {game:<slug>|<label>}  {cat:<slug>|<label>}  {articles|<label>}
 # Arabic copy is Fusha (owner order). No invented statistics or fake news.
-ARTICLES = [
+ARTICLES = [{'date': '2026-12-15',
+ 'hero': 'petit-planet-2026-cozy-planet-art.webp',
+ 'hero_kind': 'generated',
+ 'i18n': {'ar': {'body': [('p',
+                           'إذا بحثت عن ألعاب مجانية أونلاين في ديسمبر هذا، فستجد اسما واحدا يتكرر '
+                           'في صدارة القوائم: Petit Planet. أُطلقت لعبة محاكاة الحياة الهادئة في '
+                           'المجرة من HoYoverse عالميا في 4 ديسمبر 2026 عند الساعة 09:00 بتوقيت '
+                           'UTC+8 — أي مساء 3 ديسمبر في الأمريكتين — على الحاسوب وآيفون وآيباد '
+                           'وأندرويد، مجانا للتنزيل مع مشتريات اختيارية داخل اللعبة. وهي ألطف '
+                           'ألعاب الاستوديو حتى الآن: لا نهاية قتالية ولا غارات، بل كوكب صغير خاص '
+                           'بك تزرع فيه وتصطاد وتزيّن وتملؤه بجيران من الحيوانات.'),
+                          ('p',
+                           'تفسر أرقام الإطلاق هذا الحماس. فقد تجاوز التسجيل المسبق مرحلته الأخيرة '
+                           'البالغة 10 ملايين بحلول 1 نوفمبر 2026، ما فتح كل مكافآت المراحل بما '
+                           'فيها زي البرعم الصغير، ووضع تقرير قوائم بتاريخ 7 ديسمبر لعبة Petit '
+                           'Planet في صدارة قائمة الرائجة، حاضرة في 14 من 20 دولة رئيسية وبما يقدر '
+                           'بنحو 147 ألف تنزيل يوميا. وبالنسبة إلى لعبة عن سقي الخضروات تحت '
+                           'النجوم، فهذا أسبوع أول مدهش، ودليل على قوة موجة الألعاب الهادئة في عام '
+                           '2026.'),
+                          ('h2', 'ما هي Petit Planet؟ كوكب وحديقة وبحر من النجوم'),
+                          ('p',
+                           'طوّرت اللعبة شركة miHoYo، الاستوديو صاحب Genshin Impact، وتنشرها '
+                           'HoYoverse عالميا. يحصل كل لاعب — «راعي كوكب» بلغة اللعبة — على كوكب '
+                           'صغير ينمّيه من بذرة: ازرع بذرة لوكا واسقها حتى تصبح شجيرة، وشاهد '
+                           'الحقول والبرك والمسارات تظهر. تزرع المحاصيل وتطبخ الوجبات وتصطاد في '
+                           'مياه هادئة وتصنع الأثاث وتزيّن منزلك وتبحر في بحر النجوم للقاء جيران '
+                           'جدد وزيارة كواكب لاعبين آخرين.'),
+                          ('p',
+                           'المقارنة التي يجريها الجميع هي Animal Crossing على خادم مشترك، وهي '
+                           'مقارنة عادلة. فالحلقة الطويلة الأمد هي نمو الكوكب والجمع وتصميم المنزل '
+                           'والفعاليات الموسمية لا تقدم القوة. يمكن للأصدقاء زيارة كوكبك، ويوفر '
+                           'بحر النجوم الأوسع أنشطة تعاونية، فتقع اللعبة براحة بين محاكاة حياة '
+                           'فردية ولعبة أونلاين اجتماعية. وإذا كنت تستمتع بالرضا الهادئ في '
+                           '{game:fruit-sort|Fruit Sort} أو ببناء إمبراطورية صغيرة في '
+                           '{game:capybara-tycoon|Capybara Tycoon}، فسيبدو الإيقاع مألوفا — لكن '
+                           'بسماء أكبر بكثير.'),
+                          ('h2', 'موسم تساقط الثلج: الموسم الأول متاح بالفعل'),
+                          ('p',
+                           'لم تضيّع HoYoverse الوقت. فقد بدأ الموسم الأول «موسم تساقط الثلج: يوم '
+                           'شتوي هادئ» في 11 ديسمبر 2026 ويستمر حتى 21 فبراير 2027. يضيف ثلاثة '
+                           'جيران جدد — Heyu وMedowlyn وRebella — إلى جانب 12 جزيرة محدودة الوقت '
+                           'و14 نجمة جوالة لاكتشافها، ولكل جار موسمي مسار مكافآت خاص في تذكرة '
+                           'السفر يُفتح بعد مهمة أول رحلة في بحر النجوم.'),
+                          ('p',
+                           'يبدأ أول مهرجانات الموسم، «يوم مفاجأة النجوم»، في 16 ديسمبر 2026، فيصل '
+                           'اللاعبون المنضمون هذا الأسبوع تماما مع بدء احتفالات الشتاء. كما شهد '
+                           'أسبوع الإطلاق إصلاحات تحسين يومية من 4 إلى 9 ديسمبر — الصيد والتصوير '
+                           'والحركة وألوان صبغ الشعر وظهور المخلوقات نالت كلها تحديثات — ما يوحي '
+                           'بفريق حيّ يستمع عن قرب خلال الأيام الأولى الحاسمة.'),
+                          ('h2', 'مجانية للعب، والسحوبات تبيع الأزياء لا الجيران'),
+                          ('p',
+                           'لعبة Petit Planet مجانية للعب، وطريقة ربحها لطيفة على نحو غير معتاد '
+                           'بالنسبة إلى عنوان من HoYoverse. فالسحوبات التجميلية المسماة «نداء بحر '
+                           'النجوم» تحتوي فقط على أزياء وأثاث: لا يمكن أبدا شراء الجيران أو سحبهم، '
+                           'فسكان كوكبك كلهم يُكسبون باللعب. وتقول HoYoverse إن أكثر من 1000 قطعة '
+                           'أزياء وأثاث يمكن كسبها داخل اللعبة دون دفع، وتوفر تذكرة السفر مسارا '
+                           'مجانيا مع ترقية مدفوعة اختيارية.'),
+                          ('p',
+                           'يمكن للاعبين الجدد أيضا المطالبة بأكواد الإطلاق. يمنح الكود PTPL1204 '
+                           'عشر صفارات بحر الفضول وينتهي نحو 2–3 يناير 2027، بينما يقدم كود ثان '
+                           'مواد أصغر حتى فبراير. وتدفع فعالية تسجيل دخول لسبعة أيام عشر صفارات '
+                           'أخرى، وإنماء شجرة لوكا إلى المستوى 30 يضيف عشرا أخرى. بعبارة أخرى، '
+                           'العملة المجانية المعروضة في ديسمبر سخية بما يكفي لإلباس شخصيتك وتأثيث '
+                           'غرفة أولى دون إنفاق شيء — وهي الروح نفسها التي نهدف إليها مع الألعاب '
+                           'المجانية أونلاين هنا في GoPlayNova، حيث تتيح '
+                           '{game:fashion-studio|Fashion Studio} تصميم الأزياء فورا في متصفحك.'),
+                          ('h2', 'المنصات وحجم التنزيل وسؤال Switch 2'),
+                          ('p',
+                           'عند الإطلاق تتوفر Petit Planet على الحاسوب عبر HoYoPlay ومتجر Epic '
+                           'Games، وعلى iOS وأندرويد. وقد تأكدت نسخة Nintendo Switch 2 لعام 2027، '
+                           'لكن لم تُعلن نسخ PlayStation 5 أو Xbox أو Steam، وما يزال دعم يد '
+                           'التحكم مخططا لإصدار لاحق لا متاحا اليوم. الخوادم دائمة ولا تُدعم '
+                           'عمليات النقل، فينبغي لمجموعات الأصدقاء الاتفاق على منطقة — أمريكا أو '
+                           'آسيا أو أوروبا أو تايوان/هونغ كونغ/ماكاو — قبل إنشاء الشخصيات.'),
+                          ('p',
+                           'استعد لتنزيل كبير: نحو 12.9 غيغابايت على الحاسوب عبر HoYoPlay ونحو 3.8 '
+                           'غيغابايت لتطبيق iOS قبل تنزيله الداخلي. هذا الحجم ثمن عالم ثلاثي '
+                           'الأبعاد مشترك بالكامل، وهنا بالضبط تحتفظ ألعاب المتصفح بأفضليتها: '
+                           '{cat:puzzle|لعبة ألغاز} أو جولة في {game:coloring-book-studio|Coloring '
+                           'Book Studio} تبدأ في ثوان بلا تثبيت ولا حساب ولا قلق على المساحة، على '
+                           'أي هاتف أو حاسوب تقريبا.'),
+                          ('h2', 'لماذا تفوز الألعاب الهادئة في ديسمبر 2026؟'),
+                          ('p',
+                           'يأتي إطلاق Petit Planet في وسط تحول أوسع. فبيانات الصناعة لعام 2026 '
+                           'تظهر نمو صيغ الألغاز والألعاب الهادئة بينما تتراجع عدة أنواع ثقيلة '
+                           'الحركة، وتتصدر قوائم الهاتف في ديسمبر عناوين الفرز والدمج ومحاكاة '
+                           'الحياة إلى جانب عمالقة الباتل رويال المعتادين. يختار اللاعبون بصورة '
+                           'متزايدة ألعابا تعيد الإحساس بالتحكم: أهداف واضحة وتقدم مرئي وهدوء '
+                           'عاطفي. وكوكب ينمو لأنك سقيته هو هذه الفكرة في أنقى صورها.'),
+                          ('p',
+                           'بالنسبة إلى HoYoverse، الرهان استراتيجي بقدر ما هو إبداعي. فمحاكاة '
+                           'حياة هادئة تصل إلى لاعبين لم يلمسوا Genshin Impact أو Honkai: Star '
+                           'Rail قط، وتحتفظ بهم لسنوات عبر المواسم والمهرجانات، وتبيع التعبير — '
+                           'أزياء وأثاثا ومنزلا يشبهك — لا القوة. وسيتوقف بقاء Petit Planet في '
+                           'القوائم خلال 2027 على وتيرة الجيران والفعاليات الجديدة، لكن أسبوعيها '
+                           'الأولين جعلاها بالفعل من أبرز إطلاقات ديسمبر 2026. يمكنك متابعة مزيد '
+                           'من تغطية الترندات في {articles|قسم المقالات} لدينا.'),
+                          ('h2', 'أسئلة شائعة عن Petit Planet'),
+                          ('h3', 'متى صدرت Petit Planet وعلى أي منصات؟'),
+                          ('p',
+                           'صدرت Petit Planet عالميا في 4 ديسمبر 2026 عند الساعة 09:00 بتوقيت '
+                           'UTC+8 على الحاسوب (HoYoPlay ومتجر Epic Games) وiOS وأندرويد. نسخة '
+                           'Nintendo Switch 2 مخططة لعام 2027؛ ولم تُعلن نسخ PlayStation أو Xbox '
+                           'أو Steam.'),
+                          ('h3', 'هل Petit Planet مجانية للعب؟'),
+                          ('p',
+                           'نعم. اللعبة مجانية للتنزيل واللعب، مع مشتريات اختيارية لأزياء وأثاث '
+                           'تجميلية عبر لافتات نداء بحر النجوم وترقية مدفوعة لتذكرة السفر. لا يمكن '
+                           'شراء الجيران، وأكثر من 1000 قطعة أزياء وأثاث يمكن كسبها باللعب.'),
+                          ('h3', 'ما هو موسم تساقط الثلج؟'),
+                          ('p',
+                           'موسم تساقط الثلج هو الموسم الأول في Petit Planet، يمتد من 11 ديسمبر '
+                           '2026 إلى 21 فبراير 2027. يضيف ثلاثة جيران (Heyu وMedowlyn وRebella) '
+                           'و12 جزيرة محدودة الوقت و14 نجمة جوالة ومهرجان يوم مفاجأة النجوم ابتداء '
+                           'من 16 ديسمبر 2026.'),
+                          ('h3', 'أين يمكنني لعب ألعاب هادئة مجانية أونلاين الآن؟'),
+                          ('p',
+                           'هنا مباشرة في GoPlayNova: ألعابنا المجانية أونلاين تعمل فورا في متصفحك '
+                           'بلا تنزيل، من الألغاز المريحة وألعاب الفرز إلى استوديوهات الأزياء '
+                           'والتلوين، بخمس لغات على الهاتف والحاسوب.')],
+                 'excerpt': 'أُطلقت لعبة محاكاة الحياة الهادئة Petit Planet من HoYoverse عالميا في '
+                            '4 ديسمبر 2026 بعد 10 ملايين تسجيل مسبق، وموسمها الأول «موسم تساقط '
+                            'الثلج» متاح بالفعل. إليك كل ما يحتاج اللاعبون الجدد إلى معرفته.',
+                 'seo_desc': 'صدرت Petit Planet في 4 ديسمبر 2026 على الحاسوب وiOS وأندرويد: 10 '
+                             'ملايين تسجيل مسبق، وموسم تساقط الثلج، وأكواد مجانية وكوكب خاص بك. '
+                             'الدليل الكامل مع ألعاب مجانية أونلاين للعب الآن.',
+                 'seo_title': 'إطلاق Petit Planet في ديسمبر 2026: دليل لعبة الحياة الهادئة | أخبار '
+                              'ألعاب مجانية أونلاين',
+                 'title': 'Petit Planet صدرت: لعبة الحياة الهادئة من HoYoverse تتصدر قوائم ديسمبر'},
+          'en': {'body': [('p',
+                           'If you searched for free online games this December, one name kept '
+                           'appearing at the top of the charts: Petit Planet. HoYoverse’s cozy '
+                           'galactic life simulation launched worldwide on 4 December 2026 at '
+                           '09:00 UTC+8 — the evening of 3 December in the Americas — on PC, '
+                           'iPhone, iPad and Android, free to download with optional in-app '
+                           'purchases. It is the studio’s gentlest game yet: no combat endgame, no '
+                           'raid tiers, just a small planet of your own to farm, fish, decorate '
+                           'and fill with animal Neighbors.'),
+                          ('p',
+                           'The launch numbers explain the buzz. Pre-registration passed its final '
+                           '10 million tier by 1 November 2026, unlocking every milestone reward '
+                           'including the Sproutling Outfit, and a chart report dated 7 December '
+                           'put Petit Planet at the top of the trending list, charting in 14 of 20 '
+                           'key countries with an estimated 147,000 downloads a day. For a game '
+                           'about watering vegetables under the stars, that is a remarkable first '
+                           'week — and a sign of how strong the cozy games trend has become in '
+                           '2026.'),
+                          ('h2', 'What is Petit Planet? A planet, a garden and a sea of stars'),
+                          ('p',
+                           'Petit Planet is developed by miHoYo, the studio behind Genshin Impact, '
+                           'and published globally by HoYoverse. Each player — a Planet Tender, in '
+                           'the game’s words — receives a small planet and grows it from a seed: '
+                           'plant the Luca seed, water it into a sapling, and watch fields, ponds '
+                           'and paths appear. You farm crops, cook meals, fish in quiet water, '
+                           'craft furniture, decorate your home and sail the Starsea to meet new '
+                           'Neighbors and visit other players’ planets.'),
+                          ('p',
+                           'The comparison everyone makes is Animal Crossing on a shared server, '
+                           'and it is a fair one. The long-term loop is planet growth, collecting, '
+                           'home design and seasonal events rather than power progression. Friends '
+                           'can visit your planet, and the wider Starsea offers cooperative '
+                           'activities, so the game sits comfortably between a solo life sim and a '
+                           'social online game. If you enjoy the slow satisfaction of '
+                           '{game:fruit-sort|Fruit Sort} or building a little empire in '
+                           '{game:capybara-tycoon|Capybara Tycoon}, the rhythm will feel familiar '
+                           '— just with a much bigger sky.'),
+                          ('h2', 'Season of Snowfall: the first season is already live'),
+                          ('p',
+                           'HoYoverse wasted no time. The first season, Season of Snowfall: A '
+                           'Leisurely Winter Day, began on 11 December 2026 and runs until 21 '
+                           'February 2027. It adds three new Neighbors — Heyu, Medowlyn and '
+                           'Rebella — along with 12 limited-time islets and 14 Wandering Stars to '
+                           'discover, and each seasonal Neighbor has its own Travel Pass reward '
+                           'track, unlocked after the First Starsea Voyage task.'),
+                          ('p',
+                           'The season’s first festival, Starry Surprise Day, begins on 16 '
+                           'December 2026, so players joining this week arrive exactly as the '
+                           'winter celebrations start. The launch week also brought daily '
+                           'optimisation fixes from 4 to 9 December — fishing, photography, '
+                           'movement, hair-dye colours and creature spawning all received patches '
+                           '— which suggests a live team listening closely during the crucial '
+                           'first days.'),
+                          ('h2', 'Free to play, and the gacha sells outfits, not Neighbors'),
+                          ('p',
+                           'Petit Planet is free to play, and its monetisation is unusually gentle '
+                           'for a HoYoverse title. The cosmetic gacha, called Starsea Call, '
+                           'contains only outfits and furniture: Neighbors can never be bought or '
+                           'pulled, so every resident of your planet is earned through play. '
+                           'HoYoverse says more than 1,000 outfits and furniture pieces can be '
+                           'earned in game without paying, and a Travel Pass offers a free track '
+                           'with an optional paid upgrade.'),
+                          ('p',
+                           'New players can also claim launch codes. PTPL1204 grants 10 Curio Sea '
+                           'Whistles and expires around 2–3 January 2027, while a second code '
+                           'offers smaller materials into February. A seven-day login event pays '
+                           'out another 10 whistles, and growing your Luca Arbor to level 30 adds '
+                           '10 more. In other words, the free currency on offer in December is '
+                           'generous enough to dress your character and furnish a first room '
+                           'without spending anything — the same spirit we aim for with free '
+                           'online games here on GoPlayNova, where {game:fashion-studio|Fashion '
+                           'Studio} lets you design outfits instantly in your browser.'),
+                          ('h2', 'Platforms, download size and the Switch 2 question'),
+                          ('p',
+                           'At launch Petit Planet is available on PC through HoYoPlay and the '
+                           'Epic Games Store, and on iOS and Android. A Nintendo Switch 2 version '
+                           'is confirmed for 2027, but no PlayStation 5, Xbox or Steam version has '
+                           'been announced, and controller support is still planned for a later '
+                           'version rather than available today. Servers are permanent and '
+                           'transfers are not supported, so groups of friends should agree on a '
+                           'region — America, Asia, Europe or TW/HK/MO — before creating '
+                           'characters.'),
+                          ('p',
+                           'Be ready for a substantial download: around 12.9 GB on PC through '
+                           'HoYoPlay and about 3.8 GB for the iOS app before its in-game download. '
+                           'That size is the price of a fully 3D shared world, and it is exactly '
+                           'where browser games keep their advantage: a {cat:puzzle|puzzle game} '
+                           'or a round of {game:coloring-book-studio|Coloring Book Studio} starts '
+                           'in seconds with no install, no account and no storage worries, on '
+                           'almost any phone or computer.'),
+                          ('h2', 'Why cozy games are winning December 2026'),
+                          ('p',
+                           'Petit Planet’s launch lands in the middle of a wider shift. Industry '
+                           'data for 2026 shows puzzle and cozy formats growing while several '
+                           'action-heavy genres decline, and December’s mobile charts are led by '
+                           'sorting, merging and life-sim titles alongside the usual battle royale '
+                           'giants. Players increasingly choose games that restore a sense of '
+                           'control: clear goals, visible progress, emotional calm. A planet that '
+                           'grows because you watered it is that idea in its purest form.'),
+                          ('p',
+                           'For HoYoverse, the bet is strategic as well as creative. A cozy life '
+                           'sim reaches players who never touched Genshin Impact or Honkai: Star '
+                           'Rail, keeps them for years through seasons and festivals, and sells '
+                           'expression — outfits, furniture, a home that looks like you — rather '
+                           'than power. Whether Petit Planet can hold its chart position through '
+                           '2027 will depend on the pace of new Neighbors and events, but its '
+                           'first two weeks have already made it one of December 2026’s defining '
+                           'launches. You can follow more trend coverage in our {articles|articles '
+                           'section}.'),
+                          ('h2', 'Frequently asked questions about Petit Planet'),
+                          ('h3', 'When did Petit Planet launch, and on which platforms?'),
+                          ('p',
+                           'Petit Planet launched worldwide on 4 December 2026 at 09:00 UTC+8 on '
+                           'PC (HoYoPlay and Epic Games Store), iOS and Android. A Nintendo Switch '
+                           '2 version is planned for 2027; PlayStation, Xbox and Steam versions '
+                           'have not been announced.'),
+                          ('h3', 'Is Petit Planet free to play?'),
+                          ('p',
+                           'Yes. The game is free to download and play, with optional purchases '
+                           'for cosmetic outfits and furniture through the Starsea Call banners '
+                           'and a paid Travel Pass upgrade. Neighbors cannot be bought, and more '
+                           'than 1,000 outfits and furniture pieces can be earned through play.'),
+                          ('h3', 'What is Season of Snowfall?'),
+                          ('p',
+                           'Season of Snowfall is Petit Planet’s first season, running from 11 '
+                           'December 2026 to 21 February 2027. It adds three Neighbors (Heyu, '
+                           'Medowlyn and Rebella), 12 limited-time islets, 14 Wandering Stars and '
+                           'the Starry Surprise Day festival from 16 December 2026.'),
+                          ('h3', 'Where can I play cozy free online games right now?'),
+                          ('p',
+                           'Right here on GoPlayNova: our free online games run instantly in your '
+                           'browser with no download, from relaxing puzzles and sorting games to '
+                           'dress-up and coloring studios, in five languages on phone and '
+                           'computer.')],
+                 'excerpt': 'HoYoverse’s cozy galactic life sim Petit Planet launched worldwide on '
+                            '4 December 2026 after 10 million pre-registrations, and its first '
+                            'season, Season of Snowfall, is already live. Here is everything new '
+                            'players need to know.',
+                 'seo_desc': 'Petit Planet launched on 4 December 2026 on PC, iOS and Android: 10 '
+                             'million pre-registrations, Season of Snowfall, free codes and a '
+                             'planet of your own. Full guide plus free online games to play now.',
+                 'seo_title': 'Petit Planet Launch December 2026: Cozy Life Sim Guide | Free '
+                              'Online Games News',
+                 'title': 'Petit Planet Is Out: HoYoverse’s Cozy Life Sim Tops the December '
+                          'Charts'},
+          'es': {'body': [('p',
+                           'Si buscaste juegos gratis online este diciembre, un nombre aparecía '
+                           'una y otra vez en lo alto de las listas: Petit Planet. El simulador de '
+                           'vida galáctico y acogedor de HoYoverse se lanzó en todo el mundo el 4 '
+                           'de diciembre de 2026 a las 09:00 UTC+8 — la tarde del 3 de diciembre '
+                           'en América — en PC, iPhone, iPad y Android, gratis para descargar con '
+                           'compras opcionales dentro del juego. Es el título más amable del '
+                           'estudio: sin final de combate ni incursiones, solo un pequeño planeta '
+                           'propio para cultivar, pescar, decorar y llenar de Vecinos animales.'),
+                          ('p',
+                           'Las cifras del lanzamiento explican el entusiasmo. El prerregistro '
+                           'superó su último nivel de 10 millones el 1 de noviembre de 2026, '
+                           'desbloqueando todas las recompensas, incluido el conjunto Sproutling, '
+                           'y un informe de listas del 7 de diciembre situó a Petit Planet en lo '
+                           'alto de las tendencias, presente en 14 de 20 países clave con unas '
+                           '147.000 descargas diarias estimadas. Para un juego sobre regar '
+                           'verduras bajo las estrellas, es una primera semana notable, y una '
+                           'señal de la fuerza de la ola acogedora en 2026.'),
+                          ('h2',
+                           '¿Qué es Petit Planet? Un planeta, un jardín y un mar de estrellas'),
+                          ('p',
+                           'Petit Planet está desarrollado por miHoYo, el estudio detrás de '
+                           'Genshin Impact, y publicado en todo el mundo por HoYoverse. Cada '
+                           'jugador — un Planet Tender, en palabras del juego — recibe un pequeño '
+                           'planeta y lo hace crecer desde una semilla: planta la semilla Luca, '
+                           'riégala hasta convertirla en un árbol joven y mira cómo aparecen '
+                           'campos, estanques y caminos. Cultivas, cocinas, pescas en aguas '
+                           'tranquilas, fabricas muebles, decoras tu casa y navegas por el Starsea '
+                           'para conocer nuevos Vecinos y visitar los planetas de otros '
+                           'jugadores.'),
+                          ('p',
+                           'La comparación que todo el mundo hace es Animal Crossing en un '
+                           'servidor compartido, y es justa. El bucle a largo plazo es el '
+                           'crecimiento del planeta, el coleccionismo, el diseño del hogar y los '
+                           'eventos de temporada, no la progresión de poder. Los amigos pueden '
+                           'visitar tu planeta y el Starsea ofrece actividades cooperativas, así '
+                           'que el juego se sitúa cómodamente entre el simulador de vida en '
+                           'solitario y el juego online social. Si te gusta la satisfacción '
+                           'tranquila de {game:fruit-sort|Fruit Sort} o construir un pequeño '
+                           'imperio en {game:capybara-tycoon|Capybara Tycoon}, el ritmo te '
+                           'resultará familiar, solo que con un cielo mucho más grande.'),
+                          ('h2', 'Season of Snowfall: la primera temporada ya está activa'),
+                          ('p',
+                           'HoYoverse no perdió tiempo. La primera temporada, Season of Snowfall: '
+                           'A Leisurely Winter Day, comenzó el 11 de diciembre de 2026 y dura '
+                           'hasta el 21 de febrero de 2027. Añade tres nuevos Vecinos — Heyu, '
+                           'Medowlyn y Rebella — junto con 12 islotes por tiempo limitado y 14 '
+                           'Estrellas Errantes por descubrir, y cada Vecino de temporada tiene su '
+                           'propia ruta de recompensas del Travel Pass, que se desbloquea tras la '
+                           'tarea First Starsea Voyage.'),
+                          ('p',
+                           'El primer festival de la temporada, Starry Surprise Day, comienza el '
+                           '16 de diciembre de 2026, así que quienes se unan esta semana llegan '
+                           'justo cuando empiezan las celebraciones de invierno. La semana de '
+                           'lanzamiento también trajo correcciones diarias del 4 al 9 de diciembre '
+                           '— pesca, fotografía, movimiento, colores de tinte y aparición de '
+                           'criaturas recibieron parches —, lo que sugiere un equipo atento '
+                           'durante los primeros días decisivos.'),
+                          ('h2', 'Gratis, y el gacha vende conjuntos, no Vecinos'),
+                          ('p',
+                           'Petit Planet es gratis, y su monetización es inusualmente suave para '
+                           'un título de HoYoverse. El gacha cosmético, llamado Starsea Call, '
+                           'contiene solo conjuntos y muebles: los Vecinos nunca se pueden comprar '
+                           'ni obtener en tiradas, así que cada residente de tu planeta se gana '
+                           'jugando. HoYoverse afirma que más de 1.000 conjuntos y muebles pueden '
+                           'conseguirse en el juego sin pagar, y el Travel Pass ofrece una ruta '
+                           'gratuita con mejora de pago opcional.'),
+                          ('p',
+                           'Los nuevos jugadores también pueden reclamar códigos de lanzamiento. '
+                           'PTPL1204 otorga 10 Curio Sea Whistles y caduca hacia el 2–3 de enero '
+                           'de 2027, mientras que un segundo código ofrece materiales menores '
+                           'hasta febrero. Un evento de inicio de sesión de siete días paga otros '
+                           '10 silbatos, y hacer crecer tu Luca Arbor hasta el nivel 30 añade 10 '
+                           'más. En otras palabras, la moneda gratuita de diciembre basta para '
+                           'vestir a tu personaje y amueblar una primera habitación sin gastar '
+                           'nada: el mismo espíritu de nuestros juegos gratis online en '
+                           'GoPlayNova, donde {game:fashion-studio|Fashion Studio} te permite '
+                           'diseñar conjuntos al instante en tu navegador.'),
+                          ('h2', 'Plataformas, tamaño de descarga y la pregunta de Switch 2'),
+                          ('p',
+                           'En el lanzamiento, Petit Planet está disponible en PC a través de '
+                           'HoYoPlay y Epic Games Store, y en iOS y Android. Una versión para '
+                           'Nintendo Switch 2 está confirmada para 2027, pero no se han anunciado '
+                           'versiones para PlayStation 5, Xbox o Steam, y la compatibilidad con '
+                           'mando sigue prevista para una versión posterior. Los servidores son '
+                           'permanentes y no se admiten transferencias, así que los grupos de '
+                           'amigos deben acordar la región — América, Asia, Europa o TW/HK/MO — '
+                           'antes de crear personajes.'),
+                          ('p',
+                           'Prepárate para una descarga considerable: unos 12,9 GB en PC a través '
+                           'de HoYoPlay y unos 3,8 GB para la app de iOS antes de su descarga '
+                           'interna. Es el precio de un mundo compartido totalmente en 3D, y ahí '
+                           'es donde los juegos de navegador mantienen su ventaja: un '
+                           '{cat:puzzle|juego de puzles} o una partida de '
+                           '{game:coloring-book-studio|Coloring Book Studio} empieza en segundos, '
+                           'sin instalación, sin cuenta y sin preocuparse por el almacenamiento, '
+                           'en casi cualquier teléfono u ordenador.'),
+                          ('h2', 'Por qué los juegos acogedores ganan diciembre de 2026'),
+                          ('p',
+                           'El lanzamiento de Petit Planet llega en medio de un cambio más amplio. '
+                           'Los datos de la industria para 2026 muestran crecer los formatos de '
+                           'puzles y acogedores mientras varios géneros de acción declinan, y las '
+                           'listas móviles de diciembre están lideradas por títulos de ordenar, '
+                           'fusionar y simulación de vida junto a los gigantes habituales del '
+                           'battle royale. Los jugadores eligen cada vez más juegos que devuelven '
+                           'la sensación de control: objetivos claros, progreso visible, calma '
+                           'emocional. Un planeta que crece porque lo regaste es esa idea en su '
+                           'forma más pura.'),
+                          ('p',
+                           'Para HoYoverse, la apuesta es estratégica además de creativa. Un '
+                           'simulador de vida acogedor llega a jugadores que nunca tocaron Genshin '
+                           'Impact ni Honkai: Star Rail, los retiene durante años con temporadas y '
+                           'festivales, y vende expresión — conjuntos, muebles, una casa que se '
+                           'parece a ti — en lugar de poder. Mantenerse en las listas durante 2027 '
+                           'dependerá del ritmo de nuevos Vecinos y eventos, pero sus dos primeras '
+                           'semanas ya lo han convertido en uno de los lanzamientos definitorios '
+                           'de diciembre de 2026. Puedes seguir más tendencias en nuestra '
+                           '{articles|sección de artículos}.'),
+                          ('h2', 'Preguntas frecuentes sobre Petit Planet'),
+                          ('h3', '¿Cuándo se lanzó Petit Planet y en qué plataformas?'),
+                          ('p',
+                           'Petit Planet se lanzó en todo el mundo el 4 de diciembre de 2026 a las '
+                           '09:00 UTC+8 en PC (HoYoPlay y Epic Games Store), iOS y Android. Una '
+                           'versión para Nintendo Switch 2 está prevista para 2027; no se han '
+                           'anunciado versiones para PlayStation, Xbox o Steam.'),
+                          ('h3', '¿Petit Planet es gratis?'),
+                          ('p',
+                           'Sí. El juego es gratis para descargar y jugar, con compras opcionales '
+                           'de conjuntos y muebles cosméticos a través de los banners Starsea Call '
+                           'y una mejora de pago del Travel Pass. Los Vecinos no se pueden '
+                           'comprar, y más de 1.000 conjuntos y muebles pueden ganarse jugando.'),
+                          ('h3', '¿Qué es Season of Snowfall?'),
+                          ('p',
+                           'Season of Snowfall es la primera temporada de Petit Planet, del 11 de '
+                           'diciembre de 2026 al 21 de febrero de 2027. Añade tres Vecinos (Heyu, '
+                           'Medowlyn y Rebella), 12 islotes por tiempo limitado, 14 Estrellas '
+                           'Errantes y el festival Starry Surprise Day desde el 16 de diciembre de '
+                           '2026.'),
+                          ('h3', '¿Dónde puedo jugar juegos acogedores gratis online ahora mismo?'),
+                          ('p',
+                           'Aquí mismo en GoPlayNova: nuestros juegos gratis online funcionan al '
+                           'instante en tu navegador sin descarga, desde puzles relajantes y '
+                           'juegos de ordenar hasta estudios de moda y colorear, en cinco idiomas '
+                           'en teléfono y ordenador.')],
+                 'excerpt': 'El simulador de vida galáctico y acogedor de HoYoverse, Petit Planet, '
+                            'se lanzó en todo el mundo el 4 de diciembre de 2026 tras 10 millones '
+                            'de prerregistros, y su primera temporada, Season of Snowfall, ya está '
+                            'activa. Esto es todo lo que los nuevos jugadores deben saber.',
+                 'seo_desc': 'Petit Planet se lanzó el 4 de diciembre de 2026 en PC, iOS y '
+                             'Android: 10 millones de prerregistros, Season of Snowfall, códigos '
+                             'gratis y tu propio planeta. Guía completa y juegos gratis online '
+                             'para jugar ahora.',
+                 'seo_title': 'Lanzamiento de Petit Planet diciembre 2026: guía del simulador de '
+                              'vida | Juegos gratis online',
+                 'title': 'Petit Planet ya está aquí: el simulador de vida acogedor de HoYoverse '
+                          'lidera las listas de diciembre'},
+          'fr': {'body': [('p',
+                           'Si vous avez cherché des jeux en ligne gratuits ce mois de décembre, '
+                           'un nom revenait sans cesse en tête des classements : Petit Planet. La '
+                           'simulation de vie galactique et cosy de HoYoverse est sortie dans le '
+                           'monde entier le 4 décembre 2026 à 09h00 UTC+8 — le soir du 3 décembre '
+                           'dans les Amériques — sur PC, iPhone, iPad et Android, gratuite à '
+                           'télécharger avec des achats intégrés optionnels. C’est le jeu le plus '
+                           'doux du studio : pas de fin de partie en combat, pas de raids, juste '
+                           'une petite planète à cultiver, où pêcher, décorer et accueillir des '
+                           'Voisins animaux.'),
+                          ('p',
+                           'Les chiffres du lancement expliquent l’engouement. Les préinscriptions '
+                           'ont dépassé le dernier palier de 10 millions dès le 1er novembre 2026, '
+                           'débloquant toutes les récompenses dont la tenue Sproutling, et un '
+                           'rapport de classement daté du 7 décembre plaçait Petit Planet en tête '
+                           'des tendances, présent dans 14 des 20 pays clés avec environ 147 000 '
+                           'téléchargements par jour estimés. Pour un jeu où l’on arrose des '
+                           'légumes sous les étoiles, c’est une première semaine remarquable — et '
+                           'le signe de la force de la vague cosy en 2026.'),
+                          ('h2',
+                           'Qu’est-ce que Petit Planet ? Une planète, un jardin et une mer '
+                           'd’étoiles'),
+                          ('p',
+                           'Petit Planet est développé par miHoYo, le studio derrière Genshin '
+                           'Impact, et publié dans le monde entier par HoYoverse. Chaque joueur — '
+                           'un Planet Tender, dans les mots du jeu — reçoit une petite planète et '
+                           'la fait grandir à partir d’une graine : plantez la graine Luca, '
+                           'arrosez-la jusqu’à en faire un jeune arbre, et regardez champs, étangs '
+                           'et chemins apparaître. Vous cultivez, cuisinez, pêchez dans des eaux '
+                           'calmes, fabriquez des meubles, décorez votre maison et naviguez sur la '
+                           'Starsea pour rencontrer de nouveaux Voisins et visiter les planètes '
+                           'd’autres joueurs.'),
+                          ('p',
+                           'La comparaison que tout le monde fait est Animal Crossing sur un '
+                           'serveur partagé, et elle est juste. La boucle à long terme repose sur '
+                           'la croissance de la planète, la collection, la décoration et les '
+                           'événements saisonniers plutôt que sur la puissance. Les amis peuvent '
+                           'visiter votre planète et la Starsea propose des activités coopératives '
+                           ': le jeu se situe confortablement entre simulation de vie solo et jeu '
+                           'en ligne social. Si vous aimez la satisfaction tranquille de '
+                           '{game:fruit-sort|Fruit Sort} ou bâtir un petit empire dans '
+                           '{game:capybara-tycoon|Capybara Tycoon}, le rythme vous semblera '
+                           'familier — avec un ciel bien plus grand.'),
+                          ('h2', 'Season of Snowfall : la première saison est déjà en ligne'),
+                          ('p',
+                           'HoYoverse n’a pas perdu de temps. La première saison, Season of '
+                           'Snowfall: A Leisurely Winter Day, a commencé le 11 décembre 2026 et '
+                           'dure jusqu’au 21 février 2027. Elle ajoute trois nouveaux Voisins — '
+                           'Heyu, Medowlyn et Rebella — ainsi que 12 îlots à durée limitée et 14 '
+                           'Étoiles errantes à découvrir, et chaque Voisin saisonnier possède sa '
+                           'propre piste de récompenses Travel Pass, débloquée après la tâche '
+                           'First Starsea Voyage.'),
+                          ('p',
+                           'Le premier festival de la saison, Starry Surprise Day, commence le 16 '
+                           'décembre 2026 : les joueurs qui rejoignent cette semaine arrivent '
+                           'exactement au début des célébrations hivernales. La semaine de '
+                           'lancement a aussi apporté des correctifs quotidiens du 4 au 9 décembre '
+                           '— pêche, photographie, déplacements, couleurs de teinture et '
+                           'apparition des créatures ont tous été corrigés — ce qui suggère une '
+                           'équipe à l’écoute pendant les premiers jours décisifs.'),
+                          ('h2', 'Gratuit, et le gacha vend des tenues, pas des Voisins'),
+                          ('p',
+                           'Petit Planet est gratuit, et sa monétisation est inhabituellement '
+                           'douce pour un titre HoYoverse. Le gacha cosmétique, appelé Starsea '
+                           'Call, ne contient que des tenues et des meubles : les Voisins ne '
+                           'peuvent jamais être achetés ni tirés, chaque habitant de votre planète '
+                           'se gagne en jouant. HoYoverse affirme que plus de 1 000 tenues et '
+                           'meubles peuvent être obtenus en jeu sans payer, et le Travel Pass '
+                           'offre une piste gratuite avec une amélioration payante optionnelle.'),
+                          ('p',
+                           'Les nouveaux joueurs peuvent aussi réclamer des codes de lancement. '
+                           'PTPL1204 offre 10 Curio Sea Whistles et expire vers le 2–3 janvier '
+                           '2027, tandis qu’un second code donne de plus petits matériaux jusqu’en '
+                           'février. Un événement de connexion de sept jours rapporte 10 sifflets '
+                           'supplémentaires, et faire pousser votre Luca Arbor au niveau 30 en '
+                           'ajoute 10 autres. Autrement dit, la monnaie gratuite de décembre '
+                           'suffit à habiller votre personnage et meubler une première pièce sans '
+                           'rien dépenser — le même esprit que nos jeux en ligne gratuits sur '
+                           'GoPlayNova, où {game:fashion-studio|Fashion Studio} permet de créer '
+                           'des tenues instantanément dans le navigateur.'),
+                          ('h2', 'Plateformes, taille de téléchargement et la question Switch 2'),
+                          ('p',
+                           'Au lancement, Petit Planet est disponible sur PC via HoYoPlay et '
+                           'l’Epic Games Store, ainsi que sur iOS et Android. Une version Nintendo '
+                           'Switch 2 est confirmée pour 2027, mais aucune version PlayStation 5, '
+                           'Xbox ou Steam n’a été annoncée, et la prise en charge des manettes '
+                           'reste prévue pour une version ultérieure. Les serveurs sont permanents '
+                           'et les transferts impossibles : les groupes d’amis doivent donc '
+                           'choisir la même région — Amérique, Asie, Europe ou TW/HK/MO — avant de '
+                           'créer leurs personnages.'),
+                          ('p',
+                           'Préparez-vous à un téléchargement conséquent : environ 12,9 Go sur PC '
+                           'via HoYoPlay et environ 3,8 Go pour l’application iOS avant son '
+                           'téléchargement interne. C’est le prix d’un monde partagé entièrement '
+                           'en 3D, et c’est exactement là que les jeux navigateur gardent leur '
+                           'avantage : un {cat:puzzle|jeu de puzzle} ou une partie de '
+                           '{game:coloring-book-studio|Coloring Book Studio} démarre en quelques '
+                           'secondes, sans installation, sans compte et sans souci de stockage, '
+                           'sur presque tous les téléphones et ordinateurs.'),
+                          ('h2', 'Pourquoi les jeux cosy gagnent décembre 2026'),
+                          ('p',
+                           'Le lancement de Petit Planet s’inscrit dans un mouvement plus large. '
+                           'Les données de l’industrie pour 2026 montrent les formats puzzle et '
+                           'cosy en croissance pendant que plusieurs genres d’action déclinent, et '
+                           'les classements mobiles de décembre sont menés par le tri, la fusion '
+                           'et la simulation de vie aux côtés des géants habituels du battle '
+                           'royale. Les joueurs choisissent de plus en plus des jeux qui '
+                           'restaurent un sentiment de contrôle : objectifs clairs, progrès '
+                           'visible, calme émotionnel. Une planète qui grandit parce que vous '
+                           'l’avez arrosée, c’est cette idée dans sa forme la plus pure.'),
+                          ('p',
+                           'Pour HoYoverse, le pari est stratégique autant que créatif. Une '
+                           'simulation de vie cosy touche des joueurs qui n’ont jamais touché à '
+                           'Genshin Impact ou Honkai: Star Rail, les garde des années grâce aux '
+                           'saisons et festivals, et vend l’expression — tenues, meubles, une '
+                           'maison qui vous ressemble — plutôt que la puissance. Rester dans les '
+                           'classements en 2027 dépendra du rythme des nouveaux Voisins et '
+                           'événements, mais ses deux premières semaines en font déjà l’un des '
+                           'lancements marquants de décembre 2026. Retrouvez plus de tendances '
+                           'dans notre {articles|section articles}.'),
+                          ('h2', 'Questions fréquentes sur Petit Planet'),
+                          ('h3', 'Quand Petit Planet est-il sorti, et sur quelles plateformes ?'),
+                          ('p',
+                           'Petit Planet est sorti dans le monde entier le 4 décembre 2026 à 09h00 '
+                           'UTC+8 sur PC (HoYoPlay et Epic Games Store), iOS et Android. Une '
+                           'version Nintendo Switch 2 est prévue pour 2027 ; les versions '
+                           'PlayStation, Xbox et Steam n’ont pas été annoncées.'),
+                          ('h3', 'Petit Planet est-il gratuit ?'),
+                          ('p',
+                           'Oui. Le jeu est gratuit à télécharger et à jouer, avec des achats '
+                           'optionnels de tenues et meubles cosmétiques via les bannières Starsea '
+                           'Call et une amélioration payante du Travel Pass. Les Voisins ne '
+                           's’achètent pas, et plus de 1 000 tenues et meubles peuvent être gagnés '
+                           'en jouant.'),
+                          ('h3', 'Qu’est-ce que Season of Snowfall ?'),
+                          ('p',
+                           'Season of Snowfall est la première saison de Petit Planet, du 11 '
+                           'décembre 2026 au 21 février 2027. Elle ajoute trois Voisins (Heyu, '
+                           'Medowlyn et Rebella), 12 îlots à durée limitée, 14 Étoiles errantes et '
+                           'le festival Starry Surprise Day dès le 16 décembre 2026.'),
+                          ('h3', 'Où jouer à des jeux cosy gratuits en ligne dès maintenant ?'),
+                          ('p',
+                           'Ici même sur GoPlayNova : nos jeux en ligne gratuits fonctionnent '
+                           'instantanément dans votre navigateur sans téléchargement, des puzzles '
+                           'relaxants et jeux de tri aux studios de mode et de coloriage, en cinq '
+                           'langues sur téléphone et ordinateur.')],
+                 'excerpt': 'Le jeu de simulation de vie galactique et cosy de HoYoverse, Petit '
+                            'Planet, est sorti dans le monde entier le 4 décembre 2026 après 10 '
+                            'millions de préinscriptions, et sa première saison, Season of '
+                            'Snowfall, est déjà en ligne. Voici tout ce que les nouveaux joueurs '
+                            'doivent savoir.',
+                 'seo_desc': 'Petit Planet est sorti le 4 décembre 2026 sur PC, iOS et Android : '
+                             '10 millions de préinscriptions, Season of Snowfall, codes gratuits '
+                             'et votre propre planète. Guide complet et jeux en ligne gratuits à '
+                             'jouer maintenant.',
+                 'seo_title': 'Sortie de Petit Planet décembre 2026 : guide du jeu de vie cosy | '
+                              'Jeux en ligne gratuits',
+                 'title': 'Petit Planet est sorti : le jeu de vie cosy de HoYoverse domine les '
+                          'classements de décembre'},
+          'pt': {'body': [('p',
+                           'Se procurou jogos grátis online neste dezembro, um nome aparecia '
+                           'repetidamente no topo das tabelas: Petit Planet. O simulador de vida '
+                           'galáctico e acolhedor da HoYoverse foi lançado em todo o mundo a 4 de '
+                           'dezembro de 2026 às 09:00 UTC+8 — a noite de 3 de dezembro nas '
+                           'Américas — no PC, iPhone, iPad e Android, grátis para descarregar com '
+                           'compras opcionais dentro do jogo. É o título mais gentil do estúdio: '
+                           'sem fim de jogo em combate nem raids, apenas um pequeno planeta seu '
+                           'para cultivar, pescar, decorar e encher de Vizinhos animais.'),
+                          ('p',
+                           'Os números do lançamento explicam o entusiasmo. O pré-registo '
+                           'ultrapassou o último nível de 10 milhões a 1 de novembro de 2026, '
+                           'desbloqueando todas as recompensas, incluindo o conjunto Sproutling, e '
+                           'um relatório de tabelas de 7 de dezembro colocou Petit Planet no topo '
+                           'das tendências, presente em 14 de 20 países-chave com cerca de 147 mil '
+                           'downloads diários estimados. Para um jogo sobre regar legumes sob as '
+                           'estrelas, é uma primeira semana notável — e um sinal da força da onda '
+                           'acolhedora em 2026.'),
+                          ('h2',
+                           'O que é Petit Planet? Um planeta, um jardim e um mar de estrelas'),
+                          ('p',
+                           'Petit Planet é desenvolvido pela miHoYo, o estúdio por trás de Genshin '
+                           'Impact, e publicado em todo o mundo pela HoYoverse. Cada jogador — um '
+                           'Planet Tender, nas palavras do jogo — recebe um pequeno planeta e '
+                           'fá-lo crescer a partir de uma semente: plante a semente Luca, regue-a '
+                           'até se tornar uma árvore jovem e veja campos, lagoas e caminhos '
+                           'aparecerem. Cultiva, cozinha, pesca em águas calmas, fabrica móveis, '
+                           'decora a casa e navega pelo Starsea para conhecer novos Vizinhos e '
+                           'visitar os planetas de outros jogadores.'),
+                          ('p',
+                           'A comparação que todos fazem é Animal Crossing num servidor '
+                           'partilhado, e é justa. O ciclo de longo prazo é o crescimento do '
+                           'planeta, a coleção, o design da casa e os eventos sazonais, não a '
+                           'progressão de poder. Os amigos podem visitar o seu planeta e o Starsea '
+                           'oferece atividades cooperativas, por isso o jogo fica confortavelmente '
+                           'entre o simulador de vida a solo e o jogo online social. Se gosta da '
+                           'satisfação tranquila de {game:fruit-sort|Fruit Sort} ou de construir '
+                           'um pequeno império em {game:capybara-tycoon|Capybara Tycoon}, o ritmo '
+                           'parecerá familiar — apenas com um céu muito maior.'),
+                          ('h2', 'Season of Snowfall: a primeira temporada já está ativa'),
+                          ('p',
+                           'A HoYoverse não perdeu tempo. A primeira temporada, Season of '
+                           'Snowfall: A Leisurely Winter Day, começou a 11 de dezembro de 2026 e '
+                           'dura até 21 de fevereiro de 2027. Adiciona três novos Vizinhos — Heyu, '
+                           'Medowlyn e Rebella — juntamente com 12 ilhéus por tempo limitado e 14 '
+                           'Estrelas Errantes para descobrir, e cada Vizinho sazonal tem a sua '
+                           'própria rota de recompensas do Travel Pass, desbloqueada após a tarefa '
+                           'First Starsea Voyage.'),
+                          ('p',
+                           'O primeiro festival da temporada, Starry Surprise Day, começa a 16 de '
+                           'dezembro de 2026, por isso quem se juntar esta semana chega exatamente '
+                           'quando começam as celebrações de inverno. A semana de lançamento '
+                           'também trouxe correções diárias de 4 a 9 de dezembro — pesca, '
+                           'fotografia, movimento, cores de tinta de cabelo e surgimento de '
+                           'criaturas receberam patches —, o que sugere uma equipa atenta durante '
+                           'os primeiros dias decisivos.'),
+                          ('h2', 'Grátis, e o gacha vende conjuntos, não Vizinhos'),
+                          ('p',
+                           'Petit Planet é grátis, e a sua monetização é invulgarmente suave para '
+                           'um título da HoYoverse. O gacha cosmético, chamado Starsea Call, '
+                           'contém apenas conjuntos e móveis: os Vizinhos nunca podem ser '
+                           'comprados nem obtidos em invocações, por isso cada residente do seu '
+                           'planeta se ganha a jogar. A HoYoverse afirma que mais de 1.000 '
+                           'conjuntos e móveis podem ser obtidos no jogo sem pagar, e o Travel '
+                           'Pass oferece uma rota gratuita com melhoria paga opcional.'),
+                          ('p',
+                           'Os novos jogadores também podem reclamar códigos de lançamento. '
+                           'PTPL1204 concede 10 Curio Sea Whistles e expira por volta de 2–3 de '
+                           'janeiro de 2027, enquanto um segundo código oferece materiais menores '
+                           'até fevereiro. Um evento de início de sessão de sete dias paga outros '
+                           '10 apitos, e fazer crescer o seu Luca Arbor até ao nível 30 adiciona '
+                           'mais 10. Por outras palavras, a moeda gratuita de dezembro chega para '
+                           'vestir a sua personagem e mobilar uma primeira divisão sem gastar nada '
+                           '— o mesmo espírito dos nossos jogos grátis online no GoPlayNova, onde '
+                           '{game:fashion-studio|Fashion Studio} permite desenhar conjuntos '
+                           'instantaneamente no navegador.'),
+                          ('h2', 'Plataformas, tamanho do download e a questão Switch 2'),
+                          ('p',
+                           'No lançamento, Petit Planet está disponível no PC através do HoYoPlay '
+                           'e da Epic Games Store, e no iOS e Android. Uma versão para Nintendo '
+                           'Switch 2 está confirmada para 2027, mas não foram anunciadas versões '
+                           'para PlayStation 5, Xbox ou Steam, e o suporte a comando continua '
+                           'previsto para uma versão posterior. Os servidores são permanentes e as '
+                           'transferências não são suportadas, por isso os grupos de amigos devem '
+                           'acordar a região — América, Ásia, Europa ou TW/HK/MO — antes de criar '
+                           'personagens.'),
+                          ('p',
+                           'Prepare-se para um download considerável: cerca de 12,9 GB no PC '
+                           'através do HoYoPlay e cerca de 3,8 GB para a app iOS antes do seu '
+                           'download interno. É o preço de um mundo partilhado totalmente em 3D, e '
+                           'é exatamente aí que os jogos de navegador mantêm a vantagem: um '
+                           '{cat:puzzle|jogo de quebra-cabeças} ou uma partida de '
+                           '{game:coloring-book-studio|Coloring Book Studio} começa em segundos, '
+                           'sem instalação, sem conta e sem preocupações de armazenamento, em '
+                           'quase qualquer telemóvel ou computador.'),
+                          ('h2', 'Porque os jogos acolhedores vencem dezembro de 2026'),
+                          ('p',
+                           'O lançamento de Petit Planet chega no meio de uma mudança mais ampla. '
+                           'Os dados da indústria para 2026 mostram os formatos de quebra-cabeças '
+                           'e acolhedores a crescer enquanto vários géneros de ação declinam, e as '
+                           'tabelas móveis de dezembro são lideradas por títulos de ordenar, '
+                           'fundir e simulação de vida ao lado dos gigantes habituais do battle '
+                           'royale. Os jogadores escolhem cada vez mais jogos que devolvem a '
+                           'sensação de controlo: objetivos claros, progresso visível, calma '
+                           'emocional. Um planeta que cresce porque o regou é essa ideia na sua '
+                           'forma mais pura.'),
+                          ('p',
+                           'Para a HoYoverse, a aposta é estratégica além de criativa. Um '
+                           'simulador de vida acolhedor chega a jogadores que nunca tocaram em '
+                           'Genshin Impact nem Honkai: Star Rail, retém-nos durante anos com '
+                           'temporadas e festivais, e vende expressão — conjuntos, móveis, uma '
+                           'casa que se parece consigo — em vez de poder. Manter-se nas tabelas '
+                           'durante 2027 dependerá do ritmo de novos Vizinhos e eventos, mas as '
+                           'suas duas primeiras semanas já o tornaram um dos lançamentos '
+                           'definidores de dezembro de 2026. Pode seguir mais tendências na nossa '
+                           '{articles|secção de artigos}.'),
+                          ('h2', 'Perguntas frequentes sobre Petit Planet'),
+                          ('h3', 'Quando foi lançado Petit Planet e em que plataformas?'),
+                          ('p',
+                           'Petit Planet foi lançado em todo o mundo a 4 de dezembro de 2026 às '
+                           '09:00 UTC+8 no PC (HoYoPlay e Epic Games Store), iOS e Android. Uma '
+                           'versão para Nintendo Switch 2 está prevista para 2027; não foram '
+                           'anunciadas versões para PlayStation, Xbox ou Steam.'),
+                          ('h3', 'Petit Planet é grátis?'),
+                          ('p',
+                           'Sim. O jogo é grátis para descarregar e jogar, com compras opcionais '
+                           'de conjuntos e móveis cosméticos através dos banners Starsea Call e '
+                           'uma melhoria paga do Travel Pass. Os Vizinhos não podem ser comprados, '
+                           'e mais de 1.000 conjuntos e móveis podem ser ganhos a jogar.'),
+                          ('h3', 'O que é Season of Snowfall?'),
+                          ('p',
+                           'Season of Snowfall é a primeira temporada de Petit Planet, de 11 de '
+                           'dezembro de 2026 a 21 de fevereiro de 2027. Adiciona três Vizinhos '
+                           '(Heyu, Medowlyn e Rebella), 12 ilhéus por tempo limitado, 14 Estrelas '
+                           'Errantes e o festival Starry Surprise Day a partir de 16 de dezembro '
+                           'de 2026.'),
+                          ('h3', 'Onde posso jogar jogos acolhedores grátis online agora mesmo?'),
+                          ('p',
+                           'Aqui mesmo no GoPlayNova: os nossos jogos grátis online funcionam '
+                           'instantaneamente no seu navegador sem download, desde quebra-cabeças '
+                           'relaxantes e jogos de ordenar até estúdios de moda e coloração, em '
+                           'cinco línguas no telemóvel e no computador.')],
+                 'excerpt': 'O simulador de vida galáctico e acolhedor da HoYoverse, Petit Planet, '
+                            'foi lançado em todo o mundo a 4 de dezembro de 2026 após 10 milhões '
+                            'de pré-registos, e a sua primeira temporada, Season of Snowfall, já '
+                            'está ativa. Eis tudo o que os novos jogadores precisam de saber.',
+                 'seo_desc': 'Petit Planet foi lançado a 4 de dezembro de 2026 no PC, iOS e '
+                             'Android: 10 milhões de pré-registos, Season of Snowfall, códigos '
+                             'grátis e o seu próprio planeta. Guia completo e jogos grátis online '
+                             'para jogar agora.',
+                 'seo_title': 'Lançamento de Petit Planet dezembro 2026: guia do simulador de vida '
+                              '| Jogos grátis online',
+                 'title': 'Petit Planet já chegou: o simulador de vida acolhedor da HoYoverse '
+                          'lidera as tabelas de dezembro'}},
+ 'inline': 'petit-planet-2026-cozy-gamer-photo.webp',
+ 'inline_alt': {'ar': 'لاعب يسترخي على أريكة في المنزل ممسكا بيد تحكم ومرتديا سماعات، يستمتع بجلسة '
+                      'لعب هادئة',
+                'en': 'A player relaxing on a sofa at home with a controller and headphones, '
+                      'enjoying a cozy gaming session',
+                'es': 'Un jugador relajado en un sofá en casa con un mando y auriculares, '
+                      'disfrutando de una sesión de juego tranquila',
+                'fr': 'Un joueur détendu sur un canapé à la maison, manette et casque, pendant une '
+                      'session de jeu cosy',
+                'pt': 'Um jogador relaxado num sofá em casa com um comando e auscultadores, a '
+                      'aproveitar uma sessão de jogo tranquila'},
+ 'inline_kind': 'real',
+ 'related': ['capybara-tycoon', 'fashion-studio', 'fruit-sort', 'coloring-book-studio'],
+ 'slug': 'petit-planet-launch-december-2026-cozy-life-sim'},
+
 {'date': '2026-12-15',
  'hero': 'palworld-side-by-side-2026-gamer-pc-photo.webp',
  'hero_kind': 'real',
