@@ -1,0 +1,26 @@
+name: Petal responsive thumbnails
+on:
+  push:
+    branches: [test/sky-petal-sizes]
+permissions: {}
+jobs:
+  resize:
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          curl -fsSL https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/assets/images/sky-petal-roll/thumbnail-v2.webp -o /tmp/img.webp
+          python3 -m pip install Pillow
+          python3 - <<'PY'
+          from PIL import Image
+          im=Image.open('/tmp/img.webp')
+          for key,w in [('card-160',160),('card-336',336),('card-336b',336),('hero-672',672),('hero-768',768)]:
+              im.resize((w,w*9//16), Image.Resampling.LANCZOS).save('/tmp/'+key+'.webp',quality=87)
+          PY
+      - env:
+          R2: ${{ secrets.CLOUDFLARE_R2_TOKEN }}
+        run: |
+          for name in card-160 card-336 card-336b hero-672 hero-768; do
+            key="assets/images/sky-petal-roll/thumbnail-$name-v2.webp"
+            curl -fsS -X PUT "https://api.cloudflare.com/client/v4/accounts/45d3531f1dd2e0ed428f6b0e0cb4156c/r2/buckets/goplaynova-media/objects/$key" -H "Authorization: Bearer $R2" -H 'Content-Type: image/webp' -H 'Cache-Control: public, max-age=31536000, immutable' --data-binary @"/tmp/$name.webp" | python3 -c 'import json,sys;assert json.load(sys.stdin)["success"]'
+            test "$(curl -sL -I -o /dev/null -w '%{http_code}' "https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev/$key")" = 200
+          done
