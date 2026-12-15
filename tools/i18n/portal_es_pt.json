@@ -62,6 +62,7 @@
   }
  },
  "games": {
+    "sky-petal-roll": {"tags": {"es": ["3D", "30 niveles", "Arcade"], "pt": ["3D", "30 níveis", "Arcade"]}, "desc": {"es": "Cruza 30 puentes flotantes entre cinco jardines celestes, recoge cristales y salta por los aros dorados.", "pt": "Atravesse 30 pontes suspensas em cinco jardins celestes, colete cristais e salte pelos aros dourados."}},
   "block-nova": {
    "desc": {
     "es": "Arrastra bloques de gemas al tablero 10×10 y limpia filas, columnas y cuadrados.",
