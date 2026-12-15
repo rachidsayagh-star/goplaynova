@@ -1,6 +1,6 @@
 # GoPlayNova
 
-> GoPlayNova is a free online games portal with 120 games. All games play instantly in the browser on phone, tablet and desktop — no downloads, no sign-up, no login. The site is published in five languages: English (default), Arabic, French, Spanish and Portuguese.
+> GoPlayNova is a free online games portal with 121 games. All games play instantly in the browser on phone, tablet and desktop — no downloads, no sign-up, no login. The site is published in five languages: English (default), Arabic, French, Spanish and Portuguese.
 
 ## Languages
 
@@ -32,9 +32,9 @@
 
 ## Popular games
 
+- [Sky Petal Roll](https://goplaynova.com/games/sky-petal-roll/): Roll across 30 floating bridges, gather crystals and leap through golden rings in five sky gardens.
 - [Beacon Isles: Lantern Conquest](https://goplaynova.com/games/beacon-isles-lantern-conquest/): Pick a lantern colour each turn, annex neighbouring districts and unite the archipelago across 180 levels, 6 island worlds, daily and zen.
 - [Category Cascade: Word Falls](https://goplaynova.com/games/category-cascade-word-falls/): Tap only the falling words that belong to the shown category across 180 levels, 6 waterfall worlds, daily cascade and zen.
-- [Melody Ribbons: Dance Studio](https://goplaynova.com/games/melody-ribbons-dance-studio/): Tap heart, star, flower and crown notes on the beat across 180 rhythm levels, 6 dance studios, daily concert and zen.
 - [Jewel Quest](https://goplaynova.com/games/jewel-quest/): Swap sparkling gems and forge color bombs across 100 temple levels.
 - [Subway Sprint](https://goplaynova.com/games/subway-sprint/): Dodge trains, jump barriers and grab coins in real-time 3D.
 - [Bubble Pop Kingdom](https://goplaynova.com/games/bubble-pop-kingdom/): Aim, shoot and pop matching bubbles across 120 colorful levels.
