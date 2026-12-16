@@ -138,7 +138,7 @@ def ensure_lp_guard(s):
 # No game is excluded from full regeneration anymore.
 LOCAL_THUMB_GAMES = set()  # Beat Maker media migrated to R2 2026-12-11 after token reconnect
 # New Nova thumbnail lives on R2 (cache-busted name); game files untouched.
-THUMB_OVERRIDE = {"sky-petal-roll": "assets/images/sky-petal-roll/thumbnail-v2.webp", "subway-sprint": "assets/images/subway-sprint/v8/thumbnail.webp", "canyon-rally": "assets/images/canyon-rally/thumbnail-v5.webp"}
+THUMB_OVERRIDE = {"sky-petal-roll": "assets/images/sky-petal-roll/thumbnail-v3.webp", "subway-sprint": "assets/images/subway-sprint/v8/thumbnail.webp", "canyon-rally": "assets/images/canyon-rally/thumbnail-v5.webp"}
 LANGS = ["en", "ar", "fr", "es", "pt"]
 # Language option labels written IN the current page language (owner order
 # 2026-12-11): Arabic pages show الإنجليزية/العربية/الفرنسية, etc.
@@ -613,7 +613,7 @@ GAMES = [
     ("beacon-isles-lantern-conquest", "Beacon Isles: Lantern Conquest", ["strategy"], 5, True,
      {"en": ['Lantern Conquest', '180 Levels', 'Strategy Board', 'Daily Conquest'], "ar": ['غزو الفوانيس', '180 مستوى', 'لوحة استراتيجية', 'غزو يومي'], "fr": ['Conquête des Lanternes', '180 Niveaux', 'Plateau Stratégique', 'Conquête du Jour']},
      {"en": 'Pick a lantern colour each turn, annex neighbouring districts and unite the archipelago across 180 levels, 6 island worlds, daily and zen.', "ar": 'اختر لون فانوس في كل دور وضمّ المناطق المجاورة ووحّد الأرخبيل عبر 180 مستوى و6 عوالم جزر ويومي وهادئ.', "fr": "Choisissez une couleur de lanterne à chaque tour, annexez les districts voisins et unissez l'archipel sur 180 niveaux, 6 mondes, quotidien et zen."}),
-    ("sky-petal-roll", "Sky Petal Roll", ["arcade"], 0, True, {'en': ['3D', '30 levels', 'Arcade'], 'ar': ['3D', '30 مرحلة', 'Arcade'], 'fr': ['3D', '30 niveaux', 'Arcade'], 'es': ['3D', '30 niveles', 'Arcade'], 'pt': ['3D', '30 níveis', 'Arcade']}, {'en': 'Roll across 30 floating bridges, gather crystals and leap through golden rings in five sky gardens.', 'ar': 'وجّه الكرة على 30 جسراً معلّقاً بين خمس حدائق سماوية، واجمع البلورات واقفز عبر الحلقات الذهبية.', 'fr': 'Traversez 30 ponts suspendus entre cinq jardins célestes, récoltez les cristaux et sautez dans les anneaux dorés.', 'es': 'Cruza 30 puentes flotantes entre cinco jardines celestes, recoge cristales y salta por los aros dorados.', 'pt': 'Atravesse 30 pontes suspensas em cinco jardins celestes, colete cristais e salte pelos aros dourados.'}),
+    ("sky-petal-roll", "Sky Petal Roll", ["arcade"], 0, True, {'en': ['3D', '180 levels', 'Arcade'], 'ar': ['3D', '180 مرحلة', 'Arcade'], 'fr': ['3D', '180 niveaux', 'Arcade'], 'es': ['3D', '180 niveles', 'Arcade'], 'pt': ['3D', '180 níveis', 'Arcade']}, {'en': 'Roll across 180 floating bridges in six sky gardens, gather crystals and leap through golden rings.', 'ar': 'وجّه الكرة على 180 جسراً معلّقاً في ست حدائق سماوية، واجمع البلورات واقفز عبر الحلقات الذهبية.', 'fr': 'Traversez 180 ponts suspendus dans six jardins célestes, récoltez les cristaux et sautez dans les anneaux dorés.', 'es': 'Cruza 180 puentes flotantes en seis jardines celestes, recoge cristales y salta por los aros dorados.', 'pt': 'Atravesse 180 pontes suspensas em seis jardins celestes, colete cristais e salte pelos aros dourados.'}),
 ]
 GAME = {g[0]: g for g in GAMES}
 SELECTION = ["jewel-quest", "subway-sprint", "bubble-pop-kingdom", "capybara-tycoon",
@@ -1051,7 +1051,7 @@ def thumb_variant_url(slug, from_dir, variant):
     path = thumb(slug)
     vpath = re.sub(r"thumbnail(?:-v\d+)?\.webp$",
                    "thumbnail-%s.webp" % variant, path)
-    if slug == "sky-petal-roll": vpath = vpath.replace(".webp", "-v2.webp")
+    if slug == "sky-petal-roll": vpath = vpath.replace(".webp", "-v3.webp")
     return MEDIA_BASE + "/" + vpath
 
 def stars_html(slug):

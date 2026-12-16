@@ -13697,7 +13697,7 @@ ARTICLES = [
                             'and levels designed for both short breaks and longer sessions. '
                             'Because everything runs in the browser, your storage stays free and '
                             'you never worry about updates filling your phone. On GoPlayNova you '
-                            'can explore 30 games in five languages, start instantly without '
+                            'can explore more than 120 games in five languages — and new free games are added all the time, start instantly without '
                             'signing up, and return later to find your progress saved in your '
                             'browser. It is gaming with the friction removed.'),
                            ('h2', 'Match-3 and puzzle games: the evergreen favorites'),
@@ -13867,7 +13867,7 @@ ARTICLES = [
                             'تقدم رسومات غنية وموسيقى ومؤثرات صوتية وتقدمًا محفوظًا ومستويات مصممة '
                             'للاستراحات القصيرة والجلسات الطويلة معًا. ولأن كل شيء يعمل داخل '
                             'المتصفح، تبقى مساحة جهازك حرة ولا تقلق من تحديثات تملأ هاتفك. في '
-                            'GoPlayNova يمكنك استكشاف 30 لعبة بخمس لغات، والبدء فورًا دون تسجيل، '
+                            'GoPlayNova يمكنك استكشاف أكثر من 120 لعبة بخمس لغات، وتُضاف ألعاب مجانية جديدة باستمرار، والبدء فورًا دون تسجيل، '
                             'ثم العودة لاحقًا لتجد تقدمك محفوظًا في متصفحك. إنها تجربة لعب أزيلت '
                             'منها كل العوائق.'),
                            ('h2', 'ألعاب المطابقة الثلاثية والألغاز: المفضلة دائمًا'),
@@ -14038,7 +14038,7 @@ ARTICLES = [
                             'des niveaux pensés aussi bien pour les petites pauses que pour les '
                             'longues sessions. Comme tout fonctionne dans le navigateur, votre '
                             'stockage reste libre et aucune mise à jour ne remplit votre '
-                            'téléphone. Sur GoPlayNova, explorez 30 jeux en cinq langues, '
+                            'téléphone. Sur GoPlayNova, explorez plus de 120 jeux en cinq langues — et de nouveaux jeux gratuits sont ajoutés en permanence, '
                             'commencez instantanément sans inscription, puis revenez plus tard '
                             'retrouver votre progression sauvegardée dans le navigateur.'),
                            ('h2', 'Match-3 et puzzle : les favoris éternels'),
@@ -14225,7 +14225,7 @@ ARTICLES = [
                             'sonido, progreso guardado y niveles pensados tanto para pausas cortas '
                             'como para sesiones largas. Como todo funciona en el navegador, tu '
                             'almacenamiento queda libre y ninguna actualización llena tu móvil. En '
-                            'GoPlayNova puedes explorar 30 juegos en cinco idiomas, empezar al '
+                            'GoPlayNova puedes explorar más de 120 juegos en cinco idiomas, y se añaden juegos gratis nuevos constantemente, empezar al '
                             'instante sin registrarte y volver más tarde para encontrar tu '
                             'progreso guardado en el navegador. Es jugar sin fricción.'),
                            ('h2', 'Match-3 y puzles: los favoritos de siempre'),
@@ -14407,7 +14407,7 @@ ARTICLES = [
                             'progresso salvo e níveis pensados tanto para pausas curtas quanto '
                             'para sessões longas. Como tudo funciona no navegador, seu '
                             'armazenamento fica livre e nenhuma atualização enche o seu celular. '
-                            'No GoPlayNova, você pode explorar 30 jogos em cinco idiomas, começar '
+                            'No GoPlayNova, você pode explorar mais de 120 jogos em cinco idiomas — e novos jogos grátis são adicionados o tempo todo, começar '
                             'na hora sem se cadastrar e voltar depois para encontrar seu progresso '
                             'salvo no navegador. É jogar sem atrito.'),
                            ('h2', 'Match-3 e quebra-cabeças: os favoritos de sempre'),

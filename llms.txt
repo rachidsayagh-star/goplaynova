@@ -32,7 +32,7 @@
 
 ## Popular games
 
-- [Sky Petal Roll](https://goplaynova.com/games/sky-petal-roll/): Roll across 30 floating bridges, gather crystals and leap through golden rings in five sky gardens.
+- [Sky Petal Roll](https://goplaynova.com/games/sky-petal-roll/): Roll across 180 floating bridges in six sky gardens, gather crystals and leap through golden rings.
 - [Beacon Isles: Lantern Conquest](https://goplaynova.com/games/beacon-isles-lantern-conquest/): Pick a lantern colour each turn, annex neighbouring districts and unite the archipelago across 180 levels, 6 island worlds, daily and zen.
 - [Category Cascade: Word Falls](https://goplaynova.com/games/category-cascade-word-falls/): Tap only the falling words that belong to the shown category across 180 levels, 6 waterfall worlds, daily cascade and zen.
 - [Jewel Quest](https://goplaynova.com/games/jewel-quest/): Swap sparkling gems and forge color bombs across 100 temple levels.
