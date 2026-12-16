@@ -16,6 +16,892 @@
 #   {game:<slug>|<label>}  {cat:<slug>|<label>}  {articles|<label>}
 # Arabic copy is Fusha (owner order). No invented statistics or fake news.
 ARTICLES = [
+{'slug': 'pokemon-go-wild-area-november-2026-revenue-comeback',
+ 'date': '2026-12-16',
+ 'hero': 'pokemon-go-wild-area-players-walking-park.webp',
+ 'hero_kind': 'real',
+ 'inline': 'pokemon-go-wild-area-festival-illustration.webp',
+ 'inline_kind': 'generated',
+ 'inline_alt': {'en': 'Illustration of players with smartphones at a location-based gaming '
+                      'festival in a city park with glowing map pins',
+                'ar': 'رسم توضيحي للاعبين بهواتف ذكية في مهرجان ألعاب مواقع في حديقة مدينة مع '
+                      'دبابيس خريطة متوهجة',
+                'fr': "Illustration de joueurs avec smartphones lors d'un festival de jeu "
+                      'géolocalisé dans un parc urbain avec des épingles de carte lumineuses',
+                'es': 'Ilustración de jugadores con teléfonos en un festival de juego de '
+                      'geolocalización en un parque urbano con marcadores de mapa brillantes',
+                'pt': 'Ilustração de jogadores com telemóveis num festival de jogo de '
+                      'geolocalização num parque urbano com marcadores de mapa brilhantes'},
+ 'related': ['hidden-treasure', 'territory-io-arena', 'monster-survivors', 'snake-arena'],
+ 'i18n': {'en': {'title': 'Pokémon GO Wild Area 2026: Revenue Doubled in November as Sendai and '
+                          'Mexico City Led a Huge Comeback',
+                 'seo_title': 'Pokémon GO Wild Area 2026: November Revenue +110%, Sendai, Mexico '
+                              'City and Global Event | GoPlayNova',
+                 'seo_desc': 'Pokémon GO topped worldwide mobile revenue growth in November 2026 '
+                             'after Wild Area events in Sendai and Mexico City and a global '
+                             'weekend on 14–15 November. Here are the numbers and what they mean.',
+                 'excerpt': "A decade-old location game just produced one of November 2026's "
+                            'biggest mobile stories: Pokémon GO revenue jumped about 110 percent '
+                            'month on month, powered by Wild Area festivals in Japan, Mexico and '
+                            'then the whole world.',
+                 'body': [['p',
+                           'Pokémon GO produced one of the standout mobile gaming stories of '
+                           'November 2026. While overall spending across the App Store and Google '
+                           'Play softened, the location-based hit moved sharply in the opposite '
+                           'direction: Sensor Tower ranked it first worldwide for revenue growth '
+                           'during the month, and AppMagic estimates put its net player spending '
+                           'at about $49.9 million, roughly 110 percent higher than in October. '
+                           'For fans of free online games, trending Android games and live events, '
+                           'it was a reminder that a familiar game with a strong real-world idea '
+                           'can still outrun newer releases.'],
+                          ['p',
+                           'The engine was Pokémon GO Wild Area 2026. In-person editions ran in '
+                           'Sendai, Japan, and Mexico City from 6 to 8 November, followed by a '
+                           'two-day global event on 14 and 15 November. That structure — local '
+                           'festivals first, then a worldwide weekend everyone could join from '
+                           'home — turned one event into a month-long story. Below we look at the '
+                           'verified numbers, what players actually did during Wild Area, why '
+                           'cities compete to host these gatherings, and what other game makers, '
+                           'including browser game portals, can learn from the formula.'],
+                          ['h2', 'The November 2026 numbers: growth while the market cooled'],
+                          ['p',
+                           'Context makes the result more impressive. Sensor Tower estimated '
+                           'global mobile game consumer spending at about $6.0 billion in '
+                           'November, down 3.8 percent month on month, with downloads of about '
+                           '3.47 billion, down 4.5 percent. Roblox stayed the top-grossing mobile '
+                           'game, followed by Gossip Harbor and Monopoly Go. Against that cooling '
+                           'backdrop, Pokémon GO climbed into the revenue top ten — ninth in '
+                           "Sensor Tower's worldwide ranking, seventh in AppMagic's net-revenue "
+                           'chart, up from fifteenth in October — and led the global '
+                           'revenue-growth table ahead of Honkai: Star Rail and Monster Hunter '
+                           'Outlanders.'],
+                          ['p',
+                           "AppMagic's figures, reported by PocketGamer.biz, add texture: about "
+                           '$49.9 million of net spending in November, a rise of roughly 110 '
+                           "percent over October, close to the game's September level, with 14 "
+                           'November — the first global Wild Area day — its most lucrative day of '
+                           'the month at an estimated $5.2 million. These are third-party '
+                           'estimates of store spending, not official company accounts, and they '
+                           'exclude some direct-to-consumer sales, so treat the exact dollars as '
+                           'directional. The direction, however, is confirmed by two independent '
+                           "trackers: November belonged to Pokémon GO's event calendar."],
+                          ['h2', 'What happened at Wild Area: Sendai, Mexico City, then the world'],
+                          ['p',
+                           "Wild Area is Pokémon GO's annual large-scale real-world event, "
+                           'following earlier editions in Japan, and 2026 expanded it to two host '
+                           'cities at once. From 6 to 8 November, ticket holders in Sendai and the '
+                           'wider Tohoku region, and in Mexico City, played across real streets '
+                           'and parks from morning to evening, with event gameplay, stamp rallies '
+                           'at landmarks and location backgrounds for successful catches. The '
+                           'global edition followed on 14 and 15 November, with an Into the Wild '
+                           'build-up event beforehand, rare encounters, powerful battles and '
+                           'exclusive rewards, some tied to paid tickets.'],
+                          ['p',
+                           'The theme gave collectors a clear target. Reporting on the event '
+                           'describes a focus on Steel- and Dragon-type Pokémon, with Dynamax '
+                           'Dialga, Palkia and Duraludon among the headline encounters, and ticket '
+                           'holders receiving extras such as Special Research and encounters with '
+                           'Legendary Pokémon Latias and Latios. A collaboration with Duolingo '
+                           'added another layer of cross-promotion during the month. In other '
+                           'words, the event mixed free participation, optional paid depth and a '
+                           'limited-time collection goal — the classic live-service recipe, '
+                           'executed in physical places as well as on phones.'],
+                          ['h2', 'Why cities want gaming festivals — and why players travel'],
+                          ['p',
+                           'Host cities are not doing game companies a favour; they are buying '
+                           'tourism. Japanese reporting before the Sendai weekend noted that the '
+                           "previous year's Wild Area in Nagasaki drew around 420,000 attendances "
+                           'over three days with an estimated economic impact of about 4.2 billion '
+                           "yen, while Sendai's own earlier Pokémon GO Fest in 2024 attracted "
+                           'roughly 370,000 attendees. Hotels, restaurants, trains and shops all '
+                           'feel that influx, which is why local governments now court gaming '
+                           'events the way they once courted sporting tournaments and '
+                           'conventions.'],
+                          ['p',
+                           'For players, the appeal is social as much as mechanical. A location '
+                           'game turns a walk into a shared hunt, and a festival concentrates '
+                           'thousands of people doing the same thing in the same parks, which '
+                           'makes trading, raiding and meeting other trainers effortless. That is '
+                           'a different pleasure from playing alone on a sofa, and it explains why '
+                           'in-person editions can coexist with a global online weekend rather '
+                           'than being replaced by it. The phone is the controller, but the city '
+                           'is the level design.'],
+                          ['h2', 'What the comeback says about mobile and browser games in 2026'],
+                          ['p',
+                           'Three lessons stand out for the wider industry. First, events beat raw '
+                           'content volume: a well-timed weekend with a clear theme moved revenue '
+                           'more than a month of quiet updates. Second, hybrid design wins — the '
+                           'same event worked for travellers in Sendai, families in Mexico City '
+                           'and players at home during the global days. Third, old games are not '
+                           'finished games. Pokémon GO is a decade into its life, yet a strong '
+                           'calendar can still produce its best growth month of the year, just as '
+                           'ongoing titles now dominate awards categories and store charts alike.'],
+                          ['p',
+                           'Browser gaming runs on the same principles at a smaller scale: instant '
+                           'access, daily reasons to return, and events that fit real life. On '
+                           'GoPlayNova, that means free online games you can open in seconds — '
+                           'hunt and explore in {game:hidden-treasure|Hidden Treasure}, claim '
+                           'ground against rivals in {game:territory-io-arena|Territory.io Arena}, '
+                           'survive the swarm in {game:monster-survivors|Monster Survivors}, or '
+                           'grow and trap opponents in {game:snake-arena|Snake Arena}. No '
+                           'download, no ticket and no travel required, whether you play on '
+                           'Android, iPhone or PC.'],
+                          ['h2', 'Should you jump back into Pokémon GO now?'],
+                          ['p',
+                           'If November tempted you back, manage expectations sensibly. The '
+                           'biggest Wild Area bonuses were time-limited, so the specific '
+                           'encounters and ticket rewards of 14 and 15 November are gone, and '
+                           'spending money is never required to enjoy the core loop of walking, '
+                           'catching and battling. What remains is a mature live game with a '
+                           'predictable rhythm of community days, raids and seasonal events, plus '
+                           'a large player base in most cities. Returning players should check the '
+                           'in-game events tab, reclaim old accounts carefully, and start with '
+                           'free play before buying anything.'],
+                          ['p',
+                           'The bigger story is that November 2026 showed live events still rule '
+                           'mobile gaming economics, even in a down month for the market as a '
+                           'whole. Sensor Tower and AppMagic disagree slightly on rank, as '
+                           'estimators do, but agree on the headline: Pokémon GO grew fastest, and '
+                           'Wild Area did it. Keep following the trend coverage in our '
+                           '{articles|articles section} and the {cat:arcade|arcade games} shelf, '
+                           "and when you want a quick session without leaving home, GoPlayNova's "
+                           'free online games are ready in your browser right now.'],
+                          ['h2', 'Pokémon GO Wild Area 2026: frequently asked questions'],
+                          ['h3', 'How much did Pokémon GO earn in November 2026?'],
+                          ['p',
+                           'Third-party estimates put net player spending at about $49.9 million '
+                           'in November 2026, up roughly 110 percent from October, according to '
+                           'AppMagic figures reported by PocketGamer.biz. Sensor Tower separately '
+                           'ranked Pokémon GO first worldwide for revenue growth that month. These '
+                           'are estimates of App Store and Google Play spending, not official '
+                           'figures.'],
+                          ['h3', 'When and where was Pokémon GO Wild Area 2026?'],
+                          ['p',
+                           'In-person Wild Area events ran in Sendai, Japan, and Mexico City from '
+                           '6 to 8 November 2026, followed by a global event on 14 and 15 November '
+                           '2026 that players everywhere could join, with free content and '
+                           'optional paid ticket rewards.'],
+                          ['h3', 'What Pokémon featured in Wild Area 2026?'],
+                          ['p',
+                           'Reporting describes a Steel- and Dragon-type focus, with Dynamax '
+                           'Dialga, Palkia and Duraludon among the headline encounters, plus '
+                           'ticket-holder extras such as Special Research and Legendary Latias and '
+                           'Latios encounters.'],
+                          ['h3', 'Why did Pokémon GO revenue grow so fast in November?'],
+                          ['p',
+                           'The Wild Area calendar — two city festivals, a build-up event and a '
+                           'global weekend with paid tickets — concentrated spending into a few '
+                           "days, with 14 November estimated as the game's biggest revenue day of "
+                           'the month at about $5.2 million. A Duolingo collaboration also ran '
+                           'during the month.']]},
+          'ar': {'title': 'Pokémon GO Wild Area 2026: الإيرادات تضاعفت في نوفمبر بقيادة سنداي '
+                          'ومكسيكو سيتي في عودة ضخمة',
+                 'seo_title': 'Pokémon GO Wild Area 2026: إيرادات نوفمبر +110% وسنداي ومكسيكو '
+                              'والحدث العالمي | GoPlayNova',
+                 'seo_desc': 'تصدّرت Pokémon GO نمو إيرادات ألعاب الهاتف عالميا في نوفمبر 2026 بعد '
+                             'فعاليات Wild Area في سنداي ومكسيكو سيتي ونهاية أسبوع عالمية في 14 '
+                             'و15 نوفمبر. إليك الأرقام ومعناها.',
+                 'excerpt': 'لعبة مواقع عمرها عشر سنوات صنعت إحدى أكبر قصص ألعاب الهاتف في نوفمبر '
+                            '2026: قفزت إيرادات Pokémon GO بنحو 110 بالمئة مقارنة بالشهر السابق، '
+                            'مدفوعة بمهرجانات Wild Area في اليابان والمكسيك ثم العالم كله.',
+                 'body': [['p',
+                           'صنعت Pokémon GO إحدى أبرز قصص ألعاب الهاتف في نوفمبر 2026؛ فبينما '
+                           'تراجع الإنفاق العام عبر متجري App Store وGoogle Play، تحركت لعبة '
+                           'المواقع الشهيرة بقوة في الاتجاه المعاكس: وضعتها Sensor Tower في '
+                           'المرتبة الأولى عالميا من حيث نمو الإيرادات خلال الشهر، وقدّرت AppMagic '
+                           'صافي إنفاق اللاعبين فيها بنحو 49.9 مليون دولار، أي أعلى بنحو 110 '
+                           'بالمئة من أكتوبر. وبالنسبة لمحبي ألعاب أونلاين مجانية وألعاب أندرويد '
+                           'الرائجة والفعاليات المباشرة، كان ذلك تذكيرا بأن لعبة مألوفة بفكرة قوية '
+                           'في العالم الحقيقي ما تزال قادرة على تجاوز إصدارات أحدث.'],
+                          ['p',
+                           'وكان المحرك هو Pokémon GO Wild Area 2026؛ إذ أُقيمت نسختان حضوريتان في '
+                           'سنداي باليابان ومكسيكو سيتي من 6 إلى 8 نوفمبر، تلتهما فعالية عالمية '
+                           'ليومين في 14 و15 نوفمبر. وهذه البنية — مهرجانات محلية أولا ثم نهاية '
+                           'أسبوع عالمية يمكن للجميع الانضمام إليها من المنزل — حوّلت فعالية واحدة '
+                           'إلى قصة استمرت شهرا كاملا. في ما يلي ننظر في الأرقام الموثقة، وما فعله '
+                           'اللاعبون فعلا خلال Wild Area، ولماذا تتنافس المدن على استضافة هذه '
+                           'التجمعات، وما يمكن أن يتعلمه صانعو الألعاب الآخرون، بما فيهم بوابات '
+                           'ألعاب المتصفح، من هذه الوصفة.'],
+                          ['h2', 'أرقام نوفمبر 2026: نمو بينما برد السوق'],
+                          ['p',
+                           'يجعل السياق النتيجة أكثر إثارة للإعجاب؛ فقد قدّرت Sensor Tower إنفاق '
+                           'المستهلكين العالمي على ألعاب الهاتف بنحو 6.0 مليارات دولار في نوفمبر، '
+                           'بانخفاض 3.8 بالمئة عن الشهر السابق، وبتنزيلات بلغت نحو 3.47 مليارات، '
+                           'بانخفاض 4.5 بالمئة. وبقيت Roblox اللعبة الأعلى إيرادا على الهاتف، '
+                           'تلتها Gossip Harbor ثم Monopoly Go. وأمام هذه الخلفية المتباطئة، صعدت '
+                           'Pokémon GO إلى العشرة الأوائل في الإيرادات — تاسعة في ترتيب Sensor '
+                           'Tower العالمي وسابعة في جدول صافي الإيرادات لدى AppMagic صعودا من '
+                           'الخامسة عشرة في أكتوبر — وتصدّرت جدول نمو الإيرادات العالمي متقدمة على '
+                           'Honkai: Star Rail وMonster Hunter Outlanders.'],
+                          ['p',
+                           'وتضيف أرقام AppMagic، كما نقلها PocketGamer.biz، تفاصيل مهمة: نحو 49.9 '
+                           'مليون دولار من صافي الإنفاق في نوفمبر، بزيادة تقارب 110 بالمئة عن '
+                           'أكتوبر وقريبة من مستوى اللعبة في سبتمبر، وكان 14 نوفمبر — أول أيام '
+                           'Wild Area العالمية — اليوم الأكثر ربحية في الشهر بتقدير 5.2 ملايين '
+                           'دولار. وهذه تقديرات طرف ثالث لإنفاق المتاجر، لا حسابات رسمية للشركة، '
+                           'وتستثني بعض مبيعات البيع المباشر للمستهلك، فتعامل مع الدولارات الدقيقة '
+                           'بوصفها مؤشرا اتجاهيا. لكن الاتجاه نفسه تؤكده جهتَا تتبع مستقلتان: '
+                           'نوفمبر كان شهر روزنامة فعاليات Pokémon GO.'],
+                          ['h2', 'ما حدث في Wild Area: سنداي ومكسيكو سيتي ثم العالم'],
+                          ['p',
+                           'تُعد Wild Area الفعالية السنوية الكبرى للعبة Pokémon GO في العالم '
+                           'الحقيقي، بعد نسخ سابقة في اليابان، وقد وسّعها عام 2026 إلى مدينتين '
+                           'مضيفتين في وقت واحد. فمن 6 إلى 8 نوفمبر، لعب حاملو التذاكر في سنداي '
+                           'ومنطقة توهوكو الأوسع وفي مكسيكو سيتي عبر شوارع وحدائق حقيقية من الصباح '
+                           'إلى المساء، مع أسلوب لعب خاص بالفعالية ومسيرات أختام عند المعالم '
+                           'وخلفيات موقع عند نجاح الإمساك. ثم جاءت النسخة العالمية في 14 و15 '
+                           'نوفمبر، سبقتها فعالية تمهيدية باسم Into the Wild، مع لقاءات نادرة '
+                           'ومعارك قوية ومكافآت حصرية ارتبط بعضها بتذاكر مدفوعة.'],
+                          ['p',
+                           'وأعطى الموضوع جامعي اللعبة هدفا واضحا؛ إذ تصف التقارير تركيزا على '
+                           'بوكيمونات من نوعي الفولاذ والتنين، مع Dynamax Dialga وPalkia '
+                           'وDuraludon بين أبرز اللقاءات، وحصول حاملي التذاكر على إضافات مثل بحث '
+                           'خاص ولقاءات مع البوكيمونين الأسطوريين Latias وLatios. كما أضاف تعاون '
+                           'مع Duolingo طبقة أخرى من الترويج المتبادل خلال الشهر. وبعبارة أخرى، '
+                           'مزجت الفعالية مشاركة مجانية وعمقا مدفوعا اختياريا وهدف جمع محدود '
+                           'الوقت، وهي وصفة الخدمات المباشرة الكلاسيكية منفذة في أماكن مادية كما '
+                           'على الهواتف.'],
+                          ['h2', 'لماذا تريد المدن مهرجانات الألعاب ولماذا يسافر اللاعبون'],
+                          ['p',
+                           'المدن المضيفة لا تقدّم معروفا لشركات الألعاب؛ بل تشتري السياحة. فقد '
+                           'أشارت تقارير يابانية قبل نهاية أسبوع سنداي إلى أن Wild Area في العام '
+                           'السابق في ناغاساكي جذبت نحو 420 ألف حضور على مدى ثلاثة أيام بأثر '
+                           'اقتصادي مقدّر بنحو 4.2 مليارات ين، بينما جذب Pokémon GO Fest السابق في '
+                           'سنداي نفسها عام 2024 نحو 370 ألف حاضر. وتشعر الفنادق والمطاعم '
+                           'والقطارات والمتاجر كلها بهذا التدفق، ولهذا تتنافس الحكومات المحلية '
+                           'الآن على فعاليات الألعاب كما كانت تتنافس على البطولات الرياضية '
+                           'والمؤتمرات.'],
+                          ['p',
+                           'وبالنسبة إلى اللاعبين، الجاذبية اجتماعية بقدر ما هي ميكانيكية؛ فلعبة '
+                           'المواقع تحوّل المشي إلى صيد مشترك، والمهرجان يجمع آلاف الأشخاص يفعلون '
+                           'الشيء نفسه في الحدائق نفسها، ما يجعل التبادل والغارات ولقاء المدربين '
+                           'الآخرين أمرا سهلا. وهذه متعة مختلفة عن اللعب وحيدا على أريكة، وتفسر '
+                           'لماذا يمكن للنسخ الحضورية أن تتعايش مع نهاية أسبوع عالمية عبر الإنترنت '
+                           'بدل أن تحل محلها. الهاتف هو يد التحكم، لكن المدينة هي تصميم المرحلة.'],
+                          ['h2', 'ما تقوله العودة عن ألعاب الهاتف والمتصفح في 2026'],
+                          ['p',
+                           'تبرز ثلاثة دروس للصناعة الأوسع. أولا، الفعاليات تتفوق على حجم المحتوى '
+                           'الخام؛ فقد حرّكت نهاية أسبوع حسنة التوقيت بموضوع واضح الإيرادات أكثر '
+                           'مما يفعله شهر من التحديثات الهادئة. ثانيا، التصميم الهجين يفوز؛ إذ '
+                           'عملت الفعالية نفسها للمسافرين في سنداي والعائلات في مكسيكو سيتي '
+                           'واللاعبين في المنزل خلال الأيام العالمية. ثالثا، الألعاب القديمة ليست '
+                           'ألعابا منتهية؛ فـPokémon GO في عامها العاشر، ومع ذلك تستطيع روزنامة '
+                           'قوية أن تصنع أفضل شهر نمو لها في السنة، كما تهيمن العناوين المستمرة '
+                           'الآن على فئات الجوائز وجداول المتاجر معا.'],
+                          ['p',
+                           'وتعمل ألعاب المتصفح بالمبادئ نفسها على مقياس أصغر: وصول فوري وأسباب '
+                           'يومية للعودة وفعاليات تناسب الحياة الحقيقية. وعلى GoPlayNova يعني ذلك '
+                           'ألعابا مجانية عبر الإنترنت تفتحها في ثوانٍ: اصطد واستكشف في '
+                           '{game:hidden-treasure|Hidden Treasure}، وسيطر على الأرض ضد المنافسين '
+                           'في {game:territory-io-arena|Territory.io Arena}، واصمد أمام الجحافل في '
+                           '{game:monster-survivors|Monster Survivors}، أو اكبر واحصر خصومك في '
+                           '{game:snake-arena|Snake Arena}. دون تنزيل ودون تذكرة ودون سفر، سواء '
+                           'لعبت على أندرويد أو آيفون أو حاسوب.'],
+                          ['h2', 'هل يجب أن تعود إلى Pokémon GO الآن؟'],
+                          ['p',
+                           'إن أغرتك أخبار نوفمبر بالعودة، فاضبط توقعاتك بعقلانية؛ فأكبر مكافآت '
+                           'Wild Area كانت محدودة الوقت، وبالتالي ذهبت اللقاءات الخاصة ومكافآت '
+                           'التذاكر ليومي 14 و15 نوفمبر، وإنفاق المال ليس مطلوبا أبدا للاستمتاع '
+                           'بالحلقة الأساسية من المشي والإمساك والمعارك. وما يبقى لعبة مباشرة '
+                           'ناضجة بإيقاع متوقع من أيام المجتمع والغارات والفعاليات الموسمية، إضافة '
+                           'إلى قاعدة لاعبين كبيرة في معظم المدن. وعلى اللاعبين العائدين تفقّد '
+                           'تبويب الفعاليات داخل اللعبة واستعادة الحسابات القديمة بعناية والبدء '
+                           'باللعب المجاني قبل شراء أي شيء.'],
+                          ['p',
+                           'والقصة الأكبر أن نوفمبر 2026 أظهر أن الفعاليات المباشرة ما تزال تحكم '
+                           'اقتصاد ألعاب الهاتف، حتى في شهر متراجع للسوق ككل. وتختلف Sensor Tower '
+                           'وAppMagic قليلا في الترتيب كما يفعل المقدّرون، لكنهما تتفقان على '
+                           'العنوان: Pokémon GO نمت بأسرع وتيرة، وWild Area هي السبب. تابع تغطية '
+                           'الترند في {articles|قسم مقالاتنا} ورف {cat:arcade|ألعاب الأركيد}، وحين '
+                           'تريد جلسة سريعة دون مغادرة المنزل، ألعاب GoPlayNova المجانية عبر '
+                           'الإنترنت جاهزة في متصفحك الآن.'],
+                          ['h2', 'Pokémon GO Wild Area 2026: الأسئلة الشائعة'],
+                          ['h3', 'كم حققت Pokémon GO في نوفمبر 2026؟'],
+                          ['p',
+                           'تضع تقديرات طرف ثالث صافي إنفاق اللاعبين عند نحو 49.9 مليون دولار في '
+                           'نوفمبر 2026، بزيادة تقارب 110 بالمئة عن أكتوبر، وفق أرقام AppMagic '
+                           'التي نقلها PocketGamer.biz. ووضعت Sensor Tower على حدة Pokémon GO أولى '
+                           'عالميا في نمو الإيرادات ذلك الشهر. وهذه تقديرات لإنفاق متجري App Store '
+                           'وGoogle Play، لا أرقام رسمية.'],
+                          ['h3', 'متى وأين أُقيمت Pokémon GO Wild Area 2026؟'],
+                          ['p',
+                           'أُقيمت فعاليتا Wild Area الحضوريتان في سنداي باليابان ومكسيكو سيتي من '
+                           '6 إلى 8 نوفمبر 2026، تلتهما فعالية عالمية في 14 و15 نوفمبر 2026 أمكن '
+                           'للاعبين في كل مكان الانضمام إليها، بمحتوى مجاني ومكافآت تذاكر مدفوعة '
+                           'اختيارية.'],
+                          ['h3', 'ما البوكيمونات التي ظهرت في Wild Area 2026؟'],
+                          ['p',
+                           'تصف التقارير تركيزا على نوعي الفولاذ والتنين، مع Dynamax Dialga '
+                           'وPalkia وDuraludon بين أبرز اللقاءات، إضافة إلى مزايا لحاملي التذاكر '
+                           'مثل بحث خاص ولقاءات مع الأسطوريين Latias وLatios.'],
+                          ['h3', 'لماذا نمت إيرادات Pokémon GO بهذه السرعة في نوفمبر؟'],
+                          ['p',
+                           'ركّزت روزنامة Wild Area — مهرجانا مدينتين وفعالية تمهيدية ونهاية أسبوع '
+                           'عالمية بتذاكر مدفوعة — الإنفاق في أيام قليلة، مع تقدير 14 نوفمبر أكبر '
+                           'يوم إيرادات للعبة في الشهر بنحو 5.2 ملايين دولار. كما عمل تعاون مع '
+                           'Duolingo خلال الشهر.']]},
+          'fr': {'title': 'Pokémon GO Wild Area 2026 : les revenus ont doublé en novembre, Sendai '
+                          "et Mexico en tête d'un énorme retour",
+                 'seo_title': 'Pokémon GO Wild Area 2026 : revenus de novembre +110 %, Sendai, '
+                              'Mexico et événement mondial | GoPlayNova',
+                 'seo_desc': 'Pokémon GO a dominé la croissance mondiale des revenus mobiles en '
+                             'novembre 2026 après les événements Wild Area de Sendai et Mexico et '
+                             'un week-end mondial les 14 et 15 novembre. Les chiffres et leur '
+                             'sens.',
+                 'excerpt': "Un jeu de géolocalisation vieux de dix ans vient de signer l'une des "
+                            'plus grandes histoires mobiles de novembre 2026 : les revenus de '
+                            "Pokémon GO ont bondi d'environ 110 pour cent sur un mois, portés par "
+                            'les festivals Wild Area au Japon, au Mexique, puis dans le monde '
+                            'entier.',
+                 'body': [['p',
+                           "Pokémon GO a signé l'une des histoires marquantes du jeu mobile en "
+                           "novembre 2026. Alors que les dépenses globales sur l'App Store et "
+                           'Google Play reculaient, le succès géolocalisé a filé dans la direction '
+                           "opposée : Sensor Tower l'a classé premier mondial pour la croissance "
+                           "des revenus pendant le mois, et les estimations d'AppMagic placent les "
+                           'dépenses nettes des joueurs à environ 49,9 millions de dollars, soit '
+                           "près de 110 pour cent de plus qu'en octobre. Pour les fans de jeux en "
+                           "ligne gratuits, de jeux Android tendance et d'événements en direct, "
+                           "c'était un rappel qu'un jeu familier doté d'une idée forte dans le "
+                           'monde réel peut encore dépasser des sorties plus récentes.'],
+                          ['p',
+                           "Le moteur s'appelait Pokémon GO Wild Area 2026. Des éditions en "
+                           'personne ont eu lieu à Sendai, au Japon, et à Mexico du 6 au 8 '
+                           "novembre, suivies d'un événement mondial de deux jours les 14 et 15 "
+                           "novembre. Cette structure — des festivals locaux d'abord, puis un "
+                           'week-end mondial que chacun pouvait rejoindre de chez soi — a '
+                           "transformé un événement en histoire d'un mois entier. Ci-dessous, nous "
+                           'examinons les chiffres vérifiés, ce que les joueurs ont réellement '
+                           'fait pendant Wild Area, pourquoi les villes se disputent ces '
+                           'rassemblements, et ce que les autres créateurs de jeux, y compris les '
+                           'portails de jeux sur navigateur, peuvent apprendre de la formule.'],
+                          ['h2',
+                           'Les chiffres de novembre 2026 : la croissance pendant que le marché '
+                           'refroidissait'],
+                          ['p',
+                           'Le contexte rend le résultat plus impressionnant. Sensor Tower a '
+                           'estimé les dépenses mondiales des consommateurs en jeux mobiles à '
+                           'environ 6,0 milliards de dollars en novembre, en baisse de 3,8 pour '
+                           'cent sur un mois, avec environ 3,47 milliards de téléchargements, en '
+                           'baisse de 4,5 pour cent. Roblox est resté le jeu mobile le plus '
+                           'rentable, devant Gossip Harbor et Monopoly Go. Sur ce fond de '
+                           'ralentissement, Pokémon GO est entré dans le top dix des revenus — '
+                           'neuvième au classement mondial de Sensor Tower, septième au tableau '
+                           "des revenus nets d'AppMagic, contre quinzième en octobre — et a dominé "
+                           'le tableau mondial de croissance des revenus devant Honkai: Star Rail '
+                           'et Monster Hunter Outlanders.'],
+                          ['p',
+                           "Les chiffres d'AppMagic, rapportés par PocketGamer.biz, ajoutent du "
+                           'détail : environ 49,9 millions de dollars de dépenses nettes en '
+                           "novembre, une hausse d'environ 110 pour cent par rapport à octobre, "
+                           'proche du niveau de septembre du jeu, le 14 novembre — premier jour '
+                           'mondial de Wild Area — étant son jour le plus lucratif du mois avec '
+                           'environ 5,2 millions de dollars estimés. Ce sont des estimations '
+                           'tierces des dépenses en boutique, pas des comptes officiels '
+                           "d'entreprise, et elles excluent certaines ventes directes aux "
+                           'consommateurs ; prenez donc les dollars exacts comme une indication de '
+                           'direction. La direction, elle, est confirmée par deux observateurs '
+                           "indépendants : novembre appartenait au calendrier d'événements de "
+                           'Pokémon GO.'],
+                          ['h2', "Ce qui s'est passé à Wild Area : Sendai, Mexico, puis le monde"],
+                          ['p',
+                           'Wild Area est le grand événement annuel de Pokémon GO dans le monde '
+                           "réel, après des éditions précédentes au Japon, et 2026 l'a étendu à "
+                           'deux villes hôtes à la fois. Du 6 au 8 novembre, les détenteurs de '
+                           "billets à Sendai et dans la région du Tohoku, ainsi qu'à Mexico, ont "
+                           'joué dans de vraies rues et de vrais parcs du matin au soir, avec un '
+                           "gameplay d'événement, des rallyes de tampons sur les monuments et des "
+                           "fonds de lieu pour les captures réussies. L'édition mondiale a suivi "
+                           "les 14 et 15 novembre, précédée d'un événement de préparation Into the "
+                           'Wild, avec des rencontres rares, des combats puissants et des '
+                           'récompenses exclusives, certaines liées à des billets payants.'],
+                          ['p',
+                           'Le thème donnait aux collectionneurs un objectif clair. Les reportages '
+                           'décrivent un accent sur les Pokémon de types Acier et Dragon, avec '
+                           'Dynamax Dialga, Palkia et Duraludon parmi les rencontres vedettes, et '
+                           'les détenteurs de billets recevant des extras comme une Étude spéciale '
+                           'et des rencontres avec les Pokémon légendaires Latias et Latios. Une '
+                           'collaboration avec Duolingo a ajouté une couche de promotion croisée '
+                           "pendant le mois. Autrement dit, l'événement mêlait participation "
+                           'gratuite, profondeur payante optionnelle et objectif de collection à '
+                           'durée limitée — la recette classique du service en direct, exécutée '
+                           'dans des lieux physiques autant que sur les téléphones.'],
+                          ['h2',
+                           'Pourquoi les villes veulent des festivals de jeux, et pourquoi les '
+                           'joueurs voyagent'],
+                          ['p',
+                           'Les villes hôtes ne rendent pas service aux entreprises de jeux ; '
+                           'elles achètent du tourisme. La presse japonaise notait avant le '
+                           "week-end de Sendai que le Wild Area de l'année précédente à Nagasaki "
+                           'avait attiré environ 420 000 participations sur trois jours, avec un '
+                           'impact économique estimé à environ 4,2 milliards de yens, tandis que '
+                           'le précédent Pokémon GO Fest de Sendai en 2024 avait attiré environ '
+                           '370 000 participants. Hôtels, restaurants, trains et boutiques '
+                           "ressentent tous cet afflux, et c'est pourquoi les collectivités "
+                           'locales courtisent désormais les événements de jeux comme elles '
+                           'courtisaient autrefois les tournois sportifs et les conventions.'],
+                          ['p',
+                           "Pour les joueurs, l'attrait est social autant que mécanique. Un jeu de "
+                           'géolocalisation transforme une promenade en chasse partagée, et un '
+                           'festival concentre des milliers de personnes faisant la même chose '
+                           'dans les mêmes parcs, ce qui rend les échanges, les raids et les '
+                           "rencontres avec d'autres dresseurs sans effort. C'est un plaisir "
+                           'différent de jouer seul sur un canapé, et cela explique pourquoi les '
+                           'éditions en personne peuvent coexister avec un week-end mondial en '
+                           "ligne au lieu d'être remplacées par lui. Le téléphone est la manette, "
+                           'mais la ville est le design du niveau.'],
+                          ['h2', 'Ce que ce retour dit des jeux mobiles et navigateur en 2026'],
+                          ['p',
+                           "Trois leçons ressortent pour l'industrie au sens large. D'abord, les "
+                           'événements battent le volume brut de contenu : un week-end bien placé '
+                           "avec un thème clair a fait bouger les revenus plus qu'un mois de mises "
+                           'à jour discrètes. Ensuite, le design hybride gagne — le même événement '
+                           'a fonctionné pour les voyageurs à Sendai, les familles à Mexico et les '
+                           'joueurs à la maison pendant les journées mondiales. Enfin, les vieux '
+                           'jeux ne sont pas des jeux finis. Pokémon GO a dix ans de vie, et '
+                           'pourtant un calendrier solide peut encore produire son meilleur mois '
+                           "de croissance de l'année, tout comme les titres continus dominent "
+                           'désormais les catégories de récompenses et les classements des '
+                           'boutiques.'],
+                          ['p',
+                           'Le jeu sur navigateur fonctionne selon les mêmes principes à plus '
+                           'petite échelle : accès instantané, raisons quotidiennes de revenir et '
+                           "événements qui s'adaptent à la vraie vie. Sur GoPlayNova, cela "
+                           'signifie des jeux en ligne gratuits que vous ouvrez en quelques '
+                           'secondes — chassez et explorez dans {game:hidden-treasure|Hidden '
+                           'Treasure}, revendiquez du terrain contre des rivaux dans '
+                           '{game:territory-io-arena|Territory.io Arena}, survivez à la nuée dans '
+                           '{game:monster-survivors|Monster Survivors}, ou grandissez et piégez '
+                           'vos adversaires dans {game:snake-arena|Snake Arena}. Aucun '
+                           'téléchargement, aucun billet et aucun voyage requis, que vous jouiez '
+                           'sur Android, iPhone ou PC.'],
+                          ['h2', 'Faut-il replonger dans Pokémon GO maintenant ?'],
+                          ['p',
+                           'Si novembre vous a tenté de revenir, gérez vos attentes avec bon sens. '
+                           'Les plus gros bonus de Wild Area étaient limités dans le temps, donc '
+                           'les rencontres spécifiques et les récompenses de billet des 14 et 15 '
+                           "novembre ont disparu, et dépenser de l'argent n'est jamais nécessaire "
+                           'pour profiter de la boucle de base : marcher, capturer et combattre. '
+                           'Ce qui reste est un jeu en direct mature avec un rythme prévisible de '
+                           "journées communautaires, de raids et d'événements saisonniers, plus "
+                           'une grande base de joueurs dans la plupart des villes. Les joueurs de '
+                           "retour devraient vérifier l'onglet des événements dans le jeu, "
+                           'récupérer leurs anciens comptes avec soin et commencer gratuitement '
+                           'avant tout achat.'],
+                          ['p',
+                           'La plus grande histoire est que novembre 2026 a montré que les '
+                           "événements en direct règnent encore sur l'économie du jeu mobile, même "
+                           'dans un mois en baisse pour le marché dans son ensemble. Sensor Tower '
+                           'et AppMagic diffèrent légèrement sur le rang, comme les estimateurs le '
+                           "font, mais s'accordent sur le titre : Pokémon GO a crû le plus vite, "
+                           'et Wild Area en est la cause. Continuez à suivre notre couverture des '
+                           'tendances dans notre {articles|section articles} et le rayon '
+                           "{cat:arcade|jeux d'arcade}, et quand vous voulez une session rapide "
+                           'sans quitter la maison, les jeux en ligne gratuits de GoPlayNova sont '
+                           'prêts dans votre navigateur dès maintenant.'],
+                          ['h2', 'Pokémon GO Wild Area 2026 : questions fréquentes'],
+                          ['h3', 'Combien Pokémon GO a-t-il gagné en novembre 2026 ?'],
+                          ['p',
+                           'Les estimations tierces placent les dépenses nettes des joueurs à '
+                           "environ 49,9 millions de dollars en novembre 2026, en hausse d'environ "
+                           "110 pour cent par rapport à octobre, selon les chiffres d'AppMagic "
+                           'rapportés par PocketGamer.biz. Sensor Tower a séparément classé '
+                           'Pokémon GO premier mondial pour la croissance des revenus ce mois-là. '
+                           "Ce sont des estimations des dépenses sur l'App Store et Google Play, "
+                           'pas des chiffres officiels.'],
+                          ['h3', 'Quand et où a eu lieu Pokémon GO Wild Area 2026 ?'],
+                          ['p',
+                           'Les événements Wild Area en personne ont eu lieu à Sendai, au Japon, '
+                           "et à Mexico du 6 au 8 novembre 2026, suivis d'un événement mondial les "
+                           '14 et 15 novembre 2026 que les joueurs partout pouvaient rejoindre, '
+                           'avec du contenu gratuit et des récompenses de billet payant '
+                           'optionnelles.'],
+                          ['h3', 'Quels Pokémon figuraient dans Wild Area 2026 ?'],
+                          ['p',
+                           'Les reportages décrivent un accent sur les types Acier et Dragon, avec '
+                           'Dynamax Dialga, Palkia et Duraludon parmi les rencontres vedettes, '
+                           'plus des extras pour les détenteurs de billets comme une Étude '
+                           'spéciale et des rencontres avec les légendaires Latias et Latios.'],
+                          ['h3',
+                           'Pourquoi les revenus de Pokémon GO ont-ils crû si vite en novembre ?'],
+                          ['p',
+                           'Le calendrier Wild Area — deux festivals urbains, un événement de '
+                           'préparation et un week-end mondial avec billets payants — a concentré '
+                           'les dépenses sur quelques jours, le 14 novembre étant estimé comme le '
+                           'plus gros jour de revenus du jeu dans le mois, à environ 5,2 millions '
+                           'de dollars. Une collaboration avec Duolingo a aussi eu lieu pendant le '
+                           'mois.']]},
+          'es': {'title': 'Pokémon GO Wild Area 2026: los ingresos se duplicaron en noviembre con '
+                          'Sendai y Ciudad de México liderando un enorme regreso',
+                 'seo_title': 'Pokémon GO Wild Area 2026: ingresos de noviembre +110 %, Sendai, '
+                              'Ciudad de México y evento global | GoPlayNova',
+                 'seo_desc': 'Pokémon GO lideró el crecimiento mundial de ingresos móviles en '
+                             'noviembre de 2026 tras los eventos Wild Area de Sendai y Ciudad de '
+                             'México y un fin de semana global el 14 y 15 de noviembre. Las cifras '
+                             'y su significado.',
+                 'excerpt': 'Un juego de geolocalización de diez años acaba de firmar una de las '
+                            'mayores historias móviles de noviembre de 2026: los ingresos de '
+                            'Pokémon GO saltaron cerca de un 110 por ciento intermensual, '
+                            'impulsados por los festivales Wild Area en Japón, México y luego todo '
+                            'el mundo.',
+                 'body': [['p',
+                           'Pokémon GO firmó una de las historias destacadas del juego móvil en '
+                           'noviembre de 2026. Mientras el gasto general en App Store y Google '
+                           'Play se enfriaba, el éxito de geolocalización se movió con fuerza en '
+                           'la dirección contraria: Sensor Tower lo situó primero en el mundo por '
+                           'crecimiento de ingresos durante el mes, y las estimaciones de AppMagic '
+                           'colocan el gasto neto de los jugadores en unos 49,9 millones de '
+                           'dólares, alrededor de un 110 por ciento más que en octubre. Para los '
+                           'fans de los juegos gratis online, los juegos de Android en tendencia y '
+                           'los eventos en vivo, fue un recordatorio de que un juego familiar con '
+                           'una idea fuerte en el mundo real aún puede superar a lanzamientos más '
+                           'nuevos.'],
+                          ['p',
+                           'El motor fue Pokémon GO Wild Area 2026. Hubo ediciones presenciales en '
+                           'Sendai, Japón, y Ciudad de México del 6 al 8 de noviembre, seguidas de '
+                           'un evento global de dos días el 14 y 15 de noviembre. Esa estructura — '
+                           'festivales locales primero y luego un fin de semana mundial al que '
+                           'todos podían unirse desde casa — convirtió un evento en una historia '
+                           'de un mes entero. A continuación examinamos las cifras verificadas, lo '
+                           'que hicieron realmente los jugadores durante Wild Area, por qué las '
+                           'ciudades compiten por acoger estos encuentros y qué pueden aprender '
+                           'otros creadores de juegos, incluidos los portales de juegos de '
+                           'navegador, de la fórmula.'],
+                          ['h2',
+                           'Las cifras de noviembre de 2026: crecimiento mientras el mercado se '
+                           'enfriaba'],
+                          ['p',
+                           'El contexto hace el resultado más impresionante. Sensor Tower estimó '
+                           'el gasto mundial de los consumidores en juegos móviles en unos 6.000 '
+                           'millones de dólares en noviembre, un 3,8 por ciento menos '
+                           'intermensual, con unas 3.470 millones de descargas, un 4,5 por ciento '
+                           'menos. Roblox siguió siendo el juego móvil con más ingresos, seguido '
+                           'de Gossip Harbor y Monopoly Go. Contra ese fondo de enfriamiento, '
+                           'Pokémon GO entró en el top diez de ingresos — noveno en la '
+                           'clasificación mundial de Sensor Tower y séptimo en la tabla de '
+                           'ingresos netos de AppMagic, desde el decimoquinto en octubre — y '
+                           'lideró la tabla mundial de crecimiento de ingresos por delante de '
+                           'Honkai: Star Rail y Monster Hunter Outlanders.'],
+                          ['p',
+                           'Las cifras de AppMagic, recogidas por PocketGamer.biz, añaden detalle: '
+                           'unos 49,9 millones de dólares de gasto neto en noviembre, un aumento '
+                           'de cerca del 110 por ciento frente a octubre y cercano al nivel de '
+                           'septiembre del juego, con el 14 de noviembre — primer día global de '
+                           'Wild Area — como su día más lucrativo del mes, con unos 5,2 millones '
+                           'de dólares estimados. Son estimaciones de terceros del gasto en '
+                           'tiendas, no cuentas oficiales de la empresa, y excluyen algunas ventas '
+                           'directas al consumidor, así que trata los dólares exactos como una '
+                           'indicación de dirección. La dirección, eso sí, la confirman dos '
+                           'rastreadores independientes: noviembre perteneció al calendario de '
+                           'eventos de Pokémon GO.'],
+                          ['h2',
+                           'Qué pasó en Wild Area: Sendai, Ciudad de México y luego el mundo'],
+                          ['p',
+                           'Wild Area es el gran evento anual de Pokémon GO en el mundo real, tras '
+                           'ediciones anteriores en Japón, y 2026 lo amplió a dos ciudades '
+                           'anfitrionas a la vez. Del 6 al 8 de noviembre, los poseedores de '
+                           'entradas en Sendai y la región más amplia de Tohoku, y en Ciudad de '
+                           'México, jugaron por calles y parques reales de la mañana a la tarde, '
+                           'con jugabilidad del evento, rallies de sellos en monumentos y fondos '
+                           'de ubicación por capturas exitosas. La edición global siguió el 14 y '
+                           '15 de noviembre, precedida por un evento de preparación Into the Wild, '
+                           'con encuentros raros, combates poderosos y recompensas exclusivas, '
+                           'algunas ligadas a entradas de pago.'],
+                          ['p',
+                           'El tema dio a los coleccionistas un objetivo claro. La cobertura '
+                           'describe un enfoque en Pokémon de tipos Acero y Dragón, con Dynamax '
+                           'Dialga, Palkia y Duraludon entre los encuentros estrella, y los '
+                           'poseedores de entradas recibiendo extras como Investigación especial y '
+                           'encuentros con los Pokémon legendarios Latias y Latios. Una '
+                           'colaboración con Duolingo añadió otra capa de promoción cruzada '
+                           'durante el mes. En otras palabras, el evento mezcló participación '
+                           'gratuita, profundidad de pago opcional y un objetivo de colección por '
+                           'tiempo limitado: la receta clásica del servicio en vivo, ejecutada en '
+                           'lugares físicos además de en los teléfonos.'],
+                          ['h2',
+                           'Por qué las ciudades quieren festivales de juegos y por qué viajan los '
+                           'jugadores'],
+                          ['p',
+                           'Las ciudades anfitrionas no hacen un favor a las empresas de juegos; '
+                           'compran turismo. La prensa japonesa señaló antes del fin de semana de '
+                           'Sendai que el Wild Area del año anterior en Nagasaki atrajo unas '
+                           '420.000 asistencias en tres días, con un impacto económico estimado de '
+                           'unos 4.200 millones de yenes, mientras que el anterior Pokémon GO Fest '
+                           'de la propia Sendai en 2024 atrajo a unos 370.000 asistentes. Hoteles, '
+                           'restaurantes, trenes y tiendas sienten esa afluencia, y por eso los '
+                           'gobiernos locales ahora cortejan los eventos de juegos como antes '
+                           'cortejaban torneos deportivos y convenciones.'],
+                          ['p',
+                           'Para los jugadores, el atractivo es social tanto como mecánico. Un '
+                           'juego de geolocalización convierte un paseo en una caza compartida, y '
+                           'un festival concentra a miles de personas haciendo lo mismo en los '
+                           'mismos parques, lo que hace que intercambiar, hacer incursiones y '
+                           'conocer a otros entrenadores sea sencillo. Es un placer distinto a '
+                           'jugar solo en un sofá, y explica por qué las ediciones presenciales '
+                           'pueden coexistir con un fin de semana global online en lugar de ser '
+                           'sustituidas por él. El teléfono es el mando, pero la ciudad es el '
+                           'diseño del nivel.'],
+                          ['h2',
+                           'Qué dice el regreso sobre los juegos móviles y de navegador en 2026'],
+                          ['p',
+                           'Destacan tres lecciones para la industria en general. Primero, los '
+                           'eventos vencen al volumen bruto de contenido: un fin de semana bien '
+                           'situado con un tema claro movió los ingresos más que un mes de '
+                           'actualizaciones discretas. Segundo, el diseño híbrido gana: el mismo '
+                           'evento funcionó para viajeros en Sendai, familias en Ciudad de México '
+                           'y jugadores en casa durante los días globales. Tercero, los juegos '
+                           'viejos no son juegos terminados. Pokémon GO lleva una década de vida '
+                           'y, aun así, un calendario fuerte puede producir su mejor mes de '
+                           'crecimiento del año, igual que los títulos continuos dominan ahora las '
+                           'categorías de premios y las listas de las tiendas.'],
+                          ['p',
+                           'El juego en navegador funciona con los mismos principios a menor '
+                           'escala: acceso instantáneo, motivos diarios para volver y eventos que '
+                           'encajan en la vida real. En GoPlayNova eso significa juegos gratis '
+                           'online que abres en segundos: caza y explora en '
+                           '{game:hidden-treasure|Hidden Treasure}, reclama terreno contra rivales '
+                           'en {game:territory-io-arena|Territory.io Arena}, sobrevive a la horda '
+                           'en {game:monster-survivors|Monster Survivors} o crece y atrapa '
+                           'oponentes en {game:snake-arena|Snake Arena}. Sin descargas, sin '
+                           'entradas y sin viajes, juegues en Android, iPhone o PC.'],
+                          ['h2', '¿Deberías volver a Pokémon GO ahora?'],
+                          ['p',
+                           'Si noviembre te tentó a volver, ajusta las expectativas con sensatez. '
+                           'Los mayores bonus de Wild Area fueron por tiempo limitado, así que los '
+                           'encuentros específicos y las recompensas de entrada del 14 y 15 de '
+                           'noviembre ya pasaron, y gastar dinero nunca es necesario para '
+                           'disfrutar el bucle básico de caminar, capturar y combatir. Lo que '
+                           'queda es un juego en vivo maduro con un ritmo predecible de días de la '
+                           'comunidad, incursiones y eventos de temporada, además de una gran base '
+                           'de jugadores en la mayoría de las ciudades. Los jugadores que regresen '
+                           'deberían revisar la pestaña de eventos del juego, recuperar sus '
+                           'cuentas antiguas con cuidado y empezar gratis antes de comprar nada.'],
+                          ['p',
+                           'La historia mayor es que noviembre de 2026 mostró que los eventos en '
+                           'vivo aún gobiernan la economía del juego móvil, incluso en un mes a la '
+                           'baja para el mercado en su conjunto. Sensor Tower y AppMagic difieren '
+                           'un poco en el puesto, como hacen los estimadores, pero coinciden en el '
+                           'titular: Pokémon GO creció más rápido y Wild Area lo hizo. Sigue la '
+                           'cobertura de tendencias en nuestra {articles|sección de artículos} y '
+                           'el estante de {cat:arcade|juegos arcade}, y cuando quieras una sesión '
+                           'rápida sin salir de casa, los juegos gratis online de GoPlayNova están '
+                           'listos en tu navegador ahora mismo.'],
+                          ['h2', 'Pokémon GO Wild Area 2026: preguntas frecuentes'],
+                          ['h3', '¿Cuánto ganó Pokémon GO en noviembre de 2026?'],
+                          ['p',
+                           'Las estimaciones de terceros sitúan el gasto neto de los jugadores en '
+                           'unos 49,9 millones de dólares en noviembre de 2026, cerca de un 110 '
+                           'por ciento más que en octubre, según cifras de AppMagic recogidas por '
+                           'PocketGamer.biz. Sensor Tower situó por separado a Pokémon GO primero '
+                           'en el mundo por crecimiento de ingresos ese mes. Son estimaciones del '
+                           'gasto en App Store y Google Play, no cifras oficiales.'],
+                          ['h3', '¿Cuándo y dónde fue Pokémon GO Wild Area 2026?'],
+                          ['p',
+                           'Los eventos presenciales de Wild Area se celebraron en Sendai, Japón, '
+                           'y Ciudad de México del 6 al 8 de noviembre de 2026, seguidos de un '
+                           'evento global el 14 y 15 de noviembre de 2026 al que los jugadores de '
+                           'todo el mundo podían unirse, con contenido gratuito y recompensas de '
+                           'entrada de pago opcionales.'],
+                          ['h3', '¿Qué Pokémon aparecieron en Wild Area 2026?'],
+                          ['p',
+                           'La cobertura describe un enfoque en tipos Acero y Dragón, con Dynamax '
+                           'Dialga, Palkia y Duraludon entre los encuentros estrella, además de '
+                           'extras para poseedores de entradas como Investigación especial y '
+                           'encuentros con los legendarios Latias y Latios.'],
+                          ['h3',
+                           '¿Por qué crecieron tan rápido los ingresos de Pokémon GO en '
+                           'noviembre?'],
+                          ['p',
+                           'El calendario Wild Area — dos festivales urbanos, un evento de '
+                           'preparación y un fin de semana global con entradas de pago — concentró '
+                           'el gasto en pocos días, con el 14 de noviembre estimado como el mayor '
+                           'día de ingresos del juego en el mes, con unos 5,2 millones de dólares. '
+                           'También hubo una colaboración con Duolingo durante el mes.']]},
+          'pt': {'title': 'Pokémon GO Wild Area 2026: as receitas duplicaram em novembro, com '
+                          'Sendai e a Cidade do México a liderar um enorme regresso',
+                 'seo_title': 'Pokémon GO Wild Area 2026: receitas de novembro +110%, Sendai, '
+                              'Cidade do México e evento global | GoPlayNova',
+                 'seo_desc': 'O Pokémon GO liderou o crescimento mundial das receitas móveis em '
+                             'novembro de 2026 após os eventos Wild Area de Sendai e da Cidade do '
+                             'México e um fim de semana global a 14 e 15 de novembro. Os números e '
+                             'o seu significado.',
+                 'excerpt': 'Um jogo de geolocalização com dez anos acaba de assinar uma das '
+                            'maiores histórias móveis de novembro de 2026: as receitas do Pokémon '
+                            'GO saltaram cerca de 110 por cento em relação ao mês anterior, '
+                            'impulsionadas pelos festivais Wild Area no Japão, no México e depois '
+                            'em todo o mundo.',
+                 'body': [['p',
+                           'O Pokémon GO assinou uma das histórias em destaque do jogo móvel em '
+                           'novembro de 2026. Enquanto a despesa geral na App Store e no Google '
+                           'Play arrefecia, o sucesso de geolocalização moveu-se com força na '
+                           'direção oposta: a Sensor Tower colocou-o em primeiro lugar mundial no '
+                           'crescimento das receitas durante o mês, e as estimativas da AppMagic '
+                           'situam a despesa líquida dos jogadores em cerca de 49,9 milhões de '
+                           'dólares, aproximadamente 110 por cento acima de outubro. Para os fãs '
+                           'de jogos grátis online, jogos Android em tendência e eventos ao vivo, '
+                           'foi um lembrete de que um jogo familiar com uma ideia forte no mundo '
+                           'real ainda pode ultrapassar lançamentos mais recentes.'],
+                          ['p',
+                           'O motor foi o Pokémon GO Wild Area 2026. Houve edições presenciais em '
+                           'Sendai, no Japão, e na Cidade do México, de 6 a 8 de novembro, '
+                           'seguidas de um evento global de dois dias a 14 e 15 de novembro. Essa '
+                           'estrutura — festivais locais primeiro, depois um fim de semana mundial '
+                           'a que todos se podiam juntar a partir de casa — transformou um evento '
+                           'numa história de um mês inteiro. Abaixo examinamos os números '
+                           'verificados, o que os jogadores realmente fizeram durante o Wild Area, '
+                           'porque é que as cidades competem para acolher estes encontros e o que '
+                           'outros criadores de jogos, incluindo portais de jogos de navegador, '
+                           'podem aprender com a fórmula.'],
+                          ['h2',
+                           'Os números de novembro de 2026: crescimento enquanto o mercado '
+                           'arrefecia'],
+                          ['p',
+                           'O contexto torna o resultado mais impressionante. A Sensor Tower '
+                           'estimou a despesa mundial dos consumidores em jogos móveis em cerca de '
+                           '6,0 mil milhões de dólares em novembro, uma queda de 3,8 por cento em '
+                           'relação ao mês anterior, com cerca de 3,47 mil milhões de downloads, '
+                           'uma queda de 4,5 por cento. O Roblox continuou a ser o jogo móvel com '
+                           'mais receitas, seguido do Gossip Harbor e do Monopoly Go. Contra esse '
+                           'fundo de arrefecimento, o Pokémon GO entrou no top dez das receitas — '
+                           'nono na classificação mundial da Sensor Tower e sétimo na tabela de '
+                           'receitas líquidas da AppMagic, subindo do décimo quinto em outubro — e '
+                           'liderou a tabela mundial de crescimento das receitas à frente de '
+                           'Honkai: Star Rail e Monster Hunter Outlanders.'],
+                          ['p',
+                           'Os números da AppMagic, noticiados pelo PocketGamer.biz, acrescentam '
+                           'detalhe: cerca de 49,9 milhões de dólares de despesa líquida em '
+                           'novembro, um aumento de cerca de 110 por cento face a outubro e '
+                           'próximo do nível de setembro do jogo, com 14 de novembro — primeiro '
+                           'dia global do Wild Area — a ser o seu dia mais lucrativo do mês, com '
+                           'cerca de 5,2 milhões de dólares estimados. São estimativas de '
+                           'terceiros da despesa nas lojas, não contas oficiais da empresa, e '
+                           'excluem algumas vendas diretas ao consumidor, por isso trate os '
+                           'dólares exatos como uma indicação de direção. A direção, essa, é '
+                           'confirmada por dois observadores independentes: novembro pertenceu ao '
+                           'calendário de eventos do Pokémon GO.'],
+                          ['h2',
+                           'O que aconteceu no Wild Area: Sendai, Cidade do México, depois o '
+                           'mundo'],
+                          ['p',
+                           'O Wild Area é o grande evento anual do Pokémon GO no mundo real, após '
+                           'edições anteriores no Japão, e 2026 alargou-o a duas cidades anfitriãs '
+                           'ao mesmo tempo. De 6 a 8 de novembro, os detentores de bilhetes em '
+                           'Sendai e na região mais ampla de Tohoku, e na Cidade do México, '
+                           'jogaram por ruas e parques reais da manhã à noite, com jogabilidade do '
+                           'evento, ralis de carimbos em monumentos e fundos de localização por '
+                           'capturas bem-sucedidas. A edição global seguiu-se a 14 e 15 de '
+                           'novembro, precedida por um evento de preparação Into the Wild, com '
+                           'encontros raros, batalhas poderosas e recompensas exclusivas, algumas '
+                           'ligadas a bilhetes pagos.'],
+                          ['p',
+                           'O tema deu aos colecionadores um objetivo claro. A cobertura descreve '
+                           'um foco em Pokémon dos tipos Aço e Dragão, com Dynamax Dialga, Palkia '
+                           'e Duraludon entre os encontros de destaque, e os detentores de '
+                           'bilhetes a receberem extras como Pesquisa Especial e encontros com os '
+                           'Pokémon lendários Latias e Latios. Uma colaboração com o Duolingo '
+                           'acrescentou outra camada de promoção cruzada durante o mês. Por outras '
+                           'palavras, o evento misturou participação gratuita, profundidade paga '
+                           'opcional e um objetivo de coleção por tempo limitado — a receita '
+                           'clássica do serviço ao vivo, executada em lugares físicos além dos '
+                           'telemóveis.'],
+                          ['h2',
+                           'Porque é que as cidades querem festivais de jogos e porque viajam os '
+                           'jogadores'],
+                          ['p',
+                           'As cidades anfitriãs não fazem um favor às empresas de jogos; compram '
+                           'turismo. A imprensa japonesa notou antes do fim de semana de Sendai '
+                           'que o Wild Area do ano anterior em Nagasaki atraiu cerca de 420 000 '
+                           'participações em três dias, com um impacto económico estimado de cerca '
+                           'de 4,2 mil milhões de ienes, enquanto o anterior Pokémon GO Fest da '
+                           'própria Sendai, em 2024, atraiu cerca de 370 000 participantes. '
+                           'Hotéis, restaurantes, comboios e lojas sentem todos esse influxo, e é '
+                           'por isso que os governos locais agora cortejam eventos de jogos como '
+                           'antes cortejavam torneios desportivos e convenções.'],
+                          ['p',
+                           'Para os jogadores, o atrativo é social tanto quanto mecânico. Um jogo '
+                           'de geolocalização transforma um passeio numa caça partilhada, e um '
+                           'festival concentra milhares de pessoas a fazer o mesmo nos mesmos '
+                           'parques, o que torna trocar, fazer raids e conhecer outros treinadores '
+                           'sem esforço. É um prazer diferente de jogar sozinho num sofá, e '
+                           'explica porque é que as edições presenciais podem coexistir com um fim '
+                           'de semana global online em vez de serem substituídas por ele. O '
+                           'telemóvel é o comando, mas a cidade é o design do nível.'],
+                          ['h2', 'O que o regresso diz sobre jogos móveis e de navegador em 2026'],
+                          ['p',
+                           'Destacam-se três lições para a indústria em geral. Primeiro, os '
+                           'eventos vencem o volume bruto de conteúdo: um fim de semana bem '
+                           'colocado com um tema claro moveu as receitas mais do que um mês de '
+                           'atualizações discretas. Segundo, o design híbrido ganha — o mesmo '
+                           'evento funcionou para viajantes em Sendai, famílias na Cidade do '
+                           'México e jogadores em casa durante os dias globais. Terceiro, jogos '
+                           'velhos não são jogos acabados. O Pokémon GO tem uma década de vida e, '
+                           'mesmo assim, um calendário forte pode produzir o seu melhor mês de '
+                           'crescimento do ano, tal como os títulos contínuos dominam agora as '
+                           'categorias de prémios e as tabelas das lojas.'],
+                          ['p',
+                           'O jogo no navegador funciona com os mesmos princípios em menor escala: '
+                           'acesso instantâneo, motivos diários para voltar e eventos que encaixam '
+                           'na vida real. No GoPlayNova isso significa jogos grátis online que '
+                           'abre em segundos — cace e explore em {game:hidden-treasure|Hidden '
+                           'Treasure}, reclame terreno contra rivais em '
+                           '{game:territory-io-arena|Territory.io Arena}, sobreviva à horda em '
+                           '{game:monster-survivors|Monster Survivors} ou cresça e encurrale '
+                           'adversários em {game:snake-arena|Snake Arena}. Sem downloads, sem '
+                           'bilhetes e sem viagens, jogue em Android, iPhone ou PC.'],
+                          ['h2', 'Deve voltar ao Pokémon GO agora?'],
+                          ['p',
+                           'Se novembro o tentou a voltar, ajuste as expectativas com sensatez. Os '
+                           'maiores bónus do Wild Area foram por tempo limitado, por isso os '
+                           'encontros específicos e as recompensas de bilhete de 14 e 15 de '
+                           'novembro já passaram, e gastar dinheiro nunca é necessário para '
+                           'desfrutar do ciclo básico de caminhar, capturar e batalhar. O que fica '
+                           'é um jogo ao vivo maduro com um ritmo previsível de dias da '
+                           'comunidade, raids e eventos de época, além de uma grande base de '
+                           'jogadores na maioria das cidades. Os jogadores que regressam devem '
+                           'verificar o separador de eventos no jogo, recuperar contas antigas com '
+                           'cuidado e começar gratuitamente antes de comprar seja o que for.'],
+                          ['p',
+                           'A história maior é que novembro de 2026 mostrou que os eventos ao vivo '
+                           'ainda governam a economia do jogo móvel, mesmo num mês em queda para o '
+                           'mercado no seu conjunto. A Sensor Tower e a AppMagic diferem um pouco '
+                           'na posição, como fazem os estimadores, mas concordam no título: o '
+                           'Pokémon GO cresceu mais depressa e o Wild Area fê-lo. Continue a '
+                           'acompanhar a cobertura de tendências na nossa {articles|secção de '
+                           'artigos} e a prateleira de {cat:arcade|jogos arcade}, e quando quiser '
+                           'uma sessão rápida sem sair de casa, os jogos grátis online do '
+                           'GoPlayNova estão prontos no seu navegador agora mesmo.'],
+                          ['h2', 'Pokémon GO Wild Area 2026: perguntas frequentes'],
+                          ['h3', 'Quanto ganhou o Pokémon GO em novembro de 2026?'],
+                          ['p',
+                           'As estimativas de terceiros situam a despesa líquida dos jogadores em '
+                           'cerca de 49,9 milhões de dólares em novembro de 2026, cerca de 110 por '
+                           'cento acima de outubro, segundo números da AppMagic noticiados pelo '
+                           'PocketGamer.biz. A Sensor Tower colocou separadamente o Pokémon GO em '
+                           'primeiro lugar mundial no crescimento das receitas nesse mês. São '
+                           'estimativas da despesa na App Store e no Google Play, não números '
+                           'oficiais.'],
+                          ['h3', 'Quando e onde foi o Pokémon GO Wild Area 2026?'],
+                          ['p',
+                           'Os eventos presenciais do Wild Area decorreram em Sendai, no Japão, e '
+                           'na Cidade do México, de 6 a 8 de novembro de 2026, seguidos de um '
+                           'evento global a 14 e 15 de novembro de 2026 a que jogadores de todo o '
+                           'mundo se podiam juntar, com conteúdo gratuito e recompensas de bilhete '
+                           'pago opcionais.'],
+                          ['h3', 'Que Pokémon apareceram no Wild Area 2026?'],
+                          ['p',
+                           'A cobertura descreve um foco nos tipos Aço e Dragão, com Dynamax '
+                           'Dialga, Palkia e Duraludon entre os encontros de destaque, além de '
+                           'extras para detentores de bilhetes como Pesquisa Especial e encontros '
+                           'com os lendários Latias e Latios.'],
+                          ['h3',
+                           'Porque cresceram tão depressa as receitas do Pokémon GO em novembro?'],
+                          ['p',
+                           'O calendário Wild Area — dois festivais urbanos, um evento de '
+                           'preparação e um fim de semana global com bilhetes pagos — concentrou a '
+                           'despesa em poucos dias, com 14 de novembro estimado como o maior dia '
+                           'de receitas do jogo no mês, com cerca de 5,2 milhões de dólares. '
+                           'Também houve uma colaboração com o Duolingo durante o mês.']]}}},
+
 {'date': '2026-12-16',
  'hero': 'steam-winter-sale-2026-holiday-gaming-hero-art.webp',
  'hero_kind': 'generated',
