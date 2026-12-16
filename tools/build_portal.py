@@ -169,7 +169,7 @@ FLAGS = {
  "es": '<svg class="flag" viewBox="0 0 24 16" aria-hidden="true"><rect width="24" height="16" fill="#aa151b"/><rect y="4" width="24" height="8" fill="#f1bf00"/><rect x="5" y="6.4" width="3" height="3.6" rx=".6" fill="#aa151b"/></svg>',
  "pt": '<svg class="flag" viewBox="0 0 24 16" aria-hidden="true"><rect width="9.6" height="16" fill="#046a38"/><rect x="9.6" width="14.4" height="16" fill="#da291c"/><circle cx="9.6" cy="8" r="3.4" fill="#ffe900" stroke="#000" stroke-width=".4"/><circle cx="9.6" cy="8" r="1.7" fill="#da291c"/></svg>',
 }
-TODAY = "2026-12-13"
+TODAY = "2026-12-13"  # legacy; sitemap lastmod uses real article dates only (2026-12-16 SC audit)
 # Articles (owner order 2026-12-11): daily gaming articles A-to-Z.
 # Data lives in tools/articles_data.py; newest first.
 sys_path_added = False
@@ -2157,22 +2157,27 @@ def build_article(lang, art):
     write(from_dir + "index.html", head + "\n" + body)
 
 def build_sitemap():
+    # lastmod honesty (SC audit 2026-12-16): only claim a date we know.
+    # Articles carry their real date; listing pages change when a new
+    # article lands, so they take the newest article date. Game/legal
+    # pages omit lastmod rather than claiming a stale shared date.
+    newest = max((a.get("date", "") for a in ARTICLES), default="")
     groups = []
-    groups.append(({l: home_dir(l) for l in LANGS}, "1.0"))
-    groups.append(({l: all_games_dir(l) for l in LANGS}, "0.9"))
+    groups.append(({l: home_dir(l) for l in LANGS}, "1.0", newest))
+    groups.append(({l: all_games_dir(l) for l in LANGS}, "0.9", newest))
     for c in CAT_ORDER:
-        groups.append(({l: cat_dir(l, c) for l in LANGS}, "0.8"))
+        groups.append(({l: cat_dir(l, c) for l in LANGS}, "0.8", newest))
     for g in GAMES:
-        groups.append(({l: game_dir(l, g[0]) for l in LANGS}, "0.9"))
-    groups.append(({l: articles_dir(l) for l in LANGS}, "0.8"))
+        groups.append(({l: game_dir(l, g[0]) for l in LANGS}, "0.9", ""))
+    groups.append(({l: articles_dir(l) for l in LANGS}, "0.8", newest))
     for a in ARTICLES:
-        groups.append(({l: article_dir(l, a["slug"]) for l in LANGS}, "0.7"))
+        groups.append(({l: article_dir(l, a["slug"]) for l in LANGS}, "0.7", a.get("date", "")))
     for p in LEGAL_PAGES:
-        groups.append(({l: legal_path(l, p) for l in LANGS}, "0.4"))
+        groups.append(({l: legal_path(l, p) for l in LANGS}, "0.4", ""))
     out = ['<?xml version="1.0" encoding="UTF-8"?>',
            '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" '
            'xmlns:xhtml="http://www.w3.org/1999/xhtml">']
-    for equiv, prio in groups:
+    for equiv, prio, lastmod in groups:
         for lang in equiv:
             out.append("  <url>")
             out.append("    <loc>%s/%s</loc>" % (BASE, equiv[lang]))
@@ -2181,12 +2186,13 @@ def build_sitemap():
                            % (l, BASE, equiv[l]))
             out.append('    <xhtml:link rel="alternate" hreflang="x-default" href="%s/%s"/>'
                        % (BASE, equiv["en"]))
-            out.append("    <lastmod>%s</lastmod>" % TODAY)
+            if lastmod:
+                out.append("    <lastmod>%s</lastmod>" % lastmod)
             out.append("    <priority>%s</priority>" % prio)
             out.append("  </url>")
     out.append("</urlset>")
     write("sitemap.xml", "\n".join(out) + "\n")
-    return sum(len(e) for e, _ in groups)
+    return sum(len(e) for e, _, _ in groups)
 
 
 def build_llms():
