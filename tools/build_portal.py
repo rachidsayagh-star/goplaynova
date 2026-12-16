@@ -1902,6 +1902,40 @@ def ensure_pause(s, from_dir):
                       % (rel(from_dir, "assets/js/gpn-pause.js"), PAUSE_Q), 1)
     return s
 
+# SEO head overrides (Search Console audit 2026-12-16): Sky Petal Roll shipped
+# with a short title repeated identically in all five languages, unlike every
+# other game. Keep long, translated, keyword-rich titles + unique meta
+# descriptions; patch_game_page re-applies them so regeneration cannot revert.
+SEO_HEAD_OVERRIDE = {
+    "sky-petal-roll": {
+        'en': ('Sky Petal Roll — Free 3D Arcade Ball Game Online, 180 Levels, No Download | GoPlayNova',
+             'Play Sky Petal Roll free online: roll a glossy ball across 180 floating bridges in six sky gardens, gather crystals, leap through golden rings and dodge crimson walls. Free 3D arcade game, no download, no sign-up, on mobile and desktop.'),
+        'ar': ('Sky Petal Roll — لعبة أركيد ثلاثية الأبعاد مجانية على الإنترنت، 180 مرحلة دون تحميل | GoPlayNova',
+             'العب Sky Petal Roll مجانًا على الإنترنت: وجّه الكرة على 180 جسرًا معلّقًا في ست حدائق سماوية، واجمع البلورات واقفز عبر الحلقات الذهبية وتفادَ الجدران القرمزية. لعبة أركيد ثلاثية الأبعاد مجانية دون تحميل ودون تسجيل، على الهاتف والحاسوب.'),
+        'fr': ("Sky Petal Roll — Jeu d'arcade 3D gratuit en ligne, 180 niveaux, sans téléchargement | GoPlayNova",
+             "Jouez à Sky Petal Roll gratuitement en ligne : faites rouler la bille sur 180 ponts suspendus dans six jardins célestes, récoltez les cristaux, sautez dans les anneaux dorés et évitez les murs cramoisis. Jeu d'arcade 3D gratuit, sans téléchargement ni inscription, sur mobile et ordinateur."),
+        'es': ('Sky Petal Roll — Juego arcade 3D gratis online, 180 niveles, sin descargar | GoPlayNova',
+             'Juega a Sky Petal Roll gratis online: haz rodar la bola por 180 puentes flotantes en seis jardines celestes, recoge cristales, salta por los aros dorados y esquiva los muros carmesí. Juego arcade 3D gratis, sin descargar y sin registrarte, en móvil y ordenador.'),
+        'pt': ('Sky Petal Roll — Jogo arcade 3D grátis online, 180 níveis, sem baixar | GoPlayNova',
+             'Joga Sky Petal Roll grátis online: faz a bola rolar por 180 pontes suspensas em seis jardins celestes, colete cristais, salte pelos aros dourados e desvia dos muros carmesim. Jogo arcade 3D grátis, sem baixar e sem registo, no telemóvel e no computador.'),
+    },
+}
+
+def ensure_seo_head(s, slug, lang):
+    ov = SEO_HEAD_OVERRIDE.get(slug, {}).get(lang)
+    if not ov or "</head>" not in s:
+        return s
+    title, desc = ov
+    s = re.sub(r"<title>[^<]*</title>", "<title>" + esc(title) + "</title>", s, count=1)
+    for pat in (r'(<meta name="description" content=")[^"]*(")',
+                r'(<meta property="og:description" content=")[^"]*(")',
+                r'(<meta name="twitter:description" content=")[^"]*(")'):
+        s = re.sub(pat, lambda m: m.group(1) + esc(desc) + m.group(2), s, count=1)
+    for pat in (r'(<meta property="og:title" content=")[^"]*(")',
+                r'(<meta name="twitter:title" content=")[^"]*(")'):
+        s = re.sub(pat, lambda m: m.group(1) + esc(title) + m.group(2), s, count=1)
+    return s
+
 def patch_game_page(lang, slug):
     path = game_dir(lang, slug) + "index.html"
     from_dir = game_dir(lang, slug)
@@ -1937,7 +1971,7 @@ def patch_game_page(lang, slug):
     if "portal.js" not in s:
         s = s.replace("</body>", '<script src="%s"></script>\n</body>'
                       % (rel(from_dir, "assets/js/portal.js") + JS_Q), 1)
-    write(path, ensure_pause(ensure_fs_exit(ensure_lp_guard(ensure_favicon(ensure_ga(ensure_theme(normalize_back(s, lang, from_dir), from_dir)), from_dir))), from_dir))
+    write(path, ensure_seo_head(ensure_pause(ensure_fs_exit(ensure_lp_guard(ensure_favicon(ensure_ga(ensure_theme(normalize_back(s, lang, from_dir), from_dir)), from_dir))), from_dir), slug, lang))
 
 def patch_legal(lang, page):
     path = legal_path(lang, page)
