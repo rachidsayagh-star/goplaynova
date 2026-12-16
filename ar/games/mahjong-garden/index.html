@@ -919,7 +919,7 @@ function geom(){
   const unitX = (W - 12) / (cols + 1), unitY = (H - 12) / (rows + 1);
   let tw = unitX * 0.94, th = tw * 1.25;
   if (th > unitY * 0.96){ th = unitY * 0.96; tw = th / 1.25; }
-  const ox = (W - unitX * (cols + 1)) / 2, oy = (H - unitY * (rows + 1)) / 2;
+  const ox = (W - unitX * (cols + 2)) / 2, oy = (H - unitY * (rows + 2)) / 2; /* center tile block (border ring included) */
   return { unitX: unitX, unitY: unitY, tw: tw, th: th, ox: ox, oy: oy };
 }
 function cellCenter(gx, gy){

@@ -22,7 +22,11 @@
 #petalUI #petalGo{margin-top:12px;background:#ffcc53;color:#291943;width:85%;border-radius:30px;height:45px;box-shadow:0 4px #cf712a}
 #petalUI[hidden]{display:none}
 @media(max-height:500px){#petalUI{top:54px;padding:6px}#petalUI p{margin:3px}#petalUI #petalGo{margin:4px;height:34px}}
-@media(max-width:370px){#stage .hud{font-size:11px}#stage .hud button,#stage .hud a{width:31px;height:34px}}</style><script>(function(){try{if(localStorage.getItem('gpn-theme')==='light')document.documentElement.setAttribute('data-theme','light');}catch(e){}})();</script>
+@media(max-width:370px){#stage .hud{font-size:11px}#stage .hud button,#stage .hud a{width:31px;height:34px}}/* owner 2026-12-16: HUD must stay absolute over canvas (shared portal rule made it relative -> buttons fell below stage); normal mode scrolls to text, fullscreen locked */
+#stage .hud{position:absolute!important;top:max(10px,env(safe-area-inset-top))!important;inset-inline:2%!important;z-index:40!important}
+#petal{touch-action:pan-y}
+#stage:fullscreen #petal,#stage.expanded #petal{touch-action:none}
+</style><script>(function(){try{if(localStorage.getItem('gpn-theme')==='light')document.documentElement.setAttribute('data-theme','light');}catch(e){}})();</script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-JJ5V0YMNY5');(function(){var done=false;function load(){if(done)return;done=true;var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-JJ5V0YMNY5';document.head.appendChild(s);}function arm(){if('requestIdleCallback' in window)requestIdleCallback(load,{timeout:3000});else setTimeout(load,1500);}if(document.readyState==='complete')arm();else window.addEventListener('load',arm);['pointerdown','keydown','touchstart'].forEach(function(e){window.addEventListener(e,load,{once:true,passive:true});});})();</script>
 <link rel="preconnect" href="https://pub-4fb020d95d7547a49f4fcc62f6c7b1ce.r2.dev">
 <link rel="dns-prefetch" href="https://www.googletagmanager.com">
