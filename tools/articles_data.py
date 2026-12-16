@@ -15,7 +15,926 @@
 # Body blocks: ("h2", text) / ("p", text). Inline internal links:
 #   {game:<slug>|<label>}  {cat:<slug>|<label>}  {articles|<label>}
 # Arabic copy is Fusha (owner order). No invented statistics or fake news.
-ARTICLES = [{'slug': 'furia-cs2-major-singapore-2026-navi-final', 'date': '2026-12-16', 'hero': 'furia-cs2-major-singapore-2026-esports-arena-photo.webp', 'hero_kind': 'real', 'inline': 'furia-cs2-major-singapore-2026-trophy-celebration-art.webp', 'inline_kind': 'generated', 'inline_alt': {'en': 'Illustration of a five-player esports team in green and yellow lifting a golden trophy in a Singapore arena', 'ar': 'رسم توضيحي لفريق رياضات إلكترونية من خمسة لاعبين بالأخضر والأصفر يرفع كأسا ذهبية في ساحة بسنغافورة', 'fr': 'Illustration d’une équipe esport de cinq joueurs en vert et jaune soulevant un trophée doré dans une arène à Singapour', 'es': 'Ilustración de un equipo de esports de cinco jugadores de verde y amarillo levantando un trofeo dorado en una arena de Singapur', 'pt': 'Ilustração de uma equipa de esports de cinco jogadores de verde e amarelo a levantar um troféu dourado numa arena em Singapura'}, 'related': ['territory-io-arena', 'monster-survivors', 'nova-archery-masters', 'chess-kingdom-masters'], 'i18n': {'en': {'title': 'FURIA Beat NAVI 3-1 to Win the CS2 Major in Singapore, Brazil’s First', 'seo_title': 'FURIA Win PGL Major Singapore 2026 vs NAVI | Free Online Games News', 'seo_desc': 'FURIA beat NAVI 3-1 on 13 December to win the PGL Major Singapore 2026, Brazil’s first Counter-Strike Major. molodoy MVP, FalleN’s third title, 2.32M peak viewers — plus free online games to play now.', 'excerpt': 'FURIA defeated Natus Vincere 3-1 in the PGL Major Singapore 2026 grand final on 13 December, winning the organisation’s first Counter-Strike Major and the first ever for a Brazilian organisation, with molodoy named MVP.', 'body': [('p', 'Brazilian Counter-Strike finally has its Major. On Sunday 13 December 2026, FURIA beat Natus Vincere 3-1 in the grand final of the PGL Major Singapore 2026 at the Singapore Indoor Stadium, lifting the trophy in front of a roaring arena and millions watching online. For fans of free online games, esports and trending games alike, it was the perfect December storyline: a veteran captain completing a ten-year journey, a 21-year-old star producing one of the greatest Major performances ever, and a whole country celebrating a first title.'), ('p', 'The tournament ran from 24 November to 13 December with 32 teams and a $1.25 million prize pool, and it was the 25th Counter-Strike Major and the first held in Southeast Asia. FURIA took $500,000 for first place, NAVI earned $170,000 as runners-up, and G2 finished third after beating THE ONE 2-1 in the third-place decider earlier on finals day. Preliminary Esports Charts figures put the grand final peak at 2,324,958 concurrent viewers, reported as the third-largest Counter-Strike audience ever.'), ('h2', 'The final, map by map: Dust2, Ancient, Inferno, Cache'), ('p', 'FURIA opened on their own pick, Dust2, and immediately seized control with a 10-2 first half on the way to a 13-5 win. molodoy finished that map 21-7 with a 1.99 rating, while KSCERATO produced a famous one-against-three clutch with a single health point left. On Ancient, NAVI’s pick, FURIA still led 9-3 at half-time and closed it 13-7, with molodoy and KSCERATO each posting 21 kills and only 9 deaths. At 2-0, the trophy was one map away.'), ('p', 'NAVI refused to fold. On Inferno they took control after the break and won 13-8, their only map of the series, keeping the final alive and reminding everyone why they had reached the final without dropping a map in the playoffs, sweeping FUT Esports and G2. But Cache, returning as a Major final map for the first time since Katowice in 2015 according to reports, became a coronation: FURIA led 9-3 at the half, FalleN finished the map 18-8, and his double kill in the last round sealed a 13-4 win and the championship.'), ('h2', 'molodoy, the MVP: 77 kills and a rating for the history books'), ('p', 'Danil “molodoy” Golubenko was named the tournament MVP by HLTV after a final stat line that reads like a misprint: 77 kills against 40 deaths, a 1.52 rating and 97.8 damage per round across four maps. Across the whole event he averaged a 1.44 rating over 16 maps and collected eight player-of-the-map awards. Reports note that only donk and s1mple have ever posted a higher event rating as a Major MVP, which places the 21-year-old in the most exclusive company in Counter-Strike history.'), ('p', 'He was not alone. KSCERATO finished the final 59-39 with a 1.32 rating, including a 1.97 performance on Cache, and ended the event second in the MVP race at 1.34. FalleN went 51-49, yuurih 45-40, and the balance mattered: NAVI’s makazze led his team with 54 kills and w0nderful added 50, but FURIA had firepower everywhere. FURIA also completed the playoffs unbeaten in series terms — 3-0 in Stage 3, then Spirit 2-1, THE ONE 2-0 and NAVI 3-1, seven series without a loss and 13 maps won from 16.'), ('h2', 'FalleN’s third Major, ten years and 3,808 days later'), ('p', 'The emotional centre of the win was Gabriel “FalleN” Toledo, FURIA’s 35-year-old in-game leader. This is his third Major title, after MLG Columbus and ESL One Cologne in 2016 with the Brazilian line-up that played as Luminosity and then SK Gaming — and, fittingly, his first Major final in 2016 was also a win over NAVI. The gap between his second and third titles is 3,808 days, reported as the longest wait between two Major titles in Counter-Strike history.'), ('p', 'The redemption arc is complete in another way too. Earlier in 2026 FURIA had lost the IEM Cologne Major final 0-3 to Team Falcons, a defeat that could have defined their year. Instead, Singapore turned silver into gold, and rewarded the organisation’s two longest-serving players: KSCERATO, with FURIA for more than eight years, and yuurih, for more than nine, both won their first Major, as did YEKINDAR. FalleN had planned to retire at the end of 2026, then announced on 30 November that he would keep playing for FURIA in 2027 — so he enters next season as a reigning Major champion. The title also capped a huge FURIA season that included the Thunderpick World Championship, PGL Masters Bucharest and BLAST Rivals in Hong Kong, according to event reporting.'), ('h2', 'Why this Major matters for esports and free online games'), ('p', 'A first Major in Southeast Asia, a first Brazilian champion and a peak audience above 2.3 million show where competitive gaming is heading: global, stadium-sized and driven by storylines anyone can follow. The same December week also crowned champions in Istanbul in PUBG and PUBG Mobile, underlining how packed the esports calendar has become. For players, the lesson is simple — teamwork, map control and calm decision-making win trophies, whether the stage is Singapore or a browser tab.'), ('p', 'You can practise that competitive instinct right here with free online games that start instantly, no download and no account. Claim territory against rivals in {game:territory-io-arena|Territory.io Arena}, survive waves in {game:monster-survivors|Monster Survivors}, test your aim in {game:nova-archery-masters|Nova Archery Masters}, or slow down and out-think your opponent in {game:chess-kingdom-masters|Chess Kingdom Masters}. And keep following the {articles|GoPlayNova articles section} for every big trend in gaming this December.'), ('h2', 'Frequently asked questions about the PGL Major Singapore 2026'), ('p', 'Who won the PGL Major Singapore 2026? FURIA beat Natus Vincere (NAVI) 3-1 in the grand final on 13 December 2026 at the Singapore Indoor Stadium: Dust2 13-5, Ancient 13-7, Inferno 8-13 and Cache 13-4.'), ('p', 'Who was the MVP of the Singapore Major? molodoy of FURIA, named MVP by HLTV after 77 kills and 40 deaths in the final and a 1.44 event rating across 16 maps.'), ('p', 'How much prize money did FURIA win? FURIA took $500,000 from the $1.25 million prize pool; NAVI received $170,000 and third-placed G2 received $100,000.'), ('p', 'Why is this title historic? It is FURIA’s first Major and the first Major ever won by a Brazilian organisation. It is also FalleN’s third Major, ten years after his 2016 titles, with a record 3,808-day gap between his second and third championships.')]}, 'ar': {'title': 'فوريا تهزم نافي 3-1 وتفوز ببطولة CS2 الكبرى في سنغافورة، الأولى للبرازيل', 'seo_title': 'فوريا تفوز ببطولة PGL الكبرى سنغافورة 2026 ضد نافي | أخبار ألعاب أونلاين مجانية', 'seo_desc': 'هزمت فوريا نافي 3-1 في 13 دجنبر لتفوز ببطولة PGL الكبرى سنغافورة 2026، أول بطولة كبرى للبرازيل في كاونتر سترايك. مولودوي أفضل لاعب، واللقب الثالث لفالين، و2.32 مليون مشاهد في الذروة، إضافة إلى ألعاب أونلاين مجانية للعب الآن.', 'excerpt': 'هزمت فوريا فريق ناتوس فينسر 3-1 في نهائي بطولة PGL الكبرى سنغافورة 2026 يوم 13 دجنبر، لتحقق أول بطولة كبرى في تاريخ المنظمة وأول بطولة لمنظمة برازيلية على الإطلاق، مع تتويج مولودوي أفضل لاعب.', 'body': [('p', 'أصبح لكاونتر سترايك البرازيلية أخيرا بطولتها الكبرى. ففي يوم الأحد 13 دجنبر 2026، هزمت فوريا فريق ناتوس فينسر 3-1 في النهائي الكبير لبطولة PGL الكبرى سنغافورة 2026 في ملعب سنغافورة الداخلي، ورفعت الكأس أمام ساحة صاخبة وملايين المشاهدين عبر الإنترنت. وبالنسبة إلى محبي ألعاب أونلاين مجانية والرياضات الإلكترونية والألعاب الرائجة، كانت هذه قصة دجنبر المثالية: قائد مخضرم يكمل رحلة عشر سنوات، ونجم في الحادية والعشرين يقدم واحدا من أعظم أداءات البطولات الكبرى على الإطلاق، وبلد كامل يحتفل بلقبه الأول.'), ('p', 'أقيمت البطولة من 24 نونبر إلى 13 دجنبر بمشاركة 32 فريقا ومجموع جوائز قدره 1.25 مليون دولار، وكانت البطولة الكبرى الخامسة والعشرين في تاريخ كاونتر سترايك والأولى في جنوب شرق آسيا. حصلت فوريا على 500 ألف دولار مقابل المركز الأول، ونافي على 170 ألف دولار للوصافة، وجاء G2 ثالثا بعد فوزه على THE ONE بنتيجة 2-1 في مباراة تحديد المركز الثالث في يوم النهائي نفسه. وتشير أرقام أولية من Esports Charts إلى أن ذروة مشاهدة النهائي بلغت 2,324,958 مشاهدا متزامنا، وهو ما وُصف بأنه ثالث أكبر جمهور في تاريخ كاونتر سترايك.'), ('h2', 'النهائي خريطة بخريطة: داست2 وأينشنت وإنفيرنو وكاش'), ('p', 'بدأت فوريا على خريطتها المختارة داست2 وسيطرت فورا بشوط أول انتهى 10-2 في طريقها إلى فوز 13-5. أنهى مولودوي تلك الخريطة بـ21 قتلا مقابل 7 وفيات وتقييم 1.99، بينما قدم KSCERATO لقطة شهيرة فاز فيها وحده ضد ثلاثة وبنقطة صحة واحدة متبقية. وفي أينشنت، خريطة نافي، تقدمت فوريا أيضا 9-3 في الشوط الأول وأغلقت الخريطة 13-7، مع تسجيل كل من مولودوي وKSCERATO 21 قتلا و9 وفيات فقط. وعند 2-0، أصبحت الكأس على بعد خريطة واحدة.'), ('p', 'رفضت نافي الاستسلام، ففي إنفيرنو سيطرت بعد الاستراحة وفازت 13-8، خريطتها الوحيدة في السلسلة، وأبقت النهائي حيا وذكّرت الجميع بأنها بلغت النهائي دون خسارة أي خريطة في الأدوار الإقصائية، بعد اكتساح FUT Esports وG2. لكن كاش، العائدة خريطة نهائي في بطولة كبرى لأول مرة منذ كاتوفيتسه 2015 وفق التقارير، تحولت إلى تتويج: تقدمت فوريا 9-3 في الشوط الأول، وأنهى فالين الخريطة بـ18 قتلا مقابل 8 وفيات، وحسم قتلاه المزدوجان في الجولة الأخيرة فوزا 13-4 والبطولة.'), ('h2', 'مولودوي، أفضل لاعب: 77 قتلا وتقييم يدخل التاريخ'), ('p', 'سُمّي دانيل «مولودوي» غولوبينكو أفضل لاعب في البطولة من HLTV بعد أرقام نهائي تبدو كخطأ مطبعي: 77 قتلا مقابل 40 وفاة، وتقييم 1.52، و97.8 ضرر في الجولة عبر أربع خرائط. وعلى مستوى البطولة كاملة بلغ متوسط تقييمه 1.44 عبر 16 خريطة وحصد ثماني جوائز أفضل لاعب في الخريطة. وتشير التقارير إلى أن دونك وسيمبل فقط حققا تقييم بطولة أعلى كأفضل لاعب في بطولة كبرى، ما يضع ابن الحادية والعشرين في أرقى صحبة في تاريخ كاونتر سترايك.'), ('p', 'ولم يكن وحده، فقد أنهى KSCERATO النهائي بـ59 قتلا مقابل 39 وفاة وتقييم 1.32، منها أداء 1.97 في كاش، وحل ثانيا في سباق أفضل لاعب بتقييم 1.34 في البطولة. وحقق فالين 51-49 ويوريه 45-40، وكان التوازن حاسما: قاد ماكازي نافي بـ54 قتلا وأضاف ووندرفول 50، لكن قوة فوريا النارية كانت في كل مكان. كما أكملت فوريا الأدوار الإقصائية دون خسارة أي سلسلة: 3-0 في المرحلة الثالثة، ثم سبيريت 2-1 وTHE ONE بنتيجة 2-0 ونافي 3-1، أي سبع سلاسل دون هزيمة و13 خريطة فائزة من 16.'), ('h2', 'البطولة الكبرى الثالثة لفالين، بعد عشر سنوات و3808 أيام'), ('p', 'كان القلب العاطفي للفوز غابرييل «فالين» توليدو، قائد فوريا داخل اللعبة البالغ 35 عاما. هذا لقبه الثالث في البطولات الكبرى، بعد MLG كولومبوس وESL One كولونيا في 2016 مع التشكيلة البرازيلية التي لعبت باسم لومينوسيتي ثم SK Gaming، وكان نهائيه الأول في 2016 أيضا فوزا على نافي. والفاصل بين لقبيه الثاني والثالث هو 3808 أيام، وهو ما وُصف بأنه أطول انتظار بين لقبين كبيرين في تاريخ كاونتر سترايك.'), ('p', 'اكتملت قصة الخلاص من جهة أخرى أيضا، فقد خسرت فوريا في وقت سابق من 2026 نهائي بطولة IEM كولونيا الكبرى 0-3 أمام فريق فالكونز، وهي هزيمة كان يمكن أن تعرّف عامها. وبدلا من ذلك حولت سنغافورة الفضة إلى ذهب وكافأت أقدم لاعبي المنظمة: KSCERATO مع فوريا منذ أكثر من ثماني سنوات ويوريه منذ أكثر من تسع، فاز كل منهما بأول بطولة كبرى، وكذلك يكيندار. وكان فالين يخطط للاعتزال نهاية 2026، ثم أعلن في 30 نونبر أنه سيواصل اللعب مع فوريا في 2027، فيدخل الموسم المقبل بطلا حاليا. كما توّج اللقب موسما ضخما لفوريا شمل بطولة ثندربيك العالمية وPGL ماسترز بوخارست وBLAST رايفلز في هونغ كونغ، وفق تقارير البطولة.'), ('h2', 'لماذا تهم هذه البطولة الرياضات الإلكترونية وألعاب أونلاين المجانية'), ('p', 'أول بطولة كبرى في جنوب شرق آسيا، وأول بطل برازيلي، وجمهور ذروة تجاوز 2.3 مليون، كلها تُظهر وجهة اللعب التنافسي: عالميا، بحجم الملاعب، وتقوده قصص يستطيع الجميع متابعتها. وفي أسبوع دجنبر نفسه توّج أبطال في إسطنبول في PUBG وPUBG Mobile، ما يبرز ازدحام روزنامة الرياضات الإلكترونية. والدرس للاعبين بسيط: العمل الجماعي والسيطرة على الخريطة واتخاذ القرار بهدوء تفوز بالكؤوس، سواء كان المسرح سنغافورة أو علامة تبويب في المتصفح.'), ('p', 'يمكنك تدريب هذه الروح التنافسية هنا مع ألعاب أونلاين مجانية تبدأ فورا دون تحميل أو حساب. استول على الأراضي ضد المنافسين في {game:territory-io-arena|ساحة الأراضي}، واصمد أمام الموجات في {game:monster-survivors|الناجون من الوحوش}، واختبر تصويبك في {game:nova-archery-masters|أساتذة الرماية}، أو تمهّل وتفوق ذهنيا على خصمك في {game:chess-kingdom-masters|أساتذة مملكة الشطرنج}. وتابع {articles|قسم مقالات GoPlayNova} لكل ترند كبير في الألعاب هذا الدجنبر.'), ('h2', 'أسئلة شائعة عن بطولة PGL الكبرى سنغافورة 2026'), ('p', 'من فاز ببطولة PGL الكبرى سنغافورة 2026؟ هزمت فوريا ناتوس فينسر (نافي) 3-1 في النهائي الكبير يوم 13 دجنبر 2026 في ملعب سنغافورة الداخلي: داست2 13-5، أينشنت 13-7، إنفيرنو 8-13، كاش 13-4.'), ('p', 'من كان أفضل لاعب في بطولة سنغافورة الكبرى؟ مولودوي من فوريا، سمّته HLTV أفضل لاعب بعد 77 قتلا و40 وفاة في النهائي وتقييم 1.44 في البطولة عبر 16 خريطة.'), ('p', 'كم ربحت فوريا من الجوائز؟ حصلت فوريا على 500 ألف دولار من مجموع جوائز 1.25 مليون دولار، ونافي على 170 ألف دولار، وG2 صاحب المركز الثالث على 100 ألف دولار.'), ('p', 'لماذا هذا اللقب تاريخي؟ لأنه أول بطولة كبرى لفوريا وأول بطولة كبرى تفوز بها منظمة برازيلية على الإطلاق، وهو أيضا اللقب الثالث لفالين بعد عشر سنوات من لقبي 2016، مع فاصل قياسي قدره 3808 أيام بين بطولتيه الثانية والثالثة.')]}, 'fr': {'title': 'FURIA bat NAVI 3-1 et remporte le Major CS2 de Singapour, une première pour le Brésil', 'seo_title': 'FURIA remporte le PGL Major Singapour 2026 contre NAVI | Jeux en ligne gratuits', 'seo_desc': 'FURIA a battu NAVI 3-1 le 13 décembre pour gagner le PGL Major Singapour 2026, premier Major Counter-Strike du Brésil. molodoy MVP, troisième titre de FalleN, 2,32 M de spectateurs en pic — et des jeux en ligne gratuits.', 'excerpt': 'FURIA a battu Natus Vincere 3-1 en finale du PGL Major Singapour 2026 le 13 décembre, remportant le premier Major de l’organisation et le premier d’une organisation brésilienne, avec molodoy élu MVP.', 'body': [('p', 'Le Counter-Strike brésilien a enfin son Major. Le dimanche 13 décembre 2026, FURIA a battu Natus Vincere 3-1 en grande finale du PGL Major Singapour 2026 au Singapore Indoor Stadium, soulevant le trophée devant une arène en feu et des millions de spectateurs en ligne. Pour les fans de jeux en ligne gratuits, d’esport et de jeux tendance, c’était le scénario parfait de décembre : un capitaine vétéran au bout d’un voyage de dix ans, une star de 21 ans auteur d’une des plus grandes performances de Major, et tout un pays célébrant un premier titre.'), ('p', 'Le tournoi s’est déroulé du 24 novembre au 13 décembre avec 32 équipes et 1,25 million de dollars de prix ; c’était le 25e Major Counter-Strike et le premier en Asie du Sud-Est. FURIA a touché 500 000 dollars, NAVI 170 000 dollars, et G2 a pris la troisième place en battant THE ONE 2-1. Les chiffres préliminaires d’Esports Charts donnent un pic de 2 324 958 spectateurs simultanés en finale, présenté comme la troisième plus grande audience Counter-Strike de l’histoire.'), ('h2', 'La finale, carte par carte : Dust2, Ancient, Inferno, Cache'), ('p', 'FURIA a ouvert sur son choix, Dust2, avec une première mi-temps de 10-2 puis une victoire 13-5. molodoy a fini la carte à 21-7 avec une note de 1,99, et KSCERATO a réussi un clutch célèbre seul contre trois avec un seul point de vie. Sur Ancient, le choix de NAVI, FURIA menait encore 9-3 à la mi-temps et a conclu 13-7, molodoy et KSCERATO signant chacun 21 éliminations pour 9 morts. À 2-0, le trophée n’était plus qu’à une carte.'), ('p', 'NAVI a refusé de céder : sur Inferno, l’équipe a pris le contrôle après la pause et gagné 13-8, sa seule carte de la série, elle qui avait atteint la finale sans perdre une carte en playoffs en balayant FUT Esports et G2. Mais Cache, de retour en finale de Major pour la première fois depuis Katowice 2015 selon les reportages, est devenue un sacre : FURIA menait 9-3 à la mi-temps, FalleN a fini à 18-8, et son double élimination dans le dernier round a scellé un 13-4 et le titre.'), ('h2', 'molodoy, le MVP : 77 éliminations pour l’histoire'), ('p', 'Danil « molodoy » Golubenko a été élu MVP du tournoi par HLTV après une finale aux chiffres irréels : 77 éliminations contre 40 morts, une note de 1,52 et 97,8 dégâts par round sur quatre cartes. Sur tout l’événement, il affiche 1,44 de moyenne en 16 cartes et huit titres de joueur de la carte. Seuls donk et s1mple ont fait mieux comme MVP de Major, selon les reportages, ce qui place le joueur de 21 ans dans le cercle le plus fermé de l’histoire de Counter-Strike.'), ('p', 'Il n’était pas seul : KSCERATO a fini la finale à 59-39 avec 1,32, dont un 1,97 sur Cache, et deuxième au classement MVP du tournoi à 1,34. FalleN a fait 51-49, yuurih 45-40, et cet équilibre a compté : makazze a mené NAVI avec 54 éliminations, w0nderful en a ajouté 50, mais FURIA avait de la puissance partout. FURIA a aussi terminé les playoffs sans perdre une série : 3-0 en Stage 3, Spirit 2-1, THE ONE 2-0, NAVI 3-1, soit sept séries sans défaite et 13 cartes gagnées sur 16.'), ('h2', 'Le troisième Major de FalleN, dix ans et 3 808 jours plus tard'), ('p', 'Le cœur émotionnel du titre est Gabriel « FalleN » Toledo, le leader de FURIA âgé de 35 ans. C’est son troisième Major, après MLG Columbus et ESL One Cologne en 2016 avec l’équipe brésilienne Luminosity puis SK Gaming — et sa première finale de Major, en 2016, était déjà une victoire contre NAVI. L’écart entre son deuxième et son troisième titre est de 3 808 jours, présenté comme la plus longue attente entre deux Majors dans l’histoire de Counter-Strike.'), ('p', 'La rédemption est totale : plus tôt en 2026, FURIA avait perdu la finale du Major IEM Cologne 0-3 contre Team Falcons. Singapour a transformé l’argent en or et récompensé les deux plus anciens joueurs de l’organisation, KSCERATO (plus de huit ans) et yuurih (plus de neuf ans), champions pour la première fois, comme YEKINDAR. FalleN devait prendre sa retraite fin 2026, puis a annoncé le 30 novembre qu’il continuerait en 2027 : il abordera donc la saison prochaine en champion en titre. Le titre couronne aussi une énorme saison de FURIA, avec le Thunderpick World Championship, le PGL Masters Bucarest et BLAST Rivals à Hong Kong.'), ('h2', 'Pourquoi ce Major compte pour l’esport et les jeux en ligne gratuits'), ('p', 'Premier Major en Asie du Sud-Est, premier champion brésilien, plus de 2,3 millions de spectateurs en pic : le jeu compétitif devient mondial, digne des stades, et porté par des histoires que tout le monde peut suivre. La même semaine de décembre a aussi couronné des champions à Istanbul sur PUBG et PUBG Mobile. La leçon pour les joueurs est simple : travail d’équipe, contrôle de la carte et décisions calmes gagnent les trophées, que la scène soit Singapour ou un onglet de navigateur.'), ('p', 'Entraînez cet instinct compétitif ici avec des jeux en ligne gratuits qui démarrent instantanément, sans téléchargement ni compte. Conquérez du territoire dans {game:territory-io-arena|Territory.io Arena}, survivez aux vagues de {game:monster-survivors|Monster Survivors}, testez votre visée dans {game:nova-archery-masters|Nova Archery Masters} ou battez votre adversaire aux échecs dans {game:chess-kingdom-masters|Chess Kingdom Masters}. Et suivez la {articles|section articles de GoPlayNova} pour toutes les grandes tendances de décembre.'), ('h2', 'Questions fréquentes sur le PGL Major Singapour 2026'), ('p', 'Qui a gagné le PGL Major Singapour 2026 ? FURIA a battu Natus Vincere (NAVI) 3-1 en grande finale le 13 décembre 2026 au Singapore Indoor Stadium : Dust2 13-5, Ancient 13-7, Inferno 8-13, Cache 13-4.'), ('p', 'Qui était le MVP du Major de Singapour ? molodoy, de FURIA, élu MVP par HLTV après 77 éliminations et 40 morts en finale et une note de 1,44 sur 16 cartes.'), ('p', 'Combien FURIA a-t-elle gagné ? 500 000 dollars sur un total de 1,25 million ; NAVI a reçu 170 000 dollars et G2, troisième, 100 000 dollars.'), ('p', 'Pourquoi ce titre est-il historique ? C’est le premier Major de FURIA et le premier jamais gagné par une organisation brésilienne, et le troisième de FalleN, dix ans après 2016, avec un écart record de 3 808 jours entre son deuxième et son troisième titre.')]}, 'es': {'title': 'FURIA vence a NAVI 3-1 y gana el Major de CS2 en Singapur, el primero de Brasil', 'seo_title': 'FURIA gana el PGL Major Singapur 2026 contra NAVI | Juegos gratis online', 'seo_desc': 'FURIA venció a NAVI 3-1 el 13 de diciembre y ganó el PGL Major Singapur 2026, el primer Major de Counter-Strike para Brasil. molodoy MVP, tercer título de FalleN y 2,32 M de espectadores — más juegos gratis online.', 'excerpt': 'FURIA derrotó a Natus Vincere 3-1 en la gran final del PGL Major Singapur 2026 el 13 de diciembre, logrando el primer Major de la organización y el primero de una organización brasileña, con molodoy como MVP.', 'body': [('p', 'El Counter-Strike brasileño por fin tiene su Major. El domingo 13 de diciembre de 2026, FURIA venció a Natus Vincere 3-1 en la gran final del PGL Major Singapur 2026 en el Singapore Indoor Stadium, levantando el trofeo ante una arena entregada y millones de espectadores online. Para los fans de los juegos gratis online, los esports y los juegos en tendencia, fue la historia perfecta de diciembre: un capitán veterano completando un viaje de diez años, una estrella de 21 años con una de las mayores actuaciones en un Major y todo un país celebrando su primer título.'), ('p', 'El torneo se jugó del 24 de noviembre al 13 de diciembre con 32 equipos y 1,25 millones de dólares en premios; fue el 25.º Major de Counter-Strike y el primero en el Sudeste Asiático. FURIA se llevó 500.000 dólares, NAVI 170.000 y G2 fue tercero tras vencer 2-1 a THE ONE. Las cifras preliminares de Esports Charts sitúan el pico de la final en 2.324.958 espectadores simultáneos, la tercera mayor audiencia de Counter-Strike de la historia según los reportes.'), ('h2', 'La final, mapa a mapa: Dust2, Ancient, Inferno y Cache'), ('p', 'FURIA abrió en su elección, Dust2, con un 10-2 en la primera mitad y victoria 13-5. molodoy cerró el mapa 21-7 con un rating de 1,99, y KSCERATO firmó un clutch famoso en solitario contra tres con un solo punto de vida. En Ancient, elección de NAVI, FURIA también lideró 9-3 al descanso y cerró 13-7, con molodoy y KSCERATO sumando 21 bajas y solo 9 muertes cada uno. Con el 2-0, el trofeo quedó a un mapa.'), ('p', 'NAVI se negó a caer: en Inferno tomó el control tras el descanso y ganó 13-8, su único mapa de la serie, después de llegar a la final sin perder un mapa en playoffs barriendo a FUT Esports y G2. Pero Cache, de vuelta en una final de Major por primera vez desde Katowice 2015 según los reportes, fue una coronación: FURIA lideró 9-3, FalleN terminó 18-8 y su doble baja en la última ronda selló el 13-4 y el campeonato.'), ('h2', 'molodoy, el MVP: 77 bajas para la historia'), ('p', 'Danil «molodoy» Golubenko fue nombrado MVP del torneo por HLTV tras una final de cifras irreales: 77 bajas contra 40 muertes, rating de 1,52 y 97,8 de daño por ronda en cuatro mapas. En todo el evento promedió 1,44 en 16 mapas y sumó ocho premios al jugador del mapa. Solo donk y s1mple han logrado un rating mayor como MVP de un Major, según los reportes, lo que coloca al jugador de 21 años en el club más exclusivo de la historia de Counter-Strike.'), ('p', 'No estuvo solo: KSCERATO cerró la final 59-39 con 1,32, incluido un 1,97 en Cache, y fue segundo en la carrera por el MVP con 1,34. FalleN hizo 51-49 e yuurih 45-40, y ese equilibrio importó: makazze lideró a NAVI con 54 bajas y w0nderful añadió 50, pero FURIA tenía fuego en todas partes. FURIA además completó los playoffs sin perder una serie: 3-0 en la Fase 3, Spirit 2-1, THE ONE 2-0 y NAVI 3-1, siete series sin derrota y 13 mapas ganados de 16.'), ('h2', 'El tercer Major de FalleN, diez años y 3.808 días después'), ('p', 'El corazón emocional del título fue Gabriel «FalleN» Toledo, líder de FURIA de 35 años. Es su tercer Major, tras MLG Columbus y ESL One Cologne en 2016 con el equipo brasileño que jugó como Luminosity y luego SK Gaming, y su primera final de Major en 2016 también fue una victoria sobre NAVI. La brecha entre su segundo y tercer título es de 3.808 días, la espera más larga entre dos Majors en la historia de Counter-Strike según los reportes.'), ('p', 'La redención es completa: antes en 2026 FURIA había perdido la final del Major IEM Colonia 0-3 ante Team Falcons. Singapur convirtió la plata en oro y premió a los dos jugadores más veteranos de la organización, KSCERATO (más de ocho años) e yuurih (más de nueve), campeones por primera vez, igual que YEKINDAR. FalleN planeaba retirarse a finales de 2026, pero el 30 de noviembre anunció que seguirá en 2027, así que entrará a la próxima temporada como campeón vigente. El título coronó además una enorme temporada de FURIA, con el Thunderpick World Championship, el PGL Masters Bucarest y BLAST Rivals en Hong Kong.'), ('h2', 'Por qué este Major importa para los esports y los juegos gratis online'), ('p', 'Primer Major en el Sudeste Asiático, primer campeón brasileño y más de 2,3 millones de espectadores en el pico: el juego competitivo es global, de estadio y guiado por historias que cualquiera puede seguir. Esa misma semana de diciembre también coronó campeones en Estambul en PUBG y PUBG Mobile. La lección para los jugadores es simple: trabajo en equipo, control del mapa y decisiones con calma ganan trofeos, ya sea el escenario Singapur o una pestaña del navegador.'), ('p', 'Practica ese instinto competitivo aquí con juegos gratis online que empiezan al instante, sin descargas ni cuentas. Conquista territorio en {game:territory-io-arena|Territory.io Arena}, sobrevive a las oleadas de {game:monster-survivors|Monster Survivors}, prueba tu puntería en {game:nova-archery-masters|Nova Archery Masters} o vence a tu rival al ajedrez en {game:chess-kingdom-masters|Chess Kingdom Masters}. Y sigue la {articles|sección de artículos de GoPlayNova} para todas las grandes tendencias de diciembre.'), ('h2', 'Preguntas frecuentes sobre el PGL Major Singapur 2026'), ('p', '¿Quién ganó el PGL Major Singapur 2026? FURIA venció a Natus Vincere (NAVI) 3-1 en la gran final el 13 de diciembre de 2026 en el Singapore Indoor Stadium: Dust2 13-5, Ancient 13-7, Inferno 8-13 y Cache 13-4.'), ('p', '¿Quién fue el MVP del Major de Singapur? molodoy, de FURIA, nombrado MVP por HLTV tras 77 bajas y 40 muertes en la final y un rating de 1,44 en 16 mapas.'), ('p', '¿Cuánto dinero ganó FURIA? 500.000 dólares de un total de 1,25 millones; NAVI recibió 170.000 y G2, tercero, 100.000 dólares.'), ('p', '¿Por qué es histórico este título? Es el primer Major de FURIA y el primero ganado por una organización brasileña, y el tercero de FalleN, diez años después de 2016, con una brecha récord de 3.808 días entre su segundo y tercer campeonato.')]}, 'pt': {'title': 'FURIA vence a NAVI por 3-1 e ganha o Major de CS2 em Singapura, o primeiro do Brasil', 'seo_title': 'FURIA ganha o PGL Major Singapura 2026 contra a NAVI | Jogos grátis online', 'seo_desc': 'A FURIA venceu a NAVI por 3-1 a 13 de dezembro e ganhou o PGL Major Singapura 2026, o primeiro Major de Counter-Strike do Brasil. molodoy MVP, terceiro título de FalleN e 2,32 M de espectadores — mais jogos grátis online.', 'excerpt': 'A FURIA derrotou a Natus Vincere por 3-1 na grande final do PGL Major Singapura 2026, a 13 de dezembro, conquistando o primeiro Major da organização e o primeiro de uma organização brasileira, com molodoy eleito MVP.', 'body': [('p', 'O Counter-Strike brasileiro tem finalmente o seu Major. No domingo, 13 de dezembro de 2026, a FURIA venceu a Natus Vincere por 3-1 na grande final do PGL Major Singapura 2026, no Singapore Indoor Stadium, levantando o troféu diante de uma arena em festa e milhões de espectadores online. Para os fãs de jogos grátis online, esports e jogos em tendência, foi a história perfeita de dezembro: um capitão veterano a completar uma viagem de dez anos, uma estrela de 21 anos com uma das maiores exibições num Major e um país inteiro a celebrar o primeiro título.'), ('p', 'O torneio decorreu de 24 de novembro a 13 de dezembro, com 32 equipas e 1,25 milhões de dólares em prémios; foi o 25.º Major de Counter-Strike e o primeiro no Sudeste Asiático. A FURIA levou 500 mil dólares, a NAVI 170 mil e a G2 ficou em terceiro após vencer a THE ONE por 2-1. Os números preliminares da Esports Charts colocam o pico da final em 2.324.958 espectadores simultâneos, a terceira maior audiência de Counter-Strike de sempre, segundo as reportagens.'), ('h2', 'A final, mapa a mapa: Dust2, Ancient, Inferno e Cache'), ('p', 'A FURIA abriu na sua escolha, Dust2, com 10-2 na primeira metade e vitória por 13-5. molodoy fechou o mapa com 21-7 e rating de 1,99, e KSCERATO fez um clutch famoso sozinho contra três com um único ponto de vida. Em Ancient, escolha da NAVI, a FURIA também liderou 9-3 ao intervalo e fechou 13-7, com molodoy e KSCERATO a somarem 21 abates e apenas 9 mortes cada um. Com o 2-0, o troféu ficou a um mapa de distância.'), ('p', 'A NAVI recusou-se a cair: em Inferno assumiu o controlo após o intervalo e venceu 13-8, o seu único mapa da série, depois de chegar à final sem perder um mapa nos playoffs, varrendo FUT Esports e G2. Mas Cache, de volta a uma final de Major pela primeira vez desde Katowice 2015, segundo as reportagens, foi uma coroação: a FURIA liderou 9-3, FalleN terminou 18-8 e o seu abate duplo na última ronda selou o 13-4 e o campeonato.'), ('h2', 'molodoy, o MVP: 77 abates para a história'), ('p', 'Danil «molodoy» Golubenko foi eleito MVP do torneio pela HLTV após uma final de números irreais: 77 abates contra 40 mortes, rating de 1,52 e 97,8 de dano por ronda em quatro mapas. Em todo o evento teve média de 1,44 em 16 mapas e somou oito prémios de jogador do mapa. Só donk e s1mple conseguiram um rating maior como MVP de um Major, segundo as reportagens, o que coloca o jogador de 21 anos no clube mais exclusivo da história do Counter-Strike.'), ('p', 'Não esteve sozinho: KSCERATO fechou a final com 59-39 e 1,32, incluindo um 1,97 em Cache, e foi segundo na corrida pelo MVP com 1,34. FalleN fez 51-49 e yuurih 45-40, e esse equilíbrio contou: makazze liderou a NAVI com 54 abates e w0nderful acrescentou 50, mas a FURIA tinha poder de fogo em todo o lado. A FURIA completou ainda os playoffs sem perder uma série: 3-0 na Fase 3, Spirit 2-1, THE ONE 2-0 e NAVI 3-1, sete séries sem derrota e 13 mapas ganhos em 16.'), ('h2', 'O terceiro Major de FalleN, dez anos e 3.808 dias depois'), ('p', 'O coração emocional do título foi Gabriel «FalleN» Toledo, líder da FURIA de 35 anos. É o seu terceiro Major, depois de MLG Columbus e ESL One Cologne em 2016 com a equipa brasileira que jogou como Luminosity e depois SK Gaming, e a sua primeira final de Major, em 2016, também foi uma vitória sobre a NAVI. O intervalo entre o segundo e o terceiro título é de 3.808 dias, a espera mais longa entre dois Majors na história do Counter-Strike, segundo as reportagens.'), ('p', 'A redenção é completa: antes, em 2026, a FURIA tinha perdido a final do Major IEM Colónia por 0-3 frente à Team Falcons. Singapura transformou a prata em ouro e premiou os dois jogadores mais antigos da organização, KSCERATO (mais de oito anos) e yuurih (mais de nove), campeões pela primeira vez, tal como YEKINDAR. FalleN planeava reformar-se no fim de 2026, mas a 30 de novembro anunciou que continua em 2027, pelo que entrará na próxima época como campeão em título. O título coroou ainda uma enorme época da FURIA, com o Thunderpick World Championship, o PGL Masters Bucareste e o BLAST Rivals em Hong Kong.'), ('h2', 'Porque este Major importa para os esports e os jogos grátis online'), ('p', 'Primeiro Major no Sudeste Asiático, primeiro campeão brasileiro e mais de 2,3 milhões de espectadores no pico: o jogo competitivo é global, de estádio e guiado por histórias que qualquer pessoa pode seguir. Na mesma semana de dezembro também foram coroados campeões em Istambul no PUBG e no PUBG Mobile. A lição para os jogadores é simples: trabalho de equipa, controlo do mapa e decisões com calma ganham troféus, seja o palco Singapura ou um separador do navegador.'), ('p', 'Treina esse instinto competitivo aqui com jogos grátis online que começam de imediato, sem downloads nem contas. Conquista território em {game:territory-io-arena|Territory.io Arena}, sobrevive às vagas de {game:monster-survivors|Monster Survivors}, testa a pontaria em {game:nova-archery-masters|Nova Archery Masters} ou vence o adversário no xadrez em {game:chess-kingdom-masters|Chess Kingdom Masters}. E segue a {articles|secção de artigos da GoPlayNova} para todas as grandes tendências de dezembro.'), ('h2', 'Perguntas frequentes sobre o PGL Major Singapura 2026'), ('p', 'Quem ganhou o PGL Major Singapura 2026? A FURIA venceu a Natus Vincere (NAVI) por 3-1 na grande final, a 13 de dezembro de 2026, no Singapore Indoor Stadium: Dust2 13-5, Ancient 13-7, Inferno 8-13 e Cache 13-4.'), ('p', 'Quem foi o MVP do Major de Singapura? molodoy, da FURIA, eleito MVP pela HLTV após 77 abates e 40 mortes na final e um rating de 1,44 em 16 mapas.'), ('p', 'Quanto dinheiro ganhou a FURIA? 500 mil dólares de um total de 1,25 milhões; a NAVI recebeu 170 mil e a G2, terceira, 100 mil dólares.'), ('p', 'Porque é este título histórico? É o primeiro Major da FURIA e o primeiro ganho por uma organização brasileira, e o terceiro de FalleN, dez anos depois de 2016, com um intervalo recorde de 3.808 dias entre o segundo e o terceiro campeonato.')]}}},
+ARTICLES = [
+{'date': '2026-12-16',
+ 'hero': 'steam-winter-sale-2026-holiday-gaming-hero-art.webp',
+ 'hero_kind': 'generated',
+ 'i18n': {'ar': {'body': [('p',
+                           'تُعدّ تخفيضات Steam الشتوية 2026 محور أكبر شهر لتخفيضات الألعاب في '
+                           'السنة، ولا تأتي هذا الديسمبر وحدها. فقد أكدت Valve أن تخفيضاتها '
+                           'الشتوية تمتد من الخميس 17 ديسمبر 2026 عند الساعة العاشرة صباحا بتوقيت '
+                           'المحيط الهادئ إلى الاثنين 4 يناير 2027 في الساعة نفسها، أي ثمانية عشر '
+                           'يوما تشمل عيد الميلاد ورأس السنة وثلاث عطلات نهاية أسبوع. وحولها، تعمل '
+                           'تخفيضات Epic Games Store للعطلات بالفعل مع ألعاب غامضة مجانية، وتمتد '
+                           'تخفيضات نهاية السنة في متجر PlayStation إلى 21 ديسمبر، وتفتح Nintendo '
+                           'تخفيضات Play the Hits في متجر eShop في اليوم نفسه. ولكل من يبحث عن '
+                           'ألعاب حاسوب رخيصة وألعاب مجانية وعروض العطلات، هذه هي الروزنامة '
+                           'المهمة.'),
+                          ('p',
+                           'والتقاطع هو الخبر الحقيقي؛ ففي 21 ديسمبر، ولنحو خمس عشرة ساعة، تكون '
+                           'تخفيضات المتاجر الأربعة الكبرى عاملة في الوقت نفسه، وهو أمر نادرا ما '
+                           'يحدث بهذا الوضوح. وهذا يجعل الأسبوعين الأخيرين من 2026 فرصة نادرة '
+                           'لمقارنة اللعبة نفسها بين الحاسوب وPlayStation وSwitch قبل دفع أي مبلغ. '
+                           'في ما يلي نفصّل كل تخفيضات بتواريخها المؤكدة، والألعاب المجانية التي '
+                           'يمكنك المطالبة بها الآن، والفخاخ التي يجب تجنبها، لأن شارة نسبة كبيرة '
+                           'لا تعني دائما سعرا منخفضا حقا. وإن كانت مكتبتك ممتلئة أصلا، فتذكّر أن '
+                           'الألعاب المجانية عبر الإنترنت لا تحتاج إلى أي تخفيضات.'),
+                          ('h2',
+                           'تخفيضات Steam الشتوية 2026: المواعيد وجوائز Steam وما يمكن توقعه'),
+                          ('p',
+                           'تنشر Valve مواعيد تخفيضاتها الموسمية مسبقا عبر Steamworks لكي يخطط '
+                           'المطورون للخصومات، ونسخة 2026 مدرجة بوضوح: من 17 ديسمبر 2026 إلى 4 '
+                           'يناير 2027 عند الساعة العاشرة صباحا بتوقيت المحيط الهادئ، أي السادسة '
+                           'مساء في لندن والسابعة في باريس ومدريد. ويؤكد منشور Steam الإخباري '
+                           'النافذة نفسها. وكما في التخفيضات الأخيرة، تُحدَّد الأسعار للحدث كله لا '
+                           'عروضا يومية خاطفة، فلا حاجة إلى الشراء المتسرع في اليوم الأول؛ فالخصم '
+                           'الذي تراه في 17 ديسمبر يبقى حتى 4 يناير.'),
+                          ('p',
+                           'وتعمل التخفيضات أيضا موسما للجوائز؛ إذ يفتح التصويت في جوائز Steam '
+                           'لعام 2026 مع التخفيضات في 17 ديسمبر ويغلق في 2 يناير عند العاشرة صباحا '
+                           'بتوقيت المحيط الهادئ، حين تُعلن النتائج فورا، قبل يومين من انتهاء '
+                           'الخصومات. وعمليا، أفضل استعداد هو قائمة الأمنيات: أضف الألعاب التي '
+                           'تريدها فعلا قبل بدء التخفيضات، ثم رتّب حسب الخصم وقارن كل لعبة بأدنى '
+                           'سعر تاريخي لها لا بنسبتها. فخصم تسعين بالمئة على سعر أساسي مضخّم قد '
+                           'يكلف أكثر من خصم متواضع على لعبة مسعّرة بعدل.'),
+                          ('h2',
+                           'تخفيضات Epic Games Store للعطلات: Skull and Bones مجانا ثم ألعاب غامضة '
+                           'يومية'),
+                          ('p',
+                           'تحركت Epic أولا؛ فقد افتتحت تخفيضات العطلات يوم الخميس 10 ديسمبر 2026 '
+                           'وتمتد إلى الخميس 7 يناير 2027، أي ثمانية وعشرين يوما كاملة. والعنوان '
+                           'الأبرز هو الهدية: فقد تبيّن أن أول لعبة غامضة للعطلات هي Skull and '
+                           'Bones Deluxe Edition، لعبة حركة عن القراصنة سعرها المعتاد 39.99 '
+                           'دولارا، مجانية للمطالبة على الحاسوب حتى الساعة الحادية عشرة صباحا '
+                           'بتوقيت شرق الولايات المتحدة في 17 ديسمبر. طالب بها قبل تلك الساعة '
+                           'وتبقى في مكتبتك نهائيا حتى لو لم تثبّتها أبدا. وعلى الهاتف، منح متجر '
+                           'Epic لعبة المغامرات Horn في النافذة نفسها.'),
+                          ('p',
+                           'وما يحدث بعد ذلك هو الجزء المشوّق؛ فبيانات متجر Epic تُدرج لعبة غامضة '
+                           'ثانية تُفتح في 17 ديسمبر لأربع وعشرين ساعة فقط حتى 18 ديسمبر، وهي '
+                           'نافذة أقصر بكثير من التناوب الأسبوعي المعتاد. وهذا يوحي بقوة بعودة '
+                           'إيقاع الألعاب الغامضة اليومية الذي استخدمته Epic في مواسم عطلات سابقة، '
+                           'وإن لم تؤكد رسميا عدد الألعاب المقبلة أو موعد انتهاء السلسلة. '
+                           'والاستراتيجية الآمنة بسيطة: تفقّد المتجر كل يوم ابتداء من 17 ديسمبر، '
+                           'وطالب بكل لعبة مجانية قبل إغلاق نافذتها، وفعّل التحقق بخطوتين الذي '
+                           'تشترطه Epic للمطالبة. ومن الخصومات المبكرة التي رصدتها الصحافة '
+                           'Ghostrunner 2 بخصم ثمانين بالمئة وMonument Valley بخصم خمسة وستين '
+                           'بالمئة.'),
+                          ('h2', 'تخفيضات PlayStation لنهاية السنة وPlay the Hits من Nintendo'),
+                          ('p',
+                           'ولاعبو المنصات المنزلية ليسوا خارج الصورة؛ فتخفيضات نهاية السنة في '
+                           'متجر PlayStation، العاملة منذ 30 نوفمبر، تمتد إلى الاثنين 21 ديسمبر، '
+                           'بخصومات مُبلَّغ عنها تصل إلى ثمانين بالمئة عبر آلاف ألعاب PS5 وPS4، '
+                           'إلى جانب مجموعة Games for Less لألعاب دون عشرين دولارا. ومن أبرز ما '
+                           'أُبلغ عنه Final Fantasy VII Rebirth بسعر 7.49 دولارات وDead Island 2 '
+                           'بسعر 4.99 دولارات في المتجر الأمريكي. وتحذير واحد مهم: لا تنتهي كل '
+                           'العروض في 21 ديسمبر، إذ أُغلق بعضها مبكرا في 14 ديسمبر. اقرأ دائما '
+                           'تاريخ الانتهاء في صفحة اللعبة نفسها قبل افتراض أن مهلة اللافتة تنطبق '
+                           'عليها.'),
+                          ('p',
+                           'أما Nintendo فتلعب على المدى الطويل؛ فتخفيضات Play the Hits في متجر '
+                           'eShop، المعلنة في 7 ديسمبر، تفتح الاثنين 21 ديسمبر عند التاسعة صباحا '
+                           'بتوقيت المحيط الهادئ وتمتد إلى الأحد 3 يناير 2027 عند الحادية عشرة '
+                           'وتسع وخمسين دقيقة ليلا بالتوقيت نفسه، فتشمل عطلة الأعياد كلها. ولم '
+                           'تنشر Nintendo بعد قائمة الألعاب المخفّضة أو حجم الخصومات، والتواريخ '
+                           'المؤكدة صادرة عن Nintendo of America، فعلى اللاعبين في أوروبا وغيرها '
+                           'تفقّد متجرهم الإقليمي. أما Xbox فلم تكن قد أعلنت تخفيضات عطلات باسم '
+                           'محدد حين فُحصت روزنامات ديسمبر في 8 ديسمبر، معتمدة بدلا من ذلك على '
+                           'عروض أسبوعية، وهو سبب آخر للمقارنة قبل الشراء.'),
+                          ('h2', 'كيف تتسوق في تخفيضات ديسمبر دون إهدار المال'),
+                          ('p',
+                           'تكافئ التخفيضات الأربعة المتقاطعة الصبر وتعاقب الاندفاع. أولا، طالب '
+                           'بكل ما هو مجاني قبل إنفاق أي مبلغ؛ فألعاب Epic الغامضة لا تكلف شيئا '
+                           'وتنتهي أسرع من غيرها. ثانيا، قارن اللعبة نفسها بين المتاجر، فقد تكون '
+                           'أرخص في Epic منها في Steam، أو مشمولة في اشتراك تدفع ثمنه أصلا. ثالثا، '
+                           'تحقق من النسخة التي تشتريها؛ فالحزم الفاخرة وتذاكر المواسم والإضافات '
+                           'تُخفَّض غالبا على حدة، وقد تصبح اللعبة الأساسية الأرخص هي الخيار '
+                           'الغالي بعد إضافة المحتوى الذي تريده. رابعا، كن صادقا بشأن مكتبتك '
+                           'المتراكمة؛ فاللعبة المشتراة بخصم ثمانين بالمئة ولا تُلعب أبدا ليست '
+                           'توفيرا.'),
+                          ('p',
+                           'وأخيرا، تذكّر البديل المجاني الذي لا ينتهي موسمه أبدا؛ فقد أصبح اللعب '
+                           'في المتصفح بهدوء أسهل طريقة للعب فورا على أي جهاز، دون تنزيلات أو '
+                           'حسابات أو مواعيد نهائية للتخفيضات. وبين تفقّد صفحات المتاجر، يمكنك '
+                           'الدخول إلى {cat:puzzle|ألعاب ألغاز مجانية} مثل {game:jewel-quest|Jewel '
+                           'Quest}، أو جولة سريعة في {game:solitaire-royal|Solitaire Royal}، أو رف '
+                           '{cat:strategy|ألعاب الاستراتيجية} مع {game:tower-defense-kingdom|Tower '
+                           'Defense Kingdom}، وكلها ألعاب مجانية عبر الإنترنت تبدأ في ثوانٍ على '
+                           'الهاتف أو الحاسوب. التخفيضات لبناء مكتبة، والمتصفح للعب الآن.'),
+                          ('h2', 'لماذا تهم تخفيضات ديسمبر صناعة الألعاب إلى هذا الحد'),
+                          ('p',
+                           'ربع العطلات هو الفترة التي تحقق فيها صناعة الألعاب حصة غير متناسبة من '
+                           'أموالها؛ إذ تُفتح المنصات والحواسيب الجديدة، وتُستبدل بطاقات الهدايا، '
+                           'ويملك اللاعبون أمسيات طويلة لملئها، فيتنافس كل صاحب منصة على المحفظة '
+                           'نفسها في الأسابيع الثلاثة نفسها. وهذا التنافس هو بالضبط سبب وجود '
+                           'الألعاب الغامضة المجانية؛ فـEpic تمنح لعبة بسعر 39.99 دولارا لا كرما '
+                           'بل لجذب اللاعبين إلى متجرها حيث سيبقى بعضهم وينفق. وترد Steam '
+                           'بالجوائز، وPlayStation بخصومات عميقة على الكتالوج، وNintendo بتخفيضات '
+                           'موقوتة لأصحاب Switch الجدد.'),
+                          ('p',
+                           'وبالنسبة إلى اللاعبين، النتيجة أخبار جيدة حقا ما دام الإنفاق مدروسا. '
+                           'ويصف المحللون بانتظام سوق الألعاب العالمية بأنها تساوي مئات مليارات '
+                           'الدولارات سنويا، وتخفيضات ديسمبر إحدى المحركات الرئيسة وراء تلك '
+                           'المجاميع. تعامل مع الأسابيع الثلاثة المقبلة كقائمة طعام لا كعدّ '
+                           'تنازلي: دوّن التواريخ، وطالب بالألعاب المجانية، وقارن الأسعار بين '
+                           'المتاجر الأربعة، واحتفظ ببعض {articles|مقالات الألعاب} للترند المقبل. '
+                           'فأفضل صفقة في ديسمبر 2026 هي اللعبة التي تلعبها فعلا، ويُفضّل أن تكون '
+                           'مشتراة بسعر رخيص، أو الأفضل مجانا.'),
+                          ('h2', 'تخفيضات ألعاب ديسمبر 2026: الأسئلة الشائعة'),
+                          ('h3', 'متى تبدأ تخفيضات Steam الشتوية 2026 ومتى تنتهي؟'),
+                          ('p',
+                           'تبدأ تخفيضات Steam الشتوية 2026 يوم الخميس 17 ديسمبر 2026 عند الساعة '
+                           'العاشرة صباحا بتوقيت المحيط الهادئ وتنتهي الاثنين 4 يناير 2027 في '
+                           'الساعة نفسها، وفق روزنامة Steamworks من Valve ومنشور Steam الإخباري. '
+                           'ويمتد التصويت في جوائز Steam من 17 ديسمبر إلى 2 يناير.'),
+                          ('h3', 'ما المجاني الآن في متجر Epic Games Store؟'),
+                          ('p',
+                           'لعبة Skull and Bones Deluxe Edition مجانية للمطالبة على الحاسوب حتى '
+                           'الساعة الحادية عشرة صباحا بتوقيت شرق الولايات المتحدة في 17 ديسمبر '
+                           '2026. ثم تُفتح لعبة غامضة ثانية لأربع وعشرين ساعة، وتمتد تخفيضات Epic '
+                           'للعطلات نفسها إلى 7 يناير 2027.'),
+                          ('h3', 'متى تعمل تخفيضات PlayStation وNintendo؟'),
+                          ('p',
+                           'تمتد تخفيضات نهاية السنة في متجر PlayStation إلى 21 ديسمبر 2026، وإن '
+                           'انتهت بعض العروض الفردية في 14 ديسمبر. وتمتد تخفيضات Play the Hits في '
+                           'متجر Nintendo eShop من 21 ديسمبر 2026 إلى 3 يناير 2027 وفق التواريخ '
+                           'الأمريكية المؤكدة.'),
+                          ('h3', 'أي تخفيضات ديسمبر تقدم أفضل العروض؟'),
+                          ('p',
+                           'يعتمد ذلك على اللعبة؛ فـEpic لا تُنافس في الألعاب المجانية، وSteam '
+                           'يقدم عادة أعمق كتالوج للحاسوب، وPlayStation يخفض حصريات المنصات بقوة، '
+                           'وNintendo نادرا ما تخفض ألعابها خارج تخفيضات مثل Play the Hits. وفي 21 '
+                           'ديسمبر تتقاطع التخفيضات الأربعة، فقارن اللعبة نفسها في كل مكان قبل '
+                           'الدفع.')],
+                 'excerpt': 'تحوّل ديسمبر 2026 إلى سباق تخفيضات بين أربعة متاجر: Steam وEpic '
+                            'وPlayStation وNintendo تخفض الأسعار في وقت واحد، مع ألعاب غامضة '
+                            'مجانية فوق ذلك. إليك كل التواريخ المؤكدة وكيف تتسوق بذكاء.',
+                 'seo_desc': 'تنطلق تخفيضات Steam الشتوية 2026 من 17 ديسمبر إلى 4 يناير، وتمنح '
+                             'Epic لعبة Skull and Bones Deluxe مجانا حتى 17 ديسمبر، وتتقاطع عروض '
+                             'PlayStation وNintendo في 21 ديسمبر. كل التواريخ هنا.',
+                 'seo_title': 'مواعيد تخفيضات Steam الشتوية 2026 وألعاب Epic المجانية وعروض '
+                              'PlayStation وNintendo | GoPlayNova',
+                 'title': 'تخفيضات Steam الشتوية 2026 وتخفيضات Epic: كل عروض ألعاب ديسمبر والألعاب '
+                          'المجانية والتواريخ'},
+          'en': {'body': [('p',
+                           'The Steam Winter Sale 2026 is the centrepiece of the biggest gaming '
+                           'sales month of the year, and this December it does not arrive alone. '
+                           'Valve has confirmed that its winter sale runs from Thursday 17 '
+                           'December 2026 at 10 a.m. Pacific time until Monday 4 January 2027 at '
+                           'the same hour — eighteen days covering Christmas, New Year and three '
+                           'weekends. Around it, the Epic Games Store Holiday Sale is already live '
+                           'with free mystery games, the PlayStation Store End of Year Discounts '
+                           'run until 21 December, and Nintendo opens its Play the Hits eShop sale '
+                           'the same day. For anyone hunting cheap PC games, free games and '
+                           'holiday deals, this is the calendar that matters.'),
+                          ('p',
+                           'The overlap is the story. On 21 December, for roughly fifteen hours, '
+                           'all four big storefront sales are live at the same time — something '
+                           'that rarely happens so cleanly. That makes the last two weeks of 2026 '
+                           'a rare chance to compare the same game across PC, PlayStation and '
+                           'Switch before paying anything. Below we break down each sale with its '
+                           'confirmed dates, the free games you can claim right now, and the traps '
+                           'to avoid, because a big percentage badge does not always mean a '
+                           'genuinely low price. And if your backlog is already full, remember '
+                           'that free online games need no sale at all.'),
+                          ('h2', 'Steam Winter Sale 2026: dates, Steam Awards and what to expect'),
+                          ('p',
+                           'Valve publishes its seasonal sale dates in advance through Steamworks '
+                           'so developers can plan discounts, and the 2026 edition is listed '
+                           'plainly: 17 December 2026 to 4 January 2027 at 10 a.m. Pacific, which '
+                           "is 6 p.m. in London and 7 p.m. in Paris and Madrid. Steam's own news "
+                           'post confirms the same window. As with recent Steam sales, prices are '
+                           'set for the whole event rather than rotating daily flash deals, so '
+                           'there is no need to panic-buy on day one — the discount you see on 17 '
+                           'December is the discount that stays until 4 January.'),
+                          ('p',
+                           'The sale doubles as awards season. Voting in the 2026 Steam Awards '
+                           'opens with the sale on 17 December and closes on 2 January at 10 a.m. '
+                           'Pacific, when winners are announced immediately, two days before the '
+                           'discounts end. Practically, the smart preparation is your wishlist: '
+                           'add the games you actually want before the sale starts, then sort by '
+                           'discount and check each title against its historical low price rather '
+                           'than its percentage. A 90 percent cut on an inflated base price can '
+                           'still cost more than a modest cut on a fairly priced game.'),
+                          ('h2',
+                           'Epic Games Store Holiday Sale: Skull and Bones free, then daily '
+                           'mystery games'),
+                          ('p',
+                           'Epic moved first. Its Holiday Sale opened on Thursday 10 December 2026 '
+                           'and runs until Thursday 7 January 2027, a full twenty-eight days. The '
+                           'headline is the giveaway: the first holiday mystery game turned out to '
+                           'be Skull and Bones Deluxe Edition, a pirate action game with a regular '
+                           'price of $39.99, free to claim on PC until 11 a.m. Eastern on 17 '
+                           'December. Claim it before that hour and it stays in your library '
+                           "permanently, even if you never install it. On mobile, Epic's store has "
+                           'been giving away the action adventure Horn in the same window.'),
+                          ('p',
+                           "What happens next is the interesting part. Epic's store data lists a "
+                           'second mystery game unlocking on 17 December for only twenty-four '
+                           'hours, until 18 December — a much shorter window than the usual weekly '
+                           'rotation. That strongly suggests a return to the daily mystery game '
+                           'rhythm Epic has used in past holiday seasons, although Epic has not '
+                           'officially confirmed how many games will follow or when the run ends. '
+                           'The safe strategy is simple: check the store every day from 17 '
+                           'December, claim each free game before its window closes, and enable '
+                           'two-factor authentication, which Epic requires for claiming. Early '
+                           'sale discounts spotted by the press include Ghostrunner 2 at 80 '
+                           'percent off and Monument Valley at 65 percent off.'),
+                          ('h2', 'PlayStation End of Year Discounts and Nintendo Play the Hits'),
+                          ('p',
+                           'Console players are not left out. The PlayStation Store End of Year '
+                           'Discounts, live since 30 November, run until Monday 21 December, with '
+                           'reductions reported up to 80 percent across thousands of PS5 and PS4 '
+                           'games, alongside a Games for Less collection of titles under $20. '
+                           'Reported highlights include Final Fantasy VII Rebirth at $7.49 and '
+                           'Dead Island 2 at $4.99 in the US store. One warning matters: not every '
+                           'listing ends on 21 December, because some offers in the collection '
+                           'closed earlier, on 14 December. Always read the end date on the '
+                           'individual game page before assuming you have until the banner '
+                           'deadline.'),
+                          ('p',
+                           'Nintendo plays the long game. Its Play the Hits eShop sale, announced '
+                           'on 7 December, opens on Monday 21 December at 9 a.m. Pacific and runs '
+                           'until Sunday 3 January 2027 at 11:59 p.m. Pacific, covering the whole '
+                           'holiday break. Nintendo has not yet published the list of discounted '
+                           'games or the size of the cuts, and the confirmed dates come from '
+                           'Nintendo of America, so players in Europe and elsewhere should check '
+                           'their regional store. Xbox, by contrast, had not announced a named '
+                           'holiday sale when the December calendars were checked on 8 December, '
+                           'relying instead on weekly store deals — another reason to compare '
+                           'before buying.'),
+                          ('h2', 'How to shop the December sales without wasting money'),
+                          ('p',
+                           'Four overlapping sales reward patience and punish impulse. First, '
+                           "claim everything free before spending anything: Epic's mystery games "
+                           'cost nothing and expire fastest. Second, compare the same title across '
+                           'stores, because a game discounted on Steam may be cheaper on Epic, or '
+                           'included in a subscription you already pay for. Third, check what '
+                           'edition you are buying — deluxe bundles, season passes and DLC are '
+                           'often discounted separately, and the cheapest base game can become the '
+                           'expensive option once the content you want is added. Fourth, be honest '
+                           'about your backlog: a game bought at 80 percent off and never played '
+                           'is not a saving.'),
+                          ('p',
+                           'Finally, remember the free alternative that never goes out of season. '
+                           'Browser gaming has quietly become the easiest way to play instantly on '
+                           'any device, with no downloads, accounts or sale deadlines. Between '
+                           'checking store pages, you can jump into {cat:puzzle|free puzzle games} '
+                           'like {game:jewel-quest|Jewel Quest}, a quick round of '
+                           '{game:solitaire-royal|Solitaire Royal}, or the {cat:strategy|strategy '
+                           'games} shelf with {game:tower-defense-kingdom|Tower Defense Kingdom} — '
+                           'all free online games that start in seconds on phone or PC. The sales '
+                           'are for building a library; the browser is for playing right now.'),
+                          ('h2', 'Why December sales matter so much to the games industry'),
+                          ('p',
+                           'The holiday quarter is when the games business makes a '
+                           'disproportionate share of its money. New consoles and PCs are '
+                           'unwrapped, gift cards are redeemed, and players have long evenings to '
+                           'fill, so every platform holder fights for the same wallet in the same '
+                           'three weeks. That competition is exactly why free mystery games exist: '
+                           'Epic gives away a $39.99 game not out of generosity but to pull '
+                           'players into its store, where some will stay and spend. Steam answers '
+                           'with the Awards, PlayStation with deep catalogue cuts, and Nintendo '
+                           'with a sale timed for new Switch owners.'),
+                          ('p',
+                           'For players, the result is genuinely good news, as long as the '
+                           'spending stays deliberate. Analysts regularly describe the global '
+                           'games market as worth hundreds of billions of dollars a year, and '
+                           'December discounts are one of the main engines behind those totals. '
+                           'Treat the next three weeks like a menu rather than a countdown: note '
+                           'the dates, claim the free games, compare prices across the four '
+                           'stores, and keep a few {articles|gaming articles} bookmarked for the '
+                           'next trend. The best deal of December 2026 is the game you actually '
+                           'play — ideally bought cheap, or better yet, free.'),
+                          ('h2', 'December 2026 game sales: frequently asked questions'),
+                          ('h3', 'When does the Steam Winter Sale 2026 start and end?'),
+                          ('p',
+                           'The Steam Winter Sale 2026 starts on Thursday 17 December 2026 at 10 '
+                           'a.m. Pacific time and ends on Monday 4 January 2027 at 10 a.m. '
+                           "Pacific, according to Valve's Steamworks calendar and Steam's own news "
+                           'post. Steam Awards voting runs from 17 December to 2 January.'),
+                          ('h3', 'What is free on the Epic Games Store right now?'),
+                          ('p',
+                           'Skull and Bones Deluxe Edition is free to claim on PC until 11 a.m. '
+                           'Eastern on 17 December 2026. A second mystery game then unlocks for '
+                           "twenty-four hours, and Epic's Holiday Sale itself runs until 7 January "
+                           '2027.'),
+                          ('h3', 'When do the PlayStation and Nintendo sales run?'),
+                          ('p',
+                           'The PlayStation Store End of Year Discounts run until 21 December '
+                           "2026, although some individual offers ended on 14 December. Nintendo's "
+                           'Play the Hits eShop sale runs from 21 December 2026 to 3 January 2027 '
+                           'in the confirmed US dates.'),
+                          ('h3', 'Which December sale has the best deals?'),
+                          ('p',
+                           'It depends on the game. Epic is unbeatable for free titles, Steam '
+                           'usually has the deepest PC catalogue, PlayStation cuts console '
+                           'exclusives hardest, and Nintendo rarely discounts its own games '
+                           'outside sales like Play the Hits. On 21 December all four sales '
+                           'overlap, so compare the same game everywhere before paying.')],
+                 'excerpt': 'December 2026 has turned into a four-store sale marathon: Steam, '
+                            'Epic, PlayStation and Nintendo all discount at once, with free '
+                            'mystery games on top. Here is every confirmed date and how to shop '
+                            'smart.',
+                 'seo_desc': 'Steam Winter Sale 2026 runs 17 December to 4 January, Epic gives '
+                             'away Skull and Bones Deluxe free until 17 December, and PlayStation '
+                             'and Nintendo sales overlap on 21 December. All dates inside.',
+                 'seo_title': 'Steam Winter Sale 2026 Dates, Epic Free Mystery Games, PS and '
+                              'Nintendo Sales | GoPlayNova',
+                 'title': 'Steam Winter Sale 2026 and Epic Holiday Sale: Every December Game Sale, '
+                          'Free Game and Date'},
+          'es': {'body': [('p',
+                           'Las rebajas de invierno de Steam 2026 son la pieza central del mayor '
+                           'mes de ofertas del año, y este diciembre no llegan solas. Valve ha '
+                           'confirmado que sus rebajas de invierno van del jueves 17 de diciembre '
+                           'de 2026 a las 10:00, hora del Pacífico, al lunes 4 de enero de 2027 a '
+                           'la misma hora: dieciocho días que cubren Navidad, Año Nuevo y tres '
+                           'fines de semana. A su alrededor, las rebajas navideñas de Epic Games '
+                           'Store ya están activas con juegos misteriosos gratis, los descuentos '
+                           'de fin de año de PlayStation Store duran hasta el 21 de diciembre y '
+                           'Nintendo abre sus rebajas Play the Hits en la eShop ese mismo día. '
+                           'Para quien busque juegos de PC baratos, juegos gratis y ofertas '
+                           'navideñas, este es el calendario que importa.'),
+                          ('p',
+                           'El solapamiento es la noticia. El 21 de diciembre, durante unas quince '
+                           'horas, las cuatro grandes tiendas estarán en rebajas al mismo tiempo, '
+                           'algo que rara vez ocurre con tanta claridad. Eso convierte las dos '
+                           'últimas semanas de 2026 en una ocasión poco común de comparar el mismo '
+                           'juego en PC, PlayStation y Switch antes de pagar nada. A continuación '
+                           'desglosamos cada oferta con sus fechas confirmadas, los juegos gratis '
+                           'que puedes reclamar ahora mismo y las trampas que debes evitar, porque '
+                           'una insignia de porcentaje enorme no siempre significa un precio '
+                           'realmente bajo. Y si tu lista de pendientes ya está llena, recuerda '
+                           'que los juegos gratis online no necesitan ninguna rebaja.'),
+                          ('h2',
+                           'Rebajas de invierno de Steam 2026: fechas, premios Steam y qué '
+                           'esperar'),
+                          ('p',
+                           'Valve publica las fechas de sus rebajas de temporada con antelación a '
+                           'través de Steamworks para que los desarrolladores planifiquen los '
+                           'descuentos, y la edición de 2026 figura con claridad: del 17 de '
+                           'diciembre de 2026 al 4 de enero de 2027 a las 10:00, hora del '
+                           'Pacífico, es decir, las 18:00 en Londres y las 19:00 en París y '
+                           'Madrid. La propia publicación de noticias de Steam confirma la misma '
+                           'ventana. Como en las rebajas recientes, los precios se fijan para todo '
+                           'el evento en lugar de ofertas relámpago diarias, así que no hace falta '
+                           'comprar con pánico el primer día: el descuento que ves el 17 de '
+                           'diciembre se mantiene hasta el 4 de enero.'),
+                          ('p',
+                           'Las rebajas también son temporada de premios. La votación de los '
+                           'Premios Steam 2026 abre con las rebajas el 17 de diciembre y cierra el '
+                           '2 de enero a las 10:00, hora del Pacífico, cuando los ganadores se '
+                           'anuncian de inmediato, dos días antes de que terminen los descuentos. '
+                           'En la práctica, la mejor preparación es tu lista de deseos: añade los '
+                           'juegos que de verdad quieres antes de que empiecen, luego ordena por '
+                           'descuento y compara cada título con su precio mínimo histórico en '
+                           'lugar de con su porcentaje. Una rebaja del 90 por ciento sobre un '
+                           'precio base inflado puede costar más que una rebaja modesta sobre un '
+                           'juego con precio justo.'),
+                          ('h2',
+                           'Rebajas navideñas de Epic Games Store: Skull and Bones gratis y luego '
+                           'juegos misteriosos diarios'),
+                          ('p',
+                           'Epic se movió primero. Sus rebajas navideñas abrieron el jueves 10 de '
+                           'diciembre de 2026 y duran hasta el jueves 7 de enero de 2027, '
+                           'veintiocho días completos. El titular es el regalo: el primer juego '
+                           'misterioso navideño resultó ser Skull and Bones Deluxe Edition, un '
+                           'juego de acción de piratas con precio habitual de 39,99 dólares, '
+                           'gratis para reclamar en PC hasta las 11:00, hora del Este, del 17 de '
+                           'diciembre. Reclámalo antes de esa hora y quedará en tu biblioteca para '
+                           'siempre, aunque nunca lo instales. En móvil, la tienda de Epic ha '
+                           'estado regalando la aventura de acción Horn en la misma ventana.'),
+                          ('p',
+                           'Lo que viene después es la parte interesante. Los datos de la tienda '
+                           'de Epic muestran un segundo juego misterioso que se desbloquea el 17 '
+                           'de diciembre por solo veinticuatro horas, hasta el 18 de diciembre, '
+                           'una ventana mucho más corta que la rotación semanal habitual. Eso '
+                           'sugiere con fuerza un regreso al ritmo diario de juegos misteriosos '
+                           'que Epic ha usado en temporadas navideñas anteriores, aunque Epic no '
+                           'ha confirmado oficialmente cuántos juegos seguirán ni cuándo termina '
+                           'la serie. La estrategia segura es sencilla: revisa la tienda cada día '
+                           'desde el 17 de diciembre, reclama cada juego gratis antes de que '
+                           'cierre su ventana y activa la autenticación en dos pasos, que Epic '
+                           'exige para reclamar. Entre los primeros descuentos detectados por la '
+                           'prensa están Ghostrunner 2 con un 80 por ciento y Monument Valley con '
+                           'un 65 por ciento.'),
+                          ('h2',
+                           'Descuentos de fin de año de PlayStation y Play the Hits de Nintendo'),
+                          ('p',
+                           'Los jugadores de consola no quedan fuera. Los descuentos de fin de año '
+                           'de PlayStation Store, activos desde el 30 de noviembre, duran hasta el '
+                           'lunes 21 de diciembre, con reducciones reportadas de hasta el 80 por '
+                           'ciento en miles de juegos de PS5 y PS4, junto a una colección Games '
+                           'for Less de títulos por menos de 20 dólares. Entre lo más destacado '
+                           'reportado están Final Fantasy VII Rebirth a 7,49 dólares y Dead Island '
+                           '2 a 4,99 dólares en la tienda estadounidense. Una advertencia importa: '
+                           'no todas las ofertas terminan el 21 de diciembre, porque algunas '
+                           'cerraron antes, el 14 de diciembre. Lee siempre la fecha de fin en la '
+                           'página del propio juego antes de suponer que la fecha del banner se '
+                           'aplica.'),
+                          ('p',
+                           'Nintendo juega a largo plazo. Sus rebajas Play the Hits en la eShop, '
+                           'anunciadas el 7 de diciembre, abren el lunes 21 de diciembre a las '
+                           '9:00, hora del Pacífico, y duran hasta el domingo 3 de enero de 2027 a '
+                           'las 23:59, en la misma zona, cubriendo todas las vacaciones. Nintendo '
+                           'aún no ha publicado la lista de juegos rebajados ni el tamaño de los '
+                           'recortes, y las fechas confirmadas proceden de Nintendo of America, '
+                           'así que los jugadores de Europa y otros lugares deben revisar su '
+                           'tienda regional. Xbox, en cambio, no había anunciado rebajas navideñas '
+                           'con nombre cuando se revisaron los calendarios de diciembre el 8 de '
+                           'diciembre, apoyándose en ofertas semanales, otra razón para comparar '
+                           'antes de comprar.'),
+                          ('h2',
+                           'Cómo comprar en las rebajas de diciembre sin desperdiciar dinero'),
+                          ('p',
+                           'Cuatro ofertas solapadas premian la paciencia y castigan el impulso. '
+                           'Primero, reclama todo lo gratis antes de gastar nada: los juegos '
+                           'misteriosos de Epic no cuestan nada y caducan más rápido. Segundo, '
+                           'compara el mismo título entre tiendas, porque un juego rebajado en '
+                           'Steam puede ser más barato en Epic, o estar incluido en una '
+                           'suscripción que ya pagas. Tercero, comprueba qué edición compras: los '
+                           'paquetes deluxe, pases de temporada y DLC suelen rebajarse por '
+                           'separado, y el juego base más barato puede convertirse en la opción '
+                           'cara al añadir el contenido que quieres. Cuarto, sé honesto con tu '
+                           'lista de pendientes: un juego comprado con un 80 por ciento de '
+                           'descuento y nunca jugado no es un ahorro.'),
+                          ('p',
+                           'Por último, recuerda la alternativa gratuita que nunca pasa de '
+                           'temporada. Jugar en el navegador se ha convertido en silencio en la '
+                           'forma más fácil de jugar al instante en cualquier dispositivo, sin '
+                           'descargas, cuentas ni fechas límite de rebajas. Entre revisión y '
+                           'revisión de tiendas, entra en {cat:puzzle|juegos de puzles gratis} '
+                           'como {game:jewel-quest|Jewel Quest}, una partida rápida de '
+                           '{game:solitaire-royal|Solitaire Royal}, o el estante de '
+                           '{cat:strategy|juegos de estrategia} con '
+                           '{game:tower-defense-kingdom|Tower Defense Kingdom}, todos juegos '
+                           'gratis online que empiezan en segundos en el móvil o el PC. Las '
+                           'rebajas sirven para construir una biblioteca; el navegador, para jugar '
+                           'ahora mismo.'),
+                          ('h2',
+                           'Por qué las rebajas de diciembre importan tanto a la industria del '
+                           'videojuego'),
+                          ('p',
+                           'El trimestre navideño es cuando la industria del videojuego gana una '
+                           'parte desproporcionada de su dinero. Se estrenan consolas y PC nuevos, '
+                           'se canjean tarjetas regalo y los jugadores tienen largas noches que '
+                           'llenar, así que cada plataforma lucha por la misma cartera en las '
+                           'mismas tres semanas. Esa competencia es exactamente la razón de ser de '
+                           'los juegos misteriosos gratis: Epic regala un juego de 39,99 dólares '
+                           'no por generosidad, sino para atraer jugadores a su tienda, donde '
+                           'algunos se quedarán y gastarán. Steam responde con los Premios, '
+                           'PlayStation con profundos recortes de catálogo y Nintendo con unas '
+                           'rebajas pensadas para los nuevos dueños de Switch.'),
+                          ('p',
+                           'Para los jugadores, el resultado es una buena noticia de verdad, '
+                           'siempre que el gasto sea deliberado. Los analistas describen con '
+                           'regularidad el mercado mundial del videojuego como valorado en cientos '
+                           'de miles de millones de dólares al año, y los descuentos de diciembre '
+                           'son uno de los motores principales de esos totales. Trata las próximas '
+                           'tres semanas como un menú en lugar de una cuenta atrás: anota las '
+                           'fechas, reclama los juegos gratis, compara precios entre las cuatro '
+                           'tiendas y guarda algunos {articles|artículos de videojuegos} para la '
+                           'próxima tendencia. La mejor oferta de diciembre de 2026 es el juego al '
+                           'que de verdad juegas, idealmente comprado barato o, mejor aún, '
+                           'gratis.'),
+                          ('h2',
+                           'Rebajas de videojuegos de diciembre de 2026: preguntas frecuentes'),
+                          ('h3',
+                           '¿Cuándo empiezan y terminan las rebajas de invierno de Steam 2026?'),
+                          ('p',
+                           'Las rebajas de invierno de Steam 2026 empiezan el jueves 17 de '
+                           'diciembre de 2026 a las 10:00, hora del Pacífico, y terminan el lunes '
+                           '4 de enero de 2027 a las 10:00, hora del Pacífico, según el calendario '
+                           'Steamworks de Valve y la publicación de noticias de Steam. La votación '
+                           'de los Premios Steam va del 17 de diciembre al 2 de enero.'),
+                          ('h3', '¿Qué hay gratis ahora en Epic Games Store?'),
+                          ('p',
+                           'Skull and Bones Deluxe Edition se puede reclamar gratis en PC hasta '
+                           'las 11:00, hora del Este, del 17 de diciembre de 2026. Después se '
+                           'desbloquea un segundo juego misterioso durante veinticuatro horas, y '
+                           'las rebajas navideñas de Epic duran hasta el 7 de enero de 2027.'),
+                          ('h3', '¿Cuándo son las rebajas de PlayStation y Nintendo?'),
+                          ('p',
+                           'Los descuentos de fin de año de PlayStation Store duran hasta el 21 de '
+                           'diciembre de 2026, aunque algunas ofertas individuales terminaron el '
+                           '14 de diciembre. Las rebajas Play the Hits de la eShop de Nintendo van '
+                           'del 21 de diciembre de 2026 al 3 de enero de 2027 según las fechas '
+                           'estadounidenses confirmadas.'),
+                          ('h3', '¿Qué oferta de diciembre tiene las mejores gangas?'),
+                          ('p',
+                           'Depende del juego. Epic es imbatible en títulos gratis, Steam suele '
+                           'tener el catálogo de PC más profundo, PlayStation recorta con más '
+                           'fuerza sus exclusivos de consola y Nintendo rara vez rebaja sus '
+                           'propios juegos fuera de ofertas como Play the Hits. El 21 de diciembre '
+                           'las cuatro ofertas se solapan, así que compara el mismo juego en todas '
+                           'partes antes de pagar.')],
+                 'excerpt': 'Diciembre de 2026 se ha convertido en un maratón de rebajas entre '
+                            'cuatro tiendas: Steam, Epic, PlayStation y Nintendo bajan precios a '
+                            'la vez, con juegos misteriosos gratis además. Aquí están todas las '
+                            'fechas confirmadas.',
+                 'seo_desc': 'Las rebajas de invierno de Steam 2026 van del 17 de diciembre al 4 '
+                             'de enero, Epic regala Skull and Bones Deluxe hasta el 17 de '
+                             'diciembre y las ofertas de PlayStation y Nintendo se cruzan el 21 de '
+                             'diciembre.',
+                 'seo_title': 'Fechas de las rebajas de invierno de Steam 2026, juegos misteriosos '
+                              'gratis de Epic, ofertas de PS y Nintendo | GoPlayNova',
+                 'title': 'Rebajas de invierno de Steam 2026 y rebajas navideñas de Epic: todas '
+                          'las ofertas de diciembre, juegos gratis y fechas'},
+          'fr': {'body': [('p',
+                           "Les soldes d'hiver Steam 2026 sont la pièce centrale du plus gros mois "
+                           "de promotions de l'année, et ce décembre, elles n'arrivent pas seules. "
+                           "Valve a confirmé que ses soldes d'hiver durent du jeudi 17 décembre "
+                           '2026 à 10 h, heure du Pacifique, au lundi 4 janvier 2027 à la même '
+                           'heure, soit dix-huit jours couvrant Noël, le Nouvel An et trois '
+                           "week-ends. Autour d'elles, les soldes de fin d'année de l'Epic Games "
+                           'Store sont déjà en ligne avec des jeux mystère gratuits, les remises '
+                           "de fin d'année du PlayStation Store durent jusqu'au 21 décembre, et "
+                           "Nintendo ouvre ses soldes Play the Hits sur l'eShop le même jour. Pour "
+                           'qui cherche des jeux PC pas chers, des jeux gratuits et des promos de '
+                           "fêtes, c'est le calendrier qui compte."),
+                          ('p',
+                           'Le chevauchement est la vraie nouvelle. Le 21 décembre, pendant '
+                           'environ quinze heures, les quatre grandes boutiques sont en soldes en '
+                           'même temps, ce qui arrive rarement aussi nettement. Les deux dernières '
+                           'semaines de 2026 offrent donc une occasion rare de comparer le même '
+                           'jeu sur PC, PlayStation et Switch avant de payer quoi que ce soit. '
+                           'Ci-dessous, nous détaillons chaque promotion avec ses dates '
+                           'confirmées, les jeux gratuits à réclamer dès maintenant et les pièges '
+                           'à éviter, car un gros badge de pourcentage ne signifie pas toujours un '
+                           'prix vraiment bas. Et si votre pile de jeux en attente est déjà '
+                           "pleine, rappelez-vous que les jeux en ligne gratuits n'ont besoin "
+                           "d'aucune solde."),
+                          ('h2',
+                           "Soldes d'hiver Steam 2026 : dates, Steam Awards et à quoi s'attendre"),
+                          ('p',
+                           "Valve publie ses dates de soldes saisonnières à l'avance via "
+                           'Steamworks pour que les développeurs planifient leurs remises, et '
+                           "l'édition 2026 est affichée clairement : du 17 décembre 2026 au 4 "
+                           'janvier 2027 à 10 h, heure du Pacifique, soit 18 h à Londres et 19 h à '
+                           "Paris et Madrid. Le billet d'actualité de Steam confirme la même "
+                           'fenêtre. Comme lors des soldes récentes, les prix sont fixés pour tout '
+                           "l'événement plutôt qu'en offres flash quotidiennes, donc inutile "
+                           "d'acheter dans la panique le premier jour : la remise vue le 17 "
+                           "décembre reste jusqu'au 4 janvier."),
+                          ('p',
+                           'Les soldes servent aussi de saison des récompenses. Le vote des Steam '
+                           'Awards 2026 ouvre avec les soldes le 17 décembre et ferme le 2 janvier '
+                           'à 10 h, heure du Pacifique, quand les gagnants sont annoncés '
+                           'immédiatement, deux jours avant la fin des remises. En pratique, la '
+                           'meilleure préparation est votre liste de souhaits : ajoutez les jeux '
+                           'que vous voulez vraiment avant le début, puis triez par remise et '
+                           "comparez chaque titre à son prix le plus bas historique plutôt qu'à "
+                           'son pourcentage. Une baisse de 90 pour cent sur un prix de base gonflé '
+                           "peut coûter plus cher qu'une baisse modeste sur un jeu au prix juste."),
+                          ('h2',
+                           'Soldes Epic Games Store : Skull and Bones gratuit, puis des jeux '
+                           'mystère quotidiens'),
+                          ('p',
+                           "Epic a bougé en premier. Ses soldes de fin d'année ont ouvert le jeudi "
+                           "10 décembre 2026 et durent jusqu'au jeudi 7 janvier 2027, vingt-huit "
+                           'jours pleins. Le titre principal est le cadeau : le premier jeu '
+                           "mystère des fêtes s'est révélé être Skull and Bones Deluxe Edition, un "
+                           "jeu d'action de pirates au prix habituel de 39,99 dollars, gratuit à "
+                           "réclamer sur PC jusqu'à 11 h, heure de l'Est, le 17 décembre. "
+                           'Réclamez-le avant cette heure et il reste dans votre bibliothèque pour '
+                           "toujours, même sans jamais l'installer. Sur mobile, la boutique d'Epic "
+                           "offrait le jeu d'action-aventure Horn dans la même fenêtre."),
+                          ('p',
+                           "La suite est la partie intéressante. Les données de la boutique d'Epic "
+                           'listent un deuxième jeu mystère qui se débloque le 17 décembre pour '
+                           "seulement vingt-quatre heures, jusqu'au 18 décembre, une fenêtre bien "
+                           'plus courte que la rotation hebdomadaire habituelle. Cela suggère '
+                           "fortement un retour au rythme quotidien des jeux mystère qu'Epic a "
+                           "utilisé lors de précédentes fêtes, même si Epic n'a pas confirmé "
+                           'officiellement combien de jeux suivront ni quand la série se '
+                           'terminera. La stratégie sûre est simple : vérifiez la boutique chaque '
+                           'jour dès le 17 décembre, réclamez chaque jeu gratuit avant la '
+                           "fermeture de sa fenêtre, et activez l'authentification à deux "
+                           "facteurs, qu'Epic exige pour réclamer. Parmi les premières remises "
+                           'repérées par la presse, Ghostrunner 2 à moins 80 pour cent et Monument '
+                           'Valley à moins 65 pour cent.'),
+                          ('h2', "Remises PlayStation de fin d'année et Play the Hits de Nintendo"),
+                          ('p',
+                           "Les joueurs console ne sont pas oubliés. Les remises de fin d'année du "
+                           "PlayStation Store, en ligne depuis le 30 novembre, durent jusqu'au "
+                           "lundi 21 décembre, avec des réductions rapportées jusqu'à 80 pour cent "
+                           "sur des milliers de jeux PS5 et PS4, aux côtés d'une collection Games "
+                           'for Less de titres à moins de 20 dollars. Parmi les offres rapportées, '
+                           'Final Fantasy VII Rebirth à 7,49 dollars et Dead Island 2 à 4,99 '
+                           'dollars sur la boutique américaine. Un avertissement compte : toutes '
+                           'les offres ne se terminent pas le 21 décembre, car certaines ont fermé '
+                           'plus tôt, le 14 décembre. Lisez toujours la date de fin sur la page du '
+                           "jeu lui-même avant de supposer que la date de la bannière s'applique."),
+                          ('p',
+                           "Nintendo joue la carte longue. Ses soldes Play the Hits sur l'eShop, "
+                           'annoncées le 7 décembre, ouvrent le lundi 21 décembre à 9 h, heure du '
+                           "Pacifique, et durent jusqu'au dimanche 3 janvier 2027 à 23 h 59, même "
+                           "fuseau, couvrant toutes les vacances. Nintendo n'a pas encore publié "
+                           "la liste des jeux en promotion ni l'ampleur des baisses, et les dates "
+                           "confirmées viennent de Nintendo of America, donc les joueurs d'Europe "
+                           "et d'ailleurs doivent vérifier leur boutique régionale. Xbox, en "
+                           "revanche, n'avait pas annoncé de soldes de fêtes nommées quand les "
+                           "calendriers de décembre ont été vérifiés le 8 décembre, s'appuyant "
+                           'plutôt sur des offres hebdomadaires, une raison de plus de comparer '
+                           "avant d'acheter."),
+                          ('h2', "Comment profiter des soldes de décembre sans gaspiller d'argent"),
+                          ('p',
+                           'Quatre promotions qui se chevauchent récompensent la patience et '
+                           "punissent l'impulsion. D'abord, réclamez tout ce qui est gratuit avant "
+                           "de dépenser quoi que ce soit : les jeux mystère d'Epic ne coûtent rien "
+                           'et expirent le plus vite. Ensuite, comparez le même titre entre '
+                           'boutiques, car un jeu en promotion sur Steam peut être moins cher sur '
+                           'Epic, ou inclus dans un abonnement que vous payez déjà. Troisièmement, '
+                           "vérifiez l'édition que vous achetez : les packs deluxe, passes de "
+                           'saison et DLC sont souvent remisés séparément, et le jeu de base le '
+                           "moins cher peut devenir l'option coûteuse une fois le contenu voulu "
+                           'ajouté. Quatrièmement, soyez honnête sur votre pile en attente : un '
+                           "jeu acheté à moins 80 pour cent et jamais joué n'est pas une "
+                           'économie.'),
+                          ('p',
+                           "Enfin, rappelez-vous l'alternative gratuite qui ne connaît pas de "
+                           'saison. Le jeu sur navigateur est discrètement devenu le moyen le plus '
+                           "simple de jouer instantanément sur n'importe quel appareil, sans "
+                           'téléchargements, comptes ni dates limites de soldes. Entre deux '
+                           'vérifications de boutiques, lancez des {cat:puzzle|jeux de puzzle '
+                           'gratuits} comme {game:jewel-quest|Jewel Quest}, une partie rapide de '
+                           '{game:solitaire-royal|Solitaire Royal}, ou le rayon {cat:strategy|jeux '
+                           'de stratégie} avec {game:tower-defense-kingdom|Tower Defense Kingdom}, '
+                           'tous des jeux en ligne gratuits qui démarrent en quelques secondes sur '
+                           'téléphone ou PC. Les soldes servent à bâtir une bibliothèque ; le '
+                           'navigateur sert à jouer tout de suite.'),
+                          ('h2',
+                           "Pourquoi les soldes de décembre comptent autant pour l'industrie du "
+                           'jeu'),
+                          ('p',
+                           "Le trimestre des fêtes est la période où l'industrie du jeu gagne une "
+                           'part disproportionnée de son argent. Les nouvelles consoles et PC sont '
+                           'déballés, les cartes cadeaux sont utilisées, et les joueurs ont de '
+                           'longues soirées à remplir, donc chaque plateforme se bat pour le même '
+                           'portefeuille pendant les mêmes trois semaines. Cette concurrence est '
+                           "exactement la raison d'être des jeux mystère gratuits : Epic offre un "
+                           'jeu à 39,99 dollars non par générosité mais pour attirer les joueurs '
+                           'dans sa boutique, où certains resteront et dépenseront. Steam répond '
+                           'avec les Awards, PlayStation avec de profondes baisses de catalogue, '
+                           'et Nintendo avec des soldes pensées pour les nouveaux propriétaires de '
+                           'Switch.'),
+                          ('p',
+                           'Pour les joueurs, le résultat est une vraie bonne nouvelle, tant que '
+                           'les dépenses restent réfléchies. Les analystes décrivent régulièrement '
+                           'le marché mondial du jeu comme valant des centaines de milliards de '
+                           "dollars par an, et les remises de décembre sont l'un des principaux "
+                           'moteurs de ces totaux. Traitez les trois prochaines semaines comme un '
+                           "menu plutôt qu'un compte à rebours : notez les dates, réclamez les "
+                           'jeux gratuits, comparez les prix entre les quatre boutiques, et gardez '
+                           'quelques {articles|articles sur les jeux} en favori pour la prochaine '
+                           'tendance. La meilleure affaire de décembre 2026 est le jeu auquel vous '
+                           'jouez vraiment, idéalement acheté pas cher, ou mieux encore, gratuit.'),
+                          ('h2', 'Soldes jeux décembre 2026 : questions fréquentes'),
+                          ('h3',
+                           "Quand commencent et se terminent les soldes d'hiver Steam 2026 ?"),
+                          ('p',
+                           "Les soldes d'hiver Steam 2026 commencent le jeudi 17 décembre 2026 à "
+                           '10 h, heure du Pacifique, et se terminent le lundi 4 janvier 2027 à 10 '
+                           'h, heure du Pacifique, selon le calendrier Steamworks de Valve et le '
+                           "billet d'actualité de Steam. Le vote des Steam Awards dure du 17 "
+                           'décembre au 2 janvier.'),
+                          ('h3', "Qu'est-ce qui est gratuit sur l'Epic Games Store en ce moment ?"),
+                          ('p',
+                           "Skull and Bones Deluxe Edition est gratuit à réclamer sur PC jusqu'à "
+                           "11 h, heure de l'Est, le 17 décembre 2026. Un deuxième jeu mystère se "
+                           'débloque ensuite pour vingt-quatre heures, et les soldes Epic de fin '
+                           "d'année durent jusqu'au 7 janvier 2027."),
+                          ('h3', 'Quand ont lieu les soldes PlayStation et Nintendo ?'),
+                          ('p',
+                           "Les remises de fin d'année du PlayStation Store durent jusqu'au 21 "
+                           'décembre 2026, même si certaines offres individuelles se sont '
+                           "terminées le 14 décembre. Les soldes Play the Hits de l'eShop Nintendo "
+                           'durent du 21 décembre 2026 au 3 janvier 2027 selon les dates '
+                           'américaines confirmées.'),
+                          ('h3', 'Quelle promotion de décembre offre les meilleures affaires ?'),
+                          ('p',
+                           'Cela dépend du jeu. Epic est imbattable pour les titres gratuits, '
+                           "Steam a d'habitude le catalogue PC le plus profond, PlayStation baisse "
+                           'le plus fort ses exclusivités console, et Nintendo remise rarement ses '
+                           'propres jeux hors de soldes comme Play the Hits. Le 21 décembre, les '
+                           'quatre promotions se chevauchent, alors comparez le même jeu partout '
+                           'avant de payer.')],
+                 'excerpt': 'Décembre 2026 est devenu un marathon de soldes entre quatre boutiques '
+                            ': Steam, Epic, PlayStation et Nintendo baissent leurs prix en même '
+                            'temps, avec des jeux mystère gratuits en prime. Voici toutes les '
+                            'dates confirmées.',
+                 'seo_desc': "Les soldes d'hiver Steam 2026 durent du 17 décembre au 4 janvier, "
+                             "Epic offre Skull and Bones Deluxe gratuitement jusqu'au 17 décembre, "
+                             'et les promos PlayStation et Nintendo se croisent le 21 décembre.',
+                 'seo_title': "Dates des soldes d'hiver Steam 2026, jeux mystère Epic gratuits, "
+                              'promos PS et Nintendo | GoPlayNova',
+                 'title': "Soldes d'hiver Steam 2026 et soldes Epic : toutes les promos jeux de "
+                          'décembre, jeux gratuits et dates'},
+          'pt': {'body': [('p',
+                           'As promoções de inverno da Steam 2026 são a peça central do maior mês '
+                           'de ofertas do ano, e este dezembro não chegam sozinhas. A Valve '
+                           'confirmou que as suas promoções de inverno vão de quinta-feira, 17 de '
+                           'dezembro de 2026, às 10h, hora do Pacífico, a segunda-feira, 4 de '
+                           'janeiro de 2027, à mesma hora: dezoito dias que cobrem o Natal, o Ano '
+                           'Novo e três fins de semana. À volta delas, as promoções de Natal da '
+                           'Epic Games Store já estão ativas com jogos misteriosos grátis, os '
+                           'descontos de fim de ano da PlayStation Store duram até 21 de dezembro '
+                           'e a Nintendo abre as promoções Play the Hits na eShop nesse mesmo dia. '
+                           'Para quem procura jogos de PC baratos, jogos grátis e ofertas de '
+                           'Natal, este é o calendário que importa.'),
+                          ('p',
+                           'A sobreposição é a notícia. A 21 de dezembro, durante cerca de quinze '
+                           'horas, as quatro grandes lojas estarão em promoções ao mesmo tempo, '
+                           'algo que raramente acontece com tanta clareza. Isso faz das duas '
+                           'últimas semanas de 2026 uma ocasião rara para comparar o mesmo jogo em '
+                           'PC, PlayStation e Switch antes de pagar seja o que for. Abaixo '
+                           'detalhamos cada promoção com as suas datas confirmadas, os jogos '
+                           'grátis que pode reclamar agora mesmo e as armadilhas a evitar, porque '
+                           'um distintivo de percentagem enorme nem sempre significa um preço '
+                           'realmente baixo. E se a sua lista de jogos por jogar já estiver cheia, '
+                           'lembre-se de que os jogos grátis online não precisam de promoção '
+                           'nenhuma.'),
+                          ('h2',
+                           'Promoções de inverno da Steam 2026: datas, prémios Steam e o que '
+                           'esperar'),
+                          ('p',
+                           'A Valve publica as datas das suas promoções sazonais com antecedência '
+                           'através do Steamworks para os programadores planearem os descontos, e '
+                           'a edição de 2026 está indicada com clareza: de 17 de dezembro de 2026 '
+                           'a 4 de janeiro de 2027 às 10h, hora do Pacífico, ou seja, 18h em '
+                           'Londres e 19h em Paris e Madrid. A própria publicação de notícias da '
+                           'Steam confirma a mesma janela. Como nas promoções recentes, os preços '
+                           'são fixos para todo o evento em vez de ofertas relâmpago diárias, por '
+                           'isso não há necessidade de comprar em pânico no primeiro dia: o '
+                           'desconto que vê a 17 de dezembro mantém-se até 4 de janeiro.'),
+                          ('p',
+                           'As promoções servem também de época de prémios. A votação dos Prémios '
+                           'Steam 2026 abre com as promoções a 17 de dezembro e fecha a 2 de '
+                           'janeiro às 10h, hora do Pacífico, quando os vencedores são anunciados '
+                           'de imediato, dois dias antes de os descontos terminarem. Na prática, a '
+                           'melhor preparação é a sua lista de desejos: adicione os jogos que '
+                           'realmente quer antes do início, depois ordene por desconto e compare '
+                           'cada título com o seu preço mínimo histórico em vez da percentagem. Um '
+                           'corte de 90 por cento num preço base inflacionado pode custar mais do '
+                           'que um corte modesto num jogo com preço justo.'),
+                          ('h2',
+                           'Promoções de Natal da Epic Games Store: Skull and Bones grátis e '
+                           'depois jogos misteriosos diários'),
+                          ('p',
+                           'A Epic mexeu-se primeiro. As suas promoções de Natal abriram na '
+                           'quinta-feira, 10 de dezembro de 2026, e duram até quinta-feira, 7 de '
+                           'janeiro de 2027, vinte e oito dias completos. O título principal é a '
+                           'oferta: o primeiro jogo misterioso de Natal revelou-se Skull and Bones '
+                           'Deluxe Edition, um jogo de ação de piratas com preço habitual de 39,99 '
+                           'dólares, grátis para reclamar no PC até às 11h, hora do Leste, de 17 '
+                           'de dezembro. Reclame-o antes dessa hora e fica na sua biblioteca para '
+                           'sempre, mesmo que nunca o instale. No telemóvel, a loja da Epic tem '
+                           'oferecido a aventura de ação Horn na mesma janela.'),
+                          ('p',
+                           'O que vem a seguir é a parte interessante. Os dados da loja da Epic '
+                           'listam um segundo jogo misterioso que desbloqueia a 17 de dezembro por '
+                           'apenas vinte e quatro horas, até 18 de dezembro, uma janela muito mais '
+                           'curta do que a rotação semanal habitual. Isso sugere fortemente um '
+                           'regresso ao ritmo diário de jogos misteriosos que a Epic usou em '
+                           'épocas de Natal anteriores, embora a Epic não tenha confirmado '
+                           'oficialmente quantos jogos se seguem nem quando a série termina. A '
+                           'estratégia segura é simples: verifique a loja todos os dias a partir '
+                           'de 17 de dezembro, reclame cada jogo grátis antes de a janela fechar e '
+                           'ative a autenticação de dois fatores, que a Epic exige para reclamar. '
+                           'Entre os primeiros descontos detetados pela imprensa estão Ghostrunner '
+                           '2 com 80 por cento e Monument Valley com 65 por cento.'),
+                          ('h2',
+                           'Descontos de fim de ano da PlayStation e Play the Hits da Nintendo'),
+                          ('p',
+                           'Os jogadores de consola não ficam de fora. Os descontos de fim de ano '
+                           'da PlayStation Store, ativos desde 30 de novembro, duram até '
+                           'segunda-feira, 21 de dezembro, com reduções reportadas até 80 por '
+                           'cento em milhares de jogos PS5 e PS4, ao lado de uma coleção Games for '
+                           'Less de títulos abaixo de 20 dólares. Entre os destaques reportados '
+                           'estão Final Fantasy VII Rebirth a 7,49 dólares e Dead Island 2 a 4,99 '
+                           'dólares na loja americana. Um aviso importa: nem todas as ofertas '
+                           'terminam a 21 de dezembro, porque algumas fecharam mais cedo, a 14 de '
+                           'dezembro. Leia sempre a data de fim na página do próprio jogo antes de '
+                           'supor que a data do banner se aplica.'),
+                          ('p',
+                           'A Nintendo joga a longo prazo. As suas promoções Play the Hits na '
+                           'eShop, anunciadas a 7 de dezembro, abrem na segunda-feira, 21 de '
+                           'dezembro, às 9h, hora do Pacífico, e duram até domingo, 3 de janeiro '
+                           'de 2027, às 23h59, no mesmo fuso, cobrindo todas as férias. A Nintendo '
+                           'ainda não publicou a lista de jogos em promoção nem o tamanho dos '
+                           'cortes, e as datas confirmadas vêm da Nintendo of America, por isso os '
+                           'jogadores da Europa e de outros lugares devem verificar a sua loja '
+                           'regional. A Xbox, pelo contrário, não tinha anunciado promoções de '
+                           'Natal com nome quando os calendários de dezembro foram verificados a 8 '
+                           'de dezembro, apoiando-se em ofertas semanais, outra razão para '
+                           'comparar antes de comprar.'),
+                          ('h2', 'Como comprar nas promoções de dezembro sem desperdiçar dinheiro'),
+                          ('p',
+                           'Quatro promoções sobrepostas recompensam a paciência e punem o '
+                           'impulso. Primeiro, reclame tudo o que é grátis antes de gastar seja o '
+                           'que for: os jogos misteriosos da Epic não custam nada e expiram mais '
+                           'depressa. Segundo, compare o mesmo título entre lojas, porque um jogo '
+                           'em promoção na Steam pode ser mais barato na Epic, ou estar incluído '
+                           'numa subscrição que já paga. Terceiro, verifique que edição está a '
+                           'comprar: pacotes deluxe, passes de temporada e DLC são muitas vezes '
+                           'descontados à parte, e o jogo base mais barato pode tornar-se a opção '
+                           'cara ao adicionar o conteúdo que quer. Quarto, seja honesto quanto à '
+                           'sua lista de pendentes: um jogo comprado com 80 por cento de desconto '
+                           'e nunca jogado não é uma poupança.'),
+                          ('p',
+                           'Por fim, lembre-se da alternativa gratuita que nunca sai de época. '
+                           'Jogar no navegador tornou-se, em silêncio, a forma mais fácil de jogar '
+                           'instantaneamente em qualquer aparelho, sem downloads, contas nem '
+                           'prazos de promoções. Entre verificações de lojas, entre em '
+                           '{cat:puzzle|jogos de puzzle grátis} como {game:jewel-quest|Jewel '
+                           'Quest}, uma partida rápida de {game:solitaire-royal|Solitaire Royal}, '
+                           'ou a prateleira de {cat:strategy|jogos de estratégia} com '
+                           '{game:tower-defense-kingdom|Tower Defense Kingdom}, todos jogos grátis '
+                           'online que começam em segundos no telemóvel ou no PC. As promoções '
+                           'servem para construir uma biblioteca; o navegador serve para jogar '
+                           'agora mesmo.'),
+                          ('h2',
+                           'Porque é que as promoções de dezembro importam tanto à indústria dos '
+                           'jogos'),
+                          ('p',
+                           'O trimestre de Natal é quando a indústria dos jogos ganha uma parte '
+                           'desproporcionada do seu dinheiro. Consolas e PCs novos são '
+                           'desembrulhados, cartões de oferta são resgatados e os jogadores têm '
+                           'noites longas para preencher, por isso cada plataforma luta pela mesma '
+                           'carteira nas mesmas três semanas. Essa concorrência é exatamente a '
+                           'razão de ser dos jogos misteriosos grátis: a Epic oferece um jogo de '
+                           '39,99 dólares não por generosidade, mas para atrair jogadores à sua '
+                           'loja, onde alguns ficarão e gastarão. A Steam responde com os Prémios, '
+                           'a PlayStation com cortes profundos no catálogo e a Nintendo com '
+                           'promoções pensadas para os novos donos de Switch.'),
+                          ('p',
+                           'Para os jogadores, o resultado é uma boa notícia a sério, desde que a '
+                           'despesa seja deliberada. Os analistas descrevem regularmente o mercado '
+                           'global de jogos como valendo centenas de milhares de milhões de '
+                           'dólares por ano, e os descontos de dezembro são um dos principais '
+                           'motores desses totais. Trate as próximas três semanas como um menu em '
+                           'vez de uma contagem decrescente: anote as datas, reclame os jogos '
+                           'grátis, compare preços entre as quatro lojas e guarde alguns '
+                           '{articles|artigos sobre jogos} para a próxima tendência. A melhor '
+                           'pechincha de dezembro de 2026 é o jogo que realmente joga, idealmente '
+                           'comprado barato ou, melhor ainda, grátis.'),
+                          ('h2', 'Promoções de jogos de dezembro de 2026: perguntas frequentes'),
+                          ('h3',
+                           'Quando começam e terminam as promoções de inverno da Steam 2026?'),
+                          ('p',
+                           'As promoções de inverno da Steam 2026 começam na quinta-feira, 17 de '
+                           'dezembro de 2026, às 10h, hora do Pacífico, e terminam na '
+                           'segunda-feira, 4 de janeiro de 2027, às 10h, hora do Pacífico, segundo '
+                           'o calendário Steamworks da Valve e a publicação de notícias da Steam. '
+                           'A votação dos Prémios Steam vai de 17 de dezembro a 2 de janeiro.'),
+                          ('h3', 'O que está grátis agora na Epic Games Store?'),
+                          ('p',
+                           'Skull and Bones Deluxe Edition pode ser reclamado grátis no PC até às '
+                           '11h, hora do Leste, de 17 de dezembro de 2026. Depois desbloqueia um '
+                           'segundo jogo misterioso durante vinte e quatro horas, e as promoções '
+                           'de Natal da Epic duram até 7 de janeiro de 2027.'),
+                          ('h3', 'Quando são as promoções da PlayStation e da Nintendo?'),
+                          ('p',
+                           'Os descontos de fim de ano da PlayStation Store duram até 21 de '
+                           'dezembro de 2026, embora algumas ofertas individuais tenham terminado '
+                           'a 14 de dezembro. As promoções Play the Hits da eShop da Nintendo vão '
+                           'de 21 de dezembro de 2026 a 3 de janeiro de 2027 segundo as datas '
+                           'americanas confirmadas.'),
+                          ('h3', 'Que promoção de dezembro tem as melhores pechinchas?'),
+                          ('p',
+                           'Depende do jogo. A Epic é imbatível em títulos grátis, a Steam costuma '
+                           'ter o catálogo de PC mais profundo, a PlayStation corta com mais força '
+                           'os seus exclusivos de consola e a Nintendo raramente desconta os seus '
+                           'próprios jogos fora de promoções como Play the Hits. A 21 de dezembro '
+                           'as quatro promoções sobrepõem-se, por isso compare o mesmo jogo em '
+                           'todo o lado antes de pagar.')],
+                 'excerpt': 'Dezembro de 2026 tornou-se uma maratona de promoções entre quatro '
+                            'lojas: Steam, Epic, PlayStation e Nintendo baixam preços ao mesmo '
+                            'tempo, com jogos misteriosos grátis por cima. Aqui estão todas as '
+                            'datas confirmadas.',
+                 'seo_desc': 'As promoções de inverno da Steam 2026 vão de 17 de dezembro a 4 de '
+                             'janeiro, a Epic oferece Skull and Bones Deluxe grátis até 17 de '
+                             'dezembro e as ofertas PlayStation e Nintendo cruzam-se a 21 de '
+                             'dezembro.',
+                 'seo_title': 'Datas das promoções de inverno da Steam 2026, jogos misteriosos '
+                              'grátis da Epic, ofertas PS e Nintendo | GoPlayNova',
+                 'title': 'Promoções de inverno da Steam 2026 e promoções de Natal da Epic: todas '
+                          'as ofertas de dezembro, jogos grátis e datas'}},
+ 'inline': 'holiday-game-sales-gamer-triple-monitor-pc.webp',
+ 'inline_alt': {'ar': 'صورة حقيقية للاعبة ترتدي سماعات وتلعب ألعاب الحاسوب على ثلاث شاشات خلال '
+                      'تخفيضات ألعاب عطلات ديسمبر',
+                'en': 'Real photograph of a gamer with headphones playing PC games on a '
+                      'triple-monitor setup during the December holiday game sales',
+                'es': 'Fotografía real de una jugadora con auriculares jugando en PC con tres '
+                      'monitores durante las rebajas navideñas de videojuegos',
+                'fr': "Photo réelle d'une joueuse avec casque jouant sur PC à trois écrans pendant "
+                      'les soldes de jeux de décembre',
+                'pt': 'Fotografia real de uma jogadora com auscultadores a jogar no PC com três '
+                      'monitores durante as promoções de jogos de dezembro'},
+ 'inline_kind': 'real',
+ 'related': ['jewel-quest', 'solitaire-royal', 'tower-defense-kingdom', 'monster-survivors'],
+ 'slug': 'steam-winter-sale-2026-epic-holiday-sale-free-games-guide'},
+{'slug': 'furia-cs2-major-singapore-2026-navi-final', 'date': '2026-12-16', 'hero': 'furia-cs2-major-singapore-2026-esports-arena-photo.webp', 'hero_kind': 'real', 'inline': 'furia-cs2-major-singapore-2026-trophy-celebration-art.webp', 'inline_kind': 'generated', 'inline_alt': {'en': 'Illustration of a five-player esports team in green and yellow lifting a golden trophy in a Singapore arena', 'ar': 'رسم توضيحي لفريق رياضات إلكترونية من خمسة لاعبين بالأخضر والأصفر يرفع كأسا ذهبية في ساحة بسنغافورة', 'fr': 'Illustration d’une équipe esport de cinq joueurs en vert et jaune soulevant un trophée doré dans une arène à Singapour', 'es': 'Ilustración de un equipo de esports de cinco jugadores de verde y amarillo levantando un trofeo dorado en una arena de Singapur', 'pt': 'Ilustração de uma equipa de esports de cinco jogadores de verde e amarelo a levantar um troféu dourado numa arena em Singapura'}, 'related': ['territory-io-arena', 'monster-survivors', 'nova-archery-masters', 'chess-kingdom-masters'], 'i18n': {'en': {'title': 'FURIA Beat NAVI 3-1 to Win the CS2 Major in Singapore, Brazil’s First', 'seo_title': 'FURIA Win PGL Major Singapore 2026 vs NAVI | Free Online Games News', 'seo_desc': 'FURIA beat NAVI 3-1 on 13 December to win the PGL Major Singapore 2026, Brazil’s first Counter-Strike Major. molodoy MVP, FalleN’s third title, 2.32M peak viewers — plus free online games to play now.', 'excerpt': 'FURIA defeated Natus Vincere 3-1 in the PGL Major Singapore 2026 grand final on 13 December, winning the organisation’s first Counter-Strike Major and the first ever for a Brazilian organisation, with molodoy named MVP.', 'body': [('p', 'Brazilian Counter-Strike finally has its Major. On Sunday 13 December 2026, FURIA beat Natus Vincere 3-1 in the grand final of the PGL Major Singapore 2026 at the Singapore Indoor Stadium, lifting the trophy in front of a roaring arena and millions watching online. For fans of free online games, esports and trending games alike, it was the perfect December storyline: a veteran captain completing a ten-year journey, a 21-year-old star producing one of the greatest Major performances ever, and a whole country celebrating a first title.'), ('p', 'The tournament ran from 24 November to 13 December with 32 teams and a $1.25 million prize pool, and it was the 25th Counter-Strike Major and the first held in Southeast Asia. FURIA took $500,000 for first place, NAVI earned $170,000 as runners-up, and G2 finished third after beating THE ONE 2-1 in the third-place decider earlier on finals day. Preliminary Esports Charts figures put the grand final peak at 2,324,958 concurrent viewers, reported as the third-largest Counter-Strike audience ever.'), ('h2', 'The final, map by map: Dust2, Ancient, Inferno, Cache'), ('p', 'FURIA opened on their own pick, Dust2, and immediately seized control with a 10-2 first half on the way to a 13-5 win. molodoy finished that map 21-7 with a 1.99 rating, while KSCERATO produced a famous one-against-three clutch with a single health point left. On Ancient, NAVI’s pick, FURIA still led 9-3 at half-time and closed it 13-7, with molodoy and KSCERATO each posting 21 kills and only 9 deaths. At 2-0, the trophy was one map away.'), ('p', 'NAVI refused to fold. On Inferno they took control after the break and won 13-8, their only map of the series, keeping the final alive and reminding everyone why they had reached the final without dropping a map in the playoffs, sweeping FUT Esports and G2. But Cache, returning as a Major final map for the first time since Katowice in 2015 according to reports, became a coronation: FURIA led 9-3 at the half, FalleN finished the map 18-8, and his double kill in the last round sealed a 13-4 win and the championship.'), ('h2', 'molodoy, the MVP: 77 kills and a rating for the history books'), ('p', 'Danil “molodoy” Golubenko was named the tournament MVP by HLTV after a final stat line that reads like a misprint: 77 kills against 40 deaths, a 1.52 rating and 97.8 damage per round across four maps. Across the whole event he averaged a 1.44 rating over 16 maps and collected eight player-of-the-map awards. Reports note that only donk and s1mple have ever posted a higher event rating as a Major MVP, which places the 21-year-old in the most exclusive company in Counter-Strike history.'), ('p', 'He was not alone. KSCERATO finished the final 59-39 with a 1.32 rating, including a 1.97 performance on Cache, and ended the event second in the MVP race at 1.34. FalleN went 51-49, yuurih 45-40, and the balance mattered: NAVI’s makazze led his team with 54 kills and w0nderful added 50, but FURIA had firepower everywhere. FURIA also completed the playoffs unbeaten in series terms — 3-0 in Stage 3, then Spirit 2-1, THE ONE 2-0 and NAVI 3-1, seven series without a loss and 13 maps won from 16.'), ('h2', 'FalleN’s third Major, ten years and 3,808 days later'), ('p', 'The emotional centre of the win was Gabriel “FalleN” Toledo, FURIA’s 35-year-old in-game leader. This is his third Major title, after MLG Columbus and ESL One Cologne in 2016 with the Brazilian line-up that played as Luminosity and then SK Gaming — and, fittingly, his first Major final in 2016 was also a win over NAVI. The gap between his second and third titles is 3,808 days, reported as the longest wait between two Major titles in Counter-Strike history.'), ('p', 'The redemption arc is complete in another way too. Earlier in 2026 FURIA had lost the IEM Cologne Major final 0-3 to Team Falcons, a defeat that could have defined their year. Instead, Singapore turned silver into gold, and rewarded the organisation’s two longest-serving players: KSCERATO, with FURIA for more than eight years, and yuurih, for more than nine, both won their first Major, as did YEKINDAR. FalleN had planned to retire at the end of 2026, then announced on 30 November that he would keep playing for FURIA in 2027 — so he enters next season as a reigning Major champion. The title also capped a huge FURIA season that included the Thunderpick World Championship, PGL Masters Bucharest and BLAST Rivals in Hong Kong, according to event reporting.'), ('h2', 'Why this Major matters for esports and free online games'), ('p', 'A first Major in Southeast Asia, a first Brazilian champion and a peak audience above 2.3 million show where competitive gaming is heading: global, stadium-sized and driven by storylines anyone can follow. The same December week also crowned champions in Istanbul in PUBG and PUBG Mobile, underlining how packed the esports calendar has become. For players, the lesson is simple — teamwork, map control and calm decision-making win trophies, whether the stage is Singapore or a browser tab.'), ('p', 'You can practise that competitive instinct right here with free online games that start instantly, no download and no account. Claim territory against rivals in {game:territory-io-arena|Territory.io Arena}, survive waves in {game:monster-survivors|Monster Survivors}, test your aim in {game:nova-archery-masters|Nova Archery Masters}, or slow down and out-think your opponent in {game:chess-kingdom-masters|Chess Kingdom Masters}. And keep following the {articles|GoPlayNova articles section} for every big trend in gaming this December.'), ('h2', 'Frequently asked questions about the PGL Major Singapore 2026'), ('p', 'Who won the PGL Major Singapore 2026? FURIA beat Natus Vincere (NAVI) 3-1 in the grand final on 13 December 2026 at the Singapore Indoor Stadium: Dust2 13-5, Ancient 13-7, Inferno 8-13 and Cache 13-4.'), ('p', 'Who was the MVP of the Singapore Major? molodoy of FURIA, named MVP by HLTV after 77 kills and 40 deaths in the final and a 1.44 event rating across 16 maps.'), ('p', 'How much prize money did FURIA win? FURIA took $500,000 from the $1.25 million prize pool; NAVI received $170,000 and third-placed G2 received $100,000.'), ('p', 'Why is this title historic? It is FURIA’s first Major and the first Major ever won by a Brazilian organisation. It is also FalleN’s third Major, ten years after his 2016 titles, with a record 3,808-day gap between his second and third championships.')]}, 'ar': {'title': 'فوريا تهزم نافي 3-1 وتفوز ببطولة CS2 الكبرى في سنغافورة، الأولى للبرازيل', 'seo_title': 'فوريا تفوز ببطولة PGL الكبرى سنغافورة 2026 ضد نافي | أخبار ألعاب أونلاين مجانية', 'seo_desc': 'هزمت فوريا نافي 3-1 في 13 دجنبر لتفوز ببطولة PGL الكبرى سنغافورة 2026، أول بطولة كبرى للبرازيل في كاونتر سترايك. مولودوي أفضل لاعب، واللقب الثالث لفالين، و2.32 مليون مشاهد في الذروة، إضافة إلى ألعاب أونلاين مجانية للعب الآن.', 'excerpt': 'هزمت فوريا فريق ناتوس فينسر 3-1 في نهائي بطولة PGL الكبرى سنغافورة 2026 يوم 13 دجنبر، لتحقق أول بطولة كبرى في تاريخ المنظمة وأول بطولة لمنظمة برازيلية على الإطلاق، مع تتويج مولودوي أفضل لاعب.', 'body': [('p', 'أصبح لكاونتر سترايك البرازيلية أخيرا بطولتها الكبرى. ففي يوم الأحد 13 دجنبر 2026، هزمت فوريا فريق ناتوس فينسر 3-1 في النهائي الكبير لبطولة PGL الكبرى سنغافورة 2026 في ملعب سنغافورة الداخلي، ورفعت الكأس أمام ساحة صاخبة وملايين المشاهدين عبر الإنترنت. وبالنسبة إلى محبي ألعاب أونلاين مجانية والرياضات الإلكترونية والألعاب الرائجة، كانت هذه قصة دجنبر المثالية: قائد مخضرم يكمل رحلة عشر سنوات، ونجم في الحادية والعشرين يقدم واحدا من أعظم أداءات البطولات الكبرى على الإطلاق، وبلد كامل يحتفل بلقبه الأول.'), ('p', 'أقيمت البطولة من 24 نونبر إلى 13 دجنبر بمشاركة 32 فريقا ومجموع جوائز قدره 1.25 مليون دولار، وكانت البطولة الكبرى الخامسة والعشرين في تاريخ كاونتر سترايك والأولى في جنوب شرق آسيا. حصلت فوريا على 500 ألف دولار مقابل المركز الأول، ونافي على 170 ألف دولار للوصافة، وجاء G2 ثالثا بعد فوزه على THE ONE بنتيجة 2-1 في مباراة تحديد المركز الثالث في يوم النهائي نفسه. وتشير أرقام أولية من Esports Charts إلى أن ذروة مشاهدة النهائي بلغت 2,324,958 مشاهدا متزامنا، وهو ما وُصف بأنه ثالث أكبر جمهور في تاريخ كاونتر سترايك.'), ('h2', 'النهائي خريطة بخريطة: داست2 وأينشنت وإنفيرنو وكاش'), ('p', 'بدأت فوريا على خريطتها المختارة داست2 وسيطرت فورا بشوط أول انتهى 10-2 في طريقها إلى فوز 13-5. أنهى مولودوي تلك الخريطة بـ21 قتلا مقابل 7 وفيات وتقييم 1.99، بينما قدم KSCERATO لقطة شهيرة فاز فيها وحده ضد ثلاثة وبنقطة صحة واحدة متبقية. وفي أينشنت، خريطة نافي، تقدمت فوريا أيضا 9-3 في الشوط الأول وأغلقت الخريطة 13-7، مع تسجيل كل من مولودوي وKSCERATO 21 قتلا و9 وفيات فقط. وعند 2-0، أصبحت الكأس على بعد خريطة واحدة.'), ('p', 'رفضت نافي الاستسلام، ففي إنفيرنو سيطرت بعد الاستراحة وفازت 13-8، خريطتها الوحيدة في السلسلة، وأبقت النهائي حيا وذكّرت الجميع بأنها بلغت النهائي دون خسارة أي خريطة في الأدوار الإقصائية، بعد اكتساح FUT Esports وG2. لكن كاش، العائدة خريطة نهائي في بطولة كبرى لأول مرة منذ كاتوفيتسه 2015 وفق التقارير، تحولت إلى تتويج: تقدمت فوريا 9-3 في الشوط الأول، وأنهى فالين الخريطة بـ18 قتلا مقابل 8 وفيات، وحسم قتلاه المزدوجان في الجولة الأخيرة فوزا 13-4 والبطولة.'), ('h2', 'مولودوي، أفضل لاعب: 77 قتلا وتقييم يدخل التاريخ'), ('p', 'سُمّي دانيل «مولودوي» غولوبينكو أفضل لاعب في البطولة من HLTV بعد أرقام نهائي تبدو كخطأ مطبعي: 77 قتلا مقابل 40 وفاة، وتقييم 1.52، و97.8 ضرر في الجولة عبر أربع خرائط. وعلى مستوى البطولة كاملة بلغ متوسط تقييمه 1.44 عبر 16 خريطة وحصد ثماني جوائز أفضل لاعب في الخريطة. وتشير التقارير إلى أن دونك وسيمبل فقط حققا تقييم بطولة أعلى كأفضل لاعب في بطولة كبرى، ما يضع ابن الحادية والعشرين في أرقى صحبة في تاريخ كاونتر سترايك.'), ('p', 'ولم يكن وحده، فقد أنهى KSCERATO النهائي بـ59 قتلا مقابل 39 وفاة وتقييم 1.32، منها أداء 1.97 في كاش، وحل ثانيا في سباق أفضل لاعب بتقييم 1.34 في البطولة. وحقق فالين 51-49 ويوريه 45-40، وكان التوازن حاسما: قاد ماكازي نافي بـ54 قتلا وأضاف ووندرفول 50، لكن قوة فوريا النارية كانت في كل مكان. كما أكملت فوريا الأدوار الإقصائية دون خسارة أي سلسلة: 3-0 في المرحلة الثالثة، ثم سبيريت 2-1 وTHE ONE بنتيجة 2-0 ونافي 3-1، أي سبع سلاسل دون هزيمة و13 خريطة فائزة من 16.'), ('h2', 'البطولة الكبرى الثالثة لفالين، بعد عشر سنوات و3808 أيام'), ('p', 'كان القلب العاطفي للفوز غابرييل «فالين» توليدو، قائد فوريا داخل اللعبة البالغ 35 عاما. هذا لقبه الثالث في البطولات الكبرى، بعد MLG كولومبوس وESL One كولونيا في 2016 مع التشكيلة البرازيلية التي لعبت باسم لومينوسيتي ثم SK Gaming، وكان نهائيه الأول في 2016 أيضا فوزا على نافي. والفاصل بين لقبيه الثاني والثالث هو 3808 أيام، وهو ما وُصف بأنه أطول انتظار بين لقبين كبيرين في تاريخ كاونتر سترايك.'), ('p', 'اكتملت قصة الخلاص من جهة أخرى أيضا، فقد خسرت فوريا في وقت سابق من 2026 نهائي بطولة IEM كولونيا الكبرى 0-3 أمام فريق فالكونز، وهي هزيمة كان يمكن أن تعرّف عامها. وبدلا من ذلك حولت سنغافورة الفضة إلى ذهب وكافأت أقدم لاعبي المنظمة: KSCERATO مع فوريا منذ أكثر من ثماني سنوات ويوريه منذ أكثر من تسع، فاز كل منهما بأول بطولة كبرى، وكذلك يكيندار. وكان فالين يخطط للاعتزال نهاية 2026، ثم أعلن في 30 نونبر أنه سيواصل اللعب مع فوريا في 2027، فيدخل الموسم المقبل بطلا حاليا. كما توّج اللقب موسما ضخما لفوريا شمل بطولة ثندربيك العالمية وPGL ماسترز بوخارست وBLAST رايفلز في هونغ كونغ، وفق تقارير البطولة.'), ('h2', 'لماذا تهم هذه البطولة الرياضات الإلكترونية وألعاب أونلاين المجانية'), ('p', 'أول بطولة كبرى في جنوب شرق آسيا، وأول بطل برازيلي، وجمهور ذروة تجاوز 2.3 مليون، كلها تُظهر وجهة اللعب التنافسي: عالميا، بحجم الملاعب، وتقوده قصص يستطيع الجميع متابعتها. وفي أسبوع دجنبر نفسه توّج أبطال في إسطنبول في PUBG وPUBG Mobile، ما يبرز ازدحام روزنامة الرياضات الإلكترونية. والدرس للاعبين بسيط: العمل الجماعي والسيطرة على الخريطة واتخاذ القرار بهدوء تفوز بالكؤوس، سواء كان المسرح سنغافورة أو علامة تبويب في المتصفح.'), ('p', 'يمكنك تدريب هذه الروح التنافسية هنا مع ألعاب أونلاين مجانية تبدأ فورا دون تحميل أو حساب. استول على الأراضي ضد المنافسين في {game:territory-io-arena|ساحة الأراضي}، واصمد أمام الموجات في {game:monster-survivors|الناجون من الوحوش}، واختبر تصويبك في {game:nova-archery-masters|أساتذة الرماية}، أو تمهّل وتفوق ذهنيا على خصمك في {game:chess-kingdom-masters|أساتذة مملكة الشطرنج}. وتابع {articles|قسم مقالات GoPlayNova} لكل ترند كبير في الألعاب هذا الدجنبر.'), ('h2', 'أسئلة شائعة عن بطولة PGL الكبرى سنغافورة 2026'), ('p', 'من فاز ببطولة PGL الكبرى سنغافورة 2026؟ هزمت فوريا ناتوس فينسر (نافي) 3-1 في النهائي الكبير يوم 13 دجنبر 2026 في ملعب سنغافورة الداخلي: داست2 13-5، أينشنت 13-7، إنفيرنو 8-13، كاش 13-4.'), ('p', 'من كان أفضل لاعب في بطولة سنغافورة الكبرى؟ مولودوي من فوريا، سمّته HLTV أفضل لاعب بعد 77 قتلا و40 وفاة في النهائي وتقييم 1.44 في البطولة عبر 16 خريطة.'), ('p', 'كم ربحت فوريا من الجوائز؟ حصلت فوريا على 500 ألف دولار من مجموع جوائز 1.25 مليون دولار، ونافي على 170 ألف دولار، وG2 صاحب المركز الثالث على 100 ألف دولار.'), ('p', 'لماذا هذا اللقب تاريخي؟ لأنه أول بطولة كبرى لفوريا وأول بطولة كبرى تفوز بها منظمة برازيلية على الإطلاق، وهو أيضا اللقب الثالث لفالين بعد عشر سنوات من لقبي 2016، مع فاصل قياسي قدره 3808 أيام بين بطولتيه الثانية والثالثة.')]}, 'fr': {'title': 'FURIA bat NAVI 3-1 et remporte le Major CS2 de Singapour, une première pour le Brésil', 'seo_title': 'FURIA remporte le PGL Major Singapour 2026 contre NAVI | Jeux en ligne gratuits', 'seo_desc': 'FURIA a battu NAVI 3-1 le 13 décembre pour gagner le PGL Major Singapour 2026, premier Major Counter-Strike du Brésil. molodoy MVP, troisième titre de FalleN, 2,32 M de spectateurs en pic — et des jeux en ligne gratuits.', 'excerpt': 'FURIA a battu Natus Vincere 3-1 en finale du PGL Major Singapour 2026 le 13 décembre, remportant le premier Major de l’organisation et le premier d’une organisation brésilienne, avec molodoy élu MVP.', 'body': [('p', 'Le Counter-Strike brésilien a enfin son Major. Le dimanche 13 décembre 2026, FURIA a battu Natus Vincere 3-1 en grande finale du PGL Major Singapour 2026 au Singapore Indoor Stadium, soulevant le trophée devant une arène en feu et des millions de spectateurs en ligne. Pour les fans de jeux en ligne gratuits, d’esport et de jeux tendance, c’était le scénario parfait de décembre : un capitaine vétéran au bout d’un voyage de dix ans, une star de 21 ans auteur d’une des plus grandes performances de Major, et tout un pays célébrant un premier titre.'), ('p', 'Le tournoi s’est déroulé du 24 novembre au 13 décembre avec 32 équipes et 1,25 million de dollars de prix ; c’était le 25e Major Counter-Strike et le premier en Asie du Sud-Est. FURIA a touché 500 000 dollars, NAVI 170 000 dollars, et G2 a pris la troisième place en battant THE ONE 2-1. Les chiffres préliminaires d’Esports Charts donnent un pic de 2 324 958 spectateurs simultanés en finale, présenté comme la troisième plus grande audience Counter-Strike de l’histoire.'), ('h2', 'La finale, carte par carte : Dust2, Ancient, Inferno, Cache'), ('p', 'FURIA a ouvert sur son choix, Dust2, avec une première mi-temps de 10-2 puis une victoire 13-5. molodoy a fini la carte à 21-7 avec une note de 1,99, et KSCERATO a réussi un clutch célèbre seul contre trois avec un seul point de vie. Sur Ancient, le choix de NAVI, FURIA menait encore 9-3 à la mi-temps et a conclu 13-7, molodoy et KSCERATO signant chacun 21 éliminations pour 9 morts. À 2-0, le trophée n’était plus qu’à une carte.'), ('p', 'NAVI a refusé de céder : sur Inferno, l’équipe a pris le contrôle après la pause et gagné 13-8, sa seule carte de la série, elle qui avait atteint la finale sans perdre une carte en playoffs en balayant FUT Esports et G2. Mais Cache, de retour en finale de Major pour la première fois depuis Katowice 2015 selon les reportages, est devenue un sacre : FURIA menait 9-3 à la mi-temps, FalleN a fini à 18-8, et son double élimination dans le dernier round a scellé un 13-4 et le titre.'), ('h2', 'molodoy, le MVP : 77 éliminations pour l’histoire'), ('p', 'Danil « molodoy » Golubenko a été élu MVP du tournoi par HLTV après une finale aux chiffres irréels : 77 éliminations contre 40 morts, une note de 1,52 et 97,8 dégâts par round sur quatre cartes. Sur tout l’événement, il affiche 1,44 de moyenne en 16 cartes et huit titres de joueur de la carte. Seuls donk et s1mple ont fait mieux comme MVP de Major, selon les reportages, ce qui place le joueur de 21 ans dans le cercle le plus fermé de l’histoire de Counter-Strike.'), ('p', 'Il n’était pas seul : KSCERATO a fini la finale à 59-39 avec 1,32, dont un 1,97 sur Cache, et deuxième au classement MVP du tournoi à 1,34. FalleN a fait 51-49, yuurih 45-40, et cet équilibre a compté : makazze a mené NAVI avec 54 éliminations, w0nderful en a ajouté 50, mais FURIA avait de la puissance partout. FURIA a aussi terminé les playoffs sans perdre une série : 3-0 en Stage 3, Spirit 2-1, THE ONE 2-0, NAVI 3-1, soit sept séries sans défaite et 13 cartes gagnées sur 16.'), ('h2', 'Le troisième Major de FalleN, dix ans et 3 808 jours plus tard'), ('p', 'Le cœur émotionnel du titre est Gabriel « FalleN » Toledo, le leader de FURIA âgé de 35 ans. C’est son troisième Major, après MLG Columbus et ESL One Cologne en 2016 avec l’équipe brésilienne Luminosity puis SK Gaming — et sa première finale de Major, en 2016, était déjà une victoire contre NAVI. L’écart entre son deuxième et son troisième titre est de 3 808 jours, présenté comme la plus longue attente entre deux Majors dans l’histoire de Counter-Strike.'), ('p', 'La rédemption est totale : plus tôt en 2026, FURIA avait perdu la finale du Major IEM Cologne 0-3 contre Team Falcons. Singapour a transformé l’argent en or et récompensé les deux plus anciens joueurs de l’organisation, KSCERATO (plus de huit ans) et yuurih (plus de neuf ans), champions pour la première fois, comme YEKINDAR. FalleN devait prendre sa retraite fin 2026, puis a annoncé le 30 novembre qu’il continuerait en 2027 : il abordera donc la saison prochaine en champion en titre. Le titre couronne aussi une énorme saison de FURIA, avec le Thunderpick World Championship, le PGL Masters Bucarest et BLAST Rivals à Hong Kong.'), ('h2', 'Pourquoi ce Major compte pour l’esport et les jeux en ligne gratuits'), ('p', 'Premier Major en Asie du Sud-Est, premier champion brésilien, plus de 2,3 millions de spectateurs en pic : le jeu compétitif devient mondial, digne des stades, et porté par des histoires que tout le monde peut suivre. La même semaine de décembre a aussi couronné des champions à Istanbul sur PUBG et PUBG Mobile. La leçon pour les joueurs est simple : travail d’équipe, contrôle de la carte et décisions calmes gagnent les trophées, que la scène soit Singapour ou un onglet de navigateur.'), ('p', 'Entraînez cet instinct compétitif ici avec des jeux en ligne gratuits qui démarrent instantanément, sans téléchargement ni compte. Conquérez du territoire dans {game:territory-io-arena|Territory.io Arena}, survivez aux vagues de {game:monster-survivors|Monster Survivors}, testez votre visée dans {game:nova-archery-masters|Nova Archery Masters} ou battez votre adversaire aux échecs dans {game:chess-kingdom-masters|Chess Kingdom Masters}. Et suivez la {articles|section articles de GoPlayNova} pour toutes les grandes tendances de décembre.'), ('h2', 'Questions fréquentes sur le PGL Major Singapour 2026'), ('p', 'Qui a gagné le PGL Major Singapour 2026 ? FURIA a battu Natus Vincere (NAVI) 3-1 en grande finale le 13 décembre 2026 au Singapore Indoor Stadium : Dust2 13-5, Ancient 13-7, Inferno 8-13, Cache 13-4.'), ('p', 'Qui était le MVP du Major de Singapour ? molodoy, de FURIA, élu MVP par HLTV après 77 éliminations et 40 morts en finale et une note de 1,44 sur 16 cartes.'), ('p', 'Combien FURIA a-t-elle gagné ? 500 000 dollars sur un total de 1,25 million ; NAVI a reçu 170 000 dollars et G2, troisième, 100 000 dollars.'), ('p', 'Pourquoi ce titre est-il historique ? C’est le premier Major de FURIA et le premier jamais gagné par une organisation brésilienne, et le troisième de FalleN, dix ans après 2016, avec un écart record de 3 808 jours entre son deuxième et son troisième titre.')]}, 'es': {'title': 'FURIA vence a NAVI 3-1 y gana el Major de CS2 en Singapur, el primero de Brasil', 'seo_title': 'FURIA gana el PGL Major Singapur 2026 contra NAVI | Juegos gratis online', 'seo_desc': 'FURIA venció a NAVI 3-1 el 13 de diciembre y ganó el PGL Major Singapur 2026, el primer Major de Counter-Strike para Brasil. molodoy MVP, tercer título de FalleN y 2,32 M de espectadores — más juegos gratis online.', 'excerpt': 'FURIA derrotó a Natus Vincere 3-1 en la gran final del PGL Major Singapur 2026 el 13 de diciembre, logrando el primer Major de la organización y el primero de una organización brasileña, con molodoy como MVP.', 'body': [('p', 'El Counter-Strike brasileño por fin tiene su Major. El domingo 13 de diciembre de 2026, FURIA venció a Natus Vincere 3-1 en la gran final del PGL Major Singapur 2026 en el Singapore Indoor Stadium, levantando el trofeo ante una arena entregada y millones de espectadores online. Para los fans de los juegos gratis online, los esports y los juegos en tendencia, fue la historia perfecta de diciembre: un capitán veterano completando un viaje de diez años, una estrella de 21 años con una de las mayores actuaciones en un Major y todo un país celebrando su primer título.'), ('p', 'El torneo se jugó del 24 de noviembre al 13 de diciembre con 32 equipos y 1,25 millones de dólares en premios; fue el 25.º Major de Counter-Strike y el primero en el Sudeste Asiático. FURIA se llevó 500.000 dólares, NAVI 170.000 y G2 fue tercero tras vencer 2-1 a THE ONE. Las cifras preliminares de Esports Charts sitúan el pico de la final en 2.324.958 espectadores simultáneos, la tercera mayor audiencia de Counter-Strike de la historia según los reportes.'), ('h2', 'La final, mapa a mapa: Dust2, Ancient, Inferno y Cache'), ('p', 'FURIA abrió en su elección, Dust2, con un 10-2 en la primera mitad y victoria 13-5. molodoy cerró el mapa 21-7 con un rating de 1,99, y KSCERATO firmó un clutch famoso en solitario contra tres con un solo punto de vida. En Ancient, elección de NAVI, FURIA también lideró 9-3 al descanso y cerró 13-7, con molodoy y KSCERATO sumando 21 bajas y solo 9 muertes cada uno. Con el 2-0, el trofeo quedó a un mapa.'), ('p', 'NAVI se negó a caer: en Inferno tomó el control tras el descanso y ganó 13-8, su único mapa de la serie, después de llegar a la final sin perder un mapa en playoffs barriendo a FUT Esports y G2. Pero Cache, de vuelta en una final de Major por primera vez desde Katowice 2015 según los reportes, fue una coronación: FURIA lideró 9-3, FalleN terminó 18-8 y su doble baja en la última ronda selló el 13-4 y el campeonato.'), ('h2', 'molodoy, el MVP: 77 bajas para la historia'), ('p', 'Danil «molodoy» Golubenko fue nombrado MVP del torneo por HLTV tras una final de cifras irreales: 77 bajas contra 40 muertes, rating de 1,52 y 97,8 de daño por ronda en cuatro mapas. En todo el evento promedió 1,44 en 16 mapas y sumó ocho premios al jugador del mapa. Solo donk y s1mple han logrado un rating mayor como MVP de un Major, según los reportes, lo que coloca al jugador de 21 años en el club más exclusivo de la historia de Counter-Strike.'), ('p', 'No estuvo solo: KSCERATO cerró la final 59-39 con 1,32, incluido un 1,97 en Cache, y fue segundo en la carrera por el MVP con 1,34. FalleN hizo 51-49 e yuurih 45-40, y ese equilibrio importó: makazze lideró a NAVI con 54 bajas y w0nderful añadió 50, pero FURIA tenía fuego en todas partes. FURIA además completó los playoffs sin perder una serie: 3-0 en la Fase 3, Spirit 2-1, THE ONE 2-0 y NAVI 3-1, siete series sin derrota y 13 mapas ganados de 16.'), ('h2', 'El tercer Major de FalleN, diez años y 3.808 días después'), ('p', 'El corazón emocional del título fue Gabriel «FalleN» Toledo, líder de FURIA de 35 años. Es su tercer Major, tras MLG Columbus y ESL One Cologne en 2016 con el equipo brasileño que jugó como Luminosity y luego SK Gaming, y su primera final de Major en 2016 también fue una victoria sobre NAVI. La brecha entre su segundo y tercer título es de 3.808 días, la espera más larga entre dos Majors en la historia de Counter-Strike según los reportes.'), ('p', 'La redención es completa: antes en 2026 FURIA había perdido la final del Major IEM Colonia 0-3 ante Team Falcons. Singapur convirtió la plata en oro y premió a los dos jugadores más veteranos de la organización, KSCERATO (más de ocho años) e yuurih (más de nueve), campeones por primera vez, igual que YEKINDAR. FalleN planeaba retirarse a finales de 2026, pero el 30 de noviembre anunció que seguirá en 2027, así que entrará a la próxima temporada como campeón vigente. El título coronó además una enorme temporada de FURIA, con el Thunderpick World Championship, el PGL Masters Bucarest y BLAST Rivals en Hong Kong.'), ('h2', 'Por qué este Major importa para los esports y los juegos gratis online'), ('p', 'Primer Major en el Sudeste Asiático, primer campeón brasileño y más de 2,3 millones de espectadores en el pico: el juego competitivo es global, de estadio y guiado por historias que cualquiera puede seguir. Esa misma semana de diciembre también coronó campeones en Estambul en PUBG y PUBG Mobile. La lección para los jugadores es simple: trabajo en equipo, control del mapa y decisiones con calma ganan trofeos, ya sea el escenario Singapur o una pestaña del navegador.'), ('p', 'Practica ese instinto competitivo aquí con juegos gratis online que empiezan al instante, sin descargas ni cuentas. Conquista territorio en {game:territory-io-arena|Territory.io Arena}, sobrevive a las oleadas de {game:monster-survivors|Monster Survivors}, prueba tu puntería en {game:nova-archery-masters|Nova Archery Masters} o vence a tu rival al ajedrez en {game:chess-kingdom-masters|Chess Kingdom Masters}. Y sigue la {articles|sección de artículos de GoPlayNova} para todas las grandes tendencias de diciembre.'), ('h2', 'Preguntas frecuentes sobre el PGL Major Singapur 2026'), ('p', '¿Quién ganó el PGL Major Singapur 2026? FURIA venció a Natus Vincere (NAVI) 3-1 en la gran final el 13 de diciembre de 2026 en el Singapore Indoor Stadium: Dust2 13-5, Ancient 13-7, Inferno 8-13 y Cache 13-4.'), ('p', '¿Quién fue el MVP del Major de Singapur? molodoy, de FURIA, nombrado MVP por HLTV tras 77 bajas y 40 muertes en la final y un rating de 1,44 en 16 mapas.'), ('p', '¿Cuánto dinero ganó FURIA? 500.000 dólares de un total de 1,25 millones; NAVI recibió 170.000 y G2, tercero, 100.000 dólares.'), ('p', '¿Por qué es histórico este título? Es el primer Major de FURIA y el primero ganado por una organización brasileña, y el tercero de FalleN, diez años después de 2016, con una brecha récord de 3.808 días entre su segundo y tercer campeonato.')]}, 'pt': {'title': 'FURIA vence a NAVI por 3-1 e ganha o Major de CS2 em Singapura, o primeiro do Brasil', 'seo_title': 'FURIA ganha o PGL Major Singapura 2026 contra a NAVI | Jogos grátis online', 'seo_desc': 'A FURIA venceu a NAVI por 3-1 a 13 de dezembro e ganhou o PGL Major Singapura 2026, o primeiro Major de Counter-Strike do Brasil. molodoy MVP, terceiro título de FalleN e 2,32 M de espectadores — mais jogos grátis online.', 'excerpt': 'A FURIA derrotou a Natus Vincere por 3-1 na grande final do PGL Major Singapura 2026, a 13 de dezembro, conquistando o primeiro Major da organização e o primeiro de uma organização brasileira, com molodoy eleito MVP.', 'body': [('p', 'O Counter-Strike brasileiro tem finalmente o seu Major. No domingo, 13 de dezembro de 2026, a FURIA venceu a Natus Vincere por 3-1 na grande final do PGL Major Singapura 2026, no Singapore Indoor Stadium, levantando o troféu diante de uma arena em festa e milhões de espectadores online. Para os fãs de jogos grátis online, esports e jogos em tendência, foi a história perfeita de dezembro: um capitão veterano a completar uma viagem de dez anos, uma estrela de 21 anos com uma das maiores exibições num Major e um país inteiro a celebrar o primeiro título.'), ('p', 'O torneio decorreu de 24 de novembro a 13 de dezembro, com 32 equipas e 1,25 milhões de dólares em prémios; foi o 25.º Major de Counter-Strike e o primeiro no Sudeste Asiático. A FURIA levou 500 mil dólares, a NAVI 170 mil e a G2 ficou em terceiro após vencer a THE ONE por 2-1. Os números preliminares da Esports Charts colocam o pico da final em 2.324.958 espectadores simultâneos, a terceira maior audiência de Counter-Strike de sempre, segundo as reportagens.'), ('h2', 'A final, mapa a mapa: Dust2, Ancient, Inferno e Cache'), ('p', 'A FURIA abriu na sua escolha, Dust2, com 10-2 na primeira metade e vitória por 13-5. molodoy fechou o mapa com 21-7 e rating de 1,99, e KSCERATO fez um clutch famoso sozinho contra três com um único ponto de vida. Em Ancient, escolha da NAVI, a FURIA também liderou 9-3 ao intervalo e fechou 13-7, com molodoy e KSCERATO a somarem 21 abates e apenas 9 mortes cada um. Com o 2-0, o troféu ficou a um mapa de distância.'), ('p', 'A NAVI recusou-se a cair: em Inferno assumiu o controlo após o intervalo e venceu 13-8, o seu único mapa da série, depois de chegar à final sem perder um mapa nos playoffs, varrendo FUT Esports e G2. Mas Cache, de volta a uma final de Major pela primeira vez desde Katowice 2015, segundo as reportagens, foi uma coroação: a FURIA liderou 9-3, FalleN terminou 18-8 e o seu abate duplo na última ronda selou o 13-4 e o campeonato.'), ('h2', 'molodoy, o MVP: 77 abates para a história'), ('p', 'Danil «molodoy» Golubenko foi eleito MVP do torneio pela HLTV após uma final de números irreais: 77 abates contra 40 mortes, rating de 1,52 e 97,8 de dano por ronda em quatro mapas. Em todo o evento teve média de 1,44 em 16 mapas e somou oito prémios de jogador do mapa. Só donk e s1mple conseguiram um rating maior como MVP de um Major, segundo as reportagens, o que coloca o jogador de 21 anos no clube mais exclusivo da história do Counter-Strike.'), ('p', 'Não esteve sozinho: KSCERATO fechou a final com 59-39 e 1,32, incluindo um 1,97 em Cache, e foi segundo na corrida pelo MVP com 1,34. FalleN fez 51-49 e yuurih 45-40, e esse equilíbrio contou: makazze liderou a NAVI com 54 abates e w0nderful acrescentou 50, mas a FURIA tinha poder de fogo em todo o lado. A FURIA completou ainda os playoffs sem perder uma série: 3-0 na Fase 3, Spirit 2-1, THE ONE 2-0 e NAVI 3-1, sete séries sem derrota e 13 mapas ganhos em 16.'), ('h2', 'O terceiro Major de FalleN, dez anos e 3.808 dias depois'), ('p', 'O coração emocional do título foi Gabriel «FalleN» Toledo, líder da FURIA de 35 anos. É o seu terceiro Major, depois de MLG Columbus e ESL One Cologne em 2016 com a equipa brasileira que jogou como Luminosity e depois SK Gaming, e a sua primeira final de Major, em 2016, também foi uma vitória sobre a NAVI. O intervalo entre o segundo e o terceiro título é de 3.808 dias, a espera mais longa entre dois Majors na história do Counter-Strike, segundo as reportagens.'), ('p', 'A redenção é completa: antes, em 2026, a FURIA tinha perdido a final do Major IEM Colónia por 0-3 frente à Team Falcons. Singapura transformou a prata em ouro e premiou os dois jogadores mais antigos da organização, KSCERATO (mais de oito anos) e yuurih (mais de nove), campeões pela primeira vez, tal como YEKINDAR. FalleN planeava reformar-se no fim de 2026, mas a 30 de novembro anunciou que continua em 2027, pelo que entrará na próxima época como campeão em título. O título coroou ainda uma enorme época da FURIA, com o Thunderpick World Championship, o PGL Masters Bucareste e o BLAST Rivals em Hong Kong.'), ('h2', 'Porque este Major importa para os esports e os jogos grátis online'), ('p', 'Primeiro Major no Sudeste Asiático, primeiro campeão brasileiro e mais de 2,3 milhões de espectadores no pico: o jogo competitivo é global, de estádio e guiado por histórias que qualquer pessoa pode seguir. Na mesma semana de dezembro também foram coroados campeões em Istambul no PUBG e no PUBG Mobile. A lição para os jogadores é simples: trabalho de equipa, controlo do mapa e decisões com calma ganham troféus, seja o palco Singapura ou um separador do navegador.'), ('p', 'Treina esse instinto competitivo aqui com jogos grátis online que começam de imediato, sem downloads nem contas. Conquista território em {game:territory-io-arena|Territory.io Arena}, sobrevive às vagas de {game:monster-survivors|Monster Survivors}, testa a pontaria em {game:nova-archery-masters|Nova Archery Masters} ou vence o adversário no xadrez em {game:chess-kingdom-masters|Chess Kingdom Masters}. E segue a {articles|secção de artigos da GoPlayNova} para todas as grandes tendências de dezembro.'), ('h2', 'Perguntas frequentes sobre o PGL Major Singapura 2026'), ('p', 'Quem ganhou o PGL Major Singapura 2026? A FURIA venceu a Natus Vincere (NAVI) por 3-1 na grande final, a 13 de dezembro de 2026, no Singapore Indoor Stadium: Dust2 13-5, Ancient 13-7, Inferno 8-13 e Cache 13-4.'), ('p', 'Quem foi o MVP do Major de Singapura? molodoy, da FURIA, eleito MVP pela HLTV após 77 abates e 40 mortes na final e um rating de 1,44 em 16 mapas.'), ('p', 'Quanto dinheiro ganhou a FURIA? 500 mil dólares de um total de 1,25 milhões; a NAVI recebeu 170 mil e a G2, terceira, 100 mil dólares.'), ('p', 'Porque é este título histórico? É o primeiro Major da FURIA e o primeiro ganho por uma organização brasileira, e o terceiro de FalleN, dez anos depois de 2016, com um intervalo recorde de 3.808 dias entre o segundo e o terceiro campeonato.')]}}},
 
 {'date': '2026-12-16',
  'hero': 'witcher-4-2026-huntress-castle-art.webp',
