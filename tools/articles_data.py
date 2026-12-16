@@ -16,6 +16,663 @@
 #   {game:<slug>|<label>}  {cat:<slug>|<label>}  {articles|<label>}
 # Arabic copy is Fusha (owner order). No invented statistics or fake news.
 ARTICLES = [
+{'date': '2026-12-16',
+ 'hero': 'witcher-4-2026-huntress-castle-art.webp',
+ 'hero_kind': 'generated',
+ 'i18n': {'ar': {'body': [('p',
+                           'إذا كنت تتابع ألعاب أونلاين مجانية وأخبار ألعاب تقمّص الأدوار الكبرى '
+                           'معا، فقد عرّف رقم واحد هذا الأسبوع: مليون. أعلنت شركة سي دي بروجكت ريد '
+                           'في 11 دجنبر 2026 أن لعبة ذا ويتشر 4 تجاوزت مليون قائمة أمنيات في أقل '
+                           'من 24 ساعة، محتسبة كل المتاجر التي ظهرت فيها اللعبة للتو. وجاءت هذه '
+                           'الموجة بعد العرض السينمائي الجديد «عالم على الحافة» الذي عُرض في حفل '
+                           'جوائز الألعاب 2026 في لوس أنجلوس يوم 10 دجنبر، وانتهى بمفاجأة لم '
+                           'يتوقعها أحد: ليدي غاغا تؤدي دور أوريليا فاندرهوف، حاكمة سينترا '
+                           'المعيّنة من نيلفغارد.'),
+                          ('p',
+                           'لم يكتف العرض بإشعال الإنترنت لليلة واحدة، فقد فازت ذا ويتشر 4 أيضا '
+                           'بجائزة اللعبة الأكثر انتظارا في الحفل، متفوقة على منافسين كبار مثل غود '
+                           'أوف وور لاوفي وريزيدنت إيفل فيرونيكا وفاينل فانتسي 7 ريفيليشن، وفق '
+                           'تقارير الحفل. وفُتحت قوائم الأمنيات في الليلة نفسها على متجر بلايستيشن '
+                           'ومتجر إكس بوكس ومتاجر الحاسوب ومنها ستيم وGOG ومتجر إيبك وباتل.نت، '
+                           'وهذا بالضبط ما جعل العداد يتحرك بهذه السرعة: لم يضطر المعجبون إلى '
+                           'الانتظار لإظهار دعمهم.'),
+                          ('h2', 'من هي أوريليا فاندرهوف، ولماذا تهم مشاركة ليدي غاغا؟'),
+                          ('p',
+                           'أوريليا فاندرهوف هي حاكمة سينترا المعيّنة من نيلفغارد، وسينترا هي موطن '
+                           'سيري، بطلة الملحمة الجديدة. تصفها سي دي بروجكت ريد بأنها وسيطة سلطة '
+                           'مهيبة تخفي سرا وحشيا، ويُختتم العرض بها وهي تمسح الدم عن وجهها، في '
+                           'تلميح إلى أن مسؤولة البلاط الأنيقة والوحش شخص واحد. ولم تكتف ليدي غاغا '
+                           'بإعارة صوتها وملامحها، بل تفيد التقارير بأنها شاركت في التقاط الحركة '
+                           'الكامل، وظهرت بنفسها على مسرح حفل جوائز الألعاب لتقديم الشخصية.'),
+                          ('p',
+                           'استعانة الألعاب بالنجوم ليست جديدة، لكن هذه المرة مختلفة. ليدي غاغا '
+                           'كاتبة أغاني حائزة على الأوسكار وممثلة شاشة معروفة، وسينترا ليست موقعا '
+                           'جانبيا بل قلب القصة السياسي، المنقسم بين موالين لنيلفغارد ووطنيين '
+                           'سينتريين. ووضع نجمة بوب عالمية في قلب هذا الصراع يحوّل كل عرض قادم إلى '
+                           'خبر ترفيهي عام يتجاوز صحافة الألعاب المعتادة. وبالنسبة إلى لعبة ما '
+                           'تزال على بعد عامين من الإطلاق، فهذا الانتشار لا يُقدّر بثمن، ورقم '
+                           'قوائم الأمنيات القياسي أول دليل عليه.'),
+                          ('h2', 'سيري تقود وجيرالت يعود: ما أظهره العرض'),
+                          ('p',
+                           'عرض «عالم على الحافة» مبني داخل محرك أنريل إنجن 5، ويقول الاستوديو إن '
+                           'اللعبة النهائية ينبغي أن تطابقه بصريا. تعمل سيري الآن صائدة وحوش '
+                           'محترفة تأخذ العقود وتصطاد الوحوش، بينما يعود جيرالت مرشدا لها لا بطلا '
+                           'رئيسيا. ويقدّم العرض منطقتي سينترا وكوفير ويعيد وجوها مألوفة، وتذكر '
+                           'التقارير أيضا القزم إيورفيث بين الشخصيات العائدة. كما أُعلن على المسرح '
+                           'عن عضوين جديدين في طاقم التمثيل: ماثيو لويس بدور الملك تانكريد، '
+                           'وترافيس فيمل بدور صائد الوحوش المخضرم زاين.'),
+                          ('p',
+                           'هذه البنية — بطلة جديدة ومرشد قديم ومملكة منقسمة سياسيا ووحش يختبئ في '
+                           'العلن داخل البلاط — هي سرد ويتشر الكلاسيكي بعينه. وإذا كنت تحب ألغاز '
+                           'الفانتازيا المظلمة بجرعات أصغر، فتضم ألعابنا المجانية أونلاين تحقيقات '
+                           'بالنقر مثل {game:escape-room-mysteries|ألغاز غرفة الهروب} وبحثا عن '
+                           'الكنوز في {game:hidden-treasure|الكنز المخفي}، وهي تشبع الرغبة نفسها '
+                           'في دقائق بدل مئات الساعات.'),
+                          ('h2', 'مليون قائمة أمنيات: ما حجم هذا الرقم حقا؟'),
+                          ('p',
+                           'قوائم الأمنيات هي أقرب ما تملكه الصناعة إلى مقياس علني للطلبات '
+                           'المسبقة. نشرت سي دي بروجكت ريد الرقم الإجمالي عبر كل المتاجر دون '
+                           'تقسيمه حسب المنصة، وستيم لا يكشف أعداد قوائم الأمنيات المطلقة، لذا '
+                           'فالمليون صادر عن الاستوديو نفسه كما نقلته وسائل مثل غادجتس 360 وغيمز '
+                           'رادار+. وحتى مع هذا التحفظ، فإن تجاوز سبعة أرقام في يوم واحد، قبل نحو '
+                           'عامين من الإصدار ودون إعلان سعر أو طلبات مسبقة، يضع ذا ويتشر 4 بين '
+                           'أكثر الألعاب القادمة إدراجا في قوائم الأمنيات في أي مكان.'),
+                          ('p',
+                           'السياق مهم أيضا. أصبحت ذا ويتشر 3: الصيد البري من أكثر ألعاب تقمّص '
+                           'الأدوار مبيعا على الإطلاق، وما تزال توسعاتها تُعد المعيار الذهبي '
+                           'للمحتوى القصصي الإضافي. عقد من حسن النية وبطلة جديدة محبوبة وطاقم مليء '
+                           'بالنجوم وعرض بدا كفيلم: مليون قائمة أمنيات ليس مفاجأة بقدر ما هو قياس '
+                           'لحجم الثقة التي راكمتها السلسلة. والاختبار الحقيقي هو ما إذا كانت هذه '
+                           'الثقة ستصمد عامين آخرين من تحديثات التطوير.'),
+                          ('h2', 'موعد الإصدار والمنصات وما يزال مجهولا'),
+                          ('p',
+                           'تستهدف ذا ويتشر 4 إطلاقا في عام 2028 على بلايستيشن 5 وإكس بوكس سيريس '
+                           'X|S والحاسوب. لا يوجد تاريخ إصدار دقيق ولا سعر ولا برنامج طلبات مسبقة '
+                           'بعد، ولم تعلن سي دي بروجكت ريد عن نسخ أو تذكرة موسمية. وكان الاستوديو '
+                           'قد عرض سابقا عرضا تقنيا لمحرك أنريل إنجن 5 في يونيو 2025، لذا فعرض '
+                           'دجنبر هو ثاني نظرة علنية كبرى على اللعبة، ويركز هذه المرة على القصة '
+                           'والشخصيات بدل التقنية. توقّع أن تكون الخطوات الكبرى التالية لقطات لعب '
+                           'فعلي، ثم إعلان تاريخ الإصدار في عرض مستقبلي.'),
+                          ('p',
+                           'وأثناء انتظارك عام 2028، يتابع {articles|قسم المقالات في GoPlayNova} '
+                           'كل ترند كبير في عالم الألعاب، وكتالوجنا من ألعاب أونلاين مجانية جاهز '
+                           'فورا في متصفحك دون تحميل أو حساب. دافع عن مملكة في '
+                           '{game:tower-defense-kingdom|مملكة الدفاع بالأبراج} أو انجُ من جحافل '
+                           'الوحوش في {game:monster-survivors|الناجون من الوحوش} لتذوّق سريع '
+                           'لأجواء الفانتازيا.'),
+                          ('h2', 'أسئلة شائعة عن ذا ويتشر 4'),
+                          ('p',
+                           'متى تصدر ذا ويتشر 4؟ تستهدف سي دي بروجكت ريد عام 2028 على بلايستيشن 5 '
+                           'وإكس بوكس سيريس X|S والحاسوب، دون إعلان تاريخ دقيق أو سعر بعد.'),
+                          ('p',
+                           'ما دور ليدي غاغا في ذا ويتشر 4؟ تؤدي دور أوريليا فاندرهوف، حاكمة '
+                           'سينترا المعيّنة من نيلفغارد وموطن سيري، وهي مسؤولة قوية تخفي سرا '
+                           'وحشيا. وقد قدّمت الصوت والملامح والتقاط الحركة.'),
+                          ('p',
+                           'هل جيرالت موجود في ذا ويتشر 4؟ نعم. سيري هي بطلة الملحمة الجديدة، '
+                           'ويعود جيرالت مرشدا لها. كما قدّم عرض دجنبر 2026 الملك تانكريد بدور '
+                           'ماثيو لويس وصائد الوحوش المخضرم زاين بدور ترافيس فيمل.'),
+                          ('p',
+                           'كم عدد قوائم أمنيات ذا ويتشر 4؟ أعلنت سي دي بروجكت ريد في 11 دجنبر '
+                           '2026 أن اللعبة تجاوزت مليون قائمة أمنيات في أقل من 24 ساعة عبر متجر '
+                           'بلايستيشن ومتجر إكس بوكس وستيم وGOG ومتجر إيبك وباتل.نت، مباشرة بعد '
+                           'عرضها في حفل جوائز الألعاب.')],
+                 'excerpt': 'أكدت شركة سي دي بروجكت ريد في 11 دجنبر أن لعبة ذا ويتشر 4 تجاوزت '
+                            'مليون قائمة أمنيات في أقل من 24 ساعة، مباشرة بعد أن كشف عرض «عالم على '
+                            'الحافة» عن ليدي غاغا حاكمةً لسينترا. إليك كل ما نعرفه عن أكثر ألعاب '
+                            'تقمّص الأدوار انتظارا في هذا العقد.',
+                 'seo_desc': 'تجاوزت لعبة ذا ويتشر 4 مليون قائمة أمنيات في أقل من 24 ساعة بعد أن '
+                             'كشف عرضها في حفل جوائز الألعاب 2026 عن ليدي غاغا بدور أوريليا '
+                             'فاندرهوف. سيري وجيرالت وإطلاق 2028 والمنصات، إضافة إلى ألعاب أونلاين '
+                             'مجانية للعب الآن.',
+                 'seo_title': 'ذا ويتشر 4: مليون قائمة أمنيات وليدي غاغا بدور أوريليا | أخبار '
+                              'ألعاب أونلاين مجانية',
+                 'title': 'ذا ويتشر 4 تصل إلى مليون قائمة أمنيات في يوم واحد بعد الكشف عن ليدي '
+                          'غاغا'},
+          'en': {'body': [('p',
+                           'If you follow free online games and big RPG news alike, one number '
+                           'defined this week: one million. CD Projekt Red announced on 11 '
+                           'December 2026 that The Witcher 4 had passed one million wishlists in '
+                           'under 24 hours, counting every storefront where the game had just gone '
+                           'live. The surge followed the new cinematic trailer World on the Brink, '
+                           'shown at The Game Awards 2026 in Los Angeles on 10 December, which '
+                           'ended with a reveal nobody had on their bingo card: Lady Gaga plays '
+                           'Aurelia Vanderhoff, the Nilfgaardian governor of Cintra.'),
+                          ('p',
+                           'The trailer did more than break the internet for an evening. The '
+                           'Witcher 4 also won Most Anticipated Game at the ceremony, beating '
+                           'heavyweight rivals such as God of War Laufey, Resident Evil Veronica '
+                           'and Final Fantasy VII Revelation, according to reports from the show. '
+                           'Wishlisting opened the same night on the PlayStation Store, the Xbox '
+                           'Store and PC storefronts including Steam, GOG, the Epic Games Store '
+                           'and Battle.net, which is exactly why the counter could move so fast: '
+                           'fans did not have to wait to show their support.'),
+                          ('h2', 'Who is Aurelia Vanderhoff, and why does Lady Gaga matter?'),
+                          ('p',
+                           'Aurelia Vanderhoff is the Nilfgaard-appointed governor of Cintra, the '
+                           'homeland of Ciri, the protagonist of the new saga. CD Projekt Red '
+                           'describes her as a regal power broker who hides a monstrous secret, '
+                           'and the trailer closes with her wiping blood from her face — a hint '
+                           'that the polished court official and the monster are the same person. '
+                           'Lady Gaga did not only lend her voice and likeness; reports say she '
+                           'took part in full motion capture, and she appeared on stage at The '
+                           'Game Awards to introduce the character herself.'),
+                          ('p',
+                           'Celebrity casting in games is nothing new, but this one lands '
+                           'differently. Lady Gaga is an Oscar-winning songwriter and an '
+                           'established screen actor, and Cintra is not a side location: it is the '
+                           'political heart of the story, split between Nilfgaardian loyalists and '
+                           'Cintrian patriots. Putting a global pop star at the centre of that '
+                           'conflict turns every future trailer into mainstream entertainment '
+                           'news, far beyond the usual gaming press. For a game still two years '
+                           'from launch, that kind of reach is priceless — and the wishlist record '
+                           'is the first proof.'),
+                          ('h2', 'Ciri leads, Geralt returns: what the trailer showed'),
+                          ('p',
+                           'The World on the Brink trailer is built in-engine on Unreal Engine 5, '
+                           'and the studio says the finished game should match it visually. Ciri '
+                           'now works as a professional witcher, taking contracts and hunting '
+                           'monsters, while Geralt returns as her mentor rather than the lead. The '
+                           'footage introduces the regions of Cintra and Kovir and brings back '
+                           'familiar faces, with reports also naming the elf Iorveth among the '
+                           'returning characters. Two more cast members were announced on stage: '
+                           'Matthew Lewis as King Tankred and Travis Fimmel as a veteran witcher '
+                           'named Zayin.'),
+                          ('p',
+                           'That structure — a new hero, an old mentor, a politically divided '
+                           'kingdom and a monster hiding in plain sight at court — is classic '
+                           'Witcher storytelling. If you enjoy dark fantasy mysteries in smaller '
+                           'doses, our free online games include point-and-click investigations '
+                           'such as {game:escape-room-mysteries|Escape Room Mysteries} and '
+                           'treasure hunts in {game:hidden-treasure|Hidden Treasure}, which '
+                           'scratch a similar itch in minutes instead of hundreds of hours.'),
+                          ('h2', 'One million wishlists: how big is that, really?'),
+                          ('p',
+                           'Wishlists are the closest thing the industry has to a public pre-order '
+                           'thermometer. CD Projekt Red published the combined figure across all '
+                           'storefronts without splitting it by platform, and Steam does not '
+                           'disclose absolute wishlist numbers, so the million comes from the '
+                           'studio itself, as reported by outlets such as Gadgets 360 and '
+                           'GamesRadar+. Even with that caveat, crossing seven figures in a single '
+                           'day, roughly two years before release and with no price or pre-orders '
+                           'announced, puts The Witcher 4 among the most-wishlisted upcoming games '
+                           'anywhere.'),
+                          ('p',
+                           'The context matters too. The Witcher 3: Wild Hunt became one of the '
+                           'best-selling RPGs ever made, and its expansions are still held up as '
+                           'the gold standard for story DLC. A decade of goodwill, a beloved new '
+                           'protagonist, a star-studded cast and a trailer that looked like a '
+                           'film: the million wishlists are less a surprise than a measurement of '
+                           'how much trust the series has banked. The real test will be whether '
+                           'that trust survives two more years of development updates.'),
+                          ('h2', 'Release window, platforms and what is still unknown'),
+                          ('p',
+                           'The Witcher 4 is targeting a 2028 launch on PlayStation 5, Xbox Series '
+                           'X|S and PC. There is no exact release date, no price and no pre-order '
+                           'programme yet, and CD Projekt Red has not announced editions or a '
+                           'season pass. The studio previously showed an Unreal Engine 5 tech demo '
+                           'in June 2025, so the December trailer is the second major public look '
+                           'at the game — this time focused on story and characters rather than '
+                           'technology. Expect the next big beats to be gameplay footage and, '
+                           'eventually, a release date announcement, likely at a future showcase.'),
+                          ('p',
+                           'While you wait for 2028, the {articles|GoPlayNova articles section} '
+                           'follows every major trend in gaming, and our catalogue of free online '
+                           'games is ready instantly in your browser — no download, no account. '
+                           'Defend a kingdom in {game:tower-defense-kingdom|Tower Defense Kingdom} '
+                           'or survive monster hordes in {game:monster-survivors|Monster '
+                           'Survivors} for a quick taste of the fantasy mood.'),
+                          ('h2', 'Frequently asked questions about The Witcher 4'),
+                          ('p',
+                           'When does The Witcher 4 come out? CD Projekt Red is targeting 2028 on '
+                           'PS5, Xbox Series X|S and PC, with no exact date or price announced '
+                           'yet.'),
+                          ('p',
+                           'Who does Lady Gaga play in The Witcher 4? She plays Aurelia '
+                           'Vanderhoff, the Nilfgaardian governor of Cintra, Ciri’s homeland, a '
+                           'powerful official who hides a monstrous secret. She provided voice, '
+                           'likeness and motion capture.'),
+                          ('p',
+                           'Is Geralt in The Witcher 4? Yes. Ciri is the protagonist of the new '
+                           'saga, and Geralt returns as her mentor. The December 2026 trailer also '
+                           'introduced King Tankred, played by Matthew Lewis, and the veteran '
+                           'witcher Zayin, played by Travis Fimmel.'),
+                          ('p',
+                           'How many wishlists does The Witcher 4 have? CD Projekt Red announced '
+                           'on 11 December 2026 that the game passed one million wishlists in '
+                           'under 24 hours across PlayStation Store, Xbox Store, Steam, GOG, Epic '
+                           'Games Store and Battle.net, right after its Game Awards trailer.')],
+                 'excerpt': 'CD Projekt Red confirmed on 11 December that The Witcher 4 crossed '
+                            'one million wishlists in less than 24 hours, right after the World on '
+                            'the Brink trailer revealed Lady Gaga as the governor of Cintra. Here '
+                            'is everything we know about the most anticipated RPG of the decade.',
+                 'seo_desc': 'The Witcher 4 passed 1 million wishlists in under 24 hours after its '
+                             'Game Awards 2026 trailer revealed Lady Gaga as Aurelia Vanderhoff. '
+                             'Ciri, Geralt, 2028 launch, platforms — plus free online games to '
+                             'play now.',
+                 'seo_title': 'The Witcher 4: 1 Million Wishlists, Lady Gaga as Aurelia | Free '
+                              'Online Games News',
+                 'title': 'The Witcher 4 Hits 1 Million Wishlists in a Day After the Lady Gaga '
+                          'Reveal'},
+          'es': {'body': [('p',
+                           'Si sigues tanto los juegos gratis online como las grandes noticias de '
+                           'RPG, un número definió esta semana: un millón. CD Projekt Red anunció '
+                           'el 11 de diciembre de 2026 que The Witcher 4 había superado un millón '
+                           'de listas de deseos en menos de 24 horas, sumando todas las tiendas '
+                           'donde el juego acababa de aparecer. La ola llegó tras el nuevo tráiler '
+                           'cinemático World on the Brink, mostrado en The Game Awards 2026 en Los '
+                           'Ángeles el 10 de diciembre, que terminó con una revelación que nadie '
+                           'esperaba: Lady Gaga interpreta a Aurelia Vanderhoff, la gobernadora '
+                           'nilfgaardiana de Cintra.'),
+                          ('p',
+                           'El tráiler hizo algo más que incendiar internet por una noche. The '
+                           'Witcher 4 también ganó el premio al juego más esperado de la '
+                           'ceremonia, superando a rivales de peso como God of War Laufey, '
+                           'Resident Evil Veronica y Final Fantasy VII Revelation, según las '
+                           'crónicas del evento. Las listas de deseos se abrieron esa misma noche '
+                           'en PlayStation Store, Xbox Store y tiendas de PC como Steam, GOG, Epic '
+                           'Games Store y Battle.net, y esa es exactamente la razón por la que el '
+                           'contador pudo moverse tan rápido: los fans no tuvieron que esperar '
+                           'para mostrar su apoyo.'),
+                          ('h2', '¿Quién es Aurelia Vanderhoff y por qué importa Lady Gaga?'),
+                          ('p',
+                           'Aurelia Vanderhoff es la gobernadora de Cintra nombrada por Nilfgaard, '
+                           'y Cintra es la tierra natal de Ciri, la protagonista de la nueva saga. '
+                           'CD Projekt Red la describe como una poderosa figura de la corte que '
+                           'esconde un secreto monstruoso, y el tráiler se cierra con ella '
+                           'limpiándose la sangre de la cara, una pista de que la elegante '
+                           'funcionaria y el monstruo son la misma persona. Lady Gaga no solo '
+                           'prestó su voz y su imagen: según los informes, participó en la captura '
+                           'de movimiento completa y subió al escenario de The Game Awards para '
+                           'presentar ella misma al personaje.'),
+                          ('p',
+                           'El fichaje de celebridades en los videojuegos no es nuevo, pero este '
+                           'caso es distinto. Lady Gaga es una compositora ganadora del Óscar y '
+                           'una actriz de cine consolidada, y Cintra no es un lugar secundario: es '
+                           'el corazón político de la historia, dividido entre leales a Nilfgaard '
+                           'y patriotas cintrianos. Colocar a una estrella pop mundial en el '
+                           'centro de ese conflicto convierte cada futuro tráiler en noticia de '
+                           'entretenimiento general, mucho más allá de la prensa especializada. '
+                           'Para un juego que aún está a dos años de su lanzamiento, ese alcance '
+                           'no tiene precio, y el récord de listas de deseos es la primera '
+                           'prueba.'),
+                          ('h2', 'Ciri lidera, Geralt regresa: lo que mostró el tráiler'),
+                          ('p',
+                           'El tráiler World on the Brink está creado dentro del motor Unreal '
+                           'Engine 5, y el estudio afirma que el juego final debería igualarlo '
+                           'visualmente. Ciri trabaja ahora como bruja profesional, aceptando '
+                           'contratos y cazando monstruos, mientras Geralt regresa como su mentor '
+                           'y no como protagonista. Las imágenes presentan las regiones de Cintra '
+                           'y Kovir y recuperan rostros conocidos, y los informes también '
+                           'mencionan al elfo Iorveth entre los personajes que regresan. En el '
+                           'escenario se anunciaron dos miembros más del reparto: Matthew Lewis '
+                           'como el rey Tankred y Travis Fimmel como un brujo veterano llamado '
+                           'Zayin.'),
+                          ('p',
+                           'Esa estructura —una nueva heroína, un viejo mentor, un reino dividido '
+                           'políticamente y un monstruo escondido a plena vista en la corte— es '
+                           'puro Witcher clásico. Si te gustan los misterios de fantasía oscura en '
+                           'dosis pequeñas, nuestros juegos gratis online incluyen investigaciones '
+                           'de apuntar y hacer clic como {game:escape-room-mysteries|Escape Room '
+                           'Mysteries} y búsquedas del tesoro en {game:hidden-treasure|Hidden '
+                           'Treasure}, que sacian el mismo antojo en minutos en lugar de cientos '
+                           'de horas.'),
+                          ('h2', 'Un millón de listas de deseos: ¿qué tan grande es eso?'),
+                          ('p',
+                           'Las listas de deseos son lo más parecido que tiene la industria a un '
+                           'termómetro público de reservas. CD Projekt Red publicó la cifra '
+                           'combinada de todas las tiendas sin desglosarla por plataforma, y Steam '
+                           'no revela números absolutos, así que el millón procede del propio '
+                           'estudio, como informaron medios como Gadgets 360 y GamesRadar+. '
+                           'Incluso con esa salvedad, superar los siete dígitos en un solo día, '
+                           'unos dos años antes del lanzamiento y sin precio ni reservas '
+                           'anunciadas, coloca a The Witcher 4 entre los juegos próximos más '
+                           'añadidos a listas de deseos en cualquier parte.'),
+                          ('p',
+                           'El contexto también importa. The Witcher 3: Wild Hunt se convirtió en '
+                           'uno de los RPG más vendidos de la historia, y sus expansiones siguen '
+                           'siendo el referente del DLC narrativo. Una década de buena voluntad, '
+                           'una nueva protagonista querida, un reparto de estrellas y un tráiler '
+                           'que parecía una película: el millón de listas de deseos es menos una '
+                           'sorpresa que una medida de la confianza que la saga ha acumulado. La '
+                           'verdadera prueba será si esa confianza sobrevive a dos años más de '
+                           'novedades del desarrollo.'),
+                          ('h2', 'Ventana de lanzamiento, plataformas y lo que aún no se sabe'),
+                          ('p',
+                           'The Witcher 4 apunta a un lanzamiento en 2028 en PlayStation 5, Xbox '
+                           'Series X|S y PC. Todavía no hay fecha exacta, ni precio, ni programa '
+                           'de reservas, y CD Projekt Red no ha anunciado ediciones ni pase de '
+                           'temporada. El estudio ya mostró una demo técnica de Unreal Engine 5 en '
+                           'junio de 2025, así que el tráiler de diciembre es la segunda gran '
+                           'mirada pública al juego, esta vez centrada en la historia y los '
+                           'personajes más que en la tecnología. Espera que los próximos grandes '
+                           'momentos sean imágenes de jugabilidad y, con el tiempo, el anuncio de '
+                           'la fecha en un futuro evento.'),
+                          ('p',
+                           'Mientras esperas a 2028, la {articles|sección de artículos de '
+                           'GoPlayNova} sigue cada gran tendencia de los videojuegos, y nuestro '
+                           'catálogo de juegos gratis online está listo al instante en tu '
+                           'navegador, sin descargas ni cuentas. Defiende un reino en '
+                           '{game:tower-defense-kingdom|Tower Defense Kingdom} o sobrevive a '
+                           'hordas de monstruos en {game:monster-survivors|Monster Survivors} para '
+                           'saborear rápidamente el ambiente de fantasía.'),
+                          ('h2', 'Preguntas frecuentes sobre The Witcher 4'),
+                          ('p',
+                           '¿Cuándo sale The Witcher 4? CD Projekt Red apunta a 2028 en PS5, Xbox '
+                           'Series X|S y PC, sin fecha exacta ni precio anunciados todavía.'),
+                          ('p',
+                           '¿A quién interpreta Lady Gaga en The Witcher 4? Interpreta a Aurelia '
+                           'Vanderhoff, la gobernadora nilfgaardiana de Cintra, la tierra natal de '
+                           'Ciri, una poderosa funcionaria que esconde un secreto monstruoso. '
+                           'Aportó voz, imagen y captura de movimiento.'),
+                          ('p',
+                           '¿Está Geralt en The Witcher 4? Sí. Ciri es la protagonista de la nueva '
+                           'saga y Geralt regresa como su mentor. El tráiler de diciembre de 2026 '
+                           'también presentó al rey Tankred, interpretado por Matthew Lewis, y al '
+                           'brujo veterano Zayin, interpretado por Travis Fimmel.'),
+                          ('p',
+                           '¿Cuántas listas de deseos tiene The Witcher 4? CD Projekt Red anunció '
+                           'el 11 de diciembre de 2026 que el juego superó un millón de listas de '
+                           'deseos en menos de 24 horas entre PlayStation Store, Xbox Store, '
+                           'Steam, GOG, Epic Games Store y Battle.net, justo después de su tráiler '
+                           'en The Game Awards.')],
+                 'excerpt': 'CD Projekt Red confirmó el 11 de diciembre que The Witcher 4 superó '
+                            'el millón de listas de deseos en menos de 24 horas, justo después de '
+                            'que el tráiler World on the Brink revelara a Lady Gaga como '
+                            'gobernadora de Cintra. Esto es todo lo que sabemos del RPG más '
+                            'esperado de la década.',
+                 'seo_desc': 'The Witcher 4 superó 1 millón de listas de deseos en menos de 24 '
+                             'horas después de que su tráiler en The Game Awards 2026 revelara a '
+                             'Lady Gaga como Aurelia Vanderhoff. Ciri, Geralt, lanzamiento en '
+                             '2028, plataformas, y juegos gratis online para jugar ahora.',
+                 'seo_title': 'The Witcher 4: 1 millón de listas de deseos, Lady Gaga como Aurelia '
+                              '| Juegos gratis online',
+                 'title': 'The Witcher 4 alcanza 1 millón de listas de deseos en un día tras la '
+                          'revelación de Lady Gaga'},
+          'fr': {'body': [('p',
+                           'Si vous suivez à la fois les jeux en ligne gratuits et les grandes '
+                           'nouvelles RPG, un chiffre a défini cette semaine : un million. CD '
+                           'Projekt Red a annoncé le 11 décembre 2026 que The Witcher 4 avait '
+                           'dépassé un million de listes de souhaits en moins de 24 heures, toutes '
+                           'boutiques confondues où le jeu venait d’apparaître. La vague a suivi '
+                           'la nouvelle bande-annonce cinématique World on the Brink, montrée aux '
+                           'Game Awards 2026 à Los Angeles le 10 décembre, qui se terminait par '
+                           'une révélation que personne n’avait prévue : Lady Gaga incarne Aurelia '
+                           'Vanderhoff, la gouvernante nilfgaardienne de Cintra.'),
+                          ('p',
+                           'La bande-annonce a fait plus qu’enflammer internet le temps d’une '
+                           'soirée. The Witcher 4 a aussi remporté le prix du jeu le plus attendu '
+                           'de la cérémonie, devant des rivaux de poids comme God of War Laufey, '
+                           'Resident Evil Veronica et Final Fantasy VII Revelation, selon les '
+                           'comptes rendus du show. Les listes de souhaits ont ouvert le soir même '
+                           'sur le PlayStation Store, le Xbox Store et les boutiques PC dont '
+                           'Steam, GOG, l’Epic Games Store et Battle.net — exactement la raison '
+                           'pour laquelle le compteur a pu bouger si vite : les fans n’ont pas eu '
+                           'à attendre pour montrer leur soutien.'),
+                          ('h2', 'Qui est Aurelia Vanderhoff, et pourquoi Lady Gaga compte ?'),
+                          ('p',
+                           'Aurelia Vanderhoff est la gouvernante de Cintra nommée par Nilfgaard, '
+                           'Cintra étant la patrie de Ciri, l’héroïne de la nouvelle saga. CD '
+                           'Projekt Red la décrit comme une femme de pouvoir majestueuse qui cache '
+                           'un secret monstrueux, et la bande-annonce se termine sur elle '
+                           's’essuyant le sang du visage — un indice que la responsable de cour '
+                           'élégante et le monstre ne font qu’une. Lady Gaga n’a pas seulement '
+                           'prêté sa voix et son visage : selon les rapports, elle a participé à '
+                           'la capture de mouvement complète, et elle est montée sur la scène des '
+                           'Game Awards pour présenter elle-même le personnage.'),
+                          ('p',
+                           'Le casting de célébrités dans les jeux n’a rien de nouveau, mais '
+                           'celui-ci frappe différemment. Lady Gaga est une autrice-compositrice '
+                           'oscarisée et une actrice de cinéma établie, et Cintra n’est pas un '
+                           'lieu secondaire : c’est le cœur politique de l’histoire, déchiré entre '
+                           'loyalistes nilfgaardiens et patriotes cintriens. Placer une star pop '
+                           'mondiale au centre de ce conflit transforme chaque future '
+                           'bande-annonce en actualité de divertissement grand public, bien '
+                           'au-delà de la presse jeu habituelle. Pour un jeu encore à deux ans de '
+                           'sa sortie, une telle portée n’a pas de prix — et le record de listes '
+                           'de souhaits en est la première preuve.'),
+                          ('h2', 'Ciri mène, Geralt revient : ce que la bande-annonce a montré'),
+                          ('p',
+                           'La bande-annonce World on the Brink est réalisée dans le moteur Unreal '
+                           'Engine 5, et le studio affirme que le jeu final devrait lui '
+                           'correspondre visuellement. Ciri travaille désormais comme sorceleuse '
+                           'professionnelle, acceptant des contrats et chassant les monstres, '
+                           'tandis que Geralt revient comme son mentor plutôt que comme héros '
+                           'principal. Les images présentent les régions de Cintra et de Kovir et '
+                           'font revenir des visages familiers, les rapports citant aussi l’elfe '
+                           'Iorveth parmi les personnages de retour. Deux autres membres du '
+                           'casting ont été annoncés sur scène : Matthew Lewis en roi Tankred et '
+                           'Travis Fimmel en sorceleur vétéran nommé Zayin.'),
+                          ('p',
+                           'Cette structure — une nouvelle héroïne, un vieux mentor, un royaume '
+                           'politiquement divisé et un monstre caché au grand jour à la cour — est '
+                           'du Witcher classique. Si vous aimez les mystères de dark fantasy en '
+                           'plus petites doses, nos jeux en ligne gratuits comprennent des '
+                           'enquêtes en pointer-cliquer comme {game:escape-room-mysteries|Escape '
+                           'Room Mysteries} et des chasses au trésor dans '
+                           '{game:hidden-treasure|Hidden Treasure}, qui satisfont la même envie en '
+                           'quelques minutes plutôt qu’en centaines d’heures.'),
+                          ('h2', 'Un million de listes de souhaits : à quel point est-ce énorme ?'),
+                          ('p',
+                           'Les listes de souhaits sont ce qui se rapproche le plus, dans '
+                           'l’industrie, d’un thermomètre public des précommandes. CD Projekt Red '
+                           'a publié le chiffre combiné de toutes les boutiques sans le détailler '
+                           'par plateforme, et Steam ne divulgue pas les nombres absolus, donc le '
+                           'million vient du studio lui-même, comme l’ont rapporté des médias tels '
+                           'que Gadgets 360 et GamesRadar+. Même avec cette réserve, dépasser les '
+                           'sept chiffres en une seule journée, environ deux ans avant la sortie '
+                           'et sans prix ni précommandes annoncés, place The Witcher 4 parmi les '
+                           'jeux à venir les plus ajoutés aux listes de souhaits, où que ce soit.'),
+                          ('p',
+                           'Le contexte compte aussi. The Witcher 3: Wild Hunt est devenu l’un des '
+                           'RPG les plus vendus de tous les temps, et ses extensions restent la '
+                           'référence en matière de DLC narratif. Une décennie de bonne volonté, '
+                           'une nouvelle héroïne adorée, un casting de stars et une bande-annonce '
+                           'digne d’un film : le million de listes de souhaits est moins une '
+                           'surprise qu’une mesure de la confiance accumulée par la série. Le vrai '
+                           'test sera de savoir si cette confiance survit à deux années '
+                           'supplémentaires de nouvelles de développement.'),
+                          ('h2', 'Fenêtre de sortie, plateformes et inconnues restantes'),
+                          ('p',
+                           'The Witcher 4 vise une sortie en 2028 sur PlayStation 5, Xbox Series '
+                           'X|S et PC. Il n’y a pas encore de date exacte, ni de prix, ni de '
+                           'programme de précommande, et CD Projekt Red n’a annoncé ni éditions ni '
+                           'season pass. Le studio avait précédemment montré une démo technique '
+                           'Unreal Engine 5 en juin 2025, donc la bande-annonce de décembre est le '
+                           'deuxième grand regard public sur le jeu — cette fois centré sur '
+                           'l’histoire et les personnages plutôt que sur la technologie. '
+                           'Attendez-vous à ce que les prochaines grandes étapes soient des images '
+                           'de gameplay puis, à terme, l’annonce d’une date de sortie lors d’un '
+                           'futur showcase.'),
+                          ('p',
+                           'En attendant 2028, la {articles|section articles de GoPlayNova} suit '
+                           'chaque grande tendance du jeu vidéo, et notre catalogue de jeux en '
+                           'ligne gratuits est prêt instantanément dans votre navigateur — sans '
+                           'téléchargement ni compte. Défendez un royaume dans '
+                           '{game:tower-defense-kingdom|Tower Defense Kingdom} ou survivez à des '
+                           'hordes de monstres dans {game:monster-survivors|Monster Survivors} '
+                           'pour un avant-goût rapide de l’ambiance fantasy.'),
+                          ('h2', 'Questions fréquentes sur The Witcher 4'),
+                          ('p',
+                           'Quand sort The Witcher 4 ? CD Projekt Red vise 2028 sur PS5, Xbox '
+                           'Series X|S et PC, sans date exacte ni prix annoncés pour le moment.'),
+                          ('p',
+                           'Qui Lady Gaga incarne-t-elle dans The Witcher 4 ? Elle joue Aurelia '
+                           'Vanderhoff, la gouvernante nilfgaardienne de Cintra, la patrie de '
+                           'Ciri, une responsable puissante qui cache un secret monstrueux. Elle a '
+                           'fourni la voix, le visage et la capture de mouvement.'),
+                          ('p',
+                           'Geralt est-il dans The Witcher 4 ? Oui. Ciri est l’héroïne de la '
+                           'nouvelle saga et Geralt revient comme son mentor. La bande-annonce de '
+                           'décembre 2026 a aussi présenté le roi Tankred, joué par Matthew Lewis, '
+                           'et le sorceleur vétéran Zayin, joué par Travis Fimmel.'),
+                          ('p',
+                           'Combien de listes de souhaits compte The Witcher 4 ? CD Projekt Red a '
+                           'annoncé le 11 décembre 2026 que le jeu avait dépassé un million de '
+                           'listes de souhaits en moins de 24 heures sur le PlayStation Store, le '
+                           'Xbox Store, Steam, GOG, l’Epic Games Store et Battle.net, juste après '
+                           'sa bande-annonce aux Game Awards.')],
+                 'excerpt': 'CD Projekt Red a confirmé le 11 décembre que The Witcher 4 avait '
+                            'franchi le million de listes de souhaits en moins de 24 heures, juste '
+                            'après que la bande-annonce World on the Brink a révélé Lady Gaga en '
+                            'gouvernante de Cintra. Voici tout ce que l’on sait du RPG le plus '
+                            'attendu de la décennie.',
+                 'seo_desc': 'The Witcher 4 a dépassé 1 million de listes de souhaits en moins de '
+                             '24 heures après que sa bande-annonce aux Game Awards 2026 a révélé '
+                             'Lady Gaga en Aurelia Vanderhoff. Ciri, Geralt, sortie 2028, '
+                             'plateformes — et des jeux en ligne gratuits à jouer maintenant.',
+                 'seo_title': 'The Witcher 4 : 1 million de listes de souhaits, Lady Gaga en '
+                              'Aurelia | Jeux en ligne gratuits',
+                 'title': 'The Witcher 4 atteint 1 million de listes de souhaits en un jour après '
+                          'la révélation Lady Gaga'},
+          'pt': {'body': [('p',
+                           'Se acompanha tanto os jogos grátis online como as grandes notícias de '
+                           'RPG, um número definiu esta semana: um milhão. A CD Projekt Red '
+                           'anunciou a 11 de dezembro de 2026 que The Witcher 4 tinha ultrapassado '
+                           'um milhão de listas de desejos em menos de 24 horas, somando todas as '
+                           'lojas onde o jogo acabava de aparecer. A onda seguiu-se ao novo '
+                           'trailer cinemático World on the Brink, mostrado nos Game Awards 2026 '
+                           'em Los Angeles a 10 de dezembro, que terminou com uma revelação que '
+                           'ninguém esperava: Lady Gaga interpreta Aurelia Vanderhoff, a '
+                           'governadora nilfgaardiana de Cintra.'),
+                          ('p',
+                           'O trailer fez mais do que incendiar a internet por uma noite. The '
+                           'Witcher 4 também venceu o prémio de jogo mais aguardado da cerimónia, '
+                           'superando rivais de peso como God of War Laufey, Resident Evil '
+                           'Veronica e Final Fantasy VII Revelation, segundo os relatos do evento. '
+                           'As listas de desejos abriram nessa mesma noite na PlayStation Store, '
+                           'na Xbox Store e em lojas de PC como Steam, GOG, Epic Games Store e '
+                           'Battle.net — exatamente a razão pela qual o contador pôde mexer-se tão '
+                           'depressa: os fãs não tiveram de esperar para mostrar o seu apoio.'),
+                          ('h2', 'Quem é Aurelia Vanderhoff e por que importa Lady Gaga?'),
+                          ('p',
+                           'Aurelia Vanderhoff é a governadora de Cintra nomeada por Nilfgaard, e '
+                           'Cintra é a terra natal de Ciri, a protagonista da nova saga. A CD '
+                           'Projekt Red descreve-a como uma figura poderosa da corte que esconde '
+                           'um segredo monstruoso, e o trailer fecha com ela a limpar o sangue do '
+                           'rosto — uma pista de que a elegante funcionária e o monstro são a '
+                           'mesma pessoa. Lady Gaga não emprestou apenas a voz e a imagem: segundo '
+                           'os relatos, participou na captura de movimentos completa e subiu ao '
+                           'palco dos Game Awards para apresentar ela própria a personagem.'),
+                          ('p',
+                           'Contratar celebridades para jogos não é novidade, mas este caso é '
+                           'diferente. Lady Gaga é uma compositora vencedora de Óscar e uma atriz '
+                           'de cinema estabelecida, e Cintra não é um local secundário: é o '
+                           'coração político da história, dividido entre leais a Nilfgaard e '
+                           'patriotas cintrianos. Colocar uma estrela pop mundial no centro desse '
+                           'conflito transforma cada futuro trailer em notícia de entretenimento '
+                           'geral, muito além da imprensa especializada. Para um jogo ainda a dois '
+                           'anos do lançamento, esse alcance não tem preço — e o recorde de listas '
+                           'de desejos é a primeira prova.'),
+                          ('h2', 'Ciri lidera, Geralt regressa: o que o trailer mostrou'),
+                          ('p',
+                           'O trailer World on the Brink é criado dentro do motor Unreal Engine 5, '
+                           'e o estúdio afirma que o jogo final deverá igualá-lo visualmente. Ciri '
+                           'trabalha agora como bruxa profissional, aceitando contratos e caçando '
+                           'monstros, enquanto Geralt regressa como seu mentor e não como '
+                           'protagonista. As imagens apresentam as regiões de Cintra e Kovir e '
+                           'trazem de volta rostos conhecidos, com relatos a mencionar também o '
+                           'elfo Iorveth entre as personagens que regressam. No palco foram '
+                           'anunciados mais dois membros do elenco: Matthew Lewis como o rei '
+                           'Tankred e Travis Fimmel como um bruxo veterano chamado Zayin.'),
+                          ('p',
+                           'Essa estrutura — uma nova heroína, um velho mentor, um reino '
+                           'politicamente dividido e um monstro escondido à vista de todos na '
+                           'corte — é Witcher clássico. Se gosta de mistérios de fantasia sombria '
+                           'em doses pequenas, os nossos jogos grátis online incluem investigações '
+                           'de apontar e clicar como {game:escape-room-mysteries|Escape Room '
+                           'Mysteries} e caças ao tesouro em {game:hidden-treasure|Hidden '
+                           'Treasure}, que satisfazem o mesmo desejo em minutos em vez de centenas '
+                           'de horas.'),
+                          ('h2', 'Um milhão de listas de desejos: quão grande é isso, afinal?'),
+                          ('p',
+                           'As listas de desejos são o mais próximo que a indústria tem de um '
+                           'termómetro público de pré-encomendas. A CD Projekt Red publicou o '
+                           'número combinado de todas as lojas sem o dividir por plataforma, e a '
+                           'Steam não divulga números absolutos, por isso o milhão vem do próprio '
+                           'estúdio, como noticiaram meios como o Gadgets 360 e o GamesRadar+. '
+                           'Mesmo com essa ressalva, ultrapassar os sete dígitos num único dia, '
+                           'cerca de dois anos antes do lançamento e sem preço nem pré-encomendas '
+                           'anunciados, coloca The Witcher 4 entre os jogos futuros mais '
+                           'adicionados a listas de desejos em qualquer lugar.'),
+                          ('p',
+                           'O contexto também importa. The Witcher 3: Wild Hunt tornou-se um dos '
+                           'RPG mais vendidos de sempre, e as suas expansões continuam a ser a '
+                           'referência do DLC narrativo. Uma década de boa vontade, uma nova '
+                           'protagonista adorada, um elenco de estrelas e um trailer que parecia '
+                           'um filme: o milhão de listas de desejos é menos uma surpresa do que '
+                           'uma medida da confiança que a série acumulou. O verdadeiro teste será '
+                           'saber se essa confiança sobrevive a mais dois anos de novidades do '
+                           'desenvolvimento.'),
+                          ('h2', 'Janela de lançamento, plataformas e o que ainda não se sabe'),
+                          ('p',
+                           'The Witcher 4 aponta para um lançamento em 2028 na PlayStation 5, Xbox '
+                           'Series X|S e PC. Ainda não há data exata, nem preço, nem programa de '
+                           'pré-encomendas, e a CD Projekt Red não anunciou edições nem passe de '
+                           'temporada. O estúdio já tinha mostrado uma demo técnica do Unreal '
+                           'Engine 5 em junho de 2025, por isso o trailer de dezembro é o segundo '
+                           'grande olhar público sobre o jogo — desta vez centrado na história e '
+                           'nas personagens em vez da tecnologia. Espere que os próximos grandes '
+                           'momentos sejam imagens de jogabilidade e, com o tempo, o anúncio da '
+                           'data num evento futuro.'),
+                          ('p',
+                           'Enquanto espera por 2028, a {articles|secção de artigos da GoPlayNova} '
+                           'acompanha cada grande tendência dos videojogos, e o nosso catálogo de '
+                           'jogos grátis online está pronto instantaneamente no seu navegador — '
+                           'sem downloads nem contas. Defenda um reino em '
+                           '{game:tower-defense-kingdom|Tower Defense Kingdom} ou sobreviva a '
+                           'hordas de monstros em {game:monster-survivors|Monster Survivors} para '
+                           'provar rapidamente o ambiente de fantasia.'),
+                          ('h2', 'Perguntas frequentes sobre The Witcher 4'),
+                          ('p',
+                           'Quando sai The Witcher 4? A CD Projekt Red aponta para 2028 na PS5, '
+                           'Xbox Series X|S e PC, sem data exata nem preço anunciados ainda.'),
+                          ('p',
+                           'Quem interpreta Lady Gaga em The Witcher 4? Interpreta Aurelia '
+                           'Vanderhoff, a governadora nilfgaardiana de Cintra, a terra natal de '
+                           'Ciri, uma funcionária poderosa que esconde um segredo monstruoso. '
+                           'Contribuiu com voz, imagem e captura de movimentos.'),
+                          ('p',
+                           'O Geralt está em The Witcher 4? Sim. Ciri é a protagonista da nova '
+                           'saga e Geralt regressa como seu mentor. O trailer de dezembro de 2026 '
+                           'também apresentou o rei Tankred, interpretado por Matthew Lewis, e o '
+                           'bruxo veterano Zayin, interpretado por Travis Fimmel.'),
+                          ('p',
+                           'Quantas listas de desejos tem The Witcher 4? A CD Projekt Red anunciou '
+                           'a 11 de dezembro de 2026 que o jogo ultrapassou um milhão de listas de '
+                           'desejos em menos de 24 horas entre PlayStation Store, Xbox Store, '
+                           'Steam, GOG, Epic Games Store e Battle.net, logo após o seu trailer nos '
+                           'Game Awards.')],
+                 'excerpt': 'A CD Projekt Red confirmou a 11 de dezembro que The Witcher 4 '
+                            'ultrapassou um milhão de listas de desejos em menos de 24 horas, logo '
+                            'depois de o trailer World on the Brink revelar Lady Gaga como '
+                            'governadora de Cintra. Eis tudo o que sabemos sobre o RPG mais '
+                            'aguardado da década.',
+                 'seo_desc': 'The Witcher 4 ultrapassou 1 milhão de listas de desejos em menos de '
+                             '24 horas depois de o seu trailer nos Game Awards 2026 revelar Lady '
+                             'Gaga como Aurelia Vanderhoff. Ciri, Geralt, lançamento em 2028, '
+                             'plataformas — e jogos grátis online para jogar já.',
+                 'seo_title': 'The Witcher 4: 1 milhão de listas de desejos, Lady Gaga como '
+                              'Aurelia | Jogos grátis online',
+                 'title': 'The Witcher 4 atinge 1 milhão de listas de desejos num dia após a '
+                          'revelação de Lady Gaga'}},
+ 'inline': 'witcher-4-2026-neuschwanstein-castle-photo.webp',
+ 'inline_alt': {'ar': 'قلعة نويشفانشتاين في بافاريا ترتفع فوق التلال الخضراء، حصن حقيقي على الطراز '
+                      'القروسطي يشبه ممالك لعبة ذا ويتشر 4',
+                'en': 'Neuschwanstein Castle in Bavaria rising above green hills, a real '
+                      'medieval-style fortress like the kingdoms of The Witcher 4',
+                'es': 'El castillo de Neuschwanstein en Baviera sobre las colinas verdes, una '
+                      'fortaleza real de estilo medieval como los reinos de The Witcher 4',
+                'fr': 'Le château de Neuschwanstein en Bavière au-dessus des collines verdoyantes, '
+                      'une vraie forteresse de style médiéval comme les royaumes de The Witcher 4',
+                'pt': 'O castelo de Neuschwanstein na Baviera sobre as colinas verdes, uma '
+                      'fortaleza real de estilo medieval como os reinos de The Witcher 4'},
+ 'inline_kind': 'real',
+ 'related': ['escape-room-mysteries',
+             'tower-defense-kingdom',
+             'hidden-treasure',
+             'monster-survivors'],
+ 'slug': 'witcher-4-million-wishlists-lady-gaga-december-2026'},
 {'slug': 'newzoo-gaming-market-2026-216-billion-pc-overtakes-console', 'date': '2026-12-15', 'hero': 'newzoo-gaming-market-2026-gaming-desk-photo.webp', 'inline': 'newzoo-gaming-market-2026-platforms-art.webp', 'hero_kind': 'real', 'inline_kind': 'generated', 'inline_alt': {'en': 'Illustration of mobile, PC and console gaming columns rising around a glowing globe', 'ar': 'رسم توضيحي لأعمدة ألعاب الهاتف والحاسوب والكونسول ترتفع حول كرة أرضية متوهجة', 'fr': 'Illustration de colonnes de jeu mobile, PC et console autour d’un globe lumineux', 'es': 'Ilustración de columnas de juego móvil, PC y consola alrededor de un globo luminoso', 'pt': 'Ilustração de colunas de jogos mobile, PC e consola em torno de um globo luminoso'}, 'related': ['jewel-quest', 'subway-sprint', 'territory-io-arena', 'chess-kingdom-masters'], 'i18n': {'en': {'title': 'Gaming Market 2026: $216.9 Billion as PC Overtakes Console for the First Time Since 2016', 'excerpt': 'Newzoo’s November 2026 forecast puts global games revenue at $216.9 billion, up 7.6%. Mobile leads with $122.1 billion, while PC at $47.4 billion narrowly passes console at $47.3 billion.', 'seo_title': 'Gaming Market 2026: $216.9B, PC Beats Console | Free Online Games News', 'seo_desc': 'Newzoo forecasts a $216.9 billion gaming market in 2026. Mobile earns $122.1B, PC $47.4B overtakes console $47.3B. What it means for free online games players.', 'body': [('p', 'The global gaming market is heading for its biggest year yet. According to Newzoo’s November 2026 forecast, players around the world will spend $216.9 billion on games in 2026, up 7.6% year over year. That is $2.9 billion more than the same firm expected in its August outlook, and it underlines how central gaming has become to everyday entertainment — from blockbuster console releases to the free online games people open in a browser tab during a coffee break.'), ('p', 'The headline number matters, but the real story of the forecast is how the money is split between platforms. Mobile remains by far the largest segment, PC is growing fastest, and for the first time since 2016 PC revenue is expected to finish slightly ahead of console revenue. For players, developers and anyone who enjoys free online games with no download, those three facts say a lot about where gaming is heading next.'), ('h2', 'A $216.9 Billion Market, Growing on Every Platform'), ('p', 'Newzoo measures consumer spending on games themselves: full-game purchases, in-game spending and subscriptions, counted before taxes and excluding hardware and advertising. On that basis, the November forecast expects $216.9 billion in 2026 and a further rise to $247.4 billion by 2029, a compound annual growth rate of about 4.5% from 2026. In other words, analysts do not see 2026 as a one-off spike; they see a market that keeps expanding steadily.'), ('p', 'Growth is broad rather than concentrated in a single platform. Mobile is forecast to grow 7.7%, PC 8.8% and console 6.0% in US dollar terms. At constant currency the total growth rate is 6.9%, so part of the headline increase comes from exchange-rate movements, but the underlying trend is still clearly upward. China is a major engine of that growth, contributing roughly 45% of the global increase according to Newzoo’s analysis.'), ('h2', 'Mobile Is Still the Giant: $122.1 Billion'), ('p', 'Mobile gaming alone is forecast to generate $122.1 billion in 2026, about 56% of the entire market — more than PC and console combined, which together account for $94.7 billion. China supplies about 56% of mobile growth, roughly $4.9 billion, while outside China puzzle games drive most of the expansion, led by titles released since 2024. Anyone who plays match-3 or sorting puzzles will recognise that pattern: short, satisfying sessions on a phone remain the most common way people play.'), ('p', 'That dominance is exactly why instant, no-download play keeps growing alongside app stores. Browser-based free online games ask for no installation, no account and no storage space, so they fit the same habits that made mobile huge: open, play for a few minutes, close. If you enjoy that style, our {cat:match-3|match-3 games} and {cat:puzzle|puzzle games} are built for quick sessions on any phone, tablet or computer, in five languages.'), ('h2', 'PC Passes Console for the First Time Since 2016'), ('p', 'The most symbolic line in the forecast is the photo-finish between PC and console. PC revenue is expected to reach $47.4 billion in 2026, growing 8.8%, while console revenue reaches $47.3 billion, growing 6.0%. The gap is only about $100 million — a rounding error in a market this size — but it is the first time since 2016 that PC finishes ahead. A decade ago, console was the unquestioned centre of high-end gaming; today the open PC ecosystem, with its huge back catalogues, mods, esports and free-to-play hits, has caught up.'), ('p', 'Console is hardly collapsing, though. Its 6.0% growth is carried largely by full-game sales, helped by a strong slate of major releases. The difference is in the mix: console in-game spending is under pressure, while PC benefits from a deep library of live-service and free-to-play titles that keep players spending month after month. Both platforms holding roughly 22% of the market each shows a healthier balance than the industry has seen in years.'), ('h2', 'What This Means for Free Online Games Players'), ('p', 'For players who prefer free online games, the forecast is good news. A growing market means more investment in accessible formats: browser games, HTML5 titles and instant-play experiences that run anywhere. The same technology that powers modern web games — fast loading, responsive design, cloud saves — keeps improving because the audience is enormous. When more than half of all gaming revenue comes from phones, designing for a small screen and a short session is no longer an afterthought; it is the main event.'), ('p', 'It also means variety keeps expanding. Puzzle and casual titles drive mobile growth, strategy and live-service games thrive on PC, and cinematic adventures anchor console. On GoPlayNova we follow that same spread across 11 categories, from {game:jewel-quest|Jewel Quest} and {game:subway-sprint|Subway Sprint} to {game:chess-kingdom-masters|Chess Kingdom Masters} and {game:territory-io-arena|Territory.io Arena} — all free online games you can play instantly in your browser, with no download and no sign-up. You can read more trend coverage in our {articles|gaming articles section}.'), ('h2', 'The Road to 2029'), ('p', 'Newzoo expects the market to reach $247.4 billion by 2029. Forecasts are estimates, not guarantees, and they are revised as new data arrives — the November update itself raised the 2026 figure by $2.9 billion compared with August. Still, the direction is consistent: more players, more platforms, more ways to play for free or pay a little. Whether you play on a phone, a PC, a console or straight in your browser, 2026 looks like a record year to be a gamer.'), ('h2', 'Frequently Asked Questions'), ('h3', 'How big is the gaming market in 2026?'), ('p', 'Newzoo’s November 2026 forecast puts global games revenue at $216.9 billion in 2026, up 7.6% year over year, counting consumer spending on games, in-game purchases and subscriptions before taxes, excluding hardware and advertising.'), ('h3', 'Which platform earns the most money?'), ('p', 'Mobile is by far the largest platform at $122.1 billion, about 56% of the market. PC follows with $47.4 billion and console with $47.3 billion, so mobile earns more than PC and console combined.'), ('h3', 'Why did PC overtake console?'), ('p', 'PC is growing faster, at 8.8% against 6.0% for console, helped by its huge library of live-service and free-to-play games. The gap is tiny — about $100 million — but it is the first PC lead since 2016.'), ('h3', 'Where can I play free online games with no download?'), ('p', 'Right here on GoPlayNova: every game runs instantly in your browser on phone, tablet or computer, with no download, no installation and no account needed.')]}, 'ar': {'title': 'سوق الألعاب 2026: 216.9 مليار دولار والحاسوب يتجاوز الكونسول لأول مرة منذ 2016', 'excerpt': 'تتوقع Newzoo في توقعات نوفمبر 2026 أن تبلغ إيرادات الألعاب العالمية 216.9 مليار دولار بزيادة 7.6%. الهاتف يتصدر بـ122.1 مليار، والحاسوب بـ47.4 مليار يتجاوز الكونسول بـ47.3 مليار بفارق ضئيل.', 'seo_title': 'سوق الألعاب 2026: 216.9 مليار دولار والحاسوب يتفوق على الكونسول | أخبار ألعاب مجانية أونلاين', 'seo_desc': 'تتوقع Newzoo سوق ألعاب بقيمة 216.9 مليار دولار في 2026. الهاتف 122.1 مليار، والحاسوب 47.4 مليار يتجاوز الكونسول 47.3 مليار. ماذا يعني ذلك للاعبي الألعاب المجانية أونلاين؟', 'body': [('p', 'يتجه سوق الألعاب العالمي نحو أكبر أعوامه على الإطلاق. فبحسب توقعات Newzoo لشهر نوفمبر 2026، سينفق اللاعبون حول العالم 216.9 مليار دولار على الألعاب في عام 2026، بزيادة 7.6% مقارنة بالعام السابق. وهذا الرقم أعلى بـ2.9 مليار دولار مما توقعته الشركة نفسها في أغسطس، ويؤكد المكانة المركزية التي باتت الألعاب تحتلها في الترفيه اليومي، من إصدارات الكونسول الضخمة إلى الألعاب المجانية أونلاين التي يفتحها الناس في المتصفح خلال استراحة قصيرة.'), ('p', 'الرقم الإجمالي مهم، لكن القصة الحقيقية في هذه التوقعات هي كيفية توزع الأموال بين المنصات. فالهاتف ما يزال القطاع الأكبر بفارق واضح، والحاسوب هو الأسرع نموا، ولأول مرة منذ عام 2016 يُتوقع أن تنهي إيرادات الحاسوب العام متقدمة قليلا على إيرادات الكونسول. وبالنسبة إلى اللاعبين والمطورين وكل من يستمتع بلعبة مجانية أونلاين دون تنزيل، تقول هذه الحقائق الثلاث الكثير عن وجهة الألعاب المقبلة.'), ('h2', 'سوق بقيمة 216.9 مليار دولار ينمو على كل المنصات'), ('p', 'تقيس Newzoo إنفاق المستهلكين على الألعاب نفسها: شراء الألعاب الكاملة والإنفاق داخل اللعبة والاشتراكات، قبل الضرائب ودون احتساب الأجهزة والإعلانات. وعلى هذا الأساس تتوقع توقعات نوفمبر 216.9 مليار دولار في 2026، ثم ارتفاعا إضافيا إلى 247.4 مليار دولار بحلول 2029، بمعدل نمو سنوي مركب يقارب 4.5% انطلاقا من 2026. وبعبارة أخرى، لا يرى المحللون عام 2026 قفزة عابرة، بل سوقا يواصل التوسع بثبات.'), ('p', 'النمو واسع وليس محصورا في منصة واحدة. إذ يُتوقع أن تنمو ألعاب الهاتف بنسبة 7.7% والحاسوب بنسبة 8.8% والكونسول بنسبة 6.0% بالدولار الأمريكي. وبأسعار صرف ثابتة يبلغ النمو الإجمالي 6.9%، ما يعني أن جزءا من الزيادة يعود إلى تحركات العملات، لكن الاتجاه الأساسي يظل صاعدا بوضوح. وتعد الصين محركا رئيسيا لهذا النمو، إذ تسهم بنحو 45% من الزيادة العالمية وفق تحليل Newzoo.'), ('h2', 'الهاتف ما يزال العملاق: 122.1 مليار دولار'), ('p', 'يُتوقع أن تحقق ألعاب الهاتف وحدها 122.1 مليار دولار في 2026، أي نحو 56% من السوق بأكمله، وهو أكثر مما يحققه الحاسوب والكونسول مجتمعين، إذ يبلغان معا 94.7 مليار دولار. وتوفر الصين نحو 56% من نمو الهاتف، أي قرابة 4.9 مليار دولار، بينما تقود ألعاب الألغاز معظم النمو خارج الصين، بقيادة عناوين صدرت منذ 2024. وكل من يلعب ألعاب المطابقة الثلاثية أو الفرز سيتعرف على هذا النمط: جلسات قصيرة وممتعة على الهاتف ما تزال الطريقة الأكثر شيوعا للعب.'), ('p', 'هذه الهيمنة هي بالضبط سبب نمو اللعب الفوري دون تنزيل إلى جانب متاجر التطبيقات. فالألعاب المجانية أونلاين في المتصفح لا تطلب تثبيتا ولا حسابا ولا مساحة تخزين، فتناسب العادات نفسها التي جعلت الهاتف عملاقا: افتح، العب بضع دقائق، ثم أغلق. وإذا كنت تحب هذا الأسلوب، فإن {cat:match-3|ألعاب المطابقة الثلاثية} و{cat:puzzle|ألعاب الألغاز} لدينا مصممة لجلسات سريعة على أي هاتف أو لوحي أو حاسوب، وبخمس لغات.'), ('h2', 'الحاسوب يتجاوز الكونسول لأول مرة منذ 2016'), ('p', 'السطر الأكثر رمزية في التوقعات هو السباق المتقارب بين الحاسوب والكونسول. إذ يُتوقع أن تبلغ إيرادات الحاسوب 47.4 مليار دولار في 2026 بنمو 8.8%، بينما تبلغ إيرادات الكونسول 47.3 مليار دولار بنمو 6.0%. الفارق لا يتجاوز نحو 100 مليون دولار، وهو هامش ضئيل في سوق بهذا الحجم، لكنه أول تقدم للحاسوب منذ 2016. قبل عقد كان الكونسول مركز الألعاب الراقية بلا منازع، أما اليوم فقد لحق به نظام الحاسوب المفتوح بمكتباته الضخمة والتعديلات والرياضات الإلكترونية وألعاب اللعب المجاني.'), ('p', 'ومع ذلك فالكونسول بعيد عن التراجع. فنموه البالغ 6.0% تقوده أساسا مبيعات الألعاب الكاملة، بدعم من قائمة قوية من الإصدارات الكبرى. الفرق يكمن في المزيج: الإنفاق داخل ألعاب الكونسول تحت ضغط، بينما يستفيد الحاسوب من مكتبة عميقة من ألعاب الخدمة الحية واللعب المجاني التي تبقي اللاعبين ينفقون شهرا بعد شهر. وامتلاك كل منصة نحو 22% من السوق يظهر توازنا صحيا لم يشهده القطاع منذ سنوات.'), ('h2', 'ماذا يعني ذلك للاعبي الألعاب المجانية أونلاين؟'), ('p', 'بالنسبة إلى من يفضلون الألعاب المجانية أونلاين، هذه التوقعات خبر سار. فسوق متنام يعني استثمارا أكبر في الصيغ سهلة الوصول: ألعاب المتصفح وألعاب HTML5 وتجارب اللعب الفوري التي تعمل في أي مكان. والتقنية نفسها التي تشغل ألعاب الويب الحديثة، من التحميل السريع إلى التصميم المتجاوب والحفظ السحابي، تواصل التحسن لأن الجمهور ضخم. وحين يأتي أكثر من نصف إيرادات الألعاب من الهواتف، لم يعد التصميم لشاشة صغيرة وجلسة قصيرة فكرة لاحقة، بل أصبح هو الحدث الرئيسي.'), ('p', 'ويعني ذلك أيضا أن التنوع يواصل التوسع. فألعاب الألغاز والكاجوال تقود نمو الهاتف، وألعاب الاستراتيجية والخدمة الحية تزدهر على الحاسوب، والمغامرات السينمائية تثبت الكونسول. وفي GoPlayNova نتابع التوزيع نفسه عبر 11 تصنيفا، من {game:jewel-quest|Jewel Quest} و{game:subway-sprint|Subway Sprint} إلى {game:chess-kingdom-masters|Chess Kingdom Masters} و{game:territory-io-arena|Territory.io Arena}، وكلها ألعاب مجانية أونلاين تلعبها فورا في المتصفح دون تنزيل ودون تسجيل. ويمكنك قراءة المزيد من تغطية الترندات في {articles|قسم مقالات الألعاب}.'), ('h2', 'الطريق إلى 2029'), ('p', 'تتوقع Newzoo أن يصل السوق إلى 247.4 مليار دولار بحلول 2029. والتوقعات تقديرات لا ضمانات، وتُراجع كلما وصلت بيانات جديدة، فقد رفعت تحديثات نوفمبر نفسها رقم 2026 بمقدار 2.9 مليار دولار مقارنة بأغسطس. ومع ذلك يبقى الاتجاه متسقا: لاعبون أكثر، ومنصات أكثر، وطرق أكثر للعب مجانا أو بدفع القليل. وسواء لعبت على هاتف أو حاسوب أو كونسول أو مباشرة في متصفحك، يبدو عام 2026 عاما قياسيا لتكون لاعبا.'), ('h2', 'الأسئلة الشائعة'), ('h3', 'كم يبلغ حجم سوق الألعاب في 2026؟'), ('p', 'تضع توقعات Newzoo لشهر نوفمبر 2026 إيرادات الألعاب العالمية عند 216.9 مليار دولار في 2026، بزيادة 7.6% سنويا، مع احتساب إنفاق المستهلكين على الألعاب والمشتريات داخلها والاشتراكات قبل الضرائب، ودون الأجهزة والإعلانات.'), ('h3', 'أي منصة تحقق أكبر الإيرادات؟'), ('p', 'الهاتف هو المنصة الأكبر بفارق واضح عند 122.1 مليار دولار، أي نحو 56% من السوق. يليه الحاسوب بـ47.4 مليار دولار ثم الكونسول بـ47.3 مليار دولار، ما يعني أن الهاتف يحقق أكثر من الحاسوب والكونسول مجتمعين.'), ('h3', 'لماذا تجاوز الحاسوب الكونسول؟'), ('p', 'لأن الحاسوب ينمو أسرع، بنسبة 8.8% مقابل 6.0% للكونسول، مدعوما بمكتبته الضخمة من ألعاب الخدمة الحية واللعب المجاني. الفارق ضئيل، نحو 100 مليون دولار، لكنه أول تقدم للحاسوب منذ 2016.'), ('h3', 'أين ألعب ألعابا مجانية أونلاين دون تنزيل؟'), ('p', 'هنا في GoPlayNova: كل لعبة تعمل فورا في متصفحك على الهاتف أو اللوحي أو الحاسوب، دون تنزيل ودون تثبيت ودون حاجة إلى حساب.')]}, 'fr': {'title': 'Marché du jeu vidéo 2026 : 216,9 milliards de dollars et le PC dépasse la console pour la première fois depuis 2016', 'excerpt': 'Les prévisions de novembre 2026 de Newzoo portent les revenus mondiaux du jeu à 216,9 milliards de dollars, en hausse de 7,6 %. Le mobile mène avec 122,1 milliards, tandis que le PC, à 47,4 milliards, devance de peu la console à 47,3 milliards.', 'seo_title': 'Marché du jeu 2026 : 216,9 Md$, le PC bat la console | Actu jeux en ligne gratuits', 'seo_desc': 'Newzoo prévoit un marché du jeu de 216,9 milliards de dollars en 2026. Mobile 122,1 Md$, PC 47,4 Md$ devant la console 47,3 Md$. Ce que cela change pour les jeux en ligne gratuits.', 'body': [('p', 'Le marché mondial du jeu vidéo se dirige vers sa plus grande année. Selon les prévisions de novembre 2026 de Newzoo, les joueurs du monde entier dépenseront 216,9 milliards de dollars en jeux en 2026, en hausse de 7,6 % sur un an. C’est 2,9 milliards de plus que ce que le même cabinet attendait en août, et cela confirme la place centrale du jeu dans le divertissement quotidien, des grosses sorties console aux jeux en ligne gratuits ouverts dans un onglet de navigateur pendant une pause.'), ('p', 'Le chiffre total compte, mais la vraie histoire de ces prévisions est la répartition entre plateformes. Le mobile reste de loin le plus grand segment, le PC croît le plus vite et, pour la première fois depuis 2016, les revenus du PC devraient terminer légèrement devant ceux de la console. Pour les joueurs, les développeurs et tous ceux qui aiment les jeux en ligne gratuits sans téléchargement, ces trois faits en disent long sur l’avenir du jeu.'), ('h2', 'Un marché de 216,9 milliards qui croît sur toutes les plateformes'), ('p', 'Newzoo mesure les dépenses des consommateurs en jeux eux-mêmes : achats de jeux complets, dépenses en jeu et abonnements, avant taxes et hors matériel et publicité. Sur cette base, les prévisions de novembre attendent 216,9 milliards de dollars en 2026, puis 247,4 milliards d’ici 2029, soit un taux de croissance annuel composé d’environ 4,5 % à partir de 2026. Autrement dit, les analystes ne voient pas 2026 comme un pic passager, mais comme un marché qui continue de grandir régulièrement.'), ('p', 'La croissance est large plutôt que concentrée sur une seule plateforme. Le mobile devrait croître de 7,7 %, le PC de 8,8 % et la console de 6,0 % en dollars. À taux de change constant, la croissance totale est de 6,9 % : une partie de la hausse vient donc des devises, mais la tendance de fond reste clairement haussière. La Chine est un moteur majeur, contribuant à environ 45 % de la croissance mondiale selon Newzoo.'), ('h2', 'Le mobile reste le géant : 122,1 milliards de dollars'), ('p', 'Le jeu mobile à lui seul devrait générer 122,1 milliards de dollars en 2026, soit environ 56 % du marché entier — plus que le PC et la console réunis, qui totalisent 94,7 milliards. La Chine fournit environ 56 % de la croissance mobile, soit près de 4,9 milliards, tandis qu’hors de Chine les jeux de puzzle portent l’essentiel de l’expansion, menés par des titres sortis depuis 2024. Tous ceux qui jouent aux match-3 ou aux jeux de tri reconnaîtront ce schéma : de courtes sessions satisfaisantes sur téléphone restent la façon la plus courante de jouer.'), ('p', 'Cette domination explique pourquoi le jeu instantané sans téléchargement grandit à côté des boutiques d’applications. Les jeux en ligne gratuits dans le navigateur ne demandent ni installation, ni compte, ni espace de stockage : ils correspondent aux mêmes habitudes qui ont fait du mobile un géant — ouvrir, jouer quelques minutes, fermer. Si vous aimez ce style, nos {cat:match-3|jeux match-3} et nos {cat:puzzle|jeux de puzzle} sont pensés pour des sessions rapides sur téléphone, tablette ou ordinateur, en cinq langues.'), ('h2', 'Le PC dépasse la console pour la première fois depuis 2016'), ('p', 'La ligne la plus symbolique des prévisions est la course serrée entre PC et console. Les revenus du PC devraient atteindre 47,4 milliards de dollars en 2026, en croissance de 8,8 %, contre 47,3 milliards pour la console, en croissance de 6,0 %. L’écart n’est que d’environ 100 millions de dollars — une marge d’erreur à cette échelle — mais c’est la première fois depuis 2016 que le PC termine devant. Il y a dix ans, la console était le centre incontesté du jeu haut de gamme ; aujourd’hui, l’écosystème ouvert du PC, avec ses catalogues immenses, ses mods, l’esport et ses succès free-to-play, a rattrapé son retard.'), ('p', 'La console est loin de s’effondrer pour autant. Sa croissance de 6,0 % est portée surtout par les ventes de jeux complets, aidée par un beau calendrier de sorties majeures. La différence tient au mélange : les dépenses en jeu sur console sont sous pression, tandis que le PC profite d’une bibliothèque profonde de jeux live-service et free-to-play qui font dépenser les joueurs mois après mois. Avec environ 22 % du marché chacune, les deux plateformes affichent un équilibre plus sain que depuis des années.'), ('h2', 'Ce que cela signifie pour les joueurs de jeux en ligne gratuits'), ('p', 'Pour les joueurs qui préfèrent les jeux en ligne gratuits, ces prévisions sont une bonne nouvelle. Un marché en croissance signifie plus d’investissement dans les formats accessibles : jeux navigateur, titres HTML5 et expériences instantanées qui fonctionnent partout. La technologie des jeux web modernes — chargement rapide, design responsive, sauvegardes cloud — continue de progresser parce que le public est immense. Quand plus de la moitié des revenus du jeu vient des téléphones, concevoir pour un petit écran et une session courte n’est plus un détail : c’est l’essentiel.'), ('p', 'Cela signifie aussi que la variété continue de s’élargir. Les puzzles et le casual portent le mobile, la stratégie et le live-service prospèrent sur PC, et les aventures cinématographiques ancrent la console. Sur GoPlayNova, nous suivons la même répartition en 11 catégories, de {game:jewel-quest|Jewel Quest} et {game:subway-sprint|Subway Sprint} à {game:chess-kingdom-masters|Chess Kingdom Masters} et {game:territory-io-arena|Territory.io Arena} — tous des jeux en ligne gratuits à jouer instantanément dans le navigateur, sans téléchargement ni inscription. Retrouvez plus de tendances dans notre {articles|section d’articles gaming}.'), ('h2', 'La route vers 2029'), ('p', 'Newzoo s’attend à un marché de 247,4 milliards de dollars d’ici 2029. Les prévisions sont des estimations, pas des garanties, et elles sont révisées à mesure que de nouvelles données arrivent — la mise à jour de novembre a elle-même relevé le chiffre 2026 de 2,9 milliards par rapport à août. La direction reste néanmoins constante : plus de joueurs, plus de plateformes, plus de façons de jouer gratuitement ou pour quelques euros. Sur téléphone, PC, console ou directement dans le navigateur, 2026 s’annonce comme une année record pour les joueurs.'), ('h2', 'Questions fréquentes'), ('h3', 'Quelle est la taille du marché du jeu en 2026 ?'), ('p', 'Les prévisions de novembre 2026 de Newzoo placent les revenus mondiaux du jeu à 216,9 milliards de dollars en 2026, en hausse de 7,6 % sur un an, en comptant les dépenses des consommateurs en jeux, achats en jeu et abonnements avant taxes, hors matériel et publicité.'), ('h3', 'Quelle plateforme gagne le plus d’argent ?'), ('p', 'Le mobile est de loin la plus grande plateforme avec 122,1 milliards de dollars, environ 56 % du marché. Le PC suit avec 47,4 milliards et la console avec 47,3 milliards : le mobile gagne donc plus que le PC et la console réunis.'), ('h3', 'Pourquoi le PC a-t-il dépassé la console ?'), ('p', 'Le PC croît plus vite, à 8,8 % contre 6,0 % pour la console, aidé par son immense bibliothèque de jeux live-service et free-to-play. L’écart est minuscule — environ 100 millions de dollars — mais c’est la première avance du PC depuis 2016.'), ('h3', 'Où jouer à des jeux en ligne gratuits sans téléchargement ?'), ('p', 'Ici même sur GoPlayNova : chaque jeu fonctionne instantanément dans votre navigateur sur téléphone, tablette ou ordinateur, sans téléchargement, sans installation et sans compte.')]}, 'es': {'title': 'Mercado de videojuegos 2026: 216.900 millones de dólares y el PC supera a la consola por primera vez desde 2016', 'excerpt': 'La previsión de noviembre de 2026 de Newzoo sitúa los ingresos mundiales del juego en 216.900 millones de dólares, un 7,6 % más. El móvil lidera con 122.100 millones, mientras el PC, con 47.400 millones, supera por poco a la consola, con 47.300 millones.', 'seo_title': 'Mercado de videojuegos 2026: 216.900 M$, el PC supera a la consola | Juegos gratis online', 'seo_desc': 'Newzoo prevé un mercado de videojuegos de 216.900 millones de dólares en 2026. Móvil 122.100 M$, PC 47.400 M$ por delante de consola 47.300 M$. Qué significa para los juegos gratis online.', 'body': [('p', 'El mercado mundial de videojuegos se encamina a su año más grande. Según la previsión de noviembre de 2026 de Newzoo, los jugadores de todo el mundo gastarán 216.900 millones de dólares en juegos en 2026, un 7,6 % más que el año anterior. Son 2.900 millones más de lo que la misma firma esperaba en agosto, y confirma el lugar central del juego en el entretenimiento diario, desde los grandes lanzamientos de consola hasta los juegos gratis online que se abren en una pestaña del navegador durante una pausa.'), ('p', 'La cifra total importa, pero la verdadera historia de la previsión es cómo se reparte el dinero entre plataformas. El móvil sigue siendo con diferencia el segmento mayor, el PC es el que más rápido crece y, por primera vez desde 2016, se espera que los ingresos del PC terminen ligeramente por delante de los de consola. Para jugadores, desarrolladores y cualquiera que disfrute de juegos gratis online sin descargar, esos tres datos dicen mucho sobre hacia dónde va el sector.'), ('h2', 'Un mercado de 216.900 millones que crece en todas las plataformas'), ('p', 'Newzoo mide el gasto de los consumidores en los propios juegos: compra de juegos completos, gasto dentro del juego y suscripciones, antes de impuestos y excluyendo hardware y publicidad. Con esa base, la previsión de noviembre espera 216.900 millones de dólares en 2026 y una subida posterior hasta 247.400 millones en 2029, una tasa de crecimiento anual compuesta de alrededor del 4,5 % desde 2026. En otras palabras, los analistas no ven 2026 como un pico pasajero, sino un mercado que sigue expandiéndose con constancia.'), ('p', 'El crecimiento es amplio y no se concentra en una sola plataforma. Se prevé que el móvil crezca un 7,7 %, el PC un 8,8 % y la consola un 6,0 % en dólares. A moneda constante, el crecimiento total es del 6,9 %, así que parte del aumento viene de los tipos de cambio, pero la tendencia de fondo sigue siendo claramente alcista. China es un motor importante, aportando alrededor del 45 % del crecimiento mundial según el análisis de Newzoo.'), ('h2', 'El móvil sigue siendo el gigante: 122.100 millones de dólares'), ('p', 'Solo el juego móvil generará previsiblemente 122.100 millones de dólares en 2026, alrededor del 56 % de todo el mercado, más que el PC y la consola juntos, que suman 94.700 millones. China aporta cerca del 56 % del crecimiento móvil, unos 4.900 millones, mientras que fuera de China los juegos de puzles impulsan la mayor parte de la expansión, liderados por títulos lanzados desde 2024. Quien juegue a match-3 o a juegos de ordenar reconocerá el patrón: sesiones cortas y satisfactorias en el teléfono siguen siendo la forma más común de jugar.'), ('p', 'Esa dominancia es justo la razón por la que el juego instantáneo sin descargar crece junto a las tiendas de aplicaciones. Los juegos gratis online en el navegador no piden instalación, ni cuenta, ni espacio de almacenamiento, así que encajan con los mismos hábitos que hicieron gigante al móvil: abrir, jugar unos minutos y cerrar. Si te gusta ese estilo, nuestros {cat:match-3|juegos match-3} y {cat:puzzle|juegos de puzles} están hechos para sesiones rápidas en cualquier teléfono, tableta u ordenador, en cinco idiomas.'), ('h2', 'El PC supera a la consola por primera vez desde 2016'), ('p', 'La línea más simbólica de la previsión es la foto finish entre PC y consola. Se espera que los ingresos del PC lleguen a 47.400 millones de dólares en 2026, creciendo un 8,8 %, mientras la consola alcanza 47.300 millones, creciendo un 6,0 %. La diferencia es de solo unos 100 millones de dólares, un margen mínimo en un mercado así, pero es la primera vez desde 2016 que el PC termina por delante. Hace una década la consola era el centro indiscutible del juego de gama alta; hoy el ecosistema abierto del PC, con sus catálogos enormes, mods, esports y éxitos free-to-play, la ha alcanzado.'), ('p', 'La consola, eso sí, está lejos de desplomarse. Su crecimiento del 6,0 % lo sostienen sobre todo las ventas de juegos completos, ayudadas por un fuerte calendario de grandes lanzamientos. La diferencia está en la mezcla: el gasto dentro de los juegos de consola está bajo presión, mientras el PC se beneficia de una biblioteca profunda de títulos live-service y free-to-play que mantienen el gasto mes a mes. Que ambas plataformas tengan alrededor del 22 % del mercado muestra un equilibrio más sano que en años.'), ('h2', 'Qué significa esto para los jugadores de juegos gratis online'), ('p', 'Para quienes prefieren los juegos gratis online, la previsión es una buena noticia. Un mercado en crecimiento significa más inversión en formatos accesibles: juegos de navegador, títulos HTML5 y experiencias instantáneas que funcionan en cualquier sitio. La tecnología de los juegos web modernos —carga rápida, diseño adaptable, guardado en la nube— sigue mejorando porque el público es enorme. Cuando más de la mitad de los ingresos del juego viene de los teléfonos, diseñar para una pantalla pequeña y una sesión corta ya no es un detalle: es lo principal.'), ('p', 'También significa que la variedad sigue creciendo. Los puzles y el casual impulsan el móvil, la estrategia y el live-service prosperan en PC y las aventuras cinematográficas sostienen la consola. En GoPlayNova seguimos esa misma distribución en 11 categorías, desde {game:jewel-quest|Jewel Quest} y {game:subway-sprint|Subway Sprint} hasta {game:chess-kingdom-masters|Chess Kingdom Masters} y {game:territory-io-arena|Territory.io Arena}, todos juegos gratis online para jugar al instante en el navegador, sin descargar y sin registro. Puedes leer más tendencias en nuestra {articles|sección de artículos de videojuegos}.'), ('h2', 'El camino hacia 2029'), ('p', 'Newzoo espera que el mercado llegue a 247.400 millones de dólares en 2029. Las previsiones son estimaciones, no garantías, y se revisan cuando llegan datos nuevos: la propia actualización de noviembre elevó la cifra de 2026 en 2.900 millones frente a agosto. Aun así, la dirección es constante: más jugadores, más plataformas y más formas de jugar gratis o pagando poco. Juegues en teléfono, PC, consola o directamente en el navegador, 2026 parece un año récord para ser jugador.'), ('h2', 'Preguntas frecuentes'), ('h3', '¿Cuánto vale el mercado de videojuegos en 2026?'), ('p', 'La previsión de noviembre de 2026 de Newzoo sitúa los ingresos mundiales del juego en 216.900 millones de dólares en 2026, un 7,6 % más interanual, contando el gasto de los consumidores en juegos, compras dentro del juego y suscripciones antes de impuestos, excluyendo hardware y publicidad.'), ('h3', '¿Qué plataforma gana más dinero?'), ('p', 'El móvil es con diferencia la plataforma mayor, con 122.100 millones de dólares, alrededor del 56 % del mercado. Le sigue el PC con 47.400 millones y la consola con 47.300 millones, así que el móvil gana más que el PC y la consola juntos.'), ('h3', '¿Por qué el PC superó a la consola?'), ('p', 'Porque el PC crece más rápido, un 8,8 % frente al 6,0 % de la consola, ayudado por su enorme biblioteca de juegos live-service y free-to-play. La diferencia es mínima, unos 100 millones de dólares, pero es la primera ventaja del PC desde 2016.'), ('h3', '¿Dónde puedo jugar juegos gratis online sin descargar?'), ('p', 'Aquí en GoPlayNova: cada juego funciona al instante en tu navegador en teléfono, tableta u ordenador, sin descargar, sin instalar y sin necesidad de cuenta.')]}, 'pt': {'title': 'Mercado de jogos 2026: 216,9 mil milhões de dólares e o PC ultrapassa a consola pela primeira vez desde 2016', 'excerpt': 'A previsão de novembro de 2026 da Newzoo coloca as receitas mundiais dos jogos em 216,9 mil milhões de dólares, mais 7,6 %. O mobile lidera com 122,1 mil milhões, enquanto o PC, com 47,4 mil milhões, ultrapassa por pouco a consola, com 47,3 mil milhões.', 'seo_title': 'Mercado de jogos 2026: 216,9 mil M$, PC vence consola | Jogos grátis online', 'seo_desc': 'A Newzoo prevê um mercado de jogos de 216,9 mil milhões de dólares em 2026. Mobile 122,1 mil M$, PC 47,4 mil M$ à frente da consola 47,3 mil M$. O que muda para os jogos grátis online.', 'body': [('p', 'O mercado mundial de jogos caminha para o seu maior ano de sempre. Segundo a previsão de novembro de 2026 da Newzoo, os jogadores de todo o mundo vão gastar 216,9 mil milhões de dólares em jogos em 2026, mais 7,6 % do que no ano anterior. São mais 2,9 mil milhões do que a mesma empresa esperava em agosto, e confirma o lugar central dos jogos no entretenimento diário, dos grandes lançamentos de consola aos jogos grátis online abertos num separador do navegador durante uma pausa.'), ('p', 'O número total importa, mas a verdadeira história da previsão é como o dinheiro se reparte pelas plataformas. O mobile continua a ser de longe o maior segmento, o PC é o que cresce mais depressa e, pela primeira vez desde 2016, espera-se que as receitas do PC terminem ligeiramente à frente das da consola. Para jogadores, criadores e todos os que gostam de jogos grátis online sem baixar nada, estes três factos dizem muito sobre o futuro dos jogos.'), ('h2', 'Um mercado de 216,9 mil milhões a crescer em todas as plataformas'), ('p', 'A Newzoo mede a despesa dos consumidores nos próprios jogos: compra de jogos completos, gastos dentro do jogo e subscrições, antes de impostos e excluindo hardware e publicidade. Nessa base, a previsão de novembro espera 216,9 mil milhões de dólares em 2026 e uma subida posterior para 247,4 mil milhões até 2029, uma taxa de crescimento anual composta de cerca de 4,5 % a partir de 2026. Por outras palavras, os analistas não veem 2026 como um pico passageiro, mas um mercado que continua a expandir-se de forma constante.'), ('p', 'O crescimento é amplo e não está concentrado numa só plataforma. Prevê-se que o mobile cresça 7,7 %, o PC 8,8 % e a consola 6,0 % em dólares. A moeda constante, o crescimento total é de 6,9 %, pelo que parte da subida vem das taxas de câmbio, mas a tendência de fundo continua claramente em alta. A China é um motor importante, contribuindo com cerca de 45 % do crescimento mundial segundo a análise da Newzoo.'), ('h2', 'O mobile continua a ser o gigante: 122,1 mil milhões de dólares'), ('p', 'Só os jogos mobile deverão gerar 122,1 mil milhões de dólares em 2026, cerca de 56 % de todo o mercado, mais do que o PC e a consola juntos, que somam 94,7 mil milhões. A China fornece cerca de 56 % do crescimento mobile, perto de 4,9 mil milhões, enquanto fora da China os jogos de puzzles impulsionam a maior parte da expansão, liderados por títulos lançados desde 2024. Quem joga match-3 ou jogos de arrumar reconhecerá o padrão: sessões curtas e satisfatórias no telemóvel continuam a ser a forma mais comum de jogar.'), ('p', 'Esse domínio é exatamente a razão pela qual o jogo instantâneo sem baixar nada cresce ao lado das lojas de aplicações. Os jogos grátis online no navegador não pedem instalação, nem conta, nem espaço de armazenamento, por isso encaixam nos mesmos hábitos que tornaram o mobile gigante: abrir, jogar alguns minutos e fechar. Se gosta deste estilo, os nossos {cat:match-3|jogos match-3} e {cat:puzzle|jogos de puzzle} foram feitos para sessões rápidas em qualquer telemóvel, tablet ou computador, em cinco línguas.'), ('h2', 'O PC ultrapassa a consola pela primeira vez desde 2016'), ('p', 'A linha mais simbólica da previsão é a chegada renhida entre PC e consola. Espera-se que as receitas do PC cheguem a 47,4 mil milhões de dólares em 2026, a crescer 8,8 %, enquanto a consola alcança 47,3 mil milhões, a crescer 6,0 %. A diferença é de apenas cerca de 100 milhões de dólares, uma margem mínima num mercado desta dimensão, mas é a primeira vez desde 2016 que o PC termina à frente. Há uma década, a consola era o centro indiscutível dos jogos de topo; hoje, o ecossistema aberto do PC, com catálogos enormes, mods, esports e sucessos free-to-play, apanhou-a.'), ('p', 'A consola, ainda assim, está longe de colapsar. O seu crescimento de 6,0 % é sustentado sobretudo pelas vendas de jogos completos, ajudado por um forte calendário de grandes lançamentos. A diferença está na mistura: os gastos dentro dos jogos de consola estão sob pressão, enquanto o PC beneficia de uma biblioteca profunda de títulos live-service e free-to-play que mantêm os gastos mês após mês. Ambas as plataformas com cerca de 22 % do mercado mostram um equilíbrio mais saudável do que há anos.'), ('h2', 'O que isto significa para quem joga jogos grátis online'), ('p', 'Para quem prefere jogos grátis online, a previsão é uma boa notícia. Um mercado em crescimento significa mais investimento em formatos acessíveis: jogos de navegador, títulos HTML5 e experiências instantâneas que funcionam em qualquer lugar. A tecnologia dos jogos web modernos — carregamento rápido, design adaptável, gravação na nuvem — continua a melhorar porque o público é enorme. Quando mais de metade das receitas dos jogos vem dos telemóveis, desenhar para um ecrã pequeno e uma sessão curta já não é um detalhe: é o principal.'), ('p', 'Significa também que a variedade continua a crescer. Puzzles e casual impulsionam o mobile, estratégia e live-service prosperam no PC e as aventuras cinematográficas sustentam a consola. Na GoPlayNova seguimos a mesma distribuição em 11 categorias, de {game:jewel-quest|Jewel Quest} e {game:subway-sprint|Subway Sprint} a {game:chess-kingdom-masters|Chess Kingdom Masters} e {game:territory-io-arena|Territory.io Arena}, todos jogos grátis online para jogar instantaneamente no navegador, sem baixar e sem registo. Pode ler mais tendências na nossa {articles|secção de artigos de jogos}.'), ('h2', 'O caminho até 2029'), ('p', 'A Newzoo espera que o mercado chegue a 247,4 mil milhões de dólares até 2029. As previsões são estimativas, não garantias, e são revistas quando chegam dados novos: a própria atualização de novembro elevou o número de 2026 em 2,9 mil milhões face a agosto. Ainda assim, a direção é constante: mais jogadores, mais plataformas e mais formas de jogar grátis ou pagando pouco. Jogue no telemóvel, no PC, na consola ou diretamente no navegador, 2026 parece um ano recorde para ser jogador.'), ('h2', 'Perguntas frequentes'), ('h3', 'Qual é o tamanho do mercado de jogos em 2026?'), ('p', 'A previsão de novembro de 2026 da Newzoo coloca as receitas mundiais dos jogos em 216,9 mil milhões de dólares em 2026, mais 7,6 % em termos homólogos, contando a despesa dos consumidores em jogos, compras dentro do jogo e subscrições antes de impostos, excluindo hardware e publicidade.'), ('h3', 'Que plataforma ganha mais dinheiro?'), ('p', 'O mobile é de longe a maior plataforma, com 122,1 mil milhões de dólares, cerca de 56 % do mercado. Segue-se o PC com 47,4 mil milhões e a consola com 47,3 mil milhões, pelo que o mobile ganha mais do que o PC e a consola juntos.'), ('h3', 'Porque é que o PC ultrapassou a consola?'), ('p', 'Porque o PC cresce mais depressa, 8,8 % contra 6,0 % da consola, ajudado pela sua enorme biblioteca de jogos live-service e free-to-play. A diferença é mínima, cerca de 100 milhões de dólares, mas é a primeira vantagem do PC desde 2016.'), ('h3', 'Onde posso jogar jogos grátis online sem baixar?'), ('p', 'Aqui na GoPlayNova: cada jogo funciona instantaneamente no navegador do telemóvel, tablet ou computador, sem baixar, sem instalar e sem precisar de conta.')]}}},
 {'date': '2026-12-15',
  'hero': 'petit-planet-2026-cozy-planet-art.webp',
