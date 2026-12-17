@@ -16,6 +16,837 @@
 #   {game:<slug>|<label>}  {cat:<slug>|<label>}  {articles|<label>}
 # Arabic copy is Fusha (owner order). No invented statistics or fake news.
 ARTICLES = [
+{'slug': 'warframe-tau-update-45-december-2026-fornax-brysko',
+ 'date': '2026-12-17',
+ 'hero': 'warframe-tau-update-45-milky-way-night-sky-photo.webp',
+ 'hero_kind': 'real',
+ 'inline': 'warframe-tau-update-45-fornax-ring-city-art.webp',
+ 'inline_kind': 'generated',
+ 'inline_alt': {'en': 'Original artwork of a neon orbital ring city above a desert moon under twin '
+                      'suns, with an armoured detective and robotic hound in the foreground',
+                'ar': 'رسم أصلي لمدينة حلقية مدارية مضيئة فوق قمر صحراوي تحت شمسين توأمين، مع محقق '
+                      'مدرع وكلب آلي في المقدمة',
+                'fr': 'Illustration originale d’une ville anneau orbitale néon au-dessus d’une '
+                      'lune désertique sous deux soleils, avec un détective en armure et son chien '
+                      'robot au premier plan',
+                'es': 'Ilustración original de una ciudad anillo orbital de neón sobre una luna '
+                      'desértica bajo dos soles, con un detective blindado y su perro robot en '
+                      'primer plano',
+                'pt': 'Ilustração original de uma cidade anel orbital de néon sobre uma lua '
+                      'desértica sob dois sóis, com um detetive blindado e o seu cão robô em '
+                      'primeiro plano'},
+ 'related': ['monster-survivors', 'nova-fleet-command', 'escape-room-mysteries', 'solitaire-royal'],
+ 'i18n': {'en': {'title': 'Warframe Tau Update 45 Is Live: A Second Star System, the Ring City of '
+                          'Fornax and Detective Brysko',
+                 'seo_title': 'Warframe Tau Update 45: Fornax, Perita, Brysko and Portau Guide | '
+                              'GoPlayNova',
+                 'seo_desc': 'Warframe Update 45: Tau launched free on 9 December 2026 with a '
+                             'second star system, the Fornax ring city, desert moon Perita, 67th '
+                             'Warframe Brysko, 12 missions and the Portau card game.',
+                 'excerpt': 'Digital Extremes has taken Warframe beyond the Origin System for the '
+                            'first time: Update 45: Tau opens a twin-sun star system with a neon '
+                            'ring city, a desert moon, a noir detective Warframe and the game’s '
+                            'first card game.',
+                 'body': [('p',
+                           'The Warframe Tau update is the biggest free-to-play story of December '
+                           '2026. Digital Extremes launched Update 45: Tau on 9 December 2026 as a '
+                           'free mainline update on all supported platforms, after announcing the '
+                           'date on 27 November during Devstream 199. For the first time in the '
+                           'game’s long life, the Tenno leave the Origin System entirely and '
+                           'travel to Tau, the twin-sun home system of the Sentients. A second '
+                           'star chart, two new regions, twelve missions, two syndicates, three '
+                           'weapons, a new damage type and the 67th Warframe all arrive in one '
+                           'download — on PC, roughly 4.37 GB with DirectX 11 and 4.95 GB with '
+                           'DirectX 12. For fans of free online games, it is a reminder of how far '
+                           'a free game can grow when a studio keeps building on it for years.'),
+                          ('h2', 'How to start the Tau quest'),
+                          ('p',
+                           'Tau begins with a solo cinematic quest of about two hours, started '
+                           'from the Codex in your Orbiter. The requirements are strict, and the '
+                           'launch hotfixes made them explicit: you need every main quest up to '
+                           'and including the three Prologue to Tau chapters — Lua, Vessel and '
+                           'Eris Mortem — plus the Rising Tide quest completed and the Reliquary '
+                           'Drive installed on your Railjack. During the quest you hunt for '
+                           'Albrecht Entrati, who has gone to ground in Fornax while rebuilding '
+                           'his newest Warframe, and you play part of the story as that Warframe '
+                           'yourself. Finishing the quest sends Brysko’s main blueprint to your '
+                           'inbox and unlocks the Tau system from the Navigation console, through '
+                           'the Dark Refractory.'),
+                          ('p',
+                           'That long prerequisite chain tells its own story about modern '
+                           'live-service games. Tau is not a side mode bolted on for a weekend; it '
+                           'is the payoff of a story arc built across several previous updates, '
+                           'and Digital Extremes expects veterans to arrive ready. New players are '
+                           'not locked out of Warframe itself — the whole journey remains free — '
+                           'but they have a long road of quests before the ring city opens. If you '
+                           'prefer your sci-fi action instant and in the browser, our '
+                           '{cat:arcade|arcade games} and {game:monster-survivors|Monster '
+                           'Survivors} deliver waves of enemies and build-crafting in seconds, '
+                           'with no download and no account.'),
+                          ('h2', 'Fornax: a lawless Sentient ring city'),
+                          ('p',
+                           'The centrepiece of Tau is Fornax, a Sentient ring city run from its '
+                           'casino by a mafioso known as the Hunra. Unlike earlier planets with a '
+                           'single hub, Fornax has three connected hubs: the Lastbloom Lounge '
+                           'casino in New Caradosi, the Manifold 90-BF docks in the Industrial '
+                           'Plantux, and the Elder Rustgarden in the Slum Locorda, each with its '
+                           'own bounty giver and vendors. You move between them by a combat-free '
+                           'Nightwalk, a Ringway vehicle chase, or simply by playing missions and '
+                           'bounties. A black rain hangs over the city and drives its gangs wild, '
+                           'giving the whole region a noir, rain-slick identity unlike anywhere '
+                           'else in Warframe.'),
+                          ('p',
+                           'Fornax brings new mission types alongside returning ones: Racket, '
+                           'where you recover funds extorted from civilians and donate them to the '
+                           'Kin groups; Mayhem; Spy; Void Cascade; Survival; and an Assassination '
+                           'fight against the smuggler twins Jeldrin and Zoff, who return as a '
+                           'farmable boss after the quest. Enemy levels sit at 70 to 75 on the '
+                           'normal path and jump to 170 to 175 on the Steel Path, so Tau is firmly '
+                           'endgame territory. The Fornax Alliance syndicate rewards bounties and '
+                           'Portau Cards, with detective cases from the Fornax Informer unlocking '
+                           'as your rank climbs — a fitting system for a city built around '
+                           'secrets.'),
+                          ('h2', 'Perita: the desert moon and the last World-Seeder'),
+                          ('p',
+                           'The second region is Perita, last seen as a memory in The Old Peace '
+                           'and now a present-day sandstorm desert where Dazannah clans fight over '
+                           'the last World-Seeder. Its single hub, the World-Seeder Oasis, belongs '
+                           'to the Cleaving Glaive, the last clan still following the Old Ways, '
+                           'led by Chief Neressh. Perita’s six mission nodes unlock one after '
+                           'another: Olivine (Exterminate), Ooid (Sandstorm Survival), Coral '
+                           '(Harvest), Silica (Engineer Defense), Basalt (Convoy, a new endless '
+                           'mode) and Garnet, where Kigah, leader of the Sump, fights from an '
+                           'Ancient Thumper. Where Fornax is neon and crowded, Perita is open, '
+                           'harsh and quiet — two opposite answers to the same question of what a '
+                           'new star system should feel like.'),
+                          ('p',
+                           'Together, Fornax and Perita hold twelve mission nodes, two new enemy '
+                           'factions with more than thirty units between them, and two '
+                           'assassination fights. That is a substantial amount of permanent '
+                           'content for a free update, and it explains why Tau dominated gaming '
+                           'conversation in the second week of December. It also shows the '
+                           'direction of the whole industry: the biggest releases of the month are '
+                           'increasingly free updates to living games rather than boxed launches. '
+                           'Players who enjoy exploring a star map at their own pace can try the '
+                           'same pleasure in miniature with {game:nova-fleet-command|Nova Fleet '
+                           'Command}, one of our free browser strategy games.'),
+                          ('h2', 'Brysko, Portau and a new damage type'),
+                          ('p',
+                           'Brysko, the 67th Warframe, is a noir detective who fights beside his '
+                           'Sentient hound Laika. His abilities include Deadman’s Hand, which '
+                           'throws a fan of electric cards, Takedown, Blood Gambit and the exalted '
+                           'revolver Corecracker; when Brysko goes down, you take control of Laika '
+                           'and collect Sentient Core fragments to revive him. His main blueprint '
+                           'comes from the Tau quest, while his component blueprints drop from '
+                           'Fornax bounties — one per hub, so you will visit all three. Three new '
+                           'weapons arrive with him: the Vondar shotgun with homing missiles on '
+                           'its charged alt-fire, the Rain & Shine fists, and the Dabormu tonfas '
+                           'whose slide attacks inflict heavy Tau status.'),
+                          ('p',
+                           'The surprise star of the update may be Portau, Warframe’s first card '
+                           'game, played for Chips at the tables of the Lastbloom Lounge against '
+                           'the house or another player. Cards fill a thirteen-slot board from Ace '
+                           'to King, and placement between two cards scores more than placement at '
+                           'the edges, so every hand becomes a small puzzle of gaps and timing. '
+                           'The stake is 10,000 Chips against the house or 15,000 Chips per player '
+                           'against another Tenno, and wins feed the lounge’s Ante challenge. It '
+                           'is a clever piece of design: a calm, readable card game inside a fast '
+                           'action game, much like the contrast players find in our '
+                           '{cat:cards|card games} and {game:solitaire-royal|Solitaire Royal} '
+                           'between big sessions.'),
+                          ('p',
+                           'Under the hood, Tau adds a new elemental damage type. Each Tau status '
+                           'stack adds status-chance vulnerability to an enemy, up to ten stacks, '
+                           'and Tau combines with Impact, Puncture and Slash into three new '
+                           'combined damage types — Bind, Marrow and Rend — when the right mods '
+                           'share a weapon. Seven new Sensate mods add Tau damage across rifles, '
+                           'shotguns, pistols, melee and beast claws. Kullervo Prime Access also '
+                           'launched on 9 December with the Rauta Prime shotgun and Vitrica Prime '
+                           'heavy blade, and ten older Primes — Ash, Ember, Frost, Loki, Mag, '
+                           'Mesa, Nova, Nyx, Rhino and Volt — are now permanently unvaulted as '
+                           'Prime Legends, a generous move for collectors who missed them years '
+                           'ago.'),
+                          ('p',
+                           'Launch week brought the usual hotfixes: 45.0.1 on 9 December clarified '
+                           'the Railjack requirement and fixed early quest blockers, and 45.0.2 '
+                           'with 45.0.2.1 followed on 10 December, fixing an Ooid unlock bug, Spy '
+                           'vault symbols and red flashing lightning in Fornax. That quick '
+                           'turnaround matters, because a two-hour story quest with hard '
+                           'prerequisites is exactly where a single blocker can strand thousands '
+                           'of players. For returning Tenno, the practical advice is simple: '
+                           'finish the Prologue chapters, check your Railjack, set aside an '
+                           'evening for the quest, then run Fornax bounties to build Brysko while '
+                           'learning Portau at the lounge tables. And for everyone else, Tau is '
+                           'worth watching as a case study in how free games now compete with '
+                           'full-price releases — a theme we follow every day in our '
+                           '{articles|articles section}.'),
+                          ('h2', 'Frequently asked questions'),
+                          ('p',
+                           'When did Warframe Tau launch? Update 45: Tau launched free on 9 '
+                           'December 2026 on all supported platforms. How do you start the Tau '
+                           'quest? Finish every main quest up to the Prologue to Tau chapters '
+                           '(Lua, Vessel, Eris Mortem), complete Rising Tide, install the '
+                           'Reliquary Drive, then start Tau from the Codex; it takes about two '
+                           'hours. Who is Brysko? The 67th Warframe, a noir detective with the '
+                           'hound Laika; his main blueprint rewards the Tau quest and his parts '
+                           'drop from Fornax bounties. What are Fornax and Perita? Fornax is a '
+                           'Sentient ring city with three hubs, Perita a desert moon with six '
+                           'sequential missions; together they hold twelve nodes at levels 70–75, '
+                           'or 170–175 on Steel Path. What is Portau? Warframe’s first card game, '
+                           'played for Chips in the Lastbloom Lounge on a thirteen-slot '
+                           'Ace-to-King board.')]},
+          'ar': {'title': 'تحديث Warframe Tau 45 متاح الآن: نظام نجمي ثانٍ ومدينة فورناكس الحلقية '
+                          'والمحقق بريسكو',
+                 'seo_title': 'تحديث Warframe Tau 45: فورناكس وبيريتا وبريسكو ولعبة الورق بورتاو | '
+                              'GoPlayNova',
+                 'seo_desc': 'انطلق تحديث Warframe 45: Tau مجانا في 9 دجنبر 2026 بنظام نجمي ثانٍ '
+                             'ومدينة فورناكس الحلقية وقمر بيريتا الصحراوي والإطار رقم 67 بريسكو '
+                             'و12 مهمة ولعبة الورق بورتاو.',
+                 'excerpt': 'أخذت Digital Extremes لعبة Warframe إلى ما وراء نظام المنشأ لأول مرة: '
+                            'يفتح تحديث Tau 45 نظاما نجميا بشمسين توأمين فيه مدينة حلقية مضيئة '
+                            'وقمر صحراوي وإطار محقق ولعبة ورق أولى في تاريخ اللعبة.',
+                 'body': [('p',
+                           'يعد تحديث Warframe Tau أكبر قصة ألعاب مجانية في دجنبر 2026. فقد أطلقت '
+                           'Digital Extremes التحديث 45: Tau في 9 دجنبر 2026 تحديثا رئيسيا مجانيا '
+                           'على جميع المنصات المدعومة، بعد إعلان الموعد في 27 نونبر خلال Devstream '
+                           '199. ولأول مرة في عمر اللعبة الطويل، يغادر التينو نظام المنشأ كليا '
+                           'ويسافرون إلى Tau، نظام الشمسين التوأمين وموطن السينتينت. خريطة نجوم '
+                           'ثانية ومنطقتان جديدتان واثنتا عشرة مهمة ونقابتان وثلاثة أسلحة ونوع ضرر '
+                           'جديد والإطار رقم 67، كل ذلك في تنزيل واحد يبلغ على الحاسوب نحو 4.37 '
+                           'غيغابايت مع DirectX 11 و4.95 غيغابايت مع DirectX 12. وبالنسبة إلى محبي '
+                           'ألعاب مجانية أونلاين، يذكرنا هذا بمدى ما يمكن أن تبلغه لعبة مجانية حين '
+                           'يواصل استوديو البناء عليها لسنوات.'),
+                          ('h2', 'كيف تبدأ مهمة Tau'),
+                          ('p',
+                           'تبدأ Tau بمهمة سينمائية فردية تدوم نحو ساعتين، تنطلق من المدونة داخل '
+                           'مركبتك. والمتطلبات صارمة، وقد أوضحتها إصلاحات الإطلاق صراحة: تحتاج إلى '
+                           'إنهاء كل المهام الرئيسية حتى فصول مقدمة Tau الثلاثة — Lua وVessel '
+                           'وEris Mortem — إضافة إلى إكمال مهمة Rising Tide وتركيب محرك الذخائر '
+                           'على سفينة Railjack. وخلال المهمة تطارد ألبرخت إنتراتي الذي اختبأ في '
+                           'فورناكس وهو يعيد بناء أحدث إطاراته، وتلعب جزءا من القصة بذلك الإطار '
+                           'نفسه. وإنهاء المهمة يرسل المخطط الرئيسي لبريسكو إلى بريدك ويفتح نظام '
+                           'Tau من وحدة الملاحة عبر المكسّر المظلم.'),
+                          ('p',
+                           'تحكي سلسلة المتطلبات الطويلة هذه قصة بحد ذاتها عن ألعاب الخدمة الحية '
+                           'الحديثة. فليست Tau نمطا جانبيا أضيف لعطلة نهاية أسبوع، بل هي ثمرة قوس '
+                           'قصصي بُني عبر تحديثات سابقة عدة، وتتوقع Digital Extremes أن يصل '
+                           'القدامى جاهزين. ولا يُحرم اللاعبون الجدد من Warframe نفسها، فالرحلة '
+                           'كلها تبقى مجانية، لكن أمامهم طريقا طويلا من المهام قبل أن تفتح المدينة '
+                           'الحلقية. وإذا كنت تفضل حركة الخيال العلمي فورية في المتصفح، فإن '
+                           '{cat:arcade|ألعاب الأركيد} لدينا ولعبة {game:monster-survivors|Monster '
+                           'Survivors} تقدمان موجات أعداء وبناء قدرات في ثوانٍ، بلا تنزيل ولا '
+                           'حساب.'),
+                          ('h2', 'فورناكس: مدينة حلقية خارجة عن القانون'),
+                          ('p',
+                           'قلب Tau النابض هو فورناكس، مدينة حلقية للسينتينت يديرها من كازينوها '
+                           'زعيم مافيا يعرف بالهونرا. وبخلاف الكواكب السابقة ذات المركز الواحد، '
+                           'تضم فورناكس ثلاثة مراكز متصلة: كازينو Lastbloom Lounge في New '
+                           'Caradosi، وأرصفة Manifold 90-BF في Industrial Plantux، وElder '
+                           'Rustgarden في Slum Locorda، ولكل منها مانح مكافآت وباعة خاصون. وتنتقل '
+                           'بينها بمشي ليلي بلا قتال، أو مطاردة مركبات على الطريق الحلقي، أو '
+                           'ببساطة بلعب المهام والمكافآت. ويخيم مطر أسود على المدينة يهيج '
+                           'عصاباتها، فيمنح المنطقة كلها هوية نوار مبللة بالمطر لا تشبه أي مكان '
+                           'آخر في Warframe.'),
+                          ('p',
+                           'تجلب فورناكس أنماط مهام جديدة إلى جانب أنماط عائدة: Racket حيث تستعيد '
+                           'أموالا ابتزت من المدنيين وتتبرع بها لمجموعات الأقارب، وMayhem، وSpy، '
+                           'وVoid Cascade، وSurvival، وقتال اغتيال ضد التوأمين المهربين جيلدرين '
+                           'وزوف اللذين يعودان زعيمين قابلين للزراعة بعد المهمة. وتقع مستويات '
+                           'الأعداء بين 70 و75 في المسار العادي وتقفز إلى 170 و175 في مسار الصلب، '
+                           'فتكون Tau منطقة نهاية لعبة بامتياز. وتكافئ نقابة تحالف فورناكس '
+                           'المكافآت وبطاقات بورتاو، مع فتح قضايا تحقيق من مخبر فورناكس كلما '
+                           'ارتفعت رتبتك، وهو نظام يليق بمدينة بنيت على الأسرار.'),
+                          ('h2', 'بيريتا: القمر الصحراوي وآخر باذر عوالم'),
+                          ('p',
+                           'المنطقة الثانية هي بيريتا، التي شوهدت آخر مرة ذكرى في The Old Peace '
+                           'وصارت الآن صحراء عواصف رملية في الحاضر تتقاتل فيها عشائر الدازانا على '
+                           'آخر باذر عوالم. وينتمي مركزها الوحيد، واحة باذر العوالم، إلى عشيرة '
+                           'النصل الشاطر، آخر عشيرة ما تزال تتبع الطرق القديمة بقيادة الزعيمة '
+                           'نيريش. وتفتح عقد مهام بيريتا الست تباعا: Olivine للإبادة، وOoid للبقاء '
+                           'في العاصفة الرملية، وCoral للحصاد، وSilica للدفاع الهندسي، وBasalt '
+                           'للقافلة وهو نمط لا نهائي جديد، وGarnet حيث يقاتل كيغاه زعيم المستنقع '
+                           'من مركبة Ancient Thumper. فإذا كانت فورناكس مضيئة ومزدحمة، فبيريتا '
+                           'مفتوحة وقاسية وهادئة: جوابان متعاكسان عن سؤال واحد هو كيف ينبغي أن '
+                           'يبدو نظام نجمي جديد.'),
+                          ('p',
+                           'تضم فورناكس وبيريتا معا اثنتي عشرة عقدة مهام وفصيلين جديدين من الأعداء '
+                           'بأكثر من ثلاثين وحدة بينهما وقتالي اغتيال. وهذا قدر كبير من المحتوى '
+                           'الدائم في تحديث مجاني، ويفسر لماذا هيمنت Tau على حديث الألعاب في '
+                           'الأسبوع الثاني من دجنبر. ويبين أيضا اتجاه الصناعة كلها: فأكبر إصدارات '
+                           'الشهر صارت على نحو متزايد تحديثات مجانية لألعاب حية لا إصدارات معلبة. '
+                           'ومن يستمتع باستكشاف خريطة نجوم على مهله يمكنه تجربة المتعة نفسها مصغرة '
+                           'في {game:nova-fleet-command|Nova Fleet Command}، إحدى ألعاب '
+                           'الاستراتيجية المجانية في متصفحنا.'),
+                          ('h2', 'بريسكو وبورتاو ونوع ضرر جديد'),
+                          ('p',
+                           'بريسكو، الإطار رقم 67، محقق نوار يقاتل إلى جانب كلبه السينتينت لايكا. '
+                           'وتشمل قدراته يد الرجل الميت التي ترمي مروحة بطاقات كهربائية، والإسقاط، '
+                           'ومقامرة الدم، والمسدس الممجد كاسر النواة؛ وحين يسقط بريسكو تتولى '
+                           'التحكم في لايكا وتجمع شظايا نواة السينتينت لإحيائه. ويأتي مخططه '
+                           'الرئيسي من مهمة Tau، بينما تسقط مخططات مكوناته من مكافآت فورناكس، '
+                           'واحدا من كل مركز، فتزور المراكز الثلاثة كلها. وتصل معه ثلاثة أسلحة '
+                           'جديدة: بندقية Vondar بصواريخ موجهة في إطلاقها البديل المشحون، وقبضتا '
+                           'Rain & Shine، وهراوتا Dabormu اللتان تسببان حالة Tau ثقيلة بهجمات '
+                           'الانزلاق.'),
+                          ('p',
+                           'قد تكون نجمة التحديث المفاجئة هي بورتاو، أول لعبة ورق في Warframe، '
+                           'تُلعب على الرقائق عند طاولات Lastbloom Lounge ضد الدار أو ضد لاعب آخر. '
+                           'تملأ البطاقات لوحة من ثلاثة عشر موضعا من الآس إلى الملك، ويمنح الوضع '
+                           'بين بطاقتين نقاطا أكثر من الوضع عند الأطراف، فتصير كل يد لغزا صغيرا من '
+                           'الفجوات والتوقيت. والرهان 10,000 رقاقة ضد الدار أو 15,000 رقاقة لكل '
+                           'لاعب ضد تينو آخر، وتغذي الانتصارات تحدي الرهان في الصالة. إنه تصميم '
+                           'ذكي: لعبة ورق هادئة مقروءة داخل لعبة حركة سريعة، كالتباين الذي يجده '
+                           'اللاعبون في {cat:cards|ألعاب الورق} لدينا ولعبة '
+                           '{game:solitaire-royal|Solitaire Royal} بين الجلسات الكبيرة.'),
+                          ('p',
+                           'في العمق، تضيف Tau نوع ضرر عنصريا جديدا. فكل طبقة من حالة Tau تضيف '
+                           'قابلية لفرصة الحالة على العدو حتى عشر طبقات، وتتحد Tau مع الصدم والثقب '
+                           'والقطع لتشكل ثلاثة أنواع ضرر مركبة جديدة هي الربط والنخاع والتمزيق حين '
+                           'تجتمع التعديلات المناسبة على سلاح واحد. وتضيف سبعة تعديلات Sensate '
+                           'جديدة ضرر Tau إلى البنادق وبنادق الصيد والمسدسات والقتال القريب ومخالب '
+                           'الوحوش. وانطلق أيضا وصول Kullervo Prime في 9 دجنبر مع بندقية Rauta '
+                           'Prime ونصل Vitrica Prime الثقيل، وصارت عشرة إطارات Prime قديمة — Ash '
+                           'وEmber وFrost وLoki وMag وMesa وNova وNyx وRhino وVolt — متاحة بصفة '
+                           'دائمة باسم أساطير Prime، وهي خطوة سخية لهواة الجمع الذين فاتتهم قبل '
+                           'سنوات.'),
+                          ('p',
+                           'جلب أسبوع الإطلاق الإصلاحات المعتادة: أوضح الإصلاح 45.0.1 في 9 دجنبر '
+                           'متطلب Railjack وأصلح عوائق مبكرة في المهمة، وتبعه 45.0.2 مع 45.0.2.1 '
+                           'في 10 دجنبر فأصلحا خطأ فتح Ooid ورموز خزائن التجسس وبرق فورناكس الأحمر '
+                           'الوامض. وسرعة الاستجابة هذه مهمة، لأن مهمة قصصية من ساعتين بمتطلبات '
+                           'صارمة هي بالضبط حيث يمكن لعائق واحد أن يعلق آلاف اللاعبين. والنصيحة '
+                           'العملية للتينو العائدين بسيطة: أنهِ فصول المقدمة، وتفقد سفينتك، وخصص '
+                           'أمسية للمهمة، ثم العب مكافآت فورناكس لبناء بريسكو وأنت تتعلم بورتاو '
+                           'عند طاولات الصالة. أما لغيرهم، فتستحق Tau المتابعة دراسة حالة في كيفية '
+                           'منافسة الألعاب المجانية الآن للإصدارات كاملة الثمن، وهو موضوع نتتبعه '
+                           'كل يوم في {articles|قسم المقالات} لدينا.'),
+                          ('h2', 'أسئلة شائعة'),
+                          ('p',
+                           'متى انطلق Warframe Tau؟ انطلق التحديث 45: Tau مجانا في 9 دجنبر 2026 '
+                           'على جميع المنصات المدعومة. كيف تبدأ مهمة Tau؟ أنهِ كل المهام الرئيسية '
+                           'حتى فصول مقدمة Tau وهي Lua وVessel وEris Mortem، وأكمل Rising Tide '
+                           'وركب محرك الذخائر، ثم ابدأ Tau من المدونة؛ وتستغرق نحو ساعتين. من هو '
+                           'بريسكو؟ الإطار رقم 67، محقق نوار مع الكلب لايكا؛ مخططه الرئيسي مكافأة '
+                           'مهمة Tau وقطعه تسقط من مكافآت فورناكس. ما فورناكس وبيريتا؟ فورناكس '
+                           'مدينة حلقية للسينتينت بثلاثة مراكز، وبيريتا قمر صحراوي بست مهام '
+                           'متسلسلة؛ ومعا اثنتا عشرة عقدة بمستويات 70 إلى 75 أو 170 إلى 175 في '
+                           'مسار الصلب. ما بورتاو؟ أول لعبة ورق في Warframe، تُلعب على الرقائق في '
+                           'Lastbloom Lounge على لوحة ثلاثة عشر موضعا من الآس إلى الملك.')]},
+          'fr': {'title': 'Warframe Tau, mise à jour 45, est en ligne : un second système '
+                          'stellaire, la ville anneau de Fornax et le détective Brysko',
+                 'seo_title': 'Warframe Tau mise à jour 45 : Fornax, Perita, Brysko et Portau | '
+                              'GoPlayNova',
+                 'seo_desc': 'La mise à jour 45 de Warframe, Tau, est sortie gratuitement le 9 '
+                             'décembre 2026 avec un second système stellaire, la ville anneau de '
+                             'Fornax, la lune désertique Perita, Brysko, 12 missions et le jeu de '
+                             'cartes Portau.',
+                 'excerpt': 'Digital Extremes emmène Warframe au-delà du Système Origine pour la '
+                            'première fois : la mise à jour 45, Tau, ouvre un système à deux '
+                            'soleils avec une ville anneau néon, une lune désertique, un détective '
+                            'noir et le premier jeu de cartes du jeu.',
+                 'body': [('p',
+                           'La mise à jour Tau de Warframe est la grande histoire free-to-play de '
+                           'décembre 2026. Digital Extremes a lancé la mise à jour 45, Tau, le 9 '
+                           'décembre 2026, gratuitement, sur toutes les plateformes prises en '
+                           'charge, après avoir annoncé la date le 27 novembre pendant le '
+                           'Devstream 199. Pour la première fois de la longue vie du jeu, les '
+                           'Tennos quittent entièrement le Système Origine et voyagent vers Tau, '
+                           'le système aux deux soleils, patrie des Sentients. Une seconde carte '
+                           'stellaire, deux nouvelles régions, douze missions, deux syndicats, '
+                           'trois armes, un nouveau type de dégâts et la 67e Warframe arrivent en '
+                           'un seul téléchargement — sur PC, environ 4,37 Go en DirectX 11 et 4,95 '
+                           'Go en DirectX 12. Pour les amateurs de jeux en ligne gratuits, c’est '
+                           'un rappel de jusqu’où un jeu gratuit peut grandir quand un studio '
+                           'continue de le construire pendant des années.'),
+                          ('h2', 'Comment commencer la quête Tau'),
+                          ('p',
+                           'Tau commence par une quête cinématique solo d’environ deux heures, '
+                           'lancée depuis le Codex de votre Orbiteur. Les conditions sont '
+                           'strictes, et les correctifs de lancement les ont rendues explicites : '
+                           'il faut toutes les quêtes principales jusqu’aux trois chapitres du '
+                           'Prologue à Tau — Lua, Vessel et Eris Mortem — plus la quête Rising '
+                           'Tide terminée et le Moteur Reliquaire installé sur votre Railjack. '
+                           'Pendant la quête, vous traquez Albrecht Entrati, caché à Fornax où il '
+                           'reconstruit sa plus récente Warframe, et vous jouez une partie de '
+                           'l’histoire dans la peau de cette Warframe. Terminer la quête envoie le '
+                           'schéma principal de Brysko dans votre boîte de réception et débloque '
+                           'le système Tau depuis la console de Navigation, via le Réfractaire '
+                           'Sombre.'),
+                          ('p',
+                           'Cette longue chaîne de conditions raconte à elle seule le jeu-service '
+                           'moderne. Tau n’est pas un mode annexe ajouté pour un week-end ; c’est '
+                           'l’aboutissement d’un arc narratif construit sur plusieurs mises à jour '
+                           'précédentes, et Digital Extremes attend des vétérans qu’ils arrivent '
+                           'prêts. Les nouveaux joueurs ne sont pas exclus de Warframe — tout le '
+                           'voyage reste gratuit — mais une longue route de quêtes les sépare de '
+                           'la ville anneau. Si vous préférez votre action science-fiction '
+                           'instantanée dans le navigateur, nos {cat:arcade|jeux d’arcade} et '
+                           '{game:monster-survivors|Monster Survivors} offrent des vagues '
+                           'd’ennemis et de la construction de build en quelques secondes, sans '
+                           'téléchargement ni compte.'),
+                          ('h2', 'Fornax : une ville anneau Sentient sans loi'),
+                          ('p',
+                           'La pièce maîtresse de Tau est Fornax, une ville anneau Sentient '
+                           'dirigée depuis son casino par un mafieux surnommé le Hunra. '
+                           'Contrairement aux planètes précédentes à un seul hub, Fornax compte '
+                           'trois hubs reliés : le casino Lastbloom Lounge à New Caradosi, les '
+                           'docks Manifold 90-BF dans l’Industrial Plantux et l’Elder Rustgarden '
+                           'dans le Slum Locorda, chacun avec son donneur de primes et ses '
+                           'vendeurs. On passe de l’un à l’autre par une marche nocturne sans '
+                           'combat, une poursuite de véhicules sur la voie annulaire, ou '
+                           'simplement en jouant missions et primes. Une pluie noire plane sur la '
+                           'ville et rend ses gangs fous, donnant à toute la région une identité '
+                           'noire et luisante de pluie, unique dans Warframe.'),
+                          ('p',
+                           'Fornax apporte de nouveaux types de missions aux côtés de retours '
+                           'connus : Racket, où l’on récupère des fonds extorqués aux civils pour '
+                           'les donner aux groupes Kin ; Mayhem ; Espionnage ; Cascade du Néant ; '
+                           'Survie ; et un assassinat contre les jumeaux contrebandiers Jeldrin et '
+                           'Zoff, qui reviennent en boss farmable après la quête. Les niveaux '
+                           'ennemis sont de 70 à 75 en parcours normal et bondissent de 170 à 175 '
+                           'en Parcours d’Acier : Tau est résolument un territoire de fin de jeu. '
+                           'Le syndicat de l’Alliance de Fornax récompense les primes et les '
+                           'cartes Portau, avec des enquêtes de détective de l’Informateur de '
+                           'Fornax qui se débloquent au fil des rangs — un système parfait pour '
+                           'une ville bâtie sur les secrets.'),
+                          ('h2', 'Perita : la lune désertique et le dernier Semeur de Mondes'),
+                          ('p',
+                           'La seconde région est Perita, vue pour la dernière fois comme un '
+                           'souvenir dans The Old Peace et devenue un désert de tempêtes de sable '
+                           'au présent, où les clans Dazannah se battent pour le dernier Semeur de '
+                           'Mondes. Son unique hub, l’Oasis du Semeur de Mondes, appartient à la '
+                           'Glaive Tranchante, dernier clan suivant encore les Anciennes Voies, '
+                           'mené par la cheffe Neressh. Les six nœuds de Perita se débloquent l’un '
+                           'après l’autre : Olivine (Extermination), Ooid (Survie en tempête de '
+                           'sable), Coral (Récolte), Silica (Défense d’ingénieur), Basalt (Convoi, '
+                           'un nouveau mode sans fin) et Garnet, où Kigah, chef du Sump, combat '
+                           'depuis un Ancient Thumper. Là où Fornax est néon et bondée, Perita est '
+                           'ouverte, rude et silencieuse — deux réponses opposées à la même '
+                           'question : à quoi doit ressembler un nouveau système stellaire ?'),
+                          ('p',
+                           'Ensemble, Fornax et Perita comptent douze nœuds de missions, deux '
+                           'nouvelles factions ennemies de plus de trente unités à elles deux et '
+                           'deux combats d’assassinat. C’est une quantité substantielle de contenu '
+                           'permanent pour une mise à jour gratuite, et cela explique pourquoi Tau '
+                           'a dominé les conversations gaming de la deuxième semaine de décembre. '
+                           'Cela montre aussi la direction de toute l’industrie : les plus grosses '
+                           'sorties du mois sont de plus en plus des mises à jour gratuites de '
+                           'jeux vivants plutôt que des lancements en boîte. Ceux qui aiment '
+                           'explorer une carte stellaire à leur rythme peuvent goûter le même '
+                           'plaisir en miniature avec {game:nova-fleet-command|Nova Fleet '
+                           'Command}, l’un de nos jeux de stratégie gratuits sur navigateur.'),
+                          ('h2', 'Brysko, Portau et un nouveau type de dégâts'),
+                          ('p',
+                           'Brysko, la 67e Warframe, est un détective noir qui combat aux côtés de '
+                           'son chien Sentient Laika. Ses pouvoirs comprennent la Main du Mort, '
+                           'qui lance un éventail de cartes électriques, Takedown, Blood Gambit et '
+                           'le revolver exalté Corecracker ; quand Brysko tombe, vous prenez le '
+                           'contrôle de Laika et ramassez des fragments de Noyau Sentient pour le '
+                           'ranimer. Son schéma principal vient de la quête Tau, tandis que ses '
+                           'schémas de composants tombent sur les primes de Fornax — un par hub, '
+                           'il faudra donc visiter les trois. Trois nouvelles armes l’accompagnent '
+                           ': le fusil à pompe Vondar, dont le tir alternatif chargé lance des '
+                           'missiles à tête chercheuse, les poings Rain & Shine et les tonfas '
+                           'Dabormu, dont les attaques glissées infligent un lourd statut Tau.'),
+                          ('p',
+                           'La star surprise de la mise à jour pourrait bien être Portau, le '
+                           'premier jeu de cartes de Warframe, joué pour des Jetons aux tables du '
+                           'Lastbloom Lounge contre la maison ou un autre joueur. Les cartes '
+                           'remplissent un plateau de treize emplacements, de l’As au Roi, et '
+                           'placer entre deux cartes rapporte plus que placer aux extrémités : '
+                           'chaque main devient un petit puzzle d’écarts et de timing. La mise est '
+                           'de 10 000 Jetons contre la maison ou 15 000 Jetons par joueur contre '
+                           'un autre Tenno, et les victoires alimentent le défi Ante du salon. '
+                           'C’est un design malin : un jeu de cartes calme et lisible à '
+                           'l’intérieur d’un jeu d’action rapide, comme le contraste que les '
+                           'joueurs trouvent dans nos {cat:cards|jeux de cartes} et '
+                           '{game:solitaire-royal|Solitaire Royal} entre deux grandes sessions.'),
+                          ('p',
+                           'Sous le capot, Tau ajoute un nouveau type de dégâts élémentaires. '
+                           'Chaque cumul de statut Tau ajoute une vulnérabilité aux chances de '
+                           'statut, jusqu’à dix cumuls, et Tau se combine avec Impact, Perforation '
+                           'et Tranchant en trois nouveaux types de dégâts combinés — Bind, Marrow '
+                           'et Rend — quand les bons mods partagent une arme. Sept nouveaux mods '
+                           'Sensate ajoutent des dégâts Tau aux fusils, fusils à pompe, pistolets, '
+                           'mêlée et griffes de bête. L’accès Kullervo Prime a aussi débuté le 9 '
+                           'décembre avec le fusil à pompe Rauta Prime et la lame lourde Vitrica '
+                           'Prime, et dix anciennes Primes — Ash, Ember, Frost, Loki, Mag, Mesa, '
+                           'Nova, Nyx, Rhino et Volt — sont désormais dévaultées en permanence '
+                           'sous le nom de Prime Legends, un geste généreux pour les '
+                           'collectionneurs qui les avaient manquées il y a des années.'),
+                          ('p',
+                           'La semaine de lancement a apporté les correctifs habituels : le 45.0.1 '
+                           'du 9 décembre a clarifié la condition du Railjack et corrigé des '
+                           'blocages précoces de quête, puis le 45.0.2 et le 45.0.2.1 ont suivi le '
+                           '10 décembre, corrigeant un bug de déblocage d’Ooid, les symboles des '
+                           'coffres d’Espionnage et les éclairs rouges clignotants de Fornax. '
+                           'Cette réactivité compte, car une quête narrative de deux heures à '
+                           'conditions strictes est exactement l’endroit où un seul blocage peut '
+                           'coincer des milliers de joueurs. Pour les Tennos de retour, le conseil '
+                           'pratique est simple : terminez les chapitres du Prologue, vérifiez '
+                           'votre Railjack, réservez une soirée à la quête, puis enchaînez les '
+                           'primes de Fornax pour construire Brysko tout en apprenant Portau aux '
+                           'tables du salon. Pour tous les autres, Tau vaut le coup d’œil comme '
+                           'étude de cas de la façon dont les jeux gratuits rivalisent désormais '
+                           'avec les sorties plein tarif — un thème que nous suivons chaque jour '
+                           'dans notre {articles|section articles}.'),
+                          ('h2', 'Questions fréquentes'),
+                          ('p',
+                           'Quand Tau est-elle sortie ? La mise à jour 45, Tau, est sortie '
+                           'gratuitement le 9 décembre 2026 sur toutes les plateformes prises en '
+                           'charge. Comment commencer la quête Tau ? Terminez toutes les quêtes '
+                           'principales jusqu’aux chapitres du Prologue à Tau (Lua, Vessel, Eris '
+                           'Mortem), achevez Rising Tide, installez le Moteur Reliquaire, puis '
+                           'lancez Tau depuis le Codex ; comptez environ deux heures. Qui est '
+                           'Brysko ? La 67e Warframe, un détective noir avec le chien Laika ; son '
+                           'schéma principal récompense la quête Tau et ses pièces tombent sur les '
+                           'primes de Fornax. Que sont Fornax et Perita ? Fornax est une ville '
+                           'anneau Sentient à trois hubs, Perita une lune désertique à six '
+                           'missions séquentielles ; ensemble, douze nœuds de niveaux 70 à 75, ou '
+                           '170 à 175 en Parcours d’Acier. Qu’est-ce que Portau ? Le premier jeu '
+                           'de cartes de Warframe, joué pour des Jetons au Lastbloom Lounge sur un '
+                           'plateau de treize emplacements, de l’As au Roi.')]},
+          'es': {'title': 'Warframe Tau, actualización 45, ya está disponible: un segundo sistema '
+                          'estelar, la ciudad anillo de Fornax y el detective Brysko',
+                 'seo_title': 'Warframe Tau actualización 45: Fornax, Perita, Brysko y Portau | '
+                              'GoPlayNova',
+                 'seo_desc': 'La actualización 45 de Warframe, Tau, llegó gratis el 9 de diciembre '
+                             'de 2026 con un segundo sistema estelar, la ciudad anillo de Fornax, '
+                             'la luna desértica Perita, Brysko, 12 misiones y el juego de cartas '
+                             'Portau.',
+                 'excerpt': 'Digital Extremes lleva Warframe más allá del Sistema Origen por '
+                            'primera vez: la actualización 45, Tau, abre un sistema de dos soles '
+                            'con una ciudad anillo de neón, una luna desértica, un detective noir '
+                            'y el primer juego de cartas del juego.',
+                 'body': [('p',
+                           'La actualización Tau de Warframe es la gran historia free-to-play de '
+                           'diciembre de 2026. Digital Extremes lanzó la actualización 45, Tau, el '
+                           '9 de diciembre de 2026 como actualización principal gratuita en todas '
+                           'las plataformas compatibles, tras anunciar la fecha el 27 de noviembre '
+                           'durante el Devstream 199. Por primera vez en la larga vida del juego, '
+                           'los Tenno abandonan por completo el Sistema Origen y viajan a Tau, el '
+                           'sistema de dos soles, hogar de los Sentient. Un segundo mapa estelar, '
+                           'dos regiones nuevas, doce misiones, dos sindicatos, tres armas, un '
+                           'nuevo tipo de daño y el Warframe número 67 llegan en una sola '
+                           'descarga: en PC, unos 4,37 GB con DirectX 11 y 4,95 GB con DirectX 12. '
+                           'Para los fans de los juegos gratis online, es un recordatorio de hasta '
+                           'dónde puede crecer un juego gratuito cuando un estudio sigue '
+                           'construyéndolo durante años.'),
+                          ('h2', 'Cómo empezar la misión Tau'),
+                          ('p',
+                           'Tau comienza con una misión cinemática en solitario de unas dos horas, '
+                           'que se inicia desde el Códice de tu Orbitador. Los requisitos son '
+                           'estrictos, y los parches de lanzamiento los dejaron explícitos: '
+                           'necesitas todas las misiones principales hasta los tres capítulos del '
+                           'Prólogo a Tau —Lua, Vessel y Eris Mortem—, además de completar Rising '
+                           'Tide e instalar el Motor Reliquario en tu Railjack. Durante la misión '
+                           'persigues a Albrecht Entrati, escondido en Fornax mientras reconstruye '
+                           'su Warframe más reciente, y juegas parte de la historia como ese mismo '
+                           'Warframe. Terminar la misión envía el plano principal de Brysko a tu '
+                           'bandeja de entrada y desbloquea el sistema Tau desde la consola de '
+                           'Navegación, a través del Refractorio Oscuro.'),
+                          ('p',
+                           'Esa larga cadena de requisitos cuenta su propia historia sobre los '
+                           'juegos como servicio modernos. Tau no es un modo secundario añadido '
+                           'para un fin de semana; es la recompensa de un arco narrativo '
+                           'construido a lo largo de varias actualizaciones anteriores, y Digital '
+                           'Extremes espera que los veteranos lleguen preparados. Los jugadores '
+                           'nuevos no quedan fuera de Warframe —todo el viaje sigue siendo '
+                           'gratis—, pero tienen un largo camino de misiones antes de que se abra '
+                           'la ciudad anillo. Si prefieres tu acción de ciencia ficción '
+                           'instantánea en el navegador, nuestros {cat:arcade|juegos arcade} y '
+                           '{game:monster-survivors|Monster Survivors} ofrecen oleadas de enemigos '
+                           'y creación de builds en segundos, sin descarga ni cuenta.'),
+                          ('h2', 'Fornax: una ciudad anillo Sentient sin ley'),
+                          ('p',
+                           'La pieza central de Tau es Fornax, una ciudad anillo Sentient '
+                           'gobernada desde su casino por un mafioso conocido como el Hunra. A '
+                           'diferencia de planetas anteriores con un solo centro, Fornax tiene '
+                           'tres centros conectados: el casino Lastbloom Lounge en New Caradosi, '
+                           'los muelles Manifold 90-BF en el Industrial Plantux y el Elder '
+                           'Rustgarden en el Slum Locorda, cada uno con su propio dador de '
+                           'recompensas y vendedores. Te mueves entre ellos con un paseo nocturno '
+                           'sin combate, una persecución de vehículos por la vía anular o '
+                           'simplemente jugando misiones y recompensas. Una lluvia negra cubre la '
+                           'ciudad y enloquece a sus bandas, dando a toda la región una identidad '
+                           'noir empapada de lluvia como ningún otro lugar de Warframe.'),
+                          ('p',
+                           'Fornax trae nuevos tipos de misión junto a otros que regresan: Racket, '
+                           'donde recuperas fondos extorsionados a civiles y los donas a los '
+                           'grupos Kin; Mayhem; Espionaje; Cascada del Vacío; Supervivencia; y un '
+                           'asesinato contra los gemelos contrabandistas Jeldrin y Zoff, que '
+                           'regresan como jefe farmeable tras la misión. Los niveles enemigos '
+                           'están entre 70 y 75 en la ruta normal y saltan a 170-175 en el Camino '
+                           'de Acero, así que Tau es territorio de endgame sin discusión. El '
+                           'sindicato Alianza de Fornax recompensa las recompensas y las cartas de '
+                           'Portau, con casos de detective del Informante de Fornax que se '
+                           'desbloquean al subir de rango: un sistema perfecto para una ciudad '
+                           'construida sobre secretos.'),
+                          ('h2', 'Perita: la luna desértica y el último Sembrador de Mundos'),
+                          ('p',
+                           'La segunda región es Perita, vista por última vez como un recuerdo en '
+                           'The Old Peace y ahora un desierto de tormentas de arena en el presente '
+                           'donde los clanes Dazannah luchan por el último Sembrador de Mundos. Su '
+                           'único centro, el Oasis del Sembrador de Mundos, pertenece a la Glaive '
+                           'Hendida, el último clan que sigue las Viejas Costumbres, liderado por '
+                           'la jefa Neressh. Los seis nodos de Perita se desbloquean uno tras '
+                           'otro: Olivine (Exterminio), Ooid (Supervivencia en tormenta de arena), '
+                           'Coral (Cosecha), Silica (Defensa de ingeniero), Basalt (Convoy, un '
+                           'nuevo modo infinito) y Garnet, donde Kigah, líder del Sump, lucha '
+                           'desde un Ancient Thumper. Donde Fornax es neón y multitud, Perita es '
+                           'abierta, dura y silenciosa: dos respuestas opuestas a la misma '
+                           'pregunta de cómo debe sentirse un nuevo sistema estelar.'),
+                          ('p',
+                           'Juntas, Fornax y Perita suman doce nodos de misión, dos nuevas '
+                           'facciones enemigas con más de treinta unidades entre ambas y dos '
+                           'combates de asesinato. Es una cantidad sustancial de contenido '
+                           'permanente para una actualización gratuita, y explica por qué Tau '
+                           'dominó la conversación gamer en la segunda semana de diciembre. '
+                           'También muestra la dirección de toda la industria: los lanzamientos '
+                           'más grandes del mes son cada vez más actualizaciones gratuitas de '
+                           'juegos vivos en lugar de estrenos en caja. Quienes disfrutan '
+                           'explorando un mapa estelar a su ritmo pueden probar el mismo placer en '
+                           'miniatura con {game:nova-fleet-command|Nova Fleet Command}, uno de '
+                           'nuestros juegos de estrategia gratis en el navegador.'),
+                          ('h2', 'Brysko, Portau y un nuevo tipo de daño'),
+                          ('p',
+                           'Brysko, el Warframe número 67, es un detective noir que lucha junto a '
+                           'su perro Sentient Laika. Sus habilidades incluyen Mano del Muerto, que '
+                           'lanza un abanico de cartas eléctricas, Takedown, Blood Gambit y el '
+                           'revólver exaltado Corecracker; cuando Brysko cae, tomas el control de '
+                           'Laika y recoges fragmentos de Núcleo Sentient para revivirlo. Su plano '
+                           'principal viene de la misión Tau, mientras que los planos de sus '
+                           'componentes caen en las recompensas de Fornax, uno por centro, así que '
+                           'visitarás los tres. Tres armas nuevas llegan con él: la escopeta '
+                           'Vondar, cuyo disparo alternativo cargado lanza misiles teledirigidos, '
+                           'los puños Rain & Shine y las tonfas Dabormu, cuyos ataques deslizantes '
+                           'infligen un fuerte estado Tau.'),
+                          ('p',
+                           'La estrella sorpresa de la actualización podría ser Portau, el primer '
+                           'juego de cartas de Warframe, que se juega por Fichas en las mesas del '
+                           'Lastbloom Lounge contra la casa u otro jugador. Las cartas llenan un '
+                           'tablero de trece casillas, del As al Rey, y colocar entre dos cartas '
+                           'puntúa más que colocar en los extremos, así que cada mano se convierte '
+                           'en un pequeño rompecabezas de huecos y tiempos. La apuesta es de '
+                           '10.000 Fichas contra la casa o 15.000 Fichas por jugador contra otro '
+                           'Tenno, y las victorias alimentan el desafío Ante del salón. Es un '
+                           'diseño ingenioso: un juego de cartas tranquilo y legible dentro de un '
+                           'juego de acción rápido, como el contraste que los jugadores encuentran '
+                           'en nuestros {cat:cards|juegos de cartas} y en '
+                           '{game:solitaire-royal|Solitaire Royal} entre sesiones grandes.'),
+                          ('p',
+                           'Por dentro, Tau añade un nuevo tipo de daño elemental. Cada '
+                           'acumulación de estado Tau añade vulnerabilidad a la probabilidad de '
+                           'estado, hasta diez acumulaciones, y Tau se combina con Impacto, '
+                           'Perforación y Corte en tres nuevos tipos de daño combinado —Bind, '
+                           'Marrow y Rend— cuando los mods adecuados comparten un arma. Siete '
+                           'nuevos mods Sensate añaden daño Tau a rifles, escopetas, pistolas, '
+                           'cuerpo a cuerpo y garras de bestia. El acceso Kullervo Prime también '
+                           'llegó el 9 de diciembre con la escopeta Rauta Prime y la hoja pesada '
+                           'Vitrica Prime, y diez Primes antiguos —Ash, Ember, Frost, Loki, Mag, '
+                           'Mesa, Nova, Nyx, Rhino y Volt— están ahora desbloqueados '
+                           'permanentemente como Prime Legends, un gesto generoso para los '
+                           'coleccionistas que se los perdieron hace años.'),
+                          ('p',
+                           'La semana de lanzamiento trajo los parches habituales: el 45.0.1 del 9 '
+                           'de diciembre aclaró el requisito del Railjack y corrigió bloqueos '
+                           'tempranos de la misión, y el 45.0.2 con el 45.0.2.1 siguieron el 10 de '
+                           'diciembre, corrigiendo un error de desbloqueo de Ooid, los símbolos de '
+                           'las bóvedas de Espionaje y los relámpagos rojos parpadeantes de '
+                           'Fornax. Esa rapidez importa, porque una misión narrativa de dos horas '
+                           'con requisitos estrictos es exactamente donde un solo bloqueo puede '
+                           'dejar tirados a miles de jugadores. Para los Tenno que regresan, el '
+                           'consejo práctico es simple: termina los capítulos del Prólogo, revisa '
+                           'tu Railjack, reserva una tarde para la misión y luego juega '
+                           'recompensas de Fornax para construir a Brysko mientras aprendes Portau '
+                           'en las mesas del salón. Para todos los demás, Tau merece atención como '
+                           'caso de estudio de cómo los juegos gratuitos compiten ahora con '
+                           'lanzamientos a precio completo, un tema que seguimos cada día en '
+                           'nuestra {articles|sección de artículos}.'),
+                          ('h2', 'Preguntas frecuentes'),
+                          ('p',
+                           '¿Cuándo salió Warframe Tau? La actualización 45, Tau, salió gratis el '
+                           '9 de diciembre de 2026 en todas las plataformas compatibles. ¿Cómo '
+                           'empiezas la misión Tau? Termina todas las misiones principales hasta '
+                           'los capítulos del Prólogo a Tau (Lua, Vessel, Eris Mortem), completa '
+                           'Rising Tide, instala el Motor Reliquario y luego inicia Tau desde el '
+                           'Códice; dura unas dos horas. ¿Quién es Brysko? El Warframe número 67, '
+                           'un detective noir con el perro Laika; su plano principal recompensa la '
+                           'misión Tau y sus piezas caen en las recompensas de Fornax. ¿Qué son '
+                           'Fornax y Perita? Fornax es una ciudad anillo Sentient con tres '
+                           'centros, Perita una luna desértica con seis misiones secuenciales; '
+                           'juntas suman doce nodos de niveles 70-75, o 170-175 en el Camino de '
+                           'Acero. ¿Qué es Portau? El primer juego de cartas de Warframe, que se '
+                           'juega por Fichas en el Lastbloom Lounge en un tablero de trece '
+                           'casillas, del As al Rey.')]},
+          'pt': {'title': 'Warframe Tau, atualização 45, já está no ar: um segundo sistema '
+                          'estelar, a cidade anel de Fornax e o detetive Brysko',
+                 'seo_title': 'Warframe Tau atualização 45: Fornax, Perita, Brysko e Portau | '
+                              'GoPlayNova',
+                 'seo_desc': 'A atualização 45 de Warframe, Tau, chegou grátis a 9 de dezembro de '
+                             '2026 com um segundo sistema estelar, a cidade anel de Fornax, a lua '
+                             'desértica Perita, Brysko, 12 missões e o jogo de cartas Portau.',
+                 'excerpt': 'A Digital Extremes leva Warframe para além do Sistema Origem pela '
+                            'primeira vez: a atualização 45, Tau, abre um sistema de dois sóis com '
+                            'uma cidade anel de néon, uma lua desértica, um detetive noir e o '
+                            'primeiro jogo de cartas do jogo.',
+                 'body': [('p',
+                           'A atualização Tau de Warframe é a grande história free-to-play de '
+                           'dezembro de 2026. A Digital Extremes lançou a atualização 45, Tau, a 9 '
+                           'de dezembro de 2026, como atualização principal gratuita em todas as '
+                           'plataformas suportadas, depois de anunciar a data a 27 de novembro '
+                           'durante o Devstream 199. Pela primeira vez na longa vida do jogo, os '
+                           'Tenno deixam por completo o Sistema Origem e viajam para Tau, o '
+                           'sistema de dois sóis, lar dos Sentient. Um segundo mapa estelar, duas '
+                           'regiões novas, doze missões, dois sindicatos, três armas, um novo tipo '
+                           'de dano e o Warframe número 67 chegam num só download — no PC, cerca '
+                           'de 4,37 GB com DirectX 11 e 4,95 GB com DirectX 12. Para os fãs de '
+                           'jogos grátis online, é um lembrete de até onde um jogo gratuito pode '
+                           'crescer quando um estúdio continua a construí-lo durante anos.'),
+                          ('h2', 'Como começar a missão Tau'),
+                          ('p',
+                           'Tau começa com uma missão cinemática a solo de cerca de duas horas, '
+                           'iniciada a partir do Códice do seu Orbitador. Os requisitos são '
+                           'rigorosos, e as correções de lançamento tornaram-nos explícitos: '
+                           'precisa de todas as missões principais até aos três capítulos do '
+                           'Prólogo para Tau — Lua, Vessel e Eris Mortem — mais a missão Rising '
+                           'Tide concluída e o Motor Reliquário instalado no seu Railjack. Durante '
+                           'a missão, caça Albrecht Entrati, escondido em Fornax enquanto '
+                           'reconstrói o seu Warframe mais recente, e joga parte da história como '
+                           'esse mesmo Warframe. Terminar a missão envia o esquema principal de '
+                           'Brysko para a sua caixa de entrada e desbloqueia o sistema Tau a '
+                           'partir da consola de Navegação, através do Refratário Sombrio.'),
+                          ('p',
+                           'Essa longa cadeia de requisitos conta a sua própria história sobre os '
+                           'jogos como serviço modernos. Tau não é um modo secundário acrescentado '
+                           'para um fim de semana; é a recompensa de um arco narrativo construído '
+                           'ao longo de várias atualizações anteriores, e a Digital Extremes '
+                           'espera que os veteranos cheguem preparados. Os jogadores novos não '
+                           'ficam fora de Warframe — toda a viagem continua gratuita — mas têm um '
+                           'longo caminho de missões antes de a cidade anel abrir. Se prefere a '
+                           'sua ação de ficção científica instantânea no navegador, os nossos '
+                           '{cat:arcade|jogos arcade} e {game:monster-survivors|Monster Survivors} '
+                           'oferecem ondas de inimigos e criação de builds em segundos, sem '
+                           'download nem conta.'),
+                          ('h2', 'Fornax: uma cidade anel Sentient sem lei'),
+                          ('p',
+                           'A peça central de Tau é Fornax, uma cidade anel Sentient governada a '
+                           'partir do seu casino por um mafioso conhecido como o Hunra. Ao '
+                           'contrário de planetas anteriores com um só centro, Fornax tem três '
+                           'centros ligados: o casino Lastbloom Lounge em New Caradosi, as docas '
+                           'Manifold 90-BF no Industrial Plantux e o Elder Rustgarden no Slum '
+                           'Locorda, cada um com o seu dador de recompensas e vendedores. Move-se '
+                           'entre eles com um passeio noturno sem combate, uma perseguição de '
+                           'veículos pela via anular ou simplesmente jogando missões e '
+                           'recompensas. Uma chuva negra paira sobre a cidade e enlouquece os seus '
+                           'gangues, dando a toda a região uma identidade noir encharcada de chuva '
+                           'como nenhum outro lugar em Warframe.'),
+                          ('p',
+                           'Fornax traz novos tipos de missão ao lado de regressos conhecidos: '
+                           'Racket, onde recupera fundos extorquidos a civis e os doa aos grupos '
+                           'Kin; Mayhem; Espionagem; Cascata do Vazio; Sobrevivência; e um '
+                           'assassinato contra os gémeos contrabandistas Jeldrin e Zoff, que '
+                           'regressam como boss farmável depois da missão. Os níveis inimigos '
+                           'ficam entre 70 e 75 no percurso normal e saltam para 170 a 175 no '
+                           'Caminho de Aço, por isso Tau é território de endgame sem discussão. O '
+                           'sindicato Aliança de Fornax recompensa as recompensas e as cartas de '
+                           'Portau, com casos de detetive do Informante de Fornax a desbloquearem '
+                           'à medida que o seu escalão sobe — um sistema perfeito para uma cidade '
+                           'construída sobre segredos.'),
+                          ('h2', 'Perita: a lua desértica e o último Semeador de Mundos'),
+                          ('p',
+                           'A segunda região é Perita, vista pela última vez como uma memória em '
+                           'The Old Peace e agora um deserto de tempestades de areia no presente, '
+                           'onde os clãs Dazannah lutam pelo último Semeador de Mundos. O seu '
+                           'único centro, o Oásis do Semeador de Mundos, pertence à Glaive '
+                           'Fendida, o último clã que ainda segue os Velhos Caminhos, liderado '
+                           'pela chefe Neressh. Os seis nós de Perita desbloqueiam um após outro: '
+                           'Olivine (Extermínio), Ooid (Sobrevivência em tempestade de areia), '
+                           'Coral (Colheita), Silica (Defesa de engenheiro), Basalt (Comboio, um '
+                           'novo modo infinito) e Garnet, onde Kigah, líder do Sump, luta a partir '
+                           'de um Ancient Thumper. Onde Fornax é néon e multidão, Perita é aberta, '
+                           'dura e silenciosa — duas respostas opostas à mesma pergunta sobre como '
+                           'deve parecer um novo sistema estelar.'),
+                          ('p',
+                           'Juntas, Fornax e Perita somam doze nós de missão, duas novas fações '
+                           'inimigas com mais de trinta unidades entre ambas e dois combates de '
+                           'assassinato. É uma quantidade substancial de conteúdo permanente para '
+                           'uma atualização gratuita, e explica por que Tau dominou a conversa '
+                           'gaming na segunda semana de dezembro. Mostra também a direção de toda '
+                           'a indústria: os maiores lançamentos do mês são cada vez mais '
+                           'atualizações gratuitas de jogos vivos em vez de estreias em caixa. '
+                           'Quem gosta de explorar um mapa estelar ao seu ritmo pode provar o '
+                           'mesmo prazer em miniatura com {game:nova-fleet-command|Nova Fleet '
+                           'Command}, um dos nossos jogos de estratégia grátis no navegador.'),
+                          ('h2', 'Brysko, Portau e um novo tipo de dano'),
+                          ('p',
+                           'Brysko, o Warframe número 67, é um detetive noir que luta ao lado do '
+                           'seu cão Sentient Laika. As suas habilidades incluem Mão do Morto, que '
+                           'lança um leque de cartas elétricas, Takedown, Blood Gambit e o '
+                           'revólver exaltado Corecracker; quando Brysko cai, assume o controlo de '
+                           'Laika e recolhe fragmentos de Núcleo Sentient para o reanimar. O seu '
+                           'esquema principal vem da missão Tau, enquanto os esquemas dos '
+                           'componentes caem nas recompensas de Fornax — um por centro, por isso '
+                           'visitará os três. Três armas novas chegam com ele: a caçadeira Vondar, '
+                           'cujo disparo alternativo carregado lança mísseis teleguiados, os '
+                           'punhos Rain & Shine e as tonfas Dabormu, cujos ataques deslizantes '
+                           'infligem um forte estado Tau.'),
+                          ('p',
+                           'A estrela surpresa da atualização pode bem ser Portau, o primeiro jogo '
+                           'de cartas de Warframe, jogado por Fichas nas mesas do Lastbloom Lounge '
+                           'contra a casa ou outro jogador. As cartas enchem um tabuleiro de treze '
+                           'casas, do Ás ao Rei, e colocar entre duas cartas pontua mais do que '
+                           'colocar nas extremidades, por isso cada mão se torna um pequeno '
+                           'quebra-cabeça de intervalos e timing. A aposta é de 10.000 Fichas '
+                           'contra a casa ou 15.000 Fichas por jogador contra outro Tenno, e as '
+                           'vitórias alimentam o desafio Ante do salão. É um design engenhoso: um '
+                           'jogo de cartas calmo e legível dentro de um jogo de ação rápido, como '
+                           'o contraste que os jogadores encontram nos nossos {cat:cards|jogos de '
+                           'cartas} e em {game:solitaire-royal|Solitaire Royal} entre sessões '
+                           'grandes.'),
+                          ('p',
+                           'Por dentro, Tau acrescenta um novo tipo de dano elemental. Cada '
+                           'acumulação de estado Tau adiciona vulnerabilidade à chance de estado, '
+                           'até dez acumulações, e Tau combina-se com Impacto, Perfuração e Corte '
+                           'em três novos tipos de dano combinado — Bind, Marrow e Rend — quando '
+                           'os mods certos partilham uma arma. Sete novos mods Sensate adicionam '
+                           'dano Tau a espingardas, caçadeiras, pistolas, corpo a corpo e garras '
+                           'de besta. O acesso Kullervo Prime também chegou a 9 de dezembro com a '
+                           'caçadeira Rauta Prime e a lâmina pesada Vitrica Prime, e dez Primes '
+                           'antigos — Ash, Ember, Frost, Loki, Mag, Mesa, Nova, Nyx, Rhino e Volt '
+                           '— estão agora desbloqueados permanentemente como Prime Legends, um '
+                           'gesto generoso para colecionadores que os perderam há anos.'),
+                          ('p',
+                           'A semana de lançamento trouxe as correções habituais: a 45.0.1 de 9 de '
+                           'dezembro esclareceu o requisito do Railjack e corrigiu bloqueios '
+                           'precoces da missão, e a 45.0.2 com a 45.0.2.1 seguiram a 10 de '
+                           'dezembro, corrigindo um erro de desbloqueio de Ooid, os símbolos dos '
+                           'cofres de Espionagem e os relâmpagos vermelhos intermitentes de '
+                           'Fornax. Essa rapidez importa, porque uma missão narrativa de duas '
+                           'horas com requisitos rigorosos é exatamente onde um único bloqueio '
+                           'pode deixar milhares de jogadores presos. Para os Tenno que regressam, '
+                           'o conselho prático é simples: termine os capítulos do Prólogo, '
+                           'verifique o seu Railjack, reserve uma noite para a missão e depois '
+                           'jogue recompensas de Fornax para construir Brysko enquanto aprende '
+                           'Portau nas mesas do salão. Para todos os outros, Tau merece atenção '
+                           'como estudo de caso de como os jogos gratuitos competem agora com '
+                           'lançamentos a preço inteiro, um tema que seguimos todos os dias na '
+                           'nossa {articles|secção de artigos}.'),
+                          ('h2', 'Perguntas frequentes'),
+                          ('p',
+                           'Quando saiu Warframe Tau? A atualização 45, Tau, saiu grátis a 9 de '
+                           'dezembro de 2026 em todas as plataformas suportadas. Como começa a '
+                           'missão Tau? Termine todas as missões principais até aos capítulos do '
+                           'Prólogo para Tau (Lua, Vessel, Eris Mortem), conclua Rising Tide, '
+                           'instale o Motor Reliquário e depois inicie Tau a partir do Códice; '
+                           'dura cerca de duas horas. Quem é Brysko? O Warframe número 67, um '
+                           'detetive noir com o cão Laika; o seu esquema principal recompensa a '
+                           'missão Tau e as suas peças caem nas recompensas de Fornax. O que são '
+                           'Fornax e Perita? Fornax é uma cidade anel Sentient com três centros, '
+                           'Perita uma lua desértica com seis missões sequenciais; juntas somam '
+                           'doze nós de níveis 70 a 75, ou 170 a 175 no Caminho de Aço. O que é '
+                           'Portau? O primeiro jogo de cartas de Warframe, jogado por Fichas no '
+                           'Lastbloom Lounge num tabuleiro de treze casas, do Ás ao Rei.')]}}},
 {'date': '2026-12-17',
  'hero': 'where-winds-meet-jiangnan-hangzhou-canal-city-art.webp',
  'hero_kind': 'generated',
