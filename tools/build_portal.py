@@ -1151,15 +1151,15 @@ def store_capsule(lang):
     path, txt = STORE_CAPSULE[lang]
     return ("<style>.gpn-store-cap-wrap{text-align:center;margin:14px auto 4px}"
       ".gpn-store-cap{position:relative;display:inline-flex;align-items:center;gap:8px;overflow:hidden;"
-      "padding:11px 22px;border-radius:999px;background:linear-gradient(135deg,#be123c,#f43f5e 55%,#ffb703);"
+      "padding:11px 22px;border-radius:999px;background:linear-gradient(135deg,#be123c,#f43f5e 55%%,#ffb703);"
       "color:#fff;font-weight:900;font-size:15px;line-height:1.25;text-decoration:none;"
       "box-shadow:0 10px 24px rgba(190,18,60,.35),inset 0 1px 0 rgba(255,255,255,.55);"
       "animation:gpnStorePulse 2.2s ease-in-out infinite;will-change:transform}"
-      ".gpn-store-cap::after{content:'';position:absolute;inset:0;background:linear-gradient(115deg,transparent 30%,rgba(255,255,255,.45) 48%,transparent 62%);transform:translateX(-120%);animation:gpnStoreShine 2.8s ease-in-out infinite;pointer-events:none}"
+      ".gpn-store-cap::after{content:'';position:absolute;inset:0;background:linear-gradient(115deg,transparent 30%%,rgba(255,255,255,.45) 48%%,transparent 62%%);transform:translateX(-120%%);animation:gpnStoreShine 2.8s ease-in-out infinite;pointer-events:none}"
       ".gpn-store-cap:hover{transform:translateY(-2px) scale(1.03)}"
       ".gpn-store-cap:focus-visible{outline:3px solid #ffb703;outline-offset:3px}"
-      "@keyframes gpnStorePulse{0%,100%{transform:scale(1)}50%{transform:scale(1.045)}}"
-      "@keyframes gpnStoreShine{0%,55%{transform:translateX(-120%)}85%,100%{transform:translateX(120%)}}"
+      "@keyframes gpnStorePulse{0%%,100%%{transform:scale(1)}50%%{transform:scale(1.045)}}"
+      "@keyframes gpnStoreShine{0%%,55%%{transform:translateX(-120%%)}85%%,100%%{transform:translateX(120%%)}}"
       "@media(prefers-reduced-motion:reduce){.gpn-store-cap,.gpn-store-cap::after{animation:none}}</style>"
       '<div class="gpn-store-cap-wrap"><a class="gpn-store-cap" rel="noopener" '
       'href="https://store.goplaynova.com/%s">%s</a></div>' % (path, esc(txt)))

@@ -16,6 +16,871 @@
 #   {game:<slug>|<label>}  {cat:<slug>|<label>}  {articles|<label>}
 # Arabic copy is Fusha (owner order). No invented statistics or fake news.
 ARTICLES = [
+{'slug': 'gta-online-christmas-2026-free-monstrociti-snow-event',
+ 'date': '2026-12-17',
+ 'hero': 'gta-online-christmas-2026-free-offroader-snow-city.webp',
+ 'hero_kind': 'generated',
+ 'inline': 'gta-online-christmas-snowy-city-street-photo.webp',
+ 'inline_kind': 'real',
+ 'inline_alt': {'en': 'Real photograph of a car with headlights on driving down a snow-covered '
+                      'city street decorated with warm Christmas lights at dusk',
+                'ar': 'صورة حقيقية لسيارة بمصابيح مضيئة تسير في شارع مدينة مغطى بالثلج ومزين '
+                      'بأضواء عيد الميلاد الدافئة عند الغسق',
+                'fr': 'Photographie réelle d’une voiture phares allumés dans une rue de ville '
+                      'enneigée décorée de lumières de Noël chaudes au crépuscule',
+                'es': 'Fotografía real de un coche con los faros encendidos en una calle urbana '
+                      'nevada decorada con cálidas luces navideñas al anochecer',
+                'pt': 'Fotografia real de um carro com os faróis acesos numa rua urbana nevada '
+                      'decorada com luzes de Natal quentes ao entardecer'},
+ 'related': ['parking-master', 'hill-climb-nova', 'neon-lane-racer-coin-rush', 'nova-drift-trials'],
+ 'i18n': {'en': {'title': 'GTA Online Christmas 2026: Free Maibatsu MonstroCiti, Snow Returns and '
+                          '5x Pizza Money Until 6 January',
+                 'seo_title': 'GTA Online Christmas 2026 Event: Free MonstroCiti Car, Snow, Gifts '
+                              'and 5x Bonuses | GoPlayNova',
+                 'seo_desc': 'The GTA Online Christmas 2026 event runs 17 December to 6 January '
+                             'with a free Maibatsu MonstroCiti, snow over Los Santos, festive '
+                             'modes, login gifts, 5x Pizza Deliveries and weekly GTA$200,000 '
+                             'challenges.',
+                 'excerpt': 'Los Santos is white again: GTA Online opened its three-week Christmas '
+                            'event on 17 December with a free off-roader worth GTA$1,485,000, '
+                            'returning snow, festive modes and the richest pizza deliveries of the '
+                            'year.',
+                 'body': [('p',
+                           'The GTA Online Christmas 2026 event is live, and it is one of the most '
+                           'generous holiday updates Rockstar Games has run in years. From '
+                           'Thursday 17 December 2026 until 6 January 2027, every player can claim '
+                           'a free Maibatsu MonstroCiti off-roader, drive through snow-covered Los '
+                           'Santos, hunt the Yeti, and earn five times the usual money delivering '
+                           'pizzas. If you only log in once this winter, this is the week to do '
+                           'it: the free car alone is normally priced at GTA$1,485,000, and it '
+                           'needs no GTA+ subscription.'),
+                          ('p',
+                           'This guide covers everything confirmed for the event: how to claim the '
+                           'free car before it disappears, when the snow falls, which bonuses pay '
+                           'the most in the first week, the three weekly challenges worth '
+                           'GTA$200,000 each, the login gifts, and the discounts worth your money. '
+                           'One important clarification first, because snowy clips are flooding '
+                           'social media: this is the current GTA Online, the multiplayer world of '
+                           'GTA V, not GTA 6. The snow, the gifts and the bonuses all belong to '
+                           'the game you can play today.'),
+                          ('h2', 'Free Maibatsu MonstroCiti: how to claim your Christmas car'),
+                          ('p',
+                           'The headline gift is the Maibatsu MonstroCiti, a chunky off-road '
+                           'vehicle that Rockstar is giving away through the in-game Southern San '
+                           'Andreas Super Autos website until 6 January 2027. Claiming it takes a '
+                           'minute: open the internet on your in-game phone, go to the Southern '
+                           'San Andreas Super Autos site, find the MonstroCiti, check that the '
+                           'price shows as free, and order it into a garage with a free slot. That '
+                           'last step matters — if every garage is full, the order cannot '
+                           'complete, so sell or move a car you no longer drive before you claim '
+                           'it.'),
+                          ('p',
+                           'Why this vehicle, and why now? An off-roader is exactly what snowy Los '
+                           'Santos demands: snow changes grip, braking distances and hill climbs '
+                           'across the whole map, and a tall, heavy 4x4 shrugs off conditions that '
+                           'send supercars sliding into lampposts. At a normal price of '
+                           'GTA$1,485,000, the MonstroCiti is also one of the most valuable free '
+                           'vehicles Rockstar has handed out in a holiday event. Even if you '
+                           'prefer racing cars, claim it now and decide later — once 6 January '
+                           'passes, the price comes back. Players who enjoy vehicle games between '
+                           'sessions can keep the driving mood going with our {cat:racing|free '
+                           'racing games}, from precision parking to hill climbs.'),
+                          ('h2',
+                           'Snow returns to Los Santos with the Gooch, Yeti Hunt and Weazel Plaza'),
+                          ('p',
+                           'Snow is the soul of the GTA Online Christmas event, and this year it '
+                           'covers Southern San Andreas from 17 December, with seasonal '
+                           'decorations across the map. Rockstar had promised a rare snowfall in '
+                           'late December, and event-week reporting confirms the white blanket '
+                           'arrived with the update. Snow is not just decoration: it changes how '
+                           'every vehicle handles, turns familiar streets into skating rinks, and '
+                           'makes off-road driving, drifting and even simple delivery routes feel '
+                           'like a different game for three weeks.'),
+                          ('p',
+                           'Three festive adversary modes return with the snow. The Gooch is back '
+                           'to mug players in free roam, Yeti Hunt sends you into the snowy '
+                           'wilderness after a legendary creature, and the Weazel Plaza Shootout '
+                           'recreates a famous movie-style Christmas gunfight. Snowballs return '
+                           'too, and both snowballs and the Snowball Launcher are free at the Gun '
+                           'Van during the event, alongside a free Candy Cane weapon and Firework '
+                           'Launcher. If you have never played the Christmas modes, start with '
+                           'Yeti Hunt with friends — it is short, funny, and only exists for a few '
+                           'weeks each year, which is exactly why veteran players treat it as an '
+                           'annual tradition.'),
+                          ('h2', '5x Pizza Deliveries and the bonuses that pay best this week'),
+                          ('p',
+                           'The money headline of the first week, 17 to 22 December, is 5x GTA$ '
+                           'and RP on Pizza Deliveries. Pizza work is normally a modest earner, '
+                           'but at five times the payout it becomes one of the best low-risk '
+                           'grinds in the game: no setup costs, no expensive business to buy '
+                           'first, and routes that teach you the snowy map while you earn. '
+                           'Snowball Deathmatches pay 3x GTA$ and RP, which rewards jumping into '
+                           'the seasonal mode while it exists, and Cocaine Sell Missions and '
+                           'Street Dealers pay 2x for players running those businesses.'),
+                          ('p',
+                           'On top of the multipliers sit three weekly challenges, each worth '
+                           'GTA$200,000. From 17 to 22 December, win five Adversary Modes. From 23 '
+                           'to 29 December, win five Snowball Deathmatches — which stacks '
+                           'beautifully with the 3x bonus if it is still running. From 30 December '
+                           'to 6 January, complete ten Pizza Deliveries. Together that is '
+                           'GTA$600,000 for tasks you would mostly do anyway during the event, '
+                           'before counting the multiplied payouts themselves. For new players '
+                           'especially, this is the fastest honest route to a first apartment, a '
+                           'decent car, or the garage space you need for the free MonstroCiti.'),
+                          ('h2', 'Login gifts, discounts, podium car and prize ride'),
+                          ('p',
+                           'Simply logging in during the event delivers a bundle of gifts: 20 '
+                           'Firework Rockets, full snacks, armour and ammo, the Brown Festive '
+                           'Reindeer Hat, the Silver Reindeer Pendant, and the Champagne Pop '
+                           'fitted jacket and pants. Players subscribed to the Rockstar Games '
+                           'mailing list also receive the White Festive Reindeer Hat, delivered '
+                           'within 72 hours of logging in. None of this costs anything, and the '
+                           'full ammo and armour refill alone saves real money for players who '
+                           'fight often in free roam.'),
+                          ('p',
+                           'The discount shelf is broad: Hao’s Special Works performance upgrades '
+                           'are 40 percent off, and a long list of vehicles is 30 percent off, '
+                           'including the HVY Nightshark, the BF Dune FAV, the Pegassi Tempesta '
+                           'and the Grotti Turismo Classic. Simeon’s showroom sells festive '
+                           'liveries such as the It’s a Wrap Nightshark and the Candy Cane Dune '
+                           'FAV. The Diamond Casino podium vehicle is the Nagasaki Shinobi '
+                           'motorcycle, normally GTA$2,480,500, with one free Lucky Wheel spin per '
+                           'day. The LS Car Meet prize ride is the Übermacht SC1, listed at '
+                           'GTA$950,000, earned by finishing in the top four of LS Car Meet races '
+                           'on three consecutive days. Between the free MonstroCiti and the prize '
+                           'ride, the event hands out vehicles worth well over two million GTA '
+                           'dollars.'),
+                          ('h2', 'Why a 2013 game still wins Christmas, and what to play next'),
+                          ('p',
+                           'There is a bigger story behind the snow. GTA Online launched in 2013, '
+                           'yet its Christmas event still dominates gaming conversation every '
+                           'December, because Rockstar treats the calendar as content: '
+                           'limited-time weather, modes that exist for three weeks, a free car '
+                           'that rewards simply showing up, and bonuses that pull lapsed players '
+                           'back into the same lobbies as their friends. It is the live-service '
+                           'playbook at its friendliest — no battle pass pressure, just a reason '
+                           'to log in during the holidays and a garage that looks different '
+                           'afterwards.'),
+                          ('p',
+                           'If the event puts you in a driving mood but you are away from your '
+                           'console or PC, browser games fill the gap instantly. Try '
+                           '{game:parking-master|Parking Master} for careful low-speed control, '
+                           '{game:hill-climb-nova|Hill Climb Nova} for slippery climbs that echo '
+                           'snowy Blaine County, or {game:neon-lane-racer-coin-rush|Neon Lane '
+                           'Racer} for fast city traffic. All of them are free online games that '
+                           'start in seconds with no download, and our {articles|articles section} '
+                           'tracks the big gaming trends of the season, from holiday sales to '
+                           'esports finals, every day.'),
+                          ('h2', 'GTA Online Christmas 2026: frequently asked questions'),
+                          ('h3', 'When does the GTA Online Christmas 2026 event end?'),
+                          ('p',
+                           'The event runs from 17 December 2026 to 6 January 2027. The free '
+                           'Maibatsu MonstroCiti can be claimed until 6 January, while bonuses and '
+                           'weekly challenges rotate each week inside that window, so check the '
+                           'current week’s challenge before it changes.'),
+                          ('h3', 'How do I claim the free MonstroCiti car?'),
+                          ('p',
+                           'Open the in-game phone internet, visit Southern San Andreas Super '
+                           'Autos, find the Maibatsu MonstroCiti with its free price, and order it '
+                           'into a garage with a free slot. No GTA+ subscription is required, and '
+                           'the vehicle normally costs GTA$1,485,000.'),
+                          ('h3', 'Is the snow in GTA 6 or GTA Online?'),
+                          ('p',
+                           'The snow, free car and festive modes are in the current GTA Online, '
+                           'the multiplayer mode of GTA V. Viral snowy clips this December show '
+                           'Los Santos in GTA Online, not GTA 6, so log into GTA Online to play '
+                           'the event.'),
+                          ('h3', 'What is the best way to earn money during the event?'),
+                          ('p',
+                           'Pizza Deliveries at 5x GTA$ and RP are the best low-risk earner in the '
+                           'first week, and each weekly challenge adds GTA$200,000. Combine '
+                           'deliveries, five Adversary Mode wins, and the free login gifts for the '
+                           'strongest start.')]},
+          'ar': {'title': 'حدث عيد الميلاد في GTA Online 2026: سيارة Maibatsu MonstroCiti مجانية '
+                          'وعودة الثلج وخمسة أضعاف أموال البيتزا حتى 6 يناير',
+                 'seo_title': 'حدث عيد الميلاد GTA Online 2026: سيارة مجانية وثلج وهدايا ومكافآت '
+                              'مضاعفة | GoPlayNova',
+                 'seo_desc': 'حدث عيد الميلاد في GTA Online 2026 يمتد من 17 ديسمبر إلى 6 يناير مع '
+                             'سيارة Maibatsu MonstroCiti مجانية وثلج فوق لوس سانتوس وأنماط '
+                             'احتفالية وهدايا تسجيل وخمسة أضعاف توصيل البيتزا وتحديات أسبوعية '
+                             'بقيمة 200 ألف.',
+                 'excerpt': 'لوس سانتوس بيضاء من جديد: افتتحت GTA Online حدث عيد الميلاد الممتد '
+                            'ثلاثة أسابيع في 17 ديسمبر بسيارة دفع رباعي مجانية قيمتها 1,485,000 '
+                            'دولار داخل اللعبة وعودة الثلج والأنماط الاحتفالية وأغنى توصيلات بيتزا '
+                            'في السنة.',
+                 'body': [('p',
+                           'حدث عيد الميلاد في GTA Online 2026 انطلق رسميا، وهو من أكثر تحديثات '
+                           'الأعياد سخاء التي قدمتها Rockstar Games منذ سنوات. من يوم الخميس 17 '
+                           'ديسمبر 2026 حتى 6 يناير 2027 يستطيع كل لاعب الحصول على سيارة Maibatsu '
+                           'MonstroCiti مجانية من فئة الدفع الرباعي، والقيادة عبر لوس سانتوس '
+                           'المغطاة بالثلج، ومطاردة اليتي، وكسب خمسة أضعاف الأموال المعتادة من '
+                           'توصيل البيتزا. إذا كنت ستسجل الدخول مرة واحدة هذا الشتاء فهذا هو '
+                           'الأسبوع المناسب: السيارة المجانية وحدها سعرها المعتاد 1,485,000 دولار '
+                           'داخل اللعبة، ولا تحتاج إلى اشتراك GTA+.'),
+                          ('p',
+                           'يغطي هذا الدليل كل ما تأكد عن الحدث: كيفية الحصول على السيارة المجانية '
+                           'قبل اختفائها، وموعد تساقط الثلج، والمكافآت الأكثر ربحا في الأسبوع '
+                           'الأول، والتحديات الأسبوعية الثلاثة بقيمة 200 ألف دولار لكل منها، '
+                           'وهدايا تسجيل الدخول، والتخفيضات التي تستحق أموالك. وتوضيح مهم أولا لأن '
+                           'مقاطع الثلج تغمر وسائل التواصل: هذا الحدث في GTA Online الحالية، عالم '
+                           'اللعب الجماعي في GTA V، وليس في GTA 6. الثلج والهدايا والمكافآت كلها '
+                           'تخص اللعبة التي تستطيع لعبها اليوم.'),
+                          ('h2',
+                           'سيارة Maibatsu MonstroCiti المجانية: كيف تحصل على هدية عيد الميلاد'),
+                          ('p',
+                           'الهدية الأبرز هي Maibatsu MonstroCiti، سيارة دفع رباعي ضخمة تمنحها '
+                           'Rockstar مجانا عبر موقع Southern San Andreas Super Autos داخل اللعبة '
+                           'حتى 6 يناير 2027. الحصول عليها يستغرق دقيقة: افتح الإنترنت في هاتفك '
+                           'داخل اللعبة، وادخل موقع Southern San Andreas Super Autos، وابحث عن '
+                           'MonstroCiti، وتأكد أن السعر يظهر مجانيا، ثم اطلبها إلى مرآب فيه مكان '
+                           'فارغ. هذه الخطوة الأخيرة مهمة، فإذا كانت كل المرائب ممتلئة لن يكتمل '
+                           'الطلب، لذا بِع أو انقل سيارة لم تعد تقودها قبل المطالبة بالهدية.'),
+                          ('p',
+                           'لماذا هذه السيارة ولماذا الآن؟ سيارة الدفع الرباعي هي بالضبط ما تحتاجه '
+                           'لوس سانتوس الثلجية: الثلج يغير التماسك ومسافات الكبح وصعود التلال في '
+                           'الخريطة كلها، وسيارة رباعية عالية وثقيلة تتجاوز ظروفا ترسل السيارات '
+                           'الخارقة منزلقة إلى أعمدة الإنارة. وبسعر معتاد يبلغ 1,485,000 دولار '
+                           'داخل اللعبة، تعد MonstroCiti أيضا من أغلى السيارات المجانية التي '
+                           'وزعتها Rockstar في حدث عيد. حتى لو كنت تفضل سيارات السباق، احصل عليها '
+                           'الآن وقرر لاحقا، فبعد 6 يناير يعود سعرها. ومن يحب ألعاب السيارات بين '
+                           'الجلسات يستطيع مواصلة أجواء القيادة مع {cat:racing|ألعاب سباق مجانية} '
+                           'لدينا، من الركن الدقيق إلى صعود التلال.'),
+                          ('h2', 'الثلج يعود إلى لوس سانتوس مع الغوتش وصيد اليتي وويزل بلازا'),
+                          ('p',
+                           'الثلج هو روح حدث عيد الميلاد في GTA Online، وهذا العام يغطي جنوب سان '
+                           'أندرياس ابتداء من 17 ديسمبر مع زينة موسمية في أنحاء الخريطة. كانت '
+                           'Rockstar قد وعدت بتساقط ثلج نادر في أواخر ديسمبر، وتقارير أسبوع الحدث '
+                           'تؤكد أن الغطاء الأبيض وصل مع التحديث. الثلج ليس زينة فقط: إنه يغير '
+                           'قيادة كل سيارة، ويحول الشوارع المألوفة إلى حلبات انزلاق، ويجعل القيادة '
+                           'على الطرق الوعرة والانجراف وحتى طرق التوصيل البسيطة تبدو لعبة مختلفة '
+                           'لثلاثة أسابيع.'),
+                          ('p',
+                           'ثلاثة أنماط احتفالية تعود مع الثلج. الغوتش عاد ليسرق اللاعبين في '
+                           'التجول الحر، وصيد اليتي يرسلك إلى البرية الثلجية خلف مخلوق أسطوري، '
+                           'وتبادل إطلاق النار في ويزل بلازا يعيد تمثيل معركة عيد ميلاد على طريقة '
+                           'الأفلام الشهيرة. كرات الثلج تعود أيضا، وكرات الثلج وقاذف كرات الثلج '
+                           'مجانيان في شاحنة الأسلحة خلال الحدث، إلى جانب سلاح عصا الحلوى وقاذف '
+                           'الألعاب النارية مجانا. إذا لم تلعب أنماط عيد الميلاد من قبل فابدأ بصيد '
+                           'اليتي مع الأصدقاء، فهو قصير ومضحك ولا يوجد إلا أسابيع قليلة كل سنة، '
+                           'ولهذا بالضبط يعده اللاعبون المخضرمون تقليدا سنويا.'),
+                          ('h2', 'خمسة أضعاف توصيل البيتزا والمكافآت الأكثر ربحا هذا الأسبوع'),
+                          ('p',
+                           'عنوان الأموال في الأسبوع الأول، من 17 إلى 22 ديسمبر، هو خمسة أضعاف '
+                           'الأموال ونقاط السمعة على توصيل البيتزا. عمل البيتزا عادة متواضع الدخل، '
+                           'لكن بمضاعفة خمس مرات يصبح من أفضل طرق الكسب قليلة المخاطر في اللعبة: '
+                           'بلا تكاليف إعداد، وبلا عمل تجاري غال تشتريه أولا، وطرق تعلمك الخريطة '
+                           'الثلجية وأنت تكسب. مباريات كرات الثلج حتى الموت تدفع ثلاثة أضعاف '
+                           'الأموال والنقاط، ما يكافئ الدخول إلى النمط الموسمي وهو موجود، ومهام '
+                           'بيع الكوكايين وتجار الشوارع تدفع الضعف لمن يدير تلك الأعمال.'),
+                          ('p',
+                           'وفوق المضاعفات توجد ثلاثة تحديات أسبوعية قيمة كل منها 200 ألف دولار '
+                           'داخل اللعبة. من 17 إلى 22 ديسمبر اربح خمسة أنماط تنافسية. ومن 23 إلى '
+                           '29 ديسمبر اربح خمس مباريات كرات ثلج حتى الموت، وهو ما يتراكم بشكل رائع '
+                           'مع مكافأة الأضعاف الثلاثة إن بقيت. ومن 30 ديسمبر إلى 6 يناير أكمل عشر '
+                           'توصيلات بيتزا. المجموع 600 ألف دولار مقابل مهام كنت ستفعل معظمها أصلا '
+                           'خلال الحدث، قبل حساب المدفوعات المضاعفة نفسها. ولللاعبين الجدد خصوصا، '
+                           'هذا أسرع طريق صادق إلى شقة أولى أو سيارة جيدة أو مساحة المرآب التي '
+                           'تحتاجها لسيارة MonstroCiti المجانية.'),
+                          ('h2',
+                           'هدايا تسجيل الدخول والتخفيضات وسيارة المنصة وجائزة حلبة السيارات'),
+                          ('p',
+                           'مجرد تسجيل الدخول خلال الحدث يمنحك حزمة هدايا: 20 صاروخ ألعاب نارية، '
+                           'ووجبات خفيفة ودروع وذخيرة كاملة، وقبعة الرنة الاحتفالية البنية، وقلادة '
+                           'الرنة الفضية، وسترة وبنطال Champagne Pop. والمشتركون في القائمة '
+                           'البريدية لشركة Rockstar Games يحصلون أيضا على قبعة الرنة الاحتفالية '
+                           'البيضاء، وتسلم خلال 72 ساعة من تسجيل الدخول. لا شيء من هذا يكلف مالا، '
+                           'وإعادة ملء الذخيرة والدروع وحدها توفر مبلغا حقيقيا على من يقاتل كثيرا '
+                           'في التجول الحر.'),
+                          ('p',
+                           'رف التخفيضات واسع: ترقيات الأداء من Hao’s Special Works بخصم 40 '
+                           'بالمئة، وقائمة طويلة من السيارات بخصم 30 بالمئة منها HVY Nightshark '
+                           'وBF Dune FAV وPegassi Tempesta وGrotti Turismo Classic. ومعرض سيميون '
+                           'يبيع ألوانا احتفالية مثل Nightshark بزينة الهدية وDune FAV بزينة عصا '
+                           'الحلوى. وسيارة منصة كازينو دايموند هي دراجة Nagasaki Shinobi النارية '
+                           'بسعر معتاد 2,480,500 دولار، مع دورة مجانية يوميا في عجلة الحظ. وجائزة '
+                           'لقاء سيارات LS هي Übermacht SC1 بسعر 950 ألف دولار، وتكسب بإنهاء '
+                           'سباقات لقاء السيارات ضمن الأربعة الأوائل في ثلاثة أيام متتالية. وبين '
+                           'MonstroCiti المجانية وجائزة الحلبة، يوزع الحدث سيارات تتجاوز قيمتها '
+                           'مليوني دولار داخل اللعبة.'),
+                          ('h2', 'لماذا تفوز لعبة من 2013 بعيد الميلاد، وماذا تلعب بعدها'),
+                          ('p',
+                           'خلف الثلج قصة أكبر. انطلقت GTA Online سنة 2013، ومع ذلك ما يزال حدث '
+                           'عيد الميلاد فيها يهيمن على حديث الألعاب كل ديسمبر، لأن Rockstar تعامل '
+                           'التقويم بوصفه محتوى: طقس محدود الوقت، وأنماط توجد ثلاثة أسابيع، وسيارة '
+                           'مجانية تكافئ مجرد الحضور، ومكافآت تعيد اللاعبين المنقطعين إلى الردهات '
+                           'نفسها مع أصدقائهم. إنها وصفة الألعاب الحية في ألطف صورها: بلا ضغط '
+                           'بطاقة معركة، بل سبب لتسجيل الدخول في العطلة ومرآب يبدو مختلفا بعدها.'),
+                          ('p',
+                           'إذا وضعك الحدث في مزاج قيادة وأنت بعيد عن منصتك أو حاسوبك، فألعاب '
+                           'المتصفح تملأ الفراغ فورا. جرب {game:parking-master|Parking Master} '
+                           'للتحكم الدقيق بسرعة منخفضة، أو {game:hill-climb-nova|Hill Climb Nova} '
+                           'لصعود زلق يذكر بمقاطعة بلين الثلجية، أو '
+                           '{game:neon-lane-racer-coin-rush|Neon Lane Racer} لحركة مدينة سريعة. '
+                           'كلها ألعاب أونلاين مجانية تبدأ في ثوان بلا تحميل، وقسم '
+                           '{articles|المقالات} لدينا يتابع كبرى اتجاهات الألعاب في الموسم، من '
+                           'تخفيضات الأعياد إلى نهائيات الرياضات الإلكترونية، كل يوم.'),
+                          ('h2', 'حدث عيد الميلاد في GTA Online 2026: أسئلة شائعة'),
+                          ('h3', 'متى ينتهي حدث عيد الميلاد في GTA Online 2026؟'),
+                          ('p',
+                           'يمتد الحدث من 17 ديسمبر 2026 إلى 6 يناير 2027. ويمكن الحصول على سيارة '
+                           'Maibatsu MonstroCiti المجانية حتى 6 يناير، بينما تتبدل المكافآت '
+                           'والتحديات الأسبوعية كل أسبوع داخل هذه الفترة، لذا تحقق من تحدي الأسبوع '
+                           'الحالي قبل تغيره.'),
+                          ('h3', 'كيف أحصل على سيارة MonstroCiti المجانية؟'),
+                          ('p',
+                           'افتح إنترنت الهاتف داخل اللعبة، وزُر موقع Southern San Andreas Super '
+                           'Autos، وابحث عن Maibatsu MonstroCiti بسعرها المجاني، واطلبها إلى مرآب '
+                           'فيه مكان فارغ. لا حاجة إلى اشتراك GTA+، وسعر السيارة المعتاد 1,485,000 '
+                           'دولار داخل اللعبة.'),
+                          ('h3', 'هل الثلج في GTA 6 أم في GTA Online؟'),
+                          ('p',
+                           'الثلج والسيارة المجانية والأنماط الاحتفالية في GTA Online الحالية، نمط '
+                           'اللعب الجماعي في GTA V. المقاطع الثلجية المنتشرة هذا الديسمبر تظهر لوس '
+                           'سانتوس في GTA Online لا في GTA 6، لذا سجل الدخول إلى GTA Online للعب '
+                           'الحدث.'),
+                          ('h3', 'ما أفضل طريقة لكسب المال خلال الحدث؟'),
+                          ('p',
+                           'توصيل البيتزا بخمسة أضعاف الأموال والنقاط هو أفضل كسب قليل المخاطر في '
+                           'الأسبوع الأول، وكل تحدي أسبوعي يضيف 200 ألف دولار. اجمع التوصيلات '
+                           'وخمسة انتصارات في الأنماط التنافسية وهدايا تسجيل الدخول المجانية لأقوى '
+                           'بداية.')]},
+          'fr': {'title': 'Noël GTA Online 2026 : Maibatsu MonstroCiti gratuit, retour de la neige '
+                          'et pizzas payées 5 fois plus jusqu’au 6 janvier',
+                 'seo_title': 'Événement de Noël GTA Online 2026 : voiture gratuite, neige, '
+                              'cadeaux et bonus x5 | GoPlayNova',
+                 'seo_desc': 'L’événement de Noël GTA Online 2026 court du 17 décembre au 6 '
+                             'janvier avec un Maibatsu MonstroCiti gratuit, la neige sur Los '
+                             'Santos, des modes festifs, des cadeaux de connexion, des livraisons '
+                             'de pizzas x5 et des défis hebdomadaires de 200 000 GTA$.',
+                 'excerpt': 'Los Santos est de nouveau blanche : GTA Online a ouvert le 17 '
+                            'décembre son événement de Noël de trois semaines avec un tout-terrain '
+                            'gratuit valant 1 485 000 GTA$, le retour de la neige, des modes '
+                            'festifs et les livraisons de pizzas les mieux payées de l’année.',
+                 'body': [('p',
+                           'L’événement de Noël GTA Online 2026 est en ligne, et c’est l’une des '
+                           'mises à jour de fêtes les plus généreuses que Rockstar Games ait '
+                           'proposées depuis des années. Du jeudi 17 décembre 2026 au 6 janvier '
+                           '2027, chaque joueur peut réclamer un Maibatsu MonstroCiti tout-terrain '
+                           'gratuit, rouler dans un Los Santos couvert de neige, traquer le Yéti '
+                           'et gagner cinq fois l’argent habituel en livrant des pizzas. Si vous '
+                           'ne vous connectez qu’une fois cet hiver, c’est cette semaine : la '
+                           'voiture gratuite vaut à elle seule 1 485 000 GTA$ en temps normal, et '
+                           'elle ne demande aucun abonnement GTA+.'),
+                          ('p',
+                           'Ce guide couvre tout ce qui est confirmé pour l’événement : comment '
+                           'réclamer la voiture gratuite avant sa disparition, quand tombe la '
+                           'neige, quels bonus rapportent le plus la première semaine, les trois '
+                           'défis hebdomadaires de 200 000 GTA$ chacun, les cadeaux de connexion '
+                           'et les réductions qui valent votre argent. Une précision importante '
+                           'd’abord, car les clips enneigés inondent les réseaux sociaux : il '
+                           's’agit du GTA Online actuel, le monde multijoueur de GTA V, et non de '
+                           'GTA 6. La neige, les cadeaux et les bonus appartiennent au jeu auquel '
+                           'vous pouvez jouer aujourd’hui.'),
+                          ('h2',
+                           'Maibatsu MonstroCiti gratuit : comment réclamer votre voiture de Noël'),
+                          ('p',
+                           'Le cadeau vedette est le Maibatsu MonstroCiti, un gros tout-terrain '
+                           'que Rockstar offre via le site Southern San Andreas Super Autos dans '
+                           'le jeu jusqu’au 6 janvier 2027. Le réclamer prend une minute : ouvrez '
+                           'internet sur votre téléphone en jeu, allez sur le site Southern San '
+                           'Andreas Super Autos, trouvez le MonstroCiti, vérifiez que le prix '
+                           'affiche gratuit, puis commandez-le dans un garage disposant d’une '
+                           'place libre. Ce dernier point compte : si tous vos garages sont '
+                           'pleins, la commande ne peut pas aboutir, alors vendez ou déplacez une '
+                           'voiture que vous ne conduisez plus avant de le réclamer.'),
+                          ('p',
+                           'Pourquoi ce véhicule, et pourquoi maintenant ? Un tout-terrain est '
+                           'exactement ce qu’exige un Los Santos enneigé : la neige change '
+                           'l’adhérence, les distances de freinage et les montées sur toute la '
+                           'carte, et un 4x4 haut et lourd traverse des conditions qui envoient '
+                           'les supercars glisser dans les lampadaires. À 1 485 000 GTA$ en prix '
+                           'normal, le MonstroCiti est aussi l’un des véhicules gratuits les plus '
+                           'précieux que Rockstar ait distribués lors d’un événement de fêtes. '
+                           'Même si vous préférez les voitures de course, réclamez-le maintenant '
+                           'et décidez plus tard : après le 6 janvier, le prix revient. Les '
+                           'amateurs de jeux de véhicules entre deux sessions peuvent prolonger '
+                           'l’ambiance avec nos {cat:racing|jeux de course gratuits}, du '
+                           'stationnement de précision aux montées de collines.'),
+                          ('h2',
+                           'La neige revient à Los Santos avec le Gooch, la chasse au Yéti et '
+                           'Weazel Plaza'),
+                          ('p',
+                           'La neige est l’âme de l’événement de Noël de GTA Online, et cette '
+                           'année elle couvre le sud de San Andreas dès le 17 décembre, avec des '
+                           'décorations de saison sur toute la carte. Rockstar avait promis une '
+                           'rare chute de neige fin décembre, et les reportages de la semaine '
+                           'd’événement confirment que le manteau blanc est arrivé avec la mise à '
+                           'jour. La neige n’est pas qu’un décor : elle change la tenue de route '
+                           'de chaque véhicule, transforme les rues familières en patinoires et '
+                           'fait du tout-terrain, du drift et même des simples livraisons un jeu '
+                           'différent pendant trois semaines.'),
+                          ('p',
+                           'Trois modes adverses festifs reviennent avec la neige. Le Gooch est de '
+                           'retour pour détrousser les joueurs en mode libre, la chasse au Yéti '
+                           'vous envoie dans la nature enneigée derrière une créature légendaire, '
+                           'et la fusillade de Weazel Plaza recrée un célèbre affrontement de Noël '
+                           'façon cinéma. Les boules de neige reviennent aussi, et les boules de '
+                           'neige comme le lance-boules sont gratuits au van d’armes pendant '
+                           'l’événement, tout comme une arme en sucre d’orge et un lance-feux '
+                           'd’artifice. Si vous n’avez jamais joué aux modes de Noël, commencez '
+                           'par la chasse au Yéti entre amis : c’est court, drôle, et cela '
+                           'n’existe que quelques semaines par an, exactement pourquoi les '
+                           'vétérans en font une tradition annuelle.'),
+                          ('h2',
+                           'Livraisons de pizzas x5 et les bonus les plus rentables cette semaine'),
+                          ('p',
+                           'Le titre financier de la première semaine, du 17 au 22 décembre, c’est '
+                           '5 fois les GTA$ et les RP sur les livraisons de pizzas. Le travail de '
+                           'livreur est normalement modeste, mais multiplié par cinq il devient '
+                           'l’un des meilleurs gains à faible risque du jeu : aucun coût '
+                           'd’installation, aucune entreprise coûteuse à acheter d’abord, et des '
+                           'itinéraires qui vous apprennent la carte enneigée pendant que vous '
+                           'gagnez. Les matchs à mort aux boules de neige paient 3 fois les GTA$ '
+                           'et les RP, ce qui récompense l’entrée dans le mode saisonnier tant '
+                           'qu’il existe, et les missions de vente de cocaïne et les dealers de '
+                           'rue paient double pour les joueurs qui gèrent ces activités.'),
+                          ('p',
+                           'Au-dessus des multiplicateurs se trouvent trois défis hebdomadaires, '
+                           'chacun valant 200 000 GTA$. Du 17 au 22 décembre, gagnez cinq modes '
+                           'adverses. Du 23 au 29 décembre, gagnez cinq matchs à mort aux boules '
+                           'de neige, ce qui se cumule à merveille avec le bonus x3 s’il court '
+                           'encore. Du 30 décembre au 6 janvier, terminez dix livraisons de '
+                           'pizzas. Au total, 600 000 GTA$ pour des tâches que vous feriez pour la '
+                           'plupart de toute façon pendant l’événement, avant même de compter les '
+                           'paiements multipliés. Pour les nouveaux joueurs surtout, c’est la voie '
+                           'honnête la plus rapide vers un premier appartement, une bonne voiture, '
+                           'ou la place de garage nécessaire au MonstroCiti gratuit.'),
+                          ('h2',
+                           'Cadeaux de connexion, réductions, voiture du podium et prix du '
+                           'rassemblement auto'),
+                          ('p',
+                           'Se connecter pendant l’événement livre un paquet de cadeaux : 20 '
+                           'fusées de feu d’artifice, snacks, armure et munitions au maximum, le '
+                           'chapeau renne festif marron, le pendentif renne argenté, et la veste '
+                           'ajustée et le pantalon Champagne Pop. Les abonnés à la liste de '
+                           'diffusion de Rockstar Games reçoivent aussi le chapeau renne festif '
+                           'blanc, livré sous 72 heures après la connexion. Rien de tout cela ne '
+                           'coûte quoi que ce soit, et le plein de munitions et d’armure à lui '
+                           'seul fait économiser de l’argent réel aux joueurs qui combattent '
+                           'souvent en mode libre.'),
+                          ('p',
+                           'Le rayon réductions est large : les améliorations de performance Hao’s '
+                           'Special Works sont à moins 40 pour cent, et une longue liste de '
+                           'véhicules est à moins 30 pour cent, dont le HVY Nightshark, le BF Dune '
+                           'FAV, le Pegassi Tempesta et le Grotti Turismo Classic. Le showroom de '
+                           'Simeon vend des livrées festives comme le Nightshark emballage cadeau '
+                           'et le Dune FAV sucre d’orge. Le véhicule du podium du casino Diamond '
+                           'est la moto Nagasaki Shinobi, normalement 2 480 500 GTA$, avec un tour '
+                           'gratuit de roue de la chance par jour. Le prix du rassemblement auto '
+                           'de LS est l’Übermacht SC1, affichée à 950 000 GTA$, gagnée en '
+                           'finissant dans les quatre premiers des courses du rassemblement trois '
+                           'jours de suite. Entre le MonstroCiti gratuit et le prix du '
+                           'rassemblement, l’événement distribue des véhicules valant largement '
+                           'plus de deux millions de dollars GTA.'),
+                          ('h2',
+                           'Pourquoi un jeu de 2013 gagne encore Noël, et à quoi jouer ensuite'),
+                          ('p',
+                           'Il y a une histoire plus grande derrière la neige. GTA Online est '
+                           'sorti en 2013, pourtant son événement de Noël domine encore les '
+                           'conversations de joueurs chaque décembre, parce que Rockstar traite le '
+                           'calendrier comme du contenu : une météo limitée dans le temps, des '
+                           'modes qui existent trois semaines, une voiture gratuite qui récompense '
+                           'le simple fait de se montrer, et des bonus qui ramènent les joueurs '
+                           'partis dans les mêmes salons que leurs amis. C’est la recette du '
+                           'jeu-service dans sa version la plus amicale : aucune pression de passe '
+                           'de combat, juste une raison de se connecter pendant les fêtes et un '
+                           'garage différent ensuite.'),
+                          ('p',
+                           'Si l’événement vous met d’humeur à conduire alors que vous êtes loin '
+                           'de votre console ou de votre PC, les jeux de navigateur comblent le '
+                           'vide instantanément. Essayez {game:parking-master|Parking Master} pour '
+                           'un contrôle précis à basse vitesse, {game:hill-climb-nova|Hill Climb '
+                           'Nova} pour des montées glissantes qui rappellent le comté de Blaine '
+                           'enneigé, ou {game:neon-lane-racer-coin-rush|Neon Lane Racer} pour une '
+                           'circulation urbaine rapide. Ce sont tous des jeux en ligne gratuits '
+                           'qui démarrent en quelques secondes sans téléchargement, et notre '
+                           '{articles|section articles} suit chaque jour les grandes tendances du '
+                           'jeu de la saison, des soldes de fêtes aux finales esport.'),
+                          ('h2', 'Noël GTA Online 2026 : questions fréquentes'),
+                          ('h3', 'Quand se termine l’événement de Noël GTA Online 2026 ?'),
+                          ('p',
+                           'L’événement court du 17 décembre 2026 au 6 janvier 2027. Le Maibatsu '
+                           'MonstroCiti gratuit peut être réclamé jusqu’au 6 janvier, tandis que '
+                           'les bonus et les défis hebdomadaires tournent chaque semaine dans '
+                           'cette fenêtre, alors vérifiez le défi de la semaine en cours avant '
+                           'qu’il change.'),
+                          ('h3', 'Comment réclamer la voiture MonstroCiti gratuite ?'),
+                          ('p',
+                           'Ouvrez internet sur le téléphone en jeu, visitez Southern San Andreas '
+                           'Super Autos, trouvez le Maibatsu MonstroCiti à prix gratuit et '
+                           'commandez-le dans un garage avec une place libre. Aucun abonnement '
+                           'GTA+ n’est requis, et le véhicule coûte normalement 1 485 000 GTA$.'),
+                          ('h3', 'La neige est-elle dans GTA 6 ou dans GTA Online ?'),
+                          ('p',
+                           'La neige, la voiture gratuite et les modes festifs sont dans le GTA '
+                           'Online actuel, le mode multijoueur de GTA V. Les clips enneigés viraux '
+                           'de ce décembre montrent Los Santos dans GTA Online, pas GTA 6, alors '
+                           'connectez-vous à GTA Online pour jouer l’événement.'),
+                          ('h3',
+                           'Quelle est la meilleure façon de gagner de l’argent pendant '
+                           'l’événement ?'),
+                          ('p',
+                           'Les livraisons de pizzas à 5 fois les GTA$ et les RP sont le meilleur '
+                           'gain à faible risque de la première semaine, et chaque défi '
+                           'hebdomadaire ajoute 200 000 GTA$. Combinez livraisons, cinq victoires '
+                           'en modes adverses et cadeaux de connexion gratuits pour le départ le '
+                           'plus solide.')]},
+          'es': {'title': 'Navidad en GTA Online 2026: Maibatsu MonstroCiti gratis, vuelve la '
+                          'nieve y pizzas pagadas 5 veces más hasta el 6 de enero',
+                 'seo_title': 'Evento de Navidad GTA Online 2026: coche gratis, nieve, regalos y '
+                              'bonus x5 | GoPlayNova',
+                 'seo_desc': 'El evento de Navidad de GTA Online 2026 va del 17 de diciembre al 6 '
+                             'de enero con un Maibatsu MonstroCiti gratis, nieve sobre Los Santos, '
+                             'modos festivos, regalos por iniciar sesión, entregas de pizza x5 y '
+                             'desafíos semanales de 200.000 GTA$.',
+                 'excerpt': 'Los Santos vuelve a estar blanca: GTA Online abrió el 17 de diciembre '
+                            'su evento navideño de tres semanas con un todoterreno gratis valorado '
+                            'en 1.485.000 GTA$, el regreso de la nieve, modos festivos y las '
+                            'entregas de pizza mejor pagadas del año.',
+                 'body': [('p',
+                           'El evento de Navidad de GTA Online 2026 ya está en marcha, y es una de '
+                           'las actualizaciones festivas más generosas que Rockstar Games ha '
+                           'ofrecido en años. Desde el jueves 17 de diciembre de 2026 hasta el 6 '
+                           'de enero de 2027, cada jugador puede reclamar un Maibatsu MonstroCiti '
+                           'todoterreno gratis, conducir por un Los Santos cubierto de nieve, '
+                           'cazar al Yeti y ganar cinco veces el dinero habitual repartiendo '
+                           'pizzas. Si solo vas a iniciar sesión una vez este invierno, que sea '
+                           'esta semana: el coche gratis por sí solo cuesta normalmente 1.485.000 '
+                           'GTA$ y no necesita suscripción a GTA+.'),
+                          ('p',
+                           'Esta guía cubre todo lo confirmado del evento: cómo reclamar el coche '
+                           'gratis antes de que desaparezca, cuándo cae la nieve, qué bonus pagan '
+                           'más en la primera semana, los tres desafíos semanales de 200.000 GTA$ '
+                           'cada uno, los regalos por iniciar sesión y los descuentos que merecen '
+                           'tu dinero. Una aclaración importante primero, porque los clips nevados '
+                           'inundan las redes sociales: esto es el GTA Online actual, el mundo '
+                           'multijugador de GTA V, no GTA 6. La nieve, los regalos y los bonus '
+                           'pertenecen al juego al que puedes jugar hoy.'),
+                          ('h2', 'Maibatsu MonstroCiti gratis: cómo reclamar tu coche de Navidad'),
+                          ('p',
+                           'El regalo estrella es el Maibatsu MonstroCiti, un todoterreno robusto '
+                           'que Rockstar regala a través de la web Southern San Andreas Super '
+                           'Autos dentro del juego hasta el 6 de enero de 2027. Reclamarlo lleva '
+                           'un minuto: abre internet en tu teléfono del juego, entra en la web de '
+                           'Southern San Andreas Super Autos, busca el MonstroCiti, comprueba que '
+                           'el precio aparece gratis y pídelo a un garaje con un hueco libre. Ese '
+                           'último paso importa: si todos tus garajes están llenos, el pedido no '
+                           'podrá completarse, así que vende o mueve un coche que ya no conduzcas '
+                           'antes de reclamarlo.'),
+                          ('p',
+                           '¿Por qué este vehículo y por qué ahora? Un todoterreno es justo lo que '
+                           'exige un Los Santos nevado: la nieve cambia el agarre, las distancias '
+                           'de frenado y las subidas en todo el mapa, y un 4x4 alto y pesado '
+                           'supera condiciones que mandan a los supercoches patinando contra las '
+                           'farolas. Con un precio normal de 1.485.000 GTA$, el MonstroCiti es '
+                           'además uno de los vehículos gratis más valiosos que Rockstar ha '
+                           'repartido en un evento festivo. Aunque prefieras los coches de '
+                           'carreras, reclámalo ahora y decide después: tras el 6 de enero vuelve '
+                           'el precio. Quienes disfrutan de los juegos de vehículos entre sesiones '
+                           'pueden mantener el ambiente de conducción con nuestros '
+                           '{cat:racing|juegos de carreras gratis}, desde aparcar con precisión '
+                           'hasta subir colinas.'),
+                          ('h2',
+                           'La nieve vuelve a Los Santos con el Gooch, la caza del Yeti y Weazel '
+                           'Plaza'),
+                          ('p',
+                           'La nieve es el alma del evento navideño de GTA Online, y este año '
+                           'cubre el sur de San Andreas desde el 17 de diciembre, con decoración '
+                           'de temporada por todo el mapa. Rockstar había prometido una rara '
+                           'nevada a finales de diciembre, y los reportes de la semana del evento '
+                           'confirman que el manto blanco llegó con la actualización. La nieve no '
+                           'es solo decoración: cambia cómo se conduce cada vehículo, convierte '
+                           'las calles familiares en pistas de patinaje y hace que el todoterreno, '
+                           'el derrape e incluso las rutas de reparto sencillas se sientan como un '
+                           'juego distinto durante tres semanas.'),
+                          ('p',
+                           'Tres modos adversario festivos vuelven con la nieve. El Gooch regresa '
+                           'para atracar jugadores en modo libre, la caza del Yeti te envía a la '
+                           'naturaleza nevada tras una criatura legendaria, y el tiroteo de Weazel '
+                           'Plaza recrea un famoso enfrentamiento navideño de película. Las bolas '
+                           'de nieve también vuelven, y tanto las bolas como el lanzabolas son '
+                           'gratis en la furgoneta de armas durante el evento, junto a un arma de '
+                           'bastón de caramelo y un lanzador de fuegos artificiales gratuitos. Si '
+                           'nunca has jugado los modos navideños, empieza con la caza del Yeti '
+                           'entre amigos: es corta, divertida y solo existe unas semanas al año, '
+                           'justo por eso los veteranos la tratan como una tradición anual.'),
+                          ('h2', 'Entregas de pizza x5 y los bonus que más pagan esta semana'),
+                          ('p',
+                           'El titular económico de la primera semana, del 17 al 22 de diciembre, '
+                           'es 5 veces GTA$ y RP en entregas de pizza. El trabajo de repartidor '
+                           'suele ser modesto, pero multiplicado por cinco se convierte en una de '
+                           'las mejores ganancias de bajo riesgo del juego: sin costes de '
+                           'preparación, sin un negocio caro que comprar primero, y con rutas que '
+                           'te enseñan el mapa nevado mientras ganas. Los combates a muerte con '
+                           'bolas de nieve pagan 3 veces GTA$ y RP, lo que recompensa entrar en el '
+                           'modo de temporada mientras existe, y las misiones de venta de cocaína '
+                           'y los traficantes callejeros pagan el doble para quienes gestionan '
+                           'esos negocios.'),
+                          ('p',
+                           'Sobre los multiplicadores hay tres desafíos semanales, cada uno de '
+                           '200.000 GTA$. Del 17 al 22 de diciembre gana cinco modos adversario. '
+                           'Del 23 al 29 de diciembre gana cinco combates a muerte con bolas de '
+                           'nieve, que se combina de maravilla con el bonus x3 si sigue activo. '
+                           'Del 30 de diciembre al 6 de enero completa diez entregas de pizza. En '
+                           'total son 600.000 GTA$ por tareas que en su mayoría harías de todos '
+                           'modos durante el evento, antes de contar los pagos multiplicados. Para '
+                           'los jugadores nuevos en especial, es la vía honesta más rápida hacia '
+                           'un primer apartamento, un buen coche o el hueco de garaje que '
+                           'necesitas para el MonstroCiti gratis.'),
+                          ('h2',
+                           'Regalos por iniciar sesión, descuentos, vehículo del podio y premio '
+                           'del encuentro de coches'),
+                          ('p',
+                           'Solo iniciar sesión durante el evento entrega un paquete de regalos: '
+                           '20 cohetes de fuegos artificiales, aperitivos, armadura y munición al '
+                           'completo, el gorro de reno festivo marrón, el colgante de reno '
+                           'plateado y la chaqueta ajustada y el pantalón Champagne Pop. Los '
+                           'suscriptores de la lista de correo de Rockstar Games reciben también '
+                           'el gorro de reno festivo blanco, entregado en 72 horas desde el inicio '
+                           'de sesión. Nada de esto cuesta dinero, y la recarga completa de '
+                           'munición y armadura por sí sola ahorra dinero real a quienes luchan a '
+                           'menudo en modo libre.'),
+                          ('p',
+                           'La estantería de descuentos es amplia: las mejoras de rendimiento de '
+                           'Hao’s Special Works tienen un 40 por ciento de descuento, y una larga '
+                           'lista de vehículos un 30 por ciento, incluidos el HVY Nightshark, el '
+                           'BF Dune FAV, el Pegassi Tempesta y el Grotti Turismo Classic. El '
+                           'concesionario de Simeon vende libreas festivas como el Nightshark '
+                           'envuelto para regalo y el Dune FAV de bastón de caramelo. El vehículo '
+                           'del podio del casino Diamond es la moto Nagasaki Shinobi, normalmente '
+                           '2.480.500 GTA$, con un giro gratis diario en la ruleta de la fortuna. '
+                           'El premio del encuentro de coches de LS es el Übermacht SC1, valorado '
+                           'en 950.000 GTA$, que se gana terminando entre los cuatro primeros en '
+                           'carreras del encuentro tres días seguidos. Entre el MonstroCiti gratis '
+                           'y el premio del encuentro, el evento reparte vehículos por bastante '
+                           'más de dos millones de dólares GTA.'),
+                          ('h2',
+                           'Por qué un juego de 2013 sigue ganando la Navidad y qué jugar después'),
+                          ('p',
+                           'Detrás de la nieve hay una historia mayor. GTA Online se lanzó en 2013 '
+                           'y aun así su evento navideño domina la conversación de los jugadores '
+                           'cada diciembre, porque Rockstar trata el calendario como contenido: '
+                           'clima por tiempo limitado, modos que existen tres semanas, un coche '
+                           'gratis que recompensa simplemente aparecer, y bonus que devuelven a '
+                           'los jugadores ausentes a las mismas salas que sus amigos. Es la receta '
+                           'del juego como servicio en su versión más amable: sin presión de pase '
+                           'de batalla, solo un motivo para iniciar sesión en vacaciones y un '
+                           'garaje distinto después.'),
+                          ('p',
+                           'Si el evento te pone en modo conducción pero estás lejos de tu consola '
+                           'o PC, los juegos de navegador llenan el hueco al instante. Prueba '
+                           '{game:parking-master|Parking Master} para un control preciso a baja '
+                           'velocidad, {game:hill-climb-nova|Hill Climb Nova} para subidas '
+                           'resbaladizas que recuerdan al condado de Blaine nevado, o '
+                           '{game:neon-lane-racer-coin-rush|Neon Lane Racer} para tráfico urbano '
+                           'rápido. Todos son juegos gratis online que empiezan en segundos sin '
+                           'descarga, y nuestra {articles|sección de artículos} sigue cada día las '
+                           'grandes tendencias de la temporada, desde las rebajas festivas hasta '
+                           'las finales de esports.'),
+                          ('h2', 'Navidad en GTA Online 2026: preguntas frecuentes'),
+                          ('h3', '¿Cuándo termina el evento de Navidad de GTA Online 2026?'),
+                          ('p',
+                           'El evento va del 17 de diciembre de 2026 al 6 de enero de 2027. El '
+                           'Maibatsu MonstroCiti gratis puede reclamarse hasta el 6 de enero, '
+                           'mientras que los bonus y desafíos semanales rotan cada semana dentro '
+                           'de esa ventana, así que revisa el desafío de la semana actual antes de '
+                           'que cambie.'),
+                          ('h3', '¿Cómo reclamo el coche MonstroCiti gratis?'),
+                          ('p',
+                           'Abre internet en el teléfono del juego, visita Southern San Andreas '
+                           'Super Autos, busca el Maibatsu MonstroCiti con precio gratis y pídelo '
+                           'a un garaje con un hueco libre. No se requiere suscripción a GTA+ y el '
+                           'vehículo cuesta normalmente 1.485.000 GTA$.'),
+                          ('h3', '¿La nieve está en GTA 6 o en GTA Online?'),
+                          ('p',
+                           'La nieve, el coche gratis y los modos festivos están en el GTA Online '
+                           'actual, el modo multijugador de GTA V. Los clips nevados virales de '
+                           'este diciembre muestran Los Santos en GTA Online, no GTA 6, así que '
+                           'inicia sesión en GTA Online para jugar el evento.'),
+                          ('h3', '¿Cuál es la mejor forma de ganar dinero durante el evento?'),
+                          ('p',
+                           'Las entregas de pizza a 5 veces GTA$ y RP son la mejor ganancia de '
+                           'bajo riesgo de la primera semana, y cada desafío semanal añade 200.000 '
+                           'GTA$. Combina entregas, cinco victorias en modos adversario y los '
+                           'regalos gratis por iniciar sesión para el comienzo más sólido.')]},
+          'pt': {'title': 'Natal no GTA Online 2026: Maibatsu MonstroCiti grátis, neve de volta e '
+                          'pizzas pagas 5 vezes mais até 6 de janeiro',
+                 'seo_title': 'Evento de Natal GTA Online 2026: carro grátis, neve, presentes e '
+                              'bónus x5 | GoPlayNova',
+                 'seo_desc': 'O evento de Natal do GTA Online 2026 decorre de 17 de dezembro a 6 '
+                             'de janeiro com um Maibatsu MonstroCiti grátis, neve sobre Los '
+                             'Santos, modos festivos, presentes de início de sessão, entregas de '
+                             'pizza x5 e desafios semanais de 200.000 GTA$.',
+                 'excerpt': 'Los Santos está branca outra vez: o GTA Online abriu a 17 de dezembro '
+                            'o seu evento de Natal de três semanas com um todo-o-terreno grátis '
+                            'avaliado em 1.485.000 GTA$, o regresso da neve, modos festivos e as '
+                            'entregas de pizza mais bem pagas do ano.',
+                 'body': [('p',
+                           'O evento de Natal do GTA Online 2026 já está ativo e é uma das '
+                           'atualizações festivas mais generosas que a Rockstar Games ofereceu em '
+                           'anos. De quinta-feira, 17 de dezembro de 2026, até 6 de janeiro de '
+                           '2027, cada jogador pode reclamar um Maibatsu MonstroCiti '
+                           'todo-o-terreno grátis, conduzir por Los Santos coberta de neve, caçar '
+                           'o Yeti e ganhar cinco vezes o dinheiro habitual a entregar pizzas. Se '
+                           'só iniciar sessão uma vez neste inverno, que seja esta semana: o carro '
+                           'grátis, por si só, custa normalmente 1.485.000 GTA$ e não precisa de '
+                           'subscrição GTA+.'),
+                          ('p',
+                           'Este guia cobre tudo o que está confirmado sobre o evento: como '
+                           'reclamar o carro grátis antes de ele desaparecer, quando cai a neve, '
+                           'que bónus pagam mais na primeira semana, os três desafios semanais de '
+                           '200.000 GTA$ cada, os presentes de início de sessão e os descontos que '
+                           'valem o seu dinheiro. Um esclarecimento importante primeiro, porque os '
+                           'clipes nevados inundam as redes sociais: isto é o GTA Online atual, o '
+                           'mundo multijogador do GTA V, e não o GTA 6. A neve, os presentes e os '
+                           'bónus pertencem ao jogo que pode jogar hoje.'),
+                          ('h2', 'Maibatsu MonstroCiti grátis: como reclamar o seu carro de Natal'),
+                          ('p',
+                           'O presente principal é o Maibatsu MonstroCiti, um todo-o-terreno '
+                           'robusto que a Rockstar oferece através do site Southern San Andreas '
+                           'Super Autos dentro do jogo até 6 de janeiro de 2027. Reclamá-lo demora '
+                           'um minuto: abra a internet no telemóvel do jogo, entre no site '
+                           'Southern San Andreas Super Autos, encontre o MonstroCiti, confirme que '
+                           'o preço aparece grátis e encomende-o para uma garagem com lugar livre. '
+                           'Esse último passo conta: se todas as garagens estiverem cheias, a '
+                           'encomenda não se conclui, por isso venda ou desloque um carro que já '
+                           'não conduz antes de o reclamar.'),
+                          ('p',
+                           'Porquê este veículo e porquê agora? Um todo-o-terreno é exatamente o '
+                           'que Los Santos nevada exige: a neve muda a aderência, as distâncias de '
+                           'travagem e as subidas em todo o mapa, e um 4x4 alto e pesado atravessa '
+                           'condições que mandam supercarros a deslizar contra postes. Com preço '
+                           'normal de 1.485.000 GTA$, o MonstroCiti é também um dos veículos '
+                           'grátis mais valiosos que a Rockstar distribuiu num evento festivo. '
+                           'Mesmo que prefira carros de corrida, reclame-o agora e decida depois: '
+                           'após 6 de janeiro o preço volta. Quem gosta de jogos de veículos entre '
+                           'sessões pode manter o ambiente de condução com os nossos '
+                           '{cat:racing|jogos de corrida grátis}, do estacionamento de precisão às '
+                           'subidas de colinas.'),
+                          ('h2',
+                           'A neve volta a Los Santos com o Gooch, a caça ao Yeti e Weazel Plaza'),
+                          ('p',
+                           'A neve é a alma do evento de Natal do GTA Online e este ano cobre o '
+                           'sul de San Andreas desde 17 de dezembro, com decorações de época por '
+                           'todo o mapa. A Rockstar tinha prometido uma rara queda de neve no fim '
+                           'de dezembro e os relatos da semana do evento confirmam que o manto '
+                           'branco chegou com a atualização. A neve não é só decoração: muda a '
+                           'condução de cada veículo, transforma ruas familiares em pistas de gelo '
+                           'e faz com que o todo-o-terreno, o drift e até rotas de entrega simples '
+                           'pareçam um jogo diferente durante três semanas.'),
+                          ('p',
+                           'Três modos adversário festivos voltam com a neve. O Gooch regressa '
+                           'para assaltar jogadores em modo livre, a caça ao Yeti envia-o para a '
+                           'natureza nevada atrás de uma criatura lendária e o tiroteio de Weazel '
+                           'Plaza recria um famoso confronto natalício de filme. As bolas de neve '
+                           'também voltam, e tanto as bolas como o lançador de bolas são grátis na '
+                           'carrinha de armas durante o evento, juntamente com uma arma de bengala '
+                           'de açúcar e um lançador de fogo de artifício gratuitos. Se nunca jogou '
+                           'os modos de Natal, comece pela caça ao Yeti com amigos: é curta, '
+                           'divertida e só existe algumas semanas por ano, exatamente por isso os '
+                           'veteranos a tratam como tradição anual.'),
+                          ('h2', 'Entregas de pizza x5 e os bónus que mais pagam esta semana'),
+                          ('p',
+                           'O título financeiro da primeira semana, de 17 a 22 de dezembro, é 5 '
+                           'vezes GTA$ e RP nas entregas de pizza. O trabalho de entregador é '
+                           'normalmente modesto, mas multiplicado por cinco torna-se um dos '
+                           'melhores ganhos de baixo risco do jogo: sem custos de preparação, sem '
+                           'um negócio caro para comprar primeiro e com rotas que lhe ensinam o '
+                           'mapa nevado enquanto ganha. Os combates até à morte com bolas de neve '
+                           'pagam 3 vezes GTA$ e RP, recompensando a entrada no modo de época '
+                           'enquanto ele existe, e as missões de venda de cocaína e os traficantes '
+                           'de rua pagam o dobro para quem gere esses negócios.'),
+                          ('p',
+                           'Acima dos multiplicadores há três desafios semanais, cada um de '
+                           '200.000 GTA$. De 17 a 22 de dezembro vença cinco modos adversário. De '
+                           '23 a 29 de dezembro vença cinco combates até à morte com bolas de '
+                           'neve, o que combina maravilhosamente com o bónus x3 se ele ainda '
+                           'estiver ativo. De 30 de dezembro a 6 de janeiro complete dez entregas '
+                           'de pizza. No total são 600.000 GTA$ por tarefas que, na maioria, faria '
+                           'de qualquer forma durante o evento, antes de contar os pagamentos '
+                           'multiplicados. Para jogadores novos em especial, é a via honesta mais '
+                           'rápida para um primeiro apartamento, um bom carro ou o lugar de '
+                           'garagem de que precisa para o MonstroCiti grátis.'),
+                          ('h2',
+                           'Presentes de início de sessão, descontos, veículo do pódio e prémio do '
+                           'encontro de carros'),
+                          ('p',
+                           'Só iniciar sessão durante o evento entrega um pacote de presentes: 20 '
+                           'foguetes de fogo de artifício, snacks, armadura e munições completos, '
+                           'o gorro de rena festivo castanho, o pendente de rena prateado e o '
+                           'casaco justo e as calças Champagne Pop. Os subscritores da lista de '
+                           'correio da Rockstar Games recebem também o gorro de rena festivo '
+                           'branco, entregue em 72 horas após o início de sessão. Nada disto custa '
+                           'dinheiro, e o recarregamento completo de munições e armadura, por si '
+                           'só, poupa dinheiro real a quem luta muitas vezes em modo livre.'),
+                          ('p',
+                           'A prateleira de descontos é ampla: as melhorias de desempenho da Hao’s '
+                           'Special Works têm 40 por cento de desconto e uma longa lista de '
+                           'veículos tem 30 por cento, incluindo o HVY Nightshark, o BF Dune FAV, '
+                           'o Pegassi Tempesta e o Grotti Turismo Classic. O stand do Simeon vende '
+                           'pinturas festivas como o Nightshark embrulhado para presente e o Dune '
+                           'FAV de bengala de açúcar. O veículo do pódio do casino Diamond é a '
+                           'mota Nagasaki Shinobi, normalmente 2.480.500 GTA$, com um giro grátis '
+                           'diário na roda da sorte. O prémio do encontro de carros de LS é o '
+                           'Übermacht SC1, avaliado em 950.000 GTA$, ganho ao terminar nos quatro '
+                           'primeiros em corridas do encontro três dias seguidos. Entre o '
+                           'MonstroCiti grátis e o prémio do encontro, o evento distribui veículos '
+                           'por bem mais de dois milhões de dólares GTA.'),
+                          ('h2',
+                           'Porque é que um jogo de 2013 continua a ganhar o Natal, e o que jogar '
+                           'a seguir'),
+                          ('p',
+                           'Atrás da neve há uma história maior. O GTA Online foi lançado em 2013 '
+                           'e mesmo assim o seu evento de Natal domina a conversa dos jogadores '
+                           'todos os dezembros, porque a Rockstar trata o calendário como '
+                           'conteúdo: clima por tempo limitado, modos que existem três semanas, um '
+                           'carro grátis que recompensa simplesmente aparecer e bónus que trazem '
+                           'jogadores ausentes de volta às mesmas salas dos amigos. É a receita do '
+                           'jogo como serviço na sua versão mais amável: sem pressão de passe de '
+                           'batalha, apenas um motivo para iniciar sessão nas férias e uma garagem '
+                           'diferente depois.'),
+                          ('p',
+                           'Se o evento o puser em modo de condução mas estiver longe da consola '
+                           'ou do PC, os jogos de navegador preenchem o vazio instantaneamente. '
+                           'Experimente {game:parking-master|Parking Master} para controlo preciso '
+                           'a baixa velocidade, {game:hill-climb-nova|Hill Climb Nova} para '
+                           'subidas escorregadias que lembram o condado de Blaine nevado, ou '
+                           '{game:neon-lane-racer-coin-rush|Neon Lane Racer} para tráfego urbano '
+                           'rápido. São todos jogos grátis online que começam em segundos sem '
+                           'descarregar, e a nossa {articles|secção de artigos} acompanha todos os '
+                           'dias as grandes tendências da época, dos saldos festivos às finais de '
+                           'esports.'),
+                          ('h2', 'Natal no GTA Online 2026: perguntas frequentes'),
+                          ('h3', 'Quando termina o evento de Natal do GTA Online 2026?'),
+                          ('p',
+                           'O evento decorre de 17 de dezembro de 2026 a 6 de janeiro de 2027. O '
+                           'Maibatsu MonstroCiti grátis pode ser reclamado até 6 de janeiro, '
+                           'enquanto os bónus e desafios semanais rodam cada semana dentro dessa '
+                           'janela, por isso verifique o desafio da semana atual antes de ele '
+                           'mudar.'),
+                          ('h3', 'Como reclamo o carro MonstroCiti grátis?'),
+                          ('p',
+                           'Abra a internet no telemóvel do jogo, visite Southern San Andreas '
+                           'Super Autos, encontre o Maibatsu MonstroCiti com preço grátis e '
+                           'encomende-o para uma garagem com lugar livre. Não é necessária '
+                           'subscrição GTA+ e o veículo custa normalmente 1.485.000 GTA$.'),
+                          ('h3', 'A neve está no GTA 6 ou no GTA Online?'),
+                          ('p',
+                           'A neve, o carro grátis e os modos festivos estão no GTA Online atual, '
+                           'o modo multijogador do GTA V. Os clipes nevados virais deste dezembro '
+                           'mostram Los Santos no GTA Online, não no GTA 6, por isso inicie sessão '
+                           'no GTA Online para jogar o evento.'),
+                          ('h3', 'Qual é a melhor forma de ganhar dinheiro durante o evento?'),
+                          ('p',
+                           'As entregas de pizza a 5 vezes GTA$ e RP são o melhor ganho de baixo '
+                           'risco da primeira semana, e cada desafio semanal acrescenta 200.000 '
+                           'GTA$. Combine entregas, cinco vitórias em modos adversário e os '
+                           'presentes grátis de início de sessão para o começo mais sólido.')]}}},
 {'slug': 'pokemon-go-wild-area-november-2026-revenue-comeback',
  'date': '2026-12-16',
  'hero': 'pokemon-go-wild-area-players-walking-park.webp',
