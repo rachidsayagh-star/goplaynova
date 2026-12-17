@@ -16,6 +16,573 @@
 #   {game:<slug>|<label>}  {cat:<slug>|<label>}  {articles|<label>}
 # Arabic copy is Fusha (owner order). No invented statistics or fake news.
 ARTICLES = [
+{'date': '2026-12-17',
+ 'hero': 'where-winds-meet-jiangnan-hangzhou-canal-city-art.webp',
+ 'hero_kind': 'generated',
+ 'i18n': {'ar': {'body': [('p',
+                           'توسعة جيانغنان في لعبة Where Winds Meet هي قصة الألعاب المجانية في عيد '
+                           'الميلاد هذا العام. كشفت NetEase Games واستوديو Everstone عن جيانغنان '
+                           'في 1 ديسمبر 2026، وعرضا تفاصيلها في حدث Beyond Showcase في 4 ديسمبر، '
+                           'وأكدا التاريخ الأهم: الانطلاق عالميا ومجانا في 25 ديسمبر 2026 على '
+                           'الحاسوب وPlayStation 5 وXbox Series X|S وiOS وAndroid. يصفها الاستوديو '
+                           'بأنها أكبر توسعة منذ إطلاق اللعبة، والأرقام تؤكد ذلك: منطقة مدينة '
+                           'كاملة جديدة، وحملتا قصة في اليوم الأول، وموجة ثانية مجدولة في 14 يناير '
+                           '2027. لعشاق ألعاب أونلاين مجانية وألعاب أندرويد مجانية، هذا هو الاتجاه '
+                           'الذي يستحق المتابعة: عوالم ضخمة لا تكلف شيئا للدخول.'),
+                          ('h2', 'هانغتشو: مدينة مائية حية من عصر سونغ'),
+                          ('p',
+                           'تُخطط جيانغنان في ثلاث مناطق فرعية: هانغتشو أولا، ثم غوسو وجينلينغ في '
+                           'تحديثات لاحقة، إضافة إلى منطقة إضافية ذات طابع خاص. هانغتشو وحدها تمتد '
+                           'على 12 حيا وأكثر من مليون متر مربع بجوار البحيرة الغربية التي تقارب '
+                           '1.2 مليون متر مربع، لتنافس منطقة كايفنغ الحالية في الحجم. تعد NetEase '
+                           'بأكثر من 15 ألف شخصية متفاعلة، وأكثر من 50 نشاطا إقليميا، ومئات '
+                           'القوارب على قنوات متعددة الطبقات، وأكثر من 100 ساعة استكشاف. شارك في '
+                           'تشكيل الهوية البصرية مصمم الإنتاج الحائز على الأوسكار تيم ييب، المعروف '
+                           'بفيلم النمر الرابض والتنين الخفي، مستلهما لوحات البحيرة الغربية '
+                           'الكلاسيكية وبلدات الماء المغطاة بالضباب.'),
+                          ('p',
+                           'هذا الطموح لبناء مدينة حية هو ما يميز جيانغنان عن مجرد حزمة خرائط. '
+                           'نظام شبكة القدر الجديد مصمم ليجعل قرارات اللاعب ذات عواقب تتجاوز مهمة '
+                           'واحدة، والمدينة نابضة ليلا ونهارا: أسواق وعبارات وفنانون في الشوارع '
+                           'وروتين أحياء بدل مشاهد فارغة. إن كنت تحب متعة الاكتشاف بجرعات أصغر، '
+                           'فإن {cat:hidden-object|ألعاب الأشياء المخفية} ولعبة '
+                           '{game:mahjong-garden|Mahjong Garden} عندنا تمنحانك متعة رصد التفاصيل '
+                           'في مشهد جميل، فورا في متصفحك وبلا تحميل.'),
+                          ('h2', 'حملتان في اليوم الأول: ذكريات جيانغنان والدم والحرير'),
+                          ('p',
+                           'تبدأ القصة بفصل رئيسي جديد هو ذكريات جيانغنان، يشدك إلى إيقاع هانغتشو '
+                           'اليومي. وإلى جانبه تأتي حملة الدم والحرير، وهي قصة رعب شعبية حول مذبحة '
+                           'عشيرة قبل عشرين عاما، منسوجة بأساطير دودة القز عبر ست مناطق. يصفها '
+                           'Everstone بأنها أكبر خريطة حملة في اللعبة، وتبدأ بزعيم ميداني هو تشن '
+                           'تسيشي يقاتل بمروحة، وبعد مواجهته تتقمص شخصيته الشابة لتعيش اللغز من '
+                           'جديد. ويكمل محتوى الإطلاق معبد الانعكاس الذي أعيد فتحه.'),
+                          ('p',
+                           'ألغاز الرعب تعيش لحظتها في عالم الألعاب، من ألعاب النجاة إلى مغامرات '
+                           'التحقيق، وجيانغنان تنغمس فيها بالمطر والقنوات والأسرار القديمة. عشاق '
+                           'هذا الجو يمكنهم الاستعداد مع {game:escape-room-mysteries|Escape Room '
+                           'Mysteries} أو صيد الفوانيس ليلا في '
+                           '{game:lantern-hunt-midnight-seek|Lantern Hunt: Midnight Seek}، '
+                           'وكلتاهما من الألعاب المجانية التي تعمل على أي هاتف أو حاسوب.'),
+                          ('h2', '14 يناير 2027: عصا بانلونغ وحملة إلى الخضرة'),
+                          ('p',
+                           'جيانغنان ليست تحديثا واحدا بل عام كامل من المحتوى. في 14 يناير 2027 '
+                           'تصل عصا بانلونغ: سلاح قابل للتحول صُمم بالتعاون مع أسطورة الحركة يوين '
+                           'وو بينغ، يتبدل بين عصا صلبة وعصا مربوطة بسلسلة. وفي اليوم نفسه تأتي '
+                           'حملة إلى الخضرة في غابة خيزران من 36 منطقة مترابطة، بقتال فوق قمم '
+                           'سيقان الخيزران وتصميم مراحل بعين تيم ييب السينمائية. لاحقا في 2027 '
+                           'تأكدت تعاونات مع Detroit: Become Human وKingdom Come: Deliverance II '
+                           'وThe Blood of Dawnwalker، وستتبع منطقتا غوسو وجينلينغ.'),
+                          ('p',
+                           'تنبيه صادق واحد: لم توضح NetEase بعد المستوى أو تقدم القصة المطلوب من '
+                           'اللاعبين الجدد قبل دخول جيانغنان. إن كنت تبدأ من الصفر، فالخطوة '
+                           'الحكيمة هي استغلال العطلة لإنهاء الفصول الأولى لتكون جاهزا في 25 '
+                           'ديسمبر. التوسعة نفسها مجانية على كل المنصات، وهو ما يبقي الحاجز حيث '
+                           'يريده لاعبو الألعاب المجانية تماما.'),
+                          ('h2', 'لماذا تهم هذه التوسعة المجانية عالم الألعاب المجانية؟'),
+                          ('p',
+                           'تصل جيانغنان في شهر تواصل فيه الألعاب المجانية وألعاب المتصفح الفوز: '
+                           'تخفيضات العطلات، وهدايا مجانية في Fortnite، وبوابات لعب فوري، وكلها '
+                           'تشير إلى الاتجاه نفسه. اللاعبون يتوقعون أكثر فأكثر البدء في ثوانٍ '
+                           'والدفع فقط إن اختاروا. تطبق Where Winds Meet هذا المنطق على مقياس ضخم، '
+                           'عالم ووشيا سينمائي مجاني على المنصات والحاسوب والهاتف، بينما تطبقه '
+                           'الألعاب المجانية أونلاين في المتصفح بلا تثبيت أصلا. طرفا السوق '
+                           'يتشاركان اليوم فكرة واحدة: احترم وقت اللاعب ومحفظته وسيبقى.'),
+                          ('p',
+                           'هذه هي فلسفة GoPlayNova أيضا: أكثر من 120 لعبة مجانية أونلاين في '
+                           'الألغاز والماهجونغ والبطاقات والسباقات والاستراتيجية، تُلعب فورا على '
+                           'الهاتف أو الحاسوب. بعد استكشاف قنوات هانغتشو، جرّب جولة سريعة في '
+                           '{game:tower-defense-kingdom|Tower Defense Kingdom} للاستراتيجية، أو '
+                           'تصفح {articles|أحدث مقالات الألعاب} عندنا لمتابعة اتجاهات ديسمبر '
+                           '2026.'),
+                          ('p', 'ماذا يفعل اللاعبون العائدون قبل 25 ديسمبر؟ أنهوا القصة الرئيسية الحالية إن استطعتم، وفرغوا مساحة في المخزون للعتاد الجديد، وزوروا تجار كايفنغ ومدارس الفنون القتالية لتكون بنيتكم جاهزة لزعماء المراوح ومبارزات قمم الخيزران. ولأن جيانغنان تصل على مراحل طوال 2027، لا حاجة للإسراع في كل نشاط في أسبوع عيد الميلاد: أنشطة هانغتشو الخمسون ومسارات القوارب وحكايات الأحياء مصممة لاستكشاف هادئ، وتحديث يناير سيضيف سلاحا وحملة جديدين مع استقرار الموجة الأولى. عاملوا الإطلاق كرحلة عطلة لا كسباق، وستكافئ المدينة الصبر بزوايا مخفية وحكايات جانبية وأسرار يفوتها المستعجلون.'),
+ ('h2', 'أسئلة شائعة'),
+                          ('p',
+                           'متى تنطلق توسعة جيانغنان؟ في 25 ديسمبر 2026 عالميا، مع هانغتشو وذكريات '
+                           'جيانغنان والدم والحرير. هل هي مجانية؟ نعم، أكدت NetEase أن جيانغنان '
+                           'مجانية على الحاسوب وPS5 وXbox Series X|S وiOS وAndroid. ما الذي يصل في '
+                           '14 يناير 2027؟ سلاح عصا بانلونغ وحملة إلى الخضرة في غابة الخيزران. ما '
+                           'حجم هانغتشو؟ اثنا عشر حيا وأكثر من مليون متر مربع وأكثر من 15 ألف '
+                           'شخصية وأكثر من 100 ساعة استكشاف موعودة. ما الذي يأتي لاحقا؟ منطقتا '
+                           'غوسو وجينلينغ وثلاثة تعاونات مؤكدة خلال 2027.')],
+                 'excerpt': 'يوم عيد الميلاد يحمل أكبر تحديث للعبة Where Winds Meet حتى الآن: '
+                            'توسعة جيانغنان المجانية تفتح هانغتشو من عصر سونغ بقنواتها و15 ألف '
+                            'شخصية وحملة رعب شعبية، مع موجة ثانية مؤرخة في 14 يناير.',
+                 'seo_desc': 'أكبر توسعة للعبة Where Winds Meet، جيانغنان، تنطلق مجانا في 25 '
+                             'ديسمبر 2026 مع مدينة هانغتشو و15 ألف شخصية وحملة الرعب الدم والحرير '
+                             'وأكثر من 100 ساعة استكشاف على الحاسوب وPS5 وXbox والهاتف.',
+                 'seo_title': 'توسعة جيانغنان في Where Winds Meet: مجانا في 25 ديسمبر، هانغتشو '
+                              'وحملة الدم والحرير | GoPlayNova',
+                 'title': 'توسعة جيانغنان في Where Winds Meet تنطلق مجانا في 25 ديسمبر: هانغتشو '
+                          'و15 ألف شخصية و100 ساعة لعب'},
+          'en': {'body': [('p',
+                           'The Where Winds Meet Jiangnan expansion is the free-to-play story of '
+                           'this Christmas. NetEase Games and Everstone Studio unveiled Jiangnan '
+                           'on 1 December 2026, detailed it at the Beyond Showcase on 4 December, '
+                           'and confirmed the date that matters: it launches globally, for free, '
+                           'on 25 December 2026 (UTC) on PC, PlayStation 5, Xbox Series X|S, iOS '
+                           'and Android. It is described by the studio as the largest expansion '
+                           'since the game’s launch, and the numbers back that up — a whole new '
+                           'city region, two story campaigns on day one, and a second wave already '
+                           'scheduled for 14 January 2027. For players who love free online games '
+                           'and free Android games, this is exactly the trend to watch: huge '
+                           'worlds that cost nothing to enter.'),
+                          ('h2', 'Hangzhou: a living Song-era water city'),
+                          ('p',
+                           'Jiangnan is planned as three sub-regions — Hangzhou first, then Gusu '
+                           'and Jinling in later updates — plus a themed bonus area. Hangzhou '
+                           'alone spans 12 districts and more than one million square metres '
+                           'beside a West Lake of nearly 1.2 million square metres, rivalling the '
+                           'existing Kaifeng region in scale. NetEase promises more than 15,000 '
+                           'reactive NPCs, over 50 regional activities, hundreds of boats on '
+                           'layered canals, and more than 100 hours of exploration. The visual '
+                           'identity was shaped with Academy Award-winning production designer Tim '
+                           'Yip, known for Crouching Tiger, Hidden Dragon, drawing on classical '
+                           'paintings of West Lake and mist-covered water towns.'),
+                          ('p',
+                           'That living-city ambition is what separates Jiangnan from a simple map '
+                           'pack. The new Web of Fate system is designed to make player decisions '
+                           'carry consequences beyond a single quest, and the city is meant to '
+                           'feel busy day and night: markets, ferries, street performers and '
+                           'neighbourhood routines rather than empty scenery. If you enjoy that '
+                           'sense of discovery in smaller doses, our {cat:hidden-object|hidden '
+                           'object games} and {game:mahjong-garden|Mahjong Garden} offer the same '
+                           'pleasure of spotting detail in a beautiful scene, instantly in your '
+                           'browser and with no download.'),
+                          ('h2',
+                           'Two campaigns on day one: Memories of Jiangnan and Blood and Silk'),
+                          ('p',
+                           'The story opens with Memories of Jiangnan, a new main chapter that '
+                           'pulls you into Hangzhou’s daily rhythm. Alongside it comes Blood and '
+                           'Silk, a folk-horror campaign about a clan massacre from twenty years '
+                           'ago, woven through silkworm legends across six areas. Everstone calls '
+                           'it the largest Campaign map the game has had, and it begins with a '
+                           'field boss, Chen Zixi, who fights with a fan — after facing him, you '
+                           'step into his younger self’s shoes to relive the mystery. A reopened '
+                           'Reflection Temple rounds out the launch content.'),
+                          ('p',
+                           'Horror-tinged mysteries are having a moment across gaming, from '
+                           'survival hits to detective adventures, and Jiangnan leans into it with '
+                           'rain, canals and old secrets. Fans of that mood can warm up with '
+                           '{game:escape-room-mysteries|Escape Room Mysteries} or hunt lanterns by '
+                           'night in {game:lantern-hunt-midnight-seek|Lantern Hunt: Midnight '
+                           'Seek}, both free online games that run on any phone or computer.'),
+                          ('h2', '14 January 2027: the Panlong Staff and Into the Green'),
+                          ('p',
+                           'Jiangnan is not a single patch but a year of content. On 14 January '
+                           '2027, the Panlong Staff arrives: a transformable weapon, co-designed '
+                           'with Crouching Tiger, Hidden Dragon action legend Yuen Woo-ping, that '
+                           'switches between a solid staff and a chain-linked staff form. The same '
+                           'day brings Into the Green, a campaign set in a bamboo forest of 36 '
+                           'interconnected zones, with fights across the tops of bamboo stalks and '
+                           'level design framed with Tim Yip’s cinematic eye. Later in 2027, '
+                           'collaborations with Detroit: Become Human, Kingdom Come: Deliverance '
+                           'II and The Blood of Dawnwalker are confirmed, and the Gusu and Jinling '
+                           'regions will follow.'),
+                          ('p',
+                           'One honest caveat: NetEase has not clearly stated what level or story '
+                           'progress new players need before entering Jiangnan. If you are '
+                           'starting fresh, the sensible move is to use the holidays to clear the '
+                           'early chapters so you are ready on 25 December. The expansion itself '
+                           'costs nothing on any platform, which keeps the barrier exactly where '
+                           'free-to-play players want it.'),
+                          ('h2', 'Why this free expansion matters for free online games'),
+                          ('p',
+                           'Jiangnan lands in a month when free and browser gaming keep winning: '
+                           'holiday sales, free presents in Fortnite, and instant-play portals all '
+                           'point the same way. Players increasingly expect to start in seconds '
+                           'and pay only if they choose. Where Winds Meet applies that logic at '
+                           'blockbuster scale — a cinematic wuxia world, free on console, PC and '
+                           'mobile — while free online games apply it in the browser, with no '
+                           'install at all. The two ends of the market now share one idea: respect '
+                           'the player’s time and wallet, and they will stay.'),
+                          ('p',
+                           'That is the philosophy behind GoPlayNova too: more than 120 free '
+                           'online games across puzzle, mahjong, cards, racing and strategy, '
+                           'playable instantly on phone or computer. After exploring Hangzhou’s '
+                           'canals, try a quick round of {game:tower-defense-kingdom|Tower Defense '
+                           'Kingdom} for strategy, or browse our {articles|latest gaming articles} '
+                           'for the trends shaping December 2026.'),
+                          ('p', 'What should returning players do before 25 December? Finish the current main story if you can, clear inventory space for new gear, and revisit Kaifeng’s merchants and martial arts schools so your build is ready for fan-wielding bosses and bamboo-top duels. Because Jiangnan rolls out in stages through 2027, there is no need to rush every activity in Christmas week: Hangzhou’s fifty-plus regional activities, boat routes and neighbourhood stories are designed for slow exploration, and the January update will add a new weapon and campaign just as the first wave settles. Treat the launch like a holiday trip rather than a race, and the city will reward patience with hidden corners, side tales and secrets that speed-runners will miss.'),
+ ('h2', 'Frequently asked questions'),
+                          ('p',
+                           'When does the Jiangnan expansion launch? On 25 December 2026 (UTC), '
+                           'worldwide, with Hangzhou, Memories of Jiangnan and Blood and Silk. Is '
+                           'it free? Yes — NetEase confirmed Jiangnan is free on PC, PS5, Xbox '
+                           'Series X|S, iOS and Android. What arrives on 14 January 2027? The '
+                           'Panlong Staff weapon and the Into the Green bamboo-forest campaign. '
+                           'How big is Hangzhou? Twelve districts, over one million square metres, '
+                           'more than 15,000 NPCs and a promised 100+ hours of exploration. What '
+                           'comes later? The Gusu and Jinling regions and three confirmed '
+                           'collaborations during 2027.')],
+                 'excerpt': 'Christmas Day brings the biggest Where Winds Meet update yet: the '
+                            'free Jiangnan expansion opens a Song-era Hangzhou of canals, 15,000 '
+                            'NPCs and a folk-horror campaign — with a second wave already dated '
+                            'for 14 January.',
+                 'seo_desc': 'Where Winds Meet’s biggest expansion, Jiangnan, launches free on 25 '
+                             'December 2026 with Hangzhou, 15,000 NPCs, the Blood and Silk horror '
+                             'campaign and 100+ hours of exploration on PC, PS5, Xbox and mobile.',
+                 'seo_title': 'Where Winds Meet Jiangnan Expansion: Free 25 December, Hangzhou and '
+                              'Blood and Silk | GoPlayNova',
+                 'title': 'Where Winds Meet Jiangnan Expansion Launches Free on 25 December: '
+                          'Hangzhou, 15,000 NPCs and 100 Hours'},
+          'es': {'body': [('p',
+                           'La expansión Jiangnan de Where Winds Meet es la historia free-to-play '
+                           'de esta Navidad. NetEase Games y Everstone Studio presentaron Jiangnan '
+                           'el 1 de diciembre de 2026, la detallaron en el Beyond Showcase del 4 '
+                           'de diciembre y confirmaron la fecha clave: lanzamiento mundial y '
+                           'gratuito el 25 de diciembre de 2026 (UTC) en PC, PlayStation 5, Xbox '
+                           'Series X|S, iOS y Android. El estudio la describe como la mayor '
+                           'expansión desde el lanzamiento del juego, y las cifras lo respaldan: '
+                           'una ciudad entera, dos campañas el primer día y una segunda oleada '
+                           'programada para el 14 de enero de 2027. Para los fans de los juegos '
+                           'gratis online y los juegos Android gratis, es la tendencia a seguir: '
+                           'mundos enormes que no cuestan nada.'),
+                          ('h2', 'Hangzhou: una ciudad de agua viva de la era Song'),
+                          ('p',
+                           'Jiangnan tendrá tres subregiones —Hangzhou primero, luego Gusu y '
+                           'Jinling— más una zona extra temática. Solo Hangzhou abarca 12 '
+                           'distritos y más de un millón de metros cuadrados junto a un Lago del '
+                           'Oeste de casi 1,2 millones, rivalizando con la región de Kaifeng. '
+                           'NetEase promete más de 15.000 PNJ reactivos, más de 50 actividades '
+                           'regionales, cientos de barcos en canales en capas y más de 100 horas '
+                           'de exploración. La identidad visual se creó con Tim Yip, diseñador de '
+                           'producción oscarizado de Tigre y dragón, inspirándose en pinturas '
+                           'clásicas del Lago del Oeste y pueblos de agua entre niebla.'),
+                          ('p',
+                           'Esa ambición de ciudad viva distingue a Jiangnan de un simple pack de '
+                           'mapas. El nuevo sistema Web of Fate hace que las decisiones del '
+                           'jugador tengan consecuencias más allá de una misión, y la ciudad late '
+                           'día y noche: mercados, ferris, artistas callejeros y rutinas de barrio '
+                           'en lugar de escenarios vacíos. Si te gusta descubrir detalles en dosis '
+                           'pequeñas, nuestros {cat:hidden-object|juegos de objetos ocultos} y '
+                           '{game:mahjong-garden|Mahjong Garden} ofrecen ese placer al instante en '
+                           'el navegador, sin descarga.'),
+                          ('h2',
+                           'Dos campañas el primer día: Memories of Jiangnan y Blood and Silk'),
+                          ('p',
+                           'La historia abre con Memories of Jiangnan, un nuevo capítulo principal '
+                           'al ritmo diario de Hangzhou. Junto a él llega Blood and Silk, una '
+                           'campaña de terror popular sobre la masacre de un clan hace veinte '
+                           'años, tejida con leyendas del gusano de seda en seis zonas. Everstone '
+                           'la llama el mapa de campaña más grande del juego y comienza con un '
+                           'jefe de campo, Chen Zixi, que lucha con un abanico: tras enfrentarlo, '
+                           'encarnas su juventud para revivir el misterio. El Templo de la '
+                           'Reflexión reabierto completa el contenido inicial.'),
+                          ('p',
+                           'Los misterios con terror están de moda, de la supervivencia a las '
+                           'aventuras de detectives, y Jiangnan se sumerge en ellos con lluvia, '
+                           'canales y viejos secretos. Los fans de ese ambiente pueden calentar '
+                           'con {game:escape-room-mysteries|Escape Room Mysteries} o cazar faroles '
+                           'de noche en {game:lantern-hunt-midnight-seek|Lantern Hunt: Midnight '
+                           'Seek}, dos juegos gratis online para cualquier teléfono u ordenador.'),
+                          ('h2', '14 de enero de 2027: el bastón Panlong e Into the Green'),
+                          ('p',
+                           'Jiangnan no es un parche, es un año de contenido. El 14 de enero de '
+                           '2027 llega el bastón Panlong: un arma transformable, codiseñada con '
+                           'Yuen Woo-ping, leyenda de acción de Tigre y dragón, que alterna entre '
+                           'bastón sólido y bastón con cadena. Ese día también llega Into the '
+                           'Green, una campaña en un bosque de bambú de 36 zonas conectadas, con '
+                           'combates sobre los tallos y diseño con el ojo cinematográfico de Tim '
+                           'Yip. Más adelante en 2027 se confirman colaboraciones con Detroit: '
+                           'Become Human, Kingdom Come: Deliverance II y The Blood of Dawnwalker, '
+                           'y seguirán Gusu y Jinling.'),
+                          ('p',
+                           'Una advertencia honesta: NetEase no ha aclarado qué nivel o progreso '
+                           'necesita un jugador nuevo para entrar en Jiangnan. Si empiezas de '
+                           'cero, usa las fiestas para completar los primeros capítulos y estar '
+                           'listo el 25 de diciembre. La expansión es gratis en todas las '
+                           'plataformas, justo donde los jugadores free-to-play quieren la '
+                           'barrera.'),
+                          ('h2',
+                           'Por qué esta expansión gratuita importa a los juegos gratis online'),
+                          ('p',
+                           'Jiangnan llega en un mes en que lo gratis y el navegador siguen '
+                           'ganando: rebajas navideñas, regalos gratis en Fortnite y portales de '
+                           'juego instantáneo apuntan en la misma dirección. Los jugadores esperan '
+                           'empezar en segundos y pagar solo si quieren. Where Winds Meet aplica '
+                           'esa lógica a escala blockbuster —un mundo wuxia cinematográfico gratis '
+                           'en consola, PC y móvil— mientras los juegos gratis online la aplican '
+                           'en el navegador, sin instalación. Ambos extremos del mercado comparten '
+                           'una idea: respeta el tiempo y la cartera del jugador y se quedará.'),
+                          ('p',
+                           'Esa es también la filosofía de GoPlayNova: más de 120 juegos gratis '
+                           'online de puzles, mahjong, cartas, carreras y estrategia, jugables al '
+                           'instante en teléfono u ordenador. Tras los canales de Hangzhou, prueba '
+                           'una partida rápida de {game:tower-defense-kingdom|Tower Defense '
+                           'Kingdom} o lee nuestros {articles|últimos artículos de juegos} sobre '
+                           'las tendencias de diciembre de 2026.'),
+                          ('p', '¿Qué deben hacer los jugadores que vuelven antes del 25 de diciembre? Terminad la historia principal actual si podéis, liberad espacio en el inventario para el equipo nuevo y visitad a los mercaderes y escuelas de artes marciales de Kaifeng para preparar vuestra build ante jefes con abanico y duelos sobre el bambú. Como Jiangnan llega por etapas durante 2027, no hay que correr con cada actividad en Navidad: las más de cincuenta actividades de Hangzhou, sus rutas en barco y sus historias de barrio están pensadas para explorar con calma, y la actualización de enero añadirá un arma y una campaña cuando se asiente la primera oleada. Vivid el lanzamiento como un viaje de vacaciones y no como una carrera, y la ciudad premiará la paciencia con rincones ocultos y secretos que los veloces se perderán.'),
+ ('h2', 'Preguntas frecuentes'),
+                          ('p',
+                           '¿Cuándo sale la expansión Jiangnan? El 25 de diciembre de 2026 (UTC), '
+                           'en todo el mundo, con Hangzhou, Memories of Jiangnan y Blood and Silk. '
+                           '¿Es gratis? Sí, NetEase confirmó Jiangnan gratis en PC, PS5, Xbox '
+                           'Series X|S, iOS y Android. ¿Qué llega el 14 de enero de 2027? El '
+                           'bastón Panlong y la campaña Into the Green en el bosque de bambú. '
+                           '¿Cuánto mide Hangzhou? Doce distritos, más de un millón de metros '
+                           'cuadrados, más de 15.000 PNJ y más de 100 horas de exploración '
+                           'prometidas. ¿Y después? Las regiones de Gusu y Jinling y tres '
+                           'colaboraciones confirmadas en 2027.')],
+                 'excerpt': 'El día de Navidad trae la mayor actualización de Where Winds Meet: la '
+                            'expansión gratuita Jiangnan abre un Hangzhou de la era Song con '
+                            'canales, 15.000 PNJ y una campaña de terror popular, con una segunda '
+                            'oleada fechada el 14 de enero.',
+                 'seo_desc': 'La mayor expansión de Where Winds Meet, Jiangnan, se lanza gratis el '
+                             '25 de diciembre de 2026 con Hangzhou, 15.000 PNJ, la campaña de '
+                             'terror Blood and Silk y más de 100 horas de exploración en PC, PS5, '
+                             'Xbox y móvil.',
+                 'seo_title': 'Expansión Jiangnan de Where Winds Meet: gratis el 25 de diciembre, '
+                              'Hangzhou y Blood and Silk | GoPlayNova',
+                 'title': 'La expansión Jiangnan de Where Winds Meet llega gratis el 25 de '
+                          'diciembre: Hangzhou, 15.000 PNJ y 100 horas'},
+          'fr': {'body': [('p',
+                           'L’extension Jiangnan de Where Winds Meet est l’histoire free-to-play '
+                           'de ce Noël. NetEase Games et Everstone Studio ont dévoilé Jiangnan le '
+                           '1er décembre 2026, l’ont détaillée lors du Beyond Showcase du 4 '
+                           'décembre, et ont confirmé la date qui compte : lancement mondial et '
+                           'gratuit le 25 décembre 2026 (UTC) sur PC, PlayStation 5, Xbox Series '
+                           'X|S, iOS et Android. Le studio la présente comme la plus grande '
+                           'extension depuis la sortie du jeu, et les chiffres le confirment : une '
+                           'ville entière, deux campagnes dès le premier jour et une deuxième '
+                           'vague déjà programmée le 14 janvier 2027. Pour les fans de jeux '
+                           'gratuits en ligne et de jeux Android gratuits, c’est la tendance à '
+                           'suivre : des mondes immenses qui ne coûtent rien à découvrir.'),
+                          ('h2', 'Hangzhou : une ville d’eau vivante de l’ère Song'),
+                          ('p',
+                           'Jiangnan comptera trois sous-régions — Hangzhou d’abord, puis Gusu et '
+                           'Jinling — plus une zone bonus thématique. Hangzhou seule couvre 12 '
+                           'quartiers et plus d’un million de mètres carrés, au bord d’un lac de '
+                           'l’Ouest de près de 1,2 million de mètres carrés, rivalisant avec la '
+                           'région de Kaifeng. NetEase promet plus de 15 000 PNJ réactifs, plus de '
+                           '50 activités régionales, des centaines de bateaux sur des canaux en '
+                           'étages et plus de 100 heures d’exploration. L’identité visuelle a été '
+                           'façonnée avec Tim Yip, chef décorateur oscarisé de Tigre et Dragon, à '
+                           'partir des peintures classiques du lac de l’Ouest et des bourgs d’eau '
+                           'dans la brume.'),
+                          ('p',
+                           'Cette ambition de ville vivante distingue Jiangnan d’un simple pack de '
+                           'cartes. Le nouveau système Web of Fate donne aux décisions du joueur '
+                           'des conséquences au-delà d’une seule quête, et la ville doit vibrer '
+                           'jour et nuit : marchés, ferries, artistes de rue et vie de quartier '
+                           'plutôt que décors vides. Si vous aimez cette découverte à petite dose, '
+                           'nos {cat:hidden-object|jeux d’objets cachés} et '
+                           '{game:mahjong-garden|Mahjong Garden} offrent le même plaisir '
+                           'd’observer les détails d’une belle scène, instantanément dans le '
+                           'navigateur et sans téléchargement.'),
+                          ('h2',
+                           'Deux campagnes dès le premier jour : Memories of Jiangnan et Blood and '
+                           'Silk'),
+                          ('p',
+                           'L’histoire s’ouvre avec Memories of Jiangnan, un nouveau chapitre '
+                           'principal au rythme quotidien de Hangzhou. À ses côtés, Blood and Silk '
+                           'est une campagne d’horreur folklorique sur un massacre de clan vieux '
+                           'de vingt ans, tissée de légendes de vers à soie sur six zones. '
+                           'Everstone la présente comme la plus grande carte de campagne du jeu ; '
+                           'elle commence par un boss de terrain, Chen Zixi, qui combat à '
+                           'l’éventail — après l’affrontement, vous incarnez sa jeunesse pour '
+                           'revivre le mystère. Le temple de la Réflexion rouvert complète le '
+                           'contenu de lancement.'),
+                          ('p',
+                           'Les mystères teintés d’horreur ont le vent en poupe, des jeux de '
+                           'survie aux aventures de détective, et Jiangnan s’y plonge avec pluie, '
+                           'canaux et vieux secrets. Les amateurs de cette ambiance peuvent '
+                           's’échauffer avec {game:escape-room-mysteries|Escape Room Mysteries} ou '
+                           'chasser les lanternes de nuit dans '
+                           '{game:lantern-hunt-midnight-seek|Lantern Hunt: Midnight Seek}, deux '
+                           'jeux gratuits en ligne qui tournent sur tout téléphone ou ordinateur.'),
+                          ('h2', '14 janvier 2027 : le bâton Panlong et Into the Green'),
+                          ('p',
+                           'Jiangnan n’est pas un simple patch mais une année de contenu. Le 14 '
+                           'janvier 2027 arrive le bâton Panlong : une arme transformable, '
+                           'co-conçue avec Yuen Woo-ping, légende des scènes d’action de Tigre et '
+                           'Dragon, qui alterne entre bâton rigide et bâton à chaîne. Le même '
+                           'jour, Into the Green propose une campagne dans une forêt de bambous de '
+                           '36 zones interconnectées, avec des combats au sommet des tiges et une '
+                           'mise en scène signée Tim Yip. Plus tard en 2027, des collaborations '
+                           'avec Detroit: Become Human, Kingdom Come: Deliverance II et The Blood '
+                           'of Dawnwalker sont confirmées, avant les régions de Gusu et Jinling.'),
+                          ('p',
+                           'Une réserve honnête : NetEase n’a pas clairement indiqué le niveau ou '
+                           'l’avancement requis pour entrer dans Jiangnan. Si vous débutez, '
+                           'profitez des fêtes pour terminer les premiers chapitres et être prêt '
+                           'le 25 décembre. L’extension elle-même est gratuite sur toutes les '
+                           'plateformes, exactement là où les joueurs free-to-play veulent la '
+                           'barrière.'),
+                          ('h2',
+                           'Pourquoi cette extension gratuite compte pour les jeux gratuits en '
+                           'ligne'),
+                          ('p',
+                           'Jiangnan arrive un mois où le gratuit et le navigateur gagnent encore '
+                           ': soldes de fin d’année, cadeaux gratuits dans Fortnite et portails de '
+                           'jeu instantané pointent dans la même direction. Les joueurs attendent '
+                           'de commencer en quelques secondes et de ne payer que s’ils le '
+                           'choisissent. Where Winds Meet applique cette logique à l’échelle '
+                           'blockbuster — un monde wuxia cinématographique, gratuit sur console, '
+                           'PC et mobile — pendant que les jeux gratuits en ligne l’appliquent '
+                           'dans le navigateur, sans aucune installation. Les deux extrémités du '
+                           'marché partagent une idée : respectez le temps et le portefeuille du '
+                           'joueur, et il restera.'),
+                          ('p',
+                           'C’est aussi la philosophie de GoPlayNova : plus de 120 jeux gratuits '
+                           'en ligne — puzzle, mahjong, cartes, course et stratégie — jouables '
+                           'instantanément sur téléphone ou ordinateur. Après les canaux de '
+                           'Hangzhou, essayez une partie rapide de '
+                           '{game:tower-defense-kingdom|Tower Defense Kingdom} pour la stratégie, '
+                           'ou parcourez nos {articles|derniers articles de jeux} sur les '
+                           'tendances de décembre 2026.'),
+                          ('p', 'Que faire avant le 25 décembre quand on revient au jeu ? Terminez l’histoire principale actuelle si possible, libérez de la place dans l’inventaire pour le nouvel équipement et repassez chez les marchands et écoles d’arts martiaux de Kaifeng pour préparer votre build aux boss à l’éventail et aux duels au sommet des bambous. Jiangnan se déployant par étapes tout au long de 2027, inutile de tout boucler pendant la semaine de Noël : les cinquante activités de Hangzhou, ses routes en bateau et ses histoires de quartier sont pensées pour une exploration lente, et la mise à jour de janvier ajoutera une arme et une campagne quand la première vague se posera. Vivez ce lancement comme un voyage de fêtes plutôt qu’une course, et la ville récompensera la patience par des coins cachés et des secrets que les pressés manqueront.'),
+ ('h2', 'Questions fréquentes'),
+                          ('p',
+                           'Quand sort l’extension Jiangnan ? Le 25 décembre 2026 (UTC), dans le '
+                           'monde entier, avec Hangzhou, Memories of Jiangnan et Blood and Silk. '
+                           'Est-elle gratuite ? Oui, NetEase a confirmé Jiangnan gratuit sur PC, '
+                           'PS5, Xbox Series X|S, iOS et Android. Qu’arrive-t-il le 14 janvier '
+                           '2027 ? Le bâton Panlong et la campagne Into the Green dans la forêt de '
+                           'bambous. Quelle taille fait Hangzhou ? Douze quartiers, plus d’un '
+                           'million de mètres carrés, plus de 15 000 PNJ et plus de 100 heures '
+                           'd’exploration promises. Et ensuite ? Les régions de Gusu et Jinling et '
+                           'trois collaborations confirmées en 2027.')],
+                 'excerpt': 'Le jour de Noël apporte la plus grosse mise à jour de Where Winds '
+                            'Meet : l’extension gratuite Jiangnan ouvre un Hangzhou de l’ère Song, '
+                            'ses canaux, 15 000 PNJ et une campagne d’horreur folklorique — avec '
+                            'une deuxième vague datée au 14 janvier.',
+                 'seo_desc': 'La plus grande extension de Where Winds Meet, Jiangnan, sort '
+                             'gratuitement le 25 décembre 2026 avec Hangzhou, 15 000 PNJ, la '
+                             'campagne d’horreur Blood and Silk et plus de 100 heures '
+                             'd’exploration sur PC, PS5, Xbox et mobile.',
+                 'seo_title': 'Extension Jiangnan de Where Winds Meet : gratuite le 25 décembre, '
+                              'Hangzhou et Blood and Silk | GoPlayNova',
+                 'title': 'L’extension Jiangnan de Where Winds Meet arrive gratuitement le 25 '
+                          'décembre : Hangzhou, 15 000 PNJ et 100 heures'},
+          'pt': {'body': [('p',
+                           'A expansão Jiangnan de Where Winds Meet é a história free-to-play '
+                           'deste Natal. A NetEase Games e a Everstone Studio revelaram Jiangnan a '
+                           '1 de dezembro de 2026, detalharam-na no Beyond Showcase de 4 de '
+                           'dezembro e confirmaram a data essencial: lançamento mundial e gratuito '
+                           'a 25 de dezembro de 2026 (UTC) em PC, PlayStation 5, Xbox Series X|S, '
+                           'iOS e Android. O estúdio descreve-a como a maior expansão desde o '
+                           'lançamento do jogo, e os números confirmam: uma cidade inteira, duas '
+                           'campanhas no primeiro dia e uma segunda vaga já marcada para 14 de '
+                           'janeiro de 2027. Para fãs de jogos grátis online e jogos Android '
+                           'grátis, é a tendência a seguir: mundos enormes que não custam nada a '
+                           'entrar.'),
+                          ('h2', 'Hangzhou: uma cidade de água viva da era Song'),
+                          ('p',
+                           'Jiangnan terá três sub-regiões — Hangzhou primeiro, depois Gusu e '
+                           'Jinling — mais uma zona extra temática. Só Hangzhou abrange 12 bairros '
+                           'e mais de um milhão de metros quadrados junto a um Lago do Oeste de '
+                           'quase 1,2 milhões, rivalizando com a região de Kaifeng. A NetEase '
+                           'promete mais de 15.000 NPCs reativos, mais de 50 atividades regionais, '
+                           'centenas de barcos em canais em camadas e mais de 100 horas de '
+                           'exploração. A identidade visual foi criada com Tim Yip, designer de '
+                           'produção vencedor de Óscar por O Tigre e o Dragão, a partir de '
+                           'pinturas clássicas do Lago do Oeste e vilas de água na neblina.'),
+                          ('p',
+                           'Essa ambição de cidade viva distingue Jiangnan de um simples pacote de '
+                           'mapas. O novo sistema Web of Fate faz as decisões do jogador terem '
+                           'consequências além de uma missão, e a cidade pulsa dia e noite: '
+                           'mercados, ferries, artistas de rua e rotinas de bairro em vez de '
+                           'cenários vazios. Se gosta de descobrir detalhes em doses pequenas, os '
+                           'nossos {cat:hidden-object|jogos de objetos escondidos} e '
+                           '{game:mahjong-garden|Mahjong Garden} oferecem esse prazer '
+                           'instantaneamente no navegador, sem download.'),
+                          ('h2',
+                           'Duas campanhas no primeiro dia: Memories of Jiangnan e Blood and Silk'),
+                          ('p',
+                           'A história abre com Memories of Jiangnan, um novo capítulo principal '
+                           'ao ritmo diário de Hangzhou. Ao lado chega Blood and Silk, uma '
+                           'campanha de terror popular sobre um massacre de clã há vinte anos, '
+                           'tecida com lendas do bicho-da-seda em seis zonas. A Everstone '
+                           'chama-lhe o maior mapa de campanha do jogo e começa com um chefe de '
+                           'campo, Chen Zixi, que luta com um leque — depois do confronto, encarna '
+                           'a sua juventude para reviver o mistério. O Templo da Reflexão reaberto '
+                           'completa o conteúdo de lançamento.'),
+                          ('p',
+                           'Mistérios com terror estão em alta, da sobrevivência às aventuras de '
+                           'detetive, e Jiangnan mergulha neles com chuva, canais e velhos '
+                           'segredos. Os fãs desse ambiente podem aquecer com '
+                           '{game:escape-room-mysteries|Escape Room Mysteries} ou caçar lanternas '
+                           'à noite em {game:lantern-hunt-midnight-seek|Lantern Hunt: Midnight '
+                           'Seek}, dois jogos grátis online para qualquer telemóvel ou '
+                           'computador.'),
+                          ('h2', '14 de janeiro de 2027: o bastão Panlong e Into the Green'),
+                          ('p',
+                           'Jiangnan não é um patch, é um ano de conteúdo. A 14 de janeiro de 2027 '
+                           'chega o bastão Panlong: uma arma transformável, codesenhada com Yuen '
+                           'Woo-ping, lenda de ação de O Tigre e o Dragão, que alterna entre '
+                           'bastão sólido e bastão com corrente. No mesmo dia chega Into the '
+                           'Green, uma campanha numa floresta de bambu de 36 zonas ligadas, com '
+                           'combates no topo dos caules e design com o olho cinematográfico de Tim '
+                           'Yip. Mais tarde em 2027 confirmam-se colaborações com Detroit: Become '
+                           'Human, Kingdom Come: Deliverance II e The Blood of Dawnwalker, e '
+                           'seguir-se-ão Gusu e Jinling.'),
+                          ('p',
+                           'Um aviso honesto: a NetEase não esclareceu que nível ou progresso um '
+                           'jogador novo precisa para entrar em Jiangnan. Se começar do zero, use '
+                           'as festas para concluir os primeiros capítulos e estar pronto a 25 de '
+                           'dezembro. A expansão é grátis em todas as plataformas, exatamente onde '
+                           'os jogadores free-to-play querem a barreira.'),
+                          ('h2',
+                           'Porque esta expansão gratuita importa para os jogos grátis online'),
+                          ('p',
+                           'Jiangnan chega num mês em que o grátis e o navegador continuam a '
+                           'ganhar: saldos de Natal, presentes grátis no Fortnite e portais de '
+                           'jogo instantâneo apontam na mesma direção. Os jogadores esperam '
+                           'começar em segundos e pagar só se quiserem. Where Winds Meet aplica '
+                           'essa lógica em escala blockbuster — um mundo wuxia cinematográfico '
+                           'grátis em consola, PC e telemóvel — enquanto os jogos grátis online a '
+                           'aplicam no navegador, sem instalação. Os dois extremos do mercado '
+                           'partilham uma ideia: respeite o tempo e a carteira do jogador e ele '
+                           'fica.'),
+                          ('p',
+                           'Essa é também a filosofia da GoPlayNova: mais de 120 jogos grátis '
+                           'online de puzzles, mahjong, cartas, corridas e estratégia, jogáveis '
+                           'instantaneamente no telemóvel ou computador. Depois dos canais de '
+                           'Hangzhou, experimente uma partida rápida de '
+                           '{game:tower-defense-kingdom|Tower Defense Kingdom} ou leia os nossos '
+                           '{articles|últimos artigos de jogos} sobre as tendências de dezembro de '
+                           '2026.'),
+                          ('p', 'O que devem fazer os jogadores que regressam antes de 25 de dezembro? Terminem a história principal atual se puderem, libertem espaço no inventário para o equipamento novo e visitem os mercadores e escolas de artes marciais de Kaifeng para preparar a build para chefes de leque e duelos no topo do bambu. Como Jiangnan chega por etapas ao longo de 2027, não é preciso correr cada atividade no Natal: as mais de cinquenta atividades de Hangzhou, rotas de barco e histórias de bairro foram feitas para exploração calma, e a atualização de janeiro trará uma arma e uma campanha quando a primeira vaga assentar. Vivam o lançamento como uma viagem de férias e não uma corrida, e a cidade recompensará a paciência com cantos escondidos e segredos que os apressados perderão.'),
+ ('h2', 'Perguntas frequentes'),
+                          ('p',
+                           'Quando sai a expansão Jiangnan? A 25 de dezembro de 2026 (UTC), em '
+                           'todo o mundo, com Hangzhou, Memories of Jiangnan e Blood and Silk. É '
+                           'grátis? Sim, a NetEase confirmou Jiangnan grátis em PC, PS5, Xbox '
+                           'Series X|S, iOS e Android. O que chega a 14 de janeiro de 2027? O '
+                           'bastão Panlong e a campanha Into the Green na floresta de bambu. Qual '
+                           'o tamanho de Hangzhou? Doze bairros, mais de um milhão de metros '
+                           'quadrados, mais de 15.000 NPCs e mais de 100 horas de exploração '
+                           'prometidas. E depois? As regiões de Gusu e Jinling e três colaborações '
+                           'confirmadas em 2027.')],
+                 'excerpt': 'O dia de Natal traz a maior atualização de Where Winds Meet: a '
+                            'expansão gratuita Jiangnan abre uma Hangzhou da era Song com canais, '
+                            '15.000 NPCs e uma campanha de terror popular — com uma segunda vaga '
+                            'marcada para 14 de janeiro.',
+                 'seo_desc': 'A maior expansão de Where Winds Meet, Jiangnan, é lançada grátis a '
+                             '25 de dezembro de 2026 com Hangzhou, 15.000 NPCs, a campanha de '
+                             'terror Blood and Silk e mais de 100 horas de exploração em PC, PS5, '
+                             'Xbox e telemóvel.',
+                 'seo_title': 'Expansão Jiangnan de Where Winds Meet: grátis a 25 de dezembro, '
+                              'Hangzhou e Blood and Silk | GoPlayNova',
+                 'title': 'A expansão Jiangnan de Where Winds Meet chega grátis a 25 de dezembro: '
+                          'Hangzhou, 15.000 NPCs e 100 horas'}},
+ 'inline': 'where-winds-meet-jiangnan-leifeng-pagoda-west-lake-photo.webp',
+ 'inline_alt': {'ar': 'برج ليفنغ المضيء ليلا فوق البحيرة الغربية في هانغتشو، المدينة الحقيقية التي '
+                      'ألهمت توسعة جيانغنان',
+                'en': 'Leifeng Pagoda glowing at night above West Lake in Hangzhou, the real city '
+                      'that inspired the Jiangnan expansion',
+                'es': 'La pagoda Leifeng iluminada de noche sobre el Lago del Oeste en Hangzhou, '
+                      'la ciudad real que inspiró la expansión Jiangnan',
+                'fr': 'La pagode Leifeng illuminée la nuit au-dessus du lac de l’Ouest à Hangzhou, '
+                      'la ville réelle qui a inspiré l’extension Jiangnan',
+                'pt': 'A pagoda Leifeng iluminada à noite sobre o Lago do Oeste em Hangzhou, a '
+                      'cidade real que inspirou a expansão Jiangnan'},
+ 'inline_kind': 'real',
+ 'related': ['mahjong-garden',
+             'escape-room-mysteries',
+             'lantern-hunt-midnight-seek',
+             'tower-defense-kingdom'],
+ 'slug': 'where-winds-meet-jiangnan-expansion-december-25-2026'},
 {'slug': 'vampire-survivors-final-update-terraria-expansion-february-2027',
  'date': '2026-12-17',
  'hero': 'vampire-survivors-terraria-bran-castle-photo.webp',
