@@ -16,6 +16,813 @@
 #   {game:<slug>|<label>}  {cat:<slug>|<label>}  {articles|<label>}
 # Arabic copy is Fusha (owner order). No invented statistics or fake news.
 ARTICLES = [
+{'slug': 'vampire-survivors-final-update-terraria-expansion-february-2027',
+ 'date': '2026-12-17',
+ 'hero': 'vampire-survivors-terraria-bran-castle-photo.webp',
+ 'hero_kind': 'real',
+ 'inline': 'vampire-survivors-terraria-pixel-biomes-art.webp',
+ 'inline_kind': 'generated',
+ 'inline_alt': {'en': 'Original pixel-art illustration of a hero with orbiting magic weapons '
+                      'surrounded by friendly monsters across forest, desert, snow and lava biomes '
+                      'under a full moon',
+                'ar': 'رسم أصلي بفن البكسل لبطل تحيط به أسلحة سحرية دوارة ووحوش ودودة عبر بيئات '
+                      'الغابة والصحراء والثلج والحمم تحت قمر مكتمل',
+                'fr': 'Illustration originale en pixel art d’un héros entouré d’armes magiques en '
+                      'orbite et de monstres amicaux entre forêt, désert, neige et lave sous la '
+                      'pleine lune',
+                'es': 'Ilustración original en pixel art de un héroe con armas mágicas en órbita '
+                      'rodeado de monstruos amistosos entre bosque, desierto, nieve y lava bajo la '
+                      'luna llena',
+                'pt': 'Ilustração original em pixel art de um herói com armas mágicas em órbita '
+                      'cercado por monstros amigáveis entre floresta, deserto, neve e lava sob a '
+                      'lua cheia'},
+ 'related': ['monster-survivors', 'territory-io-arena', 'snake-arena', 'escape-room-mysteries'],
+ 'i18n': {'en': {'title': 'Vampire Survivors Final Update Is a Terraria Expansion Coming in '
+                          'February 2027 — and It Is Not Really the Last One',
+                 'seo_title': 'Vampire Survivors Final Update: Terraria Expansion, February 2027, '
+                              '30+ Characters and 80+ Weapons | GoPlayNova',
+                 'seo_desc': 'Poncle announced Vampire Survivors: Final Update, a paid Terraria '
+                             'crossover expansion for February 2027 with 30+ characters, 80+ '
+                             'weapons and 15 music tracks, plus the free 1.17 Biggus Discus update '
+                             'out now.',
+                 'excerpt': 'The joke writes itself: Vampire Survivors is getting a “Final Update” '
+                            'that is a Terraria crossover in February 2027, with more than 30 '
+                            'characters and 80 weapons — and three more releases are planned after '
+                            'it.',
+                 'body': [('p',
+                           'The Vampire Survivors Final Update is real, it is a Terraria '
+                           'expansion, and it is not final at all. On 15 December 2026, to mark '
+                           'the game’s fifth anniversary, developer poncle announced that version '
+                           '1.18 — literally named Final Update — will bring Terraria’s world, '
+                           'characters and weapons into Vampire Survivors in February 2027. It is '
+                           'a paid expansion, although poncle promises it will cost, in its own '
+                           'words, little money as usual; no exact price or February day has been '
+                           'announced yet. For fans of free online games and survivors-like arena '
+                           'games, this is one of the biggest indie announcements of the month.'),
+                          ('p',
+                           'The name is a loving joke at Terraria’s expense. Re-Logic’s sandbox '
+                           'classic became famous for announcing “final” updates and then '
+                           'continuing for years, so poncle borrowed the gag — and then, in the '
+                           'same announcement, published an honest end-of-life plan called the '
+                           'Final Roadmap. Final Update comes first, then three more releases '
+                           'through 2027. Better still, you do not have to wait until February to '
+                           'play something new: the free 1.17 update, Biggus Discus, and official '
+                           'Steam Workshop mod support both went live on 15 December.'),
+                          ('h2',
+                           'What is inside the Terraria expansion: 30+ characters and 80+ weapons'),
+                          ('p',
+                           'According to poncle’s announcement and trailer, Final Update adds more '
+                           'than 30 new characters drawn from Terraria’s townsfolk and heroes, '
+                           'more than 80 new weapons and evolutions, 15 new music tracks, and '
+                           'monstrous bosses. Early reports name familiar Terraria faces '
+                           'reimagined as survivors, each with their own stat twists, and '
+                           'legendary weapons such as the Meowmere and the Stardust Dragon Staff '
+                           'among the arsenal. For a game whose whole joy is discovering how '
+                           'weapons combine and evolve, 80 additions is not a small DLC — it is '
+                           'close to a second game hiding inside the first.'),
+                          ('p',
+                           'The stage itself may be the cleverest part. Reports describe an '
+                           'ever-changing Terraria world that runs from the forest down through '
+                           'jungles, deserts, snowfields and caverns to the Underworld, with both '
+                           'the position of the biomes and the terrain inside them reshuffling '
+                           'between runs. Exploration plays a major role this time: biome souls, '
+                           'rebuilding houses, and pushing deeper into dangerous layers all feed '
+                           'the run. That matters because Vampire Survivors stages are usually '
+                           'open arenas; a world that rearranges itself and rewards exploration '
+                           'gives veteran players a reason to learn the map again instead of '
+                           'walking in circles.'),
+                          ('h2', 'Why this crossover makes perfect sense for both games'),
+                          ('p',
+                           'Vampire Survivors and Terraria are cousins. Both are pixel-art games '
+                           'built by small teams that became enormous through word of mouth, both '
+                           'reward obsessive collection, and both turned “one more run” into a '
+                           'lifestyle. Vampire Survivors is a $4.99 game made largely by one '
+                           'developer that went on to win Best Game at the BAFTA Games Awards in '
+                           '2023 and still sits at about 98 percent positive reviews on Steam. '
+                           'Terraria, meanwhile, is the sandbox that refused to end. Putting '
+                           'Terraria’s biomes, bosses and loot inside the survivors formula is the '
+                           'rare crossover where each game genuinely understands the other.'),
+                          ('p',
+                           'It also explains the survivors-like boom that followed. After Vampire '
+                           'Survivors, a whole genre of auto-attacking arena games spread across '
+                           'PC, Android and browser portals, because the formula is perfect for '
+                           'short sessions: move, dodge, collect gems, choose an upgrade, and '
+                           'watch your build melt a screen full of monsters. You can feel that '
+                           'same loop right now in our {game:monster-survivors|Monster Survivors}, '
+                           'a free browser take on the genre with weapon evolutions and a '
+                           'ten-minute survival run, or browse the wider {cat:arcade|free arcade '
+                           'games} category for arena and territory battles.'),
+                          ('h2', 'Free now: update 1.17 Biggus Discus and Steam Workshop mods'),
+                          ('p',
+                           'The February expansion is the headline, but the free update is the '
+                           'gift. Version 1.17, Biggus Discus, launched on 15 December with four '
+                           'new characters, three new weapons, three new Darkanas and a new stage, '
+                           'available to every owner at no cost. If you have not played in months, '
+                           'this is the perfect excuse to reinstall: your old builds still work, '
+                           'and the new weapons slot into the evolution hunt immediately. Poncle '
+                           'also confirmed that cross-save is coming to PlayStation 4 and '
+                           'PlayStation 5, although no date was given and some paperwork remains.'),
+                          ('p',
+                           'The other big change is official mod support on PC through the Steam '
+                           'Workshop, starting with custom characters. Subscribe to a community '
+                           'character and it appears in your game, which opens the door to years '
+                           'of fan-made survivors long after poncle stops. For a game that began '
+                           'as a tiny solo project, handing the keys to the community is exactly '
+                           'the right ending. It mirrors what browser games have always done well: '
+                           'anyone can build something small, share a link, and find an audience — '
+                           'the same spirit behind our {articles|articles section} tracking indie '
+                           'trends every day.'),
+                          ('h2',
+                           'The Final Roadmap: Pyroclasm, a fourth expansion and Final Flight'),
+                          ('p',
+                           'After Final Update in February 2027, the roadmap continues with '
+                           'version 1.19, Pyroclasm, which completes the Pickup cycle, then '
+                           'version 1.20, a fourth original poncle expansion, and finally version '
+                           '1.21, Final Flight, which closes the Recycled and Darkanas cycles. '
+                           'Poncle says it aims to finish ideally by the end of 2027, with nothing '
+                           'planned after that. Read that wording carefully: February is set, '
+                           'everything after it is an aim, not a promise, and indie schedules '
+                           'slip. But even the plan itself is refreshing — most live games never '
+                           'tell players when the end is coming.'),
+                          ('p',
+                           'Platform timing needs one honest caveat. Announcement coverage lists '
+                           'the expansion for PC, PlayStation, Xbox, Nintendo Switch, Android and '
+                           'iOS, while the Steam store page currently shows Windows and Mac; '
+                           'poncle has not confirmed whether every platform launches on the same '
+                           'February day. Check your own store page before assuming a date, and '
+                           'treat any exact price you see before poncle announces one as a '
+                           'placeholder. The base game remains cheap and frequently discounted, so '
+                           'new players can start now and be ready when Terraria arrives.'),
+                          ('h2', 'What to play while you wait for February 2027'),
+                          ('p',
+                           'Two months is a long time in survivors years. If the announcement put '
+                           'you in the mood, start with the free 1.17 content, then try the genre '
+                           'in your browser: {game:monster-survivors|Monster Survivors} for the '
+                           'classic gem-collecting arena loop, '
+                           '{game:territory-io-arena|Territory.io Arena} for claiming ground '
+                           'against rival bots, and {game:snake-arena|Snake Arena} for '
+                           'grow-and-trap arena tension. All of them are free online games that '
+                           'start in seconds with no download, which is exactly how Vampire '
+                           'Survivors itself first spread — one link, one run, and suddenly it is '
+                           'midnight.'),
+                          ('h2', 'Vampire Survivors Final Update: frequently asked questions'),
+                          ('h3', 'When does Vampire Survivors: Final Update release?'),
+                          ('p',
+                           'The Terraria crossover expansion is announced for February 2027. '
+                           'Poncle has not given an exact day yet, so any specific February date '
+                           'you see elsewhere is unconfirmed.'),
+                          ('h3', 'Is Final Update really the last Vampire Survivors update?'),
+                          ('p',
+                           'No. It is a joke name borrowed from Terraria’s history of “final” '
+                           'updates. Poncle’s Final Roadmap plans three more releases after it — '
+                           'Pyroclasm, a fourth expansion and Final Flight — ideally finished by '
+                           'the end of 2027.'),
+                          ('h3', 'How much will the Terraria expansion cost?'),
+                          ('p',
+                           'Poncle says it will cost little money, as usual, but no price has been '
+                           'announced. The base game costs $4.99 and is often discounted, and the '
+                           '1.17 Biggus Discus update released on 15 December is completely free.'),
+                          ('h3', 'What does Final Update add to the game?'),
+                          ('p',
+                           'More than 30 Terraria characters, more than 80 weapons and evolutions, '
+                           '15 music tracks, monstrous bosses, and an ever-changing stage running '
+                           'from the forest to the Underworld whose biomes reshuffle between '
+                           'runs.')]},
+          'ar': {'title': 'تحديث Vampire Survivors الأخير توسعة من عالم Terraria تصل في فبراير '
+                          '2027 — وليس الأخير فعلا',
+                 'seo_title': 'تحديث Vampire Survivors الأخير: توسعة Terraria في فبراير 2027 وأكثر '
+                              'من 30 شخصية و80 سلاحا | GoPlayNova',
+                 'seo_desc': 'أعلنت poncle عن تحديث Vampire Survivors الأخير، توسعة مدفوعة من عالم '
+                             'Terraria تصل في فبراير 2027 مع أكثر من 30 شخصية و80 سلاحا و15 مقطعا '
+                             'موسيقيا، إضافة إلى تحديث 1.17 المجاني المتاح الآن.',
+                 'excerpt': 'النكتة تكتب نفسها: لعبة Vampire Survivors تحصل على «تحديث أخير» هو '
+                            'توسعة من عالم Terraria في فبراير 2027، مع أكثر من 30 شخصية و80 سلاحا '
+                            '— وثلاثة إصدارات أخرى مخططة بعده.',
+                 'body': [('p',
+                           'تحديث Vampire Survivors الأخير حقيقي، وهو توسعة من عالم Terraria، وليس '
+                           'أخيرا على الإطلاق. ففي 15 ديسمبر 2026، احتفالا بالذكرى الخامسة للعبة، '
+                           'أعلن المطور poncle أن الإصدار 1.18 — واسمه حرفيا «التحديث الأخير» — '
+                           'سيجلب عالم Terraria وشخصياتها وأسلحتها إلى Vampire Survivors في فبراير '
+                           '2027. التوسعة مدفوعة، لكن poncle يعد بأنها ستكلف، على حد تعبيره، مبلغا '
+                           'صغيرا كالمعتاد؛ ولم يُعلن بعد عن سعر دقيق ولا عن يوم محدد في فبراير. '
+                           'وبالنسبة إلى محبي ألعاب أونلاين مجانية وألعاب ساحات النجاة، هذا من '
+                           'أكبر إعلانات الألعاب المستقلة هذا الشهر.'),
+                          ('p',
+                           'الاسم نكتة محبة على حساب Terraria. فقد اشتهرت لعبة الرمل الكلاسيكية من '
+                           'Re-Logic بإعلان تحديثات «أخيرة» ثم الاستمرار لسنوات، فاستعار poncle '
+                           'النكتة — ثم نشر في الإعلان نفسه خطة صادقة لنهاية عمر اللعبة سماها '
+                           '«خارطة الطريق الأخيرة». التحديث الأخير يأتي أولا، ثم ثلاثة إصدارات '
+                           'أخرى خلال 2027. والأجمل أنك لست مضطرا إلى انتظار فبراير للعب شيء جديد: '
+                           'فالتحديث المجاني 1.17 المسمى Biggus Discus ودعم التعديلات الرسمي عبر '
+                           'Steam Workshop انطلقا معا في 15 ديسمبر.'),
+                          ('h2', 'ماذا تضم توسعة Terraria: أكثر من 30 شخصية و80 سلاحا'),
+                          ('p',
+                           'بحسب إعلان poncle والمقطع الدعائي، يضيف التحديث الأخير أكثر من 30 '
+                           'شخصية جديدة مستوحاة من سكان Terraria وأبطالها، وأكثر من 80 سلاحا '
+                           'وتطورا جديدا، و15 مقطعا موسيقيا جديدا، وزعماء وحوشا ضخمة. وتذكر '
+                           'التقارير الأولى وجوها مألوفة من Terraria أعيد تصورها ناجين، لكل منهم '
+                           'لمسات إحصائية خاصة، وأسلحة أسطورية مثل Meowmere وعصا تنين النجوم ضمن '
+                           'الترسانة. وبالنسبة إلى لعبة متعتها كلها في اكتشاف كيفية اجتماع الأسلحة '
+                           'وتطورها، فإن 80 إضافة ليست محتوى إضافيا صغيرا — بل تكاد تكون لعبة '
+                           'ثانية مختبئة داخل الأولى.'),
+                          ('p',
+                           'قد تكون المرحلة نفسها أذكى جزء. فالتقارير تصف عالم Terraria متغيرا '
+                           'باستمرار يمتد من الغابة عبر الأدغال والصحاري وحقول الثلج والكهوف إلى '
+                           'العالم السفلي، مع إعادة خلط مواقع البيئات والتضاريس داخلها بين كل جولة '
+                           'وأخرى. الاستكشاف يلعب دورا رئيسيا هذه المرة: أرواح البيئات، وإعادة '
+                           'بناء البيوت، والتعمق في الطبقات الخطرة، كلها تغذي الجولة. وهذا مهم لأن '
+                           'مراحل Vampire Survivors عادة ساحات مفتوحة؛ فعالم يعيد ترتيب نفسه '
+                           'ويكافئ الاستكشاف يمنح اللاعبين المخضرمين سببا لتعلم الخريطة من جديد '
+                           'بدل الدوران في حلقات.'),
+                          ('h2', 'لماذا ينجح هذا التعاون تماما للعبتين معا'),
+                          ('p',
+                           'لعبتا Vampire Survivors وTerraria ابنتا عم. كلتاهما لعبة بفن البكسل '
+                           'بناها فريق صغير وصارت ضخمة بالكلام الشفهي، وكلتاهما تكافئ الجمع '
+                           'المهووس، وكلتاهما حولت «جولة أخرى واحدة» إلى أسلوب حياة. لعبة Vampire '
+                           'Survivors ثمنها 4.99 دولار وبناها في معظمها مطور واحد، ثم فازت بجائزة '
+                           'أفضل لعبة في جوائز BAFTA للألعاب سنة 2023، وما تزال عند نحو 98 بالمئة '
+                           'تقييمات إيجابية على Steam. أما Terraria فهي لعبة الرمل التي رفضت أن '
+                           'تنتهي. ووضع بيئات Terraria وزعمائها وغنائمها داخل وصفة النجاة هو '
+                           'التعاون النادر الذي تفهم فيه كل لعبة الأخرى حقا.'),
+                          ('p',
+                           'هذا يفسر أيضا ازدهار ألعاب النجاة التي تلتها. فبعد Vampire Survivors '
+                           'انتشر نوع كامل من ألعاب الساحات ذات الهجوم التلقائي عبر الحاسوب '
+                           'وأندرويد وبوابات المتصفح، لأن الوصفة مثالية للجلسات القصيرة: تحرك، '
+                           'وتفادَ، واجمع الجواهر، واختر ترقية، وشاهد بنيتك تذيب شاشة مليئة '
+                           'بالوحوش. تستطيع أن تشعر بالحلقة نفسها الآن في لعبتنا '
+                           '{game:monster-survivors|Monster Survivors}، نسخة متصفح مجانية من النوع '
+                           'مع تطورات أسلحة وجولة نجاة من عشر دقائق، أو تصفح قسم {cat:arcade|ألعاب '
+                           'أركيد مجانية} الأوسع لمعارك الساحات والأراضي.'),
+                          ('h2', 'مجاني الآن: تحديث 1.17 Biggus Discus وتعديلات Steam Workshop'),
+                          ('p',
+                           'توسعة فبراير هي العنوان، لكن التحديث المجاني هو الهدية. فقد انطلق '
+                           'الإصدار 1.17 المسمى Biggus Discus في 15 ديسمبر مع أربع شخصيات جديدة '
+                           'وثلاثة أسلحة جديدة وثلاثة Darkanas جديدة ومرحلة جديدة، متاحا لكل مالك '
+                           'بلا مقابل. إذا لم تلعب منذ أشهر فهذه ذريعة مثالية لإعادة التثبيت: '
+                           'بنياتك القديمة ما تزال تعمل، والأسلحة الجديدة تدخل مطاردة التطور فورا. '
+                           'وأكد poncle أيضا أن الحفظ المشترك قادم إلى PlayStation 4 وPlayStation '
+                           '5، وإن لم يُذكر تاريخ وبقيت بعض الإجراءات.'),
+                          ('p',
+                           'التغيير الكبير الآخر هو دعم التعديلات الرسمي على الحاسوب عبر Steam '
+                           'Workshop، بدءا بالشخصيات المصنوعة من المجتمع. اشترك في شخصية من صنع '
+                           'اللاعبين فتظهر في لعبتك، ما يفتح الباب لسنوات من الناجين من صنع '
+                           'المعجبين بعد توقف poncle بوقت طويل. وبالنسبة إلى لعبة بدأت مشروعا '
+                           'فرديا صغيرا، تسليم المفاتيح للمجتمع هو النهاية الصحيحة تماما. وهو يشبه '
+                           'ما أجادته ألعاب المتصفح دائما: أي شخص يستطيع بناء شيء صغير ومشاركة '
+                           'رابط والعثور على جمهور — الروح نفسها خلف قسم {articles|المقالات} لدينا '
+                           'الذي يتابع اتجاهات الألعاب المستقلة كل يوم.'),
+                          ('h2', 'خارطة الطريق الأخيرة: Pyroclasm وتوسعة رابعة وFinal Flight'),
+                          ('p',
+                           'بعد التحديث الأخير في فبراير 2027 تستمر خارطة الطريق بالإصدار 1.19 '
+                           'المسمى Pyroclasm الذي يكمل دورة الالتقاط، ثم الإصدار 1.20 وهو توسعة '
+                           'أصلية رابعة من poncle، وأخيرا الإصدار 1.21 المسمى Final Flight الذي '
+                           'يغلق دورتي Recycled وDarkanas. يقول poncle إنه يهدف إلى الانتهاء بحلول '
+                           'نهاية 2027 في الحالة المثالية، ولا شيء مخططا بعد ذلك. اقرأ الصياغة '
+                           'بعناية: فبراير مؤكد، وكل ما بعده هدف لا وعد، وجداول الألعاب المستقلة '
+                           'تنزلق. لكن الخطة نفسها منعشة — فمعظم الألعاب الحية لا تخبر لاعبيها '
+                           'أبدا متى تقترب النهاية.'),
+                          ('p',
+                           'توقيت المنصات يحتاج تحفظا صادقا واحدا. فتغطية الإعلان تذكر التوسعة '
+                           'للحاسوب وPlayStation وXbox وNintendo Switch وأندرويد وiOS، بينما صفحة '
+                           'متجر Steam تظهر حاليا Windows وMac؛ ولم يؤكد poncle ما إذا كانت كل '
+                           'المنصات تنطلق في يوم فبراير نفسه. تحقق من صفحة متجرك قبل افتراض تاريخ، '
+                           'وعامل أي سعر دقيق تراه قبل إعلان poncle بوصفه رقما مؤقتا. اللعبة '
+                           'الأساسية ما تزال رخيصة وكثيرة التخفيض، فيستطيع اللاعبون الجدد البدء '
+                           'الآن والاستعداد لوصول Terraria.'),
+                          ('h2', 'ماذا تلعب أثناء انتظار فبراير 2027'),
+                          ('p',
+                           'شهران وقت طويل بمعايير ألعاب النجاة. إذا وضعك الإعلان في المزاج، ابدأ '
+                           'بمحتوى 1.17 المجاني، ثم جرب النوع في متصفحك: '
+                           '{game:monster-survivors|Monster Survivors} لحلقة ساحة جمع الجواهر '
+                           'الكلاسيكية، و{game:territory-io-arena|Territory.io Arena} لاحتلال '
+                           'الأرض ضد روبوتات منافسة، و{game:snake-arena|Snake Arena} لتوتر النمو '
+                           'والإيقاع في الساحة. كلها ألعاب أونلاين مجانية تبدأ في ثوان بلا تحميل، '
+                           'وهي بالضبط الطريقة التي انتشرت بها Vampire Survivors نفسها أول مرة — '
+                           'رابط واحد وجولة واحدة، وفجأة صار الوقت منتصف الليل.'),
+                          ('h2', 'تحديث Vampire Survivors الأخير: أسئلة شائعة'),
+                          ('h3', 'متى يصدر تحديث Vampire Survivors الأخير؟'),
+                          ('p',
+                           'توسعة التعاون مع Terraria معلنة لشهر فبراير 2027. لم يذكر poncle يوما '
+                           'محددا بعد، فأي تاريخ دقيق في فبراير تراه في مكان آخر غير مؤكد.'),
+                          ('h3', 'هل التحديث الأخير هو فعلا آخر تحديثات Vampire Survivors؟'),
+                          ('p',
+                           'لا. إنه اسم نكتة مستعار من تاريخ تحديثات Terraria «الأخيرة». خارطة '
+                           'طريق poncle الأخيرة تخطط لثلاثة إصدارات بعده — Pyroclasm وتوسعة رابعة '
+                           'وFinal Flight — تنتهي في الحالة المثالية بحلول نهاية 2027.'),
+                          ('h3', 'كم ستكلف توسعة Terraria؟'),
+                          ('p',
+                           'يقول poncle إنها ستكلف مبلغا صغيرا كالمعتاد، لكن لم يُعلن عن سعر. '
+                           'اللعبة الأساسية ثمنها 4.99 دولار وكثيرا ما تُخفّض، وتحديث 1.17 Biggus '
+                           'Discus الصادر في 15 ديسمبر مجاني تماما.'),
+                          ('h3', 'ماذا يضيف التحديث الأخير إلى اللعبة؟'),
+                          ('p',
+                           'أكثر من 30 شخصية من Terraria، وأكثر من 80 سلاحا وتطورا، و15 مقطعا '
+                           'موسيقيا، وزعماء وحوشا، ومرحلة متغيرة باستمرار تمتد من الغابة إلى '
+                           'العالم السفلي وتعيد خلط بيئاتها بين الجولات.')]},
+          'fr': {'title': 'La « Final Update » de Vampire Survivors est une extension Terraria '
+                          'prévue en février 2027 — et ce n’est pas vraiment la dernière',
+                 'seo_title': 'Vampire Survivors Final Update : extension Terraria en février '
+                              '2027, plus de 30 personnages et 80 armes | GoPlayNova',
+                 'seo_desc': 'Poncle a annoncé Vampire Survivors: Final Update, une extension '
+                             'payante crossover avec Terraria pour février 2027, avec plus de 30 '
+                             'personnages, plus de 80 armes et 15 musiques, plus la mise à jour '
+                             'gratuite 1.17 Biggus Discus déjà disponible.',
+                 'excerpt': 'La blague s’écrit toute seule : Vampire Survivors reçoit une « Final '
+                            'Update » qui est un crossover Terraria en février 2027, avec plus de '
+                            '30 personnages et 80 armes — et trois autres sorties sont prévues '
+                            'après.',
+                 'body': [('p',
+                           'La Final Update de Vampire Survivors est réelle, c’est une extension '
+                           'Terraria, et elle n’a rien de finale. Le 15 décembre 2026, pour '
+                           'marquer le cinquième anniversaire du jeu, le développeur poncle a '
+                           'annoncé que la version 1.18 — littéralement nommée Final Update — '
+                           'apportera le monde, les personnages et les armes de Terraria dans '
+                           'Vampire Survivors en février 2027. C’est une extension payante, même '
+                           'si poncle promet qu’elle coûtera, selon ses propres mots, peu d’argent '
+                           'comme d’habitude ; aucun prix exact ni jour précis de février n’a '
+                           'encore été annoncé. Pour les amateurs de jeux en ligne gratuits et de '
+                           'jeux d’arène type survivors, c’est l’une des plus grandes annonces '
+                           'indépendantes du mois.'),
+                          ('p',
+                           'Le nom est une blague affectueuse aux dépens de Terraria. Le classique '
+                           'bac à sable de Re-Logic est devenu célèbre pour annoncer des mises à '
+                           'jour « finales » puis continuer pendant des années, alors poncle a '
+                           'emprunté la blague — puis, dans la même annonce, publié un plan de fin '
+                           'de vie honnête appelé la Final Roadmap. La Final Update vient d’abord, '
+                           'puis trois autres sorties au cours de 2027. Mieux encore, vous n’avez '
+                           'pas à attendre février pour jouer à quelque chose de nouveau : la mise '
+                           'à jour gratuite 1.17, Biggus Discus, et le support officiel des mods '
+                           'via le Steam Workshop sont tous deux sortis le 15 décembre.'),
+                          ('h2',
+                           'Dans l’extension Terraria : plus de 30 personnages et plus de 80 '
+                           'armes'),
+                          ('p',
+                           'Selon l’annonce et la bande-annonce de poncle, la Final Update ajoute '
+                           'plus de 30 nouveaux personnages tirés des habitants et héros de '
+                           'Terraria, plus de 80 nouvelles armes et évolutions, 15 nouveaux '
+                           'morceaux de musique et des boss monstrueux. Les premiers reportages '
+                           'citent des visages familiers de Terraria réinventés en survivants, '
+                           'chacun avec ses propres variations de statistiques, et des armes '
+                           'légendaires comme la Meowmere et le bâton du dragon de poussière '
+                           'd’étoiles dans l’arsenal. Pour un jeu dont tout le plaisir consiste à '
+                           'découvrir comment les armes se combinent et évoluent, 80 ajouts ne '
+                           'sont pas un petit DLC — c’est presque un deuxième jeu caché dans le '
+                           'premier.'),
+                          ('p',
+                           'Le niveau lui-même est peut-être la partie la plus maligne. Les '
+                           'reportages décrivent un monde Terraria en changement permanent qui va '
+                           'de la forêt aux jungles, déserts, champs de neige et cavernes '
+                           'jusqu’aux Enfers, avec la position des biomes et le terrain à '
+                           'l’intérieur qui se remélangent entre les parties. L’exploration joue '
+                           'cette fois un rôle majeur : âmes des biomes, reconstruction des '
+                           'maisons et descente dans les couches dangereuses nourrissent la '
+                           'partie. Cela compte parce que les niveaux de Vampire Survivors sont '
+                           'd’habitude des arènes ouvertes ; un monde qui se réorganise et '
+                           'récompense l’exploration donne aux vétérans une raison de réapprendre '
+                           'la carte au lieu de tourner en rond.'),
+                          ('h2', 'Pourquoi ce crossover est parfait pour les deux jeux'),
+                          ('p',
+                           'Vampire Survivors et Terraria sont cousins. Ce sont deux jeux en pixel '
+                           'art créés par de petites équipes devenus énormes par le '
+                           'bouche-à-oreille, tous deux récompensent la collection obsessionnelle, '
+                           'et tous deux ont transformé « encore une partie » en mode de vie. '
+                           'Vampire Survivors est un jeu à 4,99 dollars créé en grande partie par '
+                           'un seul développeur, qui a remporté le prix du meilleur jeu aux BAFTA '
+                           'Games Awards en 2023 et reste à environ 98 pour cent d’avis positifs '
+                           'sur Steam. Terraria, de son côté, est le bac à sable qui a refusé de '
+                           'se terminer. Mettre les biomes, les boss et le butin de Terraria dans '
+                           'la formule survivors, c’est le rare crossover où chaque jeu comprend '
+                           'vraiment l’autre.'),
+                          ('p',
+                           'Cela explique aussi l’essor des jeux type survivors qui a suivi. Après '
+                           'Vampire Survivors, tout un genre de jeux d’arène à attaque automatique '
+                           's’est répandu sur PC, Android et les portails de navigateur, parce que '
+                           'la formule est parfaite pour les sessions courtes : bouger, esquiver, '
+                           'ramasser des gemmes, choisir une amélioration et regarder votre build '
+                           'fondre un écran plein de monstres. Vous pouvez ressentir cette même '
+                           'boucle dès maintenant dans notre {game:monster-survivors|Monster '
+                           'Survivors}, une version navigateur gratuite du genre avec évolutions '
+                           'd’armes et partie de survie de dix minutes, ou parcourir la catégorie '
+                           'plus large des {cat:arcade|jeux d’arcade gratuits} pour des batailles '
+                           'd’arène et de territoire.'),
+                          ('h2',
+                           'Gratuit dès maintenant : mise à jour 1.17 Biggus Discus et mods Steam '
+                           'Workshop'),
+                          ('p',
+                           'L’extension de février est le titre, mais la mise à jour gratuite est '
+                           'le cadeau. La version 1.17, Biggus Discus, est sortie le 15 décembre '
+                           'avec quatre nouveaux personnages, trois nouvelles armes, trois '
+                           'nouveaux Darkanas et un nouveau niveau, disponible gratuitement pour '
+                           'chaque propriétaire. Si vous n’avez pas joué depuis des mois, c’est '
+                           'l’excuse parfaite pour réinstaller : vos anciens builds fonctionnent '
+                           'toujours, et les nouvelles armes entrent immédiatement dans la chasse '
+                           'aux évolutions. Poncle a aussi confirmé que la sauvegarde croisée '
+                           'arrive sur PlayStation 4 et PlayStation 5, même si aucune date n’a été '
+                           'donnée et qu’il reste des formalités.'),
+                          ('p',
+                           'L’autre grand changement est le support officiel des mods sur PC via '
+                           'le Steam Workshop, en commençant par les personnages personnalisés. '
+                           'Abonnez-vous à un personnage de la communauté et il apparaît dans '
+                           'votre jeu, ce qui ouvre la porte à des années de survivants créés par '
+                           'les fans bien après l’arrêt de poncle. Pour un jeu né comme un '
+                           'minuscule projet solo, remettre les clés à la communauté est '
+                           'exactement la bonne fin. Cela reflète ce que les jeux de navigateur '
+                           'ont toujours bien fait : n’importe qui peut construire quelque chose '
+                           'de petit, partager un lien et trouver un public — le même esprit '
+                           'derrière notre {articles|section articles} qui suit chaque jour les '
+                           'tendances indépendantes.'),
+                          ('h2',
+                           'La Final Roadmap : Pyroclasm, une quatrième extension et Final Flight'),
+                          ('p',
+                           'Après la Final Update en février 2027, la feuille de route continue '
+                           'avec la version 1.19, Pyroclasm, qui complète le cycle des ramassages, '
+                           'puis la version 1.20, une quatrième extension originale de poncle, et '
+                           'enfin la version 1.21, Final Flight, qui ferme les cycles Recycled et '
+                           'Darkanas. Poncle dit viser une fin idéalement d’ici la fin de 2027, '
+                           'avec rien de prévu après. Lisez cette formulation avec attention : '
+                           'février est fixé, tout ce qui suit est un objectif, pas une promesse, '
+                           'et les calendriers indépendants glissent. Mais le plan lui-même est '
+                           'rafraîchissant — la plupart des jeux en service ne disent jamais aux '
+                           'joueurs quand la fin approche.'),
+                          ('p',
+                           'Le calendrier des plateformes demande une réserve honnête. La '
+                           'couverture de l’annonce cite l’extension pour PC, PlayStation, Xbox, '
+                           'Nintendo Switch, Android et iOS, tandis que la page Steam affiche '
+                           'actuellement Windows et Mac ; poncle n’a pas confirmé si toutes les '
+                           'plateformes sortiront le même jour de février. Vérifiez la page de '
+                           'votre propre boutique avant de supposer une date, et considérez tout '
+                           'prix exact vu avant l’annonce de poncle comme provisoire. Le jeu de '
+                           'base reste bon marché et souvent en promotion, donc les nouveaux '
+                           'joueurs peuvent commencer maintenant et être prêts quand Terraria '
+                           'arrivera.'),
+                          ('h2', 'À quoi jouer en attendant février 2027'),
+                          ('p',
+                           'Deux mois, c’est long en années survivors. Si l’annonce vous a mis '
+                           'dans l’ambiance, commencez par le contenu gratuit 1.17, puis essayez '
+                           'le genre dans votre navigateur : {game:monster-survivors|Monster '
+                           'Survivors} pour la boucle classique d’arène à ramassage de gemmes, '
+                           '{game:territory-io-arena|Territory.io Arena} pour conquérir du terrain '
+                           'contre des robots rivaux, et {game:snake-arena|Snake Arena} pour la '
+                           'tension grandir-et-pièger en arène. Ce sont tous des jeux en ligne '
+                           'gratuits qui démarrent en quelques secondes sans téléchargement, '
+                           'exactement comme Vampire Survivors lui-même s’est d’abord répandu — un '
+                           'lien, une partie, et soudain il est minuit.'),
+                          ('h2', 'Vampire Survivors Final Update : questions fréquentes'),
+                          ('h3', 'Quand sort Vampire Survivors: Final Update ?'),
+                          ('p',
+                           'L’extension crossover avec Terraria est annoncée pour février 2027. '
+                           'Poncle n’a pas encore donné de jour exact, donc toute date précise de '
+                           'février vue ailleurs n’est pas confirmée.'),
+                          ('h3',
+                           'La Final Update est-elle vraiment la dernière mise à jour de Vampire '
+                           'Survivors ?'),
+                          ('p',
+                           'Non. C’est un nom de blague emprunté à l’histoire des mises à jour « '
+                           'finales » de Terraria. La Final Roadmap de poncle prévoit trois autres '
+                           'sorties après elle — Pyroclasm, une quatrième extension et Final '
+                           'Flight — idéalement terminées d’ici la fin de 2027.'),
+                          ('h3', 'Combien coûtera l’extension Terraria ?'),
+                          ('p',
+                           'Poncle dit qu’elle coûtera peu d’argent, comme d’habitude, mais aucun '
+                           'prix n’a été annoncé. Le jeu de base coûte 4,99 dollars et est souvent '
+                           'en promotion, et la mise à jour 1.17 Biggus Discus sortie le 15 '
+                           'décembre est entièrement gratuite.'),
+                          ('h3', 'Qu’ajoute la Final Update au jeu ?'),
+                          ('p',
+                           'Plus de 30 personnages de Terraria, plus de 80 armes et évolutions, 15 '
+                           'morceaux de musique, des boss monstrueux et un niveau en changement '
+                           'permanent allant de la forêt aux Enfers, dont les biomes se '
+                           'remélangent entre les parties.')]},
+          'es': {'title': 'La «Final Update» de Vampire Survivors es una expansión de Terraria que '
+                          'llega en febrero de 2027 — y no es realmente la última',
+                 'seo_title': 'Vampire Survivors Final Update: expansión de Terraria en febrero de '
+                              '2027, más de 30 personajes y 80 armas | GoPlayNova',
+                 'seo_desc': 'Poncle anunció Vampire Survivors: Final Update, una expansión de '
+                             'pago crossover con Terraria para febrero de 2027 con más de 30 '
+                             'personajes, más de 80 armas y 15 temas musicales, además de la '
+                             'actualización gratuita 1.17 Biggus Discus ya disponible.',
+                 'excerpt': 'La broma se escribe sola: Vampire Survivors recibe una «Final Update» '
+                            'que es un crossover con Terraria en febrero de 2027, con más de 30 '
+                            'personajes y 80 armas — y hay tres lanzamientos más previstos '
+                            'después.',
+                 'body': [('p',
+                           'La Final Update de Vampire Survivors es real, es una expansión de '
+                           'Terraria y no es final en absoluto. El 15 de diciembre de 2026, para '
+                           'celebrar el quinto aniversario del juego, el desarrollador poncle '
+                           'anunció que la versión 1.18 — llamada literalmente Final Update — '
+                           'traerá el mundo, los personajes y las armas de Terraria a Vampire '
+                           'Survivors en febrero de 2027. Es una expansión de pago, aunque poncle '
+                           'promete que costará, en sus propias palabras, poco dinero como '
+                           'siempre; aún no se ha anunciado un precio exacto ni un día concreto de '
+                           'febrero. Para los fans de los juegos gratis online y de los juegos de '
+                           'arena tipo survivors, es uno de los anuncios indie más grandes del '
+                           'mes.'),
+                          ('p',
+                           'El nombre es una broma cariñosa a costa de Terraria. El clásico '
+                           'sandbox de Re-Logic se hizo famoso por anunciar actualizaciones '
+                           '«finales» y seguir durante años, así que poncle tomó prestada la broma '
+                           '— y luego, en el mismo anuncio, publicó un plan honesto de fin de vida '
+                           'llamado la Final Roadmap. La Final Update viene primero y después tres '
+                           'lanzamientos más durante 2027. Mejor aún, no tienes que esperar a '
+                           'febrero para jugar algo nuevo: la actualización gratuita 1.17, Biggus '
+                           'Discus, y el soporte oficial de mods mediante Steam Workshop salieron '
+                           'el 15 de diciembre.'),
+                          ('h2',
+                           'Qué trae la expansión de Terraria: más de 30 personajes y 80 armas'),
+                          ('p',
+                           'Según el anuncio y el tráiler de poncle, Final Update añade más de 30 '
+                           'personajes nuevos tomados de los habitantes y héroes de Terraria, más '
+                           'de 80 armas y evoluciones nuevas, 15 temas musicales nuevos y jefes '
+                           'monstruosos. Los primeros reportes nombran caras conocidas de Terraria '
+                           'reinventadas como supervivientes, cada una con sus propios giros de '
+                           'estadísticas, y armas legendarias como la Meowmere y el bastón del '
+                           'dragón de polvo de estrellas en el arsenal. Para un juego cuya '
+                           'diversión consiste en descubrir cómo se combinan y evolucionan las '
+                           'armas, 80 añadidos no son un DLC pequeño: es casi un segundo juego '
+                           'escondido dentro del primero.'),
+                          ('p',
+                           'El escenario puede ser la parte más ingeniosa. Los reportes describen '
+                           'un mundo de Terraria en cambio constante que va del bosque a través de '
+                           'junglas, desiertos, campos de nieve y cavernas hasta el Inframundo, '
+                           'con la posición de los biomas y el terreno interior mezclándose de '
+                           'nuevo entre partidas. La exploración desempeña esta vez un papel '
+                           'principal: almas de bioma, reconstrucción de casas y descenso a capas '
+                           'peligrosas alimentan la partida. Esto importa porque los escenarios de '
+                           'Vampire Survivors suelen ser arenas abiertas; un mundo que se '
+                           'reorganiza y recompensa la exploración da a los veteranos una razón '
+                           'para reaprender el mapa en lugar de dar vueltas en círculos.'),
+                          ('h2', 'Por qué este crossover encaja perfectamente con ambos juegos'),
+                          ('p',
+                           'Vampire Survivors y Terraria son primos. Ambos son juegos de pixel art '
+                           'creados por equipos pequeños que se volvieron enormes por el boca a '
+                           'boca, ambos recompensan la colección obsesiva y ambos convirtieron '
+                           '«una partida más» en un estilo de vida. Vampire Survivors es un juego '
+                           'de 4,99 dólares creado en gran parte por un solo desarrollador que '
+                           'ganó el premio a Mejor Juego en los BAFTA Games Awards de 2023 y sigue '
+                           'en torno al 98 por ciento de reseñas positivas en Steam. Terraria, por '
+                           'su parte, es el sandbox que se negó a terminar. Meter los biomas, '
+                           'jefes y botín de Terraria en la fórmula survivors es el raro crossover '
+                           'en el que cada juego entiende de verdad al otro.'),
+                          ('p',
+                           'También explica el auge de los juegos tipo survivors que vino después. '
+                           'Tras Vampire Survivors, todo un género de juegos de arena de ataque '
+                           'automático se extendió por PC, Android y portales de navegador, porque '
+                           'la fórmula es perfecta para sesiones cortas: muévete, esquiva, recoge '
+                           'gemas, elige una mejora y mira cómo tu build derrite una pantalla '
+                           'llena de monstruos. Puedes sentir ese mismo bucle ahora mismo en '
+                           'nuestro {game:monster-survivors|Monster Survivors}, una versión de '
+                           'navegador gratuita del género con evoluciones de armas y una partida '
+                           'de supervivencia de diez minutos, o explorar la categoría más amplia '
+                           'de {cat:arcade|juegos arcade gratis} para batallas de arena y '
+                           'territorio.'),
+                          ('h2',
+                           'Gratis ahora: actualización 1.17 Biggus Discus y mods de Steam '
+                           'Workshop'),
+                          ('p',
+                           'La expansión de febrero es el titular, pero la actualización gratuita '
+                           'es el regalo. La versión 1.17, Biggus Discus, salió el 15 de diciembre '
+                           'con cuatro personajes nuevos, tres armas nuevas, tres Darkanas nuevos '
+                           'y un escenario nuevo, disponible sin coste para cada propietario. Si '
+                           'no juegas desde hace meses, es la excusa perfecta para reinstalar: tus '
+                           'builds antiguas siguen funcionando y las armas nuevas entran de '
+                           'inmediato en la caza de evoluciones. Poncle también confirmó que el '
+                           'guardado cruzado llegará a PlayStation 4 y PlayStation 5, aunque no '
+                           'dio fecha y queda algo de papeleo.'),
+                          ('p',
+                           'El otro gran cambio es el soporte oficial de mods en PC mediante Steam '
+                           'Workshop, empezando por personajes personalizados. Suscríbete a un '
+                           'personaje de la comunidad y aparecerá en tu juego, lo que abre la '
+                           'puerta a años de supervivientes creados por fans mucho después de que '
+                           'poncle se detenga. Para un juego que empezó como un diminuto proyecto '
+                           'en solitario, entregar las llaves a la comunidad es exactamente el '
+                           'final correcto. Refleja lo que los juegos de navegador siempre han '
+                           'hecho bien: cualquiera puede construir algo pequeño, compartir un '
+                           'enlace y encontrar un público, el mismo espíritu detrás de nuestra '
+                           '{articles|sección de artículos} que sigue cada día las tendencias '
+                           'indie.'),
+                          ('h2',
+                           'La Final Roadmap: Pyroclasm, una cuarta expansión y Final Flight'),
+                          ('p',
+                           'Después de Final Update en febrero de 2027, la hoja de ruta continúa '
+                           'con la versión 1.19, Pyroclasm, que completa el ciclo de recogidas, '
+                           'luego la versión 1.20, una cuarta expansión original de poncle, y por '
+                           'último la versión 1.21, Final Flight, que cierra los ciclos Recycled y '
+                           'Darkanas. Poncle dice que aspira a terminar idealmente a finales de '
+                           '2027, sin nada previsto después. Lee esa formulación con cuidado: '
+                           'febrero está fijado, todo lo posterior es una aspiración, no una '
+                           'promesa, y los calendarios indie se deslizan. Pero el plan en sí es '
+                           'refrescante: la mayoría de los juegos en servicio nunca dice a los '
+                           'jugadores cuándo se acerca el final.'),
+                          ('p',
+                           'El calendario de plataformas necesita una advertencia honesta. La '
+                           'cobertura del anuncio cita la expansión para PC, PlayStation, Xbox, '
+                           'Nintendo Switch, Android e iOS, mientras que la página de Steam '
+                           'muestra actualmente Windows y Mac; poncle no ha confirmado si todas '
+                           'las plataformas saldrán el mismo día de febrero. Revisa la página de '
+                           'tu propia tienda antes de suponer una fecha y trata cualquier precio '
+                           'exacto que veas antes del anuncio de poncle como provisional. El juego '
+                           'base sigue siendo barato y se rebaja a menudo, así que los jugadores '
+                           'nuevos pueden empezar ahora y estar listos cuando llegue Terraria.'),
+                          ('h2', 'Qué jugar mientras esperas febrero de 2027'),
+                          ('p',
+                           'Dos meses es mucho tiempo en años survivors. Si el anuncio te puso en '
+                           'ambiente, empieza con el contenido gratuito 1.17 y luego prueba el '
+                           'género en tu navegador: {game:monster-survivors|Monster Survivors} '
+                           'para el clásico bucle de arena recogiendo gemas, '
+                           '{game:territory-io-arena|Territory.io Arena} para conquistar terreno '
+                           'contra bots rivales y {game:snake-arena|Snake Arena} para la tensión '
+                           'de crecer y atrapar en la arena. Todos son juegos gratis online que '
+                           'empiezan en segundos sin descarga, exactamente como el propio Vampire '
+                           'Survivors se extendió al principio: un enlace, una partida y, de '
+                           'repente, es medianoche.'),
+                          ('h2', 'Vampire Survivors Final Update: preguntas frecuentes'),
+                          ('h3', '¿Cuándo sale Vampire Survivors: Final Update?'),
+                          ('p',
+                           'La expansión crossover con Terraria está anunciada para febrero de '
+                           '2027. Poncle aún no ha dado un día exacto, así que cualquier fecha '
+                           'concreta de febrero que veas en otro sitio no está confirmada.'),
+                          ('h3',
+                           '¿Es Final Update realmente la última actualización de Vampire '
+                           'Survivors?'),
+                          ('p',
+                           'No. Es un nombre de broma tomado de la historia de actualizaciones '
+                           '«finales» de Terraria. La Final Roadmap de poncle prevé tres '
+                           'lanzamientos más después: Pyroclasm, una cuarta expansión y Final '
+                           'Flight, idealmente terminados a finales de 2027.'),
+                          ('h3', '¿Cuánto costará la expansión de Terraria?'),
+                          ('p',
+                           'Poncle dice que costará poco dinero, como siempre, pero no se ha '
+                           'anunciado precio. El juego base cuesta 4,99 dólares y se rebaja a '
+                           'menudo, y la actualización 1.17 Biggus Discus publicada el 15 de '
+                           'diciembre es completamente gratuita.'),
+                          ('h3', '¿Qué añade Final Update al juego?'),
+                          ('p',
+                           'Más de 30 personajes de Terraria, más de 80 armas y evoluciones, 15 '
+                           'temas musicales, jefes monstruosos y un escenario en cambio constante '
+                           'que va del bosque al Inframundo y cuyos biomas se mezclan de nuevo '
+                           'entre partidas.')]},
+          'pt': {'title': 'A «Final Update» de Vampire Survivors é uma expansão de Terraria que '
+                          'chega em fevereiro de 2027 — e não é realmente a última',
+                 'seo_title': 'Vampire Survivors Final Update: expansão de Terraria em fevereiro '
+                              'de 2027, mais de 30 personagens e 80 armas | GoPlayNova',
+                 'seo_desc': 'A poncle anunciou Vampire Survivors: Final Update, uma expansão paga '
+                             'crossover com Terraria para fevereiro de 2027 com mais de 30 '
+                             'personagens, mais de 80 armas e 15 músicas, além da atualização '
+                             'gratuita 1.17 Biggus Discus já disponível.',
+                 'excerpt': 'A piada escreve-se sozinha: Vampire Survivors recebe uma «Final '
+                            'Update» que é um crossover com Terraria em fevereiro de 2027, com '
+                            'mais de 30 personagens e 80 armas — e há mais três lançamentos '
+                            'previstos depois.',
+                 'body': [('p',
+                           'A Final Update de Vampire Survivors é real, é uma expansão de Terraria '
+                           'e não é final de todo. A 15 de dezembro de 2026, para assinalar o '
+                           'quinto aniversário do jogo, a desenvolvedora poncle anunciou que a '
+                           'versão 1.18 — chamada literalmente Final Update — trará o mundo, as '
+                           'personagens e as armas de Terraria para Vampire Survivors em fevereiro '
+                           'de 2027. É uma expansão paga, embora a poncle prometa que custará, nas '
+                           'suas próprias palavras, pouco dinheiro como sempre; ainda não foi '
+                           'anunciado um preço exato nem um dia concreto de fevereiro. Para os fãs '
+                           'de jogos grátis online e de jogos de arena tipo survivors, é um dos '
+                           'maiores anúncios indie do mês.'),
+                          ('p',
+                           'O nome é uma piada carinhosa à custa de Terraria. O clássico sandbox '
+                           'da Re-Logic ficou famoso por anunciar atualizações «finais» e '
+                           'continuar durante anos, por isso a poncle pegou a piada emprestada — e '
+                           'depois, no mesmo anúncio, publicou um plano honesto de fim de vida '
+                           'chamado Final Roadmap. A Final Update vem primeiro e depois mais três '
+                           'lançamentos durante 2027. Melhor ainda, não precisa de esperar por '
+                           'fevereiro para jogar algo novo: a atualização gratuita 1.17, Biggus '
+                           'Discus, e o suporte oficial a mods através da Steam Workshop saíram a '
+                           '15 de dezembro.'),
+                          ('h2',
+                           'O que traz a expansão de Terraria: mais de 30 personagens e 80 armas'),
+                          ('p',
+                           'Segundo o anúncio e o trailer da poncle, a Final Update adiciona mais '
+                           'de 30 personagens novas tiradas dos habitantes e heróis de Terraria, '
+                           'mais de 80 armas e evoluções novas, 15 músicas novas e chefões '
+                           'monstruosos. Os primeiros relatos nomeiam rostos conhecidos de '
+                           'Terraria reinventados como sobreviventes, cada um com os seus próprios '
+                           'ajustes de estatísticas, e armas lendárias como a Meowmere e o cajado '
+                           'do dragão de poeira estelar no arsenal. Para um jogo cuja diversão '
+                           'está em descobrir como as armas se combinam e evoluem, 80 adições não '
+                           'são um DLC pequeno: é quase um segundo jogo escondido dentro do '
+                           'primeiro.'),
+                          ('p',
+                           'O cenário pode ser a parte mais engenhosa. Os relatos descrevem um '
+                           'mundo de Terraria em mudança constante que vai da floresta por selvas, '
+                           'desertos, campos de neve e cavernas até ao Submundo, com a posição dos '
+                           'biomas e o terreno interior a baralharem-se entre partidas. A '
+                           'exploração desempenha desta vez um papel principal: almas dos biomas, '
+                           'reconstrução de casas e descida a camadas perigosas alimentam a '
+                           'partida. Isto importa porque os cenários de Vampire Survivors costumam '
+                           'ser arenas abertas; um mundo que se reorganiza e recompensa a '
+                           'exploração dá aos veteranos uma razão para reaprender o mapa em vez de '
+                           'andar em círculos.'),
+                          ('h2', 'Porque este crossover encaixa perfeitamente nos dois jogos'),
+                          ('p',
+                           'Vampire Survivors e Terraria são primos. Ambos são jogos em pixel art '
+                           'criados por equipas pequenas que se tornaram enormes pelo '
+                           'passa-palavra, ambos recompensam a coleção obsessiva e ambos '
+                           'transformaram «mais uma partida» num estilo de vida. Vampire Survivors '
+                           'é um jogo de 4,99 dólares criado em grande parte por um único '
+                           'desenvolvedor que venceu o prémio de Melhor Jogo nos BAFTA Games '
+                           'Awards de 2023 e continua com cerca de 98 por cento de avaliações '
+                           'positivas na Steam. Terraria, por sua vez, é o sandbox que se recusou '
+                           'a terminar. Colocar os biomas, chefões e saque de Terraria na fórmula '
+                           'survivors é o raro crossover em que cada jogo entende verdadeiramente '
+                           'o outro.'),
+                          ('p',
+                           'Também explica a explosão dos jogos tipo survivors que se seguiu. '
+                           'Depois de Vampire Survivors, todo um género de jogos de arena de '
+                           'ataque automático espalhou-se pelo PC, Android e portais de navegador, '
+                           'porque a fórmula é perfeita para sessões curtas: mexer-se, desviar, '
+                           'recolher gemas, escolher uma melhoria e ver a sua build derreter um '
+                           'ecrã cheio de monstros. Pode sentir esse mesmo ciclo agora mesmo no '
+                           'nosso {game:monster-survivors|Monster Survivors}, uma versão de '
+                           'navegador gratuita do género com evoluções de armas e uma partida de '
+                           'sobrevivência de dez minutos, ou explorar a categoria mais ampla de '
+                           '{cat:arcade|jogos arcade grátis} para batalhas de arena e território.'),
+                          ('h2',
+                           'Grátis agora: atualização 1.17 Biggus Discus e mods da Steam Workshop'),
+                          ('p',
+                           'A expansão de fevereiro é o título, mas a atualização gratuita é a '
+                           'prenda. A versão 1.17, Biggus Discus, saiu a 15 de dezembro com quatro '
+                           'personagens novas, três armas novas, três Darkanas novos e um cenário '
+                           'novo, disponível sem custo para cada proprietário. Se não joga há '
+                           'meses, é a desculpa perfeita para reinstalar: as suas builds antigas '
+                           'continuam a funcionar e as armas novas entram de imediato na caça às '
+                           'evoluções. A poncle também confirmou que o salvamento cruzado chegará '
+                           'à PlayStation 4 e PlayStation 5, embora não tenha dado data e ainda '
+                           'falte alguma burocracia.'),
+                          ('p',
+                           'A outra grande mudança é o suporte oficial a mods no PC através da '
+                           'Steam Workshop, começando por personagens personalizadas. Subscreva '
+                           'uma personagem da comunidade e ela aparece no seu jogo, o que abre a '
+                           'porta a anos de sobreviventes criados por fãs muito depois de a poncle '
+                           'parar. Para um jogo que começou como um projeto minúsculo a solo, '
+                           'entregar as chaves à comunidade é exatamente o final certo. Reflete o '
+                           'que os jogos de navegador sempre fizeram bem: qualquer pessoa pode '
+                           'construir algo pequeno, partilhar um link e encontrar um público, o '
+                           'mesmo espírito por trás da nossa {articles|secção de artigos} que '
+                           'acompanha todos os dias as tendências indie.'),
+                          ('h2', 'A Final Roadmap: Pyroclasm, uma quarta expansão e Final Flight'),
+                          ('p',
+                           'Depois da Final Update em fevereiro de 2027, o roteiro continua com a '
+                           'versão 1.19, Pyroclasm, que completa o ciclo de recolhas, depois a '
+                           'versão 1.20, uma quarta expansão original da poncle, e por fim a '
+                           'versão 1.21, Final Flight, que fecha os ciclos Recycled e Darkanas. A '
+                           'poncle diz que pretende terminar idealmente até ao fim de 2027, sem '
+                           'nada previsto depois. Leia essa formulação com atenção: fevereiro está '
+                           'fixado, tudo o que vem depois é uma ambição, não uma promessa, e os '
+                           'calendários indie deslizam. Mas o plano em si é refrescante: a maioria '
+                           'dos jogos em serviço nunca diz aos jogadores quando o fim se '
+                           'aproxima.'),
+                          ('p',
+                           'O calendário de plataformas precisa de um aviso honesto. A cobertura '
+                           'do anúncio cita a expansão para PC, PlayStation, Xbox, Nintendo '
+                           'Switch, Android e iOS, enquanto a página da Steam mostra atualmente '
+                           'Windows e Mac; a poncle não confirmou se todas as plataformas sairão '
+                           'no mesmo dia de fevereiro. Verifique a página da sua própria loja '
+                           'antes de supor uma data e trate qualquer preço exato que veja antes do '
+                           'anúncio da poncle como provisório. O jogo base continua barato e é '
+                           'muitas vezes alvo de descontos, por isso os jogadores novos podem '
+                           'começar agora e estar prontos quando Terraria chegar.'),
+                          ('h2', 'O que jogar enquanto espera fevereiro de 2027'),
+                          ('p',
+                           'Dois meses é muito tempo em anos survivors. Se o anúncio o pôs no '
+                           'ambiente, comece pelo conteúdo gratuito 1.17 e depois experimente o '
+                           'género no navegador: {game:monster-survivors|Monster Survivors} para o '
+                           'ciclo clássico de arena a recolher gemas, '
+                           '{game:territory-io-arena|Territory.io Arena} para conquistar terreno '
+                           'contra bots rivais e {game:snake-arena|Snake Arena} para a tensão de '
+                           'crescer e prender na arena. Todos são jogos grátis online que começam '
+                           'em segundos sem download, exatamente como o próprio Vampire Survivors '
+                           'se espalhou no início: um link, uma partida e, de repente, é '
+                           'meia-noite.'),
+                          ('h2', 'Vampire Survivors Final Update: perguntas frequentes'),
+                          ('h3', 'Quando sai Vampire Survivors: Final Update?'),
+                          ('p',
+                           'A expansão crossover com Terraria está anunciada para fevereiro de '
+                           '2027. A poncle ainda não deu um dia exato, por isso qualquer data '
+                           'concreta de fevereiro que veja noutro sítio não está confirmada.'),
+                          ('h3',
+                           'A Final Update é realmente a última atualização de Vampire Survivors?'),
+                          ('p',
+                           'Não. É um nome de piada tirado da história de atualizações «finais» de '
+                           'Terraria. A Final Roadmap da poncle prevê mais três lançamentos '
+                           'depois: Pyroclasm, uma quarta expansão e Final Flight, idealmente '
+                           'terminados até ao fim de 2027.'),
+                          ('h3', 'Quanto custará a expansão de Terraria?'),
+                          ('p',
+                           'A poncle diz que custará pouco dinheiro, como sempre, mas não foi '
+                           'anunciado preço. O jogo base custa 4,99 dólares e tem descontos '
+                           'frequentes, e a atualização 1.17 Biggus Discus publicada a 15 de '
+                           'dezembro é completamente gratuita.'),
+                          ('h3', 'O que adiciona a Final Update ao jogo?'),
+                          ('p',
+                           'Mais de 30 personagens de Terraria, mais de 80 armas e evoluções, 15 '
+                           'músicas, chefões monstruosos e um cenário em mudança constante que vai '
+                           'da floresta ao Submundo e cujos biomas se baralham entre partidas.')]}}},
 {'slug': 'gta-online-christmas-2026-free-monstrociti-snow-event',
  'date': '2026-12-17',
  'hero': 'gta-online-christmas-2026-free-offroader-snow-city.webp',
