@@ -16,6 +16,878 @@
 #   {game:<slug>|<label>}  {cat:<slug>|<label>}  {articles|<label>}
 # Arabic copy is Fusha (owner order). No invented statistics or fake news.
 ARTICLES = [
+{'slug': 'professor-layton-new-world-of-steam-december-2026-daily-puzzles',
+ 'date': '2026-12-18',
+ 'hero': 'steampunk-brass-gears-clock-photo.webp',
+ 'hero_kind': 'real',
+ 'inline': 'steam-town-puzzle-robot-art.webp',
+ 'inline_kind': 'generated',
+ 'inline_alt': {'en': 'Illustration of a steampunk frontier town with a brass clock tower, steam '
+                      'trains and a small robot holding a magnifying glass among floating puzzle '
+                      'pieces',
+                'ar': 'رسم توضيحي لمدينة حدودية بخارية فيها برج ساعة نحاسي وقطارات بخارية وروبوت '
+                      'صغير يحمل عدسة مكبرة بين قطع ألغاز عائمة',
+                'fr': "Illustration d'une ville frontière steampunk avec une tour d'horloge en "
+                      'laiton, des trains à vapeur et un petit robot tenant une loupe parmi des '
+                      'pièces de puzzle flottantes',
+                'es': 'Ilustración de una ciudad fronteriza steampunk con una torre del reloj de '
+                      'latón, trenes de vapor y un pequeño robot con una lupa entre piezas de '
+                      'puzle flotantes',
+                'pt': 'Ilustração de uma cidade fronteiriça steampunk com uma torre de relógio de '
+                      'latão, comboios a vapor e um pequeno robô com uma lupa entre peças de '
+                      'quebra-cabeça flutuantes'},
+ 'related': ['escape-room-mysteries', 'word-groups', 'hidden-treasure', 'mahjong-garden'],
+ 'i18n': {'en': {'title': 'Professor Layton and the New World of Steam Is Out: The Biggest Puzzle '
+                          'Collection in Series History, Plus a New Puzzle Every Day for Over a '
+                          'Year',
+                 'seo_title': 'Professor Layton New World of Steam: Release, Platforms, Daily '
+                              'Puzzles | GoPlayNova',
+                 'seo_desc': 'Professor Layton and the New World of Steam launched 9-10 December '
+                             '2026 on Switch 2, Switch, PS5 and PC for $64.99, with the most '
+                             'puzzles in series history and daily puzzles for over a year. Play '
+                             'free online puzzle games now.',
+                 'excerpt': 'Layton and Luke are back. The New World of Steam launched on 9-10 '
+                            'December 2026 with the largest puzzle collection the series has ever '
+                            'shipped, a steampunk American town to explore, and a brand-new daily '
+                            'puzzle arriving every day for more than a year.',
+                 'body': [('p',
+                           'If you love free online games, puzzle games and daily brain teasers, '
+                           'December 2026 just delivered one of the most welcome comebacks in '
+                           'gaming. Professor Layton and the New World of Steam, the eighth main '
+                           "entry in LEVEL-5's beloved puzzle-adventure series, launched worldwide "
+                           'on 9 December 2026 in the Americas and Europe and 10 December in Japan '
+                           '— the same moment split across time zones. It is the first mainline '
+                           'game starring the Professor himself in well over a decade, the first '
+                           'Layton ever released on PlayStation 5 and PC, and it arrives with a '
+                           'promise no previous entry could make: more puzzles than any game in '
+                           'the series, plus a new daily puzzle every single day for over a year '
+                           'after launch. For fans of logic, riddles and gentle mystery, this is '
+                           "the month's essential release."),
+                          ('h2', 'Release date, platforms and price: everything confirmed'),
+                          ('p',
+                           'The New World of Steam is available on Nintendo Switch 2, Nintendo '
+                           'Switch, PlayStation 5 and PC via Steam, priced at $64.99 in the United '
+                           'States on every platform, with a single standard edition and no Deluxe '
+                           'edition or paid DLC announced at launch. There is no Xbox or '
+                           'PlayStation 4 version. The series has sold over 20 million copies '
+                           'worldwide according to LEVEL-5, and this release is clearly designed '
+                           'to welcome both returning fans and complete newcomers: the story is '
+                           'self-contained, the exploration system has been completely revamped, '
+                           'and fast travel means you will never trudge across town the way you '
+                           'did on the Nintendo DS.'),
+                          ('p',
+                           'That platform list matters. Layton was born on Nintendo handhelds, and '
+                           'for years the only way to play was a DS, a 3DS or a phone port. '
+                           'Launching simultaneously on Switch 2, Switch, PS5 and Steam puts the '
+                           'series in front of the largest audience it has ever had, including PC '
+                           'players who have spent the last few years falling in love with daily '
+                           'word games, logic puzzles and cozy detective adventures. It is the '
+                           'same audience that keeps free browser puzzle games thriving: people '
+                           'who want a clever problem, a warm story and ten quiet minutes with a '
+                           'cup of tea.'),
+                          ('h2', 'Steam Bison: a steampunk town, a phantom gunman and a reunion'),
+                          ('p',
+                           'The story is set one year after the events of Professor Layton and the '
+                           "Unwound Future. Luke Triton, Layton's former apprentice, has moved "
+                           'overseas to America, where the Wild West era has just ended and steam '
+                           'technology is booming. In the remarkable town of Steam Bison — a '
+                           'frontier showcase city transformed by rapid advances in steam '
+                           'engineering — Luke has built his own reputation solving local cases, '
+                           'and residents call him "Great Detective Luke". When a mysterious '
+                           'incident strikes, including a phantom gunman who has kidnapped a '
+                           'wealthy heiress and a gang menacing the town, Luke writes to his old '
+                           'mentor, and Layton crosses the Atlantic to help.'),
+                          ('p',
+                           'It is a smart setup. Steam Bison lets LEVEL-5 keep everything players '
+                           'love — cobbled streets full of eccentric townsfolk, hidden hint coins, '
+                           'a mystery that deepens chapter by chapter — while dressing it in '
+                           'brass, copper pipes and steam trains. Exploration has been rebuilt for '
+                           'modern screens: you move smoothly through the town, chat with '
+                           'residents, uncover hidden puzzles in the scenery, and use Coindar, a '
+                           'small robot companion that detects hidden hint coins nearby so '
+                           'completionists no longer need to tap every pixel of every screen. '
+                           'Theme music comes from a collaboration between composer Joe Hisaishi '
+                           'and singer Lilas, which tells you how much care has gone into the '
+                           'presentation.'),
+                          ('h2', 'The most puzzles in series history, designed by QuizKnock'),
+                          ('p',
+                           'The headline feature is the puzzle count. LEVEL-5 says The New World '
+                           'of Steam contains more puzzles than any previous entry in the series — '
+                           'and the previous record was already around 185 puzzles. This time the '
+                           'puzzles are designed by QuizKnock, the Japanese intellectual '
+                           'entertainment group led by quiz champion Takushi Izawa, a team famous '
+                           'for turning knowledge and lateral thinking into prime-time television. '
+                           'Expect the classic Layton mixture: sliding blocks, matchstick tricks, '
+                           'riddles, maths puzzles, visual logic and those deceptively simple '
+                           'questions where the obvious answer is a trap.'),
+                          ('p',
+                           'Puzzles also do more than open doors this time. Some of them '
+                           "contribute directly to Steam Bison's development: solve them and the "
+                           "town's facilities upgrade, so the city visibly flourishes as your "
+                           'investigation progresses. There are three optional minigames as well, '
+                           'including recreating drink orders from overheard café chat, '
+                           'transforming items into treasure, and programming a little robot duck '
+                           'through obstacles. An expanded memo function lets you scribble notes '
+                           'directly over puzzles, the way fans always did on the DS touchscreen. '
+                           'If that style of gentle deduction is your thing, our {cat:puzzle|free '
+                           'puzzle games} and the detective rooms of '
+                           '{game:escape-room-mysteries|Escape Room Mysteries} scratch the same '
+                           'itch in your browser, free and with no download.'),
+                          ('h2', 'A new puzzle every day for over a year'),
+                          ('p',
+                           'The feature that could quietly change the series forever is Daily '
+                           'Puzzles. For more than a year after launch, LEVEL-5 will add one '
+                           'brand-new puzzle every day, at no extra cost, rated from one to five '
+                           'Layton hats for difficulty, with filters to find the ones you have not '
+                           'solved. The story will end, but the game will keep giving you a reason '
+                           'to return every morning — exactly the habit loop that made daily word '
+                           'games and browser puzzlers a global ritual. It is a generous answer to '
+                           'the oldest complaint about story puzzle games: that once you know the '
+                           'answers, the magic is spent.'),
+                          ('p',
+                           'That daily rhythm is worth celebrating, because it is the same idea '
+                           'behind the best free online games. A {game:word-groups|Word Groups} '
+                           'daily board, a fresh {game:hidden-treasure|Hidden Treasure} scene or a '
+                           'calm round of {game:mahjong-garden|Mahjong Garden} works because it '
+                           'respects your time: one clear challenge, a satisfying solution, and a '
+                           'reason to come back tomorrow. Layton adopting the daily model shows '
+                           'how completely that idea has won — even a premium $64.99 adventure now '
+                           'wants to be part of your morning routine, not just your weekend.'),
+                          ('h2', 'Why this launch matters for puzzle games in 2026'),
+                          ('p',
+                           'December 2026 has been crowded with giants, yet a quiet puzzle '
+                           'adventure still commanded attention — and that says something real '
+                           'about where gaming is heading. Puzzle and party games were among the '
+                           'few mobile genres that grew in downloads this year, daily logic games '
+                           'dominate browser portals, and cozy, clever, low-pressure play keeps '
+                           'winning new audiences on every platform. The New World of Steam is the '
+                           'premium end of that wave: proof that a game built on thinking rather '
+                           'than reflexes can launch on four platforms at full price and be '
+                           'treated as an event.'),
+                          ('p',
+                           'For players, the practical advice is simple. If you own a Switch, PS5 '
+                           "or PC and love a good mystery, Layton's return is easy to recommend, "
+                           'and the year of daily puzzles makes the price easier to justify. If '
+                           'you play on your phone, or you want that same feeling right now for '
+                           'free, start with our {cat:word|word games} and '
+                           '{cat:hidden-object|hidden object games}, browse the {articles|latest '
+                           'gaming articles} for more December trend coverage, and keep a daily '
+                           'puzzle habit of your own — no steam engine required.'),
+                          ('h2', 'FAQ: Professor Layton and the New World of Steam'),
+                          ('p',
+                           'When did Professor Layton and the New World of Steam come out? It '
+                           'launched on 9 December 2026 in the Americas and Europe and 10 December '
+                           '2026 in Japan, at the same worldwide moment.'),
+                          ('p',
+                           'Which platforms is it on, and how much does it cost? Nintendo Switch '
+                           '2, Nintendo Switch, PlayStation 5 and PC via Steam, for $64.99 in the '
+                           'US on every platform. There is no Xbox version.'),
+                          ('p',
+                           'How many puzzles does it have? LEVEL-5 has not published an exact '
+                           'number, but confirms it is the most in series history, designed by '
+                           'QuizKnock — more than the roughly 185 of the previous record holder.'),
+                          ('p',
+                           'What are the daily puzzles? A new puzzle added every day for over a '
+                           'year after launch, free of charge, rated from one to five hats for '
+                           'difficulty, so the game keeps growing long after the story ends.'),
+                          ('p',
+                           'Where can I play puzzle games free right now? Here on GoPlayNova: '
+                           'hundreds of free online games, including puzzle, word, mahjong and '
+                           'hidden object titles, run instantly in your browser on phone, tablet '
+                           'or computer, in five languages, with no download and no sign-up.')]},
+          'ar': {'title': 'صدور Professor Layton and the New World of Steam: أكبر مجموعة ألغاز في '
+                          'تاريخ السلسلة، ولغز جديد كل يوم لأكثر من عام',
+                 'seo_title': 'Professor Layton New World of Steam: الإصدار والمنصات والألغاز '
+                              'اليومية | GoPlayNova',
+                 'seo_desc': 'صدرت Professor Layton and the New World of Steam في 9-10 ديسمبر 2026 '
+                             'على Switch 2 وSwitch وPS5 والحاسوب بسعر 64.99 دولارا، مع أكبر عدد '
+                             'ألغاز في تاريخ السلسلة وألغاز يومية لأكثر من عام. العب ألعاب ألغاز '
+                             'مجانية أونلاين الآن.',
+                 'excerpt': 'عاد لايتون ولوك. صدرت The New World of Steam في 9-10 ديسمبر 2026 مع '
+                            'أكبر مجموعة ألغاز قدمتها السلسلة على الإطلاق، وبلدة أمريكية بأسلوب '
+                            'ستيمبانك للاستكشاف، ولغز يومي جديد يصل كل يوم لأكثر من عام.',
+                 'body': [('p',
+                           'إذا كنت تحب الألعاب المجانية أونلاين وألعاب الألغاز وأحاجي التفكير '
+                           'اليومية، فقد جلب ديسمبر 2026 واحدة من أجمل العودات المنتظرة في عالم '
+                           'الألعاب. صدرت Professor Layton and the New World of Steam، وهي الجزء '
+                           'الرئيسي الثامن في سلسلة المغامرات والألغاز المحبوبة من LEVEL-5، في '
+                           'جميع أنحاء العالم في 9 ديسمبر 2026 في الأمريكتين وأوروبا و10 ديسمبر في '
+                           'اليابان، وهي اللحظة نفسها موزعة على المناطق الزمنية. إنها أول لعبة '
+                           'رئيسية من بطولة البروفيسور نفسه منذ أكثر بكثير من عقد، وأول لعبة '
+                           'لايتون تصدر على PlayStation 5 والحاسوب، وتصل بوعد لم يستطع أي جزء سابق '
+                           'تقديمه: ألغاز أكثر من أي لعبة في السلسلة، إضافة إلى لغز يومي جديد كل '
+                           'يوم لأكثر من عام بعد الإصدار. لمحبي المنطق والأحاجي والغموض الهادئ، '
+                           'هذا هو إصدار الشهر الذي لا ينبغي تفويته.'),
+                          ('h2', 'تاريخ الإصدار والمنصات والسعر: كل ما هو مؤكد'),
+                          ('p',
+                           'تتوفر The New World of Steam على Nintendo Switch 2 وNintendo Switch '
+                           'وPlayStation 5 والحاسوب عبر Steam، بسعر 64.99 دولارا في الولايات '
+                           'المتحدة على كل منصة، مع إصدار قياسي واحد ودون إعلان نسخة Deluxe أو '
+                           'محتوى إضافي مدفوع عند الإصدار. لا توجد نسخة Xbox أو PlayStation 4. وقد '
+                           'باعت السلسلة أكثر من 20 مليون نسخة حول العالم وفقا لـLEVEL-5، ومن '
+                           'الواضح أن هذا الإصدار مصمم لاستقبال المعجبين العائدين والوافدين الجدد '
+                           'تماما على حد سواء: القصة قائمة بذاتها، ونظام الاستكشاف أعيد تصميمه '
+                           'بالكامل، والتنقل السريع يعني أنك لن تقطع البلدة مشيا كما كنت تفعل على '
+                           'Nintendo DS.'),
+                          ('p',
+                           'قائمة المنصات هذه مهمة. وُلدت سلسلة لايتون على أجهزة نينتندو المحمولة، '
+                           'ولأعوام كانت الطريقة الوحيدة للعب هي DS أو 3DS أو نسخة هاتف. إن '
+                           'الإصدار المتزامن على Switch 2 وSwitch وPS5 وSteam يضع السلسلة أمام '
+                           'أكبر جمهور حظيت به على الإطلاق، بما في ذلك لاعبو الحاسوب الذين قضوا '
+                           'الأعوام القليلة الماضية في الوقوع في حب ألعاب الكلمات اليومية وألغاز '
+                           'المنطق ومغامرات التحري المريحة. إنه الجمهور نفسه الذي يبقي ألعاب '
+                           'الألغاز المجانية في المتصفح مزدهرة: أشخاص يريدون مشكلة ذكية وقصة دافئة '
+                           'وعشر دقائق هادئة مع كوب شاي.'),
+                          ('h2', 'Steam Bison: بلدة ستيمبانك ومسلح شبحي ولم شمل'),
+                          ('p',
+                           'تدور القصة بعد عام واحد من أحداث Professor Layton and the Unwound '
+                           'Future. انتقل لوك ترايتون، متدرب لايتون السابق، إلى الخارج إلى أمريكا، '
+                           'حيث انتهى عصر الغرب المتوحش للتو وتزدهر تقنية البخار. في بلدة Steam '
+                           'Bison الرائعة، وهي مدينة حدودية استعراضية تحولت بفضل التقدم السريع في '
+                           'هندسة البخار، بنى لوك سمعته الخاصة في حل القضايا المحلية، ويسميه '
+                           'السكان «المحقق العظيم لوك». وعندما تضرب حادثة غامضة البلدة، تشمل مسلحا '
+                           'شبحيا اختطف وريثة ثرية وعصابة تهدد البلدة، يكتب لوك إلى معلمه القديم، '
+                           'فيعبر لايتون المحيط الأطلسي للمساعدة.'),
+                          ('p',
+                           'إنها حبكة ذكية. تتيح Steam Bison لشركة LEVEL-5 الحفاظ على كل ما يحبه '
+                           'اللاعبون، من شوارع مرصوفة مليئة بسكان غريبي الأطوار وعملات تلميح مخفية '
+                           'وغموض يتعمق فصلا بعد فصل، مع تزيين كل ذلك بالنحاس الأصفر والأنابيب '
+                           'النحاسية وقطارات البخار. أعيد بناء الاستكشاف للشاشات الحديثة: تتحرك '
+                           'بسلاسة عبر البلدة، وتتحدث مع السكان، وتكشف ألغازا مخفية في المناظر، '
+                           'وتستخدم Coindar، وهو رفيق روبوت صغير يكتشف عملات التلميح المخفية '
+                           'القريبة حتى لا يحتاج الباحثون عن الإكمال الكامل إلى لمس كل بكسل في كل '
+                           'شاشة. تأتي موسيقى الشارة من تعاون بين الملحن Joe Hisaishi والمغنية '
+                           'Lilas، وهو ما يخبرك بمقدار العناية التي بُذلت في التقديم.'),
+                          ('h2', 'أكبر عدد ألغاز في تاريخ السلسلة، من تصميم QuizKnock'),
+                          ('p',
+                           'الميزة الأبرز هي عدد الألغاز. تقول LEVEL-5 إن The New World of Steam '
+                           'تحتوي على ألغاز أكثر من أي جزء سابق في السلسلة، وكان الرقم القياسي '
+                           'السابق بالفعل نحو 185 لغزا. هذه المرة صممت الألغاز مجموعة QuizKnock، '
+                           'وهي مجموعة الترفيه الفكري اليابانية بقيادة بطل المسابقات Takushi '
+                           'Izawa، وهو فريق مشهور بتحويل المعرفة والتفكير الجانبي إلى تلفزيون في '
+                           'وقت الذروة. توقع مزيج لايتون الكلاسيكي: كتل منزلقة وحيل أعواد ثقاب '
+                           'وأحاجي وألغاز رياضيات ومنطق بصري وتلك الأسئلة البسيطة ظاهريا حيث تكون '
+                           'الإجابة الواضحة فخا.'),
+                          ('p',
+                           'تقوم الألغاز أيضا بأكثر من فتح الأبواب هذه المرة. فبعضها يساهم مباشرة '
+                           'في تطوير Steam Bison: حلها فتتحسن مرافق البلدة، بحيث تزدهر المدينة '
+                           'بشكل مرئي مع تقدم تحقيقك. توجد أيضا ثلاث ألعاب مصغرة اختيارية، تشمل '
+                           'إعادة إعداد طلبات المشروبات من أحاديث المقاهي المسموعة، وتحويل العناصر '
+                           'إلى كنز، وبرمجة بطة روبوت صغيرة عبر العقبات. وتتيح وظيفة مذكرات موسعة '
+                           'كتابة ملاحظات مباشرة فوق الألغاز، كما كان المعجبون يفعلون دائما على '
+                           'شاشة DS اللمسية. إذا كان هذا النوع من الاستنتاج الهادئ يناسبك، فإن '
+                           '{cat:puzzle|ألعاب الألغاز المجانية} لدينا وغرف التحري في '
+                           '{game:escape-room-mysteries|Escape Room Mysteries} يمنحانك الشعور نفسه '
+                           'في متصفحك، مجانا وبدون تنزيل.'),
+                          ('h2', 'لغز جديد كل يوم لأكثر من عام'),
+                          ('p',
+                           'الميزة التي قد تغير السلسلة بهدوء إلى الأبد هي الألغاز اليومية. لأكثر '
+                           'من عام بعد الإصدار، ستضيف LEVEL-5 لغزا جديدا تماما كل يوم، دون تكلفة '
+                           'إضافية، مصنفا من قبعة لايتون واحدة إلى خمس قبعات من حيث الصعوبة، مع '
+                           'مرشحات للعثور على الألغاز التي لم تحلها بعد. ستنتهي القصة، لكن اللعبة '
+                           'ستواصل منحك سببا للعودة كل صباح، وهي حلقة العادة نفسها التي جعلت ألعاب '
+                           'الكلمات اليومية وألغاز المتصفح طقسا عالميا. إنها إجابة سخية عن أقدم '
+                           'شكوى بشأن ألعاب ألغاز القصة: أن السحر ينفد بمجرد معرفة الإجابات.'),
+                          ('p',
+                           'يستحق هذا الإيقاع اليومي الاحتفال، لأنه الفكرة نفسها وراء أفضل الألعاب '
+                           'المجانية أونلاين. لوحة {game:word-groups|Word Groups} اليومية، أو مشهد '
+                           'جديد في {game:hidden-treasure|Hidden Treasure}، أو جولة هادئة في '
+                           '{game:mahjong-garden|Mahjong Garden} تنجح لأنها تحترم وقتك: تحد واحد '
+                           'واضح، وحل مُرضٍ، وسبب للعودة غدا. إن تبني لايتون للنموذج اليومي يظهر '
+                           'مدى انتصار هذه الفكرة بالكامل، حتى إن مغامرة مميزة بسعر 64.99 دولارا '
+                           'تريد الآن أن تكون جزءا من روتينك الصباحي، لا عطلة نهاية الأسبوع فقط.'),
+                          ('h2', 'لماذا يهم هذا الإصدار ألعاب الألغاز في 2026'),
+                          ('p',
+                           'كان ديسمبر 2026 مزدحما بالعمالقة، ومع ذلك استطاعت مغامرة ألغاز هادئة '
+                           'أن تستحوذ على الاهتمام، وهذا يقول شيئا حقيقيا عن وجهة الألعاب. كانت '
+                           'ألعاب الألغاز والحفلات من بين الأنواع القليلة على الهاتف التي نمت في '
+                           'التنزيلات هذا العام، وتهيمن ألعاب المنطق اليومية على بوابات المتصفح، '
+                           'ويواصل اللعب المريح والذكي ومنخفض الضغط كسب جماهير جديدة على كل منصة. '
+                           'The New World of Steam هي الطرف المميز من هذه الموجة: دليل على أن لعبة '
+                           'مبنية على التفكير لا ردود الفعل يمكن أن تصدر على أربع منصات بالسعر '
+                           'الكامل وتعامل كحدث.'),
+                          ('p',
+                           'بالنسبة إلى اللاعبين، النصيحة العملية بسيطة. إذا كنت تملك Switch أو '
+                           'PS5 أو حاسوبا وتحب غموضا جيدا، فعودة لايتون سهلة التوصية، وعام من '
+                           'الألغاز اليومية يجعل السعر أسهل تبريرا. وإذا كنت تلعب على هاتفك، أو '
+                           'تريد الشعور نفسه الآن مجانا، فابدأ بـ{cat:word|ألعاب الكلمات} '
+                           'و{cat:hidden-object|ألعاب الأشياء المخفية} لدينا، وتصفح {articles|أحدث '
+                           'مقالات الألعاب} لمزيد من تغطية اتجاهات ديسمبر، وحافظ على عادة لغز يومي '
+                           'خاصة بك، دون الحاجة إلى محرك بخاري.'),
+                          ('h2', 'الأسئلة الشائعة: Professor Layton and the New World of Steam'),
+                          ('p',
+                           'متى صدرت Professor Layton and the New World of Steam؟ صدرت في 9 ديسمبر '
+                           '2026 في الأمريكتين وأوروبا و10 ديسمبر 2026 في اليابان، في اللحظة '
+                           'العالمية نفسها.'),
+                          ('p',
+                           'على أي منصات تتوفر، وكم سعرها؟ Nintendo Switch 2 وNintendo Switch '
+                           'وPlayStation 5 والحاسوب عبر Steam، بسعر 64.99 دولارا في الولايات '
+                           'المتحدة على كل منصة. لا توجد نسخة Xbox.'),
+                          ('p',
+                           'كم عدد ألغازها؟ لم تنشر LEVEL-5 رقما دقيقا، لكنها تؤكد أنه الأكبر في '
+                           'تاريخ السلسلة، من تصميم QuizKnock، وأكثر من نحو 185 لغزا لدى صاحب '
+                           'الرقم القياسي السابق.'),
+                          ('p',
+                           'ما الألغاز اليومية؟ لغز جديد يضاف كل يوم لأكثر من عام بعد الإصدار، '
+                           'مجانا، مصنف من قبعة واحدة إلى خمس قبعات من حيث الصعوبة، بحيث تواصل '
+                           'اللعبة النمو لفترة طويلة بعد انتهاء القصة.'),
+                          ('p',
+                           'أين يمكنني لعب ألعاب ألغاز مجانا الآن؟ هنا على GoPlayNova: مئات '
+                           'الألعاب المجانية أونلاين، تشمل ألعاب الألغاز والكلمات والماهجونغ '
+                           'والأشياء المخفية، تعمل فورا في متصفحك على الهاتف أو الجهاز اللوحي أو '
+                           'الحاسوب، بخمس لغات، دون تنزيل ودون تسجيل.')]},
+          'fr': {'title': 'Professor Layton and the New World of Steam est sorti : la plus grande '
+                          'collection d’énigmes de l’histoire de la série, plus une nouvelle '
+                          'énigme chaque jour pendant plus d’un an',
+                 'seo_title': 'Professor Layton New World of Steam : sortie, plateformes, énigmes '
+                              'quotidiennes | GoPlayNova',
+                 'seo_desc': 'Professor Layton and the New World of Steam est sorti les 9-10 '
+                             'décembre 2026 sur Switch 2, Switch, PS5 et PC pour 64,99 $, avec le '
+                             'plus d’énigmes de l’histoire de la série et des énigmes quotidiennes '
+                             'pendant plus d’un an. Jouez dès maintenant à des jeux de puzzle en '
+                             'ligne gratuits.',
+                 'excerpt': 'Layton et Luke sont de retour. The New World of Steam est sorti les '
+                            '9-10 décembre 2026 avec la plus grande collection d’énigmes jamais '
+                            'proposée par la série, une ville américaine steampunk à explorer, et '
+                            'une toute nouvelle énigme quotidienne chaque jour pendant plus d’un '
+                            'an.',
+                 'body': [('p',
+                           'Si vous aimez les jeux en ligne gratuits, les jeux de puzzle et les '
+                           'casse-tête quotidiens, décembre 2026 vient de livrer l’un des retours '
+                           'les plus attendus du jeu vidéo. Professor Layton and the New World of '
+                           'Steam, huitième épisode principal de la série d’aventure et d’énigmes '
+                           'bien-aimée de LEVEL-5, est sorti dans le monde entier le 9 décembre '
+                           '2026 en Amérique et en Europe et le 10 décembre au Japon — le même '
+                           'moment, réparti selon les fuseaux horaires. C’est le premier épisode '
+                           'principal mettant en scène le Professeur lui-même depuis bien plus '
+                           'd’une décennie, le premier Layton jamais sorti sur PlayStation 5 et '
+                           'PC, et il arrive avec une promesse qu’aucun épisode précédent ne '
+                           'pouvait faire : plus d’énigmes que n’importe quel jeu de la série, '
+                           'plus une nouvelle énigme quotidienne chaque jour pendant plus d’un an '
+                           'après la sortie. Pour les amateurs de logique, de devinettes et de '
+                           'mystère en douceur, c’est la sortie essentielle du mois.'),
+                          ('h2', 'Date de sortie, plateformes et prix : tout ce qui est confirmé'),
+                          ('p',
+                           'The New World of Steam est disponible sur Nintendo Switch 2, Nintendo '
+                           'Switch, PlayStation 5 et PC via Steam, au prix de 64,99 $ aux '
+                           'États-Unis sur toutes les plateformes, avec une seule édition standard '
+                           'et aucune édition Deluxe ni DLC payant annoncés au lancement. Il n’y a '
+                           'pas de version Xbox ni PlayStation 4. La série s’est vendue à plus de '
+                           '20 millions d’exemplaires dans le monde selon LEVEL-5, et cette sortie '
+                           'est clairement conçue pour accueillir à la fois les fans de retour et '
+                           'les parfaits nouveaux venus : l’histoire est autonome, le système '
+                           'd’exploration a été entièrement repensé, et le voyage rapide signifie '
+                           'que vous ne traverserez plus jamais la ville à pied comme sur Nintendo '
+                           'DS.'),
+                          ('p',
+                           'Cette liste de plateformes compte. Layton est né sur les consoles '
+                           'portables Nintendo, et pendant des années la seule façon d’y jouer '
+                           'était une DS, une 3DS ou un portage mobile. Un lancement simultané sur '
+                           'Switch 2, Switch, PS5 et Steam place la série devant le plus large '
+                           'public qu’elle ait jamais eu, y compris les joueurs PC qui ont passé '
+                           'ces dernières années à tomber amoureux des jeux de mots quotidiens, '
+                           'des puzzles de logique et des aventures de détective cosy. C’est le '
+                           'même public qui fait prospérer les jeux de puzzle gratuits sur '
+                           'navigateur : des gens qui veulent un problème malin, une histoire '
+                           'chaleureuse et dix minutes tranquilles avec une tasse de thé.'),
+                          ('h2',
+                           'Steam Bison : une ville steampunk, un tireur fantôme et des '
+                           'retrouvailles'),
+                          ('p',
+                           'L’histoire se déroule un an après les événements de Professor Layton '
+                           'and the Unwound Future. Luke Triton, l’ancien apprenti de Layton, a '
+                           'déménagé outre-Atlantique, en Amérique, où l’ère du Far West vient de '
+                           's’achever et où la technologie à vapeur est en plein essor. Dans la '
+                           'remarquable ville de Steam Bison — une cité vitrine de la frontière '
+                           'transformée par les progrès rapides de l’ingénierie à vapeur — Luke '
+                           's’est bâti sa propre réputation en résolvant des affaires locales, et '
+                           'les habitants l’appellent « Great Detective Luke ». Quand un incident '
+                           'mystérieux survient, notamment un tireur fantôme qui a enlevé une '
+                           'riche héritière et un gang qui menace la ville, Luke écrit à son '
+                           'ancien mentor, et Layton traverse l’Atlantique pour l’aider.'),
+                          ('p',
+                           'C’est un cadre intelligent. Steam Bison permet à LEVEL-5 de garder '
+                           'tout ce que les joueurs aiment — des rues pavées pleines d’habitants '
+                           'excentriques, des pièces indice cachées, un mystère qui s’approfondit '
+                           'chapitre après chapitre — tout en l’habillant de laiton, de tuyaux de '
+                           'cuivre et de trains à vapeur. L’exploration a été reconstruite pour '
+                           'les écrans modernes : vous vous déplacez en douceur dans la ville, '
+                           'discutez avec les habitants, découvrez des énigmes cachées dans le '
+                           'décor, et utilisez Coindar, un petit robot compagnon qui détecte les '
+                           'pièces indice cachées à proximité, si bien que les complétionnistes '
+                           'n’ont plus besoin de tapoter chaque pixel de chaque écran. La musique '
+                           'du thème vient d’une collaboration entre le compositeur Joe Hisaishi '
+                           'et la chanteuse Lilas, ce qui dit tout le soin apporté à la '
+                           'présentation.'),
+                          ('h2',
+                           'Le plus d’énigmes de l’histoire de la série, conçues par QuizKnock'),
+                          ('p',
+                           'La fonctionnalité vedette, c’est le nombre d’énigmes. LEVEL-5 affirme '
+                           'que The New World of Steam contient plus d’énigmes que n’importe quel '
+                           'épisode précédent de la série — et le record précédent tournait déjà '
+                           'autour de 185 énigmes. Cette fois, les énigmes sont conçues par '
+                           'QuizKnock, le groupe japonais de divertissement intellectuel mené par '
+                           'le champion de quiz Takushi Izawa, une équipe célèbre pour transformer '
+                           'la connaissance et la pensée latérale en télévision de prime time. '
+                           'Attendez-vous au mélange classique de Layton : blocs coulissants, '
+                           'tours d’allumettes, devinettes, énigmes de maths, logique visuelle et '
+                           'ces questions trompeusement simples où la réponse évidente est un '
+                           'piège.'),
+                          ('p',
+                           'Les énigmes font aussi plus qu’ouvrir des portes cette fois. Certaines '
+                           'contribuent directement au développement de Steam Bison : résolvez-les '
+                           'et les installations de la ville s’améliorent, si bien que la cité '
+                           's’épanouit visiblement au fil de votre enquête. Il y a également trois '
+                           'mini-jeux optionnels, dont recréer des commandes de boissons à partir '
+                           'de conversations entendues au café, transformer des objets en trésor, '
+                           'et programmer un petit canard robot à travers des obstacles. Une '
+                           'fonction mémo étendue vous permet de griffonner des notes directement '
+                           'sur les énigmes, comme les fans le faisaient toujours sur l’écran '
+                           'tactile de la DS. Si ce style de déduction en douceur est votre truc, '
+                           'nos {cat:puzzle|jeux de puzzle gratuits} et les pièces de détective de '
+                           '{game:escape-room-mysteries|Escape Room Mysteries} répondent à la même '
+                           'envie dans votre navigateur, gratuitement et sans téléchargement.'),
+                          ('h2', 'Une nouvelle énigme chaque jour pendant plus d’un an'),
+                          ('p',
+                           'La fonctionnalité qui pourrait discrètement changer la série pour '
+                           'toujours, ce sont les Énigmes quotidiennes. Pendant plus d’un an après '
+                           'la sortie, LEVEL-5 ajoutera une toute nouvelle énigme chaque jour, '
+                           'sans frais supplémentaires, notée de un à cinq chapeaux Layton pour la '
+                           'difficulté, avec des filtres pour trouver celles que vous n’avez pas '
+                           'résolues. L’histoire se terminera, mais le jeu continuera à vous '
+                           'donner une raison de revenir chaque matin — exactement la boucle '
+                           'd’habitude qui a fait des jeux de mots quotidiens et des puzzles sur '
+                           'navigateur un rituel mondial. C’est une réponse généreuse à la plus '
+                           'ancienne plainte sur les jeux d’énigmes narratifs : une fois les '
+                           'réponses connues, la magie est épuisée.'),
+                          ('p',
+                           'Ce rythme quotidien mérite d’être célébré, car c’est la même idée '
+                           'derrière les meilleurs jeux en ligne gratuits. Une grille quotidienne '
+                           'de {game:word-groups|Word Groups}, une nouvelle scène de '
+                           '{game:hidden-treasure|Hidden Treasure} ou une partie calme de '
+                           '{game:mahjong-garden|Mahjong Garden} fonctionne parce qu’elle respecte '
+                           'votre temps : un défi clair, une solution satisfaisante, et une raison '
+                           'de revenir demain. Que Layton adopte le modèle quotidien montre à quel '
+                           'point cette idée a complètement gagné — même une aventure premium à '
+                           '64,99 $ veut désormais faire partie de votre routine du matin, pas '
+                           'seulement de votre week-end.'),
+                          ('h2', 'Pourquoi ce lancement compte pour les jeux de puzzle en 2026'),
+                          ('p',
+                           'Décembre 2026 a été bondé de géants, pourtant une aventure d’énigmes '
+                           'tranquille a quand même retenu l’attention — et cela dit quelque chose '
+                           'de réel sur la direction que prend le jeu vidéo. Les jeux de puzzle et '
+                           'de party figuraient parmi les rares genres mobiles ayant progressé en '
+                           'téléchargements cette année, les jeux de logique quotidiens dominent '
+                           'les portails sur navigateur, et le jeu cosy, malin et sans pression '
+                           'continue de gagner de nouveaux publics sur toutes les plateformes. The '
+                           'New World of Steam est le haut de gamme de cette vague : la preuve '
+                           'qu’un jeu bâti sur la réflexion plutôt que sur les réflexes peut '
+                           'sortir sur quatre plateformes au prix fort et être traité comme un '
+                           'événement.'),
+                          ('p',
+                           'Pour les joueurs, le conseil pratique est simple. Si vous possédez une '
+                           'Switch, une PS5 ou un PC et que vous aimez un bon mystère, le retour '
+                           'de Layton est facile à recommander, et l’année d’énigmes quotidiennes '
+                           'rend le prix plus facile à justifier. Si vous jouez sur votre '
+                           'téléphone, ou si vous voulez cette même sensation dès maintenant '
+                           'gratuitement, commencez par nos {cat:word|jeux de mots} et nos '
+                           '{cat:hidden-object|jeux d’objets cachés}, parcourez les '
+                           '{articles|derniers articles sur les jeux vidéo} pour plus de '
+                           'couverture des tendances de décembre, et gardez votre propre habitude '
+                           'd’énigme quotidienne — aucun moteur à vapeur requis.'),
+                          ('h2', 'FAQ : Professor Layton and the New World of Steam'),
+                          ('p',
+                           'Quand Professor Layton and the New World of Steam est-il sorti ? Il '
+                           'est sorti le 9 décembre 2026 en Amérique et en Europe et le 10 '
+                           'décembre 2026 au Japon, au même moment dans le monde entier.'),
+                          ('p',
+                           'Sur quelles plateformes est-il disponible, et combien coûte-t-il ? '
+                           'Nintendo Switch 2, Nintendo Switch, PlayStation 5 et PC via Steam, '
+                           'pour 64,99 $ aux États-Unis sur toutes les plateformes. Il n’y a pas '
+                           'de version Xbox.'),
+                          ('p',
+                           'Combien d’énigmes contient-il ? LEVEL-5 n’a pas publié de nombre '
+                           'exact, mais confirme que c’est le plus élevé de l’histoire de la '
+                           'série, conçues par QuizKnock — plus que les quelque 185 du précédent '
+                           'détenteur du record.'),
+                          ('p',
+                           'Que sont les énigmes quotidiennes ? Une nouvelle énigme ajoutée chaque '
+                           'jour pendant plus d’un an après la sortie, gratuitement, notée de un à '
+                           'cinq chapeaux pour la difficulté, si bien que le jeu continue de '
+                           'grandir longtemps après la fin de l’histoire.'),
+                          ('p',
+                           'Où puis-je jouer à des jeux de puzzle gratuits dès maintenant ? Ici '
+                           'sur GoPlayNova : des centaines de jeux en ligne gratuits, dont des '
+                           'titres de puzzle, de mots, de mahjong et d’objets cachés, fonctionnent '
+                           'instantanément dans votre navigateur sur téléphone, tablette ou '
+                           'ordinateur, en cinq langues, sans téléchargement et sans '
+                           'inscription.')]},
+          'es': {'title': 'Professor Layton and the New World of Steam ya está aquí: la mayor '
+                          'colección de puzles en la historia de la saga y un puzle nuevo cada día '
+                          'durante más de un año',
+                 'seo_title': 'Professor Layton New World of Steam: lanzamiento, plataformas y '
+                              'puzles diarios | GoPlayNova',
+                 'seo_desc': 'Professor Layton and the New World of Steam se lanzó el 9 y 10 de '
+                             'diciembre de 2026 en Switch 2, Switch, PS5 y PC por $64.99, con más '
+                             'puzles que nunca y puzles diarios durante más de un año. Juega '
+                             'gratis a juegos de puzles online.',
+                 'excerpt': 'Layton y Luke han vuelto. The New World of Steam se lanzó el 9 y 10 '
+                            'de diciembre de 2026 con la mayor colección de puzles que la saga ha '
+                            'publicado jamás, una ciudad americana steampunk por explorar y un '
+                            'puzle diario nuevo cada día durante más de un año.',
+                 'body': [('p',
+                           'Si te gustan los juegos gratis online, los juegos de puzles y los '
+                           'retos mentales diarios, diciembre de 2026 acaba de traer uno de los '
+                           'regresos más bienvenidos del mundo de los videojuegos. Professor '
+                           'Layton and the New World of Steam, la octava entrega principal de la '
+                           'querida saga de aventuras y puzles de LEVEL-5, se lanzó en todo el '
+                           'mundo el 9 de diciembre de 2026 en América y Europa y el 10 de '
+                           'diciembre en Japón, el mismo instante repartido entre husos horarios. '
+                           'Es el primer juego principal protagonizado por el propio Profesor en '
+                           'mucho más de una década, el primer Layton publicado en PlayStation 5 y '
+                           'PC, y llega con una promesa que ninguna entrega anterior podía hacer: '
+                           'más puzles que cualquier otro juego de la saga, además de un puzle '
+                           'diario nuevo cada día durante más de un año después del lanzamiento. '
+                           'Para los fans de la lógica, los acertijos y el misterio amable, es el '
+                           'lanzamiento imprescindible del mes.'),
+                          ('h2', 'Fecha de lanzamiento, plataformas y precio: todo lo confirmado'),
+                          ('p',
+                           'The New World of Steam está disponible en Nintendo Switch 2, Nintendo '
+                           'Switch, PlayStation 5 y PC a través de Steam, con un precio de $64.99 '
+                           'en Estados Unidos en todas las plataformas, en una única edición '
+                           'estándar y sin edición Deluxe ni DLC de pago anunciados en el '
+                           'lanzamiento. No hay versión para Xbox ni para PlayStation 4. La saga '
+                           'ha vendido más de 20 millones de copias en todo el mundo según '
+                           'LEVEL-5, y este lanzamiento está claramente pensado para recibir tanto '
+                           'a los fans de siempre como a los recién llegados: la historia es '
+                           'independiente, el sistema de exploración se ha renovado por completo y '
+                           'el viaje rápido significa que ya no tendrás que recorrer la ciudad a '
+                           'pie como en Nintendo DS.'),
+                          ('p',
+                           'Esa lista de plataformas importa. Layton nació en las consolas '
+                           'portátiles de Nintendo, y durante años la única forma de jugar era una '
+                           'DS, una 3DS o una adaptación para móvil. Lanzarse a la vez en Switch '
+                           '2, Switch, PS5 y Steam pone la saga ante el público más amplio que ha '
+                           'tenido nunca, incluidos los jugadores de PC que en los últimos años se '
+                           'han enamorado de los juegos de palabras diarios, los puzles de lógica '
+                           'y las acogedoras aventuras de detectives. Es el mismo público que '
+                           'mantiene vivos los juegos de puzles gratuitos en el navegador: gente '
+                           'que quiere un problema ingenioso, una historia cálida y diez minutos '
+                           'tranquilos con una taza de té.'),
+                          ('h2',
+                           'Steam Bison: una ciudad steampunk, un pistolero fantasma y un '
+                           'reencuentro'),
+                          ('p',
+                           'La historia se sitúa un año después de los acontecimientos de '
+                           'Professor Layton and the Unwound Future. Luke Triton, antiguo aprendiz '
+                           'de Layton, se ha mudado al otro lado del océano, a América, donde la '
+                           'era del Lejano Oeste acaba de terminar y la tecnología del vapor está '
+                           'en pleno auge. En la notable ciudad de Steam Bison, una ciudad '
+                           'escaparate de la frontera transformada por los rápidos avances de la '
+                           'ingeniería del vapor, Luke se ha ganado su propia reputación '
+                           'resolviendo casos locales, y los vecinos lo llaman "Great Detective '
+                           'Luke". Cuando se produce un misterioso incidente, con un pistolero '
+                           'fantasma que ha secuestrado a una rica heredera y una banda que '
+                           'amenaza la ciudad, Luke escribe a su antiguo mentor y Layton cruza el '
+                           'Atlántico para ayudarle.'),
+                          ('p',
+                           'Es una premisa inteligente. Steam Bison permite a LEVEL-5 conservar '
+                           'todo lo que los jugadores adoran (calles empedradas llenas de vecinos '
+                           'excéntricos, monedas de ayuda ocultas, un misterio que se profundiza '
+                           'capítulo a capítulo) vistiéndolo de latón, tuberías de cobre y trenes '
+                           'de vapor. La exploración se ha reconstruido para las pantallas '
+                           'modernas: te mueves con suavidad por la ciudad, hablas con los '
+                           'vecinos, descubres puzles escondidos en el escenario y utilizas a '
+                           'Coindar, un pequeño robot compañero que detecta las monedas de ayuda '
+                           'ocultas cercanas para que los completistas ya no tengan que tocar cada '
+                           'píxel de cada pantalla. La música principal nace de una colaboración '
+                           'entre el compositor Joe Hisaishi y la cantante Lilas, lo que dice '
+                           'mucho del cuidado puesto en la presentación.'),
+                          ('h2', 'Más puzles que nunca en la saga, diseñados por QuizKnock'),
+                          ('p',
+                           'La característica estrella es la cantidad de puzles. LEVEL-5 afirma '
+                           'que The New World of Steam contiene más puzles que cualquier entrega '
+                           'anterior de la saga, y el récord anterior ya rondaba los 185 puzles. '
+                           'Esta vez los puzles están diseñados por QuizKnock, el grupo japonés de '
+                           'entretenimiento intelectual dirigido por el campeón de concursos '
+                           'Takushi Izawa, un equipo famoso por convertir el conocimiento y el '
+                           'pensamiento lateral en televisión en horario de máxima audiencia. '
+                           'Espera la mezcla clásica de Layton: bloques deslizantes, trucos con '
+                           'cerillas, acertijos, puzles matemáticos, lógica visual y esas '
+                           'preguntas engañosamente sencillas en las que la respuesta obvia es una '
+                           'trampa.'),
+                          ('p',
+                           'Además, esta vez los puzles hacen algo más que abrir puertas. Algunos '
+                           'contribuyen directamente al desarrollo de Steam Bison: al resolverlos, '
+                           'las instalaciones de la ciudad mejoran, de modo que la urbe florece '
+                           'visiblemente a medida que avanza tu investigación. También hay tres '
+                           'minijuegos opcionales, entre ellos recrear pedidos de bebidas a partir '
+                           'de conversaciones escuchadas en un café, transformar objetos en '
+                           'tesoros y programar un pequeño pato robot para superar obstáculos. Una '
+                           'función de notas ampliada te permite garabatear apuntes directamente '
+                           'sobre los puzles, como hacían siempre los fans en la pantalla táctil '
+                           'de la DS. Si ese estilo de deducción tranquila es lo tuyo, nuestros '
+                           '{cat:puzzle|juegos de puzles gratis} y las salas de detectives de '
+                           '{game:escape-room-mysteries|Escape Room Mysteries} satisfacen el mismo '
+                           'antojo en tu navegador, gratis y sin descargas.'),
+                          ('h2', 'Un puzle nuevo cada día durante más de un año'),
+                          ('p',
+                           'La función que podría cambiar la saga para siempre en silencio son los '
+                           'puzles diarios. Durante más de un año después del lanzamiento, LEVEL-5 '
+                           'añadirá un puzle completamente nuevo cada día, sin coste adicional, '
+                           'clasificado de uno a cinco sombreros de Layton según su dificultad, '
+                           'con filtros para encontrar los que aún no has resuelto. La historia '
+                           'terminará, pero el juego seguirá dándote un motivo para volver cada '
+                           'mañana, exactamente el hábito que convirtió los juegos de palabras '
+                           'diarios y los puzles de navegador en un ritual global. Es una '
+                           'respuesta generosa a la queja más antigua sobre los juegos de puzles '
+                           'con historia: que una vez que conoces las respuestas, la magia se '
+                           'agota.'),
+                          ('p',
+                           'Ese ritmo diario merece celebrarse, porque es la misma idea que hay '
+                           'detrás de los mejores juegos gratis online. Un tablero diario de '
+                           '{game:word-groups|Word Groups}, una escena nueva de '
+                           '{game:hidden-treasure|Hidden Treasure} o una partida tranquila de '
+                           '{game:mahjong-garden|Mahjong Garden} funcionan porque respetan tu '
+                           'tiempo: un reto claro, una solución satisfactoria y un motivo para '
+                           'volver mañana. Que Layton adopte el modelo diario demuestra hasta qué '
+                           'punto esa idea ha ganado: incluso una aventura premium de $64.99 '
+                           'quiere ahora formar parte de tu rutina de la mañana, no solo de tu fin '
+                           'de semana.'),
+                          ('h2',
+                           'Por qué este lanzamiento importa para los juegos de puzles en 2026'),
+                          ('p',
+                           'Diciembre de 2026 ha estado repleto de gigantes, y aun así una '
+                           'tranquila aventura de puzles ha acaparado la atención, lo que dice '
+                           'algo real sobre hacia dónde se dirigen los videojuegos. Los juegos de '
+                           'puzles y de fiesta estuvieron entre los pocos géneros móviles que '
+                           'crecieron en descargas este año, los juegos de lógica diarios dominan '
+                           'los portales de navegador y el juego acogedor, ingenioso y sin presión '
+                           'sigue ganando públicos nuevos en todas las plataformas. The New World '
+                           'of Steam es el extremo premium de esa ola: la prueba de que un juego '
+                           'construido sobre pensar, y no sobre los reflejos, puede lanzarse en '
+                           'cuatro plataformas a precio completo y ser tratado como un '
+                           'acontecimiento.'),
+                          ('p',
+                           'Para los jugadores, el consejo práctico es sencillo. Si tienes una '
+                           'Switch, una PS5 o un PC y te encanta un buen misterio, el regreso de '
+                           'Layton es fácil de recomendar, y el año de puzles diarios hace que el '
+                           'precio sea más fácil de justificar. Si juegas en el móvil, o quieres '
+                           'esa misma sensación ahora mismo y gratis, empieza con nuestros '
+                           '{cat:word|juegos de palabras} y {cat:hidden-object|juegos de objetos '
+                           'ocultos}, echa un vistazo a los {articles|últimos artículos de '
+                           'videojuegos} para más cobertura de las tendencias de diciembre y '
+                           'mantén tu propio hábito de puzle diario, sin necesidad de máquina de '
+                           'vapor.'),
+                          ('h2',
+                           'Preguntas frecuentes: Professor Layton and the New World of Steam'),
+                          ('p',
+                           '¿Cuándo salió Professor Layton and the New World of Steam? Se lanzó el '
+                           '9 de diciembre de 2026 en América y Europa y el 10 de diciembre de '
+                           '2026 en Japón, en el mismo instante en todo el mundo.'),
+                          ('p',
+                           '¿En qué plataformas está y cuánto cuesta? En Nintendo Switch 2, '
+                           'Nintendo Switch, PlayStation 5 y PC a través de Steam, por $64.99 en '
+                           'Estados Unidos en todas las plataformas. No hay versión para Xbox.'),
+                          ('p',
+                           '¿Cuántos puzles tiene? LEVEL-5 no ha publicado una cifra exacta, pero '
+                           'confirma que es la mayor de la historia de la saga, diseñados por '
+                           'QuizKnock, más que los aproximadamente 185 del anterior poseedor del '
+                           'récord.'),
+                          ('p',
+                           '¿Qué son los puzles diarios? Un puzle nuevo añadido cada día durante '
+                           'más de un año después del lanzamiento, de forma gratuita, clasificado '
+                           'de uno a cinco sombreros según su dificultad, para que el juego siga '
+                           'creciendo mucho después de que termine la historia.'),
+                          ('p',
+                           '¿Dónde puedo jugar ahora mismo a juegos de puzles gratis? Aquí, en '
+                           'GoPlayNova: cientos de juegos gratis online, incluidos títulos de '
+                           'puzles, palabras, mahjong y objetos ocultos, que funcionan al instante '
+                           'en tu navegador en móvil, tableta u ordenador, en cinco idiomas, sin '
+                           'descargas y sin registro.')]},
+          'pt': {'title': 'Professor Layton and the New World of Steam já saiu: a maior coleção de '
+                          'quebra-cabeças da história da série, com um novo enigma todos os dias '
+                          'durante mais de um ano',
+                 'seo_title': 'Professor Layton New World of Steam: lançamento, plataformas e '
+                              'enigmas diários | GoPlayNova',
+                 'seo_desc': 'Professor Layton and the New World of Steam foi lançado a 9-10 de '
+                             'dezembro de 2026 para Switch 2, Switch, PS5 e PC por $64.99, com '
+                             'mais quebra-cabeças do que nunca e enigmas diários durante mais de '
+                             'um ano. Jogue jogos grátis online agora.',
+                 'excerpt': 'Layton e Luke estão de volta. The New World of Steam foi lançado a '
+                            '9-10 de dezembro de 2026 com a maior coleção de quebra-cabeças que a '
+                            'série já teve, uma cidade americana steampunk para explorar e um '
+                            'enigma diário novinho em folha todos os dias durante mais de um ano.',
+                 'body': [('p',
+                           'Se adora jogos grátis online, jogos de quebra-cabeça e desafios '
+                           'diários para o cérebro, dezembro de 2026 acabou de trazer um dos '
+                           'regressos mais bem-vindos dos videojogos. Professor Layton and the New '
+                           'World of Steam, o oitavo título principal da adorada série de '
+                           'aventuras e enigmas da LEVEL-5, foi lançado em todo o mundo a 9 de '
+                           'dezembro de 2026 nas Américas e na Europa e a 10 de dezembro no Japão '
+                           '— o mesmo momento, dividido pelos fusos horários. É o primeiro jogo '
+                           'principal protagonizado pelo próprio Professor em bem mais de uma '
+                           'década, o primeiro Layton alguma vez lançado para PlayStation 5 e PC, '
+                           'e chega com uma promessa que nenhum título anterior pôde fazer: mais '
+                           'quebra-cabeças do que qualquer outro jogo da série, além de um novo '
+                           'enigma diário todos os dias durante mais de um ano após o lançamento. '
+                           'Para quem gosta de lógica, adivinhas e mistérios tranquilos, este é o '
+                           'lançamento essencial do mês.'),
+                          ('h2', 'Data de lançamento, plataformas e preço: tudo confirmado'),
+                          ('p',
+                           'The New World of Steam está disponível para Nintendo Switch 2, '
+                           'Nintendo Switch, PlayStation 5 e PC através do Steam, com o preço de '
+                           '$64.99 nos Estados Unidos em todas as plataformas, numa única edição '
+                           'standard e sem edição Deluxe nem DLC pago anunciados no lançamento. '
+                           'Não existe versão para Xbox nem para PlayStation 4. A série já vendeu '
+                           'mais de 20 milhões de cópias em todo o mundo, segundo a LEVEL-5, e '
+                           'este lançamento foi claramente pensado para receber tanto os fãs de '
+                           'longa data como quem chega agora pela primeira vez: a história é '
+                           'autónoma, o sistema de exploração foi completamente renovado e as '
+                           'viagens rápidas fazem com que nunca tenha de atravessar a cidade a pé '
+                           'como acontecia na Nintendo DS.'),
+                          ('p',
+                           'Essa lista de plataformas é importante. Layton nasceu nas consolas '
+                           'portáteis da Nintendo e, durante anos, a única forma de jogar era numa '
+                           'DS, numa 3DS ou numa adaptação para telemóvel. Ao ser lançado em '
+                           'simultâneo para Switch 2, Switch, PS5 e Steam, a série chega ao maior '
+                           'público que alguma vez teve, incluindo os jogadores de PC que, nos '
+                           'últimos anos, se apaixonaram por jogos diários de palavras, enigmas de '
+                           'lógica e aventuras acolhedoras de detetive. É exatamente o mesmo '
+                           'público que mantém vivos os jogos de quebra-cabeça gratuitos no '
+                           'navegador: pessoas que querem um problema inteligente, uma história '
+                           'calorosa e dez minutos de calma com uma chávena de chá.'),
+                          ('h2',
+                           'Steam Bison: uma cidade steampunk, um pistoleiro fantasma e um '
+                           'reencontro'),
+                          ('p',
+                           'A história passa-se um ano depois dos acontecimentos de Professor '
+                           'Layton and the Unwound Future. Luke Triton, o antigo aprendiz de '
+                           'Layton, mudou-se para a América, onde a era do Faroeste acabou de '
+                           'terminar e a tecnologia a vapor está em plena expansão. Na '
+                           'extraordinária cidade de Steam Bison — uma cidade-vitrine da fronteira '
+                           'transformada pelos rápidos avanços da engenharia a vapor — Luke '
+                           'construiu a sua própria reputação a resolver casos locais, e os '
+                           'habitantes chamam-lhe «Grande Detetive Luke». Quando acontece um '
+                           'incidente misterioso, incluindo um pistoleiro fantasma que raptou uma '
+                           'herdeira rica e um bando que ameaça a cidade, Luke escreve ao seu '
+                           'antigo mentor, e Layton atravessa o Atlântico para ajudar.'),
+                          ('p',
+                           'É um ponto de partida inteligente. Steam Bison permite à LEVEL-5 '
+                           'manter tudo o que os jogadores adoram — ruas empedradas cheias de '
+                           'habitantes excêntricos, moedas de dica escondidas, um mistério que se '
+                           'aprofunda capítulo a capítulo — vestindo tudo isso de latão, tubos de '
+                           'cobre e comboios a vapor. A exploração foi reconstruída para os ecrãs '
+                           'modernos: desloca-se suavemente pela cidade, conversa com os '
+                           'habitantes, descobre quebra-cabeças escondidos no cenário e usa o '
+                           'Coindar, um pequeno robô companheiro que deteta moedas de dica '
+                           'escondidas nas proximidades, para que os completistas já não precisem '
+                           'de tocar em cada pixel de cada ecrã. A música do tema resulta de uma '
+                           'colaboração entre o compositor Joe Hisaishi e a cantora Lilas, o que '
+                           'diz bem do cuidado posto na apresentação.'),
+                          ('h2',
+                           'O maior número de quebra-cabeças da história da série, criados pela '
+                           'QuizKnock'),
+                          ('p',
+                           'A grande novidade é a quantidade de enigmas. A LEVEL-5 afirma que The '
+                           'New World of Steam contém mais quebra-cabeças do que qualquer título '
+                           'anterior da série — e o recorde anterior já rondava os 185 enigmas. '
+                           'Desta vez, os quebra-cabeças são criados pela QuizKnock, o grupo '
+                           'japonês de entretenimento intelectual liderado pelo campeão de quizzes '
+                           'Takushi Izawa, uma equipa famosa por transformar conhecimento e '
+                           'pensamento lateral em televisão em horário nobre. Espere a mistura '
+                           'clássica de Layton: blocos deslizantes, truques com fósforos, '
+                           'adivinhas, problemas de matemática, lógica visual e aquelas perguntas '
+                           'enganadoramente simples em que a resposta óbvia é uma armadilha.'),
+                          ('p',
+                           'Desta vez, os quebra-cabeças fazem mais do que abrir portas. Alguns '
+                           'contribuem diretamente para o desenvolvimento de Steam Bison: ao '
+                           'resolvê-los, as instalações da cidade são melhoradas, pelo que a '
+                           'cidade floresce visivelmente à medida que a sua investigação avança. '
+                           'Existem também três minijogos opcionais, incluindo recriar pedidos de '
+                           'bebidas a partir de conversas ouvidas num café, transformar objetos em '
+                           'tesouros e programar um pequeno pato robô através de obstáculos. Uma '
+                           'função de notas alargada permite-lhe rabiscar apontamentos diretamente '
+                           'sobre os enigmas, como os fãs sempre fizeram no ecrã tátil da DS. Se '
+                           'esse estilo de dedução tranquila é a sua praia, os nossos '
+                           '{cat:puzzle|jogos de quebra-cabeça grátis} e as salas de detetive de '
+                           '{game:escape-room-mysteries|Escape Room Mysteries} satisfazem '
+                           'exatamente a mesma vontade no seu navegador, gratuitamente e sem '
+                           'downloads.'),
+                          ('h2', 'Um novo enigma todos os dias durante mais de um ano'),
+                          ('p',
+                           'A funcionalidade que pode mudar a série para sempre, discretamente, '
+                           'são os Enigmas Diários. Durante mais de um ano após o lançamento, a '
+                           'LEVEL-5 vai acrescentar um quebra-cabeça novinho em folha todos os '
+                           'dias, sem custo adicional, classificado de um a cinco chapéus de '
+                           'Layton consoante a dificuldade, com filtros para encontrar aqueles que '
+                           'ainda não resolveu. A história vai terminar, mas o jogo continuará a '
+                           'dar-lhe uma razão para voltar todas as manhãs — exatamente o ciclo de '
+                           'hábito que transformou os jogos diários de palavras e os enigmas de '
+                           'navegador num ritual global. É uma resposta generosa à queixa mais '
+                           'antiga sobre os jogos de enigmas com história: a de que, depois de '
+                           'conhecer as respostas, a magia se esgota.'),
+                          ('p',
+                           'Esse ritmo diário merece ser celebrado, porque é a mesma ideia por '
+                           'trás dos melhores jogos grátis online. Um tabuleiro diário de '
+                           '{game:word-groups|Word Groups}, uma cena nova de '
+                           '{game:hidden-treasure|Hidden Treasure} ou uma partida calma de '
+                           '{game:mahjong-garden|Mahjong Garden} funciona porque respeita o seu '
+                           'tempo: um desafio claro, uma solução satisfatória e uma razão para '
+                           'voltar amanhã. O facto de Layton adotar o modelo diário mostra até que '
+                           'ponto essa ideia venceu — até uma aventura premium de $64.99 quer '
+                           'agora fazer parte da sua rotina matinal, e não apenas do seu fim de '
+                           'semana.'),
+                          ('h2',
+                           'Porque é que este lançamento é importante para os jogos de '
+                           'quebra-cabeça em 2026'),
+                          ('p',
+                           'Dezembro de 2026 tem estado cheio de gigantes, e mesmo assim uma '
+                           'aventura tranquila de enigmas conseguiu captar as atenções — e isso '
+                           'diz algo de real sobre o rumo dos videojogos. Os jogos de '
+                           'quebra-cabeça e de festa estiveram entre os poucos géneros móveis que '
+                           'cresceram em downloads este ano, os jogos diários de lógica dominam os '
+                           'portais de navegador e o jogo acolhedor, inteligente e sem pressão '
+                           'continua a conquistar novos públicos em todas as plataformas. The New '
+                           'World of Steam é o extremo premium dessa onda: a prova de que um jogo '
+                           'construído sobre o pensamento, e não sobre os reflexos, pode ser '
+                           'lançado em quatro plataformas a preço completo e ser tratado como um '
+                           'acontecimento.'),
+                          ('p',
+                           'Para os jogadores, o conselho prático é simples. Se tem uma Switch, '
+                           'uma PS5 ou um PC e adora um bom mistério, o regresso de Layton é fácil '
+                           'de recomendar, e o ano de enigmas diários torna o preço mais fácil de '
+                           'justificar. Se joga no telemóvel, ou se quer essa mesma sensação agora '
+                           'mesmo e de graça, comece pelos nossos {cat:word|jogos de palavras} e '
+                           '{cat:hidden-object|jogos de objetos escondidos}, explore os '
+                           '{articles|artigos de videojogos mais recentes} para mais cobertura das '
+                           'tendências de dezembro e crie o seu próprio hábito de enigma diário — '
+                           'sem necessidade de máquina a vapor.'),
+                          ('h2',
+                           'Perguntas frequentes: Professor Layton and the New World of Steam'),
+                          ('p',
+                           'Quando foi lançado Professor Layton and the New World of Steam? Foi '
+                           'lançado a 9 de dezembro de 2026 nas Américas e na Europa e a 10 de '
+                           'dezembro de 2026 no Japão, no mesmo momento em todo o mundo.'),
+                          ('p',
+                           'Em que plataformas está disponível e quanto custa? Nintendo Switch 2, '
+                           'Nintendo Switch, PlayStation 5 e PC através do Steam, por $64.99 nos '
+                           'EUA em todas as plataformas. Não existe versão para Xbox.'),
+                          ('p',
+                           'Quantos quebra-cabeças tem? A LEVEL-5 não publicou um número exato, '
+                           'mas confirma que é o maior da história da série, criado pela QuizKnock '
+                           '— mais do que os cerca de 185 do anterior detentor do recorde.'),
+                          ('p',
+                           'O que são os enigmas diários? Um novo quebra-cabeça acrescentado todos '
+                           'os dias durante mais de um ano após o lançamento, gratuitamente, '
+                           'classificado de um a cinco chapéus consoante a dificuldade, para que o '
+                           'jogo continue a crescer muito depois de a história terminar.'),
+                          ('p',
+                           'Onde posso jogar jogos de quebra-cabeça grátis agora mesmo? Aqui, no '
+                           'GoPlayNova: centenas de jogos grátis online, incluindo títulos de '
+                           'quebra-cabeça, palavras, mahjong e objetos escondidos, que funcionam '
+                           'instantaneamente no seu navegador, no telemóvel, tablet ou computador, '
+                           'em cinco línguas, sem downloads e sem registo.')]}}},
 {'slug': 'mobile-games-2026-133000-releases-downloads-fall-puzzle-party-grow',
  'date': '2026-12-18',
  'hero': 'mobile-games-2026-release-flood-smartphone-art.webp',
