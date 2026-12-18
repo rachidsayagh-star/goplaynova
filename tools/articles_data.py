@@ -16,6 +16,830 @@
 #   {game:<slug>|<label>}  {cat:<slug>|<label>}  {articles|<label>}
 # Arabic copy is Fusha (owner order). No invented statistics or fake news.
 ARTICLES = [
+{'slug': 'ace-combat-8-free-demo-december-2026-mission-4',
+ 'date': '2026-12-18',
+ 'hero': 'ace-combat-8-free-demo-fighter-jets-sunset-art.webp',
+ 'hero_kind': 'generated',
+ 'inline': 'ace-combat-8-free-demo-pilot-cockpit-photo.webp',
+ 'inline_kind': 'real',
+ 'inline_alt': {'en': 'A real pilot in helmet and oxygen mask waving from the open cockpit of a '
+                      'grey fighter jet under a cloudy sky',
+                'ar': 'طيار حقيقي يرتدي الخوذة وقناع الأكسجين ويلوّح من قمرة قيادة مفتوحة لطائرة '
+                      'مقاتلة رمادية تحت سماء غائمة',
+                'fr': 'Un vrai pilote casqué avec masque à oxygène saluant depuis le cockpit '
+                      'ouvert d’un avion de chasse gris sous un ciel nuageux',
+                'es': 'Un piloto real con casco y máscara de oxígeno saludando desde la cabina '
+                      'abierta de un caza gris bajo un cielo nublado',
+                'pt': 'Um piloto real com capacete e máscara de oxigénio a acenar da cabina aberta '
+                      'de um caça cinzento sob um céu nublado'},
+ 'related': ['nova-fleet-command', 'sky-petal-roll', 'monster-survivors', 'nova-archery-masters'],
+ 'i18n': {'en': {'title': 'Ace Combat 8 Free Demo Is Out Now: Play to Mission 4 on PS5, Xbox and '
+                          'PC, Progress Carries Over',
+                 'seo_title': 'Ace Combat 8 Free Demo: Mission 4, Save Transfer, PS5 Xbox PC | '
+                              'GoPlayNova',
+                 'seo_desc': 'The Ace Combat 8: Wings of Theve free demo launched 17 December 2026 '
+                             'on PS5, Xbox Series X|S and Steam. Play the campaign to Mission 4, '
+                             'try Campaign Training, and carry your progress into the full game.',
+                 'excerpt': 'Bandai Namco has released a free Ace Combat 8: Wings of Theve demo on '
+                            'PS5, Xbox Series X|S and Steam, covering the campaign prologue '
+                            'through Mission 4 with save carryover to the full game.',
+                 'body': [('p',
+                           'The Ace Combat 8 free demo is the flight-game story of this week. '
+                           'Bandai Namco and Project Aces released the playable demo for Ace '
+                           'Combat 8: Wings of Theve on 17 December 2026 for PlayStation 5, Xbox '
+                           'Series X|S and PC via Steam, roughly two months after the full game '
+                           'launched in early October. It is not a one-mission teaser: you can fly '
+                           'the campaign from its prologue all the way through Mission 4, sample '
+                           'selected sections of Campaign Training, and — most importantly — carry '
+                           'your campaign progress straight into the full version if you decide to '
+                           'buy it. For anyone who loves free online games, trending games and big '
+                           'console releases alike, it is exactly how a modern demo should work: '
+                           'generous, honest about its limits, and respectful of your time.'),
+                          ('h2', 'What the Ace Combat 8 demo includes'),
+                          ('p',
+                           'According to Bandai Namco’s demo description, the trial contains two '
+                           'playable parts. First, Campaign Mode up to Mission 4, so you '
+                           'experience the opening arc of the story rather than a disconnected '
+                           'slice. Second, selected sections of Campaign Training, the mode that '
+                           'teaches the controls and systems before the harder dogfights begin. '
+                           'Online Mode is not available in the demo, and the publisher notes that '
+                           'some specifications of the demo may differ from those of the full '
+                           'version, so treat performance and balance details as a preview rather '
+                           'than a final verdict.'),
+                          ('p',
+                           'That structure matters. Ace Combat has always lived on the feeling of '
+                           'its missions — the radio chatter, the wingmen, the sudden turn from '
+                           'patrol to crisis — and four missions are enough to judge whether that '
+                           'feeling is back. The story in Wings of Theve is self-contained within '
+                           'this entry, so newcomers do not need to have finished the earlier '
+                           'games to follow the fight for the Federation of Central Usea. '
+                           'Returning pilots, meanwhile, get to check how the new aircraft '
+                           'handling, weapons and mission pacing feel in their own hands instead '
+                           'of relying on trailers.'),
+                          ('h2', 'Save carryover: your demo hours are not wasted'),
+                          ('p',
+                           'The single best feature of this demo is progress transfer. Bandai '
+                           'Namco confirms that campaign progress made in the demo can be carried '
+                           'over to the full version, so finishing the first missions now does not '
+                           'mean replaying them later. In an era when many trials reset '
+                           'everything, that turns the demo into a genuine head start: learn the '
+                           'controls in Training, clear the opening missions, unlock what the '
+                           'early campaign offers, and continue from Mission 5 onward if you '
+                           'upgrade. It also lowers the risk of buying during the holiday sales, '
+                           'because you already know the game runs well on your machine and that '
+                           'its style suits you.'),
+                          ('p',
+                           'There is a timing angle too. The demo arrives in the middle of the '
+                           'December sales season: on Steam, the Standard Edition has been listed '
+                           'at 30 percent off during the Winter Sale, down from 69.99 to 48.99 US '
+                           'dollars, with the offer reported to run until 4 January. Console '
+                           'players should check the PlayStation Store and Xbox Store listings in '
+                           'their own region, since prices and discounts vary. The sensible order '
+                           'is demo first, purchase second — fly the four missions, then decide '
+                           'with evidence instead of hype.'),
+                          ('h2', 'Where to download it, platform by platform'),
+                          ('p',
+                           'On PlayStation 5, search the PlayStation Store for Ace Combat 8: Wings '
+                           'of Theve and choose the free demo listing. On Xbox Series X|S, the '
+                           'demo has its own store page dated 17 December 2026; the Xbox listing '
+                           'highlights 4K Ultra HD, HDR10, ray tracing, 60 fps+ gameplay and Xbox '
+                           'cloud saves, which is a useful checklist of what the full version '
+                           'offers on that hardware. On PC, the demo is a separate free download '
+                           'on Steam, and Bandai Namco advises Steam players to update Windows to '
+                           'the latest version before playing to avoid launch or compatibility '
+                           'problems.'),
+                          ('p',
+                           'PC players should check their hardware before downloading, because '
+                           'this is a demanding game. The minimum requirements listed on Steam '
+                           'include Windows 11, an Intel Core i7-10700K or AMD Ryzen 5 3600X '
+                           'processor, 16 GB of RAM and a graphics card with hardware ray tracing '
+                           'support such as an RTX 2060 with 6 GB or an RX 6600 XT, targeting '
+                           '1080p upscaled at 30 frames per second on Low settings. An SSD and a '
+                           'large amount of free storage — around 150 GB is listed — are also part '
+                           'of the picture. If your PC sits below that line, the console demo is '
+                           'the safer way to judge the game.'),
+                          ('h2', 'What is missing: online play and Season 2'),
+                          ('p',
+                           'The clear limitation is multiplayer. Online Mode is locked in the '
+                           'demo, so you cannot test matchmaking, online balance or rewards. That '
+                           'matters because Ace Combat Online’s second season started on 1 '
+                           'December 2026 with cross-play across PS5, Xbox Series X|S and PC, and '
+                           'none of that is visible from the trial. If competitive or cooperative '
+                           'online flying is your main reason to buy, the demo will tell you how '
+                           'the jets feel but not how the online community plays. Everyone else — '
+                           'campaign fans, story players, and anyone deciding between this and '
+                           'other December releases — gets a fair and substantial sample.'),
+                          ('p',
+                           'It is also worth remembering what a demo cannot show: later aircraft, '
+                           'later missions, the full difficulty curve and the endgame. Four '
+                           'missions reveal the opening, not the whole campaign. Still, compared '
+                           'with the industry habit of releasing no trial at all, a free '
+                           'four-mission demo with save transfer is a consumer-friendly move, and '
+                           'it fits a wider December 2026 trend of publishers letting players try '
+                           'before they buy during the holiday rush.'),
+                          ('h2', 'Why this demo is trending this week'),
+                          ('p',
+                           'Flight games occupy a special place in gaming. They are too technical '
+                           'for some players and pure joy for others, and Ace Combat has carried '
+                           'the arcade flight banner for decades by mixing realistic jets with '
+                           'dramatic, accessible missions. A free demo lowers the barrier for the '
+                           'curious: no purchase, no subscription, just download and fly. That is '
+                           'the same instant-access spirit that makes browser games and free '
+                           'online games so popular — the distance between hearing about a game '
+                           'and playing it shrinks to minutes. If the demo hooks you but you want '
+                           'something lighter between sorties, our {cat:arcade|arcade games} and '
+                           'strategy picks such as {game:nova-fleet-command|Nova Fleet Command} '
+                           'run free in your browser with no download at all, and '
+                           '{game:sky-petal-roll|Sky Petal Roll} offers a calmer kind of sky.'),
+                          ('p',
+                           'The demo also lands at a moment when December calendars are crowded '
+                           'with sales, seasonal events and final subscription additions of the '
+                           'year. Players are choosing carefully where their money and time go. A '
+                           'publisher confident enough to hand over its opening four missions for '
+                           'free is making a strong claim about its game — and giving every '
+                           'undecided pilot the tools to verify that claim personally. That '
+                           'confidence, more than any trailer, is why this release is being talked '
+                           'about this week.'),
+                          ('h2', 'Tips before your first sortie'),
+                          ('p',
+                           'Start with Campaign Training even if you have flown earlier Ace Combat '
+                           'games; the selected sections are there to rebuild your instincts for '
+                           'this entry’s controls. Then fly the campaign on a difficulty that lets '
+                           'you enjoy the story first — you can always replay missions for better '
+                           'ranks once the systems feel natural. Pay attention to how the game '
+                           'teaches missile timing, target switching and energy management, '
+                           'because those three skills decide most dogfights. And if you plan to '
+                           'buy, finish Mission 4 in the demo so your carried-over save drops you '
+                           'straight into new content instead of a replay.'),
+                          ('p',
+                           'Finally, check the practicalities: enough free storage, updated system '
+                           'software on console, updated Windows and graphics drivers on PC, and a '
+                           'controller setup you are comfortable with for long banking turns. A '
+                           'few minutes of preparation prevents the most common demo frustrations '
+                           'and lets the flying itself be the only thing you judge.'),
+                          ('h2', 'Frequently asked questions'),
+                          ('p',
+                           'Is the Ace Combat 8 demo really free? Yes. It launched on 17 December '
+                           '2026 as a free download on PlayStation 5, Xbox Series X|S and Steam, '
+                           'with no purchase required to play the included content.'),
+                          ('p',
+                           'How far can you play? Through Mission 4 of Campaign Mode, plus '
+                           'selected sections of Campaign Training. Online Mode is not included, '
+                           'and some demo specifications may differ from the full version.'),
+                          ('p',
+                           'Does progress carry over? Yes, campaign progress from the demo carries '
+                           'into the full game, so you continue instead of restarting. For more '
+                           'trending games news, free online games and guides, keep an eye on our '
+                           '{articles|articles section}, updated every day.')]},
+          'ar': {'title': 'النسخة التجريبية المجانية من Ace Combat 8 متوفرة الآن: العب حتى المهمة '
+                          'الرابعة على PS5 وXbox والحاسوب مع نقل تقدمك',
+                 'seo_title': 'ديمو Ace Combat 8 المجاني: المهمة 4 ونقل الحفظ على PS5 وXbox وPC | '
+                              'GoPlayNova',
+                 'seo_desc': 'صدرت النسخة التجريبية المجانية من Ace Combat 8: Wings of Theve في 17 '
+                             'ديسمبر 2026 على PS5 وXbox Series X|S وSteam. العب الحملة حتى المهمة '
+                             'الرابعة وجرّب التدريب وانقل تقدمك إلى اللعبة الكاملة.',
+                 'excerpt': 'أصدرت Bandai Namco نسخة تجريبية مجانية من Ace Combat 8: Wings of '
+                            'Theve على PS5 وXbox Series X|S وSteam، تشمل مقدمة الحملة حتى المهمة '
+                            'الرابعة مع نقل الحفظ إلى النسخة الكاملة.',
+                 'body': [('p',
+                           'النسخة التجريبية المجانية من Ace Combat 8 هي خبر ألعاب الطيران الأبرز '
+                           'هذا الأسبوع. فقد أصدرت Bandai Namco وفريق Project Aces الديمو القابل '
+                           'للعب من Ace Combat 8: Wings of Theve في 17 ديسمبر 2026 على PlayStation '
+                           '5 وXbox Series X|S والحاسوب عبر Steam، بعد نحو شهرين من صدور اللعبة '
+                           'الكاملة في مطلع أكتوبر. وليس الأمر مجرد مهمة واحدة للتشويق؛ إذ يمكنك '
+                           'خوض الحملة من مقدمتها حتى نهاية المهمة الرابعة، وتجربة أجزاء مختارة من '
+                           'تدريب الحملة، والأهم من ذلك نقل تقدمك في الحملة مباشرة إلى النسخة '
+                           'الكاملة إذا قررت الشراء. ولكل من يحب ألعاب أونلاين مجانية والألعاب '
+                           'الرائجة وإصدارات المنصات الكبيرة، هكذا يجب أن تكون النسخة التجريبية '
+                           'الحديثة: سخية، وصريحة في حدودها، وتحترم وقت اللاعب.'),
+                          ('h2', 'ماذا تتضمن النسخة التجريبية من Ace Combat 8؟'),
+                          ('p',
+                           'وفق وصف Bandai Namco للديمو، تتكون التجربة من جزأين قابلين للعب. الأول '
+                           'هو طور الحملة حتى المهمة الرابعة، فتعيش بداية القصة كاملة بدل مقطع '
+                           'منفصل لا سياق له. والثاني أجزاء مختارة من تدريب الحملة، وهو الطور الذي '
+                           'يعلّمك التحكم والأنظمة قبل أن تبدأ المعارك الجوية الأصعب. أما طور '
+                           'اللعب عبر الإنترنت فغير متاح في النسخة التجريبية، وتنبّه الشركة إلى أن '
+                           'بعض مواصفات الديمو قد تختلف عن النسخة الكاملة، لذا تعامل مع الأداء '
+                           'والتوازن بوصفهما معاينة لا حكما نهائيا.'),
+                          ('p',
+                           'لهذه البنية أهميتها، لأن سلسلة Ace Combat عاشت دائما على إحساس مهامها: '
+                           'أحاديث اللاسلكي، والرفاق في الجناح، والتحول المفاجئ من دورية هادئة إلى '
+                           'أزمة مشتعلة. وأربع مهام تكفي للحكم على عودة هذا الإحساس. قصة Wings of '
+                           'Theve قائمة بذاتها داخل هذا الجزء، فلا يحتاج الوافدون الجدد إلى إنهاء '
+                           'الأجزاء السابقة لفهم المعركة من أجل اتحاد وسط يوسيا. أما الطيارون '
+                           'العائدون فيتحققون بأنفسهم من إحساس قيادة الطائرات الجديدة والأسلحة '
+                           'وإيقاع المهام، بدل الاعتماد على المقاطع الدعائية وحدها.'),
+                          ('h2', 'نقل الحفظ: ساعاتك في الديمو لا تضيع'),
+                          ('p',
+                           'أفضل ميزة في هذا الديمو هي نقل التقدم. تؤكد Bandai Namco أن تقدم '
+                           'الحملة المحرز في النسخة التجريبية يمكن نقله إلى النسخة الكاملة، فإنهاء '
+                           'المهام الأولى الآن لا يعني إعادتها لاحقا. وفي زمن تصفّر فيه تجارب '
+                           'كثيرة كل شيء، يتحول الديمو إلى بداية حقيقية متقدمة: تعلّم التحكم في '
+                           'التدريب، وأنهِ المهام الافتتاحية، وافتح ما تمنحه بداية الحملة، ثم تابع '
+                           'من المهمة الخامسة فصاعدا إذا رقّيت إلى النسخة الكاملة. كما يقلّل ذلك '
+                           'مخاطرة الشراء في تخفيضات العطلات، لأنك تعرف مسبقا أن اللعبة تعمل جيدا '
+                           'على جهازك وأن أسلوبها يناسبك.'),
+                          ('p',
+                           'هناك أيضا عامل التوقيت، إذ يصل الديمو في قلب موسم تخفيضات ديسمبر: فعلى '
+                           'Steam عُرضت النسخة القياسية بخصم 30 في المئة خلال تخفيضات الشتاء، من '
+                           '69.99 إلى 48.99 دولارا أمريكيا، مع تقارير بأن العرض يستمر حتى 4 يناير. '
+                           'وعلى لاعبي المنصات مراجعة متجري PlayStation وXbox في منطقتهم، لأن '
+                           'الأسعار والخصومات تختلف. والترتيب الحكيم هو الديمو أولا ثم الشراء: '
+                           'حلّق في المهام الأربع، ثم قرر بالأدلة لا بالضجيج.'),
+                          ('h2', 'من أين تحمّله على كل منصة؟'),
+                          ('p',
+                           'على PlayStation 5 ابحث في متجر PlayStation عن Ace Combat 8: Wings of '
+                           'Theve واختر صفحة النسخة التجريبية المجانية. وعلى Xbox Series X|S '
+                           'للديمو صفحته الخاصة في المتجر بتاريخ 17 ديسمبر 2026، وتبرز صفحة Xbox '
+                           'دعما لدقة 4K Ultra HD وHDR10 وتتبع الأشعة وأكثر من 60 إطارا في الثانية '
+                           'والحفظ السحابي، وهي قائمة مفيدة لما تقدمه النسخة الكاملة على ذلك '
+                           'الجهاز. وعلى الحاسوب الديمو تحميل مجاني منفصل على Steam، وتنصح Bandai '
+                           'Namco لاعبي Steam بتحديث Windows إلى أحدث إصدار قبل اللعب لتجنب مشكلات '
+                           'الإطلاق والتوافق.'),
+                          ('p',
+                           'على لاعبي الحاسوب فحص عتادهم قبل التحميل، لأنها لعبة متطلبة. تشمل '
+                           'المتطلبات الدنيا المدرجة على Steam نظام Windows 11 ومعالج Intel Core '
+                           'i7-10700K أو AMD Ryzen 5 3600X وذاكرة 16 غيغابايت وبطاقة رسوميات تدعم '
+                           'تتبع الأشعة عتاديا مثل RTX 2060 بسعة 6 غيغابايت أو RX 6600 XT، بهدف '
+                           'دقة 1080p مكبّرة عند 30 إطارا في الثانية على الإعدادات المنخفضة. كما '
+                           'يدخل في الصورة قرص SSD ومساحة حرة كبيرة، إذ تُذكر نحو 150 غيغابايت. '
+                           'فإذا كان حاسوبك دون هذا الخط، فديمو المنصات هو الطريق الأسلم للحكم على '
+                           'اللعبة.'),
+                          ('h2', 'ما الغائب؟ اللعب عبر الإنترنت والموسم الثاني'),
+                          ('p',
+                           'الحد الواضح هو اللعب الجماعي، إذ طور الإنترنت مقفل في الديمو، فلا '
+                           'يمكنك اختبار التوفيق بين اللاعبين ولا توازن اللعب الشبكي ولا مكافآته. '
+                           'ويهم ذلك لأن الموسم الثاني من Ace Combat Online بدأ في 1 ديسمبر 2026 '
+                           'مع لعب مشترك بين PS5 وXbox Series X|S والحاسوب، ولا يظهر شيء من ذلك في '
+                           'التجربة. فإذا كان الطيران التنافسي أو التعاوني عبر الإنترنت سببك '
+                           'الرئيسي للشراء، سيخبرك الديمو بإحساس الطائرات لا بكيفية لعب المجتمع '
+                           'الشبكي. أما الباقون، من عشاق الحملة والقصة وكل من يفاضل بين إصدارات '
+                           'ديسمبر، فيحصلون على عينة عادلة ووافية.'),
+                          ('p',
+                           'ويجدر تذكّر ما لا يستطيع الديمو إظهاره: الطائرات اللاحقة والمهام '
+                           'المتقدمة ومنحنى الصعوبة الكامل ونهاية اللعبة. فأربع مهام تكشف '
+                           'الافتتاحية لا الحملة كلها. ومع ذلك، مقارنة بعادة الصناعة في عدم تقديم '
+                           'أي تجربة أصلا، يعد ديمو مجاني من أربع مهام مع نقل الحفظ خطوة صديقة '
+                           'للمستهلك، وينسجم مع توجه أوسع في ديسمبر 2026 نحو ترك اللاعبين يجرّبون '
+                           'قبل الشراء في زحمة العطلات.'),
+                          ('h2', 'لماذا يتصدر هذا الديمو ترند الأسبوع؟'),
+                          ('p',
+                           'لألعاب الطيران مكانة خاصة؛ فهي تقنية أكثر من اللازم لبعض اللاعبين '
+                           'ومتعة خالصة لآخرين، وقد حملت Ace Combat راية الطيران الأركيدي عقودا '
+                           'بمزجها طائرات واقعية بمهام درامية سهلة الوصول. والديمو المجاني يخفض '
+                           'الحاجز أمام الفضوليين: لا شراء ولا اشتراك، فقط حمّل وحلّق. وهي روح '
+                           'الوصول الفوري نفسها التي تجعل ألعاب المتصفح وألعاب أونلاين مجانية بهذه '
+                           'الشعبية، إذ تنكمش المسافة بين سماعك عن لعبة ولعبها إلى دقائق. فإذا '
+                           'شدّك الديمو وأردت شيئا أخف بين الطلعات، تعمل {cat:arcade|ألعاب '
+                           'الأركيد} لدينا وخيارات استراتيجية مثل {game:nova-fleet-command|Nova '
+                           'Fleet Command} مجانا في متصفحك دون أي تحميل، وتقدم '
+                           '{game:sky-petal-roll|Sky Petal Roll} سماء أهدأ.'),
+                          ('p',
+                           'يصل الديمو أيضا في لحظة تزدحم فيها جداول ديسمبر بالتخفيضات والفعاليات '
+                           'الموسمية وآخر إضافات الاشتراكات في السنة، فيختار اللاعبون بعناية أين '
+                           'يذهب مالهم ووقتهم. وشركة واثقة بما يكفي لتسليم مهامها الأربع الأولى '
+                           'مجانا تطلق ادعاء قويا عن لعبتها، وتمنح كل طيار متردد الأدوات للتحقق من '
+                           'ذلك بنفسه. وهذه الثقة، أكثر من أي مقطع دعائي، هي سبب حديث الجميع عن '
+                           'هذا الإصدار هذا الأسبوع.'),
+                          ('h2', 'نصائح قبل طلعتك الأولى'),
+                          ('p',
+                           'ابدأ بتدريب الحملة حتى لو حلّقت في أجزاء Ace Combat سابقة؛ فالأجزاء '
+                           'المختارة موجودة لإعادة بناء حدسك لتحكم هذا الجزء. ثم خض الحملة بمستوى '
+                           'صعوبة يتيح لك الاستمتاع بالقصة أولا، ويمكنك دائما إعادة المهام لرتب '
+                           'أفضل حين تصبح الأنظمة طبيعية. وانتبه إلى كيفية تعليم اللعبة توقيت '
+                           'الصواريخ وتبديل الأهداف وإدارة الطاقة، لأن هذه المهارات الثلاث تحسم '
+                           'معظم المعارك الجوية. وإذا نويت الشراء فأنهِ المهمة الرابعة في الديمو '
+                           'ليضعك حفظك المنقول مباشرة في محتوى جديد بدل الإعادة.'),
+                          ('p',
+                           'أخيرا تحقق من الأمور العملية: مساحة حرة كافية، وتحديث نظام المنصة، '
+                           'وتحديث Windows وتعريفات بطاقة الرسوميات على الحاسوب، وإعداد يد تحكم '
+                           'ترتاح له في المنعطفات الطويلة المائلة. دقائق من التحضير تمنع أكثر '
+                           'إحباطات الديمو شيوعا وتجعل الطيران نفسه هو الشيء الوحيد الذي تحكم '
+                           'عليه.'),
+                          ('h2', 'الأسئلة الشائعة'),
+                          ('p',
+                           'هل ديمو Ace Combat 8 مجاني حقا؟ نعم، صدر في 17 ديسمبر 2026 تحميلا '
+                           'مجانيا على PlayStation 5 وXbox Series X|S وSteam، دون حاجة إلى شراء '
+                           'للعب المحتوى المضمّن.'),
+                          ('p',
+                           'إلى أي مدى يمكنك اللعب؟ حتى المهمة الرابعة من طور الحملة، إضافة إلى '
+                           'أجزاء مختارة من تدريب الحملة. طور الإنترنت غير مضمّن، وبعض مواصفات '
+                           'الديمو قد تختلف عن النسخة الكاملة.'),
+                          ('p',
+                           'هل ينتقل التقدم؟ نعم، ينتقل تقدم الحملة من الديمو إلى اللعبة الكاملة '
+                           'فتتابع بدل أن تبدأ من الصفر. ولمزيد من أخبار الألعاب الرائجة وألعاب '
+                           'أونلاين مجانية والأدلة، تابع {articles|قسم المقالات} لدينا الذي يتحدث '
+                           'كل يوم.')]},
+          'fr': {'title': 'La démo gratuite d’Ace Combat 8 est disponible : jouez jusqu’à la '
+                          'Mission 4 sur PS5, Xbox et PC, progression conservée',
+                 'seo_title': 'Démo gratuite Ace Combat 8 : Mission 4, transfert de sauvegarde PS5 '
+                              'Xbox PC | GoPlayNova',
+                 'seo_desc': 'La démo gratuite d’Ace Combat 8: Wings of Theve est sortie le 17 '
+                             'décembre 2026 sur PS5, Xbox Series X|S et Steam. Jouez la campagne '
+                             'jusqu’à la Mission 4, essayez l’entraînement et transférez votre '
+                             'progression.',
+                 'excerpt': 'Bandai Namco a publié une démo gratuite d’Ace Combat 8: Wings of '
+                            'Theve sur PS5, Xbox Series X|S et Steam, du prologue de la campagne à '
+                            'la Mission 4, avec transfert de sauvegarde vers le jeu complet.',
+                 'body': [('p',
+                           'La démo gratuite d’Ace Combat 8 est le sujet jeux d’avion de la '
+                           'semaine. Bandai Namco et Project Aces ont publié la démo jouable d’Ace '
+                           'Combat 8: Wings of Theve le 17 décembre 2026 sur PlayStation 5, Xbox '
+                           'Series X|S et PC via Steam, environ deux mois après la sortie du jeu '
+                           'complet début octobre. Ce n’est pas un simple aperçu d’une mission : '
+                           'vous pouvez voler dans la campagne depuis son prologue jusqu’à la fin '
+                           'de la Mission 4, essayer des sections choisies de l’Entraînement de '
+                           'campagne et, surtout, transférer votre progression directement dans la '
+                           'version complète si vous décidez de l’acheter. Pour tous les amateurs '
+                           'de jeux en ligne gratuits, de jeux tendance et de grandes sorties '
+                           'console, c’est exactement ainsi qu’une démo moderne doit fonctionner : '
+                           'généreuse, honnête sur ses limites et respectueuse de votre temps.'),
+                          ('h2', 'Ce que contient la démo d’Ace Combat 8'),
+                          ('p',
+                           'Selon la description de Bandai Namco, l’essai comporte deux parties '
+                           'jouables. D’abord le mode Campagne jusqu’à la Mission 4, pour vivre '
+                           'l’arc d’ouverture de l’histoire plutôt qu’un extrait déconnecté. '
+                           'Ensuite des sections sélectionnées de l’Entraînement de campagne, le '
+                           'mode qui enseigne les commandes et les systèmes avant les dogfights '
+                           'les plus durs. Le mode En ligne n’est pas disponible dans la démo, et '
+                           'l’éditeur précise que certaines spécifications de la démo peuvent '
+                           'différer de celles de la version complète : considérez donc '
+                           'performances et équilibre comme un aperçu, pas comme un verdict '
+                           'final.'),
+                          ('p',
+                           'Cette structure compte. Ace Combat a toujours vécu sur le sentiment de '
+                           'ses missions — les communications radio, les ailiers, le basculement '
+                           'soudain d’une patrouille à une crise — et quatre missions suffisent '
+                           'pour juger si ce sentiment est de retour. L’histoire de Wings of Theve '
+                           'est autonome dans cet épisode, les nouveaux venus n’ont donc pas '
+                           'besoin d’avoir terminé les jeux précédents pour suivre le combat pour '
+                           'la Fédération de l’Usea centrale. Les pilotes de retour, eux, '
+                           'vérifient de leurs propres mains le pilotage des nouveaux appareils, '
+                           'les armes et le rythme des missions, au lieu de se fier aux '
+                           'bandes-annonces.'),
+                          ('h2',
+                           'Transfert de sauvegarde : vos heures de démo ne sont pas perdues'),
+                          ('p',
+                           'La meilleure fonctionnalité de cette démo est le transfert de '
+                           'progression. Bandai Namco confirme que la progression de campagne '
+                           'réalisée dans la démo peut être transférée vers la version complète : '
+                           'terminer les premières missions maintenant ne signifie donc pas les '
+                           'rejouer plus tard. À une époque où beaucoup d’essais remettent tout à '
+                           'zéro, cela transforme la démo en véritable avance : apprenez les '
+                           'commandes à l’entraînement, terminez les missions d’ouverture, '
+                           'débloquez ce que le début de campagne offre, puis continuez à partir '
+                           'de la Mission 5 si vous passez à la version complète. Cela réduit '
+                           'aussi le risque d’achat pendant les soldes de fin d’année, car vous '
+                           'savez déjà que le jeu tourne bien sur votre machine et que son style '
+                           'vous convient.'),
+                          ('p',
+                           'Le calendrier joue aussi. La démo arrive en pleine saison des soldes '
+                           'de décembre : sur Steam, l’Édition Standard a été affichée à moins 30 '
+                           'pour cent pendant les soldes d’hiver, passant de 69,99 à 48,99 dollars '
+                           'américains, avec une offre annoncée jusqu’au 4 janvier. Les joueurs '
+                           'console vérifieront les pages du PlayStation Store et du Xbox Store de '
+                           'leur région, car prix et remises varient. L’ordre sensé est démo '
+                           'd’abord, achat ensuite : volez les quatre missions, puis décidez avec '
+                           'des preuves plutôt qu’avec le battage.'),
+                          ('h2', 'Où la télécharger, plateforme par plateforme'),
+                          ('p',
+                           'Sur PlayStation 5, cherchez Ace Combat 8: Wings of Theve dans le '
+                           'PlayStation Store et choisissez la page de la démo gratuite. Sur Xbox '
+                           'Series X|S, la démo possède sa propre page datée du 17 décembre 2026 ; '
+                           'la fiche Xbox met en avant la 4K Ultra HD, le HDR10, le ray tracing, '
+                           'plus de 60 images par seconde et les sauvegardes cloud Xbox, une liste '
+                           'utile de ce qu’offre la version complète sur ce matériel. Sur PC, la '
+                           'démo est un téléchargement gratuit séparé sur Steam, et Bandai Namco '
+                           'conseille aux joueurs Steam de mettre Windows à jour avant de jouer '
+                           'pour éviter les problèmes de lancement ou de compatibilité.'),
+                          ('p',
+                           'Les joueurs PC vérifieront leur matériel avant de télécharger, car le '
+                           'jeu est exigeant. La configuration minimale indiquée sur Steam '
+                           'comprend Windows 11, un processeur Intel Core i7-10700K ou AMD Ryzen 5 '
+                           '3600X, 16 Go de RAM et une carte graphique avec ray tracing matériel '
+                           'comme une RTX 2060 6 Go ou une RX 6600 XT, pour du 1080p upscalé à 30 '
+                           'images par seconde en réglages Bas. Un SSD et beaucoup d’espace libre '
+                           '— environ 150 Go sont indiqués — font aussi partie du tableau. Si '
+                           'votre PC est en dessous de cette ligne, la démo console est le moyen '
+                           'le plus sûr de juger le jeu.'),
+                          ('h2', 'Ce qui manque : le jeu en ligne et la Saison 2'),
+                          ('p',
+                           'La limite claire est le multijoueur. Le mode En ligne est verrouillé '
+                           'dans la démo : impossible de tester le matchmaking, l’équilibre en '
+                           'ligne ou les récompenses. Cela compte, car la deuxième saison d’Ace '
+                           'Combat Online a commencé le 1er décembre 2026 avec le cross-play entre '
+                           'PS5, Xbox Series X|S et PC, et rien de tout cela n’est visible dans '
+                           'l’essai. Si le vol compétitif ou coopératif en ligne est votre raison '
+                           'principale d’acheter, la démo vous dira comment les jets se pilotent, '
+                           'mais pas comment la communauté en ligne joue. Tous les autres — fans '
+                           'de campagne, joueurs d’histoire et ceux qui hésitent entre les sorties '
+                           'de décembre — obtiennent un échantillon juste et substantiel.'),
+                          ('p',
+                           'Il faut aussi se rappeler ce qu’une démo ne peut pas montrer : les '
+                           'appareils ultérieurs, les missions avancées, la courbe de difficulté '
+                           'complète et la fin de partie. Quatre missions révèlent l’ouverture, '
+                           'pas toute la campagne. Pourtant, comparée à l’habitude de l’industrie '
+                           'de ne proposer aucun essai, une démo gratuite de quatre missions avec '
+                           'transfert de sauvegarde est un geste favorable aux joueurs, qui '
+                           's’inscrit dans une tendance plus large de décembre 2026 : laisser '
+                           'essayer avant d’acheter pendant la ruée des fêtes.'),
+                          ('h2', 'Pourquoi cette démo est tendance cette semaine'),
+                          ('p',
+                           'Les jeux d’avion occupent une place spéciale. Trop techniques pour '
+                           'certains, pur plaisir pour d’autres, et Ace Combat porte depuis des '
+                           'décennies la bannière du vol arcade en mêlant des jets réalistes à des '
+                           'missions dramatiques et accessibles. Une démo gratuite abaisse la '
+                           'barrière pour les curieux : pas d’achat, pas d’abonnement, juste '
+                           'télécharger et voler. C’est le même esprit d’accès instantané qui rend '
+                           'les jeux navigateur et les jeux en ligne gratuits si populaires : la '
+                           'distance entre entendre parler d’un jeu et y jouer se réduit à '
+                           'quelques minutes. Si la démo vous accroche mais que vous voulez '
+                           'quelque chose de plus léger entre deux sorties, nos {cat:arcade|jeux '
+                           'd’arcade} et des choix de stratégie comme '
+                           '{game:nova-fleet-command|Nova Fleet Command} tournent gratuitement '
+                           'dans votre navigateur sans aucun téléchargement, et '
+                           '{game:sky-petal-roll|Sky Petal Roll} offre un ciel plus calme.'),
+                          ('p',
+                           'La démo arrive aussi à un moment où les calendriers de décembre sont '
+                           'remplis de soldes, d’événements saisonniers et des derniers ajouts '
+                           'd’abonnement de l’année. Les joueurs choisissent soigneusement où vont '
+                           'leur argent et leur temps. Un éditeur assez confiant pour offrir '
+                           'gratuitement ses quatre premières missions lance une affirmation forte '
+                           'sur son jeu — et donne à chaque pilote indécis les moyens de la '
+                           'vérifier personnellement. Cette confiance, plus que n’importe quelle '
+                           'bande-annonce, explique pourquoi cette sortie fait parler d’elle cette '
+                           'semaine.'),
+                          ('h2', 'Conseils avant votre première sortie'),
+                          ('p',
+                           'Commencez par l’Entraînement de campagne même si vous avez piloté dans '
+                           'les Ace Combat précédents ; les sections choisies sont là pour '
+                           'reconstruire vos réflexes face aux commandes de cet épisode. Puis '
+                           'jouez la campagne dans une difficulté qui vous laisse d’abord profiter '
+                           'de l’histoire — vous pourrez toujours rejouer les missions pour de '
+                           'meilleurs rangs une fois les systèmes devenus naturels. Faites '
+                           'attention à la façon dont le jeu enseigne le timing des missiles, le '
+                           'changement de cible et la gestion de l’énergie, car ces trois '
+                           'compétences décident de la plupart des dogfights. Et si vous comptez '
+                           'acheter, terminez la Mission 4 dans la démo pour que votre sauvegarde '
+                           'transférée vous dépose directement dans du contenu nouveau plutôt que '
+                           'dans une rediffusion.'),
+                          ('p',
+                           'Enfin, vérifiez les aspects pratiques : assez d’espace libre, logiciel '
+                           'système à jour sur console, Windows et pilotes graphiques à jour sur '
+                           'PC, et une configuration de manette confortable pour les longs virages '
+                           'inclinés. Quelques minutes de préparation évitent les frustrations les '
+                           'plus courantes des démos et laissent le vol lui-même être la seule '
+                           'chose que vous jugez.'),
+                          ('h2', 'Questions fréquentes'),
+                          ('p',
+                           'La démo d’Ace Combat 8 est-elle vraiment gratuite ? Oui. Elle est '
+                           'sortie le 17 décembre 2026 en téléchargement gratuit sur PlayStation '
+                           '5, Xbox Series X|S et Steam, sans achat requis pour le contenu '
+                           'inclus.'),
+                          ('p',
+                           'Jusqu’où peut-on jouer ? Jusqu’à la Mission 4 du mode Campagne, plus '
+                           'des sections sélectionnées de l’Entraînement de campagne. Le mode En '
+                           'ligne n’est pas inclus, et certaines spécifications de la démo peuvent '
+                           'différer de la version complète.'),
+                          ('p',
+                           'La progression est-elle transférée ? Oui, la progression de campagne '
+                           'de la démo passe dans le jeu complet, vous continuez donc au lieu de '
+                           'recommencer. Pour plus d’actualités jeux tendance, de jeux en ligne '
+                           'gratuits et de guides, gardez un œil sur notre {articles|section '
+                           'articles}, mise à jour chaque jour.')]},
+          'es': {'title': 'La demo gratuita de Ace Combat 8 ya está disponible: juega hasta la '
+                          'Misión 4 en PS5, Xbox y PC, con progreso transferible',
+                 'seo_title': 'Demo gratuita Ace Combat 8: Misión 4 y transferencia en PS5 Xbox PC '
+                              '| GoPlayNova',
+                 'seo_desc': 'La demo gratuita de Ace Combat 8: Wings of Theve llegó el 17 de '
+                             'diciembre de 2026 a PS5, Xbox Series X|S y Steam. Juega la campaña '
+                             'hasta la Misión 4, prueba el entrenamiento y transfiere tu progreso.',
+                 'excerpt': 'Bandai Namco ha publicado una demo gratuita de Ace Combat 8: Wings of '
+                            'Theve en PS5, Xbox Series X|S y Steam, desde el prólogo de la campaña '
+                            'hasta la Misión 4, con transferencia de partida al juego completo.',
+                 'body': [('p',
+                           'La demo gratuita de Ace Combat 8 es la historia de juegos de vuelo de '
+                           'esta semana. Bandai Namco y Project Aces publicaron la demo jugable de '
+                           'Ace Combat 8: Wings of Theve el 17 de diciembre de 2026 para '
+                           'PlayStation 5, Xbox Series X|S y PC a través de Steam, unos dos meses '
+                           'después del lanzamiento del juego completo a principios de octubre. No '
+                           'es un adelanto de una sola misión: puedes volar la campaña desde su '
+                           'prólogo hasta el final de la Misión 4, probar secciones seleccionadas '
+                           'del Entrenamiento de campaña y, lo más importante, transferir tu '
+                           'progreso directamente a la versión completa si decides comprarla. Para '
+                           'quien ama los juegos gratis online, los juegos en tendencia y los '
+                           'grandes lanzamientos de consola, así debe funcionar una demo moderna: '
+                           'generosa, honesta con sus límites y respetuosa con tu tiempo.'),
+                          ('h2', 'Qué incluye la demo de Ace Combat 8'),
+                          ('p',
+                           'Según la descripción de Bandai Namco, la prueba contiene dos partes '
+                           'jugables. Primero, el modo Campaña hasta la Misión 4, para vivir el '
+                           'arco inicial de la historia en lugar de un fragmento desconectado. '
+                           'Segundo, secciones seleccionadas del Entrenamiento de campaña, el modo '
+                           'que enseña los controles y sistemas antes de los combates aéreos más '
+                           'duros. El modo Online no está disponible en la demo, y la editora '
+                           'advierte de que algunas especificaciones de la demo pueden diferir de '
+                           'las de la versión completa, así que trata el rendimiento y el '
+                           'equilibrio como un adelanto, no como un veredicto final.'),
+                          ('p',
+                           'Esa estructura importa. Ace Combat siempre ha vivido de la sensación '
+                           'de sus misiones — las comunicaciones por radio, los compañeros de ala, '
+                           'el giro repentino de patrulla a crisis — y cuatro misiones bastan para '
+                           'juzgar si esa sensación ha vuelto. La historia de Wings of Theve es '
+                           'independiente dentro de esta entrega, así que los recién llegados no '
+                           'necesitan haber terminado los juegos anteriores para seguir la lucha '
+                           'por la Federación de Usea Central. Los pilotos que regresan, en '
+                           'cambio, comprueban con sus propias manos el manejo de los nuevos '
+                           'aviones, las armas y el ritmo de las misiones, en lugar de fiarse de '
+                           'los tráileres.'),
+                          ('h2', 'Transferencia de partida: tus horas de demo no se pierden'),
+                          ('p',
+                           'La mejor característica de esta demo es la transferencia de progreso. '
+                           'Bandai Namco confirma que el progreso de campaña logrado en la demo '
+                           'puede transferirse a la versión completa, así que terminar las '
+                           'primeras misiones ahora no significa repetirlas después. En una época '
+                           'en la que muchas pruebas lo reinician todo, eso convierte la demo en '
+                           'una ventaja real: aprende los controles en el entrenamiento, completa '
+                           'las misiones iniciales, desbloquea lo que ofrece el comienzo de la '
+                           'campaña y continúa desde la Misión 5 si das el salto. También reduce '
+                           'el riesgo de comprar durante las rebajas navideñas, porque ya sabes '
+                           'que el juego funciona bien en tu máquina y que su estilo te conviene.'),
+                          ('p',
+                           'El calendario también juega su papel. La demo llega en plena temporada '
+                           'de rebajas de diciembre: en Steam, la Edición Estándar se ha visto con '
+                           'un 30 por ciento de descuento durante las Rebajas de Invierno, de '
+                           '69,99 a 48,99 dólares estadounidenses, con una oferta anunciada hasta '
+                           'el 4 de enero. Los jugadores de consola deberían revisar las fichas de '
+                           'PlayStation Store y Xbox Store en su región, porque precios y '
+                           'descuentos varían. El orden sensato es demo primero, compra después: '
+                           'vuela las cuatro misiones y decide con pruebas en lugar de con ruido.'),
+                          ('h2', 'Dónde descargarla, plataforma por plataforma'),
+                          ('p',
+                           'En PlayStation 5, busca Ace Combat 8: Wings of Theve en PlayStation '
+                           'Store y elige la ficha de la demo gratuita. En Xbox Series X|S, la '
+                           'demo tiene su propia página fechada el 17 de diciembre de 2026; la '
+                           'ficha de Xbox destaca 4K Ultra HD, HDR10, trazado de rayos, más de 60 '
+                           'fotogramas por segundo y guardado en la nube de Xbox, una lista útil '
+                           'de lo que ofrece la versión completa en ese hardware. En PC, la demo '
+                           'es una descarga gratuita independiente en Steam, y Bandai Namco '
+                           'aconseja a los jugadores de Steam actualizar Windows a la última '
+                           'versión antes de jugar para evitar problemas de inicio o '
+                           'compatibilidad.'),
+                          ('p',
+                           'Los jugadores de PC deberían revisar su hardware antes de descargar, '
+                           'porque es un juego exigente. Los requisitos mínimos indicados en Steam '
+                           'incluyen Windows 11, un procesador Intel Core i7-10700K o AMD Ryzen 5 '
+                           '3600X, 16 GB de RAM y una tarjeta gráfica con trazado de rayos por '
+                           'hardware como una RTX 2060 de 6 GB o una RX 6600 XT, con objetivo de '
+                           '1080p reescalado a 30 fotogramas por segundo en ajustes Bajos. Un SSD '
+                           'y mucho espacio libre — se indican unos 150 GB — también forman parte '
+                           'del cuadro. Si tu PC está por debajo de esa línea, la demo de consola '
+                           'es la forma más segura de juzgar el juego.'),
+                          ('h2', 'Lo que falta: juego online y la Temporada 2'),
+                          ('p',
+                           'La limitación clara es el multijugador. El modo Online está bloqueado '
+                           'en la demo, así que no puedes probar el emparejamiento, el equilibrio '
+                           'online ni las recompensas. Eso importa porque la segunda temporada de '
+                           'Ace Combat Online comenzó el 1 de diciembre de 2026 con juego cruzado '
+                           'entre PS5, Xbox Series X|S y PC, y nada de eso se ve en la prueba. Si '
+                           'el vuelo competitivo o cooperativo online es tu motivo principal de '
+                           'compra, la demo te dirá cómo se sienten los cazas, pero no cómo juega '
+                           'la comunidad online. Todos los demás — fans de la campaña, jugadores '
+                           'de historia y quienes dudan entre los lanzamientos de diciembre — '
+                           'reciben una muestra justa y sustancial.'),
+                          ('p',
+                           'También conviene recordar lo que una demo no puede mostrar: aviones '
+                           'posteriores, misiones avanzadas, la curva de dificultad completa y el '
+                           'final del juego. Cuatro misiones revelan la apertura, no toda la '
+                           'campaña. Aun así, comparada con la costumbre de la industria de no '
+                           'ofrecer ninguna prueba, una demo gratuita de cuatro misiones con '
+                           'transferencia de partida es un gesto favorable al jugador, y encaja '
+                           'con una tendencia más amplia de diciembre de 2026: dejar probar antes '
+                           'de comprar durante la fiebre navideña.'),
+                          ('h2', 'Por qué esta demo es tendencia esta semana'),
+                          ('p',
+                           'Los juegos de vuelo ocupan un lugar especial. Demasiado técnicos para '
+                           'algunos, puro placer para otros, y Ace Combat lleva décadas portando '
+                           'la bandera del vuelo arcade mezclando cazas realistas con misiones '
+                           'dramáticas y accesibles. Una demo gratuita baja la barrera para los '
+                           'curiosos: sin compra, sin suscripción, solo descargar y volar. Es el '
+                           'mismo espíritu de acceso instantáneo que hace tan populares los juegos '
+                           'de navegador y los juegos gratis online: la distancia entre oír hablar '
+                           'de un juego y jugarlo se reduce a minutos. Si la demo te engancha pero '
+                           'quieres algo más ligero entre salidas, nuestros {cat:arcade|juegos '
+                           'arcade} y opciones de estrategia como {game:nova-fleet-command|Nova '
+                           'Fleet Command} funcionan gratis en tu navegador sin descarga alguna, y '
+                           '{game:sky-petal-roll|Sky Petal Roll} ofrece un cielo más tranquilo.'),
+                          ('p',
+                           'La demo llega también en un momento en que los calendarios de '
+                           'diciembre están llenos de rebajas, eventos de temporada y las últimas '
+                           'incorporaciones de suscripción del año. Los jugadores eligen con '
+                           'cuidado dónde van su dinero y su tiempo. Una editora lo bastante '
+                           'segura como para entregar gratis sus cuatro primeras misiones hace una '
+                           'afirmación fuerte sobre su juego — y da a cada piloto indeciso las '
+                           'herramientas para verificarla personalmente. Esa confianza, más que '
+                           'cualquier tráiler, es la razón por la que se habla de este lanzamiento '
+                           'esta semana.'),
+                          ('h2', 'Consejos antes de tu primera salida'),
+                          ('p',
+                           'Empieza con el Entrenamiento de campaña aunque hayas volado en Ace '
+                           'Combat anteriores; las secciones seleccionadas están ahí para '
+                           'reconstruir tus instintos con los controles de esta entrega. Luego '
+                           'juega la campaña en una dificultad que te permita disfrutar primero la '
+                           'historia — siempre podrás repetir misiones para mejores rangos cuando '
+                           'los sistemas se vuelvan naturales. Presta atención a cómo el juego '
+                           'enseña el momento de los misiles, el cambio de objetivo y la gestión '
+                           'de energía, porque esas tres habilidades deciden la mayoría de los '
+                           'combates aéreos. Y si piensas comprar, termina la Misión 4 en la demo '
+                           'para que tu partida transferida te deje directamente en contenido '
+                           'nuevo en lugar de una repetición.'),
+                          ('p',
+                           'Por último, revisa lo práctico: espacio libre suficiente, software del '
+                           'sistema actualizado en consola, Windows y controladores gráficos '
+                           'actualizados en PC, y una configuración de mando cómoda para los '
+                           'virajes largos e inclinados. Unos minutos de preparación evitan las '
+                           'frustraciones más comunes de las demos y dejan que el vuelo en sí sea '
+                           'lo único que juzgues.'),
+                          ('h2', 'Preguntas frecuentes'),
+                          ('p',
+                           '¿La demo de Ace Combat 8 es realmente gratuita? Sí. Salió el 17 de '
+                           'diciembre de 2026 como descarga gratuita en PlayStation 5, Xbox Series '
+                           'X|S y Steam, sin compra necesaria para el contenido incluido.'),
+                          ('p',
+                           '¿Hasta dónde puedes jugar? Hasta la Misión 4 del modo Campaña, más '
+                           'secciones seleccionadas del Entrenamiento de campaña. El modo Online '
+                           'no está incluido, y algunas especificaciones de la demo pueden diferir '
+                           'de la versión completa.'),
+                          ('p',
+                           '¿Se transfiere el progreso? Sí, el progreso de campaña de la demo pasa '
+                           'al juego completo, así que continúas en lugar de empezar de cero. Para '
+                           'más noticias de juegos en tendencia, juegos gratis online y guías, '
+                           'sigue nuestra {articles|sección de artículos}, actualizada cada '
+                           'día.')]},
+          'pt': {'title': 'A demo gratuita de Ace Combat 8 já está disponível: jogue até à Missão '
+                          '4 na PS5, Xbox e PC, com progresso transferível',
+                 'seo_title': 'Demo gratuita Ace Combat 8: Missão 4 e transferência PS5 Xbox PC | '
+                              'GoPlayNova',
+                 'seo_desc': 'A demo gratuita de Ace Combat 8: Wings of Theve chegou a 17 de '
+                             'dezembro de 2026 à PS5, Xbox Series X|S e Steam. Jogue a campanha '
+                             'até à Missão 4, experimente o treino e transfira o seu progresso.',
+                 'excerpt': 'A Bandai Namco lançou uma demo gratuita de Ace Combat 8: Wings of '
+                            'Theve na PS5, Xbox Series X|S e Steam, do prólogo da campanha até à '
+                            'Missão 4, com transferência de progresso para o jogo completo.',
+                 'body': [('p',
+                           'A demo gratuita de Ace Combat 8 é a história dos jogos de voo desta '
+                           'semana. A Bandai Namco e a Project Aces lançaram a demo jogável de Ace '
+                           'Combat 8: Wings of Theve a 17 de dezembro de 2026 para PlayStation 5, '
+                           'Xbox Series X|S e PC via Steam, cerca de dois meses depois do '
+                           'lançamento do jogo completo no início de outubro. Não é um aperitivo '
+                           'de uma só missão: pode voar a campanha desde o prólogo até ao fim da '
+                           'Missão 4, experimentar secções selecionadas do Treino de Campanha e, o '
+                           'mais importante, transferir o seu progresso diretamente para a versão '
+                           'completa se decidir comprar. Para quem adora jogos grátis online, '
+                           'jogos em tendência e grandes lançamentos de consola, é exatamente '
+                           'assim que uma demo moderna deve funcionar: generosa, honesta quanto '
+                           'aos limites e respeitadora do seu tempo.'),
+                          ('h2', 'O que inclui a demo de Ace Combat 8'),
+                          ('p',
+                           'Segundo a descrição da Bandai Namco, o teste contém duas partes '
+                           'jogáveis. Primeiro, o modo Campanha até à Missão 4, para viver o arco '
+                           'inicial da história em vez de um fragmento desligado. Segundo, secções '
+                           'selecionadas do Treino de Campanha, o modo que ensina os controlos e '
+                           'sistemas antes dos combates aéreos mais duros. O modo Online não está '
+                           'disponível na demo, e a editora avisa que algumas especificações da '
+                           'demo podem diferir das da versão completa, por isso trate desempenho e '
+                           'equilíbrio como uma antevisão, não como um veredicto final.'),
+                          ('p',
+                           'Essa estrutura importa. Ace Combat sempre viveu da sensação das suas '
+                           'missões — as comunicações de rádio, os companheiros de ala, a viragem '
+                           'súbita de patrulha para crise — e quatro missões bastam para julgar se '
+                           'essa sensação regressou. A história de Wings of Theve é autónoma '
+                           'dentro deste capítulo, por isso os recém-chegados não precisam de ter '
+                           'terminado os jogos anteriores para seguir a luta pela Federação da '
+                           'Usea Central. Os pilotos que regressam, por sua vez, verificam com as '
+                           'próprias mãos o comportamento dos novos aviões, as armas e o ritmo das '
+                           'missões, em vez de confiarem nos trailers.'),
+                          ('h2', 'Transferência de progresso: as suas horas de demo não se perdem'),
+                          ('p',
+                           'A melhor funcionalidade desta demo é a transferência de progresso. A '
+                           'Bandai Namco confirma que o progresso de campanha feito na demo pode '
+                           'ser transferido para a versão completa, por isso terminar as primeiras '
+                           'missões agora não significa repeti-las depois. Numa época em que '
+                           'muitos testes repõem tudo a zero, isso transforma a demo numa vantagem '
+                           'real: aprenda os controlos no treino, complete as missões iniciais, '
+                           'desbloqueie o que o início da campanha oferece e continue a partir da '
+                           'Missão 5 se fizer a atualização. Também reduz o risco de comprar '
+                           'durante os saldos de fim de ano, porque já sabe que o jogo corre bem '
+                           'na sua máquina e que o estilo lhe convém.'),
+                          ('p',
+                           'O calendário também conta. A demo chega em plena época de saldos de '
+                           'dezembro: na Steam, a Edição Standard foi vista com 30 por cento de '
+                           'desconto durante os Saldos de Inverno, de 69,99 para 48,99 dólares '
+                           'americanos, com uma oferta anunciada até 4 de janeiro. Os jogadores de '
+                           'consola devem verificar as páginas da PlayStation Store e da Xbox '
+                           'Store na sua região, pois preços e descontos variam. A ordem sensata é '
+                           'demo primeiro, compra depois: voe as quatro missões e decida com '
+                           'provas em vez de ruído.'),
+                          ('h2', 'Onde descarregar, plataforma a plataforma'),
+                          ('p',
+                           'Na PlayStation 5, procure Ace Combat 8: Wings of Theve na PlayStation '
+                           'Store e escolha a página da demo gratuita. Na Xbox Series X|S, a demo '
+                           'tem a sua própria página datada de 17 de dezembro de 2026; a ficha da '
+                           'Xbox destaca 4K Ultra HD, HDR10, ray tracing, mais de 60 fotogramas '
+                           'por segundo e gravações na nuvem Xbox, uma lista útil do que a versão '
+                           'completa oferece nesse hardware. No PC, a demo é um descarregamento '
+                           'gratuito separado na Steam, e a Bandai Namco aconselha os jogadores '
+                           'Steam a atualizar o Windows para a versão mais recente antes de jogar, '
+                           'para evitar problemas de arranque ou compatibilidade.'),
+                          ('p',
+                           'Os jogadores de PC devem verificar o hardware antes de descarregar, '
+                           'porque é um jogo exigente. Os requisitos mínimos indicados na Steam '
+                           'incluem Windows 11, um processador Intel Core i7-10700K ou AMD Ryzen 5 '
+                           '3600X, 16 GB de RAM e uma placa gráfica com ray tracing por hardware '
+                           'como uma RTX 2060 de 6 GB ou uma RX 6600 XT, com objetivo de 1080p com '
+                           'upscale a 30 fotogramas por segundo nas definições Baixas. Um SSD e '
+                           'muito espaço livre — são indicados cerca de 150 GB — também fazem '
+                           'parte do quadro. Se o seu PC estiver abaixo dessa linha, a demo de '
+                           'consola é a forma mais segura de julgar o jogo.'),
+                          ('h2', 'O que falta: jogo online e a Temporada 2'),
+                          ('p',
+                           'A limitação clara é o multijogador. O modo Online está bloqueado na '
+                           'demo, por isso não pode testar matchmaking, equilíbrio online nem '
+                           'recompensas. Isso importa porque a segunda temporada de Ace Combat '
+                           'Online começou a 1 de dezembro de 2026 com cross-play entre PS5, Xbox '
+                           'Series X|S e PC, e nada disso é visível no teste. Se o voo competitivo '
+                           'ou cooperativo online for o seu principal motivo de compra, a demo '
+                           'dir-lhe-á como os caças se sentem, mas não como a comunidade online '
+                           'joga. Todos os outros — fãs da campanha, jogadores de história e quem '
+                           'hesita entre os lançamentos de dezembro — recebem uma amostra justa e '
+                           'substancial.'),
+                          ('p',
+                           'Também vale lembrar o que uma demo não pode mostrar: aviões '
+                           'posteriores, missões avançadas, a curva de dificuldade completa e o '
+                           'fim do jogo. Quatro missões revelam a abertura, não toda a campanha. '
+                           'Ainda assim, comparada com o hábito da indústria de não oferecer teste '
+                           'nenhum, uma demo gratuita de quatro missões com transferência de '
+                           'progresso é um gesto amigo do jogador, e encaixa numa tendência mais '
+                           'ampla de dezembro de 2026: deixar experimentar antes de comprar '
+                           'durante a febre das festas.'),
+                          ('h2', 'Porque esta demo está em tendência esta semana'),
+                          ('p',
+                           'Os jogos de voo ocupam um lugar especial. Demasiado técnicos para '
+                           'alguns, puro prazer para outros, e Ace Combat carrega há décadas a '
+                           'bandeira do voo arcade ao misturar caças realistas com missões '
+                           'dramáticas e acessíveis. Uma demo gratuita baixa a barreira para os '
+                           'curiosos: sem compra, sem subscrição, apenas descarregar e voar. É o '
+                           'mesmo espírito de acesso instantâneo que torna os jogos de navegador e '
+                           'os jogos grátis online tão populares: a distância entre ouvir falar de '
+                           'um jogo e jogá-lo reduz-se a minutos. Se a demo o agarrar mas quiser '
+                           'algo mais leve entre saídas, os nossos {cat:arcade|jogos arcade} e '
+                           'opções de estratégia como {game:nova-fleet-command|Nova Fleet Command} '
+                           'correm grátis no seu navegador sem qualquer descarregamento, e '
+                           '{game:sky-petal-roll|Sky Petal Roll} oferece um céu mais calmo.'),
+                          ('p',
+                           'A demo chega também num momento em que os calendários de dezembro '
+                           'estão cheios de saldos, eventos sazonais e as últimas adições de '
+                           'subscrição do ano. Os jogadores escolhem cuidadosamente onde vão o seu '
+                           'dinheiro e o seu tempo. Uma editora suficientemente confiante para '
+                           'entregar grátis as suas quatro primeiras missões faz uma afirmação '
+                           'forte sobre o seu jogo — e dá a cada piloto indeciso as ferramentas '
+                           'para a verificar pessoalmente. Essa confiança, mais do que qualquer '
+                           'trailer, é a razão pela qual este lançamento está a ser falado esta '
+                           'semana.'),
+                          ('h2', 'Dicas antes da sua primeira saída'),
+                          ('p',
+                           'Comece pelo Treino de Campanha mesmo que tenha voado em Ace Combat '
+                           'anteriores; as secções selecionadas estão lá para reconstruir os seus '
+                           'instintos com os controlos deste capítulo. Depois jogue a campanha '
+                           'numa dificuldade que lhe permita desfrutar primeiro da história — '
+                           'poderá sempre repetir missões para melhores classificações quando os '
+                           'sistemas se tornarem naturais. Preste atenção a como o jogo ensina o '
+                           'momento dos mísseis, a troca de alvo e a gestão de energia, porque '
+                           'essas três habilidades decidem a maioria dos combates aéreos. E se '
+                           'pensa comprar, termine a Missão 4 na demo para que o progresso '
+                           'transferido o deixe diretamente em conteúdo novo em vez de uma '
+                           'repetição.'),
+                          ('p',
+                           'Por fim, verifique o lado prático: espaço livre suficiente, software '
+                           'de sistema atualizado na consola, Windows e drivers gráficos '
+                           'atualizados no PC, e uma configuração de comando confortável para '
+                           'viragens longas e inclinadas. Alguns minutos de preparação evitam as '
+                           'frustrações mais comuns das demos e deixam o voo em si ser a única '
+                           'coisa que julga.'),
+                          ('h2', 'Perguntas frequentes'),
+                          ('p',
+                           'A demo de Ace Combat 8 é mesmo gratuita? Sim. Saiu a 17 de dezembro de '
+                           '2026 como descarregamento gratuito na PlayStation 5, Xbox Series X|S e '
+                           'Steam, sem compra necessária para o conteúdo incluído.'),
+                          ('p',
+                           'Até onde pode jogar? Até à Missão 4 do modo Campanha, mais secções '
+                           'selecionadas do Treino de Campanha. O modo Online não está incluído, e '
+                           'algumas especificações da demo podem diferir da versão completa.'),
+                          ('p',
+                           'O progresso é transferido? Sim, o progresso de campanha da demo passa '
+                           'para o jogo completo, por isso continua em vez de recomeçar. Para mais '
+                           'notícias de jogos em tendência, jogos grátis online e guias, acompanhe '
+                           'a nossa {articles|secção de artigos}, atualizada todos os dias.')]}}},
 {'slug': 'warframe-tau-update-45-december-2026-fornax-brysko',
  'date': '2026-12-17',
  'hero': 'warframe-tau-update-45-milky-way-night-sky-photo.webp',
