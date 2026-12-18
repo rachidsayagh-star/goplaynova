@@ -16,6 +16,905 @@
 #   {game:<slug>|<label>}  {cat:<slug>|<label>}  {articles|<label>}
 # Arabic copy is Fusha (owner order). No invented statistics or fake news.
 ARTICLES = [
+{'slug': 'ravenswatch-switch-2-physical-edition-december-2026',
+ 'date': '2026-12-18',
+ 'hero': 'ravenswatch-switch-2-misty-castle-forest-photo.webp',
+ 'hero_kind': 'real',
+ 'inline': 'ravenswatch-switch-2-dark-fairytale-heroes-art.webp',
+ 'inline_kind': 'generated',
+ 'inline_alt': {'en': 'Original dark fairytale artwork: four folk-tale heroes with staff, shield '
+                      'and lantern facing shadowy nightmare creatures in a misty forest under a '
+                      'full moon, a raven flying above a distant castle',
+                'ar': 'عمل فني أصلي بأجواء حكايات مظلمة: أربعة أبطال من الحكايات الشعبية يحملون '
+                      'عصا ودرعا وفانوسا ويواجهون مخلوقات كابوسية ظلية في غابة ضبابية تحت قمر '
+                      'مكتمل، وغراب يطير فوق قلعة بعيدة',
+                'fr': 'Illustration originale de conte sombre : quatre héros de folklore avec '
+                      'bâton, bouclier et lanterne face à des créatures cauchemardesques dans une '
+                      'forêt brumeuse sous la pleine lune, un corbeau au-dessus d’un château '
+                      'lointain',
+                'es': 'Arte original de cuento oscuro: cuatro héroes del folclore con bastón, '
+                      'escudo y farol frente a criaturas de pesadilla en un bosque brumoso bajo la '
+                      'luna llena, un cuervo sobre un castillo lejano',
+                'pt': 'Arte original de conto sombrio: quatro heróis do folclore com cajado, '
+                      'escudo e lanterna perante criaturas de pesadelo numa floresta enevoada sob '
+                      'a lua cheia, um corvo sobre um castelo distante'},
+ 'related': ['monster-survivors',
+             'crystal-kingdoms',
+             'tower-defense-kingdom',
+             'shadow-seekers-silhouette-hunt'],
+ 'i18n': {'en': {'title': 'Ravenswatch Switch 2 Physical Edition Lands in North America Today: '
+                          'Full Cartridge, Romeo, Juliet and Merlin for $59.99',
+                 'seo_title': 'Ravenswatch Switch 2 Physical Edition: Cartridge, Price, Free '
+                              'Upgrade | GoPlayNova',
+                 'seo_desc': 'The Ravenswatch Nintendo Switch 2 physical edition reaches North '
+                             'America on 18 December 2026 at $59.99 with the full game on '
+                             'cartridge, 9 cosmetic DLCs and heroes Romeo, Juliet and Merlin. '
+                             'Digital is $29.99 and Switch owners upgrade free.',
+                 'excerpt': 'Ravenswatch arrives on North American shelves today in a Nintendo '
+                            'Switch 2 physical edition with the complete game on a real cartridge, '
+                            'nine cosmetic DLCs and three extra heroes — while the digital version '
+                            'costs half as much and existing Switch owners upgrade for free.',
+                 'body': [('p',
+                           'The Ravenswatch Nintendo Switch 2 physical edition is the '
+                           'boxed-release story of this week. Passtech Games and publisher Nacon '
+                           'brought the co-op roguelite to Switch 2 digitally on 10 December 2026, '
+                           'and today, 18 December, the retail box reaches North American shelves '
+                           'at 59.99 US dollars. That price needs explaining, because the same '
+                           'game costs 29.99 dollars on the eShop and owners of the original '
+                           'Switch version can upgrade to the Switch 2 edition for free. So what '
+                           'exactly does the box add? A complete game on a real cartridge, every '
+                           'free content update, nine cosmetic DLC packs and three additional '
+                           'heroes: Romeo, Juliet and Merlin. For fans of trending games, co-op '
+                           'adventures and free online games alike, it is a perfect case study in '
+                           'what physical editions are for in 2026.'),
+                          ('h2', 'What the Ravenswatch Switch 2 physical edition includes'),
+                          ('p',
+                           'The headline detail is the cartridge itself. In an era when many '
+                           'Switch 2 boxes contain a game-key card — essentially a licence that '
+                           'downloads the game — the Ravenswatch physical edition puts the '
+                           'complete game on the cartridge. The card carries the original Switch '
+                           'game together with the Switch 2 upgrade pack, so it works across both '
+                           'systems, a genuinely collector-friendly touch. On top of that, the box '
+                           'bundles all the free content updates released since launch, nine '
+                           'cosmetic DLCs and the three additional heroes Romeo, Juliet and '
+                           'Merlin, alongside the base roster of folk-tale heroes such as Aladdin, '
+                           'the Pied Piper, Little Red Riding Hood, Beowulf and Geppetto.'),
+                          ('p',
+                           'That bundle is the whole argument for the 59.99 dollar price. You are '
+                           'not paying double for the same download; you are paying for '
+                           'permanence, for extras that are sold separately elsewhere, and for a '
+                           'box that still works if storefronts change. Whether that argument '
+                           'convinces you depends on how you buy games. Players who trade, lend, '
+                           'collect or simply distrust download-only ownership will see value '
+                           'here. Players who only want the cheapest way into Reverie should look '
+                           'at the digital price instead — and existing owners should not pay at '
+                           'all, as the next section explains.'),
+                          ('h2',
+                           'Digital $29.99, physical $59.99, upgrade free: which one is for you?'),
+                          ('p',
+                           'There are three doors into Ravenswatch on Switch 2, and choosing the '
+                           'wrong one wastes money. Door one: you already own the game on the '
+                           'original Nintendo Switch. Then the upgrade to the Switch 2 version is '
+                           'free — but note the fine print, because the free upgrade covers the '
+                           'base game only and excludes the DLCs and the additional heroes. Door '
+                           'two: you are new to the game and happy with downloads. The digital '
+                           'Switch 2 edition launched on 10 December at 29.99 dollars and is the '
+                           'cheapest entry point. Door three: you want the cartridge, the '
+                           'cosmetics and Romeo, Juliet and Merlin in one purchase. That is the '
+                           '59.99 dollar physical edition arriving in North America today, after '
+                           'reaching other regions earlier this month.'),
+                          ('h2', 'What Switch 2 improves: Full HD, stable 60 fps, better textures'),
+                          ('p',
+                           'The Switch 2 edition is not just the old version in a new box. Nacon '
+                           'promises Full HD resolution, a stable 60 frames per second and '
+                           'improved textures, and for this particular game those numbers matter '
+                           'more than usual. Ravenswatch throws hordes of Nightmare creatures at '
+                           'up to four players at once, with spells, talents and magical items '
+                           'stacking effects on screen. The original Switch version could struggle '
+                           'precisely when the action peaked. A stable frame rate in a fast '
+                           'top-down action game is not a luxury; it is the difference between '
+                           'dodging on time and taking a hit you saw coming but could not avoid.'),
+                          ('p',
+                           'Improved textures also suit the art direction. Reverie is a dark '
+                           'storybook world of twisted forests, drowned villages and nightmare '
+                           'architecture, and sharper detail helps its hand-crafted look survive '
+                           'on a television as well as in handheld mode. If you bounced off the '
+                           'original Switch release for performance reasons, this edition is the '
+                           'version to re-examine. And if you are comparing across platforms, '
+                           'remember that the game supports online co-op with cross-play, so your '
+                           'Switch 2 squad is not limited to Nintendo hardware.'),
+                          ('h2', 'How Ravenswatch plays: folk-tale heroes against the Nightmares'),
+                          ('p',
+                           'For readers meeting the game for the first time: Ravenswatch is a '
+                           'top-down action roguelite from Passtech Games, the studio behind Curse '
+                           'of the Dead Gods, published by Nacon. Heroes borrowed from folk tales '
+                           'and legends — each with a darker twist — fight the Nightmares '
+                           'corrupting the dream world of Reverie. You can play solo or in online '
+                           'co-op with up to four players, with cross-play between platforms. Each '
+                           'run unfolds over three days and nights: explore and grow stronger by '
+                           'day, survive escalating nightmare assaults by night, and face the '
+                           'final boss before time runs out. The full roster has grown to 13 '
+                           'heroes, with more than 250 talents and around 50 magical items to '
+                           'combine into builds.'),
+                          ('p',
+                           'That structure is why the game keeps finding new players years after '
+                           'its first release. Runs are tense but readable, teamwork genuinely '
+                           'matters — reviving, splitting objectives, covering each other during '
+                           'the night — and every hero plays differently enough that unlocking '
+                           'Romeo, Juliet or Merlin changes your whole approach. If you enjoy that '
+                           'loop of surviving waves and building power, you can taste a lighter '
+                           'version of it right now in your browser: '
+                           '{game:monster-survivors|Monster Survivors} offers free horde-survival '
+                           'action with no download, while {game:crystal-kingdoms|Crystal '
+                           'Kingdoms} and our {cat:strategy|strategy games} cover the planning '
+                           'side. GoPlayNova hosts more than 120 free online games, so there is '
+                           'always something to play between Ravenswatch runs.'),
+                          ('h2', 'Who should buy the box — and who should skip it'),
+                          ('p',
+                           'Buy the physical edition if you collect Switch 2 games, if you want '
+                           'Romeo, Juliet and Merlin plus the nine cosmetic DLCs without separate '
+                           'purchases, or if a real cartridge that works on both Switch systems '
+                           'appeals to you. It is also the natural gift version: one box, '
+                           'everything included, no account juggling for the person receiving it. '
+                           'The December timing is no accident — this is a holiday-shelf release '
+                           'aimed at exactly those buyers, and the complete-on-cartridge approach '
+                           'answers the loudest complaint about early Switch 2 retail boxes.'),
+                          ('p',
+                           'Skip it if you already own the Switch version, because your upgrade is '
+                           'free and the extras are cosmetic or optional heroes you can add later '
+                           'only if you fall in love with the game. Skip it, too, if you are '
+                           'unsure whether roguelite co-op is for you: the 29.99 dollar digital '
+                           'edition, or watching a full run online, is the cheaper way to find '
+                           'out. The worst purchase is the one made in confusion, and with three '
+                           'prices floating around this launch — free, 29.99 and 59.99 — clarity '
+                           'is worth more than hype.'),
+                          ('h2', 'Why this release is trending this week'),
+                          ('p',
+                           'Ravenswatch sits at the crossing of three conversations players are '
+                           'having right now. First, the physical-versus-digital debate: a '
+                           'complete cartridge at a premium price tests how much ownership is '
+                           'worth when downloads are cheaper. Second, the Switch 2 upgrade '
+                           'question: free upgrades for existing owners are becoming the '
+                           'expectation, and publishers who charge again face scrutiny. Third, the '
+                           'co-op roguelite boom: games built for four friends, short intense runs '
+                           'and endless build variety are among the most played trending games of '
+                           'the year. A folk-tale co-op roguelite landing on new hardware in the '
+                           'middle of December touches all three at once, which is why a boxed '
+                           'edition of an established game is making headlines this week.'),
+                          ('h2', 'Frequently asked questions'),
+                          ('p',
+                           'When does the Ravenswatch Switch 2 physical edition launch, and what '
+                           'does it cost? It reaches North American retailers today, 18 December '
+                           '2026, at 59.99 US dollars; other regions received it earlier in '
+                           'December. The box contains the complete game on a cartridge — not a '
+                           'game-key card — plus all free content updates, nine cosmetic DLCs and '
+                           'the additional heroes Romeo, Juliet and Merlin. The cartridge also '
+                           'includes the original Switch game alongside the Switch 2 upgrade pack, '
+                           'so it works on both systems.'),
+                          ('p',
+                           'How much is the digital version, and do Switch owners pay again? The '
+                           'digital Nintendo Switch 2 edition launched on 10 December 2026 at '
+                           '29.99 US dollars. Owners of the original Switch version receive a free '
+                           'upgrade to the Switch 2 version, but that free upgrade covers the base '
+                           'game only; DLCs and the additional heroes are not included. '
+                           'Performance on Switch 2 targets Full HD with a stable 60 frames per '
+                           'second and improved textures.'),
+                          ('p',
+                           'Can I play Ravenswatch solo, and how many players does co-op support? '
+                           'Yes, the full game can be played solo, and online co-op supports up to '
+                           'four players with cross-play across platforms. Runs last three in-game '
+                           'days and nights against the Nightmares of Reverie, with 13 heroes, '
+                           'over 250 talents and around 50 magical items to build around. If you '
+                           'want a free taste of horde-survival action first, browse our '
+                           '{articles|latest gaming articles} and the free games linked above — no '
+                           'download or sign-up needed.')]},
+          'ar': {'title': 'النسخة الفيزيائية من Ravenswatch على Switch 2 تصل أمريكا الشمالية '
+                          'اليوم: خرطوشة كاملة وروميو وجولييت وميرلين بسعر 59.99 دولارا',
+                 'seo_title': 'Ravenswatch على Switch 2: النسخة الفيزيائية والسعر والترقية '
+                              'المجانية | GoPlayNova',
+                 'seo_desc': 'تصل النسخة الفيزيائية من Ravenswatch على Nintendo Switch 2 إلى '
+                             'أمريكا الشمالية في 18 دجنبر 2026 بسعر 59.99 دولارا مع اللعبة كاملة '
+                             'على خرطوشة و9 إضافات تجميلية وأبطال روميو وجولييت وميرلين. النسخة '
+                             'الرقمية بسعر 29.99 دولارا ومالكو Switch يرقّون مجانا.',
+                 'excerpt': 'تصل Ravenswatch اليوم إلى رفوف أمريكا الشمالية في نسخة فيزيائية على '
+                            'Nintendo Switch 2 تضم اللعبة كاملة على خرطوشة حقيقية وتسع إضافات '
+                            'تجميلية وثلاثة أبطال إضافيين، بينما تكلف النسخة الرقمية نصف الثمن '
+                            'ويرقّي مالكو Switch الحاليون مجانا.',
+                 'body': [('p',
+                           'النسخة الفيزيائية من Ravenswatch على Nintendo Switch 2 هي قصة '
+                           'الإصدارات المعبأة هذا الأسبوع. فقد أطلق استوديو Passtech Games والناشر '
+                           'Nacon لعبة الروغلايت التعاونية على Switch 2 رقميا في 10 دجنبر 2026، '
+                           'واليوم، 18 دجنبر، تصل العلبة إلى رفوف أمريكا الشمالية بسعر 59.99 '
+                           'دولارا أمريكيا. وهذا السعر يحتاج إلى شرح، لأن اللعبة نفسها تكلف 29.99 '
+                           'دولارا على متجر eShop، ويمكن لمالكي نسخة Switch الأصلية الترقية إلى '
+                           'نسخة Switch 2 مجانا. فما الذي تضيفه العلبة بالضبط؟ لعبة كاملة على '
+                           'خرطوشة حقيقية، وجميع تحديثات المحتوى المجانية، وتسع حزم إضافات '
+                           'تجميلية، وثلاثة أبطال إضافيين هم روميو وجولييت وميرلين. ولعشاق الألعاب '
+                           'الرائجة والمغامرات التعاونية والألعاب المجانية على الإنترنت، هذه دراسة '
+                           'مثالية لما تعنيه النسخ الفيزيائية في عام 2026.'),
+                          ('h2', 'ماذا تضم النسخة الفيزيائية من Ravenswatch على Switch 2؟'),
+                          ('p',
+                           'التفصيل الأهم هو الخرطوشة نفسها. ففي زمن تحتوي فيه علب Switch 2 كثيرة '
+                           'على بطاقة مفتاح لعبة، وهي عمليا رخصة تنزّل اللعبة، تضع النسخة '
+                           'الفيزيائية من Ravenswatch اللعبة كاملة على الخرطوشة. وتحمل البطاقة '
+                           'لعبة Switch الأصلية إلى جانب حزمة ترقية Switch 2، فتعمل على الجهازين '
+                           'معا، وهي لمسة ترضي هواة الجمع حقا. وفوق ذلك، تجمع العلبة كل تحديثات '
+                           'المحتوى المجانية الصادرة منذ الإطلاق، وتسع إضافات تجميلية، والأبطال '
+                           'الإضافيين الثلاثة روميو وجولييت وميرلين، إلى جانب قائمة الأبطال '
+                           'الأساسيين المستوحين من الحكايات الشعبية مثل علاء الدين وعازف المزمار '
+                           'وذات الرداء الأحمر وبيوولف وجيبيتو.'),
+                          ('p',
+                           'هذه الحزمة هي الحجة الكاملة وراء سعر 59.99 دولارا. فأنت لا تدفع الضعف '
+                           'مقابل التنزيل نفسه، بل تدفع مقابل الدوام، ومقابل إضافات تُباع منفصلة '
+                           'في أماكن أخرى، ومقابل علبة تظل تعمل إن تغيرت المتاجر الرقمية. وإقناع '
+                           'هذه الحجة لك يتوقف على طريقة شرائك الألعاب. فاللاعبون الذين يبادلون '
+                           'ويعيرون ويجمعون أو لا يثقون بالملكية الرقمية وحدها سيرون قيمة هنا. أما '
+                           'من يريد أرخص طريق إلى عالم ريفيري فعليه النظر إلى السعر الرقمي، بينما '
+                           'لا ينبغي للمالكين الحاليين أن يدفعوا شيئا أصلا، كما يوضح القسم '
+                           'التالي.'),
+                          ('h2',
+                           'رقميا 29.99 دولارا، وفيزيائيا 59.99، والترقية مجانية: أيها يناسبك؟'),
+                          ('p',
+                           'هناك ثلاثة أبواب للدخول إلى Ravenswatch على Switch 2، واختيار الباب '
+                           'الخاطئ يهدر المال. الباب الأول: أنك تملك اللعبة أصلا على Nintendo '
+                           'Switch الأصلي، فالترقية إلى نسخة Switch 2 مجانية، لكن انتبه إلى '
+                           'التفاصيل الدقيقة، لأن الترقية المجانية تشمل اللعبة الأساسية فقط '
+                           'وتستثني الإضافات والأبطال الإضافيين. الباب الثاني: أنك جديد على اللعبة '
+                           'ولا تمانع التنزيل، فقد صدرت النسخة الرقمية على Switch 2 في 10 دجنبر '
+                           'بسعر 29.99 دولارا وهي أرخص نقطة دخول. الباب الثالث: أنك تريد الخرطوشة '
+                           'والإضافات التجميلية وروميو وجولييت وميرلين في عملية شراء واحدة، وهي '
+                           'النسخة الفيزيائية بسعر 59.99 دولارا التي تصل أمريكا الشمالية اليوم بعد '
+                           'وصولها إلى مناطق أخرى في وقت سابق من هذا الشهر.'),
+                          ('h2',
+                           'ما الذي يحسّنه Switch 2: دقة Full HD و60 إطارا ثابتة وخامات أفضل'),
+                          ('p',
+                           'نسخة Switch 2 ليست مجرد النسخة القديمة في علبة جديدة. إذ يعد Nacon '
+                           'بدقة Full HD وبمعدل ثابت قدره 60 إطارا في الثانية وبخامات محسّنة، '
+                           'وبالنسبة إلى هذه اللعبة بالذات تهم هذه الأرقام أكثر من المعتاد. '
+                           'فـRavenswatch ترمي بجحافل مخلوقات الكوابيس على ما يصل إلى أربعة لاعبين '
+                           'في وقت واحد، مع تعاويذ ومواهب وأدوات سحرية تكدّس المؤثرات على الشاشة. '
+                           'وقد كانت نسخة Switch الأصلية تعاني بالضبط حين تبلغ الحركة ذروتها. '
+                           'ومعدل الإطارات الثابت في لعبة حركة سريعة من منظور علوي ليس ترفا، بل هو '
+                           'الفرق بين التفادي في الوقت المناسب وتلقي ضربة رأيتها قادمة ولم تستطع '
+                           'تجنبها.'),
+                          ('p',
+                           'كما تناسب الخامات المحسّنة التوجه الفني. فريفيري عالم حكايات مظلم من '
+                           'غابات ملتوية وقرى غارقة وعمارة كابوسية، والتفاصيل الأوضح تساعد مظهره '
+                           'المصنوع بعناية على الصمود على التلفاز كما في الوضع المحمول. فإذا '
+                           'ابتعدت عن إصدار Switch الأصلي لأسباب تتعلق بالأداء، فهذه هي النسخة '
+                           'التي تستحق إعادة النظر. وإذا كنت تقارن بين المنصات، فتذكّر أن اللعبة '
+                           'تدعم اللعب التعاوني عبر الإنترنت مع اللعب المشترك بين المنصات، ففريقك '
+                           'على Switch 2 غير مقيد بعتاد Nintendo.'),
+                          ('h2', 'كيف تُلعب Ravenswatch: أبطال الحكايات الشعبية ضد الكوابيس'),
+                          ('p',
+                           'لمن يتعرف على اللعبة أول مرة: Ravenswatch لعبة روغلايت حركة من منظور '
+                           'علوي من استوديو Passtech Games، صاحب Curse of the Dead Gods، ونشر '
+                           'Nacon. أبطال مستعارون من الحكايات الشعبية والأساطير، لكل منهم لمسة '
+                           'أظلم، يقاتلون الكوابيس التي تفسد عالم الأحلام ريفيري. يمكنك اللعب '
+                           'منفردا أو تعاونيا عبر الإنترنت مع ما يصل إلى أربعة لاعبين، مع لعب '
+                           'مشترك بين المنصات. وتمتد كل جولة على ثلاثة أيام وليال: استكشف وازدد '
+                           'قوة نهارا، واصمد أمام هجمات كابوسية متصاعدة ليلا، وواجه الزعيم الأخير '
+                           'قبل نفاد الوقت. وقد نمت القائمة الكاملة إلى 13 بطلا، مع أكثر من 250 '
+                           'موهبة ونحو 50 أداة سحرية تجمعها في تشكيلات.'),
+                          ('p',
+                           'هذه البنية هي سبب استمرار اللعبة في جذب لاعبين جدد بعد سنوات من '
+                           'إصدارها الأول. فالجولات متوترة لكنها مقروءة، والعمل الجماعي مهم حقا، '
+                           'من الإنعاش وتقسيم الأهداف إلى تغطية بعضكم بعضا أثناء الليل، وكل بطل '
+                           'يلعب بطريقة مختلفة بما يكفي لأن يغيّر فتح روميو أو جولييت أو ميرلين '
+                           'مقاربتك كلها. فإذا أعجبتك حلقة الصمود أمام الموجات وبناء القوة، يمكنك '
+                           'تذوق نسخة أخف منها الآن في متصفحك: إذ تقدم '
+                           '{game:monster-survivors|Monster Survivors} حركة صمود أمام الجحافل '
+                           'مجانا بلا تنزيل، بينما تغطي {game:crystal-kingdoms|Crystal Kingdoms} '
+                           'و{cat:strategy|ألعاب الاستراتيجية} لدينا جانب التخطيط. ويضم GoPlayNova '
+                           'أكثر من 120 لعبة مجانية على الإنترنت، فهناك دائما ما تلعبه بين جولات '
+                           'Ravenswatch.'),
+                          ('h2', 'من ينبغي أن يشتري العلبة، ومن ينبغي أن يتجاوزها؟'),
+                          ('p',
+                           'اشتر النسخة الفيزيائية إذا كنت تجمع ألعاب Switch 2، أو إذا أردت روميو '
+                           'وجولييت وميرلين مع الإضافات التجميلية التسع دون عمليات شراء منفصلة، أو '
+                           'إذا أعجبتك خرطوشة حقيقية تعمل على جهازي Switch معا. وهي أيضا نسخة '
+                           'الهدية الطبيعية: علبة واحدة، كل شيء مشمول، ولا تلاعب بالحسابات لمن '
+                           'يتلقاها. وتوقيت دجنبر ليس مصادفة، فهذا إصدار لرفوف الأعياد يستهدف '
+                           'هؤلاء المشترين بالضبط، ونهج اللعبة الكاملة على الخرطوشة يجيب عن أعلى '
+                           'شكوى بشأن علب Switch 2 الأولى في المتاجر.'),
+                          ('p',
+                           'تجاوزها إذا كنت تملك نسخة Switch أصلا، لأن ترقيتك مجانية والإضافات '
+                           'تجميلية أو أبطال اختياريون يمكنك إضافتهم لاحقا فقط إن وقعت في حب '
+                           'اللعبة. وتجاوزها أيضا إذا لم تكن متأكدا من أن الروغلايت التعاوني '
+                           'يناسبك، فالنسخة الرقمية بسعر 29.99 دولارا، أو مشاهدة جولة كاملة على '
+                           'الإنترنت، هي الطريق الأرخص للاكتشاف. وأسوأ عملية شراء هي التي تتم في '
+                           'حالة ارتباك، ومع ثلاثة أسعار تدور حول هذا الإطلاق، مجاني و29.99 '
+                           'و59.99، فالوضوح أثمن من الضجيج.'),
+                          ('h2', 'لماذا يتصدر هذا الإصدار الحديث هذا الأسبوع؟'),
+                          ('p',
+                           'تقع Ravenswatch عند تقاطع ثلاث محادثات يجريها اللاعبون الآن. الأولى: '
+                           'جدل الفيزيائي مقابل الرقمي، إذ تختبر خرطوشة كاملة بسعر مرتفع قيمة '
+                           'الملكية حين تكون التنزيلات أرخص. الثانية: سؤال ترقية Switch 2، إذ '
+                           'أصبحت الترقيات المجانية للمالكين الحاليين هي التوقع، ويواجه الناشرون '
+                           'الذين يفرضون رسما جديدا تدقيقا. الثالثة: ازدهار الروغلايت التعاوني، '
+                           'فالألعاب المصممة لأربعة أصدقاء وجولات قصيرة مكثفة وتنوع لا نهائي في '
+                           'التشكيلات من أكثر الألعاب الرائجة لعبا هذا العام. وروغلايت تعاوني من '
+                           'الحكايات الشعبية يهبط على عتاد جديد في منتصف دجنبر يمس الثلاثة معا، '
+                           'ولهذا تصنع نسخة معبأة من لعبة راسخة عناوين هذا الأسبوع.'),
+                          ('h2', 'الأسئلة الشائعة'),
+                          ('p',
+                           'متى تصدر النسخة الفيزيائية من Ravenswatch على Switch 2 وكم تكلف؟ تصل '
+                           'إلى متاجر أمريكا الشمالية اليوم، 18 دجنبر 2026، بسعر 59.99 دولارا '
+                           'أمريكيا، وقد تلقتها مناطق أخرى في وقت سابق من دجنبر. وتحتوي العلبة على '
+                           'اللعبة كاملة على خرطوشة، لا بطاقة مفتاح لعبة، مع كل تحديثات المحتوى '
+                           'المجانية وتسع إضافات تجميلية والأبطال الإضافيين روميو وجولييت وميرلين. '
+                           'وتضم الخرطوشة أيضا لعبة Switch الأصلية إلى جانب حزمة ترقية Switch 2، '
+                           'فتعمل على الجهازين.'),
+                          ('p',
+                           'كم تكلف النسخة الرقمية، وهل يدفع مالكو Switch مجددا؟ صدرت نسخة '
+                           'Nintendo Switch 2 الرقمية في 10 دجنبر 2026 بسعر 29.99 دولارا أمريكيا. '
+                           'ويتلقى مالكو نسخة Switch الأصلية ترقية مجانية إلى نسخة Switch 2، لكن '
+                           'تلك الترقية المجانية تشمل اللعبة الأساسية فقط، ولا تشمل الإضافات '
+                           'والأبطال الإضافيين. ويستهدف الأداء على Switch 2 دقة Full HD مع 60 '
+                           'إطارا ثابتة في الثانية وخامات محسّنة.'),
+                          ('p',
+                           'هل يمكنني لعب Ravenswatch منفردا، وكم لاعبا يدعم التعاون؟ نعم، يمكن '
+                           'لعب اللعبة كاملة منفردا، ويدعم التعاون عبر الإنترنت ما يصل إلى أربعة '
+                           'لاعبين مع لعب مشترك بين المنصات. وتمتد الجولات ثلاثة أيام وليال داخل '
+                           'اللعبة ضد كوابيس ريفيري، مع 13 بطلا وأكثر من 250 موهبة ونحو 50 أداة '
+                           'سحرية تبني حولها. فإذا أردت تذوق حركة الصمود أمام الجحافل مجانا أولا، '
+                           'تصفح {articles|أحدث مقالات الألعاب} لدينا والألعاب المجانية المرتبطة '
+                           'أعلاه، بلا تنزيل أو تسجيل.')]},
+          'fr': {'title': 'Ravenswatch en édition physique Switch 2 arrive aujourd’hui en Amérique '
+                          'du Nord : cartouche complète, Romeo, Juliet et Merlin pour 59,99 $',
+                 'seo_title': 'Ravenswatch Switch 2 physique : cartouche, prix, mise à niveau '
+                              'gratuite | GoPlayNova',
+                 'seo_desc': 'L’édition physique Nintendo Switch 2 de Ravenswatch arrive en '
+                             'Amérique du Nord le 18 décembre 2026 à 59,99 $ avec le jeu complet '
+                             'sur cartouche, 9 DLC cosmétiques et les héros Romeo, Juliet et '
+                             'Merlin. Le numérique coûte 29,99 $ et les possesseurs Switch montent '
+                             'gratuitement.',
+                 'excerpt': 'Ravenswatch arrive aujourd’hui sur les étagères nord-américaines dans '
+                            'une édition physique Nintendo Switch 2 avec le jeu complet sur une '
+                            'vraie cartouche, neuf DLC cosmétiques et trois héros supplémentaires '
+                            '— alors que la version numérique coûte moitié moins et que les '
+                            'possesseurs Switch actuels montent gratuitement.',
+                 'body': [('p',
+                           'L’édition physique Nintendo Switch 2 de Ravenswatch est l’histoire des '
+                           'sorties en boîte de cette semaine. Passtech Games et l’éditeur Nacon '
+                           'ont lancé le roguelite coopératif sur Switch 2 en numérique le 10 '
+                           'décembre 2026, et aujourd’hui, 18 décembre, la boîte arrive sur les '
+                           'étagères nord-américaines à 59,99 dollars américains. Ce prix demande '
+                           'une explication, car le même jeu coûte 29,99 dollars sur l’eShop et '
+                           'les possesseurs de la version Switch originale peuvent passer à '
+                           'l’édition Switch 2 gratuitement. Qu’ajoute donc exactement la boîte ? '
+                           'Le jeu complet sur une vraie cartouche, toutes les mises à jour de '
+                           'contenu gratuites, neuf packs de DLC cosmétiques et trois héros '
+                           'supplémentaires : Romeo, Juliet et Merlin. Pour les amateurs de jeux '
+                           'tendance, d’aventures coopératives et de jeux gratuits en ligne, c’est '
+                           'un cas d’école de ce à quoi servent les éditions physiques en 2026.'),
+                          ('h2', 'Ce que contient l’édition physique Switch 2 de Ravenswatch'),
+                          ('p',
+                           'Le détail principal est la cartouche elle-même. À une époque où '
+                           'beaucoup de boîtes Switch 2 contiennent une carte-clé de jeu — '
+                           'essentiellement une licence qui télécharge le jeu — l’édition physique '
+                           'de Ravenswatch met le jeu complet sur la cartouche. La carte contient '
+                           'le jeu Switch original avec le pack de mise à niveau Switch 2, elle '
+                           'fonctionne donc sur les deux systèmes, une attention vraiment '
+                           'favorable aux collectionneurs. En plus, la boîte regroupe toutes les '
+                           'mises à jour de contenu gratuites depuis le lancement, neuf DLC '
+                           'cosmétiques et les trois héros supplémentaires Romeo, Juliet et '
+                           'Merlin, aux côtés des héros de base inspirés des contes comme Aladdin, '
+                           'le Joueur de flûte, le Petit Chaperon rouge, Beowulf et Geppetto.'),
+                          ('p',
+                           'Ce pack est tout l’argument du prix de 59,99 dollars. Vous ne payez '
+                           'pas le double pour le même téléchargement ; vous payez pour la '
+                           'permanence, pour des extras vendus séparément ailleurs, et pour une '
+                           'boîte qui fonctionne encore si les boutiques changent. Que cet '
+                           'argument vous convainque dépend de votre façon d’acheter des jeux. Les '
+                           'joueurs qui échangent, prêtent, collectionnent ou se méfient de la '
+                           'propriété uniquement numérique y verront de la valeur. Ceux qui '
+                           'veulent seulement le chemin le moins cher vers Reverie devraient '
+                           'regarder le prix numérique — et les possesseurs actuels ne devraient '
+                           'rien payer du tout, comme l’explique la section suivante.'),
+                          ('h2',
+                           'Numérique 29,99 $, physique 59,99 $, mise à niveau gratuite : laquelle '
+                           'pour vous ?'),
+                          ('p',
+                           'Il y a trois portes d’entrée dans Ravenswatch sur Switch 2, et choisir '
+                           'la mauvaise gaspille de l’argent. Porte un : vous possédez déjà le jeu '
+                           'sur la Nintendo Switch originale. La mise à niveau vers la version '
+                           'Switch 2 est alors gratuite — mais notez les petites lignes, car la '
+                           'mise à niveau gratuite couvre le jeu de base seulement et exclut les '
+                           'DLC et les héros supplémentaires. Porte deux : vous découvrez le jeu '
+                           'et les téléchargements vous conviennent. L’édition numérique Switch 2 '
+                           'est sortie le 10 décembre à 29,99 dollars et constitue le point '
+                           'd’entrée le moins cher. Porte trois : vous voulez la cartouche, les '
+                           'cosmétiques et Romeo, Juliet et Merlin en un seul achat. C’est '
+                           'l’édition physique à 59,99 dollars qui arrive aujourd’hui en Amérique '
+                           'du Nord, après avoir atteint d’autres régions plus tôt ce mois-ci.'),
+                          ('h2',
+                           'Ce que la Switch 2 améliore : Full HD, 60 fps stables, meilleures '
+                           'textures'),
+                          ('p',
+                           'L’édition Switch 2 n’est pas simplement l’ancienne version dans une '
+                           'nouvelle boîte. Nacon promet une résolution Full HD, 60 images par '
+                           'seconde stables et des textures améliorées, et pour ce jeu précis ces '
+                           'chiffres comptent plus que d’habitude. Ravenswatch lance des hordes de '
+                           'créatures cauchemardesques sur jusqu’à quatre joueurs à la fois, avec '
+                           'des sorts, des talents et des objets magiques qui empilent les effets '
+                           'à l’écran. La version Switch originale pouvait peiner précisément '
+                           'quand l’action atteignait son sommet. Une fréquence d’images stable '
+                           'dans un jeu d’action rapide en vue du dessus n’est pas un luxe ; c’est '
+                           'la différence entre esquiver à temps et encaisser un coup que vous '
+                           'avez vu venir sans pouvoir l’éviter.'),
+                          ('p',
+                           'Les textures améliorées conviennent aussi à la direction artistique. '
+                           'Reverie est un monde de conte sombre fait de forêts tordues, de '
+                           'villages noyés et d’architecture cauchemardesque, et des détails plus '
+                           'nets aident son aspect artisanal à survivre sur un téléviseur comme en '
+                           'mode portable. Si vous aviez abandonné la sortie Switch originale pour '
+                           'des raisons de performance, cette édition est la version à réexaminer. '
+                           'Et si vous comparez entre plateformes, souvenez-vous que le jeu prend '
+                           'en charge la coopération en ligne avec cross-play, votre escouade '
+                           'Switch 2 n’est donc pas limitée au matériel Nintendo.'),
+                          ('h2',
+                           'Comment se joue Ravenswatch : des héros de contes contre les '
+                           'Cauchemars'),
+                          ('p',
+                           'Pour les lecteurs qui rencontrent le jeu pour la première fois : '
+                           'Ravenswatch est un roguelite d’action en vue du dessus de Passtech '
+                           'Games, le studio derrière Curse of the Dead Gods, édité par Nacon. Des '
+                           'héros empruntés aux contes et légendes — chacun avec une touche plus '
+                           'sombre — combattent les Cauchemars qui corrompent le monde onirique de '
+                           'Reverie. Vous pouvez jouer en solo ou en coopération en ligne jusqu’à '
+                           'quatre joueurs, avec cross-play entre plateformes. Chaque partie se '
+                           'déroule sur trois jours et trois nuits : explorez et gagnez en '
+                           'puissance le jour, survivez aux assauts cauchemardesques croissants la '
+                           'nuit, et affrontez le boss final avant la fin du temps. La liste '
+                           'complète a grandi à 13 héros, avec plus de 250 talents et environ 50 '
+                           'objets magiques à combiner en builds.'),
+                          ('p',
+                           'Cette structure explique pourquoi le jeu continue de trouver de '
+                           'nouveaux joueurs des années après sa première sortie. Les parties sont '
+                           'tendues mais lisibles, le travail d’équipe compte vraiment — réanimer, '
+                           'diviser les objectifs, se couvrir pendant la nuit — et chaque héros se '
+                           'joue assez différemment pour que débloquer Romeo, Juliet ou Merlin '
+                           'change toute votre approche. Si vous aimez cette boucle de survie face '
+                           'aux vagues et de montée en puissance, vous pouvez en goûter une '
+                           'version plus légère dès maintenant dans votre navigateur : '
+                           '{game:monster-survivors|Monster Survivors} offre une action gratuite '
+                           'de survie face aux hordes sans téléchargement, tandis que '
+                           '{game:crystal-kingdoms|Crystal Kingdoms} et nos {cat:strategy|jeux de '
+                           'stratégie} couvrent le côté planification. GoPlayNova héberge plus de '
+                           '120 jeux gratuits en ligne, il y a donc toujours quelque chose à jouer '
+                           'entre les parties de Ravenswatch.'),
+                          ('h2', 'Qui devrait acheter la boîte — et qui devrait la passer'),
+                          ('p',
+                           'Achetez l’édition physique si vous collectionnez les jeux Switch 2, si '
+                           'vous voulez Romeo, Juliet et Merlin plus les neuf DLC cosmétiques sans '
+                           'achats séparés, ou si une vraie cartouche fonctionnant sur les deux '
+                           'systèmes Switch vous attire. C’est aussi la version cadeau naturelle : '
+                           'une boîte, tout inclus, aucune jonglerie de comptes pour la personne '
+                           'qui la reçoit. Le calendrier de décembre n’est pas un hasard — c’est '
+                           'une sortie pour les étagères des fêtes visant exactement ces '
+                           'acheteurs, et l’approche jeu complet sur cartouche répond à la plainte '
+                           'la plus forte contre les premières boîtes Switch 2 en magasin.'),
+                          ('p',
+                           'Passez-la si vous possédez déjà la version Switch, car votre mise à '
+                           'niveau est gratuite et les extras sont cosmétiques ou des héros '
+                           'optionnels que vous pourrez ajouter plus tard seulement si vous tombez '
+                           'amoureux du jeu. Passez-la aussi si vous n’êtes pas sûr que le '
+                           'roguelite coopératif soit pour vous : l’édition numérique à 29,99 '
+                           'dollars, ou regarder une partie complète en ligne, est le moyen le '
+                           'moins cher de le découvrir. Le pire achat est celui fait dans la '
+                           'confusion, et avec trois prix qui circulent autour de ce lancement — '
+                           'gratuit, 29,99 et 59,99 — la clarté vaut plus que le battage.'),
+                          ('h2', 'Pourquoi cette sortie fait parler d’elle cette semaine'),
+                          ('p',
+                           'Ravenswatch se trouve au croisement de trois conversations que les '
+                           'joueurs tiennent en ce moment. D’abord, le débat physique contre '
+                           'numérique : une cartouche complète à prix premium teste combien vaut '
+                           'la propriété quand les téléchargements sont moins chers. Ensuite, la '
+                           'question de la mise à niveau Switch 2 : les mises à niveau gratuites '
+                           'pour les possesseurs actuels deviennent l’attente, et les éditeurs qui '
+                           'facturent à nouveau font face à un examen. Troisièmement, l’essor du '
+                           'roguelite coopératif : les jeux conçus pour quatre amis, des parties '
+                           'courtes et intenses et une variété infinie de builds comptent parmi '
+                           'les jeux tendance les plus joués de l’année. Un roguelite coopératif '
+                           'de contes qui atterrit sur un nouveau matériel au milieu de décembre '
+                           'touche les trois à la fois, voilà pourquoi une édition en boîte d’un '
+                           'jeu établi fait les gros titres cette semaine.'),
+                          ('h2', 'Questions fréquentes'),
+                          ('p',
+                           'Quand sort l’édition physique Switch 2 de Ravenswatch, et combien '
+                           'coûte-t-elle ? Elle arrive chez les détaillants nord-américains '
+                           'aujourd’hui, 18 décembre 2026, à 59,99 dollars américains ; d’autres '
+                           'régions l’ont reçue plus tôt en décembre. La boîte contient le jeu '
+                           'complet sur une cartouche — pas une carte-clé de jeu — plus toutes les '
+                           'mises à jour de contenu gratuites, neuf DLC cosmétiques et les héros '
+                           'supplémentaires Romeo, Juliet et Merlin. La cartouche inclut aussi le '
+                           'jeu Switch original avec le pack de mise à niveau Switch 2, elle '
+                           'fonctionne donc sur les deux systèmes.'),
+                          ('p',
+                           'Combien coûte la version numérique, et les possesseurs Switch '
+                           'paient-ils à nouveau ? L’édition numérique Nintendo Switch 2 est '
+                           'sortie le 10 décembre 2026 à 29,99 dollars américains. Les possesseurs '
+                           'de la version Switch originale reçoivent une mise à niveau gratuite '
+                           'vers la version Switch 2, mais cette mise à niveau gratuite couvre le '
+                           'jeu de base seulement ; les DLC et les héros supplémentaires ne sont '
+                           'pas inclus. Les performances sur Switch 2 visent le Full HD avec 60 '
+                           'images par seconde stables et des textures améliorées.'),
+                          ('p',
+                           'Puis-je jouer à Ravenswatch en solo, et combien de joueurs la '
+                           'coopération prend-elle en charge ? Oui, le jeu complet peut se jouer '
+                           'en solo, et la coopération en ligne prend en charge jusqu’à quatre '
+                           'joueurs avec cross-play entre plateformes. Les parties durent trois '
+                           'jours et trois nuits en jeu contre les Cauchemars de Reverie, avec 13 '
+                           'héros, plus de 250 talents et environ 50 objets magiques autour '
+                           'desquels construire. Si vous voulez d’abord un avant-goût gratuit '
+                           'd’action de survie face aux hordes, parcourez nos {articles|derniers '
+                           'articles de jeux} et les jeux gratuits liés ci-dessus — sans '
+                           'téléchargement ni inscription.')]},
+          'es': {'title': 'La edición física de Ravenswatch para Switch 2 llega hoy a '
+                          'Norteamérica: cartucho completo, Romeo, Juliet y Merlin por 59,99 $',
+                 'seo_title': 'Ravenswatch Switch 2 físico: cartucho, precio y mejora gratuita | '
+                              'GoPlayNova',
+                 'seo_desc': 'La edición física de Ravenswatch para Nintendo Switch 2 llega a '
+                             'Norteamérica el 18 de diciembre de 2026 por 59,99 $ con el juego '
+                             'completo en cartucho, 9 DLC cosméticos y los héroes Romeo, Juliet y '
+                             'Merlin. El digital cuesta 29,99 $ y los dueños de Switch mejoran '
+                             'gratis.',
+                 'excerpt': 'Ravenswatch llega hoy a las estanterías norteamericanas en una '
+                            'edición física para Nintendo Switch 2 con el juego completo en un '
+                            'cartucho real, nueve DLC cosméticos y tres héroes extra, mientras la '
+                            'versión digital cuesta la mitad y los actuales dueños de Switch '
+                            'mejoran gratis.',
+                 'body': [('p',
+                           'La edición física de Ravenswatch para Nintendo Switch 2 es la historia '
+                           'de lanzamientos en caja de esta semana. Passtech Games y la editora '
+                           'Nacon lanzaron el roguelite cooperativo en Switch 2 en formato digital '
+                           'el 10 de diciembre de 2026, y hoy, 18 de diciembre, la caja llega a '
+                           'las estanterías norteamericanas por 59,99 dólares estadounidenses. Ese '
+                           'precio necesita explicación, porque el mismo juego cuesta 29,99 '
+                           'dólares en la eShop y los dueños de la versión original de Switch '
+                           'pueden mejorar a la edición de Switch 2 gratis. ¿Qué añade exactamente '
+                           'la caja? El juego completo en un cartucho real, todas las '
+                           'actualizaciones de contenido gratuitas, nueve paquetes de DLC '
+                           'cosméticos y tres héroes adicionales: Romeo, Juliet y Merlin. Para los '
+                           'fans de los juegos de tendencia, las aventuras cooperativas y los '
+                           'juegos gratuitos en línea, es un caso perfecto de para qué sirven las '
+                           'ediciones físicas en 2026.'),
+                          ('h2', 'Qué incluye la edición física de Ravenswatch para Switch 2'),
+                          ('p',
+                           'El detalle principal es el propio cartucho. En una época en la que '
+                           'muchas cajas de Switch 2 contienen una tarjeta llave de juego '
+                           '—esencialmente una licencia que descarga el juego—, la edición física '
+                           'de Ravenswatch pone el juego completo en el cartucho. La tarjeta '
+                           'contiene el juego original de Switch junto al paquete de mejora de '
+                           'Switch 2, así que funciona en ambos sistemas, un detalle realmente '
+                           'favorable para coleccionistas. Además, la caja agrupa todas las '
+                           'actualizaciones de contenido gratuitas desde el lanzamiento, nueve DLC '
+                           'cosméticos y los tres héroes adicionales Romeo, Juliet y Merlin, junto '
+                           'a los héroes base inspirados en cuentos como Aladdin, el Flautista, '
+                           'Caperucita Roja, Beowulf y Geppetto.'),
+                          ('p',
+                           'Ese paquete es todo el argumento del precio de 59,99 dólares. No pagas '
+                           'el doble por la misma descarga; pagas por la permanencia, por extras '
+                           'que se venden por separado en otros lugares y por una caja que seguirá '
+                           'funcionando si las tiendas cambian. Que ese argumento te convenza '
+                           'depende de cómo compras juegos. Los jugadores que intercambian, '
+                           'prestan, coleccionan o desconfían de la propiedad solo digital verán '
+                           'valor aquí. Quienes solo quieren el camino más barato hacia Reverie '
+                           'deberían mirar el precio digital, y los dueños actuales no deberían '
+                           'pagar nada, como explica la siguiente sección.'),
+                          ('h2',
+                           'Digital 29,99 $, físico 59,99 $, mejora gratuita: ¿cuál es para ti?'),
+                          ('p',
+                           'Hay tres puertas de entrada a Ravenswatch en Switch 2, y elegir la '
+                           'equivocada desperdicia dinero. Puerta uno: ya tienes el juego en la '
+                           'Nintendo Switch original. Entonces la mejora a la versión de Switch 2 '
+                           'es gratuita, pero fíjate en la letra pequeña, porque la mejora '
+                           'gratuita cubre solo el juego base y excluye los DLC y los héroes '
+                           'adicionales. Puerta dos: eres nuevo en el juego y te van bien las '
+                           'descargas. La edición digital de Switch 2 salió el 10 de diciembre por '
+                           '29,99 dólares y es el punto de entrada más barato. Puerta tres: '
+                           'quieres el cartucho, los cosméticos y a Romeo, Juliet y Merlin en una '
+                           'sola compra. Esa es la edición física de 59,99 dólares que llega hoy a '
+                           'Norteamérica, después de llegar a otras regiones antes este mes.'),
+                          ('h2',
+                           'Qué mejora Switch 2: Full HD, 60 fps estables y mejores texturas'),
+                          ('p',
+                           'La edición de Switch 2 no es simplemente la versión antigua en una '
+                           'caja nueva. Nacon promete resolución Full HD, 60 fotogramas por '
+                           'segundo estables y texturas mejoradas, y para este juego concreto esos '
+                           'números importan más de lo habitual. Ravenswatch lanza hordas de '
+                           'criaturas de pesadilla sobre hasta cuatro jugadores a la vez, con '
+                           'hechizos, talentos y objetos mágicos que acumulan efectos en pantalla. '
+                           'La versión original de Switch podía sufrir precisamente cuando la '
+                           'acción alcanzaba su punto máximo. Una tasa de fotogramas estable en un '
+                           'juego de acción rápido con vista cenital no es un lujo; es la '
+                           'diferencia entre esquivar a tiempo y recibir un golpe que viste venir '
+                           'pero no pudiste evitar.'),
+                          ('p',
+                           'Las texturas mejoradas también encajan con la dirección de arte. '
+                           'Reverie es un mundo de cuento oscuro de bosques retorcidos, pueblos '
+                           'ahogados y arquitectura de pesadilla, y un detalle más nítido ayuda a '
+                           'que su aspecto artesanal sobreviva en un televisor igual que en modo '
+                           'portátil. Si abandonaste el lanzamiento original de Switch por motivos '
+                           'de rendimiento, esta edición es la versión que merece una segunda '
+                           'mirada. Y si comparas entre plataformas, recuerda que el juego admite '
+                           'cooperativo en línea con juego cruzado, así que tu escuadrón de Switch '
+                           '2 no está limitado al hardware de Nintendo.'),
+                          ('h2',
+                           'Cómo se juega Ravenswatch: héroes de cuento contra las Pesadillas'),
+                          ('p',
+                           'Para quienes conocen el juego por primera vez: Ravenswatch es un '
+                           'roguelite de acción con vista cenital de Passtech Games, el estudio '
+                           'detrás de Curse of the Dead Gods, editado por Nacon. Héroes tomados de '
+                           'cuentos y leyendas —cada uno con un giro más oscuro— luchan contra las '
+                           'Pesadillas que corrompen el mundo onírico de Reverie. Puedes jugar en '
+                           'solitario o en cooperativo en línea con hasta cuatro jugadores, con '
+                           'juego cruzado entre plataformas. Cada partida se desarrolla durante '
+                           'tres días y tres noches: explora y hazte más fuerte de día, sobrevive '
+                           'a asaltos de pesadilla crecientes de noche y enfrenta al jefe final '
+                           'antes de que se acabe el tiempo. La plantilla completa ha crecido a 13 '
+                           'héroes, con más de 250 talentos y unos 50 objetos mágicos para '
+                           'combinar en construcciones.'),
+                          ('p',
+                           'Esa estructura es la razón por la que el juego sigue encontrando '
+                           'jugadores nuevos años después de su primer lanzamiento. Las partidas '
+                           'son tensas pero legibles, el trabajo en equipo importa de verdad '
+                           '—revivir, dividir objetivos, cubrirse durante la noche— y cada héroe '
+                           'se juega lo bastante distinto como para que desbloquear a Romeo, '
+                           'Juliet o Merlin cambie todo tu enfoque. Si te gusta ese ciclo de '
+                           'sobrevivir oleadas y construir poder, puedes probar una versión más '
+                           'ligera ahora mismo en tu navegador: {game:monster-survivors|Monster '
+                           'Survivors} ofrece acción gratuita de supervivencia contra hordas sin '
+                           'descarga, mientras {game:crystal-kingdoms|Crystal Kingdoms} y nuestros '
+                           '{cat:strategy|juegos de estrategia} cubren el lado de la '
+                           'planificación. GoPlayNova alberga más de 120 juegos gratuitos en '
+                           'línea, así que siempre hay algo que jugar entre partidas de '
+                           'Ravenswatch.'),
+                          ('h2', 'Quién debería comprar la caja y quién debería saltársela'),
+                          ('p',
+                           'Compra la edición física si coleccionas juegos de Switch 2, si quieres '
+                           'a Romeo, Juliet y Merlin más los nueve DLC cosméticos sin compras '
+                           'separadas, o si te atrae un cartucho real que funciona en ambos '
+                           'sistemas Switch. También es la versión natural para regalar: una caja, '
+                           'todo incluido, sin malabares de cuentas para quien la recibe. El '
+                           'calendario de diciembre no es casualidad: es un lanzamiento para '
+                           'estanterías navideñas dirigido exactamente a esos compradores, y el '
+                           'enfoque de juego completo en cartucho responde a la queja más fuerte '
+                           'contra las primeras cajas de Switch 2 en tiendas.'),
+                          ('p',
+                           'Sáltatela si ya tienes la versión de Switch, porque tu mejora es '
+                           'gratuita y los extras son cosméticos o héroes opcionales que puedes '
+                           'añadir más tarde solo si te enamoras del juego. Sáltatela también si '
+                           'no estás seguro de que el roguelite cooperativo sea para ti: la '
+                           'edición digital de 29,99 dólares, o ver una partida completa en línea, '
+                           'es la forma más barata de descubrirlo. La peor compra es la que se '
+                           'hace con confusión, y con tres precios rondando este lanzamiento '
+                           '—gratis, 29,99 y 59,99— la claridad vale más que el ruido.'),
+                          ('h2', 'Por qué este lanzamiento es tendencia esta semana'),
+                          ('p',
+                           'Ravenswatch está en el cruce de tres conversaciones que los jugadores '
+                           'mantienen ahora mismo. Primera, el debate físico contra digital: un '
+                           'cartucho completo a precio premium pone a prueba cuánto vale la '
+                           'propiedad cuando las descargas son más baratas. Segunda, la cuestión '
+                           'de la mejora a Switch 2: las mejoras gratuitas para dueños actuales se '
+                           'están convirtiendo en la expectativa, y las editoras que cobran otra '
+                           'vez enfrentan escrutinio. Tercera, el auge del roguelite cooperativo: '
+                           'los juegos pensados para cuatro amigos, partidas cortas e intensas y '
+                           'una variedad infinita de construcciones están entre los juegos de '
+                           'tendencia más jugados del año. Un roguelite cooperativo de cuentos que '
+                           'aterriza en hardware nuevo a mediados de diciembre toca las tres a la '
+                           'vez, por eso una edición en caja de un juego establecido es noticia '
+                           'esta semana.'),
+                          ('h2', 'Preguntas frecuentes'),
+                          ('p',
+                           '¿Cuándo sale la edición física de Ravenswatch para Switch 2 y cuánto '
+                           'cuesta? Llega a las tiendas norteamericanas hoy, 18 de diciembre de '
+                           '2026, por 59,99 dólares estadounidenses; otras regiones la recibieron '
+                           'antes en diciembre. La caja contiene el juego completo en un cartucho '
+                           '—no una tarjeta llave de juego— más todas las actualizaciones de '
+                           'contenido gratuitas, nueve DLC cosméticos y los héroes adicionales '
+                           'Romeo, Juliet y Merlin. El cartucho también incluye el juego original '
+                           'de Switch junto al paquete de mejora de Switch 2, así que funciona en '
+                           'ambos sistemas.'),
+                          ('p',
+                           '¿Cuánto cuesta la versión digital y los dueños de Switch pagan otra '
+                           'vez? La edición digital para Nintendo Switch 2 salió el 10 de '
+                           'diciembre de 2026 por 29,99 dólares estadounidenses. Los dueños de la '
+                           'versión original de Switch reciben una mejora gratuita a la versión de '
+                           'Switch 2, pero esa mejora gratuita cubre solo el juego base; los DLC y '
+                           'los héroes adicionales no están incluidos. El rendimiento en Switch 2 '
+                           'apunta a Full HD con 60 fotogramas por segundo estables y texturas '
+                           'mejoradas.'),
+                          ('p',
+                           '¿Puedo jugar a Ravenswatch en solitario y cuántos jugadores admite el '
+                           'cooperativo? Sí, el juego completo puede jugarse en solitario, y el '
+                           'cooperativo en línea admite hasta cuatro jugadores con juego cruzado '
+                           'entre plataformas. Las partidas duran tres días y tres noches dentro '
+                           'del juego contra las Pesadillas de Reverie, con 13 héroes, más de 250 '
+                           'talentos y unos 50 objetos mágicos alrededor de los que construir. Si '
+                           'quieres primero una muestra gratuita de acción de supervivencia contra '
+                           'hordas, recorre nuestros {articles|últimos artículos de juegos} y los '
+                           'juegos gratuitos enlazados arriba, sin descarga ni registro.')]},
+          'pt': {'title': 'A edição física de Ravenswatch para a Switch 2 chega hoje à América do '
+                          'Norte: cartucho completo, Romeo, Juliet e Merlin por 59,99 $',
+                 'seo_title': 'Ravenswatch Switch 2 físico: cartucho, preço e atualização gratuita '
+                              '| GoPlayNova',
+                 'seo_desc': 'A edição física de Ravenswatch para a Nintendo Switch 2 chega à '
+                             'América do Norte a 18 de dezembro de 2026 por 59,99 $ com o jogo '
+                             'completo em cartucho, 9 DLC cosméticos e os heróis Romeo, Juliet e '
+                             'Merlin. O digital custa 29,99 $ e os donos da Switch atualizam '
+                             'grátis.',
+                 'excerpt': 'Ravenswatch chega hoje às prateleiras norte-americanas numa edição '
+                            'física para a Nintendo Switch 2 com o jogo completo num cartucho '
+                            'real, nove DLC cosméticos e três heróis extra — enquanto a versão '
+                            'digital custa metade e os atuais donos da Switch atualizam '
+                            'gratuitamente.',
+                 'body': [('p',
+                           'A edição física de Ravenswatch para a Nintendo Switch 2 é a história '
+                           'dos lançamentos em caixa desta semana. A Passtech Games e a editora '
+                           'Nacon lançaram o roguelite cooperativo na Switch 2 em digital a 10 de '
+                           'dezembro de 2026 e, hoje, 18 de dezembro, a caixa chega às prateleiras '
+                           'norte-americanas por 59,99 dólares americanos. Esse preço precisa de '
+                           'explicação, porque o mesmo jogo custa 29,99 dólares na eShop e os '
+                           'donos da versão original da Switch podem atualizar para a edição '
+                           'Switch 2 gratuitamente. O que acrescenta exatamente a caixa? O jogo '
+                           'completo num cartucho real, todas as atualizações de conteúdo '
+                           'gratuitas, nove pacotes de DLC cosméticos e três heróis adicionais: '
+                           'Romeo, Juliet e Merlin. Para fãs de jogos em tendência, aventuras '
+                           'cooperativas e jogos gratuitos online, é um caso perfeito do para que '
+                           'servem as edições físicas em 2026.'),
+                          ('h2', 'O que inclui a edição física de Ravenswatch para a Switch 2'),
+                          ('p',
+                           'O detalhe principal é o próprio cartucho. Numa era em que muitas '
+                           'caixas da Switch 2 contêm um cartão-chave de jogo — essencialmente uma '
+                           'licença que descarrega o jogo — a edição física de Ravenswatch coloca '
+                           'o jogo completo no cartucho. O cartão contém o jogo original da Switch '
+                           'juntamente com o pacote de atualização da Switch 2, por isso funciona '
+                           'nos dois sistemas, um toque verdadeiramente amigo dos colecionadores. '
+                           'Além disso, a caixa reúne todas as atualizações de conteúdo gratuitas '
+                           'desde o lançamento, nove DLC cosméticos e os três heróis adicionais '
+                           'Romeo, Juliet e Merlin, ao lado dos heróis base inspirados em contos '
+                           'como Aladdin, o Flautista, o Capuchinho Vermelho, Beowulf e Geppetto.'),
+                          ('p',
+                           'Esse pacote é todo o argumento do preço de 59,99 dólares. Não está a '
+                           'pagar o dobro pelo mesmo download; está a pagar pela permanência, por '
+                           'extras vendidos separadamente noutros lugares e por uma caixa que '
+                           'continua a funcionar se as lojas mudarem. Se esse argumento o convence '
+                           'depende da forma como compra jogos. Jogadores que trocam, emprestam, '
+                           'colecionam ou desconfiam da propriedade apenas digital verão valor '
+                           'aqui. Quem quer apenas o caminho mais barato até Reverie deve olhar '
+                           'para o preço digital — e os donos atuais não devem pagar nada, como '
+                           'explica a secção seguinte.'),
+                          ('h2',
+                           'Digital 29,99 $, físico 59,99 $, atualização gratuita: qual é para '
+                           'si?'),
+                          ('p',
+                           'Há três portas de entrada para Ravenswatch na Switch 2, e escolher a '
+                           'errada desperdiça dinheiro. Porta um: já tem o jogo na Nintendo Switch '
+                           'original. Então a atualização para a versão Switch 2 é gratuita — mas '
+                           'note as letras pequenas, porque a atualização gratuita cobre apenas o '
+                           'jogo base e exclui os DLC e os heróis adicionais. Porta dois: é novo '
+                           'no jogo e os downloads servem-lhe. A edição digital da Switch 2 saiu a '
+                           '10 de dezembro por 29,99 dólares e é o ponto de entrada mais barato. '
+                           'Porta três: quer o cartucho, os cosméticos e Romeo, Juliet e Merlin '
+                           'numa só compra. É a edição física de 59,99 dólares que chega hoje à '
+                           'América do Norte, depois de chegar a outras regiões mais cedo este '
+                           'mês.'),
+                          ('h2',
+                           'O que a Switch 2 melhora: Full HD, 60 fps estáveis e melhores '
+                           'texturas'),
+                          ('p',
+                           'A edição Switch 2 não é simplesmente a versão antiga numa caixa nova. '
+                           'A Nacon promete resolução Full HD, 60 fotogramas por segundo estáveis '
+                           'e texturas melhoradas, e para este jogo concreto esses números '
+                           'importam mais do que o habitual. Ravenswatch lança hordas de criaturas '
+                           'de pesadelo sobre até quatro jogadores de uma vez, com feitiços, '
+                           'talentos e itens mágicos a acumular efeitos no ecrã. A versão original '
+                           'da Switch podia sofrer precisamente quando a ação atingia o pico. Uma '
+                           'taxa de fotogramas estável num jogo de ação rápido visto de cima não é '
+                           'um luxo; é a diferença entre esquivar a tempo e levar um golpe que viu '
+                           'vir mas não conseguiu evitar.'),
+                          ('p',
+                           'As texturas melhoradas também combinam com a direção de arte. Reverie '
+                           'é um mundo de conto sombrio de florestas retorcidas, aldeias afogadas '
+                           'e arquitetura de pesadelo, e um detalhe mais nítido ajuda o seu aspeto '
+                           'artesanal a sobreviver num televisor tal como em modo portátil. Se '
+                           'abandonou o lançamento original da Switch por motivos de desempenho, '
+                           'esta edição é a versão que merece um segundo olhar. E se comparar '
+                           'entre plataformas, lembre-se de que o jogo suporta cooperativo online '
+                           'com cross-play, por isso o seu esquadrão Switch 2 não está limitado ao '
+                           'hardware da Nintendo.'),
+                          ('h2', 'Como se joga Ravenswatch: heróis de conto contra os Pesadelos'),
+                          ('p',
+                           'Para quem conhece o jogo pela primeira vez: Ravenswatch é um roguelite '
+                           'de ação visto de cima da Passtech Games, o estúdio por trás de Curse '
+                           'of the Dead Gods, editado pela Nacon. Heróis retirados de contos e '
+                           'lendas — cada um com um toque mais sombrio — lutam contra os Pesadelos '
+                           'que corrompem o mundo onírico de Reverie. Pode jogar a solo ou em '
+                           'cooperativo online com até quatro jogadores, com cross-play entre '
+                           'plataformas. Cada partida decorre durante três dias e três noites: '
+                           'explore e fique mais forte de dia, sobreviva a assaltos de pesadelo '
+                           'crescentes à noite e enfrente o chefe final antes de o tempo acabar. A '
+                           'lista completa cresceu para 13 heróis, com mais de 250 talentos e '
+                           'cerca de 50 itens mágicos para combinar em builds.'),
+                          ('p',
+                           'Essa estrutura é a razão pela qual o jogo continua a encontrar '
+                           'jogadores novos anos depois do primeiro lançamento. As partidas são '
+                           'tensas mas legíveis, o trabalho de equipa importa mesmo — reanimar, '
+                           'dividir objetivos, cobrir-se durante a noite — e cada herói joga-se de '
+                           'forma suficientemente diferente para que desbloquear Romeo, Juliet ou '
+                           'Merlin mude toda a sua abordagem. Se gosta desse ciclo de sobreviver a '
+                           'vagas e construir poder, pode provar uma versão mais leve agora mesmo '
+                           'no navegador: {game:monster-survivors|Monster Survivors} oferece ação '
+                           'gratuita de sobrevivência contra hordas sem download, enquanto '
+                           '{game:crystal-kingdoms|Crystal Kingdoms} e os nossos '
+                           '{cat:strategy|jogos de estratégia} cobrem o lado do planeamento. A '
+                           'GoPlayNova alberga mais de 120 jogos gratuitos online, por isso há '
+                           'sempre algo para jogar entre partidas de Ravenswatch.'),
+                          ('h2', 'Quem deve comprar a caixa — e quem deve passá-la'),
+                          ('p',
+                           'Compre a edição física se coleciona jogos da Switch 2, se quer Romeo, '
+                           'Juliet e Merlin mais os nove DLC cosméticos sem compras separadas, ou '
+                           'se um cartucho real que funciona nos dois sistemas Switch o atrai. É '
+                           'também a versão natural para oferecer: uma caixa, tudo incluído, sem '
+                           'malabarismos de contas para quem a recebe. O calendário de dezembro '
+                           'não é coincidência — é um lançamento para prateleiras festivas '
+                           'dirigido exatamente a esses compradores, e a abordagem de jogo '
+                           'completo em cartucho responde à queixa mais forte contra as primeiras '
+                           'caixas da Switch 2 nas lojas.'),
+                          ('p',
+                           'Passe-a se já tem a versão da Switch, porque a sua atualização é '
+                           'gratuita e os extras são cosméticos ou heróis opcionais que pode '
+                           'acrescentar mais tarde apenas se se apaixonar pelo jogo. Passe-a '
+                           'também se não tem a certeza de que o roguelite cooperativo é para si: '
+                           'a edição digital de 29,99 dólares, ou ver uma partida completa online, '
+                           'é a forma mais barata de descobrir. A pior compra é a feita em '
+                           'confusão e, com três preços a rondar este lançamento — grátis, 29,99 e '
+                           '59,99 — a clareza vale mais do que o ruído.'),
+                          ('h2', 'Porque este lançamento está em tendência esta semana'),
+                          ('p',
+                           'Ravenswatch está no cruzamento de três conversas que os jogadores têm '
+                           'agora. Primeira, o debate físico contra digital: um cartucho completo '
+                           'a preço premium testa quanto vale a propriedade quando os downloads '
+                           'são mais baratos. Segunda, a questão da atualização para a Switch 2: '
+                           'as atualizações gratuitas para donos atuais estão a tornar-se a '
+                           'expectativa, e as editoras que cobram outra vez enfrentam escrutínio. '
+                           'Terceira, o crescimento do roguelite cooperativo: jogos pensados para '
+                           'quatro amigos, partidas curtas e intensas e uma variedade infinita de '
+                           'builds estão entre os jogos em tendência mais jogados do ano. Um '
+                           'roguelite cooperativo de contos que aterra em hardware novo a meio de '
+                           'dezembro toca nas três de uma vez, por isso uma edição em caixa de um '
+                           'jogo estabelecido é notícia esta semana.'),
+                          ('h2', 'Perguntas frequentes'),
+                          ('p',
+                           'Quando sai a edição física de Ravenswatch para a Switch 2 e quanto '
+                           'custa? Chega às lojas norte-americanas hoje, 18 de dezembro de 2026, '
+                           'por 59,99 dólares americanos; outras regiões receberam-na mais cedo em '
+                           'dezembro. A caixa contém o jogo completo num cartucho — não um '
+                           'cartão-chave de jogo — mais todas as atualizações de conteúdo '
+                           'gratuitas, nove DLC cosméticos e os heróis adicionais Romeo, Juliet e '
+                           'Merlin. O cartucho também inclui o jogo original da Switch juntamente '
+                           'com o pacote de atualização da Switch 2, por isso funciona nos dois '
+                           'sistemas.'),
+                          ('p',
+                           'Quanto custa a versão digital e os donos da Switch pagam outra vez? A '
+                           'edição digital para a Nintendo Switch 2 saiu a 10 de dezembro de 2026 '
+                           'por 29,99 dólares americanos. Os donos da versão original da Switch '
+                           'recebem uma atualização gratuita para a versão Switch 2, mas essa '
+                           'atualização gratuita cobre apenas o jogo base; os DLC e os heróis '
+                           'adicionais não estão incluídos. O desempenho na Switch 2 aponta para '
+                           'Full HD com 60 fotogramas por segundo estáveis e texturas melhoradas.'),
+                          ('p',
+                           'Posso jogar Ravenswatch a solo e quantos jogadores suporta o '
+                           'cooperativo? Sim, o jogo completo pode ser jogado a solo, e o '
+                           'cooperativo online suporta até quatro jogadores com cross-play entre '
+                           'plataformas. As partidas duram três dias e três noites dentro do jogo '
+                           'contra os Pesadelos de Reverie, com 13 heróis, mais de 250 talentos e '
+                           'cerca de 50 itens mágicos em torno dos quais construir. Se quer '
+                           'primeiro uma amostra gratuita de ação de sobrevivência contra hordas, '
+                           'percorra os nossos {articles|últimos artigos de jogos} e os jogos '
+                           'gratuitos ligados acima — sem download nem registo.')]}}},
 {'slug': 'ace-combat-8-free-demo-december-2026-mission-4',
  'date': '2026-12-18',
  'hero': 'ace-combat-8-free-demo-fighter-jets-sunset-art.webp',
