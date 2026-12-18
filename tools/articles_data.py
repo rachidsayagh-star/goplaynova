@@ -16,6 +16,861 @@
 #   {game:<slug>|<label>}  {cat:<slug>|<label>}  {articles|<label>}
 # Arabic copy is Fusha (owner order). No invented statistics or fake news.
 ARTICLES = [
+{'slug': 'mobile-games-2026-133000-releases-downloads-fall-puzzle-party-grow',
+ 'date': '2026-12-18',
+ 'hero': 'mobile-games-2026-release-flood-smartphone-art.webp',
+ 'hero_kind': 'generated',
+ 'inline': 'mobile-gamer-couch-smartphone-photo.webp',
+ 'inline_kind': 'real',
+ 'inline_alt': {'en': 'A young man relaxing on a couch at home, focused on a mobile game on his '
+                      'smartphone',
+                'ar': 'شاب يسترخي على أريكة في المنزل ويركز على لعبة جوال في هاتفه الذكي',
+                'fr': 'Un jeune homme détendu sur un canapé à la maison, concentré sur un jeu '
+                      'mobile sur son smartphone',
+                'es': 'Un joven relajado en un sofá en casa, concentrado en un juego móvil en su '
+                      'teléfono',
+                'pt': 'Um jovem relaxado num sofá em casa, concentrado num jogo móvel no '
+                      'telemóvel'},
+ 'related': ['jewel-quest', 'fruit-sort', 'block-nova', 'nova-party-cards'],
+ 'i18n': {'en': {'title': 'Mobile Games in 2026: 133,000 New Releases, Downloads Down 10%, but '
+                          'Puzzle and Party Games Keep Growing',
+                 'seo_title': 'Mobile Games 2026: 133,000 Releases, Downloads Fall, Puzzle Grows | '
+                              'GoPlayNova',
+                 'seo_desc': 'Sensor Tower Gaming Reloaded 2026: over 133,000 mobile games '
+                             'launched in 2026, downloads fell 10% and players spent $72 billion, '
+                             'while puzzle and party games grew. Play free online games now.',
+                 'excerpt': 'More than 133,000 mobile games launched in 2026, yet downloads fell '
+                            '10%. Sensor Tower year-end data shows puzzle and party games growing '
+                            'while arcade and simulation slide — and why free online games are '
+                            'winning the fight for attention.',
+                 'body': [('p',
+                           'If you love free online games, mobile games and trending puzzle games, '
+                           'the biggest story of December 2026 is a paradox. Sensor Tower '
+                           'published its Gaming Reloaded 2026 report on 15 December, and the '
+                           'headline numbers pull in opposite directions: more than 133,000 new '
+                           'mobile games were released in 2026 through early December, yet total '
+                           'mobile downloads fell by 10 percent compared with the same period a '
+                           'year earlier. Players have never had more choice, and developers have '
+                           'never had a harder fight to be noticed. Inside that flood, however, '
+                           'two genres quietly grew against the tide: party games, up 17 percent '
+                           'in downloads, and puzzle games, up 3 percent. For anyone who plays '
+                           'free browser games on a phone, that is exactly the part of the market '
+                           'that feels most familiar.'),
+                          ('h2', '133,000 releases in eleven months: the flood in numbers'),
+                          ('p',
+                           'The release count is the shock figure. Sensor Tower counted roughly '
+                           '133,000 mobile games launched on the App Store and Google Play in the '
+                           'first eleven months of 2026. That is nearly 50 percent more than the '
+                           '88,900 games released in the whole of 2025, and far above the 79,200 '
+                           'recorded in 2024. In other words, 2026 had already added more than '
+                           '44,000 releases above the previous full-year total before December '
+                           'even began. The surge was not limited to phones: on PC and console, '
+                           'releases climbed to about 31,000 from 23,400, according to the same '
+                           'report.'),
+                          ('p',
+                           'Sensor Tower links part of the increase to AI-assisted production '
+                           'pipelines, which it had predicted would speed up development. The '
+                           'honest caveat, noted in coverage of the report, is that the release '
+                           'count measures supply only: it gives no tally of how many of those '
+                           '133,000 games actually used AI tools. What is certain is the '
+                           'competitive result. A growing catalogue is chasing a shrinking pool of '
+                           'installs, so discovery, quality and a clear idea in the first ten '
+                           'seconds matter more than ever. That is one reason instant-play formats '
+                           'keep gaining ground: a game that starts in the browser with no '
+                           'download asks for far less commitment than one more icon on a crowded '
+                           'home screen.'),
+                          ('h2', 'Downloads fell 10%, but playing time stayed enormous'),
+                          ('p',
+                           'The download decline was broad but uneven. Party games grew 17 percent '
+                           'to about 920 million downloads, and puzzle games grew 3 percent to '
+                           'about 9.38 billion installs, overtaking simulation games, which fell '
+                           '12 percent to about 8.27 billion. Arcade downloads dropped 18 percent '
+                           'to about 7.16 billion, and lifestyle games fell 15 percent to about '
+                           '2.82 billion. The pattern is easy to read: short, social, '
+                           'easy-to-learn games held their audience, while genres that demand long '
+                           'sessions or heavy repetition lost ground.'),
+                          ('p',
+                           'Spending and time tell a different story from installs. Sensor Tower '
+                           'estimates players spent 72 billion dollars in mobile games between 1 '
+                           'January and 6 December 2026, and total time in mobile games reached '
+                           'the equivalent of 43 million years. People are not playing less; they '
+                           'are downloading less and staying longer with the games they already '
+                           'trust. That shift rewards depth, daily reasons to return and fair '
+                           'progression — the same qualities that make a good {cat:puzzle|free '
+                           'puzzle game} or match-3 title worth bookmarking. Try the calm logic of '
+                           '{game:fruit-sort|Fruit Sort}, the gem matching of '
+                           '{game:jewel-quest|Jewel Quest} or the block placement of '
+                           '{game:block-nova|Block Nova} and you feel the formula immediately: one '
+                           'clear rule, a satisfying loop, and a reason to play one more level.'),
+                          ('h2',
+                           'The money map: Honor of Kings, Gossip Harbor and the rise of web '
+                           'stores'),
+                          ('p',
+                           'At the top of the revenue chart, Honor of Kings remained the '
+                           'highest-grossing mobile game of 2026 with an estimated 1.92 billion '
+                           'dollars in gross in-app purchase revenue as of 7 December. Gossip '
+                           'Harbor climbed to second with about 1.55 billion dollars, followed by '
+                           'Whiteout Survival at about 1.52 billion and Royal Match at about 1.51 '
+                           'billion. Roblox, meanwhile, led by audience: about 476 million average '
+                           'monthly active users, second place by downloads with about 300 million '
+                           'installs, and first place in Android in-app purchase revenue at an '
+                           'estimated 773 million dollars.'),
+                          ('p',
+                           'How the money arrives is changing too. In the United States, in-app '
+                           'purchases accounted for 73.2 percent of mobile game revenue in the '
+                           'report, advertising contributed 15.7 percent, and direct-to-consumer '
+                           'web stores took 11.1 percent. Together, ads and web stores supplied '
+                           'more than a quarter of estimated US revenue. Spending also spread a '
+                           'little further down the charts: games outside the top 100 captured '
+                           '46.6 percent of iOS revenue, up from 45 percent in 2025, and 45.7 '
+                           'percent on Android, up from 44.5 percent. On Steam the same long-tail '
+                           'effect was even stronger, with games outside the top 100 earning 55.8 '
+                           'percent of premium revenue, up from 49.9 percent, as indie revenue '
+                           'outside the top 100 grew 31 percent.'),
+                          ('h2', 'Regions and genres: where growth still lives'),
+                          ('p',
+                           'Geography split the year in two. North American in-app purchase '
+                           'revenue fell 11.3 percent against the comparable 2025 period and Asia '
+                           'fell 5.2 percent, while revenue rose 4 percent in Europe, 5.6 percent '
+                           'in the Middle East and 5.8 percent in Latin America. Sensor Tower '
+                           'points to strategy games as a drag on spending and puzzle titles as a '
+                           'major driver of growth, a trend already visible in the third quarter '
+                           'when puzzle nearly caught strategy in in-app revenue. For players in '
+                           'growing regions, free and lightweight games are often the first step '
+                           'into gaming, which is why browser portals in five languages, with no '
+                           'download and no account, fit the moment so well.'),
+                          ('p',
+                           'The party-game surge deserves its own note. Party titles are social by '
+                           'design: quick rounds, funny failures, and rules a friend understands '
+                           'in seconds. That is the same energy behind {game:nova-party-cards|Nova '
+                           'Party Cards} and the daily word and grouping puzzles in our '
+                           '{cat:word|word games} category. When downloads overall fall but party '
+                           'and puzzle rise, the message from players is clear: make it easy to '
+                           'start, make it fun with other people or against your own best score, '
+                           'and respect my time.'),
+                          ('h2', 'GTA VI and the other half of 2026'),
+                          ('p',
+                           'The report also covers the console earthquake. GTA VI launched on 19 '
+                           'November and earned an estimated 4.84 billion dollars in premium '
+                           'revenue across PlayStation and Xbox by early December, more than six '
+                           'times the second-biggest launch of the year and reportedly the biggest '
+                           'launch of any entertainment medium. Across paid PC and console titles, '
+                           'players spent about 30 billion dollars and bought 1.88 billion copies. '
+                           'Visits to console product pages rose two to three times in November '
+                           'compared with October. Yet even that giant did not stop the mobile '
+                           'story: the phone remained the most played screen on Earth, and the '
+                           'genres growing on it were the lightest ones.'),
+                          ('h2', 'What this means for free online games players'),
+                          ('p',
+                           'For players, 2026 ends with a useful lesson. With 133,000 new mobile '
+                           'games competing for attention, the winners are not always the biggest; '
+                           'they are the clearest. Puzzle, party, sorting, merge and daily word '
+                           'games grew because they start instantly, explain themselves in one '
+                           'glance and fit a two-minute break or a full evening. That is precisely '
+                           'the promise of free online games in the browser: no install, no '
+                           'storage warning, no account wall — just tap and play, on the same '
+                           'phone where those 43 million years of play already happen. Browse our '
+                           '{articles|latest gaming articles} for more trend coverage, or jump '
+                           'straight into the {cat:match-3|match-3 games} and {cat:cards|card '
+                           'games} that mirror the genres Sensor Tower says are still growing.'),
+                          ('h2', 'FAQ: mobile games in 2026'),
+                          ('p',
+                           'How many mobile games were released in 2026? Sensor Tower counted more '
+                           'than 133,000 releases through early December 2026, up from 88,900 in '
+                           'all of 2025 and 79,200 in 2024.'),
+                          ('p',
+                           'Did mobile game downloads grow or fall in 2026? They fell about 10 '
+                           'percent year over year overall, but party games grew 17 percent and '
+                           'puzzle games grew 3 percent, while arcade fell 18 percent and '
+                           'simulation fell 12 percent.'),
+                          ('p',
+                           'How much did players spend on mobile games in 2026? An estimated 72 '
+                           'billion dollars between 1 January and 6 December, with total play time '
+                           'equal to about 43 million years, according to Sensor Tower.'),
+                          ('p',
+                           'Which mobile game earned the most in 2026? Honor of Kings led with an '
+                           'estimated 1.92 billion dollars in gross in-app purchases as of 7 '
+                           'December, ahead of Gossip Harbor and Whiteout Survival.'),
+                          ('p',
+                           'Where can I play puzzle and party games free with no download? Right '
+                           'here on GoPlayNova: every game runs instantly in your browser on '
+                           'phone, tablet or computer, in five languages, with no install and no '
+                           'sign-up.')]},
+          'ar': {'title': 'ألعاب الجوال في 2026: 133 ألف إصدار جديد، والتنزيلات تنخفض 10%، بينما '
+                          'ألعاب الألغاز والحفلات تواصل النمو',
+                 'seo_title': 'ألعاب الجوال 2026: 133 ألف إصدار وتراجع التنزيلات ونمو الألغاز | '
+                              'GoPlayNova',
+                 'seo_desc': 'تقرير Sensor Tower لعام 2026: أكثر من 133 ألف لعبة جوال صدرت، '
+                             'والتنزيلات انخفضت 10%، وأنفق اللاعبون 72 مليار دولار، بينما نمت '
+                             'ألعاب الألغاز والحفلات. العب ألعابا مجانية أونلاين الآن.',
+                 'excerpt': 'صدرت أكثر من 133 ألف لعبة جوال في 2026، ومع ذلك انخفضت التنزيلات '
+                            'بنسبة 10%. تُظهر بيانات Sensor Tower نمو ألعاب الألغاز والحفلات '
+                            'وتراجع الأركيد والمحاكاة، ولماذا تتفوق الألعاب المجانية أونلاين في '
+                            'معركة الانتباه.',
+                 'body': [('p',
+                           'إذا كنت تحب الألعاب المجانية أونلاين وألعاب الجوال وألعاب الألغاز '
+                           'الرائجة، فالقصة الأكبر في ديسمبر 2026 هي مفارقة لافتة. نشرت Sensor '
+                           'Tower تقريرها Gaming Reloaded 2026 في 15 ديسمبر، وجاءت الأرقام '
+                           'الرئيسية في اتجاهين متعاكسين: صدرت أكثر من 133 ألف لعبة جوال جديدة في '
+                           '2026 حتى مطلع ديسمبر، ومع ذلك انخفض مجموع تنزيلات ألعاب الجوال بنسبة '
+                           '10% مقارنة بالفترة نفسها من العام الماضي. لم يمتلك اللاعبون خيارات '
+                           'أكثر من قبل، ولم يواجه المطورون معركة أصعب للفت الانتباه. لكن داخل هذا '
+                           'الفيض، نما نوعان بهدوء عكس التيار: ألعاب الحفلات بارتفاع 17% في '
+                           'التنزيلات، وألعاب الألغاز بارتفاع 3%. وبالنسبة إلى كل من يلعب ألعاب '
+                           'متصفح مجانية على هاتفه، فهذا هو الجزء الأكثر ألفة في السوق.'),
+                          ('h2', '133 ألف إصدار في أحد عشر شهرا: الفيض بالأرقام'),
+                          ('p',
+                           'عدد الإصدارات هو الرقم الصادم. أحصت Sensor Tower نحو 133 ألف لعبة جوال '
+                           'صدرت على متجري App Store وGoogle Play في الأشهر الأحد عشر الأولى من '
+                           '2026. وهذا أكثر بنحو 50% من 88,900 لعبة صدرت في عام 2025 كاملا، وأعلى '
+                           'بكثير من 79,200 لعبة سُجلت في 2024. بمعنى آخر، أضاف عام 2026 أكثر من '
+                           '44 ألف إصدار فوق مجموع العام السابق كاملا قبل أن يبدأ ديسمبر أصلا. ولم '
+                           'يقتصر الارتفاع على الهواتف: فعلى الحاسوب وأجهزة اللعب ارتفعت الإصدارات '
+                           'إلى نحو 31 ألفا من 23,400 وفق التقرير نفسه.'),
+                          ('p',
+                           'تربط Sensor Tower جزءا من الزيادة بخطوط الإنتاج المدعومة بالذكاء '
+                           'الاصطناعي، التي كانت قد توقعت أن تسرّع التطوير. والتنبيه الصادق، كما '
+                           'ورد في تغطية التقرير، هو أن عدد الإصدارات يقيس العرض فقط: فهو لا يقدم '
+                           'إحصاء لعدد الألعاب التي استخدمت أدوات الذكاء الاصطناعي فعلا من بين تلك '
+                           'الألعاب. المؤكد هو النتيجة التنافسية: كتالوج متنامٍ يطارد عددا متناقصا '
+                           'من عمليات التثبيت، ولذلك أصبح الاكتشاف والجودة والفكرة الواضحة في '
+                           'الثواني العشر الأولى أهم من أي وقت. وهذا أحد أسباب تقدم صيغ اللعب '
+                           'الفوري: فاللعبة التي تبدأ في المتصفح دون تنزيل تطلب التزاما أقل بكثير '
+                           'من أيقونة إضافية على شاشة رئيسية مزدحمة.'),
+                          ('h2', 'انخفضت التنزيلات 10%، لكن وقت اللعب بقي ضخما'),
+                          ('p',
+                           'كان تراجع التنزيلات واسعا لكنه غير متساوٍ. نمت ألعاب الحفلات بنسبة 17% '
+                           'إلى نحو 920 مليون تنزيل، ونمت ألعاب الألغاز بنسبة 3% إلى نحو 9.38 '
+                           'مليار عملية تثبيت، متجاوزة ألعاب المحاكاة التي انخفضت 12% إلى نحو 8.27 '
+                           'مليار. وتراجعت تنزيلات الأركيد 18% إلى نحو 7.16 مليار، وانخفضت ألعاب '
+                           'نمط الحياة 15% إلى نحو 2.82 مليار. والنمط سهل القراءة: الألعاب القصيرة '
+                           'والاجتماعية وسهلة التعلم حافظت على جمهورها، بينما خسرت الأنواع التي '
+                           'تتطلب جلسات طويلة أو تكرارا ثقيلا.'),
+                          ('p',
+                           'أما الإنفاق والوقت فيرويان قصة مختلفة عن التثبيتات. تقدّر Sensor Tower '
+                           'أن اللاعبين أنفقوا 72 مليار دولار في ألعاب الجوال بين 1 يناير و6 '
+                           'ديسمبر 2026، وأن مجموع وقت اللعب بلغ ما يعادل 43 مليون سنة. الناس لا '
+                           'يلعبون أقل؛ بل ينزّلون أقل ويبقون أطول مع الألعاب التي يثقون بها. وهذا '
+                           'التحول يكافئ العمق وأسباب العودة اليومية والتقدم العادل، وهي الصفات '
+                           'نفسها التي تجعل {cat:puzzle|لعبة ألغاز مجانية} جيدة أو لعبة مطابقة '
+                           'تستحق الحفظ في المفضلة. جرّب منطق {game:fruit-sort|Fruit Sort} الهادئ، '
+                           'أو مطابقة الجواهر في {game:jewel-quest|Jewel Quest}، أو وضع الكتل في '
+                           '{game:block-nova|Block Nova} وستشعر بالوصفة فورا: قاعدة واحدة واضحة، '
+                           'وحلقة لعب ممتعة، وسبب للعب مستوى إضافي.'),
+                          ('h2',
+                           'خريطة المال: Honor of Kings وGossip Harbor وصعود المتاجر الإلكترونية'),
+                          ('p',
+                           'في قمة جدول الإيرادات، بقيت Honor of Kings أعلى ألعاب الجوال دخلا في '
+                           '2026 بإيرادات مشتريات داخلية إجمالية تقدّر بنحو 1.92 مليار دولار حتى 7 '
+                           'ديسمبر. وصعدت Gossip Harbor إلى المركز الثاني بنحو 1.55 مليار دولار، '
+                           'تلتها Whiteout Survival بنحو 1.52 مليار ثم Royal Match بنحو 1.51 '
+                           'مليار. أما Roblox فقادت من حيث الجمهور: نحو 476 مليون مستخدم نشط شهريا '
+                           'في المتوسط، والمركز الثاني في التنزيلات بنحو 300 مليون عملية تثبيت، '
+                           'والمركز الأول في إيرادات المشتريات على Android بنحو 773 مليون دولار '
+                           'تقديريا.'),
+                          ('p',
+                           'طريقة وصول المال تتغير أيضا. في الولايات المتحدة، شكّلت المشتريات داخل '
+                           'التطبيق 73.2% من إيرادات ألعاب الجوال في التقرير، وساهمت الإعلانات '
+                           'بنسبة 15.7%، وأخذت المتاجر الإلكترونية المباشرة للمستهلك 11.1%. وبذلك '
+                           'وفّرت الإعلانات والمتاجر الإلكترونية معا أكثر من ربع الإيرادات '
+                           'الأمريكية التقديرية. وانتشر الإنفاق أيضا قليلا نحو أسفل الجداول: فقد '
+                           'حصدت الألعاب خارج المراكز المئة الأولى 46.6% من إيرادات iOS ارتفاعا من '
+                           '45% في 2025، و45.7% على Android ارتفاعا من 44.5%. وعلى Steam كان أثر '
+                           'الذيل الطويل أقوى، إذ حققت الألعاب خارج المئة الأولى 55.8% من '
+                           'الإيرادات المدفوعة ارتفاعا من 49.9%، مع نمو إيرادات الألعاب المستقلة '
+                           'خارج المئة الأولى بنسبة 31%.'),
+                          ('h2', 'المناطق والأنواع: أين يعيش النمو؟'),
+                          ('p',
+                           'قسمت الجغرافيا العام إلى نصفين. انخفضت إيرادات المشتريات داخل التطبيق '
+                           'في أمريكا الشمالية بنسبة 11.3% مقارنة بفترة 2025 المماثلة، وانخفضت '
+                           'آسيا 5.2%، بينما ارتفعت الإيرادات 4% في أوروبا و5.6% في الشرق الأوسط '
+                           'و5.8% في أمريكا اللاتينية. وتشير Sensor Tower إلى ألعاب الاستراتيجية '
+                           'بوصفها عبئا على الإنفاق، وإلى ألعاب الألغاز بوصفها محركا رئيسيا للنمو، '
+                           'وهو اتجاه ظهر في الربع الثالث حين كادت الألغاز تلحق بالاستراتيجية في '
+                           'إيرادات المشتريات. وبالنسبة إلى اللاعبين في المناطق النامية، غالبا ما '
+                           'تكون الألعاب المجانية والخفيفة الخطوة الأولى نحو عالم الألعاب، ولذلك '
+                           'تناسب بوابات المتصفح بخمس لغات، دون تنزيل ودون حساب، هذه اللحظة '
+                           'تماما.'),
+                          ('p',
+                           'تستحق طفرة ألعاب الحفلات ملاحظة خاصة. فهي اجتماعية بطبيعتها: جولات '
+                           'سريعة، وإخفاقات مضحكة، وقواعد يفهمها الصديق في ثوانٍ. وهي الطاقة نفسها '
+                           'خلف {game:nova-party-cards|Nova Party Cards} وألغاز الكلمات والمجموعات '
+                           'اليومية في قسم {cat:word|ألعاب الكلمات} لدينا. وحين تنخفض التنزيلات '
+                           'عموما بينما ترتفع ألعاب الحفلات والألغاز، تكون رسالة اللاعبين واضحة: '
+                           'اجعل البدء سهلا، واجعل المتعة مع الآخرين أو ضد أفضل نتيجة لك، واحترم '
+                           'وقتي.'),
+                          ('h2', 'GTA VI والنصف الآخر من 2026'),
+                          ('p',
+                           'يغطي التقرير أيضا زلزال أجهزة اللعب. صدرت GTA VI في 19 نوفمبر وحققت '
+                           'إيرادات مدفوعة تقدّر بنحو 4.84 مليار دولار على PlayStation وXbox حتى '
+                           'مطلع ديسمبر، أي أكثر من ستة أضعاف ثاني أكبر إصدار في العام، وقيل إنها '
+                           'أكبر إطلاق في أي وسيط ترفيهي. وعبر الألعاب المدفوعة على الحاسوب وأجهزة '
+                           'اللعب، أنفق اللاعبون نحو 30 مليار دولار واشتروا 1.88 مليار نسخة. '
+                           'وارتفعت زيارات صفحات منتجات أجهزة اللعب من ضعفين إلى ثلاثة أضعاف في '
+                           'نوفمبر مقارنة بأكتوبر. ومع ذلك لم يوقف حتى هذا العملاق قصة الجوال: بقي '
+                           'الهاتف الشاشة الأكثر لعبا على الأرض، وكانت الأنواع النامية عليه هي '
+                           'الأخف.'),
+                          ('h2', 'ماذا يعني هذا للاعبي الألعاب المجانية أونلاين؟'),
+                          ('p',
+                           'بالنسبة إلى اللاعبين، ينتهي عام 2026 بدرس مفيد. مع تنافس 133 ألف لعبة '
+                           'جوال جديدة على الانتباه، لا يكون الفائزون دائما هم الأكبر؛ بل الأوضح. '
+                           'نمت ألعاب الألغاز والحفلات والفرز والدمج والكلمات اليومية لأنها تبدأ '
+                           'فورا، وتشرح نفسها من نظرة واحدة، وتناسب استراحة من دقيقتين أو أمسية '
+                           'كاملة. وهذا بالضبط وعد الألعاب المجانية أونلاين في المتصفح: لا تثبيت، '
+                           'ولا تحذير مساحة، ولا جدار حسابات، بل اضغط والعب على الهاتف نفسه الذي '
+                           'تحدث عليه تلك الملايين من سنوات اللعب. تصفح {articles|أحدث مقالات '
+                           'الألعاب} لدينا لمزيد من تغطية الاتجاهات، أو انتقل مباشرة إلى '
+                           '{cat:match-3|ألعاب المطابقة} و{cat:cards|ألعاب الورق} التي تعكس '
+                           'الأنواع التي تقول Sensor Tower إنها ما تزال تنمو.'),
+                          ('h2', 'أسئلة شائعة: ألعاب الجوال في 2026'),
+                          ('p',
+                           'كم لعبة جوال صدرت في 2026؟ أحصت Sensor Tower أكثر من 133 ألف إصدار حتى '
+                           'مطلع ديسمبر 2026، ارتفاعا من 88,900 في عام 2025 كاملا و79,200 في '
+                           '2024.'),
+                          ('p',
+                           'هل نمت تنزيلات ألعاب الجوال أم انخفضت في 2026؟ انخفضت بنحو 10% على '
+                           'أساس سنوي عموما، لكن ألعاب الحفلات نمت 17% وألعاب الألغاز نمت 3%، '
+                           'بينما انخفض الأركيد 18% والمحاكاة 12%.'),
+                          ('p',
+                           'كم أنفق اللاعبون على ألعاب الجوال في 2026؟ نحو 72 مليار دولار تقديريا '
+                           'بين 1 يناير و6 ديسمبر، مع وقت لعب إجمالي يعادل نحو 43 مليون سنة، وفق '
+                           'Sensor Tower.'),
+                          ('p',
+                           'ما لعبة الجوال الأعلى دخلا في 2026؟ قادت Honor of Kings بمشتريات '
+                           'داخلية إجمالية تقدّر بنحو 1.92 مليار دولار حتى 7 ديسمبر، متقدمة على '
+                           'Gossip Harbor وWhiteout Survival.'),
+                          ('p',
+                           'أين ألعب ألعاب الألغاز والحفلات مجانا دون تنزيل؟ هنا في GoPlayNova: كل '
+                           'لعبة تعمل فورا في متصفحك على الهاتف أو اللوح أو الحاسوب، بخمس لغات، '
+                           'دون تثبيت ودون تسجيل.')]},
+          'fr': {'title': 'Jeux mobiles en 2026 : 133 000 nouveautés, téléchargements en baisse de '
+                          '10 %, mais les puzzles et les jeux de soirée progressent',
+                 'seo_title': 'Jeux mobiles 2026 : 133 000 sorties, téléchargements en baisse, '
+                              'puzzles en hausse | GoPlayNova',
+                 'seo_desc': 'Sensor Tower Gaming Reloaded 2026 : plus de 133 000 jeux mobiles '
+                             'sortis en 2026, téléchargements en baisse de 10 %, 72 milliards de '
+                             'dollars dépensés, puzzles et party games en croissance. Jouez à des '
+                             'jeux en ligne gratuits.',
+                 'excerpt': 'Plus de 133 000 jeux mobiles sont sortis en 2026, et pourtant les '
+                            'téléchargements ont baissé de 10 %. Les données Sensor Tower montrent '
+                            'les puzzles et les jeux de soirée en croissance pendant que arcade et '
+                            'simulation reculent.',
+                 'body': [('p',
+                           'Si vous aimez les jeux en ligne gratuits, les jeux mobiles et les '
+                           'puzzles tendance, la grande histoire de décembre 2026 est un paradoxe. '
+                           'Sensor Tower a publié son rapport Gaming Reloaded 2026 le 15 décembre, '
+                           'et les chiffres principaux vont en sens opposés : plus de 133 000 '
+                           'nouveaux jeux mobiles sont sortis en 2026 jusqu’au début décembre, et '
+                           'pourtant le total des téléchargements mobiles a baissé de 10 % par '
+                           'rapport à la même période un an plus tôt. Les joueurs n’ont jamais eu '
+                           'autant de choix, et les développeurs n’ont jamais eu autant de mal à '
+                           'se faire remarquer. Dans ce déluge, deux genres ont pourtant progressé '
+                           'à contre-courant : les jeux de soirée, en hausse de 17 % en '
+                           'téléchargements, et les jeux de puzzle, en hausse de 3 %. Pour qui '
+                           'joue à des jeux gratuits dans le navigateur sur son téléphone, c’est '
+                           'exactement la partie du marché la plus familière.'),
+                          ('h2', '133 000 sorties en onze mois : le déluge en chiffres'),
+                          ('p',
+                           'Le nombre de sorties est le chiffre choc. Sensor Tower a compté '
+                           'environ 133 000 jeux mobiles lancés sur l’App Store et Google Play '
+                           'pendant les onze premiers mois de 2026. C est près de 50 % de plus que '
+                           'les 88 900 jeux sortis pendant toute l’année 2025, et très au-dessus '
+                           'des 79 200 enregistrés en 2024. Autrement dit, 2026 avait déjà ajouté '
+                           'plus de 44 000 sorties au total de l’année précédente complète avant '
+                           'même le début de décembre. La hausse ne se limite pas aux téléphones : '
+                           'sur PC et consoles, les sorties sont passées à environ 31 000 contre '
+                           '23 400, selon le même rapport.'),
+                          ('p',
+                           'Sensor Tower relie une partie de cette hausse aux chaînes de '
+                           'production assistées par l’intelligence artificielle, dont elle avait '
+                           'prédit qu elles accéléreraient le développement. La réserve honnête, '
+                           'relevée dans la couverture du rapport, est que le nombre de sorties '
+                           'mesure seulement l’offre : il ne dit pas combien de ces 133 000 jeux '
+                           'ont réellement utilisé des outils d’IA. Le résultat concurrentiel, '
+                           'lui, est certain. Un catalogue qui grandit court après un nombre '
+                           'd’installations qui diminue, donc la découverte, la qualité et une '
+                           'idée claire dès les dix premières secondes comptent plus que jamais. C '
+                           'est une des raisons pour lesquelles les formats instantanés gagnent du '
+                           'terrain : un jeu qui démarre dans le navigateur sans téléchargement '
+                           'demande bien moins d’engagement qu’une icône de plus sur un écran '
+                           'd’accueil encombré.'),
+                          ('h2', 'Téléchargements en baisse de 10 %, mais un temps de jeu énorme'),
+                          ('p',
+                           'La baisse des téléchargements a été large mais inégale. Les jeux de '
+                           'soirée ont progressé de 17 % à environ 920 millions de '
+                           'téléchargements, et les puzzles de 3 % à environ 9,38 milliards '
+                           'd’installations, dépassant les jeux de simulation, en baisse de 12 % à '
+                           'environ 8,27 milliards. Les téléchargements arcade ont chuté de 18 % à '
+                           'environ 7,16 milliards, et les jeux lifestyle de 15 % à environ 2,82 '
+                           'milliards. La lecture est simple : les jeux courts, sociaux et faciles '
+                           'à apprendre ont gardé leur public, tandis que les genres exigeant de '
+                           'longues sessions ou beaucoup de répétition ont perdu du terrain.'),
+                          ('p',
+                           'Les dépenses et le temps racontent autre chose que les installations. '
+                           'Sensor Tower estime que les joueurs ont dépensé 72 milliards de '
+                           'dollars dans les jeux mobiles entre le 1er janvier et le 6 décembre '
+                           '2026, et que le temps total passé dans ces jeux équivaut à 43 millions '
+                           'd’années. Les gens ne jouent pas moins ; ils téléchargent moins et '
+                           'restent plus longtemps sur les jeux auxquels ils font déjà confiance. '
+                           'Ce déplacement récompense la profondeur, les raisons quotidiennes de '
+                           'revenir et une progression équitable, les mêmes qualités qui rendent '
+                           'un bon {cat:puzzle|jeu de puzzle gratuit} ou un match-3 digne d’être '
+                           'mis en favori. Essayez la logique calme de {game:fruit-sort|Fruit '
+                           'Sort}, les gemmes de {game:jewel-quest|Jewel Quest} ou les blocs de '
+                           '{game:block-nova|Block Nova} et vous sentez la formule immédiatement : '
+                           'une règle claire, une boucle satisfaisante, et une raison de jouer un '
+                           'niveau de plus.'),
+                          ('h2',
+                           'La carte de l’argent : Honor of Kings, Gossip Harbor et les boutiques '
+                           'web'),
+                          ('p',
+                           'En tête des revenus, Honor of Kings est resté le jeu mobile le plus '
+                           'rentable de 2026 avec environ 1,92 milliard de dollars d’achats '
+                           'intégrés bruts estimés au 7 décembre. Gossip Harbor est monté à la '
+                           'deuxième place avec environ 1,55 milliard, suivi de Whiteout Survival '
+                           'à environ 1,52 milliard et Royal Match à environ 1,51 milliard. '
+                           'Roblox, de son côté, a dominé en audience : environ 476 millions '
+                           'd’utilisateurs actifs mensuels en moyenne, deuxième place en '
+                           'téléchargements avec environ 300 millions d’installations, et première '
+                           'place des revenus d’achats intégrés Android avec environ 773 millions '
+                           'de dollars estimés.'),
+                          ('p',
+                           'La façon dont l’argent arrive change aussi. Aux États-Unis, les achats '
+                           'intégrés représentaient 73,2 % des revenus des jeux mobiles dans le '
+                           'rapport, la publicité 15,7 %, et les boutiques web directes 11,1 %. '
+                           'Ensemble, publicité et boutiques web fournissaient plus d’un quart des '
+                           'revenus américains estimés. Les dépenses se sont aussi un peu étalées '
+                           'dans les classements : les jeux hors du top 100 ont capté 46,6 % des '
+                           'revenus iOS, contre 45 % en 2025, et 45,7 % sur Android, contre 44,5 '
+                           '%. Sur Steam, cet effet de longue traîne était encore plus fort, avec '
+                           '55,8 % des revenus premium hors du top 100, contre 49,9 %, et des '
+                           'revenus indépendants hors top 100 en hausse de 31 %.'),
+                          ('h2', 'Régions et genres : où vit encore la croissance'),
+                          ('p',
+                           'La géographie a coupé l’année en deux. Les revenus d’achats intégrés '
+                           'en Amérique du Nord ont baissé de 11,3 % par rapport à la période '
+                           'comparable de 2025 et l’Asie de 5,2 %, tandis que les revenus ont '
+                           'augmenté de 4 % en Europe, 5,6 % au Moyen-Orient et 5,8 % en Amérique '
+                           'latine. Sensor Tower désigne les jeux de stratégie comme un frein aux '
+                           'dépenses et les puzzles comme un moteur majeur de croissance, une '
+                           'tendance déjà visible au troisième trimestre quand les puzzles ont '
+                           'presque rattrapé la stratégie en revenus d’achats intégrés. Pour les '
+                           'joueurs des régions en croissance, les jeux gratuits et légers sont '
+                           'souvent le premier pas dans le jeu vidéo, et les portails navigateur '
+                           'en cinq langues, sans téléchargement ni compte, correspondent '
+                           'parfaitement au moment.'),
+                          ('p',
+                           'L essor des jeux de soirée mérite sa propre note. Ces titres sont '
+                           'sociaux par conception : manches rapides, échecs drôles, règles qu’un '
+                           'ami comprend en quelques secondes. C est la même énergie que '
+                           '{game:nova-party-cards|Nova Party Cards} et les puzzles quotidiens de '
+                           'mots et de groupes de notre catégorie {cat:word|jeux de mots}. Quand '
+                           'les téléchargements baissent en général mais que soirée et puzzle '
+                           'montent, le message des joueurs est clair : rends le démarrage facile, '
+                           'rends le jeu amusant avec les autres ou contre ton meilleur score, et '
+                           'respecte mon temps.'),
+                          ('h2', 'GTA VI et l’autre moitié de 2026'),
+                          ('p',
+                           'Le rapport couvre aussi le séisme console. GTA VI est sorti le 19 '
+                           'novembre et a généré environ 4,84 milliards de dollars de revenus '
+                           'premium estimés sur PlayStation et Xbox jusqu’au début décembre, plus '
+                           'de six fois le deuxième plus gros lancement de l’année et, dit-on, le '
+                           'plus gros lancement de tout divertissement. Sur les titres PC et '
+                           'console payants, les joueurs ont dépensé environ 30 milliards de '
+                           'dollars et acheté 1,88 milliard d’exemplaires. Les visites des pages '
+                           'produits de consoles ont été multipliées par deux à trois en novembre '
+                           'par rapport à octobre. Pourtant même ce géant n’a pas arrêté '
+                           'l’histoire du mobile : le téléphone est resté l’écran le plus joué de '
+                           'la planète, et les genres en croissance dessus étaient les plus '
+                           'légers.'),
+                          ('h2', 'Ce que cela signifie pour les joueurs de jeux en ligne gratuits'),
+                          ('p',
+                           'Pour les joueurs, 2026 se termine par une leçon utile. Avec 133 000 '
+                           'nouveaux jeux mobiles en compétition pour l’attention, les gagnants ne '
+                           'sont pas toujours les plus gros ; ce sont les plus clairs. Puzzles, '
+                           'jeux de soirée, tri, fusion et mots quotidiens ont progressé parce '
+                           'qu’ils démarrent instantanément, s’expliquent en un coup d’œil et '
+                           'conviennent à une pause de deux minutes comme à une soirée entière. C '
+                           'est exactement la promesse des jeux en ligne gratuits dans le '
+                           'navigateur : pas d’installation, pas d’alerte de stockage, pas de mur '
+                           'de compte, juste toucher et jouer, sur le même téléphone où se jouent '
+                           'déjà ces 43 millions d’années. Parcourez nos {articles|derniers '
+                           'articles jeux vidéo} pour plus de tendances, ou allez directement aux '
+                           '{cat:match-3|jeux match-3} et aux {cat:cards|jeux de cartes} qui '
+                           'reflètent les genres que Sensor Tower dit encore en croissance.'),
+                          ('h2', 'FAQ : les jeux mobiles en 2026'),
+                          ('p',
+                           'Combien de jeux mobiles sont sortis en 2026 ? Sensor Tower a compté '
+                           'plus de 133 000 sorties jusqu’au début décembre 2026, contre 88 900 '
+                           'pour toute l’année 2025 et 79 200 en 2024.'),
+                          ('p',
+                           'Les téléchargements de jeux mobiles ont-ils augmenté ou baissé en 2026 '
+                           '? Ils ont baissé d’environ 10 % sur un an au total, mais les jeux de '
+                           'soirée ont progressé de 17 % et les puzzles de 3 %, tandis que '
+                           'l’arcade baissait de 18 % et la simulation de 12 %.'),
+                          ('p',
+                           'Combien les joueurs ont-ils dépensé dans les jeux mobiles en 2026 ? '
+                           'Environ 72 milliards de dollars estimés entre le 1er janvier et le 6 '
+                           'décembre, avec un temps de jeu total équivalent à environ 43 millions '
+                           'd’années, selon Sensor Tower.'),
+                          ('p',
+                           'Quel jeu mobile a gagné le plus en 2026 ? Honor of Kings en tête avec '
+                           'environ 1,92 milliard de dollars d’achats intégrés bruts estimés au 7 '
+                           'décembre, devant Gossip Harbor et Whiteout Survival.'),
+                          ('p',
+                           'Où jouer gratuitement à des puzzles et jeux de soirée sans '
+                           'téléchargement ? Ici sur GoPlayNova : chaque jeu fonctionne '
+                           'instantanément dans votre navigateur sur téléphone, tablette ou '
+                           'ordinateur, en cinq langues, sans installation ni inscription.')]},
+          'es': {'title': 'Juegos móviles en 2026: 133.000 lanzamientos, descargas un 10 % menos, '
+                          'pero los puzles y los juegos de fiesta siguen creciendo',
+                 'seo_title': 'Juegos móviles 2026: 133.000 lanzamientos, caen las descargas, '
+                              'crecen los puzles | GoPlayNova',
+                 'seo_desc': 'Sensor Tower Gaming Reloaded 2026: más de 133.000 juegos móviles '
+                             'lanzados en 2026, descargas un 10 % menos y 72.000 millones de '
+                             'dólares de gasto, con puzles y juegos de fiesta en crecimiento. '
+                             'Juega a juegos gratis online.',
+                 'excerpt': 'Más de 133.000 juegos móviles se lanzaron en 2026 y, sin embargo, las '
+                            'descargas cayeron un 10 %. Los datos de Sensor Tower muestran puzles '
+                            'y juegos de fiesta creciendo mientras arcade y simulación retroceden.',
+                 'body': [('p',
+                           'Si te gustan los juegos gratis online, los juegos móviles y los puzles '
+                           'de moda, la gran historia de diciembre de 2026 es una paradoja. Sensor '
+                           'Tower publicó su informe Gaming Reloaded 2026 el 15 de diciembre, y '
+                           'las cifras principales van en direcciones opuestas: se lanzaron más de '
+                           '133.000 juegos móviles nuevos en 2026 hasta principios de diciembre, y '
+                           'sin embargo las descargas móviles totales cayeron un 10 % frente al '
+                           'mismo periodo del año anterior. Los jugadores nunca han tenido tantas '
+                           'opciones, y los desarrolladores nunca han tenido tan difícil hacerse '
+                           'notar. Dentro de esa avalancha, dos géneros crecieron en silencio '
+                           'contra la corriente: los juegos de fiesta, con un 17 % más de '
+                           'descargas, y los juegos de puzles, con un 3 % más. Para quien juega a '
+                           'juegos gratis en el navegador del teléfono, esa es exactamente la '
+                           'parte más familiar del mercado.'),
+                          ('h2', '133.000 lanzamientos en once meses: la avalancha en cifras'),
+                          ('p',
+                           'El número de lanzamientos es la cifra que impacta. Sensor Tower contó '
+                           'unos 133.000 juegos móviles lanzados en App Store y Google Play en los '
+                           'primeros once meses de 2026. Es casi un 50 % más que los 88.900 juegos '
+                           'lanzados en todo 2025, y muy por encima de los 79.200 registrados en '
+                           '2024. Dicho de otro modo, 2026 ya había sumado más de 44.000 '
+                           'lanzamientos por encima del total del año anterior completo antes de '
+                           'que empezara diciembre. El aumento no se limitó a los teléfonos: en PC '
+                           'y consola, los lanzamientos subieron a unos 31.000 desde 23.400, según '
+                           'el mismo informe.'),
+                          ('p',
+                           'Sensor Tower relaciona parte del aumento con las cadenas de producción '
+                           'asistidas por inteligencia artificial, que había predicho que '
+                           'acelerarían el desarrollo. La advertencia honesta, señalada en la '
+                           'cobertura del informe, es que el recuento de lanzamientos mide solo la '
+                           'oferta: no dice cuántos de esos 133.000 juegos usaron realmente '
+                           'herramientas de IA. Lo seguro es el resultado competitivo. Un catálogo '
+                           'creciente persigue un número decreciente de instalaciones, así que el '
+                           'descubrimiento, la calidad y una idea clara en los primeros diez '
+                           'segundos importan más que nunca. Esa es una razón por la que los '
+                           'formatos de juego instantáneo ganan terreno: un juego que arranca en '
+                           'el navegador sin descarga pide mucho menos compromiso que un icono más '
+                           'en una pantalla de inicio saturada.'),
+                          ('h2', 'Descargas un 10 % menos, pero un tiempo de juego enorme'),
+                          ('p',
+                           'La caída de descargas fue amplia pero desigual. Los juegos de fiesta '
+                           'crecieron un 17 % hasta unos 920 millones de descargas, y los puzles '
+                           'un 3 % hasta unos 9.380 millones de instalaciones, superando a los '
+                           'juegos de simulación, que cayeron un 12 % hasta unos 8.270 millones. '
+                           'Las descargas arcade bajaron un 18 % hasta unos 7.160 millones, y los '
+                           'juegos de estilo de vida un 15 % hasta unos 2.820 millones. El patrón '
+                           'se lee fácil: los juegos cortos, sociales y fáciles de aprender '
+                           'mantuvieron su público, mientras los géneros que exigen sesiones '
+                           'largas o mucha repetición perdieron terreno.'),
+                          ('p',
+                           'El gasto y el tiempo cuentan otra historia distinta de las '
+                           'instalaciones. Sensor Tower estima que los jugadores gastaron 72.000 '
+                           'millones de dólares en juegos móviles entre el 1 de enero y el 6 de '
+                           'diciembre de 2026, y que el tiempo total en juegos móviles equivalió a '
+                           '43 millones de años. La gente no juega menos; descarga menos y se '
+                           'queda más tiempo en los juegos en los que ya confía. Ese cambio premia '
+                           'la profundidad, los motivos diarios para volver y una progresión '
+                           'justa, las mismas cualidades que hacen que un buen {cat:puzzle|juego '
+                           'de puzles gratis} o un título match-3 merezca guardarse en favoritos. '
+                           'Prueba la lógica tranquila de {game:fruit-sort|Fruit Sort}, las gemas '
+                           'de {game:jewel-quest|Jewel Quest} o los bloques de '
+                           '{game:block-nova|Block Nova} y sentirás la fórmula al instante: una '
+                           'regla clara, un bucle satisfactorio y un motivo para jugar un nivel '
+                           'más.'),
+                          ('h2',
+                           'El mapa del dinero: Honor of Kings, Gossip Harbor y las tiendas web'),
+                          ('p',
+                           'En lo alto de la tabla de ingresos, Honor of Kings siguió siendo el '
+                           'juego móvil con más ingresos de 2026, con unos 1.920 millones de '
+                           'dólares estimados en compras dentro de la app hasta el 7 de diciembre. '
+                           'Gossip Harbor subió al segundo puesto con unos 1.550 millones, seguido '
+                           'de Whiteout Survival con unos 1.520 millones y Royal Match con unos '
+                           '1.510 millones. Roblox, por su parte, lideró en audiencia: unos 476 '
+                           'millones de usuarios activos mensuales de media, segundo puesto en '
+                           'descargas con unos 300 millones de instalaciones, y primer puesto en '
+                           'ingresos por compras en Android con unos 773 millones de dólares '
+                           'estimados.'),
+                          ('p',
+                           'La forma en que llega el dinero también cambia. En Estados Unidos, las '
+                           'compras dentro de la app representaron el 73,2 % de los ingresos de '
+                           'juegos móviles en el informe, la publicidad aportó el 15,7 % y las '
+                           'tiendas web directas al consumidor se llevaron el 11,1 %. Juntas, '
+                           'publicidad y tiendas web suministraron más de una cuarta parte de los '
+                           'ingresos estimados en EE. UU. El gasto también se repartió un poco más '
+                           'abajo en las listas: los juegos fuera del top 100 captaron el 46,6 % '
+                           'de los ingresos de iOS, frente al 45 % en 2025, y el 45,7 % en '
+                           'Android, frente al 44,5 %. En Steam ese efecto de cola larga fue aún '
+                           'más fuerte, con el 55,8 % de los ingresos premium fuera del top 100, '
+                           'frente al 49,9 %, y los ingresos indie fuera del top 100 creciendo un '
+                           '31 %.'),
+                          ('h2', 'Regiones y géneros: donde aún vive el crecimiento'),
+                          ('p',
+                           'La geografía partió el año en dos. Los ingresos por compras dentro de '
+                           'la app en Norteamérica cayeron un 11,3 % frente al periodo comparable '
+                           'de 2025 y Asia un 5,2 %, mientras los ingresos subieron un 4 % en '
+                           'Europa, un 5,6 % en Oriente Medio y un 5,8 % en América Latina. Sensor '
+                           'Tower señala los juegos de estrategia como un freno al gasto y los '
+                           'puzles como un motor importante de crecimiento, una tendencia ya '
+                           'visible en el tercer trimestre, cuando los puzles casi alcanzaron a la '
+                           'estrategia en ingresos por compras. Para los jugadores de las regiones '
+                           'en crecimiento, los juegos gratis y ligeros suelen ser el primer paso '
+                           'en el mundo del juego, y por eso los portales de navegador en cinco '
+                           'idiomas, sin descarga ni cuenta, encajan tan bien con el momento.'),
+                          ('p',
+                           'El auge de los juegos de fiesta merece su propia nota. Son sociales '
+                           'por diseño: rondas rápidas, fallos divertidos y reglas que un amigo '
+                           'entiende en segundos. Es la misma energía detrás de '
+                           '{game:nova-party-cards|Nova Party Cards} y de los puzles diarios de '
+                           'palabras y grupos de nuestra categoría de {cat:word|juegos de '
+                           'palabras}. Cuando las descargas en general caen pero fiesta y puzles '
+                           'suben, el mensaje de los jugadores es claro: haz que empezar sea '
+                           'fácil, hazlo divertido con otros o contra tu mejor marca, y respeta mi '
+                           'tiempo.'),
+                          ('h2', 'GTA VI y la otra mitad de 2026'),
+                          ('p',
+                           'El informe también cubre el terremoto de las consolas. GTA VI se lanzó '
+                           'el 19 de noviembre y generó unos 4.840 millones de dólares estimados '
+                           'en ingresos premium en PlayStation y Xbox hasta principios de '
+                           'diciembre, más de seis veces el segundo mayor lanzamiento del año y, '
+                           'según se informa, el mayor lanzamiento de cualquier medio de '
+                           'entretenimiento. En títulos de pago de PC y consola, los jugadores '
+                           'gastaron unos 30.000 millones de dólares y compraron 1.880 millones de '
+                           'copias. Las visitas a páginas de productos de consolas se '
+                           'multiplicaron por dos o tres en noviembre frente a octubre. Aun así, '
+                           'ni ese gigante detuvo la historia del móvil: el teléfono siguió siendo '
+                           'la pantalla más jugada del planeta, y los géneros que crecían en él '
+                           'eran los más ligeros.'),
+                          ('h2', 'Qué significa esto para los jugadores de juegos gratis online'),
+                          ('p',
+                           'Para los jugadores, 2026 termina con una lección útil. Con 133.000 '
+                           'juegos móviles nuevos compitiendo por la atención, los ganadores no '
+                           'siempre son los más grandes; son los más claros. Puzles, fiesta, '
+                           'clasificación, fusión y palabras diarias crecieron porque arrancan al '
+                           'instante, se explican de un vistazo y encajan en una pausa de dos '
+                           'minutos o en una tarde entera. Esa es exactamente la promesa de los '
+                           'juegos gratis online en el navegador: sin instalación, sin aviso de '
+                           'almacenamiento, sin muro de cuenta, solo tocar y jugar, en el mismo '
+                           'teléfono donde ya ocurren esos 43 millones de años de juego. Explora '
+                           'nuestros {articles|últimos artículos de videojuegos} para más '
+                           'tendencias, o entra directamente en los {cat:match-3|juegos match-3} y '
+                           '{cat:cards|juegos de cartas} que reflejan los géneros que Sensor Tower '
+                           'dice que siguen creciendo.'),
+                          ('h2', 'Preguntas frecuentes: juegos móviles en 2026'),
+                          ('p',
+                           '¿Cuántos juegos móviles se lanzaron en 2026? Sensor Tower contó más de '
+                           '133.000 lanzamientos hasta principios de diciembre de 2026, frente a '
+                           '88.900 en todo 2025 y 79.200 en 2024.'),
+                          ('p',
+                           '¿Las descargas de juegos móviles crecieron o cayeron en 2026? Cayeron '
+                           'alrededor de un 10 % interanual en total, pero los juegos de fiesta '
+                           'crecieron un 17 % y los puzles un 3 %, mientras arcade bajó un 18 % y '
+                           'simulación un 12 %.'),
+                          ('p',
+                           '¿Cuánto gastaron los jugadores en juegos móviles en 2026? Unos 72.000 '
+                           'millones de dólares estimados entre el 1 de enero y el 6 de diciembre, '
+                           'con un tiempo de juego total equivalente a unos 43 millones de años, '
+                           'según Sensor Tower.'),
+                          ('p',
+                           '¿Qué juego móvil ganó más en 2026? Honor of Kings lideró con unos '
+                           '1.920 millones de dólares estimados en compras dentro de la app hasta '
+                           'el 7 de diciembre, por delante de Gossip Harbor y Whiteout Survival.'),
+                          ('p',
+                           '¿Dónde puedo jugar a puzles y juegos de fiesta gratis sin descargar? '
+                           'Aquí en GoPlayNova: cada juego funciona al instante en tu navegador en '
+                           'teléfono, tableta u ordenador, en cinco idiomas, sin instalación ni '
+                           'registro.')]},
+          'pt': {'title': 'Jogos móveis em 2026: 133.000 lançamentos, downloads caem 10%, mas '
+                          'puzzles e jogos de festa continuam a crescer',
+                 'seo_title': 'Jogos móveis 2026: 133.000 lançamentos, downloads caem, puzzles '
+                              'crescem | GoPlayNova',
+                 'seo_desc': 'Sensor Tower Gaming Reloaded 2026: mais de 133.000 jogos móveis '
+                             'lançados em 2026, downloads caem 10% e 72 mil milhões de dólares '
+                             'gastos, com puzzles e jogos de festa em crescimento. Jogue jogos '
+                             'grátis online.',
+                 'excerpt': 'Mais de 133.000 jogos móveis foram lançados em 2026 e, no entanto, os '
+                            'downloads caíram 10%. Os dados da Sensor Tower mostram puzzles e '
+                            'jogos de festa a crescer enquanto arcade e simulação recuam.',
+                 'body': [('p',
+                           'Se gosta de jogos grátis online, jogos móveis e puzzles em tendência, '
+                           'a grande história de dezembro de 2026 é um paradoxo. A Sensor Tower '
+                           'publicou o seu relatório Gaming Reloaded 2026 a 15 de dezembro, e os '
+                           'números principais vão em direções opostas: foram lançados mais de '
+                           '133.000 novos jogos móveis em 2026 até ao início de dezembro, e no '
+                           'entanto o total de downloads móveis caiu 10% face ao mesmo período do '
+                           'ano anterior. Os jogadores nunca tiveram tanta escolha, e os '
+                           'programadores nunca tiveram tanta dificuldade em serem notados. Dentro '
+                           'dessa avalanche, dois géneros cresceram em silêncio contra a corrente: '
+                           'os jogos de festa, com mais 17% de downloads, e os jogos de puzzle, '
+                           'com mais 3%. Para quem joga jogos grátis no navegador do telemóvel, '
+                           'essa é exatamente a parte mais familiar do mercado.'),
+                          ('h2', '133.000 lançamentos em onze meses: a avalanche em números'),
+                          ('p',
+                           'O número de lançamentos é o número de choque. A Sensor Tower contou '
+                           'cerca de 133.000 jogos móveis lançados na App Store e no Google Play '
+                           'nos primeiros onze meses de 2026. É quase 50% mais do que os 88.900 '
+                           'jogos lançados em todo o ano de 2025, e muito acima dos 79.200 '
+                           'registados em 2024. Por outras palavras, 2026 já tinha somado mais de '
+                           '44.000 lançamentos acima do total do ano anterior completo antes mesmo '
+                           'de dezembro começar. A subida não se limitou aos telemóveis: no PC e '
+                           'nas consolas, os lançamentos subiram para cerca de 31.000, contra '
+                           '23.400, segundo o mesmo relatório.'),
+                          ('p',
+                           'A Sensor Tower liga parte do aumento às linhas de produção assistidas '
+                           'por inteligência artificial, que tinha previsto que acelerariam o '
+                           'desenvolvimento. O aviso honesto, assinalado na cobertura do '
+                           'relatório, é que a contagem de lançamentos mede apenas a oferta: não '
+                           'diz quantos desses 133.000 jogos usaram realmente ferramentas de IA. O '
+                           'resultado competitivo, esse, é certo. Um catálogo crescente persegue '
+                           'um número decrescente de instalações, por isso a descoberta, a '
+                           'qualidade e uma ideia clara nos primeiros dez segundos importam mais '
+                           'do que nunca. Essa é uma razão pela qual os formatos de jogo '
+                           'instantâneo ganham terreno: um jogo que arranca no navegador sem '
+                           'download pede muito menos compromisso do que mais um ícone num ecrã '
+                           'inicial saturado.'),
+                          ('h2', 'Downloads caem 10%, mas o tempo de jogo continua enorme'),
+                          ('p',
+                           'A queda dos downloads foi ampla mas desigual. Os jogos de festa '
+                           'cresceram 17% para cerca de 920 milhões de downloads, e os puzzles 3% '
+                           'para cerca de 9,38 mil milhões de instalações, ultrapassando os jogos '
+                           'de simulação, que caíram 12% para cerca de 8,27 mil milhões. Os '
+                           'downloads arcade baixaram 18% para cerca de 7,16 mil milhões, e os '
+                           'jogos de estilo de vida 15% para cerca de 2,82 mil milhões. O padrão '
+                           'lê-se facilmente: os jogos curtos, sociais e fáceis de aprender '
+                           'mantiveram o público, enquanto os géneros que exigem sessões longas ou '
+                           'muita repetição perderam terreno.'),
+                          ('p',
+                           'A despesa e o tempo contam outra história, diferente das instalações. '
+                           'A Sensor Tower estima que os jogadores gastaram 72 mil milhões de '
+                           'dólares em jogos móveis entre 1 de janeiro e 6 de dezembro de 2026, e '
+                           'que o tempo total em jogos móveis equivaleu a 43 milhões de anos. As '
+                           'pessoas não jogam menos; descarregam menos e ficam mais tempo nos '
+                           'jogos em que já confiam. Essa mudança recompensa a profundidade, os '
+                           'motivos diários para voltar e uma progressão justa, as mesmas '
+                           'qualidades que fazem um bom {cat:puzzle|jogo de puzzle grátis} ou um '
+                           'título match-3 merecer ser guardado nos favoritos. Experimente a '
+                           'lógica calma de {game:fruit-sort|Fruit Sort}, as gemas de '
+                           '{game:jewel-quest|Jewel Quest} ou os blocos de {game:block-nova|Block '
+                           'Nova} e sentirá a fórmula de imediato: uma regra clara, um ciclo '
+                           'satisfatório e um motivo para jogar mais um nível.'),
+                          ('h2',
+                           'O mapa do dinheiro: Honor of Kings, Gossip Harbor e as lojas web'),
+                          ('p',
+                           'No topo da tabela de receitas, Honor of Kings continuou a ser o jogo '
+                           'móvel com mais receitas de 2026, com cerca de 1,92 mil milhões de '
+                           'dólares estimados em compras dentro da app até 7 de dezembro. Gossip '
+                           'Harbor subiu ao segundo lugar com cerca de 1,55 mil milhões, seguido '
+                           'de Whiteout Survival com cerca de 1,52 mil milhões e Royal Match com '
+                           'cerca de 1,51 mil milhões. Roblox, por sua vez, liderou em audiência: '
+                           'cerca de 476 milhões de utilizadores ativos mensais em média, segundo '
+                           'lugar em downloads com cerca de 300 milhões de instalações, e primeiro '
+                           'lugar em receitas de compras no Android com cerca de 773 milhões de '
+                           'dólares estimados.'),
+                          ('p',
+                           'A forma como o dinheiro chega também está a mudar. Nos Estados Unidos, '
+                           'as compras dentro da app representaram 73,2% das receitas dos jogos '
+                           'móveis no relatório, a publicidade contribuiu com 15,7%, e as lojas '
+                           'web diretas ao consumidor ficaram com 11,1%. Juntas, publicidade e '
+                           'lojas web forneceram mais de um quarto das receitas estimadas nos EUA. '
+                           'A despesa também se espalhou um pouco mais abaixo nas tabelas: os '
+                           'jogos fora do top 100 captaram 46,6% das receitas iOS, contra 45% em '
+                           '2025, e 45,7% no Android, contra 44,5%. Na Steam, esse efeito de cauda '
+                           'longa foi ainda mais forte, com 55,8% das receitas premium fora do top '
+                           '100, contra 49,9%, e as receitas indie fora do top 100 a crescer 31%.'),
+                          ('h2', 'Regiões e géneros: onde ainda vive o crescimento'),
+                          ('p',
+                           'A geografia dividiu o ano em dois. As receitas de compras dentro da '
+                           'app na América do Norte caíram 11,3% face ao período comparável de '
+                           '2025 e a Ásia 5,2%, enquanto as receitas subiram 4% na Europa, 5,6% no '
+                           'Médio Oriente e 5,8% na América Latina. A Sensor Tower aponta os jogos '
+                           'de estratégia como um travão à despesa e os puzzles como um motor '
+                           'importante de crescimento, uma tendência já visível no terceiro '
+                           'trimestre, quando os puzzles quase alcançaram a estratégia em receitas '
+                           'de compras. Para os jogadores das regiões em crescimento, os jogos '
+                           'grátis e leves são muitas vezes o primeiro passo no mundo dos jogos, e '
+                           'por isso os portais de navegador em cinco línguas, sem download nem '
+                           'conta, encaixam tão bem no momento.'),
+                          ('p',
+                           'A subida dos jogos de festa merece a sua própria nota. São sociais por '
+                           'desenho: rondas rápidas, falhas divertidas e regras que um amigo '
+                           'percebe em segundos. É a mesma energia por trás de '
+                           '{game:nova-party-cards|Nova Party Cards} e dos puzzles diários de '
+                           'palavras e grupos da nossa categoria de {cat:word|jogos de palavras}. '
+                           'Quando os downloads em geral caem mas festa e puzzles sobem, a '
+                           'mensagem dos jogadores é clara: torna o início fácil, torna-o '
+                           'divertido com outros ou contra o teu melhor resultado, e respeita o '
+                           'meu tempo.'),
+                          ('h2', 'GTA VI e a outra metade de 2026'),
+                          ('p',
+                           'O relatório também cobre o terramoto das consolas. GTA VI foi lançado '
+                           'a 19 de novembro e gerou cerca de 4,84 mil milhões de dólares '
+                           'estimados em receitas premium na PlayStation e Xbox até ao início de '
+                           'dezembro, mais de seis vezes o segundo maior lançamento do ano e, '
+                           'segundo relatos, o maior lançamento de qualquer meio de '
+                           'entretenimento. Nos títulos pagos de PC e consola, os jogadores '
+                           'gastaram cerca de 30 mil milhões de dólares e compraram 1,88 mil '
+                           'milhões de cópias. As visitas a páginas de produtos de consolas '
+                           'multiplicaram-se por duas a três vezes em novembro face a outubro. '
+                           'Mesmo assim, nem esse gigante travou a história do móvel: o telemóvel '
+                           'continuou a ser o ecrã mais jogado do planeta, e os géneros que '
+                           'cresciam nele eram os mais leves.'),
+                          ('h2', 'O que isto significa para os jogadores de jogos grátis online'),
+                          ('p',
+                           'Para os jogadores, 2026 termina com uma lição útil. Com 133.000 novos '
+                           'jogos móveis a competir pela atenção, os vencedores nem sempre são os '
+                           'maiores; são os mais claros. Puzzles, festa, ordenação, fusão e '
+                           'palavras diárias cresceram porque arrancam de imediato, explicam-se '
+                           'num olhar e encaixam numa pausa de dois minutos ou numa tarde inteira. '
+                           'Essa é exatamente a promessa dos jogos grátis online no navegador: sem '
+                           'instalação, sem aviso de armazenamento, sem muro de conta, só tocar e '
+                           'jogar, no mesmo telemóvel onde já acontecem esses 43 milhões de anos '
+                           'de jogo. Explore os nossos {articles|artigos de jogos mais recentes} '
+                           'para mais tendências, ou entre diretamente nos {cat:match-3|jogos '
+                           'match-3} e {cat:cards|jogos de cartas} que refletem os géneros que a '
+                           'Sensor Tower diz que continuam a crescer.'),
+                          ('h2', 'Perguntas frequentes: jogos móveis em 2026'),
+                          ('p',
+                           'Quantos jogos móveis foram lançados em 2026? A Sensor Tower contou '
+                           'mais de 133.000 lançamentos até ao início de dezembro de 2026, contra '
+                           '88.900 em todo 2025 e 79.200 em 2024.'),
+                          ('p',
+                           'Os downloads de jogos móveis cresceram ou caíram em 2026? Caíram cerca '
+                           'de 10% em termos anuais no total, mas os jogos de festa cresceram 17% '
+                           'e os puzzles 3%, enquanto arcade baixou 18% e simulação 12%.'),
+                          ('p',
+                           'Quanto gastaram os jogadores em jogos móveis em 2026? Cerca de 72 mil '
+                           'milhões de dólares estimados entre 1 de janeiro e 6 de dezembro, com '
+                           'um tempo de jogo total equivalente a cerca de 43 milhões de anos, '
+                           'segundo a Sensor Tower.'),
+                          ('p',
+                           'Qual foi o jogo móvel que mais ganhou em 2026? Honor of Kings liderou '
+                           'com cerca de 1,92 mil milhões de dólares estimados em compras dentro '
+                           'da app até 7 de dezembro, à frente de Gossip Harbor e Whiteout '
+                           'Survival.'),
+                          ('p',
+                           'Onde posso jogar puzzles e jogos de festa grátis sem descarregar? Aqui '
+                           'na GoPlayNova: cada jogo funciona de imediato no seu navegador no '
+                           'telemóvel, tablet ou computador, em cinco línguas, sem instalação nem '
+                           'registo.')]}}},
 {'slug': 'ravenswatch-switch-2-physical-edition-december-2026',
  'date': '2026-12-18',
  'hero': 'ravenswatch-switch-2-misty-castle-forest-photo.webp',
