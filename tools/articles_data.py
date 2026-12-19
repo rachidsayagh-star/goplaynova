@@ -16,6 +16,881 @@
 #   {game:<slug>|<label>}  {cat:<slug>|<label>}  {articles|<label>}
 # Arabic copy is Fusha (owner order). No invented statistics or fake news.
 ARTICLES = [
+{'slug': 'modern-warfare-4-free-trial-december-2026-dmz',
+ 'date': '2026-12-19',
+ 'hero': 'modern-warfare-4-free-trial-snow-squad-art.webp',
+ 'hero_kind': 'generated',
+ 'inline': 'modern-warfare-4-free-trial-gamer-headset-photo.webp',
+ 'inline_kind': 'real',
+ 'inline_alt': {'en': 'A gamer wearing a headset and holding a controller while playing a shooter '
+                      'at home',
+                'ar': 'لاعب يرتدي سماعة رأس ويمسك يد تحكم أثناء لعب لعبة تصويب في المنزل',
+                'fr': 'Un joueur portant un casque et tenant une manette pendant une partie de tir '
+                      'à la maison',
+                'es': 'Un jugador con auriculares y un mando jugando a un shooter en casa',
+                'pt': 'Um jogador com auscultadores e um comando a jogar um shooter em casa'},
+ 'related': ['monster-survivors', 'territory-io-arena', 'tower-defense-kingdom', 'snake-arena'],
+ 'i18n': {'en': {'title': 'Modern Warfare 4 Free Trial: Full DMZ, Two Campaign Missions and '
+                          'Multiplayer Until 21 December',
+                 'excerpt': 'Call of Duty: Modern Warfare 4 is free to try until 21 December 2026, '
+                            'with the full DMZ experience, the first two Campaign missions and a '
+                            'select Multiplayer playlist. Here are the exact times, the new PvE '
+                            'option and how to spend the weekend well.',
+                 'seo_title': 'Modern Warfare 4 Free Trial December 2026: DMZ, Dates and Modes | '
+                              'Free Online Games News',
+                 'seo_desc': 'The Modern Warfare 4 free trial runs 18-21 December 2026 with full '
+                             'DMZ, two Campaign missions and Multiplayer. Times, PvE lobbies, War '
+                             'on Christmas and free online games to play after.',
+                 'body': [('p',
+                           'The Modern Warfare 4 free trial is the biggest free gaming weekend of '
+                           'this December week. Activision opened its Mid-Season Free Trial on '
+                           'Friday 18 December 2026 at 10 AM Pacific Time, and it runs until '
+                           'Monday 21 December at 10 AM Pacific — exactly 72 hours. Inside that '
+                           'window anyone can play the first two Campaign missions, a select '
+                           'Multiplayer playlist and, most generously, the full DMZ experience, '
+                           'including the new PvE deployment option that arrived with Season 1 '
+                           'Reloaded. For fans of shooters, trending games and free online games '
+                           'alike, it is a rare chance to judge a full-price blockbuster before '
+                           'spending anything.'),
+                          ('h2', 'Modern Warfare 4 free trial dates and start times'),
+                          ('p',
+                           'The trial started on 18 December at 10 AM PT and ends on 21 December '
+                           "at the same time, according to Activision's official Season 1 Reloaded "
+                           'announcement. That means 1 PM Eastern, 6 PM in London and 7 PM in '
+                           'Central Europe on both the opening Friday and the closing Monday, so '
+                           'the whole weekend sits comfortably inside the window for most players '
+                           'in Europe and the Americas. On Xbox, Microsoft also listed the game '
+                           'under Free Play Days For All, so Xbox players do not need a Game Pass '
+                           'subscription for this trial. As with every Call of Duty release, an '
+                           'internet connection is required, a mobile phone number may need to be '
+                           'linked to your Activision account, and an online multiplayer '
+                           'subscription may be required on some platforms.'),
+                          ('p',
+                           'Timing matters because this is not a permanent free-to-play switch. '
+                           'Modern Warfare 4 remains a paid game — the Standard Edition is listed '
+                           'at 69.99 dollars on Steam — and Activision has said it will not join '
+                           'Game Pass until the holiday season of 2027. That makes limited-time '
+                           'trials like this one the only free way to test the Campaign and '
+                           'Multiplayer for now. It is also the second DMZ free window in a few '
+                           'weeks: an earlier DMZ-only trial ran from 6 to 11 November, but this '
+                           'December edition is broader, opening all three pillars of the game at '
+                           'once and adding the PvE lobbies that did not exist in November.'),
+                          ('h2',
+                           'Full DMZ access, with a real choice: Neutral PvE or Contested PvP'),
+                          ('p',
+                           'DMZ is the heart of this trial, because it is the one mode you get in '
+                           'full rather than as a taster. Since Season 1 Reloaded launched on 2 '
+                           'December, deploying to Hajin starts with a choice. In a Neutral lobby, '
+                           'other Operators are friendly and cannot be fought; it is the only '
+                           'lobby type that supports Story Missions, alongside Dynamic Operations '
+                           'and Free Roam, which makes it the calmest way to learn looting, '
+                           'contracts and exfiltration. In a Contested lobby, rival squads can '
+                           'kill you and take your gear, but the risk pays: 20 percent more Player '
+                           'and Weapon XP, bonus cash per match, increased rare container loot and '
+                           'better Lieutenant weapon and key drop rates.'),
+                          ('p',
+                           'One warning is worth repeating before your first deployment: the '
+                           'Neutral option applies only to Hajin. Every deployment to X01 involves '
+                           'PvP, and if you cross into X01 from a Neutral Hajin lobby, '
+                           'player-versus-player combat reactivates there. Trial players also '
+                           'arrive in the middle of live seasonal content. The Resupply Run: X01 '
+                           'event runs from 15 December to 5 January, asking squads to gather '
+                           'supplies in X01 and trade them for high-value items such as Large '
+                           'Weapon Backpacks, 3.5-Plate Armor Vests and Survivor Boxes, with an '
+                           'Advanced SERE Kit for completing every order. Seasonal Contraband '
+                           'valuables have been appearing in DMZ since 11 December too, ready to '
+                           'exfil and turn into high-value gear at the 3D Printer.'),
+                          ('h2', 'Two Campaign missions and a select Multiplayer playlist'),
+                          ('p',
+                           'The Campaign portion is a genuine opening chapter rather than a '
+                           'disconnected demo level. The story begins on the Korean Peninsula, '
+                           'following Private Park, a young South Korean soldier whose routine '
+                           'patrol collapses when North Korea launches a full-scale invasion, '
+                           'while Captain Price works off the books elsewhere. The trial covers '
+                           "the first two missions, so you see the start of Park's story and the "
+                           "game's cinematic set pieces, gunplay and movement, while Price's side "
+                           'of the campaign waits in the full game. Two missions are enough to '
+                           'judge tone, performance and controls on your own machine — often the '
+                           'questions a trailer cannot answer.'),
+                          ('p',
+                           'Multiplayer arrives as a select playlist, and Activision had not '
+                           'itemised its exact maps and modes ahead of the unlock, so treat that '
+                           'part as a sampler rather than the full menu. The wider Season 1 '
+                           'Reloaded update around it is substantial, though: two new 6v6 maps, '
+                           'Ministry, a summit fight through a Paris embassy and plaza, and '
+                           'Overflow, built around a South Korean rocket factory and its farmland; '
+                           'a new Counter Attack mode where both teams plant bombs at the enemy '
+                           'Comm Station and the first to detonate three charges wins; and the '
+                           'return of Specialist mode, which replaces Killstreaks with extra Perks '
+                           'earned at two, four and six eliminations, with the full Specialist '
+                           'Bonus at eight. Whether every piece sits inside the trial playlist is '
+                           'exactly what the weekend will reveal.'),
+                          ('h2', 'War on Christmas: the seasonal event running through the trial'),
+                          ('p',
+                           'The trial lands in the middle of War on Christmas, the major holiday '
+                           'event across Multiplayer, DMZ and Warzone, with new gameplay features '
+                           'dropping on scheduled days through December. Snowballs appeared in '
+                           'Hajin on 2 December, two tiny Multiplayer maps, Stairway and Hallway, '
+                           'arrived on 4 December, and the DMZ Christmas Truce challenge followed '
+                           'on 7 December. Since 9 December, two limited-time modes have been '
+                           'live: Stay Frosty, where you push snowballs to the opposing goal and '
+                           'stack three to complete a snowman, and Snowball Fight, where the ice '
+                           'bricks genuinely deal damage. Seasonal Supply Crates began dropping in '
+                           'Hajin on 16 December, promising high-tier loot or a naughty surprise.'),
+                          ('p',
+                           'There is also an Event Pass to progress while you play. Its free track '
+                           'includes the new ZLR Talonhawk melee weapon, the M16 Burst Apex '
+                           'Attachment for the M4, a DMZ Survival Kit and the new JAK 12 shotgun, '
+                           'a full-auto open-bolt weapon that can take the JAK Barrage Apex '
+                           'Attachment to fire adhesive explosives. A premium track adds holiday '
+                           'Operator skins and blueprints for players who want them. For a trial '
+                           'weekend, the practical point is simple: even a few hours of play can '
+                           'unlock permanent base weapons through the free track, so the time is '
+                           'not wasted if you later buy the game or return for another trial.'),
+                          ('h2', 'How to spend the 72 hours well'),
+                          ('p',
+                           'A sensible plan beats random queuing. Start with the two Campaign '
+                           'missions, because they teach the movement, weapons and tone without '
+                           'pressure from other players. Then deploy into DMZ on Neutral, where '
+                           'friendly Operators let you learn Hajin, finish Story Missions and '
+                           'practise exfilling with your loot intact. Once extraction feels '
+                           'routine, try Contested with a squad if you can: the extra XP, cash and '
+                           'loot are real, and DMZ with friends on voice chat is a different game '
+                           'from DMZ alone. Finish with the Multiplayer playlist to feel the 6v6 '
+                           'pace, and dip into Stay Frosty or Snowball Fight while the holiday '
+                           'modes are live.'),
+                          ('p',
+                           'And when the trial ends on Monday, the free gaming does not have to. '
+                           'The same appetite for short, tense, replayable sessions is what drives '
+                           'free online games in the browser: outlast the waves in '
+                           '{game:monster-survivors|Monster Survivors}, claim ground against '
+                           'rivals in {game:territory-io-arena|Territory.io Arena}, hold the line '
+                           'in {game:tower-defense-kingdom|Tower Defense Kingdom} or grow and trap '
+                           'opponents in {game:snake-arena|Snake Arena}. Our {cat:arcade|arcade '
+                           'games} and {cat:strategy|strategy games} run instantly on phone, '
+                           'tablet and computer, with no download, no account and no 72-hour '
+                           'clock.'),
+                          ('h2',
+                           'Frequently asked questions about the Modern Warfare 4 free trial'),
+                          ('p',
+                           'When does the Modern Warfare 4 free trial end? It runs from Friday 18 '
+                           'December 2026 at 10 AM Pacific Time until Monday 21 December at 10 AM '
+                           'Pacific, a total of 72 hours. What is included? The first two Campaign '
+                           'missions, a select Multiplayer playlist and the full DMZ experience, '
+                           'including the new Neutral PvE deployment option in Hajin. Is DMZ free '
+                           'outside the trial? No — DMZ is part of the paid Modern Warfare 4 '
+                           'package, so outside free trials you need the game to play it.'),
+                          ('p',
+                           'What is the difference between Neutral and Contested DMZ lobbies? '
+                           'Neutral lobbies forbid Operator-versus-Operator combat and support '
+                           'Story Missions, Dynamic Operations and Free Roam. Contested lobbies '
+                           'allow PvP and reward the risk with 20 percent more Player and Weapon '
+                           'XP, bonus cash and better loot. X01 is always PvP, even if you enter '
+                           'it from a Neutral Hajin lobby. Is Modern Warfare 4 on Game Pass? Not '
+                           'yet: Activision has said it will not arrive until the holiday season '
+                           'of 2027, which is why this free trial matters.'),
+                          ('p',
+                           'Where can I keep playing free after the trial? Right here on '
+                           'GoPlayNova, where more than 120 free online games are ready in your '
+                           'browser — arcade, puzzle, racing, cards, strategy and more — in five '
+                           'languages, on any phone or computer. Follow the latest trend coverage '
+                           'in our {articles|articles section}, then pick a game and start playing '
+                           'in seconds.')]},
+          'ar': {'title': 'التجربة المجانية للعبة Modern Warfare 4: طور DMZ كاملاً ومهمتان من '
+                          'القصة ولعب جماعي حتى 21 ديسمبر',
+                 'excerpt': 'لعبة Call of Duty: Modern Warfare 4 متاحة للتجربة مجاناً حتى 21 '
+                            'ديسمبر 2026، مع طور DMZ كاملاً وأول مهمتين من القصة وقائمة لعب جماعي '
+                            'مختارة. إليك الأوقات الدقيقة وخيار اللعب ضد البيئة الجديد وكيف تستغل '
+                            'عطلة نهاية الأسبوع جيداً.',
+                 'seo_title': 'التجربة المجانية Modern Warfare 4 ديسمبر 2026: DMZ والمواعيد '
+                              'والأطوار | أخبار ألعاب أونلاين مجانية',
+                 'seo_desc': 'تجربة Modern Warfare 4 المجانية من 18 إلى 21 ديسمبر 2026 مع DMZ '
+                             'كاملاً ومهمتين من القصة ولعب جماعي. الأوقات وردهات PvE وحدث War on '
+                             'Christmas وألعاب أونلاين مجانية بعدها.',
+                 'body': [('p',
+                           'التجربة المجانية للعبة Modern Warfare 4 هي أكبر عطلة ألعاب مجانية في '
+                           'هذا الأسبوع من ديسمبر. فقد فتحت Activision تجربة منتصف الموسم المجانية '
+                           'يوم الجمعة 18 ديسمبر 2026 عند الساعة العاشرة صباحاً بتوقيت المحيط '
+                           'الهادئ، وتستمر حتى يوم الاثنين 21 ديسمبر عند الساعة العاشرة صباحاً '
+                           'بالتوقيت نفسه، أي 72 ساعة كاملة. وخلال هذه الفترة يستطيع أي لاعب خوض '
+                           'أول مهمتين من طور القصة، وقائمة لعب جماعي مختارة، والأهم من ذلك طور '
+                           'DMZ كاملاً بما فيه خيار الانتشار ضد البيئة الجديد الذي وصل مع تحديث '
+                           'Season 1 Reloaded. وبالنسبة لمحبي ألعاب التصويب والألعاب الرائجة '
+                           'وألعاب أونلاين مجانية على حد سواء، فهي فرصة نادرة للحكم على لعبة ضخمة '
+                           'كاملة السعر قبل دفع أي مبلغ.'),
+                          ('h2', 'مواعيد التجربة المجانية للعبة Modern Warfare 4 وأوقات بدايتها'),
+                          ('p',
+                           'بدأت التجربة في 18 ديسمبر عند الساعة العاشرة صباحاً بتوقيت المحيط '
+                           'الهادئ وتنتهي في 21 ديسمبر عند الساعة نفسها، وفق إعلان Activision '
+                           'الرسمي عن Season 1 Reloaded. وهذا يعني الساعة الواحدة ظهراً بتوقيت شرق '
+                           'الولايات المتحدة، والسادسة مساءً في لندن، والسابعة مساءً في وسط '
+                           'أوروبا، في يوم الجمعة الافتتاحي ويوم الاثنين الختامي على حد سواء، فتقع '
+                           'عطلة نهاية الأسبوع كاملة داخل الفترة لمعظم اللاعبين في أوروبا '
+                           'والأمريكتين. وعلى Xbox أدرجت Microsoft اللعبة أيضاً ضمن أيام اللعب '
+                           'المجاني للجميع، فلا يحتاج لاعبو Xbox إلى اشتراك Game Pass لهذه '
+                           'التجربة. وكما في كل إصدارات Call of Duty، يلزم اتصال بالإنترنت، وقد '
+                           'يلزم ربط رقم هاتف محمول بحساب Activision، وقد يلزم اشتراك لعب جماعي '
+                           'عبر الإنترنت على بعض المنصات.'),
+                          ('p',
+                           'والتوقيت مهم لأن هذه ليست تحويلاً دائماً إلى اللعب المجاني. فما تزال '
+                           'Modern Warfare 4 لعبة مدفوعة، إذ تُعرض النسخة القياسية بسعر 69.99 '
+                           'دولاراً على Steam، وقالت Activision إنها لن تنضم إلى Game Pass قبل '
+                           'موسم عطلات 2027. ولهذا تكون التجارب محدودة الوقت مثل هذه هي الطريقة '
+                           'المجانية الوحيدة لتجربة القصة واللعب الجماعي في الوقت الحالي. وهي '
+                           'أيضاً ثاني فترة مجانية لطور DMZ خلال أسابيع قليلة: فقد جرت تجربة سابقة '
+                           'خاصة بـDMZ وحده من 6 إلى 11 نوفمبر، لكن نسخة ديسمبر هذه أوسع، إذ تفتح '
+                           'أركان اللعبة الثلاثة دفعة واحدة وتضيف ردهات اللعب ضد البيئة التي لم '
+                           'تكن موجودة في نوفمبر.'),
+                          ('h2',
+                           'وصول كامل إلى DMZ مع خيار حقيقي: ردهات محايدة PvE أو متنازع عليها PvP'),
+                          ('p',
+                           'طور DMZ هو قلب هذه التجربة، لأنه الطور الوحيد الذي تحصل عليه كاملاً لا '
+                           'مجرد عيّنة. فمنذ إطلاق Season 1 Reloaded في 2 ديسمبر، يبدأ الانتشار في '
+                           'هاجين بخيار. في الردهة المحايدة يكون المشغّلون الآخرون ودودين ولا يمكن '
+                           'قتالهم، وهي نوع الردهة الوحيد الذي يدعم مهمات القصة إلى جانب العمليات '
+                           'الديناميكية والتجول الحر، ما يجعلها أهدأ طريقة لتعلم النهب والعقود '
+                           'والإخلاء. أما في الردهة المتنازع عليها فيستطيع الخصوم قتلك وأخذ عتادك، '
+                           'لكن المخاطرة مجزية: نقاط خبرة أكثر بنسبة 20 بالمئة للاعب والسلاح، '
+                           'ونقود إضافية في كل مباراة، وغنائم حاويات نادرة أكثر، ومعدلات أفضل '
+                           'لسقوط أسلحة ومفاتيح الملازمين.'),
+                          ('p',
+                           'وهناك تحذير يستحق التكرار قبل أول انتشار: الخيار المحايد ينطبق على '
+                           'هاجين فقط. فكل انتشار في X01 ينطوي على قتال لاعب ضد لاعب، وإذا عبرت '
+                           'إلى X01 من ردهة هاجين محايدة فإن قتال اللاعبين يُفعَّل من جديد هناك. '
+                           'ويصل لاعبو التجربة أيضاً في منتصف محتوى موسمي حي. فحدث Resupply Run: '
+                           'X01 يجري من 15 ديسمبر إلى 5 يناير، ويطلب من الفرق جمع الإمدادات في X01 '
+                           'ومبادلتها بأغراض عالية القيمة مثل حقائب الأسلحة الكبيرة ودروع 3.5 '
+                           'صفيحة وصناديق الناجين، مع حقيبة SERE متقدمة لمن يكمل كل الطلبات. كما '
+                           'بدأت المقتنيات الموسمية المهربة بالظهور في DMZ منذ 11 ديسمبر، جاهزة '
+                           'للإخلاء وتحويلها إلى عتاد عالي القيمة عند الطابعة ثلاثية الأبعاد.'),
+                          ('h2', 'مهمتان من القصة وقائمة لعب جماعي مختارة'),
+                          ('p',
+                           'جزء القصة فصل افتتاحي حقيقي لا مستوى تجريبي منفصل. فالقصة تبدأ في شبه '
+                           'الجزيرة الكورية، وتتابع الجندي بارك، وهو جندي كوري جنوبي شاب تنهار '
+                           'دوريته الروتينية حين تشن كوريا الشمالية غزواً شاملاً، بينما يعمل '
+                           'الكابتن برايس خارج القواعد في مكان آخر. وتغطي التجربة أول مهمتين، فترى '
+                           'بداية قصة بارك والمشاهد السينمائية وأسلوب إطلاق النار والحركة، بينما '
+                           'ينتظر جانب برايس من الحملة في اللعبة الكاملة. ومهمتان تكفيان للحكم على '
+                           'النبرة والأداء وأدوات التحكم على جهازك نفسه، وهي أسئلة لا يستطيع '
+                           'الإعلان المصور الإجابة عنها غالباً.'),
+                          ('p',
+                           'أما اللعب الجماعي فيصل في صورة قائمة مختارة، ولم تكن Activision قد '
+                           'فصّلت خرائطها وأطوارها الدقيقة قبل الفتح، فتعامل مع هذا الجزء بوصفه '
+                           'عيّنة لا القائمة الكاملة. غير أن تحديث Season 1 Reloaded الأوسع حوله '
+                           'كبير: خريطتان جديدتان 6 ضد 6، هما Ministry، وهي معركة قمة عبر سفارة '
+                           'وساحة في باريس، وOverflow، المبنية حول مصنع صواريخ كوري جنوبي وأراضيه '
+                           'الزراعية؛ وطور Counter Attack الجديد حيث يزرع الفريقان القنابل في محطة '
+                           'اتصالات العدو ويفوز أول من يفجر ثلاث شحنات؛ وعودة طور Specialist الذي '
+                           'يستبدل سلاسل القتل بمزايا إضافية تُكتسب عند إقصاءين وأربعة وستة، مع '
+                           'مكافأة Specialist الكاملة عند ثمانية. وما إذا كان كل عنصر داخل قائمة '
+                           'التجربة هو بالضبط ما ستكشفه عطلة نهاية الأسبوع.'),
+                          ('h2', 'حدث War on Christmas: الحدث الموسمي الجاري خلال التجربة'),
+                          ('p',
+                           'تحل التجربة في منتصف حدث War on Christmas، وهو حدث العطلات الكبير عبر '
+                           'اللعب الجماعي وDMZ وWarzone، مع مزايا لعب جديدة تسقط في أيام مجدولة '
+                           'طوال ديسمبر. فقد ظهرت كرات الثلج في هاجين في 2 ديسمبر، ووصلت خريطتا '
+                           'لعب جماعي صغيرتان، Stairway وHallway، في 4 ديسمبر، وتبعهما تحدي هدنة '
+                           'عيد الميلاد في DMZ في 7 ديسمبر. ومنذ 9 ديسمبر يعمل طوران محدودا الوقت: '
+                           'Stay Frosty، حيث تدفع كرات الثلج إلى مرمى الخصم وتكدس ثلاثاً لإكمال '
+                           'رجل ثلج، وSnowball Fight، حيث تُحدث قوالب الجليد ضرراً حقيقياً. وبدأت '
+                           'صناديق الإمداد الموسمية بالسقوط في هاجين في 16 ديسمبر، واعدة بغنائم '
+                           'عالية المستوى أو مفاجأة مشاكسة.'),
+                          ('p',
+                           'وهناك أيضاً تصريح حدث تتقدم فيه أثناء اللعب. فيشمل مساره المجاني سلاح '
+                           'ZLR Talonhawk القتالي الجديد، وملحق M16 Burst Apex لبندقية M4، وحقيبة '
+                           'نجاة DMZ، وبندقية JAK 12 الجديدة، وهي سلاح آلي بالكامل يمكنه أخذ ملحق '
+                           'JAK Barrage Apex لإطلاق متفجرات لاصقة. ويضيف المسار المميز أزياء '
+                           'مشغّلين ومخططات أسلحة للعطلات لمن يريدها. وبالنسبة لعطلة تجربة، النقطة '
+                           'العملية بسيطة: حتى ساعات قليلة من اللعب قد تفتح أسلحة أساسية دائمة عبر '
+                           'المسار المجاني، فلا يضيع الوقت إذا اشتريت اللعبة لاحقاً أو عدت لتجربة '
+                           'أخرى.'),
+                          ('h2', 'كيف تستغل الساعات الاثنتين والسبعين جيداً'),
+                          ('p',
+                           'الخطة المدروسة تتفوق على الانتظار العشوائي. ابدأ بمهمتي القصة، لأنهما '
+                           'تعلمان الحركة والأسلحة والنبرة دون ضغط من لاعبين آخرين. ثم انتشر في '
+                           'DMZ على الوضع المحايد، حيث يتيح لك المشغّلون الودودون تعلم هاجين '
+                           'وإنهاء مهمات القصة والتدرب على الإخلاء بغنائمك سليمة. وحين يصبح '
+                           'الإخلاء روتينياً، جرّب الوضع المتنازع عليه مع فرقة إن استطعت: فنقاط '
+                           'الخبرة والنقود والغنائم الإضافية حقيقية، ولعب DMZ مع الأصدقاء '
+                           'بالمحادثة الصوتية لعبة مختلفة عن لعبه وحيداً. واختم بقائمة اللعب '
+                           'الجماعي لتشعر بإيقاع 6 ضد 6، وادخل Stay Frosty أو Snowball Fight بينما '
+                           'أطوار العطلات حية.'),
+                          ('p',
+                           'وحين تنتهي التجربة يوم الاثنين، لا يجب أن ينتهي اللعب المجاني. فالشهية '
+                           'نفسها لجلسات قصيرة متوترة قابلة للإعادة هي ما يدفع ألعاب أونلاين '
+                           'مجانية في المتصفح: اصمد أمام الموجات في '
+                           '{game:monster-survivors|Monster Survivors}، وانتزع الأرض من المنافسين '
+                           'في {game:territory-io-arena|Territory.io Arena}، وحافظ على الخط في '
+                           '{game:tower-defense-kingdom|Tower Defense Kingdom}، أو اكبر واحصر '
+                           'الخصوم في {game:snake-arena|Snake Arena}. ف{cat:arcade|ألعاب الأركيد} '
+                           'و{cat:strategy|ألعاب الاستراتيجية} لدينا تعمل فوراً على الهاتف واللوحة '
+                           'والحاسوب، بلا تنزيل وبلا حساب وبلا ساعة 72 ساعة.'),
+                          ('h2', 'أسئلة شائعة عن التجربة المجانية للعبة Modern Warfare 4'),
+                          ('p',
+                           'متى تنتهي التجربة المجانية للعبة Modern Warfare 4؟ تجري من يوم الجمعة '
+                           '18 ديسمبر 2026 عند الساعة العاشرة صباحاً بتوقيت المحيط الهادئ حتى يوم '
+                           'الاثنين 21 ديسمبر عند الساعة العاشرة صباحاً بالتوقيت نفسه، بمجموع 72 '
+                           'ساعة. وما الذي تشمله؟ أول مهمتين من القصة، وقائمة لعب جماعي مختارة، '
+                           'وطور DMZ كاملاً بما فيه خيار الانتشار المحايد ضد البيئة الجديد في '
+                           'هاجين. وهل DMZ مجاني خارج التجربة؟ لا، فهو جزء من حزمة Modern Warfare '
+                           '4 المدفوعة، فتحتاج اللعبة للعبه خارج التجارب المجانية.'),
+                          ('p',
+                           'ما الفرق بين ردهتي DMZ المحايدة والمتنازع عليها؟ الردهات المحايدة تمنع '
+                           'قتال المشغّلين فيما بينهم وتدعم مهمات القصة والعمليات الديناميكية '
+                           'والتجول الحر. أما المتنازع عليها فتسمح بقتال اللاعبين وتكافئ المخاطرة '
+                           'بنقاط خبرة أكثر بنسبة 20 بالمئة للاعب والسلاح ونقود إضافية وغنائم '
+                           'أفضل. ومنطقة X01 قتال لاعبين دائماً، حتى لو دخلتها من ردهة هاجين '
+                           'محايدة. وهل Modern Warfare 4 على Game Pass؟ ليس بعد: قالت Activision '
+                           'إنها لن تصل قبل موسم عطلات 2027، ولهذا تهم هذه التجربة المجانية.'),
+                          ('p',
+                           'أين أواصل اللعب مجاناً بعد التجربة؟ هنا في GoPlayNova، حيث أكثر من 120 '
+                           'لعبة أونلاين مجانية جاهزة في متصفحك، أركيد وألغاز وسباقات وبطاقات '
+                           'واستراتيجية وغيرها، بخمس لغات، على أي هاتف أو حاسوب. تابع أحدث تغطية '
+                           'للاتجاهات في {articles|قسم المقالات}، ثم اختر لعبة وابدأ اللعب في '
+                           'ثوانٍ.')]},
+          'fr': {'title': 'Essai gratuit Modern Warfare 4 : DMZ complet, deux missions de campagne '
+                          "et multijoueur jusqu'au 21 décembre",
+                 'excerpt': "Call of Duty: Modern Warfare 4 est gratuit à essayer jusqu'au 21 "
+                            'décembre 2026, avec le mode DMZ complet, les deux premières missions '
+                            'de la campagne et une playlist multijoueur sélectionnée. Voici les '
+                            'horaires exacts, la nouvelle option PvE et comment bien profiter du '
+                            'week-end.',
+                 'seo_title': 'Essai gratuit Modern Warfare 4 décembre 2026 : DMZ, dates et modes '
+                              '| Jeux en ligne gratuits',
+                 'seo_desc': "L'essai gratuit Modern Warfare 4 se déroule du 18 au 21 décembre "
+                             '2026 avec DMZ complet, deux missions de campagne et multijoueur. '
+                             'Horaires, lobbies PvE, War on Christmas et jeux en ligne gratuits '
+                             'ensuite.',
+                 'body': [('p',
+                           "L'essai gratuit de Modern Warfare 4 est le plus grand week-end de jeu "
+                           'gratuit de cette semaine de décembre. Activision a ouvert son essai '
+                           'gratuit de mi-saison le vendredi 18 décembre 2026 à 10 h, heure du '
+                           "Pacifique, et il dure jusqu'au lundi 21 décembre à 10 h, heure du "
+                           'Pacifique, soit exactement 72 heures. Pendant cette fenêtre, tout le '
+                           'monde peut jouer aux deux premières missions de la campagne, à une '
+                           'playlist multijoueur sélectionnée et, plus généreusement, au mode DMZ '
+                           'complet, y compris la nouvelle option de déploiement PvE arrivée avec '
+                           'Season 1 Reloaded. Pour les fans de shooters, de jeux tendance et de '
+                           "jeux en ligne gratuits, c'est une rare occasion de juger un "
+                           'blockbuster plein tarif avant de dépenser quoi que ce soit.'),
+                          ('h2', "Dates et horaires de l'essai gratuit Modern Warfare 4"),
+                          ('p',
+                           "L'essai a commencé le 18 décembre à 10 h PT et se termine le 21 "
+                           "décembre à la même heure, selon l'annonce officielle Season 1 Reloaded "
+                           "d'Activision. Cela donne 13 h sur la côte Est américaine, 18 h à "
+                           "Londres et 19 h en Europe centrale, le vendredi d'ouverture comme le "
+                           'lundi de fermeture, si bien que tout le week-end tient confortablement '
+                           "dans la fenêtre pour la plupart des joueurs d'Europe et des Amériques. "
+                           'Sur Xbox, Microsoft a aussi listé le jeu dans les Free Play Days For '
+                           "All, donc les joueurs Xbox n'ont pas besoin d'un abonnement Game Pass "
+                           'pour cet essai. Comme pour chaque Call of Duty, une connexion internet '
+                           'est requise, un numéro de mobile peut devoir être lié à votre compte '
+                           'Activision, et un abonnement multijoueur en ligne peut être exigé sur '
+                           'certaines plateformes.'),
+                          ('p',
+                           "Le calendrier compte, car il ne s'agit pas d'un passage permanent au "
+                           "free-to-play. Modern Warfare 4 reste un jeu payant — l'édition "
+                           'Standard est affichée à 69,99 dollars sur Steam — et Activision a '
+                           "indiqué qu'il ne rejoindrait pas le Game Pass avant la saison des "
+                           "fêtes 2027. Les essais limités comme celui-ci sont donc pour l'instant "
+                           "le seul moyen gratuit de tester la campagne et le multijoueur. C'est "
+                           'aussi la deuxième fenêtre gratuite DMZ en quelques semaines : un essai '
+                           'DMZ seul avait eu lieu du 6 au 11 novembre, mais cette édition de '
+                           "décembre est plus large, ouvrant les trois piliers du jeu d'un coup et "
+                           "ajoutant les lobbies PvE qui n'existaient pas en novembre."),
+                          ('h2', 'DMZ complet, avec un vrai choix : Neutral PvE ou Contested PvP'),
+                          ('p',
+                           "DMZ est le cœur de cet essai, car c'est le seul mode obtenu en entier "
+                           "plutôt qu'en dégustation. Depuis le lancement de Season 1 Reloaded le "
+                           '2 décembre, se déployer à Hajin commence par un choix. Dans un lobby '
+                           'Neutral, les autres opérateurs sont amicaux et ne peuvent pas être '
+                           "combattus ; c'est le seul type de lobby qui prend en charge les "
+                           "missions d'histoire, en plus des opérations dynamiques et du Free "
+                           "Roam, ce qui en fait la manière la plus calme d'apprendre le pillage, "
+                           "les contrats et l'exfiltration. Dans un lobby Contested, les escouades "
+                           'rivales peuvent vous tuer et prendre votre équipement, mais le risque '
+                           "paie : 20 pour cent d'XP joueur et arme en plus, de l'argent bonus par "
+                           'match, davantage de butin rare dans les conteneurs et de meilleurs '
+                           "taux de chute d'armes et de clés de lieutenants."),
+                          ('p',
+                           "Un avertissement mérite d'être répété avant votre premier déploiement "
+                           ": l'option Neutral ne concerne que Hajin. Tout déploiement en X01 "
+                           'implique du PvP, et si vous entrez en X01 depuis un lobby Neutral de '
+                           "Hajin, le combat joueur contre joueur s'y réactive. Les joueurs de "
+                           "l'essai arrivent aussi au milieu de contenu saisonnier en direct. "
+                           "L'événement Resupply Run: X01 se déroule du 15 décembre au 5 janvier "
+                           'et demande aux escouades de rassembler des fournitures en X01 pour les '
+                           'échanger contre des objets de grande valeur comme de grands sacs '
+                           "d'armes, des gilets 3,5 plaques et des boîtes de survivant, avec un "
+                           'kit SERE avancé pour toutes les commandes terminées. Des objets de '
+                           'contrebande saisonniers apparaissent aussi dans DMZ depuis le 11 '
+                           'décembre, prêts à être exfiltrés et transformés en équipement de '
+                           "valeur à l'imprimante 3D."),
+                          ('h2',
+                           'Deux missions de campagne et une playlist multijoueur sélectionnée'),
+                          ('p',
+                           "La partie campagne est un véritable chapitre d'ouverture plutôt qu'un "
+                           "niveau de démo déconnecté. L'histoire commence dans la péninsule "
+                           'coréenne et suit le soldat Park, un jeune soldat sud-coréen dont la '
+                           "patrouille de routine s'effondre quand la Corée du Nord lance une "
+                           'invasion à grande échelle, pendant que le capitaine Price agit hors '
+                           "des règles ailleurs. L'essai couvre les deux premières missions : vous "
+                           "voyez le début de l'histoire de Park, les scènes cinématiques, les "
+                           'tirs et les déplacements, tandis que le versant Price de la campagne '
+                           'attend dans le jeu complet. Deux missions suffisent pour juger le ton, '
+                           'les performances et les contrôles sur votre propre machine — souvent '
+                           'les questions auxquelles une bande-annonce ne peut pas répondre.'),
+                          ('p',
+                           'Le multijoueur arrive sous forme de playlist sélectionnée, et '
+                           "Activision n'avait pas détaillé ses cartes et modes exacts avant "
+                           "l'ouverture : considérez cette partie comme un échantillon plutôt que "
+                           "le menu complet. La mise à jour Season 1 Reloaded qui l'entoure est "
+                           'pourtant substantielle : deux nouvelles cartes 6v6, Ministry, un '
+                           'combat de sommet à travers une ambassade et une place parisiennes, et '
+                           "Overflow, construite autour d'une usine de fusées sud-coréenne et de "
+                           'ses champs ; un nouveau mode Counter Attack où les deux équipes posent '
+                           'des bombes à la station de communication ennemie et où la première à '
+                           'faire détoner trois charges gagne ; et le retour du mode Specialist, '
+                           'qui remplace les killstreaks par des atouts supplémentaires gagnés à '
+                           'deux, quatre et six éliminations, avec le bonus Specialist complet à '
+                           "huit. Savoir si chaque élément se trouve dans la playlist d'essai est "
+                           'exactement ce que le week-end révélera.'),
+                          ('h2', "War on Christmas : l'événement saisonnier pendant l'essai"),
+                          ('p',
+                           "L'essai tombe au milieu de War on Christmas, le grand événement des "
+                           'fêtes en multijoueur, DMZ et Warzone, avec de nouvelles '
+                           'fonctionnalités de gameplay à des jours programmés tout au long de '
+                           'décembre. Les boules de neige sont apparues à Hajin le 2 décembre, '
+                           'deux minuscules cartes multijoueur, Stairway et Hallway, sont arrivées '
+                           'le 4 décembre, et le défi de trêve de Noël DMZ a suivi le 7 décembre. '
+                           'Depuis le 9 décembre, deux modes à durée limitée sont en direct : Stay '
+                           'Frosty, où vous poussez des boules de neige vers le but adverse et en '
+                           'empilez trois pour compléter un bonhomme de neige, et Snowball Fight, '
+                           'où les blocs de glace infligent de vrais dégâts. Les caisses de '
+                           'ravitaillement saisonnières ont commencé à tomber à Hajin le 16 '
+                           'décembre, promettant du butin de haut niveau ou une mauvaise '
+                           'surprise.'),
+                          ('p',
+                           "Il y a aussi un passe d'événement à faire progresser en jouant. Sa "
+                           'piste gratuite comprend la nouvelle arme de mêlée ZLR Talonhawk, '
+                           "l'accessoire M16 Burst Apex pour le M4, un kit de survie DMZ et le "
+                           'nouveau fusil à pompe JAK 12, une arme automatique à culasse ouverte '
+                           "qui peut recevoir l'accessoire JAK Barrage Apex pour tirer des "
+                           "explosifs adhésifs. Une piste premium ajoute des skins d'opérateurs et "
+                           "des plans d'armes des fêtes pour ceux qui les veulent. Pour un "
+                           "week-end d'essai, le point pratique est simple : même quelques heures "
+                           'de jeu peuvent débloquer des armes de base permanentes via la piste '
+                           "gratuite, donc le temps n'est pas perdu si vous achetez le jeu plus "
+                           'tard ou revenez pour un autre essai.'),
+                          ('h2', 'Comment bien dépenser les 72 heures'),
+                          ('p',
+                           'Un plan sensé vaut mieux que des files aléatoires. Commencez par les '
+                           'deux missions de campagne, car elles enseignent les déplacements, les '
+                           "armes et le ton sans la pression d'autres joueurs. Déployez-vous "
+                           'ensuite en DMZ Neutral, où les opérateurs amicaux vous laissent '
+                           "apprendre Hajin, terminer les missions d'histoire et pratiquer "
+                           "l'exfiltration avec votre butin intact. Quand l'extraction devient "
+                           'routinière, essayez Contested avec une escouade si vous le pouvez : '
+                           "l'XP, l'argent et le butin supplémentaires sont réels, et DMZ entre "
+                           'amis en vocal est un autre jeu que DMZ en solo. Terminez par la '
+                           'playlist multijoueur pour sentir le rythme 6v6, et passez par Stay '
+                           'Frosty ou Snowball Fight pendant que les modes des fêtes sont en '
+                           'direct.'),
+                          ('p',
+                           "Et quand l'essai se termine lundi, le jeu gratuit n'a pas à s'arrêter. "
+                           'Le même appétit pour des sessions courtes, tendues et rejouables fait '
+                           'vivre les jeux en ligne gratuits dans le navigateur : survivez aux '
+                           'vagues dans {game:monster-survivors|Monster Survivors}, prenez du '
+                           'territoire aux rivaux dans {game:territory-io-arena|Territory.io '
+                           'Arena}, tenez la ligne dans {game:tower-defense-kingdom|Tower Defense '
+                           'Kingdom} ou grandissez et piégez vos adversaires dans '
+                           "{game:snake-arena|Snake Arena}. Nos {cat:arcade|jeux d'arcade} et "
+                           '{cat:strategy|jeux de stratégie} fonctionnent instantanément sur '
+                           'téléphone, tablette et ordinateur, sans téléchargement, sans compte et '
+                           'sans horloge de 72 heures.'),
+                          ('h2', "Questions fréquentes sur l'essai gratuit Modern Warfare 4"),
+                          ('p',
+                           "Quand se termine l'essai gratuit Modern Warfare 4 ? Il se déroule du "
+                           'vendredi 18 décembre 2026 à 10 h, heure du Pacifique, au lundi 21 '
+                           'décembre à 10 h, heure du Pacifique, soit 72 heures au total. '
+                           "Qu'est-ce qui est inclus ? Les deux premières missions de la campagne, "
+                           'une playlist multijoueur sélectionnée et le mode DMZ complet, y '
+                           'compris la nouvelle option de déploiement Neutral PvE à Hajin. DMZ '
+                           "est-il gratuit en dehors de l'essai ? Non : DMZ fait partie du jeu "
+                           'payant Modern Warfare 4, donc en dehors des essais gratuits, il faut '
+                           'le jeu pour y jouer.'),
+                          ('p',
+                           'Quelle est la différence entre les lobbies DMZ Neutral et Contested ? '
+                           'Les lobbies Neutral interdisent le combat entre opérateurs et prennent '
+                           "en charge les missions d'histoire, les opérations dynamiques et le "
+                           'Free Roam. Les lobbies Contested autorisent le PvP et récompensent le '
+                           "risque par 20 pour cent d'XP joueur et arme en plus, de l'argent bonus "
+                           'et un meilleur butin. X01 est toujours PvP, même si vous y entrez '
+                           'depuis un lobby Neutral de Hajin. Modern Warfare 4 est-il sur le Game '
+                           "Pass ? Pas encore : Activision a dit qu'il n'arriverait pas avant la "
+                           "saison des fêtes 2027, et c'est pourquoi cet essai gratuit compte."),
+                          ('p',
+                           "Où continuer à jouer gratuitement après l'essai ? Ici même, sur "
+                           'GoPlayNova, où plus de 120 jeux en ligne gratuits sont prêts dans '
+                           'votre navigateur — arcade, puzzle, course, cartes, stratégie et plus — '
+                           'en cinq langues, sur tout téléphone ou ordinateur. Suivez la '
+                           'couverture des tendances dans notre {articles|section articles}, puis '
+                           'choisissez un jeu et commencez en quelques secondes.')]},
+          'es': {'title': 'Prueba gratuita de Modern Warfare 4: DMZ completo, dos misiones de '
+                          'campaña y multijugador hasta el 21 de diciembre',
+                 'excerpt': 'Call of Duty: Modern Warfare 4 se puede probar gratis hasta el 21 de '
+                            'diciembre de 2026, con el modo DMZ completo, las dos primeras '
+                            'misiones de la campaña y una lista multijugador seleccionada. Aquí '
+                            'tienes los horarios exactos, la nueva opción PvE y cómo aprovechar el '
+                            'fin de semana.',
+                 'seo_title': 'Prueba gratuita Modern Warfare 4 diciembre 2026: DMZ, fechas y '
+                              'modos | Juegos gratis online',
+                 'seo_desc': 'La prueba gratuita de Modern Warfare 4 va del 18 al 21 de diciembre '
+                             'de 2026 con DMZ completo, dos misiones de campaña y multijugador. '
+                             'Horarios, salas PvE, War on Christmas y juegos gratis online '
+                             'después.',
+                 'body': [('p',
+                           'La prueba gratuita de Modern Warfare 4 es el mayor fin de semana de '
+                           'juego gratuito de esta semana de diciembre. Activision abrió su prueba '
+                           'gratuita de mitad de temporada el viernes 18 de diciembre de 2026 a '
+                           'las 10:00, hora del Pacífico, y dura hasta el lunes 21 de diciembre a '
+                           'las 10:00, hora del Pacífico: exactamente 72 horas. En esa ventana '
+                           'cualquiera puede jugar las dos primeras misiones de la campaña, una '
+                           'lista multijugador seleccionada y, lo más generoso, el modo DMZ '
+                           'completo, incluida la nueva opción de despliegue PvE que llegó con '
+                           'Season 1 Reloaded. Para los fans de los shooters, los juegos de '
+                           'tendencia y los juegos gratis online, es una rara oportunidad de '
+                           'juzgar un éxito de precio completo antes de gastar nada.'),
+                          ('h2', 'Fechas y horarios de la prueba gratuita de Modern Warfare 4'),
+                          ('p',
+                           'La prueba empezó el 18 de diciembre a las 10:00 PT y termina el 21 de '
+                           'diciembre a la misma hora, según el anuncio oficial de Season 1 '
+                           'Reloaded de Activision. Eso significa la 13:00 en la costa este de '
+                           'Estados Unidos, las 18:00 en Londres y las 19:00 en Europa central, '
+                           'tanto el viernes de apertura como el lunes de cierre, así que todo el '
+                           'fin de semana queda cómodamente dentro de la ventana para la mayoría '
+                           'de jugadores de Europa y América. En Xbox, Microsoft también incluyó '
+                           'el juego en Free Play Days For All, así que los jugadores de Xbox no '
+                           'necesitan suscripción a Game Pass para esta prueba. Como en cada Call '
+                           'of Duty, se requiere conexión a internet, puede que haya que vincular '
+                           'un número de móvil a tu cuenta de Activision y en algunas plataformas '
+                           'puede exigirse suscripción multijugador online.'),
+                          ('p',
+                           'El calendario importa porque no es un cambio permanente a '
+                           'free-to-play. Modern Warfare 4 sigue siendo un juego de pago —la '
+                           'edición estándar cuesta 69,99 dólares en Steam— y Activision ha dicho '
+                           'que no llegará a Game Pass hasta la temporada navideña de 2027. Por '
+                           'eso las pruebas limitadas como esta son, por ahora, la única forma '
+                           'gratuita de probar la campaña y el multijugador. También es la segunda '
+                           'ventana gratuita de DMZ en pocas semanas: una prueba solo de DMZ se '
+                           'celebró del 6 al 11 de noviembre, pero esta edición de diciembre es '
+                           'más amplia, abre los tres pilares del juego a la vez y añade las salas '
+                           'PvE que no existían en noviembre.'),
+                          ('h2',
+                           'DMZ completo, con una elección real: Neutral PvE o Contested PvP'),
+                          ('p',
+                           'DMZ es el corazón de esta prueba, porque es el único modo que recibes '
+                           'entero y no como aperitivo. Desde que Season 1 Reloaded se lanzó el 2 '
+                           'de diciembre, desplegarse en Hajin empieza con una elección. En una '
+                           'sala Neutral, los demás operadores son amistosos y no se puede luchar '
+                           'contra ellos; es el único tipo de sala que admite misiones de '
+                           'historia, además de operaciones dinámicas y Free Roam, lo que la '
+                           'convierte en la forma más tranquila de aprender a saquear, cumplir '
+                           'contratos y exfiltrarse. En una sala Contested, los escuadrones '
+                           'rivales pueden matarte y quitarte el equipo, pero el riesgo compensa: '
+                           '20 por ciento más de XP de jugador y arma, dinero extra por partida, '
+                           'más botín raro en contenedores y mejores probabilidades de armas y '
+                           'llaves de tenientes.'),
+                          ('p',
+                           'Una advertencia merece repetirse antes de tu primer despliegue: la '
+                           'opción Neutral solo se aplica a Hajin. Todo despliegue en X01 implica '
+                           'PvP, y si cruzas a X01 desde una sala Neutral de Hajin, el combate '
+                           'jugador contra jugador se reactiva allí. Los jugadores de la prueba '
+                           'también llegan en mitad de contenido de temporada en vivo. El evento '
+                           'Resupply Run: X01 se celebra del 15 de diciembre al 5 de enero y pide '
+                           'a los escuadrones reunir suministros en X01 para cambiarlos por '
+                           'objetos de gran valor como mochilas grandes de armas, chalecos de 3,5 '
+                           'placas y cajas de superviviente, con un kit SERE avanzado por '
+                           'completar todos los pedidos. Los objetos de contrabando de temporada '
+                           'también aparecen en DMZ desde el 11 de diciembre, listos para '
+                           'exfiltrarse y convertirse en equipo valioso en la impresora 3D.'),
+                          ('h2', 'Dos misiones de campaña y una lista multijugador seleccionada'),
+                          ('p',
+                           'La parte de campaña es un capítulo inicial de verdad, no un nivel de '
+                           'demostración desconectado. La historia empieza en la península coreana '
+                           'y sigue al soldado Park, un joven soldado surcoreano cuya patrulla '
+                           'rutinaria se derrumba cuando Corea del Norte lanza una invasión a gran '
+                           'escala, mientras el capitán Price actúa al margen de las reglas en '
+                           'otro lugar. La prueba cubre las dos primeras misiones, así que ves el '
+                           'inicio de la historia de Park, las escenas cinematográficas, los '
+                           'disparos y el movimiento, mientras el lado de Price de la campaña '
+                           'espera en el juego completo. Dos misiones bastan para juzgar el tono, '
+                           'el rendimiento y los controles en tu propia máquina, a menudo las '
+                           'preguntas que un tráiler no puede responder.'),
+                          ('p',
+                           'El multijugador llega como lista seleccionada, y Activision no había '
+                           'detallado sus mapas y modos exactos antes de la apertura, así que '
+                           'trata esa parte como una muestra y no como el menú completo. La '
+                           'actualización Season 1 Reloaded que la rodea sí es sustancial: dos '
+                           'mapas nuevos 6v6, Ministry, una lucha de cumbre a través de una '
+                           'embajada y una plaza de París, y Overflow, construido alrededor de una '
+                           'fábrica de cohetes surcoreana y sus campos; un nuevo modo Counter '
+                           'Attack donde ambos equipos plantan bombas en la estación de '
+                           'comunicaciones enemiga y gana el primero que detone tres cargas; y el '
+                           'regreso del modo Specialist, que sustituye las rachas por ventajas '
+                           'extra ganadas con dos, cuatro y seis eliminaciones, con el bonus '
+                           'Specialist completo a las ocho. Si cada pieza está dentro de la lista '
+                           'de prueba es exactamente lo que revelará el fin de semana.'),
+                          ('h2', 'War on Christmas: el evento de temporada durante la prueba'),
+                          ('p',
+                           'La prueba cae en mitad de War on Christmas, el gran evento navideño en '
+                           'multijugador, DMZ y Warzone, con nuevas funciones de juego en días '
+                           'programados durante diciembre. Las bolas de nieve aparecieron en Hajin '
+                           'el 2 de diciembre, dos mapas multijugador diminutos, Stairway y '
+                           'Hallway, llegaron el 4 de diciembre, y el desafío de tregua navideña '
+                           'de DMZ siguió el 7 de diciembre. Desde el 9 de diciembre hay dos modos '
+                           'por tiempo limitado: Stay Frosty, donde empujas bolas de nieve a la '
+                           'meta rival y apilas tres para completar un muñeco de nieve, y Snowball '
+                           'Fight, donde los bloques de hielo hacen daño de verdad. Las cajas de '
+                           'suministro de temporada empezaron a caer en Hajin el 16 de diciembre, '
+                           'prometiendo botín de alto nivel o una sorpresa traviesa.'),
+                          ('p',
+                           'También hay un pase de evento que progresar mientras juegas. Su vía '
+                           'gratuita incluye la nueva arma cuerpo a cuerpo ZLR Talonhawk, el '
+                           'accesorio M16 Burst Apex para el M4, un kit de supervivencia DMZ y la '
+                           'nueva escopeta JAK 12, un arma automática de cerrojo abierto que puede '
+                           'llevar el accesorio JAK Barrage Apex para disparar explosivos '
+                           'adhesivos. Una vía premium añade aspectos de operador y planos '
+                           'navideños para quien los quiera. Para un fin de semana de prueba, el '
+                           'punto práctico es sencillo: incluso unas horas de juego pueden '
+                           'desbloquear armas base permanentes por la vía gratuita, así que el '
+                           'tiempo no se pierde si luego compras el juego o vuelves para otra '
+                           'prueba.'),
+                          ('h2', 'Cómo aprovechar bien las 72 horas'),
+                          ('p',
+                           'Un plan sensato gana a las colas aleatorias. Empieza con las dos '
+                           'misiones de campaña, porque enseñan el movimiento, las armas y el tono '
+                           'sin presión de otros jugadores. Después despliega en DMZ Neutral, '
+                           'donde los operadores amistosos te dejan aprender Hajin, terminar '
+                           'misiones de historia y practicar la exfiltración con tu botín intacto. '
+                           'Cuando extraer sea rutina, prueba Contested con un escuadrón si '
+                           'puedes: la XP, el dinero y el botín extra son reales, y DMZ con amigos '
+                           'por voz es otro juego distinto a DMZ en solitario. Termina con la '
+                           'lista multijugador para sentir el ritmo 6v6, y pasa por Stay Frosty o '
+                           'Snowball Fight mientras los modos navideños están activos.'),
+                          ('p',
+                           'Y cuando la prueba termine el lunes, el juego gratuito no tiene por '
+                           'qué parar. El mismo apetito por sesiones cortas, tensas y rejugables '
+                           'mueve los juegos gratis online en el navegador: resiste las oleadas en '
+                           '{game:monster-survivors|Monster Survivors}, gana territorio a los '
+                           'rivales en {game:territory-io-arena|Territory.io Arena}, mantén la '
+                           'línea en {game:tower-defense-kingdom|Tower Defense Kingdom} o crece y '
+                           'atrapa rivales en {game:snake-arena|Snake Arena}. Nuestros '
+                           '{cat:arcade|juegos arcade} y {cat:strategy|juegos de estrategia} '
+                           'funcionan al instante en móvil, tableta y ordenador, sin descarga, sin '
+                           'cuenta y sin reloj de 72 horas.'),
+                          ('h2',
+                           'Preguntas frecuentes sobre la prueba gratuita de Modern Warfare 4'),
+                          ('p',
+                           '¿Cuándo termina la prueba gratuita de Modern Warfare 4? Va del viernes '
+                           '18 de diciembre de 2026 a las 10:00, hora del Pacífico, al lunes 21 de '
+                           'diciembre a las 10:00, hora del Pacífico, 72 horas en total. ¿Qué '
+                           'incluye? Las dos primeras misiones de la campaña, una lista '
+                           'multijugador seleccionada y el modo DMZ completo, incluida la nueva '
+                           'opción de despliegue Neutral PvE en Hajin. ¿DMZ es gratis fuera de la '
+                           'prueba? No: DMZ forma parte del paquete de pago Modern Warfare 4, así '
+                           'que fuera de las pruebas gratuitas necesitas el juego para jugarlo.'),
+                          ('p',
+                           '¿Cuál es la diferencia entre las salas DMZ Neutral y Contested? Las '
+                           'salas Neutral prohíben el combate entre operadores y admiten misiones '
+                           'de historia, operaciones dinámicas y Free Roam. Las salas Contested '
+                           'permiten PvP y recompensan el riesgo con 20 por ciento más de XP de '
+                           'jugador y arma, dinero extra y mejor botín. X01 es siempre PvP, '
+                           'incluso si entras desde una sala Neutral de Hajin. ¿Está Modern '
+                           'Warfare 4 en Game Pass? Todavía no: Activision ha dicho que no llegará '
+                           'hasta la temporada navideña de 2027, y por eso importa esta prueba '
+                           'gratuita.'),
+                          ('p',
+                           '¿Dónde seguir jugando gratis después de la prueba? Aquí mismo, en '
+                           'GoPlayNova, donde más de 120 juegos gratis online están listos en tu '
+                           'navegador —arcade, puzles, carreras, cartas, estrategia y más— en '
+                           'cinco idiomas, en cualquier móvil u ordenador. Sigue la cobertura de '
+                           'tendencias en nuestra {articles|sección de artículos}, elige un juego '
+                           'y empieza en segundos.')]},
+          'pt': {'title': 'Teste gratuito de Modern Warfare 4: DMZ completo, duas missões da '
+                          'campanha e multijogador até 21 de dezembro',
+                 'excerpt': 'Call of Duty: Modern Warfare 4 pode ser testado grátis até 21 de '
+                            'dezembro de 2026, com o modo DMZ completo, as duas primeiras missões '
+                            'da campanha e uma lista multijogador selecionada. Aqui estão os '
+                            'horários exatos, a nova opção PvE e como aproveitar o fim de semana.',
+                 'seo_title': 'Teste gratuito Modern Warfare 4 dezembro 2026: DMZ, datas e modos | '
+                              'Jogos grátis online',
+                 'seo_desc': 'O teste gratuito de Modern Warfare 4 decorre de 18 a 21 de dezembro '
+                             'de 2026 com DMZ completo, duas missões da campanha e multijogador. '
+                             'Horários, salas PvE, War on Christmas e jogos grátis online depois.',
+                 'body': [('p',
+                           'O teste gratuito de Modern Warfare 4 é o maior fim de semana de jogo '
+                           'gratuito desta semana de dezembro. A Activision abriu o teste gratuito '
+                           'de meia época na sexta-feira, 18 de dezembro de 2026, às 10:00, hora '
+                           'do Pacífico, e dura até segunda-feira, 21 de dezembro, às 10:00, hora '
+                           'do Pacífico: exatamente 72 horas. Nessa janela, qualquer pessoa pode '
+                           'jogar as duas primeiras missões da campanha, uma lista multijogador '
+                           'selecionada e, o mais generoso, o modo DMZ completo, incluindo a nova '
+                           'opção de destacamento PvE que chegou com Season 1 Reloaded. Para fãs '
+                           'de shooters, jogos em tendência e jogos grátis online, é uma rara '
+                           'oportunidade de avaliar um sucesso de preço completo antes de gastar '
+                           'qualquer coisa.'),
+                          ('h2', 'Datas e horários do teste gratuito de Modern Warfare 4'),
+                          ('p',
+                           'O teste começou a 18 de dezembro às 10:00 PT e termina a 21 de '
+                           'dezembro à mesma hora, segundo o anúncio oficial Season 1 Reloaded da '
+                           'Activision. Isso significa 13:00 na costa leste dos Estados Unidos, '
+                           '18:00 em Londres e 19:00 na Europa central, tanto na sexta-feira de '
+                           'abertura como na segunda-feira de fecho, pelo que todo o fim de semana '
+                           'fica confortavelmente dentro da janela para a maioria dos jogadores da '
+                           'Europa e das Américas. Na Xbox, a Microsoft também incluiu o jogo nos '
+                           'Free Play Days For All, pelo que os jogadores Xbox não precisam de '
+                           'subscrição Game Pass para este teste. Como em cada Call of Duty, é '
+                           'necessária ligação à internet, pode ser preciso associar um número de '
+                           'telemóvel à conta Activision e, em algumas plataformas, pode ser '
+                           'exigida subscrição multijogador online.'),
+                          ('p',
+                           'O calendário importa porque não é uma passagem permanente para '
+                           'free-to-play. Modern Warfare 4 continua a ser um jogo pago — a edição '
+                           'Standard custa 69,99 dólares na Steam — e a Activision disse que não '
+                           'chegará ao Game Pass antes da época festiva de 2027. Por isso, testes '
+                           'limitados como este são, por agora, a única forma gratuita de '
+                           'experimentar a campanha e o multijogador. É também a segunda janela '
+                           'gratuita de DMZ em poucas semanas: um teste só de DMZ decorreu de 6 a '
+                           '11 de novembro, mas esta edição de dezembro é mais ampla, abrindo os '
+                           'três pilares do jogo de uma vez e acrescentando as salas PvE que não '
+                           'existiam em novembro.'),
+                          ('h2',
+                           'DMZ completo, com uma escolha real: Neutral PvE ou Contested PvP'),
+                          ('p',
+                           'DMZ é o coração deste teste, porque é o único modo que recebe inteiro '
+                           'e não como aperitivo. Desde que Season 1 Reloaded foi lançado a 2 de '
+                           'dezembro, destacar-se em Hajin começa com uma escolha. Numa sala '
+                           'Neutral, os outros operadores são amigáveis e não podem ser '
+                           'combatidos; é o único tipo de sala que suporta missões de história, '
+                           'além de operações dinâmicas e Free Roam, o que a torna a forma mais '
+                           'calma de aprender a saquear, cumprir contratos e exfiltrar. Numa sala '
+                           'Contested, os esquadrões rivais podem matá-lo e ficar com o seu '
+                           'equipamento, mas o risco compensa: mais 20 por cento de XP de jogador '
+                           'e arma, dinheiro extra por partida, mais saque raro em contentores e '
+                           'melhores probabilidades de armas e chaves de tenentes.'),
+                          ('p',
+                           'Um aviso merece ser repetido antes do primeiro destacamento: a opção '
+                           'Neutral aplica-se apenas a Hajin. Todo o destacamento em X01 envolve '
+                           'PvP, e se entrar em X01 a partir de uma sala Neutral de Hajin, o '
+                           'combate jogador contra jogador reativa-se lá. Os jogadores do teste '
+                           'também chegam a meio de conteúdo de época ao vivo. O evento Resupply '
+                           'Run: X01 decorre de 15 de dezembro a 5 de janeiro e pede aos '
+                           'esquadrões que reúnam suprimentos em X01 para os trocar por itens de '
+                           'grande valor, como mochilas grandes de armas, coletes de 3,5 placas e '
+                           'caixas de sobrevivente, com um kit SERE avançado por completar todos '
+                           'os pedidos. Itens de contrabando de época também aparecem em DMZ desde '
+                           '11 de dezembro, prontos para exfiltrar e transformar em equipamento '
+                           'valioso na impressora 3D.'),
+                          ('h2', 'Duas missões da campanha e uma lista multijogador selecionada'),
+                          ('p',
+                           'A parte da campanha é um capítulo inicial a sério, não um nível de '
+                           'demonstração desligado. A história começa na península coreana e segue '
+                           'o soldado Park, um jovem soldado sul-coreano cuja patrulha de rotina '
+                           'colapsa quando a Coreia do Norte lança uma invasão em grande escala, '
+                           'enquanto o capitão Price atua fora das regras noutro lugar. O teste '
+                           'cobre as duas primeiras missões, pelo que vê o início da história de '
+                           'Park, as cenas cinematográficas, os tiros e o movimento, enquanto o '
+                           'lado de Price da campanha espera no jogo completo. Duas missões bastam '
+                           'para avaliar o tom, o desempenho e os controlos na sua própria máquina '
+                           '— muitas vezes as perguntas a que um trailer não consegue responder.'),
+                          ('p',
+                           'O multijogador chega como lista selecionada, e a Activision não tinha '
+                           'detalhado os seus mapas e modos exatos antes da abertura, pelo que '
+                           'trate essa parte como amostra e não como menu completo. A atualização '
+                           'Season 1 Reloaded à sua volta é, ainda assim, substancial: dois mapas '
+                           'novos 6v6, Ministry, uma luta de cimeira através de uma embaixada e '
+                           'praça em Paris, e Overflow, construído à volta de uma fábrica de '
+                           'foguetões sul-coreana e dos seus campos; um novo modo Counter Attack '
+                           'onde ambas as equipas plantam bombas na estação de comunicações '
+                           'inimiga e ganha a primeira a detonar três cargas; e o regresso do modo '
+                           'Specialist, que substitui as sequências de abates por vantagens extra '
+                           'ganhas com duas, quatro e seis eliminações, com o bónus Specialist '
+                           'completo às oito. Se cada peça está dentro da lista de teste é '
+                           'exatamente o que o fim de semana revelará.'),
+                          ('h2', 'War on Christmas: o evento de época durante o teste'),
+                          ('p',
+                           'O teste cai a meio de War on Christmas, o grande evento festivo em '
+                           'multijogador, DMZ e Warzone, com novas funcionalidades de jogo em dias '
+                           'programados ao longo de dezembro. As bolas de neve apareceram em Hajin '
+                           'a 2 de dezembro, dois mapas multijogador minúsculos, Stairway e '
+                           'Hallway, chegaram a 4 de dezembro, e o desafio de trégua de Natal em '
+                           'DMZ seguiu-se a 7 de dezembro. Desde 9 de dezembro há dois modos por '
+                           'tempo limitado: Stay Frosty, onde empurra bolas de neve para a baliza '
+                           'rival e empilha três para completar um boneco de neve, e Snowball '
+                           'Fight, onde os blocos de gelo causam dano a sério. As caixas de '
+                           'suprimentos de época começaram a cair em Hajin a 16 de dezembro, '
+                           'prometendo saque de alto nível ou uma surpresa marota.'),
+                          ('p',
+                           'Há também um passe de evento para progredir enquanto joga. A sua via '
+                           'gratuita inclui a nova arma corpo a corpo ZLR Talonhawk, o acessório '
+                           'M16 Burst Apex para a M4, um kit de sobrevivência DMZ e a nova '
+                           'caçadeira JAK 12, uma arma automática de ferrolho aberto que pode '
+                           'levar o acessório JAK Barrage Apex para disparar explosivos adesivos. '
+                           'Uma via premium acrescenta aspetos de operador e projetos festivos '
+                           'para quem os quiser. Para um fim de semana de teste, o ponto prático é '
+                           'simples: mesmo algumas horas de jogo podem desbloquear armas base '
+                           'permanentes pela via gratuita, pelo que o tempo não é perdido se '
+                           'depois comprar o jogo ou voltar para outro teste.'),
+                          ('h2', 'Como aproveitar bem as 72 horas'),
+                          ('p',
+                           'Um plano sensato ganha às filas aleatórias. Comece pelas duas missões '
+                           'da campanha, porque ensinam o movimento, as armas e o tom sem pressão '
+                           'de outros jogadores. Depois destaque-se em DMZ Neutral, onde os '
+                           'operadores amigáveis o deixam aprender Hajin, terminar missões de '
+                           'história e praticar a exfiltração com o saque intacto. Quando extrair '
+                           'for rotina, experimente Contested com um esquadrão, se puder: o XP, o '
+                           'dinheiro e o saque extra são reais, e DMZ com amigos por voz é outro '
+                           'jogo diferente de DMZ a solo. Termine com a lista multijogador para '
+                           'sentir o ritmo 6v6 e passe por Stay Frosty ou Snowball Fight enquanto '
+                           'os modos festivos estão ativos.'),
+                          ('p',
+                           'E quando o teste terminar na segunda-feira, o jogo gratuito não tem de '
+                           'parar. O mesmo apetite por sessões curtas, tensas e rejogáveis move os '
+                           'jogos grátis online no navegador: resista às vagas em '
+                           '{game:monster-survivors|Monster Survivors}, ganhe território aos '
+                           'rivais em {game:territory-io-arena|Territory.io Arena}, mantenha a '
+                           'linha em {game:tower-defense-kingdom|Tower Defense Kingdom} ou cresça '
+                           'e encurrale rivais em {game:snake-arena|Snake Arena}. Os nossos '
+                           '{cat:arcade|jogos arcade} e {cat:strategy|jogos de estratégia} '
+                           'funcionam instantaneamente em telemóvel, tablet e computador, sem '
+                           'descarga, sem conta e sem relógio de 72 horas.'),
+                          ('h2', 'Perguntas frequentes sobre o teste gratuito de Modern Warfare 4'),
+                          ('p',
+                           'Quando termina o teste gratuito de Modern Warfare 4? Decorre de '
+                           'sexta-feira, 18 de dezembro de 2026, às 10:00, hora do Pacífico, até '
+                           'segunda-feira, 21 de dezembro, às 10:00, hora do Pacífico, 72 horas no '
+                           'total. O que inclui? As duas primeiras missões da campanha, uma lista '
+                           'multijogador selecionada e o modo DMZ completo, incluindo a nova opção '
+                           'de destacamento Neutral PvE em Hajin. DMZ é gratuito fora do teste? '
+                           'Não: DMZ faz parte do pacote pago Modern Warfare 4, pelo que fora dos '
+                           'testes gratuitos precisa do jogo para o jogar.'),
+                          ('p',
+                           'Qual é a diferença entre as salas DMZ Neutral e Contested? As salas '
+                           'Neutral proíbem o combate entre operadores e suportam missões de '
+                           'história, operações dinâmicas e Free Roam. As salas Contested permitem '
+                           'PvP e recompensam o risco com mais 20 por cento de XP de jogador e '
+                           'arma, dinheiro extra e melhor saque. X01 é sempre PvP, mesmo se entrar '
+                           'a partir de uma sala Neutral de Hajin. Modern Warfare 4 está no Game '
+                           'Pass? Ainda não: a Activision disse que não chegará antes da época '
+                           'festiva de 2027, e é por isso que este teste gratuito importa.'),
+                          ('p',
+                           'Onde continuar a jogar grátis depois do teste? Aqui mesmo, na '
+                           'GoPlayNova, onde mais de 120 jogos grátis online estão prontos no seu '
+                           'navegador — arcade, puzzles, corridas, cartas, estratégia e mais — em '
+                           'cinco línguas, em qualquer telemóvel ou computador. Siga a cobertura '
+                           'de tendências na nossa {articles|secção de artigos}, escolha um jogo e '
+                           'comece em segundos.')]}}},
 {'slug': 'professor-layton-new-world-of-steam-december-2026-daily-puzzles',
  'date': '2026-12-18',
  'hero': 'steampunk-brass-gears-clock-photo.webp',
