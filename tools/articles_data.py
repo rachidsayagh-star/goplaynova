@@ -15,7 +15,840 @@
 # Body blocks: ("h2", text) / ("p", text). Inline internal links:
 #   {game:<slug>|<label>}  {cat:<slug>|<label>}  {articles|<label>}
 # Arabic copy is Fusha (owner order). No invented statistics or fake news.
-ARTICLES = [{'slug': 'dragon-quest-monsters-withered-world-december-2026-500-monsters',
+ARTICLES = [{'date': '2026-12-19',
+ 'hero': 'attack-on-titan-3-walled-city-photo.webp',
+ 'hero_kind': 'real',
+ 'i18n': {'ar': {'body': [('p',
+                           'تُعدّ لعبة Attack on Titan 3 من أكبر إصدارات ألعاب الأنمي في ديسمبر '
+                           '2026، وتصل بوعد انتظره المعجبون منذ سنوات: القصة الكاملة في لعبة '
+                           'واحدة. فقد أصدرت Koei Tecmo وفريق التطوير Omega Force لعبة الأكشن هذه '
+                           'عالميًا في 10 ديسمبر 2026 على PlayStation 5 وNintendo Switch 2 وXbox '
+                           'Series X|S والحاسوب عبر Steam، حيث تُباع في أوروبا أيضًا باسم A.O.T. '
+                           '3. يبلغ سعر الإصدار القياسي 69.99 دولارًا في الولايات المتحدة، وتتوفر '
+                           'نسخة تجريبية مجانية على المنصات الأربع منذ 1 ديسمبر، فيستطيع اللاعبون '
+                           'المترددون تجربة قتال الخطافات قبل دفع أي مبلغ. وإذا كنت تحب الأكشن '
+                           'السريع والأعداء العمالقة، فهذا الإصدار يقف بجانب الألعاب المجانية '
+                           'أونلاين و{cat:arcade|ألعاب الأركيد} التي تدفع اللاعبين إلى العودة '
+                           'لجولة أخرى.'),
+                          ('h2', 'إعادة سرد كاملة للملحمة بأكملها'),
+                          ('p',
+                           'كانت ألعاب Attack on Titan السابقة تقتبس جزءًا فقط من الأنمي، فتبقى '
+                           'النهاية دائمًا بعيدة عن متناول اللاعب. أما Attack on Titan 3 فتعيد سرد '
+                           'السلسلة بأكملها من البداية إلى النهاية، عبر المواسم الأربعة كلها، بما '
+                           'في ذلك معارك العمالقة التسعة، والأهم من ذلك القتال ضد أعداء بشر مع '
+                           'تحوّل القصة إلى أجواء أكثر قتامة وسياسة. واحتفاءً بالإطلاق، أضافت Koei '
+                           'Tecmo أيضًا شارة بداية أنمي جديدة من صنع استوديو MAPPA، الاستوديو الذي '
+                           'قدّم الموسم الأخير من الأنمي، لتمنح اللعبة إحساسًا تلفزيونيًا أصيلًا '
+                           'منذ الدقائق الأولى.'),
+                          ('p',
+                           'لن تلعب بشخصية إرين ييغر، بل تصمم بطلك الخاص، قائد فرقة استطلاع يُعرف '
+                           'باسم HERO، وتقاتل إلى جانب الشخصيات الشهيرة. يظهر إرين وميكاسا وليفاي '
+                           'وعشرات الشخصيات الأخرى من السلسلة كحلفاء، ما يتيح للعبة إعادة سرد '
+                           'المشاهد المعروفة مع منح جنديك المصمم مكانًا شخصيًا داخلها. وبين '
+                           'المعارك، تتيح طبقة مقر الفوج بناء الروابط مع هذه الشخصيات واكتشاف قصص '
+                           'لم تُروَ على الشاشة، وهي ميزة موجهة مباشرة إلى المعجبين القدامى '
+                           'الراغبين في وقت أطول مع الشخصيات.'),
+                          ('h2', 'قتال معدات المناورة العمودية، مُعاد بناؤه للسرعة والتحكم'),
+                          ('p',
+                           'كان قلب السلسلة دائمًا معدات المناورة العمودية، وهي المعدات التي تطلق '
+                           'خطافات التثبيت في الجدران والأشجار والعمالقة ليتأرجح الجنود في الهواء '
+                           'ويقطعوا مؤخرة عنق العملاق. تحافظ Attack on Titan 3 على هذا الخيال '
+                           'وتضيف أدوات جديدة، فوضع التركيز يُبطئ الزمن لتستطيع التصويب بحرية على '
+                           'جزء محدد من الجسم، بل وإيقاف هجوم عملاق كبير قبل أن يصيبك. وفنون '
+                           'القتال هجمات خاصة قوية تستهلك موردًا، وحركة الاندفاع يمكن أن تتحول إلى '
+                           'انزلاق على الأرض يقطع قدمي العملاق أثناء مرورك تحته. أما العمالقة '
+                           'الأكبر فيحملون مقياس كسر تملؤه بقطع الأطراف قبل أن تنكشف مؤخرة '
+                           'أعناقهم، فتكافئ المعارك التخطيط بدل الضغط العشوائي على الأزرار.'),
+                          ('p',
+                           'هذا المزيج من السرعة والتوقيت واصطياد نقاط الضعف هو بالضبط ما يجعل '
+                           'ألعاب أكشن الأنمي تنتقل بنجاح إلى جلسات المتصفح القصيرة أيضًا. '
+                           'فاللاعبون الذين يحبون الضربات الدقيقة يستطيعون شحذ ردود أفعالهم في '
+                           '{game:knife-master|Knife Master}، بينما يشعر محبو النجاة من موجات '
+                           'الوحوش بالراحة في {game:monster-survivors|Monster Survivors}، إحدى '
+                           'أكثر الألعاب المجانية أونلاين قابلية لإعادة اللعب على GoPlayNova.'),
+                          ('h2', 'ثلاث طبقات لعب، كلها للاعب واحد'),
+                          ('p',
+                           'بُنيت اللعبة على ثلاث طبقات، وكلها مخصصة للاعب واحد فقط. الطبقة '
+                           'الرئيسية هي إعادة سرد قصة السلسلة كاملة، ويقدّر المراجعون عمومًا مدتها '
+                           'بنحو 20 إلى 40 ساعة بحسب الصعوبة ومقدار المحتوى الجانبي الذي تكمله. '
+                           'والطبقة الثانية، مهام الاستطلاع الخارجية، ترسل فرقتك إلى ما وراء '
+                           'الأسوار لبناء قواعد إمداد وتوسيع الأراضي في مناطق استكشاف مفتوحة. أما '
+                           'الثالثة فهي مقر الفوج، حيث تتطور روابط الشخصيات ومشاهد إضافية بين '
+                           'المهام. وخلافًا لبعض الإصدارات السابقة، لا يوجد لعب تعاوني عبر '
+                           'الإنترنت ولا منافسة جماعية هذه المرة، وهو قرار قسّم المعجبين: فبعضهم '
+                           'يرحب بحملة قصة مركزة، وبعضهم الآخر يفتقد صيد العمالقة مع الأصدقاء.'),
+                          ('p',
+                           'كانت سهولة الوصول أولوية واضحة، إذ تقدم اللعبة صعوبة قابلة للتعديل '
+                           'وخيار تحكم مبسطًا للاعبين الجدد على ألعاب الأكشن وحجم نص قابلًا '
+                           'للتعديل وإعدادات لراحة الكاميرا وخيارات أخرى، حتى لا يُقصى القادمون '
+                           'الجدد بسبب منحنى تعلم الطيران بمعدات المناورة. الأداء الصوتي '
+                           'باليابانية فقط، مع نصوص متاحة بتسع لغات منها الإنجليزية.'),
+                          ('h2', 'الإصدارات والأسعار والنسخة التجريبية المجانية'),
+                          ('p',
+                           'يبلغ سعر الإصدار القياسي 69.99 دولارًا في متاجر الولايات المتحدة '
+                           'و69.99 يورو في منطقة اليورو و54.99 جنيهًا إسترلينيًا في المملكة '
+                           'المتحدة. أما الإصدار الرقمي الفاخر فيبلغ 89.99 دولارًا ويضيف كتاب رسوم '
+                           'رقميًا داخل اللعبة باليابانية وأزياء لإرين وميكاسا وأرمين وسبعة عناصر '
+                           'لتخصيص الشخصية وحزمة معدات أصلية وحزمة عناصر للبداية. كما حصل مشتري '
+                           'الإصدار الفاخر على PS5 وXbox وSteam على وصول مبكر يصل إلى 72 ساعة قبل '
+                           'الإطلاق، وإن لم يُقدَّم هذا الامتياز على Switch 2. ويستطيع مالكو '
+                           'الإصدار القياسي شراء حزمة ترقية الإصدار الرقمي الفاخر مقابل 22.99 '
+                           'دولارًا لإضافة العناصر الإضافية لاحقًا. وعلى Switch 2 تُشحن النسخة '
+                           'المادية على شكل بطاقة مفتاح لعبة، بينما تدعم نسخة PS5 تحسينات PS5 '
+                           'Pro.'),
+                          ('p',
+                           'أذكى طريقة للبدء هي النسخة التجريبية المجانية، المتاحة منذ 1 ديسمبر '
+                           '2026 على المنصات الأربع. فهي تغطي جزءًا مقتبسًا من القصة وتشمل مصمم '
+                           'الشخصية، وينتقل مظهرك المصمم إلى اللعبة الكاملة. كما يمنح اكتشاف '
+                           'بيانات حفظ النسخة التجريبية عنصر نظارات أجنحة الحرية، وشراء اللعبة قبل '
+                           '23 ديسمبر 2026 يفتح عنصر تخصيص سترة أجنحة الحرية للمشترين الأوائل. '
+                           'التجربة قبل الشراء عادة صحية في عالم الألعاب الحديث، وهي الروح نفسها '
+                           'التي تجعل الألعاب المجانية أونلاين شائعة جدًا: العب أولًا، وقرر '
+                           'لاحقًا.'),
+                          ('h2', 'الاستقبال النقدي ودلالته لألعاب الأنمي'),
+                          ('p',
+                           'جاء الاستقبال النقدي المبكر متباينًا إلى إيجابي، إذ استقرت التقييمات '
+                           'المجمعة في أوائل السبعينيات في لقطات منتصف ديسمبر. يشيد المراجعون '
+                           'عمومًا بطموح اقتباس القصة الكاملة وسرعة حركة معدات المناورة ووضع '
+                           'التركيز الجديد، بينما يتركز النقد غالبًا على غياب اللعب التعاوني '
+                           'وأسئلة الأداء في بعض النسخ وبنية المهام المألوفة. يعكس هذا الجدل '
+                           'اتجاهًا أوسع في ديسمبر 2026: لم تعد اقتباسات الأنمي مشاريع جانبية '
+                           'صغيرة، بل إصدارات رئيسية بسعر كامل تنافس أكبر ألعاب المنصات والحاسوب '
+                           'في الموسم.'),
+                          ('p',
+                           'ولللاعبين الراغبين في الإثارة نفسها في جلسات قصيرة دون تنزيل، يقدم '
+                           'GoPlayNova كثيرًا من الألعاب المجانية أونلاين المستوحاة من الأكشن '
+                           'والاستراتيجية والنجاة. دافع عن أرضك في '
+                           '{game:territory-io-arena|Territory.io Arena}، واختبر أعصابك في '
+                           '{cat:strategy|ألعاب الاستراتيجية}، أو استكشف {articles|قسم المقالات} '
+                           'الأوسع لمزيد من اتجاهات ألعاب ديسمبر 2026، من نجاحات الهاتف إلى '
+                           'نهائيات الرياضات الإلكترونية.'),
+                          ('h2', 'أسئلة شائعة حول Attack on Titan 3'),
+                          ('h3', 'متى صدرت Attack on Titan 3 وعلى أي منصات؟'),
+                          ('p',
+                           'صدرت Attack on Titan 3 عالميًا في 10 ديسمبر 2026 على PlayStation 5 '
+                           'وNintendo Switch 2 وXbox Series X|S والحاسوب عبر Steam. وهي غير متاحة '
+                           'على PS4 أو Xbox One أو Nintendo Switch الأصلي. وحصل مشتري الإصدار '
+                           'الرقمي الفاخر على PS5 وXbox وSteam على وصول مبكر يصل إلى 72 ساعة.'),
+                          ('h3', 'كم يبلغ سعر Attack on Titan 3؟'),
+                          ('p',
+                           'يبلغ سعر الإصدار القياسي 69.99 دولارًا في الولايات المتحدة و69.99 يورو '
+                           'في منطقة اليورو و54.99 جنيهًا إسترلينيًا في المملكة المتحدة. ويبلغ سعر '
+                           'الإصدار الرقمي الفاخر 89.99 دولارًا ويضيف كتاب رسوم وأزياء وعناصر '
+                           'تخصيص وحزم معدات. وتتوفر نسخة تجريبية مجانية على جميع المنصات.'),
+                          ('h3', 'هل تدعم Attack on Titan 3 اللعب الجماعي؟'),
+                          ('p',
+                           'لا. لعبة Attack on Titan 3 مخصصة للاعب واحد، دون لعب تعاوني عبر '
+                           'الإنترنت أو منافسة جماعية. وطبقاتها الثلاث هي حملة القصة الكاملة ومهام '
+                           'الاستطلاع الخارجية وراء الأسوار ومقر الفوج لروابط الشخصيات والمشاهد '
+                           'الإضافية.'),
+                          ('h3', 'بمن تلعب في Attack on Titan 3؟'),
+                          ('p',
+                           'تصمم قائد فرقة الاستطلاع الخاص بك، المعروف باسم HERO، وتقاتل إلى جانب '
+                           'إرين وميكاسا وليفاي وشخصيات كثيرة أخرى من الأنمي. وتعيد القصة سرد '
+                           'الملحمة الكاملة عبر المواسم الأربعة، بما في ذلك معارك العمالقة التسعة '
+                           'والقتال ضد أعداء بشر.')],
+                 'excerpt': 'أصدرت Koei Tecmo وفريق Omega Force لعبة Attack on Titan 3 في 10 '
+                            'ديسمبر 2026 على PS5 وSwitch 2 وXbox Series X|S والحاسوب، مع إعادة سرد '
+                            'القصة كاملة وبطل يصممه اللاعب ومعارك العمالقة التسعة ونسخة تجريبية '
+                            'مجانية. إليك كل ما يحتاج اللاعبون إلى معرفته.',
+                 'seo_desc': 'صدرت Attack on Titan 3 في 10 ديسمبر 2026 على PS5 وSwitch 2 وXbox '
+                             'Series X|S والحاسوب. اكتشف القصة الكاملة والبطل القابل للتصميم وقتال '
+                             'معدات المناورة والإصدارات والأسعار والنسخة التجريبية المجانية '
+                             'وألعابًا مجانية أونلاين لمحبي الأنمي.',
+                 'seo_title': 'Attack on Titan 3 ديسمبر 2026 — القصة الكاملة والإصدارات والنسخة '
+                              'التجريبية وأسلوب اللعب | GoPlayNova',
+                 'title': 'لعبة Attack on Titan 3 صدرت في ديسمبر 2026 بالقصة الكاملة من السور '
+                          'الأول إلى المعركة الأخيرة'},
+          'en': {'body': [('p',
+                           'Attack on Titan 3 is one of the biggest anime game launches of '
+                           'December 2026, and it arrives with a promise fans have wanted for '
+                           'years: the complete story in a single game. Koei Tecmo and developer '
+                           'Omega Force released the action title worldwide on 10 December 2026 '
+                           'for PlayStation 5, Nintendo Switch 2, Xbox Series X|S and PC through '
+                           'Steam, where it is also sold in Europe under the name A.O.T. 3. The '
+                           'Standard Edition costs $69.99 in the United States, and a free demo '
+                           'has been available on all four platforms since 1 December, so curious '
+                           'players can test the grappling-hook combat before spending anything. '
+                           'If you love fast action and giant enemies, this launch sits '
+                           'comfortably beside the free online games and {cat:arcade|arcade games} '
+                           'that keep players coming back for one more run.'),
+                          ('h2', 'A complete retelling of the whole saga'),
+                          ('p',
+                           'Earlier Attack on Titan games adapted only part of the anime, which '
+                           'always left the ending out of reach. Attack on Titan 3 instead retells '
+                           'the entire series from beginning to end, across all four seasons, '
+                           'including the battles against the Nine Titans and, importantly, combat '
+                           'against human enemies as the story turns darker and more political. To '
+                           'mark the launch, Koei Tecmo also added a brand-new anime opening '
+                           'created by MAPPA, the studio behind the final season of the anime, '
+                           'giving the game an authentic television feel from the first minutes.'),
+                          ('p',
+                           'You do not play as Eren Yeager. Instead, you create your own '
+                           'protagonist, a Scout squad leader known as HERO, and fight alongside '
+                           'the famous cast. Eren, Mikasa, Levi and dozens of other characters '
+                           'from the series appear as allies, which lets the game retell '
+                           'well-known scenes while still giving your created soldier a personal '
+                           'place inside them. Between battles, the Regimental HQ layer lets you '
+                           'build bonds with these characters and discover untold stories that '
+                           'never appeared on screen, a feature aimed squarely at long-time fans '
+                           'who want more time with the cast.'),
+                          ('h2', 'ODM gear combat, rebuilt for speed and control'),
+                          ('p',
+                           'The heart of the series has always been the Vertical Maneuvering '
+                           'Equipment, the ODM gear that fires grappling anchors into walls, trees '
+                           'and titans so soldiers can swing through the air and slice the nape of '
+                           'a titan neck. Attack on Titan 3 keeps that fantasy but adds new tools. '
+                           'A Focus Mode slows time so you can aim freely at a specific body part '
+                           'and even interrupt a titan big attack before it lands. Combat Arts are '
+                           'powerful special attacks that spend a resource, and a Boost Move dash '
+                           'can turn into a ground slide that slashes a titan feet as you pass '
+                           'underneath. Bigger titans carry a break gauge that you fill by '
+                           'severing limbs before their napes become exposed, so fights reward '
+                           'planning instead of blind button pressing.'),
+                          ('p',
+                           'That mix of speed, timing and weak-point hunting is exactly why anime '
+                           'action games translate so well to quick browser sessions too. Players '
+                           'who enjoy precise strikes can sharpen their reflexes in '
+                           '{game:knife-master|Knife Master}, while those who prefer surviving '
+                           'waves of monsters will feel at home in {game:monster-survivors|Monster '
+                           'Survivors}, one of the most replayable free online games on '
+                           'GoPlayNova.'),
+                          ('h2', 'Three layers of play, all single-player'),
+                          ('p',
+                           'The game is built in three layers, and all of them are strictly '
+                           'single-player. The main layer is the full-series story retelling, '
+                           'which reviewers generally estimate at roughly 20 to 40 hours depending '
+                           'on difficulty and how much side content you complete. The second '
+                           'layer, Exterior Scouting Missions, sends your squad beyond the Walls '
+                           'to build supply bases and expand territory in open expedition areas. '
+                           'The third is the Regimental HQ, where character bonds and extra scenes '
+                           'unfold between missions. Unlike some earlier entries, there is no '
+                           'online co-op and no competitive multiplayer this time, a decision that '
+                           'has divided fans: some welcome a focused story campaign, while others '
+                           'miss hunting titans with friends.'),
+                          ('p',
+                           'Accessibility has clearly been a priority. The game offers adjustable '
+                           'difficulty, a casual control option for players new to action games, '
+                           'adjustable text size, camera comfort settings and other options, so '
+                           'the steep learning curve of ODM flight does not lock out newcomers. '
+                           'Voice acting is Japanese only, with text available in nine languages '
+                           'including English.'),
+                          ('h2', 'Editions, prices and the free demo'),
+                          ('p',
+                           'The Standard Edition costs $69.99 on the United States stores, €69.99 '
+                           'in the eurozone and £54.99 in the United Kingdom. The Digital Deluxe '
+                           'Edition costs $89.99 and adds an in-game digital art book in Japanese, '
+                           'outfits for Eren, Mikasa and Armin, seven character customization '
+                           'items, an Original Equipment Pack and a Starter Item Pack. Deluxe '
+                           'buyers on PS5, Xbox and Steam also received up to 72 hours of early '
+                           'access before launch, although that bonus was not offered on Switch 2. '
+                           'Owners of the Standard Edition can buy a Digital Deluxe Upgrade Pack '
+                           'for $22.99 to add the extra items later. On Switch 2, the physical '
+                           'edition ships as a Game-Key Card, while the PS5 version supports PS5 '
+                           'Pro enhancements.'),
+                          ('p',
+                           'The smartest way to start is the free demo, available since 1 December '
+                           '2026 on all four platforms. It covers an adapted story segment, '
+                           'includes the character creator, and your created appearance carries '
+                           'into the full game. Detecting demo save data also grants the Wings of '
+                           'Freedom Glasses bonus item, and buying the game by 23 December 2026 '
+                           'unlocks an early purchase Wings of Freedom Hoodie customization item. '
+                           'Trying before buying is a healthy habit in modern gaming, the same '
+                           'spirit that makes free online games so popular: play first, decide '
+                           'later.'),
+                          ('h2', 'Reception and what it means for anime games'),
+                          ('p',
+                           'Early critical reception has been mixed to positive, with aggregate '
+                           'scores sitting in the low seventies in mid-December snapshots. '
+                           'Reviewers generally praise the ambition of adapting the complete '
+                           'story, the speed of the ODM movement and the new Focus Mode, while '
+                           'criticism tends to focus on the absence of co-op, performance '
+                           'questions on some versions and familiar mission structure. That debate '
+                           'reflects a wider trend in December 2026: anime adaptations are no '
+                           'longer small side projects, they are full-priced flagship releases '
+                           'competing with the biggest console and PC games of the season.'),
+                          ('p',
+                           'For players who want that same thrill in short sessions without a '
+                           'download, GoPlayNova offers plenty of free online games inspired by '
+                           'action, strategy and survival. Defend territory in '
+                           '{game:territory-io-arena|Territory.io Arena}, test your nerve in our '
+                           '{cat:strategy|strategy games}, or explore the wider {articles|articles '
+                           'section} for more December 2026 gaming trends, from mobile hits to '
+                           'esports finals.'),
+                          ('h2', 'Frequently asked questions about Attack on Titan 3'),
+                          ('h3', 'When did Attack on Titan 3 release and on which platforms?'),
+                          ('p',
+                           'Attack on Titan 3 released worldwide on 10 December 2026 for '
+                           'PlayStation 5, Nintendo Switch 2, Xbox Series X|S and PC through '
+                           'Steam. It is not available on PS4, Xbox One or the original Nintendo '
+                           'Switch. Digital Deluxe buyers on PS5, Xbox and Steam received up to 72 '
+                           'hours of early access.'),
+                          ('h3', 'How much does Attack on Titan 3 cost?'),
+                          ('p',
+                           'The Standard Edition costs $69.99 in the United States, €69.99 in the '
+                           'eurozone and £54.99 in the United Kingdom. The Digital Deluxe Edition '
+                           'costs $89.99 and adds an art book, outfits, customization items and '
+                           'equipment packs. A free demo is available on all platforms.'),
+                          ('h3', 'Is Attack on Titan 3 multiplayer?'),
+                          ('p',
+                           'No. Attack on Titan 3 is a single-player game with no online co-op or '
+                           'competitive multiplayer. Its three layers are the complete story '
+                           'campaign, Exterior Scouting Missions beyond the Walls, and the '
+                           'Regimental HQ for character bonds and extra scenes.'),
+                          ('h3', 'Who do you play as in Attack on Titan 3?'),
+                          ('p',
+                           'You create your own Scout squad leader, known as HERO, and fight '
+                           'alongside Eren, Mikasa, Levi and many other characters from the anime. '
+                           'The story retells the complete saga across all four seasons, including '
+                           'Nine Titan battles and human-enemy combat.')],
+                 'excerpt': 'Koei Tecmo and Omega Force released Attack on Titan 3 on 10 December '
+                            '2026 for PS5, Switch 2, Xbox Series X|S and PC, retelling the whole '
+                            'saga with a custom hero, Nine Titan battles and a free demo. Here is '
+                            'everything players need to know.',
+                 'seo_desc': 'Attack on Titan 3 launched 10 December 2026 on PS5, Switch 2, Xbox '
+                             'Series X|S and PC. Explore the complete story, custom hero, ODM '
+                             'combat, editions, prices, free demo and free online games for anime '
+                             'fans.',
+                 'seo_title': 'Attack on Titan 3 December 2026 — Complete Story, Editions, Demo '
+                              'and Gameplay | GoPlayNova',
+                 'title': 'Attack on Titan 3 Launched in December 2026 With the Complete Story, '
+                          'From the First Wall to the Final Battle'},
+          'es': {'body': [('p',
+                           'Attack on Titan 3 es uno de los lanzamientos de juegos de anime más '
+                           'grandes de diciembre de 2026, y llega con una promesa que los fans '
+                           'esperaban desde hace años: la historia completa en un solo juego. Koei '
+                           'Tecmo y el desarrollador Omega Force publicaron este título de acción '
+                           'en todo el mundo el 10 de diciembre de 2026 para PlayStation 5, '
+                           'Nintendo Switch 2, Xbox Series X|S y PC a través de Steam, donde '
+                           'también se vende en Europa con el nombre A.O.T. 3. La edición estándar '
+                           'cuesta 69,99 $ en Estados Unidos, y una demo gratuita está disponible '
+                           'en las cuatro plataformas desde el 1 de diciembre, para probar el '
+                           'combate con ganchos antes de gastar nada. Si te gusta la acción rápida '
+                           'y los enemigos gigantes, este lanzamiento encaja perfectamente junto a '
+                           'los juegos gratis online y los {cat:arcade|juegos arcade} que hacen '
+                           'volver por una partida más.'),
+                          ('h2', 'Un relato completo de toda la saga'),
+                          ('p',
+                           'Los juegos anteriores de Attack on Titan solo adaptaban parte del '
+                           'anime, lo que siempre dejaba el final fuera de alcance. Attack on '
+                           'Titan 3, en cambio, relata toda la serie de principio a fin, a través '
+                           'de las cuatro temporadas, incluidos los combates contra los Nueve '
+                           'Titanes y, algo importante, el combate contra enemigos humanos cuando '
+                           'la historia se vuelve más oscura y política. Para celebrar el '
+                           'lanzamiento, Koei Tecmo también añadió una nueva apertura de anime '
+                           'creada por MAPPA, el estudio detrás de la temporada final del anime, '
+                           'dando al juego una auténtica sensación televisiva desde los primeros '
+                           'minutos.'),
+                          ('p',
+                           'No juegas como Eren Yeager. En su lugar, creas a tu propio '
+                           'protagonista, un líder de escuadrón de exploración conocido como HERO, '
+                           'y luchas junto al famoso elenco. Eren, Mikasa, Levi y decenas de '
+                           'personajes más de la serie aparecen como aliados, lo que permite al '
+                           'juego relatar escenas conocidas mientras tu soldado creado tiene un '
+                           'lugar personal dentro de ellas. Entre batallas, la capa del Cuartel '
+                           'General del Regimiento te permite crear vínculos con estos personajes '
+                           'y descubrir historias nunca contadas en pantalla, una función pensada '
+                           'para los fans de siempre que quieren más tiempo con el elenco.'),
+                          ('h2',
+                           'Combate con equipo de maniobras, reconstruido para velocidad y '
+                           'control'),
+                          ('p',
+                           'El corazón de la serie siempre ha sido el equipo de maniobras '
+                           'verticales, que dispara anclas de gancho en muros, árboles y titanes '
+                           'para que los soldados se balanceen por el aire y corten la nuca de un '
+                           'titán. Attack on Titan 3 mantiene esa fantasía y añade herramientas '
+                           'nuevas. Un Modo Concentración ralentiza el tiempo para apuntar '
+                           'libremente a una parte concreta del cuerpo e incluso interrumpir el '
+                           'gran ataque de un titán antes de que impacte. Las Artes de Combate son '
+                           'ataques especiales poderosos que gastan un recurso, y un movimiento de '
+                           'impulso puede convertirse en un deslizamiento por el suelo que corta '
+                           'los pies de un titán al pasar por debajo. Los titanes más grandes '
+                           'llevan un medidor de ruptura que llenas cortando extremidades antes de '
+                           'que sus nucas queden expuestas, así que los combates premian la '
+                           'planificación en lugar de pulsar botones a ciegas.'),
+                          ('p',
+                           'Esa mezcla de velocidad, sincronización y caza de puntos débiles es '
+                           'exactamente la razón por la que los juegos de acción de anime se '
+                           'traducen tan bien a sesiones rápidas en el navegador. Los jugadores '
+                           'que disfrutan los golpes precisos pueden afilar sus reflejos en '
+                           '{game:knife-master|Knife Master}, mientras que quienes prefieren '
+                           'sobrevivir a oleadas de monstruos se sentirán en casa en '
+                           '{game:monster-survivors|Monster Survivors}, uno de los juegos gratis '
+                           'online más rejugables de GoPlayNova.'),
+                          ('h2', 'Tres capas de juego, todas para un jugador'),
+                          ('p',
+                           'El juego está construido en tres capas, y todas son estrictamente para '
+                           'un jugador. La capa principal es el relato completo de la serie, que '
+                           'los críticos estiman generalmente entre 20 y 40 horas según la '
+                           'dificultad y cuánto contenido secundario completes. La segunda capa, '
+                           'Misiones de Exploración Exterior, envía a tu escuadrón más allá de los '
+                           'muros para construir bases de suministro y expandir el territorio en '
+                           'zonas de expedición abiertas. La tercera es el Cuartel General del '
+                           'Regimiento, donde se desarrollan los vínculos entre personajes y '
+                           'escenas extra entre misiones. A diferencia de algunas entregas '
+                           'anteriores, esta vez no hay cooperativo online ni multijugador '
+                           'competitivo, una decisión que ha dividido a los fans: algunos celebran '
+                           'una campaña de historia concentrada, otros echan de menos cazar '
+                           'titanes con amigos.'),
+                          ('p',
+                           'La accesibilidad ha sido claramente una prioridad. El juego ofrece '
+                           'dificultad ajustable, una opción de control simplificado para '
+                           'jugadores nuevos en juegos de acción, tamaño de texto ajustable, '
+                           'ajustes de comodidad de cámara y otras opciones, para que la '
+                           'pronunciada curva de aprendizaje del vuelo con equipo de maniobras no '
+                           'excluya a los recién llegados. Las voces son solo en japonés, con '
+                           'texto disponible en nueve idiomas, incluido el inglés.'),
+                          ('h2', 'Ediciones, precios y la demo gratuita'),
+                          ('p',
+                           'La edición estándar cuesta 69,99 $ en las tiendas de Estados Unidos, '
+                           '69,99 € en la eurozona y 54,99 £ en el Reino Unido. La Edición Digital '
+                           'Deluxe cuesta 89,99 $ y añade un libro de arte digital dentro del '
+                           'juego en japonés, trajes para Eren, Mikasa y Armin, siete objetos de '
+                           'personalización, un paquete de equipo original y un paquete de objetos '
+                           'inicial. Los compradores Deluxe en PS5, Xbox y Steam también '
+                           'recibieron hasta 72 horas de acceso anticipado antes del lanzamiento, '
+                           'aunque esa ventaja no se ofreció en Switch 2. Los propietarios de la '
+                           'edición estándar pueden comprar un paquete de mejora Digital Deluxe '
+                           'por 22,99 $ para añadir los objetos extra más tarde. En Switch 2, la '
+                           'edición física se envía como tarjeta llave de juego, mientras que la '
+                           'versión de PS5 admite mejoras de PS5 Pro.'),
+                          ('p',
+                           'La forma más inteligente de empezar es la demo gratuita, disponible '
+                           'desde el 1 de diciembre de 2026 en las cuatro plataformas. Cubre un '
+                           'segmento adaptado de la historia, incluye el creador de personajes y '
+                           'tu apariencia creada se traslada al juego completo. Detectar los datos '
+                           'guardados de la demo también otorga el objeto Gafas de las Alas de la '
+                           'Libertad, y comprar el juego antes del 23 de diciembre de 2026 '
+                           'desbloquea una sudadera con capucha de las Alas de la Libertad para '
+                           'los primeros compradores. Probar antes de comprar es un hábito '
+                           'saludable en el juego moderno, el mismo espíritu que hace tan '
+                           'populares los juegos gratis online: jugar primero, decidir después.'),
+                          ('h2', 'Recepción y lo que significa para los juegos de anime'),
+                          ('p',
+                           'La recepción crítica temprana ha sido mixta a positiva, con '
+                           'puntuaciones agregadas en la parte baja de los setenta en los '
+                           'registros de mediados de diciembre. Los críticos generalmente elogian '
+                           'la ambición de adaptar la historia completa, la velocidad del '
+                           'movimiento con equipo de maniobras y el nuevo Modo Concentración, '
+                           'mientras que las críticas suelen centrarse en la ausencia de '
+                           'cooperativo, preguntas de rendimiento en algunas versiones y una '
+                           'estructura de misiones familiar. Ese debate refleja una tendencia más '
+                           'amplia en diciembre de 2026: las adaptaciones de anime ya no son '
+                           'pequeños proyectos secundarios, son lanzamientos insignia a precio '
+                           'completo que compiten con los juegos de consola y PC más grandes de la '
+                           'temporada.'),
+                          ('p',
+                           'Para los jugadores que quieren esa misma emoción en sesiones cortas '
+                           'sin descargar nada, GoPlayNova ofrece muchos juegos gratis online '
+                           'inspirados en la acción, la estrategia y la supervivencia. Defiende tu '
+                           'territorio en {game:territory-io-arena|Territory.io Arena}, pon a '
+                           'prueba tus nervios en nuestros {cat:strategy|juegos de estrategia}, o '
+                           'explora la {articles|sección de artículos} para más tendencias de '
+                           'diciembre de 2026, desde éxitos móviles hasta finales de esports.'),
+                          ('h2', 'Preguntas frecuentes sobre Attack on Titan 3'),
+                          ('h3', '¿Cuándo se lanzó Attack on Titan 3 y en qué plataformas?'),
+                          ('p',
+                           'Attack on Titan 3 se lanzó en todo el mundo el 10 de diciembre de 2026 '
+                           'para PlayStation 5, Nintendo Switch 2, Xbox Series X|S y PC a través '
+                           'de Steam. No está disponible en PS4, Xbox One ni en la Nintendo Switch '
+                           'original. Los compradores de la Edición Digital Deluxe en PS5, Xbox y '
+                           'Steam recibieron hasta 72 horas de acceso anticipado.'),
+                          ('h3', '¿Cuánto cuesta Attack on Titan 3?'),
+                          ('p',
+                           'La edición estándar cuesta 69,99 $ en Estados Unidos, 69,99 € en la '
+                           'eurozona y 54,99 £ en el Reino Unido. La Edición Digital Deluxe cuesta '
+                           '89,99 $ y añade un libro de arte, trajes, objetos de personalización y '
+                           'paquetes de equipo. Hay una demo gratuita disponible en todas las '
+                           'plataformas.'),
+                          ('h3', '¿Attack on Titan 3 es multijugador?'),
+                          ('p',
+                           'No. Attack on Titan 3 es un juego para un jugador sin cooperativo '
+                           'online ni multijugador competitivo. Sus tres capas son la campaña de '
+                           'historia completa, las Misiones de Exploración Exterior más allá de '
+                           'los muros y el Cuartel General del Regimiento para vínculos entre '
+                           'personajes y escenas extra.'),
+                          ('h3', '¿Como quién juegas en Attack on Titan 3?'),
+                          ('p',
+                           'Creas a tu propio líder de escuadrón de exploración, conocido como '
+                           'HERO, y luchas junto a Eren, Mikasa, Levi y muchos otros personajes '
+                           'del anime. La historia relata la saga completa a través de las cuatro '
+                           'temporadas, incluidos los combates contra los Nueve Titanes y enemigos '
+                           'humanos.')],
+                 'excerpt': 'Koei Tecmo y Omega Force lanzaron Attack on Titan 3 el 10 de '
+                            'diciembre de 2026 para PS5, Switch 2, Xbox Series X|S y PC, con el '
+                            'relato completo de la saga, un héroe personalizado, combates contra '
+                            'los Nueve Titanes y una demo gratuita. Esto es todo lo que los '
+                            'jugadores deben saber.',
+                 'seo_desc': 'Attack on Titan 3 se lanzó el 10 de diciembre de 2026 en PS5, Switch '
+                             '2, Xbox Series X|S y PC. Explora la historia completa, el héroe '
+                             'personalizado, el combate con equipo de maniobras, las ediciones, '
+                             'los precios, la demo gratuita y juegos gratis online para fans del '
+                             'anime.',
+                 'seo_title': 'Attack on Titan 3 diciembre 2026 — Historia completa, ediciones, '
+                              'demo y jugabilidad | GoPlayNova',
+                 'title': 'Attack on Titan 3 se lanzó en diciembre de 2026 con la historia '
+                          'completa, desde el primer muro hasta la batalla final'},
+          'fr': {'body': [('p',
+                           "Attack on Titan 3 est l'un des plus gros lancements de jeux d'anime de "
+                           'décembre 2026, avec une promesse attendue depuis des années par les '
+                           "fans : l'histoire complète dans un seul jeu. Koei Tecmo et le "
+                           "développeur Omega Force ont sorti ce titre d'action dans le monde "
+                           'entier le 10 décembre 2026 sur PlayStation 5, Nintendo Switch 2, Xbox '
+                           'Series X|S et PC via Steam, où il est aussi vendu en Europe sous le '
+                           "nom A.O.T. 3. L'édition standard coûte 69,99 $ aux États-Unis, et une "
+                           'démo gratuite est disponible sur les quatre plateformes depuis le 1er '
+                           'décembre, pour tester les combats au grappin avant de dépenser quoi '
+                           "que ce soit. Si vous aimez l'action rapide et les ennemis géants, ce "
+                           'lancement côtoie parfaitement les jeux en ligne gratuits et les '
+                           "{cat:arcade|jeux d'arcade} qui donnent envie d'une partie de plus."),
+                          ('h2', 'Le récit complet de toute la saga'),
+                          ('p',
+                           "Les précédents jeux Attack on Titan n'adaptaient qu'une partie de "
+                           "l'anime, laissant toujours la fin hors de portée. Attack on Titan 3 "
+                           'raconte au contraire toute la série, du début à la fin, à travers les '
+                           'quatre saisons, y compris les combats contre les Neuf Titans et, point '
+                           'important, les affrontements contre des ennemis humains quand le récit '
+                           'devient plus sombre et plus politique. Pour marquer le lancement, Koei '
+                           "Tecmo a aussi ajouté un tout nouveau générique d'anime créé par MAPPA, "
+                           "le studio derrière la saison finale de l'anime, donnant au jeu une "
+                           'authentique saveur télévisuelle dès les premières minutes.'),
+                          ('p',
+                           "Vous n'incarnez pas Eren Yeager. Vous créez votre propre protagoniste, "
+                           "un chef d'escouade du Bataillon d'exploration appelé HERO, et vous "
+                           'combattez aux côtés des personnages célèbres. Eren, Mikasa, Levi et '
+                           "des dizaines d'autres personnages de la série apparaissent comme "
+                           'alliés, ce qui permet au jeu de raconter les scènes connues tout en '
+                           'donnant à votre soldat créé une place personnelle. Entre les '
+                           'batailles, le quartier général du régiment permet de créer des liens '
+                           'avec ces personnages et de découvrir des histoires inédites jamais '
+                           "montrées à l'écran, une fonction pensée pour les fans de longue date "
+                           'qui veulent passer plus de temps avec les héros.'),
+                          ('h2',
+                           "Les combats à l'équipement de manœuvre, repensés pour la vitesse et le "
+                           'contrôle'),
+                          ('p',
+                           "Le cœur de la série a toujours été l'équipement de manœuvre "
+                           'tridimensionnelle, qui projette des grappins dans les murs, les arbres '
+                           'et les titans pour que les soldats se balancent dans les airs et '
+                           "tranchent la nuque d'un titan. Attack on Titan 3 conserve ce fantasme "
+                           'et ajoute de nouveaux outils. Un mode Concentration ralentit le temps '
+                           'pour viser librement une partie précise du corps et même interrompre '
+                           "la grande attaque d'un titan avant qu'elle ne touche. Les arts de "
+                           'combat sont de puissantes attaques spéciales qui consomment une '
+                           'ressource, et une ruée peut se transformer en glissade au sol qui '
+                           "tranche les pieds d'un titan en passant sous lui. Les titans les plus "
+                           'grands possèdent une jauge de rupture que vous remplissez en '
+                           'sectionnant leurs membres avant que leur nuque ne soit exposée, donc '
+                           'les combats récompensent la planification plutôt que les appuis '
+                           'aveugles sur les boutons.'),
+                          ('p',
+                           'Ce mélange de vitesse, de timing et de recherche de points faibles '
+                           "explique pourquoi les jeux d'action d'anime se traduisent si bien en "
+                           'sessions rapides sur navigateur. Les joueurs qui aiment les frappes '
+                           'précises peuvent aiguiser leurs réflexes dans {game:knife-master|Knife '
+                           'Master}, tandis que ceux qui préfèrent survivre à des vagues de '
+                           'monstres se sentiront chez eux dans {game:monster-survivors|Monster '
+                           "Survivors}, l'un des jeux en ligne gratuits les plus rejouables de "
+                           'GoPlayNova.'),
+                          ('h2', 'Trois couches de jeu, toutes en solo'),
+                          ('p',
+                           'Le jeu est construit en trois couches, toutes strictement solo. La '
+                           'couche principale est le récit complet de la série, que les critiques '
+                           'estiment généralement entre 20 et 40 heures selon la difficulté et le '
+                           'contenu secondaire accompli. La deuxième couche, les missions '
+                           "d'exploration extérieure, envoie votre escouade au-delà des murs pour "
+                           'construire des bases de ravitaillement et étendre le territoire dans '
+                           "des zones d'expédition ouvertes. La troisième est le quartier général "
+                           'du régiment, où les liens entre personnages et les scènes '
+                           'supplémentaires se déroulent entre les missions. Contrairement à '
+                           "certains épisodes précédents, il n'y a ni coopération en ligne ni "
+                           'multijoueur compétitif cette fois, une décision qui divise les fans : '
+                           "certains saluent une campagne scénarisée concentrée, d'autres "
+                           'regrettent de ne pas chasser les titans entre amis.'),
+                          ('p',
+                           "L'accessibilité a clairement été une priorité. Le jeu propose une "
+                           'difficulté réglable, une option de contrôles simplifiés pour les '
+                           "joueurs débutants en jeux d'action, une taille de texte réglable, des "
+                           "réglages de confort de caméra et d'autres options, afin que la courbe "
+                           "d'apprentissage du vol à l'équipement de manœuvre n'exclue pas les "
+                           'nouveaux venus. Le doublage est uniquement en japonais, avec des '
+                           "textes en neuf langues dont l'anglais."),
+                          ('h2', 'Éditions, prix et démo gratuite'),
+                          ('p',
+                           "L'édition standard coûte 69,99 $ dans les boutiques américaines, 69,99 "
+                           "€ dans la zone euro et 54,99 £ au Royaume-Uni. L'édition numérique "
+                           'Deluxe coûte 89,99 $ et ajoute un artbook numérique en jeu en '
+                           'japonais, des tenues pour Eren, Mikasa et Armin, sept objets de '
+                           "personnalisation, un pack d'équipement original et un pack d'objets de "
+                           'départ. Les acheteurs Deluxe sur PS5, Xbox et Steam ont aussi reçu '
+                           "jusqu'à 72 heures d'accès anticipé avant le lancement, un bonus non "
+                           "proposé sur Switch 2. Les possesseurs de l'édition standard peuvent "
+                           "acheter un pack de mise à niveau Deluxe pour 22,99 $ afin d'ajouter "
+                           "les objets plus tard. Sur Switch 2, l'édition physique est livrée sous "
+                           'forme de carte clé de jeu, tandis que la version PS5 prend en charge '
+                           'les améliorations PS5 Pro.'),
+                          ('p',
+                           'La façon la plus maligne de commencer reste la démo gratuite, '
+                           'disponible depuis le 1er décembre 2026 sur les quatre plateformes. '
+                           "Elle couvre un segment adapté de l'histoire, inclut le créateur de "
+                           'personnage, et votre apparence créée est transférée dans le jeu '
+                           'complet. La détection des données de sauvegarde de la démo offre aussi '
+                           "les lunettes des Ailes de la Liberté, et l'achat du jeu avant le 23 "
+                           'décembre 2026 débloque un sweat à capuche des Ailes de la Liberté pour '
+                           "les premiers acheteurs. Essayer avant d'acheter est une habitude saine "
+                           'dans le jeu moderne, le même esprit qui rend les jeux en ligne '
+                           "gratuits si populaires : jouer d'abord, décider ensuite."),
+                          ('h2', "Accueil critique et signification pour les jeux d'anime"),
+                          ('p',
+                           "L'accueil critique précoce a été mitigé à positif, avec des scores "
+                           'agrégés dans le bas des soixante-dix lors des relevés de mi-décembre. '
+                           "Les critiques saluent généralement l'ambition d'adapter l'histoire "
+                           "complète, la vitesse des déplacements à l'équipement de manœuvre et le "
+                           'nouveau mode Concentration, tandis que les critiques portent souvent '
+                           "sur l'absence de coopération, les questions de performance sur "
+                           'certaines versions et une structure de missions familière. Ce débat '
+                           'reflète une tendance plus large de décembre 2026 : les adaptations '
+                           "d'anime ne sont plus de petits projets annexes, ce sont des sorties "
+                           'phares au prix fort qui rivalisent avec les plus gros jeux console et '
+                           'PC de la saison.'),
+                          ('p',
+                           'Pour les joueurs qui veulent le même frisson en sessions courtes sans '
+                           'téléchargement, GoPlayNova propose de nombreux jeux en ligne gratuits '
+                           "inspirés de l'action, de la stratégie et de la survie. Défendez votre "
+                           'territoire dans {game:territory-io-arena|Territory.io Arena}, testez '
+                           'vos nerfs dans nos {cat:strategy|jeux de stratégie}, ou explorez la '
+                           "{articles|section articles} pour d'autres tendances de décembre 2026, "
+                           "des succès mobiles aux finales d'esport."),
+                          ('h2', 'Questions fréquentes sur Attack on Titan 3'),
+                          ('h3',
+                           'Quand Attack on Titan 3 est-il sorti et sur quelles plateformes ?'),
+                          ('p',
+                           'Attack on Titan 3 est sorti dans le monde entier le 10 décembre 2026 '
+                           'sur PlayStation 5, Nintendo Switch 2, Xbox Series X|S et PC via Steam. '
+                           "Il n'est pas disponible sur PS4, Xbox One ni sur la Nintendo Switch "
+                           "originale. Les acheteurs de l'édition numérique Deluxe sur PS5, Xbox "
+                           "et Steam ont reçu jusqu'à 72 heures d'accès anticipé."),
+                          ('h3', 'Combien coûte Attack on Titan 3 ?'),
+                          ('p',
+                           "L'édition standard coûte 69,99 $ aux États-Unis, 69,99 € dans la zone "
+                           "euro et 54,99 £ au Royaume-Uni. L'édition numérique Deluxe coûte 89,99 "
+                           '$ et ajoute un artbook, des tenues, des objets de personnalisation et '
+                           "des packs d'équipement. Une démo gratuite est disponible sur toutes "
+                           'les plateformes.'),
+                          ('h3', 'Attack on Titan 3 est-il multijoueur ?'),
+                          ('p',
+                           'Non. Attack on Titan 3 est un jeu solo sans coopération en ligne ni '
+                           "multijoueur compétitif. Ses trois couches sont la campagne d'histoire "
+                           "complète, les missions d'exploration extérieure au-delà des murs et le "
+                           'quartier général du régiment pour les liens entre personnages et les '
+                           'scènes supplémentaires.'),
+                          ('h3', 'Qui incarne-t-on dans Attack on Titan 3 ?'),
+                          ('p',
+                           "Vous créez votre propre chef d'escouade d'exploration, appelé HERO, et "
+                           "vous combattez aux côtés d'Eren, Mikasa, Levi et de nombreux autres "
+                           "personnages de l'anime. L'histoire raconte la saga complète à travers "
+                           'les quatre saisons, y compris les combats contre les Neuf Titans et '
+                           'les ennemis humains.')],
+                 'excerpt': 'Koei Tecmo et Omega Force ont lancé Attack on Titan 3 le 10 décembre '
+                            '2026 sur PS5, Switch 2, Xbox Series X|S et PC, avec le récit complet '
+                            'de la saga, un héros personnalisé, les combats contre les Neuf Titans '
+                            "et une démo gratuite. Voici tout ce qu'il faut savoir.",
+                 'seo_desc': 'Attack on Titan 3 est sorti le 10 décembre 2026 sur PS5, Switch 2, '
+                             "Xbox Series X|S et PC. Découvrez l'histoire complète, le héros "
+                             "personnalisé, les combats à l'équipement de manœuvre, les éditions, "
+                             'les prix, la démo gratuite et des jeux en ligne gratuits pour les '
+                             "fans d'anime.",
+                 'seo_title': 'Attack on Titan 3 décembre 2026 — Histoire complète, éditions, démo '
+                              'et gameplay | GoPlayNova',
+                 'title': "Attack on Titan 3 est sorti en décembre 2026 avec l'histoire complète, "
+                          'du premier mur à la bataille finale'},
+          'pt': {'body': [('p',
+                           'Attack on Titan 3 é um dos maiores lançamentos de jogos de anime de '
+                           'dezembro de 2026, e chega com uma promessa que os fãs esperavam há '
+                           'anos: a história completa num só jogo. A Koei Tecmo e a desenvolvedora '
+                           'Omega Force lançaram este título de ação em todo o mundo a 10 de '
+                           'dezembro de 2026 para PlayStation 5, Nintendo Switch 2, Xbox Series '
+                           'X|S e PC através do Steam, onde também é vendido na Europa com o nome '
+                           'A.O.T. 3. A edição standard custa 69,99 $ nos Estados Unidos, e uma '
+                           'demo gratuita está disponível nas quatro plataformas desde 1 de '
+                           'dezembro, para testar o combate com ganchos antes de gastar seja o que '
+                           'for. Se gostas de ação rápida e inimigos gigantes, este lançamento '
+                           'encaixa perfeitamente ao lado dos jogos grátis online e dos '
+                           '{cat:arcade|jogos arcade} que fazem voltar para mais uma partida.'),
+                          ('h2', 'Um relato completo de toda a saga'),
+                          ('p',
+                           'Os jogos anteriores de Attack on Titan adaptavam apenas parte do '
+                           'anime, o que deixava sempre o final fora de alcance. Attack on Titan '
+                           '3, pelo contrário, relata toda a série do princípio ao fim, através '
+                           'das quatro temporadas, incluindo os combates contra os Nove Titãs e, '
+                           'algo importante, o combate contra inimigos humanos quando a história '
+                           'se torna mais sombria e política. Para assinalar o lançamento, a Koei '
+                           'Tecmo também adicionou uma nova abertura de anime criada pelo MAPPA, o '
+                           'estúdio por trás da temporada final do anime, dando ao jogo uma '
+                           'autêntica sensação televisiva desde os primeiros minutos.'),
+                          ('p',
+                           'Não jogas como Eren Yeager. Em vez disso, crias o teu próprio '
+                           'protagonista, um líder de esquadrão de exploração conhecido como HERO, '
+                           'e lutas ao lado do elenco famoso. Eren, Mikasa, Levi e dezenas de '
+                           'outras personagens da série aparecem como aliados, o que permite ao '
+                           'jogo relatar cenas conhecidas enquanto o teu soldado criado tem um '
+                           'lugar pessoal dentro delas. Entre batalhas, a camada do '
+                           'Quartel-General do Regimento permite criar laços com estas personagens '
+                           'e descobrir histórias nunca contadas no ecrã, uma função pensada para '
+                           'os fãs de sempre que querem mais tempo com o elenco.'),
+                          ('h2',
+                           'Combate com equipamento de manobra, reconstruído para velocidade e '
+                           'controlo'),
+                          ('p',
+                           'O coração da série sempre foi o equipamento de manobra vertical, que '
+                           'dispara âncoras de gancho em muralhas, árvores e titãs para os '
+                           'soldados se balançarem pelo ar e cortarem a nuca de um titã. Attack on '
+                           'Titan 3 mantém essa fantasia e adiciona ferramentas novas. Um Modo '
+                           'Concentração abranda o tempo para mirares livremente uma parte '
+                           'concreta do corpo e até interromper o grande ataque de um titã antes '
+                           'de ele acertar. As Artes de Combate são ataques especiais poderosos '
+                           'que gastam um recurso, e um movimento de impulso pode transformar-se '
+                           'num deslizamento pelo chão que corta os pés de um titã ao passar por '
+                           'baixo dele. Os titãs maiores têm um medidor de rutura que enches '
+                           'cortando membros antes de as nucas ficarem expostas, por isso os '
+                           'combates recompensam o planeamento em vez de carregar em botões às '
+                           'cegas.'),
+                          ('p',
+                           'Essa mistura de velocidade, sincronização e caça a pontos fracos é '
+                           'exatamente a razão pela qual os jogos de ação de anime se traduzem tão '
+                           'bem em sessões rápidas no navegador. Os jogadores que gostam de golpes '
+                           'precisos podem afiar os reflexos em {game:knife-master|Knife Master}, '
+                           'enquanto quem prefere sobreviver a vagas de monstros se sentirá em '
+                           'casa em {game:monster-survivors|Monster Survivors}, um dos jogos '
+                           'grátis online mais rejogáveis do GoPlayNova.'),
+                          ('h2', 'Três camadas de jogo, todas para um jogador'),
+                          ('p',
+                           'O jogo é construído em três camadas, e todas são estritamente para um '
+                           'jogador. A camada principal é o relato completo da série, que os '
+                           'críticos estimam geralmente entre 20 e 40 horas conforme a dificuldade '
+                           'e quanto conteúdo secundário completares. A segunda camada, Missões de '
+                           'Exploração Exterior, envia o teu esquadrão para além das muralhas para '
+                           'construir bases de abastecimento e expandir o território em zonas de '
+                           'expedição abertas. A terceira é o Quartel-General do Regimento, onde '
+                           'se desenvolvem os laços entre personagens e cenas extra entre missões. '
+                           'Ao contrário de algumas entregas anteriores, desta vez não há '
+                           'cooperativo online nem multijogador competitivo, uma decisão que '
+                           'dividiu os fãs: uns celebram uma campanha de história concentrada, '
+                           'outros sentem falta de caçar titãs com amigos.'),
+                          ('p',
+                           'A acessibilidade foi claramente uma prioridade. O jogo oferece '
+                           'dificuldade ajustável, uma opção de controlo simplificado para '
+                           'jogadores novos em jogos de ação, tamanho de texto ajustável, '
+                           'definições de conforto da câmara e outras opções, para que a curva de '
+                           'aprendizagem acentuada do voo com equipamento de manobra não exclua os '
+                           'recém-chegados. As vozes são apenas em japonês, com texto disponível '
+                           'em nove línguas, incluindo inglês.'),
+                          ('h2', 'Edições, preços e a demo gratuita'),
+                          ('p',
+                           'A edição standard custa 69,99 $ nas lojas dos Estados Unidos, 69,99 € '
+                           'na zona euro e 54,99 £ no Reino Unido. A Edição Digital Deluxe custa '
+                           '89,99 $ e adiciona um livro de arte digital dentro do jogo em japonês, '
+                           'fatos para Eren, Mikasa e Armin, sete itens de personalização, um '
+                           'pacote de equipamento original e um pacote de itens inicial. Os '
+                           'compradores Deluxe na PS5, Xbox e Steam também receberam até 72 horas '
+                           'de acesso antecipado antes do lançamento, embora essa vantagem não '
+                           'tenha sido oferecida na Switch 2. Os proprietários da edição standard '
+                           'podem comprar um pacote de atualização Digital Deluxe por 22,99 $ para '
+                           'adicionar os itens extra mais tarde. Na Switch 2, a edição física é '
+                           'enviada como cartão-chave de jogo, enquanto a versão PS5 suporta '
+                           'melhorias da PS5 Pro.'),
+                          ('p',
+                           'A forma mais inteligente de começar é a demo gratuita, disponível '
+                           'desde 1 de dezembro de 2026 nas quatro plataformas. Cobre um segmento '
+                           'adaptado da história, inclui o criador de personagens e a tua '
+                           'aparência criada é transferida para o jogo completo. Detetar os dados '
+                           'guardados da demo também concede o item Óculos das Asas da Liberdade, '
+                           'e comprar o jogo antes de 23 de dezembro de 2026 desbloqueia um hoodie '
+                           'das Asas da Liberdade para os primeiros compradores. Experimentar '
+                           'antes de comprar é um hábito saudável no jogo moderno, o mesmo '
+                           'espírito que torna os jogos grátis online tão populares: jogar '
+                           'primeiro, decidir depois.'),
+                          ('h2', 'Receção e o que significa para os jogos de anime'),
+                          ('p',
+                           'A receção crítica inicial foi mista a positiva, com pontuações '
+                           'agregadas na parte baixa dos setenta nos registos de meados de '
+                           'dezembro. Os críticos geralmente elogiam a ambição de adaptar a '
+                           'história completa, a velocidade do movimento com equipamento de '
+                           'manobra e o novo Modo Concentração, enquanto as críticas se centram '
+                           'muitas vezes na ausência de cooperativo, questões de desempenho em '
+                           'algumas versões e uma estrutura de missões familiar. Esse debate '
+                           'reflete uma tendência mais ampla em dezembro de 2026: as adaptações de '
+                           'anime já não são pequenos projetos secundários, são lançamentos '
+                           'principais a preço completo que competem com os maiores jogos de '
+                           'consola e PC da temporada.'),
+                          ('p',
+                           'Para os jogadores que querem essa mesma emoção em sessões curtas sem '
+                           'descarregar nada, o GoPlayNova oferece muitos jogos grátis online '
+                           'inspirados em ação, estratégia e sobrevivência. Defende o teu '
+                           'território em {game:territory-io-arena|Territory.io Arena}, testa os '
+                           'teus nervos nos nossos {cat:strategy|jogos de estratégia}, ou explora '
+                           'a {articles|secção de artigos} para mais tendências de dezembro de '
+                           '2026, de sucessos mobile a finais de esports.'),
+                          ('h2', 'Perguntas frequentes sobre Attack on Titan 3'),
+                          ('h3', 'Quando foi lançado Attack on Titan 3 e em que plataformas?'),
+                          ('p',
+                           'Attack on Titan 3 foi lançado em todo o mundo a 10 de dezembro de 2026 '
+                           'para PlayStation 5, Nintendo Switch 2, Xbox Series X|S e PC através do '
+                           'Steam. Não está disponível na PS4, Xbox One nem na Nintendo Switch '
+                           'original. Os compradores da Edição Digital Deluxe na PS5, Xbox e Steam '
+                           'receberam até 72 horas de acesso antecipado.'),
+                          ('h3', 'Quanto custa Attack on Titan 3?'),
+                          ('p',
+                           'A edição standard custa 69,99 $ nos Estados Unidos, 69,99 € na zona '
+                           'euro e 54,99 £ no Reino Unido. A Edição Digital Deluxe custa 89,99 $ e '
+                           'adiciona um livro de arte, fatos, itens de personalização e pacotes de '
+                           'equipamento. Há uma demo gratuita disponível em todas as plataformas.'),
+                          ('h3', 'Attack on Titan 3 é multijogador?'),
+                          ('p',
+                           'Não. Attack on Titan 3 é um jogo para um jogador sem cooperativo '
+                           'online nem multijogador competitivo. As suas três camadas são a '
+                           'campanha de história completa, as Missões de Exploração Exterior para '
+                           'além das muralhas e o Quartel-General do Regimento para laços entre '
+                           'personagens e cenas extra.'),
+                          ('h3', 'Como quem jogas em Attack on Titan 3?'),
+                          ('p',
+                           'Crias o teu próprio líder de esquadrão de exploração, conhecido como '
+                           'HERO, e lutas ao lado de Eren, Mikasa, Levi e muitas outras '
+                           'personagens do anime. A história relata a saga completa através das '
+                           'quatro temporadas, incluindo os combates contra os Nove Titãs e '
+                           'inimigos humanos.')],
+                 'excerpt': 'A Koei Tecmo e a Omega Force lançaram Attack on Titan 3 a 10 de '
+                            'dezembro de 2026 para PS5, Switch 2, Xbox Series X|S e PC, com o '
+                            'relato completo da saga, um herói personalizado, combates contra os '
+                            'Nove Titãs e uma demo gratuita. Eis tudo o que os jogadores precisam '
+                            'de saber.',
+                 'seo_desc': 'Attack on Titan 3 foi lançado a 10 de dezembro de 2026 na PS5, '
+                             'Switch 2, Xbox Series X|S e PC. Explora a história completa, o herói '
+                             'personalizado, o combate com equipamento de manobra, as edições, os '
+                             'preços, a demo gratuita e jogos grátis online para fãs de anime.',
+                 'seo_title': 'Attack on Titan 3 dezembro 2026 — História completa, edições, demo '
+                              'e jogabilidade | GoPlayNova',
+                 'title': 'Attack on Titan 3 foi lançado em dezembro de 2026 com a história '
+                          'completa, da primeira muralha à batalha final'}},
+ 'inline': 'attack-on-titan-3-scout-art.webp',
+ 'inline_alt': {'ar': 'رسم توضيحي لجندي استطلاع بعباءة يحلّق بأسلاك خطافية فوق مدينة مسوّرة عند '
+                      'الغروب، وظلال عمالقة ضخمة خلف السور',
+                'en': 'Illustration of a cloaked scout soaring on grappling cables above a walled '
+                      'city at sunset, giant titan silhouettes beyond the wall',
+                'es': 'Ilustración de un explorador con capa volando con cables de gancho sobre '
+                      'una ciudad amurallada al atardecer, siluetas de titanes gigantes tras el '
+                      'muro',
+                'fr': "Illustration d'un éclaireur en cape volant sur des câbles grappins "
+                      "au-dessus d'une ville fortifiée au coucher du soleil, silhouettes de titans "
+                      'géants derrière le mur',
+                'pt': 'Ilustração de um explorador de capa a voar com cabos de gancho sobre uma '
+                      'cidade muralhada ao pôr do sol, silhuetas de titãs gigantes além da '
+                      'muralha'},
+ 'inline_kind': 'generated',
+ 'related': ['monster-survivors', 'knife-master', 'escape-room-mysteries', 'territory-io-arena'],
+ 'slug': 'attack-on-titan-3-december-2026-complete-story'},
+{'slug': 'dragon-quest-monsters-withered-world-december-2026-500-monsters',
  'date': '2026-12-19',
  'hero': 'dragon-quest-monsters-withered-world-art.webp',
  'hero_kind': 'generated',
