@@ -15,7 +15,782 @@
 # Body blocks: ("h2", text) / ("p", text). Inline internal links:
 #   {game:<slug>|<label>}  {cat:<slug>|<label>}  {articles|<label>}
 # Arabic copy is Fusha (owner order). No invented statistics or fake news.
-ARTICLES = [
+ARTICLES = [{'slug': 'dragon-quest-monsters-withered-world-december-2026-500-monsters',
+ 'date': '2026-12-19',
+ 'hero': 'dragon-quest-monsters-withered-world-art.webp',
+ 'hero_kind': 'generated',
+ 'inline': 'dragon-quest-monsters-withered-world-forest-path-photo.webp',
+ 'inline_kind': 'real',
+ 'inline_alt': {'en': 'A stone pathway descending through a dense green forest toward mist-covered '
+                      'hills',
+                'ar': 'ممر حجري ينحدر عبر غابة خضراء كثيفة نحو تلال تغطيها الضباب',
+                'fr': 'Un chemin de pierre descendant à travers une forêt verte dense vers des '
+                      'collines couvertes de brume',
+                'es': 'Un sendero de piedra que desciende por un denso bosque verde hacia colinas '
+                      'cubiertas de niebla',
+                'pt': 'Um caminho de pedra a descer por uma floresta verde densa em direção a '
+                      'colinas cobertas de névoa'},
+ 'related': ['monster-survivors', 'hidden-treasure', 'mahjong-garden', 'jewel-quest'],
+ 'i18n': {'en': {'title': 'Dragon Quest Monsters: The Withered World Brings More Than 500 Monsters '
+                          'to December 2026',
+                 'excerpt': 'Square Enix launched Dragon Quest Monsters: The Withered World on 3 '
+                            'December 2026 with more than 500 monsters to recruit, deep synthesis, '
+                            'four-monster parties and online joint battles. Here is why '
+                            'monster-collecting RPGs are surging this month.',
+                 'seo_title': 'Dragon Quest Monsters: The Withered World — 500+ Monsters, '
+                              'Synthesis and Online Battles | GoPlayNova',
+                 'seo_desc': 'Dragon Quest Monsters: The Withered World launched 3 December 2026 '
+                             'on PS5, Switch 2, Switch, Xbox Series X|S and PC. Explore 500+ '
+                             'monsters, synthesis, party building and free online games for '
+                             'monster fans.',
+                 'body': [('p',
+                           'Monster-collecting RPGs are having a powerful December, and Dragon '
+                           'Quest Monsters: The Withered World sits right at the centre of the '
+                           'trend. Square Enix launched the game on 3 December 2026 for '
+                           'PlayStation 5, Nintendo Switch 2, Nintendo Switch, Xbox Series X|S and '
+                           'PC via Steam and Windows, with a reported United States price of '
+                           '$59.99. Its promise is easy to understand yet hard to exhaust: travel '
+                           'with Bianca and Nera, befriend more than 500 monsters, build a party '
+                           'that reflects your own strategy, then combine monsters through '
+                           'synthesis to create stronger companions. If you love collecting, '
+                           'planning and gradual discovery, this is exactly the kind of release '
+                           'that can occupy an entire winter. Players who prefer shorter sessions '
+                           'can also enjoy {game:monster-survivors|monster action in free online '
+                           'games} between longer adventures.'),
+                          ('h2', 'Bianca, Nera and a journey through the Witherwood'),
+                          ('p',
+                           'The story gives the collecting a personal purpose. Bianca and Nera, '
+                           'first seen in Dragon Quest V: Hand of the Heavenly Bride, are the dual '
+                           'protagonists of The Withered World. When both of their fathers fall '
+                           'ill, the two set out through the Witherwood in search of the fabled '
+                           'leaves of life. For newcomers, the premise needs no complicated '
+                           'explanation. Two friends, a dangerous forest, a rumoured cure and '
+                           'hundreds of monsters waiting beyond the trees are enough to start the '
+                           'journey.'),
+                          ('p',
+                           'That structure also suits the rhythm of a monster RPG. You explore, '
+                           'meet unfamiliar creatures, test your party in battle and decide which '
+                           'monsters deserve a permanent place beside you. The free demo, '
+                           'available on all platforms and covering the first chapter, makes that '
+                           'opening rhythm easier to sample before committing to the full game. It '
+                           'is a sensible way to discover whether you prefer direct orders in '
+                           'battle, broader tactics, or a mixture of both approaches as your team '
+                           'grows more specialised.'),
+                          ('h2', 'More than 500 monsters, but recruiting is only the beginning'),
+                          ('p',
+                           'The headline number is impressive: more than 500 monsters, mixing new '
+                           'faces with familiar ones. Yet the interesting question is not simply '
+                           'how many creatures exist, but how many meaningful choices they create. '
+                           'Monsters do the fighting while the player issues orders or sets '
+                           'tactics, so your role is closer to a coach and strategist than a lone '
+                           'hero swinging a weapon. A monster that looks weak at first may learn '
+                           'valuable spells, develop useful traits or fit perfectly beside '
+                           'partners whose strengths cover its weaknesses. Recruiting adds another '
+                           'layer.'),
+                          ('p',
+                           'Party building turns that roster into a genuine strategy puzzle. You '
+                           'can field up to four active monsters with four more in reserve, '
+                           'swapping freely as circumstances change. Monsters belong to eight '
+                           'families, including slimes and dragons, and they carry ranks from G to '
+                           'X. Personality affects growth, so two monsters of the same kind may '
+                           'not develop in exactly the same way. That combination of family, rank, '
+                           'size, personality, spells and abilities is what separates a deep '
+                           'collecting game from a simple checklist. Fans of thoughtful planning '
+                           'may also enjoy our {cat:strategy|strategy games} while designing their '
+                           'next team.'),
+                          ('h2', 'Synthesis makes breeding the heart of long-term play'),
+                          ('p',
+                           'Synthesis is where The Withered World asks players to think beyond '
+                           'catching everything in sight. Combine two monsters that have reached '
+                           'at least level 10 and they produce a new child monster, while the '
+                           'parents disappear. The child begins again at level 1, inherits talents '
+                           'and can become stronger than either parent. Some monsters can only be '
+                           'obtained through synthesis, which turns experimentation into a central '
+                           'route to discovery rather than an optional side activity. That risk is '
+                           'precisely what makes a successful synthesis feel earned.'),
+                          ('p',
+                           'This is also where the December trend becomes clear. Modern '
+                           'monster-collecting players increasingly want systems that reward '
+                           'knowledge, patience and long-term planning, not only rare encounters. '
+                           'Synthesis encourages you to study families, ranks and talents, keep '
+                           'promising parents instead of discarding them, and plan several '
+                           'generations ahead. A monster is simultaneously a battler, a future '
+                           'parent and a container of inherited possibilities. When exploration, '
+                           'recovery and creation connect smoothly, experimentation feels inviting '
+                           'rather than punishing.'),
+                          ('h2', "Wrangler's Spirit, online battles and reasons to return daily"),
+                          ('p',
+                           'Bianca and Nera are more than guides standing behind their monsters. '
+                           "Each can use Wrangler's Spirit once per battle, and their effects "
+                           'encourage different timing. Bianca heals HP and boosts attack, making '
+                           'her spirit a natural choice when the party needs both recovery and a '
+                           'decisive push. Nera restores MP and raises defense, which suits longer '
+                           'battles where spellcasting and survival matter. Because the ability is '
+                           'limited to once per battle, choosing the right moment becomes part of '
+                           'the tactical decision. Small choices like that keep even familiar '
+                           'encounters tense.'),
+                          ('p',
+                           'Online features unlock after progressing through the adventure, adding '
+                           'cross-platform play and Online Joint Battles in which players team up '
+                           'against giant monsters. Daily quests and special events give '
+                           'collectors fresh reasons to return, test new combinations and refine '
+                           'parties beyond the main story. That matters because a roster of more '
+                           'than 500 monsters only reaches its full value when there are varied '
+                           'challenges for different builds. A team designed for exploration may '
+                           'need different healing, defense or spell coverage against a giant '
+                           'opponent.'),
+                          ('h2', 'What free online games players can enjoy right now'),
+                          ('p',
+                           'Not every monster fan wants a long console or PC campaign every day, '
+                           'and that is where free online games fit naturally beside a major '
+                           'release. Short browser sessions can deliver the same pleasures in '
+                           'miniature: spotting patterns, collecting rewards, solving a board and '
+                           'improving a score one attempt at a time. On GoPlayNova, '
+                           '{game:hidden-treasure|Hidden Treasure} offers discovery and careful '
+                           'observation, while {game:mahjong-garden|Mahjong Garden} turns matching '
+                           'tiles into a calm test of planning. If you enjoy building '
+                           'combinations, our {cat:puzzle|puzzle games} provide plenty of quick '
+                           'challenges that need no download and work well on a phone or '
+                           'computer.'),
+                          ('p',
+                           'The larger lesson from The Withered World is that collecting works '
+                           'best when every addition changes what you can do next. A new monster '
+                           'can alter your formation, open a synthesis path, cover a weakness or '
+                           'inspire an entirely different strategy. December 2026 has reminded '
+                           'players that depth and accessibility do not have to oppose each other: '
+                           'a free first-chapter demo invites curiosity, while synthesis, '
+                           'personalities, reserves and online joint battles reward those who '
+                           'stay. You can follow more releases and trends in our {articles|gaming '
+                           'articles} as the season continues.'),
+                          ('h2', 'Frequently asked questions'),
+                          ('p',
+                           'When did Dragon Quest Monsters: The Withered World launch, and on '
+                           'which platforms? It launched on 3 December 2026 for PlayStation 5, '
+                           'Nintendo Switch 2, Nintendo Switch, Xbox Series X|S and PC via Steam '
+                           'and Windows. A free demo covering the first chapter is available on '
+                           'all platforms.'),
+                          ('p',
+                           'How many monsters can you recruit? There are more than 500 monsters, '
+                           'including new and familiar creatures. You can befriend and recruit '
+                           'them, level them up, teach them spells and abilities, and organise '
+                           'them into four active party members plus four reserves.'),
+                          ('p',
+                           'How does synthesis work? Two monsters that have reached level 10 can '
+                           'be combined into a new child monster. The parents disappear, the child '
+                           'starts at level 1 and inherits talents, and some monsters are '
+                           'obtainable only through synthesis.'),
+                          ('p',
+                           'Does the game have online play? Yes. After progressing, online '
+                           'features unlock with cross-platform play, Online Joint Battles against '
+                           'giant monsters, daily quests and special events, giving players new '
+                           'challenges for the parties they have built.')]},
+          'ar': {'title': 'Dragon Quest Monsters: The Withered World تجلب أكثر من 500 وحش في '
+                          'ديسمبر 2026',
+                 'excerpt': 'أطلقت Square Enix لعبة Dragon Quest Monsters: The Withered World في 3 '
+                            'ديسمبر 2026 مع أكثر من 500 وحش للاستقطاب، ونظام تركيب عميق، وفريق من '
+                            'أربعة وحوش، ومعارك مشتركة عبر الإنترنت. إليك سبب ازدهار ألعاب تقمص '
+                            'الأدوار القائمة على جمع الوحوش هذا الشهر.',
+                 'seo_title': 'Dragon Quest Monsters: The Withered World — أكثر من 500 وحش وتركيب '
+                              'ومعارك عبر الإنترنت | GoPlayNova',
+                 'seo_desc': 'صدرت Dragon Quest Monsters: The Withered World في 3 ديسمبر 2026 على '
+                             'PS5 وSwitch 2 وSwitch وXbox Series X|S والحاسوب. اكتشف أكثر من 500 '
+                             'وحش ونظام التركيب وبناء الفريق وألعابًا مجانية أونلاين لعشاق الوحوش.',
+                 'body': [('p',
+                           'تشهد ألعاب تقمص الأدوار القائمة على جمع الوحوش شهر ديسمبر قويًا، وتقف '
+                           'لعبة Dragon Quest Monsters: The Withered World في قلب هذا التوجه. '
+                           'أطلقت Square Enix اللعبة في 3 ديسمبر 2026 على PlayStation 5 وNintendo '
+                           'Switch 2 وNintendo Switch وXbox Series X|S والحاسوب عبر Steam '
+                           'وWindows، بسعر مُبلَّغ عنه في الولايات المتحدة يبلغ 59.99 دولارًا. '
+                           'وعدها سهل الفهم لكنه صعب الاستنفاد: سافر مع Bianca وNera، وصادق أكثر '
+                           'من 500 وحش، وابنِ فريقًا يعكس استراتيجيتك الخاصة، ثم ادمج الوحوش عبر '
+                           'التركيب لصنع رفاق أقوى. إذا كنت تحب الجمع والتخطيط والاكتشاف التدريجي، '
+                           'فهذا إصدار قادر على ملء شتاء كامل. ويمكن لمن يفضل جلسات أقصر الاستمتاع '
+                           'أيضًا بـ{game:monster-survivors|أكشن الوحوش في ألعاب مجانية أونلاين} '
+                           'بين المغامرات الطويلة.'),
+                          ('h2', 'Bianca وNera ورحلة عبر غابة Witherwood'),
+                          ('p',
+                           'تمنح القصة عملية الجمع هدفًا شخصيًا. Bianca وNera، اللتان ظهرتا أول '
+                           'مرة في Dragon Quest V: Hand of the Heavenly Bride، هما البطلتان '
+                           'الرئيسيتان في The Withered World. هذا الهدف البسيط والمؤثر يؤطر كل '
+                           'رحلة استكشاف: فكل منطقة جديدة ليست مجرد مكان آخر لملء قائمة، بل خطوة '
+                           'أخرى نحو مساعدة عائلتيهما. وبالنسبة إلى محبي Dragon Quest القدامى، فإن '
+                           'رؤية Bianca وNera تقودان مغامرتهما الخاصة تضيف إحساسًا مرحبًا به '
+                           'بالاستمرارية. أما اللاعبون الجدد فلن يحتاجوا إلى شرح معقد؛ صديقتان '
+                           'وغابة خطيرة وعلاج مشاع عنه ومئات الوحوش بانتظارهما خلف الأشجار تكفي '
+                           'لبدء الرحلة.'),
+                          ('p',
+                           'يناسب هذا البناء أيضًا إيقاع لعبة جمع الوحوش. تستكشف، وتلتقي مخلوقات '
+                           'غير مألوفة، وتختبر فريقك في المعركة، وتقرر أي الوحوش يستحق مكانًا '
+                           'دائمًا إلى جانبك. ويظهر التقدم بعدة طرق في آن واحد: تتقدم القصة، '
+                           'وترتفع مستويات رفاقك ويتعلمون تعاويذ وقدرات جديدة، وتتحول مجموعتك '
+                           'تدريجيًا إلى صندوق أدوات لا إلى رف جوائز. أما النسخة التجريبية '
+                           'المجانية، المتاحة على جميع المنصات وتغطي الفصل الأول، فتجعل تجربة هذا '
+                           'الإيقاع الافتتاحي أسهل قبل الالتزام باللعبة الكاملة. إنها طريقة مناسبة '
+                           'لاكتشاف ما إذا كنت تفضل الأوامر المباشرة في المعركة، أو التكتيكات '
+                           'الأوسع، أو مزيجًا من الأسلوبين مع ازدياد تخصص فريقك.'),
+                          ('h2', 'أكثر من 500 وحش، لكن الاستقطاب مجرد بداية'),
+                          ('p',
+                           'الرقم الرئيسي مثير للإعجاب: أكثر من 500 وحش، يمزج وجوهًا جديدة بأخرى '
+                           'مألوفة. غير أن السؤال الأهم ليس عدد المخلوقات فحسب، بل عدد الخيارات '
+                           'ذات المعنى التي تخلقها. الوحوش هي التي تقاتل بينما يصدر اللاعب الأوامر '
+                           'أو يضع التكتيكات، لذا فإن دورك أقرب إلى مدرب وخبير استراتيجي منه إلى '
+                           'بطل وحيد يلوح بسلاحه. وقد يتعلم وحش يبدو ضعيفًا في البداية تعاويذ '
+                           'قيمة، أو يطور سمات مفيدة، أو يناسب تمامًا شركاء تغطي قوتهم نقاط ضعفه. '
+                           'ويضيف الاستقطاب طبقة أخرى؛ فقد تطلب الوحوش المهزومة الانضمام إليك، '
+                           'ويمكن للأدوات واستعراض القوة رفع فرصك، كما يمنح الاستكشاف خارج المعركة '
+                           'اللاعبين الصبورين طريقًا آخر لتوسيع القائمة.'),
+                          ('p',
+                           'يحول بناء الفريق تلك القائمة إلى لغز استراتيجي حقيقي. يمكنك إشراك ما '
+                           'يصل إلى أربعة وحوش نشطة مع أربعة أخرى في الاحتياط، والتبديل بينهم '
+                           'بحرية مع تغير الظروف. تنتمي الوحوش إلى ثماني عائلات، منها السلايم '
+                           'والتنانين، وتحمل رتبًا من G إلى X. والحجم مهم أيضًا؛ فهناك وحوش صغيرة '
+                           'وكبيرة، ويشغل الوحش الكبير خانتين في الفريق مقابل سمات وإجراءات أكثر. '
+                           'وتؤثر الشخصية في النمو، لذا قد لا يتطور وحشان من النوع نفسه بالطريقة '
+                           'ذاتها تمامًا. وقد يستمتع محبو التخطيط المتأني أيضًا '
+                           'بـ{cat:strategy|ألعاب الاستراتيجية} لدينا أثناء تصميم فريقهم التالي.'),
+                          ('h2', 'التركيب يجعل التربية قلب اللعب طويل الأمد'),
+                          ('p',
+                           'التركيب هو المكان الذي تطلب فيه The Withered World من اللاعبين التفكير '
+                           'أبعد من اصطياد كل ما يرونه. ادمج وحشين بلغا المستوى 10 على الأقل '
+                           'فينتجان وحشًا طفلًا جديدًا، بينما يختفي الوالدان. يبدأ الطفل من جديد '
+                           'عند المستوى 1، ويرث المواهب، ويمكن أن يصبح أقوى من أي من والديه. وبعض '
+                           'الوحوش لا يمكن الحصول عليها إلا عبر التركيب، مما يحول التجريب إلى طريق '
+                           'مركزي للاكتشاف لا نشاطًا جانبيًا اختياريًا. ولكل قرار ثمن: تتخلى عن '
+                           'رفيقين متطورين، وتستثمر وقتًا في تربية الطفل، وتثق بأن التركيبة '
+                           'الموروثة ستبرر التضحية. وهذا الخطر بالضبط هو ما يجعل التركيب الناجح '
+                           'يبدو مستحقًا.'),
+                          ('p',
+                           'هنا أيضًا يتضح توجه ديسمبر. يريد لاعبو جمع الوحوش المعاصرون على نحو '
+                           'متزايد أنظمة تكافئ المعرفة والصبر والتخطيط طويل الأمد، لا اللقاءات '
+                           'النادرة فقط. يشجعك التركيب على دراسة العائلات والرتب والمواهب، '
+                           'والاحتفاظ بالوالدين الواعدين بدل التخلص منهما، والتخطيط لعدة أجيال '
+                           'مقبلة. فالوحش في الوقت نفسه مقاتل ووالد مستقبلي وحاوٍ لإمكانات موروثة. '
+                           'وتدعم جذور الخلق Roots of Creation هذه الحلقة بعد إحيائها بعلبة '
+                           'Waterwing Can، إذ توفر السفر السريع والعلاج وتعديل الفريق والتركيب '
+                           'وتغيير وقت اليوم من مركز مهم واحد. وعندما يتصل الاستكشاف والتعافي '
+                           'والإنشاء بسلاسة، يبدو التجريب دعوة مفتوحة لا عقابًا.'),
+                          ('h2', 'روح المروض والمعارك عبر الإنترنت وأسباب للعودة يوميًا'),
+                          ('p',
+                           'Bianca وNera أكثر من مرشدتين تقفان خلف وحوشهما. تستطيع كل منهما '
+                           "استخدام روح المروض Wrangler's Spirit مرة واحدة في كل معركة، وتشجع "
+                           'تأثيراتهما على توقيت مختلف. أما Nera فتستعيد نقاط السحر MP وترفع '
+                           'الدفاع، وهو ما يناسب المعارك الأطول حيث يهم إلقاء التعاويذ والبقاء. '
+                           'ولأن القدرة محدودة بمرة واحدة في المعركة، يصبح اختيار اللحظة المناسبة '
+                           'جزءًا من القرار التكتيكي. هل تنفقها مبكرًا لفرض السيطرة، أم تحتفظ بها '
+                           'للدور الذي يهدد فيه عدو قوي بهدم تشكيلتك المدروسة؟ خيارات صغيرة كهذه '
+                           'تبقي حتى المواجهات المألوفة مشوقة.'),
+                          ('p',
+                           'تُفتح ميزات الإنترنت بعد التقدم في المغامرة، مضيفة اللعب عبر المنصات '
+                           'ومعارك Online Joint Battles المشتركة التي يتعاون فيها اللاعبون ضد وحوش '
+                           'عملاقة. وتمنح المهام اليومية والفعاليات الخاصة جامعي الوحوش أسبابًا '
+                           'جديدة للعودة واختبار تركيبات جديدة وصقل فرقهم خارج القصة الرئيسية. '
+                           'وهذا مهم لأن قائمة تضم أكثر من 500 وحش لا تبلغ قيمتها الكاملة إلا '
+                           'بوجود تحديات متنوعة لبنى مختلفة. فقد يحتاج فريق مصمم للاستكشاف إلى '
+                           'علاج أو دفاع أو تغطية تعاويذ مختلفة أمام خصم عملاق. كما تتيح المعارك '
+                           'التعاونية للاعبين التعلم من خيارات بعضهم بعضًا؛ فقد يكشف وحش شريك غير '
+                           'معتاد عن مسار تركيب أو فكرة تكتيكية لم تخطر ببالك قط.'),
+                          ('h2', 'ما يمكن لاعبي الألعاب المجانية أونلاين الاستمتاع به الآن'),
+                          ('p',
+                           'لا يريد كل محب للوحوش حملة طويلة على منصة ألعاب أو حاسوب كل يوم، وهنا '
+                           'تناسب ألعاب مجانية أونلاين موقعها الطبيعي بجانب إصدار كبير. تستطيع '
+                           'جلسات المتصفح القصيرة تقديم المتع نفسها بصورة مصغرة: رصد الأنماط، وجمع '
+                           'المكافآت، وحل لوحة، وتحسين نتيجة محاولة بعد أخرى. في GoPlayNova، تقدم '
+                           '{game:hidden-treasure|Hidden Treasure} الاكتشاف والملاحظة الدقيقة، '
+                           'بينما تحول {game:mahjong-garden|Mahjong Garden} مطابقة البلاطات إلى '
+                           'اختبار هادئ للتخطيط. وإذا كنت تستمتع ببناء التركيبات، فإن '
+                           '{cat:puzzle|ألعاب الألغاز} لدينا توفر تحديات سريعة كثيرة لا تحتاج إلى '
+                           'تنزيل وتعمل جيدًا على الهاتف أو الحاسوب.'),
+                          ('p',
+                           'الدرس الأكبر من The Withered World هو أن الجمع يعمل بأفضل صورة عندما '
+                           'تغير كل إضافة ما يمكنك فعله بعد ذلك. فقد يغير وحش جديد تشكيلتك، أو '
+                           'يفتح مسار تركيب، أو يغطي نقطة ضعف، أو يلهم استراتيجية مختلفة تمامًا. '
+                           'لقد ذكر ديسمبر 2026 اللاعبين بأن العمق وسهولة الوصول لا يتعارضان '
+                           'بالضرورة: فنسخة تجريبية مجانية للفصل الأول تدعو إلى الفضول، بينما '
+                           'يكافئ التركيب والشخصيات والاحتياطيون والمعارك المشتركة عبر الإنترنت من '
+                           'يبقون. يمكنك متابعة مزيد من الإصدارات والتوجهات في {articles|مقالات '
+                           'الألعاب} لدينا مع استمرار الموسم.'),
+                          ('h2', 'الأسئلة الشائعة'),
+                          ('p',
+                           'متى صدرت Dragon Quest Monsters: The Withered World وعلى أي منصات؟ صدرت '
+                           'في 3 ديسمبر 2026 على PlayStation 5 وNintendo Switch 2 وNintendo Switch '
+                           'وXbox Series X|S والحاسوب عبر Steam وWindows. وتتوفر نسخة تجريبية '
+                           'مجانية تغطي الفصل الأول على جميع المنصات.'),
+                          ('p',
+                           'كم عدد الوحوش التي يمكنك استقطابها؟ هناك أكثر من 500 وحش، تشمل مخلوقات '
+                           'جديدة ومألوفة. يمكنك مصادقتها واستقطابها ورفع مستوياتها وتعليمها '
+                           'التعاويذ والقدرات وتنظيمها في أربعة أعضاء نشطين في الفريق إضافة إلى '
+                           'أربعة احتياطيين.'),
+                          ('p',
+                           'كيف يعمل التركيب؟ يمكن دمج وحشين بلغا المستوى 10 في وحش طفل جديد. '
+                           'يختفي الوالدان، ويبدأ الطفل عند المستوى 1 ويرث المواهب، وبعض الوحوش لا '
+                           'يمكن الحصول عليها إلا عبر التركيب.'),
+                          ('p',
+                           'هل تحتوي اللعبة على لعب عبر الإنترنت؟ نعم. بعد التقدم تُفتح ميزات '
+                           'الإنترنت مع اللعب عبر المنصات ومعارك Online Joint Battles ضد وحوش '
+                           'عملاقة ومهام يومية وفعاليات خاصة، مما يمنح اللاعبين تحديات جديدة للفرق '
+                           'التي بنوها.')]},
+          'fr': {'title': 'Dragon Quest Monsters: The Withered World apporte plus de 500 monstres '
+                          'en décembre 2026',
+                 'excerpt': 'Square Enix a lancé Dragon Quest Monsters: The Withered World le 3 '
+                            'décembre 2026 avec plus de 500 monstres à recruter, une synthèse '
+                            'profonde, des équipes de quatre monstres et des batailles communes en '
+                            'ligne. Voici pourquoi les RPG de collection de monstres explosent ce '
+                            'mois-ci.',
+                 'seo_title': 'Dragon Quest Monsters: The Withered World — plus de 500 monstres, '
+                              'synthèse et batailles en ligne | GoPlayNova',
+                 'seo_desc': 'Dragon Quest Monsters: The Withered World est sorti le 3 décembre '
+                             '2026 sur PS5, Switch 2, Switch, Xbox Series X|S et PC. Découvrez '
+                             "plus de 500 monstres, la synthèse, la création d'équipe et des jeux "
+                             'en ligne gratuits pour les fans de monstres.',
+                 'body': [('p',
+                           'Les RPG de collection de monstres vivent un mois de décembre puissant, '
+                           'et Dragon Quest Monsters: The Withered World se trouve au cœur de '
+                           'cette tendance. Square Enix a lancé le jeu le 3 décembre 2026 sur '
+                           'PlayStation 5, Nintendo Switch 2, Nintendo Switch, Xbox Series X|S et '
+                           'PC via Steam et Windows, avec un prix américain rapporté de 59,99 '
+                           'dollars. Sa promesse est facile à comprendre mais difficile à épuiser '
+                           ": voyagez avec Bianca et Nera, liez-vous d'amitié avec plus de 500 "
+                           'monstres, construisez une équipe qui reflète votre propre stratégie, '
+                           'puis combinez les monstres par synthèse pour créer des compagnons plus '
+                           'forts. Si vous aimez collectionner, planifier et découvrir '
+                           "progressivement, c'est exactement le genre de sortie qui peut occuper "
+                           'tout un hiver. Les joueurs qui préfèrent des sessions plus courtes '
+                           "peuvent aussi profiter de {game:monster-survivors|l'action de monstres "
+                           'dans des jeux en ligne gratuits} entre deux longues aventures.'),
+                          ('h2', 'Bianca, Nera et un voyage à travers la Witherwood'),
+                          ('p',
+                           "L'histoire donne à la collection un objectif personnel. Lorsque leurs "
+                           'deux pères tombent malades, elles partent à travers la Witherwood à la '
+                           'recherche des légendaires feuilles de vie. Pour les fans de longue '
+                           'date de Dragon Quest, voir Bianca et Nera mener leur propre aventure '
+                           'apporte un sentiment de continuité bienvenu. Pour les nouveaux venus, '
+                           'le point de départ ne demande aucune explication compliquée. Deux '
+                           'amies, une forêt dangereuse, un remède dont on parle et des centaines '
+                           'de monstres derrière les arbres suffisent à lancer le voyage.'),
+                          ('p',
+                           "Cette structure convient aussi au rythme d'un RPG de monstres. La "
+                           "progression se voit de plusieurs façons à la fois : l'histoire avance, "
+                           'vos compagnons gagnent des niveaux et apprennent de nouveaux sorts et '
+                           'capacités, et votre collection devient peu à peu une boîte à outils '
+                           "plutôt qu'une étagère à trophées. La démo gratuite, disponible sur "
+                           'toutes les plateformes et couvrant le premier chapitre, permet de '
+                           "goûter ce rythme d'ouverture avant de s'engager dans le jeu complet."),
+                          ('h2', "Plus de 500 monstres, mais le recrutement n'est qu'un début"),
+                          ('p',
+                           'Le chiffre principal impressionne : plus de 500 monstres, mêlant '
+                           'nouveaux visages et créatures familières. Pourtant, la question '
+                           "intéressante n'est pas seulement de savoir combien de créatures "
+                           'existent, mais combien de choix significatifs elles créent. Un monstre '
+                           'faible en apparence peut apprendre des sorts précieux, développer des '
+                           "traits utiles ou s'intégrer parfaitement à des partenaires dont les "
+                           'forces couvrent ses faiblesses. Le recrutement ajoute une autre '
+                           'couche.'),
+                          ('p',
+                           "La création d'équipe transforme cet effectif en véritable casse-tête "
+                           "stratégique. Vous pouvez aligner jusqu'à quatre monstres actifs et "
+                           'quatre autres en réserve, en échangeant librement selon les '
+                           'circonstances. Les monstres appartiennent à huit familles, dont les '
+                           'slimes et les dragons, et portent des rangs de G à X. La personnalité '
+                           'influence la croissance, si bien que deux monstres du même type '
+                           'peuvent ne pas évoluer exactement de la même manière. Les amateurs de '
+                           'planification réfléchie apprécieront aussi nos {cat:strategy|jeux de '
+                           "stratégie} pendant qu'ils conçoivent leur prochaine équipe."),
+                          ('h2', "La synthèse fait de l'élevage le cœur du jeu à long terme"),
+                          ('p',
+                           'La synthèse est le moment où The Withered World demande aux joueurs de '
+                           'penser au-delà de la capture de tout ce qui bouge. Combinez deux '
+                           'monstres ayant atteint au moins le niveau 10 et ils produisent un '
+                           "nouveau monstre enfant, tandis que les parents disparaissent. L'enfant "
+                           'recommence au niveau 1, hérite de talents et peut devenir plus fort '
+                           'que chacun de ses parents. Certains monstres ne peuvent être obtenus '
+                           "que par synthèse, ce qui transforme l'expérimentation en voie centrale "
+                           "de découverte plutôt qu'en activité secondaire facultative. C'est "
+                           'précisément ce risque qui rend une synthèse réussie si gratifiante.'),
+                          ('p',
+                           "C'est aussi là que la tendance de décembre devient claire. La synthèse "
+                           'vous encourage à étudier les familles, les rangs et les talents, à '
+                           'garder les parents prometteurs au lieu de les écarter, et à planifier '
+                           "plusieurs générations à l'avance. Un monstre est à la fois un "
+                           'combattant, un futur parent et un réservoir de possibilités héritées. '
+                           'Quand exploration, récupération et création se connectent en douceur, '
+                           "l'expérimentation semble invitante plutôt que punitive."),
+                          ('h2',
+                           "Wrangler's Spirit, batailles en ligne et raisons de revenir chaque "
+                           'jour'),
+                          ('p',
+                           'Bianca et Nera sont bien plus que des guides debout derrière leurs '
+                           "monstres. Chacune peut utiliser Wrangler's Spirit une fois par "
+                           'bataille, et leurs effets encouragent des moments différents. Nera '
+                           'restaure les PM et augmente la défense, ce qui convient aux batailles '
+                           'plus longues où les sorts et la survie comptent. Comme la capacité est '
+                           'limitée à une fois par bataille, choisir le bon moment fait partie de '
+                           'la décision tactique. De petits choix comme celui-ci gardent même les '
+                           'rencontres familières sous tension.'),
+                          ('p',
+                           'Les fonctions en ligne se débloquent après avoir progressé dans '
+                           "l'aventure, ajoutant le jeu multiplateforme et les Online Joint "
+                           "Battles, où les joueurs s'allient contre des monstres géants. C'est "
+                           "important, car un effectif de plus de 500 monstres n'atteint sa pleine "
+                           "valeur que s'il existe des défis variés pour différentes "
+                           "constructions. Une équipe conçue pour l'exploration peut avoir besoin "
+                           "de soins, d'une défense ou d'une couverture de sorts différents face à "
+                           'un adversaire géant.'),
+                          ('h2',
+                           'Ce que les joueurs de jeux en ligne gratuits peuvent savourer dès '
+                           'maintenant'),
+                          ('p',
+                           'Tous les fans de monstres ne veulent pas une longue campagne sur '
+                           "console ou PC chaque jour, et c'est là que les jeux en ligne gratuits "
+                           "trouvent naturellement leur place à côté d'une grande sortie. Sur "
+                           'GoPlayNova, {game:hidden-treasure|Hidden Treasure} propose découverte '
+                           'et observation attentive, tandis que {game:mahjong-garden|Mahjong '
+                           "Garden} transforme l'association de tuiles en test calme de "
+                           'planification. Si vous aimez construire des combinaisons, nos '
+                           '{cat:puzzle|jeux de puzzle} offrent de nombreux défis rapides qui ne '
+                           'demandent aucun téléchargement et fonctionnent bien sur téléphone ou '
+                           'ordinateur.'),
+                          ('p',
+                           'La grande leçon de The Withered World est que la collection fonctionne '
+                           'au mieux lorsque chaque ajout change ce que vous pouvez faire ensuite. '
+                           'Décembre 2026 a rappelé aux joueurs que profondeur et accessibilité ne '
+                           "doivent pas s'opposer : une démo gratuite du premier chapitre invite à "
+                           'la curiosité, tandis que la synthèse, les personnalités, les réserves '
+                           'et les batailles communes en ligne récompensent ceux qui restent. Vous '
+                           "pouvez suivre d'autres sorties et tendances dans nos "
+                           '{articles|articles sur les jeux} au fil de la saison.'),
+                          ('h2', 'Questions fréquentes'),
+                          ('p',
+                           'Quand Dragon Quest Monsters: The Withered World est-il sorti, et sur '
+                           'quelles plateformes ? Il est sorti le 3 décembre 2026 sur PlayStation '
+                           '5, Nintendo Switch 2, Nintendo Switch, Xbox Series X|S et PC via Steam '
+                           'et Windows. Une démo gratuite couvrant le premier chapitre est '
+                           'disponible sur toutes les plateformes.'),
+                          ('p',
+                           'Combien de monstres pouvez-vous recruter ? Il y a plus de 500 '
+                           'monstres, incluant des créatures nouvelles et familières. Vous pouvez '
+                           "vous lier d'amitié avec eux, les recruter, les faire monter de niveau, "
+                           'leur apprendre des sorts et des capacités, et les organiser en quatre '
+                           'membres actifs plus quatre réserves.'),
+                          ('p',
+                           'Comment fonctionne la synthèse ? Deux monstres ayant atteint le niveau '
+                           '10 peuvent être combinés en un nouveau monstre enfant. Les parents '
+                           "disparaissent, l'enfant commence au niveau 1 et hérite de talents, et "
+                           "certains monstres ne s'obtiennent que par synthèse."),
+                          ('p',
+                           'Le jeu propose-t-il du jeu en ligne ? Oui. Après avoir progressé, les '
+                           'fonctions en ligne se débloquent avec le jeu multiplateforme, les '
+                           'Online Joint Battles contre des monstres géants, des quêtes '
+                           'quotidiennes et des événements spéciaux, offrant de nouveaux défis aux '
+                           'équipes construites.')]},
+          'es': {'title': 'Dragon Quest Monsters: The Withered World trae más de 500 monstruos en '
+                          'diciembre de 2026',
+                 'excerpt': 'Square Enix lanzó Dragon Quest Monsters: The Withered World el 3 de '
+                            'diciembre de 2026 con más de 500 monstruos para reclutar, una '
+                            'síntesis profunda, equipos de cuatro monstruos y batallas conjuntas '
+                            'en línea. Esto explica por qué los RPG de coleccionar monstruos están '
+                            'en auge este mes.',
+                 'seo_title': 'Dragon Quest Monsters: The Withered World — más de 500 monstruos, '
+                              'síntesis y batallas en línea | GoPlayNova',
+                 'seo_desc': 'Dragon Quest Monsters: The Withered World se lanzó el 3 de diciembre '
+                             'de 2026 en PS5, Switch 2, Switch, Xbox Series X|S y PC. Descubre más '
+                             'de 500 monstruos, la síntesis, la creación de equipos y juegos '
+                             'gratis online para fans de los monstruos.',
+                 'body': [('p',
+                           'Los RPG de coleccionar monstruos están viviendo un diciembre poderoso, '
+                           'y Dragon Quest Monsters: The Withered World se sitúa en el centro de '
+                           'la tendencia. Square Enix lanzó el juego el 3 de diciembre de 2026 '
+                           'para PlayStation 5, Nintendo Switch 2, Nintendo Switch, Xbox Series '
+                           'X|S y PC a través de Steam y Windows, con un precio reportado en '
+                           'Estados Unidos de 59,99 dólares. Su promesa es fácil de entender pero '
+                           'difícil de agotar: viaja con Bianca y Nera, hazte amigo de más de 500 '
+                           'monstruos, construye un equipo que refleje tu propia estrategia y '
+                           'luego combina monstruos mediante síntesis para crear compañeros más '
+                           'fuertes. Si te gusta coleccionar, planificar y descubrir poco a poco, '
+                           'este es exactamente el tipo de lanzamiento que puede ocupar todo un '
+                           'invierno. Quienes prefieran sesiones más cortas también pueden '
+                           'disfrutar de {game:monster-survivors|acción de monstruos en juegos '
+                           'gratis online} entre aventuras más largas.'),
+                          ('h2', 'Bianca, Nera y un viaje por el Witherwood'),
+                          ('p',
+                           'La historia da a la colección un propósito personal. Bianca y Nera, '
+                           'vistas por primera vez en Dragon Quest V: Hand of the Heavenly Bride, '
+                           'son las dos protagonistas de The Withered World. Cuando los padres de '
+                           'ambas enferman, las dos parten por el Witherwood en busca de las '
+                           'legendarias hojas de la vida. Para los fans veteranos de Dragon Quest, '
+                           'ver a Bianca y Nera liderar su propia aventura añade una bienvenida '
+                           'sensación de continuidad. Para los recién llegados, la premisa no '
+                           'necesita una explicación complicada.'),
+                          ('p',
+                           'Esa estructura también encaja con el ritmo de un RPG de monstruos. El '
+                           'progreso se ve de varias maneras a la vez: la historia avanza, tus '
+                           'compañeros suben de nivel y aprenden nuevos hechizos y habilidades, y '
+                           'tu colección se convierte gradualmente en una caja de herramientas más '
+                           'que en una estantería de trofeos. La demo gratuita, disponible en '
+                           'todas las plataformas y que cubre el primer capítulo, facilita probar '
+                           'ese ritmo inicial antes de comprometerse con el juego completo.'),
+                          ('h2', 'Más de 500 monstruos, pero reclutar es solo el principio'),
+                          ('p',
+                           'La cifra principal impresiona: más de 500 monstruos, mezclando caras '
+                           'nuevas con otras familiares. Sin embargo, la pregunta interesante no '
+                           'es solo cuántas criaturas existen, sino cuántas decisiones '
+                           'significativas crean. Los monstruos luchan mientras el jugador da '
+                           'órdenes o establece tácticas, así que tu papel se acerca más al de '
+                           'entrenador y estratega que al de héroe solitario que blande un arma. '
+                           'Un monstruo que parece débil al principio puede aprender hechizos '
+                           'valiosos, desarrollar rasgos útiles o encajar perfectamente junto a '
+                           'compañeros cuyas fortalezas cubren sus debilidades. El reclutamiento '
+                           'añade otra capa.'),
+                          ('p',
+                           'La creación del equipo convierte esa plantilla en un auténtico '
+                           'rompecabezas estratégico. Puedes alinear hasta cuatro monstruos '
+                           'activos con otros cuatro en reserva, intercambiándolos libremente '
+                           'según cambien las circunstancias. Los monstruos pertenecen a ocho '
+                           'familias, incluidos los limos y los dragones, y tienen rangos de G a '
+                           'X. La personalidad afecta al crecimiento, así que dos monstruos del '
+                           'mismo tipo pueden no desarrollarse exactamente igual. Los aficionados '
+                           'a la planificación reflexiva también disfrutarán de nuestros '
+                           '{cat:strategy|juegos de estrategia} mientras diseñan su próximo '
+                           'equipo.'),
+                          ('h2',
+                           'La síntesis convierte la cría en el corazón del juego a largo plazo'),
+                          ('p',
+                           'La síntesis es donde The Withered World pide a los jugadores pensar '
+                           'más allá de capturar todo lo que ven. Combina dos monstruos que hayan '
+                           'alcanzado al menos el nivel 10 y producirán un nuevo monstruo hijo, '
+                           'mientras los padres desaparecen. El hijo empieza de nuevo en el nivel '
+                           '1, hereda talentos y puede volverse más fuerte que cualquiera de sus '
+                           'padres. Ese riesgo es precisamente lo que hace que una síntesis '
+                           'exitosa se sienta merecida.'),
+                          ('p',
+                           'Aquí también se aclara la tendencia de diciembre. Los jugadores '
+                           'actuales de colección de monstruos quieren cada vez más sistemas que '
+                           'recompensen el conocimiento, la paciencia y la planificación a largo '
+                           'plazo, no solo los encuentros raros. La síntesis te anima a estudiar '
+                           'familias, rangos y talentos, conservar a los padres prometedores en '
+                           'lugar de descartarlos y planificar varias generaciones por adelantado. '
+                           'Un monstruo es a la vez luchador, futuro padre y contenedor de '
+                           'posibilidades heredadas. Cuando la exploración, la recuperación y la '
+                           'creación se conectan sin fricción, experimentar resulta invitante en '
+                           'lugar de punitivo.'),
+                          ('h2',
+                           "Wrangler's Spirit, batallas en línea y motivos para volver cada día"),
+                          ('p',
+                           'Bianca y Nera son más que guías de pie detrás de sus monstruos. Cada '
+                           "una puede usar Wrangler's Spirit una vez por batalla, y sus efectos "
+                           'animan a elegir momentos distintos. Nera restaura PM y eleva la '
+                           'defensa, lo que encaja en batallas más largas donde importan los '
+                           'hechizos y la supervivencia. Como la habilidad está limitada a una vez '
+                           'por batalla, elegir el momento adecuado forma parte de la decisión '
+                           'táctica. Pequeñas elecciones así mantienen tensos incluso los '
+                           'encuentros familiares.'),
+                          ('p',
+                           'Las funciones en línea se desbloquean tras avanzar en la aventura, '
+                           'añadiendo juego multiplataforma y Online Joint Battles, donde los '
+                           'jugadores se unen contra monstruos gigantes. Las misiones diarias y '
+                           'los eventos especiales dan a los coleccionistas nuevos motivos para '
+                           'volver, probar combinaciones nuevas y perfeccionar equipos más allá de '
+                           'la historia principal. Esto importa porque una plantilla de más de 500 '
+                           'monstruos solo alcanza su valor completo cuando hay desafíos variados '
+                           'para distintas construcciones. Un equipo diseñado para explorar puede '
+                           'necesitar curación, defensa o cobertura de hechizos diferentes ante un '
+                           'oponente gigante.'),
+                          ('h2',
+                           'Qué pueden disfrutar ahora los jugadores de juegos gratis online'),
+                          ('p',
+                           'No todos los fans de los monstruos quieren una larga campaña de '
+                           'consola o PC cada día, y ahí es donde los juegos gratis online encajan '
+                           'de forma natural junto a un gran lanzamiento. En GoPlayNova, '
+                           '{game:hidden-treasure|Hidden Treasure} ofrece descubrimiento y '
+                           'observación cuidadosa, mientras que {game:mahjong-garden|Mahjong '
+                           'Garden} convierte emparejar fichas en una tranquila prueba de '
+                           'planificación. Si te gusta construir combinaciones, nuestros '
+                           '{cat:puzzle|juegos de puzles} ofrecen muchos desafíos rápidos que no '
+                           'necesitan descarga y funcionan bien en el teléfono o el ordenador.'),
+                          ('p',
+                           'La lección mayor de The Withered World es que coleccionar funciona '
+                           'mejor cuando cada incorporación cambia lo que puedes hacer después. '
+                           'Diciembre de 2026 ha recordado a los jugadores que profundidad y '
+                           'accesibilidad no tienen por qué oponerse: una demo gratuita del primer '
+                           'capítulo invita a la curiosidad, mientras la síntesis, las '
+                           'personalidades, las reservas y las batallas conjuntas en línea '
+                           'recompensan a quienes se quedan. Puedes seguir más lanzamientos y '
+                           'tendencias en nuestros {articles|artículos de videojuegos} a medida '
+                           'que avanza la temporada.'),
+                          ('h2', 'Preguntas frecuentes'),
+                          ('p',
+                           '¿Cuándo se lanzó Dragon Quest Monsters: The Withered World y en qué '
+                           'plataformas? Se lanzó el 3 de diciembre de 2026 para PlayStation 5, '
+                           'Nintendo Switch 2, Nintendo Switch, Xbox Series X|S y PC a través de '
+                           'Steam y Windows. Hay una demo gratuita que cubre el primer capítulo en '
+                           'todas las plataformas.'),
+                          ('p',
+                           '¿Cuántos monstruos puedes reclutar? Hay más de 500 monstruos, '
+                           'incluidas criaturas nuevas y familiares. Puedes hacerte amigo de '
+                           'ellos, reclutarlos, subirlos de nivel, enseñarles hechizos y '
+                           'habilidades y organizarlos en cuatro miembros activos más cuatro '
+                           'reservas.'),
+                          ('p',
+                           '¿Cómo funciona la síntesis? Dos monstruos que hayan alcanzado el nivel '
+                           '10 pueden combinarse en un nuevo monstruo hijo. Los padres '
+                           'desaparecen, el hijo empieza en el nivel 1 y hereda talentos, y '
+                           'algunos monstruos solo se obtienen mediante síntesis.'),
+                          ('p',
+                           '¿Tiene el juego modo en línea? Sí. Tras avanzar, se desbloquean '
+                           'funciones en línea con juego multiplataforma, Online Joint Battles '
+                           'contra monstruos gigantes, misiones diarias y eventos especiales, que '
+                           'dan nuevos desafíos a los equipos creados.')]},
+          'pt': {'title': 'Dragon Quest Monsters: The Withered World traz mais de 500 monstros em '
+                          'dezembro de 2026',
+                 'excerpt': 'A Square Enix lançou Dragon Quest Monsters: The Withered World a 3 de '
+                            'dezembro de 2026 com mais de 500 monstros para recrutar, síntese '
+                            'profunda, equipas de quatro monstros e batalhas conjuntas online. É '
+                            'por isso que os RPG de colecionar monstros estão em alta este mês.',
+                 'seo_title': 'Dragon Quest Monsters: The Withered World — mais de 500 monstros, '
+                              'síntese e batalhas online | GoPlayNova',
+                 'seo_desc': 'Dragon Quest Monsters: The Withered World foi lançado a 3 de '
+                             'dezembro de 2026 para PS5, Switch 2, Switch, Xbox Series X|S e PC. '
+                             'Descobre mais de 500 monstros, a síntese, a criação de equipas e '
+                             'jogos grátis online para fãs de monstros.',
+                 'body': [('p',
+                           'Os RPG de colecionar monstros estão a viver um dezembro poderoso, e '
+                           'Dragon Quest Monsters: The Withered World está no centro da tendência. '
+                           'A Square Enix lançou o jogo a 3 de dezembro de 2026 para PlayStation '
+                           '5, Nintendo Switch 2, Nintendo Switch, Xbox Series X|S e PC através do '
+                           'Steam e do Windows, com um preço reportado nos Estados Unidos de 59,99 '
+                           'dólares. A sua promessa é fácil de compreender mas difícil de esgotar: '
+                           'viaja com Bianca e Nera, faz amizade com mais de 500 monstros, '
+                           'constrói uma equipa que reflete a tua própria estratégia e depois '
+                           'combina monstros através da síntese para criar companheiros mais '
+                           'fortes. Se gostas de colecionar, planear e descobrir gradualmente, '
+                           'este é exatamente o tipo de lançamento que pode ocupar um inverno '
+                           'inteiro. Quem prefere sessões mais curtas também pode desfrutar de '
+                           '{game:monster-survivors|ação de monstros em jogos grátis online} entre '
+                           'aventuras mais longas.'),
+                          ('h2', 'Bianca, Nera e uma viagem pela Witherwood'),
+                          ('p',
+                           'A história dá à coleção um propósito pessoal. Bianca e Nera, vistas '
+                           'pela primeira vez em Dragon Quest V: Hand of the Heavenly Bride, são '
+                           'as duas protagonistas de The Withered World. Quando os pais de ambas '
+                           'adoecem, as duas partem pela Witherwood em busca das lendárias folhas '
+                           'da vida. Para os fãs veteranos de Dragon Quest, ver Bianca e Nera a '
+                           'liderar a sua própria aventura acrescenta uma bem-vinda sensação de '
+                           'continuidade. Para os recém-chegados, a premissa não precisa de '
+                           'explicação complicada.'),
+                          ('p',
+                           'Essa estrutura também se adequa ao ritmo de um RPG de monstros. '
+                           'Exploras, encontras criaturas desconhecidas, testas a tua equipa em '
+                           'batalha e decides que monstros merecem um lugar permanente ao teu '
+                           'lado. A demo gratuita, disponível em todas as plataformas e abrangendo '
+                           'o primeiro capítulo, torna mais fácil experimentar esse ritmo inicial '
+                           'antes de te comprometeres com o jogo completo.'),
+                          ('h2', 'Mais de 500 monstros, mas recrutar é apenas o começo'),
+                          ('p',
+                           'O número principal impressiona: mais de 500 monstros, misturando '
+                           'rostos novos com outros familiares. No entanto, a pergunta '
+                           'interessante não é apenas quantas criaturas existem, mas quantas '
+                           'escolhas significativas elas criam. Os monstros lutam enquanto o '
+                           'jogador dá ordens ou define táticas, por isso o teu papel aproxima-se '
+                           'mais do de treinador e estratega do que do de herói solitário a '
+                           'empunhar uma arma. Um monstro que parece fraco no início pode aprender '
+                           'magias valiosas, desenvolver traços úteis ou encaixar perfeitamente ao '
+                           'lado de parceiros cujas forças cobrem as suas fraquezas. O '
+                           'recrutamento acrescenta outra camada.'),
+                          ('p',
+                           'A criação da equipa transforma esse plantel num verdadeiro '
+                           'quebra-cabeças estratégico. Podes alinhar até quatro monstros ativos '
+                           'com outros quatro em reserva, trocando livremente conforme as '
+                           'circunstâncias mudam. Os monstros pertencem a oito famílias, incluindo '
+                           'slimes e dragões, e têm classificações de G a X. A personalidade afeta '
+                           'o crescimento, por isso dois monstros do mesmo tipo podem não se '
+                           'desenvolver exatamente da mesma forma. Os fãs de planeamento ponderado '
+                           'também vão gostar dos nossos {cat:strategy|jogos de estratégia} '
+                           'enquanto desenham a próxima equipa.'),
+                          ('h2', 'A síntese faz da criação o coração do jogo a longo prazo'),
+                          ('p',
+                           'A síntese é onde The Withered World pede aos jogadores que pensem para '
+                           'além de capturar tudo o que veem. Combina dois monstros que tenham '
+                           'atingido pelo menos o nível 10 e eles produzem um novo monstro filho, '
+                           'enquanto os pais desaparecem. O filho recomeça no nível 1, herda '
+                           'talentos e pode tornar-se mais forte do que qualquer um dos pais. Cada '
+                           'decisão tem um custo: abdicas de dois companheiros desenvolvidos, '
+                           'investes tempo a criar o filho e confias que a combinação herdada '
+                           'justificará o sacrifício. É precisamente esse risco que faz uma '
+                           'síntese bem-sucedida parecer merecida.'),
+                          ('p',
+                           'É também aqui que a tendência de dezembro se torna clara. Os jogadores '
+                           'atuais de coleção de monstros querem cada vez mais sistemas que '
+                           'recompensem conhecimento, paciência e planeamento a longo prazo, e não '
+                           'apenas encontros raros. A síntese incentiva-te a estudar famílias, '
+                           'classificações e talentos, a guardar pais promissores em vez de os '
+                           'descartar e a planear várias gerações com antecedência. Um monstro é '
+                           'ao mesmo tempo lutador, futuro pai e contentor de possibilidades '
+                           'herdadas. Quando exploração, recuperação e criação se ligam sem '
+                           'fricção, experimentar parece convidativo em vez de punitivo.'),
+                          ('h2',
+                           "Wrangler's Spirit, batalhas online e razões para voltar todos os dias"),
+                          ('p',
+                           'Bianca e Nera são mais do que guias de pé atrás dos seus monstros. '
+                           "Cada uma pode usar Wrangler's Spirit uma vez por batalha, e os seus "
+                           'efeitos incentivam momentos diferentes. Nera restaura MP e eleva a '
+                           'defesa, o que se adequa a batalhas mais longas onde a magia e a '
+                           'sobrevivência importam. Como a habilidade está limitada a uma vez por '
+                           'batalha, escolher o momento certo faz parte da decisão tática. '
+                           'Pequenas escolhas como esta mantêm tensos até os encontros '
+                           'familiares.'),
+                          ('p',
+                           'As funções online desbloqueiam depois de progredires na aventura, '
+                           'acrescentando jogo multiplataforma e Online Joint Battles, onde os '
+                           'jogadores se unem contra monstros gigantes. Missões diárias e eventos '
+                           'especiais dão aos colecionadores novas razões para voltar, testar '
+                           'novas combinações e aperfeiçoar equipas para além da história '
+                           'principal. Isto importa porque um plantel de mais de 500 monstros só '
+                           'atinge o seu valor total quando existem desafios variados para '
+                           'diferentes construções. Uma equipa desenhada para exploração pode '
+                           'precisar de cura, defesa ou cobertura de magias diferentes perante um '
+                           'oponente gigante.'),
+                          ('h2', 'O que os jogadores de jogos grátis online podem desfrutar agora'),
+                          ('p',
+                           'Nem todos os fãs de monstros querem uma longa campanha de consola ou '
+                           'PC todos os dias, e é aí que os jogos grátis online se encaixam '
+                           'naturalmente ao lado de um grande lançamento. No GoPlayNova, '
+                           '{game:hidden-treasure|Hidden Treasure} oferece descoberta e observação '
+                           'cuidadosa, enquanto {game:mahjong-garden|Mahjong Garden} transforma '
+                           'combinar peças num teste calmo de planeamento. Se gostas de construir '
+                           'combinações, os nossos {cat:puzzle|jogos de puzzle} oferecem muitos '
+                           'desafios rápidos que não precisam de download e funcionam bem no '
+                           'telemóvel ou no computador.'),
+                          ('p',
+                           'A maior lição de The Withered World é que colecionar funciona melhor '
+                           'quando cada adição muda o que podes fazer a seguir. Dezembro de 2026 '
+                           'lembrou aos jogadores que profundidade e acessibilidade não têm de se '
+                           'opor: uma demo gratuita do primeiro capítulo convida à curiosidade, '
+                           'enquanto a síntese, as personalidades, as reservas e as batalhas '
+                           'conjuntas online recompensam quem fica. Podes acompanhar mais '
+                           'lançamentos e tendências nos nossos {articles|artigos de jogos} à '
+                           'medida que a época continua.'),
+                          ('h2', 'Perguntas frequentes'),
+                          ('p',
+                           'Quando foi lançado Dragon Quest Monsters: The Withered World e em que '
+                           'plataformas? Foi lançado a 3 de dezembro de 2026 para PlayStation 5, '
+                           'Nintendo Switch 2, Nintendo Switch, Xbox Series X|S e PC através do '
+                           'Steam e do Windows. Existe uma demo gratuita que abrange o primeiro '
+                           'capítulo em todas as plataformas.'),
+                          ('p',
+                           'Quantos monstros podes recrutar? Há mais de 500 monstros, incluindo '
+                           'criaturas novas e familiares. Podes fazer amizade com eles, '
+                           'recrutá-los, subi-los de nível, ensinar-lhes magias e habilidades e '
+                           'organizá-los em quatro membros ativos mais quatro reservas.'),
+                          ('p',
+                           'Como funciona a síntese? Dois monstros que tenham atingido o nível 10 '
+                           'podem ser combinados num novo monstro filho. Os pais desaparecem, o '
+                           'filho começa no nível 1 e herda talentos, e alguns monstros só se '
+                           'obtêm através da síntese.'),
+                          ('p',
+                           'O jogo tem modo online? Sim. Depois de progredires, as funções online '
+                           'desbloqueiam com jogo multiplataforma, Online Joint Battles contra '
+                           'monstros gigantes, missões diárias e eventos especiais, dando novos '
+                           'desafios às equipas criadas.')]}}},
+
 {
 'slug': 'vampire-party-free-steam-december-2026-poncle',
 'date': '2026-12-19',
