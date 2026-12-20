@@ -15,7 +15,865 @@
 # Body blocks: ("h2", text) / ("p", text). Inline internal links:
 #   {game:<slug>|<label>}  {cat:<slug>|<label>}  {articles|<label>}
 # Arabic copy is Fusha (owner order). No invented statistics or fake news.
-ARTICLES = [{'slug': 'halo-movie-warcraft-tv-series-skydance-december-2026',
+ARTICLES = [{'slug': 'warhammer-dawn-of-war-4-december-2026-rts-comeback',
+ 'date': '2026-12-20',
+ 'hero': 'dawn-of-war-4-rts-comeback-art.webp',
+ 'hero_kind': 'generated',
+ 'inline': 'dawn-of-war-4-chess-strategy-photo.webp',
+ 'inline_kind': 'real',
+ 'inline_alt': {'en': 'Photograph of a wooden Staunton chess set arranged on a board at the start '
+                      'of a strategy game',
+                'ar': 'صورة لقطع شطرنج خشبية مرتبة على رقعة في بداية لعبة استراتيجية',
+                'fr': "Photographie d'un jeu d'échecs en bois disposé sur un échiquier au début "
+                      "d'une partie de stratégie",
+                'es': 'Fotografía de un juego de ajedrez de madera colocado sobre un tablero al '
+                      'inicio de una partida de estrategia',
+                'pt': 'Fotografia de um jogo de xadrez de madeira disposto num tabuleiro no início '
+                      'de uma partida de estratégia'},
+ 'related': ['tower-defense-kingdom', 'territory-io-arena', 'monster-survivors', 'snake-arena'],
+ 'i18n': {'en': {'title': 'Warhammer 40,000: Dawn of War IV Is the RTS Comeback of December 2026, '
+                          'With Four Factions, 70+ Missions and a Record Steam Peak',
+                 'excerpt': 'Warhammer 40,000: Dawn of War IV launched on PC on 3 December 2026 '
+                            'from KING Art and Deep Silver, bringing back base-building real-time '
+                            'strategy with four factions, more than 70 campaign missions on '
+                            'Kronus, co-op, Last Stand and a Steam peak above 71,000 players.',
+                 'seo_title': 'Dawn of War IV December 2026 — Four Factions, 70+ Missions, Steam '
+                              'Record, RTS Comeback | GoPlayNova',
+                 'seo_desc': 'Warhammer 40,000: Dawn of War IV launched 3 December 2026 with Space '
+                             'Marines, Orks, Necrons and Adeptus Mechanicus, 70+ missions, co-op '
+                             'and Last Stand. Prices, reviews, patches and what comes in 2027, '
+                             'plus free online strategy games.',
+                 'body': [('p',
+                           'Warhammer 40,000: Dawn of War IV has become one of the defining PC '
+                           'strategy stories of December 2026. The real-time strategy game from '
+                           'developer KING Art Games and publisher Deep Silver launched on Steam '
+                           'for Windows on 3 December 2026, after Commander Edition owners were '
+                           'let in early on 30 November. Instead of chasing smaller hero-led '
+                           'battles, it brings the series back to its roots: base building, '
+                           'capture points, large squads and four very different armies fighting '
+                           'over the planet Kronus. For strategy fans who have waited years for a '
+                           'classic RTS with modern presentation, and for players who enjoy free '
+                           'online games and {cat:strategy|strategy games} in the browser, this is '
+                           'the comeback story of the month.'),
+                          ('h2', 'A record launch weekend on Steam'),
+                          ('p',
+                           'The numbers show how hungry the audience was. SteamDB tracking '
+                           'reported a peak of more than 71,000 concurrent players on Saturday 5 '
+                           'December 2026, above the launch-night figure of about 69,000, and '
+                           'coverage of the launch described it as a series record. Concurrent '
+                           'players are not the same as copies sold, and no official sales total '
+                           'should be invented from them, but a peak in that range puts Dawn of '
+                           'War IV in the same conversation as the biggest recent real-time '
+                           'strategy launches. It also topped Steam best-seller charts during its '
+                           'first week, which matters for a genre many publishers once treated as '
+                           'too niche for a full-price release.'),
+                          ('p',
+                           'The standard edition is listed at $59.99, with a Commander Edition at '
+                           '$89.99 that adds the Year 1 expansion content and the soundtrack. '
+                           'Exact prices and any temporary discounts vary by region and by day, so '
+                           'the Steam page in your own country is the figure to trust before '
+                           'buying. What is clear is that players were willing to pay a full '
+                           'premium price for a traditional RTS again, something the industry has '
+                           'not seen at this scale for a long time.'),
+                          ('h2', 'Four factions that genuinely play differently'),
+                          ('p',
+                           'The launch line-up is Space Marines, Orks, Necrons and the Adeptus '
+                           'Mechanicus, the last of these making their playable debut in the '
+                           'series. The Space Marines, represented by chapters including the Blood '
+                           'Ravens and Dark Angels, field small, expensive and durable squads that '
+                           'win fair fights but punish careless losses. The Orks are the opposite: '
+                           'cheap, numerous and aggressive, building momentum through their '
+                           'Waaagh! as the battle grows. The Necrons advance behind their Power '
+                           'Matrix, a network that supports and heals their forces while feeding '
+                           'their own Dominion resource. The Adeptus Mechanicus link their '
+                           'buildings into a Noosphere network, turning careful base layout into a '
+                           'weapon in itself.'),
+                          ('p',
+                           'That asymmetry is the heart of the game. Reviewers repeatedly singled '
+                           'out how different the four economies feel, rather than four armies '
+                           'sharing one template with different skins. Learning one faction does '
+                           'not teach you the others, which gives the game long-term depth for '
+                           'multiplayer and co-op alike. It is the same pleasure that makes '
+                           'territory control in {game:territory-io-arena|Territory.io Arena} or '
+                           'wave defence in {game:tower-defense-kingdom|Tower Defense Kingdom} so '
+                           'replayable, scaled up to a full battlefield with hundreds of units.'),
+                          ('h2', 'More than 70 campaign missions on Kronus'),
+                          ('p',
+                           'Kronus, the planet familiar to Dark Crusade veterans, hosts four '
+                           'faction campaigns with more than 70 missions in total, playable solo '
+                           'or in two-player co-operation. Estimates of a first run vary widely, '
+                           'from roughly a day of play to well over 30 hours, depending on '
+                           'difficulty and how many optional and branching missions you take. That '
+                           'size is unusual for a modern RTS, where campaigns are often a short '
+                           'tutorial for multiplayer. Here the campaign is clearly a main reason '
+                           'to buy, with branching choices in some faction stories and missions '
+                           'you can miss on a single run.'),
+                          ('p',
+                           'Around the campaigns sit Skirmish, competitive multiplayer and the '
+                           'returning Last Stand mode, the co-operative wave-defence favourite '
+                           'from Dawn of War II. There is also an Army Painter that lets players '
+                           'customise armour parts, materials and weathering, a feature tabletop '
+                           'Warhammer fans immediately recognised as their own hobby translated '
+                           'into the game. Together these modes cover the three ways strategy '
+                           'players actually spend their time: story missions with a friend, '
+                           'ranked battles against strangers, and relaxed co-operative defence '
+                           'against escalating waves, much like surviving escalating hordes in '
+                           '{game:monster-survivors|Monster Survivors}.'),
+                          ('h2', 'Reviews, patches and the rough edges'),
+                          ('p',
+                           'Critical reception has been strong. By mid-December the PC version '
+                           'stood at 84 on Metacritic from more than 50 critics, with OpenCritic '
+                           'in a similar range and most reviewers recommending it. Steam user '
+                           'reviews have been cooler, at roughly four out of five positive in '
+                           'mid-December, with balance between factions, connection errors and '
+                           'launch bugs the most common complaints. That gap between critics and '
+                           'players is worth knowing before you buy: the design is widely praised, '
+                           'while the live balance and technical polish are still settling.'),
+                          ('p',
+                           'KING Art has been patching quickly, with hotfixes on 4 and 8 December '
+                           'and a larger Patch 1 on 10 December 2026 addressing balance and '
+                           'stability. For a multiplayer strategy game, that cadence matters as '
+                           'much as the launch score, because an unsettled faction balance can '
+                           'empty ranked ladders within weeks. Players who prefer to wait can '
+                           'reasonably watch the next patches, while campaign-focused players '
+                           'already have dozens of hours that do not depend on ranked balance at '
+                           'all.'),
+                          ('h2', 'What comes next in 2027'),
+                          ('p',
+                           'The roadmap already stretches through 2027. A Crusade mode, in the '
+                           'spirit of the beloved Dark Crusade campaign map, is expected as a free '
+                           'update in early 2027 alongside new maps. The Year 1 expansion then '
+                           'adds a Blood Ravens prologue in spring 2027 and the Aftermath campaign '
+                           'in summer 2027, which brings a fifth playable faction that has '
+                           'deliberately not been named yet. Commander Edition owners receive that '
+                           'expansion content as part of their edition, while standard edition '
+                           'players will be able to buy it separately.'),
+                          ('p',
+                           'That plan tells you how Deep Silver sees the game: not as a one-month '
+                           'launch, but as a platform for a year or more of factions, campaigns '
+                           'and modes. If the fifth faction lands well and Crusade mode delivers '
+                           'the replayable conquest map fans remember, Dawn of War IV could anchor '
+                           'PC strategy through 2027 in the way its predecessors anchored the '
+                           'genre two decades ago.'),
+                          ('h2', 'Why this matters for strategy games and free online games'),
+                          ('p',
+                           'Dawn of War IV matters beyond Warhammer because it proves, with real '
+                           'player numbers, that base-building real-time strategy still has a '
+                           'large audience when it is done generously. Four distinct factions, a '
+                           '70-plus mission co-operative campaign, Last Stand, an army painter and '
+                           'a year of planned content is a statement of confidence. Smaller '
+                           'strategy games, including browser titles, benefit from that renewed '
+                           'attention: players who rediscover the genre through a big launch often '
+                           'look for quicker sessions between campaign missions, and free online '
+                           'games such as {game:snake-arena|Snake Arena} and our '
+                           '{cat:strategy|strategy games} fill exactly that gap with instant play '
+                           'and no download.'),
+                          ('p',
+                           'Whether you buy it now at full price, wait for the next patches, or '
+                           'simply enjoy the strategy revival through free online games, December '
+                           '2026 has given RTS fans the comeback they asked for. You can follow '
+                           'more launches, records and trends like this in our {articles|articles '
+                           'section}.'),
+                          ('h2', 'Frequently asked questions about Dawn of War IV'),
+                          ('p',
+                           'When did Warhammer 40,000: Dawn of War IV release? It launched on PC '
+                           'via Steam on 3 December 2026, with Commander Edition early access from '
+                           '30 November 2026. It is developed by KING Art Games and published by '
+                           'Deep Silver.'),
+                          ('p',
+                           'Which factions are playable? Four at launch: Space Marines, Orks, '
+                           'Necrons and the Adeptus Mechanicus in their series debut. A fifth '
+                           'faction is planned for the Aftermath expansion in summer 2027 but has '
+                           'not been named.'),
+                          ('p',
+                           'How long is the campaign? There are more than 70 missions across four '
+                           'faction campaigns on Kronus, playable solo or in co-op. A first run is '
+                           'commonly estimated at roughly 24 hours or more, depending on '
+                           'difficulty and optional missions.'),
+                          ('p',
+                           'How much does it cost and how was it received? The standard edition '
+                           'lists at $59.99 and the Commander Edition at $89.99, with regional '
+                           'prices varying. Critics gave it about 84 on Metacritic by mid-December '
+                           '2026, Steam players were roughly four out of five positive, and its '
+                           'Steam peak passed 71,000 concurrent players on 5 December.')]},
+          'ar': {'title': 'لعبة Warhammer 40,000: Dawn of War IV هي عودة ألعاب الاستراتيجية في '
+                          'ديسمبر 2026 بأربعة فصائل وأكثر من 70 مهمة وذروة قياسية على Steam',
+                 'excerpt': 'انطلقت لعبة Warhammer 40,000: Dawn of War IV على الحاسوب في 3 ديسمبر '
+                            '2026 من تطوير KING Art ونشر Deep Silver، معيدة استراتيجية الوقت '
+                            'الحقيقي وبناء القواعد بأربعة فصائل وأكثر من 70 مهمة حملة على كوكب '
+                            'Kronus ولعب تعاوني وطور Last Stand وذروة تجاوزت 71 ألف لاعب على '
+                            'Steam.',
+                 'seo_title': 'Dawn of War IV ديسمبر 2026 — أربعة فصائل وأكثر من 70 مهمة وذروة '
+                              'قياسية على Steam | GoPlayNova',
+                 'seo_desc': 'انطلقت Warhammer 40,000: Dawn of War IV في 3 ديسمبر 2026 بفصائل '
+                             'Space Marines وOrks وNecrons وAdeptus Mechanicus وأكثر من 70 مهمة '
+                             'ولعب تعاوني وطور Last Stand. الأسعار والتقييمات والتحديثات وما يأتي '
+                             'في 2027، مع ألعاب استراتيجية أونلاين مجانية.',
+                 'body': [('p',
+                           'أصبحت لعبة Warhammer 40,000: Dawn of War IV من أبرز قصص ألعاب '
+                           'الاستراتيجية على الحاسوب في ديسمبر 2026. فقد انطلقت لعبة استراتيجية '
+                           'الوقت الحقيقي من تطوير KING Art Games ونشر Deep Silver على منصة Steam '
+                           'لنظام Windows في 3 ديسمبر 2026، بعد أن دخل مالكو نسخة Commander '
+                           'Edition مبكرًا في 30 نوفمبر. وبدل ملاحقة معارك صغيرة يقودها الأبطال، '
+                           'تعيد اللعبة السلسلة إلى جذورها: بناء القواعد ونقاط السيطرة والفرق '
+                           'الكبيرة وأربعة جيوش مختلفة جدًا تتصارع على كوكب Kronus. وبالنسبة إلى '
+                           'عشاق الاستراتيجية الذين انتظروا سنوات لعبة كلاسيكية بعرض حديث، '
+                           'وللاعبين الذين يستمتعون بألعاب أونلاين مجانية و{cat:strategy|ألعاب '
+                           'الاستراتيجية} في المتصفح، فهذه هي قصة العودة في هذا الشهر.'),
+                          ('h2', 'عطلة إطلاق قياسية على Steam'),
+                          ('p',
+                           'تُظهر الأرقام مدى تعطش الجمهور. فقد سجل تتبع SteamDB ذروة تجاوزت 71 '
+                           'ألف لاعب متزامن يوم السبت 5 ديسمبر 2026، فوق رقم ليلة الإطلاق البالغ '
+                           'نحو 69 ألفًا، ووصفت تغطية الإطلاق ذلك بأنه رقم قياسي للسلسلة. '
+                           'واللاعبون المتزامنون ليسوا عدد النسخ المباعة، ولا ينبغي اختراع إجمالي '
+                           'مبيعات رسمي منهم، لكن ذروة في هذا النطاق تضع Dawn of War IV في مصاف '
+                           'أكبر إصدارات استراتيجية الوقت الحقيقي الحديثة. كما تصدرت قوائم الألعاب '
+                           'الأكثر مبيعًا على Steam خلال أسبوعها الأول، وهو أمر مهم لنوع اعتبره '
+                           'كثير من الناشرين متخصصًا أكثر من اللازم لإصدار بسعر كامل.'),
+                          ('p',
+                           'تُعرض النسخة القياسية بسعر 59.99 دولارًا، ونسخة Commander Edition بسعر '
+                           '89.99 دولارًا وتضيف محتوى توسعة السنة الأولى والموسيقى التصويرية. '
+                           'تختلف الأسعار الدقيقة وأي تخفيضات مؤقتة بحسب المنطقة واليوم، فصفحة '
+                           'Steam في بلدك هي الرقم الذي تثق به قبل الشراء. والواضح أن اللاعبين '
+                           'كانوا مستعدين لدفع سعر كامل مقابل لعبة استراتيجية تقليدية من جديد، وهو '
+                           'ما لم تشهده الصناعة بهذا الحجم منذ زمن طويل.'),
+                          ('h2', 'أربعة فصائل تلعب بطرق مختلفة حقًا'),
+                          ('p',
+                           'تشكيلة الإطلاق هي Space Marines وOrks وNecrons وAdeptus Mechanicus، '
+                           'وهذا الأخير يظهر قابلًا للعب لأول مرة في السلسلة. يقدم Space Marines، '
+                           'ومن فصولهم Blood Ravens وDark Angels، فرقًا صغيرة غالية ومتينة تكسب '
+                           'المعارك العادلة لكنها تعاقب الخسائر المهملة. أما Orks فالعكس: رخيصون '
+                           'وكثيرون وعدوانيون، يبنون زخمهم عبر Waaagh! كلما كبرت المعركة. ويتقدم '
+                           'Necrons خلف Power Matrix، وهي شبكة تدعم قواتهم وتعالجها وتغذي مورد '
+                           'Dominion الخاص بهم. ويربط Adeptus Mechanicus مبانيهم في شبكة '
+                           'Noosphere، محولين تخطيط القاعدة الدقيق إلى سلاح بحد ذاته.'),
+                          ('p',
+                           'هذا التباين هو قلب اللعبة. فقد أبرز المراجعون مرارًا مدى اختلاف '
+                           'الاقتصادات الأربعة، بدل أربعة جيوش تتشارك قالبًا واحدًا بمظاهر مختلفة. '
+                           'إن تعلّم فصيل واحد لا يعلّمك البقية، ما يمنح اللعبة عمقًا طويل الأمد '
+                           'في اللعب الجماعي والتعاوني على السواء. وهي المتعة نفسها التي تجعل '
+                           'السيطرة على الأراضي في {game:territory-io-arena|Territory.io Arena} أو '
+                           'الدفاع عن الموجات في {game:tower-defense-kingdom|Tower Defense '
+                           'Kingdom} قابلين لإعادة اللعب، لكن على نطاق ساحة معركة كاملة بمئات '
+                           'الوحدات.'),
+                          ('h2', 'أكثر من 70 مهمة حملة على Kronus'),
+                          ('p',
+                           'يستضيف كوكب Kronus، المألوف لدى قدامى Dark Crusade، أربع حملات للفصائل '
+                           'بأكثر من 70 مهمة في المجموع، قابلة للعب منفردًا أو تعاونيًا بلاعبين. '
+                           'وتتفاوت تقديرات الجولة الأولى كثيرًا، من نحو يوم لعب إلى أكثر من 30 '
+                           'ساعة، بحسب الصعوبة وعدد المهام الاختيارية والمتفرعة التي تأخذها. هذا '
+                           'الحجم غير معتاد في لعبة استراتيجية حديثة، حيث تكون الحملات غالبًا '
+                           'تدريبًا قصيرًا للعب الجماعي. أما هنا فالحملة سبب رئيسي واضح للشراء، مع '
+                           'خيارات متفرعة في بعض قصص الفصائل ومهام قد تفوتك في جولة واحدة.'),
+                          ('p',
+                           'وحول الحملات توجد أطوار Skirmish واللعب الجماعي التنافسي وطور Last '
+                           'Stand العائد، وهو طور الدفاع التعاوني عن الموجات المحبوب من Dawn of '
+                           'War II. كما توجد أداة Army Painter التي تتيح تخصيص أجزاء الدروع '
+                           'والمواد وآثار التعرية، وهي ميزة تعرّف عليها عشاق Warhammer على الطاولة '
+                           'فورًا بوصفها هوايتهم مترجمة إلى اللعبة. وتغطي هذه الأطوار معًا الطرق '
+                           'الثلاث التي يقضي بها لاعبو الاستراتيجية وقتهم فعلًا: مهمات قصصية مع '
+                           'صديق، ومعارك مصنفة ضد غرباء، ودفاع تعاوني مريح ضد موجات متصاعدة، مثل '
+                           'النجاة من جحافل متصاعدة في {game:monster-survivors|Monster '
+                           'Survivors}.'),
+                          ('h2', 'التقييمات والتحديثات والحواف الخشنة'),
+                          ('p',
+                           'كان استقبال النقاد قويًا. فبحلول منتصف ديسمبر وقفت نسخة الحاسوب عند 84 '
+                           'على Metacritic من أكثر من 50 ناقدًا، مع OpenCritic في نطاق مشابه وأغلب '
+                           'المراجعين يوصون بها. أما تقييمات لاعبي Steam فكانت أبرد، عند نحو أربعة '
+                           'من كل خمسة إيجابية في منتصف ديسمبر، مع توازن الفصائل وأخطاء الاتصال '
+                           'ومشاكل الإطلاق أكثر الشكاوى شيوعًا. هذه الفجوة بين النقاد واللاعبين '
+                           'جديرة بالمعرفة قبل الشراء: فالتصميم مشهود له على نطاق واسع، بينما ما '
+                           'يزال التوازن الحي والصقل التقني يستقران.'),
+                          ('p',
+                           'وتصدر KING Art التحديثات بسرعة، مع إصلاحات عاجلة في 4 و8 ديسمبر وتحديث '
+                           'Patch 1 الأكبر في 10 ديسمبر 2026 لمعالجة التوازن والاستقرار. وبالنسبة '
+                           'إلى لعبة استراتيجية جماعية، تهم هذه الوتيرة بقدر نتيجة الإطلاق، لأن '
+                           'توازن فصائل غير مستقر قد يفرغ سلالم التصنيف خلال أسابيع. ويمكن لمن '
+                           'يفضل الانتظار مراقبة التحديثات المقبلة بمعقولية، بينما يملك لاعبو '
+                           'الحملات أصلًا عشرات الساعات التي لا تعتمد على توازن التصنيف إطلاقًا.'),
+                          ('h2', 'ما الذي يأتي في 2027؟'),
+                          ('p',
+                           'تمتد خطة الطريق أصلًا عبر 2027. فمن المتوقع طور Crusade، بروح خريطة '
+                           'حملة Dark Crusade المحبوبة، تحديثًا مجانيًا في أوائل 2027 مع خرائط '
+                           'جديدة. ثم تضيف توسعة السنة الأولى مقدمة Blood Ravens في ربيع 2027 '
+                           'وحملة Aftermath في صيف 2027، التي تجلب فصيلًا خامسًا قابلًا للعب لم '
+                           'يُسمَّ عمدًا بعد. ويحصل مالكو Commander Edition على محتوى التوسعة ضمن '
+                           'نسختهم، بينما يستطيع لاعبو النسخة القياسية شراءه منفصلًا.'),
+                          ('p',
+                           'تخبرك هذه الخطة كيف ترى Deep Silver اللعبة: لا إصدار شهر واحد، بل منصة '
+                           'لسنة أو أكثر من الفصائل والحملات والأطوار. وإذا نجح الفصيل الخامس وقدم '
+                           'طور Crusade خريطة الغزو القابلة لإعادة اللعب التي يتذكرها العشاق، فقد '
+                           'ترسخ Dawn of War IV استراتيجية الحاسوب عبر 2027 كما رسخ أسلافها النوع '
+                           'قبل عقدين.'),
+                          ('h2', 'لماذا يهم هذا ألعاب الاستراتيجية والألعاب المجانية أونلاين؟'),
+                          ('p',
+                           'تهم Dawn of War IV ما وراء Warhammer لأنها تثبت، بأرقام لاعبين حقيقية، '
+                           'أن استراتيجية الوقت الحقيقي وبناء القواعد ما تزال تملك جمهورًا كبيرًا '
+                           'حين تُقدم بسخاء. فأربعة فصائل مميزة وحملة تعاونية بأكثر من 70 مهمة '
+                           'وطور Last Stand وأداة تلوين جيوش وسنة محتوى مخططة هي إعلان ثقة. '
+                           'وتستفيد ألعاب الاستراتيجية الأصغر، ومنها ألعاب المتصفح، من هذا '
+                           'الاهتمام المتجدد: فاللاعبون الذين يعيدون اكتشاف النوع عبر إصدار كبير '
+                           'يبحثون غالبًا عن جلسات أسرع بين مهمات الحملة، وألعاب أونلاين مجانية '
+                           'مثل {game:snake-arena|Snake Arena} و{cat:strategy|ألعاب الاستراتيجية} '
+                           'لدينا تملأ هذه الفجوة تمامًا بلعب فوري ودون تنزيل.'),
+                          ('p',
+                           'سواء اشتريتها الآن بالسعر الكامل، أو انتظرت التحديثات المقبلة، أو '
+                           'اكتفيت بنهضة الاستراتيجية عبر ألعاب أونلاين مجانية، فقد منح ديسمبر '
+                           '2026 عشاق استراتيجية الوقت الحقيقي العودة التي طلبوها. ويمكنك متابعة '
+                           'المزيد من الإصدارات والأرقام القياسية والاتجاهات كهذه في {articles|قسم '
+                           'المقالات} لدينا.'),
+                          ('h2', 'أسئلة شائعة عن Dawn of War IV'),
+                          ('p',
+                           'متى صدرت Warhammer 40,000: Dawn of War IV؟ انطلقت على الحاسوب عبر '
+                           'Steam في 3 ديسمبر 2026، مع دخول مبكر لنسخة Commander Edition من 30 '
+                           'نوفمبر 2026، وهي من تطوير KING Art Games ونشر Deep Silver.'),
+                          ('p',
+                           'ما الفصائل القابلة للعب؟ أربعة عند الإطلاق: Space Marines وOrks '
+                           'وNecrons وAdeptus Mechanicus في ظهوره الأول بالسلسلة. وفصيل خامس مخطط '
+                           'لتوسعة Aftermath في صيف 2027 لكنه لم يُسمَّ بعد.'),
+                          ('p',
+                           'كم طول الحملة؟ توجد أكثر من 70 مهمة عبر أربع حملات فصائل على Kronus، '
+                           'قابلة للعب منفردًا أو تعاونيًا. وتُقدَّر الجولة الأولى عادة بنحو 24 '
+                           'ساعة أو أكثر، بحسب الصعوبة والمهام الاختيارية.'),
+                          ('p',
+                           'كم سعرها وكيف استُقبلت؟ تُعرض النسخة القياسية بسعر 59.99 دولارًا ونسخة '
+                           'Commander Edition بسعر 89.99 دولارًا، مع اختلاف الأسعار الإقليمية. '
+                           'منحها النقاد نحو 84 على Metacritic بحلول منتصف ديسمبر 2026، وكان لاعبو '
+                           'Steam إيجابيين بنسبة نحو أربعة من خمسة، وتجاوزت ذروتها على Steam 71 '
+                           'ألف لاعب متزامن في 5 ديسمبر.')]},
+          'fr': {'title': 'Warhammer 40,000: Dawn of War IV est le retour du RTS en décembre 2026, '
+                          'avec quatre factions, plus de 70 missions et un record sur Steam',
+                 'excerpt': 'Warhammer 40,000: Dawn of War IV est sorti sur PC le 3 décembre 2026 '
+                            'chez KING Art et Deep Silver, relançant la stratégie temps réel avec '
+                            'construction de base, quatre factions, plus de 70 missions de '
+                            'campagne sur Kronus, la coopération, Last Stand et un pic Steam de '
+                            'plus de 71 000 joueurs.',
+                 'seo_title': 'Dawn of War IV décembre 2026 — quatre factions, 70+ missions, '
+                              'record Steam, retour du RTS | GoPlayNova',
+                 'seo_desc': 'Warhammer 40,000: Dawn of War IV est sorti le 3 décembre 2026 avec '
+                             'Space Marines, Orks, Necrons et Adeptus Mechanicus, plus de 70 '
+                             'missions, coopération et Last Stand. Prix, avis, correctifs et '
+                             'programme 2027, plus des jeux de stratégie gratuits en ligne.',
+                 'body': [('p',
+                           "Warhammer 40,000: Dawn of War IV est devenu l'une des grandes "
+                           'histoires de stratégie PC de décembre 2026. Le jeu de stratégie en '
+                           'temps réel de KING Art Games, édité par Deep Silver, est sorti sur '
+                           "Steam pour Windows le 3 décembre 2026, après l'accès anticipé des "
+                           'possesseurs de la Commander Edition dès le 30 novembre. Au lieu de '
+                           'courir après de petites batailles menées par des héros, il ramène la '
+                           'série à ses racines : construction de base, points de capture, grandes '
+                           'escouades et quatre armées très différentes qui se disputent la '
+                           'planète Kronus. Pour les fans de stratégie qui attendaient depuis des '
+                           'années un RTS classique à la présentation moderne, et pour les joueurs '
+                           'qui aiment les jeux en ligne gratuits et les {cat:strategy|jeux de '
+                           "stratégie} dans le navigateur, c'est le retour du mois."),
+                          ('h2', 'Un week-end de lancement record sur Steam'),
+                          ('p',
+                           "Les chiffres montrent l'appétit du public. Le suivi de SteamDB a "
+                           'relevé un pic de plus de 71 000 joueurs simultanés le samedi 5 '
+                           'décembre 2026, au-dessus des quelque 69 000 de la soirée de lancement, '
+                           "et la presse a parlé d'un record pour la série. Les joueurs simultanés "
+                           'ne sont pas des exemplaires vendus, et il ne faut pas inventer un '
+                           "total de ventes officiel à partir d'eux, mais un pic de cet ordre "
+                           'place Dawn of War IV dans la même conversation que les plus gros '
+                           'lancements récents de stratégie en temps réel. Il a aussi dominé les '
+                           'meilleures ventes Steam pendant sa première semaine, ce qui compte '
+                           "pour un genre que beaucoup d'éditeurs jugeaient trop niche pour une "
+                           'sortie plein tarif.'),
+                          ('p',
+                           "L'édition standard est affichée à 59,99 dollars, et la Commander "
+                           "Edition à 89,99 dollars ajoute le contenu d'extension de la première "
+                           "année et la bande-son. Les prix exacts et d'éventuelles remises "
+                           'temporaires varient selon la région et le jour : la page Steam de '
+                           "votre pays reste la référence avant d'acheter. Ce qui est clair, c'est "
+                           'que les joueurs ont accepté de payer plein tarif pour un RTS '
+                           "traditionnel, ce que l'industrie n'avait pas vu à cette échelle depuis "
+                           'longtemps.'),
+                          ('h2', 'Quatre factions qui se jouent vraiment différemment'),
+                          ('p',
+                           'La sélection de lancement réunit Space Marines, Orks, Necrons et '
+                           'Adeptus Mechanicus, ces derniers jouables pour la première fois dans '
+                           'la série. Les Space Marines, représentés notamment par les Blood '
+                           'Ravens et les Dark Angels, alignent de petites escouades chères et '
+                           'résistantes qui gagnent les combats équitables mais punissent les '
+                           "pertes imprudentes. Les Orks sont l'inverse : bon marché, nombreux et "
+                           'agressifs, ils construisent leur élan grâce au Waaagh! à mesure que la '
+                           'bataille grandit. Les Necrons avancent derrière leur Power Matrix, un '
+                           'réseau qui soutient et soigne leurs forces tout en alimentant leur '
+                           "ressource Dominion. L'Adeptus Mechanicus relie ses bâtiments en réseau "
+                           'Noosphere, transformant le plan de la base en arme à part entière.'),
+                          ('p',
+                           'Cette asymétrie est le cœur du jeu. Les critiques ont souligné à '
+                           'répétition à quel point les quatre économies diffèrent, au lieu de '
+                           'quatre armées partageant un même modèle sous des apparences '
+                           "différentes. Apprendre une faction n'enseigne pas les autres, ce qui "
+                           'donne au jeu une profondeur durable en multijoueur comme en '
+                           "coopération. C'est le même plaisir qui rend le contrôle de territoire "
+                           'dans {game:territory-io-arena|Territory.io Arena} ou la défense par '
+                           'vagues dans {game:tower-defense-kingdom|Tower Defense Kingdom} si '
+                           "rejouables, à l'échelle d'un champ de bataille complet avec des "
+                           "centaines d'unités."),
+                          ('h2', 'Plus de 70 missions de campagne sur Kronus'),
+                          ('p',
+                           'Kronus, la planète familière des vétérans de Dark Crusade, accueille '
+                           'quatre campagnes de faction totalisant plus de 70 missions, jouables '
+                           "en solo ou en coopération à deux. Les estimations d'une première "
+                           "partie varient beaucoup, d'environ une journée de jeu à plus de 30 "
+                           'heures, selon la difficulté et le nombre de missions optionnelles et '
+                           'ramifiées choisies. Cette taille est inhabituelle pour un RTS moderne, '
+                           'où les campagnes servent souvent de court tutoriel au multijoueur. '
+                           "Ici, la campagne est clairement une raison principale d'acheter, avec "
+                           'des choix ramifiés dans certaines histoires de faction et des missions '
+                           "que l'on peut manquer en une seule partie."),
+                          ('p',
+                           "Autour des campagnes se trouvent l'escarmouche, le multijoueur "
+                           'compétitif et le retour de Last Stand, la défense coopérative par '
+                           'vagues appréciée depuis Dawn of War II. Il y a aussi un Army Painter '
+                           "qui permet de personnaliser pièces d'armure, matériaux et usure, une "
+                           'fonction que les fans du Warhammer sur table ont immédiatement '
+                           'reconnue comme leur hobby traduit dans le jeu. Ensemble, ces modes '
+                           'couvrent les trois façons dont les stratèges passent réellement leur '
+                           "temps : missions d'histoire avec un ami, batailles classées contre des "
+                           'inconnus et défense coopérative détendue contre des vagues '
+                           'croissantes, comme survivre à des hordes grandissantes dans '
+                           '{game:monster-survivors|Monster Survivors}.'),
+                          ('h2', 'Avis, correctifs et aspérités'),
+                          ('p',
+                           "L'accueil critique a été fort. À la mi-décembre, la version PC "
+                           'affichait 84 sur Metacritic avec plus de 50 critiques, OpenCritic dans '
+                           'une fourchette similaire et la plupart des testeurs le recommandant. '
+                           'Les avis des joueurs Steam étaient plus froids, environ quatre '
+                           "positifs sur cinq à la mi-décembre, l'équilibre entre factions, les "
+                           'erreurs de connexion et les bugs de lancement étant les plaintes les '
+                           "plus fréquentes. Cet écart entre critiques et joueurs mérite d'être "
+                           "connu avant l'achat : le design est largement salué, tandis que "
+                           "l'équilibre en ligne et le polissage technique se stabilisent encore."),
+                          ('p',
+                           'KING Art corrige vite, avec des correctifs urgents les 4 et 8 décembre '
+                           "et un Patch 1 plus important le 10 décembre 2026 pour l'équilibre et "
+                           'la stabilité. Pour un jeu de stratégie multijoueur, ce rythme compte '
+                           'autant que la note de lancement, car un équilibre de factions instable '
+                           'peut vider les échelles classées en quelques semaines. Ceux qui '
+                           'préfèrent attendre peuvent raisonnablement surveiller les prochains '
+                           'correctifs, tandis que les joueurs de campagne disposent déjà de '
+                           "dizaines d'heures qui ne dépendent pas du tout de l'équilibre classé."),
+                          ('h2', 'La suite en 2027'),
+                          ('p',
+                           "La feuille de route s'étend déjà sur 2027. Un mode Crusade, dans "
+                           "l'esprit de la carte de campagne bien-aimée de Dark Crusade, est "
+                           'attendu en mise à jour gratuite début 2027 avec de nouvelles cartes. '
+                           "L'extension de la première année ajoute ensuite un prologue Blood "
+                           "Ravens au printemps 2027 et la campagne Aftermath à l'été 2027, qui "
+                           'apporte une cinquième faction jouable volontairement pas encore '
+                           'nommée. Les possesseurs de la Commander Edition reçoivent ce contenu '
+                           "dans leur édition, tandis que les joueurs de l'édition standard "
+                           "pourront l'acheter séparément."),
+                          ('p',
+                           'Ce plan dit comment Deep Silver voit le jeu : non pas un lancement '
+                           "d'un mois, mais une plateforme pour un an ou plus de factions, de "
+                           'campagnes et de modes. Si la cinquième faction réussit et si le mode '
+                           'Crusade livre la carte de conquête rejouable dont les fans se '
+                           'souviennent, Dawn of War IV pourrait ancrer la stratégie PC pendant '
+                           '2027 comme ses prédécesseurs ont ancré le genre il y a deux '
+                           'décennies.'),
+                          ('h2',
+                           'Pourquoi cela compte pour la stratégie et les jeux gratuits en ligne'),
+                          ('p',
+                           "Dawn of War IV compte au-delà de Warhammer parce qu'il prouve, avec de "
+                           'vrais chiffres de joueurs, que la stratégie en temps réel avec '
+                           'construction de base a encore un large public quand elle est '
+                           'généreuse. Quatre factions distinctes, une campagne coopérative de '
+                           "plus de 70 missions, Last Stand, un peintre d'armée et un an de "
+                           'contenu planifié sont une déclaration de confiance. Les jeux de '
+                           'stratégie plus petits, y compris ceux du navigateur, profitent de '
+                           'cette attention renouvelée : les joueurs qui redécouvrent le genre '
+                           'grâce à un gros lancement cherchent souvent des sessions plus courtes '
+                           'entre deux missions, et des jeux en ligne gratuits comme '
+                           '{game:snake-arena|Snake Arena} et nos {cat:strategy|jeux de stratégie} '
+                           'comblent exactement ce vide, en jeu instantané et sans '
+                           'téléchargement.'),
+                          ('p',
+                           "Que vous l'achetiez maintenant plein tarif, que vous attendiez les "
+                           'prochains correctifs ou que vous profitiez simplement du renouveau '
+                           'stratégique via les jeux en ligne gratuits, décembre 2026 a donné aux '
+                           "fans de RTS le retour qu'ils demandaient. Vous pouvez suivre d'autres "
+                           'lancements, records et tendances de ce type dans notre '
+                           '{articles|section articles}.'),
+                          ('h2', 'Questions fréquentes sur Dawn of War IV'),
+                          ('p',
+                           'Quand Warhammer 40,000: Dawn of War IV est-il sorti ? Il est sorti sur '
+                           'PC via Steam le 3 décembre 2026, avec un accès anticipé Commander '
+                           'Edition dès le 30 novembre 2026. Il est développé par KING Art Games '
+                           'et édité par Deep Silver.'),
+                          ('p',
+                           'Quelles factions sont jouables ? Quatre au lancement : Space Marines, '
+                           'Orks, Necrons et Adeptus Mechanicus pour ses débuts dans la série. Une '
+                           "cinquième faction est prévue dans l'extension Aftermath à l'été 2027 "
+                           "mais n'a pas été nommée."),
+                          ('p',
+                           'Quelle est la durée de la campagne ? Plus de 70 missions réparties en '
+                           'quatre campagnes de faction sur Kronus, jouables en solo ou en '
+                           'coopération. Une première partie est couramment estimée à environ 24 '
+                           'heures ou plus, selon la difficulté et les missions optionnelles.'),
+                          ('p',
+                           "Combien coûte-t-il et comment a-t-il été reçu ? L'édition standard est "
+                           'à 59,99 dollars et la Commander Edition à 89,99 dollars, prix '
+                           'régionaux variables. Les critiques lui donnaient environ 84 sur '
+                           'Metacritic à la mi-décembre 2026, les joueurs Steam étaient positifs à '
+                           'environ quatre sur cinq, et son pic Steam a dépassé 71 000 joueurs '
+                           'simultanés le 5 décembre.')]},
+          'es': {'title': 'Warhammer 40,000: Dawn of War IV es el regreso del RTS en diciembre de '
+                          '2026, con cuatro facciones, más de 70 misiones y un récord en Steam',
+                 'excerpt': 'Warhammer 40,000: Dawn of War IV se lanzó en PC el 3 de diciembre de '
+                            '2026 de la mano de KING Art y Deep Silver, recuperando la estrategia '
+                            'en tiempo real con construcción de bases, cuatro facciones, más de 70 '
+                            'misiones de campaña en Kronus, cooperativo, Last Stand y un pico en '
+                            'Steam de más de 71.000 jugadores.',
+                 'seo_title': 'Dawn of War IV diciembre 2026 — cuatro facciones, 70+ misiones, '
+                              'récord en Steam, regreso del RTS | GoPlayNova',
+                 'seo_desc': 'Warhammer 40,000: Dawn of War IV se lanzó el 3 de diciembre de 2026 '
+                             'con Space Marines, Orks, Necrons y Adeptus Mechanicus, más de 70 '
+                             'misiones, cooperativo y Last Stand. Precios, reseñas, parches y lo '
+                             'que viene en 2027, además de juegos de estrategia gratis online.',
+                 'body': [('p',
+                           'Warhammer 40,000: Dawn of War IV se ha convertido en una de las '
+                           'grandes historias de estrategia para PC de diciembre de 2026. El juego '
+                           'de estrategia en tiempo real de KING Art Games, publicado por Deep '
+                           'Silver, se lanzó en Steam para Windows el 3 de diciembre de 2026, '
+                           'después de que los propietarios de la Commander Edition entraran '
+                           'antes, el 30 de noviembre. En lugar de perseguir batallas pequeñas '
+                           'lideradas por héroes, devuelve la serie a sus raíces: construcción de '
+                           'bases, puntos de captura, grandes escuadrones y cuatro ejércitos muy '
+                           'diferentes luchando por el planeta Kronus. Para los fans de la '
+                           'estrategia que llevaban años esperando un RTS clásico con presentación '
+                           'moderna, y para quienes disfrutan de juegos gratis online y '
+                           '{cat:strategy|juegos de estrategia} en el navegador, es el regreso del '
+                           'mes.'),
+                          ('h2', 'Un fin de semana de lanzamiento récord en Steam'),
+                          ('p',
+                           'Las cifras muestran el hambre del público. El seguimiento de SteamDB '
+                           'registró un pico de más de 71.000 jugadores simultáneos el sábado 5 de '
+                           'diciembre de 2026, por encima de los cerca de 69.000 de la noche del '
+                           'lanzamiento, y la cobertura lo describió como un récord de la serie. '
+                           'Los jugadores simultáneos no son copias vendidas, y no debe inventarse '
+                           'un total oficial de ventas a partir de ellos, pero un pico así coloca '
+                           'a Dawn of War IV en la misma conversación que los mayores lanzamientos '
+                           'recientes de estrategia en tiempo real. También encabezó las listas de '
+                           'más vendidos de Steam durante su primera semana, algo importante para '
+                           'un género que muchos editores consideraban demasiado de nicho para un '
+                           'lanzamiento a precio completo.'),
+                          ('p',
+                           'La edición estándar cuesta 59,99 dólares y la Commander Edition 89,99 '
+                           'dólares, añadiendo el contenido de expansión del primer año y la banda '
+                           'sonora. Los precios exactos y cualquier descuento temporal varían por '
+                           'región y día, así que la página de Steam de tu país es la referencia '
+                           'antes de comprar. Lo claro es que los jugadores estuvieron dispuestos '
+                           'a pagar precio completo por un RTS tradicional otra vez, algo que la '
+                           'industria no veía a esta escala desde hacía mucho.'),
+                          ('h2', 'Cuatro facciones que se juegan de verdad de forma distinta'),
+                          ('p',
+                           'La alineación de lanzamiento es Space Marines, Orks, Necrons y Adeptus '
+                           'Mechanicus, estos últimos jugables por primera vez en la serie. Los '
+                           'Space Marines, representados por capítulos como Blood Ravens y Dark '
+                           'Angels, despliegan escuadrones pequeños, caros y resistentes que ganan '
+                           'los combates justos pero castigan las pérdidas descuidadas. Los Orks '
+                           'son lo contrario: baratos, numerosos y agresivos, construyendo impulso '
+                           'con su Waaagh! a medida que crece la batalla. Los Necrons avanzan tras '
+                           'su Power Matrix, una red que apoya y cura a sus fuerzas mientras '
+                           'alimenta su propio recurso Dominion. El Adeptus Mechanicus enlaza sus '
+                           'edificios en una red Noosphere, convirtiendo el diseño cuidadoso de la '
+                           'base en un arma en sí mismo.'),
+                          ('p',
+                           'Esa asimetría es el corazón del juego. Las reseñas destacaron una y '
+                           'otra vez lo distintas que se sienten las cuatro economías, en lugar de '
+                           'cuatro ejércitos con la misma plantilla y distinto aspecto. Aprender '
+                           'una facción no te enseña las demás, lo que da profundidad a largo '
+                           'plazo tanto en multijugador como en cooperativo. Es el mismo placer '
+                           'que hace tan rejugables el control de territorio en '
+                           '{game:territory-io-arena|Territory.io Arena} o la defensa por oleadas '
+                           'en {game:tower-defense-kingdom|Tower Defense Kingdom}, a escala de un '
+                           'campo de batalla completo con cientos de unidades.'),
+                          ('h2', 'Más de 70 misiones de campaña en Kronus'),
+                          ('p',
+                           'Kronus, el planeta familiar para los veteranos de Dark Crusade, acoge '
+                           'cuatro campañas de facción con más de 70 misiones en total, jugables '
+                           'en solitario o en cooperativo de dos jugadores. Las estimaciones de '
+                           'una primera partida varían mucho, desde aproximadamente un día de '
+                           'juego hasta más de 30 horas, según la dificultad y cuántas misiones '
+                           'opcionales y ramificadas tomes. Ese tamaño es inusual en un RTS '
+                           'moderno, donde las campañas suelen ser un tutorial corto para el '
+                           'multijugador. Aquí la campaña es claramente una razón principal de '
+                           'compra, con decisiones ramificadas en algunas historias de facción y '
+                           'misiones que puedes perderte en una sola partida.'),
+                          ('p',
+                           'Alrededor de las campañas están la escaramuza, el multijugador '
+                           'competitivo y el regreso de Last Stand, la defensa cooperativa por '
+                           'oleadas favorita desde Dawn of War II. También hay un Army Painter que '
+                           'permite personalizar piezas de armadura, materiales y desgaste, una '
+                           'función que los fans del Warhammer de mesa reconocieron al instante '
+                           'como su afición traducida al juego. Juntos, estos modos cubren las '
+                           'tres formas en que los jugadores de estrategia pasan realmente su '
+                           'tiempo: misiones de historia con un amigo, batallas clasificatorias '
+                           'contra desconocidos y defensa cooperativa relajada contra oleadas '
+                           'crecientes, como sobrevivir a hordas crecientes en '
+                           '{game:monster-survivors|Monster Survivors}.'),
+                          ('h2', 'Reseñas, parches y asperezas'),
+                          ('p',
+                           'La recepción crítica ha sido fuerte. A mediados de diciembre, la '
+                           'versión de PC tenía un 84 en Metacritic con más de 50 críticos, '
+                           'OpenCritic en un rango similar y la mayoría de reseñadores '
+                           'recomendándolo. Las reseñas de usuarios de Steam fueron más frías, en '
+                           'torno a cuatro de cada cinco positivas a mediados de diciembre, con el '
+                           'equilibrio entre facciones, los errores de conexión y los fallos de '
+                           'lanzamiento como quejas más comunes. Esa brecha entre críticos y '
+                           'jugadores merece conocerse antes de comprar: el diseño es ampliamente '
+                           'elogiado, mientras el equilibrio en vivo y el pulido técnico aún se '
+                           'están asentando.'),
+                          ('p',
+                           'KING Art está parcheando rápido, con correcciones urgentes el 4 y el 8 '
+                           'de diciembre y un Patch 1 mayor el 10 de diciembre de 2026 para '
+                           'equilibrio y estabilidad. Para un juego de estrategia multijugador, '
+                           'ese ritmo importa tanto como la nota de lanzamiento, porque un '
+                           'equilibrio de facciones inestable puede vaciar las clasificaciones en '
+                           'semanas. Quien prefiera esperar puede vigilar razonablemente los '
+                           'próximos parches, mientras los jugadores de campaña ya tienen decenas '
+                           'de horas que no dependen en absoluto del equilibrio clasificatorio.'),
+                          ('h2', 'Lo que viene en 2027'),
+                          ('p',
+                           'La hoja de ruta ya se extiende por 2027. Se espera un modo Crusade, en '
+                           'el espíritu del querido mapa de campaña de Dark Crusade, como '
+                           'actualización gratuita a principios de 2027 junto a nuevos mapas. La '
+                           'expansión del primer año añade después un prólogo de los Blood Ravens '
+                           'en primavera de 2027 y la campaña Aftermath en verano de 2027, que '
+                           'trae una quinta facción jugable deliberadamente aún sin nombre. Los '
+                           'propietarios de la Commander Edition reciben ese contenido en su '
+                           'edición, mientras los de la edición estándar podrán comprarlo por '
+                           'separado.'),
+                          ('p',
+                           'Ese plan dice cómo ve Deep Silver el juego: no como un lanzamiento de '
+                           'un mes, sino como plataforma para un año o más de facciones, campañas '
+                           'y modos. Si la quinta facción funciona y el modo Crusade entrega el '
+                           'mapa de conquista rejugable que recuerdan los fans, Dawn of War IV '
+                           'podría anclar la estrategia en PC durante 2027 como sus predecesores '
+                           'anclaron el género hace dos décadas.'),
+                          ('h2', 'Por qué importa para la estrategia y los juegos gratis online'),
+                          ('p',
+                           'Dawn of War IV importa más allá de Warhammer porque demuestra, con '
+                           'cifras reales de jugadores, que la estrategia en tiempo real con '
+                           'construcción de bases aún tiene un público amplio cuando se ofrece con '
+                           'generosidad. Cuatro facciones distintas, una campaña cooperativa de '
+                           'más de 70 misiones, Last Stand, un pintor de ejércitos y un año de '
+                           'contenido planificado son una declaración de confianza. Los juegos de '
+                           'estrategia más pequeños, incluidos los de navegador, se benefician de '
+                           'esa atención renovada: quienes redescubren el género con un gran '
+                           'lanzamiento suelen buscar sesiones más cortas entre misiones, y juegos '
+                           'gratis online como {game:snake-arena|Snake Arena} y nuestros '
+                           '{cat:strategy|juegos de estrategia} llenan exactamente ese hueco con '
+                           'juego instantáneo y sin descargas.'),
+                          ('p',
+                           'Tanto si lo compras ahora a precio completo, esperas a los próximos '
+                           'parches o simplemente disfrutas del renacimiento estratégico con '
+                           'juegos gratis online, diciembre de 2026 ha dado a los fans del RTS el '
+                           'regreso que pedían. Puedes seguir más lanzamientos, récords y '
+                           'tendencias así en nuestra {articles|sección de artículos}.'),
+                          ('h2', 'Preguntas frecuentes sobre Dawn of War IV'),
+                          ('p',
+                           '¿Cuándo salió Warhammer 40,000: Dawn of War IV? Se lanzó en PC vía '
+                           'Steam el 3 de diciembre de 2026, con acceso anticipado de la Commander '
+                           'Edition desde el 30 de noviembre de 2026. Lo desarrolla KING Art Games '
+                           'y lo publica Deep Silver.'),
+                          ('p',
+                           '¿Qué facciones son jugables? Cuatro en el lanzamiento: Space Marines, '
+                           'Orks, Necrons y Adeptus Mechanicus en su debut en la serie. Una quinta '
+                           'facción está planeada para la expansión Aftermath en verano de 2027 '
+                           'pero aún no tiene nombre.'),
+                          ('p',
+                           '¿Cuánto dura la campaña? Hay más de 70 misiones en cuatro campañas de '
+                           'facción en Kronus, jugables en solitario o en cooperativo. Una primera '
+                           'partida se estima comúnmente en unas 24 horas o más, según la '
+                           'dificultad y las misiones opcionales.'),
+                          ('p',
+                           '¿Cuánto cuesta y cómo fue recibido? La edición estándar cuesta 59,99 '
+                           'dólares y la Commander Edition 89,99 dólares, con precios regionales '
+                           'variables. Los críticos le dieron unos 84 en Metacritic a mediados de '
+                           'diciembre de 2026, los jugadores de Steam fueron positivos en torno a '
+                           'cuatro de cada cinco, y su pico en Steam superó los 71.000 jugadores '
+                           'simultáneos el 5 de diciembre.')]},
+          'pt': {'title': 'Warhammer 40,000: Dawn of War IV é o regresso do RTS em dezembro de '
+                          '2026, com quatro fações, mais de 70 missões e um recorde na Steam',
+                 'excerpt': 'Warhammer 40,000: Dawn of War IV foi lançado no PC a 3 de dezembro de '
+                            '2026 pela KING Art e Deep Silver, trazendo de volta a estratégia em '
+                            'tempo real com construção de bases, quatro fações, mais de 70 missões '
+                            'de campanha em Kronus, cooperativo, Last Stand e um pico na Steam '
+                            'acima de 71 mil jogadores.',
+                 'seo_title': 'Dawn of War IV dezembro 2026 — quatro fações, 70+ missões, recorde '
+                              'Steam, regresso do RTS | GoPlayNova',
+                 'seo_desc': 'Warhammer 40,000: Dawn of War IV foi lançado a 3 de dezembro de 2026 '
+                             'com Space Marines, Orks, Necrons e Adeptus Mechanicus, mais de 70 '
+                             'missões, cooperativo e Last Stand. Preços, análises, correções e o '
+                             'que vem em 2027, além de jogos de estratégia grátis online.',
+                 'body': [('p',
+                           'Warhammer 40,000: Dawn of War IV tornou-se uma das grandes histórias '
+                           'de estratégia no PC de dezembro de 2026. O jogo de estratégia em tempo '
+                           'real da KING Art Games, publicado pela Deep Silver, foi lançado na '
+                           'Steam para Windows a 3 de dezembro de 2026, depois de os donos da '
+                           'Commander Edition entrarem mais cedo, a 30 de novembro. Em vez de '
+                           'perseguir batalhas pequenas lideradas por heróis, devolve a série às '
+                           'suas raízes: construção de bases, pontos de captura, grandes '
+                           'esquadrões e quatro exércitos muito diferentes a lutar pelo planeta '
+                           'Kronus. Para os fãs de estratégia que esperavam há anos um RTS '
+                           'clássico com apresentação moderna, e para quem gosta de jogos grátis '
+                           'online e {cat:strategy|jogos de estratégia} no navegador, é o regresso '
+                           'do mês.'),
+                          ('h2', 'Um fim de semana de lançamento recorde na Steam'),
+                          ('p',
+                           'Os números mostram a fome do público. O acompanhamento da SteamDB '
+                           'registou um pico de mais de 71 mil jogadores simultâneos no sábado, 5 '
+                           'de dezembro de 2026, acima dos cerca de 69 mil da noite de lançamento, '
+                           'e a cobertura descreveu-o como um recorde da série. Jogadores '
+                           'simultâneos não são cópias vendidas, e não se deve inventar um total '
+                           'oficial de vendas a partir deles, mas um pico assim coloca Dawn of War '
+                           'IV na mesma conversa que os maiores lançamentos recentes de estratégia '
+                           'em tempo real. Também liderou as listas de mais vendidos da Steam '
+                           'durante a primeira semana, o que importa para um género que muitos '
+                           'editores consideravam demasiado de nicho para um lançamento a preço '
+                           'inteiro.'),
+                          ('p',
+                           'A edição padrão custa 59,99 dólares e a Commander Edition 89,99 '
+                           'dólares, acrescentando o conteúdo de expansão do primeiro ano e a '
+                           'banda sonora. Os preços exatos e quaisquer descontos temporários '
+                           'variam por região e por dia, por isso a página da Steam do seu país é '
+                           'a referência antes de comprar. O que está claro é que os jogadores '
+                           'estiveram dispostos a pagar preço inteiro por um RTS tradicional outra '
+                           'vez, algo que a indústria não via nesta escala há muito tempo.'),
+                          ('h2', 'Quatro fações que se jogam mesmo de forma diferente'),
+                          ('p',
+                           'O alinhamento de lançamento é Space Marines, Orks, Necrons e Adeptus '
+                           'Mechanicus, estes últimos jogáveis pela primeira vez na série. Os '
+                           'Space Marines, representados por capítulos como Blood Ravens e Dark '
+                           'Angels, apresentam esquadrões pequenos, caros e resistentes que vencem '
+                           'combates justos mas punem perdas descuidadas. Os Orks são o contrário: '
+                           'baratos, numerosos e agressivos, construindo impulso com o seu Waaagh! '
+                           'à medida que a batalha cresce. Os Necrons avançam atrás da sua Power '
+                           'Matrix, uma rede que apoia e cura as suas forças enquanto alimenta o '
+                           'seu próprio recurso Dominion. O Adeptus Mechanicus liga os seus '
+                           'edifícios numa rede Noosphere, transformando o desenho cuidadoso da '
+                           'base numa arma em si mesmo.'),
+                          ('p',
+                           'Essa assimetria é o coração do jogo. As análises destacaram '
+                           'repetidamente como as quatro economias se sentem diferentes, em vez de '
+                           'quatro exércitos com o mesmo molde e aspeto diferente. Aprender uma '
+                           'fação não ensina as outras, o que dá profundidade a longo prazo tanto '
+                           'no multijogador como no cooperativo. É o mesmo prazer que torna tão '
+                           'rejogáveis o controlo de território em '
+                           '{game:territory-io-arena|Territory.io Arena} ou a defesa por vagas em '
+                           '{game:tower-defense-kingdom|Tower Defense Kingdom}, à escala de um '
+                           'campo de batalha completo com centenas de unidades.'),
+                          ('h2', 'Mais de 70 missões de campanha em Kronus'),
+                          ('p',
+                           'Kronus, o planeta familiar aos veteranos de Dark Crusade, acolhe '
+                           'quatro campanhas de fação com mais de 70 missões no total, jogáveis a '
+                           'solo ou em cooperativo de dois jogadores. As estimativas de uma '
+                           'primeira partida variam muito, de cerca de um dia de jogo a mais de 30 '
+                           'horas, conforme a dificuldade e quantas missões opcionais e '
+                           'ramificadas escolher. Esse tamanho é invulgar num RTS moderno, onde as '
+                           'campanhas são muitas vezes um tutorial curto para o multijogador. Aqui '
+                           'a campanha é claramente uma razão principal de compra, com escolhas '
+                           'ramificadas em algumas histórias de fação e missões que pode perder '
+                           'numa só partida.'),
+                          ('p',
+                           'À volta das campanhas estão a escaramuça, o multijogador competitivo e '
+                           'o regresso de Last Stand, a defesa cooperativa por vagas favorita '
+                           'desde Dawn of War II. Há também um Army Painter que permite '
+                           'personalizar peças de armadura, materiais e desgaste, uma função que '
+                           'os fãs do Warhammer de mesa reconheceram de imediato como o seu '
+                           'passatempo traduzido para o jogo. Juntos, estes modos cobrem as três '
+                           'formas como os jogadores de estratégia passam realmente o tempo: '
+                           'missões de história com um amigo, batalhas classificadas contra '
+                           'desconhecidos e defesa cooperativa descontraída contra vagas '
+                           'crescentes, como sobreviver a hordas crescentes em '
+                           '{game:monster-survivors|Monster Survivors}.'),
+                          ('h2', 'Análises, correções e asperezas'),
+                          ('p',
+                           'A receção crítica foi forte. Em meados de dezembro, a versão PC tinha '
+                           '84 no Metacritic com mais de 50 críticos, o OpenCritic numa faixa '
+                           'semelhante e a maioria dos analistas a recomendá-lo. As análises de '
+                           'utilizadores da Steam foram mais frias, cerca de quatro em cada cinco '
+                           'positivas em meados de dezembro, com o equilíbrio entre fações, erros '
+                           'de ligação e falhas de lançamento como queixas mais comuns. Essa '
+                           'diferença entre críticos e jogadores merece ser conhecida antes de '
+                           'comprar: o desenho é amplamente elogiado, enquanto o equilíbrio ao '
+                           'vivo e o polimento técnico ainda estão a assentar.'),
+                          ('p',
+                           'A KING Art está a corrigir depressa, com correções urgentes a 4 e 8 de '
+                           'dezembro e um Patch 1 maior a 10 de dezembro de 2026 para equilíbrio e '
+                           'estabilidade. Para um jogo de estratégia multijogador, esse ritmo '
+                           'importa tanto como a nota de lançamento, porque um equilíbrio de '
+                           'fações instável pode esvaziar as classificações em semanas. Quem '
+                           'preferir esperar pode vigiar razoavelmente as próximas correções, '
+                           'enquanto os jogadores de campanha já têm dezenas de horas que não '
+                           'dependem de todo do equilíbrio classificatório.'),
+                          ('h2', 'O que vem em 2027'),
+                          ('p',
+                           'O roteiro já se estende por 2027. Espera-se um modo Crusade, no '
+                           'espírito do amado mapa de campanha de Dark Crusade, como atualização '
+                           'gratuita no início de 2027 juntamente com novos mapas. A expansão do '
+                           'primeiro ano acrescenta depois um prólogo dos Blood Ravens na '
+                           'primavera de 2027 e a campanha Aftermath no verão de 2027, que traz '
+                           'uma quinta fação jogável deliberadamente ainda sem nome. Os donos da '
+                           'Commander Edition recebem esse conteúdo na sua edição, enquanto os da '
+                           'edição padrão poderão comprá-lo separadamente.'),
+                          ('p',
+                           'Esse plano diz como a Deep Silver vê o jogo: não como um lançamento de '
+                           'um mês, mas como plataforma para um ano ou mais de fações, campanhas e '
+                           'modos. Se a quinta fação resultar e o modo Crusade entregar o mapa de '
+                           'conquista rejogável de que os fãs se lembram, Dawn of War IV poderá '
+                           'ancorar a estratégia no PC durante 2027 como os seus antecessores '
+                           'ancoraram o género há duas décadas.'),
+                          ('h2', 'Porque importa para a estratégia e os jogos grátis online'),
+                          ('p',
+                           'Dawn of War IV importa além de Warhammer porque prova, com números '
+                           'reais de jogadores, que a estratégia em tempo real com construção de '
+                           'bases ainda tem um público amplo quando é oferecida com generosidade. '
+                           'Quatro fações distintas, uma campanha cooperativa de mais de 70 '
+                           'missões, Last Stand, um pintor de exércitos e um ano de conteúdo '
+                           'planeado são uma declaração de confiança. Os jogos de estratégia mais '
+                           'pequenos, incluindo os de navegador, beneficiam dessa atenção '
+                           'renovada: quem redescobre o género com um grande lançamento procura '
+                           'muitas vezes sessões mais curtas entre missões, e jogos grátis online '
+                           'como {game:snake-arena|Snake Arena} e os nossos {cat:strategy|jogos de '
+                           'estratégia} preenchem exatamente esse vazio com jogo instantâneo e sem '
+                           'descarregamentos.'),
+                          ('p',
+                           'Quer o compre agora a preço inteiro, espere pelas próximas correções '
+                           'ou simplesmente aproveite o renascimento estratégico com jogos grátis '
+                           'online, dezembro de 2026 deu aos fãs de RTS o regresso que pediam. '
+                           'Pode seguir mais lançamentos, recordes e tendências assim na nossa '
+                           '{articles|secção de artigos}.'),
+                          ('h2', 'Perguntas frequentes sobre Dawn of War IV'),
+                          ('p',
+                           'Quando saiu Warhammer 40,000: Dawn of War IV? Foi lançado no PC via '
+                           'Steam a 3 de dezembro de 2026, com acesso antecipado da Commander '
+                           'Edition desde 30 de novembro de 2026. É desenvolvido pela KING Art '
+                           'Games e publicado pela Deep Silver.'),
+                          ('p',
+                           'Que fações são jogáveis? Quatro no lançamento: Space Marines, Orks, '
+                           'Necrons e Adeptus Mechanicus na sua estreia na série. Uma quinta fação '
+                           'está planeada para a expansão Aftermath no verão de 2027 mas ainda não '
+                           'tem nome.'),
+                          ('p',
+                           'Quanto dura a campanha? Há mais de 70 missões em quatro campanhas de '
+                           'fação em Kronus, jogáveis a solo ou em cooperativo. Uma primeira '
+                           'partida é comummente estimada em cerca de 24 horas ou mais, conforme a '
+                           'dificuldade e as missões opcionais.'),
+                          ('p',
+                           'Quanto custa e como foi recebido? A edição padrão custa 59,99 dólares '
+                           'e a Commander Edition 89,99 dólares, com preços regionais variáveis. '
+                           'Os críticos deram-lhe cerca de 84 no Metacritic em meados de dezembro '
+                           'de 2026, os jogadores da Steam foram positivos em cerca de quatro em '
+                           'cada cinco, e o seu pico na Steam passou os 71 mil jogadores '
+                           'simultâneos a 5 de dezembro.')]}}},
+{'slug': 'halo-movie-warcraft-tv-series-skydance-december-2026',
  'date': '2026-12-20',
  'hero': 'halo-warcraft-cinema-red-seats-photo.webp',
  'hero_kind': 'real',
