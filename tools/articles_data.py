@@ -15,7 +15,826 @@
 # Body blocks: ("h2", text) / ("p", text). Inline internal links:
 #   {game:<slug>|<label>}  {cat:<slug>|<label>}  {articles|<label>}
 # Arabic copy is Fusha (owner order). No invented statistics or fake news.
-ARTICLES = [{'slug': 'ark-survival-ascended-7-million-xbox-free-december-2026',
+ARTICLES = [{'slug': 'halo-movie-warcraft-tv-series-skydance-december-2026',
+ 'date': '2026-12-20',
+ 'hero': 'halo-warcraft-cinema-red-seats-photo.webp',
+ 'hero_kind': 'real',
+ 'inline': 'halo-warcraft-film-tv-worlds-art.webp',
+ 'inline_kind': 'generated',
+ 'inline_alt': {'en': 'Illustration of a futuristic armoured space soldier and fantasy warriors '
+                      'facing a glowing film strip between a ring-shaped space station and a '
+                      'castle with a dragon',
+                'ar': 'رسم توضيحي لجندي فضاء مستقبلي مدرع ومحاربين من عالم الخيال أمام شريط فيلم '
+                      'متوهج بين محطة فضائية حلقية وقلعة يحلق فوقها تنين',
+                'fr': "Illustration d'un soldat spatial futuriste en armure et de guerriers "
+                      'fantastiques face à une pellicule lumineuse entre une station spatiale en '
+                      'anneau et un château survolé par un dragon',
+                'es': 'Ilustración de un soldado espacial futurista con armadura y guerreros de '
+                      'fantasía ante una tira de película luminosa entre una estación espacial en '
+                      'anillo y un castillo con un dragón',
+                'pt': 'Ilustração de um soldado espacial futurista de armadura e guerreiros de '
+                      'fantasia diante de uma tira de filme brilhante entre uma estação espacial '
+                      'em anel e um castelo com um dragão'},
+ 'related': ['monster-survivors',
+             'tower-defense-kingdom',
+             'territory-io-arena',
+             'escape-room-mysteries'],
+ 'i18n': {'en': {'title': 'Halo Is Finally Getting a Movie and Warcraft a TV Series: Xbox and '
+                          'Skydance Expand Their Deal',
+                 'excerpt': 'Xbox announced on 18 December 2026 that Halo will be developed into '
+                            'the first-ever Halo feature film, while Warcraft becomes a television '
+                            'series executive produced by Jonathan Nolan, Lisa Joy and Athena '
+                            'Wickham of Kilter Films. No cast or release dates yet — here is '
+                            'everything confirmed.',
+                 'seo_title': 'Halo Movie and Warcraft TV Series Announced by Xbox and Skydance | '
+                              'GoPlayNova',
+                 'seo_desc': 'Xbox and Skydance confirmed on 18 December 2026: the first-ever Halo '
+                             'feature film and a Warcraft TV series from Kilter Films. Cast, '
+                             'dates, the Minecraft and Call of Duty slate, plus free online games.',
+                 'body': [('p',
+                           "Two of gaming's biggest worlds are heading to new screens. On 18 "
+                           'December 2026, Xbox announced that it is expanding its partnership '
+                           'with Skydance: Halo will be developed into the first-ever Halo feature '
+                           'film, and Warcraft will become a television series. For fans of free '
+                           'online games, sci-fi shooters and fantasy strategy alike, it is one of '
+                           'the biggest adaptation stories of the year — not because a trailer '
+                           'dropped, but because two franchises that defined entire genres are '
+                           'swapping formats. Halo, which previously lived on television, is going '
+                           'to the cinema. Warcraft, which previously went to the cinema, is going '
+                           'to television. This guide explains exactly what was confirmed, what is '
+                           'still unknown, and why the announcement matters for the next few years '
+                           'of game adaptations.'),
+                          ('h2', 'What Xbox and Skydance actually announced on 18 December 2026'),
+                          ('p',
+                           'The news came in an Xbox Wire post by Kayleen Walters, President of '
+                           'Xbox XP, the division responsible for expanding Xbox franchises beyond '
+                           'games. The wording was short and deliberate: Halo will be developed '
+                           'into the first-ever Halo feature film, Warcraft will be developed into '
+                           'a television series, and the Warcraft series will be executive '
+                           "produced by Kilter Films' Jonathan Nolan, Lisa Joy and Athena Wickham. "
+                           'That is the whole confirmed package. No director, writer, cast member, '
+                           'release window or streaming platform was named for either project, and '
+                           'Xbox presented both as development announcements rather than '
+                           'productions already filming.'),
+                          ('p',
+                           'The framing matters. Xbox described Halo and Warcraft as two of the '
+                           'most beloved franchises in video gaming, noting that Halo has taken '
+                           'players on adventures across its science-fiction universe for 25 '
+                           'years, while Warcraft has given players a world to explore, stories to '
+                           'share and a community to be part of for more than three decades. The '
+                           'stated goal is to help these franchises reach more people, create '
+                           'deeper connections with players and new fans, and unlock new '
+                           'opportunities for the fandoms to grow around the world. In other '
+                           'words, this is not a side experiment: film and television are now a '
+                           'core part of how Xbox plans to grow its biggest worlds.'),
+                          ('h2', 'Halo: the first feature film in a 25-year history'),
+                          ('p',
+                           'A Halo movie has been rumoured, attempted and wished for across almost '
+                           'the entire life of the franchise, which makes the phrase "first-ever '
+                           'Halo feature film" the headline. Halo\'s universe is built for scale: '
+                           'ringworlds, starships, armoured supersoldiers and a war that spans '
+                           'planets. A theatrical film gives that scale a budget and a canvas that '
+                           'television rarely matches, and it gives casual audiences a single, '
+                           'clear entry point instead of a season of episodes. For longtime '
+                           'players, the big question is which corner of the universe the film '
+                           'chooses — a focused war story, an origin chapter, or a new corner of '
+                           'the timeline that does not require homework from the games.'),
+                          ('p',
+                           'Xbox has not answered that question yet, and honest reporting means '
+                           'saying so plainly. There is no confirmed plot, no named director and '
+                           'no casting. What the announcement does establish is intent and '
+                           'partnership: Skydance is the studio, Xbox is closely involved through '
+                           'its entertainment division, and the project is officially in '
+                           'development rather than fan speculation. Development can still take '
+                           'years, and projects at this stage can change shape, so fans should '
+                           'treat any rumoured release year or actor name with scepticism until '
+                           'Xbox or Skydance confirms it. While waiting, players who love holding '
+                           'a line against waves of enemies can get a similar rush from '
+                           '{game:monster-survivors|Monster Survivors} or the wider '
+                           '{cat:arcade|arcade games} collection, free in the browser.'),
+                          ('h2', 'Warcraft: a television series from the Fallout team'),
+                          ('p',
+                           'If Halo is the surprise, Warcraft is the statement of intent. A '
+                           'television series is arguably the natural home for Warcraft: its world '
+                           'contains multiple factions, continents, generations of heroes and '
+                           'villains, and decades of accumulated story. A film must compress that '
+                           'into two hours; a series can let kingdoms rise slowly, give rival '
+                           'factions their own episodes, and build the kind of long-form political '
+                           'and personal drama that modern prestige television does well. That is '
+                           'exactly why the names attached matter so much.'),
+                          ('p',
+                           'The series will be executive produced by Jonathan Nolan, Lisa Joy and '
+                           'Athena Wickham of Kilter Films — the team behind the Fallout '
+                           'television adaptation, which showed that a beloved game world can be '
+                           'translated to TV with respect for the source and appeal to newcomers. '
+                           'Their involvement does not guarantee success, and no showrunner, '
+                           'writer, cast or streaming home has been announced yet. But it signals '
+                           'the level of ambition: Xbox is not licensing Warcraft out for a quick '
+                           'adaptation, it is placing it with producers who have already delivered '
+                           'a hit game-to-TV translation. For strategy fans, the fantasy '
+                           'kingdom-building mood is easy to sample today in '
+                           '{game:tower-defense-kingdom|Tower Defense Kingdom} and our '
+                           '{cat:strategy|strategy games}.'),
+                          ('h2',
+                           'The great format swap: lessons from Halo on TV and Warcraft on film'),
+                          ('p',
+                           'The most interesting part of the announcement is the swap itself. Halo '
+                           'already had a live-action television series, which ran for two seasons '
+                           'on Paramount+ before ending. Warcraft already had a big-budget feature '
+                           'film in 2016, directed by Duncan Jones. Each franchise has therefore '
+                           'tried the other format first — and now each is moving to the format it '
+                           'has not tried. That does not automatically mean the earlier attempts '
+                           'failed in every way, but it does suggest Xbox and Skydance looked at '
+                           'what each world needs and reached opposite conclusions.'),
+                          ('p',
+                           "There is a sensible logic to it. Halo's identity is spectacle and "
+                           'momentum: dropships, ringworld horizons, a lone armoured figure '
+                           'against impossible odds. That reads beautifully as a cinema event. '
+                           "Warcraft's identity is breadth: many peoples, many homelands, "
+                           'alliances that shift over years. That reads beautifully as a '
+                           'multi-season series. The risk is equally clear. A Halo film must '
+                           'satisfy players who know 25 years of lore while welcoming viewers who '
+                           'know nothing, and a Warcraft series must avoid drowning newcomers in '
+                           'names and factions. Getting that balance right is where game '
+                           'adaptations usually live or die, and it is why the choice of creative '
+                           'teams, still to be fully announced, will matter more than any logo '
+                           'reveal.'),
+                          ('h2', 'Minecraft in 2027, Call of Duty in 2028: the wider Xbox slate'),
+                          ('p',
+                           'Halo and Warcraft are not arriving in isolation. Xbox used the same '
+                           'announcement to remind players of the dated projects already on the '
+                           "calendar. On 23 July 2027, Skydance's Warner Bros. and Xbox will "
+                           'release A Minecraft Movie Squared, the sequel to the 2025 hit A '
+                           'Minecraft Movie, which Xbox says set a new record for the largest '
+                           'opening weekend for a video game adaptation and finished 2025 as the '
+                           'number one movie at the domestic box office. On 30 June 2028, '
+                           'Paramount Pictures will release the Call of Duty: Modern Warfare film, '
+                           'directed and co-written by Peter Berg with Taylor Sheridan. Xbox also '
+                           'noted that Call of Duty has surpassed 40 billion dollars in lifetime '
+                           'franchise revenue.'),
+                          ('p',
+                           'Put together, the slate shows a clear strategy. Minecraft brings '
+                           'family audiences, Call of Duty brings the military-action crowd, Halo '
+                           'brings science-fiction spectacle, and Warcraft brings high-fantasy '
+                           'serial storytelling. Four of the biggest names in gaming, spread '
+                           'across cinema and television, with dated releases in 2027 and 2028 and '
+                           'two major projects in development behind them. Whether every project '
+                           'lands is unknowable today, but the direction of travel is '
+                           'unmistakable: the biggest game worlds are now treated as entertainment '
+                           'universes first and game franchises second, and adaptations are '
+                           'planned years ahead like franchise films rather than licensed as '
+                           'afterthoughts. You can follow the trend as it develops in our '
+                           '{articles|articles section}.'),
+                          ('h2', 'What fans should watch next — and what is not announced yet'),
+                          ('p',
+                           'Because development announcements attract rumours, it is worth listing '
+                           'what has not been confirmed. There is no Halo release date, director, '
+                           'writer or cast. There is no Warcraft premiere window, streaming '
+                           'platform, showrunner or cast. Nobody has confirmed which characters, '
+                           'eras or storylines either project will use. The next real signals to '
+                           'watch for are concrete attachments: a director or writer for Halo, a '
+                           'showrunner and platform for Warcraft, and eventually casting and '
+                           'production start dates. Until those arrive, treat social-media claims '
+                           'about actors or release years as speculation, however confident they '
+                           'sound.'),
+                          ('p',
+                           'That caution should not dim the significance of the news. '
+                           'Announcements like this are the starting gun: partnerships, formats '
+                           'and, for Warcraft, a proven producing team are now public and '
+                           'official. For two franchises with a combined history of well over '
+                           'fifty years, that is a genuine milestone — and a sign that the era of '
+                           'game adaptations as cheap tie-ins is over. The worlds players have '
+                           'explored for decades are being built, carefully and expensively, for '
+                           'the biggest screens there are.'),
+                          ('h2', 'FAQ: Halo movie and Warcraft TV series'),
+                          ('p',
+                           'When were the Halo movie and Warcraft series announced? On 18 December '
+                           '2026, in an Xbox Wire post by Kayleen Walters, President of Xbox XP, '
+                           'confirming an expanded partnership between Xbox and Skydance.'),
+                          ('p',
+                           'Is there a Halo movie release date or cast? No. Xbox confirmed the '
+                           'first-ever Halo feature film is in development with Skydance, but no '
+                           'director, writer, cast, plot or release window has been announced.'),
+                          ('p',
+                           'Who is making the Warcraft TV series, and where will it stream? It '
+                           'will be executive produced by Jonathan Nolan, Lisa Joy and Athena '
+                           'Wickham of Kilter Films, the team behind the Fallout television '
+                           'adaptation. No streaming platform or premiere date has been announced '
+                           'yet.'),
+                          ('p',
+                           'Did Halo and Warcraft have adaptations before? Yes. Halo had a '
+                           'live-action series that ran two seasons on Paramount+, and Warcraft '
+                           'had a feature film in 2016 directed by Duncan Jones. The new projects '
+                           'swap formats: Halo to film, Warcraft to television.'),
+                          ('p',
+                           'Where can I play free sci-fi and fantasy games right now? Here on '
+                           'GoPlayNova: hundreds of free online games, including arcade, strategy '
+                           'and puzzle titles, run instantly in your browser on phone, tablet or '
+                           'computer, in five languages, with no download and no sign-up.')]},
+          'ar': {'title': 'Halo يصبح فيلما سينمائيا وWarcraft مسلسلا تلفزيونيا: إعلان Xbox '
+                          'وSkydance الجديد',
+                 'excerpt': 'أعلنت Xbox توسيع شراكتها مع Skydance لتطوير Halo إلى أول فيلم سينمائي '
+                            'في تاريخ السلسلة، وWarcraft إلى مسلسل تلفزيوني من فريق Fallout، ضمن '
+                            'خطة أوسع تشمل Minecraft وCall of Duty.',
+                 'seo_title': 'فيلم Halo ومسلسل Warcraft: تفاصيل إعلان Xbox وSkydance | GoPlayNova',
+                 'seo_desc': 'تعرف على تفاصيل إعلان Xbox وSkydance في 18 ديسمبر 2026: أول فيلم '
+                             'Halo، مسلسل Warcraft من Kilter Films، ومواعيد Minecraft وCall of '
+                             'Duty، وما لم يعلن بعد.',
+                 'body': [('p',
+                           'إذا كنت من محبي ألعاب مجانية أونلاين وعوالم الخيال العلمي والفانتازيا، '
+                           'فقد حمل هذا الأسبوع خبرا كبيرا لعشاق اثنتين من أشهر سلاسل الألعاب في '
+                           'العالم. فقد أعلنت Xbox توسيع شراكتها مع شركة Skydance لتطوير Halo إلى '
+                           'فيلم سينمائي، وتحويل Warcraft إلى مسلسل تلفزيوني. ويأتي الإعلان ضمن '
+                           'موجة متسارعة تنتقل فيها عوالم الألعاب إلى الشاشة الكبيرة والمنصات '
+                           'التلفزيونية، لكنه يتميز هذه المرة بتبادل لافت في الصيغة: سلسلة عرفها '
+                           'الجمهور في مسلسل تتجه إلى السينما، وسلسلة سبق أن وصلت إلى السينما تتجه '
+                           'الآن إلى التلفزيون. وفي هذا المقال نستعرض ما أعلن رسميا، وما يعنيه لكل '
+                           'سلسلة، وما لم يكشف عنه بعد.'),
+                          ('h2', 'ماذا أعلنت Xbox وSkydance بالضبط؟'),
+                          ('p',
+                           'في 18 ديسمبر 2026 نشرت Xbox Wire إعلانا بقلم كايلين والترز، رئيسة Xbox '
+                           'XP، كشفت فيه توسيع شراكة Xbox مع Skydance. وبحسب الإعلان، سيجري تطوير '
+                           'Halo إلى أول فيلم سينمائي طويل في تاريخ السلسلة، بينما سيجري تطوير '
+                           'Warcraft إلى مسلسل تلفزيوني. وسيتولى الإنتاج التنفيذي لمسلسل Warcraft '
+                           'كل من جوناثان نولان وليزا جوي وأثينا ويكهام من شركة Kilter Films، وهو '
+                           'الفريق نفسه الذي يقف خلف الاقتباس التلفزيوني الناجح لسلسلة Fallout. '
+                           'وأوضحت Xbox أن الهدف من هذه الخطوات هو الوصول إلى عدد أكبر من الناس '
+                           'وبناء روابط أعمق بين الجمهور وعوالمها الشهيرة. غير أن الإعلان لم يتضمن '
+                           'أي أسماء للممثلين أو المخرجين أو الكتاب، ولم يحدد موعدا للإصدار أو '
+                           'منصة للعرض لأي من العملين.'),
+                          ('h2', 'Halo: أول فيلم سينمائي بعد خمسة وعشرين عاما'),
+                          ('p',
+                           'وصفت Xbox عالم Halo بأنه عالم خيال علمي يمتد عمره إلى خمسة وعشرين '
+                           'عاما، وهو وصف يلخص مكانة السلسلة لدى أجيال من اللاعبين. فعلى مدى ربع '
+                           'قرن، بنت Halo هوية بصرية وسردية قوية، من دروعها الشهيرة إلى معاركها '
+                           'الفضائية الواسعة، وأصبحت من العلامات الأكثر ارتباطا باسم Xbox. '
+                           'والانتقال إلى فيلم سينمائي طويل يمثل خطوة مختلفة تماما عما عرفه '
+                           'الجمهور سابقا، لأن الفيلم يفرض إيقاعا مكثفا وقصة مركزة تصلح لتجربة '
+                           'واحدة مكتملة على الشاشة الكبيرة. كما أن وصف المشروع بأنه أول فيلم '
+                           'سينمائي في تاريخ السلسلة يمنحه وزنا خاصا، إذ سيحمل توقعات جمهور قديم '
+                           'ينتظر هذه اللحظة منذ سنوات، وجمهور جديد قد يتعرف على العالم لأول مرة '
+                           'من بوابة السينما. ولهذا سيكون اختيار القصة والشخصيات والرؤية الإخراجية '
+                           'حاسما في نجاحه.'),
+                          ('h2', 'Warcraft: مسلسل تلفزيوني من فريق Fallout'),
+                          ('p',
+                           'في المقابل، تتجه Warcraft إلى التلفزيون، وهو خيار يبدو منطقيا لعالم '
+                           'وصفته Xbox بأن تاريخه ومجتمعه يمتدان إلى أكثر من ثلاثة عقود. فهذا '
+                           'العالم الفانتازي الواسع، بشخصياته وفصائله وتاريخه الطويل، يحتاج إلى '
+                           'مساحة سردية أكبر مما يتيحه فيلم واحد، والمسلسل يمنح صناع العمل وقتا '
+                           'لبناء الشخصيات وتطوير الصراعات على مهل. ويعزز الثقة في المشروع أن '
+                           'الإنتاج التنفيذي بيد جوناثان نولان وليزا جوي وأثينا ويكهام من Kilter '
+                           'Films، الفريق الذي قدم الاقتباس التلفزيوني لسلسلة Fallout. فتجربة ذلك '
+                           'الفريق في تحويل عالم لعبة ضخم إلى دراما تلفزيونية مقنعة للاعبين وغير '
+                           'اللاعبين على حد سواء تجعل Warcraft في أيد خبيرة بهذا النوع من '
+                           'الاقتباسات. ومع ذلك، لا تزال تفاصيل جوهرية غائبة، مثل الحقبة التي '
+                           'سيغطيها المسلسل والشخصيات التي سيركز عليها ومنصة عرضه.'),
+                          ('h2', 'تبادل الصيغ: من المسلسل إلى الفيلم ومن الفيلم إلى المسلسل'),
+                          ('p',
+                           'أكثر ما يلفت الانتباه في هذا الإعلان هو تبادل الصيغ بين السلسلتين. فقد '
+                           'سبق أن حصلت Halo على مسلسل حي عرض على منصة Paramount+ واستمر لموسمين، '
+                           'وها هي الآن تتجه إلى فيلم سينمائي. وفي الجهة المقابلة، سبق أن حصلت '
+                           'Warcraft على فيلم ضخم الميزانية عام 2016 من إخراج دنكان جونز، وها هي '
+                           'الآن تتجه إلى مسلسل تلفزيوني. ويعكس هذا التبادل درسا مهما في صناعة '
+                           'اقتباسات الألعاب: لا توجد صيغة واحدة تناسب كل العوالم، بل يعتمد '
+                           'الاختيار على طبيعة القصة وحجم العالم وطريقة بناء الجمهور. فبعض العوالم '
+                           'تستفيد من تركيز الفيلم وحدثه الكبير، بينما تحتاج عوالم أخرى إلى امتداد '
+                           'المسلسل وتفاصيله المتراكمة. كما يظهر أن الشركات باتت أكثر استعدادا '
+                           'لإعادة المحاولة بصيغة مختلفة بدل التخلي عن العوالم الناجحة، وهو ما '
+                           'يمنح كل سلسلة فرصة ثانية لتقديم نفسها لجمهور أوسع.'),
+                          ('h2', 'خطة أوسع: Minecraft وCall of Duty في 2027 و2028'),
+                          ('p',
+                           'لا يقف إعلان Halo وWarcraft وحده، بل يندرج ضمن قائمة أوسع من اقتباسات '
+                           'Xbox المقبلة. فمن المقرر أن يصدر فيلم A Minecraft Movie Squared في 23 '
+                           'يوليو 2027، وهو الجزء الثاني من فيلم A Minecraft Movie الصادر عام '
+                           '2025، والذي حقق بحسب Xbox رقما قياسيا في عطلة نهاية الأسبوع الافتتاحية '
+                           'لاقتباسات ألعاب الفيديو، وكان الفيلم الأول في شباك التذاكر المحلي لعام '
+                           '2025. كما يصدر فيلم Call of Duty: Modern Warfare في 30 يونيو 2028 من '
+                           'إنتاج Paramount، ومن إخراج وكتابة مشتركة لبيتر بيرغ مع تايلور شيريدان، '
+                           'وهي سلسلة تجاوزت إيراداتها التراكمية على مدى تاريخها، بحسب Xbox، '
+                           'أربعين مليار دولار. وتوضح هذه القائمة أن Xbox تبني حضورا سينمائيا '
+                           'وتلفزيونيا متكاملا، يجمع بين عوالم الخيال العلمي والفانتازيا والألعاب '
+                           'العائلية وألعاب التصويب العسكرية، بهدف معلن هو الوصول إلى مزيد من '
+                           'الناس وتعميق الارتباط بعلاماتها.'),
+                          ('h2', 'ما الذي ينبغي أن يتابعه المعجبون؟ وما لم يعلن بعد'),
+                          ('p',
+                           'رغم حماس الإعلان، من المهم التمييز بين ما تأكد رسميا وما يزال مجهولا. '
+                           'فحتى الآن لم تعلن Xbox أو Skydance عن طاقم تمثيل أي من العملين، ولا عن '
+                           'المخرج أو الكاتب، ولا عن موعد إصدار فيلم Halo أو موعد عرض مسلسل '
+                           'Warcraft، ولا عن المنصة التي ستعرض المسلسل. وهذا يعني أن المشروعين ما '
+                           'يزالا في مرحلة التطوير، وأن الطريق أمامهما قد يطول قبل أن يصلا إلى '
+                           'الشاشة. وما ينبغي أن يتابعه المعجبون في الفترة المقبلة هو إعلانات '
+                           'اختيار صناع العمل وطاقم التمثيل، لأنها ستعطي أول إشارة حقيقية إلى نبرة '
+                           'كل مشروع واتجاهه الفني. كما يستحق الانتباه ما إذا كان فيلم Halo سيعيد '
+                           'تقديم قصة معروفة للاعبين أم سيروي حكاية جديدة داخل العالم نفسه، وما '
+                           'إذا كان مسلسل Warcraft سيستند إلى أحداث محددة من تاريخ السلسلة أم '
+                           'سيبني خطا دراميا مستقلا. وحتى تصدر تلك التفاصيل، يبقى الحذر واجبا تجاه '
+                           'أي تواريخ أو أسماء متداولة خارج الإعلانات الرسمية.'),
+                          ('h2', 'اللعب مجانا في المتصفح أثناء الانتظار'),
+                          ('p',
+                           'بينما ينتظر المعجبون سنوات حتى تصل هذه الأعمال إلى الشاشة، يمكن '
+                           'الاستمتاع بأجواء قريبة من عوالم الخيال العلمي والفانتازيا '
+                           'والاستراتيجية مباشرة من المتصفح دون تحميل. فإذا كنت تحب مواجهة موجات '
+                           'الأعداء والبقاء أطول وقت ممكن، جرب {game:monster-survivors|لعبة '
+                           'الناجين من الوحوش}، وإذا كنت تفضل بناء الدفاعات وحماية مملكتك من '
+                           'الغزاة على طريقة ألعاب الاستراتيجية، فستناسبك '
+                           '{game:tower-defense-kingdom|لعبة الدفاع عن المملكة بالأبراج}. ويمكنك '
+                           'أيضا تصفح {cat:strategy|ألعاب الاستراتيجية} لمزيد من التحديات '
+                           'التكتيكية، أو {cat:arcade|ألعاب الأركيد} لجولات سريعة وممتعة، ومتابعة '
+                           'أحدث أخبار الألعاب والترندات في {articles|قسم المقالات} على '
+                           'GoPlayNova.'),
+                          ('h2', 'الأسئلة الشائعة'),
+                          ('p',
+                           'متى أعلن عن فيلم Halo ومسلسل Warcraft؟ أعلنت Xbox توسيع شراكتها مع '
+                           'Skydance في 18 ديسمبر 2026 عبر Xbox Wire، بقلم كايلين والترز، رئيسة '
+                           'Xbox XP، لتشمل تطوير Halo إلى فيلم سينمائي وWarcraft إلى مسلسل '
+                           'تلفزيوني.'),
+                          ('p',
+                           'هل حدد موعد إصدار فيلم Halo؟ لا، لم يعلن حتى الآن عن أي موعد إصدار '
+                           'للفيلم، كما لم تعلن أسماء الممثلين أو المخرج أو الكاتب، فالمشروع ما '
+                           'يزال في مرحلة التطوير.'),
+                          ('p',
+                           'على أي منصة سيعرض مسلسل Warcraft؟ لم تعلن المنصة بعد، ولم يحدد موعد '
+                           'العرض أو طاقم التمثيل، وكل ما تأكد هو تطوير العمل كمسلسل تلفزيوني ضمن '
+                           'شراكة Xbox وSkydance.'),
+                          ('p',
+                           'من ينتج مسلسل Warcraft؟ يتولى الإنتاج التنفيذي جوناثان نولان وليزا جوي '
+                           'وأثينا ويكهام من شركة Kilter Films، وهو الفريق الذي يقف خلف الاقتباس '
+                           'التلفزيوني لسلسلة Fallout.'),
+                          ('p',
+                           'أين يمكن لعب ألعاب مجانية الآن؟ يمكنك لعب مئات الألعاب المجانية مباشرة '
+                           'من المتصفح على GoPlayNova دون تحميل، بما فيها ألعاب الاستراتيجية '
+                           'والأركيد والخيال العلمي والفانتازيا، على الهاتف والحاسوب.')]},
+          'fr': {'title': 'Halo devient un film et Warcraft une série : l’annonce Xbox et Skydance',
+                 'excerpt': 'Le 18 décembre 2026, Xbox a annoncé l’extension de son partenariat '
+                            'avec Skydance : Halo sera développé en premier long métrage et '
+                            'Warcraft en série télévisée produite par l’équipe de Fallout. Voici '
+                            'ce qui est confirmé, ce qui reste inconnu et le calendrier Minecraft '
+                            'et Call of Duty.',
+                 'seo_title': 'Halo en film, Warcraft en série : annonce Xbox Skydance | '
+                              'GoPlayNova',
+                 'seo_desc': 'Xbox et Skydance développent Halo en premier long métrage et '
+                             'Warcraft en série télévisée avec Kilter Films. Dates, producteurs, '
+                             'formats et ce qui n’est pas encore annoncé, plus des jeux en ligne '
+                             'gratuits à essayer en attendant.',
+                 'body': [('p',
+                           'Les amateurs de jeux en ligne gratuits qui suivent aussi le cinéma et '
+                           'les séries ont reçu une annonce majeure le 18 décembre 2026 : Xbox a '
+                           'confirmé l’extension de son partenariat avec Skydance pour développer '
+                           'Halo en long métrage et Warcraft en série télévisée. Deux univers '
+                           'immenses, deux formats opposés et aucune date de sortie pour le '
+                           'moment, mais un signal très clair : les licences de jeux vidéo '
+                           'occupent désormais une place centrale dans les plans des studios. '
+                           'Voici ce qui a été annoncé, ce qui reste inconnu et pourquoi ce double '
+                           'projet peut compter pour les joueurs comme pour les spectateurs qui '
+                           'découvrent ces mondes.'),
+                          ('h2', 'Ce que Xbox et Skydance ont annoncé le 18 décembre'),
+                          ('p',
+                           'L’annonce a été publiée sur Xbox Wire par Kayleen Walters, présidente '
+                           'de Xbox XP. Elle y présente l’extension du partenariat entre Xbox et '
+                           'Skydance, avec deux projets distincts : Halo deviendra pour la '
+                           'première fois un film de cinéma, tandis que Warcraft sera adapté en '
+                           'série télévisée. Pour Warcraft, la production exécutive est confiée à '
+                           'Jonathan Nolan, Lisa Joy et Athena Wickham, de Kilter Films, l’équipe '
+                           'déjà associée à l’adaptation télévisée de Fallout.'),
+                          ('p',
+                           'En revanche, Xbox n’a communiqué ni casting, ni réalisateur, ni '
+                           'scénariste, ni date de sortie, ni plateforme de diffusion pour l’un ou '
+                           'l’autre projet. Il s’agit donc d’une annonce de développement, pas '
+                           'd’un lancement imminent. L’objectif affiché est de toucher davantage '
+                           'de personnes et de créer des liens plus profonds avec ces univers, '
+                           'au-delà du seul public des joueurs.'),
+                          ('h2', 'Halo : un premier long métrage après vingt-cinq ans'),
+                          ('p',
+                           'Halo est présenté par Xbox comme un univers de science-fiction vieux '
+                           'de vingt-cinq ans. Pendant longtemps, l’idée d’un grand film Halo a '
+                           'fait partie des rumeurs les plus tenaces du jeu vidéo, sans aboutir. '
+                           'Cette fois, le projet est annoncé officiellement comme le tout premier '
+                           'long métrage Halo, ce qui marque une étape symbolique pour la licence '
+                           'et pour ses fans de longue date.'),
+                          ('p',
+                           'Le format cinéma impose des choix forts : condenser un univers vaste '
+                           'en une histoire autonome, accessible aux nouveaux venus sans trahir '
+                           'les joueurs qui connaissent chaque détail. Sans nom attaché au projet '
+                           'pour l’instant, impossible de savoir quel ton sera retenu, ni quelle '
+                           'période de l’univers sera racontée. La prudence s’impose donc : '
+                           'l’annonce est réelle, mais le film reste à construire.'),
+                          ('h2', 'Warcraft en série, avec l’équipe de Fallout'),
+                          ('p',
+                           'Warcraft, de son côté, s’appuie sur un monde et une communauté de plus '
+                           'de trois décennies. Xbox a choisi la série télévisée, un format qui '
+                           'laisse le temps d’installer des personnages, des factions et des '
+                           'conflits sur la durée. La production exécutive de Jonathan Nolan, Lisa '
+                           'Joy et Athena Wickham, chez Kilter Films, est l’élément le plus '
+                           'concret de l’annonce, car cette équipe a déjà porté Fallout à la '
+                           'télévision.'),
+                          ('p',
+                           'Là encore, aucune plateforme, aucune date et aucun casting n’ont été '
+                           'dévoilés. On ne sait pas non plus si la série racontera une histoire '
+                           'originale ou adaptera un arc précis des jeux. Ce que l’on sait, c’est '
+                           'que le choix de producteurs expérimentés dans l’adaptation de jeux '
+                           'vidéo suggère une ambition sérieuse, plutôt qu’un simple produit '
+                           'dérivé.'),
+                          ('h2', 'L’échange de formats : de la série au film, et inversement'),
+                          ('p',
+                           'Le plus intéressant est peut-être l’inversion des formats. Halo avait '
+                           'déjà eu droit à une série en prises de vues réelles sur Paramount+, '
+                           'qui a duré deux saisons, avant de viser maintenant le cinéma. Warcraft '
+                           'avait au contraire connu un film à gros budget en 2016, réalisé par '
+                           'Duncan Jones, et se tourne désormais vers la télévision. Chaque '
+                           'licence essaie donc le format qu’elle n’avait pas encore exploré.'),
+                          ('p',
+                           'Cette inversion dit quelque chose de l’industrie actuelle : il '
+                           'n’existe plus de formule unique pour adapter un jeu. Certains univers '
+                           'gagnent à être racontés en deux heures spectaculaires, d’autres '
+                           'demandent des épisodes pour respirer. Les leçons des adaptations '
+                           'passées, réussites comme déceptions, semblent intégrées dès le départ '
+                           'dans le choix du format, plutôt que subies après coup.'),
+                          ('h2', 'Minecraft et Call of Duty : un calendrier déjà chargé'),
+                          ('p',
+                           'Halo et Warcraft rejoignent un calendrier Xbox déjà bien rempli. A '
+                           'Minecraft Movie Squared sortira le 23 juillet 2027, suite du film A '
+                           'Minecraft Movie de 2025, dont Xbox rappelle le week-end d’ouverture '
+                           'record pour une adaptation de jeu vidéo et la première place au '
+                           'box-office domestique de 2025. Le succès de Minecraft au cinéma a '
+                           'visiblement renforcé la confiance dans ces adaptations.'),
+                          ('p',
+                           'Ensuite, le film Call of Duty: Modern Warfare est daté au 30 juin '
+                           '2028, chez Paramount, réalisé et coécrit par Peter Berg avec Taylor '
+                           'Sheridan. Xbox précise au passage que Call of Duty a dépassé les 40 '
+                           'milliards de dollars de revenus sur l’ensemble de la franchise. Avec '
+                           'de tels chiffres, on comprend pourquoi chaque grande licence est '
+                           'désormais pensée aussi comme un univers d’écran.'),
+                          ('h2', 'Ce qu’il faut surveiller, et ce qui n’est pas annoncé'),
+                          ('p',
+                           'Pour les fans, les prochaines étapes à surveiller sont simples : un '
+                           'réalisateur ou un scénariste pour Halo, une plateforme et un casting '
+                           'pour Warcraft, puis des dates. Tant que ces éléments manquent, il faut '
+                           'éviter de prendre les rumeurs pour des faits. Ni l’un ni l’autre '
+                           'projet n’a de calendrier public, et un développement peut prendre des '
+                           'années avant le tournage.'),
+                          ('p',
+                           'La bonne nouvelle, c’est que l’annonce elle-même est officielle et '
+                           'datée, ce qui la distingue des spéculations habituelles. La mauvaise, '
+                           'c’est qu’il faudra patienter. En attendant, ces univers continuent de '
+                           'vivre dans les jeux, et l’envie de science-fiction ou de fantasy peut '
+                           'très bien se satisfaire dès maintenant, gratuitement, depuis un '
+                           'navigateur.'),
+                          ('h2',
+                           'En attendant : science-fiction et fantasy gratuites dans le '
+                           'navigateur'),
+                          ('p',
+                           'Si cette annonce vous donne envie d’action, de stratégie et de mondes '
+                           'imaginaires sans rien installer, GoPlayNova propose des jeux gratuits '
+                           'jouables directement en ligne. Pour défendre un royaume contre des '
+                           'vagues d’ennemis, essayez {game:tower-defense-kingdom|Tower Defense '
+                           'Kingdom, notre jeu de défense de royaume}, ou explorez davantage de '
+                           'titres de réflexion et de gestion dans notre {cat:strategy|catégorie '
+                           'stratégie}. Les amateurs de survie face à des hordes préféreront '
+                           'peut-être {game:monster-survivors|Monster Survivors, un jeu de survie '
+                           'contre les monstres}, tandis que notre {cat:arcade|catégorie arcade} '
+                           'regroupe des parties rapides et nerveuses. Et pour suivre les '
+                           'prochaines annonces, parcourez nos {articles|articles sur les jeux '
+                           'vidéo}.'),
+                          ('h2', 'FAQ : questions fréquentes'),
+                          ('p',
+                           'Quand le film Halo et la série Warcraft ont-ils été annoncés ? Le 18 '
+                           'décembre 2026, sur Xbox Wire, dans un texte de Kayleen Walters, '
+                           'présidente de Xbox XP, annonçant l’extension du partenariat avec '
+                           'Skydance.'),
+                          ('p',
+                           'Quelle est la date de sortie du film Halo ? Aucune date n’a été '
+                           'annoncée. Le projet est présenté comme le premier long métrage Halo, '
+                           'sans casting, réalisateur ni scénariste dévoilés pour le moment.'),
+                          ('p',
+                           'Sur quelle plateforme regarder la série Warcraft ? Ce n’est pas encore '
+                           'connu : Xbox n’a annoncé ni plateforme de diffusion, ni date, ni '
+                           'casting pour la série Warcraft.'),
+                          ('p',
+                           'Qui produit la série Warcraft ? La production exécutive est assurée '
+                           'par Jonathan Nolan, Lisa Joy et Athena Wickham, de Kilter Films, '
+                           'l’équipe derrière l’adaptation télévisée de Fallout.'),
+                          ('p',
+                           'Où jouer gratuitement en attendant ? Sur GoPlayNova, vous pouvez jouer '
+                           'à des jeux en ligne gratuits de stratégie, d’arcade et d’action '
+                           'directement dans votre navigateur, sans installation.')]},
+          'es': {'title': 'Halo tendrá su primera película y Warcraft se convertirá en serie de '
+                          'televisión',
+                 'excerpt': 'Xbox y Skydance preparan la primera película de Halo y una serie de '
+                            'Warcraft con el equipo de Fallout. Esto es lo anunciado, lo que aún '
+                            'falta por conocer y las fechas de Minecraft y Call of Duty.',
+                 'seo_title': 'Halo película y Warcraft serie: anuncio de Xbox y Skydance | '
+                              'GoPlayNova',
+                 'seo_desc': 'Xbox anuncia con Skydance la primera película de Halo y una serie de '
+                             'televisión de Warcraft producida por Kilter Films. Fechas de '
+                             'Minecraft y Call of Duty y todo lo que aún no se ha confirmado.',
+                 'body': [('p',
+                           'Dos universos legendarios del videojuego cambiarán de formato en la '
+                           'pantalla. El 18 de diciembre de 2026, Xbox anunció una ampliación de '
+                           'su colaboración con Skydance para desarrollar Halo como su primera '
+                           'película y Warcraft como una serie de televisión. La noticia interesa '
+                           'tanto a los seguidores veteranos como a quienes disfrutan de los '
+                           'juegos gratis online y buscan nuevas historias de ciencia ficción y '
+                           'fantasía. Todavía no hay reparto, dirección, guionistas, fechas ni '
+                           'plataforma confirmada para ninguno de los dos proyectos, pero la '
+                           'apuesta es clara: Xbox quiere llevar sus mundos a un público mucho más '
+                           'amplio.'),
+                          ('h2', 'Qué anunció exactamente Xbox'),
+                          ('p',
+                           'El anuncio se publicó en Xbox Wire y lo firmó Kayleen Walters, '
+                           'presidenta de Xbox XP. La idea central es ampliar la alianza con '
+                           'Skydance. Dentro de ese acuerdo, Halo dará el salto a una película de '
+                           'largometraje, la primera de su historia, mientras que Warcraft se '
+                           'desarrollará como serie de televisión. No son rumores: Xbox comunicó '
+                           'oficialmente ambos desarrollos e identificó a las personas encargadas '
+                           'de producir ejecutivamente la serie de Warcraft.'),
+                          ('p',
+                           'El objetivo declarado es llegar a más personas y crear conexiones más '
+                           'profundas con estos universos. Una franquicia fuerte ya no vive solo '
+                           'en sus lanzamientos, sino también en películas, series y comunidades '
+                           'que mantienen viva la conversación entre entrega y entrega. El reto '
+                           'será convencer a jugadores y a nuevos espectadores.'),
+                          ('h2', 'Halo: primera película después de 25 años'),
+                          ('p',
+                           'Halo lleva 25 años construyendo uno de los universos de ciencia '
+                           'ficción más reconocibles del videojuego, con personajes, facciones, '
+                           'planetas y una mitología enorme. Por eso sorprende que nunca hubiera '
+                           'tenido una película de largometraje. El acuerdo con Skydance corrige '
+                           'esa ausencia y convierte a Halo en el siguiente gran candidato a '
+                           'trasladar una saga interactiva a la experiencia concentrada del cine.'),
+                          ('p',
+                           'Una película obliga a elegir. En unas dos horas hay que presentar un '
+                           'mundo inmenso, explicar un conflicto y emocionar sin cerrar la puerta '
+                           'a continuaciones. La ventaja de Halo es su identidad inmediata: '
+                           'armaduras futuristas, tecnología alienígena, anillos gigantescos y una '
+                           'humanidad que lucha por sobrevivir. Si la producción equilibra '
+                           'espectáculo y emoción, puede funcionar también para quien desconozca '
+                           'los juegos.'),
+                          ('p',
+                           'Aún no se sabe qué parte del universo adaptará, ni si contará una '
+                           'historia nueva o se apoyará en acontecimientos conocidos. Esa decisión '
+                           'será decisiva: los seguidores querrán reconocer el alma de Halo, pero '
+                           'la película debe entenderse por sí misma para no dejar fuera al '
+                           'público general. Tampoco se han anunciado director, guionistas ni '
+                           'reparto.'),
+                          ('h2', 'Warcraft: una serie con el equipo de Fallout'),
+                          ('p',
+                           'Warcraft tomará el camino contrario. Su mundo y su comunidad tienen '
+                           'más de tres décadas de historia, y Xbox ha decidido desarrollarlo como '
+                           'serie de televisión. La producción ejecutiva correrá a cargo de '
+                           'Jonathan Nolan, Lisa Joy y Athena Wickham, de Kilter Films, el equipo '
+                           'responsable de la adaptación televisiva de Fallout. Su presencia '
+                           'apunta a una narrativa para varios episodios.'),
+                          ('p',
+                           'El formato seriado encaja bien con Warcraft. Sus reinos, razas, '
+                           'alianzas, traiciones y conflictos de magia difícilmente caben en una '
+                           'sola película sin simplificar demasiado. Una serie permite presentar '
+                           'facciones poco a poco, desarrollar personajes secundarios y mostrar '
+                           'cómo una decisión afecta a lugares distintos. Aun así, no se ha '
+                           'anunciado la plataforma, el reparto, la dirección, los guionistas ni '
+                           'la fecha de estreno.'),
+                          ('p',
+                           'Fallout demostró que una adaptación puede respetar el espíritu de una '
+                           'franquicia sin copiar una partida. Warcraft plantea otro desafío: '
+                           'necesita una escala fantástica enorme y personajes cercanos para que '
+                           'importe el destino de sus ciudades y ejércitos. El diseño de '
+                           'producción y la claridad del relato serán tan importantes como los '
+                           'efectos visuales.'),
+                          ('h2', 'El intercambio de formatos y sus lecciones'),
+                          ('p',
+                           'Lo más curioso es el intercambio. Halo ya tuvo una serie de acción '
+                           'real en Paramount+, que duró dos temporadas, y ahora probará como '
+                           'película. Warcraft ya tuvo una gran película en 2016, dirigida por '
+                           'Duncan Jones, y ahora se convertirá en serie. Cada franquicia ocupará '
+                           'el formato que la otra ya exploró.'),
+                          ('p',
+                           'La lección es que no existe un único formato correcto para todas las '
+                           'sagas. Algunas historias funcionan mejor concentradas en una misión '
+                           'clara y un clímax cinematográfico; otras necesitan episodios para '
+                           'desplegar su geografía, sus culturas y sus conflictos. Halo puede '
+                           'ganar intensidad en cine si elige un conflicto central definido. '
+                           'Warcraft puede ganar profundidad en televisión si usa el tiempo extra '
+                           'para construir personajes, no solo para acumular batallas.'),
+                          ('p',
+                           'Además, un nombre famoso ya no basta. El público compara estas '
+                           'producciones con las mejores series y películas de fantasía y ciencia '
+                           'ficción, no solo con adaptaciones anteriores de videojuegos. Por eso '
+                           'importan tanto los equipos creativos como la paciencia para '
+                           'desarrollar cada proyecto sin prisas.'),
+                          ('h2', 'Minecraft y Call of Duty completan el calendario 2027-2028'),
+                          ('p',
+                           'Ambos proyectos forman parte de una estrategia más amplia. A Minecraft '
+                           'Movie Squared se estrenará el 23 de julio de 2027, como secuela de la '
+                           'película de 2025, que logró un fin de semana de apertura récord para '
+                           'una adaptación de videojuego y, según Xbox, fue la número uno del año '
+                           'en la taquilla nacional.'),
+                          ('p',
+                           'La otra fecha es el 30 de junio de 2028, reservada para Call of Duty: '
+                           'Modern Warfare, con Paramount y con Peter Berg como director y '
+                           'coguionista junto a Taylor Sheridan. Xbox señaló que Call of Duty ha '
+                           'superado los 40.000 millones de dólares de ingresos acumulados en la '
+                           'historia de la franquicia.'),
+                          ('p',
+                           'El calendario combina proyectos con fecha, Minecraft en 2027 y Call of '
+                           'Duty en 2028, con desarrollos aún iniciales como Halo y Warcraft. Así, '
+                           'Xbox puede mantener presencia constante en cine y televisión '
+                           'alternando público familiar, acción militar, ciencia ficción y '
+                           'fantasía.'),
+                          ('h2', 'Qué vigilar ahora y qué no está anunciado'),
+                          ('p',
+                           'En Halo, lo próximo importante será el equipo creativo. Dirección y '
+                           'guion marcarán el tono: aventura espacial, drama bélico, historia de '
+                           'origen o una mezcla. Después llegará el reparto, especialmente '
+                           'delicado en una saga con personajes muy reconocibles. Hasta que Xbox o '
+                           'Skydance publiquen datos, cualquier nombre será especulación.'),
+                          ('p',
+                           'En Warcraft, la gran incógnita es la plataforma. Tampoco se conocen '
+                           'episodios, reparto, dirección, guionistas ni fecha. El dato principal '
+                           'es la producción ejecutiva de Nolan, Joy y Wickham, lo que no '
+                           'significa necesariamente que dirijan episodios o escriban todos los '
+                           'guiones. Y no hay fechas para ninguno de los dos proyectos: lo '
+                           'confirmado es su desarrollo dentro de la colaboración ampliada entre '
+                           'Xbox y Skydance.'),
+                          ('h2', 'Ciencia ficción y fantasía gratis en el navegador'),
+                          ('p',
+                           'La espera puede hacerse jugando sin instalar nada. Si te gusta '
+                           'resistir oleadas en mundos hostiles, prueba '
+                           '{game:monster-survivors|Monster Survivors}. Si prefieres planificar '
+                           'defensas y proteger un reino, {game:tower-defense-kingdom|Tower '
+                           'Defense Kingdom} ofrece ese desafío de fantasía en partidas rápidas.'),
+                          ('p',
+                           'También puedes explorar la {cat:strategy|categoría de estrategia} para '
+                           'más batallas tácticas o la {cat:arcade|categoría arcade} para acción '
+                           'inmediata. Y en nuestros {articles|artículos de videojuegos} seguirás '
+                           'las novedades del sector mientras Halo y Warcraft preparan su llegada '
+                           'a la pantalla.'),
+                          ('h2', 'Preguntas frecuentes'),
+                          ('p',
+                           '¿Cuándo se anunció? El 18 de diciembre de 2026, en Xbox Wire, en un '
+                           'texto de Kayleen Walters, presidenta de Xbox XP, sobre la ampliación '
+                           'de la colaboración con Skydance.'),
+                          ('p',
+                           '¿Cuándo se estrenará la película de Halo? Todavía no hay fecha, '
+                           'director, guionistas ni reparto anunciados; solo está confirmado que '
+                           'será su primera película de largometraje.'),
+                          ('p',
+                           '¿En qué plataforma se verá Warcraft? Aún no se ha anunciado ninguna '
+                           'plataforma, ni fecha, reparto, dirección o guionistas para la serie.'),
+                          ('p',
+                           '¿Quién produce Warcraft? Jonathan Nolan, Lisa Joy y Athena Wickham, de '
+                           'Kilter Films, serán productores ejecutivos; es el equipo detrás de la '
+                           'adaptación televisiva de Fallout.'),
+                          ('p',
+                           '¿Dónde puedo jugar gratis ahora? En GoPlayNova, directamente en el '
+                           'navegador, con juegos de estrategia, arcade, puzles y más géneros, sin '
+                           'descargas, desde el móvil o el ordenador.')]},
+          'pt': {'title': 'Halo vai virar filme e Warcraft série de TV: o novo plano da Xbox com a '
+                          'Skydance',
+                 'excerpt': 'A Xbox anunciou a 18 de dezembro de 2026 um filme de Halo e uma série '
+                            'de televisão de Warcraft com a Skydance. Veja o que foi confirmado, o '
+                            'que ainda falta saber e as datas de Minecraft e Call of Duty.',
+                 'seo_title': 'Filme de Halo e série de Warcraft anunciados pela Xbox | GoPlayNova',
+                 'seo_desc': 'Halo terá o seu primeiro filme e Warcraft uma série de TV produzida '
+                             'pela equipa de Fallout. Datas, factos confirmados e jogos grátis '
+                             'online para jogar já.',
+                 'body': [('p',
+                           'Os fãs de ficção científica e fantasia receberam uma notícia dupla que '
+                           'promete ocupar conversas durante muito tempo: Halo vai ser '
+                           'desenvolvido como filme e Warcraft como série de televisão. O anúncio '
+                           'chegou a 18 de dezembro de 2026, através do Xbox Wire, e faz parte da '
+                           'expansão da parceria entre a Xbox e a Skydance. Para quem procura '
+                           'jogos grátis online no navegador, é uma semana em que o ecrã grande e '
+                           'o pequeno se encontram. Ainda não há elenco, realizador, argumentista, '
+                           'data de estreia nem plataforma de streaming anunciados para nenhum dos '
+                           'dois projetos, mas os nomes envolvidos e o histórico das duas '
+                           'franquias já dão muito que analisar.'),
+                          ('h2', 'O que foi anunciado exatamente'),
+                          ('p',
+                           'O anúncio foi assinado por Kayleen Walters, presidente da Xbox XP, no '
+                           'Xbox Wire. A mensagem central é simples: a Xbox está a expandir a sua '
+                           'parceria com a Skydance para levar duas das suas franquias mais '
+                           'conhecidas a novos formatos. Halo, universo de ficção científica com '
+                           '25 anos, será desenvolvido como o primeiro filme de longa-metragem da '
+                           'franquia. Warcraft, cujo mundo e comunidade existem há mais de três '
+                           'décadas, será desenvolvido como série de televisão. O objetivo '
+                           'declarado pela Xbox é chegar a mais pessoas e criar ligações mais '
+                           'profundas com os fãs, levando estas histórias para além dos jogos. É '
+                           'importante sublinhar o que o anúncio não diz: não foram revelados '
+                           'atores, realizador, argumentista, data de lançamento nem plataforma '
+                           'onde cada projeto poderá ser visto.'),
+                          ('h2', 'Halo: o primeiro filme após 25 anos'),
+                          ('p',
+                           'Para Halo, a palavra-chave é «primeiro». Apesar de ser um universo de '
+                           'ficção científica com 25 anos de história, nunca houve um filme de '
+                           'longa-metragem de Halo. Houve, sim, uma série live-action no '
+                           'Paramount+, que durou duas temporadas. A passagem para o formato de '
+                           'filme representa, por isso, uma mudança de escala e de linguagem: um '
+                           'filme concentra a narrativa num arco fechado, pensado para uma '
+                           'experiência única e intensa, enquanto uma série distribui a história '
+                           'por episódios. Sem realizador nem elenco anunciados, é cedo para '
+                           'especular sobre tom, época ou personagens. O que se sabe é que a Xbox '
+                           'apresenta este passo como uma forma de apresentar Halo a públicos '
+                           'novos, ao mesmo tempo que aprofunda a ligação com quem já conhece o '
+                           'universo há décadas.'),
+                          ('h2', 'Warcraft: série de televisão com a equipa de Fallout'),
+                          ('p',
+                           'No caso de Warcraft, o formato escolhido é o oposto: uma série de '
+                           'televisão. A produção executiva ficará a cargo de Jonathan Nolan, Lisa '
+                           'Joy e Athena Wickham, da Kilter Films, a equipa por trás da adaptação '
+                           'televisiva de Fallout. Este detalhe é o mais concreto de todo o '
+                           'anúncio, porque liga Warcraft a produtores com experiência direta em '
+                           'transformar um universo de videojogos numa série. Warcraft tem um '
+                           'mundo e uma comunidade com mais de três décadas, o que significa uma '
+                           'quantidade enorme de histórias, povos e conflitos acumulados. O '
+                           'formato episódico, com várias horas de narrativa por temporada, tende '
+                           'a dar mais espaço para desenvolver esse tipo de mundo do que um único '
+                           'filme. Ainda assim, tal como em Halo, não foram anunciados elenco, '
+                           'argumentista, data de estreia nem plataforma de streaming.'),
+                          ('h2', 'A troca de formatos: série vira filme, filme vira série'),
+                          ('p',
+                           'O aspeto mais curioso deste anúncio é a troca de formatos entre as '
+                           'duas franquias. Halo já teve uma série live-action, no Paramount+, com '
+                           'duas temporadas, e agora avança para o seu primeiro filme. Warcraft já '
+                           'teve um filme de grande orçamento em 2016, realizado por Duncan Jones, '
+                           'e agora avança para uma série de televisão. Ou seja, cada franquia vai '
+                           'experimentar o formato que ainda não tinha explorado como produção '
+                           'principal. Esta inversão sugere uma lição aprendida pela indústria: '
+                           'nem todos os universos funcionam da mesma maneira no ecrã. Um mundo '
+                           'vasto, com muitas fações e décadas de história, pode beneficiar do '
+                           'tempo longo de uma série. Uma história mais concentrada, com um '
+                           'protagonista e uma missão claros, pode funcionar melhor como filme. '
+                           'Nada disto garante sucesso, mas mostra que a escolha do formato está a '
+                           'ser tratada como decisão criativa, e não apenas comercial.'),
+                          ('h2', 'Minecraft e Call of Duty: o calendário de 2027 e 2028'),
+                          ('p',
+                           'Halo e Warcraft não estão sozinhos nos planos da Xbox para o cinema e '
+                           'a televisão. Segundo o mesmo anúncio, A Minecraft Movie Squared '
+                           'estreia a 23 de julho de 2027. É a sequela de A Minecraft Movie, de '
+                           '2025, que, segundo a Xbox, teve o maior fim de semana de abertura de '
+                           'sempre para uma adaptação de videojogos e foi o filme número um nas '
+                           'bilheteiras domésticas de 2025. Mais à frente, a 30 de junho de 2028, '
+                           'chega Call of Duty: Modern Warfare, um filme da Paramount realizado e '
+                           'coescrito por Peter Berg, com Taylor Sheridan. A Xbox recorda ainda '
+                           'que Call of Duty já ultrapassou os 40 mil milhões de dólares de '
+                           'receita acumulada ao longo da vida da franquia. A estratégia fica '
+                           'clara: um calendário contínuo de adaptações, em vez de apostas '
+                           'isoladas.'),
+                          ('h2', 'O que os fãs devem acompanhar a seguir'),
+                          ('p',
+                           'Depois de um anúncio deste tipo, a pergunta natural é: e agora? A '
+                           'resposta honesta é que quase tudo está por anunciar. Para Halo, falta '
+                           'saber quem realiza, quem escreve, quem entra no elenco e quando o '
+                           'filme poderá estrear. Para Warcraft, falta saber a plataforma de '
+                           'streaming, o elenco, o argumentista e a data. Também não foi dito se '
+                           'as histórias serão adaptações diretas de jogos específicos ou '
+                           'narrativas novas dentro destes universos. Por isso, o que os fãs devem '
+                           'acompanhar são os próximos comunicados oficiais da Xbox e da Skydance, '
+                           'e não rumores. Até lá, as únicas datas firmes deste universo de '
+                           'adaptações são as de A Minecraft Movie Squared, em 2027, e de Call of '
+                           'Duty: Modern Warfare, em 2028. Tudo o resto, por agora, é '
+                           'desenvolvimento.'),
+                          ('h2',
+                           'Enquanto espera: ficção científica e fantasia grátis no navegador'),
+                          ('p',
+                           'Enquanto os filmes e as séries não chegam, há muito para jogar já '
+                           'hoje, sem downloads e sem custos. Se gosta de defender posições contra '
+                           'vagas de inimigos, experimente {game:tower-defense-kingdom|Tower '
+                           'Defense Kingdom} e teste a sua estratégia em tempo real. Para ação '
+                           'rápida e sobrevivência contra multidões, '
+                           '{game:monster-survivors|Monster Survivors} oferece partidas curtas e '
+                           'intensas diretamente no navegador. Quem prefere planear cada movimento '
+                           'pode explorar a nossa {cat:strategy|categoria de jogos de estratégia}, '
+                           'e quem quer reflexos rápidos encontra boas opções na '
+                           '{cat:arcade|categoria arcade}. São jogos grátis online, jogáveis no '
+                           'telemóvel ou no computador, perfeitos para intervalos curtos enquanto '
+                           'se espera pelas próximas novidades de Halo e Warcraft. E para '
+                           'continuar a acompanhar as tendências do mundo dos jogos, visite a '
+                           'nossa secção de {articles|artigos}, atualizada com as notícias mais '
+                           'recentes.'),
+                          ('h2', 'Perguntas frequentes'),
+                          ('p',
+                           'Quando foi feito o anúncio? A 18 de dezembro de 2026, no Xbox Wire, '
+                           'por Kayleen Walters, presidente da Xbox XP, ao anunciar a expansão da '
+                           'parceria da Xbox com a Skydance.'),
+                          ('p',
+                           'Já existe data de estreia para o filme de Halo? Não. O filme foi '
+                           'anunciado como estando em desenvolvimento e será o primeiro '
+                           'longa-metragem de Halo, mas não foram revelados data, elenco, '
+                           'realizador nem argumentista.'),
+                          ('p',
+                           'Em que plataforma vai passar a série de Warcraft? Ainda não foi '
+                           'anunciada nenhuma plataforma de streaming. Sabe-se apenas que será uma '
+                           'série de televisão desenvolvida no âmbito da parceria entre a Xbox e a '
+                           'Skydance.'),
+                          ('p',
+                           'Quem produz a série de Warcraft? A produção executiva é de Jonathan '
+                           'Nolan, Lisa Joy e Athena Wickham, da Kilter Films, a equipa por trás '
+                           'da adaptação televisiva de Fallout.'),
+                          ('p',
+                           'Onde posso jogar jogos grátis online enquanto espero? Aqui mesmo, no '
+                           'GoPlayNova: basta abrir o navegador no telemóvel ou no computador e '
+                           'escolher um jogo de estratégia, arcade ou outro género, sem instalar '
+                           'nada.')]}}},
+{'slug': 'ark-survival-ascended-7-million-xbox-free-december-2026',
  'date': '2026-12-20',
  'hero': 'ark-survival-ascended-7-million-art.webp',
  'hero_kind': 'generated',
