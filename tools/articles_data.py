@@ -15,7 +15,901 @@
 # Body blocks: ("h2", text) / ("p", text). Inline internal links:
 #   {game:<slug>|<label>}  {cat:<slug>|<label>}  {articles|<label>}
 # Arabic copy is Fusha (owner order). No invented statistics or fake news.
-ARTICLES = [{'date': '2026-12-19',
+ARTICLES = [{'slug': 'ark-survival-ascended-7-million-xbox-free-december-2026',
+ 'date': '2026-12-20',
+ 'hero': 'ark-survival-ascended-7-million-art.webp',
+ 'hero_kind': 'generated',
+ 'inline': 'ark-survival-ascended-dinosaur-skeleton-photo.webp',
+ 'inline_kind': 'real',
+ 'inline_alt': {'en': 'Photograph of a huge Tyrannosaurus rex skeleton with open jaws displayed in '
+                      'a dark museum hall',
+                'ar': 'صورة لهيكل عظمي ضخم لديناصور تيرانوصور بفكين مفتوحين معروض في قاعة متحف '
+                      'مظلمة',
+                'fr': "Photographie d'un immense squelette de Tyrannosaurus rex aux mâchoires "
+                      'ouvertes exposé dans une salle de musée sombre',
+                'es': 'Fotografía de un enorme esqueleto de Tyrannosaurus rex con las mandíbulas '
+                      'abiertas expuesto en una sala oscura de museo',
+                'pt': 'Fotografia de um enorme esqueleto de Tyrannosaurus rex de mandíbulas '
+                      'abertas exposto numa sala escura de museu'},
+ 'related': ['monster-survivors',
+             'territory-io-arena',
+             'tower-defense-kingdom',
+             'escape-room-mysteries'],
+ 'i18n': {'en': {'title': 'ARK: Survival Ascended Passes 7 Million Copies Sold, With Xbox Free '
+                          'Play Ending Today and Winter Wonderland Returning December 21',
+                 'excerpt': 'Studio Wildcard announced on 17 December 2026 that ARK: Survival '
+                            'Ascended has sold more than 7 million copies since late 2023. Xbox '
+                            'players can try the base game free until 20 December, holiday '
+                            'discounts reach 75%, the Dragontopia expansion adds 12 mythical '
+                            'dragons, and the Winter Wonderland event returns on 21 December.',
+                 'seo_title': 'ARK Survival Ascended 7 Million Sold — Xbox Free Play, Dragontopia, '
+                              'Winter Wonderland December 2026 | GoPlayNova',
+                 'seo_desc': 'ARK: Survival Ascended passed 7 million copies sold in December '
+                             '2026. Xbox Free Play Days end 20 December, discounts reach 75%, '
+                             'Dragontopia adds 12 dragons and Winter Wonderland returns 21 '
+                             'December. Plus free online games for survival fans.',
+                 'body': [('p',
+                           'ARK: Survival Ascended is closing 2026 with a milestone that few '
+                           'remakes ever reach. On 17 December 2026, developer Studio Wildcard '
+                           'announced that the dinosaur survival game has surpassed 7 million '
+                           'copies sold worldwide since its release in late 2023. The announcement '
+                           'arrived with a packed holiday programme: a free-play weekend on Xbox '
+                           'that ends today, 20 December, discounts of up to 75% across '
+                           'PlayStation, Steam and Xbox, a brand-new expansion called ARK: '
+                           'Dragontopia, and the return of the annual Winter Wonderland event on '
+                           '21 December. For players who love building bases, taming creatures and '
+                           'surviving hostile worlds, it is one of the biggest survival-game '
+                           'stories of the week, and it sits naturally beside the free online '
+                           'games and {cat:arcade|arcade games} that keep that same one-more-run '
+                           'feeling alive in the browser.'),
+                          ('h2', 'Seven million copies: what the milestone really means'),
+                          ('p',
+                           'The 7 million figure counts lifetime copies sold across all platforms, '
+                           'not current active players or concurrent users, and Studio Wildcard '
+                           'presented it exactly that way. Even with that honest framing, the '
+                           'number is impressive. ARK: Survival Ascended is a ground-up Unreal '
+                           'Engine 5 rebuild of a survival franchise that is already a decade old, '
+                           'and remakes of live-service games often struggle to convince veterans '
+                           'to buy the same world twice. Passing 7 million paid copies, on top of '
+                           'its presence in subscription libraries such as Xbox Game Pass, shows '
+                           'that the ARK formula of gathering, crafting, taming dinosaurs and '
+                           'defending a base still has enormous pulling power in 2026.'),
+                          ('p',
+                           'The game is available on PlayStation 5, Xbox Series X|S and PC through '
+                           'Steam and the Epic Games Store. That wide platform spread matters for '
+                           'a survival game, because tribes and private servers live or die by how '
+                           'easily friends can join. Every new milestone announcement also brings '
+                           'returning players back to their old bases, which is why Studio '
+                           'Wildcard paired the sales news with fresh content and a free weekend '
+                           'rather than simply celebrating the number on its own.'),
+                          ('h2', 'Xbox Free Play Days: free until 20 December, with one condition'),
+                          ('p',
+                           'The most urgent part of the announcement is the Xbox Free Play Days '
+                           'window. From 8 a.m. Pacific Time on 17 December through 20 December '
+                           '2026, Xbox Series X|S players can install and play the ARK: Survival '
+                           'Ascended base game at no extra cost. There is one condition that some '
+                           'headlines skipped: according to the official Xbox Wire schedule, ARK '
+                           'sits in the tier that requires an active Xbox Game Pass membership, at '
+                           'the Ultimate, Premium or Essential level. It is not part of the '
+                           'smaller selection that is open to everyone without a subscription, so '
+                           'check your membership before you start the download.'),
+                          ('p',
+                           'To claim it, open the Xbox Store on your console, go to the '
+                           'Subscriptions tab and select the Free Play Days collection, then '
+                           'install ARK: Survival Ascended from there. The offer covers the base '
+                           'game only, not the paid Dragontopia expansion, and there is no Xbox '
+                           'One version, so older consoles cannot join this particular weekend. If '
+                           'you are reading this on 20 December, today is the last day, which '
+                           'makes it a genuine try-before-you-buy chance rather than a vague '
+                           'promise. Players who enjoy territory control and base defence in the '
+                           'meantime can warm up with {game:territory-io-arena|Territory.io Arena} '
+                           'or {game:tower-defense-kingdom|Tower Defense Kingdom} in the browser.'),
+                          ('h2', 'Holiday discounts of up to 75% on the game and its DLC'),
+                          ('p',
+                           'For players who decide to stay after the free weekend, Studio Wildcard '
+                           'is running holiday savings of up to 75% on ARK: Survival Ascended and '
+                           'all of its downloadable content across PlayStation, Steam and Xbox. In '
+                           'the United States, the base game has been listed at $11.24 during the '
+                           'sale, down from its usual $44.99, which is the kind of price that '
+                           'turns a curious free-weekend visitor into a permanent survivor. Exact '
+                           'prices and end dates vary by store and region, so always confirm the '
+                           'figure on your own store page before paying.'),
+                          ('p',
+                           'Deep discounts are also a deliberate community strategy for survival '
+                           'games. A cheap base game brings in new tribes, new tribes fill '
+                           'servers, and full servers make the world feel alive for veterans who '
+                           'have played for years. That cycle is a big reason why a 2023 remake '
+                           'can still announce record lifetime sales at the end of 2026 instead of '
+                           'quietly fading away.'),
+                          ('h2',
+                           'ARK: Dragontopia brings floating islands and 12 mythical dragons'),
+                          ('p',
+                           'The newest paid content is ARK: Dragontopia, an aerial fantasy '
+                           'expansion priced at $29.99 that takes players to floating islands '
+                           'inhabited by 12 mythical dragons to discover. It is a striking change '
+                           'of scenery for a series built on beaches, jungles and caves: instead '
+                           'of watching the tree line for a raptor, you are watching the sky. '
+                           'Dragontopia was shown with a trailer at The Game Awards earlier in '
+                           'December, and Studio Wildcard linked it directly to the 7 million '
+                           'celebration as the headline new content of the season.'),
+                          ('p',
+                           'Dragontopia also shows how far the ARK universe has travelled from its '
+                           'dinosaur-survival roots. The series now mixes prehistoric creatures, '
+                           'science-fiction technology and outright fantasy, and each expansion '
+                           'gives long-time tribes a new map to conquer and new creatures to tame. '
+                           'If that mix of exploration and danger appeals to you but you want '
+                           'something instant, {game:escape-room-mysteries|Escape Room Mysteries} '
+                           'offers the same curiosity-driven exploration in short browser '
+                           'sessions.'),
+                          ('h2', 'Winter Wonderland returns on 21 December with RaptorClaus'),
+                          ('p',
+                           'One day after the free weekend ends, the annual Winter Wonderland '
+                           'holiday event returns to ARK: Survival Ascended on 21 December 2026, '
+                           'according to Studio Wildcard. The star of the event is RaptorClaus, '
+                           'the festive dinosaur who has become a December tradition for the '
+                           'community, bringing holiday cheer and presents to the ARKs. One small '
+                           'caution: some event artwork has shown 22 December instead, so if the '
+                           'decorations have not appeared in your game on the 21st, check again '
+                           'the following day rather than assuming the event was cancelled.'),
+                          ('p',
+                           'Seasonal events like Winter Wonderland are the heartbeat of long-lived '
+                           'online games. They give every player, from a brand-new survivor to a '
+                           'veteran tribe leader, a shared reason to log in during the same week, '
+                           'and they turn a harsh survival world into something playful for a few '
+                           'days. That rhythm of events, gifts and limited-time rewards is the '
+                           'same idea behind the daily challenges in many of our '
+                           '{cat:strategy|strategy games} and browser titles, just scaled up to a '
+                           'full 3D world.'),
+                          ('h2', 'Why ARK still matters in the survival genre'),
+                          ('p',
+                           'ARK endures because it offers something few games can copy: a shared '
+                           'world where the dinosaurs are not just enemies but tools, mounts, '
+                           'guards and status symbols. Taming a creature, building a base around '
+                           'it and defending both against rival tribes creates stories that no '
+                           'scripted campaign can match. The Unreal Engine 5 rebuild refreshed the '
+                           'visuals and systems enough to bring the game to a new console '
+                           'generation, and the steady flow of expansions and events has kept the '
+                           'community fed ever since.'),
+                          ('p',
+                           'The 7 million milestone, a free Xbox weekend, 75% holiday discounts, a '
+                           'dragon expansion and a returning Christmas event, all inside a single '
+                           'week, show a studio that understands momentum. Whether you jump in '
+                           'free today, buy it cheap during the sale, or simply enjoy the survival '
+                           'feeling through free online games like {game:monster-survivors|Monster '
+                           'Survivors}, December 2026 is a very good month to be a dinosaur fan. '
+                           'You can follow more launches and trends like this in our '
+                           '{articles|articles section}.'),
+                          ('h2',
+                           'Frequently asked questions about ARK: Survival Ascended in December '
+                           '2026'),
+                          ('p',
+                           'How many copies has ARK: Survival Ascended sold? Studio Wildcard '
+                           'announced on 17 December 2026 that the game has surpassed 7 million '
+                           'copies sold worldwide since its release in late 2023. The figure is '
+                           'lifetime copies sold across platforms, not active or concurrent '
+                           'players.'),
+                          ('p',
+                           'Is ARK: Survival Ascended free on Xbox right now? It is free to play '
+                           'on Xbox Series X|S during Xbox Free Play Days from 17 to 20 December '
+                           '2026, but an active Xbox Game Pass Ultimate, Premium or Essential '
+                           'membership is required, and the offer covers the base game only.'),
+                          ('p',
+                           'What is ARK: Dragontopia? It is a new paid expansion priced at $29.99, '
+                           'set on floating islands with 12 mythical dragons to discover. It is '
+                           'not included in the free Xbox weekend.'),
+                          ('p',
+                           'When does Winter Wonderland start? Studio Wildcard says the annual '
+                           'event returns on 21 December 2026 with RaptorClaus, although some '
+                           'artwork showed 22 December, so check in game if it has not appeared on '
+                           'the first day. Holiday discounts of up to 75% are also running on '
+                           'PlayStation, Steam and Xbox, with the base game listed at $11.24 in '
+                           'the United States during the sale.')]},
+          'ar': {'title': 'لعبة ARK: Survival Ascended تتجاوز 7 ملايين نسخة مباعة، واللعب المجاني '
+                          'على Xbox ينتهي اليوم وحدث Winter Wonderland يعود في 21 ديسمبر',
+                 'excerpt': 'أعلن استوديو Studio Wildcard في 17 ديسمبر 2026 أن لعبة ARK: Survival '
+                            'Ascended باعت أكثر من 7 ملايين نسخة منذ أواخر 2023. يستطيع لاعبو Xbox '
+                            'تجربة اللعبة الأساسية مجانًا حتى 20 ديسمبر، وتصل تخفيضات العطلات إلى '
+                            '75%، وتضيف توسعة Dragontopia اثني عشر تنينًا أسطوريًا، ويعود حدث '
+                            'Winter Wonderland في 21 ديسمبر.',
+                 'seo_title': 'ARK Survival Ascended تتجاوز 7 ملايين نسخة — لعب مجاني على Xbox '
+                              'وDragontopia وWinter Wonderland ديسمبر 2026 | GoPlayNova',
+                 'seo_desc': 'تجاوزت ARK: Survival Ascended سبعة ملايين نسخة مباعة في ديسمبر 2026. '
+                             'ينتهي اللعب المجاني على Xbox في 20 ديسمبر، والتخفيضات تصل إلى 75%، '
+                             'وتضيف Dragontopia 12 تنينًا، ويعود Winter Wonderland في 21 ديسمبر. '
+                             'مع ألعاب أونلاين مجانية لعشاق البقاء.',
+                 'body': [('p',
+                           'تختتم لعبة ARK: Survival Ascended عام 2026 بإنجاز قلّما تصل إليه النسخ '
+                           'المعاد صنعها من الألعاب. ففي 17 ديسمبر 2026 أعلن فريق التطوير Studio '
+                           'Wildcard أن لعبة البقاء بين الديناصورات تجاوزت 7 ملايين نسخة مباعة حول '
+                           'العالم منذ إصدارها في أواخر 2023. وجاء الإعلان مصحوبًا ببرنامج عطلات '
+                           'مزدحم: عطلة نهاية أسبوع للعب المجاني على Xbox تنتهي اليوم 20 ديسمبر، '
+                           'وتخفيضات تصل إلى 75% على PlayStation وSteam وXbox، وتوسعة جديدة كليًا '
+                           'باسم ARK: Dragontopia، وعودة حدث Winter Wonderland السنوي في 21 '
+                           'ديسمبر. وبالنسبة إلى اللاعبين الذين يحبون بناء القواعد وترويض '
+                           'المخلوقات والبقاء في عوالم عدائية، فهذه من أكبر قصص ألعاب البقاء هذا '
+                           'الأسبوع، وتقف بشكل طبيعي بجانب ألعاب أونلاين مجانية و{cat:arcade|ألعاب '
+                           'الأركيد} التي تحافظ على شعور «جولة أخرى» نفسه داخل المتصفح.'),
+                          ('h2', 'سبعة ملايين نسخة: ما معنى هذا الإنجاز حقًا؟'),
+                          ('p',
+                           'يحسب رقم 7 ملايين إجمالي النسخ المباعة طوال عمر اللعبة على جميع '
+                           'المنصات، لا عدد اللاعبين النشطين حاليًا ولا المتزامنين، وقد قدّمه '
+                           'Studio Wildcard بهذا الوضوح تمامًا. وحتى مع هذا التأطير الصادق، يبقى '
+                           'الرقم مثيرًا للإعجاب. فاللعبة إعادة بناء كاملة بمحرك Unreal Engine 5 '
+                           'لسلسلة بقاء عمرها عقد كامل، والنسخ المعاد صنعها من ألعاب الخدمة الحية '
+                           'كثيرًا ما تعاني لإقناع اللاعبين القدامى بشراء العالم نفسه مرتين. إن '
+                           'تجاوز 7 ملايين نسخة مدفوعة، إضافة إلى حضور اللعبة في مكتبات الاشتراك '
+                           'مثل Xbox Game Pass، يثبت أن وصفة ARK في الجمع والصناعة وترويض '
+                           'الديناصورات والدفاع عن القاعدة ما تزال تملك قوة جذب هائلة في 2026.'),
+                          ('p',
+                           'تتوفر اللعبة على PlayStation 5 وXbox Series X|S والحاسوب عبر Steam '
+                           'وEpic Games Store. وهذا الانتشار الواسع على المنصات مهم للعبة بقاء، '
+                           'لأن القبائل والخوادم الخاصة تعيش أو تموت بحسب سهولة انضمام الأصدقاء. '
+                           'كما أن كل إعلان عن إنجاز جديد يعيد اللاعبين القدامى إلى قواعدهم، ولهذا '
+                           'ربط الاستوديو خبر المبيعات بمحتوى جديد وعطلة مجانية بدل الاحتفال '
+                           'بالرقم وحده.'),
+                          ('h2', 'أيام اللعب المجاني على Xbox: مجانًا حتى 20 ديسمبر بشرط واحد'),
+                          ('p',
+                           'الجزء الأكثر إلحاحًا في الإعلان هو فترة Xbox Free Play Days. فمن '
+                           'الساعة الثامنة صباحًا بتوقيت المحيط الهادئ في 17 ديسمبر حتى 20 ديسمبر '
+                           '2026، يستطيع لاعبو Xbox Series X|S تثبيت اللعبة الأساسية ولعبها دون أي '
+                           'تكلفة إضافية. لكن هناك شرطًا أغفلته بعض العناوين: فبحسب جدول Xbox Wire '
+                           'الرسمي، تقع ARK في الفئة التي تتطلب عضوية Xbox Game Pass نشطة بمستوى '
+                           'Ultimate أو Premium أو Essential، وليست ضمن المجموعة الأصغر المفتوحة '
+                           'للجميع دون اشتراك، فتحقق من عضويتك قبل بدء التنزيل.'),
+                          ('p',
+                           'للمطالبة بها، افتح متجر Xbox على جهازك، وانتقل إلى تبويب الاشتراكات، '
+                           'واختر مجموعة Free Play Days، ثم ثبّت اللعبة من هناك. يشمل العرض اللعبة '
+                           'الأساسية فقط، لا توسعة Dragontopia المدفوعة، ولا توجد نسخة لجهاز Xbox '
+                           'One، فلا تستطيع الأجهزة الأقدم الانضمام إلى هذه العطلة. وإذا كنت تقرأ '
+                           'هذا في 20 ديسمبر، فاليوم هو اليوم الأخير، ما يجعلها فرصة حقيقية '
+                           'للتجربة قبل الشراء لا وعدًا غامضًا. ويمكن للاعبين الذين يستمتعون '
+                           'بالسيطرة على الأراضي والدفاع عن القواعد أن يتدربوا في هذه الأثناء مع '
+                           '{game:territory-io-arena|Territory.io Arena} أو '
+                           '{game:tower-defense-kingdom|Tower Defense Kingdom} في المتصفح.'),
+                          ('h2', 'تخفيضات عطلات تصل إلى 75% على اللعبة ومحتوياتها الإضافية'),
+                          ('p',
+                           'بالنسبة إلى من يقرر البقاء بعد العطلة المجانية، يقدم Studio Wildcard '
+                           'تخفيضات عطلات تصل إلى 75% على ARK: Survival Ascended وجميع محتوياتها '
+                           'القابلة للتنزيل على PlayStation وSteam وXbox. وفي الولايات المتحدة '
+                           'عُرضت اللعبة الأساسية بسعر 11.24 دولارًا خلال التخفيض، نزولًا من سعرها '
+                           'المعتاد 44.99 دولارًا، وهو سعر يحوّل الزائر الفضولي في العطلة المجانية '
+                           'إلى ناجٍ دائم. تختلف الأسعار الدقيقة وتواريخ الانتهاء بحسب المتجر '
+                           'والمنطقة، فتأكد دائمًا من الرقم في صفحة متجرك قبل الدفع.'),
+                          ('p',
+                           'التخفيضات العميقة أيضًا استراتيجية مجتمعية مقصودة في ألعاب البقاء. '
+                           'فاللعبة الأساسية الرخيصة تجلب قبائل جديدة، والقبائل الجديدة تملأ '
+                           'الخوادم، والخوادم الممتلئة تجعل العالم حيًا في نظر القدامى الذين '
+                           'يلعبون منذ سنوات. وهذه الدورة سبب كبير في أن نسخة معاد صنعها من 2023 '
+                           'تستطيع إعلان مبيعات قياسية في نهاية 2026 بدل أن تختفي بهدوء.'),
+                          ('h2', 'توسعة Dragontopia تجلب جزرًا عائمة و12 تنينًا أسطوريًا'),
+                          ('p',
+                           'أحدث محتوى مدفوع هو ARK: Dragontopia، توسعة خيالية جوية بسعر 29.99 '
+                           'دولارًا تأخذ اللاعبين إلى جزر عائمة تسكنها 12 تنينًا أسطوريًا '
+                           'لاكتشافها. إنه تغيير لافت في المناظر لسلسلة بُنيت على الشواطئ والغابات '
+                           'والكهوف: فبدل مراقبة خط الأشجار بحثًا عن رابتور، تراقب السماء. عُرضت '
+                           'التوسعة بمقطع دعائي في حفل The Game Awards في وقت سابق من ديسمبر، '
+                           'وربطها الاستوديو مباشرة بالاحتفال بسبعة ملايين نسخة بوصفها المحتوى '
+                           'الجديد الأبرز في الموسم.'),
+                          ('p',
+                           'تُظهر Dragontopia أيضًا كم ابتعد عالم ARK عن جذوره في البقاء بين '
+                           'الديناصورات. فالسلسلة تمزج الآن مخلوقات ما قبل التاريخ وتقنيات الخيال '
+                           'العلمي والخيال الصريح، وكل توسعة تمنح القبائل القديمة خريطة جديدة '
+                           'لغزوها ومخلوقات جديدة لترويضها. وإذا أعجبك هذا المزيج من الاستكشاف '
+                           'والخطر لكنك تريد شيئًا فوريًا، فإن {game:escape-room-mysteries|Escape '
+                           'Room Mysteries} تقدم الاستكشاف القائم على الفضول نفسه في جلسات متصفح '
+                           'قصيرة.'),
+                          ('h2', 'عودة Winter Wonderland في 21 ديسمبر مع RaptorClaus'),
+                          ('p',
+                           'بعد يوم واحد من انتهاء العطلة المجانية، يعود حدث Winter Wonderland '
+                           'السنوي إلى اللعبة في 21 ديسمبر 2026 بحسب Studio Wildcard. ونجم الحدث '
+                           'هو RaptorClaus، الديناصور الاحتفالي الذي صار تقليدًا ديسمبريًا لدى '
+                           'المجتمع، جالبًا أجواء العطلات والهدايا إلى عوالم ARK. تنبيه صغير: بعض '
+                           'صور الحدث أظهرت 22 ديسمبر بدلًا من ذلك، فإذا لم تظهر الزينة في لعبتك '
+                           'في اليوم الحادي والعشرين، تحقق مجددًا في اليوم التالي بدل افتراض إلغاء '
+                           'الحدث.'),
+                          ('p',
+                           'الأحداث الموسمية مثل Winter Wonderland هي نبض الألعاب الطويلة العمر '
+                           'على الإنترنت. فهي تمنح كل لاعب، من الناجي الجديد كليًا إلى قائد '
+                           'القبيلة المخضرم، سببًا مشتركًا لتسجيل الدخول في الأسبوع نفسه، وتحوّل '
+                           'عالم بقاء قاسيًا إلى شيء مرح لبضعة أيام. وإيقاع الأحداث والهدايا '
+                           'والمكافآت المحدودة هذا هو الفكرة نفسها وراء التحديات اليومية في كثير '
+                           'من {cat:strategy|ألعاب الاستراتيجية} وألعاب المتصفح لدينا، لكن على '
+                           'نطاق عالم ثلاثي الأبعاد كامل.'),
+                          ('h2', 'لماذا ما تزال ARK مهمة في نوع ألعاب البقاء؟'),
+                          ('p',
+                           'تصمد ARK لأنها تقدم شيئًا يصعب على ألعاب قليلة تقليده: عالمًا مشتركًا '
+                           'لا تكون فيه الديناصورات مجرد أعداء، بل أدوات ومطايا وحراسًا ورموز '
+                           'مكانة. إن ترويض مخلوق وبناء قاعدة حوله والدفاع عن كليهما ضد القبائل '
+                           'المنافسة يصنع قصصًا لا تستطيع أي حملة مكتوبة مضاهاتها. وقد جدّدت إعادة '
+                           'البناء بمحرك Unreal Engine 5 الرسوم والأنظمة بما يكفي لجلب اللعبة إلى '
+                           'جيل جديد من الأجهزة، وحافظ تدفق التوسعات والأحداث المستمر على تغذية '
+                           'المجتمع منذ ذلك الحين.'),
+                          ('p',
+                           'إن إنجاز 7 ملايين نسخة، وعطلة مجانية على Xbox، وتخفيضات عطلات بنسبة '
+                           '75%، وتوسعة تنانين، وحدث عيد ميلاد عائد، وكل ذلك في أسبوع واحد، يدل '
+                           'على استوديو يفهم الزخم. سواء انضممت مجانًا اليوم، أو اشتريتها رخيصة '
+                           'خلال التخفيض، أو اكتفيت بشعور البقاء عبر ألعاب أونلاين مجانية مثل '
+                           '{game:monster-survivors|Monster Survivors}، فإن ديسمبر 2026 شهر ممتاز '
+                           'لعشاق الديناصورات. ويمكنك متابعة المزيد من الإصدارات والاتجاهات كهذه '
+                           'في {articles|قسم المقالات} لدينا.'),
+                          ('h2', 'أسئلة شائعة عن ARK: Survival Ascended في ديسمبر 2026'),
+                          ('p',
+                           'كم نسخة باعت ARK: Survival Ascended؟ أعلن Studio Wildcard في 17 ديسمبر '
+                           '2026 أن اللعبة تجاوزت 7 ملايين نسخة مباعة حول العالم منذ إصدارها في '
+                           'أواخر 2023، والرقم هو إجمالي النسخ المباعة على المنصات، لا اللاعبين '
+                           'النشطين أو المتزامنين.'),
+                          ('p',
+                           'هل اللعبة مجانية على Xbox الآن؟ هي مجانية اللعب على Xbox Series X|S '
+                           'خلال أيام اللعب المجاني من 17 إلى 20 ديسمبر 2026، لكن يلزم اشتراك Xbox '
+                           'Game Pass Ultimate أو Premium أو Essential نشط، ويشمل العرض اللعبة '
+                           'الأساسية فقط.'),
+                          ('p',
+                           'ما هي ARK: Dragontopia؟ هي توسعة مدفوعة جديدة بسعر 29.99 دولارًا تدور '
+                           'على جزر عائمة مع 12 تنينًا أسطوريًا لاكتشافها، وهي غير مشمولة في عطلة '
+                           'Xbox المجانية.'),
+                          ('p',
+                           'متى يبدأ حدث Winter Wonderland؟ يقول الاستوديو إن الحدث السنوي يعود في '
+                           '21 ديسمبر 2026 مع RaptorClaus، رغم أن بعض الصور أظهرت 22 ديسمبر، فتحقق '
+                           'داخل اللعبة إن لم يظهر في اليوم الأول. كما تجري تخفيضات عطلات تصل إلى '
+                           '75% على PlayStation وSteam وXbox، مع عرض اللعبة الأساسية بسعر 11.24 '
+                           'دولارًا في الولايات المتحدة خلال التخفيض.')]},
+          'fr': {'title': "ARK: Survival Ascended dépasse les 7 millions d'exemplaires vendus, le "
+                          "jeu gratuit Xbox se termine aujourd'hui et Winter Wonderland revient le "
+                          '21 décembre',
+                 'excerpt': "Studio Wildcard a annoncé le 17 décembre 2026 qu'ARK: Survival "
+                            "Ascended avait vendu plus de 7 millions d'exemplaires depuis fin "
+                            '2023. Les joueurs Xbox peuvent essayer le jeu de base gratuitement '
+                            "jusqu'au 20 décembre, les remises des fêtes atteignent 75 %, "
+                            "l'extension Dragontopia ajoute 12 dragons mythiques et l'événement "
+                            'Winter Wonderland revient le 21 décembre.',
+                 'seo_title': 'ARK Survival Ascended 7 millions vendus — jeu gratuit Xbox, '
+                              'Dragontopia, Winter Wonderland décembre 2026 | GoPlayNova',
+                 'seo_desc': "ARK: Survival Ascended a dépassé 7 millions d'exemplaires vendus en "
+                             'décembre 2026. Le jeu gratuit Xbox se termine le 20 décembre, les '
+                             'remises atteignent 75 %, Dragontopia ajoute 12 dragons et Winter '
+                             'Wonderland revient le 21 décembre. Avec des jeux en ligne gratuits '
+                             'pour les fans de survie.',
+                 'body': [('p',
+                           "ARK: Survival Ascended termine l'année 2026 avec un cap que peu de "
+                           'remakes atteignent. Le 17 décembre 2026, le développeur Studio '
+                           'Wildcard a annoncé que le jeu de survie parmi les dinosaures avait '
+                           "dépassé les 7 millions d'exemplaires vendus dans le monde depuis sa "
+                           "sortie fin 2023. L'annonce s'accompagne d'un programme des fêtes "
+                           'chargé : un week-end de jeu gratuit sur Xbox qui se termine '
+                           "aujourd'hui, 20 décembre, des remises allant jusqu'à 75 % sur "
+                           'PlayStation, Steam et Xbox, une toute nouvelle extension appelée ARK: '
+                           "Dragontopia, et le retour de l'événement annuel Winter Wonderland le "
+                           '21 décembre. Pour les joueurs qui aiment construire des bases, '
+                           "apprivoiser des créatures et survivre dans des mondes hostiles, c'est "
+                           "l'une des plus grandes histoires de jeux de survie de la semaine, et "
+                           'elle trouve naturellement sa place à côté des jeux en ligne gratuits '
+                           "et des {cat:arcade|jeux d'arcade} qui entretiennent ce même goût de la "
+                           'partie supplémentaire dans le navigateur.'),
+                          ('h2', 'Sept millions d’exemplaires : ce que ce cap signifie vraiment'),
+                          ('p',
+                           'Le chiffre de 7 millions compte les exemplaires vendus sur toute la '
+                           'durée de vie du jeu, toutes plateformes confondues, et non les joueurs '
+                           "actifs ou simultanés, et Studio Wildcard l'a présenté exactement "
+                           'ainsi. Même avec cette honnêteté, le nombre impressionne. ARK: '
+                           'Survival Ascended est une reconstruction complète sous Unreal Engine 5 '
+                           "d'une franchise de survie déjà vieille de dix ans, et les remakes de "
+                           'jeux en service continu peinent souvent à convaincre les vétérans '
+                           "d'acheter deux fois le même monde. Dépasser 7 millions d'exemplaires "
+                           "payés, en plus de sa présence dans des bibliothèques d'abonnement "
+                           'comme le Xbox Game Pass, montre que la formule ARK — récolter, '
+                           'fabriquer, apprivoiser des dinosaures et défendre une base — garde un '
+                           "énorme pouvoir d'attraction en 2026."),
+                          ('p',
+                           'Le jeu est disponible sur PlayStation 5, Xbox Series X|S et PC via '
+                           "Steam et l'Epic Games Store. Cette large présence compte pour un jeu "
+                           'de survie, car les tribus et les serveurs privés vivent ou meurent '
+                           'selon la facilité avec laquelle les amis peuvent rejoindre. Chaque '
+                           "annonce de cap fait aussi revenir d'anciens joueurs vers leurs "
+                           'vieilles bases, raison pour laquelle Studio Wildcard a associé la '
+                           'nouvelle des ventes à du contenu frais et à un week-end gratuit plutôt '
+                           'que de célébrer le chiffre seul.'),
+                          ('h2',
+                           'Xbox Free Play Days : gratuit jusqu’au 20 décembre, avec une '
+                           'condition'),
+                          ('p',
+                           "La partie la plus urgente de l'annonce est la fenêtre Xbox Free Play "
+                           "Days. De 8 h, heure du Pacifique, le 17 décembre jusqu'au 20 décembre "
+                           '2026, les joueurs Xbox Series X|S peuvent installer et jouer au jeu de '
+                           'base sans coût supplémentaire. Il y a une condition que certains '
+                           "titres ont sautée : selon le calendrier officiel d'Xbox Wire, ARK "
+                           'appartient au niveau qui exige un abonnement Xbox Game Pass actif, '
+                           'Ultimate, Premium ou Essential. Il ne fait pas partie de la petite '
+                           'sélection ouverte à tous sans abonnement, vérifiez donc votre '
+                           'abonnement avant de lancer le téléchargement.'),
+                          ('p',
+                           'Pour en profiter, ouvrez le Xbox Store sur votre console, allez dans '
+                           "l'onglet Abonnements, choisissez la collection Free Play Days, puis "
+                           "installez le jeu depuis cet endroit. L'offre couvre uniquement le jeu "
+                           "de base, pas l'extension payante Dragontopia, et il n'existe pas de "
+                           'version Xbox One, les anciennes consoles ne peuvent donc pas rejoindre '
+                           "ce week-end. Si vous lisez ceci le 20 décembre, c'est le dernier jour, "
+                           "une vraie occasion d'essayer avant d'acheter plutôt qu'une vague "
+                           'promesse. Les joueurs qui aiment le contrôle de territoire et la '
+                           "défense de base peuvent s'échauffer en attendant avec "
+                           '{game:territory-io-arena|Territory.io Arena} ou '
+                           '{game:tower-defense-kingdom|Tower Defense Kingdom} dans le '
+                           'navigateur.'),
+                          ('h2', 'Des remises des fêtes jusqu’à 75 % sur le jeu et ses contenus'),
+                          ('p',
+                           'Pour les joueurs qui décident de rester après le week-end gratuit, '
+                           "Studio Wildcard propose des remises des fêtes allant jusqu'à 75 % sur "
+                           'ARK: Survival Ascended et tous ses contenus téléchargeables sur '
+                           'PlayStation, Steam et Xbox. Aux États-Unis, le jeu de base a été '
+                           'affiché à 11,24 dollars pendant les soldes, contre 44,99 dollars '
+                           'habituellement, le genre de prix qui transforme un visiteur curieux du '
+                           'week-end gratuit en survivant permanent. Les prix exacts et les dates '
+                           'de fin varient selon la boutique et la région, confirmez donc toujours '
+                           'le montant sur votre propre boutique avant de payer.'),
+                          ('p',
+                           'Les fortes remises sont aussi une stratégie communautaire délibérée '
+                           'pour les jeux de survie. Un jeu de base bon marché attire de nouvelles '
+                           'tribus, les nouvelles tribus remplissent les serveurs, et des serveurs '
+                           'pleins rendent le monde vivant aux yeux des vétérans qui jouent depuis '
+                           'des années. Ce cycle explique en grande partie comment un remake de '
+                           '2023 peut encore annoncer des ventes records fin 2026 au lieu de '
+                           "s'éteindre discrètement."),
+                          ('h2',
+                           'ARK: Dragontopia apporte des îles flottantes et 12 dragons mythiques'),
+                          ('p',
+                           'Le contenu payant le plus récent est ARK: Dragontopia, une extension '
+                           'de fantasy aérienne à 29,99 dollars qui emmène les joueurs sur des '
+                           "îles flottantes habitées par 12 dragons mythiques à découvrir. C'est "
+                           'un changement de décor frappant pour une série bâtie sur les plages, '
+                           'les jungles et les grottes : au lieu de surveiller la lisière des '
+                           "arbres à la recherche d'un raptor, on surveille le ciel. Dragontopia a "
+                           'été présentée avec une bande-annonce aux Game Awards plus tôt en '
+                           "décembre, et Studio Wildcard l'a directement liée à la célébration des "
+                           '7 millions comme le contenu nouveau phare de la saison.'),
+                          ('p',
+                           "Dragontopia montre aussi à quel point l'univers ARK s'est éloigné de "
+                           'ses racines de survie préhistorique. La série mélange désormais '
+                           'créatures préhistoriques, technologie de science-fiction et fantasy '
+                           'assumée, et chaque extension offre aux tribus de longue date une '
+                           'nouvelle carte à conquérir et de nouvelles créatures à apprivoiser. Si '
+                           "ce mélange d'exploration et de danger vous attire mais que vous voulez "
+                           "quelque chose d'instantané, {game:escape-room-mysteries|Escape Room "
+                           'Mysteries} offre la même exploration guidée par la curiosité en '
+                           'courtes sessions de navigateur.'),
+                          ('h2', 'Winter Wonderland revient le 21 décembre avec RaptorClaus'),
+                          ('p',
+                           "Un jour après la fin du week-end gratuit, l'événement annuel des fêtes "
+                           'Winter Wonderland revient dans le jeu le 21 décembre 2026, selon '
+                           "Studio Wildcard. La star de l'événement est RaptorClaus, le dinosaure "
+                           'festif devenu une tradition de décembre pour la communauté, qui '
+                           "apporte l'esprit des fêtes et des cadeaux sur les ARKs. Petite "
+                           "prudence : certaines images de l'événement affichaient le 22 décembre "
+                           "à la place, donc si les décorations n'apparaissent pas le 21, vérifiez "
+                           'à nouveau le lendemain plutôt que de supposer une annulation.'),
+                          ('p',
+                           'Les événements saisonniers comme Winter Wonderland sont le cœur '
+                           'battant des jeux en ligne de longue durée. Ils donnent à chaque '
+                           'joueur, du survivant tout nouveau au chef de tribu vétéran, une raison '
+                           'commune de se connecter la même semaine, et transforment un monde de '
+                           'survie rude en quelque chose de ludique pour quelques jours. Ce rythme '
+                           "d'événements, de cadeaux et de récompenses limitées est la même idée "
+                           'que les défis quotidiens de beaucoup de nos {cat:strategy|jeux de '
+                           "stratégie} et titres de navigateur, simplement portée à l'échelle d'un "
+                           'monde 3D complet.'),
+                          ('h2', 'Pourquoi ARK compte toujours dans le genre survie'),
+                          ('p',
+                           "ARK perdure parce qu'il offre ce que peu de jeux peuvent copier : un "
+                           'monde partagé où les dinosaures ne sont pas seulement des ennemis, '
+                           'mais des outils, des montures, des gardes et des symboles de statut. '
+                           "Apprivoiser une créature, construire une base autour d'elle et "
+                           'défendre les deux contre des tribus rivales crée des histoires '
+                           "qu'aucune campagne scénarisée ne peut égaler. La reconstruction Unreal "
+                           'Engine 5 a rafraîchi les visuels et les systèmes juste assez pour '
+                           'amener le jeu vers une nouvelle génération de consoles, et le flux '
+                           "régulier d'extensions et d'événements nourrit la communauté depuis."),
+                          ('p',
+                           'Un cap de 7 millions, un week-end Xbox gratuit, 75 % de remises des '
+                           'fêtes, une extension de dragons et un événement de Noël de retour, le '
+                           "tout en une seule semaine, montrent un studio qui comprend l'élan. Que "
+                           "vous rejoigniez gratuitement aujourd'hui, que vous l'achetiez à bas "
+                           'prix pendant les soldes ou que vous profitiez simplement de la '
+                           'sensation de survie via des jeux en ligne gratuits comme '
+                           '{game:monster-survivors|Monster Survivors}, décembre 2026 est un très '
+                           "bon mois pour les fans de dinosaures. Vous pouvez suivre d'autres "
+                           'sorties et tendances de ce genre dans notre {articles|section '
+                           "d'articles}."),
+                          ('h2',
+                           'Questions fréquentes sur ARK: Survival Ascended en décembre 2026'),
+                          ('p',
+                           "Combien d'exemplaires ARK: Survival Ascended a-t-il vendus ? Studio "
+                           'Wildcard a annoncé le 17 décembre 2026 que le jeu avait dépassé 7 '
+                           "millions d'exemplaires vendus dans le monde depuis sa sortie fin 2023. "
+                           "Il s'agit des exemplaires vendus sur toute la durée de vie, toutes "
+                           'plateformes confondues, et non des joueurs actifs ou simultanés.'),
+                          ('p',
+                           'Le jeu est-il gratuit sur Xbox en ce moment ? Il est gratuit sur Xbox '
+                           'Series X|S pendant les Xbox Free Play Days du 17 au 20 décembre 2026, '
+                           'mais un abonnement Xbox Game Pass Ultimate, Premium ou Essential actif '
+                           "est requis, et l'offre couvre uniquement le jeu de base."),
+                          ('p',
+                           "Qu'est-ce qu'ARK: Dragontopia ? C'est une nouvelle extension payante à "
+                           '29,99 dollars, située sur des îles flottantes avec 12 dragons '
+                           "mythiques à découvrir. Elle n'est pas incluse dans le week-end Xbox "
+                           'gratuit.'),
+                          ('p',
+                           'Quand commence Winter Wonderland ? Studio Wildcard indique que '
+                           "l'événement annuel revient le 21 décembre 2026 avec RaptorClaus, même "
+                           'si certaines images affichaient le 22 décembre, vérifiez donc en jeu '
+                           "s'il n'apparaît pas le premier jour. Des remises des fêtes jusqu'à 75 "
+                           '% sont aussi en cours sur PlayStation, Steam et Xbox, avec le jeu de '
+                           'base affiché à 11,24 dollars aux États-Unis pendant les soldes.')]},
+          'es': {'title': 'ARK: Survival Ascended supera los 7 millones de copias vendidas, el '
+                          'juego gratis de Xbox termina hoy y Winter Wonderland vuelve el 21 de '
+                          'diciembre',
+                 'excerpt': 'Studio Wildcard anunció el 17 de diciembre de 2026 que ARK: Survival '
+                            'Ascended ha vendido más de 7 millones de copias desde finales de '
+                            '2023. Los jugadores de Xbox pueden probar el juego base gratis hasta '
+                            'el 20 de diciembre, los descuentos navideños llegan al 75 %, la '
+                            'expansión Dragontopia añade 12 dragones míticos y el evento Winter '
+                            'Wonderland vuelve el 21 de diciembre.',
+                 'seo_title': 'ARK Survival Ascended 7 millones vendidos — juego gratis Xbox, '
+                              'Dragontopia, Winter Wonderland diciembre 2026 | GoPlayNova',
+                 'seo_desc': 'ARK: Survival Ascended superó los 7 millones de copias vendidas en '
+                             'diciembre de 2026. El juego gratis de Xbox termina el 20 de '
+                             'diciembre, los descuentos llegan al 75 %, Dragontopia añade 12 '
+                             'dragones y Winter Wonderland vuelve el 21 de diciembre. Con juegos '
+                             'gratis online para fans de la supervivencia.',
+                 'body': [('p',
+                           'ARK: Survival Ascended cierra 2026 con un hito que pocos remakes '
+                           'alcanzan. El 17 de diciembre de 2026, el desarrollador Studio Wildcard '
+                           'anunció que el juego de supervivencia entre dinosaurios ha superado '
+                           'los 7 millones de copias vendidas en todo el mundo desde su '
+                           'lanzamiento a finales de 2023. El anuncio llegó con un programa '
+                           'navideño cargado: un fin de semana de juego gratis en Xbox que termina '
+                           'hoy, 20 de diciembre, descuentos de hasta el 75 % en PlayStation, '
+                           'Steam y Xbox, una expansión completamente nueva llamada ARK: '
+                           'Dragontopia y el regreso del evento anual Winter Wonderland el 21 de '
+                           'diciembre. Para los jugadores que aman construir bases, domar '
+                           'criaturas y sobrevivir en mundos hostiles, es una de las historias de '
+                           'supervivencia más grandes de la semana, y encaja de forma natural '
+                           'junto a los juegos gratis online y los {cat:arcade|juegos arcade} que '
+                           'mantienen esa misma sensación de «una partida más» en el navegador.'),
+                          ('h2', 'Siete millones de copias: lo que el hito significa de verdad'),
+                          ('p',
+                           'La cifra de 7 millones cuenta las copias vendidas durante toda la vida '
+                           'del juego en todas las plataformas, no los jugadores activos ni '
+                           'simultáneos, y Studio Wildcard lo presentó exactamente así. Incluso '
+                           'con esa honestidad, el número impresiona. ARK: Survival Ascended es '
+                           'una reconstrucción completa con Unreal Engine 5 de una franquicia de '
+                           'supervivencia que ya tiene una década, y los remakes de juegos de '
+                           'servicio en vivo suelen tener dificultades para convencer a los '
+                           'veteranos de comprar el mismo mundo dos veces. Superar los 7 millones '
+                           'de copias pagadas, además de su presencia en bibliotecas de '
+                           'suscripción como Xbox Game Pass, demuestra que la fórmula ARK de '
+                           'recolectar, fabricar, domar dinosaurios y defender una base sigue '
+                           'teniendo un enorme poder de atracción en 2026.'),
+                          ('p',
+                           'El juego está disponible en PlayStation 5, Xbox Series X|S y PC a '
+                           'través de Steam y Epic Games Store. Esa amplia presencia importa en un '
+                           'juego de supervivencia, porque las tribus y los servidores privados '
+                           'viven o mueren según la facilidad con la que los amigos pueden unirse. '
+                           'Cada anuncio de un hito también trae de vuelta a jugadores veteranos a '
+                           'sus viejas bases, por eso Studio Wildcard acompañó la noticia de '
+                           'ventas con contenido fresco y un fin de semana gratis en lugar de '
+                           'celebrar la cifra sola.'),
+                          ('h2',
+                           'Xbox Free Play Days: gratis hasta el 20 de diciembre, con una '
+                           'condición'),
+                          ('p',
+                           'La parte más urgente del anuncio es la ventana de Xbox Free Play Days. '
+                           'Desde las 8 de la mañana, hora del Pacífico, del 17 de diciembre hasta '
+                           'el 20 de diciembre de 2026, los jugadores de Xbox Series X|S pueden '
+                           'instalar y jugar el juego base sin coste adicional. Hay una condición '
+                           'que algunos titulares pasaron por alto: según el calendario oficial de '
+                           'Xbox Wire, ARK está en el nivel que exige una membresía activa de Xbox '
+                           'Game Pass, en sus planes Ultimate, Premium o Essential. No forma parte '
+                           'de la pequeña selección abierta a todos sin suscripción, así que '
+                           'comprueba tu membresía antes de empezar la descarga.'),
+                          ('p',
+                           'Para reclamarlo, abre la Xbox Store en tu consola, ve a la pestaña de '
+                           'Suscripciones y elige la colección Free Play Days, luego instala el '
+                           'juego desde ahí. La oferta cubre solo el juego base, no la expansión '
+                           'de pago Dragontopia, y no existe versión para Xbox One, así que las '
+                           'consolas antiguas no pueden unirse a este fin de semana. Si lees esto '
+                           'el 20 de diciembre, hoy es el último día, una oportunidad real de '
+                           'probar antes de comprar y no una vaga promesa. Los jugadores que '
+                           'disfrutan del control de territorio y la defensa de bases pueden '
+                           'calentar mientras tanto con {game:territory-io-arena|Territory.io '
+                           'Arena} o {game:tower-defense-kingdom|Tower Defense Kingdom} en el '
+                           'navegador.'),
+                          ('h2',
+                           'Descuentos navideños de hasta el 75 % en el juego y sus contenidos'),
+                          ('p',
+                           'Para los jugadores que decidan quedarse después del fin de semana '
+                           'gratis, Studio Wildcard ofrece descuentos navideños de hasta el 75 % '
+                           'en ARK: Survival Ascended y todos sus contenidos descargables en '
+                           'PlayStation, Steam y Xbox. En Estados Unidos, el juego base se ha '
+                           'listado a 11,24 dólares durante las rebajas, frente a sus 44,99 '
+                           'dólares habituales, el tipo de precio que convierte a un visitante '
+                           'curioso del fin de semana gratis en un superviviente permanente. Los '
+                           'precios exactos y las fechas de fin varían según la tienda y la '
+                           'región, así que confirma siempre la cifra en tu propia tienda antes de '
+                           'pagar.'),
+                          ('p',
+                           'Los grandes descuentos también son una estrategia comunitaria '
+                           'deliberada en los juegos de supervivencia. Un juego base barato trae '
+                           'tribus nuevas, las tribus nuevas llenan los servidores y los '
+                           'servidores llenos hacen que el mundo se sienta vivo para los veteranos '
+                           'que juegan desde hace años. Ese ciclo es una razón importante por la '
+                           'que un remake de 2023 puede seguir anunciando ventas récord a finales '
+                           'de 2026 en lugar de apagarse en silencio.'),
+                          ('h2', 'ARK: Dragontopia trae islas flotantes y 12 dragones míticos'),
+                          ('p',
+                           'El contenido de pago más reciente es ARK: Dragontopia, una expansión '
+                           'de fantasía aérea de 29,99 dólares que lleva a los jugadores a islas '
+                           'flotantes habitadas por 12 dragones míticos por descubrir. Es un '
+                           'cambio de escenario llamativo para una serie construida sobre playas, '
+                           'selvas y cuevas: en lugar de vigilar la línea de árboles en busca de '
+                           'un raptor, vigilas el cielo. Dragontopia se mostró con un tráiler en '
+                           'The Game Awards a principios de diciembre, y Studio Wildcard la '
+                           'vinculó directamente a la celebración de los 7 millones como el '
+                           'contenido nuevo estrella de la temporada.'),
+                          ('p',
+                           'Dragontopia también muestra lo lejos que el universo ARK se ha alejado '
+                           'de sus raíces de supervivencia prehistórica. La serie mezcla ahora '
+                           'criaturas prehistóricas, tecnología de ciencia ficción y fantasía '
+                           'pura, y cada expansión da a las tribus veteranas un mapa nuevo que '
+                           'conquistar y criaturas nuevas que domar. Si esa mezcla de exploración '
+                           'y peligro te atrae pero quieres algo instantáneo, '
+                           '{game:escape-room-mysteries|Escape Room Mysteries} ofrece la misma '
+                           'exploración guiada por la curiosidad en sesiones cortas de navegador.'),
+                          ('h2', 'Winter Wonderland vuelve el 21 de diciembre con RaptorClaus'),
+                          ('p',
+                           'Un día después de que termine el fin de semana gratis, el evento '
+                           'navideño anual Winter Wonderland vuelve al juego el 21 de diciembre de '
+                           '2026, según Studio Wildcard. La estrella del evento es RaptorClaus, el '
+                           'dinosaurio festivo que se ha convertido en una tradición de diciembre '
+                           'para la comunidad, llevando el espíritu navideño y regalos a los ARKs. '
+                           'Una pequeña precaución: algunas imágenes del evento mostraron el 22 de '
+                           'diciembre en su lugar, así que si las decoraciones no aparecen el día '
+                           '21, vuelve a comprobarlo al día siguiente en lugar de suponer que el '
+                           'evento se canceló.'),
+                          ('p',
+                           'Los eventos de temporada como Winter Wonderland son el latido de los '
+                           'juegos online longevos. Dan a cada jugador, desde un superviviente '
+                           'recién llegado hasta un líder de tribu veterano, una razón compartida '
+                           'para conectarse la misma semana, y convierten un mundo de '
+                           'supervivencia duro en algo juguetón durante unos días. Ese ritmo de '
+                           'eventos, regalos y recompensas limitadas es la misma idea detrás de '
+                           'los desafíos diarios de muchos de nuestros {cat:strategy|juegos de '
+                           'estrategia} y títulos de navegador, solo que a escala de un mundo 3D '
+                           'completo.'),
+                          ('h2', 'Por qué ARK sigue importando en el género de supervivencia'),
+                          ('p',
+                           'ARK perdura porque ofrece algo que pocos juegos pueden copiar: un '
+                           'mundo compartido donde los dinosaurios no son solo enemigos, sino '
+                           'herramientas, monturas, guardias y símbolos de estatus. Domar una '
+                           'criatura, construir una base a su alrededor y defender ambas contra '
+                           'tribus rivales crea historias que ninguna campaña guionizada puede '
+                           'igualar. La reconstrucción con Unreal Engine 5 renovó los gráficos y '
+                           'los sistemas lo suficiente para llevar el juego a una nueva generación '
+                           'de consolas, y el flujo constante de expansiones y eventos ha '
+                           'mantenido alimentada a la comunidad desde entonces.'),
+                          ('p',
+                           'Un hito de 7 millones, un fin de semana gratis en Xbox, descuentos '
+                           'navideños del 75 %, una expansión de dragones y un evento navideño que '
+                           'regresa, todo en una sola semana, muestran a un estudio que entiende '
+                           'el impulso. Tanto si entras gratis hoy, como si lo compras barato '
+                           'durante las rebajas o simplemente disfrutas la sensación de '
+                           'supervivencia con juegos gratis online como '
+                           '{game:monster-survivors|Monster Survivors}, diciembre de 2026 es un '
+                           'mes excelente para los fans de los dinosaurios. Puedes seguir más '
+                           'lanzamientos y tendencias como esta en nuestra {articles|sección de '
+                           'artículos}.'),
+                          ('h2',
+                           'Preguntas frecuentes sobre ARK: Survival Ascended en diciembre de '
+                           '2026'),
+                          ('p',
+                           '¿Cuántas copias ha vendido ARK: Survival Ascended? Studio Wildcard '
+                           'anunció el 17 de diciembre de 2026 que el juego ha superado los 7 '
+                           'millones de copias vendidas en todo el mundo desde su lanzamiento a '
+                           'finales de 2023. Es la cifra de copias vendidas durante toda su vida '
+                           'en todas las plataformas, no de jugadores activos o simultáneos.'),
+                          ('p',
+                           '¿Está el juego gratis en Xbox ahora mismo? Es gratis en Xbox Series '
+                           'X|S durante los Xbox Free Play Days del 17 al 20 de diciembre de 2026, '
+                           'pero se requiere una membresía activa de Xbox Game Pass Ultimate, '
+                           'Premium o Essential, y la oferta cubre solo el juego base.'),
+                          ('p',
+                           '¿Qué es ARK: Dragontopia? Es una nueva expansión de pago de 29,99 '
+                           'dólares, ambientada en islas flotantes con 12 dragones míticos por '
+                           'descubrir. No está incluida en el fin de semana gratis de Xbox.'),
+                          ('p',
+                           '¿Cuándo empieza Winter Wonderland? Studio Wildcard dice que el evento '
+                           'anual vuelve el 21 de diciembre de 2026 con RaptorClaus, aunque '
+                           'algunas imágenes mostraron el 22 de diciembre, así que compruébalo en '
+                           'el juego si no aparece el primer día. También hay descuentos navideños '
+                           'de hasta el 75 % en PlayStation, Steam y Xbox, con el juego base a '
+                           '11,24 dólares en Estados Unidos durante las rebajas.')]},
+          'pt': {'title': 'ARK: Survival Ascended ultrapassa 7 milhões de cópias vendidas, o jogo '
+                          'grátis no Xbox termina hoje e Winter Wonderland volta a 21 de dezembro',
+                 'excerpt': 'A Studio Wildcard anunciou a 17 de dezembro de 2026 que ARK: Survival '
+                            'Ascended vendeu mais de 7 milhões de cópias desde o final de 2023. Os '
+                            'jogadores de Xbox podem experimentar o jogo base grátis até 20 de '
+                            'dezembro, os descontos de Natal chegam aos 75%, a expansão '
+                            'Dragontopia adiciona 12 dragões míticos e o evento Winter Wonderland '
+                            'volta a 21 de dezembro.',
+                 'seo_title': 'ARK Survival Ascended 7 milhões vendidos — jogo grátis Xbox, '
+                              'Dragontopia, Winter Wonderland dezembro 2026 | GoPlayNova',
+                 'seo_desc': 'ARK: Survival Ascended ultrapassou 7 milhões de cópias vendidas em '
+                             'dezembro de 2026. O jogo grátis no Xbox termina a 20 de dezembro, os '
+                             'descontos chegam aos 75%, Dragontopia adiciona 12 dragões e Winter '
+                             'Wonderland volta a 21 de dezembro. Com jogos grátis online para fãs '
+                             'de sobrevivência.',
+                 'body': [('p',
+                           'ARK: Survival Ascended fecha 2026 com um marco que poucos remakes '
+                           'alcançam. A 17 de dezembro de 2026, a desenvolvedora Studio Wildcard '
+                           'anunciou que o jogo de sobrevivência entre dinossauros ultrapassou 7 '
+                           'milhões de cópias vendidas em todo o mundo desde o lançamento no final '
+                           'de 2023. O anúncio chegou com um programa de Natal carregado: um fim '
+                           'de semana de jogo grátis no Xbox que termina hoje, 20 de dezembro, '
+                           'descontos até 75% na PlayStation, Steam e Xbox, uma expansão '
+                           'totalmente nova chamada ARK: Dragontopia e o regresso do evento anual '
+                           'Winter Wonderland a 21 de dezembro. Para os jogadores que adoram '
+                           'construir bases, domesticar criaturas e sobreviver em mundos hostis, é '
+                           'uma das maiores histórias de jogos de sobrevivência da semana, e '
+                           'encaixa naturalmente ao lado dos jogos grátis online e dos '
+                           '{cat:arcade|jogos arcade} que mantêm essa mesma sensação de «mais uma '
+                           'partida» no navegador.'),
+                          ('h2', 'Sete milhões de cópias: o que o marco significa realmente'),
+                          ('p',
+                           'O número de 7 milhões conta as cópias vendidas ao longo de toda a vida '
+                           'do jogo em todas as plataformas, não os jogadores ativos nem '
+                           'simultâneos, e a Studio Wildcard apresentou-o exatamente assim. Mesmo '
+                           'com essa honestidade, o número impressiona. ARK: Survival Ascended é '
+                           'uma reconstrução completa em Unreal Engine 5 de uma franquia de '
+                           'sobrevivência que já tem uma década, e os remakes de jogos de serviço '
+                           'contínuo muitas vezes têm dificuldade em convencer os veteranos a '
+                           'comprar o mesmo mundo duas vezes. Ultrapassar 7 milhões de cópias '
+                           'pagas, além da presença em bibliotecas de assinatura como o Xbox Game '
+                           'Pass, mostra que a fórmula ARK de recolher, fabricar, domesticar '
+                           'dinossauros e defender uma base continua a ter um enorme poder de '
+                           'atração em 2026.'),
+                          ('p',
+                           'O jogo está disponível na PlayStation 5, Xbox Series X|S e PC através '
+                           'da Steam e da Epic Games Store. Essa presença ampla importa num jogo '
+                           'de sobrevivência, porque as tribos e os servidores privados vivem ou '
+                           'morrem conforme a facilidade com que os amigos se podem juntar. Cada '
+                           'anúncio de um marco também traz jogadores veteranos de volta às suas '
+                           'velhas bases, razão pela qual a Studio Wildcard juntou a notícia das '
+                           'vendas a conteúdo fresco e a um fim de semana grátis, em vez de '
+                           'celebrar o número sozinho.'),
+                          ('h2',
+                           'Xbox Free Play Days: grátis até 20 de dezembro, com uma condição'),
+                          ('p',
+                           'A parte mais urgente do anúncio é a janela dos Xbox Free Play Days. '
+                           'Das 8 da manhã, hora do Pacífico, de 17 de dezembro até 20 de dezembro '
+                           'de 2026, os jogadores de Xbox Series X|S podem instalar e jogar o jogo '
+                           'base sem custo adicional. Há uma condição que alguns títulos saltaram: '
+                           'segundo o calendário oficial da Xbox Wire, ARK está no nível que exige '
+                           'uma assinatura ativa do Xbox Game Pass, nos planos Ultimate, Premium '
+                           'ou Essential. Não faz parte da pequena seleção aberta a todos sem '
+                           'assinatura, por isso confirme a sua assinatura antes de começar a '
+                           'transferência.'),
+                          ('p',
+                           'Para reclamar, abra a Xbox Store na sua consola, vá ao separador '
+                           'Assinaturas e escolha a coleção Free Play Days, depois instale o jogo '
+                           'a partir daí. A oferta cobre apenas o jogo base, não a expansão paga '
+                           'Dragontopia, e não existe versão para Xbox One, por isso as consolas '
+                           'antigas não podem juntar-se a este fim de semana. Se está a ler isto a '
+                           '20 de dezembro, hoje é o último dia, uma oportunidade real de '
+                           'experimentar antes de comprar e não uma promessa vaga. Os jogadores '
+                           'que gostam de controlo de território e defesa de bases podem aquecer '
+                           'entretanto com {game:territory-io-arena|Territory.io Arena} ou '
+                           '{game:tower-defense-kingdom|Tower Defense Kingdom} no navegador.'),
+                          ('h2', 'Descontos de Natal até 75% no jogo e nos seus conteúdos'),
+                          ('p',
+                           'Para os jogadores que decidam ficar depois do fim de semana grátis, a '
+                           'Studio Wildcard oferece descontos de Natal até 75% em ARK: Survival '
+                           'Ascended e todos os seus conteúdos transferíveis na PlayStation, Steam '
+                           'e Xbox. Nos Estados Unidos, o jogo base foi listado a 11,24 dólares '
+                           'durante os saldos, face aos habituais 44,99 dólares, o tipo de preço '
+                           'que transforma um visitante curioso do fim de semana grátis num '
+                           'sobrevivente permanente. Os preços exatos e as datas de fim variam '
+                           'conforme a loja e a região, por isso confirme sempre o valor na sua '
+                           'própria loja antes de pagar.'),
+                          ('p',
+                           'Os grandes descontos também são uma estratégia comunitária deliberada '
+                           'nos jogos de sobrevivência. Um jogo base barato traz tribos novas, as '
+                           'tribos novas enchem os servidores e os servidores cheios fazem o mundo '
+                           'parecer vivo para os veteranos que jogam há anos. Esse ciclo é uma '
+                           'razão importante pela qual um remake de 2023 pode continuar a anunciar '
+                           'vendas recorde no final de 2026, em vez de se apagar em silêncio.'),
+                          ('h2', 'ARK: Dragontopia traz ilhas flutuantes e 12 dragões míticos'),
+                          ('p',
+                           'O conteúdo pago mais recente é ARK: Dragontopia, uma expansão de '
+                           'fantasia aérea de 29,99 dólares que leva os jogadores a ilhas '
+                           'flutuantes habitadas por 12 dragões míticos para descobrir. É uma '
+                           'mudança de cenário marcante para uma série construída sobre praias, '
+                           'selvas e cavernas: em vez de vigiar a linha das árvores à procura de '
+                           'um raptor, vigia-se o céu. Dragontopia foi mostrada com um trailer nos '
+                           'The Game Awards no início de dezembro, e a Studio Wildcard ligou-a '
+                           'diretamente à celebração dos 7 milhões como o conteúdo novo principal '
+                           'da época.'),
+                          ('p',
+                           'Dragontopia também mostra o quão longe o universo ARK se afastou das '
+                           'suas raízes de sobrevivência pré-histórica. A série mistura agora '
+                           'criaturas pré-históricas, tecnologia de ficção científica e fantasia '
+                           'pura, e cada expansão dá às tribos veteranas um mapa novo para '
+                           'conquistar e criaturas novas para domesticar. Se essa mistura de '
+                           'exploração e perigo lhe atrai mas quer algo instantâneo, '
+                           '{game:escape-room-mysteries|Escape Room Mysteries} oferece a mesma '
+                           'exploração guiada pela curiosidade em sessões curtas de navegador.'),
+                          ('h2', 'Winter Wonderland volta a 21 de dezembro com RaptorClaus'),
+                          ('p',
+                           'Um dia depois de terminar o fim de semana grátis, o evento anual de '
+                           'Natal Winter Wonderland volta ao jogo a 21 de dezembro de 2026, '
+                           'segundo a Studio Wildcard. A estrela do evento é RaptorClaus, o '
+                           'dinossauro festivo que se tornou uma tradição de dezembro para a '
+                           'comunidade, trazendo o espírito natalício e presentes aos ARKs. Uma '
+                           'pequena precaução: algumas imagens do evento mostraram 22 de dezembro '
+                           'em vez disso, por isso, se as decorações não aparecerem no dia 21, '
+                           'verifique novamente no dia seguinte em vez de supor que o evento foi '
+                           'cancelado.'),
+                          ('p',
+                           'Os eventos sazonais como Winter Wonderland são o batimento cardíaco '
+                           'dos jogos online longevos. Dão a cada jogador, do sobrevivente acabado '
+                           'de chegar ao líder de tribo veterano, uma razão partilhada para entrar '
+                           'na mesma semana, e transformam um mundo de sobrevivência duro em algo '
+                           'divertido durante alguns dias. Esse ritmo de eventos, presentes e '
+                           'recompensas limitadas é a mesma ideia por trás dos desafios diários de '
+                           'muitos dos nossos {cat:strategy|jogos de estratégia} e títulos de '
+                           'navegador, apenas à escala de um mundo 3D completo.'),
+                          ('h2', 'Porque é que ARK continua a importar no género de sobrevivência'),
+                          ('p',
+                           'ARK perdura porque oferece algo que poucos jogos conseguem copiar: um '
+                           'mundo partilhado onde os dinossauros não são apenas inimigos, mas '
+                           'ferramentas, montarias, guardas e símbolos de estatuto. Domesticar uma '
+                           'criatura, construir uma base à volta dela e defender ambas contra '
+                           'tribos rivais cria histórias que nenhuma campanha escrita consegue '
+                           'igualar. A reconstrução em Unreal Engine 5 renovou os visuais e os '
+                           'sistemas o suficiente para levar o jogo a uma nova geração de '
+                           'consolas, e o fluxo constante de expansões e eventos tem mantido a '
+                           'comunidade alimentada desde então.'),
+                          ('p',
+                           'Um marco de 7 milhões, um fim de semana grátis no Xbox, descontos de '
+                           'Natal de 75%, uma expansão de dragões e um evento natalício que '
+                           'regressa, tudo numa única semana, mostram um estúdio que compreende o '
+                           'impulso. Quer entre grátis hoje, compre barato durante os saldos ou '
+                           'simplesmente desfrute da sensação de sobrevivência com jogos grátis '
+                           'online como {game:monster-survivors|Monster Survivors}, dezembro de '
+                           '2026 é um mês excelente para os fãs de dinossauros. Pode seguir mais '
+                           'lançamentos e tendências como esta na nossa {articles|secção de '
+                           'artigos}.'),
+                          ('h2',
+                           'Perguntas frequentes sobre ARK: Survival Ascended em dezembro de 2026'),
+                          ('p',
+                           'Quantas cópias vendeu ARK: Survival Ascended? A Studio Wildcard '
+                           'anunciou a 17 de dezembro de 2026 que o jogo ultrapassou 7 milhões de '
+                           'cópias vendidas em todo o mundo desde o lançamento no final de 2023. É '
+                           'o número de cópias vendidas ao longo de toda a vida em todas as '
+                           'plataformas, não de jogadores ativos ou simultâneos.'),
+                          ('p',
+                           'O jogo está grátis no Xbox agora? Está grátis no Xbox Series X|S '
+                           'durante os Xbox Free Play Days de 17 a 20 de dezembro de 2026, mas é '
+                           'necessária uma assinatura ativa do Xbox Game Pass Ultimate, Premium ou '
+                           'Essential, e a oferta cobre apenas o jogo base.'),
+                          ('p',
+                           'O que é ARK: Dragontopia? É uma nova expansão paga de 29,99 dólares, '
+                           'ambientada em ilhas flutuantes com 12 dragões míticos para descobrir. '
+                           'Não está incluída no fim de semana grátis do Xbox.'),
+                          ('p',
+                           'Quando começa Winter Wonderland? A Studio Wildcard diz que o evento '
+                           'anual volta a 21 de dezembro de 2026 com RaptorClaus, embora algumas '
+                           'imagens tenham mostrado 22 de dezembro, por isso verifique no jogo se '
+                           'não aparecer no primeiro dia. Também há descontos de Natal até 75% na '
+                           'PlayStation, Steam e Xbox, com o jogo base a 11,24 dólares nos Estados '
+                           'Unidos durante os saldos.')]}}},
+{'date': '2026-12-19',
  'hero': 'attack-on-titan-3-walled-city-photo.webp',
  'hero_kind': 'real',
  'i18n': {'ar': {'body': [('p',
