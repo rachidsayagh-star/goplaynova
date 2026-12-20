@@ -15,7 +15,874 @@
 # Body blocks: ("h2", text) / ("p", text). Inline internal links:
 #   {game:<slug>|<label>}  {cat:<slug>|<label>}  {articles|<label>}
 # Arabic copy is Fusha (owner order). No invented statistics or fake news.
-ARTICLES = [{'slug': 'warhammer-dawn-of-war-4-december-2026-rts-comeback',
+ARTICLES = [{'slug': 'mobile-legends-most-popular-esports-game-2026-5-68-million',
+ 'date': '2026-12-20',
+ 'hero': 'esports-players-arena-photo-2026.webp',
+ 'hero_kind': 'real',
+ 'inline': 'mobile-esports-arena-art-2026.webp',
+ 'inline_kind': 'generated',
+ 'inline_alt': {'en': 'Illustration of a mobile esports arena with a giant phone-shaped screen '
+                      'showing a MOBA battle above a cheering crowd',
+                'ar': 'رسم توضيحي لصالة رياضات إلكترونية للهاتف بشاشة عملاقة على شكل هاتف تعرض '
+                      'معركة موبا فوق جمهور متحمس',
+                'fr': "Illustration d'une arène esport mobile avec un écran géant en forme de "
+                      "téléphone montrant une bataille MOBA au-dessus d'une foule en liesse",
+                'es': 'Ilustración de una arena de esports móvil con una pantalla gigante en forma '
+                      'de teléfono que muestra una batalla MOBA sobre una multitud animada',
+                'pt': 'Ilustração de uma arena de esports móvel com um ecrã gigante em forma de '
+                      'telemóvel a mostrar uma batalha MOBA sobre uma multidão animada'},
+ 'related': ['territory-io-arena', 'snake-arena', 'monster-survivors', 'basketball-duel'],
+ 'i18n': {'en': {'title': 'Mobile Legends Is the Most Popular Esports Game of 2026, Beating League '
+                          'of Legends With 5.68 Million Peak Viewers',
+                 'excerpt': 'Esports Charts named Mobile Legends: Bang Bang the most popular '
+                            'esports game of 2026 by peak viewership: 5,680,304 concurrent viewers '
+                            'at the M7 World Championship, ahead of League of Legends on 4,021,557 '
+                            'and Counter-Strike on 2,753,128, with four mobile games in the top '
+                            'ten.',
+                 'seo_title': 'Most Popular Esports Games 2026 — Mobile Legends 5.68M Peak Beats '
+                              'League of Legends | GoPlayNova',
+                 'seo_desc': 'Mobile Legends: Bang Bang topped 2026 esports peak viewership with '
+                             '5.68 million concurrent viewers, ending League of Legends four-year '
+                             'run. Full top 10, mobile esports growth, Counter-Strike surge and '
+                             'free online games.',
+                 'body': [('p',
+                           'The most popular esports game of 2026 is a mobile game. In its '
+                           'year-in-review ranking published on 15 December 2026 and updated on 17 '
+                           'December, Esports Charts, working with ATK, put Mobile Legends: Bang '
+                           'Bang first by peak viewership, with 5,680,304 people watching at the '
+                           'same moment during the M7 World Championship. League of Legends, the '
+                           'long-time leader of competitive gaming audiences, finished second on '
+                           '4,021,557, and Counter-Strike completed the podium on 2,753,128. Eight '
+                           'titles passed one million concurrent viewers at their biggest event of '
+                           'the year. For anyone who follows trending games, mobile esports and '
+                           'free online games, this is the clearest sign yet that the centre of '
+                           'competitive gaming is moving to the phone in your pocket.'),
+                          ('h2', 'A new leader after four years of League of Legends'),
+                          ('p',
+                           'Mobile Legends reached the top of the annual ranking for the first '
+                           'time, ending a four-year run in which League of Legends led from 2022 '
+                           'through 2025. The swing was dramatic. In 2025 League of Legends led by '
+                           'about 2.62 million peak viewers, an audience roughly 63 percent larger '
+                           'than its rival. In 2026 Mobile Legends finished about 1.66 million '
+                           'ahead, attracting around 41 percent more concurrent viewers at its '
+                           'peak. Both games moved: the Mobile Legends peak rose 37.5 percent year '
+                           'on year, from 4,132,224 to 5,680,304, while the League of Legends peak '
+                           'fell 40.4 percent, from 6,752,585 to 4,021,557.'),
+                          ('p',
+                           'The calendar explains part of the change. There was no M-Series world '
+                           'championship in the intervening year: M6 took place in December 2024 '
+                           'and M7 followed in January 2026, so the 2025 Mobile Legends figure '
+                           'came from a regional league, MPL Indonesia Season 15, while 2026 '
+                           'compared it with the return of the flagship international event. Even '
+                           'so, M7 beat the game previous all-time record of about 5.07 million '
+                           'peak viewers from 2023 by roughly 12.1 percent, and set a new mobile '
+                           'esports record. League of Legends still owns the higher historical '
+                           'mark, 6.94 million at Worlds 2024, so this is a changing of the guard '
+                           'for one year, not yet a permanent coronation.'),
+                          ('h2', 'Counter-Strike closes the gap in third place'),
+                          ('p',
+                           'Counter-Strike kept third place but became far more competitive. Its '
+                           'annual peak grew 53.9 percent to 2.75 million viewers, adding roughly '
+                           '964,000 concurrent viewers compared with 2025; among games present in '
+                           'both annual lists, only Mobile Legends recorded a larger absolute '
+                           'increase. In 2025 the League of Legends peak was almost 3.8 times the '
+                           'Counter-Strike peak; in 2026 it was less than 1.5 times as large. Both '
+                           'Counter-Strike Majors of 2026 finished among the ten most popular '
+                           'esports tournaments of the year by peak viewers, after none did so in '
+                           '2025, with Cologne setting a new audience record for the game and '
+                           'Singapore also passing two million concurrent viewers.'),
+                          ('p',
+                           'That matters because Counter-Strike is a pure PC shooter in a ranking '
+                           'increasingly shaped by phones. Its growth shows the top of esports is '
+                           'not simply replacing one platform with another; the biggest PC scenes '
+                           'can still expand when the tournament calendar, storylines and '
+                           'co-streams align. If you enjoy that tension in shorter sessions, our '
+                           '{cat:arcade|arcade games} and {game:territory-io-arena|Territory.io '
+                           'Arena} turn territory control and last-second escapes into free online '
+                           'games you can start in seconds, with no download.'),
+                          ('h2', 'The full top ten of 2026 by peak viewers'),
+                          ('p',
+                           'The complete Esports Charts top ten reads: Mobile Legends: Bang Bang '
+                           '5,680,304; League of Legends 4,021,557; Counter-Strike 2,753,128; Dota '
+                           '2 1,796,267; PUBG Mobile 1,791,774; Valorant 1,491,883; Free Fire '
+                           '1,449,395; Fortnite 1,011,169; PUBG: Battlegrounds 808,543; and Honor '
+                           'of Kings 777,965. Peak viewers means the largest simultaneous '
+                           'broadcast audience during an event. It is not a player count, not '
+                           'total unique viewers across a season, and it does not include people '
+                           'watching non-competitive streams, so treat it as a measure of the '
+                           'biggest single moment rather than the whole community.'),
+                          ('p',
+                           'Some of the closest battles sat in the middle of the table. PUBG '
+                           'Mobile finished within about 4,500 viewers of Dota 2 after growing its '
+                           'peak by 29 percent, while Free Fire recorded the fastest percentage '
+                           'growth among returning top games, up 87 percent to 1.45 million, '
+                           'narrowing its gap to Valorant from nearly 700,000 viewers to roughly '
+                           '42,500. Dota 2 and Valorant barely moved, growing 0.6 and 1.2 percent '
+                           'respectively, which is why Valorant slipped from fifth to sixth '
+                           'despite a slightly larger audience: in a ranking this tight, standing '
+                           'still means being overtaken.'),
+                          ('h2', 'Mobile esports takes four of the top ten places'),
+                          ('p',
+                           'The deeper story is how normal mobile success has become. Four of the '
+                           'ten most popular esports games of 2026 are mobile titles: Mobile '
+                           'Legends: Bang Bang, PUBG Mobile, Free Fire and Honor of Kings, and '
+                           'three of them passed one million concurrent viewers. The PUBG '
+                           'franchise shows the split clearly, because PUBG Mobile attracted more '
+                           'than twice the peak audience of PUBG: Battlegrounds on PC, even though '
+                           'both share the same battle royale foundations. Two mobile MOBAs and '
+                           'two mobile battle royales in one top ten means competitive gaming now '
+                           'grows wherever phones are, not only where gaming PCs are.'),
+                          ('p',
+                           'That is the same logic behind browser gaming. A phone or a browser '
+                           'removes the hardware barrier, shortens the distance between watching '
+                           'and playing, and lets a fan in any country join immediately. Players '
+                           'who discovered competition through a mobile final often look for the '
+                           'same quick team fights, arena survival and score chasing in free '
+                           'online games, which is why titles like {game:snake-arena|Snake Arena} '
+                           'and {game:monster-survivors|Monster Survivors} sit comfortably beside '
+                           'the big esports names in spirit, even if their sessions last minutes '
+                           'instead of hours.'),
+                          ('h2', 'What peak viewership does and does not prove'),
+                          ('p',
+                           'A careful reader should not turn one peak into a verdict on which game '
+                           'is biggest in every sense. Peak viewership rewards a single huge '
+                           'final, a favourable time zone for large audiences, strong co-streaming '
+                           'and a calendar with a true world championship that year. Hours watched '
+                           'tells a different story about loyalty across a whole season, and '
+                           'player counts, revenue and prize money each rank the same games '
+                           'differently again. Esports Charts itself separates these measures, and '
+                           'its ranking is best read as an answer to one precise question: which '
+                           'game gathered the largest simultaneous audience at its biggest '
+                           'competitive moment of 2026?'),
+                          ('p',
+                           'Even with that caution, the direction of travel is hard to ignore. '
+                           'Mobile Legends did not win by a rounding error; it won by about 1.66 '
+                           'million concurrent viewers, set a mobile record, and was joined in the '
+                           'top ten by three other phone games. Organisers, sponsors and '
+                           'broadcasters plan around audiences, so a ranking like this influences '
+                           'where tournaments are staged, which languages get full production, and '
+                           'which games young players see first. The next test is whether 2027 '
+                           'keeps a mobile game on top or whether League of Legends answers with a '
+                           'stronger Worlds.'),
+                          ('h2', 'From watching finals to playing free online games'),
+                          ('p',
+                           'Most fans will never play on a world championship stage, but the '
+                           'skills that make finals exciting — map awareness, timing, teamwork, '
+                           'calm under pressure — are exactly what good free online games train in '
+                           'miniature. A quick match in {game:basketball-duel|Basketball Duel} '
+                           'teaches shot timing against a live opponent, our '
+                           '{cat:strategy|strategy games} reward planning several moves ahead, and '
+                           'the {articles|GoPlayNova articles section} follows the trends behind '
+                           'the games, from mobile charts to HTML5 browser hits. Watching the best '
+                           'and playing yourself are two halves of the same hobby.'),
+                          ('h2',
+                           'Frequently asked questions about the most popular esports games of '
+                           '2026'),
+                          ('p',
+                           'What was the most popular esports game of 2026? By peak viewership it '
+                           'was Mobile Legends: Bang Bang, with 5,680,304 concurrent viewers '
+                           'during the M7 World Championship, according to Esports Charts. League '
+                           'of Legends was second and Counter-Strike third.'),
+                          ('p',
+                           'How many viewers did League of Legends attract in 2026? Its yearly '
+                           'peak was 4,021,557 concurrent viewers at Worlds 2026, down 40.4 '
+                           'percent from 2025. That is the highest simultaneous audience, not the '
+                           'total number of viewers across the year.'),
+                          ('p',
+                           'Which shooter had the highest esports viewership in 2026? '
+                           'Counter-Strike led the shooters with 2,753,128 peak viewers, followed '
+                           'by PUBG Mobile on about 1.79 million, then Valorant and Free Fire.'),
+                          ('p',
+                           'Is peak esports viewership the same as a player count? No. Peak '
+                           'viewers measures the largest concurrent broadcast audience during an '
+                           'event. It does not measure active players, unique viewers over a '
+                           'season, or audiences for non-competitive streams.')]},
+          'ar': {'title': 'موبايل ليجندز هي لعبة الرياضات الإلكترونية الأكثر شعبية في 2026 متفوقة '
+                          'على ليغ أوف ليجندز بـ5.68 مليون مشاهد في الذروة',
+                 'excerpt': 'سمّت Esports Charts لعبة Mobile Legends: Bang Bang الأكثر شعبية في '
+                            'الرياضات الإلكترونية لعام 2026 من حيث ذروة المشاهدة: 5,680,304 '
+                            'مشاهدين متزامنين في بطولة العالم M7، متقدمة على League of Legends '
+                            'بـ4,021,557 وCounter-Strike بـ2,753,128، مع أربع ألعاب هاتف في '
+                            'المراكز العشرة الأولى.',
+                 'seo_title': 'أشهر ألعاب الرياضات الإلكترونية 2026 — موبايل ليجندز 5.68 مليون '
+                              'تتفوق على ليغ أوف ليجندز | GoPlayNova',
+                 'seo_desc': 'تصدرت Mobile Legends: Bang Bang ذروة مشاهدة الرياضات الإلكترونية في '
+                             '2026 بـ5.68 مليون مشاهد متزامن منهية أربع سنوات من صدارة League of '
+                             'Legends. الترتيب الكامل ونمو رياضات الهاتف وقفزة Counter-Strike '
+                             'وألعاب مجانية أونلاين.',
+                 'body': [('p',
+                           'أشهر لعبة رياضات إلكترونية في عام 2026 هي لعبة هاتف. ففي تصنيف حصاد '
+                           'العام المنشور في 15 ديسمبر 2026 والمحدّث في 17 ديسمبر، وضعت Esports '
+                           'Charts بالتعاون مع ATK لعبة Mobile Legends: Bang Bang في المركز الأول '
+                           'من حيث ذروة المشاهدة، بعدما تابعها 5,680,304 مشاهدين في اللحظة نفسها '
+                           'خلال بطولة العالم M7. وجاءت League of Legends، المتصدرة التاريخية '
+                           'لجماهير اللعب التنافسي، ثانية بـ4,021,557 مشاهدا، وأكملت '
+                           'Counter-Strike منصة التتويج بـ2,753,128 مشاهدا. وتجاوزت ثماني ألعاب '
+                           'حاجز مليون مشاهد متزامن في أكبر حدث لها خلال العام. ولكل من يتابع '
+                           'الألعاب الرائجة ورياضات الهاتف الإلكترونية والألعاب المجانية أونلاين، '
+                           'هذه أوضح إشارة حتى الآن إلى أن مركز اللعب التنافسي ينتقل إلى الهاتف '
+                           'الذي في جيبك.'),
+                          ('h2', 'متصدر جديد بعد أربع سنوات من صدارة ليغ أوف ليجندز'),
+                          ('p',
+                           'بلغت Mobile Legends قمة التصنيف السنوي لأول مرة، منهية أربع سنوات '
+                           'تصدرت فيها League of Legends من 2022 إلى 2025. وكان التحول دراميا؛ ففي '
+                           '2025 تقدمت League of Legends بنحو 2.62 مليون مشاهد في الذروة، أي جمهور '
+                           'أكبر بنحو 63 بالمئة من منافستها. أما في 2026 فتقدمت Mobile Legends '
+                           'بنحو 1.66 مليون مشاهد، جاذبة في ذروتها جمهورا متزامنا أكبر بنحو 41 '
+                           'بالمئة. وقد تحركت اللعبتان معا: ارتفعت ذروة Mobile Legends بنسبة 37.5 '
+                           'بالمئة على أساس سنوي، من 4,132,224 إلى 5,680,304، بينما انخفضت ذروة '
+                           'League of Legends بنسبة 40.4 بالمئة، من 6,752,585 إلى 4,021,557.'),
+                          ('p',
+                           'ويفسر تقويم البطولات جزءا من هذا التغير، إذ لم تقم بطولة عالم من سلسلة '
+                           'M في السنة الفاصلة؛ فقد أقيمت M6 في ديسمبر 2024 وتلتها M7 في يناير '
+                           '2026، ولذلك جاء رقم Mobile Legends في 2025 من دوري إقليمي هو MPL '
+                           'Indonesia Season 15، بينما قارنه عام 2026 بعودة الحدث الدولي الأهم. '
+                           'ومع ذلك تجاوزت M7 الرقم القياسي التاريخي السابق للعبة، نحو 5.07 مليون '
+                           'مشاهد في الذروة عام 2023، بنحو 12.1 بالمئة، وسجلت رقما قياسيا جديدا '
+                           'لرياضات الهاتف الإلكترونية. وما تزال League of Legends تحتفظ بالرقم '
+                           'التاريخي الأعلى، 6.94 مليون مشاهد في Worlds 2024، ولذلك فهذا تبدل في '
+                           'الصدارة لعام واحد، لا تتويج دائم بعد.'),
+                          ('h2', 'Counter-Strike تقترب في المركز الثالث'),
+                          ('p',
+                           'حافظت Counter-Strike على المركز الثالث لكنها أصبحت أكثر تنافسية بكثير، '
+                           'إذ نمت ذروتها السنوية بنسبة 53.9 بالمئة إلى 2.75 مليون مشاهد، مضيفة '
+                           'نحو 964,000 مشاهد متزامن مقارنة بعام 2025؛ وبين الألعاب الحاضرة في '
+                           'قائمتي العامين لم تسجل زيادة مطلقة أكبر منها سوى Mobile Legends. وفي '
+                           '2025 كانت ذروة League of Legends تعادل تقريبا 3.8 أضعاف ذروة '
+                           'Counter-Strike، أما في 2026 فأصبحت أقل من 1.5 ضعف. كما دخلت بطولتا '
+                           'Counter-Strike الكبريان في 2026 ضمن أشهر عشر بطولات رياضات إلكترونية '
+                           'في العام من حيث ذروة المشاهدة، بعدما لم تدخل أي منهما القائمة في 2025، '
+                           'إذ سجلت كولونيا رقما قياسيا جديدا لجمهور اللعبة وتجاوزت سنغافورة أيضا '
+                           'مليوني مشاهد متزامن.'),
+                          ('p',
+                           'ويهم هذا لأن Counter-Strike لعبة تصويب خالصة على الحاسوب في تصنيف '
+                           'تشكّله الهواتف بشكل متزايد. فنموها يبين أن قمة الرياضات الإلكترونية لا '
+                           'تستبدل منصة بأخرى ببساطة؛ إذ ما تزال أكبر مشاهد الحاسوب قادرة على '
+                           'التوسع حين يجتمع تقويم بطولات مناسب وقصص مشوقة وبثوث مشتركة. وإذا كنت '
+                           'تحب هذا التوتر في جلسات أقصر، فإن {cat:arcade|ألعاب الأركيد} لدينا '
+                           'ولعبة {game:territory-io-arena|Territory.io Arena} تحولان السيطرة على '
+                           'الأرض والهروب في اللحظة الأخيرة إلى ألعاب مجانية أونلاين تبدأها في '
+                           'ثوانٍ دون أي تنزيل.'),
+                          ('h2', 'المراكز العشرة الأولى كاملة في 2026 بحسب ذروة المشاهدة'),
+                          ('p',
+                           'يقرأ ترتيب Esports Charts الكامل للمراكز العشرة الأولى كالتالي: Mobile '
+                           'Legends: Bang Bang بـ5,680,304؛ وLeague of Legends بـ4,021,557؛ '
+                           'وCounter-Strike بـ2,753,128؛ وDota 2 بـ1,796,267؛ وPUBG Mobile '
+                           'بـ1,791,774؛ وValorant بـ1,491,883؛ وFree Fire بـ1,449,395؛ وFortnite '
+                           'بـ1,011,169؛ وPUBG: Battlegrounds بـ808,543؛ وHonor of Kings '
+                           'بـ777,965. وتعني ذروة المشاهدة أكبر جمهور بث متزامن خلال حدث ما؛ فهي '
+                           'ليست عدد لاعبين ولا مجموع المشاهدين الفريدين عبر موسم كامل، ولا تشمل '
+                           'متابعي البثوث غير التنافسية، ولذلك ينبغي التعامل معها بوصفها قياسا '
+                           'لأكبر لحظة منفردة لا للمجتمع بأسره.'),
+                          ('p',
+                           'وكانت بعض أقرب المعارك في وسط الجدول، إذ أنهت PUBG Mobile المنافسة '
+                           'بفارق نحو 4,500 مشاهد فقط عن Dota 2 بعدما نمت ذروتها بنسبة 29 بالمئة، '
+                           'بينما سجلت Free Fire أسرع نمو بالنسبة المئوية بين الألعاب العائدة إلى '
+                           'القمة، بزيادة 87 بالمئة إلى 1.45 مليون مشاهد، مقلصة فارقها عن Valorant '
+                           'من نحو 700,000 مشاهد إلى نحو 42,500 مشاهد. أما Dota 2 وValorant فلم '
+                           'تتحركا تقريبا، بنمو 0.6 و1.2 بالمئة على التوالي، ولهذا تراجعت Valorant '
+                           'من المركز الخامس إلى السادس رغم جمهورها الأكبر قليلا؛ ففي تصنيف بهذا '
+                           'التقارب يعني الوقوف في المكان أن يتجاوزك الآخرون.'),
+                          ('h2', 'رياضات الهاتف الإلكترونية تحتل أربعة من المراكز العشرة الأولى'),
+                          ('p',
+                           'والقصة الأعمق هي كم أصبح نجاح الهاتف أمرا طبيعيا، إذ إن أربعا من أشهر '
+                           'عشر ألعاب رياضات إلكترونية في 2026 هي ألعاب هاتف: Mobile Legends: Bang '
+                           'Bang وPUBG Mobile وFree Fire وHonor of Kings، وقد تجاوزت ثلاث منها '
+                           'مليون مشاهد متزامن. وتوضح سلسلة PUBG هذا الانقسام بجلاء، لأن PUBG '
+                           'Mobile جذبت ذروة جمهور تزيد على ضعف ذروة PUBG: Battlegrounds على '
+                           'الحاسوب، رغم اشتراكهما في أسس الباتل رويال نفسها. ووجود لعبتي موبا '
+                           'للهاتف ولعبتي باتل رويال للهاتف في قائمة واحدة من عشرة يعني أن اللعب '
+                           'التنافسي ينمو الآن حيثما توجد الهواتف، لا حيث توجد حواسيب الألعاب '
+                           'فقط.'),
+                          ('p',
+                           'وهذا هو المنطق نفسه وراء ألعاب المتصفح، إذ يزيل الهاتف أو المتصفح حاجز '
+                           'العتاد، ويقصر المسافة بين المشاهدة واللعب، ويتيح لمشجع في أي بلد '
+                           'الانضمام فورا. وغالبا ما يبحث اللاعبون الذين اكتشفوا المنافسة عبر '
+                           'نهائي على الهاتف عن معارك الفرق السريعة نفسها والبقاء في الساحة '
+                           'ومطاردة النقاط في ألعاب مجانية أونلاين، ولهذا تقف ألعاب مثل '
+                           '{game:snake-arena|Snake Arena} و{game:monster-survivors|Monster '
+                           'Survivors} بروحها إلى جانب أسماء الرياضات الإلكترونية الكبيرة، وإن '
+                           'كانت جلساتها تدوم دقائق لا ساعات.'),
+                          ('h2', 'ما الذي تثبته ذروة المشاهدة وما الذي لا تثبته'),
+                          ('p',
+                           'ينبغي للقارئ المتأني ألا يحول ذروة واحدة إلى حكم على اللعبة الأكبر بكل '
+                           'المعاني، فذروة المشاهدة تكافئ نهائيا واحدا ضخما، ومنطقة زمنية مناسبة '
+                           'لجماهير كبيرة، وبثا مشتركا قويا، وتقويما يتضمن بطولة عالم حقيقية في '
+                           'تلك السنة. أما ساعات المشاهدة فتحكي قصة مختلفة عن الوفاء عبر موسم '
+                           'كامل، وترتب أعداد اللاعبين والإيرادات والجوائز المالية الألعاب نفسها '
+                           'ترتيبا مختلفا في كل مرة. وتفصل Esports Charts نفسها بين هذه القياسات، '
+                           'وأفضل قراءة لتصنيفها أنه جواب عن سؤال واحد دقيق: أي لعبة جمعت أكبر '
+                           'جمهور متزامن في أكبر لحظة تنافسية لها في 2026؟'),
+                          ('p',
+                           'وحتى مع هذا التحفظ، يصعب تجاهل اتجاه الحركة، فلم تفز Mobile Legends '
+                           'بفارق خطأ تقريبي، بل فازت بنحو 1.66 مليون مشاهد متزامن، وسجلت رقما '
+                           'قياسيا للهاتف، وانضمت إليها في المراكز العشرة الأولى ثلاث ألعاب هاتف '
+                           'أخرى. ويخطط المنظمون والرعاة والمذيعون حول الجماهير، ولذلك يؤثر تصنيف '
+                           'كهذا في أماكن إقامة البطولات، واللغات التي تحصل على إنتاج كامل، '
+                           'والألعاب التي يراها اللاعبون الصغار أولا. والاختبار المقبل هو ما إذا '
+                           'كان عام 2027 سيبقي لعبة هاتف في القمة أم سترد League of Legends ببطولة '
+                           'Worlds أقوى.'),
+                          ('h2', 'من مشاهدة النهائيات إلى لعب الألعاب المجانية أونلاين'),
+                          ('p',
+                           'لن يلعب معظم المشجعين على مسرح بطولة عالم أبدا، لكن المهارات التي تجعل '
+                           'النهائيات مثيرة، كالوعي بالخريطة والتوقيت والعمل الجماعي والهدوء تحت '
+                           'الضغط، هي بالضبط ما تدربه الألعاب المجانية أونلاين الجيدة في صورة '
+                           'مصغرة. فمباراة سريعة في {game:basketball-duel|Basketball Duel} تعلم '
+                           'توقيت التسديد أمام خصم حي، وتكافئ {cat:strategy|ألعاب الاستراتيجية} '
+                           'لدينا التخطيط لعدة خطوات مقدما، ويتابع {articles|قسم مقالات '
+                           'GoPlayNova} الاتجاهات وراء الألعاب، من قوائم الهاتف إلى نجاحات متصفح '
+                           'HTML5. فمشاهدة الأفضل واللعب بنفسك نصفا الهواية نفسها.'),
+                          ('h2', 'أسئلة شائعة عن أشهر ألعاب الرياضات الإلكترونية في 2026'),
+                          ('p',
+                           'ما أشهر لعبة رياضات إلكترونية في 2026؟ من حيث ذروة المشاهدة هي Mobile '
+                           'Legends: Bang Bang بـ5,680,304 مشاهدين متزامنين خلال بطولة العالم M7، '
+                           'بحسب Esports Charts، وجاءت League of Legends ثانية وCounter-Strike '
+                           'ثالثة.'),
+                          ('p',
+                           'كم مشاهدا جذبت League of Legends في 2026؟ بلغت ذروتها السنوية '
+                           '4,021,557 مشاهدا متزامنا في Worlds 2026، بانخفاض 40.4 بالمئة عن 2025، '
+                           'وهذا أكبر جمهور متزامن لا مجموع مشاهدي العام.'),
+                          ('p',
+                           'أي لعبة تصويب حققت أعلى مشاهدة في الرياضات الإلكترونية في 2026؟ تصدرت '
+                           'Counter-Strike ألعاب التصويب بـ2,753,128 مشاهدا في الذروة، تلتها PUBG '
+                           'Mobile بنحو 1.79 مليون، ثم Valorant وFree Fire.'),
+                          ('p',
+                           'هل ذروة مشاهدة الرياضات الإلكترونية هي نفسها عدد اللاعبين؟ لا، فذروة '
+                           'المشاهدة تقيس أكبر جمهور بث متزامن خلال حدث ما، ولا تقيس اللاعبين '
+                           'النشطين ولا المشاهدين الفريدين عبر موسم ولا جماهير البثوث غير '
+                           'التنافسية.')]},
+          'fr': {'title': 'Mobile Legends est le jeu esport le plus populaire de 2026, devant '
+                          'League of Legends avec 5,68 millions de spectateurs en pic',
+                 'excerpt': 'Esports Charts a nommé Mobile Legends: Bang Bang jeu esport le plus '
+                            "populaire de 2026 en pic d'audience : 5 680 304 spectateurs "
+                            'simultanés au championnat du monde M7, devant League of Legends (4 '
+                            '021 557) et Counter-Strike (2 753 128), avec quatre jeux mobiles dans '
+                            'le top dix.',
+                 'seo_title': 'Jeux esport les plus populaires 2026 — Mobile Legends 5,68 M bat '
+                              'League of Legends | GoPlayNova',
+                 'seo_desc': "Mobile Legends: Bang Bang a dominé le pic d'audience esport 2026 "
+                             'avec 5,68 millions de spectateurs simultanés, mettant fin à quatre '
+                             'ans de règne de League of Legends. Top 10 complet, essor du mobile, '
+                             'bond de Counter-Strike et jeux en ligne gratuits.',
+                 'body': [('p',
+                           'Le jeu esport le plus populaire de 2026 est un jeu mobile. Dans son '
+                           'bilan annuel publié le 15 décembre 2026 et mis à jour le 17 décembre, '
+                           'Esports Charts, en partenariat avec ATK, a placé Mobile Legends: Bang '
+                           "Bang en tête du pic d'audience, avec 5 680 304 personnes regardant au "
+                           'même moment le championnat du monde M7. League of Legends, leader '
+                           'historique des audiences compétitives, termine deuxième avec 4 021 '
+                           '557, et Counter-Strike complète le podium avec 2 753 128. Huit titres '
+                           'ont dépassé le million de spectateurs simultanés lors de leur plus '
+                           "grand événement de l'année. Pour qui suit les jeux tendance, l'esport "
+                           "mobile et les jeux en ligne gratuits, c'est le signe le plus clair que "
+                           'le centre du jeu compétitif se déplace vers le téléphone dans votre '
+                           'poche.'),
+                          ('h2', 'Un nouveau leader après quatre ans de League of Legends'),
+                          ('p',
+                           'Mobile Legends atteint pour la première fois la tête du classement '
+                           'annuel, mettant fin à quatre années de domination de League of '
+                           'Legends, leader de 2022 à 2025. Le retournement est spectaculaire : en '
+                           "2025, League of Legends menait d'environ 2,62 millions de spectateurs "
+                           'en pic, une audience environ 63 pour cent plus grande. En 2026, Mobile '
+                           "Legends termine avec environ 1,66 million d'avance, attirant environ "
+                           '41 pour cent de spectateurs simultanés de plus à son pic. Les deux '
+                           'jeux ont bougé : le pic de Mobile Legends a bondi de 37,5 pour cent '
+                           'sur un an, de 4 132 224 à 5 680 304, tandis que celui de League of '
+                           'Legends a chuté de 40,4 pour cent, de 6 752 585 à 4 021 557.'),
+                          ('p',
+                           "Le calendrier explique une partie du changement. Il n'y a pas eu de "
+                           "championnat du monde M-Series l'année intermédiaire : M6 a eu lieu en "
+                           'décembre 2024 et M7 en janvier 2026, si bien que le chiffre 2025 de '
+                           "Mobile Legends venait d'une ligue régionale, la MPL Indonesia Season "
+                           "15, comparée en 2026 au retour de l'événement international phare. M7 "
+                           "a tout de même battu d'environ 12,1 pour cent l'ancien record du jeu, "
+                           'environ 5,07 millions de spectateurs en pic en 2023, et établi un '
+                           "nouveau record pour l'esport mobile. League of Legends garde le record "
+                           "historique le plus élevé, 6,94 millions aux Worlds 2024 : c'est un "
+                           'changement de garde pour un an, pas encore un couronnement définitif.'),
+                          ('h2', "Counter-Strike réduit l'écart en troisième place"),
+                          ('p',
+                           'Counter-Strike conserve la troisième place mais devient bien plus '
+                           'compétitif. Son pic annuel a progressé de 53,9 pour cent à 2,75 '
+                           'millions de spectateurs, ajoutant environ 964 000 spectateurs '
+                           'simultanés par rapport à 2025 ; parmi les jeux présents dans les deux '
+                           'listes annuelles, seul Mobile Legends a enregistré une hausse absolue '
+                           'plus importante. En 2025, le pic de League of Legends valait presque '
+                           '3,8 fois celui de Counter-Strike ; en 2026, moins de 1,5 fois. Les '
+                           'deux Majors Counter-Strike de 2026 figurent parmi les dix tournois '
+                           "esport les plus populaires de l'année en pic d'audience, contre aucun "
+                           'en 2025, Cologne établissant un nouveau record pour le jeu et '
+                           'Singapour dépassant aussi les deux millions de spectateurs '
+                           'simultanés.'),
+                          ('p',
+                           "C'est important car Counter-Strike est un jeu de tir PC pur dans un "
+                           'classement de plus en plus façonné par les téléphones. Sa croissance '
+                           "montre que le sommet de l'esport ne remplace pas simplement une "
+                           'plateforme par une autre ; les plus grandes scènes PC peuvent encore '
+                           'grandir quand le calendrier, les histoires et les co-streams '
+                           "s'alignent. Si vous aimez cette tension en sessions plus courtes, nos "
+                           "{cat:arcade|jeux d'arcade} et {game:territory-io-arena|Territory.io "
+                           'Arena} transforment le contrôle du territoire et les fuites de '
+                           'dernière seconde en jeux en ligne gratuits, sans téléchargement.'),
+                          ('h2', 'Le top dix complet de 2026 en pic de spectateurs'),
+                          ('p',
+                           "Le top dix complet d'Esports Charts est le suivant : Mobile Legends: "
+                           'Bang Bang 5 680 304 ; League of Legends 4 021 557 ; Counter-Strike 2 '
+                           '753 128 ; Dota 2 1 796 267 ; PUBG Mobile 1 791 774 ; Valorant 1 491 '
+                           '883 ; Free Fire 1 449 395 ; Fortnite 1 011 169 ; PUBG: Battlegrounds '
+                           '808 543 ; et Honor of Kings 777 965. Le pic de spectateurs désigne la '
+                           "plus grande audience simultanée d'une diffusion pendant un événement. "
+                           "Ce n'est ni un nombre de joueurs, ni le total de spectateurs uniques "
+                           "d'une saison, et il exclut les streams non compétitifs : il mesure le "
+                           'plus grand moment unique, pas toute la communauté.'),
+                          ('p',
+                           'Certains des duels les plus serrés se situaient au milieu du tableau. '
+                           'PUBG Mobile termine à environ 4 500 spectateurs de Dota 2 après une '
+                           'hausse de pic de 29 pour cent, tandis que Free Fire enregistre la plus '
+                           'forte croissance en pourcentage parmi les jeux de retour au sommet, '
+                           '+87 pour cent à 1,45 million, réduisant son retard sur Valorant de '
+                           'près de 700 000 à environ 42 500 spectateurs. Dota 2 et Valorant ont à '
+                           'peine bougé, +0,6 et +1,2 pour cent, ce qui explique le passage de '
+                           'Valorant de la cinquième à la sixième place malgré une audience '
+                           'légèrement supérieure : dans un classement aussi serré, rester '
+                           "immobile, c'est se faire dépasser."),
+                          ('h2', "L'esport mobile prend quatre des dix premières places"),
+                          ('p',
+                           "L'histoire profonde, c'est à quel point le succès mobile est devenu "
+                           'normal. Quatre des dix jeux esport les plus populaires de 2026 sont '
+                           'des titres mobiles : Mobile Legends: Bang Bang, PUBG Mobile, Free Fire '
+                           'et Honor of Kings, et trois ont dépassé le million de spectateurs '
+                           'simultanés. La franchise PUBG illustre bien la fracture, puisque PUBG '
+                           "Mobile a attiré plus du double du pic d'audience de PUBG: "
+                           'Battlegrounds sur PC, alors que les deux partagent les mêmes '
+                           'fondations battle royale. Deux MOBA mobiles et deux battle royales '
+                           'mobiles dans un même top dix signifient que le jeu compétitif grandit '
+                           'désormais partout où il y a des téléphones, pas seulement là où il y a '
+                           'des PC de jeu.'),
+                          ('p',
+                           "C'est la même logique que celle du jeu sur navigateur. Un téléphone ou "
+                           'un navigateur supprime la barrière du matériel, raccourcit la distance '
+                           "entre regarder et jouer, et permet à un fan de n'importe quel pays de "
+                           'rejoindre la partie immédiatement. Les joueurs qui ont découvert la '
+                           'compétition via une finale mobile cherchent souvent les mêmes combats '
+                           "d'équipe rapides, la survie en arène et la chasse au score dans des "
+                           'jeux en ligne gratuits, raison pour laquelle des titres comme '
+                           '{game:snake-arena|Snake Arena} et {game:monster-survivors|Monster '
+                           "Survivors} côtoient en esprit les grands noms de l'esport, même si "
+                           'leurs sessions durent des minutes plutôt que des heures.'),
+                          ('h2', "Ce que le pic d'audience prouve, et ce qu'il ne prouve pas"),
+                          ('p',
+                           'Un lecteur prudent ne transformera pas un pic unique en verdict sur le '
+                           "jeu le plus grand à tous les égards. Le pic d'audience récompense une "
+                           'seule immense finale, un fuseau horaire favorable aux grandes '
+                           'audiences, un co-streaming fort et un calendrier comportant un vrai '
+                           'championnat du monde cette année-là. Les heures regardées racontent '
+                           'une autre histoire, celle de la fidélité sur toute une saison, et le '
+                           'nombre de joueurs, les revenus et les prix classent encore '
+                           'différemment les mêmes jeux. Esports Charts sépare lui-même ces '
+                           'mesures, et son classement répond le mieux à une question précise : '
+                           'quel jeu a réuni la plus grande audience simultanée lors de son plus '
+                           'grand moment compétitif de 2026 ?'),
+                          ('p',
+                           'Même avec cette prudence, la direction est difficile à ignorer. Mobile '
+                           "Legends n'a pas gagné à une erreur d'arrondi près ; il a gagné avec "
+                           "environ 1,66 million de spectateurs simultanés d'avance, établi un "
+                           'record mobile, et été rejoint dans le top dix par trois autres jeux de '
+                           'téléphone. Organisateurs, sponsors et diffuseurs planifient autour des '
+                           'audiences, donc un tel classement influence les lieux des tournois, '
+                           "les langues bénéficiant d'une production complète et les jeux que les "
+                           'jeunes joueurs découvrent en premier. Le prochain test dira si 2027 '
+                           'garde un jeu mobile au sommet ou si League of Legends répond par des '
+                           'Worlds plus forts.'),
+                          ('h2', 'Des finales regardées aux jeux en ligne gratuits'),
+                          ('p',
+                           "La plupart des fans ne joueront jamais sur la scène d'un championnat "
+                           'du monde, mais les qualités qui rendent les finales passionnantes — '
+                           "lecture de la carte, timing, esprit d'équipe, calme sous pression — "
+                           'sont exactement celles que de bons jeux en ligne gratuits entraînent '
+                           'en miniature. Un match rapide dans {game:basketball-duel|Basketball '
+                           'Duel} enseigne le timing du tir face à un adversaire réel, nos '
+                           '{cat:strategy|jeux de stratégie} récompensent la planification de '
+                           "plusieurs coups d'avance, et la {articles|section articles de "
+                           'GoPlayNova} suit les tendances derrière les jeux, des classements '
+                           'mobiles aux succès HTML5 sur navigateur. Regarder les meilleurs et '
+                           'jouer soi-même sont les deux moitiés du même passe-temps.'),
+                          ('h2',
+                           'Questions fréquentes sur les jeux esport les plus populaires de 2026'),
+                          ('p',
+                           'Quel était le jeu esport le plus populaire de 2026 ? En pic '
+                           "d'audience, Mobile Legends: Bang Bang, avec 5 680 304 spectateurs "
+                           'simultanés pendant le championnat du monde M7, selon Esports Charts. '
+                           'League of Legends était deuxième et Counter-Strike troisième.'),
+                          ('p',
+                           'Combien de spectateurs League of Legends a-t-il attirés en 2026 ? Son '
+                           'pic annuel était de 4 021 557 spectateurs simultanés aux Worlds 2026, '
+                           "en baisse de 40,4 pour cent par rapport à 2025. C'est la plus grande "
+                           "audience simultanée, pas le total de spectateurs de l'année."),
+                          ('p',
+                           'Quel jeu de tir a eu la plus grande audience esport en 2026 ? '
+                           'Counter-Strike a mené les jeux de tir avec 2 753 128 spectateurs en '
+                           'pic, suivi de PUBG Mobile avec environ 1,79 million, puis Valorant et '
+                           'Free Fire.'),
+                          ('p',
+                           "Le pic d'audience esport est-il la même chose qu'un nombre de joueurs "
+                           "? Non. Il mesure la plus grande audience simultanée d'une diffusion "
+                           'pendant un événement, pas les joueurs actifs, ni les spectateurs '
+                           "uniques d'une saison, ni les audiences des streams non compétitifs.")]},
+          'es': {'title': 'Mobile Legends es el juego de esports más popular de 2026, superando a '
+                          'League of Legends con 5,68 millones de espectadores en su pico',
+                 'excerpt': 'Esports Charts nombró a Mobile Legends: Bang Bang el juego de esports '
+                            'más popular de 2026 por pico de audiencia: 5.680.304 espectadores '
+                            'simultáneos en el campeonato mundial M7, por delante de League of '
+                            'Legends (4.021.557) y Counter-Strike (2.753.128), con cuatro juegos '
+                            'móviles entre los diez primeros.',
+                 'seo_title': 'Juegos de esports más populares 2026 — Mobile Legends 5,68 M supera '
+                              'a League of Legends | GoPlayNova',
+                 'seo_desc': 'Mobile Legends: Bang Bang lideró el pico de audiencia de esports en '
+                             '2026 con 5,68 millones de espectadores simultáneos, poniendo fin a '
+                             'cuatro años de League of Legends. Top 10 completo, auge del móvil, '
+                             'salto de Counter-Strike y juegos gratis online.',
+                 'body': [('p',
+                           'El juego de esports más popular de 2026 es un juego móvil. En su '
+                           'balance anual publicado el 15 de diciembre de 2026 y actualizado el 17 '
+                           'de diciembre, Esports Charts, junto a ATK, situó a Mobile Legends: '
+                           'Bang Bang primero por pico de audiencia, con 5.680.304 personas viendo '
+                           'al mismo tiempo el campeonato mundial M7. League of Legends, líder '
+                           'histórico de las audiencias competitivas, terminó segundo con '
+                           '4.021.557, y Counter-Strike completó el podio con 2.753.128. Ocho '
+                           'títulos superaron el millón de espectadores simultáneos en su mayor '
+                           'evento del año. Para quien sigue los juegos en tendencia, los esports '
+                           'móviles y los juegos gratis online, es la señal más clara de que el '
+                           'centro del juego competitivo se traslada al teléfono de tu bolsillo.'),
+                          ('h2', 'Un nuevo líder tras cuatro años de League of Legends'),
+                          ('p',
+                           'Mobile Legends alcanzó la cima de la clasificación anual por primera '
+                           'vez, poniendo fin a cuatro años en los que League of Legends lideró de '
+                           '2022 a 2025. El vuelco fue dramático: en 2025 League of Legends '
+                           'aventajaba en unos 2,62 millones de espectadores en el pico, una '
+                           'audiencia alrededor de un 63 por ciento mayor. En 2026 Mobile Legends '
+                           'terminó unos 1,66 millones por delante, atrayendo en su pico en torno '
+                           'a un 41 por ciento más de espectadores simultáneos. Ambos juegos se '
+                           'movieron: el pico de Mobile Legends subió un 37,5 por ciento '
+                           'interanual, de 4.132.224 a 5.680.304, mientras el de League of Legends '
+                           'cayó un 40,4 por ciento, de 6.752.585 a 4.021.557.'),
+                          ('p',
+                           'El calendario explica parte del cambio. No hubo campeonato mundial de '
+                           'la serie M en el año intermedio: M6 se celebró en diciembre de 2024 y '
+                           'M7 en enero de 2026, así que la cifra de Mobile Legends en 2025 '
+                           'procedía de una liga regional, la MPL Indonesia Season 15, comparada '
+                           'en 2026 con el regreso del gran evento internacional. Aun así, M7 '
+                           'superó en torno a un 12,1 por ciento el anterior récord histórico del '
+                           'juego, unos 5,07 millones de espectadores en el pico en 2023, y '
+                           'estableció un nuevo récord de esports móviles. League of Legends '
+                           'conserva la marca histórica más alta, 6,94 millones en Worlds 2024, '
+                           'así que es un relevo por un año, todavía no una coronación '
+                           'permanente.'),
+                          ('h2', 'Counter-Strike recorta distancias en tercer lugar'),
+                          ('p',
+                           'Counter-Strike mantuvo el tercer puesto pero se volvió mucho más '
+                           'competitivo. Su pico anual creció un 53,9 por ciento hasta 2,75 '
+                           'millones de espectadores, sumando unos 964.000 espectadores '
+                           'simultáneos respecto a 2025; entre los juegos presentes en ambas '
+                           'listas anuales, solo Mobile Legends registró un aumento absoluto '
+                           'mayor. En 2025 el pico de League of Legends era casi 3,8 veces el de '
+                           'Counter-Strike; en 2026 fue menos de 1,5 veces. Los dos Majors de '
+                           'Counter-Strike de 2026 entraron entre los diez torneos de esports más '
+                           'populares del año por pico de audiencia, tras no hacerlo ninguno en '
+                           '2025, con Colonia estableciendo un nuevo récord para el juego y '
+                           'Singapur superando también los dos millones de espectadores '
+                           'simultáneos.'),
+                          ('p',
+                           'Esto importa porque Counter-Strike es un shooter puro de PC en una '
+                           'clasificación cada vez más moldeada por los teléfonos. Su crecimiento '
+                           'muestra que la cima de los esports no sustituye simplemente una '
+                           'plataforma por otra; las mayores escenas de PC aún pueden expandirse '
+                           'cuando coinciden calendario, historias y co-streams. Si disfrutas esa '
+                           'tensión en sesiones más cortas, nuestros {cat:arcade|juegos arcade} y '
+                           '{game:territory-io-arena|Territory.io Arena} convierten el control del '
+                           'territorio y las escapadas de último segundo en juegos gratis online '
+                           'sin descarga.'),
+                          ('h2', 'El top diez completo de 2026 por pico de espectadores'),
+                          ('p',
+                           'El top diez completo de Esports Charts es: Mobile Legends: Bang Bang '
+                           '5.680.304; League of Legends 4.021.557; Counter-Strike 2.753.128; Dota '
+                           '2 1.796.267; PUBG Mobile 1.791.774; Valorant 1.491.883; Free Fire '
+                           '1.449.395; Fortnite 1.011.169; PUBG: Battlegrounds 808.543; y Honor of '
+                           'Kings 777.965. El pico de espectadores es la mayor audiencia '
+                           'simultánea de una retransmisión durante un evento. No es un número de '
+                           'jugadores ni el total de espectadores únicos de una temporada, y '
+                           'excluye los streams no competitivos: mide el mayor momento único, no '
+                           'toda la comunidad.'),
+                          ('p',
+                           'Algunas de las batallas más igualadas estuvieron en mitad de la tabla. '
+                           'PUBG Mobile terminó a unos 4.500 espectadores de Dota 2 tras crecer su '
+                           'pico un 29 por ciento, mientras Free Fire registró el mayor '
+                           'crecimiento porcentual entre los juegos que repiten arriba, un 87 por '
+                           'ciento hasta 1,45 millones, reduciendo su distancia con Valorant de '
+                           'casi 700.000 a unos 42.500 espectadores. Dota 2 y Valorant apenas se '
+                           'movieron, un 0,6 y un 1,2 por ciento, por lo que Valorant bajó del '
+                           'quinto al sexto puesto pese a una audiencia ligeramente mayor: en una '
+                           'clasificación tan apretada, quedarse quieto significa ser adelantado.'),
+                          ('h2', 'Los esports móviles ocupan cuatro de los diez primeros puestos'),
+                          ('p',
+                           'La historia profunda es lo normal que se ha vuelto el éxito móvil. '
+                           'Cuatro de los diez juegos de esports más populares de 2026 son títulos '
+                           'móviles: Mobile Legends: Bang Bang, PUBG Mobile, Free Fire y Honor of '
+                           'Kings, y tres superaron el millón de espectadores simultáneos. La '
+                           'franquicia PUBG muestra la división con claridad, porque PUBG Mobile '
+                           'atrajo más del doble del pico de audiencia de PUBG: Battlegrounds en '
+                           'PC, aunque ambos comparten las mismas bases battle royale. Dos MOBA '
+                           'móviles y dos battle royale móviles en un mismo top diez significan '
+                           'que el juego competitivo crece ahora donde haya teléfonos, no solo '
+                           'donde haya PC de juego.'),
+                          ('p',
+                           'Es la misma lógica del juego en navegador. Un teléfono o un navegador '
+                           'elimina la barrera del hardware, acorta la distancia entre mirar y '
+                           'jugar, y permite que un aficionado de cualquier país se una al '
+                           'instante. Los jugadores que descubrieron la competición en una final '
+                           'móvil suelen buscar las mismas peleas de equipo rápidas, la '
+                           'supervivencia en arena y la caza de puntos en juegos gratis online, '
+                           'razón por la que títulos como {game:snake-arena|Snake Arena} y '
+                           '{game:monster-survivors|Monster Survivors} conviven en espíritu con '
+                           'los grandes nombres de los esports, aunque sus sesiones duren minutos '
+                           'en lugar de horas.'),
+                          ('h2', 'Lo que el pico de audiencia demuestra y lo que no'),
+                          ('p',
+                           'Un lector prudente no convertirá un solo pico en un veredicto sobre '
+                           'qué juego es el mayor en todos los sentidos. El pico de audiencia '
+                           'premia una única final enorme, una zona horaria favorable a las '
+                           'grandes audiencias, un co-streaming fuerte y un calendario con un '
+                           'verdadero campeonato mundial ese año. Las horas vistas cuentan otra '
+                           'historia, la de la fidelidad durante toda una temporada, y el número '
+                           'de jugadores, los ingresos y los premios ordenan de nuevo los mismos '
+                           'juegos de otra manera. La propia Esports Charts separa estas medidas, '
+                           'y su clasificación responde mejor a una pregunta precisa: ¿qué juego '
+                           'reunió la mayor audiencia simultánea en su mayor momento competitivo '
+                           'de 2026?'),
+                          ('p',
+                           'Incluso con esa cautela, la dirección es difícil de ignorar. Mobile '
+                           'Legends no ganó por un error de redondeo; ganó por unos 1,66 millones '
+                           'de espectadores simultáneos, estableció un récord móvil y estuvo '
+                           'acompañado en el top diez por otros tres juegos de teléfono. '
+                           'Organizadores, patrocinadores y emisoras planifican en torno a las '
+                           'audiencias, así que una clasificación así influye en dónde se celebran '
+                           'los torneos, qué idiomas reciben producción completa y qué juegos ven '
+                           'primero los jugadores jóvenes. La próxima prueba es si 2027 mantiene '
+                           'un juego móvil en lo alto o si League of Legends responde con un '
+                           'Worlds más fuerte.'),
+                          ('h2', 'De ver finales a jugar gratis online'),
+                          ('p',
+                           'La mayoría de los aficionados nunca jugará en el escenario de un '
+                           'campeonato mundial, pero las habilidades que hacen emocionantes las '
+                           'finales —lectura del mapa, ritmo, trabajo en equipo, calma bajo '
+                           'presión— son exactamente las que entrenan en miniatura los buenos '
+                           'juegos gratis online. Un partido rápido en '
+                           '{game:basketball-duel|Basketball Duel} enseña el momento del tiro ante '
+                           'un rival real, nuestros {cat:strategy|juegos de estrategia} '
+                           'recompensan planificar varias jugadas por delante, y la '
+                           '{articles|sección de artículos de GoPlayNova} sigue las tendencias '
+                           'detrás de los juegos, de las listas móviles a los éxitos HTML5 de '
+                           'navegador. Ver a los mejores y jugar tú mismo son las dos mitades de '
+                           'la misma afición.'),
+                          ('h2',
+                           'Preguntas frecuentes sobre los juegos de esports más populares de '
+                           '2026'),
+                          ('p',
+                           '¿Cuál fue el juego de esports más popular de 2026? Por pico de '
+                           'audiencia, Mobile Legends: Bang Bang, con 5.680.304 espectadores '
+                           'simultáneos durante el campeonato mundial M7, según Esports Charts. '
+                           'League of Legends fue segundo y Counter-Strike tercero.'),
+                          ('p',
+                           '¿Cuántos espectadores atrajo League of Legends en 2026? Su pico anual '
+                           'fue de 4.021.557 espectadores simultáneos en Worlds 2026, un 40,4 por '
+                           'ciento menos que en 2025. Es la mayor audiencia simultánea, no el '
+                           'total de espectadores del año.'),
+                          ('p',
+                           '¿Qué shooter tuvo la mayor audiencia de esports en 2026? '
+                           'Counter-Strike lideró los shooters con 2.753.128 espectadores en el '
+                           'pico, seguido de PUBG Mobile con unos 1,79 millones, y después '
+                           'Valorant y Free Fire.'),
+                          ('p',
+                           '¿El pico de audiencia de esports es lo mismo que el número de '
+                           'jugadores? No. Mide la mayor audiencia simultánea de una retransmisión '
+                           'durante un evento, no los jugadores activos, ni los espectadores '
+                           'únicos de una temporada, ni las audiencias de streams no '
+                           'competitivos.')]},
+          'pt': {'title': 'Mobile Legends é o jogo de esports mais popular de 2026, superando '
+                          'League of Legends com 5,68 milhões de espectadores no pico',
+                 'excerpt': 'A Esports Charts nomeou Mobile Legends: Bang Bang o jogo de esports '
+                            'mais popular de 2026 pelo pico de audiência: 5.680.304 espectadores '
+                            'simultâneos no campeonato mundial M7, à frente de League of Legends '
+                            '(4.021.557) e Counter-Strike (2.753.128), com quatro jogos móveis '
+                            'entre os dez primeiros.',
+                 'seo_title': 'Jogos de esports mais populares 2026 — Mobile Legends 5,68 M supera '
+                              'League of Legends | GoPlayNova',
+                 'seo_desc': 'Mobile Legends: Bang Bang liderou o pico de audiência dos esports em '
+                             '2026 com 5,68 milhões de espectadores simultâneos, terminando quatro '
+                             'anos de League of Legends. Top 10 completo, ascensão do móvel, salto '
+                             'do Counter-Strike e jogos grátis online.',
+                 'body': [('p',
+                           'O jogo de esports mais popular de 2026 é um jogo móvel. No seu balanço '
+                           'anual publicado a 15 de dezembro de 2026 e atualizado a 17 de '
+                           'dezembro, a Esports Charts, em parceria com a ATK, colocou Mobile '
+                           'Legends: Bang Bang em primeiro pelo pico de audiência, com 5.680.304 '
+                           'pessoas a ver ao mesmo tempo o campeonato mundial M7. League of '
+                           'Legends, líder histórico das audiências competitivas, terminou em '
+                           'segundo com 4.021.557, e Counter-Strike completou o pódio com '
+                           '2.753.128. Oito títulos passaram um milhão de espectadores simultâneos '
+                           'no seu maior evento do ano. Para quem segue os jogos em tendência, os '
+                           'esports móveis e os jogos grátis online, é o sinal mais claro de que o '
+                           'centro do jogo competitivo se está a mudar para o telemóvel no seu '
+                           'bolso.'),
+                          ('h2', 'Um novo líder após quatro anos de League of Legends'),
+                          ('p',
+                           'Mobile Legends chegou ao topo da classificação anual pela primeira '
+                           'vez, terminando quatro anos em que League of Legends liderou de 2022 a '
+                           '2025. A reviravolta foi dramática: em 2025, League of Legends liderava '
+                           'por cerca de 2,62 milhões de espectadores no pico, uma audiência cerca '
+                           'de 63 por cento maior. Em 2026, Mobile Legends terminou cerca de 1,66 '
+                           'milhões à frente, atraindo no pico cerca de 41 por cento mais '
+                           'espectadores simultâneos. Ambos os jogos se moveram: o pico de Mobile '
+                           'Legends subiu 37,5 por cento em termos homólogos, de 4.132.224 para '
+                           '5.680.304, enquanto o de League of Legends caiu 40,4 por cento, de '
+                           '6.752.585 para 4.021.557.'),
+                          ('p',
+                           'O calendário explica parte da mudança. Não houve campeonato mundial da '
+                           'série M no ano intermédio: o M6 realizou-se em dezembro de 2024 e o M7 '
+                           'em janeiro de 2026, pelo que o número de Mobile Legends em 2025 veio '
+                           'de uma liga regional, a MPL Indonesia Season 15, comparado em 2026 com '
+                           'o regresso do grande evento internacional. Mesmo assim, o M7 bateu em '
+                           'cerca de 12,1 por cento o anterior recorde histórico do jogo, cerca de '
+                           '5,07 milhões de espectadores no pico em 2023, e estabeleceu um novo '
+                           'recorde de esports móveis. League of Legends mantém a marca histórica '
+                           'mais alta, 6,94 milhões nos Worlds 2024, pelo que é uma mudança de '
+                           'guarda por um ano, ainda não uma coroação permanente.'),
+                          ('h2', 'Counter-Strike encurta a distância em terceiro lugar'),
+                          ('p',
+                           'Counter-Strike manteve o terceiro lugar, mas tornou-se muito mais '
+                           'competitivo. O seu pico anual cresceu 53,9 por cento para 2,75 milhões '
+                           'de espectadores, somando cerca de 964.000 espectadores simultâneos '
+                           'face a 2025; entre os jogos presentes nas duas listas anuais, só '
+                           'Mobile Legends registou um aumento absoluto maior. Em 2025, o pico de '
+                           'League of Legends era quase 3,8 vezes o de Counter-Strike; em 2026, '
+                           'foi menos de 1,5 vezes. Os dois Majors de Counter-Strike de 2026 '
+                           'entraram entre os dez torneios de esports mais populares do ano pelo '
+                           'pico de audiência, depois de nenhum o ter feito em 2025, com Colónia a '
+                           'estabelecer um novo recorde para o jogo e Singapura também a passar os '
+                           'dois milhões de espectadores simultâneos.'),
+                          ('p',
+                           'Isto importa porque Counter-Strike é um shooter puro de PC numa '
+                           'classificação cada vez mais moldada pelos telemóveis. O seu '
+                           'crescimento mostra que o topo dos esports não substitui simplesmente '
+                           'uma plataforma por outra; as maiores cenas de PC ainda podem '
+                           'expandir-se quando o calendário, as histórias e os co-streams se '
+                           'alinham. Se gosta dessa tensão em sessões mais curtas, os nossos '
+                           '{cat:arcade|jogos arcade} e {game:territory-io-arena|Territory.io '
+                           'Arena} transformam o controlo de território e as fugas de último '
+                           'segundo em jogos grátis online sem qualquer download.'),
+                          ('h2', 'O top dez completo de 2026 pelo pico de espectadores'),
+                          ('p',
+                           'O top dez completo da Esports Charts é: Mobile Legends: Bang Bang '
+                           '5.680.304; League of Legends 4.021.557; Counter-Strike 2.753.128; Dota '
+                           '2 1.796.267; PUBG Mobile 1.791.774; Valorant 1.491.883; Free Fire '
+                           '1.449.395; Fortnite 1.011.169; PUBG: Battlegrounds 808.543; e Honor of '
+                           'Kings 777.965. O pico de espectadores é a maior audiência simultânea '
+                           'de uma transmissão durante um evento. Não é um número de jogadores nem '
+                           'o total de espectadores únicos de uma época, e exclui streams não '
+                           'competitivos: mede o maior momento único, não toda a comunidade.'),
+                          ('p',
+                           'Algumas das batalhas mais equilibradas estiveram a meio da tabela. '
+                           'PUBG Mobile terminou a cerca de 4.500 espectadores de Dota 2 depois de '
+                           'o seu pico crescer 29 por cento, enquanto Free Fire registou o maior '
+                           'crescimento percentual entre os jogos que repetem no topo, 87 por '
+                           'cento para 1,45 milhões, reduzindo a distância para Valorant de quase '
+                           '700.000 para cerca de 42.500 espectadores. Dota 2 e Valorant quase não '
+                           'se moveram, 0,6 e 1,2 por cento, razão pela qual Valorant desceu do '
+                           'quinto para o sexto lugar apesar de uma audiência ligeiramente maior: '
+                           'numa classificação tão apertada, ficar parado significa ser '
+                           'ultrapassado.'),
+                          ('h2', 'Os esports móveis ocupam quatro dos dez primeiros lugares'),
+                          ('p',
+                           'A história profunda é quão normal se tornou o sucesso móvel. Quatro '
+                           'dos dez jogos de esports mais populares de 2026 são títulos móveis: '
+                           'Mobile Legends: Bang Bang, PUBG Mobile, Free Fire e Honor of Kings, e '
+                           'três passaram um milhão de espectadores simultâneos. A franquia PUBG '
+                           'mostra a divisão com clareza, porque PUBG Mobile atraiu mais do dobro '
+                           'do pico de audiência de PUBG: Battlegrounds no PC, embora ambos '
+                           'partilhem as mesmas bases battle royale. Dois MOBA móveis e dois '
+                           'battle royale móveis no mesmo top dez significam que o jogo '
+                           'competitivo cresce agora onde houver telemóveis, não apenas onde '
+                           'houver PCs de jogo.'),
+                          ('p',
+                           'É a mesma lógica do jogo no navegador. Um telemóvel ou um navegador '
+                           'elimina a barreira do hardware, encurta a distância entre ver e jogar, '
+                           'e permite que um adepto de qualquer país entre de imediato. Os '
+                           'jogadores que descobriram a competição numa final móvel procuram '
+                           'muitas vezes as mesmas lutas de equipa rápidas, a sobrevivência em '
+                           'arena e a caça a pontos em jogos grátis online, razão pela qual '
+                           'títulos como {game:snake-arena|Snake Arena} e '
+                           '{game:monster-survivors|Monster Survivors} convivem em espírito com os '
+                           'grandes nomes dos esports, mesmo que as suas sessões durem minutos em '
+                           'vez de horas.'),
+                          ('h2', 'O que o pico de audiência prova e o que não prova'),
+                          ('p',
+                           'Um leitor prudente não transformará um único pico num veredicto sobre '
+                           'qual é o maior jogo em todos os sentidos. O pico de audiência '
+                           'recompensa uma única final enorme, um fuso horário favorável às '
+                           'grandes audiências, um co-streaming forte e um calendário com um '
+                           'verdadeiro campeonato mundial nesse ano. As horas vistas contam outra '
+                           'história, a da fidelidade ao longo de uma época inteira, e o número de '
+                           'jogadores, as receitas e os prémios ordenam de novo os mesmos jogos de '
+                           'outra forma. A própria Esports Charts separa estas medidas, e a sua '
+                           'classificação responde melhor a uma pergunta precisa: que jogo reuniu '
+                           'a maior audiência simultânea no seu maior momento competitivo de '
+                           '2026?'),
+                          ('p',
+                           'Mesmo com essa cautela, a direção é difícil de ignorar. Mobile Legends '
+                           'não venceu por um erro de arredondamento; venceu por cerca de 1,66 '
+                           'milhões de espectadores simultâneos, estabeleceu um recorde móvel e '
+                           'foi acompanhado no top dez por outros três jogos de telemóvel. '
+                           'Organizadores, patrocinadores e emissoras planeiam em torno das '
+                           'audiências, pelo que uma classificação assim influencia onde os '
+                           'torneios se realizam, que línguas recebem produção completa e que '
+                           'jogos os jogadores jovens veem primeiro. O próximo teste é saber se '
+                           '2027 mantém um jogo móvel no topo ou se League of Legends responde com '
+                           'uns Worlds mais fortes.'),
+                          ('h2', 'De ver finais a jogar grátis online'),
+                          ('p',
+                           'A maioria dos adeptos nunca jogará no palco de um campeonato mundial, '
+                           'mas as qualidades que tornam as finais emocionantes — leitura do mapa, '
+                           'ritmo, trabalho de equipa, calma sob pressão — são exatamente as que '
+                           'os bons jogos grátis online treinam em miniatura. Um jogo rápido em '
+                           '{game:basketball-duel|Basketball Duel} ensina o momento do lançamento '
+                           'perante um adversário real, os nossos {cat:strategy|jogos de '
+                           'estratégia} recompensam planear várias jogadas à frente, e a '
+                           '{articles|secção de artigos da GoPlayNova} acompanha as tendências por '
+                           'trás dos jogos, das tabelas móveis aos sucessos HTML5 no navegador. '
+                           'Ver os melhores e jogar você mesmo são as duas metades do mesmo '
+                           'passatempo.'),
+                          ('h2',
+                           'Perguntas frequentes sobre os jogos de esports mais populares de 2026'),
+                          ('p',
+                           'Qual foi o jogo de esports mais popular de 2026? Pelo pico de '
+                           'audiência, Mobile Legends: Bang Bang, com 5.680.304 espectadores '
+                           'simultâneos durante o campeonato mundial M7, segundo a Esports Charts. '
+                           'League of Legends foi segundo e Counter-Strike terceiro.'),
+                          ('p',
+                           'Quantos espectadores atraiu League of Legends em 2026? O seu pico '
+                           'anual foi de 4.021.557 espectadores simultâneos nos Worlds 2026, menos '
+                           '40,4 por cento do que em 2025. É a maior audiência simultânea, não o '
+                           'total de espectadores do ano.'),
+                          ('p',
+                           'Que shooter teve a maior audiência de esports em 2026? Counter-Strike '
+                           'liderou os shooters com 2.753.128 espectadores no pico, seguido de '
+                           'PUBG Mobile com cerca de 1,79 milhões, e depois Valorant e Free Fire.'),
+                          ('p',
+                           'O pico de audiência de esports é o mesmo que o número de jogadores? '
+                           'Não. Mede a maior audiência simultânea de uma transmissão durante um '
+                           'evento, não os jogadores ativos, nem os espectadores únicos de uma '
+                           'época, nem as audiências de streams não competitivos.')]}}},
+{'slug': 'warhammer-dawn-of-war-4-december-2026-rts-comeback',
  'date': '2026-12-20',
  'hero': 'dawn-of-war-4-rts-comeback-art.webp',
  'hero_kind': 'generated',
