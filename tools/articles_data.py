@@ -16,6 +16,874 @@
 #   {game:<slug>|<label>}  {cat:<slug>|<label>}  {articles|<label>}
 # Arabic copy is Fusha (owner order). No invented statistics or fake news.
 ARTICLES = [
+{'slug': 'cast-n-chill-ps5-xbox-december-21-2026-idle-fishing',
+ 'date': '2026-12-21',
+ 'hero': 'cast-n-chill-angler-lake-sunrise-photo.webp',
+ 'hero_kind': 'real',
+ 'inline': 'cast-n-chill-cozy-pixel-fishing-cabin-art.webp',
+ 'inline_kind': 'generated',
+ 'inline_alt': {'en': 'Pixel-art illustration of two friends and a dog fishing from a wooden boat '
+                      'on a mountain lake beside a log cabin at sunset',
+                'ar': 'رسم بفن البكسل لصديقين وكلب يصطادون من قارب خشبي في بحيرة جبلية قرب كوخ '
+                      'خشبي عند الغروب',
+                'fr': 'Illustration en pixel art de deux amis et un chien pêchant depuis une '
+                      'barque en bois sur un lac de montagne près d’une cabane au coucher du '
+                      'soleil',
+                'es': 'Ilustración en pixel art de dos amigos y un perro pescando desde una barca '
+                      'de madera en un lago de montaña junto a una cabaña al atardecer',
+                'pt': 'Ilustração em pixel art de dois amigos e um cão a pescar de um barco de '
+                      'madeira num lago de montanha junto a uma cabana ao pôr do sol'},
+ 'related': ['capybara-tycoon', 'hidden-cats-cozy-city', 'fruit-sort', 'mahjong-garden'],
+ 'i18n': {'en': {'title': 'Cast n Chill Arrives on PS5 and Xbox on December 21: Idle Fishing, '
+                          'Couch Co-op and a Dog',
+                 'excerpt': 'Wombat Brawler’s relaxing pixel-art fishing game Cast n Chill '
+                            'launches on PlayStation 5 and Xbox Series X|S on 21 December 2026, '
+                            'with local two-player co-op, an Idle Mode that fishes for you, 16 '
+                            'spots, more than 50 fish, 16 Legendary catches and Old Moose Cabin to '
+                            'restore.',
+                 'seo_title': 'Cast n Chill PS5 & Xbox Release Dec 21 2026 — Idle Fishing Guide | '
+                              'GoPlayNova',
+                 'seo_desc': 'Cast n Chill launches on PS5 and Xbox Series X|S on 21 December '
+                             '2026. Idle Mode, local co-op, the dog, 16 fishing spots, Legendary '
+                             'fish, price, platforms, and free online games for cozy fans.',
+                 'body': [('p',
+                           'Cast n Chill, the deeply relaxing pixel-art fishing game from '
+                           'Australian studio Wombat Brawler, arrives on PlayStation 5 and Xbox '
+                           'Series X|S on 21 December 2026, just in time for the quietest week of '
+                           'the gaming year. Director Mark White announced the PlayStation date on '
+                           'the PlayStation Blog on 15 December, and Xbox listings confirmed the '
+                           'same 21 December launch for Series X|S. This is not a loud holiday '
+                           'blockbuster competing for your attention with explosions and ranked '
+                           'ladders. It is a small boat, a calm lake, a dog, and permission to do '
+                           'almost nothing — and that is exactly why it stands out. If you love '
+                           'free online games, cozy games and idle games you can leave running '
+                           'while life happens around them, Cast n Chill may be the most '
+                           'interesting console launch of this Christmas week.'),
+                          ('h2', 'What is Cast n Chill, and where is it set?'),
+                          ('p',
+                           'Wombat Brawler describes Cast n Chill as a deeply relaxing fishing '
+                           'game set in the Canadian and Alaskan backcountry. You take a small '
+                           'boat out across lakes, rivers and salt water, cast your line, and wait '
+                           'for the bite. The loop is deliberately gentle: catch fish, sell your '
+                           'catch, put the money toward better rods, reels and lures, then go '
+                           'after bigger fish, including the really big Legendary catches that '
+                           'local stories are built around. As you discover new fishing spots, new '
+                           'species join your fish book, giving completionists a calm collection '
+                           'goal without timers or fail states. Save up enough and you can buy '
+                           'your own fishing lodge, Old Moose Cabin, then fix it up as a long-term '
+                           'home base. The store listings count 16 peaceful fishing spots, more '
+                           'than 50 fish to log and 16 Legendary fish, which is plenty of content '
+                           'for a game designed to be played slowly, in short visits or long lazy '
+                           'evenings.'),
+                          ('h2', 'Idle Mode: the game that fishes while you sleep'),
+                          ('p',
+                           'The feature that separates Cast n Chill from a conventional fishing '
+                           'simulator is Idle Mode, called Passive Mode on some store pages. '
+                           'Switch it on and the game casts and reels by itself while you watch, '
+                           'go about your day, work, read, or even catch a few hours of sleep. '
+                           'Pick up the controller at any moment and you are fishing actively '
+                           'again; there is no penalty for stepping away and no pressure to '
+                           'perform. On PC the game became a beloved second-monitor companion, and '
+                           'that idea translates beautifully to a television: a living pixel-art '
+                           'lake in the corner of your living room during the holidays, quietly '
+                           'filling your fish book. Idle design is one of the strongest trends in '
+                           'modern gaming, from mobile idle games to browser clickers, because it '
+                           'respects the player’s time instead of demanding all of it. Cast n '
+                           'Chill applies that philosophy to a console fishing trip, and the '
+                           'result feels both new and obvious, like an idea that should always '
+                           'have existed.'),
+                          ('h2', 'Couch co-op, a helpful dog, and playing together slowly'),
+                          ('p',
+                           'Both new console versions support local co-op for two players on the '
+                           'same console. You can fish side by side from the same boat, compare '
+                           'catches, or work together toward your next gear upgrade, which makes '
+                           'Cast n Chill a rare holiday game that a parent and child, two '
+                           'partners, or two friends of very different skill levels can share '
+                           'without frustration. Neither the PlayStation Blog post nor the console '
+                           'listings describe online co-op, so plan on couch company rather than '
+                           'matchmaking. Playing solo, you can bring a dog along, and the dog '
+                           'barks when a big fish is nearby — a small, charming warning system '
+                           'that fits the game’s warmth. The art helps too: lead environment '
+                           'artist Rose, who comes from Canada and spends her spare time camping '
+                           'and painting in the wilderness, shaped the backcountry look, while the '
+                           'music comes from Greg, known as Space Banjo, who is often out in the '
+                           'woods with his dog playing banjo. Few games wear their handmade '
+                           'origins this honestly.'),
+                          ('h2', 'Price, platforms and the road from PC to console'),
+                          ('p',
+                           'Cast n Chill first launched on PC through Steam on 16 June 2025 for '
+                           'Windows and Mac at $14.99, then reached Nintendo Switch and Nintendo '
+                           'Switch 2 in December 2025. The PS5 and Xbox Series X|S versions '
+                           'launching on 21 December 2026 therefore arrive with a year and a half '
+                           'of updates already included, including local co-op and Old Moose '
+                           'Cabin. United States console stores listed the base game at $11.99 at '
+                           'launch, down from $14.99, while the Steam version was discounted to '
+                           '$9.74 in the Steam Winter Sale running until 4 January 2027. Prices '
+                           'vary by region, so check your own store before buying. No PlayStation '
+                           '4 version has been announced. For a game with 16 spots, more than 50 '
+                           'fish, 16 Legendaries, co-op and an idle mode, the price sits in '
+                           'impulse-buy territory, especially during a week when many players are '
+                           'looking for something gentle to share with family rather than another '
+                           'demanding campaign.'),
+                          ('h2', 'Why cozy and idle games keep winning the holidays'),
+                          ('p',
+                           'Cast n Chill lands in the middle of a clear trend. Cozy games, sorting '
+                           'games, idle games and other low-pressure experiences have spent 2026 '
+                           'climbing mobile charts and filling browser portals, because they fit '
+                           'real life: a ten-minute break, a tired evening, a second screen, a '
+                           'child watching beside you. Big December releases ask for dozens of '
+                           'hours and total concentration; a game like this asks for a cup of tea. '
+                           'That does not make it shallow. The fish book, the Legendary hunts, the '
+                           'gear progression and the cabin restoration give long-term goals, but '
+                           'the game never punishes you for playing at your own pace. Publishers '
+                           'have noticed that relaxation itself is now a feature players actively '
+                           'search for, alongside free online games they can start instantly. A '
+                           'fishing game that can literally play itself while you rest is the '
+                           'logical, delightful endpoint of that shift, and its arrival on PS5 and '
+                           'Xbox shows the trend has fully reached the living room.'),
+                          ('h2',
+                           'No console nearby? Free online games for cozy fans on GoPlayNova'),
+                          ('p',
+                           'If you are reading this on a phone and want that calm, incremental '
+                           'feeling right now, GoPlayNova hosts a large library of free online '
+                           'games that run instantly in the browser with no download and no '
+                           'account, in English, Arabic, French, Spanish and Portuguese. For idle '
+                           'progression with a smile, try {game:capybara-tycoon|Capybara Tycoon}, '
+                           'where your pond empire keeps growing even while you are away. For '
+                           'gentle searching in a cozy city, {game:hidden-cats-cozy-city|Hidden '
+                           'Cats Cozy City} rewards patient eyes. Sorting fans who love tidy '
+                           'satisfaction should open {game:fruit-sort|Fruit Sort}, and anyone who '
+                           'prefers calm tile-matching can relax with {game:mahjong-garden|Mahjong '
+                           'Garden}. Our {cat:puzzle|puzzle games} category collects many more '
+                           'low-pressure favourites, and the {articles|articles section} follows '
+                           'cozy, idle and browser gaming trends every day.'),
+                          ('h2', 'What to watch after the December 21 launch'),
+                          ('p',
+                           'Three things will decide how far Cast n Chill travels on console. '
+                           'First, word of mouth: cozy games spread through screenshots, streams '
+                           'left running for hours, and recommendations to non-gamer family '
+                           'members, all of which suit this game perfectly. Second, whether Wombat '
+                           'Brawler keeps expanding it; a Steam listing for an Eastern Winds '
+                           'expansion has been spotted without a release date, suggesting the '
+                           'backcountry may grow. Third, the studio’s next project, Wild n Chill, '
+                           'announced in May 2026 as a cozy wilderness survival game with up to '
+                           'four-player co-op, which could carry this audience into a bigger '
+                           'adventure. For now, the immediate story is simple and welcome. On 21 '
+                           'December 2026, PS5 and Xbox players get a fishing trip they can play '
+                           'actively, share on the couch, or leave running while they sleep — and '
+                           'in a loud gaming December, that quiet confidence might be the boldest '
+                           'launch of the week.'),
+                          ('h2', 'Frequently asked questions about Cast n Chill on PS5 and Xbox'),
+                          ('p',
+                           'When does Cast n Chill launch on PS5 and Xbox? On 21 December 2026 for '
+                           'both PlayStation 5 and Xbox Series X|S. The PlayStation date was '
+                           'announced on the PlayStation Blog on 15 December 2026, and Xbox store '
+                           'listings give the same date. Exact unlock hours can vary by region.'),
+                          ('p',
+                           'What is Idle Mode in Cast n Chill? Idle Mode lets the game fish for '
+                           'you while you watch, do something else or sleep. You can pick up the '
+                           'controller and take over again at any time, with no penalty for '
+                           'stepping away.'),
+                          ('p',
+                           'Does Cast n Chill have co-op? Yes, local co-op for two players on the '
+                           'same console on PS5 and Xbox Series X|S. Online co-op has not been '
+                           'described in the console listings, so expect couch play. Solo players '
+                           'can bring a dog that barks when a big fish is nearby.'),
+                          ('p',
+                           'How much does Cast n Chill cost? United States console stores listed '
+                           'it at $11.99 at launch, down from $14.99. On Steam it normally costs '
+                           '$14.99 and was $9.74 during the Steam Winter Sale until 4 January '
+                           '2027. Regional prices vary.'),
+                          ('p',
+                           'How much content is in Cast n Chill? Store listings count 16 fishing '
+                           'spots across lakes, rivers and salt water, more than 50 fish for your '
+                           'fish book and 16 Legendary catches, plus gear upgrades and Old Moose '
+                           'Cabin to buy and restore.')]},
+          'ar': {'title': 'Cast n Chill تصل إلى PS5 وXbox في 21 ديسمبر: صيد خامل ولعب تعاوني على '
+                          'الأريكة وكلب رفيق',
+                 'excerpt': 'تنطلق لعبة الصيد الهادئة بفن البكسل Cast n Chill من استوديو Wombat '
+                            'Brawler على PlayStation 5 وXbox Series X|S في 21 ديسمبر 2026، مع لعب '
+                            'تعاوني محلي للاعبين، ووضع خامل يصطاد بدلا عنك، و16 موقعا، وأكثر من 50 '
+                            'سمكة، و16 صيدا أسطوريا، وكوخ Old Moose للترميم.',
+                 'seo_title': 'إطلاق Cast n Chill على PS5 وXbox في 21 ديسمبر 2026 — دليل الصيد '
+                              'الخامل | GoPlayNova',
+                 'seo_desc': 'تنطلق Cast n Chill على PS5 وXbox Series X|S في 21 ديسمبر 2026. الوضع '
+                             'الخامل واللعب التعاوني المحلي والكلب و16 موقع صيد والأسماك الأسطورية '
+                             'والسعر والمنصات، مع ألعاب أونلاين مجانية لعشاق الألعاب الهادئة.',
+                 'body': [('p',
+                           'تصل Cast n Chill، لعبة الصيد المريحة بفن البكسل من الاستوديو الأسترالي '
+                           'Wombat Brawler، إلى PlayStation 5 وXbox Series X|S في 21 ديسمبر 2026، '
+                           'في الوقت المناسب تماما لأهدأ أسبوع في عام الألعاب. أعلن المخرج مارك '
+                           'وايت تاريخ PlayStation على مدونة PlayStation في 15 ديسمبر، وأكدت قوائم '
+                           'Xbox تاريخ الإطلاق نفسه في 21 ديسمبر لأجهزة Series X|S. ليست هذه لعبة '
+                           'عطلات صاخبة تنافس على انتباهك بالانفجارات وسلالم التصنيف، بل قارب صغير '
+                           'وبحيرة هادئة وكلب وإذن بأن لا تفعل شيئا تقريبا، ولهذا بالضبط تبرز. '
+                           'فإذا كنت تحب ألعاب أونلاين مجانية والألعاب الهادئة والألعاب الخاملة '
+                           'التي تتركها تعمل بينما تدور الحياة حولها، فقد تكون Cast n Chill أكثر '
+                           'إطلاقات أجهزة الألعاب إثارة للاهتمام في أسبوع عيد الميلاد هذا.'),
+                          ('h2', 'ما هي Cast n Chill، وأين تدور أحداثها؟'),
+                          ('p',
+                           'يصف Wombat Brawler لعبة Cast n Chill بأنها لعبة صيد مريحة جدا تدور في '
+                           'براري كندا وألاسكا. تأخذ قاربا صغيرا عبر البحيرات والأنهار والمياه '
+                           'المالحة، وتلقي خيطك، وتنتظر العضّة. الحلقة لطيفة عمدا: اصطد الأسماك، '
+                           'وبع صيدك، وأنفق المال على قصبات وبكرات وطعوم أفضل، ثم طارد أسماكا '
+                           'أكبر، بما فيها الصيد الأسطوري الضخم حقا الذي تُبنى حوله حكايات السكان '
+                           'المحليين. وكلما اكتشفت مواقع صيد جديدة، انضمت أنواع جديدة إلى كتاب '
+                           'أسماكك، ما يمنح عشاق الإكمال هدف جمع هادئا دون مؤقتات أو حالات فشل. '
+                           'وادّخر ما يكفي لتشتري نزل الصيد الخاص بك، كوخ Old Moose، ثم رمّمه '
+                           'ليكون قاعدة منزلية طويلة الأمد. وتعدّ قوائم المتاجر 16 موقع صيد هادئا، '
+                           'وأكثر من 50 سمكة للتسجيل، و16 سمكة أسطورية، وهو محتوى وفير للعبة مصممة '
+                           'لتُلعب ببطء، في زيارات قصيرة أو أمسيات طويلة كسولة.'),
+                          ('h2', 'الوضع الخامل: اللعبة التي تصطاد بينما تنام'),
+                          ('p',
+                           'الميزة التي تميّز Cast n Chill عن محاكي صيد تقليدي هي الوضع الخامل، '
+                           'المسمى الوضع السلبي في بعض صفحات المتاجر. شغّله فتلقي اللعبة وتسحب '
+                           'بنفسها بينما تشاهد أو تتابع يومك أو تعمل أو تقرأ أو حتى تنام بضع '
+                           'ساعات. والتقط يد التحكم في أي لحظة فتعود إلى الصيد بنشاط؛ فلا عقوبة '
+                           'على الابتعاد ولا ضغط للأداء. على الحاسوب صارت اللعبة رفيقة محبوبة '
+                           'للشاشة الثانية، وتنتقل هذه الفكرة بصورة جميلة إلى التلفاز: بحيرة حية '
+                           'بفن البكسل في ركن غرفة معيشتك خلال العطلات، تملأ كتاب أسماكك بهدوء. '
+                           'التصميم الخامل من أقوى اتجاهات الألعاب الحديثة، من ألعاب الهاتف '
+                           'الخاملة إلى ألعاب النقر في المتصفح، لأنه يحترم وقت اللاعب بدل مطالبته '
+                           'به كله. وتطبّق Cast n Chill هذه الفلسفة على رحلة صيد على أجهزة '
+                           'الألعاب، والنتيجة تبدو جديدة وبديهية معا، كفكرة كان ينبغي أن توجد '
+                           'دائما.'),
+                          ('h2', 'لعب تعاوني على الأريكة وكلب مساعد ولعب مشترك ببطء'),
+                          ('p',
+                           'تدعم نسختا الأجهزة الجديدتان اللعب التعاوني المحلي للاعبين على الجهاز '
+                           'نفسه. تستطيعان الصيد جنبا إلى جنب من القارب نفسه، أو مقارنة الصيد، أو '
+                           'العمل معا نحو ترقية العتاد التالية، ما يجعل Cast n Chill لعبة عطلات '
+                           'نادرة يستطيع والد وطفله أو شريكان أو صديقان بمستويي مهارة مختلفين جدا '
+                           'مشاركتها دون إحباط. ولا يصف منشور مدونة PlayStation ولا قوائم الأجهزة '
+                           'لعبا تعاونيا عبر الإنترنت، فخطط لرفقة الأريكة لا للمطابقة عبر الشبكة. '
+                           'وعند اللعب منفردا، تستطيع إحضار كلب ينبح عندما تقترب سمكة كبيرة، وهو '
+                           'نظام تحذير صغير ساحر يناسب دفء اللعبة. ويساعد الفن أيضا: فقد شكّلت '
+                           'روز، فنانة البيئة الرئيسية القادمة من كندا والتي تقضي وقت فراغها في '
+                           'التخييم والرسم في البرية، مظهر البراري، بينما تأتي الموسيقى من غريغ '
+                           'المعروف باسم Space Banjo، الذي يوجد غالبا في الغابة مع كلبه يعزف '
+                           'البانجو. قليلة هي الألعاب التي تحمل أصولها المصنوعة يدويا بهذه الصدق.'),
+                          ('h2', 'السعر والمنصات والطريق من الحاسوب إلى أجهزة الألعاب'),
+                          ('p',
+                           'انطلقت Cast n Chill أولا على الحاسوب عبر Steam في 16 يونيو 2025 لنظامي '
+                           'Windows وMac بسعر 14.99 دولار، ثم وصلت إلى Nintendo Switch وNintendo '
+                           'Switch 2 في ديسمبر 2025. ولذلك تصل نسختا PS5 وXbox Series X|S '
+                           'المنطلقتان في 21 ديسمبر 2026 مع عام ونصف من التحديثات مضمّنة أصلا، بما '
+                           'فيها اللعب التعاوني المحلي وكوخ Old Moose. وأدرجت متاجر الأجهزة في '
+                           'الولايات المتحدة اللعبة الأساسية بسعر 11.99 دولار عند الإطلاق، منخفضا '
+                           'من 14.99 دولار، بينما خُفّضت نسخة Steam إلى 9.74 دولار في تخفيضات '
+                           'Steam الشتوية المستمرة حتى 4 يناير 2027. وتختلف الأسعار حسب المنطقة، '
+                           'فتحقق من متجرك قبل الشراء. ولم تُعلن نسخة PlayStation 4. وبالنسبة إلى '
+                           'لعبة فيها 16 موقعا وأكثر من 50 سمكة و16 أسطورية ولعب تعاوني ووضع خامل، '
+                           'يقع السعر في منطقة الشراء الاندفاعي، خاصة في أسبوع يبحث فيه لاعبون '
+                           'كثيرون عن شيء لطيف يشاركونه العائلة بدل حملة أخرى متطلبة.'),
+                          ('h2', 'لماذا تواصل الألعاب الهادئة والخاملة الفوز في العطلات؟'),
+                          ('p',
+                           'تهبط Cast n Chill في وسط اتجاه واضح. فقد أمضت الألعاب الهادئة وألعاب '
+                           'الفرز والألعاب الخاملة وتجارب الضغط المنخفض الأخرى عام 2026 تصعد قوائم '
+                           'الهاتف وتملأ بوابات المتصفح، لأنها تناسب الحياة الحقيقية: استراحة عشر '
+                           'دقائق، أو أمسية متعبة، أو شاشة ثانية، أو طفلا يشاهد بجانبك. إصدارات '
+                           'ديسمبر الكبيرة تطلب عشرات الساعات وتركيزا كاملا؛ أما لعبة كهذه فتطلب '
+                           'كوب شاي. ولا يعني ذلك أنها سطحية، فكتاب الأسماك ومطاردات الأسطوريات '
+                           'وتقدم العتاد وترميم الكوخ تمنح أهدافا طويلة الأمد، لكن اللعبة لا '
+                           'تعاقبك أبدا على اللعب بوتيرتك الخاصة. وقد لاحظ الناشرون أن الاسترخاء '
+                           'نفسه صار ميزة يبحث عنها اللاعبون بنشاط، إلى جانب ألعاب أونلاين مجانية '
+                           'يبدؤونها فورا. ولعبة صيد تستطيع حرفيا أن تلعب بنفسها بينما ترتاح هي '
+                           'النهاية المنطقية المبهجة لهذا التحول، ووصولها إلى PS5 وXbox يظهر أن '
+                           'الاتجاه بلغ غرفة المعيشة بالكامل.'),
+                          ('h2', 'لا جهاز قريب؟ ألعاب أونلاين مجانية لعشاق الهدوء على GoPlayNova'),
+                          ('p',
+                           'إذا كنت تقرأ هذا على هاتف وتريد ذلك الشعور الهادئ المتدرج الآن، يستضيف '
+                           'GoPlayNova مكتبة كبيرة من ألعاب أونلاين مجانية تعمل فورا في المتصفح '
+                           'دون تنزيل أو حساب، بالإنجليزية والعربية والفرنسية والإسبانية '
+                           'والبرتغالية. ولتقدم خامل بابتسامة، جرّب {game:capybara-tycoon|Capybara '
+                           'Tycoon} حيث تواصل إمبراطورية بركتك النمو حتى أثناء غيابك. وللبحث '
+                           'اللطيف في مدينة هادئة، تكافئ {game:hidden-cats-cozy-city|Hidden Cats '
+                           'Cozy City} العيون الصبورة. وعشاق الفرز الذين يحبون رضا الترتيب ينبغي '
+                           'أن يفتحوا {game:fruit-sort|Fruit Sort}، ومن يفضّل مطابقة بلاطات هادئة '
+                           'يستطيع الاسترخاء مع {game:mahjong-garden|Mahjong Garden}. وتجمع فئة '
+                           '{cat:puzzle|ألعاب الألغاز} لدينا مفضلات كثيرة أخرى منخفضة الضغط، '
+                           'ويتابع {articles|قسم مقالاتنا} اتجاهات الألعاب الهادئة والخاملة وألعاب '
+                           'المتصفح كل يوم.'),
+                          ('h2', 'ما الذي نراقبه بعد إطلاق 21 ديسمبر؟'),
+                          ('p',
+                           'ثلاثة أمور ستقرر مدى انتشار Cast n Chill على أجهزة الألعاب. أولا، '
+                           'الكلام الشفهي: فالألعاب الهادئة تنتشر عبر لقطات الشاشة والبثوث '
+                           'المتروكة تعمل ساعات والتوصيات لأفراد العائلة غير اللاعبين، وكلها تناسب '
+                           'هذه اللعبة تماما. ثانيا، هل يواصل Wombat Brawler توسيعها؛ فقد رُصدت '
+                           'قائمة Steam لتوسعة Eastern Winds دون تاريخ إطلاق، ما يوحي بأن البراري '
+                           'قد تنمو. ثالثا، مشروع الاستوديو التالي Wild n Chill، المعلن في مايو '
+                           '2026 بوصفه لعبة بقاء هادئة في البرية بلعب تعاوني حتى أربعة لاعبين، وقد '
+                           'يحمل هذا الجمهور إلى مغامرة أكبر. أما الآن فالقصة الفورية بسيطة ومرحّب '
+                           'بها: في 21 ديسمبر 2026 يحصل لاعبو PS5 وXbox على رحلة صيد يستطيعون '
+                           'لعبها بنشاط أو مشاركتها على الأريكة أو تركها تعمل بينما ينامون، وفي '
+                           'ديسمبر ألعاب صاخب قد تكون تلك الثقة الهادئة أجرأ إطلاق في الأسبوع.'),
+                          ('h2', 'أسئلة شائعة عن Cast n Chill على PS5 وXbox'),
+                          ('p',
+                           'متى تنطلق Cast n Chill على PS5 وXbox؟ في 21 ديسمبر 2026 لكل من '
+                           'PlayStation 5 وXbox Series X|S. أُعلن تاريخ PlayStation على مدونة '
+                           'PlayStation في 15 ديسمبر 2026، وتعطي قوائم متجر Xbox التاريخ نفسه. وقد '
+                           'تختلف ساعات الفتح الدقيقة حسب المنطقة.'),
+                          ('p',
+                           'ما الوضع الخامل في Cast n Chill؟ يتيح الوضع الخامل للعبة أن تصطاد بدلا '
+                           'عنك بينما تشاهد أو تفعل شيئا آخر أو تنام. وتستطيع التقاط يد التحكم '
+                           'وتولي الأمر مجددا في أي وقت، دون عقوبة على الابتعاد.'),
+                          ('p',
+                           'هل في Cast n Chill لعب تعاوني؟ نعم، لعب تعاوني محلي للاعبين على الجهاز '
+                           'نفسه في PS5 وXbox Series X|S. ولم يُوصف لعب تعاوني عبر الإنترنت في '
+                           'قوائم الأجهزة، فتوقّع لعب الأريكة. ويستطيع اللاعب المنفرد إحضار كلب '
+                           'ينبح عندما تقترب سمكة كبيرة.'),
+                          ('p',
+                           'كم تكلف Cast n Chill؟ أدرجتها متاجر الأجهزة في الولايات المتحدة بسعر '
+                           '11.99 دولار عند الإطلاق، منخفضا من 14.99 دولار. وعلى Steam تكلف عادة '
+                           '14.99 دولار وكانت 9.74 دولار خلال تخفيضات Steam الشتوية حتى 4 يناير '
+                           '2027. وتختلف الأسعار الإقليمية.'),
+                          ('p',
+                           'كم محتوى في Cast n Chill؟ تعدّ قوائم المتاجر 16 موقع صيد عبر البحيرات '
+                           'والأنهار والمياه المالحة، وأكثر من 50 سمكة لكتاب أسماكك، و16 صيدا '
+                           'أسطوريا، إضافة إلى ترقيات العتاد وكوخ Old Moose للشراء والترميم.')]},
+          'fr': {'title': 'Cast n Chill arrive sur PS5 et Xbox le 21 décembre : pêche idle, coop '
+                          'canapé et un chien',
+                 'excerpt': 'Le jeu de pêche relaxant en pixel art Cast n Chill, du studio '
+                            'australien Wombat Brawler, sort sur PlayStation 5 et Xbox Series X|S '
+                            'le 21 décembre 2026, avec coop locale à deux, un mode Idle qui pêche '
+                            'pour vous, 16 lieux, plus de 50 poissons, 16 prises légendaires et la '
+                            'cabane Old Moose à restaurer.',
+                 'seo_title': 'Cast n Chill PS5 & Xbox le 21 déc. 2026 — guide pêche idle | '
+                              'GoPlayNova',
+                 'seo_desc': 'Cast n Chill sort sur PS5 et Xbox Series X|S le 21 décembre 2026. '
+                             'Mode Idle, coop locale, le chien, 16 lieux de pêche, poissons '
+                             'légendaires, prix, plateformes, et jeux en ligne gratuits pour les '
+                             'fans de cozy.',
+                 'body': [('p',
+                           'Cast n Chill, le jeu de pêche profondément relaxant en pixel art du '
+                           'studio australien Wombat Brawler, arrive sur PlayStation 5 et Xbox '
+                           'Series X|S le 21 décembre 2026, juste à temps pour la semaine la plus '
+                           'calme de l’année vidéoludique. Le directeur Mark White a annoncé la '
+                           'date PlayStation sur le PlayStation Blog le 15 décembre, et les fiches '
+                           'Xbox ont confirmé le même lancement le 21 décembre pour les Series '
+                           'X|S. Ce n’est pas un blockbuster de fêtes bruyant qui rivalise pour '
+                           'votre attention avec des explosions et des classements. C’est une '
+                           'petite barque, un lac calme, un chien, et la permission de ne presque '
+                           'rien faire — et c’est exactement pour cela qu’il se démarque. Si vous '
+                           'aimez les jeux en ligne gratuits, les jeux cozy et les jeux idle que '
+                           'l’on laisse tourner pendant que la vie suit son cours, Cast n Chill '
+                           'est peut-être la sortie console la plus intéressante de cette semaine '
+                           'de Noël.'),
+                          ('h2', 'Qu’est-ce que Cast n Chill, et où se déroule-t-il ?'),
+                          ('p',
+                           'Wombat Brawler décrit Cast n Chill comme un jeu de pêche profondément '
+                           'relaxant situé dans l’arrière-pays canadien et alaskien. Vous prenez '
+                           'une petite barque sur des lacs, des rivières et de l’eau salée, vous '
+                           'lancez votre ligne et vous attendez la touche. La boucle est '
+                           'volontairement douce : attrapez des poissons, vendez votre prise, '
+                           'investissez dans de meilleures cannes, moulinets et leurres, puis '
+                           'partez après de plus gros poissons, y compris les prises légendaires '
+                           'vraiment énormes autour desquelles se construisent les histoires '
+                           'locales. À mesure que vous découvrez de nouveaux lieux, de nouvelles '
+                           'espèces rejoignent votre livre de poissons, offrant aux '
+                           'complétionnistes un objectif de collection calme, sans minuteurs ni '
+                           'échecs. Économisez assez et vous pourrez acheter votre propre lodge de '
+                           'pêche, la cabane Old Moose, puis la rénover comme base durable. Les '
+                           'fiches des boutiques comptent 16 lieux de pêche paisibles, plus de 50 '
+                           'poissons à enregistrer et 16 poissons légendaires, un contenu ample '
+                           'pour un jeu conçu pour être joué lentement, en courtes visites ou en '
+                           'longues soirées paresseuses.'),
+                          ('h2', 'Mode Idle : le jeu qui pêche pendant que vous dormez'),
+                          ('p',
+                           'La fonctionnalité qui sépare Cast n Chill d’un simulateur de pêche '
+                           'classique est le mode Idle, appelé mode Passif sur certaines fiches. '
+                           'Activez-le et le jeu lance et ramène tout seul pendant que vous '
+                           'regardez, vaquez à votre journée, travaillez, lisez ou dormez quelques '
+                           'heures. Reprenez la manette à tout moment et vous pêchez à nouveau '
+                           'activement ; aucune pénalité pour s’éloigner, aucune pression de '
+                           'performance. Sur PC, le jeu est devenu un compagnon adoré du second '
+                           'écran, et cette idée se transpose magnifiquement au téléviseur : un '
+                           'lac vivant en pixel art dans un coin du salon pendant les fêtes, qui '
+                           'remplit doucement votre livre de poissons. Le design idle est l’une '
+                           'des tendances les plus fortes du jeu moderne, des jeux idle mobiles '
+                           'aux clickers de navigateur, parce qu’il respecte le temps du joueur au '
+                           'lieu de l’exiger en entier. Cast n Chill applique cette philosophie à '
+                           'une partie de pêche sur console, et le résultat semble à la fois '
+                           'nouveau et évident, comme une idée qui aurait toujours dû exister.'),
+                          ('h2', 'Coop canapé, un chien serviable, et jouer ensemble lentement'),
+                          ('p',
+                           'Les deux nouvelles versions console prennent en charge la coop locale '
+                           'à deux joueurs sur la même console. Vous pouvez pêcher côte à côte '
+                           'depuis la même barque, comparer vos prises ou travailler ensemble vers '
+                           'votre prochaine amélioration d’équipement, ce qui fait de Cast n Chill '
+                           'un rare jeu de fêtes qu’un parent et son enfant, deux partenaires ou '
+                           'deux amis de niveaux très différents peuvent partager sans '
+                           'frustration. Ni l’article du PlayStation Blog ni les fiches console ne '
+                           'décrivent de coop en ligne, prévoyez donc la compagnie du canapé '
+                           'plutôt que le matchmaking. En solo, vous pouvez emmener un chien, et '
+                           'le chien aboie quand un gros poisson est proche — un petit système '
+                           'd’alerte charmant qui convient à la chaleur du jeu. L’art aide aussi : '
+                           'Rose, artiste environnement principale venue du Canada, qui passe son '
+                           'temps libre à camper et peindre dans la nature, a façonné l’allure de '
+                           'l’arrière-pays, tandis que la musique vient de Greg, connu sous le nom '
+                           'de Space Banjo, souvent dans les bois avec son chien à jouer du banjo. '
+                           'Peu de jeux portent leurs origines artisanales avec autant '
+                           'd’honnêteté.'),
+                          ('h2', 'Prix, plateformes et le chemin du PC à la console'),
+                          ('p',
+                           'Cast n Chill est d’abord sorti sur PC via Steam le 16 juin 2025 pour '
+                           'Windows et Mac à 14,99 $, puis a atteint Nintendo Switch et Nintendo '
+                           'Switch 2 en décembre 2025. Les versions PS5 et Xbox Series X|S lancées '
+                           'le 21 décembre 2026 arrivent donc avec un an et demi de mises à jour '
+                           'déjà incluses, dont la coop locale et la cabane Old Moose. Les '
+                           'boutiques console américaines affichaient le jeu de base à 11,99 $ au '
+                           'lancement, contre 14,99 $, tandis que la version Steam était réduite à '
+                           '9,74 $ pendant les soldes d’hiver Steam jusqu’au 4 janvier 2027. Les '
+                           'prix varient selon les régions, vérifiez votre boutique avant '
+                           'd’acheter. Aucune version PlayStation 4 n’a été annoncée. Pour un jeu '
+                           'avec 16 lieux, plus de 50 poissons, 16 légendaires, de la coop et un '
+                           'mode idle, le prix relève de l’achat impulsif, surtout pendant une '
+                           'semaine où beaucoup de joueurs cherchent quelque chose de doux à '
+                           'partager en famille plutôt qu’une autre campagne exigeante.'),
+                          ('h2', 'Pourquoi les jeux cozy et idle continuent de gagner les fêtes'),
+                          ('p',
+                           'Cast n Chill atterrit au milieu d’une tendance claire. Les jeux cozy, '
+                           'les jeux de tri, les jeux idle et d’autres expériences sans pression '
+                           'ont passé 2026 à grimper dans les classements mobiles et à remplir les '
+                           'portails de navigateur, parce qu’ils s’accordent à la vraie vie : une '
+                           'pause de dix minutes, une soirée fatiguée, un second écran, un enfant '
+                           'qui regarde à côté de vous. Les grosses sorties de décembre demandent '
+                           'des dizaines d’heures et une concentration totale ; un jeu comme '
+                           'celui-ci demande une tasse de thé. Cela ne le rend pas superficiel. Le '
+                           'livre de poissons, les chasses légendaires, la progression '
+                           'd’équipement et la restauration de la cabane donnent des objectifs à '
+                           'long terme, mais le jeu ne vous punit jamais de jouer à votre rythme. '
+                           'Les éditeurs ont remarqué que la relaxation elle-même est désormais '
+                           'une fonctionnalité que les joueurs recherchent activement, aux côtés '
+                           'des jeux en ligne gratuits qu’ils peuvent lancer instantanément. Un '
+                           'jeu de pêche qui peut littéralement jouer tout seul pendant que vous '
+                           'vous reposez est l’aboutissement logique et délicieux de ce '
+                           'basculement, et son arrivée sur PS5 et Xbox montre que la tendance a '
+                           'pleinement atteint le salon.'),
+                          ('h2',
+                           'Pas de console à portée ? Jeux en ligne gratuits pour fans de cozy sur '
+                           'GoPlayNova'),
+                          ('p',
+                           'Si vous lisez ceci sur un téléphone et voulez cette sensation calme et '
+                           'progressive dès maintenant, GoPlayNova héberge une grande bibliothèque '
+                           'de jeux en ligne gratuits qui fonctionnent instantanément dans le '
+                           'navigateur, sans téléchargement ni compte, en anglais, arabe, '
+                           'français, espagnol et portugais. Pour une progression idle avec le '
+                           'sourire, essayez {game:capybara-tycoon|Capybara Tycoon}, où votre '
+                           'empire d’étang continue de grandir même pendant votre absence. Pour '
+                           'une recherche douce dans une ville cozy, '
+                           '{game:hidden-cats-cozy-city|Hidden Cats Cozy City} récompense les yeux '
+                           'patients. Les fans de tri qui aiment la satisfaction du rangement '
+                           'ouvriront {game:fruit-sort|Fruit Sort}, et ceux qui préfèrent un '
+                           'mahjong calme se détendront avec {game:mahjong-garden|Mahjong Garden}. '
+                           'Notre catégorie {cat:puzzle|jeux de puzzle} rassemble bien d’autres '
+                           'favoris sans pression, et la {articles|section articles} suit chaque '
+                           'jour les tendances cozy, idle et navigateur.'),
+                          ('h2', 'Ce qu’il faudra surveiller après le lancement du 21 décembre'),
+                          ('p',
+                           'Trois choses décideront de la portée de Cast n Chill sur console. '
+                           'D’abord, le bouche-à-oreille : les jeux cozy se répandent par captures '
+                           'd’écran, streams laissés tourner des heures et recommandations aux '
+                           'membres de la famille non joueurs, tout ce qui convient parfaitement à '
+                           'ce jeu. Ensuite, si Wombat Brawler continue de l’étendre ; une fiche '
+                           'Steam pour une extension Eastern Winds a été repérée sans date de '
+                           'sortie, suggérant que l’arrière-pays pourrait grandir. Enfin, le '
+                           'prochain projet du studio, Wild n Chill, annoncé en mai 2026 comme un '
+                           'jeu de survie cozy en pleine nature avec coop jusqu’à quatre joueurs, '
+                           'qui pourrait emmener ce public vers une plus grande aventure. Pour '
+                           'l’instant, l’histoire immédiate est simple et bienvenue. Le 21 '
+                           'décembre 2026, les joueurs PS5 et Xbox reçoivent une partie de pêche '
+                           'qu’ils peuvent jouer activement, partager sur le canapé ou laisser '
+                           'tourner pendant qu’ils dorment — et dans un décembre vidéoludique '
+                           'bruyant, cette confiance tranquille pourrait être le lancement le plus '
+                           'audacieux de la semaine.'),
+                          ('h2', 'Questions fréquentes sur Cast n Chill sur PS5 et Xbox'),
+                          ('p',
+                           'Quand Cast n Chill sort-il sur PS5 et Xbox ? Le 21 décembre 2026 pour '
+                           'PlayStation 5 et Xbox Series X|S. La date PlayStation a été annoncée '
+                           'sur le PlayStation Blog le 15 décembre 2026, et les fiches Xbox '
+                           'donnent la même date. Les heures exactes de déblocage peuvent varier '
+                           'selon les régions.'),
+                          ('p',
+                           'Qu’est-ce que le mode Idle dans Cast n Chill ? Le mode Idle laisse le '
+                           'jeu pêcher pour vous pendant que vous regardez, faites autre chose ou '
+                           'dormez. Vous pouvez reprendre la manette et le contrôle à tout moment, '
+                           'sans pénalité pour vous être éloigné.'),
+                          ('p',
+                           'Cast n Chill a-t-il une coop ? Oui, une coop locale à deux joueurs sur '
+                           'la même console sur PS5 et Xbox Series X|S. La coop en ligne n’a pas '
+                           'été décrite dans les fiches console, attendez-vous donc au jeu sur '
+                           'canapé. En solo, vous pouvez emmener un chien qui aboie quand un gros '
+                           'poisson est proche.'),
+                          ('p',
+                           'Combien coûte Cast n Chill ? Les boutiques console américaines '
+                           'l’affichaient à 11,99 $ au lancement, contre 14,99 $. Sur Steam, il '
+                           'coûte normalement 14,99 $ et valait 9,74 $ pendant les soldes d’hiver '
+                           'Steam jusqu’au 4 janvier 2027. Les prix régionaux varient.'),
+                          ('p',
+                           'Combien de contenu contient Cast n Chill ? Les fiches comptent 16 '
+                           'lieux de pêche sur lacs, rivières et eau salée, plus de 50 poissons '
+                           'pour votre livre et 16 prises légendaires, plus les améliorations '
+                           'd’équipement et la cabane Old Moose à acheter et restaurer.')]},
+          'es': {'title': 'Cast n Chill llega a PS5 y Xbox el 21 de diciembre: pesca idle, '
+                          'cooperativo en el sofá y un perro',
+                 'excerpt': 'El relajante juego de pesca en pixel art Cast n Chill, del estudio '
+                            'australiano Wombat Brawler, se lanza en PlayStation 5 y Xbox Series '
+                            'X|S el 21 de diciembre de 2026, con cooperativo local para dos, un '
+                            'modo Idle que pesca por ti, 16 lugares, más de 50 peces, 16 capturas '
+                            'legendarias y la cabaña Old Moose para restaurar.',
+                 'seo_title': 'Cast n Chill PS5 y Xbox el 21 dic 2026 — guía de pesca idle | '
+                              'GoPlayNova',
+                 'seo_desc': 'Cast n Chill se lanza en PS5 y Xbox Series X|S el 21 de diciembre de '
+                             '2026. Modo Idle, cooperativo local, el perro, 16 lugares de pesca, '
+                             'peces legendarios, precio, plataformas y juegos gratis online para '
+                             'fans del cozy.',
+                 'body': [('p',
+                           'Cast n Chill, el profundamente relajante juego de pesca en pixel art '
+                           'del estudio australiano Wombat Brawler, llega a PlayStation 5 y Xbox '
+                           'Series X|S el 21 de diciembre de 2026, justo a tiempo para la semana '
+                           'más tranquila del año en los videojuegos. El director Mark White '
+                           'anunció la fecha de PlayStation en el PlayStation Blog el 15 de '
+                           'diciembre, y las fichas de Xbox confirmaron el mismo lanzamiento el 21 '
+                           'de diciembre para Series X|S. No es un ruidoso éxito navideño que '
+                           'compite por tu atención con explosiones y clasificaciones. Es una '
+                           'barca pequeña, un lago en calma, un perro y permiso para no hacer casi '
+                           'nada, y por eso exactamente destaca. Si te gustan los juegos gratis '
+                           'online, los juegos cozy y los juegos idle que dejas funcionando '
+                           'mientras la vida sigue a su alrededor, Cast n Chill puede ser el '
+                           'lanzamiento de consola más interesante de esta semana de Navidad.'),
+                          ('h2', '¿Qué es Cast n Chill y dónde transcurre?'),
+                          ('p',
+                           'Wombat Brawler describe Cast n Chill como un juego de pesca '
+                           'profundamente relajante ambientado en el interior de Canadá y Alaska. '
+                           'Tomas una barca pequeña por lagos, ríos y agua salada, lanzas tu línea '
+                           'y esperas la picada. El ciclo es deliberadamente suave: atrapa peces, '
+                           'vende tu captura, invierte el dinero en mejores cañas, carretes y '
+                           'señuelos, y luego ve a por peces más grandes, incluidas las capturas '
+                           'legendarias realmente enormes alrededor de las que se construyen las '
+                           'historias locales. A medida que descubres nuevos lugares de pesca, '
+                           'nuevas especies se unen a tu libro de peces, dando a los completistas '
+                           'un objetivo de colección tranquilo, sin temporizadores ni estados de '
+                           'fracaso. Ahorra lo suficiente y podrás comprar tu propio refugio de '
+                           'pesca, la cabaña Old Moose, y restaurarla como base a largo plazo. Las '
+                           'fichas de las tiendas cuentan 16 lugares de pesca tranquilos, más de '
+                           '50 peces para registrar y 16 peces legendarios, contenido de sobra '
+                           'para un juego diseñado para jugarse despacio, en visitas cortas o '
+                           'largas tardes perezosas.'),
+                          ('h2', 'Modo Idle: el juego que pesca mientras duermes'),
+                          ('p',
+                           'La función que separa a Cast n Chill de un simulador de pesca '
+                           'convencional es el modo Idle, llamado modo Pasivo en algunas fichas. '
+                           'Actívalo y el juego lanza y recoge solo mientras miras, sigues con tu '
+                           'día, trabajas, lees o incluso duermes unas horas. Toma el mando en '
+                           'cualquier momento y vuelves a pescar activamente; no hay castigo por '
+                           'alejarte ni presión por rendir. En PC el juego se convirtió en un '
+                           'querido compañero de segunda pantalla, y esa idea se traslada de '
+                           'maravilla al televisor: un lago vivo en pixel art en un rincón de tu '
+                           'salón durante las fiestas, llenando en silencio tu libro de peces. El '
+                           'diseño idle es una de las tendencias más fuertes del juego moderno, '
+                           'desde los juegos idle móviles hasta los clickers de navegador, porque '
+                           'respeta el tiempo del jugador en lugar de exigirlo todo. Cast n Chill '
+                           'aplica esa filosofía a una salida de pesca en consola, y el resultado '
+                           'se siente nuevo y obvio a la vez, como una idea que siempre debió '
+                           'existir.'),
+                          ('h2',
+                           'Cooperativo en el sofá, un perro servicial y jugar juntos despacio'),
+                          ('p',
+                           'Ambas versiones nuevas de consola admiten cooperativo local para dos '
+                           'jugadores en la misma consola. Podéis pescar uno al lado del otro '
+                           'desde la misma barca, comparar capturas o trabajar juntos hacia '
+                           'vuestra próxima mejora de equipo, lo que convierte a Cast n Chill en '
+                           'un raro juego navideño que un padre y su hijo, dos parejas o dos '
+                           'amigos de niveles muy distintos pueden compartir sin frustración. Ni '
+                           'la publicación del PlayStation Blog ni las fichas de consola describen '
+                           'cooperativo online, así que planea compañía de sofá en lugar de '
+                           'emparejamiento. En solitario, puedes llevar un perro, y el perro ladra '
+                           'cuando un pez grande está cerca, un pequeño y encantador sistema de '
+                           'aviso que encaja con la calidez del juego. El arte también ayuda: '
+                           'Rose, artista principal de entornos, procedente de Canadá y que pasa '
+                           'su tiempo libre acampando y pintando en la naturaleza, dio forma al '
+                           'aspecto del interior, mientras la música viene de Greg, conocido como '
+                           'Space Banjo, que suele estar en el bosque con su perro tocando el '
+                           'banjo. Pocos juegos llevan sus orígenes artesanales con tanta '
+                           'honestidad.'),
+                          ('h2', 'Precio, plataformas y el camino del PC a la consola'),
+                          ('p',
+                           'Cast n Chill se lanzó primero en PC a través de Steam el 16 de junio '
+                           'de 2025 para Windows y Mac por 14,99 dólares, y luego llegó a Nintendo '
+                           'Switch y Nintendo Switch 2 en diciembre de 2025. Las versiones de PS5 '
+                           'y Xbox Series X|S que se lanzan el 21 de diciembre de 2026 llegan por '
+                           'tanto con un año y medio de actualizaciones ya incluidas, entre ellas '
+                           'el cooperativo local y la cabaña Old Moose. Las tiendas de consola de '
+                           'Estados Unidos listaron el juego base a 11,99 dólares en el '
+                           'lanzamiento, rebajado desde 14,99, mientras la versión de Steam estaba '
+                           'a 9,74 dólares en las rebajas de invierno de Steam hasta el 4 de enero '
+                           'de 2027. Los precios varían por región, así que consulta tu tienda '
+                           'antes de comprar. No se ha anunciado versión para PlayStation 4. Para '
+                           'un juego con 16 lugares, más de 50 peces, 16 legendarios, cooperativo '
+                           'y modo idle, el precio está en territorio de compra impulsiva, '
+                           'especialmente en una semana en la que muchos jugadores buscan algo '
+                           'suave para compartir en familia en lugar de otra campaña exigente.'),
+                          ('h2', 'Por qué los juegos cozy e idle siguen ganando las fiestas'),
+                          ('p',
+                           'Cast n Chill aterriza en medio de una tendencia clara. Los juegos '
+                           'cozy, los juegos de ordenar, los juegos idle y otras experiencias sin '
+                           'presión han pasado 2026 subiendo en las listas móviles y llenando los '
+                           'portales de navegador, porque encajan con la vida real: un descanso de '
+                           'diez minutos, una noche cansada, una segunda pantalla, un niño mirando '
+                           'a tu lado. Los grandes lanzamientos de diciembre piden decenas de '
+                           'horas y concentración total; un juego como este pide una taza de té. '
+                           'Eso no lo hace superficial. El libro de peces, las cacerías '
+                           'legendarias, la progresión de equipo y la restauración de la cabaña '
+                           'dan objetivos a largo plazo, pero el juego nunca te castiga por jugar '
+                           'a tu ritmo. Los editores han notado que la relajación en sí es ahora '
+                           'una función que los jugadores buscan activamente, junto a juegos '
+                           'gratis online que pueden empezar al instante. Un juego de pesca que '
+                           'literalmente puede jugar solo mientras descansas es el desenlace '
+                           'lógico y delicioso de ese cambio, y su llegada a PS5 y Xbox muestra '
+                           'que la tendencia ha alcanzado por completo el salón.'),
+                          ('h2',
+                           '¿Sin consola cerca? Juegos gratis online para fans del cozy en '
+                           'GoPlayNova'),
+                          ('p',
+                           'Si lees esto en un teléfono y quieres esa sensación tranquila y '
+                           'progresiva ahora mismo, GoPlayNova alberga una gran biblioteca de '
+                           'juegos gratis online que funcionan al instante en el navegador, sin '
+                           'descarga ni cuenta, en inglés, árabe, francés, español y portugués. '
+                           'Para progresión idle con una sonrisa, prueba '
+                           '{game:capybara-tycoon|Capybara Tycoon}, donde tu imperio del estanque '
+                           'sigue creciendo incluso mientras no estás. Para buscar con calma en '
+                           'una ciudad cozy, {game:hidden-cats-cozy-city|Hidden Cats Cozy City} '
+                           'recompensa los ojos pacientes. Los fans de ordenar que aman la '
+                           'satisfacción del orden deberían abrir {game:fruit-sort|Fruit Sort}, y '
+                           'quien prefiera emparejar fichas con calma puede relajarse con '
+                           '{game:mahjong-garden|Mahjong Garden}. Nuestra categoría de '
+                           '{cat:puzzle|juegos de puzles} reúne muchos más favoritos sin presión, '
+                           'y la {articles|sección de artículos} sigue cada día las tendencias '
+                           'cozy, idle y de navegador.'),
+                          ('h2', 'Qué vigilar después del lanzamiento del 21 de diciembre'),
+                          ('p',
+                           'Tres cosas decidirán hasta dónde llega Cast n Chill en consola. '
+                           'Primero, el boca a boca: los juegos cozy se propagan por capturas de '
+                           'pantalla, directos dejados funcionando durante horas y recomendaciones '
+                           'a familiares no jugadores, todo lo cual encaja perfectamente con este '
+                           'juego. Segundo, si Wombat Brawler sigue expandiéndolo; se ha visto una '
+                           'ficha de Steam para una expansión Eastern Winds sin fecha de '
+                           'lanzamiento, lo que sugiere que el interior podría crecer. Tercero, el '
+                           'próximo proyecto del estudio, Wild n Chill, anunciado en mayo de 2026 '
+                           'como un juego cozy de supervivencia en la naturaleza con cooperativo '
+                           'de hasta cuatro jugadores, que podría llevar a este público a una '
+                           'aventura mayor. Por ahora, la historia inmediata es simple y '
+                           'bienvenida. El 21 de diciembre de 2026, los jugadores de PS5 y Xbox '
+                           'reciben una salida de pesca que pueden jugar activamente, compartir en '
+                           'el sofá o dejar funcionando mientras duermen, y en un diciembre '
+                           'ruidoso esa confianza tranquila podría ser el lanzamiento más atrevido '
+                           'de la semana.'),
+                          ('h2', 'Preguntas frecuentes sobre Cast n Chill en PS5 y Xbox'),
+                          ('p',
+                           '¿Cuándo se lanza Cast n Chill en PS5 y Xbox? El 21 de diciembre de '
+                           '2026 para PlayStation 5 y Xbox Series X|S. La fecha de PlayStation se '
+                           'anunció en el PlayStation Blog el 15 de diciembre de 2026, y las '
+                           'fichas de Xbox dan la misma fecha. Las horas exactas de desbloqueo '
+                           'pueden variar por región.'),
+                          ('p',
+                           '¿Qué es el modo Idle en Cast n Chill? El modo Idle deja que el juego '
+                           'pesque por ti mientras miras, haces otra cosa o duermes. Puedes tomar '
+                           'el mando y retomar el control en cualquier momento, sin castigo por '
+                           'haberte alejado.'),
+                          ('p',
+                           '¿Tiene Cast n Chill cooperativo? Sí, cooperativo local para dos '
+                           'jugadores en la misma consola en PS5 y Xbox Series X|S. El cooperativo '
+                           'online no se ha descrito en las fichas de consola, así que espera '
+                           'juego en el sofá. En solitario puedes llevar un perro que ladra cuando '
+                           'un pez grande está cerca.'),
+                          ('p',
+                           '¿Cuánto cuesta Cast n Chill? Las tiendas de consola de Estados Unidos '
+                           'lo listaron a 11,99 dólares en el lanzamiento, rebajado desde 14,99. '
+                           'En Steam cuesta normalmente 14,99 dólares y estuvo a 9,74 durante las '
+                           'rebajas de invierno de Steam hasta el 4 de enero de 2027. Los precios '
+                           'regionales varían.'),
+                          ('p',
+                           '¿Cuánto contenido tiene Cast n Chill? Las fichas cuentan 16 lugares de '
+                           'pesca en lagos, ríos y agua salada, más de 50 peces para tu libro y 16 '
+                           'capturas legendarias, además de mejoras de equipo y la cabaña Old '
+                           'Moose para comprar y restaurar.')]},
+          'pt': {'title': 'Cast n Chill chega à PS5 e Xbox a 21 de dezembro: pesca idle, '
+                          'cooperativo no sofá e um cão',
+                 'excerpt': 'O relaxante jogo de pesca em pixel art Cast n Chill, do estúdio '
+                            'australiano Wombat Brawler, lança-se na PlayStation 5 e Xbox Series '
+                            'X|S a 21 de dezembro de 2026, com cooperativo local para dois, um '
+                            'modo Idle que pesca por si, 16 locais, mais de 50 peixes, 16 capturas '
+                            'lendárias e a cabana Old Moose para restaurar.',
+                 'seo_title': 'Cast n Chill PS5 e Xbox a 21 dez 2026 — guia de pesca idle | '
+                              'GoPlayNova',
+                 'seo_desc': 'Cast n Chill lança-se na PS5 e Xbox Series X|S a 21 de dezembro de '
+                             '2026. Modo Idle, cooperativo local, o cão, 16 locais de pesca, '
+                             'peixes lendários, preço, plataformas e jogos grátis online para fãs '
+                             'de cozy.',
+                 'body': [('p',
+                           'Cast n Chill, o profundamente relaxante jogo de pesca em pixel art do '
+                           'estúdio australiano Wombat Brawler, chega à PlayStation 5 e Xbox '
+                           'Series X|S a 21 de dezembro de 2026, mesmo a tempo da semana mais '
+                           'calma do ano nos videojogos. O diretor Mark White anunciou a data '
+                           'PlayStation no PlayStation Blog a 15 de dezembro, e as fichas Xbox '
+                           'confirmaram o mesmo lançamento a 21 de dezembro para as Series X|S. '
+                           'Não é um êxito natalício ruidoso a competir pela sua atenção com '
+                           'explosões e classificações. É um barco pequeno, um lago calmo, um cão '
+                           'e permissão para não fazer quase nada — e é exatamente por isso que se '
+                           'destaca. Se gosta de jogos grátis online, jogos cozy e jogos idle que '
+                           'deixa a correr enquanto a vida acontece à volta, Cast n Chill pode ser '
+                           'o lançamento de consola mais interessante desta semana de Natal.'),
+                          ('h2', 'O que é Cast n Chill e onde se passa?'),
+                          ('p',
+                           'A Wombat Brawler descreve Cast n Chill como um jogo de pesca '
+                           'profundamente relaxante passado no interior do Canadá e do Alasca. '
+                           'Leva um barco pequeno por lagos, rios e água salgada, lança a linha e '
+                           'espera pela picada. O ciclo é deliberadamente suave: apanhe peixes, '
+                           'venda a captura, invista o dinheiro em canas, carretos e iscos '
+                           'melhores e depois vá atrás de peixes maiores, incluindo as capturas '
+                           'lendárias realmente enormes à volta das quais se constroem as '
+                           'histórias locais. À medida que descobre novos locais de pesca, novas '
+                           'espécies juntam-se ao seu livro de peixes, dando aos completistas um '
+                           'objetivo de coleção calmo, sem temporizadores nem estados de falha. '
+                           'Poupe o suficiente e poderá comprar o seu próprio refúgio de pesca, a '
+                           'cabana Old Moose, e restaurá-la como base a longo prazo. As fichas das '
+                           'lojas contam 16 locais de pesca tranquilos, mais de 50 peixes para '
+                           'registar e 16 peixes lendários, conteúdo de sobra para um jogo feito '
+                           'para ser jogado devagar, em visitas curtas ou longas noites '
+                           'preguiçosas.'),
+                          ('h2', 'Modo Idle: o jogo que pesca enquanto dorme'),
+                          ('p',
+                           'A funcionalidade que separa Cast n Chill de um simulador de pesca '
+                           'convencional é o modo Idle, chamado modo Passivo em algumas fichas. '
+                           'Ligue-o e o jogo lança e recolhe sozinho enquanto observa, trata do '
+                           'seu dia, trabalha, lê ou até dorme umas horas. Pegue no comando a '
+                           'qualquer momento e volta a pescar ativamente; não há penalização por '
+                           'se afastar nem pressão para render. No PC o jogo tornou-se um '
+                           'companheiro adorado do segundo ecrã, e essa ideia passa '
+                           'maravilhosamente para a televisão: um lago vivo em pixel art num canto '
+                           'da sala durante as festas, a encher em silêncio o seu livro de peixes. '
+                           'O design idle é uma das tendências mais fortes dos jogos modernos, dos '
+                           'jogos idle móveis aos clickers de navegador, porque respeita o tempo '
+                           'do jogador em vez de o exigir todo. Cast n Chill aplica essa filosofia '
+                           'a uma saída de pesca na consola, e o resultado parece novo e óbvio ao '
+                           'mesmo tempo, como uma ideia que sempre devia ter existido.'),
+                          ('h2', 'Cooperativo no sofá, um cão prestável e jogar juntos devagar'),
+                          ('p',
+                           'Ambas as novas versões de consola suportam cooperativo local para dois '
+                           'jogadores na mesma consola. Podem pescar lado a lado do mesmo barco, '
+                           'comparar capturas ou trabalhar juntos para a próxima melhoria de '
+                           'equipamento, o que faz de Cast n Chill um raro jogo de festas que um '
+                           'pai e o filho, dois parceiros ou dois amigos de níveis muito '
+                           'diferentes podem partilhar sem frustração. Nem a publicação do '
+                           'PlayStation Blog nem as fichas de consola descrevem cooperativo '
+                           'online, por isso conte com companhia de sofá em vez de emparelhamento. '
+                           'A solo, pode levar um cão, e o cão ladra quando um peixe grande está '
+                           'perto — um pequeno e encantador sistema de aviso que combina com o '
+                           'calor do jogo. A arte também ajuda: Rose, artista principal de '
+                           'ambientes, vinda do Canadá e que passa o tempo livre a acampar e '
+                           'pintar na natureza, deu forma ao aspeto do interior, enquanto a música '
+                           'vem de Greg, conhecido como Space Banjo, muitas vezes na floresta com '
+                           'o seu cão a tocar banjo. Poucos jogos carregam as suas origens '
+                           'artesanais com tanta honestidade.'),
+                          ('h2', 'Preço, plataformas e o caminho do PC à consola'),
+                          ('p',
+                           'Cast n Chill lançou-se primeiro no PC através do Steam a 16 de junho '
+                           'de 2025 para Windows e Mac por 14,99 dólares, e depois chegou à '
+                           'Nintendo Switch e Nintendo Switch 2 em dezembro de 2025. As versões '
+                           'PS5 e Xbox Series X|S lançadas a 21 de dezembro de 2026 chegam por '
+                           'isso com um ano e meio de atualizações já incluídas, incluindo o '
+                           'cooperativo local e a cabana Old Moose. As lojas de consola dos '
+                           'Estados Unidos listaram o jogo base a 11,99 dólares no lançamento, '
+                           'reduzido de 14,99, enquanto a versão Steam estava a 9,74 dólares nos '
+                           'saldos de inverno do Steam até 4 de janeiro de 2027. Os preços variam '
+                           'por região, por isso consulte a sua loja antes de comprar. Não foi '
+                           'anunciada versão PlayStation 4. Para um jogo com 16 locais, mais de 50 '
+                           'peixes, 16 lendários, cooperativo e modo idle, o preço está em '
+                           'território de compra por impulso, especialmente numa semana em que '
+                           'muitos jogadores procuram algo suave para partilhar em família em vez '
+                           'de outra campanha exigente.'),
+                          ('h2', 'Porque os jogos cozy e idle continuam a ganhar as festas'),
+                          ('p',
+                           'Cast n Chill aterra no meio de uma tendência clara. Os jogos cozy, os '
+                           'jogos de arrumar, os jogos idle e outras experiências sem pressão '
+                           'passaram 2026 a subir nas tabelas móveis e a encher os portais de '
+                           'navegador, porque encaixam na vida real: uma pausa de dez minutos, uma '
+                           'noite cansada, um segundo ecrã, uma criança a ver ao seu lado. Os '
+                           'grandes lançamentos de dezembro pedem dezenas de horas e concentração '
+                           'total; um jogo como este pede uma chávena de chá. Isso não o torna '
+                           'superficial. O livro de peixes, as caçadas lendárias, a progressão de '
+                           'equipamento e o restauro da cabana dão objetivos a longo prazo, mas o '
+                           'jogo nunca o penaliza por jogar ao seu ritmo. As editoras notaram que '
+                           'o relaxamento em si é agora uma funcionalidade que os jogadores '
+                           'procuram ativamente, ao lado de jogos grátis online que podem começar '
+                           'instantaneamente. Um jogo de pesca que literalmente pode jogar sozinho '
+                           'enquanto descansa é o desfecho lógico e delicioso dessa mudança, e a '
+                           'sua chegada à PS5 e Xbox mostra que a tendência alcançou por completo '
+                           'a sala de estar.'),
+                          ('h2',
+                           'Sem consola por perto? Jogos grátis online para fãs de cozy no '
+                           'GoPlayNova'),
+                          ('p',
+                           'Se lê isto num telemóvel e quer essa sensação calma e progressiva já, '
+                           'o GoPlayNova alberga uma grande biblioteca de jogos grátis online que '
+                           'funcionam instantaneamente no navegador, sem download nem conta, em '
+                           'inglês, árabe, francês, espanhol e português. Para progressão idle com '
+                           'um sorriso, experimente {game:capybara-tycoon|Capybara Tycoon}, onde o '
+                           'seu império do lago continua a crescer mesmo enquanto está ausente. '
+                           'Para procurar com calma numa cidade cozy, '
+                           '{game:hidden-cats-cozy-city|Hidden Cats Cozy City} recompensa os olhos '
+                           'pacientes. Os fãs de arrumar que adoram a satisfação da ordem devem '
+                           'abrir {game:fruit-sort|Fruit Sort}, e quem prefere emparelhar peças '
+                           'com calma pode relaxar com {game:mahjong-garden|Mahjong Garden}. A '
+                           'nossa categoria de {cat:puzzle|jogos de quebra-cabeça} reúne muitos '
+                           'mais favoritos sem pressão, e a {articles|secção de artigos} segue '
+                           'todos os dias as tendências cozy, idle e de navegador.'),
+                          ('h2', 'O que vigiar depois do lançamento de 21 de dezembro'),
+                          ('p',
+                           'Três coisas decidirão até onde chega Cast n Chill na consola. '
+                           'Primeiro, o passa-palavra: os jogos cozy espalham-se por capturas de '
+                           'ecrã, transmissões deixadas a correr durante horas e recomendações a '
+                           'familiares não jogadores, tudo o que encaixa perfeitamente neste jogo. '
+                           'Segundo, se a Wombat Brawler continua a expandi-lo; foi vista uma '
+                           'ficha Steam para uma expansão Eastern Winds sem data de lançamento, '
+                           'sugerindo que o interior pode crescer. Terceiro, o próximo projeto do '
+                           'estúdio, Wild n Chill, anunciado em maio de 2026 como um jogo cozy de '
+                           'sobrevivência na natureza com cooperativo até quatro jogadores, que '
+                           'pode levar este público a uma aventura maior. Por agora, a história '
+                           'imediata é simples e bem-vinda. A 21 de dezembro de 2026, os jogadores '
+                           'de PS5 e Xbox recebem uma saída de pesca que podem jogar ativamente, '
+                           'partilhar no sofá ou deixar a correr enquanto dormem — e num dezembro '
+                           'ruidoso, essa confiança tranquila pode ser o lançamento mais ousado da '
+                           'semana.'),
+                          ('h2', 'Perguntas frequentes sobre Cast n Chill na PS5 e Xbox'),
+                          ('p',
+                           'Quando se lança Cast n Chill na PS5 e Xbox? A 21 de dezembro de 2026 '
+                           'para PlayStation 5 e Xbox Series X|S. A data PlayStation foi anunciada '
+                           'no PlayStation Blog a 15 de dezembro de 2026, e as fichas Xbox dão a '
+                           'mesma data. As horas exatas de desbloqueio podem variar por região.'),
+                          ('p',
+                           'O que é o modo Idle em Cast n Chill? O modo Idle deixa o jogo pescar '
+                           'por si enquanto observa, faz outra coisa ou dorme. Pode pegar no '
+                           'comando e retomar o controlo a qualquer momento, sem penalização por '
+                           'se ter afastado.'),
+                          ('p',
+                           'Cast n Chill tem cooperativo? Sim, cooperativo local para dois '
+                           'jogadores na mesma consola na PS5 e Xbox Series X|S. O cooperativo '
+                           'online não foi descrito nas fichas de consola, por isso conte com jogo '
+                           'no sofá. A solo pode levar um cão que ladra quando um peixe grande '
+                           'está perto.'),
+                          ('p',
+                           'Quanto custa Cast n Chill? As lojas de consola dos Estados Unidos '
+                           'listaram-no a 11,99 dólares no lançamento, reduzido de 14,99. No Steam '
+                           'custa normalmente 14,99 dólares e esteve a 9,74 durante os saldos de '
+                           'inverno do Steam até 4 de janeiro de 2027. Os preços regionais '
+                           'variam.'),
+                          ('p',
+                           'Quanto conteúdo tem Cast n Chill? As fichas contam 16 locais de pesca '
+                           'em lagos, rios e água salgada, mais de 50 peixes para o seu livro e 16 '
+                           'capturas lendárias, além de melhorias de equipamento e a cabana Old '
+                           'Moose para comprar e restaurar.')]}}},
 {'slug': 'avatar-legends-tagah-free-december-2026-patch-5',
  'date': '2026-12-21',
  'hero': 'avatar-legends-tagah-airbender-art.webp',
