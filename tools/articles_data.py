@@ -15,7 +15,767 @@
 # Body blocks: ("h2", text) / ("p", text). Inline internal links:
 #   {game:<slug>|<label>}  {cat:<slug>|<label>}  {articles|<label>}
 # Arabic copy is Fusha (owner order). No invented statistics or fake news.
-ARTICLES = [
+ARTICLES = [{'slug': 'hela-of-mice-and-magic-december-2026-cozy-coop-game-pass',
+ 'date': '2026-12-21',
+ 'hero': 'hela-mice-magic-forest-gliding-art.webp',
+ 'hero_kind': 'generated',
+ 'inline': 'hela-mice-magic-forest-stream-photo.webp',
+ 'inline_kind': 'real',
+ 'inline_alt': {'en': 'Real photograph of a mossy green forest with a small stream and waterfall '
+                      'between rocks and tall trees',
+                'ar': 'صورة حقيقية لغابة خضراء مغطاة بالطحالب فيها جدول صغير وشلال بين الصخور '
+                      'والأشجار العالية',
+                'fr': "Photographie réelle d'une forêt verte moussue avec un petit ruisseau et une "
+                      'cascade entre rochers et grands arbres',
+                'es': 'Fotografía real de un bosque verde con musgo, un arroyo y una pequeña '
+                      'cascada entre rocas y árboles altos',
+                'pt': 'Fotografia real de uma floresta verde com musgo, um riacho e uma pequena '
+                      'cascata entre rochas e árvores altas'},
+ 'related': ['hidden-treasure', 'escape-room-mysteries', 'coloring-book-studio', 'fashion-studio'],
+ 'i18n': {'en': {'title': 'Hela: of Mice & Magic Is Out Now: Cozy Co-op, Game Pass and the Shade '
+                          'System Explained',
+                 'excerpt': 'Hela: of Mice & Magic launched on 1 December 2026 on PS5, Xbox Series '
+                            'X|S, Nintendo Switch 2 and PC, day one on Game Pass Ultimate and PC '
+                            'Game Pass. No combat, four-player cross-play co-op and a magical '
+                            'Shade system for solo players — here is the full guide.',
+                 'seo_title': 'Hela: of Mice & Magic Out Now: Game Pass, Co-op, Price, PS5 Xbox '
+                              'Switch 2 PC | GoPlayNova',
+                 'seo_desc': 'Hela: of Mice & Magic launched 1 December 2026: cozy mouse co-op on '
+                             'PS5, Xbox, Switch 2 and PC, day one on Game Pass Ultimate and PC '
+                             'Game Pass, $29.99, four-player cross-play, no combat. Plus free '
+                             'online games.',
+                 'body': [('p',
+                           'December is usually the month of giant shooters and racing games, but '
+                           'one of its warmest launches asks you to do something completely '
+                           'different: be a tiny mouse and heal a forest. Hela: of Mice & Magic '
+                           'launched on 1 December 2026 for PlayStation 5, Xbox Series X|S, '
+                           'Nintendo Switch 2 and PC, and it arrived day one on Xbox Game Pass. '
+                           'There is no combat in this game at all. Instead, you glide over ponds, '
+                           'swing on ropes, gather ingredients and solve physics puzzles with '
+                           'friends — or alone, thanks to a clever magical copy of yourself. If '
+                           'you love cozy adventures between sessions of free online games, this '
+                           'guide explains exactly what Hela is, where to play it, what it costs, '
+                           'how its co-op really works and what early reviews say.'),
+                          ('h2', 'What is Hela: of Mice & Magic?'),
+                          ('p',
+                           'Hela is a cozy 3D open-world adventure from developer Windup, '
+                           'published by Knights Peak. You play one of the mouse familiars of a '
+                           'kind-hearted witch who has protected a Nordic forest, inspired by the '
+                           'landscapes of northern Sweden, for centuries. The witch has fallen ill '
+                           'and can no longer mend everything herself, so her mice must step in: '
+                           'explore the forest, gather ingredients, brew remedies and restore the '
+                           'protective magic that keeps the woods alive. The scale is the charm — '
+                           'a porch is a cliff, a pond is a lake, and a garden becomes a whole '
+                           'kingdom when you are only a few centimetres tall.'),
+                          ('p',
+                           'The most important fact to understand before buying is that Hela has '
+                           'no combat. The developer states this explicitly in its FAQ. Challenge '
+                           'comes from traversal and puzzles: reaching a high ledge, crossing '
+                           'water, holding a switch while something heavy moves, or figuring out '
+                           'how to carry an ingredient home. That makes Hela a genuine family game '
+                           'and a relaxing co-op choice for players who find action games '
+                           'stressful, while still giving puzzle fans plenty to think about. If '
+                           'that gentle exploration mood appeals to you, our '
+                           '{game:hidden-treasure|Hidden Treasure} and the wider '
+                           '{cat:puzzle|puzzle games} collection offer a similar calm in the '
+                           'browser.'),
+                          ('h2', 'Release date, platforms and price'),
+                          ('p',
+                           'Hela: of Mice & Magic released on 1 December 2026 at 10:00 UTC on '
+                           'every platform at once: PlayStation 5, Xbox Series X|S, Nintendo '
+                           'Switch 2 and PC through Steam, the Epic Games Store and the Xbox PC '
+                           'app. A simultaneous launch matters for a co-op game, because nobody '
+                           'has to wait months for their platform while friends play without them. '
+                           'The standard digital edition costs 29.99 US dollars. During the launch '
+                           'window, a 15 percent discount brought it to 25.49 dollars on Steam and '
+                           'the Microsoft Store through 15 December; that introductory offer has '
+                           'now ended, so expect the full price unless a seasonal sale is '
+                           'running.'),
+                          ('p',
+                           'There is also a physical Harmony Edition listed at 39.99 dollars for '
+                           'collectors who prefer a box on the shelf. On Xbox, the game supports '
+                           'Xbox Play Anywhere, meaning one purchase covers both the console and '
+                           'PC versions with shared progress. PlayStation and Switch 2 players buy '
+                           'their own copies, and online play on those systems follows the usual '
+                           'platform rules: PlayStation Plus on PS5 and a Game Pass tier with '
+                           'online multiplayer on Xbox.'),
+                          ('h2', 'Is Hela on Game Pass? Yes — but only two tiers'),
+                          ('p',
+                           'Yes, Hela joined Game Pass on day one, 1 December 2026 — but this is '
+                           'where many players get tripped up. The game is included in Game Pass '
+                           'Ultimate and PC Game Pass, across cloud, Xbox Series X|S and PC. It is '
+                           'not included in the cheaper Game Pass Essential or Game Pass Premium '
+                           'tiers. Microsoft confirmed the tiers in its November Game Pass roundup '
+                           'and again in the December launch update, so if you subscribe to a '
+                           'lower tier and cannot find Hela in your library, that is the reason: '
+                           'you either upgrade, buy the game outright for 29.99 dollars, or wait '
+                           'and hope it rotates into your tier later, which is never guaranteed.'),
+                          ('p',
+                           'For Ultimate and PC subscribers, though, Hela is an easy '
+                           'recommendation to at least try: a full-price-quality cozy adventure '
+                           'included in the subscription from its first day, playable on the cloud '
+                           'if your PC is modest. Day-one Game Pass launches have become a real '
+                           'launch strategy for mid-sized games, giving them a large instant '
+                           'audience and word of mouth that a quiet December release would '
+                           'otherwise struggle to earn.'),
+                          ('h2', 'How co-op works: two on the couch, four online, full cross-play'),
+                          ('p',
+                           'Co-op is the heart of Hela. The entire adventure supports local '
+                           'split-screen for two players on one screen, and online co-op for up to '
+                           'four players with cross-play across every platform — a PC player can '
+                           'join a PS5 host, and a Switch 2 player can explore with Xbox friends. '
+                           'You can even mix the two: two friends on one couch teaming up with two '
+                           'more online, with a maximum of two players per device. On PC, '
+                           'split-screen does not even require two controllers, since one player '
+                           'can use keyboard and mouse while the second uses a gamepad.'),
+                          ('p',
+                           'Cooperation is physical and playful rather than menu-driven. Mice can '
+                           'grab onto each other while gliding to form chains through the air, '
+                           'stretch a rope between two airborne teammates and try to walk the '
+                           'tightrope, or lift a partner with the Froggy backpack and glide across '
+                           'a gap together. Because the puzzles are built around bodies, ropes and '
+                           'momentum, four mice together create joyful chaos: plans fail in funny '
+                           'ways, rescues happen by accident, and a simple ingredient run becomes '
+                           'a small expedition. That is exactly the kind of co-op that works for '
+                           'families and mixed-skill groups, since nobody needs fast aim — only '
+                           'patience and a sense of humour.'),
+                          ('h2', 'The Froggy backpack and the Shade System: how solo play works'),
+                          ('p',
+                           'Your main tool is Froggy, a magical frog-shaped backpack that lets '
+                           'your mouse leap, glide, swing from ropes, collect items and solve '
+                           'puzzles. Gaps that look impossible from the ground usually have a '
+                           'hook, branch or ledge above them, and learning to read the forest '
+                           'vertically is the core skill of the game. Froggy turns a tiny mouse '
+                           'into a surprisingly capable explorer, and mastering the glide is where '
+                           'much of the pleasure lives.'),
+                          ('p',
+                           'The harder design problem is solo play: how do you solve puzzles built '
+                           "for several mice when you are alone? Windup's answer is the Shade "
+                           'System. You can summon magical copies of your mouse — Shades — that '
+                           'repeat the action you were performing when you cast them, whether that '
+                           'means holding down a switch, anchoring a rope or gliding in place. The '
+                           'puzzles do not shrink or simplify for one player; instead, you '
+                           'choreograph your own team. Better still, Shades are not disabled in '
+                           'multiplayer, so co-op groups can summon them too and build even more '
+                           'elaborate chain reactions. It is an elegant solution, and early '
+                           'reviewers singled it out as the feature that makes solo Hela genuinely '
+                           'viable rather than a compromised version of the co-op game.'),
+                          ('h2', 'What early reviews say'),
+                          ('p',
+                           'The first wave of reviews landed warm. Hela sits at around 76 on '
+                           'Metacritic, with a cluster of scores around 8 out of 10 praising the '
+                           'same things: a gentle, charming co-op adventure that is easy to love, '
+                           'a beautiful forest, and the Shade System. The criticisms are '
+                           'consistent too — a few rough physics edges, most noticeable when '
+                           'playing solo, where an awkward rope or a stubborn object cannot be '
+                           'laughed off with friends. That pattern is worth knowing before you '
+                           'buy: Hela is at its best with at least one partner, good solo thanks '
+                           'to Shades, and aimed squarely at players who want warmth rather than '
+                           'difficulty. If you need combat, boss fights or competitive tension, '
+                           'this is not your game, and the developers never pretended otherwise.'),
+                          ('h2', 'Why cozy co-op keeps winning December'),
+                          ('p',
+                           "Hela's launch fits a clear trend. Cozy games — farming, sorting, "
+                           'decorating, gentle exploration — have grown from a niche into one of '
+                           'the most reliable categories in the industry, and December, with '
+                           'families at home and holiday breaks, is their natural season. A game '
+                           'with no combat, full cross-play and a subscription launch removes '
+                           'almost every barrier: no skill gap, no platform divide, no extra '
+                           'purchase for Game Pass Ultimate households. Publishers have noticed '
+                           'that the audience for kindness is enormous and underserved by '
+                           'traditional blockbuster releases. You can follow this and other '
+                           'December trends in our {articles|articles section}, and sample the '
+                           'cozy mood for free right here on GoPlayNova, where more than 120 free '
+                           'online games run instantly in your browser in five languages.'),
+                          ('h2', 'FAQ: Hela: of Mice & Magic'),
+                          ('p',
+                           'When did Hela: of Mice & Magic release, and on which platforms? On 1 '
+                           'December 2026 for PlayStation 5, Xbox Series X|S, Nintendo Switch 2 '
+                           'and PC via Steam, the Epic Games Store and the Xbox PC app.'),
+                          ('p',
+                           'Is Hela on Game Pass? Yes, day one in Game Pass Ultimate and PC Game '
+                           'Pass, including cloud play. It is not included in Game Pass Essential '
+                           'or Premium.'),
+                          ('p',
+                           'How many players can play Hela together? Two players in local '
+                           'split-screen, up to four online with cross-play across all platforms, '
+                           'and you can mix local and online players up to the four-player cap. '
+                           'The full game is also playable solo using the Shade System.'),
+                          ('p',
+                           'Does Hela have combat? No. There is no fighting at all; the challenge '
+                           'comes from exploration, traversal with the Froggy backpack and physics '
+                           'puzzles while you gather ingredients and heal the forest.'),
+                          ('p',
+                           'How much does Hela cost? The standard digital edition is 29.99 US '
+                           'dollars, with a physical Harmony Edition at 39.99 dollars. A 15 '
+                           'percent launch discount to 25.49 dollars ran through 15 December 2026 '
+                           'and has ended.')]},
+          'ar': {'title': 'لعبة Hela: of Mice & Magic متاحة الآن: تعاون دافئ وGame Pass ونظام '
+                          'الظلال',
+                 'excerpt': 'صدرت Hela: of Mice & Magic في 1 ديسمبر 2026 على PS5 وXbox Series X|S '
+                            'وNintendo Switch 2 والحاسوب، ومن اليوم الأول في Game Pass Ultimate '
+                            'وPC Game Pass. بلا قتال، وتعاون لأربعة لاعبين عبر المنصات، ونظام ظلال '
+                            'سحري للاعب الفردي — إليك الدليل الكامل.',
+                 'seo_title': 'Hela: of Mice & Magic متاحة الآن: Game Pass والتعاون والسعر وPS5 '
+                              'وXbox وSwitch 2 | GoPlayNova',
+                 'seo_desc': 'صدرت Hela: of Mice & Magic في 1 ديسمبر 2026: مغامرة فئران تعاونية '
+                             'دافئة على PS5 وXbox وSwitch 2 والحاسوب، من اليوم الأول في Game Pass '
+                             'Ultimate وPC Game Pass، بسعر 29.99 دولارا، تعاون أربعة لاعبين وبلا '
+                             'قتال، مع ألعاب أونلاين مجانية.',
+                 'body': [('p',
+                           'شهر ديسمبر هو عادة شهر ألعاب التصويب العملاقة وسباقات السيارات، لكن '
+                           'أحد أدفأ إصداراته يطلب منك شيئا مختلفا تماما: أن تكون فأرا صغيرا وتشفي '
+                           'غابة. صدرت لعبة Hela: of Mice & Magic في 1 ديسمبر 2026 على PlayStation '
+                           '5 وXbox Series X|S وNintendo Switch 2 والحاسوب، ووصلت من يومها الأول '
+                           'إلى Xbox Game Pass. لا يوجد في هذه اللعبة أي قتال على الإطلاق. بدلا من '
+                           'ذلك، تنزلق فوق البرك وتتأرجح على الحبال وتجمع المكونات وتحل ألغاز '
+                           'الفيزياء مع الأصدقاء، أو وحدك بفضل نسخة سحرية ذكية منك. إذا كنت تحب '
+                           'المغامرات الدافئة بين جلسات ألعاب أونلاين مجانية، فهذا الدليل يشرح ما '
+                           'هي Hela بالضبط، وأين تلعبها، وكم تكلف، وكيف يعمل تعاونها فعلا، وماذا '
+                           'تقول المراجعات الأولى.'),
+                          ('h2', 'ما هي لعبة Hela: of Mice & Magic؟'),
+                          ('p',
+                           'لعبة Hela مغامرة ثلاثية الأبعاد دافئة في عالم مفتوح من تطوير Windup '
+                           'ونشر Knights Peak. تلعب دور أحد فئران ساحرة طيبة القلب حمت غابة شمالية '
+                           'مستوحاة من مناظر شمال السويد لقرون. مرضت الساحرة ولم تعد قادرة على '
+                           'إصلاح كل شيء بنفسها، فعلى فئرانها التدخل: استكشاف الغابة وجمع المكونات '
+                           'وتحضير العلاجات واستعادة السحر الحامي الذي يبقي الغابة حية. الحجم هو '
+                           'سر السحر هنا: الشرفة جرف، والبركة بحيرة، والحديقة مملكة كاملة عندما لا '
+                           'يتجاوز طولك بضعة سنتيمترات.'),
+                          ('p',
+                           'أهم حقيقة يجب فهمها قبل الشراء هي أن Hela بلا قتال. يصرح المطور بذلك '
+                           'بوضوح في أسئلته الشائعة. التحدي يأتي من التنقل والألغاز: بلوغ حافة '
+                           'عالية، أو عبور الماء، أو تثبيت مفتاح بينما يتحرك شيء ثقيل، أو اكتشاف '
+                           'كيفية حمل مكوّن إلى البيت. هذا يجعل Hela لعبة عائلية حقيقية وخيارا '
+                           'تعاونيا مريحا لمن يجد ألعاب الحركة مرهقة، مع بقاء متعة التفكير حاضرة '
+                           'لمحبي الألغاز. وإذا أعجبك هذا المزاج الهادئ في الاستكشاف، فستجد هدوءا '
+                           'مشابها في {game:hidden-treasure|Hidden Treasure} وفي مجموعة '
+                           '{cat:puzzle|ألعاب الألغاز} الأوسع في المتصفح.'),
+                          ('h2', 'تاريخ الإصدار والمنصات والسعر'),
+                          ('p',
+                           'صدرت Hela: of Mice & Magic في 1 ديسمبر 2026 عند الساعة العاشرة صباحا '
+                           'بتوقيت غرينتش على جميع المنصات دفعة واحدة: PlayStation 5 وXbox Series '
+                           'X|S وNintendo Switch 2 والحاسوب عبر Steam وEpic Games Store وتطبيق '
+                           'Xbox للحاسوب. الإصدار المتزامن مهم للعبة تعاونية، لأن لا أحد ينتظر '
+                           'شهورا حتى تصل منصته بينما يلعب أصدقاؤه من دونه. النسخة الرقمية '
+                           'القياسية بسعر 29.99 دولارا أمريكيا. وخلال فترة الإطلاق، خفّض خصم بنسبة '
+                           '15 في المئة السعر إلى 25.49 دولارا على Steam ومتجر Microsoft حتى 15 '
+                           'ديسمبر؛ وقد انتهى ذلك العرض الافتتاحي الآن، فتوقع السعر الكامل ما لم '
+                           'تكن هناك تخفيضات موسمية جارية.'),
+                          ('p',
+                           'توجد أيضا نسخة فيزيائية باسم Harmony Edition بسعر 39.99 دولارا لهواة '
+                           'الجمع الذين يفضلون علبة على الرف. على Xbox تدعم اللعبة خاصية Xbox Play '
+                           'Anywhere، أي أن شراء واحدا يغطي نسختي الجهاز والحاسوب مع تقدم مشترك. '
+                           'أما لاعبو PlayStation وSwitch 2 فيشترون نسخهم الخاصة، ويخضع اللعب عبر '
+                           'الإنترنت على تلك الأنظمة للقواعد المعتادة: اشتراك PlayStation Plus على '
+                           'PS5 وباقة Game Pass تتضمن اللعب الجماعي عبر الإنترنت على Xbox.'),
+                          ('h2', 'هل Hela موجودة في Game Pass؟ نعم، لكن في باقتين فقط'),
+                          ('p',
+                           'نعم، انضمت Hela إلى Game Pass من يومها الأول، 1 ديسمبر 2026، لكن هنا '
+                           'يقع كثير من اللاعبين في الحيرة. اللعبة مشمولة في Game Pass Ultimate '
+                           'وPC Game Pass، عبر السحابة وXbox Series X|S والحاسوب. وهي غير مشمولة '
+                           'في باقتي Game Pass Essential وGame Pass Premium الأرخص. أكدت Microsoft '
+                           'الباقات في ملخص Game Pass لشهر نوفمبر ثم مجددا في تحديث الإطلاق في '
+                           'ديسمبر، فإذا كنت مشتركا في باقة أدنى ولم تجد Hela في مكتبتك، فهذا هو '
+                           'السبب: إما الترقية، أو شراء اللعبة مباشرة بسعر 29.99 دولارا، أو '
+                           'الانتظار على أمل انتقالها إلى باقتك لاحقا، وهو أمر غير مضمون أبدا.'),
+                          ('p',
+                           'أما مشتركو Ultimate وPC فتوصية تجربة Hela سهلة عليهم: مغامرة دافئة '
+                           'بجودة سعر كامل مشمولة في الاشتراك منذ يومها الأول، وقابلة للعب سحابيا '
+                           'إذا كان حاسوبك متواضعا. أصبحت إصدارات اليوم الأول في Game Pass '
+                           'استراتيجية إطلاق حقيقية للألعاب المتوسطة الحجم، إذ تمنحها جمهورا فوريا '
+                           'كبيرا وانتشارا بالكلام يصعب على إصدار هادئ في ديسمبر تحقيقه بغير ذلك.'),
+                          ('h2',
+                           'كيف يعمل التعاون: اثنان على الأريكة وأربعة عبر الإنترنت ولعب مشترك '
+                           'كامل'),
+                          ('p',
+                           'التعاون هو قلب Hela. تدعم المغامرة كاملة الشاشة المنقسمة محليا للاعبين '
+                           'اثنين على شاشة واحدة، والتعاون عبر الإنترنت لأربعة لاعبين كحد أقصى مع '
+                           'لعب مشترك عبر جميع المنصات: لاعب الحاسوب ينضم إلى مضيف على PS5، ولاعب '
+                           'Switch 2 يستكشف مع أصدقاء على Xbox. بل يمكنك المزج بين النمطين: صديقان '
+                           'على أريكة واحدة يتعاونان مع اثنين آخرين عبر الإنترنت، بحد أقصى لاعبان '
+                           'لكل جهاز. وعلى الحاسوب لا تتطلب الشاشة المنقسمة حتى وحدتي تحكم، إذ '
+                           'يستعمل لاعب لوحة المفاتيح والفأرة بينما يستعمل الثاني وحدة تحكم.'),
+                          ('p',
+                           'التعاون هنا جسدي ومرح لا قائم على القوائم. تستطيع الفئران الإمساك '
+                           'ببعضها أثناء الانزلاق لتكوين سلاسل في الهواء، أو شد حبل بين زميلين '
+                           'محلقين ومحاولة المشي على الحبل المشدود، أو رفع شريك بحقيبة Froggy '
+                           'والانزلاق عبر فجوة معا. ولأن الألغاز مبنية على الأجسام والحبال والزخم، '
+                           'تخلق أربعة فئران معا فوضى مبهجة: تفشل الخطط بطرق مضحكة، وتحدث عمليات '
+                           'إنقاذ بالصدفة، وتتحول رحلة جمع مكوّن بسيطة إلى بعثة صغيرة. هذا هو نوع '
+                           'التعاون الذي ينجح مع العائلات والمجموعات متفاوتة المهارة، لأن لا أحد '
+                           'يحتاج إلى تصويب سريع، بل إلى الصبر وروح الدعابة فقط.'),
+                          ('h2', 'حقيبة Froggy ونظام الظلال: كيف يعمل اللعب الفردي؟'),
+                          ('p',
+                           'أداتك الرئيسية هي Froggy، حقيبة ظهر سحرية على شكل ضفدع تتيح لفأرك '
+                           'القفز والانزلاق والتأرجح على الحبال وجمع الأشياء وحل الألغاز. الفجوات '
+                           'التي تبدو مستحيلة من الأرض غالبا ما يكون فوقها خطاف أو غصن أو حافة، '
+                           'وتعلم قراءة الغابة عموديا هو المهارة الأساسية في اللعبة. تحوّل Froggy '
+                           'فأرا صغيرا إلى مستكشف قادر بشكل مفاجئ، وإتقان الانزلاق هو موضع كثير من '
+                           'المتعة.'),
+                          ('p',
+                           'المشكلة التصميمية الأصعب هي اللعب الفردي: كيف تحل ألغازا مبنية لعدة '
+                           'فئران وأنت وحدك؟ جواب Windup هو نظام الظلال. تستطيع استدعاء نسخ سحرية '
+                           'من فأرك، هي الظلال، تكرر الفعل الذي كنت تقوم به عند استدعائها، سواء '
+                           'كان تثبيت مفتاح أو تثبيت حبل أو الانزلاق في المكان. الألغاز لا تصغر '
+                           'ولا تتبسط للاعب واحد؛ بل أنت من يقود فريقك بنفسك. والأفضل أن الظلال لا '
+                           'تتعطل في اللعب الجماعي، فتستطيع المجموعات التعاونية استدعاءها أيضا '
+                           'وبناء تفاعلات متسلسلة أكثر تعقيدا. إنه حل أنيق، وأشارت إليه المراجعات '
+                           'الأولى بوصفه الميزة التي تجعل لعب Hela فرديا قابلا للحياة فعلا لا نسخة '
+                           'منقوصة من اللعبة التعاونية.'),
+                          ('h2', 'ماذا تقول المراجعات الأولى؟'),
+                          ('p',
+                           'جاءت موجة المراجعات الأولى دافئة. تقف Hela عند نحو 76 على Metacritic، '
+                           'مع مجموعة درجات حول 8 من 10 تمدح الأشياء نفسها: مغامرة تعاونية لطيفة '
+                           'وساحرة يسهل حبها، وغابة جميلة، ونظام الظلال. والانتقادات متسقة أيضا: '
+                           'بعض الحواف الخشنة في الفيزياء، تظهر أكثر عند اللعب الفردي حيث لا يمكن '
+                           'الضحك على حبل عنيد مع الأصدقاء. هذا النمط جدير بالمعرفة قبل الشراء: '
+                           'Hela في أفضل حالاتها مع شريك واحد على الأقل، وجيدة فرديا بفضل الظلال، '
+                           'وموجهة بوضوح إلى من يريد الدفء لا الصعوبة. إذا كنت تحتاج إلى قتال أو '
+                           'معارك زعماء أو توتر تنافسي، فهذه ليست لعبتك، ولم يدّع المطورون غير ذلك '
+                           'أبدا.'),
+                          ('h2', 'لماذا يواصل التعاون الدافئ الفوز في ديسمبر؟'),
+                          ('p',
+                           'ينسجم إصدار Hela مع اتجاه واضح. نمت الألعاب الدافئة، من الزراعة والفرز '
+                           'والتزيين والاستكشاف اللطيف، من تخصص ضيق إلى واحدة من أكثر الفئات '
+                           'موثوقية في الصناعة، وديسمبر، مع العائلات في البيوت وعطل الأعياد، هو '
+                           'موسمها الطبيعي. لعبة بلا قتال ولعب مشترك كامل وإصدار عبر الاشتراك تزيل '
+                           'تقريبا كل حاجز: لا فجوة مهارة، ولا انقسام منصات، ولا شراء إضافي لأسر '
+                           'Game Pass Ultimate. لقد لاحظ الناشرون أن جمهور اللطف هائل ولا تخدمه '
+                           'الإصدارات الضخمة التقليدية بما يكفي. يمكنك متابعة هذا الاتجاه وغيره من '
+                           'اتجاهات ديسمبر في {articles|قسم المقالات}، وتذوق المزاج الدافئ مجانا '
+                           'هنا في GoPlayNova، حيث تعمل أكثر من 120 لعبة أونلاين مجانية فورا في '
+                           'متصفحك بخمس لغات.'),
+                          ('h2', 'أسئلة شائعة حول Hela: of Mice & Magic'),
+                          ('p',
+                           'متى صدرت Hela: of Mice & Magic وعلى أي منصات؟ في 1 ديسمبر 2026 على '
+                           'PlayStation 5 وXbox Series X|S وNintendo Switch 2 والحاسوب عبر Steam '
+                           'وEpic Games Store وتطبيق Xbox للحاسوب.'),
+                          ('p',
+                           'هل Hela موجودة في Game Pass؟ نعم، من اليوم الأول في Game Pass Ultimate '
+                           'وPC Game Pass، بما في ذلك اللعب السحابي. وهي غير مشمولة في Game Pass '
+                           'Essential أو Premium.'),
+                          ('p',
+                           'كم لاعبا يستطيعون لعب Hela معا؟ لاعبان في الشاشة المنقسمة محليا، وحتى '
+                           'أربعة عبر الإنترنت مع لعب مشترك عبر جميع المنصات، ويمكن المزج بين '
+                           'المحلي وعبر الإنترنت حتى حد أربعة لاعبين. واللعبة كاملة قابلة للعب '
+                           'فرديا باستعمال نظام الظلال.'),
+                          ('p',
+                           'هل في Hela قتال؟ لا. لا يوجد أي قتال على الإطلاق؛ التحدي يأتي من '
+                           'الاستكشاف والتنقل بحقيبة Froggy وألغاز الفيزياء أثناء جمع المكونات '
+                           'وشفاء الغابة.'),
+                          ('p',
+                           'كم تكلف Hela؟ النسخة الرقمية القياسية بسعر 29.99 دولارا أمريكيا، '
+                           'والنسخة الفيزيائية Harmony Edition بسعر 39.99 دولارا. وقد جرى خصم '
+                           'إطلاق بنسبة 15 في المئة إلى 25.49 دولارا حتى 15 ديسمبر 2026 وانتهى.')]},
+          'fr': {'title': 'Hela: of Mice & Magic : la douce aventure coopérative des souris est '
+                          'sortie',
+                 'excerpt': 'Sorti le 1er décembre 2026, Hela: of Mice & Magic vous glisse dans la '
+                            'peau d’une petite souris familière d’une sorcière malade. '
+                            'Exploration, énigmes physiques, aucune bagarre et coopération jusqu’à '
+                            'quatre : voici ce qu’il faut savoir.',
+                 'seo_title': 'Hela: of Mice & Magic : sortie, prix, Game Pass et coop',
+                 'seo_desc': 'Hela: of Mice & Magic est sorti le 1er décembre 2026 sur PS5, Xbox '
+                             'Series, Switch 2 et PC. Prix, Game Pass, coopération à quatre et '
+                             'premiers avis : le guide complet.',
+                 'body': [('p',
+                           'Certains jeux cherchent à impressionner par le bruit, d’autres '
+                           'préfèrent vous prendre par la patte. Hela: of Mice & Magic, lancé le '
+                           '1er décembre 2026, appartient à la seconde famille. Développé par '
+                           'Windup et publié par Knights Peak, ce jeu d’aventure 3D tout en '
+                           'douceur vous confie une mission simple : aider une gentille sorcière '
+                           'tombée malade, en incarnant sa petite souris familière. Pas d’épée ni '
+                           'de monstres à terrasser : juste une forêt immense à hauteur de museau, '
+                           'des ingrédients à récolter et des remèdes à préparer.'),
+                          ('p',
+                           'Le jeu est disponible sur PlayStation 5, Xbox Series X|S, Nintendo '
+                           'Switch 2 et PC, via Steam, l’Epic Games Store et l’application Xbox. '
+                           'Dès le premier jour, il a rejoint le Game Pass Ultimate et le PC Game '
+                           'Pass, avec le cloud pour les abonnés concernés, mais pas les formules '
+                           'Essential ni Premium. Un lancement généreux, donc, pour les curieux '
+                           'comme pour les collectionneurs.'),
+                          ('h2', 'Une souris, une sorcière malade et une forêt du Nord'),
+                          ('p',
+                           'L’histoire tient en quelques mots, et c’est sa force. Votre sorcière, '
+                           'habituée à soigner les habitants des environs, ne peut plus quitter '
+                           'son lit. À vous, sa fidèle souris, de parcourir la forêt pour '
+                           'rassembler de quoi concocter les remèdes qui la remettront sur pied. '
+                           'Chaque excursion devient un petit voyage : traverser un ruisseau '
+                           'devenu fleuve à votre échelle, ou pousser une pomme de pin plus grosse '
+                           'que vous.'),
+                          ('p',
+                           'Le décor s’inspire des forêts nordiques, et plus précisément du nord '
+                           'de la Suède : lumière pâle, conifères élancés, mousses épaisses et '
+                           'calme un peu mélancolique des contes scandinaves. À hauteur de souris, '
+                           'un champignon devient un parasol, une feuille tombée une voile et une '
+                           'flaque un lac. Ce changement d’échelle rend l’exploration familière et '
+                           'merveilleuse à la fois.'),
+                          ('h2', 'Explorer, récolter et résoudre, sans jamais combattre'),
+                          ('p',
+                           'Point essentiel avant d’acheter : Hela ne contient aucun combat. '
+                           'Personne ne vous attaque, et vous n’attaquez personne. La progression '
+                           'repose sur l’observation, les déplacements et des énigmes fondées sur '
+                           'la physique : faire rouler des objets, créer des contrepoids, tendre '
+                           'des cordes, empiler ce qui traîne ou utiliser le vent et l’eau. Les '
+                           'solutions ne sont pas toujours uniques, ce qui laisse une vraie place '
+                           'à l’expérimentation.'),
+                          ('p',
+                           'Cette approche plaira à ceux qui aiment prendre leur temps, mais '
+                           'demande un peu de patience : la physique peut se montrer capricieuse, '
+                           'un objet glisse, une pile s’effondre, et il faut recommencer '
+                           'autrement. Le jeu reste toutefois bienveillant et punit peu l’échec. '
+                           'Si vous aimez cette réflexion tranquille, essayez aussi nos '
+                           '{cat:puzzle|jeux de réflexion et d’énigmes} entre deux balades en '
+                           'forêt.'),
+                          ('h2',
+                           'Froggy sur le dos et le système Shade pour ne jamais rester bloqué'),
+                          ('p',
+                           'Votre meilleure alliée s’appelle Froggy : un sac à dos en forme de '
+                           'grenouille, aussi adorable qu’utile. Il vous permet de bondir plus '
+                           'haut, de planer après un saut, de vous balancer au bout de cordes et '
+                           'de ramasser les objets autour de vous. La traversée devient un jeu à '
+                           'part entière : on saute, on glisse, on s’accroche, et l’on rit souvent '
+                           'de ses maladresses.'),
+                          ('p',
+                           'L’autre idée maligne s’appelle le Shade System : il crée des copies '
+                           'magiques de votre souris, qui répètent une action que vous venez '
+                           'd’accomplir. Besoin de tenir un mécanisme, d’un poids supplémentaire '
+                           'ou d’un coup de patte synchronisé ? Une « ombre » peut s’en charger. '
+                           'Grâce à lui, tout le jeu peut être terminé en solo, sans énigme '
+                           'réservée aux groupes.'),
+                          ('h2', 'Une coopération pensée pour la famille et les amis'),
+                          ('p',
+                           'Si Hela se joue très bien seul, c’est en coopération qu’il révèle tout '
+                           'son charme. Deux joueurs peuvent partager le même écran en local, et '
+                           'jusqu’à quatre se retrouver en ligne, avec jeu croisé entre toutes les '
+                           'plateformes. On peut mélanger local et en ligne, à raison de deux '
+                           'joueurs maximum par appareil. Sur PC, l’écran partagé accepte clavier '
+                           'et manette. Enfin, la version Xbox est compatible Xbox Play Anywhere : '
+                           'un achat, et le jeu vous suit entre console et PC.'),
+                          ('h2', 'Prix, Game Pass et édition physique Harmony'),
+                          ('p',
+                           'Côté tarif, le jeu est proposé à 29,99 dollars en version numérique. '
+                           'Une réduction de lancement de 15 % le faisait passer à 25,49 dollars '
+                           'jusqu’au 15 décembre ; cette fenêtre est désormais terminée, il faut '
+                           'donc s’attendre au prix plein, sauf nouvelle promotion. Une édition '
+                           'physique Harmony est proposée à 39,99 dollars. Et les abonnés Game '
+                           'Pass Ultimate et PC Game Pass peuvent y jouer dans leur abonnement, y '
+                           'compris en cloud pour les formules concernées.'),
+                          ('h2', 'Ce que disent les premiers avis'),
+                          ('p',
+                           'Les premiers retours sont chaleureux, sans être dithyrambiques : '
+                           'environ 76 sur Metacritic, avec des notes souvent proches de 8 sur 10. '
+                           'Les critiques saluent une aventure douce et charmante, un monde '
+                           'agréable à parcourir et une coopération qui fonctionne bien en '
+                           'famille. Les réserves portent sur quelques aspérités de la physique, '
+                           'plus visibles en solo. Rien qui gâche l’ensemble, mais mieux vaut le '
+                           'savoir.'),
+                          ('p',
+                           'Au fond, Hela s’adresse à un public précis, et le sert avec sincérité '
+                           ': joueurs en quête d’une aventure apaisante, parents cherchant un jeu '
+                           'à partager avec leurs enfants, curieux lassés des affrontements. Si '
+                           'vous hésitez, commencez par nos {game:hidden-treasure|jeux d’objets '
+                           'cachés et d’observation}, puis revenez à la forêt. Et suivez nos '
+                           '{articles|derniers articles et actualités jeux vidéo}, où nous parlons '
+                           'aussi des jeux en ligne gratuits à découvrir sans dépenser un '
+                           'centime.'),
+                          ('h2', 'Questions fréquentes sur Hela: of Mice & Magic'),
+                          ('p',
+                           'Quand Hela: of Mice & Magic est-il sorti, et sur quelles plateformes ? '
+                           'Le jeu est sorti le 1er décembre 2026 sur PlayStation 5, Xbox Series '
+                           'X|S, Nintendo Switch 2 et PC, via Steam, l’Epic Games Store et '
+                           'l’application Xbox.'),
+                          ('p',
+                           'Hela est-il inclus dans le Game Pass ? Oui, dès le premier jour, pour '
+                           'les abonnés Game Pass Ultimate et PC Game Pass, avec le cloud pour les '
+                           'formules concernées. En revanche, il n’est pas inclus dans les '
+                           'formules Essential ni Premium.'),
+                          ('p',
+                           'Peut-on jouer à Hela en solo ? Oui, entièrement. Le Shade System crée '
+                           'des copies magiques de votre souris qui répètent vos actions, ce qui '
+                           'permet de résoudre seul toutes les énigmes prévues pour plusieurs '
+                           'joueurs.'),
+                          ('p',
+                           'Combien de joueurs peuvent coopérer, et comment ? Deux joueurs en '
+                           'écran partagé local, et jusqu’à quatre en ligne avec jeu croisé entre '
+                           'toutes les plateformes. On peut mélanger local et en ligne, avec deux '
+                           'joueurs maximum par appareil.'),
+                          ('p',
+                           'Y a-t-il des combats dans Hela ? Non, aucun. Le jeu repose sur '
+                           'l’exploration, la récolte d’ingrédients, la préparation de remèdes et '
+                           'des énigmes physiques, dans une forêt nordique inspirée du nord de la '
+                           'Suède.')]},
+          'es': {'title': 'Hela: of Mice & Magic ya está aquí: la aventura cooperativa más tierna '
+                          'del invierno',
+                 'excerpt': 'Un ratoncito, una bruja enferma y un bosque nórdico por explorar sin '
+                            'un solo combate: así es Hela, la aventura cooperativa de Windup y '
+                            'Knights Peak que llegó el 1 de diciembre a consolas y PC.',
+                 'seo_title': 'Hela: of Mice & Magic: fecha, plataformas, precio y cooperativo',
+                 'seo_desc': 'Hela: of Mice & Magic llegó el 1 de diciembre de 2026 a PS5, Xbox '
+                             'Series, Nintendo Switch 2 y PC. Precio, Game Pass, cooperativo para '
+                             'cuatro y todo sobre esta aventura sin combates.',
+                 'body': [('p',
+                           'Hay juegos que llegan haciendo ruido y otros que entran de puntillas. '
+                           'Hela: of Mice & Magic pertenece al segundo grupo: una aventura '
+                           'cooperativa en 3D, acogedora, en la que no hay enemigos que derrotar '
+                           'ni jefes que temer. Solo un ratón diminuto, un bosque enorme y una '
+                           'misión de cariño.'),
+                          ('p',
+                           'El juego, desarrollado por el estudio Windup y publicado por Knights '
+                           'Peak, se lanzó el 1 de diciembre de 2026 para PlayStation 5, Xbox '
+                           'Series X|S, Nintendo Switch 2 y PC, en Steam y en la Epic Games Store. '
+                           'También llegó el primer día a Xbox Game Pass.'),
+                          ('h2', 'Una bruja enferma y un ratón muy pequeño'),
+                          ('p',
+                           'La protagonista no es una heroína con espada, sino el familiar de una '
+                           'bruja buena que ha caído enferma. Su pequeño compañero sale al bosque '
+                           'a buscar los ingredientes que necesita. Cada excursión tiene un '
+                           'propósito claro: reunir plantas, hongos y otros tesoros naturales para '
+                           'preparar remedios para su amiga.'),
+                          ('p',
+                           'El escenario se inspira en los bosques del norte de Suecia, con pinos '
+                           'altísimos, lagos, praderas y una luz nórdica cambiante. Todo se ve '
+                           'gigantesco desde los ojos de un ratón: una seta es una sombrilla, una '
+                           'hoja caída puede ser un barco y una simple piedra se convierte en una '
+                           'montaña que escalar.'),
+                          ('h2', 'Sin combates: explorar, recoger y resolver'),
+                          ('p',
+                           'Aquí no hay combates. El corazón de Hela está en explorar, recolectar '
+                           'y resolver puzles basados en la física: empujar objetos, hacer rodar '
+                           'troncos, usar el peso de las cosas o ingeniárselas para alcanzar una '
+                           'planta en lo alto. Si te gustan los {cat:puzzle|juegos de puzles} '
+                           'tranquilos, te resultará familiar.'),
+                          ('p',
+                           'Al volver a la cabaña, los ingredientes se transforman en remedios que '
+                           'hacen avanzar la historia y abren nuevas zonas del bosque. No hay '
+                           'prisas ni castigos severos por equivocarse: el juego invita a '
+                           'curiosear, a perderse y a disfrutar del camino, algo que buscamos '
+                           'cuando elegimos {game:hidden-treasure|una aventura de exploración y '
+                           'tesoros escondidos}.'),
+                          ('h2', 'Froggy, la mochila rana que lo cambia todo'),
+                          ('p',
+                           'El ratón no viaja solo: lleva a la espalda a Froggy, una mochila con '
+                           'forma de rana, mucho más que un adorno. Gracias a ella puede dar '
+                           'grandes saltos, planear sobre el vacío agarrándose a su lengua y '
+                           'balancearse de un punto a otro como en un parque de columpios.'),
+                          ('p',
+                           'Estas habilidades se combinan con la física del entorno con '
+                           'creatividad. A veces hay que saltar y planear para cruzar un arroyo; '
+                           'otras, balancearse para ganar altura o empujar un objeto hasta su '
+                           'sitio. Dominar a Froggy es parte de la diversión, y cada zona presenta '
+                           'rincones para tu ingenio.'),
+                          ('h2', 'El Shade System: nunca juegas del todo solo'),
+                          ('p',
+                           'La gran idea de Hela es el Shade System. El juego graba tus acciones y '
+                           'crea copias de tu ratón, las sombras, que repiten lo que hiciste. Así '
+                           'puedes estar en dos sitios a la vez: una sombra mantiene pulsado un '
+                           'mecanismo mientras tú cruzas al otro lado, o varias empujan un objeto '
+                           'pesado.'),
+                          ('p',
+                           'Este sistema hace que la aventura se pueda completar en solitario, sin '
+                           'que ningún puzle quede bloqueado por falta de compañía. Y cuando '
+                           'juegas con amigos, las sombras añaden manos extra para los mecanismos '
+                           'complejos. Es una solución elegante a un problema clásico de los '
+                           'juegos cooperativos, y funciona muy bien.'),
+                          ('h2', 'Cooperativo para dos en el sofá y cuatro en línea'),
+                          ('p',
+                           'Hela está pensado para compartirse. En una misma pantalla pueden jugar '
+                           'dos personas a pantalla partida, y en línea el grupo crece hasta '
+                           'cuatro jugadores, con juego cruzado entre plataformas. También se '
+                           'puede mezclar: dos jugadores en un mismo dispositivo y otros dos '
+                           'conectados desde lejos.'),
+                          ('p',
+                           'En Xbox es un título Xbox Play Anywhere, así que la compra vale tanto '
+                           'para la consola como para PC, con el progreso compartido. Es el tipo '
+                           'de juego perfecto para jugar con amigos, y si buscas más ideas para '
+                           'compartir pantalla, en nuestra sección de {articles|artículos y '
+                           'novedades de videojuegos} encontrarás propuestas parecidas.'),
+                          ('h2', 'Plataformas, precio y Game Pass'),
+                          ('p',
+                           'La edición digital cuesta 29,99 dólares. Durante el lanzamiento tuvo '
+                           'un descuento del 15 % (25,49 dólares), pero terminó el 15 de diciembre '
+                           'y hoy se paga el precio completo. Quien prefiera el formato físico '
+                           'puede buscar la edición Harmony, que cuesta 39,99 dólares en caja.'),
+                          ('p',
+                           'Si tienes Xbox Game Pass Ultimate o PC Game Pass, puedes jugarlo desde '
+                           'el lanzamiento, porque llegó al catálogo el 1 de diciembre. Ojo: está '
+                           'en los planes Ultimate y PC, no en el básico de consola; revisa tu '
+                           'suscripción.'),
+                          ('h2', 'Lo que dice la crítica'),
+                          ('p',
+                           'Las primeras reseñas dibujan un panorama positivo: Hela ronda los 76 '
+                           'puntos en Metacritic y muchas notas se sitúan cerca del 8 sobre 10. La '
+                           'prensa elogia su encanto visual, su ambiente acogedor y su dulzura, '
+                           'aunque también señala que la física se comporta de forma tosca y que '
+                           'en solitario algunos puzles pierden gracia.'),
+                          ('p',
+                           'En resumen, no es un juego para quien busque acción frenética, sino '
+                           'para quien quiera desconectar: explorar un bosque, ayudar a una bruja '
+                           'enferma y reírse con amigos. Y si después de la sesión te apetece '
+                           'seguir jugando, echa un vistazo a los juegos gratis online de '
+                           'GoPlayNova.'),
+                          ('h2', 'Preguntas frecuentes sobre Hela: of Mice & Magic'),
+                          ('p',
+                           '¿Cuándo salió Hela: of Mice & Magic? Se lanzó el 1 de diciembre de '
+                           '2026 para PlayStation 5, Xbox Series X|S, Nintendo Switch 2 y PC, con '
+                           'versiones en Steam y en la Epic Games Store.'),
+                          ('p',
+                           '¿Cuánto cuesta Hela? La edición digital cuesta 29,99 dólares; el '
+                           'descuento de lanzamiento del 15 %, que lo dejaba en 25,49 dólares, '
+                           'terminó el 15 de diciembre. La edición física Harmony cuesta 39,99 '
+                           'dólares.'),
+                          ('p',
+                           '¿Está Hela en Game Pass? Sí, desde el primer día, pero solo para '
+                           'suscriptores de Xbox Game Pass Ultimate y de PC Game Pass. El plan '
+                           'básico de consola no lo incluye.'),
+                          ('p',
+                           '¿Se puede jugar en solitario o es solo cooperativo? Se puede completar '
+                           'entero en solitario gracias al Shade System, cuyas copias fantasma '
+                           'repiten tus acciones. En cooperativo admite dos jugadores a pantalla '
+                           'partida y hasta cuatro en línea, con juego cruzado.'),
+                          ('p',
+                           '¿Hay combates en Hela? No, ninguno. Es una aventura tranquila de '
+                           'exploración, recolección de ingredientes y puzles de física en un '
+                           'bosque inspirado en el norte de Suecia, pensada para relajarse y jugar '
+                           'en compañía.')]},
+          'pt': {'title': 'Hela: of Mice & Magic — um ratinho corajoso numa floresta nórdica sem '
+                          'combates',
+                 'excerpt': 'Lançado a 1 de dezembro de 2026, Hela troca as espadas por poções, '
+                            'física suave e cooperação: somos o familiar de uma bruxa bondosa e '
+                            'doente, a explorar uma floresta do norte da Suécia com uma '
+                            'mochila-sapo às costas.',
+                 'seo_title': 'Hela: of Mice & Magic — plataformas, preço, Game Pass e co-op',
+                 'seo_desc': 'Hela: of Mice & Magic chegou a 1 de dezembro de 2026 à PS5, Xbox '
+                             'Series, Switch 2 e PC. Preço, Game Pass, modo cooperativo, Shade '
+                             'System e análises explicados.',
+                 'body': [('p',
+                           'Há jogos que nos pedem para salvar o mundo à espadeirada, e outros '
+                           'apenas para cuidar de quem amamos. Hela: of Mice & Magic, lançado a 1 '
+                           'de dezembro de 2026 pela Windup com edição da Knights Peak, pertence '
+                           'ao segundo grupo. Neste jogo de plataformas e puzzles em 3D somos um '
+                           'ratinho, familiar de uma bruxa bondosa que adoeceu, com a missão de a '
+                           'ajudar a recuperar.'),
+                          ('h2', 'Uma bruxa doente, um ratinho e uma floresta nórdica'),
+                          ('p',
+                           'A aventura passa-se numa floresta nórdica inspirada no norte da '
+                           'Suécia, entre pinheiros altos, lagos frios e musgo macio. Do tamanho '
+                           'de um rato, tudo ganha outra escala: um cogumelo vira uma torre, uma '
+                           'poça um lago e uma colher esquecida pode servir de ponte. Objetos '
+                           'banais tornam-se peças de um grande puzzle de exploração.'),
+                          ('p',
+                           'A nossa tarefa é sair pela floresta, recolher ingredientes, voltar a '
+                           'casa e preparar remédios e poções para a bruxa, ajudando pelo caminho '
+                           'outros animais e vizinhos. Convém sublinhar um ponto importante para '
+                           'quem pensa jogar em família: não há qualquer combate em Hela. Os '
+                           'obstáculos são de física, equilíbrio, timing e imaginação, nunca de '
+                           'violência.'),
+                          ('h2', 'A mochila-sapo que salta, plana e baloiça'),
+                          ('p',
+                           'O companheiro do ratinho é uma mochila em forma de sapo, a Froggy, que '
+                           'transforma o passeio numa aventura de plataformas. Com ela saltamos '
+                           'mais alto, planamos sobre clareiras e riachos e baloiçamos pendurados '
+                           'em cordas e ramos. Também transporta objetos, essencial para levar '
+                           'ingredientes pesados de volta à cabana.'),
+                          ('p',
+                           'Muitos puzzles pedem para empurrar, empilhar ou fazer rolar objetos, '
+                           'usar o peso do ratinho para baixar uma tábua ou prender uma corda como '
+                           'ponte. Sem pressa nem castigos severos, o ritmo é gentil: '
+                           'experimentamos, rimos quando a pilha de caixas cai e tentamos outra '
+                           'vez. Quem gosta de um {cat:puzzle|jogo de puzzles tranquilo} '
+                           'sentir-se-á em casa.'),
+                          ('h2', 'Shade System: as cópias que repetem o que fazemos'),
+                          ('p',
+                           'A ideia mais original de Hela chama-se Shade System. Em vários '
+                           'momentos, o jogo cria cópias fantasma do ratinho — as sombras — que '
+                           'repetem exatamente a ação que acabámos de realizar. Se empurrámos uma '
+                           'caixa, a sombra volta a empurrá-la; se ficámos sobre um interruptor, a '
+                           'sombra fica lá a fazer peso enquanto avançamos. Assim, um único '
+                           'jogador resolve puzzles pensados para várias mãos, coordenando-se '
+                           'consigo próprio como uma pequena equipa.'),
+                          ('p',
+                           'O melhor é que isto não é um remendo: a aventura pode ser terminada na '
+                           'íntegra a solo, sem cortes nem conteúdos bloqueados, e as sombras '
+                           'continuam úteis mesmo em cooperação, multiplicando as possibilidades. '
+                           'Jogar sozinho é uma forma completa de viver a história, ainda que, '
+                           'como veremos nas análises, seja também a mais exigente.'),
+                          ('h2', 'Sozinho, no sofá ou online com amigos'),
+                          ('p',
+                           'Apesar de funcionar bem a solo, Hela foi desenhado a pensar na '
+                           'companhia. No mesmo sofá, duas pessoas jogam em ecrã dividido, cada '
+                           'uma com o seu ratinho — uma excelente proposta para casais, irmãos ou '
+                           'pais e filhos. Online, o grupo cresce até quatro jogadores, com jogo '
+                           'cruzado entre plataformas: quem está na consola junta-se a quem está '
+                           'no PC sem barreiras.'),
+                          ('p',
+                           'Também dá para misturar os dois mundos: duas pessoas no mesmo ecrã '
+                           'juntam-se a amigos online, com limite de dois jogadores por aparelho. '
+                           'Sem exigir quatro comandos nem ligação permanente, adapta-se ao que '
+                           'houver em casa. Para alternar, uma {game:hidden-treasure|caça ao '
+                           'tesouro escondido} combina bem com este ritmo.'),
+                          ('h2', 'Plataformas, preço e Game Pass'),
+                          ('p',
+                           'Hela: of Mice & Magic está disponível para PlayStation 5, Xbox Series '
+                           'X|S, Nintendo Switch 2 e PC, através do Steam e da Epic Games Store. '
+                           'No ecossistema Xbox faz parte do Xbox Play Anywhere: a compra digital '
+                           'vale para a consola e para o PC com Windows, com progresso partilhado. '
+                           'Chegou ainda no dia de lançamento ao Game Pass, mas atenção às letras '
+                           'pequenas: apenas nos planos Game Pass Ultimate e PC Game Pass.'),
+                          ('p',
+                           'A edição digital custa 29,99 dólares. No lançamento houve um desconto '
+                           'de 15%, que a baixava para 25,49 dólares, mas essa promoção terminou a '
+                           '15 de dezembro e já não está ativa: conte com o preço completo se '
+                           'comprar agora. Para colecionadores existe a edição física Harmony '
+                           'Edition, por 39,99 dólares. Confirme sempre o valor final na loja da '
+                           'sua plataforma, pois pode variar consoante a região.'),
+                          ('h2', 'O que dizem as análises'),
+                          ('p',
+                           'A receção crítica tem sido positiva: a média no Metacritic ronda os 76 '
+                           'pontos e muitas análises atribuem-lhe cerca de 8 em 10. Os elogios '
+                           'repetem-se: direção de arte encantadora, uma floresta onde apetece '
+                           'ficar, acessibilidade para quase toda a gente e puzzles de física que, '
+                           'em cooperação, geram momentos genuinamente engraçados quando a ponte '
+                           'improvisada desaba no pior momento.'),
+                          ('p',
+                           'As críticas também são consistentes: a física, suave e perdoadora, por '
+                           'vezes é imprecisa, e objetos escorregam sem grande razão. Jogar '
+                           'sozinho, embora totalmente possível graças ao Shade System, pode ser '
+                           'mais trabalhoso, pois há tarefas pensadas para várias mãos. Hela '
+                           'procura calor e ternura, não perfeição técnica.'),
+                          ('h2', 'Vale a pena entrar nesta floresta?'),
+                          ('p',
+                           'Se procura um jogo para descomprimir, para jogar com os filhos sem '
+                           'receio de violência ou com amigos que normalmente fogem dos comandos, '
+                           'Hela é uma recomendação fácil. Se prefere desafios duros e precisão '
+                           'milimétrica, talvez o ache demasiado gentil. Enquanto decide, passe '
+                           'pelos nossos {articles|artigos e novidades do mundo dos jogos} ou '
+                           'aqueça os dedos com jogos grátis online aqui no GoPlayNova.'),
+                          ('h2', 'Perguntas frequentes'),
+                          ('h2', 'Quando saiu Hela e para que plataformas?'),
+                          ('p',
+                           'Saiu a 1 de dezembro de 2026 para PlayStation 5, Xbox Series X|S, '
+                           'Nintendo Switch 2 e PC, no Steam e na Epic Games Store. Foi '
+                           'desenvolvido pela Windup e editado pela Knights Peak.'),
+                          ('h2', 'Hela está incluído no Game Pass?'),
+                          ('p',
+                           'Sim, desde o dia de lançamento, mas apenas para subscritores do Game '
+                           'Pass Ultimate e do PC Game Pass. Com outro plano, terá de comprar o '
+                           'jogo ou fazer upgrade da subscrição.'),
+                          ('h2', 'Quanto custa? Ainda há desconto de lançamento?'),
+                          ('p',
+                           'A edição digital custa 29,99 dólares e a física Harmony Edition 39,99 '
+                           'dólares. O desconto de 15%, que o deixava a 25,49 dólares, terminou a '
+                           '15 de dezembro.'),
+                          ('h2', 'Posso jogar sozinho ou é só cooperativo?'),
+                          ('p',
+                           'Pode terminar a aventura sozinho graças ao Shade System. Em companhia, '
+                           'há ecrã dividido para dois e online até quatro, com jogo cruzado e '
+                           'máximo de dois jogadores por aparelho.'),
+                          ('h2', 'Há combates ou violência em Hela?'),
+                          ('p',
+                           'Não. Não há qualquer combate: os desafios são puzzles de física, '
+                           'exploração e cooperação enquanto recolhe ingredientes e prepara '
+                           'remédios para a bruxa doente. É calmo e adequado à família.')]}}},
+
 {'slug': 'cast-n-chill-ps5-xbox-december-21-2026-idle-fishing',
  'date': '2026-12-21',
  'hero': 'cast-n-chill-angler-lake-sunrise-photo.webp',
