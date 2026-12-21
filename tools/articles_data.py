@@ -15,7 +15,908 @@
 # Body blocks: ("h2", text) / ("p", text). Inline internal links:
 #   {game:<slug>|<label>}  {cat:<slug>|<label>}  {articles|<label>}
 # Arabic copy is Fusha (owner order). No invented statistics or fake news.
-ARTICLES = [{'slug': 'mobile-legends-most-popular-esports-game-2026-5-68-million',
+ARTICLES = [
+{'slug': 'avatar-legends-tagah-free-december-2026-patch-5',
+ 'date': '2026-12-21',
+ 'hero': 'avatar-legends-tagah-airbender-art.webp',
+ 'hero_kind': 'generated',
+ 'inline': 'martial-artists-training-gym-photo.webp',
+ 'inline_kind': 'real',
+ 'inline_alt': {'en': 'Photograph of two martial artists sparring in a dim training gym with a red '
+                      'mural on the wall',
+                'ar': 'صورة لمقاتلين في الفنون القتالية يتدربان في قاعة تدريب خافتة الإضاءة على '
+                      'جدارها رسم أحمر',
+                'fr': 'Photographie de deux artistes martiaux en sparring dans une salle '
+                      "d'entraînement sombre au mur orné d'une fresque rouge",
+                'es': 'Fotografía de dos artistas marciales entrenando en un gimnasio con poca luz '
+                      'y un mural rojo en la pared',
+                'pt': 'Fotografia de dois artistas marciais a treinar num ginásio com pouca luz e '
+                      'um mural vermelho na parede'},
+ 'related': ['monster-survivors', 'territory-io-arena', 'basketball-duel', 'penalty-kings'],
+ 'i18n': {'en': {'title': 'Avatar Legends: Tagah Is Free to Claim and Keep Until December 27 in '
+                          'Patch 5.0',
+                 'excerpt': 'Patch 5.0 for Avatar Legends: The Fighting Game arrives on 21 '
+                            'December 2026 with Tagah, the ancient airbender from the Avatar Aang '
+                            'film. Claim his character pack free between 21 and 27 December and '
+                            'keep him forever, with 10 colours, a Tagah announcer voice and a '
+                            'unique HUD. A Jharana Temple stage, two support packs and an updated '
+                            'Air Temple Island complete the update.',
+                 'seo_title': 'Avatar Legends Tagah Free Until Dec 27 2026 — Patch 5.0 Guide | '
+                              'GoPlayNova',
+                 'seo_desc': 'Tagah joins Avatar Legends: The Fighting Game in Patch 5.0 on 21 '
+                             'December 2026 and is free to claim and keep until 27 December. How '
+                             'to claim, what the pack includes, the Jharana Temple stage, '
+                             'platforms, and free online games for fighting fans.',
+                 'body': [('p',
+                           'Avatar Legends: The Fighting Game is giving its players a holiday gift '
+                           'with a strict deadline. Patch 5.0 launches on 21 December 2026, and '
+                           'its headline addition is Tagah, the ancient airbender introduced in '
+                           'the 2026 animated film Avatar Aang: The Last Airbender. For one week '
+                           'only, owners of the game can claim the Tagah character pack completely '
+                           'free and keep him forever. After the window closes, he becomes paid '
+                           'downloadable content. If you play this hand-drawn 2D fighter on '
+                           'PlayStation, Xbox, Nintendo Switch, Switch 2 or PC, this is the week '
+                           'to log in, update, and claim — and if you love free online games and '
+                           'fighting games in general, the offer is also a neat example of how '
+                           'modern fighting games keep their rosters growing long after launch.'),
+                          ('h2', 'What exactly is free, and until when?'),
+                          ('p',
+                           'Developer Gameplay Group International and publisher Paramount Games '
+                           'Studio announced Patch 5.0 in the days before launch, with reporting '
+                           'from outlets such as Nintendo Life on 20 December confirming the '
+                           'dates. Tagah can be downloaded free between 21 and 27 December 2026, '
+                           'and anyone who claims him in that window keeps him permanently — this '
+                           'is not a timed trial or a rental. The pack is the full character '
+                           'bundle: Tagah himself, 10 alternate colours, a Tagah announcer '
+                           'voiceover, and a unique heads-up display designed for the character. '
+                           'One warning matters for your calendar: some press material phrases the '
+                           'offer as free until 28 December, while the official trailer line and '
+                           'most coverage give 21 to 27 December. The safest reading is that 27 '
+                           'December is the last full claim day and the paid price begins on the '
+                           '28th, with a reported price of $6.99 afterwards. No exact cutoff hour '
+                           'or time zone has been announced, so claiming on the 27th at the last '
+                           'minute is a gamble; claim early in the week instead.'),
+                          ('h2', 'Who is Tagah, the airbender who broke free after 5,000 years?'),
+                          ('p',
+                           'Tagah comes from Avatar Aang: The Last Airbender, the animated film '
+                           'that reached Paramount+ in July 2026. In the film story he is an '
+                           'ancient airbender who breaks free after some 5,000 years, which makes '
+                           'him a very different kind of roster addition from the young heroes '
+                           'most players know. Where Aang and his friends represent a new '
+                           'generation learning the elements, Tagah carries the weight of a lost '
+                           'age of airbending — older techniques, older grudges, and a fighting '
+                           'style built on centuries of discipline. For a fighting game, that '
+                           'contrast is gold: a veteran airbender should move differently from a '
+                           'playful young monk, favouring control of space, sweeping currents of '
+                           'air and patient, punishing counters over cheerful acrobatics. Players '
+                           'who watched the film will recognise the character immediately, while '
+                           'everyone else gets a mysterious new fighter whose story is easy to '
+                           'grasp from his very first entrance.'),
+                          ('h2', 'How to claim Tagah free, step by step'),
+                          ('p',
+                           'The claim process is simple, but it is a claim, not an automatic '
+                           'unlock, so do not assume Tagah will simply appear in your roster. '
+                           'First, install Patch 5.0 on 21 December once it is live on your '
+                           'platform; update times can differ between PlayStation 5, Xbox Series '
+                           'X|S, Nintendo Switch, Nintendo Switch 2 and Steam on PC, and no single '
+                           'release hour was announced. Second, open your platform store or the '
+                           'add-ons and DLC section for Avatar Legends: The Fighting Game and find '
+                           'the Tagah character pack. Third, check carefully that the listing '
+                           'shows free or $0.00 before you confirm — that one glance protects you '
+                           'if a store updates its prices early. Fourth, complete the claim, '
+                           'download the pack, and open the character select screen to confirm '
+                           'Tagah is there with his colours available. Remember that the DLC '
+                           'requires the base game; the free pack does not include Avatar Legends '
+                           'itself. If the pack does not appear on day one, restart the game and '
+                           'check the store again later, since storefronts sometimes roll out '
+                           'listings in waves during the day.'),
+                          ('h2',
+                           'Everything else in Patch 5.0: Jharana Temple, support packs and Air '
+                           'Temple Island'),
+                          ('p',
+                           'Tagah is the headline, but Patch 5.0 is a broader update. A new stage '
+                           'inspired by the Jharana temple from the Avatar Aang film joins the '
+                           'stage list as a paid add-on, reported at $2.99. Two support character '
+                           'packs — a winter support pack and a baby support pack — add new '
+                           'support skins and announcer voices for players who enjoy customising '
+                           'the presentation of their matches. On the free side beyond Tagah, the '
+                           'Air Temple Island stage receives an updated version, and the patch '
+                           'carries quality-of-life improvements. Patch 5.0 follows Patch 4.5 in '
+                           'November 2026, which focused on performance, including fixes for '
+                           'docking and undocking on Nintendo Switch 2 after a performance update '
+                           'the previous month. Full balance notes were not part of the pre-launch '
+                           'announcements, so competitive players should read their platform patch '
+                           'notes once the update is live before taking Tagah into ranked '
+                           'matches.'),
+                          ('h2', 'Why a free fighter week matters for fighting games in 2026'),
+                          ('p',
+                           'A one-week free claim window is a smart piece of live-service design, '
+                           'and it tells us a lot about where fighting games stand at the end of '
+                           '2026. Roster additions are the lifeblood of the genre: every new '
+                           'character reshapes matchups, gives lapsed players a reason to return, '
+                           'and creates a fresh wave of videos, guides and tournament '
+                           'experimentation. By making Tagah free for a week and paid afterwards, '
+                           'the developers reward the existing community, pull curious owners back '
+                           'into the game during the holidays, and still preserve a fair price for '
+                           'latecomers. It is the same philosophy behind free trials, free '
+                           'weekends and free online games portals: remove every barrier for a '
+                           'short, exciting window, let the gameplay speak for itself, and trust '
+                           'that fun converts into loyalty. For players, the lesson is simple and '
+                           'valuable — in modern games, checking in during event weeks is often '
+                           'worth real money.'),
+                          ('h2',
+                           'No console handy? Free online games for fighting fans on GoPlayNova'),
+                          ('p',
+                           'If you are reading this on a phone without your console nearby, you '
+                           'can still scratch the competitive itch right now. GoPlayNova hosts a '
+                           'large library of free online games that run instantly in the browser '
+                           'with no download and no account, in English, Arabic, French, Spanish '
+                           'and Portuguese. For fast reflexes and arena pressure, try '
+                           '{game:monster-survivors|Monster Survivors}, where waves of enemies '
+                           'test how long your build can hold. If you prefer claiming space and '
+                           'outsmarting rivals, {game:territory-io-arena|Territory.io Arena} turns '
+                           'every move into a risk-versus-reward decision, much like committing to '
+                           'an attack in a fighting game. One-on-one duels live in '
+                           '{game:basketball-duel|Basketball Duel} and {game:penalty-kings|Penalty '
+                           'Kings}, where reading your opponent matters as much as execution. And '
+                           'for more gaming news, trends and guides, our {articles|articles '
+                           'section} is updated every day.'),
+                          ('h2', 'What to watch after Patch 5.0'),
+                          ('p',
+                           'Three questions will decide how big this update becomes. First, how '
+                           'strong is Tagah in real matches? A free character that everyone owns '
+                           'will flood online lobbies during the holidays, so his matchup chart '
+                           'will form faster than almost any previous addition. Second, will the '
+                           'Jharana Temple stage and the support packs find an audience, or will '
+                           'players save their money after receiving the fighter free? Third, what '
+                           'comes next: a Patch 5.0 in late December suggests the team is planning '
+                           'a strong start to 2027, and fighting game communities will be watching '
+                           'for the next roster tease. Whatever happens, the immediate move is '
+                           'clear. Update the game, claim Tagah before 27 December, verify he is '
+                           'on your select screen, and enjoy a new airbender while the rest of the '
+                           'world is still deciding whether to pay for him.'),
+                          ('h2', 'Frequently asked questions about Tagah and Patch 5.0'),
+                          ('p',
+                           'When is Tagah free in Avatar Legends: The Fighting Game? He can be '
+                           'claimed free from 21 to 27 December 2026 with Patch 5.0, and players '
+                           'who claim him in that window keep him forever. Treat 27 December as '
+                           'the deadline, because some material mentions 28 December as the day '
+                           'the paid price begins and no exact cutoff time was announced.'),
+                          ('p',
+                           'What does the free Tagah pack include? It includes the playable '
+                           'fighter Tagah, 10 alternate colours, a Tagah announcer voiceover and a '
+                           'unique HUD for the character. It is the complete character bundle, not '
+                           'a stripped-down trial version.'),
+                          ('p',
+                           'How much will Tagah cost after the free week? Reports based on the '
+                           'press release put the price at $6.99 after the claim window ends. '
+                           'Prices can vary by region and platform, so check your own store '
+                           'listing.'),
+                          ('p',
+                           'On which platforms is Patch 5.0 available? Avatar Legends: The '
+                           'Fighting Game is available on PlayStation 5, Xbox Series X|S, Nintendo '
+                           'Switch, Nintendo Switch 2 and PC through Steam, and Patch 5.0 is '
+                           'expected across those platforms, though exact update times may differ. '
+                           'You need the base game to use the Tagah DLC.'),
+                          ('p',
+                           'What else does Patch 5.0 add? A paid Jharana Temple stage inspired by '
+                           'the Avatar Aang film, winter and baby support packs with new announcer '
+                           'voices, a free updated version of the Air Temple Island stage, and '
+                           'quality-of-life improvements.')]},
+          'ar': {'title': 'Avatar Legends: تاغاه مجاني للاستلام والاحتفاظ به حتى 27 ديسمبر في '
+                          'التحديث 5.0',
+                 'excerpt': 'يصل التحديث 5.0 للعبة Avatar Legends: The Fighting Game في 21 ديسمبر '
+                            '2026 مع تاغاه، مسخّر الهواء القديم من فيلم Avatar Aang. استلم حزمة '
+                            'الشخصية مجانا بين 21 و27 ديسمبر واحتفظ بها إلى الأبد، مع 10 ألوان '
+                            'وصوت معلّق خاص بتاغاه وواجهة عرض فريدة. ويكمل التحديثَ مسرحُ معبد '
+                            'جهارانا وحزمتا دعم ونسخة محدّثة من جزيرة معبد الهواء.',
+                 'seo_title': 'تاغاه مجاني في Avatar Legends حتى 27 ديسمبر 2026 — دليل التحديث 5.0 '
+                              '| GoPlayNova',
+                 'seo_desc': 'ينضم تاغاه إلى Avatar Legends: The Fighting Game في التحديث 5.0 يوم '
+                             '21 ديسمبر 2026، وهو مجاني للاستلام والاحتفاظ به حتى 27 ديسمبر. طريقة '
+                             'الاستلام ومحتويات الحزمة ومسرح معبد جهارانا والمنصات، مع ألعاب '
+                             'أونلاين مجانية لعشاق ألعاب القتال.',
+                 'body': [('p',
+                           'تقدّم لعبة Avatar Legends: The Fighting Game للاعبيها هدية عطلات بموعد '
+                           'نهائي صارم. ينطلق التحديث 5.0 في 21 ديسمبر 2026، وإضافته الأبرز هي '
+                           'تاغاه، مسخّر الهواء القديم الذي قدّمه فيلم الرسوم المتحركة Avatar '
+                           'Aang: The Last Airbender لعام 2026. ولمدة أسبوع واحد فقط، يستطيع مالكو '
+                           'اللعبة استلام حزمة شخصية تاغاه مجانا بالكامل والاحتفاظ بها إلى الأبد، '
+                           'ثم تتحول بعد إغلاق النافذة إلى محتوى إضافي مدفوع. فإذا كنت تلعب لعبة '
+                           'القتال ثنائية الأبعاد المرسومة يدويا هذه على PlayStation أو Xbox أو '
+                           'Nintendo Switch أو Switch 2 أو الحاسوب، فهذا هو أسبوع تسجيل الدخول '
+                           'والتحديث والاستلام. وإذا كنت تحب ألعاب أونلاين مجانية وألعاب القتال '
+                           'عموما، فالعرض مثال جميل على كيفية إبقاء ألعاب القتال الحديثة قوائم '
+                           'شخصياتها تنمو بعد الإطلاق بوقت طويل.'),
+                          ('h2', 'ما المجاني بالضبط، وإلى متى؟'),
+                          ('p',
+                           'أعلن المطوّر Gameplay Group International والناشر Paramount Games '
+                           'Studio عن التحديث 5.0 في الأيام السابقة للإطلاق، وأكدت تقارير من منابر '
+                           'مثل Nintendo Life في 20 ديسمبر المواعيد. يمكن تنزيل تاغاه مجانا بين 21 '
+                           'و27 ديسمبر 2026، وكل من يستلمه في هذه النافذة يحتفظ به بصفة دائمة، '
+                           'فليس تجربة مؤقتة ولا استئجارا. والحزمة هي حزمة الشخصية الكاملة: تاغاه '
+                           'نفسه، و10 ألوان بديلة، وصوت معلّق بصوت تاغاه، وواجهة عرض فريدة مصممة '
+                           'للشخصية. وتنبيه واحد مهم لتقويمك: بعض المواد الصحفية تصف العرض بأنه '
+                           'مجاني حتى 28 ديسمبر، بينما يعطي سطر الإعلان الرسمي وأغلب التغطيات '
+                           'الفترة من 21 إلى 27 ديسمبر. والقراءة الأسلم أن 27 ديسمبر هو آخر يوم '
+                           'كامل للاستلام وأن السعر المدفوع يبدأ في 28، بسعر مُبلّغ عنه قدره 6.99 '
+                           'دولار بعد ذلك. ولم يُعلن عن ساعة إغلاق دقيقة ولا منطقة زمنية، لذا '
+                           'فالاستلام في اللحظة الأخيرة من يوم 27 مقامرة؛ استلم في وقت مبكر من '
+                           'الأسبوع بدلا من ذلك.'),
+                          ('h2', 'من هو تاغاه، مسخّر الهواء الذي تحرر بعد 5000 عام؟'),
+                          ('p',
+                           'يأتي تاغاه من فيلم Avatar Aang: The Last Airbender الذي وصل إلى '
+                           'Paramount+ في يوليو 2026. وهو في قصة الفيلم مسخّر هواء قديم يتحرر بعد '
+                           'نحو 5000 عام، ما يجعله إضافة مختلفة تماما عن الأبطال الشباب الذين '
+                           'يعرفهم أغلب اللاعبين. فبينما يمثل آنغ وأصدقاؤه جيلا جديدا يتعلم '
+                           'العناصر، يحمل تاغاه ثقل عصر ضائع من تسخير الهواء: تقنيات أقدم، وأحقاد '
+                           'أقدم، وأسلوب قتال مبني على قرون من الانضباط. وبالنسبة إلى لعبة قتال، '
+                           'هذا التباين ذهب خالص، إذ ينبغي أن يتحرك مسخّر هواء مخضرم بصورة مختلفة '
+                           'عن راهب شاب مرح، فيفضّل السيطرة على المساحة وتيارات الهواء الواسعة '
+                           'والصدّات الصبورة المعاقِبة على البهلوانيات المرحة. وسيتعرف من شاهد '
+                           'الفيلم على الشخصية فورا، بينما يحصل الجميع على مقاتل جديد غامض يسهل '
+                           'فهم قصته من أول ظهور له.'),
+                          ('h2', 'كيف تستلم تاغاه مجانا خطوة بخطوة'),
+                          ('p',
+                           'عملية الاستلام بسيطة، لكنها استلام لا فتح تلقائي، فلا تفترض أن تاغاه '
+                           'سيظهر في قائمتك من تلقاء نفسه. أولا، ثبّت التحديث 5.0 في 21 ديسمبر متى '
+                           'أصبح متاحا على منصتك؛ فقد تختلف أوقات التحديث بين PlayStation 5 وXbox '
+                           'Series X|S وNintendo Switch وNintendo Switch 2 وSteam على الحاسوب، ولم '
+                           'تُعلن ساعة إطلاق موحدة. ثانيا، افتح متجر منصتك أو قسم الإضافات '
+                           'والمحتوى القابل للتنزيل الخاص بـAvatar Legends: The Fighting Game '
+                           'وابحث عن حزمة شخصية تاغاه. ثالثا، تحقق بعناية من أن القائمة تُظهر '
+                           '«مجاني» أو 0.00 دولار قبل التأكيد، فهذه النظرة الواحدة تحميك إذا حدّث '
+                           'متجر أسعاره مبكرا. رابعا، أكمل الاستلام ونزّل الحزمة وافتح شاشة اختيار '
+                           'الشخصيات للتأكد من وجود تاغاه مع ألوانه المتاحة. وتذكّر أن المحتوى '
+                           'الإضافي يتطلب اللعبة الأساسية، فالحزمة المجانية لا تشمل Avatar Legends '
+                           'نفسها. وإذا لم تظهر الحزمة في اليوم الأول، أعد تشغيل اللعبة وتحقق من '
+                           'المتجر لاحقا، إذ تطرح المتاجر القوائم أحيانا على دفعات خلال اليوم.'),
+                          ('h2',
+                           'كل ما في التحديث 5.0: معبد جهارانا وحزمتا الدعم وجزيرة معبد الهواء'),
+                          ('p',
+                           'تاغاه هو العنوان الأبرز، لكن التحديث 5.0 أوسع من ذلك. فينضم مسرح جديد '
+                           'مستوحى من معبد جهارانا في فيلم Avatar Aang إلى قائمة المسارح بوصفه '
+                           'إضافة مدفوعة بسعر مُبلّغ عنه 2.99 دولار. وتضيف حزمتا شخصيات دعم، حزمة '
+                           'دعم شتوية وحزمة دعم أطفال، مظاهر دعم جديدة وأصوات معلّقين جددا لمن يحب '
+                           'تخصيص تقديم مبارياته. وعلى الجانب المجاني إلى جانب تاغاه، يحصل مسرح '
+                           'جزيرة معبد الهواء على نسخة محدّثة، ويحمل التحديث تحسينات لجودة '
+                           'التجربة. ويأتي التحديث 5.0 بعد التحديث 4.5 في نوفمبر 2026 الذي ركّز '
+                           'على الأداء، بما في ذلك إصلاحات الإرساء وفك الإرساء على Nintendo Switch '
+                           '2 بعد تحديث أداء في الشهر السابق. ولم تكن ملاحظات التوازن الكاملة جزءا '
+                           'من إعلانات ما قبل الإطلاق، لذا ينبغي للاعبين التنافسيين قراءة ملاحظات '
+                           'تحديث منصتهم متى أصبح متاحا قبل أخذ تاغاه إلى المباريات المصنفة.'),
+                          ('h2', 'لماذا يهم أسبوع مقاتل مجاني ألعابَ القتال في 2026؟'),
+                          ('p',
+                           'نافذة استلام مجاني لأسبوع واحد تصميم ذكي للخدمة الحية، وتخبرنا بالكثير '
+                           'عن وضع ألعاب القتال في نهاية 2026. فإضافات القائمة هي شريان حياة هذا '
+                           'النوع: كل شخصية جديدة تعيد تشكيل المواجهات، وتمنح اللاعبين المنقطعين '
+                           'سببا للعودة، وتخلق موجة جديدة من المقاطع والأدلة وتجارب البطولات. '
+                           'وبجعل تاغاه مجانيا لأسبوع ثم مدفوعا بعد ذلك، يكافئ المطوّرون المجتمع '
+                           'الحالي، ويعيدون المالكين الفضوليين إلى اللعبة خلال العطلات، ويحافظون '
+                           'في الوقت نفسه على سعر عادل للقادمين متأخرا. وهي الفلسفة نفسها خلف '
+                           'التجارب المجانية وعطلات اللعب المجانية وبوابات ألعاب أونلاين مجانية: '
+                           'إزالة كل حاجز لفترة قصيرة مثيرة، وترك أسلوب اللعب يتكلم عن نفسه، '
+                           'والثقة بأن المتعة تتحول إلى ولاء. أما درس اللاعبين فبسيط وثمين: في '
+                           'الألعاب الحديثة، غالبا ما يساوي تسجيل الدخول في أسابيع الفعاليات مالا '
+                           'حقيقيا.'),
+                          ('h2', 'لا جهاز قريب؟ ألعاب أونلاين مجانية لعشاق القتال على GoPlayNova'),
+                          ('p',
+                           'إذا كنت تقرأ هذا على هاتف دون جهازك قريبا، فما زال بإمكانك إشباع رغبة '
+                           'المنافسة الآن. يستضيف GoPlayNova مكتبة كبيرة من ألعاب أونلاين مجانية '
+                           'تعمل فورا في المتصفح دون تنزيل أو حساب، بالإنجليزية والعربية والفرنسية '
+                           'والإسبانية والبرتغالية. ولردود فعل سريعة وضغط ساحة، جرّب '
+                           '{game:monster-survivors|Monster Survivors} حيث تختبر موجات الأعداء '
+                           'صمود بنائك. وإذا فضّلت احتلال المساحة والتفوق على المنافسين، تحوّل '
+                           '{game:territory-io-arena|Territory.io Arena} كل حركة إلى قرار مخاطرة '
+                           'مقابل مكافأة، تماما مثل الالتزام بهجوم في لعبة قتال. وتعيش المبارزات '
+                           'الفردية في {game:basketball-duel|Basketball Duel} '
+                           'و{game:penalty-kings|Penalty Kings} حيث تهم قراءة خصمك بقدر التنفيذ. '
+                           'ولمزيد من أخبار الألعاب واتجاهاتها وأدلتها، يُحدّث {articles|قسم '
+                           'مقالاتنا} كل يوم.'),
+                          ('h2', 'ما الذي نراقبه بعد التحديث 5.0؟'),
+                          ('p',
+                           'ثلاثة أسئلة ستقرر حجم هذا التحديث. أولا، ما قوة تاغاه في المباريات '
+                           'الحقيقية؟ فشخصية مجانية يملكها الجميع ستغمر ردهات اللعب عبر الإنترنت '
+                           'خلال العطلات، لذا سيتشكل جدول مواجهاته أسرع من أي إضافة سابقة تقريبا. '
+                           'ثانيا، هل سيجد مسرح معبد جهارانا وحزمتا الدعم جمهورا، أم سيوفّر '
+                           'اللاعبون مالهم بعد تلقي المقاتل مجانا؟ ثالثا، ما التالي: فتحديث 5.0 في '
+                           'أواخر ديسمبر يوحي بأن الفريق يخطط لبداية قوية لعام 2027، وستراقب '
+                           'مجتمعات ألعاب القتال تلميح القائمة التالي. ومهما حدث، فالخطوة الفورية '
+                           'واضحة: حدّث اللعبة، واستلم تاغاه قبل 27 ديسمبر، وتأكد من وجوده في شاشة '
+                           'الاختيار، واستمتع بمسخّر هواء جديد بينما بقية العالم ما زالت تقرر هل '
+                           'تدفع ثمنه.'),
+                          ('h2', 'أسئلة شائعة عن تاغاه والتحديث 5.0'),
+                          ('p',
+                           'متى يكون تاغاه مجانيا في Avatar Legends: The Fighting Game؟ يمكن '
+                           'استلامه مجانا من 21 إلى 27 ديسمبر 2026 مع التحديث 5.0، ومن يستلمه في '
+                           'هذه النافذة يحتفظ به إلى الأبد. واعتبر 27 ديسمبر الموعد النهائي، لأن '
+                           'بعض المواد تذكر 28 ديسمبر يوم بدء السعر المدفوع ولم تُعلن ساعة إغلاق '
+                           'دقيقة.'),
+                          ('p',
+                           'ماذا تشمل حزمة تاغاه المجانية؟ تشمل المقاتل القابل للعب تاغاه، و10 '
+                           'ألوان بديلة، وصوت معلّق بصوت تاغاه، وواجهة عرض فريدة للشخصية. إنها '
+                           'حزمة الشخصية الكاملة، لا نسخة تجريبية مختصرة.'),
+                          ('p',
+                           'كم سيكلف تاغاه بعد الأسبوع المجاني؟ تضع التقارير المستندة إلى البيان '
+                           'الصحفي السعر عند 6.99 دولار بعد انتهاء نافذة الاستلام. وقد تختلف '
+                           'الأسعار حسب المنطقة والمنصة، فتحقق من قائمة متجرك.'),
+                          ('p',
+                           'على أي منصات يتوفر التحديث 5.0؟ تتوفر Avatar Legends: The Fighting '
+                           'Game على PlayStation 5 وXbox Series X|S وNintendo Switch وNintendo '
+                           'Switch 2 والحاسوب عبر Steam، ويُتوقع التحديث 5.0 عبر هذه المنصات، وإن '
+                           'اختلفت أوقات التحديث الدقيقة. وتحتاج إلى اللعبة الأساسية لاستعمال '
+                           'محتوى تاغاه الإضافي.'),
+                          ('p',
+                           'ماذا يضيف التحديث 5.0 أيضا؟ مسرح معبد جهارانا المدفوع المستوحى من فيلم '
+                           'Avatar Aang، وحزمتي دعم شتوية وأطفال بأصوات معلّقين جديدة، ونسخة '
+                           'محدّثة مجانية من مسرح جزيرة معبد الهواء، وتحسينات لجودة التجربة.')]},
+          'fr': {'title': "Avatar Legends : Tagah gratuit à réclamer et à garder jusqu'au 27 "
+                          'décembre avec le patch 5.0',
+                 'excerpt': "Le patch 5.0 d'Avatar Legends: The Fighting Game arrive le 21 "
+                            "décembre 2026 avec Tagah, l'ancien maître de l'air du film Avatar "
+                            'Aang. Réclamez son pack de personnage gratuitement entre le 21 et le '
+                            '27 décembre et gardez-le pour toujours, avec 10 couleurs, une voix '
+                            "d'annonceur Tagah et un HUD unique. Un stage du temple de Jharana, "
+                            "deux packs de soutien et une Île du Temple de l'Air mise à jour "
+                            'complètent la mise à jour.',
+                 'seo_title': "Avatar Legends : Tagah gratuit jusqu'au 27 déc. 2026 — guide du "
+                              'patch 5.0 | GoPlayNova',
+                 'seo_desc': 'Tagah rejoint Avatar Legends: The Fighting Game avec le patch 5.0 le '
+                             "21 décembre 2026 et peut être réclamé gratuitement jusqu'au 27 "
+                             'décembre. Comment le réclamer, contenu du pack, stage du temple de '
+                             'Jharana, plateformes, et jeux en ligne gratuits pour les fans de '
+                             'combat.',
+                 'body': [('p',
+                           'Avatar Legends: The Fighting Game offre à ses joueurs un cadeau de '
+                           'fêtes avec une date limite stricte. Le patch 5.0 sort le 21 décembre '
+                           "2026, et son ajout phare est Tagah, l'ancien maître de l'air présenté "
+                           "dans le film d'animation de 2026 Avatar Aang: The Last Airbender. "
+                           'Pendant une semaine seulement, les possesseurs du jeu peuvent réclamer '
+                           'le pack de personnage Tagah entièrement gratuitement et le garder pour '
+                           'toujours. Après la fermeture de la fenêtre, il devient un contenu '
+                           'téléchargeable payant. Si vous jouez à ce jeu de combat 2D dessiné à '
+                           "la main sur PlayStation, Xbox, Nintendo Switch, Switch 2 ou PC, c'est "
+                           'la semaine pour vous connecter, mettre à jour et réclamer. Et si vous '
+                           'aimez les jeux en ligne gratuits et les jeux de combat en général, '
+                           "l'offre montre aussi comment les jeux de combat modernes font grandir "
+                           'leur roster longtemps après le lancement.'),
+                          ('h2', "Qu'est-ce qui est gratuit exactement, et jusqu'à quand ?"),
+                          ('p',
+                           "Le développeur Gameplay Group International et l'éditeur Paramount "
+                           'Games Studio ont annoncé le patch 5.0 dans les jours précédant le '
+                           'lancement, et des médias comme Nintendo Life ont confirmé les dates le '
+                           '20 décembre. Tagah peut être téléchargé gratuitement entre le 21 et le '
+                           '27 décembre 2026, et quiconque le réclame pendant cette fenêtre le '
+                           "garde définitivement : ce n'est ni un essai limité ni une location. Le "
+                           'pack est le bundle complet du personnage : Tagah lui-même, 10 couleurs '
+                           "alternatives, une voix d'annonceur Tagah et un affichage tête haute "
+                           'unique conçu pour le personnage. Un avertissement compte pour votre '
+                           "calendrier : certains documents de presse présentent l'offre comme "
+                           "gratuite jusqu'au 28 décembre, tandis que la phrase officielle de la "
+                           'bande-annonce et la plupart des articles donnent du 21 au 27 décembre. '
+                           'La lecture la plus sûre est que le 27 décembre est le dernier jour '
+                           'complet de réclamation et que le prix payant commence le 28, avec un '
+                           'prix rapporté de 6,99 $ ensuite. Aucune heure limite exacte ni aucun '
+                           "fuseau horaire n'ont été annoncés, donc réclamer au dernier moment le "
+                           '27 est un pari ; réclamez plutôt tôt dans la semaine.'),
+                          ('h2', "Qui est Tagah, le maître de l'air libéré après 5 000 ans ?"),
+                          ('p',
+                           "Tagah vient d'Avatar Aang: The Last Airbender, le film d'animation "
+                           "arrivé sur Paramount+ en juillet 2026. Dans l'histoire du film, c'est "
+                           "un ancien maître de l'air qui se libère après quelque 5 000 ans, ce "
+                           'qui en fait un ajout très différent des jeunes héros que connaissent '
+                           'la plupart des joueurs. Là où Aang et ses amis représentent une '
+                           'nouvelle génération qui apprend les éléments, Tagah porte le poids '
+                           "d'un âge perdu de la maîtrise de l'air : des techniques plus "
+                           'anciennes, des rancunes plus anciennes et un style de combat bâti sur '
+                           'des siècles de discipline. Pour un jeu de combat, ce contraste vaut de '
+                           "l'or : un maître de l'air vétéran devrait bouger différemment d'un "
+                           "jeune moine joueur, en privilégiant le contrôle de l'espace, de grands "
+                           "courants d'air et des contres patients et punitifs plutôt que des "
+                           'acrobaties joyeuses. Ceux qui ont vu le film reconnaîtront le '
+                           'personnage immédiatement, et tous les autres découvriront un nouveau '
+                           "combattant mystérieux dont l'histoire se comprend dès sa première "
+                           'entrée.'),
+                          ('h2', 'Comment réclamer Tagah gratuitement, étape par étape'),
+                          ('p',
+                           "Le processus est simple, mais c'est une réclamation, pas un déblocage "
+                           'automatique : ne supposez pas que Tagah apparaîtra tout seul dans '
+                           "votre roster. D'abord, installez le patch 5.0 le 21 décembre dès qu'il "
+                           'est disponible sur votre plateforme ; les horaires peuvent différer '
+                           'entre PlayStation 5, Xbox Series X|S, Nintendo Switch, Nintendo Switch '
+                           "2 et Steam sur PC, et aucune heure de sortie unique n'a été annoncée. "
+                           'Ensuite, ouvrez la boutique de votre plateforme ou la section des '
+                           "extensions et DLC d'Avatar Legends: The Fighting Game et trouvez le "
+                           'pack de personnage Tagah. Puis vérifiez soigneusement que la fiche '
+                           "affiche gratuit ou 0,00 $ avant de confirmer : ce seul coup d'œil vous "
+                           'protège si une boutique met ses prix à jour trop tôt. Enfin, terminez '
+                           "la réclamation, téléchargez le pack et ouvrez l'écran de sélection des "
+                           'personnages pour confirmer que Tagah y est avec ses couleurs. '
+                           'Souvenez-vous que le DLC exige le jeu de base ; le pack gratuit '
+                           "n'inclut pas Avatar Legends lui-même. Si le pack n'apparaît pas le "
+                           'premier jour, redémarrez le jeu et revérifiez la boutique plus tard, '
+                           'car les boutiques publient parfois les fiches par vagues pendant la '
+                           'journée.'),
+                          ('h2',
+                           'Tout le reste du patch 5.0 : temple de Jharana, packs de soutien et '
+                           "Île du Temple de l'Air"),
+                          ('p',
+                           "Tagah est la tête d'affiche, mais le patch 5.0 est une mise à jour "
+                           'plus large. Un nouveau stage inspiré du temple de Jharana du film '
+                           'Avatar Aang rejoint la liste des stages comme extension payante, '
+                           'rapportée à 2,99 $. Deux packs de personnages de soutien — un pack de '
+                           'soutien hivernal et un pack de soutien bébé — ajoutent de nouvelles '
+                           "apparences de soutien et voix d'annonceur pour les joueurs qui aiment "
+                           'personnaliser la présentation de leurs matchs. Côté gratuit au-delà de '
+                           "Tagah, le stage de l'Île du Temple de l'Air reçoit une version mise à "
+                           'jour, et le patch apporte des améliorations de confort. Le patch 5.0 '
+                           'suit le patch 4.5 de novembre 2026, axé sur les performances, y '
+                           "compris des correctifs pour l'amarrage et le désamarrage sur Nintendo "
+                           'Switch 2 après une mise à jour de performance le mois précédent. Les '
+                           "notes d'équilibrage complètes ne faisaient pas partie des annonces "
+                           "d'avant-lancement, donc les joueurs compétitifs devraient lire les "
+                           'notes de leur plateforme une fois la mise à jour en ligne avant '
+                           "d'emmener Tagah en matchs classés."),
+                          ('h2',
+                           'Pourquoi une semaine de combattant gratuit compte pour les jeux de '
+                           'combat en 2026'),
+                          ('p',
+                           "Une fenêtre de réclamation gratuite d'une semaine est une conception "
+                           "de service en ligne intelligente, et elle en dit long sur l'état des "
+                           'jeux de combat à la fin de 2026. Les ajouts au roster sont le sang '
+                           'vital du genre : chaque nouveau personnage remodèle les affrontements, '
+                           'donne aux joueurs partis une raison de revenir et crée une nouvelle '
+                           "vague de vidéos, de guides et d'expérimentations en tournoi. En "
+                           'rendant Tagah gratuit une semaine puis payant ensuite, les '
+                           'développeurs récompensent la communauté existante, ramènent les '
+                           'possesseurs curieux dans le jeu pendant les fêtes et préservent un '
+                           "prix juste pour les retardataires. C'est la même philosophie que les "
+                           'essais gratuits, les week-ends gratuits et les portails de jeux en '
+                           'ligne gratuits : supprimer toutes les barrières pendant une courte '
+                           'fenêtre excitante, laisser le gameplay parler de lui-même et croire '
+                           'que le plaisir se transforme en fidélité. Pour les joueurs, la leçon '
+                           'est simple et précieuse : dans les jeux modernes, se connecter pendant '
+                           "les semaines d'événement vaut souvent de l'argent réel."),
+                          ('h2',
+                           'Pas de console à portée de main ? Des jeux en ligne gratuits pour fans '
+                           'de combat sur GoPlayNova'),
+                          ('p',
+                           'Si vous lisez ceci sur un téléphone sans votre console à proximité, '
+                           'vous pouvez quand même satisfaire votre envie de compétition dès '
+                           'maintenant. GoPlayNova héberge une grande bibliothèque de jeux en '
+                           'ligne gratuits qui fonctionnent instantanément dans le navigateur, '
+                           'sans téléchargement ni compte, en anglais, arabe, français, espagnol '
+                           "et portugais. Pour des réflexes rapides et la pression d'une arène, "
+                           'essayez {game:monster-survivors|Monster Survivors}, où des vagues '
+                           "d'ennemis testent la tenue de votre construction. Si vous préférez "
+                           "conquérir l'espace et déjouer vos rivaux, "
+                           '{game:territory-io-arena|Territory.io Arena} transforme chaque '
+                           "mouvement en décision risque-récompense, comme s'engager dans une "
+                           'attaque dans un jeu de combat. Les duels en un contre un vivent dans '
+                           '{game:basketball-duel|Basketball Duel} et {game:penalty-kings|Penalty '
+                           "Kings}, où lire son adversaire compte autant que l'exécution. Et pour "
+                           "plus d'actualités, de tendances et de guides de jeux, notre "
+                           '{articles|section articles} est mise à jour chaque jour.'),
+                          ('h2', "Ce qu'il faut surveiller après le patch 5.0"),
+                          ('p',
+                           "Trois questions décideront de l'ampleur de cette mise à jour. D'abord, "
+                           'quelle est la force de Tagah en vrais matchs ? Un personnage gratuit '
+                           'que tout le monde possède inondera les salons en ligne pendant les '
+                           "fêtes, donc son tableau d'affrontements se formera plus vite que "
+                           'presque tout ajout précédent. Ensuite, le stage du temple de Jharana '
+                           'et les packs de soutien trouveront-ils un public, ou les joueurs '
+                           'garderont-ils leur argent après avoir reçu le combattant gratuitement '
+                           "? Enfin, la suite : un patch 5.0 fin décembre suggère que l'équipe "
+                           'prépare un début 2027 solide, et les communautés de jeux de combat '
+                           "surveilleront le prochain teaser de roster. Quoi qu'il arrive, le "
+                           'geste immédiat est clair : mettez le jeu à jour, réclamez Tagah avant '
+                           "le 27 décembre, vérifiez qu'il est sur votre écran de sélection et "
+                           "profitez d'un nouveau maître de l'air pendant que le reste du monde "
+                           "décide encore s'il va payer pour lui."),
+                          ('h2', 'Questions fréquentes sur Tagah et le patch 5.0'),
+                          ('p',
+                           'Quand Tagah est-il gratuit dans Avatar Legends: The Fighting Game ? Il '
+                           'peut être réclamé gratuitement du 21 au 27 décembre 2026 avec le patch '
+                           '5.0, et les joueurs qui le réclament pendant cette fenêtre le gardent '
+                           'pour toujours. Considérez le 27 décembre comme la date limite, car '
+                           'certains documents mentionnent le 28 décembre comme le jour où le prix '
+                           "payant commence et aucune heure limite exacte n'a été annoncée."),
+                          ('p',
+                           'Que contient le pack Tagah gratuit ? Il contient le combattant jouable '
+                           "Tagah, 10 couleurs alternatives, une voix d'annonceur Tagah et un HUD "
+                           "unique pour le personnage. C'est le bundle complet du personnage, pas "
+                           "une version d'essai réduite."),
+                          ('p',
+                           'Combien coûtera Tagah après la semaine gratuite ? Les rapports fondés '
+                           'sur le communiqué de presse placent le prix à 6,99 $ après la fin de '
+                           'la fenêtre de réclamation. Les prix peuvent varier selon la région et '
+                           'la plateforme, vérifiez donc votre propre boutique.'),
+                          ('p',
+                           'Sur quelles plateformes le patch 5.0 est-il disponible ? Avatar '
+                           'Legends: The Fighting Game est disponible sur PlayStation 5, Xbox '
+                           'Series X|S, Nintendo Switch, Nintendo Switch 2 et PC via Steam, et le '
+                           'patch 5.0 est attendu sur ces plateformes, même si les horaires exacts '
+                           'peuvent différer. Le jeu de base est nécessaire pour utiliser le DLC '
+                           'Tagah.'),
+                          ('p',
+                           "Qu'ajoute encore le patch 5.0 ? Un stage payant du temple de Jharana "
+                           'inspiré du film Avatar Aang, des packs de soutien hivernal et bébé '
+                           "avec de nouvelles voix d'annonceur, une version mise à jour gratuite "
+                           "du stage de l'Île du Temple de l'Air et des améliorations de "
+                           'confort.')]},
+          'es': {'title': 'Avatar Legends: Tagah gratis para reclamar y quedártelo hasta el 27 de '
+                          'diciembre con el parche 5.0',
+                 'excerpt': 'El parche 5.0 de Avatar Legends: The Fighting Game llega el 21 de '
+                            'diciembre de 2026 con Tagah, el antiguo maestro aire de la película '
+                            'Avatar Aang. Reclama su pack de personaje gratis entre el 21 y el 27 '
+                            'de diciembre y quédatelo para siempre, con 10 colores, una voz de '
+                            'locutor de Tagah y un HUD único. Un escenario del templo de Jharana, '
+                            'dos packs de apoyo y una Isla del Templo Aire actualizada completan '
+                            'la actualización.',
+                 'seo_title': 'Avatar Legends: Tagah gratis hasta el 27 dic. 2026 — guía del '
+                              'parche 5.0 | GoPlayNova',
+                 'seo_desc': 'Tagah se une a Avatar Legends: The Fighting Game con el parche 5.0 '
+                             'el 21 de diciembre de 2026 y puede reclamarse gratis hasta el 27 de '
+                             'diciembre. Cómo reclamarlo, contenido del pack, escenario del templo '
+                             'de Jharana, plataformas y juegos gratis online para fans de la '
+                             'lucha.',
+                 'body': [('p',
+                           'Avatar Legends: The Fighting Game ofrece a sus jugadores un regalo '
+                           'navideño con una fecha límite estricta. El parche 5.0 se lanza el 21 '
+                           'de diciembre de 2026, y su incorporación estrella es Tagah, el antiguo '
+                           'maestro aire presentado en la película animada de 2026 Avatar Aang: '
+                           'The Last Airbender. Solo durante una semana, los propietarios del '
+                           'juego pueden reclamar el pack de personaje de Tagah completamente '
+                           'gratis y quedárselo para siempre. Cuando la ventana se cierre, pasará '
+                           'a ser contenido descargable de pago. Si juegas a este juego de lucha '
+                           '2D dibujado a mano en PlayStation, Xbox, Nintendo Switch, Switch 2 o '
+                           'PC, esta es la semana de conectarte, actualizar y reclamar. Y si te '
+                           'gustan los juegos gratis online y los juegos de lucha en general, la '
+                           'oferta también muestra cómo los juegos de lucha modernos hacen crecer '
+                           'sus plantillas mucho después del lanzamiento.'),
+                          ('h2', '¿Qué es exactamente gratis, y hasta cuándo?'),
+                          ('p',
+                           'El desarrollador Gameplay Group International y el editor Paramount '
+                           'Games Studio anunciaron el parche 5.0 en los días previos al '
+                           'lanzamiento, y medios como Nintendo Life confirmaron las fechas el 20 '
+                           'de diciembre. Tagah puede descargarse gratis entre el 21 y el 27 de '
+                           'diciembre de 2026, y quien lo reclame en esa ventana se lo queda '
+                           'permanentemente: no es una prueba temporal ni un alquiler. El pack es '
+                           'el paquete completo del personaje: el propio Tagah, 10 colores '
+                           'alternativos, una voz de locutor de Tagah y una interfaz única '
+                           'diseñada para el personaje. Una advertencia importa para tu '
+                           'calendario: parte del material de prensa presenta la oferta como '
+                           'gratuita hasta el 28 de diciembre, mientras que la frase oficial del '
+                           'tráiler y la mayoría de la cobertura dan del 21 al 27 de diciembre. La '
+                           'lectura más segura es que el 27 de diciembre es el último día completo '
+                           'de reclamación y que el precio de pago empieza el 28, con un precio '
+                           'reportado de 6,99 $ después. No se ha anunciado una hora límite exacta '
+                           'ni una zona horaria, así que reclamar en el último momento del día 27 '
+                           'es una apuesta; reclama mejor al principio de la semana.'),
+                          ('h2', '¿Quién es Tagah, el maestro aire que se liberó tras 5.000 años?'),
+                          ('p',
+                           'Tagah procede de Avatar Aang: The Last Airbender, la película animada '
+                           'que llegó a Paramount+ en julio de 2026. En la historia de la película '
+                           'es un antiguo maestro aire que se libera tras unos 5.000 años, lo que '
+                           'lo convierte en una incorporación muy distinta de los jóvenes héroes '
+                           'que conoce la mayoría de los jugadores. Donde Aang y sus amigos '
+                           'representan a una nueva generación que aprende los elementos, Tagah '
+                           'carga con el peso de una era perdida del aire control: técnicas más '
+                           'antiguas, rencores más antiguos y un estilo de lucha construido sobre '
+                           'siglos de disciplina. Para un juego de lucha, ese contraste es oro: un '
+                           'maestro aire veterano debería moverse de forma distinta a un joven '
+                           'monje juguetón, favoreciendo el control del espacio, amplias '
+                           'corrientes de aire y contraataques pacientes y castigadores frente a '
+                           'acrobacias alegres. Quienes vieron la película reconocerán al '
+                           'personaje al instante, y todos los demás descubrirán un nuevo luchador '
+                           'misterioso cuya historia se entiende desde su primera entrada.'),
+                          ('h2', 'Cómo reclamar a Tagah gratis, paso a paso'),
+                          ('p',
+                           'El proceso es sencillo, pero es una reclamación, no un desbloqueo '
+                           'automático, así que no supongas que Tagah aparecerá solo en tu '
+                           'plantilla. Primero, instala el parche 5.0 el 21 de diciembre en cuanto '
+                           'esté disponible en tu plataforma; los horarios pueden diferir entre '
+                           'PlayStation 5, Xbox Series X|S, Nintendo Switch, Nintendo Switch 2 y '
+                           'Steam en PC, y no se anunció una única hora de lanzamiento. Segundo, '
+                           'abre la tienda de tu plataforma o la sección de complementos y DLC de '
+                           'Avatar Legends: The Fighting Game y busca el pack de personaje de '
+                           'Tagah. Tercero, comprueba con cuidado que la ficha muestra gratis o '
+                           '0,00 $ antes de confirmar: ese vistazo te protege si una tienda '
+                           'actualiza sus precios antes de tiempo. Cuarto, completa la '
+                           'reclamación, descarga el pack y abre la pantalla de selección de '
+                           'personaje para confirmar que Tagah está allí con sus colores. Recuerda '
+                           'que el DLC requiere el juego base; el pack gratuito no incluye Avatar '
+                           'Legends en sí. Si el pack no aparece el primer día, reinicia el juego '
+                           'y vuelve a revisar la tienda más tarde, porque las tiendas a veces '
+                           'publican las fichas por oleadas durante el día.'),
+                          ('h2',
+                           'Todo lo demás del parche 5.0: templo de Jharana, packs de apoyo e Isla '
+                           'del Templo Aire'),
+                          ('p',
+                           'Tagah es el titular, pero el parche 5.0 es una actualización más '
+                           'amplia. Un nuevo escenario inspirado en el templo de Jharana de la '
+                           'película Avatar Aang se une a la lista de escenarios como complemento '
+                           'de pago, reportado en 2,99 $. Dos packs de personajes de apoyo —un '
+                           'pack de apoyo invernal y un pack de apoyo bebé— añaden nuevas '
+                           'apariencias de apoyo y voces de locutor para los jugadores que '
+                           'disfrutan personalizando la presentación de sus combates. En el lado '
+                           'gratuito más allá de Tagah, el escenario de la Isla del Templo Aire '
+                           'recibe una versión actualizada, y el parche trae mejoras de calidad de '
+                           'vida. El parche 5.0 sigue al parche 4.5 de noviembre de 2026, centrado '
+                           'en el rendimiento, incluidos arreglos para acoplar y desacoplar en '
+                           'Nintendo Switch 2 tras una actualización de rendimiento el mes '
+                           'anterior. Las notas completas de equilibrio no formaban parte de los '
+                           'anuncios previos, así que los jugadores competitivos deberían leer las '
+                           'notas de su plataforma cuando la actualización esté activa antes de '
+                           'llevar a Tagah a partidas clasificatorias.'),
+                          ('h2',
+                           'Por qué una semana de luchador gratis importa para los juegos de lucha '
+                           'en 2026'),
+                          ('p',
+                           'Una ventana de reclamación gratuita de una semana es un diseño '
+                           'inteligente de servicio en vivo, y dice mucho de dónde están los '
+                           'juegos de lucha a finales de 2026. Las incorporaciones a la plantilla '
+                           'son la sangre del género: cada personaje nuevo remodela los '
+                           'enfrentamientos, da a los jugadores que se fueron una razón para '
+                           'volver y crea una nueva oleada de vídeos, guías y experimentación en '
+                           'torneos. Al hacer a Tagah gratis una semana y de pago después, los '
+                           'desarrolladores recompensan a la comunidad actual, traen de vuelta a '
+                           'los propietarios curiosos durante las fiestas y conservan un precio '
+                           'justo para los que lleguen tarde. Es la misma filosofía detrás de las '
+                           'pruebas gratuitas, los fines de semana gratis y los portales de juegos '
+                           'gratis online: eliminar todas las barreras durante una ventana corta y '
+                           'emocionante, dejar que la jugabilidad hable por sí misma y confiar en '
+                           'que la diversión se convierte en lealtad. Para los jugadores, la '
+                           'lección es simple y valiosa: en los juegos modernos, conectarse '
+                           'durante las semanas de evento suele valer dinero real.'),
+                          ('h2',
+                           '¿Sin consola a mano? Juegos gratis online para fans de la lucha en '
+                           'GoPlayNova'),
+                          ('p',
+                           'Si lees esto en un teléfono sin tu consola cerca, aún puedes saciar '
+                           'tus ganas de competir ahora mismo. GoPlayNova alberga una gran '
+                           'biblioteca de juegos gratis online que funcionan al instante en el '
+                           'navegador, sin descarga ni cuenta, en inglés, árabe, francés, español '
+                           'y portugués. Para reflejos rápidos y presión de arena, prueba '
+                           '{game:monster-survivors|Monster Survivors}, donde oleadas de enemigos '
+                           'ponen a prueba cuánto aguanta tu construcción. Si prefieres conquistar '
+                           'espacio y superar a tus rivales, {game:territory-io-arena|Territory.io '
+                           'Arena} convierte cada movimiento en una decisión de riesgo y '
+                           'recompensa, como comprometerte con un ataque en un juego de lucha. Los '
+                           'duelos uno contra uno viven en {game:basketball-duel|Basketball Duel} '
+                           'y {game:penalty-kings|Penalty Kings}, donde leer a tu oponente importa '
+                           'tanto como la ejecución. Y para más noticias, tendencias y guías de '
+                           'juegos, nuestra {articles|sección de artículos} se actualiza cada '
+                           'día.'),
+                          ('h2', 'Qué vigilar después del parche 5.0'),
+                          ('p',
+                           'Tres preguntas decidirán la magnitud de esta actualización. Primero, '
+                           '¿qué tan fuerte es Tagah en combates reales? Un personaje gratuito que '
+                           'todo el mundo posee inundará las salas online durante las fiestas, así '
+                           'que su tabla de enfrentamientos se formará más rápido que casi '
+                           'cualquier incorporación anterior. Segundo, ¿encontrarán público el '
+                           'escenario del templo de Jharana y los packs de apoyo, o guardarán los '
+                           'jugadores su dinero tras recibir al luchador gratis? Tercero, qué '
+                           'viene después: un parche 5.0 a finales de diciembre sugiere que el '
+                           'equipo prepara un comienzo fuerte de 2027, y las comunidades de juegos '
+                           'de lucha vigilarán el próximo adelanto de plantilla. Pase lo que pase, '
+                           'el gesto inmediato está claro: actualiza el juego, reclama a Tagah '
+                           'antes del 27 de diciembre, verifica que esté en tu pantalla de '
+                           'selección y disfruta de un nuevo maestro aire mientras el resto del '
+                           'mundo aún decide si pagar por él.'),
+                          ('h2', 'Preguntas frecuentes sobre Tagah y el parche 5.0'),
+                          ('p',
+                           '¿Cuándo es gratis Tagah en Avatar Legends: The Fighting Game? Puede '
+                           'reclamarse gratis del 21 al 27 de diciembre de 2026 con el parche 5.0, '
+                           'y los jugadores que lo reclamen en esa ventana se lo quedan para '
+                           'siempre. Considera el 27 de diciembre como la fecha límite, porque '
+                           'parte del material menciona el 28 de diciembre como el día en que '
+                           'empieza el precio de pago y no se anunció una hora límite exacta.'),
+                          ('p',
+                           '¿Qué incluye el pack gratuito de Tagah? Incluye al luchador jugable '
+                           'Tagah, 10 colores alternativos, una voz de locutor de Tagah y un HUD '
+                           'único para el personaje. Es el paquete completo del personaje, no una '
+                           'versión de prueba recortada.'),
+                          ('p',
+                           '¿Cuánto costará Tagah después de la semana gratuita? Los informes '
+                           'basados en el comunicado de prensa sitúan el precio en 6,99 $ después '
+                           'de que termine la ventana de reclamación. Los precios pueden variar '
+                           'según la región y la plataforma, así que revisa tu propia tienda.'),
+                          ('p',
+                           '¿En qué plataformas está disponible el parche 5.0? Avatar Legends: The '
+                           'Fighting Game está disponible en PlayStation 5, Xbox Series X|S, '
+                           'Nintendo Switch, Nintendo Switch 2 y PC a través de Steam, y el parche '
+                           '5.0 se espera en esas plataformas, aunque los horarios exactos pueden '
+                           'diferir. Necesitas el juego base para usar el DLC de Tagah.'),
+                          ('p',
+                           '¿Qué más añade el parche 5.0? Un escenario de pago del templo de '
+                           'Jharana inspirado en la película Avatar Aang, packs de apoyo invernal '
+                           'y bebé con nuevas voces de locutor, una versión actualizada gratuita '
+                           'del escenario de la Isla del Templo Aire y mejoras de calidad de '
+                           'vida.')]},
+          'pt': {'title': 'Avatar Legends: Tagah grátis para resgatar e ficar até 27 de dezembro '
+                          'com o patch 5.0',
+                 'excerpt': 'O patch 5.0 de Avatar Legends: The Fighting Game chega a 21 de '
+                            'dezembro de 2026 com Tagah, o antigo dominador do ar do filme Avatar '
+                            'Aang. Resgata o pack de personagem grátis entre 21 e 27 de dezembro e '
+                            'fica com ele para sempre, com 10 cores, uma voz de locutor do Tagah e '
+                            'um HUD único. Um cenário do templo de Jharana, dois packs de apoio e '
+                            'uma Ilha do Templo do Ar atualizada completam a atualização.',
+                 'seo_title': 'Avatar Legends: Tagah grátis até 27 dez. 2026 — guia do patch 5.0 | '
+                              'GoPlayNova',
+                 'seo_desc': 'Tagah junta-se a Avatar Legends: The Fighting Game com o patch 5.0 a '
+                             '21 de dezembro de 2026 e pode ser resgatado grátis até 27 de '
+                             'dezembro. Como resgatar, conteúdo do pack, cenário do templo de '
+                             'Jharana, plataformas e jogos grátis online para fãs de luta.',
+                 'body': [('p',
+                           'Avatar Legends: The Fighting Game oferece aos jogadores um presente de '
+                           'festas com prazo rigoroso. O patch 5.0 é lançado a 21 de dezembro de '
+                           '2026, e a sua grande novidade é Tagah, o antigo dominador do ar '
+                           'apresentado no filme de animação de 2026 Avatar Aang: The Last '
+                           'Airbender. Apenas durante uma semana, os proprietários do jogo podem '
+                           'resgatar o pack de personagem do Tagah totalmente grátis e ficar com '
+                           'ele para sempre. Quando a janela fechar, passa a conteúdo '
+                           'descarregável pago. Se jogas este jogo de luta 2D desenhado à mão na '
+                           'PlayStation, Xbox, Nintendo Switch, Switch 2 ou PC, esta é a semana '
+                           'para entrar, atualizar e resgatar. E se gostas de jogos grátis online '
+                           'e de jogos de luta em geral, a oferta também mostra como os jogos de '
+                           'luta modernos fazem crescer os elencos muito depois do lançamento.'),
+                          ('h2', 'O que é exatamente grátis, e até quando?'),
+                          ('p',
+                           'O estúdio Gameplay Group International e a editora Paramount Games '
+                           'Studio anunciaram o patch 5.0 nos dias anteriores ao lançamento, e '
+                           'meios como a Nintendo Life confirmaram as datas a 20 de dezembro. '
+                           'Tagah pode ser descarregado grátis entre 21 e 27 de dezembro de 2026, '
+                           'e quem o resgatar nessa janela fica com ele permanentemente: não é um '
+                           'teste temporário nem um aluguer. O pack é o pacote completo da '
+                           'personagem: o próprio Tagah, 10 cores alternativas, uma voz de locutor '
+                           'do Tagah e uma interface única desenhada para a personagem. Um aviso '
+                           'importa para o teu calendário: parte do material de imprensa apresenta '
+                           'a oferta como grátis até 28 de dezembro, enquanto a frase oficial do '
+                           'trailer e a maioria da cobertura indicam 21 a 27 de dezembro. A '
+                           'leitura mais segura é que 27 de dezembro é o último dia completo de '
+                           'resgate e que o preço pago começa a 28, com um preço reportado de 6,99 '
+                           '$ depois. Não foi anunciada hora limite exata nem fuso horário, por '
+                           'isso resgatar no último momento do dia 27 é uma aposta; resgata antes, '
+                           'no início da semana.'),
+                          ('h2',
+                           'Quem é Tagah, o dominador do ar que se libertou após 5.000 anos?'),
+                          ('p',
+                           'Tagah vem de Avatar Aang: The Last Airbender, o filme de animação que '
+                           'chegou à Paramount+ em julho de 2026. Na história do filme é um antigo '
+                           'dominador do ar que se liberta após cerca de 5.000 anos, o que faz '
+                           'dele uma adição muito diferente dos jovens heróis que a maioria dos '
+                           'jogadores conhece. Onde Aang e os amigos representam uma nova geração '
+                           'a aprender os elementos, Tagah carrega o peso de uma era perdida da '
+                           'dominação do ar: técnicas mais antigas, rancores mais antigos e um '
+                           'estilo de luta construído sobre séculos de disciplina. Para um jogo de '
+                           'luta, esse contraste vale ouro: um dominador do ar veterano deve '
+                           'mover-se de forma diferente de um jovem monge brincalhão, favorecendo '
+                           'o controlo do espaço, amplas correntes de ar e contra-ataques '
+                           'pacientes e punitivos em vez de acrobacias alegres. Quem viu o filme '
+                           'reconhecerá a personagem de imediato, e todos os outros descobrirão um '
+                           'novo lutador misterioso cuja história se percebe desde a primeira '
+                           'entrada.'),
+                          ('h2', 'Como resgatar Tagah grátis, passo a passo'),
+                          ('p',
+                           'O processo é simples, mas é um resgate, não um desbloqueio automático, '
+                           'por isso não assumas que Tagah aparecerá sozinho no teu elenco. '
+                           'Primeiro, instala o patch 5.0 a 21 de dezembro assim que estiver '
+                           'disponível na tua plataforma; os horários podem diferir entre '
+                           'PlayStation 5, Xbox Series X|S, Nintendo Switch, Nintendo Switch 2 e '
+                           'Steam no PC, e não foi anunciada uma única hora de lançamento. '
+                           'Segundo, abre a loja da tua plataforma ou a secção de complementos e '
+                           'DLC de Avatar Legends: The Fighting Game e procura o pack de '
+                           'personagem do Tagah. Terceiro, confirma com cuidado que a ficha mostra '
+                           'grátis ou 0,00 $ antes de confirmar: esse olhar protege-te se uma loja '
+                           'atualizar os preços cedo demais. Quarto, conclui o resgate, descarrega '
+                           'o pack e abre o ecrã de seleção de personagem para confirmar que Tagah '
+                           'lá está com as suas cores. Lembra-te de que o DLC exige o jogo base; o '
+                           'pack grátis não inclui Avatar Legends em si. Se o pack não aparecer no '
+                           'primeiro dia, reinicia o jogo e volta a verificar a loja mais tarde, '
+                           'porque as lojas por vezes publicam as fichas em vagas durante o dia.'),
+                          ('h2',
+                           'Tudo o resto do patch 5.0: templo de Jharana, packs de apoio e Ilha do '
+                           'Templo do Ar'),
+                          ('p',
+                           'Tagah é o título principal, mas o patch 5.0 é uma atualização mais '
+                           'ampla. Um novo cenário inspirado no templo de Jharana do filme Avatar '
+                           'Aang junta-se à lista de cenários como complemento pago, reportado a '
+                           '2,99 $. Dois packs de personagens de apoio — um pack de apoio de '
+                           'inverno e um pack de apoio bebé — acrescentam novas aparências de '
+                           'apoio e vozes de locutor para jogadores que gostam de personalizar a '
+                           'apresentação dos combates. No lado grátis para além de Tagah, o '
+                           'cenário da Ilha do Templo do Ar recebe uma versão atualizada, e o '
+                           'patch traz melhorias de qualidade de vida. O patch 5.0 segue-se ao '
+                           'patch 4.5 de novembro de 2026, centrado no desempenho, incluindo '
+                           'correções para acoplar e desacoplar na Nintendo Switch 2 após uma '
+                           'atualização de desempenho no mês anterior. As notas completas de '
+                           'equilíbrio não faziam parte dos anúncios prévios, por isso os '
+                           'jogadores competitivos devem ler as notas da sua plataforma quando a '
+                           'atualização estiver ativa antes de levar Tagah para partidas '
+                           'classificatórias.'),
+                          ('h2',
+                           'Porque é que uma semana de lutador grátis importa para os jogos de '
+                           'luta em 2026'),
+                          ('p',
+                           'Uma janela de resgate grátis de uma semana é um desenho inteligente de '
+                           'serviço ao vivo, e diz muito sobre onde estão os jogos de luta no fim '
+                           'de 2026. As adições ao elenco são o sangue do género: cada nova '
+                           'personagem remodela os confrontos, dá aos jogadores afastados uma '
+                           'razão para voltar e cria uma nova vaga de vídeos, guias e '
+                           'experimentação em torneios. Ao tornar Tagah grátis por uma semana e '
+                           'pago depois, os criadores recompensam a comunidade atual, trazem de '
+                           'volta os proprietários curiosos durante as festas e mantêm um preço '
+                           'justo para quem chegar tarde. É a mesma filosofia por trás dos testes '
+                           'grátis, dos fins de semana grátis e dos portais de jogos grátis '
+                           'online: remover todas as barreiras durante uma janela curta e '
+                           'emocionante, deixar a jogabilidade falar por si e confiar que a '
+                           'diversão se transforma em lealdade. Para os jogadores, a lição é '
+                           'simples e valiosa: nos jogos modernos, entrar durante as semanas de '
+                           'evento vale muitas vezes dinheiro real.'),
+                          ('h2',
+                           'Sem consola à mão? Jogos grátis online para fãs de luta no GoPlayNova'),
+                          ('p',
+                           'Se lês isto num telemóvel sem a consola por perto, ainda podes saciar '
+                           'a vontade de competir agora mesmo. O GoPlayNova alberga uma grande '
+                           'biblioteca de jogos grátis online que funcionam de imediato no '
+                           'navegador, sem descarga nem conta, em inglês, árabe, francês, espanhol '
+                           'e português. Para reflexos rápidos e pressão de arena, experimenta '
+                           '{game:monster-survivors|Monster Survivors}, onde vagas de inimigos '
+                           'testam quanto a tua construção aguenta. Se preferes conquistar espaço '
+                           'e superar rivais, {game:territory-io-arena|Territory.io Arena} '
+                           'transforma cada movimento numa decisão de risco e recompensa, como '
+                           'comprometeres-te com um ataque num jogo de luta. Os duelos um contra '
+                           'um vivem em {game:basketball-duel|Basketball Duel} e '
+                           '{game:penalty-kings|Penalty Kings}, onde ler o adversário importa '
+                           'tanto como a execução. E para mais notícias, tendências e guias de '
+                           'jogos, a nossa {articles|secção de artigos} é atualizada todos os '
+                           'dias.'),
+                          ('h2', 'O que vigiar depois do patch 5.0'),
+                          ('p',
+                           'Três perguntas decidirão a dimensão desta atualização. Primeiro, quão '
+                           'forte é Tagah em combates reais? Uma personagem grátis que todos '
+                           'possuem inundará as salas online durante as festas, por isso a sua '
+                           'tabela de confrontos formar-se-á mais depressa do que quase qualquer '
+                           'adição anterior. Segundo, encontrarão público o cenário do templo de '
+                           'Jharana e os packs de apoio, ou guardarão os jogadores o dinheiro '
+                           'depois de receberem o lutador grátis? Terceiro, o que vem a seguir: um '
+                           'patch 5.0 no fim de dezembro sugere que a equipa prepara um início '
+                           'forte de 2027, e as comunidades de jogos de luta vigiarão o próximo '
+                           'vislumbre de elenco. Aconteça o que acontecer, o gesto imediato é '
+                           'claro: atualiza o jogo, resgata Tagah antes de 27 de dezembro, '
+                           'verifica que está no teu ecrã de seleção e desfruta de um novo '
+                           'dominador do ar enquanto o resto do mundo ainda decide se paga por '
+                           'ele.'),
+                          ('h2', 'Perguntas frequentes sobre Tagah e o patch 5.0'),
+                          ('p',
+                           'Quando é Tagah grátis em Avatar Legends: The Fighting Game? Pode ser '
+                           'resgatado grátis de 21 a 27 de dezembro de 2026 com o patch 5.0, e os '
+                           'jogadores que o resgatarem nessa janela ficam com ele para sempre. '
+                           'Considera 27 de dezembro como o prazo, porque parte do material '
+                           'menciona 28 de dezembro como o dia em que o preço pago começa e não '
+                           'foi anunciada hora limite exata.'),
+                          ('p',
+                           'O que inclui o pack grátis do Tagah? Inclui o lutador jogável Tagah, '
+                           '10 cores alternativas, uma voz de locutor do Tagah e um HUD único para '
+                           'a personagem. É o pacote completo da personagem, não uma versão de '
+                           'teste reduzida.'),
+                          ('p',
+                           'Quanto custará Tagah depois da semana grátis? Os relatos baseados no '
+                           'comunicado de imprensa colocam o preço em 6,99 $ depois de terminar a '
+                           'janela de resgate. Os preços podem variar por região e plataforma, por '
+                           'isso verifica a tua própria loja.'),
+                          ('p',
+                           'Em que plataformas está disponível o patch 5.0? Avatar Legends: The '
+                           'Fighting Game está disponível na PlayStation 5, Xbox Series X|S, '
+                           'Nintendo Switch, Nintendo Switch 2 e PC através da Steam, e o patch '
+                           '5.0 é esperado nessas plataformas, embora os horários exatos possam '
+                           'diferir. Precisas do jogo base para usar o DLC do Tagah.'),
+                          ('p',
+                           'O que mais acrescenta o patch 5.0? Um cenário pago do templo de '
+                           'Jharana inspirado no filme Avatar Aang, packs de apoio de inverno e '
+                           'bebé com novas vozes de locutor, uma versão atualizada grátis do '
+                           'cenário da Ilha do Templo do Ar e melhorias de qualidade de vida.')]}}},{'slug': 'mobile-legends-most-popular-esports-game-2026-5-68-million',
  'date': '2026-12-20',
  'hero': 'esports-players-arena-photo-2026.webp',
  'hero_kind': 'real',
