@@ -15,7 +15,1062 @@
 # Body blocks: ("h2", text) / ("p", text). Inline internal links:
 #   {game:<slug>|<label>}  {cat:<slug>|<label>}  {articles|<label>}
 # Arabic copy is Fusha (owner order). No invented statistics or fake news.
-ARTICLES = [{'slug': 'hela-of-mice-and-magic-december-2026-cozy-coop-game-pass',
+ARTICLES = [{'slug': 'silksong-sea-of-sorrow-free-expansion-december-2026',
+ 'date': '2026-12-21',
+ 'hero': 'silksong-sea-sorrow-sea-cave-photo.webp',
+ 'hero_kind': 'real',
+ 'inline': 'silksong-sea-sorrow-ocean-islands-art.webp',
+ 'inline_kind': 'generated',
+ 'inline_alt': {'en': 'Illustration of a small cloaked insect knight with a needle overlooking a '
+                      'forgotten sea with islands, stone forts and caverns beneath turquoise waves',
+                'ar': 'رسم لفارس حشرة صغير بعباءة وإبرة يطل على بحر منسي فيه جزر وحصون حجرية وكهوف '
+                      'تحت أمواج فيروزية',
+                'fr': 'Illustration d’un petit chevalier insecte en cape avec une aiguille '
+                      'surplombant une mer oubliée, îles, forts de pierre et cavernes sous les '
+                      'vagues turquoise',
+                'es': 'Ilustración de un pequeño caballero insecto con capa y aguja mirando un mar '
+                      'olvidado con islas, fuertes de piedra y cavernas bajo olas turquesa',
+                'pt': 'Ilustração de um pequeno cavaleiro inseto de capa e agulha a olhar para um '
+                      'mar esquecido com ilhas, fortes de pedra e cavernas sob ondas turquesa'},
+ 'related': ['escape-room-mysteries', 'hidden-treasure', 'arrow-escape', 'museum-of-secrets'],
+ 'i18n': {'en': {'title': 'Silksong Sea of Sorrow Is Out Now Free: How to Start the Ocean '
+                          'Expansion',
+                 'excerpt': 'Hollow Knight: Silksong received its first major expansion, Sea of '
+                            'Sorrow, free for every owner on 11 December 2026. A forgotten ocean '
+                            'of islands, forts and deep caverns, new bosses and new music — here '
+                            'is how to start it from Act 2.',
+                 'seo_title': 'Silksong Sea of Sorrow Free Expansion: How to Start, Act 2, '
+                              'Platforms | GoPlayNova',
+                 'seo_desc': 'Silksong Sea of Sorrow launched free on 11 December 2026 for all '
+                             'owners: ocean islands, forts, caverns, new bosses, Christopher '
+                             'Larkin music. How to start from Act 2, plus free online games.',
+                 'body': [('p',
+                           'Some expansions arrive with a price tag, a season pass and a marketing '
+                           'campaign. Sea of Sorrow arrived the Team Cherry way: quietly, '
+                           'completely, and free. Hollow Knight: Silksong received its first major '
+                           'expansion on 11 December 2026, and every player who owns the base game '
+                           'already has it, because it shipped as a free content update rather '
+                           'than a separate purchase. Hornet now has a whole forgotten ocean to '
+                           'explore above and beneath Pharloom — islands to cross, forts to breach '
+                           'and deep caverns waiting under the waves. If you have been looking for '
+                           'a reason to return to one of the defining indie games of the decade, '
+                           'this is it. And if you simply love exploring mysterious worlds between '
+                           'sessions of free online games, this guide explains what Sea of Sorrow '
+                           'adds, how to start it, what you need first and why its free release '
+                           'matters.'),
+                          ('h2', 'What is Sea of Sorrow?'),
+                          ('p',
+                           'Sea of Sorrow is the first major post-launch expansion for Hollow '
+                           'Knight: Silksong, the 2025 sequel that put players in the cloak of '
+                           'Hornet, princess-protector of Hallownest, captured and taken to the '
+                           'haunted silk kingdom of Pharloom. Team Cherry announced the expansion '
+                           'during its Cherry Time presentation on 27 November 2026 and released '
+                           'it two weeks later, on 11 December, at 7 a.m. Pacific Time across '
+                           'every platform at once. The studio describes a nautical journey: '
+                           'travel across islands, through forts and into deep caverns beneath the '
+                           'waves of Pharloom’s long-forgotten sea, with new characters to meet, '
+                           'epic bosses to fight and a fresh soundtrack from Christopher Larkin, '
+                           'the composer behind both Hollow Knight and Silksong.'),
+                          ('p',
+                           'That description matters because of what it promises structurally. '
+                           'Silksong’s base game is a kingdom of verticality — bells, citadels, '
+                           'marrow-deep tunnels and silk-threaded heights. An ocean region changes '
+                           'the geometry of exploration: horizontal journeys between islands, '
+                           'structures built to be approached from the water, and caverns that sit '
+                           'below a surface you can see but cannot simply walk across. For a '
+                           'metroidvania, where every new area recontextualises the abilities you '
+                           'already own, a sea is not just a new coat of paint. It is a new kind '
+                           'of space, and the expansion builds its identity around crossing it.'),
+                          ('h2', 'Is Sea of Sorrow really free?'),
+                          ('p',
+                           'Yes — completely. Sea of Sorrow costs nothing beyond owning Hollow '
+                           'Knight: Silksong. There is no separate store page, no season pass, no '
+                           'upgrade edition and nothing to redeem: update the game to the newest '
+                           'version and the new content is simply inside. That includes players '
+                           'who play through Game Pass, since the expansion is part of the base '
+                           'game update rather than paid downloadable content. The base game '
+                           'itself remains a paid title, listed at 19.99 US dollars on Steam, and '
+                           'it was discounted to 14.99 dollars during the launch window until 14 '
+                           'December; that offer has ended, but anyone buying Silksong today still '
+                           'receives Sea of Sorrow included at no extra cost.'),
+                          ('p',
+                           'Free expansions of this size are rare, and they are worth pausing on. '
+                           'Team Cherry built its reputation partly on exactly this generosity — '
+                           'the original Hollow Knight received multiple free content packs — and '
+                           'Sea of Sorrow continues that tradition at a moment when much of the '
+                           'industry charges for every additional hour. For players, the practical '
+                           'effect is simple: the version of Silksong you own today is bigger than '
+                           'the version you bought, and returning to Pharloom costs you nothing '
+                           'but time. It is the same spirit that keeps browser players coming back '
+                           'to free online games: the best invitation to play is one with no '
+                           'barrier at the door.'),
+                          ('h2', 'Platforms and versions: where can you play it?'),
+                          ('p',
+                           'Sea of Sorrow arrived on every system that runs Silksong: PC through '
+                           'Steam, GOG, the Humble Store and the Microsoft Store; PlayStation 4 '
+                           'and PlayStation 5; Xbox One and Xbox Series X|S; and Nintendo Switch '
+                           'and Nintendo Switch 2. The rollout began at 7 a.m. Pacific, 10 a.m. '
+                           'Eastern and 3 p.m. GMT on 11 December, unlocking at midnight on 12 '
+                           'December in Japan. Because it is an update rather than downloadable '
+                           'content, there was no preload and no separate download to hunt for in '
+                           'a store menu — if your copy has not updated by itself, checking for '
+                           'updates manually is the only step required.'),
+                          ('p',
+                           'Team Cherry has also moved quickly on fixes. The launch build was '
+                           'labelled version 1.1.33339, and a first patch, version 1.1.33404, '
+                           'followed within days — Steam notes appeared on 14 December and the '
+                           'patch reached all platforms by 15 December, addressing 23 issues. If '
+                           'you are starting the expansion now, make sure you are on the newest '
+                           'version before you set sail; a small seaweed detail beside Hornet’s '
+                           'needle on the title screen is one sign the Sea of Sorrow content is '
+                           'installed.'),
+                          ('h2', 'How to start Sea of Sorrow from Act 2'),
+                          ('p',
+                           'You do not need to finish Silksong to begin. Sea of Sorrow can be '
+                           'started from around the middle of Act 2, and it works with your '
+                           'existing save file. Before setting out, you will want three movement '
+                           'abilities in hand: Clawline, the Faydown Cloak and Cling Grip. With '
+                           'those ready, travel to Pale Lake and swim to its far eastern side, '
+                           'climb the tunnel there and break through the wall on the right. Follow '
+                           'the passages beyond to the Chapel of the Seafarer, break its left '
+                           'wall, drop down and Bind the corpse you find inside. Hornet wakes in '
+                           'Pharloom Bay, the expansion’s hub town, and the ocean opens from '
+                           'there.'),
+                          ('p',
+                           'If you are later in the game and unsure where to look, Team Cherry '
+                           'left a signpost inside the fiction: a new wish appears on the wishwall '
+                           'in Bellhart, pointing the way toward the sea. It is a '
+                           'characteristically elegant piece of design — the game tells you where '
+                           'to go through its own systems rather than a menu popup. And if the '
+                           'route through Pale Lake feels like a puzzle in itself, that is very '
+                           'much the point: in a metroidvania, finding the door is part of the '
+                           'adventure. Players who enjoy that kind of discovery in smaller doses '
+                           'can scratch the same itch with our {game:escape-room-mysteries|Escape '
+                           'Room Mysteries} or the wider {cat:puzzle|puzzle games} collection '
+                           'while Hornet rests.'),
+                          ('h2', 'What is new: islands, forts, caverns, bosses and music'),
+                          ('p',
+                           'The expansion adds a large ocean region above and below Pharloom. On '
+                           'the surface there are islands to explore and forts to cross; beneath '
+                           'the waves, deep caverns continue the journey downward. New characters '
+                           'populate the route, new enemies guard it, and Team Cherry promises '
+                           'epic bosses in the tradition the studio is famous for — demanding, '
+                           'pattern-driven fights that reward patience and punish panic. A new '
+                           'crest, the Seafarer Crest, and new tools join Hornet’s arsenal, and '
+                           'completionists now chase a raised ceiling, with guides already '
+                           'tracking a 107 percent checklist for the expanded game.'),
+                          ('p',
+                           'Christopher Larkin’s new music deserves its own mention. The Hollow '
+                           'Knight soundtracks are beloved far beyond the games themselves, and a '
+                           'sea setting gives Larkin a new palette: the loneliness of open water, '
+                           'the creak of old forts, the muffled dark below the surface. In a game '
+                           'with so little dialogue, music carries much of the storytelling, and a '
+                           'fresh score is effectively a fresh set of places to feel. Team Cherry '
+                           'has not said how long Sea of Sorrow runs, and the studio’s history '
+                           'suggests players will be mapping its secrets for weeks — hidden '
+                           'passages, optional fights and lore fragments are the connective tissue '
+                           'of everything it makes.'),
+                          ('h2', 'Why a free expansion matters in December 2026'),
+                          ('p',
+                           'December 2026 has been a crowded month: giant remakes, a free-to-play '
+                           'Path of Exile 2, holiday sales everywhere. In that noise, a free '
+                           'expansion for a game millions already own is a different kind of '
+                           'event. It rewards the players who showed up first, it gives lapsed '
+                           'players a reason to reinstall, and it gives new players a bigger game '
+                           'for the same price — all without asking anyone for another '
+                           'transaction. Analysts often talk about engagement as something bought '
+                           'with battle passes; Sea of Sorrow is a reminder that goodwill '
+                           'compounds too, and that a small studio with a beloved game can '
+                           'generate enormous attention simply by giving its community more of '
+                           'what it loves.'),
+                          ('p',
+                           'There is also a lesson here for anyone who makes or plays games at any '
+                           'scale. The distance between a paid game, a free expansion and a free '
+                           'browser game is smaller than it looks: all of them live or die on '
+                           'whether a player who tries them once wants to come back tomorrow. '
+                           'Generosity — of content, of access, of respect for the player’s time — '
+                           'is a design value, not just a pricing one. It is why our own catalogue '
+                           'of more than 120 games keeps growing with new titles added regularly, '
+                           'and why the {articles|articles section} keeps following the launches '
+                           'and trends shaping how people play.'),
+                          ('h2', 'Should you return to Pharloom now?'),
+                          ('p',
+                           'If you own Silksong and reached Act 2, the answer is an easy yes: '
+                           'update the game, check the Bellhart wishwall, and head for Pale Lake. '
+                           'If you own it but bounced off its difficulty, Sea of Sorrow will not '
+                           'soften the game for you — Team Cherry’s bosses remain demanding — but '
+                           'the new region is reachable from mid-Act 2 rather than locked behind '
+                           'the ending, so a fresh attempt has a clear, exciting destination. And '
+                           'if you have never played Silksong, buying it now means buying the '
+                           'largest version of the game that has ever existed, expansion included, '
+                           'for the price of a modest dinner. Few December releases offer better '
+                           'value than that.'),
+                          ('h2', 'Frequently asked questions about Sea of Sorrow'),
+                          ('h3', 'When did Sea of Sorrow release?'),
+                          ('p',
+                           'Sea of Sorrow released on 11 December 2026 at 7 a.m. Pacific Time, '
+                           'announced during Team Cherry’s Cherry Time presentation on 27 November '
+                           '2026.'),
+                          ('h3', 'How much does Sea of Sorrow cost?'),
+                          ('p',
+                           'Nothing. It is a free update for everyone who owns Hollow Knight: '
+                           'Silksong, on every platform, including Game Pass. There is no separate '
+                           'purchase, season pass or redeem code.'),
+                          ('h3', 'Do I need to finish Silksong first?'),
+                          ('p',
+                           'No. The expansion can be started from around the middle of Act 2 with '
+                           'your existing save. You will want Clawline, the Faydown Cloak and '
+                           'Cling Grip, then head to the far east side of Pale Lake toward the '
+                           'Chapel of the Seafarer.'),
+                          ('h3', 'What does Sea of Sorrow add?'),
+                          ('p',
+                           'A large ocean region above and below Pharloom with islands, forts and '
+                           'deep caverns, new characters and enemies, epic bosses, the Seafarer '
+                           'Crest and new tools, plus new music by Christopher Larkin. Completion '
+                           'now stretches toward 107 percent.'),
+                          ('h3', 'Which platforms have Sea of Sorrow?'),
+                          ('p',
+                           'All of them: PC (Steam, GOG, Humble, Microsoft Store), PlayStation 4 '
+                           'and 5, Xbox One and Series X|S, and Nintendo Switch and Switch 2. Just '
+                           'update Silksong to the newest version.')]},
+          'ar': {'title': 'توسعة Silksong Sea of Sorrow متاحة الآن مجانا: كيفية بدء توسعة المحيط',
+                 'excerpt': 'حصلت Hollow Knight: Silksong على توسعتها الكبرى الأولى Sea of Sorrow '
+                            'مجانا لجميع المالكين في 11 ديسمبر 2026. محيط منسي من الجزر والحصون '
+                            'والكهوف العميقة، وزعماء جدد وموسيقى جديدة، وإليك كيفية بدئها من الفصل '
+                            'الثاني.',
+                 'seo_title': 'توسعة Silksong Sea of Sorrow المجانية: كيفية البدء والفصل الثاني '
+                              'والمنصات | GoPlayNova',
+                 'seo_desc': 'صدرت توسعة Silksong Sea of Sorrow مجانا في 11 ديسمبر 2026 لجميع '
+                             'المالكين: جزر محيط وحصون وكهوف وزعماء جدد وموسيقى Christopher '
+                             'Larkin. كيفية البدء من الفصل الثاني، مع ألعاب أونلاين مجانية.',
+                 'body': [('p',
+                           'تصل بعض التوسعات مصحوبة بسعر وتذكرة موسمية وحملة تسويقية. أما Sea of '
+                           'Sorrow فقد وصلت على طريقة Team Cherry: بهدوء، وبصورة كاملة، ومجانا. '
+                           'حصلت Hollow Knight: Silksong على توسعتها الكبرى الأولى في 11 ديسمبر '
+                           '2026، وأصبحت موجودة بالفعل لدى كل لاعب يمتلك اللعبة الأساسية، لأنها '
+                           'صدرت بوصفها تحديث محتوى مجانيا لا عملية شراء منفصلة. أصبح لدى Hornet '
+                           'الآن محيط منسي كامل تستكشفه فوق Pharloom وتحتها، فيه جزر تعبرها وحصون '
+                           'تقتحمها وكهوف عميقة تنتظر تحت الأمواج. إذا كنت تبحث عن سبب للعودة إلى '
+                           'واحدة من أبرز ألعاب المطورين المستقلين في هذا العقد، فهذا هو السبب. '
+                           'وإذا كنت تحب ببساطة استكشاف عوالم غامضة بين جلسات ألعاب أونلاين '
+                           'مجانية، فسيشرح هذا الدليل ما تضيفه Sea of Sorrow، وكيفية بدئها، وما '
+                           'تحتاج إليه أولا، ولماذا يهم إصدارها المجاني.'),
+                          ('h2', 'ما هي توسعة Sea of Sorrow؟'),
+                          ('p',
+                           'تعد Sea of Sorrow أول توسعة كبرى بعد الإطلاق للعبة Hollow Knight: '
+                           'Silksong، وهي الجزء التالي الصادر عام 2025 الذي وضع اللاعبين في عباءة '
+                           'Hornet، أميرة Hallownest وحاميتها، بعد أسرها ونقلها إلى مملكة الحرير '
+                           'المسكونة Pharloom. أعلن استوديو Team Cherry عن التوسعة خلال عرضه '
+                           'Cherry Time في 27 نوفمبر 2026، وأصدرها بعد أسبوعين، في 11 ديسمبر، عند '
+                           'الساعة 7 صباحا بتوقيت المحيط الهادئ على جميع المنصات في وقت واحد. يصف '
+                           'الاستوديو رحلة بحرية: السفر عبر الجزر، ومن خلال الحصون، وإلى كهوف '
+                           'عميقة تحت أمواج بحر Pharloom المنسي منذ زمن طويل، مع شخصيات جديدة '
+                           'تقابلها، وزعماء ملحميين تقاتلهم، وموسيقى تصويرية جديدة من Christopher '
+                           'Larkin، المؤلف الموسيقي الذي يقف خلف Hollow Knight وSilksong معا.'),
+                          ('p',
+                           'يهم هذا الوصف بسبب ما يعد به من الناحية البنيوية. تقوم اللعبة الأساسية '
+                           'في Silksong على مملكة عمودية، فيها أجراس وقلاع وأنفاق عميقة كالنخاع '
+                           'ومرتفعات مشدودة بخيوط الحرير. أما منطقة المحيط فتغير هندسة الاستكشاف: '
+                           'رحلات أفقية بين الجزر، ومبان صممت لتقترب منها من جهة الماء، وكهوف تقع '
+                           'تحت سطح تراه لكن لا تستطيع ببساطة المشي عبره. وفي لعبة من نوع '
+                           'Metroidvania، حيث تمنح كل منطقة جديدة معنى مختلفا للقدرات التي تمتلكها '
+                           'بالفعل، لا يكون البحر مجرد طلاء جديد. إنه نوع جديد من المساحة، وتبني '
+                           'التوسعة هويتها حول عبوره.'),
+                          ('h2', 'هل توسعة Sea of Sorrow مجانية حقا؟'),
+                          ('p',
+                           'نعم، مجانية تماما. لا تكلف Sea of Sorrow شيئا يتجاوز امتلاك Hollow '
+                           'Knight: Silksong. فليست لها صفحة متجر منفصلة، ولا تذكرة موسمية، ولا '
+                           'نسخة ترقية، ولا شيء تحتاج إلى استبداله برمز؛ حدث اللعبة إلى أحدث إصدار '
+                           'وسيكون المحتوى الجديد موجودا داخلها ببساطة. ويشمل ذلك اللاعبين الذين '
+                           'يلعبون عبر Game Pass، لأن التوسعة جزء من تحديث اللعبة الأساسية لا '
+                           'محتوى قابلا للتنزيل مدفوعا. أما اللعبة الأساسية نفسها فما تزال عنوانا '
+                           'مدفوعا، مدرجا بسعر 19.99 دولارا أمريكيا على Steam، وقد خفض سعرها إلى '
+                           '14.99 دولارا خلال فترة الإطلاق حتى 14 ديسمبر؛ انتهى ذلك العرض، لكن كل '
+                           'من يشتري Silksong اليوم ما يزال يحصل على Sea of Sorrow مشمولة دون أي '
+                           'تكلفة إضافية.'),
+                          ('p',
+                           'نادرا ما تكون التوسعات المجانية بهذا الحجم، وهي تستحق التوقف عندها. '
+                           'بنى Team Cherry سمعته جزئيا على هذا السخاء تحديدا، إذ حصلت Hollow '
+                           'Knight الأصلية على حزم محتوى مجانية متعددة، وتواصل Sea of Sorrow هذا '
+                           'التقليد في وقت تفرض فيه أجزاء كبيرة من الصناعة رسوما مقابل كل ساعة '
+                           'إضافية. وبالنسبة إلى اللاعبين، فالأثر العملي بسيط: نسخة Silksong التي '
+                           'تمتلكها اليوم أكبر من النسخة التي اشتريتها، والعودة إلى Pharloom لا '
+                           'تكلفك سوى الوقت. إنها الروح نفسها التي تجعل لاعبي المتصفح يعودون إلى '
+                           'ألعاب أونلاين مجانية: فأفضل دعوة إلى اللعب هي التي لا تضع حاجزا عند '
+                           'الباب.'),
+                          ('h2', 'المنصات والإصدارات: أين يمكنك لعبها؟'),
+                          ('p',
+                           'وصلت Sea of Sorrow إلى كل نظام يشغل Silksong: الحاسوب عبر Steam وGOG '
+                           'وHumble Store وMicrosoft Store، وPlayStation 4 وPlayStation 5، وXbox '
+                           'One وXbox Series X|S، وNintendo Switch وNintendo Switch 2. بدأ الإطلاق '
+                           'عند الساعة 7 صباحا بتوقيت المحيط الهادئ، و10 صباحا بالتوقيت الشرقي، و3 '
+                           'مساء بتوقيت غرينتش في 11 ديسمبر، وفتح عند منتصف الليل في 12 ديسمبر في '
+                           'اليابان. ولأنها تحديث لا محتوى قابل للتنزيل، لم يكن هناك تنزيل مسبق '
+                           'ولا تنزيل منفصل تبحث عنه في قائمة متجر؛ فإذا لم تحدث نسختك من تلقاء '
+                           'نفسها، فإن التحقق من التحديثات يدويا هو الخطوة الوحيدة المطلوبة.'),
+                          ('p',
+                           'تحرك Team Cherry بسرعة أيضا على صعيد الإصلاحات. حمل إصدار الإطلاق رقم '
+                           'النسخة 1.1.33339، ثم تبعه تصحيح أول برقم النسخة 1.1.33404 خلال أيام؛ '
+                           'ظهرت ملاحظات Steam في 14 ديسمبر ووصل التصحيح إلى جميع المنصات بحلول 15 '
+                           'ديسمبر، إذ عالج 23 مشكلة. إذا كنت تبدأ التوسعة الآن، فتأكد من أنك على '
+                           'أحدث نسخة قبل أن تبحر؛ ومن علامات تثبيت محتوى Sea of Sorrow تفصيل صغير '
+                           'من الأعشاب البحرية بجانب إبرة Hornet على شاشة العنوان.'),
+                          ('h2', 'كيفية بدء Sea of Sorrow من الفصل الثاني'),
+                          ('p',
+                           'لا تحتاج إلى إنهاء Silksong لكي تبدأ. يمكن بدء Sea of Sorrow من منتصف '
+                           'الفصل الثاني تقريبا، وهي تعمل مع ملف الحفظ الموجود لديك. قبل الانطلاق، '
+                           'ستريد ثلاث قدرات حركة في متناولك: Clawline وFaydown Cloak وCling Grip. '
+                           'وبعد تجهيزها، سافر إلى Pale Lake واسبح إلى طرفها الشرقي البعيد، واصعد '
+                           'النفق هناك وحطم الجدار على اليمين. اتبع الممرات التالية إلى Chapel of '
+                           'the Seafarer، وحطم جدارها الأيسر، وانزل إلى الأسفل واستخدم Bind على '
+                           'الجثة التي تجدها في الداخل. تستيقظ Hornet في Pharloom Bay، بلدة مركز '
+                           'التوسعة، وينفتح المحيط من هناك.'),
+                          ('p',
+                           'إذا كنت في مرحلة متأخرة من اللعبة ولا تعرف أين تبحث، فقد ترك Team '
+                           'Cherry علامة إرشادية داخل عالم اللعبة: تظهر أمنية جديدة على لوحة '
+                           'الأمنيات في Bellhart، تشير إلى الطريق نحو البحر. إنه تصميم أنيق يميز '
+                           'الاستوديو، إذ تخبرك اللعبة إلى أين تذهب عبر أنظمتها الخاصة لا عبر '
+                           'نافذة منبثقة في قائمة. وإذا بدا الطريق عبر Pale Lake لغزا في حد ذاته، '
+                           'فهذا هو المقصود إلى حد كبير: ففي ألعاب Metroidvania، يكون العثور على '
+                           'الباب جزءا من المغامرة. ويمكن للاعبين الذين يستمتعون بهذا النوع من '
+                           'الاكتشاف بجرعات أصغر أن يشبعوا الرغبة نفسها مع '
+                           '{game:escape-room-mysteries|ألغاز غرفة الهروب} أو مجموعة '
+                           '{cat:puzzle|ألعاب الألغاز} الأوسع بينما ترتاح Hornet.'),
+                          ('h2', 'ما الجديد: الجزر والحصون والكهوف والزعماء والموسيقى'),
+                          ('p',
+                           'تضيف التوسعة منطقة محيط كبيرة فوق Pharloom وتحتها. على السطح توجد جزر '
+                           'لاستكشافها وحصون لعبورها؛ وتحت الأمواج، تواصل الكهوف العميقة الرحلة '
+                           'نحو الأسفل. تسكن شخصيات جديدة الطريق، ويحرسه أعداء جدد، ويعد Team '
+                           'Cherry بزعماء ملحميين على التقليد الذي اشتهر به الاستوديو: معارك صعبة '
+                           'تقوم على الأنماط، تكافئ الصبر وتعاقب الذعر. تنضم شارة جديدة هي '
+                           'Seafarer Crest وأدوات جديدة إلى ترسانة Hornet، وأصبح الباحثون عن '
+                           'الإكمال الكامل يطاردون سقفا أعلى، إذ تتبع الأدلة بالفعل قائمة إكمال '
+                           'بنسبة 107 بالمئة للعبة الموسعة.'),
+                          ('p',
+                           'تستحق موسيقى Christopher Larkin الجديدة ذكرا خاصا بها. تحظى الموسيقى '
+                           'التصويرية للعبة Hollow Knight بمحبة تتجاوز الألعاب نفسها بكثير، ويمنح '
+                           'إطار البحر Larkin لوحة ألوان جديدة: وحدة المياه المفتوحة، وصوت صرير '
+                           'الحصون القديمة، والظلام المكتوم تحت السطح. وفي لعبة فيها هذا القدر '
+                           'الضئيل من الحوار، تحمل الموسيقى جزءا كبيرا من السرد، وتكون الموسيقى '
+                           'الجديدة عمليا مجموعة جديدة من الأماكن التي تشعر بها. لم يقل Team '
+                           'Cherry كم تستغرق Sea of Sorrow، ويوحي تاريخ الاستوديو بأن اللاعبين '
+                           'سيرسمون خرائط أسرارها لأسابيع، فالممرات المخفية والمعارك الاختيارية '
+                           'وشذرات القصة هي النسيج الرابط لكل ما يصنعه.'),
+                          ('h2', 'لماذا تهم توسعة مجانية في ديسمبر 2026؟'),
+                          ('p',
+                           'كان ديسمبر 2026 شهرا مزدحما: نسخ معاد صنعها عملاقة، ولعبة Path of '
+                           'Exile 2 مجانية اللعب، وتخفيضات العطلات في كل مكان. وفي وسط هذا الضجيج، '
+                           'تمثل توسعة مجانية للعبة يمتلكها الملايين بالفعل نوعا مختلفا من '
+                           'الأحداث. فهي تكافئ اللاعبين الذين حضروا أولا، وتمنح اللاعبين المنقطعين '
+                           'سببا لإعادة التثبيت، وتمنح اللاعبين الجدد لعبة أكبر بالسعر نفسه، وكل '
+                           'ذلك دون مطالبة أي شخص بمعاملة أخرى. كثيرا ما يتحدث المحللون عن التفاعل '
+                           'بوصفه شيئا يشترى بتذاكر المعارك؛ أما Sea of Sorrow فهي تذكير بأن حسن '
+                           'النية يتراكم أيضا، وأن استوديو صغيرا لديه لعبة محبوبة يستطيع توليد '
+                           'اهتمام هائل بمجرد منح مجتمعه المزيد مما يحبه.'),
+                          ('p',
+                           'هناك أيضا درس هنا لكل من يصنع الألعاب أو يلعبها على أي نطاق. فالمسافة '
+                           'بين لعبة مدفوعة وتوسعة مجانية ولعبة متصفح مجانية أصغر مما تبدو: فكلها '
+                           'تعيش أو تموت بحسب ما إذا كان اللاعب الذي يجربها مرة واحدة يريد العودة '
+                           'غدا. إن السخاء، في المحتوى وفي الوصول وفي احترام وقت اللاعب، قيمة '
+                           'تصميمية لا قيمة تسعيرية فقط. ولهذا تواصل مكتبتنا التي تضم أكثر من 120 '
+                           'لعبة النمو مع إضافة عناوين جديدة بانتظام، ولهذا يواصل {articles|قسم '
+                           'المقالات} متابعة الإصدارات والاتجاهات التي تشكل طريقة لعب الناس، بما '
+                           'فيها ألعاب أونلاين مجانية وألعاب مجانية على المتصفح.'),
+                          ('h2', 'هل ينبغي أن تعود إلى Pharloom الآن؟'),
+                          ('p',
+                           'إذا كنت تمتلك Silksong ووصلت إلى الفصل الثاني، فالإجابة نعم بسهولة: '
+                           'حدث اللعبة، وتحقق من لوحة أمنيات Bellhart، وتوجه إلى Pale Lake. وإذا '
+                           'كنت تمتلكها لكن صعوبتها أبعدتك، فلن تلين Sea of Sorrow اللعبة من أجلك، '
+                           'إذ يبقى زعماء Team Cherry صعبين، لكن المنطقة الجديدة يمكن الوصول إليها '
+                           'من منتصف الفصل الثاني لا مقفلة خلف النهاية، لذا يكون لمحاولة جديدة '
+                           'وجهة واضحة ومثيرة. وإذا لم تلعب Silksong من قبل، فإن شراءها الآن يعني '
+                           'شراء أكبر نسخة من اللعبة وجدت على الإطلاق، شاملة التوسعة، بسعر عشاء '
+                           'متواضع. وقليلة هي إصدارات ديسمبر التي تقدم قيمة أفضل من ذلك.'),
+                          ('h2', 'الأسئلة الشائعة عن Sea of Sorrow'),
+                          ('h3', 'متى صدرت Sea of Sorrow؟'),
+                          ('p',
+                           'صدرت Sea of Sorrow في 11 ديسمبر 2026 عند الساعة 7 صباحا بتوقيت المحيط '
+                           'الهادئ، بعد الإعلان عنها خلال عرض Cherry Time من Team Cherry في 27 '
+                           'نوفمبر 2026.'),
+                          ('h3', 'كم تكلف Sea of Sorrow؟'),
+                          ('p',
+                           'لا شيء. إنها تحديث مجاني لكل من يمتلك Hollow Knight: Silksong، على كل '
+                           'منصة، بما في ذلك Game Pass. وليست هناك عملية شراء منفصلة أو تذكرة '
+                           'موسمية أو رمز استبدال.'),
+                          ('h3', 'هل أحتاج إلى إنهاء Silksong أولا؟'),
+                          ('p',
+                           'لا. يمكن بدء التوسعة من منتصف الفصل الثاني تقريبا باستخدام ملف الحفظ '
+                           'الموجود لديك. ستحتاج إلى Clawline وFaydown Cloak وCling Grip، ثم توجه '
+                           'إلى الطرف الشرقي البعيد من Pale Lake نحو Chapel of the Seafarer.'),
+                          ('h3', 'ما الذي تضيفه Sea of Sorrow؟'),
+                          ('p',
+                           'منطقة محيط كبيرة فوق Pharloom وتحتها، فيها جزر وحصون وكهوف عميقة، '
+                           'وشخصيات وأعداء جدد، وزعماء ملحميون، وSeafarer Crest وأدوات جديدة، '
+                           'إضافة إلى موسيقى جديدة من Christopher Larkin. ويمتد الإكمال الآن نحو '
+                           '107 بالمئة.'),
+                          ('h3', 'ما المنصات التي تتوفر عليها Sea of Sorrow؟'),
+                          ('p',
+                           'جميعها: الحاسوب (Steam وGOG وHumble وMicrosoft Store)، وPlayStation 4 '
+                           'و5، وXbox One وSeries X|S، وNintendo Switch وSwitch 2. حدث Silksong '
+                           'فقط إلى أحدث نسخة.')]},
+          'fr': {'title': 'Silksong Sea of Sorrow est disponible gratuitement : comment commencer '
+                          'l’extension océanique',
+                 'excerpt': 'Hollow Knight: Silksong a reçu sa première grande extension, Sea of '
+                            'Sorrow, gratuite pour tous les possesseurs du jeu le 11 décembre '
+                            '2026. Un océan oublié d’îles, de forts et de cavernes profondes, de '
+                            'nouveaux boss et de nouvelles musiques : voici comment la commencer '
+                            'dès l’Acte 2.',
+                 'seo_title': 'Silksong Sea of Sorrow, extension gratuite : comment commencer, '
+                              'Acte 2, plateformes | GoPlayNova',
+                 'seo_desc': 'Sea of Sorrow pour Silksong est sorti gratuitement le 11 décembre '
+                             '2026 pour tous les possesseurs du jeu : îles océaniques, forts, '
+                             'cavernes, nouveaux boss, musique de Christopher Larkin. Comment '
+                             'commencer dès l’Acte 2, et nos jeux en ligne gratuits.',
+                 'body': [('p',
+                           'Certaines extensions arrivent avec un prix, un passe de saison et une '
+                           'campagne marketing. Sea of Sorrow est arrivé à la manière de Team '
+                           'Cherry : discrètement, intégralement, et gratuitement. Hollow Knight: '
+                           'Silksong a reçu sa première grande extension le 11 décembre 2026, et '
+                           'chaque joueur qui possède le jeu de base l’a déjà, car elle a été '
+                           'déployée comme une mise à jour de contenu gratuite plutôt que comme un '
+                           'achat séparé. Hornet a désormais tout un océan oublié à explorer '
+                           'au-dessus et au-dessous de Pharloom : des îles à traverser, des forts '
+                           'à percer et des cavernes profondes qui attendent sous les vagues. Si '
+                           'vous cherchiez une raison de revenir à l’un des jeux indépendants '
+                           'marquants de la décennie, la voici. Et si vous aimez simplement '
+                           'explorer des mondes mystérieux entre deux sessions de jeux en ligne '
+                           'gratuits, ce guide explique ce qu’ajoute Sea of Sorrow, comment le '
+                           'commencer, ce qu’il vous faut d’abord et pourquoi sa sortie gratuite '
+                           'compte.'),
+                          ('h2', 'Qu’est-ce que Sea of Sorrow ?'),
+                          ('p',
+                           'Sea of Sorrow est la première grande extension post-lancement de '
+                           'Hollow Knight: Silksong, la suite de 2025 qui a placé les joueurs sous '
+                           'la cape de Hornet, princesse-protectrice de Hallownest, capturée et '
+                           'emmenée dans le royaume de soie hanté de Pharloom. Team Cherry a '
+                           'annoncé l’extension lors de sa présentation Cherry Time le 27 novembre '
+                           '2026 et l’a publiée deux semaines plus tard, le 11 décembre, à 7 h, '
+                           'heure du Pacifique, sur toutes les plateformes à la fois. Le studio '
+                           'décrit un voyage nautique : traverser des îles, passer par des forts '
+                           'et descendre dans de profondes cavernes sous les vagues de la mer '
+                           'depuis longtemps oubliée de Pharloom, avec de nouveaux personnages à '
+                           'rencontrer, des boss épiques à affronter et une nouvelle bande-son de '
+                           'Christopher Larkin, le compositeur derrière Hollow Knight comme '
+                           'Silksong.'),
+                          ('p',
+                           'Cette description compte par ce qu’elle promet sur le plan structurel. '
+                           'Le jeu de base de Silksong est un royaume de verticalité : cloches, '
+                           'citadelles, tunnels profonds comme la moelle et hauteurs tissées de '
+                           'soie. Une région océanique change la géométrie de l’exploration : des '
+                           'voyages horizontaux entre les îles, des structures conçues pour être '
+                           'abordées depuis l’eau, et des cavernes situées sous une surface que '
+                           'l’on voit mais que l’on ne peut pas simplement traverser à pied. Pour '
+                           'un metroidvania, où chaque nouvelle zone recontextualise les capacités '
+                           'que vous possédez déjà, une mer n’est pas qu’une nouvelle couche de '
+                           'peinture. C’est un nouveau type d’espace, et l’extension construit son '
+                           'identité autour de sa traversée.'),
+                          ('h2', 'Sea of Sorrow est-il vraiment gratuit ?'),
+                          ('p',
+                           'Oui, complètement. Sea of Sorrow ne coûte rien au-delà de la '
+                           'possession de Hollow Knight: Silksong. Il n’y a pas de page de '
+                           'boutique séparée, pas de passe de saison, pas d’édition améliorée et '
+                           'rien à échanger : mettez le jeu à jour vers la version la plus récente '
+                           'et le nouveau contenu est simplement dedans. Cela inclut les joueurs '
+                           'qui jouent via le Game Pass, puisque l’extension fait partie de la '
+                           'mise à jour du jeu de base plutôt que d’un contenu téléchargeable '
+                           'payant. Le jeu de base lui-même reste un titre payant, affiché à 19,99 '
+                           'dollars américains sur Steam, et il était en promotion à 14,99 dollars '
+                           'pendant la fenêtre de lancement jusqu’au 14 décembre ; cette offre a '
+                           'pris fin, mais quiconque achète Silksong aujourd’hui reçoit toujours '
+                           'Sea of Sorrow inclus sans coût supplémentaire.'),
+                          ('p',
+                           'Les extensions gratuites de cette taille sont rares, et elles méritent '
+                           'qu’on s’y arrête. Team Cherry a bâti sa réputation en partie sur '
+                           'exactement cette générosité — le Hollow Knight original a reçu '
+                           'plusieurs packs de contenu gratuits — et Sea of Sorrow perpétue cette '
+                           'tradition à un moment où une grande partie de l’industrie facture '
+                           'chaque heure supplémentaire. Pour les joueurs, l’effet pratique est '
+                           'simple : la version de Silksong que vous possédez aujourd’hui est plus '
+                           'grande que celle que vous avez achetée, et revenir à Pharloom ne vous '
+                           'coûte rien d’autre que du temps. C’est le même esprit qui fait revenir '
+                           'les joueurs sur navigateur vers les jeux en ligne gratuits : la '
+                           'meilleure invitation à jouer est celle sans barrière à l’entrée.'),
+                          ('h2', 'Plateformes et versions : où pouvez-vous y jouer ?'),
+                          ('p',
+                           'Sea of Sorrow est arrivé sur chaque système qui fait tourner Silksong '
+                           ': PC via Steam, GOG, le Humble Store et le Microsoft Store ; '
+                           'PlayStation 4 et PlayStation 5 ; Xbox One et Xbox Series X|S ; et '
+                           'Nintendo Switch et Nintendo Switch 2. Le déploiement a commencé à 7 h, '
+                           'heure du Pacifique, 10 h, heure de l’Est, et 15 h GMT le 11 décembre, '
+                           'avec un déblocage à minuit le 12 décembre au Japon. Comme il s’agit '
+                           'd’une mise à jour plutôt que d’un contenu téléchargeable, il n’y avait '
+                           'ni préchargement ni téléchargement séparé à traquer dans un menu de '
+                           'boutique : si votre exemplaire ne s’est pas mis à jour tout seul, '
+                           'vérifier manuellement les mises à jour est la seule étape requise.'),
+                          ('p',
+                           'Team Cherry a aussi avancé vite sur les correctifs. La version de '
+                           'lancement portait le numéro 1.1.33339, et un premier patch, la version '
+                           '1.1.33404, a suivi en quelques jours : les notes Steam sont apparues '
+                           'le 14 décembre et le patch a atteint toutes les plateformes le 15 '
+                           'décembre, corrigeant 23 problèmes. Si vous commencez l’extension '
+                           'maintenant, assurez-vous d’être sur la version la plus récente avant '
+                           'de prendre la mer ; un petit détail d’algues à côté de l’aiguille de '
+                           'Hornet sur l’écran titre est un signe que le contenu de Sea of Sorrow '
+                           'est installé.'),
+                          ('h2', 'Comment commencer Sea of Sorrow dès l’Acte 2'),
+                          ('p',
+                           'Vous n’avez pas besoin de terminer Silksong pour commencer. Sea of '
+                           'Sorrow peut être entamé dès le milieu environ de l’Acte 2, et il '
+                           'fonctionne avec votre fichier de sauvegarde existant. Avant de partir, '
+                           'vous voudrez trois capacités de déplacement en main : Clawline, la '
+                           'Faydown Cloak et Cling Grip. Une fois celles-ci prêtes, rendez-vous à '
+                           'Pale Lake et nagez jusqu’à son extrémité orientale, grimpez le tunnel '
+                           'qui s’y trouve et brisez le mur à droite. Suivez les passages au-delà '
+                           'jusqu’à la Chapel of the Seafarer, brisez son mur de gauche, descendez '
+                           'et liez le cadavre que vous trouverez à l’intérieur. Hornet se '
+                           'réveille à Pharloom Bay, la ville-carrefour de l’extension, et l’océan '
+                           's’ouvre à partir de là.'),
+                          ('p',
+                           'Si vous êtes plus avancé dans le jeu et ne savez pas où regarder, Team '
+                           'Cherry a laissé un panneau indicateur à l’intérieur de la fiction : un '
+                           'nouveau vœu apparaît sur le mur des vœux à Bellhart, indiquant le '
+                           'chemin vers la mer. C’est un élément de conception d’une élégance '
+                           'caractéristique : le jeu vous dit où aller à travers ses propres '
+                           'systèmes plutôt que par une fenêtre de menu. Et si la route passant '
+                           'par Pale Lake ressemble elle-même à une énigme, c’est tout à fait le '
+                           'but : dans un metroidvania, trouver la porte fait partie de '
+                           'l’aventure. Les joueurs qui aiment ce genre de découverte à plus '
+                           'petites doses peuvent satisfaire la même envie avec notre '
+                           '{game:escape-room-mysteries|Escape Room Mysteries} ou la collection '
+                           'plus large de {cat:puzzle|jeux de réflexion} pendant que Hornet se '
+                           'repose.'),
+                          ('h2', 'Les nouveautés : îles, forts, cavernes, boss et musique'),
+                          ('p',
+                           'L’extension ajoute une grande région océanique au-dessus et au-dessous '
+                           'de Pharloom. À la surface, il y a des îles à explorer et des forts à '
+                           'traverser ; sous les vagues, de profondes cavernes prolongent le '
+                           'voyage vers le bas. De nouveaux personnages peuplent la route, de '
+                           'nouveaux ennemis la gardent, et Team Cherry promet des boss épiques '
+                           'dans la tradition qui a fait la renommée du studio : des combats '
+                           'exigeants, fondés sur des schémas, qui récompensent la patience et '
+                           'punissent la panique. Un nouveau blason, le Seafarer Crest, et de '
+                           'nouveaux outils rejoignent l’arsenal de Hornet, et les '
+                           'complétionnistes poursuivent désormais un plafond relevé, des guides '
+                           'suivant déjà une liste de contrôle à 107 pour cent pour le jeu '
+                           'étendu.'),
+                          ('p',
+                           'La nouvelle musique de Christopher Larkin mérite sa propre mention. '
+                           'Les bandes-son de Hollow Knight sont adorées bien au-delà des jeux '
+                           'eux-mêmes, et un décor maritime donne à Larkin une nouvelle palette : '
+                           'la solitude de l’eau libre, le craquement des vieux forts, l’obscurité '
+                           'étouffée sous la surface. Dans un jeu avec si peu de dialogues, la '
+                           'musique porte une grande partie de la narration, et une nouvelle '
+                           'partition équivaut effectivement à un nouvel ensemble de lieux à '
+                           'ressentir. Team Cherry n’a pas dit combien de temps dure Sea of '
+                           'Sorrow, et l’historique du studio suggère que les joueurs '
+                           'cartographieront ses secrets pendant des semaines : passages cachés, '
+                           'combats optionnels et fragments de lore sont le tissu conjonctif de '
+                           'tout ce qu’il crée.'),
+                          ('h2', 'Pourquoi une extension gratuite compte en décembre 2026'),
+                          ('p',
+                           'Décembre 2026 a été un mois chargé : remakes gigantesques, un Path of '
+                           'Exile 2 gratuit, des soldes de fin d’année partout. Dans ce bruit, une '
+                           'extension gratuite pour un jeu que des millions de personnes possèdent '
+                           'déjà est un événement d’un autre genre. Elle récompense les joueurs '
+                           'arrivés les premiers, donne aux joueurs partis une raison de '
+                           'réinstaller, et offre aux nouveaux joueurs un jeu plus grand pour le '
+                           'même prix, le tout sans demander à personne une autre transaction. Les '
+                           'analystes parlent souvent de l’engagement comme de quelque chose qui '
+                           's’achète avec des passes de combat ; Sea of Sorrow rappelle que la '
+                           'bonne volonté se cumule aussi, et qu’un petit studio doté d’un jeu '
+                           'adoré peut générer une attention énorme simplement en donnant à sa '
+                           'communauté davantage de ce qu’elle aime.'),
+                          ('p',
+                           'Il y a aussi une leçon ici pour quiconque crée des jeux ou y joue, à '
+                           'quelque échelle que ce soit. La distance entre un jeu payant, une '
+                           'extension gratuite et un jeu de navigateur gratuit est plus petite '
+                           'qu’elle n’y paraît : tous vivent ou meurent selon qu’un joueur qui les '
+                           'essaie une fois veut revenir demain. La générosité — de contenu, '
+                           'd’accès, de respect du temps du joueur — est une valeur de conception, '
+                           'pas seulement de tarification. C’est pourquoi notre propre catalogue '
+                           'de plus de 120 jeux continue de grandir avec de nouveaux titres '
+                           'ajoutés régulièrement, et pourquoi la {articles|section articles} '
+                           'continue de suivre les lancements et les tendances qui façonnent la '
+                           'façon de jouer.'),
+                          ('h2', 'Devriez-vous revenir à Pharloom maintenant ?'),
+                          ('p',
+                           'Si vous possédez Silksong et avez atteint l’Acte 2, la réponse est un '
+                           'oui facile : mettez le jeu à jour, consultez le mur des vœux de '
+                           'Bellhart et dirigez-vous vers Pale Lake. Si vous le possédez mais avez '
+                           'rebondi sur sa difficulté, Sea of Sorrow n’adoucira pas le jeu pour '
+                           'vous — les boss de Team Cherry restent exigeants — mais la nouvelle '
+                           'région est accessible dès le milieu de l’Acte 2 plutôt que verrouillée '
+                           'derrière la fin, de sorte qu’une nouvelle tentative a une destination '
+                           'claire et excitante. Et si vous n’avez jamais joué à Silksong, '
+                           'l’acheter maintenant signifie acheter la plus grande version du jeu '
+                           'qui ait jamais existé, extension incluse, pour le prix d’un dîner '
+                           'modeste. Peu de sorties de décembre offrent un meilleur rapport '
+                           'qualité-prix.'),
+                          ('h2', 'Questions fréquentes sur Sea of Sorrow'),
+                          ('h3', 'Quand Sea of Sorrow est-il sorti ?'),
+                          ('p',
+                           'Sea of Sorrow est sorti le 11 décembre 2026 à 7 h, heure du Pacifique, '
+                           'annoncé lors de la présentation Cherry Time de Team Cherry le 27 '
+                           'novembre 2026.'),
+                          ('h3', 'Combien coûte Sea of Sorrow ?'),
+                          ('p',
+                           'Rien. C’est une mise à jour gratuite pour tous ceux qui possèdent '
+                           'Hollow Knight: Silksong, sur chaque plateforme, y compris le Game '
+                           'Pass. Il n’y a ni achat séparé, ni passe de saison, ni code à '
+                           'échanger.'),
+                          ('h3', 'Dois-je d’abord terminer Silksong ?'),
+                          ('p',
+                           'Non. L’extension peut être commencée dès le milieu environ de l’Acte 2 '
+                           'avec votre sauvegarde existante. Vous voudrez Clawline, la Faydown '
+                           'Cloak et Cling Grip, puis vous diriger vers le côté oriental éloigné '
+                           'de Pale Lake, en direction de la Chapel of the Seafarer.'),
+                          ('h3', 'Qu’ajoute Sea of Sorrow ?'),
+                          ('p',
+                           'Une grande région océanique au-dessus et au-dessous de Pharloom, avec '
+                           'des îles, des forts et de profondes cavernes, de nouveaux personnages '
+                           'et ennemis, des boss épiques, le Seafarer Crest et de nouveaux outils, '
+                           'ainsi que de nouvelles musiques de Christopher Larkin. La complétion '
+                           's’étend désormais jusqu’à 107 pour cent.'),
+                          ('h3', 'Quelles plateformes ont Sea of Sorrow ?'),
+                          ('p',
+                           'Toutes : PC (Steam, GOG, Humble, Microsoft Store), PlayStation 4 et 5, '
+                           'Xbox One et Series X|S, et Nintendo Switch et Switch 2. Mettez '
+                           'simplement Silksong à jour vers la version la plus récente.')]},
+          'es': {'title': 'Sea of Sorrow de Silksong ya está disponible gratis: cómo empezar la '
+                          'expansión oceánica',
+                 'excerpt': 'Hollow Knight: Silksong recibió su primera gran expansión, Sea of '
+                            'Sorrow, gratis para todos los propietarios el 11 de diciembre de '
+                            '2026. Un océano olvidado de islas, fortalezas y cavernas profundas, '
+                            'nuevos jefes y nueva música: así se empieza desde el Acto 2.',
+                 'seo_title': 'Expansión gratis Sea of Sorrow de Silksong: cómo empezar, Acto 2 y '
+                              'plataformas | GoPlayNova',
+                 'seo_desc': 'Sea of Sorrow de Silksong se lanzó gratis el 11 de diciembre de 2026 '
+                             'para todos los propietarios: islas oceánicas, fortalezas, cavernas, '
+                             'nuevos jefes y música de Christopher Larkin. Cómo empezar desde el '
+                             'Acto 2, además de juegos gratis online.',
+                 'body': [('p',
+                           'Algunas expansiones llegan con precio, pase de temporada y campaña de '
+                           'marketing. Sea of Sorrow llegó al estilo de Team Cherry: en silencio, '
+                           'completa y gratis. Hollow Knight: Silksong recibió su primera gran '
+                           'expansión el 11 de diciembre de 2026, y todo jugador que posee el '
+                           'juego base ya la tiene, porque se publicó como una actualización de '
+                           'contenido gratuita y no como una compra aparte. Hornet tiene ahora '
+                           'todo un océano olvidado por explorar por encima y por debajo de '
+                           'Pharloom: islas que cruzar, fortalezas que asaltar y cavernas '
+                           'profundas esperando bajo las olas. Si buscabas una razón para volver a '
+                           'uno de los juegos independientes que definen la década, esta es. Y si '
+                           'simplemente te encanta explorar mundos misteriosos entre sesiones de '
+                           'juegos gratis online, esta guía explica qué añade Sea of Sorrow, cómo '
+                           'empezarla, qué necesitas primero y por qué importa su lanzamiento '
+                           'gratuito.'),
+                          ('h2', '¿Qué es Sea of Sorrow?'),
+                          ('p',
+                           'Sea of Sorrow es la primera gran expansión posterior al lanzamiento de '
+                           'Hollow Knight: Silksong, la secuela de 2025 que puso a los jugadores '
+                           'en la capa de Hornet, princesa protectora de Hallownest, capturada y '
+                           'llevada al reino embrujado de la seda de Pharloom. Team Cherry anunció '
+                           'la expansión durante su presentación Cherry Time el 27 de noviembre de '
+                           '2026 y la lanzó dos semanas después, el 11 de diciembre, a las 7 a. m. '
+                           'hora del Pacífico en todas las plataformas a la vez. El estudio '
+                           'describe un viaje náutico: recorrer islas, atravesar fortalezas y '
+                           'adentrarse en cavernas profundas bajo las olas del mar largamente '
+                           'olvidado de Pharloom, con nuevos personajes por conocer, jefes épicos '
+                           'por combatir y una banda sonora nueva de Christopher Larkin, el '
+                           'compositor detrás tanto de Hollow Knight como de Silksong.'),
+                          ('p',
+                           'Esa descripción importa por lo que promete en estructura. El juego '
+                           'base de Silksong es un reino de verticalidad: campanas, ciudadelas, '
+                           'túneles profundos como la médula y alturas hiladas con seda. Una '
+                           'región oceánica cambia la geometría de la exploración: viajes '
+                           'horizontales entre islas, estructuras pensadas para abordarse desde el '
+                           'agua y cavernas situadas bajo una superficie que puedes ver pero no '
+                           'cruzar simplemente caminando. Para un metroidvania, donde cada zona '
+                           'nueva da un nuevo contexto a las habilidades que ya posees, un mar no '
+                           'es solo una nueva capa de pintura. Es un nuevo tipo de espacio, y la '
+                           'expansión construye su identidad en torno a cruzarlo.'),
+                          ('h2', '¿Sea of Sorrow es realmente gratis?'),
+                          ('p',
+                           'Sí, completamente. Sea of Sorrow no cuesta nada más allá de poseer '
+                           'Hollow Knight: Silksong. No hay página de tienda aparte, ni pase de '
+                           'temporada, ni edición de mejora ni nada que canjear: actualiza el '
+                           'juego a la versión más reciente y el contenido nuevo estará '
+                           'simplemente dentro. Eso incluye a los jugadores que juegan mediante '
+                           'Game Pass, ya que la expansión forma parte de la actualización del '
+                           'juego base y no de un contenido descargable de pago. El juego base en '
+                           'sí sigue siendo un título de pago, con un precio de 19,99 dólares '
+                           'estadounidenses en Steam, y estuvo rebajado a 14,99 dólares durante el '
+                           'periodo de lanzamiento hasta el 14 de diciembre; esa oferta ha '
+                           'terminado, pero quien compre Silksong hoy sigue recibiendo Sea of '
+                           'Sorrow incluida sin coste adicional.'),
+                          ('p',
+                           'Las expansiones gratuitas de este tamaño son raras, y merece la pena '
+                           'detenerse en ello. Team Cherry construyó su reputación en parte '
+                           'precisamente sobre esta generosidad —el Hollow Knight original recibió '
+                           'varios paquetes de contenido gratuitos— y Sea of Sorrow continúa esa '
+                           'tradición en un momento en el que gran parte de la industria cobra por '
+                           'cada hora adicional. Para los jugadores, el efecto práctico es '
+                           'sencillo: la versión de Silksong que posees hoy es más grande que la '
+                           'versión que compraste, y volver a Pharloom no te cuesta nada más que '
+                           'tiempo. Es el mismo espíritu que hace que los jugadores de navegador '
+                           'vuelvan a los juegos gratis online: la mejor invitación a jugar es la '
+                           'que no pone ninguna barrera en la puerta.'),
+                          ('h2', 'Plataformas y versiones: ¿dónde puedes jugarla?'),
+                          ('p',
+                           'Sea of Sorrow llegó a todos los sistemas que ejecutan Silksong: PC a '
+                           'través de Steam, GOG, la Humble Store y la Microsoft Store; '
+                           'PlayStation 4 y PlayStation 5; Xbox One y Xbox Series X|S; y Nintendo '
+                           'Switch y Nintendo Switch 2. El despliegue comenzó a las 7 a. m. hora '
+                           'del Pacífico, las 10 a. m. hora del Este y las 3 p. m. GMT el 11 de '
+                           'diciembre, desbloqueándose a medianoche del 12 de diciembre en Japón. '
+                           'Como es una actualización y no contenido descargable, no hubo precarga '
+                           'ni descarga aparte que buscar en el menú de una tienda: si tu copia no '
+                           'se ha actualizado sola, buscar actualizaciones manualmente es el único '
+                           'paso necesario.'),
+                          ('p',
+                           'Team Cherry también se ha movido rápido con las correcciones. La '
+                           'versión de lanzamiento se etiquetó como versión 1.1.33339, y un primer '
+                           'parche, la versión 1.1.33404, llegó en pocos días: las notas de Steam '
+                           'aparecieron el 14 de diciembre y el parche llegó a todas las '
+                           'plataformas hacia el 15 de diciembre, abordando 23 problemas. Si '
+                           'empiezas la expansión ahora, asegúrate de estar en la versión más '
+                           'reciente antes de zarpar; un pequeño detalle de alga junto a la aguja '
+                           'de Hornet en la pantalla de título es una señal de que el contenido de '
+                           'Sea of Sorrow está instalado.'),
+                          ('h2', 'Cómo empezar Sea of Sorrow desde el Acto 2'),
+                          ('p',
+                           'No necesitas terminar Silksong para empezar. Sea of Sorrow puede '
+                           'iniciarse desde aproximadamente la mitad del Acto 2, y funciona con tu '
+                           'archivo de guardado existente. Antes de partir, querrás tener a mano '
+                           'tres habilidades de movimiento: Clawline, la Faydown Cloak y Cling '
+                           'Grip. Con eso listo, viaja a Pale Lake y nada hasta su extremo '
+                           'oriental más alejado, sube por el túnel de allí y rompe el muro de la '
+                           'derecha. Sigue los pasadizos más allá hasta la Chapel of the Seafarer, '
+                           'rompe su muro izquierdo, déjate caer y vincula (Bind) el cadáver que '
+                           'encuentres dentro. Hornet despierta en Pharloom Bay, la ciudad central '
+                           'de la expansión, y el océano se abre desde allí.'),
+                          ('p',
+                           'Si estás más adelante en el juego y no sabes dónde mirar, Team Cherry '
+                           'dejó una señal dentro de la ficción: un nuevo deseo aparece en el muro '
+                           'de deseos de Bellhart, señalando el camino hacia el mar. Es una pieza '
+                           'de diseño característicamente elegante: el juego te dice adónde ir a '
+                           'través de sus propios sistemas en lugar de una ventana emergente de '
+                           'menú. Y si la ruta por Pale Lake parece un puzle en sí misma, ese es '
+                           'precisamente el objetivo: en un metroidvania, encontrar la puerta '
+                           'forma parte de la aventura. Los jugadores que disfrutan de ese tipo de '
+                           'descubrimiento en dosis más pequeñas pueden saciar la misma curiosidad '
+                           'con nuestro {game:escape-room-mysteries|Escape Room Mysteries} o con '
+                           'la colección más amplia de {cat:puzzle|juegos de puzles} mientras '
+                           'Hornet descansa.'),
+                          ('h2', 'Lo nuevo: islas, fortalezas, cavernas, jefes y música'),
+                          ('p',
+                           'La expansión añade una gran región oceánica por encima y por debajo de '
+                           'Pharloom. En la superficie hay islas que explorar y fortalezas que '
+                           'cruzar; bajo las olas, cavernas profundas continúan el viaje hacia '
+                           'abajo. Nuevos personajes pueblan la ruta, nuevos enemigos la guardan, '
+                           'y Team Cherry promete jefes épicos en la tradición por la que el '
+                           'estudio es famoso: combates exigentes, basados en patrones, que '
+                           'recompensan la paciencia y castigan el pánico. Un nuevo blasón, el '
+                           'Seafarer Crest, y nuevas herramientas se unen al arsenal de Hornet, y '
+                           'los completistas persiguen ahora un techo más alto, con guías que ya '
+                           'siguen una lista de verificación del 107 por ciento para el juego '
+                           'ampliado.'),
+                          ('p',
+                           'La nueva música de Christopher Larkin merece su propia mención. Las '
+                           'bandas sonoras de Hollow Knight son queridas mucho más allá de los '
+                           'propios juegos, y un entorno marino da a Larkin una nueva paleta: la '
+                           'soledad del agua abierta, el crujido de las viejas fortalezas, la '
+                           'oscuridad amortiguada bajo la superficie. En un juego con tan poco '
+                           'diálogo, la música carga con gran parte de la narración, y una banda '
+                           'sonora nueva es en la práctica un nuevo conjunto de lugares que '
+                           'sentir. Team Cherry no ha dicho cuánto dura Sea of Sorrow, y la '
+                           'historia del estudio sugiere que los jugadores estarán cartografiando '
+                           'sus secretos durante semanas: pasadizos ocultos, combates opcionales y '
+                           'fragmentos de trasfondo son el tejido conectivo de todo lo que hace.'),
+                          ('h2', 'Por qué importa una expansión gratuita en diciembre de 2026'),
+                          ('p',
+                           'Diciembre de 2026 ha sido un mes abarrotado: remakes gigantes, un Path '
+                           'of Exile 2 gratuito, rebajas navideñas por todas partes. En ese ruido, '
+                           'una expansión gratuita para un juego que millones ya poseen es un tipo '
+                           'distinto de acontecimiento. Recompensa a los jugadores que llegaron '
+                           'primero, da a los jugadores alejados una razón para reinstalar, y da a '
+                           'los nuevos jugadores un juego más grande por el mismo precio, todo sin '
+                           'pedir a nadie otra transacción. Los analistas suelen hablar del '
+                           'compromiso como algo que se compra con pases de batalla; Sea of Sorrow '
+                           'es un recordatorio de que la buena voluntad también se acumula, y de '
+                           'que un estudio pequeño con un juego querido puede generar una atención '
+                           'enorme simplemente dando a su comunidad más de lo que ama.'),
+                          ('p',
+                           'También hay una lección aquí para cualquiera que haga o juegue a '
+                           'juegos a cualquier escala. La distancia entre un juego de pago, una '
+                           'expansión gratuita y un juego de navegador gratuito es menor de lo que '
+                           'parece: todos viven o mueren según si un jugador que los prueba una '
+                           'vez quiere volver mañana. La generosidad —de contenido, de acceso, de '
+                           'respeto por el tiempo del jugador— es un valor de diseño, no solo de '
+                           'precio. Es por eso que nuestro propio catálogo de más de 120 juegos '
+                           'sigue creciendo con títulos nuevos añadidos con regularidad, y por eso '
+                           'la {articles|sección de artículos} sigue siguiendo los lanzamientos y '
+                           'tendencias que dan forma a cómo juega la gente.'),
+                          ('h2', '¿Deberías volver a Pharloom ahora?'),
+                          ('p',
+                           'Si posees Silksong y llegaste al Acto 2, la respuesta es un sí fácil: '
+                           'actualiza el juego, consulta el muro de deseos de Bellhart y dirígete '
+                           'a Pale Lake. Si lo posees pero su dificultad te echó para atrás, Sea '
+                           'of Sorrow no suavizará el juego por ti —los jefes de Team Cherry '
+                           'siguen siendo exigentes—, pero la nueva región es alcanzable desde la '
+                           'mitad del Acto 2 en lugar de estar bloqueada tras el final, así que un '
+                           'intento nuevo tiene un destino claro y emocionante. Y si nunca has '
+                           'jugado a Silksong, comprarlo ahora significa comprar la versión más '
+                           'grande del juego que ha existido, expansión incluida, por el precio de '
+                           'una cena modesta. Pocos lanzamientos de diciembre ofrecen mejor valor '
+                           'que eso.'),
+                          ('h2', 'Preguntas frecuentes sobre Sea of Sorrow'),
+                          ('h3', '¿Cuándo se lanzó Sea of Sorrow?'),
+                          ('p',
+                           'Sea of Sorrow se lanzó el 11 de diciembre de 2026 a las 7 a. m. hora '
+                           'del Pacífico, anunciada durante la presentación Cherry Time de Team '
+                           'Cherry el 27 de noviembre de 2026.'),
+                          ('h3', '¿Cuánto cuesta Sea of Sorrow?'),
+                          ('p',
+                           'Nada. Es una actualización gratuita para todo el que posea Hollow '
+                           'Knight: Silksong, en todas las plataformas, incluido Game Pass. No hay '
+                           'compra aparte, pase de temporada ni código de canje.'),
+                          ('h3', '¿Necesito terminar Silksong primero?'),
+                          ('p',
+                           'No. La expansión puede empezarse desde aproximadamente la mitad del '
+                           'Acto 2 con tu guardado existente. Querrás Clawline, la Faydown Cloak y '
+                           'Cling Grip, y luego dirigirte al extremo oriental más alejado de Pale '
+                           'Lake hacia la Chapel of the Seafarer.'),
+                          ('h3', '¿Qué añade Sea of Sorrow?'),
+                          ('p',
+                           'Una gran región oceánica por encima y por debajo de Pharloom con '
+                           'islas, fortalezas y cavernas profundas, nuevos personajes y enemigos, '
+                           'jefes épicos, el Seafarer Crest y nuevas herramientas, además de '
+                           'música nueva de Christopher Larkin. La finalización se extiende ahora '
+                           'hacia el 107 por ciento.'),
+                          ('h3', '¿Qué plataformas tienen Sea of Sorrow?'),
+                          ('p',
+                           'Todas: PC (Steam, GOG, Humble, Microsoft Store), PlayStation 4 y 5, '
+                           'Xbox One y Series X|S, y Nintendo Switch y Switch 2. Solo actualiza '
+                           'Silksong a la versión más reciente.')]},
+          'pt': {'title': 'Silksong Sea of Sorrow já está disponível grátis: como começar a '
+                          'expansão oceânica',
+                 'excerpt': 'Hollow Knight: Silksong recebeu a sua primeira grande expansão, Sea '
+                            'of Sorrow, grátis para todos os proprietários em 11 de dezembro de '
+                            '2026. Um oceano esquecido de ilhas, fortes e cavernas profundas, '
+                            'novos chefes e nova música — veja como começar a partir do Ato 2.',
+                 'seo_title': 'Expansão grátis Sea of Sorrow de Silksong: como começar, Ato 2 e '
+                              'plataformas | GoPlayNova',
+                 'seo_desc': 'Sea of Sorrow, de Silksong, foi lançado grátis em 11 de dezembro de '
+                             '2026 para todos os proprietários: ilhas oceânicas, fortes, cavernas, '
+                             'novos chefes e música de Christopher Larkin. Como começar a partir '
+                             'do Ato 2, além de jogos grátis online.',
+                 'body': [('p',
+                           'Algumas expansões chegam com preço, passe de temporada e campanha de '
+                           'marketing. Sea of Sorrow chegou do jeito da Team Cherry: '
+                           'discretamente, por completo e grátis. Hollow Knight: Silksong recebeu '
+                           'a sua primeira grande expansão em 11 de dezembro de 2026, e todos os '
+                           'jogadores que possuem o jogo base já a têm, porque ela foi lançada '
+                           'como uma atualização de conteúdo gratuita, e não como uma compra '
+                           'separada. Hornet agora tem um oceano esquecido inteiro para explorar '
+                           'acima e abaixo de Pharloom — ilhas para atravessar, fortes para '
+                           'invadir e cavernas profundas esperando sob as ondas. Se você procurava '
+                           'um motivo para voltar a um dos jogos indie que definem a década, é '
+                           'este. E se você simplesmente adora explorar mundos misteriosos entre '
+                           'sessões de jogos grátis online, este guia explica o que Sea of Sorrow '
+                           'acrescenta, como começar, o que você precisa primeiro e por que o seu '
+                           'lançamento gratuito importa.'),
+                          ('h2', 'O que é Sea of Sorrow?'),
+                          ('p',
+                           'Sea of Sorrow é a primeira grande expansão pós-lançamento de Hollow '
+                           'Knight: Silksong, a sequência de 2025 que colocou os jogadores sob o '
+                           'manto de Hornet, princesa-protetora de Hallownest, capturada e levada '
+                           'ao assombrado reino de seda de Pharloom. A Team Cherry anunciou a '
+                           'expansão durante a sua apresentação Cherry Time, em 27 de novembro de '
+                           '2026, e a lançou duas semanas depois, em 11 de dezembro, às 7h no '
+                           'horário do Pacífico, em todas as plataformas ao mesmo tempo. O estúdio '
+                           'descreve uma jornada náutica: viajar por ilhas, atravessar fortes e '
+                           'entrar em cavernas profundas sob as ondas do mar há muito esquecido de '
+                           'Pharloom, com novos personagens para conhecer, chefes épicos para '
+                           'enfrentar e uma nova trilha sonora de Christopher Larkin, o compositor '
+                           'por trás de Hollow Knight e de Silksong.'),
+                          ('p',
+                           'Essa descrição importa pelo que ela promete em termos de estrutura. O '
+                           'jogo base de Silksong é um reino de verticalidade — sinos, cidadelas, '
+                           'túneis profundos como medula e alturas entrelaçadas de seda. Uma '
+                           'região oceânica muda a geometria da exploração: jornadas horizontais '
+                           'entre ilhas, estruturas feitas para serem abordadas a partir da água e '
+                           'cavernas situadas abaixo de uma superfície que você pode ver, mas não '
+                           'pode simplesmente atravessar a pé. Para um metroidvania, em que cada '
+                           'nova área recontextualiza as habilidades que você já possui, um mar '
+                           'não é apenas uma nova camada de tinta. É um novo tipo de espaço, e a '
+                           'expansão constrói a sua identidade em torno de atravessá-lo.'),
+                          ('h2', 'Sea of Sorrow é realmente grátis?'),
+                          ('p',
+                           'Sim — completamente. Sea of Sorrow não custa nada além de possuir '
+                           'Hollow Knight: Silksong. Não há página separada na loja, passe de '
+                           'temporada, edição de upgrade nem nada para resgatar: atualize o jogo '
+                           'para a versão mais recente e o novo conteúdo estará simplesmente lá '
+                           'dentro. Isso inclui quem joga pelo Game Pass, já que a expansão faz '
+                           'parte da atualização do jogo base, e não é um conteúdo para download '
+                           'pago. O jogo base continua sendo um título pago, listado por 19,99 '
+                           'dólares americanos na Steam, e teve desconto para 14,99 dólares '
+                           'durante a janela de lançamento, até 14 de dezembro; essa oferta '
+                           'terminou, mas quem comprar Silksong hoje ainda recebe Sea of Sorrow '
+                           'incluído, sem custo extra.'),
+                          ('p',
+                           'Expansões gratuitas deste tamanho são raras e merecem uma pausa para '
+                           'reflexão. A Team Cherry construiu a sua reputação em parte justamente '
+                           'com essa generosidade — o Hollow Knight original recebeu vários '
+                           'pacotes de conteúdo gratuitos — e Sea of Sorrow continua essa tradição '
+                           'em um momento em que grande parte da indústria cobra por cada hora '
+                           'adicional. Para os jogadores, o efeito prático é simples: a versão de '
+                           'Silksong que você possui hoje é maior do que a versão que comprou, e '
+                           'voltar a Pharloom não custa nada além de tempo. É o mesmo espírito que '
+                           'faz os jogadores de navegador voltarem aos jogos grátis online: o '
+                           'melhor convite para jogar é aquele sem barreira na porta.'),
+                          ('h2', 'Plataformas e versões: onde você pode jogar?'),
+                          ('p',
+                           'Sea of Sorrow chegou a todos os sistemas que rodam Silksong: PC pela '
+                           'Steam, GOG, Humble Store e Microsoft Store; PlayStation 4 e '
+                           'PlayStation 5; Xbox One e Xbox Series X|S; e Nintendo Switch e '
+                           'Nintendo Switch 2. O lançamento começou às 7h no horário do Pacífico, '
+                           '10h no horário do Leste e 15h GMT em 11 de dezembro, sendo liberado à '
+                           'meia-noite de 12 de dezembro no Japão. Como se trata de uma '
+                           'atualização, e não de conteúdo para download, não houve pré-download '
+                           'nem download separado para procurar no menu de uma loja — se a sua '
+                           'cópia não se atualizou sozinha, verificar atualizações manualmente é o '
+                           'único passo necessário.'),
+                          ('p',
+                           'A Team Cherry também agiu rápido nas correções. A versão de lançamento '
+                           'foi identificada como versão 1.1.33339, e uma primeira correção, a '
+                           'versão 1.1.33404, veio poucos dias depois — as notas na Steam '
+                           'apareceram em 14 de dezembro e a correção chegou a todas as '
+                           'plataformas até 15 de dezembro, resolvendo 23 problemas. Se você vai '
+                           'começar a expansão agora, certifique-se de estar na versão mais '
+                           'recente antes de zarpar; um pequeno detalhe de alga ao lado da agulha '
+                           'de Hornet na tela de título é um sinal de que o conteúdo de Sea of '
+                           'Sorrow está instalado.'),
+                          ('h2', 'Como começar Sea of Sorrow a partir do Ato 2'),
+                          ('p',
+                           'Você não precisa terminar Silksong para começar. Sea of Sorrow pode '
+                           'ser iniciado a partir de cerca da metade do Ato 2 e funciona com o seu '
+                           'arquivo de salvamento existente. Antes de partir, você vai querer ter '
+                           'três habilidades de movimento em mãos: Clawline, o Faydown Cloak e '
+                           'Cling Grip. Com elas prontas, viaje até Pale Lake e nade até o seu '
+                           'lado leste mais distante, suba pelo túnel ali e atravesse a parede à '
+                           'direita. Siga as passagens além dela até a Chapel of the Seafarer, '
+                           'quebre a parede esquerda, desça e use Bind no cadáver que encontrar lá '
+                           'dentro. Hornet acorda em Pharloom Bay, a cidade central da expansão, e '
+                           'o oceano se abre a partir daí.'),
+                          ('p',
+                           'Se você estiver mais avançado no jogo e não souber onde procurar, a '
+                           'Team Cherry deixou uma placa dentro da própria ficção: um novo desejo '
+                           'aparece no mural de desejos em Bellhart, apontando o caminho para o '
+                           'mar. É um exemplo caracteristicamente elegante de design — o jogo diz '
+                           'aonde ir por meio dos seus próprios sistemas, e não por uma janela '
+                           'pop-up no menu. E se a rota por Pale Lake parecer um quebra-cabeça em '
+                           'si, essa é exatamente a ideia: em um metroidvania, encontrar a porta '
+                           'faz parte da aventura. Jogadores que gostam desse tipo de descoberta '
+                           'em doses menores podem matar a mesma vontade com o nosso '
+                           '{game:escape-room-mysteries|Mistérios da Sala de Fuga} ou com a '
+                           'coleção mais ampla de {cat:puzzle|jogos de quebra-cabeças} enquanto '
+                           'Hornet descansa.'),
+                          ('h2', 'O que há de novo: ilhas, fortes, cavernas, chefes e música'),
+                          ('p',
+                           'A expansão acrescenta uma grande região oceânica acima e abaixo de '
+                           'Pharloom. Na superfície, há ilhas para explorar e fortes para '
+                           'atravessar; sob as ondas, cavernas profundas continuam a jornada para '
+                           'baixo. Novos personagens povoam a rota, novos inimigos a protegem, e a '
+                           'Team Cherry promete chefes épicos na tradição pela qual o estúdio é '
+                           'famoso — lutas exigentes, baseadas em padrões, que recompensam a '
+                           'paciência e punem o pânico. Um novo brasão, o Seafarer Crest, e novas '
+                           'ferramentas se juntam ao arsenal de Hornet, e quem busca completar '
+                           'tudo agora persegue um teto mais alto, com guias já acompanhando uma '
+                           'lista de verificação de 107 por cento para o jogo expandido.'),
+                          ('p',
+                           'A nova música de Christopher Larkin merece uma menção própria. As '
+                           'trilhas sonoras de Hollow Knight são adoradas muito além dos próprios '
+                           'jogos, e um cenário marítimo dá a Larkin uma nova paleta: a solidão '
+                           'das águas abertas, o rangido de fortes antigos, a escuridão abafada '
+                           'abaixo da superfície. Em um jogo com tão poucos diálogos, a música '
+                           'carrega grande parte da narrativa, e uma nova trilha é, na prática, um '
+                           'novo conjunto de lugares para sentir. A Team Cherry não disse quanto '
+                           'tempo dura Sea of Sorrow, e o histórico do estúdio sugere que os '
+                           'jogadores passarão semanas mapeando os seus segredos — passagens '
+                           'ocultas, lutas opcionais e fragmentos de história são o tecido '
+                           'conjuntivo de tudo o que ele faz.'),
+                          ('h2', 'Por que uma expansão gratuita importa em dezembro de 2026'),
+                          ('p',
+                           'Dezembro de 2026 tem sido um mês movimentado: remakes gigantes, um '
+                           'Path of Exile 2 gratuito para jogar, promoções de fim de ano por toda '
+                           'parte. Nesse ruído, uma expansão gratuita para um jogo que milhões já '
+                           'possuem é um tipo diferente de evento. Ela recompensa os jogadores que '
+                           'chegaram primeiro, dá aos jogadores afastados um motivo para '
+                           'reinstalar e oferece aos novos jogadores um jogo maior pelo mesmo '
+                           'preço — tudo sem pedir a ninguém outra transação. Analistas costumam '
+                           'falar do engajamento como algo comprado com passes de batalha; Sea of '
+                           'Sorrow é um lembrete de que a boa vontade também se acumula, e de que '
+                           'um pequeno estúdio com um jogo amado pode gerar uma atenção enorme '
+                           'simplesmente dando à sua comunidade mais daquilo que ela ama.'),
+                          ('p',
+                           'Há também uma lição aqui para quem faz ou joga jogos em qualquer '
+                           'escala. A distância entre um jogo pago, uma expansão gratuita e um '
+                           'jogo de navegador gratuito é menor do que parece: todos vivem ou '
+                           'morrem conforme um jogador que os experimenta uma vez quer voltar '
+                           'amanhã. Generosidade — de conteúdo, de acesso, de respeito pelo tempo '
+                           'do jogador — é um valor de design, não apenas de preço. É por isso que '
+                           'o nosso próprio catálogo de mais de 120 jogos continua crescendo, com '
+                           'novos títulos adicionados regularmente, e por que a {articles|seção de '
+                           'artigos} continua acompanhando os lançamentos e tendências que moldam '
+                           'a forma como as pessoas jogam.'),
+                          ('h2', 'Você deve voltar a Pharloom agora?'),
+                          ('p',
+                           'Se você possui Silksong e chegou ao Ato 2, a resposta é um sim fácil: '
+                           'atualize o jogo, confira o mural de desejos de Bellhart e siga para '
+                           'Pale Lake. Se você o possui, mas desistiu por causa da dificuldade, '
+                           'Sea of Sorrow não vai suavizar o jogo para você — os chefes da Team '
+                           'Cherry continuam exigentes —, mas a nova região é acessível a partir '
+                           'da metade do Ato 2, em vez de ficar trancada atrás do final, de modo '
+                           'que uma nova tentativa tem um destino claro e empolgante. E se você '
+                           'nunca jogou Silksong, comprá-lo agora significa comprar a maior versão '
+                           'do jogo que já existiu, com a expansão incluída, pelo preço de um '
+                           'jantar modesto. Poucos lançamentos de dezembro oferecem um valor '
+                           'melhor do que esse.'),
+                          ('h2', 'Perguntas frequentes sobre Sea of Sorrow'),
+                          ('h3', 'Quando Sea of Sorrow foi lançado?'),
+                          ('p',
+                           'Sea of Sorrow foi lançado em 11 de dezembro de 2026, às 7h no horário '
+                           'do Pacífico, anunciado durante a apresentação Cherry Time da Team '
+                           'Cherry, em 27 de novembro de 2026.'),
+                          ('h3', 'Quanto custa Sea of Sorrow?'),
+                          ('p',
+                           'Nada. É uma atualização gratuita para todos que possuem Hollow Knight: '
+                           'Silksong, em todas as plataformas, incluindo o Game Pass. Não há '
+                           'compra separada, passe de temporada nem código de resgate.'),
+                          ('h3', 'Preciso terminar Silksong primeiro?'),
+                          ('p',
+                           'Não. A expansão pode ser iniciada a partir de cerca da metade do Ato '
+                           '2, com o seu salvamento existente. Você vai querer Clawline, o Faydown '
+                           'Cloak e Cling Grip, e depois seguir até o lado leste mais distante de '
+                           'Pale Lake, em direção à Chapel of the Seafarer.'),
+                          ('h3', 'O que Sea of Sorrow acrescenta?'),
+                          ('p',
+                           'Uma grande região oceânica acima e abaixo de Pharloom, com ilhas, '
+                           'fortes e cavernas profundas, novos personagens e inimigos, chefes '
+                           'épicos, o Seafarer Crest e novas ferramentas, além de nova música de '
+                           'Christopher Larkin. A conclusão agora se estende em direção a 107 por '
+                           'cento.'),
+                          ('h3', 'Quais plataformas têm Sea of Sorrow?'),
+                          ('p',
+                           'Todas: PC (Steam, GOG, Humble, Microsoft Store), PlayStation 4 e 5, '
+                           'Xbox One e Series X|S, e Nintendo Switch e Switch 2. Basta atualizar '
+                           'Silksong para a versão mais recente.')]}}},
+{'slug': 'hela-of-mice-and-magic-december-2026-cozy-coop-game-pass',
  'date': '2026-12-21',
  'hero': 'hela-mice-magic-forest-gliding-art.webp',
  'hero_kind': 'generated',
