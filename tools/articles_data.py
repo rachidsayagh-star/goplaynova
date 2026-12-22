@@ -15,7 +15,930 @@
 # Body blocks: ("h2", text) / ("p", text). Inline internal links:
 #   {game:<slug>|<label>}  {cat:<slug>|<label>}  {articles|<label>}
 # Arabic copy is Fusha (owner order). No invented statistics or fake news.
-ARTICLES = [{'slug': 'silksong-sea-of-sorrow-free-expansion-december-2026',
+ARTICLES = [{'slug': 'ps-plus-extra-december-22-2026-lego-party-marvel-cosmic-tales-shire',
+ 'date': '2026-12-22',
+ 'hero': 'ps-plus-december-2026-party-cosmic-shire-art.webp',
+ 'hero_kind': 'generated',
+ 'inline': 'friends-couch-console-gaming-photo.webp',
+ 'inline_kind': 'real',
+ 'inline_alt': {'en': 'Photograph of four friends laughing on a yellow couch while playing a '
+                      'console game with controllers',
+                'ar': 'صورة لأربعة أصدقاء يضحكون على أريكة صفراء وهم يلعبون لعبة على جهاز ألعاب '
+                      'بأيدي التحكم',
+                'fr': 'Photographie de quatre amis riant sur un canapé jaune en jouant à un jeu '
+                      'sur console avec des manettes',
+                'es': 'Fotografía de cuatro amigos riendo en un sofá amarillo mientras juegan a un '
+                      'juego de consola con mandos',
+                'pt': 'Fotografia de quatro amigos a rir num sofá amarelo enquanto jogam um jogo '
+                      'de consola com comandos'},
+ 'related': ['monster-survivors', 'burger-empire', 'basketball-duel', 'coloring-book-studio'],
+ 'i18n': {'en': {'title': 'PS Plus Extra Adds LEGO Party!, Marvel Cosmic Invasion and Tales of the '
+                          'Shire on December 22',
+                 'excerpt': 'The final wave of the December 2026 PlayStation Plus Game Catalog '
+                            'lands on 22 December in the US, UK and Japan: LEGO Party! with 60 '
+                            'minigames for four players, the pixel-art beat ’em up Marvel Cosmic '
+                            'Invasion with 15 heroes, and the cozy Hobbit life sim Tales of the '
+                            'Shire. Here is what each game offers, who should play first, and the '
+                            'regional date trap to check.',
+                 'seo_title': 'PS Plus Extra December 22 2026: LEGO Party, Marvel Cosmic Invasion, '
+                              'Tales of the Shire | GoPlayNova',
+                 'seo_desc': 'LEGO Party!, Marvel Cosmic Invasion and Tales of the Shire join PS '
+                             'Plus Extra and Premium on 22 December 2026 in the US, UK and Japan. '
+                             'Platforms, players, minigames, heroes and cozy Hobbit life '
+                             'explained, plus free online games for Christmas week.',
+                 'body': [('p',
+                           'PlayStation Plus Extra is saving its most social games for Christmas '
+                           'week. On 22 December 2026, three very different titles join the Game '
+                           'Catalog for Extra and Premium subscribers in the United States, the '
+                           'United Kingdom and Japan: LEGO Party!, a four-player board-game party '
+                           'built around 60 minigames; Marvel Cosmic Invasion, a pixel-art '
+                           'tag-team beat ’em up with 15 playable heroes; and Tales of the Shire: '
+                           'A The Lord of the Rings Game, a gentle Hobbit life simulator with no '
+                           'combat at all. Sony announced the December lineup on the PlayStation '
+                           'Blog on 9 December, and while most of it arrived on 15 December, this '
+                           'trio was deliberately held back a week. If your living room fills up '
+                           'over the holidays, this is the wave that matters — and if you simply '
+                           'love free online games and couch multiplayer, it is a perfect snapshot '
+                           'of where party gaming is heading.'),
+                          ('h2', 'The December 22 date — and the regional catch'),
+                          ('p',
+                           'First, the fine print, because it decides whether you can download '
+                           'today. Sony lists 22 December 2026 for these three games in the US, UK '
+                           'and Japan, while reports of the same announcement note that other '
+                           'regions received them with the main 15 December wave. Sony also warns '
+                           'that Game Catalog and Premium lineups may differ by region, and gives '
+                           'no exact unlock hour, so the PlayStation Store on your own console is '
+                           'the final word. LEGO Party! and Marvel Cosmic Invasion are listed for '
+                           'both PS5 and PS4, which is generous for households still on the older '
+                           'machine, while Tales of the Shire is PS5 only. Extra is the minimum '
+                           'tier; Premium subscribers get the same three games plus the Classics '
+                           'Catalog. Remember too that catalog games are borrowed, not owned: they '
+                           'stay playable while your subscription is active and while Sony keeps '
+                           'them in the catalog, so Christmas week is exactly the right time to '
+                           'start them.'),
+                          ('h2', 'LEGO Party!: 60 minigames, four players, one golden brick hunt'),
+                          ('p',
+                           'LEGO Party! is the headline for families. Developed by SMG Studio, the '
+                           'Australian team behind Moving Out, and published by Fictions, it '
+                           'launched on 30 September 2025 and now reaches PS Plus a little over a '
+                           'year later. Four players move around themed Challenge Zones — Pirate, '
+                           'Space, NINJAGO and Theme Park boards — rolling, grabbing shortcuts, '
+                           'dodging traps and competing for Golden Bricks, the trophy currency '
+                           'that decides the winner. After each round, a minigame erupts from a '
+                           'pool of 60: Sony highlights Rocketball, Kraken Up, where you dodge a '
+                           'pesky kraken, and Dance Off, but the full set ranges from cooking '
+                           'dinner for aliens to rally races and collapsing tombs. Minigames award '
+                           'studs, which you spend on power-ups that bend the board in your '
+                           'favour, and special tiles can trigger 2-versus-2 games that force '
+                           'temporary alliances.'),
+                          ('p',
+                           'What makes it work for mixed-age groups is the control design: the 60 '
+                           'minigames share just three simple schemes — stick only, stick plus one '
+                           'button, or one to four buttons — and many can be played one-handed, so '
+                           'a grandparent or a young child is not locked out by complex combos. '
+                           'You can play solo against computer rivals, gather four people on one '
+                           'couch, or use cross-platform online multiplayer for up to four '
+                           'players, and minifigure customisation runs to an enormous number of '
+                           'combinations. If your group prefers quicker duels between downloads, '
+                           'our own {game:basketball-duel|Basketball Duel} and the '
+                           '{cat:arcade|arcade games} category keep the same friendly-rivalry '
+                           'spirit in the browser.'),
+                          ('h2',
+                           'Marvel Cosmic Invasion: 15 heroes, tag-team brawling across the '
+                           'galaxy'),
+                          ('p',
+                           'For action fans, Marvel Cosmic Invasion is the prize. Tribute Games '
+                           'and Dotemu, the teams behind Teenage Mutant Ninja Turtles: Shredder’s '
+                           'Revenge, built this original pixel-art beat ’em up with Marvel Games. '
+                           'The immortal villain Annihilus launches an unprecedented attack across '
+                           'the galaxy, and the fight runs from the streets of New York City to '
+                           'the depths of the Negative Zone, with Thanos, M.O.D.O.K. and '
+                           'Taskmaster among his allies. The base roster holds 15 heroes mixing '
+                           'Earth-born and cosmic favourites: Captain America, She-Hulk, Rocket '
+                           'Raccoon, Wolverine, Spider-Man, Storm, Phyla-Vell, Venom, Nova, Black '
+                           'Panther, Beta Ray Bill, Cosmic Ghost Rider, Silver Surfer, Phoenix and '
+                           'Iron Man. That spread matters, because the game is built around '
+                           'choosing pairs, not single fighters.'),
+                          ('p',
+                           'The Cosmic Swap system is the twist: each player picks two heroes and '
+                           'tags between them instantly mid-fight, chaining unique combos and '
+                           'special attacks that a single character could never produce alone. Up '
+                           'to four players can brawl together locally or online with drop-in, '
+                           'drop-out play and adaptive difficulty that adjusts to group size, '
+                           'across both a story Campaign and a score-focused Arcade mode. Two paid '
+                           'DLC waves have since added heroes such as Cyclops, The Thing, Doctor '
+                           'Doom and the Invisible Woman, but the catalog version already contains '
+                           'the full 15-hero base game. If waves of enemies and character builds '
+                           'are your thing, {game:monster-survivors|Monster Survivors} offers a '
+                           'similar escalating rush for free in your browser.'),
+                          ('h2',
+                           'Tales of the Shire: the cozy Hobbit life with no fighting at all'),
+                          ('p',
+                           'Tales of the Shire is the quiet counterpoint, and for many subscribers '
+                           'it will be the real gift. Developed by Wētā Workshop Game Studio — the '
+                           'New Zealand workshop famous for the films’ physical design — and '
+                           'published by Fictions, it launched on 29 July 2025. You create your '
+                           'own Hobbit, choosing features down to foot-hair styles and personality '
+                           'moods, then settle in Bywater, a village not yet recognised as '
+                           'official in Hobbiton. Your long-term goal is social, not martial: help '
+                           'Bywater flourish and earn its place on the Shire’s map by growing '
+                           'relationships with its residents. There are no weapons, no enemies and '
+                           'no health bars; the drama is a neglected garden, a burnt soup or a '
+                           'neighbour whose friendship you have not yet earned.'),
+                          ('p',
+                           'The daily loop is a small, satisfying circle. You garden in fully '
+                           'customisable plots, watering fruit, vegetables and spices; fish in '
+                           'streams and bubbling brooks; forage fields and forests, sometimes '
+                           'following butterflies to seasonal discoveries; then cook recipes for '
+                           'second breakfast or a dinner party with fellow Hobbits, sharing meals '
+                           'to deepen friendships. Inside your Hobbit home, grid-free placement '
+                           'lets you position furniture and décor exactly as you like. It is the '
+                           'same cozy pull behind our {game:burger-empire|Burger Empire} kitchen '
+                           'and the {game:coloring-book-studio|Coloring Book Studio}: small tasks, '
+                           'warm colours, progress you can feel without pressure. On a PS5 during '
+                           'a loud holiday week, that calm is a feature, not a lack of one.'),
+                          ('h2',
+                           'Which game should you download first — and what else December brought'),
+                          ('p',
+                           'Choose by the room, not by hype. With four people and mixed ages, '
+                           'start LEGO Party!; its short minigames forgive interruptions and '
+                           'nobody needs a tutorial. With two to four action fans, Marvel Cosmic '
+                           'Invasion delivers the deepest co-op, especially once pairs start '
+                           'discovering tag combos. Alone, late at night, Tales of the Shire is '
+                           'the one you will still be playing in January. The trio also completes '
+                           'a strong December catalog: The Alters arrived on 9 December in the US '
+                           'and UK, then Astro Bot, Mass Effect Legendary Edition and Dynasty '
+                           'Warriors: Origins landed on 15 December, with Ratchet & Clank and '
+                           'Tetris Forever for Premium. Sony’s staggered waves are a clear '
+                           'strategy — a reason to return to the catalog three times in one month '
+                           'instead of once.'),
+                          ('h2', 'No subscription? The free online games alternative'),
+                          ('p',
+                           'A PS Plus subscription is not the only way to fill Christmas week with '
+                           'games. Free online games in the browser need no download, no account '
+                           'and no console, and they run on the phone or laptop already in the '
+                           'room — handy when the TV is busy. On GoPlayNova you can jump from a '
+                           'party mood into {cat:puzzle|puzzle games}, {cat:match-3|match-3 games} '
+                           'or quick arcade rounds, then return to the console when it frees up. '
+                           'Browse the {articles|articles section} for more December gaming news, '
+                           'and treat the two worlds as complements: the catalog for big shared '
+                           'evenings, the browser for the five spare minutes in between.'),
+                          ('h2', 'Frequently asked questions'),
+                          ('p',
+                           'When do LEGO Party!, Marvel Cosmic Invasion and Tales of the Shire '
+                           'join PS Plus? Sony lists 22 December 2026 for the US, UK and Japan for '
+                           'Extra and Premium subscribers; other regions reportedly received them '
+                           'on 15 December, and lineups can differ by region, so check your local '
+                           'PlayStation Store.'),
+                          ('p',
+                           'Which platforms are included? LEGO Party! and Marvel Cosmic Invasion '
+                           'are listed for PS5 and PS4. Tales of the Shire is PS5 only. All three '
+                           'need an active Extra or Premium subscription to play through the '
+                           'catalog.'),
+                          ('p',
+                           'How many players does each game support? LEGO Party! supports one to '
+                           'four players on the couch or in cross-platform online multiplayer, '
+                           'with 60 minigames. Marvel Cosmic Invasion supports up to four players '
+                           'locally or online with drop-in co-op. Tales of the Shire is a '
+                           'single-player cozy life sim.'),
+                          ('p',
+                           'Do I keep these games forever? No. Game Catalog titles are available '
+                           'while you subscribe and while Sony keeps them in the catalog; they are '
+                           'not permanent additions to your library like monthly games you claim. '
+                           'Download them now and enjoy them while they are included.')]},
+          'ar': {'title': 'بلايستيشن بلس إكسترا تضيف LEGO Party! وMarvel Cosmic Invasion وTales of '
+                          'the Shire في 22 ديسمبر',
+                 'excerpt': 'تصل الموجة الأخيرة من كتالوج ألعاب بلايستيشن بلس لشهر ديسمبر 2026 في '
+                            '22 ديسمبر في الولايات المتحدة والمملكة المتحدة واليابان: لعبة LEGO '
+                            'Party! بستين لعبة مصغرة لأربعة لاعبين، ولعبة القتال Marvel Cosmic '
+                            'Invasion بخمسة عشر بطلا، ولعبة محاكاة حياة الهوبيت الهادئة Tales of '
+                            'the Shire. إليك ما تقدمه كل لعبة، وبأيها تبدأ، وفخ تاريخ المنطقة الذي '
+                            'يجب التحقق منه.',
+                 'seo_title': 'بلايستيشن بلس إكسترا 22 ديسمبر 2026: LEGO Party وMarvel Cosmic '
+                              'Invasion وTales of the Shire | GoPlayNova',
+                 'seo_desc': 'تنضم LEGO Party! وMarvel Cosmic Invasion وTales of the Shire إلى '
+                             'بلايستيشن بلس إكسترا وبريميوم في 22 ديسمبر 2026 في الولايات المتحدة '
+                             'والمملكة المتحدة واليابان. المنصات وعدد اللاعبين والألعاب المصغرة '
+                             'والأبطال وحياة الهوبيت الهادئة، مع ألعاب أونلاين مجانية لأسبوع '
+                             'العطلات.',
+                 'body': [('p',
+                           'تحتفظ بلايستيشن بلس إكسترا بأكثر ألعابها اجتماعية لأسبوع العطلات. ففي '
+                           '22 ديسمبر 2026 تنضم ثلاث ألعاب مختلفة تماما إلى كتالوج الألعاب لمشتركي '
+                           'إكسترا وبريميوم في الولايات المتحدة والمملكة المتحدة واليابان: لعبة '
+                           'LEGO Party!، وهي حفلة ألعاب لوحية لأربعة لاعبين تدور حول ستين لعبة '
+                           'مصغرة؛ ولعبة Marvel Cosmic Invasion، وهي لعبة قتال جماعي بفن البكسل '
+                           'والتبديل بين الأبطال تضم خمسة عشر بطلا قابلا للعب؛ ولعبة Tales of the '
+                           'Shire: A The Lord of the Rings Game، وهي محاكاة هادئة لحياة الهوبيت '
+                           'بلا أي قتال. أعلنت سوني تشكيلة ديسمبر على مدونة بلايستيشن في 9 ديسمبر، '
+                           'وبينما وصل معظمها في 15 ديسمبر، أُجّل هذا الثلاثي عمدا أسبوعا كاملا. '
+                           'فإذا امتلأت غرفة معيشتك في العطلات، فهذه هي الموجة المهمة، وإذا كنت '
+                           'تحب الألعاب المجانية أونلاين واللعب الجماعي على الأريكة، فهي صورة '
+                           'مثالية لاتجاه ألعاب الحفلات.'),
+                          ('h2', 'تاريخ 22 ديسمبر وفخ المنطقة'),
+                          ('p',
+                           'أولا، التفاصيل الدقيقة، لأنها تقرر ما إذا كنت تستطيع التنزيل اليوم. '
+                           'تدرج سوني تاريخ 22 ديسمبر 2026 لهذه الألعاب الثلاث في الولايات المتحدة '
+                           'والمملكة المتحدة واليابان، بينما تشير تقارير الإعلان نفسه إلى أن مناطق '
+                           'أخرى تلقتها مع موجة 15 ديسمبر الرئيسية. وتحذر سوني أيضا من أن تشكيلات '
+                           'كتالوج الألعاب وبريميوم قد تختلف حسب المنطقة، ولا تعطي ساعة فتح دقيقة، '
+                           'لذا فإن متجر بلايستيشن على جهازك هو الكلمة الأخيرة. تُدرج لعبتا LEGO '
+                           'Party! وMarvel Cosmic Invasion لجهازي PS5 وPS4 معا، وهو كرم للأسر التي '
+                           'ما تزال على الجهاز الأقدم، بينما لعبة Tales of the Shire لجهاز PS5 '
+                           'فقط. إكسترا هي الحد الأدنى، ويحصل مشتركو بريميوم على الألعاب الثلاث '
+                           'نفسها إضافة إلى كتالوج الكلاسيكيات. وتذكر أيضا أن ألعاب الكتالوج '
+                           'مستعارة لا مملوكة: تبقى قابلة للعب ما دام اشتراكك فعالا وما دامت سوني '
+                           'تبقيها في الكتالوج، لذا فأسبوع العطلات هو الوقت المناسب تماما لبدئها.'),
+                          ('h2', 'LEGO Party!: ستون لعبة مصغرة وأربعة لاعبين ومطاردة الطوب الذهبي'),
+                          ('p',
+                           'لعبة LEGO Party! هي العنوان الأبرز للعائلات. طوّرها استوديو SMG Studio '
+                           'الأسترالي صاحب لعبة Moving Out ونشرتها شركة Fictions، وصدرت في 30 '
+                           'سبتمبر 2025 وتصل الآن إلى بلايستيشن بلس بعد أكثر من عام بقليل. يتحرك '
+                           'أربعة لاعبين حول مناطق تحدٍّ ذات طابع خاص — لوحات القراصنة والفضاء '
+                           'وNINJAGO ومدينة الملاهي — فيرمون النرد ويأخذون الاختصارات ويتفادون '
+                           'الفخاخ ويتنافسون على الطوب الذهبي، عملة الكؤوس التي تقرر الفائز. وبعد '
+                           'كل جولة تنطلق لعبة مصغرة من مجموعة الستين: تسلط سوني الضوء على '
+                           'Rocketball ولعبة Kraken Up حيث تتفادى وحشا بحريا مزعجا ولعبة Dance '
+                           'Off، لكن المجموعة الكاملة تمتد من طبخ العشاء للكائنات الفضائية إلى '
+                           'سباقات الرالي والمقابر المنهارة. وتمنح الألعاب المصغرة عملات تنفقها '
+                           'على تعزيزات تميل باللوحة لصالحك، وقد تطلق خانات خاصة ألعاب اثنين ضد '
+                           'اثنين تفرض تحالفات مؤقتة.'),
+                          ('p',
+                           'ما يجعلها تنجح مع مجموعات مختلفة الأعمار هو تصميم التحكم: تتشارك '
+                           'الألعاب المصغرة الستون ثلاث طرق بسيطة فقط — العصا وحدها، أو العصا وزر '
+                           'واحد، أو من زر إلى أربعة أزرار — ويمكن لعب كثير منها بيد واحدة، فلا '
+                           'يُحرم جد أو طفل صغير بسبب تركيبات معقدة. يمكنك اللعب منفردا ضد منافسين '
+                           'يتحكم بهم الحاسوب، أو جمع أربعة أشخاص على أريكة واحدة، أو استخدام '
+                           'اللعب الجماعي عبر الإنترنت بين المنصات لما يصل إلى أربعة لاعبين، '
+                           'وتخصيص الشخصيات المصغرة يبلغ عددا هائلا من التركيبات. وإذا فضلت '
+                           'مجموعتك مبارزات أسرع بين التنزيلات، فإن لعبتنا '
+                           '{game:basketball-duel|Basketball Duel} وقسم {cat:arcade|ألعاب الأركيد} '
+                           'يحافظان على روح المنافسة الودودة نفسها في المتصفح.'),
+                          ('h2', 'Marvel Cosmic Invasion: خمسة عشر بطلا وقتال جماعي عبر المجرة'),
+                          ('p',
+                           'لعشاق الحركة، لعبة Marvel Cosmic Invasion هي الجائزة. فقد بنى فريقا '
+                           'Tribute Games وDotemu، صاحبا لعبة Teenage Mutant Ninja Turtles: '
+                           'Shredder’s Revenge، لعبة القتال الأصلية هذه بفن البكسل بالتعاون مع '
+                           'Marvel Games. يشن الشرير الخالد أنايلس هجوما غير مسبوق عبر المجرة، '
+                           'ويمتد القتال من شوارع مدينة نيويورك إلى أعماق المنطقة السلبية، ومن '
+                           'حلفائه ثانوس ومودوك وتاسكماستر. تضم القائمة الأساسية خمسة عشر بطلا '
+                           'يمزجون مفضلي الأرض والكون: كابتن أمريكا وشي-هالك وروكيت راكون ووولفرين '
+                           'وسبايدر-مان وستورم وفايلا-فيل وفينوم ونوفا وبلاك بانثر وبيتا راي بيل '
+                           'وكوزميك غوست رايدر وسيلفر سيرفر وفينيكس وآيرون مان. وهذا التنوع مهم، '
+                           'لأن اللعبة مبنية على اختيار الثنائيات لا المقاتلين المنفردين.'),
+                          ('p',
+                           'نظام التبديل الكوني هو اللمسة المميزة: يختار كل لاعب بطلين ويبدل '
+                           'بينهما فورا أثناء القتال، فيسلسل تركيبات فريدة وهجمات خاصة لا يستطيع '
+                           'مقاتل واحد إنتاجها وحده أبدا. ويمكن لما يصل إلى أربعة لاعبين القتال '
+                           'معا محليا أو عبر الإنترنت مع دخول وخروج حر وصعوبة متكيفة تتعدل حسب حجم '
+                           'المجموعة، في طور حملة قصصية وطور أركيد يركز على النقاط معا. وقد أضافت '
+                           'موجتا محتوى إضافي مدفوع منذ ذلك الحين أبطالا مثل سايكلوبس وذا ثينغ '
+                           'ودكتور دوم والمرأة الخفية، لكن نسخة الكتالوج تحتوي أصلا اللعبة '
+                           'الأساسية كاملة بخمسة عشر بطلا. وإذا كانت موجات الأعداء وبناء الشخصيات '
+                           'ذوقك، فإن لعبة {game:monster-survivors|Monster Survivors} تقدم اندفاعا '
+                           'متصاعدا مشابها مجانا في متصفحك.'),
+                          ('h2', 'Tales of the Shire: حياة الهوبيت الهادئة بلا قتال إطلاقا'),
+                          ('p',
+                           'لعبة Tales of the Shire هي النقيض الهادئ، وستكون لكثير من المشتركين '
+                           'الهدية الحقيقية. طوّرها استوديو Wētā Workshop Game Studio — الورشة '
+                           'النيوزيلندية الشهيرة بتصميم الأفلام المادي — ونشرتها Fictions، وصدرت '
+                           'في 29 يوليو 2025. تنشئ هوبيتك الخاص مختارا ملامح تصل إلى تسريحات شعر '
+                           'القدمين وأمزجة الشخصية، ثم تستقر في بايووتر، قرية لم تُعترف بها رسميا '
+                           'بعد في هوبيتون. هدفك البعيد اجتماعي لا عسكري: مساعدة بايووتر على '
+                           'الازدهار وكسب مكانها على خريطة المقاطعة بتنمية العلاقات مع سكانها. لا '
+                           'أسلحة ولا أعداء ولا أشرطة صحة؛ الدراما حديقة مهملة أو حساء محترق أو '
+                           'جار لم تكسب صداقته بعد.'),
+                          ('p',
+                           'الحلقة اليومية دائرة صغيرة مرضية. تزرع في أحواض قابلة للتخصيص بالكامل '
+                           'وتسقي الفواكه والخضروات والتوابل؛ وتصطاد في الجداول والغدران؛ وتجمع من '
+                           'الحقول والغابات متبعا أحيانا الفراشات إلى اكتشافات موسمية؛ ثم تطبخ '
+                           'وصفات لفطور ثانٍ أو حفل عشاء مع هوبيت آخرين، فتتشارك الوجبات لتعميق '
+                           'الصداقات. وداخل بيت الهوبيت الخاص بك يتيح لك الوضع الحر بلا شبكة ترتيب '
+                           'الأثاث والزينة كما تشاء تماما. إنها الجاذبية الهادئة نفسها خلف مطبخ '
+                           'لعبتنا {game:burger-empire|Burger Empire} ولعبة '
+                           '{game:coloring-book-studio|Coloring Book Studio}: مهام صغيرة وألوان '
+                           'دافئة وتقدم تشعر به بلا ضغط. وعلى جهاز PS5 في أسبوع عطلات صاخب، هذا '
+                           'الهدوء ميزة لا نقص.'),
+                          ('h2', 'بأي لعبة تبدأ التنزيل، وماذا جلب ديسمبر أيضا'),
+                          ('p',
+                           'اختر حسب الغرفة لا حسب الضجيج. مع أربعة أشخاص وأعمار مختلطة ابدأ LEGO '
+                           'Party!؛ فألعابها المصغرة القصيرة تسامح المقاطعات ولا يحتاج أحد إلى '
+                           'شرح. ومع اثنين إلى أربعة من عشاق الحركة تقدم Marvel Cosmic Invasion '
+                           'أعمق لعب تعاوني، خاصة حين تبدأ الثنائيات اكتشاف تركيبات التبديل. '
+                           'ومنفردا في وقت متأخر من الليل، Tales of the Shire هي التي ستظل تلعبها '
+                           'في يناير. ويكمل الثلاثي أيضا كتالوج ديسمبر قويا: وصلت The Alters في 9 '
+                           'ديسمبر في الولايات المتحدة والمملكة المتحدة، ثم هبطت Astro Bot وMass '
+                           'Effect Legendary Edition وDynasty Warriors: Origins في 15 ديسمبر، مع '
+                           'Ratchet & Clank وTetris Forever لبريميوم. موجات سوني المتدرجة '
+                           'استراتيجية واضحة: سبب للعودة إلى الكتالوج ثلاث مرات في شهر واحد بدل '
+                           'مرة واحدة.'),
+                          ('h2', 'بلا اشتراك؟ بديل الألعاب المجانية أونلاين'),
+                          ('p',
+                           'اشتراك بلايستيشن بلس ليس الطريق الوحيد لملء أسبوع العطلات بالألعاب. '
+                           'فالألعاب المجانية أونلاين في المتصفح لا تحتاج تنزيلا ولا حسابا ولا '
+                           'جهاز ألعاب، وتعمل على الهاتف أو الحاسوب المحمول الموجود في الغرفة أصلا '
+                           '— وهو مفيد حين يكون التلفاز مشغولا. على GoPlayNova يمكنك القفز من مزاج '
+                           'الحفلة إلى {cat:puzzle|ألعاب الألغاز} أو {cat:match-3|ألعاب المطابقة '
+                           'الثلاثية} أو جولات أركيد سريعة، ثم العودة إلى الجهاز حين يتحرر. تصفح '
+                           '{articles|قسم المقالات} لمزيد من أخبار ألعاب ديسمبر، وعامل العالمين '
+                           'كمكملين: الكتالوج لأمسيات المشاركة الكبيرة، والمتصفح للدقائق الخمس '
+                           'الفارغة بينها.'),
+                          ('h2', 'الأسئلة الشائعة'),
+                          ('p',
+                           'متى تنضم LEGO Party! وMarvel Cosmic Invasion وTales of the Shire إلى '
+                           'بلايستيشن بلس؟ تدرج سوني 22 ديسمبر 2026 للولايات المتحدة والمملكة '
+                           'المتحدة واليابان لمشتركي إكسترا وبريميوم؛ ويقال إن مناطق أخرى تلقتها '
+                           'في 15 ديسمبر، وقد تختلف التشكيلات حسب المنطقة، فتحقق من متجر بلايستيشن '
+                           'المحلي لديك.'),
+                          ('p',
+                           'ما المنصات المشمولة؟ تُدرج LEGO Party! وMarvel Cosmic Invasion لجهازي '
+                           'PS5 وPS4. ولعبة Tales of the Shire لجهاز PS5 فقط. وتحتاج الألعاب '
+                           'الثلاث إلى اشتراك إكسترا أو بريميوم فعال للعب عبر الكتالوج.'),
+                          ('p',
+                           'كم لاعبا تدعم كل لعبة؟ تدعم LEGO Party! من لاعب إلى أربعة على الأريكة '
+                           'أو في لعب جماعي عبر الإنترنت بين المنصات، مع ستين لعبة مصغرة. وتدعم '
+                           'Marvel Cosmic Invasion ما يصل إلى أربعة لاعبين محليا أو عبر الإنترنت '
+                           'بلعب تعاوني حر الدخول. ولعبة Tales of the Shire محاكاة حياة هادئة '
+                           'للاعب واحد.'),
+                          ('p',
+                           'هل أحتفظ بهذه الألعاب إلى الأبد؟ لا. ألعاب الكتالوج متاحة ما دمت '
+                           'مشتركا وما دامت سوني تبقيها في الكتالوج؛ ليست إضافات دائمة إلى مكتبتك '
+                           'مثل الألعاب الشهرية التي تطالب بها. نزّلها الآن واستمتع بها ما دامت '
+                           'مشمولة.')]},
+          'fr': {'title': 'PS Plus Extra ajoute LEGO Party!, Marvel Cosmic Invasion et Tales of '
+                          'the Shire le 22 décembre',
+                 'excerpt': 'La dernière vague du catalogue de jeux PlayStation Plus de décembre '
+                            '2026 arrive le 22 décembre aux États-Unis, au Royaume-Uni et au Japon '
+                            ': LEGO Party! et ses 60 mini-jeux pour quatre joueurs, le beat ’em up '
+                            'en pixel art Marvel Cosmic Invasion et ses 15 héros, et la douce '
+                            'simulation de vie de Hobbit Tales of the Shire. Voici ce que chaque '
+                            'jeu propose, par lequel commencer, et le piège de date régionale à '
+                            'vérifier.',
+                 'seo_title': 'PS Plus Extra 22 décembre 2026 : LEGO Party, Marvel Cosmic '
+                              'Invasion, Tales of the Shire | GoPlayNova',
+                 'seo_desc': 'LEGO Party!, Marvel Cosmic Invasion et Tales of the Shire rejoignent '
+                             'PS Plus Extra et Premium le 22 décembre 2026 aux États-Unis, au '
+                             'Royaume-Uni et au Japon. Plateformes, joueurs, mini-jeux, héros et '
+                             'vie paisible de Hobbit, plus des jeux en ligne gratuits pour la '
+                             'semaine des fêtes.',
+                 'body': [('p',
+                           'PlayStation Plus Extra garde ses jeux les plus conviviaux pour la '
+                           'semaine des fêtes. Le 22 décembre 2026, trois titres très différents '
+                           'rejoignent le catalogue de jeux pour les abonnés Extra et Premium aux '
+                           'États-Unis, au Royaume-Uni et au Japon : LEGO Party!, une fête de jeu '
+                           'de plateau pour quatre joueurs construite autour de 60 mini-jeux ; '
+                           'Marvel Cosmic Invasion, un beat ’em up en pixel art avec changement de '
+                           'héros en plein combat et 15 héros jouables ; et Tales of the Shire: A '
+                           'The Lord of the Rings Game, une douce simulation de vie de Hobbit sans '
+                           'aucun combat. Sony a annoncé la sélection de décembre sur le blog '
+                           'PlayStation le 9 décembre, et si l’essentiel est arrivé le 15 '
+                           'décembre, ce trio a été volontairement retenu une semaine. Si votre '
+                           'salon se remplit pendant les fêtes, c’est la vague qui compte — et si '
+                           'vous aimez simplement les jeux en ligne gratuits et le multijoueur sur '
+                           'canapé, c’est un parfait instantané de la direction des jeux de fête.'),
+                          ('h2', 'La date du 22 décembre — et le piège régional'),
+                          ('p',
+                           'D’abord les petites lignes, car elles décident si vous pouvez '
+                           'télécharger aujourd’hui. Sony indique le 22 décembre 2026 pour ces '
+                           'trois jeux aux États-Unis, au Royaume-Uni et au Japon, tandis que les '
+                           'comptes rendus de la même annonce notent que d’autres régions les ont '
+                           'reçus avec la vague principale du 15 décembre. Sony avertit aussi que '
+                           'les catalogues de jeux et Premium peuvent différer selon la région, '
+                           'sans donner d’heure exacte de déblocage : le PlayStation Store de '
+                           'votre propre console a donc le dernier mot. LEGO Party! et Marvel '
+                           'Cosmic Invasion sont listés pour PS5 et PS4, ce qui est généreux pour '
+                           'les foyers encore sur l’ancienne machine, tandis que Tales of the '
+                           'Shire est réservé à la PS5. Extra est le palier minimum ; les abonnés '
+                           'Premium reçoivent les trois mêmes jeux plus le catalogue Classics. '
+                           'Souvenez-vous aussi que les jeux du catalogue sont empruntés, pas '
+                           'possédés : ils restent jouables tant que votre abonnement est actif et '
+                           'que Sony les garde au catalogue, la semaine des fêtes est donc '
+                           'exactement le bon moment pour les commencer.'),
+                          ('h2',
+                           'LEGO Party! : 60 mini-jeux, quatre joueurs, une chasse aux briques '
+                           'dorées'),
+                          ('p',
+                           'LEGO Party! est le titre phare pour les familles. Développé par SMG '
+                           'Studio, l’équipe australienne derrière Moving Out, et publié par '
+                           'Fictions, il est sorti le 30 septembre 2025 et arrive sur PS Plus un '
+                           'peu plus d’un an plus tard. Quatre joueurs avancent sur des zones de '
+                           'défi thématiques — plateaux Pirate, Espace, NINJAGO et Parc '
+                           'd’attractions — en lançant les dés, prenant des raccourcis, évitant '
+                           'des pièges et se disputant les briques dorées, la monnaie de trophées '
+                           'qui décide du vainqueur. Après chaque manche, un mini-jeu jaillit d’un '
+                           'pool de 60 : Sony met en avant Rocketball, Kraken Up, où l’on esquive '
+                           'un kraken agaçant, et Dance Off, mais l’ensemble va de préparer le '
+                           'dîner pour des extraterrestres aux courses de rallye et aux tombes qui '
+                           's’effondrent. Les mini-jeux rapportent des pièces à dépenser en bonus '
+                           'qui font pencher le plateau en votre faveur, et des cases spéciales '
+                           'peuvent déclencher des parties 2 contre 2 qui forcent des alliances '
+                           'temporaires.'),
+                          ('p',
+                           'Ce qui le fait fonctionner pour les groupes d’âges mélangés, c’est la '
+                           'conception des contrôles : les 60 mini-jeux partagent seulement trois '
+                           'schémas simples — stick seul, stick plus un bouton, ou un à quatre '
+                           'boutons — et beaucoup se jouent d’une seule main, si bien qu’un '
+                           'grand-parent ou un jeune enfant n’est pas exclu par des combos '
+                           'complexes. Vous pouvez jouer en solo contre des rivaux gérés par '
+                           'l’ordinateur, réunir quatre personnes sur un canapé, ou utiliser le '
+                           'multijoueur en ligne cross-platform jusqu’à quatre joueurs, et la '
+                           'personnalisation des figurines atteint un nombre énorme de '
+                           'combinaisons. Si votre groupe préfère des duels plus rapides entre les '
+                           'téléchargements, notre {game:basketball-duel|Basketball Duel} et la '
+                           'catégorie {cat:arcade|jeux d’arcade} gardent le même esprit de '
+                           'rivalité amicale dans le navigateur.'),
+                          ('h2',
+                           'Marvel Cosmic Invasion : 15 héros, baston en duo à travers la galaxie'),
+                          ('p',
+                           'Pour les amateurs d’action, Marvel Cosmic Invasion est le prix. '
+                           'Tribute Games et Dotemu, les équipes derrière Teenage Mutant Ninja '
+                           'Turtles: Shredder’s Revenge, ont construit ce beat ’em up original en '
+                           'pixel art avec Marvel Games. Le méchant immortel Annihilus lance une '
+                           'attaque sans précédent à travers la galaxie, et le combat va des rues '
+                           'de New York aux profondeurs de la Zone Négative, avec Thanos, '
+                           'M.O.D.O.K. et Taskmaster parmi ses alliés. La liste de base compte 15 '
+                           'héros mêlant favoris terrestres et cosmiques : Captain America, '
+                           'She-Hulk, Rocket Raccoon, Wolverine, Spider-Man, Storm, Phyla-Vell, '
+                           'Venom, Nova, Black Panther, Beta Ray Bill, Cosmic Ghost Rider, Silver '
+                           'Surfer, Phoenix et Iron Man. Cette variété compte, car le jeu est '
+                           'construit autour du choix de paires, pas de combattants uniques.'),
+                          ('p',
+                           'Le système Cosmic Swap est l’idée maîtresse : chaque joueur choisit '
+                           'deux héros et passe de l’un à l’autre instantanément en plein combat, '
+                           'enchaînant des combos uniques et des attaques spéciales qu’un seul '
+                           'personnage ne pourrait jamais produire. Jusqu’à quatre joueurs peuvent '
+                           'se battre ensemble en local ou en ligne, avec entrée et sortie libres '
+                           'et une difficulté adaptative qui s’ajuste à la taille du groupe, dans '
+                           'une campagne scénarisée comme dans un mode Arcade axé sur le score. '
+                           'Deux vagues de DLC payants ont depuis ajouté des héros comme Cyclops, '
+                           'The Thing, Doctor Doom et la Femme Invisible, mais la version du '
+                           'catalogue contient déjà le jeu de base complet avec ses 15 héros. Si '
+                           'les vagues d’ennemis et les constructions de personnages sont votre '
+                           'tasse de thé, {game:monster-survivors|Monster Survivors} offre une '
+                           'montée en puissance similaire, gratuitement dans votre navigateur.'),
+                          ('h2',
+                           'Tales of the Shire : la vie paisible de Hobbit, sans aucun combat'),
+                          ('p',
+                           'Tales of the Shire est le contrepoint tranquille, et pour beaucoup '
+                           'd’abonnés ce sera le vrai cadeau. Développé par Wētā Workshop Game '
+                           'Studio — l’atelier néo-zélandais célèbre pour la conception physique '
+                           'des films — et publié par Fictions, il est sorti le 29 juillet 2025. '
+                           'Vous créez votre propre Hobbit, en choisissant des traits jusqu’aux '
+                           'coiffures de poils de pieds et aux humeurs de personnalité, puis vous '
+                           'vous installez à Bywater, un village pas encore reconnu comme officiel '
+                           'à Hobbiton. Votre objectif à long terme est social, pas martial : '
+                           'aider Bywater à prospérer et à gagner sa place sur la carte de la '
+                           'Comté en développant des relations avec ses habitants. Pas d’armes, '
+                           'pas d’ennemis, pas de barres de santé ; le drame, c’est un jardin '
+                           'négligé, une soupe brûlée ou un voisin dont vous n’avez pas encore '
+                           'gagné l’amitié.'),
+                          ('p',
+                           'La boucle quotidienne est un petit cercle satisfaisant. Vous jardinez '
+                           'dans des parcelles entièrement personnalisables, en arrosant fruits, '
+                           'légumes et épices ; vous pêchez dans des ruisseaux et des torrents '
+                           'bouillonnants ; vous cueillez dans les champs et les forêts, en '
+                           'suivant parfois des papillons vers des découvertes saisonnières ; puis '
+                           'vous cuisinez des recettes pour un second petit-déjeuner ou un dîner '
+                           'avec d’autres Hobbits, en partageant des repas pour approfondir les '
+                           'amitiés. Dans votre maison de Hobbit, le placement libre sans grille '
+                           'vous permet de disposer meubles et décor exactement comme vous le '
+                           'souhaitez. C’est la même attraction paisible que derrière la cuisine '
+                           'de notre {game:burger-empire|Burger Empire} et le '
+                           '{game:coloring-book-studio|Coloring Book Studio} : de petites tâches, '
+                           'des couleurs chaudes, une progression que l’on ressent sans pression. '
+                           'Sur PS5 pendant une semaine de fêtes bruyante, ce calme est une '
+                           'qualité, pas un manque.'),
+                          ('h2',
+                           'Quel jeu télécharger en premier — et ce que décembre a aussi apporté'),
+                          ('p',
+                           'Choisissez selon la pièce, pas selon le battage. Avec quatre personnes '
+                           'et des âges mélangés, commencez par LEGO Party! ; ses mini-jeux courts '
+                           'pardonnent les interruptions et personne n’a besoin de tutoriel. Avec '
+                           'deux à quatre amateurs d’action, Marvel Cosmic Invasion offre la '
+                           'coopération la plus profonde, surtout quand les paires commencent à '
+                           'découvrir les combos de changement. Seul, tard le soir, Tales of the '
+                           'Shire est celui auquel vous jouerez encore en janvier. Le trio '
+                           'complète aussi un solide catalogue de décembre : The Alters est arrivé '
+                           'le 9 décembre aux États-Unis et au Royaume-Uni, puis Astro Bot, Mass '
+                           'Effect Legendary Edition et Dynasty Warriors: Origins ont atterri le '
+                           '15 décembre, avec Ratchet & Clank et Tetris Forever pour Premium. Les '
+                           'vagues échelonnées de Sony sont une stratégie claire : une raison de '
+                           'revenir au catalogue trois fois en un mois au lieu d’une.'),
+                          ('h2', 'Pas d’abonnement ? L’alternative des jeux en ligne gratuits'),
+                          ('p',
+                           'Un abonnement PS Plus n’est pas la seule façon de remplir la semaine '
+                           'des fêtes de jeux. Les jeux en ligne gratuits dans le navigateur ne '
+                           'demandent ni téléchargement, ni compte, ni console, et ils tournent '
+                           'sur le téléphone ou l’ordinateur portable déjà dans la pièce — '
+                           'pratique quand la télévision est occupée. Sur GoPlayNova, vous pouvez '
+                           'passer d’une humeur de fête aux {cat:puzzle|jeux de puzzle}, aux '
+                           '{cat:match-3|jeux match-3} ou à des parties d’arcade rapides, puis '
+                           'revenir à la console quand elle se libère. Parcourez la '
+                           '{articles|section articles} pour plus d’actualités jeux de décembre, '
+                           'et traitez les deux mondes comme complémentaires : le catalogue pour '
+                           'les grandes soirées partagées, le navigateur pour les cinq minutes '
+                           'libres entre les deux.'),
+                          ('h2', 'Questions fréquentes'),
+                          ('p',
+                           'Quand LEGO Party!, Marvel Cosmic Invasion et Tales of the Shire '
+                           'rejoignent-ils PS Plus ? Sony indique le 22 décembre 2026 pour les '
+                           'États-Unis, le Royaume-Uni et le Japon pour les abonnés Extra et '
+                           'Premium ; d’autres régions les auraient reçus le 15 décembre, et les '
+                           'sélections peuvent différer selon la région, vérifiez donc votre '
+                           'PlayStation Store local.'),
+                          ('p',
+                           'Quelles plateformes sont incluses ? LEGO Party! et Marvel Cosmic '
+                           'Invasion sont listés pour PS5 et PS4. Tales of the Shire est réservé à '
+                           'la PS5. Les trois demandent un abonnement Extra ou Premium actif pour '
+                           'jouer via le catalogue.'),
+                          ('p',
+                           'Combien de joueurs chaque jeu prend-il en charge ? LEGO Party! prend '
+                           'en charge un à quatre joueurs sur le canapé ou en multijoueur en ligne '
+                           'cross-platform, avec 60 mini-jeux. Marvel Cosmic Invasion prend en '
+                           'charge jusqu’à quatre joueurs en local ou en ligne avec coopération à '
+                           'entrée libre. Tales of the Shire est une simulation de vie paisible '
+                           'pour un joueur.'),
+                          ('p',
+                           'Est-ce que je garde ces jeux pour toujours ? Non. Les titres du '
+                           'catalogue sont disponibles tant que vous êtes abonné et que Sony les '
+                           'garde au catalogue ; ce ne sont pas des ajouts permanents à votre '
+                           'bibliothèque comme les jeux mensuels que vous réclamez. '
+                           'Téléchargez-les maintenant et profitez-en tant qu’ils sont inclus.')]},
+          'es': {'title': 'PS Plus Extra añade LEGO Party!, Marvel Cosmic Invasion y Tales of the '
+                          'Shire el 22 de diciembre',
+                 'excerpt': 'La última oleada del catálogo de juegos de PlayStation Plus de '
+                            'diciembre de 2026 llega el 22 de diciembre a Estados Unidos, Reino '
+                            'Unido y Japón: LEGO Party! con 60 minijuegos para cuatro jugadores, '
+                            'el beat ’em up en pixel art Marvel Cosmic Invasion con 15 héroes, y '
+                            'el tranquilo simulador de vida hobbit Tales of the Shire. Esto ofrece '
+                            'cada juego, por cuál empezar y la trampa de fecha regional que debes '
+                            'comprobar.',
+                 'seo_title': 'PS Plus Extra 22 diciembre 2026: LEGO Party, Marvel Cosmic '
+                              'Invasion, Tales of the Shire | GoPlayNova',
+                 'seo_desc': 'LEGO Party!, Marvel Cosmic Invasion y Tales of the Shire se unen a '
+                             'PS Plus Extra y Premium el 22 de diciembre de 2026 en Estados '
+                             'Unidos, Reino Unido y Japón. Plataformas, jugadores, minijuegos, '
+                             'héroes y vida tranquila hobbit, más juegos gratis online para la '
+                             'semana navideña.',
+                 'body': [('p',
+                           'PlayStation Plus Extra guarda sus juegos más sociales para la semana '
+                           'navideña. El 22 de diciembre de 2026, tres títulos muy distintos se '
+                           'unen al catálogo de juegos para suscriptores Extra y Premium en '
+                           'Estados Unidos, Reino Unido y Japón: LEGO Party!, una fiesta de juego '
+                           'de tablero para cuatro jugadores construida alrededor de 60 '
+                           'minijuegos; Marvel Cosmic Invasion, un beat ’em up en pixel art con '
+                           'relevos de héroes y 15 héroes jugables; y Tales of the Shire: A The '
+                           'Lord of the Rings Game, un suave simulador de vida hobbit sin combate '
+                           'alguno. Sony anunció la selección de diciembre en el blog de '
+                           'PlayStation el 9 de diciembre, y aunque la mayor parte llegó el 15 de '
+                           'diciembre, este trío se retuvo deliberadamente una semana. Si tu salón '
+                           'se llena en fiestas, esta es la oleada que importa — y si simplemente '
+                           'te encantan los juegos gratis online y el multijugador en el sofá, es '
+                           'una foto perfecta de hacia dónde van los juegos de fiesta.'),
+                          ('h2', 'La fecha del 22 de diciembre y la trampa regional'),
+                          ('p',
+                           'Primero la letra pequeña, porque decide si puedes descargar hoy. Sony '
+                           'indica el 22 de diciembre de 2026 para estos tres juegos en Estados '
+                           'Unidos, Reino Unido y Japón, mientras que las crónicas del mismo '
+                           'anuncio señalan que otras regiones los recibieron con la oleada '
+                           'principal del 15 de diciembre. Sony también advierte de que los '
+                           'catálogos de juegos y Premium pueden diferir por región, y no da una '
+                           'hora exacta de desbloqueo, así que la PlayStation Store de tu propia '
+                           'consola tiene la última palabra. LEGO Party! y Marvel Cosmic Invasion '
+                           'figuran para PS5 y PS4, algo generoso para hogares que aún usan la '
+                           'máquina anterior, mientras que Tales of the Shire es solo para PS5. '
+                           'Extra es el nivel mínimo; los suscriptores Premium reciben los mismos '
+                           'tres juegos más el catálogo Classics. Recuerda también que los juegos '
+                           'del catálogo se prestan, no se poseen: siguen jugables mientras tu '
+                           'suscripción esté activa y Sony los mantenga en el catálogo, así que la '
+                           'semana navideña es justo el momento de empezarlos.'),
+                          ('h2',
+                           'LEGO Party!: 60 minijuegos, cuatro jugadores y la caza del ladrillo '
+                           'dorado'),
+                          ('p',
+                           'LEGO Party! es el titular para las familias. Desarrollado por SMG '
+                           'Studio, el equipo australiano detrás de Moving Out, y publicado por '
+                           'Fictions, se lanzó el 30 de septiembre de 2025 y ahora llega a PS Plus '
+                           'algo más de un año después. Cuatro jugadores se mueven por zonas de '
+                           'desafío temáticas — tableros de Piratas, Espacio, NINJAGO y Parque de '
+                           'Atracciones — tirando dados, tomando atajos, esquivando trampas y '
+                           'compitiendo por los Ladrillos Dorados, la moneda de trofeos que decide '
+                           'al ganador. Tras cada ronda estalla un minijuego de un conjunto de 60: '
+                           'Sony destaca Rocketball, Kraken Up, donde esquivas a un molesto '
+                           'kraken, y Dance Off, pero el conjunto completo va de cocinar la cena '
+                           'para alienígenas a carreras de rally y tumbas que se derrumban. Los '
+                           'minijuegos dan piezas que gastas en potenciadores que inclinan el '
+                           'tablero a tu favor, y las casillas especiales pueden activar partidas '
+                           '2 contra 2 que fuerzan alianzas temporales.'),
+                          ('p',
+                           'Lo que lo hace funcionar con grupos de edades mezcladas es el diseño '
+                           'de controles: los 60 minijuegos comparten solo tres esquemas simples — '
+                           'solo stick, stick más un botón, o de uno a cuatro botones — y muchos '
+                           'se pueden jugar con una mano, así que un abuelo o un niño pequeño no '
+                           'quedan fuera por combos complejos. Puedes jugar en solitario contra '
+                           'rivales controlados por la máquina, reunir a cuatro personas en un '
+                           'sofá o usar multijugador online multiplataforma para hasta cuatro '
+                           'jugadores, y la personalización de minifiguras alcanza un número '
+                           'enorme de combinaciones. Si tu grupo prefiere duelos más rápidos entre '
+                           'descargas, nuestro {game:basketball-duel|Basketball Duel} y la '
+                           'categoría de {cat:arcade|juegos arcade} mantienen el mismo espíritu de '
+                           'rivalidad amistosa en el navegador.'),
+                          ('h2',
+                           'Marvel Cosmic Invasion: 15 héroes y peleas en dúo por la galaxia'),
+                          ('p',
+                           'Para los fans de la acción, Marvel Cosmic Invasion es el premio. '
+                           'Tribute Games y Dotemu, los equipos detrás de Teenage Mutant Ninja '
+                           'Turtles: Shredder’s Revenge, construyeron este beat ’em up original en '
+                           'pixel art con Marvel Games. El villano inmortal Annihilus lanza un '
+                           'ataque sin precedentes por la galaxia, y la lucha va de las calles de '
+                           'Nueva York a las profundidades de la Zona Negativa, con Thanos, '
+                           'M.O.D.O.K. y Taskmaster entre sus aliados. La lista base tiene 15 '
+                           'héroes que mezclan favoritos terrestres y cósmicos: Capitán América, '
+                           'Hulka, Rocket Raccoon, Wolverine, Spider-Man, Tormenta, Phyla-Vell, '
+                           'Venom, Nova, Black Panther, Beta Ray Bill, Cosmic Ghost Rider, Silver '
+                           'Surfer, Fénix y Iron Man. Esa variedad importa, porque el juego está '
+                           'construido alrededor de elegir parejas, no luchadores únicos.'),
+                          ('p',
+                           'El sistema Cosmic Swap es el giro: cada jugador elige dos héroes y '
+                           'cambia entre ellos al instante en mitad del combate, encadenando '
+                           'combos únicos y ataques especiales que un solo personaje nunca podría '
+                           'producir. Hasta cuatro jugadores pueden pelear juntos en local u '
+                           'online con entrada y salida libres y dificultad adaptativa que se '
+                           'ajusta al tamaño del grupo, tanto en una Campaña con historia como en '
+                           'un modo Arcade centrado en la puntuación. Dos oleadas de DLC de pago '
+                           'han añadido desde entonces héroes como Cíclope, La Cosa, Doctor Doom y '
+                           'la Mujer Invisible, pero la versión del catálogo ya contiene el juego '
+                           'base completo con sus 15 héroes. Si las oleadas de enemigos y las '
+                           'construcciones de personajes son lo tuyo, '
+                           '{game:monster-survivors|Monster Survivors} ofrece una escalada similar '
+                           'gratis en tu navegador.'),
+                          ('h2', 'Tales of the Shire: la tranquila vida hobbit sin luchar nada'),
+                          ('p',
+                           'Tales of the Shire es el contrapunto tranquilo, y para muchos '
+                           'suscriptores será el verdadero regalo. Desarrollado por Wētā Workshop '
+                           'Game Studio — el taller neozelandés famoso por el diseño físico de las '
+                           'películas — y publicado por Fictions, se lanzó el 29 de julio de 2025. '
+                           'Creas tu propio hobbit, eligiendo rasgos hasta estilos de pelo en los '
+                           'pies y estados de ánimo de personalidad, y te instalas en Bywater, un '
+                           'pueblo aún no reconocido como oficial en Hobbiton. Tu objetivo a largo '
+                           'plazo es social, no marcial: ayudar a Bywater a prosperar y ganar su '
+                           'lugar en el mapa de la Comarca haciendo crecer las relaciones con sus '
+                           'vecinos. No hay armas, ni enemigos, ni barras de salud; el drama es un '
+                           'jardín descuidado, una sopa quemada o un vecino cuya amistad aún no '
+                           'has ganado.'),
+                          ('p',
+                           'El bucle diario es un círculo pequeño y satisfactorio. Cultivas en '
+                           'parcelas totalmente personalizables, regando frutas, verduras y '
+                           'especias; pescas en arroyos y riachuelos burbujeantes; recolectas en '
+                           'campos y bosques, a veces siguiendo mariposas hacia descubrimientos de '
+                           'temporada; y luego cocinas recetas para un segundo desayuno o una cena '
+                           'con otros hobbits, compartiendo comidas para profundizar amistades. '
+                           'Dentro de tu casa hobbit, la colocación libre sin rejilla te deja '
+                           'poner muebles y decoración exactamente como quieras. Es la misma '
+                           'atracción tranquila detrás de la cocina de nuestro '
+                           '{game:burger-empire|Burger Empire} y de '
+                           '{game:coloring-book-studio|Coloring Book Studio}: tareas pequeñas, '
+                           'colores cálidos, progreso que se siente sin presión. En una PS5 '
+                           'durante una semana festiva ruidosa, esa calma es una virtud, no una '
+                           'carencia.'),
+                          ('h2', 'Qué juego descargar primero y qué más trajo diciembre'),
+                          ('p',
+                           'Elige según la habitación, no según el ruido. Con cuatro personas y '
+                           'edades mezcladas, empieza por LEGO Party!; sus minijuegos cortos '
+                           'perdonan interrupciones y nadie necesita tutorial. Con dos a cuatro '
+                           'fans de la acción, Marvel Cosmic Invasion ofrece el cooperativo más '
+                           'profundo, sobre todo cuando las parejas empiezan a descubrir combos de '
+                           'relevo. Solo, tarde en la noche, Tales of the Shire es el que seguirás '
+                           'jugando en enero. El trío también completa un sólido catálogo de '
+                           'diciembre: The Alters llegó el 9 de diciembre en Estados Unidos y '
+                           'Reino Unido, luego Astro Bot, Mass Effect Legendary Edition y Dynasty '
+                           'Warriors: Origins aterrizaron el 15 de diciembre, con Ratchet & Clank '
+                           'y Tetris Forever para Premium. Las oleadas escalonadas de Sony son una '
+                           'estrategia clara: un motivo para volver al catálogo tres veces en un '
+                           'mes en vez de una.'),
+                          ('h2', '¿Sin suscripción? La alternativa de los juegos gratis online'),
+                          ('p',
+                           'Una suscripción a PS Plus no es la única forma de llenar la semana '
+                           'navideña de juegos. Los juegos gratis online en el navegador no '
+                           'necesitan descarga, ni cuenta, ni consola, y funcionan en el teléfono '
+                           'o portátil que ya está en la habitación — útil cuando la tele está '
+                           'ocupada. En GoPlayNova puedes saltar de un ambiente de fiesta a '
+                           '{cat:puzzle|juegos de puzles}, {cat:match-3|juegos match-3} o rondas '
+                           'arcade rápidas, y volver a la consola cuando se libere. Explora la '
+                           '{articles|sección de artículos} para más noticias de juegos de '
+                           'diciembre, y trata ambos mundos como complementos: el catálogo para '
+                           'las grandes tardes compartidas, el navegador para los cinco minutos '
+                           'libres entre medias.'),
+                          ('h2', 'Preguntas frecuentes'),
+                          ('p',
+                           '¿Cuándo se unen LEGO Party!, Marvel Cosmic Invasion y Tales of the '
+                           'Shire a PS Plus? Sony indica el 22 de diciembre de 2026 para Estados '
+                           'Unidos, Reino Unido y Japón para suscriptores Extra y Premium; otras '
+                           'regiones los habrían recibido el 15 de diciembre, y las selecciones '
+                           'pueden diferir por región, así que comprueba tu PlayStation Store '
+                           'local.'),
+                          ('p',
+                           '¿Qué plataformas están incluidas? LEGO Party! y Marvel Cosmic Invasion '
+                           'figuran para PS5 y PS4. Tales of the Shire es solo para PS5. Los tres '
+                           'necesitan una suscripción Extra o Premium activa para jugar a través '
+                           'del catálogo.'),
+                          ('p',
+                           '¿Cuántos jugadores admite cada juego? LEGO Party! admite de uno a '
+                           'cuatro jugadores en el sofá o en multijugador online multiplataforma, '
+                           'con 60 minijuegos. Marvel Cosmic Invasion admite hasta cuatro '
+                           'jugadores en local u online con cooperativo de entrada libre. Tales of '
+                           'the Shire es un simulador de vida tranquilo para un jugador.'),
+                          ('p',
+                           '¿Me quedo estos juegos para siempre? No. Los títulos del catálogo '
+                           'están disponibles mientras estés suscrito y Sony los mantenga en el '
+                           'catálogo; no son añadidos permanentes a tu biblioteca como los juegos '
+                           'mensuales que reclamas. Descárgalos ahora y disfrútalos mientras estén '
+                           'incluidos.')]},
+          'pt': {'title': 'PS Plus Extra adiciona LEGO Party!, Marvel Cosmic Invasion e Tales of '
+                          'the Shire a 22 de dezembro',
+                 'excerpt': 'A última vaga do catálogo de jogos do PlayStation Plus de dezembro de '
+                            '2026 chega a 22 de dezembro aos Estados Unidos, Reino Unido e Japão: '
+                            'LEGO Party! com 60 minijogos para quatro jogadores, o beat ’em up em '
+                            'pixel art Marvel Cosmic Invasion com 15 heróis, e o tranquilo '
+                            'simulador de vida hobbit Tales of the Shire. Eis o que cada jogo '
+                            'oferece, por qual começar, e a armadilha da data regional a '
+                            'verificar.',
+                 'seo_title': 'PS Plus Extra 22 dezembro 2026: LEGO Party, Marvel Cosmic Invasion, '
+                              'Tales of the Shire | GoPlayNova',
+                 'seo_desc': 'LEGO Party!, Marvel Cosmic Invasion e Tales of the Shire juntam-se '
+                             'ao PS Plus Extra e Premium a 22 de dezembro de 2026 nos Estados '
+                             'Unidos, Reino Unido e Japão. Plataformas, jogadores, minijogos, '
+                             'heróis e vida tranquila hobbit, mais jogos grátis online para a '
+                             'semana de Natal.',
+                 'body': [('p',
+                           'O PlayStation Plus Extra guarda os seus jogos mais sociais para a '
+                           'semana de Natal. A 22 de dezembro de 2026, três títulos muito '
+                           'diferentes juntam-se ao catálogo de jogos para subscritores Extra e '
+                           'Premium nos Estados Unidos, Reino Unido e Japão: LEGO Party!, uma '
+                           'festa de jogo de tabuleiro para quatro jogadores construída à volta de '
+                           '60 minijogos; Marvel Cosmic Invasion, um beat ’em up em pixel art com '
+                           'trocas de heróis e 15 heróis jogáveis; e Tales of the Shire: A The '
+                           'Lord of the Rings Game, um suave simulador de vida hobbit sem qualquer '
+                           'combate. A Sony anunciou a seleção de dezembro no blogue PlayStation a '
+                           '9 de dezembro, e embora a maior parte tenha chegado a 15 de dezembro, '
+                           'este trio foi deliberadamente retido uma semana. Se a sua sala se '
+                           'enche nas festas, esta é a vaga que importa — e se simplesmente adora '
+                           'jogos grátis online e multijogador no sofá, é um retrato perfeito de '
+                           'para onde vão os jogos de festa.'),
+                          ('h2', 'A data de 22 de dezembro — e a armadilha regional'),
+                          ('p',
+                           'Primeiro as letras pequenas, porque decidem se pode descarregar hoje. '
+                           'A Sony indica 22 de dezembro de 2026 para estes três jogos nos Estados '
+                           'Unidos, Reino Unido e Japão, enquanto os relatos do mesmo anúncio '
+                           'notam que outras regiões os receberam com a vaga principal de 15 de '
+                           'dezembro. A Sony também avisa que os catálogos de jogos e Premium '
+                           'podem diferir por região, e não dá uma hora exata de desbloqueio, por '
+                           'isso a PlayStation Store da sua própria consola tem a última palavra. '
+                           'LEGO Party! e Marvel Cosmic Invasion estão listados para PS5 e PS4, o '
+                           'que é generoso para lares ainda na máquina anterior, enquanto Tales of '
+                           'the Shire é só para PS5. Extra é o nível mínimo; os subscritores '
+                           'Premium recebem os mesmos três jogos mais o catálogo Classics. '
+                           'Lembre-se também de que os jogos do catálogo são emprestados, não '
+                           'possuídos: continuam jogáveis enquanto a subscrição estiver ativa e a '
+                           'Sony os mantiver no catálogo, por isso a semana de Natal é exatamente '
+                           'a altura certa para os começar.'),
+                          ('h2',
+                           'LEGO Party!: 60 minijogos, quatro jogadores, a caça ao tijolo dourado'),
+                          ('p',
+                           'LEGO Party! é o título de destaque para as famílias. Desenvolvido pela '
+                           'SMG Studio, a equipa australiana por trás de Moving Out, e publicado '
+                           'pela Fictions, foi lançado a 30 de setembro de 2025 e chega agora ao '
+                           'PS Plus pouco mais de um ano depois. Quatro jogadores movem-se por '
+                           'zonas de desafio temáticas — tabuleiros de Piratas, Espaço, NINJAGO e '
+                           'Parque de Diversões — lançando dados, apanhando atalhos, fugindo de '
+                           'armadilhas e competindo pelos Tijolos Dourados, a moeda de troféus que '
+                           'decide o vencedor. Depois de cada ronda explode um minijogo de um '
+                           'conjunto de 60: a Sony destaca Rocketball, Kraken Up, onde foge de um '
+                           'kraken irritante, e Dance Off, mas o conjunto completo vai de cozinhar '
+                           'o jantar para extraterrestres a corridas de rali e túmulos a desabar. '
+                           'Os minijogos dão peças que gasta em bónus que inclinam o tabuleiro a '
+                           'seu favor, e casas especiais podem ativar jogos 2 contra 2 que forçam '
+                           'alianças temporárias.'),
+                          ('p',
+                           'O que o faz funcionar com grupos de idades misturadas é o desenho dos '
+                           'controlos: os 60 minijogos partilham apenas três esquemas simples — só '
+                           'stick, stick mais um botão, ou um a quatro botões — e muitos podem '
+                           'jogar-se com uma só mão, por isso um avô ou uma criança pequena não '
+                           'ficam de fora por combos complexos. Pode jogar a solo contra rivais '
+                           'controlados pela máquina, reunir quatro pessoas num sofá, ou usar '
+                           'multijogador online multiplataforma até quatro jogadores, e a '
+                           'personalização de minifiguras atinge um número enorme de combinações. '
+                           'Se o seu grupo prefere duelos mais rápidos entre descargas, o nosso '
+                           '{game:basketball-duel|Basketball Duel} e a categoria de '
+                           '{cat:arcade|jogos arcade} mantêm o mesmo espírito de rivalidade '
+                           'amigável no navegador.'),
+                          ('h2', 'Marvel Cosmic Invasion: 15 heróis e lutas em dupla pela galáxia'),
+                          ('p',
+                           'Para os fãs de ação, Marvel Cosmic Invasion é o prémio. A Tribute '
+                           'Games e a Dotemu, as equipas por trás de Teenage Mutant Ninja Turtles: '
+                           'Shredder’s Revenge, construíram este beat ’em up original em pixel art '
+                           'com a Marvel Games. O vilão imortal Annihilus lança um ataque sem '
+                           'precedentes pela galáxia, e a luta vai das ruas de Nova Iorque às '
+                           'profundezas da Zona Negativa, com Thanos, M.O.D.O.K. e Taskmaster '
+                           'entre os seus aliados. A lista base tem 15 heróis que misturam '
+                           'favoritos terrestres e cósmicos: Capitão América, She-Hulk, Rocket '
+                           'Raccoon, Wolverine, Spider-Man, Storm, Phyla-Vell, Venom, Nova, Black '
+                           'Panther, Beta Ray Bill, Cosmic Ghost Rider, Silver Surfer, Phoenix e '
+                           'Iron Man. Essa variedade importa, porque o jogo é construído à volta '
+                           'de escolher pares, não lutadores únicos.'),
+                          ('p',
+                           'O sistema Cosmic Swap é a reviravolta: cada jogador escolhe dois '
+                           'heróis e troca entre eles instantaneamente a meio do combate, '
+                           'encadeando combos únicos e ataques especiais que um só personagem '
+                           'nunca produziria. Até quatro jogadores podem lutar juntos localmente '
+                           'ou online com entrada e saída livres e dificuldade adaptativa que se '
+                           'ajusta ao tamanho do grupo, tanto numa Campanha com história como num '
+                           'modo Arcade focado na pontuação. Duas vagas de DLC pago adicionaram '
+                           'desde então heróis como Cyclops, The Thing, Doctor Doom e a Mulher '
+                           'Invisível, mas a versão do catálogo já contém o jogo base completo com '
+                           'os seus 15 heróis. Se vagas de inimigos e construções de personagens '
+                           'são o seu gosto, {game:monster-survivors|Monster Survivors} oferece '
+                           'uma escalada semelhante grátis no seu navegador.'),
+                          ('h2', 'Tales of the Shire: a tranquila vida hobbit sem lutar nada'),
+                          ('p',
+                           'Tales of the Shire é o contraponto tranquilo, e para muitos '
+                           'subscritores será o verdadeiro presente. Desenvolvido pela Wētā '
+                           'Workshop Game Studio — a oficina neozelandesa famosa pelo desenho '
+                           'físico dos filmes — e publicado pela Fictions, foi lançado a 29 de '
+                           'julho de 2025. Cria o seu próprio hobbit, escolhendo traços até '
+                           'estilos de pelo nos pés e humores de personalidade, e instala-se em '
+                           'Bywater, uma aldeia ainda não reconhecida como oficial em Hobbiton. O '
+                           'seu objetivo a longo prazo é social, não marcial: ajudar Bywater a '
+                           'florescer e ganhar o seu lugar no mapa do Condado fazendo crescer as '
+                           'relações com os seus habitantes. Não há armas, nem inimigos, nem '
+                           'barras de saúde; o drama é um jardim negligenciado, uma sopa queimada '
+                           'ou um vizinho cuja amizade ainda não ganhou.'),
+                          ('p',
+                           'O ciclo diário é um pequeno círculo satisfatório. Cultiva em parcelas '
+                           'totalmente personalizáveis, regando frutas, legumes e especiarias; '
+                           'pesca em ribeiros e regatos borbulhantes; recolhe em campos e '
+                           'florestas, por vezes seguindo borboletas até descobertas sazonais; e '
+                           'depois cozinha receitas para um segundo pequeno-almoço ou um jantar '
+                           'com outros hobbits, partilhando refeições para aprofundar amizades. '
+                           'Dentro da sua casa hobbit, a colocação livre sem grelha deixa-o pôr '
+                           'móveis e decoração exatamente como quiser. É a mesma atração tranquila '
+                           'por trás da cozinha do nosso {game:burger-empire|Burger Empire} e do '
+                           '{game:coloring-book-studio|Coloring Book Studio}: tarefas pequenas, '
+                           'cores quentes, progresso que se sente sem pressão. Numa PS5 durante '
+                           'uma semana festiva ruidosa, essa calma é uma qualidade, não uma '
+                           'falta.'),
+                          ('h2', 'Que jogo descarregar primeiro — e o que dezembro também trouxe'),
+                          ('p',
+                           'Escolha segundo a sala, não segundo o ruído. Com quatro pessoas e '
+                           'idades misturadas, comece por LEGO Party!; os seus minijogos curtos '
+                           'perdoam interrupções e ninguém precisa de tutorial. Com dois a quatro '
+                           'fãs de ação, Marvel Cosmic Invasion oferece o cooperativo mais '
+                           'profundo, sobretudo quando os pares começam a descobrir combos de '
+                           'troca. Sozinho, tarde da noite, Tales of the Shire é o que continuará '
+                           'a jogar em janeiro. O trio também completa um sólido catálogo de '
+                           'dezembro: The Alters chegou a 9 de dezembro nos Estados Unidos e Reino '
+                           'Unido, depois Astro Bot, Mass Effect Legendary Edition e Dynasty '
+                           'Warriors: Origins aterraram a 15 de dezembro, com Ratchet & Clank e '
+                           'Tetris Forever para Premium. As vagas escalonadas da Sony são uma '
+                           'estratégia clara: um motivo para voltar ao catálogo três vezes num mês '
+                           'em vez de uma.'),
+                          ('h2', 'Sem subscrição? A alternativa dos jogos grátis online'),
+                          ('p',
+                           'Uma subscrição PS Plus não é a única forma de encher a semana de Natal '
+                           'de jogos. Os jogos grátis online no navegador não precisam de '
+                           'descarga, nem conta, nem consola, e funcionam no telemóvel ou portátil '
+                           'que já está na sala — útil quando a televisão está ocupada. No '
+                           'GoPlayNova pode saltar de um ambiente de festa para {cat:puzzle|jogos '
+                           'de quebra-cabeças}, {cat:match-3|jogos match-3} ou rondas arcade '
+                           'rápidas, e voltar à consola quando ela se libertar. Explore a '
+                           '{articles|secção de artigos} para mais notícias de jogos de dezembro, '
+                           'e trate os dois mundos como complementos: o catálogo para as grandes '
+                           'tardes partilhadas, o navegador para os cinco minutos livres entre '
+                           'elas.'),
+                          ('h2', 'Perguntas frequentes'),
+                          ('p',
+                           'Quando se juntam LEGO Party!, Marvel Cosmic Invasion e Tales of the '
+                           'Shire ao PS Plus? A Sony indica 22 de dezembro de 2026 para os Estados '
+                           'Unidos, Reino Unido e Japão para subscritores Extra e Premium; outras '
+                           'regiões tê-los-iam recebido a 15 de dezembro, e as seleções podem '
+                           'diferir por região, por isso verifique a sua PlayStation Store local.'),
+                          ('p',
+                           'Que plataformas estão incluídas? LEGO Party! e Marvel Cosmic Invasion '
+                           'estão listados para PS5 e PS4. Tales of the Shire é só para PS5. Os '
+                           'três precisam de uma subscrição Extra ou Premium ativa para jogar '
+                           'através do catálogo.'),
+                          ('p',
+                           'Quantos jogadores suporta cada jogo? LEGO Party! suporta um a quatro '
+                           'jogadores no sofá ou em multijogador online multiplataforma, com 60 '
+                           'minijogos. Marvel Cosmic Invasion suporta até quatro jogadores '
+                           'localmente ou online com cooperativo de entrada livre. Tales of the '
+                           'Shire é um simulador de vida tranquilo para um jogador.'),
+                          ('p',
+                           'Fico com estes jogos para sempre? Não. Os títulos do catálogo estão '
+                           'disponíveis enquanto estiver subscrito e a Sony os mantiver no '
+                           'catálogo; não são adições permanentes à sua biblioteca como os jogos '
+                           'mensais que reclama. Descarregue-os agora e aproveite-os enquanto '
+                           'estiverem incluídos.')]}}},
+{'slug': 'silksong-sea-of-sorrow-free-expansion-december-2026',
  'date': '2026-12-21',
  'hero': 'silksong-sea-sorrow-sea-cave-photo.webp',
  'hero_kind': 'real',
