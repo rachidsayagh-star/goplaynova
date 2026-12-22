@@ -15,7 +15,901 @@
 # Body blocks: ("h2", text) / ("p", text). Inline internal links:
 #   {game:<slug>|<label>}  {cat:<slug>|<label>}  {articles|<label>}
 # Arabic copy is Fusha (owner order). No invented statistics or fake news.
-ARTICLES = [{'slug': 'minecraft-deep-freeze-update-december-2026-ice-caves-frostbite',
+ARTICLES = [{'slug': 'dune-awakening-blood-and-ice-december-2026-polar-sink',
+ 'date': '2026-12-22',
+ 'hero': 'dune-awakening-blood-ice-desert-dunes-photo.webp',
+ 'hero_kind': 'real',
+ 'inline': 'dune-awakening-blood-ice-polar-sink-art.webp',
+ 'inline_kind': 'generated',
+ 'inline_alt': {'en': 'Illustration of a frozen polar desert outpost with ice walls and warm '
+                      'lights, a lone explorer walking through snow toward it and sand dunes on '
+                      'the horizon',
+                'ar': 'رسم لمحطة في صحراء قطبية متجمدة بجدران جليدية وأضواء دافئة، ومستكشف وحيد '
+                      'يمشي في الثلج نحوها وكثبان رملية في الأفق',
+                'fr': 'Illustration d’un avant-poste dans un désert polaire gelé aux murs de glace '
+                      'et lumières chaudes, un explorateur marchant dans la neige vers lui et des '
+                      'dunes à l’horizon',
+                'es': 'Ilustración de un puesto en un desierto polar helado con muros de hielo y '
+                      'luces cálidas, un explorador caminando por la nieve hacia él y dunas en el '
+                      'horizonte',
+                'pt': 'Ilustração de um posto num deserto polar gelado com muros de gelo e luzes '
+                      'quentes, um explorador a caminhar na neve até ele e dunas no horizonte'},
+ 'related': ['monster-survivors',
+             'escape-room-mysteries',
+             'hidden-treasure',
+             'tower-defense-kingdom'],
+ 'i18n': {'en': {'title': 'Dune: Awakening Blood and Ice: Free Polar Sink Expansion, Cold Survival '
+                          'and The Facility',
+                 'excerpt': 'Dune: Awakening Blood and Ice launched free on 1 December 2026 with '
+                            'the frozen Polar Sink map, about 35 hours of progression, a cold '
+                            'survival meter, new enemies and The Facility dungeon.',
+                 'seo_title': 'Dune: Awakening Blood and Ice Free Expansion: Polar Sink Guide | '
+                              'GoPlayNova',
+                 'seo_desc': 'Blood and Ice is the free Dune: Awakening expansion of 1 December '
+                             '2026: Polar Sink map, 35 hours of content, cold survival, Bewt '
+                             'Mansion and The Facility, plus free online games.',
+                 'body': [('p',
+                           'Arrakis has always tried to kill you with heat. Blood and Ice, the '
+                           'free Dune: Awakening expansion released on 1 December 2026 with update '
+                           '1.6.0.0 for PC, PlayStation 5 and Xbox Series X|S, turns that idea '
+                           'upside down and sends you to the frozen north of the planet. Its '
+                           'centrepiece is the Polar Sink, a whole new map where the danger is '
+                           'bitter cold, the prize is water, and the wealthy Water Shippers who '
+                           'control that water have suddenly stopped shipping it. Funcom describes '
+                           'Blood and Ice as the largest free expansion the game has had since '
+                           'launch, with roughly 35 hours of new progression, a new story journey, '
+                           'a scalable dungeon and a survival loop built around staying warm. If '
+                           'you enjoy survival games, exploration and free online games with real '
+                           'stakes, this is one of the most interesting December 2026 updates to '
+                           'understand.'),
+                          ('h2', 'What is Blood and Ice in Dune: Awakening?'),
+                          ('p',
+                           'Blood and Ice is not a paid season pass or a small event. It is a free '
+                           'expansion for every Dune: Awakening player on every platform, built '
+                           'around a simple mystery: the Polar Sink is one of the few reliable '
+                           'sources of water on Arrakis, the Water Shipper families grew rich '
+                           'exploiting it, and now the flow of ice has dried up for reasons nobody '
+                           'understands. Your job is to go north, survive the cold, establish a '
+                           'base and find out why. Along the way the expansion adds two new '
+                           'biomes, new points of interest such as Bewt Mansion, The Sook Garden '
+                           'and The Pit, new enemies, new base technology, new augments for '
+                           'vehicles, shields and power packs, and The Facility, a dungeon deep in '
+                           'the Ice Cap with its own story and mechanics.'),
+                          ('h2', 'How to unlock the Polar Sink'),
+                          ('p',
+                           'The north is gated behind mid-to-late-game progress, so brand-new '
+                           'characters cannot simply wander into the snow. Guides agree on the two '
+                           'requirements: you must have spent 1,200 Intel points, spent rather '
+                           'than merely earned, and you must have reached Tier 6, the Plastanium '
+                           'tier, in the Research tree. Once both are done, a Blood and Ice '
+                           'journey appears in your Journey tab, beginning with Whispers of '
+                           'Thirst. From there the route runs through the Well Trained Hands '
+                           'contract, a meeting with Elara Tuek in Harko Village, then Clairby at '
+                           'the Crossroads trade post in Hagga Basin, and finally the flight '
+                           'north. Pack properly before that last step: the first stretch of the '
+                           'Polar Sink is on foot, so whatever you forget stays behind in the '
+                           'desert.'),
+                          ('h2', 'Two biomes: the Tundra and the Ice Cap'),
+                          ('h3', 'The Polar Tundra and the Water Shipper mansions'),
+                          ('p',
+                           'The Polar Sink is a separate map, like the Deep Desert, and it splits '
+                           'into two very different halves. The Polar Tundra is rocky, covered in '
+                           'low vegetation and comparatively livable. This is where the Minor '
+                           'Houses keep their summer mansions, places with names like Bewt '
+                           'Mansion, Quietus Manor, Cairn Manor and Aurora Manse, alongside The '
+                           'Sook Garden, The Pit, camps and barracks. The Breakers Yard tradepost '
+                           'serves as the hub, home to story characters, traders and contracts. '
+                           'You arrive without a vehicle, so the early hours are about feet, cover '
+                           'and warmth: learning the ground, dodging patrols and finding somewhere '
+                           'defensible to put down a base before the cold starts making decisions '
+                           'for you.'),
+                          ('h3', 'The Ice Cap, where the water and the danger are'),
+                          ('p',
+                           'The Ice Cap is the prize and the problem. Glacial Ice, ice processing '
+                           'quarries, Icewall towers and gates, and at its very heart The Facility '
+                           'all sit in the most hostile part of the map. Getting there means '
+                           'crossing a no man’s land of mines and explosives while the Water '
+                           'Shippers guard the source of their fortune jealously, with aerial and '
+                           'ground patrols watching the approaches. The design is classic Dune: '
+                           'Awakening: the valuable resource is never just lying there, it is '
+                           'defended by terrain, weather and people who profit from keeping you '
+                           'away from it.'),
+                          ('h2', 'Surviving the cold: a new survival meter'),
+                          ('p',
+                           'In Hagga Basin you survived the sun, the sandworm and the Sardaukar. '
+                           'In the north, heat keeps you alive. Blood and Ice adds a cold meter '
+                           'that rises as low temperatures seep into your bones, sapping both your '
+                           'health and your electronics. Shelter, fires and insulated gear keep it '
+                           'down, and the expansion layers in a new Cryo damage type with a '
+                           'Brittleness debuff, so cold is both an environmental threat and a '
+                           'weapon enemies can use against you. Cold Protection from your gear '
+                           'handles the environment, which makes clothing choices matter in a way '
+                           'desert players may not expect: the best-looking armour is useless if '
+                           'it lets the north freeze you where you stand.'),
+                          ('h2', 'Vehicles, bases and new technology'),
+                          ('p',
+                           'Your desert machines do not work in the snow by default. Cold renders '
+                           'vehicles useless without specific thermal upgrades, so as the story '
+                           'progresses you learn to craft upgrades for your bike, buggy and '
+                           'ornithopter, sourcing what you need while dodging Water Shipper '
+                           'patrols. Bases change too. Ice harvesting brings new resources, and '
+                           'with them new stations such as the Ice Refinery, the Polar Fabricator, '
+                           'the Industrial Cooling System, a Water Tower and specialised storage '
+                           'containers. There are limits to respect: a base in the Polar Sink '
+                           'counts toward the overall limit of three sub-fiefs, and it can only be '
+                           'extended upward twice, which keeps the northern map from filling with '
+                           'towers and forces smarter building.'),
+                          ('h2', 'New enemies: the Bewt Crusher and Duelist'),
+                          ('p',
+                           'The guardians of the Polar Sink are designed to break habits. '
+                           'Holtzmann shields stop a blade or a projectile, but the full kinetic '
+                           'force of the Bewt Crusher’s hammer overwhelms those defences, '
+                           'punishing players who trust their shield too much. The Bewt Duelist is '
+                           'the opposite problem: a lifetime of training makes for a fast, precise '
+                           'opponent who rewards timing over brute force. Together they ask the '
+                           'question every good expansion should ask: not whether your numbers are '
+                           'bigger, but whether you have actually learned anything. Players who '
+                           'enjoy that kind of test in smaller doses can find similar tension in '
+                           '{game:monster-survivors|Monster Survivors}, where positioning matters '
+                           'as much as power.'),
+                          ('h2', 'The Facility dungeon and the 35-hour journey'),
+                          ('p',
+                           'The story journey runs through eleven chapters, from Whispers of '
+                           'Thirst and The Water Crisis through The Summer Mansion and The Frozen '
+                           'Heart to The Facility and A Crisis Averted. The Facility itself is a '
+                           'scalable dungeon set deep in the core of the Ice Cap, unlocked as part '
+                           'of the main Polar Sink storyline, with its own mechanics; completing '
+                           'it at level 20 rewards a special Paragon of the Polar Sink armour '
+                           'customisation variant, according to the patch notes. Around the main '
+                           'path sit contract chains, augments for unique Plastanium-tier power '
+                           'packs, shields and vehicle power units, and dozens of new weapons and '
+                           'armour pieces reported by guides. Thirty-five hours is the headline '
+                           'figure, and the structure supports it: story first, then contracts, '
+                           'base building, ice mining and dungeon runs long after the mystery is '
+                           'solved.'),
+                          ('h2', 'Why a free expansion matters in December 2026'),
+                          ('p',
+                           'December is crowded with holiday sales and seasonal events, so a large '
+                           'free expansion is a statement. It gives returning players a reason to '
+                           'reinstall without opening their wallets, gives current players a new '
+                           'endgame direction, and signals that Funcom intends Dune: Awakening to '
+                           'keep growing rather than coast. It also fits a wider 2026 pattern: '
+                           'live games competing on the size and quality of free updates, from '
+                           'survival titles to shooters, because keeping a community is cheaper '
+                           'than winning a new one. For players who prefer instant sessions, the '
+                           'same logic powers free online games in the browser: no download, no '
+                           'account wall, just play. Our {game:escape-room-mysteries|Escape Room '
+                           'Mysteries} and {game:hidden-treasure|Hidden Treasure} offer '
+                           'exploration and discovery in minutes, while '
+                           '{game:tower-defense-kingdom|Tower Defense Kingdom} scratches the '
+                           'base-defence itch that Polar Sink building creates.'),
+                          ('h2', 'Tips before you head north'),
+                          ('p',
+                           'Spend your Intel deliberately until you pass 1,200, push Research to '
+                           'Tier 6, and only then start Whispers of Thirst. Travel light but '
+                           'complete: insulated gear, supplies for the first base, and a plan for '
+                           'shelter before your first night in the Tundra. Build in the Tundra '
+                           'before pushing toward the Ice Cap, upgrade vehicles for the cold as '
+                           'soon as the story teaches you how, and treat every patrol route as '
+                           'information rather than an invitation to fight. Above all, watch the '
+                           'cold meter the way you once watched the sun. On Arrakis, the weather '
+                           'is always the first enemy; Blood and Ice simply changes its '
+                           'temperature.'),
+                          ('h2', 'Frequently asked questions about Blood and Ice'),
+                          ('p',
+                           'When was Blood and Ice released, and what does it cost? It launched on '
+                           '1 December 2026 as update 1.6.0.0 for PC, PlayStation 5 and Xbox '
+                           'Series X|S, and it is free for every Dune: Awakening player.'),
+                          ('p',
+                           'How do I unlock the Polar Sink? Spend 1,200 Intel points and reach '
+                           'Tier 6 (Plastanium) in Research, then follow the Blood and Ice journey '
+                           'starting with Whispers of Thirst, through Harko Village and the '
+                           'Crossroads, to the flight north.'),
+                          ('p',
+                           'How much new content is there? Funcom puts the expansion at roughly 35 '
+                           'hours of progression, with a new map, two biomes, an eleven-chapter '
+                           'story journey, contracts, new base technology and The Facility '
+                           'dungeon.'),
+                          ('p',
+                           'What is the new survival threat? A cold meter replaces heat as the '
+                           'main environmental danger: low temperatures drain health and '
+                           'electronics, so shelter, fires, insulated gear and thermal vehicle '
+                           'upgrades become essential.')]},
+          'ar': {'title': 'توسعة Dune: Awakening Blood and Ice: خريطة Polar Sink المجانية والبقاء '
+                          'في البرد وزنزانة The Facility',
+                 'excerpt': 'صدرت توسعة Blood and Ice للعبة Dune: Awakening مجانا في 1 دجنبر 2026 '
+                            'مع خريطة Polar Sink المتجمدة ونحو 35 ساعة من التقدم وعدّاد بقاء في '
+                            'البرد وأعداء جدد وزنزانة The Facility.',
+                 'seo_title': 'توسعة Dune: Awakening Blood and Ice المجانية: دليل Polar Sink | '
+                              'GoPlayNova',
+                 'seo_desc': 'توسعة Blood and Ice المجانية في Dune: Awakening صدرت في 1 دجنبر '
+                             '2026: خريطة Polar Sink و35 ساعة محتوى والبقاء في البرد وقصر Bewt '
+                             'وزنزانة The Facility، مع ألعاب مجانية أونلاين.',
+                 'body': [('p',
+                           'لطالما حاول كوكب Arrakis قتلك بالحر. أما توسعة Blood and Ice المجانية '
+                           'للعبة Dune: Awakening، الصادرة في 1 دجنبر 2026 مع التحديث 1.6.0.0 على '
+                           'الحاسوب وPlayStation 5 وXbox Series X|S، فتقلب الفكرة رأسا على عقب '
+                           'وترسلك إلى شمال الكوكب المتجمد. قلب التوسعة هو Polar Sink، خريطة جديدة '
+                           'كاملة حيث الخطر هو البرد القارس، والجائزة هي الماء، وعائلات Water '
+                           'Shippers الثرية التي تتحكم في ذلك الماء توقفت فجأة عن شحنه. تصف Funcom '
+                           'توسعة Blood and Ice بأنها أكبر توسعة مجانية حصلت عليها اللعبة منذ '
+                           'الإطلاق، مع نحو 35 ساعة من التقدم الجديد ورحلة قصة جديدة وزنزانة قابلة '
+                           'للتوسع وحلقة بقاء مبنية على الحفاظ على الدفء. إذا كنت تحب ألعاب البقاء '
+                           'والاستكشاف والألعاب المجانية أونلاين ذات المخاطر الحقيقية، فهذا من '
+                           'أكثر تحديثات دجنبر 2026 إثارة للاهتمام.'),
+                          ('h2', 'ما هي توسعة Blood and Ice في Dune: Awakening؟'),
+                          ('p',
+                           'ليست Blood and Ice تذكرة موسم مدفوعة ولا حدثا صغيرا، بل توسعة مجانية '
+                           'لكل لاعب في Dune: Awakening على كل المنصات، مبنية على لغز بسيط: منطقة '
+                           'Polar Sink من المصادر القليلة الموثوقة للماء على Arrakis، وقد اغتنت '
+                           'عائلات Water Shippers باستغلالها، والآن جف تدفق الجليد لأسباب لا '
+                           'يفهمها أحد. مهمتك أن تتجه شمالا، وتصمد أمام البرد، وتؤسس قاعدة، وتعرف '
+                           'السبب. وفي الطريق تضيف التوسعة منطقتين بيئيتين جديدتين، ومواقع جديدة '
+                           'مثل Bewt Mansion وThe Sook Garden وThe Pit، وأعداء جددا، وتقنية قواعد '
+                           'جديدة، وترقيات للمركبات والدروع وحزم الطاقة، وزنزانة The Facility في '
+                           'عمق القبة الجليدية بقصتها وآلياتها الخاصة.'),
+                          ('h2', 'كيف تفتح منطقة Polar Sink؟'),
+                          ('p',
+                           'الشمال مقفل خلف تقدم متوسط إلى متأخر في اللعبة، فلا تستطيع الشخصيات '
+                           'الجديدة أن تتجول في الثلج مباشرة. تتفق الأدلة على شرطين: أن تكون قد '
+                           'أنفقت 1200 نقطة Intel، منفقة فعلا لا مكتسبة فقط، وأن تكون قد بلغت '
+                           'المستوى السادس Tier 6، مستوى Plastanium، في شجرة البحث. بعد ذلك تظهر '
+                           'رحلة Blood and Ice في تبويب الرحلات، بدءا من Whispers of Thirst. ثم '
+                           'يمر الطريق بعقد Well Trained Hands، ولقاء Elara Tuek في Harko Village، '
+                           'ثم Clairby في مركز Crossroads التجاري في Hagga Basin، وأخيرا الرحلة '
+                           'جوا إلى الشمال. جهّز أغراضك جيدا قبل الخطوة الأخيرة: فالمقطع الأول من '
+                           'Polar Sink يكون مشيا على الأقدام، وكل ما تنساه يبقى خلفك في الصحراء.'),
+                          ('h2', 'منطقتان بيئيتان: التندرا والقبة الجليدية'),
+                          ('h3', 'التندرا القطبية وقصور عائلات الماء'),
+                          ('p',
+                           'منطقة Polar Sink خريطة مستقلة، مثل Deep Desert، وتنقسم إلى نصفين '
+                           'مختلفين تماما. التندرا القطبية صخرية مغطاة بنباتات منخفضة وقابلة للسكن '
+                           'نسبيا. هنا تحتفظ البيوت الصغرى بقصورها الصيفية، بأسماء مثل Bewt '
+                           'Mansion وQuietus Manor وCairn Manor وAurora Manse، إلى جانب The Sook '
+                           'Garden وThe Pit ومعسكرات وثكنات. ويعمل مركز Breakers Yard التجاري '
+                           'كمحور، فيه شخصيات القصة والتجار والعقود. تصل دون مركبة، لذا تدور '
+                           'الساعات الأولى حول قدميك والغطاء والدفء: تعلّم الأرض، وتفادي الدوريات، '
+                           'وإيجاد مكان قابل للدفاع تضع فيه قاعدتك قبل أن يبدأ البرد باتخاذ '
+                           'القرارات عنك.'),
+                          ('h3', 'القبة الجليدية حيث الماء والخطر'),
+                          ('p',
+                           'القبة الجليدية هي الجائزة والمشكلة معا. الجليد النهري Glacial Ice '
+                           'ومحاجر معالجة الجليد وأبراج وبوابات Icewall، وفي قلبها تماما زنزانة '
+                           'The Facility، كلها في أقسى أجزاء الخريطة. الوصول إليها يعني عبور أرض '
+                           'حرام مليئة بالألغام والمتفجرات بينما تحرس عائلات Water Shippers مصدر '
+                           'ثروتها بغيرة، بدوريات جوية وبرية تراقب المداخل. التصميم كلاسيكي في '
+                           'Dune: Awakening: المورد الثمين لا يكون ملقى هناك ببساطة، بل تحرسه '
+                           'التضاريس والطقس وأناس يربحون من إبعادك عنه.'),
+                          ('h2', 'البقاء في البرد: عدّاد بقاء جديد'),
+                          ('p',
+                           'في Hagga Basin صمدت أمام الشمس ودودة الرمل وقوات Sardaukar. أما في '
+                           'الشمال فالحرارة هي ما يبقيك حيا. تضيف Blood and Ice عدّاد برد يرتفع '
+                           'كلما تسللت درجات الحرارة المنخفضة إلى عظامك، مستنزفا صحتك وإلكترونياتك '
+                           'معا. المأوى والنار والعتاد العازل تبقيه منخفضا، وتضيف التوسعة نوع ضرر '
+                           'Cryo جديدا مع تأثير Brittleness، فيصبح البرد تهديدا بيئيا وسلاحا '
+                           'يستعمله الأعداء ضدك في آن واحد. حماية البرد في عتادك تتعامل مع البيئة، '
+                           'ما يجعل اختيار الملابس مهما بطريقة قد لا يتوقعها لاعبو الصحراء: فأجمل '
+                           'درع لا قيمة له إذا ترك الشمال يجمّدك في مكانك.'),
+                          ('h2', 'المركبات والقواعد والتقنية الجديدة'),
+                          ('p',
+                           'آلاتك الصحراوية لا تعمل في الثلج افتراضيا. فالبرد يجعل المركبات عديمة '
+                           'الفائدة دون ترقيات حرارية خاصة، لذا تتعلم مع تقدم القصة صنع ترقيات '
+                           'لدراجتك وعربتك وطائرتك ornithopter، جامعا ما تحتاجه بينما تتفادى '
+                           'دوريات Water Shippers. وتتغير القواعد أيضا. حصاد الجليد يجلب موارد '
+                           'جديدة، ومعها محطات جديدة مثل Ice Refinery وPolar Fabricator ونظام '
+                           'Industrial Cooling System وبرج ماء Water Tower وحاويات تخزين متخصصة. '
+                           'وهناك حدود يجب احترامها: قاعدة في Polar Sink تُحسب ضمن الحد العام '
+                           'البالغ ثلاث إقطاعات فرعية، ولا يمكن تمديدها إلى الأعلى إلا مرتين، ما '
+                           'يمنع امتلاء الخريطة الشمالية بالأبراج ويفرض بناء أذكى.'),
+                          ('h2', 'أعداء جدد: Bewt Crusher وBewt Duelist'),
+                          ('p',
+                           'حراس Polar Sink مصممون لكسر العادات. دروع Holtzmann توقف النصل أو '
+                           'المقذوف، لكن القوة الحركية الكاملة لمطرقة Bewt Crusher تتغلب على تلك '
+                           'الدفاعات، معاقبة من يثق بدرعه أكثر من اللازم. أما Bewt Duelist فمشكلة '
+                           'معاكسة: عمر من التدريب يصنع خصما سريعا دقيقا يكافئ التوقيت لا القوة '
+                           'الغاشمة. معا يطرحان السؤال الذي يجب أن تطرحه كل توسعة جيدة: ليس هل '
+                           'أرقامك أكبر، بل هل تعلمت شيئا فعلا. ومن يحب هذا النوع من الاختبار '
+                           'بجرعات أصغر يجد توترا مشابها في {game:monster-survivors|Monster '
+                           'Survivors} حيث التموضع مهم بقدر القوة.'),
+                          ('h2', 'زنزانة The Facility ورحلة 35 ساعة'),
+                          ('p',
+                           'تمر رحلة القصة عبر أحد عشر فصلا، من Whispers of Thirst وThe Water '
+                           'Crisis مرورا بـThe Summer Mansion وThe Frozen Heart إلى The Facility '
+                           'وA Crisis Averted. وزنزانة The Facility نفسها زنزانة قابلة للتوسع في '
+                           'عمق القبة الجليدية، تُفتح ضمن قصة Polar Sink الرئيسية ولها آلياتها '
+                           'الخاصة؛ وإكمالها في المستوى 20 يمنح نسخة تخصيص درع Paragon of the '
+                           'Polar Sink خاصة، حسب ملاحظات التحديث. وحول المسار الرئيسي توجد سلاسل '
+                           'عقود وترقيات لحزم طاقة ودروع ووحدات طاقة مركبات فريدة من مستوى '
+                           'Plastanium، وعشرات الأسلحة وقطع الدروع الجديدة التي ذكرتها الأدلة. رقم '
+                           '35 ساعة هو العنوان الرئيسي، والبنية تدعمه: قصة أولا، ثم عقود وبناء '
+                           'قواعد وتعدين جليد وجولات زنزانة طويلا بعد حل اللغز.'),
+                          ('h2', 'لماذا تهم توسعة مجانية في دجنبر 2026؟'),
+                          ('p',
+                           'شهر دجنبر مزدحم بتخفيضات العطل والأحداث الموسمية، لذا فتوسعة مجانية '
+                           'كبيرة هي رسالة واضحة. تمنح اللاعبين العائدين سببا لإعادة التثبيت دون '
+                           'فتح محافظهم، وتمنح اللاعبين الحاليين اتجاه نهاية لعب جديدا، وتشير إلى '
+                           'أن Funcom تنوي مواصلة نمو Dune: Awakening بدل الاكتفاء بما تحقق. '
+                           'وينسجم ذلك مع نمط أوسع في 2026: ألعاب حية تتنافس بحجم التحديثات '
+                           'المجانية وجودتها، من ألعاب البقاء إلى ألعاب التصويب، لأن الحفاظ على '
+                           'مجتمع أرخص من كسب مجتمع جديد. ولمن يفضل جلسات فورية، المنطق نفسه يشغّل '
+                           'الألعاب المجانية أونلاين في المتصفح: بلا تحميل وبلا جدار حساب، فقط '
+                           'العب. لعبتنا {game:escape-room-mysteries|Escape Room Mysteries} '
+                           'و{game:hidden-treasure|Hidden Treasure} تقدمان الاستكشاف والاكتشاف في '
+                           'دقائق، بينما تشبع {game:tower-defense-kingdom|Tower Defense Kingdom} '
+                           'رغبة الدفاع عن القاعدة التي يخلقها بناء Polar Sink.'),
+                          ('h2', 'نصائح قبل التوجه شمالا'),
+                          ('p',
+                           'أنفق نقاط Intel بحكمة حتى تتجاوز 1200، وادفع البحث إلى Tier 6، وعندها '
+                           'فقط ابدأ Whispers of Thirst. سافر خفيفا لكن مكتملا: عتاد عازل، ومؤن '
+                           'للقاعدة الأولى، وخطة للمأوى قبل ليلتك الأولى في التندرا. ابنِ في '
+                           'التندرا قبل التقدم نحو القبة الجليدية، ورقِّ المركبات للبرد فور أن '
+                           'تعلّمك القصة ذلك، وعامل كل طريق دورية كمعلومة لا كدعوة للقتال. وفوق كل '
+                           'شيء، راقب عدّاد البرد كما كنت تراقب الشمس. على Arrakis الطقس دائما هو '
+                           'العدو الأول؛ وBlood and Ice تغيّر حرارته فقط.'),
+                          ('h2', 'أسئلة شائعة عن Blood and Ice'),
+                          ('p',
+                           'متى صدرت Blood and Ice وكم تكلف؟ صدرت في 1 دجنبر 2026 مع التحديث '
+                           '1.6.0.0 على الحاسوب وPlayStation 5 وXbox Series X|S، وهي مجانية لكل '
+                           'لاعب في Dune: Awakening.'),
+                          ('p',
+                           'كيف أفتح Polar Sink؟ أنفق 1200 نقطة Intel وابلغ Tier 6 (Plastanium) في '
+                           'البحث، ثم تتبع رحلة Blood and Ice بدءا من Whispers of Thirst مرورا '
+                           'بـHarko Village وCrossroads إلى الرحلة شمالا.'),
+                          ('p',
+                           'كم حجم المحتوى الجديد؟ تقدّر Funcom التوسعة بنحو 35 ساعة من التقدم، مع '
+                           'خريطة جديدة ومنطقتين بيئيتين ورحلة قصة من أحد عشر فصلا وعقود وتقنية '
+                           'قواعد جديدة وزنزانة The Facility.'),
+                          ('p',
+                           'ما تهديد البقاء الجديد؟ عدّاد برد يحل محل الحر كخطر بيئي رئيسي: درجات '
+                           'الحرارة المنخفضة تستنزف الصحة والإلكترونيات، فيصبح المأوى والنار '
+                           'والعتاد العازل وترقيات المركبات الحرارية ضرورية.')]},
+          'fr': {'title': 'Dune: Awakening Blood and Ice : extension gratuite Polar Sink, survie '
+                          'dans le froid et donjon The Facility',
+                 'excerpt': 'Blood and Ice, extension gratuite de Dune: Awakening, est sortie le '
+                            '1er décembre 2026 avec la carte gelée Polar Sink, environ 35 heures '
+                            'de progression, une jauge de froid et le donjon The Facility.',
+                 'seo_title': 'Dune: Awakening Blood and Ice : guide de l’extension gratuite Polar '
+                              'Sink | GoPlayNova',
+                 'seo_desc': 'Blood and Ice est l’extension gratuite de Dune: Awakening du 1er '
+                             'décembre 2026 : carte Polar Sink, 35 heures de contenu, survie dans '
+                             'le froid, Bewt Mansion et The Facility, plus des jeux en ligne '
+                             'gratuits.',
+                 'body': [('p',
+                           'Arrakis a toujours essayé de vous tuer par la chaleur. Blood and Ice, '
+                           'l’extension gratuite de Dune: Awakening sortie le 1er décembre 2026 '
+                           'avec la mise à jour 1.6.0.0 sur PC, PlayStation 5 et Xbox Series X|S, '
+                           'renverse cette idée et vous envoie dans le nord gelé de la planète. Sa '
+                           'pièce maîtresse est le Polar Sink, une toute nouvelle carte où le '
+                           'danger est le froid mordant, le prix est l’eau, et les riches Water '
+                           'Shippers qui contrôlent cette eau ont soudain cessé de l’expédier. '
+                           'Funcom présente Blood and Ice comme la plus grande extension gratuite '
+                           'du jeu depuis son lancement, avec environ 35 heures de progression, un '
+                           'nouveau voyage narratif, un donjon à échelle variable et une boucle de '
+                           'survie centrée sur la chaleur à conserver. Si vous aimez les jeux de '
+                           'survie, l’exploration et les jeux en ligne gratuits à vrais enjeux, '
+                           'c’est l’une des mises à jour les plus intéressantes de décembre 2026.'),
+                          ('h2', 'Qu’est-ce que Blood and Ice dans Dune: Awakening ?'),
+                          ('p',
+                           'Blood and Ice n’est ni un passe de saison payant ni un petit '
+                           'événement. C’est une extension gratuite pour chaque joueur de Dune: '
+                           'Awakening, sur toutes les plateformes, construite autour d’un mystère '
+                           'simple : le Polar Sink est l’une des rares sources d’eau fiables '
+                           'd’Arrakis, les familles Water Shippers se sont enrichies en '
+                           'l’exploitant, et le flux de glace s’est tari sans que personne '
+                           'comprenne pourquoi. Votre mission : partir vers le nord, survivre au '
+                           'froid, établir une base et découvrir la raison. L’extension ajoute '
+                           'deux nouveaux biomes, des lieux comme Bewt Mansion, The Sook Garden et '
+                           'The Pit, de nouveaux ennemis, de nouvelles technologies de base, des '
+                           'augmentations pour véhicules, boucliers et batteries, ainsi que The '
+                           'Facility, un donjon au cœur de la calotte glaciaire avec sa propre '
+                           'histoire et ses mécaniques.'),
+                          ('h2', 'Comment débloquer le Polar Sink'),
+                          ('p',
+                           'Le nord est réservé aux joueurs avancés : un personnage tout neuf ne '
+                           'peut pas simplement se promener dans la neige. Les guides s’accordent '
+                           'sur deux conditions : avoir dépensé 1 200 points d’Intel, dépensés et '
+                           'non simplement gagnés, et avoir atteint le Tier 6, le niveau '
+                           'Plastanium, dans l’arbre de recherche. Ensuite, un voyage Blood and '
+                           'Ice apparaît dans l’onglet Voyages, en commençant par Whispers of '
+                           'Thirst. Le parcours passe par le contrat Well Trained Hands, une '
+                           'rencontre avec Elara Tuek à Harko Village, puis Clairby au comptoir de '
+                           'Crossroads dans Hagga Basin, et enfin le vol vers le nord. Préparez '
+                           'bien vos affaires avant cette dernière étape : le premier tronçon du '
+                           'Polar Sink se fait à pied, et tout ce que vous oubliez reste dans le '
+                           'désert.'),
+                          ('h2', 'Deux biomes : la toundra et la calotte glaciaire'),
+                          ('h3', 'La toundra polaire et les manoirs des Water Shippers'),
+                          ('p',
+                           'Le Polar Sink est une carte séparée, comme le Deep Desert, divisée en '
+                           'deux moitiés très différentes. La toundra polaire est rocheuse, '
+                           'couverte de végétation basse et relativement habitable. C’est là que '
+                           'les Maisons Mineures gardent leurs manoirs d’été, aux noms comme Bewt '
+                           'Mansion, Quietus Manor, Cairn Manor et Aurora Manse, aux côtés de The '
+                           'Sook Garden, The Pit, de camps et de casernes. Le comptoir de Breakers '
+                           'Yard sert de centre, avec personnages d’histoire, marchands et '
+                           'contrats. Vous arrivez sans véhicule : les premières heures tournent '
+                           'autour de vos pieds, des couverts et de la chaleur, apprendre le '
+                           'terrain, éviter les patrouilles et trouver un endroit défendable pour '
+                           'votre base avant que le froid ne décide pour vous.'),
+                          ('h3', 'La calotte glaciaire, là où sont l’eau et le danger'),
+                          ('p',
+                           'La calotte glaciaire est à la fois le prix et le problème. La glace '
+                           'glaciaire, les carrières de traitement de glace, les tours et portes '
+                           'Icewall et, en son cœur, The Facility se trouvent dans la partie la '
+                           'plus hostile de la carte. Y arriver signifie traverser un no man’s '
+                           'land de mines et d’explosifs pendant que les Water Shippers gardent '
+                           'jalousement la source de leur fortune, avec des patrouilles aériennes '
+                           'et terrestres sur les approches. C’est du Dune: Awakening classique : '
+                           'la ressource précieuse n’est jamais simplement là, elle est défendue '
+                           'par le terrain, le climat et des gens qui profitent de votre '
+                           'exclusion.'),
+                          ('h2', 'Survivre au froid : une nouvelle jauge'),
+                          ('p',
+                           'Dans Hagga Basin, vous avez survécu au soleil, au ver des sables et '
+                           'aux Sardaukar. Dans le nord, c’est la chaleur qui vous garde en vie. '
+                           'Blood and Ice ajoute une jauge de froid qui monte quand les basses '
+                           'températures pénètrent vos os, drainant votre santé et votre '
+                           'électronique. Abri, feux et équipement isolant la maintiennent basse, '
+                           'et l’extension ajoute un type de dégâts Cryo avec l’affaiblissement '
+                           'Brittleness : le froid est à la fois menace environnementale et arme '
+                           'ennemie. La protection contre le froid de votre équipement gère '
+                           'l’environnement, ce qui rend le choix des vêtements crucial : la plus '
+                           'belle armure ne sert à rien si elle laisse le nord vous geler sur '
+                           'place.'),
+                          ('h2', 'Véhicules, bases et nouvelles technologies'),
+                          ('p',
+                           'Vos machines du désert ne fonctionnent pas dans la neige par défaut. '
+                           'Le froid rend les véhicules inutiles sans améliorations thermiques '
+                           'spécifiques : au fil de l’histoire, vous apprenez donc à fabriquer des '
+                           'améliorations pour votre moto, votre buggy et votre ornithoptère, en '
+                           'récupérant ce qu’il faut tout en évitant les patrouilles. Les bases '
+                           'changent aussi. La récolte de glace apporte de nouvelles ressources et '
+                           'des stations comme l’Ice Refinery, le Polar Fabricator, l’Industrial '
+                           'Cooling System, une Water Tower et des conteneurs de stockage '
+                           'spécialisés. Des limites s’appliquent : une base au Polar Sink compte '
+                           'dans la limite globale de trois sous-fiefs et ne peut être étendue '
+                           'vers le haut que deux fois, ce qui empêche la carte nord de se remplir '
+                           'de tours et impose de construire plus intelligemment.'),
+                          ('h2', 'Nouveaux ennemis : Bewt Crusher et Bewt Duelist'),
+                          ('p',
+                           'Les gardiens du Polar Sink sont conçus pour briser les habitudes. Les '
+                           'boucliers Holtzmann arrêtent une lame ou un projectile, mais la force '
+                           'cinétique complète du marteau du Bewt Crusher submerge ces défenses et '
+                           'punit ceux qui font trop confiance à leur bouclier. Le Bewt Duelist '
+                           'pose le problème inverse : une vie d’entraînement en fait un '
+                           'adversaire rapide et précis qui récompense le timing plutôt que la '
+                           'force brute. Ensemble, ils posent la question que toute bonne '
+                           'extension doit poser : non pas si vos chiffres sont plus gros, mais si '
+                           'vous avez vraiment appris quelque chose. Ceux qui aiment ce genre de '
+                           'test en plus petites doses trouveront une tension semblable dans '
+                           '{game:monster-survivors|Monster Survivors}, où le placement compte '
+                           'autant que la puissance.'),
+                          ('h2', 'Le donjon The Facility et le voyage de 35 heures'),
+                          ('p',
+                           'Le voyage narratif traverse onze chapitres, de Whispers of Thirst et '
+                           'The Water Crisis à The Summer Mansion, The Frozen Heart, The Facility '
+                           'et A Crisis Averted. The Facility est un donjon à échelle variable au '
+                           'cœur de la calotte glaciaire, débloqué dans l’histoire principale du '
+                           'Polar Sink, avec ses propres mécaniques ; le terminer au niveau 20 '
+                           'récompense une variante de personnalisation d’armure Paragon of the '
+                           'Polar Sink, selon les notes de patch. Autour du chemin principal : '
+                           'chaînes de contrats, augmentations pour batteries, boucliers et unités '
+                           'd’énergie de véhicule uniques de niveau Plastanium, et des dizaines '
+                           'd’armes et pièces d’armure signalées par les guides. Les 35 heures '
+                           'sont le chiffre vedette, et la structure le soutient : histoire '
+                           'd’abord, puis contrats, construction, extraction de glace et donjon '
+                           'longtemps après la résolution du mystère.'),
+                          ('h2', 'Pourquoi une extension gratuite compte en décembre 2026'),
+                          ('p',
+                           'Décembre est saturé de soldes et d’événements saisonniers : une grande '
+                           'extension gratuite est donc une déclaration. Elle donne aux joueurs de '
+                           'retour une raison de réinstaller sans ouvrir leur portefeuille, aux '
+                           'joueurs actuels une nouvelle direction de fin de jeu, et signale que '
+                           'Funcom veut faire grandir Dune: Awakening plutôt que vivre sur ses '
+                           'acquis. Cela s’inscrit dans une tendance plus large de 2026 : les jeux '
+                           'en ligne rivalisent sur la taille et la qualité des mises à jour '
+                           'gratuites, car garder une communauté coûte moins cher qu’en gagner une '
+                           'nouvelle. Pour les sessions instantanées, la même logique alimente les '
+                           'jeux en ligne gratuits dans le navigateur : aucun téléchargement, '
+                           'aucun compte, on joue. Nos {game:escape-room-mysteries|Escape Room '
+                           'Mysteries} et {game:hidden-treasure|Hidden Treasure} offrent '
+                           'exploration et découverte en quelques minutes, tandis que '
+                           '{game:tower-defense-kingdom|Tower Defense Kingdom} répond à l’envie de '
+                           'défense de base créée par le Polar Sink.'),
+                          ('h2', 'Conseils avant de partir vers le nord'),
+                          ('p',
+                           'Dépensez votre Intel avec soin jusqu’à dépasser 1 200, poussez la '
+                           'recherche au Tier 6, puis seulement commencez Whispers of Thirst. '
+                           'Voyagez léger mais complet : équipement isolant, provisions pour la '
+                           'première base et un plan d’abri avant votre première nuit dans la '
+                           'toundra. Construisez dans la toundra avant de pousser vers la calotte, '
+                           'améliorez vos véhicules pour le froid dès que l’histoire vous '
+                           'l’apprend, et traitez chaque route de patrouille comme une information '
+                           'plutôt qu’une invitation au combat. Surtout, surveillez la jauge de '
+                           'froid comme vous surveilliez le soleil. Sur Arrakis, le climat est '
+                           'toujours le premier ennemi ; Blood and Ice change seulement sa '
+                           'température.'),
+                          ('h2', 'Questions fréquentes sur Blood and Ice'),
+                          ('p',
+                           'Quand Blood and Ice est-elle sortie et combien coûte-t-elle ? Elle est '
+                           'sortie le 1er décembre 2026 avec la mise à jour 1.6.0.0 sur PC, '
+                           'PlayStation 5 et Xbox Series X|S, et elle est gratuite pour chaque '
+                           'joueur de Dune: Awakening.'),
+                          ('p',
+                           'Comment débloquer le Polar Sink ? Dépensez 1 200 points d’Intel, '
+                           'atteignez le Tier 6 (Plastanium) en recherche, puis suivez le voyage '
+                           'Blood and Ice depuis Whispers of Thirst, via Harko Village et '
+                           'Crossroads, jusqu’au vol vers le nord.'),
+                          ('p',
+                           'Quelle quantité de contenu nouveau ? Funcom estime l’extension à '
+                           'environ 35 heures de progression, avec une nouvelle carte, deux '
+                           'biomes, un voyage narratif de onze chapitres, des contrats, de '
+                           'nouvelles technologies de base et le donjon The Facility.'),
+                          ('p',
+                           'Quelle est la nouvelle menace de survie ? Une jauge de froid remplace '
+                           'la chaleur comme danger principal : les basses températures drainent '
+                           'santé et électronique, donc abri, feux, équipement isolant et '
+                           'améliorations thermiques des véhicules deviennent essentiels.')]},
+          'es': {'title': 'Dune: Awakening Blood and Ice: expansión gratuita Polar Sink, '
+                          'supervivencia en el frío y mazmorra The Facility',
+                 'excerpt': 'Blood and Ice, la expansión gratuita de Dune: Awakening, llegó el 1 '
+                            'de diciembre de 2026 con el mapa helado Polar Sink, unas 35 horas de '
+                            'progreso, medidor de frío y la mazmorra The Facility.',
+                 'seo_title': 'Dune: Awakening Blood and Ice: guía de la expansión gratuita Polar '
+                              'Sink | GoPlayNova',
+                 'seo_desc': 'Blood and Ice es la expansión gratuita de Dune: Awakening del 1 de '
+                             'diciembre de 2026: mapa Polar Sink, 35 horas de contenido, '
+                             'supervivencia en el frío, Bewt Mansion y The Facility, más juegos '
+                             'gratis online.',
+                 'body': [('p',
+                           'Arrakis siempre ha intentado matarte con calor. Blood and Ice, la '
+                           'expansión gratuita de Dune: Awakening lanzada el 1 de diciembre de '
+                           '2026 con la actualización 1.6.0.0 para PC, PlayStation 5 y Xbox Series '
+                           'X|S, da la vuelta a esa idea y te envía al norte helado del planeta. '
+                           'Su pieza central es el Polar Sink, un mapa completamente nuevo donde '
+                           'el peligro es el frío intenso, el premio es el agua y los ricos Water '
+                           'Shippers que controlan esa agua han dejado de enviarla de repente. '
+                           'Funcom describe Blood and Ice como la mayor expansión gratuita del '
+                           'juego desde su lanzamiento, con unas 35 horas de progreso nuevo, un '
+                           'nuevo viaje de historia, una mazmorra escalable y un bucle de '
+                           'supervivencia basado en mantenerse caliente. Si te gustan los juegos '
+                           'de supervivencia, la exploración y los juegos gratis online con riesgo '
+                           'real, es una de las actualizaciones más interesantes de diciembre de '
+                           '2026.'),
+                          ('h2', '¿Qué es Blood and Ice en Dune: Awakening?'),
+                          ('p',
+                           'Blood and Ice no es un pase de temporada de pago ni un evento pequeño. '
+                           'Es una expansión gratuita para cada jugador de Dune: Awakening en '
+                           'todas las plataformas, construida sobre un misterio sencillo: el Polar '
+                           'Sink es una de las pocas fuentes fiables de agua en Arrakis, las '
+                           'familias Water Shippers se hicieron ricas explotándolo y ahora el '
+                           'flujo de hielo se ha secado sin que nadie sepa por qué. Tu trabajo es '
+                           'ir al norte, sobrevivir al frío, establecer una base y descubrir la '
+                           'razón. Por el camino la expansión añade dos biomas nuevos, lugares '
+                           'como Bewt Mansion, The Sook Garden y The Pit, enemigos nuevos, '
+                           'tecnología de bases nueva, mejoras para vehículos, escudos y baterías, '
+                           'y The Facility, una mazmorra en lo profundo del casquete polar con su '
+                           'propia historia y mecánicas.'),
+                          ('h2', 'Cómo desbloquear el Polar Sink'),
+                          ('p',
+                           'El norte está bloqueado tras un progreso medio-avanzado, así que un '
+                           'personaje nuevo no puede pasear por la nieve sin más. Las guías '
+                           'coinciden en dos requisitos: haber gastado 1.200 puntos de Intel, '
+                           'gastados y no solo ganados, y haber alcanzado el Tier 6, el nivel '
+                           'Plastanium, en el árbol de investigación. Entonces aparece un viaje '
+                           'Blood and Ice en la pestaña de viajes, empezando por Whispers of '
+                           'Thirst. La ruta pasa por el contrato Well Trained Hands, un encuentro '
+                           'con Elara Tuek en Harko Village, luego Clairby en el puesto comercial '
+                           'Crossroads en Hagga Basin y por fin el vuelo al norte. Prepara bien el '
+                           'equipaje antes de ese último paso: el primer tramo del Polar Sink es a '
+                           'pie, y todo lo que olvides se queda en el desierto.'),
+                          ('h2', 'Dos biomas: la tundra y el casquete polar'),
+                          ('h3', 'La tundra polar y las mansiones de los Water Shippers'),
+                          ('p',
+                           'El Polar Sink es un mapa separado, como el Deep Desert, dividido en '
+                           'dos mitades muy distintas. La tundra polar es rocosa, está cubierta de '
+                           'vegetación baja y es relativamente habitable. Allí las Casas Menores '
+                           'guardan sus mansiones de verano, con nombres como Bewt Mansion, '
+                           'Quietus Manor, Cairn Manor y Aurora Manse, junto a The Sook Garden, '
+                           'The Pit, campamentos y barracones. El puesto Breakers Yard actúa como '
+                           'centro, con personajes de la historia, comerciantes y contratos. '
+                           'Llegas sin vehículo, así que las primeras horas giran en torno a tus '
+                           'pies, la cobertura y el calor: aprender el terreno, esquivar patrullas '
+                           'y encontrar un lugar defendible para tu base antes de que el frío '
+                           'decida por ti.'),
+                          ('h3', 'El casquete polar, donde están el agua y el peligro'),
+                          ('p',
+                           'El casquete polar es el premio y el problema. El hielo glaciar, las '
+                           'canteras de procesamiento de hielo, las torres y puertas Icewall y, en '
+                           'su corazón, The Facility están en la parte más hostil del mapa. Llegar '
+                           'allí significa cruzar una tierra de nadie de minas y explosivos '
+                           'mientras los Water Shippers guardan celosamente la fuente de su '
+                           'fortuna, con patrullas aéreas y terrestres vigilando los accesos. Es '
+                           'Dune: Awakening clásico: el recurso valioso nunca está simplemente '
+                           'ahí, lo defienden el terreno, el clima y gente que gana dinero '
+                           'manteniéndote lejos.'),
+                          ('h2', 'Sobrevivir al frío: un nuevo medidor'),
+                          ('p',
+                           'En Hagga Basin sobreviviste al sol, al gusano de arena y a los '
+                           'Sardaukar. En el norte, el calor te mantiene vivo. Blood and Ice añade '
+                           'un medidor de frío que sube cuando las bajas temperaturas se meten en '
+                           'tus huesos, drenando tu salud y tu electrónica. Refugio, fuego y '
+                           'equipo aislante lo mantienen bajo, y la expansión añade un tipo de '
+                           'daño Cryo con el perjuicio Brittleness: el frío es a la vez amenaza '
+                           'ambiental y arma enemiga. La protección contra el frío de tu equipo se '
+                           'encarga del entorno, lo que hace crucial la elección de ropa: la '
+                           'armadura más bonita no sirve si deja que el norte te congele donde '
+                           'estás.'),
+                          ('h2', 'Vehículos, bases y tecnología nueva'),
+                          ('p',
+                           'Tus máquinas del desierto no funcionan en la nieve por defecto. El '
+                           'frío deja los vehículos inútiles sin mejoras térmicas específicas, así '
+                           'que a medida que avanza la historia aprendes a fabricar mejoras para '
+                           'tu moto, tu buggy y tu ornitóptero, consiguiendo lo necesario mientras '
+                           'esquivas patrullas. Las bases también cambian. Cosechar hielo trae '
+                           'recursos nuevos y estaciones como Ice Refinery, Polar Fabricator, '
+                           'Industrial Cooling System, una Water Tower y contenedores de '
+                           'almacenamiento especializados. Hay límites: una base en el Polar Sink '
+                           'cuenta para el límite global de tres subfeudos y solo puede extenderse '
+                           'hacia arriba dos veces, lo que evita que el mapa norte se llene de '
+                           'torres y obliga a construir con más cabeza.'),
+                          ('h2', 'Enemigos nuevos: Bewt Crusher y Bewt Duelist'),
+                          ('p',
+                           'Los guardianes del Polar Sink están diseñados para romper hábitos. Los '
+                           'escudos Holtzmann detienen una hoja o un proyectil, pero la fuerza '
+                           'cinética completa del martillo del Bewt Crusher supera esas defensas y '
+                           'castiga a quien confía demasiado en su escudo. El Bewt Duelist es el '
+                           'problema contrario: una vida de entrenamiento lo convierte en un rival '
+                           'rápido y preciso que premia el momento justo sobre la fuerza bruta. '
+                           'Juntos plantean la pregunta que toda buena expansión debe plantear: no '
+                           'si tus números son mayores, sino si realmente has aprendido algo. '
+                           'Quien disfrute ese tipo de prueba en dosis menores encontrará una '
+                           'tensión parecida en {game:monster-survivors|Monster Survivors}, donde '
+                           'la posición importa tanto como la potencia.'),
+                          ('h2', 'La mazmorra The Facility y el viaje de 35 horas'),
+                          ('p',
+                           'El viaje de historia recorre once capítulos, desde Whispers of Thirst '
+                           'y The Water Crisis pasando por The Summer Mansion y The Frozen Heart '
+                           'hasta The Facility y A Crisis Averted. The Facility es una mazmorra '
+                           'escalable en el núcleo del casquete polar, desbloqueada dentro de la '
+                           'historia principal del Polar Sink, con mecánicas propias; completarla '
+                           'en nivel 20 recompensa una variante de personalización de armadura '
+                           'Paragon of the Polar Sink, según las notas del parche. Alrededor del '
+                           'camino principal hay cadenas de contratos, mejoras para baterías, '
+                           'escudos y unidades de energía de vehículo únicas de nivel Plastanium, '
+                           'y decenas de armas y piezas de armadura según las guías. Las 35 horas '
+                           'son la cifra estrella y la estructura la respalda: historia primero, '
+                           'luego contratos, construcción, minería de hielo y mazmorra mucho '
+                           'después de resolver el misterio.'),
+                          ('h2', 'Por qué importa una expansión gratuita en diciembre de 2026'),
+                          ('p',
+                           'Diciembre está saturado de rebajas y eventos de temporada, así que una '
+                           'gran expansión gratuita es una declaración. Da a los jugadores que '
+                           'vuelven un motivo para reinstalar sin abrir la cartera, a los actuales '
+                           'una nueva dirección de final de juego, y señala que Funcom quiere '
+                           'seguir haciendo crecer Dune: Awakening en lugar de vivir de lo '
+                           'logrado. Encaja con un patrón más amplio de 2026: los juegos en vivo '
+                           'compiten por el tamaño y la calidad de las actualizaciones gratuitas, '
+                           'porque mantener una comunidad es más barato que ganar una nueva. Para '
+                           'sesiones instantáneas, la misma lógica alimenta los juegos gratis '
+                           'online en el navegador: sin descarga, sin cuenta, a jugar. Nuestros '
+                           '{game:escape-room-mysteries|Escape Room Mysteries} y '
+                           '{game:hidden-treasure|Hidden Treasure} ofrecen exploración y '
+                           'descubrimiento en minutos, mientras {game:tower-defense-kingdom|Tower '
+                           'Defense Kingdom} sacia las ganas de defender la base que crea el Polar '
+                           'Sink.'),
+                          ('h2', 'Consejos antes de ir al norte'),
+                          ('p',
+                           'Gasta tu Intel con cuidado hasta superar 1.200, lleva la investigación '
+                           'al Tier 6 y solo entonces empieza Whispers of Thirst. Viaja ligero '
+                           'pero completo: equipo aislante, suministros para la primera base y un '
+                           'plan de refugio antes de tu primera noche en la tundra. Construye en '
+                           'la tundra antes de empujar hacia el casquete, mejora los vehículos '
+                           'para el frío en cuanto la historia te enseñe, y trata cada ruta de '
+                           'patrulla como información, no como invitación a luchar. Sobre todo, '
+                           'vigila el medidor de frío como vigilabas el sol. En Arrakis el clima '
+                           'siempre es el primer enemigo; Blood and Ice solo cambia su '
+                           'temperatura.'),
+                          ('h2', 'Preguntas frecuentes sobre Blood and Ice'),
+                          ('p',
+                           '¿Cuándo salió Blood and Ice y cuánto cuesta? Salió el 1 de diciembre '
+                           'de 2026 con la actualización 1.6.0.0 para PC, PlayStation 5 y Xbox '
+                           'Series X|S, y es gratuita para cada jugador de Dune: Awakening.'),
+                          ('p',
+                           '¿Cómo desbloqueo el Polar Sink? Gasta 1.200 puntos de Intel, alcanza '
+                           'el Tier 6 (Plastanium) en investigación y sigue el viaje Blood and Ice '
+                           'desde Whispers of Thirst, pasando por Harko Village y Crossroads, '
+                           'hasta el vuelo al norte.'),
+                          ('p',
+                           '¿Cuánto contenido nuevo hay? Funcom estima la expansión en unas 35 '
+                           'horas de progreso, con mapa nuevo, dos biomas, viaje de historia de '
+                           'once capítulos, contratos, tecnología de bases nueva y la mazmorra The '
+                           'Facility.'),
+                          ('p',
+                           '¿Cuál es la nueva amenaza de supervivencia? Un medidor de frío '
+                           'sustituye al calor como peligro principal: las bajas temperaturas '
+                           'drenan salud y electrónica, así que refugio, fuego, equipo aislante y '
+                           'mejoras térmicas de vehículos se vuelven esenciales.')]},
+          'pt': {'title': 'Dune: Awakening Blood and Ice: expansão gratuita Polar Sink, '
+                          'sobrevivência no frio e masmorra The Facility',
+                 'excerpt': 'Blood and Ice, a expansão gratuita de Dune: Awakening, chegou a 1 de '
+                            'dezembro de 2026 com o mapa gelado Polar Sink, cerca de 35 horas de '
+                            'progresso, medidor de frio e a masmorra The Facility.',
+                 'seo_title': 'Dune: Awakening Blood and Ice: guia da expansão gratuita Polar Sink '
+                              '| GoPlayNova',
+                 'seo_desc': 'Blood and Ice é a expansão gratuita de Dune: Awakening de 1 de '
+                             'dezembro de 2026: mapa Polar Sink, 35 horas de conteúdo, '
+                             'sobrevivência no frio, Bewt Mansion e The Facility, mais jogos '
+                             'grátis online.',
+                 'body': [('p',
+                           'Arrakis sempre tentou matar-te com calor. Blood and Ice, a expansão '
+                           'gratuita de Dune: Awakening lançada a 1 de dezembro de 2026 com a '
+                           'atualização 1.6.0.0 para PC, PlayStation 5 e Xbox Series X|S, inverte '
+                           'essa ideia e envia-te para o norte gelado do planeta. A sua peça '
+                           'central é o Polar Sink, um mapa totalmente novo onde o perigo é o frio '
+                           'intenso, o prémio é a água e os ricos Water Shippers que controlam '
+                           'essa água deixaram de a enviar de repente. A Funcom descreve Blood and '
+                           'Ice como a maior expansão gratuita do jogo desde o lançamento, com '
+                           'cerca de 35 horas de progresso novo, uma nova jornada de história, uma '
+                           'masmorra escalável e um ciclo de sobrevivência baseado em manter o '
+                           'calor. Se gostas de jogos de sobrevivência, exploração e jogos grátis '
+                           'online com risco real, é uma das atualizações mais interessantes de '
+                           'dezembro de 2026.'),
+                          ('h2', 'O que é Blood and Ice em Dune: Awakening?'),
+                          ('p',
+                           'Blood and Ice não é um passe de temporada pago nem um evento pequeno. '
+                           'É uma expansão gratuita para cada jogador de Dune: Awakening em todas '
+                           'as plataformas, construída sobre um mistério simples: o Polar Sink é '
+                           'uma das poucas fontes fiáveis de água em Arrakis, as famílias Water '
+                           'Shippers enriqueceram a explorá-lo e agora o fluxo de gelo secou sem '
+                           'ninguém saber porquê. O teu trabalho é ir para norte, sobreviver ao '
+                           'frio, estabelecer uma base e descobrir a razão. Pelo caminho, a '
+                           'expansão acrescenta dois biomas novos, locais como Bewt Mansion, The '
+                           'Sook Garden e The Pit, inimigos novos, tecnologia de bases nova, '
+                           'melhorias para veículos, escudos e baterias, e The Facility, uma '
+                           'masmorra nas profundezas da calota polar com história e mecânicas '
+                           'próprias.'),
+                          ('h2', 'Como desbloquear o Polar Sink'),
+                          ('p',
+                           'O norte está bloqueado atrás de progresso médio-avançado, por isso uma '
+                           'personagem nova não pode passear na neve sem mais. Os guias concordam '
+                           'em dois requisitos: ter gasto 1.200 pontos de Intel, gastos e não '
+                           'apenas ganhos, e ter atingido o Tier 6, o nível Plastanium, na árvore '
+                           'de investigação. Então surge uma jornada Blood and Ice no separador de '
+                           'jornadas, a começar por Whispers of Thirst. A rota passa pelo contrato '
+                           'Well Trained Hands, um encontro com Elara Tuek em Harko Village, '
+                           'depois Clairby no posto comercial Crossroads em Hagga Basin e por fim '
+                           'o voo para norte. Prepara bem a bagagem antes desse último passo: o '
+                           'primeiro troço do Polar Sink é a pé, e tudo o que esqueceres fica no '
+                           'deserto.'),
+                          ('h2', 'Dois biomas: a tundra e a calota polar'),
+                          ('h3', 'A tundra polar e as mansões dos Water Shippers'),
+                          ('p',
+                           'O Polar Sink é um mapa separado, como o Deep Desert, dividido em duas '
+                           'metades muito distintas. A tundra polar é rochosa, coberta de '
+                           'vegetação baixa e relativamente habitável. É lá que as Casas Menores '
+                           'guardam as suas mansões de verão, com nomes como Bewt Mansion, Quietus '
+                           'Manor, Cairn Manor e Aurora Manse, ao lado de The Sook Garden, The '
+                           'Pit, acampamentos e quartéis. O posto Breakers Yard funciona como '
+                           'centro, com personagens da história, comerciantes e contratos. Chegas '
+                           'sem veículo, por isso as primeiras horas giram em torno dos teus pés, '
+                           'da cobertura e do calor: aprender o terreno, evitar patrulhas e '
+                           'encontrar um lugar defensável para a base antes que o frio decida por '
+                           'ti.'),
+                          ('h3', 'A calota polar, onde estão a água e o perigo'),
+                          ('p',
+                           'A calota polar é o prémio e o problema. O gelo glaciar, as pedreiras '
+                           'de processamento de gelo, as torres e portas Icewall e, no seu '
+                           'coração, The Facility estão na parte mais hostil do mapa. Chegar lá '
+                           'significa atravessar uma terra de ninguém de minas e explosivos '
+                           'enquanto os Water Shippers guardam com ciúme a fonte da sua fortuna, '
+                           'com patrulhas aéreas e terrestres a vigiar os acessos. É Dune: '
+                           'Awakening clássico: o recurso valioso nunca está simplesmente ali, é '
+                           'defendido pelo terreno, pelo clima e por gente que lucra mantendo-te '
+                           'longe.'),
+                          ('h2', 'Sobreviver ao frio: um novo medidor'),
+                          ('p',
+                           'Em Hagga Basin sobreviveste ao sol, ao verme da areia e aos Sardaukar. '
+                           'No norte, o calor mantém-te vivo. Blood and Ice acrescenta um medidor '
+                           'de frio que sobe quando as baixas temperaturas se metem nos teus '
+                           'ossos, drenando a tua saúde e a tua eletrónica. Abrigo, fogo e '
+                           'equipamento isolante mantêm-no baixo, e a expansão acrescenta um tipo '
+                           'de dano Cryo com o prejuízo Brittleness: o frio é ao mesmo tempo '
+                           'ameaça ambiental e arma inimiga. A proteção contra o frio do teu '
+                           'equipamento trata do ambiente, o que torna crucial a escolha da roupa: '
+                           'a armadura mais bonita não serve se deixar o norte congelar-te onde '
+                           'estás.'),
+                          ('h2', 'Veículos, bases e tecnologia nova'),
+                          ('p',
+                           'As tuas máquinas do deserto não funcionam na neve por defeito. O frio '
+                           'torna os veículos inúteis sem melhorias térmicas específicas, por '
+                           'isso, à medida que a história avança, aprendes a fabricar melhorias '
+                           'para a tua moto, o teu buggy e o teu ornitóptero, conseguindo o '
+                           'necessário enquanto evitas patrulhas. As bases também mudam. Colher '
+                           'gelo traz recursos novos e estações como Ice Refinery, Polar '
+                           'Fabricator, Industrial Cooling System, uma Water Tower e contentores '
+                           'de armazenamento especializados. Há limites: uma base no Polar Sink '
+                           'conta para o limite global de três subfeudos e só pode ser estendida '
+                           'para cima duas vezes, o que evita que o mapa norte se encha de torres '
+                           'e obriga a construir com mais cabeça.'),
+                          ('h2', 'Inimigos novos: Bewt Crusher e Bewt Duelist'),
+                          ('p',
+                           'Os guardiões do Polar Sink foram desenhados para quebrar hábitos. Os '
+                           'escudos Holtzmann travam uma lâmina ou um projétil, mas a força '
+                           'cinética completa do martelo do Bewt Crusher supera essas defesas e '
+                           'castiga quem confia demasiado no escudo. O Bewt Duelist é o problema '
+                           'contrário: uma vida de treino torna-o um rival rápido e preciso que '
+                           'recompensa o momento certo sobre a força bruta. Juntos colocam a '
+                           'pergunta que toda a boa expansão deve colocar: não se os teus números '
+                           'são maiores, mas se aprendeste realmente alguma coisa. Quem gosta '
+                           'deste tipo de prova em doses menores encontrará tensão parecida em '
+                           '{game:monster-survivors|Monster Survivors}, onde a posição importa '
+                           'tanto como a potência.'),
+                          ('h2', 'A masmorra The Facility e a jornada de 35 horas'),
+                          ('p',
+                           'A jornada de história percorre onze capítulos, de Whispers of Thirst e '
+                           'The Water Crisis passando por The Summer Mansion e The Frozen Heart '
+                           'até The Facility e A Crisis Averted. The Facility é uma masmorra '
+                           'escalável no núcleo da calota polar, desbloqueada dentro da história '
+                           'principal do Polar Sink, com mecânicas próprias; completá-la no nível '
+                           '20 recompensa uma variante de personalização de armadura Paragon of '
+                           'the Polar Sink, segundo as notas do patch. À volta do caminho '
+                           'principal há cadeias de contratos, melhorias para baterias, escudos e '
+                           'unidades de energia de veículo únicas de nível Plastanium, e dezenas '
+                           'de armas e peças de armadura segundo os guias. As 35 horas são o '
+                           'número estrela e a estrutura sustenta-o: história primeiro, depois '
+                           'contratos, construção, mineração de gelo e masmorra muito depois de '
+                           'resolver o mistério.'),
+                          ('h2', 'Porque importa uma expansão gratuita em dezembro de 2026'),
+                          ('p',
+                           'Dezembro está saturado de saldos e eventos de época, por isso uma '
+                           'grande expansão gratuita é uma declaração. Dá aos jogadores que '
+                           'regressam um motivo para reinstalar sem abrir a carteira, aos atuais '
+                           'uma nova direção de fim de jogo, e sinaliza que a Funcom quer '
+                           'continuar a fazer crescer Dune: Awakening em vez de viver do '
+                           'alcançado. Encaixa num padrão mais amplo de 2026: os jogos ao vivo '
+                           'competem pelo tamanho e qualidade das atualizações gratuitas, porque '
+                           'manter uma comunidade é mais barato do que ganhar uma nova. Para '
+                           'sessões instantâneas, a mesma lógica alimenta os jogos grátis online '
+                           'no navegador: sem download, sem conta, é jogar. Os nossos '
+                           '{game:escape-room-mysteries|Escape Room Mysteries} e '
+                           '{game:hidden-treasure|Hidden Treasure} oferecem exploração e '
+                           'descoberta em minutos, enquanto {game:tower-defense-kingdom|Tower '
+                           'Defense Kingdom} sacia a vontade de defender a base que o Polar Sink '
+                           'cria.'),
+                          ('h2', 'Dicas antes de ir para norte'),
+                          ('p',
+                           'Gasta o teu Intel com cuidado até ultrapassar 1.200, leva a '
+                           'investigação ao Tier 6 e só então começa Whispers of Thirst. Viaja '
+                           'leve mas completo: equipamento isolante, mantimentos para a primeira '
+                           'base e um plano de abrigo antes da tua primeira noite na tundra. '
+                           'Constrói na tundra antes de empurrar para a calota, melhora os '
+                           'veículos para o frio assim que a história te ensinar, e trata cada '
+                           'rota de patrulha como informação, não como convite para lutar. Acima '
+                           'de tudo, vigia o medidor de frio como vigiavas o sol. Em Arrakis o '
+                           'clima é sempre o primeiro inimigo; Blood and Ice só muda a sua '
+                           'temperatura.'),
+                          ('h2', 'Perguntas frequentes sobre Blood and Ice'),
+                          ('p',
+                           'Quando saiu Blood and Ice e quanto custa? Saiu a 1 de dezembro de 2026 '
+                           'com a atualização 1.6.0.0 para PC, PlayStation 5 e Xbox Series X|S, e '
+                           'é gratuita para cada jogador de Dune: Awakening.'),
+                          ('p',
+                           'Como desbloqueio o Polar Sink? Gasta 1.200 pontos de Intel, atinge o '
+                           'Tier 6 (Plastanium) em investigação e segue a jornada Blood and Ice '
+                           'desde Whispers of Thirst, passando por Harko Village e Crossroads, até '
+                           'ao voo para norte.'),
+                          ('p',
+                           'Quanto conteúdo novo há? A Funcom estima a expansão em cerca de 35 '
+                           'horas de progresso, com mapa novo, dois biomas, jornada de história de '
+                           'onze capítulos, contratos, tecnologia de bases nova e a masmorra The '
+                           'Facility.'),
+                          ('p',
+                           'Qual é a nova ameaça de sobrevivência? Um medidor de frio substitui o '
+                           'calor como perigo principal: as baixas temperaturas drenam saúde e '
+                           'eletrónica, por isso abrigo, fogo, equipamento isolante e melhorias '
+                           'térmicas de veículos tornam-se essenciais.')]}}},
+{'slug': 'minecraft-deep-freeze-update-december-2026-ice-caves-frostbite',
  'date': '2026-12-22',
  'hero': 'minecraft-deep-freeze-ice-cave-art.webp',
  'hero_kind': 'generated',
