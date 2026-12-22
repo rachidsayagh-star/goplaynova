@@ -15,7 +15,792 @@
 # Body blocks: ("h2", text) / ("p", text). Inline internal links:
 #   {game:<slug>|<label>}  {cat:<slug>|<label>}  {articles|<label>}
 # Arabic copy is Fusha (owner order). No invented statistics or fake news.
-ARTICLES = [{'slug': 'ps-plus-extra-december-22-2026-lego-party-marvel-cosmic-tales-shire',
+ARTICLES = [{'slug': 'zelda-movie-nintendo-direct-december-22-2026-first-footage',
+ 'date': '2026-12-22',
+ 'hero': 'zelda-movie-castle-mountains-photo.webp',
+ 'hero_kind': 'real',
+ 'inline': 'zelda-movie-hero-princess-kingdom-art.webp',
+ 'inline_kind': 'generated',
+ 'inline_alt': {'en': 'Illustration of a cloaked young hero with sword and shield and a princess '
+                      'in a flowing gown overlooking a green kingdom with a white castle, lake and '
+                      'mountains at golden hour',
+                'ar': 'رسم لبطل شاب بعباءة وسيف ودرع وأميرة بثوب طويل يطلان على مملكة خضراء فيها '
+                      'قلعة بيضاء وبحيرة وجبال عند الغروب',
+                'fr': 'Illustration d’un jeune héros en cape avec épée et bouclier et d’une '
+                      'princesse en longue robe surplombant un royaume verdoyant avec un château '
+                      'blanc, un lac et des montagnes à l’heure dorée',
+                'es': 'Ilustración de un joven héroe con capa, espada y escudo y una princesa con '
+                      'un vestido largo mirando un reino verde con un castillo blanco, un lago y '
+                      'montañas al atardecer',
+                'pt': 'Ilustração de um jovem herói de capa com espada e escudo e uma princesa de '
+                      'vestido longo a olhar para um reino verde com um castelo branco, um lago e '
+                      'montanhas ao pôr do sol'},
+ 'related': ['escape-room-mysteries', 'hidden-treasure', 'arrow-escape', 'museum-of-secrets'],
+ 'i18n': {'en': {'title': 'Zelda Movie First Footage Today: Nintendo Direct Time, Cast and April '
+                          '2027 Release',
+                 'excerpt': 'Nintendo shows the first footage from its live-action The Legend of '
+                            'Zelda film today, 22 December 2026, in a dedicated Nintendo Direct at '
+                            '6 a.m. PT / 2 p.m. GMT — with no game news, but a first real look at '
+                            'Hyrule on the big screen.',
+                 'seo_title': 'Zelda Movie Nintendo Direct Today: First Footage Time, Cast, '
+                              'Release Date | GoPlayNova',
+                 'seo_desc': 'The Legend of Zelda movie first footage airs today 22 December 2026 '
+                             'in a Nintendo Direct at 6am PT / 2pm GMT. Cast, director Wes Ball, '
+                             '30 April 2027 release, plus free online games.',
+                 'body': [('p',
+                           'Today is the day Hyrule stops being a rumour and becomes a place you '
+                           'can actually see. Nintendo is streaming a dedicated Nintendo Direct '
+                           'for its live-action The Legend of Zelda movie today, Tuesday 22 '
+                           'December 2026, and the presentation promises the first footage from '
+                           'the film ever shown in public. Until now, fans have had casting '
+                           'announcements, a release date and a small set of still images of the '
+                           'two leads. Moving pictures are a different thing entirely: they reveal '
+                           'tone, scale, costumes in motion and whether a fantasy kingdom built '
+                           'from forty years of games can survive contact with real cameras, real '
+                           'landscapes and real actors. If you love adventure games and free '
+                           'online games with castles, quests and hidden secrets, this is the '
+                           'gaming event of the week.'),
+                          ('h2', 'When is the Zelda movie Nintendo Direct?'),
+                          ('p',
+                           'The Direct starts today, 22 December 2026, at 6:00 a.m. Pacific Time, '
+                           'which is 9:00 a.m. Eastern Time, 2:00 p.m. GMT in the United Kingdom, '
+                           '3:00 p.m. in Paris and most of central Europe, and 11:00 p.m. in '
+                           'Japan. Nintendo announced the stream on 18 December, with series '
+                           'co-creator Shigeru Miyamoto introducing it in a post on Nintendo’s '
+                           'official Japanese account, promising to introduce the world of The '
+                           'Legend of Zelda brought to life as a live-action film with '
+                           'never-before-seen footage. The presentation streams on Nintendo’s '
+                           'official YouTube channels and website, and in the Nintendo Today! '
+                           'smartphone app, and watching it needs no console, account or '
+                           'subscription.'),
+                          ('p',
+                           'One point Nintendo has made unusually clearly: no game information '
+                           'will be included. This is not a disguised Switch 2 showcase and there '
+                           'will be no new Zelda game announcement hiding at the end. The whole '
+                           'presentation is about the film. That honesty is refreshing, and it '
+                           'also tells you how seriously Nintendo is treating this movie — it gets '
+                           'its own stage, its own announcement and its own moment, four months '
+                           'before it reaches cinemas.'),
+                          ('h2', 'What will the first footage show?'),
+                          ('p',
+                           'Nintendo has not said how long the presentation will run, or whether '
+                           'the footage is a full trailer or a shorter first-look teaser, so '
+                           'anyone promising exact scenes is guessing. What is confirmed is '
+                           'footage from the film itself, shown publicly for the first time. '
+                           'Before today, Nintendo had released only still images of Benjamin Evan '
+                           'Ainsworth as Link and Bo Bragason as Princess Zelda, plus a brief '
+                           'behind-the-scenes glimpse of the set. A first look in the style of '
+                           'Nintendo’s Mario movie Directs would plausibly mix brief words from '
+                           'Miyamoto and the filmmakers with the footage itself, but the footage '
+                           'is the only part Nintendo has actually promised.'),
+                          ('p',
+                           'For players, the questions the footage can answer are the important '
+                           'ones. How green and open does Hyrule look? Does Link read as a quiet '
+                           'young hero rather than a talking action lead? How does Zelda carry '
+                           'herself — as a ruler, a scholar, a warrior, or some blend of the '
+                           'versions the games have built over decades? And how does the film '
+                           'handle the visual language players know by heart: the sword, the '
+                           'shield, the castle on the horizon, the sense that a whole kingdom is '
+                           'waiting beyond the next hill. A two-minute teaser can settle the tone '
+                           'even if it reveals almost nothing about the plot.'),
+                          ('h2', 'Who stars in The Legend of Zelda movie?'),
+                          ('p',
+                           'Benjamin Evan Ainsworth plays Link and Bo Bragason plays Princess '
+                           'Zelda, casting that Miyamoto himself announced in July 2025, saying he '
+                           'was very much looking forward to seeing both of them on the big '
+                           'screen. Reports since then have named Uli Latukefu as Ganondorf and '
+                           'Dichen Lachman as Impa, completing the central triangle of hero, '
+                           'princess and villain plus the Sheikah guardian who has watched over '
+                           'Zelda in so many games. The film is directed by Wes Ball, known for '
+                           'the Maze Runner trilogy and Kingdom of the Planet of the Apes, and it '
+                           'was shot in New Zealand, whose mountains, forests and coastlines have '
+                           'become the default landscape for screen fantasy.'),
+                          ('p',
+                           'That combination matters. Ball’s recent work is built on putting '
+                           'believable characters inside vast, weather-beaten worlds, which is '
+                           'exactly the balance a Zelda film needs: intimate enough that Link and '
+                           'Zelda feel like people, epic enough that Hyrule feels like a kingdom '
+                           'worth saving. Nintendo’s own involvement, with Miyamoto publicly '
+                           'fronting announcements, also signals that this is not a licence handed '
+                           'over and forgotten. After the enormous success of its Mario films, '
+                           'Nintendo clearly intends its game worlds to become film worlds on its '
+                           'own terms.'),
+                          ('h2', 'When does the Zelda movie come out?'),
+                          ('p',
+                           'The Legend of Zelda opens in cinemas worldwide on 30 April 2027, just '
+                           'over four months after today’s first footage — a gap of 129 days. The '
+                           'date has moved twice on its way here: the film was first set for late '
+                           'March 2027, then delayed to 7 May 2027, before being brought forward '
+                           'to 30 April. Nintendo revealed the simple title, The Legend of Zelda, '
+                           'at its Zelda 40th Anniversary Direct on 8 September 2026, a reminder '
+                           'that the series turns forty this year and that the film is timed to '
+                           'crown the anniversary rather than drift in after it.'),
+                          ('p',
+                           'Showing the first footage only about four months before release is '
+                           'later than Nintendo moved with Mario, and it suggests confidence: the '
+                           'studio does not need a year of trailers to build awareness for one of '
+                           'the most recognisable names in games. It also means the marketing will '
+                           'now come quickly — posters, a full trailer, merchandise and the usual '
+                           'wave of speculation about which game’s story, if any, the film is '
+                           'adapting. Nintendo has not announced a plot, and today’s footage may '
+                           'be the first real clue.'),
+                          ('h2', 'Why this matters for gamers'),
+                          ('p',
+                           'Video game films used to be a punchline. The last few years have '
+                           'changed that, and Zelda is arguably the biggest test yet, because it '
+                           'asks for something harder than jokes and recognisable characters: a '
+                           'sincere fantasy epic that works for people who have never held a '
+                           'controller, while honouring a series famous for silence, exploration '
+                           'and wonder. If it works, it opens the door to a whole shelf of '
+                           'Nintendo worlds on screen. If it stumbles, it will still be one of the '
+                           'most discussed gaming releases of 2027. Either way, today’s Direct is '
+                           'where the conversation really starts.'),
+                          ('p',
+                           'While you wait for April, the spirit of the series — exploring, '
+                           'solving, uncovering secrets room by room — is alive in smaller '
+                           'adventures you can play right now. Try the locked-room puzzles of '
+                           '{game:escape-room-mysteries|Escape Room Mysteries}, hunt for hidden '
+                           'objects in {game:hidden-treasure|Hidden Treasure}, untangle the arrow '
+                           'boards of {game:arrow-escape|Arrow Escape}, or investigate the '
+                           'exhibits in {game:museum-of-secrets|Museum of Secrets}. They are free '
+                           'online games that run in your browser with no download, and our '
+                           '{articles|articles section} follows the biggest gaming stories every '
+                           'day.'),
+                          ('h2', 'Frequently asked questions about the Zelda movie Direct'),
+                          ('p',
+                           'When is the Zelda movie Nintendo Direct? Today, Tuesday 22 December '
+                           '2026, at 6:00 a.m. PT / 9:00 a.m. ET / 2:00 p.m. GMT / 3:00 p.m. CET / '
+                           '11:00 p.m. JST. It streams on Nintendo’s official YouTube channels and '
+                           'website and in the Nintendo Today! app.'),
+                          ('p',
+                           'Will the Direct announce a new Zelda game? No. Nintendo has explicitly '
+                           'said no game information will be included in the presentation; it is '
+                           'entirely about the live-action film and its first footage.'),
+                          ('p',
+                           'Who plays Link and Zelda? Benjamin Evan Ainsworth plays Link and Bo '
+                           'Bragason plays Princess Zelda. Uli Latukefu has been reported as '
+                           'Ganondorf and Dichen Lachman as Impa. The director is Wes Ball.'),
+                          ('p',
+                           'When does The Legend of Zelda movie release? It opens in cinemas '
+                           'worldwide on 30 April 2027, about four months after today’s first-look '
+                           'footage.')]},
+          'ar': {'title': 'أول لقطات فيلم Zelda اليوم: موعد Nintendo Direct والأبطال وتاريخ العرض '
+                          'في أبريل 2027',
+                 'excerpt': 'تعرض Nintendo اليوم 22 ديسمبر 2026 أول لقطات من فيلم The Legend of '
+                            'Zelda الحي في عرض Nintendo Direct خاص عند الساعة السادسة صباحا بتوقيت '
+                            'المحيط الهادئ والثانية ظهرا بتوقيت غرينتش، من دون أخبار عن الألعاب، '
+                            'لكن مع أول نظرة حقيقية إلى مملكة Hyrule على الشاشة الكبيرة.',
+                 'seo_title': 'فيلم Zelda في Nintendo Direct اليوم: موعد أول اللقطات والأبطال '
+                              'وتاريخ العرض | GoPlayNova',
+                 'seo_desc': 'تعرض أول لقطات فيلم The Legend of Zelda اليوم 22 ديسمبر 2026 في '
+                             'Nintendo Direct عند 6 صباحا بتوقيت المحيط الهادئ و2 ظهرا بتوقيت '
+                             'غرينتش. الأبطال والمخرج Wes Ball والعرض في 30 أبريل 2027، مع ألعاب '
+                             'مجانية أونلاين.',
+                 'body': [('p',
+                           'اليوم تتوقف مملكة Hyrule عن كونها إشاعة وتصبح مكانا يمكن رؤيته فعلا. '
+                           'تبث Nintendo اليوم الثلاثاء 22 ديسمبر 2026 عرض Nintendo Direct خاصا '
+                           'بفيلمها الحي The Legend of Zelda، ويعد العرض بأول لقطات من الفيلم تعرض '
+                           'على الجمهور. حتى الآن لم يحصل المعجبون إلا على إعلانات اختيار الأبطال '
+                           'وتاريخ العرض ومجموعة صغيرة من الصور الثابتة للبطلين. أما الصور '
+                           'المتحركة فشيء مختلف تماما: تكشف النبرة والحجم والأزياء أثناء الحركة، '
+                           'وما إذا كانت مملكة خيالية بنيت من أربعين عاما من الألعاب تستطيع الصمود '
+                           'أمام كاميرات حقيقية ومناظر طبيعية حقيقية وممثلين حقيقيين. إذا كنت تحب '
+                           'ألعاب المغامرات والألعاب المجانية أونلاين ذات القلاع والمهام والأسرار '
+                           'المخفية، فهذا هو حدث الألعاب الأبرز هذا الأسبوع.'),
+                          ('h2', 'متى يقام عرض Nintendo Direct الخاص بفيلم Zelda؟'),
+                          ('p',
+                           'يبدأ العرض اليوم 22 ديسمبر 2026 عند الساعة السادسة صباحا بتوقيت المحيط '
+                           'الهادئ، أي التاسعة صباحا بتوقيت شرق الولايات المتحدة، والثانية ظهرا '
+                           'بتوقيت غرينتش في المملكة المتحدة، والثالثة عصرا في باريس ومعظم وسط '
+                           'أوروبا، والحادية عشرة ليلا في اليابان. أعلنت Nintendo عن البث في 18 '
+                           'ديسمبر، وقدمه الشريك في ابتكار السلسلة Shigeru Miyamoto في منشور على '
+                           'حساب Nintendo الياباني الرسمي، واعدا بتقديم عالم The Legend of Zelda '
+                           'مجسدا في فيلم حي بلقطات لم تعرض من قبل. يبث العرض على قنوات Nintendo '
+                           'الرسمية في YouTube وموقعها الإلكتروني وفي تطبيق Nintendo Today! على '
+                           'الهاتف، ولا تحتاج مشاهدته إلى جهاز ألعاب أو حساب أو اشتراك.'),
+                          ('p',
+                           'وهناك نقطة أوضحتها Nintendo بصورة غير معتادة: لن يتضمن العرض أي '
+                           'معلومات عن الألعاب. فهذا ليس عرضا مقنعا لجهاز Switch 2، ولن يكون هناك '
+                           'إعلان عن لعبة Zelda جديدة مختبئ في النهاية. العرض كله عن الفيلم. هذه '
+                           'الصراحة منعشة، وتخبرك أيضا بمدى جدية Nintendo في التعامل مع هذا '
+                           'الفيلم، إذ يحصل على مسرحه الخاص وإعلانه الخاص ولحظته الخاصة، قبل أربعة '
+                           'أشهر من وصوله إلى دور السينما.'),
+                          ('h2', 'ماذا ستعرض اللقطات الأولى؟'),
+                          ('p',
+                           'لم تقل Nintendo كم ستستغرق مدة العرض، ولا ما إذا كانت اللقطات إعلانا '
+                           'كاملا أم نظرة أولى أقصر، ولذلك فإن كل من يعد بمشاهد محددة إنما يخمن. '
+                           'المؤكد هو لقطات من الفيلم نفسه تعرض علنا لأول مرة. قبل اليوم لم تنشر '
+                           'Nintendo إلا صورا ثابتة لـ Benjamin Evan Ainsworth في دور Link وBo '
+                           'Bragason في دور الأميرة Zelda، إضافة إلى لمحة قصيرة من كواليس موقع '
+                           'التصوير. ومن المعقول أن تمزج نظرة أولى على غرار عروض أفلام Mario كلمات '
+                           'قصيرة من Miyamoto وصناع الفيلم مع اللقطات نفسها، لكن اللقطات هي الجزء '
+                           'الوحيد الذي وعدت به Nintendo فعلا.'),
+                          ('p',
+                           'وبالنسبة إلى اللاعبين، فإن الأسئلة التي تستطيع اللقطات الإجابة عنها هي '
+                           'المهمة. كم تبدو Hyrule خضراء ومفتوحة؟ وهل يبدو Link بطلا شابا هادئا لا '
+                           'بطلا ناطقا من أبطال الحركة؟ وكيف تحمل Zelda نفسها: حاكمة أم عالمة أم '
+                           'محاربة أم مزيجا من النسخ التي بنتها الألعاب عبر العقود؟ وكيف يتعامل '
+                           'الفيلم مع اللغة البصرية التي يعرفها اللاعبون عن ظهر قلب: السيف والدرع '
+                           'والقلعة في الأفق والإحساس بأن مملكة كاملة تنتظر خلف التلة التالية. '
+                           'يستطيع إعلان من دقيقتين أن يحسم النبرة حتى لو لم يكشف شيئا يذكر عن '
+                           'الحبكة.'),
+                          ('h2', 'من أبطال فيلم The Legend of Zelda؟'),
+                          ('p',
+                           'يؤدي Benjamin Evan Ainsworth دور Link وتؤدي Bo Bragason دور الأميرة '
+                           'Zelda، وهو اختيار أعلنه Miyamoto بنفسه في يوليو 2025 قائلا إنه يتطلع '
+                           'كثيرا إلى رؤيتهما على الشاشة الكبيرة. ومنذ ذلك الحين ذكرت تقارير أن '
+                           'Uli Latukefu يؤدي دور Ganondorf وأن Dichen Lachman تؤدي دور Impa، '
+                           'ليكتمل المثلث المركزي: البطل والأميرة والشرير، إضافة إلى حارسة Sheikah '
+                           'التي سهرت على Zelda في ألعاب كثيرة. يخرج الفيلم Wes Ball المعروف '
+                           'بثلاثية Maze Runner وفيلم Kingdom of the Planet of the Apes، وصور في '
+                           'نيوزيلندا التي أصبحت جبالها وغاباتها وسواحلها المنظر الافتراضي للخيال '
+                           'على الشاشة.'),
+                          ('p',
+                           'وهذا المزيج مهم. فأعمال Ball الأخيرة مبنية على وضع شخصيات قابلة '
+                           'للتصديق داخل عوالم واسعة أنهكتها العوامل الجوية، وهو بالضبط التوازن '
+                           'الذي يحتاجه فيلم Zelda: حميمية كافية ليشعر المشاهد بأن Link وZelda '
+                           'شخصان حقيقيان، وملحمية كافية لتبدو Hyrule مملكة تستحق الإنقاذ. كما أن '
+                           'مشاركة Nintendo نفسها، مع ظهور Miyamoto علنا في الإعلانات، تشير إلى أن '
+                           'هذا ليس ترخيصا سلم ونسي. فبعد النجاح الهائل لأفلام Mario، تنوي '
+                           'Nintendo بوضوح أن تصبح عوالم ألعابها عوالم سينمائية بشروطها الخاصة.'),
+                          ('h2', 'متى يعرض فيلم Zelda؟'),
+                          ('p',
+                           'يفتتح فيلم The Legend of Zelda في دور السينما حول العالم في 30 أبريل '
+                           '2027، أي بعد أكثر قليلا من أربعة أشهر من لقطات اليوم الأولى، بفارق 129 '
+                           'يوما. وقد تغير التاريخ مرتين في طريقه إلى هنا: حدد الفيلم أولا لأواخر '
+                           'مارس 2027، ثم أجل إلى 7 مايو 2027، قبل تقديمه إلى 30 أبريل. كشفت '
+                           'Nintendo عن العنوان البسيط The Legend of Zelda في عرض Zelda 40th '
+                           'Anniversary Direct في 8 سبتمبر 2026، تذكيرا بأن السلسلة تكمل عامها '
+                           'الأربعين هذا العام وأن الفيلم موقوت ليتوج الذكرى لا ليأتي متأخرا '
+                           'بعدها.'),
+                          ('p',
+                           'إن عرض اللقطات الأولى قبل نحو أربعة أشهر فقط من الإصدار يأتي متأخرا '
+                           'عما فعلته Nintendo مع Mario، ويوحي بالثقة: فالاستوديو لا يحتاج إلى عام '
+                           'من الإعلانات لبناء الوعي بواحد من أشهر الأسماء في عالم الألعاب. ويعني '
+                           'أيضا أن التسويق سيأتي الآن بسرعة: ملصقات وإعلان كامل ومنتجات وموجة '
+                           'التكهنات المعتادة حول قصة أي لعبة يقتبسها الفيلم إن كان يقتبس قصة '
+                           'أصلا. لم تعلن Nintendo عن حبكة، وقد تكون لقطات اليوم أول دليل حقيقي.'),
+                          ('h2', 'لماذا يهم هذا اللاعبين؟'),
+                          ('p',
+                           'كانت أفلام ألعاب الفيديو يوما مادة للسخرية. وقد غيرت السنوات القليلة '
+                           'الماضية ذلك، وربما يكون Zelda أكبر اختبار حتى الآن، لأنه يطلب شيئا '
+                           'أصعب من النكات والشخصيات المعروفة: ملحمة خيالية صادقة تعمل لمن لم يمسك '
+                           'يد تحكم قط، مع تكريم سلسلة مشهورة بالصمت والاستكشاف والدهشة. إذا نجح، '
+                           'فتح الباب لرف كامل من عوالم Nintendo على الشاشة. وإذا تعثر، فسيظل '
+                           'واحدا من أكثر إصدارات الألعاب نقاشا في 2027. وفي الحالتين، عرض اليوم '
+                           'هو حيث يبدأ الحديث فعلا.'),
+                          ('p',
+                           'وبينما تنتظر أبريل، فإن روح السلسلة، الاستكشاف وحل الألغاز وكشف '
+                           'الأسرار غرفة بعد غرفة، حية في مغامرات أصغر يمكنك لعبها الآن. جرب ألغاز '
+                           'الغرف المقفلة في {game:escape-room-mysteries|Escape Room Mysteries}، '
+                           'وابحث عن الأشياء المخفية في {game:hidden-treasure|Hidden Treasure}، '
+                           'وفكك لوحات الأسهم في {game:arrow-escape|Arrow Escape}، أو حقق في '
+                           'المعروضات في {game:museum-of-secrets|Museum of Secrets}. إنها ألعاب '
+                           'مجانية أونلاين تعمل في متصفحك من دون تنزيل، ويتابع {articles|قسم '
+                           'المقالات} لدينا أكبر قصص الألعاب كل يوم.'),
+                          ('h2', 'أسئلة شائعة عن عرض Zelda في Nintendo Direct'),
+                          ('p',
+                           'متى يقام عرض Nintendo Direct الخاص بفيلم Zelda؟ اليوم الثلاثاء 22 '
+                           'ديسمبر 2026 عند الساعة السادسة صباحا بتوقيت المحيط الهادئ والتاسعة '
+                           'صباحا بتوقيت شرق الولايات المتحدة والثانية ظهرا بتوقيت غرينتش والثالثة '
+                           'عصرا بتوقيت وسط أوروبا والحادية عشرة ليلا بتوقيت اليابان. يبث على '
+                           'قنوات Nintendo الرسمية في YouTube وموقعها وفي تطبيق Nintendo Today!.'),
+                          ('p',
+                           'هل سيعلن العرض عن لعبة Zelda جديدة؟ لا. قالت Nintendo صراحة إن العرض '
+                           'لن يتضمن أي معلومات عن الألعاب، فهو مخصص بالكامل للفيلم الحي ولقطاته '
+                           'الأولى.'),
+                          ('p',
+                           'من يؤدي دوري Link وZelda؟ يؤدي Benjamin Evan Ainsworth دور Link وتؤدي '
+                           'Bo Bragason دور الأميرة Zelda. وذكر أن Uli Latukefu يؤدي دور Ganondorf '
+                           'وأن Dichen Lachman تؤدي دور Impa. والمخرج هو Wes Ball.'),
+                          ('p',
+                           'متى يعرض فيلم The Legend of Zelda؟ يفتتح في دور السينما حول العالم في '
+                           '30 أبريل 2027، بعد نحو أربعة أشهر من لقطات النظرة الأولى اليوم.')]},
+          'fr': {'title': "Film Zelda : premières images aujourd'hui, heure du Nintendo Direct, "
+                          'casting et sortie en avril 2027',
+                 'excerpt': "Nintendo dévoile aujourd'hui, 22 décembre 2026, les premières images "
+                            "de son film en prises de vues réelles The Legend of Zelda, lors d'un "
+                            'Nintendo Direct dédié à 6 h PT / 14 h GMT — sans aucune annonce de '
+                            'jeu, mais avec un premier vrai regard sur Hyrule au cinéma.',
+                 'seo_title': "Film Zelda Nintendo Direct aujourd'hui : heure des premières "
+                              'images, casting, date de sortie | GoPlayNova',
+                 'seo_desc': 'Les premières images du film The Legend of Zelda sont diffusées '
+                             "aujourd'hui 22 décembre 2026 dans un Nintendo Direct à 6 h PT / 14 h "
+                             'GMT. Casting, réalisateur Wes Ball, sortie le 30 avril 2027 et jeux '
+                             'en ligne gratuits.',
+                 'body': [('p',
+                           "Aujourd'hui, Hyrule cesse d'être une rumeur pour devenir un lieu que "
+                           "l'on peut vraiment voir. Nintendo diffuse ce mardi 22 décembre 2026 un "
+                           'Nintendo Direct entièrement consacré à son film en prises de vues '
+                           'réelles The Legend of Zelda, et la présentation promet les toutes '
+                           "premières images du film montrées en public. Jusqu'ici, les fans "
+                           "n'avaient eu que des annonces de casting, une date de sortie et "
+                           'quelques photos des deux interprètes principaux. Des images en '
+                           "mouvement, c'est tout autre chose : elles révèlent le ton, l'ampleur, "
+                           'les costumes en action et si un royaume de fantasy construit par '
+                           'quarante ans de jeux peut survivre au contact de vraies caméras, de '
+                           "vrais paysages et de vrais acteurs. Si vous aimez les jeux d'aventure "
+                           'et les jeux en ligne gratuits avec des châteaux, des quêtes et des '
+                           "secrets cachés, c'est l'événement gaming de la semaine."),
+                          ('h2', 'Quand a lieu le Nintendo Direct du film Zelda ?'),
+                          ('p',
+                           "Le Direct commence aujourd'hui, 22 décembre 2026, à 6 h 00, heure du "
+                           'Pacifique, soit 9 h 00 sur la côte Est des États-Unis, 14 h 00 GMT au '
+                           "Royaume-Uni, 15 h 00 à Paris et dans la majeure partie de l'Europe "
+                           'centrale, et 23 h 00 au Japon. Nintendo a annoncé la diffusion le 18 '
+                           "décembre, avec le cocréateur de la série, Shigeru Miyamoto, qui l'a "
+                           'présentée dans un message sur le compte japonais officiel de Nintendo, '
+                           'promettant de faire découvrir le monde de The Legend of Zelda '
+                           'transposé en film en prises de vues réelles, avec des images inédites. '
+                           'La présentation est diffusée sur les chaînes YouTube officielles et le '
+                           "site de Nintendo, ainsi que dans l'application pour smartphone "
+                           'Nintendo Today!, et la regarder ne nécessite ni console, ni compte, ni '
+                           'abonnement.'),
+                          ('p',
+                           'Nintendo a précisé un point avec une clarté inhabituelle : aucune '
+                           "information sur les jeux ne sera incluse. Il ne s'agit pas d'une "
+                           "vitrine déguisée pour la Switch 2, et aucune annonce d'un nouveau jeu "
+                           'Zelda ne se cache à la fin. Toute la présentation est consacrée au '
+                           'film. Cette honnêteté est rafraîchissante, et elle montre aussi à quel '
+                           'point Nintendo prend ce film au sérieux : il a droit à sa propre '
+                           'scène, sa propre annonce et son propre moment, quatre mois avant son '
+                           'arrivée dans les salles.'),
+                          ('h2', 'Que montreront les premières images ?'),
+                          ('p',
+                           "Nintendo n'a pas indiqué la durée de la présentation, ni si les images "
+                           'formeront une bande-annonce complète ou un teaser plus court de '
+                           'premier aperçu, donc quiconque promet des scènes précises ne fait que '
+                           'deviner. Ce qui est confirmé, ce sont des images du film lui-même, '
+                           "montrées en public pour la première fois. Avant aujourd'hui, Nintendo "
+                           "n'avait publié que des photos de Benjamin Evan Ainsworth dans le rôle "
+                           'de Link et de Bo Bragason dans celui de la princesse Zelda, ainsi '
+                           "qu'un bref aperçu des coulisses du tournage. Un premier aperçu dans le "
+                           'style des Directs consacrés aux films Mario mêlerait sans doute '
+                           'quelques mots de Miyamoto et des cinéastes aux images elles-mêmes, '
+                           'mais les images sont la seule partie que Nintendo a réellement '
+                           'promise.'),
+                          ('p',
+                           'Pour les joueurs, les questions auxquelles ces images peuvent répondre '
+                           'sont les plus importantes. À quel point Hyrule paraît-il vert et '
+                           "ouvert ? Link ressemble-t-il à un jeune héros silencieux plutôt qu'à "
+                           "un héros d'action bavard ? Comment Zelda se comporte-t-elle : en "
+                           'souveraine, en érudite, en guerrière, ou dans un mélange des versions '
+                           'que les jeux ont construites au fil des décennies ? Et comment le film '
+                           'traite-t-il le langage visuel que les joueurs connaissent par cœur : '
+                           "l'épée, le bouclier, le château à l'horizon, le sentiment qu'un "
+                           'royaume entier attend au-delà de la prochaine colline. Un teaser de '
+                           "deux minutes peut fixer le ton même s'il ne révèle presque rien de "
+                           "l'intrigue."),
+                          ('h2', 'Qui joue dans le film The Legend of Zelda ?'),
+                          ('p',
+                           'Benjamin Evan Ainsworth incarne Link et Bo Bragason incarne la '
+                           'princesse Zelda, un casting que Miyamoto lui-même a annoncé en juillet '
+                           "2025, en disant qu'il avait très hâte de les voir tous les deux sur "
+                           'grand écran. Depuis, des informations ont cité Uli Latukefu dans le '
+                           "rôle de Ganondorf et Dichen Lachman dans celui d'Impa, complétant le "
+                           'triangle central du héros, de la princesse et du méchant, ainsi que la '
+                           'gardienne Sheikah qui a veillé sur Zelda dans tant de jeux. Le film '
+                           'est réalisé par Wes Ball, connu pour la trilogie Le Labyrinthe et La '
+                           'Planète des singes : Le Nouveau Royaume, et il a été tourné en '
+                           'Nouvelle-Zélande, dont les montagnes, les forêts et les côtes sont '
+                           "devenues le paysage par défaut de la fantasy à l'écran."),
+                          ('p',
+                           'Cette combinaison compte. Le travail récent de Ball repose sur des '
+                           'personnages crédibles placés dans des mondes vastes et battus par les '
+                           "intempéries, exactement l'équilibre dont un film Zelda a besoin : "
+                           'assez intime pour que Link et Zelda semblent être de vraies personnes, '
+                           "assez épique pour qu'Hyrule ressemble à un royaume qui vaut la peine "
+                           "d'être sauvé. L'implication de Nintendo lui-même, avec Miyamoto en "
+                           "première ligne des annonces, signale aussi qu'il ne s'agit pas d'une "
+                           "licence cédée puis oubliée. Après l'énorme succès de ses films Mario, "
+                           'Nintendo entend visiblement transformer ses mondes de jeux en mondes '
+                           'de cinéma, selon ses propres conditions.'),
+                          ('h2', 'Quand sort le film Zelda ?'),
+                          ('p',
+                           'The Legend of Zelda sort dans les cinémas du monde entier le 30 avril '
+                           '2027, un peu plus de quatre mois après les premières images '
+                           "d'aujourd'hui — un intervalle de 129 jours. La date a bougé deux fois "
+                           "en chemin : le film était d'abord prévu pour fin mars 2027, puis "
+                           "reporté au 7 mai 2027, avant d'être avancé au 30 avril. Nintendo a "
+                           'révélé le titre simple, The Legend of Zelda, lors de son Direct du 40e '
+                           'anniversaire de Zelda, le 8 septembre 2026, un rappel que la série '
+                           'fête ses quarante ans cette année et que le film est programmé pour '
+                           "couronner cet anniversaire plutôt que d'arriver après lui."),
+                          ('p',
+                           'Montrer les premières images seulement quatre mois environ avant la '
+                           "sortie, c'est plus tard que ce que Nintendo avait fait avec Mario, et "
+                           "cela suggère une certaine confiance : le studio n'a pas besoin d'une "
+                           "année de bandes-annonces pour faire connaître l'un des noms les plus "
+                           'reconnaissables du jeu vidéo. Cela signifie aussi que la promotion va '
+                           "désormais s'accélérer : affiches, bande-annonce complète, produits "
+                           "dérivés et la vague habituelle de spéculations sur l'histoire de quel "
+                           "jeu, s'il y en a un, le film adapte. Nintendo n'a annoncé aucune "
+                           "intrigue, et les images d'aujourd'hui pourraient en être le premier "
+                           'vrai indice.'),
+                          ('h2', "Pourquoi c'est important pour les joueurs"),
+                          ('p',
+                           'Les films adaptés de jeux vidéo étaient autrefois un sujet de '
+                           'plaisanterie. Les dernières années ont changé cela, et Zelda est sans '
+                           'doute le plus grand test à ce jour, car il demande quelque chose de '
+                           'plus difficile que des blagues et des personnages reconnaissables : '
+                           "une épopée de fantasy sincère qui fonctionne pour des gens qui n'ont "
+                           'jamais tenu une manette, tout en honorant une série célèbre pour son '
+                           'silence, son exploration et son émerveillement. Si cela fonctionne, la '
+                           "porte s'ouvrira à toute une étagère de mondes Nintendo à l'écran. Si "
+                           "cela trébuche, ce sera quand même l'une des sorties gaming les plus "
+                           "discutées de 2027. Dans tous les cas, le Direct d'aujourd'hui est le "
+                           'moment où la conversation commence vraiment.'),
+                          ('p',
+                           "En attendant avril, l'esprit de la série — explorer, résoudre, "
+                           'découvrir des secrets pièce par pièce — vit dans de plus petites '
+                           'aventures auxquelles vous pouvez jouer dès maintenant. Essayez les '
+                           'énigmes en pièce fermée de {game:escape-room-mysteries|Escape Room '
+                           'Mysteries}, chassez les objets cachés dans '
+                           '{game:hidden-treasure|Hidden Treasure}, démêlez les plateaux de '
+                           'flèches de {game:arrow-escape|Arrow Escape}, ou enquêtez sur les '
+                           'pièces exposées dans {game:museum-of-secrets|Museum of Secrets}. Ce '
+                           'sont des jeux en ligne gratuits qui fonctionnent dans votre navigateur '
+                           'sans téléchargement, et notre {articles|section articles} suit chaque '
+                           'jour les plus grandes histoires du jeu vidéo.'),
+                          ('h2', 'Questions fréquentes sur le Direct du film Zelda'),
+                          ('p',
+                           "Quand a lieu le Nintendo Direct du film Zelda ? Aujourd'hui, mardi 22 "
+                           'décembre 2026, à 6 h 00 PT / 9 h 00 ET / 14 h 00 GMT / 15 h 00 CET / '
+                           '23 h 00 JST. Il est diffusé sur les chaînes YouTube officielles et le '
+                           "site de Nintendo, ainsi que dans l'application Nintendo Today!."),
+                          ('p',
+                           'Le Direct annoncera-t-il un nouveau jeu Zelda ? Non. Nintendo a '
+                           "explicitement indiqué qu'aucune information sur les jeux ne sera "
+                           'incluse dans la présentation ; elle est entièrement consacrée au film '
+                           'en prises de vues réelles et à ses premières images.'),
+                          ('p',
+                           'Qui joue Link et Zelda ? Benjamin Evan Ainsworth joue Link et Bo '
+                           'Bragason joue la princesse Zelda. Uli Latukefu a été cité pour '
+                           'Ganondorf et Dichen Lachman pour Impa. Le réalisateur est Wes Ball.'),
+                          ('p',
+                           'Quand sort le film The Legend of Zelda ? Il sort dans les cinémas du '
+                           'monde entier le 30 avril 2027, environ quatre mois après les images de '
+                           "premier aperçu d'aujourd'hui.")]},
+          'es': {'title': 'Primeras imágenes de la película de Zelda hoy: hora del Nintendo '
+                          'Direct, reparto y estreno en abril de 2027',
+                 'excerpt': 'Nintendo muestra hoy, 22 de diciembre de 2026, las primeras imágenes '
+                            'de su película de acción real de The Legend of Zelda en un Nintendo '
+                            'Direct dedicado a las 6:00 PT / 14:00 GMT, sin noticias de juegos, '
+                            'pero con una primera mirada real a Hyrule en la gran pantalla.',
+                 'seo_title': 'Nintendo Direct de la película de Zelda hoy: hora de las primeras '
+                              'imágenes, reparto y fecha de estreno | GoPlayNova',
+                 'seo_desc': 'Las primeras imágenes de la película de The Legend of Zelda se '
+                             'emiten hoy, 22 de diciembre de 2026, en un Nintendo Direct a las '
+                             '6:00 PT / 14:00 GMT. Reparto, director Wes Ball, estreno el 30 de '
+                             'abril de 2027 y juegos gratis online.',
+                 'body': [('p',
+                           'Hoy es el día en que Hyrule deja de ser un rumor y se convierte en un '
+                           'lugar que por fin se puede ver. Nintendo emite hoy, martes 22 de '
+                           'diciembre de 2026, un Nintendo Direct dedicado a su película de acción '
+                           'real de The Legend of Zelda, y la presentación promete las primeras '
+                           'imágenes del filme mostradas en público. Hasta ahora, los fans solo '
+                           'habían tenido anuncios de reparto, una fecha de estreno y un pequeño '
+                           'conjunto de fotografías fijas de los dos protagonistas. Las imágenes '
+                           'en movimiento son otra cosa por completo: revelan el tono, la escala, '
+                           'los trajes en acción y si un reino de fantasía construido a partir de '
+                           'cuarenta años de juegos puede sobrevivir al contacto con cámaras '
+                           'reales, paisajes reales y actores reales. Si te gustan los juegos de '
+                           'aventuras y los juegos gratis online con castillos, misiones y '
+                           'secretos ocultos, este es el gran acontecimiento de la semana en el '
+                           'mundo de los videojuegos.'),
+                          ('h2', '¿Cuándo es el Nintendo Direct de la película de Zelda?'),
+                          ('p',
+                           'El Direct empieza hoy, 22 de diciembre de 2026, a las 6:00 de la '
+                           'mañana, hora del Pacífico, que son las 9:00 de la mañana en la costa '
+                           'este de Estados Unidos, las 14:00 GMT en el Reino Unido, las 15:00 en '
+                           'París y en gran parte de Europa central, y las 23:00 en Japón. '
+                           'Nintendo anunció la emisión el 18 de diciembre, con el cocreador de la '
+                           'serie, Shigeru Miyamoto, presentándola en una publicación en la cuenta '
+                           'oficial japonesa de Nintendo, donde prometió mostrar el mundo de The '
+                           'Legend of Zelda cobrado vida como película de acción real con imágenes '
+                           'nunca vistas. La presentación se emite en los canales oficiales de '
+                           'YouTube de Nintendo y en su sitio web, así como en la aplicación para '
+                           'móviles Nintendo Today!, y verla no requiere consola, cuenta ni '
+                           'suscripción.'),
+                          ('p',
+                           'Hay un punto que Nintendo ha dejado inusualmente claro: no se incluirá '
+                           'información sobre juegos. No es una presentación encubierta de Switch '
+                           '2 ni habrá un anuncio de un nuevo juego de Zelda escondido al final. '
+                           'Toda la presentación gira en torno a la película. Esa honestidad se '
+                           'agradece, y también dice mucho de la seriedad con la que Nintendo '
+                           'trata este filme: tiene su propio escenario, su propio anuncio y su '
+                           'propio momento, cuatro meses antes de llegar a los cines.'),
+                          ('h2', '¿Qué mostrarán las primeras imágenes?'),
+                          ('p',
+                           'Nintendo no ha dicho cuánto durará la presentación ni si las imágenes '
+                           'serán un tráiler completo o un avance más corto de primer vistazo, así '
+                           'que quien prometa escenas concretas está adivinando. Lo confirmado son '
+                           'imágenes de la propia película, mostradas en público por primera vez. '
+                           'Antes de hoy, Nintendo solo había publicado fotografías fijas de '
+                           'Benjamin Evan Ainsworth como Link y de Bo Bragason como la princesa '
+                           'Zelda, además de un breve vistazo entre bastidores al rodaje. Un '
+                           'primer vistazo al estilo de los Direct de las películas de Mario de '
+                           'Nintendo podría mezclar unas palabras breves de Miyamoto y de los '
+                           'cineastas con las propias imágenes, pero las imágenes son la única '
+                           'parte que Nintendo ha prometido realmente.'),
+                          ('p',
+                           'Para los jugadores, las preguntas que esas imágenes pueden responder '
+                           'son las importantes. ¿Qué aspecto tendrá Hyrule, verde y abierto? ¿Se '
+                           'verá Link como un joven héroe silencioso y no como un protagonista de '
+                           'acción parlanchín? ¿Cómo se presentará Zelda: como gobernante, como '
+                           'erudita, como guerrera o como una mezcla de las versiones que los '
+                           'juegos han construido durante décadas? ¿Y cómo manejará la película el '
+                           'lenguaje visual que los jugadores conocen de memoria: la espada, el '
+                           'escudo, el castillo en el horizonte, la sensación de que todo un reino '
+                           'espera más allá de la siguiente colina? Un avance de dos minutos puede '
+                           'definir el tono aunque apenas revele nada de la trama.'),
+                          ('h2', '¿Quién protagoniza la película de The Legend of Zelda?'),
+                          ('p',
+                           'Benjamin Evan Ainsworth interpreta a Link y Bo Bragason a la princesa '
+                           'Zelda, un reparto que el propio Miyamoto anunció en julio de 2025, '
+                           'diciendo que tenía muchas ganas de ver a ambos en la gran pantalla. '
+                           'Desde entonces, las informaciones han señalado a Uli Latukefu como '
+                           'Ganondorf y a Dichen Lachman como Impa, completando el triángulo '
+                           'central de héroe, princesa y villano, además de la guardiana sheikah '
+                           'que ha velado por Zelda en tantos juegos. La película está dirigida '
+                           'por Wes Ball, conocido por la trilogía de El corredor del laberinto y '
+                           'por El reino del planeta de los simios, y se rodó en Nueva Zelanda, '
+                           'cuyas montañas, bosques y costas se han convertido en el paisaje '
+                           'habitual de la fantasía en pantalla.'),
+                          ('p',
+                           'Esa combinación importa. La obra reciente de Ball se basa en situar '
+                           'personajes creíbles dentro de mundos vastos y castigados por el clima, '
+                           'que es justo el equilibrio que necesita una película de Zelda: lo '
+                           'bastante íntima para que Link y Zelda parezcan personas, y lo bastante '
+                           'épica para que Hyrule parezca un reino que merece ser salvado. La '
+                           'implicación de la propia Nintendo, con Miyamoto encabezando '
+                           'públicamente los anuncios, también indica que no se trata de una '
+                           'licencia entregada y olvidada. Tras el enorme éxito de sus películas '
+                           'de Mario, Nintendo tiene claro que quiere convertir sus mundos de '
+                           'juego en mundos de cine en sus propios términos.'),
+                          ('h2', '¿Cuándo se estrena la película de Zelda?'),
+                          ('p',
+                           'The Legend of Zelda llega a los cines de todo el mundo el 30 de abril '
+                           'de 2027, algo más de cuatro meses después de las primeras imágenes de '
+                           'hoy, un intervalo de 129 días. La fecha se ha movido dos veces por el '
+                           'camino: al principio el filme estaba previsto para finales de marzo de '
+                           '2027, luego se retrasó al 7 de mayo de 2027, antes de adelantarse al '
+                           '30 de abril. Nintendo reveló el título sencillo, The Legend of Zelda, '
+                           'en su Direct del 40.º aniversario de Zelda el 8 de septiembre de 2026, '
+                           'un recordatorio de que la serie cumple cuarenta años este año y de que '
+                           'la película está pensada para coronar el aniversario en lugar de '
+                           'llegar después de él.'),
+                          ('p',
+                           'Mostrar las primeras imágenes solo unos cuatro meses antes del estreno '
+                           'es más tarde de lo que Nintendo hizo con Mario, y sugiere confianza: '
+                           'el estudio no necesita un año de tráileres para dar a conocer uno de '
+                           'los nombres más reconocibles de los videojuegos. También significa que '
+                           'la campaña llegará ahora rápidamente: carteles, un tráiler completo, '
+                           'productos derivados y la habitual oleada de especulaciones sobre la '
+                           'historia de qué juego, si es que adapta alguno, está llevando la '
+                           'película a la pantalla. Nintendo no ha anunciado una trama, y las '
+                           'imágenes de hoy pueden ser la primera pista real.'),
+                          ('h2', 'Por qué esto importa a los jugadores'),
+                          ('p',
+                           'Antes, las películas de videojuegos eran motivo de burla. Los últimos '
+                           'años han cambiado eso, y Zelda es, probablemente, la mayor prueba '
+                           'hasta ahora, porque exige algo más difícil que chistes y personajes '
+                           'reconocibles: una epopeya de fantasía sincera que funcione para '
+                           'quienes nunca han tenido un mando en las manos, honrando al mismo '
+                           'tiempo una serie famosa por el silencio, la exploración y el asombro. '
+                           'Si funciona, abrirá la puerta a toda una estantería de mundos de '
+                           'Nintendo en pantalla. Si tropieza, seguirá siendo uno de los estrenos '
+                           'de videojuegos más comentados de 2027. En cualquier caso, el Direct de '
+                           'hoy es donde la conversación empieza de verdad.'),
+                          ('p',
+                           'Mientras esperas a abril, el espíritu de la serie —explorar, resolver '
+                           'y descubrir secretos sala a sala— sigue vivo en aventuras más pequeñas '
+                           'que puedes jugar ahora mismo. Prueba los puzles de salas cerradas de '
+                           '{game:escape-room-mysteries|Escape Room Mysteries}, busca objetos '
+                           'ocultos en {game:hidden-treasure|Hidden Treasure}, desenreda los '
+                           'tableros de flechas de {game:arrow-escape|Arrow Escape} o investiga '
+                           'las piezas expuestas en {game:museum-of-secrets|Museum of Secrets}. '
+                           'Son juegos gratis online que funcionan en tu navegador sin descargas, '
+                           'y nuestra {articles|sección de artículos} sigue cada día las historias '
+                           'más importantes del mundo de los videojuegos.'),
+                          ('h2', 'Preguntas frecuentes sobre el Direct de la película de Zelda'),
+                          ('p',
+                           '¿Cuándo es el Nintendo Direct de la película de Zelda? Hoy, martes 22 '
+                           'de diciembre de 2026, a las 6:00 PT / 9:00 ET / 14:00 GMT / 15:00 CET '
+                           '/ 23:00 JST. Se emite en los canales oficiales de YouTube de Nintendo '
+                           'y en su sitio web, así como en la aplicación Nintendo Today!.'),
+                          ('p',
+                           '¿Anunciará el Direct un nuevo juego de Zelda? No. Nintendo ha dicho '
+                           'explícitamente que no se incluirá información sobre juegos en la '
+                           'presentación; todo gira en torno a la película de acción real y sus '
+                           'primeras imágenes.'),
+                          ('p',
+                           '¿Quién interpreta a Link y a Zelda? Benjamin Evan Ainsworth interpreta '
+                           'a Link y Bo Bragason a la princesa Zelda. Se ha informado de que Uli '
+                           'Latukefu será Ganondorf y Dichen Lachman, Impa. El director es Wes '
+                           'Ball.'),
+                          ('p',
+                           '¿Cuándo se estrena la película de The Legend of Zelda? Llega a los '
+                           'cines de todo el mundo el 30 de abril de 2027, unos cuatro meses '
+                           'después de las imágenes de primer vistazo de hoy.')]},
+          'pt': {'title': 'Primeiras Imagens do Filme de Zelda Hoje: Hora da Nintendo Direct, '
+                          'Elenco e Estreia em Abril de 2027',
+                 'excerpt': 'A Nintendo mostra hoje, 22 de dezembro de 2026, as primeiras imagens '
+                            'do seu filme de imagem real The Legend of Zelda, numa Nintendo Direct '
+                            'dedicada às 6h00 PT / 14h00 GMT — sem novidades sobre jogos, mas com '
+                            'o primeiro olhar a sério sobre Hyrule no grande ecrã.',
+                 'seo_title': 'Filme de Zelda na Nintendo Direct Hoje: Hora das Primeiras Imagens, '
+                              'Elenco e Estreia | GoPlayNova',
+                 'seo_desc': 'As primeiras imagens do filme The Legend of Zelda são hoje, 22 de '
+                             'dezembro de 2026, numa Nintendo Direct às 6h PT / 14h GMT. Elenco, o '
+                             'realizador Wes Ball, estreia a 30 de abril de 2027 e jogos grátis '
+                             'online.',
+                 'body': [('p',
+                           'Hoje é o dia em que Hyrule deixa de ser um rumor e passa a ser um '
+                           'lugar que se pode mesmo ver. A Nintendo transmite hoje, terça-feira, '
+                           '22 de dezembro de 2026, uma Nintendo Direct dedicada ao seu filme de '
+                           'imagem real The Legend of Zelda, e a apresentação promete as primeiras '
+                           'imagens do filme alguma vez mostradas em público. Até agora, os fãs '
+                           'tiveram anúncios de elenco, uma data de estreia e um pequeno conjunto '
+                           'de fotografias dos dois protagonistas. Imagens em movimento são outra '
+                           'coisa: revelam o tom, a escala, os figurinos em ação e se um reino de '
+                           'fantasia construído ao longo de quarenta anos de jogos consegue '
+                           'sobreviver ao contacto com câmaras reais, paisagens reais e atores '
+                           'reais. Se gosta de jogos de aventura e de jogos grátis online com '
+                           'castelos, missões e segredos escondidos, este é o evento de videojogos '
+                           'da semana.'),
+                          ('h2', 'Quando é a Nintendo Direct do filme de Zelda?'),
+                          ('p',
+                           'A Direct começa hoje, 22 de dezembro de 2026, às 6h00 da hora do '
+                           'Pacífico, o que corresponde às 9h00 da hora da costa leste dos Estados '
+                           'Unidos, às 14h00 GMT no Reino Unido, às 15h00 em Paris e na maior '
+                           'parte da Europa central e às 23h00 no Japão. A Nintendo anunciou a '
+                           'transmissão a 18 de dezembro, com o cocriador da série, Shigeru '
+                           'Miyamoto, a apresentá-la numa publicação na conta japonesa oficial da '
+                           'Nintendo, prometendo dar a conhecer o mundo de The Legend of Zelda '
+                           'ganho vida como filme de imagem real, com imagens nunca antes vistas. '
+                           'A apresentação é transmitida nos canais oficiais da Nintendo no '
+                           'YouTube e no seu site, bem como na aplicação para telemóvel Nintendo '
+                           'Today!, e para a ver não é preciso consola, conta nem subscrição.'),
+                          ('p',
+                           'Há um ponto que a Nintendo deixou invulgarmente claro: não haverá '
+                           'qualquer informação sobre jogos. Não é uma apresentação disfarçada da '
+                           'Switch 2 nem haverá um anúncio de um novo jogo de Zelda escondido no '
+                           'fim. Toda a apresentação é sobre o filme. Essa honestidade é '
+                           'refrescante e mostra também a seriedade com que a Nintendo trata esta '
+                           'produção: tem o seu próprio palco, o seu próprio anúncio e o seu '
+                           'próprio momento, quatro meses antes de chegar aos cinemas.'),
+                          ('h2', 'O que vão mostrar as primeiras imagens?'),
+                          ('p',
+                           'A Nintendo não disse quanto tempo vai durar a apresentação, nem se as '
+                           'imagens são um trailer completo ou um teaser mais curto de primeira '
+                           'apresentação, por isso quem prometer cenas concretas está a adivinhar. '
+                           'O que está confirmado são imagens do próprio filme, mostradas em '
+                           'público pela primeira vez. Antes de hoje, a Nintendo tinha divulgado '
+                           'apenas fotografias de Benjamin Evan Ainsworth como Link e de Bo '
+                           'Bragason como Princesa Zelda, além de um breve olhar aos bastidores do '
+                           'cenário. Uma primeira apresentação ao estilo das Directs dos filmes de '
+                           'Mario da Nintendo poderia, plausivelmente, misturar breves palavras de '
+                           'Miyamoto e dos cineastas com as imagens em si, mas as imagens são a '
+                           'única parte que a Nintendo prometeu de facto.'),
+                          ('p',
+                           'Para os jogadores, as perguntas a que as imagens podem responder são '
+                           'as importantes. Quão verde e aberto parece Hyrule? Link surge como um '
+                           'jovem herói silencioso, e não como um protagonista de ação falador? '
+                           'Como se apresenta Zelda: como governante, estudiosa, guerreira, ou uma '
+                           'mistura das versões que os jogos construíram ao longo de décadas? E '
+                           'como trata o filme a linguagem visual que os jogadores conhecem de '
+                           'cor: a espada, o escudo, o castelo no horizonte, a sensação de que um '
+                           'reino inteiro espera para lá da colina seguinte? Um teaser de dois '
+                           'minutos pode definir o tom, mesmo que revele quase nada do enredo.'),
+                          ('h2', 'Quem entra no filme The Legend of Zelda?'),
+                          ('p',
+                           'Benjamin Evan Ainsworth interpreta Link e Bo Bragason interpreta a '
+                           'Princesa Zelda, escolhas que o próprio Miyamoto anunciou em julho de '
+                           '2025, dizendo que estava muito ansioso por ver ambos no grande ecrã. '
+                           'Desde então, notícias têm apontado Uli Latukefu como Ganondorf e '
+                           'Dichen Lachman como Impa, completando o triângulo central de herói, '
+                           'princesa e vilão, mais a guardiã Sheikah que vigiou Zelda em tantos '
+                           'jogos. O filme é realizado por Wes Ball, conhecido pela trilogia Maze '
+                           'Runner e por Kingdom of the Planet of the Apes, e foi rodado na Nova '
+                           'Zelândia, cujas montanhas, florestas e costas se tornaram a paisagem '
+                           'por defeito da fantasia no ecrã.'),
+                          ('p',
+                           'Essa combinação importa. O trabalho recente de Ball assenta em colocar '
+                           'personagens credíveis dentro de mundos vastos e castigados pelo tempo, '
+                           'que é exatamente o equilíbrio de que um filme de Zelda precisa: '
+                           'intimidade suficiente para Link e Zelda parecerem pessoas, e escala '
+                           'épica suficiente para Hyrule parecer um reino que vale a pena salvar. '
+                           'O envolvimento da própria Nintendo, com Miyamoto a dar a cara pelos '
+                           'anúncios, também indica que não se trata de uma licença entregue e '
+                           'esquecida. Depois do sucesso enorme dos seus filmes de Mario, a '
+                           'Nintendo pretende claramente que os mundos dos seus jogos se tornem '
+                           'mundos de cinema nos seus próprios termos.'),
+                          ('h2', 'Quando estreia o filme de Zelda?'),
+                          ('p',
+                           'The Legend of Zelda estreia nos cinemas de todo o mundo a 30 de abril '
+                           'de 2027, pouco mais de quatro meses depois das primeiras imagens de '
+                           'hoje — um intervalo de 129 dias. A data mexeu duas vezes pelo caminho: '
+                           'o filme estava inicialmente previsto para o final de março de 2027, '
+                           'foi depois adiado para 7 de maio de 2027 e, por fim, antecipado para '
+                           '30 de abril. A Nintendo revelou o título simples, The Legend of Zelda, '
+                           'na sua Direct do 40.º Aniversário de Zelda, a 8 de setembro de 2026, '
+                           'um lembrete de que a série faz quarenta anos este ano e de que o filme '
+                           'está calendarizado para coroar o aniversário, e não para chegar depois '
+                           'dele.'),
+                          ('p',
+                           'Mostrar as primeiras imagens apenas cerca de quatro meses antes da '
+                           'estreia é mais tarde do que a Nintendo fez com Mario, e sugere '
+                           'confiança: o estúdio não precisa de um ano de trailers para criar '
+                           'notoriedade em torno de um dos nomes mais reconhecíveis dos '
+                           'videojogos. Significa também que o marketing vai agora avançar '
+                           'depressa: cartazes, um trailer completo, merchandising e a habitual '
+                           'vaga de especulação sobre qual a história de jogo, se alguma, que o '
+                           'filme adapta. A Nintendo não anunciou um enredo, e as imagens de hoje '
+                           'podem ser a primeira pista a sério.'),
+                          ('h2', 'Porque é que isto importa para os jogadores'),
+                          ('p',
+                           'Os filmes de videojogos costumavam ser motivo de piada. Os últimos '
+                           'anos mudaram isso, e Zelda é, discutivelmente, o maior teste até '
+                           'agora, porque pede algo mais difícil do que piadas e personagens '
+                           'reconhecíveis: um épico de fantasia sincero, que funcione para quem '
+                           'nunca pegou num comando e, ao mesmo tempo, honre uma série famosa pelo '
+                           'silêncio, pela exploração e pelo deslumbramento. Se resultar, abre a '
+                           'porta a toda uma prateleira de mundos da Nintendo no ecrã. Se '
+                           'tropeçar, será ainda assim um dos lançamentos de videojogos mais '
+                           'discutidos de 2027. Seja como for, a Direct de hoje é onde a conversa '
+                           'começa verdadeiramente.'),
+                          ('p',
+                           'Enquanto espera por abril, o espírito da série — explorar, resolver, '
+                           'descobrir segredos sala a sala — vive em aventuras mais pequenas que '
+                           'pode jogar já. Experimente os quebra-cabeças de sala fechada de '
+                           '{game:escape-room-mysteries|Escape Room Mysteries}, procure objetos '
+                           'escondidos em {game:hidden-treasure|Hidden Treasure}, desemaranhe os '
+                           'tabuleiros de setas de {game:arrow-escape|Arrow Escape} ou investigue '
+                           'as peças expostas em {game:museum-of-secrets|Museum of Secrets}. São '
+                           'jogos grátis online que correm no navegador sem descarregar nada, e a '
+                           'nossa {articles|secção de artigos} acompanha todos os dias as maiores '
+                           'histórias dos videojogos.'),
+                          ('h2', 'Perguntas frequentes sobre a Direct do filme de Zelda'),
+                          ('p',
+                           'Quando é a Nintendo Direct do filme de Zelda? Hoje, terça-feira, 22 de '
+                           'dezembro de 2026, às 6h00 PT / 9h00 ET / 14h00 GMT / 15h00 CET / 23h00 '
+                           'JST. É transmitida nos canais oficiais da Nintendo no YouTube e no seu '
+                           'site, bem como na aplicação Nintendo Today!.'),
+                          ('p',
+                           'A Direct vai anunciar um novo jogo de Zelda? Não. A Nintendo disse '
+                           'explicitamente que não será incluída qualquer informação sobre jogos '
+                           'na apresentação; é inteiramente sobre o filme de imagem real e as suas '
+                           'primeiras imagens.'),
+                          ('p',
+                           'Quem interpreta Link e Zelda? Benjamin Evan Ainsworth interpreta Link '
+                           'e Bo Bragason interpreta a Princesa Zelda. Uli Latukefu foi apontado '
+                           'como Ganondorf e Dichen Lachman como Impa. O realizador é Wes Ball.'),
+                          ('p',
+                           'Quando estreia o filme The Legend of Zelda? Estreia nos cinemas de '
+                           'todo o mundo a 30 de abril de 2027, cerca de quatro meses depois das '
+                           'imagens de primeira apresentação de hoje.')]}}},
+{'slug': 'ps-plus-extra-december-22-2026-lego-party-marvel-cosmic-tales-shire',
  'date': '2026-12-22',
  'hero': 'ps-plus-december-2026-party-cosmic-shire-art.webp',
  'hero_kind': 'generated',
