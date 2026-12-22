@@ -15,7 +15,775 @@
 # Body blocks: ("h2", text) / ("p", text). Inline internal links:
 #   {game:<slug>|<label>}  {cat:<slug>|<label>}  {articles|<label>}
 # Arabic copy is Fusha (owner order). No invented statistics or fake news.
-ARTICLES = [{'slug': 'zelda-movie-nintendo-direct-december-22-2026-first-footage',
+ARTICLES = [{'slug': 'minecraft-deep-freeze-update-december-2026-ice-caves-frostbite',
+ 'date': '2026-12-22',
+ 'hero': 'minecraft-deep-freeze-ice-cave-art.webp',
+ 'hero_kind': 'generated',
+ 'inline': 'minecraft-deep-freeze-ice-cave-photo.webp',
+ 'inline_kind': 'real',
+ 'inline_alt': {'en': 'Photograph inside a blue ice cave with smooth frozen walls and soft '
+                      'daylight filtering through the ice',
+                'ar': 'صورة من داخل كهف جليدي أزرق بجدران متجمدة ملساء وضوء نهار ناعم يتسلل عبر '
+                      'الجليد',
+                'fr': 'Photographie à l’intérieur d’une grotte de glace bleue aux parois gelées '
+                      'lisses, avec une douce lumière du jour filtrant à travers la glace',
+                'es': 'Fotografía del interior de una cueva de hielo azul con paredes heladas '
+                      'lisas y luz diurna suave filtrándose a través del hielo',
+                'pt': 'Fotografia do interior de uma caverna de gelo azul com paredes geladas '
+                      'lisas e luz do dia suave a filtrar-se através do gelo'},
+ 'related': ['crystal-kingdoms', 'escape-room-mysteries', 'block-nova', 'hidden-treasure'],
+ 'i18n': {'en': {'title': 'Minecraft Deep Freeze Update: Ice Caves, Frostbite Zombies and Freezing '
+                          'Potions',
+                 'excerpt': 'Minecraft Deep Freeze arrived on 8 December 2026 as the fourth and '
+                            'final game drop of the year, adding glowing ice caves beneath snowy '
+                            'biomes, a frozen zombie variant, throwable ice balls and a new '
+                            'Freezing effect.',
+                 'seo_title': 'Minecraft Deep Freeze Update: Ice Caves, Frostbite and Ice Balls | '
+                              'GoPlayNova',
+                 'seo_desc': 'Minecraft Deep Freeze launched 8 December 2026 for Java 26.4 and '
+                             'Bedrock 26.70 with ice caves, frostbite zombies, Freezing potions '
+                             'and new ice blocks, plus free online games.',
+                 'body': [('p',
+                           'Winter has moved underground in Minecraft. The Deep Freeze update was '
+                           'released on 8 December 2026 for Java Edition 26.4 and Bedrock Edition '
+                           '26.70, and it is described as the fourth and final game drop of 2026. '
+                           'Instead of adding another surface landscape to admire from a safe '
+                           'distance, Deep Freeze hides its biggest attraction below snowy and '
+                           'frozen biomes: a new ice caves biome filled with packed ice, calcite, '
+                           'glowing crystals, brittle floors and a frozen zombie variant that can '
+                           'slow you down, shorten your jumps and hurt you over time. Almost '
+                           'everything connects: the caves produce the danger, the danger drops '
+                           'the new weapon, and the weapon feeds a new potion. If you enjoy '
+                           'exploration, survival and free online games built around discovery, '
+                           'understand this drop before you start digging.'),
+                          ('h2', 'What is the Minecraft Deep Freeze update?'),
+                          ('p',
+                           'Deep Freeze is built around cold as a place, a monster and a status '
+                           'effect. The place is the ice caves biome, which generates under snowy '
+                           'and frozen biomes. The monster is the frostbite, a frozen zombie '
+                           'variant that appears in those caves and in cold surface biomes. The '
+                           'status effect is Freezing, which the frostbite can inflict in melee '
+                           'and which players can also bottle into potions using the new ice '
+                           'balls. Around that core sit new building blocks, including packed ice '
+                           'bricks, snow bricks and a full calcite block set, plus updated '
+                           'jukeboxes and jukebox playlists. Guides put the total at around 25 new '
+                           'blocks, so builders are not being left out while explorers chase the '
+                           'caves.'),
+                          ('h2', 'Inside the new ice caves biome'),
+                          ('p',
+                           'Ice caves generate beneath snowy and frozen biomes, and their look is '
+                           'distinct from an ordinary cave that simply happens to be cold. Packed '
+                           'ice and calcite shape the space, with ore pockets appearing in stone '
+                           'and deepslate, blue fog in the air, patches of snow and, notably, no '
+                           'glow lichen. That last absence changes the mood: the light here comes '
+                           'from the ice itself. Ice crystals glow, at light level 4 according to '
+                           'guides, so the caves are lit in small, cold points rather than by the '
+                           'familiar green spread of lichen. It sounds beautiful, and it is '
+                           'exactly the sort of beauty Minecraft likes to make dangerous.'),
+                          ('h3', 'Icicles, crevasses and brittle ice'),
+                          ('p',
+                           'The hazards are built into the scenery. Icicles hang from ceilings and '
+                           'can melt or fall in light, dealing damage when they drop, so standing '
+                           'underneath one while you admire the view is a poor plan. Crevasses are '
+                           'covered by brittle ice over water pools, turning what looks like a '
+                           'floor into a question. Brittle ice cracks and breaks when stood on, '
+                           'which makes crossing it a matter of timing and nerve; per guides, Silk '
+                           'Touch collects it, so prepared players can still take the material '
+                           'home. Strays and frostbites spawn in the caves, meaning the '
+                           'environment and its inhabitants are working against you at the same '
+                           'time.'),
+                          ('p',
+                           'The cave itself is part of the challenge: light can bring icicles '
+                           'down, weight can break the floor, and water waits under thin cover. '
+                           'Read the ceiling, floor and fog before moving, bring leather armour '
+                           'for the Freezing effect below, and plan your way back out.'),
+                          ('h2', 'Meet the frostbite, a frozen zombie variant'),
+                          ('p',
+                           'The frostbite is a frozen zombie variant found in ice caves and in '
+                           'cold biomes including snowy plains, ice spikes, snowy slopes, frozen '
+                           'and jagged peaks, and frozen rivers and oceans. Baby frostbites exist '
+                           'too, so the family is complete. In melee, a frostbite inflicts the new '
+                           'Freezing effect. Some frostbites throw ice balls and switch to melee '
+                           'when you get close, which keeps the fight from becoming a simple '
+                           'matter of keeping your distance. They walk on powder snow and brittle '
+                           'ice without sinking or breaking it, removing two tricks players might '
+                           'otherwise use against them, and they burn in sunlight. When killed, '
+                           'they drop rotten flesh and ice balls.'),
+                          ('h3', 'How frostbites are made, and unmade'),
+                          ('p',
+                           'Deep Freeze also gives the frostbite a place in Minecraft’s conversion '
+                           'rules. Zombies left in powder snow convert into frostbites, although '
+                           'leather armour prevents that conversion. Frostbites, in turn, convert '
+                           'back in water. Snow and water in a cold biome are therefore tools, '
+                           'traps and turning points, not just scenery.'),
+                          ('h2', 'The Freezing effect, ice balls and new potions'),
+                          ('p',
+                           'Freezing is the effect that ties the update together. It slows '
+                           'movement, lowers jump height and deals freezing damage over time, a '
+                           'combination that is especially nasty in caves where a short jump or a '
+                           'slow retreat can leave you on cracking ice or under falling icicles. '
+                           'Per guides, any leather armour piece stops Freezing damage, which '
+                           'gives an often-overlooked armour material a specific, valuable job. '
+                           'Going in with no leather at all means accepting the full bite of the '
+                           'effect.'),
+                          ('p',
+                           'Ice balls turn the frostbite’s weapon into your own. They are '
+                           'throwable, deal damage and knockback, and stack to 16. They also brew '
+                           'the Potion of Freezing from an Awkward Potion plus an ice ball, with '
+                           'splash and lingering versions and arrows of Freezing available from '
+                           'there. The advancement "What Goes Around Comes Around" rewards killing '
+                           'a frostbite with an ice ball, a neat piece of symmetry: the frozen '
+                           'zombie throws the cold at you, and the game dares you to throw it '
+                           'back. It is a genuinely new tool, not another colour of an old one.'),
+                          ('h2', 'New blocks and jukebox playlists for builders'),
+                          ('p',
+                           'Builders receive packed ice bricks and snow bricks, giving wintry '
+                           'construction proper brick forms instead of only smooth frozen '
+                           'surfaces, along with a full calcite block set that expands a material '
+                           'previously seen in limited roles. Guides say there are around 25 new '
+                           'blocks in total. Updated jukeboxes and jukebox playlists round out the '
+                           'drop on the home front, so a base can sound different as well as look '
+                           'different. It is the part of the update most likely to remain in daily '
+                           'use months later.'),
+                          ('h2', 'Finding Deep Freeze content in an existing world'),
+                          ('p',
+                           'Because ice caves generate in newly loaded chunks, an old world is not '
+                           'locked out of Deep Freeze, but it does ask you to travel. Head for '
+                           'snowy or frozen areas you have never visited, let fresh chunks '
+                           'generate, then explore beneath them; searching under a long-settled '
+                           'base is likely to disappoint. Pack leather armour and supplies for a '
+                           'long walk home, and remember frostbites also appear in cold surface '
+                           'biomes, so the journey may introduce the new mob before you find a '
+                           'cave.'),
+                          ('h2', 'Why Deep Freeze is worth your time'),
+                          ('p',
+                           'Deep Freeze works because its parts reinforce one another: pretty, '
+                           'treacherous caves, a mob that belongs in them, a Freezing effect that '
+                           'makes the cold personal, and ice balls to answer in kind. It rewards '
+                           'preparation without demanding a new way of playing. For smaller '
+                           'adventures, our free online games offer adventure games for '
+                           'exploration, puzzle games for careful thinking and action games for '
+                           'quick reactions, all without a download. Minecraft’s coldest corners '
+                           'have rarely looked this inviting, or this unsafe.'),
+                          ('h2', 'Frequently asked questions about Minecraft Deep Freeze'),
+                          ('p',
+                           'When was Minecraft Deep Freeze released? It was released on 8 December '
+                           '2026, as Java Edition 26.4 and Bedrock Edition 26.70, and it is the '
+                           'fourth and final game drop of 2026.'),
+                          ('p',
+                           'Where do ice caves generate? They generate under snowy and frozen '
+                           'biomes, in newly loaded chunks, so in an existing world you should '
+                           'explore cold areas you have not visited before.'),
+                          ('p',
+                           'What does the Freezing effect do? It slows movement, lowers jump '
+                           'height and deals freezing damage over time. Per guides, wearing any '
+                           'leather armour piece stops the Freezing damage.'),
+                          ('p',
+                           'What are ice balls used for? They can be thrown for damage and '
+                           'knockback, stack to 16, and brew the Potion of Freezing from an '
+                           'Awkward Potion, leading to splash and lingering potions and arrows of '
+                           'Freezing.')]},
+          'ar': {'title': 'تحديث Minecraft Deep Freeze: كهوف جليدية وزومبي متجمد وجرعات تجميد',
+                 'excerpt': 'وصل تحديث Minecraft Deep Freeze في 8 ديسمبر 2026 بوصفه الإصدار الرابع '
+                            'والأخير من إصدارات اللعبة هذا العام، مضيفا كهوفا جليدية متوهجة تحت '
+                            'المناطق الثلجية، ونوعا متجمدا من الزومبي، وكرات جليد قابلة للرمي، '
+                            'وتأثير تجميد جديدا.',
+                 'seo_title': 'تحديث Minecraft Deep Freeze: الكهوف الجليدية والزومبي المتجمد وكرات '
+                              'الجليد | GoPlayNova',
+                 'seo_desc': 'صدر تحديث Minecraft Deep Freeze في 8 ديسمبر 2026 لإصدار Java 26.4 '
+                             'وإصدار Bedrock 26.70 مع كهوف جليدية وزومبي متجمد وجرعات تجميد وكتل '
+                             'جليدية جديدة، إضافة إلى ألعاب أونلاين مجانية.',
+                 'body': [('p',
+                           'انتقل الشتاء في Minecraft إلى تحت الأرض. صدر تحديث Deep Freeze في 8 '
+                           'ديسمبر 2026 لإصدار Java 26.4 وإصدار Bedrock 26.70، ويوصف بأنه الإصدار '
+                           'الرابع والأخير من إصدارات اللعبة في عام 2026. وبدلا من إضافة منظر سطحي '
+                           'جديد يعجب به اللاعب من مسافة آمنة، يخفي Deep Freeze أكبر معالمه تحت '
+                           'المناطق الثلجية والمتجمدة: منطقة حيوية جديدة هي الكهوف الجليدية، مليئة '
+                           'بالجليد المضغوط والكالسيت والبلورات المتوهجة والأرضيات الهشة ونوع '
+                           'متجمد من الزومبي يستطيع إبطاء حركتك وتقصير قفزاتك وإيذاءك مع مرور '
+                           'الوقت. إنه تحديث مدمج ذو هوية واضحة، وكل عناصره تقريبا مترابطة: الكهوف '
+                           'تصنع الخطر، والخطر يسقط السلاح الجديد، والسلاح يغذي جرعة جديدة. إذا '
+                           'كنت تحب الاستكشاف والبقاء وألعاب أونلاين مجانية تقوم على الاكتشاف، '
+                           'فهذا إصدار يستحق أن تفهمه قبل أن تبدأ الحفر.'),
+                          ('h2', 'ما تحديث Minecraft Deep Freeze؟'),
+                          ('p',
+                           'يقوم Deep Freeze على البرد بوصفه مكانا ووحشا وتأثير حالة في آن واحد. '
+                           'المكان هو منطقة الكهوف الجليدية التي تتولد تحت المناطق الثلجية '
+                           'والمتجمدة. والوحش هو «قضمة الصقيع» (frostbite)، وهو نوع متجمد من '
+                           'الزومبي يظهر في تلك الكهوف وفي المناطق الباردة على السطح. أما تأثير '
+                           'الحالة فهو التجميد (Freezing)، الذي يستطيع هذا الوحش إلحاقه باللاعب في '
+                           'القتال القريب، ويستطيع اللاعب أيضا تعبئته في جرعات باستخدام كرات '
+                           'الجليد الجديدة. وحول هذا القلب توجد كتل بناء جديدة، منها طوب الجليد '
+                           'المضغوط وطوب الثلج ومجموعة كاملة من كتل الكالسيت، إضافة إلى صناديق '
+                           'موسيقى محدثة وقوائم تشغيل لها. وتقول الأدلة إن المجموع يقارب 25 كتلة '
+                           'جديدة، فلا يترك البناؤون خارج الاهتمام بينما يطارد المستكشفون الكهوف.'),
+                          ('h2', 'داخل منطقة الكهوف الجليدية الجديدة'),
+                          ('p',
+                           'تتولد الكهوف الجليدية تحت المناطق الثلجية والمتجمدة، ومظهرها مختلف عن '
+                           'كهف عادي صادف أن يكون باردا. يشكل الجليد المضغوط والكالسيت الفضاء، مع '
+                           'جيوب من الخام تظهر في الحجر وحجر الأعماق، وضباب أزرق في الهواء، ورقع '
+                           'من الثلج، ومن اللافت غياب الأشنة المتوهجة. هذا الغياب يغير المزاج: '
+                           'فالضوء هنا يأتي من الجليد نفسه. تتوهج بلورات الجليد، بمستوى إضاءة 4 '
+                           'وفق الأدلة، فتضاء الكهوف بنقاط صغيرة باردة لا بالانتشار الأخضر المألوف '
+                           'للأشنة. يبدو ذلك جميلا، وهو بالضبط نوع الجمال الذي تحب Minecraft أن '
+                           'تجعله خطيرا.'),
+                          ('h3', 'رقائق جليدية وشقوق وجليد هش'),
+                          ('p',
+                           'الأخطار مبنية في المشهد نفسه. تتدلى الرقائق الجليدية من الأسقف، ويمكن '
+                           'أن تذوب أو تسقط في الضوء ملحقة الضرر عند سقوطها، فالوقوف تحت إحداها '
+                           'وأنت تعجب بالمنظر خطة سيئة. وتغطي الشقوق طبقة من الجليد الهش فوق برك '
+                           'ماء، فتحول ما يبدو أرضية إلى سؤال. يتشقق الجليد الهش وينكسر عند الوقوف '
+                           'عليه، فيصبح عبوره مسألة توقيت وجرأة؛ ووفق الأدلة، تجمعه أداة بلمسة '
+                           'الحرير (Silk Touch)، فيستطيع اللاعب المستعد أن يأخذ المادة إلى بيته. '
+                           'ويظهر في الكهوف الشاردون (strays) ووحوش قضمة الصقيع، ما يعني أن البيئة '
+                           'وسكانها يعملان ضدك في الوقت نفسه.'),
+                          ('p',
+                           'الكهف نفسه جزء من التحدي: الضوء قد يسقط الرقائق، والوزن قد يكسر '
+                           'الأرضية، والماء ينتظر تحت غطاء رقيق. اقرأ السقف والأرضية والضباب قبل '
+                           'التحرك، واحمل درعا جلديا لتأثير التجميد أدناه، وخطط لطريق عودتك.'),
+                          ('h2', 'تعرف على قضمة الصقيع، نوع الزومبي المتجمد'),
+                          ('p',
+                           'قضمة الصقيع نوع متجمد من الزومبي يوجد في الكهوف الجليدية وفي المناطق '
+                           'الباردة، ومنها السهول الثلجية ومسامير الجليد والمنحدرات الثلجية والقمم '
+                           'المتجمدة والمسننة والأنهار والمحيطات المتجمدة. وتوجد أيضا صغار من هذا '
+                           'الوحش، فتكتمل العائلة. في القتال القريب يلحق الوحش تأثير التجميد '
+                           'الجديد. وبعض هذه الوحوش يرمي كرات الجليد ثم يتحول إلى القتال القريب '
+                           'عندما تقترب، فلا يصبح القتال مجرد حفاظ على المسافة. وهي تمشي على الثلج '
+                           'المسحوق والجليد الهش من دون أن تغوص أو تكسره، فتزيل حيلتين قد '
+                           'يستعملهما اللاعب ضدها، وتحترق في ضوء الشمس. وعند قتلها تسقط لحما فاسدا '
+                           'وكرات جليد.'),
+                          ('h3', 'كيف تصنع وحوش قضمة الصقيع وكيف تزول صفتها'),
+                          ('p',
+                           'يمنح Deep Freeze هذا الوحش أيضا مكانا في قواعد التحول في Minecraft. '
+                           'فالزومبي الذي يترك في الثلج المسحوق يتحول إلى قضمة صقيع، وإن كان الدرع '
+                           'الجلدي يمنع ذلك التحول. وفي المقابل، تتحول وحوش قضمة الصقيع عائدة إلى '
+                           'حالتها في الماء. فالثلج والماء في منطقة باردة أدوات وفخاخ ونقاط تحول، '
+                           'لا مجرد مشهد.'),
+                          ('h2', 'تأثير التجميد وكرات الجليد والجرعات الجديدة'),
+                          ('p',
+                           'التجميد هو التأثير الذي يربط التحديث بعضه ببعض. فهو يبطئ الحركة ويخفض '
+                           'ارتفاع القفز ويلحق ضرر تجميد مع مرور الوقت، وهو مزيج مؤذ خصوصا في كهوف '
+                           'قد يتركك فيها قفز قصير أو تراجع بطيء على جليد متشقق أو تحت رقائق '
+                           'ساقطة. ووفق الأدلة، توقف أي قطعة درع جلدية ضرر التجميد، ما يمنح مادة '
+                           'دروع كثيرا ما تغفل وظيفة محددة قيمة. ولا تحتاج، وفق تلك الإرشادات، إلى '
+                           'ارتداء الجلد كاملا للاستفادة، لكن دخول الكهوف من دون أي جلد يعني قبول '
+                           'عضّة التأثير كاملة.'),
+                          ('p',
+                           'وتحول كرات الجليد سلاح الوحش إلى سلاحك. فهي قابلة للرمي، وتلحق الضرر '
+                           'والدفع إلى الخلف، وتتكدس حتى 16. كما تصنع منها جرعة التجميد من جرعة '
+                           'محرجة (Awkward Potion) مضافا إليها كرة جليد، ومن هناك تتاح النسخ '
+                           'الرشاشة والمستمرة وأسهم التجميد. ويكافئ إنجاز «ما يذهب يعود» (What '
+                           'Goes Around Comes Around) قتل وحش قضمة صقيع بكرة جليد، في تناظر لطيف: '
+                           'الزومبي المتجمد يرمي البرد عليك، واللعبة تتحداك أن ترده إليه. وللاعبين '
+                           'الذين يحبون تجهيز ترسانة قبل رحلة، يضيف Deep Freeze أداة جديدة حقا لا '
+                           'لونا آخر من أداة قديمة.'),
+                          ('h2', 'كتل جديدة وقوائم تشغيل لصناديق الموسيقى للبنائين'),
+                          ('p',
+                           'يتلقى البناؤون طوب الجليد المضغوط وطوب الثلج، فيمنحان البناء الشتوي '
+                           'أشكال طوب حقيقية لا أسطحا متجمدة ملساء فقط، إلى جانب مجموعة كاملة من '
+                           'كتل الكالسيت توسع مادة شوهدت سابقا في أدوار محدودة. وتقول الأدلة إن '
+                           'هناك نحو 25 كتلة جديدة في المجموع. وتكمل صناديق الموسيقى المحدثة '
+                           'وقوائم تشغيلها الإصدار في الجبهة المنزلية، فيستطيع المقر أن يختلف صوتا '
+                           'كما يختلف مظهرا. وهو جزء التحديث الأرجح أن يبقى في الاستعمال اليومي '
+                           'بعد أشهر.'),
+                          ('h2', 'العثور على محتوى Deep Freeze في عالم موجود'),
+                          ('p',
+                           'السؤال العملي للاعبين العائدين هو: أين يبحثون؟ ولأن الكهوف الجليدية '
+                           'تتولد في المقاطع المحملة حديثا، فإن العالم القديم ليس محروما من Deep '
+                           'Freeze، لكنه يطلب منك السفر. اتجه إلى مناطق ثلجية أو متجمدة لم تزرها '
+                           'قط، ودع مقاطع جديدة تتولد، ثم استكشف تحتها. أما البحث تحت قاعدة مستقرة '
+                           'منذ زمن فالأرجح أن يخيب، لأن تلك المقاطع أنشئت قبل التحديث. عامل '
+                           'الرحلة بوصفها بعثة: احمل درعا جلديا للحماية من التجميد، وخذ مؤنا لطريق '
+                           'عودة طويل، وتذكر أن وحوش قضمة الصقيع تظهر أيضا في المناطق الباردة على '
+                           'السطح، فقد تعرفك الرحلة نفسها إلى الوحش الجديد قبل أن تجد مدخل كهف '
+                           'أصلا.'),
+                          ('h2', 'لماذا يستحق Deep Freeze وقتك؟'),
+                          ('p',
+                           'ينجح Deep Freeze لأن أجزاءه يعزز بعضها بعضا. الكهوف جميلة وغادرة، '
+                           'والوحش ينتمي إليها، وتأثير التجميد يجعل البرد شخصيا، وكرات الجليد تتيح '
+                           'لك الرد بالمثل. إنه يكافئ الاستعداد من دون أن يطالب بطريقة جديدة للعب '
+                           'اللعبة كلها. وإذا ألهمتك البعثة ذوقا لمغامرات أصغر، فإن ألعاب أونلاين '
+                           'مجانية لدينا تغطي متعا مشابهة في صورة بحجم المتصفح: ألعاب مغامرات '
+                           'للاستكشاف، وألعاب ألغاز للتفكير الحذر، وألعاب حركة لردود الفعل '
+                           'السريعة، وكلها قابلة للعب من دون تنزيل. لكن Minecraft تبقى الحدث '
+                           'الرئيسي هنا، ونادرا ما بدت أركانها الأبرد بهذه الدعوة، أو بهذا القدر '
+                           'من انعدام الأمان.'),
+                          ('h2', 'أسئلة شائعة عن Minecraft Deep Freeze'),
+                          ('p',
+                           'متى صدر تحديث Minecraft Deep Freeze؟ صدر في 8 ديسمبر 2026، بوصفه إصدار '
+                           'Java 26.4 وإصدار Bedrock 26.70، وهو الإصدار الرابع والأخير من إصدارات '
+                           'اللعبة في عام 2026.'),
+                          ('p',
+                           'أين تتولد الكهوف الجليدية؟ تتولد تحت المناطق الثلجية والمتجمدة، في '
+                           'المقاطع المحملة حديثا، ولذلك ينبغي في عالم موجود أن تستكشف مناطق باردة '
+                           'لم تزرها من قبل.'),
+                          ('p',
+                           'ماذا يفعل تأثير التجميد؟ يبطئ الحركة ويخفض ارتفاع القفز ويلحق ضرر '
+                           'تجميد مع مرور الوقت. ووفق الأدلة، يوقف ارتداء أي قطعة درع جلدية ضرر '
+                           'التجميد.'),
+                          ('p',
+                           'ما استعمالات كرات الجليد؟ يمكن رميها لإلحاق الضرر والدفع، وتتكدس حتى '
+                           '16، وتصنع منها جرعة التجميد من جرعة محرجة، بما يقود إلى جرعات رشاشة '
+                           'ومستمرة وأسهم تجميد.')]},
+          'fr': {'title': 'Minecraft Deep Freeze : grottes de glace, zombie gelé et effet Gel en '
+                          'décembre 2026',
+                 'excerpt': 'Minecraft Deep Freeze est sorti le 8 décembre 2026 avec des grottes '
+                            "de glace sous les biomes enneigés, un nouveau zombie gelé, l'effet "
+                            'Gel, des boules de glace et de nouveaux blocs de construction pour '
+                            'Java 26.4 et Bedrock 26.70.',
+                 'seo_title': 'Minecraft Deep Freeze : grottes de glace, zombie gelé, effet Gel et '
+                              'nouveautés | GoPlayNova',
+                 'seo_desc': 'Minecraft Deep Freeze est sorti le 8 décembre 2026 : grottes de '
+                             'glace, zombie gelé, effet Gel, boules de glace, potions et nouveaux '
+                             'blocs. Guide complet et jeux en ligne gratuits.',
+                 'body': [('p',
+                           'Deep Freeze, sorti le 8 décembre 2026, est le quatrième et dernier « '
+                           "game drop » de l'année, disponible en Java Edition 26.4 et Bedrock "
+                           "Edition 26.70. Au lieu d'ajouter seulement quelques blocs décoratifs, "
+                           'cette mise à jour donne aux biomes froids un véritable monde '
+                           'souterrain : des grottes de glace cachées sous la neige, un nouveau '
+                           'zombie adapté au gel, un effet de statut qui ralentit vos déplacements '
+                           'et des matériaux de construction pensés pour les bases hivernales. Si '
+                           'vous aimez explorer, construire et survivre, ou simplement découvrir '
+                           "des jeux en ligne gratuits entre deux sessions, voici tout ce qu'il "
+                           'faut savoir avant de descendre dans le froid.'),
+                          ('h2', "Qu'est-ce que la mise à jour Minecraft Deep Freeze ?"),
+                          ('p',
+                           'Deep Freeze est le quatrième et dernier drop de 2026. Il est sorti le '
+                           '8 décembre 2026, en version 26.4 pour Java Edition et 26.70 pour '
+                           'Bedrock Edition. Le thème est cohérent du début à la fin : le froid '
+                           "n'est plus seulement un décor de surface avec de la neige et des lacs "
+                           'gelés, il devient un environnement complet, avec son biome, ses '
+                           'dangers, son monstre, son effet de statut, ses objets à lancer et ses '
+                           'blocs.'),
+                          ('h2', 'Les grottes de glace : un nouveau biome sous la neige'),
+                          ('p',
+                           'Les grottes de glace se génèrent sous les biomes enneigés et gelés. '
+                           'Leur aspect est immédiatement reconnaissable : de la glace compacte et '
+                           "de la calcite forment les parois, une brume bleue flotte dans l'air et "
+                           "des plaques de neige parsèment le sol. Contrairement à d'autres "
+                           "grottes, on n'y trouve pas de lichen lumineux ; la lumière vient "
+                           "d'ailleurs, notamment des cristaux de glace qui brillent dans "
+                           "l'obscurité. Selon les guides, ces cristaux émettent un niveau de "
+                           'lumière de 4, juste assez pour signaler leur présence sans rendre la '
+                           'grotte confortable.'),
+                          ('p',
+                           'Des poches de minerai apparaissent dans la pierre et la pierre des '
+                           'abîmes, ce qui récompense les joueurs qui descendent avec une pioche '
+                           'et prennent le temps de fouiller les parois. Mais la grotte est '
+                           'habitée : des égarés et des zombies gelés y apparaissent, et le '
+                           'terrain lui-même peut vous trahir.'),
+                          ('h3', 'Glaçons, crevasses et glace fragile : les dangers du terrain'),
+                          ('p',
+                           'Trois dangers rendent la progression délicate. Des glaçons pendent aux '
+                           'plafonds ; exposés à la lumière, ils peuvent fondre, tomber et '
+                           'infliger des dégâts, donc éclairer une grotte sans regarder au-dessus '
+                           "de sa tête n'est pas sans risque. Des crevasses sont recouvertes de "
+                           "glace fragile au-dessus de bassins d'eau : ce qui semble être un sol "
+                           'solide peut en réalité cacher une chute. Enfin, la glace fragile se '
+                           "fissure et se brise lorsque l'on se tient dessus. Selon les guides, un "
+                           'outil enchanté avec Toucher de soie permet de la récolter.'),
+                          ('h2', 'Le zombie gelé, nouveau monstre des biomes froids'),
+                          ('p',
+                           'Le frostbite est une variante gelée du zombie. On le rencontre dans '
+                           'les grottes de glace, mais aussi en surface dans les biomes froids : '
+                           'plaines enneigées, pics de glace, pentes enneigées, pics gelés et pics '
+                           'déchiquetés, ainsi que les rivières et océans gelés. Il existe même '
+                           'des bébés zombies gelés, ce qui promet des rencontres aussi rapides '
+                           'que désagréables. Comme les autres morts-vivants de ce type, il brûle '
+                           'à la lumière du soleil, donc la nuit et les profondeurs restent ses '
+                           'moments de prédilection.'),
+                          ('p',
+                           'Au corps à corps, ses coups infligent le nouvel effet Gel. Certains '
+                           'zombies gelés lancent des boules de glace à distance, puis passent au '
+                           'corps à corps lorsque vous vous approchez. Le terrain froid ne le '
+                           'ralentit pas : il marche sur la neige poudreuse et sur la glace '
+                           "fragile sans s'y enfoncer ni la briser, alors que vous, vous pouvez "
+                           'vous enfoncer ou passer à travers. Une fois vaincu, il laisse tomber '
+                           'de la chair putréfiée et des boules de glace, ce qui relie directement '
+                           'le monstre au nouvel arsenal de la mise à jour.'),
+                          ('h3', 'Conversions : neige poudreuse, armure en cuir et eau'),
+                          ('p',
+                           'Un zombie laissé dans la neige poudreuse se transforme en zombie gelé, '
+                           "sauf si une armure en cuir empêche cette conversion. À l'inverse, un "
+                           "zombie gelé plongé dans l'eau redevient un zombie ordinaire."),
+                          ('h2', "L'effet Gel, les boules de glace et les potions"),
+                          ('p',
+                           "L'effet Gel est la signature de Deep Freeze. Il ralentit vos "
+                           'déplacements, réduit la hauteur de vos sauts et inflige des dégâts de '
+                           "gel au fil du temps. Selon un guide, porter ne serait-ce qu'une pièce "
+                           "d'armure en cuir arrête les dégâts de l'effet Gel, ce qui donne enfin "
+                           "à l'équipement en cuir un rôle défensif précis dans les régions "
+                           'froides.'),
+                          ('p',
+                           "Les boules de glace sont l'arme à distance de la mise à jour. On peut "
+                           'les lancer pour infliger des dégâts et repousser la cible, et elles '
+                           "s'empilent par 16 dans l'inventaire. Elles servent aussi en alchimie : "
+                           'une potion étrange combinée à une boule de glace donne une potion de '
+                           "Gel, déclinable en potion jetable et persistante, ainsi qu'en flèches "
+                           "de Gel. Le jeu récompense même l'ironie avec le succès « What Goes "
+                           'Around Comes Around », obtenu en tuant un zombie gelé avec une boule '
+                           'de glace.'),
+                          ('h2', 'Nouveaux blocs de construction et juke-boxes'),
+                          ('p',
+                           'Les constructeurs ne sont pas oubliés. Deep Freeze ajoute des briques '
+                           'de glace compacte, des briques de neige et un ensemble complet de '
+                           'blocs de calcite. Selon les guides, la mise à jour compte environ 25 '
+                           "nouveaux blocs. La mise à jour touche aussi à la musique d'ambiance de "
+                           'vos bases : les juke-boxes sont mis à jour et des listes de lecture '
+                           'pour juke-box font leur apparition.'),
+                          ('h2', 'Faut-il créer un nouveau monde pour Deep Freeze ?'),
+                          ('p',
+                           "Non, et c'est une bonne nouvelle pour les mondes anciens. Les grottes "
+                           'de glace se génèrent dans les tronçons nouvellement chargés, donc il '
+                           "suffit d'explorer des zones froides que vous n'avez jamais visitées "
+                           'pour les découvrir. En revanche, retourner dans une plaine enneigée '
+                           'déjà explorée de fond en comble ne fera pas apparaître de grotte sous '
+                           'vos pieds.'),
+                          ('p',
+                           "Emportez au moins une pièce d'armure en cuir contre les dégâts de Gel, "
+                           'surveillez les plafonds avant de poser des torches sous les glaçons, '
+                           "et ne courez pas sur une surface de glace fragile au-dessus d'une "
+                           "crevasse. Et si l'attente entre deux expéditions vous semble longue, "
+                           "GoPlayNova propose des jeux en ligne gratuits d'aventure, de puzzle et "
+                           "de survie pour garder l'esprit d'exploration sans installation."),
+                          ('h2', 'Questions fréquentes sur Minecraft Deep Freeze'),
+                          ('h3',
+                           'Quand Minecraft Deep Freeze est-il sorti et sur quelles versions ?'),
+                          ('p',
+                           "Deep Freeze est sorti le 8 décembre 2026. Il s'agit de Java Edition "
+                           "26.4 et de Bedrock Edition 26.70, et c'est le quatrième et dernier "
+                           "game drop de l'année 2026."),
+                          ('h3', 'Où trouver les grottes de glace et les zombies gelés ?'),
+                          ('p',
+                           'Les grottes de glace se génèrent sous les biomes enneigés et gelés, '
+                           'dans les tronçons nouvellement chargés de votre monde. Les zombies '
+                           'gelés apparaissent dans ces grottes ainsi que dans les biomes froids '
+                           'de surface, comme les plaines enneigées, les pics de glace, les pentes '
+                           'enneigées, les pics gelés ou déchiquetés et les rivières et océans '
+                           'gelés.'),
+                          ('h3', "Comment se protéger de l'effet Gel ?"),
+                          ('p',
+                           "L'effet Gel ralentit vos déplacements, réduit vos sauts et inflige des "
+                           'dégâts au fil du temps. Selon un guide, porter au moins une pièce '
+                           "d'armure en cuir arrête les dégâts de Gel, donc gardez un élément en "
+                           "cuir sur vous avant d'affronter les zombies gelés."),
+                          ('h3', 'À quoi servent les boules de glace ?'),
+                          ('p',
+                           'Les boules de glace se lancent pour infliger des dégâts et repousser '
+                           "les cibles, s'empilent par 16 et se récupèrent sur les zombies gelés. "
+                           'Combinées à une potion étrange, elles permettent de préparer une '
+                           'potion de Gel, déclinable en versions jetable et persistante et en '
+                           'flèches de Gel.'),
+                          ('h2', "Notre avis : un drop d'hiver cohérent"),
+                          ('p',
+                           'Deep Freeze réussit parce que tout se tient : un biome, son monstre, '
+                           'son effet, ses objets et ses blocs racontent la même histoire de '
+                           'froid. Mettez à jour votre jeu, partez vers des terres froides '
+                           'inexplorées, et entre deux descentes, retrouvez nos jeux en ligne '
+                           "gratuits sur GoPlayNova pour prolonger l'aventure.")]},
+          'es': {'title': 'Minecraft Deep Freeze: cuevas de hielo, zombi congelado y efecto '
+                          'Congelación en diciembre de 2026',
+                 'excerpt': 'Minecraft Deep Freeze llegó el 8 de diciembre de 2026 con cuevas de '
+                            'hielo bajo los biomas nevados, un nuevo zombi congelado, el efecto '
+                            'Congelación, bolas de hielo y nuevos bloques para Java 26.4 y Bedrock '
+                            '26.70.',
+                 'seo_title': 'Minecraft Deep Freeze: cuevas de hielo, zombi congelado, efecto '
+                              'Congelación y novedades | GoPlayNova',
+                 'seo_desc': 'Minecraft Deep Freeze llegó el 8 de diciembre de 2026: cuevas de '
+                             'hielo, zombi congelado, efecto Congelación, bolas de hielo, pociones '
+                             'y nuevos bloques. Guía completa y juegos gratis online.',
+                 'body': [('p',
+                           'Deep Freeze, publicado el 8 de diciembre de 2026, es el cuarto y '
+                           'último «game drop» del año, disponible en Java Edition 26.4 y Bedrock '
+                           'Edition 26.70. En lugar de añadir solo unos bloques decorativos, esta '
+                           'actualización da a los biomas fríos un mundo subterráneo de verdad: '
+                           'cuevas de hielo escondidas bajo la nieve, un nuevo zombi adaptado al '
+                           'frío, un efecto de estado que frena tus movimientos y materiales de '
+                           'construcción pensados para bases invernales. Si te gusta explorar, '
+                           'construir y sobrevivir, o simplemente descubrir juegos gratis online '
+                           'entre sesión y sesión, esto es todo lo que debes saber antes de bajar '
+                           'al frío.'),
+                          ('h2', '¿Qué es la actualización Minecraft Deep Freeze?'),
+                          ('p',
+                           'Deep Freeze es el cuarto y último drop de 2026. Se publicó el 8 de '
+                           'diciembre de 2026, en la versión 26.4 para Java Edition y la 26.70 '
+                           'para Bedrock Edition. El tema es coherente de principio a fin: el frío '
+                           'deja de ser solo un decorado de superficie con nieve y lagos helados y '
+                           'se convierte en un entorno completo, con su bioma, sus peligros, su '
+                           'monstruo, su efecto de estado, sus objetos arrojadizos y sus bloques.'),
+                          ('h2', 'Las cuevas de hielo: un nuevo bioma bajo la nieve'),
+                          ('p',
+                           'Las cuevas de hielo se generan bajo los biomas nevados y helados. Su '
+                           'aspecto se reconoce al instante: hielo compacto y calcita forman las '
+                           'paredes, una niebla azul flota en el aire y manchas de nieve salpican '
+                           'el suelo. A diferencia de otras cuevas, no hay liquen luminoso; la luz '
+                           'viene de otra parte, en especial de los cristales de hielo que brillan '
+                           'en la oscuridad. Según las guías, estos cristales emiten un nivel de '
+                           'luz de 4, justo lo suficiente para señalar su presencia sin hacer que '
+                           'la cueva resulte cómoda.'),
+                          ('p',
+                           'Aparecen vetas de mineral en la piedra y en la pizarra profunda, lo '
+                           'que recompensa a los jugadores que bajan con un pico y se toman el '
+                           'tiempo de revisar las paredes. Pero la cueva está habitada: en ella '
+                           'aparecen errantes y zombis congelados, y el propio terreno puede '
+                           'traicionarte.'),
+                          ('h3', 'Carámbanos, grietas y hielo frágil: los peligros del terreno'),
+                          ('p',
+                           'Tres peligros hacen delicado el avance. De los techos cuelgan '
+                           'carámbanos; expuestos a la luz, pueden derretirse, caer y causar daño, '
+                           'así que iluminar una cueva sin mirar por encima de tu cabeza no es '
+                           'nada seguro. Hay grietas cubiertas por hielo frágil sobre pozas de '
+                           'agua: lo que parece suelo firme puede esconder en realidad una caída. '
+                           'Por último, el hielo frágil se agrieta y se rompe cuando te quedas de '
+                           'pie sobre él. Según las guías, una herramienta con Toque de seda '
+                           'permite recogerlo.'),
+                          ('h2', 'El zombi congelado, nuevo monstruo de los biomas fríos'),
+                          ('p',
+                           'El frostbite es una variante congelada del zombi. Se le encuentra en '
+                           'las cuevas de hielo, pero también en la superficie en los biomas '
+                           'fríos: llanuras nevadas, picos de hielo, laderas nevadas, picos '
+                           'helados y picos escarpados, además de ríos y océanos helados. Incluso '
+                           'existen zombis congelados bebé, lo que promete encuentros tan rápidos '
+                           'como desagradables. Como otros no muertos de este tipo, arde a la luz '
+                           'del sol, así que la noche y las profundidades siguen siendo sus '
+                           'momentos favoritos.'),
+                          ('p',
+                           'En cuerpo a cuerpo, sus golpes infligen el nuevo efecto Congelación. '
+                           'Algunos zombis congelados lanzan bolas de hielo a distancia y luego '
+                           'pasan al cuerpo a cuerpo cuando te acercas. El terreno frío no lo '
+                           'frena: camina sobre la nieve en polvo y sobre el hielo frágil sin '
+                           'hundirse ni romperlo, mientras que tú sí puedes hundirte o '
+                           'atravesarlo. Al derrotarlo, suelta carne podrida y bolas de hielo, lo '
+                           'que conecta directamente al monstruo con el nuevo arsenal de la '
+                           'actualización.'),
+                          ('h3', 'Conversiones: nieve en polvo, armadura de cuero y agua'),
+                          ('p',
+                           'Un zombi dejado en la nieve en polvo se transforma en zombi congelado, '
+                           'salvo si una armadura de cuero impide esa conversión. Al contrario, un '
+                           'zombi congelado metido en el agua vuelve a ser un zombi normal.'),
+                          ('h2', 'El efecto Congelación, las bolas de hielo y las pociones'),
+                          ('p',
+                           'El efecto Congelación es la firma de Deep Freeze. Ralentiza tus '
+                           'movimientos, reduce la altura de tus saltos e inflige daño por '
+                           'congelación con el paso del tiempo. Según una guía, llevar aunque sea '
+                           'una pieza de armadura de cuero detiene el daño del efecto Congelación, '
+                           'lo que por fin da al equipo de cuero un papel defensivo concreto en '
+                           'las regiones frías.'),
+                          ('p',
+                           'Las bolas de hielo son el arma a distancia de la actualización. Se '
+                           'pueden lanzar para causar daño y empujar al objetivo, y se apilan de '
+                           '16 en 16 en el inventario. También sirven en alquimia: una poción rara '
+                           'combinada con una bola de hielo da una poción de Congelación, con '
+                           'variantes arrojadiza y persistente, además de flechas de Congelación. '
+                           'El juego incluso premia la ironía con el logro «What Goes Around Comes '
+                           'Around», que se obtiene matando a un zombi congelado con una bola de '
+                           'hielo.'),
+                          ('h2', 'Nuevos bloques de construcción y gramolas'),
+                          ('p',
+                           'Los constructores no quedan olvidados. Deep Freeze añade ladrillos de '
+                           'hielo compacto, ladrillos de nieve y un conjunto completo de bloques '
+                           'de calcita. Según las guías, la actualización suma unos 25 bloques '
+                           'nuevos. La actualización también toca la música de ambiente de tus '
+                           'bases: las gramolas se actualizan y aparecen listas de reproducción '
+                           'para gramola.'),
+                          ('h2', '¿Hace falta crear un mundo nuevo para Deep Freeze?'),
+                          ('p',
+                           'No, y es una buena noticia para los mundos antiguos. Las cuevas de '
+                           'hielo se generan en los fragmentos recién cargados, así que basta con '
+                           'explorar zonas frías que nunca hayas visitado para descubrirlas. En '
+                           'cambio, volver a una llanura nevada ya explorada de arriba abajo no '
+                           'hará aparecer una cueva bajo tus pies.'),
+                          ('p',
+                           'Lleva al menos una pieza de armadura de cuero contra el daño por '
+                           'Congelación, vigila los techos antes de colocar antorchas bajo los '
+                           'carámbanos y no corras sobre una superficie de hielo frágil encima de '
+                           'una grieta. Y si la espera entre expedición y expedición se te hace '
+                           'larga, GoPlayNova ofrece juegos gratis online de aventura, puzles y '
+                           'supervivencia para mantener el espíritu explorador sin instalar nada.'),
+                          ('h2', 'Preguntas frecuentes sobre Minecraft Deep Freeze'),
+                          ('h3', '¿Cuándo salió Minecraft Deep Freeze y en qué versiones?'),
+                          ('p',
+                           'Deep Freeze se publicó el 8 de diciembre de 2026. Corresponde a Java '
+                           'Edition 26.4 y Bedrock Edition 26.70, y es el cuarto y último game '
+                           'drop del año 2026.'),
+                          ('h3',
+                           '¿Dónde se encuentran las cuevas de hielo y los zombis congelados?'),
+                          ('p',
+                           'Las cuevas de hielo se generan bajo los biomas nevados y helados, en '
+                           'los fragmentos recién cargados de tu mundo. Los zombis congelados '
+                           'aparecen en esas cuevas y también en los biomas fríos de la '
+                           'superficie, como las llanuras nevadas, los picos de hielo, las laderas '
+                           'nevadas, los picos helados o escarpados y los ríos y océanos helados.'),
+                          ('h3', '¿Cómo protegerse del efecto Congelación?'),
+                          ('p',
+                           'El efecto Congelación ralentiza tus movimientos, reduce tus saltos e '
+                           'inflige daño con el tiempo. Según una guía, llevar al menos una pieza '
+                           'de armadura de cuero detiene el daño por Congelación, así que guarda '
+                           'un elemento de cuero antes de enfrentarte a los zombis congelados.'),
+                          ('h3', '¿Para qué sirven las bolas de hielo?'),
+                          ('p',
+                           'Las bolas de hielo se lanzan para causar daño y empujar a los '
+                           'objetivos, se apilan de 16 en 16 y se obtienen de los zombis '
+                           'congelados. Combinadas con una poción rara, permiten preparar una '
+                           'poción de Congelación, con variantes arrojadiza y persistente y '
+                           'flechas de Congelación.'),
+                          ('h2', 'Nuestra opinión: un drop de invierno coherente'),
+                          ('p',
+                           'Deep Freeze funciona porque todo encaja: un bioma, su monstruo, su '
+                           'efecto, sus objetos y sus bloques cuentan la misma historia de frío. '
+                           'Actualiza tu juego, parte hacia tierras frías inexploradas y, entre '
+                           'bajada y bajada, encuentra nuestros juegos gratis online en GoPlayNova '
+                           'para prolongar la aventura.')]},
+          'pt': {'title': 'Minecraft Deep Freeze: Grutas de Gelo, Zombi Congelado e Efeito '
+                          'Congelamento em Dezembro de 2026',
+                 'excerpt': 'O Minecraft Deep Freeze chegou a 8 de dezembro de 2026 com grutas de '
+                            'gelo sob os biomas nevados, um novo zombi congelado, o efeito '
+                            'Congelamento, bolas de gelo e novos blocos para Java 26.4 e Bedrock '
+                            '26.70.',
+                 'seo_title': 'Minecraft Deep Freeze: Grutas de Gelo, Zombi Congelado, Efeito '
+                              'Congelamento e Novidades | GoPlayNova',
+                 'seo_desc': 'O Minecraft Deep Freeze chegou a 8 de dezembro de 2026: grutas de '
+                             'gelo, zombi congelado, efeito Congelamento, bolas de gelo, poções e '
+                             'novos blocos. Guia completo e jogos grátis online.',
+                 'body': [('p',
+                           'O Deep Freeze, lançado a 8 de dezembro de 2026, é o quarto e último '
+                           '«game drop» do ano, disponível na Java Edition 26.4 e na Bedrock '
+                           'Edition 26.70. Em vez de acrescentar apenas alguns blocos decorativos, '
+                           'esta atualização dá aos biomas frios um verdadeiro mundo subterrâneo: '
+                           'grutas de gelo escondidas sob a neve, um novo zombi adaptado ao frio, '
+                           'um efeito de estado que abranda os seus movimentos e materiais de '
+                           'construção pensados para bases de inverno. Se gosta de explorar, '
+                           'construir e sobreviver, ou simplesmente de descobrir jogos grátis '
+                           'online entre sessões, eis tudo o que precisa de saber antes de descer '
+                           'ao frio.'),
+                          ('h2', 'O que é a atualização Minecraft Deep Freeze?'),
+                          ('p',
+                           'O Deep Freeze é o quarto e último drop de 2026. Foi lançado a 8 de '
+                           'dezembro de 2026, na versão 26.4 para a Java Edition e 26.70 para a '
+                           'Bedrock Edition. O tema é coerente do princípio ao fim: o frio deixa '
+                           'de ser apenas um cenário de superfície com neve e lagos gelados e '
+                           'passa a ser um ambiente completo, com o seu bioma, os seus perigos, o '
+                           'seu monstro, o seu efeito de estado, os seus itens de arremesso e os '
+                           'seus blocos.'),
+                          ('h2', 'As grutas de gelo: um novo bioma sob a neve'),
+                          ('p',
+                           'As grutas de gelo geram-se sob os biomas nevados e gelados. O seu '
+                           'aspeto reconhece-se de imediato: gelo compacto e calcite formam as '
+                           'paredes, uma névoa azul flutua no ar e manchas de neve salpicam o '
+                           'chão. Ao contrário de outras grutas, não há líquen luminoso; a luz vem '
+                           'de outra parte, em especial dos cristais de gelo que brilham na '
+                           'escuridão. Segundo os guias, estes cristais emitem um nível de luz de '
+                           '4, o suficiente para assinalar a sua presença sem tornar a gruta '
+                           'confortável.'),
+                          ('p',
+                           'Surgem bolsas de minério na pedra e na ardósia profunda, o que '
+                           'recompensa os jogadores que descem com uma picareta e dedicam tempo a '
+                           'inspecionar as paredes. Mas a gruta é habitada: nela surgem vagabundos '
+                           'e zombis congelados, e o próprio terreno pode traí-lo.'),
+                          ('h3', 'Pingentes de gelo, fendas e gelo frágil: os perigos do terreno'),
+                          ('p',
+                           'Três perigos tornam o avanço delicado. Dos tetos pendem pingentes de '
+                           'gelo; expostos à luz, podem derreter, cair e causar dano, por isso '
+                           'iluminar uma gruta sem olhar para cima da cabeça não é nada seguro. Há '
+                           'fendas cobertas por gelo frágil sobre poças de água: o que parece chão '
+                           'firme pode esconder, na realidade, uma queda. Por fim, o gelo frágil '
+                           'racha e parte-se quando se fica de pé sobre ele. Segundo os guias, uma '
+                           'ferramenta com Toque de Seda permite recolhê-lo.'),
+                          ('h2', 'O zombi congelado, novo monstro dos biomas frios'),
+                          ('p',
+                           'O frostbite é uma variante congelada do zombi. Encontra-se nas grutas '
+                           'de gelo, mas também à superfície nos biomas frios: planícies nevadas, '
+                           'picos de gelo, encostas nevadas, picos gelados e picos recortados, '
+                           'além de rios e oceanos gelados. Existem até zombis congelados bebés, o '
+                           'que promete encontros tão rápidos como desagradáveis. Como outros '
+                           'mortos-vivos deste tipo, arde à luz do sol, pelo que a noite e as '
+                           'profundezas continuam a ser os seus momentos preferidos.'),
+                          ('p',
+                           'No corpo a corpo, os seus golpes infligem o novo efeito Congelamento. '
+                           'Alguns zombis congelados atiram bolas de gelo à distância e depois '
+                           'passam ao corpo a corpo quando se aproxima. O terreno frio não o '
+                           'abranda: caminha sobre a neve fofa e sobre o gelo frágil sem se '
+                           'afundar nem o partir, enquanto o jogador pode afundar-se ou '
+                           'atravessá-lo. Ao ser derrotado, deixa cair carne podre e bolas de '
+                           'gelo, o que liga diretamente o monstro ao novo arsenal da '
+                           'atualização.'),
+                          ('h3', 'Conversões: neve fofa, armadura de couro e água'),
+                          ('p',
+                           'Um zombi deixado na neve fofa transforma-se em zombi congelado, salvo '
+                           'se uma armadura de couro impedir essa conversão. Ao contrário, um '
+                           'zombi congelado metido na água volta a ser um zombi comum.'),
+                          ('h2', 'O efeito Congelamento, as bolas de gelo e as poções'),
+                          ('p',
+                           'O efeito Congelamento é a assinatura do Deep Freeze. Abranda os seus '
+                           'movimentos, reduz a altura dos seus saltos e inflige dano de '
+                           'congelamento ao longo do tempo. Segundo um guia, usar nem que seja uma '
+                           'peça de armadura de couro trava o dano do efeito Congelamento, o que '
+                           'dá finalmente ao equipamento de couro um papel defensivo concreto nas '
+                           'regiões frias.'),
+                          ('p',
+                           'As bolas de gelo são a arma de distância da atualização. Podem ser '
+                           'atiradas para causar dano e empurrar o alvo, e empilham-se de 16 em 16 '
+                           'no inventário. Também servem na alquimia: uma poção estranha combinada '
+                           'com uma bola de gelo dá uma poção de Congelamento, com variantes de '
+                           'arremesso e persistente, além de flechas de Congelamento. O jogo até '
+                           'recompensa a ironia com a conquista «What Goes Around Comes Around», '
+                           'obtida ao matar um zombi congelado com uma bola de gelo.'),
+                          ('h2', 'Novos blocos de construção e jukeboxes'),
+                          ('p',
+                           'Os construtores não ficam esquecidos. O Deep Freeze acrescenta tijolos '
+                           'de gelo compacto, tijolos de neve e um conjunto completo de blocos de '
+                           'calcite. Segundo os guias, a atualização soma cerca de 25 blocos '
+                           'novos. A atualização também mexe na música de ambiente das suas bases: '
+                           'as jukeboxes são atualizadas e surgem listas de reprodução para '
+                           'jukebox.'),
+                          ('h2', 'É preciso criar um mundo novo para o Deep Freeze?'),
+                          ('p',
+                           'Não, e é uma boa notícia para os mundos antigos. As grutas de gelo '
+                           'geram-se nos pedaços recém-carregados, por isso basta explorar zonas '
+                           'frias que nunca tenha visitado para as descobrir. Em contrapartida, '
+                           'voltar a uma planície nevada já explorada de fio a pavio não fará '
+                           'surgir uma gruta sob os seus pés.'),
+                          ('p',
+                           'Leve pelo menos uma peça de armadura de couro contra o dano de '
+                           'Congelamento, vigie os tetos antes de colocar tochas sob os pingentes '
+                           'de gelo e não corra sobre uma superfície de gelo frágil por cima de '
+                           'uma fenda. E se a espera entre expedições parecer longa, o GoPlayNova '
+                           'oferece jogos grátis online de aventura, puzzles e sobrevivência para '
+                           'manter o espírito de exploração sem instalar nada.'),
+                          ('h2', 'Perguntas frequentes sobre o Minecraft Deep Freeze'),
+                          ('h3', 'Quando saiu o Minecraft Deep Freeze e em que versões?'),
+                          ('p',
+                           'O Deep Freeze foi lançado a 8 de dezembro de 2026. Corresponde à Java '
+                           'Edition 26.4 e à Bedrock Edition 26.70, e é o quarto e último game '
+                           'drop do ano de 2026.'),
+                          ('h3', 'Onde se encontram as grutas de gelo e os zombis congelados?'),
+                          ('p',
+                           'As grutas de gelo geram-se sob os biomas nevados e gelados, nos '
+                           'pedaços recém-carregados do seu mundo. Os zombis congelados surgem '
+                           'nessas grutas e também nos biomas frios da superfície, como as '
+                           'planícies nevadas, os picos de gelo, as encostas nevadas, os picos '
+                           'gelados ou recortados e os rios e oceanos gelados.'),
+                          ('h3', 'Como proteger-se do efeito Congelamento?'),
+                          ('p',
+                           'O efeito Congelamento abranda os seus movimentos, reduz os seus saltos '
+                           'e inflige dano ao longo do tempo. Segundo um guia, usar pelo menos uma '
+                           'peça de armadura de couro trava o dano de Congelamento, por isso '
+                           'guarde um elemento de couro antes de enfrentar os zombis congelados.'),
+                          ('h3', 'Para que servem as bolas de gelo?'),
+                          ('p',
+                           'As bolas de gelo atiram-se para causar dano e empurrar os alvos, '
+                           'empilham-se de 16 em 16 e obtêm-se dos zombis congelados. Combinadas '
+                           'com uma poção estranha, permitem preparar uma poção de Congelamento, '
+                           'com variantes de arremesso e persistente e flechas de Congelamento.'),
+                          ('h2', 'A nossa opinião: um drop de inverno coerente'),
+                          ('p',
+                           'O Deep Freeze resulta porque tudo encaixa: um bioma, o seu monstro, o '
+                           'seu efeito, os seus itens e os seus blocos contam a mesma história de '
+                           'frio. Atualize o seu jogo, parta para terras frias inexploradas e, '
+                           'entre descidas, encontre os nossos jogos grátis online no GoPlayNova '
+                           'para prolongar a aventura.')]}}},
+{'slug': 'zelda-movie-nintendo-direct-december-22-2026-first-footage',
  'date': '2026-12-22',
  'hero': 'zelda-movie-castle-mountains-photo.webp',
  'hero_kind': 'real',
