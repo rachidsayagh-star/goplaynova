@@ -15,7 +15,895 @@
 # Body blocks: ("h2", text) / ("p", text). Inline internal links:
 #   {game:<slug>|<label>}  {cat:<slug>|<label>}  {articles|<label>}
 # Arabic copy is Fusha (owner order). No invented statistics or fake news.
-ARTICLES = [{'slug': 'dune-awakening-blood-and-ice-december-2026-polar-sink',
+ARTICLES = [
+{'slug': 'warhounds-xbox-launch-december-23-2026-play-anywhere',
+ 'date': '2026-12-23',
+ 'hero': 'warhounds-xbox-december-2026-mercenary-squad-art.webp',
+ 'hero_kind': 'generated',
+ 'inline': 'xbox-controller-hands-photo.webp',
+ 'inline_kind': 'real',
+ 'inline_alt': {'en': 'Photograph of two hands holding a black Xbox controller in the dark',
+                'ar': 'صورة ليدين تمسكان يد تحكم إكس بوكس سوداء في الظلام',
+                'fr': 'Photographie de deux mains tenant une manette Xbox noire dans le noir',
+                'es': 'Fotografía de dos manos sujetando un mando negro de Xbox en la oscuridad',
+                'pt': 'Fotografia de duas mãos a segurar um comando preto da Xbox no escuro'},
+ 'related': ['tower-defense-kingdom',
+             'territory-io-arena',
+             'monster-survivors',
+             'chess-kingdom-masters'],
+ 'i18n': {'en': {'title': 'Warhounds Launches on Xbox Today: Turn-Based Mercenary Tactics, Play '
+                          'Anywhere and a $34.99 Price',
+                 'excerpt': 'Christmas week is quiet for big releases, but tactics fans get a real '
+                            'launch today, 23 December 2026: Warhounds, the turn-based mercenary '
+                            'strategy game inspired by XCOM and Jagged Alliance, arrives on Xbox '
+                            'Series X|S and PC with Xbox Play Anywhere for $34.99. Here is what '
+                            'the campaign offers, how its less-random combat works, and what to '
+                            'know about Game Pass before you buy.',
+                 'seo_title': 'Warhounds Xbox Release December 23 2026: Price, Play Anywhere, Game '
+                              'Pass | Free Online Games News',
+                 'seo_desc': 'Warhounds launches on Xbox Series X|S and PC on 23 December 2026 for '
+                             '$34.99 with Xbox Play Anywhere. Turn-based mercenary tactics '
+                             'inspired by XCOM, five classes, base management — plus the best free '
+                             'online games to play now.',
+                 'body': [('p',
+                           'Christmas week is usually the quietest stretch of the gaming calendar, '
+                           'which makes today’s launch easy to spot. Warhounds, a turn-based '
+                           'tactical and strategy game about an elite mercenary squad, arrives on '
+                           'Xbox Series X|S today, 23 December 2026, with Xbox Play Anywhere '
+                           'support for Windows PC through the Microsoft Store. It is the headline '
+                           'tactics release of the week, and for fans of XCOM, Jagged Alliance and '
+                           'thoughtful strategy games — including the free online games players '
+                           'who enjoy planning every move in our {cat:strategy|strategy games} — '
+                           'it is a genuinely interesting one: a campaign built around planning, '
+                           'flanking and consequences rather than luck.'),
+                          ('h2', 'Warhounds Xbox release date, price and platforms'),
+                          ('p',
+                           'The facts first. Warhounds launches on 23 December 2026 on Xbox Series '
+                           'X|S and on PC through the Microsoft Store, priced at $34.99 in the US '
+                           'Xbox store. Developer The First Studios and publisher Brightika '
+                           'announced the Xbox version on 16 December, and Microsoft’s Xbox Wire '
+                           'weekly list of 18 December confirmed the date. The game is '
+                           'single-player, optimised for Xbox Series X|S, and supports Xbox '
+                           'achievements and cloud saves. It carries a Teen rating for violence '
+                           'and blood, which fits its old-school action-movie tone.'),
+                          ('p',
+                           'This is not a brand-new game appearing from nowhere. Warhounds first '
+                           'launched on PC via Steam on 11 August 2026, so the Xbox version '
+                           'arrives with roughly four months of patches and rebalancing behind it. '
+                           'The studio has said Xbox will be the game’s only console for at least '
+                           'a month after launch, with versions for other consoles planned later '
+                           'and no dates announced yet. If you play only on PlayStation or '
+                           'Nintendo hardware, you will need to wait; if you own an Xbox or a '
+                           'Windows PC, today is your day.'),
+                          ('h2', 'A mercenary campaign in an alternate-future Africa'),
+                          ('p',
+                           'Warhounds casts you as the commander of a mercenary company fighting a '
+                           'campaign in an alternate-future Africa beyond 2035. The pitch, in the '
+                           'studio’s own words, is an elite team of bold, stylish operators with '
+                           'an old-school action-movie vibe, and a war whose outcome you decide '
+                           'mission by mission. That framing matters: you are not a regular army '
+                           'following orders, but a private outfit choosing contracts, picking '
+                           'allied factions and living with the consequences. Your decisions '
+                           'determine which missions, gear and allies become available, so two '
+                           'campaigns can unfold quite differently depending on who you help and '
+                           'who you cross.'),
+                          ('p',
+                           'Between missions you run the base. You recruit fighters, upgrade '
+                           'facilities, purchase equipment and handle logistics, finances, medical '
+                           'supplies and downtime for wounded operatives. You also gather '
+                           'intelligence and execute covert operations before committing your '
+                           'squad. It is the familiar and satisfying loop that XCOM players love — '
+                           'fight, recover, improve, choose the next contract — dressed in a '
+                           'mercenary story where money and reputation are resources just like '
+                           'ammunition. Missions are designed to take roughly 25 to 40 minutes, so '
+                           'a single contract fits an evening session, while the campaign layer '
+                           'rewards settling in for a long run.'),
+                          ('h2',
+                           'Combat with less luck: flanking, ballistics and destructible cover'),
+                          ('p',
+                           'The most distinctive promise of Warhounds is how it treats randomness. '
+                           'Every turn, the studio says, is decided more by your planning and '
+                           'tactics and less by RNG. The headline rule is simple and appealing: '
+                           'there are no point-blank misses. Flank an enemy and close the '
+                           'distance, and the shot is guaranteed to land, with a 100 percent hit '
+                           'chance. Anyone who has watched a soldier miss a target standing two '
+                           'tiles away in another tactics game will understand why that rule alone '
+                           'is drawing attention.'),
+                          ('p',
+                           'Around that core, the combat model is built on real ballistics, '
+                           'destructible cover, vertical gameplay and cone-shaped overwatch. You '
+                           'calculate lines of fire and flank angles, break the cover enemies are '
+                           'hiding behind, and seize the high ground before they do. Cover is '
+                           'protection, not a permanent shield: what keeps your operator alive '
+                           'this turn may be rubble the next. Combat lethality is high, so '
+                           'decisions count — a careless advance can lose a veteran fighter you '
+                           'have hired, equipped and grown attached to, and the game expects you '
+                           'to treat wounds, extract under fire and protect your key operatives '
+                           'rather than trading them away.'),
+                          ('p',
+                           'Your toolkit mixes classic infantry work with near-future equipment. '
+                           'Drones, combat scanners, smoke and optical camouflage can all be '
+                           'deployed and upgraded, letting a well-prepared squad shape the '
+                           'battlefield before the first shot. Difficulty can be tuned from a '
+                           'punishing challenge to a more relaxed run, and you can save at any '
+                           'time, which makes the game friendlier to newcomers than its hardcore '
+                           'inspirations might suggest. If you enjoy that feeling of out-thinking '
+                           'a map, our {game:tower-defense-kingdom|Tower Defense Kingdom} and '
+                           '{game:territory-io-arena|Territory.io Arena} offer the same planning '
+                           'pleasure in instant free online games form.'),
+                          ('h2', 'Five classes and mercenaries with personality'),
+                          ('p',
+                           'Squad building revolves around five classes: Assault, Specialist, '
+                           'Sniper, Machine Gunner and Grenadier. Combining them well is the '
+                           'foundation of a good team — assault troops to close and finish, a '
+                           'sniper to punish exposed enemies from the high ground, a machine '
+                           'gunner to lock down a street with overwatch, a grenadier to break '
+                           'cover and groups, and a specialist to handle the technical jobs. '
+                           'Mercenaries are hired as individuals with personality and '
+                           'mission-focused loadouts, deliberately without busywork, so choosing '
+                           'who to bring is a tactical decision rather than an inventory chore.'),
+                          ('p',
+                           'The PC version has already grown since August. Update 1.0.2 in '
+                           'September rebalanced campaign progression, added late-game exoskeleton '
+                           'armour and let players choose a class for rookies instead of accepting '
+                           'whatever the game assigned. That kind of post-launch support is '
+                           'reassuring for Xbox players joining now: the campaign they get today '
+                           'is a more polished one than the August release, and the studio has '
+                           'shown it listens to balance feedback.'),
+                          ('h2', 'Xbox Play Anywhere, Game Pass and the Steam question'),
+                          ('p',
+                           'Three buying details are worth getting right. First, Xbox Play '
+                           'Anywhere means one digital purchase covers both the Xbox Series X|S '
+                           'version and the Windows PC version through the Microsoft Store, with '
+                           'cloud saves between them — ideal if you play on the sofa and at a '
+                           'desk. Second, Warhounds is not listed as an Xbox Game Pass title, so '
+                           'subscribers should not expect it to appear in their library '
+                           'automatically; this is a purchase, not a subscription drop. Third, '
+                           'Play Anywhere does not connect to Steam: if you already own the PC '
+                           'version there, the Xbox version is a separate purchase, and your Steam '
+                           'progress does not carry over.'),
+                          ('p',
+                           'At $34.99, the price sits in the mid-range that has become home to '
+                           'ambitious strategy games: well below a full-price blockbuster, well '
+                           'above a casual download. For players who will also use the PC copy, '
+                           'Play Anywhere makes that price easier to justify. For everyone else, '
+                           'the question is simply whether a 25-to-40-minute mission loop with a '
+                           'persistent mercenary company sounds like your kind of Christmas-week '
+                           'game. In a week with no major blockbuster competing for attention, '
+                           'Warhounds has a clear run at the tactics audience.'),
+                          ('h2', 'Why turn-based tactics keep thriving'),
+                          ('p',
+                           'Warhounds also says something about where strategy gaming is heading '
+                           'at the end of 2026. Turn-based tactics thrive because they respect the '
+                           'player’s time and intelligence: no reflexes required, every decision '
+                           'visible, every mistake your own. The same appeal drives chess, tower '
+                           'defence and territory games in the browser, where free online games '
+                           'let you test a plan in minutes with no download. Whether it is a '
+                           'mercenary contract beyond 2035 or a quick defence of a kingdom on '
+                           'GoPlayNova, the pleasure is identical — reading the board, committing '
+                           'to a plan, and watching it work. You can follow more launches like '
+                           'this in our {articles|articles section}.'),
+                          ('h2', 'Warhounds Xbox launch FAQ'),
+                          ('p',
+                           'When does Warhounds come out on Xbox? Today, 23 December 2026, on Xbox '
+                           'Series X|S and Windows PC through the Microsoft Store, with Xbox Play '
+                           'Anywhere.'),
+                          ('p',
+                           'How much does Warhounds cost? $34.99 in the US Xbox store. Regional '
+                           'pricing may differ, so check your local store page.'),
+                          ('p',
+                           'Is Warhounds on Xbox Game Pass? No. Xbox Wire does not list it as a '
+                           'Game Pass title, so it must be bought separately.'),
+                          ('p',
+                           'Is Warhounds coming to PlayStation or Nintendo consoles? The developer '
+                           'says Xbox is its only console for at least a month after launch, with '
+                           'other console versions planned later and no dates announced yet.'),
+                          ('p',
+                           'How long is a Warhounds mission? The studio designs missions to take '
+                           'about 25 to 40 minutes, with difficulty you can tune and saving '
+                           'available at any time.')]},
+          'ar': {'title': 'لعبة Warhounds تنطلق اليوم على إكس بوكس: تكتيك مرتزقة بتبادل الأدوار '
+                          'وPlay Anywhere بسعر 34.99 دولارا',
+                 'excerpt': 'أسبوع عيد الميلاد هادئ عادة في الإصدارات الكبيرة، لكن عشاق التكتيك '
+                            'يحصلون اليوم، 23 ديسمبر 2026، على إطلاق حقيقي: لعبة Warhounds، لعبة '
+                            'الاستراتيجية والتكتيك بتبادل الأدوار عن فرقة مرتزقة والمستوحاة من '
+                            'XCOM وJagged Alliance، تصل إلى Xbox Series X|S والحاسوب مع Xbox Play '
+                            'Anywhere بسعر 34.99 دولارا. إليك ما تقدمه الحملة، وكيف يعمل قتالها '
+                            'الأقل اعتمادا على الحظ، وما يجب معرفته عن Game Pass قبل الشراء.',
+                 'seo_title': 'إصدار Warhounds على إكس بوكس 23 ديسمبر 2026: السعر وPlay Anywhere '
+                              'وGame Pass | أخبار ألعاب أونلاين مجانية',
+                 'seo_desc': 'تنطلق Warhounds على Xbox Series X|S والحاسوب في 23 ديسمبر 2026 بسعر '
+                             '34.99 دولارا مع Xbox Play Anywhere. تكتيك مرتزقة بتبادل الأدوار '
+                             'مستوحى من XCOM، خمس فئات وإدارة قاعدة، إضافة إلى أفضل ألعاب أونلاين '
+                             'مجانية للعب الآن.',
+                 'body': [('p',
+                           'أسبوع عيد الميلاد هو عادة أهدأ فترات تقويم الألعاب، ولهذا يسهل ملاحظة '
+                           'إطلاق اليوم. لعبة Warhounds، وهي لعبة تكتيك واستراتيجية بتبادل الأدوار '
+                           'عن فرقة مرتزقة نخبوية، تصل اليوم 23 ديسمبر 2026 إلى Xbox Series X|S مع '
+                           'دعم Xbox Play Anywhere لحاسوب ويندوز عبر متجر مايكروسوفت. إنها أبرز '
+                           'إصدارات التكتيك هذا الأسبوع، وبالنسبة إلى عشاق XCOM وJagged Alliance '
+                           'وألعاب الاستراتيجية المتأنية، ومنهم لاعبو ألعاب أونلاين مجانية الذين '
+                           'يحبون التخطيط لكل خطوة في {cat:strategy|ألعاب الاستراتيجية} لدينا، فهي '
+                           'إصدار مثير حقا: حملة مبنية على التخطيط والالتفاف على العدو وعواقب '
+                           'القرارات، لا على الحظ.'),
+                          ('h2', 'تاريخ إصدار Warhounds على إكس بوكس والسعر والمنصات'),
+                          ('p',
+                           'لنبدأ بالحقائق. تنطلق Warhounds في 23 ديسمبر 2026 على Xbox Series X|S '
+                           'وعلى الحاسوب عبر متجر مايكروسوفت، بسعر 34.99 دولارا في متجر إكس بوكس '
+                           'الأمريكي. أعلن المطور The First Studios والناشر Brightika نسخة إكس '
+                           'بوكس في 16 ديسمبر، وأكدت قائمة Xbox Wire الأسبوعية الصادرة في 18 '
+                           'ديسمبر هذا التاريخ. اللعبة فردية، ومحسّنة لجهازي Xbox Series X|S، '
+                           'وتدعم إنجازات إكس بوكس والحفظ السحابي، وتحمل تصنيف Teen بسبب العنف '
+                           'والدم، بما يناسب أجواء أفلام الحركة الكلاسيكية التي تتبناها.'),
+                          ('p',
+                           'هذه ليست لعبة جديدة تظهر من العدم. فقد صدرت Warhounds أولا على الحاسوب '
+                           'عبر Steam في 11 أغسطس 2026، لذا تصل نسخة إكس بوكس بعد نحو أربعة أشهر '
+                           'من التحديثات وإعادة الموازنة. وقال الاستوديو إن إكس بوكس سيكون جهازها '
+                           'المنزلي الوحيد لمدة شهر على الأقل بعد الإطلاق، مع التخطيط لنسخ لأجهزة '
+                           'أخرى لاحقا دون إعلان أي تواريخ بعد. فإذا كنت تلعب على بلايستيشن أو '
+                           'أجهزة نينتندو فقط فعليك الانتظار، أما إذا كنت تملك إكس بوكس أو حاسوب '
+                           'ويندوز فاليوم هو يومك.'),
+                          ('h2', 'حملة مرتزقة في أفريقيا مستقبلية بديلة'),
+                          ('p',
+                           'تضعك Warhounds في موقع قائد شركة مرتزقة تخوض حملة في أفريقيا مستقبلية '
+                           'بديلة بعد عام 2035. والفكرة، بكلمات الاستوديو نفسه، هي فريق نخبوي من '
+                           'عناصر جريئة وأنيقة بأجواء أفلام الحركة القديمة، وحرب تقرر نتيجتها مهمة '
+                           'بعد مهمة. هذا التأطير مهم: فأنت لست جيشا نظاميا ينفذ الأوامر، بل شركة '
+                           'خاصة تختار العقود والفصائل الحليفة وتعيش عواقب اختياراتها. قراراتك '
+                           'تحدد المهام والمعدات والحلفاء المتاحين، لذا قد تتطور حملتان بشكل مختلف '
+                           'تماما بحسب من تساعد ومن تعادي.'),
+                          ('p',
+                           'وبين المهام تدير القاعدة: توظف المقاتلين، وتطوّر المرافق، وتشتري '
+                           'المعدات، وتدير الإمدادات والمال والمستلزمات الطبية وفترات راحة '
+                           'المصابين. كما تجمع المعلومات وتنفذ عمليات سرية قبل إرسال فرقتك. إنها '
+                           'الحلقة المألوفة والممتعة التي يعشقها لاعبو XCOM: قاتل، تعافَ، تطوّر، '
+                           'ثم اختر العقد التالي، لكن في قصة مرتزقة يكون فيها المال والسمعة موردين '
+                           'مثل الذخيرة تماما. صُممت المهام لتستغرق نحو 25 إلى 40 دقيقة، فتكفي '
+                           'مهمة واحدة لجلسة مسائية، بينما تكافئ طبقة الحملة من يجلس لجلسة طويلة.'),
+                          ('h2', 'قتال بحظ أقل: الالتفاف والبالستيات والتغطية القابلة للتدمير'),
+                          ('p',
+                           'الوعد الأكثر تميزا في Warhounds هو طريقة تعاملها مع العشوائية. يقول '
+                           'الاستوديو إن كل دور تحسمه خططك وتكتيكك أكثر مما يحسمه الحظ. والقاعدة '
+                           'الأبرز بسيطة وجذابة: لا توجد إخفاقات من مسافة قريبة جدا. فإذا التففت '
+                           'على عدو واقتربت منه، تصبح الإصابة مضمونة بنسبة 100 في المئة. وكل من '
+                           'شاهد جنديا يخطئ هدفا على بعد خطوتين في لعبة تكتيك أخرى سيفهم لماذا '
+                           'تجذب هذه القاعدة وحدها الانتباه.'),
+                          ('p',
+                           'وحول هذا الأساس، يقوم نموذج القتال على بالستيات واقعية وتغطية قابلة '
+                           'للتدمير ولعب عمودي ومراقبة نارية على شكل مخروط. تحسب خطوط النار وزوايا '
+                           'الالتفاف، وتحطم التغطية التي يختبئ خلفها الأعداء، وتستولي على الأرض '
+                           'المرتفعة قبلهم. التغطية حماية وليست درعا دائما: فما يبقي عنصرك حيا في '
+                           'هذا الدور قد يصبح ركاما في الدور التالي. وفتك القتال مرتفع، لذا لكل '
+                           'قرار وزنه؛ فتقدم متهور قد يكلفك مقاتلا مخضرما وظفته وجهزته وتعلقت به، '
+                           'وتتوقع اللعبة منك معالجة الجروح والانسحاب تحت النار وحماية عناصر '
+                           'الأساسية بدل التضحية بهم.'),
+                          ('p',
+                           'وتمزج أدواتك بين عمل المشاة الكلاسيكي ومعدات المستقبل القريب: الطائرات '
+                           'المسيرة وأجهزة المسح القتالية والدخان والتمويه البصري، وكلها قابلة '
+                           'للنشر والتطوير، ما يتيح لفرقة مستعدة جيدا تشكيل ساحة المعركة قبل '
+                           'الطلقة الأولى. ويمكن ضبط الصعوبة من تحدٍّ قاسٍ إلى جولة أخف، والحفظ '
+                           'متاح في أي وقت، ما يجعل اللعبة ألطف مع الوافدين الجدد مما توحي به '
+                           'مصادر إلهامها الصعبة. وإذا كنت تحب شعور التفوق على الخريطة بالتفكير، '
+                           'فإن {game:tower-defense-kingdom|Tower Defense Kingdom} '
+                           'و{game:territory-io-arena|Territory.io Arena} تقدمان متعة التخطيط '
+                           'نفسها في صورة ألعاب أونلاين مجانية فورية.'),
+                          ('h2', 'خمس فئات ومرتزقة بشخصيات حقيقية'),
+                          ('p',
+                           'يدور بناء الفرقة حول خمس فئات: الاقتحام، والاختصاصي، والقناص، ورامي '
+                           'الرشاش، ورامي القنابل. والجمع الجيد بينها أساس أي فريق ناجح: عناصر '
+                           'اقتحام للتقدم والحسم، وقناص لمعاقبة الأعداء المكشوفين من الأرض '
+                           'المرتفعة، ورامي رشاش لإغلاق شارع بالمراقبة النارية، ورامي قنابل لتحطيم '
+                           'التغطية والمجموعات، واختصاصي للمهام التقنية. ويُوظَّف المرتزقة أفرادا '
+                           'لكل منهم شخصيته وتجهيزات مركزة على المهمة، دون أعمال مملة مقصودة، '
+                           'فيصبح اختيار من تصطحبه قرارا تكتيكيا لا عبء إدارة مخزون.'),
+                          ('p',
+                           'وقد نمت نسخة الحاسوب منذ أغسطس. فأعاد التحديث 1.0.2 في سبتمبر موازنة '
+                           'تقدم الحملة، وأضاف درع الهيكل الخارجي لنهاية اللعبة، وسمح باختيار فئة '
+                           'المجندين الجدد بدل قبول ما تعينه اللعبة. هذا الدعم بعد الإطلاق مطمئن '
+                           'للاعبي إكس بوكس المنضمين الآن: فالحملة التي يحصلون عليها اليوم أكثر '
+                           'صقلا من نسخة أغسطس، وقد أثبت الاستوديو أنه يصغي إلى ملاحظات الموازنة.'),
+                          ('h2', 'Xbox Play Anywhere وGame Pass وسؤال Steam'),
+                          ('p',
+                           'ثلاثة تفاصيل شرائية تستحق الانتباه. أولا، يعني Xbox Play Anywhere أن '
+                           'شراء رقميا واحدا يشمل نسخة Xbox Series X|S ونسخة حاسوب ويندوز عبر متجر '
+                           'مايكروسوفت، مع حفظ سحابي بينهما، وهو مثالي لمن يلعب على الأريكة وعلى '
+                           'المكتب. ثانيا، Warhounds غير مدرجة ضمن ألعاب Xbox Game Pass، فلا ينبغي '
+                           'للمشتركين توقع ظهورها في مكتبتهم تلقائيا؛ هذا شراء لا إضافة اشتراك. '
+                           'ثالثا، Play Anywhere لا يتصل بـSteam: فإذا كنت تملك نسخة الحاسوب هناك، '
+                           'فنسخة إكس بوكس شراء منفصل، ولا ينتقل تقدمك في Steam إليها.'),
+                          ('p',
+                           'بسعر 34.99 دولارا، تقع اللعبة في الفئة المتوسطة التي أصبحت موطن ألعاب '
+                           'الاستراتيجية الطموحة: أقل بكثير من إصدار ضخم كامل السعر، وأعلى بكثير '
+                           'من تنزيل عابر. ولمن سيستعمل نسخة الحاسوب أيضا، يجعل Play Anywhere '
+                           'تبرير السعر أسهل. أما للآخرين، فالسؤال ببساطة هو ما إذا كانت حلقة مهام '
+                           'من 25 إلى 40 دقيقة مع شركة مرتزقة مستمرة تبدو لعبة أسبوع عيد الميلاد '
+                           'المناسبة لك. وفي أسبوع بلا إصدار ضخم ينافس على الانتباه، تجد Warhounds '
+                           'طريقها مفتوحا إلى جمهور التكتيك.'),
+                          ('h2', 'لماذا يواصل تكتيك تبادل الأدوار ازدهاره'),
+                          ('p',
+                           'تقول Warhounds أيضا شيئا عن وجهة ألعاب الاستراتيجية في نهاية 2026. '
+                           'فتكتيك تبادل الأدوار يزدهر لأنه يحترم وقت اللاعب وذكاءه: لا حاجة إلى '
+                           'ردود فعل سريعة، وكل قرار ظاهر، وكل خطأ خطؤك وحدك. والجاذبية نفسها تحرك '
+                           'الشطرنج والدفاع عن الأبراج وألعاب السيطرة على الأرض في المتصفح، حيث '
+                           'تتيح ألعاب أونلاين مجانية اختبار خطة في دقائق دون تنزيل. وسواء كان '
+                           'الأمر عقد مرتزقة بعد 2035 أو دفاعا سريعا عن مملكة في GoPlayNova، '
+                           'فالمتعة واحدة: قراءة اللوحة، والالتزام بخطة، ومشاهدتها تنجح. يمكنك '
+                           'متابعة إصدارات أخرى كهذه في {articles|قسم المقالات} لدينا.'),
+                          ('h2', 'أسئلة شائعة عن إطلاق Warhounds على إكس بوكس'),
+                          ('p',
+                           'متى تصدر Warhounds على إكس بوكس؟ اليوم، 23 ديسمبر 2026، على Xbox '
+                           'Series X|S وحاسوب ويندوز عبر متجر مايكروسوفت، مع Xbox Play Anywhere.'),
+                          ('p',
+                           'كم سعر Warhounds؟ 34.99 دولارا في متجر إكس بوكس الأمريكي، وقد تختلف '
+                           'الأسعار الإقليمية، فتحقق من صفحة متجرك المحلي.'),
+                          ('p',
+                           'هل Warhounds متوفرة في Xbox Game Pass؟ لا. لا تدرجها Xbox Wire ضمن '
+                           'ألعاب Game Pass، لذا يجب شراؤها منفصلة.'),
+                          ('p',
+                           'هل ستصل Warhounds إلى بلايستيشن أو أجهزة نينتندو؟ يقول المطور إن إكس '
+                           'بوكس جهازها المنزلي الوحيد لمدة شهر على الأقل بعد الإطلاق، مع التخطيط '
+                           'لنسخ أجهزة أخرى لاحقا دون تواريخ معلنة بعد.'),
+                          ('p',
+                           'كم تستغرق مهمة Warhounds؟ صمم الاستوديو المهام لتستغرق نحو 25 إلى 40 '
+                           'دقيقة، مع صعوبة قابلة للضبط وحفظ متاح في أي وقت.')]},
+          'fr': {'title': 'Warhounds sort aujourd’hui sur Xbox : tactique de mercenaires au tour '
+                          'par tour, Play Anywhere et prix de 34,99 $',
+                 'excerpt': 'La semaine de Noël est calme côté grosses sorties, mais les fans de '
+                            'tactique ont droit à un vrai lancement aujourd’hui, 23 décembre 2026 '
+                            ': Warhounds, le jeu de stratégie au tour par tour sur une escouade de '
+                            'mercenaires inspiré de XCOM et Jagged Alliance, arrive sur Xbox '
+                            'Series X|S et PC avec Xbox Play Anywhere pour 34,99 $. Voici ce que '
+                            'propose la campagne, comment fonctionne son combat moins aléatoire, '
+                            'et ce qu’il faut savoir sur le Game Pass avant d’acheter.',
+                 'seo_title': 'Warhounds sur Xbox le 23 décembre 2026 : prix, Play Anywhere, Game '
+                              'Pass | Actualités jeux en ligne gratuits',
+                 'seo_desc': 'Warhounds sort sur Xbox Series X|S et PC le 23 décembre 2026 pour '
+                             '34,99 $ avec Xbox Play Anywhere. Tactique de mercenaires au tour par '
+                             'tour inspirée de XCOM, cinq classes, gestion de base — et les '
+                             'meilleurs jeux en ligne gratuits à jouer maintenant.',
+                 'body': [('p',
+                           'La semaine de Noël est d’ordinaire la plus calme du calendrier des '
+                           'jeux vidéo, ce qui rend le lancement du jour facile à repérer. '
+                           'Warhounds, jeu de tactique et de stratégie au tour par tour consacré à '
+                           'une escouade de mercenaires d’élite, arrive aujourd’hui 23 décembre '
+                           '2026 sur Xbox Series X|S, avec la compatibilité Xbox Play Anywhere '
+                           'pour PC Windows via le Microsoft Store. C’est la sortie tactique phare '
+                           'de la semaine, et pour les fans de XCOM, de Jagged Alliance et des '
+                           'jeux de stratégie réfléchis — y compris les joueurs de jeux en ligne '
+                           'gratuits qui aiment planifier chaque coup dans nos {cat:strategy|jeux '
+                           'de stratégie} — c’est une sortie vraiment intéressante : une campagne '
+                           'fondée sur la planification, les contournements et les conséquences '
+                           'plutôt que sur la chance.'),
+                          ('h2', 'Date de sortie, prix et plateformes de Warhounds sur Xbox'),
+                          ('p',
+                           'Les faits d’abord. Warhounds sort le 23 décembre 2026 sur Xbox Series '
+                           'X|S et sur PC via le Microsoft Store, au prix de 34,99 $ sur la '
+                           'boutique Xbox américaine. Le développeur The First Studios et '
+                           'l’éditeur Brightika ont annoncé la version Xbox le 16 décembre, et la '
+                           'liste hebdomadaire Xbox Wire du 18 décembre a confirmé la date. Le jeu '
+                           'est solo, optimisé pour Xbox Series X|S, et prend en charge les succès '
+                           'Xbox et les sauvegardes cloud. Il est classé Teen pour violence et '
+                           'sang, ce qui colle à son ton de film d’action à l’ancienne.'),
+                          ('p',
+                           'Ce n’est pas un jeu tout neuf sorti de nulle part. Warhounds est '
+                           'd’abord sorti sur PC via Steam le 11 août 2026 : la version Xbox '
+                           'arrive donc avec environ quatre mois de correctifs et de '
+                           'rééquilibrages derrière elle. Le studio a indiqué que la Xbox serait '
+                           'sa seule console pendant au moins un mois après le lancement, des '
+                           'versions pour d’autres consoles étant prévues plus tard sans dates '
+                           'annoncées. Si vous jouez uniquement sur PlayStation ou sur le matériel '
+                           'Nintendo, il faudra attendre ; si vous possédez une Xbox ou un PC '
+                           'Windows, c’est aujourd’hui votre jour.'),
+                          ('h2',
+                           'Une campagne de mercenaires dans une Afrique futuriste alternative'),
+                          ('p',
+                           'Warhounds vous place à la tête d’une compagnie de mercenaires menant '
+                           'campagne dans une Afrique futuriste alternative au-delà de 2035. Le '
+                           'concept, selon les mots du studio, est une équipe d’élite d’opérateurs '
+                           'audacieux et stylés, dans une ambiance de film d’action à l’ancienne, '
+                           'et une guerre dont vous décidez l’issue mission après mission. Ce '
+                           'cadre compte : vous n’êtes pas une armée régulière qui obéit aux '
+                           'ordres, mais une société privée qui choisit ses contrats, ses factions '
+                           'alliées, et qui vit avec les conséquences. Vos décisions déterminent '
+                           'les missions, l’équipement et les alliés accessibles, si bien que deux '
+                           'campagnes peuvent se dérouler très différemment selon qui vous aidez '
+                           'et qui vous froissez.'),
+                          ('p',
+                           'Entre les missions, vous gérez la base. Vous recrutez des combattants, '
+                           'améliorez les installations, achetez de l’équipement et gérez la '
+                           'logistique, les finances, les fournitures médicales et le repos des '
+                           'opérateurs blessés. Vous recueillez aussi du renseignement et menez '
+                           'des opérations secrètes avant d’engager votre escouade. C’est la '
+                           'boucle familière et satisfaisante que les joueurs de XCOM adorent — '
+                           'combattre, récupérer, s’améliorer, choisir le prochain contrat — '
+                           'habillée d’une histoire de mercenaires où l’argent et la réputation '
+                           'sont des ressources au même titre que les munitions. Les missions sont '
+                           'conçues pour durer environ 25 à 40 minutes : un contrat tient dans une '
+                           'session du soir, tandis que la couche campagne récompense les longues '
+                           'sessions.'),
+                          ('h2',
+                           'Un combat moins aléatoire : contournements, balistique et couvertures '
+                           'destructibles'),
+                          ('p',
+                           'La promesse la plus distinctive de Warhounds est sa façon de traiter '
+                           'l’aléatoire. Chaque tour, dit le studio, est décidé davantage par '
+                           'votre planification et votre tactique que par le hasard. La règle '
+                           'phare est simple et séduisante : il n’y a pas de tirs manqués à bout '
+                           'portant. Contournez un ennemi et rapprochez-vous, et le tir touche à '
+                           'coup sûr, avec 100 % de chances de réussite. Quiconque a vu un soldat '
+                           'manquer une cible à deux cases dans un autre jeu tactique comprendra '
+                           'pourquoi cette seule règle attire l’attention.'),
+                          ('p',
+                           'Autour de ce cœur, le modèle de combat repose sur une balistique '
+                           'réaliste, des couvertures destructibles, un jeu vertical et une '
+                           'vigilance en cône. Vous calculez les lignes de tir et les angles de '
+                           'contournement, brisez les couvertures derrière lesquelles se cachent '
+                           'les ennemis et prenez les hauteurs avant eux. Une couverture est une '
+                           'protection, pas un bouclier permanent : ce qui garde votre opérateur '
+                           'en vie ce tour-ci peut n’être que décombres au suivant. La létalité '
+                           'des combats est élevée, donc chaque décision compte : une avancée '
+                           'imprudente peut coûter un combattant vétéran que vous avez recruté, '
+                           'équipé et auquel vous vous êtes attaché, et le jeu attend de vous que '
+                           'vous soigniez les blessures, évacuiez sous le feu et protégiez vos '
+                           'opérateurs clés plutôt que de les sacrifier.'),
+                          ('p',
+                           'Votre arsenal mêle le travail d’infanterie classique et l’équipement '
+                           'du futur proche. Drones, scanners de combat, fumée et camouflage '
+                           'optique peuvent être déployés et améliorés, permettant à une escouade '
+                           'bien préparée de façonner le champ de bataille avant le premier tir. '
+                           'La difficulté peut être réglée d’un défi punitif à une partie plus '
+                           'détendue, et la sauvegarde est possible à tout moment, ce qui rend le '
+                           'jeu plus accueillant pour les nouveaux venus que ses inspirations '
+                           'hardcore ne le laissent penser. Si vous aimez ce sentiment de déjouer '
+                           'une carte par la réflexion, nos {game:tower-defense-kingdom|Tower '
+                           'Defense Kingdom} et {game:territory-io-arena|Territory.io Arena} '
+                           'offrent le même plaisir de planification sous forme de jeux en ligne '
+                           'gratuits instantanés.'),
+                          ('h2', 'Cinq classes et des mercenaires avec de la personnalité'),
+                          ('p',
+                           'La composition d’escouade repose sur cinq classes : Assaut, '
+                           'Spécialiste, Sniper, Mitrailleur et Grenadier. Bien les combiner est '
+                           'la base d’une bonne équipe : des troupes d’assaut pour approcher et '
+                           'finir, un sniper pour punir les ennemis exposés depuis les hauteurs, '
+                           'un mitrailleur pour verrouiller une rue en vigilance, un grenadier '
+                           'pour briser couvertures et groupes, et un spécialiste pour les tâches '
+                           'techniques. Les mercenaires sont recrutés comme des individus dotés '
+                           'd’une personnalité et d’équipements pensés pour la mission, '
+                           'délibérément sans corvées, si bien que choisir qui emmener est une '
+                           'décision tactique plutôt qu’une gestion d’inventaire.'),
+                          ('p',
+                           'La version PC a déjà évolué depuis août. La mise à jour 1.0.2 de '
+                           'septembre a rééquilibré la progression de la campagne, ajouté une '
+                           'armure exosquelette de fin de partie et permis de choisir la classe '
+                           'des recrues au lieu d’accepter celle attribuée par le jeu. Ce soutien '
+                           'après lancement rassure les joueurs Xbox qui rejoignent maintenant : '
+                           'la campagne qu’ils reçoivent aujourd’hui est plus aboutie que celle '
+                           'd’août, et le studio a montré qu’il écoute les retours d’équilibrage.'),
+                          ('h2', 'Xbox Play Anywhere, Game Pass et la question Steam'),
+                          ('p',
+                           'Trois détails d’achat méritent d’être bien compris. D’abord, Xbox Play '
+                           'Anywhere signifie qu’un seul achat numérique couvre la version Xbox '
+                           'Series X|S et la version PC Windows via le Microsoft Store, avec '
+                           'sauvegardes cloud entre les deux — idéal si vous jouez sur le canapé '
+                           'et au bureau. Ensuite, Warhounds n’est pas répertorié comme un titre '
+                           'Xbox Game Pass : les abonnés ne doivent pas s’attendre à le voir '
+                           'apparaître automatiquement dans leur bibliothèque ; c’est un achat, '
+                           'pas un ajout d’abonnement. Enfin, Play Anywhere ne se connecte pas à '
+                           'Steam : si vous possédez déjà la version PC là-bas, la version Xbox '
+                           'est un achat séparé, et votre progression Steam ne suit pas.'),
+                          ('p',
+                           'À 34,99 $, le prix se situe dans la gamme intermédiaire devenue le '
+                           'foyer des jeux de stratégie ambitieux : bien en dessous d’un '
+                           'blockbuster plein tarif, bien au-dessus d’un téléchargement '
+                           'occasionnel. Pour les joueurs qui utiliseront aussi la copie PC, Play '
+                           'Anywhere rend ce prix plus facile à justifier. Pour les autres, la '
+                           'question est simplement de savoir si une boucle de missions de 25 à 40 '
+                           'minutes avec une compagnie de mercenaires persistante ressemble à '
+                           'votre jeu de la semaine de Noël. Dans une semaine sans gros '
+                           'blockbuster pour capter l’attention, Warhounds a le champ libre auprès '
+                           'du public tactique.'),
+                          ('h2', 'Pourquoi la tactique au tour par tour continue de prospérer'),
+                          ('p',
+                           'Warhounds dit aussi quelque chose de la direction des jeux de '
+                           'stratégie fin 2026. La tactique au tour par tour prospère parce '
+                           'qu’elle respecte le temps et l’intelligence du joueur : aucun réflexe '
+                           'requis, chaque décision visible, chaque erreur la vôtre. Le même '
+                           'attrait anime les échecs, la défense de tours et les jeux de '
+                           'territoire dans le navigateur, où les jeux en ligne gratuits '
+                           'permettent de tester un plan en quelques minutes sans téléchargement. '
+                           'Qu’il s’agisse d’un contrat de mercenaires au-delà de 2035 ou d’une '
+                           'défense rapide d’un royaume sur GoPlayNova, le plaisir est identique : '
+                           'lire le plateau, s’engager sur un plan, et le voir fonctionner. Vous '
+                           'pouvez suivre d’autres lancements comme celui-ci dans notre '
+                           '{articles|section articles}.'),
+                          ('h2', 'FAQ du lancement Xbox de Warhounds'),
+                          ('p',
+                           'Quand Warhounds sort-il sur Xbox ? Aujourd’hui, 23 décembre 2026, sur '
+                           'Xbox Series X|S et PC Windows via le Microsoft Store, avec Xbox Play '
+                           'Anywhere.'),
+                          ('p',
+                           'Combien coûte Warhounds ? 34,99 $ sur la boutique Xbox américaine. Les '
+                           'prix régionaux peuvent différer, vérifiez donc votre boutique locale.'),
+                          ('p',
+                           'Warhounds est-il dans le Xbox Game Pass ? Non. Xbox Wire ne le '
+                           'répertorie pas comme titre Game Pass, il faut donc l’acheter '
+                           'séparément.'),
+                          ('p',
+                           'Warhounds arrive-t-il sur PlayStation ou les consoles Nintendo ? Le '
+                           'développeur indique que la Xbox est sa seule console pendant au moins '
+                           'un mois après le lancement, des versions pour d’autres consoles étant '
+                           'prévues plus tard sans dates annoncées.'),
+                          ('p',
+                           'Combien de temps dure une mission de Warhounds ? Le studio conçoit les '
+                           'missions pour durer environ 25 à 40 minutes, avec une difficulté '
+                           'réglable et une sauvegarde possible à tout moment.')]},
+          'es': {'title': 'Warhounds llega hoy a Xbox: táctica de mercenarios por turnos, Play '
+                          'Anywhere y precio de 34,99 $',
+                 'excerpt': 'La semana de Navidad es tranquila en grandes lanzamientos, pero los '
+                            'fans de la táctica reciben hoy, 23 de diciembre de 2026, un '
+                            'lanzamiento de verdad: Warhounds, el juego de estrategia por turnos '
+                            'sobre un escuadrón de mercenarios inspirado en XCOM y Jagged '
+                            'Alliance, llega a Xbox Series X|S y PC con Xbox Play Anywhere por '
+                            '34,99 $. Esto es lo que ofrece la campaña, cómo funciona su combate '
+                            'menos aleatorio y qué debes saber sobre Game Pass antes de comprar.',
+                 'seo_title': 'Warhounds en Xbox el 23 de diciembre de 2026: precio, Play '
+                              'Anywhere, Game Pass | Noticias de juegos gratis online',
+                 'seo_desc': 'Warhounds llega a Xbox Series X|S y PC el 23 de diciembre de 2026 '
+                             'por 34,99 $ con Xbox Play Anywhere. Táctica de mercenarios por '
+                             'turnos inspirada en XCOM, cinco clases y gestión de base, además de '
+                             'los mejores juegos gratis online para jugar ahora.',
+                 'body': [('p',
+                           'La semana de Navidad suele ser el tramo más tranquilo del calendario '
+                           'de videojuegos, lo que hace que el lanzamiento de hoy sea fácil de '
+                           'detectar. Warhounds, un juego de táctica y estrategia por turnos sobre '
+                           'un escuadrón de mercenarios de élite, llega hoy, 23 de diciembre de '
+                           '2026, a Xbox Series X|S, con compatibilidad Xbox Play Anywhere para PC '
+                           'con Windows a través de Microsoft Store. Es el lanzamiento táctico '
+                           'destacado de la semana, y para los fans de XCOM, Jagged Alliance y los '
+                           'juegos de estrategia reflexivos —incluidos los jugadores de juegos '
+                           'gratis online que disfrutan planificando cada movimiento en nuestros '
+                           '{cat:strategy|juegos de estrategia}— es un lanzamiento realmente '
+                           'interesante: una campaña construida sobre la planificación, el '
+                           'flanqueo y las consecuencias, no sobre la suerte.'),
+                          ('h2', 'Fecha de lanzamiento, precio y plataformas de Warhounds en Xbox'),
+                          ('p',
+                           'Primero los hechos. Warhounds se lanza el 23 de diciembre de 2026 en '
+                           'Xbox Series X|S y en PC a través de Microsoft Store, con un precio de '
+                           '34,99 $ en la tienda Xbox de Estados Unidos. El desarrollador The '
+                           'First Studios y el editor Brightika anunciaron la versión de Xbox el '
+                           '16 de diciembre, y la lista semanal de Xbox Wire del 18 de diciembre '
+                           'confirmó la fecha. El juego es para un jugador, está optimizado para '
+                           'Xbox Series X|S y admite logros de Xbox y guardado en la nube. Tiene '
+                           'clasificación Teen por violencia y sangre, acorde con su tono de '
+                           'película de acción clásica.'),
+                          ('p',
+                           'No es un juego completamente nuevo que aparece de la nada. Warhounds '
+                           'se lanzó primero en PC a través de Steam el 11 de agosto de 2026, así '
+                           'que la versión de Xbox llega con unos cuatro meses de parches y '
+                           'reequilibrios a sus espaldas. El estudio ha dicho que Xbox será su '
+                           'única consola durante al menos un mes tras el lanzamiento, con '
+                           'versiones para otras consolas previstas más adelante y sin fechas '
+                           'anunciadas todavía. Si solo juegas en PlayStation o en hardware de '
+                           'Nintendo, tendrás que esperar; si tienes una Xbox o un PC con Windows, '
+                           'hoy es tu día.'),
+                          ('h2', 'Una campaña de mercenarios en una África futurista alternativa'),
+                          ('p',
+                           'Warhounds te pone al mando de una compañía de mercenarios que libra '
+                           'una campaña en una África futurista alternativa más allá de 2035. La '
+                           'propuesta, en palabras del propio estudio, es un equipo de élite de '
+                           'operadores audaces y con estilo, con aire de película de acción '
+                           'clásica, y una guerra cuyo resultado decides misión a misión. Ese '
+                           'marco importa: no eres un ejército regular que obedece órdenes, sino '
+                           'una empresa privada que elige contratos, escoge facciones aliadas y '
+                           'vive con las consecuencias. Tus decisiones determinan qué misiones, '
+                           'equipo y aliados estarán disponibles, de modo que dos campañas pueden '
+                           'desarrollarse de forma muy distinta según a quién ayudes y a quién '
+                           'enfades.'),
+                          ('p',
+                           'Entre misiones gestionas la base. Reclutas combatientes, mejoras '
+                           'instalaciones, compras equipo y gestionas la logística, las finanzas, '
+                           'los suministros médicos y el descanso de los operadores heridos. '
+                           'También reúnes inteligencia y ejecutas operaciones encubiertas antes '
+                           'de comprometer a tu escuadrón. Es el bucle familiar y satisfactorio '
+                           'que adoran los jugadores de XCOM —combatir, recuperarse, mejorar, '
+                           'elegir el siguiente contrato— vestido con una historia de mercenarios '
+                           'donde el dinero y la reputación son recursos como la munición. Las '
+                           'misiones están diseñadas para durar unos 25 a 40 minutos, así que un '
+                           'contrato encaja en una sesión nocturna, mientras que la capa de '
+                           'campaña recompensa sentarse para una sesión larga.'),
+                          ('h2',
+                           'Combate con menos azar: flanqueo, balística y cobertura destructible'),
+                          ('p',
+                           'La promesa más distintiva de Warhounds es cómo trata la aleatoriedad. '
+                           'Cada turno, dice el estudio, lo decide más tu planificación y tu '
+                           'táctica que el azar. La regla estrella es simple y atractiva: no hay '
+                           'fallos a quemarropa. Flanquea a un enemigo y acércate, y el disparo '
+                           'acierta seguro, con un 100 por ciento de probabilidad. Quien haya '
+                           'visto a un soldado fallar un objetivo a dos casillas en otro juego '
+                           'táctico entenderá por qué esa sola regla llama la atención.'),
+                          ('p',
+                           'Alrededor de ese núcleo, el modelo de combate se basa en balística '
+                           'realista, cobertura destructible, juego vertical y vigilancia en cono. '
+                           'Calculas líneas de fuego y ángulos de flanqueo, rompes la cobertura '
+                           'tras la que se esconden los enemigos y tomas el terreno elevado antes '
+                           'que ellos. La cobertura es protección, no un escudo permanente: lo que '
+                           'mantiene vivo a tu operador este turno puede ser escombros al '
+                           'siguiente. La letalidad del combate es alta, así que las decisiones '
+                           'cuentan: un avance descuidado puede costarte un combatiente veterano '
+                           'que has reclutado, equipado y al que has cogido cariño, y el juego '
+                           'espera que trates las heridas, evacúes bajo fuego y protejas a tus '
+                           'operadores clave en lugar de sacrificarlos.'),
+                          ('p',
+                           'Tu arsenal mezcla el trabajo clásico de infantería con equipo del '
+                           'futuro cercano. Drones, escáneres de combate, humo y camuflaje óptico '
+                           'pueden desplegarse y mejorarse, permitiendo a un escuadrón bien '
+                           'preparado moldear el campo de batalla antes del primer disparo. La '
+                           'dificultad puede ajustarse desde un desafío brutal hasta una partida '
+                           'más relajada, y puedes guardar en cualquier momento, lo que hace el '
+                           'juego más amable con los recién llegados de lo que sugieren sus '
+                           'inspiraciones hardcore. Si te gusta esa sensación de superar un mapa '
+                           'pensando, nuestros {game:tower-defense-kingdom|Tower Defense Kingdom} '
+                           'y {game:territory-io-arena|Territory.io Arena} ofrecen el mismo placer '
+                           'de planificación en forma de juegos gratis online instantáneos.'),
+                          ('h2', 'Cinco clases y mercenarios con personalidad'),
+                          ('p',
+                           'La construcción del escuadrón gira en torno a cinco clases: Asalto, '
+                           'Especialista, Francotirador, Ametrallador y Granadero. Combinarlas '
+                           'bien es la base de un buen equipo: tropas de asalto para acercarse y '
+                           'rematar, un francotirador para castigar enemigos expuestos desde el '
+                           'terreno elevado, un ametrallador para cerrar una calle con vigilancia, '
+                           'un granadero para romper coberturas y grupos, y un especialista para '
+                           'las tareas técnicas. Los mercenarios se contratan como individuos con '
+                           'personalidad y equipamiento centrado en la misión, deliberadamente sin '
+                           'tareas tediosas, de modo que elegir a quién llevar es una decisión '
+                           'táctica y no una gestión de inventario.'),
+                          ('p',
+                           'La versión de PC ya ha crecido desde agosto. La actualización 1.0.2 de '
+                           'septiembre reequilibró la progresión de la campaña, añadió armadura de '
+                           'exoesqueleto para el tramo final y permitió elegir la clase de los '
+                           'reclutas en lugar de aceptar la asignada por el juego. Ese apoyo tras '
+                           'el lanzamiento tranquiliza a los jugadores de Xbox que se unen ahora: '
+                           'la campaña que reciben hoy está más pulida que la de agosto, y el '
+                           'estudio ha demostrado que escucha los comentarios de equilibrio.'),
+                          ('h2', 'Xbox Play Anywhere, Game Pass y la cuestión de Steam'),
+                          ('p',
+                           'Tres detalles de compra conviene tener claros. Primero, Xbox Play '
+                           'Anywhere significa que una sola compra digital cubre la versión de '
+                           'Xbox Series X|S y la de PC con Windows a través de Microsoft Store, '
+                           'con guardado en la nube entre ambas: ideal si juegas en el sofá y en '
+                           'el escritorio. Segundo, Warhounds no figura como título de Xbox Game '
+                           'Pass, así que los suscriptores no deben esperar que aparezca '
+                           'automáticamente en su biblioteca; es una compra, no una incorporación '
+                           'de suscripción. Tercero, Play Anywhere no se conecta con Steam: si ya '
+                           'tienes la versión de PC allí, la de Xbox es una compra separada y tu '
+                           'progreso de Steam no se transfiere.'),
+                          ('p',
+                           'A 34,99 $, el precio se sitúa en la gama media que se ha convertido en '
+                           'el hogar de los juegos de estrategia ambiciosos: muy por debajo de un '
+                           'éxito de precio completo y muy por encima de una descarga casual. Para '
+                           'quienes también usen la copia de PC, Play Anywhere hace ese precio más '
+                           'fácil de justificar. Para los demás, la pregunta es simplemente si un '
+                           'bucle de misiones de 25 a 40 minutos con una compañía de mercenarios '
+                           'persistente suena como tu juego de la semana de Navidad. En una semana '
+                           'sin un gran éxito compitiendo por la atención, Warhounds tiene el '
+                           'camino despejado hacia el público táctico.'),
+                          ('h2', 'Por qué la táctica por turnos sigue prosperando'),
+                          ('p',
+                           'Warhounds también dice algo sobre hacia dónde va la estrategia a '
+                           'finales de 2026. La táctica por turnos prospera porque respeta el '
+                           'tiempo y la inteligencia del jugador: no exige reflejos, cada decisión '
+                           'es visible y cada error es tuyo. El mismo atractivo impulsa el '
+                           'ajedrez, la defensa de torres y los juegos de territorio en el '
+                           'navegador, donde los juegos gratis online permiten probar un plan en '
+                           'minutos sin descargar nada. Ya sea un contrato de mercenarios más allá '
+                           'de 2035 o una defensa rápida de un reino en GoPlayNova, el placer es '
+                           'idéntico: leer el tablero, comprometerte con un plan y verlo '
+                           'funcionar. Puedes seguir más lanzamientos como este en nuestra '
+                           '{articles|sección de artículos}.'),
+                          ('h2', 'Preguntas frecuentes del lanzamiento de Warhounds en Xbox'),
+                          ('p',
+                           '¿Cuándo sale Warhounds en Xbox? Hoy, 23 de diciembre de 2026, en Xbox '
+                           'Series X|S y PC con Windows a través de Microsoft Store, con Xbox Play '
+                           'Anywhere.'),
+                          ('p',
+                           '¿Cuánto cuesta Warhounds? 34,99 $ en la tienda Xbox de Estados Unidos. '
+                           'Los precios regionales pueden variar, así que consulta tu tienda '
+                           'local.'),
+                          ('p',
+                           '¿Está Warhounds en Xbox Game Pass? No. Xbox Wire no lo lista como '
+                           'título de Game Pass, así que debe comprarse por separado.'),
+                          ('p',
+                           '¿Llegará Warhounds a PlayStation o a consolas Nintendo? El '
+                           'desarrollador dice que Xbox es su única consola durante al menos un '
+                           'mes tras el lanzamiento, con versiones para otras consolas previstas '
+                           'más adelante y sin fechas anunciadas.'),
+                          ('p',
+                           '¿Cuánto dura una misión de Warhounds? El estudio diseña las misiones '
+                           'para durar unos 25 a 40 minutos, con dificultad ajustable y guardado '
+                           'disponible en cualquier momento.')]},
+          'pt': {'title': 'Warhounds chega hoje à Xbox: tática de mercenários por turnos, Play '
+                          'Anywhere e preço de 34,99 $',
+                 'excerpt': 'A semana de Natal é calma em grandes lançamentos, mas os fãs de '
+                            'tática recebem hoje, 23 de dezembro de 2026, um lançamento a sério: '
+                            'Warhounds, o jogo de estratégia por turnos sobre um esquadrão de '
+                            'mercenários inspirado em XCOM e Jagged Alliance, chega à Xbox Series '
+                            'X|S e ao PC com Xbox Play Anywhere por 34,99 $. Eis o que a campanha '
+                            'oferece, como funciona o seu combate menos aleatório e o que saber '
+                            'sobre o Game Pass antes de comprar.',
+                 'seo_title': 'Warhounds na Xbox a 23 de dezembro de 2026: preço, Play Anywhere, '
+                              'Game Pass | Notícias de jogos grátis online',
+                 'seo_desc': 'Warhounds chega à Xbox Series X|S e ao PC a 23 de dezembro de 2026 '
+                             'por 34,99 $ com Xbox Play Anywhere. Tática de mercenários por turnos '
+                             'inspirada em XCOM, cinco classes e gestão de base, além dos melhores '
+                             'jogos grátis online para jogar agora.',
+                 'body': [('p',
+                           'A semana de Natal costuma ser o período mais calmo do calendário dos '
+                           'videojogos, o que torna o lançamento de hoje fácil de detetar. '
+                           'Warhounds, um jogo de tática e estratégia por turnos sobre um '
+                           'esquadrão de mercenários de elite, chega hoje, 23 de dezembro de 2026, '
+                           'à Xbox Series X|S, com compatibilidade Xbox Play Anywhere para PC '
+                           'Windows através da Microsoft Store. É o lançamento tático em destaque '
+                           'da semana e, para os fãs de XCOM, Jagged Alliance e jogos de '
+                           'estratégia ponderados — incluindo os jogadores de jogos grátis online '
+                           'que gostam de planear cada movimento nos nossos {cat:strategy|jogos de '
+                           'estratégia} — é um lançamento realmente interessante: uma campanha '
+                           'construída sobre planeamento, flanqueamento e consequências, não sobre '
+                           'a sorte.'),
+                          ('h2', 'Data de lançamento, preço e plataformas de Warhounds na Xbox'),
+                          ('p',
+                           'Primeiro os factos. Warhounds é lançado a 23 de dezembro de 2026 na '
+                           'Xbox Series X|S e no PC através da Microsoft Store, com o preço de '
+                           '34,99 $ na loja Xbox dos Estados Unidos. O programador The First '
+                           'Studios e a editora Brightika anunciaram a versão Xbox a 16 de '
+                           'dezembro, e a lista semanal do Xbox Wire de 18 de dezembro confirmou a '
+                           'data. O jogo é para um jogador, otimizado para Xbox Series X|S, e '
+                           'suporta conquistas Xbox e gravações na nuvem. Tem classificação Teen '
+                           'por violência e sangue, em sintonia com o seu tom de filme de ação '
+                           'clássico.'),
+                          ('p',
+                           'Não é um jogo totalmente novo a surgir do nada. Warhounds foi lançado '
+                           'primeiro no PC através da Steam a 11 de agosto de 2026, pelo que a '
+                           'versão Xbox chega com cerca de quatro meses de correções e '
+                           'reequilíbrios atrás de si. O estúdio afirmou que a Xbox será a sua '
+                           'única consola durante pelo menos um mês após o lançamento, com versões '
+                           'para outras consolas planeadas para mais tarde e sem datas anunciadas. '
+                           'Se joga apenas na PlayStation ou em hardware Nintendo, terá de '
+                           'esperar; se tem uma Xbox ou um PC Windows, hoje é o seu dia.'),
+                          ('h2', 'Uma campanha de mercenários numa África futurista alternativa'),
+                          ('p',
+                           'Warhounds coloca-o no comando de uma companhia de mercenários em '
+                           'campanha numa África futurista alternativa para lá de 2035. A '
+                           'proposta, nas palavras do próprio estúdio, é uma equipa de elite de '
+                           'operadores audazes e com estilo, num ambiente de filme de ação '
+                           'clássico, e uma guerra cujo desfecho decide missão a missão. Esse '
+                           'enquadramento importa: não é um exército regular a obedecer a ordens, '
+                           'mas uma empresa privada que escolhe contratos, escolhe fações aliadas '
+                           'e vive com as consequências. As suas decisões determinam que missões, '
+                           'equipamento e aliados ficam disponíveis, pelo que duas campanhas podem '
+                           'desenrolar-se de forma muito diferente conforme quem ajuda e quem '
+                           'irrita.'),
+                          ('p',
+                           'Entre missões, gere a base. Recruta combatentes, melhora instalações, '
+                           'compra equipamento e trata da logística, das finanças, dos suprimentos '
+                           'médicos e do descanso dos operadores feridos. Também recolhe '
+                           'informações e executa operações encobertas antes de comprometer o '
+                           'esquadrão. É o ciclo familiar e satisfatório que os jogadores de XCOM '
+                           'adoram — combater, recuperar, melhorar, escolher o próximo contrato — '
+                           'vestido com uma história de mercenários onde o dinheiro e a reputação '
+                           'são recursos como as munições. As missões são concebidas para durar '
+                           'cerca de 25 a 40 minutos, pelo que um contrato cabe numa sessão '
+                           'noturna, enquanto a camada de campanha recompensa sentar-se para uma '
+                           'sessão longa.'),
+                          ('h2',
+                           'Combate com menos azar: flanqueamento, balística e cobertura '
+                           'destrutível'),
+                          ('p',
+                           'A promessa mais distintiva de Warhounds é a forma como trata a '
+                           'aleatoriedade. Cada turno, diz o estúdio, é decidido mais pelo seu '
+                           'planeamento e pela sua tática do que pelo azar. A regra principal é '
+                           'simples e apelativa: não há falhas à queima-roupa. Flanqueie um '
+                           'inimigo e aproxime-se, e o tiro acerta de certeza, com 100 por cento '
+                           'de probabilidade. Quem já viu um soldado falhar um alvo a duas casas '
+                           'noutro jogo tático perceberá por que razão essa regra, sozinha, chama '
+                           'a atenção.'),
+                          ('p',
+                           'À volta desse núcleo, o modelo de combate assenta em balística '
+                           'realista, cobertura destrutível, jogo vertical e vigilância em cone. '
+                           'Calcula linhas de fogo e ângulos de flanqueamento, destrói a cobertura '
+                           'atrás da qual os inimigos se escondem e toma o terreno elevado antes '
+                           'deles. A cobertura é proteção, não um escudo permanente: o que mantém '
+                           'o seu operador vivo neste turno pode ser escombros no seguinte. A '
+                           'letalidade do combate é elevada, pelo que as decisões contam: um '
+                           'avanço descuidado pode custar-lhe um combatente veterano que recrutou, '
+                           'equipou e a quem se afeiçoou, e o jogo espera que trate ferimentos, '
+                           'evacue sob fogo e proteja os seus operadores-chave em vez de os '
+                           'sacrificar.'),
+                          ('p',
+                           'O seu arsenal mistura o trabalho clássico de infantaria com '
+                           'equipamento do futuro próximo. Drones, scanners de combate, fumo e '
+                           'camuflagem ótica podem ser utilizados e melhorados, permitindo a um '
+                           'esquadrão bem preparado moldar o campo de batalha antes do primeiro '
+                           'tiro. A dificuldade pode ser ajustada de um desafio brutal a uma '
+                           'partida mais relaxada, e pode gravar a qualquer momento, o que torna o '
+                           'jogo mais acolhedor para recém-chegados do que as suas inspirações '
+                           'hardcore sugerem. Se gosta dessa sensação de superar um mapa a pensar, '
+                           'os nossos {game:tower-defense-kingdom|Tower Defense Kingdom} e '
+                           '{game:territory-io-arena|Territory.io Arena} oferecem o mesmo prazer '
+                           'de planeamento em forma de jogos grátis online instantâneos.'),
+                          ('h2', 'Cinco classes e mercenários com personalidade'),
+                          ('p',
+                           'A construção do esquadrão gira em torno de cinco classes: Assalto, '
+                           'Especialista, Sniper, Metralhador e Granadeiro. Combiná-las bem é a '
+                           'base de uma boa equipa: tropas de assalto para aproximar e finalizar, '
+                           'um sniper para punir inimigos expostos a partir do terreno elevado, um '
+                           'metralhador para fechar uma rua com vigilância, um granadeiro para '
+                           'destruir coberturas e grupos, e um especialista para as tarefas '
+                           'técnicas. Os mercenários são contratados como indivíduos com '
+                           'personalidade e equipamento centrado na missão, deliberadamente sem '
+                           'tarefas aborrecidas, pelo que escolher quem levar é uma decisão tática '
+                           'e não uma gestão de inventário.'),
+                          ('p',
+                           'A versão PC já cresceu desde agosto. A atualização 1.0.2 de setembro '
+                           'reequilibrou a progressão da campanha, acrescentou armadura de '
+                           'exoesqueleto para a fase final e permitiu escolher a classe dos '
+                           'recrutas em vez de aceitar a atribuída pelo jogo. Esse apoio após o '
+                           'lançamento tranquiliza os jogadores Xbox que se juntam agora: a '
+                           'campanha que recebem hoje está mais polida do que a de agosto, e o '
+                           'estúdio mostrou que ouve os comentários sobre equilíbrio.'),
+                          ('h2', 'Xbox Play Anywhere, Game Pass e a questão da Steam'),
+                          ('p',
+                           'Três detalhes de compra merecem atenção. Primeiro, Xbox Play Anywhere '
+                           'significa que uma única compra digital cobre a versão Xbox Series X|S '
+                           'e a versão PC Windows através da Microsoft Store, com gravações na '
+                           'nuvem entre ambas — ideal se joga no sofá e na secretária. Segundo, '
+                           'Warhounds não está listado como título Xbox Game Pass, pelo que os '
+                           'subscritores não devem esperar vê-lo aparecer automaticamente na '
+                           'biblioteca; é uma compra, não uma adição de subscrição. Terceiro, Play '
+                           'Anywhere não se liga à Steam: se já tem a versão PC lá, a versão Xbox '
+                           'é uma compra separada e o seu progresso na Steam não é transferido.'),
+                          ('p',
+                           'A 34,99 $, o preço situa-se na gama média que se tornou a casa dos '
+                           'jogos de estratégia ambiciosos: bem abaixo de um sucesso a preço '
+                           'inteiro e bem acima de um download casual. Para quem também usar a '
+                           'cópia PC, o Play Anywhere torna esse preço mais fácil de justificar. '
+                           'Para os restantes, a questão é simplesmente se um ciclo de missões de '
+                           '25 a 40 minutos com uma companhia de mercenários persistente soa como '
+                           'o seu jogo da semana de Natal. Numa semana sem um grande sucesso a '
+                           'competir pela atenção, Warhounds tem o caminho livre junto do público '
+                           'tático.'),
+                          ('h2', 'Por que razão a tática por turnos continua a prosperar'),
+                          ('p',
+                           'Warhounds também diz algo sobre o rumo da estratégia no final de 2026. '
+                           'A tática por turnos prospera porque respeita o tempo e a inteligência '
+                           'do jogador: não exige reflexos, cada decisão é visível e cada erro é '
+                           'seu. O mesmo atrativo impulsiona o xadrez, a defesa de torres e os '
+                           'jogos de território no navegador, onde os jogos grátis online permitem '
+                           'testar um plano em minutos sem descarregar nada. Seja um contrato de '
+                           'mercenários para lá de 2035 ou uma defesa rápida de um reino no '
+                           'GoPlayNova, o prazer é idêntico: ler o tabuleiro, comprometer-se com '
+                           'um plano e vê-lo funcionar. Pode acompanhar mais lançamentos como este '
+                           'na nossa {articles|secção de artigos}.'),
+                          ('h2', 'Perguntas frequentes do lançamento de Warhounds na Xbox'),
+                          ('p',
+                           'Quando sai Warhounds na Xbox? Hoje, 23 de dezembro de 2026, na Xbox '
+                           'Series X|S e no PC Windows através da Microsoft Store, com Xbox Play '
+                           'Anywhere.'),
+                          ('p',
+                           'Quanto custa Warhounds? 34,99 $ na loja Xbox dos Estados Unidos. Os '
+                           'preços regionais podem variar, por isso verifique a sua loja local.'),
+                          ('p',
+                           'Warhounds está no Xbox Game Pass? Não. O Xbox Wire não o lista como '
+                           'título Game Pass, pelo que tem de ser comprado separadamente.'),
+                          ('p',
+                           'Warhounds chegará à PlayStation ou às consolas Nintendo? O programador '
+                           'diz que a Xbox é a sua única consola durante pelo menos um mês após o '
+                           'lançamento, com versões para outras consolas planeadas para mais tarde '
+                           'e sem datas anunciadas.'),
+                          ('p',
+                           'Quanto dura uma missão de Warhounds? O estúdio concebe as missões para '
+                           'durar cerca de 25 a 40 minutos, com dificuldade ajustável e gravação '
+                           'disponível a qualquer momento.')]}}},
+{'slug': 'dune-awakening-blood-and-ice-december-2026-polar-sink',
  'date': '2026-12-22',
  'hero': 'dune-awakening-blood-ice-desert-dunes-photo.webp',
  'hero_kind': 'real',
