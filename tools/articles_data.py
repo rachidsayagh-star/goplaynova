@@ -15,7 +15,832 @@
 # Body blocks: ("h2", text) / ("p", text). Inline internal links:
 #   {game:<slug>|<label>}  {cat:<slug>|<label>}  {articles|<label>}
 # Arabic copy is Fusha (owner order). No invented statistics or fake news.
-ARTICLES = [
+ARTICLES = [{'slug': 'merge-match-march-december-23-2026-ps5-xbox-match-3-rpg',
+ 'date': '2026-12-23',
+ 'hero': 'chess-strategy-board-photo.webp',
+ 'hero_kind': 'real',
+ 'inline': 'merge-match-march-fantasy-army-grid-art.webp',
+ 'inline_kind': 'generated',
+ 'inline_alt': {'en': 'Colourful fantasy art of a match-3 grid of coins, shields and swords '
+                      'summoning a tiny knight army before a castle',
+                'ar': 'رسم خيالي ملوّن لشبكة مطابقة ثلاثية من العملات والدروع والسيوف تستدعي جيش '
+                      'فرسان صغيرا أمام قلعة',
+                'fr': 'Illustration fantastique colorée d’une grille match-3 de pièces, boucliers '
+                      'et épées invoquant une petite armée de chevaliers devant un château',
+                'es': 'Arte de fantasía colorido de una cuadrícula match-3 de monedas, escudos y '
+                      'espadas que invoca un pequeño ejército de caballeros ante un castillo',
+                'pt': 'Arte de fantasia colorida de uma grelha match-3 de moedas, escudos e '
+                      'espadas a invocar um pequeno exército de cavaleiros diante de um castelo'},
+ 'related': ['jewel-quest', 'fruit-merge', 'tower-defense-kingdom', 'chess-kingdom-masters'],
+ 'i18n': {'en': {'title': 'Merge Match March Launches Today on PS5 and Xbox: The Match-3 RPG Where '
+                          'Every Match Summons a Soldier',
+                 'excerpt': 'Merge Match March arrives on 23 December 2026 for PS4, PS5, Xbox One, '
+                            'Xbox Series X|S and Windows. Match weapons to summon troops, build '
+                            'your deck, and defend the kingdom — for $9.99, or $7.99 at launch on '
+                            'Xbox in the US.',
+                 'seo_title': 'Merge Match March PS5 & Xbox Launch 23 Dec 2026: Match-3 RPG Guide '
+                              '| Free Online Games News',
+                 'seo_desc': 'Merge Match March launches 23 December 2026 on PS5, PS4, Xbox and '
+                             'PC: match-3 puzzle battles, deck-building, Play Anywhere and a $7.99 '
+                             'US Xbox launch price. Plus free online match-3 games to play now.',
+                 'body': [('p',
+                           'Merge Match March is the most interesting small launch of Christmas '
+                           'week for puzzle players, and it arrives today, 23 December 2026, on '
+                           'PlayStation 4, PlayStation 5, Xbox One, Xbox Series X|S and Windows '
+                           'PC. The idea is instantly readable and quietly clever: it looks like a '
+                           'friendly match-3 puzzle game, the kind millions of people already '
+                           'understand from free online games, but every match you make has a '
+                           'battlefield consequence. Match three weapons and a soldier joins your '
+                           'army. Match four or five and you field more troops and rank them up '
+                           'faster. By the end of a mission, the board you solved and the army '
+                           'that fought for you are really the same decision seen from two sides.'),
+                          ('h2', 'Merge Match March release date, platforms and price'),
+                          ('p',
+                           'First, the confirmed facts. Merge Match March launches on 23 December '
+                           '2026, published by Eastasiasoft and developed by Eastasiasoft with ZOO '
+                           'Corporation, according to the official Xbox store listing. On Xbox it '
+                           'is a single-player title optimised for Xbox Series X|S, with Smart '
+                           'Delivery, Xbox Play Anywhere, cloud saves, 4K Ultra HD and 60fps+ '
+                           'listed among its capabilities. Play Anywhere matters more than it '
+                           'sounds: one digital Xbox purchase covers both the console and Windows '
+                           'versions under the same Microsoft account, so a player with an Xbox at '
+                           'home and a laptop on the road buys the game once, not twice.'),
+                          ('p',
+                           'The price is part of the story. The US Xbox store lists Merge Match '
+                           'March at $9.99, reduced to $7.99 in a launch sale saving $2.00, with '
+                           'the offer shown as ending in 14 days when we checked. In the United '
+                           'Kingdom, the PlayStation Store lists the PS4 and PS5 digital bundle at '
+                           '£7.99, so both console generations are included in one purchase there '
+                           'too. It is not included in Game Pass at launch, according to launch '
+                           'coverage, so this is a small purchase rather than a subscription '
+                           'download. In a Christmas week with no giant blockbuster release, a '
+                           'complete puzzle RPG for roughly the price of a coffee and a sandwich '
+                           'is exactly the kind of game that gets discovered.'),
+                          ('h2', 'How Merge Match March actually plays'),
+                          ('p',
+                           'Before each mission you arrange your units in deck-building fashion, '
+                           'choosing which heroes and troops can appear. When the battle starts, a '
+                           'grid of coins, shields, weapons and crates appears. You swap icons on '
+                           'that grid to make matches, and matching weapons unlocks troops from '
+                           'your deck and sends them into battle on a low-poly 3D battlefield. '
+                           'Your job is to command an army of heroes protecting the kingdom from '
+                           'invading monsters, but you never steer a knight directly with a stick. '
+                           'You are the strategist above the board, and the puzzle grid is your '
+                           'order book.'),
+                          ('p',
+                           'The matching rules give the game its depth. Matching three weapons '
+                           'evolves them into a unit. Matching four or five increases the number '
+                           'of troops and makes it easier to rank them up, so a bigger match is '
+                           'not just more points, it is a stronger army. Coins are not filler '
+                           'either: matching coin icons creates money bags and treasure chests '
+                           'that feed your growth between fights. Position matters as well, '
+                           'because where a unit appears on the grid can give it a more '
+                           'advantageous spot in the field. Add training, combining favourite '
+                           'units and triggering skills to turn the tide of battle, and a simple '
+                           'swap becomes a real tactical choice: recruit now, save for a '
+                           'four-match, take the coins, or set up the board for next turn. Fans of '
+                           'our {cat:match-3|match-3 games} and {cat:strategy|strategy games} will '
+                           'recognise both halves of that decision immediately.'),
+                          ('h2', 'Not a brand-new game — and that is good news'),
+                          ('p',
+                           'Merge Match March is a console arrival, not a game appearing from '
+                           'nowhere. It began life as a mobile title in 2024 and reached Steam and '
+                           'Nintendo Switch in October 2025, so the version landing on PlayStation '
+                           'and Xbox today arrives with its formula already tested by earlier '
+                           'players. That history is worth knowing before you buy: if you played '
+                           'the phone or PC version, what is new today is the platform list, the '
+                           'console controls and the $9.99 price, not a completely different game. '
+                           'If you have never played it, you are getting the mature version of the '
+                           'idea rather than a rough first draft.'),
+                          ('p',
+                           'That journey from phone to console also says something about where '
+                           'puzzle games are heading in 2026. Match-3 is one of the most '
+                           'understood mechanics on Earth — swap, match three, watch something '
+                           'satisfying happen — so designers keep attaching new consequences to '
+                           'it: kingdoms, armies, deck-building, skills. It is the same reason '
+                           'browser puzzle games keep growing. A player who enjoys a quick board '
+                           'of {game:jewel-quest|Jewel Quest} or merging fruit in '
+                           '{game:fruit-merge|Fruit Merge} already has the core skill Merge Match '
+                           'March asks for; the new pleasure is watching that skill command a '
+                           'battlefield instead of only clearing a board.'),
+                          ('h2', 'Beginner tips: match smarter, march further'),
+                          ('p',
+                           'A few habits separate a clean first run from a frustrating one. Build '
+                           'a balanced deck before you blame the grid, because the board can only '
+                           'summon what you brought: a sturdy frontline unit, a damage dealer and '
+                           'something cheap you can field quickly will serve you better than a '
+                           'deck stuffed with one unit type. In battle, take the three-match now '
+                           'if your field is empty — an army that exists beats a perfect match '
+                           'that arrives too late — then hunt four and five matches once you have '
+                           'bodies on the field and ranking up becomes the priority. Do not ignore '
+                           'coins for ten turns in a row, or you will reach a hard mission with '
+                           'undertrained troops. Finally, think about position before you swap: a '
+                           'match made in a good spot can place a tough unit exactly where the '
+                           'monster pressure is heaviest.'),
+                          ('p',
+                           'The same thinking improves almost every puzzle game, which is why '
+                           'Merge Match March is such a good bridge title. Players who like '
+                           'planning a defence will feel at home with '
+                           '{game:tower-defense-kingdom|Tower Defense Kingdom}, while players who '
+                           'enjoy out-thinking an opponent move by move can test themselves in '
+                           '{game:chess-kingdom-masters|Chess Kingdom Masters}. All of them reward '
+                           'the same virtue: looking one move further than the obvious match.'),
+                          ('h2', 'Who should buy Merge Match March, and who should skip it'),
+                          ('p',
+                           'Buy it if you like match-3 puzzles but wish they had stakes, if you '
+                           'enjoy light deck-building and training a favourite squad, or if you '
+                           'want a single-player game for the holidays that does not demand a '
+                           'forty-hour commitment. The low-poly 3D battlefields give it a '
+                           'different look from a flat puzzle board, and the Play Anywhere and '
+                           'cross-generation bundles make the small price go further. Skip it, for '
+                           'now, if you want multiplayer — it is advertised as a single-player '
+                           'game — or if you are looking for a cinematic story, real-time '
+                           'character action or long dialogue-driven exploration. This is a '
+                           'strategist’s puzzle game, not an action RPG, and it is happiest when '
+                           'you judge it on those terms.'),
+                          ('p',
+                           'For GoPlayNova readers, the lesson of Merge Match March is a happy '
+                           'one: the match-3 board you already love in free online games is now '
+                           'strong enough to carry an entire fantasy army on consoles. While you '
+                           'decide, you can warm up right here in the browser, no download and no '
+                           'account, in our {articles|articles section} and puzzle categories — '
+                           'then march into the kingdom with your matching eye already trained.'),
+                          ('h2', 'Merge Match March FAQ'),
+                          ('p',
+                           'When does Merge Match March launch, and on which platforms? It '
+                           'launches on 23 December 2026 on PS4, PS5, Xbox One, Xbox Series X|S '
+                           'and Windows PC, published by Eastasiasoft with ZOO Corporation. '
+                           'Earlier versions appeared on mobile in 2024 and on Steam and Nintendo '
+                           'Switch in October 2025.'),
+                          ('p',
+                           'How much does Merge Match March cost? The US Xbox store lists $9.99, '
+                           'reduced to $7.99 in a launch sale when we checked, and the UK '
+                           'PlayStation Store lists the PS4 and PS5 bundle at £7.99. Prices and '
+                           'sale dates can differ by region, so check your own store before '
+                           'buying. It is not in Game Pass at launch.'),
+                          ('p',
+                           'Is Merge Match March multiplayer? No. The store listings describe it '
+                           'as a single-player game. You command your army alone against invading '
+                           'monsters, mission by mission.'),
+                          ('p',
+                           'What makes Merge Match March different from a normal match-3 game? In '
+                           'a normal match-3 game, a match clears tiles and scores points. Here, '
+                           'matching weapons summons and ranks up real troops from a deck you '
+                           'built, coins become money bags and treasure chests, and unit position '
+                           'on the grid affects the battlefield — so every swap is both a puzzle '
+                           'move and a military order.')]},
+          'ar': {'title': 'لعبة Merge Match March تنطلق اليوم على PS5 وإكس بوكس: لعبة ألغاز مطابقة '
+                          'ثلاثية كل مطابقة فيها تستدعي جنديا',
+                 'excerpt': 'تصل Merge Match March في 23 ديسمبر 2026 إلى PS4 وPS5 وXbox One وXbox '
+                            'Series X|S وWindows. طابِق الأسلحة لاستدعاء الجنود، وابنِ مجموعتك، '
+                            'واحمِ المملكة، بسعر 9.99 دولار، أو 7.99 دولار عند الإطلاق على إكس '
+                            'بوكس في الولايات المتحدة.',
+                 'seo_title': 'إطلاق Merge Match March على PS5 وإكس بوكس في 23 ديسمبر 2026: دليل '
+                              'لعبة المطابقة الثلاثية | أخبار ألعاب مجانية أونلاين',
+                 'seo_desc': 'تنطلق Merge Match March في 23 ديسمبر 2026 على PS5 وPS4 وإكس بوكس '
+                             'والحاسوب: معارك ألغاز مطابقة ثلاثية وبناء مجموعات وPlay Anywhere '
+                             'وسعر إطلاق 7.99 دولار على إكس بوكس الأمريكي. إضافة إلى ألعاب مطابقة '
+                             'ثلاثية مجانية أونلاين للعب الآن.',
+                 'body': [('p',
+                           'تُعد Merge Match March أكثر إطلاقات أسبوع عيد الميلاد الصغيرة إثارة '
+                           'لاهتمام محبي الألغاز، وتصل اليوم، 23 ديسمبر 2026، إلى PlayStation 4 '
+                           'وPlayStation 5 وXbox One وXbox Series X|S وحاسوب Windows. الفكرة واضحة '
+                           'من أول نظرة وذكية بهدوء: تبدو لعبة مطابقة ثلاثية ودودة، من النوع الذي '
+                           'يفهمه ملايين اللاعبين من ألعاب مجانية أونلاين، لكن كل مطابقة تصنعها '
+                           'لها نتيجة في ساحة المعركة. طابِق ثلاثة أسلحة فينضم جندي إلى جيشك، '
+                           'وطابِق أربعة أو خمسة فتنشر جنودا أكثر وترقّيهم بسرعة أكبر. وفي نهاية '
+                           'المهمة، تكون اللوحة التي حللتها والجيش الذي قاتل من أجلك قرارا واحدا '
+                           'يُرى من جهتين.'),
+                          ('h2', 'تاريخ إصدار Merge Match March ومنصاتها وسعرها'),
+                          ('p',
+                           'أولا، الحقائق المؤكدة. تنطلق Merge Match March في 23 ديسمبر 2026، من '
+                           'نشر Eastasiasoft وتطوير Eastasiasoft مع ZOO Corporation، وفق صفحة متجر '
+                           'إكس بوكس الرسمية. على إكس بوكس هي لعبة فردية محسّنة لـXbox Series X|S، '
+                           'مع Smart Delivery وXbox Play Anywhere والحفظ السحابي ودقة 4K Ultra HD '
+                           'ومعدل 60 إطارا أو أكثر ضمن قدراتها المعلنة. وميزة Play Anywhere أهم '
+                           'مما تبدو: شراء رقمي واحد على إكس بوكس يشمل نسختي المنصة وWindows تحت '
+                           'حساب Microsoft نفسه، فيشتري اللاعب الذي عنده إكس بوكس في البيت وحاسوب '
+                           'محمول في الطريق اللعبة مرة واحدة لا مرتين.'),
+                          ('p',
+                           'السعر جزء من القصة. يعرض متجر إكس بوكس الأمريكي Merge Match March بسعر '
+                           '9.99 دولار، مخفضا إلى 7.99 دولار في تخفيض إطلاق يوفر دولارين، وكان '
+                           'العرض ينتهي بعد 14 يوما عند فحصنا. وفي المملكة المتحدة يعرض متجر '
+                           'PlayStation حزمة PS4 وPS5 الرقمية بسعر 7.99 جنيه، فتشمل عملية شراء '
+                           'واحدة جيلي المنصة هناك أيضا. واللعبة غير مشمولة في Game Pass عند '
+                           'الإطلاق، وفق تغطيات الإطلاق، فهي شراء صغير لا تنزيل ضمن اشتراك. وفي '
+                           'أسبوع عيد ميلاد بلا إصدار ضخم، تكون لعبة ألغاز وتقمص أدوار كاملة بسعر '
+                           'قهوة وساندويتش تقريبا هي بالضبط نوع الألعاب التي يكتشفها اللاعبون.'),
+                          ('h2', 'كيف تُلعب Merge Match March فعليا'),
+                          ('p',
+                           'قبل كل مهمة ترتّب وحداتك بأسلوب بناء المجموعات، فتختار الأبطال والجنود '
+                           'الذين يمكن أن يظهروا. وعندما تبدأ المعركة تظهر شبكة من العملات والدروع '
+                           'والأسلحة والصناديق. تبدّل الأيقونات على تلك الشبكة لصنع المطابقات، '
+                           'ومطابقة الأسلحة تفتح جنودا من مجموعتك وترسلهم إلى المعركة في ساحة '
+                           'ثلاثية الأبعاد بأسلوب Low-Poly. مهمتك قيادة جيش أبطال يحمي المملكة من '
+                           'وحوش غازية، لكنك لا توجّه فارسا مباشرة بعصا التحكم أبدا؛ أنت '
+                           'الاستراتيجي فوق اللوحة، وشبكة الألغاز هي دفتر أوامرك.'),
+                          ('p',
+                           'قواعد المطابقة هي ما يمنح اللعبة عمقها. مطابقة ثلاثة أسلحة تطوّرها إلى '
+                           'وحدة، ومطابقة أربعة أو خمسة تزيد عدد الجنود وتسهّل ترقيتهم، فالمطابقة '
+                           'الأكبر ليست نقاطا أكثر فقط، بل جيش أقوى. والعملات ليست حشوا أيضا: '
+                           'مطابقة أيقونات العملات تصنع أكياس مال وصناديق كنز تغذّي نموك بين '
+                           'المعارك. والموقع مهم كذلك، لأن مكان ظهور الوحدة على الشبكة قد يمنحها '
+                           'موضعا أفضل في الميدان. أضف إلى ذلك تدريب الوحدات المفضلة ودمجها وتفعيل '
+                           'المهارات لقلب مجرى المعركة، فيصبح التبديل البسيط قرارا تكتيكيا حقيقيا: '
+                           'أجنّد الآن، أم أنتظر مطابقة أربعة، أم آخذ العملات، أم أهيئ اللوحة '
+                           'للدور التالي؟ وسيتعرف محبو {cat:match-3|ألعاب المطابقة الثلاثية} '
+                           'و{cat:strategy|ألعاب الاستراتيجية} عندنا على نصفي هذا القرار فورا.'),
+                          ('h2', 'ليست لعبة جديدة كليا، وهذا خبر جيد'),
+                          ('p',
+                           'وصول Merge Match March إلى المنصات المنزلية ليس ظهور لعبة من العدم. '
+                           'بدأت حياتها لعبة هاتف في 2024 ووصلت إلى Steam وNintendo Switch في '
+                           'أكتوبر 2025، فالنسخة التي تحط اليوم على PlayStation وإكس بوكس تصل '
+                           'وصيغتها مجرّبة من لاعبين سابقين. هذه الخلفية جديرة بالمعرفة قبل '
+                           'الشراء: إن لعبت نسخة الهاتف أو الحاسوب، فالجديد اليوم هو قائمة المنصات '
+                           'وأدوات تحكم المنصة وسعر 9.99 دولار، لا لعبة مختلفة تماما. وإن لم '
+                           'تلعبها من قبل، فأنت تحصل على النسخة الناضجة من الفكرة لا على مسودة '
+                           'أولى خشنة.'),
+                          ('p',
+                           'تلك الرحلة من الهاتف إلى المنصة تقول أيضا شيئا عن اتجاه ألعاب الألغاز '
+                           'في 2026. المطابقة الثلاثية من أكثر الآليات فهما على وجه الأرض — بدّل، '
+                           'طابِق ثلاثة، وشاهد شيئا مُرضيا يحدث — فيواصل المصممون ربط نتائج جديدة '
+                           'بها: ممالك وجيوش وبناء مجموعات ومهارات. وهو السبب نفسه الذي يجعل ألعاب '
+                           'ألغاز المتصفح تنمو باستمرار. فاللاعب الذي يستمتع بلوحة سريعة في '
+                           '{game:jewel-quest|Jewel Quest} أو بدمج الفاكهة في '
+                           '{game:fruit-merge|Fruit Merge} يملك أصلا المهارة الأساسية التي تطلبها '
+                           'Merge Match March؛ والمتعة الجديدة أن تشاهد تلك المهارة تقود ساحة '
+                           'معركة بدل الاكتفاء بتصفية لوحة.'),
+                          ('h2', 'نصائح للمبتدئين: طابِق بذكاء وتقدّم أبعد'),
+                          ('p',
+                           'بعض العادات تفصل بين جولة أولى نظيفة وأخرى محبطة. ابنِ مجموعة متوازنة '
+                           'قبل أن تلوم الشبكة، لأن اللوحة لا تستدعي إلا ما جلبته: وحدة خط أمامي '
+                           'صلبة، ووحدة ضرر، وشيء رخيص تنشره بسرعة، خير من مجموعة مكدسة بنوع واحد '
+                           'من الوحدات. وفي المعركة خذ مطابقة الثلاثة الآن إن كان ميدانك فارغا — '
+                           'جيش موجود خير من مطابقة مثالية تصل متأخرة — ثم طارِد مطابقات الأربعة '
+                           'والخمسة بعد أن يصبح عندك جنود في الميدان وتصبح الترقية هي الأولوية. '
+                           'ولا تتجاهل العملات عشرة أدوار متتالية، وإلا وصلت إلى مهمة صعبة بجنود '
+                           'ناقصي التدريب. وأخيرا فكّر في الموقع قبل التبديل: مطابقة في موضع جيد '
+                           'قد تضع وحدة قوية حيث ضغط الوحوش أشد بالضبط.'),
+                          ('p',
+                           'التفكير نفسه يحسّن كل لعبة ألغاز تقريبا، ولهذا تُعد Merge Match March '
+                           'لعبة جسر ممتازة. من يحب تخطيط دفاع سيشعر بالراحة في '
+                           '{game:tower-defense-kingdom|Tower Defense Kingdom}، ومن يستمتع بالتفوق '
+                           'على خصم حركة بعد حركة يمكنه اختبار نفسه في '
+                           '{game:chess-kingdom-masters|Chess Kingdom Masters}. كلها تكافئ الفضيلة '
+                           'نفسها: النظر حركة واحدة أبعد من المطابقة الواضحة.'),
+                          ('h2', 'من ينبغي أن يشتري Merge Match March ومن ينبغي أن يتجاوزها'),
+                          ('p',
+                           'اشترها إن كنت تحب ألغاز المطابقة الثلاثية وتتمنى أن تكون لها عواقب، أو '
+                           'تستمتع ببناء مجموعات خفيف وتدريب فرقة مفضلة، أو تريد لعبة فردية '
+                           'للعطلات لا تطلب التزاما من أربعين ساعة. ساحاتها ثلاثية الأبعاد بأسلوب '
+                           'Low-Poly تمنحها مظهرا مختلفا عن لوحة ألغاز مسطحة، وحزمتا Play Anywhere '
+                           'وعبر الجيلين تجعلان السعر الصغير يذهب أبعد. وتجاوزها حاليا إن كنت تريد '
+                           'لعبا جماعيا — فهي معلنة لعبة فردية — أو تبحث عن قصة سينمائية أو حركة '
+                           'شخصيات في الزمن الحقيقي أو استكشاف طويل تقوده الحوارات. هذه لعبة ألغاز '
+                           'استراتيجي، لا لعبة تقمص أدوار حركية، وهي أسعد حين تحكم عليها بشروطها '
+                           'تلك.'),
+                          ('p',
+                           'ولقراء GoPlayNova، درس Merge Match March سعيد: لوحة المطابقة الثلاثية '
+                           'التي تحبها أصلا في ألعاب مجانية أونلاين صارت قوية بما يكفي لحمل جيش '
+                           'خيالي كامل على المنصات المنزلية. وبينما تقرر، يمكنك الإحماء هنا في '
+                           'المتصفح مباشرة، بلا تنزيل وبلا حساب، في {articles|قسم المقالات} وفئات '
+                           'الألغاز عندنا، ثم تتقدم إلى المملكة وعينك على المطابقة مدرّبة أصلا.'),
+                          ('h2', 'أسئلة شائعة عن Merge Match March'),
+                          ('p',
+                           'متى تنطلق Merge Match March وعلى أي منصات؟ تنطلق في 23 ديسمبر 2026 على '
+                           'PS4 وPS5 وXbox One وXbox Series X|S وحاسوب Windows، من نشر '
+                           'Eastasiasoft مع ZOO Corporation. وظهرت نسخ سابقة على الهاتف في 2024 '
+                           'وعلى Steam وNintendo Switch في أكتوبر 2025.'),
+                          ('p',
+                           'كم سعر Merge Match March؟ يعرض متجر إكس بوكس الأمريكي 9.99 دولار، '
+                           'مخفضا إلى 7.99 دولار في تخفيض إطلاق عند فحصنا، ويعرض متجر PlayStation '
+                           'البريطاني حزمة PS4 وPS5 بسعر 7.99 جنيه. قد تختلف الأسعار وتواريخ '
+                           'التخفيض حسب المنطقة، فافحص متجرك قبل الشراء. وهي غير موجودة في Game '
+                           'Pass عند الإطلاق.'),
+                          ('p',
+                           'هل Merge Match March لعبة جماعية؟ لا. تصفها صفحات المتاجر بأنها لعبة '
+                           'فردية؛ تقود جيشك وحدك ضد وحوش غازية، مهمة بعد مهمة.'),
+                          ('p',
+                           'ما الذي يميز Merge Match March عن لعبة مطابقة ثلاثية عادية؟ في اللعبة '
+                           'العادية تصفّي المطابقة البلاطات وتمنح النقاط. هنا مطابقة الأسلحة '
+                           'تستدعي جنودا حقيقيين وترقّيهم من مجموعة بنيتها، والعملات تصبح أكياس '
+                           'مال وصناديق كنز، وموقع الوحدة على الشبكة يؤثر في ساحة المعركة، فكل '
+                           'تبديل حركة ألغاز وأمر عسكري في آن واحد.')]},
+          'fr': {'title': 'Merge Match March sort aujourd’hui sur PS5 et Xbox : le RPG match-3 où '
+                          'chaque combinaison invoque un soldat',
+                 'excerpt': 'Merge Match March arrive le 23 décembre 2026 sur PS4, PS5, Xbox One, '
+                            'Xbox Series X|S et Windows. Combinez des armes pour invoquer des '
+                            'troupes, construisez votre deck et défendez le royaume, pour 9,99 $, '
+                            'ou 7,99 $ au lancement sur Xbox aux États-Unis.',
+                 'seo_title': 'Sortie Merge Match March PS5 et Xbox le 23 déc. 2026 : guide du RPG '
+                              'match-3 | Actualités jeux gratuits en ligne',
+                 'seo_desc': 'Merge Match March sort le 23 décembre 2026 sur PS5, PS4, Xbox et PC '
+                             ': batailles puzzle match-3, deck-building, Play Anywhere et prix de '
+                             'lancement de 7,99 $ sur Xbox US. Plus des jeux match-3 gratuits en '
+                             'ligne à jouer maintenant.',
+                 'body': [('p',
+                           'Merge Match March est le petit lancement le plus intéressant de la '
+                           'semaine de Noël pour les joueurs de puzzle, et il arrive aujourd’hui, '
+                           'le 23 décembre 2026, sur PlayStation 4, PlayStation 5, Xbox One, Xbox '
+                           'Series X|S et PC Windows. L’idée se comprend instantanément et elle '
+                           'est discrètement maligne : on dirait un sympathique jeu de puzzle '
+                           'match-3, du genre que des millions de personnes connaissent déjà grâce '
+                           'aux jeux gratuits en ligne, mais chaque combinaison a une conséquence '
+                           'sur le champ de bataille. Combinez trois armes et un soldat rejoint '
+                           'votre armée. Combinez-en quatre ou cinq et vous déployez plus de '
+                           'troupes en les faisant monter en grade plus vite. À la fin d’une '
+                           'mission, le plateau que vous avez résolu et l’armée qui a combattu '
+                           'pour vous sont en réalité la même décision vue des deux côtés.'),
+                          ('h2', 'Date de sortie, plateformes et prix de Merge Match March'),
+                          ('p',
+                           'D’abord, les faits confirmés. Merge Match March sort le 23 décembre '
+                           '2026, publié par Eastasiasoft et développé par Eastasiasoft avec ZOO '
+                           'Corporation, selon la fiche officielle du magasin Xbox. Sur Xbox, '
+                           'c’est un titre solo optimisé pour Xbox Series X|S, avec Smart '
+                           'Delivery, Xbox Play Anywhere, sauvegarde cloud, 4K Ultra HD et 60 fps+ '
+                           'parmi ses capacités annoncées. Play Anywhere compte plus qu’il n’y '
+                           'paraît : un seul achat numérique Xbox couvre les versions console et '
+                           'Windows sous le même compte Microsoft, donc un joueur avec une Xbox à '
+                           'la maison et un portable en déplacement achète le jeu une fois, pas '
+                           'deux.'),
+                          ('p',
+                           'Le prix fait partie de l’histoire. Le magasin Xbox américain affiche '
+                           'Merge Match March à 9,99 $, réduit à 7,99 $ dans une promotion de '
+                           'lancement qui économise 2,00 $, l’offre se terminant dans 14 jours '
+                           'lorsque nous avons vérifié. Au Royaume-Uni, le PlayStation Store '
+                           'affiche le bundle numérique PS4 et PS5 à 7,99 £, les deux générations '
+                           'de console sont donc incluses en un seul achat là aussi. Le jeu n’est '
+                           'pas inclus dans le Game Pass au lancement, selon la couverture de '
+                           'sortie : c’est un petit achat plutôt qu’un téléchargement '
+                           'd’abonnement. Dans une semaine de Noël sans énorme blockbuster, un RPG '
+                           'puzzle complet pour environ le prix d’un café et d’un sandwich est '
+                           'exactement le genre de jeu que l’on découvre.'),
+                          ('h2', 'Comment se joue vraiment Merge Match March'),
+                          ('p',
+                           'Avant chaque mission, vous organisez vos unités en deck-building, en '
+                           'choisissant les héros et les troupes qui pourront apparaître. Quand la '
+                           'bataille commence, une grille de pièces, boucliers, armes et caisses '
+                           'apparaît. Vous échangez les icônes sur cette grille pour créer des '
+                           'combinaisons, et combiner des armes débloque des troupes de votre deck '
+                           'et les envoie au combat sur un champ de bataille 3D low-poly. Votre '
+                           'tâche est de commander une armée de héros qui protège le royaume '
+                           'contre des monstres envahisseurs, mais vous ne dirigez jamais un '
+                           'chevalier directement au stick. Vous êtes le stratège au-dessus du '
+                           'plateau, et la grille de puzzle est votre carnet d’ordres.'),
+                          ('p',
+                           'Les règles de combinaison donnent au jeu sa profondeur. Combiner trois '
+                           'armes les fait évoluer en une unité. En combiner quatre ou cinq '
+                           'augmente le nombre de troupes et facilite leur montée en grade : une '
+                           'plus grande combinaison, ce n’est pas seulement plus de points, c’est '
+                           'une armée plus forte. Les pièces ne sont pas du remplissage non plus : '
+                           'combiner des icônes de pièces crée des sacs d’argent et des coffres au '
+                           'trésor qui alimentent votre progression entre les combats. La position '
+                           'compte également, car l’endroit où une unité apparaît sur la grille '
+                           'peut lui donner une place plus avantageuse sur le terrain. Ajoutez '
+                           'l’entraînement, la fusion de vos unités favorites et le déclenchement '
+                           'de compétences pour renverser le cours de la bataille, et un simple '
+                           'échange devient un vrai choix tactique : recruter maintenant, attendre '
+                           'une combinaison de quatre, prendre les pièces, ou préparer le plateau '
+                           'pour le tour suivant. Les fans de nos {cat:match-3|jeux match-3} et de '
+                           'nos {cat:strategy|jeux de stratégie} reconnaîtront immédiatement les '
+                           'deux moitiés de cette décision.'),
+                          ('h2', 'Pas un jeu entièrement nouveau, et c’est une bonne nouvelle'),
+                          ('p',
+                           'Merge Match March est une arrivée sur console, pas un jeu surgissant '
+                           'de nulle part. Il a commencé comme titre mobile en 2024 et a atteint '
+                           'Steam et la Nintendo Switch en octobre 2025 : la version qui atterrit '
+                           'aujourd’hui sur PlayStation et Xbox arrive donc avec sa formule déjà '
+                           'éprouvée par des joueurs précédents. Cette histoire vaut d’être connue '
+                           'avant d’acheter : si vous avez joué à la version téléphone ou PC, la '
+                           'nouveauté du jour, c’est la liste des plateformes, les contrôles '
+                           'console et le prix de 9,99 $, pas un jeu complètement différent. Si '
+                           'vous n’y avez jamais joué, vous obtenez la version mûre de l’idée '
+                           'plutôt qu’un premier brouillon rugueux.'),
+                          ('p',
+                           'Ce voyage du téléphone à la console dit aussi quelque chose de la '
+                           'direction des jeux de puzzle en 2026. Le match-3 est l’une des '
+                           'mécaniques les mieux comprises de la planète — échanger, combiner '
+                           'trois, regarder quelque chose de satisfaisant se produire — alors les '
+                           'concepteurs continuent d’y attacher de nouvelles conséquences : '
+                           'royaumes, armées, deck-building, compétences. C’est la même raison '
+                           'pour laquelle les jeux de puzzle sur navigateur continuent de grandir. '
+                           'Un joueur qui aime une partie rapide de {game:jewel-quest|Jewel Quest} '
+                           'ou fusionner des fruits dans {game:fruit-merge|Fruit Merge} possède '
+                           'déjà la compétence de base que demande Merge Match March ; le nouveau '
+                           'plaisir, c’est de regarder cette compétence commander un champ de '
+                           'bataille au lieu de simplement vider un plateau.'),
+                          ('h2', 'Conseils de débutant : combinez mieux, marchez plus loin'),
+                          ('p',
+                           'Quelques habitudes séparent une première partie propre d’une partie '
+                           'frustrante. Construisez un deck équilibré avant d’accuser la grille, '
+                           'car le plateau ne peut invoquer que ce que vous avez apporté : une '
+                           'unité de première ligne solide, un faiseur de dégâts et quelque chose '
+                           'de bon marché à déployer vite vous serviront mieux qu’un deck bourré '
+                           'd’un seul type d’unité. En bataille, prenez la combinaison de trois '
+                           'maintenant si votre terrain est vide — une armée qui existe vaut mieux '
+                           'qu’une combinaison parfaite qui arrive trop tard — puis chassez les '
+                           'combinaisons de quatre et cinq une fois des troupes sur le terrain et '
+                           'la montée en grade devenue prioritaire. N’ignorez pas les pièces dix '
+                           'tours de suite, ou vous arriverez à une mission difficile avec des '
+                           'troupes sous-entraînées. Enfin, pensez à la position avant d’échanger '
+                           ': une combinaison faite au bon endroit peut placer une unité robuste '
+                           'exactement là où la pression des monstres est la plus forte.'),
+                          ('p',
+                           'La même réflexion améliore presque tous les jeux de puzzle, et c’est '
+                           'pourquoi Merge Match March est un si bon titre passerelle. Les joueurs '
+                           'qui aiment planifier une défense se sentiront chez eux dans '
+                           '{game:tower-defense-kingdom|Tower Defense Kingdom}, tandis que ceux '
+                           'qui aiment dépasser un adversaire coup après coup peuvent se tester '
+                           'dans {game:chess-kingdom-masters|Chess Kingdom Masters}. Tous '
+                           'récompensent la même vertu : regarder un coup plus loin que la '
+                           'combinaison évidente.'),
+                          ('h2', 'Qui devrait acheter Merge Match March, et qui devrait passer'),
+                          ('p',
+                           'Achetez-le si vous aimez les puzzles match-3 mais souhaitez qu’ils '
+                           'aient des enjeux, si vous appréciez le deck-building léger et '
+                           'l’entraînement d’une escouade favorite, ou si vous voulez un jeu solo '
+                           'pour les fêtes qui n’exige pas un engagement de quarante heures. Ses '
+                           'champs de bataille 3D low-poly lui donnent un aspect différent d’un '
+                           'plateau de puzzle plat, et les bundles Play Anywhere et '
+                           'inter-générations font aller le petit prix plus loin. Passez votre '
+                           'tour, pour l’instant, si vous voulez du multijoueur — il est annoncé '
+                           'comme jeu solo — ou si vous cherchez une histoire cinématographique, '
+                           'de l’action de personnage en temps réel ou une exploration longue '
+                           'guidée par les dialogues. C’est un jeu de puzzle de stratège, pas un '
+                           'RPG d’action, et il est le plus heureux quand on le juge à ces '
+                           'conditions.'),
+                          ('p',
+                           'Pour les lecteurs de GoPlayNova, la leçon de Merge Match March est '
+                           'réjouissante : le plateau match-3 que vous aimez déjà dans les jeux '
+                           'gratuits en ligne est désormais assez fort pour porter une armée '
+                           'fantastique entière sur consoles. Pendant que vous décidez, vous '
+                           'pouvez vous échauffer ici même dans le navigateur, sans téléchargement '
+                           'ni compte, dans notre {articles|section articles} et nos catégories '
+                           'puzzle, puis marcher vers le royaume avec l’œil des combinaisons déjà '
+                           'entraîné.'),
+                          ('h2', 'FAQ Merge Match March'),
+                          ('p',
+                           'Quand sort Merge Match March, et sur quelles plateformes ? Il sort le '
+                           '23 décembre 2026 sur PS4, PS5, Xbox One, Xbox Series X|S et PC '
+                           'Windows, publié par Eastasiasoft avec ZOO Corporation. Des versions '
+                           'antérieures sont apparues sur mobile en 2024 et sur Steam et Nintendo '
+                           'Switch en octobre 2025.'),
+                          ('p',
+                           'Combien coûte Merge Match March ? Le magasin Xbox américain affiche '
+                           '9,99 $, réduit à 7,99 $ en promotion de lancement lors de notre '
+                           'vérification, et le PlayStation Store britannique affiche le bundle '
+                           'PS4 et PS5 à 7,99 £. Les prix et dates de promotion peuvent différer '
+                           'selon la région, vérifiez donc votre propre magasin avant d’acheter. '
+                           'Il n’est pas dans le Game Pass au lancement.'),
+                          ('p',
+                           'Merge Match March est-il multijoueur ? Non. Les fiches des magasins le '
+                           'décrivent comme un jeu solo. Vous commandez votre armée seul contre '
+                           'des monstres envahisseurs, mission après mission.'),
+                          ('p',
+                           'Qu’est-ce qui distingue Merge Match March d’un match-3 normal ? Dans '
+                           'un match-3 normal, une combinaison vide des tuiles et marque des '
+                           'points. Ici, combiner des armes invoque et fait monter en grade de '
+                           'vraies troupes issues d’un deck que vous avez construit, les pièces '
+                           'deviennent des sacs d’argent et des coffres au trésor, et la position '
+                           'des unités sur la grille affecte le champ de bataille : chaque échange '
+                           'est à la fois un coup de puzzle et un ordre militaire.')]},
+          'es': {'title': 'Merge Match March llega hoy a PS5 y Xbox: el RPG match-3 donde cada '
+                          'combinación invoca a un soldado',
+                 'excerpt': 'Merge Match March llega el 23 de diciembre de 2026 a PS4, PS5, Xbox '
+                            'One, Xbox Series X|S y Windows. Combina armas para invocar tropas, '
+                            'construye tu mazo y defiende el reino, por 9,99 $, o 7,99 $ en el '
+                            'lanzamiento en Xbox en Estados Unidos.',
+                 'seo_title': 'Lanzamiento de Merge Match March en PS5 y Xbox el 23 dic 2026: guía '
+                              'del RPG match-3 | Noticias de juegos gratis online',
+                 'seo_desc': 'Merge Match March se lanza el 23 de diciembre de 2026 en PS5, PS4, '
+                             'Xbox y PC: batallas de puzles match-3, construcción de mazos, Play '
+                             'Anywhere y precio de lanzamiento de 7,99 $ en Xbox de EE. UU. '
+                             'Además, juegos match-3 gratis online para jugar ahora.',
+                 'body': [('p',
+                           'Merge Match March es el pequeño lanzamiento más interesante de la '
+                           'semana de Navidad para los jugadores de puzles, y llega hoy, 23 de '
+                           'diciembre de 2026, a PlayStation 4, PlayStation 5, Xbox One, Xbox '
+                           'Series X|S y PC con Windows. La idea se entiende al instante y es '
+                           'discretamente ingeniosa: parece un amable juego de puzles match-3, de '
+                           'los que millones de personas ya conocen por los juegos gratis online, '
+                           'pero cada combinación tiene una consecuencia en el campo de batalla. '
+                           'Combina tres armas y un soldado se une a tu ejército. Combina cuatro o '
+                           'cinco y despliegas más tropas y las asciendes de rango más rápido. Al '
+                           'final de una misión, el tablero que resolviste y el ejército que luchó '
+                           'por ti son en realidad la misma decisión vista desde dos lados.'),
+                          ('h2', 'Fecha de lanzamiento, plataformas y precio de Merge Match March'),
+                          ('p',
+                           'Primero, los hechos confirmados. Merge Match March se lanza el 23 de '
+                           'diciembre de 2026, publicado por Eastasiasoft y desarrollado por '
+                           'Eastasiasoft con ZOO Corporation, según la ficha oficial de la tienda '
+                           'Xbox. En Xbox es un título para un jugador optimizado para Xbox Series '
+                           'X|S, con Smart Delivery, Xbox Play Anywhere, guardado en la nube, 4K '
+                           'Ultra HD y 60 fps+ entre sus capacidades anunciadas. Play Anywhere '
+                           'importa más de lo que parece: una sola compra digital de Xbox cubre '
+                           'las versiones de consola y Windows bajo la misma cuenta de Microsoft, '
+                           'así que un jugador con una Xbox en casa y un portátil de viaje compra '
+                           'el juego una vez, no dos.'),
+                          ('p',
+                           'El precio forma parte de la historia. La tienda Xbox de Estados Unidos '
+                           'muestra Merge Match March a 9,99 $, reducido a 7,99 $ en una oferta de '
+                           'lanzamiento que ahorra 2,00 $, con la oferta terminando en 14 días '
+                           'cuando lo comprobamos. En Reino Unido, la PlayStation Store muestra el '
+                           'paquete digital de PS4 y PS5 a 7,99 £, de modo que ambas generaciones '
+                           'de consola se incluyen en una sola compra también allí. No está '
+                           'incluido en Game Pass en el lanzamiento, según la cobertura de salida, '
+                           'así que es una pequeña compra y no una descarga de suscripción. En una '
+                           'semana de Navidad sin ningún gran éxito de taquilla, un RPG de puzles '
+                           'completo por aproximadamente el precio de un café y un sándwich es '
+                           'exactamente el tipo de juego que se descubre.'),
+                          ('h2', 'Cómo se juega realmente a Merge Match March'),
+                          ('p',
+                           'Antes de cada misión organizas tus unidades al estilo de construcción '
+                           'de mazos, eligiendo qué héroes y tropas pueden aparecer. Cuando '
+                           'empieza la batalla aparece una cuadrícula de monedas, escudos, armas y '
+                           'cajas. Intercambias iconos en esa cuadrícula para crear combinaciones, '
+                           'y combinar armas desbloquea tropas de tu mazo y las envía a la batalla '
+                           'en un campo 3D low-poly. Tu tarea es comandar un ejército de héroes '
+                           'que protege el reino de monstruos invasores, pero nunca diriges a un '
+                           'caballero directamente con el stick. Eres el estratega sobre el '
+                           'tablero, y la cuadrícula de puzle es tu libro de órdenes.'),
+                          ('p',
+                           'Las reglas de combinación dan al juego su profundidad. Combinar tres '
+                           'armas las hace evolucionar en una unidad. Combinar cuatro o cinco '
+                           'aumenta el número de tropas y facilita ascenderlas de rango: una '
+                           'combinación mayor no son solo más puntos, es un ejército más fuerte. '
+                           'Las monedas tampoco son relleno: combinar iconos de monedas crea '
+                           'bolsas de dinero y cofres del tesoro que alimentan tu crecimiento '
+                           'entre combates. La posición también importa, porque el lugar donde una '
+                           'unidad aparece en la cuadrícula puede darle un sitio más ventajoso en '
+                           'el campo. Suma entrenar, fusionar tus unidades favoritas y activar '
+                           'habilidades para dar la vuelta a la batalla, y un simple intercambio '
+                           'se convierte en una verdadera elección táctica: reclutar ahora, '
+                           'esperar una combinación de cuatro, llevarte las monedas o preparar el '
+                           'tablero para el siguiente turno. Los fans de nuestros '
+                           '{cat:match-3|juegos match-3} y {cat:strategy|juegos de estrategia} '
+                           'reconocerán al instante ambas mitades de esa decisión.'),
+                          ('h2', 'No es un juego totalmente nuevo, y eso es una buena noticia'),
+                          ('p',
+                           'Merge Match March es una llegada a consolas, no un juego que aparece '
+                           'de la nada. Empezó como título móvil en 2024 y llegó a Steam y '
+                           'Nintendo Switch en octubre de 2025, así que la versión que aterriza '
+                           'hoy en PlayStation y Xbox llega con su fórmula ya probada por '
+                           'jugadores anteriores. Esa historia merece conocerse antes de comprar: '
+                           'si jugaste la versión de teléfono o PC, lo nuevo hoy es la lista de '
+                           'plataformas, los controles de consola y el precio de 9,99 $, no un '
+                           'juego completamente distinto. Si nunca lo has jugado, obtienes la '
+                           'versión madura de la idea en lugar de un primer borrador áspero.'),
+                          ('p',
+                           'Ese viaje del teléfono a la consola también dice algo sobre hacia '
+                           'dónde van los juegos de puzles en 2026. El match-3 es una de las '
+                           'mecánicas mejor entendidas del planeta — intercambiar, combinar tres, '
+                           'ver cómo sucede algo satisfactorio — así que los diseñadores siguen '
+                           'atándole nuevas consecuencias: reinos, ejércitos, construcción de '
+                           'mazos, habilidades. Es la misma razón por la que los juegos de puzles '
+                           'en navegador siguen creciendo. Un jugador que disfruta una partida '
+                           'rápida de {game:jewel-quest|Jewel Quest} o fusionar fruta en '
+                           '{game:fruit-merge|Fruit Merge} ya tiene la habilidad básica que pide '
+                           'Merge Match March; el nuevo placer es ver esa habilidad comandar un '
+                           'campo de batalla en lugar de limitarse a limpiar un tablero.'),
+                          ('h2', 'Consejos para principiantes: combina mejor, marcha más lejos'),
+                          ('p',
+                           'Algunos hábitos separan una primera partida limpia de una frustrante. '
+                           'Construye un mazo equilibrado antes de culpar a la cuadrícula, porque '
+                           'el tablero solo puede invocar lo que trajiste: una unidad de primera '
+                           'línea sólida, una que haga daño y algo barato que puedas desplegar '
+                           'rápido te servirán mejor que un mazo repleto de un solo tipo de '
+                           'unidad. En batalla, toma ahora la combinación de tres si tu campo está '
+                           'vacío — un ejército que existe vale más que una combinación perfecta '
+                           'que llega tarde — y luego caza combinaciones de cuatro y cinco una vez '
+                           'que tengas tropas en el campo y ascenderlas sea la prioridad. No '
+                           'ignores las monedas diez turnos seguidos, o llegarás a una misión '
+                           'difícil con tropas poco entrenadas. Por último, piensa en la posición '
+                           'antes de intercambiar: una combinación en el sitio adecuado puede '
+                           'colocar una unidad robusta exactamente donde la presión de los '
+                           'monstruos es mayor.'),
+                          ('p',
+                           'El mismo razonamiento mejora casi todos los juegos de puzles, y por '
+                           'eso Merge Match March es un título puente tan bueno. Los jugadores que '
+                           'disfrutan planificar una defensa se sentirán en casa en '
+                           '{game:tower-defense-kingdom|Tower Defense Kingdom}, mientras que '
+                           'quienes disfrutan superando a un rival jugada a jugada pueden ponerse '
+                           'a prueba en {game:chess-kingdom-masters|Chess Kingdom Masters}. Todos '
+                           'recompensan la misma virtud: mirar una jugada más allá de la '
+                           'combinación obvia.'),
+                          ('h2', 'Quién debería comprar Merge Match March y quién debería pasarlo'),
+                          ('p',
+                           'Cómpralo si te gustan los puzles match-3 pero deseas que tuvieran '
+                           'consecuencias, si disfrutas la construcción ligera de mazos y entrenar '
+                           'un escuadrón favorito, o si quieres un juego para un jugador en '
+                           'vacaciones que no exija un compromiso de cuarenta horas. Sus campos de '
+                           'batalla 3D low-poly le dan un aspecto distinto a un tablero de puzle '
+                           'plano, y los paquetes Play Anywhere y entre generaciones hacen que el '
+                           'precio pequeño rinda más. Pásalo, por ahora, si quieres multijugador — '
+                           'se anuncia como juego para un jugador — o si buscas una historia '
+                           'cinematográfica, acción de personaje en tiempo real o exploración '
+                           'larga guiada por diálogos. Es un juego de puzles de estratega, no un '
+                           'RPG de acción, y es más feliz cuando se le juzga en esos términos.'),
+                          ('p',
+                           'Para los lectores de GoPlayNova, la lección de Merge Match March es '
+                           'alegre: el tablero match-3 que ya amas en los juegos gratis online '
+                           'ahora es lo bastante fuerte para cargar un ejército de fantasía entero '
+                           'en consolas. Mientras decides, puedes calentar aquí mismo en el '
+                           'navegador, sin descarga ni cuenta, en nuestra {articles|sección de '
+                           'artículos} y categorías de puzles, y luego marchar al reino con el ojo '
+                           'de combinar ya entrenado.'),
+                          ('h2', 'Preguntas frecuentes de Merge Match March'),
+                          ('p',
+                           '¿Cuándo se lanza Merge Match March y en qué plataformas? Se lanza el '
+                           '23 de diciembre de 2026 en PS4, PS5, Xbox One, Xbox Series X|S y PC '
+                           'con Windows, publicado por Eastasiasoft con ZOO Corporation. Versiones '
+                           'anteriores aparecieron en móvil en 2024 y en Steam y Nintendo Switch '
+                           'en octubre de 2025.'),
+                          ('p',
+                           '¿Cuánto cuesta Merge Match March? La tienda Xbox de Estados Unidos '
+                           'muestra 9,99 $, reducido a 7,99 $ en oferta de lanzamiento cuando lo '
+                           'comprobamos, y la PlayStation Store británica muestra el paquete PS4 y '
+                           'PS5 a 7,99 £. Los precios y fechas de oferta pueden diferir por '
+                           'región, así que comprueba tu propia tienda antes de comprar. No está '
+                           'en Game Pass en el lanzamiento.'),
+                          ('p',
+                           '¿Merge Match March es multijugador? No. Las fichas de las tiendas lo '
+                           'describen como juego para un jugador. Comandas tu ejército solo contra '
+                           'monstruos invasores, misión a misión.'),
+                          ('p',
+                           '¿Qué distingue a Merge Match March de un match-3 normal? En un match-3 '
+                           'normal, una combinación limpia fichas y suma puntos. Aquí, combinar '
+                           'armas invoca y asciende tropas reales de un mazo que construiste, las '
+                           'monedas se convierten en bolsas de dinero y cofres del tesoro, y la '
+                           'posición de las unidades en la cuadrícula afecta al campo de batalla: '
+                           'cada intercambio es a la vez una jugada de puzle y una orden '
+                           'militar.')]},
+          'pt': {'title': 'Merge Match March chega hoje à PS5 e Xbox: o RPG match-3 onde cada '
+                          'combinação invoca um soldado',
+                 'excerpt': 'Merge Match March chega a 23 de dezembro de 2026 à PS4, PS5, Xbox '
+                            'One, Xbox Series X|S e Windows. Combine armas para invocar tropas, '
+                            'construa o seu baralho e defenda o reino, por 9,99 $, ou 7,99 $ no '
+                            'lançamento na Xbox nos Estados Unidos.',
+                 'seo_title': 'Lançamento de Merge Match March na PS5 e Xbox a 23 dez 2026: guia '
+                              'do RPG match-3 | Notícias de jogos grátis online',
+                 'seo_desc': 'Merge Match March lança a 23 de dezembro de 2026 na PS5, PS4, Xbox e '
+                             'PC: batalhas de puzzle match-3, construção de baralhos, Play '
+                             'Anywhere e preço de lançamento de 7,99 $ na Xbox dos EUA. Além de '
+                             'jogos match-3 grátis online para jogar agora.',
+                 'body': [('p',
+                           'Merge Match March é o pequeno lançamento mais interessante da semana '
+                           'de Natal para jogadores de puzzle, e chega hoje, 23 de dezembro de '
+                           '2026, à PlayStation 4, PlayStation 5, Xbox One, Xbox Series X|S e PC '
+                           'Windows. A ideia percebe-se instantaneamente e é discretamente '
+                           'inteligente: parece um simpático jogo de puzzle match-3, do género que '
+                           'milhões de pessoas já conhecem dos jogos grátis online, mas cada '
+                           'combinação tem uma consequência no campo de batalha. Combine três '
+                           'armas e um soldado junta-se ao seu exército. Combine quatro ou cinco e '
+                           'coloca mais tropas em campo, subindo-as de posto mais depressa. No fim '
+                           'de uma missão, o tabuleiro que resolveu e o exército que lutou por si '
+                           'são, na verdade, a mesma decisão vista dos dois lados.'),
+                          ('h2', 'Data de lançamento, plataformas e preço de Merge Match March'),
+                          ('p',
+                           'Primeiro, os factos confirmados. Merge Match March lança a 23 de '
+                           'dezembro de 2026, publicado pela Eastasiasoft e desenvolvido pela '
+                           'Eastasiasoft com a ZOO Corporation, segundo a página oficial da loja '
+                           'Xbox. Na Xbox é um título para um jogador otimizado para Xbox Series '
+                           'X|S, com Smart Delivery, Xbox Play Anywhere, gravação na nuvem, 4K '
+                           'Ultra HD e 60 fps+ entre as capacidades anunciadas. O Play Anywhere '
+                           'importa mais do que parece: uma só compra digital Xbox cobre as '
+                           'versões de consola e Windows sob a mesma conta Microsoft, por isso um '
+                           'jogador com uma Xbox em casa e um portátil em viagem compra o jogo uma '
+                           'vez, não duas.'),
+                          ('p',
+                           'O preço faz parte da história. A loja Xbox dos Estados Unidos mostra '
+                           'Merge Match March a 9,99 $, reduzido para 7,99 $ numa promoção de '
+                           'lançamento que poupa 2,00 $, com a oferta a terminar em 14 dias quando '
+                           'verificámos. No Reino Unido, a PlayStation Store mostra o pacote '
+                           'digital PS4 e PS5 a 7,99 £, pelo que ambas as gerações de consola '
+                           'estão incluídas numa só compra também aí. Não está incluído no Game '
+                           'Pass no lançamento, segundo a cobertura de saída: é uma pequena '
+                           'compra, não um descarregamento de subscrição. Numa semana de Natal sem '
+                           'nenhum enorme sucesso de bilheteira, um RPG de puzzle completo por '
+                           'aproximadamente o preço de um café e uma sandes é exatamente o tipo de '
+                           'jogo que se descobre.'),
+                          ('h2', 'Como se joga realmente Merge Match March'),
+                          ('p',
+                           'Antes de cada missão organiza as suas unidades em estilo de construção '
+                           'de baralhos, escolhendo que heróis e tropas podem aparecer. Quando a '
+                           'batalha começa, surge uma grelha de moedas, escudos, armas e caixotes. '
+                           'Troca ícones nessa grelha para criar combinações, e combinar armas '
+                           'desbloqueia tropas do seu baralho e envia-as para a batalha num campo '
+                           '3D low-poly. A sua tarefa é comandar um exército de heróis que protege '
+                           'o reino de monstros invasores, mas nunca dirige um cavaleiro '
+                           'diretamente com o stick. É o estratega acima do tabuleiro, e a grelha '
+                           'de puzzle é o seu livro de ordens.'),
+                          ('p',
+                           'As regras de combinação dão ao jogo a sua profundidade. Combinar três '
+                           'armas fá-las evoluir para uma unidade. Combinar quatro ou cinco '
+                           'aumenta o número de tropas e facilita subi-las de posto: uma '
+                           'combinação maior não são só mais pontos, é um exército mais forte. As '
+                           'moedas também não são enchimento: combinar ícones de moedas cria sacos '
+                           'de dinheiro e baús do tesouro que alimentam o seu crescimento entre '
+                           'combates. A posição também importa, porque o lugar onde uma unidade '
+                           'aparece na grelha pode dar-lhe um sítio mais vantajoso no campo. Junte '
+                           'treinar, fundir as suas unidades favoritas e ativar habilidades para '
+                           'virar o rumo da batalha, e uma simples troca torna-se uma verdadeira '
+                           'escolha tática: recrutar agora, esperar uma combinação de quatro, '
+                           'ficar com as moedas ou preparar o tabuleiro para o turno seguinte. Os '
+                           'fãs dos nossos {cat:match-3|jogos match-3} e {cat:strategy|jogos de '
+                           'estratégia} reconhecerão de imediato as duas metades dessa decisão.'),
+                          ('h2', 'Não é um jogo totalmente novo, e isso é uma boa notícia'),
+                          ('p',
+                           'Merge Match March é uma chegada às consolas, não um jogo a surgir do '
+                           'nada. Começou como título móvel em 2024 e chegou ao Steam e à Nintendo '
+                           'Switch em outubro de 2025, por isso a versão que aterra hoje na '
+                           'PlayStation e na Xbox chega com a fórmula já testada por jogadores '
+                           'anteriores. Essa história merece ser conhecida antes de comprar: se '
+                           'jogou a versão de telemóvel ou PC, a novidade de hoje é a lista de '
+                           'plataformas, os controlos de consola e o preço de 9,99 $, não um jogo '
+                           'completamente diferente. Se nunca o jogou, recebe a versão madura da '
+                           'ideia em vez de um primeiro rascunho áspero.'),
+                          ('p',
+                           'Essa viagem do telemóvel à consola também diz algo sobre para onde vão '
+                           'os jogos de puzzle em 2026. O match-3 é uma das mecânicas melhor '
+                           'compreendidas do planeta — trocar, combinar três, ver algo '
+                           'satisfatório acontecer — por isso os designers continuam a ligar-lhe '
+                           'novas consequências: reinos, exércitos, construção de baralhos, '
+                           'habilidades. É a mesma razão pela qual os jogos de puzzle no navegador '
+                           'continuam a crescer. Um jogador que gosta de uma partida rápida de '
+                           '{game:jewel-quest|Jewel Quest} ou de fundir fruta em '
+                           '{game:fruit-merge|Fruit Merge} já tem a habilidade básica que Merge '
+                           'Match March pede; o novo prazer é ver essa habilidade comandar um '
+                           'campo de batalha em vez de se limitar a limpar um tabuleiro.'),
+                          ('h2', 'Dicas para principiantes: combine melhor, marche mais longe'),
+                          ('p',
+                           'Alguns hábitos separam uma primeira partida limpa de uma frustrante. '
+                           'Construa um baralho equilibrado antes de culpar a grelha, porque o '
+                           'tabuleiro só pode invocar o que trouxe: uma unidade de linha da frente '
+                           'sólida, uma que cause dano e algo barato que possa colocar em campo '
+                           'depressa servirão melhor do que um baralho cheio de um só tipo de '
+                           'unidade. Em batalha, fique já com a combinação de três se o seu campo '
+                           'estiver vazio — um exército que existe vale mais do que uma combinação '
+                           'perfeita que chega tarde — e depois cace combinações de quatro e cinco '
+                           'quando já tiver tropas em campo e subir de posto for a prioridade. Não '
+                           'ignore as moedas dez turnos seguidos, ou chegará a uma missão difícil '
+                           'com tropas pouco treinadas. Por fim, pense na posição antes de trocar: '
+                           'uma combinação no sítio certo pode colocar uma unidade robusta '
+                           'exatamente onde a pressão dos monstros é maior.'),
+                          ('p',
+                           'O mesmo raciocínio melhora quase todos os jogos de puzzle, e é por '
+                           'isso que Merge Match March é um título ponte tão bom. Jogadores que '
+                           'gostam de planear uma defesa sentir-se-ão em casa em '
+                           '{game:tower-defense-kingdom|Tower Defense Kingdom}, enquanto quem '
+                           'gosta de superar um adversário jogada a jogada pode testar-se em '
+                           '{game:chess-kingdom-masters|Chess Kingdom Masters}. Todos recompensam '
+                           'a mesma virtude: olhar uma jogada além da combinação óbvia.'),
+                          ('h2', 'Quem deve comprar Merge Match March e quem deve passá-lo'),
+                          ('p',
+                           'Compre-o se gosta de puzzles match-3 mas deseja que tivessem '
+                           'consequências, se aprecia construção leve de baralhos e treinar um '
+                           'esquadrão favorito, ou se quer um jogo para um jogador nas férias que '
+                           'não exija um compromisso de quarenta horas. Os seus campos de batalha '
+                           '3D low-poly dão-lhe um aspeto diferente de um tabuleiro de puzzle '
+                           'plano, e os pacotes Play Anywhere e entre gerações fazem o preço '
+                           'pequeno render mais. Passe-o, por agora, se quer multijogador — é '
+                           'anunciado como jogo para um jogador — ou se procura uma história '
+                           'cinematográfica, ação de personagem em tempo real ou exploração longa '
+                           'guiada por diálogos. É um jogo de puzzle de estratega, não um RPG de '
+                           'ação, e é mais feliz quando julgado nesses termos.'),
+                          ('p',
+                           'Para os leitores do GoPlayNova, a lição de Merge Match March é alegre: '
+                           'o tabuleiro match-3 que já adora nos jogos grátis online agora é forte '
+                           'o bastante para carregar um exército de fantasia inteiro nas consolas. '
+                           'Enquanto decide, pode aquecer aqui mesmo no navegador, sem '
+                           'descarregamento nem conta, na nossa {articles|secção de artigos} e '
+                           'categorias de puzzle, e depois marchar para o reino com o olho das '
+                           'combinações já treinado.'),
+                          ('h2', 'Perguntas frequentes sobre Merge Match March'),
+                          ('p',
+                           'Quando lança Merge Match March e em que plataformas? Lança a 23 de '
+                           'dezembro de 2026 na PS4, PS5, Xbox One, Xbox Series X|S e PC Windows, '
+                           'publicado pela Eastasiasoft com a ZOO Corporation. Versões anteriores '
+                           'apareceram em telemóvel em 2024 e no Steam e Nintendo Switch em '
+                           'outubro de 2025.'),
+                          ('p',
+                           'Quanto custa Merge Match March? A loja Xbox dos Estados Unidos mostra '
+                           '9,99 $, reduzido para 7,99 $ em promoção de lançamento quando '
+                           'verificámos, e a PlayStation Store britânica mostra o pacote PS4 e PS5 '
+                           'a 7,99 £. Preços e datas de promoção podem diferir por região, por '
+                           'isso verifique a sua própria loja antes de comprar. Não está no Game '
+                           'Pass no lançamento.'),
+                          ('p',
+                           'Merge Match March é multijogador? Não. As páginas das lojas '
+                           'descrevem-no como jogo para um jogador. Comanda o seu exército sozinho '
+                           'contra monstros invasores, missão a missão.'),
+                          ('p',
+                           'O que distingue Merge Match March de um match-3 normal? Num match-3 '
+                           'normal, uma combinação limpa peças e soma pontos. Aqui, combinar armas '
+                           'invoca e sobe de posto tropas reais de um baralho que construiu, as '
+                           'moedas tornam-se sacos de dinheiro e baús do tesouro, e a posição das '
+                           'unidades na grelha afeta o campo de batalha: cada troca é ao mesmo '
+                           'tempo uma jogada de puzzle e uma ordem militar.')]}}},
+
 {'slug': 'warhounds-xbox-launch-december-23-2026-play-anywhere',
  'date': '2026-12-23',
  'hero': 'warhounds-xbox-december-2026-mercenary-squad-art.webp',
