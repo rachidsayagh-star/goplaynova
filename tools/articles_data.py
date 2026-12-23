@@ -16,6 +16,912 @@
 #   {game:<slug>|<label>}  {cat:<slug>|<label>}  {articles|<label>}
 # Arabic copy is Fusha (owner order). No invented statistics or fake news.
 ARTICLES = [
+{'date': '2026-12-23',
+ 'hero': 'elephant-savanna-wilds-photo.webp',
+ 'hero_kind': 'real',
+ 'i18n': {'ar': {'body': [('p',
+                           'تُعد Monster Hunter Wilds على Nintendo Switch 2 واحدة من أكبر إصدارات '
+                           'December 2026 المفاجئة، وهي تنهي انتظارًا طويلًا لصيادي Nintendo. ففي '
+                           '4 December 2026، أصدرت Capcom لعبة تقمّص الأدوار والحركة الشهيرة هذه '
+                           'لجهاز Nintendo Switch 2، رقميًا على Nintendo eShop ونسخة مادية في '
+                           'المتاجر. وكانت اللعبة الأصلية قد صدرت على PlayStation 5 وXbox Series '
+                           'X|S وPC في 28 February 2025، لذا تصل هذه النسخة بعد نحو عامين تقريبًا، '
+                           'لكن الانتظار يمنحك شيئًا لم تحصل عليه النسخ الأخرى في يوم الإطلاق: كل '
+                           'شيء. فكل تحديثات Title Update المجانية التي أصدرتها Capcom حتى الآن '
+                           'مضمّنة منذ البداية، إلى جانب اللعب الجماعي المحلي بين أجهزة Switch 2 '
+                           'واللعب المشترك الكامل عبر الإنترنت مع كل المنصات الأخرى. وإذا كنت تحب '
+                           'ألعاب أونلاين مجانية تدور حول العمل الجماعي والمخلوقات العملاقة وتعلّم '
+                           'أنماط قتال الزعماء نمطًا بعد نمط، فهذه هي الصيغة نفسها في أكبر صورها '
+                           'وأكثرها صقلًا.'),
+                          ('h2', 'تاريخ إصدار Monster Hunter Wilds على Switch 2 وسعرها وإصداراتها'),
+                          ('p',
+                           'الحقائق المؤكدة بسيطة. فقد أُطلقت Monster Hunter Wilds لجهاز Nintendo '
+                           'Switch 2 في 4 December 2026. ويبلغ سعر الإصدار الرقمي الأساسي $39.99 '
+                           'على Nintendo eShop. أما Deluxe Edition المادية فهي أيضًا بسعر $39.99 '
+                           'في المتاجر وتشمل اللعبة الأساسية إضافة إلى Deluxe Pack من العناصر '
+                           'التجميلية، بينما يبلغ سعر Gold Edition الرقمية $79.99 وتشمل Cosmetic '
+                           'DLC Collection الخاصة باللعبة. وبعبارة أخرى، الإضافات في الإصدارات '
+                           'الأغلى تجميلية فقط: فكل إصدار يحتوي على عمليات الصيد نفسها والوحوش '
+                           'نفسها ومحتوى Title Update نفسه، لذا لا يحتاج أحد إلى دفع الضعف ليلعب '
+                           'اللعبة كاملة.'),
+                          ('p',
+                           'وهذا التسعير من أكثر جوانب الإطلاق مراعاة للصيادين. فلا يُطلب من مالكي '
+                           'Switch 2 شراء نسخة إطلاق عارية من عام 2025 ثم انتظار التحديثات لتلحق '
+                           'بها. فقد جمعت Capcom عامًا ونصف العام من المحتوى المجاني في حزمة بسعر '
+                           '$39.99، ما يجعل هذه النسخة، على الأرجح، أكمل نسخة من Monster Hunter '
+                           'Wilds يمكنك شراؤها اليوم. وقبل الشراء، تحقق من حجم التنزيل ومساحة '
+                           'التخزين على جهازك، لأن هذه لعبة كبيرة، وتحقق أيضًا من قائمة eShop '
+                           'المحلية لديك لمعرفة الأسعار الإقليمية، إذ تختلف الأسعار من بلد إلى '
+                           'آخر.'),
+                          ('h2',
+                           'كل تحديثات Title Update مضمّنة: Grand Hub وGogmazios وتعاون Final '
+                           'Fantasy XIV'),
+                          ('p',
+                           'الميزة الأبرز هي المحتوى. إذ يشمل إصدار Switch 2 كل محتوى Title Update '
+                           'الخاص باللعبة منذ اليوم الأول، بما في ذلك مساحة Grand Hub الاجتماعية، '
+                           'ووحوش إضافية مثل Mizutsune وLagiacrus وSeregios، والتنين العتيق '
+                           'Gogmazios. ويشمل أيضًا تعاون Final Fantasy XIV Online، وتحديات إضافية، '
+                           'ومهام متقدمة، وتعديلات التوازن التي أجرتها Capcom منذ الإطلاق. '
+                           'وبالنسبة إلى الصيادين العائدين، يعني ذلك أن محتوى نهاية اللعبة '
+                           'بانتظارهم بالفعل. أما بالنسبة إلى الصيادين الجدد، فيعني أن الطريق من '
+                           'القصة الافتتاحية إلى أصعب عمليات الصيد أطول وأغنى مما كان عليه في '
+                           'February 2025.'),
+                          ('p',
+                           'وهذا مهم لأن Monster Hunter كانت دائمًا لعبة تنمو مع الوقت. فحملة '
+                           'القصة تعلّمك الأسلحة وForbidden Lands وإيقاع التعقّب والقتال والسلخ، '
+                           'لكن مئات الساعات الحقيقية تكمن في محتوى نهاية اللعبة: وحوش مقسّاة '
+                           'أصعب، وزخارف أفضل، والحرفة البطيئة المتمثلة في بناء طقم الدروع المثالي '
+                           'لسلاحك المفضل. والإطلاق مع تضمين التحديثات يعني أن لاعبي Switch 2 '
+                           'ينضمون إلى محتوى نهاية اللعبة هذا فورًا بدل إعادة لعب نسخة أقدم وأقل '
+                           'ثراء منه.'),
+                          ('h2', 'اللعب المشترك مع PS5 وXbox وPC، إضافة إلى اللعب الجماعي المحلي'),
+                          ('p',
+                           'أكدت Capcom ميزتين للعب الجماعي تصنعان نجاح أي نقل للعبة Monster '
+                           'Hunter أو فشله. أولًا، تدعم نسخة Switch 2 اللعب المشترك عبر الإنترنت، '
+                           'بحيث يستطيع الصيادون اللعب مع أصدقائهم على PlayStation 5 وXbox Series '
+                           'X|S وPC. وقاعدة اللاعبين الأوسع مهمة للغاية في لعبة تعاونية: فكلما زاد '
+                           'عدد الصيادين المتصلين، كان التوفيق بين اللاعبين أسرع، والاستجابة '
+                           'لإشارات SOS أسهل، وبقي المجتمع حيًا لسنوات. ثانيًا، تتميز نسخة Switch '
+                           '2 باللعب الجماعي المحلي، بحيث يستطيع الأصدقاء في الغرفة نفسها الصيد '
+                           'معًا على أجهزة متصلة، وهي تجربة Monster Hunter الكلاسيكية التي جعلت '
+                           'السلسلة ظاهرة على الأجهزة المحمولة في المقام الأول.'),
+                          ('p',
+                           'وهناك تحفظ واحد صادق: لم تعلن Capcom عن التقدم المشترك بين المنصات، '
+                           'لذا فإن الصياد الذي بنيته على مدى مئات الساعات على منصة أخرى لا ينتقل '
+                           'معك تلقائيًا إلى Switch 2. وينبغي للمخضرمين التعامل مع هذه النسخة '
+                           'بوصفها بداية جديدة، وإن كانت بداية مريحة جدًا، بينما لا يخسر اللاعبون '
+                           'الجدد شيئًا. وإذا كان أصدقاؤك موزعين على منصات مختلفة، فإن اللعب '
+                           'المشترك ما يزال يتيح للجميع الصيد معًا منذ اليوم الأول، وهي بالنسبة '
+                           'إلى معظم المجموعات الميزة التي تحسم قرار الشراء فعليًا.'),
+                          ('h2', 'الأداء: هدف 30 إطارًا في الثانية وما يقوله المراجعون'),
+                          ('p',
+                           'من الناحية التقنية، تستهدف Capcom معدل 30 إطارًا في الثانية على Switch '
+                           '2 في اللعب على التلفاز واللعب المحمول على حد سواء، وتحذر الشركة من أن '
+                           'معدل الإطارات قد ينخفض في حالات الحمل العالي. أما تتبع الأشعة، المتاح '
+                           'على أجهزة أقوى، فليس جزءًا من هذه النسخة. وقد كانت المراجعات المبكرة '
+                           'إيجابية عمومًا بشأن هذا النقل، إذ أشادت بمدى اكتماله وقابليته للعب، مع '
+                           'الإشارة إلى خامات مبسطة وإضاءة أكثر تسطحًا مقارنة بـPlayStation 5 وPC. '
+                           'وهذه المقايضة هي الملخص الصادق لكل نقل طموح تقريبًا إلى Switch 2: '
+                           'تتخلى عن بعض الثراء البصري وتكسب القدرة على الصيد في أي مكان، بما في '
+                           'ذلك في السرير، أو في القطار، أو في لعب تعاوني محلي حول طاولة.'),
+                          ('p',
+                           'وبالنسبة إلى سلسلة قضت أكثر سنواتها المحبوبة على أجهزة محمولة، فإن '
+                           'قابلية الحمل هذه ليست تنازلًا بقدر ما هي عودة إلى الديار. فقد نشأت '
+                           'Monster Hunter على الأجهزة المحمولة، والقدرة على إغلاق الجهاز في منتصف '
+                           'المساء واستئناف الصيد لاحقًا تناسب حلقة مهمة أخرى واحدة تمامًا. وينبغي '
+                           'للاعبين الذين يطالبون بمعدل 60 إطارًا في الثانية البقاء مع PC أو '
+                           'PlayStation 5؛ أما اللاعبون الذين يريدون اللعبة الكاملة بين أيديهم '
+                           'فلديهم الآن خيار جيد حقًا.'),
+                          ('h2', 'توسعة Ascendance في 2027: الصيد لم ينته بعد'),
+                          ('p',
+                           'أكدت Capcom أيضًا أن صيادي Switch 2 لن يُتركوا خلف الركب. فالتوسعة '
+                           'الضخمة Monster Hunter Wilds: Ascendance قادمة في 2027 إلى Nintendo '
+                           'Switch 2 إلى جانب PlayStation 5 وXbox Series X|S وPC عبر Steam. ولم '
+                           'تعط Capcom حتى الآن سوى العام، من دون تاريخ دقيق، وستكون التوسعة عملية '
+                           'شراء منفصلة. ومع ذلك، فإن التأكيد مهم: فشراء نسخة Switch 2 اليوم يعني '
+                           'الانضمام إلى المستقبل نفسه الذي تنتمي إليه كل منصة أخرى، لا إلى نسخة '
+                           'جانبية تتوقف عن تلقي المحتوى.'),
+                          ('p',
+                           'ومن الآن وحتى Ascendance، أمام الصيادين الجدد طريق واضح: إنهاء القصة، '
+                           'وتعلّم سلاحين أو ثلاثة أسلحة كما ينبغي، وشق الطريق عبر وحوش Title '
+                           'Update، والبناء وصولًا إلى Gogmazios والمهام المتقدمة. وهذا بسهولة مئة '
+                           'ساعة من الصيد قبل وصول التوسعة أصلًا، وهو بالضبط نوع القيمة الذي '
+                           'يتوقعه محبو Monster Hunter من السلسلة.'),
+                          ('h2', 'لماذا يهم هذا الإطلاق لجهاز Switch 2 في December 2026'),
+                          ('p',
+                           'عادة ما يكون December شهرًا هادئًا لإصدارات الألعاب، لكن December 2026 '
+                           'كان مزدحمًا على نحو غير معتاد، ووصول لعبة Monster Hunter كاملة إلى '
+                           'Switch 2 هو بيان حول مكانة الجهاز. فإحضار Capcom واحدة من أكبر سلاسلها '
+                           'إلى جهاز Nintendo، مكتملة باللعب المشترك وتوسعة مؤكدة، يشير إلى أن '
+                           'الناشرين الخارجيين يعاملون الآن Switch 2 بوصفه منصة من الدرجة الأولى '
+                           'لا فكرة لاحقة. وبالنسبة إلى اللاعبين، يعني ذلك أن مكتبة ألعاب تقمّص '
+                           'الأدوار والحركة التعاونية الكبيرة التي يمكنك أخذها إلى أي مكان ما تزال '
+                           'تنمو.'),
+                          ('p',
+                           'وبينما تنزّل تلك الجيجابايتات الكثيرة، تذكّر أن GoPlayNova مليء '
+                           'بـألعاب أونلاين مجانية يمكنك لعبها فورًا في متصفحك من دون أي تنزيل على '
+                           'الإطلاق. وإذا كان مزاج الصيد قد تملّكك، فجرّب Monster Survivors من أجل '
+                           'موجات من المخلوقات وأسلحة متطورة، أو Crystal Kingdoms من أجل مغامرة '
+                           'مملكة خيالية، ثم عد إلى Forbidden Lands عندما ينتهي التثبيت.'),
+                          ('h2', 'الأسئلة الشائعة'),
+                          ('h3', 'متى أُطلقت Monster Hunter Wilds على Nintendo Switch 2؟'),
+                          ('p',
+                           'أصدرت Capcom لعبة Monster Hunter Wilds لجهاز Nintendo Switch 2 في 4 '
+                           'December 2026، رقميًا على Nintendo eShop ونسخة مادية في المتاجر.'),
+                          ('h3', 'كم يبلغ سعر Monster Hunter Wilds على Switch 2؟'),
+                          ('p',
+                           'يبلغ سعر كل من الإصدار الرقمي الأساسي وDeluxe Edition المادية $39.99، '
+                           'بينما يبلغ سعر Gold Edition الرقمية مع Cosmetic DLC Collection مبلغ '
+                           '$79.99. والإضافات تجميلية؛ وكل إصدار يشمل كل محتوى Title Update.'),
+                          ('h3', 'هل تدعم Monster Hunter Wilds على Switch 2 اللعب المشترك؟'),
+                          ('p',
+                           'نعم. يستطيع صيادو Switch 2 اللعب عبر الإنترنت مع أصدقائهم على '
+                           'PlayStation 5 وXbox Series X|S وPC، وتدعم النسخة أيضًا اللعب الجماعي '
+                           'المحلي بين أجهزة Switch 2. ولم يُعلن عن التقدم المشترك بين المنصات.'),
+                          ('h3', 'ما هي Monster Hunter Wilds: Ascendance؟'),
+                          ('p',
+                           'Ascendance هي التوسعة الضخمة للعبة، المؤكدة لعام 2027 على Nintendo '
+                           'Switch 2 وPlayStation 5 وXbox Series X|S وPC. ولم تعط Capcom بعد تاريخ '
+                           'إصدار دقيقًا.')],
+                 'excerpt': 'أُطلقت Monster Hunter Wilds على Nintendo Switch 2 في 4 December 2026 '
+                            'مع كل تحديثات Title Update المجانية، ولعب جماعي محلي ولعب مشترك كامل '
+                            'مع PS5 وXbox وPC. إليك سعر كل إصدار وما ينبغي أن يعرفه الصيادون قبل '
+                            'الشراء.',
+                 'seo_desc': 'وصلت Monster Hunter Wilds إلى Nintendo Switch 2 في 4 December 2026 '
+                             'بسعر $39.99 مع كل تحديثات Title Update وGrand Hub وGogmazios واللعب '
+                             'المشترك. شرح الإصدارات والأداء وتوسعة Ascendance في 2027، إضافة إلى '
+                             'ألعاب أونلاين مجانية تلعبها الآن.',
+                 'seo_title': 'إطلاق Monster Hunter Wilds على Switch 2 في Dec 2026: السعر ودليل '
+                              'اللعب المشترك | أخبار ألعاب أونلاين مجانية',
+                 'title': 'Monster Hunter Wilds تصل إلى Nintendo Switch 2: كل تحديثات Title Update '
+                          'واللعب المشترك وتوسعة Ascendance في 2027'},
+          'en': {'body': [('p',
+                           'Monster Hunter Wilds on Nintendo Switch 2 is one of December 2026’s '
+                           'biggest surprise releases, and it closes a long wait for Nintendo '
+                           'hunters. On 4 December 2026, Capcom released its acclaimed action RPG '
+                           'for Nintendo Switch 2, both digitally on the Nintendo eShop and '
+                           'physically at retail. The original game launched on PlayStation 5, '
+                           'Xbox Series X|S and PC on 28 February 2025, so this version arrives '
+                           'almost two years later — but the wait buys something the other '
+                           'versions did not have on day one: everything. Every free Title Update '
+                           'Capcom has released so far is packed in from the start, together with '
+                           'local multiplayer between Switch 2 consoles and full online cross-play '
+                           'with every other platform. If you love free online games about '
+                           'teamwork, giant creatures and learning a boss fight pattern by '
+                           'pattern, this is that formula at its biggest and most polished.'),
+                          ('h2', 'Monster Hunter Wilds Switch 2 release date, price and editions'),
+                          ('p',
+                           'The confirmed facts are simple. Monster Hunter Wilds launched for '
+                           'Nintendo Switch 2 on 4 December 2026. The standard digital edition '
+                           'costs $39.99 on the Nintendo eShop. The physical Deluxe Edition is '
+                           'also $39.99 at retail and includes the base game plus the Deluxe Pack '
+                           'of cosmetic items, while the digital Gold Edition costs $79.99 and '
+                           'includes the game’s Cosmetic DLC Collection. In other words, the '
+                           'extras in the pricier editions are cosmetic only: every edition '
+                           'contains the same hunts, the same monsters and the same Title Update '
+                           'content, so nobody needs to pay double to play the complete game.'),
+                          ('p',
+                           'That pricing is one of the most hunter-friendly parts of the launch. '
+                           'Switch 2 owners are not being asked to buy a bare 2025 launch version '
+                           'and then wait for updates to catch up. Capcom has folded a year and a '
+                           'half of free content into a $39.99 package, which makes this arguably '
+                           'the most complete version of Monster Hunter Wilds you can buy today. '
+                           'Before purchasing, check the download size and storage space on your '
+                           'console, because this is a large game, and check your local eShop '
+                           'listing for regional pricing, since prices differ by country.'),
+                          ('h2',
+                           'Every Title Update included: Grand Hub, Gogmazios and the Final '
+                           'Fantasy XIV collaboration'),
+                          ('p',
+                           'The headline feature is the content. The Switch 2 release includes all '
+                           'of the game’s Title Update content from day one, including the Grand '
+                           'Hub social space, additional monsters such as Mizutsune, Lagiacrus and '
+                           'Seregios, and the elder dragon Gogmazios. It also includes the Final '
+                           'Fantasy XIV Online collaboration, extra challenges, advanced quests '
+                           'and the balance adjustments Capcom has made since launch. For '
+                           'returning hunters, that means the endgame is already waiting. For new '
+                           'hunters, it means the road from the opening story to the hardest hunts '
+                           'is longer and richer than it was in February 2025.'),
+                          ('p',
+                           'This matters because Monster Hunter has always been a game that grows. '
+                           'The story campaign teaches you the weapons, the Forbidden Lands and '
+                           'the rhythm of tracking, fighting and carving, but the real hundreds of '
+                           'hours live in the endgame: tougher tempered monsters, better '
+                           'decorations, and the slow craft of building the perfect armor set for '
+                           'your favorite weapon. Launching with the updates included means Switch '
+                           '2 players join that endgame immediately instead of replaying an older, '
+                           'thinner version of it.'),
+                          ('h2', 'Cross-play with PS5, Xbox and PC, plus local multiplayer'),
+                          ('p',
+                           'Capcom confirmed two multiplayer features that make or break a Monster '
+                           'Hunter port. First, the Switch 2 version supports online cross-play, '
+                           'so hunters can play with friends on PlayStation 5, Xbox Series X|S and '
+                           'PC. The wider player base matters enormously in a co-op game: more '
+                           'hunters online means faster matchmaking, easier SOS flare responses '
+                           'and a community that stays alive for years. Second, the Switch 2 '
+                           'version features local multiplayer, so friends in the same room can '
+                           'hunt together on connected consoles — the classic Monster Hunter '
+                           'experience that made the series a phenomenon on handhelds in the first '
+                           'place.'),
+                          ('p',
+                           'One honest caveat: Capcom has not announced cross-progression, so a '
+                           'hunter you built over hundreds of hours on another platform does not '
+                           'automatically come with you to Switch 2. Veterans should treat this '
+                           'version as a fresh start, albeit a very comfortable one, while new '
+                           'players lose nothing. If your friends are spread across platforms, '
+                           'cross-play still lets everyone hunt together from day one, which for '
+                           'most groups is the feature that actually decides the purchase.'),
+                          ('h2', 'Performance: a 30 fps target and what reviewers say'),
+                          ('p',
+                           'Technically, Capcom targets 30 frames per second on Switch 2 in both '
+                           'TV and handheld play, and the company warns that the frame rate can '
+                           'dip in high-load situations. Ray tracing, available on stronger '
+                           'hardware, is not part of this version. Early reviews have generally '
+                           'been positive about the port, praising how complete and playable it is '
+                           'while noting simplified textures and flatter lighting compared with '
+                           'PlayStation 5 and PC. That trade-off is the honest summary of almost '
+                           'every ambitious Switch 2 port: you give up some visual richness and '
+                           'gain the ability to hunt anywhere, including in bed, on a train, or in '
+                           'local co-op around a table.'),
+                          ('p',
+                           'For a series that spent its most beloved years on portable hardware, '
+                           'that portability is not a compromise so much as a homecoming. Monster '
+                           'Hunter grew up on handhelds, and being able to close the console '
+                           'mid-evening and resume a hunt later fits the loop of one more quest '
+                           'perfectly. Players who demand 60 frames per second should stick with '
+                           'PC or PlayStation 5; players who want the full game in their hands now '
+                           'have a genuinely good option.'),
+                          ('h2', 'Ascendance expansion in 2027: the hunt is not over'),
+                          ('p',
+                           'Capcom also confirmed that Switch 2 hunters will not be left behind. '
+                           'The massive expansion Monster Hunter Wilds: Ascendance is coming in '
+                           '2027 to Nintendo Switch 2 alongside PlayStation 5, Xbox Series X|S and '
+                           'PC via Steam. Capcom has given only the year so far, with no exact '
+                           'date, and the expansion will be a separate purchase. Still, the '
+                           'confirmation matters: buying the Switch 2 version today means buying '
+                           'into the same future as every other platform, not a side version that '
+                           'stops receiving content.'),
+                          ('p',
+                           'Between now and Ascendance, new hunters have a clear path: finish the '
+                           'story, learn two or three weapons properly, work through the Title '
+                           'Update monsters, and build toward Gogmazios and the advanced quests. '
+                           'That is easily a hundred hours of hunting before the expansion even '
+                           'arrives, which is exactly the kind of value Monster Hunter fans expect '
+                           'from the series.'),
+                          ('h2', 'Why this launch matters for Switch 2 in December 2026'),
+                          ('p',
+                           'December is usually a quiet month for game releases, but December 2026 '
+                           'has been unusually crowded, and a full Monster Hunter arriving on '
+                           'Switch 2 is a statement about where the console stands. Capcom '
+                           'bringing one of its biggest franchises to Nintendo’s hardware, '
+                           'complete with cross-play and a confirmed expansion, signals that '
+                           'third-party publishers now treat Switch 2 as a first-class platform '
+                           'rather than an afterthought. For players, it means the library of big '
+                           'co-op action RPGs you can take anywhere keeps growing.'),
+                          ('p',
+                           'And while you download those many gigabytes, remember that GoPlayNova '
+                           'is full of free online games you can play instantly in your browser '
+                           'with no download at all. If the hunting mood has you, try Monster '
+                           'Survivors for waves of creatures and evolving weapons, or Crystal '
+                           'Kingdoms for a fantasy kingdom adventure, then come back to the '
+                           'Forbidden Lands when the install finishes.'),
+                          ('h2', 'Frequently asked questions'),
+                          ('h3', 'When did Monster Hunter Wilds launch on Nintendo Switch 2?'),
+                          ('p',
+                           'Capcom released Monster Hunter Wilds for Nintendo Switch 2 on 4 '
+                           'December 2026, digitally on the Nintendo eShop and physically at '
+                           'retail.'),
+                          ('h3', 'How much does Monster Hunter Wilds cost on Switch 2?'),
+                          ('p',
+                           'The standard digital edition and the physical Deluxe Edition are both '
+                           '$39.99, while the digital Gold Edition with the Cosmetic DLC '
+                           'Collection is $79.99. The extras are cosmetic; every edition includes '
+                           'all Title Update content.'),
+                          ('h3', 'Does Monster Hunter Wilds on Switch 2 have cross-play?'),
+                          ('p',
+                           'Yes. Switch 2 hunters can play online with friends on PlayStation 5, '
+                           'Xbox Series X|S and PC, and the version also supports local '
+                           'multiplayer between Switch 2 consoles. Cross-progression has not been '
+                           'announced.'),
+                          ('h3', 'What is Monster Hunter Wilds: Ascendance?'),
+                          ('p',
+                           'Ascendance is the game’s massive expansion, confirmed for 2027 on '
+                           'Nintendo Switch 2, PlayStation 5, Xbox Series X|S and PC. Capcom has '
+                           'not yet given an exact release date.')],
+                 'excerpt': 'Monster Hunter Wilds launched on Nintendo Switch 2 on 4 December 2026 '
+                            'with every free Title Update included, local multiplayer and full '
+                            'cross-play with PS5, Xbox and PC. Here is what each edition costs and '
+                            'what hunters should know before buying.',
+                 'seo_desc': 'Monster Hunter Wilds arrived on Nintendo Switch 2 on 4 December 2026 '
+                             'for $39.99 with all Title Updates, Grand Hub, Gogmazios and '
+                             'cross-play. Editions, performance and Ascendance 2027 explained, '
+                             'plus free online games to play now.',
+                 'seo_title': 'Monster Hunter Wilds Switch 2 Launch Dec 2026: Price, Cross-Play '
+                              'Guide | Free Online Games News',
+                 'title': 'Monster Hunter Wilds Lands on Nintendo Switch 2: Every Title Update, '
+                          'Cross-Play and the 2027 Ascendance Expansion'},
+          'es': {'body': [('p',
+                           'Monster Hunter Wilds en Nintendo Switch 2 es uno de los lanzamientos '
+                           'sorpresa más grandes de diciembre de 2026, y pone fin a una larga '
+                           'espera para los cazadores de Nintendo. El 4 de diciembre de 2026, '
+                           'Capcom lanzó su aclamado RPG de acción para Nintendo Switch 2, tanto '
+                           'en formato digital en la Nintendo eShop como en formato físico en '
+                           'tiendas. El juego original se lanzó en PlayStation 5, Xbox Series X|S '
+                           'y PC el 28 de febrero de 2025, así que esta versión llega casi dos '
+                           'años después, pero la espera aporta algo que las demás versiones no '
+                           'tuvieron el primer día: todo. Cada actualización gratuita Title Update '
+                           'que Capcom ha publicado hasta ahora viene incluida desde el principio, '
+                           'junto con multijugador local entre consolas Switch 2 y juego cruzado '
+                           'online completo con todas las demás plataformas. Si te gustan los '
+                           'juegos gratis online de trabajo en equipo, criaturas gigantes y '
+                           'aprender un combate contra un jefe patrón a patrón, esta es esa '
+                           'fórmula en su versión más grande y pulida.'),
+                          ('h2',
+                           'Fecha de lanzamiento, precio y ediciones de Monster Hunter Wilds en '
+                           'Switch 2'),
+                          ('p',
+                           'Los datos confirmados son sencillos. Monster Hunter Wilds se lanzó '
+                           'para Nintendo Switch 2 el 4 de diciembre de 2026. La edición digital '
+                           'estándar cuesta $39.99 en la Nintendo eShop. La Deluxe Edition física '
+                           'también cuesta $39.99 en tiendas e incluye el juego base más el Deluxe '
+                           'Pack de objetos cosméticos, mientras que la Gold Edition digital '
+                           'cuesta $79.99 e incluye la Cosmetic DLC Collection del juego. En otras '
+                           'palabras, los extras de las ediciones más caras son solo cosméticos: '
+                           'todas las ediciones contienen las mismas cacerías, los mismos '
+                           'monstruos y el mismo contenido de las Title Update, así que nadie '
+                           'necesita pagar el doble para jugar al juego completo.'),
+                          ('p',
+                           'Ese precio es una de las partes más favorables para los cazadores de '
+                           'este lanzamiento. A los propietarios de Switch 2 no se les pide '
+                           'comprar una versión básica de lanzamiento de 2025 y luego esperar a '
+                           'que las actualizaciones la pongan al día. Capcom ha reunido un año y '
+                           'medio de contenido gratuito en un paquete de $39.99, lo que convierte '
+                           'a esta, posiblemente, en la versión más completa de Monster Hunter '
+                           'Wilds que puedes comprar hoy. Antes de comprarlo, comprueba el tamaño '
+                           'de la descarga y el espacio de almacenamiento de tu consola, porque es '
+                           'un juego grande, y revisa la ficha de tu eShop local para ver el '
+                           'precio regional, ya que los precios varían según el país.'),
+                          ('h2',
+                           'Todas las Title Update incluidas: Grand Hub, Gogmazios y la '
+                           'colaboración con Final Fantasy XIV'),
+                          ('p',
+                           'La característica principal es el contenido. El lanzamiento en Switch '
+                           '2 incluye todo el contenido Title Update del juego desde el primer '
+                           'día, incluido el espacio social Grand Hub, monstruos adicionales como '
+                           'Mizutsune, Lagiacrus y Seregios, y el dragón anciano Gogmazios. '
+                           'También incluye la colaboración con Final Fantasy XIV Online, desafíos '
+                           'extra, misiones avanzadas y los ajustes de equilibrio que Capcom ha '
+                           'realizado desde el lanzamiento. Para los cazadores que regresan, eso '
+                           'significa que el contenido final ya está esperando. Para los cazadores '
+                           'nuevos, significa que el camino desde la historia inicial hasta las '
+                           'cacerías más difíciles es más largo y rico de lo que era en febrero de '
+                           '2025.'),
+                          ('p',
+                           'Esto importa porque Monster Hunter siempre ha sido un juego que crece. '
+                           'La campaña de historia te enseña las armas, las Forbidden Lands y el '
+                           'ritmo de rastrear, luchar y tallar, pero los verdaderos cientos de '
+                           'horas viven en el contenido final: monstruos curtidos más duros, '
+                           'mejores decoraciones y el lento arte de construir el conjunto de '
+                           'armadura perfecto para tu arma favorita. Lanzarse con las '
+                           'actualizaciones incluidas significa que los jugadores de Switch 2 se '
+                           'unen a ese contenido final de inmediato en lugar de volver a jugar una '
+                           'versión anterior y más limitada.'),
+                          ('h2', 'Juego cruzado con PS5, Xbox y PC, además de multijugador local'),
+                          ('p',
+                           'Capcom confirmó dos funciones multijugador que hacen que una '
+                           'adaptación de Monster Hunter triunfe o fracase. En primer lugar, la '
+                           'versión de Switch 2 admite juego cruzado online, así que los cazadores '
+                           'pueden jugar con amigos en PlayStation 5, Xbox Series X|S y PC. La '
+                           'base de jugadores más amplia importa enormemente en un juego '
+                           'cooperativo: más cazadores online significa emparejamientos más '
+                           'rápidos, respuestas más fáciles a las bengalas SOS y una comunidad que '
+                           'se mantiene viva durante años. En segundo lugar, la versión de Switch '
+                           '2 cuenta con multijugador local, así que los amigos en la misma '
+                           'habitación pueden cazar juntos en consolas conectadas: la experiencia '
+                           'clásica de Monster Hunter que convirtió a la serie en un fenómeno en '
+                           'las portátiles desde el principio.'),
+                          ('p',
+                           'Una advertencia honesta: Capcom no ha anunciado progresión cruzada, '
+                           'así que un cazador que construiste durante cientos de horas en otra '
+                           'plataforma no viene automáticamente contigo a Switch 2. Los veteranos '
+                           'deberían tratar esta versión como un nuevo comienzo, aunque muy '
+                           'cómodo, mientras que los jugadores nuevos no pierden nada. Si tus '
+                           'amigos están repartidos entre plataformas, el juego cruzado sigue '
+                           'permitiendo que todos cacen juntos desde el primer día, lo que para la '
+                           'mayoría de los grupos es la función que realmente decide la compra.'),
+                          ('h2', 'Rendimiento: objetivo de 30 fps y lo que dicen los análisis'),
+                          ('p',
+                           'En el aspecto técnico, Capcom apunta a 30 fotogramas por segundo en '
+                           'Switch 2 tanto en modo TV como en modo portátil, y la compañía '
+                           'advierte de que la tasa de fotogramas puede bajar en situaciones de '
+                           'alta carga. El trazado de rayos, disponible en hardware más potente, '
+                           'no forma parte de esta versión. Los primeros análisis han sido en '
+                           'general positivos sobre la adaptación, elogiando lo completa y jugable '
+                           'que es, aunque señalan texturas simplificadas e iluminación más plana '
+                           'en comparación con PlayStation 5 y PC. Ese compromiso es el resumen '
+                           'honesto de casi todas las adaptaciones ambiciosas a Switch 2: '
+                           'renuncias a parte de la riqueza visual y ganas la capacidad de cazar '
+                           'en cualquier lugar, incluso en la cama, en un tren o en cooperativo '
+                           'local alrededor de una mesa.'),
+                          ('p',
+                           'Para una serie que pasó sus años más queridos en hardware portátil, '
+                           'esa portabilidad no es tanto un compromiso como un regreso a casa. '
+                           'Monster Hunter creció en las portátiles, y poder cerrar la consola a '
+                           'mitad de la tarde y retomar una cacería más tarde encaja perfectamente '
+                           'con el ciclo de una misión más. Los jugadores que exigen 60 fotogramas '
+                           'por segundo deberían quedarse en PC o PlayStation 5; los jugadores que '
+                           'quieren el juego completo en sus manos ahora tienen una opción '
+                           'realmente buena.'),
+                          ('h2', 'Expansión Ascendance en 2027: la cacería no ha terminado'),
+                          ('p',
+                           'Capcom también confirmó que los cazadores de Switch 2 no quedarán '
+                           'atrás. La enorme expansión Monster Hunter Wilds: Ascendance llegará en '
+                           '2027 a Nintendo Switch 2 junto con PlayStation 5, Xbox Series X|S y PC '
+                           'a través de Steam. Capcom solo ha dado el año hasta ahora, sin fecha '
+                           'exacta, y la expansión será una compra aparte. Aun así, la '
+                           'confirmación importa: comprar hoy la versión de Switch 2 significa '
+                           'comprar el mismo futuro que en todas las demás plataformas, no una '
+                           'versión secundaria que deja de recibir contenido.'),
+                          ('p',
+                           'Entre ahora y Ascendance, los cazadores nuevos tienen un camino claro: '
+                           'terminar la historia, aprender bien dos o tres armas, superar los '
+                           'monstruos de las Title Update y prepararse para Gogmazios y las '
+                           'misiones avanzadas. Eso supone fácilmente cien horas de cacería antes '
+                           'incluso de que llegue la expansión, que es exactamente el tipo de '
+                           'valor que los fans de Monster Hunter esperan de la serie.'),
+                          ('h2',
+                           'Por qué este lanzamiento importa para Switch 2 en diciembre de 2026'),
+                          ('p',
+                           'Diciembre suele ser un mes tranquilo para los lanzamientos de juegos, '
+                           'pero diciembre de 2026 ha estado inusualmente lleno, y un Monster '
+                           'Hunter completo llegando a Switch 2 es una declaración sobre la '
+                           'posición de la consola. Que Capcom lleve una de sus franquicias más '
+                           'grandes al hardware de Nintendo, con juego cruzado y una expansión '
+                           'confirmada, indica que las editoras externas ahora tratan a Switch 2 '
+                           'como una plataforma de primera clase y no como una idea secundaria. '
+                           'Para los jugadores, significa que la biblioteca de grandes RPG de '
+                           'acción cooperativos que puedes llevar a cualquier lugar sigue '
+                           'creciendo.'),
+                          ('p',
+                           'Y mientras descargas esos muchos gigabytes, recuerda que GoPlayNova '
+                           'está lleno de juegos gratis online a los que puedes jugar al instante '
+                           'en tu navegador sin ninguna descarga. Si te apetece cazar, prueba '
+                           'Monster Survivors para enfrentarte a oleadas de criaturas con armas '
+                           'que evolucionan, o Crystal Kingdoms para una aventura en un reino de '
+                           'fantasía, y luego vuelve a las Forbidden Lands cuando termine la '
+                           'instalación.'),
+                          ('h2', 'Preguntas frecuentes'),
+                          ('h3', '¿Cuándo se lanzó Monster Hunter Wilds en Nintendo Switch 2?'),
+                          ('p',
+                           'Capcom lanzó Monster Hunter Wilds para Nintendo Switch 2 el 4 de '
+                           'diciembre de 2026, en formato digital en la Nintendo eShop y en '
+                           'formato físico en tiendas.'),
+                          ('h3', '¿Cuánto cuesta Monster Hunter Wilds en Switch 2?'),
+                          ('p',
+                           'La edición digital estándar y la Deluxe Edition física cuestan ambas '
+                           '$39.99, mientras que la Gold Edition digital con la Cosmetic DLC '
+                           'Collection cuesta $79.99. Los extras son cosméticos; todas las '
+                           'ediciones incluyen todo el contenido Title Update.'),
+                          ('h3', '¿Monster Hunter Wilds en Switch 2 tiene juego cruzado?'),
+                          ('p',
+                           'Sí. Los cazadores de Switch 2 pueden jugar online con amigos en '
+                           'PlayStation 5, Xbox Series X|S y PC, y la versión también admite '
+                           'multijugador local entre consolas Switch 2. La progresión cruzada no '
+                           'se ha anunciado.'),
+                          ('h3', '¿Qué es Monster Hunter Wilds: Ascendance?'),
+                          ('p',
+                           'Ascendance es la enorme expansión del juego, confirmada para 2027 en '
+                           'Nintendo Switch 2, PlayStation 5, Xbox Series X|S y PC. Capcom aún no '
+                           'ha dado una fecha exacta de lanzamiento.')],
+                 'excerpt': 'Monster Hunter Wilds se lanzó en Nintendo Switch 2 el 4 de diciembre '
+                            'de 2026 con todas las actualizaciones gratuitas Title Update '
+                            'incluidas, multijugador local y juego cruzado completo con PS5, Xbox '
+                            'y PC. Esto es lo que cuesta cada edición y lo que los cazadores '
+                            'deberían saber antes de comprarlo.',
+                 'seo_desc': 'Monster Hunter Wilds llegó a Nintendo Switch 2 el 4 de diciembre de '
+                             '2026 por $39.99 con todas las Title Update, el Grand Hub, Gogmazios '
+                             'y juego cruzado. Ediciones, rendimiento y Ascendance 2027 '
+                             'explicados, además de juegos gratis online para jugar ahora.',
+                 'seo_title': 'Lanzamiento de Monster Hunter Wilds en Switch 2 en diciembre de '
+                              '2026: precio y guía de juego cruzado | Noticias de juegos gratis '
+                              'online',
+                 'title': 'Monster Hunter Wilds llega a Nintendo Switch 2: todas las '
+                          'actualizaciones, juego cruzado y la expansión Ascendance de 2027'},
+          'fr': {'body': [('p',
+                           'Monster Hunter Wilds sur Nintendo Switch 2 est l’une des plus grosses '
+                           'sorties surprises de décembre 2026, et il met fin à une longue attente '
+                           'pour les chasseurs sur Nintendo. Le 4 décembre 2026, Capcom a publié '
+                           'son action-RPG acclamé sur Nintendo Switch 2, à la fois en version '
+                           'numérique sur le Nintendo eShop et en version physique en magasin. Le '
+                           'jeu original était sorti sur PlayStation 5, Xbox Series X|S et PC le '
+                           '28 février 2025, cette version arrive donc presque deux ans plus tard '
+                           '— mais l’attente offre quelque chose que les autres versions n’avaient '
+                           'pas le premier jour : tout. Toutes les mises à jour majeures gratuites '
+                           'publiées par Capcom jusqu’à présent sont incluses dès le départ, avec '
+                           'le multijoueur local entre consoles Switch 2 et un cross-play en ligne '
+                           'complet avec toutes les autres plateformes. Si vous aimez les jeux en '
+                           'ligne gratuits axés sur le travail d’équipe, les créatures '
+                           'gigantesques et l’apprentissage des attaques d’un boss, schéma après '
+                           'schéma, c’est cette formule dans sa version la plus grande et la plus '
+                           'aboutie.'),
+                          ('h2',
+                           'Monster Hunter Wilds sur Switch 2 : date de sortie, prix et éditions'),
+                          ('p',
+                           'Les faits confirmés sont simples. Monster Hunter Wilds est sorti sur '
+                           'Nintendo Switch 2 le 4 décembre 2026. L’édition numérique standard '
+                           'coûte $39.99 sur le Nintendo eShop. L’édition Deluxe physique coûte '
+                           'aussi $39.99 en magasin et comprend le jeu de base plus le Deluxe Pack '
+                           'd’objets cosmétiques, tandis que l’édition Gold numérique coûte $79.99 '
+                           'et comprend la Cosmetic DLC Collection du jeu. Autrement dit, les '
+                           'bonus des éditions les plus chères sont uniquement cosmétiques : '
+                           'chaque édition contient les mêmes chasses, les mêmes monstres et le '
+                           'même contenu des mises à jour majeures, personne n’a donc besoin de '
+                           'payer le double pour jouer au jeu complet.'),
+                          ('p',
+                           'Ce tarif est l’un des aspects les plus favorables aux chasseurs dans '
+                           'ce lancement. On ne demande pas aux possesseurs de Switch 2 d’acheter '
+                           'une version de lancement dépouillée de 2025 puis d’attendre que les '
+                           'mises à jour rattrapent leur retard. Capcom a intégré un an et demi de '
+                           'contenu gratuit dans un pack à $39.99, ce qui en fait sans doute la '
+                           'version la plus complète de Monster Hunter Wilds que vous puissiez '
+                           'acheter aujourd’hui. Avant d’acheter, vérifiez la taille du '
+                           'téléchargement et l’espace de stockage disponible sur votre console, '
+                           'car c’est un jeu volumineux, et consultez la fiche de votre eShop '
+                           'local pour le prix régional, car les prix varient selon les pays.'),
+                          ('h2',
+                           'Toutes les mises à jour majeures incluses : Grand Hub, Gogmazios et la '
+                           'collaboration Final Fantasy XIV'),
+                          ('p',
+                           'La nouveauté principale, c’est le contenu. La version Switch 2 inclut '
+                           'tout le contenu des mises à jour majeures du jeu dès le premier jour, '
+                           'y compris l’espace social Grand Hub, des monstres supplémentaires '
+                           'comme Mizutsune, Lagiacrus et Seregios, ainsi que le dragon ancien '
+                           'Gogmazios. Elle inclut aussi la collaboration Final Fantasy XIV '
+                           'Online, des défis supplémentaires, des quêtes avancées et les '
+                           'ajustements d’équilibrage apportés par Capcom depuis le lancement. '
+                           'Pour les chasseurs qui reviennent, cela signifie que le contenu de fin '
+                           'de jeu les attend déjà. Pour les nouveaux chasseurs, le chemin entre '
+                           'l’histoire d’ouverture et les chasses les plus difficiles est plus '
+                           'long et plus riche qu’il ne l’était en février 2025.'),
+                          ('p',
+                           'C’est important, car Monster Hunter a toujours été un jeu qui grandit. '
+                           'La campagne scénarisée vous apprend les armes, les Terres interdites '
+                           'et le rythme du pistage, du combat et du dépeçage, mais les vraies '
+                           'centaines d’heures vivent dans le contenu de fin de jeu : des monstres '
+                           'trempés plus coriaces, de meilleures décorations, et l’art patient de '
+                           'construire l’ensemble d’armure parfait pour votre arme préférée. '
+                           'Sortir avec les mises à jour incluses signifie que les joueurs Switch '
+                           '2 rejoignent immédiatement ce contenu de fin de jeu au lieu de rejouer '
+                           'une version plus ancienne et plus mince.'),
+                          ('h2', 'Cross-play avec PS5, Xbox et PC, plus multijoueur local'),
+                          ('p',
+                           'Capcom a confirmé deux fonctions multijoueur qui font le succès ou '
+                           'l’échec d’un portage de Monster Hunter. D’abord, la version Switch 2 '
+                           'prend en charge le cross-play en ligne, les chasseurs peuvent donc '
+                           'jouer avec des amis sur PlayStation 5, Xbox Series X|S et PC. Une base '
+                           'de joueurs plus large compte énormément dans un jeu coopératif : plus '
+                           'de chasseurs en ligne signifie un matchmaking plus rapide, des '
+                           'réponses plus faciles aux fusées SOS et une communauté qui reste '
+                           'vivante pendant des années. Ensuite, la version Switch 2 propose le '
+                           'multijoueur local, les amis dans la même pièce peuvent donc chasser '
+                           'ensemble sur des consoles connectées — l’expérience Monster Hunter '
+                           'classique qui a fait de la série un phénomène sur consoles portables à '
+                           'l’origine.'),
+                          ('p',
+                           'Une réserve honnête : Capcom n’a pas annoncé de progression croisée, '
+                           'un chasseur construit pendant des centaines d’heures sur une autre '
+                           'plateforme ne vous suit donc pas automatiquement sur Switch 2. Les '
+                           'vétérans devraient considérer cette version comme un nouveau départ, '
+                           'certes très confortable, tandis que les nouveaux joueurs ne perdent '
+                           'rien. Si vos amis sont répartis sur plusieurs plateformes, le '
+                           'cross-play permet quand même à tout le monde de chasser ensemble dès '
+                           'le premier jour, ce qui, pour la plupart des groupes, est la fonction '
+                           'qui décide vraiment de l’achat.'),
+                          ('h2',
+                           'Performances : un objectif de 30 images par seconde et l’avis des '
+                           'testeurs'),
+                          ('p',
+                           'Techniquement, Capcom vise 30 images par seconde sur Switch 2, en mode '
+                           'téléviseur comme en mode portable, et l’entreprise prévient que la '
+                           'fréquence d’images peut baisser dans les situations très chargées. Le '
+                           'ray tracing, disponible sur un matériel plus puissant, ne fait pas '
+                           'partie de cette version. Les premiers tests ont généralement été '
+                           'positifs sur le portage, saluant son caractère complet et jouable tout '
+                           'en notant des textures simplifiées et un éclairage plus plat par '
+                           'rapport à la PlayStation 5 et au PC. Ce compromis résume honnêtement '
+                           'presque tous les portages ambitieux sur Switch 2 : vous renoncez à une '
+                           'partie de la richesse visuelle et vous gagnez la possibilité de '
+                           'chasser partout, y compris au lit, dans un train, ou en coopération '
+                           'locale autour d’une table.'),
+                          ('p',
+                           'Pour une série qui a passé ses années les plus aimées sur du matériel '
+                           'portable, cette portabilité n’est pas tant un compromis qu’un retour '
+                           'aux sources. Monster Hunter a grandi sur les consoles portables, et '
+                           'pouvoir fermer la console en milieu de soirée puis reprendre une '
+                           'chasse plus tard s’intègre parfaitement à la boucle d’une quête de '
+                           'plus. Les joueurs qui exigent 60 images par seconde devraient rester '
+                           'sur PC ou PlayStation 5 ; ceux qui veulent le jeu complet entre leurs '
+                           'mains disposent désormais d’une option vraiment bonne.'),
+                          ('h2', 'Extension Ascendance en 2027 : la chasse n’est pas terminée'),
+                          ('p',
+                           'Capcom a aussi confirmé que les chasseurs sur Switch 2 ne seront pas '
+                           'laissés de côté. L’immense extension Monster Hunter Wilds: Ascendance '
+                           'arrive en 2027 sur Nintendo Switch 2, en même temps que sur '
+                           'PlayStation 5, Xbox Series X|S et PC via Steam. Capcom n’a donné que '
+                           'l’année pour l’instant, sans date exacte, et l’extension sera un achat '
+                           'séparé. Pourtant, cette confirmation compte : acheter la version '
+                           'Switch 2 aujourd’hui, c’est acheter le même avenir que toutes les '
+                           'autres plateformes, et non une version secondaire qui cesserait de '
+                           'recevoir du contenu.'),
+                          ('p',
+                           'D’ici Ascendance, les nouveaux chasseurs ont un parcours clair : '
+                           'terminer l’histoire, bien apprendre deux ou trois armes, affronter les '
+                           'monstres des mises à jour majeures et progresser vers Gogmazios et les '
+                           'quêtes avancées. Cela représente facilement une centaine d’heures de '
+                           'chasse avant même l’arrivée de l’extension, exactement le type de '
+                           'valeur que les fans de Monster Hunter attendent de la série.'),
+                          ('h2', 'Pourquoi ce lancement compte pour la Switch 2 en décembre 2026'),
+                          ('p',
+                           'Décembre est habituellement un mois calme pour les sorties de jeux, '
+                           'mais décembre 2026 a été inhabituellement chargé, et l’arrivée d’un '
+                           'Monster Hunter complet sur Switch 2 dit beaucoup de la place actuelle '
+                           'de la console. Le fait que Capcom apporte l’une de ses plus grandes '
+                           'franchises sur le matériel de Nintendo, avec le cross-play et une '
+                           'extension confirmée, montre que les éditeurs tiers traitent désormais '
+                           'la Switch 2 comme une plateforme de premier plan plutôt que comme un '
+                           'ajout après coup. Pour les joueurs, cela signifie que la bibliothèque '
+                           'des grands action-RPG coopératifs à emporter partout continue de '
+                           'grandir.'),
+                          ('p',
+                           'Et pendant que vous téléchargez ces nombreux gigaoctets, rappelez-vous '
+                           'que GoPlayNova regorge de jeux en ligne gratuits auxquels vous pouvez '
+                           'jouer instantanément dans votre navigateur, sans aucun téléchargement. '
+                           'Si l’envie de chasser vous tient, essayez Monster Survivors pour des '
+                           'vagues de créatures et des armes qui évoluent, ou Crystal Kingdoms '
+                           'pour une aventure de royaume fantastique, puis revenez dans les Terres '
+                           'interdites quand l’installation sera terminée.'),
+                          ('h2', 'Questions fréquentes'),
+                          ('h3', 'Quand Monster Hunter Wilds est-il sorti sur Nintendo Switch 2 ?'),
+                          ('p',
+                           'Capcom a publié Monster Hunter Wilds sur Nintendo Switch 2 le 4 '
+                           'décembre 2026, en version numérique sur le Nintendo eShop et en '
+                           'version physique en magasin.'),
+                          ('h3', 'Combien coûte Monster Hunter Wilds sur Switch 2 ?'),
+                          ('p',
+                           'L’édition numérique standard et l’édition Deluxe physique coûtent '
+                           'toutes deux $39.99, tandis que l’édition Gold numérique avec la '
+                           'Cosmetic DLC Collection coûte $79.99. Les bonus sont cosmétiques ; '
+                           'chaque édition inclut tout le contenu des mises à jour majeures.'),
+                          ('h3', 'Monster Hunter Wilds sur Switch 2 propose-t-il le cross-play ?'),
+                          ('p',
+                           'Oui. Les chasseurs sur Switch 2 peuvent jouer en ligne avec des amis '
+                           'sur PlayStation 5, Xbox Series X|S et PC, et cette version prend aussi '
+                           'en charge le multijoueur local entre consoles Switch 2. La progression '
+                           'croisée n’a pas été annoncée.'),
+                          ('h3', 'Qu’est-ce que Monster Hunter Wilds: Ascendance ?'),
+                          ('p',
+                           'Ascendance est l’immense extension du jeu, confirmée pour 2027 sur '
+                           'Nintendo Switch 2, PlayStation 5, Xbox Series X|S et PC. Capcom n’a '
+                           'pas encore donné de date de sortie exacte.')],
+                 'excerpt': 'Monster Hunter Wilds est sorti sur Nintendo Switch 2 le 4 décembre '
+                            '2026 avec toutes les mises à jour majeures gratuites incluses, le '
+                            'multijoueur local et un cross-play complet avec PS5, Xbox et PC. '
+                            'Voici le prix de chaque édition et ce que les chasseurs doivent '
+                            'savoir avant d’acheter.',
+                 'seo_desc': 'Monster Hunter Wilds est arrivé sur Nintendo Switch 2 le 4 décembre '
+                             '2026 pour $39.99 avec toutes les mises à jour majeures, le Grand '
+                             'Hub, Gogmazios et le cross-play. Éditions, performances et '
+                             'Ascendance 2027 expliqués, plus des jeux en ligne gratuits à essayer '
+                             'dès maintenant.',
+                 'seo_title': 'Monster Hunter Wilds Switch 2, sortie décembre 2026 : prix et '
+                              'cross-play | Actualité jeux en ligne gratuits',
+                 'title': 'Monster Hunter Wilds débarque sur Nintendo Switch 2 : toutes les mises '
+                          'à jour majeures, le cross-play et l’extension Ascendance en 2027'},
+          'pt': {'body': [('p',
+                           'Monster Hunter Wilds na Nintendo Switch 2 é um dos maiores lançamentos '
+                           'surpresa de dezembro de 2026 e põe fim a uma longa espera para os '
+                           'caçadores da Nintendo. A 4 de dezembro de 2026, a Capcom lançou o seu '
+                           'aclamado RPG de ação para a Nintendo Switch 2, tanto em formato '
+                           'digital na Nintendo eShop como em formato físico nas lojas. O jogo '
+                           'original foi lançado na PlayStation 5, Xbox Series X|S e PC a 28 de '
+                           'fevereiro de 2025, pelo que esta versão chega quase dois anos depois — '
+                           'mas a espera traz algo que as outras versões não tinham no primeiro '
+                           'dia: tudo. Todas as Title Updates gratuitas que a Capcom lançou até '
+                           'agora estão incluídas desde o início, juntamente com multijogador '
+                           'local entre consolas Switch 2 e cross-play online completo com todas '
+                           'as outras plataformas. Se adora jogos grátis online sobre trabalho de '
+                           'equipa, criaturas gigantes e aprender um combate contra um chefe '
+                           'padrão a padrão, esta é essa fórmula na sua versão maior e mais '
+                           'polida.'),
+                          ('h2',
+                           'Data de lançamento, preço e edições de Monster Hunter Wilds na Switch '
+                           '2'),
+                          ('p',
+                           'Os factos confirmados são simples. Monster Hunter Wilds foi lançado '
+                           'para a Nintendo Switch 2 a 4 de dezembro de 2026. A edição digital '
+                           'standard custa $39.99 na Nintendo eShop. A Deluxe Edition física '
+                           'também custa $39.99 nas lojas e inclui o jogo base mais o Deluxe Pack '
+                           'de itens cosméticos, enquanto a Gold Edition digital custa $79.99 e '
+                           'inclui a Cosmetic DLC Collection do jogo. Por outras palavras, os '
+                           'extras nas edições mais caras são apenas cosméticos: todas as edições '
+                           'contêm as mesmas caçadas, os mesmos monstros e o mesmo conteúdo das '
+                           'Title Updates, pelo que ninguém precisa de pagar o dobro para jogar o '
+                           'jogo completo.'),
+                          ('p',
+                           'Esse preço é uma das partes mais amigas dos caçadores neste '
+                           'lançamento. Não se está a pedir aos proprietários da Switch 2 que '
+                           'comprem uma versão de lançamento despida de 2025 e depois esperem que '
+                           'as atualizações a apanhem. A Capcom juntou um ano e meio de conteúdo '
+                           'gratuito num pacote de $39.99, o que torna esta, discutivelmente, a '
+                           'versão mais completa de Monster Hunter Wilds que pode comprar hoje. '
+                           'Antes de comprar, verifique o tamanho da transferência e o espaço de '
+                           'armazenamento na sua consola, porque este é um jogo grande, e consulte '
+                           'a página da sua eShop local para os preços regionais, uma vez que os '
+                           'preços diferem por país.'),
+                          ('h2',
+                           'Todas as Title Updates incluídas: Grand Hub, Gogmazios e a colaboração '
+                           'com Final Fantasy XIV'),
+                          ('p',
+                           'A característica principal é o conteúdo. O lançamento na Switch 2 '
+                           'inclui todo o conteúdo das Title Updates do jogo desde o primeiro dia, '
+                           'incluindo o espaço social Grand Hub, monstros adicionais como '
+                           'Mizutsune, Lagiacrus e Seregios, e o dragão ancião Gogmazios. Inclui '
+                           'também a colaboração com Final Fantasy XIV Online, desafios extra, '
+                           'missões avançadas e os ajustes de equilíbrio que a Capcom fez desde o '
+                           'lançamento. Para os caçadores que regressam, isso significa que o '
+                           'endgame já está à espera. Para os novos caçadores, significa que o '
+                           'caminho desde a história inicial até às caçadas mais difíceis é mais '
+                           'longo e mais rico do que era em fevereiro de 2025.'),
+                          ('p',
+                           'Isto importa porque Monster Hunter sempre foi um jogo que cresce. A '
+                           'campanha da história ensina-lhe as armas, as Forbidden Lands e o ritmo '
+                           'de rastrear, lutar e esculpir, mas as verdadeiras centenas de horas '
+                           'vivem no endgame: monstros tempered mais duros, melhores decorações e '
+                           'a lenta arte de construir o conjunto de armadura perfeito para a sua '
+                           'arma favorita. Lançar com as atualizações incluídas significa que os '
+                           'jogadores da Switch 2 entram nesse endgame imediatamente, em vez de '
+                           'repetirem uma versão mais antiga e mais pobre dele.'),
+                          ('h2', 'Cross-play com PS5, Xbox e PC, mais multijogador local'),
+                          ('p',
+                           'A Capcom confirmou duas funcionalidades multijogador que fazem ou '
+                           'desfazem uma conversão de Monster Hunter. Primeiro, a versão Switch 2 '
+                           'suporta cross-play online, pelo que os caçadores podem jogar com '
+                           'amigos na PlayStation 5, Xbox Series X|S e PC. A base de jogadores '
+                           'mais ampla importa enormemente num jogo cooperativo: mais caçadores '
+                           'online significa matchmaking mais rápido, respostas mais fáceis aos '
+                           'SOS flares e uma comunidade que se mantém viva durante anos. Segundo, '
+                           'a versão Switch 2 apresenta multijogador local, pelo que amigos na '
+                           'mesma sala podem caçar juntos em consolas ligadas — a experiência '
+                           'clássica de Monster Hunter que fez da série um fenómeno nas consolas '
+                           'portáteis em primeiro lugar.'),
+                          ('p',
+                           'Uma ressalva honesta: a Capcom não anunciou cross-progression, pelo '
+                           'que um caçador que construiu ao longo de centenas de horas noutra '
+                           'plataforma não vem automaticamente consigo para a Switch 2. Os '
+                           'veteranos devem tratar esta versão como um novo começo, embora muito '
+                           'confortável, enquanto os novos jogadores não perdem nada. Se os seus '
+                           'amigos estão espalhados por várias plataformas, o cross-play continua '
+                           'a permitir que todos cacem juntos desde o primeiro dia, o que, para a '
+                           'maioria dos grupos, é a funcionalidade que realmente decide a compra.'),
+                          ('h2', 'Desempenho: um objetivo de 30 fps e o que dizem as análises'),
+                          ('p',
+                           'Tecnicamente, a Capcom aponta para 30 fotogramas por segundo na Switch '
+                           '2, tanto no jogo na TV como no portátil, e a empresa avisa que a taxa '
+                           'de fotogramas pode cair em situações de carga elevada. O ray tracing, '
+                           'disponível em hardware mais forte, não faz parte desta versão. As '
+                           'primeiras análises foram geralmente positivas sobre a conversão, '
+                           'elogiando o quão completa e jogável ela é, ao mesmo tempo que notam '
+                           'texturas simplificadas e iluminação mais plana em comparação com a '
+                           'PlayStation 5 e o PC. Esse compromisso é o resumo honesto de quase '
+                           'todas as conversões ambiciosas para a Switch 2: abdica de alguma '
+                           'riqueza visual e ganha a capacidade de caçar em qualquer lugar, '
+                           'incluindo na cama, num comboio ou em cooperativo local à volta de uma '
+                           'mesa.'),
+                          ('p',
+                           'Para uma série que passou os seus anos mais amados em hardware '
+                           'portátil, essa portabilidade não é tanto um compromisso como um '
+                           'regresso a casa. Monster Hunter cresceu nas portáteis, e poder fechar '
+                           'a consola a meio da noite e retomar uma caçada mais tarde encaixa '
+                           'perfeitamente no ciclo de «só mais uma missão». Os jogadores que '
+                           'exigem 60 fotogramas por segundo devem ficar pelo PC ou pela '
+                           'PlayStation 5; os jogadores que querem o jogo completo nas mãos têm '
+                           'agora uma opção genuinamente boa.'),
+                          ('h2', 'Expansão Ascendance em 2027: a caçada ainda não acabou'),
+                          ('p',
+                           'A Capcom também confirmou que os caçadores da Switch 2 não ficarão '
+                           'para trás. A enorme expansão Monster Hunter Wilds: Ascendance chega em '
+                           '2027 à Nintendo Switch 2, juntamente com PlayStation 5, Xbox Series '
+                           'X|S e PC via Steam. A Capcom deu apenas o ano até agora, sem data '
+                           'exata, e a expansão será uma compra separada. Ainda assim, a '
+                           'confirmação importa: comprar a versão Switch 2 hoje significa comprar '
+                           'o mesmo futuro que todas as outras plataformas, não uma versão '
+                           'secundária que deixa de receber conteúdo.'),
+                          ('p',
+                           'Entre agora e Ascendance, os novos caçadores têm um caminho claro: '
+                           'terminar a história, aprender duas ou três armas a sério, percorrer os '
+                           'monstros das Title Updates e construir rumo a Gogmazios e às missões '
+                           'avançadas. Isso são facilmente cem horas de caça antes mesmo de a '
+                           'expansão chegar, que é exatamente o tipo de valor que os fãs de '
+                           'Monster Hunter esperam da série.'),
+                          ('h2',
+                           'Porque é que este lançamento importa para a Switch 2 em dezembro de '
+                           '2026'),
+                          ('p',
+                           'Dezembro é normalmente um mês calmo para lançamentos de jogos, mas '
+                           'dezembro de 2026 tem sido invulgarmente movimentado, e um Monster '
+                           'Hunter completo a chegar à Switch 2 é uma declaração sobre onde a '
+                           'consola se encontra. A Capcom trazer uma das suas maiores franquias '
+                           'para o hardware da Nintendo, completa com cross-play e uma expansão '
+                           'confirmada, sinaliza que as editoras third-party tratam agora a Switch '
+                           '2 como uma plataforma de primeira classe, e não como um pensamento '
+                           'tardio. Para os jogadores, significa que a biblioteca de grandes RPGs '
+                           'de ação cooperativos que pode levar para qualquer lugar continua a '
+                           'crescer.'),
+                          ('p',
+                           'E enquanto transfere esses muitos gigabytes, lembre-se de que o '
+                           'GoPlayNova está cheio de jogos grátis online que pode jogar '
+                           'instantaneamente no seu navegador, sem qualquer transferência. Se o '
+                           'espírito de caça o apanhou, experimente Monster Survivors para vagas '
+                           'de criaturas e armas em evolução, ou Crystal Kingdoms para uma '
+                           'aventura num reino de fantasia, e depois volte às Forbidden Lands '
+                           'quando a instalação terminar.'),
+                          ('h2', 'Perguntas frequentes'),
+                          ('h3', 'Quando foi lançado Monster Hunter Wilds na Nintendo Switch 2?'),
+                          ('p',
+                           'A Capcom lançou Monster Hunter Wilds para a Nintendo Switch 2 a 4 de '
+                           'dezembro de 2026, em formato digital na Nintendo eShop e em formato '
+                           'físico nas lojas.'),
+                          ('h3', 'Quanto custa Monster Hunter Wilds na Switch 2?'),
+                          ('p',
+                           'A edição digital standard e a Deluxe Edition física custam ambas '
+                           '$39.99, enquanto a Gold Edition digital com a Cosmetic DLC Collection '
+                           'custa $79.99. Os extras são cosméticos; todas as edições incluem todo '
+                           'o conteúdo das Title Updates.'),
+                          ('h3', 'Monster Hunter Wilds na Switch 2 tem cross-play?'),
+                          ('p',
+                           'Sim. Os caçadores da Switch 2 podem jogar online com amigos na '
+                           'PlayStation 5, Xbox Series X|S e PC, e a versão também suporta '
+                           'multijogador local entre consolas Switch 2. A cross-progression não '
+                           'foi anunciada.'),
+                          ('h3', 'O que é Monster Hunter Wilds: Ascendance?'),
+                          ('p',
+                           'Ascendance é a enorme expansão do jogo, confirmada para 2027 na '
+                           'Nintendo Switch 2, PlayStation 5, Xbox Series X|S e PC. A Capcom ainda '
+                           'não deu uma data de lançamento exata.')],
+                 'excerpt': 'Monster Hunter Wilds foi lançado na Nintendo Switch 2 a 4 de dezembro '
+                            'de 2026 com todas as Title Updates gratuitas incluídas, multijogador '
+                            'local e cross-play completo com PS5, Xbox e PC. Eis quanto custa cada '
+                            'edição e o que os caçadores devem saber antes de comprar.',
+                 'seo_desc': 'Monster Hunter Wilds chegou à Nintendo Switch 2 a 4 de dezembro de '
+                             '2026 por $39.99 com todas as Title Updates, Grand Hub, Gogmazios e '
+                             'cross-play. Edições, desempenho e Ascendance 2027 explicados, mais '
+                             'jogos grátis online para jogar já.',
+                 'seo_title': 'Lançamento de Monster Hunter Wilds na Switch 2 em dezembro de 2026: '
+                              'preço e guia de cross-play | Notícias de jogos grátis online',
+                 'title': 'Monster Hunter Wilds chega à Nintendo Switch 2: todas as Title Updates, '
+                          'cross-play e a expansão Ascendance de 2027'}},
+ 'inline': 'monster-hunter-wilds-hunters-art.webp',
+ 'inline_alt': {'ar': 'رسم أصلي لأربعة صيادين مدرعين بسيف عظيم وقوس ومطرقة ورمح يواجهون تنينا ضخما '
+                      'أخضر مزرقا في سافانا ذهبية، مستوحى من Monster Hunter Wilds على Nintendo '
+                      'Switch 2',
+                'en': 'Original illustration of four armored hunters with great sword, bow, hammer '
+                      'and lance facing a colossal teal wyvern in a golden savanna, inspired by '
+                      'Monster Hunter Wilds on Nintendo Switch 2',
+                'es': 'Ilustración original de cuatro cazadores con armadura, espadón, arco, '
+                      'martillo y lanza frente a un wyvern colosal verde azulado en una sabana '
+                      'dorada, inspirada en Monster Hunter Wilds en Nintendo Switch 2',
+                'fr': 'Illustration originale de quatre chasseurs en armure, grande épée, arc, '
+                      'marteau et lance, face à une wyverne colossale turquoise dans une savane '
+                      'dorée, inspirée de Monster Hunter Wilds sur Nintendo Switch 2',
+                'pt': 'Ilustração original de quatro caçadores de armadura, espadão, arco, martelo '
+                      'e lança diante de um wyvern colossal verde-azulado numa savana dourada, '
+                      'inspirada em Monster Hunter Wilds na Nintendo Switch 2'},
+ 'inline_kind': 'generated',
+ 'related': ['monster-survivors',
+             'crystal-kingdoms',
+             'tower-defense-kingdom',
+             'escape-room-mysteries'],
+ 'slug': 'monster-hunter-wilds-switch-2-december-2026-cross-play-ascendance'},
 {'slug': 'cut-the-rope-remastered-december-2026-android-ios-261-levels',
  'date': '2026-12-23',
  'hero': 'cut-the-rope-remastered-candy-monster-art.webp',
