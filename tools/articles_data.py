@@ -15,7 +15,856 @@
 # Body blocks: ("h2", text) / ("p", text). Inline internal links:
 #   {game:<slug>|<label>}  {cat:<slug>|<label>}  {articles|<label>}
 # Arabic copy is Fusha (owner order). No invented statistics or fake news.
-ARTICLES = [{'slug': 'merge-match-march-december-23-2026-ps5-xbox-match-3-rpg',
+ARTICLES = [
+{'slug': 'cut-the-rope-remastered-december-2026-android-ios-261-levels',
+ 'date': '2026-12-23',
+ 'hero': 'cut-the-rope-remastered-candy-monster-art.webp',
+ 'hero_kind': 'generated',
+ 'inline': 'colorful-candy-sweets-photo.webp',
+ 'inline_kind': 'real',
+ 'inline_alt': {'en': 'Real photograph of a colourful pile of gummy candies and round sweets, the '
+                      'kind of candy Om Nom loves in Cut the Rope Remastered',
+                'ar': 'صورة حقيقية لكومة ملونة من حلوى الجيلي والحلويات المستديرة، وهي الحلوى التي '
+                      'يحبها أوم نوم في Cut the Rope Remastered',
+                'fr': 'Photographie réelle d’un tas coloré de bonbons gélifiés et de sucreries '
+                      'rondes, les friandises qu’Om Nom adore dans Cut the Rope Remastered',
+                'es': 'Fotografía real de un montón colorido de gominolas y dulces redondos, los '
+                      'caramelos que Om Nom adora en Cut the Rope Remastered',
+                'pt': 'Fotografia real de um monte colorido de gomas e doces redondos, os '
+                      'rebuçados que o Om Nom adora em Cut the Rope Remastered'},
+ 'related': ['jewel-quest', 'fruit-sort', 'bubble-pop-kingdom', 'arrow-escape'],
+ 'i18n': {'en': {'title': 'Cut the Rope Remastered Is Finally on Android and iOS: 261 Levels, No '
+                          'Ads, and Om Nom in 3D',
+                 'excerpt': 'Cut the Rope Remastered launched on 3 December 2026 as a standalone '
+                            '$3.99 game on Android and iOS, leaving Apple Arcade behind. More than '
+                            '261 levels, five classic games in one, no ads, no in-app purchases, '
+                            'and full offline play.',
+                 'seo_title': 'Cut the Rope Remastered Android & iOS Launch Dec 2026: 261 Levels '
+                              'Guide | Free Online Puzzle Games News',
+                 'seo_desc': 'Cut the Rope Remastered arrived 3 December 2026 on Android and iOS '
+                             'for $3.99: 261+ levels, Om Nom family stages, no ads or in-app '
+                             'purchases, offline play. Plus free online puzzle games to play now.',
+                 'body': [('p',
+                           'Cut the Rope Remastered is one of December 2026’s sweetest mobile '
+                           'stories, and for puzzle fans it may be the most welcome. On 3 December '
+                           '2026, ZeptoLab’s fully 3D remake of the classic rope-cutting puzzler '
+                           'left its long home on Apple Arcade and launched as a standalone game '
+                           'on both the App Store and Google Play. That matters for two reasons. '
+                           'First, this version of the game is on Android for the very first time, '
+                           'so millions of players who never owned an iPhone can finally play it. '
+                           'Second, it arrives as a simple premium purchase — one price, no ads, '
+                           'no in-app purchases — at a moment when many mobile players are tired '
+                           'of interruptions. If you love free online games built around one '
+                           'clear, satisfying idea, this is exactly that idea, polished for a new '
+                           'generation of phones.'),
+                          ('h2', 'Cut the Rope Remastered release date, price and platforms'),
+                          ('p',
+                           'The confirmed facts are refreshingly simple. Cut the Rope Remastered '
+                           'launched on 3 December 2026 for iOS and Android. The standard price is '
+                           '$3.99 as a one-time purchase. Players who pre-registered on Google '
+                           'Play were offered a reduced $2.99 price, and holiday promotions around '
+                           'launch have also brought the price down by about a quarter in some '
+                           'storefronts until the end of the year, so it is worth checking your '
+                           'local store listing before you buy. There are no advertisements and no '
+                           'in-app purchases of any kind, and the whole game supports full offline '
+                           'play, which makes it ideal for flights, trains and anywhere the '
+                           'connection is unreliable.'),
+                          ('p',
+                           'The remaster itself is not brand new: it first appeared on Apple '
+                           'Arcade on 2 April 2021, where it stayed behind a subscription for more '
+                           'than five years. The December 2026 release is the moment it escaped '
+                           'that walled garden. For Android players especially, this is '
+                           'effectively a brand-new game, and for iOS players who do not subscribe '
+                           'to Apple Arcade, it is the first chance to own it outright instead of '
+                           'renting access to it.'),
+                          ('h2', 'More than 261 levels: five classic games in one'),
+                          ('p',
+                           'Content is where this package really earns its price. Cut the Rope '
+                           'Remastered offers more than 261 levels, split between 135 levels '
+                           'across five story Books and 126 levels across fourteen Cards, with '
+                           'extra challenge levels hidden along the board-game-style map for '
+                           'players who explore. Those five Books are not random: each one reworks '
+                           'a chapter of the series’ history, drawing on the original Cut the '
+                           'Rope, Cut the Rope: Experiments, Cut the Rope: Time Travel, Cut the '
+                           'Rope 2 and Cut the Rope: Magic. In other words, this is five beloved '
+                           'puzzle games folded into a single adventure, rebuilt in colourful 3D '
+                           'with pop-up book world maps you can tap and play with between stages.'),
+                          ('p',
+                           'There are also 30 achievements to chase, which gives completionists a '
+                           'reason to return to early levels with better timing. Every stage still '
+                           'scatters three stars along the candy’s possible path, and collecting '
+                           'them is how you unlock later packs, so a level you merely finish today '
+                           'becomes a level you master tomorrow. That gentle replay loop — finish, '
+                           'then perfect — is the same satisfying structure behind the best '
+                           '{cat:puzzle|puzzle games} and {cat:match-3|match-3 games} on '
+                           'GoPlayNova.'),
+                          ('h2', 'How the rope-cutting puzzle actually works'),
+                          ('p',
+                           'If you somehow missed the original in 2010, the idea takes five '
+                           'seconds to understand and hours to master. A piece of candy hangs from '
+                           'one or more ropes. Om Nom, the small green monster with an enormous '
+                           'sweet tooth, waits below with his mouth open. You swipe across a rope '
+                           'to cut it, and gravity, momentum and timing decide where the candy '
+                           'swings, falls or rolls. Cut too early and the candy drops past him; '
+                           'cut too late and it swings out of reach. The perfect cut feels like a '
+                           'tiny magic trick.'),
+                          ('p',
+                           'Around that core, the classic toolbox returns. Bubbles lift the candy '
+                           'upward until you tap to pop them. Air cushions blow a floating candy '
+                           'sideways toward a star or around an obstacle. Gravity buttons flip '
+                           'which way a bubble-encased candy drifts. Spiders creep down ropes and '
+                           'will steal the candy if you leave it hanging near them too long. The '
+                           'remaster adds its own machinery too, including pulleys, winches and '
+                           'pistons that carry candy along fixed tracks, plus timed stages where '
+                           'several numbered candies must be fed against the clock. It is a '
+                           'masterclass in how far one simple verb — cut — can stretch.'),
+                          ('h2', 'Meet the family: Nibble Nom and Om Nelle'),
+                          ('p',
+                           'The remaster’s exclusive levels star Om Nom’s family, and each '
+                           'relative changes the rules. Nibble Nom’s stages ask you to feed three '
+                           'candies instead of one, and unlike Om Nom, who stays still in the '
+                           'early Books, Nibble Nom can be moved around the stage, turning '
+                           'positioning into part of the puzzle. Om Nelle’s levels add water '
+                           'covering part of the play area, so buoyancy and currents join ropes '
+                           'and bubbles in your calculations, and she too can be repositioned. The '
+                           'story framing is gentle: Om Nom celebrates his birthday with his '
+                           'family and looks back over their adventures together, which is why the '
+                           'Books revisit earlier games.'),
+                          ('h2', 'Why this launch matters: the premium puzzle comeback'),
+                          ('p',
+                           'Cut the Rope Remastered is part of a wider December 2026 trend worth '
+                           'watching. Alongside the usual free-to-play giants, this month has '
+                           'brought a wave of remakes, remasters and premium re-releases of '
+                           'beloved classics, and players are responding. A $3.99 game with no ads '
+                           'and no in-app purchases is a clear, honest offer: pay once, play '
+                           'everything, keep it forever. For parents buying for children, that '
+                           'model is especially attractive, because there are no surprise '
+                           'purchases and no adverts between levels. For nostalgic adults, it is a '
+                           'chance to revisit a game that defined early smartphone gaming, now in '
+                           '3D and on the phone they actually own.'),
+                          ('p',
+                           'It also says something about puzzle design. Sixteen years after the '
+                           'original, the rope-cutting idea still works because it is readable at '
+                           'a glance, physical, and fair: when you fail, you understand why, and '
+                           'the retry button is instant. Browser puzzle games live by the same '
+                           'rules. A quick round of {game:jewel-quest|Jewel Quest}, a sorting '
+                           'challenge in {game:fruit-sort|Fruit Sort}, or an aiming test in '
+                           '{game:bubble-pop-kingdom|Bubble Pop Kingdom} all succeed for the same '
+                           'reason — one clear goal, immediate feedback, and levels short enough '
+                           'for a coffee break but deep enough to chase perfection.'),
+                          ('h2', 'Tips for three-starring every level'),
+                          ('p',
+                           'A few habits will carry you through the hardest Books. First, watch '
+                           'the candy’s full swing before cutting: the star you want is often '
+                           'collected on the way back, not the way out. Second, treat bubbles as '
+                           'elevators, not escapes — ride one past the height you need, then let '
+                           'the air cushion nudge you sideways before popping. Third, when spiders '
+                           'appear, plan your first cut immediately; hesitation is what they '
+                           'punish. Fourth, in Nibble Nom stages, feed the hardest candy first '
+                           'while the board is still simple. And finally, replay early levels '
+                           'after unlocking new tools in your mind: timing tricks learned in later '
+                           'Books make old three-star routes obvious. Players who enjoy that kind '
+                           'of spatial planning should also try {game:arrow-escape|Arrow Escape}, '
+                           'where every move reveals part of a hidden picture.'),
+                          ('h2', 'Should you buy it, or play free puzzle games instead?'),
+                          ('p',
+                           'At $3.99 — or less during the holiday promotion — Cut the Rope '
+                           'Remastered is easy to recommend for anyone who likes physics puzzles, '
+                           'cozy games or family-friendly mobile play. The offline support and '
+                           'absence of ads make it a particularly good travel game. If you would '
+                           'rather not spend anything, GoPlayNova’s {articles|articles section} '
+                           'tracks the month’s biggest trends while our free online puzzle games '
+                           'run instantly in your browser with no download and no account. Either '
+                           'way, December 2026 has been a great month to love small, clever puzzle '
+                           'games.'),
+                          ('h2', 'Frequently asked questions about Cut the Rope Remastered'),
+                          ('p',
+                           'When did Cut the Rope Remastered come to Android and iOS? It launched '
+                           'as a standalone game on 3 December 2026 on Google Play and the App '
+                           'Store, after more than five years as an Apple Arcade exclusive. The '
+                           'Android release is the first time this version has been available on '
+                           'Android.'),
+                          ('p',
+                           'How much does Cut the Rope Remastered cost? The standard price is '
+                           '$3.99 as a one-time purchase, with a $2.99 pre-registration offer on '
+                           'Google Play and holiday discounts of about 25 percent reported in some '
+                           'regions until the end of the year. There are no ads and no in-app '
+                           'purchases.'),
+                          ('p',
+                           'How many levels are in Cut the Rope Remastered? More than 261 levels: '
+                           '135 across five Books inspired by the five earlier Cut the Rope games, '
+                           '126 across fourteen Cards, plus hidden extra challenge levels and 30 '
+                           'achievements.'),
+                          ('p',
+                           'Can you play Cut the Rope Remastered offline? Yes. The full game '
+                           'supports offline play, so no connection is needed once it is '
+                           'downloaded. If you want a free alternative right now, our browser '
+                           'puzzle games also start in seconds with nothing to install.')]},
+          'ar': {'title': 'لعبة Cut the Rope Remastered تصل أخيرًا إلى أندرويد وآيفون: 261 مرحلة '
+                          'بلا إعلانات وأوم نوم بثلاثة أبعاد',
+                 'excerpt': 'انطلقت Cut the Rope Remastered في 3 ديسمبر 2026 لعبة مستقلة بسعر 3.99 '
+                            'دولار على أندرويد وآيفون بعد مغادرتها Apple Arcade. أكثر من 261 '
+                            'مرحلة، وخمس ألعاب كلاسيكية في لعبة واحدة، بلا إعلانات ولا مشتريات '
+                            'داخلية، مع لعب كامل دون اتصال.',
+                 'seo_title': 'إطلاق Cut the Rope Remastered على أندرويد وآيفون ديسمبر 2026: دليل '
+                              '261 مرحلة | أخبار ألعاب الألغاز المجانية أونلاين',
+                 'seo_desc': 'وصلت Cut the Rope Remastered في 3 ديسمبر 2026 إلى أندرويد وآيفون '
+                             'بسعر 3.99 دولار: أكثر من 261 مرحلة ومراحل عائلة أوم نوم بلا إعلانات '
+                             'ولا مشتريات داخلية ولعب دون اتصال. إضافة إلى ألعاب ألغاز مجانية '
+                             'أونلاين للعب الآن.',
+                 'body': [('p',
+                           'تُعدّ Cut the Rope Remastered من أحلى قصص ألعاب الهاتف في ديسمبر 2026، '
+                           'وربما الأكثر ترحيبًا لدى محبي الألغاز. ففي 3 ديسمبر 2026 غادرت النسخة '
+                           'ثلاثية الأبعاد من لعبة قطع الحبال الكلاسيكية، من تطوير ZeptoLab، '
+                           'موطنها الطويل في خدمة Apple Arcade وانطلقت لعبة مستقلة على متجري App '
+                           'Store وGoogle Play معًا. ويهمّ ذلك لسببين. أولًا، تصل هذه النسخة إلى '
+                           'أندرويد لأول مرة، فيستطيع ملايين اللاعبين الذين لم يملكوا آيفون قط '
+                           'لعبها أخيرًا. وثانيًا، تأتي بشراء واحد بسيط: سعر واحد، بلا إعلانات ولا '
+                           'مشتريات داخلية، في وقت سئم فيه كثير من لاعبي الهاتف المقاطعات. فإذا '
+                           'كنت تحب الألعاب المجانية أونلاين المبنية على فكرة واحدة واضحة ومُرضية، '
+                           'فهذه هي الفكرة نفسها مصقولة لجيل جديد من الهواتف.'),
+                          ('h2', 'تاريخ إصدار Cut the Rope Remastered وسعرها ومنصاتها'),
+                          ('p',
+                           'الحقائق المؤكدة بسيطة على نحو منعش. انطلقت Cut the Rope Remastered في '
+                           '3 ديسمبر 2026 على نظامي iOS وأندرويد، وسعرها القياسي 3.99 دولار شراءً '
+                           'لمرة واحدة. وقد حصل المسجلون مسبقًا في Google Play على سعر مخفض قدره '
+                           '2.99 دولار، كما خفضت عروض الأعياد حول الإطلاق السعر بنحو الربع في بعض '
+                           'المتاجر حتى نهاية العام، لذا يستحق الأمر مراجعة صفحة متجرك المحلي قبل '
+                           'الشراء. لا توجد إعلانات ولا مشتريات داخلية من أي نوع، وتدعم اللعبة '
+                           'اللعب الكامل دون اتصال، ما يجعلها مثالية للطائرات والقطارات وكل مكان '
+                           'لا يُعتمد فيه على الشبكة.'),
+                          ('p',
+                           'النسخة المحسّنة نفسها ليست جديدة تمامًا: ظهرت أول مرة في Apple Arcade '
+                           'في 2 أبريل 2021 وبقيت خلف اشتراك أكثر من خمس سنوات. وإصدار ديسمبر 2026 '
+                           'هو لحظة خروجها من تلك الحديقة المغلقة. وبالنسبة إلى لاعبي أندرويد '
+                           'خصوصًا، هي عمليًا لعبة جديدة كليًا، أما لاعبو آيفون غير المشتركين في '
+                           'Apple Arcade فهذه أول فرصة لامتلاكها بدل استئجار الوصول إليها.'),
+                          ('h2', 'أكثر من 261 مرحلة: خمس ألعاب كلاسيكية في لعبة واحدة'),
+                          ('p',
+                           'المحتوى هو حيث تستحق هذه الحزمة سعرها حقًا. تقدم Cut the Rope '
+                           'Remastered أكثر من 261 مرحلة موزعة بين 135 مرحلة في خمسة كتب قصصية '
+                           'و126 مرحلة في أربع عشرة بطاقة، مع مراحل تحدٍّ إضافية مخبأة على خريطة '
+                           'تشبه لعبة لوحية لمن يستكشف. وهذه الكتب الخمسة ليست عشوائية: كل كتاب '
+                           'يعيد صياغة فصل من تاريخ السلسلة مستندًا إلى Cut the Rope الأصلية '
+                           'وExperiments وTime Travel وCut the Rope 2 وMagic. أي إنها خمس ألعاب '
+                           'ألغاز محبوبة مطوية في مغامرة واحدة أعيد بناؤها بثلاثة أبعاد ملونة '
+                           'وخرائط عوالم على هيئة كتب منبثقة تنقرها وتلعب بها بين المراحل.'),
+                          ('p',
+                           'هناك أيضًا 30 إنجازًا لمطاردتها، ما يمنح محبي الإكمال سببًا للعودة إلى '
+                           'المراحل الأولى بتوقيت أفضل. وما تزال كل مرحلة تنثر ثلاث نجوم على مسار '
+                           'الحلوى المحتمل، وجمعها هو طريق فتح الحزم اللاحقة، فتتحول المرحلة التي '
+                           'تنهيها اليوم إلى مرحلة تتقنها غدًا. وهذه الحلقة اللطيفة — الإنهاء ثم '
+                           'الإتقان — هي البنية المُرضية نفسها خلف أفضل {cat:puzzle|ألعاب الألغاز} '
+                           'و{cat:match-3|ألعاب المطابقة الثلاثية} في GoPlayNova.'),
+                          ('h2', 'كيف تعمل لعبة قطع الحبال فعليًا؟'),
+                          ('p',
+                           'إن فاتتك النسخة الأصلية عام 2010، فالفكرة تُفهم في خمس ثوانٍ وتحتاج '
+                           'ساعات لإتقانها. قطعة حلوى تتدلى من حبل أو أكثر، وأوم نوم، الوحش الأخضر '
+                           'الصغير ذو الشهية الهائلة للحلوى، ينتظر أسفلها فاغرًا فمه. تمرر إصبعك '
+                           'على الحبل لقطعه، فتقرر الجاذبية والزخم والتوقيت أين تتأرجح الحلوى أو '
+                           'تسقط أو تتدحرج. إن قطعت مبكرًا سقطت الحلوى بعيدًا عنه، وإن تأخرت '
+                           'تأرجحت خارج متناوله. أما القطع المثالي فيبدو كخدعة سحرية صغيرة.'),
+                          ('p',
+                           'وحول هذا القلب تعود الأدوات الكلاسيكية. الفقاعات ترفع الحلوى حتى '
+                           'تنقرها لتفرقعها، والوسائد الهوائية تنفخ الحلوى العائمة جانبًا نحو نجمة '
+                           'أو حول عائق، وأزرار الجاذبية تعكس اتجاه انجراف الحلوى داخل الفقاعة، '
+                           'والعناكب تزحف على الحبال وتسرق الحلوى إن تركتها معلقة قربها طويلًا. '
+                           'وتضيف النسخة المحسّنة آلاتها الخاصة: بكرات ورافعات ومكابس تحمل الحلوى '
+                           'على مسارات ثابتة، ومراحل مؤقتة تُطعَم فيها حلوى مرقمة متعددة ضد '
+                           'الساعة. إنها درس في مدى ما يمكن أن يمتد إليه فعل واحد بسيط: اقطع.'),
+                          ('h2', 'تعرف على العائلة: نيبِل نوم وأوم نيل'),
+                          ('p',
+                           'المراحل الحصرية في النسخة المحسّنة من بطولة عائلة أوم نوم، وكل قريب '
+                           'يغير القواعد. مراحل نيبِل نوم تطلب إطعام ثلاث قطع حلوى بدل واحدة، '
+                           'وخلافًا لأوم نوم الثابت في الكتب الأولى يمكن تحريك نيبِل نوم في '
+                           'المرحلة فيصبح التموضع جزءًا من اللغز. أما مراحل أوم نيل فتضيف ماء يغطي '
+                           'جزءًا من منطقة اللعب، فتنضم الطفوية والتيارات إلى الحبال والفقاعات في '
+                           'حساباتك، ويمكن تحريكها هي أيضًا. والإطار القصصي لطيف: يحتفل أوم نوم '
+                           'بعيد ميلاده مع عائلته ويستعيد مغامراتهم معًا، ولهذا تعيد الكتب زيارة '
+                           'الألعاب السابقة.'),
+                          ('h2', 'لماذا يهم هذا الإطلاق؟ عودة ألعاب الألغاز المدفوعة'),
+                          ('p',
+                           'تنتمي Cut the Rope Remastered إلى اتجاه أوسع في ديسمبر 2026 يستحق '
+                           'المتابعة. فإلى جانب عمالقة اللعب المجاني المعتادين، حمل هذا الشهر موجة '
+                           'من النسخ المعاد صنعها والمحسّنة وإعادة إصدار الكلاسيكيات المحبوبة '
+                           'بأسعار مدفوعة، واللاعبون يستجيبون. لعبة بسعر 3.99 دولار بلا إعلانات '
+                           'ولا مشتريات داخلية عرض واضح وصادق: ادفع مرة والعب كل شيء واحتفظ بها '
+                           'إلى الأبد. وبالنسبة إلى الآباء الذين يشترون لأطفالهم، هذا النموذج جذاب '
+                           'خصوصًا إذ لا مشتريات مفاجئة ولا إعلانات بين المراحل. أما الكبار '
+                           'الحنينون فهي فرصة لإعادة زيارة لعبة عرّفت ألعاب الهواتف الذكية '
+                           'المبكرة، الآن بثلاثة أبعاد وعلى الهاتف الذي يملكونه فعلًا.'),
+                          ('p',
+                           'وتقول أيضًا شيئًا عن تصميم الألغاز. بعد ستة عشر عامًا من الأصلية ما '
+                           'تزال فكرة قطع الحبال تعمل لأنها تُقرأ من نظرة واحدة، وفيزيائية وعادلة: '
+                           'حين تخفق تفهم السبب، وزر الإعادة فوري. وألعاب ألغاز المتصفح تعيش '
+                           'بالقواعد نفسها. جولة سريعة في {game:jewel-quest|Jewel Quest} أو تحدّي '
+                           'فرز في {game:fruit-sort|Fruit Sort} أو اختبار تصويب في '
+                           '{game:bubble-pop-kingdom|Bubble Pop Kingdom} تنجح كلها للسبب نفسه: هدف '
+                           'واحد واضح ورد فعل فوري ومراحل قصيرة بما يكفي لاستراحة قهوة وعميقة بما '
+                           'يكفي لمطاردة الكمال.'),
+                          ('h2', 'نصائح للحصول على ثلاث نجوم في كل مرحلة'),
+                          ('p',
+                           'عادات قليلة ستحملك عبر أصعب الكتب. أولًا، راقب تأرجح الحلوى كاملًا قبل '
+                           'القطع: النجمة التي تريدها تُجمع غالبًا في طريق العودة لا الذهاب. '
+                           'ثانيًا، عامل الفقاعات كمصاعد لا كوسائل هرب: اصعد بها فوق الارتفاع الذي '
+                           'تحتاجه ثم دع الوسادة الهوائية تدفعك جانبًا قبل الفرقعة. ثالثًا، حين '
+                           'تظهر العناكب خطط لقطعك الأول فورًا، فالتردد هو ما تعاقبه. رابعًا، في '
+                           'مراحل نيبِل نوم أطعم الحلوى الأصعب أولًا واللوحة ما تزال بسيطة. '
+                           'وأخيرًا، أعد لعب المراحل الأولى بعد أن تتعلم حيلًا جديدة: حيل التوقيت '
+                           'من الكتب اللاحقة تجعل طرق النجوم الثلاث القديمة بديهية. ومن يحب هذا '
+                           'التخطيط المكاني فليجرب أيضًا {game:arrow-escape|Arrow Escape} حيث تكشف '
+                           'كل حركة جزءًا من صورة مخبأة.'),
+                          ('h2', 'هل تشتريها أم تلعب ألعاب ألغاز مجانية بدلًا منها؟'),
+                          ('p',
+                           'بسعر 3.99 دولار — أو أقل في عروض الأعياد — يسهل التوصية بـCut the Rope '
+                           'Remastered لكل من يحب ألغاز الفيزياء أو الألعاب الدافئة أو لعب الهاتف '
+                           'المناسب للعائلة. ودعم اللعب دون اتصال وغياب الإعلانات يجعلانها لعبة '
+                           'سفر ممتازة خصوصًا. وإن فضلت ألا تنفق شيئًا، فإن {articles|قسم '
+                           'المقالات} في GoPlayNova يتابع أكبر اتجاهات الشهر بينما تعمل ألعاب '
+                           'الألغاز المجانية أونلاين فورًا في متصفحك بلا تنزيل ولا حساب. وفي '
+                           'الحالين كان ديسمبر 2026 شهرًا رائعًا لمحبي ألعاب الألغاز الصغيرة '
+                           'الذكية.'),
+                          ('h2', 'أسئلة شائعة عن Cut the Rope Remastered'),
+                          ('p',
+                           'متى وصلت Cut the Rope Remastered إلى أندرويد وآيفون؟ انطلقت لعبة '
+                           'مستقلة في 3 ديسمبر 2026 على Google Play وApp Store بعد أكثر من خمس '
+                           'سنوات حصرية في Apple Arcade، وإصدار أندرويد هو أول مرة تتوفر فيها هذه '
+                           'النسخة على أندرويد.'),
+                          ('p',
+                           'كم سعر Cut the Rope Remastered؟ السعر القياسي 3.99 دولار شراءً لمرة '
+                           'واحدة، مع عرض تسجيل مسبق بقيمة 2.99 دولار في Google Play وخصومات أعياد '
+                           'بنحو 25 بالمئة في بعض المناطق حتى نهاية العام. ولا توجد إعلانات ولا '
+                           'مشتريات داخلية.'),
+                          ('p',
+                           'كم عدد مراحل Cut the Rope Remastered؟ أكثر من 261 مرحلة: 135 في خمسة '
+                           'كتب مستوحاة من ألعاب Cut the Rope الخمس السابقة و126 في أربع عشرة '
+                           'بطاقة، إضافة إلى مراحل تحدٍّ إضافية مخبأة و30 إنجازًا.'),
+                          ('p',
+                           'هل يمكن لعب Cut the Rope Remastered دون اتصال؟ نعم، تدعم اللعبة '
+                           'الكاملة اللعب دون اتصال فلا حاجة إلى شبكة بعد تنزيلها. وإن أردت بديلًا '
+                           'مجانيًا الآن، تبدأ ألعاب ألغاز المتصفح لدينا في ثوانٍ دون تثبيت أي '
+                           'شيء.')]},
+          'fr': {'title': 'Cut the Rope Remastered arrive enfin sur Android et iOS : 261 niveaux, '
+                          'zéro pub, Om Nom en 3D',
+                 'excerpt': 'Cut the Rope Remastered est sorti le 3 décembre 2026 en jeu autonome '
+                            'à 3,99 $ sur Android et iOS, quittant Apple Arcade. Plus de 261 '
+                            'niveaux, cinq classiques en un, aucune publicité, aucun achat '
+                            'intégré, et un mode hors ligne complet.',
+                 'seo_title': 'Cut the Rope Remastered Android et iOS décembre 2026 : guide des '
+                              '261 niveaux | Actu jeux de puzzle gratuits en ligne',
+                 'seo_desc': 'Cut the Rope Remastered est arrivé le 3 décembre 2026 sur Android et '
+                             'iOS pour 3,99 $ : plus de 261 niveaux, la famille d’Om Nom, ni pub '
+                             'ni achats intégrés, jeu hors ligne. Et des jeux de puzzle gratuits '
+                             'en ligne à lancer tout de suite.',
+                 'body': [('p',
+                           'Cut the Rope Remastered est l’une des histoires mobiles les plus '
+                           'douces de décembre 2026, et pour les fans de puzzle, peut-être la plus '
+                           'bienvenue. Le 3 décembre 2026, le remake entièrement en 3D du '
+                           'classique jeu de cordes à couper de ZeptoLab a quitté son foyer de '
+                           'longue date, Apple Arcade, pour sortir en jeu autonome sur l’App Store '
+                           'et Google Play. C’est important pour deux raisons. D’abord, cette '
+                           'version arrive sur Android pour la toute première fois : des millions '
+                           'de joueurs sans iPhone peuvent enfin y jouer. Ensuite, elle arrive en '
+                           'achat premium simple — un prix, aucune publicité, aucun achat intégré '
+                           '— à un moment où beaucoup de joueurs mobiles sont fatigués des '
+                           'interruptions. Si vous aimez les jeux en ligne gratuits construits sur '
+                           'une idée claire et satisfaisante, c’est exactement cette idée, polie '
+                           'pour une nouvelle génération de téléphones.'),
+                          ('h2', 'Date de sortie, prix et plateformes de Cut the Rope Remastered'),
+                          ('p',
+                           'Les faits confirmés sont d’une simplicité rafraîchissante. Cut the '
+                           'Rope Remastered est sorti le 3 décembre 2026 sur iOS et Android. Le '
+                           'prix standard est de 3,99 $ en achat unique. Les joueurs préinscrits '
+                           'sur Google Play ont eu droit à un prix réduit de 2,99 $, et les '
+                           'promotions des fêtes autour du lancement ont aussi baissé le prix '
+                           'd’environ un quart sur certaines boutiques jusqu’à la fin de l’année : '
+                           'vérifiez donc votre boutique locale avant d’acheter. Il n’y a ni '
+                           'publicités ni achats intégrés d’aucune sorte, et tout le jeu '
+                           'fonctionne hors ligne, ce qui le rend idéal pour les vols, les trains '
+                           'et partout où la connexion est capricieuse.'),
+                          ('p',
+                           'Le remaster lui-même n’est pas tout nouveau : il est apparu sur Apple '
+                           'Arcade le 2 avril 2021, où il est resté derrière un abonnement pendant '
+                           'plus de cinq ans. La sortie de décembre 2026 est le moment où il '
+                           's’échappe de ce jardin clos. Pour les joueurs Android surtout, c’est '
+                           'en pratique un jeu entièrement nouveau ; pour les joueurs iOS sans '
+                           'abonnement Apple Arcade, c’est la première occasion de le posséder au '
+                           'lieu de louer son accès.'),
+                          ('h2', 'Plus de 261 niveaux : cinq classiques en un seul jeu'),
+                          ('p',
+                           'C’est le contenu qui justifie vraiment le prix. Cut the Rope '
+                           'Remastered propose plus de 261 niveaux, répartis entre 135 niveaux '
+                           'dans cinq Livres narratifs et 126 niveaux dans quatorze Cartes, avec '
+                           'des niveaux de défi supplémentaires cachés le long de la carte façon '
+                           'jeu de plateau pour les explorateurs. Ces cinq Livres ne sont pas '
+                           'aléatoires : chacun retravaille un chapitre de l’histoire de la série, '
+                           'en puisant dans Cut the Rope original, Experiments, Time Travel, Cut '
+                           'the Rope 2 et Magic. Autrement dit, cinq jeux de puzzle adorés pliés '
+                           'en une seule aventure, reconstruite en 3D colorée avec des cartes de '
+                           'mondes en pop-up book que l’on peut toucher entre les niveaux.'),
+                          ('p',
+                           'Il y a aussi 30 succès à traquer, ce qui donne aux complétionnistes '
+                           'une raison de revenir aux premiers niveaux avec un meilleur timing. '
+                           'Chaque niveau éparpille toujours trois étoiles sur la trajectoire '
+                           'possible du bonbon, et les collecter débloque les packs suivants : un '
+                           'niveau simplement terminé aujourd’hui devient un niveau maîtrisé '
+                           'demain. Cette boucle douce — terminer, puis perfectionner — est la '
+                           'même structure satisfaisante derrière les meilleurs {cat:puzzle|jeux '
+                           'de puzzle} et {cat:match-3|jeux match-3} de GoPlayNova.'),
+                          ('h2', 'Comment fonctionne le puzzle des cordes à couper'),
+                          ('p',
+                           'Si vous avez manqué l’original en 2010, l’idée se comprend en cinq '
+                           'secondes et se maîtrise en des heures. Un bonbon pend à une ou '
+                           'plusieurs cordes. Om Nom, le petit monstre vert à l’énorme dent '
+                           'sucrée, attend en dessous, bouche ouverte. Vous balayez une corde pour '
+                           'la couper, et la gravité, l’élan et le timing décident où le bonbon se '
+                           'balance, tombe ou roule. Coupez trop tôt et le bonbon tombe à côté ; '
+                           'trop tard et il se balance hors de portée. La coupe parfaite ressemble '
+                           'à un petit tour de magie.'),
+                          ('p',
+                           'Autour de ce cœur, la boîte à outils classique revient. Les bulles '
+                           'soulèvent le bonbon jusqu’à ce que vous les éclatiez d’un toucher. Les '
+                           'coussins d’air soufflent un bonbon flottant de côté, vers une étoile '
+                           'ou autour d’un obstacle. Les boutons de gravité inversent la dérive '
+                           'd’un bonbon en bulle. Les araignées descendent le long des cordes et '
+                           'voleront le bonbon si vous le laissez pendre trop près d’elles. Le '
+                           'remaster ajoute ses propres machines : poulies, treuils et pistons qui '
+                           'transportent le bonbon sur des rails fixes, plus des niveaux '
+                           'chronométrés où plusieurs bonbons numérotés doivent être servis contre '
+                           'la montre. C’est une leçon sur jusqu’où peut aller un seul verbe '
+                           'simple : couper.'),
+                          ('h2', 'Rencontrez la famille : Nibble Nom et Om Nelle'),
+                          ('p',
+                           'Les niveaux exclusifs du remaster mettent en vedette la famille d’Om '
+                           'Nom, et chaque parent change les règles. Les niveaux de Nibble Nom '
+                           'demandent de servir trois bonbons au lieu d’un, et contrairement à Om '
+                           'Nom, immobile dans les premiers Livres, Nibble Nom peut être déplacé '
+                           'dans le niveau : le placement fait partie du puzzle. Les niveaux d’Om '
+                           'Nelle ajoutent de l’eau couvrant une partie de la zone de jeu, si bien '
+                           'que flottabilité et courants rejoignent cordes et bulles dans vos '
+                           'calculs, et elle aussi peut être repositionnée. Le cadre narratif est '
+                           'tendre : Om Nom fête son anniversaire en famille et repense à leurs '
+                           'aventures, d’où la revisite des anciens jeux dans les Livres.'),
+                          ('h2', 'Pourquoi ce lancement compte : le retour du puzzle premium'),
+                          ('p',
+                           'Cut the Rope Remastered fait partie d’une tendance plus large de '
+                           'décembre 2026 qui mérite attention. À côté des habituels géants '
+                           'free-to-play, ce mois a apporté une vague de remakes, remasters et '
+                           'rééditions premium de classiques adorés, et les joueurs répondent '
+                           'présents. Un jeu à 3,99 $ sans pub ni achats intégrés est une offre '
+                           'claire et honnête : payez une fois, jouez à tout, gardez-le pour '
+                           'toujours. Pour les parents qui achètent pour leurs enfants, ce modèle '
+                           'est particulièrement attractif : aucun achat surprise, aucune '
+                           'publicité entre les niveaux. Pour les adultes nostalgiques, c’est '
+                           'l’occasion de revisiter un jeu qui a défini les débuts du jeu sur '
+                           'smartphone, désormais en 3D et sur le téléphone qu’ils possèdent '
+                           'vraiment.'),
+                          ('p',
+                           'Cela dit aussi quelque chose du design de puzzle. Seize ans après '
+                           'l’original, l’idée des cordes à couper fonctionne toujours parce '
+                           'qu’elle se lit d’un coup d’œil, qu’elle est physique et juste : quand '
+                           'vous échouez, vous comprenez pourquoi, et le bouton recommencer est '
+                           'instantané. Les jeux de puzzle de navigateur vivent des mêmes règles. '
+                           'Une partie rapide de {game:jewel-quest|Jewel Quest}, un défi de tri '
+                           'dans {game:fruit-sort|Fruit Sort} ou un test de visée dans '
+                           '{game:bubble-pop-kingdom|Bubble Pop Kingdom} réussissent pour la même '
+                           'raison : un objectif clair, un retour immédiat, et des niveaux assez '
+                           'courts pour une pause café mais assez profonds pour viser la '
+                           'perfection.'),
+                          ('h2', 'Conseils pour les trois étoiles à chaque niveau'),
+                          ('p',
+                           'Quelques habitudes vous porteront à travers les Livres les plus durs. '
+                           'D’abord, regardez le balancement complet du bonbon avant de couper : '
+                           'l’étoile visée se collecte souvent au retour, pas à l’aller. Ensuite, '
+                           'traitez les bulles comme des ascenseurs, pas des échappatoires : '
+                           'montez au-delà de la hauteur voulue, laissez le coussin d’air vous '
+                           'pousser de côté, puis éclatez. Troisièmement, quand les araignées '
+                           'apparaissent, planifiez votre première coupe immédiatement ; c’est '
+                           'l’hésitation qu’elles punissent. Quatrièmement, dans les niveaux de '
+                           'Nibble Nom, servez le bonbon le plus dur en premier, pendant que le '
+                           'plateau est encore simple. Enfin, rejouez les premiers niveaux après '
+                           'avoir appris de nouvelles astuces : les timings des Livres tardifs '
+                           'rendent évidentes les anciennes routes trois étoiles. Ceux qui aiment '
+                           'cette planification spatiale essaieront aussi {game:arrow-escape|Arrow '
+                           'Escape}, où chaque mouvement révèle une partie d’une image cachée.'),
+                          ('h2', 'L’acheter, ou jouer à des puzzles gratuits à la place ?'),
+                          ('p',
+                           'À 3,99 $ — ou moins pendant la promotion des fêtes — Cut the Rope '
+                           'Remastered se recommande facilement à quiconque aime les puzzles de '
+                           'physique, les jeux douillets ou le mobile familial. Le hors ligne et '
+                           'l’absence de pub en font un excellent jeu de voyage. Si vous préférez '
+                           'ne rien dépenser, la {articles|section articles} de GoPlayNova suit '
+                           'les plus grandes tendances du mois pendant que nos jeux de puzzle '
+                           'gratuits en ligne tournent instantanément dans votre navigateur, sans '
+                           'téléchargement ni compte. Dans les deux cas, décembre 2026 aura été un '
+                           'grand mois pour aimer les petits puzzles malins.'),
+                          ('h2', 'Questions fréquentes sur Cut the Rope Remastered'),
+                          ('p',
+                           'Quand Cut the Rope Remastered est-il arrivé sur Android et iOS ? Il '
+                           'est sorti en jeu autonome le 3 décembre 2026 sur Google Play et l’App '
+                           'Store, après plus de cinq ans d’exclusivité Apple Arcade. La version '
+                           'Android est la première disponibilité de cette édition sur Android.'),
+                          ('p',
+                           'Combien coûte Cut the Rope Remastered ? Le prix standard est de 3,99 $ '
+                           'en achat unique, avec une offre de préinscription à 2,99 $ sur Google '
+                           'Play et des remises des fêtes d’environ 25 pour cent signalées dans '
+                           'certaines régions jusqu’à la fin de l’année. Ni publicités ni achats '
+                           'intégrés.'),
+                          ('p',
+                           'Combien de niveaux contient Cut the Rope Remastered ? Plus de 261 '
+                           'niveaux : 135 dans cinq Livres inspirés des cinq jeux Cut the Rope '
+                           'précédents, 126 dans quatorze Cartes, plus des niveaux de défi cachés '
+                           'et 30 succès.'),
+                          ('p',
+                           'Peut-on jouer à Cut the Rope Remastered hors ligne ? Oui, tout le jeu '
+                           'fonctionne hors ligne, aucune connexion n’est requise après le '
+                           'téléchargement. Et pour une alternative gratuite tout de suite, nos '
+                           'puzzles de navigateur démarrent en quelques secondes sans rien '
+                           'installer.')]},
+          'es': {'title': 'Cut the Rope Remastered llega por fin a Android e iOS: 261 niveles, sin '
+                          'anuncios y Om Nom en 3D',
+                 'excerpt': 'Cut the Rope Remastered se lanzó el 3 de diciembre de 2026 como juego '
+                            'independiente de 3,99 $ en Android e iOS, dejando atrás Apple Arcade. '
+                            'Más de 261 niveles, cinco clásicos en uno, sin anuncios ni compras '
+                            'dentro de la app y juego completo sin conexión.',
+                 'seo_title': 'Cut the Rope Remastered en Android e iOS diciembre 2026: guía de '
+                              '261 niveles | Noticias de juegos de puzles gratis online',
+                 'seo_desc': 'Cut the Rope Remastered llegó el 3 de diciembre de 2026 a Android e '
+                             'iOS por 3,99 $: más de 261 niveles, la familia de Om Nom, sin '
+                             'anuncios ni compras internas y modo sin conexión. Y juegos de puzles '
+                             'gratis online para jugar ahora.',
+                 'body': [('p',
+                           'Cut the Rope Remastered es una de las historias móviles más dulces de '
+                           'diciembre de 2026 y, para los fans de los puzles, quizá la más '
+                           'bienvenida. El 3 de diciembre de 2026, el remake totalmente en 3D del '
+                           'clásico juego de cortar cuerdas de ZeptoLab dejó su hogar de años, '
+                           'Apple Arcade, y se lanzó como juego independiente en la App Store y '
+                           'Google Play. Importa por dos razones. Primero, esta versión llega a '
+                           'Android por primera vez, así que millones de jugadores sin iPhone '
+                           'pueden jugarla por fin. Segundo, llega como compra premium sencilla '
+                           '—un precio, sin anuncios, sin compras dentro de la app— en un momento '
+                           'en que muchos jugadores móviles están cansados de las interrupciones. '
+                           'Si te gustan los juegos gratis online construidos sobre una idea clara '
+                           'y satisfactoria, es exactamente esa idea, pulida para una nueva '
+                           'generación de teléfonos.'),
+                          ('h2',
+                           'Fecha de lanzamiento, precio y plataformas de Cut the Rope Remastered'),
+                          ('p',
+                           'Los datos confirmados son refrescantemente simples. Cut the Rope '
+                           'Remastered se lanzó el 3 de diciembre de 2026 para iOS y Android. El '
+                           'precio estándar es 3,99 $ como compra única. Quienes se '
+                           'prerregistraron en Google Play tuvieron un precio reducido de 2,99 $, '
+                           'y las promociones navideñas del lanzamiento también han bajado el '
+                           'precio alrededor de un cuarto en algunas tiendas hasta fin de año, así '
+                           'que conviene revisar tu tienda local antes de comprar. No hay anuncios '
+                           'ni compras dentro de la app de ningún tipo, y todo el juego funciona '
+                           'sin conexión, ideal para vuelos, trenes y cualquier lugar con '
+                           'cobertura dudosa.'),
+                          ('p',
+                           'El remaster en sí no es nuevo: apareció en Apple Arcade el 2 de abril '
+                           'de 2021, donde permaneció tras una suscripción más de cinco años. El '
+                           'lanzamiento de diciembre de 2026 es el momento en que escapa de ese '
+                           'jardín cerrado. Para los jugadores de Android, en la práctica es un '
+                           'juego totalmente nuevo; para los de iOS sin suscripción a Apple '
+                           'Arcade, es la primera oportunidad de poseerlo en vez de alquilar el '
+                           'acceso.'),
+                          ('h2', 'Más de 261 niveles: cinco clásicos en un solo juego'),
+                          ('p',
+                           'El contenido es donde el paquete realmente gana su precio. Cut the '
+                           'Rope Remastered ofrece más de 261 niveles, repartidos entre 135 '
+                           'niveles en cinco Libros de historia y 126 niveles en catorce Tarjetas, '
+                           'con niveles de desafío extra escondidos en el mapa tipo juego de mesa '
+                           'para quien explore. Esos cinco Libros no son aleatorios: cada uno '
+                           'reelabora un capítulo de la historia de la serie, tomando del Cut the '
+                           'Rope original, Experiments, Time Travel, Cut the Rope 2 y Magic. Es '
+                           'decir, cinco juegos de puzles queridos plegados en una sola aventura, '
+                           'reconstruida en 3D colorido con mapas de mundos como libros '
+                           'desplegables que puedes tocar entre niveles.'),
+                          ('p',
+                           'También hay 30 logros que perseguir, lo que da a los completistas un '
+                           'motivo para volver a los primeros niveles con mejor timing. Cada nivel '
+                           'sigue esparciendo tres estrellas por la posible trayectoria del '
+                           'caramelo, y recogerlas desbloquea los paquetes siguientes, así que un '
+                           'nivel que hoy solo terminas mañana lo dominas. Ese bucle amable '
+                           '—terminar y luego perfeccionar— es la misma estructura satisfactoria '
+                           'tras los mejores {cat:puzzle|juegos de puzles} y {cat:match-3|juegos '
+                           'match-3} de GoPlayNova.'),
+                          ('h2', 'Cómo funciona el puzle de cortar cuerdas'),
+                          ('p',
+                           'Si te perdiste el original en 2010, la idea se entiende en cinco '
+                           'segundos y se domina en horas. Un caramelo cuelga de una o varias '
+                           'cuerdas. Om Nom, el pequeño monstruo verde con un enorme gusto por el '
+                           'dulce, espera debajo con la boca abierta. Deslizas el dedo sobre una '
+                           'cuerda para cortarla, y la gravedad, el impulso y el timing deciden '
+                           'dónde se balancea, cae o rueda el caramelo. Corta demasiado pronto y '
+                           'el caramelo cae lejos de él; demasiado tarde y se balancea fuera de '
+                           'alcance. El corte perfecto parece un pequeño truco de magia.'),
+                          ('p',
+                           'Alrededor de ese núcleo vuelve la caja de herramientas clásica. Las '
+                           'burbujas elevan el caramelo hasta que las pinchas con un toque. Los '
+                           'cojines de aire soplan un caramelo flotante de lado, hacia una '
+                           'estrella o rodeando un obstáculo. Los botones de gravedad invierten la '
+                           'deriva de un caramelo dentro de la burbuja. Las arañas bajan por las '
+                           'cuerdas y robarán el caramelo si lo dejas colgando cerca demasiado '
+                           'tiempo. El remaster añade su propia maquinaria: poleas, tornos y '
+                           'pistones que llevan el caramelo por raíles fijos, además de niveles '
+                           'contrarreloj donde hay que servir varios caramelos numerados. Es una '
+                           'clase magistral de hasta dónde puede estirarse un solo verbo sencillo: '
+                           'cortar.'),
+                          ('h2', 'Conoce a la familia: Nibble Nom y Om Nelle'),
+                          ('p',
+                           'Los niveles exclusivos del remaster protagonizan a la familia de Om '
+                           'Nom, y cada pariente cambia las reglas. Los niveles de Nibble Nom '
+                           'piden servir tres caramelos en vez de uno y, a diferencia de Om Nom, '
+                           'quieto en los primeros Libros, Nibble Nom puede moverse por el nivel, '
+                           'así que la posición forma parte del puzle. Los niveles de Om Nelle '
+                           'añaden agua cubriendo parte de la zona de juego, de modo que '
+                           'flotabilidad y corrientes se suman a cuerdas y burbujas en tus '
+                           'cálculos, y ella también puede recolocarse. El marco narrativo es '
+                           'tierno: Om Nom celebra su cumpleaños en familia y recuerda sus '
+                           'aventuras, por eso los Libros revisitan los juegos anteriores.'),
+                          ('h2', 'Por qué importa este lanzamiento: el regreso del puzle premium'),
+                          ('p',
+                           'Cut the Rope Remastered forma parte de una tendencia más amplia de '
+                           'diciembre de 2026 que merece atención. Junto a los habituales gigantes '
+                           'free-to-play, este mes ha traído una oleada de remakes, remasters y '
+                           'reediciones premium de clásicos queridos, y los jugadores están '
+                           'respondiendo. Un juego de 3,99 $ sin anuncios ni compras internas es '
+                           'una oferta clara y honesta: paga una vez, juégalo todo, consérvalo '
+                           'para siempre. Para los padres que compran para sus hijos, ese modelo '
+                           'es especialmente atractivo: sin compras sorpresa y sin anuncios entre '
+                           'niveles. Para los adultos nostálgicos, es la oportunidad de revisitar '
+                           'un juego que definió los inicios del juego en smartphone, ahora en 3D '
+                           'y en el teléfono que realmente tienen.'),
+                          ('p',
+                           'También dice algo sobre el diseño de puzles. Dieciséis años después '
+                           'del original, la idea de cortar cuerdas sigue funcionando porque se '
+                           'lee de un vistazo, es física y justa: cuando fallas entiendes por qué, '
+                           'y el botón de reintento es instantáneo. Los juegos de puzles de '
+                           'navegador viven de las mismas reglas. Una partida rápida de '
+                           '{game:jewel-quest|Jewel Quest}, un reto de clasificación en '
+                           '{game:fruit-sort|Fruit Sort} o una prueba de puntería en '
+                           '{game:bubble-pop-kingdom|Bubble Pop Kingdom} triunfan por la misma '
+                           'razón: un objetivo claro, respuesta inmediata y niveles cortos para '
+                           'una pausa de café pero profundos para perseguir la perfección.'),
+                          ('h2', 'Consejos para las tres estrellas en cada nivel'),
+                          ('p',
+                           'Unos pocos hábitos te llevarán por los Libros más duros. Primero, '
+                           'observa el balanceo completo del caramelo antes de cortar: la estrella '
+                           'que quieres suele recogerse a la vuelta, no a la ida. Segundo, trata '
+                           'las burbujas como ascensores, no como escapes: sube más allá de la '
+                           'altura que necesitas, deja que el cojín de aire te empuje de lado y '
+                           'luego pincha. Tercero, cuando aparezcan arañas, planifica tu primer '
+                           'corte de inmediato; lo que castigan es la duda. Cuarto, en los niveles '
+                           'de Nibble Nom sirve primero el caramelo más difícil, mientras el '
+                           'tablero aún es simple. Y por último, repite los primeros niveles tras '
+                           'aprender trucos nuevos: los timings de los Libros tardíos hacen obvias '
+                           'las antiguas rutas de tres estrellas. Quien disfrute esa planificación '
+                           'espacial debería probar también {game:arrow-escape|Arrow Escape}, '
+                           'donde cada movimiento revela parte de una imagen oculta.'),
+                          ('h2', '¿Comprarlo o jugar a puzles gratis en su lugar?'),
+                          ('p',
+                           'Por 3,99 $ —o menos durante la promoción navideña— Cut the Rope '
+                           'Remastered es fácil de recomendar a quien le gusten los puzles de '
+                           'física, los juegos acogedores o el móvil familiar. El modo sin '
+                           'conexión y la ausencia de anuncios lo convierten en un gran juego de '
+                           'viaje. Si prefieres no gastar nada, la {articles|sección de artículos} '
+                           'de GoPlayNova sigue las mayores tendencias del mes mientras nuestros '
+                           'juegos de puzles gratis online funcionan al instante en tu navegador, '
+                           'sin descarga ni cuenta. En cualquier caso, diciembre de 2026 ha sido '
+                           'un gran mes para amar los puzles pequeños e ingeniosos.'),
+                          ('h2', 'Preguntas frecuentes sobre Cut the Rope Remastered'),
+                          ('p',
+                           '¿Cuándo llegó Cut the Rope Remastered a Android e iOS? Se lanzó como '
+                           'juego independiente el 3 de diciembre de 2026 en Google Play y la App '
+                           'Store, tras más de cinco años de exclusividad en Apple Arcade. La '
+                           'versión de Android es la primera disponibilidad de esta edición en '
+                           'Android.'),
+                          ('p',
+                           '¿Cuánto cuesta Cut the Rope Remastered? El precio estándar es 3,99 $ '
+                           'como compra única, con oferta de prerregistro de 2,99 $ en Google Play '
+                           'y descuentos navideños de alrededor del 25 por ciento en algunas '
+                           'regiones hasta fin de año. Sin anuncios ni compras dentro de la app.'),
+                          ('p',
+                           '¿Cuántos niveles tiene Cut the Rope Remastered? Más de 261 niveles: '
+                           '135 en cinco Libros inspirados en los cinco juegos anteriores de Cut '
+                           'the Rope, 126 en catorce Tarjetas, además de niveles de desafío '
+                           'ocultos y 30 logros.'),
+                          ('p',
+                           '¿Se puede jugar a Cut the Rope Remastered sin conexión? Sí, todo el '
+                           'juego funciona sin conexión, sin necesidad de red tras descargarlo. Y '
+                           'para una alternativa gratuita ahora mismo, nuestros puzles de '
+                           'navegador arrancan en segundos sin instalar nada.')]},
+          'pt': {'title': 'Cut the Rope Remastered chega finalmente ao Android e iOS: 261 níveis, '
+                          'sem anúncios e Om Nom em 3D',
+                 'excerpt': 'Cut the Rope Remastered foi lançado a 3 de dezembro de 2026 como jogo '
+                            'independente de 3,99 $ no Android e iOS, deixando o Apple Arcade. '
+                            'Mais de 261 níveis, cinco clássicos num só, sem anúncios nem compras '
+                            'na app e jogo completo offline.',
+                 'seo_title': 'Cut the Rope Remastered Android e iOS dezembro 2026: guia dos 261 '
+                              'níveis | Notícias de jogos de quebra-cabeça grátis online',
+                 'seo_desc': 'Cut the Rope Remastered chegou a 3 de dezembro de 2026 ao Android e '
+                             'iOS por 3,99 $: mais de 261 níveis, a família do Om Nom, sem '
+                             'anúncios nem compras na app e modo offline. E jogos de quebra-cabeça '
+                             'grátis online para jogar já.',
+                 'body': [('p',
+                           'Cut the Rope Remastered é uma das histórias mobile mais doces de '
+                           'dezembro de 2026 e, para os fãs de quebra-cabeças, talvez a mais '
+                           'bem-vinda. A 3 de dezembro de 2026, o remake totalmente em 3D do '
+                           'clássico jogo de cortar cordas da ZeptoLab deixou a sua casa de anos, '
+                           'o Apple Arcade, e foi lançado como jogo independente na App Store e no '
+                           'Google Play. Importa por duas razões. Primeiro, esta versão chega ao '
+                           'Android pela primeira vez, pelo que milhões de jogadores sem iPhone '
+                           'podem finalmente jogá-la. Segundo, chega como compra premium simples — '
+                           'um preço, sem anúncios, sem compras na app — num momento em que muitos '
+                           'jogadores mobile estão cansados de interrupções. Se gosta de jogos '
+                           'grátis online construídos sobre uma ideia clara e satisfatória, é '
+                           'exatamente essa ideia, polida para uma nova geração de telemóveis.'),
+                          ('h2',
+                           'Data de lançamento, preço e plataformas de Cut the Rope Remastered'),
+                          ('p',
+                           'Os factos confirmados são refrescantemente simples. Cut the Rope '
+                           'Remastered foi lançado a 3 de dezembro de 2026 para iOS e Android. O '
+                           'preço padrão é 3,99 $ como compra única. Quem fez pré-registo no '
+                           'Google Play teve um preço reduzido de 2,99 $, e as promoções de Natal '
+                           'do lançamento também baixaram o preço cerca de um quarto em algumas '
+                           'lojas até ao fim do ano, pelo que vale a pena verificar a sua loja '
+                           'local antes de comprar. Não há anúncios nem compras na app de qualquer '
+                           'tipo, e todo o jogo funciona offline, ideal para voos, comboios e '
+                           'qualquer lugar com ligação duvidosa.'),
+                          ('p',
+                           'O remaster em si não é novo: apareceu no Apple Arcade a 2 de abril de '
+                           '2021, onde ficou atrás de uma subscrição durante mais de cinco anos. O '
+                           'lançamento de dezembro de 2026 é o momento em que escapa desse jardim '
+                           'fechado. Para os jogadores Android, na prática é um jogo totalmente '
+                           'novo; para os de iOS sem subscrição Apple Arcade, é a primeira '
+                           'oportunidade de o possuir em vez de alugar o acesso.'),
+                          ('h2', 'Mais de 261 níveis: cinco clássicos num só jogo'),
+                          ('p',
+                           'É o conteúdo que realmente justifica o preço. Cut the Rope Remastered '
+                           'oferece mais de 261 níveis, repartidos entre 135 níveis em cinco '
+                           'Livros de história e 126 níveis em catorze Cartões, com níveis de '
+                           'desafio extra escondidos ao longo do mapa tipo jogo de tabuleiro para '
+                           'quem explora. Esses cinco Livros não são aleatórios: cada um '
+                           'retrabalha um capítulo da história da série, bebendo do Cut the Rope '
+                           'original, Experiments, Time Travel, Cut the Rope 2 e Magic. Ou seja, '
+                           'cinco jogos de quebra-cabeça adorados dobrados numa só aventura, '
+                           'reconstruída em 3D colorido com mapas de mundos como livros pop-up que '
+                           'pode tocar entre níveis.'),
+                          ('p',
+                           'Há também 30 conquistas para perseguir, o que dá aos completistas uma '
+                           'razão para voltar aos primeiros níveis com melhor timing. Cada nível '
+                           'continua a espalhar três estrelas pela possível trajetória do '
+                           'rebuçado, e recolhê-las desbloqueia os pacotes seguintes, pelo que um '
+                           'nível que hoje apenas termina amanhã domina. Esse ciclo amável — '
+                           'terminar e depois aperfeiçoar — é a mesma estrutura satisfatória por '
+                           'trás dos melhores {cat:puzzle|jogos de quebra-cabeça} e '
+                           '{cat:match-3|jogos match-3} do GoPlayNova.'),
+                          ('h2', 'Como funciona o quebra-cabeça de cortar cordas'),
+                          ('p',
+                           'Se perdeu o original em 2010, a ideia percebe-se em cinco segundos e '
+                           'domina-se em horas. Um rebuçado pende de uma ou várias cordas. Om Nom, '
+                           'o pequeno monstro verde com um enorme gosto por doces, espera por '
+                           'baixo de boca aberta. Desliza o dedo sobre uma corda para a cortar, e '
+                           'a gravidade, o impulso e o timing decidem onde o rebuçado balança, cai '
+                           'ou rola. Corte cedo demais e o rebuçado cai longe dele; tarde demais e '
+                           'balança para fora de alcance. O corte perfeito parece um pequeno '
+                           'truque de magia.'),
+                          ('p',
+                           'À volta desse núcleo volta a caixa de ferramentas clássica. As bolhas '
+                           'elevam o rebuçado até as rebentar com um toque. As almofadas de ar '
+                           'sopram um rebuçado flutuante de lado, para uma estrela ou à volta de '
+                           'um obstáculo. Os botões de gravidade invertem a deriva de um rebuçado '
+                           'dentro da bolha. As aranhas descem pelas cordas e roubam o rebuçado se '
+                           'o deixar pendurado perto delas demasiado tempo. O remaster acrescenta '
+                           'a sua própria maquinaria: roldanas, guinchos e pistões que levam o '
+                           'rebuçado por carris fixos, além de níveis cronometrados onde vários '
+                           'rebuçados numerados têm de ser servidos contra o relógio. É uma lição '
+                           'sobre até onde pode ir um único verbo simples: cortar.'),
+                          ('h2', 'Conheça a família: Nibble Nom e Om Nelle'),
+                          ('p',
+                           'Os níveis exclusivos do remaster têm como protagonistas a família do '
+                           'Om Nom, e cada parente muda as regras. Os níveis de Nibble Nom pedem '
+                           'servir três rebuçados em vez de um e, ao contrário de Om Nom, imóvel '
+                           'nos primeiros Livros, Nibble Nom pode ser movido no nível, pelo que a '
+                           'posição faz parte do quebra-cabeça. Os níveis de Om Nelle acrescentam '
+                           'água a cobrir parte da zona de jogo, de modo que flutuabilidade e '
+                           'correntes se juntam a cordas e bolhas nos seus cálculos, e ela também '
+                           'pode ser reposicionada. O enquadramento narrativo é terno: Om Nom '
+                           'celebra o aniversário em família e recorda as suas aventuras, daí os '
+                           'Livros revisitarem os jogos anteriores.'),
+                          ('h2',
+                           'Porque este lançamento importa: o regresso do quebra-cabeça premium'),
+                          ('p',
+                           'Cut the Rope Remastered faz parte de uma tendência mais ampla de '
+                           'dezembro de 2026 que merece atenção. Ao lado dos habituais gigantes '
+                           'free-to-play, este mês trouxe uma vaga de remakes, remasters e '
+                           'reedições premium de clássicos adorados, e os jogadores estão a '
+                           'responder. Um jogo de 3,99 $ sem anúncios nem compras na app é uma '
+                           'oferta clara e honesta: pague uma vez, jogue tudo, fique com ele para '
+                           'sempre. Para os pais que compram para os filhos, esse modelo é '
+                           'especialmente atrativo: sem compras surpresa e sem anúncios entre '
+                           'níveis. Para os adultos nostálgicos, é a oportunidade de revisitar um '
+                           'jogo que definiu os inícios do jogo em smartphone, agora em 3D e no '
+                           'telemóvel que realmente têm.'),
+                          ('p',
+                           'Também diz algo sobre o design de quebra-cabeças. Dezasseis anos '
+                           'depois do original, a ideia de cortar cordas continua a funcionar '
+                           'porque se lê de relance, é física e justa: quando falha percebe '
+                           'porquê, e o botão de repetir é instantâneo. Os jogos de quebra-cabeça '
+                           'de navegador vivem das mesmas regras. Uma partida rápida de '
+                           '{game:jewel-quest|Jewel Quest}, um desafio de arrumação em '
+                           '{game:fruit-sort|Fruit Sort} ou um teste de pontaria em '
+                           '{game:bubble-pop-kingdom|Bubble Pop Kingdom} triunfam pela mesma '
+                           'razão: um objetivo claro, resposta imediata e níveis curtos para uma '
+                           'pausa de café mas profundos para perseguir a perfeição.'),
+                          ('h2', 'Dicas para as três estrelas em cada nível'),
+                          ('p',
+                           'Alguns hábitos levam-no pelos Livros mais duros. Primeiro, observe o '
+                           'balanço completo do rebuçado antes de cortar: a estrela que quer '
+                           'recolhe-se muitas vezes no regresso, não na ida. Segundo, trate as '
+                           'bolhas como elevadores, não como fugas: suba além da altura de que '
+                           'precisa, deixe a almofada de ar empurrá-lo de lado e só depois '
+                           'rebente. Terceiro, quando as aranhas aparecerem, planeie o primeiro '
+                           'corte de imediato; o que castigam é a hesitação. Quarto, nos níveis de '
+                           'Nibble Nom sirva primeiro o rebuçado mais difícil, enquanto o '
+                           'tabuleiro ainda é simples. E por fim, repita os primeiros níveis '
+                           'depois de aprender truques novos: os timings dos Livros tardios tornam '
+                           'óbvias as antigas rotas de três estrelas. Quem gosta deste planeamento '
+                           'espacial deve experimentar também {game:arrow-escape|Arrow Escape}, '
+                           'onde cada movimento revela parte de uma imagem escondida.'),
+                          ('h2', 'Comprar ou jogar quebra-cabeças grátis em vez disso?'),
+                          ('p',
+                           'Por 3,99 $ — ou menos durante a promoção de Natal — Cut the Rope '
+                           'Remastered é fácil de recomendar a quem gosta de quebra-cabeças de '
+                           'física, jogos acolhedores ou mobile familiar. O modo offline e a '
+                           'ausência de anúncios fazem dele um ótimo jogo de viagem. Se preferir '
+                           'não gastar nada, a {articles|secção de artigos} do GoPlayNova segue as '
+                           'maiores tendências do mês enquanto os nossos jogos de quebra-cabeça '
+                           'grátis online funcionam instantaneamente no seu navegador, sem '
+                           'download nem conta. Em qualquer caso, dezembro de 2026 foi um grande '
+                           'mês para amar quebra-cabeças pequenos e engenhosos.'),
+                          ('h2', 'Perguntas frequentes sobre Cut the Rope Remastered'),
+                          ('p',
+                           'Quando chegou Cut the Rope Remastered ao Android e iOS? Foi lançado '
+                           'como jogo independente a 3 de dezembro de 2026 no Google Play e na App '
+                           'Store, após mais de cinco anos de exclusividade no Apple Arcade. A '
+                           'versão Android é a primeira disponibilidade desta edição no Android.'),
+                          ('p',
+                           'Quanto custa Cut the Rope Remastered? O preço padrão é 3,99 $ como '
+                           'compra única, com oferta de pré-registo de 2,99 $ no Google Play e '
+                           'descontos de Natal de cerca de 25 por cento em algumas regiões até ao '
+                           'fim do ano. Sem anúncios nem compras na app.'),
+                          ('p',
+                           'Quantos níveis tem Cut the Rope Remastered? Mais de 261 níveis: 135 em '
+                           'cinco Livros inspirados nos cinco jogos anteriores de Cut the Rope, '
+                           '126 em catorze Cartões, além de níveis de desafio escondidos e 30 '
+                           'conquistas.'),
+                          ('p',
+                           'Pode jogar-se Cut the Rope Remastered offline? Sim, todo o jogo '
+                           'funciona offline, sem necessidade de rede depois de descarregar. E '
+                           'para uma alternativa gratuita já, os nossos quebra-cabeças de '
+                           'navegador arrancam em segundos sem instalar nada.')]}}},{'slug': 'merge-match-march-december-23-2026-ps5-xbox-match-3-rpg',
  'date': '2026-12-23',
  'hero': 'chess-strategy-board-photo.webp',
  'hero_kind': 'real',
