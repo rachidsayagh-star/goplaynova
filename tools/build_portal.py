@@ -140,6 +140,13 @@ LOCAL_THUMB_GAMES = set()  # Beat Maker media migrated to R2 2026-12-11 after to
 # New Nova thumbnail lives on R2 (cache-busted name); game files untouched.
 THUMB_OVERRIDE = {"sky-petal-roll": "assets/images/sky-petal-roll/thumbnail-v3.webp", "subway-sprint": "assets/images/subway-sprint/v8/thumbnail.webp", "canyon-rally": "assets/images/canyon-rally/thumbnail-v5.webp"}
 LANGS = ["en", "ar", "fr", "es", "pt"]
+# Store cross-links (indexing, 2026-12-24): footer on every page + a
+# contextual chip on puzzle-like game pages, same-language store URL.
+STORE_LABEL = {"en": "HTML5 Game Store", "ar": "متجر ألعاب HTML5",
+               "fr": "Boutique de jeux HTML5", "es": "Tienda de juegos HTML5",
+               "pt": "Loja de jogos HTML5"}
+def store_url(lang):
+    return "https://store.goplaynova.com/" + ("" if lang == "en" else lang + "/")
 # Language option labels written IN the current page language (owner order
 # 2026-12-11): Arabic pages show الإنجليزية/العربية/الفرنسية, etc.
 LANG_NAMES = {
@@ -1387,6 +1394,7 @@ def footer(lang, from_dir, social=True):
     cats = "".join('<li><a href="%s">%s</a></li>' % (href, esc(label)) for label, href in cat_links)
     legal = "".join('<li><a href="%s">%s</a></li>' % (rel(from_dir, legal_path(lang, p)), esc(ui[p]))
                     for p in sorted(LEGAL_PAGES, key=lambda p: -len(ui[p])))
+    legal += '<li><a href="%s">%s</a></li>' % (store_url(lang), esc(STORE_LABEL[lang]))
     langs = "".join('<li><a class="foot-lang" href="%s" hreflang="%s">%s<span>%s</span></a></li>' % (rel(from_dir, home_dir(l)), l,
                     FLAGS[l], LANG_NAMES[lang][l])
                     for l in sorted(LANGS, key=lambda l: -len(LANG_NAMES[lang][l])))
@@ -1833,6 +1841,9 @@ def below_stage(lang, slug, from_dir):
     tag_links = "".join('<a class="chip" href="%s">%s</a>'
                         % (rel(from_dir, cat_dir(lang, c)), esc(CATS[c][2][lang])) for c in g[2])
     tag_links += "".join('<span class="chip static">%s</span>' % esc(t) for t in g[5][lang])
+    if set(g[2]) & {"puzzle", "match-3", "mahjong", "cards"}:
+        tag_links += ('<a class="chip" href="%s">🛒 %s</a>'
+                      % (store_url(lang), esc(STORE_LABEL[lang])))
     related = [x for x in GAMES if x[0] != slug and set(x[2]) & set(g[2])]
     for s in SELECTION:
         if len(related) >= 6:
