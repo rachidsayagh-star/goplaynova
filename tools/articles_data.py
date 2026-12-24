@@ -17,6 +17,880 @@
 # Arabic copy is Fusha (owner order). No invented statistics or fake news.
 ARTICLES = [
 {'date': '2026-12-24',
+ 'hero': 'die-in-the-dungeon-dice-figurines-map-photo.webp',
+ 'hero_kind': 'real',
+ 'i18n': {'ar': {'body': [('p',
+                           'صدرت لعبة Die in the Dungeon اليوم على Xbox في 24 December 2026، وهي '
+                           'من أكثر إصدارات الألعاب المستقلة أصالة في أسبوع عيد الميلاد. هذه '
+                           'اللعبة من نوع روجلايت بالتناوب، من تطوير الاستوديو الإسباني ATICO، '
+                           'تأخذ صيغة بناء المجموعات المألوفة وترمي البطاقات جانبًا تمامًا: '
+                           'فمجموعتك ليست مصنوعة من البطاقات، بل من أحجار النرد. ترميها وتضعها على '
+                           'لوحة صغيرة وتدمج تأثيراتها وتجمع آثارًا قوية لتنجو في زنزانة مليئة '
+                           'بالوحوش. إذا كنت تحب الاستراتيجية وإدارة الحظ والألعاب المجانية '
+                           'أونلاين التي تكافئ التفكير الذكي، فهذا إصدار يستحق انتباهك.'),
+                          ('h2',
+                           'تاريخ إصدار Die in the Dungeon على Xbox وPlay Anywhere وGame Pass'),
+                          ('p',
+                           'أكدت Microsoft التاريخ في قائمة Xbox Wire بعنوان «الأسبوع المقبل على '
+                           'Xbox» للفترة من 21 إلى 25 December، المنشورة في 18 December 2026. '
+                           'وتتصدر Die in the Dungeon إصدارات ليلة عيد الميلاد ضمن تسع ألعاب '
+                           'مستقلة تختتم بها Xbox جدول إصدارات عام 2026، واللافت أن أيًا من هذه '
+                           'الألعاب التسع ليست ضمن Xbox Game Pass. فإذا أردت لعب Die in the '
+                           'Dungeon على Xbox، توقع أن تشتريها بدل تحميلها عبر اشتراك.'),
+                          ('p',
+                           'الخبر السار أن اللعبة تدعم Xbox Play Anywhere، ما يعني أن عملية شراء '
+                           'واحدة تغطي نسخة Xbox Series X|S ونسخة Windows PC في تطبيق Xbox، مع حفظ '
+                           'مشترك بينهما. وهذا يسهل بدء جولة على الأريكة وإكمالها لاحقًا على '
+                           'المكتب. وكما هو معتاد في قوائم Xbox Wire، تنبه Microsoft إلى أن تواريخ '
+                           'الإصدار قابلة للتغيير وقد تختلف حسب المنطقة، فتحقق من صفحة Microsoft '
+                           'Store المحلية إذا لم تظهر اللعبة في الساعة المتوقعة.'),
+                          ('h2', 'السعر: كم تكلف Die in the Dungeon على Xbox وSteam'),
+                          ('p',
+                           'لم تنشر Xbox Wire سعر نسخة Xbox، ولم تجد فحوص المتجر قبل الإطلاق سعرًا '
+                           'مؤكدًا معروضًا، فالإجابة الصادقة هي النظر في Microsoft Store يوم '
+                           'الإطلاق بدل الوثوق بتقدير. أما على Steam، حيث تعيش اللعبة منذ إصدارها '
+                           'الكامل في 1 May 2026، فالسعر العادي 14.99 دولارًا. وخلال تخفيضات Steam '
+                           'الشتوية خُفضت بنسبة 45 بالمئة إلى 8.24 دولارات، مع استمرار العرض حتى '
+                           'مطلع January، وهناك أيضًا حزمة داعم بسعر 4.99 دولارات لمن يريد منح '
+                           'الفريق الصغير دعمًا إضافيًا.'),
+                          ('p',
+                           'هذا السعر يضع Die in the Dungeon في خانة الشراء السريع لمحبي ألعاب '
+                           'الروجلايت، خاصة مقارنة بإصدارات العطلات كاملة السعر. وإذا لم تكن '
+                           'مستعدًا لإنفاق أي شيء اليوم، يمكنك تدفئة عقلك النردي مع '
+                           '{game:backgammon-royal-masters|Backgammon Royal Masters} وألعاب أخرى '
+                           'من {cat:cards|ألعاب البطاقات والنرد المجانية} هنا على GoPlayNova، دون '
+                           'أي تحميل.'),
+                          ('h2', 'كيف تُلعب Die in the Dungeon: ارمِ وضع وادمج'),
+                          ('p',
+                           'تعمل كل معركة كلغز مكاني صغير. تسحب وترمي حفنة من أحجار النرد من كيسك، '
+                           'ثم تضعها واحدًا تلو الآخر على لوحة شبكية مدمجة — اللوحة الافتراضية '
+                           'معين 3×3 — قبل أن تُفعَّل كلها معًا. يقرر اللون والرقم التأثير: '
+                           'الأحجار الحمراء تلحق ضررًا يساوي الرقم، والزرقاء تصد الضرر القادم، '
+                           'وهناك أيضًا أحجار علاج ومعززات تقوي جيرانها. ولأن الأحجار تجلس على '
+                           'لوحة بدل أن تُفعَّل من يد بطاقات، فإن الموضع والتجاور مهمان جدًا. '
+                           'فمعزز يوضع بين حجري هجوم قد يحول رمية متوسطة إلى دور مدمر، بينما يهدر '
+                           'وضع مهمل أفضل أرقامك.'),
+                          ('p',
+                           'تأتي أحجار النرد نفسها بأشكال وأحجام مختلفة، منها رباعية وسداسية '
+                           'وثمانية الأوجه، وأنواع خاصة مثل أحجار المرآة التي تنسخ حجرًا آخر '
+                           'وأحجار الأرض التي تعزز ما يوضع على مربعها في الدور التالي. وبين '
+                           'المعارك يمكنك إضافة أحجار جديدة إلى كيسك وترقية أوجه الأحجار التي '
+                           'تملكها وإعادة توزيع أرقامها، فيتوقف الحجر عن كونه مولد أرقام عشوائية '
+                           'تدعو له، ويصبح أداة تنحتها نحو الرميات التي تريدها فعلًا. هذه الفكرة '
+                           'الواحدة — تحرير الحظ نفسه — هي ما يميز Die in the Dungeon عن مجرد '
+                           'إعادة تلوين للعبة بطاقات.'),
+                          ('p',
+                           'تُجمَّع المعارك في عوالم، ينتهي كل منها بقتال زعيم، وتأخذك الجولة '
+                           'الكاملة عبر ثلاثة عوالم. وفي الطريق تختار بين المسارات والمتاجر '
+                           'والأحداث العشوائية، وتلتقط جرعات للاستعمال الواحد للطوارئ، وتجمع '
+                           'آثارًا تمنح تأثيرات دائمة لبقية الجولة. ومع وجود 31 حجر نرد و142 أثرًا '
+                           'في اللعبة الكاملة، فإن التركيبات عميقة بما يكفي ليصبح مطاردة تناغم '
+                           'جديد السبب الرئيسي لبدء جولة أخرى.'),
+                          ('h2', 'أربعة محاربين ضفادع: Cinder وLisver وMango وNera'),
+                          ('p',
+                           'أنت لا تلعب بطلًا عامًا. فبطولة Die in the Dungeon لمجموعة محاربين '
+                           'ضفادع شجعان يقاتلون حشرات ضخمة ووحوش زنزانات، ويشمل الإصدار الكامل '
+                           'أربع شخصيات قابلة للعب: Cinder وLisver وMango وNera. لكل ضفدع شكل لوحة '
+                           'فريد لوضع الأحجار ومجموعة أحجار بداية مختلفة ومهاراته الخاصة، فيدفع '
+                           'الأثر نفسه شخصيتين نحو بنيتين مختلفتين تمامًا. فـLisver مثلًا يميل إلى '
+                           'السم، بينما يفضل آخرون الهجوم المباشر أو اللعب المعتمد على إعادة '
+                           'الرمي.'),
+                          ('p',
+                           'الضفدع الأول وحده متاح فورًا؛ أما البقية فيُفتحون عبر إنجازات محددة، '
+                           'ما يمنح اللاعبين الجدد منحنى تعلم لطيفًا والمخضرمين سببًا لمواصلة '
+                           'التجريب. وهناك 59 إنجازًا في المجموع. يخفي العرض الظريف بفن البكسل '
+                           'لعبة متطلبة حقًا: يحذر اللاعبون ذوو الخبرة من أن الطوابق الأولى تبدو '
+                           'ودودة، لكن الطوابق الأعمق تعيد ترتيب كل ما ظننت أنك فهمته، ويصبح تموضع '
+                           'اللوحة قبل الرمي أهم عادة يجب تعلمها.'),
+                          ('h2', 'من مسابقة ألعاب إلى Xbox: الطريق الطويل لاستوديو إسباني صغير'),
+                          ('p',
+                           'بدأت Die in the Dungeon حياتها مشروعًا في مسابقة ألعاب عام 2021 لدى '
+                           'ATICO، وهو استوديو مستقل صغير مقره Madrid. ووصلت مقدمة مجانية بعنوان '
+                           'Die in the Dungeon: Origins في December 2023 وبنت جمهورًا وفيًا. ودخلت '
+                           'اللعبة الكاملة الوصول المبكر على Steam في 21 February 2025، وبلغت '
+                           'إصدار 1.0 على Windows وmacOS في 1 May 2026 مع الناشرين HypeTrain '
+                           'Digital وSidekick Publishing، ثم جاءت لاحقًا إلى Nintendo Switch قبل '
+                           'إطلاق Xbox اليوم. وعلى Steam تحمل تقييم «إيجابي جدًا» من آلاف مراجعات '
+                           'اللاعبين، مع مدح يتركز على لغز النرد على الشبكة وفن البكسل والموسيقى.'),
+                          ('p',
+                           'أثبتت الفكرة قوتها لدرجة أن نسخة لعبة لوحية مادية قيد التطوير بالفعل '
+                           'مع Roomiz Games، ما يخبرك بمدى طبيعية ترجمة مفهوم النرد واللوحة خارج '
+                           'الشاشة. كما تنضم إلى توجه أوسع في 2026: ألعاب بناء المجموعات الروجلايت '
+                           'تتحول في كل اتجاه، مستبدلة البطاقات بالنرد والشبكات وحتى لوحات '
+                           'المطابقة الثلاثية. إذا بدا هذا المزيج من الألغاز والمعارك ممتعًا، جرّب '
+                           '{game:monster-survivors|Monster Survivors} للنجاة في الساحة أو '
+                           '{game:crystal-kingdoms|Crystal Kingdoms} لمغامرة مملكة خيالية ضمن '
+                           'ألعابنا المجانية أونلاين.'),
+                          ('h2', 'نصائح للمبتدئين قبل جولة زنزانتك الأولى'),
+                          ('p',
+                           'أولًا، فكر في اللوحة قبل أن تفكر في الرمية: فموضع الحجر يقرر أي '
+                           'التأثيرات تصل إلى العدو وأي المعززات تتصل، فالوضع قرار وليس إجراءً '
+                           'شكليًا. ثانيًا، رقِّ الأوجه بقصد — رفع الأوجه المنخفضة لأحجار هجومك '
+                           'الأساسية يخفف سوء الحظ أفضل بكثير من مطاردة رقم ضخم واحد. ثالثًا، ابنِ '
+                           'حول آثارك: فالأثر الذي يكافئ نوع حجر معين لا يكون قويًا إلا إذا غذيته، '
+                           'فاختر أحجارًا تطابق الآثار التي تملكها. أخيرًا، لا تكدس الجرعات إلى '
+                           'الأبد؛ جرعة تنقذ جولة اليوم أثمن من جرعة مثالية لا تستعملها أبدًا. '
+                           'وحين تريد استراحة أخف بين الجولات، فإن {game:nova-party-cards|Nova '
+                           'Party Cards} و{articles|أحدث مقالات الألعاب} على بعد لمسة واحدة.'),
+                          ('h2', 'الأسئلة الشائعة'),
+                          ('h3', 'متى تصدر Die in the Dungeon على Xbox؟'),
+                          ('p',
+                           'تصدر Die in the Dungeon على Xbox Series X|S في 24 December 2026، كما '
+                           'أكدت قائمة Xbox Wire من Microsoft لأسبوع 21 إلى 25 December 2026.'),
+                          ('h3', 'هل Die in the Dungeon ضمن Xbox Game Pass؟'),
+                          ('p',
+                           'لا. قائمة Microsoft لأسبوع عيد الميلاد لا تعلّم Die in the Dungeon '
+                           'كلعبة Game Pass، فتوقع شراءها. لكنها تدعم Xbox Play Anywhere، فعملية '
+                           'شراء واحدة تغطي Xbox وWindows PC مع حفظ مشترك.'),
+                          ('h3', 'كم تكلف Die in the Dungeon؟'),
+                          ('p',
+                           'لم يُنشر سعر Xbox قبل الإطلاق، فتحقق من Microsoft Store. وعلى Steam '
+                           'السعر العادي 14.99 دولارًا، مخفضًا إلى 8.24 دولارات خلال التخفيضات '
+                           'الشتوية حتى مطلع January.'),
+                          ('h3', 'ما نوع لعبة Die in the Dungeon؟'),
+                          ('p',
+                           'هي لعبة روجلايت بناء مجموعات بالتناوب للاعب واحد، مجموعتك فيها مصنوعة '
+                           'من أحجار النرد بدل البطاقات. تلعب بأحد أربعة محاربين ضفادع، وترمي '
+                           'الأحجار وتضعها على لوحة شبكية، وترقي أوجهها وتجمع 142 أثرًا عبر ثلاثة '
+                           'عوالم في كل جولة.')],
+                 'excerpt': 'وصلت Die in the Dungeon إلى Xbox في 24 ديسمبر 2026: لعبة روجلايت '
+                            'بالتناوب مجموعتك فيها كيس من أحجار النرد، مع أربعة محاربين ضفادع و142 '
+                            'أثرًا ودعم Play Anywhere. إليك الدليل الكامل.',
+                 'seo_desc': 'صدرت Die in the Dungeon على Xbox في 24 ديسمبر 2026 مع Play Anywhere: '
+                             'أربعة محاربين ضفادع و31 حجر نرد و142 أثرًا، تفاصيل السعر وGame Pass، '
+                             'إضافة إلى ألعاب مجانية أونلاين للعب الآن.',
+                 'seo_title': 'إصدار Die in the Dungeon على Xbox في 24 ديسمبر 2026: دليل لعبة '
+                              'النرد | أخبار ألعاب مجانية أونلاين',
+                 'title': 'Die in the Dungeon صدرت اليوم على Xbox: لعبة النرد التي تستبدل البطاقات '
+                          'بأحجار النرد'},
+          'en': {'body': [('p',
+                           'Die in the Dungeon launches on Xbox today, 24 December 2026, and it is '
+                           'one of the most original indie releases of the Christmas week. This '
+                           'turn-based roguelite from Spanish studio ATICO takes the familiar '
+                           'deck-building formula and throws the cards away completely: your deck '
+                           'is not made of cards, but of dice. You roll them, place them on a '
+                           'small board, combine their effects and collect powerful relics to '
+                           'survive a dungeon full of monsters. If you love strategy, luck '
+                           'management and free online games that reward smart thinking, this is a '
+                           'release worth your attention.'),
+                          ('h2',
+                           'Die in the Dungeon Xbox release date, Play Anywhere and Game Pass'),
+                          ('p',
+                           "Microsoft confirmed the date in its Xbox Wire 'Next Week on Xbox' "
+                           'roundup for 21 to 25 December, published on 18 December 2026. Die in '
+                           'the Dungeon is the headline title of Christmas Eve in a slate of nine '
+                           'indie games closing out the Xbox release calendar for 2026, and '
+                           'notably none of those nine games is part of Xbox Game Pass. So if you '
+                           'want to play Die in the Dungeon on Xbox, expect to buy it rather than '
+                           'download it through a subscription.'),
+                          ('p',
+                           'The good news is that the game supports Xbox Play Anywhere, which '
+                           'means one purchase covers both the Xbox Series X|S version and the '
+                           'Windows PC version in the Xbox app, with shared saves between them. '
+                           'That makes it easy to start a run on the couch and continue it later '
+                           'at a desk. As always with Xbox Wire listings, Microsoft notes that '
+                           'release dates are subject to change and can differ by region, so check '
+                           'your local Microsoft Store page if the game does not appear at the '
+                           'expected hour.'),
+                          ('h2', 'Price: what Die in the Dungeon costs on Xbox and Steam'),
+                          ('p',
+                           'Xbox Wire did not publish a price for the Xbox version, and store '
+                           'checks before launch found no confirmed Xbox price listed, so the '
+                           'honest answer is to look at the Microsoft Store on launch day rather '
+                           'than trust an estimate. On Steam, where the game has lived since its '
+                           'full release on 1 May 2026, the regular price is $14.99. During the '
+                           'Steam Winter Sale it has been discounted by 45 percent to $8.24, with '
+                           'the offer running into early January, and there is also a $4.99 '
+                           'Supporter Pack for players who want to give the small team a little '
+                           'extra.'),
+                          ('p',
+                           'That price puts Die in the Dungeon firmly in impulse-buy territory for '
+                           'roguelite fans, especially compared with full-price holiday releases. '
+                           'And if you are not ready to spend anything today, you can warm up your '
+                           'dice brain with {game:backgammon-royal-masters|Backgammon Royal '
+                           'Masters} and other {cat:cards|free card and dice games} right here on '
+                           'GoPlayNova, no download needed.'),
+                          ('h2', 'How Die in the Dungeon plays: roll, place, combine'),
+                          ('p',
+                           'Every battle works like a small spatial puzzle. You draw and roll a '
+                           'handful of dice from your bag, then place them one by one onto a '
+                           'compact grid board — the default board is a 3x3 diamond — before they '
+                           'all resolve together. Colour and number decide the effect: red dice '
+                           'deal damage equal to the number rolled, blue dice block incoming '
+                           'damage, and there are also healing and booster dice that strengthen '
+                           'their neighbours. Because the dice sit on a board instead of resolving '
+                           'from a hand of cards, position and adjacency matter enormously. A '
+                           'booster placed between two attack dice can turn an average roll into a '
+                           'devastating turn, while a careless placement wastes your best '
+                           'numbers.'),
+                          ('p',
+                           'The dice themselves come in different shapes and sizes, including '
+                           'four-sided, six-sided and eight-sided dice, and special types such as '
+                           'mirror dice that copy another die and terrain dice that boost whatever '
+                           'is placed on their square next turn. Between battles you can add new '
+                           'dice to your bag, upgrade the faces of the dice you already own and '
+                           'redistribute their numbers, so a die stops being a random number '
+                           'generator you pray to and becomes a tool you sculpt toward the rolls '
+                           'you actually want. That single idea — editing luck itself — is what '
+                           'separates Die in the Dungeon from a simple reskin of a card game.'),
+                          ('p',
+                           'Battles are grouped into worlds, each ending with a boss fight, and a '
+                           'full run takes you through three worlds. Along the way you choose '
+                           'between paths, shops and random events, pick up one-use potions for '
+                           'emergencies, and collect relics that grant permanent passive effects '
+                           'for the rest of the run. With 31 dice and 142 relics in the full game, '
+                           'the combinations are deep enough that chasing a new synergy becomes '
+                           'the main reason to start one more run.'),
+                          ('h2', 'Four frog warriors: Cinder, Lisver, Mango and Nera'),
+                          ('p',
+                           'You do not play a generic hero. Die in the Dungeon stars a group of '
+                           'brave frog warriors fighting oversized insects and dungeon monsters, '
+                           'and the full release includes four playable characters: Cinder, '
+                           'Lisver, Mango and Nera. Each frog has a unique board shape for placing '
+                           'dice, a different set of starting dice and its own skills, so the same '
+                           'relic can push two characters toward completely different builds. '
+                           'Lisver, for example, leans into poison, while others favour direct '
+                           'attacks or reroll-heavy play.'),
+                          ('p',
+                           'Only the first frog is available immediately; the others unlock '
+                           'through specific achievements, which gives new players a gentle '
+                           'learning curve and veterans a reason to keep experimenting. There are '
+                           '59 achievements in total. The cute pixel-art presentation hides a '
+                           'genuinely demanding game: experienced players warn that the first '
+                           'floors look friendly, but deeper floors rearrange everything you '
+                           'thought you understood, and board positioning before you roll becomes '
+                           'the single most important habit to learn.'),
+                          ('h2', 'From game jam to Xbox: the long road of a small Spanish studio'),
+                          ('p',
+                           'Die in the Dungeon began life as a game jam project in 2021 at ATICO, '
+                           'a small indie studio based in Madrid. A free prologue, Die in the '
+                           'Dungeon: Origins, arrived in December 2023 and built a loyal '
+                           'following. The full game entered Steam Early Access on 21 February '
+                           '2025, reached its 1.0 release on Windows and macOS on 1 May 2026 with '
+                           'publishers HypeTrain Digital and Sidekick Publishing, and later came '
+                           "to Nintendo Switch before today's Xbox launch. On Steam it holds a "
+                           'Very Positive rating from thousands of player reviews, with praise '
+                           'centred on the dice-on-a-grid puzzle, the pixel art and the music.'),
+                          ('p',
+                           'The idea has proved so strong that a physical board game adaptation is '
+                           'already in development with Roomiz Games, which tells you how '
+                           'naturally the dice-and-board concept translates beyond the screen. It '
+                           'also joins a wider 2026 trend: deck-building roguelites are mutating '
+                           'in every direction, replacing cards with dice, grids and even match-3 '
+                           'boards. If that mix of puzzles and battles sounds fun, try '
+                           '{game:monster-survivors|Monster Survivors} for arena survival or '
+                           '{game:crystal-kingdoms|Crystal Kingdoms} for a fantasy kingdom '
+                           'adventure among our free online games.'),
+                          ('h2', 'Beginner tips before your first dungeon run'),
+                          ('p',
+                           'First, think about the board before you think about the roll: where a '
+                           'die sits decides which effects reach the enemy and which boosters '
+                           'connect, so placement is a decision, not a formality. Second, upgrade '
+                           'faces with intent — raising the low faces of your key attack dice '
+                           'smooths out bad luck far better than chasing one huge number. Third, '
+                           'build around your relics: a relic that rewards a specific die type is '
+                           'only powerful if you feed it, so draft dice that match the relics you '
+                           'already own. Finally, do not hoard potions forever; a potion that '
+                           'saves a run today is worth more than a perfect potion you never use. '
+                           'And when you want a lighter break between runs, '
+                           '{game:nova-party-cards|Nova Party Cards} and our {articles|latest '
+                           'gaming articles} are one tap away.'),
+                          ('h2', 'Frequently asked questions'),
+                          ('h3', 'When does Die in the Dungeon launch on Xbox?'),
+                          ('p',
+                           'Die in the Dungeon launches on Xbox Series X|S on 24 December 2026, as '
+                           "confirmed by Microsoft's Xbox Wire roundup for the week of 21 to 25 "
+                           'December 2026.'),
+                          ('h3', 'Is Die in the Dungeon on Xbox Game Pass?'),
+                          ('p',
+                           "No. Microsoft's Christmas week list does not mark Die in the Dungeon "
+                           'as a Game Pass title, so expect to buy it. It does support Xbox Play '
+                           'Anywhere, so one purchase covers Xbox and Windows PC with shared '
+                           'saves.'),
+                          ('h3', 'How much does Die in the Dungeon cost?'),
+                          ('p',
+                           'The Xbox price was not published before launch, so check the Microsoft '
+                           'Store. On Steam the regular price is $14.99, discounted to $8.24 '
+                           'during the Winter Sale into early January 2026-2027.'),
+                          ('h3', 'What kind of game is Die in the Dungeon?'),
+                          ('p',
+                           'It is a single-player, turn-based roguelite deck-builder where your '
+                           'deck is made of dice instead of cards. You play as one of four frog '
+                           'warriors, roll and place dice on a grid board, upgrade their faces and '
+                           'collect 142 relics across three worlds per run.')],
+                 'excerpt': 'Die in the Dungeon arrives on Xbox on 24 December 2026: a turn-based '
+                            'roguelite where your deck is a bag of dice, with four frog warriors, '
+                            '142 relics and Play Anywhere support. Here is the complete guide.',
+                 'seo_desc': 'Die in the Dungeon launches on Xbox on 24 December 2026 with Play '
+                             'Anywhere: four frog warriors, 31 dice, 142 relics, price and Game '
+                             'Pass details, plus free online games to play now.',
+                 'seo_title': 'Die in the Dungeon Xbox Release 24 Dec 2026: Dice Roguelite Guide | '
+                              'Free Online Games News',
+                 'title': 'Die in the Dungeon Launches on Xbox Today: The Dice Roguelite Where '
+                          'Your Deck Is Made of Dice'},
+          'es': {'body': [('p',
+                           'Die in the Dungeon llega hoy a Xbox, el 24 de diciembre de 2026, y es '
+                           'uno de los lanzamientos indie más originales de la semana de Navidad. '
+                           'Este roguelite por turnos del estudio español ATICO toma la familiar '
+                           'fórmula de construcción de mazos y tira las cartas por completo: tu '
+                           'mazo no está hecho de cartas, sino de dados. Los lanzas, los colocas '
+                           'en un pequeño tablero, combinas sus efectos y recoges reliquias '
+                           'poderosas para sobrevivir en una mazmorra llena de monstruos. Si te '
+                           'gustan la estrategia, la gestión del azar y los juegos gratis online '
+                           'que premian pensar bien, este lanzamiento merece tu atención.'),
+                          ('h2', 'Fecha de lanzamiento en Xbox, Play Anywhere y Game Pass'),
+                          ('p',
+                           'Microsoft confirmó la fecha en su resumen de Xbox Wire «Next Week on '
+                           'Xbox» para la semana del 21 al 25 de diciembre, publicado el 18 de '
+                           'diciembre de 2026. Die in the Dungeon es el título estrella de '
+                           'Nochebuena en una lista de nueve juegos indie que cierran el '
+                           'calendario de lanzamientos de Xbox de 2026, y ninguno de esos nueve '
+                           'juegos forma parte de Xbox Game Pass. Así que si quieres jugar a Die '
+                           'in the Dungeon en Xbox, espera comprarlo en lugar de descargarlo con '
+                           'una suscripción.'),
+                          ('p',
+                           'La buena noticia es que el juego es compatible con Xbox Play Anywhere, '
+                           'lo que significa que una sola compra cubre la versión de Xbox Series '
+                           'X|S y la de Windows PC en la app de Xbox, con partidas guardadas '
+                           'compartidas. Puedes empezar una partida en el sofá y continuarla '
+                           'después en el escritorio. Como siempre en las listas de Xbox Wire, '
+                           'Microsoft advierte de que las fechas pueden cambiar y variar según la '
+                           'región, así que revisa tu Microsoft Store local si el juego no aparece '
+                           'a la hora esperada.'),
+                          ('h2', 'Precio: cuánto cuesta Die in the Dungeon en Xbox y Steam'),
+                          ('p',
+                           'Xbox Wire no publicó precio para la versión de Xbox, y las '
+                           'comprobaciones de la tienda antes del lanzamiento no encontraron '
+                           'ningún precio confirmado, así que la respuesta honesta es mirar la '
+                           'Microsoft Store el día del lanzamiento en lugar de fiarse de una '
+                           'estimación. En Steam, donde el juego vive desde su lanzamiento '
+                           'completo el 1 de mayo de 2026, el precio habitual es de 14,99 dólares. '
+                           'Durante las rebajas de invierno de Steam ha estado con un 45 por '
+                           'ciento de descuento, a 8,24 dólares, con la oferta hasta principios de '
+                           'enero, y también hay un paquete de apoyo de 4,99 dólares para quien '
+                           'quiera dar un extra al pequeño equipo.'),
+                          ('p',
+                           'Ese precio sitúa a Die in the Dungeon en territorio de compra '
+                           'impulsiva para los fans del roguelite, sobre todo comparado con los '
+                           'lanzamientos navideños a precio completo. Y si hoy no quieres gastar '
+                           'nada, calienta tu cerebro de dados con '
+                           '{game:backgammon-royal-masters|Backgammon Royal Masters} y otros '
+                           '{cat:cards|juegos de cartas y dados gratis} aquí en GoPlayNova, sin '
+                           'descargas.'),
+                          ('h2', 'Cómo se juega a Die in the Dungeon: lanzar, colocar, combinar'),
+                          ('p',
+                           'Cada combate funciona como un pequeño puzle espacial. Robas y lanzas '
+                           'un puñado de dados de tu bolsa y luego los colocas uno a uno en un '
+                           'tablero de cuadrícula compacto — el tablero por defecto es un rombo de '
+                           '3x3 — antes de que todos se resuelvan juntos. El color y el número '
+                           'deciden el efecto: los dados rojos hacen daño igual al número, los '
+                           'azules bloquean el daño entrante, y también hay dados de curación y '
+                           'potenciadores que refuerzan a sus vecinos. Como los dados están en un '
+                           'tablero en lugar de resolverse desde una mano de cartas, la posición y '
+                           'la adyacencia importan enormemente. Un potenciador entre dos dados de '
+                           'ataque puede convertir una tirada normal en un turno devastador, '
+                           'mientras que una colocación descuidada desperdicia tus mejores '
+                           'números.'),
+                          ('p',
+                           'Los dados en sí vienen en formas y tamaños distintos, incluidos dados '
+                           'de cuatro, seis y ocho caras, y tipos especiales como los dados espejo '
+                           'que copian otro dado y los dados de terreno que potencian lo que se '
+                           'coloque en su casilla el turno siguiente. Entre combates puedes añadir '
+                           'dados nuevos a tu bolsa, mejorar las caras de los que ya tienes y '
+                           'redistribuir sus números, de modo que un dado deja de ser un generador '
+                           'aleatorio al que rezas y se convierte en una herramienta que esculpes '
+                           'hacia las tiradas que realmente quieres. Esa única idea — editar el '
+                           'azar mismo — es lo que separa a Die in the Dungeon de un simple cambio '
+                           'de aspecto de un juego de cartas.'),
+                          ('p',
+                           'Los combates se agrupan en mundos, cada uno termina con un jefe, y una '
+                           'partida completa te lleva por tres mundos. Por el camino eliges entre '
+                           'rutas, tiendas y eventos aleatorios, recoges pociones de un solo uso '
+                           'para emergencias y coleccionas reliquias con efectos pasivos '
+                           'permanentes para el resto de la partida. Con 31 dados y 142 reliquias '
+                           'en el juego completo, las combinaciones son lo bastante profundas como '
+                           'para que perseguir una nueva sinergia se convierta en la razón '
+                           'principal para empezar otra partida.'),
+                          ('h2', 'Cuatro ranas guerreras: Cinder, Lisver, Mango y Nera'),
+                          ('p',
+                           'No juegas con un héroe genérico. Die in the Dungeon está protagonizado '
+                           'por un grupo de valientes ranas guerreras que luchan contra insectos '
+                           'gigantes y monstruos de mazmorra, y la versión completa incluye cuatro '
+                           'personajes jugables: Cinder, Lisver, Mango y Nera. Cada rana tiene una '
+                           'forma de tablero única, un conjunto de dados iniciales distinto y sus '
+                           'propias habilidades, de modo que la misma reliquia puede empujar a dos '
+                           'personajes hacia construcciones totalmente diferentes. Lisver, por '
+                           'ejemplo, se inclina por el veneno, mientras que otros prefieren el '
+                           'ataque directo o relanzar dados.'),
+                          ('p',
+                           'Solo la primera rana está disponible de inmediato; las demás se '
+                           'desbloquean con logros concretos, lo que da a los nuevos jugadores una '
+                           'curva de aprendizaje suave y a los veteranos una razón para seguir '
+                           'experimentando. Hay 59 logros en total. La presentación adorable en '
+                           'pixel art esconde un juego realmente exigente: los jugadores con '
+                           'experiencia advierten de que los primeros pisos parecen amables, pero '
+                           'los pisos profundos reordenan todo lo que creías entender, y la '
+                           'posición en el tablero antes de lanzar se convierte en el hábito más '
+                           'importante que aprender.'),
+                          ('h2',
+                           'De una game jam a Xbox: el largo camino de un pequeño estudio español'),
+                          ('p',
+                           'Die in the Dungeon nació como proyecto de una game jam en 2021 en '
+                           'ATICO, un pequeño estudio indie con sede en Madrid. Un prólogo '
+                           'gratuito, Die in the Dungeon: Origins, llegó en diciembre de 2023 y '
+                           'creó una comunidad fiel. El juego completo entró en acceso anticipado '
+                           'de Steam el 21 de febrero de 2025, alcanzó su versión 1.0 en Windows y '
+                           'macOS el 1 de mayo de 2026 con las editoras HypeTrain Digital y '
+                           'Sidekick Publishing, y después llegó a Nintendo Switch antes del '
+                           'lanzamiento de hoy en Xbox. En Steam mantiene una valoración Muy '
+                           'positiva de miles de reseñas de jugadores, con elogios centrados en el '
+                           'puzle de dados en cuadrícula, el pixel art y la música.'),
+                          ('p',
+                           'La idea ha demostrado ser tan fuerte que ya hay una adaptación a juego '
+                           'de mesa físico en desarrollo con Roomiz Games, lo que dice mucho de lo '
+                           'natural que resulta el concepto de dados y tablero fuera de la '
+                           'pantalla. También se suma a una tendencia más amplia de 2026: los '
+                           'roguelites de construcción de mazos están mutando en todas '
+                           'direcciones, sustituyendo las cartas por dados, cuadrículas e incluso '
+                           'tableros de match-3. Si esa mezcla de puzles y combates te suena '
+                           'divertida, prueba {game:monster-survivors|Monster Survivors} para '
+                           'sobrevivir en la arena o {game:crystal-kingdoms|Crystal Kingdoms} para '
+                           'una aventura de reino de fantasía entre nuestros juegos gratis '
+                           'online.'),
+                          ('h2', 'Consejos para principiantes antes de tu primera mazmorra'),
+                          ('p',
+                           'Primero, piensa en el tablero antes que en la tirada: dónde se coloca '
+                           'un dado decide qué efectos llegan al enemigo y qué potenciadores se '
+                           'conectan, así que colocar es una decisión, no un trámite. Segundo, '
+                           'mejora las caras con intención: subir las caras bajas de tus dados de '
+                           'ataque clave suaviza la mala suerte mucho mejor que perseguir un solo '
+                           'número enorme. Tercero, construye alrededor de tus reliquias: una '
+                           'reliquia que premia un tipo de dado concreto solo es poderosa si la '
+                           'alimentas, así que elige dados que encajen con las reliquias que ya '
+                           'tienes. Por último, no guardes las pociones para siempre; una poción '
+                           'que salva una partida hoy vale más que una poción perfecta que nunca '
+                           'usas. Y cuando quieras un descanso más ligero entre partidas, '
+                           '{game:nova-party-cards|Nova Party Cards} y nuestros {articles|últimos '
+                           'artículos de videojuegos} están a un toque.'),
+                          ('h2', 'Preguntas frecuentes'),
+                          ('h3', '¿Cuándo llega Die in the Dungeon a Xbox?'),
+                          ('p',
+                           'Die in the Dungeon llega a Xbox Series X|S el 24 de diciembre de 2026, '
+                           'como confirmó el resumen de Xbox Wire de Microsoft para la semana del '
+                           '21 al 25 de diciembre de 2026.'),
+                          ('h3', '¿Está Die in the Dungeon en Xbox Game Pass?'),
+                          ('p',
+                           'No. La lista navideña de Microsoft no marca Die in the Dungeon como '
+                           'título de Game Pass, así que espera comprarlo. Sí es compatible con '
+                           'Xbox Play Anywhere, así que una compra cubre Xbox y Windows PC con '
+                           'partidas compartidas.'),
+                          ('h3', '¿Cuánto cuesta Die in the Dungeon?'),
+                          ('p',
+                           'El precio de Xbox no se publicó antes del lanzamiento, así que revisa '
+                           'la Microsoft Store. En Steam el precio habitual es de 14,99 dólares, '
+                           'rebajado a 8,24 dólares durante las rebajas de invierno hasta '
+                           'principios de enero.'),
+                          ('h3', '¿Qué tipo de juego es Die in the Dungeon?'),
+                          ('p',
+                           'Es un roguelite de construcción de mazos por turnos para un jugador '
+                           'donde tu mazo está hecho de dados en lugar de cartas. Juegas con una '
+                           'de cuatro ranas guerreras, lanzas y colocas dados en un tablero de '
+                           'cuadrícula, mejoras sus caras y coleccionas 142 reliquias a través de '
+                           'tres mundos por partida.')],
+                 'excerpt': 'Die in the Dungeon llega a Xbox el 24 de diciembre de 2026: un '
+                            'roguelite por turnos donde tu mazo es una bolsa de dados, con cuatro '
+                            'ranas guerreras, 142 reliquias y Play Anywhere. Aquí tienes la guía '
+                            'completa.',
+                 'seo_desc': 'Die in the Dungeon llega a Xbox el 24 de diciembre de 2026 con Play '
+                             'Anywhere: cuatro ranas guerreras, 31 dados, 142 reliquias, precio y '
+                             'Game Pass, además de juegos gratis online para jugar ahora.',
+                 'seo_title': 'Die in the Dungeon en Xbox 24 dic 2026: guía del roguelite de dados '
+                              '| Juegos gratis online',
+                 'title': 'Die in the Dungeon llega hoy a Xbox: el roguelite donde tu mazo está '
+                          'hecho de dados'},
+          'fr': {'body': [('p',
+                           "Die in the Dungeon sort aujourd'hui sur Xbox, le 24 décembre 2026, et "
+                           "c'est l'une des sorties indépendantes les plus originales de la "
+                           'semaine de Noël. Ce roguelite au tour par tour du studio espagnol '
+                           'ATICO prend la formule familière du deck-building et jette '
+                           "complètement les cartes : votre deck n'est pas fait de cartes, mais de "
+                           'dés. Vous les lancez, les placez sur un petit plateau, combinez leurs '
+                           'effets et collectez de puissantes reliques pour survivre dans un '
+                           'donjon plein de monstres. Si vous aimez la stratégie, la gestion du '
+                           'hasard et les jeux en ligne gratuits qui récompensent la réflexion, '
+                           'cette sortie mérite votre attention.'),
+                          ('h2', 'Date de sortie Xbox, Play Anywhere et Game Pass'),
+                          ('p',
+                           'Microsoft a confirmé la date dans son récapitulatif Xbox Wire « Next '
+                           'Week on Xbox » pour la semaine du 21 au 25 décembre, publié le 18 '
+                           'décembre 2026. Die in the Dungeon est le titre phare du réveillon de '
+                           'Noël dans une sélection de neuf jeux indépendants qui clôturent le '
+                           'calendrier des sorties Xbox de 2026, et aucun de ces neuf jeux ne fait '
+                           'partie du Xbox Game Pass. Si vous voulez jouer à Die in the Dungeon '
+                           "sur Xbox, attendez-vous donc à l'acheter plutôt qu'à le télécharger "
+                           'via un abonnement.'),
+                          ('p',
+                           "La bonne nouvelle, c'est que le jeu prend en charge Xbox Play Anywhere "
+                           ': un seul achat couvre la version Xbox Series X|S et la version '
+                           "Windows PC dans l'application Xbox, avec des sauvegardes partagées. "
+                           'Vous pouvez commencer une partie sur le canapé et la continuer plus '
+                           'tard à votre bureau. Comme toujours avec les listes Xbox Wire, '
+                           'Microsoft précise que les dates de sortie peuvent changer et varier '
+                           'selon les régions, alors vérifiez votre Microsoft Store local si le '
+                           "jeu n'apparaît pas à l'heure prévue."),
+                          ('h2', 'Prix : combien coûte Die in the Dungeon sur Xbox et Steam'),
+                          ('p',
+                           "Xbox Wire n'a pas publié de prix pour la version Xbox, et les "
+                           "vérifications du store avant le lancement n'ont trouvé aucun prix Xbox "
+                           'confirmé ; la réponse honnête est donc de regarder le Microsoft Store '
+                           'le jour du lancement plutôt que de croire une estimation. Sur Steam, '
+                           'où le jeu vit depuis sa sortie complète le 1er mai 2026, le prix '
+                           "normal est de 14,99 dollars. Pendant les soldes d'hiver Steam, il a "
+                           "été réduit de 45 pour cent à 8,24 dollars, l'offre courant jusqu'au "
+                           'début janvier, et il existe aussi un pack Supporter à 4,99 dollars '
+                           'pour ceux qui veulent donner un petit extra à la petite équipe.'),
+                          ('p',
+                           'Ce prix place Die in the Dungeon dans la catégorie des achats '
+                           'impulsifs pour les fans de roguelite, surtout comparé aux grosses '
+                           "sorties des fêtes. Et si vous ne voulez rien dépenser aujourd'hui, "
+                           'échauffez votre cerveau de joueur de dés avec '
+                           "{game:backgammon-royal-masters|Backgammon Royal Masters} et d'autres "
+                           '{cat:cards|jeux de cartes et de dés gratuits} ici sur GoPlayNova, sans '
+                           'téléchargement.'),
+                          ('h2', 'Comment se joue Die in the Dungeon : lancer, placer, combiner'),
+                          ('p',
+                           'Chaque combat fonctionne comme un petit puzzle spatial. Vous piochez '
+                           'et lancez une poignée de dés de votre sac, puis les placez un par un '
+                           'sur une grille compacte — le plateau par défaut est un losange 3x3 — '
+                           "avant qu'ils se résolvent tous ensemble. La couleur et le nombre "
+                           "décident de l'effet : les dés rouges infligent des dégâts égaux au "
+                           'nombre, les dés bleus bloquent les dégâts entrants, et il existe aussi '
+                           'des dés de soin et des dés amplificateurs qui renforcent leurs '
+                           'voisins. Parce que les dés sont sur un plateau plutôt que résolus '
+                           "depuis une main de cartes, la position et l'adjacence comptent "
+                           "énormément. Un amplificateur placé entre deux dés d'attaque peut "
+                           "transformer un lancer moyen en tour dévastateur, tandis qu'un "
+                           'placement négligent gaspille vos meilleurs nombres.'),
+                          ('p',
+                           'Les dés eux-mêmes existent en différentes formes et tailles, notamment '
+                           'à quatre, six et huit faces, avec des types spéciaux comme les dés '
+                           'miroirs qui copient un autre dé et les dés terrain qui renforcent ce '
+                           'qui sera placé sur leur case au tour suivant. Entre les combats, vous '
+                           'pouvez ajouter de nouveaux dés à votre sac, améliorer les faces de '
+                           'ceux que vous possédez et redistribuer leurs nombres : un dé cesse '
+                           "d'être un générateur aléatoire pour lequel on prie et devient un outil "
+                           "que l'on sculpte vers les résultats voulus. Cette idée unique — "
+                           "modifier le hasard lui-même — distingue Die in the Dungeon d'un simple "
+                           'reskin de jeu de cartes.'),
+                          ('p',
+                           'Les combats sont regroupés en mondes, chacun se terminant par un boss, '
+                           'et une partie complète traverse trois mondes. En chemin, vous '
+                           'choisissez entre des chemins, des boutiques et des événements '
+                           'aléatoires, ramassez des potions à usage unique pour les urgences et '
+                           'collectez des reliques aux effets passifs permanents pour le reste de '
+                           'la partie. Avec 31 dés et 142 reliques dans le jeu complet, les '
+                           'combinaisons sont assez profondes pour que la chasse à une nouvelle '
+                           'synergie devienne la principale raison de relancer une partie.'),
+                          ('h2', 'Quatre grenouilles guerrières : Cinder, Lisver, Mango et Nera'),
+                          ('p',
+                           'Vous ne jouez pas un héros générique. Die in the Dungeon met en scène '
+                           'un groupe de grenouilles guerrières courageuses qui affrontent des '
+                           'insectes géants et des monstres de donjon, et la version complète '
+                           'comprend quatre personnages jouables : Cinder, Lisver, Mango et Nera. '
+                           'Chaque grenouille a une forme de plateau unique, un jeu de dés de '
+                           "départ différent et ses propres compétences, si bien qu'une même "
+                           'relique peut pousser deux personnages vers des builds totalement '
+                           'différents. Lisver, par exemple, penche vers le poison, tandis que '
+                           "d'autres favorisent l'attaque directe ou les relances."),
+                          ('p',
+                           'Seule la première grenouille est disponible immédiatement ; les autres '
+                           'se débloquent via des succès précis, ce qui offre aux nouveaux joueurs '
+                           "une courbe d'apprentissage douce et aux vétérans une raison de "
+                           'continuer à expérimenter. Il y a 59 succès au total. La présentation '
+                           'mignonne en pixel art cache un jeu vraiment exigeant : les joueurs '
+                           'expérimentés préviennent que les premiers étages semblent amicaux, '
+                           'mais les étages profonds réarrangent tout ce que vous pensiez avoir '
+                           'compris, et le positionnement sur le plateau avant le lancer devient '
+                           "l'habitude la plus importante à apprendre."),
+                          ('h2',
+                           "D'une game jam à Xbox : le long chemin d'un petit studio espagnol"),
+                          ('p',
+                           'Die in the Dungeon a commencé comme un projet de game jam en 2021 chez '
+                           'ATICO, un petit studio indépendant basé à Madrid. Un prologue gratuit, '
+                           'Die in the Dungeon: Origins, est arrivé en décembre 2023 et a bâti un '
+                           'public fidèle. Le jeu complet est entré en accès anticipé Steam le 21 '
+                           'février 2025, a atteint sa version 1.0 sur Windows et macOS le 1er mai '
+                           '2026 avec les éditeurs HypeTrain Digital et Sidekick Publishing, puis '
+                           "est venu sur Nintendo Switch avant le lancement Xbox d'aujourd'hui. "
+                           "Sur Steam, il affiche une évaluation Très positive de milliers d'avis "
+                           'de joueurs, avec des éloges centrés sur le puzzle des dés sur grille, '
+                           'le pixel art et la musique.'),
+                          ('p',
+                           "L'idée s'est révélée si forte qu'une adaptation en jeu de société "
+                           'physique est déjà en développement avec Roomiz Games, ce qui montre à '
+                           'quel point le concept dés-et-plateau se traduit naturellement hors de '
+                           "l'écran. Il rejoint aussi une tendance plus large de 2026 : les "
+                           'roguelites de deck-building mutent dans toutes les directions, '
+                           'remplaçant les cartes par des dés, des grilles et même des plateaux de '
+                           'match-3. Si ce mélange de puzzles et de combats vous tente, essayez '
+                           '{game:monster-survivors|Monster Survivors} pour la survie en arène ou '
+                           '{game:crystal-kingdoms|Crystal Kingdoms} pour une aventure de royaume '
+                           'fantastique parmi nos jeux en ligne gratuits.'),
+                          ('h2', 'Conseils de débutant avant votre première descente'),
+                          ('p',
+                           "D'abord, pensez au plateau avant de penser au lancer : l'endroit où un "
+                           "dé se trouve décide quels effets atteignent l'ennemi et quels "
+                           'amplificateurs se connectent, le placement est donc une décision, pas '
+                           'une formalité. Ensuite, améliorez les faces avec intention : relever '
+                           "les faces basses de vos dés d'attaque clés lisse la malchance bien "
+                           'mieux que courir après un seul énorme nombre. Troisièmement, '
+                           'construisez autour de vos reliques : une relique qui récompense un '
+                           "type de dé précis n'est puissante que si vous la nourrissez, alors "
+                           'choisissez des dés qui correspondent aux reliques que vous possédez '
+                           'déjà. Enfin, ne thésaurisez pas vos potions pour toujours ; une potion '
+                           "qui sauve une partie aujourd'hui vaut plus qu'une potion parfaite "
+                           'jamais utilisée. Et pour une pause plus légère entre les parties, '
+                           '{game:nova-party-cards|Nova Party Cards} et nos {articles|derniers '
+                           'articles de jeux} sont à un toucher.'),
+                          ('h2', 'Questions fréquentes'),
+                          ('h3', 'Quand Die in the Dungeon sort-il sur Xbox ?'),
+                          ('p',
+                           'Die in the Dungeon sort sur Xbox Series X|S le 24 décembre 2026, comme '
+                           'confirmé par le récapitulatif Xbox Wire de Microsoft pour la semaine '
+                           'du 21 au 25 décembre 2026.'),
+                          ('h3', 'Die in the Dungeon est-il dans le Xbox Game Pass ?'),
+                          ('p',
+                           'Non. La liste de Microsoft pour la semaine de Noël ne marque pas Die '
+                           "in the Dungeon comme titre Game Pass, attendez-vous donc à l'acheter. "
+                           'Il prend en charge Xbox Play Anywhere : un achat couvre Xbox et '
+                           'Windows PC avec sauvegardes partagées.'),
+                          ('h3', 'Combien coûte Die in the Dungeon ?'),
+                          ('p',
+                           "Le prix Xbox n'a pas été publié avant le lancement, vérifiez donc le "
+                           'Microsoft Store. Sur Steam, le prix normal est de 14,99 dollars, '
+                           "réduit à 8,24 dollars pendant les soldes d'hiver jusqu'au début "
+                           'janvier.'),
+                          ('h3', 'Quel type de jeu est Die in the Dungeon ?'),
+                          ('p',
+                           "C'est un roguelite de deck-building au tour par tour en solo où votre "
+                           "deck est fait de dés au lieu de cartes. Vous jouez l'une de quatre "
+                           'grenouilles guerrières, lancez et placez des dés sur une grille, '
+                           'améliorez leurs faces et collectez 142 reliques à travers trois mondes '
+                           'par partie.')],
+                 'excerpt': 'Die in the Dungeon arrive sur Xbox le 24 décembre 2026 : un roguelite '
+                            'au tour par tour où votre deck est un sac de dés, avec quatre '
+                            'grenouilles guerrières, 142 reliques et Play Anywhere. Voici le guide '
+                            'complet.',
+                 'seo_desc': 'Die in the Dungeon sort sur Xbox le 24 décembre 2026 avec Play '
+                             'Anywhere : quatre grenouilles guerrières, 31 dés, 142 reliques, prix '
+                             'et Game Pass, plus des jeux en ligne gratuits à jouer maintenant.',
+                 'seo_title': 'Die in the Dungeon Xbox 24 déc. 2026 : guide du roguelite aux dés | '
+                              'Jeux en ligne gratuits',
+                 'title': "Die in the Dungeon sort aujourd'hui sur Xbox : le roguelite où votre "
+                          'deck est fait de dés'},
+          'pt': {'body': [('p',
+                           'Die in the Dungeon chega hoje à Xbox, a 24 de dezembro de 2026, e é um '
+                           'dos lançamentos indie mais originais da semana de Natal. Este '
+                           'roguelite por turnos do estúdio espanhol ATICO pega na fórmula '
+                           'familiar de construção de baralhos e deita as cartas fora por '
+                           'completo: o teu baralho não é feito de cartas, mas de dados. '
+                           'Lança-los, coloca-los num pequeno tabuleiro, combina os seus efeitos e '
+                           'recolhe relíquias poderosas para sobreviver numa masmorra cheia de '
+                           'monstros. Se gostas de estratégia, gestão do acaso e jogos grátis '
+                           'online que recompensam pensar bem, este lançamento merece a tua '
+                           'atenção.'),
+                          ('h2', 'Data de lançamento na Xbox, Play Anywhere e Game Pass'),
+                          ('p',
+                           'A Microsoft confirmou a data no seu resumo Xbox Wire «Next Week on '
+                           'Xbox» para a semana de 21 a 25 de dezembro, publicado a 18 de dezembro '
+                           'de 2026. Die in the Dungeon é o título principal da véspera de Natal '
+                           'numa lista de nove jogos indie que fecham o calendário de lançamentos '
+                           'Xbox de 2026, e nenhum desses nove jogos faz parte do Xbox Game Pass. '
+                           'Por isso, se queres jogar Die in the Dungeon na Xbox, espera comprá-lo '
+                           'em vez de o descarregar com uma subscrição.'),
+                          ('p',
+                           'A boa notícia é que o jogo suporta Xbox Play Anywhere, o que significa '
+                           'que uma só compra cobre a versão Xbox Series X|S e a versão Windows PC '
+                           'na app Xbox, com gravações partilhadas. Podes começar uma partida no '
+                           'sofá e continuá-la depois na secretária. Como sempre nas listas Xbox '
+                           'Wire, a Microsoft avisa que as datas podem mudar e variar por região, '
+                           'por isso verifica a tua Microsoft Store local se o jogo não aparecer à '
+                           'hora esperada.'),
+                          ('h2', 'Preço: quanto custa Die in the Dungeon na Xbox e no Steam'),
+                          ('p',
+                           'A Xbox Wire não publicou preço para a versão Xbox, e as verificações '
+                           'da loja antes do lançamento não encontraram nenhum preço confirmado, '
+                           'por isso a resposta honesta é olhar para a Microsoft Store no dia do '
+                           'lançamento em vez de confiar numa estimativa. No Steam, onde o jogo '
+                           'vive desde o lançamento completo a 1 de maio de 2026, o preço normal é '
+                           'de 14,99 dólares. Durante os saldos de inverno do Steam esteve com 45 '
+                           'por cento de desconto, a 8,24 dólares, com a oferta até ao início de '
+                           'janeiro, e há também um pacote de apoio de 4,99 dólares para quem '
+                           'quiser dar um extra à pequena equipa.'),
+                          ('p',
+                           'Esse preço coloca Die in the Dungeon em território de compra por '
+                           'impulso para fãs de roguelite, sobretudo comparado com os lançamentos '
+                           'de Natal a preço inteiro. E se hoje não queres gastar nada, aquece o '
+                           'cérebro de dados com {game:backgammon-royal-masters|Backgammon Royal '
+                           'Masters} e outros {cat:cards|jogos de cartas e dados grátis} aqui no '
+                           'GoPlayNova, sem descarregar nada.'),
+                          ('h2', 'Como se joga Die in the Dungeon: lançar, colocar, combinar'),
+                          ('p',
+                           'Cada batalha funciona como um pequeno puzzle espacial. Compras e '
+                           'lanças um punhado de dados do teu saco e depois coloca-los um a um num '
+                           'tabuleiro de grelha compacto — o tabuleiro predefinido é um losango '
+                           '3x3 — antes de todos se resolverem juntos. A cor e o número decidem o '
+                           'efeito: dados vermelhos causam dano igual ao número, dados azuis '
+                           'bloqueiam o dano recebido, e há também dados de cura e potenciadores '
+                           'que reforçam os vizinhos. Como os dados estão num tabuleiro em vez de '
+                           'se resolverem de uma mão de cartas, a posição e a adjacência importam '
+                           'enormemente. Um potenciador entre dois dados de ataque pode '
+                           'transformar um lançamento normal num turno devastador, enquanto uma '
+                           'colocação descuidada desperdiça os teus melhores números.'),
+                          ('p',
+                           'Os dados em si vêm em formas e tamanhos diferentes, incluindo dados de '
+                           'quatro, seis e oito faces, e tipos especiais como dados espelho que '
+                           'copiam outro dado e dados de terreno que potenciam o que for colocado '
+                           'na sua casa no turno seguinte. Entre batalhas podes adicionar dados '
+                           'novos ao saco, melhorar as faces dos que já tens e redistribuir os '
+                           'seus números, de modo que um dado deixa de ser um gerador aleatório ao '
+                           'qual rezas e passa a ser uma ferramenta que esculpes para os '
+                           'lançamentos que realmente queres. Essa única ideia — editar o próprio '
+                           'acaso — é o que separa Die in the Dungeon de uma simples mudança de '
+                           'visual de um jogo de cartas.'),
+                          ('p',
+                           'As batalhas agrupam-se em mundos, cada um termina com um chefe, e uma '
+                           'partida completa leva-te por três mundos. Pelo caminho escolhes entre '
+                           'rotas, lojas e eventos aleatórios, recolhes poções de uso único para '
+                           'emergências e colecionas relíquias com efeitos passivos permanentes '
+                           'para o resto da partida. Com 31 dados e 142 relíquias no jogo '
+                           'completo, as combinações são profundas o suficiente para que perseguir '
+                           'uma nova sinergia se torne a razão principal para começar outra '
+                           'partida.'),
+                          ('h2', 'Quatro sapos guerreiros: Cinder, Lisver, Mango e Nera'),
+                          ('p',
+                           'Não jogas com um herói genérico. Die in the Dungeon é protagonizado '
+                           'por um grupo de sapos guerreiros corajosos que lutam contra insetos '
+                           'gigantes e monstros de masmorra, e a versão completa inclui quatro '
+                           'personagens jogáveis: Cinder, Lisver, Mango e Nera. Cada sapo tem uma '
+                           'forma de tabuleiro única, um conjunto de dados iniciais diferente e as '
+                           'suas próprias habilidades, de modo que a mesma relíquia pode empurrar '
+                           'duas personagens para construções totalmente diferentes. Lisver, por '
+                           'exemplo, inclina-se para o veneno, enquanto outros preferem o ataque '
+                           'direto ou relançar dados.'),
+                          ('p',
+                           'Só o primeiro sapo está disponível de imediato; os restantes '
+                           'desbloqueiam-se com conquistas concretas, o que dá aos novos jogadores '
+                           'uma curva de aprendizagem suave e aos veteranos uma razão para '
+                           'continuar a experimentar. Há 59 conquistas no total. A apresentação '
+                           'adorável em pixel art esconde um jogo realmente exigente: jogadores '
+                           'experientes avisam que os primeiros pisos parecem amigáveis, mas os '
+                           'pisos profundos reordenam tudo o que pensavas entender, e a posição no '
+                           'tabuleiro antes de lançar torna-se o hábito mais importante a '
+                           'aprender.'),
+                          ('h2',
+                           'De uma game jam à Xbox: o longo caminho de um pequeno estúdio '
+                           'espanhol'),
+                          ('p',
+                           'Die in the Dungeon nasceu como projeto de uma game jam em 2021 na '
+                           'ATICO, um pequeno estúdio indie com sede em Madrid. Um prólogo '
+                           'gratuito, Die in the Dungeon: Origins, chegou em dezembro de 2023 e '
+                           'criou uma comunidade fiel. O jogo completo entrou em acesso antecipado '
+                           'no Steam a 21 de fevereiro de 2025, alcançou a versão 1.0 em Windows e '
+                           'macOS a 1 de maio de 2026 com as editoras HypeTrain Digital e Sidekick '
+                           'Publishing, e depois chegou à Nintendo Switch antes do lançamento de '
+                           'hoje na Xbox. No Steam mantém uma avaliação Muito positiva de milhares '
+                           'de análises de jogadores, com elogios centrados no puzzle de dados na '
+                           'grelha, no pixel art e na música.'),
+                          ('p',
+                           'A ideia provou ser tão forte que já há uma adaptação para jogo de '
+                           'tabuleiro físico em desenvolvimento com a Roomiz Games, o que diz '
+                           'muito sobre como o conceito de dados e tabuleiro se traduz '
+                           'naturalmente fora do ecrã. Também se junta a uma tendência mais ampla '
+                           'de 2026: os roguelites de construção de baralhos estão a mutar em '
+                           'todas as direções, substituindo cartas por dados, grelhas e até '
+                           'tabuleiros de match-3. Se essa mistura de puzzles e batalhas te soa '
+                           'divertida, experimenta {game:monster-survivors|Monster Survivors} para '
+                           'sobreviver na arena ou {game:crystal-kingdoms|Crystal Kingdoms} para '
+                           'uma aventura de reino de fantasia entre os nossos jogos grátis '
+                           'online.'),
+                          ('h2', 'Dicas para principiantes antes da tua primeira masmorra'),
+                          ('p',
+                           'Primeiro, pensa no tabuleiro antes de pensar no lançamento: onde um '
+                           'dado fica decide que efeitos chegam ao inimigo e que potenciadores se '
+                           'ligam, por isso colocar é uma decisão, não uma formalidade. Segundo, '
+                           'melhora as faces com intenção: subir as faces baixas dos teus dados de '
+                           'ataque principais suaviza a má sorte muito melhor do que perseguir um '
+                           'só número enorme. Terceiro, constrói à volta das tuas relíquias: uma '
+                           'relíquia que recompensa um tipo de dado concreto só é poderosa se a '
+                           'alimentares, por isso escolhe dados que combinem com as relíquias que '
+                           'já tens. Por último, não guardes as poções para sempre; uma poção que '
+                           'salva uma partida hoje vale mais do que uma poção perfeita que nunca '
+                           'usas. E quando quiseres um descanso mais leve entre partidas, '
+                           '{game:nova-party-cards|Nova Party Cards} e os nossos {articles|artigos '
+                           'de jogos mais recentes} estão a um toque.'),
+                          ('h2', 'Perguntas frequentes'),
+                          ('h3', 'Quando chega Die in the Dungeon à Xbox?'),
+                          ('p',
+                           'Die in the Dungeon chega à Xbox Series X|S a 24 de dezembro de 2026, '
+                           'como confirmou o resumo Xbox Wire da Microsoft para a semana de 21 a '
+                           '25 de dezembro de 2026.'),
+                          ('h3', 'Die in the Dungeon está no Xbox Game Pass?'),
+                          ('p',
+                           'Não. A lista de Natal da Microsoft não marca Die in the Dungeon como '
+                           'título Game Pass, por isso espera comprá-lo. Suporta Xbox Play '
+                           'Anywhere, por isso uma compra cobre Xbox e Windows PC com gravações '
+                           'partilhadas.'),
+                          ('h3', 'Quanto custa Die in the Dungeon?'),
+                          ('p',
+                           'O preço Xbox não foi publicado antes do lançamento, por isso verifica '
+                           'a Microsoft Store. No Steam o preço normal é de 14,99 dólares, '
+                           'reduzido para 8,24 dólares durante os saldos de inverno até ao início '
+                           'de janeiro.'),
+                          ('h3', 'Que tipo de jogo é Die in the Dungeon?'),
+                          ('p',
+                           'É um roguelite de construção de baralhos por turnos para um jogador '
+                           'onde o teu baralho é feito de dados em vez de cartas. Jogas com um de '
+                           'quatro sapos guerreiros, lanças e colocas dados num tabuleiro de '
+                           'grelha, melhoras as suas faces e colecionas 142 relíquias através de '
+                           'três mundos por partida.')],
+                 'excerpt': 'Die in the Dungeon chega à Xbox a 24 de dezembro de 2026: um '
+                            'roguelite por turnos onde o teu baralho é um saco de dados, com '
+                            'quatro sapos guerreiros, 142 relíquias e Play Anywhere. Aqui está o '
+                            'guia completo.',
+                 'seo_desc': 'Die in the Dungeon chega à Xbox a 24 de dezembro de 2026 com Play '
+                             'Anywhere: quatro sapos guerreiros, 31 dados, 142 relíquias, preço e '
+                             'Game Pass, além de jogos grátis online para jogar agora.',
+                 'seo_title': 'Die in the Dungeon na Xbox 24 dez 2026: guia do roguelite de dados '
+                              '| Jogos grátis online',
+                 'title': 'Die in the Dungeon chega hoje à Xbox: o roguelite onde o teu baralho é '
+                          'feito de dados'}},
+ 'inline': 'die-in-the-dungeon-frog-knight-dice-board-art.webp',
+ 'inline_alt': {'ar': 'رسم أصلي لفارس ضفدع صغير يحمل سيفًا ودرعًا واقفًا على لوحة نرد معينية '
+                      'متوهجة داخل زنزانة حجرية مضاءة بالشموع، تحيط به أحجار نرد كبيرة حمراء '
+                      'وزرقاء وخضراء وذهبية',
+                'en': 'Original illustration of a small frog knight with sword and shield standing '
+                      'on a glowing diamond dice board inside a candlelit stone dungeon, '
+                      'surrounded by oversized red, blue, green and gold dice',
+                'es': 'Ilustración original de un pequeño caballero rana con espada y escudo sobre '
+                      'un tablero de dados en rombo brillante dentro de una mazmorra de piedra '
+                      'iluminada con velas, rodeado de dados gigantes rojos, azules, verdes y '
+                      'dorados',
+                'fr': "Illustration originale d'un petit chevalier grenouille avec épée et "
+                      'bouclier debout sur un plateau de dés en losange lumineux dans un donjon de '
+                      'pierre éclairé aux bougies, entouré de dés géants rouges, bleus, verts et '
+                      'dorés',
+                'pt': 'Ilustração original de um pequeno cavaleiro sapo com espada e escudo sobre '
+                      'um tabuleiro de dados em losango brilhante dentro de uma masmorra de pedra '
+                      'iluminada por velas, rodeado de dados gigantes vermelhos, azuis, verdes e '
+                      'dourados'},
+ 'inline_kind': 'generated',
+ 'related': ['backgammon-royal-masters',
+             'monster-survivors',
+             'crystal-kingdoms',
+             'nova-party-cards'],
+ 'slug': 'die-in-the-dungeon-xbox-december-24-2026-dice-roguelite'},
+{'date': '2026-12-24',
  'hero': 'honkai-star-rail-4-8-singer-shark-maid-art.webp',
  'hero_kind': 'generated',
  'i18n': {'ar': {'body': [('p',
