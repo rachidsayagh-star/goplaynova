@@ -16,6 +16,858 @@
 #   {game:<slug>|<label>}  {cat:<slug>|<label>}  {articles|<label>}
 # Arabic copy is Fusha (owner order). No invented statistics or fake news.
 ARTICLES = [
+{'date': '2026-12-24',
+ 'hero': 'honkai-star-rail-4-8-singer-shark-maid-art.webp',
+ 'hero_kind': 'generated',
+ 'i18n': {'ar': {'body': [('p',
+                           'أُطلق تحديث Honkai: Star Rail 4.8 بعنوان «Traveler from the Film Reel» '
+                           'في 23 December 2026، وهو من أكثر التحديثات سخاءً في تاريخ اللعبة. '
+                           'فالحدث الأبرز تعاون كامل مع Zenless Zone Zero: تصل Ellen وAstra Yao '
+                           'كشخصيتين محدودتين من فئة 5 نجوم، وAstra Yao مجانية تمامًا عبر حدث '
+                           'تسجيل دخول. أضف إلى ذلك مهمة Trailblaze جديدة في Planarcadia ومنطقة '
+                           'ASC Center وعشر تذاكر Special Pass مجانية و600 Stellar Jade تعويضًا '
+                           'وتقويم فعاليات يمتد إلى February 2027، وستجد أن الإصدار 4.8 هو اللحظة '
+                           'المثالية للاعبين الجدد والعائدين لركوب Astral Express. وإذا كنت تحب '
+                           'ألعاب أونلاين مجانية بأبطال أنمي واستراتيجية بالأدوار وجمع شخصيات '
+                           'قوية، فهذا الدليل يشرح كل شيء: التواريخ والبانرات وكيفية الحصول على '
+                           'Astra Yao مجانًا وقدرات Ellen والفعاليات التي لا ينبغي أن تفوتك.'),
+                          ('h2', 'تاريخ إصدار Honkai: Star Rail 4.8 ومدة الإصدار'),
+                          ('p',
+                           'بدأ الإصدار 4.8 في 23 December 2026 بعد صيانة استمرت نحو خمس ساعات من '
+                           'الساعة 06:00 بتوقيت UTC+8، ويستمر حتى 1 February 2027 الساعة 06:00 '
+                           'بتوقيت UTC+8. وهي مدة طويلة على غير العادة، وهذا خبر سار: أمامك أكثر '
+                           'من خمسة أسابيع لإنهاء القصة وجمع المواد واتخاذ قرارك بشأن Stellar '
+                           'Jade. وقد فُتح التثبيت المسبق في 21 December بحجم مُبلَّغ عنه يقارب '
+                           '4.24 GB على الحاسوب و2.93 GB على الهاتف، لذا تحقق من مساحة التخزين قبل '
+                           'التحديث. وتبقى اللعبة متاحة على الحاسوب وPlayStation 5 وiOS وAndroid، '
+                           'مع تقارير تفيد بأن iOS 15.0 أو أحدث أصبح مطلوبًا، لذا تحقق أصحاب أجهزة '
+                           'iPhone القديمة من التوافق أولًا.'),
+                          ('p',
+                           'أرسلت HoYoverse أيضًا بريد تعويض: 300 Stellar Jade عن الصيانة و300 '
+                           'أخرى عن إصلاح الأخطاء، للاعبين عند Trailblaze Level 4 أو أعلى قبل '
+                           'الصيانة، ويمكن المطالبة ببريد تعويض الأخطاء حتى 22 January 2027. سجّل '
+                           'دخولك مبكرًا وطالب بالبريدين قبل انتهائهما وأنفق العملة المجانية '
+                           'بحكمة. فستمئة Jade لن تضمن شخصية 5 نجوم، لكنها مع مكافآت الفعاليات '
+                           'أدناه تقرّب كل حساب خطوة مهمة من حد الضمان.'),
+                          ('h2',
+                           'Astra Yao مجانًا: كيفية الحصول على شخصية Quantum Harmony ذات الخمس '
+                           'نجوم'),
+                          ('p',
+                           'أكبر هدية في الإصدار 4.8 هي Astra Yao نفسها. فحدث تسجيل الدخول '
+                           '«Intersecting Melodies» يمنح كل لاعب عند Trailblaze Level 3 أو أعلى '
+                           'نسخة مجانية من هذه الشخصية ذات الخمس نجوم من عنصر Quantum ومسار '
+                           'Harmony، من تحديث 4.8 حتى نهاية الإصدار 5.0. بل تصل مع مواد كافية '
+                           'لرفعها إلى المستوى 60، لذا فهي جاهزة للاستعمال فورًا بدل أن تنتظر '
+                           'أسابيع من الجمع. وحدها نسخ Eidolon تتطلب السحب من بانرها المحدود، '
+                           'وبالنسبة إلى معظم اللاعبين النسخة المجانية ممتازة أصلًا.'),
+                          ('p',
+                           'Astra Yao داعمة مصممة لفرق الهجوم الأساسي Basic ATK: ترفع هجوم الفريق '
+                           'كله وضرر الهجوم الأساسي، وتضيف ضررًا إضافيًا إلى هجمات الحلفاء '
+                           'الأساسية، وتجعل الأعداء يتلقون ضررًا أكبر. وقد صُممت قدراتها عمدًا '
+                           'لتناسب Ellen، لكنها ترفع أيضًا أداء مهاجمين أقدم يعتمدون على الهجوم '
+                           'الأساسي، ما يجعلها من أكثر الشخصيات المجانية فائدة على المدى الطويل. '
+                           'على اللاعبين الجدد الحصول عليها من اليوم الأول وإكمال خطوات تسجيل '
+                           'الدخول القصيرة وبناؤها بالسرعة واستعادة الطاقة حتى لا تنقطع تعزيزاتها '
+                           'أبدًا.'),
+                          ('h2', 'بانر Ellen: خادمة القرش من عنصر Ice ومسار Destruction وسلاحها'),
+                          ('p',
+                           'تعبر Ellen من Zenless Zone Zero كشخصية 5 نجوم من عنصر Ice ومسار '
+                           'Destruction. وهي مهاجمة تعتمد على الهجوم الأساسي المعزز وتستدعي '
+                           'Sharkboo ليقاتل إلى جانبها، وعندما تشارك الفريق مع Astra Yao تفتحان '
+                           'هجومًا متسلسلًا خاصًا عبر موهبتهما المشتركة «Zoned In on Zero». ويستمر '
+                           'البانران المحدودان طوال الإصدار حتى 1 February 2027 الساعة 03:59 '
+                           'بتوقيت UTC+8، فلا عجلة في المرحلة الأولى: يمكنك انتظار المراجعات '
+                           'وتجربة مراحل الاختبار والسحب فقط عندما تتأكد.'),
+                          ('p',
+                           'سلاحاهما المميزان هما «No Shifts on Rainy Days» لـEllen و«Shine Bright '
+                           'Like Her» لـAstra Yao. وكالعادة، الشخصيات أهم عادة من الأسلحة للحسابات '
+                           'المجانية، خاصة أن Astra Yao مجانية: الخطة الحكيمة هي ضمان Ellen أولًا '
+                           'إن أعجبك أسلوب لعبها، ثم التفكير في سلاحها بما يتبقى من Jade فقط. أما '
+                           'شخصيات الأربع نجوم المرفوعة معدلاتها فهي Natasha وPela وHanya، وكلها '
+                           'داعمات مفيدات، لذا حتى السحوبات غير المحظوظة تبني فريقًا أقوى.'),
+                          ('h2', 'إعادات البانر والقصة ومنطقة ASC Center الجديدة'),
+                          ('p',
+                           'يجلب الإصدار 4.8 إعادات أيضًا. تعود Robin • Summeretto في المرحلة '
+                           'الأولى حتى 13 January 2027 الساعة 11:59 بتوقيت الخادم، بينما يُبلَّغ '
+                           'عن Aventurine • Waveflair في المرحلة الثانية من نحو 13 January إلى 1 '
+                           'February، مع أن تلك المرحلة الثانية كانت مدرجة في الويكي لا مؤكدة '
+                           'رسميًا وقت كتابة هذا الدليل، فعامل تلك التواريخ كمُبلَّغ عنها لا '
+                           'مضمونة. إن فاتتك تعزيزات Robin للفريق كله أو دروع Aventurine فهذه '
+                           'فرصتك الثانية، لكن وازنها مع Ellen، لأن Jade المنفقة مرتين لا تُنفق من '
+                           'جديد.'),
+                          ('p',
+                           'تستمر القصة بمهمة Trailblaze بعنوان «Planarcadia — Traveler from the '
+                           'Film Reel» ومهمة Continuance بعنوان «Planarcadia Reverie»، مع فتح '
+                           'منطقة ASC Center الجديدة. توقّع أن يشكّل موضوع شريط الفيلم الألغاز '
+                           'والأعداء والمشاهد، وأنهِ المهمة مبكرًا: فتقدم القصة يفتح عادة المشاركة '
+                           'في الفعاليات ونقاط الجمع، والمكافآت المجانية أسهل جمعًا عندما لا يكون '
+                           'شيء مقفلًا خلف فصل غير منتهٍ.'),
+                          ('h2', 'الفعاليات: Gift of Odyssey ودفاع Bangboo والمكافآت المضاعفة'),
+                          ('p',
+                           'تقويم الفعاليات مزدحم. «Gift of Odyssey» حدث تسجيل دخول لسبعة أيام '
+                           'يستمر حتى 31 January ويمنح 10 تذاكر Star Rail Special Pass إضافة إلى '
+                           'الحيوان الأليف Eous. و«‘En-nah’ Arcadia Symphony» حدث بأسلوب الدفاع عن '
+                           'الأبراج بشخصيات Bangboo ومن مكافآته قبعة Sharkboo. ويضيف «Containment '
+                           'Starts With a Roll» حدث نرد من 13 January، بينما يتيح «Ready to Move '
+                           'Out» من 20 January جمع مواد الإصدار 5.0 مبكرًا مع منح 120 Trailblaze '
+                           'Power يوميًا. ويعود Planar Fissure بمكافآت مضاعفة، وهو أفضل وقت لجمع '
+                           'Planar Ornaments بكفاءة.'),
+                          ('p',
+                           'روتين أسبوعي بسيط يبقي كل شيء تحت السيطرة: سجّل دخولك يوميًا من أجل '
+                           'Gift of Odyssey وAstra Yao، وأنهِ القصة في الأسبوع الأول، وأنفق '
+                           'Trailblaze Power على مواد Ellen أو Astra Yao، واحفظ أيام المكافآت '
+                           'المضاعفة للحلي. وبينما تعمل التنزيلات والتحديثات، يمكنك أيضًا لعب '
+                           'ألعاب أونلاين مجانية فورًا في متصفحك على GoPlayNova، منها '
+                           '{game:crystal-kingdoms|Crystal Kingdoms} لاستراتيجية الخيال '
+                           'و{game:monster-survivors|Monster Survivors} لحركة ساحات سريعة '
+                           'و{game:nova-fleet-command|Nova Fleet Command} لمعارك سفن النجوم، '
+                           'والمزيد في {articles|أحدث مقالات الألعاب}.'),
+                          ('h2',
+                           'تشويق الإصدار 5.0: Starlit Promenade وشخصية خمس نجوم مجانية أخرى'),
+                          ('p',
+                           'بدأت HoYoverse تشوّق لما هو قادم. فوفق Developer Radio في 11 December، '
+                           'سيضيف الإصدار 5.0 متجر «Starlit Promenade» ورموز Character Exchange '
+                           'Tokens يمكن استبدالها بشخصية 5 نجوم مجانية. لم يُطلق ذلك النظام بعد، '
+                           'فلا تخطط لعملتك حول أسعار رموز دقيقة، لكن الاتجاه واضح: اللعبة تصبح '
+                           'أكثر سخاءً مع اللاعبين على المدى الطويل، وادخار بعض العملة للإصدار 5.0 '
+                           'معقول إن لم تغرك Ellen.'),
+                          ('p',
+                           'حكمنا: الإصدار 4.8 تحديث لا بد من لعبه. فشخصية دعم محدودة مجانية ذات '
+                           'خمس نجوم، ومهاجمة تعاون محبوبة، وعشر تذاكر مجانية، و600 Jade تعويضًا، '
+                           'وخمسة أسابيع من الفعاليات، تجعله ألطف نقطة دخول قدمتها Honkai: Star '
+                           'Rail منذ زمن طويل. احصل على Astra Yao واستمتع بـPlanarcadia واسحب بخطة '
+                           'لا باندفاع.'),
+                          ('h2', 'الأسئلة الشائعة'),
+                          ('h3', 'متى أُطلق تحديث Honkai: Star Rail 4.8؟'),
+                          ('p',
+                           'أُطلق الإصدار 4.8 «Traveler from the Film Reel» في 23 December 2026 '
+                           'بعد الصيانة، ويستمر حتى 1 February 2027 الساعة 06:00 بتوقيت UTC+8.'),
+                          ('h3', 'كيف أحصل على Astra Yao مجانًا؟'),
+                          ('p',
+                           'ابلغ Trailblaze Level 3 وأكمل حدث تسجيل الدخول «Intersecting Melodies» '
+                           'في أي وقت من تحديث 4.8 حتى نهاية الإصدار 5.0. ستحصل على Astra Yao '
+                           'ومواد لرفعها إلى المستوى 60.'),
+                          ('h3', 'كم تستمر بانرات Ellen وAstra Yao؟'),
+                          ('p',
+                           'يستمر البانران المحدودان طوال الإصدار حتى 1 February 2027 الساعة 03:59 '
+                           'بتوقيت UTC+8، مع سلاحيهما المميزين «No Shifts on Rainy Days» و«Shine '
+                           'Bright Like Her».'),
+                          ('h3', 'ما المكافآت المجانية في الإصدار 4.8؟'),
+                          ('p',
+                           'Astra Yao مجانًا، و10 تذاكر Star Rail Special Pass والحيوان الأليف '
+                           'Eous من Gift of Odyssey، و300 Jade صيانة و300 Jade تعويض أخطاء، '
+                           'ومكافآت فعاليات، و120 Trailblaze Power يوميًا خلال Ready to Move Out '
+                           'من 20 January.')],
+                 'excerpt': 'أُطلق إصدار Honkai: Star Rail 4.8 في 23 December 2026 مع تعاون '
+                            'Zenless Zone Zero: Astra Yao ذات الخمس نجوم مجانًا وبانر Ellen وعشر '
+                            'تذاكر مجانية وفعاليات حتى 1 February 2027. إليك الدليل الكامل.',
+                 'seo_desc': 'صدر Honkai: Star Rail 4.8 في 23 December 2026: حدث Astra Yao مجانًا '
+                             'وبانر Ellen حتى 1 February 2027 وتذاكر Gift of Odyssey والإعادات '
+                             'والفعاليات، إضافة إلى ألعاب أونلاين مجانية تلعبها الآن.',
+                 'seo_title': 'دليل Honkai: Star Rail 4.8 في Dec 2026: Astra Yao مجانًا وبانر '
+                              'Ellen | أخبار ألعاب أونلاين مجانية',
+                 'title': 'تحديث Honkai: Star Rail 4.8 صدر: Astra Yao مجانًا وتعاون Ellen وكل '
+                          'الفعاليات حتى February 2027'},
+          'en': {'body': [('p',
+                           'Honkai: Star Rail Version 4.8, “Traveler from the Film Reel”, launched '
+                           'on 23 December 2026 and it is one of the most generous updates '
+                           'HoYoverse has ever shipped. The headline is a full collaboration with '
+                           'Zenless Zone Zero: Ellen and Astra Yao arrive as limited 5-star '
+                           'characters, and Astra Yao is completely free through a login event. '
+                           'Add a new Trailblaze Mission in Planarcadia, the ASC Center area, ten '
+                           'free Special Passes, 600 Stellar Jade in compensation and a calendar '
+                           'of events running into February 2027, and Version 4.8 becomes the '
+                           'perfect moment for new and returning Trailblazers to board the Astral '
+                           'Express. If you love free online games with anime heroes, turn-based '
+                           'strategy and collecting powerful characters, this guide explains '
+                           'everything: dates, banners, how to claim free Astra Yao, what Ellen '
+                           'does, and which events you must not miss.'),
+                          ('h2',
+                           'Honkai: Star Rail 4.8 release date and how long the version lasts'),
+                          ('p',
+                           'Version 4.8 went live on 23 December 2026 after roughly five hours of '
+                           'maintenance that began at 06:00 UTC+8, and it runs until 1 February '
+                           '2027 at 06:00 UTC+8. That is an unusually long version, which is good '
+                           'news: you have more than five weeks to finish the story, farm '
+                           'materials and decide where your Stellar Jade goes. Pre-installation '
+                           'opened on 21 December, with reported downloads of about 4.24 GB on PC '
+                           'and 2.93 GB on mobile, so check your storage before updating. The game '
+                           'remains available on PC, PlayStation 5, iOS and Android, although '
+                           'reports indicate iOS 15.0 or later is now required, so older iPhones '
+                           'should verify compatibility in the App Store first.'),
+                          ('p',
+                           'HoYoverse also sent compensation mail: 300 Stellar Jade for the '
+                           'maintenance and another 300 Stellar Jade for bug fixes, for players at '
+                           'Trailblaze Level 4 or above before maintenance, with the '
+                           'bug-compensation mail claimable until 22 January 2027. Log in early, '
+                           'claim both mails before they expire, and spend the free currency '
+                           'wisely. Six hundred Jade will not guarantee a 5-star, but combined '
+                           'with the event rewards below it moves every account meaningfully '
+                           'closer to pity.'),
+                          ('h2',
+                           'Free Astra Yao: how to claim the 5-star Quantum Harmony character'),
+                          ('p',
+                           'The biggest gift of Version 4.8 is Astra Yao herself. The '
+                           '“Intersecting Melodies” login event gives every player at Trailblaze '
+                           'Level 3 or above a free copy of this 5-star Quantum character on the '
+                           'Harmony path, available from the 4.8 update until the end of Version '
+                           '5.0. She even arrives with enough materials to raise her to level 60, '
+                           'so she is usable immediately rather than sitting in your roster '
+                           'waiting for weeks of farming. Only her Eidolons require pulling on her '
+                           'limited warp, and for most players the free E0 copy is already '
+                           'excellent.'),
+                          ('p',
+                           'Astra Yao is a support built around Basic ATK teams: she raises the '
+                           "whole team's ATK and Basic ATK damage, adds extra damage to allies' "
+                           'Basic ATKs and makes enemies take more damage. That kit is '
+                           'deliberately designed to pair with Ellen, but it also lifts older '
+                           'Basic-ATK-focused damage dealers, which makes her one of the most '
+                           'future-proof free characters the game has offered. New players should '
+                           'claim her on day one, complete the short login steps, and build her '
+                           'with speed and energy regeneration so her buffs never drop.'),
+                          ('h2', 'Ellen banner: the Ice Destruction shark maid and her Light Cone'),
+                          ('p',
+                           'Ellen crosses over from Zenless Zone Zero as a 5-star Ice character on '
+                           'the Destruction path. She is an Enhanced Basic ATK damage dealer who '
+                           'summons Sharkboo to fight beside her, and when she shares a team with '
+                           'Astra Yao the two unlock a special Chain Attack through their shared '
+                           '“Zoned In on Zero” talent. Both limited warps run for the whole '
+                           'version, until 1 February 2027 at 03:59 UTC+8, so there is no Phase 1 '
+                           'rush: you can wait for reviews, test the trial stages and pull only '
+                           'when you are sure.'),
+                          ('p',
+                           'Their signature Light Cones are “No Shifts on Rainy Days” for Ellen '
+                           'and “Shine Bright Like Her” for Astra Yao. As always, characters '
+                           'usually matter more than Light Cones for free-to-play accounts, '
+                           'especially because Astra Yao is free: a sensible plan is to secure '
+                           'Ellen first if you love her gameplay, then consider her Light Cone '
+                           'only with leftover Jade. The 4-star rate-up characters on the banners '
+                           'are Natasha, Pela and Hanya, all useful supports, so even unlucky '
+                           'pulls build a stronger roster.'),
+                          ('h2', 'Reruns, story and the new ASC Center area'),
+                          ('p',
+                           'Version 4.8 also brings reruns. Robin • Summeretto returns in Phase 1 '
+                           'until 13 January 2027 at 11:59 server time, while Aventurine • '
+                           'Waveflair is reported for Phase 2 from about 13 January to 1 February, '
+                           'although that second phase was wiki-listed rather than officially '
+                           'confirmed when this guide was written, so treat those dates as '
+                           "reported, not guaranteed. If you missed Robin's team-wide buffs or "
+                           "Aventurine's shields, this version is your second chance, but weigh "
+                           'them against Ellen, because Jade spent twice cannot be spent again.'),
+                          ('p',
+                           'The story continues with the Trailblaze Mission “Planarcadia — '
+                           'Traveler from the Film Reel” and the Continuance mission “Planarcadia '
+                           'Reverie”, opening the new ASC Center area. Expect the film-reel theme '
+                           'to shape puzzles, enemies and cutscenes, and finish the mission early: '
+                           'story progress usually unlocks event participation and farming nodes, '
+                           'and the free rewards are easier to collect when nothing is locked '
+                           'behind an unfinished chapter.'),
+                          ('h2', 'Events: Gift of Odyssey, Bangboo tower defence and double drops'),
+                          ('p',
+                           'The event calendar is stacked. “Gift of Odyssey” is a seven-day login '
+                           'event running until 31 January that grants 10 Star Rail Special Passes '
+                           'plus the pet Eous. “‘En-nah’ Arcadia Symphony” is a Bangboo '
+                           'tower-defence-style event with Sharkboo headwear among its rewards. '
+                           '“Containment Starts With a Roll” adds a dice event from 13 January, '
+                           'and “Ready to Move Out” from 20 January lets you pre-farm early '
+                           'Version 5.0 materials while granting 120 Trailblaze Power per day. '
+                           'Planar Fissure returns with double drops, the best time to farm Planar '
+                           'Ornaments efficiently.'),
+                          ('p',
+                           'A simple weekly routine keeps everything under control: log in daily '
+                           'for Gift of Odyssey and Astra Yao, clear the story in the first week, '
+                           'spend Trailblaze Power on Ellen or Astra Yao materials, and save '
+                           'double-drop days for ornaments. While downloads and updates run, you '
+                           'can also play free online games instantly in your browser on '
+                           'GoPlayNova, including {game:crystal-kingdoms|Crystal Kingdoms} for '
+                           'fantasy strategy, {game:monster-survivors|Monster Survivors} for fast '
+                           'arena action and {game:nova-fleet-command|Nova Fleet Command} for '
+                           'starship battles, with more in our {articles|latest gaming articles}.'),
+                          ('h2', 'Version 5.0 teaser: Starlit Promenade and another free 5-star'),
+                          ('p',
+                           'HoYoverse is already teasing what comes next. According to the '
+                           'Developer Radio of 11 December, Version 5.0 will add the “Starlit '
+                           'Promenade” store and Character Exchange Tokens that can be exchanged '
+                           'for a free 5-star character. That system is not launched yet, so do '
+                           'not plan your Jade around exact token prices, but the direction is '
+                           'clear: the game is becoming more generous to long-term players, and '
+                           'hoarding some currency for 5.0 is reasonable if Ellen does not tempt '
+                           'you.'),
+                          ('p',
+                           'Our verdict: Version 4.8 is a must-play update. A free limited 5-star '
+                           'support, a beloved crossover damage dealer, ten free passes, 600 '
+                           'compensation Jade and five weeks of events make it the friendliest '
+                           'entry point Honkai: Star Rail has offered in a long time. Claim Astra '
+                           'Yao, enjoy Planarcadia, and pull with a plan rather than on impulse.'),
+                          ('h2', 'Frequently asked questions'),
+                          ('h3', 'When did Honkai: Star Rail Version 4.8 launch?'),
+                          ('p',
+                           'Version 4.8 “Traveler from the Film Reel” launched on 23 December 2026 '
+                           'after maintenance, and it runs until 1 February 2027 at 06:00 UTC+8.'),
+                          ('h3', 'How do I get Astra Yao for free?'),
+                          ('p',
+                           'Reach Trailblaze Level 3 and complete the “Intersecting Melodies” '
+                           'login event any time from the 4.8 update until the end of Version 5.0. '
+                           'You receive Astra Yao plus materials to raise her to level 60.'),
+                          ('h3', 'How long are the Ellen and Astra Yao banners available?'),
+                          ('p',
+                           'Both limited warps run for the whole version, until 1 February 2027 at '
+                           '03:59 UTC+8, together with their signature Light Cones “No Shifts on '
+                           'Rainy Days” and “Shine Bright Like Her”.'),
+                          ('h3', 'What free rewards does Version 4.8 give?'),
+                          ('p',
+                           'Free Astra Yao, 10 Star Rail Special Passes and the pet Eous from Gift '
+                           'of Odyssey, 300 maintenance Jade plus 300 bug-compensation Jade, event '
+                           'rewards, and 120 Trailblaze Power per day during Ready to Move Out '
+                           'from 20 January.')],
+                 'excerpt': 'Honkai: Star Rail Version 4.8 launched on 23 December 2026 with the '
+                            'Zenless Zone Zero crossover: free 5-star Astra Yao, Ellen banner, 10 '
+                            'free passes and events until 1 February 2027. Here is the complete '
+                            'guide.',
+                 'seo_desc': 'Honkai: Star Rail 4.8 launched 23 December 2026: free Astra Yao '
+                             'login event, Ellen Ice banner until 1 February 2027, Gift of Odyssey '
+                             'passes, reruns and events explained, plus free online games to play '
+                             'now.',
+                 'seo_title': 'Honkai: Star Rail 4.8 Guide Dec 2026: Free Astra Yao, Ellen Banner '
+                              '| Free Online Games News',
+                 'title': 'Honkai: Star Rail 4.8 Is Live: Free Astra Yao, Ellen Crossover and '
+                          'Every Event Until February 2027'},
+          'es': {'body': [('p',
+                           'La versión 4.8 de Honkai: Star Rail, «Traveler from the Film Reel», se '
+                           'lanzó el 23 de diciembre de 2026 y es una de las actualizaciones más '
+                           'generosas que HoYoverse ha publicado. El titular es una colaboración '
+                           'completa con Zenless Zone Zero: Ellen y Astra Yao llegan como '
+                           'personajes limitados de 5 estrellas, y Astra Yao es totalmente '
+                           'gratuita mediante un evento de inicio de sesión. Suma una nueva misión '
+                           'de Trazacaminos en Planarcadia, la zona ASC Center, diez pases '
+                           'especiales gratis, 600 Jade estelar de compensación y un calendario de '
+                           'eventos hasta febrero de 2027, y la versión 4.8 se convierte en el '
+                           'momento perfecto para subir al Expreso Astral. Si te gustan los juegos '
+                           'gratis online con héroes de anime, estrategia por turnos y coleccionar '
+                           'personajes poderosos, esta guía lo explica todo: fechas, banners, cómo '
+                           'reclamar a Astra Yao gratis, qué hace Ellen y qué eventos no debes '
+                           'perderte.'),
+                          ('h2',
+                           'Fecha de lanzamiento de Honkai: Star Rail 4.8 y duración de la '
+                           'versión'),
+                          ('p',
+                           'La versión 4.8 salió el 23 de diciembre de 2026 tras unas cinco horas '
+                           'de mantenimiento desde las 06:00 UTC+8, y dura hasta el 1 de febrero '
+                           'de 2027 a las 06:00 UTC+8. Es una versión inusualmente larga, y eso es '
+                           'una buena noticia: más de cinco semanas para terminar la historia, '
+                           'farmear materiales y decidir tu Jade estelar. La preinstalación abrió '
+                           'el 21 de diciembre, con descargas reportadas de unos 4,24 GB en PC y '
+                           '2,93 GB en móvil, así que revisa tu almacenamiento antes de '
+                           'actualizar. El juego sigue en PC, PlayStation 5, iOS y Android, aunque '
+                           'los reportes indican que ahora se requiere iOS 15.0 o posterior.'),
+                          ('p',
+                           'HoYoverse también envió correo de compensación: 300 de Jade estelar '
+                           'por el mantenimiento y otros 300 por correcciones de errores, para '
+                           'jugadores con nivel de Trazacaminos 4 o superior antes del '
+                           'mantenimiento, con el correo de errores reclamable hasta el 22 de '
+                           'enero de 2027. Entra pronto, reclama ambos correos antes de que '
+                           'caduquen y gasta la moneda gratuita con cabeza. Seiscientos de Jade no '
+                           'garantizan un 5 estrellas, pero con las recompensas de eventos cada '
+                           'cuenta avanza mucho hacia la garantía.'),
+                          ('h2',
+                           'Astra Yao gratis: cómo reclamar al personaje Cuántico Armonía de 5 '
+                           'estrellas'),
+                          ('p',
+                           'El mayor regalo de la versión 4.8 es la propia Astra Yao. El evento de '
+                           'inicio de sesión «Intersecting Melodies» da a todo jugador con nivel '
+                           'de Trazacaminos 3 o superior una copia gratuita de este personaje '
+                           'Cuántico de 5 estrellas de la vía de la Armonía, desde la '
+                           'actualización 4.8 hasta el final de la versión 5.0. Incluso llega con '
+                           'materiales suficientes para subirla al nivel 60, lista para usar de '
+                           'inmediato sin semanas de farmeo. Solo sus Eidolones requieren tirar en '
+                           'su banner limitado, y para la mayoría la copia gratuita ya es '
+                           'excelente.'),
+                          ('p',
+                           'Astra Yao es un apoyo pensado para equipos de ataque básico: sube el '
+                           'ATQ de todo el equipo y el daño de ataque básico, añade daño extra a '
+                           'los ataques básicos de los aliados y hace que los enemigos reciban más '
+                           'daño. Su kit está diseñado para Ellen, pero también potencia a '
+                           'atacantes antiguos centrados en el ataque básico, lo que la convierte '
+                           'en uno de los personajes gratuitos más duraderos del juego. Los '
+                           'jugadores nuevos deben reclamarla el primer día y equiparla con '
+                           'velocidad y regeneración de energía para que sus mejoras nunca '
+                           'caigan.'),
+                          ('h2',
+                           'Banner de Ellen: la maid tiburón de Hielo Destrucción y su Cono de '
+                           'luz'),
+                          ('p',
+                           'Ellen cruza desde Zenless Zone Zero como personaje de Hielo de 5 '
+                           'estrellas de la vía de la Destrucción. Es una atacante de ataque '
+                           'básico potenciado que invoca a Sharkboo a su lado, y cuando comparte '
+                           'equipo con Astra Yao desbloquean un ataque en cadena especial gracias '
+                           'a su talento compartido «Zoned In on Zero». Ambos banners limitados '
+                           'duran toda la versión, hasta el 1 de febrero de 2027 a las 03:59 '
+                           'UTC+8: sin prisa de fase 1, puedes esperar reseñas y probar las etapas '
+                           'de prueba antes de tirar.'),
+                          ('p',
+                           'Sus Conos de luz insignia son «No Shifts on Rainy Days» para Ellen y '
+                           '«Shine Bright Like Her» para Astra Yao. Como siempre, los personajes '
+                           'importan más que los Conos para las cuentas gratuitas, sobre todo '
+                           'porque Astra Yao es gratis: asegura primero a Ellen si te gusta su '
+                           'jugabilidad y considera su Cono solo con el Jade sobrante. Los '
+                           'personajes de 4 estrellas con tasa aumentada son Natasha, Pela y '
+                           'Hanya, apoyos útiles: incluso las tiradas sin suerte fortalecen tu '
+                           'plantilla.'),
+                          ('h2', 'Reediciones, historia y la nueva zona ASC Center'),
+                          ('p',
+                           'La versión 4.8 también trae reediciones. Robin • Summeretto vuelve en '
+                           'la fase 1 hasta el 13 de enero de 2027 a las 11:59 hora del servidor, '
+                           'mientras que Aventurine • Waveflair se reporta para la fase 2, de '
+                           'alrededor del 13 de enero al 1 de febrero, aunque esa segunda fase '
+                           'estaba en la wiki y no confirmada oficialmente al escribir esta guía: '
+                           'trata esas fechas como reportadas, no garantizadas. Si te perdiste las '
+                           'mejoras de equipo de Robin o los escudos de Aventurine, es tu segunda '
+                           'oportunidad, pero sopésalos frente a Ellen.'),
+                          ('p',
+                           'La historia continúa con la misión de Trazacaminos «Planarcadia — '
+                           'Traveler from the Film Reel» y la misión de continuación «Planarcadia '
+                           'Reverie», abriendo la nueva zona ASC Center. El tema del rollo de '
+                           'película marcará puzles, enemigos y cinemáticas. Termina la misión '
+                           'pronto: el progreso suele desbloquear eventos y zonas de farmeo, y las '
+                           'recompensas gratuitas son más fáciles de recoger cuando nada está '
+                           'bloqueado tras un capítulo sin terminar.'),
+                          ('h2',
+                           'Eventos: Gift of Odyssey, defensa de torres Bangboo y botín doble'),
+                          ('p',
+                           'El calendario está cargado. «Gift of Odyssey» es un evento de inicio '
+                           'de sesión de siete días hasta el 31 de enero con 10 pases especiales '
+                           'Star Rail y la mascota Eous. «‘En-nah’ Arcadia Symphony» es un evento '
+                           'estilo defensa de torres con Bangboos, con un gorro Sharkboo entre sus '
+                           'recompensas. «Containment Starts With a Roll» añade un evento de dados '
+                           'desde el 13 de enero, y «Ready to Move Out», desde el 20 de enero, '
+                           'permite pre-farmear materiales de la versión 5.0 con 120 de Poder de '
+                           'Trazacaminos al día. Planar Fissure vuelve con botín doble, el mejor '
+                           'momento para farmear Ornamentos Planares.'),
+                          ('p',
+                           'Una rutina semanal sencilla basta: entra a diario por Gift of Odyssey '
+                           'y Astra Yao, termina la historia en la primera semana, gasta el Poder '
+                           'en materiales de Ellen o Astra Yao y guarda los días de botín doble '
+                           'para ornamentos. Mientras se descargan las actualizaciones, juega '
+                           'también a juegos gratis online al instante en tu navegador en '
+                           'GoPlayNova, como {game:crystal-kingdoms|Crystal Kingdoms} de '
+                           'estrategia fantástica, {game:monster-survivors|Monster Survivors} de '
+                           'acción rápida en arena y {game:nova-fleet-command|Nova Fleet Command} '
+                           'de batallas de naves, con más en nuestros {articles|últimos artículos '
+                           'de juegos}.'),
+                          ('h2',
+                           'Adelanto de la versión 5.0: Starlit Promenade y otro 5 estrellas '
+                           'gratis'),
+                          ('p',
+                           'HoYoverse ya anticipa lo siguiente. Según el Developer Radio del 11 de '
+                           'diciembre, la versión 5.0 añadirá la tienda «Starlit Promenade» y '
+                           'fichas de intercambio de personaje canjeables por un personaje de 5 '
+                           'estrellas gratis. Ese sistema aún no se ha lanzado, así que no '
+                           'planifiques tu Jade con precios exactos, pero la dirección es clara: '
+                           'el juego se vuelve más generoso con los jugadores fieles, y guardar '
+                           'algo de moneda para la 5.0 es razonable si Ellen no te tienta.'),
+                          ('p',
+                           'Nuestro veredicto: la versión 4.8 es una actualización imprescindible. '
+                           'Un apoyo limitado de 5 estrellas gratis, una atacante de colaboración '
+                           'querida, diez pases gratis, 600 de Jade de compensación y cinco '
+                           'semanas de eventos la convierten en el punto de entrada más amable de '
+                           'Honkai: Star Rail en mucho tiempo. Reclama a Astra Yao, disfruta '
+                           'Planarcadia y tira con un plan, no por impulso.'),
+                          ('h2', 'Preguntas frecuentes'),
+                          ('h3', '¿Cuándo se lanzó la versión 4.8 de Honkai: Star Rail?'),
+                          ('p',
+                           'La versión 4.8 «Traveler from the Film Reel» se lanzó el 23 de '
+                           'diciembre de 2026 tras el mantenimiento, y dura hasta el 1 de febrero '
+                           'de 2027 a las 06:00 UTC+8.'),
+                          ('h3', '¿Cómo consigo a Astra Yao gratis?'),
+                          ('p',
+                           'Alcanza el nivel de Trazacaminos 3 y completa el evento de inicio de '
+                           'sesión «Intersecting Melodies» entre la actualización 4.8 y el final '
+                           'de la versión 5.0. Recibes a Astra Yao y materiales para el nivel 60.'),
+                          ('h3', '¿Cuánto duran los banners de Ellen y Astra Yao?'),
+                          ('p',
+                           'Ambos banners limitados duran toda la versión, hasta el 1 de febrero '
+                           'de 2027 a las 03:59 UTC+8, con sus Conos insignia «No Shifts on Rainy '
+                           'Days» y «Shine Bright Like Her».'),
+                          ('h3', '¿Qué recompensas gratuitas da la versión 4.8?'),
+                          ('p',
+                           'Astra Yao gratis, 10 pases especiales y la mascota Eous de Gift of '
+                           'Odyssey, 300 de Jade de mantenimiento más 300 de compensación de '
+                           'errores, recompensas de eventos y 120 de Poder de Trazacaminos al día '
+                           'durante Ready to Move Out desde el 20 de enero.')],
+                 'excerpt': 'La versión 4.8 de Honkai: Star Rail se lanzó el 23 de diciembre de '
+                            '2026 con el crossover de Zenless Zone Zero: Astra Yao de 5 estrellas '
+                            'gratis, banner de Ellen, 10 pases gratis y eventos hasta el 1 de '
+                            'febrero de 2027. Aquí está la guía completa.',
+                 'seo_desc': 'Honkai: Star Rail 4.8 se lanzó el 23 de diciembre de 2026: Astra Yao '
+                             'gratis, banner de Ellen Hielo hasta el 1 de febrero de 2027, pases '
+                             'Gift of Odyssey, reediciones y eventos, además de juegos gratis '
+                             'online.',
+                 'seo_title': 'Guía Honkai: Star Rail 4.8 dic. 2026: Astra Yao gratis, banner de '
+                              'Ellen | Noticias de juegos gratis online',
+                 'title': 'Honkai: Star Rail 4.8 ya está aquí: Astra Yao gratis, crossover de '
+                          'Ellen y todos los eventos hasta febrero de 2027'},
+          'fr': {'body': [('p',
+                           'La version 4.8 de Honkai: Star Rail, « Traveler from the Film Reel », '
+                           "est sortie le 23 décembre 2026 et c'est l'une des mises à jour les "
+                           'plus généreuses jamais publiées par HoYoverse. Le titre principal : '
+                           'une collaboration complète avec Zenless Zone Zero. Ellen et Astra Yao '
+                           'arrivent comme personnages limités 5 étoiles, et Astra Yao est '
+                           'entièrement gratuite via un événement de connexion. Ajoutez une '
+                           'nouvelle mission de Pionnier à Planarcadia, la zone ASC Center, dix '
+                           'Pass spéciaux gratuits, 600 Jades stellaires de compensation et un '
+                           "calendrier d'événements jusqu'en février 2027 : la version 4.8 est le "
+                           "moment parfait pour monter à bord de l'Express astral. Si vous aimez "
+                           "les jeux en ligne gratuits avec des héros d'anime, de la stratégie au "
+                           'tour par tour et la collection de personnages puissants, ce guide '
+                           "explique tout : dates, bannières, Astra Yao gratuite, le rôle d'Ellen "
+                           'et les événements à ne pas manquer.'),
+                          ('h2', 'Date de sortie de Honkai: Star Rail 4.8 et durée de la version'),
+                          ('p',
+                           'La version 4.8 est sortie le 23 décembre 2026 après environ cinq '
+                           "heures de maintenance commencées à 06h00 UTC+8, et elle dure jusqu'au "
+                           "1er février 2027 à 06h00 UTC+8. C'est une version inhabituellement "
+                           "longue, et c'est une bonne nouvelle : plus de cinq semaines pour finir "
+                           "l'histoire, farmer les matériaux et décider de vos Jades stellaires. "
+                           'La pré-installation a ouvert le 21 décembre, avec des téléchargements '
+                           "rapportés d'environ 4,24 Go sur PC et 2,93 Go sur mobile : vérifiez "
+                           'votre espace avant de mettre à jour. Le jeu reste disponible sur PC, '
+                           "PlayStation 5, iOS et Android, même si des rapports indiquent qu'iOS "
+                           '15.0 ou plus récent est désormais requis.'),
+                          ('p',
+                           'HoYoverse a aussi envoyé des courriers de compensation : 300 Jades '
+                           'stellaires pour la maintenance et 300 autres pour les corrections de '
+                           'bugs, pour les joueurs au niveau de Pionnier 4 ou plus avant la '
+                           "maintenance, le courrier de bugs étant réclamable jusqu'au 22 janvier "
+                           '2027. Connectez-vous tôt, réclamez les deux courriers avant leur '
+                           'expiration et dépensez la monnaie gratuite avec sagesse. Six cents '
+                           'Jades ne garantissent pas un 5 étoiles, mais avec les récompenses '
+                           'ci-dessous, chaque compte avance nettement vers la garantie.'),
+                          ('h2',
+                           'Astra Yao gratuite : comment obtenir le personnage Quantique Harmonie '
+                           '5 étoiles'),
+                          ('p',
+                           "Le plus beau cadeau de la version 4.8, c'est Astra Yao elle-même. "
+                           "L'événement de connexion « Intersecting Melodies » donne à tout joueur "
+                           'au niveau de Pionnier 3 ou plus une copie gratuite de ce personnage 5 '
+                           "étoiles Quantique de la voie de l'Harmonie, de la mise à jour 4.8 "
+                           "jusqu'à la fin de la version 5.0. Elle arrive même avec assez de "
+                           'matériaux pour atteindre le niveau 60 : utilisable immédiatement, sans '
+                           'semaines de farm. Seuls ses Eidolons exigent de tirer sur sa bannière '
+                           'limitée, et pour la plupart des joueurs la copie gratuite est déjà '
+                           'excellente.'),
+                          ('p',
+                           "Astra Yao est un soutien pensé pour les équipes d'attaque de base : "
+                           "elle augmente l'ATQ de toute l'équipe et les dégâts d'attaque de base, "
+                           'ajoute des dégâts supplémentaires aux attaques de base des alliés et '
+                           'fait subir plus de dégâts aux ennemis. Son kit est conçu pour Ellen, '
+                           "mais il renforce aussi d'anciens attaquants centrés sur l'attaque de "
+                           "base, ce qui en fait l'un des personnages gratuits les plus durables "
+                           'du jeu. Les nouveaux joueurs doivent la réclamer dès le premier jour '
+                           "et la construire avec de la vitesse et de la régénération d'énergie "
+                           'pour que ses bonus ne tombent jamais.'),
+                          ('h2',
+                           'Bannière Ellen : la maid-requin Glace Destruction et son Cône de '
+                           'lumière'),
+                          ('p',
+                           'Ellen arrive de Zenless Zone Zero comme personnage 5 étoiles Glace de '
+                           "la voie de la Destruction. C'est une attaquante à attaque de base "
+                           "renforcée qui invoque Sharkboo à ses côtés, et lorsqu'elle partage une "
+                           'équipe avec Astra Yao, les deux débloquent une attaque en chaîne '
+                           'spéciale grâce à leur talent commun « Zoned In on Zero ». Les deux '
+                           "bannières limitées durent toute la version, jusqu'au 1er février 2027 "
+                           'à 03h59 UTC+8 : aucune urgence de phase 1, vous pouvez attendre les '
+                           'avis et tester les essais avant de tirer.'),
+                          ('p',
+                           'Leurs Cônes de lumière signature sont « No Shifts on Rainy Days » pour '
+                           'Ellen et « Shine Bright Like Her » pour Astra Yao. Comme toujours, les '
+                           'personnages comptent plus que les Cônes pour les comptes gratuits, '
+                           "surtout qu'Astra Yao est offerte : assurez d'abord Ellen si son "
+                           'gameplay vous plaît, puis envisagez son Cône seulement avec les Jades '
+                           'restantes. Les personnages 4 étoiles en vedette sont Natasha, Pela et '
+                           'Hanya, des soutiens utiles : même les tirages malchanceux renforcent '
+                           'votre roster.'),
+                          ('h2', 'Retours de bannières, histoire et nouvelle zone ASC Center'),
+                          ('p',
+                           'La version 4.8 apporte aussi des retours. Robin • Summeretto revient '
+                           "en phase 1 jusqu'au 13 janvier 2027 à 11h59, heure du serveur, tandis "
+                           "qu'Aventurine • Waveflair est rapporté en phase 2 d'environ le 13 "
+                           'janvier au 1er février, cette seconde phase étant listée sur le wiki '
+                           "plutôt que confirmée officiellement au moment d'écrire ce guide : "
+                           'considérez ces dates comme rapportées, non garanties. Si vous avez '
+                           "manqué les bonus d'équipe de Robin ou les boucliers d'Aventurine, "
+                           "c'est votre seconde chance, mais pesez-les face à Ellen."),
+                          ('p',
+                           "L'histoire continue avec la mission de Pionnier « Planarcadia — "
+                           'Traveler from the Film Reel » et la mission de continuation « '
+                           'Planarcadia Reverie », ouvrant la nouvelle zone ASC Center. Le thème '
+                           'de la pellicule de film façonnera énigmes, ennemis et cinématiques. '
+                           'Terminez la mission tôt : la progression débloque en général les '
+                           'événements et les zones de farm, et les récompenses gratuites sont '
+                           "plus faciles à collecter quand rien n'est verrouillé derrière un "
+                           'chapitre inachevé.'),
+                          ('h2',
+                           'Événements : Gift of Odyssey, tower defense Bangboo et doubles butins'),
+                          ('p',
+                           'Le calendrier est chargé. « Gift of Odyssey » est un événement de '
+                           "connexion de sept jours jusqu'au 31 janvier, offrant 10 Pass spéciaux "
+                           'Star Rail et le familier Eous. « ‘En-nah’ Arcadia Symphony » est un '
+                           'événement de tower defense avec des Bangbous, avec un couvre-chef '
+                           'Sharkboo parmi les récompenses. « Containment Starts With a Roll » '
+                           'ajoute un événement de dés dès le 13 janvier, et « Ready to Move Out '
+                           '», dès le 20 janvier, permet de pré-farmer les matériaux de la version '
+                           '5.0 avec 120 Puissances de Pionnier par jour. Planar Fissure revient '
+                           'avec des doubles butins, le meilleur moment pour farmer les Ornements '
+                           'planaires.'),
+                          ('p',
+                           'Une routine hebdomadaire simple suffit : connexion quotidienne pour '
+                           'Gift of Odyssey et Astra Yao, histoire terminée la première semaine, '
+                           "Puissance dépensée sur les matériaux d'Ellen ou d'Astra Yao, et jours "
+                           'de double butin réservés aux ornements. Pendant les téléchargements, '
+                           'jouez aussi à des jeux en ligne gratuits instantanément dans votre '
+                           'navigateur sur GoPlayNova, comme {game:crystal-kingdoms|Crystal '
+                           'Kingdoms} pour la stratégie fantasy, {game:monster-survivors|Monster '
+                           "Survivors} pour l'action d'arène rapide et "
+                           '{game:nova-fleet-command|Nova Fleet Command} pour les batailles de '
+                           'vaisseaux, avec davantage dans nos {articles|derniers articles de '
+                           'jeux}.'),
+                          ('h2',
+                           'Teaser de la version 5.0 : Starlit Promenade et un autre 5 étoiles '
+                           'gratuit'),
+                          ('p',
+                           'HoYoverse prépare déjà la suite. Selon le Developer Radio du 11 '
+                           'décembre, la version 5.0 ajoutera la boutique « Starlit Promenade » et '
+                           "des jetons d'échange de personnage échangeables contre un personnage 5 "
+                           "étoiles gratuit. Ce système n'est pas encore lancé, ne planifiez donc "
+                           'pas vos Jades sur des prix exacts, mais la direction est claire : le '
+                           'jeu devient plus généreux pour les joueurs fidèles, et garder un peu '
+                           'de monnaie pour la 5.0 est raisonnable si Ellen ne vous tente pas.'),
+                          ('p',
+                           'Notre verdict : la version 4.8 est une mise à jour à jouer absolument. '
+                           'Un soutien limité 5 étoiles gratuit, une attaquante de collaboration '
+                           'adorée, dix pass gratuits, 600 Jades de compensation et cinq semaines '
+                           "d'événements en font le point d'entrée le plus accueillant de Honkai: "
+                           'Star Rail depuis longtemps. Réclamez Astra Yao, profitez de '
+                           'Planarcadia et tirez avec un plan, pas sur un coup de tête.'),
+                          ('h2', 'Questions fréquentes'),
+                          ('h3', 'Quand la version 4.8 de Honkai: Star Rail est-elle sortie ?'),
+                          ('p',
+                           'La version 4.8 « Traveler from the Film Reel » est sortie le 23 '
+                           "décembre 2026 après la maintenance, et elle dure jusqu'au 1er février "
+                           '2027 à 06h00 UTC+8.'),
+                          ('h3', 'Comment obtenir Astra Yao gratuitement ?'),
+                          ('p',
+                           "Atteignez le niveau de Pionnier 3 et terminez l'événement de connexion "
+                           '« Intersecting Melodies » entre la mise à jour 4.8 et la fin de la '
+                           'version 5.0. Vous recevez Astra Yao et les matériaux pour le niveau '
+                           '60.'),
+                          ('h3', 'Combien de temps durent les bannières Ellen et Astra Yao ?'),
+                          ('p',
+                           "Les deux bannières limitées durent toute la version, jusqu'au 1er "
+                           'février 2027 à 03h59 UTC+8, avec leurs Cônes signature « No Shifts on '
+                           'Rainy Days » et « Shine Bright Like Her ».'),
+                          ('h3', 'Quelles récompenses gratuites offre la version 4.8 ?'),
+                          ('p',
+                           'Astra Yao gratuite, 10 Pass spéciaux et le familier Eous via Gift of '
+                           'Odyssey, 300 Jades de maintenance plus 300 de compensation de bugs, '
+                           "des récompenses d'événements et 120 Puissances de Pionnier par jour "
+                           'pendant Ready to Move Out dès le 20 janvier.')],
+                 'excerpt': 'La version 4.8 de Honkai: Star Rail est sortie le 23 décembre 2026 '
+                            'avec le crossover Zenless Zone Zero : Astra Yao 5 étoiles gratuite, '
+                            'bannière Ellen, 10 pass gratuits et des événements jusqu’au 1er '
+                            'février 2027. Voici le guide complet.',
+                 'seo_desc': 'Honkai: Star Rail 4.8 est sorti le 23 décembre 2026 : Astra Yao '
+                             'gratuite, bannière Ellen Glace jusqu’au 1er février 2027, pass Gift '
+                             'of Odyssey, retours et événements expliqués, plus des jeux en ligne '
+                             'gratuits.',
+                 'seo_title': 'Guide Honkai: Star Rail 4.8 déc. 2026 : Astra Yao gratuite, '
+                              'bannière Ellen | Actualité jeux en ligne gratuits',
+                 'title': 'Honkai: Star Rail 4.8 est là : Astra Yao gratuite, crossover Ellen et '
+                          'tous les événements jusqu’en février 2027'},
+          'pt': {'body': [('p',
+                           'A versão 4.8 de Honkai: Star Rail, «Traveler from the Film Reel», foi '
+                           'lançada a 23 de dezembro de 2026 e é uma das atualizações mais '
+                           'generosas que a HoYoverse já publicou. O destaque é uma colaboração '
+                           'completa com Zenless Zone Zero: Ellen e Astra Yao chegam como '
+                           'personagens limitadas de 5 estrelas, e Astra Yao é totalmente gratuita '
+                           'através de um evento de login. Junte uma nova Missão de Desbravamento '
+                           'em Planarcadia, a área ASC Center, dez passes especiais grátis, 600 '
+                           'Jade Estelar de compensação e um calendário de eventos até fevereiro '
+                           'de 2027, e a versão 4.8 torna-se o momento perfeito para embarcar no '
+                           'Expresso Astral. Se gosta de jogos grátis online com heróis de anime, '
+                           'estratégia por turnos e colecionar personagens poderosas, este guia '
+                           'explica tudo: datas, banners, como reclamar Astra Yao grátis, o que '
+                           'Ellen faz e os eventos a não perder.'),
+                          ('h2', 'Data de lançamento de Honkai: Star Rail 4.8 e duração da versão'),
+                          ('p',
+                           'A versão 4.8 saiu a 23 de dezembro de 2026 após cerca de cinco horas '
+                           'de manutenção desde as 06:00 UTC+8, e dura até 1 de fevereiro de 2027 '
+                           'às 06:00 UTC+8. É uma versão invulgarmente longa, e isso é uma boa '
+                           'notícia: mais de cinco semanas para terminar a história, farmar '
+                           'materiais e decidir o seu Jade Estelar. A pré-instalação abriu a 21 de '
+                           'dezembro, com downloads reportados de cerca de 4,24 GB no PC e 2,93 GB '
+                           'no telemóvel, por isso verifique o armazenamento antes de atualizar. O '
+                           'jogo continua no PC, PlayStation 5, iOS e Android, embora relatos '
+                           'indiquem que iOS 15.0 ou posterior é agora necessário.'),
+                          ('p',
+                           'A HoYoverse também enviou correio de compensação: 300 Jade Estelar '
+                           'pela manutenção e outros 300 por correções de erros, para jogadores '
+                           'com Nível de Desbravamento 4 ou superior antes da manutenção, com o '
+                           'correio de erros reclamável até 22 de janeiro de 2027. Entre cedo, '
+                           'reclame ambos os correios antes de expirarem e gaste a moeda gratuita '
+                           'com cabeça. Seiscentos Jade não garantem um 5 estrelas, mas com as '
+                           'recompensas de eventos cada conta avança muito para a garantia.'),
+                          ('h2',
+                           'Astra Yao grátis: como reclamar a personagem Quântica Harmonia de 5 '
+                           'estrelas'),
+                          ('p',
+                           'O maior presente da versão 4.8 é a própria Astra Yao. O evento de '
+                           'login «Intersecting Melodies» dá a todo o jogador com Nível de '
+                           'Desbravamento 3 ou superior uma cópia gratuita desta personagem '
+                           'Quântica de 5 estrelas do caminho da Harmonia, da atualização 4.8 até '
+                           'ao fim da versão 5.0. Chega mesmo com materiais suficientes para o '
+                           'nível 60, pronta a usar de imediato sem semanas de farm. Só os '
+                           'Eidolons exigem puxar no banner limitado, e para a maioria a cópia '
+                           'gratuita já é excelente.'),
+                          ('p',
+                           'Astra Yao é um apoio pensado para equipas de ataque básico: aumenta o '
+                           'ATQ de toda a equipa e o dano de ataque básico, adiciona dano extra '
+                           'aos ataques básicos dos aliados e faz os inimigos receberem mais dano. '
+                           'O kit foi desenhado para Ellen, mas também potencia atacantes antigos '
+                           'centrados no ataque básico, tornando-a uma das personagens gratuitas '
+                           'mais duradouras do jogo. Os novos jogadores devem reclamá-la no '
+                           'primeiro dia e equipá-la com velocidade e regeneração de energia para '
+                           'os bónus nunca caírem.'),
+                          ('h2',
+                           'Banner da Ellen: a maid tubarão de Gelo Destruição e o seu Cone de '
+                           'Luz'),
+                          ('p',
+                           'Ellen cruza de Zenless Zone Zero como personagem de Gelo de 5 estrelas '
+                           'do caminho da Destruição. É uma atacante de ataque básico reforçado '
+                           'que invoca Sharkboo ao seu lado, e quando partilha equipa com Astra '
+                           'Yao desbloqueiam um ataque em cadeia especial graças ao talento '
+                           'partilhado «Zoned In on Zero». Ambos os banners limitados duram toda a '
+                           'versão, até 1 de fevereiro de 2027 às 03:59 UTC+8: sem pressa de fase '
+                           '1, pode esperar análises e testar as etapas de teste antes de puxar.'),
+                          ('p',
+                           'Os Cones de Luz assinatura são «No Shifts on Rainy Days» para Ellen e '
+                           '«Shine Bright Like Her» para Astra Yao. Como sempre, personagens '
+                           'importam mais do que Cones para contas gratuitas, sobretudo porque '
+                           'Astra Yao é grátis: garanta primeiro Ellen se gostar da jogabilidade e '
+                           'considere o Cone só com o Jade restante. As personagens de 4 estrelas '
+                           'com taxa aumentada são Natasha, Pela e Hanya, apoios úteis: até '
+                           'puxadas sem sorte fortalecem o plantel.'),
+                          ('h2', 'Reedições, história e a nova área ASC Center'),
+                          ('p',
+                           'A versão 4.8 também traz reedições. Robin • Summeretto volta na fase 1 '
+                           'até 13 de janeiro de 2027 às 11:59 hora do servidor, enquanto '
+                           'Aventurine • Waveflair é reportado para a fase 2, de cerca de 13 de '
+                           'janeiro a 1 de fevereiro, embora essa segunda fase estivesse na wiki e '
+                           'não confirmada oficialmente ao escrever este guia: trate essas datas '
+                           'como reportadas, não garantidas. Se perdeu os bónus de equipa de Robin '
+                           'ou os escudos de Aventurine, é a segunda oportunidade, mas pese-os '
+                           'face a Ellen.'),
+                          ('p',
+                           'A história continua com a Missão de Desbravamento «Planarcadia — '
+                           'Traveler from the Film Reel» e a missão de continuação «Planarcadia '
+                           'Reverie», abrindo a nova área ASC Center. O tema do rolo de filme '
+                           'marcará puzzles, inimigos e cinemáticas. Termine a missão cedo: o '
+                           'progresso costuma desbloquear eventos e zonas de farm, e as '
+                           'recompensas gratuitas são mais fáceis de recolher quando nada está '
+                           'bloqueado atrás de um capítulo por terminar.'),
+                          ('h2',
+                           'Eventos: Gift of Odyssey, defesa de torres Bangboo e saque duplo'),
+                          ('p',
+                           'O calendário está cheio. «Gift of Odyssey» é um evento de login de '
+                           'sete dias até 31 de janeiro com 10 passes especiais Star Rail e o '
+                           'animal de estimação Eous. «‘En-nah’ Arcadia Symphony» é um evento '
+                           'estilo defesa de torres com Bangboos, com um chapéu Sharkboo entre as '
+                           'recompensas. «Containment Starts With a Roll» adiciona um evento de '
+                           'dados a partir de 13 de janeiro, e «Ready to Move Out», a partir de 20 '
+                           'de janeiro, permite pré-farmar materiais da versão 5.0 com 120 Poder '
+                           'de Desbravamento por dia. Planar Fissure volta com saque duplo, o '
+                           'melhor momento para farmar Ornamentos Planares.'),
+                          ('p',
+                           'Uma rotina semanal simples chega: entre todos os dias por Gift of '
+                           'Odyssey e Astra Yao, termine a história na primeira semana, gaste o '
+                           'Poder em materiais de Ellen ou Astra Yao e guarde os dias de saque '
+                           'duplo para ornamentos. Enquanto as atualizações descarregam, jogue '
+                           'também jogos grátis online instantaneamente no navegador em '
+                           'GoPlayNova, como {game:crystal-kingdoms|Crystal Kingdoms} de '
+                           'estratégia fantástica, {game:monster-survivors|Monster Survivors} de '
+                           'ação rápida em arena e {game:nova-fleet-command|Nova Fleet Command} de '
+                           'batalhas de naves, com mais nos nossos {articles|últimos artigos de '
+                           'jogos}.'),
+                          ('h2',
+                           'Antevisão da versão 5.0: Starlit Promenade e outro 5 estrelas grátis'),
+                          ('p',
+                           'A HoYoverse já antecipa o que vem a seguir. Segundo o Developer Radio '
+                           'de 11 de dezembro, a versão 5.0 adicionará a loja «Starlit Promenade» '
+                           'e fichas de troca de personagem trocáveis por uma personagem de 5 '
+                           'estrelas grátis. Esse sistema ainda não foi lançado, por isso não '
+                           'planeie o Jade com preços exatos, mas a direção é clara: o jogo '
+                           'torna-se mais generoso para jogadores fiéis, e guardar alguma moeda '
+                           'para a 5.0 é razoável se Ellen não o tentar.'),
+                          ('p',
+                           'O nosso veredito: a versão 4.8 é uma atualização obrigatória. Um apoio '
+                           'limitado de 5 estrelas grátis, uma atacante de colaboração querida, '
+                           'dez passes grátis, 600 Jade de compensação e cinco semanas de eventos '
+                           'fazem dela o ponto de entrada mais acolhedor de Honkai: Star Rail em '
+                           'muito tempo. Reclame Astra Yao, desfrute de Planarcadia e puxe com um '
+                           'plano, não por impulso.'),
+                          ('h2', 'Perguntas frequentes'),
+                          ('h3', 'Quando foi lançada a versão 4.8 de Honkai: Star Rail?'),
+                          ('p',
+                           'A versão 4.8 «Traveler from the Film Reel» foi lançada a 23 de '
+                           'dezembro de 2026 após a manutenção, e dura até 1 de fevereiro de 2027 '
+                           'às 06:00 UTC+8.'),
+                          ('h3', 'Como consigo Astra Yao grátis?'),
+                          ('p',
+                           'Alcance o Nível de Desbravamento 3 e complete o evento de login '
+                           '«Intersecting Melodies» entre a atualização 4.8 e o fim da versão 5.0. '
+                           'Recebe Astra Yao e materiais para o nível 60.'),
+                          ('h3', 'Quanto duram os banners de Ellen e Astra Yao?'),
+                          ('p',
+                           'Ambos os banners limitados duram toda a versão, até 1 de fevereiro de '
+                           '2027 às 03:59 UTC+8, com os Cones assinatura «No Shifts on Rainy Days» '
+                           'e «Shine Bright Like Her».'),
+                          ('h3', 'Que recompensas gratuitas dá a versão 4.8?'),
+                          ('p',
+                           'Astra Yao grátis, 10 passes especiais e o animal Eous de Gift of '
+                           'Odyssey, 300 Jade de manutenção mais 300 de compensação de erros, '
+                           'recompensas de eventos e 120 Poder de Desbravamento por dia durante '
+                           'Ready to Move Out a partir de 20 de janeiro.')],
+                 'excerpt': 'A versão 4.8 de Honkai: Star Rail foi lançada a 23 de dezembro de '
+                            '2026 com o crossover de Zenless Zone Zero: Astra Yao de 5 estrelas '
+                            'grátis, banner da Ellen, 10 passes grátis e eventos até 1 de '
+                            'fevereiro de 2027. Eis o guia completo.',
+                 'seo_desc': 'Honkai: Star Rail 4.8 foi lançado a 23 de dezembro de 2026: Astra '
+                             'Yao grátis, banner da Ellen Gelo até 1 de fevereiro de 2027, passes '
+                             'Gift of Odyssey, reedições e eventos, além de jogos grátis online.',
+                 'seo_title': 'Guia Honkai: Star Rail 4.8 dez. 2026: Astra Yao grátis, banner da '
+                              'Ellen | Notícias de jogos grátis online',
+                 'title': 'Honkai: Star Rail 4.8 chegou: Astra Yao grátis, crossover da Ellen e '
+                          'todos os eventos até fevereiro de 2027'}},
+ 'inline': 'milky-way-galaxy-stars-photo.webp',
+ 'inline_alt': {'ar': 'صورة حقيقية لشريط مجرة درب التبانة وآلاف النجوم في سماء ليلية زرقاء عميقة، '
+                      'تستحضر رحلة Astral Express في Honkai: Star Rail 4.8',
+                'en': 'Real photograph of the Milky Way galaxy band and thousands of stars across '
+                      'a deep blue night sky, evoking the Astral Express journey in Honkai: Star '
+                      'Rail 4.8',
+                'es': 'Fotografía real de la banda de la Vía Láctea y miles de estrellas en un '
+                      'cielo nocturno azul profundo, evocando el viaje del Expreso Astral en '
+                      'Honkai: Star Rail 4.8',
+                'fr': 'Photographie réelle de la bande de la Voie lactée et de milliers d’étoiles '
+                      'dans un ciel nocturne bleu profond, évoquant le voyage de l’Express astral '
+                      'dans Honkai: Star Rail 4.8',
+                'pt': 'Fotografia real da faixa da Via Láctea e milhares de estrelas num céu '
+                      'noturno azul profundo, evocando a viagem do Expresso Astral em Honkai: Star '
+                      'Rail 4.8'},
+ 'inline_kind': 'real',
+ 'related': ['crystal-kingdoms',
+             'monster-survivors',
+             'nova-fleet-command',
+             'comet-catcher-star-basket'],
+ 'slug': 'honkai-star-rail-4-8-december-2026-free-astra-yao-ellen-zenless-crossover'},
 {'date': '2026-12-23',
  'hero': 'elephant-savanna-wilds-photo.webp',
  'hero_kind': 'real',
