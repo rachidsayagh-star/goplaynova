@@ -17,6 +17,992 @@
 # Arabic copy is Fusha (owner order). No invented statistics or fake news.
 ARTICLES = [
 {'date': '2026-12-24',
+ 'hero': 'plants-vs-zombies-replanted-party-lawn-art.webp',
+ 'hero_kind': 'generated',
+ 'i18n': {'ar': {'body': [('p',
+                           'عادت Plants vs. Zombies: Replanted إلى الهواتف في شهر December هذا، '
+                           'وهذه المرة يرتدي الزومبي ملابس الحفلات. فقد جلبت PopCap Games '
+                           'وElectronic Arts كلاسيكية الدفاع عن المسارات المحبوبة إلى Apple Arcade '
+                           'في 3 December 2026، مصحوبة بوضع Party Mode الحصري الذي يحوّل الحديقة '
+                           'الخلفية بأكملها إلى احتفال. إذا كنت قد نشأت على زراعة عبّاد الشمس '
+                           'وقاذفات البازلاء، أو إذا كنت ببساطة تحب ألعاب الدفاع عن الأبراج وألعاب '
+                           'مجانية أونلاين تكافئ التخطيط الذكي أكثر مما تكافئ سرعة ردود الفعل، '
+                           'فهذا واحد من أكثر إصدارات الهاتف ترحيبًا في هذا الشهر.'),
+                          ('h2',
+                           'تاريخ إصدار Plants vs. Zombies: Replanted على Apple Arcade والأجهزة '
+                           'المدعومة'),
+                          ('p',
+                           'انطلق إصدار Apple Arcade يوم Thursday 3 December 2026، بوصفه الاسم '
+                           'الأبرز في موجة ألعاب عطلة مكوّنة من أربع ألعاب للخدمة. وكانت Apple قد '
+                           'أعلنت التشكيلة في November: وصلت Plants vs. Zombies: Replanted إلى '
+                           'جانب solitaire(ish)، وهي نسخة بأسلوب roguelike من كلاسيكية ألعاب '
+                           'الورق، وPrince of Persia: The Lost Crown+ وLEGO DUPLO Playtime للاعبين '
+                           'الأصغر سنًا. إنها تشكيلة متنوعة عن قصد، لكن Replanted هي اللعبة التي '
+                           'سيتعرّف عليها معظم اللاعبين على الفور، لأن اللعبة الأصلية الصادرة عام '
+                           '2009 حدّدت نوعًا كاملًا من الاستراتيجية الودودة والمرحة.'),
+                          ('p',
+                           'على أجهزة Apple تعمل اللعبة على iPhone وiPad وMac وApple TV وApple '
+                           'Vision Pro، بحيث يمكن للحديقة نفسها أن ترافقك من هاتفك إلى شاشة غرفة '
+                           'المعيشة. ويتزامن التقدّم عبر أجهزة Apple الخاصة بك من خلال iCloud '
+                           'وGame Center، وبمجرد تنزيل اللعبة تعمل حملات اللاعب الفردي وأنماط '
+                           'اللعب الجماعي المحلي دون اتصال بالإنترنت بالكامل. وهذا يجعلها خيارًا '
+                           'قويًا للسفر، ولأمسيات هادئة، ولأي شخص يريد لعبة كاملة لا واجهة متجر '
+                           'أُلصقت بها لعبة.'),
+                          ('h2', 'ما هي Plants vs. Zombies: Replanted؟ نسخة محسّنة وفية بدقة HD'),
+                          ('p',
+                           'ليست Replanted جزءًا تاليًا ولا إعادة ابتكار. تصفها EA بأنها نسخة '
+                           'حديثة محسّنة بدقة عالية من لعبة الدفاع عن الأبراج القائمة على المسارات '
+                           'التي حققت نجاحًا كبيرًا لدى PopCap عام 2009، وقد طوّرتها PopCap Games '
+                           'بالشراكة مع The Lost Pixels. وتبقى الصيغة محبوبة تمامًا كما كانت: يجرّ '
+                           'الزومبي أقدامهم على مسارات حديقتك متجهين نحو منزلك، وتنفق أنت ضوء '
+                           'الشمس لزراعة دفاعات في طريقهم. يولّد عبّاد الشمس مزيدًا من الشمس، '
+                           'وتطلق النباتات القاذفة النار على طول مسارها، وتشتري نباتات الجدار '
+                           'الوقت، وتخلّص النباتات الخاصة الطوارئ عندما يبدأ أحد المسارات في '
+                           'الانهيار.'),
+                          ('p',
+                           'ما يتغيّر هو العرض والراحة. فقد حُسّنت المرئيات بدقة HD مع دعم الشاشة '
+                           'العريضة حتى 4K على الشاشات المدعومة، بحيث تبدو الحديقة واضحة على '
+                           'الهواتف وأجهزة التلفاز الحديثة. وتشمل لمسات تحسين جودة الحياة مفتاحًا '
+                           'لسرعة أسلوب اللعب يسرّع اللعب حتى 2.5x، وSun Magnet الذي يجمع أيقونات '
+                           'الشمس المتساقطة عبر الحديقة دفعة واحدة، وتخصيصًا موسّعًا لشجرة الحكمة '
+                           'Tree of Wisdom. وتعود الألعاب المصغّرة الكلاسيكية مثل Wall-Nut Bowling '
+                           'وSlot Machine وVasebreaker محسّنة بالكامل، إلى جانب حملة Adventure '
+                           'وأنماط الألغاز وتجارب البقاء.'),
+                          ('p',
+                           'هذا الوضوح القائم على المسارات هو بالضبط سبب استمرار نجاح اللعبة على '
+                           'شاشات اللمس، وسبب عودة لاعبي المتصفح إلى الفكرة نفسها في '
+                           '{game:tower-defense-kingdom|Tower Defense Kingdom} وبقية '
+                           '{cat:strategy|ألعاب الاستراتيجية} لدينا: اقرأ المسارات، وأنفق مواردك '
+                           'مبكرًا، ولا تدع صفًا ضعيفًا واحدًا يقرّر المعركة بأكملها.'),
+                          ('h2', 'Party Mode: الحصري على Apple Arcade'),
+                          ('p',
+                           'الإضافة الأبرز هي Party Mode، وهو مظهر بصري احتفالي صُنع خصيصًا لـ '
+                           'Apple Arcade. فعّله وستحصل الحديقة الخلفية على تجديد احتفالي: يصل '
+                           'الزومبي بقبعات وملابس الحفلات، وتتحوّل Cherry Bombs إلى piñatas '
+                           'متفجرة، وينفجر الزومبي المهزومون في سحب ملوّنة من قصاصات الاحتفال، '
+                           'وتتحوّل جزّازات العشب إلى ألوان زاهية جاهزة للحفلة، ويرتدي عبّاد الشمس '
+                           'نظارات شمسية أنيقة. وهو مفتوح على الفور ويمكن تشغيله أو إيقافه في أي '
+                           'وقت من قائمة الإعدادات.'),
+                          ('p',
+                           'والأهم أن Party Mode تجميلي بحت. تؤكد EA أنه لا يغيّر معدلات إطلاق '
+                           'النباتات ولا صحة الزومبي ولا صعوبة المستويات على الإطلاق. وهذا هو '
+                           'القرار الصحيح لنسخة محسّنة: تنجح النكتة، وتتألق لقطات الشاشة، لكن '
+                           'التوازن الذي جعل الأصلية كلاسيكية يبقى دون مساس. وبالنسبة إلى اللاعبين '
+                           'العائدين فهو طبقة طلاء جديدة؛ أما للاعبين الجدد فهو ببساطة طريقة مبهجة '
+                           'جدًا للقاء تصميم عمره سبعة عشر عامًا وما يزال يبدو حديثًا.'),
+                          ('h2', 'Cloudy Day وRest in Peace وأنماط التعاون والمواجهة'),
+                          ('p',
+                           'إلى جانب الحملة، تضيف Replanted نمطي تحدٍّ متميزين. Cloudy Day تنويع '
+                           'تكتيكي يكون فيه ضوء الشمس مقيّدًا بشدة، ولا ينتج الشمس إلا عبّاد '
+                           'الشمس، وتحجب سحب المطر العابرة أجزاء من حديقتك، مما يجبرك على تخطيط '
+                           'اقتصاد قبل تخطيط هجوم. أما Rest in Peace فهو النوع المعاكس من التوتر: '
+                           'تحدّي بقاء قاسٍ يعيدك فيه اختراق واحد مباشرة إلى البداية. ومعًا '
+                           'يمدّدان القواعد البسيطة نفسها في اتجاهين، الندرة والعقاب، وهذا بالضبط '
+                           'ما ينبغي أن تضيف به النسخة المحسّنة الجيدة قيمة.'),
+                          ('p',
+                           'يعود اللعب الجماعي من إصدارات أجهزة الألعاب المنزلية الكلاسيكية، وهو '
+                           'محلي على الشاشة أو الجهاز نفسه. في اللعب التعاوني ينسّق لاعبان '
+                           'الدفاعات ويتقاسمان الموارد في حديقة واحدة؛ وفي نمط المواجهة يقود لاعب '
+                           'الحديقة بينما يوجّه الآخر جحفل الزومبي. ولا توجد مطابقة عبر الإنترنت '
+                           'أصلية، وهو ما يناسب روح اللعبة في غرفة المعيشة: هذا لعب جماعي من نوع '
+                           'تمرير يد التحكم والجدال حول عبّاد الشمس، وعلى iPad أو Apple TV ينبغي '
+                           'أن يكون مفضّلًا في العطلات.'),
+                          ('h2', 'السعر والإعلانات ومسألة Android'),
+                          ('p',
+                           'تكلّف Apple Arcade مبلغ $6.99 شهريًا في United States، مع تجربة مجانية '
+                           'لمدة شهر واحد للمشتركين الجدد المؤهلين، ويغطي اشتراك واحد عائلة تصل '
+                           'إلى ستة أفراد. وككل عناوين Apple Arcade، لا تحتوي Replanted على أي '
+                           'إعلانات ولا معاملات دقيقة ولا جدران دفع: اللعبة الكاملة مشمولة، وإذا '
+                           'كنت مؤهلًا لتجربة فيمكنك لعبها دون أي رسوم إضافية خلال فترة التجربة. '
+                           'وفي سوق هاتف مليء بمؤقتات الطاقة ومتاجر الجواهر، يمثّل هذا النموذج '
+                           'النظيف جزءًا حقيقيًا من الجاذبية.'),
+                          ('p',
+                           'أما لاعبو Android فهم غير محظوظين في الوقت الحالي. تقول EA إنه لا توجد '
+                           'حاليًا خطط لإصدار على Android، وأن الوصول عبر الهاتف إلى Replanted '
+                           'حصري على Apple Arcade. والنسخة المحسّنة نفسها ليست جديدة على المنصات '
+                           'الأخرى: فقد أُطلقت على PC وPlayStation 4 و5 وXbox One وSeries X|S '
+                           'وNintendo Switch وSwitch 2 في 23 October 2025. وأخبار December تتعلّق '
+                           'تحديدًا بوصولها إلى Apple Arcade، مع Party Mode بوصفه سبب اختيار تلك '
+                           'النسخة.'),
+                          ('h2', 'لماذا يهمّ إصدار December هذا'),
+                          ('p',
+                           'عادة ما تهيمن إصدارات أجهزة الألعاب المنزلية الضخمة وتخفيضات العطلات '
+                           'على December، لذا فإن تصدّر لعبة حديقة لطيفة لموجة اشتراك يقول شيئًا '
+                           'عن اتجاه اللعب. فالاستراتيجية القصيرة الواضحة المرحة تنتقل جيدًا: '
+                           'تناسب هاتفًا وجهازًا لوحيًا عائليًا وتلفازًا، وترحّب باللاعبين الجدد '
+                           'في دقائق، وما تزال تكافئ الإتقان بعد سنوات. والمنطق نفسه يحرّك أفضل '
+                           'ألعاب مجانية أونلاين على GoPlayNova، من '
+                           '{game:monster-survivors|Monster Survivors} إلى '
+                           '{game:garden-gems|Garden Gems}: فكرة واحدة واضحة، وتقدّم عميق، وبداية '
+                           'فورية، دون تثبيت.'),
+                          ('p',
+                           'هناك أيضًا اقتصاد حنين يعمل، وDecember هو موسمه الأعلى. تتيح النسخ '
+                           'المحسّنة من الألعاب المحبوبة للآباء تسليم لعبة مفضّلة إلى أبنائهم في '
+                           'صورة تبدو مناسبة على الشاشات الحديثة، بينما تزيل خدمات مثل Apple '
+                           'Arcade عناء عمليات شراء منفصلة. وReplanted مصمّمة تقريبًا لتلك اللحظة: '
+                           'شخصيات شهيرة، وصفر إعلانات، ولعب تعاوني محلي على جهاز واحد، وقبعة حفلة '
+                           'على كل زومبي.'),
+                          ('h2', 'نصائح للمبتدئين للدفاع عن الحديقة'),
+                          ('p',
+                           'جديد على الحديقة؟ ازرع عبّاد الشمس مبكرًا وبكثرة، لأن كل قرار لاحق '
+                           'يعتمد على دخل الشمس لديك، ولا تترك مسارًا فارغًا بينما تدّخر لشيء '
+                           'فاخر. ضع نباتات جدار رخيصة ومتينة أمام قاذفاتك، واحتفظ بنبتة إخلاء '
+                           'فوري واحدة احتياطيًا للمسار الذي يفاجئك، ولا تستخدم مفتاح السرعة إلا '
+                           'بعد استقرار دفاعك. في Cloudy Day احمِ عبّاد الشمس كالملوك؛ وفي Rest in '
+                           'Peace العب الموجات المبكرة بحذر، لأن اختراقًا واحدًا ينهي كل شيء. '
+                           'وعندما يخفّ الضغط، فعّل Party Mode: قصاصات الاحتفال مستحقة.'),
+                          ('h2', 'الأسئلة الشائعة'),
+                          ('h3', 'متى أُطلقت Plants vs. Zombies: Replanted على Apple Arcade؟'),
+                          ('p',
+                           'أُطلقت على Apple Arcade في 3 December 2026، إلى جانب solitaire(ish) '
+                           'وPrince of Persia: The Lost Crown+ وLEGO DUPLO Playtime.'),
+                          ('h3', 'ما هو Party Mode في Plants vs. Zombies: Replanted؟'),
+                          ('p',
+                           'Party Mode مظهر تجميلي حصري على Apple Arcade: زومبي بملابس الحفلات، '
+                           'وCherry Bombs على شكل piñata، وانفجارات قصاصات احتفال، وجزّازات عشب '
+                           'احتفالية، وعبّاد شمس بنظارات شمسية. وهو لا يغيّر توازن أسلوب اللعب '
+                           'ويمكن تبديله في الإعدادات.'),
+                          ('h3',
+                           'ما الأجهزة التي يمكنها تشغيل Plants vs. Zombies: Replanted على Apple '
+                           'Arcade؟'),
+                          ('p',
+                           'أجهزة iPhone وiPad وMac وApple TV وApple Vision Pro المدعومة. ويتزامن '
+                           'التقدّم عبر أجهزة Apple، ويمكن لعب اللعبة دون اتصال بعد التنزيل.'),
+                          ('h3', 'هل ستأتي Plants vs. Zombies: Replanted إلى Android؟'),
+                          ('p',
+                           'تقول EA إنه لا توجد حاليًا خطط لإصدار على Android؛ فالوصول عبر الهاتف '
+                           'حصري على Apple Arcade. والنسخة المحسّنة موجودة أيضًا على منصات PC '
+                           'وPlayStation وXbox وNintendo Switch منذ October 2025.'),
+                          ('h3',
+                           'هل تحتوي نسخة Apple Arcade على إعلانات أو عمليات شراء داخل التطبيق؟'),
+                          ('p',
+                           'لا. وككل ألعاب Apple Arcade، فيها صفر إعلانات وصفر معاملات دقيقة وصفر '
+                           'جدران دفع. وتبلغ Apple Arcade مبلغ $6.99 شهريًا في US مع تجربة مجانية '
+                           'لمدة شهر واحد للمشتركين المؤهلين.')],
+                 'excerpt': 'وصلت Plants vs. Zombies: Replanted إلى Apple Arcade في 3 December '
+                            '2026: كلاسيكية الدفاع عن الحديقة الصادرة عام 2009 بنسخة محسّنة بدقة '
+                            'HD، مع وضع Party Mode الحصري وأنماط تحدٍّ جديدة ولعب تعاوني محلي على '
+                            'الجهاز نفسه.',
+                 'seo_desc': 'أُطلقت Plants vs. Zombies: Replanted على Apple Arcade في 3 December '
+                             '2026 مع وضع Party Mode الحصري وCloudy Day وRest in Peace ولعب تعاوني '
+                             'محلي. الأجهزة والسعر والنصائح، إضافة إلى ألعاب مجانية أونلاين.',
+                 'seo_title': 'Plants vs. Zombies Replanted على Apple Arcade في December 2026: '
+                              'دليل Party Mode | أخبار ألعاب مجانية أونلاين',
+                 'title': 'Plants vs. Zombies: Replanted تصل إلى Apple Arcade: وضع Party Mode '
+                          'وCloudy Day وعودة كلاسيكية الدفاع عن الحديقة'},
+          'en': {'body': [('p',
+                           'Plants vs. Zombies: Replanted is back on phones this December, and '
+                           'this time the zombies are dressed for a party. PopCap Games and '
+                           'Electronic Arts brought the beloved lane-defense classic to Apple '
+                           'Arcade on 3 December 2026, complete with an exclusive Party Mode that '
+                           'turns the whole backyard into a celebration. If you grew up planting '
+                           'sunflowers and pea shooters, or if you simply love tower defense and '
+                           'free online games that reward smart planning over fast reflexes, this '
+                           'is one of the most welcome mobile releases of the month.'),
+                          ('h2',
+                           'Plants vs. Zombies: Replanted Apple Arcade release date and devices'),
+                          ('p',
+                           'The Apple Arcade launch landed on Thursday 3 December 2026, as the '
+                           'headline name in a four-game holiday wave for the service. Apple '
+                           'announced the line-up in November: Plants vs. Zombies: Replanted '
+                           'arrived alongside solitaire(ish), a roguelike twist on the card '
+                           'classic, Prince of Persia: The Lost Crown+ and LEGO DUPLO Playtime for '
+                           'younger players. It is a deliberately varied mix, but Replanted is the '
+                           'one most players will recognise instantly, because the original 2009 '
+                           'game defined a whole genre of friendly, funny strategy.'),
+                          ('p',
+                           'On Apple devices the game runs on iPhone, iPad, Mac, Apple TV and '
+                           'Apple Vision Pro, so the same lawn can follow you from your phone to '
+                           'the living-room screen. Progress syncs across your Apple devices '
+                           'through iCloud and Game Center, and once the game is downloaded, the '
+                           'single-player campaigns and local multiplayer modes work fully '
+                           'offline. That makes it a strong pick for travel, for quiet evenings, '
+                           'and for anyone who wants a complete game rather than a shop window '
+                           'with a game attached.'),
+                          ('h2', 'What is Plants vs. Zombies: Replanted? A faithful HD remaster'),
+                          ('p',
+                           'Replanted is not a sequel and not a reinvention. EA describes it as a '
+                           "modern, high-definition remaster of PopCap's 2009 lane-based tower "
+                           'defense hit, developed by PopCap Games in partnership with The Lost '
+                           'Pixels. The formula stays exactly as beloved as it was: zombies '
+                           'shuffle down the lanes of your lawn toward your house, and you spend '
+                           'sunlight to plant defenses in their path. Sunflowers generate more '
+                           'sun, shooters attack down their lane, wall plants buy time, and '
+                           'special plants clear emergencies when a lane starts to collapse.'),
+                          ('p',
+                           'What changes is the presentation and the comfort. The visuals are '
+                           'remastered in HD with widescreen support up to 4K on supported '
+                           'screens, so the garden looks crisp on modern phones and televisions. '
+                           'Quality-of-life touches include a gameplay speed toggle that '
+                           'accelerates play up to 2.5x, a Sun Magnet that mass-collects dropped '
+                           'sun icons across the lawn, and expanded Tree of Wisdom customisation. '
+                           'Classic minigames such as Wall-Nut Bowling, Slot Machine and '
+                           'Vasebreaker return fully remastered, alongside the Adventure campaign, '
+                           'puzzle modes and survival trials.'),
+                          ('p',
+                           'That lane-based clarity is exactly why the game still works so well on '
+                           'touchscreens, and why browser players keep returning to the same idea '
+                           'in {game:tower-defense-kingdom|Tower Defense Kingdom} and the rest of '
+                           'our {cat:strategy|strategy games}: read the lanes, spend your '
+                           'resources early, and never let one weak row decide the whole battle.'),
+                          ('h2', 'Party Mode: the Apple Arcade exclusive'),
+                          ('p',
+                           'The headline extra is Party Mode, a celebratory visual theme made '
+                           'specifically for Apple Arcade. Toggle it on and the backyard gets a '
+                           'festive makeover: zombies arrive in party hats and outfits, Cherry '
+                           'Bombs become explosive piñatas, defeated zombies burst into colourful '
+                           'clouds of confetti, the lawnmowers turn bright and party-ready, and '
+                           'the Sunflowers sport stylish sunglasses. It is unlocked immediately '
+                           'and can be switched on or off at any time from the settings menu.'),
+                          ('p',
+                           'Crucially, Party Mode is purely cosmetic. EA confirms it does not '
+                           'change plant firing rates, zombie health or level difficulty at all. '
+                           'That is the right call for a remaster: the joke lands, the screenshots '
+                           'sing, but the balance that made the original a classic stays '
+                           'untouched. For returning players it is a fresh coat of paint; for new '
+                           'players it is simply a very cheerful way to meet a seventeen-year-old '
+                           'design that still feels modern.'),
+                          ('h2', 'Cloudy Day, Rest in Peace, co-op and versus modes'),
+                          ('p',
+                           'Beyond the campaign, Replanted adds two distinct challenge modes. '
+                           'Cloudy Day is a tactical variation where sunlight is severely '
+                           'restricted, only Sunflowers produce sun, and passing rain clouds '
+                           'obscure parts of your lawn, forcing you to plan an economy before you '
+                           'plan an attack. Rest in Peace is the opposite kind of tension: a '
+                           'hardcore survival challenge where a single breach sends you straight '
+                           'back to the beginning. Together they stretch the same simple rules in '
+                           'two directions, scarcity and punishment, which is exactly how a good '
+                           'remaster should add value.'),
+                          ('p',
+                           'Multiplayer returns from the classic console releases, and it is local '
+                           'on the same screen or device. In co-op, two players coordinate '
+                           'defenses and share resources on one lawn; in versus mode, one player '
+                           'commands the garden while the other directs the zombie horde. There is '
+                           "no native online matchmaking, which fits the game's living-room "
+                           'spirit: this is a pass-the-controller, argue-about-the-sunflowers kind '
+                           'of multiplayer, and on iPad or Apple TV it should be a holiday '
+                           'favourite.'),
+                          ('h2', 'Price, ads and the Android question'),
+                          ('p',
+                           'Apple Arcade costs $6.99 per month in the United States, with a '
+                           'one-month free trial for eligible new subscribers, and one '
+                           'subscription covers a family of up to six. Like every Apple Arcade '
+                           'title, Replanted contains zero advertisements, zero microtransactions '
+                           'and zero paywalls: the full game is included, and if you are eligible '
+                           'for a trial you can play it without any extra charge during the trial '
+                           'window. In a mobile market full of energy timers and gem shops, that '
+                           'clean model is a real part of the appeal.'),
+                          ('p',
+                           'Android players, however, are out of luck for now. EA states there are '
+                           'currently no plans for an Android release, and mobile access to '
+                           'Replanted is exclusive to Apple Arcade. The remaster itself is not new '
+                           'to other platforms: it launched on PC, PlayStation 4 and 5, Xbox One '
+                           'and Series X|S, and Nintendo Switch and Switch 2 on 23 October 2025. '
+                           "December's news is specifically the Apple Arcade arrival, with Party "
+                           'Mode as the reason to choose that version.'),
+                          ('h2', 'Why this December launch matters'),
+                          ('p',
+                           'December is usually ruled by huge console releases and holiday sales, '
+                           'so a gentle garden game headlining a subscription wave says something '
+                           'about where play is heading. Short, readable, funny strategy travels '
+                           'well: it fits a phone, a family tablet and a television, it welcomes '
+                           'new players in minutes, and it still rewards mastery years later. The '
+                           'same logic powers the best free online games on GoPlayNova, from '
+                           '{game:monster-survivors|Monster Survivors} to {game:garden-gems|Garden '
+                           'Gems}: one clear idea, deep progression, instant start, no '
+                           'installation.'),
+                          ('p',
+                           'There is also a nostalgia economy at work, and December is its high '
+                           'season. Remasters of beloved games let parents hand a favourite to '
+                           'their children in a form that looks right on modern screens, while '
+                           'services like Apple Arcade remove the friction of separate purchases. '
+                           'Replanted is almost engineered for that moment: famous characters, '
+                           'zero ads, local co-op on one device, and a party hat on every zombie.'),
+                          ('h2', 'Beginner tips for defending the lawn'),
+                          ('p',
+                           'New to the lawn? Plant Sunflowers early and often, because every later '
+                           'decision depends on your sun income, and do not leave a lane empty '
+                           'while you save for something fancy. Put cheap, sturdy wall plants in '
+                           'front of your shooters, keep one instant-clear plant in reserve for '
+                           'the lane that surprises you, and use the speed toggle only once your '
+                           'defense is stable. In Cloudy Day, protect your Sunflowers like '
+                           'royalty; in Rest in Peace, play the early waves conservatively, '
+                           'because one breach ends everything. And when the pressure lifts, '
+                           'switch Party Mode on: the confetti is earned.'),
+                          ('h2', 'Frequently asked questions'),
+                          ('h3', 'When did Plants vs. Zombies: Replanted launch on Apple Arcade?'),
+                          ('p',
+                           'It launched on Apple Arcade on 3 December 2026, alongside '
+                           'solitaire(ish), Prince of Persia: The Lost Crown+ and LEGO DUPLO '
+                           'Playtime.'),
+                          ('h3', 'What is Party Mode in Plants vs. Zombies: Replanted?'),
+                          ('p',
+                           'Party Mode is an Apple Arcade exclusive cosmetic theme: zombies in '
+                           'party outfits, piñata Cherry Bombs, confetti explosions, party '
+                           'lawnmowers and Sunflowers in sunglasses. It does not change gameplay '
+                           'balance and can be toggled in settings.'),
+                          ('h3',
+                           'Which devices can play Plants vs. Zombies: Replanted on Apple Arcade?'),
+                          ('p',
+                           'Supported iPhone, iPad, Mac, Apple TV and Apple Vision Pro devices. '
+                           'Progress syncs across Apple devices, and the game can be played '
+                           'offline after download.'),
+                          ('h3', 'Is Plants vs. Zombies: Replanted coming to Android?'),
+                          ('p',
+                           'EA says there are currently no plans for an Android release; mobile '
+                           'access is exclusive to Apple Arcade. The remaster is also on PC, '
+                           'PlayStation, Xbox and Nintendo Switch platforms since October 2025.'),
+                          ('h3', 'Does the Apple Arcade version have ads or in-app purchases?'),
+                          ('p',
+                           'No. Like all Apple Arcade games it has zero ads, zero '
+                           'microtransactions and zero paywalls. Apple Arcade is $6.99 per month '
+                           'in the US with a one-month free trial for eligible subscribers.')],
+                 'excerpt': 'Plants vs. Zombies: Replanted arrived on Apple Arcade on 3 December '
+                            '2026: the 2009 lawn-defense classic remastered in HD, with an '
+                            'exclusive Party Mode, new challenge modes and local co-op on the same '
+                            'device.',
+                 'seo_desc': 'Plants vs. Zombies: Replanted launched on Apple Arcade on 3 December '
+                             '2026 with exclusive Party Mode, Cloudy Day, Rest in Peace and local '
+                             'co-op. Devices, price and tips, plus free online games.',
+                 'seo_title': 'Plants vs. Zombies Replanted Apple Arcade Dec 2026: Party Mode '
+                              'Guide | Free Online Games News',
+                 'title': 'Plants vs. Zombies: Replanted Hits Apple Arcade: Party Mode, Cloudy Day '
+                          'and the Lawn Defense Classic Returns'},
+          'es': {'body': [('p',
+                           'Plants vs. Zombies: Replanted vuelve a los teléfonos este diciembre, y '
+                           'esta vez los zombis vienen vestidos de fiesta. PopCap Games y '
+                           'Electronic Arts llevaron el querido clásico de defensa por carriles a '
+                           'Apple Arcade el 3 de diciembre de 2026, con un modo Fiesta exclusivo '
+                           'que convierte todo el patio trasero en una celebración. Si creciste '
+                           'plantando girasoles y lanzaguisantes, o si simplemente te encantan los '
+                           'juegos de defensa de torres y los juegos gratis online que premian la '
+                           'planificación inteligente por encima de los reflejos rápidos, este es '
+                           'uno de los lanzamientos móviles más bienvenidos del mes.'),
+                          ('h2',
+                           'Plants vs. Zombies: Replanted en Apple Arcade: fecha de lanzamiento y '
+                           'dispositivos'),
+                          ('p',
+                           'El lanzamiento en Apple Arcade llegó el jueves 3 de diciembre de 2026, '
+                           'como el nombre principal de una oleada navideña de cuatro juegos para '
+                           'el servicio. Apple anunció la lista en noviembre: Plants vs. Zombies: '
+                           'Replanted llegó junto a solitaire(ish), un giro roguelike del clásico '
+                           'de cartas, Prince of Persia: The Lost Crown+ y LEGO DUPLO Playtime '
+                           'para los jugadores más pequeños. Es una mezcla deliberadamente '
+                           'variada, pero Replanted es el que la mayoría de los jugadores '
+                           'reconocerá al instante, porque el juego original de 2009 definió todo '
+                           'un género de estrategia amable y divertida.'),
+                          ('p',
+                           'En los dispositivos Apple, el juego funciona en iPhone, iPad, Mac, '
+                           'Apple TV y Apple Vision Pro, así que el mismo jardín puede acompañarte '
+                           'desde tu teléfono hasta la pantalla del salón. El progreso se '
+                           'sincroniza entre tus dispositivos Apple a través de iCloud y Game '
+                           'Center, y una vez descargado el juego, las campañas para un jugador y '
+                           'los modos multijugador locales funcionan totalmente sin conexión. Eso '
+                           'lo convierte en una opción excelente para viajar, para las tardes '
+                           'tranquilas y para cualquiera que quiera un juego completo en lugar de '
+                           'un escaparate con un juego adjunto.'),
+                          ('h2',
+                           '¿Qué es Plants vs. Zombies: Replanted? Una fiel remasterización en HD'),
+                          ('p',
+                           'Replanted no es una secuela ni una reinvención. EA lo describe como '
+                           'una remasterización moderna en alta definición del éxito de defensa de '
+                           'torres por carriles de PopCap de 2009, desarrollada por PopCap Games '
+                           'en colaboración con The Lost Pixels. La fórmula se mantiene '
+                           'exactamente igual de querida que entonces: los zombis avanzan '
+                           'arrastrando los pies por los carriles de tu jardín hacia tu casa, y tú '
+                           'gastas luz solar para plantar defensas en su camino. Los girasoles '
+                           'generan más sol, los lanzadores atacan a lo largo de su carril, las '
+                           'plantas muro ganan tiempo y las plantas especiales resuelven las '
+                           'emergencias cuando un carril empieza a derrumbarse.'),
+                          ('p',
+                           'Lo que cambia es la presentación y la comodidad. Los gráficos están '
+                           'remasterizados en HD con soporte panorámico de hasta 4K en pantallas '
+                           'compatibles, así que el jardín se ve nítido en teléfonos y televisores '
+                           'modernos. Entre las mejoras de calidad de vida hay un control de '
+                           'velocidad de juego que acelera la partida hasta 2,5 veces, un Imán '
+                           'Solar que recoge en masa los iconos de sol caídos por todo el jardín y '
+                           'una personalización ampliada del Árbol de la Sabiduría. Minijuegos '
+                           'clásicos como Bolos con Nueces, Tragaperras y Rompejarrones vuelven '
+                           'totalmente remasterizados, junto a la campaña de Aventura, los modos '
+                           'de puzles y las pruebas de supervivencia.'),
+                          ('p',
+                           'Esa claridad basada en carriles es exactamente la razón por la que el '
+                           'juego sigue funcionando tan bien en pantallas táctiles, y por la que '
+                           'los jugadores de navegador vuelven una y otra vez a la misma idea en '
+                           '{game:tower-defense-kingdom|Tower Defense Kingdom} y en el resto de '
+                           'nuestros {cat:strategy|juegos de estrategia}: lee los carriles, gasta '
+                           'tus recursos pronto y nunca dejes que una fila débil decida toda la '
+                           'batalla.'),
+                          ('h2', 'Modo Fiesta: el exclusivo de Apple Arcade'),
+                          ('p',
+                           'El extra estrella es el modo Fiesta, un tema visual festivo creado '
+                           'específicamente para Apple Arcade. Actívalo y el patio trasero recibe '
+                           'una renovación de celebración: los zombis llegan con gorros y trajes '
+                           'de fiesta, las Cerezas Bomba se convierten en piñatas explosivas, los '
+                           'zombis derrotados estallan en coloridas nubes de confeti, los '
+                           'cortacéspedes se vuelven brillantes y listos para la fiesta, y los '
+                           'girasoles lucen elegantes gafas de sol. Está desbloqueado desde el '
+                           'principio y puede activarse o desactivarse en cualquier momento desde '
+                           'el menú de ajustes.'),
+                          ('p',
+                           'Es importante destacar que el modo Fiesta es puramente cosmético. EA '
+                           'confirma que no cambia en absoluto la cadencia de disparo de las '
+                           'plantas, la salud de los zombis ni la dificultad de los niveles. Es la '
+                           'decisión correcta para una remasterización: el chiste funciona, las '
+                           'capturas brillan, pero el equilibrio que convirtió al original en un '
+                           'clásico queda intacto. Para los jugadores que regresan es una capa de '
+                           'pintura fresca; para los nuevos, es simplemente una forma muy alegre '
+                           'de conocer un diseño de hace diecisiete años que sigue pareciendo '
+                           'moderno.'),
+                          ('h2', 'Día Nublado, Descansa en Paz, cooperativo y modo versus'),
+                          ('p',
+                           'Más allá de la campaña, Replanted añade dos modos de desafío bien '
+                           'diferenciados. Día Nublado es una variante táctica en la que la luz '
+                           'solar está muy restringida, solo los girasoles producen sol y las '
+                           'nubes de lluvia que pasan ocultan partes de tu jardín, obligándote a '
+                           'planificar una economía antes de planificar un ataque. Descansa en Paz '
+                           'es el tipo de tensión opuesto: un desafío de supervivencia extremo en '
+                           'el que una sola brecha te devuelve directamente al principio. Juntos '
+                           'estiran las mismas reglas simples en dos direcciones, la escasez y el '
+                           'castigo, que es exactamente como una buena remasterización debería '
+                           'aportar valor.'),
+                          ('p',
+                           'El multijugador regresa de los clásicos lanzamientos de consola, y es '
+                           'local en la misma pantalla o dispositivo. En cooperativo, dos '
+                           'jugadores coordinan las defensas y comparten recursos en un mismo '
+                           'jardín; en el modo versus, un jugador comanda el jardín mientras el '
+                           'otro dirige la horda zombi. No hay emparejamiento online nativo, lo '
+                           'que encaja con el espíritu de salón del juego: es un multijugador de '
+                           'pasarse el mando y discutir por los girasoles, y en iPad o Apple TV '
+                           'debería convertirse en un favorito de las fiestas.'),
+                          ('h2', 'Precio, anuncios y la cuestión de Android'),
+                          ('p',
+                           'Apple Arcade cuesta $6.99 al mes en Estados Unidos, con un mes de '
+                           'prueba gratuita para los nuevos suscriptores elegibles, y una sola '
+                           'suscripción cubre a una familia de hasta seis personas. Como todos los '
+                           'títulos de Apple Arcade, Replanted no contiene anuncios, ni '
+                           'microtransacciones, ni muros de pago: el juego completo está incluido, '
+                           'y si eres elegible para una prueba puedes jugarlo sin ningún coste '
+                           'extra durante el periodo de prueba. En un mercado móvil lleno de '
+                           'temporizadores de energía y tiendas de gemas, ese modelo limpio es una '
+                           'parte real de su atractivo.'),
+                          ('p',
+                           'Los jugadores de Android, sin embargo, no tienen suerte por ahora. EA '
+                           'afirma que actualmente no hay planes para un lanzamiento en Android, y '
+                           'el acceso móvil a Replanted es exclusivo de Apple Arcade. La '
+                           'remasterización en sí no es nueva en otras plataformas: se lanzó en '
+                           'PC, PlayStation 4 y 5, Xbox One y Series X|S, y Nintendo Switch y '
+                           'Switch 2 el 23 de octubre de 2025. La noticia de diciembre es '
+                           'específicamente la llegada a Apple Arcade, con el modo Fiesta como la '
+                           'razón para elegir esa versión.'),
+                          ('h2', 'Por qué importa este lanzamiento de diciembre'),
+                          ('p',
+                           'Diciembre suele estar dominado por enormes lanzamientos de consola y '
+                           'rebajas navideñas, así que el hecho de que un apacible juego de '
+                           'jardines encabece una oleada de suscripción dice algo sobre hacia '
+                           'dónde se dirige el juego. La estrategia breve, legible y divertida '
+                           'viaja bien: encaja en un teléfono, en una tableta familiar y en un '
+                           'televisor, acoge a los nuevos jugadores en minutos y sigue premiando '
+                           'el dominio años después. La misma lógica impulsa los mejores juegos '
+                           'gratis online de GoPlayNova, desde {game:monster-survivors|Monster '
+                           'Survivors} hasta {game:garden-gems|Garden Gems}: una idea clara, '
+                           'progresión profunda, inicio instantáneo, sin instalación.'),
+                          ('p',
+                           'También hay una economía de la nostalgia en marcha, y diciembre es su '
+                           'temporada alta. Las remasterizaciones de juegos queridos permiten a '
+                           'los padres entregar un favorito a sus hijos en una forma que se ve '
+                           'bien en las pantallas modernas, mientras que servicios como Apple '
+                           'Arcade eliminan la fricción de las compras por separado. Replanted '
+                           'está casi diseñado para ese momento: personajes famosos, cero '
+                           'anuncios, cooperativo local en un dispositivo y un gorro de fiesta en '
+                           'cada zombi.'),
+                          ('h2', 'Consejos para principiantes para defender el jardín'),
+                          ('p',
+                           '¿Nuevo en el jardín? Planta girasoles pronto y a menudo, porque cada '
+                           'decisión posterior depende de tus ingresos de sol, y no dejes un '
+                           'carril vacío mientras ahorras para algo vistoso. Coloca plantas muro '
+                           'baratas y resistentes delante de tus lanzadores, guarda una planta de '
+                           'limpieza instantánea en reserva para el carril que te sorprenda y usa '
+                           'el control de velocidad solo cuando tu defensa sea estable. En Día '
+                           'Nublado, protege tus girasoles como a la realeza; en Descansa en Paz, '
+                           'juega las primeras oleadas con cautela, porque una sola brecha lo '
+                           'termina todo. Y cuando la presión disminuya, activa el modo Fiesta: el '
+                           'confeti te lo has ganado.'),
+                          ('h2', 'Preguntas frecuentes'),
+                          ('h3', '¿Cuándo se lanzó Plants vs. Zombies: Replanted en Apple Arcade?'),
+                          ('p',
+                           'Se lanzó en Apple Arcade el 3 de diciembre de 2026, junto a '
+                           'solitaire(ish), Prince of Persia: The Lost Crown+ y LEGO DUPLO '
+                           'Playtime.'),
+                          ('h3', '¿Qué es el modo Fiesta en Plants vs. Zombies: Replanted?'),
+                          ('p',
+                           'El modo Fiesta es un tema cosmético exclusivo de Apple Arcade: zombis '
+                           'con trajes de fiesta, Cerezas Bomba piñata, explosiones de confeti, '
+                           'cortacéspedes de fiesta y girasoles con gafas de sol. No cambia el '
+                           'equilibrio del juego y puede activarse o desactivarse en los ajustes.'),
+                          ('h3',
+                           '¿En qué dispositivos se puede jugar a Plants vs. Zombies: Replanted en '
+                           'Apple Arcade?'),
+                          ('p',
+                           'Dispositivos iPhone, iPad, Mac, Apple TV y Apple Vision Pro '
+                           'compatibles. El progreso se sincroniza entre dispositivos Apple y el '
+                           'juego puede jugarse sin conexión después de descargarlo.'),
+                          ('h3', '¿Plants vs. Zombies: Replanted llegará a Android?'),
+                          ('p',
+                           'EA dice que actualmente no hay planes para un lanzamiento en Android; '
+                           'el acceso móvil es exclusivo de Apple Arcade. La remasterización '
+                           'también está en plataformas PC, PlayStation, Xbox y Nintendo Switch '
+                           'desde octubre de 2025.'),
+                          ('h3',
+                           '¿La versión de Apple Arcade tiene anuncios o compras dentro de la '
+                           'aplicación?'),
+                          ('p',
+                           'No. Como todos los juegos de Apple Arcade, tiene cero anuncios, cero '
+                           'microtransacciones y cero muros de pago. Apple Arcade cuesta $6.99 al '
+                           'mes en EE. UU. con un mes de prueba gratuita para los suscriptores '
+                           'elegibles.')],
+                 'excerpt': 'Plants vs. Zombies: Replanted llegó a Apple Arcade el 3 de diciembre '
+                            'de 2026: el clásico de defensa del jardín de 2009 remasterizado en '
+                            'HD, con un modo Fiesta exclusivo, nuevos modos de desafío y '
+                            'cooperativo local en el mismo dispositivo.',
+                 'seo_desc': 'Plants vs. Zombies: Replanted llegó a Apple Arcade el 3 de diciembre '
+                             'de 2026 con el modo Fiesta exclusivo, Día Nublado, Descansa en Paz y '
+                             'cooperativo local. Dispositivos, precio y consejos, además de juegos '
+                             'gratis online.',
+                 'seo_title': 'Plants vs. Zombies Replanted en Apple Arcade dic. 2026: guía del '
+                              'modo Fiesta | Noticias de juegos gratis online',
+                 'title': 'Plants vs. Zombies: Replanted llega a Apple Arcade: modo Fiesta, Día '
+                          'Nublado y el regreso del clásico de defensa del jardín'},
+          'fr': {'body': [('p',
+                           'Plants vs. Zombies: Replanted est de retour sur les téléphones en ce '
+                           'mois de décembre, et cette fois les zombies sont habillés pour faire '
+                           'la fête. PopCap Games et Electronic Arts ont apporté le classique '
+                           'bien-aimé de défense par lignes sur Apple Arcade le 3 décembre 2026, '
+                           "avec un mode Fête exclusif qui transforme tout l'arrière-cour en "
+                           'célébration. Si vous avez grandi en plantant des tournesols et des '
+                           'lance-pois, ou si vous aimez simplement le tower defense et les jeux '
+                           'en ligne gratuits qui récompensent une planification intelligente '
+                           "plutôt que des réflexes rapides, c'est l'une des sorties mobiles les "
+                           'plus bienvenues du mois.'),
+                          ('h2',
+                           'Plants vs. Zombies: Replanted sur Apple Arcade : date de sortie et '
+                           'appareils'),
+                          ('p',
+                           'Le lancement sur Apple Arcade a eu lieu le jeudi 3 décembre 2026, en '
+                           "tête d'affiche d'une vague de quatre jeux pour les fêtes sur le "
+                           'service. Apple avait annoncé la sélection en novembre : Plants vs. '
+                           'Zombies: Replanted est arrivé aux côtés de solitaire(ish), une '
+                           'relecture roguelike du classique des cartes, de Prince of Persia: The '
+                           'Lost Crown+ et de LEGO DUPLO Playtime pour les plus jeunes joueurs. '
+                           "C'est un mélange volontairement varié, mais Replanted est celui que la "
+                           'plupart des joueurs reconnaîtront instantanément, parce que le jeu '
+                           'original de 2009 a défini tout un genre de stratégie conviviale et '
+                           'drôle.'),
+                          ('p',
+                           'Sur les appareils Apple, le jeu fonctionne sur iPhone, iPad, Mac, '
+                           'Apple TV et Apple Vision Pro, si bien que le même jardin peut vous '
+                           "suivre de votre téléphone à l'écran du salon. La progression se "
+                           'synchronise entre vos appareils Apple via iCloud et Game Center, et '
+                           'une fois le jeu téléchargé, les campagnes solo et les modes '
+                           'multijoueurs locaux fonctionnent entièrement hors ligne. Cela en fait '
+                           'un excellent choix pour les voyages, pour les soirées tranquilles, et '
+                           "pour tous ceux qui veulent un jeu complet plutôt qu'une vitrine de "
+                           'boutique avec un jeu attaché.'),
+                          ('h2',
+                           "Qu'est-ce que Plants vs. Zombies: Replanted ? Un remaster HD fidèle"),
+                          ('p',
+                           "Replanted n'est ni une suite ni une réinvention. EA le décrit comme un "
+                           'remaster moderne en haute définition du succès de tower defense par '
+                           'lignes de PopCap sorti en 2009, développé par PopCap Games en '
+                           'partenariat avec The Lost Pixels. La formule reste exactement aussi '
+                           "appréciée qu'elle l'était : les zombies avancent en traînant les pieds "
+                           'dans les lignes de votre jardin vers votre maison, et vous dépensez de '
+                           'la lumière du soleil pour planter des défenses sur leur chemin. Les '
+                           'tournesols génèrent plus de soleil, les lanceurs attaquent le long de '
+                           'leur ligne, les plantes-murs font gagner du temps, et les plantes '
+                           'spéciales règlent les urgences quand une ligne commence à '
+                           "s'effondrer."),
+                          ('p',
+                           "Ce qui change, c'est la présentation et le confort. Les graphismes "
+                           'sont remasterisés en HD avec une prise en charge du grand écran '
+                           "jusqu'à la 4K sur les écrans compatibles, si bien que le jardin paraît "
+                           'net sur les téléphones et téléviseurs modernes. Les améliorations de '
+                           'confort incluent un bouton de vitesse de jeu qui accélère la partie '
+                           "jusqu'à 2,5x, un Aimant à soleil qui ramasse en masse les icônes de "
+                           'soleil tombées sur le jardin, et une personnalisation étendue de '
+                           "l'Arbre de sagesse. Les mini-jeux classiques tels que le Bowling de "
+                           'noix, la Machine à sous et le Casse-vase reviennent entièrement '
+                           'remasterisés, aux côtés de la campagne Aventure, des modes puzzle et '
+                           'des épreuves de survie.'),
+                          ('p',
+                           'Cette clarté par lignes est exactement la raison pour laquelle le jeu '
+                           'fonctionne encore si bien sur les écrans tactiles, et pourquoi les '
+                           'joueurs sur navigateur reviennent sans cesse à la même idée dans '
+                           '{game:tower-defense-kingdom|Tower Defense Kingdom} et dans le reste de '
+                           'nos {cat:strategy|jeux de stratégie} : lisez les lignes, dépensez vos '
+                           'ressources tôt, et ne laissez jamais une rangée faible décider de '
+                           'toute la bataille.'),
+                          ('h2', "Mode Fête : l'exclusivité Apple Arcade"),
+                          ('p',
+                           'Le supplément vedette est le mode Fête, un thème visuel festif créé '
+                           "spécialement pour Apple Arcade. Activez-le et l'arrière-cour reçoit "
+                           'une transformation festive : les zombies arrivent avec des chapeaux et '
+                           'des tenues de fête, les Bombes cerises deviennent des piñatas '
+                           'explosives, les zombies vaincus éclatent en nuages colorés de '
+                           'confettis, les tondeuses à gazon deviennent lumineuses et prêtes pour '
+                           'la fête, et les tournesols portent des lunettes de soleil stylées. Il '
+                           'est débloqué immédiatement et peut être activé ou désactivé à tout '
+                           'moment depuis le menu des réglages.'),
+                          ('p',
+                           "Surtout, le mode Fête est purement cosmétique. EA confirme qu'il ne "
+                           'change ni la cadence de tir des plantes, ni la santé des zombies, ni '
+                           "la difficulté des niveaux. C'est le bon choix pour un remaster : la "
+                           "blague fonctionne, les captures d'écran chantent, mais l'équilibre qui "
+                           "a fait de l'original un classique reste intact. Pour les joueurs qui "
+                           "reviennent, c'est une nouvelle couche de peinture ; pour les nouveaux "
+                           "joueurs, c'est simplement une façon très joyeuse de découvrir un "
+                           'design vieux de dix-sept ans qui semble toujours moderne.'),
+                          ('h2', 'Jour nuageux, Repose en paix, modes coopération et versus'),
+                          ('p',
+                           'Au-delà de la campagne, Replanted ajoute deux modes défi distincts. '
+                           'Jour nuageux est une variation tactique où la lumière du soleil est '
+                           'sévèrement limitée, seuls les tournesols produisent du soleil, et des '
+                           'nuages de pluie de passage obscurcissent des parties de votre jardin, '
+                           'vous forçant à planifier une économie avant de planifier une attaque. '
+                           'Repose en paix est le type de tension opposé : un défi de survie '
+                           'hardcore où une seule brèche vous renvoie directement au début. '
+                           'Ensemble, ils étirent les mêmes règles simples dans deux directions, '
+                           'la pénurie et la punition, ce qui est exactement la façon dont un bon '
+                           'remaster devrait apporter de la valeur.'),
+                          ('p',
+                           'Le multijoueur revient des versions console classiques, et il est '
+                           'local sur le même écran ou le même appareil. En coopération, deux '
+                           'joueurs coordonnent les défenses et partagent les ressources sur un '
+                           'seul jardin ; en mode versus, un joueur commande le jardin pendant que '
+                           "l'autre dirige la horde de zombies. Il n'y a pas de matchmaking en "
+                           "ligne natif, ce qui correspond à l'esprit salon du jeu : c'est un "
+                           "multijoueur où l'on se passe la manette et où l'on se dispute à propos "
+                           'des tournesols, et sur iPad ou Apple TV, il devrait être un favori des '
+                           'fêtes.'),
+                          ('h2', 'Prix, publicités et la question Android'),
+                          ('p',
+                           'Apple Arcade coûte $6.99 par mois aux États-Unis, avec un essai '
+                           "gratuit d'un mois pour les nouveaux abonnés éligibles, et un "
+                           'abonnement couvre une famille de six personnes maximum. Comme tous les '
+                           'titres Apple Arcade, Replanted ne contient zéro publicité, zéro '
+                           'microtransaction et zéro mur payant : le jeu complet est inclus, et si '
+                           'vous êtes éligible à un essai, vous pouvez y jouer sans frais '
+                           "supplémentaires pendant la période d'essai. Dans un marché mobile "
+                           "plein de minuteurs d'énergie et de boutiques de gemmes, ce modèle "
+                           "propre fait vraiment partie de l'attrait."),
+                          ('p',
+                           "Les joueurs Android, cependant, n'ont pas de chance pour le moment. EA "
+                           "déclare qu'il n'y a actuellement aucun projet de sortie sur Android, "
+                           "et l'accès mobile à Replanted est exclusif à Apple Arcade. Le remaster "
+                           "lui-même n'est pas nouveau sur d'autres plateformes : il est sorti sur "
+                           'PC, PlayStation 4 et 5, Xbox One et Series X|S, et Nintendo Switch et '
+                           'Switch 2 le 23 octobre 2025. La nouvelle de décembre concerne '
+                           "spécifiquement l'arrivée sur Apple Arcade, avec le mode Fête comme "
+                           'raison de choisir cette version.'),
+                          ('h2', 'Pourquoi ce lancement de décembre compte'),
+                          ('p',
+                           "Décembre est habituellement dominé par d'énormes sorties console et "
+                           "les soldes des fêtes, alors un jeu de jardin tout doux en tête d'une "
+                           "vague d'abonnement dit quelque chose sur la direction que prend le "
+                           'jeu. Une stratégie courte, lisible et drôle voyage bien : elle tient '
+                           'sur un téléphone, une tablette familiale et un téléviseur, elle '
+                           'accueille les nouveaux joueurs en quelques minutes, et elle récompense '
+                           'toujours la maîtrise des années plus tard. La même logique alimente '
+                           'les meilleurs jeux en ligne gratuits sur GoPlayNova, de '
+                           '{game:monster-survivors|Monster Survivors} à {game:garden-gems|Garden '
+                           'Gems} : une idée claire, une progression profonde, un démarrage '
+                           'instantané, aucune installation.'),
+                          ('p',
+                           "Il y a aussi une économie de la nostalgie à l'œuvre, et décembre est "
+                           'sa haute saison. Les remasters de jeux bien-aimés permettent aux '
+                           'parents de transmettre un favori à leurs enfants sous une forme qui '
+                           'rend bien sur les écrans modernes, tandis que des services comme Apple '
+                           'Arcade suppriment la friction des achats séparés. Replanted est '
+                           'presque conçu pour ce moment : des personnages célèbres, zéro '
+                           'publicité, une coopération locale sur un seul appareil, et un chapeau '
+                           'de fête sur chaque zombie.'),
+                          ('h2', 'Conseils pour débutants pour défendre le jardin'),
+                          ('p',
+                           'Nouveau dans le jardin ? Plantez des tournesols tôt et souvent, parce '
+                           'que chaque décision ultérieure dépend de votre revenu en soleil, et ne '
+                           'laissez pas une ligne vide pendant que vous économisez pour quelque '
+                           'chose de sophistiqué. Placez des plantes-murs bon marché et robustes '
+                           "devant vos lanceurs, gardez une plante d'élimination instantanée en "
+                           "réserve pour la ligne qui vous surprend, et n'utilisez le bouton de "
+                           "vitesse qu'une fois votre défense stable. Dans Jour nuageux, protégez "
+                           'vos tournesols comme la royauté ; dans Repose en paix, jouez les '
+                           "premières vagues prudemment, parce qu'une seule brèche met fin à tout. "
+                           'Et quand la pression retombe, activez le mode Fête : les confettis '
+                           'sont mérités.'),
+                          ('h2', 'Questions fréquemment posées'),
+                          ('h3',
+                           'Quand Plants vs. Zombies: Replanted est-il sorti sur Apple Arcade ?'),
+                          ('p',
+                           'Il est sorti sur Apple Arcade le 3 décembre 2026, aux côtés de '
+                           'solitaire(ish), Prince of Persia: The Lost Crown+ et LEGO DUPLO '
+                           'Playtime.'),
+                          ('h3', "Qu'est-ce que le mode Fête dans Plants vs. Zombies: Replanted ?"),
+                          ('p',
+                           'Le mode Fête est un thème cosmétique exclusif à Apple Arcade : des '
+                           'zombies en tenues de fête, des Bombes cerises piñatas, des explosions '
+                           'de confettis, des tondeuses de fête et des tournesols en lunettes de '
+                           "soleil. Il ne change pas l'équilibre du jeu et peut être activé ou "
+                           'désactivé dans les réglages.'),
+                          ('h3',
+                           'Quels appareils peuvent jouer à Plants vs. Zombies: Replanted sur '
+                           'Apple Arcade ?'),
+                          ('p',
+                           'Les appareils iPhone, iPad, Mac, Apple TV et Apple Vision Pro '
+                           'compatibles. La progression se synchronise entre les appareils Apple, '
+                           'et le jeu peut être joué hors ligne après le téléchargement.'),
+                          ('h3', 'Plants vs. Zombies: Replanted arrive-t-il sur Android ?'),
+                          ('p',
+                           "EA dit qu'il n'y a actuellement aucun projet de sortie sur Android ; "
+                           "l'accès mobile est exclusif à Apple Arcade. Le remaster est aussi sur "
+                           'les plateformes PC, PlayStation, Xbox et Nintendo Switch depuis '
+                           'octobre 2025.'),
+                          ('h3',
+                           'La version Apple Arcade contient-elle des publicités ou des achats '
+                           'intégrés ?'),
+                          ('p',
+                           'Non. Comme tous les jeux Apple Arcade, elle contient zéro publicité, '
+                           'zéro microtransaction et zéro mur payant. Apple Arcade coûte $6.99 par '
+                           "mois aux États-Unis avec un essai gratuit d'un mois pour les abonnés "
+                           'éligibles.')],
+                 'excerpt': 'Plants vs. Zombies: Replanted est arrivé sur Apple Arcade le 3 '
+                            'décembre 2026 : le classique de défense du jardin de 2009 remasterisé '
+                            'en HD, avec un mode Fête exclusif, de nouveaux modes défi et une '
+                            'coopération locale sur le même appareil.',
+                 'seo_desc': 'Plants vs. Zombies: Replanted est sorti sur Apple Arcade le 3 '
+                             'décembre 2026 avec le mode Fête exclusif, Jour nuageux, Repose en '
+                             'paix et la coopération locale. Appareils, prix et conseils, plus des '
+                             'jeux en ligne gratuits.',
+                 'seo_title': 'Plants vs. Zombies Replanted Apple Arcade déc. 2026 : guide du mode '
+                              'Fête | Actualités jeux en ligne gratuits',
+                 'title': 'Plants vs. Zombies: Replanted arrive sur Apple Arcade : mode Fête, Jour '
+                          'nuageux et le retour du classique de défense du jardin'},
+          'pt': {'body': [('p',
+                           'Plants vs. Zombies: Replanted está de volta aos telemóveis neste '
+                           'dezembro, e desta vez os zombies vêm vestidos para a festa. A PopCap '
+                           'Games e a Electronic Arts trouxeram o adorado clássico de defesa por '
+                           'filas ao Apple Arcade a 3 de dezembro de 2026, completo com um Party '
+                           'Mode exclusivo que transforma todo o quintal numa celebração. Se '
+                           'cresceu a plantar girassóis e atiradores de ervilhas, ou se '
+                           'simplesmente adora tower defense e jogos grátis online que recompensam '
+                           'um bom planeamento em vez de reflexos rápidos, este é um dos '
+                           'lançamentos móveis mais bem-vindos do mês.'),
+                          ('h2',
+                           'Data de lançamento e dispositivos de Plants vs. Zombies: Replanted no '
+                           'Apple Arcade'),
+                          ('p',
+                           'O lançamento no Apple Arcade aconteceu na quinta-feira, 3 de dezembro '
+                           'de 2026, como o nome principal de uma vaga festiva de quatro jogos '
+                           'para o serviço. A Apple anunciou a lista em novembro: Plants vs. '
+                           'Zombies: Replanted chegou ao lado de solitaire(ish), uma reviravolta '
+                           'roguelike do clássico jogo de cartas, de Prince of Persia: The Lost '
+                           'Crown+ e de LEGO DUPLO Playtime, para os jogadores mais novos. É uma '
+                           'mistura deliberadamente variada, mas Replanted é aquele que a maioria '
+                           'dos jogadores reconhecerá de imediato, porque o jogo original de 2009 '
+                           'definiu todo um género de estratégia simpática e divertida.'),
+                          ('p',
+                           'Nos dispositivos Apple, o jogo funciona no iPhone, iPad, Mac, Apple TV '
+                           'e Apple Vision Pro, pelo que o mesmo relvado pode acompanhá-lo do '
+                           'telemóvel ao ecrã da sala. O progresso sincroniza entre os seus '
+                           'dispositivos Apple através do iCloud e do Game Center e, depois de o '
+                           'jogo ser transferido, as campanhas a solo e os modos multijogador '
+                           'locais funcionam totalmente offline. Isso torna-o uma excelente '
+                           'escolha para viagens, para noites tranquilas e para quem quer um jogo '
+                           'completo, em vez de uma montra de loja com um jogo agarrado.'),
+                          ('h2', 'O que é Plants vs. Zombies: Replanted? Um remaster HD fiel'),
+                          ('p',
+                           'Replanted não é uma sequela nem uma reinvenção. A EA descreve-o como '
+                           'um remaster moderno, em alta definição, do sucesso de tower defense '
+                           'por filas de 2009 da PopCap, desenvolvido pela PopCap Games em '
+                           'parceria com a The Lost Pixels. A fórmula mantém-se exatamente tão '
+                           'adorada como era: os zombies avançam arrastando-se pelas filas do seu '
+                           'relvado em direção à sua casa, e o jogador gasta luz solar para '
+                           'plantar defesas no caminho deles. Os girassóis geram mais sol, os '
+                           'atiradores atacam ao longo da sua fila, as plantas-muro ganham tempo e '
+                           'as plantas especiais resolvem emergências quando uma fila começa a '
+                           'ruir.'),
+                          ('p',
+                           'O que muda é a apresentação e o conforto. Os visuais são '
+                           'remasterizados em HD, com suporte para ecrã panorâmico até 4K nos '
+                           'ecrãs compatíveis, pelo que o jardim fica nítido nos telemóveis e '
+                           'televisores modernos. Entre os toques de qualidade de vida estão um '
+                           'botão de velocidade de jogo que acelera a partida até 2.5x, um Sun '
+                           'Magnet que recolhe em massa os ícones de sol caídos por todo o relvado '
+                           'e uma personalização alargada da Tree of Wisdom. Minijogos clássicos '
+                           'como Wall-Nut Bowling, Slot Machine e Vasebreaker regressam totalmente '
+                           'remasterizados, ao lado da campanha Adventure, dos modos de puzzles e '
+                           'das provas de sobrevivência.'),
+                          ('p',
+                           'Essa clareza por filas é exatamente a razão pela qual o jogo continua '
+                           'a funcionar tão bem em ecrãs táteis, e pela qual os jogadores de '
+                           'navegador continuam a regressar à mesma ideia em '
+                           '{game:tower-defense-kingdom|Tower Defense Kingdom} e no resto dos '
+                           'nossos {cat:strategy|jogos de estratégia}: leia as filas, gaste os '
+                           'seus recursos cedo e nunca deixe uma única fila fraca decidir toda a '
+                           'batalha.'),
+                          ('h2', 'Party Mode: o exclusivo do Apple Arcade'),
+                          ('p',
+                           'O extra principal é o Party Mode, um tema visual festivo criado '
+                           'especificamente para o Apple Arcade. Ative-o e o quintal ganha uma '
+                           'transformação de festa: os zombies chegam com chapéus e roupas de '
+                           'festa, as Cherry Bombs tornam-se piñatas explosivas, os zombies '
+                           'derrotados rebentam em nuvens coloridas de confettis, os corta-relvas '
+                           'ficam vibrantes e prontos para a festa, e os girassóis exibem óculos '
+                           'de sol cheios de estilo. Fica desbloqueado de imediato e pode ser '
+                           'ligado ou desligado a qualquer momento no menu de definições.'),
+                          ('p',
+                           'Fundamentalmente, o Party Mode é puramente cosmético. A EA confirma '
+                           'que não altera de forma alguma as cadências de tiro das plantas, a '
+                           'saúde dos zombies nem a dificuldade dos níveis. É a decisão certa para '
+                           'um remaster: a piada funciona, as capturas de ecrã brilham, mas o '
+                           'equilíbrio que fez do original um clássico fica intocado. Para os '
+                           'jogadores que regressam, é uma camada fresca de tinta; para os novos '
+                           'jogadores, é simplesmente uma forma muito alegre de conhecer um design '
+                           'com dezassete anos que ainda parece moderno.'),
+                          ('h2', 'Cloudy Day, Rest in Peace, modos cooperativo e versus'),
+                          ('p',
+                           'Além da campanha, Replanted acrescenta dois modos de desafio '
+                           'distintos. Cloudy Day é uma variação tática em que a luz solar é '
+                           'severamente limitada, só os girassóis produzem sol e nuvens de chuva '
+                           'passageiras escondem partes do seu relvado, obrigando-o a planear uma '
+                           'economia antes de planear um ataque. Rest in Peace é o tipo oposto de '
+                           'tensão: um desafio de sobrevivência hardcore em que uma única brecha o '
+                           'manda diretamente de volta ao início. Juntos, esticam as mesmas regras '
+                           'simples em duas direções, escassez e punição, que é exatamente a forma '
+                           'como um bom remaster deve acrescentar valor.'),
+                          ('p',
+                           'O multijogador regressa dos clássicos lançamentos de consola, e é '
+                           'local, no mesmo ecrã ou dispositivo. No modo cooperativo, dois '
+                           'jogadores coordenam as defesas e partilham recursos num único relvado; '
+                           'no modo versus, um jogador comanda o jardim enquanto o outro dirige a '
+                           'horda de zombies. Não há matchmaking online nativo, o que combina com '
+                           'o espírito de sala de estar do jogo: é um multijogador de passar o '
+                           'comando e discutir por causa dos girassóis, e no iPad ou na Apple TV '
+                           'deverá ser um favorito das festas.'),
+                          ('h2', 'Preço, anúncios e a questão do Android'),
+                          ('p',
+                           'O Apple Arcade custa $6.99 por mês nos Estados Unidos, com um mês de '
+                           'teste gratuito para novos subscritores elegíveis, e uma subscrição '
+                           'cobre uma família até seis pessoas. Como todos os títulos do Apple '
+                           'Arcade, Replanted contém zero anúncios, zero microtransações e zero '
+                           'paywalls: o jogo completo está incluído e, se for elegível para um '
+                           'teste, pode jogá-lo sem qualquer custo extra durante o período de '
+                           'teste. Num mercado móvel cheio de temporizadores de energia e lojas de '
+                           'gemas, esse modelo limpo é uma parte real do atrativo.'),
+                          ('p',
+                           'Os jogadores de Android, no entanto, ficam sem sorte por agora. A EA '
+                           'afirma que atualmente não há planos para um lançamento no Android e '
+                           'que o acesso móvel a Replanted é exclusivo do Apple Arcade. O remaster '
+                           'em si não é novo noutras plataformas: foi lançado para PC, PlayStation '
+                           '4 e 5, Xbox One e Series X|S, e Nintendo Switch e Switch 2 a 23 de '
+                           'outubro de 2025. A novidade de dezembro é especificamente a chegada ao '
+                           'Apple Arcade, com o Party Mode como razão para escolher essa versão.'),
+                          ('h2', 'Porque é que este lançamento de dezembro importa'),
+                          ('p',
+                           'Dezembro é normalmente dominado por enormes lançamentos de consola e '
+                           'saldos festivos, pelo que um jogo de jardim tranquilo a encabeçar uma '
+                           'vaga de subscrição diz algo sobre para onde o jogo está a caminhar. '
+                           'Uma estratégia curta, legível e divertida viaja bem: cabe num '
+                           'telemóvel, num tablet familiar e numa televisão, acolhe novos '
+                           'jogadores em minutos e continua a recompensar o domínio anos depois. A '
+                           'mesma lógica alimenta os melhores jogos grátis online no GoPlayNova, '
+                           'de {game:monster-survivors|Monster Survivors} a '
+                           '{game:garden-gems|Garden Gems}: uma ideia clara, progressão profunda, '
+                           'início instantâneo, sem instalação.'),
+                          ('p',
+                           'Há também uma economia da nostalgia em ação, e dezembro é a sua época '
+                           'alta. Os remasters de jogos adorados permitem aos pais entregar um '
+                           'favorito aos filhos numa forma que fica bem nos ecrãs modernos, '
+                           'enquanto serviços como o Apple Arcade removem o atrito das compras '
+                           'separadas. Replanted parece quase concebido para esse momento: '
+                           'personagens famosas, zero anúncios, cooperativo local num único '
+                           'dispositivo e um chapéu de festa em cada zombie.'),
+                          ('h2', 'Dicas para principiantes defenderem o relvado'),
+                          ('p',
+                           'É novo no relvado? Plante girassóis cedo e muitas vezes, porque todas '
+                           'as decisões posteriores dependem do seu rendimento de sol, e não deixe '
+                           'uma fila vazia enquanto poupa para algo mais requintado. Coloque '
+                           'plantas-muro baratas e robustas à frente dos seus atiradores, guarde '
+                           'uma planta de limpeza instantânea de reserva para a fila que o '
+                           'surpreender e use o botão de velocidade apenas quando a sua defesa '
+                           'estiver estável. Em Cloudy Day, proteja os seus girassóis como '
+                           'realeza; em Rest in Peace, jogue as primeiras vagas de forma '
+                           'conservadora, porque uma única brecha acaba com tudo. E quando a '
+                           'pressão abrandar, ligue o Party Mode: os confettis foram merecidos.'),
+                          ('h2', 'Perguntas frequentes'),
+                          ('h3',
+                           'Quando foi lançado Plants vs. Zombies: Replanted no Apple Arcade?'),
+                          ('p',
+                           'Foi lançado no Apple Arcade a 3 de dezembro de 2026, ao lado de '
+                           'solitaire(ish), Prince of Persia: The Lost Crown+ e LEGO DUPLO '
+                           'Playtime.'),
+                          ('h3', 'O que é o Party Mode em Plants vs. Zombies: Replanted?'),
+                          ('p',
+                           'O Party Mode é um tema cosmético exclusivo do Apple Arcade: zombies '
+                           'com roupas de festa, Cherry Bombs em forma de piñata, explosões de '
+                           'confettis, corta-relvas de festa e girassóis de óculos de sol. Não '
+                           'altera o equilíbrio da jogabilidade e pode ser ativado ou desativado '
+                           'nas definições.'),
+                          ('h3',
+                           'Que dispositivos podem jogar Plants vs. Zombies: Replanted no Apple '
+                           'Arcade?'),
+                          ('p',
+                           'Dispositivos iPhone, iPad, Mac, Apple TV e Apple Vision Pro '
+                           'compatíveis. O progresso sincroniza entre dispositivos Apple e o jogo '
+                           'pode ser jogado offline depois da transferência.'),
+                          ('h3', 'Plants vs. Zombies: Replanted vai chegar ao Android?'),
+                          ('p',
+                           'A EA diz que atualmente não há planos para um lançamento no Android; o '
+                           'acesso móvel é exclusivo do Apple Arcade. O remaster também está no '
+                           'PC, PlayStation, Xbox e plataformas Nintendo Switch desde outubro de '
+                           '2025.'),
+                          ('h3',
+                           'A versão do Apple Arcade tem anúncios ou compras dentro da aplicação?'),
+                          ('p',
+                           'Não. Como todos os jogos do Apple Arcade, tem zero anúncios, zero '
+                           'microtransações e zero paywalls. O Apple Arcade custa $6.99 por mês '
+                           'nos EUA, com um mês de teste gratuito para subscritores elegíveis.')],
+                 'excerpt': 'Plants vs. Zombies: Replanted chegou ao Apple Arcade a 3 de dezembro '
+                            'de 2026: o clássico de defesa do relvado de 2009 remasterizado em HD, '
+                            'com um Party Mode exclusivo, novos modos de desafio e cooperativo '
+                            'local no mesmo dispositivo.',
+                 'seo_desc': 'Plants vs. Zombies: Replanted foi lançado no Apple Arcade a 3 de '
+                             'dezembro de 2026, com Party Mode exclusivo, Cloudy Day, Rest in '
+                             'Peace e cooperativo local. Dispositivos, preço e dicas, além de '
+                             'jogos grátis online.',
+                 'seo_title': 'Plants vs. Zombies Replanted no Apple Arcade, dezembro de 2026: '
+                              'guia do Party Mode | Notícias de jogos grátis online',
+                 'title': 'Plants vs. Zombies: Replanted chega ao Apple Arcade: Party Mode, Cloudy '
+                          'Day e o regresso do clássico de defesa do relvado'}},
+ 'inline': 'sunflower-garden-lawn-photo.webp',
+ 'inline_alt': {'ar': 'صورة حقيقية لحقل عباد شمس في كامل إزهاره تحت سماء صافية، صفوف من الأزهار '
+                      'الصفراء تمتد حتى خط أشجار أخضر، تستحضر دفاع الحديقة في Plants vs. Zombies: '
+                      'Replanted',
+                'en': 'Real photograph of a sunflower field in full bloom under a clear sky, rows '
+                      'of yellow sunflowers stretching to a green treeline, evoking the lawn '
+                      'defense of Plants vs. Zombies: Replanted',
+                'es': 'Fotografía real de un campo de girasoles en plena floración bajo un cielo '
+                      'despejado, filas de flores amarillas hasta una línea de árboles verdes, '
+                      'evocando la defensa del jardín de Plants vs. Zombies: Replanted',
+                'fr': 'Photographie réelle d’un champ de tournesols en pleine floraison sous un '
+                      'ciel dégagé, des rangées de fleurs jaunes jusqu’à une lisière d’arbres '
+                      'verts, évoquant la défense du jardin de Plants vs. Zombies: Replanted',
+                'pt': 'Fotografia real de um campo de girassóis em plena floração sob um céu '
+                      'limpo, filas de flores amarelas até uma linha de árvores verdes, evocando a '
+                      'defesa do relvado de Plants vs. Zombies: Replanted'},
+ 'inline_kind': 'real',
+ 'related': ['tower-defense-kingdom', 'monster-survivors', 'garden-gems', 'mahjong-garden'],
+ 'slug': 'plants-vs-zombies-replanted-apple-arcade-december-2026-party-mode'},
+{'date': '2026-12-24',
  'hero': 'die-in-the-dungeon-dice-figurines-map-photo.webp',
  'hero_kind': 'real',
  'i18n': {'ar': {'body': [('p',
