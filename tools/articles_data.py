@@ -17,6 +17,885 @@
 # Arabic copy is Fusha (owner order). No invented statistics or fake news.
 ARTICLES = [
 {'date': '2026-12-24',
+ 'slug': 'dispatch-mobile-december-2026-free-episodes-season-2',
+ 'hero': 'dispatch-mobile-city-night-phone-photo.webp',
+ 'hero_kind': 'real',
+ 'inline': 'dispatch-superhero-dispatch-office-art.webp',
+ 'inline_kind': 'generated',
+ 'inline_alt': {'en': 'Original comic-style illustration of a tired superhero dispatcher with a '
+                      'headset at a glowing city-map desk while caped heroes wait by a neon city '
+                      'window',
+                'ar': 'رسم أصلي بأسلوب القصص المصورة لمنسق أبطال خارقين متعب يرتدي سماعة عند مكتب '
+                      'خريطة مدينة متوهجة بينما ينتظر أبطال بأردية قرب نافذة مدينة نيون',
+                'fr': "Illustration originale façon bande dessinée d'un répartiteur de super-héros "
+                      'fatigué avec casque devant une carte de ville lumineuse, héros capés près '
+                      "d'une fenêtre sur une ville néon",
+                'es': 'Ilustración original estilo cómic de un despachador de superhéroes cansado '
+                      'con auriculares ante un mapa urbano luminoso, con héroes con capa junto a '
+                      'una ventana de ciudad neón',
+                'pt': 'Ilustração original estilo banda desenhada de um despachante de '
+                      'super-heróis cansado com auscultadores diante de um mapa urbano luminoso, '
+                      'com heróis de capa junto a uma janela de cidade néon'},
+ 'related': ['escape-room-mysteries',
+             'tower-defense-kingdom',
+             'monster-survivors',
+             'difference-detective-world-wonders'],
+ 'i18n': {'en': {'title': 'Dispatch Comes to Mobile: Four Free Episodes, Season 2 Confirmed and '
+                          'Your Choices Carry Over',
+                 'seo_title': 'Dispatch Mobile Dec 2026: Free Episodes, Price, Season 2 | Free '
+                              'Online Games News',
+                 'seo_desc': 'Dispatch launched on iOS and Android on 9 December 2026 with four '
+                             'free episodes, a $19.99 full unlock and Season 2 confirmed. Devices, '
+                             'price, tips and free online games.',
+                 'excerpt': 'Dispatch launched on iOS and Android on 9 December 2026: four of '
+                            'eight episodes free, a $19.99 full-season unlock, vertical touch '
+                            'play, and Season 2 confirmed with choices carrying over.',
+                 'body': [('p',
+                           'Dispatch has reached phones, and it may be the most interesting mobile '
+                           'game launch of December 2026 for anyone who loves story games. AdHoc '
+                           'Studio released the superhero workplace comedy on iOS and Android on 9 '
+                           'December 2026, with Google Play Games on PC support arriving the same '
+                           'day. The first four of its eight episodes are free, the full season '
+                           'unlock is listed at $19.99 in the United States with regional prices '
+                           'varying, and the whole experience has been rebuilt for touch controls '
+                           'and vertical play. If you enjoy narrative choices, management '
+                           'decisions and free online games that respect your time, this is a '
+                           'release worth understanding before you tap download.'),
+                          ('h2', 'What is Dispatch and why did it become a hit?'),
+                          ('p',
+                           'Dispatch puts you in the headset of Robert Robertson III, once the '
+                           'armored hero Mecha Man, who loses his suit and takes a desk job '
+                           'coordinating a team of dysfunctional superheroes. Instead of punching '
+                           'villains yourself, you watch a city map, read incoming emergencies, '
+                           'choose which hero to send, balance powers, stamina and personalities, '
+                           'and live with the consequences when a mission goes sideways. Between '
+                           'shifts, branching dialogue scenes let you build friendships, spark '
+                           'rivalries and decide what kind of leader Robert becomes.'),
+                          ('p',
+                           'The studio behind it matters. AdHoc Studio was founded by former '
+                           'Telltale developers, the team tradition behind episodic choice-driven '
+                           'adventures, and Dispatch leans into that strength: sharp writing, '
+                           'expressive animation, cliffhangers and decisions that echo later. '
+                           "Reports around the game's first anniversary put its audience at more "
+                           'than five million players, after roughly one million copies in its '
+                           'first ten days in October 2025. Those figures are reported generally '
+                           'rather than audited here, but they explain why a phone version was '
+                           'only a matter of time.'),
+                          ('h2', 'The mobile version: free episodes, price and vertical play'),
+                          ('p',
+                           'The mobile edition is not a lazy port. AdHoc says the interface was '
+                           'rebuilt for touch and for playing vertically, which suits Dispatch '
+                           'perfectly: a city map, hero cards and dialogue choices all fit a '
+                           'portrait phone screen, and a shift can be played in short sessions on '
+                           'a bus or during a break. The base game is described as uncensored, so '
+                           'mobile players are not getting a cut-down script.'),
+                          ('p',
+                           'The pricing model is the headline. Episodes one to four are free, '
+                           'giving you half the season to decide whether the humor and the '
+                           'dispatch desk click for you, and the complete unlock is $19.99 in US '
+                           'pricing, with the exact amount varying by region and store. That is a '
+                           'premium price by mobile standards, but it is a single purchase for a '
+                           'complete season rather than a stream of energy timers and cosmetic '
+                           'packs. One caution reported by several outlets at launch: the Google '
+                           'Play web listing at times showed an upfront purchase price instead of '
+                           'a free download, so check what your own device store shows before '
+                           'paying, especially if you only want the free episodes first.'),
+                          ('h2', 'Devices and requirements to check before downloading'),
+                          ('p',
+                           'On Apple devices, Dispatch requires iOS or iPadOS 26.0 or later, which '
+                           'is a high bar that will leave older iPhones and iPads behind. Check '
+                           'your system version in Settings before you get your hopes up. On '
+                           'Android, compatibility depends on your device and what the Google Play '
+                           'listing says for your model, so the store page on your own phone is '
+                           'the reliable test. Google Play Games on PC support also launched the '
+                           'same day, giving some players a bigger-screen route into the same '
+                           'mobile edition.'),
+                          ('p',
+                           'Because the game is episodic and choice-driven, storage and patience '
+                           'both matter: download on Wi-Fi, and give the first episode a proper '
+                           'sitting rather than judging it in two minutes. The opening teaches the '
+                           'dispatch map gradually, and the comedy lands better once the team '
+                           'dynamics start colliding. If you prefer instant play with nothing to '
+                           'install, our {cat:strategy|strategy games} and '
+                           '{game:tower-defense-kingdom|Tower Defense Kingdom} scratch a similar '
+                           'planning itch directly in the browser.'),
+                          ('h2', 'How the gameplay loop actually works'),
+                          ('p',
+                           'A typical shift is a small management puzzle. Emergencies appear '
+                           'across the city, each with requirements: strength, speed, charisma, '
+                           'intelligence or a specific power. You assign heroes whose stats and '
+                           'abilities fit, sometimes sending a pair, and then wait while they '
+                           'travel and resolve the call. Heroes get tired, get hurt, argue, level '
+                           'up and unlock new abilities, so the roster you build across episodes '
+                           'becomes your real progression system.'),
+                          ('p',
+                           'The twist is that the best statistical choice is not always the best '
+                           'story choice. Sending a volatile hero to a delicate negotiation may '
+                           'succeed on paper and explode in the cutscene, while benching someone '
+                           'repeatedly can sour a relationship you need later. Hacking mini-games '
+                           'break up the desk work, and timed dialogue choices keep conversations '
+                           'tense. It is closer to a management visual novel than an action game, '
+                           'which is exactly why it translates so well to a phone.'),
+                          ('h2', 'Season 2 is confirmed, and your choices carry over'),
+                          ('p',
+                           'The mobile launch arrived with bigger news for existing fans. In early '
+                           'December 2026, AdHoc confirmed that Dispatch Season 2 is in early '
+                           'development, with Aaron Paul returning as Robert Robertson III. '
+                           'Crucially, choices from Season 1 will carry over, so the relationships '
+                           'and decisions you make on your phone now are meant to matter later. No '
+                           'release window or platform list has been announced yet, and AdHoc is '
+                           'self-developing and self-publishing, so treat any rumored date with '
+                           'skepticism until the studio speaks.'),
+                          ('p',
+                           'That carry-over makes the free episodes more than a demo: they are the '
+                           'start of a longer story. If you played Season 1 elsewhere, think about '
+                           'whether you want your canonical choices on mobile or on your original '
+                           'platform. If you are new, starting now means you can finish the season '
+                           'well before Season 2 and join the conversation while the community is '
+                           'active.'),
+                          ('h2', 'Is Dispatch worth it compared with other mobile story games?'),
+                          ('p',
+                           'Mobile stores are full of free-to-play story games that sell chapters, '
+                           'keys and romance options one tap at a time. Dispatch offers the '
+                           'opposite bargain: four episodes free, one clear unlock price, a '
+                           'complete season, no energy system standing between you and the next '
+                           'scene. For players who value writing and production quality, that '
+                           'transparency is refreshing, even if $19.99 is real money on a phone.'),
+                          ('p',
+                           'The trade-offs are equally clear. There is no traditional action '
+                           'gameplay, the Apple system requirement is steep, and the Android store '
+                           'listing confusion at launch means you should read the price line '
+                           'carefully. Players who want quick arcade loops may prefer our '
+                           '{cat:arcade|arcade games} or a mystery session in '
+                           '{game:escape-room-mysteries|Escape Room Mysteries}, while narrative '
+                           'fans will feel at home within minutes.'),
+                          ('h2', 'Tips for your first shift as dispatcher'),
+                          ('p',
+                           'First, read hero traits, not just numbers: synergies and weaknesses '
+                           'decide close calls. Second, do not send your strongest hero to every '
+                           'emergency, because fatigue and injuries will punish a one-hero '
+                           'strategy when three calls arrive at once. Third, answer dialogue '
+                           'honestly on your first run; the game remembers consistency, and trying '
+                           'to please everyone usually pleases no one. Finally, finish an episode '
+                           'in one sitting when you can, because the cliffhangers are designed to '
+                           'be discussed, not forgotten in a downloads folder.'),
+                          ('p',
+                           'Above all, remember that failure is content in Dispatch. A botched '
+                           'call, an angry teammate or a humiliating press moment often leads to '
+                           'the funniest and most human scenes. Chasing a perfect record can '
+                           'flatten the story, while a messy first season gives Season 2 something '
+                           'interesting to inherit.'),
+                          ('h2', 'Frequently asked questions about Dispatch on mobile'),
+                          ('p',
+                           'When did Dispatch launch on mobile? AdHoc Studio released it on iOS '
+                           'and Android on 9 December 2026, with Google Play Games on PC support '
+                           'the same day.'),
+                          ('p',
+                           'How many episodes are free? The first four of eight episodes are free. '
+                           'The full unlock is listed at $19.99 in the United States, with prices '
+                           'varying by region, so confirm the amount in your local store.'),
+                          ('p',
+                           'What devices can run it? Apple devices need iOS or iPadOS 26.0 or '
+                           'later. Android compatibility depends on the device and the Google Play '
+                           'listing shown on your phone.'),
+                          ('p',
+                           'Is Season 2 really happening? Yes. AdHoc confirmed in early December '
+                           '2026 that Season 2 is in early development, Aaron Paul returns as '
+                           'Robert Robertson III, and Season 1 choices carry over, but no release '
+                           'window has been announced.'),
+                          ('p',
+                           'Where can I play something similar for free right now? Browse our '
+                           '{articles|articles section} for more gaming trends, or jump into free '
+                           'online games on GoPlayNova, where more than 120 games are available '
+                           'and new ones are added continually, with no downloads and no '
+                           'sign-up.')]},
+          'ar': {'title': 'Dispatch تصل إلى الهاتف: أربع حلقات مجانية والموسم الثاني مؤكد وخياراتك '
+                          'تنتقل معك',
+                 'seo_title': 'Dispatch على الهاتف في December 2026: الحلقات المجانية والسعر '
+                              'والموسم الثاني | أخبار ألعاب مجانية أونلاين',
+                 'seo_desc': 'أُطلقت Dispatch على iOS وAndroid في 9 December 2026 مع أربع حلقات '
+                             'مجانية وفتح كامل بسعر 19.99 دولارًا والموسم الثاني مؤكد. الأجهزة '
+                             'والسعر والنصائح وألعاب مجانية أونلاين.',
+                 'excerpt': 'أُطلقت Dispatch على iOS وAndroid في 9 December 2026: أربع من ثماني '
+                            'حلقات مجانية، وفتح الموسم كاملًا بسعر 19.99 دولارًا، ولعب عمودي '
+                            'باللمس، والموسم الثاني مؤكد مع انتقال الخيارات.',
+                 'body': [('p',
+                           'وصلت Dispatch إلى الهواتف، وقد تكون أهم إصدار للهاتف في December 2026 '
+                           'لكل من يحب ألعاب القصة. فقد أطلق AdHoc Studio كوميديا الأبطال الخارقين '
+                           'في مكان العمل على iOS وAndroid في 9 December 2026، مع دعم Google Play '
+                           'Games على الحاسوب في اليوم نفسه. الحلقات الأربع الأولى من أصل ثماني '
+                           'حلقات مجانية، وفتح الموسم كاملًا معروض بسعر 19.99 دولارًا في الولايات '
+                           'المتحدة مع اختلاف الأسعار حسب المنطقة، وقد أُعيد بناء التجربة كلها '
+                           'للمس واللعب العمودي. إذا كنت تحب الخيارات السردية وقرارات الإدارة '
+                           'وألعابًا مجانية أونلاين تحترم وقتك، فهذا إصدار يستحق أن تفهمه قبل '
+                           'الضغط على زر التنزيل.'),
+                          ('h2', 'ما هي Dispatch ولماذا أصبحت ناجحة؟'),
+                          ('p',
+                           'تضعك Dispatch في سماعة Robert Robertson III، البطل المدرّع Mecha Man '
+                           'سابقًا، الذي يفقد بدلته ويعمل خلف مكتب لتنسيق فريق من الأبطال الخارقين '
+                           'المختلين. بدلًا من ضرب الأشرار بنفسك، تراقب خريطة مدينة، وتقرأ الطوارئ '
+                           'الواردة، وتختار البطل الذي ترسله، وتوازن بين القوى والتحمل والشخصيات، '
+                           'وتتحمل العواقب عندما تنحرف مهمة عن مسارها. وبين الورديات، تتيح مشاهد '
+                           'حوار متفرعة بناء الصداقات وإشعال المنافسات وتقرير نوع القائد الذي '
+                           'سيصبحه Robert.'),
+                          ('p',
+                           'الاستوديو الذي يقف خلفها مهم أيضًا. فقد أسس AdHoc Studio مطورون سابقون '
+                           'من Telltale، أصحاب تقليد مغامرات الحلقات القائمة على الخيارات، وتعتمد '
+                           'Dispatch على هذه القوة: كتابة حادة ورسوم معبّرة ونهايات مشوقة وقرارات '
+                           'يتردد صداها لاحقًا. وتشير تقارير حول الذكرى الأولى للعبة إلى أن '
+                           'جمهورها تجاوز خمسة ملايين لاعب، بعد نحو مليون نسخة في أول عشرة أيام في '
+                           'October 2025. تُذكر هذه الأرقام بصورة عامة لا مدققة هنا، لكنها تفسر '
+                           'لماذا كانت نسخة الهاتف مسألة وقت فقط.'),
+                          ('h2', 'نسخة الهاتف: الحلقات المجانية والسعر واللعب العمودي'),
+                          ('p',
+                           'نسخة الهاتف ليست نقلًا كسولًا. يقول AdHoc إن الواجهة أُعيد بناؤها للمس '
+                           'وللعب العمودي، وهو ما يناسب Dispatch تمامًا: خريطة مدينة وبطاقات أبطال '
+                           'وخيارات حوار تناسب شاشة هاتف عمودية، ويمكن لعب وردية في جلسات قصيرة في '
+                           'الحافلة أو أثناء استراحة. وتوصف اللعبة الأساسية بأنها غير خاضعة '
+                           'للرقابة، فلا يحصل لاعبو الهاتف على نص مختصر.'),
+                          ('p',
+                           'نموذج السعر هو العنوان الأبرز. الحلقات من الأولى إلى الرابعة مجانية، '
+                           'ما يمنحك نصف الموسم لتقرر ما إذا كانت الكوميديا ومكتب التنسيق '
+                           'يناسبانك، وفتح اللعبة كاملة بسعر 19.99 دولارًا في التسعير الأمريكي، مع '
+                           'اختلاف المبلغ الدقيق حسب المنطقة والمتجر. هذا سعر مرتفع بمعايير '
+                           'الهاتف، لكنه شراء واحد لموسم كامل بدلًا من سيل مؤقتات الطاقة وحزم '
+                           'الزينة. وتنبيه واحد ذكرته عدة وسائل عند الإطلاق: أظهرت صفحة Google '
+                           'Play على الويب أحيانًا سعر شراء مقدمًا بدلًا من تنزيل مجاني، لذا تحقق '
+                           'مما يعرضه متجر جهازك قبل الدفع، خاصة إذا أردت الحلقات المجانية أولًا.'),
+                          ('h2', 'الأجهزة والمتطلبات التي يجب التحقق منها قبل التنزيل'),
+                          ('p',
+                           'على أجهزة Apple، تتطلب Dispatch نظام iOS أو iPadOS 26.0 أو أحدث، وهو '
+                           'شرط مرتفع سيترك أجهزة iPhone وiPad الأقدم خارجًا. تحقق من إصدار نظامك '
+                           'في الإعدادات قبل أن ترفع آمالك. وعلى Android، يعتمد التوافق على جهازك '
+                           'وما تعرضه صفحة Google Play لطرازك، لذا فصفحة المتجر على هاتفك هي '
+                           'الاختبار الموثوق. كما أُطلق دعم Google Play Games على الحاسوب في اليوم '
+                           'نفسه، ما يمنح بعض اللاعبين طريقًا بشاشة أكبر إلى نسخة الهاتف نفسها.'),
+                          ('p',
+                           'لأن اللعبة حلقية وقائمة على الخيارات، تهم المساحة والصبر معًا: نزّل '
+                           'عبر Wi-Fi، وامنح الحلقة الأولى جلسة حقيقية بدلًا من الحكم عليها في '
+                           'دقيقتين. تعلّمك البداية خريطة التنسيق تدريجيًا، وتصل الكوميديا بصورة '
+                           'أفضل عندما تبدأ ديناميكيات الفريق في التصادم. وإذا فضلت اللعب الفوري '
+                           'دون تثبيت، فإن {cat:strategy|ألعاب الاستراتيجية} لدينا '
+                           'و{game:tower-defense-kingdom|Tower Defense Kingdom} يلبيان رغبة '
+                           'التخطيط نفسها مباشرة في المتصفح.'),
+                          ('h2', 'كيف تعمل حلقة اللعب فعليًا؟'),
+                          ('p',
+                           'الوردية النموذجية لغز إدارة صغير. تظهر الطوارئ عبر المدينة، ولكل منها '
+                           'متطلبات: قوة أو سرعة أو كاريزما أو ذكاء أو قدرة محددة. تعيّن أبطالًا '
+                           'تناسبهم الإحصائيات والقدرات، وأحيانًا ترسل ثنائيًا، ثم تنتظر أثناء '
+                           'سفرهم وحلهم للمكالمة. يتعب الأبطال ويصابون ويتجادلون ويرتفع مستواهم '
+                           'ويفتحون قدرات جديدة، فتصبح القائمة التي تبنيها عبر الحلقات نظام تقدمك '
+                           'الحقيقي.'),
+                          ('p',
+                           'المفاجأة هي أن الخيار الأفضل إحصائيًا ليس دائمًا الخيار الأفضل قصصيًا. '
+                           'إرسال بطل متقلب إلى مفاوضة حساسة قد ينجح على الورق وينفجر في المشهد، '
+                           'بينما إبقاء شخص ما على المقاعد مرارًا قد يفسد علاقة تحتاجها لاحقًا. '
+                           'ألعاب اختراق مصغرة تكسر عمل المكتب، وخيارات الحوار المؤقتة تبقي '
+                           'المحادثات متوترة. إنها أقرب إلى رواية بصرية إدارية منها إلى لعبة حركة، '
+                           'وهذا بالضبط سبب انتقالها الجيد إلى الهاتف.'),
+                          ('h2', 'الموسم الثاني مؤكد، وخياراتك تنتقل معك'),
+                          ('p',
+                           'وصل إطلاق الهاتف مع خبر أكبر للمعجبين الحاليين. ففي أوائل December '
+                           '2026، أكد AdHoc أن الموسم الثاني من Dispatch في تطوير مبكر، مع عودة '
+                           'Aaron Paul بدور Robert Robertson III. والأهم أن خيارات الموسم الأول '
+                           'ستنتقل، فالعلاقات والقرارات التي تتخذها على هاتفك الآن يفترض أن تهم '
+                           'لاحقًا. لم يُعلن بعد عن موعد إصدار أو قائمة منصات، وAdHoc يطوّر وينشر '
+                           'بنفسه، لذا تعامل مع أي تاريخ مشاع بشك حتى يتحدث الاستوديو.'),
+                          ('p',
+                           'هذا الانتقال يجعل الحلقات المجانية أكثر من عرض تجريبي: إنها بداية قصة '
+                           'أطول. إذا لعبت الموسم الأول في مكان آخر، ففكر فيما إذا أردت خياراتك '
+                           'المعتمدة على الهاتف أو على منصتك الأصلية. وإذا كنت جديدًا، فالبدء الآن '
+                           'يعني أنك تستطيع إنهاء الموسم قبل الموسم الثاني بوقت كافٍ والانضمام إلى '
+                           'الحديث بينما المجتمع نشط.'),
+                          ('h2', 'هل تستحق Dispatch مقارنة بألعاب قصة أخرى على الهاتف؟'),
+                          ('p',
+                           'متاجر الهاتف مليئة بألعاب قصة مجانية تبيع الفصول والمفاتيح وخيارات '
+                           'الرومانسية نقرة بعد نقرة. تقدم Dispatch الصفقة المعاكسة: أربع حلقات '
+                           'مجانية، وسعر فتح واحد واضح، وموسم كامل، ولا نظام طاقة يقف بينك وبين '
+                           'المشهد التالي. للاعبين الذين يقدرون الكتابة وجودة الإنتاج، هذه '
+                           'الشفافية منعشة، حتى لو كان 19.99 دولارًا مبلغًا حقيقيًا على هاتف.'),
+                          ('p',
+                           'المقايضات واضحة بالقدر نفسه. لا توجد لعبة حركة تقليدية، وشرط نظام '
+                           'Apple مرتفع، وارتباك صفحة متجر Android عند الإطلاق يعني أن عليك قراءة '
+                           'سطر السعر بعناية. اللاعبون الذين يريدون حلقات أركيد سريعة قد يفضلون '
+                           '{cat:arcade|ألعاب الأركيد} لدينا أو جلسة غموض في '
+                           '{game:escape-room-mysteries|Escape Room Mysteries}، بينما سيشعر محبو '
+                           'السرد بالألفة خلال دقائق.'),
+                          ('h2', 'نصائح لورديتك الأولى كمنسق'),
+                          ('p',
+                           'أولًا، اقرأ سمات الأبطال لا الأرقام فقط: التآزر ونقاط الضعف يحسمان '
+                           'المكالمات المتقاربة. ثانيًا، لا ترسل أقوى بطل لديك إلى كل طارئ، لأن '
+                           'التعب والإصابات سيعاقبان استراتيجية البطل الواحد عندما تصل ثلاث '
+                           'مكالمات دفعة واحدة. ثالثًا، أجب عن الحوار بصدق في جولتك الأولى؛ تتذكر '
+                           'اللعبة الاتساق، ومحاولة إرضاء الجميع عادة لا ترضي أحدًا. أخيرًا، أنهِ '
+                           'حلقة في جلسة واحدة عندما تستطيع، لأن النهايات المشوقة مصممة للنقاش لا '
+                           'للنسيان في مجلد التنزيلات.'),
+                          ('p',
+                           'وفوق كل شيء، تذكر أن الفشل محتوى في Dispatch. مكالمة فاشلة أو زميل '
+                           'غاضب أو لحظة صحفية مهينة تؤدي غالبًا إلى أطرف المشاهد وأكثرها إنسانية. '
+                           'مطاردة سجل مثالي قد تسطح القصة، بينما موسم أول فوضوي يمنح الموسم '
+                           'الثاني شيئًا مثيرًا ليرثه.'),
+                          ('h2', 'الأسئلة الشائعة عن Dispatch على الهاتف'),
+                          ('p',
+                           'متى أُطلقت Dispatch على الهاتف؟ أطلقها AdHoc Studio على iOS وAndroid '
+                           'في 9 December 2026، مع دعم Google Play Games على الحاسوب في اليوم '
+                           'نفسه.'),
+                          ('p',
+                           'كم حلقة مجانية؟ الحلقات الأربع الأولى من ثماني حلقات مجانية. فتح '
+                           'اللعبة كاملة معروض بسعر 19.99 دولارًا في الولايات المتحدة، مع اختلاف '
+                           'الأسعار حسب المنطقة، لذا أكد المبلغ في متجرك المحلي.'),
+                          ('p',
+                           'ما الأجهزة التي تستطيع تشغيلها؟ تحتاج أجهزة Apple إلى iOS أو iPadOS '
+                           '26.0 أو أحدث. ويعتمد توافق Android على الجهاز وصفحة Google Play '
+                           'المعروضة على هاتفك.'),
+                          ('p',
+                           'هل الموسم الثاني حقيقي فعلًا؟ نعم. أكد AdHoc في أوائل December 2026 أن '
+                           'الموسم الثاني في تطوير مبكر، وأن Aaron Paul يعود بدور Robert Robertson '
+                           'III، وأن خيارات الموسم الأول تنتقل، لكن لم يُعلن عن موعد إصدار.'),
+                          ('p',
+                           'أين ألعب شيئًا مشابهًا مجانًا الآن؟ تصفح {articles|قسم المقالات} لدينا '
+                           'لمزيد من اتجاهات الألعاب، أو ادخل ألعابًا مجانية أونلاين على '
+                           'GoPlayNova، حيث تتوفر أكثر من 120 لعبة وتضاف ألعاب جديدة باستمرار، دون '
+                           'تنزيلات ودون تسجيل.')]},
+          'fr': {'title': 'Dispatch arrive sur mobile : quatre épisodes gratuits, saison 2 '
+                          'confirmée et vos choix conservés',
+                 'seo_title': 'Dispatch mobile déc. 2026 : épisodes gratuits, prix, saison 2 | '
+                              'Actualités jeux en ligne gratuits',
+                 'seo_desc': 'Dispatch est sorti sur iOS et Android le 9 décembre 2026 avec quatre '
+                             'épisodes gratuits, un déblocage complet à 19,99 dollars et une '
+                             'saison 2 confirmée. Appareils, prix, conseils et jeux en ligne '
+                             'gratuits.',
+                 'excerpt': 'Dispatch est sorti sur iOS et Android le 9 décembre 2026 : quatre '
+                            'épisodes sur huit gratuits, déblocage complet à 19,99 dollars, jeu '
+                            'vertical tactile et saison 2 confirmée avec choix conservés.',
+                 'body': [('p',
+                           "Dispatch arrive sur mobile, et c'est peut-être la sortie mobile la "
+                           'plus intéressante de décembre 2026 pour les amateurs de jeux '
+                           'narratifs. AdHoc Studio a lancé cette comédie de super-héros au '
+                           'travail sur iOS et Android le 9 décembre 2026, avec la prise en charge '
+                           'de Google Play Games sur PC le même jour. Les quatre premiers épisodes '
+                           'sur huit sont gratuits, le déblocage complet est affiché à 19,99 '
+                           'dollars aux États-Unis avec des prix régionaux variables, et toute '
+                           "l'expérience a été repensée pour le tactile et le jeu vertical. Si "
+                           'vous aimez les choix narratifs, les décisions de gestion et les jeux '
+                           'en ligne gratuits qui respectent votre temps, voici une sortie à '
+                           'comprendre avant de télécharger.'),
+                          ('h2', "Qu'est-ce que Dispatch et pourquoi ce succès ?"),
+                          ('p',
+                           'Dispatch vous met dans le casque de Robert Robertson III, autrefois le '
+                           'héros en armure Mecha Man, qui perd son costume et prend un poste de '
+                           'bureau pour coordonner une équipe de super-héros dysfonctionnels. Au '
+                           'lieu de frapper les méchants vous-même, vous surveillez une carte de '
+                           'la ville, lisez les urgences, choisissez quel héros envoyer, '
+                           'équilibrez pouvoirs, endurance et personnalités, puis assumez les '
+                           'conséquences quand une mission dérape. Entre les quarts, des dialogues '
+                           "à embranchements permettent de créer des amitiés, d'allumer des "
+                           'rivalités et de décider quel leader Robert deviendra.'),
+                          ('p',
+                           "Le studio compte aussi. AdHoc Studio a été fondé par d'anciens "
+                           'développeurs de Telltale, tradition des aventures épisodiques à choix, '
+                           "et Dispatch s'appuie sur cette force : écriture vive, animation "
+                           'expressive, cliffhangers et décisions qui résonnent plus tard. Les '
+                           'rapports autour du premier anniversaire du jeu évoquent plus de cinq '
+                           "millions de joueurs, après environ un million d'exemplaires en dix "
+                           'jours en octobre 2025. Ces chiffres sont rapportés de manière '
+                           "générale, mais ils expliquent pourquoi une version mobile n'était "
+                           "qu'une question de temps."),
+                          ('h2', 'La version mobile : épisodes gratuits, prix et jeu vertical'),
+                          ('p',
+                           "L'édition mobile n'est pas un portage paresseux. AdHoc indique que "
+                           "l'interface a été reconstruite pour le tactile et le jeu vertical, ce "
+                           'qui convient parfaitement à Dispatch : carte de ville, cartes de héros '
+                           'et choix de dialogue tiennent sur un écran de téléphone en portrait, '
+                           'et un quart peut se jouer en courtes sessions dans un bus ou pendant '
+                           'une pause. Le jeu de base est décrit comme non censuré, donc les '
+                           'joueurs mobiles ne reçoivent pas un scénario tronqué.'),
+                          ('p',
+                           "Le modèle de prix est l'information principale. Les épisodes un à "
+                           'quatre sont gratuits, soit la moitié de la saison pour décider si '
+                           "l'humour et le bureau de répartition vous conviennent, et le déblocage "
+                           'complet coûte 19,99 dollars en prix américain, le montant exact '
+                           "variant selon la région et la boutique. C'est un prix premium pour le "
+                           "mobile, mais un achat unique pour une saison complète plutôt qu'un "
+                           "flux de minuteurs d'énergie et de packs cosmétiques. Un avertissement "
+                           'rapporté par plusieurs médias au lancement : la fiche Google Play sur '
+                           "le web affichait parfois un prix d'achat initial plutôt qu'un "
+                           'téléchargement gratuit, vérifiez donc ce que montre la boutique de '
+                           'votre appareil avant de payer.'),
+                          ('h2', 'Appareils et exigences à vérifier avant de télécharger'),
+                          ('p',
+                           'Sur les appareils Apple, Dispatch exige iOS ou iPadOS 26.0 ou plus '
+                           'récent, une barre haute qui laissera les anciens iPhone et iPad de '
+                           'côté. Vérifiez votre version système dans les Réglages. Sur Android, '
+                           'la compatibilité dépend de votre appareil et de ce que la fiche Google '
+                           'Play indique pour votre modèle : la page de la boutique sur votre '
+                           'téléphone est le test fiable. La prise en charge de Google Play Games '
+                           'sur PC a aussi débuté le même jour, offrant à certains joueurs un '
+                           'écran plus grand pour la même édition mobile.'),
+                          ('p',
+                           'Comme le jeu est épisodique et fondé sur les choix, le stockage et la '
+                           'patience comptent : téléchargez en Wi-Fi et offrez au premier épisode '
+                           "une vraie session plutôt que de le juger en deux minutes. L'ouverture "
+                           'enseigne progressivement la carte de répartition, et la comédie '
+                           "fonctionne mieux quand les dynamiques d'équipe commencent à se "
+                           'heurter. Si vous préférez jouer instantanément sans rien installer, '
+                           'nos {cat:strategy|jeux de stratégie} et '
+                           '{game:tower-defense-kingdom|Tower Defense Kingdom} répondent au même '
+                           'goût de planification directement dans le navigateur.'),
+                          ('h2', 'Comment fonctionne réellement la boucle de jeu'),
+                          ('p',
+                           'Un quart typique est un petit puzzle de gestion. Les urgences '
+                           'apparaissent dans la ville, chacune avec des exigences : force, '
+                           'vitesse, charisme, intelligence ou pouvoir précis. Vous assignez des '
+                           'héros dont les statistiques et capacités conviennent, parfois en duo, '
+                           "puis vous attendez pendant qu'ils se déplacent et résolvent l'appel. "
+                           'Les héros se fatiguent, se blessent, se disputent, montent de niveau '
+                           "et débloquent de nouvelles capacités : l'effectif construit au fil des "
+                           'épisodes devient votre vrai système de progression.'),
+                          ('p',
+                           "Le piège est que le meilleur choix statistique n'est pas toujours le "
+                           'meilleur choix narratif. Envoyer un héros volatile à une négociation '
+                           'délicate peut réussir sur le papier et exploser dans la cinématique, '
+                           "tandis que laisser quelqu'un sur le banc à répétition peut gâcher une "
+                           'relation nécessaire plus tard. Des mini-jeux de piratage rythment le '
+                           'travail de bureau, et les choix de dialogue chronométrés maintiennent '
+                           "la tension. C'est plus proche d'un roman visuel de gestion que d'un "
+                           "jeu d'action, exactement pourquoi cela passe si bien sur téléphone."),
+                          ('h2', 'La saison 2 est confirmée, et vos choix sont conservés'),
+                          ('p',
+                           'Le lancement mobile est arrivé avec une plus grande nouvelle pour les '
+                           'fans. Début décembre 2026, AdHoc a confirmé que la saison 2 de '
+                           "Dispatch est en développement précoce, avec le retour d'Aaron Paul en "
+                           'Robert Robertson III. Surtout, les choix de la saison 1 seront '
+                           'conservés : les relations et décisions prises sur votre téléphone '
+                           'doivent compter plus tard. Aucune fenêtre de sortie ni liste de '
+                           "plateformes n'a encore été annoncée, et AdHoc développe et publie "
+                           'lui-même, traitez donc toute date rumeur avec scepticisme.'),
+                          ('p',
+                           "Cette conservation fait des épisodes gratuits plus qu'une démo : c'est "
+                           "le début d'une histoire plus longue. Si vous avez joué la saison 1 "
+                           "ailleurs, réfléchissez à l'endroit où vous voulez vos choix "
+                           'canoniques. Si vous débutez, commencer maintenant permet de terminer '
+                           'la saison bien avant la saison 2 et de rejoindre la conversation '
+                           'pendant que la communauté est active.'),
+                          ('h2',
+                           'Dispatch vaut-il le coup face aux autres jeux narratifs mobiles ?'),
+                          ('p',
+                           'Les boutiques mobiles regorgent de jeux narratifs gratuits qui vendent '
+                           'chapitres, clés et options romantiques un tapotement à la fois. '
+                           'Dispatch propose le marché inverse : quatre épisodes gratuits, un prix '
+                           "de déblocage clair, une saison complète, aucun système d'énergie entre "
+                           "vous et la scène suivante. Pour les joueurs qui valorisent l'écriture "
+                           'et la qualité de production, cette transparence est rafraîchissante, '
+                           'même si 19,99 dollars restent une vraie somme sur téléphone.'),
+                          ('p',
+                           "Les compromis sont tout aussi clairs. Il n'y a pas de gameplay "
+                           "d'action traditionnel, l'exigence système Apple est élevée, et la "
+                           'confusion de la fiche Android au lancement impose de lire '
+                           'attentivement la ligne de prix. Les joueurs qui veulent des boucles '
+                           "arcade rapides préféreront peut-être nos {cat:arcade|jeux d'arcade} ou "
+                           'une session mystère dans {game:escape-room-mysteries|Escape Room '
+                           'Mysteries}, tandis que les amateurs de récit se sentiront chez eux en '
+                           'quelques minutes.'),
+                          ('h2', 'Conseils pour votre premier quart de répartiteur'),
+                          ('p',
+                           "D'abord, lisez les traits des héros, pas seulement les chiffres : "
+                           "synergies et faiblesses décident des appels serrés. Ensuite, n'envoyez "
+                           'pas votre héros le plus fort à chaque urgence, car fatigue et '
+                           'blessures puniront une stratégie à un seul héros quand trois appels '
+                           'arriveront en même temps. Troisièmement, répondez honnêtement aux '
+                           'dialogues lors de votre première partie ; le jeu se souvient de la '
+                           'cohérence, et essayer de plaire à tout le monde ne plaît généralement '
+                           'à personne. Enfin, terminez un épisode en une session quand vous le '
+                           'pouvez, car les cliffhangers sont faits pour être discutés, pas '
+                           'oubliés.'),
+                          ('p',
+                           "Surtout, souvenez-vous que l'échec est du contenu dans Dispatch. Un "
+                           'appel raté, un coéquipier furieux ou un moment presse humiliant mènent '
+                           'souvent aux scènes les plus drôles et humaines. Chasser un bilan '
+                           "parfait peut aplatir l'histoire, tandis qu'une première saison "
+                           "chaotique donne à la saison 2 quelque chose d'intéressant à hériter."),
+                          ('h2', 'Questions fréquentes sur Dispatch sur mobile'),
+                          ('p',
+                           "Quand Dispatch est-il sorti sur mobile ? AdHoc Studio l'a lancé sur "
+                           'iOS et Android le 9 décembre 2026, avec Google Play Games sur PC le '
+                           'même jour.'),
+                          ('p',
+                           "Combien d'épisodes sont gratuits ? Les quatre premiers épisodes sur "
+                           'huit sont gratuits. Le déblocage complet est affiché à 19,99 dollars '
+                           'aux États-Unis, avec des prix variables selon la région, confirmez '
+                           'donc le montant dans votre boutique locale.'),
+                          ('p',
+                           'Quels appareils peuvent le faire tourner ? Les appareils Apple ont '
+                           "besoin d'iOS ou iPadOS 26.0 ou plus récent. La compatibilité Android "
+                           "dépend de l'appareil et de la fiche Google Play affichée sur votre "
+                           'téléphone.'),
+                          ('p',
+                           'La saison 2 est-elle vraiment en route ? Oui. AdHoc a confirmé début '
+                           "décembre 2026 qu'elle est en développement précoce, qu'Aaron Paul "
+                           'revient en Robert Robertson III et que les choix de la saison 1 sont '
+                           "conservés, mais aucune fenêtre de sortie n'a été annoncée."),
+                          ('p',
+                           'Où jouer gratuitement à quelque chose de similaire dès maintenant ? '
+                           "Parcourez notre {articles|section articles} pour d'autres tendances, "
+                           'ou lancez des jeux en ligne gratuits sur GoPlayNova, où plus de 120 '
+                           "jeux sont disponibles et de nouveaux s'ajoutent continuellement, sans "
+                           'téléchargement ni inscription.')]},
+          'es': {'title': 'Dispatch llega al móvil: cuatro episodios gratis, temporada 2 '
+                          'confirmada y tus decisiones se conservan',
+                 'seo_title': 'Dispatch móvil dic. 2026: episodios gratis, precio, temporada 2 | '
+                              'Noticias de juegos gratis online',
+                 'seo_desc': 'Dispatch salió en iOS y Android el 9 de diciembre de 2026 con cuatro '
+                             'episodios gratis, desbloqueo completo de 19,99 dólares y temporada 2 '
+                             'confirmada. Dispositivos, precio, consejos y juegos gratis online.',
+                 'excerpt': 'Dispatch salió en iOS y Android el 9 de diciembre de 2026: cuatro de '
+                            'ocho episodios gratis, desbloqueo completo de 19,99 dólares, juego '
+                            'vertical táctil y temporada 2 confirmada con decisiones conservadas.',
+                 'body': [('p',
+                           'Dispatch ha llegado a los teléfonos, y puede ser el lanzamiento móvil '
+                           'más interesante de diciembre de 2026 para quien ama los juegos de '
+                           'historia. AdHoc Studio lanzó la comedia de superhéroes en el trabajo '
+                           'en iOS y Android el 9 de diciembre de 2026, con soporte de Google Play '
+                           'Games en PC el mismo día. Los primeros cuatro de sus ocho episodios '
+                           'son gratis, el desbloqueo completo figura a 19,99 dólares en Estados '
+                           'Unidos con precios regionales variables, y toda la experiencia se ha '
+                           'reconstruido para controles táctiles y juego vertical. Si disfrutas '
+                           'las decisiones narrativas, la gestión y los juegos gratis online que '
+                           'respetan tu tiempo, es un lanzamiento que conviene entender antes de '
+                           'descargar.'),
+                          ('h2', '¿Qué es Dispatch y por qué se convirtió en un éxito?'),
+                          ('p',
+                           'Dispatch te pone en los auriculares de Robert Robertson III, antes el '
+                           'héroe acorazado Mecha Man, que pierde su traje y acepta un trabajo de '
+                           'escritorio coordinando un equipo de superhéroes disfuncionales. En '
+                           'lugar de golpear villanos tú mismo, observas un mapa de la ciudad, '
+                           'lees emergencias, eliges qué héroe enviar, equilibras poderes, '
+                           'resistencia y personalidades, y vives las consecuencias cuando una '
+                           'misión se tuerce. Entre turnos, diálogos ramificados permiten crear '
+                           'amistades, encender rivalidades y decidir qué clase de líder será '
+                           'Robert.'),
+                          ('p',
+                           'El estudio importa. AdHoc Studio fue fundado por antiguos '
+                           'desarrolladores de Telltale, la tradición de aventuras episódicas '
+                           'basadas en decisiones, y Dispatch se apoya en esa fuerza: escritura '
+                           'afilada, animación expresiva, finales en suspenso y decisiones que '
+                           'resuenan después. Los informes alrededor del primer aniversario hablan '
+                           'de más de cinco millones de jugadores, tras aproximadamente un millón '
+                           'de copias en sus primeros diez días en octubre de 2025. Esas cifras se '
+                           'citan de forma general, pero explican por qué una versión para '
+                           'teléfono era solo cuestión de tiempo.'),
+                          ('h2', 'La versión móvil: episodios gratis, precio y juego vertical'),
+                          ('p',
+                           'La edición móvil no es una conversión perezosa. AdHoc dice que la '
+                           'interfaz se reconstruyó para el tacto y para jugar en vertical, algo '
+                           'perfecto para Dispatch: mapa de ciudad, tarjetas de héroes y opciones '
+                           'de diálogo encajan en una pantalla vertical, y un turno puede jugarse '
+                           'en sesiones cortas en el autobús o en un descanso. El juego base se '
+                           'describe como sin censura, así que los jugadores móviles no reciben un '
+                           'guion recortado.'),
+                          ('p',
+                           'El modelo de precio es el titular. Los episodios uno a cuatro son '
+                           'gratis, media temporada para decidir si el humor y la mesa de despacho '
+                           'encajan contigo, y el desbloqueo completo cuesta 19,99 dólares en '
+                           'precio estadounidense, con el importe exacto variando según región y '
+                           'tienda. Es un precio premium para móvil, pero una compra única por una '
+                           'temporada completa en lugar de temporizadores de energía y paquetes '
+                           'cosméticos. Una advertencia citada por varios medios en el '
+                           'lanzamiento: la ficha web de Google Play a veces mostraba un precio de '
+                           'compra inicial en vez de descarga gratuita, así que comprueba lo que '
+                           'muestra la tienda de tu dispositivo antes de pagar.'),
+                          ('h2', 'Dispositivos y requisitos que revisar antes de descargar'),
+                          ('p',
+                           'En dispositivos Apple, Dispatch requiere iOS o iPadOS 26.0 o '
+                           'posterior, una barrera alta que dejará fuera a iPhone y iPad más '
+                           'antiguos. Revisa tu versión del sistema en Ajustes. En Android, la '
+                           'compatibilidad depende de tu dispositivo y de lo que la ficha de '
+                           'Google Play diga para tu modelo, así que la página de la tienda en tu '
+                           'teléfono es la prueba fiable. El soporte de Google Play Games en PC '
+                           'también llegó el mismo día, dando a algunos jugadores una ruta de '
+                           'pantalla grande a la misma edición móvil.'),
+                          ('p',
+                           'Como el juego es episódico y basado en decisiones, importan el '
+                           'almacenamiento y la paciencia: descarga con Wi-Fi y da al primer '
+                           'episodio una sesión de verdad en lugar de juzgarlo en dos minutos. La '
+                           'apertura enseña el mapa de despacho poco a poco, y la comedia funciona '
+                           'mejor cuando las dinámicas del equipo empiezan a chocar. Si prefieres '
+                           'jugar al instante sin instalar nada, nuestros {cat:strategy|juegos de '
+                           'estrategia} y {game:tower-defense-kingdom|Tower Defense Kingdom} '
+                           'satisfacen un gusto parecido por planificar directamente en el '
+                           'navegador.'),
+                          ('h2', 'Cómo funciona realmente el bucle de juego'),
+                          ('p',
+                           'Un turno típico es un pequeño rompecabezas de gestión. Las emergencias '
+                           'aparecen por la ciudad, cada una con requisitos: fuerza, velocidad, '
+                           'carisma, inteligencia o un poder concreto. Asignas héroes cuyas '
+                           'estadísticas y habilidades encajan, a veces en pareja, y esperas '
+                           'mientras viajan y resuelven la llamada. Los héroes se cansan, se '
+                           'hieren, discuten, suben de nivel y desbloquean habilidades nuevas, así '
+                           'que la plantilla que construyes entre episodios se convierte en tu '
+                           'verdadero sistema de progreso.'),
+                          ('p',
+                           'El giro es que la mejor opción estadística no siempre es la mejor '
+                           'opción narrativa. Enviar a un héroe volátil a una negociación delicada '
+                           'puede funcionar en papel y explotar en la escena, mientras que dejar a '
+                           'alguien en el banquillo repetidamente puede agriar una relación que '
+                           'necesitarás después. Minijuegos de hackeo rompen el trabajo de '
+                           'escritorio, y las decisiones de diálogo con tiempo mantienen la '
+                           'tensión. Está más cerca de una novela visual de gestión que de un '
+                           'juego de acción, exactamente por eso pasa tan bien al teléfono.'),
+                          ('h2', 'La temporada 2 está confirmada y tus decisiones se conservan'),
+                          ('p',
+                           'El lanzamiento móvil llegó con una noticia mayor para los fans. A '
+                           'principios de diciembre de 2026, AdHoc confirmó que la temporada 2 de '
+                           'Dispatch está en desarrollo temprano, con Aaron Paul de vuelta como '
+                           'Robert Robertson III. Lo crucial es que las decisiones de la temporada '
+                           '1 se conservarán, así que las relaciones y decisiones que tomes ahora '
+                           'en tu teléfono deben importar después. Aún no se ha anunciado ventana '
+                           'de lanzamiento ni lista de plataformas, y AdHoc desarrolla y publica '
+                           'por sí mismo, así que trata cualquier fecha rumoreada con '
+                           'escepticismo.'),
+                          ('p',
+                           'Esa conservación convierte los episodios gratis en más que una demo: '
+                           'son el inicio de una historia más larga. Si jugaste la temporada 1 en '
+                           'otro sitio, piensa dónde quieres tus decisiones canónicas. Si eres '
+                           'nuevo, empezar ahora te permite terminar la temporada mucho antes de '
+                           'la temporada 2 y unirte a la conversación mientras la comunidad está '
+                           'activa.'),
+                          ('h2',
+                           '¿Vale la pena Dispatch frente a otros juegos de historia móviles?'),
+                          ('p',
+                           'Las tiendas móviles están llenas de juegos de historia gratuitos que '
+                           'venden capítulos, llaves y opciones románticas toque a toque. Dispatch '
+                           'ofrece el trato contrario: cuatro episodios gratis, un precio de '
+                           'desbloqueo claro, una temporada completa y ningún sistema de energía '
+                           'entre tú y la siguiente escena. Para jugadores que valoran la '
+                           'escritura y la calidad de producción, esa transparencia refresca, '
+                           'aunque 19,99 dólares sea dinero real en un teléfono.'),
+                          ('p',
+                           'Las contrapartidas son igual de claras. No hay jugabilidad de acción '
+                           'tradicional, el requisito de sistema de Apple es alto y la confusión '
+                           'de la ficha de Android en el lanzamiento obliga a leer la línea del '
+                           'precio con cuidado. Quien quiera bucles arcade rápidos puede preferir '
+                           'nuestros {cat:arcade|juegos arcade} o una sesión de misterio en '
+                           '{game:escape-room-mysteries|Escape Room Mysteries}, mientras que los '
+                           'fans de la narrativa se sentirán en casa en minutos.'),
+                          ('h2', 'Consejos para tu primer turno como despachador'),
+                          ('p',
+                           'Primero, lee los rasgos de los héroes, no solo los números: sinergias '
+                           'y debilidades deciden llamadas ajustadas. Segundo, no envíes a tu '
+                           'héroe más fuerte a cada emergencia, porque el cansancio y las heridas '
+                           'castigarán una estrategia de un solo héroe cuando lleguen tres '
+                           'llamadas a la vez. Tercero, responde los diálogos con honestidad en tu '
+                           'primera partida; el juego recuerda la coherencia, e intentar complacer '
+                           'a todos suele no complacer a nadie. Por último, termina un episodio de '
+                           'una sentada cuando puedas, porque los finales en suspenso están hechos '
+                           'para comentarse, no para olvidarse.'),
+                          ('p',
+                           'Sobre todo, recuerda que el fracaso es contenido en Dispatch. Una '
+                           'llamada fallida, un compañero furioso o un momento de prensa '
+                           'humillante suelen llevar a las escenas más divertidas y humanas. '
+                           'Perseguir un registro perfecto puede aplanar la historia, mientras una '
+                           'primera temporada caótica da a la temporada 2 algo interesante que '
+                           'heredar.'),
+                          ('h2', 'Preguntas frecuentes sobre Dispatch en móvil'),
+                          ('p',
+                           '¿Cuándo salió Dispatch en móvil? AdHoc Studio lo lanzó en iOS y '
+                           'Android el 9 de diciembre de 2026, con Google Play Games en PC el '
+                           'mismo día.'),
+                          ('p',
+                           '¿Cuántos episodios son gratis? Los primeros cuatro de ocho episodios '
+                           'son gratis. El desbloqueo completo figura a 19,99 dólares en Estados '
+                           'Unidos, con precios variables por región, así que confirma el importe '
+                           'en tu tienda local.'),
+                          ('p',
+                           '¿Qué dispositivos pueden ejecutarlo? Los dispositivos Apple necesitan '
+                           'iOS o iPadOS 26.0 o posterior. La compatibilidad Android depende del '
+                           'dispositivo y de la ficha de Google Play mostrada en tu teléfono.'),
+                          ('p',
+                           '¿La temporada 2 es real? Sí. AdHoc confirmó a principios de diciembre '
+                           'de 2026 que está en desarrollo temprano, que Aaron Paul vuelve como '
+                           'Robert Robertson III y que las decisiones de la temporada 1 se '
+                           'conservan, pero no se ha anunciado ventana de lanzamiento.'),
+                          ('p',
+                           '¿Dónde puedo jugar algo parecido gratis ahora? Explora nuestra '
+                           '{articles|sección de artículos} para más tendencias, o entra en juegos '
+                           'gratis online en GoPlayNova, donde hay más de 120 juegos disponibles y '
+                           'se añaden nuevos continuamente, sin descargas ni registro.')]},
+          'pt': {'title': 'Dispatch chega ao mobile: quatro episódios grátis, temporada 2 '
+                          'confirmada e as suas escolhas transitam',
+                 'seo_title': 'Dispatch mobile dez. 2026: episódios grátis, preço, temporada 2 | '
+                              'Notícias de jogos grátis online',
+                 'seo_desc': 'Dispatch saiu em iOS e Android a 9 de dezembro de 2026 com quatro '
+                             'episódios grátis, desbloqueio completo de 19,99 dólares e temporada '
+                             '2 confirmada. Aparelhos, preço, dicas e jogos grátis online.',
+                 'excerpt': 'Dispatch saiu em iOS e Android a 9 de dezembro de 2026: quatro de '
+                            'oito episódios grátis, desbloqueio completo de 19,99 dólares, jogo '
+                            'vertical por toque e temporada 2 confirmada com escolhas a transitar.',
+                 'body': [('p',
+                           'Dispatch chegou aos telemóveis e pode ser o lançamento mobile mais '
+                           'interessante de dezembro de 2026 para quem gosta de jogos de história. '
+                           'A AdHoc Studio lançou a comédia de super-heróis no trabalho em iOS e '
+                           'Android a 9 de dezembro de 2026, com suporte de Google Play Games no '
+                           'PC no mesmo dia. Os primeiros quatro de oito episódios são grátis, o '
+                           'desbloqueio completo surge a 19,99 dólares nos Estados Unidos com '
+                           'preços regionais variáveis, e toda a experiência foi reconstruída para '
+                           'toque e jogo vertical. Se gosta de escolhas narrativas, decisões de '
+                           'gestão e jogos grátis online que respeitam o seu tempo, é um '
+                           'lançamento que vale a pena entender antes de descarregar.'),
+                          ('h2', 'O que é Dispatch e porque se tornou um sucesso?'),
+                          ('p',
+                           'Dispatch coloca-o nos auscultadores de Robert Robertson III, outrora o '
+                           'herói blindado Mecha Man, que perde o fato e aceita um trabalho de '
+                           'secretária a coordenar uma equipa de super-heróis disfuncionais. Em '
+                           'vez de bater em vilões, observa um mapa da cidade, lê emergências, '
+                           'escolhe que herói enviar, equilibra poderes, resistência e '
+                           'personalidades, e vive as consequências quando uma missão corre mal. '
+                           'Entre turnos, diálogos ramificados permitem criar amizades, acender '
+                           'rivalidades e decidir que tipo de líder Robert se tornará.'),
+                          ('p',
+                           'O estúdio também importa. A AdHoc Studio foi fundada por antigos '
+                           'programadores da Telltale, tradição das aventuras episódicas baseadas '
+                           'em escolhas, e Dispatch apoia-se nessa força: escrita afiada, animação '
+                           'expressiva, finais em suspense e decisões que ecoam mais tarde. '
+                           'Relatos em torno do primeiro aniversário apontam para mais de cinco '
+                           'milhões de jogadores, depois de cerca de um milhão de cópias nos '
+                           'primeiros dez dias em outubro de 2025. Esses números são citados de '
+                           'forma geral, mas explicam porque uma versão mobile era apenas questão '
+                           'de tempo.'),
+                          ('h2', 'A versão mobile: episódios grátis, preço e jogo vertical'),
+                          ('p',
+                           'A edição mobile não é uma conversão preguiçosa. A AdHoc diz que a '
+                           'interface foi reconstruída para toque e jogo vertical, o que assenta '
+                           'perfeitamente em Dispatch: mapa da cidade, cartões de heróis e '
+                           'escolhas de diálogo cabem num ecrã vertical, e um turno pode ser '
+                           'jogado em sessões curtas no autocarro ou numa pausa. O jogo base é '
+                           'descrito como sem censura, por isso os jogadores mobile não recebem um '
+                           'guião cortado.'),
+                          ('p',
+                           'O modelo de preço é o título. Os episódios um a quatro são grátis, '
+                           'meia temporada para decidir se o humor e a mesa de despacho combinam '
+                           'consigo, e o desbloqueio completo custa 19,99 dólares em preço '
+                           'americano, com o valor exato a variar por região e loja. É um preço '
+                           'premium para mobile, mas uma compra única por uma temporada completa '
+                           'em vez de temporizadores de energia e pacotes cosméticos. Um aviso '
+                           'citado por vários meios no lançamento: a página web da Google Play '
+                           'mostrava por vezes um preço de compra inicial em vez de descarga '
+                           'gratuita, por isso verifique o que a loja do seu aparelho mostra antes '
+                           'de pagar.'),
+                          ('h2', 'Aparelhos e requisitos a verificar antes de descarregar'),
+                          ('p',
+                           'Em aparelhos Apple, Dispatch exige iOS ou iPadOS 26.0 ou posterior, '
+                           'uma barreira alta que deixará iPhone e iPad mais antigos de fora. '
+                           'Verifique a versão do sistema nas Definições. No Android, a '
+                           'compatibilidade depende do aparelho e do que a página da Google Play '
+                           'diz para o seu modelo, por isso a página da loja no seu telemóvel é o '
+                           'teste fiável. O suporte de Google Play Games no PC também chegou no '
+                           'mesmo dia, dando a alguns jogadores um ecrã maior para a mesma edição '
+                           'mobile.'),
+                          ('p',
+                           'Como o jogo é episódico e baseado em escolhas, armazenamento e '
+                           'paciência contam: descarregue por Wi-Fi e dê ao primeiro episódio uma '
+                           'sessão a sério em vez de o julgar em dois minutos. A abertura ensina o '
+                           'mapa de despacho gradualmente, e a comédia funciona melhor quando as '
+                           'dinâmicas da equipa começam a colidir. Se prefere jogar '
+                           'instantaneamente sem instalar nada, os nossos {cat:strategy|jogos de '
+                           'estratégia} e {game:tower-defense-kingdom|Tower Defense Kingdom} '
+                           'satisfazem um gosto semelhante por planear diretamente no navegador.'),
+                          ('h2', 'Como funciona realmente o ciclo de jogo'),
+                          ('p',
+                           'Um turno típico é um pequeno quebra-cabeças de gestão. As emergências '
+                           'surgem pela cidade, cada uma com requisitos: força, velocidade, '
+                           'carisma, inteligência ou um poder concreto. Atribui heróis cujas '
+                           'estatísticas e capacidades encaixam, por vezes em dupla, e espera '
+                           'enquanto viajam e resolvem a chamada. Os heróis cansam-se, magoam-se, '
+                           'discutem, sobem de nível e desbloqueiam novas capacidades, por isso o '
+                           'plantel construído ao longo dos episódios torna-se o seu verdadeiro '
+                           'sistema de progresso.'),
+                          ('p',
+                           'A reviravolta é que a melhor escolha estatística nem sempre é a melhor '
+                           'escolha narrativa. Enviar um herói volátil para uma negociação '
+                           'delicada pode funcionar no papel e explodir na cena, enquanto deixar '
+                           'alguém no banco repetidamente pode azedar uma relação de que precisará '
+                           'depois. Mini-jogos de hacking quebram o trabalho de secretária, e '
+                           'escolhas de diálogo cronometradas mantêm a tensão. Está mais perto de '
+                           'um romance visual de gestão do que de um jogo de ação, exatamente por '
+                           'isso passa tão bem para o telemóvel.'),
+                          ('h2', 'A temporada 2 está confirmada e as suas escolhas transitam'),
+                          ('p',
+                           'O lançamento mobile chegou com uma notícia maior para os fãs. No '
+                           'início de dezembro de 2026, a AdHoc confirmou que a temporada 2 de '
+                           'Dispatch está em desenvolvimento inicial, com Aaron Paul de volta como '
+                           'Robert Robertson III. Crucialmente, as escolhas da temporada 1 '
+                           'transitam, por isso as relações e decisões que tomar agora no '
+                           'telemóvel devem importar depois. Ainda não foi anunciada janela de '
+                           'lançamento nem lista de plataformas, e a AdHoc desenvolve e publica '
+                           'sozinha, por isso trate qualquer data rumorosa com ceticismo.'),
+                          ('p',
+                           'Essa transição torna os episódios grátis mais do que uma demo: são o '
+                           'início de uma história mais longa. Se jogou a temporada 1 noutro '
+                           'lugar, pense onde quer as suas escolhas canónicas. Se é novo, começar '
+                           'agora permite terminar a temporada muito antes da temporada 2 e '
+                           'juntar-se à conversa enquanto a comunidade está ativa.'),
+                          ('h2', 'Dispatch vale a pena face a outros jogos de história mobile?'),
+                          ('p',
+                           'As lojas mobile estão cheias de jogos de história gratuitos que vendem '
+                           'capítulos, chaves e opções românticas toque a toque. Dispatch oferece '
+                           'o acordo oposto: quatro episódios grátis, um preço de desbloqueio '
+                           'claro, uma temporada completa e nenhum sistema de energia entre si e a '
+                           'cena seguinte. Para jogadores que valorizam escrita e qualidade de '
+                           'produção, essa transparência é refrescante, mesmo que 19,99 dólares '
+                           'seja dinheiro real num telemóvel.'),
+                          ('p',
+                           'As contrapartidas são igualmente claras. Não há jogabilidade de ação '
+                           'tradicional, o requisito de sistema da Apple é alto e a confusão da '
+                           'página Android no lançamento obriga a ler a linha do preço com '
+                           'cuidado. Quem quer ciclos arcade rápidos pode preferir os nossos '
+                           '{cat:arcade|jogos arcade} ou uma sessão de mistério em '
+                           '{game:escape-room-mysteries|Escape Room Mysteries}, enquanto fãs de '
+                           'narrativa se sentirão em casa em minutos.'),
+                          ('h2', 'Dicas para o seu primeiro turno como despachante'),
+                          ('p',
+                           'Primeiro, leia os traços dos heróis, não apenas os números: sinergias '
+                           'e fraquezas decidem chamadas apertadas. Segundo, não envie o herói '
+                           'mais forte para cada emergência, porque cansaço e lesões punirão uma '
+                           'estratégia de um só herói quando chegarem três chamadas ao mesmo '
+                           'tempo. Terceiro, responda aos diálogos com honestidade na primeira '
+                           'partida; o jogo lembra a coerência, e tentar agradar a todos '
+                           'normalmente não agrada a ninguém. Por fim, termine um episódio de uma '
+                           'vez quando puder, porque os finais em suspense foram feitos para serem '
+                           'comentados, não esquecidos.'),
+                          ('p',
+                           'Acima de tudo, lembre-se de que o fracasso é conteúdo em Dispatch. Uma '
+                           'chamada falhada, um colega furioso ou um momento de imprensa '
+                           'humilhante levam muitas vezes às cenas mais engraçadas e humanas. '
+                           'Perseguir um registo perfeito pode achatar a história, enquanto uma '
+                           'primeira temporada caótica dá à temporada 2 algo interessante para '
+                           'herdar.'),
+                          ('h2', 'Perguntas frequentes sobre Dispatch no mobile'),
+                          ('p',
+                           'Quando saiu Dispatch no mobile? A AdHoc Studio lançou-o em iOS e '
+                           'Android a 9 de dezembro de 2026, com Google Play Games no PC no mesmo '
+                           'dia.'),
+                          ('p',
+                           'Quantos episódios são grátis? Os primeiros quatro de oito episódios '
+                           'são grátis. O desbloqueio completo surge a 19,99 dólares nos Estados '
+                           'Unidos, com preços variáveis por região, por isso confirme o valor na '
+                           'sua loja local.'),
+                          ('p',
+                           'Que aparelhos conseguem executá-lo? Aparelhos Apple precisam de iOS ou '
+                           'iPadOS 26.0 ou posterior. A compatibilidade Android depende do '
+                           'aparelho e da página da Google Play mostrada no seu telemóvel.'),
+                          ('p',
+                           'A temporada 2 é mesmo real? Sim. A AdHoc confirmou no início de '
+                           'dezembro de 2026 que está em desenvolvimento inicial, que Aaron Paul '
+                           'volta como Robert Robertson III e que as escolhas da temporada 1 '
+                           'transitam, mas não foi anunciada janela de lançamento.'),
+                          ('p',
+                           'Onde posso jogar algo semelhante grátis agora? Explore a nossa '
+                           '{articles|secção de artigos} para mais tendências, ou entre em jogos '
+                           'grátis online no GoPlayNova, onde há mais de 120 jogos disponíveis e '
+                           'novos são adicionados continuamente, sem descargas nem registo.')]}}},
+{'date': '2026-12-24',
  'hero': 'plants-vs-zombies-replanted-party-lawn-art.webp',
  'hero_kind': 'generated',
  'i18n': {'ar': {'body': [('p',
