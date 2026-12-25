@@ -17,6 +17,743 @@
 # Arabic copy is Fusha (owner order). No invented statistics or fake news.
 ARTICLES = [
 {'date': '2026-12-25',
+ 'slug': 'minecraft-dungeons-iphone-ipad-december-2026-all-dlc',
+ 'hero': 'minecraft-dungeons-blocky-heroes-dungeon-art.webp',
+ 'hero_kind': 'generated',
+ 'inline': 'minecraft-dungeons-underground-cave-photo.webp',
+ 'inline_kind': 'real',
+ 'inline_alt': {'en': 'A vast underground cave chamber filled with hanging stalactites and rock '
+                      'columns, lit by warm lights deep below the surface',
+                'ar': 'قاعة كهف واسعة تحت الأرض مليئة بالهوابط الصخرية المعلقة والأعمدة الحجرية، '
+                      'مضاءة بأنوار دافئة في أعماق باطن الأرض',
+                'fr': 'Une vaste grotte souterraine remplie de stalactites suspendues et de '
+                      'colonnes rocheuses, éclairée par des lumières chaudes en profondeur',
+                'es': 'Una vasta cueva subterránea llena de estalactitas colgantes y columnas de '
+                      'roca, iluminada por luces cálidas en lo profundo',
+                'pt': 'Uma vasta caverna subterrânea cheia de estalactites pendentes e colunas '
+                      'rochosas, iluminada por luzes quentes em profundidade'},
+ 'related': ['monster-survivors',
+             'crystal-kingdoms',
+             'tower-defense-kingdom',
+             'escape-room-mysteries'],
+ 'i18n': {'en': {'title': 'Minecraft Dungeons Lands on iPhone and iPad: $6.99 With All Six DLC '
+                          'Expansions Included',
+                 'seo_title': 'Minecraft Dungeons iPhone & iPad: Price, All 6 DLCs, Devices | Free '
+                              'Online Games News',
+                 'seo_desc': 'Minecraft Dungeons appeared on iPhone and iPad on 16 December 2026 '
+                             'for $6.99 with all six DLC expansions included. Devices, download '
+                             'size, Android news and free online dungeon games inside.',
+                 'excerpt': 'Minecraft Dungeons quietly arrived on iPhone and iPad on 16 December '
+                            '2026 as a $6.99 premium release bundling the base game with all six '
+                            'DLC expansions. Here is what is included, which devices can run it, '
+                            'and what Android players should expect.',
+                 'body': [('p',
+                           'Minecraft Dungeons is now playable on iPhone and iPad, and Mojang '
+                           'barely made a sound about it. The isometric action RPG spin-off '
+                           'appeared on the App Store on 16 December 2026, more than six years '
+                           "after its original May 2020 debut on PC and consoles, with Mojang's "
+                           'own announcement following on 18 December according to launch '
+                           'coverage. For players who split their time between free online games '
+                           "in the browser and big-name mobile releases, this is one of December's "
+                           'most interesting arrivals: a complete, premium dungeon crawler sold '
+                           'for a single payment, with no separate expansions left to buy.'),
+                          ('h2', 'What launched, and when'),
+                          ('p',
+                           'The iOS and iPadOS version is a standalone App Store app published by '
+                           'Mojang AB, priced at $6.99 in the United States as a one-time purchase '
+                           'rather than a subscription. That price is the headline, because it '
+                           'bundles the full base game together with every paid expansion released '
+                           'for the original version. On PC and consoles those six packs were sold '
+                           "separately or gathered into an Ultimate Edition; on Apple's store they "
+                           'are simply part of the download. The listing also notes that online '
+                           'multiplayer requires a Microsoft account and an internet connection, '
+                           'so the co-operative side of the game is present, even if Mojang has '
+                           'not spelled out every detail of how it connects with other platforms.'),
+                          ('p',
+                           'Timing makes the release even more curious. Minecraft Dungeons II '
+                           'launched on PC and consoles on 29 September 2026 at $29.99, so the '
+                           'original game reaching phones less than three months later reads like '
+                           "a deliberate second wave: catch the sequel's audience, then offer the "
+                           'complete first adventure at a pocket-money price. Whether that was the '
+                           'plan or simply a long-delayed port finally shipping, the result for '
+                           'iPhone and iPad owners is the same — the whole Dungeons saga, start to '
+                           'finish, in one purchase.'),
+                          ('h2', 'All six DLC expansions in one download'),
+                          ('p',
+                           "The six included expansions trace the game's whole post-launch "
+                           'journey. Jungle Awakens (July 2020) added jungle missions and gear, '
+                           'Creeping Winter (September 2020) froze the adventure over, and Howling '
+                           'Peaks (December 2020) climbed into the mountains. Flames of the Nether '
+                           '(February 2021) opened the fiery Nether zones, Hidden Depths (May '
+                           '2021) sank the action into underwater ruins, and Echoing Void closed '
+                           'the story arc in the End. Together with the main campaign against the '
+                           'Arch-Illager, that is a genuinely large amount of dungeon crawling for '
+                           'the price of a coffee — the kind of complete-edition value that mobile '
+                           'stores rarely offer outside of sales.'),
+                          ('p',
+                           'A word of caution from early players: coverage of the launch noted an '
+                           'early App Store review reporting that the seasonal battle-pass '
+                           "cosmetics from the original game's later seasons do not appear to be "
+                           'in this build. That does not touch the story content — every mission '
+                           'and expansion is included — but completionists who collected every '
+                           'cape and pet on console should know the mobile version is the complete '
+                           'adventure, not necessarily the complete wardrobe. As always with a '
+                           'surprise launch, checking the current store description before buying '
+                           'is the sensible move.'),
+                          ('h2', 'Which iPhones and iPads can run it'),
+                          ('p',
+                           "This is not a release for every Apple device. Apple's listing requires "
+                           'iOS 18 or iPadOS 18 or later, an iPhone 13 or newer, or an iPad with '
+                           'an A15-class chip or newer, and the download weighs in at 3.9 GB '
+                           'before it unpacks — so clear some storage before tapping buy. '
+                           "Curiously, reports reading Mojang's announcement found its "
+                           'specification list mentioning iOS and iPadOS 26 or later, which '
+                           'conflicts with the store listing; the safest check is your own device, '
+                           'since the App Store will simply refuse the purchase if your hardware '
+                           "or system falls short. The age rating is 9+, in line with the game's "
+                           'friendly take on dungeon combat.'),
+                          ('p',
+                           'That hardware bar tells its own story about modern mobile gaming. A '
+                           '2020 console and PC game now needs a recent phone chip to run well, '
+                           'and publishers are increasingly comfortable targeting only newer '
+                           'devices rather than scaling down for everyone. It mirrors what browser '
+                           'players already know from the other direction: the best free online '
+                           'games run anywhere with no download at all, while premium mobile ports '
+                           'chase console fidelity and accept a smaller audience. Both models are '
+                           'thriving in December 2026, and Minecraft Dungeons on iOS is a clean '
+                           'example of the second.'),
+                          ('h2', 'What about Android?'),
+                          ('p',
+                           "Android players are, for now, left watching. Mojang's announcement "
+                           'covers iPhone and iPad only, and as of the launch coverage no Google '
+                           'Play version has been confirmed, dated or even hinted at with a '
+                           'timeframe. That silence cuts both ways: it does not rule out an '
+                           "Android release later — the game's touch-friendly, isometric design "
+                           'would translate naturally — but nobody should hold off on other plans '
+                           'waiting for it. If an Android version is announced, expect the same '
+                           'complete-edition formula, because that bundle is clearly the selling '
+                           'point of this mobile revival.'),
+                          ('p',
+                           'While waiting, the dungeon-crawling itch is easy to scratch for free. '
+                           'Our {game:monster-survivors|Monster Survivors} delivers waves of '
+                           'monsters and evolving weapons straight in the browser, '
+                           '{game:crystal-kingdoms|Crystal Kingdoms} mixes fantasy battles with '
+                           'kingdom building, and the {cat:arcade|arcade games} and '
+                           '{cat:strategy|strategy games} categories are full of instant-play '
+                           'adventures that need no 3.9 GB download and no account. That instant '
+                           'access is exactly why browser gaming keeps growing alongside premium '
+                           'mobile releases like this one.'),
+                          ('h2', 'Why this release matters'),
+                          ('p',
+                           'Minecraft Dungeons on iOS is a small launch with a big signal. It '
+                           'shows a major publisher treating the phone as a place for complete, '
+                           'fairly priced premium games rather than only free-to-play funnels — '
+                           'one payment, everything included, no energy timers. It also shows the '
+                           'long tail of a strong catalogue: a six-year-old spin-off can still '
+                           'headline a December storefront because the Minecraft name carries it. '
+                           'For the wider market, expect more of this in 2027: back-catalogue '
+                           'complete editions on mobile, priced to tempt, while browser portals '
+                           'keep winning the players who want to play right now. Follow the trend '
+                           "with us in the {articles|articles section}, where we track the month's "
+                           'biggest gaming stories.'),
+                          ('h2', 'Minecraft Dungeons on iPhone and iPad: FAQ'),
+                          ('p',
+                           'How much does Minecraft Dungeons cost on iPhone and iPad? It is $6.99 '
+                           'in the US App Store as a one-time purchase, and that single price '
+                           'includes the base game plus all six DLC expansions: Jungle Awakens, '
+                           'Creeping Winter, Howling Peaks, Flames of the Nether, Hidden Depths '
+                           'and Echoing Void. Prices in other regions vary by store.'),
+                          ('p',
+                           'Which devices can play it? You need an iPhone 13 or newer, or an iPad '
+                           'with an A15-class chip or newer, running iOS or iPadOS 18 or later '
+                           "according to Apple's listing, and about 3.9 GB of free storage for the "
+                           'download. Online multiplayer requires a Microsoft account and an '
+                           'internet connection.'),
+                          ('p',
+                           'Is Minecraft Dungeons coming to Android? Mojang has not confirmed an '
+                           'Android version or given any date. The December 2026 launch covers '
+                           'iPhone and iPad only, so Android players should treat a Google Play '
+                           'release as unannounced until Mojang says otherwise.'),
+                          ('p',
+                           'Is this the same game as Minecraft Dungeons II? No. This is the '
+                           'original Minecraft Dungeons from 2020, complete with its expansions. '
+                           'Minecraft Dungeons II is the separate sequel that launched on PC and '
+                           'consoles on 29 September 2026.')]},
+          'ar': {'title': 'Minecraft Dungeons تصل إلى iPhone وiPad: بسعر 6.99 دولار مع الإضافات '
+                          'الست كاملة',
+                 'seo_title': 'Minecraft Dungeons على iPhone وiPad: السعر والإضافات والأجهزة | '
+                              'أخبار ألعاب مجانية أونلاين',
+                 'seo_desc': 'ظهرت Minecraft Dungeons على iPhone وiPad في 16 ديسمبر 2026 بسعر 6.99 '
+                             'دولار مع الإضافات الست كاملة. الأجهزة المدعومة وحجم التحميل وأخبار '
+                             'Android وألعاب زنزانات مجانية أونلاين.',
+                 'excerpt': 'وصلت Minecraft Dungeons بهدوء إلى iPhone وiPad في 16 ديسمبر 2026 بسعر '
+                            '6.99 دولار، وتضم اللعبة الأساسية مع الإضافات الست كاملة. إليك ما '
+                            'تحتويه، والأجهزة التي تشغلها، وما ينتظره لاعبو Android.',
+                 'body': [('p',
+                           'أصبحت Minecraft Dungeons قابلة للعب الآن على iPhone وiPad، ولم تُحدث '
+                           'Mojang ضجة كبيرة حول ذلك. فقد ظهرت لعبة تقمص الأدوار والحركية ذات '
+                           'المنظور الأيزومتري على متجر App Store في 16 ديسمبر 2026، بعد أكثر من '
+                           'ست سنوات من إطلاقها الأصلي على الحاسوب والمنصات في مايو 2020، ثم جاء '
+                           'إعلان Mojang نفسه في 18 ديسمبر بحسب تغطيات الإطلاق. وبالنسبة إلى '
+                           'اللاعبين الذين يقسمون وقتهم بين الألعاب المجانية أونلاين في المتصفح '
+                           'وإصدارات الهواتف الكبيرة، يُعد هذا من أكثر وصولات ديسمبر إثارة '
+                           'للاهتمام: لعبة استكشاف زنزانات كاملة مدفوعة بدفعة واحدة، بلا إضافات '
+                           'منفصلة متبقية للشراء.'),
+                          ('h2', 'ما الذي صدر ومتى'),
+                          ('p',
+                           'نسخة iOS وiPadOS تطبيق مستقل على App Store من نشر Mojang AB، بسعر 6.99 '
+                           'دولار في الولايات المتحدة كشراء لمرة واحدة لا كاشتراك. وهذا السعر هو '
+                           'الخبر الرئيسي، لأنه يجمع اللعبة الأساسية كاملة مع كل إضافة مدفوعة صدرت '
+                           'للنسخة الأصلية. فعلى الحاسوب والمنصات كانت تلك الحزم الست تباع منفصلة '
+                           'أو تُجمع في نسخة Ultimate، أما على متجر Apple فهي ببساطة جزء من '
+                           'التحميل. ويشير وصف المتجر أيضا إلى أن اللعب الجماعي عبر الإنترنت يتطلب '
+                           'حساب Microsoft واتصالا بالإنترنت، فالجانب التعاوني من اللعبة حاضر، وإن '
+                           'لم توضح Mojang كل تفاصيل اتصاله بالمنصات الأخرى.'),
+                          ('p',
+                           'ويجعل التوقيت الإصدار أكثر إثارة للفضول. فقد صدرت Minecraft Dungeons '
+                           'II على الحاسوب والمنصات في 29 سبتمبر 2026 بسعر 29.99 دولار، فوصول '
+                           'اللعبة الأصلية إلى الهواتف بعد أقل من ثلاثة أشهر يبدو كموجة ثانية '
+                           'مقصودة: جذب جمهور الجزء الثاني، ثم عرض المغامرة الأولى كاملة بسعر '
+                           'زهيد. وسواء أكانت تلك هي الخطة أم مجرد نسخة مؤجلة صدرت أخيرا، فالنتيجة '
+                           'واحدة لأصحاب iPhone وiPad: ملحمة Dungeons كاملة من البداية إلى النهاية '
+                           'في شراء واحد.'),
+                          ('h2', 'الإضافات الست كاملة في تحميل واحد'),
+                          ('p',
+                           'ترسم الإضافات الست المشمولة رحلة اللعبة كاملة بعد الإطلاق. فقد أضافت '
+                           'Jungle Awakens في يوليو 2020 مهمات الأدغال ومعداتها، وجمّدت Creeping '
+                           'Winter المغامرة في سبتمبر 2020، وتسلقت Howling Peaks الجبال في ديسمبر '
+                           '2020. وفتحت Flames of the Nether في فبراير 2021 مناطق النذر النارية، '
+                           'وأغرقت Hidden Depths الحركة في أطلال تحت الماء في مايو 2021، وأغلقت '
+                           'Echoing Void قوس القصة في النهاية. ومع الحملة الرئيسية ضد '
+                           'Arch-Illager، هذا قدر كبير حقا من استكشاف الزنزانات بسعر فنجان قهوة، '
+                           'وهو نوع قيمة النسخ الكاملة الذي نادرا ما تقدمه متاجر الهواتف خارج '
+                           'التخفيضات.'),
+                          ('p',
+                           'وتنبيه من اللاعبين الأوائل: أشارت تغطية الإطلاق إلى مراجعة مبكرة على '
+                           'App Store تفيد بأن عناصر التجميل الموسمية من المواسم الأخيرة للعبة '
+                           'الأصلية لا تبدو موجودة في هذه النسخة. وهذا لا يمس محتوى القصة، فكل '
+                           'المهمات والإضافات مشمولة، لكن هواة الجمع الكامل الذين جمعوا كل عباءة '
+                           'وحيوان أليف على المنصات ينبغي أن يعرفوا أن نسخة الهاتف هي المغامرة '
+                           'الكاملة، لا بالضرورة خزانة الملابس الكاملة. وكما هو الحال دائما مع '
+                           'إطلاق مفاجئ، فإن مراجعة وصف المتجر الحالي قبل الشراء هي الخطوة '
+                           'الحكيمة.'),
+                          ('h2', 'أي أجهزة iPhone وiPad تشغلها'),
+                          ('p',
+                           'ليس هذا إصدارا لكل أجهزة Apple. فيتطلب وصف المتجر iOS 18 أو iPadOS 18 '
+                           'أو أحدث، وiPhone 13 أو أحدث، أو iPad بشريحة من فئة A15 أو أحدث، ويبلغ '
+                           'حجم التحميل 3.9 غيغابايت قبل فك ضغطه، فحرر بعض المساحة قبل الضغط على '
+                           'الشراء. والغريب أن تقارير قرأت إعلان Mojang وجدت قائمة مواصفاته تذكر '
+                           'iOS وiPadOS 26 أو أحدث، بما يتعارض مع وصف المتجر؛ وأسلم فحص هو جهازك '
+                           'نفسه، إذ سيرفض App Store الشراء ببساطة إن قصر عتادك أو نظامك. أما '
+                           'التصنيف العمري فهو 9+، بما يناسب تناول اللعبة الودود لقتال الزنزانات.'),
+                          ('p',
+                           'ويروي حد العتاد هذا قصته الخاصة عن ألعاب الهواتف الحديثة. فلعبة منصات '
+                           'وحاسوب من 2020 تحتاج الآن شريحة هاتف حديثة لتعمل جيدا، والناشرون '
+                           'مرتاحون بشكل متزايد لاستهداف الأجهزة الأحدث فقط بدل التصغير للجميع. '
+                           'وهذا يعكس ما يعرفه لاعبو المتصفح من الاتجاه الآخر: أفضل الألعاب '
+                           'المجانية أونلاين تعمل في أي مكان بلا تحميل إطلاقا، بينما تطارد نسخ '
+                           'الهواتف المدفوعة دقة المنصات وتقبل جمهورا أصغر. وكلا النموذجين مزدهر '
+                           'في ديسمبر 2026، وMinecraft Dungeons على iOS مثال نظيف على الثاني.'),
+                          ('h2', 'وماذا عن Android؟'),
+                          ('p',
+                           'لاعبو Android، في الوقت الحالي، متروكون للمشاهدة. فإعلان Mojang يغطي '
+                           'iPhone وiPad فقط، وحتى تغطية الإطلاق لم تُؤكد أي نسخة Google Play ولم '
+                           'تُؤرخ ولم يُلمح إليها حتى بإطار زمني. وهذا الصمت ذو حدين: فهو لا '
+                           'يستبعد إصدار Android لاحقا، إذ سيترجم تصميم اللعبة الأيزومتري المناسب '
+                           'للمس بشكل طبيعي، لكن لا ينبغي لأحد تأجيل خطط أخرى انتظارا له. وإن '
+                           'أُعلنت نسخة Android، فتوقع صيغة النسخة الكاملة نفسها، لأن تلك الحزمة '
+                           'هي بوضوح نقطة بيع هذا الإحياء على الهواتف.'),
+                          ('p',
+                           'وأثناء الانتظار، من السهل إشباع رغبة استكشاف الزنزانات مجانا. فلعبتنا '
+                           '{game:monster-survivors|Monster Survivors} تقدم موجات وحوش وأسلحة '
+                           'متطورة مباشرة في المتصفح، وتمزج {game:crystal-kingdoms|Crystal '
+                           'Kingdoms} معارك الخيال ببناء الممالك، وتمتلئ فئتا {cat:arcade|ألعاب '
+                           'الأركيد} و{cat:strategy|ألعاب الاستراتيجية} بمغامرات فورية لا تحتاج '
+                           'تحميل 3.9 غيغابايت ولا حسابا. وهذا الوصول الفوري هو بالضبط سبب استمرار '
+                           'نمو ألعاب المتصفح إلى جانب إصدارات الهواتف المدفوعة كهذه.'),
+                          ('h2', 'لماذا يهم هذا الإصدار'),
+                          ('p',
+                           'إطلاق Minecraft Dungeons على iOS صغير الحجم كبير الإشارة. فهو يبين '
+                           'ناشرا كبيرا يعامل الهاتف كمكان لألعاب مدفوعة كاملة وبسعر عادل، لا كقمع '
+                           'لعب مجاني فقط: دفعة واحدة، وكل شيء مشمول، وبلا مؤقتات طاقة. ويبين أيضا '
+                           'الذيل الطويل لكتالوج قوي: فلعبة فرعية عمرها ست سنوات ما تزال تتصدر '
+                           'واجهة متجر في ديسمبر لأن اسم Minecraft يحملها. وعلى صعيد السوق الأوسع، '
+                           'توقع المزيد من هذا في 2027: نسخ كاملة من الكتالوج القديم على الهواتف '
+                           'بأسعار مغرية، بينما تستمر بوابات المتصفح في كسب اللاعبين الراغبين في '
+                           'اللعب الآن. تابع الاتجاه معنا في {articles|قسم المقالات}، حيث نتتبع '
+                           'أكبر قصص الألعاب في الشهر.'),
+                          ('h2', 'الأسئلة الشائعة عن Minecraft Dungeons على iPhone وiPad'),
+                          ('p',
+                           'كم تكلف Minecraft Dungeons على iPhone وiPad؟ سعرها 6.99 دولار في متجر '
+                           'App Store الأمريكي كشراء لمرة واحدة، ويشمل ذلك السعر الواحد اللعبة '
+                           'الأساسية مع الإضافات الست كاملة: Jungle Awakens وCreeping Winter '
+                           'وHowling Peaks وFlames of the Nether وHidden Depths وEchoing Void. '
+                           'وتختلف الأسعار في المناطق الأخرى بحسب المتجر.'),
+                          ('p',
+                           'أي أجهزة تستطيع تشغيلها؟ تحتاج iPhone 13 أو أحدث، أو iPad بشريحة من '
+                           'فئة A15 أو أحدث، بنظام iOS أو iPadOS 18 أو أحدث بحسب وصف Apple، ونحو '
+                           '3.9 غيغابايت مساحة حرة للتحميل. ويتطلب اللعب الجماعي عبر الإنترنت حساب '
+                           'Microsoft واتصالا بالإنترنت.'),
+                          ('p',
+                           'هل ستصل Minecraft Dungeons إلى Android؟ لم تؤكد Mojang نسخة Android '
+                           'ولم تعط أي تاريخ. فإطلاق ديسمبر 2026 يغطي iPhone وiPad فقط، فينبغي '
+                           'للاعبي Android اعتبار إصدار Google Play غير معلن حتى تقول Mojang غير '
+                           'ذلك.'),
+                          ('p',
+                           'هل هذه هي لعبة Minecraft Dungeons II نفسها؟ لا. هذه هي Minecraft '
+                           'Dungeons الأصلية من 2020، كاملة بإضافاتها. أما Minecraft Dungeons II '
+                           'فهي الجزء الثاني المنفصل الذي صدر على الحاسوب والمنصات في 29 سبتمبر '
+                           '2026.')]},
+          'fr': {'title': 'Minecraft Dungeons arrive sur iPhone et iPad : 6,99 $ avec les six '
+                          'extensions DLC incluses',
+                 'seo_title': 'Minecraft Dungeons iPhone et iPad : prix, 6 DLC, appareils | Jeux '
+                              'gratuits en ligne',
+                 'seo_desc': 'Minecraft Dungeons est apparu sur iPhone et iPad le 16 décembre 2026 '
+                             'pour 6,99 $ avec les six extensions DLC incluses. Appareils, taille, '
+                             'Android et jeux de donjons gratuits en ligne.',
+                 'excerpt': 'Minecraft Dungeons est arrivé discrètement sur iPhone et iPad le 16 '
+                            'décembre 2026 pour 6,99 $, avec le jeu de base et les six extensions '
+                            "DLC. Voici le contenu, les appareils compatibles et ce qu'Android "
+                            'peut attendre.',
+                 'body': [('p',
+                           'Minecraft Dungeons est désormais jouable sur iPhone et iPad, et Mojang '
+                           "n'en a presque rien dit. Le spin-off action-RPG isométrique est apparu "
+                           "sur l'App Store le 16 décembre 2026, plus de six ans après ses débuts "
+                           "en mai 2020 sur PC et consoles, l'annonce de Mojang suivant le 18 "
+                           'décembre selon la couverture du lancement. Pour les joueurs qui '
+                           'partagent leur temps entre les jeux gratuits en ligne dans le '
+                           "navigateur et les grandes sorties mobiles, c'est l'une des arrivées "
+                           'les plus intéressantes de décembre : un dungeon crawler premium '
+                           'complet, vendu en un seul paiement, sans extension séparée à acheter.'),
+                          ('h2', 'Ce qui est sorti, et quand'),
+                          ('p',
+                           'La version iOS et iPadOS est une application App Store autonome '
+                           'publiée par Mojang AB, au prix de 6,99 $ aux États-Unis en achat '
+                           "unique plutôt qu'en abonnement. Ce prix est la vedette, car il "
+                           'regroupe le jeu de base complet avec chaque extension payante de la '
+                           'version originale. Sur PC et consoles, ces six packs se vendaient '
+                           'séparément ou réunis dans une Ultimate Edition ; sur la boutique '
+                           "d'Apple, ils font simplement partie du téléchargement. La fiche "
+                           'précise aussi que le multijoueur en ligne exige un compte Microsoft et '
+                           'une connexion internet : le côté coopératif est donc présent, même si '
+                           "Mojang n'a pas détaillé comment il se connecte aux autres "
+                           'plateformes.'),
+                          ('p',
+                           'Le calendrier rend la sortie encore plus curieuse. Minecraft Dungeons '
+                           'II est sorti sur PC et consoles le 29 septembre 2026 à 29,99 $, donc '
+                           "l'arrivée du jeu original sur téléphones moins de trois mois plus tard "
+                           'ressemble à une deuxième vague délibérée : capter le public de la '
+                           'suite, puis offrir la première aventure complète à petit prix. Que ce '
+                           'soit le plan ou simplement un portage longtemps retardé, le résultat '
+                           "est le même pour les possesseurs d'iPhone et d'iPad : toute la saga "
+                           'Dungeons, du début à la fin, en un seul achat.'),
+                          ('h2', 'Les six extensions DLC en un téléchargement'),
+                          ('p',
+                           'Les six extensions incluses retracent tout le parcours du jeu après sa '
+                           'sortie. Jungle Awakens (juillet 2020) a ajouté les missions et '
+                           "l'équipement de jungle, Creeping Winter (septembre 2020) a gelé "
+                           "l'aventure, et Howling Peaks (décembre 2020) a grimpé dans les "
+                           'montagnes. Flames of the Nether (février 2021) a ouvert les zones '
+                           "enflammées du Nether, Hidden Depths (mai 2021) a plongé l'action dans "
+                           "des ruines sous-marines, et Echoing Void a fermé l'arc narratif dans "
+                           "l'End. Avec la campagne principale contre l'Arch-Illager, cela fait "
+                           "vraiment beaucoup d'exploration de donjons pour le prix d'un café — le "
+                           'genre de valeur « édition complète » que les boutiques mobiles offrent '
+                           'rarement hors soldes.'),
+                          ('p',
+                           'Un avertissement des premiers joueurs : la couverture du lancement a '
+                           'relevé un avis App Store précoce signalant que les cosmétiques de '
+                           'passe de saison des dernières saisons du jeu original ne semblent pas '
+                           'être dans cette version. Cela ne touche pas le contenu narratif — '
+                           'chaque mission et extension est incluse — mais les complétionnistes '
+                           'qui ont collectionné chaque cape et familier sur console doivent '
+                           "savoir que la version mobile est l'aventure complète, pas forcément la "
+                           'garde-robe complète. Comme toujours avec un lancement surprise, '
+                           "vérifier la description actuelle de la boutique avant d'acheter est le "
+                           'réflexe sage.'),
+                          ('h2', 'Quels iPhone et iPad peuvent le faire tourner'),
+                          ('p',
+                           "Ce n'est pas une sortie pour tous les appareils Apple. La fiche "
+                           "d'Apple exige iOS 18 ou iPadOS 18 ou plus récent, un iPhone 13 ou plus "
+                           'récent, ou un iPad avec une puce de classe A15 ou plus récente, et le '
+                           'téléchargement pèse 3,9 Go avant décompression — libérez donc de '
+                           "l'espace avant d'acheter. Curieusement, des rapports lisant l'annonce "
+                           'de Mojang ont trouvé sa liste de spécifications mentionnant iOS et '
+                           'iPadOS 26 ou plus récent, en conflit avec la fiche de la boutique ; le '
+                           "contrôle le plus sûr est votre propre appareil, car l'App Store "
+                           "refusera simplement l'achat si votre matériel ou système est "
+                           "insuffisant. La classification d'âge est 9+, en accord avec la vision "
+                           'amicale du combat de donjons.'),
+                          ('p',
+                           'Cette barre matérielle raconte sa propre histoire du jeu mobile '
+                           "moderne. Un jeu console et PC de 2020 a maintenant besoin d'une puce "
+                           'de téléphone récente pour bien tourner, et les éditeurs acceptent de '
+                           'plus en plus de ne viser que les appareils récents plutôt que de '
+                           'réduire pour tout le monde. Cela reflète ce que les joueurs navigateur '
+                           "savent déjà dans l'autre sens : les meilleurs jeux gratuits en ligne "
+                           'tournent partout sans aucun téléchargement, tandis que les portages '
+                           'mobiles premium chassent la fidélité console et acceptent un public '
+                           'plus petit. Les deux modèles prospèrent en décembre 2026, et Minecraft '
+                           'Dungeons sur iOS est un exemple net du second.'),
+                          ('h2', 'Et Android ?'),
+                          ('p',
+                           "Les joueurs Android sont, pour l'instant, laissés spectateurs. "
+                           "L'annonce de Mojang ne couvre que l'iPhone et l'iPad, et au moment de "
+                           "la couverture du lancement, aucune version Google Play n'a été "
+                           'confirmée, datée ni même évoquée avec un délai. Ce silence va dans les '
+                           "deux sens : il n'exclut pas une sortie Android plus tard — le design "
+                           "isométrique et tactile du jeu s'y traduirait naturellement — mais "
+                           "personne ne devrait retarder d'autres plans en l'attendant. Si une "
+                           'version Android est annoncée, attendez-vous à la même formule '
+                           "d'édition complète, car ce pack est clairement l'argument de vente de "
+                           'ce retour mobile.'),
+                          ('p',
+                           "En attendant, l'envie d'explorer des donjons se satisfait "
+                           'gratuitement. Notre {game:monster-survivors|Monster Survivors} livre '
+                           'des vagues de monstres et des armes qui évoluent directement dans le '
+                           'navigateur, {game:crystal-kingdoms|Crystal Kingdoms} mêle batailles '
+                           'fantastiques et construction de royaume, et les catégories '
+                           "{cat:arcade|jeux d'arcade} et {cat:strategy|jeux de stratégie} "
+                           "regorgent d'aventures instantanées sans téléchargement de 3,9 Go ni "
+                           'compte. Cet accès instantané est exactement la raison pour laquelle le '
+                           'jeu navigateur continue de grandir à côté des sorties mobiles premium '
+                           'comme celle-ci.'),
+                          ('h2', 'Pourquoi cette sortie compte'),
+                          ('p',
+                           'Minecraft Dungeons sur iOS est un petit lancement au grand signal. Il '
+                           'montre un grand éditeur traitant le téléphone comme un lieu pour des '
+                           'jeux premium complets à prix juste plutôt que seulement des entonnoirs '
+                           "free-to-play : un paiement, tout inclus, pas de minuteurs d'énergie. "
+                           "Il montre aussi la longue traîne d'un catalogue fort : un spin-off de "
+                           "six ans peut encore faire la une d'une boutique en décembre parce que "
+                           'le nom Minecraft le porte. Pour le marché au sens large, attendez-vous '
+                           'à davantage de cela en 2027 : des éditions complètes du catalogue '
+                           'passé sur mobile, à prix tentant, pendant que les portails navigateur '
+                           'continuent de gagner les joueurs qui veulent jouer tout de suite. '
+                           'Suivez la tendance avec nous dans la {articles|section articles}, où '
+                           'nous suivons les plus grandes histoires du jeu du mois.'),
+                          ('h2', 'Minecraft Dungeons sur iPhone et iPad : FAQ'),
+                          ('p',
+                           'Combien coûte Minecraft Dungeons sur iPhone et iPad ? Il est à 6,99 $ '
+                           "sur l'App Store américain en achat unique, et ce prix unique inclut le "
+                           'jeu de base plus les six extensions DLC : Jungle Awakens, Creeping '
+                           'Winter, Howling Peaks, Flames of the Nether, Hidden Depths et Echoing '
+                           'Void. Les prix des autres régions varient selon la boutique.'),
+                          ('p',
+                           'Quels appareils peuvent y jouer ? Il faut un iPhone 13 ou plus récent, '
+                           'ou un iPad avec une puce de classe A15 ou plus récente, sous iOS ou '
+                           "iPadOS 18 ou plus récent selon la fiche d'Apple, et environ 3,9 Go "
+                           "d'espace libre pour le téléchargement. Le multijoueur en ligne exige "
+                           'un compte Microsoft et une connexion internet.'),
+                          ('p',
+                           "Minecraft Dungeons arrive-t-il sur Android ? Mojang n'a confirmé "
+                           'aucune version Android ni donné de date. Le lancement de décembre 2026 '
+                           "ne couvre que l'iPhone et l'iPad, donc les joueurs Android doivent "
+                           "considérer une sortie Google Play comme non annoncée jusqu'à ce que "
+                           'Mojang dise le contraire.'),
+                          ('p',
+                           "Est-ce le même jeu que Minecraft Dungeons II ? Non. C'est le Minecraft "
+                           'Dungeons original de 2020, complet avec ses extensions. Minecraft '
+                           'Dungeons II est la suite séparée sortie sur PC et consoles le 29 '
+                           'septembre 2026.')]},
+          'es': {'title': 'Minecraft Dungeons llega a iPhone y iPad: 6,99 $ con las seis '
+                          'expansiones DLC incluidas',
+                 'seo_title': 'Minecraft Dungeons iPhone y iPad: precio, 6 DLC, dispositivos | '
+                              'Juegos gratis online',
+                 'seo_desc': 'Minecraft Dungeons apareció en iPhone y iPad el 16 de diciembre de '
+                             '2026 por 6,99 $ con las seis expansiones DLC incluidas. '
+                             'Dispositivos, tamaño, Android y juegos de mazmorras gratis online.',
+                 'excerpt': 'Minecraft Dungeons llegó en silencio a iPhone y iPad el 16 de '
+                            'diciembre de 2026 por 6,99 $, con el juego base y las seis '
+                            'expansiones DLC. Esto es lo que incluye, qué dispositivos lo ejecutan '
+                            'y qué puede esperar Android.',
+                 'body': [('p',
+                           'Minecraft Dungeons ya se puede jugar en iPhone y iPad, y Mojang apenas '
+                           'hizo ruido al respecto. El spin-off de rol de acción isométrico '
+                           'apareció en la App Store el 16 de diciembre de 2026, más de seis años '
+                           'después de su debut original en mayo de 2020 en PC y consolas, con el '
+                           'anuncio de Mojang llegando el 18 de diciembre según la cobertura del '
+                           'lanzamiento. Para los jugadores que reparten su tiempo entre los '
+                           'juegos gratis online en el navegador y los grandes lanzamientos '
+                           'móviles, es una de las llegadas más interesantes de diciembre: un '
+                           'explorador de mazmorras premium completo, vendido en un solo pago, sin '
+                           'expansiones separadas por comprar.'),
+                          ('h2', 'Qué se lanzó y cuándo'),
+                          ('p',
+                           'La versión de iOS y iPadOS es una app independiente de la App Store '
+                           'publicada por Mojang AB, con un precio de 6,99 $ en Estados Unidos '
+                           'como compra única en lugar de suscripción. Ese precio es el titular, '
+                           'porque agrupa el juego base completo con cada expansión de pago de la '
+                           'versión original. En PC y consolas esos seis packs se vendían por '
+                           'separado o reunidos en una Ultimate Edition; en la tienda de Apple son '
+                           'simplemente parte de la descarga. La ficha también señala que el '
+                           'multijugador online requiere una cuenta de Microsoft y conexión a '
+                           'internet, así que el lado cooperativo está presente, aunque Mojang no '
+                           'ha detallado cómo se conecta con otras plataformas.'),
+                          ('p',
+                           'El momento hace el lanzamiento aún más curioso. Minecraft Dungeons II '
+                           'salió en PC y consolas el 29 de septiembre de 2026 por 29,99 $, así '
+                           'que la llegada del juego original a los teléfonos menos de tres meses '
+                           'después parece una segunda oleada deliberada: captar al público de la '
+                           'secuela y luego ofrecer la primera aventura completa a precio de '
+                           'bolsillo. Fuera ese el plan o simplemente un port largamente '
+                           'retrasado, el resultado es el mismo para los dueños de iPhone y iPad: '
+                           'toda la saga Dungeons, de principio a fin, en una sola compra.'),
+                          ('h2', 'Las seis expansiones DLC en una descarga'),
+                          ('p',
+                           'Las seis expansiones incluidas recorren todo el viaje del juego tras '
+                           'su lanzamiento. Jungle Awakens (julio de 2020) añadió misiones y '
+                           'equipo de la jungla, Creeping Winter (septiembre de 2020) congeló la '
+                           'aventura y Howling Peaks (diciembre de 2020) subió a las montañas. '
+                           'Flames of the Nether (febrero de 2021) abrió las zonas ígneas del '
+                           'Nether, Hidden Depths (mayo de 2021) hundió la acción en ruinas '
+                           'submarinas y Echoing Void cerró el arco de la historia en el End. '
+                           'Junto con la campaña principal contra el Arch-Illager, es una cantidad '
+                           'realmente grande de exploración de mazmorras por el precio de un café: '
+                           'el tipo de valor de edición completa que las tiendas móviles rara vez '
+                           'ofrecen fuera de las rebajas.'),
+                          ('p',
+                           'Una advertencia de los primeros jugadores: la cobertura del '
+                           'lanzamiento señaló una reseña temprana en la App Store según la cual '
+                           'los cosméticos del pase de temporada de las últimas temporadas del '
+                           'juego original no parecen estar en esta versión. Eso no toca el '
+                           'contenido de la historia —cada misión y expansión está incluida—, pero '
+                           'los completistas que coleccionaron cada capa y mascota en consola '
+                           'deben saber que la versión móvil es la aventura completa, no '
+                           'necesariamente el armario completo. Como siempre con un lanzamiento '
+                           'sorpresa, revisar la descripción actual de la tienda antes de comprar '
+                           'es lo sensato.'),
+                          ('h2', 'Qué iPhone y iPad pueden ejecutarlo'),
+                          ('p',
+                           'No es un lanzamiento para todos los dispositivos Apple. La ficha de '
+                           'Apple exige iOS 18 o iPadOS 18 o posterior, un iPhone 13 o posterior, '
+                           'o un iPad con chip de clase A15 o posterior, y la descarga pesa 3,9 GB '
+                           'antes de descomprimirse, así que libera espacio antes de comprar. '
+                           'Curiosamente, los informes que leyeron el anuncio de Mojang '
+                           'encontraron su lista de especificaciones mencionando iOS y iPadOS 26 o '
+                           'posterior, en conflicto con la ficha de la tienda; la comprobación más '
+                           'segura es tu propio dispositivo, ya que la App Store simplemente '
+                           'rechazará la compra si tu hardware o sistema no alcanza. La '
+                           'clasificación por edad es 9+, en línea con la visión amable del '
+                           'combate de mazmorras.'),
+                          ('p',
+                           'Esa barrera de hardware cuenta su propia historia sobre el juego móvil '
+                           'moderno. Un juego de consola y PC de 2020 ahora necesita un chip de '
+                           'teléfono reciente para funcionar bien, y las editoras aceptan cada vez '
+                           'más apuntar solo a dispositivos nuevos en lugar de reducir para todos. '
+                           'Refleja lo que los jugadores de navegador ya saben en sentido '
+                           'contrario: los mejores juegos gratis online funcionan en cualquier '
+                           'parte sin descarga alguna, mientras los ports móviles premium '
+                           'persiguen la fidelidad de consola y aceptan un público menor. Ambos '
+                           'modelos prosperan en diciembre de 2026, y Minecraft Dungeons en iOS es '
+                           'un ejemplo limpio del segundo.'),
+                          ('h2', '¿Y Android?'),
+                          ('p',
+                           'Los jugadores de Android quedan, por ahora, mirando. El anuncio de '
+                           'Mojang cubre solo iPhone y iPad, y en la cobertura del lanzamiento '
+                           'ninguna versión de Google Play ha sido confirmada, fechada ni siquiera '
+                           'insinuada con un plazo. Ese silencio va en ambos sentidos: no descarta '
+                           'un lanzamiento Android posterior —el diseño isométrico y táctil del '
+                           'juego se traduciría con naturalidad—, pero nadie debería retrasar '
+                           'otros planes esperándolo. Si se anuncia una versión Android, espera la '
+                           'misma fórmula de edición completa, porque ese pack es claramente el '
+                           'argumento de venta de este regreso móvil.'),
+                          ('p',
+                           'Mientras tanto, las ganas de explorar mazmorras se sacian gratis. '
+                           'Nuestro {game:monster-survivors|Monster Survivors} entrega oleadas de '
+                           'monstruos y armas que evolucionan directo en el navegador, '
+                           '{game:crystal-kingdoms|Crystal Kingdoms} mezcla batallas de fantasía '
+                           'con construcción de reinos, y las categorías de {cat:arcade|juegos '
+                           'arcade} y {cat:strategy|juegos de estrategia} están llenas de '
+                           'aventuras instantáneas sin descarga de 3,9 GB ni cuenta. Ese acceso '
+                           'instantáneo es exactamente por qué el juego en navegador sigue '
+                           'creciendo junto a lanzamientos móviles premium como este.'),
+                          ('h2', 'Por qué importa este lanzamiento'),
+                          ('p',
+                           'Minecraft Dungeons en iOS es un lanzamiento pequeño con una señal '
+                           'grande. Muestra a una gran editora tratando el teléfono como un lugar '
+                           'para juegos premium completos a precio justo en lugar de solo embudos '
+                           'free-to-play: un pago, todo incluido, sin temporizadores de energía. '
+                           'También muestra la larga cola de un catálogo fuerte: un spin-off de '
+                           'seis años aún puede encabezar una tienda en diciembre porque el nombre '
+                           'Minecraft lo sostiene. Para el mercado en general, espera más de esto '
+                           'en 2027: ediciones completas del catálogo antiguo en móvil, a precios '
+                           'tentadores, mientras los portales de navegador siguen ganando a los '
+                           'jugadores que quieren jugar ahora mismo. Sigue la tendencia con '
+                           'nosotros en la {articles|sección de artículos}, donde seguimos las '
+                           'historias de juego más grandes del mes.'),
+                          ('h2', 'Minecraft Dungeons en iPhone y iPad: preguntas frecuentes'),
+                          ('p',
+                           '¿Cuánto cuesta Minecraft Dungeons en iPhone y iPad? Cuesta 6,99 $ en '
+                           'la App Store de EE. UU. como compra única, y ese precio único incluye '
+                           'el juego base más las seis expansiones DLC: Jungle Awakens, Creeping '
+                           'Winter, Howling Peaks, Flames of the Nether, Hidden Depths y Echoing '
+                           'Void. Los precios en otras regiones varían según la tienda.'),
+                          ('p',
+                           '¿Qué dispositivos pueden jugarlo? Necesitas un iPhone 13 o posterior, '
+                           'o un iPad con chip de clase A15 o posterior, con iOS o iPadOS 18 o '
+                           'posterior según la ficha de Apple, y unos 3,9 GB de espacio libre para '
+                           'la descarga. El multijugador online requiere una cuenta de Microsoft y '
+                           'conexión a internet.'),
+                          ('p',
+                           '¿Llegará Minecraft Dungeons a Android? Mojang no ha confirmado una '
+                           'versión Android ni dado fecha alguna. El lanzamiento de diciembre de '
+                           '2026 cubre solo iPhone y iPad, así que los jugadores de Android deben '
+                           'tratar un lanzamiento en Google Play como no anunciado hasta que '
+                           'Mojang diga lo contrario.'),
+                          ('p',
+                           '¿Es el mismo juego que Minecraft Dungeons II? No. Este es el Minecraft '
+                           'Dungeons original de 2020, completo con sus expansiones. Minecraft '
+                           'Dungeons II es la secuela separada que salió en PC y consolas el 29 de '
+                           'septiembre de 2026.')]},
+          'pt': {'title': 'Minecraft Dungeons chega ao iPhone e iPad: 6,99 $ com as seis expansões '
+                          'DLC incluídas',
+                 'seo_title': 'Minecraft Dungeons iPhone e iPad: preço, 6 DLC, dispositivos | '
+                              'Jogos grátis online',
+                 'seo_desc': 'Minecraft Dungeons apareceu no iPhone e iPad a 16 de dezembro de '
+                             '2026 por 6,99 $ com as seis expansões DLC incluídas. Dispositivos, '
+                             'tamanho, Android e jogos de masmorras grátis online.',
+                 'excerpt': 'Minecraft Dungeons chegou em silêncio ao iPhone e iPad a 16 de '
+                            'dezembro de 2026 por 6,99 $, com o jogo base e as seis expansões DLC. '
+                            'Eis o que inclui, que dispositivos o executam e o que o Android pode '
+                            'esperar.',
+                 'body': [('p',
+                           'Minecraft Dungeons já pode ser jogado no iPhone e iPad, e a Mojang '
+                           'quase não fez barulho sobre isso. O spin-off de RPG de ação isométrico '
+                           'apareceu na App Store a 16 de dezembro de 2026, mais de seis anos '
+                           'depois da estreia original em maio de 2020 no PC e consolas, com o '
+                           'anúncio da Mojang a chegar a 18 de dezembro segundo a cobertura do '
+                           'lançamento. Para jogadores que dividem o tempo entre jogos grátis '
+                           'online no navegador e grandes lançamentos móveis, é uma das chegadas '
+                           'mais interessantes de dezembro: um explorador de masmorras premium '
+                           'completo, vendido num único pagamento, sem expansões separadas por '
+                           'comprar.'),
+                          ('h2', 'O que foi lançado e quando'),
+                          ('p',
+                           'A versão iOS e iPadOS é uma app independente da App Store publicada '
+                           'pela Mojang AB, com preço de 6,99 $ nos Estados Unidos como compra '
+                           'única em vez de subscrição. Esse preço é a manchete, porque agrupa o '
+                           'jogo base completo com cada expansão paga da versão original. No PC e '
+                           'consolas esses seis packs vendiam-se separadamente ou reunidos numa '
+                           'Ultimate Edition; na loja da Apple são simplesmente parte do download. '
+                           'A ficha também refere que o multijogador online exige uma conta '
+                           'Microsoft e ligação à internet, por isso o lado cooperativo está '
+                           'presente, mesmo que a Mojang não tenha detalhado como se liga a outras '
+                           'plataformas.'),
+                          ('p',
+                           'O momento torna o lançamento ainda mais curioso. Minecraft Dungeons II '
+                           'saiu no PC e consolas a 29 de setembro de 2026 por 29,99 $, por isso a '
+                           'chegada do jogo original aos telemóveis menos de três meses depois '
+                           'parece uma segunda vaga deliberada: captar o público da sequela e '
+                           'depois oferecer a primeira aventura completa a preço de bolso. Fosse '
+                           'esse o plano ou simplesmente um port muito adiado, o resultado é o '
+                           'mesmo para donos de iPhone e iPad: toda a saga Dungeons, do início ao '
+                           'fim, numa única compra.'),
+                          ('h2', 'As seis expansões DLC num download'),
+                          ('p',
+                           'As seis expansões incluídas percorrem toda a viagem do jogo após o '
+                           'lançamento. Jungle Awakens (julho de 2020) acrescentou missões e '
+                           'equipamento da selva, Creeping Winter (setembro de 2020) congelou a '
+                           'aventura e Howling Peaks (dezembro de 2020) subiu às montanhas. Flames '
+                           'of the Nether (fevereiro de 2021) abriu as zonas ígneas do Nether, '
+                           'Hidden Depths (maio de 2021) afundou a ação em ruínas submarinas e '
+                           'Echoing Void fechou o arco da história no End. Junto com a campanha '
+                           'principal contra o Arch-Illager, é uma quantidade realmente grande de '
+                           'exploração de masmorras pelo preço de um café — o tipo de valor de '
+                           'edição completa que as lojas móveis raramente oferecem fora dos '
+                           'saldos.'),
+                          ('p',
+                           'Um aviso dos primeiros jogadores: a cobertura do lançamento assinalou '
+                           'uma crítica inicial na App Store segundo a qual os cosméticos do passe '
+                           'de temporada das últimas temporadas do jogo original não parecem estar '
+                           'nesta versão. Isso não toca o conteúdo da história — cada missão e '
+                           'expansão está incluída — mas os completistas que colecionaram cada '
+                           'capa e mascote na consola devem saber que a versão móvel é a aventura '
+                           'completa, não necessariamente o guarda-roupa completo. Como sempre num '
+                           'lançamento surpresa, verificar a descrição atual da loja antes de '
+                           'comprar é o passo sensato.'),
+                          ('h2', 'Que iPhone e iPad o conseguem executar'),
+                          ('p',
+                           'Não é um lançamento para todos os dispositivos Apple. A ficha da Apple '
+                           'exige iOS 18 ou iPadOS 18 ou posterior, um iPhone 13 ou posterior, ou '
+                           'um iPad com chip de classe A15 ou posterior, e o download pesa 3,9 GB '
+                           'antes de descomprimir, por isso liberte espaço antes de comprar. '
+                           'Curiosamente, relatórios que leram o anúncio da Mojang encontraram a '
+                           'sua lista de especificações a mencionar iOS e iPadOS 26 ou posterior, '
+                           'em conflito com a ficha da loja; a verificação mais segura é o seu '
+                           'próprio dispositivo, pois a App Store simplesmente recusará a compra '
+                           'se o hardware ou sistema não chegar. A classificação etária é 9+, em '
+                           'linha com a visão amigável do combate de masmorras.'),
+                          ('p',
+                           'Essa barreira de hardware conta a sua própria história sobre o jogo '
+                           'móvel moderno. Um jogo de consola e PC de 2020 precisa agora de um '
+                           'chip de telemóvel recente para correr bem, e as editoras aceitam cada '
+                           'vez mais apontar apenas a dispositivos novos em vez de reduzir para '
+                           'todos. Reflete o que os jogadores de navegador já sabem no sentido '
+                           'contrário: os melhores jogos grátis online funcionam em qualquer lugar '
+                           'sem download algum, enquanto os ports móveis premium perseguem a '
+                           'fidelidade de consola e aceitam um público menor. Ambos os modelos '
+                           'prosperam em dezembro de 2026, e Minecraft Dungeons no iOS é um '
+                           'exemplo limpo do segundo.'),
+                          ('h2', 'E o Android?'),
+                          ('p',
+                           'Os jogadores Android ficam, por agora, a ver. O anúncio da Mojang '
+                           'cobre apenas iPhone e iPad, e na cobertura do lançamento nenhuma '
+                           'versão Google Play foi confirmada, datada nem sequer insinuada com um '
+                           'prazo. Esse silêncio vai nos dois sentidos: não exclui um lançamento '
+                           'Android posterior — o design isométrico e tátil do jogo traduzir-se-ia '
+                           'naturalmente — mas ninguém deve adiar outros planos à espera dele. Se '
+                           'uma versão Android for anunciada, espere a mesma fórmula de edição '
+                           'completa, porque esse pack é claramente o argumento de venda deste '
+                           'regresso móvel.'),
+                          ('p',
+                           'Enquanto isso, a vontade de explorar masmorras sacia-se grátis. O '
+                           'nosso {game:monster-survivors|Monster Survivors} entrega vagas de '
+                           'monstros e armas que evoluem direto no navegador, '
+                           '{game:crystal-kingdoms|Crystal Kingdoms} mistura batalhas de fantasia '
+                           'com construção de reinos, e as categorias de {cat:arcade|jogos arcade} '
+                           'e {cat:strategy|jogos de estratégia} estão cheias de aventuras '
+                           'instantâneas sem download de 3,9 GB nem conta. Esse acesso instantâneo '
+                           'é exatamente por que o jogo no navegador continua a crescer ao lado de '
+                           'lançamentos móveis premium como este.'),
+                          ('h2', 'Por que este lançamento importa'),
+                          ('p',
+                           'Minecraft Dungeons no iOS é um lançamento pequeno com um sinal grande. '
+                           'Mostra uma grande editora a tratar o telemóvel como lugar para jogos '
+                           'premium completos a preço justo em vez de apenas funis free-to-play: '
+                           'um pagamento, tudo incluído, sem temporizadores de energia. Mostra '
+                           'também a cauda longa de um catálogo forte: um spin-off de seis anos '
+                           'ainda pode encabeçar uma loja em dezembro porque o nome Minecraft o '
+                           'sustenta. Para o mercado em geral, espere mais disto em 2027: edições '
+                           'completas do catálogo antigo no móvel, a preços tentadores, enquanto '
+                           'os portais de navegador continuam a ganhar os jogadores que querem '
+                           'jogar já. Siga a tendência connosco na {articles|secção de artigos}, '
+                           'onde acompanhamos as maiores histórias de jogos do mês.'),
+                          ('h2', 'Minecraft Dungeons no iPhone e iPad: perguntas frequentes'),
+                          ('p',
+                           'Quanto custa Minecraft Dungeons no iPhone e iPad? Custa 6,99 $ na App '
+                           'Store dos EUA como compra única, e esse preço único inclui o jogo base '
+                           'mais as seis expansões DLC: Jungle Awakens, Creeping Winter, Howling '
+                           'Peaks, Flames of the Nether, Hidden Depths e Echoing Void. Os preços '
+                           'noutras regiões variam conforme a loja.'),
+                          ('p',
+                           'Que dispositivos o podem jogar? Precisa de um iPhone 13 ou posterior, '
+                           'ou um iPad com chip de classe A15 ou posterior, com iOS ou iPadOS 18 '
+                           'ou posterior segundo a ficha da Apple, e cerca de 3,9 GB de espaço '
+                           'livre para o download. O multijogador online exige uma conta Microsoft '
+                           'e ligação à internet.'),
+                          ('p',
+                           'Minecraft Dungeons vai chegar ao Android? A Mojang não confirmou uma '
+                           'versão Android nem deu qualquer data. O lançamento de dezembro de 2026 '
+                           'cobre apenas iPhone e iPad, por isso os jogadores Android devem tratar '
+                           'um lançamento na Google Play como não anunciado até a Mojang dizer o '
+                           'contrário.'),
+                          ('p',
+                           'É o mesmo jogo que Minecraft Dungeons II? Não. Este é o Minecraft '
+                           'Dungeons original de 2020, completo com as suas expansões. Minecraft '
+                           'Dungeons II é a sequela separada que saiu no PC e consolas a 29 de '
+                           'setembro de 2026.')]}}},
+{'date': '2026-12-25',
  'hero': 'persona-4-revival-rural-japan-fog-photo.webp',
  'hero_kind': 'real',
  'i18n': {'ar': {'body': [('p',
