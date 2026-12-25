@@ -17,6 +17,768 @@
 # Arabic copy is Fusha (owner order). No invented statistics or fake news.
 ARTICLES = [
 {'date': '2026-12-25',
+ 'slug': 'dream-league-soccer-2027-december-2026-player-collections',
+ 'hero': 'dream-league-soccer-2027-stadium-night-photo.webp',
+ 'hero_kind': 'real',
+ 'inline': 'dream-league-soccer-2027-dream-team-cards-art.webp',
+ 'inline_kind': 'generated',
+ 'inline_alt': {'en': 'A hand holding a phone showing a dream-team formation of glowing football '
+                      'player cards above a stadium pitch with a golden trophy',
+                'ar': 'يد تمسك هاتفا يعرض تشكيلة فريق أحلام من بطاقات لاعبي كرة قدم متوهجة فوق '
+                      'ملعب مع كأس ذهبية',
+                'fr': 'Une main tenant un téléphone affichant une formation d’équipe de rêve en '
+                      'cartes de joueurs lumineuses au-dessus d’un stade avec un trophée doré',
+                'es': 'Una mano sostiene un teléfono con una formación de equipo de ensueño de '
+                      'cartas de futbolistas brillantes sobre un estadio con un trofeo dorado',
+                'pt': 'Uma mão a segurar um telemóvel com uma formação de equipa de sonho em '
+                      'cartas de jogadores brilhantes sobre um estádio com um troféu dourado'},
+ 'related': ['penalty-kings', 'basketball-duel', 'nova-tennis-masters', 'curling-kings-ice-target'],
+ 'i18n': {'en': {'title': 'Dream League Soccer 2027 Is Out: Player Collections, New Kit Editor and '
+                          'French Commentary',
+                 'seo_title': 'Dream League Soccer 2027 (DLS 27): Release Date, New Features | '
+                              'Free Online Games News',
+                 'seo_desc': 'Dream League Soccer 2027 launched on iOS on 1 December 2026 and '
+                             'Android on 4 December, with Player Collections, a revamped kit '
+                             'editor, Career Challenges and French commentary. Full guide plus '
+                             'free online football games.',
+                 'excerpt': 'Dream League Soccer 2027 arrived in early December 2026 as a free '
+                            'update on iPhone, iPad and Android, bringing Player Collections, a '
+                            'rebuilt kit and logo editor, new Career Challenges, Clan Events and '
+                            'French commentary. Here is everything new in DLS 27.',
+                 'body': [('p',
+                           'Dream League Soccer 2027 is here, and the annual update from First '
+                           'Touch Games is one of the biggest mobile football releases of December '
+                           '2026. DLS 27 refreshes the long-running dream-team builder with '
+                           'updated 2026/27 player data, a brand-new Player Collections system, a '
+                           'revamped kit and logo editor, new Career Challenges and Clan Events, '
+                           'and French commentary joining the booth for the first time. Whether '
+                           'you live in mobile football games or split your time with free online '
+                           'games in the browser, this is the update that resets the season for '
+                           'millions of virtual managers.'),
+                          ('h2',
+                           'Dream League Soccer 2027 release dates: iOS first, Android days later'),
+                          ('p',
+                           'The rollout began on 1 December 2026, when version 27.000 landed on '
+                           'the Apple App Store for iPhone and iPad. Android players followed a '
+                           'few days later: the Google Play listing switched to the Dream League '
+                           'Soccer 2027 name with an update dated 4 December 2026. As with '
+                           'previous annual editions, the launch was staggered by platform and '
+                           'region, so some players saw the update before others, and small '
+                           'follow-up patches arrived through December as First Touch Games '
+                           'polished the new season.'),
+                          ('p',
+                           'The most reassuring detail for returning managers is that DLS 27 is an '
+                           'update to the same app, not a separate download. Your Dream League '
+                           'Soccer 2026 profile and club carry over into the new season, so the '
+                           'squad, stadium and progress you built last year are waiting for you '
+                           'under the new name. That continuity is a big part of the series’ '
+                           'appeal: each December the game renews its data and features without '
+                           'asking you to abandon your club and start again from the bottom '
+                           'division.'),
+                          ('h2', 'Player Collections: the headline new feature'),
+                          ('p',
+                           'The flagship addition in Dream League Soccer 2027 is Player '
+                           'Collections. This new system groups footballers into sets — by '
+                           'nationality, position and card type among other themes — and rewards '
+                           'you for completing them. Signing a player is no longer only about '
+                           'improving your starting eleven; every recruit can also fill a gap in a '
+                           'collection, which gives transfer decisions a second layer of strategy '
+                           'and gives collectors a long-term goal that runs alongside the league '
+                           'campaign.'),
+                          ('p',
+                           'Collections arrive together with more room to use them. First Touch '
+                           'Games increased player accommodation, so bigger squads and collection '
+                           'projects fit more comfortably, and the updated 2026/27 player data '
+                           'comes with more Classic and special players to chase. The studio has '
+                           'also flagged Team of the Year 2026 special players as coming soon, '
+                           'which means the collection hunt will keep growing through the season '
+                           'rather than ending on launch week. For a game built on the fantasy of '
+                           'assembling a dream team from more than 4,000 FIFPRO licensed players, '
+                           'that is a natural and welcome evolution.'),
+                          ('h2', 'A rebuilt kit editor, Career Challenges and Clan Events'),
+                          ('p',
+                           'Club identity gets a serious upgrade too. The kit and logo editor has '
+                           'been revamped, giving managers more creative freedom to design the '
+                           'shirts and badge their team wears onto the pitch. In a game where your '
+                           'club is a personal project built over seasons, looking the part '
+                           'matters — and a better editor makes it easier to give a lower-division '
+                           'side a top-flight identity long before the trophies arrive.'),
+                          ('p',
+                           'Two new competitive structures round out the feature list. Career '
+                           'Challenges add fresh objectives with rewards on top of the normal '
+                           'league and cup grind, giving every session a target beyond the next '
+                           'three points. Clan Events, meanwhile, build on the clan system by '
+                           'letting groups of players represent their clan together and compete '
+                           'for prizes, turning a mostly solo management game into something you '
+                           'can chase with friends. Together with regular seasons and events, they '
+                           'give DLS 27 more reasons to log in each week than a simple data '
+                           'refresh ever could.'),
+                          ('h2', 'Gameplay, graphics and a new voice in the commentary booth'),
+                          ('p',
+                           'On the pitch, First Touch Games promises the smoothest Dream League '
+                           'Soccer experience to date. The official notes list gameplay '
+                           'improvements to goalkeeper behaviour, passing and automatic player '
+                           'switching — three areas that decide how fair and responsive a mobile '
+                           'football game feels — alongside enhanced graphics including stadiums '
+                           'and player heads, new cutscenes and new animations. Presentation gets '
+                           'a boost as well: a brand-new soundtrack, improved and more accurate '
+                           'commentary with added phrases, and French commentary joining the '
+                           'language options for the first time, a welcome nod to one of '
+                           'football’s biggest audiences.'),
+                          ('h2', 'The core dream-team game is still the star'),
+                          ('p',
+                           'Underneath the new features sits the formula that made the series a '
+                           'mobile evergreen. You craft a dream team from over 4,000 FIFPRO '
+                           'licensed players and legendary Classic greats, play full 3D matches '
+                           'with motion-captured kicks, tackles, celebrations and goalkeeper '
+                           'saves, and climb through 8 divisions while competing in more than 10 '
+                           'cup competitions. Off the pitch you build a soccer empire — stadium, '
+                           'medical, commercial and training facilities — recruit agents and '
+                           'scouts to find talent, hire coaches to develop your players, and test '
+                           'your side against the world in Dream League Live online matches, daily '
+                           'scenarios and Dream Draft.'),
+                          ('p',
+                           'That mix of management depth and pick-up-and-play matches is exactly '
+                           'why mobile football keeps winning new players, and it is the same '
+                           'instant fun that drives free online games. If you want a quick '
+                           'football fix in the browser between DLS sessions, our '
+                           '{game:penalty-kings|Penalty Kings} puts you in penalty and free-kick '
+                           'duels against the keeper, and the {cat:sports|sports games} category '
+                           'is full of instant-play matches that need no download and no account.'),
+                          ('h2', 'Free to play, with an internet connection required'),
+                          ('p',
+                           'Dream League Soccer 2027 is free to download on Android and iOS, with '
+                           'optional in-app purchases and advertising for players who want to '
+                           'speed up their club building. The store listings are clear that the '
+                           'game requires an internet connection, so keep Wi-Fi or mobile data on '
+                           'for transfers, events, clans and Dream League Live. As always with '
+                           'free-to-play football, the sensible approach is to enjoy the generous '
+                           'free path first — matches, cups, challenges and collections all earn '
+                           'rewards — and treat any spending as optional seasoning rather than the '
+                           'main course.'),
+                          ('h2', 'Why DLS 27 matters for mobile football'),
+                          ('p',
+                           'Annual updates are where mobile sports games live or die, and Dream '
+                           'League Soccer 2027 makes a strong case for the model done right: your '
+                           'club survives, the data is current, and the new systems — collections, '
+                           'challenges, clan events, a better editor — add goals rather than just '
+                           'new menus. It also shows how the biggest audiences in gaming now split '
+                           'their time between deep mobile seasons and instant browser play, two '
+                           'worlds that keep feeding each other ideas. Follow the trend with us in '
+                           'the {articles|articles section}, where we track the month’s biggest '
+                           'gaming stories, and jump into a free match while your next DLS '
+                           'transfer target is scouted.'),
+                          ('h2', 'Dream League Soccer 2027: FAQ'),
+                          ('p',
+                           'When did Dream League Soccer 2027 come out? DLS 27 launched on iPhone '
+                           'and iPad on 1 December 2026 (version 27.000), and the Android update '
+                           'followed on Google Play with a 4 December 2026 update date. The '
+                           'rollout was staggered by region, and small patches continued through '
+                           'December.'),
+                          ('p',
+                           'Is Dream League Soccer 2027 free? Yes, it is free to download on '
+                           'Android and iOS, with optional in-app purchases and adverts. An '
+                           'internet connection is required, so most modes need Wi-Fi or mobile '
+                           'data.'),
+                          ('p',
+                           'Do I keep my DLS 26 team in DLS 27? Yes. Dream League Soccer 2027 is '
+                           'an update to the same app rather than a separate game, so your profile '
+                           'and club from Dream League Soccer 2026 carry over into the new '
+                           'season.'),
+                          ('p',
+                           'What is new in DLS 27? Updated 2026/27 player data with more Classic '
+                           'and special players, the new Player Collections system, a revamped kit '
+                           'and logo editor, Career Challenges, increased player accommodation, '
+                           'Clan Events, French commentary, a new soundtrack, improved commentary, '
+                           'enhanced graphics and stadiums, new cutscenes, and gameplay '
+                           'improvements to goalkeepers, passing and auto-switching. Team of the '
+                           'Year 2026 special players are listed as coming soon.')]},
+          'ar': {'title': 'Dream League Soccer 2027 صدرت: مجموعات اللاعبين ومحرر أطقم جديد وتعليق '
+                          'فرنسي',
+                 'seo_title': 'Dream League Soccer 2027: تاريخ الإصدار والمزايا الجديدة | أخبار '
+                              'ألعاب مجانية أونلاين',
+                 'seo_desc': 'صدرت Dream League Soccer 2027 على iOS في 1 ديسمبر 2026 وعلى Android '
+                             'في 4 ديسمبر، مع مجموعات اللاعبين ومحرر أطقم محدث وتحديات مهنية '
+                             'وتعليق فرنسي. الدليل الكامل مع ألعاب كرة قدم مجانية أونلاين.',
+                 'excerpt': 'وصلت Dream League Soccer 2027 في مطلع ديسمبر 2026 كتحديث مجاني على '
+                            'iPhone وiPad وAndroid، وجلبت مجموعات اللاعبين ومحرر أطقم وشعارات معاد '
+                            'تصميمه وتحديات مهنية جديدة وفعاليات عشائر وتعليقا فرنسيا. إليك كل ما '
+                            'هو جديد في DLS 27.',
+                 'body': [('p',
+                           'أصبحت Dream League Soccer 2027 متاحة الآن، ويُعد التحديث السنوي من '
+                           'First Touch Games من أكبر إصدارات كرة القدم على الهواتف في ديسمبر '
+                           '2026. تجدد DLS 27 لعبة بناء فريق الأحلام العريقة ببيانات لاعبين محدثة '
+                           'لموسم 2026/27، ونظام جديد كليا هو مجموعات اللاعبين، ومحرر أطقم وشعارات '
+                           'معاد تصميمه، وتحديات مهنية وفعاليات عشائر جديدة، وتعليق فرنسي ينضم إلى '
+                           'كابينة التعليق لأول مرة. وسواء كنت تعيش في ألعاب كرة القدم على الهاتف '
+                           'أو تقسم وقتك مع الألعاب المجانية أونلاين في المتصفح، فهذا هو التحديث '
+                           'الذي يعيد ضبط الموسم لملايين المدربين الافتراضيين.'),
+                          ('h2',
+                           'تواريخ إصدار Dream League Soccer 2027: iOS أولا ثم Android بعد أيام'),
+                          ('p',
+                           'بدأ الإطلاق في 1 ديسمبر 2026، حين وصل الإصدار 27.000 إلى متجر App '
+                           'Store على iPhone وiPad. ثم لحق بهم لاعبو Android بعد أيام قليلة: فقد '
+                           'تحولت صفحة Google Play إلى اسم Dream League Soccer 2027 بتحديث مؤرخ في '
+                           '4 ديسمبر 2026. وكما في النسخ السنوية السابقة، كان الإطلاق متدرجا بحسب '
+                           'المنصة والمنطقة، فشاهد بعض اللاعبين التحديث قبل غيرهم، ووصلت تصحيحات '
+                           'صغيرة متتابعة خلال ديسمبر بينما صقلت First Touch Games الموسم الجديد.'),
+                          ('p',
+                           'وأكثر التفاصيل طمأنة للمدربين العائدين هو أن DLS 27 تحديث للتطبيق '
+                           'نفسه، لا تحميل منفصل. فملفك وناديك في Dream League Soccer 2026 ينتقلان '
+                           'معك إلى الموسم الجديد، فتجد التشكيلة والملعب والتقدم الذي بنيته العام '
+                           'الماضي في انتظارك تحت الاسم الجديد. وهذه الاستمرارية جزء كبير من '
+                           'جاذبية السلسلة: ففي كل ديسمبر تجدد اللعبة بياناتها ومزاياها دون أن '
+                           'تطلب منك هجر ناديك والبدء من الدرجة الدنيا من جديد.'),
+                          ('h2', 'مجموعات اللاعبين: الميزة الجديدة الأبرز'),
+                          ('p',
+                           'الإضافة الرئيسية في Dream League Soccer 2027 هي مجموعات اللاعبين '
+                           'Player Collections. يجمع هذا النظام الجديد لاعبي كرة القدم في مجموعات '
+                           '— بحسب الجنسية والمركز ونوع البطاقة وغيرها من الموضوعات — ويكافئك على '
+                           'إكمالها. فالتعاقد مع لاعب لم يعد لتحسين التشكيلة الأساسية فقط؛ إذ يمكن '
+                           'لكل لاعب جديد أن يملأ فراغا في مجموعة أيضا، ما يمنح قرارات الانتقالات '
+                           'طبقة ثانية من الاستراتيجية ويمنح هواة الجمع هدفا طويل الأمد يسير بجانب '
+                           'حملة الدوري.'),
+                          ('p',
+                           'وتصل المجموعات مع مساحة أكبر لاستعمالها. فقد زادت First Touch Games '
+                           'سعة إقامة اللاعبين، فتتسع التشكيلات الأكبر ومشاريع الجمع براحة أكبر، '
+                           'وتأتي بيانات اللاعبين المحدثة لموسم 2026/27 مع مزيد من اللاعبين '
+                           'الكلاسيكيين والخاصين لمطاردتهم. وأشارت الشركة أيضا إلى أن اللاعبين '
+                           'الخاصين لفريق العام 2026 قادمون قريبا، ما يعني أن صيد المجموعات سيستمر '
+                           'في النمو خلال الموسم بدل أن ينتهي في أسبوع الإطلاق. وبالنسبة إلى لعبة '
+                           'مبنية على خيال تجميع فريق أحلام من أكثر من 4000 لاعب مرخص من FIFPRO، '
+                           'فهذا تطور طبيعي ومرحب به.'),
+                          ('h2', 'محرر أطقم معاد بناؤه وتحديات مهنية وفعاليات عشائر'),
+                          ('p',
+                           'وتحصل هوية النادي على ترقية جدية أيضا. فقد أعيد تصميم محرر الأطقم '
+                           'والشعارات، ليمنح المدربين حرية إبداعية أكبر في تصميم القمصان والشعار '
+                           'الذي يرتديه فريقهم على أرض الملعب. وفي لعبة يكون فيها ناديك مشروعا '
+                           'شخصيا يُبنى عبر المواسم، يهم أن يبدو بمظهر يليق به — ويجعل المحرر '
+                           'الأفضل من السهل منح فريق في درجة دنيا هوية فرق القمة قبل وصول الكؤوس '
+                           'بوقت طويل.'),
+                          ('p',
+                           'وتكمل بنيتان تنافسيتان جديدتان قائمة المزايا. تضيف التحديات المهنية '
+                           'Career Challenges أهدافا جديدة بمكافآت فوق إيقاع الدوري والكأس '
+                           'المعتاد، فتمنح كل جلسة لعب هدفا يتجاوز النقاط الثلاث المقبلة. أما '
+                           'فعاليات العشائر Clan Events فتبني على نظام العشائر بأن تتيح لمجموعات '
+                           'اللاعبين تمثيل عشيرتهم معا والتنافس على الجوائز، محولة لعبة إدارة '
+                           'فردية في معظمها إلى شيء يمكنك مطاردته مع الأصدقاء. ومع المواسم '
+                           'والفعاليات المنتظمة، تمنح DLS 27 أسبابا للدخول كل أسبوع أكثر مما يمنحه '
+                           'مجرد تحديث بيانات.'),
+                          ('h2', 'أسلوب اللعب والرسوم وصوت جديد في كابينة التعليق'),
+                          ('p',
+                           'وعلى أرض الملعب، تعد First Touch Games بأنعم تجربة Dream League Soccer '
+                           'حتى اليوم. تذكر الملاحظات الرسمية تحسينات في أسلوب اللعب تخص سلوك حارس '
+                           'المرمى والتمرير والتبديل التلقائي للاعب — وهي ثلاثة مجالات تحدد مدى '
+                           'عدالة لعبة كرة قدم على الهاتف واستجابتها — إلى جانب رسوم محسنة تشمل '
+                           'الملاعب ورؤوس اللاعبين، ومشاهد سينمائية جديدة وحركات جديدة. ويحصل '
+                           'التقديم على دفعة أيضا: موسيقى تصويرية جديدة كليا، وتعليق محسن وأكثر '
+                           'دقة بعبارات مضافة، وتعليق فرنسي ينضم إلى خيارات اللغة لأول مرة، في '
+                           'إيماءة مرحب بها نحو أحد أكبر جماهير كرة القدم.'),
+                          ('h2', 'لعبة فريق الأحلام الأساسية ما تزال هي النجمة'),
+                          ('p',
+                           'وتحت المزايا الجديدة تقبع الصيغة التي جعلت السلسلة خالدة على الهواتف. '
+                           'تصنع فريق أحلامك من أكثر من 4000 لاعب مرخص من FIFPRO وأساطير كلاسيكية '
+                           'خالدة، وتلعب مباريات ثلاثية الأبعاد كاملة بركلات وعرقلات واحتفالات '
+                           'وتصديات حراس ملتقطة بالحركة، وتصعد عبر 8 درجات بينما تنافس في أكثر من '
+                           '10 مسابقات كأس. وخارج الملعب تبني إمبراطورية كرة قدم — ملعب ومرافق '
+                           'طبية وتجارية وتدريبية — وتوظف وكلاء وكشافين للعثور على المواهب، '
+                           'وتستأجر مدربين لتطوير لاعبيك، وتختبر فريقك ضد العالم في مباريات Dream '
+                           'League Live عبر الإنترنت وسيناريوهات يومية وDream Draft.'),
+                          ('p',
+                           'وهذا المزيج من عمق الإدارة ومباريات تلعب فورا هو بالضبط سبب استمرار '
+                           'كرة القدم على الهواتف في كسب لاعبين جدد، وهو المتعة الفورية نفسها التي '
+                           'تحرك الألعاب المجانية أونلاين. فإذا أردت جرعة كرة قدم سريعة في المتصفح '
+                           'بين جلسات DLS، تضعك لعبتنا {game:penalty-kings|Penalty Kings} في '
+                           'مواجهات ركلات جزاء وركلات حرة ضد الحارس، وقسم {cat:sports|ألعاب '
+                           'الرياضة} مليء بمباريات فورية لا تحتاج تحميلا ولا حسابا.'),
+                          ('h2', 'مجانية اللعب، مع اشتراط الاتصال بالإنترنت'),
+                          ('p',
+                           'Dream League Soccer 2027 مجانية التحميل على Android وiOS، مع مشتريات '
+                           'اختيارية داخل التطبيق وإعلانات للاعبين الذين يريدون تسريع بناء ناديهم. '
+                           'وتوضح صفحات المتاجر أن اللعبة تتطلب اتصالا بالإنترنت، فأبق الواي فاي '
+                           'أو بيانات الهاتف مشغلة للانتقالات والفعاليات والعشائر وDream League '
+                           'Live. وكما هو الحال دائما مع كرة القدم المجانية، فالنهج الحكيم هو '
+                           'الاستمتاع بالمسار المجاني السخي أولا — فالمباريات والكؤوس والتحديات '
+                           'والمجموعات كلها تكسب المكافآت — ومعاملة أي إنفاق كتوابل اختيارية لا '
+                           'كطبق رئيسي.'),
+                          ('h2', 'لماذا تهم DLS 27 كرة القدم على الهواتف'),
+                          ('p',
+                           'التحديثات السنوية هي حيث تعيش ألعاب الرياضة على الهواتف أو تموت، وتقدم '
+                           'Dream League Soccer 2027 حجة قوية للنموذج حين يُنفذ جيدا: ناديك ينجو، '
+                           'والبيانات حديثة، والأنظمة الجديدة — المجموعات والتحديات وفعاليات '
+                           'العشائر ومحرر أفضل — تضيف أهدافا لا مجرد قوائم جديدة. وتظهر أيضا كيف '
+                           'تقسم أكبر جماهير الألعاب وقتها الآن بين مواسم هواتف عميقة ولعب متصفح '
+                           'فوري، وهما عالمان يستمران في تبادل الأفكار. تابع الاتجاه معنا في '
+                           '{articles|قسم المقالات}، حيث نتتبع أكبر قصص الألعاب في الشهر، واقفز '
+                           'إلى مباراة مجانية بينما يُستكشف هدف انتقالك المقبل في DLS.'),
+                          ('h2', 'Dream League Soccer 2027: أسئلة شائعة'),
+                          ('p',
+                           'متى صدرت Dream League Soccer 2027؟ أُطلقت DLS 27 على iPhone وiPad في 1 '
+                           'ديسمبر 2026 (الإصدار 27.000)، ثم تبعها تحديث Android على Google Play '
+                           'بتاريخ تحديث 4 ديسمبر 2026. وكان الإطلاق متدرجا بحسب المنطقة، واستمرت '
+                           'تصحيحات صغيرة خلال ديسمبر.'),
+                          ('p',
+                           'هل Dream League Soccer 2027 مجانية؟ نعم، مجانية التحميل على Android '
+                           'وiOS، مع مشتريات اختيارية داخل التطبيق وإعلانات. ويتطلب الأمر اتصالا '
+                           'بالإنترنت، فتحتاج معظم الأنماط إلى واي فاي أو بيانات هاتف.'),
+                          ('p',
+                           'هل أحتفظ بفريقي من DLS 26 في DLS 27؟ نعم. Dream League Soccer 2027 '
+                           'تحديث للتطبيق نفسه لا لعبة منفصلة، فينتقل ملفك وناديك من Dream League '
+                           'Soccer 2026 إلى الموسم الجديد.'),
+                          ('p',
+                           'ما الجديد في DLS 27؟ بيانات لاعبين محدثة لموسم 2026/27 مع مزيد من '
+                           'اللاعبين الكلاسيكيين والخاصين، ونظام مجموعات اللاعبين الجديد، ومحرر '
+                           'أطقم وشعارات معاد تصميمه، وتحديات مهنية، وسعة إقامة لاعبين أكبر، '
+                           'وفعاليات عشائر، وتعليق فرنسي، وموسيقى تصويرية جديدة، وتعليق محسن، '
+                           'ورسوم وملاعب محسنة، ومشاهد سينمائية جديدة، وتحسينات في أسلوب اللعب '
+                           'لحراس المرمى والتمرير والتبديل التلقائي. واللاعبون الخاصون لفريق العام '
+                           '2026 مدرجون كقادمين قريبا.')]},
+          'fr': {'title': 'Dream League Soccer 2027 : nouveautés, date de sortie et club à '
+                          'conserver',
+                 'seo_title': 'Dream League Soccer 2027 : sortie, nouveautés et Player Collections',
+                 'seo_desc': 'Dream League Soccer 2027 est arrivé sur iOS et Android. Découvrez '
+                             'les dates de sortie, les Player Collections, l’éditeur de maillots, '
+                             'les Clan Events et les commentaires en français.',
+                 'excerpt': 'Dream League Soccer 2027 apporte les données 2026/27, les Player '
+                            'Collections, un éditeur de maillots repensé, de nouveaux défis et, '
+                            'enfin, des commentaires en français.',
+                 'body': [('p',
+                           'Dream League Soccer 2027 est la nouvelle saison du jeu de football '
+                           'mobile de First Touch Games, et elle arrive avec une promesse simple : '
+                           'retrouver votre club, vos joueurs et votre progression, tout en '
+                           'découvrant de nouvelles façons de collectionner, de personnaliser et '
+                           'de jouer. Pour les fans de football qui aiment aussi les jeux en ligne '
+                           'gratuits, cette édition 2027 mérite un vrai coup d’œil, car elle ne se '
+                           'contente pas d’actualiser les effectifs. Elle ajoute des collections, '
+                           'des défis, des événements de clan et une présentation plus soignée.'),
+                          ('h2',
+                           'Dream League Soccer 2027 : les dates de sortie sur iOS et Android'),
+                          ('p',
+                           'La saison 2027 a commencé sur iOS le 1er décembre 2026 avec la version '
+                           '27.000. Sur Android, la mise à jour est arrivée sur Google Play le 4 '
+                           'décembre 2026. First Touch Games a déployé cette nouvelle version de '
+                           'manière progressive, ce qui signifie que tous les joueurs ne l’ont pas '
+                           'reçue exactement au même moment. Si un ami voyait déjà les nouveautés '
+                           'alors que votre téléphone affichait encore l’ancienne saison, ce '
+                           'décalage faisait partie du déploiement échelonné prévu par le studio.'),
+                          ('p',
+                           'Le point le plus rassurant concerne votre sauvegarde : Dream League '
+                           'Soccer 2027 reste la même application que Dream League Soccer 2026. '
+                           'Votre profil et votre club de DLS 26 sont donc conservés lors du '
+                           'passage à la nouvelle saison. Vous ne repartez pas de zéro après des '
+                           'mois d’efforts pour construire votre équipe de rêve. Cette continuité '
+                           'est essentielle dans un jeu où chaque recrutement, chaque amélioration '
+                           'd’infrastructure et chaque montée de division demande du temps et de '
+                           'la patience.'),
+                          ('h2',
+                           'Player Collections : la grande nouveauté pour les collectionneurs'),
+                          ('p',
+                           'La nouveauté la plus visible de Dream League Soccer 2027 s’appelle '
+                           'Player Collections. Le principe est clair et addictif : compléter des '
+                           'groupes de joueurs selon leur nationalité, leur poste ou leur type de '
+                           'carte afin de débloquer des récompenses. Au lieu de recruter '
+                           'uniquement pour renforcer votre onze de départ, vous aurez désormais '
+                           'une raison supplémentaire de surveiller le marché, les agents et les '
+                           'recruteurs. Chaque joueur peut compter double, sur le terrain et dans '
+                           'votre collection.'),
+                          ('p',
+                           'Cette saison met aussi à jour les données des joueurs pour 2026/27 et '
+                           'ajoute davantage de joueurs Classic et de joueurs spéciaux. Des '
+                           'joueurs spéciaux Team of the Year 2026 sont annoncés comme arrivant '
+                           'bientôt, ce qui donne aux collectionneurs un objectif supplémentaire à '
+                           'suivre pendant la saison. Entre les cartes spéciales, les groupes par '
+                           'nationalité et les ensembles par poste, Dream League Soccer 2027 '
+                           'transforme la gestion d’effectif en véritable chasse aux pièces '
+                           'manquantes, sans perdre son cœur de jeu de football.'),
+                          ('h2', 'Éditeur de maillots, Career Challenges et Clan Events'),
+                          ('p',
+                           'La personnalisation progresse également avec un éditeur de maillots et '
+                           'de logo entièrement repensé. Votre club peut afficher une identité '
+                           'plus personnelle, du blason aux tenues portées sur le terrain. Pour '
+                           'beaucoup de joueurs, créer son propre club fait partie du plaisir : '
+                           'choisir des couleurs, imaginer un logo, puis voir cette identité '
+                           'avancer de division en division. Dream League Soccer 2027 renforce '
+                           'cette dimension et donne plus de raisons de peaufiner l’image de votre '
+                           'équipe avant chaque grand match.'),
+                          ('p',
+                           'Du côté des objectifs, de nouveaux Career Challenges viennent rythmer '
+                           'la progression, tandis que la capacité d’accueil des joueurs a été '
+                           'augmentée, ce qui facilite la gestion d’un effectif plus large. Les '
+                           'clans ne sont pas oubliés : de nouveaux Clan Events ajoutent des '
+                           'rendez-vous collectifs à partager avec d’autres joueurs. Entre défis '
+                           'de carrière, événements de clan et collections à compléter, la saison '
+                           '2027 multiplie les raisons de revenir régulièrement, même lorsque '
+                           'votre prochain match de championnat semble déjà gagné d’avance.'),
+                          ('h2', 'Gameplay, graphismes et commentaires en français'),
+                          ('p',
+                           'Sur le terrain, First Touch Games annonce des améliorations du '
+                           'comportement des gardiens de but, des passes et du changement '
+                           'automatique de joueur. Ces trois éléments influencent presque chaque '
+                           'action : un gardien plus crédible, une circulation de balle plus '
+                           'fiable et une sélection défensive moins frustrante peuvent changer le '
+                           'résultat d’un match serré. Les graphismes ont aussi été améliorés, '
+                           'notamment les stades et les visages des joueurs, avec de nouvelles '
+                           'cinématiques pour donner plus de vie aux moments importants de la '
+                           'saison.'),
+                          ('p',
+                           'Pour les joueurs francophones, la nouveauté la plus attendue est sans '
+                           'doute l’ajout des commentaires en français. Entendre les actions '
+                           'décrites dans sa propre langue rend les matchs plus immersifs et plus '
+                           'faciles à suivre, surtout pendant les fins de rencontre tendues. Dream '
+                           'League Soccer 2027 apporte également une nouvelle bande-son et des '
+                           'commentaires améliorés dans l’ensemble. Le résultat visé est clair : '
+                           'une présentation plus moderne, plus proche d’une retransmission '
+                           'télévisée, sans alourdir l’expérience sur mobile.'),
+                          ('h2', 'Le cœur du jeu : construire votre équipe de rêve'),
+                          ('p',
+                           'Derrière les nouveautés, la formule qui a fait le succès de la série '
+                           'reste intacte. Vous construisez votre club avec plus de 4 000 joueurs '
+                           'sous licence FIFPRO, vous gravissez 8 divisions et vous disputez plus '
+                           'de 10 compétitions de coupe. Le mode Dream League Live permet '
+                           'd’affronter d’autres joueurs en ligne, tandis que le système de clans, '
+                           'les agents, les recruteurs et les entraîneurs enrichissent la vie du '
+                           'club entre les matchs. Chaque saison devient une histoire de '
+                           'recrutement, de tactique et de progression.'),
+                          ('p',
+                           'Vous pouvez aussi développer vos installations : stade, centre '
+                           'médical, espaces commerciaux et centre d’entraînement. Les scénarios '
+                           'quotidiens et le Dream Draft ajoutent des formats courts pour varier '
+                           'les plaisirs. Si vous aimez les tirs au but sous pression, essayez '
+                           'aussi {game:penalty-kings|Penalty Kings}, puis explorez nos '
+                           '{cat:sports|jeux de sport} pour prolonger la session. Dream League '
+                           'Soccer 2027 reste cependant le choix des joueurs qui veulent une vraie '
+                           'carrière de manager sur plusieurs semaines, avec un club qui grandit à '
+                           'leur image.'),
+                          ('h2', 'Gratuit, connexion requise et club conservé'),
+                          ('p',
+                           'Dream League Soccer 2027 est gratuit à télécharger, avec des achats '
+                           'intégrés optionnels et de la publicité. Une connexion internet est '
+                           'requise pour la plupart des modes, il vaut donc mieux prévoir une '
+                           'connexion stable avant de lancer un match important ou un événement de '
+                           'clan. Comme il s’agit de la même application, votre profil et votre '
+                           'club DLS 26 sont conservés : mettez simplement le jeu à jour et '
+                           'reprenez votre saison là où vous l’aviez laissée, avec vos joueurs et '
+                           'vos infrastructures.'),
+                          ('h2', 'Pourquoi le football mobile continue de grandir'),
+                          ('p',
+                           'Le football mobile continue de grandir parce qu’il réunit trois '
+                           'plaisirs en un seul endroit : jouer des matchs rapides, gérer un club '
+                           'sur le long terme et collectionner des joueurs connus. Dream League '
+                           'Soccer 2027 illustre parfaitement cette tendance avec ses collections, '
+                           'ses clans et ses défis quotidiens. Et lorsque vous voulez une pause '
+                           'plus légère, les jeux en ligne gratuits accessibles directement depuis '
+                           'le navigateur restent parfaits pour quelques minutes de détente. '
+                           'Retrouvez nos autres analyses et guides dans notre {articles|section '
+                           'articles}.'),
+                          ('h2', 'Questions fréquentes sur Dream League Soccer 2027'),
+                          ('p',
+                           'Quand Dream League Soccer 2027 est-il sorti ? La version iOS est '
+                           'arrivée le 1er décembre 2026 en version 27.000, et la mise à jour '
+                           'Android sur Google Play a suivi le 4 décembre 2026, avec un '
+                           'déploiement progressif selon les joueurs.'),
+                          ('p',
+                           'Dream League Soccer 2027 est-il gratuit ? Oui, le téléchargement est '
+                           'gratuit, avec des achats intégrés optionnels et de la publicité. Une '
+                           'connexion internet est nécessaire pour la plupart des modes de jeu.'),
+                          ('p',
+                           'Puis-je conserver mon équipe de DLS 26 ? Oui. Dream League Soccer 2027 '
+                           'est la même application que la saison précédente, donc votre profil et '
+                           'votre club de Dream League Soccer 2026 sont conservés après la mise à '
+                           'jour.'),
+                          ('p',
+                           'Quelles sont les principales nouveautés de DLS 27 ? Les données '
+                           '2026/27, les Player Collections, davantage de joueurs Classic et '
+                           'spéciaux, un éditeur de maillots et de logo repensé, de nouveaux '
+                           'Career Challenges, des Clan Events, les commentaires en français, une '
+                           'nouvelle bande-son, des graphismes améliorés et des ajustements des '
+                           'gardiens, des passes et du changement automatique.')]},
+          'es': {'title': 'Dream League Soccer 2027: novedades, lanzamiento y cómo conservar tu '
+                          'club',
+                 'seo_title': 'Dream League Soccer 2027: fecha, novedades y juegos gratis online',
+                 'seo_desc': 'Dream League Soccer 2027 ya está aquí: fechas en iOS y Android, '
+                             'Player Collections, editor de equipaciones, desafíos, clanes y cómo '
+                             'conservar tu club.',
+                 'excerpt': 'La nueva temporada de Dream League Soccer trae datos actualizados, '
+                            'colecciones de jugadores, un editor renovado y mejoras en el campo, '
+                            'sin perder tu club de DLS 26.',
+                 'body': [('p',
+                           'Dream League Soccer 2027 ya marca el inicio de una nueva temporada '
+                           'para uno de los juegos de fútbol para móviles más conocidos. First '
+                           'Touch Games ha actualizado su propuesta con datos de la campaña '
+                           '2026/27, nuevas formas de coleccionar futbolistas y mejoras pensadas '
+                           'tanto para quienes crean su primer equipo como para los jugadores '
+                           'veteranos. Si buscas juegos gratis online y además quieres construir '
+                           'un club propio en el teléfono, esta entrega reúne gestión, partidos y '
+                           'competición en línea en una sola experiencia.'),
+                          ('h2',
+                           'Fecha de lanzamiento de Dream League Soccer 2027 en iOS y Android'),
+                          ('p',
+                           'Dream League Soccer 2027 llegó a iOS el 1 de diciembre de 2026 con la '
+                           'versión 27.000. En Android, la actualización de Google Play se publicó '
+                           'el 4 de diciembre de 2026. Como ocurre con muchos lanzamientos para '
+                           'móviles, la disponibilidad se ha realizado de forma escalonada, por lo '
+                           'que la actualización puede aparecer en unos dispositivos antes que en '
+                           'otros según la tienda y la región. Conviene revisar la ficha oficial '
+                           'de la aplicación si todavía no ves la nueva versión.'),
+                          ('p',
+                           'Una de las mejores noticias es que no se trata de una aplicación '
+                           'separada. Dream League Soccer 2027 actualiza el juego existente, así '
+                           'que tu perfil y tu club de DLS 26 se mantienen. Esto permite continuar '
+                           'con el equipo que ya habías construido y aprovechar las novedades de '
+                           'la temporada sin empezar desde cero. Para muchos jugadores, conservar '
+                           'la plantilla, el progreso y la identidad del club es tan importante '
+                           'como recibir nuevos futbolistas o modos de juego.'),
+                          ('h2', 'Player Collections: colecciona grupos y consigue recompensas'),
+                          ('p',
+                           'Entre las novedades más llamativas están las Player Collections. Este '
+                           'sistema te invita a completar grupos de jugadores organizados por '
+                           'nacionalidad, posición o tipo de carta. Al reunir a todos los '
+                           'integrantes de una colección, puedes obtener recompensas, de modo que '
+                           'fichar deja de ser solo una cuestión de mejorar el once inicial. '
+                           'También se convierte en un objetivo a medio plazo para quienes '
+                           'disfrutan completando conjuntos y buscando cartas concretas.'),
+                          ('p',
+                           'La actualización incorpora datos actualizados de jugadores de la '
+                           'temporada 2026/27 y amplía la presencia de futbolistas Classic y '
+                           'especiales. Además, los jugadores especiales del Team of the Year 2026 '
+                           'llegarán próximamente. Con más de 4.000 jugadores con licencia FIFPRO, '
+                           'el catálogo ofrece muchas combinaciones para formar un equipo '
+                           'equilibrado, reforzar una posición débil o completar una colección por '
+                           'país sin renunciar al rendimiento sobre el césped.'),
+                          ('h2', 'Editor de equipaciones, desafíos de carrera y eventos de clan'),
+                          ('p',
+                           'La identidad visual del club también recibe atención. Dream League '
+                           'Soccer 2027 incluye un editor de equipaciones y escudos renovado, '
+                           'pensado para personalizar mejor la imagen de tu equipo. Cambiar los '
+                           'colores y el logo ayuda a que cada club tenga personalidad propia, '
+                           'algo especialmente atractivo cuando compites en línea o participas en '
+                           'actividades con otros jugadores. La personalización se suma así a la '
+                           'gestión deportiva y a la construcción de la plantilla.'),
+                          ('p',
+                           'En el apartado de modos, llegan nuevos Career Challenges que añaden '
+                           'objetivos a tu trayectoria, junto con una mayor capacidad de '
+                           'alojamiento para jugadores. El sistema de clanes se amplía con nuevos '
+                           'Clan Events, reforzando el componente social de la experiencia. Estas '
+                           'novedades dan más razones para volver cada día: completar desafíos, '
+                           'ampliar la plantilla, colaborar dentro del clan y seguir mejorando un '
+                           'club que evoluciona contigo durante toda la temporada.'),
+                          ('h2', 'Jugabilidad, gráficos, comentarios y banda sonora'),
+                          ('p',
+                           'First Touch Games también ha trabajado en lo que ocurre durante los '
+                           'partidos. Dream League Soccer 2027 introduce mejoras en el '
+                           'comportamiento de los porteros, los pases y el cambio automático de '
+                           'jugador, tres aspectos que influyen directamente en la fluidez y en la '
+                           'sensación de control. Un portero más fiable, una circulación de balón '
+                           'más precisa y una selección de futbolista más inteligente pueden '
+                           'marcar la diferencia en encuentros igualados y en los momentos '
+                           'decisivos.'),
+                          ('p',
+                           'La presentación se refuerza con gráficos mejorados, incluidos estadios '
+                           'y cabezas de jugadores, además de nuevas escenas cinemáticas. El '
+                           'comentario en francés se suma a las opciones disponibles, el '
+                           'comentario general ha sido mejorado y la nueva banda sonora renueva el '
+                           'ambiente de los menús y los partidos. Son cambios que no alteran la '
+                           'esencia del juego, pero hacen que la nueva temporada se sienta más '
+                           'completa y cuidada desde el primer encuentro.'),
+                          ('h2', 'El juego principal: crea tu equipo de ensueño'),
+                          ('p',
+                           'La base de Dream League Soccer sigue siendo construir un club desde '
+                           'abajo y llevarlo a lo más alto. Puedes competir en 8 divisiones y en '
+                           'más de 10 competiciones de copa, fichar mediante agentes y ojeadores, '
+                           'contratar entrenadores y mejorar instalaciones como el estadio, el '
+                           'centro médico, las áreas comerciales y las zonas de entrenamiento. '
+                           'Cada decisión afecta al crecimiento del equipo y a tu capacidad para '
+                           'afrontar rivales cada vez más exigentes.'),
+                          ('p',
+                           'También puedes enfrentarte a otros jugadores en Dream League Live, '
+                           'participar en el sistema de clanes, superar escenarios diarios y '
+                           'probar Dream Draft. Si te gusta el fútbol rápido desde el navegador, '
+                           'puedes alternar tus partidos con {game:penalty-kings|Penalty Kings} o '
+                           'explorar más {cat:sports|juegos de deportes}. La combinación de '
+                           'gestión profunda en el móvil y partidas breves en línea permite '
+                           'disfrutar del fútbol en sesiones largas o en ratos cortos.'),
+                          ('h2', 'Gratis para descargar, conexión a internet y tu club de DLS 26'),
+                          ('p',
+                           'Dream League Soccer 2027 es gratis para descargar e incluye compras '
+                           'opcionales dentro de la aplicación y anuncios. La mayoría de los modos '
+                           'requiere conexión a internet, así que conviene tenerlo en cuenta antes '
+                           'de jugar fuera de casa. Al tratarse de la misma aplicación '
+                           'actualizada, tu perfil y tu club de DLS 26 se conservan, lo que '
+                           'facilita pasar a la nueva temporada sin perder el trabajo realizado en '
+                           'la anterior.'),
+                          ('h2', 'Por qué el fútbol para móviles sigue creciendo'),
+                          ('p',
+                           'El fútbol para móviles crece porque combina partidos accesibles, '
+                           'coleccionismo y gestión en sesiones adaptadas a cualquier momento del '
+                           'día. Dream League Soccer 2027 refuerza esa fórmula con colecciones, '
+                           'clanes, desafíos y una plantilla actualizada. Y cuando quieras cambiar '
+                           'de ritmo sin descargar nada, los juegos gratis online siguen siendo '
+                           'una opción inmediata para jugar desde el navegador. Puedes seguir '
+                           'descubriendo tendencias y novedades en nuestra {articles|sección de '
+                           'artículos}.'),
+                          ('h2', 'Preguntas frecuentes sobre Dream League Soccer 2027'),
+                          ('p',
+                           '¿Cuándo salió Dream League Soccer 2027? La versión de iOS se lanzó el '
+                           '1 de diciembre de 2026 y la actualización de Android llegó a Google '
+                           'Play el 4 de diciembre de 2026, con una distribución escalonada entre '
+                           'dispositivos y regiones.'),
+                          ('p',
+                           '¿Dream League Soccer 2027 es gratis? Sí, la descarga es gratuita. El '
+                           'juego incluye anuncios y compras opcionales dentro de la aplicación, y '
+                           'la mayoría de los modos necesita conexión a internet para funcionar.'),
+                          ('p',
+                           '¿Puedo conservar mi equipo de DLS 26? Sí. Dream League Soccer 2027 es '
+                           'una actualización de la misma aplicación, por lo que tu perfil y tu '
+                           'club de DLS 26 se mantienen al pasar a la nueva temporada.'),
+                          ('p',
+                           '¿Qué novedades trae Dream League Soccer 2027? Incluye datos 2026/27, '
+                           'más jugadores Classic y especiales, Player Collections, editor de '
+                           'equipaciones y escudos renovado, nuevos Career Challenges y Clan '
+                           'Events, comentario en francés, nueva banda sonora, gráficos mejorados '
+                           'y ajustes en porteros, pases y cambio automático.')]},
+          'pt': {'title': 'Dream League Soccer 2027: data de lançamento, novidades e como manter a '
+                          'sua equipa',
+                 'seo_title': 'Dream League Soccer 2027: lançamento, novidades e guia completo | '
+                              'GoPlayNova',
+                 'seo_desc': 'Dream League Soccer 2027 já chegou: datas no iOS e Android, Player '
+                             'Collections, editor de equipamentos renovado, Career Challenges, '
+                             'novos eventos de clã e como manter o clube do DLS 26.',
+                 'excerpt': 'O Dream League Soccer 2027 traz dados atualizados de 2026/27, Player '
+                            'Collections, um editor de equipamentos e logótipos renovado, novos '
+                            'desafios de carreira e melhorias no jogo, nos gráficos e nos '
+                            'comentários. Veja as datas, as novidades e como manter o seu clube.',
+                 'body': [('p',
+                           'O Dream League Soccer 2027 é a nova época do popular jogo de futebol '
+                           'móvel da First Touch Games e chega com uma promessa clara: manter o '
+                           'clube que já construiu e, ao mesmo tempo, dar-lhe novas razões para '
+                           'voltar ao relvado todos os dias. Para quem também gosta de jogos '
+                           'grátis online no navegador, esta atualização mostra bem como o futebol '
+                           'jogado no telemóvel continua a crescer, com plantéis licenciados, '
+                           'competições online e uma gestão de clube cada vez mais completa.'),
+                          ('h2', 'Data de lançamento do Dream League Soccer 2027 no iOS e Android'),
+                          ('p',
+                           'O lançamento foi feito de forma faseada. No iOS, o Dream League Soccer '
+                           '2027 foi lançado a 1 de dezembro de 2026, na versão 27.000. No '
+                           'Android, a atualização chegou ao Google Play a 4 de dezembro de 2026. '
+                           'Como se trata de uma distribuição gradual, nem todos os jogadores '
+                           'receberam a nova versão exatamente no mesmo momento, mesmo dentro da '
+                           'mesma plataforma.'),
+                          ('p',
+                           'Um ponto importante é que não se trata de uma aplicação totalmente '
+                           'separada. É a mesma aplicação, atualizada para a nova época. Por isso, '
+                           'o perfil e o clube que tinha no DLS 26 transitam para o DLS 27, '
+                           'permitindo continuar o trabalho feito na época anterior em vez de '
+                           'começar do zero. Para muitos jogadores, esta continuidade é decisiva, '
+                           'porque o valor do jogo está precisamente na equipa construída ao longo '
+                           'do tempo.'),
+                          ('h2', 'Player Collections: completar grupos e ganhar recompensas'),
+                          ('p',
+                           'Entre as novidades mais visíveis estão as Player Collections. A ideia '
+                           'é simples de perceber e difícil de completar: reunir grupos de '
+                           'jogadores organizados por nacionalidade, posição ou tipo de carta e, '
+                           'ao completar cada grupo, receber recompensas. Isto muda a forma de '
+                           'olhar para o mercado e para as contratações, porque um jogador pode '
+                           'passar a valer não só pelo que faz em campo, mas também pelo lugar que '
+                           'ocupa numa coleção.'),
+                          ('p',
+                           'A atualização traz ainda os dados dos jogadores de 2026/27 atualizados '
+                           'e mais jogadores Classic e especiais. Os jogadores especiais Team of '
+                           'the Year 2026 foram anunciados como estando para breve, o que dá aos '
+                           'colecionadores mais um objetivo para as próximas semanas. Entre '
+                           'coleções, cartas especiais e clássicos, o DLS 27 reforça o lado de '
+                           'colecionar, sem abandonar o essencial: montar uma equipa capaz de '
+                           'vencer jogos.'),
+                          ('h2',
+                           'Editor de equipamentos renovado, Career Challenges e eventos de clã'),
+                          ('p',
+                           'A identidade do clube também recebeu atenção. O editor de equipamentos '
+                           'e logótipos foi renovado, dando mais liberdade para criar um visual '
+                           'próprio para a equipa. Num jogo em que o clube é uma criação pessoal, '
+                           'poder ajustar equipamentos e emblema ajuda a distinguir a sua equipa '
+                           'das restantes, sobretudo quando joga online contra outros '
+                           'treinadores.'),
+                          ('p',
+                           'Há ainda novos Career Challenges, pensados para dar objetivos '
+                           'adicionais ao percurso da carreira, um aumento da capacidade de '
+                           'alojamento de jogadores e novos Clan Events. Os eventos de clã '
+                           'reforçam a dimensão coletiva: em vez de jogar sempre sozinho, o '
+                           'jogador pode participar em desafios ligados ao seu clã. Somados aos '
+                           'cenários diários e ao Dream Draft, estes modos ajudam a variar a '
+                           'rotina entre jogos de liga, taças e partidas online.'),
+                          ('h2', 'Jogabilidade, gráficos e comentários melhorados'),
+                          ('p',
+                           'Dentro de campo, a First Touch Games anuncia melhorias no '
+                           'comportamento dos guarda-redes, nos passes e na mudança automática de '
+                           'jogador. São três áreas que influenciam diretamente a sensação de '
+                           'controlo: um guarda-redes mais fiável, passes mais consistentes e uma '
+                           'troca de jogador mais acertada podem decidir jogadas inteiras, '
+                           'sobretudo em partidas equilibradas contra adversários humanos.'),
+                          ('p',
+                           'A apresentação também foi trabalhada, com gráficos melhorados, '
+                           'incluindo estádios e cabeças dos jogadores, novas cenas intermédias, '
+                           'comentários melhorados e uma nova banda sonora. Outra novidade é a '
+                           'adição de comentários em francês, que alarga o público que pode '
+                           'acompanhar os jogos na sua língua. No conjunto, o objetivo é que cada '
+                           'partida pareça mais próxima de uma transmissão de futebol a sério.'),
+                          ('h2', 'O coração do jogo: construir a equipa de sonho'),
+                          ('p',
+                           'Apesar das novidades, a base continua a ser a mesma que tornou a série '
+                           'conhecida: contratar mais de 4.000 jogadores licenciados pela FIFPRO, '
+                           'subir através de 8 divisões e disputar mais de 10 competições de taça. '
+                           'Há agentes e olheiros para encontrar reforços, treinadores para '
+                           'orientar a equipa e instalações para desenvolver, incluindo estádio, '
+                           'instalações médicas, comerciais e de treino. Cada decisão de gestão '
+                           'tem reflexo no desempenho desportivo e financeiro do clube.'),
+                          ('p',
+                           'O Dream League Live permite defrontar outros jogadores online, '
+                           'enquanto o sistema de clãs acrescenta cooperação e rivalidade entre '
+                           'grupos. Se gosta de futebol e quer variar entre o telemóvel e o '
+                           'navegador, experimente também {game:penalty-kings|Penalty Kings} e '
+                           'explore os nossos {cat:sports|jogos de desporto}. São formas rápidas '
+                           'de jogar sem instalação, ideais para sessões curtas entre partidas '
+                           'mais longas da sua carreira no DLS 27.'),
+                          ('h2',
+                           'Grátis para descarregar, com compras opcionais e ligação à internet'),
+                          ('p',
+                           'O Dream League Soccer 2027 é grátis para descarregar, com compras '
+                           'opcionais dentro da aplicação e publicidade. É necessária ligação à '
+                           'internet para a maioria dos modos, por isso convém ter isso em conta '
+                           'antes de iniciar uma sessão, sobretudo fora de casa. E, como referido, '
+                           'sendo a mesma aplicação atualizada, o seu perfil e clube do DLS 26 '
+                           'transitam para a nova época, mantendo o progresso já alcançado.'),
+                          ('h2', 'Porque é que o futebol móvel continua a crescer'),
+                          ('p',
+                           'O futebol no telemóvel cresce porque junta duas coisas que os '
+                           'jogadores valorizam: partidas rápidas e uma progressão que dura meses. '
+                           'O DLS 27 aposta exatamente nisso, com coleções, desafios, clãs e '
+                           'eventos que dão motivos para regressar. Ao mesmo tempo, os jogos '
+                           'grátis online no navegador continuam a atrair quem quer jogar de '
+                           'imediato, sem descarregar nada. Para acompanhar mais novidades deste '
+                           'género, visite a nossa {articles|secção de artigos}.'),
+                          ('h2', 'Perguntas frequentes sobre o Dream League Soccer 2027'),
+                          ('p',
+                           'Quando foi lançado o Dream League Soccer 2027? No iOS, a 1 de dezembro '
+                           'de 2026, na versão 27.000; no Android, a atualização chegou ao Google '
+                           'Play a 4 de dezembro de 2026, com uma distribuição faseada entre '
+                           'jogadores.'),
+                          ('p',
+                           'O Dream League Soccer 2027 é grátis? Sim, é grátis para descarregar, '
+                           'com compras opcionais dentro da aplicação e publicidade. É necessária '
+                           'ligação à internet para a maioria dos modos de jogo.'),
+                          ('p',
+                           'Posso manter a minha equipa do DLS 26? Sim. É a mesma aplicação '
+                           'atualizada para a nova época, por isso o seu perfil e o seu clube '
+                           'transitam do DLS 26 para o DLS 27.'),
+                          ('p',
+                           'O que há de novo no DLS 27? Dados de jogadores de 2026/27 atualizados, '
+                           'mais jogadores Classic e especiais, Player Collections, editor de '
+                           'equipamentos e logótipos renovado, novos Career Challenges, mais '
+                           'alojamento de jogadores, novos Clan Events, comentários em francês, '
+                           'nova banda sonora, comentários melhorados, gráficos melhorados com '
+                           'estádios e cabeças de jogadores, novas cenas intermédias e melhorias '
+                           'no comportamento dos guarda-redes, nos passes e na mudança automática '
+                           'de jogador.')]}}},
+{'date': '2026-12-25',
  'slug': 'minecraft-dungeons-iphone-ipad-december-2026-all-dlc',
  'hero': 'minecraft-dungeons-blocky-heroes-dungeon-art.webp',
  'hero_kind': 'generated',
