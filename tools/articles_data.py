@@ -16,6 +16,771 @@
 #   {game:<slug>|<label>}  {cat:<slug>|<label>}  {articles|<label>}
 # Arabic copy is Fusha (owner order). No invented statistics or fake news.
 ARTICLES = [
+{'date': '2026-12-25',
+ 'slug': 'godpact-academy-browser-rpg-december-2026-no-download',
+ 'hero': 'godpact-academy-mythology-academy-art.webp',
+ 'hero_kind': 'generated',
+ 'inline': 'godpact-academy-parthenon-athens-photo.webp',
+ 'inline_kind': 'real',
+ 'inline_alt': {'en': 'The Parthenon temple on the Acropolis of Athens, its ancient marble columns '
+                      'under a clear blue sky',
+                'ar': 'معبد البارثينون على أكروبوليس أثينا وأعمدته الرخامية القديمة تحت سماء زرقاء '
+                      'صافية',
+                'fr': "Le temple du Parthénon sur l'Acropole d'Athènes, ses colonnes de marbre "
+                      'antiques sous un ciel bleu dégagé',
+                'es': 'El templo del Partenón en la Acrópolis de Atenas, con sus antiguas columnas '
+                      'de mármol bajo un cielo azul despejado',
+                'pt': 'O templo do Pártenon na Acrópole de Atenas, com as suas antigas colunas de '
+                      'mármore sob um céu azul limpo'},
+ 'related': ['mahjong-temple', 'tower-defense-kingdom', 'monster-survivors', 'capybara-tycoon'],
+ 'i18n': {'en': {'title': 'Godpact Academy Launches: A Browser RPG With No Download and More Than '
+                          '50 Mythological Spirits',
+                 'seo_title': 'Godpact Academy Dec 2026: Browser RPG, No Download | Free Online '
+                              'Games News',
+                 'seo_desc': 'Godpact Academy launched on G123 on 24 December 2026: a free browser '
+                             'idle RPG with 50+ Heroic Spirits, a guaranteed UR within 10 summons '
+                             'and no download. Free online games news.',
+                 'excerpt': 'Godpact Academy launched on G123 on 24 December 2026: an original '
+                            'academy idle RPG in your browser, free to play, with more than 50 '
+                            'Heroic Spirits from world mythology and no download required.',
+                 'body': [('p',
+                           'A new role-playing game arrived just before Christmas, and it asks for '
+                           'nothing but a browser tab. CTW announced on 24 December 2026 that '
+                           'Godpact Academy, an original academy-themed idle RPG, had launched on '
+                           'its G123 platform the same day. The game is free to play with optional '
+                           'in-game purchases, and because it runs entirely in the browser there '
+                           'is no download, no installation and no waiting for a large client to '
+                           'patch. For players who love free online games and instant access, that '
+                           'combination is exactly the point: click, forge a pact with a god, and '
+                           'start building a team in minutes.'),
+                          ('h2', 'What is Godpact Academy?'),
+                          ('p',
+                           'Godpact Academy is an original title, not an adaptation of a licensed '
+                           'anime or manga franchise, which already makes it unusual on a platform '
+                           'famous for licensed properties. You enter a magical academy where '
+                           'students forge pacts with Heroic Spirits, powerful beings reimagined '
+                           'from the gods of world mythology. Zeus, Athena and Ishtar are among '
+                           'the names CTW highlighted at launch, and the roster already counts '
+                           'more than 50 collectible spirits. Your goal is to collect them, train '
+                           'them, arrange them into an ultimate team and let that team fight '
+                           'through the academy challenges.'),
+                          ('p',
+                           'The academy setting matters more than it might seem. School stories '
+                           'give an idle RPG a natural rhythm: classes, rivalries, friendships and '
+                           'examinations become reasons to return every day, while the mythology '
+                           'theme gives every new spirit a story players already half know. A '
+                           'thunder god and a goddess of wisdom do not need a long introduction, '
+                           'so the game can spend its time on team building instead of exposition. '
+                           'If you enjoy mythology-flavoured free online games, our own '
+                           '{game:mahjong-temple|Mahjong Temple} scratches a similar itch in '
+                           'puzzle form.'),
+                          ('h2', 'How the idle RPG loop works'),
+                          ('p',
+                           'Idle RPGs are built for busy lives, and Godpact Academy follows the '
+                           'proven formula. Battles are automatic: your team fights on its own '
+                           'according to the formation and strength you prepared, so your real '
+                           'decisions happen before the fight, in choosing spirits, upgrading them '
+                           'and balancing roles. While you are away, materials keep accumulating, '
+                           'so logging back in always brings progress to spend. That offline '
+                           'accumulation is the heart of the genre, turning a few short visits a '
+                           'day into steady growth without demanding long sessions.'),
+                          ('p',
+                           'Character interaction adds a second layer. Items earned in battle can '
+                           'be given to your spirits, and those interactions return upgrade '
+                           'materials and can even lead to new spirits joining you. In practice '
+                           'this means the collection is not only a summoning screen: fighting, '
+                           'gifting and bonding all feed the same progression. Players who like '
+                           'management and steady optimisation, the same pleasure behind tycoon '
+                           'games like {game:capybara-tycoon|Capybara Tycoon}, will recognise the '
+                           'loop immediately.'),
+                          ('h2', 'A guaranteed Ultra-Rare within 10 summons'),
+                          ('p',
+                           'The launch offer is generous by gacha standards. CTW promises a '
+                           'guaranteed Ultra-Rare, or UR, Heroic Spirit within your first 10 '
+                           'summons, so every new player starts with a genuinely strong unit '
+                           'instead of hoping the random numbers behave. That single guarantee '
+                           'changes the first hours completely: your team has a centrepiece from '
+                           'day one, early battles teach formation around a star, and the question '
+                           'becomes how to support your UR rather than whether you will ever pull '
+                           'one.'),
+                          ('p',
+                           'A word of honesty belongs here, because free to play always deserves '
+                           'one. Optional in-game purchases exist, and as with every gacha game '
+                           'the sensible approach is to enjoy the free summons, set a personal '
+                           'limit if you ever spend, and remember that idle progression rewards '
+                           'patience as much as payment. The guaranteed UR and the offline '
+                           'materials mean a free player can build a respectable team; spending '
+                           'mainly buys speed and collection depth, not the right to play.'),
+                          ('h2', 'Why browser RPGs keep growing'),
+                          ('p',
+                           'Godpact Academy is the 48th live game on G123, with six more titles in '
+                           'pre-registration, and that number tells a bigger story. Browser gaming '
+                           'was declared dead many times, yet HTML5 technology, instant loading '
+                           'and zero installation have quietly rebuilt it. A browser RPG removes '
+                           'every barrier between curiosity and play: no app store account, no '
+                           'storage space, no update downloads, and the same save follows you from '
+                           'phone to computer. CTW, founded in Tokyo in 2013, launched G123 in '
+                           '2018 and reports paying users in more than 200 countries, which shows '
+                           'how global this no-download model has become.'),
+                          ('p',
+                           'For players, the practical advantage is freedom. You can test a full '
+                           'RPG in a lunch break, close the tab, and return days later to a pile '
+                           'of accumulated materials. There is no 10 gigabyte client punishing you '
+                           'for trying. This is the same philosophy behind free online games '
+                           'portals: the game should earn your time by being fun in the first '
+                           'minute, not by trapping you after a long download. Browse our '
+                           '{articles|latest gaming articles} and you will see this instant-play '
+                           'trend returning again and again through 2026.'),
+                          ('h2', 'Who should try Godpact Academy?'),
+                          ('p',
+                           'Three kinds of players will feel at home. First, mythology fans who '
+                           'enjoy collecting gods and heroes across cultures, from Greek Olympus '
+                           'to Egyptian and Mesopotamian legends. Second, idle and management '
+                           'players who like building a team, optimising upgrades and checking in '
+                           'for short rewarding sessions. Third, anyone curious about anime-style '
+                           'RPGs who never wanted the download, the storage cost or the account '
+                           'registration that usually comes first. If you prefer active combat '
+                           'instead, a game like {game:monster-survivors|Monster Survivors} offers '
+                           'the opposite rhythm, but for relaxed progression Godpact Academy is '
+                           'built exactly for you.'),
+                          ('p',
+                           'Strategy-minded players also have something to chew on. Automatic '
+                           'battles do not mean automatic thinking: formation order, role balance '
+                           'between damage, defence and support, and choosing which spirit '
+                           'deserves scarce upgrade materials are real decisions that decide hard '
+                           'stages. Fans of {game:tower-defense-kingdom|Tower Defense Kingdom} '
+                           'know this pleasure well, winning by preparation rather than reflexes. '
+                           'The academy theme even frames it nicely, because every defeat feels '
+                           'like an exam you can retake with a better team.'),
+                          ('h2', 'Tips for your first days in the academy'),
+                          ('p',
+                           'Start by claiming your guaranteed UR within the first 10 summons and '
+                           'build around that spirit instead of spreading materials evenly. Keep a '
+                           'balanced team with at least one sturdy front-line spirit and one '
+                           'support, because pure damage teams collapse against later stages. Log '
+                           'in at least twice a day early on so idle materials never sit capped, '
+                           'and spend interaction items on the spirits you actually field, since '
+                           'their returns compound fastest there. Finally, resist upgrading every '
+                           'new arrival: in idle RPGs, a focused team of five beats a neglected '
+                           'collection of twenty every single time.'),
+                          ('h2', 'Frequently asked questions'),
+                          ('p',
+                           'Is Godpact Academy really free? Yes, it is free to play with optional '
+                           'in-game purchases, and the launch guarantees an Ultra-Rare spirit '
+                           'within 10 summons. Do I need to download anything? No, it runs in the '
+                           'browser on G123 with no download required. How many spirits are there? '
+                           'More than 50 Heroic Spirits at launch, drawn from world mythology '
+                           'including Zeus, Athena and Ishtar. Does progress continue while I am '
+                           'offline? Yes, materials accumulate while you are away, which is the '
+                           'core of the idle design. Is it based on an anime? No, CTW presents it '
+                           'as an original title.'),
+                          ('p',
+                           'Godpact Academy will not replace a big console RPG, and it does not '
+                           'try to. It offers something different: a mythological team-building '
+                           'RPG that respects your time, starts in seconds and grows while you '
+                           'live your life. In a December full of huge downloads and expensive '
+                           'releases, a free browser game with a guaranteed UR and fifty gods to '
+                           'collect is an easy recommendation to at least try. And when you want '
+                           'instant fun with no account at all, remember that more than 120 free '
+                           'online games are waiting for you right here on GoPlayNova, with new '
+                           'ones added all the time.')]},
+          'ar': {'title': 'إطلاق Godpact Academy: لعبة RPG في المتصفح بلا تحميل وأكثر من 50 روحا '
+                          'أسطورية',
+                 'seo_title': 'Godpact Academy دجنبر 2026: لعبة RPG متصفح بلا تحميل | أخبار ألعاب '
+                              'مجانية أونلاين',
+                 'seo_desc': 'أطلقت Godpact Academy على G123 في 24 دجنبر 2026: لعبة RPG خاملة '
+                             'مجانية في المتصفح بأكثر من 50 روحا بطولية وUR مضمونة خلال 10 '
+                             'استدعاءات وبلا تحميل. أخبار ألعاب مجانية أونلاين.',
+                 'excerpt': 'أطلقت Godpact Academy على منصة G123 في 24 دجنبر 2026: لعبة RPG أصلية '
+                            'بأجواء أكاديمية تعمل في المتصفح مجانا، بأكثر من 50 روحا بطولية من '
+                            'أساطير العالم وبلا أي تحميل.',
+                 'body': [('p',
+                           'وصلت لعبة تقمص أدوار جديدة قبل عيد الميلاد بقليل، وهي لا تطلب منك سوى '
+                           'تبويب في المتصفح. أعلنت شركة CTW في 24 دجنبر 2026 أن لعبة Godpact '
+                           'Academy، وهي لعبة RPG خاملة أصلية بأجواء أكاديمية سحرية، قد أطلقت على '
+                           'منصة G123 في اليوم نفسه. اللعبة مجانية مع مشتريات اختيارية داخلها، '
+                           'ولأنها تعمل بالكامل في المتصفح فلا تحميل ولا تثبيت ولا انتظار لتحديثات '
+                           'ضخمة. وبالنسبة إلى محبي ألعاب مجانية أونلاين والدخول الفوري، فهذا هو '
+                           'جوهر الفكرة تماما: انقر، واعقد عهدا مع إله، وابدأ بناء فريقك في '
+                           'دقائق.'),
+                          ('h2', 'ما هي لعبة Godpact Academy؟'),
+                          ('p',
+                           'لعبة Godpact Academy عنوان أصلي، وليست اقتباسا من أنمي أو مانغا مرخصة، '
+                           'وهذا وحده يجعلها غير معتادة على منصة اشتهرت بالعناوين المرخصة. تدخل '
+                           'أكاديمية سحرية يعقد فيها الطلاب عهودا مع أرواح بطولية، وهي كائنات قوية '
+                           'أعيد تخيلها من آلهة أساطير العالم. زيوس وأثينا وعشتار من الأسماء التي '
+                           'أبرزتها الشركة عند الإطلاق، وتضم القائمة منذ الآن أكثر من 50 روحا '
+                           'قابلة للجمع. هدفك أن تجمعها وتدربها وترتبها في فريق مثالي، ثم تترك ذلك '
+                           'الفريق يخوض تحديات الأكاديمية.'),
+                          ('p',
+                           'أجواء الأكاديمية أهم مما قد تبدو. قصص المدرسة تمنح لعبة RPG الخاملة '
+                           'إيقاعا طبيعيا: الدروس والمنافسات والصداقات والامتحانات تصبح أسبابا '
+                           'للعودة كل يوم، بينما تمنح الأساطير كل روح جديدة قصة يعرفها اللاعب نصف '
+                           'معرفة من قبل. إله الرعد وإلهة الحكمة لا يحتاجان إلى مقدمة طويلة، '
+                           'فتستطيع اللعبة أن تصرف وقتها على بناء الفريق بدل الشرح. وإذا كنت تحب '
+                           'ألعاب مجانية أونلاين بنكهة أسطورية، فإن لعبتنا '
+                           '{game:mahjong-temple|Mahjong Temple} تمنحك الإحساس نفسه في قالب '
+                           'ألغاز.'),
+                          ('h2', 'كيف تعمل حلقة اللعب الخامل؟'),
+                          ('p',
+                           'ألعاب RPG الخاملة مصممة للحياة المزدحمة، وGodpact Academy تتبع الوصفة '
+                           'المجربة. المعارك تلقائية: فريقك يقاتل بنفسه وفق التشكيلة والقوة التي '
+                           'أعددتها، فقراراتك الحقيقية تحدث قبل المعركة، في اختيار الأرواح '
+                           'وترقيتها وموازنة الأدوار. وأثناء غيابك تستمر المواد في التراكم، فكل '
+                           'عودة إلى اللعبة تحمل تقدما تنفقه. هذا التراكم دون اتصال هو قلب هذا '
+                           'النوع، إذ يحول زيارات قصيرة في اليوم إلى نمو ثابت دون جلسات طويلة.'),
+                          ('p',
+                           'التفاعل مع الشخصيات يضيف طبقة ثانية. الأدوات التي تكسبها في المعارك '
+                           'يمكن إهداؤها إلى أرواحك، وتلك التفاعلات تعيد إليك مواد ترقية وقد تقود '
+                           'حتى إلى انضمام أرواح جديدة إليك. عمليا يعني هذا أن الجمع ليس شاشة '
+                           'استدعاء فقط: القتال والإهداء والترابط كلها تغذي التقدم نفسه. واللاعبون '
+                           'الذين يحبون الإدارة والتحسين الثابت، وهي المتعة نفسها خلف ألعاب '
+                           'الإمبراطوريات مثل {game:capybara-tycoon|Capybara Tycoon}، سيتعرفون على '
+                           'الحلقة فورا.'),
+                          ('h2', 'روح فائقة الندرة مضمونة خلال 10 استدعاءات'),
+                          ('p',
+                           'عرض الإطلاق سخي بمعايير ألعاب الغاتشا. تعد الشركة بروح فائقة الندرة UR '
+                           'مضمونة خلال أول 10 استدعاءات، فيبدأ كل لاعب جديد بوحدة قوية حقا بدل أن '
+                           'يأمل أن تبتسم له الأرقام العشوائية. هذا الضمان وحده يغير الساعات '
+                           'الأولى بالكامل: لفريقك نجم منذ اليوم الأول، والمعارك المبكرة تعلمك '
+                           'التشكيل حوله، ويصبح السؤال كيف تدعم نجمك لا هل ستحصل عليه أصلا.'),
+                          ('p',
+                           'وهنا كلمة صدق واجبة، لأن المجاني يستحقها دائما. توجد مشتريات اختيارية '
+                           'داخل اللعبة، وكما في كل ألعاب الغاتشا فالأسلوب الحكيم أن تستمتع '
+                           'بالاستدعاءات المجانية، وأن تضع حدا شخصيا إن أنفقت يوما، وأن تتذكر أن '
+                           'التقدم الخامل يكافئ الصبر بقدر ما يكافئ الدفع. الروح المضمونة والمواد '
+                           'المتراكمة تعنيان أن اللاعب المجاني يستطيع بناء فريق محترم، وأن الإنفاق '
+                           'يشتري السرعة وعمق الجمع أساسا، لا حق اللعب نفسه.'),
+                          ('h2', 'لماذا تستمر ألعاب RPG في المتصفح في النمو؟'),
+                          ('p',
+                           'لعبة Godpact Academy هي اللعبة الحية رقم 48 على منصة G123، مع ستة '
+                           'عناوين أخرى في التسجيل المسبق، وهذا الرقم يحكي قصة أكبر. أعلنت وفاة '
+                           'ألعاب المتصفح مرات كثيرة، لكن تقنية HTML5 والتحميل الفوري وغياب '
+                           'التثبيت أعادوا بناءها بهدوء. لعبة RPG في المتصفح تزيل كل حاجز بين '
+                           'الفضول واللعب: لا حساب متجر تطبيقات، ولا مساحة تخزين، ولا تحميل '
+                           'تحديثات، والحفظ نفسه يتبعك من الهاتف إلى الحاسوب. شركة CTW تأسست في '
+                           'طوكيو عام 2013 وأطلقت G123 عام 2018 وتفيد بوجود مستخدمين دافعين في '
+                           'أكثر من 200 دولة، ما يبين مدى عالمية نموذج بلا تحميل هذا.'),
+                          ('p',
+                           'بالنسبة إلى اللاعب، الميزة العملية هي الحرية. تستطيع تجربة لعبة RPG '
+                           'كاملة في استراحة غداء، وإغلاق التبويب، والعودة بعد أيام إلى كومة مواد '
+                           'متراكمة. لا عميل بعشرة غيغابايت يعاقبك على التجربة. هذه هي الفلسفة '
+                           'نفسها خلف بوابات ألعاب مجانية أونلاين: يجب أن تكسب اللعبة وقتك بأن '
+                           'تكون ممتعة في الدقيقة الأولى، لا بأن تحبسك بعد تحميل طويل. تصفح '
+                           '{articles|أحدث مقالات الألعاب} لدينا وسترى اتجاه اللعب الفوري يعود مرة '
+                           'بعد مرة خلال عام 2026.'),
+                          ('h2', 'لمن تناسب Godpact Academy؟'),
+                          ('p',
+                           'ثلاثة أنواع من اللاعبين سيشعرون بأنهم في بيتهم. أولا محبو الأساطير '
+                           'الذين يستمتعون بجمع الآلهة والأبطال عبر الثقافات، من أولمب اليونان إلى '
+                           'أساطير مصر وبلاد الرافدين. ثانيا لاعبو الخمول والإدارة الذين يحبون '
+                           'بناء فريق وتحسين الترقيات والعودة لجلسات قصيرة مجزية. ثالثا كل فضولي '
+                           'نحو ألعاب RPG بأسلوب الأنمي لم يرد يوما التحميل وكلفة التخزين وتسجيل '
+                           'الحساب الذي يسبقها عادة. وإذا كنت تفضل القتال النشط، فإن لعبة مثل '
+                           '{game:monster-survivors|Monster Survivors} تقدم الإيقاع المعاكس، أما '
+                           'للتقدم الهادئ فهذه اللعبة مصممة لك تماما.'),
+                          ('p',
+                           'اللاعبون الاستراتيجيون لديهم أيضا ما يفكرون فيه. المعارك التلقائية لا '
+                           'تعني تفكيرا تلقائيا: ترتيب التشكيلة، وموازنة الأدوار بين الضرر والدفاع '
+                           'والدعم، واختيار الروح التي تستحق مواد الترقية النادرة، كلها قرارات '
+                           'حقيقية تحسم المراحل الصعبة. محبو {game:tower-defense-kingdom|Tower '
+                           'Defense Kingdom} يعرفون هذه المتعة جيدا، الفوز بالإعداد لا بردود '
+                           'الفعل. وأجواء الأكاديمية تؤطرها بذكاء، لأن كل هزيمة تبدو امتحانا '
+                           'تستطيع إعادته بفريق أفضل.'),
+                          ('h2', 'نصائح لأيامك الأولى في الأكاديمية'),
+                          ('p',
+                           'ابدأ بالمطالبة بروحك فائقة الندرة المضمونة خلال أول 10 استدعاءات وابن '
+                           'حولها بدل توزيع المواد بالتساوي. حافظ على فريق متوازن فيه روح صلبة في '
+                           'الخط الأمامي وروح دعم على الأقل، لأن فرق الضرر الخالص تنهار أمام '
+                           'المراحل اللاحقة. ادخل مرتين يوميا على الأقل في البداية حتى لا تبلغ '
+                           'المواد المتراكمة حدها الأقصى، وأنفق أدوات التفاعل على الأرواح التي '
+                           'تلعب بها فعلا، فعوائدها تتراكم هناك أسرع. وأخيرا قاوم ترقية كل وافد '
+                           'جديد: في ألعاب RPG الخاملة، فريق مركز من خمسة يهزم مجموعة مهملة من '
+                           'عشرين في كل مرة.'),
+                          ('h2', 'الأسئلة الشائعة'),
+                          ('p',
+                           'هل Godpact Academy مجانية حقا؟ نعم، مجانية مع مشتريات اختيارية داخلها، '
+                           'والإطلاق يضمن روحا فائقة الندرة خلال 10 استدعاءات. هل أحتاج إلى تحميل '
+                           'شيء؟ لا، تعمل في المتصفح على G123 بلا أي تحميل. كم عدد الأرواح؟ أكثر '
+                           'من 50 روحا بطولية عند الإطلاق، مستمدة من أساطير العالم ومنها زيوس '
+                           'وأثينا وعشتار. هل يستمر التقدم أثناء غيابي؟ نعم، المواد تتراكم وأنت '
+                           'بعيد، وهذا قلب التصميم الخامل. هل هي مبنية على أنمي؟ لا، تقدمها الشركة '
+                           'بوصفها عنوانا أصليا.'),
+                          ('p',
+                           'لن تحل Godpact Academy محل لعبة RPG ضخمة على المنصات المنزلية، وهي لا '
+                           'تحاول ذلك أصلا. إنها تقدم شيئا مختلفا: لعبة بناء فرق أسطورية تحترم '
+                           'وقتك، وتبدأ في ثوان، وتنمو وأنت تعيش حياتك. وفي دجنبر مليء بالتحميلات '
+                           'الضخمة والإصدارات الغالية، لعبة متصفح مجانية بروح مضمونة وخمسين إلها '
+                           'للجمع توصية سهلة للتجربة على الأقل. وعندما تريد متعة فورية بلا حساب '
+                           'أصلا، تذكر أن أكثر من 120 لعبة مجانية أونلاين تنتظرك هنا على '
+                           'GoPlayNova، مع ألعاب جديدة تضاف دائما.')]},
+          'fr': {'title': 'Godpact Academy est lancé : un RPG navigateur sans téléchargement et '
+                          'plus de 50 esprits mythologiques',
+                 'seo_title': 'Godpact Academy déc. 2026 : RPG navigateur sans téléchargement | '
+                              'Jeux en ligne gratuits',
+                 'seo_desc': 'Godpact Academy a été lancé sur G123 le 24 décembre 2026 : RPG idle '
+                             'gratuit sur navigateur, plus de 50 esprits héroïques, UR garanti en '
+                             '10 invocations, sans téléchargement.',
+                 'excerpt': 'Godpact Academy a été lancé sur G123 le 24 décembre 2026 : un RPG '
+                            'idle original dans une académie magique, gratuit sur navigateur, avec '
+                            'plus de 50 esprits de la mythologie mondiale.',
+                 'body': [('p',
+                           'Un nouveau jeu de rôle est arrivé juste avant Noël, et il ne demande '
+                           "qu'un onglet de navigateur. CTW a annoncé le 24 décembre 2026 le "
+                           'lancement de Godpact Academy, un RPG idle original dans une académie '
+                           'magique, sur sa plateforme G123 le jour même. Le jeu est gratuit avec '
+                           'des achats optionnels, et comme il tourne entièrement dans le '
+                           "navigateur, il n'y a ni téléchargement, ni installation, ni longue "
+                           'mise à jour à attendre. Pour les amateurs de jeux en ligne gratuits et '
+                           "d'accès instantané, c'est exactement l'idée : un clic, un pacte avec "
+                           'un dieu, et votre équipe commence à grandir en quelques minutes.'),
+                          ('h2', "Qu'est-ce que Godpact Academy ?"),
+                          ('p',
+                           "Godpact Academy est un titre original, pas l'adaptation d'un anime ou "
+                           "d'un manga sous licence, ce qui le rend déjà inhabituel sur une "
+                           'plateforme célèbre pour ses licences. Vous entrez dans une académie '
+                           'magique où les étudiants forgent des pactes avec des esprits '
+                           'héroïques, des êtres puissants réimaginés à partir des dieux des '
+                           'mythologies du monde. Zeus, Athéna et Ishtar font partie des noms mis '
+                           'en avant au lancement, et la collection compte déjà plus de 50 '
+                           'esprits. Votre but : les collecter, les entraîner, les organiser en '
+                           'équipe ultime et laisser cette équipe affronter les défis de '
+                           "l'académie."),
+                          ('p',
+                           "Le cadre scolaire compte plus qu'il n'y paraît. Les histoires d'école "
+                           'donnent au RPG idle un rythme naturel : cours, rivalités, amitiés et '
+                           'examens deviennent des raisons de revenir chaque jour, tandis que la '
+                           'mythologie offre à chaque nouvel esprit une histoire que le joueur '
+                           'connaît déjà à moitié. Un dieu du tonnerre et une déesse de la sagesse '
+                           "n'ont pas besoin d'une longue introduction, le jeu peut donc consacrer "
+                           "son temps à la construction d'équipe. Si vous aimez les jeux en ligne "
+                           'gratuits aux saveurs mythologiques, notre {game:mahjong-temple|Mahjong '
+                           'Temple} procure un plaisir voisin en puzzle.'),
+                          ('h2', 'Comment fonctionne la boucle idle'),
+                          ('p',
+                           'Les RPG idle sont pensés pour les vies chargées, et Godpact Academy '
+                           'suit la formule éprouvée. Les combats sont automatiques : votre équipe '
+                           'se bat selon la formation et la puissance que vous avez préparées, vos '
+                           'vraies décisions ont donc lieu avant le combat, dans le choix des '
+                           "esprits, leurs améliorations et l'équilibre des rôles. Pendant votre "
+                           "absence, les matériaux continuent de s'accumuler, chaque retour "
+                           'apporte donc des progrès à dépenser. Cette accumulation hors ligne est '
+                           'le cœur du genre, transformant quelques courtes visites par jour en '
+                           'croissance régulière.'),
+                          ('p',
+                           "L'interaction avec les personnages ajoute une deuxième couche. Les "
+                           'objets gagnés au combat peuvent être offerts à vos esprits, et ces '
+                           "interactions rapportent des matériaux d'amélioration, voire de "
+                           "nouveaux esprits qui vous rejoignent. La collection n'est donc pas "
+                           "qu'un écran d'invocation : combattre, offrir et créer des liens "
+                           'nourrissent la même progression. Les joueurs qui aiment la gestion et '
+                           "l'optimisation tranquille, le même plaisir que les jeux tycoon comme "
+                           '{game:capybara-tycoon|Capybara Tycoon}, reconnaîtront la boucle '
+                           'immédiatement.'),
+                          ('h2', 'Un Ultra-Rare garanti en 10 invocations'),
+                          ('p',
+                           "L'offre de lancement est généreuse pour un gacha. CTW promet un esprit "
+                           'Ultra-Rare, ou UR, garanti dans vos 10 premières invocations : chaque '
+                           'nouveau joueur commence donc avec une unité vraiment forte au lieu '
+                           "d'espérer que le hasard se montre clément. Cette garantie change "
+                           'complètement les premières heures : votre équipe a sa vedette dès le '
+                           'premier jour, les premiers combats enseignent la formation autour '
+                           "d'elle, et la question devient comment la soutenir plutôt que si vous "
+                           "l'obtiendrez un jour."),
+                          ('p',
+                           "Un mot d'honnêteté s'impose, car le gratuit le mérite toujours. Des "
+                           "achats optionnels existent, et comme dans tout gacha, l'approche sage "
+                           'consiste à profiter des invocations gratuites, à se fixer une limite '
+                           "personnelle si l'on dépense un jour, et à se rappeler que la "
+                           "progression idle récompense la patience autant que le paiement. L'UR "
+                           'garanti et les matériaux hors ligne permettent à un joueur gratuit de '
+                           'bâtir une équipe respectable ; payer achète surtout de la vitesse et '
+                           'de la profondeur de collection, pas le droit de jouer.'),
+                          ('h2', 'Pourquoi les RPG navigateur continuent de grandir'),
+                          ('p',
+                           'Godpact Academy est le 48e jeu en ligne de G123, avec six autres '
+                           'titres en préinscription, et ce chiffre raconte une histoire plus '
+                           'large. Le jeu sur navigateur a été déclaré mort bien des fois, mais le '
+                           "HTML5, le chargement instantané et l'absence d'installation l'ont "
+                           'reconstruit en silence. Un RPG navigateur supprime toutes les '
+                           'barrières entre la curiosité et le jeu : pas de compte de boutique '
+                           "d'applications, pas d'espace de stockage, pas de mises à jour à "
+                           'télécharger, et la même sauvegarde vous suit du téléphone à '
+                           "l'ordinateur. CTW, fondé à Tokyo en 2013, a lancé G123 en 2018 et "
+                           'annonce des utilisateurs payants dans plus de 200 pays.'),
+                          ('p',
+                           "Pour le joueur, l'avantage pratique est la liberté. Vous pouvez "
+                           "essayer un RPG complet pendant une pause déjeuner, fermer l'onglet et "
+                           'revenir des jours plus tard devant une pile de matériaux accumulés. '
+                           "Aucun client de 10 gigaoctets ne vous punit d'avoir essayé. C'est la "
+                           'même philosophie que les portails de jeux en ligne gratuits : le jeu '
+                           'doit mériter votre temps en étant amusant dès la première minute, pas '
+                           'en vous piégeant après un long téléchargement. Parcourez nos '
+                           '{articles|derniers articles de jeux} et vous verrez cette tendance du '
+                           'jeu instantané revenir sans cesse en 2026.'),
+                          ('h2', 'Qui devrait essayer Godpact Academy ?'),
+                          ('p',
+                           "Trois types de joueurs s'y sentiront chez eux. D'abord les passionnés "
+                           'de mythologie qui aiment collectionner dieux et héros de toutes '
+                           "cultures, de l'Olympe grec aux légendes égyptiennes et "
+                           'mésopotamiennes. Ensuite les joueurs idle et gestion qui aiment '
+                           'construire une équipe, optimiser les améliorations et revenir pour de '
+                           'courtes sessions gratifiantes. Enfin tous les curieux des RPG style '
+                           "anime qui n'ont jamais voulu du téléchargement, du stockage et de "
+                           "l'inscription qui précèdent habituellement. Si vous préférez le combat "
+                           'actif, un jeu comme {game:monster-survivors|Monster Survivors} offre '
+                           'le rythme opposé.'),
+                          ('p',
+                           'Les stratèges ont aussi de quoi réfléchir. Combats automatiques ne '
+                           "veut pas dire réflexion automatique : l'ordre de formation, "
+                           "l'équilibre entre dégâts, défense et soutien, et le choix de l'esprit "
+                           'qui mérite les matériaux rares sont de vraies décisions qui tranchent '
+                           'les niveaux difficiles. Les fans de {game:tower-defense-kingdom|Tower '
+                           'Defense Kingdom} connaissent bien ce plaisir de gagner par la '
+                           "préparation plutôt que par les réflexes. Le thème de l'académie "
+                           "l'encadre joliment, car chaque défaite ressemble à un examen que l'on "
+                           'peut repasser avec une meilleure équipe.'),
+                          ('h2', "Conseils pour vos premiers jours à l'académie"),
+                          ('p',
+                           'Commencez par récupérer votre UR garanti dans les 10 premières '
+                           'invocations et construisez autour de cet esprit au lieu de répartir '
+                           'les matériaux également. Gardez une équipe équilibrée avec au moins un '
+                           'esprit solide en première ligne et un soutien, car les équipes '
+                           "tout-dégâts s'effondrent sur les niveaux avancés. Connectez-vous au "
+                           'moins deux fois par jour au début pour que les matériaux idle ne '
+                           "plafonnent jamais, et dépensez les objets d'interaction sur les "
+                           'esprits que vous alignez vraiment. Enfin, résistez à améliorer chaque '
+                           'nouvel arrivant : dans un RPG idle, une équipe concentrée de cinq bat '
+                           'toujours une collection négligée de vingt.'),
+                          ('h2', 'Questions fréquentes'),
+                          ('p',
+                           'Godpact Academy est-il vraiment gratuit ? Oui, gratuit avec achats '
+                           'optionnels, et le lancement garantit un esprit Ultra-Rare en 10 '
+                           'invocations. Faut-il télécharger quelque chose ? Non, il tourne dans '
+                           "le navigateur sur G123 sans téléchargement. Combien d'esprits y a-t-il "
+                           '? Plus de 50 esprits héroïques au lancement, issus des mythologies du '
+                           'monde, dont Zeus, Athéna et Ishtar. La progression continue-t-elle '
+                           "hors ligne ? Oui, les matériaux s'accumulent pendant votre absence, "
+                           "c'est le cœur du design idle. Est-il tiré d'un anime ? Non, CTW le "
+                           'présente comme un titre original.'),
+                          ('p',
+                           "Godpact Academy ne remplacera pas un grand RPG console, et il n'essaie "
+                           'pas de le faire. Il offre autre chose : un RPG de construction '
+                           "d'équipe mythologique qui respecte votre temps, démarre en quelques "
+                           'secondes et grandit pendant que vous vivez votre vie. Dans un mois de '
+                           'décembre plein de téléchargements énormes et de sorties coûteuses, un '
+                           'jeu navigateur gratuit avec UR garanti et cinquante dieux à '
+                           'collectionner mérite au moins un essai. Et quand vous voulez du '
+                           'plaisir instantané sans aucun compte, souvenez-vous que plus de 120 '
+                           'jeux en ligne gratuits vous attendent ici sur GoPlayNova, avec de '
+                           'nouveaux titres ajoutés sans cesse.')]},
+          'es': {'title': 'Llega Godpact Academy: un RPG de navegador sin descarga y más de 50 '
+                          'espíritus mitológicos',
+                 'seo_title': 'Godpact Academy dic. 2026: RPG de navegador sin descarga | Juegos '
+                              'gratis online',
+                 'seo_desc': 'Godpact Academy se lanzó en G123 el 24 de diciembre de 2026: RPG '
+                             'idle gratuito en el navegador, más de 50 espíritus heroicos, UR '
+                             'garantizado en 10 invocaciones y sin descarga.',
+                 'excerpt': 'Godpact Academy se lanzó en G123 el 24 de diciembre de 2026: un RPG '
+                            'idle original en una academia mágica, gratis en el navegador, con más '
+                            'de 50 espíritus de la mitología mundial.',
+                 'body': [('p',
+                           'Un nuevo juego de rol llegó justo antes de Navidad, y solo pide una '
+                           'pestaña del navegador. CTW anunció el 24 de diciembre de 2026 que '
+                           'Godpact Academy, un RPG idle original ambientado en una academia '
+                           'mágica, se había lanzado ese mismo día en su plataforma G123. El juego '
+                           'es gratuito con compras opcionales, y como funciona por completo en el '
+                           'navegador no hay descarga, ni instalación, ni esperas de grandes '
+                           'actualizaciones. Para quienes aman los juegos gratis online y el '
+                           'acceso instantáneo, esa es exactamente la idea: un clic, un pacto con '
+                           'un dios, y tu equipo empieza a crecer en minutos.'),
+                          ('h2', '¿Qué es Godpact Academy?'),
+                          ('p',
+                           'Godpact Academy es un título original, no la adaptación de un anime o '
+                           'manga con licencia, lo que ya lo hace inusual en una plataforma famosa '
+                           'por sus licencias. Entras en una academia mágica donde los estudiantes '
+                           'forjan pactos con espíritus heroicos, seres poderosos reimaginados '
+                           'desde los dioses de las mitologías del mundo. Zeus, Atenea e Ishtar '
+                           'están entre los nombres destacados en el lanzamiento, y la colección '
+                           'ya supera los 50 espíritus. Tu objetivo es coleccionarlos, '
+                           'entrenarlos, ordenarlos en un equipo definitivo y dejar que ese equipo '
+                           'supere los desafíos de la academia.'),
+                          ('p',
+                           'El ambiente escolar importa más de lo que parece. Las historias de '
+                           'escuela dan al RPG idle un ritmo natural: clases, rivalidades, '
+                           'amistades y exámenes se convierten en motivos para volver cada día, '
+                           'mientras la mitología da a cada espíritu nuevo una historia que el '
+                           'jugador ya conoce a medias. Un dios del trueno y una diosa de la '
+                           'sabiduría no necesitan una larga presentación, así que el juego puede '
+                           'dedicar su tiempo a construir el equipo. Si te gustan los juegos '
+                           'gratis online con sabor mitológico, nuestro '
+                           '{game:mahjong-temple|Mahjong Temple} ofrece un placer parecido en '
+                           'forma de puzle.'),
+                          ('h2', 'Cómo funciona el bucle idle'),
+                          ('p',
+                           'Los RPG idle están hechos para vidas ocupadas, y Godpact Academy sigue '
+                           'la fórmula probada. Los combates son automáticos: tu equipo lucha '
+                           'según la formación y la fuerza que preparaste, así que tus decisiones '
+                           'reales ocurren antes del combate, al elegir espíritus, mejorarlos y '
+                           'equilibrar roles. Mientras estás fuera, los materiales siguen '
+                           'acumulándose, así que cada regreso trae progreso para gastar. Esa '
+                           'acumulación sin conexión es el corazón del género, convirtiendo unas '
+                           'visitas cortas al día en crecimiento constante sin sesiones largas.'),
+                          ('p',
+                           'La interacción con los personajes añade una segunda capa. Los objetos '
+                           'ganados en combate pueden regalarse a tus espíritus, y esas '
+                           'interacciones devuelven materiales de mejora e incluso pueden hacer '
+                           'que nuevos espíritus se unan a ti. La colección no es solo una '
+                           'pantalla de invocación: luchar, regalar y crear vínculos alimentan la '
+                           'misma progresión. Quienes disfrutan la gestión y la optimización '
+                           'tranquila, el mismo placer de los juegos tycoon como '
+                           '{game:capybara-tycoon|Capybara Tycoon}, reconocerán el bucle al '
+                           'instante.'),
+                          ('h2', 'Un Ultra-Raro garantizado en 10 invocaciones'),
+                          ('p',
+                           'La oferta de lanzamiento es generosa para un gacha. CTW promete un '
+                           'espíritu Ultra-Raro, o UR, garantizado dentro de tus primeras 10 '
+                           'invocaciones, así que cada jugador nuevo empieza con una unidad '
+                           'realmente fuerte en lugar de esperar que el azar se porte bien. Esa '
+                           'garantía cambia por completo las primeras horas: tu equipo tiene una '
+                           'estrella desde el primer día, los primeros combates enseñan a formar a '
+                           'su alrededor, y la pregunta pasa a ser cómo apoyarla en vez de si '
+                           'algún día la conseguirás.'),
+                          ('p',
+                           'Aquí cabe una palabra de honestidad, porque lo gratuito siempre la '
+                           'merece. Existen compras opcionales, y como en todo gacha, lo sensato '
+                           'es disfrutar las invocaciones gratuitas, ponerse un límite personal si '
+                           'algún día se gasta, y recordar que la progresión idle recompensa la '
+                           'paciencia tanto como el pago. El UR garantizado y los materiales sin '
+                           'conexión permiten a un jugador gratuito construir un equipo '
+                           'respetable; pagar compra sobre todo velocidad y profundidad de '
+                           'colección, no el derecho a jugar.'),
+                          ('h2', 'Por qué los RPG de navegador siguen creciendo'),
+                          ('p',
+                           'Godpact Academy es el juego en vivo número 48 de G123, con seis '
+                           'títulos más en prerregistro, y ese número cuenta una historia mayor. '
+                           'El juego en navegador fue dado por muerto muchas veces, pero la '
+                           'tecnología HTML5, la carga instantánea y la ausencia de instalación lo '
+                           'han reconstruido en silencio. Un RPG de navegador elimina todas las '
+                           'barreras entre la curiosidad y el juego: sin cuenta de tienda de '
+                           'aplicaciones, sin espacio de almacenamiento, sin descargas de '
+                           'actualización, y la misma partida te sigue del teléfono al ordenador. '
+                           'CTW, fundada en Tokio en 2013, lanzó G123 en 2018 y reporta usuarios '
+                           'de pago en más de 200 países.'),
+                          ('p',
+                           'Para el jugador, la ventaja práctica es la libertad. Puedes probar un '
+                           'RPG completo en la pausa del almuerzo, cerrar la pestaña y volver días '
+                           'después ante una pila de materiales acumulados. Ningún cliente de 10 '
+                           'gigabytes te castiga por probar. Es la misma filosofía de los portales '
+                           'de juegos gratis online: el juego debe ganarse tu tiempo siendo '
+                           'divertido en el primer minuto, no atrapándote tras una larga descarga. '
+                           'Recorre nuestros {articles|últimos artículos de juegos} y verás esta '
+                           'tendencia del juego instantáneo volver una y otra vez durante 2026.'),
+                          ('h2', '¿Quién debería probar Godpact Academy?'),
+                          ('p',
+                           'Tres tipos de jugadores se sentirán en casa. Primero, los fans de la '
+                           'mitología que disfrutan coleccionando dioses y héroes de todas las '
+                           'culturas, del Olimpo griego a las leyendas egipcias y mesopotámicas. '
+                           'Segundo, los jugadores idle y de gestión que aman construir un equipo, '
+                           'optimizar mejoras y volver en sesiones cortas y gratificantes. '
+                           'Tercero, cualquier curioso por los RPG estilo anime que nunca quiso la '
+                           'descarga, el almacenamiento y el registro que suelen ir antes. Si '
+                           'prefieres el combate activo, un juego como '
+                           '{game:monster-survivors|Monster Survivors} ofrece el ritmo contrario.'),
+                          ('p',
+                           'Los estrategas también tienen en qué pensar. Combates automáticos no '
+                           'significa pensamiento automático: el orden de formación, el equilibrio '
+                           'entre daño, defensa y apoyo, y elegir qué espíritu merece los '
+                           'materiales escasos son decisiones reales que deciden las fases '
+                           'difíciles. Los fans de {game:tower-defense-kingdom|Tower Defense '
+                           'Kingdom} conocen bien este placer de ganar por preparación y no por '
+                           'reflejos. El tema de la academia lo enmarca con acierto, porque cada '
+                           'derrota parece un examen que puedes repetir con un equipo mejor.'),
+                          ('h2', 'Consejos para tus primeros días en la academia'),
+                          ('p',
+                           'Empieza reclamando tu UR garantizado dentro de las primeras 10 '
+                           'invocaciones y construye a su alrededor en lugar de repartir los '
+                           'materiales por igual. Mantén un equipo equilibrado con al menos un '
+                           'espíritu sólido en primera línea y uno de apoyo, porque los equipos de '
+                           'solo daño se derrumban en las fases avanzadas. Entra al menos dos '
+                           'veces al día al principio para que los materiales idle nunca lleguen '
+                           'al tope, y gasta los objetos de interacción en los espíritus que '
+                           'realmente alineas. Por último, resiste mejorar a cada recién llegado: '
+                           'en un RPG idle, un equipo concentrado de cinco vence siempre a una '
+                           'colección descuidada de veinte.'),
+                          ('h2', 'Preguntas frecuentes'),
+                          ('p',
+                           '¿Godpact Academy es realmente gratis? Sí, gratuito con compras '
+                           'opcionales, y el lanzamiento garantiza un espíritu Ultra-Raro en 10 '
+                           'invocaciones. ¿Necesito descargar algo? No, funciona en el navegador '
+                           'en G123 sin descarga. ¿Cuántos espíritus hay? Más de 50 espíritus '
+                           'heroicos en el lanzamiento, de las mitologías del mundo, incluidos '
+                           'Zeus, Atenea e Ishtar. ¿El progreso continúa sin conexión? Sí, los '
+                           'materiales se acumulan mientras estás fuera, es el corazón del diseño '
+                           'idle. ¿Está basado en un anime? No, CTW lo presenta como un título '
+                           'original.'),
+                          ('p',
+                           'Godpact Academy no reemplazará a un gran RPG de consola, y ni siquiera '
+                           'lo intenta. Ofrece otra cosa: un RPG de construcción de equipos '
+                           'mitológicos que respeta tu tiempo, arranca en segundos y crece '
+                           'mientras vives tu vida. En un diciembre lleno de descargas enormes y '
+                           'lanzamientos caros, un juego de navegador gratuito con UR garantizado '
+                           'y cincuenta dioses para coleccionar merece al menos una prueba. Y '
+                           'cuando quieras diversión instantánea sin ninguna cuenta, recuerda que '
+                           'más de 120 juegos gratis online te esperan aquí en GoPlayNova, con '
+                           'títulos nuevos añadidos sin parar.')]},
+          'pt': {'title': 'Chegou Godpact Academy: um RPG de navegador sem download e mais de 50 '
+                          'espíritos mitológicos',
+                 'seo_title': 'Godpact Academy dez. 2026: RPG de navegador sem download | Jogos '
+                              'grátis online',
+                 'seo_desc': 'Godpact Academy foi lançado no G123 a 24 de dezembro de 2026: RPG '
+                             'idle gratuito no navegador, mais de 50 espíritos heroicos, UR '
+                             'garantido em 10 invocações e sem download.',
+                 'excerpt': 'Godpact Academy foi lançado no G123 a 24 de dezembro de 2026: um RPG '
+                            'idle original numa academia mágica, grátis no navegador, com mais de '
+                            '50 espíritos da mitologia mundial.',
+                 'body': [('p',
+                           'Um novo jogo de RPG chegou mesmo antes do Natal, e só pede um '
+                           'separador do navegador. A CTW anunciou a 24 de dezembro de 2026 que '
+                           'Godpact Academy, um RPG idle original ambientado numa academia mágica, '
+                           'tinha sido lançado nesse mesmo dia na sua plataforma G123. O jogo é '
+                           'gratuito com compras opcionais, e como corre inteiramente no navegador '
+                           'não há download, nem instalação, nem esperas por grandes atualizações. '
+                           'Para quem ama jogos grátis online e acesso instantâneo, é exatamente '
+                           'essa a ideia: um clique, um pacto com um deus, e a tua equipa começa a '
+                           'crescer em minutos.'),
+                          ('h2', 'O que é Godpact Academy?'),
+                          ('p',
+                           'Godpact Academy é um título original, não a adaptação de um anime ou '
+                           'manga licenciado, o que já o torna invulgar numa plataforma famosa '
+                           'pelas suas licenças. Entras numa academia mágica onde os estudantes '
+                           'forjam pactos com espíritos heroicos, seres poderosos reimaginados a '
+                           'partir dos deuses das mitologias do mundo. Zeus, Atena e Ishtar estão '
+                           'entre os nomes destacados no lançamento, e a coleção já passa dos 50 '
+                           'espíritos. O teu objetivo é colecioná-los, treiná-los, organizá-los '
+                           'numa equipa definitiva e deixar essa equipa vencer os desafios da '
+                           'academia.'),
+                          ('p',
+                           'O ambiente escolar importa mais do que parece. As histórias de escola '
+                           'dão ao RPG idle um ritmo natural: aulas, rivalidades, amizades e '
+                           'exames tornam-se motivos para voltar todos os dias, enquanto a '
+                           'mitologia dá a cada espírito novo uma história que o jogador já '
+                           'conhece a meio. Um deus do trovão e uma deusa da sabedoria não '
+                           'precisam de uma longa apresentação, por isso o jogo pode dedicar o '
+                           'tempo a construir a equipa. Se gostas de jogos grátis online com sabor '
+                           'mitológico, o nosso {game:mahjong-temple|Mahjong Temple} oferece um '
+                           'prazer parecido em forma de puzzle.'),
+                          ('h2', 'Como funciona o ciclo idle'),
+                          ('p',
+                           'Os RPG idle são feitos para vidas ocupadas, e Godpact Academy segue a '
+                           'fórmula comprovada. Os combates são automáticos: a tua equipa luta '
+                           'segundo a formação e a força que preparaste, por isso as tuas decisões '
+                           'reais acontecem antes do combate, ao escolher espíritos, melhorá-los e '
+                           'equilibrar papéis. Enquanto estás fora, os materiais continuam a '
+                           'acumular-se, por isso cada regresso traz progresso para gastar. Essa '
+                           'acumulação offline é o coração do género, transformando umas visitas '
+                           'curtas por dia em crescimento constante sem sessões longas.'),
+                          ('p',
+                           'A interação com as personagens acrescenta uma segunda camada. Os itens '
+                           'ganhos em combate podem ser oferecidos aos teus espíritos, e essas '
+                           'interações devolvem materiais de melhoria e podem até fazer novos '
+                           'espíritos juntarem-se a ti. A coleção não é só um ecrã de invocação: '
+                           'lutar, oferecer e criar laços alimentam a mesma progressão. Quem gosta '
+                           'de gestão e otimização tranquila, o mesmo prazer dos jogos tycoon como '
+                           '{game:capybara-tycoon|Capybara Tycoon}, reconhecerá o ciclo de '
+                           'imediato.'),
+                          ('h2', 'Um Ultra-Raro garantido em 10 invocações'),
+                          ('p',
+                           'A oferta de lançamento é generosa para um gacha. A CTW promete um '
+                           'espírito Ultra-Raro, ou UR, garantido dentro das tuas primeiras 10 '
+                           'invocações, por isso cada jogador novo começa com uma unidade '
+                           'realmente forte em vez de esperar que o acaso se porte bem. Essa '
+                           'garantia muda por completo as primeiras horas: a tua equipa tem uma '
+                           'estrela desde o primeiro dia, os primeiros combates ensinam a formar à '
+                           'volta dela, e a pergunta passa a ser como apoiá-la em vez de se um dia '
+                           'a vais conseguir.'),
+                          ('p',
+                           'Aqui cabe uma palavra de honestidade, porque o gratuito merece-a '
+                           'sempre. Existem compras opcionais, e como em todo o gacha, o sensato é '
+                           'aproveitar as invocações gratuitas, definir um limite pessoal se um '
+                           'dia se gastar, e lembrar que a progressão idle recompensa a paciência '
+                           'tanto como o pagamento. O UR garantido e os materiais offline permitem '
+                           'a um jogador gratuito construir uma equipa respeitável; pagar compra '
+                           'sobretudo velocidade e profundidade de coleção, não o direito de '
+                           'jogar.'),
+                          ('h2', 'Porque os RPG de navegador continuam a crescer'),
+                          ('p',
+                           'Godpact Academy é o jogo ao vivo número 48 do G123, com mais seis '
+                           'títulos em pré-registo, e esse número conta uma história maior. O jogo '
+                           'no navegador foi dado como morto muitas vezes, mas a tecnologia HTML5, '
+                           'o carregamento instantâneo e a ausência de instalação reconstruíram-no '
+                           'em silêncio. Um RPG de navegador elimina todas as barreiras entre a '
+                           'curiosidade e o jogo: sem conta de loja de aplicações, sem espaço de '
+                           'armazenamento, sem downloads de atualização, e a mesma gravação '
+                           'segue-te do telemóvel ao computador. A CTW, fundada em Tóquio em 2013, '
+                           'lançou o G123 em 2018 e reporta utilizadores pagantes em mais de 200 '
+                           'países.'),
+                          ('p',
+                           'Para o jogador, a vantagem prática é a liberdade. Podes experimentar '
+                           'um RPG completo na pausa do almoço, fechar o separador e voltar dias '
+                           'depois diante de uma pilha de materiais acumulados. Nenhum cliente de '
+                           '10 gigabytes te castiga por experimentar. É a mesma filosofia dos '
+                           'portais de jogos grátis online: o jogo deve ganhar o teu tempo sendo '
+                           'divertido no primeiro minuto, não prendendo-te depois de um longo '
+                           'download. Percorre os nossos {articles|últimos artigos de jogos} e '
+                           'verás esta tendência do jogo instantâneo voltar vezes sem conta '
+                           'durante 2026.'),
+                          ('h2', 'Quem deve experimentar Godpact Academy?'),
+                          ('p',
+                           'Três tipos de jogadores sentir-se-ão em casa. Primeiro, os fãs de '
+                           'mitologia que gostam de colecionar deuses e heróis de todas as '
+                           'culturas, do Olimpo grego às lendas egípcias e mesopotâmicas. Segundo, '
+                           'os jogadores idle e de gestão que adoram construir uma equipa, '
+                           'otimizar melhorias e voltar em sessões curtas e gratificantes. '
+                           'Terceiro, qualquer curioso por RPG estilo anime que nunca quis o '
+                           'download, o armazenamento e o registo que costumam vir antes. Se '
+                           'preferes combate ativo, um jogo como {game:monster-survivors|Monster '
+                           'Survivors} oferece o ritmo contrário.'),
+                          ('p',
+                           'Os estrategas também têm em que pensar. Combates automáticos não '
+                           'significa pensamento automático: a ordem de formação, o equilíbrio '
+                           'entre dano, defesa e apoio, e escolher que espírito merece os '
+                           'materiais escassos são decisões reais que decidem as fases difíceis. '
+                           'Os fãs de {game:tower-defense-kingdom|Tower Defense Kingdom} conhecem '
+                           'bem este prazer de ganhar pela preparação e não pelos reflexos. O tema '
+                           'da academia enquadra-o com acerto, porque cada derrota parece um exame '
+                           'que podes repetir com uma equipa melhor.'),
+                          ('h2', 'Conselhos para os teus primeiros dias na academia'),
+                          ('p',
+                           'Começa por reclamar o teu UR garantido dentro das primeiras 10 '
+                           'invocações e constrói à volta dele em vez de repartir os materiais por '
+                           'igual. Mantém uma equipa equilibrada com pelo menos um espírito sólido '
+                           'na linha da frente e um de apoio, porque equipas só de dano desmoronam '
+                           'nas fases avançadas. Entra pelo menos duas vezes por dia no início '
+                           'para os materiais idle nunca chegarem ao limite, e gasta os itens de '
+                           'interação nos espíritos que realmente alinhás. Por fim, resiste a '
+                           'melhorar cada recém-chegado: num RPG idle, uma equipa concentrada de '
+                           'cinco vence sempre uma coleção descuidada de vinte.'),
+                          ('h2', 'Perguntas frequentes'),
+                          ('p',
+                           'Godpact Academy é mesmo gratuito? Sim, gratuito com compras opcionais, '
+                           'e o lançamento garante um espírito Ultra-Raro em 10 invocações. '
+                           'Preciso de descarregar alguma coisa? Não, funciona no navegador no '
+                           'G123 sem download. Quantos espíritos há? Mais de 50 espíritos heroicos '
+                           'no lançamento, das mitologias do mundo, incluindo Zeus, Atena e '
+                           'Ishtar. O progresso continua offline? Sim, os materiais acumulam-se '
+                           'enquanto estás fora, é o coração do design idle. É baseado num anime? '
+                           'Não, a CTW apresenta-o como um título original.'),
+                          ('p',
+                           'Godpact Academy não substituirá um grande RPG de consola, e nem sequer '
+                           'tenta. Oferece outra coisa: um RPG de construção de equipas '
+                           'mitológicas que respeita o teu tempo, arranca em segundos e cresce '
+                           'enquanto vives a tua vida. Num dezembro cheio de downloads enormes e '
+                           'lançamentos caros, um jogo de navegador gratuito com UR garantido e '
+                           'cinquenta deuses para colecionar merece pelo menos um teste. E quando '
+                           'quiseres diversão instantânea sem nenhuma conta, lembra-te de que mais '
+                           'de 120 jogos grátis online te esperam aqui no GoPlayNova, com títulos '
+                           'novos adicionados sem parar.')]}}},
 {'date': '2026-12-24',
  'slug': 'dispatch-mobile-december-2026-free-episodes-season-2',
  'hero': 'dispatch-mobile-city-night-phone-photo.webp',
