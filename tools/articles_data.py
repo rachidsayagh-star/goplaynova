@@ -17,6 +17,945 @@
 # Arabic copy is Fusha (owner order). No invented statistics or fake news.
 ARTICLES = [
 {'date': '2026-12-25',
+ 'hero': 'persona-4-revival-rural-japan-fog-photo.webp',
+ 'hero_kind': 'real',
+ 'i18n': {'ar': {'body': [('p',
+                           'تجاوزت Persona 4 Revival مليوني قائمة أمنيات حول العالم، واختارت Atlus '
+                           'أسبوع عيد الميلاد للاحتفال بهذا الإنجاز بأسلوب مميز. ففي 23–24 ديسمبر '
+                           '2026، بحسب المنطقة الزمنية، شارك حساب Atlus West رسمة شكر جديدة من '
+                           'مصمم شخصيات السلسلة Shigenori Soejima تظهر فيها Margaret، مساعدة '
+                           'الغرفة المخملية، مع رسالة تهنئة بعيد الميلاد، كما أصدرت العرض الثاني '
+                           'Costume Change للنسخة المعاد صنعها. وبالنسبة إلى اللاعبين الذين '
+                           'يتابعون الألعاب المجانية أونلاين وألعاب تقمص الأدوار الكبيرة على '
+                           'المنصات معا، تُعد هذه من أوضح إشارات الطلب في موسم العطلات: فقد أقنعت '
+                           'نسخة معاد صنعها من لعبة تقمص أدوار يابانية محبوبة أكثر من مليوني شخص '
+                           'بالضغط على زر قائمة الأمنيات، قبل ثمانية أسابيع من الإصدار.'),
+                          ('h2', 'ما أعلنته Atlus هذا الأسبوع'),
+                          ('p',
+                           'الرقم الرئيسي بسيط: أكثر من مليوني تسجيل في قوائم الأمنيات حول العالم '
+                           'للعبة Persona 4 Revival. ولم تنشر Atlus توزيعا بحسب المنصة أو المنطقة، '
+                           'فلا يعرف أحد خارج الشركة كيف يتقسم المجموع بين PlayStation 5 وXbox '
+                           'Series X|S وSteam ومتجر Microsoft. أما ما نشرته فهو الاحتفال نفسه: '
+                           'رسمة Margaret الجديدة من Soejima وعرض جديد، بعد أسبوع واحد بالضبط من '
+                           'عرض الأزياء الأول. وهذا الإيقاع الأسبوعي مهم، فبدلا من إعلان ضخم واحد، '
+                           'تقدم Atlus للمعجبين جرعات متتالية من المشاهد خلال العطلات، وتبقي '
+                           'النسخة المعاد صنعها أمام اللاعبين مع اقتراب إصدار فبراير.'),
+                          ('p',
+                           'Persona 4 Revival نسخة معاد صنعها بالكامل من Persona 4، لعبة تقمص '
+                           'الأدوار والغموض التي تدور في بلدة Inaba اليابانية الريفية، حيث يستكشف '
+                           'فريق من الطلاب، فريق التحقيق، عالما غريبا داخل أجهزة التلفاز بينما '
+                           'تتكشف جريمة قتل غامضة في بلدتهم الهادئة. وهذا التباين بين الحياة '
+                           'المدرسية اليومية وشوارع البلدة الصغيرة الضبابية وزنزانات عالم التلفاز '
+                           'السريالية هو بالضبط سبب بقاء اللعبة محبوبة، وسبب جذب نسختها الحديثة '
+                           'للانتباه حتما. ويثبت مجموع قوائم الأمنيات الآن أن هذا الانتباه حقيقي '
+                           'وقابل للقياس وعالمي.'),
+                          ('h2',
+                           'عرض Costume Change Vol. 2: Rise وTeddie وKanji وNaoto في المعركة'),
+                          ('p',
+                           'يضع العرض الجديد Costume Change Vol. 2 النصف الآخر من فريق التحقيق في '
+                           'الواجهة: Rise Kujikawa وTeddie وKanji Tatsumi وNaoto Shirogane، وهم '
+                           'يقاتلون داخل عالم التلفاز بأزياء بديلة. وتشير التغطيات إلى تفاصيل مثل '
+                           'عصابة رأس Teddie الملتوية، وKanji وهو يستعد للكمة بملابس يابانية '
+                           'تقليدية كحلية، وNaoto بسترة بنية محمرة وبنطال مربعات. وكما في الجزء '
+                           'الأول قبل أسبوع، هذا عرض للأزياء لا شرح للأنظمة: تعرض Atlus الأزياء '
+                           'وهي تتحرك خلال معارك تعتمد على الأدوار، لكنها لم تقل بعد كيف يحصل '
+                           'اللاعب على كل زي.'),
+                          ('p',
+                           'وهذا السؤال بلا جواب يستحق التذكر قبل الطلب المسبق. فبعض الأزياء في '
+                           'ألعاب Atlus الحديثة داخل اللعبة الأساسية، وبعضها يأتي عبر النسخ '
+                           'الفاخرة أو المحتوى القابل للتنزيل، وإعلان هذا الأسبوع لا يفصل بين '
+                           'الأمرين. يؤكد العرض أن أزياء معركة بديلة موجودة وتبدو رائعة أثناء '
+                           'الحركة، لكنه لا يؤكد أن كل زي معروض مجاني لكل مشتر. وسنحدث تغطيتنا '
+                           'عندما تنشر Atlus تفاصيل الفتح، وحتى ذلك الحين فالملخص الصادق هو: '
+                           'الأزياء مؤكدة، والشروط ستعلن لاحقا.'),
+                          ('h2', 'لماذا يهم مليونَا قائمة أمنيات، ومتى تحقق الرقم فعلا'),
+                          ('p',
+                           'إليك التفصيل الذي فات كثيرا من العناوين: لم يتحقق رقم المليونين فجأة '
+                           'هذا الأسبوع. فقد سبق أن ذكرت Sega Sammy، الشركة الأم لـAtlus، في عرض '
+                           'نتائجها المالية في 6 نوفمبر 2026 أن تسجيلات قوائم الأمنيات تجاوزت '
+                           'مليونين، بمقارنة قيست قبل 18 أسبوعا من الإصدار، أي في منتصف أكتوبر '
+                           'تقريبا، قبل نحو أربعة أشهر من الإطلاق. وفي العرض نفسه قارنت Sega Sammy '
+                           'لعبة Persona 4 Revival بلعبتي Persona 3 Reload وMetaphor: ReFantazio '
+                           'في المرحلة نفسها قبل إصدارهما، وكانت النسخة المعاد صنعها متقدمة عليهما '
+                           'معا. كما أشارت الشركة إلى أن نسبة عالية ممن أضافوها إلى قوائمهم اشتروا '
+                           'عدة ألعاب من السلسلة.'),
+                          ('p',
+                           'هذا السياق يجعل الإنجاز أقوى لا أضعف. فقد كانت Persona 3 Reload نجاحا '
+                           'كبيرا لنسخة معاد صنعها لدى Atlus، وكانت Metaphor: ReFantazio لعبة تقمص '
+                           'أدوار جديدة رئيسية، لذا فإن التقدم عليهما معا في مرحلة ما قبل الإصدار '
+                           'نفسها إشارة تجارية جدية. ويخبرنا أيضا أن الجمهور ليس مجرد قادمين جدد '
+                           'فضوليين: فكثير من قوائم الأمنيات من معجبين ملتزمين بالسلسلة يشترون '
+                           'لعبة بعد أخرى. وبالنسبة إلى ناشر يخطط لإنفاق التسويق وتسعير النسخ '
+                           'ومحتوى ما بعد الإصدار، فإن هذا الطلب الوفي القابل للقياس قبل ثمانية '
+                           'أسابيع هو بالضبط ما يريد رؤيته.'),
+                          ('h2', 'تاريخ إصدار Persona 4 Revival والمنصات وGame Pass'),
+                          ('p',
+                           'تصدر Persona 4 Revival في 18 فبراير 2027 على PlayStation 5 وXbox '
+                           'Series X|S والحاسوب عبر Steam ومتجر Microsoft، وستكون متاحة عبر Xbox '
+                           'Game Pass من اليوم الأول. أما لاعبو Nintendo Switch 2 فينتظرون أكثر: '
+                           'تصل نسختهم في 20 مايو 2027، بعد ثلاثة عشر أسبوعا من الإصدار الأول. وقد '
+                           'كان الطريق طويلا: كشفت Atlus عن النسخة المعاد صنعها في Xbox Games '
+                           'Showcase في 8 يونيو 2025، وفتحت قوائم الأمنيات على PlayStation 5 '
+                           'وSteam في 17 يوليو 2025 منضمة إلى Xbox، وأعلن تاريخ فبراير في Xbox '
+                           'Games Showcase في 7 يونيو 2026، وأكد Nintendo Direct نسخة Switch 2 في '
+                           '9 سبتمبر 2026.'),
+                          ('p',
+                           'يستحق إصدار اليوم الأول على Game Pass اهتماما خاصا، فهو يعني أن '
+                           'المشتركين يستطيعون بدء التحقيق في Inaba دون دفع الثمن الكامل مقدما، '
+                           'وهو ما يوسع عادة جمهور الأسبوع الأول كثيرا. ومع أكثر من مليوني قائمة '
+                           'أمنيات، تدير Atlus استراتيجية من مسارين: المعجبون الملتزمون يطلبون '
+                           'النسخ مسبقا، واللاعبون الفضوليون يجربون النسخة عبر اشتراكهم. وإذا حصلت '
+                           'اللعبة على تقييمات جيدة، فقد يتحول مسار التجربة إلى مشتريات كاملة '
+                           'ومحتوى إضافي وولاء طويل للسلسلة، وهي العجلة نفسها التي دفعت سلسلة '
+                           'Persona لسنوات.'),
+                          ('h2', 'النسخ والأسعار: Standard وDigital Deluxe وDigital Premium'),
+                          ('p',
+                           'الطلبات المسبقة مفتوحة في ثلاث نسخ رقمية، بأسعار متجر PlayStation '
+                           'الأمريكي المبلغ عنها هذا الأسبوع كما يلي. نسخة Standard بسعر 69.99 '
+                           'دولارا للعبة الأساسية. ونسخة Digital Deluxe بسعر 84.99 دولارا وتضيف '
+                           'مجموعات Persona من Persona 3 Reload وPersona 5 Royal. ونسخة Digital '
+                           'Premium بسعر 99.99 دولارا وتضيف محتوى Deluxe وVelvet Outfit Set وزي '
+                           'S.E.E.S. وأزياء Phantom Thieves ومجموعتي موسيقى خلفية. ويشمل كل طلب '
+                           'مسبق على PlayStation أيضا مجموعة P3R & P5R Extra BGM، بثلاثة مقاطع من '
+                           'كل لعبة، للطلبات حتى 11:59 مساء 17 فبراير 2027، ليلة ما قبل الإصدار. '
+                           'وقد تختلف الأسعار بحسب المنطقة والمتجر، فتحقق من متجرك قبل الشراء.'),
+                          ('p',
+                           'لاحظ كيف ترتبط النسخ بعروض الأزياء هذا الأسبوع: فالأزياء والموسيقى من '
+                           'عبر سلسلة Persona هي العملة الفاخرة هنا. إذا أردت قصة Inaba فقط، فنسخة '
+                           'Standard، أو Game Pass، هي الطريق المعقول. وإذا كنت من المعجبين الذين '
+                           'يلبسون فريق التحقيق بشكل مختلف في كل زنزانة ويجمعون كل موسيقى تصويرية، '
+                           'فنسخة Premium صنعت لك بوضوح. وفي الحالتين، يوحي مليونَا قائمة أمنيات '
+                           'بأن لاعبين كثيرين اتخذوا هذا القرار في أذهانهم بالفعل.'),
+                          ('h2', 'ما لا تثبته قوائم الأمنيات'),
+                          ('p',
+                           'قائمة الأمنيات نية، لا عملية شراء ولا طلب مسبق. فالضغط على الزر لا '
+                           'يكلف شيئا، وبعض اللاعبين يضيفون اللعبة في عدة متاجر، ولم تكشف Atlus كم '
+                           'قائمة تحولت إلى طلبات مسبقة مدفوعة. لذا فالقراءة الصادقة لأخبار هذا '
+                           'الأسبوع دقيقة: الطلب كبير ووفي ومتقدم على نجاحين حديثين لـAtlus في '
+                           'المرحلة نفسها، لكن الحكم النهائي يأتي مع التقييمات ومبيعات الأسبوع '
+                           'الأول في فبراير 2027. وما نستطيع قوله اليوم هو أن Persona 4 Revival '
+                           'تدخل موسم الإصدار بوصفها من أكثر ألعاب تقمص الأدوار طلبا في مطلع 2027، '
+                           'وإيقاع عروض Atlus الأسبوعي يبقيها كذلك.'),
+                          ('h2', 'بينما تنتظر Inaba: ألعاب مجانية أونلاين العبها الآن'),
+                          ('p',
+                           'ما زال فبراير على بعد أسابيع، لكن المكونات التي تجعل Persona مميزة، '
+                           'التحقيق والاستراتيجية والبطاقات وفريق يزداد قوة معا، تنتظرك في متصفحك '
+                           'بالفعل. ابدأ بأجواء الغموض في {game:escape-room-mysteries|Escape Room '
+                           'Mysteries}، واختبر عقلك التكتيكي في {game:chess-kingdom-masters|Chess '
+                           'Kingdom Masters}، وابن مملكة في {game:crystal-kingdoms|Crystal '
+                           'Kingdoms}، أو ابحث عن الأدلة في {game:hidden-treasure|Hidden '
+                           'Treasure}. كلها ألعاب مجانية أونلاين بلا تحميل وبلا حساب، تلعب في ثوان '
+                           'على الهاتف أو الحاسوب، ويواصل {articles|قسم المقالات} لدينا تتبع أكبر '
+                           'اتجاهات الألعاب كل يوم حتى عودة فريق التحقيق.'),
+                          ('h2', 'الأسئلة الشائعة عن Persona 4 Revival'),
+                          ('p',
+                           'متى تصدر Persona 4 Revival؟ تصدر في 18 فبراير 2027 على PlayStation 5 '
+                           'وXbox Series X|S والحاسوب عبر Steam ومتجر Microsoft، مع إتاحة Xbox '
+                           'Game Pass من اليوم الأول. وتتبعها نسخة Nintendo Switch 2 في 20 مايو '
+                           '2027.'),
+                          ('p',
+                           'كم قائمة أمنيات لدى Persona 4 Revival؟ أكدت Atlus هذا الأسبوع أن '
+                           'تسجيلات قوائم الأمنيات تجاوزت مليونين حول العالم. وكانت Sega Sammy قد '
+                           'ذكرت الإنجاز نفسه في 6 نوفمبر 2026، مقاسا قبل نحو 18 أسبوعا من '
+                           'الإصدار، متقدما على Persona 3 Reload وMetaphor: ReFantazio في المرحلة '
+                           'نفسها.'),
+                          ('p',
+                           'ما محتوى عرض Costume Change Vol. 2؟ يعرض Rise وTeddie وKanji وNaoto '
+                           'وهم يقاتلون بأزياء بديلة داخل عالم التلفاز، بعد أسبوع من الجزء الأول. '
+                           'ولم تعلن Atlus بعد كيف يفتح كل زي.'),
+                          ('p',
+                           'كم ثمن Persona 4 Revival؟ أسعار متجر PlayStation الأمريكي المبلغ عنها '
+                           'هي 69.99 دولارا لنسخة Standard و84.99 دولارا لنسخة Digital Deluxe '
+                           'و99.99 دولارا لنسخة Digital Premium، مع مكافأة موسيقى للطلب المسبق حتى '
+                           '17 فبراير 2027. ويستطيع مشتركو Game Pass اللعب من اليوم الأول ضمن '
+                           'اشتراكهم.')],
+                 'excerpt': 'تجاوزت Persona 4 Revival مليوني قائمة أمنيات حول العالم، وأكدت Atlus '
+                            'ذلك هذا الأسبوع برسمة جديدة لشخصية Margaret من Shigenori Soejima وعرض '
+                            'Costume Change Vol. 2. إليك تواريخ الإصدار والمنصات وخطط Game Pass '
+                            'وأسعار النسخ.',
+                 'seo_desc': 'تجاوزت Persona 4 Revival مليوني قائمة أمنيات قبل إصدارها في 18 '
+                             'فبراير 2027 على PS5 وXbox والحاسوب وGame Pass، وSwitch 2 في 20 مايو. '
+                             'عرض الأزياء والأسعار وألعاب مجانية أونلاين بروح ألعاب تقمص الأدوار.',
+                 'seo_title': 'Persona 4 Revival: مليونَا قائمة أمنيات وتاريخ الإصدار والنسخ | '
+                              'أخبار ألعاب مجانية أونلاين',
+                 'title': 'Persona 4 Revival تتجاوز مليوني قائمة أمنيات: عرض الأزياء الجديد وتاريخ '
+                          'الإصدار والنسخ'},
+          'en': {'body': [('p',
+                           'Persona 4 Revival has passed 2 million wishlists worldwide, and Atlus '
+                           'chose Christmas week to celebrate the milestone in style. On 23–24 '
+                           'December 2026, depending on your time zone, Atlus West shared a '
+                           'brand-new thank-you illustration by series character designer '
+                           'Shigenori Soejima, showing Velvet Room attendant Margaret with a Merry '
+                           'Christmas message, and released the second Costume Change trailer for '
+                           'the remake. For players who follow free online games and big console '
+                           'RPGs alike, this is one of the clearest demand signals of the holiday '
+                           'season: a remake of a beloved Japanese role-playing game has already '
+                           'convinced more than two million people to press the wishlist button, '
+                           'eight weeks before launch.'),
+                          ('h2', 'What Atlus announced this week'),
+                          ('p',
+                           'The headline number is simple: more than 2 million wishlist '
+                           'registrations worldwide for Persona 4 Revival. Atlus did not publish a '
+                           'breakdown by platform or region, so nobody outside the company knows '
+                           'how the total splits between PlayStation 5, Xbox Series X|S, Steam and '
+                           'the Microsoft Store. What Atlus did publish is the celebration itself: '
+                           'Soejima’s new Margaret illustration and a fresh trailer, arriving '
+                           'exactly one week after the first costume video. That weekly rhythm '
+                           'matters. Instead of one giant announcement, Atlus is feeding fans a '
+                           'steady drip of footage through the holidays, keeping the remake in '
+                           'front of players while the February launch approaches.'),
+                          ('p',
+                           'Persona 4 Revival is a full remake of Persona 4, the mystery RPG set '
+                           'in the rural Japanese town of Inaba, where a group of students — the '
+                           'Investigation Team — explore a strange world inside televisions while '
+                           'a murder mystery unfolds in their quiet hometown. That contrast '
+                           'between everyday school life, foggy small-town streets and surreal '
+                           'TV-world dungeons is exactly why the game is still loved, and why a '
+                           'modern remake was always going to attract attention. The wishlist '
+                           'total now proves that the attention is real, measurable and global.'),
+                          ('h2', 'Costume Change Vol. 2: Rise, Teddie, Kanji and Naoto in battle'),
+                          ('p',
+                           'The new trailer, Costume Change Vol. 2, puts the other half of the '
+                           'Investigation Team in the spotlight: Rise Kujikawa, Teddie, Kanji '
+                           'Tatsumi and Naoto Shirogane, fighting inside the TV World in alternate '
+                           'outfits. Coverage of the trailer notes details such as Teddie’s '
+                           'twisted headband, Kanji winding up for a punch in navy traditional '
+                           'Japanese clothing, and Naoto pairing a reddish-brown jacket with '
+                           'checked trousers. Like Vol. 1 the week before, this is a lookbook '
+                           'rather than a systems explainer: Atlus shows the costumes in motion '
+                           'during turn-based battles, but has not yet said how each outfit is '
+                           'obtained.'),
+                          ('p',
+                           'That unanswered question is worth remembering before pre-ordering. '
+                           'Some costumes in modern Atlus games are included in the base game, '
+                           'others arrive through deluxe editions or downloadable content, and '
+                           'this week’s announcement does not separate the two. The trailer '
+                           'confirms that alternate battle outfits exist and look great in motion; '
+                           'it does not confirm that every outfit shown is free for every buyer. '
+                           'We will update our coverage when Atlus publishes the unlock details, '
+                           'and until then the honest summary is: costumes confirmed, conditions '
+                           'to be announced.'),
+                          ('h2',
+                           'Why 2 million wishlists matter — and when the number was really '
+                           'reached'),
+                          ('p',
+                           'Here is the detail many headlines missed: the 2 million mark was not '
+                           'reached overnight this week. Sega Sammy, Atlus’s parent company, had '
+                           'already reported in its financial results presentation on 6 November '
+                           '2026 that wishlist registrations exceeded 2 million, using a '
+                           'comparison measured 18 weeks before release — which places the '
+                           'measurement in mid-October, roughly four months before launch. In that '
+                           'same presentation, Sega Sammy compared Persona 4 Revival with Persona '
+                           '3 Reload and Metaphor: ReFantazio at the same point before their '
+                           'releases, and the remake was ahead of both. The company also noted '
+                           'that a high proportion of the people who wishlisted it have bought '
+                           'multiple games in the series.'),
+                          ('p',
+                           'That context makes the milestone stronger, not weaker. Persona 3 '
+                           'Reload was a major remake success for Atlus, and Metaphor: ReFantazio '
+                           'was a flagship new role-playing game, so tracking ahead of both at the '
+                           'same pre-launch stage is a serious commercial signal. It also tells us '
+                           'the audience is not only curious newcomers: many wishlists come from '
+                           'committed series fans who buy game after game. For a publisher '
+                           'planning marketing spend, edition pricing and post-launch content, '
+                           'that kind of loyal, measurable demand eight weeks out is exactly what '
+                           'it wants to see.'),
+                          ('h2', 'Persona 4 Revival release date, platforms and Game Pass'),
+                          ('p',
+                           'Persona 4 Revival launches on 18 February 2027 for PlayStation 5, Xbox '
+                           'Series X|S and PC through Steam and the Microsoft Store, and it will '
+                           'be available through Xbox Game Pass on day one. Nintendo Switch 2 '
+                           'players wait longer: their version arrives on 20 May 2027, thirteen '
+                           'weeks after the first launch. The road here has been long — Atlus '
+                           'revealed the remake at the Xbox Games Showcase on 8 June 2025, '
+                           'wishlists opened on PlayStation 5 and Steam on 17 July 2025 joining '
+                           'Xbox, the February date was announced at the Xbox Games Showcase on 7 '
+                           'June 2026, and a Nintendo Direct confirmed the Switch 2 version on 9 '
+                           'September 2026.'),
+                          ('p',
+                           'The Game Pass day-one launch deserves special attention. It means '
+                           'subscribers can start the investigation in Inaba without paying the '
+                           'full price upfront, which usually widens a game’s first-week audience '
+                           'dramatically. Combined with more than 2 million wishlists, Atlus is '
+                           'running a two-track strategy: committed fans pre-order editions, while '
+                           'curious players sample the remake through their subscription. If the '
+                           'game reviews well, that sampling track can convert into full '
+                           'purchases, downloadable content and long-term series loyalty — the '
+                           'same flywheel that has powered the Persona franchise for years.'),
+                          ('h2',
+                           'Editions and prices: Standard, Digital Deluxe and Digital Premium'),
+                          ('p',
+                           'Pre-orders are open in three digital editions, with US PlayStation '
+                           'Store pricing reported this week as follows. The Standard edition '
+                           'costs $69.99 for the base game. The Digital Deluxe edition costs '
+                           '$84.99 and adds Persona sets from Persona 3 Reload and Persona 5 '
+                           'Royal. The Digital Premium edition costs $99.99 and adds the Deluxe '
+                           'content plus the Velvet Outfit Set, S.E.E.S. uniforms, Phantom Thieves '
+                           'costumes and two background music sets. Every PlayStation pre-order '
+                           'also includes the P3R & P5R Extra BGM Set, with three tracks from each '
+                           'game, for orders placed by 11:59 PM on 17 February 2027, the night '
+                           'before launch. Prices can differ by region and store, so check your '
+                           'own storefront before buying.'),
+                          ('p',
+                           'Notice how the editions connect back to this week’s costume trailers: '
+                           'outfits and music from across the Persona series are the premium '
+                           'currency here. If you only want the story of Inaba, the Standard '
+                           'edition — or Game Pass — is the sensible route. If you are the kind of '
+                           'fan who dresses the Investigation Team differently for every dungeon '
+                           'and collects every soundtrack, the Premium edition is clearly built '
+                           'for you. Either way, the 2 million wishlists suggest plenty of players '
+                           'have already made that decision in their heads.'),
+                          ('h2', 'What wishlists do not prove'),
+                          ('p',
+                           'A wishlist is intent, not a sale and not a pre-order. It costs nothing '
+                           'to press the button, some players wishlist on several stores, and '
+                           'Atlus has not revealed how many wishlists have converted into paid '
+                           'pre-orders. The honest reading of this week’s news is therefore '
+                           'precise: demand is large, loyal and ahead of two recent Atlus '
+                           'successes at the same stage — but the final verdict arrives with '
+                           'reviews and first-week sales in February 2027. What we can say today '
+                           'is that Persona 4 Revival enters launch season as one of the most '
+                           'wanted RPGs of early 2027, and Atlus’s weekly trailer rhythm is '
+                           'keeping it that way.'),
+                          ('h2', 'While you wait for Inaba: free online games to play now'),
+                          ('p',
+                           'February is still weeks away, but the ingredients that make Persona '
+                           'special — investigation, strategy, cards and a team that grows '
+                           'stronger together — are already waiting in your browser. Start with '
+                           'the mystery mood of {game:escape-room-mysteries|Escape Room '
+                           'Mysteries}, test your tactical brain in '
+                           '{game:chess-kingdom-masters|Chess Kingdom Masters}, build a kingdom in '
+                           '{game:crystal-kingdoms|Crystal Kingdoms}, or hunt for clues in '
+                           '{game:hidden-treasure|Hidden Treasure}. All of them are free online '
+                           'games with no download and no account, playable in seconds on phone or '
+                           'computer, and our {articles|articles section} keeps tracking the '
+                           'biggest gaming trends every day until the Investigation Team returns.'),
+                          ('h2', 'Frequently asked questions about Persona 4 Revival'),
+                          ('p',
+                           'When does Persona 4 Revival launch? It launches on 18 February 2027 '
+                           'for PlayStation 5, Xbox Series X|S and PC via Steam and the Microsoft '
+                           'Store, with day-one Xbox Game Pass access. The Nintendo Switch 2 '
+                           'version follows on 20 May 2027.'),
+                          ('p',
+                           'How many wishlists does Persona 4 Revival have? Atlus confirmed this '
+                           'week that wishlist registrations have passed 2 million worldwide. Sega '
+                           'Sammy had already reported the same milestone on 6 November 2026, '
+                           'measured about 18 weeks before release, ahead of Persona 3 Reload and '
+                           'Metaphor: ReFantazio at the same stage.'),
+                          ('p',
+                           'What is in the Costume Change Vol. 2 trailer? It shows Rise, Teddie, '
+                           'Kanji and Naoto fighting in alternate outfits inside the TV World, one '
+                           'week after Vol. 1. Atlus has not yet announced how each costume is '
+                           'unlocked.'),
+                          ('p',
+                           'How much does Persona 4 Revival cost? Reported US PlayStation Store '
+                           'prices are $69.99 for Standard, $84.99 for Digital Deluxe and $99.99 '
+                           'for Digital Premium, with a pre-order music bonus until 17 February '
+                           '2027. Game Pass subscribers can play from day one as part of their '
+                           'subscription.')],
+                 'excerpt': 'Persona 4 Revival has passed 2 million wishlists worldwide, Atlus '
+                            'confirmed this week with new Margaret art by Shigenori Soejima and '
+                            'the Costume Change Vol. 2 trailer. Here are the release dates, '
+                            'platforms, Game Pass plans and edition prices.',
+                 'seo_desc': 'Persona 4 Revival passes 2 million wishlists ahead of its 18 '
+                             'February 2027 launch on PS5, Xbox, PC and Game Pass, with Switch 2 '
+                             'on 20 May. Costume trailer, prices and free online RPG-style games '
+                             'inside.',
+                 'seo_title': 'Persona 4 Revival 2 Million Wishlists, Release Date & Editions | '
+                              'Free Online Games News',
+                 'title': 'Persona 4 Revival Passes 2 Million Wishlists: New Costume Trailer, '
+                          'Release Date and Editions Explained'},
+          'es': {'body': [('p',
+                           'Persona 4 Revival ha superado los 2 millones de wishlists en todo el '
+                           'mundo, y Atlus eligió la semana de Navidad para celebrar el hito con '
+                           'estilo. El 23–24 de diciembre de 2026, según tu zona horaria, Atlus '
+                           'West compartió una nueva ilustración de agradecimiento del diseñador '
+                           'de personajes de la serie, Shigenori Soejima, con Margaret, la '
+                           'asistente de la Velvet Room, y un mensaje de feliz Navidad, y publicó '
+                           'el segundo tráiler Costume Change del remake. Para los jugadores que '
+                           'siguen tanto los juegos gratis online como los grandes RPG de consola, '
+                           'es una de las señales de demanda más claras de las fiestas: un remake '
+                           'de un querido RPG japonés ya ha convencido a más de dos millones de '
+                           'personas de pulsar el botón de wishlist, ocho semanas antes del '
+                           'lanzamiento.'),
+                          ('h2', 'Lo que Atlus anunció esta semana'),
+                          ('p',
+                           'La cifra principal es sencilla: más de 2 millones de registros en '
+                           'wishlists en todo el mundo para Persona 4 Revival. Atlus no publicó un '
+                           'desglose por plataforma o región, así que nadie fuera de la empresa '
+                           'sabe cómo se reparte el total entre PlayStation 5, Xbox Series X|S, '
+                           'Steam y Microsoft Store. Lo que Atlus sí publicó es la celebración: la '
+                           'nueva ilustración de Margaret de Soejima y un tráiler nuevo, '
+                           'exactamente una semana después del primer vídeo de trajes. Ese ritmo '
+                           'semanal importa: en lugar de un único anuncio gigante, Atlus alimenta '
+                           'a los fans con imágenes durante las fiestas y mantiene el remake ante '
+                           'los jugadores mientras se acerca el lanzamiento de febrero.'),
+                          ('p',
+                           'Persona 4 Revival es un remake completo de Persona 4, el RPG de '
+                           'misterio ambientado en la localidad rural japonesa de Inaba, donde un '
+                           'grupo de estudiantes —el Investigation Team— explora un mundo extraño '
+                           'dentro de los televisores mientras un asesinato misterioso se '
+                           'desarrolla en su tranquila ciudad. Ese contraste entre la vida escolar '
+                           'cotidiana, las calles brumosas de pueblo pequeño y las mazmorras '
+                           'surrealistas del mundo de la TV es exactamente por qué el juego sigue '
+                           'siendo querido, y por qué un remake moderno iba a atraer atención sí o '
+                           'sí. El total de wishlists demuestra ahora que esa atención es real, '
+                           'medible y global.'),
+                          ('h2', 'Costume Change Vol. 2: Rise, Teddie, Kanji y Naoto en combate'),
+                          ('p',
+                           'El nuevo tráiler, Costume Change Vol. 2, pone en primer plano a la '
+                           'otra mitad del Investigation Team: Rise Kujikawa, Teddie, Kanji '
+                           'Tatsumi y Naoto Shirogane, luchando dentro del mundo de la TV con '
+                           'trajes alternativos. La cobertura destaca detalles como la cinta '
+                           'retorcida de Teddie, Kanji preparando un puñetazo con ropa tradicional '
+                           'japonesa azul marino, y Naoto combinando una chaqueta marrón rojiza '
+                           'con pantalón de cuadros. Como el Vol. 1 de la semana anterior, es un '
+                           'escaparate más que una explicación de sistemas: Atlus muestra los '
+                           'trajes en movimiento durante combates por turnos, pero aún no ha dicho '
+                           'cómo se obtiene cada traje.'),
+                          ('p',
+                           'Esa pregunta sin respuesta conviene recordarla antes de reservar. '
+                           'Algunos trajes en los juegos modernos de Atlus están en el juego base, '
+                           'otros llegan mediante ediciones deluxe o contenido descargable, y el '
+                           'anuncio de esta semana no separa ambas cosas. El tráiler confirma que '
+                           'existen trajes de combate alternativos y que se ven geniales en '
+                           'movimiento; no confirma que cada traje mostrado sea gratis para cada '
+                           'comprador. Actualizaremos nuestra cobertura cuando Atlus publique los '
+                           'detalles de desbloqueo; hasta entonces, el resumen honesto es: trajes '
+                           'confirmados, condiciones por anunciar.'),
+                          ('h2',
+                           'Por qué importan 2 millones de wishlists, y cuándo se alcanzó '
+                           'realmente la cifra'),
+                          ('p',
+                           'Aquí está el detalle que muchos titulares pasaron por alto: la marca '
+                           'de 2 millones no se alcanzó de la noche a la mañana esta semana. Sega '
+                           'Sammy, la empresa matriz de Atlus, ya había informado en su '
+                           'presentación de resultados del 6 de noviembre de 2026 de que los '
+                           'registros en wishlists superaban los 2 millones, con una comparación '
+                           'medida 18 semanas antes del lanzamiento, es decir, a mediados de '
+                           'octubre, unos cuatro meses antes. En esa misma presentación, Sega '
+                           'Sammy comparó Persona 4 Revival con Persona 3 Reload y Metaphor: '
+                           'ReFantazio en el mismo punto antes de sus lanzamientos, y el remake '
+                           'iba por delante de ambos. La empresa también señaló que una alta '
+                           'proporción de quienes lo añadieron a su wishlist han comprado varios '
+                           'juegos de la serie.'),
+                          ('p',
+                           'Ese contexto hace el hito más fuerte, no más débil. Persona 3 Reload '
+                           'fue un gran éxito de remake para Atlus, y Metaphor: ReFantazio un '
+                           'nuevo RPG insignia, así que ir por delante de ambos en la misma etapa '
+                           'previa al lanzamiento es una señal comercial seria. También nos dice '
+                           'que el público no son solo recién llegados curiosos: muchas wishlists '
+                           'vienen de fans fieles de la serie que compran juego tras juego. Para '
+                           'un editor que planifica marketing, precios de ediciones y contenido '
+                           'posterior, una demanda tan fiel y medible a ocho semanas es '
+                           'exactamente lo que quiere ver.'),
+                          ('h2',
+                           'Fecha de lanzamiento, plataformas y Game Pass de Persona 4 Revival'),
+                          ('p',
+                           'Persona 4 Revival se lanza el 18 de febrero de 2027 para PlayStation '
+                           '5, Xbox Series X|S y PC mediante Steam y Microsoft Store, y estará '
+                           'disponible en Xbox Game Pass desde el primer día. Los jugadores de '
+                           'Nintendo Switch 2 esperarán más: su versión llega el 20 de mayo de '
+                           '2027, trece semanas después del primer lanzamiento. El camino ha sido '
+                           'largo: Atlus reveló el remake en el Xbox Games Showcase del 8 de junio '
+                           'de 2025, las wishlists se abrieron en PlayStation 5 y Steam el 17 de '
+                           'julio de 2025 uniéndose a Xbox, la fecha de febrero se anunció en el '
+                           'Xbox Games Showcase del 7 de junio de 2026, y un Nintendo Direct '
+                           'confirmó la versión de Switch 2 el 9 de septiembre de 2026.'),
+                          ('p',
+                           'El lanzamiento día uno en Game Pass merece atención especial: los '
+                           'suscriptores podrán empezar la investigación en Inaba sin pagar el '
+                           'precio completo por adelantado, lo que suele ampliar enormemente el '
+                           'público de la primera semana. Combinado con más de 2 millones de '
+                           'wishlists, Atlus lleva una estrategia de dos vías: los fans fieles '
+                           'reservan ediciones, mientras los curiosos prueban el remake con su '
+                           'suscripción. Si el juego recibe buenas notas, esa vía de prueba puede '
+                           'convertirse en compras completas, contenido descargable y fidelidad '
+                           'duradera a la serie, la misma rueda que ha impulsado la franquicia '
+                           'Persona durante años.'),
+                          ('h2', 'Ediciones y precios: Standard, Digital Deluxe y Digital Premium'),
+                          ('p',
+                           'Las reservas están abiertas en tres ediciones digitales, con los '
+                           'precios de la PlayStation Store de EE. UU. informados esta semana. La '
+                           'edición Standard cuesta 69,99 $ por el juego base. La Digital Deluxe '
+                           'cuesta 84,99 $ y añade conjuntos Persona de Persona 3 Reload y Persona '
+                           '5 Royal. La Digital Premium cuesta 99,99 $ y añade el contenido '
+                           'Deluxe, el Velvet Outfit Set, uniformes S.E.E.S., trajes de los '
+                           'Phantom Thieves y dos conjuntos de música de fondo. Cada reserva de '
+                           'PlayStation incluye también el P3R & P5R Extra BGM Set, con tres temas '
+                           'de cada juego, para pedidos hasta las 23:59 del 17 de febrero de 2027, '
+                           'la noche antes del lanzamiento. Los precios pueden variar por región y '
+                           'tienda, así que comprueba la tuya antes de comprar.'),
+                          ('p',
+                           'Observa cómo las ediciones conectan con los tráileres de trajes de '
+                           'esta semana: los trajes y la música de toda la serie Persona son aquí '
+                           'la moneda premium. Si solo quieres la historia de Inaba, la edición '
+                           'Standard —o Game Pass— es la vía sensata. Si eres de los fans que '
+                           'visten al Investigation Team de forma distinta en cada mazmorra y '
+                           'coleccionan cada banda sonora, la edición Premium está claramente '
+                           'hecha para ti. En cualquier caso, los 2 millones de wishlists sugieren '
+                           'que muchos jugadores ya han tomado esa decisión en su cabeza.'),
+                          ('h2', 'Lo que las wishlists no demuestran'),
+                          ('p',
+                           'Una wishlist es intención, no una venta ni una reserva. Pulsar el '
+                           'botón no cuesta nada, algunos jugadores añaden el juego en varias '
+                           'tiendas, y Atlus no ha revelado cuántas wishlists se han convertido en '
+                           'reservas pagadas. La lectura honesta de la noticia de esta semana es, '
+                           'por tanto, precisa: la demanda es grande, fiel y va por delante de dos '
+                           'éxitos recientes de Atlus en la misma etapa, pero el veredicto final '
+                           'llegará con las reseñas y las ventas de la primera semana en febrero '
+                           'de 2027. Lo que podemos decir hoy es que Persona 4 Revival entra en su '
+                           'temporada de lanzamiento como uno de los RPG más deseados de '
+                           'principios de 2027, y el ritmo semanal de tráileres de Atlus lo '
+                           'mantiene así.'),
+                          ('h2', 'Mientras esperas Inaba: juegos gratis online para jugar ahora'),
+                          ('p',
+                           'Febrero aún está a semanas, pero los ingredientes que hacen especial a '
+                           'Persona —investigación, estrategia, cartas y un equipo que se '
+                           'fortalece junto— ya te esperan en tu navegador. Empieza con el '
+                           'ambiente de misterio de {game:escape-room-mysteries|Escape Room '
+                           'Mysteries}, prueba tu cerebro táctico en '
+                           '{game:chess-kingdom-masters|Chess Kingdom Masters}, construye un reino '
+                           'en {game:crystal-kingdoms|Crystal Kingdoms}, o busca pistas en '
+                           '{game:hidden-treasure|Hidden Treasure}. Todos son juegos gratis online '
+                           'sin descarga ni cuenta, jugables en segundos en móvil u ordenador, y '
+                           'nuestra {articles|sección de artículos} sigue cada día las mayores '
+                           'tendencias del juego hasta que vuelva el Investigation Team.'),
+                          ('h2', 'Preguntas frecuentes sobre Persona 4 Revival'),
+                          ('p',
+                           '¿Cuándo se lanza Persona 4 Revival? El 18 de febrero de 2027 para '
+                           'PlayStation 5, Xbox Series X|S y PC mediante Steam y Microsoft Store, '
+                           'con acceso a Xbox Game Pass desde el primer día. La versión de '
+                           'Nintendo Switch 2 sigue el 20 de mayo de 2027.'),
+                          ('p',
+                           '¿Cuántas wishlists tiene Persona 4 Revival? Atlus confirmó esta semana '
+                           'que los registros han superado los 2 millones en todo el mundo. Sega '
+                           'Sammy ya había informado del mismo hito el 6 de noviembre de 2026, '
+                           'medido unas 18 semanas antes del lanzamiento, por delante de Persona 3 '
+                           'Reload y Metaphor: ReFantazio en la misma etapa.'),
+                          ('p',
+                           '¿Qué contiene el tráiler Costume Change Vol. 2? Muestra a Rise, '
+                           'Teddie, Kanji y Naoto luchando con trajes alternativos dentro del '
+                           'mundo de la TV, una semana después del Vol. 1. Atlus aún no ha '
+                           'anunciado cómo se desbloquea cada traje.'),
+                          ('p',
+                           '¿Cuánto cuesta Persona 4 Revival? Los precios informados de la '
+                           'PlayStation Store de EE. UU. son 69,99 $ Standard, 84,99 $ Digital '
+                           'Deluxe y 99,99 $ Digital Premium, con un bonus musical de reserva '
+                           'hasta el 17 de febrero de 2027. Los suscriptores de Game Pass podrán '
+                           'jugar desde el primer día dentro de su suscripción.')],
+                 'excerpt': 'Persona 4 Revival ha superado los 2 millones de wishlists en todo el '
+                            'mundo, confirmó Atlus esta semana con una nueva ilustración de '
+                            'Margaret de Shigenori Soejima y el tráiler Costume Change Vol. 2. '
+                            'Fechas, plataformas, Game Pass y precios.',
+                 'seo_desc': 'Persona 4 Revival supera 2 millones de wishlists antes de su '
+                             'lanzamiento el 18 de febrero de 2027 en PS5, Xbox, PC y Game Pass, '
+                             'Switch 2 el 20 de mayo. Tráiler de trajes, precios y juegos gratis '
+                             'online estilo RPG.',
+                 'seo_title': 'Persona 4 Revival: 2 millones de wishlists, fecha y ediciones | '
+                              'Juegos gratis online',
+                 'title': 'Persona 4 Revival supera los 2 millones de wishlists: nuevo tráiler de '
+                          'trajes, fecha de lanzamiento y ediciones'},
+          'fr': {'body': [('p',
+                           'Persona 4 Revival a dépassé les 2 millions de wishlists dans le monde, '
+                           'et Atlus a choisi la semaine de Noël pour célébrer ce cap avec style. '
+                           'Les 23–24 décembre 2026, selon votre fuseau horaire, Atlus West a '
+                           'partagé une toute nouvelle illustration de remerciement du character '
+                           'designer de la série, Shigenori Soejima, montrant Margaret, '
+                           'l’assistante de la Velvet Room, avec un message de joyeux Noël, et a '
+                           'publié le deuxième trailer Costume Change du remake. Pour les joueurs '
+                           'qui suivent à la fois les jeux gratuits en ligne et les grands RPG '
+                           'console, c’est l’un des signaux de demande les plus clairs des fêtes : '
+                           'un remake d’un RPG japonais adoré a déjà convaincu plus de deux '
+                           'millions de personnes d’appuyer sur le bouton wishlist, huit semaines '
+                           'avant sa sortie.'),
+                          ('h2', 'Ce qu’Atlus a annoncé cette semaine'),
+                          ('p',
+                           'Le chiffre principal est simple : plus de 2 millions d’inscriptions en '
+                           'wishlist dans le monde pour Persona 4 Revival. Atlus n’a pas publié de '
+                           'répartition par plateforme ou par région, donc personne hors de '
+                           'l’entreprise ne sait comment le total se partage entre PlayStation 5, '
+                           'Xbox Series X|S, Steam et le Microsoft Store. Ce qu’Atlus a publié, '
+                           'c’est la célébration elle-même : la nouvelle illustration de Margaret '
+                           'par Soejima et un nouveau trailer, une semaine exactement après la '
+                           'première vidéo de costumes. Ce rythme hebdomadaire compte : au lieu '
+                           'd’une seule énorme annonce, Atlus nourrit les fans d’images pendant '
+                           'les fêtes et garde le remake sous leurs yeux à l’approche de la sortie '
+                           'de février.'),
+                          ('p',
+                           'Persona 4 Revival est un remake complet de Persona 4, le RPG d’enquête '
+                           'situé dans la ville rurale japonaise d’Inaba, où un groupe d’élèves — '
+                           'l’Investigation Team — explore un monde étrange à l’intérieur des '
+                           'téléviseurs pendant qu’un meurtre mystérieux se déroule dans leur '
+                           'petite ville tranquille. Ce contraste entre vie scolaire quotidienne, '
+                           'rues brumeuses de petite ville et donjons surréalistes du monde de la '
+                           'TV explique pourquoi le jeu reste aimé, et pourquoi un remake moderne '
+                           'allait forcément attirer l’attention. Le total de wishlists prouve '
+                           'désormais que cette attention est réelle, mesurable et mondiale.'),
+                          ('h2', 'Costume Change Vol. 2 : Rise, Teddie, Kanji et Naoto au combat'),
+                          ('p',
+                           'Le nouveau trailer, Costume Change Vol. 2, met en avant l’autre moitié '
+                           'de l’Investigation Team : Rise Kujikawa, Teddie, Kanji Tatsumi et '
+                           'Naoto Shirogane, combattant dans le monde de la TV en tenues '
+                           'alternatives. Les comptes rendus relèvent des détails comme le bandeau '
+                           'torsadé de Teddie, Kanji préparant un coup de poing en tenue japonaise '
+                           'traditionnelle bleu marine, et Naoto associant une veste brun-rouge à '
+                           'un pantalon à carreaux. Comme le Vol. 1 la semaine précédente, c’est '
+                           'un lookbook plutôt qu’une explication de systèmes : Atlus montre les '
+                           'costumes en mouvement pendant des combats au tour par tour, mais n’a '
+                           'pas encore dit comment chaque tenue s’obtient.'),
+                          ('p',
+                           'Cette question sans réponse mérite d’être gardée en tête avant de '
+                           'précommander. Certains costumes des jeux Atlus modernes sont inclus '
+                           'dans le jeu de base, d’autres arrivent via les éditions deluxe ou des '
+                           'contenus téléchargeables, et l’annonce de cette semaine ne sépare pas '
+                           'les deux. Le trailer confirme que des tenues de combat alternatives '
+                           'existent et sont superbes en mouvement ; il ne confirme pas que chaque '
+                           'tenue montrée est gratuite pour chaque acheteur. Nous mettrons notre '
+                           'couverture à jour quand Atlus publiera les détails de déblocage ; en '
+                           'attendant, le résumé honnête est : costumes confirmés, conditions à '
+                           'annoncer.'),
+                          ('h2',
+                           'Pourquoi 2 millions de wishlists comptent — et quand le cap a vraiment '
+                           'été franchi'),
+                          ('p',
+                           'Voici le détail que beaucoup de titres ont manqué : le cap des 2 '
+                           'millions n’a pas été franchi du jour au lendemain cette semaine. Sega '
+                           'Sammy, la maison mère d’Atlus, avait déjà indiqué dans sa présentation '
+                           'de résultats du 6 novembre 2026 que les inscriptions en wishlist '
+                           'dépassaient 2 millions, avec une comparaison mesurée 18 semaines avant '
+                           'la sortie — soit mi-octobre, environ quatre mois avant le lancement. '
+                           'Dans la même présentation, Sega Sammy comparait Persona 4 Revival à '
+                           'Persona 3 Reload et Metaphor: ReFantazio au même stade avant leurs '
+                           'sorties, et le remake était devant les deux. L’entreprise notait aussi '
+                           'qu’une forte proportion des personnes l’ayant mis en wishlist ont '
+                           'acheté plusieurs jeux de la série.'),
+                          ('p',
+                           'Ce contexte rend le cap plus fort, pas plus faible. Persona 3 Reload a '
+                           'été un grand succès de remake pour Atlus, et Metaphor: ReFantazio un '
+                           'nouveau RPG phare ; être devant les deux au même stade pré-lancement '
+                           'est un signal commercial sérieux. Cela nous dit aussi que le public '
+                           'n’est pas seulement composé de nouveaux venus curieux : beaucoup de '
+                           'wishlists viennent de fans fidèles de la série qui achètent jeu après '
+                           'jeu. Pour un éditeur qui planifie son marketing, ses prix d’éditions '
+                           'et ses contenus post-lancement, une demande aussi fidèle et mesurable '
+                           'à huit semaines de la sortie est exactement ce qu’il veut voir.'),
+                          ('h2', 'Date de sortie, plateformes et Game Pass de Persona 4 Revival'),
+                          ('p',
+                           'Persona 4 Revival sort le 18 février 2027 sur PlayStation 5, Xbox '
+                           'Series X|S et PC via Steam et le Microsoft Store, et sera disponible '
+                           'via Xbox Game Pass dès le premier jour. Les joueurs Nintendo Switch 2 '
+                           'attendront plus longtemps : leur version arrive le 20 mai 2027, treize '
+                           'semaines après le premier lancement. Le chemin a été long : Atlus a '
+                           'révélé le remake au Xbox Games Showcase du 8 juin 2025, les wishlists '
+                           'ont ouvert sur PlayStation 5 et Steam le 17 juillet 2025 en rejoignant '
+                           'Xbox, la date de février a été annoncée au Xbox Games Showcase du 7 '
+                           'juin 2026, et un Nintendo Direct a confirmé la version Switch 2 le 9 '
+                           'septembre 2026.'),
+                          ('p',
+                           'Le lancement jour un sur Game Pass mérite une attention spéciale : les '
+                           'abonnés pourront commencer l’enquête à Inaba sans payer le plein prix '
+                           'd’avance, ce qui élargit habituellement énormément le public de la '
+                           'première semaine. Combiné à plus de 2 millions de wishlists, Atlus '
+                           'mène une stratégie à deux voies : les fans fidèles précommandent les '
+                           'éditions, tandis que les curieux essaient le remake via leur '
+                           'abonnement. Si le jeu est bien noté, cette voie d’essai peut se '
+                           'convertir en achats complets, contenus téléchargeables et fidélité '
+                           'durable à la série — la même roue qui fait avancer la franchise '
+                           'Persona depuis des années.'),
+                          ('h2', 'Éditions et prix : Standard, Digital Deluxe et Digital Premium'),
+                          ('p',
+                           'Les précommandes sont ouvertes en trois éditions numériques, avec les '
+                           'prix du PlayStation Store américain rapportés cette semaine. L’édition '
+                           'Standard coûte 69,99 $ pour le jeu de base. La Digital Deluxe coûte '
+                           '84,99 $ et ajoute des ensembles Persona de Persona 3 Reload et Persona '
+                           '5 Royal. La Digital Premium coûte 99,99 $ et ajoute le contenu Deluxe, '
+                           'le Velvet Outfit Set, les uniformes S.E.E.S., les costumes des Phantom '
+                           'Thieves et deux ensembles de musiques de fond. Chaque précommande '
+                           'PlayStation inclut aussi le P3R & P5R Extra BGM Set, trois pistes de '
+                           'chaque jeu, pour les commandes passées avant 23 h 59 le 17 février '
+                           '2027, la veille du lancement. Les prix peuvent varier selon la région '
+                           'et la boutique : vérifiez la vôtre avant d’acheter.'),
+                          ('p',
+                           'Remarquez comme les éditions renvoient aux trailers de costumes de '
+                           'cette semaine : les tenues et musiques de toute la série Persona sont '
+                           'ici la monnaie premium. Si vous ne voulez que l’histoire d’Inaba, '
+                           'l’édition Standard — ou le Game Pass — est la voie raisonnable. Si '
+                           'vous êtes du genre à habiller l’Investigation Team différemment pour '
+                           'chaque donjon et à collectionner chaque bande-son, l’édition Premium '
+                           'est clairement faite pour vous. Dans les deux cas, les 2 millions de '
+                           'wishlists suggèrent que beaucoup de joueurs ont déjà fait ce choix '
+                           'dans leur tête.'),
+                          ('h2', 'Ce que les wishlists ne prouvent pas'),
+                          ('p',
+                           'Une wishlist est une intention, pas une vente ni une précommande. '
+                           'Appuyer sur le bouton ne coûte rien, certains joueurs mettent le jeu '
+                           'en wishlist sur plusieurs boutiques, et Atlus n’a pas révélé combien '
+                           'se sont converties en précommandes payées. La lecture honnête de '
+                           'l’actualité de cette semaine est donc précise : la demande est grande, '
+                           'fidèle et en avance sur deux succès récents d’Atlus au même stade — '
+                           'mais le verdict final viendra avec les tests et les ventes de la '
+                           'première semaine en février 2027. Ce que nous pouvons dire '
+                           'aujourd’hui, c’est que Persona 4 Revival entre dans sa saison de '
+                           'lancement comme l’un des RPG les plus attendus du début 2027, et le '
+                           'rythme hebdomadaire des trailers d’Atlus le maintient ainsi.'),
+                          ('h2',
+                           'En attendant Inaba : des jeux gratuits en ligne à jouer maintenant'),
+                          ('p',
+                           'Février est encore à quelques semaines, mais les ingrédients qui '
+                           'rendent Persona spécial — enquête, stratégie, cartes et une équipe qui '
+                           'se renforce ensemble — vous attendent déjà dans votre navigateur. '
+                           'Commencez par l’ambiance mystère de {game:escape-room-mysteries|Escape '
+                           'Room Mysteries}, testez votre cerveau tactique dans '
+                           '{game:chess-kingdom-masters|Chess Kingdom Masters}, bâtissez un '
+                           'royaume dans {game:crystal-kingdoms|Crystal Kingdoms}, ou cherchez des '
+                           'indices dans {game:hidden-treasure|Hidden Treasure}. Tous sont des '
+                           'jeux gratuits en ligne, sans téléchargement ni compte, jouables en '
+                           'quelques secondes sur téléphone ou ordinateur, et notre '
+                           '{articles|section articles} suit chaque jour les plus grandes '
+                           'tendances du jeu jusqu’au retour de l’Investigation Team.'),
+                          ('h2', 'Questions fréquentes sur Persona 4 Revival'),
+                          ('p',
+                           'Quand sort Persona 4 Revival ? Le 18 février 2027 sur PlayStation 5, '
+                           'Xbox Series X|S et PC via Steam et le Microsoft Store, avec accès Xbox '
+                           'Game Pass dès le premier jour. La version Nintendo Switch 2 suit le 20 '
+                           'mai 2027.'),
+                          ('p',
+                           'Combien de wishlists compte Persona 4 Revival ? Atlus a confirmé cette '
+                           'semaine que les inscriptions ont dépassé 2 millions dans le monde. '
+                           'Sega Sammy avait déjà rapporté le même cap le 6 novembre 2026, mesuré '
+                           'environ 18 semaines avant la sortie, devant Persona 3 Reload et '
+                           'Metaphor: ReFantazio au même stade.'),
+                          ('p',
+                           'Que contient le trailer Costume Change Vol. 2 ? Il montre Rise, '
+                           'Teddie, Kanji et Naoto combattant en tenues alternatives dans le monde '
+                           'de la TV, une semaine après le Vol. 1. Atlus n’a pas encore annoncé '
+                           'comment chaque costume se débloque.'),
+                          ('p',
+                           'Combien coûte Persona 4 Revival ? Les prix rapportés du PlayStation '
+                           'Store américain sont 69,99 $ pour Standard, 84,99 $ pour Digital '
+                           'Deluxe et 99,99 $ pour Digital Premium, avec un bonus musical de '
+                           'précommande jusqu’au 17 février 2027. Les abonnés Game Pass pourront '
+                           'jouer dès le premier jour dans leur abonnement.')],
+                 'excerpt': 'Persona 4 Revival a dépassé les 2 millions de wishlists dans le '
+                            'monde, a confirmé Atlus cette semaine avec une nouvelle illustration '
+                            'de Margaret par Shigenori Soejima et le trailer Costume Change Vol. '
+                            '2. Dates, plateformes, Game Pass et prix des éditions.',
+                 'seo_desc': 'Persona 4 Revival dépasse 2 millions de wishlists avant sa sortie le '
+                             '18 février 2027 sur PS5, Xbox, PC et Game Pass, Switch 2 le 20 mai. '
+                             'Trailer de costumes, prix et jeux gratuits en ligne façon RPG.',
+                 'seo_title': 'Persona 4 Revival : 2 millions de wishlists, date de sortie et '
+                              'éditions | Jeux gratuits en ligne',
+                 'title': 'Persona 4 Revival dépasse les 2 millions de wishlists : nouveau trailer '
+                          'de costumes, date de sortie et éditions'},
+          'pt': {'body': [('p',
+                           'Persona 4 Revival ultrapassou 2 milhões de wishlists em todo o mundo, '
+                           'e a Atlus escolheu a semana de Natal para celebrar o marco com estilo. '
+                           'A 23–24 de dezembro de 2026, conforme o seu fuso horário, a Atlus West '
+                           'partilhou uma nova ilustração de agradecimento do designer de '
+                           'personagens da série, Shigenori Soejima, com Margaret, a assistente da '
+                           'Velvet Room, e uma mensagem de feliz Natal, e lançou o segundo trailer '
+                           'Costume Change do remake. Para os jogadores que acompanham tanto os '
+                           'jogos grátis online como os grandes RPG de consola, é um dos sinais de '
+                           'procura mais claros das festas: um remake de um RPG japonês adorado já '
+                           'convenceu mais de dois milhões de pessoas a carregar no botão de '
+                           'wishlist, oito semanas antes do lançamento.'),
+                          ('h2', 'O que a Atlus anunciou esta semana'),
+                          ('p',
+                           'O número principal é simples: mais de 2 milhões de registos em '
+                           'wishlists em todo o mundo para Persona 4 Revival. A Atlus não publicou '
+                           'uma divisão por plataforma ou região, por isso ninguém fora da empresa '
+                           'sabe como o total se reparte entre PlayStation 5, Xbox Series X|S, '
+                           'Steam e Microsoft Store. O que a Atlus publicou foi a celebração: a '
+                           'nova ilustração de Margaret por Soejima e um novo trailer, exatamente '
+                           'uma semana depois do primeiro vídeo de fatos. Esse ritmo semanal '
+                           'importa: em vez de um único anúncio gigante, a Atlus alimenta os fãs '
+                           'com imagens durante as festas e mantém o remake diante dos jogadores à '
+                           'medida que o lançamento de fevereiro se aproxima.'),
+                          ('p',
+                           'Persona 4 Revival é um remake completo de Persona 4, o RPG de mistério '
+                           'ambientado na localidade rural japonesa de Inaba, onde um grupo de '
+                           'alunos — a Investigation Team — explora um mundo estranho dentro dos '
+                           'televisores enquanto um assassinato misterioso se desenrola na sua '
+                           'cidade tranquila. Esse contraste entre a vida escolar quotidiana, ruas '
+                           'enevooadas de cidade pequena e masmorras surrealistas do mundo da TV é '
+                           'exatamente por que o jogo continua amado, e por que um remake moderno '
+                           'iria atrair atenção inevitavelmente. O total de wishlists prova agora '
+                           'que essa atenção é real, mensurável e global.'),
+                          ('h2', 'Costume Change Vol. 2: Rise, Teddie, Kanji e Naoto em combate'),
+                          ('p',
+                           'O novo trailer, Costume Change Vol. 2, coloca em destaque a outra '
+                           'metade da Investigation Team: Rise Kujikawa, Teddie, Kanji Tatsumi e '
+                           'Naoto Shirogane, a lutar dentro do mundo da TV com fatos alternativos. '
+                           'A cobertura destaca detalhes como a fita torcida de Teddie, Kanji a '
+                           'preparar um soco com roupa tradicional japonesa azul-marinho, e Naoto '
+                           'a combinar um casaco castanho-avermelhado com calças aos quadrados. '
+                           'Como o Vol. 1 da semana anterior, é uma montra e não uma explicação de '
+                           'sistemas: a Atlus mostra os fatos em movimento durante combates por '
+                           'turnos, mas ainda não disse como cada fato se obtém.'),
+                          ('p',
+                           'Essa pergunta sem resposta merece ser lembrada antes de reservar. '
+                           'Alguns fatos nos jogos modernos da Atlus estão no jogo base, outros '
+                           'chegam através de edições deluxe ou conteúdo descarregável, e o '
+                           'anúncio desta semana não separa as duas coisas. O trailer confirma que '
+                           'existem fatos de combate alternativos e que ficam ótimos em movimento; '
+                           'não confirma que cada fato mostrado seja grátis para cada comprador. '
+                           'Atualizaremos a nossa cobertura quando a Atlus publicar os detalhes de '
+                           'desbloqueio; até lá, o resumo honesto é: fatos confirmados, condições '
+                           'por anunciar.'),
+                          ('h2',
+                           'Por que 2 milhões de wishlists importam, e quando o número foi '
+                           'realmente atingido'),
+                          ('p',
+                           'Aqui está o detalhe que muitos títulos perderam: a marca dos 2 milhões '
+                           'não foi atingida de um dia para o outro esta semana. A Sega Sammy, '
+                           'empresa-mãe da Atlus, já tinha referido na sua apresentação de '
+                           'resultados de 6 de novembro de 2026 que os registos em wishlists '
+                           'ultrapassavam 2 milhões, com uma comparação medida 18 semanas antes do '
+                           'lançamento, ou seja, em meados de outubro, cerca de quatro meses '
+                           'antes. Na mesma apresentação, a Sega Sammy comparou Persona 4 Revival '
+                           'com Persona 3 Reload e Metaphor: ReFantazio no mesmo ponto antes dos '
+                           'seus lançamentos, e o remake estava à frente de ambos. A empresa '
+                           'também notou que uma alta proporção de quem o adicionou à wishlist '
+                           'comprou vários jogos da série.'),
+                          ('p',
+                           'Esse contexto torna o marco mais forte, não mais fraco. Persona 3 '
+                           'Reload foi um grande sucesso de remake para a Atlus, e Metaphor: '
+                           'ReFantazio um novo RPG de bandeira, por isso estar à frente de ambos '
+                           'na mesma etapa pré-lançamento é um sinal comercial sério. Também nos '
+                           'diz que o público não são apenas recém-chegados curiosos: muitas '
+                           'wishlists vêm de fãs fiéis da série que compram jogo após jogo. Para '
+                           'uma editora que planeia marketing, preços de edições e conteúdo '
+                           'pós-lançamento, uma procura tão fiel e mensurável a oito semanas é '
+                           'exatamente o que quer ver.'),
+                          ('h2',
+                           'Data de lançamento, plataformas e Game Pass de Persona 4 Revival'),
+                          ('p',
+                           'Persona 4 Revival lança a 18 de fevereiro de 2027 para PlayStation 5, '
+                           'Xbox Series X|S e PC através da Steam e da Microsoft Store, e estará '
+                           'disponível no Xbox Game Pass desde o primeiro dia. Os jogadores de '
+                           'Nintendo Switch 2 esperam mais: a sua versão chega a 20 de maio de '
+                           '2027, treze semanas depois do primeiro lançamento. O caminho foi '
+                           'longo: a Atlus revelou o remake no Xbox Games Showcase de 8 de junho '
+                           'de 2025, as wishlists abriram na PlayStation 5 e Steam a 17 de julho '
+                           'de 2025 juntando-se à Xbox, a data de fevereiro foi anunciada no Xbox '
+                           'Games Showcase de 7 de junho de 2026, e um Nintendo Direct confirmou a '
+                           'versão Switch 2 a 9 de setembro de 2026.'),
+                          ('p',
+                           'O lançamento no primeiro dia no Game Pass merece atenção especial: os '
+                           'subscritores poderão começar a investigação em Inaba sem pagar o preço '
+                           'completo antecipadamente, o que normalmente alarga enormemente o '
+                           'público da primeira semana. Combinado com mais de 2 milhões de '
+                           'wishlists, a Atlus segue uma estratégia de duas vias: os fãs fiéis '
+                           'reservam edições, enquanto os curiosos experimentam o remake com a sua '
+                           'subscrição. Se o jogo for bem avaliado, essa via de experiência pode '
+                           'converter-se em compras completas, conteúdo descarregável e fidelidade '
+                           'duradoura à série, a mesma roda que impulsionou a franquia Persona '
+                           'durante anos.'),
+                          ('h2', 'Edições e preços: Standard, Digital Deluxe e Digital Premium'),
+                          ('p',
+                           'As reservas estão abertas em três edições digitais, com os preços da '
+                           'PlayStation Store dos EUA reportados esta semana. A edição Standard '
+                           'custa 69,99 $ pelo jogo base. A Digital Deluxe custa 84,99 $ e '
+                           'adiciona conjuntos Persona de Persona 3 Reload e Persona 5 Royal. A '
+                           'Digital Premium custa 99,99 $ e adiciona o conteúdo Deluxe, o Velvet '
+                           'Outfit Set, uniformes S.E.E.S., fatos dos Phantom Thieves e dois '
+                           'conjuntos de música de fundo. Cada reserva PlayStation inclui também o '
+                           'P3R & P5R Extra BGM Set, com três faixas de cada jogo, para encomendas '
+                           'até às 23h59 de 17 de fevereiro de 2027, a noite antes do lançamento. '
+                           'Os preços podem variar por região e loja, por isso verifique a sua '
+                           'antes de comprar.'),
+                          ('p',
+                           'Repare como as edições se ligam aos trailers de fatos desta semana: os '
+                           'fatos e a música de toda a série Persona são aqui a moeda premium. Se '
+                           'só quer a história de Inaba, a edição Standard — ou o Game Pass — é a '
+                           'via sensata. Se é dos fãs que vestem a Investigation Team de forma '
+                           'diferente em cada masmorra e colecionam cada banda sonora, a edição '
+                           'Premium foi claramente feita para si. Em qualquer caso, os 2 milhões '
+                           'de wishlists sugerem que muitos jogadores já tomaram essa decisão na '
+                           'cabeça.'),
+                          ('h2', 'O que as wishlists não provam'),
+                          ('p',
+                           'Uma wishlist é intenção, não uma venda nem uma reserva. Carregar no '
+                           'botão não custa nada, alguns jogadores adicionam o jogo em várias '
+                           'lojas, e a Atlus não revelou quantas wishlists se converteram em '
+                           'reservas pagas. A leitura honesta da notícia desta semana é, portanto, '
+                           'precisa: a procura é grande, fiel e está à frente de dois sucessos '
+                           'recentes da Atlus na mesma etapa, mas o veredito final chegará com as '
+                           'análises e as vendas da primeira semana em fevereiro de 2027. O que '
+                           'podemos dizer hoje é que Persona 4 Revival entra na sua época de '
+                           'lançamento como um dos RPG mais desejados do início de 2027, e o ritmo '
+                           'semanal de trailers da Atlus mantém-no assim.'),
+                          ('h2', 'Enquanto espera por Inaba: jogos grátis online para jogar agora'),
+                          ('p',
+                           'Fevereiro ainda está a semanas, mas os ingredientes que tornam Persona '
+                           'especial — investigação, estratégia, cartas e uma equipa que se '
+                           'fortalece junta — já o esperam no seu navegador. Comece pelo ambiente '
+                           'de mistério de {game:escape-room-mysteries|Escape Room Mysteries}, '
+                           'teste o seu cérebro tático em {game:chess-kingdom-masters|Chess '
+                           'Kingdom Masters}, construa um reino em {game:crystal-kingdoms|Crystal '
+                           'Kingdoms}, ou procure pistas em {game:hidden-treasure|Hidden '
+                           'Treasure}. Todos são jogos grátis online sem descarregamento nem '
+                           'conta, jogáveis em segundos no telemóvel ou computador, e a nossa '
+                           '{articles|secção de artigos} acompanha todos os dias as maiores '
+                           'tendências do jogo até a Investigation Team voltar.'),
+                          ('h2', 'Perguntas frequentes sobre Persona 4 Revival'),
+                          ('p',
+                           'Quando lança Persona 4 Revival? A 18 de fevereiro de 2027 para '
+                           'PlayStation 5, Xbox Series X|S e PC através da Steam e da Microsoft '
+                           'Store, com acesso ao Xbox Game Pass desde o primeiro dia. A versão '
+                           'Nintendo Switch 2 segue a 20 de maio de 2027.'),
+                          ('p',
+                           'Quantas wishlists tem Persona 4 Revival? A Atlus confirmou esta semana '
+                           'que os registos ultrapassaram 2 milhões em todo o mundo. A Sega Sammy '
+                           'já tinha reportado o mesmo marco a 6 de novembro de 2026, medido cerca '
+                           'de 18 semanas antes do lançamento, à frente de Persona 3 Reload e '
+                           'Metaphor: ReFantazio na mesma etapa.'),
+                          ('p',
+                           'O que contém o trailer Costume Change Vol. 2? Mostra Rise, Teddie, '
+                           'Kanji e Naoto a lutar com fatos alternativos dentro do mundo da TV, '
+                           'uma semana depois do Vol. 1. A Atlus ainda não anunciou como cada fato '
+                           'se desbloqueia.'),
+                          ('p',
+                           'Quanto custa Persona 4 Revival? Os preços reportados da PlayStation '
+                           'Store dos EUA são 69,99 $ Standard, 84,99 $ Digital Deluxe e 99,99 $ '
+                           'Digital Premium, com um bónus musical de reserva até 17 de fevereiro '
+                           'de 2027. Os subscritores Game Pass poderão jogar desde o primeiro dia '
+                           'dentro da sua subscrição.')],
+                 'excerpt': 'Persona 4 Revival ultrapassou 2 milhões de wishlists em todo o mundo, '
+                            'confirmou a Atlus esta semana com uma nova ilustração de Margaret por '
+                            'Shigenori Soejima e o trailer Costume Change Vol. 2. Datas, '
+                            'plataformas, Game Pass e preços.',
+                 'seo_desc': 'Persona 4 Revival ultrapassa 2 milhões de wishlists antes do '
+                             'lançamento a 18 de fevereiro de 2027 na PS5, Xbox, PC e Game Pass, '
+                             'Switch 2 a 20 de maio. Trailer de fatos, preços e jogos grátis '
+                             'online estilo RPG.',
+                 'seo_title': 'Persona 4 Revival: 2 milhões de wishlists, data e edições | Jogos '
+                              'grátis online',
+                 'title': 'Persona 4 Revival ultrapassa 2 milhões de wishlists: novo trailer de '
+                          'fatos, data de lançamento e edições'}},
+ 'inline': 'persona-4-revival-investigation-team-art.webp',
+ 'inline_alt': {'ar': 'رسم أصلي بأسلوب الأنمي لأربعة طلاب محققين بأزياء معركة بديلة أمام بوابة '
+                      'تلفاز قديم متوهجة في بلدة يابانية ريفية ضبابية، مستوحى من Persona 4 Revival',
+                'en': 'Original anime-style art of four student investigators in alternate battle '
+                      'costumes before a glowing retro television portal in a foggy rural Japanese '
+                      'town, inspired by Persona 4 Revival',
+                'es': 'Arte original estilo anime de cuatro estudiantes investigadores con trajes '
+                      'de combate alternativos ante un portal de televisión retro brillante en un '
+                      'pueblo rural japonés con niebla, inspirado en Persona 4 Revival',
+                'fr': 'Illustration originale style anime de quatre élèves enquêteurs en tenues de '
+                      'combat alternatives devant un portail de télévision rétro lumineux dans une '
+                      'ville rurale japonaise brumeuse, inspirée de Persona 4 Revival',
+                'pt': 'Arte original estilo anime de quatro alunos investigadores com fatos de '
+                      'combate alternativos diante de um portal de televisão retro brilhante numa '
+                      'localidade rural japonesa com nevoeiro, inspirada em Persona 4 Revival'},
+ 'inline_kind': 'generated',
+ 'related': ['escape-room-mysteries',
+             'chess-kingdom-masters',
+             'crystal-kingdoms',
+             'hidden-treasure'],
+ 'slug': 'persona-4-revival-2-million-wishlists-december-2026-costume-trailer'},
+{'date': '2026-12-25',
  'slug': 'godpact-academy-browser-rpg-december-2026-no-download',
  'hero': 'godpact-academy-mythology-academy-art.webp',
  'hero_kind': 'generated',
