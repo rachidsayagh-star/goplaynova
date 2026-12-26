@@ -17,6 +17,701 @@
 # Arabic copy is Fusha (owner order). No invented statistics or fake news.
 ARTICLES = [
 {'date': '2026-12-26',
+ 'slug': 'your-only-move-is-hustle-android-december-2026-turn-based-fighter',
+ 'hero': 'yomi-hustle-android-mma-ring-photo.webp',
+ 'hero_kind': 'real',
+ 'inline': 'yomi-hustle-android-stick-fighters-art.webp',
+ 'inline_kind': 'generated',
+ 'inline_alt': {'en': 'Original illustration of two neon stick-figure fighters, red and blue, '
+                      'duelling with afterimage silhouettes that show their planned moves',
+                'ar': 'رسم أصلي لمقاتلَين بخطوط نيون، أحمر وأزرق، يتبارزان مع ظلال شفافة تُظهر '
+                      'الحركات المخطط لها',
+                'fr': 'Illustration originale de deux combattants bâtons néon, rouge et bleu, en '
+                      'duel avec des silhouettes fantômes montrant leurs mouvements planifiés',
+                'es': 'Ilustración original de dos luchadores de palitos de neón, rojo y azul, en '
+                      'duelo con siluetas fantasma que muestran sus movimientos planeados',
+                'pt': 'Ilustração original de dois lutadores de palitos de néon, vermelho e azul, '
+                      'em duelo com silhuetas fantasma que mostram os movimentos planeados'},
+ 'related': ['knife-master', 'snake-arena', 'territory-io-arena', 'chess-kingdom-masters'],
+ 'i18n': {'en': {'title': 'Your Only Move Is HUSTLE on Android: The Turn-Based Fighter Finally '
+                          'Reaches Phones',
+                 'seo_title': 'Your Only Move Is HUSTLE Android Release: Price and Gameplay | Free '
+                              'Online Games News',
+                 'seo_desc': 'Your Only Move Is HUSTLE launched on Android on 1 December 2026 for '
+                             '4.99 dollars with no ads or in-app purchases. How the turn-based '
+                             'fighter works, its characters, crossplay updates and free online '
+                             'games to try.',
+                 'excerpt': 'Ivy Sly brought Your Only Move Is HUSTLE to Android on 1 December '
+                            '2026. The cult turn-based fighting game, where both players plan '
+                            'every move before time resumes, is now a premium phone release with '
+                            'no ads and no in-app purchases.',
+                 'body': [('p',
+                           'Your Only Move Is HUSTLE on Android is one of December 2026 most '
+                           'unusual mobile releases, because it asks a question most fighting '
+                           'games never ask: what if execution did not matter at all? Developer '
+                           'Ivy Sly released the Android version on Google Play on 1 December '
+                           '2026, bringing the cult PC fighter to phones almost four years after '
+                           'its Windows debut on 2 February 2023. For players who split their time '
+                           'between new Android games and free online games in the browser, it is '
+                           'a premium release with a genuinely different idea at its core, and its '
+                           'first month on phones has been busy: store trackers recorded more than '
+                           '10,000 installs by 19 December, with a steady stream of updates since '
+                           'launch.'),
+                          ('h2', 'What launched on 1 December: YOMI Hustle comes to Android'),
+                          ('p',
+                           'The Android edition is published by Ivy Sly, the same solo developer '
+                           'behind the original game, and Google Play lists it in the strategy '
+                           'category rather than action, which tells you a lot about how it plays. '
+                           'It requires Android 7.0 or later, carries an Everyone 10+ content '
+                           'rating, and has been updated repeatedly through December, reaching '
+                           'version 1.11.5.1 on 23 December 2026. Those updates are not cosmetic: '
+                           'the 1.11 series brought official touch controls and crossplay work, so '
+                           'the phone edition is a real seat at the table rather than a cut-down '
+                           'companion app.'),
+                          ('p',
+                           'That matters because HUSTLE built its reputation on PC through word of '
+                           'mouth, community mods and spectacular replay clips. Ivy Sly noted '
+                           'during the winter sale period that the Steam Workshop alone hosts more '
+                           'than 700 modded characters, a remarkable number for a game made by one '
+                           'person originally for friends. The Android launch therefore was not a '
+                           'quiet experiment; it was the expansion of a proven indie favourite '
+                           'onto the platform where most people actually play games every day.'),
+                          ('h2', 'How it plays: a fighting game where time stops'),
+                          ('p',
+                           'In a normal fighting game, you and your opponent act at the same time '
+                           'and the faster, more precise hands usually win. HUSTLE freezes time '
+                           'instead. Each turn, both players choose an action from a menu of '
+                           'attacks, movement and defensive options, with afterimage previews '
+                           'showing where each fighter will end up. When both choices are locked '
+                           'in, the actions execute simultaneously in a burst of anime-speed '
+                           'animation, then time stops again for the next decision. You are not '
+                           'testing reflexes; you are reading your opponent, predicting their next '
+                           'move and punishing the prediction.'),
+                          ('p',
+                           'The result feels like chess played at the speed of a highlight reel. '
+                           'Because execution is perfect by design, combos that would take weeks '
+                           'of practice in a traditional fighter happen naturally when your plan '
+                           'is right, and every defeat teaches you something about spacing, timing '
+                           'or mind games rather than about your fingers. Live frame data and '
+                           'hitbox information are available for players who want to study deeply, '
+                           'but the basic loop of choose, predict and watch is understandable '
+                           'within a single match. If you enjoy that prediction duel in a lighter '
+                           'form, our {game:chess-kingdom-masters|chess battles} and '
+                           '{cat:strategy|strategy games} scratch a similar itch for free in the '
+                           'browser.'),
+                          ('h2', 'Characters, modes and the replay sandbox'),
+                          ('p',
+                           'The roster is small but deliberately distinct. The Ninja is a fast '
+                           'rushdown brawler with projectiles, the Cowboy mixes a katana, a gun '
+                           'and teleportation, the Wizard is a technical zoner who can bend '
+                           'gravity, and the Robot is a heavy grappler with extendable limbs who '
+                           'can even transform into a car. A fifth character has joined the '
+                           'line-up over the game life, and extensive customisation sliders and a '
+                           'full colour wheel let players make each fighter their own. Every '
+                           'character has more than twenty moves, so depth comes from mastering '
+                           'matchups rather than memorising a huge roster.'),
+                          ('p',
+                           'Online play is the heart of the game, with a lobby system for friends '
+                           'and strangers, and December updates specifically fixed crossplay '
+                           'spectating and custom-character lobbies between mobile and desktop '
+                           'hosts. Single-player is not a story campaign but a fight '
+                           'choreographer: you control both fighters and craft cinematic fight '
+                           'scenes, then watch the automatic replay play back at full speed. It is '
+                           'a creative sandbox that explains why so many HUSTLE clips circulate '
+                           'online. For quick competitive sessions between matches, players here '
+                           'often jump into {game:snake-arena|Snake Arena} or '
+                           '{game:territory-io-arena|Territory.io Arena} from our '
+                           '{cat:arcade|arcade games} collection.'),
+                          ('h2', 'Price: premium, with no ads and no in-app purchases'),
+                          ('p',
+                           'HUSTLE costs 4.99 US dollars on Google Play, and store listings '
+                           'confirm there are no in-app purchases and no advertising. That is a '
+                           'refreshingly simple offer in a mobile market dominated by free-to-play '
+                           'economies: pay once, own the whole game, and never see a shop timer or '
+                           'an energy meter. Prices vary by country and currency, so the figure on '
+                           'your own Google Play page is the one that counts, but the structure is '
+                           'the same everywhere.'),
+                          ('p',
+                           'The update pace through December also suggests the Android version '
+                           'will not be left behind. Versions arrived on 9, 12, 15, 18, 21 and 23 '
+                           'December, fixing lobby roles, ready states and character-select sync '
+                           'between platforms. For a solo developer, that cadence is a strong '
+                           'signal that mobile is now a first-class platform for the game, not an '
+                           'afterthought port.'),
+                          ('h2', 'Why this launch matters for mobile fighting games'),
+                          ('p',
+                           'Fighting games have always struggled on phones, because virtual '
+                           'buttons are a poor substitute for an arcade stick. HUSTLE sidesteps '
+                           'the problem completely: when time stops and you choose from a menu, a '
+                           'touchscreen is not a compromise but arguably the ideal controller. It '
+                           'joins a December wave of premium and browser-friendly releases proving '
+                           'that phones can host deep, thoughtful games, not only quick '
+                           'distractions. You can follow that wave in our {articles|articles '
+                           'section}, and warm up your prediction skills with free online games '
+                           'like {game:knife-master|Knife Master} while you decide.'),
+                          ('h2', 'Your Only Move Is HUSTLE on Android: frequently asked questions'),
+                          ('p',
+                           'When did Your Only Move Is HUSTLE launch on Android? It launched on '
+                           'Google Play on 1 December 2026, developed and published by Ivy Sly. '
+                           'The game first released on Windows on 2 February 2023.'),
+                          ('p',
+                           'How much does it cost? The US price is 4.99 dollars, with no in-app '
+                           'purchases and no ads listed on Google Play. It requires Android 7.0 or '
+                           'later and is rated Everyone 10+.'),
+                          ('p',
+                           'Is it a real fighting game or a strategy game? Both. It uses real '
+                           'fighting-game mechanics, spacing, combos and mind games, but time '
+                           'pauses while both players choose their moves, which then execute '
+                           'simultaneously. Google Play lists it under strategy.'),
+                          ('p',
+                           'Can Android players fight PC players? Crossplay has been a focus of '
+                           'the December 1.11 updates, including spectating crossplay lobbies '
+                           'hosted on mobile and custom-character sync, so the phone version is '
+                           'built to play with the wider community.')]},
+          'ar': {'title': 'لعبة Your Only Move Is HUSTLE على أندرويد: لعبة القتال بالأدوار تصل '
+                          'أخيرًا إلى الهواتف',
+                 'seo_title': 'إطلاق Your Only Move Is HUSTLE على أندرويد: السعر وطريقة اللعب | '
+                              'أخبار ألعاب مجانية أونلاين',
+                 'seo_desc': 'صدرت لعبة Your Only Move Is HUSTLE على أندرويد في 1 ديسمبر 2026 بسعر '
+                             '4.99 دولار دون إعلانات أو مشتريات داخلية. تعرّف على طريقة لعبها '
+                             'وشخصياتها وتحديثات اللعب المشترك، مع ألعاب مجانية أونلاين للتجربة.',
+                 'excerpt': 'أطلق المطوّر Ivy Sly لعبة Your Only Move Is HUSTLE على أندرويد في 1 '
+                            'ديسمبر 2026. لعبة القتال الشهيرة بالأدوار، حيث يخطط اللاعبان لكل حركة '
+                            'قبل أن يتحرك الزمن، أصبحت الآن إصدارًا مدفوعًا للهواتف دون إعلانات أو '
+                            'مشتريات داخلية.',
+                 'body': [('p',
+                           'تُعدّ لعبة Your Only Move Is HUSTLE على أندرويد من أغرب إصدارات '
+                           'الهواتف في ديسمبر 2026، لأنها تطرح سؤالًا لا تطرحه معظم ألعاب القتال: '
+                           'ماذا لو لم تكن سرعة التنفيذ مهمة إطلاقًا؟ فقد أصدر المطوّر Ivy Sly '
+                           'نسخة أندرويد على متجر Google Play في 1 ديسمبر 2026، ليصل بلعبة القتال '
+                           'الشهيرة على الحاسوب إلى الهواتف بعد نحو أربع سنوات من ظهورها على '
+                           'ويندوز في 2 فبراير 2023. وللّاعبين الذين يقسّمون وقتهم بين ألعاب '
+                           'أندرويد الجديدة و{articles|ألعاب مجانية أونلاين} في المتصفح، فهذا '
+                           'إصدار مدفوع بفكرة مختلفة حقًا، وقد كان شهره الأول على الهواتف نشطًا: '
+                           'سجّلت متتبعات المتجر أكثر من 10,000 عملية تثبيت بحلول 19 ديسمبر، مع '
+                           'سلسلة تحديثات متواصلة منذ الإطلاق.'),
+                          ('h2', 'ما الذي صدر في 1 ديسمبر: وصول اللعبة إلى أندرويد'),
+                          ('p',
+                           'نشر نسخة أندرويد المطوّر Ivy Sly نفسه، وهو المطوّر المنفرد صاحب اللعبة '
+                           'الأصلية، ويصنّفها متجر Google Play ضمن ألعاب الاستراتيجية لا الحركة، '
+                           'وهذا يخبرك الكثير عن طريقة لعبها. تتطلب اللعبة أندرويد 7.0 أو أحدث، '
+                           'وتصنيفها العمري «للجميع 10+»، وقد حصلت على تحديثات متكررة طوال ديسمبر '
+                           'حتى وصلت إلى الإصدار 1.11.5.1 في 23 ديسمبر 2026. هذه التحديثات ليست '
+                           'شكلية: فقد جلبت سلسلة 1.11 عناصر تحكم رسمية باللمس وعملًا على اللعب '
+                           'المشترك بين المنصات، فأصبحت نسخة الهاتف مقعدًا حقيقيًا على الطاولة لا '
+                           'تطبيقًا مرافقًا مختصرًا.'),
+                          ('p',
+                           'وهذا مهم لأن اللعبة بنت سمعتها على الحاسوب عبر تناقل اللاعبين '
+                           'والتعديلات المجتمعية ومقاطع الإعادة المذهلة. وقد أشار Ivy Sly خلال '
+                           'فترة تخفيضات الشتاء إلى أن ورشة Steam وحدها تضم أكثر من 700 شخصية '
+                           'معدّلة، وهو رقم لافت للعبة صنعها شخص واحد أصلًا من أجل أصدقائه. لذلك '
+                           'لم يكن إطلاق أندرويد تجربة هادئة، بل توسّعًا للعبة مستقلة مجرّبة نحو '
+                           'المنصة التي يلعب عليها معظم الناس كل يوم.'),
+                          ('h2', 'طريقة اللعب: لعبة قتال يتوقف فيها الزمن'),
+                          ('p',
+                           'في لعبة القتال العادية تتحرك أنت وخصمك في الوقت نفسه، وغالبًا ما يفوز '
+                           'صاحب اليدين الأسرع والأدق. أما هنا فيتجمّد الزمن: في كل دور يختار '
+                           'اللاعبان حركة من قائمة الهجمات والتحركات والدفاع، مع معاينات ظلّية '
+                           'تُظهر أين سينتهي كل مقاتل. وعندما يُقفل الاختياران، تُنفَّذ الحركتان '
+                           'معًا في انفجار من الحركة بسرعة الأنمي، ثم يتوقف الزمن من جديد للقرار '
+                           'التالي. أنت لا تختبر ردود فعلك، بل تقرأ خصمك وتتنبأ بحركته التالية '
+                           'وتعاقب هذا التنبؤ.'),
+                          ('p',
+                           'والنتيجة تشبه الشطرنج بسرعة مقاطع البطولات. ولأن التنفيذ مثالي '
+                           'بالتصميم، تحدث الضربات المتسلسلة التي تحتاج أسابيع من التدريب في ألعاب '
+                           'القتال التقليدية بشكل طبيعي عندما تكون خطتك صائبة، وكل هزيمة تعلّمك '
+                           'شيئًا عن المسافة أو التوقيت أو الألعاب الذهنية لا عن أصابعك. وتتوفر '
+                           'بيانات الإطارات وصناديق الإصابة لمن يريد الدراسة العميقة، لكن الحلقة '
+                           'الأساسية «اختر وتنبأ وشاهد» مفهومة من أول مباراة. وإذا أعجبك هذا '
+                           'النزال التنبؤي بصورة أخف، فجرّب {game:chess-kingdom-masters|معارك '
+                           'الشطرنج} و{cat:strategy|ألعاب الاستراتيجية} عندنا مجانًا في المتصفح.'),
+                          ('h2', 'الشخصيات والأطوار وصندوق إعادة المشاهد'),
+                          ('p',
+                           'قائمة الشخصيات صغيرة لكنها متميزة عمدًا: النينجا مقاتل سريع الهجوم '
+                           'بالمقذوفات، وراعي البقر يمزج الكاتانا والمسدس والانتقال الآني، والساحر '
+                           'مقاتل تقني يتحكم في الجاذبية، والروبوت مصارع ثقيل بأطراف قابلة للتمدد '
+                           'يستطيع حتى التحول إلى سيارة. وانضمت شخصية خامسة إلى القائمة عبر عمر '
+                           'اللعبة، مع منزلقات تخصيص واسعة وعجلة ألوان كاملة لجعل كل مقاتل خاصًا '
+                           'بصاحبه. ولكل شخصية أكثر من عشرين حركة، فالعمق يأتي من إتقان المواجهات '
+                           'لا من حفظ قائمة ضخمة.'),
+                          ('p',
+                           'اللعب عبر الإنترنت هو قلب اللعبة، مع نظام غرف للأصدقاء والغرباء، وقد '
+                           'أصلحت تحديثات ديسمبر تحديدًا مشاهدة غرف اللعب المشترك والشخصيات '
+                           'المعدّلة بين الهاتف والحاسوب. أما اللعب الفردي فليس حملة قصصية بل '
+                           'مصمّم مشاهد قتال: تتحكم في المقاتلَين معًا وتصنع مشاهد سينمائية، ثم '
+                           'تشاهد الإعادة التلقائية بسرعتها الكاملة. إنه صندوق إبداعي يفسّر انتشار '
+                           'مقاطع اللعبة على الإنترنت. ولجلسات تنافسية سريعة بين المباريات، يقفز '
+                           'لاعبونا غالبًا إلى {game:snake-arena|ساحة الثعبان} أو '
+                           '{game:territory-io-arena|ساحة الأراضي} من {cat:arcade|ألعاب الأركيد}.'),
+                          ('h2', 'السعر: مدفوعة، دون إعلانات أو مشتريات داخلية'),
+                          ('p',
+                           'يبلغ سعر اللعبة 4.99 دولار أمريكي على Google Play، وتؤكد قوائم المتجر '
+                           'عدم وجود مشتريات داخلية أو إعلانات. هذا عرض بسيط منعش في سوق هواتف '
+                           'تهيمن عليه اقتصادات اللعب المجاني: ادفع مرة واحدة وامتلك اللعبة كاملة، '
+                           'دون مؤقّت متجر أو عدّاد طاقة. تختلف الأسعار بحسب البلد والعملة، فالرقم '
+                           'في صفحة Google Play الخاصة بك هو المعتمد، لكن البنية واحدة في كل '
+                           'مكان.'),
+                          ('p',
+                           'كما يشير إيقاع التحديثات طوال ديسمبر إلى أن نسخة أندرويد لن تُترك '
+                           'خلفًا؛ فقد وصلت إصدارات في 9 و12 و15 و18 و21 و23 ديسمبر أصلحت أدوار '
+                           'الغرف وحالات الجاهزية ومزامنة اختيار الشخصيات بين المنصات. وبالنسبة '
+                           'إلى مطوّر منفرد، هذه إشارة قوية إلى أن الهاتف أصبح منصة من الدرجة '
+                           'الأولى للعبة لا نقلًا لاحقًا.'),
+                          ('h2', 'لماذا يهم هذا الإطلاق لألعاب القتال على الهواتف'),
+                          ('p',
+                           'لطالما عانت ألعاب القتال على الهواتف لأن الأزرار الافتراضية بديل ضعيف '
+                           'عن عصا الأركيد. لكن هذه اللعبة تتجاوز المشكلة كليًا: عندما يتوقف الزمن '
+                           'وتختار من قائمة، لا تكون شاشة اللمس تنازلًا بل ربما وحدة التحكم '
+                           'المثالية. وتنضم اللعبة إلى موجة ديسمبر من الإصدارات المدفوعة والصديقة '
+                           'للمتصفح التي تثبت أن الهواتف قادرة على احتضان ألعاب عميقة ومدروسة لا '
+                           'مجرد تسليات سريعة. تابع هذه الموجة في {articles|قسم المقالات}، وسخّن '
+                           'مهارات التنبؤ لديك بألعاب مجانية أونلاين مثل {game:knife-master|سيد '
+                           'السكاكين} أثناء اتخاذ قرارك.'),
+                          ('h2', 'أسئلة شائعة عن اللعبة على أندرويد'),
+                          ('p',
+                           'متى صدرت اللعبة على أندرويد؟ صدرت على Google Play في 1 ديسمبر 2026، من '
+                           'تطوير ونشر Ivy Sly، بعد ظهورها الأول على ويندوز في 2 فبراير 2023.'),
+                          ('p',
+                           'كم سعرها؟ السعر الأمريكي 4.99 دولار، دون مشتريات داخلية أو إعلانات '
+                           'بحسب Google Play، وتتطلب أندرويد 7.0 أو أحدث وتصنيفها «للجميع 10+».'),
+                          ('p',
+                           'هل هي لعبة قتال حقيقية أم استراتيجية؟ كلتاهما؛ فهي تستخدم آليات قتال '
+                           'حقيقية من مسافة وضربات متسلسلة وألعاب ذهنية، لكن الزمن يتوقف بينما '
+                           'يختار اللاعبان حركتيهما اللتين تُنفَّذان معًا، ويصنّفها المتجر ضمن '
+                           'الاستراتيجية.'),
+                          ('p',
+                           'هل يستطيع لاعبو أندرويد مواجهة لاعبي الحاسوب؟ كان اللعب المشترك محور '
+                           'تحديثات 1.11 في ديسمبر، بما في ذلك مشاهدة الغرف المشتركة المستضافة على '
+                           'الهاتف ومزامنة الشخصيات المعدّلة، فنسخة الهاتف مصممة للعب مع المجتمع '
+                           'الأوسع.')]},
+          'fr': {'title': 'Your Only Move Is HUSTLE sur Android : le jeu de combat au tour par '
+                          'tour arrive enfin sur mobile',
+                 'seo_title': 'Your Only Move Is HUSTLE sur Android : prix et gameplay | '
+                              'Actualités jeux en ligne gratuits',
+                 'seo_desc': 'Your Only Move Is HUSTLE est sorti sur Android le 1er décembre 2026 '
+                             'pour 4,99 dollars, sans publicités ni achats intégrés. Gameplay, '
+                             'personnages, mises à jour crossplay et jeux en ligne gratuits à '
+                             'essayer.',
+                 'excerpt': 'Ivy Sly a lancé Your Only Move Is HUSTLE sur Android le 1er décembre '
+                            '2026. Le jeu de combat culte au tour par tour, où les deux joueurs '
+                            'planifient chaque mouvement avant que le temps reprenne, devient une '
+                            'sortie mobile premium sans publicités ni achats intégrés.',
+                 'body': [('p',
+                           'Your Only Move Is HUSTLE sur Android est l’une des sorties mobiles les '
+                           'plus originales de décembre 2026, car il pose une question que presque '
+                           'aucun jeu de combat ne pose : et si l’exécution ne comptait pas du '
+                           'tout ? Le développeur Ivy Sly a publié la version Android sur Google '
+                           'Play le 1er décembre 2026, amenant le jeu culte sur PC vers les '
+                           'téléphones près de quatre ans après ses débuts sur Windows le 2 '
+                           'février 2023. Pour les joueurs qui partagent leur temps entre nouveaux '
+                           'jeux Android et jeux en ligne gratuits dans le navigateur, c’est une '
+                           'sortie premium à l’idée vraiment différente, et son premier mois sur '
+                           'mobile a été actif : les traqueurs de boutique comptaient plus de 10 '
+                           '000 installations au 19 décembre, avec des mises à jour régulières '
+                           'depuis le lancement.'),
+                          ('h2', 'Ce qui est sorti le 1er décembre : HUSTLE arrive sur Android'),
+                          ('p',
+                           'L’édition Android est publiée par Ivy Sly, le développeur solo du jeu '
+                           'original, et Google Play la classe en stratégie plutôt qu’en action, '
+                           'ce qui dit beaucoup de son gameplay. Elle exige Android 7.0 ou plus '
+                           'récent, porte la classification « Tout public 10+ » et a été mise à '
+                           'jour plusieurs fois en décembre, jusqu’à la version 1.11.5.1 le 23 '
+                           'décembre 2026. Ces mises à jour ne sont pas cosmétiques : la série '
+                           '1.11 a apporté des contrôles tactiles officiels et du travail sur le '
+                           'crossplay, si bien que la version mobile est une vraie place à la '
+                           'table, pas une application compagnon réduite.'),
+                          ('p',
+                           'C’est important car HUSTLE a bâti sa réputation sur PC par le '
+                           'bouche-à-oreille, les mods de la communauté et des clips de replays '
+                           'spectaculaires. Ivy Sly a noté pendant les soldes d’hiver que le Steam '
+                           'Workshop héberge à lui seul plus de 700 personnages modifiés, un '
+                           'chiffre remarquable pour un jeu créé par une seule personne à '
+                           'l’origine pour ses amis. Le lancement Android n’était donc pas une '
+                           'expérience discrète, mais l’expansion d’un favori indépendant éprouvé '
+                           'vers la plateforme où la plupart des gens jouent chaque jour.'),
+                          ('h2', 'Comment ça se joue : un jeu de combat où le temps s’arrête'),
+                          ('p',
+                           'Dans un jeu de combat classique, vous et votre adversaire agissez en '
+                           'même temps et les mains les plus rapides et précises gagnent souvent. '
+                           'HUSTLE gèle le temps à la place. À chaque tour, les deux joueurs '
+                           'choisissent une action dans un menu d’attaques, de déplacements et de '
+                           'défenses, avec des aperçus fantômes montrant où chaque combattant '
+                           'finira. Quand les deux choix sont verrouillés, les actions s’exécutent '
+                           'simultanément dans une explosion d’animation à vitesse d’anime, puis '
+                           'le temps s’arrête pour la décision suivante. Vous ne testez pas vos '
+                           'réflexes ; vous lisez votre adversaire, prédisez son prochain '
+                           'mouvement et punissez cette prédiction.'),
+                          ('p',
+                           'Le résultat ressemble à des échecs joués à la vitesse d’un montage de '
+                           'highlights. L’exécution étant parfaite par conception, les combos qui '
+                           'demanderaient des semaines d’entraînement dans un jeu de combat '
+                           'traditionnel arrivent naturellement quand votre plan est juste, et '
+                           'chaque défaite vous apprend quelque chose sur la distance, le timing '
+                           'ou les jeux d’esprit plutôt que sur vos doigts. Les données de frames '
+                           'et les hitbox en direct sont là pour les joueurs qui veulent étudier '
+                           'en profondeur, mais la boucle de base « choisir, prédire, regarder » '
+                           'se comprend en un seul match. Si ce duel de prédiction vous plaît sous '
+                           'une forme plus légère, nos {game:chess-kingdom-masters|batailles '
+                           'd’échecs} et {cat:strategy|jeux de stratégie} répondent à la même '
+                           'envie gratuitement dans le navigateur.'),
+                          ('h2', 'Personnages, modes et bac à sable de replays'),
+                          ('p',
+                           'Le roster est petit mais volontairement distinct. Le Ninja est un '
+                           'bagarreur rapide aux projectiles, le Cowboy mélange katana, pistolet '
+                           'et téléportation, le Magicien est un zoner technique qui plie la '
+                           'gravité, et le Robot est un grappler lourd aux membres extensibles qui '
+                           'peut même se transformer en voiture. Un cinquième personnage a rejoint '
+                           'la liste au fil de la vie du jeu, et de nombreux curseurs de '
+                           'personnalisation avec une roue de couleurs complète permettent de '
+                           's’approprier chaque combattant. Chaque personnage compte plus de vingt '
+                           'mouvements : la profondeur vient de la maîtrise des matchups, pas d’un '
+                           'énorme roster à mémoriser.'),
+                          ('p',
+                           'Le jeu en ligne est le cœur du titre, avec un système de salons pour '
+                           'amis et inconnus, et les mises à jour de décembre ont spécifiquement '
+                           'corrigé l’observation des salons crossplay et les personnages modifiés '
+                           'entre hôtes mobiles et desktop. Le solo n’est pas une campagne '
+                           'scénarisée mais un chorégraphe de combats : vous contrôlez les deux '
+                           'combattants, créez des scènes cinématographiques, puis regardez le '
+                           'replay automatique à pleine vitesse. C’est un bac à sable créatif qui '
+                           'explique la circulation de tant de clips HUSTLE. Pour des sessions '
+                           'compétitives rapides entre deux matchs, nos joueurs sautent souvent '
+                           'dans {game:snake-arena|Snake Arena} ou '
+                           '{game:territory-io-arena|Territory.io Arena} de notre collection de '
+                           '{cat:arcade|jeux d’arcade}.'),
+                          ('h2', 'Prix : premium, sans publicités ni achats intégrés'),
+                          ('p',
+                           'HUSTLE coûte 4,99 dollars américains sur Google Play, et les fiches de '
+                           'boutique confirment l’absence d’achats intégrés et de publicité. C’est '
+                           'une offre d’une simplicité rafraîchissante sur un marché mobile dominé '
+                           'par le free-to-play : payez une fois, possédez tout le jeu, sans '
+                           'minuteur de boutique ni jauge d’énergie. Les prix varient selon le '
+                           'pays et la devise, donc le chiffre de votre propre page Google Play '
+                           'fait foi, mais la structure est la même partout.'),
+                          ('p',
+                           'Le rythme des mises à jour en décembre suggère aussi que la version '
+                           'Android ne sera pas laissée de côté. Des versions sont arrivées les 9, '
+                           '12, 15, 18, 21 et 23 décembre, corrigeant les rôles de salon, les '
+                           'états « prêt » et la synchronisation de sélection de personnage entre '
+                           'plateformes. Pour un développeur solo, cette cadence signale fortement '
+                           'que le mobile est désormais une plateforme de premier rang pour le '
+                           'jeu, pas un portage après coup.'),
+                          ('h2', 'Pourquoi ce lancement compte pour les jeux de combat mobiles'),
+                          ('p',
+                           'Les jeux de combat ont toujours peiné sur téléphone, car les boutons '
+                           'virtuels remplacent mal un stick arcade. HUSTLE contourne complètement '
+                           'le problème : quand le temps s’arrête et que vous choisissez dans un '
+                           'menu, l’écran tactile n’est pas un compromis mais sans doute la '
+                           'manette idéale. Il rejoint une vague de décembre de sorties premium et '
+                           'compatibles navigateur prouvant que les téléphones peuvent héberger '
+                           'des jeux profonds et réfléchis, pas seulement des distractions '
+                           'rapides. Suivez cette vague dans notre {articles|section articles} et '
+                           'échauffez vos réflexes de prédiction avec des jeux en ligne gratuits '
+                           'comme {game:knife-master|Knife Master} pendant que vous décidez.'),
+                          ('h2', 'Your Only Move Is HUSTLE sur Android : questions fréquentes'),
+                          ('p',
+                           'Quand le jeu est-il sorti sur Android ? Il est sorti sur Google Play '
+                           'le 1er décembre 2026, développé et publié par Ivy Sly, après une '
+                           'première sortie sur Windows le 2 février 2023.'),
+                          ('p',
+                           'Combien coûte-t-il ? Le prix américain est de 4,99 dollars, sans '
+                           'achats intégrés ni publicités selon Google Play. Il exige Android 7.0 '
+                           'ou plus récent et est classé « Tout public 10+ ».'),
+                          ('p',
+                           'Est-ce un vrai jeu de combat ou un jeu de stratégie ? Les deux. Il '
+                           'utilise de vraies mécaniques de combat, distance, combos et jeux '
+                           'd’esprit, mais le temps se met en pause pendant que les deux joueurs '
+                           'choisissent leurs mouvements, exécutés ensuite simultanément. Google '
+                           'Play le classe en stratégie.'),
+                          ('p',
+                           'Les joueurs Android peuvent-ils affronter les joueurs PC ? Le '
+                           'crossplay a été au centre des mises à jour 1.11 de décembre, y compris '
+                           'l’observation de salons crossplay hébergés sur mobile et la '
+                           'synchronisation des personnages modifiés : la version mobile est '
+                           'conçue pour jouer avec la communauté élargie.')]},
+          'es': {'title': 'Your Only Move Is HUSTLE en Android: el juego de lucha por turnos llega '
+                          'por fin a los móviles',
+                 'seo_title': 'Your Only Move Is HUSTLE en Android: precio y jugabilidad | '
+                              'Noticias de juegos gratis online',
+                 'seo_desc': 'Your Only Move Is HUSTLE llegó a Android el 1 de diciembre de 2026 '
+                             'por 4,99 dólares, sin anuncios ni compras dentro de la app. '
+                             'Jugabilidad, personajes, actualizaciones crossplay y juegos gratis '
+                             'online para probar.',
+                 'excerpt': 'Ivy Sly lanzó Your Only Move Is HUSTLE en Android el 1 de diciembre '
+                            'de 2026. El juego de lucha de culto por turnos, donde ambos jugadores '
+                            'planean cada movimiento antes de que el tiempo se reanude, ya es un '
+                            'lanzamiento móvil premium sin anuncios ni compras internas.',
+                 'body': [('p',
+                           'Your Only Move Is HUSTLE en Android es uno de los lanzamientos móviles '
+                           'más inusuales de diciembre de 2026, porque plantea una pregunta que '
+                           'casi ningún juego de lucha hace: ¿y si la ejecución no importara en '
+                           'absoluto? El desarrollador Ivy Sly publicó la versión de Android en '
+                           'Google Play el 1 de diciembre de 2026, llevando el juego de culto de '
+                           'PC a los teléfonos casi cuatro años después de su debut en Windows el '
+                           '2 de febrero de 2023. Para quienes reparten su tiempo entre juegos '
+                           'nuevos de Android y juegos gratis online en el navegador, es un '
+                           'lanzamiento premium con una idea realmente distinta, y su primer mes '
+                           'en móviles ha sido movido: los rastreadores de tiendas registraron más '
+                           'de 10.000 instalaciones hasta el 19 de diciembre, con actualizaciones '
+                           'constantes desde el lanzamiento.'),
+                          ('h2', 'Lo que llegó el 1 de diciembre: HUSTLE aterriza en Android'),
+                          ('p',
+                           'La edición de Android la publica Ivy Sly, el mismo desarrollador en '
+                           'solitario del juego original, y Google Play la clasifica como '
+                           'estrategia en lugar de acción, lo que dice mucho de cómo se juega. '
+                           'Requiere Android 7.0 o posterior, tiene clasificación «Para todos 10+» '
+                           'y se actualizó varias veces en diciembre hasta la versión 1.11.5.1 el '
+                           '23 de diciembre de 2026. Esas actualizaciones no son cosméticas: la '
+                           'serie 1.11 trajo controles táctiles oficiales y trabajo de crossplay, '
+                           'así que la edición móvil es un asiento real en la mesa, no una app '
+                           'complementaria recortada.'),
+                          ('p',
+                           'Esto importa porque HUSTLE construyó su reputación en PC con el boca a '
+                           'boca, los mods de la comunidad y clips de repeticiones espectaculares. '
+                           'Ivy Sly señaló durante las rebajas de invierno que solo el Steam '
+                           'Workshop alberga más de 700 personajes modificados, una cifra notable '
+                           'para un juego hecho por una sola persona originalmente para sus '
+                           'amigos. El lanzamiento en Android no fue, por tanto, un experimento '
+                           'discreto, sino la expansión de un favorito indie probado hacia la '
+                           'plataforma donde la mayoría juega cada día.'),
+                          ('h2', 'Cómo se juega: un juego de lucha donde el tiempo se detiene'),
+                          ('p',
+                           'En un juego de lucha normal, tú y tu rival actuáis a la vez y suelen '
+                           'ganar las manos más rápidas y precisas. HUSTLE congela el tiempo. En '
+                           'cada turno, ambos jugadores eligen una acción de un menú de ataques, '
+                           'movimientos y defensas, con vistas previas fantasma que muestran dónde '
+                           'terminará cada luchador. Cuando ambas elecciones se bloquean, las '
+                           'acciones se ejecutan simultáneamente en una explosión de animación a '
+                           'velocidad de anime, y el tiempo se detiene de nuevo para la siguiente '
+                           'decisión. No pones a prueba tus reflejos: lees a tu rival, predices su '
+                           'próximo movimiento y castigas esa predicción.'),
+                          ('p',
+                           'El resultado se siente como ajedrez jugado a la velocidad de un vídeo '
+                           'de mejores momentos. Como la ejecución es perfecta por diseño, los '
+                           'combos que exigirían semanas de práctica en un juego de lucha '
+                           'tradicional ocurren de forma natural cuando tu plan es correcto, y '
+                           'cada derrota te enseña algo sobre distancia, tiempos o juegos '
+                           'mentales, no sobre tus dedos. Los datos de frames y hitboxes en vivo '
+                           'están para quien quiera estudiar a fondo, pero el bucle básico de '
+                           'elegir, predecir y mirar se entiende en un solo combate. Si te gusta '
+                           'ese duelo de predicción en forma ligera, nuestras '
+                           '{game:chess-kingdom-masters|batallas de ajedrez} y '
+                           '{cat:strategy|juegos de estrategia} satisfacen el mismo impulso gratis '
+                           'en el navegador.'),
+                          ('h2', 'Personajes, modos y el arenero de repeticiones'),
+                          ('p',
+                           'La plantilla es pequeña pero deliberadamente distinta. El Ninja es un '
+                           'luchador rápido de presión con proyectiles, el Cowboy mezcla katana, '
+                           'pistola y teletransporte, el Mago es un zoner técnico que dobla la '
+                           'gravedad y el Robot es un grappler pesado con extremidades extensibles '
+                           'que incluso puede transformarse en coche. Un quinto personaje se ha '
+                           'unido a la lista a lo largo de la vida del juego, y amplios '
+                           'deslizadores de personalización con una rueda de colores completa '
+                           'permiten hacer propio a cada luchador. Cada personaje tiene más de '
+                           'veinte movimientos, así que la profundidad viene de dominar '
+                           'enfrentamientos, no de memorizar una plantilla enorme.'),
+                          ('p',
+                           'El juego online es el corazón del título, con un sistema de salas para '
+                           'amigos y desconocidos, y las actualizaciones de diciembre corrigieron '
+                           'específicamente la observación de salas crossplay y los personajes '
+                           'modificados entre anfitriones móviles y de escritorio. El modo '
+                           'individual no es una campaña con historia, sino un coreógrafo de '
+                           'combates: controlas a ambos luchadores, creas escenas cinematográficas '
+                           'y luego ves la repetición automática a toda velocidad. Es un arenero '
+                           'creativo que explica por qué circulan tantos clips de HUSTLE. Para '
+                           'sesiones competitivas rápidas entre combates, nuestros jugadores '
+                           'suelen saltar a {game:snake-arena|Snake Arena} o '
+                           '{game:territory-io-arena|Territory.io Arena} de nuestra colección de '
+                           '{cat:arcade|juegos arcade}.'),
+                          ('h2', 'Precio: premium, sin anuncios ni compras internas'),
+                          ('p',
+                           'HUSTLE cuesta 4,99 dólares estadounidenses en Google Play, y las '
+                           'fichas de la tienda confirman que no hay compras dentro de la app ni '
+                           'publicidad. Es una oferta refrescantemente simple en un mercado móvil '
+                           'dominado por el free-to-play: pagas una vez, posees todo el juego y '
+                           'nunca ves un temporizador de tienda ni un medidor de energía. Los '
+                           'precios varían según el país y la moneda, así que la cifra de tu '
+                           'propia página de Google Play es la que cuenta, pero la estructura es '
+                           'la misma en todas partes.'),
+                          ('p',
+                           'El ritmo de actualizaciones en diciembre también sugiere que la '
+                           'versión de Android no quedará atrás. Llegaron versiones el 9, 12, 15, '
+                           '18, 21 y 23 de diciembre, corrigiendo roles de sala, estados de listo '
+                           'y sincronización de selección de personaje entre plataformas. Para un '
+                           'desarrollador en solitario, esa cadencia es una señal fuerte de que el '
+                           'móvil es ahora una plataforma de primera clase para el juego, no un '
+                           'port posterior.'),
+                          ('h2', 'Por qué este lanzamiento importa para la lucha en móviles'),
+                          ('p',
+                           'Los juegos de lucha siempre han sufrido en los teléfonos, porque los '
+                           'botones virtuales sustituyen mal a un stick arcade. HUSTLE esquiva el '
+                           'problema por completo: cuando el tiempo se detiene y eliges de un '
+                           'menú, la pantalla táctil no es un compromiso, sino quizá el mando '
+                           'ideal. Se une a una oleada de diciembre de lanzamientos premium y '
+                           'compatibles con navegador que demuestran que los teléfonos pueden '
+                           'albergar juegos profundos y reflexivos, no solo distracciones rápidas. '
+                           'Sigue esa oleada en nuestra {articles|sección de artículos} y calienta '
+                           'tu predicción con juegos gratis online como {game:knife-master|Knife '
+                           'Master} mientras decides.'),
+                          ('h2', 'Your Only Move Is HUSTLE en Android: preguntas frecuentes'),
+                          ('p',
+                           '¿Cuándo salió en Android? Salió en Google Play el 1 de diciembre de '
+                           '2026, desarrollado y publicado por Ivy Sly, tras su primer lanzamiento '
+                           'en Windows el 2 de febrero de 2023.'),
+                          ('p',
+                           '¿Cuánto cuesta? El precio en EE. UU. es de 4,99 dólares, sin compras '
+                           'internas ni anuncios según Google Play. Requiere Android 7.0 o '
+                           'posterior y está clasificado «Para todos 10+».'),
+                          ('p',
+                           '¿Es un juego de lucha real o de estrategia? Ambos. Usa mecánicas '
+                           'reales de lucha, distancia, combos y juegos mentales, pero el tiempo '
+                           'se pausa mientras ambos jugadores eligen sus movimientos, que luego se '
+                           'ejecutan simultáneamente. Google Play lo clasifica como estrategia.'),
+                          ('p',
+                           '¿Pueden los jugadores de Android luchar contra los de PC? El crossplay '
+                           'ha sido el foco de las actualizaciones 1.11 de diciembre, incluida la '
+                           'observación de salas crossplay alojadas en móvil y la sincronización '
+                           'de personajes modificados, así que la versión móvil está hecha para '
+                           'jugar con la comunidad amplia.')]},
+          'pt': {'title': 'Your Only Move Is HUSTLE no Android: o jogo de luta por turnos chega '
+                          'finalmente aos telemóveis',
+                 'seo_title': 'Your Only Move Is HUSTLE no Android: preço e jogabilidade | '
+                              'Notícias de jogos grátis online',
+                 'seo_desc': 'Your Only Move Is HUSTLE chegou ao Android a 1 de dezembro de 2026 '
+                             'por 4,99 dólares, sem anúncios nem compras na app. Jogabilidade, '
+                             'personagens, atualizações crossplay e jogos grátis online para '
+                             'experimentar.',
+                 'excerpt': 'Ivy Sly lançou Your Only Move Is HUSTLE no Android a 1 de dezembro de '
+                            '2026. O jogo de luta de culto por turnos, onde ambos os jogadores '
+                            'planeiam cada movimento antes de o tempo recomeçar, já é um '
+                            'lançamento móvel premium sem anúncios nem compras internas.',
+                 'body': [('p',
+                           'Your Only Move Is HUSTLE no Android é um dos lançamentos móveis mais '
+                           'invulgares de dezembro de 2026, porque faz uma pergunta que quase '
+                           'nenhum jogo de luta faz: e se a execução não importasse nada? O '
+                           'programador Ivy Sly publicou a versão Android na Google Play a 1 de '
+                           'dezembro de 2026, levando o jogo de culto do PC para os telemóveis '
+                           'quase quatro anos depois da estreia no Windows a 2 de fevereiro de '
+                           '2023. Para quem divide o tempo entre jogos Android novos e jogos '
+                           'grátis online no navegador, é um lançamento premium com uma ideia '
+                           'realmente diferente, e o seu primeiro mês nos telemóveis foi '
+                           'movimentado: os rastreadores de lojas registaram mais de 10 000 '
+                           'instalações até 19 de dezembro, com atualizações constantes desde o '
+                           'lançamento.'),
+                          ('h2', 'O que chegou a 1 de dezembro: HUSTLE aterra no Android'),
+                          ('p',
+                           'A edição Android é publicada por Ivy Sly, o mesmo programador a solo '
+                           'do jogo original, e a Google Play classifica-a como estratégia em vez '
+                           'de ação, o que diz muito sobre como se joga. Exige Android 7.0 ou '
+                           'posterior, tem classificação «Para todos 10+» e foi atualizada várias '
+                           'vezes em dezembro até à versão 1.11.5.1 a 23 de dezembro de 2026. '
+                           'Essas atualizações não são cosméticas: a série 1.11 trouxe controlos '
+                           'táteis oficiais e trabalho de crossplay, pelo que a edição móvel é um '
+                           'lugar real à mesa, não uma app complementar reduzida.'),
+                          ('p',
+                           'Isto importa porque HUSTLE construiu a reputação no PC com o '
+                           'passa-palavra, mods da comunidade e clips de repetições espetaculares. '
+                           'Ivy Sly notou durante os saldos de inverno que só o Steam Workshop '
+                           'alberga mais de 700 personagens modificadas, um número notável para um '
+                           'jogo feito por uma só pessoa originalmente para os amigos. O '
+                           'lançamento Android não foi, portanto, uma experiência discreta, mas a '
+                           'expansão de um favorito indie comprovado para a plataforma onde a '
+                           'maioria joga todos os dias.'),
+                          ('h2', 'Como se joga: um jogo de luta onde o tempo para'),
+                          ('p',
+                           'Num jogo de luta normal, tu e o adversário agem ao mesmo tempo e '
+                           'costumam ganhar as mãos mais rápidas e precisas. HUSTLE congela o '
+                           'tempo. Em cada turno, ambos os jogadores escolhem uma ação de um menu '
+                           'de ataques, movimentos e defesas, com pré-visualizações fantasma a '
+                           'mostrar onde cada lutador vai terminar. Quando ambas as escolhas ficam '
+                           'bloqueadas, as ações executam-se simultaneamente numa explosão de '
+                           'animação à velocidade de anime, e o tempo para outra vez para a '
+                           'decisão seguinte. Não testas reflexos: lês o adversário, prevês o '
+                           'próximo movimento dele e punes essa previsão.'),
+                          ('p',
+                           'O resultado parece xadrez jogado à velocidade de um vídeo de melhores '
+                           'momentos. Como a execução é perfeita por desenho, os combos que '
+                           'exigiriam semanas de treino num jogo de luta tradicional acontecem '
+                           'naturalmente quando o teu plano está certo, e cada derrota ensina-te '
+                           'algo sobre distância, tempos ou jogos mentais, não sobre os teus '
+                           'dedos. Os dados de frames e hitboxes ao vivo estão lá para quem quer '
+                           'estudar a fundo, mas o ciclo básico de escolher, prever e olhar '
+                           'percebe-se num só combate. Se gostas desse duelo de previsão em forma '
+                           'leve, as nossas {game:chess-kingdom-masters|batalhas de xadrez} e '
+                           '{cat:strategy|jogos de estratégia} satisfazem o mesmo impulso grátis '
+                           'no navegador.'),
+                          ('h2', 'Personagens, modos e a caixa de areia de repetições'),
+                          ('p',
+                           'O plantel é pequeno mas deliberadamente distinto. O Ninja é um lutador '
+                           'rápido de pressão com projéteis, o Cowboy mistura katana, pistola e '
+                           'teletransporte, o Mago é um zoner técnico que dobra a gravidade e o '
+                           'Robot é um grappler pesado com membros extensíveis que até se pode '
+                           'transformar em carro. Uma quinta personagem juntou-se à lista ao longo '
+                           'da vida do jogo, e amplos controlos de personalização com uma roda de '
+                           'cores completa permitem tornar cada lutador teu. Cada personagem tem '
+                           'mais de vinte movimentos, pelo que a profundidade vem de dominar '
+                           'confrontos, não de memorizar um plantel enorme.'),
+                          ('p',
+                           'O jogo online é o coração do título, com um sistema de salas para '
+                           'amigos e estranhos, e as atualizações de dezembro corrigiram '
+                           'especificamente a observação de salas crossplay e personagens '
+                           'modificadas entre anfitriões móveis e de secretária. O modo individual '
+                           'não é uma campanha com história, mas um coreógrafo de combates: '
+                           'controlas ambos os lutadores, crias cenas cinematográficas e depois '
+                           'vês a repetição automática a toda a velocidade. É uma caixa de areia '
+                           'criativa que explica porque circulam tantos clips de HUSTLE. Para '
+                           'sessões competitivas rápidas entre combates, os nossos jogadores '
+                           'saltam muitas vezes para {game:snake-arena|Snake Arena} ou '
+                           '{game:territory-io-arena|Territory.io Arena} da nossa coleção de '
+                           '{cat:arcade|jogos arcade}.'),
+                          ('h2', 'Preço: premium, sem anúncios nem compras internas'),
+                          ('p',
+                           'HUSTLE custa 4,99 dólares americanos na Google Play, e as fichas da '
+                           'loja confirmam que não há compras na app nem publicidade. É uma oferta '
+                           'refrescantemente simples num mercado móvel dominado pelo free-to-play: '
+                           'pagas uma vez, possuis todo o jogo e nunca vês um temporizador de loja '
+                           'nem um medidor de energia. Os preços variam por país e moeda, pelo que '
+                           'o valor da tua própria página da Google Play é o que conta, mas a '
+                           'estrutura é a mesma em todo o lado.'),
+                          ('p',
+                           'O ritmo de atualizações em dezembro também sugere que a versão Android '
+                           'não ficará para trás. Chegaram versões a 9, 12, 15, 18, 21 e 23 de '
+                           'dezembro, a corrigir papéis de sala, estados de pronto e sincronização '
+                           'de seleção de personagem entre plataformas. Para um programador a '
+                           'solo, essa cadência é um sinal forte de que o móvel é agora uma '
+                           'plataforma de primeira classe para o jogo, não um port posterior.'),
+                          ('h2', 'Porque este lançamento importa para a luta nos telemóveis'),
+                          ('p',
+                           'Os jogos de luta sempre sofreram nos telemóveis, porque os botões '
+                           'virtuais substituem mal um stick arcade. HUSTLE contorna o problema '
+                           'por completo: quando o tempo para e escolhes de um menu, o ecrã tátil '
+                           'não é um compromisso, mas talvez o comando ideal. Junta-se a uma onda '
+                           'de dezembro de lançamentos premium e compatíveis com navegador que '
+                           'provam que os telemóveis podem albergar jogos profundos e reflexivos, '
+                           'não só distrações rápidas. Segue essa onda na nossa {articles|secção '
+                           'de artigos} e aquece a tua previsão com jogos grátis online como '
+                           '{game:knife-master|Knife Master} enquanto decides.'),
+                          ('h2', 'Your Only Move Is HUSTLE no Android: perguntas frequentes'),
+                          ('p',
+                           'Quando saiu no Android? Saiu na Google Play a 1 de dezembro de 2026, '
+                           'desenvolvido e publicado por Ivy Sly, após o primeiro lançamento no '
+                           'Windows a 2 de fevereiro de 2023.'),
+                          ('p',
+                           'Quanto custa? O preço nos EUA é de 4,99 dólares, sem compras internas '
+                           'nem anúncios segundo a Google Play. Exige Android 7.0 ou posterior e '
+                           'está classificado «Para todos 10+».'),
+                          ('p',
+                           'É um jogo de luta real ou de estratégia? Ambos. Usa mecânicas reais de '
+                           'luta, distância, combos e jogos mentais, mas o tempo pausa enquanto '
+                           'ambos os jogadores escolhem os movimentos, que depois se executam '
+                           'simultaneamente. A Google Play classifica-o como estratégia.'),
+                          ('p',
+                           'Os jogadores Android podem lutar contra os de PC? O crossplay foi o '
+                           'foco das atualizações 1.11 de dezembro, incluindo observação de salas '
+                           'crossplay alojadas no móvel e sincronização de personagens '
+                           'modificadas, pelo que a versão móvel foi feita para jogar com a '
+                           'comunidade alargada.')]}}},
+{'date': '2026-12-26',
  'slug': 'replaced-android-december-2026-google-play-cyberpunk-platformer',
  'hero': 'replaced-android-cyberpunk-rooftop-art.webp',
  'hero_kind': 'generated',
