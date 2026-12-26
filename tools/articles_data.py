@@ -17,6 +17,906 @@
 # Arabic copy is Fusha (owner order). No invented statistics or fake news.
 ARTICLES = [
 {'date': '2026-12-26',
+ 'slug': 'replaced-android-december-2026-google-play-cyberpunk-platformer',
+ 'hero': 'replaced-android-cyberpunk-rooftop-art.webp',
+ 'hero_kind': 'generated',
+ 'inline': 'replaced-android-neon-city-night-photo.webp',
+ 'inline_kind': 'real',
+ 'inline_alt': {'en': 'Real photograph of a neon-lit city skyline and river bridge at night, '
+                      'echoing the cyberpunk streets of REPLACED',
+                'ar': 'صورة حقيقية لأفق مدينة مضيء بالنيون وجسر فوق نهر ليلًا، في أجواء تذكّر '
+                      'بشوارع السايبربانك في لعبة REPLACED',
+                'fr': "Photographie réelle d'une skyline urbaine illuminée au néon et d'un pont "
+                      "sur un fleuve la nuit, dans l'ambiance cyberpunk de REPLACED",
+                'es': 'Fotografía real de un horizonte urbano iluminado con neón y un puente sobre '
+                      'un río de noche, con el ambiente ciberpunk de REPLACED',
+                'pt': 'Fotografia real de um horizonte urbano iluminado a néon e de uma ponte '
+                      'sobre um rio à noite, no ambiente cyberpunk de REPLACED'},
+ 'related': ['monster-survivors',
+             'escape-room-mysteries',
+             'knife-master',
+             'shadow-seekers-silhouette-hunt'],
+ 'i18n': {'en': {'title': 'REPLACED on Android: The Cyberpunk Pixel-Art Platformer Reaches Google '
+                          'Play',
+                 'seo_title': 'REPLACED Android Release: Price, Google Play Games and Gameplay | '
+                              'Free Online Games News',
+                 'seo_desc': 'REPLACED launched on Android on 8 December 2026 through Google Play, '
+                             'published by Atari. Price, single-purchase cross-device play, story, '
+                             'Game Awards nomination and what mobile players should know, plus '
+                             'free online games.',
+                 'excerpt': 'Sad Cat Studios and Atari brought REPLACED to Android on 8 December '
+                            '2026. The cinematic 2.5D cyberpunk platformer joins Google Play Games '
+                            'with one purchase across phone, tablet and PC, months after its PC '
+                            'and Xbox debut.',
+                 'body': [('p',
+                           'REPLACED on Android is one of December 2026 most interesting mobile '
+                           'releases, because it is not a cut-down spin-off or a free-to-play '
+                           'remake. Sad Cat Studios and Atari released the full cinematic '
+                           'cyberpunk platformer on Google Play on 8 December 2026, bringing the '
+                           'same story-driven adventure that launched on PC and Xbox Series X|S '
+                           'earlier in the year to phones and tablets. For players who follow new '
+                           'Android games between sessions of free online games in the browser, it '
+                           'is a premium release worth understanding: its price, the Google Play '
+                           'Games single purchase, and life on a smaller screen.'),
+                          ('h2', 'What launched on 8 December: REPLACED comes to Android'),
+                          ('p',
+                           'The Android version was announced in October 2026 and arrived on 8 '
+                           'December with a 10 percent launch discount for its first two weeks. '
+                           'Atari publishes the Android edition, while the port itself was handled '
+                           'by the Poland-based studio The Knights of U. The original game, '
+                           'developed by Sad Cat Studios, first launched on Windows and Xbox '
+                           'Series X|S on 14 April 2026, published there by Coatsink and '
+                           'Thunderful Publishing, and it reached Xbox players day one through '
+                           'Xbox Game Pass.'),
+                          ('p',
+                           'That timeline matters. REPLACED had already built an audience before '
+                           'it ever touched a phone: in October, Sad Cat Studios announced that '
+                           'the game had passed 900,000 players across all platforms. The Android '
+                           'launch therefore was not an experiment with an unknown title, but the '
+                           'expansion of a proven indie hit onto the largest gaming platform in '
+                           'the world. It also landed just two days before The Game Awards 2026, '
+                           'where REPLACED was nominated for Best Debut Indie Game, giving the '
+                           'mobile release a timely wave of attention.'),
+                          ('h2', 'Price and the Google Play Games single purchase'),
+                          ('p',
+                           'REPLACED is a premium game with no free-to-play economy attached. In '
+                           'the United States, the Google Play listing showed 17.99 dollars during '
+                           'the launch offer, down from the standard 19.99 dollars, with the '
+                           'discount ending on 21 December 2026; a check of the listing on 22 '
+                           'December confirmed the full 19.99 dollar price with no sale shown. '
+                           'Prices vary by country and store, so the figure on your own Google '
+                           'Play page is the one that counts.'),
+                          ('p',
+                           'The more important detail is how the purchase works. REPLACED is part '
+                           'of the Google Play Games program, which means a single purchase covers '
+                           'play across compatible Android phones, tablets and Windows PCs, with '
+                           'Google also highlighting cloud saves and optimisation for Googlebook '
+                           'devices alongside mobile and tablet. In practical terms, you can start '
+                           'a chapter on your phone during a commute and continue on a bigger '
+                           'screen at home without buying the game twice. One limit is worth '
+                           'knowing before you pay: owning the game on Steam or Xbox does not '
+                           'currently grant the Google Play version, because those are separate '
+                           'storefronts. The announcement also made no mention of an iOS version, '
+                           'so for now this is an Android and PC story.'),
+                          ('h2', 'The story: an AI trapped in a human body'),
+                          ('p',
+                           'REPLACED is set in an alternate 1980s America scarred by nuclear '
+                           'catastrophe, in and around Phoenix-City. You play R.E.A.C.H., an '
+                           'artificial intelligence created by the Phoenix Corporation and trapped '
+                           'inside a human body it does not fully understand. That premise drives '
+                           'everything: the corporation that built R.E.A.C.H. wants its property '
+                           'back, the city around it is decaying under neon and rain, and the '
+                           'machine inside the man has to learn what survival, loyalty and being '
+                           'human actually mean.'),
+                          ('p',
+                           'It is a single-player, narrative-driven game, and players should set '
+                           'expectations accordingly. There is no multiplayer, no open-world '
+                           'checklist and no live-service season pass. The experience is a '
+                           'directed campaign of exploration, platforming and free-flow combat, '
+                           'closer in spirit to a playable film than to a sandbox. It also carries '
+                           'a Mature 17+ rating for violence, blood and strong language, so '
+                           'despite the beautiful pixel art, this is an adult story rather than a '
+                           'family platformer.'),
+                          ('h2', 'Why the 2.5D pixel-art look matters on a phone'),
+                          ('p',
+                           'The visual identity of REPLACED is its signature. Sad Cat Studios '
+                           'builds detailed 3D environments with modern lighting, depth of field '
+                           'and cinematic camera work, then places 2D pixel-art characters inside '
+                           'them. The result is often called 2.5D: the world has real depth and '
+                           'atmosphere, while the hero and enemies keep the crisp, hand-crafted '
+                           'feel of classic sprite animation. Rain, neon reflections and layered '
+                           'backgrounds do a lot of the storytelling before a single line of '
+                           'dialogue appears.'),
+                          ('p',
+                           'On Android, that style is both an opportunity and a risk. Pixel art '
+                           'scales cleanly to phone screens and the strong silhouettes remain '
+                           'readable at small sizes, but cinematic lighting and dense backgrounds '
+                           'demand careful optimisation. Sad Cat Studios said its top priority for '
+                           'the mobile port was making it feel like the PC and Xbox versions, '
+                           'preserving the signature visuals, atmospheric lighting and cinematic '
+                           'combat intact on a smaller screen. Players on older or weaker devices '
+                           'should still check the Google Play listing for compatibility before '
+                           'buying, since the announcement did not publish detailed minimum '
+                           'specifications or frame-rate targets.'),
+                          ('h2', 'A long road: delays, relocation and a debut nomination'),
+                          ('p',
+                           'REPLACED had a famously long development. It was first announced with '
+                           'a 2022 release window, then slipped repeatedly as the small team '
+                           'refined its ambitious presentation. Sad Cat Studios was originally '
+                           'based in Minsk, Belarus, and the Russo-Ukrainian War significantly '
+                           'affected production, prompting the studio to relocate to Cyprus. '
+                           'Knowing that history makes the finished game, and its Best Debut Indie '
+                           'Game nomination at The Game Awards 2026, feel like a genuine comeback '
+                           'story rather than just another launch.'),
+                          ('p',
+                           'That journey also explains the release strategy. Launching first on PC '
+                           'and Xbox, building word of mouth and passing 900,000 players, then '
+                           'arriving on Android with Atari, a publisher with deep mobile and retro '
+                           'roots, is a sensible order for a premium indie game. Mobile players '
+                           'are often asked to trust that a port will be supported; here, the game '
+                           'arrived already reviewed, already nominated and already proven on '
+                           'other platforms.'),
+                          ('h2', 'What Android players should check before buying'),
+                          ('p',
+                           'Three checks will save disappointment. First, confirm the price in '
+                           'your region now that the launch discount has ended, and remember that '
+                           'one Google Play purchase covers phone, tablet and compatible PC play, '
+                           'which softens the premium price if you own more than one device. '
+                           'Second, check device compatibility on the store listing, especially on '
+                           'older phones, because a cinematic 2.5D game is heavier than a casual '
+                           'puzzler. Third, be honest about taste: if you want short, cheerful '
+                           'sessions, REPLACED is the wrong game; if you want a moody, story-first '
+                           'action platformer you can play in chapters, it is exactly the right '
+                           'one.'),
+                          ('p',
+                           'Between chapters, lighter free online games fill the gaps well. Our '
+                           '{game:monster-survivors|Monster Survivors} delivers fast arena action '
+                           'in the browser, {game:escape-room-mysteries|Escape Room Mysteries} '
+                           'trades neon streets for locked-room deduction, and the '
+                           '{cat:arcade|arcade games} and {cat:puzzle|puzzle games} categories are '
+                           'full of instant-play titles with no download and no account. That '
+                           'contrast is healthy for mobile gaming in 2026: premium narrative games '
+                           'and free browser games now sit side by side on the same phone.'),
+                          ('h2', 'Why this launch matters for Android gaming in 2026'),
+                          ('p',
+                           'The bigger story is what REPLACED represents. For years, premium '
+                           'console-style games reached Android late, compromised or not at all, '
+                           'while the storefronts filled with free-to-play titles. A same-year, '
+                           'full-price, single-purchase release that also runs on PC through '
+                           'Google Play Games points to a different model, one where the phone is '
+                           'treated as a real gaming platform rather than a secondary port. '
+                           'Dispatch made a similar move on mobile in December, and together these '
+                           'launches suggest publishers increasingly see Android players as '
+                           'willing to pay once for a complete game.'),
+                          ('p',
+                           'Whether that model grows will depend on sales and on how well ports '
+                           'like this one run across thousands of different Android devices. But '
+                           'the direction is encouraging for players who prefer finished stories '
+                           'over endless monetisation. We will keep following premium Android '
+                           'releases and browser gaming trends in our {articles|articles section} '
+                           'as 2027 begins.'),
+                          ('h2', 'REPLACED on Android: frequently asked questions'),
+                          ('p',
+                           'When did REPLACED launch on Android? It launched on Google Play on 8 '
+                           'December 2026, published by Atari and ported by The Knights of U. The '
+                           'game first released on PC and Xbox Series X|S on 14 April 2026.'),
+                          ('p',
+                           'How much does REPLACED cost on Android? The standard US price is 19.99 '
+                           'dollars, after a 10 percent launch discount to 17.99 dollars that '
+                           'ended on 21 December 2026. Prices differ by region, so check your '
+                           'local Google Play listing.'),
+                          ('p',
+                           'Does one purchase cover phone, tablet and PC? Yes. REPLACED is part of '
+                           'Google Play Games, so a single Google Play purchase covers compatible '
+                           'Android phones, tablets and Windows PCs, with cloud saves. Owning it '
+                           'on Steam or Xbox does not include the Google Play version.'),
+                          ('p',
+                           'Is REPLACED suitable for children? No. It is rated Mature 17+ for '
+                           'violence, blood and strong language. It is a single-player, '
+                           'story-driven cyberpunk platformer for adult players.'),
+                          ('p',
+                           'Is there an iOS version of REPLACED? No iOS version was mentioned in '
+                           'the Android announcement, so at launch the mobile version is Android '
+                           'only.')]},
+          'ar': {'title': 'لعبة REPLACED على أندرويد: منصات السايبربانك بفن البكسل تصل إلى Google '
+                          'Play',
+                 'seo_title': 'إصدار REPLACED على أندرويد: السعر وGoogle Play Games وأسلوب اللعب | '
+                              'أخبار ألعاب مجانية أونلاين',
+                 'seo_desc': 'صدرت لعبة REPLACED على أندرويد في 8 ديسمبر 2026 عبر Google Play من '
+                             'نشر Atari. السعر والشراء الواحد عبر الهاتف واللوحة والحاسوب والقصة '
+                             'وترشيح جوائز الألعاب، مع ألعاب مجانية أونلاين.',
+                 'excerpt': 'أطلقت Sad Cat Studios وAtari لعبة REPLACED على أندرويد في 8 ديسمبر '
+                            '2026. لعبة المنصات السينمائية بأسلوب 2.5D تنضم إلى Google Play Games '
+                            'بشراء واحد للهاتف واللوحة والحاسوب، بعد أشهر من صدورها على الحاسوب '
+                            'وXbox.',
+                 'body': [('p',
+                           'تُعدّ لعبة REPLACED على أندرويد من أكثر إصدارات الهاتف إثارة للاهتمام '
+                           'في ديسمبر 2026، لأنها ليست نسخة مصغّرة ولا إعادة صنع مجانية. فقد أصدرت '
+                           'Sad Cat Studios وAtari لعبة المنصات السايبربانكية السينمائية كاملة على '
+                           'Google Play في 8 ديسمبر 2026، لتصل المغامرة القصصية نفسها التي صدرت '
+                           'على الحاسوب وXbox Series X|S في وقت سابق من العام إلى الهواتف '
+                           'والألواح. وللاعبين الذين يتابعون ألعاب أندرويد الجديدة بين جلسات ألعاب '
+                           'مجانية أونلاين في المتصفح، هذا إصدار مدفوع يستحق أن يُفهم جيدًا: كم '
+                           'يكلّف، وكيف يعمل الشراء الواحد في Google Play Games، وهل تنجح لعبة '
+                           'مبنية على الأجواء والحركة الدقيقة على شاشة أصغر.'),
+                          ('h2', 'ما الذي صدر في 8 ديسمبر: REPLACED تصل إلى أندرويد'),
+                          ('p',
+                           'أُعلنت نسخة أندرويد في أكتوبر 2026 ووصلت في 8 ديسمبر مع خصم إطلاق '
+                           'بنسبة 10 بالمئة خلال أول أسبوعين. تنشر Atari نسخة أندرويد، بينما تولّى '
+                           'نقلها استوديو The Knights of U البولندي. أما اللعبة الأصلية، من تطوير '
+                           'Sad Cat Studios، فقد صدرت أولًا على Windows وXbox Series X|S في 14 '
+                           'أبريل 2026 من نشر Coatsink وThunderful Publishing، ووصلت إلى لاعبي '
+                           'Xbox من اليوم الأول عبر Xbox Game Pass.'),
+                          ('p',
+                           'هذا التسلسل مهم. فقد بنت REPLACED جمهورها قبل أن تصل إلى أي هاتف: ففي '
+                           'أكتوبر أعلنت Sad Cat Studios أن اللعبة تجاوزت 900 ألف لاعب عبر جميع '
+                           'المنصات. لذلك لم يكن إطلاق أندرويد تجربة لعنوان مجهول، بل توسّع لعبة '
+                           'مستقلة ناجحة إلى أكبر منصة ألعاب في العالم. كما جاء الإطلاق قبل يومين '
+                           'فقط من حفل The Game Awards 2026، حيث رُشّحت REPLACED لجائزة أفضل لعبة '
+                           'مستقلة أولى، فحصلت نسخة الهاتف على موجة اهتمام في وقتها المناسب.'),
+                          ('h2', 'السعر والشراء الواحد في Google Play Games'),
+                          ('p',
+                           'لعبة REPLACED مدفوعة بالكامل بلا اقتصاد مجاني ملحق بها. ففي الولايات '
+                           'المتحدة عرضت صفحة Google Play سعر 17.99 دولارًا خلال عرض الإطلاق، بدل '
+                           'السعر القياسي 19.99 دولارًا، وانتهى الخصم في 21 ديسمبر 2026؛ وأكّد فحص '
+                           'الصفحة في 22 ديسمبر السعر الكامل 19.99 دولارًا دون أي تخفيض. وتختلف '
+                           'الأسعار بحسب البلد والمتجر، فالسعر المعروض في صفحتك المحلية هو '
+                           'المعتمد.'),
+                          ('p',
+                           'الأهم هو طريقة الشراء. فاللعبة جزء من برنامج Google Play Games، ما '
+                           'يعني أن شراءً واحدًا يغطي اللعب على هواتف أندرويد والألواح وأجهزة '
+                           'Windows المتوافقة، مع حفظ سحابي وتحسين لأجهزة Googlebook إلى جانب '
+                           'الهاتف واللوحة. عمليًا يمكنك بدء فصل على هاتفك في الطريق وإكماله على '
+                           'شاشة أكبر في البيت دون شراء اللعبة مرتين. وهناك حدّ يستحق المعرفة قبل '
+                           'الدفع: امتلاك اللعبة على Steam أو Xbox لا يمنحك حاليًا نسخة Google '
+                           'Play، لأنهما متجران منفصلان. كما لم يذكر الإعلان أي نسخة iOS، فالقصة '
+                           'حتى الآن قصة أندرويد وحاسوب.'),
+                          ('h2', 'القصة: ذكاء اصطناعي محبوس في جسد بشري'),
+                          ('p',
+                           'تدور أحداث REPLACED في أمريكا بديلة في ثمانينيات القرن الماضي شوّهتها '
+                           'كارثة نووية، في مدينة Phoenix-City وحولها. تلعب دور R.E.A.C.H.، ذكاء '
+                           'اصطناعي صنعته شركة Phoenix Corporation وحُبس داخل جسد بشري لا يفهمه '
+                           'تمامًا. هذه الفرضية تقود كل شيء: الشركة التي صنعت R.E.A.C.H. تريد '
+                           'استعادة ملكيتها، والمدينة حوله تتحلل تحت النيون والمطر، وعلى الآلة '
+                           'داخل الإنسان أن تتعلّم معنى البقاء والولاء وأن تكون بشرًا.'),
+                          ('p',
+                           'اللعبة فردية قصصية، وعلى اللاعبين ضبط توقعاتهم وفقًا لذلك. لا لعب '
+                           'جماعي ولا قائمة مهام عالم مفتوح ولا مواسم خدمة حية. التجربة حملة '
+                           'موجّهة من الاستكشاف والمنصات والقتال الحر، أقرب إلى فيلم قابل للعب '
+                           'منها إلى صندوق رمل. كما تحمل تصنيف Mature 17+ بسبب العنف والدم '
+                           'والألفاظ القوية، فهي رغم فن البكسل الجميل قصة للبالغين لا لعبة منصات '
+                           'عائلية.'),
+                          ('h2', 'لماذا يهمّ أسلوب 2.5D بفن البكسل على الهاتف'),
+                          ('p',
+                           'الهوية البصرية هي توقيع REPLACED. تبني Sad Cat Studios بيئات ثلاثية '
+                           'الأبعاد مفصّلة بإضاءة حديثة وعمق ميداني وعمل كاميرا سينمائي، ثم تضع '
+                           'شخصيات بكسل ثنائية الأبعاد داخلها. النتيجة تُسمى غالبًا 2.5D: للعالم '
+                           'عمق وأجواء حقيقية، بينما يحتفظ البطل والأعداء بإحساس الرسوم المتحركة '
+                           'الكلاسيكية الواضح. المطر وانعكاسات النيون والخلفيات المتعددة الطبقات '
+                           'تروي الكثير قبل أن تظهر أي جملة حوار.'),
+                          ('p',
+                           'على أندرويد هذا الأسلوب فرصة وخطر معًا. ففن البكسل يتكيّف بوضوح مع '
+                           'شاشات الهاتف وتبقى الصور الظلية القوية مقروءة بأحجام صغيرة، لكن '
+                           'الإضاءة السينمائية والخلفيات الكثيفة تتطلب تحسينًا دقيقًا. وقالت Sad '
+                           'Cat Studios إن أولويتها القصوى في نسخة الهاتف كانت أن تبدو كنسختي '
+                           'الحاسوب وXbox، مع الحفاظ على الصور المميزة والإضاءة الجوية والقتال '
+                           'السينمائي على شاشة أصغر. وعلى أصحاب الأجهزة القديمة أو الأضعف التحقق '
+                           'من التوافق في صفحة Google Play قبل الشراء، إذ لم ينشر الإعلان مواصفات '
+                           'دنيا مفصّلة ولا أهدافًا لمعدل الإطارات.'),
+                          ('h2', 'طريق طويل: تأجيلات وانتقال وترشيح أول'),
+                          ('p',
+                           'عرفت REPLACED تطويرًا طويلًا مشهورًا. أُعلنت أولًا بنافذة إصدار في '
+                           '2022، ثم تأجلت مرارًا بينما صقل الفريق الصغير عرضه الطموح. كان مقر Sad '
+                           'Cat Studios أصلًا في مينسك ببيلاروس، وأثّرت الحرب الروسية الأوكرانية '
+                           'كثيرًا في الإنتاج، فانتقل الاستوديو إلى قبرص. ومعرفة هذا التاريخ تجعل '
+                           'اللعبة المنجزة وترشيحها لأفضل لعبة مستقلة أولى في The Game Awards 2026 '
+                           'قصة عودة حقيقية لا مجرد إطلاق آخر.'),
+                          ('p',
+                           'ويفسّر هذا المسار أيضًا استراتيجية الإصدار. فالإطلاق أولًا على الحاسوب '
+                           'وXbox وبناء السمعة وتجاوز 900 ألف لاعب، ثم الوصول إلى أندرويد مع '
+                           'Atari، الناشر ذي الجذور العميقة في الهاتف والألعاب الكلاسيكية، ترتيب '
+                           'منطقي للعبة مستقلة مدفوعة. غالبًا ما يُطلب من لاعبي الهاتف الوثوق بأن '
+                           'النسخة ستُدعم؛ هنا وصلت اللعبة وقد رُوجعت ورُشّحت وثبت نجاحها على '
+                           'منصات أخرى.'),
+                          ('h2', 'ما الذي ينبغي للاعبي أندرويد التحقق منه قبل الشراء'),
+                          ('p',
+                           'ثلاثة تحققات توفّر خيبة الأمل. أولًا تأكّد من السعر في منطقتك بعد '
+                           'انتهاء خصم الإطلاق، وتذكّر أن شراء Google Play واحدًا يغطي الهاتف '
+                           'واللوحة والحاسوب المتوافق، ما يخفف السعر المدفوع إن امتلكت أكثر من '
+                           'جهاز. ثانيًا تحقّق من توافق الجهاز في صفحة المتجر، خاصة على الهواتف '
+                           'القديمة، لأن لعبة 2.5D سينمائية أثقل من لغز عابر. ثالثًا كن صادقًا '
+                           'بشأن ذوقك: إن أردت جلسات قصيرة مرحة فليست REPLACED لعبتك؛ وإن أردت '
+                           'لعبة منصات حركية كئيبة الأجواء تقودها القصة وتُلعب فصولًا، فهي اللعبة '
+                           'المناسبة تمامًا.'),
+                          ('p',
+                           'وبين الفصول تملأ ألعاب مجانية أونلاين أخفّ الفراغات جيدًا. لعبتنا '
+                           '{game:monster-survivors|Monster Survivors} تقدّم حركة ساحات سريعة في '
+                           'المتصفح، و{game:escape-room-mysteries|Escape Room Mysteries} تستبدل '
+                           'شوارع النيون باستنتاج الغرف المقفلة، وقسما {cat:arcade|ألعاب الأركيد} '
+                           'و{cat:puzzle|ألعاب الألغاز} مليئان بعناوين فورية بلا تنزيل ولا حساب. '
+                           'هذا التباين صحي لألعاب الهاتف في 2026: الألعاب القصصية المدفوعة وألعاب '
+                           'المتصفح المجانية تجلس الآن جنبًا إلى جنب على الهاتف نفسه.'),
+                          ('h2', 'لماذا يهمّ هذا الإطلاق لألعاب أندرويد في 2026'),
+                          ('p',
+                           'القصة الأكبر هي ما تمثّله REPLACED. فلسنوات وصلت الألعاب المدفوعة '
+                           'بأسلوب أجهزة التحكم إلى أندرويد متأخرة أو منقوصة أو لم تصل أصلًا، '
+                           'بينما امتلأت المتاجر بعناوين مجانية. إصدار في العام نفسه بسعر كامل '
+                           'وشراء واحد يعمل أيضًا على الحاسوب عبر Google Play Games يشير إلى نموذج '
+                           'مختلف، يُعامل فيه الهاتف كمنصة ألعاب حقيقية لا نسخة ثانوية. وقامت '
+                           'Dispatch بخطوة مشابهة على الهاتف في ديسمبر، وتوحي هذه الإطلاقات معًا '
+                           'بأن الناشرين يرون لاعبي أندرويد مستعدين للدفع مرة واحدة مقابل لعبة '
+                           'كاملة.'),
+                          ('p',
+                           'وسيعتمد نمو هذا النموذج على المبيعات وعلى مدى جودة عمل نسخ كهذه عبر '
+                           'آلاف أجهزة أندرويد المختلفة. لكن الاتجاه مشجّع للاعبين الذين يفضّلون '
+                           'القصص المنجزة على تحقيق الدخل الذي لا ينتهي. وسنواصل متابعة إصدارات '
+                           'أندرويد المدفوعة واتجاهات ألعاب المتصفح في {articles|قسم المقالات} مع '
+                           'بداية 2027.'),
+                          ('h2', 'REPLACED على أندرويد: أسئلة شائعة'),
+                          ('p',
+                           'متى صدرت REPLACED على أندرويد؟ صدرت على Google Play في 8 ديسمبر 2026، '
+                           'من نشر Atari ونقل The Knights of U. وصدرت اللعبة أولًا على الحاسوب '
+                           'وXbox Series X|S في 14 أبريل 2026.'),
+                          ('p',
+                           'كم تكلّف REPLACED على أندرويد؟ السعر القياسي في الولايات المتحدة 19.99 '
+                           'دولارًا، بعد خصم إطلاق بنسبة 10 بالمئة إلى 17.99 دولارًا انتهى في 21 '
+                           'ديسمبر 2026. وتختلف الأسعار بحسب المنطقة، فراجع صفحة Google Play '
+                           'المحلية.'),
+                          ('p',
+                           'هل يغطي شراء واحد الهاتف واللوحة والحاسوب؟ نعم. اللعبة جزء من Google '
+                           'Play Games، فيغطي شراء Google Play واحد هواتف أندرويد والألواح وأجهزة '
+                           'Windows المتوافقة، مع حفظ سحابي. وامتلاكها على Steam أو Xbox لا يشمل '
+                           'نسخة Google Play.'),
+                          ('p',
+                           'هل تناسب REPLACED الأطفال؟ لا. تصنيفها Mature 17+ بسبب العنف والدم '
+                           'والألفاظ القوية. إنها لعبة منصات سايبربانك فردية قصصية للاعبين '
+                           'البالغين.'),
+                          ('p',
+                           'هل توجد نسخة iOS من REPLACED؟ لم يُذكر أي إصدار iOS في إعلان أندرويد، '
+                           'فنسخة الهاتف عند الإطلاق لأندرويد فقط.')]},
+          'fr': {'title': 'REPLACED sur Android : le jeu de plateforme cyberpunk en pixel art '
+                          'arrive sur Google Play',
+                 'seo_title': 'REPLACED sur Android : prix, Google Play Games et gameplay | '
+                              'Actualités jeux en ligne gratuits',
+                 'seo_desc': 'REPLACED est sorti sur Android le 8 décembre 2026 via Google Play, '
+                             'publié par Atari. Prix, achat unique multi-appareils, histoire, '
+                             "nomination aux Game Awards et l'essentiel pour les joueurs mobiles, "
+                             'plus des jeux en ligne gratuits.',
+                 'excerpt': 'Sad Cat Studios et Atari ont lancé REPLACED sur Android le 8 décembre '
+                            '2026. Le jeu de plateforme cyberpunk cinématographique en 2.5D '
+                            'rejoint Google Play Games avec un achat unique pour téléphone, '
+                            'tablette et PC, quelques mois après ses débuts sur PC et Xbox.',
+                 'body': [('p',
+                           "REPLACED sur Android est l'une des sorties mobiles les plus "
+                           "intéressantes de décembre 2026, car ce n'est ni un spin-off réduit ni "
+                           'un remake free-to-play. Sad Cat Studios et Atari ont publié le jeu de '
+                           'plateforme cyberpunk cinématographique complet sur Google Play le 8 '
+                           'décembre 2026, amenant sur téléphones et tablettes la même aventure '
+                           "narrative sortie plus tôt dans l'année sur PC et Xbox Series X|S. Pour "
+                           'les joueurs qui suivent les nouveaux jeux Android entre des sessions '
+                           "de jeux en ligne gratuits dans le navigateur, c'est une sortie premium "
+                           "à bien comprendre : son prix, le fonctionnement de l'achat unique "
+                           "Google Play Games, et la survie d'un jeu d'ambiance et d'action "
+                           'précise sur un écran plus petit.'),
+                          ('h2', 'Ce qui est sorti le 8 décembre : REPLACED arrive sur Android'),
+                          ('p',
+                           'La version Android, annoncée en octobre 2026, est arrivée le 8 '
+                           'décembre avec une réduction de lancement de 10 pour cent pendant deux '
+                           "semaines. Atari publie l'édition Android, portée par le studio "
+                           'polonais The Knights of U. Le jeu original, développé par Sad Cat '
+                           "Studios, était d'abord sorti sur Windows et Xbox Series X|S le 14 "
+                           'avril 2026, publié par Coatsink et Thunderful Publishing, et '
+                           'accessible dès le premier jour aux joueurs Xbox via le Xbox Game '
+                           'Pass.'),
+                          ('p',
+                           'Cette chronologie compte. REPLACED avait déjà construit son public '
+                           "avant d'atteindre un téléphone : en octobre, Sad Cat Studios annonçait "
+                           'plus de 900 000 joueurs toutes plateformes confondues. Le lancement '
+                           "Android n'était donc pas l'essai d'un titre inconnu, mais l'extension "
+                           "d'un succès indépendant éprouvé vers la plus grande plateforme de jeu "
+                           'au monde. Il est aussi arrivé deux jours avant The Game Awards 2026, '
+                           'où REPLACED était nommé dans la catégorie Meilleur premier jeu '
+                           "indépendant, offrant à la version mobile une vague d'attention "
+                           'bienvenue.'),
+                          ('h2', 'Prix et achat unique Google Play Games'),
+                          ('p',
+                           'REPLACED est un jeu premium, sans économie free-to-play. Aux '
+                           'États-Unis, la fiche Google Play affichait 17,99 dollars pendant '
+                           "l'offre de lancement, au lieu des 19,99 dollars habituels, la "
+                           'réduction se terminant le 21 décembre 2026 ; une vérification le 22 '
+                           'décembre a confirmé le prix plein de 19,99 dollars sans promotion. Les '
+                           'prix varient selon le pays et la boutique : celui de votre fiche '
+                           'locale fait foi.'),
+                          ('p',
+                           "Le point le plus important est le fonctionnement de l'achat. REPLACED "
+                           'fait partie du programme Google Play Games : un seul achat couvre les '
+                           'téléphones Android, tablettes et PC Windows compatibles, Google '
+                           "mettant aussi en avant les sauvegardes cloud et l'optimisation pour "
+                           'les appareils Googlebook. Concrètement, vous pouvez commencer un '
+                           'chapitre sur votre téléphone dans les transports et continuer sur un '
+                           'grand écran à la maison sans payer deux fois. Une limite à connaître : '
+                           'posséder le jeu sur Steam ou Xbox ne donne pas actuellement la version '
+                           'Google Play, car ce sont des boutiques distinctes. Aucune version iOS '
+                           "n'a été mentionnée : pour l'instant, c'est une histoire Android et "
+                           'PC.'),
+                          ('h2', 'Une IA piégée dans un corps humain'),
+                          ('p',
+                           'REPLACED se déroule dans une Amérique alternative des années 1980 '
+                           'marquée par une catastrophe nucléaire, dans et autour de Phoenix-City. '
+                           'Vous incarnez R.E.A.C.H., une intelligence artificielle créée par la '
+                           "Phoenix Corporation et piégée dans un corps humain qu'elle ne comprend "
+                           'pas entièrement. La corporation veut récupérer son bien, la ville se '
+                           "décompose sous le néon et la pluie, et la machine dans l'homme doit "
+                           'apprendre ce que survie, loyauté et humanité signifient vraiment.'),
+                          ('p',
+                           "C'est un jeu solo narratif, et il faut ajuster ses attentes : pas de "
+                           'multijoueur, pas de liste de tâches en monde ouvert, pas de passe de '
+                           "saison. L'expérience est une campagne dirigée d'exploration, de "
+                           "plateforme et de combat fluide, plus proche d'un film jouable que d'un "
+                           'bac à sable. Sa classification Mature 17+ pour violence, sang et '
+                           'langage fort en fait, malgré son magnifique pixel art, une histoire '
+                           'pour adultes et non un jeu de plateforme familial.'),
+                          ('h2', 'Pourquoi le pixel art 2.5D compte sur téléphone'),
+                          ('p',
+                           "L'identité visuelle est la signature de REPLACED. Sad Cat Studios "
+                           'construit des environnements 3D détaillés avec éclairage moderne, '
+                           'profondeur de champ et caméra cinématographique, puis y place des '
+                           'personnages en pixel art 2D. Le résultat, souvent appelé 2.5D, donne '
+                           'au monde une vraie profondeur pendant que le héros et les ennemis '
+                           "gardent la netteté de l'animation sprite classique. Pluie, reflets de "
+                           'néon et arrière-plans en couches racontent beaucoup avant le moindre '
+                           'dialogue.'),
+                          ('p',
+                           'Sur Android, ce style est une chance et un risque. Le pixel art '
+                           "s'adapte proprement aux écrans de téléphone et les silhouettes restent "
+                           "lisibles en petit, mais l'éclairage cinématographique et les décors "
+                           'denses exigent une optimisation soignée. Sad Cat Studios a déclaré que '
+                           'sa priorité pour le portage mobile était de conserver la sensation des '
+                           'versions PC et Xbox, avec visuels signature, éclairage atmosphérique '
+                           'et combat cinématographique intacts sur petit écran. Les joueurs sur '
+                           'appareils anciens vérifieront la compatibilité sur la fiche Google '
+                           "Play, l'annonce n'ayant publié ni configuration minimale détaillée ni "
+                           "objectifs de fréquence d'images."),
+                          ('h2', 'Un long chemin : retards, déménagement et nomination'),
+                          ('p',
+                           "REPLACED a connu un développement notoirement long. Annoncé d'abord "
+                           'pour 2022, il a glissé à plusieurs reprises pendant que la petite '
+                           'équipe peaufinait sa présentation ambitieuse. Sad Cat Studios était à '
+                           "l'origine basé à Minsk, en Biélorussie, et la guerre russo-ukrainienne "
+                           'a fortement affecté la production, poussant le studio à déménager à '
+                           'Chypre. Connaître cette histoire fait du jeu terminé, et de sa '
+                           "nomination aux Game Awards 2026, un vrai retour plutôt qu'un lancement "
+                           'de plus.'),
+                          ('p',
+                           "Ce parcours explique aussi la stratégie : sortir d'abord sur PC et "
+                           'Xbox, construire le bouche-à-oreille, dépasser 900 000 joueurs, puis '
+                           'arriver sur Android avec Atari, éditeur aux racines mobiles et rétro '
+                           "profondes. On demande souvent aux joueurs mobiles de croire qu'un "
+                           'portage sera suivi ; ici, le jeu est arrivé déjà testé, déjà nommé et '
+                           'déjà éprouvé ailleurs.'),
+                          ('h2', 'Ce que les joueurs Android doivent vérifier'),
+                          ('p',
+                           "Trois vérifications évitent les déceptions. D'abord le prix dans votre "
+                           'région maintenant que la réduction est terminée, en gardant en tête '
+                           "qu'un achat Google Play couvre téléphone, tablette et PC compatible. "
+                           "Ensuite la compatibilité de l'appareil, surtout sur les téléphones "
+                           "anciens, car un jeu 2.5D cinématographique est plus lourd qu'un puzzle "
+                           "occasionnel. Enfin l'honnêteté sur ses goûts : pour des sessions "
+                           "courtes et joyeuses, REPLACED n'est pas le bon jeu ; pour une "
+                           "plateforme d'action sombre et narrative à jouer par chapitres, c'est "
+                           'exactement le bon.'),
+                          ('p',
+                           'Entre les chapitres, des jeux en ligne gratuits plus légers '
+                           'remplissent bien les pauses. Notre {game:monster-survivors|Monster '
+                           "Survivors} offre de l'action d'arène rapide dans le navigateur, "
+                           '{game:escape-room-mysteries|Escape Room Mysteries} échange les rues de '
+                           'néon contre la déduction en pièce verrouillée, et les catégories '
+                           "{cat:arcade|jeux d'arcade} et {cat:puzzle|jeux de puzzle} regorgent de "
+                           'titres instantanés sans téléchargement ni compte. Ce contraste est '
+                           'sain pour le jeu mobile en 2026 : jeux narratifs premium et jeux '
+                           'navigateur gratuits cohabitent sur le même téléphone.'),
+                          ('h2', 'Pourquoi ce lancement compte pour Android en 2026'),
+                          ('p',
+                           'La grande histoire est ce que REPLACED représente. Pendant des années, '
+                           'les jeux premium façon console arrivaient sur Android en retard, '
+                           'compromis ou pas du tout, pendant que les boutiques se remplissaient '
+                           'de free-to-play. Une sortie la même année, au prix plein, en achat '
+                           'unique fonctionnant aussi sur PC via Google Play Games, pointe vers un '
+                           'autre modèle, où le téléphone est traité comme une vraie plateforme. '
+                           'Dispatch a fait un mouvement similaire sur mobile en décembre, et '
+                           'ensemble ces lancements suggèrent que les éditeurs voient de plus en '
+                           'plus les joueurs Android prêts à payer une fois pour un jeu complet.'),
+                          ('p',
+                           'La croissance de ce modèle dépendra des ventes et de la qualité de ces '
+                           "portages sur des milliers d'appareils Android différents. Mais la "
+                           'direction encourage les joueurs qui préfèrent les histoires terminées '
+                           'à la monétisation sans fin. Nous continuerons à suivre les sorties '
+                           'Android premium et les tendances du jeu navigateur dans notre '
+                           "{articles|section articles} à l'aube de 2027."),
+                          ('h2', 'REPLACED sur Android : questions fréquentes'),
+                          ('p',
+                           'Quand REPLACED est-il sorti sur Android ? Le 8 décembre 2026 sur '
+                           'Google Play, publié par Atari et porté par The Knights of U. Le jeu '
+                           "était d'abord sorti sur PC et Xbox Series X|S le 14 avril 2026."),
+                          ('p',
+                           'Combien coûte REPLACED sur Android ? Le prix standard américain est de '
+                           '19,99 dollars, après une réduction de lancement de 10 pour cent à '
+                           '17,99 dollars terminée le 21 décembre 2026. Les prix varient selon la '
+                           'région.'),
+                          ('p',
+                           'Un achat couvre-t-il téléphone, tablette et PC ? Oui. REPLACED fait '
+                           'partie de Google Play Games : un achat Google Play couvre les '
+                           'téléphones Android, tablettes et PC Windows compatibles, avec '
+                           "sauvegardes cloud. Le posséder sur Steam ou Xbox n'inclut pas la "
+                           'version Google Play.'),
+                          ('p',
+                           'REPLACED convient-il aux enfants ? Non. Il est classé Mature 17+ pour '
+                           "violence, sang et langage fort. C'est un jeu de plateforme cyberpunk "
+                           'solo et narratif pour adultes.'),
+                          ('p',
+                           "Existe-t-il une version iOS ? Aucune version iOS n'a été mentionnée "
+                           "dans l'annonce Android : au lancement, la version mobile est réservée "
+                           'à Android.')]},
+          'es': {'title': 'REPLACED en Android: el plataformas ciberpunk en pixel art llega a '
+                          'Google Play',
+                 'seo_title': 'REPLACED en Android: precio, Google Play Games y jugabilidad | '
+                              'Noticias de juegos gratis online',
+                 'seo_desc': 'REPLACED se lanzó en Android el 8 de diciembre de 2026 a través de '
+                             'Google Play, publicado por Atari. Precio, compra única '
+                             'multiplataforma, historia, nominación en The Game Awards y lo que '
+                             'deben saber los jugadores móviles, además de juegos gratis online.',
+                 'excerpt': 'Sad Cat Studios y Atari lanzaron REPLACED en Android el 8 de '
+                            'diciembre de 2026. El plataformas ciberpunk cinematográfico en 2.5D '
+                            'se une a Google Play Games con una compra única para teléfono, '
+                            'tableta y PC, meses después de su debut en PC y Xbox.',
+                 'body': [('p',
+                           'REPLACED en Android es uno de los lanzamientos móviles más '
+                           'interesantes de diciembre de 2026, porque no es un derivado recortado '
+                           'ni un remake free-to-play. Sad Cat Studios y Atari publicaron el '
+                           'plataformas ciberpunk cinematográfico completo en Google Play el 8 de '
+                           'diciembre de 2026, llevando a teléfonos y tabletas la misma aventura '
+                           'narrativa que se lanzó antes en el año en PC y Xbox Series X|S. Para '
+                           'quienes siguen los nuevos juegos de Android entre sesiones de juegos '
+                           'gratis online en el navegador, es un lanzamiento premium que conviene '
+                           'entender bien: cuánto cuesta, cómo funciona la compra única de Google '
+                           'Play Games y si un juego de ambiente y acción precisa sobrevive en una '
+                           'pantalla más pequeña.'),
+                          ('h2', 'Lo que se lanzó el 8 de diciembre: REPLACED llega a Android'),
+                          ('p',
+                           'La versión de Android se anunció en octubre de 2026 y llegó el 8 de '
+                           'diciembre con un 10 por ciento de descuento de lanzamiento durante dos '
+                           'semanas. Atari publica la edición de Android, cuyo port realizó el '
+                           'estudio polaco The Knights of U. El juego original, desarrollado por '
+                           'Sad Cat Studios, se lanzó primero en Windows y Xbox Series X|S el 14 '
+                           'de abril de 2026, publicado por Coatsink y Thunderful Publishing, y '
+                           'llegó a los jugadores de Xbox desde el primer día mediante Xbox Game '
+                           'Pass.'),
+                          ('p',
+                           'Esa cronología importa. REPLACED ya había construido su audiencia '
+                           'antes de tocar un teléfono: en octubre, Sad Cat Studios anunció que el '
+                           'juego superaba los 900.000 jugadores en todas las plataformas. El '
+                           'lanzamiento en Android no fue, por tanto, el experimento de un título '
+                           'desconocido, sino la expansión de un éxito independiente probado a la '
+                           'mayor plataforma de juego del mundo. Además llegó solo dos días antes '
+                           'de The Game Awards 2026, donde REPLACED estaba nominado a Mejor juego '
+                           'independiente debut, dando a la versión móvil una oleada de atención '
+                           'muy oportuna.'),
+                          ('h2', 'Precio y compra única de Google Play Games'),
+                          ('p',
+                           'REPLACED es un juego premium sin economía free-to-play. En Estados '
+                           'Unidos, la ficha de Google Play mostró 17,99 dólares durante la oferta '
+                           'de lanzamiento, frente a los 19,99 dólares estándar, con el descuento '
+                           'terminando el 21 de diciembre de 2026; una comprobación el 22 de '
+                           'diciembre confirmó el precio completo de 19,99 dólares sin oferta. Los '
+                           'precios varían por país y tienda, así que manda el de tu ficha local.'),
+                          ('p',
+                           'El detalle más importante es cómo funciona la compra. REPLACED forma '
+                           'parte del programa Google Play Games, lo que significa que una sola '
+                           'compra cubre teléfonos Android, tabletas y PC con Windows compatibles, '
+                           'con Google destacando también guardado en la nube y optimización para '
+                           'dispositivos Googlebook. En la práctica puedes empezar un capítulo en '
+                           'el teléfono durante el trayecto y seguir en una pantalla mayor en casa '
+                           'sin pagar dos veces. Un límite que conviene saber: tener el juego en '
+                           'Steam o Xbox no otorga actualmente la versión de Google Play, porque '
+                           'son tiendas separadas. Tampoco se mencionó versión de iOS, así que por '
+                           'ahora es una historia de Android y PC.'),
+                          ('h2', 'La historia: una IA atrapada en un cuerpo humano'),
+                          ('p',
+                           'REPLACED se ambienta en una América alternativa de los años 80 marcada '
+                           'por una catástrofe nuclear, en Phoenix-City y sus alrededores. Juegas '
+                           'como R.E.A.C.H., una inteligencia artificial creada por la Phoenix '
+                           'Corporation y atrapada dentro de un cuerpo humano que no entiende del '
+                           'todo. La corporación quiere recuperar su propiedad, la ciudad se '
+                           'descompone bajo neón y lluvia, y la máquina dentro del hombre debe '
+                           'aprender qué significan de verdad supervivencia, lealtad y ser '
+                           'humano.'),
+                          ('p',
+                           'Es un juego individual y narrativo, y conviene ajustar expectativas: '
+                           'no hay multijugador, ni lista de tareas de mundo abierto, ni pase de '
+                           'temporada. La experiencia es una campaña dirigida de exploración, '
+                           'plataformas y combate fluido, más cercana a una película jugable que a '
+                           'un sandbox. Su clasificación Mature 17+ por violencia, sangre y '
+                           'lenguaje fuerte lo convierte, pese a su hermoso pixel art, en una '
+                           'historia para adultos y no en un plataformas familiar.'),
+                          ('h2', 'Por qué importa el pixel art 2.5D en el teléfono'),
+                          ('p',
+                           'La identidad visual es la firma de REPLACED. Sad Cat Studios construye '
+                           'entornos 3D detallados con iluminación moderna, profundidad de campo y '
+                           'cámara cinematográfica, y coloca dentro personajes de pixel art 2D. El '
+                           'resultado, a menudo llamado 2.5D, da al mundo profundidad y atmósfera '
+                           'reales mientras el héroe y los enemigos conservan la nitidez de la '
+                           'animación sprite clásica. Lluvia, reflejos de neón y fondos en capas '
+                           'cuentan mucho antes de que aparezca una sola línea de diálogo.'),
+                          ('p',
+                           'En Android ese estilo es oportunidad y riesgo a la vez. El pixel art '
+                           'escala limpio en pantallas de teléfono y las siluetas fuertes se leen '
+                           'en tamaños pequeños, pero la iluminación cinematográfica y los fondos '
+                           'densos exigen optimización cuidadosa. Sad Cat Studios dijo que su '
+                           'máxima prioridad en el port móvil fue que se sintiera como las '
+                           'versiones de PC y Xbox, conservando visuales distintivos, iluminación '
+                           'atmosférica y combate cinematográfico en una pantalla menor. Quienes '
+                           'usen dispositivos antiguos deberían comprobar la compatibilidad en la '
+                           'ficha de Google Play, ya que el anuncio no publicó requisitos mínimos '
+                           'detallados ni objetivos de fotogramas.'),
+                          ('h2', 'Un camino largo: retrasos, mudanza y nominación'),
+                          ('p',
+                           'REPLACED tuvo un desarrollo notoriamente largo. Se anunció primero con '
+                           'ventana de 2022 y luego se retrasó varias veces mientras el pequeño '
+                           'equipo pulía su ambiciosa presentación. Sad Cat Studios tenía su sede '
+                           'originalmente en Minsk, Bielorrusia, y la guerra ruso-ucraniana afectó '
+                           'mucho a la producción, llevando al estudio a mudarse a Chipre. Conocer '
+                           'esa historia convierte el juego terminado, y su nominación a Mejor '
+                           'juego independiente debut en The Game Awards 2026, en una auténtica '
+                           'historia de regreso y no en un lanzamiento más.'),
+                          ('p',
+                           'Ese recorrido también explica la estrategia: lanzar primero en PC y '
+                           'Xbox, construir boca a boca, superar 900.000 jugadores y luego llegar '
+                           'a Android con Atari, editora de profundas raíces móviles y retro. A '
+                           'los jugadores móviles se les suele pedir confianza en que un port '
+                           'tendrá soporte; aquí el juego llegó ya analizado, ya nominado y ya '
+                           'probado en otras plataformas.'),
+                          ('h2', 'Lo que deben comprobar los jugadores de Android'),
+                          ('p',
+                           'Tres comprobaciones ahorran decepciones. Primero, confirma el precio '
+                           'en tu región ahora que terminó el descuento, recordando que una compra '
+                           'de Google Play cubre teléfono, tableta y PC compatible. Segundo, '
+                           'comprueba la compatibilidad del dispositivo, sobre todo en teléfonos '
+                           'antiguos, porque un juego 2.5D cinematográfico pesa más que un puzle '
+                           'casual. Tercero, sé honesto con tu gusto: si quieres sesiones cortas y '
+                           'alegres, REPLACED no es tu juego; si quieres un plataformas de acción '
+                           'oscuro y narrativo para jugar por capítulos, es exactamente el '
+                           'adecuado.'),
+                          ('p',
+                           'Entre capítulos, juegos gratis online más ligeros llenan bien los '
+                           'huecos. Nuestro {game:monster-survivors|Monster Survivors} ofrece '
+                           'acción de arena rápida en el navegador, '
+                           '{game:escape-room-mysteries|Escape Room Mysteries} cambia calles de '
+                           'neón por deducción en habitaciones cerradas, y las categorías de '
+                           '{cat:arcade|juegos arcade} y {cat:puzzle|juegos de puzles} están '
+                           'llenas de títulos instantáneos sin descarga ni cuenta. Ese contraste '
+                           'es sano para el juego móvil en 2026: juegos narrativos premium y '
+                           'juegos gratuitos de navegador conviven ya en el mismo teléfono.'),
+                          ('h2', 'Por qué este lanzamiento importa para Android en 2026'),
+                          ('p',
+                           'La historia mayor es lo que REPLACED representa. Durante años, los '
+                           'juegos premium estilo consola llegaron a Android tarde, recortados o '
+                           'nunca, mientras las tiendas se llenaban de free-to-play. Un '
+                           'lanzamiento el mismo año, a precio completo y con compra única que '
+                           'también funciona en PC mediante Google Play Games apunta a otro '
+                           'modelo, donde el teléfono se trata como plataforma real y no como port '
+                           'secundario. Dispatch hizo un movimiento similar en móvil en diciembre, '
+                           'y juntos estos lanzamientos sugieren que las editoras ven cada vez más '
+                           'a los jugadores de Android dispuestos a pagar una vez por un juego '
+                           'completo.'),
+                          ('p',
+                           'Que ese modelo crezca dependerá de las ventas y de lo bien que '
+                           'funcionen ports como este en miles de dispositivos Android distintos. '
+                           'Pero la dirección anima a quienes prefieren historias terminadas a la '
+                           'monetización sin fin. Seguiremos los lanzamientos premium de Android y '
+                           'las tendencias del juego en navegador en nuestra {articles|sección de '
+                           'artículos} al comenzar 2027.'),
+                          ('h2', 'REPLACED en Android: preguntas frecuentes'),
+                          ('p',
+                           '¿Cuándo se lanzó REPLACED en Android? El 8 de diciembre de 2026 en '
+                           'Google Play, publicado por Atari y con port de The Knights of U. El '
+                           'juego se lanzó primero en PC y Xbox Series X|S el 14 de abril de '
+                           '2026.'),
+                          ('p',
+                           '¿Cuánto cuesta REPLACED en Android? El precio estándar en Estados '
+                           'Unidos es 19,99 dólares, tras un descuento de lanzamiento del 10 por '
+                           'ciento a 17,99 dólares que terminó el 21 de diciembre de 2026. Los '
+                           'precios varían por región.'),
+                          ('p',
+                           '¿Una compra cubre teléfono, tableta y PC? Sí. REPLACED forma parte de '
+                           'Google Play Games, así que una compra de Google Play cubre teléfonos '
+                           'Android, tabletas y PC con Windows compatibles, con guardado en la '
+                           'nube. Tenerlo en Steam o Xbox no incluye la versión de Google Play.'),
+                          ('p',
+                           '¿REPLACED es adecuado para niños? No. Está clasificado Mature 17+ por '
+                           'violencia, sangre y lenguaje fuerte. Es un plataformas ciberpunk '
+                           'individual y narrativo para adultos.'),
+                          ('p',
+                           '¿Hay versión de iOS? No se mencionó ninguna versión de iOS en el '
+                           'anuncio de Android, así que en el lanzamiento la versión móvil es solo '
+                           'para Android.')]},
+          'pt': {'title': 'REPLACED no Android: o plataformas cyberpunk em pixel art chega ao '
+                          'Google Play',
+                 'seo_title': 'REPLACED no Android: preço, Google Play Games e jogabilidade | '
+                              'Notícias de jogos grátis online',
+                 'seo_desc': 'REPLACED foi lançado no Android a 8 de dezembro de 2026 através do '
+                             'Google Play, publicado pela Atari. Preço, compra única '
+                             'multiplataforma, história, nomeação nos Game Awards e o essencial '
+                             'para jogadores móveis, além de jogos grátis online.',
+                 'excerpt': 'A Sad Cat Studios e a Atari lançaram REPLACED no Android a 8 de '
+                            'dezembro de 2026. O plataformas cyberpunk cinematográfico em 2.5D '
+                            'junta-se ao Google Play Games com compra única para telemóvel, tablet '
+                            'e PC, meses depois da estreia em PC e Xbox.',
+                 'body': [('p',
+                           'REPLACED no Android é um dos lançamentos móveis mais interessantes de '
+                           'dezembro de 2026, porque não é um derivado reduzido nem um remake '
+                           'free-to-play. A Sad Cat Studios e a Atari publicaram o plataformas '
+                           'cyberpunk cinematográfico completo no Google Play a 8 de dezembro de '
+                           '2026, levando para telemóveis e tablets a mesma aventura narrativa '
+                           'lançada antes no ano em PC e Xbox Series X|S. Para quem segue novos '
+                           'jogos Android entre sessões de jogos grátis online no navegador, é um '
+                           'lançamento premium que vale a pena entender bem: quanto custa, como '
+                           'funciona a compra única do Google Play Games e se um jogo de ambiente '
+                           'e ação precisa sobrevive num ecrã mais pequeno.'),
+                          ('h2', 'O que saiu a 8 de dezembro: REPLACED chega ao Android'),
+                          ('p',
+                           'A versão Android foi anunciada em outubro de 2026 e chegou a 8 de '
+                           'dezembro com 10 por cento de desconto de lançamento durante duas '
+                           'semanas. A Atari publica a edição Android, cujo port foi feito pelo '
+                           'estúdio polaco The Knights of U. O jogo original, desenvolvido pela '
+                           'Sad Cat Studios, saiu primeiro em Windows e Xbox Series X|S a 14 de '
+                           'abril de 2026, publicado pela Coatsink e Thunderful Publishing, e '
+                           'chegou aos jogadores Xbox desde o primeiro dia através do Xbox Game '
+                           'Pass.'),
+                          ('p',
+                           'Essa cronologia importa. REPLACED já tinha construído público antes de '
+                           'tocar num telemóvel: em outubro, a Sad Cat Studios anunciou mais de '
+                           '900 mil jogadores em todas as plataformas. O lançamento Android não '
+                           'foi, portanto, a experiência de um título desconhecido, mas a expansão '
+                           'de um sucesso independente comprovado para a maior plataforma de jogos '
+                           'do mundo. Chegou ainda dois dias antes dos The Game Awards 2026, onde '
+                           'REPLACED estava nomeado para Melhor Jogo Independente de Estreia, '
+                           'dando à versão móvel uma vaga de atenção oportuna.'),
+                          ('h2', 'Preço e compra única do Google Play Games'),
+                          ('p',
+                           'REPLACED é um jogo premium sem economia free-to-play. Nos Estados '
+                           'Unidos, a página do Google Play mostrava 17,99 dólares durante a '
+                           'oferta de lançamento, face aos 19,99 dólares habituais, com o desconto '
+                           'a terminar a 21 de dezembro de 2026; uma verificação a 22 de dezembro '
+                           'confirmou o preço completo de 19,99 dólares sem promoção. Os preços '
+                           'variam por país e loja, por isso manda o da sua página local.'),
+                          ('p',
+                           'O detalhe mais importante é como funciona a compra. REPLACED faz parte '
+                           'do programa Google Play Games, o que significa que uma só compra cobre '
+                           'telemóveis Android, tablets e PC Windows compatíveis, com a Google a '
+                           'destacar também gravações na nuvem e otimização para dispositivos '
+                           'Googlebook. Na prática, pode começar um capítulo no telemóvel durante '
+                           'o trajeto e continuar num ecrã maior em casa sem pagar duas vezes. Um '
+                           'limite a conhecer: ter o jogo no Steam ou na Xbox não dá atualmente a '
+                           'versão Google Play, porque são lojas separadas. Também não foi '
+                           'mencionada versão iOS, por isso, por agora, é uma história de Android '
+                           'e PC.'),
+                          ('h2', 'A história: uma IA presa num corpo humano'),
+                          ('p',
+                           'REPLACED passa-se numa América alternativa dos anos 80 marcada por uma '
+                           'catástrofe nuclear, em Phoenix-City e arredores. Joga como R.E.A.C.H., '
+                           'uma inteligência artificial criada pela Phoenix Corporation e presa '
+                           'dentro de um corpo humano que não compreende totalmente. A corporação '
+                           'quer recuperar a sua propriedade, a cidade apodrece sob néon e chuva, '
+                           'e a máquina dentro do homem tem de aprender o que sobrevivência, '
+                           'lealdade e ser humano significam realmente.'),
+                          ('p',
+                           'É um jogo individual e narrativo, e convém ajustar expectativas: não '
+                           'há multijogador, nem lista de tarefas de mundo aberto, nem passe de '
+                           'temporada. A experiência é uma campanha dirigida de exploração, '
+                           'plataformas e combate fluido, mais próxima de um filme jogável do que '
+                           'de um sandbox. A classificação Mature 17+ por violência, sangue e '
+                           'linguagem forte faz dele, apesar do belo pixel art, uma história para '
+                           'adultos e não um plataformas familiar.'),
+                          ('h2', 'Porque importa o pixel art 2.5D no telemóvel'),
+                          ('p',
+                           'A identidade visual é a assinatura de REPLACED. A Sad Cat Studios '
+                           'constrói ambientes 3D detalhados com iluminação moderna, profundidade '
+                           'de campo e câmara cinematográfica, e coloca lá dentro personagens de '
+                           'pixel art 2D. O resultado, muitas vezes chamado 2.5D, dá ao mundo '
+                           'profundidade e atmosfera reais enquanto herói e inimigos mantêm a '
+                           'nitidez da animação sprite clássica. Chuva, reflexos de néon e fundos '
+                           'em camadas contam muito antes de surgir uma única linha de diálogo.'),
+                          ('p',
+                           'No Android, esse estilo é oportunidade e risco ao mesmo tempo. O pixel '
+                           'art escala limpo em ecrãs de telemóvel e as silhuetas fortes leem-se '
+                           'em tamanhos pequenos, mas iluminação cinematográfica e fundos densos '
+                           'exigem otimização cuidada. A Sad Cat Studios disse que a sua maior '
+                           'prioridade no port móvel foi fazê-lo sentir-se como as versões PC e '
+                           'Xbox, preservando visuais distintivos, iluminação atmosférica e '
+                           'combate cinematográfico num ecrã menor. Quem usa dispositivos antigos '
+                           'deve verificar a compatibilidade na página do Google Play, pois o '
+                           'anúncio não publicou requisitos mínimos detalhados nem objetivos de '
+                           'fotogramas.'),
+                          ('h2', 'Um caminho longo: atrasos, mudança e nomeação'),
+                          ('p',
+                           'REPLACED teve um desenvolvimento notoriamente longo. Foi anunciado '
+                           'primeiro com janela de 2022 e depois adiado várias vezes enquanto a '
+                           'pequena equipa polia a sua apresentação ambiciosa. A Sad Cat Studios '
+                           'tinha sede originalmente em Minsk, Bielorrússia, e a guerra '
+                           'russo-ucraniana afetou muito a produção, levando o estúdio a mudar-se '
+                           'para Chipre. Conhecer essa história faz do jogo terminado, e da sua '
+                           'nomeação para Melhor Jogo Independente de Estreia nos The Game Awards '
+                           '2026, uma verdadeira história de regresso e não apenas mais um '
+                           'lançamento.'),
+                          ('p',
+                           'Esse percurso também explica a estratégia: lançar primeiro em PC e '
+                           'Xbox, construir boca a boca, passar 900 mil jogadores e depois chegar '
+                           'ao Android com a Atari, editora de profundas raízes móveis e retro. '
+                           'Aos jogadores móveis pede-se muitas vezes confiança de que um port '
+                           'terá suporte; aqui o jogo chegou já analisado, já nomeado e já '
+                           'comprovado noutras plataformas.'),
+                          ('h2', 'O que os jogadores Android devem verificar'),
+                          ('p',
+                           'Três verificações poupam desilusões. Primeiro, confirme o preço na sua '
+                           'região agora que o desconto terminou, lembrando que uma compra Google '
+                           'Play cobre telemóvel, tablet e PC compatível. Segundo, verifique a '
+                           'compatibilidade do dispositivo, sobretudo em telemóveis antigos, '
+                           'porque um jogo 2.5D cinematográfico pesa mais do que um puzzle casual. '
+                           'Terceiro, seja honesto quanto ao gosto: se quer sessões curtas e '
+                           'alegres, REPLACED não é o seu jogo; se quer um plataformas de ação '
+                           'sombrio e narrativo para jogar por capítulos, é exatamente o certo.'),
+                          ('p',
+                           'Entre capítulos, jogos grátis online mais leves preenchem bem os '
+                           'intervalos. O nosso {game:monster-survivors|Monster Survivors} oferece '
+                           'ação de arena rápida no navegador, {game:escape-room-mysteries|Escape '
+                           'Room Mysteries} troca ruas de néon por dedução em salas fechadas, e as '
+                           'categorias de {cat:arcade|jogos arcade} e {cat:puzzle|jogos de puzzle} '
+                           'estão cheias de títulos instantâneos sem download nem conta. Esse '
+                           'contraste é saudável para o jogo móvel em 2026: jogos narrativos '
+                           'premium e jogos gratuitos de navegador convivem já no mesmo '
+                           'telemóvel.'),
+                          ('h2', 'Porque este lançamento importa para o Android em 2026'),
+                          ('p',
+                           'A história maior é o que REPLACED representa. Durante anos, jogos '
+                           'premium estilo consola chegaram ao Android tarde, reduzidos ou nunca, '
+                           'enquanto as lojas se enchiam de free-to-play. Um lançamento no mesmo '
+                           'ano, a preço completo e com compra única que também funciona em PC '
+                           'através do Google Play Games aponta para outro modelo, onde o '
+                           'telemóvel é tratado como plataforma real e não como port secundário. '
+                           'Dispatch fez movimento semelhante no móvel em dezembro, e juntos estes '
+                           'lançamentos sugerem que as editoras veem cada vez mais jogadores '
+                           'Android dispostos a pagar uma vez por um jogo completo.'),
+                          ('p',
+                           'Que esse modelo cresça dependerá das vendas e de como ports como este '
+                           'funcionam em milhares de dispositivos Android diferentes. Mas a '
+                           'direção anima quem prefere histórias terminadas à monetização sem fim. '
+                           'Continuaremos a seguir lançamentos premium Android e tendências do '
+                           'jogo no navegador na nossa {articles|secção de artigos} no início de '
+                           '2027.'),
+                          ('h2', 'REPLACED no Android: perguntas frequentes'),
+                          ('p',
+                           'Quando foi lançado REPLACED no Android? A 8 de dezembro de 2026 no '
+                           'Google Play, publicado pela Atari e com port da The Knights of U. O '
+                           'jogo saiu primeiro em PC e Xbox Series X|S a 14 de abril de 2026.'),
+                          ('p',
+                           'Quanto custa REPLACED no Android? O preço padrão nos Estados Unidos é '
+                           '19,99 dólares, após desconto de lançamento de 10 por cento para 17,99 '
+                           'dólares que terminou a 21 de dezembro de 2026. Os preços variam por '
+                           'região.'),
+                          ('p',
+                           'Uma compra cobre telemóvel, tablet e PC? Sim. REPLACED faz parte do '
+                           'Google Play Games, por isso uma compra Google Play cobre telemóveis '
+                           'Android, tablets e PC Windows compatíveis, com gravações na nuvem. '
+                           'Tê-lo no Steam ou na Xbox não inclui a versão Google Play.'),
+                          ('p',
+                           'REPLACED é adequado para crianças? Não. Está classificado Mature 17+ '
+                           'por violência, sangue e linguagem forte. É um plataformas cyberpunk '
+                           'individual e narrativo para adultos.'),
+                          ('p',
+                           'Existe versão iOS? Não foi mencionada nenhuma versão iOS no anúncio '
+                           'Android, por isso, no lançamento, a versão móvel é só para '
+                           'Android.')]}}},
+{'date': '2026-12-26',
  'slug': 'wuthering-waves-4-0-december-2026-anna-lucielle-sierra-buffalo',
  'hero': 'wuthering-waves-4-0-western-canyon-frontier-photo.webp',
  'hero_kind': 'real',
