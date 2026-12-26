@@ -16,6 +16,743 @@
 #   {game:<slug>|<label>}  {cat:<slug>|<label>}  {articles|<label>}
 # Arabic copy is Fusha (owner order). No invented statistics or fake news.
 ARTICLES = [
+{'date': '2026-12-26',
+ 'slug': 'silksong-steelslayer-free-expansion-2027-steel-assassin-sharpe',
+ 'hero': 'silksong-steelslayer-needle-warrior-assassins-art.webp',
+ 'hero_kind': 'generated',
+ 'inline': 'silksong-steelslayer-silk-thread-needle-photo.webp',
+ 'inline_kind': 'real',
+ 'inline_alt': {'en': 'Close-up of a white silk thread spool with a sewing needle resting on '
+                      'fabric',
+                'ar': 'لقطة قريبة لبكرة خيط حرير أبيض مع إبرة خياطة تستقر على قماش',
+                'fr': 'Gros plan sur une bobine de fil de soie blanc avec une aiguille à coudre '
+                      'posée sur du tissu',
+                'es': 'Primer plano de un carrete de hilo de seda blanco con una aguja de coser '
+                      'sobre tela',
+                'pt': 'Plano próximo de um carretel de fio de seda branco com uma agulha de '
+                      'costura sobre tecido'},
+ 'related': ['monster-survivors',
+             'escape-room-mysteries',
+             'crystal-kingdoms',
+             'shadow-seekers-silhouette-hunt'],
+ 'i18n': {'en': {'title': 'Silksong Steelslayer: Second Free Expansion Confirmed for 2027 With '
+                          'Steel Assassin Sharpe',
+                 'seo_title': 'Silksong Steelslayer DLC: Free 2027 Expansion, Sharpe, Bosses | '
+                              'Free Online Games News',
+                 'seo_desc': 'Team Cherry announced Hollow Knight: Silksong Steelslayer on 22 '
+                             'December 2026: a second free expansion in 2027 with Steel Assassin '
+                             'Sharpe, lethal bosses, new tools and music. Full guide plus free '
+                             'online games.',
+                 'excerpt': 'Team Cherry surprised Silksong players on 22 December 2026 by '
+                            'announcing Steelslayer, a second free expansion arriving in 2027. A '
+                            'trio of lethal assassins led by Steel Assassin Sharpe is coming to '
+                            'Pharloom, with new boss fights, tools and music.',
+                 'body': [('p',
+                           'Hollow Knight: Silksong is getting a second free expansion, and Team '
+                           'Cherry announced it barely eleven days after the first one launched. '
+                           'In a holiday blog post published on 22 December 2026, the studio '
+                           'revealed Steelslayer, a new adventure arriving in 2027 and free for '
+                           'all players. The pitch is short and ominous: the sleeping blades have '
+                           'woken, and a trio of lethal assassins is descending on Pharloom. For '
+                           'anyone who splits their time between big console releases and free '
+                           'online games in the browser, this is one of the most generous '
+                           'announcements of the holiday season.'),
+                          ('h2', 'What Team Cherry announced on 22 December'),
+                          ('p',
+                           'The reveal came inside a year-end post by co-director Ari Gibson, '
+                           'titled around Silksong second expansion and new music, rather than in '
+                           'a big trailer event. Team Cherry confirmed four things clearly: '
+                           'Steelslayer arrives in 2027, it is free for all players, it centres on '
+                           'new lethal boss fights, and it adds new tools to expand Hornet arsenal '
+                           'alongside fresh music from composer Christopher Larkin. A short teaser '
+                           'accompanied the post, focused on the assassins waking rather than on '
+                           'gameplay systems. No exact month, day, file size or starting point '
+                           'inside the game has been announced yet, so any date more precise than '
+                           '2027 is speculation at this stage.'),
+                          ('p',
+                           'That restraint is very Team Cherry. The studio rarely publishes long '
+                           'roadmaps or season-pass calendars; it announces, goes quiet, and '
+                           'ships. Steelslayer was described as already cooking at the studio, '
+                           'which suggests this is not a vague promise for a distant sequel but '
+                           'content in active development. Players who finished Sea of Sorrow '
+                           'quickly now have a concrete reason to keep Hornet needle ready through '
+                           '2027, even if the wait inside that year is still unknown.'),
+                          ('h2', 'Steel Assassin Sharpe leads the deadly trio'),
+                          ('p',
+                           'The headline name is Steel Assassin Sharpe, who leads the deadly unit '
+                           'hunting Hornet. Sharpe is not a brand-new invention for this '
+                           'expansion: he began as a Kickstarter backer character, originally '
+                           'conceived by Jaspal Boodram, and has been part of Hollow Knight '
+                           'universe lore for years. That history is exactly why the announcement '
+                           'landed so strongly with long-time fans. A character promised in the '
+                           'crowdfunding era is finally stepping into the spotlight, and he is not '
+                           'coming alone: Team Cherry describes a trio of lethal assassins, each '
+                           'presumably with a distinct fighting style.'),
+                          ('p',
+                           'Boss design is where Silksong shines brightest, so a combat-focused '
+                           'expansion makes sense. Sea of Sorrow leaned into exploration, with '
+                           'ocean islands, forts and caverns; Steelslayer, by its name and teaser, '
+                           'leans into duels. New tools matter here too, because Hornet build '
+                           'options shape how every boss fight feels. Extra tools could open new '
+                           'routes through old encounters as well as new ones, which is the kind '
+                           'of addition that quietly refreshes the whole game rather than only its '
+                           'new corners.'),
+                          ('h2', 'Sea of Sorrow, the patch and the free soundtrack'),
+                          ('p',
+                           'Context makes the timing remarkable. Sea of Sorrow, Silksong first '
+                           'free expansion, launched on 11 December 2026 for all players, taking '
+                           'Hornet to ocean islands and caverns from a starting point in the Pale '
+                           'Lake area. Eleven days later, Team Cherry announced the second '
+                           'expansion, shared that a second Sea of Sorrow patch was live on PC, '
+                           'and released the expansion soundtrack free on YouTube. In other words, '
+                           'December gave Silksong players a full expansion, a patch, free music '
+                           'and a named 2027 follow-up, all without a price tag beyond the base '
+                           'game.'),
+                          ('p',
+                           'It also sets expectations for how Steelslayer will arrive. Sea of '
+                           'Sorrow was simply an update for owners of the game, and Team Cherry '
+                           'says Steelslayer will be free for all players in the same spirit. The '
+                           'studio has not yet published a platform-by-platform list for '
+                           'Steelslayer or said whether Sea of Sorrow must be finished first, so '
+                           'the honest answer today is: free, 2027, details to come. We will '
+                           'update our coverage in the {articles|articles section} when Team '
+                           'Cherry names a date.'),
+                          ('h2', 'Why free expansions matter in 2026 gaming'),
+                          ('p',
+                           'Steelslayer is a useful counterpoint to how much of the industry now '
+                           'sells post-launch content. Paid DLC, season passes and battle passes '
+                           'are normal, and many are fairly priced, but a second full free '
+                           'expansion changes how players talk about a game. It builds trust, '
+                           'brings lapsed players back, and keeps a single-player title in the '
+                           'news cycle without microtransactions. It is the same player-first '
+                           'logic that makes free online games so durable: remove the price '
+                           'barrier, let the experience speak, and the audience grows. Browser '
+                           'portals do it with instant play and no downloads; Team Cherry does it '
+                           'with free expansions for owners.'),
+                          ('p',
+                           'There is a business logic too, of course. Every free expansion sells '
+                           'more copies of the base game to people who were waiting, and it keeps '
+                           'Silksong visible through 2027 without a marketing blitz. But players '
+                           'do not need to care about the motive to enjoy the result. A trio of '
+                           'assassin bosses, new tools and new Larkin music, for free, is simply a '
+                           'strong deal in a December full of holiday sales competing for the same '
+                           'wallet.'),
+                          ('h2', 'How to prepare, and what to play meanwhile'),
+                          ('p',
+                           'Preparation is simple: finish Sea of Sorrow, experiment with tools you '
+                           'ignored, and keep your save file safe. Because Team Cherry has not '
+                           'said where Steelslayer begins, a completed late-game save is the '
+                           'safest bet, just as Sea of Sorrow started mid-adventure rather than '
+                           'from a fresh file. If the assassin trio is as lethal as advertised, '
+                           'Hornet players will want every health upgrade, silk skill and tool '
+                           'slot they can find before 2027.'),
+                          ('p',
+                           'While waiting, the metroidvania itch is easy to scratch for free. Our '
+                           '{game:monster-survivors|Monster Survivors} delivers waves of monsters '
+                           'and evolving weapons in the browser, '
+                           '{game:escape-room-mysteries|Escape Room Mysteries} trades boss fights '
+                           'for locked-room puzzles, and the {cat:arcade|arcade games} and '
+                           '{cat:puzzle|puzzle games} categories are full of instant-play '
+                           'adventures with no download and no account. That instant access is why '
+                           'browser gaming keeps growing alongside premium releases like '
+                           'Silksong.'),
+                          ('h2', 'Silksong Steelslayer: FAQ'),
+                          ('p',
+                           'When does Steelslayer come out? Team Cherry has only confirmed 2027. '
+                           'The expansion was announced on 22 December 2026, and no month, day or '
+                           'version number has been named yet.'),
+                          ('p',
+                           'How much does Steelslayer cost? Nothing. Team Cherry confirmed it will '
+                           'be free for all Silksong players, just like Sea of Sorrow, with the '
+                           'base game required.'),
+                          ('p',
+                           'Who is Steel Assassin Sharpe? He leads the assassin trio in '
+                           'Steelslayer and began as a Kickstarter backer character originally '
+                           'conceived by Jaspal Boodram, long part of Hollow Knight universe '
+                           'lore.'),
+                          ('p',
+                           'What does Steelslayer add? New lethal boss fights against a trio of '
+                           'assassins, new tools for Hornet arsenal and new music by Christopher '
+                           'Larkin. Team Cherry has not yet promised a new region, a set number of '
+                           'fights or a story length.')]},
+          'ar': {'title': 'Silksong Steelslayer: توسعة ثانية مجانية مؤكدة لعام 2027 مع القاتل '
+                          'الفولاذي Sharpe',
+                 'seo_title': 'توسعة Silksong Steelslayer: مجانية في 2027، Sharpe والزعماء | أخبار '
+                              'ألعاب مجانية أونلاين',
+                 'seo_desc': 'أعلنت Team Cherry في 22 ديسمبر 2026 عن Steelslayer للعبة Hollow '
+                             'Knight: Silksong: توسعة ثانية مجانية في 2027 مع القاتل الفولاذي '
+                             'Sharpe وزعماء قاتلين وأدوات وموسيقى جديدة، إضافة إلى ألعاب مجانية '
+                             'أونلاين.',
+                 'excerpt': 'فاجأت Team Cherry لاعبي Silksong في 22 ديسمبر 2026 بإعلان '
+                            'Steelslayer، توسعة ثانية مجانية تصل في 2027. ثلاثي من القتلة الفتاكين '
+                            'بقيادة القاتل الفولاذي Sharpe قادم إلى Pharloom، مع معارك زعماء '
+                            'وأدوات وموسيقى جديدة.',
+                 'body': [('p',
+                           'ستحصل Hollow Knight: Silksong على توسعة ثانية مجانية، وقد أعلنتها Team '
+                           'Cherry بعد أحد عشر يوما فقط من إطلاق التوسعة الأولى. ففي منشور احتفالي '
+                           'نُشر في 22 ديسمبر 2026، كشف الاستوديو عن Steelslayer، مغامرة جديدة تصل '
+                           'في 2027 ومجانية لجميع اللاعبين. والعرض قصير ومهدد: لقد استيقظت النصال '
+                           'النائمة، وثلاثي من القتلة الفتاكين ينزل على Pharloom. وبالنسبة إلى كل '
+                           'من يقسم وقته بين إصدارات المنصات الكبيرة والألعاب المجانية أونلاين في '
+                           'المتصفح، يُعد هذا من أكثر إعلانات موسم الأعياد سخاء.'),
+                          ('h2', 'ما أعلنته Team Cherry في 22 ديسمبر'),
+                          ('p',
+                           'جاء الكشف داخل منشور نهاية العام للمخرج المشارك Ari Gibson، حول '
+                           'التوسعة الثانية للعبة Silksong والموسيقى الجديدة، لا في حدث عرض كبير. '
+                           'وأكدت Team Cherry أربعة أمور بوضوح: تصل Steelslayer في 2027، وهي '
+                           'مجانية لجميع اللاعبين، وتتمحور حول معارك زعماء قاتلة جديدة، وتضيف '
+                           'أدوات جديدة لتوسيع ترسانة Hornet إلى جانب موسيقى جديدة من الملحن '
+                           'Christopher Larkin. ورافق المنشور عرض تشويقي قصير يركز على استيقاظ '
+                           'القتلة لا على أنظمة اللعب. ولم يُعلن بعد أي شهر أو يوم أو حجم ملف أو '
+                           'نقطة بداية داخل اللعبة، فأي تاريخ أدق من 2027 هو مجرد تكهن في هذه '
+                           'المرحلة.'),
+                          ('p',
+                           'وهذا التحفظ من سمات Team Cherry تماما. فالاستوديو نادرا ما ينشر خرائط '
+                           'طريق طويلة أو تقاويم تصاريح موسمية؛ بل يعلن، ثم يصمت، ثم يصدر. وقد '
+                           'وُصفت Steelslayer بأنها تُطهى بالفعل في الاستوديو، ما يوحي بأنها ليست '
+                           'وعدا غامضا لجزء بعيد بل محتوى قيد التطوير الفعلي. واللاعبون الذين '
+                           'أنهوا Sea of Sorrow بسرعة لديهم الآن سبب ملموس لإبقاء إبرة Hornet '
+                           'جاهزة طوال 2027، حتى لو كان الانتظار داخل ذلك العام ما يزال مجهولا.'),
+                          ('h2', 'القاتل الفولاذي Sharpe يقود الثلاثي الفتاك'),
+                          ('p',
+                           'الاسم الرئيسي هو القاتل الفولاذي Sharpe، الذي يقود الوحدة الفتاكة التي '
+                           'تطارد Hornet. وليس Sharpe اختراعا جديدا تماما لهذه التوسعة: فقد بدأ '
+                           'كشخصية داعم في Kickstarter، صممها أصلا Jaspal Boodram، وكان جزءا من '
+                           'قصص عالم Hollow Knight منذ سنوات. وهذا التاريخ هو بالضبط سبب قوة وقع '
+                           'الإعلان على المعجبين القدامى. فشخصية وُعد بها في عصر التمويل الجماعي '
+                           'تخطو أخيرا إلى دائرة الضوء، وهي لا تأتي وحدها: إذ تصف Team Cherry '
+                           'ثلاثيا من القتلة الفتاكين، لكل منهم على الأرجح أسلوب قتال مميز.'),
+                          ('p',
+                           'وتصميم الزعماء هو حيث تتألق Silksong أكثر، لذا فإن توسعة تركز على '
+                           'القتال منطقية. فقد مالت Sea of Sorrow إلى الاستكشاف، بجزر المحيط '
+                           'والحصون والكهوف؛ أما Steelslayer، باسمها وعرضها التشويقي، فتميل إلى '
+                           'المبارزات. والأدوات الجديدة مهمة هنا أيضا، لأن خيارات بناء Hornet تشكل '
+                           'شعور كل معركة زعيم. فقد تفتح الأدوات الإضافية طرقا جديدة في المواجهات '
+                           'القديمة والجديدة على حد سواء، وهو نوع الإضافة الذي يجدد اللعبة كاملة '
+                           'بهدوء لا أركانها الجديدة فقط.'),
+                          ('h2', 'Sea of Sorrow والتصحيح والموسيقى المجانية'),
+                          ('p',
+                           'يجعل السياق التوقيت استثنائيا. فقد صدرت Sea of Sorrow، التوسعة '
+                           'المجانية الأولى للعبة Silksong، في 11 ديسمبر 2026 لجميع اللاعبين، آخذة '
+                           'Hornet إلى جزر المحيط والكهوف من نقطة بداية في منطقة Pale Lake. وبعد '
+                           'أحد عشر يوما، أعلنت Team Cherry التوسعة الثانية، وشاركت أن تصحيحا '
+                           'ثانيا للعبة Sea of Sorrow أصبح متاحا على الحاسوب، وأصدرت موسيقى '
+                           'التوسعة مجانا على YouTube. وبعبارة أخرى، منح ديسمبر لاعبي Silksong '
+                           'توسعة كاملة وتصحيحا وموسيقى مجانية ومتابعة مسماة لعام 2027، كل ذلك بلا '
+                           'ثمن يتجاوز اللعبة الأساسية.'),
+                          ('p',
+                           'ويحدد ذلك أيضا التوقعات بشأن كيفية وصول Steelslayer. فقد كانت Sea of '
+                           'Sorrow ببساطة تحديثا لأصحاب اللعبة، وتقول Team Cherry إن Steelslayer '
+                           'ستكون مجانية لجميع اللاعبين بالروح نفسها. ولم ينشر الاستوديو بعد قائمة '
+                           'منصات منصة بمنصة لتوسعة Steelslayer ولم يقل إن كان يجب إنهاء Sea of '
+                           'Sorrow أولا، فالجواب الصادق اليوم هو: مجانية، في 2027، والتفاصيل '
+                           'قادمة. وسنحدث تغطيتنا في {articles|قسم المقالات} عندما تسمي Team '
+                           'Cherry تاريخا.'),
+                          ('h2', 'لماذا تهم التوسعات المجانية في ألعاب 2026'),
+                          ('p',
+                           'تُعد Steelslayer نقطة مقابلة مفيدة لكيفية بيع جزء كبير من الصناعة الآن '
+                           'محتوى ما بعد الإطلاق. فالإضافات المدفوعة وتصاريح المواسم وتصاريح '
+                           'المعركة أمر طبيعي، وكثير منها مسعر بعدالة، لكن توسعة ثانية كاملة '
+                           'مجانية تغير طريقة حديث اللاعبين عن لعبة ما. فهي تبني الثقة، وتعيد '
+                           'اللاعبين المنقطعين، وتبقي لعبة فردية في دورة الأخبار بلا معاملات '
+                           'صغيرة. وهي منطق اللاعب أولا نفسه الذي يجعل الألعاب المجانية أونلاين '
+                           'بهذه الديمومة: إزالة حاجز الثمن، وترك التجربة تتكلم، فينمو الجمهور. '
+                           'تفعل بوابات المتصفح ذلك باللعب الفوري وبلا تحميل؛ وتفعله Team Cherry '
+                           'بتوسعات مجانية لأصحاب اللعبة.'),
+                          ('p',
+                           'وهناك منطق تجاري أيضا بالطبع. فكل توسعة مجانية تبيع مزيدا من نسخ '
+                           'اللعبة الأساسية لمن كانوا ينتظرون، وتبقي Silksong ظاهرة طوال 2027 بلا '
+                           'حملة تسويقية صاخبة. لكن اللاعبين لا يحتاجون الاهتمام بالدافع للاستمتاع '
+                           'بالنتيجة. فثلاثي من زعماء القتلة وأدوات جديدة وموسيقى جديدة من Larkin، '
+                           'مجانا، صفقة قوية ببساطة في ديسمبر مليء بتخفيضات الأعياد المتنافسة على '
+                           'المحفظة نفسها.'),
+                          ('h2', 'كيف تستعد، وماذا تلعب في هذه الأثناء'),
+                          ('p',
+                           'الاستعداد بسيط: أنهِ Sea of Sorrow، وجرّب الأدوات التي تجاهلتها، وحافظ '
+                           'على ملف حفظك. ولأن Team Cherry لم تقل أين تبدأ Steelslayer، فإن حفظا '
+                           'مكتملا في نهاية اللعبة هو الرهان الأسلم، تماما كما بدأت Sea of Sorrow '
+                           'في منتصف المغامرة لا من ملف جديد. وإن كان ثلاثي القتلة فتاكا كما '
+                           'يُعلن، فسيحتاج لاعبو Hornet كل ترقية صحة ومهارة حرير وخانة أداة '
+                           'يجدونها قبل 2027.'),
+                          ('p',
+                           'وأثناء الانتظار، من السهل إشباع رغبة ألعاب المترويدفانيا مجانا. '
+                           'فلعبتنا {game:monster-survivors|Monster Survivors} تقدم موجات وحوش '
+                           'وأسلحة متطورة في المتصفح، وتستبدل {game:escape-room-mysteries|Escape '
+                           'Room Mysteries} معارك الزعماء بألغاز الغرف المقفلة، وتمتلئ فئتا '
+                           '{cat:arcade|ألعاب الأركيد} و{cat:puzzle|ألعاب الألغاز} بمغامرات فورية '
+                           'بلا تحميل ولا حساب. وهذا الوصول الفوري هو سبب استمرار نمو ألعاب '
+                           'المتصفح إلى جانب إصدارات مدفوعة مثل Silksong.'),
+                          ('h2', 'الأسئلة الشائعة عن Silksong Steelslayer'),
+                          ('p',
+                           'متى تصدر Steelslayer؟ أكدت Team Cherry عام 2027 فقط. فقد أُعلنت '
+                           'التوسعة في 22 ديسمبر 2026، ولم يُسمَّ بعد أي شهر أو يوم أو رقم نسخة.'),
+                          ('p',
+                           'كم تكلف Steelslayer؟ لا شيء. فقد أكدت Team Cherry أنها ستكون مجانية '
+                           'لجميع لاعبي Silksong، تماما مثل Sea of Sorrow، مع اشتراط اللعبة '
+                           'الأساسية.'),
+                          ('p',
+                           'من هو القاتل الفولاذي Sharpe؟ يقود ثلاثي القتلة في Steelslayer وبدأ '
+                           'كشخصية داعم في Kickstarter صممها أصلا Jaspal Boodram، وكان منذ زمن '
+                           'جزءا من قصص عالم Hollow Knight.'),
+                          ('p',
+                           'ماذا تضيف Steelslayer؟ معارك زعماء قاتلة جديدة ضد ثلاثي من القتلة، '
+                           'وأدوات جديدة لترسانة Hornet، وموسيقى جديدة من Christopher Larkin. ولم '
+                           'تعد Team Cherry بعد بمنطقة جديدة أو عدد محدد من المعارك أو طول قصة.')]},
+          'fr': {'title': 'Silksong Steelslayer : deuxième extension gratuite confirmée pour 2027 '
+                          'avec Steel Assassin Sharpe',
+                 'seo_title': 'Silksong Steelslayer DLC : extension gratuite 2027, Sharpe, boss | '
+                              'Jeux gratuits en ligne',
+                 'seo_desc': 'Team Cherry a annoncé Hollow Knight: Silksong Steelslayer le 22 '
+                             'décembre 2026 : une deuxième extension gratuite en 2027 avec Steel '
+                             'Assassin Sharpe, des boss mortels, de nouveaux outils et de la '
+                             'musique. Guide complet et jeux gratuits en ligne.',
+                 'excerpt': 'Team Cherry a surpris les joueurs de Silksong le 22 décembre 2026 en '
+                            'annonçant Steelslayer, une deuxième extension gratuite prévue en '
+                            '2027. Un trio d’assassins mortels mené par Steel Assassin Sharpe '
+                            'arrive à Pharloom, avec de nouveaux boss, outils et musiques.',
+                 'body': [('p',
+                           'Hollow Knight: Silksong recevra une deuxième extension gratuite, et '
+                           'Team Cherry l’a annoncée à peine onze jours après la sortie de la '
+                           'première. Dans un billet de fêtes publié le 22 décembre 2026, le '
+                           'studio a révélé Steelslayer, une nouvelle aventure prévue en 2027 et '
+                           'gratuite pour tous les joueurs. Le pitch est court et menaçant : les '
+                           'lames endormies se sont réveillées, et un trio d’assassins mortels '
+                           'descend sur Pharloom. Pour quiconque partage son temps entre les '
+                           'grandes sorties console et les jeux gratuits en ligne dans le '
+                           'navigateur, c’est l’une des annonces les plus généreuses de la saison '
+                           'des fêtes.'),
+                          ('h2', 'Ce que Team Cherry a annoncé le 22 décembre'),
+                          ('p',
+                           'La révélation est venue dans un billet de fin d’année du co-directeur '
+                           'Ari Gibson, autour de la deuxième extension de Silksong et de '
+                           'nouvelles musiques, plutôt que dans un grand événement bande-annonce. '
+                           'Team Cherry a confirmé quatre choses clairement : Steelslayer arrive '
+                           'en 2027, elle est gratuite pour tous les joueurs, elle se concentre '
+                           'sur de nouveaux combats de boss mortels, et elle ajoute de nouveaux '
+                           'outils pour élargir l’arsenal de Hornet ainsi que des musiques '
+                           'fraîches du compositeur Christopher Larkin. Un court teaser '
+                           'accompagnait le billet, centré sur le réveil des assassins plutôt que '
+                           'sur les systèmes de jeu. Aucun mois, jour, taille de fichier ou point '
+                           'de départ dans le jeu n’a encore été annoncé : toute date plus précise '
+                           'que 2027 relève donc de la spéculation à ce stade.'),
+                          ('p',
+                           'Cette retenue est très Team Cherry. Le studio publie rarement de '
+                           'longues feuilles de route ou des calendriers de pass saisonniers ; il '
+                           'annonce, se tait, puis livre. Steelslayer a été décrite comme déjà en '
+                           'préparation au studio, ce qui suggère qu’il ne s agit pas d’une vague '
+                           'promesse pour une suite lointaine mais de contenu en développement '
+                           'actif. Les joueurs qui ont terminé Sea of Sorrow rapidement ont '
+                           'maintenant une raison concrète de garder l’aiguille de Hornet prête '
+                           'tout au long de 2027, même si l’attente dans cette année reste '
+                           'inconnue.'),
+                          ('h2', 'Steel Assassin Sharpe mène le trio mortel'),
+                          ('p',
+                           'Le nom vedette est Steel Assassin Sharpe, qui mène l’unité mortelle '
+                           'traquant Hornet. Sharpe n’est pas une invention toute neuve pour cette '
+                           'extension : il a commencé comme personnage de contributeur '
+                           'Kickstarter, conçu à l’origine par Jaspal Boodram, et fait partie de '
+                           'l’univers de Hollow Knight depuis des années. Cette histoire est '
+                           'exactement la raison pour laquelle l’annonce a si fort touché les fans '
+                           'de longue date. Un personnage promis à l’ère du financement '
+                           'participatif entre enfin sous les projecteurs, et il ne vient pas seul '
+                           ': Team Cherry décrit un trio d’assassins mortels, chacun avec '
+                           'vraisemblablement un style de combat distinct.'),
+                          ('p',
+                           'La conception des boss est là où Silksong brille le plus, donc une '
+                           'extension centrée sur le combat a du sens. Sea of Sorrow penchait vers '
+                           'l’exploration, avec ses îles océaniques, forts et cavernes ; '
+                           'Steelslayer, par son nom et son teaser, penche vers les duels. Les '
+                           'nouveaux outils comptent ici aussi, car les choix de construction de '
+                           'Hornet façonnent le ressenti de chaque combat de boss. Des outils '
+                           'supplémentaires pourraient ouvrir de nouvelles routes dans les '
+                           'anciennes rencontres comme dans les nouvelles, le genre d’ajout qui '
+                           'rafraîchit discrètement tout le jeu plutôt que seulement ses nouveaux '
+                           'recoins.'),
+                          ('h2', 'Sea of Sorrow, le patch et la bande-son gratuite'),
+                          ('p',
+                           'Le contexte rend le calendrier remarquable. Sea of Sorrow, la première '
+                           'extension gratuite de Silksong, est sortie le 11 décembre 2026 pour '
+                           'tous les joueurs, emmenant Hornet vers des îles océaniques et des '
+                           'cavernes depuis un point de départ dans la région de Pale Lake. Onze '
+                           'jours plus tard, Team Cherry annonçait la deuxième extension, '
+                           'partageait qu un deuxième patch de Sea of Sorrow était en ligne sur '
+                           'PC, et publiait la bande-son de l’extension gratuitement sur YouTube. '
+                           'En d’autres termes, décembre a offert aux joueurs de Silksong une '
+                           'extension complète, un patch, de la musique gratuite et une suite '
+                           'nommée pour 2027, le tout sans prix au-delà du jeu de base.'),
+                          ('p',
+                           'Cela fixe aussi les attentes sur la façon dont Steelslayer arrivera. '
+                           'Sea of Sorrow était simplement une mise à jour pour les possesseurs du '
+                           'jeu, et Team Cherry dit que Steelslayer sera gratuite pour tous les '
+                           'joueurs dans le même esprit. Le studio n’a pas encore publié de liste '
+                           'plateforme par plateforme pour Steelslayer ni dit si Sea of Sorrow '
+                           'doit être terminée d’abord : la réponse honnête aujourd hui est donc '
+                           'gratuite, 2027, détails à venir. Nous mettrons à jour notre couverture '
+                           'dans la {articles|section articles} quand Team Cherry nommera une '
+                           'date.'),
+                          ('h2', 'Pourquoi les extensions gratuites comptent en 2026'),
+                          ('p',
+                           'Steelslayer est un contrepoint utile à la façon dont une grande partie '
+                           'de l’industrie vend désormais le contenu post-lancement. Les DLC '
+                           'payants, pass saisonniers et pass de bataille sont normaux, et '
+                           'beaucoup sont justement tarifés, mais une deuxième extension complète '
+                           'gratuite change la façon dont les joueurs parlent d’un jeu. Elle '
+                           'construit la confiance, ramène les joueurs partis, et garde un titre '
+                           'solo dans le cycle des nouvelles sans microtransactions. C est la même '
+                           'logique centrée sur le joueur qui rend les jeux gratuits en ligne si '
+                           'durables : retirer la barrière du prix, laisser l’expérience parler, '
+                           'et le public grandit. Les portails navigateur le font avec le jeu '
+                           'instantané sans téléchargement ; Team Cherry le fait avec des '
+                           'extensions gratuites pour les possesseurs.'),
+                          ('p',
+                           'Il y a aussi une logique commerciale, bien sûr. Chaque extension '
+                           'gratuite vend davantage de copies du jeu de base à ceux qui '
+                           'attendaient, et garde Silksong visible tout au long de 2027 sans blitz '
+                           'marketing. Mais les joueurs n’ont pas besoin de se soucier du motif '
+                           'pour profiter du résultat. Un trio de boss assassins, de nouveaux '
+                           'outils et de nouvelles musiques de Larkin, gratuitement, est '
+                           'simplement une belle affaire dans un décembre plein de soldes des '
+                           'fêtes en compétition pour le même portefeuille.'),
+                          ('h2', 'Comment se préparer, et quoi jouer en attendant'),
+                          ('p',
+                           'La préparation est simple : terminez Sea of Sorrow, expérimentez les '
+                           'outils que vous avez ignorés, et gardez votre sauvegarde en sécurité. '
+                           'Comme Team Cherry n’a pas dit où Steelslayer commence, une sauvegarde '
+                           'de fin de jeu complétée est le pari le plus sûr, tout comme Sea of '
+                           'Sorrow commençait au milieu de l’aventure plutôt que depuis un nouveau '
+                           'fichier. Si le trio d’assassins est aussi mortel qu annoncé, les '
+                           'joueurs de Hornet voudront chaque amélioration de santé, compétence de '
+                           'soie et emplacement d’outil trouvable avant 2027.'),
+                          ('p',
+                           'En attendant, l’envie de metroidvania se satisfait gratuitement. Notre '
+                           '{game:monster-survivors|Monster Survivors} livre des vagues de '
+                           'monstres et des armes qui évoluent dans le navigateur, '
+                           '{game:escape-room-mysteries|Escape Room Mysteries} échange les combats '
+                           'de boss contre des énigmes de pièces verrouillées, et les catégories '
+                           '{cat:arcade|jeux d’arcade} et {cat:puzzle|jeux de puzzle} regorgent '
+                           'd’aventures instantanées sans téléchargement ni compte. Cet accès '
+                           'instantané est la raison pour laquelle le jeu navigateur continue de '
+                           'grandir à côté des sorties premium comme Silksong.'),
+                          ('h2', 'Silksong Steelslayer : FAQ'),
+                          ('p',
+                           'Quand sort Steelslayer ? Team Cherry n’a confirmé que 2027. '
+                           'L’extension a été annoncée le 22 décembre 2026, et aucun mois, jour ou '
+                           'numéro de version n’a encore été nommé.'),
+                          ('p',
+                           'Combien coûte Steelslayer ? Rien. Team Cherry a confirmé qu elle sera '
+                           'gratuite pour tous les joueurs de Silksong, comme Sea of Sorrow, le '
+                           'jeu de base étant requis.'),
+                          ('p',
+                           'Qui est Steel Assassin Sharpe ? Il mène le trio d’assassins dans '
+                           'Steelslayer et a commencé comme personnage de contributeur Kickstarter '
+                           'conçu à l’origine par Jaspal Boodram, faisant depuis longtemps partie '
+                           'de l’univers de Hollow Knight.'),
+                          ('p',
+                           'Qu ajoute Steelslayer ? De nouveaux combats de boss mortels contre un '
+                           'trio d’assassins, de nouveaux outils pour l’arsenal de Hornet et de '
+                           'nouvelles musiques de Christopher Larkin. Team Cherry n’a pas encore '
+                           'promis de nouvelle région, de nombre précis de combats ni de longueur '
+                           'd’histoire.')]},
+          'es': {'title': 'Silksong Steelslayer: segunda expansión gratuita confirmada para 2027 '
+                          'con Steel Assassin Sharpe',
+                 'seo_title': 'Silksong Steelslayer DLC: expansión gratuita 2027, Sharpe, jefes | '
+                              'Juegos gratis online',
+                 'seo_desc': 'Team Cherry anunció Hollow Knight: Silksong Steelslayer el 22 de '
+                             'diciembre de 2026: una segunda expansión gratuita en 2027 con Steel '
+                             'Assassin Sharpe, jefes letales, nuevas herramientas y música. Guía '
+                             'completa y juegos gratis online.',
+                 'excerpt': 'Team Cherry sorprendió a los jugadores de Silksong el 22 de diciembre '
+                            'de 2026 al anunciar Steelslayer, una segunda expansión gratuita que '
+                            'llega en 2027. Un trío de asesinos letales liderado por Steel '
+                            'Assassin Sharpe viene a Pharloom, con nuevos jefes, herramientas y '
+                            'música.',
+                 'body': [('p',
+                           'Hollow Knight: Silksong recibirá una segunda expansión gratuita, y '
+                           'Team Cherry la anunció apenas once días después del lanzamiento de la '
+                           'primera. En una publicación festiva del 22 de diciembre de 2026, el '
+                           'estudio reveló Steelslayer, una nueva aventura que llega en 2027 y '
+                           'gratuita para todos los jugadores. La propuesta es corta y ominosa: '
+                           'las hojas dormidas han despertado, y un trío de asesinos letales '
+                           'desciende sobre Pharloom. Para cualquiera que divida su tiempo entre '
+                           'los grandes lanzamientos de consola y los juegos gratis online en el '
+                           'navegador, este es uno de los anuncios más generosos de la temporada '
+                           'festiva.'),
+                          ('h2', 'Lo que Team Cherry anunció el 22 de diciembre'),
+                          ('p',
+                           'La revelación llegó dentro de una publicación de fin de año del '
+                           'codirector Ari Gibson, sobre la segunda expansión de Silksong y nueva '
+                           'música, en lugar de un gran evento con tráiler. Team Cherry confirmó '
+                           'cuatro cosas con claridad: Steelslayer llega en 2027, es gratuita para '
+                           'todos los jugadores, se centra en nuevos combates de jefes letales, y '
+                           'añade nuevas herramientas para ampliar el arsenal de Hornet junto a '
+                           'música fresca del compositor Christopher Larkin. Un breve teaser '
+                           'acompañó la publicación, centrado en el despertar de los asesinos más '
+                           'que en los sistemas de juego. Aún no se ha anunciado ningún mes, día, '
+                           'tamaño de archivo o punto de inicio dentro del juego, así que '
+                           'cualquier fecha más precisa que 2027 es especulación en esta etapa.'),
+                          ('p',
+                           'Esa contención es muy Team Cherry. El estudio rara vez publica largas '
+                           'hojas de ruta o calendarios de pases de temporada; anuncia, guarda '
+                           'silencio y lanza. Steelslayer se describió como ya cocinándose en el '
+                           'estudio, lo que sugiere que no es una vaga promesa para una secuela '
+                           'lejana sino contenido en desarrollo activo. Los jugadores que '
+                           'terminaron Sea of Sorrow rápidamente ahora tienen una razón concreta '
+                           'para mantener la aguja de Hornet lista durante 2027, aunque la espera '
+                           'dentro de ese año siga siendo desconocida.'),
+                          ('h2', 'Steel Assassin Sharpe lidera el trío mortal'),
+                          ('p',
+                           'El nombre principal es Steel Assassin Sharpe, que lidera la unidad '
+                           'mortal que caza a Hornet. Sharpe no es una invención totalmente nueva '
+                           'para esta expansión: comenzó como personaje de patrocinador de '
+                           'Kickstarter, concebido originalmente por Jaspal Boodram, y forma parte '
+                           'del universo de Hollow Knight desde hace años. Esa historia es '
+                           'exactamente la razón por la que el anuncio caló tan hondo entre los '
+                           'fans veteranos. Un personaje prometido en la era del micromecenazgo '
+                           'por fin entra en el foco, y no viene solo: Team Cherry describe un '
+                           'trío de asesinos letales, cada uno presumiblemente con un estilo de '
+                           'lucha distinto.'),
+                          ('p',
+                           'El diseño de jefes es donde Silksong brilla más, así que una expansión '
+                           'centrada en el combate tiene sentido. Sea of Sorrow se inclinó por la '
+                           'exploración, con islas oceánicas, fuertes y cavernas; Steelslayer, por '
+                           'su nombre y su teaser, se inclina por los duelos. Las nuevas '
+                           'herramientas importan aquí también, porque las opciones de '
+                           'construcción de Hornet dan forma a cómo se siente cada combate de '
+                           'jefe. Herramientas extra podrían abrir nuevas rutas en encuentros '
+                           'antiguos y nuevos por igual, el tipo de añadido que renueva '
+                           'silenciosamente todo el juego en lugar de solo sus rincones nuevos.'),
+                          ('h2', 'Sea of Sorrow, el parche y la banda sonora gratuita'),
+                          ('p',
+                           'El contexto hace el calendario notable. Sea of Sorrow, la primera '
+                           'expansión gratuita de Silksong, se lanzó el 11 de diciembre de 2026 '
+                           'para todos los jugadores, llevando a Hornet a islas oceánicas y '
+                           'cavernas desde un punto de inicio en la zona de Pale Lake. Once días '
+                           'después, Team Cherry anunció la segunda expansión, compartió que un '
+                           'segundo parche de Sea of Sorrow estaba disponible en PC, y publicó la '
+                           'banda sonora de la expansión gratis en YouTube. En otras palabras, '
+                           'diciembre dio a los jugadores de Silksong una expansión completa, un '
+                           'parche, música gratuita y una continuación con nombre para 2027, todo '
+                           'sin precio más allá del juego base.'),
+                          ('p',
+                           'También fija expectativas sobre cómo llegará Steelslayer. Sea of '
+                           'Sorrow fue simplemente una actualización para los dueños del juego, y '
+                           'Team Cherry dice que Steelslayer será gratuita para todos los '
+                           'jugadores en el mismo espíritu. El estudio aún no ha publicado una '
+                           'lista plataforma por plataforma para Steelslayer ni ha dicho si Sea of '
+                           'Sorrow debe terminarse primero, así que la respuesta honesta hoy es: '
+                           'gratuita, 2027, detalles por venir. Actualizaremos nuestra cobertura '
+                           'en la {articles|sección de artículos} cuando Team Cherry nombre una '
+                           'fecha.'),
+                          ('h2', 'Por qué importan las expansiones gratuitas en 2026'),
+                          ('p',
+                           'Steelslayer es un contrapunto útil a cómo gran parte de la industria '
+                           'vende ahora el contenido posterior al lanzamiento. Los DLC de pago, '
+                           'pases de temporada y pases de batalla son normales, y muchos tienen '
+                           'precios justos, pero una segunda expansión completa gratuita cambia '
+                           'cómo hablan los jugadores de un juego. Construye confianza, trae de '
+                           'vuelta a jugadores que se fueron, y mantiene un título para un jugador '
+                           'en el ciclo de noticias sin microtransacciones. Es la misma lógica '
+                           'centrada en el jugador que hace tan duraderos los juegos gratis '
+                           'online: eliminar la barrera del precio, dejar que la experiencia '
+                           'hable, y la audiencia crece. Los portales de navegador lo hacen con '
+                           'juego instantáneo y sin descargas; Team Cherry lo hace con expansiones '
+                           'gratuitas para los dueños.'),
+                          ('p',
+                           'También hay una lógica comercial, por supuesto. Cada expansión '
+                           'gratuita vende más copias del juego base a quienes esperaban, y '
+                           'mantiene Silksong visible durante 2027 sin una campaña de marketing. '
+                           'Pero los jugadores no necesitan preocuparse por el motivo para '
+                           'disfrutar el resultado. Un trío de jefes asesinos, nuevas herramientas '
+                           'y nueva música de Larkin, gratis, es simplemente una gran oferta en un '
+                           'diciembre lleno de rebajas festivas compitiendo por la misma cartera.'),
+                          ('h2', 'Cómo prepararse y qué jugar mientras tanto'),
+                          ('p',
+                           'La preparación es simple: termina Sea of Sorrow, experimenta con '
+                           'herramientas que ignoraste y mantén tu partida guardada a salvo. Como '
+                           'Team Cherry no ha dicho dónde empieza Steelslayer, una partida '
+                           'completada de final del juego es la apuesta más segura, igual que Sea '
+                           'of Sorrow empezó a mitad de la aventura en lugar de desde un archivo '
+                           'nuevo. Si el trío de asesinos es tan letal como se anuncia, los '
+                           'jugadores de Hornet querrán cada mejora de salud, habilidad de seda y '
+                           'ranura de herramienta que puedan encontrar antes de 2027.'),
+                          ('p',
+                           'Mientras tanto, las ganas de metroidvania se satisfacen gratis. '
+                           'Nuestro {game:monster-survivors|Monster Survivors} ofrece oleadas de '
+                           'monstruos y armas que evolucionan en el navegador, '
+                           '{game:escape-room-mysteries|Escape Room Mysteries} cambia los combates '
+                           'de jefes por puzles de habitaciones cerradas, y las categorías de '
+                           '{cat:arcade|juegos arcade} y {cat:puzzle|juegos de puzles} están '
+                           'llenas de aventuras instantáneas sin descarga ni cuenta. Ese acceso '
+                           'instantáneo es la razón por la que el juego en navegador sigue '
+                           'creciendo junto a lanzamientos premium como Silksong.'),
+                          ('h2', 'Silksong Steelslayer: preguntas frecuentes'),
+                          ('p',
+                           '¿Cuándo sale Steelslayer? Team Cherry solo ha confirmado 2027. La '
+                           'expansión se anunció el 22 de diciembre de 2026, y aún no se ha '
+                           'nombrado ningún mes, día o número de versión.'),
+                          ('p',
+                           '¿Cuánto cuesta Steelslayer? Nada. Team Cherry confirmó que será '
+                           'gratuita para todos los jugadores de Silksong, igual que Sea of '
+                           'Sorrow, con el juego base requerido.'),
+                          ('p',
+                           '¿Quién es Steel Assassin Sharpe? Lidera el trío de asesinos en '
+                           'Steelslayer y comenzó como personaje de patrocinador de Kickstarter '
+                           'concebido originalmente por Jaspal Boodram, parte desde hace tiempo '
+                           'del universo de Hollow Knight.'),
+                          ('p',
+                           '¿Qué añade Steelslayer? Nuevos combates de jefes letales contra un '
+                           'trío de asesinos, nuevas herramientas para el arsenal de Hornet y '
+                           'nueva música de Christopher Larkin. Team Cherry aún no ha prometido '
+                           'una nueva región, un número fijo de combates ni una duración de '
+                           'historia.')]},
+          'pt': {'title': 'Silksong Steelslayer: segunda expansão gratuita confirmada para 2027 '
+                          'com Steel Assassin Sharpe',
+                 'seo_title': 'Silksong Steelslayer DLC: expansão gratuita 2027, Sharpe, chefes | '
+                              'Jogos grátis online',
+                 'seo_desc': 'A Team Cherry anunciou Hollow Knight: Silksong Steelslayer em 22 de '
+                             'dezembro de 2026: uma segunda expansão gratuita em 2027 com Steel '
+                             'Assassin Sharpe, chefes letais, novas ferramentas e música. Guia '
+                             'completo e jogos grátis online.',
+                 'excerpt': 'A Team Cherry surpreendeu os jogadores de Silksong em 22 de dezembro '
+                            'de 2026 ao anunciar Steelslayer, uma segunda expansão gratuita que '
+                            'chega em 2027. Um trio de assassinos letais liderado por Steel '
+                            'Assassin Sharpe vem para Pharloom, com novos chefes, ferramentas e '
+                            'música.',
+                 'body': [('p',
+                           'Hollow Knight: Silksong receberá uma segunda expansão gratuita, e a '
+                           'Team Cherry anunciou-a apenas onze dias depois do lançamento da '
+                           'primeira. Numa publicação festiva de 22 de dezembro de 2026, o estúdio '
+                           'revelou Steelslayer, uma nova aventura que chega em 2027 e gratuita '
+                           'para todos os jogadores. A proposta é curta e ameaçadora: as lâminas '
+                           'adormecidas acordaram, e um trio de assassinos letais desce sobre '
+                           'Pharloom. Para quem divide o tempo entre os grandes lançamentos de '
+                           'consola e os jogos grátis online no navegador, este é um dos anúncios '
+                           'mais generosos da época festiva.'),
+                          ('h2', 'O que a Team Cherry anunciou em 22 de dezembro'),
+                          ('p',
+                           'A revelação veio dentro de uma publicação de fim de ano do codiretor '
+                           'Ari Gibson, sobre a segunda expansão de Silksong e nova música, em vez '
+                           'de um grande evento com trailer. A Team Cherry confirmou quatro coisas '
+                           'com clareza: Steelslayer chega em 2027, é gratuita para todos os '
+                           'jogadores, centra-se em novos combates de chefes letais, e acrescenta '
+                           'novas ferramentas para alargar o arsenal de Hornet juntamente com '
+                           'música fresca do compositor Christopher Larkin. Um breve teaser '
+                           'acompanhou a publicação, centrado no despertar dos assassinos mais do '
+                           'que nos sistemas de jogo. Ainda não foi anunciado nenhum mês, dia, '
+                           'tamanho de ficheiro ou ponto de início dentro do jogo, por isso '
+                           'qualquer data mais precisa do que 2027 é especulação nesta fase.'),
+                          ('p',
+                           'Essa contenção é muito Team Cherry. O estúdio raramente publica longos '
+                           'roteiros ou calendários de passes de temporada; anuncia, fica em '
+                           'silêncio e lança. Steelslayer foi descrita como já a cozinhar no '
+                           'estúdio, o que sugere que não é uma vaga promessa para uma sequela '
+                           'distante mas conteúdo em desenvolvimento ativo. Os jogadores que '
+                           'terminaram Sea of Sorrow rapidamente têm agora uma razão concreta para '
+                           'manter a agulha de Hornet pronta durante 2027, mesmo que a espera '
+                           'dentro desse ano continue desconhecida.'),
+                          ('h2', 'Steel Assassin Sharpe lidera o trio mortal'),
+                          ('p',
+                           'O nome principal é Steel Assassin Sharpe, que lidera a unidade mortal '
+                           'que caça Hornet. Sharpe não é uma invenção totalmente nova para esta '
+                           'expansão: começou como personagem de apoiante do Kickstarter, '
+                           'concebido originalmente por Jaspal Boodram, e faz parte do universo de '
+                           'Hollow Knight há anos. Essa história é exatamente a razão pela qual o '
+                           'anúncio tocou tão fundo os fãs veteranos. Uma personagem prometida na '
+                           'era do financiamento coletivo entra finalmente em destaque, e não vem '
+                           'sozinha: a Team Cherry descreve um trio de assassinos letais, cada um '
+                           'presumivelmente com um estilo de luta distinto.'),
+                          ('p',
+                           'O design de chefes é onde Silksong brilha mais, por isso uma expansão '
+                           'centrada no combate faz sentido. Sea of Sorrow inclinou-se para a '
+                           'exploração, com ilhas oceânicas, fortes e cavernas; Steelslayer, pelo '
+                           'nome e pelo teaser, inclina-se para os duelos. As novas ferramentas '
+                           'importam aqui também, porque as opções de construção de Hornet moldam '
+                           'como cada combate de chefe se sente. Ferramentas extra poderiam abrir '
+                           'novas rotas em encontros antigos e novos por igual, o tipo de '
+                           'acrescento que renova silenciosamente todo o jogo em vez de apenas os '
+                           'seus cantos novos.'),
+                          ('h2', 'Sea of Sorrow, o patch e a banda sonora gratuita'),
+                          ('p',
+                           'O contexto torna o calendário notável. Sea of Sorrow, a primeira '
+                           'expansão gratuita de Silksong, foi lançada em 11 de dezembro de 2026 '
+                           'para todos os jogadores, levando Hornet a ilhas oceânicas e cavernas a '
+                           'partir de um ponto de início na zona de Pale Lake. Onze dias depois, a '
+                           'Team Cherry anunciou a segunda expansão, partilhou que um segundo '
+                           'patch de Sea of Sorrow estava disponível no PC, e publicou a banda '
+                           'sonora da expansão grátis no YouTube. Por outras palavras, dezembro '
+                           'deu aos jogadores de Silksong uma expansão completa, um patch, música '
+                           'gratuita e uma continuação com nome para 2027, tudo sem preço além do '
+                           'jogo base.'),
+                          ('p',
+                           'Também define expectativas sobre como Steelslayer chegará. Sea of '
+                           'Sorrow foi simplesmente uma atualização para os donos do jogo, e a '
+                           'Team Cherry diz que Steelslayer será gratuita para todos os jogadores '
+                           'no mesmo espírito. O estúdio ainda não publicou uma lista plataforma a '
+                           'plataforma para Steelslayer nem disse se Sea of Sorrow deve ser '
+                           'terminada primeiro, por isso a resposta honesta hoje é: gratuita, '
+                           '2027, detalhes a caminho. Atualizaremos a nossa cobertura na '
+                           '{articles|secção de artigos} quando a Team Cherry nomear uma data.'),
+                          ('h2', 'Porque importam as expansões gratuitas em 2026'),
+                          ('p',
+                           'Steelslayer é um contraponto útil à forma como grande parte da '
+                           'indústria vende agora o conteúdo pós-lançamento. DLC pagos, passes de '
+                           'temporada e passes de batalha são normais, e muitos têm preços justos, '
+                           'mas uma segunda expansão completa gratuita muda como os jogadores '
+                           'falam de um jogo. Constrói confiança, traz de volta jogadores que '
+                           'partiram, e mantém um título a solo no ciclo de notícias sem '
+                           'microtransações. É a mesma lógica centrada no jogador que torna os '
+                           'jogos grátis online tão duradouros: remover a barreira do preço, '
+                           'deixar a experiência falar, e o público cresce. Os portais de '
+                           'navegador fazem-no com jogo instantâneo e sem downloads; a Team Cherry '
+                           'faz-lo com expansões gratuitas para os donos.'),
+                          ('p',
+                           'Também há uma lógica comercial, claro. Cada expansão gratuita vende '
+                           'mais cópias do jogo base a quem esperava, e mantém Silksong visível '
+                           'durante 2027 sem uma campanha de marketing. Mas os jogadores não '
+                           'precisam de se preocupar com o motivo para desfrutar o resultado. Um '
+                           'trio de chefes assassinos, novas ferramentas e nova música de Larkin, '
+                           'grátis, é simplesmente uma grande oferta num dezembro cheio de saldos '
+                           'festivos a competir pela mesma carteira.'),
+                          ('h2', 'Como preparar-se e o que jogar entretanto'),
+                          ('p',
+                           'A preparação é simples: termina Sea of Sorrow, experimenta ferramentas '
+                           'que ignoraste e mantém o teu ficheiro guardado em segurança. Como a '
+                           'Team Cherry não disse onde Steelslayer começa, um guardado completado '
+                           'de fim de jogo é a aposta mais segura, tal como Sea of Sorrow começou '
+                           'a meio da aventura em vez de a partir de um ficheiro novo. Se o trio '
+                           'de assassinos for tão letal como anunciado, os jogadores de Hornet vão '
+                           'querer cada melhoria de saúde, habilidade de seda e espaço de '
+                           'ferramenta que encontrarem antes de 2027.'),
+                          ('p',
+                           'Entretanto, a vontade de metroidvania satisfaz-se grátis. O nosso '
+                           '{game:monster-survivors|Monster Survivors} oferece vagas de monstros e '
+                           'armas que evoluem no navegador, {game:escape-room-mysteries|Escape '
+                           'Room Mysteries} troca combates de chefes por puzzles de salas '
+                           'fechadas, e as categorias de {cat:arcade|jogos arcade} e '
+                           '{cat:puzzle|jogos de puzzle} estão cheias de aventuras instantâneas '
+                           'sem download nem conta. Esse acesso instantâneo é a razão pela qual o '
+                           'jogo no navegador continua a crescer ao lado de lançamentos premium '
+                           'como Silksong.'),
+                          ('h2', 'Silksong Steelslayer: perguntas frequentes'),
+                          ('p',
+                           'Quando sai Steelslayer? A Team Cherry só confirmou 2027. A expansão '
+                           'foi anunciada em 22 de dezembro de 2026, e ainda não foi nomeado '
+                           'nenhum mês, dia ou número de versão.'),
+                          ('p',
+                           'Quanto custa Steelslayer? Nada. A Team Cherry confirmou que será '
+                           'gratuita para todos os jogadores de Silksong, tal como Sea of Sorrow, '
+                           'com o jogo base necessário.'),
+                          ('p',
+                           'Quem é Steel Assassin Sharpe? Lidera o trio de assassinos em '
+                           'Steelslayer e começou como personagem de apoiante do Kickstarter '
+                           'concebido originalmente por Jaspal Boodram, parte há muito do universo '
+                           'de Hollow Knight.'),
+                          ('p',
+                           'O que acrescenta Steelslayer? Novos combates de chefes letais contra '
+                           'um trio de assassinos, novas ferramentas para o arsenal de Hornet e '
+                           'nova música de Christopher Larkin. A Team Cherry ainda não prometeu '
+                           'uma nova região, um número fixo de combates nem uma duração de '
+                           'história.')]}}},
 {'date': '2026-12-25',
  'slug': 'dream-league-soccer-2027-december-2026-player-collections',
  'hero': 'dream-league-soccer-2027-stadium-night-photo.webp',
