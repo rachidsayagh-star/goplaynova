@@ -17,6 +17,708 @@
 # Arabic copy is Fusha (owner order). No invented statistics or fake news.
 ARTICLES = [
 {'date': '2026-12-26',
+ 'slug': 'wuthering-waves-4-0-december-2026-anna-lucielle-sierra-buffalo',
+ 'hero': 'wuthering-waves-4-0-western-canyon-frontier-photo.webp',
+ 'hero_kind': 'real',
+ 'inline': 'wuthering-waves-4-0-strider-mechsuit-frontier-art.webp',
+ 'inline_kind': 'generated',
+ 'inline_alt': {'en': 'Original artwork of a traveler in a white and orange mechsuit flying over a '
+                      'western frontier canyon town at sunset',
+                'ar': 'عمل فني أصلي لمسافرة ترتدي بدلة ميك بيضاء وبرتقالية تحلّق فوق بلدة حدودية '
+                      'غربية في وادٍ عند الغروب',
+                'fr': "Illustration originale d'une voyageuse en mecha blanc et orange survolant "
+                      'une ville frontière occidentale dans un canyon au coucher du soleil',
+                'es': 'Ilustración original de una viajera con un mecha blanco y naranja volando '
+                      'sobre un pueblo fronterizo occidental en un cañón al atardecer',
+                'pt': 'Ilustração original de uma viajante com um mecha branco e laranja voando '
+                      'sobre uma cidade de fronteira ocidental num cânion ao pôr do sol'},
+ 'related': ['monster-survivors',
+             'crystal-kingdoms',
+             'shadow-seekers-silhouette-hunt',
+             'snake-arena'],
+ 'i18n': {'en': {'title': 'Wuthering Waves 4.0: Anna, Lucielle, Sierra Buffalo and the Free '
+                          'Strider Mechsuit',
+                 'seo_title': 'Wuthering Waves 4.0 Guide: Anna, Lucielle, Banners, Sierra Buffalo '
+                              '| Free Online Games News',
+                 'seo_desc': 'Wuthering Waves Version 4.0 Embers of the Everbright launched 22 '
+                             'December 2026 with Anna, Lucielle, Sierra Buffalo, a free Strider '
+                             'Mechsuit, underwater exploration and the Cyberpunk: Edgerunners '
+                             'return. Full guide plus free online games.',
+                 'excerpt': 'Kuro Games launched Wuthering Waves 4.0, Embers of the Everbright, on '
+                            '22 December 2026. A year-long chapter begins in the western New '
+                            'Federation with Anna, Lucielle, a free flying Strider Mechsuit, the '
+                            'first underwater area and Lucy and Rebecca returning.',
+                 'body': [('p',
+                           'Wuthering Waves 4.0 is live, and it is the biggest reset the '
+                           'free-to-play action RPG has had in a year. Kuro Games released Version '
+                           '4.0, Embers of the Everbright, on 22 December 2026, opening a '
+                           'brand-new region, a new main story chapter and a year-long storyline '
+                           'that will run through 2027. Two new five-star Resonators, Anna and '
+                           'Lucielle, headline the banners, every player gets a free Strider '
+                           'Mechsuit for land, sea and air, and the Cyberpunk: Edgerunners '
+                           'collaboration returns for the whole version. For players who mix big '
+                           'gacha releases with free online games in the browser, this is the '
+                           'holiday update to plan around.'),
+                          ('h2', 'What launched on 22 December: Embers of the Everbright'),
+                          ('p',
+                           'Version 4.0 is described by Kuro Games as the start of the game first '
+                           'Chapter of the Year, a single story arc that continues across updates '
+                           'throughout 2027 instead of ending with each version. Rover journey '
+                           'moves to the New Federation, beginning in Sierra Buffalo, a '
+                           'western-inspired frontier region. Main Quest Chapter V Act I, Rustbone '
+                           'Plaint, carries the campaign there, alongside the Tales Quest Dust on '
+                           'the Old Trail, which rewards a free four-star Broadblade called Old '
+                           'Fang. Maintenance compensation of 300 Astrite was also issued when the '
+                           'servers reopened.'),
+                          ('p',
+                           'The scale is what makes this more than a routine patch. A new region, '
+                           'a new chapter, a new traversal system, a new explorable underwater '
+                           'area, two new five-star characters, returning collaboration banners, '
+                           'new Echoes and two new Sonata Effects all landed in one version. That '
+                           'is the kind of x.0 update players save currency for months to meet, '
+                           'and Kuro timed it for the Christmas week when most players have time '
+                           'to explore.'),
+                          ('h2',
+                           'Sierra Buffalo, the Strider Mechsuit and the first underwater area'),
+                          ('p',
+                           'Sierra Buffalo gives Wuthering Waves a frontier identity it has never '
+                           'had: dust plains, canyon country and a land shaped by the Resonator '
+                           'Wars. Exploration changes with the Strider Mechsuit, a free wearable '
+                           'mech available to expand both travel and combat across land, sea and '
+                           'air. Flying and diving in one suit removes the old friction of '
+                           'swapping traversal tools, and it makes the wide western map feel built '
+                           'for speed rather than for walking between markers.'),
+                          ('p',
+                           'Version 4.0 also introduces the game first freely explorable '
+                           'underwater area, a genuine first for the series. Underwater '
+                           'exploration has been a headline feature in rival open-world games, so '
+                           'its arrival here closes a long-standing gap. Events fill the region at '
+                           'launch, including the Buffalo Gold Rush area exploration event, a '
+                           'photo collection event and mechsuit combat activities, giving '
+                           'returning players structured reasons to clear the map instead of '
+                           'wandering it once and leaving.'),
+                          ('h2', 'Anna and Lucielle: the 4.0 banners explained'),
+                          ('p',
+                           'Anna leads Phase I from 22 December. She is a five-star Fusion '
+                           'Resonator who fights with a Rectifier, and her signature five-star '
+                           'weapon is Nightmare Desire. Aemeath and Mornye rerun alongside her, so '
+                           'Phase I mixes one brand-new unit with two returning favourites. Phase '
+                           'I banners run until 14 January 2027 at 09:59 server time, which gives '
+                           'players roughly three weeks to decide before the rotation changes.'),
+                          ('p',
+                           'Lucielle follows in Phase II from 14 January 2027. She is a five-star '
+                           'Spectro Resonator armed with Pistols, with the signature weapon Meow, '
+                           'while Qingxiao and Denia return beside her. Across the whole version, '
+                           'the Cyberpunk: Edgerunners collaboration also returns: Lucy and '
+                           'Rebecca are available again on their collaboration Convenes, with '
+                           'their weapons Spectral Trigger and Skull Thrasher. For many players '
+                           'that rerun is the real headline, because collaboration characters are '
+                           'usually the hardest to obtain once their first window closes.'),
+                          ('h2', 'Why a year-long chapter matters for free-to-play games'),
+                          ('p',
+                           'The Chapter of the Year idea is a quiet but important shift. '
+                           'Live-service games often reset their story every few versions, which '
+                           'makes it hard for new and returning players to feel a long arc '
+                           'building. Committing to one chapter through 2027 tells players their '
+                           'time in the New Federation will keep paying off, and it gives Kuro a '
+                           'full year to develop the frontier cast instead of rushing them. It is '
+                           'the same retention logic that keeps free online games healthy: give '
+                           'players a reason to come back next week, not only a reason to log in '
+                           'today.'),
+                          ('p',
+                           'There is a business side too. A strong x.0 launch sells the next '
+                           'twelve months of banners, because players who invest in Anna or '
+                           'Lucielle today are invested in the region and story that follow. But '
+                           'players benefit first here: a free mechsuit, a free four-star weapon, '
+                           'maintenance Astrite and a returning collaboration are all value that '
+                           'does not require opening a wallet, which is exactly how a free-to-play '
+                           'game earns trust during its biggest week of the year.'),
+                          ('h2', 'How to start 4.0, and what to play meanwhile'),
+                          ('p',
+                           'Start with Chapter V Act I so Sierra Buffalo, the Strider Mechsuit and '
+                           'the underwater area unlock in story order, then clear Dust on the Old '
+                           'Trail for the free Old Fang. Spend your first sessions on exploration '
+                           'events while the map is fresh, and decide on Anna before 14 January if '
+                           'Fusion damage is what your roster lacks; if Spectro or the Edgerunners '
+                           'rerun matters more, saving through Phase I is a perfectly reasonable '
+                           'plan. Check the countdown on the Convene screen in your own server '
+                           'time before the final day.'),
+                          ('p',
+                           'Between Wuthering Waves sessions, the action itch is easy to scratch '
+                           'for free. Our {game:monster-survivors|Monster Survivors} delivers '
+                           'waves of monsters and evolving weapons in the browser, '
+                           '{game:crystal-kingdoms|Crystal Kingdoms} trades banners for kingdom '
+                           'building, and the {cat:arcade|arcade games} and {cat:strategy|strategy '
+                           'games} categories are full of instant-play titles with no download and '
+                           'no account. That instant access is why browser gaming keeps growing '
+                           'alongside premium and gacha releases. We will follow the New '
+                           'Federation chapter in our {articles|articles section} as 2027 updates '
+                           'arrive.'),
+                          ('h2', 'Wuthering Waves 4.0: FAQ'),
+                          ('p',
+                           'When did Wuthering Waves 4.0 launch? Version 4.0, Embers of the '
+                           'Everbright, launched on 22 December 2026 after maintenance, opening '
+                           'the New Federation and Sierra Buffalo.'),
+                          ('p',
+                           'Who are the new characters in 4.0? Anna, a five-star Fusion Rectifier '
+                           'user, leads Phase I until 14 January 2027. Lucielle, a five-star '
+                           'Spectro Pistols user, leads Phase II from 14 January 2027.'),
+                          ('p',
+                           'Is the Strider Mechsuit free? Yes. The Strider Mechsuit is a free new '
+                           'traversal and combat system for land, sea and air, introduced with the '
+                           'Sierra Buffalo region.'),
+                          ('p',
+                           'Are Lucy and Rebecca back? Yes. The Cyberpunk: Edgerunners '
+                           'collaboration returns for the whole of Version 4.0, with Lucy and '
+                           'Rebecca available again on their collaboration banners.')]},
+          'ar': {'title': 'Wuthering Waves 4.0: آنا ولوسييل وSierra Buffalo وبدلة Strider المجانية',
+                 'seo_title': 'دليل Wuthering Waves 4.0: آنا ولوسييل والبانرات وSierra Buffalo | '
+                              'أخبار ألعاب مجانية أونلاين',
+                 'seo_desc': 'أُطلق تحديث Wuthering Waves 4.0 بعنوان Embers of the Everbright في '
+                             '22 ديسمبر 2026 مع آنا ولوسييل وSierra Buffalo وبدلة Strider مجانية '
+                             'واستكشاف تحت الماء وعودة Cyberpunk: Edgerunners، إضافة إلى ألعاب '
+                             'مجانية أونلاين.',
+                 'excerpt': 'أطلقت Kuro Games تحديث Wuthering Waves 4.0 بعنوان Embers of the '
+                            'Everbright في 22 ديسمبر 2026. يبدأ فصل يمتد عاما كاملا في New '
+                            'Federation الغربية مع آنا ولوسييل وبدلة Strider الطائرة المجانية وأول '
+                            'منطقة تحت الماء وعودة Lucy وRebecca.',
+                 'body': [('p',
+                           'أصبح تحديث Wuthering Waves 4.0 متاحا، وهو أكبر تجديد تشهده لعبة تقمّص '
+                           'الأدوار والحركة المجانية منذ عام. أصدرت Kuro Games الإصدار 4.0 بعنوان '
+                           'Embers of the Everbright في 22 ديسمبر 2026، فاتحة منطقة جديدة وفصلا '
+                           'رئيسيا جديدا في القصة وحكاية تمتد عاما كاملا عبر 2027. تتصدر شخصيتان '
+                           'جديدتان من فئة خمس نجوم، آنا ولوسييل، البانرات، ويحصل كل لاعب على بدلة '
+                           'Strider مجانية للبر والبحر والجو، ويعود تعاون Cyberpunk: Edgerunners '
+                           'طوال الإصدار. ولمن يجمع بين إصدارات الغاتشا الكبيرة والألعاب المجانية '
+                           'أونلاين في المتصفح، هذا هو تحديث العطلات الذي يستحق التخطيط.'),
+                          ('h2', 'ما الذي أُطلق في 22 ديسمبر: Embers of the Everbright'),
+                          ('p',
+                           'تصف Kuro Games الإصدار 4.0 بأنه بداية أول فصل سنوي في اللعبة، أي قوس '
+                           'قصصي واحد يستمر عبر التحديثات طوال 2027 بدل أن ينتهي مع كل إصدار. '
+                           'تنتقل رحلة Rover إلى New Federation بدءا من Sierra Buffalo، وهي منطقة '
+                           'حدودية مستوحاة من الغرب. يحمل الفصل الخامس، المشهد الأول Rustbone '
+                           'Plaint، الحملة إلى هناك، إلى جانب مهمة Dust on the Old Trail التي '
+                           'تكافئ اللاعب بسلاح Broadblade مجاني من فئة أربع نجوم اسمه Old Fang. '
+                           'كما وُزّع تعويض صيانة قدره 300 Astrite عند إعادة فتح الخوادم.'),
+                          ('p',
+                           'الحجم هو ما يجعل هذا أكثر من تحديث عادي. منطقة جديدة وفصل جديد ونظام '
+                           'تنقّل جديد ومنطقة قابلة للاستكشاف تحت الماء وشخصيتان جديدتان من فئة '
+                           'خمس نجوم وبانرات تعاون عائدة وEchoes جديدة وتأثيرا Sonata جديدان، كلها '
+                           'وصلت في إصدار واحد. هذا هو نوع تحديثات x.0 الذي يدّخر اللاعبون العملة '
+                           'أشهرا لاستقباله، وقد وقّتته Kuro في أسبوع عيد الميلاد حين يملك أغلب '
+                           'اللاعبين وقتا للاستكشاف.'),
+                          ('h2', 'Sierra Buffalo وبدلة Strider وأول منطقة تحت الماء'),
+                          ('p',
+                           'تمنح Sierra Buffalo لعبة Wuthering Waves هوية حدودية لم تعرفها من قبل: '
+                           'سهول غبارية وبلاد أودية وأرض شكّلتها حروب Resonator. يتغير الاستكشاف '
+                           'مع بدلة Strider، وهي بدلة ميك مجانية قابلة للارتداء توسّع التنقل '
+                           'والقتال عبر البر والبحر والجو. الطيران والغوص في بدلة واحدة يزيلان '
+                           'عناء تبديل أدوات التنقل، ويجعلان الخريطة الغربية الواسعة مصممة للسرعة '
+                           'لا للمشي بين العلامات.'),
+                          ('p',
+                           'يقدّم الإصدار 4.0 أيضا أول منطقة قابلة للاستكشاف بحرية تحت الماء في '
+                           'اللعبة، وهو إنجاز أول حقيقي في السلسلة. كان الاستكشاف تحت الماء ميزة '
+                           'رئيسية في ألعاب عالم مفتوح منافسة، فوُصوله هنا يسدّ فجوة قديمة. وتمتلئ '
+                           'المنطقة عند الإطلاق بالفعاليات، منها فعالية استكشاف Buffalo Gold Rush '
+                           'وفعالية جمع الصور وأنشطة قتال بالبدلة، لتمنح اللاعبين العائدين أسبابا '
+                           'منظمة لإنهاء الخريطة بدل التجول فيها مرة واحدة ثم المغادرة.'),
+                          ('h2', 'آنا ولوسييل: شرح بانرات 4.0'),
+                          ('p',
+                           'تقود آنا المرحلة الأولى ابتداء من 22 ديسمبر. هي Resonator من فئة خمس '
+                           'نجوم بعنصر Fusion تقاتل بـRectifier، وسلاحها المميز من فئة خمس نجوم هو '
+                           'Nightmare Desire. وتعود Aemeath وMornye إلى جانبها، فتمزج المرحلة '
+                           'الأولى وحدة جديدة تماما بمفضلتين عائدتين. تستمر بانرات المرحلة الأولى '
+                           'حتى 14 يناير 2027 عند 09:59 بتوقيت الخادم، ما يمنح اللاعبين نحو ثلاثة '
+                           'أسابيع للقرار قبل تبدّل التناوب.'),
+                          ('p',
+                           'تليها لوسييل في المرحلة الثانية ابتداء من 14 يناير 2027. هي Resonator '
+                           'من فئة خمس نجوم بعنصر Spectro مسلحة بمسدسات Pistols، وسلاحها المميز '
+                           'Meow، بينما تعود Qingxiao وDenia إلى جانبها. وطوال الإصدار يعود أيضا '
+                           'تعاون Cyberpunk: Edgerunners: تصبح Lucy وRebecca متاحتين مجددا في '
+                           'بانرات التعاون مع سلاحيهما Spectral Trigger وSkull Thrasher. وبالنسبة '
+                           'لكثير من اللاعبين هذه العودة هي العنوان الحقيقي، لأن شخصيات التعاون '
+                           'عادة هي الأصعب الحصول عليها بعد إغلاق نافذتها الأولى.'),
+                          ('h2', 'لماذا يهم فصل يمتد عاما كاملا في الألعاب المجانية'),
+                          ('p',
+                           'فكرة الفصل السنوي تحوّل هادئ لكنه مهم. فألعاب الخدمة الحية غالبا ما '
+                           'تعيد ضبط قصتها كل بضعة إصدارات، ما يصعّب على اللاعبين الجدد والعائدين '
+                           'الشعور بقوس طويل يتشكل. الالتزام بفصل واحد عبر 2027 يخبر اللاعبين أن '
+                           'وقتهم في New Federation سيواصل إثماره، ويمنح Kuro عاما كاملا لتطوير '
+                           'طاقم الحدود بدل الاستعجال. إنه منطق الاحتفاظ نفسه الذي يبقي الألعاب '
+                           'المجانية أونلاين صحية: امنح اللاعبين سببا للعودة الأسبوع المقبل، لا '
+                           'سببا لتسجيل الدخول اليوم فقط.'),
+                          ('p',
+                           'هناك جانب تجاري أيضا. فإطلاق x.0 قوي يبيع بانرات الاثني عشر شهرا '
+                           'المقبلة، لأن من يستثمر في آنا أو لوسييل اليوم مستثمر في المنطقة والقصة '
+                           'التاليتين. لكن اللاعبين يستفيدون أولا هنا: بدلة مجانية وسلاح مجاني من '
+                           'فئة أربع نجوم وAstrite تعويضية وتعاون عائد، كلها قيمة لا تتطلب فتح '
+                           'المحفظة، وهكذا بالضبط تكسب لعبة مجانية الثقة في أكبر أسابيع سنتها.'),
+                          ('h2', 'كيف تبدأ 4.0، وماذا تلعب في الأثناء'),
+                          ('p',
+                           'ابدأ بالفصل الخامس، المشهد الأول، لتُفتح Sierra Buffalo وبدلة Strider '
+                           'ومنطقة تحت الماء بترتيب القصة، ثم أنهِ Dust on the Old Trail لتحصل على '
+                           'Old Fang المجاني. خصّص جلساتك الأولى لفعاليات الاستكشاف بينما الخريطة '
+                           'جديدة، وقرّر بشأن آنا قبل 14 يناير إذا كان ضرر Fusion ما ينقص تشكيلتك؛ '
+                           'أما إذا كان Spectro أو عودة Edgerunners أهم، فالادخار عبر المرحلة '
+                           'الأولى خطة معقولة تماما. تحقق من العد التنازلي في شاشة Convene بتوقيت '
+                           'خادمك قبل اليوم الأخير.'),
+                          ('p',
+                           'وبين جلسات Wuthering Waves، يسهل إشباع رغبة الحركة مجانا. تقدّم لعبتنا '
+                           '{game:monster-survivors|Monster Survivors} موجات وحوش وأسلحة تتطور في '
+                           'المتصفح، وتستبدل {game:crystal-kingdoms|Crystal Kingdoms} البانرات '
+                           'ببناء الممالك، وتمتلئ فئتا {cat:arcade|ألعاب الأركيد} '
+                           'و{cat:strategy|ألعاب الاستراتيجية} بعناوين فورية بلا تنزيل وبلا حساب. '
+                           'هذا الوصول الفوري هو سبب استمرار نمو ألعاب المتصفح إلى جانب الإصدارات '
+                           'المميزة والغاتشا. سنتابع فصل New Federation في {articles|قسم المقالات} '
+                           'مع وصول تحديثات 2027.'),
+                          ('h2', 'Wuthering Waves 4.0: الأسئلة الشائعة'),
+                          ('p',
+                           'متى أُطلق Wuthering Waves 4.0؟ أُطلق الإصدار 4.0 بعنوان Embers of the '
+                           'Everbright في 22 ديسمبر 2026 بعد الصيانة، فاتحا New Federation وSierra '
+                           'Buffalo.'),
+                          ('p',
+                           'من الشخصيتان الجديدتان في 4.0؟ آنا، مستخدمة Rectifier بعنصر Fusion من '
+                           'فئة خمس نجوم، تقود المرحلة الأولى حتى 14 يناير 2027. ولوسييل، مستخدمة '
+                           'Pistols بعنصر Spectro من فئة خمس نجوم، تقود المرحلة الثانية ابتداء من '
+                           '14 يناير 2027.'),
+                          ('p',
+                           'هل بدلة Strider مجانية؟ نعم. بدلة Strider نظام تنقّل وقتال جديد مجاني '
+                           'للبر والبحر والجو، قُدّم مع منطقة Sierra Buffalo.'),
+                          ('p',
+                           'هل عادت Lucy وRebecca؟ نعم. يعود تعاون Cyberpunk: Edgerunners طوال '
+                           'الإصدار 4.0، مع إتاحة Lucy وRebecca مجددا في بانرات التعاون.')]},
+          'fr': {'title': 'Wuthering Waves 4.0 : Anna, Lucielle, Sierra Buffalo et le mecha '
+                          'Strider gratuit',
+                 'seo_title': 'Guide Wuthering Waves 4.0 : Anna, Lucielle, bannières, Sierra '
+                              'Buffalo | Jeux gratuits en ligne',
+                 'seo_desc': 'La version 4.0 de Wuthering Waves, Embers of the Everbright, est '
+                             'sortie le 22 décembre 2026 avec Anna, Lucielle, Sierra Buffalo, un '
+                             'mecha Strider gratuit, l’exploration sous-marine et le retour de '
+                             'Cyberpunk: Edgerunners. Guide complet et jeux gratuits en ligne.',
+                 'excerpt': 'Kuro Games a lancé Wuthering Waves 4.0, Embers of the Everbright, le '
+                            '22 décembre 2026. Un chapitre d’un an commence dans la New Federation '
+                            'occidentale avec Anna, Lucielle, un mecha Strider volant gratuit, la '
+                            'première zone sous-marine et le retour de Lucy et Rebecca.',
+                 'body': [('p',
+                           'Wuthering Waves 4.0 est en ligne, et c’est le plus grand renouveau du '
+                           'RPG d’action free-to-play depuis un an. Kuro Games a publié la version '
+                           '4.0, Embers of the Everbright, le 22 décembre 2026, ouvrant une toute '
+                           'nouvelle région, un nouveau chapitre d’histoire principal et un arc '
+                           'narratif d’un an qui se poursuivra en 2027. Deux nouvelles '
+                           'Résonatrices cinq étoiles, Anna et Lucielle, mènent les bannières, '
+                           'chaque joueur reçoit un mecha Strider gratuit pour la terre, la mer et '
+                           'les airs, et la collaboration Cyberpunk: Edgerunners revient pour '
+                           'toute la version. Pour qui mélange les grosses sorties gacha et les '
+                           'jeux gratuits en ligne dans le navigateur, c’est la mise à jour des '
+                           'fêtes à planifier.'),
+                          ('h2', 'Ce qui est sorti le 22 décembre : Embers of the Everbright'),
+                          ('p',
+                           'La version 4.0 est présentée par Kuro Games comme le début du premier '
+                           'Chapitre de l’année du jeu, un arc unique qui se poursuit à travers '
+                           'les mises à jour de 2027 au lieu de se terminer à chaque version. Le '
+                           'voyage de Rover se déplace vers la New Federation, en commençant par '
+                           'Sierra Buffalo, une région frontière d’inspiration western. Le '
+                           'chapitre V, acte I de la quête principale, Rustbone Plaint, y emmène '
+                           'la campagne, aux côtés de la quête Dust on the Old Trail, qui '
+                           'récompense une Broadblade quatre étoiles gratuite appelée Old Fang. '
+                           'Une compensation de maintenance de 300 Astrite a aussi été versée à la '
+                           'réouverture des serveurs.'),
+                          ('p',
+                           'C’est l’ampleur qui en fait bien plus qu’un patch ordinaire. Une '
+                           'nouvelle région, un nouveau chapitre, un nouveau système de '
+                           'déplacement, une nouvelle zone sous-marine explorable, deux nouveaux '
+                           'personnages cinq étoiles, des bannières de collaboration de retour, de '
+                           'nouveaux Échos et deux nouveaux effets Sonata sont arrivés dans une '
+                           'seule version. C’est le genre de mise à jour x.0 pour laquelle les '
+                           'joueurs économisent leur monnaie pendant des mois, et Kuro l’a placée '
+                           'la semaine de Noël, quand la plupart ont le temps d’explorer.'),
+                          ('h2',
+                           'Sierra Buffalo, le mecha Strider et la première zone sous-marine'),
+                          ('p',
+                           'Sierra Buffalo donne à Wuthering Waves une identité frontière qu’il '
+                           'n’avait jamais eue : plaines poussiéreuses, pays de canyons et terre '
+                           'façonnée par les guerres des Résonateurs. L’exploration change avec le '
+                           'mecha Strider, un mecha portable gratuit qui étend les déplacements et '
+                           'le combat sur terre, en mer et dans les airs. Voler et plonger dans '
+                           'une seule combinaison supprime l’ancienne friction du changement '
+                           'd’outils, et rend la vaste carte occidentale pensée pour la vitesse '
+                           'plutôt que pour marcher entre les marqueurs.'),
+                          ('p',
+                           'La version 4.0 introduit aussi la première zone sous-marine librement '
+                           'explorable du jeu, une vraie première pour la série. L’exploration '
+                           'sous-marine est un argument majeur des jeux en monde ouvert '
+                           'concurrents, et son arrivée ici comble un manque de longue date. Des '
+                           'événements remplissent la région au lancement, dont l’événement '
+                           'd’exploration Buffalo Gold Rush, un événement de collection de photos '
+                           'et des activités de combat en mecha, donnant aux joueurs de retour des '
+                           'raisons structurées de terminer la carte au lieu de la traverser une '
+                           'fois et de partir.'),
+                          ('h2', 'Anna et Lucielle : les bannières 4.0 expliquées'),
+                          ('p',
+                           'Anna mène la phase I dès le 22 décembre. C’est une Résonatrice cinq '
+                           'étoiles Fusion qui combat au Rectifier, et son arme signature cinq '
+                           'étoiles est Nightmare Desire. Aemeath et Mornye reviennent à ses '
+                           'côtés, si bien que la phase I mélange une unité toute neuve et deux '
+                           'favorites de retour. Les bannières de la phase I durent jusqu’au 14 '
+                           'janvier 2027 à 09h59, heure du serveur, ce qui laisse environ trois '
+                           'semaines pour décider avant le changement de rotation.'),
+                          ('p',
+                           'Lucielle suit en phase II dès le 14 janvier 2027. C’est une '
+                           'Résonatrice cinq étoiles Spectro armée de Pistols, avec l’arme '
+                           'signature Meow, tandis que Qingxiao et Denia reviennent à ses côtés. '
+                           'Pendant toute la version, la collaboration Cyberpunk: Edgerunners '
+                           'revient aussi : Lucy et Rebecca sont de nouveau disponibles sur leurs '
+                           'bannières de collaboration, avec leurs armes Spectral Trigger et Skull '
+                           'Thrasher. Pour beaucoup de joueurs, ce retour est le vrai titre, car '
+                           'les personnages de collaboration sont d’ordinaire les plus difficiles '
+                           'à obtenir une fois leur première fenêtre fermée.'),
+                          ('h2', 'Pourquoi un chapitre d’un an compte pour les jeux gratuits'),
+                          ('p',
+                           'L’idée du Chapitre de l’année est un changement discret mais '
+                           'important. Les jeux en service continu réinitialisent souvent leur '
+                           'histoire toutes les quelques versions, ce qui rend difficile pour les '
+                           'nouveaux et anciens joueurs de sentir un long arc se construire. '
+                           'S’engager sur un chapitre en 2027 dit aux joueurs que leur temps dans '
+                           'la New Federation continuera de porter ses fruits, et donne à Kuro une '
+                           'année entière pour développer le casting frontière sans le précipiter. '
+                           'C’est la même logique de rétention qui garde les jeux gratuits en '
+                           'ligne en bonne santé : donner une raison de revenir la semaine '
+                           'prochaine, pas seulement de se connecter aujourd’hui.'),
+                          ('p',
+                           'Il y a aussi un côté commercial. Un lancement x.0 fort vend les douze '
+                           'prochains mois de bannières, car qui investit dans Anna ou Lucielle '
+                           'aujourd’hui investit dans la région et l’histoire qui suivent. Mais '
+                           'les joueurs en profitent d’abord : un mecha gratuit, une arme quatre '
+                           'étoiles gratuite, de l’Astrite de compensation et une collaboration de '
+                           'retour sont autant de valeur qui n’exige pas d’ouvrir le portefeuille, '
+                           'exactement la façon dont un jeu free-to-play gagne la confiance '
+                           'pendant sa plus grande semaine de l’année.'),
+                          ('h2', 'Comment commencer la 4.0, et à quoi jouer entre-temps'),
+                          ('p',
+                           'Commencez par le chapitre V, acte I, pour débloquer Sierra Buffalo, le '
+                           'mecha Strider et la zone sous-marine dans l’ordre de l’histoire, puis '
+                           'terminez Dust on the Old Trail pour l’Old Fang gratuit. Consacrez vos '
+                           'premières sessions aux événements d’exploration pendant que la carte '
+                           'est fraîche, et décidez pour Anna avant le 14 janvier si les dégâts '
+                           'Fusion manquent à votre équipe ; si Spectro ou le retour Edgerunners '
+                           'compte davantage, économiser pendant la phase I est un plan '
+                           'parfaitement raisonnable. Vérifiez le compte à rebours sur l’écran '
+                           'Convene, à l’heure de votre serveur, avant le dernier jour.'),
+                          ('p',
+                           'Entre les sessions de Wuthering Waves, l’envie d’action se satisfait '
+                           'gratuitement. Notre {game:monster-survivors|Monster Survivors} offre '
+                           'des vagues de monstres et des armes qui évoluent dans le navigateur, '
+                           '{game:crystal-kingdoms|Crystal Kingdoms} remplace les bannières par la '
+                           'construction de royaumes, et les catégories {cat:arcade|jeux d’arcade} '
+                           'et {cat:strategy|jeux de stratégie} regorgent de titres instantanés '
+                           'sans téléchargement ni compte. Cet accès instantané explique pourquoi '
+                           'le jeu sur navigateur continue de grandir aux côtés des sorties '
+                           'premium et gacha. Nous suivrons le chapitre New Federation dans notre '
+                           '{articles|section articles} au fil des mises à jour 2027.'),
+                          ('h2', 'Wuthering Waves 4.0 : FAQ'),
+                          ('p',
+                           'Quand Wuthering Waves 4.0 est-il sorti ? La version 4.0, Embers of the '
+                           'Everbright, est sortie le 22 décembre 2026 après la maintenance, '
+                           'ouvrant la New Federation et Sierra Buffalo.'),
+                          ('p',
+                           'Qui sont les nouveaux personnages de la 4.0 ? Anna, utilisatrice de '
+                           'Rectifier Fusion cinq étoiles, mène la phase I jusqu’au 14 janvier '
+                           '2027. Lucielle, utilisatrice de Pistols Spectro cinq étoiles, mène la '
+                           'phase II dès le 14 janvier 2027.'),
+                          ('p',
+                           'Le mecha Strider est-il gratuit ? Oui. Le mecha Strider est un nouveau '
+                           'système gratuit de déplacement et de combat pour la terre, la mer et '
+                           'les airs, introduit avec la région Sierra Buffalo.'),
+                          ('p',
+                           'Lucy et Rebecca sont-elles de retour ? Oui. La collaboration '
+                           'Cyberpunk: Edgerunners revient pour toute la version 4.0, avec Lucy et '
+                           'Rebecca de nouveau disponibles sur leurs bannières de '
+                           'collaboration.')]},
+          'es': {'title': 'Wuthering Waves 4.0: Anna, Lucielle, Sierra Buffalo y el mecha Strider '
+                          'gratis',
+                 'seo_title': 'Guía Wuthering Waves 4.0: Anna, Lucielle, banners, Sierra Buffalo | '
+                              'Juegos gratis online',
+                 'seo_desc': 'La versión 4.0 de Wuthering Waves, Embers of the Everbright, llegó '
+                             'el 22 de diciembre de 2026 con Anna, Lucielle, Sierra Buffalo, un '
+                             'mecha Strider gratis, exploración submarina y el regreso de '
+                             'Cyberpunk: Edgerunners. Guía completa y juegos gratis online.',
+                 'excerpt': 'Kuro Games lanzó Wuthering Waves 4.0, Embers of the Everbright, el 22 '
+                            'de diciembre de 2026. Un capítulo de un año comienza en la New '
+                            'Federation occidental con Anna, Lucielle, un mecha Strider volador '
+                            'gratis, la primera zona submarina y el regreso de Lucy y Rebecca.',
+                 'body': [('p',
+                           'Wuthering Waves 4.0 ya está en vivo, y es el mayor reinicio del RPG de '
+                           'acción free-to-play en un año. Kuro Games publicó la versión 4.0, '
+                           'Embers of the Everbright, el 22 de diciembre de 2026, abriendo una '
+                           'región completamente nueva, un nuevo capítulo principal de historia y '
+                           'un arco narrativo de un año que continuará durante 2027. Dos nuevas '
+                           'Resonadoras de cinco estrellas, Anna y Lucielle, encabezan los '
+                           'banners, cada jugador recibe un mecha Strider gratis para tierra, mar '
+                           'y aire, y la colaboración Cyberpunk: Edgerunners regresa durante toda '
+                           'la versión. Para quien combina los grandes lanzamientos gacha con '
+                           'juegos gratis online en el navegador, esta es la actualización '
+                           'navideña que hay que planificar.'),
+                          ('h2', 'Lo que llegó el 22 de diciembre: Embers of the Everbright'),
+                          ('p',
+                           'Kuro Games describe la versión 4.0 como el inicio del primer Capítulo '
+                           'del Año del juego, un único arco que continúa a través de las '
+                           'actualizaciones de 2027 en lugar de terminar con cada versión. El '
+                           'viaje de Rover se traslada a la New Federation, empezando en Sierra '
+                           'Buffalo, una región fronteriza de inspiración western. El capítulo V, '
+                           'acto I de la misión principal, Rustbone Plaint, lleva la campaña hasta '
+                           'allí, junto a la misión Dust on the Old Trail, que recompensa una '
+                           'Broadblade gratuita de cuatro estrellas llamada Old Fang. También se '
+                           'entregó una compensación de mantenimiento de 300 Astrite al reabrir '
+                           'los servidores.'),
+                          ('p',
+                           'La escala es lo que lo convierte en mucho más que un parche rutinario. '
+                           'Una región nueva, un capítulo nuevo, un sistema de desplazamiento '
+                           'nuevo, una zona submarina explorable nueva, dos personajes nuevos de '
+                           'cinco estrellas, banners de colaboración que regresan, Ecos nuevos y '
+                           'dos efectos Sonata nuevos llegaron en una sola versión. Es el tipo de '
+                           'actualización x.0 para la que los jugadores ahorran moneda durante '
+                           'meses, y Kuro la colocó en la semana de Navidad, cuando la mayoría '
+                           'tiene tiempo de explorar.'),
+                          ('h2', 'Sierra Buffalo, el mecha Strider y la primera zona submarina'),
+                          ('p',
+                           'Sierra Buffalo da a Wuthering Waves una identidad fronteriza que nunca '
+                           'había tenido: llanuras polvorientas, tierra de cañones y un territorio '
+                           'marcado por las guerras de los Resonadores. La exploración cambia con '
+                           'el mecha Strider, un mecha portable gratuito que amplía el '
+                           'desplazamiento y el combate por tierra, mar y aire. Volar y bucear con '
+                           'un solo traje elimina la antigua fricción de cambiar de herramientas, '
+                           'y hace que el amplio mapa occidental parezca pensado para la velocidad '
+                           'y no para caminar entre marcadores.'),
+                          ('p',
+                           'La versión 4.0 también introduce la primera zona submarina libremente '
+                           'explorable del juego, una verdadera primicia en la serie. La '
+                           'exploración submarina ha sido una función estrella en juegos de mundo '
+                           'abierto rivales, así que su llegada aquí cierra una brecha de larga '
+                           'data. Los eventos llenan la región en el lanzamiento, incluido el '
+                           'evento de exploración Buffalo Gold Rush, un evento de colección de '
+                           'fotos y actividades de combate con mecha, dando a los jugadores que '
+                           'regresan motivos estructurados para completar el mapa en lugar de '
+                           'recorrerlo una vez y marcharse.'),
+                          ('h2', 'Anna y Lucielle: los banners de la 4.0 explicados'),
+                          ('p',
+                           'Anna encabeza la fase I desde el 22 de diciembre. Es una Resonadora de '
+                           'cinco estrellas Fusion que lucha con Rectifier, y su arma insignia de '
+                           'cinco estrellas es Nightmare Desire. Aemeath y Mornye regresan junto a '
+                           'ella, así que la fase I mezcla una unidad completamente nueva con dos '
+                           'favoritas que vuelven. Los banners de la fase I duran hasta el 14 de '
+                           'enero de 2027 a las 09:59, hora del servidor, lo que da unas tres '
+                           'semanas para decidir antes de que cambie la rotación.'),
+                          ('p',
+                           'Lucielle sigue en la fase II desde el 14 de enero de 2027. Es una '
+                           'Resonadora de cinco estrellas Spectro armada con Pistols, con el arma '
+                           'insignia Meow, mientras Qingxiao y Denia regresan a su lado. Durante '
+                           'toda la versión también regresa la colaboración Cyberpunk: '
+                           'Edgerunners: Lucy y Rebecca vuelven a estar disponibles en sus banners '
+                           'de colaboración, con sus armas Spectral Trigger y Skull Thrasher. Para '
+                           'muchos jugadores ese regreso es el verdadero titular, porque los '
+                           'personajes de colaboración suelen ser los más difíciles de conseguir '
+                           'una vez cerrada su primera ventana.'),
+                          ('h2', 'Por qué un capítulo de un año importa en los juegos gratis'),
+                          ('p',
+                           'La idea del Capítulo del Año es un cambio silencioso pero importante. '
+                           'Los juegos de servicio en vivo suelen reiniciar su historia cada pocas '
+                           'versiones, lo que dificulta que jugadores nuevos y veteranos sientan '
+                           'un arco largo en construcción. Comprometerse con un capítulo durante '
+                           '2027 dice a los jugadores que su tiempo en la New Federation seguirá '
+                           'rindiendo, y da a Kuro un año entero para desarrollar el reparto '
+                           'fronterizo sin apresurarlo. Es la misma lógica de retención que '
+                           'mantiene sanos los juegos gratis online: dar un motivo para volver la '
+                           'semana que viene, no solo para conectarse hoy.'),
+                          ('p',
+                           'También hay un lado comercial. Un lanzamiento x.0 fuerte vende los '
+                           'próximos doce meses de banners, porque quien invierte hoy en Anna o '
+                           'Lucielle está invirtiendo en la región y la historia que siguen. Pero '
+                           'los jugadores se benefician primero: un mecha gratis, un arma gratuita '
+                           'de cuatro estrellas, Astrite de compensación y una colaboración que '
+                           'regresa son valor que no exige abrir la cartera, exactamente así gana '
+                           'confianza un juego free-to-play en su semana más grande del año.'),
+                          ('h2', 'Cómo empezar la 4.0 y a qué jugar mientras tanto'),
+                          ('p',
+                           'Empieza con el capítulo V, acto I, para desbloquear Sierra Buffalo, el '
+                           'mecha Strider y la zona submarina en orden de historia, y luego '
+                           'completa Dust on the Old Trail para la Old Fang gratuita. Dedica tus '
+                           'primeras sesiones a los eventos de exploración mientras el mapa está '
+                           'fresco, y decide sobre Anna antes del 14 de enero si el daño Fusion es '
+                           'lo que le falta a tu equipo; si Spectro o el regreso de Edgerunners '
+                           'importa más, ahorrar durante la fase I es un plan perfectamente '
+                           'razonable. Revisa la cuenta atrás en la pantalla Convene, en la hora '
+                           'de tu servidor, antes del último día.'),
+                          ('p',
+                           'Entre sesiones de Wuthering Waves, las ganas de acción se sacian '
+                           'gratis. Nuestro {game:monster-survivors|Monster Survivors} ofrece '
+                           'oleadas de monstruos y armas que evolucionan en el navegador, '
+                           '{game:crystal-kingdoms|Crystal Kingdoms} cambia los banners por '
+                           'construir reinos, y las categorías {cat:arcade|juegos arcade} y '
+                           '{cat:strategy|juegos de estrategia} están llenas de títulos '
+                           'instantáneos sin descarga ni cuenta. Ese acceso instantáneo es la '
+                           'razón por la que el juego en navegador sigue creciendo junto a los '
+                           'lanzamientos premium y gacha. Seguiremos el capítulo de la New '
+                           'Federation en nuestra {articles|sección de artículos} a medida que '
+                           'lleguen las actualizaciones de 2027.'),
+                          ('h2', 'Wuthering Waves 4.0: preguntas frecuentes'),
+                          ('p',
+                           '¿Cuándo salió Wuthering Waves 4.0? La versión 4.0, Embers of the '
+                           'Everbright, salió el 22 de diciembre de 2026 tras el mantenimiento, '
+                           'abriendo la New Federation y Sierra Buffalo.'),
+                          ('p',
+                           '¿Quiénes son los personajes nuevos de la 4.0? Anna, usuaria de '
+                           'Rectifier Fusion de cinco estrellas, encabeza la fase I hasta el 14 de '
+                           'enero de 2027. Lucielle, usuaria de Pistols Spectro de cinco '
+                           'estrellas, encabeza la fase II desde el 14 de enero de 2027.'),
+                          ('p',
+                           '¿El mecha Strider es gratis? Sí. El mecha Strider es un nuevo sistema '
+                           'gratuito de desplazamiento y combate para tierra, mar y aire, '
+                           'introducido con la región Sierra Buffalo.'),
+                          ('p',
+                           '¿Lucy y Rebecca han vuelto? Sí. La colaboración Cyberpunk: Edgerunners '
+                           'regresa durante toda la versión 4.0, con Lucy y Rebecca disponibles de '
+                           'nuevo en sus banners de colaboración.')]},
+          'pt': {'title': 'Wuthering Waves 4.0: Anna, Lucielle, Sierra Buffalo e o mecha Strider '
+                          'grátis',
+                 'seo_title': 'Guia Wuthering Waves 4.0: Anna, Lucielle, banners, Sierra Buffalo | '
+                              'Jogos grátis online',
+                 'seo_desc': 'A versão 4.0 de Wuthering Waves, Embers of the Everbright, chegou em '
+                             '22 de dezembro de 2026 com Anna, Lucielle, Sierra Buffalo, um mecha '
+                             'Strider grátis, exploração subaquática e o regresso de Cyberpunk: '
+                             'Edgerunners. Guia completo e jogos grátis online.',
+                 'excerpt': 'A Kuro Games lançou Wuthering Waves 4.0, Embers of the Everbright, em '
+                            '22 de dezembro de 2026. Um capítulo de um ano começa na New '
+                            'Federation ocidental com Anna, Lucielle, um mecha Strider voador '
+                            'grátis, a primeira zona subaquática e o regresso de Lucy e Rebecca.',
+                 'body': [('p',
+                           'Wuthering Waves 4.0 já está no ar, e é o maior reinício do RPG de ação '
+                           'free-to-play num ano. A Kuro Games lançou a versão 4.0, Embers of the '
+                           'Everbright, em 22 de dezembro de 2026, abrindo uma região totalmente '
+                           'nova, um novo capítulo principal de história e um arco narrativo de um '
+                           'ano que continuará durante 2027. Duas novas Ressonadoras de cinco '
+                           'estrelas, Anna e Lucielle, lideram os banners, cada jogador recebe um '
+                           'mecha Strider grátis para terra, mar e ar, e a colaboração Cyberpunk: '
+                           'Edgerunners regressa durante toda a versão. Para quem mistura os '
+                           'grandes lançamentos gacha com jogos grátis online no navegador, esta é '
+                           'a atualização de Natal que vale planear.'),
+                          ('h2', 'O que chegou em 22 de dezembro: Embers of the Everbright'),
+                          ('p',
+                           'A Kuro Games descreve a versão 4.0 como o início do primeiro Capítulo '
+                           'do Ano do jogo, um único arco que continua através das atualizações de '
+                           '2027 em vez de terminar a cada versão. A viagem de Rover muda-se para '
+                           'a New Federation, começando em Sierra Buffalo, uma região de fronteira '
+                           'inspirada no western. O capítulo V, ato I da missão principal, '
+                           'Rustbone Plaint, leva a campanha até lá, ao lado da missão Dust on the '
+                           'Old Trail, que recompensa uma Broadblade gratuita de quatro estrelas '
+                           'chamada Old Fang. Também foi entregue uma compensação de manutenção de '
+                           '300 Astrite quando os servidores reabriram.'),
+                          ('p',
+                           'A escala é o que torna isto muito mais do que um patch de rotina. Uma '
+                           'região nova, um capítulo novo, um sistema de deslocação novo, uma zona '
+                           'subaquática explorável nova, duas personagens novas de cinco estrelas, '
+                           'banners de colaboração de regresso, Ecos novos e dois efeitos Sonata '
+                           'novos chegaram numa só versão. É o tipo de atualização x.0 para a qual '
+                           'os jogadores poupam moeda durante meses, e a Kuro colocou-a na semana '
+                           'de Natal, quando a maioria tem tempo para explorar.'),
+                          ('h2', 'Sierra Buffalo, o mecha Strider e a primeira zona subaquática'),
+                          ('p',
+                           'Sierra Buffalo dá a Wuthering Waves uma identidade de fronteira que '
+                           'nunca teve: planícies poeirentas, terra de cânions e um território '
+                           'marcado pelas guerras dos Ressonadores. A exploração muda com o mecha '
+                           'Strider, um mecha vestível grátis que amplia a deslocação e o combate '
+                           'por terra, mar e ar. Voar e mergulhar num só fato elimina o antigo '
+                           'atrito de trocar de ferramentas, e faz o amplo mapa ocidental parecer '
+                           'pensado para a velocidade e não para caminhar entre marcadores.'),
+                          ('p',
+                           'A versão 4.0 também introduz a primeira zona subaquática livremente '
+                           'explorável do jogo, uma verdadeira estreia na série. A exploração '
+                           'subaquática tem sido uma funcionalidade de destaque em jogos de mundo '
+                           'aberto rivais, por isso a sua chegada aqui fecha uma lacuna antiga. '
+                           'Eventos enchem a região no lançamento, incluindo o evento de '
+                           'exploração Buffalo Gold Rush, um evento de coleção de fotos e '
+                           'atividades de combate com mecha, dando aos jogadores que regressam '
+                           'motivos estruturados para completar o mapa em vez de o percorrer uma '
+                           'vez e partir.'),
+                          ('h2', 'Anna e Lucielle: os banners da 4.0 explicados'),
+                          ('p',
+                           'Anna lidera a fase I desde 22 de dezembro. É uma Ressonadora de cinco '
+                           'estrelas Fusion que luta com Rectifier, e a sua arma de assinatura de '
+                           'cinco estrelas é Nightmare Desire. Aemeath e Mornye regressam ao seu '
+                           'lado, por isso a fase I mistura uma unidade totalmente nova com duas '
+                           'favoritas de regresso. Os banners da fase I duram até 14 de janeiro de '
+                           '2027 às 09:59, hora do servidor, o que dá cerca de três semanas para '
+                           'decidir antes de a rotação mudar.'),
+                          ('p',
+                           'Lucielle segue na fase II desde 14 de janeiro de 2027. É uma '
+                           'Ressonadora de cinco estrelas Spectro armada com Pistols, com a arma '
+                           'de assinatura Meow, enquanto Qingxiao e Denia regressam ao seu lado. '
+                           'Durante toda a versão também regressa a colaboração Cyberpunk: '
+                           'Edgerunners: Lucy e Rebecca voltam a estar disponíveis nos seus '
+                           'banners de colaboração, com as armas Spectral Trigger e Skull '
+                           'Thrasher. Para muitos jogadores esse regresso é o verdadeiro título, '
+                           'porque personagens de colaboração costumam ser as mais difíceis de '
+                           'obter depois de a primeira janela fechar.'),
+                          ('h2', 'Porque um capítulo de um ano importa nos jogos grátis'),
+                          ('p',
+                           'A ideia do Capítulo do Ano é uma mudança silenciosa mas importante. Os '
+                           'jogos de serviço ao vivo costumam reiniciar a história a cada poucas '
+                           'versões, o que dificulta a jogadores novos e antigos sentir um arco '
+                           'longo a construir-se. Comprometer-se com um capítulo durante 2027 diz '
+                           'aos jogadores que o seu tempo na New Federation continuará a render, e '
+                           'dá à Kuro um ano inteiro para desenvolver o elenco da fronteira sem '
+                           'pressas. É a mesma lógica de retenção que mantém os jogos grátis '
+                           'online saudáveis: dar um motivo para voltar na próxima semana, não '
+                           'apenas para entrar hoje.'),
+                          ('p',
+                           'Também há um lado comercial. Um lançamento x.0 forte vende os próximos '
+                           'doze meses de banners, porque quem investe hoje em Anna ou Lucielle '
+                           'está a investir na região e na história que se seguem. Mas os '
+                           'jogadores beneficiam primeiro: um mecha grátis, uma arma gratuita de '
+                           'quatro estrelas, Astrite de compensação e uma colaboração de regresso '
+                           'são valor que não exige abrir a carteira, exatamente assim um jogo '
+                           'free-to-play ganha confiança na sua maior semana do ano.'),
+                          ('h2', 'Como começar a 4.0 e o que jogar entretanto'),
+                          ('p',
+                           'Comece pelo capítulo V, ato I, para desbloquear Sierra Buffalo, o '
+                           'mecha Strider e a zona subaquática por ordem de história, e depois '
+                           'complete Dust on the Old Trail para a Old Fang gratuita. Dedique as '
+                           'primeiras sessões aos eventos de exploração enquanto o mapa está '
+                           'fresco, e decida sobre Anna antes de 14 de janeiro se o dano Fusion é '
+                           'o que falta à sua equipa; se Spectro ou o regresso de Edgerunners '
+                           'importa mais, poupar durante a fase I é um plano perfeitamente '
+                           'razoável. Verifique a contagem decrescente no ecrã Convene, na hora do '
+                           'seu servidor, antes do último dia.'),
+                          ('p',
+                           'Entre sessões de Wuthering Waves, a vontade de ação sacia-se grátis. O '
+                           'nosso {game:monster-survivors|Monster Survivors} oferece vagas de '
+                           'monstros e armas que evoluem no navegador, '
+                           '{game:crystal-kingdoms|Crystal Kingdoms} troca os banners por '
+                           'construir reinos, e as categorias {cat:arcade|jogos arcade} e '
+                           '{cat:strategy|jogos de estratégia} estão cheias de títulos '
+                           'instantâneos sem download nem conta. Esse acesso instantâneo é a razão '
+                           'pela qual o jogo no navegador continua a crescer ao lado dos '
+                           'lançamentos premium e gacha. Seguiremos o capítulo da New Federation '
+                           'na nossa {articles|seção de artigos} à medida que as atualizações de '
+                           '2027 chegarem.'),
+                          ('h2', 'Wuthering Waves 4.0: perguntas frequentes'),
+                          ('p',
+                           'Quando saiu Wuthering Waves 4.0? A versão 4.0, Embers of the '
+                           'Everbright, saiu em 22 de dezembro de 2026 após a manutenção, abrindo '
+                           'a New Federation e Sierra Buffalo.'),
+                          ('p',
+                           'Quem são as personagens novas da 4.0? Anna, utilizadora de Rectifier '
+                           'Fusion de cinco estrelas, lidera a fase I até 14 de janeiro de 2027. '
+                           'Lucielle, utilizadora de Pistols Spectro de cinco estrelas, lidera a '
+                           'fase II desde 14 de janeiro de 2027.'),
+                          ('p',
+                           'O mecha Strider é grátis? Sim. O mecha Strider é um novo sistema '
+                           'gratuito de deslocação e combate para terra, mar e ar, introduzido com '
+                           'a região Sierra Buffalo.'),
+                          ('p',
+                           'Lucy e Rebecca voltaram? Sim. A colaboração Cyberpunk: Edgerunners '
+                           'regressa durante toda a versão 4.0, com Lucy e Rebecca disponíveis '
+                           'outra vez nos seus banners de colaboração.')]}}},
+{'date': '2026-12-26',
  'slug': 'silksong-steelslayer-free-expansion-2027-steel-assassin-sharpe',
  'hero': 'silksong-steelslayer-needle-warrior-assassins-art.webp',
  'hero_kind': 'generated',
