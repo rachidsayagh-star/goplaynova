@@ -16,6 +16,807 @@
 #   {game:<slug>|<label>}  {cat:<slug>|<label>}  {articles|<label>}
 # Arabic copy is Fusha (owner order). No invented statistics or fake news.
 ARTICLES = [
+{'date': '2026-12-27',
+ 'slug': 'iesf-world-esports-championship-2026-indonesia-grand-champion',
+ 'hero': 'iesf-wec-2026-indonesia-champions-arena-art.webp',
+ 'hero_kind': 'generated',
+ 'inline': 'iesf-wec-2026-gamers-celebrating-victory-photo.webp',
+ 'inline_kind': 'real',
+ 'inline_alt': {'en': 'Real photograph of three excited gamers celebrating a victory together in '
+                      'an esports arena',
+                'ar': 'صورة حقيقية لثلاثة لاعبين متحمسين يحتفلون معًا بفوز في ساحة رياضات '
+                      'إلكترونية',
+                'fr': 'Photographie réelle de trois joueurs enthousiastes célébrant ensemble une '
+                      'victoire dans une arène esport',
+                'es': 'Fotografía real de tres jugadores emocionados celebrando juntos una '
+                      'victoria en una arena de esports',
+                'pt': 'Fotografia real de três jogadores entusiasmados a celebrar juntos uma '
+                      'vitória numa arena de esports'},
+ 'related': ['penalty-kings', 'territory-io-arena', 'snake-arena', 'monster-survivors'],
+ 'i18n': {'en': {'title': 'IESF World Esports Championship 2026: Indonesia Crowned Grand Champion '
+                          'for a Third Time',
+                 'seo_title': 'IESF WEC 2026 Results: Indonesia Grand Champion, Egypt Silver | '
+                              'Free Online Games News',
+                 'seo_desc': 'Indonesia won the IESF World Esports Championship 2026 in Banten '
+                             'with three gold medals. Full WEC26 results: Mobile Legends, Dota 2, '
+                             'Counter-Strike 2, PUBG Mobile and eFootball, plus free online games.',
+                 'excerpt': 'Hosts Indonesia finished top of the medal table at the 18th IESF '
+                            'World Esports Championship in Banten, winning Dota 2 and both Mobile '
+                            'Legends titles, while Egypt took silver in the women’s Mobile Legends '
+                            'final.',
+                 'body': [('p',
+                           'The IESF World Esports Championship 2026 ended with a home triumph '
+                           'that will be remembered for years. At the Indonesia Convention '
+                           'Exhibition in BSD City, Banten, the host nation finished as Grand '
+                           'Champion of the 18th edition of the tournament, known as WEC26, '
+                           'collecting three gold medals and one bronze across six days of '
+                           'competition from 15 to 20 December 2026. For fans who follow global '
+                           'esports competitions between sessions of free online games in the '
+                           'browser, this was one of the defining national-team events of the '
+                           'year: 95 nations, five game titles, seven tournaments, and medals '
+                           'shared by athletes from 17 countries.'),
+                          ('h2', 'Indonesia makes history on home soil'),
+                          ('p',
+                           'Indonesia’s overall title was its third Grand Champion crown in IESF '
+                           'history, following the successes of 2022 and 2024, according to the '
+                           'federation’s official closing report. Playing in front of a home '
+                           'crowd, Indonesian teams won the Dota 2 championship and both Mobile '
+                           'Legends: Bang Bang competitions, the open and women’s events, and '
+                           'added a bronze medal in PUBG MOBILE. No other nation won more than one '
+                           'gold, which made the final medal table clear long before the closing '
+                           'ceremony.'),
+                          ('p',
+                           'The first Indonesian gold arrived on 18 December, when the women’s '
+                           'Mobile Legends team beat Egypt 3-2 in a five-game final to secure a '
+                           'third consecutive IESF world title. Egypt had fought back from 0-2 '
+                           'down to force a decider, so the result was far closer than a routine '
+                           'home win, and the silver medal was a major achievement for Egyptian '
+                           'and Arab esports. Two more golds followed on the final day, 20 '
+                           'December: the open Mobile Legends team defeated Myanmar 2-0, and the '
+                           'Dota 2 squad beat Belarus by the same 2-0 score.'),
+                          ('h2', 'Mobile Legends: the heart of the championship'),
+                          ('p',
+                           'If one game defined WEC26, it was Mobile Legends: Bang Bang. The '
+                           'mobile MOBA, in which two teams of five battle to destroy the opposing '
+                           'base, produced both an Indonesian double and one of the tournament’s '
+                           'best finals. The women’s final against Egypt showed exactly why mobile '
+                           'esports keeps growing: short, readable matches, dramatic momentum '
+                           'swings, and national teams that supporters can follow as easily as a '
+                           'football side. Türkiye took bronze in the women’s event, while '
+                           'Malaysia finished third in the open competition behind Indonesia and '
+                           'Myanmar.'),
+                          ('p',
+                           'The result also underlines a wider trend in the gaming market. Mobile '
+                           'titles are no longer a side stage at world championships; they are '
+                           'central to the programme, the crowds and the medal table. That mirrors '
+                           'what players see every day on Android and in the browser, where quick '
+                           'competitive sessions sit alongside longer PC and console campaigns. '
+                           'Readers who enjoy that fast, tactical rhythm can try our '
+                           '{game:territory-io-arena|Territory.io Arena} or '
+                           '{game:snake-arena|Snake Arena} for instant arena battles with no '
+                           'download.'),
+                          ('h2', 'Counter-Strike 2: Lithuania and Brazil take the titles'),
+                          ('p',
+                           'Counter-Strike 2 delivered two very different finals. In the open '
+                           'competition, Lithuania beat Kazakhstan 2-0 on 20 December, winning '
+                           '13-6 on Cache and 13-2 on Dust II after a 2-1 semi-final victory over '
+                           'Romania, who then claimed bronze by beating Mongolia 2-0. It was a '
+                           'commanding finish, especially on Dust II, one of the most famous maps '
+                           'in esports history.'),
+                          ('p',
+                           'The women’s Counter-Strike 2 final was much tighter. Brazil defeated '
+                           'Poland 2-1, taking Nuke 13-6, losing Ancient 6-13, then closing Anubis '
+                           '13-10. The Netherlands completed the podium with bronze. Together, the '
+                           'two Counter-Strike events showed the depth of the national-team scene: '
+                           'five different nations reached the podium across the open and women’s '
+                           'tournaments, and neither final was a repeat of the usual club-team '
+                           'storylines.'),
+                          ('h2', 'PUBG MOBILE and eFootball: Türkiye and Jordan shine'),
+                          ('p',
+                           'In PUBG MOBILE, Türkiye produced the most dominant points performance '
+                           'of the week, scoring 203 points across 18 matches to finish 44 points '
+                           'ahead of Kyrgyzstan on 159, with Indonesia third on 149. Battle royale '
+                           'consistency over 18 matches is a different skill from winning a single '
+                           'final: it rewards placement, patience and avoiding early eliminations '
+                           'as much as raw eliminations, and Türkiye managed all three better than '
+                           'anyone else in Banten.'),
+                          ('p',
+                           'The eFootball title went to Jordan, whose representative Sief '
+                           'Dababneh, playing as ALHACKER55, beat Thailand 3-2 in the final, while '
+                           'Iran took bronze. For football game fans, it was another reminder that '
+                           'virtual football now has genuine world champions decided under '
+                           'national flags. If that final puts you in a football mood, our '
+                           '{game:penalty-kings|Penalty Kings} and the {cat:sports|sports games} '
+                           'category offer quick browser matches while you wait for the next big '
+                           'tournament.'),
+                          ('h2', 'Prize money, medals and what the numbers mean'),
+                          ('p',
+                           'Reports on the event put the cumulative prize pool at around 500,000 '
+                           'US dollars across the seven tournaments, with the largest shares in '
+                           'PUBG MOBILE, Dota 2 and Counter-Strike 2. Five nations won gold '
+                           'medals, and 17 nations earned medals in total, a spread that matters '
+                           'for the health of national-team esports: the titles were not '
+                           'monopolised by one region, even if Indonesia’s three golds made the '
+                           'hosts the clear overall winners. Europe, for example, left Banten with '
+                           'seven medals, including the Lithuanian and Turkish world titles.'),
+                          ('p',
+                           'Those figures should be read as reported estimates rather than audited '
+                           'accounts, but the direction is clear. A world championship with 95 '
+                           'nations, a half-million-dollar prize pool and seven tournaments is a '
+                           'serious production, with budgets for venues, broadcast, travel and '
+                           'prize money that would have been unimaginable for national-team '
+                           'esports a decade ago. It also gives smaller federations a target: '
+                           'Egypt’s silver, Jordan’s gold and Mongolia’s Dota 2 bronze all show '
+                           'that a focused programme in one title can put a country on the world '
+                           'podium.'),
+                          ('h2', 'Why national-team esports keeps growing'),
+                          ('p',
+                           'Club esports will always dominate the headlines, but WEC26 showed the '
+                           'special power of national colours. A Mobile Legends final between '
+                           'Indonesia and Egypt, or a Counter-Strike final between Lithuania and '
+                           'Kazakhstan, is instantly understandable to a casual viewer in a way '
+                           'that a club roster full of international transfers is not. That '
+                           'accessibility is exactly what federations, sponsors and host cities '
+                           'want, and it is why the IESF championship keeps expanding its list of '
+                           'host nations.'),
+                          ('p',
+                           'The next edition moves to Astana, Kazakhstan, in 2027, continuing the '
+                           'road from Banten. Kazakhstan’s own silver medal in Counter-Strike 2 '
+                           'gives the next hosts a ready-made storyline, just as Indonesia turned '
+                           'home advantage into history this year. We will follow the build-up to '
+                           'Astana 2027, and the wider world of trending games and esports, in our '
+                           '{articles|articles section}.'),
+                          ('h2',
+                           'IESF World Esports Championship 2026: frequently asked questions'),
+                          ('p',
+                           'Who won the IESF World Esports Championship 2026? Indonesia was '
+                           'crowned Grand Champion for the third time, winning three gold medals '
+                           'in Dota 2 and both Mobile Legends: Bang Bang events, plus bronze in '
+                           'PUBG MOBILE.'),
+                          ('p',
+                           'When and where was WEC26 held? The 18th edition ran from 15 to 20 '
+                           'December 2026 at the Indonesia Convention Exhibition in BSD City, '
+                           'Banten, Indonesia, with athletes from 95 nations competing in five '
+                           'game titles across seven tournaments.'),
+                          ('p',
+                           'How did Egypt perform at WEC26? Egypt won the silver medal in women’s '
+                           'Mobile Legends: Bang Bang, losing a close final 2-3 to Indonesia after '
+                           'recovering from 0-2 down. Jordan also won gold in eFootball.'),
+                          ('p',
+                           'Who won Counter-Strike 2 and PUBG MOBILE? Lithuania won the open '
+                           'Counter-Strike 2 title, Brazil won the women’s event, and Türkiye won '
+                           'PUBG MOBILE with 203 points from 18 matches.'),
+                          ('p',
+                           'Where is the next World Esports Championship? The 19th edition will be '
+                           'hosted in Astana, Kazakhstan, in 2027.')]},
+          'ar': {'title': 'بطولة العالم للرياضات الإلكترونية IESF 2026: إندونيسيا بطلة عامة للمرة '
+                          'الثالثة',
+                 'seo_title': 'نتائج بطولة IESF WEC 2026: إندونيسيا البطلة ومصر فضية | أخبار ألعاب '
+                              'مجانية أونلاين',
+                 'seo_desc': 'فازت إندونيسيا ببطولة العالم للرياضات الإلكترونية IESF 2026 في بانتن '
+                             'بثلاث ميداليات ذهبية. النتائج الكاملة: Mobile Legends وDota 2 '
+                             'وCounter-Strike 2 وPUBG Mobile وeFootball، مع ألعاب مجانية أونلاين.',
+                 'excerpt': 'تصدّرت إندونيسيا المضيفة جدول الميداليات في النسخة الثامنة عشرة من '
+                            'بطولة العالم للرياضات الإلكترونية IESF في بانتن، ففازت بلقبي Mobile '
+                            'Legends ولقب Dota 2، بينما نالت مصر فضية نهائي Mobile Legends '
+                            'للسيدات.',
+                 'body': [('p',
+                           'انتهت بطولة العالم للرياضات الإلكترونية IESF 2026 بانتصار للمضيف سيبقى '
+                           'في الذاكرة سنوات. ففي مركز إندونيسيا للمؤتمرات والمعارض في BSD City '
+                           'ببانتن، تصدّرت الدولة المضيفة النسخة الثامنة عشرة من البطولة المعروفة '
+                           'باسم WEC26، وجمعت ثلاث ميداليات ذهبية وبرونزية واحدة خلال ستة أيام من '
+                           'المنافسة من 15 إلى 20 ديسمبر 2026. وللمشجعين الذين يتابعون مسابقات '
+                           'الرياضات الإلكترونية العالمية بين جلسات ألعاب مجانية أونلاين في '
+                           'المتصفح، كان هذا من أبرز أحداث منتخبات الدول في العام: 95 دولة وخمس '
+                           'ألعاب وسبع بطولات، وميداليات توزّعت على رياضيين من 17 بلدًا.'),
+                          ('h2', 'إندونيسيا تصنع التاريخ على أرضها'),
+                          ('p',
+                           'كان اللقب العام لإندونيسيا هو تاج البطل العام الثالث في تاريخها لدى '
+                           'الاتحاد الدولي IESF، بعد نجاحي 2022 و2024، وفق التقرير الختامي الرسمي '
+                           'للاتحاد. وأمام جمهورها المحلي، فازت المنتخبات الإندونيسية ببطولة Dota '
+                           '2 وببطولتي Mobile Legends: Bang Bang، المفتوحة وللسيدات، وأضافت '
+                           'برونزية في PUBG MOBILE. ولم تفز أي دولة أخرى بأكثر من ذهبية واحدة، '
+                           'فكان جدول الميداليات النهائي واضحًا قبل حفل الختام بوقت طويل.'),
+                          ('p',
+                           'جاءت الذهبية الإندونيسية الأولى في 18 ديسمبر، حين هزم منتخب السيدات في '
+                           'Mobile Legends منتخب مصر 3-2 في نهائي من خمس مباريات ليحرز لقبًا '
+                           'عالميًا ثالثًا على التوالي لدى IESF. وكانت مصر قد عادت من التأخر 0-2 '
+                           'لتفرض مباراة فاصلة، فكانت النتيجة أقرب بكثير من فوز محلي معتاد، وكانت '
+                           'الفضية إنجازًا كبيرًا للرياضات الإلكترونية المصرية والعربية. ثم جاءت '
+                           'ذهبيتان أخريان في اليوم الأخير، 20 ديسمبر: هزم منتخب Mobile Legends '
+                           'المفتوح ميانمار 2-0، وهزم منتخب Dota 2 بيلاروس بالنتيجة نفسها 2-0.'),
+                          ('h2', 'Mobile Legends: قلب البطولة'),
+                          ('p',
+                           'إن كانت لعبة واحدة قد عرّفت بطولة WEC26 فهي Mobile Legends: Bang Bang. '
+                           'فلعبة الموبا على الهاتف، التي يتواجه فيها فريقان من خمسة لاعبين لتدمير '
+                           'قاعدة الخصم، أنتجت ثنائية إندونيسية وواحدًا من أفضل نهائيات البطولة. '
+                           'وأظهر نهائي السيدات ضد مصر بالضبط سبب نمو رياضات الهاتف الإلكترونية: '
+                           'مباريات قصيرة واضحة، وتقلّبات درامية في الزخم، ومنتخبات وطنية يستطيع '
+                           'المشجعون متابعتها بسهولة متابعة منتخب كرة قدم. ونالت تركيا برونزية '
+                           'السيدات، بينما حلّت ماليزيا ثالثة في البطولة المفتوحة خلف إندونيسيا '
+                           'وميانمار.'),
+                          ('p',
+                           'وتبرز النتيجة أيضًا اتجاهًا أوسع في سوق الألعاب. فعناوين الهاتف لم تعد '
+                           'مسرحًا جانبيًا في بطولات العالم؛ بل صارت في قلب البرنامج والجماهير '
+                           'وجدول الميداليات. وهذا يعكس ما يراه اللاعبون كل يوم على أندرويد وفي '
+                           'المتصفح، حيث تجلس الجلسات التنافسية السريعة إلى جانب حملات أطول على '
+                           'الحاسوب وأجهزة التحكم. ويمكن للقراء الذين يحبون هذا الإيقاع التكتيكي '
+                           'السريع تجربة لعبتنا {game:territory-io-arena|Territory.io Arena} أو '
+                           '{game:snake-arena|Snake Arena} لمعارك ساحات فورية بلا تنزيل.'),
+                          ('h2', 'Counter-Strike 2: ليتوانيا والبرازيل تحرزان اللقبين'),
+                          ('p',
+                           'قدّمت Counter-Strike 2 نهائيين مختلفين تمامًا. ففي البطولة المفتوحة '
+                           'هزمت ليتوانيا كازاخستان 2-0 في 20 ديسمبر، ففازت 13-6 على خريطة Cache '
+                           'و13-2 على Dust II بعد فوز 2-1 في نصف النهائي على رومانيا، التي نالت '
+                           'البرونزية بعدها بهزيمة منغوليا 2-0. كان ختامًا مهيمنًا، خاصة على Dust '
+                           'II، إحدى أشهر الخرائط في تاريخ الرياضات الإلكترونية.'),
+                          ('p',
+                           'وكان نهائي Counter-Strike 2 للسيدات أقرب بكثير. فقد هزمت البرازيل '
+                           'بولندا 2-1، فأخذت Nuke بنتيجة 13-6 وخسرت Ancient بنتيجة 6-13 ثم حسمت '
+                           'Anubis بنتيجة 13-10. وأكملت هولندا منصة التتويج بالبرونزية. ومعًا '
+                           'أظهرت بطولتا Counter-Strike عمق مشهد منتخبات الدول: خمس دول مختلفة '
+                           'وصلت إلى المنصة عبر البطولتين المفتوحة وللسيدات، ولم يكن أي نهائي '
+                           'تكرارًا لقصص فرق الأندية المعتادة.'),
+                          ('h2', 'PUBG MOBILE وeFootball: تركيا والأردن تتألقان'),
+                          ('p',
+                           'في PUBG MOBILE قدّمت تركيا أقوى أداء نقاط في الأسبوع، فسجّلت 203 نقاط '
+                           'في 18 مباراة لتتقدّم بفارق 44 نقطة على قيرغيزستان صاحبة 159 نقطة، '
+                           'بينما حلّت إندونيسيا ثالثة بـ149 نقطة. والثبات في الباتل رويال عبر 18 '
+                           'مباراة مهارة مختلفة عن الفوز بنهائي واحد: فهو يكافئ التمركز والصبر '
+                           'وتجنّب الخروج المبكر بقدر ما يكافئ الإقصاءات، وقد أتقنت تركيا الثلاثة '
+                           'أفضل من الجميع في بانتن.'),
+                          ('p',
+                           'وذهب لقب eFootball إلى الأردن، إذ هزم ممثله سيف دبابنة، الذي يلعب باسم '
+                           'ALHACKER55، تايلاند 3-2 في النهائي، بينما نالت إيران البرونزية. ولعشاق '
+                           'ألعاب كرة القدم كان ذلك تذكيرًا آخر بأن كرة القدم الافتراضية صار لها '
+                           'أبطال عالم حقيقيون يُحسمون تحت أعلام وطنية. وإن وضعك هذا النهائي في '
+                           'مزاج كروي، فلعبتنا {game:penalty-kings|Penalty Kings} وقسم '
+                           '{cat:sports|الألعاب الرياضية} يقدّمان مباريات متصفح سريعة بانتظار '
+                           'البطولة الكبيرة التالية.'),
+                          ('h2', 'الجوائز والميداليات ومعنى الأرقام'),
+                          ('p',
+                           'تضع تقارير الحدث مجموع الجوائز عند نحو 500 ألف دولار أمريكي عبر '
+                           'البطولات السبع، بأكبر الحصص في PUBG MOBILE وDota 2 وCounter-Strike 2. '
+                           'وفازت خمس دول بميداليات ذهبية، ونالت 17 دولة ميداليات في المجموع، وهو '
+                           'توزيع يهمّ صحة رياضات منتخبات الدول: فالألقاب لم تحتكرها منطقة واحدة، '
+                           'حتى لو جعلت ذهبيات إندونيسيا الثلاث المضيفَ الفائز العام الواضح. فقد '
+                           'غادرت أوروبا مثلًا بانتن بسبع ميداليات، منها لقبا ليتوانيا وتركيا '
+                           'العالميان.'),
+                          ('p',
+                           'وينبغي قراءة هذه الأرقام كتقديرات منشورة لا كحسابات مدقّقة، لكن '
+                           'الاتجاه واضح. فبطولة عالم بمشاركة 95 دولة وجوائز نصف مليون دولار وسبع '
+                           'بطولات إنتاج جدي، بميزانيات للقاعات والبث والسفر والجوائز ما كانت '
+                           'لتُتصوّر لرياضات منتخبات الدول قبل عقد. كما تمنح الاتحادات الأصغر '
+                           'هدفًا: ففضية مصر وذهبية الأردن وبرونزية منغوليا في Dota 2 تُظهر كلها '
+                           'أن برنامجًا مركّزًا في لعبة واحدة يستطيع وضع بلد على منصة العالم.'),
+                          ('h2', 'لماذا تستمر رياضات منتخبات الدول في النمو'),
+                          ('p',
+                           'ستهيمن رياضات الأندية الإلكترونية دائمًا على العناوين، لكن WEC26 أظهرت '
+                           'قوة الألوان الوطنية الخاصة. فنهائي Mobile Legends بين إندونيسيا ومصر، '
+                           'أو نهائي Counter-Strike بين ليتوانيا وكازاخستان، مفهوم فورًا للمشاهد '
+                           'العابر بطريقة لا تكونها تشكيلة نادٍ مليئة بالانتقالات الدولية. وهذه '
+                           'السهولة هي بالضبط ما تريده الاتحادات والرعاة والمدن المضيفة، ولهذا '
+                           'تواصل بطولة IESF توسيع قائمة دولها المضيفة.'),
+                          ('p',
+                           'وتنتقل النسخة التالية إلى أستانا في كازاخستان عام 2027، مواصلة الطريق '
+                           'من بانتن. وتمنح فضية كازاخستان نفسها في Counter-Strike 2 المضيفَ '
+                           'التالي قصة جاهزة، كما حوّلت إندونيسيا أفضلية الأرض إلى تاريخ هذا '
+                           'العام. وسنتابع الاستعدادات لأستانا 2027، وعالم الألعاب الرائجة '
+                           'والرياضات الإلكترونية الأوسع، في {articles|قسم المقالات}.'),
+                          ('h2', 'بطولة العالم للرياضات الإلكترونية IESF 2026: أسئلة شائعة'),
+                          ('p',
+                           'من فاز ببطولة العالم للرياضات الإلكترونية IESF 2026؟ تُوّجت إندونيسيا '
+                           'بطلة عامة للمرة الثالثة، بثلاث ميداليات ذهبية في Dota 2 وبطولتي Mobile '
+                           'Legends: Bang Bang، إضافة إلى برونزية في PUBG MOBILE.'),
+                          ('p',
+                           'متى وأين أُقيمت WEC26؟ أُقيمت النسخة الثامنة عشرة من 15 إلى 20 ديسمبر '
+                           '2026 في مركز إندونيسيا للمؤتمرات والمعارض في BSD City ببانتن في '
+                           'إندونيسيا، بمشاركة رياضيين من 95 دولة في خمس ألعاب عبر سبع بطولات.'),
+                          ('p',
+                           'كيف كان أداء مصر في WEC26؟ نالت مصر الميدالية الفضية في Mobile '
+                           'Legends: Bang Bang للسيدات، بخسارة نهائي قريب 2-3 أمام إندونيسيا بعد '
+                           'العودة من التأخر 0-2. كما فاز الأردن بذهبية eFootball.'),
+                          ('p',
+                           'من فاز بـCounter-Strike 2 وPUBG MOBILE؟ فازت ليتوانيا بلقب '
+                           'Counter-Strike 2 المفتوح، وفازت البرازيل ببطولة السيدات، وفازت تركيا '
+                           'بـPUBG MOBILE بـ203 نقاط من 18 مباراة.'),
+                          ('p',
+                           'أين ستكون بطولة العالم التالية للرياضات الإلكترونية؟ ستستضيف أستانا في '
+                           'كازاخستان النسخة التاسعة عشرة عام 2027.')]},
+          'fr': {'title': "Championnat du monde d'esport IESF 2026 : l'Indonésie sacrée grande "
+                          'championne pour la troisième fois',
+                 'seo_title': "Résultats IESF WEC 2026 : l'Indonésie grande championne, l'Égypte "
+                              'en argent | Actualités jeux en ligne gratuits',
+                 'seo_desc': "L'Indonésie a remporté le Championnat du monde d'esport IESF 2026 à "
+                             "Banten avec trois médailles d'or. Résultats complets WEC26 : Mobile "
+                             'Legends, Dota 2, Counter-Strike 2, PUBG Mobile et eFootball, plus '
+                             'des jeux en ligne gratuits.',
+                 'excerpt': "L'Indonésie, pays hôte, a terminé en tête du tableau des médailles de "
+                            "la 18e édition du Championnat du monde d'esport IESF à Banten, en "
+                            "gagnant Dota 2 et les deux titres Mobile Legends, tandis que l'Égypte "
+                            "prenait l'argent en finale féminine de Mobile Legends.",
+                 'body': [('p',
+                           "Le Championnat du monde d'esport IESF 2026 s'est terminé par un "
+                           "triomphe à domicile dont on se souviendra longtemps. À l'Indonesia "
+                           'Convention Exhibition de BSD City, à Banten, le pays hôte a fini grand '
+                           'champion de la 18e édition du tournoi, appelée WEC26, avec trois '
+                           "médailles d'or et une de bronze en six jours de compétition, du 15 au "
+                           '20 décembre 2026. Pour les fans qui suivent les compétitions mondiales '
+                           "d'esport entre des sessions de jeux en ligne gratuits dans le "
+                           "navigateur, c'était l'un des grands événements d'équipes nationales de "
+                           "l'année : 95 nations, cinq jeux, sept tournois, et des médailles "
+                           'partagées par des athlètes de 17 pays.'),
+                          ('h2', "L'Indonésie entre dans l'histoire à domicile"),
+                          ('p',
+                           "Le titre général de l'Indonésie est sa troisième couronne de grande "
+                           "championne dans l'histoire de l'IESF, après les succès de 2022 et "
+                           '2024, selon le rapport officiel de clôture de la fédération. Devant '
+                           'son public, les équipes indonésiennes ont remporté le championnat Dota '
+                           "2 et les deux compétitions de Mobile Legends: Bang Bang, l'open et la "
+                           "féminine, et ajouté un bronze en PUBG MOBILE. Aucune autre nation n'a "
+                           "gagné plus d'un or, si bien que le tableau final des médailles était "
+                           'clair bien avant la cérémonie de clôture.'),
+                          ('p',
+                           "Le premier or indonésien est arrivé le 18 décembre, quand l'équipe "
+                           "féminine de Mobile Legends a battu l'Égypte 3-2 dans une finale en "
+                           'cinq parties pour décrocher un troisième titre mondial IESF '
+                           "consécutif. L'Égypte était revenue de 0-2 pour forcer une manche "
+                           "décisive : le résultat était donc bien plus serré qu'une victoire à "
+                           "domicile de routine, et l'argent constituait un accomplissement majeur "
+                           "pour l'esport égyptien et arabe. Deux autres ors ont suivi le dernier "
+                           "jour, le 20 décembre : l'équipe open de Mobile Legends a battu le "
+                           "Myanmar 2-0, et l'équipe Dota 2 a battu le Bélarus sur le même score "
+                           'de 2-0.'),
+                          ('h2', 'Mobile Legends : le cœur du championnat'),
+                          ('p',
+                           "Si un jeu a défini WEC26, c'est Mobile Legends: Bang Bang. Le MOBA "
+                           'mobile, où deux équipes de cinq se battent pour détruire la base '
+                           "adverse, a produit à la fois un doublé indonésien et l'une des plus "
+                           "belles finales du tournoi. La finale féminine contre l'Égypte a montré "
+                           "exactement pourquoi l'esport mobile continue de grandir : des parties "
+                           'courtes et lisibles, des retournements dramatiques, et des équipes '
+                           "nationales que les supporters peuvent suivre aussi facilement qu'une "
+                           'sélection de football. La Türkiye a pris le bronze chez les femmes, '
+                           'tandis que la Malaisie finissait troisième de la compétition open '
+                           "derrière l'Indonésie et le Myanmar."),
+                          ('p',
+                           'Le résultat souligne aussi une tendance plus large du marché du jeu '
+                           'vidéo. Les titres mobiles ne sont plus une scène secondaire aux '
+                           'championnats du monde ; ils sont au centre du programme, des foules et '
+                           'du tableau des médailles. Cela reflète ce que les joueurs voient '
+                           'chaque jour sur Android et dans le navigateur, où les sessions '
+                           'compétitives rapides côtoient les campagnes plus longues sur PC et '
+                           'console. Les lecteurs qui aiment ce rythme tactique rapide peuvent '
+                           'essayer notre {game:territory-io-arena|Territory.io Arena} ou '
+                           "{game:snake-arena|Snake Arena} pour des batailles d'arène instantanées "
+                           'sans téléchargement.'),
+                          ('h2', 'Counter-Strike 2 : la Lituanie et le Brésil prennent les titres'),
+                          ('p',
+                           'Counter-Strike 2 a offert deux finales très différentes. Dans la '
+                           'compétition open, la Lituanie a battu le Kazakhstan 2-0 le 20 '
+                           'décembre, gagnant 13-6 sur Cache et 13-2 sur Dust II après une '
+                           'victoire 2-1 en demi-finale contre la Roumanie, qui a ensuite pris le '
+                           'bronze en battant la Mongolie 2-0. Une fin de tournoi autoritaire, '
+                           "surtout sur Dust II, l'une des cartes les plus célèbres de l'histoire "
+                           "de l'esport."),
+                          ('p',
+                           'La finale féminine de Counter-Strike 2 était beaucoup plus serrée. Le '
+                           'Brésil a battu la Pologne 2-1, prenant Nuke 13-6, perdant Ancient '
+                           '6-13, puis concluant Anubis 13-10. Les Pays-Bas ont complété le podium '
+                           'avec le bronze. Ensemble, les deux épreuves de Counter-Strike ont '
+                           'montré la profondeur de la scène des équipes nationales : cinq nations '
+                           'différentes sont montées sur le podium entre les tournois open et '
+                           'féminin, et aucune finale ne répétait les scénarios habituels des '
+                           'clubs.'),
+                          ('h2', 'PUBG MOBILE et eFootball : la Türkiye et la Jordanie brillent'),
+                          ('p',
+                           'En PUBG MOBILE, la Türkiye a produit la performance de points la plus '
+                           'dominante de la semaine, marquant 203 points en 18 parties pour finir '
+                           "avec 44 points d'avance sur le Kirghizistan (159), l'Indonésie étant "
+                           'troisième avec 149. La régularité en battle royale sur 18 parties est '
+                           'une compétence différente de celle de gagner une seule finale : elle '
+                           "récompense le placement, la patience et l'évitement des éliminations "
+                           'précoces autant que les éliminations elles-mêmes, et la Türkiye a '
+                           'mieux géré les trois que quiconque à Banten.'),
+                          ('p',
+                           'Le titre eFootball est revenu à la Jordanie, dont le représentant Sief '
+                           'Dababneh, jouant sous le nom ALHACKER55, a battu la Thaïlande 3-2 en '
+                           "finale, tandis que l'Iran prenait le bronze. Pour les fans de jeux de "
+                           "football, c'était un rappel de plus que le football virtuel a "
+                           'désormais de vrais champions du monde désignés sous des drapeaux '
+                           'nationaux. Si cette finale vous met dans une humeur football, notre '
+                           '{game:penalty-kings|Penalty Kings} et la catégorie {cat:sports|jeux de '
+                           'sport} offrent des matches rapides dans le navigateur en attendant le '
+                           'prochain grand tournoi.'),
+                          ('h2', 'Prix, médailles et ce que les chiffres signifient'),
+                          ('p',
+                           "Les comptes rendus de l'événement situent la dotation cumulée autour "
+                           'de 500 000 dollars américains sur les sept tournois, les plus grosses '
+                           'parts allant à PUBG MOBILE, Dota 2 et Counter-Strike 2. Cinq nations '
+                           "ont remporté l'or, et 17 nations ont obtenu des médailles au total, "
+                           "une répartition qui compte pour la santé de l'esport d'équipes "
+                           "nationales : les titres n'ont pas été monopolisés par une seule "
+                           'région, même si les trois ors indonésiens faisaient des hôtes les '
+                           "vainqueurs généraux évidents. L'Europe, par exemple, a quitté Banten "
+                           'avec sept médailles, dont les titres mondiaux lituanien et turc.'),
+                          ('p',
+                           'Ces chiffres doivent être lus comme des estimations rapportées plutôt '
+                           'que des comptes audités, mais la direction est claire. Un championnat '
+                           "du monde avec 95 nations, une dotation d'un demi-million de dollars et "
+                           'sept tournois est une production sérieuse, avec des budgets de salles, '
+                           "de diffusion, de voyages et de prix inimaginables pour l'esport "
+                           "d'équipes nationales il y a dix ans. Il donne aussi un objectif aux "
+                           "fédérations plus petites : l'argent de l'Égypte, l'or de la Jordanie "
+                           "et le bronze de la Mongolie en Dota 2 montrent qu'un programme "
+                           'concentré sur un seul titre peut placer un pays sur le podium '
+                           'mondial.'),
+                          ('h2', "Pourquoi l'esport d'équipes nationales continue de grandir"),
+                          ('p',
+                           "L'esport de clubs dominera toujours les titres, mais WEC26 a montré le "
+                           'pouvoir particulier des couleurs nationales. Une finale Mobile Legends '
+                           "entre l'Indonésie et l'Égypte, ou une finale Counter-Strike entre la "
+                           'Lituanie et le Kazakhstan, est immédiatement compréhensible pour un '
+                           "spectateur occasionnel, ce qu'un effectif de club plein de transferts "
+                           "internationaux n'est pas. Cette accessibilité est exactement ce que "
+                           "veulent les fédérations, les sponsors et les villes hôtes, et c'est "
+                           "pourquoi le championnat IESF continue d'élargir sa liste de pays "
+                           'hôtes.'),
+                          ('p',
+                           'La prochaine édition se rend à Astana, au Kazakhstan, en 2027, '
+                           "poursuivant la route depuis Banten. La médaille d'argent du Kazakhstan "
+                           'en Counter-Strike 2 donne aux prochains hôtes un scénario tout prêt, '
+                           "tout comme l'Indonésie a transformé cette année l'avantage du terrain "
+                           "en histoire. Nous suivrons la préparation d'Astana 2027, et le monde "
+                           "plus large des jeux tendance et de l'esport, dans notre "
+                           '{articles|section articles}.'),
+                          ('h2', "Championnat du monde d'esport IESF 2026 : questions fréquentes"),
+                          ('p',
+                           "Qui a gagné le Championnat du monde d'esport IESF 2026 ? L'Indonésie a "
+                           'été sacrée grande championne pour la troisième fois, avec trois '
+                           "médailles d'or en Dota 2 et dans les deux épreuves de Mobile Legends: "
+                           'Bang Bang, plus le bronze en PUBG MOBILE.'),
+                          ('p',
+                           "Quand et où s'est tenu WEC26 ? La 18e édition s'est déroulée du 15 au "
+                           "20 décembre 2026 à l'Indonesia Convention Exhibition de BSD City, "
+                           'Banten, en Indonésie, avec des athlètes de 95 nations en compétition '
+                           'sur cinq jeux et sept tournois.'),
+                          ('p',
+                           "Comment l'Égypte a-t-elle performé à WEC26 ? L'Égypte a remporté la "
+                           "médaille d'argent en Mobile Legends: Bang Bang féminin, perdant une "
+                           "finale serrée 2-3 contre l'Indonésie après être revenue de 0-2. La "
+                           "Jordanie a aussi gagné l'or en eFootball."),
+                          ('p',
+                           'Qui a gagné Counter-Strike 2 et PUBG MOBILE ? La Lituanie a gagné le '
+                           "titre open de Counter-Strike 2, le Brésil l'épreuve féminine, et la "
+                           'Türkiye PUBG MOBILE avec 203 points en 18 parties.'),
+                          ('p',
+                           "Où aura lieu le prochain Championnat du monde d'esport ? La 19e "
+                           'édition sera accueillie à Astana, au Kazakhstan, en 2027.')]},
+          'es': {'title': 'Campeonato Mundial de Esports IESF 2026: Indonesia coronada gran '
+                          'campeona por tercera vez',
+                 'seo_title': 'Resultados IESF WEC 2026: Indonesia gran campeona, Egipto plata | '
+                              'Noticias de juegos gratis online',
+                 'seo_desc': 'Indonesia ganó el Campeonato Mundial de Esports IESF 2026 en Banten '
+                             'con tres medallas de oro. Resultados completos de WEC26: Mobile '
+                             'Legends, Dota 2, Counter-Strike 2, PUBG Mobile y eFootball, además '
+                             'de juegos gratis online.',
+                 'excerpt': 'Indonesia, anfitriona, terminó primera en el medallero de la 18.ª '
+                            'edición del Campeonato Mundial de Esports IESF en Banten, ganando '
+                            'Dota 2 y los dos títulos de Mobile Legends, mientras Egipto se llevó '
+                            'la plata en la final femenina de Mobile Legends.',
+                 'body': [('p',
+                           'El Campeonato Mundial de Esports IESF 2026 terminó con un triunfo '
+                           'local que se recordará durante años. En el Indonesia Convention '
+                           'Exhibition de BSD City, Banten, el país anfitrión terminó como gran '
+                           'campeón de la 18.ª edición del torneo, conocido como WEC26, con tres '
+                           'medallas de oro y una de bronce en seis días de competición, del 15 al '
+                           '20 de diciembre de 2026. Para los aficionados que siguen las '
+                           'competiciones mundiales de esports entre sesiones de juegos gratis '
+                           'online en el navegador, fue uno de los grandes eventos de selecciones '
+                           'nacionales del año: 95 naciones, cinco juegos, siete torneos y '
+                           'medallas repartidas entre atletas de 17 países.'),
+                          ('h2', 'Indonesia hace historia en casa'),
+                          ('p',
+                           'El título general de Indonesia fue su tercera corona de gran campeona '
+                           'en la historia de la IESF, tras los éxitos de 2022 y 2024, según el '
+                           'informe oficial de cierre de la federación. Ante su público, los '
+                           'equipos indonesios ganaron el campeonato de Dota 2 y las dos '
+                           'competiciones de Mobile Legends: Bang Bang, la abierta y la femenina, '
+                           'y añadieron un bronce en PUBG MOBILE. Ninguna otra nación ganó más de '
+                           'un oro, así que el medallero final estaba claro mucho antes de la '
+                           'ceremonia de clausura.'),
+                          ('p',
+                           'El primer oro indonesio llegó el 18 de diciembre, cuando el equipo '
+                           'femenino de Mobile Legends venció a Egipto 3-2 en una final a cinco '
+                           'partidas para lograr un tercer título mundial IESF consecutivo. Egipto '
+                           'había remontado un 0-2 para forzar la partida decisiva, así que el '
+                           'resultado fue mucho más ajustado que una victoria local rutinaria, y '
+                           'la plata fue un logro mayor para los esports egipcios y árabes. Dos '
+                           'oros más llegaron el último día, el 20 de diciembre: el equipo abierto '
+                           'de Mobile Legends derrotó a Myanmar 2-0 y el equipo de Dota 2 venció a '
+                           'Bielorrusia por el mismo 2-0.'),
+                          ('h2', 'Mobile Legends: el corazón del campeonato'),
+                          ('p',
+                           'Si un juego definió WEC26, fue Mobile Legends: Bang Bang. El MOBA '
+                           'móvil, en el que dos equipos de cinco luchan por destruir la base '
+                           'rival, produjo un doblete indonesio y una de las mejores finales del '
+                           'torneo. La final femenina contra Egipto mostró exactamente por qué los '
+                           'esports móviles siguen creciendo: partidas cortas y legibles, cambios '
+                           'dramáticos de impulso y selecciones nacionales que los aficionados '
+                           'pueden seguir tan fácilmente como a un equipo de fútbol. Türkiye se '
+                           'llevó el bronce femenino, mientras Malasia terminó tercera en la '
+                           'competición abierta tras Indonesia y Myanmar.'),
+                          ('p',
+                           'El resultado también subraya una tendencia más amplia del mercado de '
+                           'los videojuegos. Los títulos móviles ya no son un escenario secundario '
+                           'en los campeonatos mundiales; están en el centro del programa, del '
+                           'público y del medallero. Eso refleja lo que los jugadores ven cada día '
+                           'en Android y en el navegador, donde las sesiones competitivas rápidas '
+                           'conviven con campañas más largas de PC y consola. Los lectores que '
+                           'disfrutan de ese ritmo táctico rápido pueden probar nuestro '
+                           '{game:territory-io-arena|Territory.io Arena} o {game:snake-arena|Snake '
+                           'Arena} para batallas de arena instantáneas sin descarga.'),
+                          ('h2', 'Counter-Strike 2: Lituania y Brasil se llevan los títulos'),
+                          ('p',
+                           'Counter-Strike 2 ofreció dos finales muy diferentes. En la competición '
+                           'abierta, Lituania venció a Kazajistán 2-0 el 20 de diciembre, ganando '
+                           '13-6 en Cache y 13-2 en Dust II tras una victoria 2-1 en semifinales '
+                           'sobre Rumanía, que luego se llevó el bronce venciendo a Mongolia 2-0. '
+                           'Fue un cierre dominante, especialmente en Dust II, uno de los mapas '
+                           'más famosos de la historia de los esports.'),
+                          ('p',
+                           'La final femenina de Counter-Strike 2 fue mucho más ajustada. Brasil '
+                           'derrotó a Polonia 2-1, llevándose Nuke 13-6, perdiendo Ancient 6-13 y '
+                           'cerrando Anubis 13-10. Países Bajos completó el podio con el bronce. '
+                           'Juntas, las dos pruebas de Counter-Strike mostraron la profundidad de '
+                           'la escena de selecciones: cinco naciones distintas subieron al podio '
+                           'entre los torneos abierto y femenino, y ninguna final repitió las '
+                           'historias habituales de los clubes.'),
+                          ('h2', 'PUBG MOBILE y eFootball: Türkiye y Jordania brillan'),
+                          ('p',
+                           'En PUBG MOBILE, Türkiye produjo la actuación de puntos más dominante '
+                           'de la semana, sumando 203 puntos en 18 partidas para terminar 44 '
+                           'puntos por delante de Kirguistán, con 159, e Indonesia tercera con '
+                           '149. La constancia en battle royale durante 18 partidas es una '
+                           'habilidad distinta a ganar una sola final: recompensa la colocación, '
+                           'la paciencia y evitar eliminaciones tempranas tanto como las propias '
+                           'eliminaciones, y Türkiye gestionó las tres mejor que nadie en Banten.'),
+                          ('p',
+                           'El título de eFootball fue para Jordania, cuyo representante Sief '
+                           'Dababneh, jugando como ALHACKER55, venció a Tailandia 3-2 en la final, '
+                           'mientras Irán se llevó el bronce. Para los aficionados a los juegos de '
+                           'fútbol, fue otro recordatorio de que el fútbol virtual ya tiene '
+                           'campeones mundiales reales decididos bajo banderas nacionales. Si esa '
+                           'final te pone en ambiente futbolero, nuestro '
+                           '{game:penalty-kings|Penalty Kings} y la categoría de '
+                           '{cat:sports|juegos de deportes} ofrecen partidos rápidos en el '
+                           'navegador mientras esperas el próximo gran torneo.'),
+                          ('h2', 'Premios, medallas y lo que significan los números'),
+                          ('p',
+                           'Los informes del evento sitúan el premio acumulado en torno a 500.000 '
+                           'dólares estadounidenses entre los siete torneos, con las mayores '
+                           'partes en PUBG MOBILE, Dota 2 y Counter-Strike 2. Cinco naciones '
+                           'ganaron medallas de oro y 17 naciones obtuvieron medallas en total, '
+                           'una distribución que importa para la salud de los esports de '
+                           'selecciones: los títulos no fueron monopolizados por una sola región, '
+                           'aunque los tres oros de Indonesia hicieron de los anfitriones los '
+                           'claros ganadores generales. Europa, por ejemplo, salió de Banten con '
+                           'siete medallas, incluidos los títulos mundiales lituano y turco.'),
+                          ('p',
+                           'Esas cifras deben leerse como estimaciones publicadas y no como '
+                           'cuentas auditadas, pero la dirección es clara. Un campeonato mundial '
+                           'con 95 naciones, medio millón de dólares en premios y siete torneos es '
+                           'una producción seria, con presupuestos de sedes, retransmisión, viajes '
+                           'y premios inimaginables para los esports de selecciones hace una '
+                           'década. También da un objetivo a las federaciones más pequeñas: la '
+                           'plata de Egipto, el oro de Jordania y el bronce de Mongolia en Dota 2 '
+                           'muestran que un programa concentrado en un solo título puede poner a '
+                           'un país en el podio mundial.'),
+                          ('h2', 'Por qué los esports de selecciones siguen creciendo'),
+                          ('p',
+                           'Los esports de clubes siempre dominarán los titulares, pero WEC26 '
+                           'mostró el poder especial de los colores nacionales. Una final de '
+                           'Mobile Legends entre Indonesia y Egipto, o una final de Counter-Strike '
+                           'entre Lituania y Kazajistán, es inmediatamente comprensible para un '
+                           'espectador ocasional de un modo que una plantilla de club llena de '
+                           'fichajes internacionales no lo es. Esa accesibilidad es exactamente lo '
+                           'que quieren federaciones, patrocinadores y ciudades anfitrionas, y por '
+                           'eso el campeonato IESF sigue ampliando su lista de países '
+                           'anfitriones.'),
+                          ('p',
+                           'La próxima edición se traslada a Astaná, Kazajistán, en 2027, '
+                           'continuando el camino desde Banten. La medalla de plata del propio '
+                           'Kazajistán en Counter-Strike 2 da a los próximos anfitriones una '
+                           'historia ya preparada, igual que Indonesia convirtió este año la '
+                           'ventaja local en historia. Seguiremos la preparación de Astaná 2027, y '
+                           'el mundo más amplio de los juegos de tendencia y los esports, en '
+                           'nuestra {articles|sección de artículos}.'),
+                          ('h2', 'Campeonato Mundial de Esports IESF 2026: preguntas frecuentes'),
+                          ('p',
+                           '¿Quién ganó el Campeonato Mundial de Esports IESF 2026? Indonesia fue '
+                           'coronada gran campeona por tercera vez, con tres medallas de oro en '
+                           'Dota 2 y en las dos pruebas de Mobile Legends: Bang Bang, además del '
+                           'bronce en PUBG MOBILE.'),
+                          ('p',
+                           '¿Cuándo y dónde se celebró WEC26? La 18.ª edición se disputó del 15 al '
+                           '20 de diciembre de 2026 en el Indonesia Convention Exhibition de BSD '
+                           'City, Banten, Indonesia, con atletas de 95 naciones compitiendo en '
+                           'cinco juegos y siete torneos.'),
+                          ('p',
+                           '¿Cómo le fue a Egipto en WEC26? Egipto ganó la medalla de plata en '
+                           'Mobile Legends: Bang Bang femenino, perdiendo una final ajustada 2-3 '
+                           'ante Indonesia tras remontar un 0-2. Jordania también ganó el oro en '
+                           'eFootball.'),
+                          ('p',
+                           '¿Quién ganó Counter-Strike 2 y PUBG MOBILE? Lituania ganó el título '
+                           'abierto de Counter-Strike 2, Brasil la prueba femenina y Türkiye PUBG '
+                           'MOBILE con 203 puntos en 18 partidas.'),
+                          ('p',
+                           '¿Dónde será el próximo Campeonato Mundial de Esports? La 19.ª edición '
+                           'se celebrará en Astaná, Kazajistán, en 2027.')]},
+          'pt': {'title': 'Campeonato Mundial de Esports IESF 2026: Indonésia coroada grande '
+                          'campeã pela terceira vez',
+                 'seo_title': 'Resultados IESF WEC 2026: Indonésia grande campeã, Egito prata | '
+                              'Notícias de jogos grátis online',
+                 'seo_desc': 'A Indonésia venceu o Campeonato Mundial de Esports IESF 2026 em '
+                             'Banten com três medalhas de ouro. Resultados completos do WEC26: '
+                             'Mobile Legends, Dota 2, Counter-Strike 2, PUBG Mobile e eFootball, '
+                             'além de jogos grátis online.',
+                 'excerpt': 'A Indonésia, anfitriã, terminou no topo do quadro de medalhas da 18.ª '
+                            'edição do Campeonato Mundial de Esports IESF em Banten, vencendo Dota '
+                            '2 e os dois títulos de Mobile Legends, enquanto o Egito ficou com a '
+                            'prata na final feminina de Mobile Legends.',
+                 'body': [('p',
+                           'O Campeonato Mundial de Esports IESF 2026 terminou com um triunfo em '
+                           'casa que será lembrado durante anos. No Indonesia Convention '
+                           'Exhibition de BSD City, Banten, o país anfitrião terminou como grande '
+                           'campeão da 18.ª edição do torneio, conhecido como WEC26, com três '
+                           'medalhas de ouro e uma de bronze em seis dias de competição, de 15 a '
+                           '20 de dezembro de 2026. Para os fãs que acompanham competições '
+                           'mundiais de esports entre sessões de jogos grátis online no navegador, '
+                           'foi um dos grandes eventos de seleções nacionais do ano: 95 nações, '
+                           'cinco jogos, sete torneios e medalhas partilhadas por atletas de 17 '
+                           'países.'),
+                          ('h2', 'Indonésia faz história em casa'),
+                          ('p',
+                           'O título geral da Indonésia foi a sua terceira coroa de grande campeã '
+                           'na história da IESF, depois dos sucessos de 2022 e 2024, segundo o '
+                           'relatório oficial de encerramento da federação. Perante o seu público, '
+                           'as equipas indonésias venceram o campeonato de Dota 2 e as duas '
+                           'competições de Mobile Legends: Bang Bang, a aberta e a feminina, e '
+                           'acrescentaram um bronze em PUBG MOBILE. Nenhuma outra nação venceu '
+                           'mais do que um ouro, pelo que o quadro final de medalhas estava claro '
+                           'muito antes da cerimónia de encerramento.'),
+                          ('p',
+                           'O primeiro ouro indonésio chegou a 18 de dezembro, quando a equipa '
+                           'feminina de Mobile Legends bateu o Egito por 3-2 numa final a cinco '
+                           'partidas para conquistar um terceiro título mundial IESF consecutivo. '
+                           'O Egito tinha recuperado de 0-2 para forçar a partida decisiva, pelo '
+                           'que o resultado foi muito mais apertado do que uma vitória caseira '
+                           'rotineira, e a prata foi um feito maior para os esports egípcios e '
+                           'árabes. Mais dois ouros seguiram-se no último dia, 20 de dezembro: a '
+                           'equipa aberta de Mobile Legends derrotou Myanmar por 2-0 e a equipa de '
+                           'Dota 2 venceu a Bielorrússia pelo mesmo 2-0.'),
+                          ('h2', 'Mobile Legends: o coração do campeonato'),
+                          ('p',
+                           'Se um jogo definiu o WEC26, foi Mobile Legends: Bang Bang. O MOBA '
+                           'móvel, em que duas equipas de cinco lutam para destruir a base '
+                           'adversária, produziu um duplo triunfo indonésio e uma das melhores '
+                           'finais do torneio. A final feminina contra o Egito mostrou exatamente '
+                           'por que os esports móveis continuam a crescer: partidas curtas e '
+                           'legíveis, reviravoltas dramáticas e seleções nacionais que os adeptos '
+                           'podem seguir tão facilmente como uma equipa de futebol. A Türkiye '
+                           'ficou com o bronze feminino, enquanto a Malásia terminou terceira na '
+                           'competição aberta, atrás da Indonésia e de Myanmar.'),
+                          ('p',
+                           'O resultado sublinha também uma tendência mais ampla do mercado de '
+                           'jogos. Os títulos móveis já não são um palco secundário nos '
+                           'campeonatos mundiais; estão no centro do programa, das multidões e do '
+                           'quadro de medalhas. Isso reflete o que os jogadores veem todos os dias '
+                           'no Android e no navegador, onde sessões competitivas rápidas convivem '
+                           'com campanhas mais longas de PC e consola. Os leitores que gostam '
+                           'desse ritmo tático rápido podem experimentar o nosso '
+                           '{game:territory-io-arena|Territory.io Arena} ou '
+                           '{game:snake-arena|Snake Arena} para batalhas de arena instantâneas sem '
+                           'descarga.'),
+                          ('h2', 'Counter-Strike 2: Lituânia e Brasil levam os títulos'),
+                          ('p',
+                           'Counter-Strike 2 ofereceu duas finais muito diferentes. Na competição '
+                           'aberta, a Lituânia venceu o Cazaquistão por 2-0 a 20 de dezembro, '
+                           'ganhando 13-6 em Cache e 13-2 em Dust II depois de uma vitória por 2-1 '
+                           'na meia-final sobre a Roménia, que depois ficou com o bronze ao bater '
+                           'a Mongólia por 2-0. Foi um fecho dominante, especialmente em Dust II, '
+                           'um dos mapas mais famosos da história dos esports.'),
+                          ('p',
+                           'A final feminina de Counter-Strike 2 foi muito mais apertada. O Brasil '
+                           'derrotou a Polónia por 2-1, levando Nuke por 13-6, perdendo Ancient '
+                           'por 6-13 e fechando Anubis por 13-10. Os Países Baixos completaram o '
+                           'pódio com o bronze. Juntas, as duas provas de Counter-Strike mostraram '
+                           'a profundidade da cena de seleções: cinco nações diferentes subiram ao '
+                           'pódio entre os torneios aberto e feminino, e nenhuma final repetiu as '
+                           'histórias habituais dos clubes.'),
+                          ('h2', 'PUBG MOBILE e eFootball: Türkiye e Jordânia brilham'),
+                          ('p',
+                           'Em PUBG MOBILE, a Türkiye produziu a atuação de pontos mais dominante '
+                           'da semana, somando 203 pontos em 18 partidas para terminar 44 pontos à '
+                           'frente do Quirguistão, com 159, e a Indonésia em terceiro com 149. A '
+                           'consistência em battle royale ao longo de 18 partidas é uma habilidade '
+                           'diferente de vencer uma única final: recompensa colocação, paciência e '
+                           'evitar eliminações precoces tanto quanto as próprias eliminações, e a '
+                           'Türkiye geriu as três melhor do que ninguém em Banten.'),
+                          ('p',
+                           'O título de eFootball foi para a Jordânia, cujo representante Sief '
+                           'Dababneh, a jogar como ALHACKER55, venceu a Tailândia por 3-2 na '
+                           'final, enquanto o Irão ficou com o bronze. Para os fãs de jogos de '
+                           'futebol, foi mais um lembrete de que o futebol virtual já tem campeões '
+                           'mundiais reais decididos sob bandeiras nacionais. Se essa final o '
+                           'deixar em ambiente futebolístico, o nosso {game:penalty-kings|Penalty '
+                           'Kings} e a categoria de {cat:sports|jogos de desporto} oferecem '
+                           'partidas rápidas no navegador enquanto espera pelo próximo grande '
+                           'torneio.'),
+                          ('h2', 'Prémios, medalhas e o que os números significam'),
+                          ('p',
+                           'Os relatos do evento situam o prémio acumulado em cerca de 500 mil '
+                           'dólares americanos nos sete torneios, com as maiores fatias em PUBG '
+                           'MOBILE, Dota 2 e Counter-Strike 2. Cinco nações venceram medalhas de '
+                           'ouro e 17 nações obtiveram medalhas no total, uma distribuição que '
+                           'importa para a saúde dos esports de seleções: os títulos não foram '
+                           'monopolizados por uma só região, mesmo que os três ouros da Indonésia '
+                           'tenham feito dos anfitriões os claros vencedores gerais. A Europa, por '
+                           'exemplo, saiu de Banten com sete medalhas, incluindo os títulos '
+                           'mundiais lituano e turco.'),
+                          ('p',
+                           'Esses números devem ser lidos como estimativas publicadas e não como '
+                           'contas auditadas, mas a direção é clara. Um campeonato mundial com 95 '
+                           'nações, meio milhão de dólares em prémios e sete torneios é uma '
+                           'produção séria, com orçamentos de recintos, transmissão, viagens e '
+                           'prémios inimagináveis para os esports de seleções há uma década. '
+                           'Também dá um objetivo às federações mais pequenas: a prata do Egito, o '
+                           'ouro da Jordânia e o bronze da Mongólia em Dota 2 mostram que um '
+                           'programa concentrado num só título pode colocar um país no pódio '
+                           'mundial.'),
+                          ('h2', 'Por que os esports de seleções continuam a crescer'),
+                          ('p',
+                           'Os esports de clubes dominarão sempre as manchetes, mas o WEC26 '
+                           'mostrou o poder especial das cores nacionais. Uma final de Mobile '
+                           'Legends entre Indonésia e Egito, ou uma final de Counter-Strike entre '
+                           'Lituânia e Cazaquistão, é imediatamente compreensível para um '
+                           'espectador ocasional de uma forma que um plantel de clube cheio de '
+                           'transferências internacionais não é. Essa acessibilidade é exatamente '
+                           'o que federações, patrocinadores e cidades anfitriãs querem, e é por '
+                           'isso que o campeonato IESF continua a alargar a sua lista de países '
+                           'anfitriões.'),
+                          ('p',
+                           'A próxima edição muda-se para Astana, no Cazaquistão, em 2027, '
+                           'continuando o caminho desde Banten. A medalha de prata do próprio '
+                           'Cazaquistão em Counter-Strike 2 dá aos próximos anfitriões uma '
+                           'história já preparada, tal como a Indonésia transformou este ano a '
+                           'vantagem caseira em história. Acompanharemos a preparação de Astana '
+                           '2027, e o mundo mais amplo dos jogos em tendência e dos esports, na '
+                           'nossa {articles|secção de artigos}.'),
+                          ('h2', 'Campeonato Mundial de Esports IESF 2026: perguntas frequentes'),
+                          ('p',
+                           'Quem venceu o Campeonato Mundial de Esports IESF 2026? A Indonésia foi '
+                           'coroada grande campeã pela terceira vez, com três medalhas de ouro em '
+                           'Dota 2 e nas duas provas de Mobile Legends: Bang Bang, além do bronze '
+                           'em PUBG MOBILE.'),
+                          ('p',
+                           'Quando e onde se realizou o WEC26? A 18.ª edição decorreu de 15 a 20 '
+                           'de dezembro de 2026 no Indonesia Convention Exhibition de BSD City, '
+                           'Banten, Indonésia, com atletas de 95 nações a competir em cinco jogos '
+                           'e sete torneios.'),
+                          ('p',
+                           'Como correu ao Egito no WEC26? O Egito ganhou a medalha de prata em '
+                           'Mobile Legends: Bang Bang feminino, perdendo uma final apertada por '
+                           '2-3 frente à Indonésia depois de recuperar de 0-2. A Jordânia também '
+                           'ganhou o ouro em eFootball.'),
+                          ('p',
+                           'Quem venceu Counter-Strike 2 e PUBG MOBILE? A Lituânia venceu o título '
+                           'aberto de Counter-Strike 2, o Brasil a prova feminina e a Türkiye PUBG '
+                           'MOBILE com 203 pontos em 18 partidas.'),
+                          ('p',
+                           'Onde será o próximo Campeonato Mundial de Esports? A 19.ª edição será '
+                           'acolhida em Astana, Cazaquistão, em 2027.')]}}},
 {'date': '2026-12-26',
  'slug': 'your-only-move-is-hustle-android-december-2026-turn-based-fighter',
  'hero': 'yomi-hustle-android-mma-ring-photo.webp',
