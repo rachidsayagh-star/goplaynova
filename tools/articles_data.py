@@ -17,6 +17,1048 @@
 # Arabic copy is Fusha (owner order). No invented statistics or fake news.
 ARTICLES = [
 {'date': '2026-12-27',
+ 'slug': 'subnautica-2-tar-trek-december-2026-tar-delta-frog-mech',
+ 'hero': 'subnautica-2-tar-trek-frog-mech-tar-delta-art.webp',
+ 'hero_kind': 'generated',
+ 'inline': 'subnautica-2-scuba-diver-deep-ocean-photo.webp',
+ 'inline_kind': 'real',
+ 'inline_alt': {'en': 'A scuba diver swimming in deep blue ocean water beneath the sunlit surface, '
+                      'bubbles rising',
+                'ar': 'غواص يسبح في مياه محيط زرقاء عميقة تحت سطح مضاء بالشمس وفقاعات تتصاعد',
+                'fr': 'Un plongeur nageant dans les eaux bleues profondes de l’océan sous la '
+                      'surface ensoleillée, bulles qui remontent',
+                'es': 'Un buceador nadando en aguas azules profundas del océano bajo la superficie '
+                      'iluminada por el sol, con burbujas ascendiendo',
+                'pt': 'Um mergulhador a nadar nas águas azuis profundas do oceano sob a superfície '
+                      'iluminada pelo sol, com bolhas a subir'},
+ 'related': ['aqua-flow-pipe-puzzles',
+             'hidden-treasure',
+             'monster-survivors',
+             'escape-room-mysteries'],
+ 'i18n': {'en': {'title': 'Subnautica 2 Tar Trek Update: New Tar Delta Region, Walking FROG Mech '
+                          'and a Meaner Leviathan',
+                 'excerpt': 'Subnautica 2 received its first major Early Access update, Tar Trek, '
+                            'on 1 December 2026: the dark Tar Delta region with five biomes, a '
+                            'walking and climbing FROG chassis for the Tadpole, new creatures, '
+                            'tools, Biomods and the next story chapter — free for every owner on '
+                            'Steam, Epic and Xbox.',
+                 'seo_title': 'Subnautica 2 Tar Trek Update: Tar Delta, FROG Mech, New Creatures | '
+                              'Free Online Games News',
+                 'seo_desc': 'Subnautica 2 Tar Trek (Early Access 2.0) launched 1 December 2026 '
+                             'with the Tar Delta, the walking FROG mech, Snorkelback, Tar Eel and '
+                             'a reworked Collector Leviathan. Full guide, plus free online games '
+                             'to play now.',
+                 'body': [('p',
+                           'The Subnautica 2 Tar Trek update is the biggest reason survival fans '
+                           'are talking about underwater games again this December. Released on 1 '
+                           'December 2026 at 8 a.m. Pacific time on Steam, the Epic Games Store '
+                           'and Xbox Series X|S, Tar Trek — also called Early Access 2.0 — is the '
+                           'first major content update since Subnautica 2 entered Early Access in '
+                           'May. It is completely free for everyone who already owns the game, '
+                           'downloads automatically, and publisher Krafton says it adds roughly 30 '
+                           'percent more content than the game had at its Early Access launch. For '
+                           'players who love free online games, exploration games and survival '
+                           'games alike, it is a perfect example of how a live game can grow: a '
+                           'whole new region, a new way to move, new creatures to fear and '
+                           'befriend, and the next chapter of the story, all in one drop.'),
+                          ('h2', 'What is the Tar Trek update and when did it launch?'),
+                          ('p',
+                           'Tar Trek went live simultaneously on every store on Tuesday 1 December '
+                           '2026, with Unknown Worlds publishing the full patch notes on its site '
+                           'and on Steam the same day and Krafton following with its own '
+                           'announcement on 2 December. If the update does not appear, restarting '
+                           'Steam usually triggers the download. Two practical warnings matter '
+                           'before you dive in. First, your first launch after the patch resets '
+                           'custom control bindings because the default scheme has changed, and '
+                           'the game warns you about it. Second, saves created in the new version '
+                           'will not load in older builds, so there is no going back once your '
+                           'world has been upgraded. The good news is that you can continue with '
+                           'your existing Early Access save file and head straight for the new '
+                           'content; no fresh start is required.'),
+                          ('p',
+                           'The update also arrived with a community celebration: a Twitch Drops '
+                           'campaign ran from 28 November to 12 December, rewarding viewers who '
+                           'watched Drops-enabled Subnautica 2 streams with a Seamoth Statue '
+                           'blueprint after 15 minutes and a Hull Plate blueprint after 30 '
+                           'minutes, redeemable until 31 December. It is a small detail, but it '
+                           'shows how Unknown Worlds treats Early Access as a shared voyage with '
+                           'its players rather than a silent work in progress — the same spirit '
+                           'that makes browser players return to {articles|our gaming articles} '
+                           'and to free online games that keep evolving week after week.'),
+                          ('h2', 'The Tar Delta: five dark new biomes to explore'),
+                          ('p',
+                           'The heart of Tar Trek is the Tar Delta, a large new region built from '
+                           'five biomes: the Great Jaw Farms, the Homestead Ruins, the Tar Flats, '
+                           'the Tar Trenches and the Collection Zone. Where the early Early Access '
+                           'areas leaned bright and welcoming, the Tar Delta is deliberately '
+                           'darker and more unsettling, with steep rocky chasms, layered vertical '
+                           'shelves that drop deeper and deeper, black tar-like pools and alien '
+                           'outposts hidden in the gloom. The region also carries the next chapter '
+                           'of the main story, so explorers are not just sightseeing: every '
+                           'descent answers some questions about the planet and raises new ones.'),
+                          ('p',
+                           'Verticality is the design word here. The Tar Trenches reward players '
+                           'who think in three dimensions, checking ledges above and below instead '
+                           'of only swimming forward, while the Homestead Ruins and Great Jaw '
+                           'Farms hint at whoever — or whatever — worked this region before you '
+                           'arrived. If you enjoy that feeling of piecing together a mystery from '
+                           'clues, you will feel at home in our {game:hidden-treasure|Hidden '
+                           'Treasure} hunts and {cat:puzzle|puzzle games} on GoPlayNova, where '
+                           'careful observation beats rushing every single time. In the Tar Delta, '
+                           'rushing is punished even harder, because something very large now '
+                           'hunts these canyons.'),
+                          ('h2', 'The FROG chassis turns your Tadpole into a walking mech'),
+                          ('p',
+                           'The headline feature is the FROG chassis, a walking frame that bolts '
+                           'two arms and two legs onto the Tadpole mini-submarine command module. '
+                           'Instead of only swimming, you can now walk along the seabed, jump, '
+                           'climb vertical surfaces and use thrusters to cross places you simply '
+                           'could not swim through before. Its Gravity Arm picks up, carries, '
+                           'drops and throws objects — including heavy ones — and can break '
+                           'through barricades, opening routes that were previously decorative '
+                           'dead ends. Dashing and thrusting build up heat, and pushing the FROG '
+                           'too far overheats it and briefly stuns you, so the mech rewards rhythm '
+                           'rather than button-mashing.'),
+                          ('p',
+                           'Veterans will notice what the FROG is not: it has no drill arm and no '
+                           'grappling hook, so it is not a direct copy of the classic Prawn Suit '
+                           'from the earlier games. Unknown Worlds chose climbing as its signature '
+                           'instead, and that single decision reshapes how the Tar Delta is '
+                           'explored, because canyon walls become roads. All chassis — Scout Ray, '
+                           'Haul and FROG — can now also be collapsed, attached to the Tadpole '
+                           'hardpoint, carried with you and deployed when needed, which makes '
+                           'switching between swimming, hauling and walking far less painful on '
+                           'long expeditions. It is the kind of smart, readable mechanic we admire '
+                           'in free online games too: one clear idea, explained by the first '
+                           'touch, then deepened for hours.'),
+                          ('h2',
+                           'New creatures: ride the Snorkelback, fear the Tar Eel and the '
+                           'Collector'),
+                          ('p',
+                           'Two new creatures join the ecosystem. The Snorkelback is a big, docile '
+                           'animal you can grab onto and ride, a gentle giant in the best '
+                           'Subnautica tradition. The Tar Eel is the opposite: an aggressive '
+                           'predator that appears as both adults and juveniles, so even the small '
+                           'ones deserve respect. Above them both looms the Collector Leviathan, '
+                           'which returns with reworked behaviour and attacks that make it more '
+                           'dangerous and unpredictable. It now spawns closer to the player — '
+                           'around 425 metres instead of 500 — grabs the Tadpole more reliably, '
+                           'can crawl along canyon walls with its tentacles and hunt through tight '
+                           'spaces, and you cannot save while it is holding you. Unknown Worlds '
+                           'also teases that there is more to the Collector than meets the eye.'),
+                          ('p',
+                           'That balance of wonder and dread is exactly why underwater survival '
+                           'games keep trending, and why monster-dodging browser hits such as '
+                           '{game:monster-survivors|Monster Survivors} stay popular with players '
+                           'who want the same adrenaline in short sessions. In Subnautica 2 the '
+                           'fear is slower and more personal: your oxygen, your vehicle and your '
+                           'curiosity all pull in different directions, and the Tar Delta is '
+                           'designed to test all three at once.'),
+                          ('h2', 'Tools, base building, Biomods and customisation'),
+                          ('p',
+                           'Tar Trek is generous with systems as well as scenery. The Resource '
+                           'Crusher, built outside your base, slowly breaks mega-resources down '
+                           'into regular materials — use the FROG to haul the heavy chunks to it. '
+                           'The Alterra EMT, or Energy Manipulation Tool, is a handheld device for '
+                           'using objects you could not interact with before. Base builders get '
+                           'the Round Room back as a curved-wall habitat piece that pairs with the '
+                           'sculptural building system, plus new decorative pieces. Three new '
+                           'Biomods upgrade your Pioneer directly: Hard Skull makes your head more '
+                           'durable, Bubble Trail leaves a trail of breathable bubbles behind you '
+                           'as you swim, and Porpoising lets you leap out of the water like a '
+                           'porpoise, while Dash moves from Biomods to fins.'),
+                          ('p',
+                           'Character customisation has been rebuilt with new menus and a 3D '
+                           'Pioneer preview, with changes showing in real time on both the '
+                           'customisation screen and the PDA. You can mix hairstyles across '
+                           'characters, choose primary and secondary suit colours separately from '
+                           '24 options each, and pick from two new Pioneers, bringing the roster '
+                           'to eight. Polish and Turkish localisation have been added, and dozens '
+                           'of bugs were fixed, from the Collector throwing players out of the map '
+                           'to Tadpole docking and Moonpool softlocks, with many audiolog '
+                           'subtitles now matching the voiceover. Co-op joining and session fixes '
+                           'round out a patch that clearly listened to months of player reports.'),
+                          ('h2', 'Why Tar Trek matters for survival and free online games fans'),
+                          ('p',
+                           'Early Access updates live or die on whether they change how the game '
+                           'feels, and Tar Trek passes that test because its pieces interlock. The '
+                           'Tar Delta is vertical, so the FROG climbs; the FROG hauls heavy '
+                           'resources, so the Resource Crusher exists; the Collector hunts in '
+                           'canyons, so the new region never feels safe even in your mech. '
+                           'Subnautica 2 costs 29.99 dollars on Steam, and owners received all of '
+                           'this at no extra charge, which is a strong statement in a month full '
+                           'of paid expansions. For players who cannot or do not want to buy in '
+                           'yet, the same pleasures — exploring, collecting, solving and surviving '
+                           '— are waiting instantly in free online games with no download, from '
+                           'watery pipe puzzles in {game:aqua-flow-pipe-puzzles|Aqua Flow Pipe '
+                           'Puzzles} to the full {cat:arcade|arcade games} collection on '
+                           'GoPlayNova.'),
+                          ('p',
+                           'Whether you dive into the Tar Delta today or watch from the surface, '
+                           'Tar Trek confirms that Subnautica 2 is growing in the right direction: '
+                           'bigger, darker, stranger and more physical, with a mech that makes the '
+                           'seabed itself part of the adventure. We will keep following its Early '
+                           'Access voyage in our articles, alongside the browser and mobile trends '
+                           'that shape how millions of people play every day.'),
+                          ('h2', 'Frequently asked questions about Subnautica 2 Tar Trek'),
+                          ('p',
+                           'When did the Subnautica 2 Tar Trek update release? It launched on 1 '
+                           'December 2026 at 8 a.m. Pacific time (16:00 UTC) on Steam, the Epic '
+                           'Games Store and Xbox Series X|S, as Early Access 2.0, the first major '
+                           'content update since Early Access began in May.'),
+                          ('p',
+                           'Is Tar Trek free, and do I need a new save? Yes, the update is free '
+                           'and automatic for everyone who owns Subnautica 2, which costs 29.99 '
+                           'dollars on Steam. You can continue your existing save, but note that '
+                           'custom control bindings reset on first launch and new-version saves '
+                           'will not load in older builds.'),
+                          ('p',
+                           'What does the FROG chassis do? It turns the Tadpole into a walking, '
+                           'jumping and climbing mech with a Gravity Arm that lifts, carries, '
+                           'throws and breaks barricades. Dashing and thrusting build heat and can '
+                           'overheat and stun you, and it has no drill arm or grappling hook.'),
+                          ('p',
+                           'What new creatures and areas does Tar Trek add? The Tar Delta region '
+                           'with five biomes — Great Jaw Farms, Homestead Ruins, Tar Flats, Tar '
+                           'Trenches and the Collection Zone — plus the rideable Snorkelback, the '
+                           'aggressive Tar Eel in adult and juvenile forms, and a reworked, more '
+                           'dangerous Collector Leviathan.')]},
+          'ar': {'title': 'تحديث Subnautica 2 Tar Trek: منطقة Tar Delta الجديدة وروبوت FROG الماشي '
+                          'ووحش Leviathan أشد خطورة',
+                 'excerpt': 'حصلت لعبة Subnautica 2 على أول تحديث رئيسي لها في الوصول المبكر، وهو '
+                            'Tar Trek، في 1 ديسمبر 2026: منطقة Tar Delta المظلمة بخمس بيئات حيوية، '
+                            'وهيكل FROG الماشي والمتسلق لمركبة Tadpole، ومخلوقات وأدوات وBiomods '
+                            'جديدة، والفصل التالي من القصة، وكل ذلك مجانا لكل مالك على Steam وEpic '
+                            'وXbox.',
+                 'seo_title': 'تحديث Subnautica 2 Tar Trek: منطقة Tar Delta وروبوت FROG ومخلوقات '
+                              'جديدة | أخبار ألعاب مجانية أونلاين',
+                 'seo_desc': 'انطلق تحديث Subnautica 2 Tar Trek (Early Access 2.0) في 1 ديسمبر '
+                             '2026 مع منطقة Tar Delta وروبوت FROG الماشي ومخلوقي Snorkelback وTar '
+                             'Eel ووحش Collector Leviathan بعد إعادة تطويره. دليل كامل، إضافة إلى '
+                             'ألعاب مجانية أونلاين للعب الآن.',
+                 'body': [('p',
+                           'يعد تحديث Subnautica 2 Tar Trek أكبر سبب يجعل عشاق ألعاب البقاء '
+                           'يتحدثون من جديد عن ألعاب أعماق البحار في شهر ديسمبر هذا. فقد صدر '
+                           'التحديث في 1 ديسمبر 2026 عند الساعة الثامنة صباحا بتوقيت المحيط الهادئ '
+                           'على Steam ومتجر Epic Games Store وXbox Series X|S، ويحمل اسم Tar Trek، '
+                           'ويعرف أيضا باسم Early Access 2.0، وهو أول تحديث محتوى رئيسي منذ دخول '
+                           'Subnautica 2 مرحلة الوصول المبكر في شهر مايو. التحديث مجاني بالكامل '
+                           'لكل من يملك اللعبة أصلا، ويتم تنزيله تلقائيا، وتقول شركة النشر Krafton '
+                           'إنه يضيف محتوى يقارب 30 بالمئة أكثر مما كانت اللعبة تحتويه عند إطلاقها '
+                           'في الوصول المبكر. وبالنسبة إلى اللاعبين الذين يحبون ألعابا مجانية '
+                           'أونلاين وألعاب الاستكشاف وألعاب البقاء على حد سواء، فهو مثال مثالي على '
+                           'كيفية نمو لعبة حية وتطورها: منطقة جديدة بالكامل، وطريقة جديدة للتنقل، '
+                           'ومخلوقات جديدة تخشاها وأخرى تصادقها، والفصل التالي من القصة، وكل ذلك '
+                           'في إصدار واحد.'),
+                          ('h2', 'ما هو تحديث Tar Trek ومتى صدر؟'),
+                          ('p',
+                           'انطلق تحديث Tar Trek في الوقت نفسه على جميع المتاجر يوم الثلاثاء 1 '
+                           'ديسمبر 2026، إذ نشر استوديو Unknown Worlds ملاحظات التحديث الكاملة على '
+                           'موقعه وعلى Steam في اليوم نفسه، ثم تبعته شركة Krafton بإعلانها الخاص '
+                           'في 2 ديسمبر. وإذا لم يظهر التحديث لديك، فإن إعادة تشغيل Steam تؤدي '
+                           'عادة إلى بدء التنزيل. وهناك تحذيران عمليان مهمان قبل أن تغوص في اللعب. '
+                           'أولا، يؤدي أول تشغيل بعد التحديث إلى إعادة تعيين إعدادات التحكم '
+                           'المخصصة لأن المخطط الافتراضي قد تغير، واللعبة تحذرك من ذلك مسبقا. '
+                           'ثانيا، لن تعمل ملفات الحفظ المنشأة في النسخة الجديدة على الإصدارات '
+                           'الأقدم، فلا مجال للعودة إلى الوراء بمجرد ترقية عالمك. أما الخبر السار '
+                           'فهو أنه يمكنك متابعة ملف حفظك الحالي من مرحلة الوصول المبكر والتوجه '
+                           'مباشرة نحو المحتوى الجديد، فلا حاجة إلى بداية جديدة.'),
+                          ('p',
+                           'وجاء التحديث مصحوبا أيضا باحتفال مجتمعي، إذ جرت حملة Twitch Drops من '
+                           '28 نوفمبر إلى 12 ديسمبر، وكافأت المشاهدين الذين تابعوا بثوث Subnautica '
+                           '2 المفعلة فيها ميزة Drops بمخطط Seamoth Statue بعد 15 دقيقة، وبمخطط '
+                           'Hull Plate بعد 30 دقيقة، مع إمكانية استبدالهما حتى 31 ديسمبر. قد يبدو '
+                           'هذا تفصيلا صغيرا، لكنه يبين كيف يتعامل استوديو Unknown Worlds مع '
+                           'الوصول المبكر بوصفه رحلة مشتركة مع لاعبيه، لا عملا صامتا قيد التطوير، '
+                           'وهي الروح نفسها التي تجعل لاعبي المتصفح يعودون إلى {articles|مقالاتنا '
+                           'عن الألعاب} وإلى ألعاب مجانية أونلاين تستمر في التطور أسبوعا بعد '
+                           'أسبوع.'),
+                          ('h2', 'منطقة Tar Delta: خمس بيئات حيوية مظلمة جديدة للاستكشاف'),
+                          ('p',
+                           'قلب تحديث Tar Trek هو منطقة Tar Delta، وهي منطقة جديدة واسعة تتكون من '
+                           'خمس بيئات حيوية: Great Jaw Farms أي مزارع الفك العظيم، وHomestead '
+                           'Ruins أي أطلال المساكن، وTar Flats أي مسطحات القطران، وTar Trenches أي '
+                           'خنادق القطران، وCollection Zone أي منطقة التجميع. وبينما مالت مناطق '
+                           'الوصول المبكر الأولى إلى السطوع والترحيب باللاعب، جاءت منطقة Tar Delta '
+                           'مظلمة ومقلقة عن قصد، بما فيها من أخاديد صخرية شديدة الانحدار، ورفوف '
+                           'عمودية متدرجة تهبط بك أعمق فأعمق، وبرك سوداء تشبه القطران، ومواقع '
+                           'غريبة مختبئة في العتمة. وتحمل المنطقة أيضا الفصل التالي من القصة '
+                           'الرئيسية، فالمستكشفون لا يتجولون لمشاهدة المناظر فحسب، بل إن كل نزول '
+                           'إلى الأعماق يجيب عن بعض الأسئلة حول الكوكب ويطرح أسئلة جديدة.'),
+                          ('p',
+                           'الكلمة الأساسية في تصميم هذه المنطقة هي العمودية. فخنادق Tar Trenches '
+                           'تكافئ اللاعبين الذين يفكرون في ثلاثة أبعاد، فيتفقدون الحواف فوقهم '
+                           'وتحتهم بدلا من السباحة إلى الأمام فقط، بينما تلمح أطلال Homestead '
+                           'Ruins ومزارع Great Jaw Farms إلى من عمل في هذه المنطقة قبلك، أو إلى ما '
+                           'عمل فيها أيا كان. وإذا كنت تستمتع بشعور تجميع لغز من الأدلة والقرائن، '
+                           'فستشعر وكأنك في بيتك مع مطاردات {game:hidden-treasure|الكنز المخفي} '
+                           'و{cat:puzzle|ألعاب الألغاز} على GoPlayNova، حيث تتفوق الملاحظة الدقيقة '
+                           'على التسرع في كل مرة. أما في منطقة Tar Delta فعقوبة التسرع أشد، لأن '
+                           'شيئا ضخما جدا بات يصطاد الآن في هذه الوديان.'),
+                          ('h2', 'هيكل FROG يحول مركبة Tadpole إلى روبوت ماشي'),
+                          ('p',
+                           'الميزة الأبرز في التحديث هي هيكل FROG، وهو إطار ماشي يركب ذراعين '
+                           'وساقين على وحدة قيادة الغواصة الصغيرة Tadpole. فبدلا من السباحة فقط، '
+                           'يمكنك الآن المشي على قاع البحر، والقفز، وتسلق الأسطح العمودية، '
+                           'واستخدام الدافعات لعبور أماكن لم يكن بوسعك السباحة عبرها من قبل '
+                           'ببساطة. أما ذراع الجاذبية Gravity Arm فتلتقط الأشياء وتحملها وتسقطها '
+                           'وترميها، بما فيها الأشياء الثقيلة، وتستطيع تحطيم الحواجز، فتفتح طرقا '
+                           'كانت من قبل نهايات مسدودة للزينة فقط. ويؤدي الاندفاع والدفع إلى تراكم '
+                           'الحرارة، وإذا دفعت روبوت FROG إلى أقصى حد سخن أكثر من اللازم وصعقك '
+                           'لفترة وجيزة، لذا يكافئ الروبوت اللاعب صاحب الإيقاع المتزن لا من يضغط '
+                           'الأزرار بعشوائية.'),
+                          ('p',
+                           'سيلاحظ اللاعبون المخضرمون ما لا يملكه روبوت FROG، فليس لديه ذراع حفر '
+                           'ولا خطاف تسلق، لذا فهو ليس نسخة مباشرة من بدلة Prawn Suit الكلاسيكية '
+                           'في الألعاب السابقة. فقد اختار استوديو Unknown Worlds التسلق ليكون '
+                           'بصمته المميزة، وهذا القرار الواحد يعيد تشكيل طريقة استكشاف منطقة Tar '
+                           'Delta، لأن جدران الوديان تصبح طرقا. كما يمكن الآن طي جميع الهياكل، وهي '
+                           'Scout Ray وHaul وFROG، وتثبيتها على نقطة ارتكاز مركبة Tadpole وحملها '
+                           'معك ونشرها عند الحاجة، مما يجعل التبديل بين السباحة والحمل والمشي أقل '
+                           'إيلاما بكثير في الرحلات الطويلة. إنها من تلك الآليات الذكية الواضحة '
+                           'التي نعجب بها في ألعاب مجانية أونلاين أيضا: فكرة واحدة واضحة تشرح '
+                           'نفسها من أول لمسة، ثم تتعمق لساعات طويلة.'),
+                          ('h2', 'مخلوقات جديدة: اركب Snorkelback واخش Tar Eel ووحش Collector'),
+                          ('p',
+                           'انضم مخلوقان جديدان إلى النظام البيئي. الأول هو Snorkelback، حيوان '
+                           'كبير وديع يمكنك الإمساك به وركوبه، عملاق لطيف على أفضل تقاليد سلسلة '
+                           'Subnautica. والثاني هو Tar Eel، وهو النقيض تماما: مفترس عدواني يظهر في '
+                           'صورة بالغين وصغار على حد سواء، حتى إن الصغار منه يستحقون الاحترام '
+                           'والحذر. وفوقهما معا يلوح وحش Collector Leviathan، الذي يعود بسلوك '
+                           'وهجمات أعيد تطويرها فصار أخطر وأقل قابلية للتنبؤ. فهو يظهر الآن أقرب '
+                           'إلى اللاعب، على بعد يقارب 425 مترا بدلا من 500 متر، ويمسك بمركبة '
+                           'Tadpole بموثوقية أكبر، ويستطيع الزحف على جدران الوديان بمجساته والصيد '
+                           'عبر الأماكن الضيقة، ولا يمكنك الحفظ أثناء إمساكه بك. كما يلمح استوديو '
+                           'Unknown Worlds إلى أن في وحش Collector ما هو أكثر مما تراه العين.'),
+                          ('p',
+                           'هذا التوازن بين الدهشة والرعب هو بالضبط سبب استمرار رواج ألعاب البقاء '
+                           'تحت الماء، وسبب بقاء ألعاب المتصفح الشهيرة في تفادي الوحوش مثل '
+                           '{game:monster-survivors|الناجون من الوحوش} محبوبة لدى اللاعبين الذين '
+                           'يريدون الأدرينالين نفسه في جلسات قصيرة. أما في Subnautica 2 فالخوف '
+                           'أبطأ وأكثر شخصية، إذ يشدك أكسجينك ومركبتك وفضولك في اتجاهات مختلفة، '
+                           'وقد صممت منطقة Tar Delta لاختبار الثلاثة معا في وقت واحد.'),
+                          ('h2', 'الأدوات وبناء القواعد وتعديلات Biomods والتخصيص'),
+                          ('p',
+                           'تحديث Tar Trek سخي بالأنظمة كما هو سخي بالمناظر. فآلة Resource '
+                           'Crusher، التي تبنى خارج قاعدتك، تحطم الموارد الضخمة ببطء وتحولها إلى '
+                           'مواد عادية، وعليك استخدام روبوت FROG لنقل القطع الثقيلة إليها. أما '
+                           'أداة Alterra EMT، أي أداة معالجة الطاقة Energy Manipulation Tool، فهي '
+                           'جهاز محمول باليد لاستخدام أشياء لم يكن بوسعك التفاعل معها من قبل. وحصل '
+                           'بناة القواعد على غرفة Round Room من جديد بوصفها قطعة مسكن ذات جدران '
+                           'منحنية تنسجم مع نظام البناء النحتي، إضافة إلى قطع زخرفية جديدة. وترقي '
+                           'ثلاث تعديلات Biomods جديدة شخصية Pioneer مباشرة: تعديل Hard Skull يجعل '
+                           'رأسك أكثر تحملا، وتعديل Bubble Trail يترك خلفك أثرا من الفقاعات '
+                           'القابلة للتنفس أثناء السباحة، وتعديل Porpoising يتيح لك القفز خارج '
+                           'الماء مثل خنزير البحر، بينما انتقلت حركة الاندفاع Dash من تعديلات '
+                           'Biomods إلى الزعانف.'),
+                          ('p',
+                           'أعيد بناء نظام تخصيص الشخصية بقوائم جديدة ومعاينة ثلاثية الأبعاد '
+                           'لشخصية Pioneer، إذ تظهر التغييرات في الوقت الحقيقي على شاشة التخصيص '
+                           'وعلى جهاز PDA معا. يمكنك مزج تسريحات الشعر بين الشخصيات، واختيار لوني '
+                           'البدلة الأساسي والثانوي بشكل منفصل من 24 خيارا لكل منهما، والاختيار من '
+                           'شخصيتي Pioneer جديدتين، ليصل مجموع القائمة إلى ثماني شخصيات. وأضيفت '
+                           'الترجمة البولندية والتركية، وأصلحت عشرات الأخطاء، من رمي وحش Collector '
+                           'اللاعبين خارج الخريطة إلى مشكلات إرساء مركبة Tadpole وانحشار Moonpool، '
+                           'مع مطابقة كثير من ترجمات السجلات الصوتية للتعليق الصوتي الآن. وتكمل '
+                           'إصلاحات الانضمام إلى اللعب التعاوني والجلسات تحديثا واضح أنه أصغى إلى '
+                           'شهور من تقارير اللاعبين.'),
+                          ('h2',
+                           'لماذا يهم تحديث Tar Trek عشاق ألعاب البقاء والألعاب المجانية أونلاين؟'),
+                          ('p',
+                           'تعيش تحديثات الوصول المبكر أو تموت بحسب ما إذا كانت تغير شعور اللعب '
+                           'فعلا، ويجتاز تحديث Tar Trek هذا الاختبار لأن أجزاءه متشابكة ومترابطة. '
+                           'فمنطقة Tar Delta عمودية، لذا يتسلق روبوت FROG، وروبوت FROG يحمل '
+                           'الموارد الثقيلة، لذا وجدت آلة Resource Crusher، ووحش Collector يصطاد '
+                           'في الوديان، لذا لا تشعر المنطقة الجديدة بالأمان أبدا حتى وأنت داخل '
+                           'روبوتك. يبلغ سعر Subnautica 2 مبلغ 29.99 دولارا على Steam، وقد حصل '
+                           'المالكون على كل هذا المحتوى دون أي رسوم إضافية، وهو موقف قوي في شهر '
+                           'مليء بالتوسعات المدفوعة. أما اللاعبون الذين لا يستطيعون الشراء بعد أو '
+                           'لا يريدونه، فالمتع نفسها من استكشاف وجمع وحل ألغاز وبقاء تنتظرهم فورا '
+                           'في ألعاب مجانية أونلاين دون أي تنزيل، من ألغاز أنابيب الماء في '
+                           '{game:aqua-flow-pipe-puzzles|ألغاز أنابيب تدفق الماء} إلى مجموعة '
+                           '{cat:arcade|ألعاب الأركيد} الكاملة على GoPlayNova.'),
+                          ('p',
+                           'سواء غصت في منطقة Tar Delta اليوم أو شاهدت من السطح، فإن تحديث Tar '
+                           'Trek يؤكد أن لعبة Subnautica 2 تنمو في الاتجاه الصحيح: أكبر وأظلم '
+                           'وأغرب وأكثر حضورا جسديا، مع روبوت يجعل قاع البحر نفسه جزءا من '
+                           'المغامرة. وسنواصل متابعة رحلتها في الوصول المبكر في مقالاتنا، إلى جانب '
+                           'اتجاهات ألعاب المتصفح والهاتف التي تشكل طريقة لعب ملايين الناس كل '
+                           'يوم.'),
+                          ('h2', 'الأسئلة الشائعة حول تحديث Subnautica 2 Tar Trek'),
+                          ('p',
+                           'متى صدر تحديث Subnautica 2 Tar Trek؟ انطلق في 1 ديسمبر 2026 عند الساعة '
+                           'الثامنة صباحا بتوقيت المحيط الهادئ (16:00 بتوقيت UTC) على Steam ومتجر '
+                           'Epic Games Store وXbox Series X|S، بوصفه Early Access 2.0، أول تحديث '
+                           'محتوى رئيسي منذ بدء الوصول المبكر في شهر مايو.'),
+                          ('p',
+                           'هل تحديث Tar Trek مجاني، وهل أحتاج إلى ملف حفظ جديد؟ نعم، التحديث '
+                           'مجاني وتلقائي لكل من يملك Subnautica 2، التي يبلغ سعرها 29.99 دولارا '
+                           'على Steam. ويمكنك متابعة ملف حفظك الحالي، لكن انتبه إلى أن إعدادات '
+                           'التحكم المخصصة يعاد تعيينها عند أول تشغيل، وأن ملفات حفظ النسخة '
+                           'الجديدة لن تعمل على الإصدارات الأقدم.'),
+                          ('p',
+                           'ماذا يفعل هيكل FROG؟ إنه يحول مركبة Tadpole إلى روبوت يمشي ويقفز '
+                           'ويتسلق، مع ذراع جاذبية Gravity Arm ترفع الأشياء وتحملها وترميها وتحطم '
+                           'الحواجز. ويؤدي الاندفاع والدفع إلى تراكم الحرارة وقد يسببان السخونة '
+                           'الزائدة وصعقك، وليس لدى الروبوت ذراع حفر ولا خطاف تسلق.'),
+                          ('p',
+                           'ما المخلوقات والمناطق الجديدة التي يضيفها تحديث Tar Trek؟ منطقة Tar '
+                           'Delta بخمس بيئات حيوية هي Great Jaw Farms وHomestead Ruins وTar Flats '
+                           'وTar Trenches وCollection Zone، إضافة إلى مخلوق Snorkelback القابل '
+                           'للركوب، ومخلوق Tar Eel العدواني في صورتيه البالغة والصغيرة، ووحش '
+                           'Collector Leviathan بعد إعادة تطويره ليصبح أشد خطورة.')]},
+          'fr': {'title': 'Mise à jour Subnautica 2 Tar Trek : nouvelle région du Tar Delta, mécha '
+                          'marcheur FROG et Léviathan plus redoutable',
+                 'excerpt': 'Subnautica 2 a reçu sa première grande mise à jour en accès anticipé, '
+                            'Tar Trek, le 1er décembre 2026 : la sombre région du Tar Delta avec '
+                            'cinq biomes, un châssis FROG marcheur et grimpeur pour le Tadpole, de '
+                            'nouvelles créatures, des outils, des Biomods et le prochain chapitre '
+                            'de l’histoire — gratuit pour tous les possesseurs du jeu sur Steam, '
+                            'Epic et Xbox.',
+                 'seo_title': 'Mise à jour Subnautica 2 Tar Trek : Tar Delta, mécha FROG, '
+                              'nouvelles créatures | Actualités jeux gratuits en ligne',
+                 'seo_desc': 'Subnautica 2 Tar Trek (accès anticipé 2.0) est sorti le 1er décembre '
+                             '2026 avec le Tar Delta, le mécha marcheur FROG, le Snorkelback, '
+                             'l’anguille de goudron et un Léviathan Collecteur retravaillé. Guide '
+                             'complet, plus des jeux gratuits en ligne à jouer maintenant.',
+                 'body': [('p',
+                           'La mise à jour Tar Trek de Subnautica 2 est la principale raison pour '
+                           'laquelle les fans de survie reparlent des jeux sous-marins en ce mois '
+                           'de décembre. Sortie le 1er décembre 2026 à 8 h, heure du Pacifique, '
+                           'sur Steam, l’Epic Games Store et Xbox Series X|S, Tar Trek — aussi '
+                           'appelée accès anticipé 2.0 — est la première grande mise à jour de '
+                           'contenu depuis l’entrée de Subnautica 2 en accès anticipé en mai. Elle '
+                           'est entièrement gratuite pour tous ceux qui possèdent déjà le jeu, se '
+                           'télécharge automatiquement, et l’éditeur Krafton affirme qu’elle '
+                           'ajoute environ 30 % de contenu supplémentaire par rapport au lancement '
+                           'en accès anticipé. Pour les joueurs qui aiment les jeux gratuits en '
+                           'ligne, les jeux d’exploration et les jeux de survie, c’est un parfait '
+                           'exemple de la façon dont un jeu vivant peut grandir : une toute '
+                           'nouvelle région, une nouvelle manière de se déplacer, de nouvelles '
+                           'créatures à craindre et à apprivoiser, et le prochain chapitre de '
+                           'l’histoire, le tout en une seule livraison.'),
+                          ('h2',
+                           'Qu’est-ce que la mise à jour Tar Trek et quand est-elle sortie ?'),
+                          ('p',
+                           'Tar Trek est sortie simultanément sur toutes les boutiques le mardi '
+                           '1er décembre 2026, Unknown Worlds publiant les notes de mise à jour '
+                           'complètes sur son site et sur Steam le même jour, Krafton suivant avec '
+                           'sa propre annonce le 2 décembre. Si la mise à jour n’apparaît pas, '
+                           'redémarrer Steam déclenche généralement le téléchargement. Deux '
+                           'avertissements pratiques comptent avant de plonger. D’abord, votre '
+                           'premier lancement après le correctif réinitialise les touches '
+                           'personnalisées, car le schéma par défaut a changé, et le jeu vous en '
+                           'avertit. Ensuite, les sauvegardes créées dans la nouvelle version ne '
+                           'se chargeront pas dans les anciennes versions : il n’y a donc pas de '
+                           'retour en arrière une fois votre monde mis à niveau. La bonne '
+                           'nouvelle, c’est que vous pouvez continuer avec votre sauvegarde '
+                           'd’accès anticipé existante et partir directement vers le nouveau '
+                           'contenu ; aucun nouveau départ n’est requis.'),
+                          ('p',
+                           'La mise à jour est aussi arrivée avec une célébration communautaire : '
+                           'une campagne Twitch Drops s’est déroulée du 28 novembre au 12 '
+                           'décembre, récompensant les spectateurs qui regardaient des streams '
+                           'Subnautica 2 compatibles Drops avec un plan de statue Seamoth après 15 '
+                           'minutes et un plan de plaque de coque après 30 minutes, récupérables '
+                           'jusqu’au 31 décembre. C’est un petit détail, mais il montre comment '
+                           'Unknown Worlds traite l’accès anticipé comme un voyage partagé avec '
+                           'ses joueurs plutôt que comme un chantier silencieux — le même esprit '
+                           'qui fait revenir les joueurs sur navigateur vers {articles|nos '
+                           'articles de jeux} et vers des jeux gratuits en ligne qui continuent '
+                           'd’évoluer semaine après semaine.'),
+                          ('h2', 'Le Tar Delta : cinq nouveaux biomes sombres à explorer'),
+                          ('p',
+                           'Le cœur de Tar Trek est le Tar Delta, une grande nouvelle région '
+                           'composée de cinq biomes : les Great Jaw Farms, les Homestead Ruins, '
+                           'les Tar Flats, les Tar Trenches et la Collection Zone. Là où les '
+                           'premières zones d’accès anticipé penchaient vers le lumineux et '
+                           'l’accueillant, le Tar Delta est délibérément plus sombre et plus '
+                           'inquiétant, avec des gouffres rocheux abrupts, des étagères verticales '
+                           'superposées qui descendent de plus en plus profond, des bassins noirs '
+                           'semblables à du goudron et des avant-postes extraterrestres cachés '
+                           'dans la pénombre. La région porte aussi le prochain chapitre de '
+                           'l’histoire principale : les explorateurs ne font donc pas que visiter, '
+                           'chaque descente répond à certaines questions sur la planète et en '
+                           'soulève de nouvelles.'),
+                          ('p',
+                           'La verticalité est le mot d’ordre ici. Les Tar Trenches récompensent '
+                           'les joueurs qui pensent en trois dimensions, en vérifiant les '
+                           'corniches au-dessus et en dessous au lieu de simplement nager vers '
+                           'l’avant, tandis que les Homestead Ruins et les Great Jaw Farms '
+                           'laissent deviner qui — ou quoi — travaillait dans cette région avant '
+                           'votre arrivée. Si vous aimez cette sensation de reconstituer un '
+                           'mystère à partir d’indices, vous vous sentirez chez vous dans nos '
+                           'chasses {game:hidden-treasure|Hidden Treasure} et nos {cat:puzzle|jeux '
+                           'de réflexion} sur GoPlayNova, où l’observation attentive bat toujours '
+                           'la précipitation. Dans le Tar Delta, se précipiter est puni encore '
+                           'plus durement, car quelque chose de très grand chasse désormais dans '
+                           'ces canyons.'),
+                          ('h2', 'Le châssis FROG transforme votre Tadpole en mécha marcheur'),
+                          ('p',
+                           'La fonctionnalité vedette est le châssis FROG, une structure marcheuse '
+                           'qui fixe deux bras et deux jambes au module de commande du '
+                           'mini-sous-marin Tadpole. Au lieu de seulement nager, vous pouvez '
+                           'désormais marcher sur le fond marin, sauter, grimper sur des surfaces '
+                           'verticales et utiliser des propulseurs pour traverser des endroits où '
+                           'vous ne pouviez tout simplement pas nager auparavant. Son bras de '
+                           'gravité ramasse, transporte, dépose et lance des objets — y compris '
+                           'les lourds — et peut briser des barricades, ouvrant des routes qui '
+                           'n’étaient auparavant que des impasses décoratives. Les accélérations '
+                           'et les poussées accumulent de la chaleur, et pousser le FROG trop loin '
+                           'le fait surchauffer et vous étourdit brièvement : le mécha récompense '
+                           'donc le rythme plutôt que le martèlement de boutons.'),
+                          ('p',
+                           'Les vétérans remarqueront ce que le FROG n’est pas : il n’a ni bras '
+                           'foreur ni grappin, ce n’est donc pas une copie directe de la classique '
+                           'Prawn Suit des jeux précédents. Unknown Worlds a choisi l’escalade '
+                           'comme signature, et cette seule décision remodèle la façon d’explorer '
+                           'le Tar Delta, car les parois des canyons deviennent des routes. Tous '
+                           'les châssis — Scout Ray, Haul et FROG — peuvent désormais aussi être '
+                           'repliés, attachés au point d’ancrage du Tadpole, transportés avec vous '
+                           'et déployés au besoin, ce qui rend le passage entre nage, transport et '
+                           'marche bien moins pénible lors des longues expéditions. C’est le genre '
+                           'de mécanique intelligente et lisible que nous admirons aussi dans les '
+                           'jeux gratuits en ligne : une idée claire, expliquée dès la première '
+                           'touche, puis approfondie pendant des heures.'),
+                          ('h2',
+                           'Nouvelles créatures : montez le Snorkelback, craignez l’anguille de '
+                           'goudron et le Collecteur'),
+                          ('p',
+                           'Deux nouvelles créatures rejoignent l’écosystème. Le Snorkelback est '
+                           'un grand animal docile auquel vous pouvez vous accrocher pour le '
+                           'monter, un géant doux dans la meilleure tradition Subnautica. '
+                           'L’anguille de goudron est son opposé : un prédateur agressif qui '
+                           'apparaît sous forme adulte et juvénile, si bien que même les petites '
+                           'méritent le respect. Au-dessus des deux plane le Léviathan Collecteur, '
+                           'qui revient avec un comportement et des attaques retravaillés qui le '
+                           'rendent plus dangereux et imprévisible. Il apparaît désormais plus '
+                           'près du joueur — à environ 425 mètres au lieu de 500 — attrape le '
+                           'Tadpole plus fiablement, peut ramper le long des parois des canyons '
+                           'avec ses tentacules et chasser dans les espaces étroits, et vous ne '
+                           'pouvez pas sauvegarder pendant qu’il vous tient. Unknown Worlds laisse '
+                           'aussi entendre qu’il y a plus chez le Collecteur que ce que l’on '
+                           'voit.'),
+                          ('p',
+                           'Cet équilibre entre émerveillement et effroi est exactement la raison '
+                           'pour laquelle les jeux de survie sous-marins restent tendance, et '
+                           'pourquoi des succès de navigateur où l’on esquive des monstres, comme '
+                           '{game:monster-survivors|Monster Survivors}, restent populaires auprès '
+                           'des joueurs qui veulent la même adrénaline en sessions courtes. Dans '
+                           'Subnautica 2, la peur est plus lente et plus personnelle : votre '
+                           'oxygène, votre véhicule et votre curiosité tirent tous dans des '
+                           'directions différentes, et le Tar Delta est conçu pour tester les '
+                           'trois à la fois.'),
+                          ('h2', 'Outils, construction de base, Biomods et personnalisation'),
+                          ('p',
+                           'Tar Trek est généreuse en systèmes autant qu’en paysages. Le broyeur '
+                           'de ressources, construit à l’extérieur de votre base, décompose '
+                           'lentement les méga-ressources en matériaux ordinaires — utilisez le '
+                           'FROG pour lui apporter les gros morceaux. L’Alterra EMT, ou outil de '
+                           'manipulation d’énergie, est un appareil portable permettant d’utiliser '
+                           'des objets avec lesquels vous ne pouviez pas interagir auparavant. Les '
+                           'constructeurs de bases récupèrent la pièce ronde comme élément '
+                           'd’habitat aux murs courbes qui s’associe au système de construction '
+                           'sculptural, plus de nouvelles pièces décoratives. Trois nouveaux '
+                           'Biomods améliorent directement votre Pionnier : Crâne dur rend votre '
+                           'tête plus résistante, Sillage de bulles laisse derrière vous une '
+                           'traînée de bulles respirables pendant que vous nagez, et Marsouinage '
+                           'vous permet de bondir hors de l’eau comme un marsouin, tandis que '
+                           'l’accélération passe des Biomods aux palmes.'),
+                          ('p',
+                           'La personnalisation du personnage a été reconstruite avec de nouveaux '
+                           'menus et un aperçu 3D du Pionnier, les changements s’affichant en '
+                           'temps réel à la fois sur l’écran de personnalisation et sur le PDA. '
+                           'Vous pouvez mélanger les coiffures entre personnages, choisir '
+                           'séparément les couleurs principale et secondaire de la combinaison '
+                           'parmi 24 options chacune, et choisir parmi deux nouveaux Pionniers, '
+                           'portant l’effectif à huit. Les localisations polonaise et turque ont '
+                           'été ajoutées, et des dizaines de bugs ont été corrigés, du Collecteur '
+                           'projetant les joueurs hors de la carte aux blocages d’amarrage du '
+                           'Tadpole et du Moonpool, de nombreux sous-titres d’audiologs '
+                           'correspondant désormais à la voix off. Les correctifs de connexion '
+                           'coopérative et de session complètent un patch qui a manifestement '
+                           'écouté des mois de rapports de joueurs.'),
+                          ('h2',
+                           'Pourquoi Tar Trek compte pour les fans de survie et de jeux gratuits '
+                           'en ligne'),
+                          ('p',
+                           'Les mises à jour d’accès anticipé vivent ou meurent selon qu’elles '
+                           'changent la sensation du jeu, et Tar Trek passe ce test parce que ses '
+                           'pièces s’emboîtent. Le Tar Delta est vertical, donc le FROG grimpe ; '
+                           'le FROG transporte de lourdes ressources, donc le broyeur de '
+                           'ressources existe ; le Collecteur chasse dans les canyons, donc la '
+                           'nouvelle région ne semble jamais sûre, même dans votre mécha. '
+                           'Subnautica 2 coûte 29,99 dollars sur Steam, et les possesseurs ont '
+                           'reçu tout cela sans frais supplémentaires, ce qui est un geste fort '
+                           'dans un mois rempli d’extensions payantes. Pour les joueurs qui ne '
+                           'peuvent pas ou ne veulent pas encore acheter, les mêmes plaisirs — '
+                           'explorer, collecter, résoudre et survivre — attendent instantanément '
+                           'dans des jeux gratuits en ligne sans téléchargement, des puzzles de '
+                           'tuyaux aquatiques de {game:aqua-flow-pipe-puzzles|Aqua Flow Pipe '
+                           'Puzzles} à la collection complète de {cat:arcade|jeux d’arcade} sur '
+                           'GoPlayNova.'),
+                          ('p',
+                           'Que vous plongiez dans le Tar Delta aujourd’hui ou que vous regardiez '
+                           'depuis la surface, Tar Trek confirme que Subnautica 2 grandit dans la '
+                           'bonne direction : plus grand, plus sombre, plus étrange et plus '
+                           'physique, avec un mécha qui fait du fond marin lui-même une partie de '
+                           'l’aventure. Nous continuerons à suivre son voyage en accès anticipé '
+                           'dans nos articles, aux côtés des tendances navigateur et mobile qui '
+                           'façonnent la façon dont des millions de personnes jouent chaque jour.'),
+                          ('h2', 'Questions fréquentes sur Subnautica 2 Tar Trek'),
+                          ('p',
+                           'Quand la mise à jour Tar Trek de Subnautica 2 est-elle sortie ? Elle a '
+                           'été lancée le 1er décembre 2026 à 8 h, heure du Pacifique (16 h UTC), '
+                           'sur Steam, l’Epic Games Store et Xbox Series X|S, en tant qu’accès '
+                           'anticipé 2.0, la première grande mise à jour de contenu depuis le '
+                           'début de l’accès anticipé en mai.'),
+                          ('p',
+                           'Tar Trek est-elle gratuite, et faut-il une nouvelle sauvegarde ? Oui, '
+                           'la mise à jour est gratuite et automatique pour tous ceux qui '
+                           'possèdent Subnautica 2, qui coûte 29,99 dollars sur Steam. Vous pouvez '
+                           'continuer votre sauvegarde existante, mais notez que les touches '
+                           'personnalisées se réinitialisent au premier lancement et que les '
+                           'sauvegardes de la nouvelle version ne se chargeront pas dans les '
+                           'anciennes versions.'),
+                          ('p',
+                           'Que fait le châssis FROG ? Il transforme le Tadpole en mécha qui '
+                           'marche, saute et grimpe, avec un bras de gravité qui soulève, '
+                           'transporte, lance et brise les barricades. Les accélérations et les '
+                           'poussées accumulent de la chaleur et peuvent le faire surchauffer et '
+                           'vous étourdir, et il n’a ni bras foreur ni grappin.'),
+                          ('p',
+                           'Quelles nouvelles créatures et zones Tar Trek ajoute-t-elle ? La '
+                           'région du Tar Delta avec cinq biomes — Great Jaw Farms, Homestead '
+                           'Ruins, Tar Flats, Tar Trenches et la Collection Zone — plus le '
+                           'Snorkelback que l’on peut monter, l’anguille de goudron agressive sous '
+                           'formes adulte et juvénile, et un Léviathan Collecteur retravaillé et '
+                           'plus dangereux.')]},
+          'es': {'title': 'Actualización Tar Trek de Subnautica 2: la nueva región Tar Delta, el '
+                          'mecha caminante FROG y un leviatán más peligroso',
+                 'excerpt': 'Subnautica 2 recibió el 1 de diciembre de 2026 su primera gran '
+                            'actualización de acceso anticipado, Tar Trek: la oscura región Tar '
+                            'Delta con cinco biomas, un chasis FROG que camina y trepa para el '
+                            'Tadpole, nuevas criaturas, herramientas, Biomods y el siguiente '
+                            'capítulo de la historia, gratis para todos los propietarios en Steam, '
+                            'Epic y Xbox.',
+                 'seo_title': 'Subnautica 2 Tar Trek: Tar Delta, mecha FROG y nuevas criaturas | '
+                              'Noticias de juegos gratis en línea',
+                 'seo_desc': 'Tar Trek (Early Access 2.0) de Subnautica 2 llegó el 1 de diciembre '
+                             'de 2026 con Tar Delta, el mecha caminante FROG, el Snorkelback, la '
+                             'Tar Eel y un Collector Leviathan renovado. Guía completa y juegos '
+                             'online gratis para jugar ahora.',
+                 'body': [('p',
+                           'La actualización Tar Trek de Subnautica 2 es el gran motivo por el que '
+                           'los aficionados a la supervivencia vuelven a hablar de los juegos '
+                           'submarinos este mes de diciembre. Lanzada el 1 de diciembre de 2026 a '
+                           'las 8 de la mañana, hora del Pacífico, en Steam, Epic Games Store y '
+                           'Xbox Series X|S, Tar Trek —también llamada Early Access 2.0— es la '
+                           'primera gran actualización de contenido desde que Subnautica 2 entró '
+                           'en acceso anticipado en mayo. Es totalmente gratuita para quienes ya '
+                           'poseen el juego, se descarga automáticamente y, según la editora '
+                           'Krafton, añade aproximadamente un 30 por ciento más de contenido del '
+                           'que tenía el juego en su lanzamiento en acceso anticipado. Para '
+                           'quienes disfrutan de los juegos gratis en línea, los juegos de '
+                           'exploración y los juegos de supervivencia, es un ejemplo perfecto de '
+                           'cómo puede crecer un juego en vivo: una región completamente nueva, '
+                           'una nueva forma de desplazarse, nuevas criaturas a las que temer y con '
+                           'las que encariñarse, y el siguiente capítulo de la historia, todo en '
+                           'una sola entrega.'),
+                          ('h2', '¿Qué es la actualización Tar Trek y cuándo se lanzó?'),
+                          ('p',
+                           'Tar Trek llegó simultáneamente a todas las tiendas el martes 1 de '
+                           'diciembre de 2026. Unknown Worlds publicó las notas completas del '
+                           'parche en su sitio web y en Steam ese mismo día, y Krafton hizo su '
+                           'propio anuncio el 2 de diciembre. Si la actualización no aparece, '
+                           'reiniciar Steam suele activar la descarga. Antes de sumergirte '
+                           'conviene tener en cuenta dos advertencias prácticas. Primero, el '
+                           'primer inicio tras el parche restablece los controles personalizados, '
+                           'porque el esquema predeterminado ha cambiado, y el juego te avisa de '
+                           'ello. Segundo, las partidas guardadas en la nueva versión no se '
+                           'cargarán en versiones anteriores, así que no hay vuelta atrás una vez '
+                           'que tu mundo se haya actualizado. La buena noticia es que puedes '
+                           'continuar con tu partida existente del acceso anticipado e ir '
+                           'directamente al contenido nuevo; no hace falta empezar de cero.'),
+                          ('p',
+                           'La actualización también llegó con una celebración para la comunidad: '
+                           'una campaña de Twitch Drops se desarrolló del 28 de noviembre al 12 de '
+                           'diciembre y recompensó a quienes vieron retransmisiones de Subnautica '
+                           '2 con Drops activados con un plano de Seamoth Statue tras 15 minutos y '
+                           'un plano de Hull Plate tras 30 minutos, canjeables hasta el 31 de '
+                           'diciembre. Es un detalle pequeño, pero muestra cómo Unknown Worlds '
+                           'entiende el acceso anticipado como una travesía compartida con sus '
+                           'jugadores, y no como un trabajo en curso en silencio: el mismo '
+                           'espíritu que hace que los jugadores de navegador vuelvan a '
+                           '{articles|nuestros artículos de videojuegos} y a los juegos online '
+                           'gratis que siguen evolucionando semana tras semana.'),
+                          ('h2', 'Tar Delta: cinco nuevos biomas oscuros por explorar'),
+                          ('p',
+                           'El corazón de Tar Trek es Tar Delta, una gran región nueva formada por '
+                           'cinco biomas: Great Jaw Farms, Homestead Ruins, Tar Flats, Tar '
+                           'Trenches y Collection Zone. Mientras que las primeras zonas del acceso '
+                           'anticipado eran luminosas y acogedoras, Tar Delta es deliberadamente '
+                           'más oscura e inquietante, con profundas gargantas rocosas, repisas '
+                           'verticales en capas que descienden cada vez más, charcos negros '
+                           'parecidos al alquitrán y puestos alienígenas escondidos en la '
+                           'penumbra. La región también alberga el siguiente capítulo de la '
+                           'historia principal, así que los exploradores no van solo de visita: '
+                           'cada descenso responde algunas preguntas sobre el planeta y plantea '
+                           'otras nuevas.'),
+                          ('p',
+                           'La verticalidad es la palabra clave del diseño. Las Tar Trenches '
+                           'recompensan a los jugadores que piensan en tres dimensiones y revisan '
+                           'las repisas por encima y por debajo en lugar de limitarse a nadar '
+                           'hacia adelante, mientras que Homestead Ruins y Great Jaw Farms '
+                           'insinúan quién —o qué— trabajó en esta región antes de tu llegada. Si '
+                           'te gusta esa sensación de reconstruir un misterio a partir de pistas, '
+                           'te sentirás como en casa en nuestras búsquedas de '
+                           '{game:hidden-treasure|Hidden Treasure} y en los {cat:puzzle|juegos de '
+                           'puzles} de GoPlayNova, donde observar con atención siempre gana a ir '
+                           'con prisas. En Tar Delta, las prisas se castigan aún más, porque algo '
+                           'muy grande caza ahora en estos cañones.'),
+                          ('h2', 'El chasis FROG convierte tu Tadpole en un mecha caminante'),
+                          ('p',
+                           'La función estrella es el chasis FROG, una estructura caminante que '
+                           'atornilla dos brazos y dos piernas al módulo de mando del '
+                           'minisubmarino Tadpole. En lugar de limitarte a nadar, ahora puedes '
+                           'caminar por el fondo marino, saltar, trepar por superficies verticales '
+                           'y usar propulsores para cruzar lugares por los que antes sencillamente '
+                           'no podías nadar. Su Gravity Arm recoge, transporta, suelta y lanza '
+                           'objetos —también los pesados— y puede romper barricadas, abriendo '
+                           'rutas que antes eran callejones decorativos sin salida. Esprintar y '
+                           'propulsarse genera calor, y exigir demasiado al FROG lo sobrecalienta '
+                           'y te aturde brevemente, de modo que el mecha recompensa el ritmo en '
+                           'lugar de machacar botones.'),
+                          ('p',
+                           'Los veteranos notarán lo que el FROG no es: no tiene brazo taladro ni '
+                           'gancho de agarre, así que no es una copia directa del clásico Prawn '
+                           'Suit de los juegos anteriores. Unknown Worlds eligió la escalada como '
+                           'su seña de identidad, y esa única decisión transforma la forma de '
+                           'explorar Tar Delta, porque las paredes de los cañones se convierten en '
+                           'caminos. Todos los chasis —Scout Ray, Haul y FROG— también pueden '
+                           'plegarse ahora, acoplarse al punto de anclaje del Tadpole, llevarse '
+                           'contigo y desplegarse cuando se necesitan, lo que hace mucho menos '
+                           'pesado alternar entre nadar, transportar carga y caminar en '
+                           'expediciones largas. Es el tipo de mecánica inteligente y legible que '
+                           'admiramos también en los juegos gratis en línea: una idea clara, que '
+                           'se entiende desde el primer contacto y luego se profundiza durante '
+                           'horas.'),
+                          ('h2',
+                           'Nuevas criaturas: monta el Snorkelback y teme a la Tar Eel y al '
+                           'Collector'),
+                          ('p',
+                           'Dos nuevas criaturas se unen al ecosistema. El Snorkelback es un '
+                           'animal grande y dócil al que puedes agarrarte y montar, un gigante '
+                           'amable en la mejor tradición de Subnautica. La Tar Eel es todo lo '
+                           'contrario: un depredador agresivo que aparece tanto en forma adulta '
+                           'como juvenil, así que incluso los pequeños merecen respeto. Por encima '
+                           'de ambos se alza el Collector Leviathan, que regresa con un '
+                           'comportamiento y unos ataques renovados que lo hacen más peligroso e '
+                           'impredecible. Ahora aparece más cerca del jugador —a unos 425 metros '
+                           'en lugar de 500—, agarra el Tadpole con más fiabilidad, puede trepar '
+                           'por las paredes de los cañones con sus tentáculos y cazar por espacios '
+                           'estrechos, y no puedes guardar la partida mientras te tiene atrapado. '
+                           'Unknown Worlds también insinúa que hay más en el Collector de lo que '
+                           'se ve a simple vista.'),
+                          ('p',
+                           'Ese equilibrio entre asombro y pavor es exactamente la razón por la '
+                           'que los juegos de supervivencia submarina siguen siendo tendencia, y '
+                           'por la que éxitos de navegador de esquivar monstruos como '
+                           '{game:monster-survivors|Monster Survivors} siguen siendo populares '
+                           'entre quienes buscan la misma adrenalina en sesiones cortas. En '
+                           'Subnautica 2 el miedo es más lento y más personal: tu oxígeno, tu '
+                           'vehículo y tu curiosidad tiran en direcciones distintas, y Tar Delta '
+                           'está diseñada para poner a prueba las tres cosas a la vez.'),
+                          ('h2', 'Herramientas, construcción de bases, Biomods y personalización'),
+                          ('p',
+                           'Tar Trek es generosa tanto en sistemas como en escenarios. El Resource '
+                           'Crusher, construido fuera de tu base, descompone lentamente los '
+                           'megarrecursos en materiales normales: usa el FROG para llevarle los '
+                           'trozos pesados. La Alterra EMT, o Energy Manipulation Tool, es un '
+                           'dispositivo de mano para usar objetos con los que antes no podías '
+                           'interactuar. Quienes construyen bases recuperan la Round Room como '
+                           'pieza de hábitat de paredes curvas que combina con el sistema de '
+                           'construcción escultórica, además de nuevas piezas decorativas. Tres '
+                           'nuevos Biomods mejoran directamente a tu Pioneer: Hard Skull hace tu '
+                           'cabeza más resistente, Bubble Trail deja tras de ti una estela de '
+                           'burbujas respirables mientras nadas y Porpoising te permite saltar '
+                           'fuera del agua como una marsopa, mientras que Dash pasa de los Biomods '
+                           'a las aletas.'),
+                          ('p',
+                           'La personalización del personaje se ha reconstruido con nuevos menús y '
+                           'una vista previa 3D del Pioneer, con cambios que se muestran en tiempo '
+                           'real tanto en la pantalla de personalización como en la PDA. Puedes '
+                           'combinar peinados entre personajes, elegir por separado los colores '
+                           'principal y secundario del traje entre 24 opciones cada uno y escoger '
+                           'entre dos nuevos Pioneers, con lo que la plantilla llega a ocho. Se '
+                           'han añadido las localizaciones al polaco y al turco, y se han '
+                           'corregido docenas de errores, desde el Collector lanzando a los '
+                           'jugadores fuera del mapa hasta bloqueos con el acoplamiento del '
+                           'Tadpole y el Moonpool, y muchos subtítulos de audiologros ahora '
+                           'coinciden con la voz. Las correcciones para unirse a partidas '
+                           'cooperativas y para las sesiones completan un parche que, claramente, '
+                           'ha escuchado meses de informes de los jugadores.'),
+                          ('h2',
+                           'Por qué Tar Trek importa a los fans de la supervivencia y de los '
+                           'juegos online gratis'),
+                          ('p',
+                           'Las actualizaciones de acceso anticipado viven o mueren según cambien '
+                           'o no la sensación de juego, y Tar Trek supera esa prueba porque sus '
+                           'piezas encajan entre sí. Tar Delta es vertical, así que el FROG trepa; '
+                           'el FROG transporta recursos pesados, así que existe el Resource '
+                           'Crusher; el Collector caza en los cañones, así que la nueva región '
+                           'nunca parece segura ni siquiera dentro de tu mecha. Subnautica 2 '
+                           'cuesta 29,99 dólares en Steam, y sus propietarios recibieron todo esto '
+                           'sin coste adicional, lo cual es una declaración contundente en un mes '
+                           'lleno de expansiones de pago. Para los jugadores que aún no pueden o '
+                           'no quieren comprarlo, los mismos placeres —explorar, coleccionar, '
+                           'resolver y sobrevivir— esperan al instante en los juegos gratis en '
+                           'línea sin descarga, desde puzles acuáticos de tuberías en '
+                           '{game:aqua-flow-pipe-puzzles|Aqua Flow Pipe Puzzles} hasta la '
+                           'colección completa de {cat:arcade|juegos arcade} de GoPlayNova.'),
+                          ('p',
+                           'Tanto si hoy te sumerges en Tar Delta como si miras desde la '
+                           'superficie, Tar Trek confirma que Subnautica 2 crece en la dirección '
+                           'correcta: más grande, más oscuro, más extraño y más físico, con un '
+                           'mecha que convierte el propio fondo marino en parte de la aventura. '
+                           'Seguiremos su travesía en acceso anticipado en nuestros artículos, '
+                           'junto a las tendencias de navegador y móvil que dan forma a cómo '
+                           'juegan millones de personas cada día.'),
+                          ('h2', 'Preguntas frecuentes sobre Tar Trek de Subnautica 2'),
+                          ('p',
+                           '¿Cuándo se lanzó la actualización Tar Trek de Subnautica 2? Llegó el 1 '
+                           'de diciembre de 2026 a las 8 de la mañana, hora del Pacífico (16:00 '
+                           'UTC), en Steam, Epic Games Store y Xbox Series X|S, como Early Access '
+                           '2.0, la primera gran actualización de contenido desde que el acceso '
+                           'anticipado comenzó en mayo.'),
+                          ('p',
+                           '¿Tar Trek es gratuita y necesito una partida nueva? Sí, la '
+                           'actualización es gratuita y automática para todos los propietarios de '
+                           'Subnautica 2, que cuesta 29,99 dólares en Steam. Puedes continuar tu '
+                           'partida existente, pero ten en cuenta que los controles personalizados '
+                           'se restablecen en el primer inicio y que las partidas de la nueva '
+                           'versión no se cargarán en versiones anteriores.'),
+                          ('p',
+                           '¿Qué hace el chasis FROG? Convierte el Tadpole en un mecha que camina, '
+                           'salta y trepa, con un Gravity Arm que levanta, transporta, lanza y '
+                           'rompe barricadas. Esprintar y propulsarse genera calor y puede '
+                           'sobrecalentarlo y aturdirte, y no tiene brazo taladro ni gancho de '
+                           'agarre.'),
+                          ('p',
+                           '¿Qué nuevas criaturas y zonas añade Tar Trek? La región Tar Delta con '
+                           'cinco biomas —Great Jaw Farms, Homestead Ruins, Tar Flats, Tar '
+                           'Trenches y Collection Zone—, además del Snorkelback montable, la '
+                           'agresiva Tar Eel en formas adulta y juvenil, y un Collector Leviathan '
+                           'renovado y más peligroso.')]},
+          'pt': {'title': 'Atualização Tar Trek de Subnautica 2: nova região Tar Delta, mech FROG '
+                          'que anda e um Leviathan ainda mais perigoso',
+                 'excerpt': 'Subnautica 2 recebeu a sua primeira grande atualização de Acesso '
+                            'Antecipado, Tar Trek, a 1 de dezembro de 2026: a sombria região Tar '
+                            'Delta com cinco biomas, um chassis FROG que anda e trepa para o '
+                            'Tadpole, novas criaturas, ferramentas, Biomods e o próximo capítulo '
+                            'da história — grátis para todos os proprietários no Steam, Epic e '
+                            'Xbox.',
+                 'seo_title': 'Atualização Tar Trek de Subnautica 2: Tar Delta, mech FROG, novas '
+                              'criaturas | Notícias de jogos grátis online',
+                 'seo_desc': 'Tar Trek de Subnautica 2 (Acesso Antecipado 2.0) chegou a 1 de '
+                             'dezembro de 2026 com o Tar Delta, o mech FROG que anda, Snorkelback, '
+                             'Tar Eel e um Collector Leviathan reformulado. Guia completo e jogos '
+                             'grátis online para jogar já.',
+                 'body': [('p',
+                           'A atualização Tar Trek de Subnautica 2 é a maior razão pela qual os '
+                           'fãs de sobrevivência voltaram a falar de jogos subaquáticos neste mês '
+                           'de dezembro. Lançada a 1 de dezembro de 2026 às 8h, hora do Pacífico, '
+                           'no Steam, na Epic Games Store e na Xbox Series X|S, Tar Trek — também '
+                           'chamada Acesso Antecipado 2.0 — é a primeira grande atualização de '
+                           'conteúdo desde que Subnautica 2 entrou em Acesso Antecipado em maio. É '
+                           'completamente grátis para quem já tem o jogo, é transferida '
+                           'automaticamente e a editora Krafton afirma que acrescenta cerca de 30 '
+                           'por cento mais conteúdo do que o jogo tinha no lançamento do Acesso '
+                           'Antecipado. Para quem adora jogos grátis online, jogos de exploração e '
+                           'jogos de sobrevivência, é um exemplo perfeito de como um jogo vivo '
+                           'pode crescer: uma região inteiramente nova, uma nova forma de nos '
+                           'deslocarmos, novas criaturas para temer e com as quais fazer amizade e '
+                           'o próximo capítulo da história, tudo numa só atualização.'),
+                          ('h2', 'O que é a atualização Tar Trek e quando foi lançada?'),
+                          ('p',
+                           'Tar Trek ficou disponível simultaneamente em todas as lojas na '
+                           'terça-feira, 1 de dezembro de 2026, com a Unknown Worlds a publicar as '
+                           'notas completas da atualização no seu site e no Steam nesse mesmo dia '
+                           'e a Krafton a apresentar o seu próprio anúncio a 2 de dezembro. Se a '
+                           'atualização não aparecer, reiniciar o Steam costuma desencadear a '
+                           'transferência. Há dois avisos práticos importantes antes de mergulhar. '
+                           'Primeiro, o primeiro arranque depois da atualização repõe as teclas '
+                           'personalizadas, porque o esquema predefinido mudou, e o jogo avisa '
+                           'disso. Segundo, as gravações criadas na nova versão não serão '
+                           'carregadas em versões antigas, pelo que não há forma de voltar atrás '
+                           'depois de o mundo ser atualizado. A boa notícia é que pode continuar '
+                           'com o seu ficheiro de gravação atual do Acesso Antecipado e dirigir-se '
+                           'diretamente ao novo conteúdo; não é preciso começar de novo.'),
+                          ('p',
+                           'A atualização chegou também com uma celebração da comunidade: uma '
+                           'campanha de Twitch Drops decorreu de 28 de novembro a 12 de dezembro, '
+                           'recompensando quem assistia a transmissões de Subnautica 2 com Drops '
+                           'ativados com um projeto de Estátua Seamoth após 15 minutos e um '
+                           'projeto de Placa de Casco após 30 minutos, resgatáveis até 31 de '
+                           'dezembro. É um pequeno pormenor, mas mostra como a Unknown Worlds '
+                           'encara o Acesso Antecipado como uma viagem partilhada com os jogadores '
+                           'e não como um trabalho silencioso em curso — o mesmo espírito que faz '
+                           'os jogadores no navegador regressarem aos {articles|nossos artigos '
+                           'sobre jogos} e a jogos grátis online que continuam a evoluir semana '
+                           'após semana.'),
+                          ('h2', 'O Tar Delta: cinco novos biomas sombrios para explorar'),
+                          ('p',
+                           'O coração de Tar Trek é o Tar Delta, uma grande região nova formada '
+                           'por cinco biomas: Great Jaw Farms, Homestead Ruins, Tar Flats, Tar '
+                           'Trenches e Collection Zone. Enquanto as primeiras zonas do Acesso '
+                           'Antecipado eram luminosas e acolhedoras, o Tar Delta é deliberadamente '
+                           'mais escuro e inquietante, com desfiladeiros rochosos íngremes, '
+                           'patamares verticais em camadas que descem cada vez mais fundo, poças '
+                           'negras semelhantes a alcatrão e postos alienígenas escondidos na '
+                           'penumbra. A região traz também o próximo capítulo da história '
+                           'principal, pelo que os exploradores não estão apenas a fazer turismo: '
+                           'cada descida responde a algumas perguntas sobre o planeta e levanta '
+                           'outras novas.'),
+                          ('p',
+                           'Verticalidade é a palavra de ordem deste desenho. As Tar Trenches '
+                           'recompensam quem pensa em três dimensões, verificando saliências acima '
+                           'e abaixo em vez de nadar apenas em frente, enquanto Homestead Ruins e '
+                           'Great Jaw Farms sugerem quem — ou o que — trabalhou nesta região antes '
+                           'da sua chegada. Se gosta da sensação de montar um mistério a partir de '
+                           'pistas, vai sentir-se em casa nas nossas caças ao '
+                           '{game:hidden-treasure|Hidden Treasure} e nos {cat:puzzle|jogos de '
+                           'puzzles} da GoPlayNova, onde a observação cuidadosa vence a pressa em '
+                           'todas as ocasiões. No Tar Delta, a pressa é punida ainda mais, porque '
+                           'algo muito grande caça agora nestes desfiladeiros.'),
+                          ('h2', 'O chassis FROG transforma o Tadpole num mech que anda'),
+                          ('p',
+                           'A funcionalidade principal é o chassis FROG, uma estrutura ambulante '
+                           'que fixa dois braços e duas pernas ao módulo de comando do '
+                           'minissubmarino Tadpole. Em vez de apenas nadar, agora pode andar pelo '
+                           'fundo do mar, saltar, trepar superfícies verticais e usar propulsores '
+                           'para atravessar locais por onde simplesmente não conseguia nadar '
+                           'antes. O seu Braço de Gravidade apanha, transporta, larga e atira '
+                           'objetos — incluindo objetos pesados — e pode partir barricadas, '
+                           'abrindo rotas que antes eram becos decorativos sem saída. Acelerar e '
+                           'usar os propulsores gera calor, e forçar demasiado o FROG faz com que '
+                           'sobreaqueça e o deixe atordoado por instantes, pelo que o mech '
+                           'recompensa o ritmo em vez de carregar nos botões sem pensar.'),
+                          ('p',
+                           'Os veteranos vão reparar naquilo que o FROG não é: não tem braço '
+                           'perfurador nem gancho de escalada, pelo que não é uma cópia direta do '
+                           'clássico Prawn Suit dos jogos anteriores. A Unknown Worlds escolheu a '
+                           'escalada como a sua assinatura e essa única decisão reformula a forma '
+                           'de explorar o Tar Delta, porque as paredes dos desfiladeiros se '
+                           'transformam em estradas. Todos os chassis — Scout Ray, Haul e FROG — '
+                           'podem agora também ser recolhidos, fixados ao ponto de acoplamento do '
+                           'Tadpole, transportados consigo e montados quando necessário, o que '
+                           'torna muito menos penosa a mudança entre nadar, transportar cargas e '
+                           'andar em expedições longas. É o tipo de mecânica inteligente e clara '
+                           'que também admiramos nos jogos grátis online: uma ideia simples, '
+                           'explicada ao primeiro toque e depois aprofundada durante horas.'),
+                          ('h2',
+                           'Novas criaturas: monte o Snorkelback, tema o Tar Eel e o Collector'),
+                          ('p',
+                           'Duas novas criaturas juntam-se ao ecossistema. O Snorkelback é um '
+                           'animal grande e dócil ao qual se pode agarrar e montar, um gigante '
+                           'gentil na melhor tradição de Subnautica. O Tar Eel é o oposto: um '
+                           'predador agressivo que surge em forma adulta e juvenil, pelo que até '
+                           'os mais pequenos merecem respeito. Acima de ambos paira o Collector '
+                           'Leviathan, que regressa com comportamento e ataques reformulados que o '
+                           'tornam mais perigoso e imprevisível. Agora surge mais perto do jogador '
+                           '— a cerca de 425 metros em vez de 500 —, agarra o Tadpole com maior '
+                           'fiabilidade, consegue rastejar pelas paredes dos desfiladeiros com os '
+                           'tentáculos e caçar em espaços apertados, e não pode gravar enquanto '
+                           'ele o estiver a segurar. A Unknown Worlds também dá a entender que há '
+                           'mais no Collector do que aquilo que se vê.'),
+                          ('p',
+                           'Esse equilíbrio entre espanto e terror é exatamente a razão pela qual '
+                           'os jogos de sobrevivência subaquática continuam em tendência e pela '
+                           'qual êxitos de navegador de fugir a monstros, como '
+                           '{game:monster-survivors|Monster Survivors}, continuam populares entre '
+                           'quem quer a mesma adrenalina em sessões curtas. Em Subnautica 2, o '
+                           'medo é mais lento e mais pessoal: o oxigénio, o veículo e a '
+                           'curiosidade puxam todos em direções diferentes e o Tar Delta foi '
+                           'desenhado para pôr os três à prova ao mesmo tempo.'),
+                          ('h2', 'Ferramentas, construção de bases, Biomods e personalização'),
+                          ('p',
+                           'Tar Trek é generoso em sistemas, além de cenários. O Resource Crusher, '
+                           'construído fora da base, desfaz lentamente megarrecursos em materiais '
+                           'normais — use o FROG para lhe levar os blocos pesados. O Alterra EMT, '
+                           'ou Energy Manipulation Tool, é um dispositivo portátil para usar '
+                           'objetos com os quais antes não conseguia interagir. Quem constrói '
+                           'bases recupera a Round Room como peça de habitat de paredes curvas, '
+                           'que combina com o sistema escultural de construção, além de novas '
+                           'peças decorativas. Três novos Biomods melhoram diretamente o seu '
+                           'Pioneer: Hard Skull torna a cabeça mais resistente, Bubble Trail deixa '
+                           'atrás de si um rasto de bolhas respiráveis enquanto nada e Porpoising '
+                           'permite-lhe saltar para fora de água como um boto, enquanto Dash passa '
+                           'dos Biomods para as barbatanas.'),
+                          ('p',
+                           'A personalização das personagens foi reconstruída com novos menus e '
+                           'uma pré-visualização 3D do Pioneer, com as alterações a surgirem em '
+                           'tempo real tanto no ecrã de personalização como no PDA. Pode misturar '
+                           'penteados entre personagens, escolher separadamente as cores primária '
+                           'e secundária do fato entre 24 opções cada e escolher entre dois novos '
+                           'Pioneers, elevando o elenco para oito. Foram adicionadas localizações '
+                           'em polaco e turco e corrigidas dezenas de erros, desde o Collector '
+                           'atirar jogadores para fora do mapa até bloqueios na acoplagem do '
+                           'Tadpole e no Moonpool, com muitas legendas de registos áudio a '
+                           'corresponderem agora à voz. Correções na entrada em cooperação e nas '
+                           'sessões completam uma atualização que ouviu claramente meses de '
+                           'relatos dos jogadores.'),
+                          ('h2',
+                           'Porque Tar Trek é importante para fãs de sobrevivência e de jogos '
+                           'grátis online'),
+                          ('p',
+                           'As atualizações de Acesso Antecipado vivem ou morrem consoante mudam a '
+                           'sensação do jogo, e Tar Trek passa nesse teste porque as suas peças se '
+                           'encaixam. O Tar Delta é vertical, por isso o FROG trepa; o FROG '
+                           'transporta recursos pesados, por isso existe o Resource Crusher; o '
+                           'Collector caça nos desfiladeiros, por isso a nova região nunca parece '
+                           'segura, nem mesmo dentro do mech. Subnautica 2 custa 29,99 dólares no '
+                           'Steam e os proprietários receberam tudo isto sem custo adicional, o '
+                           'que é uma afirmação forte num mês cheio de expansões pagas. Para quem '
+                           'ainda não pode ou não quer comprar, os mesmos prazeres — explorar, '
+                           'recolher, resolver e sobreviver — esperam instantaneamente em jogos '
+                           'grátis online sem transferências, desde puzzles aquáticos de '
+                           'canalizações em {game:aqua-flow-pipe-puzzles|Aqua Flow Pipe Puzzles} '
+                           'até à coleção completa de {cat:arcade|jogos arcade} da GoPlayNova.'),
+                          ('p',
+                           'Quer mergulhe hoje no Tar Delta ou observe a partir da superfície, Tar '
+                           'Trek confirma que Subnautica 2 está a crescer na direção certa: maior, '
+                           'mais escuro, mais estranho e mais físico, com um mech que faz do '
+                           'próprio fundo do mar parte da aventura. Continuaremos a acompanhar a '
+                           'sua viagem em Acesso Antecipado nos nossos artigos, juntamente com as '
+                           'tendências de navegador e telemóvel que moldam a forma como milhões de '
+                           'pessoas jogam todos os dias.'),
+                          ('h2', 'Perguntas frequentes sobre Tar Trek de Subnautica 2'),
+                          ('p',
+                           'Quando foi lançada a atualização Tar Trek de Subnautica 2? Chegou a 1 '
+                           'de dezembro de 2026 às 8h, hora do Pacífico (16:00 UTC), no Steam, na '
+                           'Epic Games Store e na Xbox Series X|S, como Acesso Antecipado 2.0, a '
+                           'primeira grande atualização de conteúdo desde que o Acesso Antecipado '
+                           'começou em maio.'),
+                          ('p',
+                           'Tar Trek é grátis e preciso de uma nova gravação? Sim, a atualização é '
+                           'grátis e automática para quem tem Subnautica 2, que custa 29,99 '
+                           'dólares no Steam. Pode continuar a sua gravação atual, mas tenha em '
+                           'conta que as teclas personalizadas são repostas no primeiro arranque e '
+                           'que as gravações da nova versão não serão carregadas em versões '
+                           'antigas.'),
+                          ('p',
+                           'O que faz o chassis FROG? Transforma o Tadpole num mech que anda, '
+                           'salta e trepa, com um Braço de Gravidade que levanta, transporta, '
+                           'atira e parte barricadas. Acelerar e usar os propulsores gera calor e '
+                           'pode causar sobreaquecimento e atordoamento, e não tem braço '
+                           'perfurador nem gancho de escalada.'),
+                          ('p',
+                           'Que novas criaturas e zonas acrescenta Tar Trek? A região Tar Delta '
+                           'com cinco biomas — Great Jaw Farms, Homestead Ruins, Tar Flats, Tar '
+                           'Trenches e Collection Zone —, além do Snorkelback montável, do '
+                           'agressivo Tar Eel em formas adulta e juvenil e de um Collector '
+                           'Leviathan reformulado e mais perigoso.')]}}},
+{'date': '2026-12-27',
  'slug': 'fortnite-lord-of-the-rings-december-2026-sauron-boss-one-ring',
  'hero': 'fortnite-lord-of-rings-volcano-lava-night-photo.webp',
  'hero_kind': 'real',
