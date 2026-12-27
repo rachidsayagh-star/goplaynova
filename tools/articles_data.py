@@ -17,6 +17,1021 @@
 # Arabic copy is Fusha (owner order). No invented statistics or fake news.
 ARTICLES = [
 {'date': '2026-12-27',
+ 'slug': 'fortnite-lord-of-the-rings-december-2026-sauron-boss-one-ring',
+ 'hero': 'fortnite-lord-of-rings-volcano-lava-night-photo.webp',
+ 'hero_kind': 'real',
+ 'inline': 'fortnite-lord-of-rings-fantasy-heroes-ring-art.webp',
+ 'inline_kind': 'generated',
+ 'inline_alt': {'en': 'Original fantasy art of a wizard, a hooded ranger and an elven archer '
+                      'reaching for a glowing golden ring before a lava volcano',
+                'ar': 'رسوم خيالية أصلية لساحر وجوّال مقنّع ورامي سهام من الجان يمدون أيديهم نحو '
+                      'خاتم ذهبي متوهج أمام بركان حمم',
+                'fr': 'Illustration fantastique originale d’un magicien, d’un rôdeur encapuchonné '
+                      'et d’un archer elfe tendant la main vers un anneau doré lumineux devant un '
+                      'volcan de lave',
+                'es': 'Arte de fantasía original de un mago, un montaraz encapuchado y un arquero '
+                      'élfico alcanzando un anillo dorado brillante ante un volcán de lava',
+                'pt': 'Arte de fantasia original de um mago, um guardião encapuzado e um arqueiro '
+                      'élfico a alcançar um anel dourado brilhante perante um vulcão de lava'},
+ 'related': ['nova-archery-masters',
+             'monster-survivors',
+             'territory-io-arena',
+             'escape-room-mysteries'],
+ 'i18n': {'en': {'title': 'Fortnite x The Lord of the Rings Is Official: Gandalf, Aragorn, '
+                          'Legolas, a Sauron Boss and the One Ring',
+                 'seo_title': 'Fortnite Lord of the Rings Skins, Sauron Boss & One Ring | Free '
+                              'Online Games News',
+                 'seo_desc': 'Fortnite x The Lord of the Rings is official: Epic revealed Gandalf, '
+                             'Aragorn, Legolas, Gollum and Sauron on 25 December, confirmed a '
+                             'Sauron boss fight and the One Ring from 31 December, and leakers '
+                             'point to a 27 December shop drop. Full guide plus free online games.',
+                 'excerpt': 'Epic Games surprised players on Christmas Day with a Fortnite x The '
+                            'Lord of the Rings trailer showing Gandalf, Aragorn, Legolas, Gollum '
+                            'and Sauron, then confirmed a Sauron boss fight where you can earn the '
+                            'One Ring starting 31 December.',
+                 'body': [('p',
+                           'The Fortnite Lord of the Rings crossover is finally official, and it '
+                           'arrived in the most Fortnite way possible: as a Christmas Day '
+                           'surprise. On 25 December 2026 Epic Games posted a 46-second trailer '
+                           'with the line “Their journey has brought them here. The Lord of the '
+                           'Rings is coming to the Fortnite Shop soon.” Gandalf, Aragorn and '
+                           'Legolas stand together in a snowy forest, Gollum reaches for a glowing '
+                           'ring, Peely the banana ends up holding it, and an armored Sauron '
+                           'raises a flaming hand beneath the Eye over a volcano. For fans of free '
+                           'online games and battle royale crossovers, this is one of the biggest '
+                           'announcements of the holiday season, because Middle-earth is one of '
+                           'the few giant franchises Fortnite had never touched before.'),
+                          ('h2', 'What Epic Games has confirmed so far'),
+                          ('p',
+                           'It is worth separating the confirmed facts from the leaks, because '
+                           'this story moved very fast over the Christmas weekend. Confirmed by '
+                           'Epic itself: the collaboration is real, it is coming to the Fortnite '
+                           'Shop “soon”, and some optional items will require purchase, as the '
+                           'trailer end card states. The five characters shown in the trailer and '
+                           'key art are Gandalf, Aragorn, Legolas, Sauron and Gollum. Then, on 26 '
+                           'December, the official Fortnite account added the second half of the '
+                           'event: “The Dark Lord awaits. Defeat the Sauron boss and earn the One '
+                           'Ring. Starting December 31.” That single post turned a cosmetic drop '
+                           'into a gameplay event, and it is the detail most players are now '
+                           'counting down to.'),
+                          ('p',
+                           'What Epic has not confirmed is just as important. There is no official '
+                           'shop date yet, no official price list, and no official explanation of '
+                           'what the One Ring actually does in a match. Epic also gave no start '
+                           'time, mode or map location for the Sauron boss. Everything beyond the '
+                           'trailer and the 31 December boss announcement currently comes from '
+                           'datamined game files and well-known leakers such as FireMonkey, '
+                           'ShiinaBR and HYPEX, whose information has a strong track record but is '
+                           'still not an official shop page. Treat dates and prices below as '
+                           'reported expectations, not promises.'),
+                          ('h2', 'The skins: four outfits and a Gollum sidekick'),
+                          ('p',
+                           'According to the game files decrypted on the morning of 26 December, '
+                           'Aragorn, Gandalf the Grey, Legolas and Sauron are full Outfits of Epic '
+                           'rarity, while Gollum is a Sidekick, a small companion who follows you '
+                           'around rather than a playable skin. Gandalf appears to have three '
+                           'styles: Gandalf the Grey, the same outfit with his hat removed, and '
+                           'Gandalf the White, with matching white variants for his cloak and his '
+                           'Glamdring and Staff pickaxe. Aragorn’s cloak can be worn with the hood '
+                           'up or down, and Legolas’ cloak has the same option, which is a nice '
+                           'touch for players who want the ranger look one match and the king look '
+                           'the next.'),
+                          ('p',
+                           'The reported item list runs to about 19 bundle items, or 21 named '
+                           'items if you also count the One Ring emoticon and the Fires of Mordor '
+                           'loading screen. The back blings in the files are the Evenstar, '
+                           'Aragorn’s Cloak, Gandalf’s Fireworks, Gandalf’s Cloak, the Eye of '
+                           'Sauron, Legolas’ Cloak and Legolas’ Quiver. The pickaxes are Andúril, '
+                           'Glamdring and Staff, Sauron’s Mace and the Elven Knives. There are two '
+                           'emotes, “You Shall Not Pass!” and Eye of Sauron, plus the Gwaihir the '
+                           'Windlord glider, Gollum’s “My Preciousss” emote and a loading screen '
+                           'with new art. If you enjoy aiming a bow like Legolas while you wait, '
+                           'our {game:nova-archery-masters|free online archery game} is a good '
+                           'warm-up, and {game:monster-survivors|Monster Survivors} scratches the '
+                           'same survive-the-horde itch as a boss fight.'),
+                          ('h2', 'When do the Lord of the Rings skins reach the shop?'),
+                          ('p',
+                           'Leakers FireMonkey and ShiinaBR both point to the Item Shop reset on '
+                           'Sunday 27 December at 7pm Eastern Time, which is 4pm Pacific and '
+                           'midnight in the UK as Monday begins. They correctly predicted that the '
+                           'items would be added to the game files on the morning of 26 December, '
+                           'which strengthens their case, but Epic’s only official word remains '
+                           '“soon”. That means players reading this on 27 December should check '
+                           'the shop at the evening reset rather than assuming the skins are '
+                           'already live, and players in other time zones should convert carefully '
+                           'before setting an alarm.'),
+                          ('p',
+                           'Prices are the biggest unknown. No V-Bucks price has leaked or been '
+                           'announced. For context only, recent large Fortnite bundles with three '
+                           'or four skins and a sidekick have cost between roughly 3,200 and 4,000 '
+                           'V-Bucks, and this set reportedly contains more outfits and more items '
+                           'than those. That suggests the full bundle could be one of the most '
+                           'expensive of the Winterfest season, but it is an estimate based on '
+                           'other bundles, not a leaked price. It is also unknown whether each '
+                           'skin will be sold separately, as most collaborations allow, often '
+                           'around 1,500 V-Bucks per outfit. The sensible advice is simple: do not '
+                           'buy a large V-Bucks pack until the real prices appear in the shop.'),
+                          ('h2', 'The Sauron boss and the One Ring on 31 December'),
+                          ('p',
+                           'The gameplay half of the crossover starts on 31 December, when players '
+                           'can defeat the Sauron boss and earn the One Ring. Epic has confirmed '
+                           'the boss, the reward and the start date, but not the mechanics. Leaked '
+                           'event files reported by several outlets suggest the giant disco ball '
+                           'from Fortnite’s hourly New Year’s event transforms into the Eye of '
+                           'Sauron, darkening the sky before Sauron arrives as a boss and drops a '
+                           'legendary One Ring. HYPEX’s datamined description says the Ring turns '
+                           'the wearer invisible and reveals enemies through walls to the wearer’s '
+                           'squad, balanced by a movement penalty and damage over time while the '
+                           'Eye hunts you. None of those effects is official yet, so expect the '
+                           'final item to be tuned for balance.'),
+                          ('p',
+                           'Even without the leaked details, the design idea is easy to '
+                           'appreciate. A powerful mythic item that helps you hide and scout, '
+                           'while a watching Eye punishes you for holding it too long, is exactly '
+                           'the kind of risk-and-reward loop that makes late-game Fortnite fights '
+                           'memorable. It also fits the source material: the Ring is never a free '
+                           'power-up, it always costs the bearer something. Players should not '
+                           'need to buy a skin to join the boss event, since New Year’s events '
+                           'have traditionally taken place inside normal matches, but Epic has not '
+                           'yet published the exact modes or schedule, so watch the in-game news '
+                           'tab on 31 December. Meanwhile, if you like tense escapes and '
+                           'hidden-object hunting, try our {game:escape-room-mysteries|free escape '
+                           'room game} or browse the {cat:arcade|arcade games} category.'),
+                          ('h2', 'Why this crossover matters for Fortnite and for games in 2027'),
+                          ('p',
+                           'Fortnite has hosted superheroes, anime, musicians, racing drivers and '
+                           'film icons, yet The Lord of the Rings stayed out of reach for years, '
+                           'partly because the licensing is complex: the trailer credits '
+                           'Middle-earth Enterprises under license to New Line Productions and '
+                           'names all three films. Landing Gandalf, Aragorn, Legolas, Gollum and '
+                           'Sauron in one drop, during Winterfest, with a New Year boss event '
+                           'attached, shows how central licensed crossovers have become to '
+                           'live-service games. The shop sells the fantasy, the boss fight gives '
+                           'everyone a reason to log in, and the One Ring gives streamers a story '
+                           'to clip. It is the modern blockbuster model in miniature.'),
+                          ('p',
+                           'For the wider industry, the timing is also telling. Announcing on '
+                           'Christmas Day, decrypting the files on Boxing Day and fighting Sauron '
+                           'on New Year’s Eve turns the quietest week of the games calendar into a '
+                           'three-act event. Smaller studios cannot buy Middle-earth, but they '
+                           'copy the rhythm: a surprise reveal, a short wait, then a playable '
+                           'moment everyone can share. That is the same rhythm behind the rise of '
+                           'browser and HTML5 games, where a new free online game can be played in '
+                           'seconds with no download. You can follow more of these trends in our '
+                           '{articles|gaming articles}, or play '
+                           '{game:territory-io-arena|Territory.io Arena} and other '
+                           '{cat:strategy|strategy games} right here on GoPlayNova.'),
+                          ('h2', 'What to do before the skins and the boss arrive'),
+                          ('p',
+                           'First, wait for the real prices in the shop and decide whether you '
+                           'want the whole bundle or a single hero; with four outfits, a sidekick, '
+                           'seven back blings and four pickaxes, most players will only wear a '
+                           'fraction of the set. Second, check what is leaving the shop at the '
+                           'same reset, because holiday rotations remove items quickly. Third, '
+                           'plan a squad session for 31 December if you want to fight Sauron '
+                           'together, since boss events are usually easier and far funnier with '
+                           'friends, and the leaked Ring effects sound designed for team play. '
+                           'Finally, keep some V-Bucks in reserve: Winterfest still has days to '
+                           'run, and Epic rarely stops at one big collaboration.'),
+                          ('p',
+                           'Whether you are here for Gandalf the White, an Aragorn hood toggle, a '
+                           'Gollum sidekick muttering about his precious, or simply the chance to '
+                           'hold the One Ring while the Eye watches, this is shaping up to be the '
+                           'defining Fortnite event of the 2026 holiday season. We will update our '
+                           'coverage when Epic confirms the shop date, prices and the Ring’s real '
+                           'effects. Until then, you can play more than 120 free online games on '
+                           'GoPlayNova with no download, including archery, survival, strategy and '
+                           'puzzle games in five languages, and come back on 31 December ready to '
+                           'face the Dark Lord.'),
+                          ('h2',
+                           'Frequently asked questions about Fortnite x The Lord of the Rings'),
+                          ('p',
+                           'Is The Lord of the Rings officially coming to Fortnite? Yes. Epic '
+                           'Games announced it with a trailer on 25 December 2026 and said it is '
+                           'coming to the Fortnite Shop soon, then confirmed a Sauron boss fight '
+                           'and the One Ring starting 31 December.'),
+                          ('p',
+                           'Which characters are included? The trailer shows Gandalf, Aragorn, '
+                           'Legolas, Sauron and Gollum. Game files list the first four as Outfits '
+                           'and Gollum as a Sidekick companion, with Gandalf the White as an extra '
+                           'style.'),
+                          ('p',
+                           'When do the skins release and how much do they cost? Epic has only '
+                           'said “soon”. Leakers point to 27 December at 7pm Eastern, but that '
+                           'date and all prices remain unconfirmed, so check the Item Shop at the '
+                           'reset.'),
+                          ('p',
+                           'What does the One Ring do in Fortnite? Epic has not said. Datamined '
+                           'reports claim invisibility and enemy vision for your squad, balanced '
+                           'by slower movement and damage while the Eye of Sauron hunts you, but '
+                           'this is not official.'),
+                          ('p',
+                           'Do I need to buy a skin to fight Sauron? Probably not. Epic confirmed '
+                           'the boss and the One Ring reward from 31 December, and past New Year '
+                           'events ran inside normal matches, but the exact modes are still to be '
+                           'announced.')]},
+          'ar': {'title': 'تعاون Fortnite مع سيد الخواتم رسميًا: غاندالف وأراغورن وليغولاس وزعيم '
+                          'ساورون والخاتم الأوحد',
+                 'seo_title': 'مظاهر Fortnite سيد الخواتم وزعيم ساورون والخاتم الأوحد | أخبار '
+                              'ألعاب مجانية أونلاين',
+                 'seo_desc': 'أصبح تعاون Fortnite مع سيد الخواتم رسميًا: كشفت Epic في 25 ديسمبر عن '
+                             'غاندالف وأراغورن وليغولاس وغولوم وساورون، وأكدت معركة زعيم ساورون '
+                             'والخاتم الأوحد ابتداءً من 31 ديسمبر، بينما تشير التسريبات إلى وصول '
+                             'المظاهر إلى المتجر في 27 ديسمبر. الدليل الكامل مع ألعاب مجانية '
+                             'أونلاين.',
+                 'excerpt': 'فاجأت Epic Games اللاعبين في يوم عيد الميلاد بإعلان تعاون Fortnite مع '
+                            'سيد الخواتم، فظهر غاندالف وأراغورن وليغولاس وغولوم وساورون، ثم أكدت '
+                            'معركة ضد زعيم ساورون يمكن فيها كسب الخاتم الأوحد ابتداءً من 31 '
+                            'ديسمبر.',
+                 'body': [('p',
+                           'أصبح تعاون Fortnite مع سيد الخواتم رسميًا أخيرًا، ووصل بالطريقة التي '
+                           'تشتهر بها Fortnite: مفاجأة في يوم عيد الميلاد. ففي 25 ديسمبر 2026 نشرت '
+                           'Epic Games إعلانًا قصيرًا مدته 46 ثانية يقول: «لقد أوصلتهم رحلتهم إلى '
+                           'هنا. سيد الخواتم قادم إلى متجر Fortnite قريبًا». يقف غاندالف وأراغورن '
+                           'وليغولاس معًا في غابة ثلجية، ويمد غولوم يده نحو خاتم متوهج، وينتهي '
+                           'الخاتم في يد بيلي الموزة، بينما يرفع ساورون المدرّع يدًا مشتعلة تحت '
+                           'العين فوق بركان. وبالنسبة إلى محبي الألعاب المجانية أونلاين وتعاونات '
+                           'ألعاب الباتل رويال، يُعد هذا من أكبر إعلانات موسم العطلات، لأن الأرض '
+                           'الوسطى من السلاسل العملاقة القليلة التي لم تصل إليها Fortnite من قبل.'),
+                          ('h2', 'ما الذي أكدته Epic Games حتى الآن؟'),
+                          ('p',
+                           'من المفيد الفصل بين الحقائق المؤكدة والتسريبات، لأن هذا الخبر تحرك '
+                           'بسرعة كبيرة خلال عطلة عيد الميلاد. المؤكد من Epic نفسها: التعاون '
+                           'حقيقي، وهو قادم إلى متجر Fortnite «قريبًا»، وبعض العناصر الاختيارية '
+                           'ستتطلب الشراء كما تذكر شاشة نهاية الإعلان. والشخصيات الخمس الظاهرة في '
+                           'الإعلان والرسوم الرسمية هي غاندالف وأراغورن وليغولاس وساورون وغولوم. '
+                           'ثم أضاف حساب Fortnite الرسمي في 26 ديسمبر النصف الثاني من الحدث: «سيد '
+                           'الظلام في الانتظار. اهزم زعيم ساورون واكسب الخاتم الأوحد. ابتداءً من '
+                           '31 ديسمبر». حوّل هذا المنشور وحده مجموعة مظاهر إلى حدث لعب حقيقي، وهو '
+                           'التفصيل الذي يعدّ اللاعبون الأيام من أجله الآن.'),
+                          ('p',
+                           'وما لم تؤكده Epic لا يقل أهمية. فلا يوجد تاريخ رسمي للوصول إلى المتجر '
+                           'بعد، ولا قائمة أسعار رسمية، ولا شرح رسمي لما يفعله الخاتم الأوحد '
+                           'فعليًا داخل المباراة. كما لم تعلن Epic وقت بدء معركة ساورون ولا نمط '
+                           'اللعب ولا موقعها على الخريطة. وكل ما يتجاوز الإعلان وإعلان زعيم 31 '
+                           'ديسمبر يأتي حاليًا من ملفات اللعبة المستخرجة ومن مسرّبين معروفين مثل '
+                           'FireMonkey وShiinaBR وHYPEX، وهم أصحاب سجل قوي لكن معلوماتهم ليست صفحة '
+                           'متجر رسمية. لذا تعامل مع التواريخ والأسعار التالية بوصفها توقعات '
+                           'منقولة لا وعودًا.'),
+                          ('h2', 'المظاهر: أربعة أزياء ورفيق غولوم'),
+                          ('p',
+                           'وفق ملفات اللعبة التي فُكّت صباح 26 ديسمبر، فإن أراغورن وغاندالف '
+                           'الرمادي وليغولاس وساورون أزياء كاملة من ندرة Epic، بينما غولوم رفيق '
+                           'صغير يتبعك في اللعبة وليس مظهرًا قابلًا للعب. ويبدو أن لغاندالف ثلاثة '
+                           'أنماط: غاندالف الرمادي، والزي نفسه من دون القبعة، وغاندالف الأبيض، مع '
+                           'نسخ بيضاء مطابقة لعباءته وفأسه غلامدرينغ وعصاه. ويمكن ارتداء عباءة '
+                           'أراغورن بغطاء الرأس مرفوعًا أو منزّلًا، ولعباءة ليغولاس الخيار نفسه، '
+                           'وهي لمسة جميلة لمن يريد مظهر الجوّال في مباراة ومظهر الملك في المباراة '
+                           'التالية.'),
+                          ('p',
+                           'وتصل قائمة العناصر المنقولة إلى نحو 19 عنصرًا في الحزمة، أو 21 عنصرًا '
+                           'مسمى إذا أضفت رمز الخاتم الأوحد وشاشة تحميل «نيران موردور». أما زخارف '
+                           'الظهر في الملفات فهي نجمة المساء وعباءة أراغورن وألعاب غاندالف النارية '
+                           'وعباءة غاندالف وعين ساورون وعباءة ليغولاس وجعبة ليغولاس. والفؤوس هي '
+                           'أندوريل وغلامدرينغ والعصا وهراوة ساورون وسكاكين الجان. وهناك رقصتان: '
+                           '«لن تمر!» وعين ساورون، إضافة إلى مظلة غواهير سيد الرياح ورقصة غولوم '
+                           '«ثميني» وشاشة تحميل برسوم جديدة. وإذا كنت تحب التصويب بالقوس مثل '
+                           'ليغولاس أثناء الانتظار، فجرّب {game:nova-archery-masters|لعبة الرماية '
+                           'المجانية أونلاين} لدينا، كما أن {game:monster-survivors|Monster '
+                           'Survivors} تمنحك إحساس النجاة من الحشود نفسه الذي تمنحه معارك '
+                           'الزعماء.'),
+                          ('h2', 'متى تصل مظاهر سيد الخواتم إلى المتجر؟'),
+                          ('p',
+                           'يشير المسرّبان FireMonkey وShiinaBR معًا إلى تحديث متجر العناصر يوم '
+                           'الأحد 27 ديسمبر في الساعة السابعة مساءً بتوقيت شرق الولايات المتحدة، '
+                           'أي الرابعة عصرًا بتوقيت المحيط الهادئ ومنتصف الليل في بريطانيا مع '
+                           'بداية الاثنين. وقد توقّعا بدقة إضافة العناصر إلى ملفات اللعبة صباح 26 '
+                           'ديسمبر، ما يقوّي موقفهما، لكن كلمة Epic الرسمية الوحيدة ما تزال '
+                           '«قريبًا». وهذا يعني أن على من يقرأ هذا في 27 ديسمبر أن يتحقق من المتجر '
+                           'عند التحديث المسائي بدل افتراض أن المظاهر متاحة الآن، وأن يحوّل لاعبو '
+                           'المناطق الزمنية الأخرى الوقت بعناية قبل ضبط المنبه.'),
+                          ('p',
+                           'والأسعار هي المجهول الأكبر. فلم يتسرب أي سعر بـV-Bucks ولم يُعلن. '
+                           'وللسياق فقط، كلّفت حزم Fortnite الكبيرة الأخيرة التي تضم ثلاثة أو '
+                           'أربعة مظاهر ورفيقًا ما بين 3200 و4000 V-Bucks تقريبًا، ويُقال إن هذه '
+                           'المجموعة تضم أزياء وعناصر أكثر منها. ويشير ذلك إلى أن الحزمة الكاملة '
+                           'قد تكون من أغلى حزم موسم Winterfest، لكنه تقدير مبني على حزم أخرى لا '
+                           'سعر مسرّب. كما لا يُعرف بعد هل سيباع كل مظهر على حدة كما في معظم '
+                           'التعاونات، وغالبًا بنحو 1500 V-Bucks للزي الواحد. والنصيحة العملية '
+                           'بسيطة: لا تشترِ حزمة V-Bucks كبيرة قبل ظهور الأسعار الحقيقية في '
+                           'المتجر.'),
+                          ('h2', 'زعيم ساورون والخاتم الأوحد في 31 ديسمبر'),
+                          ('p',
+                           'يبدأ نصف اللعب من التعاون في 31 ديسمبر، حين يستطيع اللاعبون هزيمة زعيم '
+                           'ساورون وكسب الخاتم الأوحد. وقد أكدت Epic الزعيم والمكافأة وتاريخ '
+                           'البدء، لكن لا آليات اللعب. وتشير ملفات حدث مسرّبة نقلتها عدة منابر إلى '
+                           'أن كرة الديسكو العملاقة في حدث رأس السنة الذي يتكرر كل ساعة في '
+                           'Fortnite تتحول إلى عين ساورون، فتظلم السماء قبل أن يصل ساورون زعيمًا '
+                           'ويُسقط خاتمًا أوحد أسطوريًا. ويقول وصف HYPEX المستخرج من الملفات إن '
+                           'الخاتم يجعل حامله غير مرئي ويكشف الأعداء عبر الجدران لفريق الحامل، '
+                           'مقابل عقوبة في سرعة الحركة وضرر مستمر بينما تطارده العين. ولم يصبح أي '
+                           'من هذه التأثيرات رسميًا بعد، فتوقّع أن يُضبط العنصر النهائي لتحقيق '
+                           'التوازن.'),
+                          ('p',
+                           'وحتى من دون تفاصيل التسريبات، يسهل تقدير فكرة التصميم. فعنصر أسطوري '
+                           'قوي يساعدك على الاختباء والاستطلاع، بينما تعاقبك عين مراقبة على '
+                           'الاحتفاظ به طويلًا، هو بالضبط حلقة المخاطرة والمكافأة التي تجعل معارك '
+                           'نهاية اللعبة في Fortnite لا تُنسى. كما يناسب المادة الأصلية: فالخاتم '
+                           'ليس قوة مجانية أبدًا، بل يكلّف حامله شيئًا دائمًا. ولا ينبغي أن يحتاج '
+                           'اللاعبون إلى شراء مظهر للانضمام إلى حدث الزعيم، إذ جرت أحداث رأس السنة '
+                           'تقليديًا داخل مباريات عادية، لكن Epic لم تنشر الأنماط أو الجدول الدقيق '
+                           'بعد، فتابع تبويب الأخبار داخل اللعبة في 31 ديسمبر. وفي هذه الأثناء، '
+                           'إذا كنت تحب الهروب المتوتر والبحث عن الأشياء المخفية، جرّب '
+                           '{game:escape-room-mysteries|لعبة غرف الهروب المجانية} لدينا أو تصفح '
+                           'فئة {cat:arcade|ألعاب الأركيد}.'),
+                          ('h2', 'لماذا يهم هذا التعاون Fortnite وألعاب عام 2027؟'),
+                          ('p',
+                           'استضافت Fortnite أبطالًا خارقين وأنمي وموسيقيين وسائقي سباقات وأيقونات '
+                           'سينمائية، لكن سيد الخواتم ظل بعيد المنال لسنوات، جزئيًا لأن الترخيص '
+                           'معقد: فالإعلان ينسب الحقوق إلى Middle-earth Enterprises بترخيص من New '
+                           'Line Productions ويذكر الأفلام الثلاثة. ووصول غاندالف وأراغورن '
+                           'وليغولاس وغولوم وساورون في مجموعة واحدة، خلال Winterfest، مع حدث زعيم '
+                           'في رأس السنة، يبيّن مدى مركزية التعاونات المرخصة في ألعاب الخدمة '
+                           'المباشرة. فالمتجر يبيع الخيال، ومعركة الزعيم تمنح الجميع سببًا لتسجيل '
+                           'الدخول، والخاتم الأوحد يمنح صانعي البث قصة يقتطعونها. إنه نموذج '
+                           'الأعمال الضخمة الحديث في صورة مصغرة.'),
+                          ('p',
+                           'والتوقيت نفسه معبّر بالنسبة إلى الصناعة الأوسع. فالإعلان في يوم عيد '
+                           'الميلاد وفك الملفات في اليوم التالي وقتال ساورون في ليلة رأس السنة '
+                           'يحوّل أهدأ أسبوع في تقويم الألعاب إلى حدث من ثلاثة فصول. ولا تستطيع '
+                           'الاستوديوهات الصغيرة شراء الأرض الوسطى، لكنها تنسخ الإيقاع: كشف مفاجئ، '
+                           'وانتظار قصير، ثم لحظة لعب يستطيع الجميع مشاركتها. وهو الإيقاع نفسه '
+                           'وراء صعود ألعاب المتصفح وHTML5، حيث يمكن لعب لعبة مجانية جديدة أونلاين '
+                           'في ثوانٍ من دون تنزيل. ويمكنك متابعة المزيد من هذه الاتجاهات في '
+                           '{articles|مقالات الألعاب} لدينا، أو لعب '
+                           '{game:territory-io-arena|Territory.io Arena} وغيرها من '
+                           '{cat:strategy|ألعاب الاستراتيجية} هنا على GoPlayNova.'),
+                          ('h2', 'ماذا تفعل قبل وصول المظاهر والزعيم؟'),
+                          ('p',
+                           'أولًا، انتظر الأسعار الحقيقية في المتجر وقرر هل تريد الحزمة كلها أم '
+                           'بطلًا واحدًا؛ فمع أربعة أزياء ورفيق وسبع زخارف ظهر وأربعة فؤوس، لن '
+                           'يرتدي معظم اللاعبين إلا جزءًا صغيرًا من المجموعة. ثانيًا، تحقق مما '
+                           'يغادر المتجر عند التحديث نفسه، لأن دورات العطلات تزيل العناصر بسرعة. '
+                           'ثالثًا، خطط لجلسة فريق في 31 ديسمبر إذا أردت قتال ساورون معًا، فأحداث '
+                           'الزعماء أسهل عادة وأكثر مرحًا بكثير مع الأصدقاء، وتأثيرات الخاتم '
+                           'المسرّبة تبدو مصممة للعب الجماعي. وأخيرًا، احتفظ ببعض V-Bucks '
+                           'احتياطيًا: فما يزال في Winterfest أيام، ونادرًا ما تتوقف Epic عند '
+                           'تعاون كبير واحد.'),
+                          ('p',
+                           'سواء جئت من أجل غاندالف الأبيض، أو تبديل غطاء رأس أراغورن، أو رفيق '
+                           'غولوم يهمس عن ثمينه، أو مجرد فرصة حمل الخاتم الأوحد بينما تراقبك '
+                           'العين، يبدو هذا الحدث الأبرز في Fortnite خلال موسم عطلات 2026. وسنحدّث '
+                           'تغطيتنا عندما تؤكد Epic تاريخ المتجر والأسعار وتأثيرات الخاتم '
+                           'الحقيقية. وحتى ذلك الحين، يمكنك لعب أكثر من 120 لعبة مجانية أونلاين '
+                           'على GoPlayNova من دون تنزيل، منها ألعاب رماية ونجاة واستراتيجية وألغاز '
+                           'بخمس لغات، ثم العودة في 31 ديسمبر مستعدًا لمواجهة سيد الظلام.'),
+                          ('h2', 'أسئلة شائعة عن تعاون Fortnite مع سيد الخواتم'),
+                          ('p',
+                           'هل سيصل سيد الخواتم إلى Fortnite رسميًا؟ نعم. أعلنت Epic Games ذلك '
+                           'بإعلان في 25 ديسمبر 2026 وقالت إنه قادم إلى متجر Fortnite قريبًا، ثم '
+                           'أكدت معركة زعيم ساورون والخاتم الأوحد ابتداءً من 31 ديسمبر.'),
+                          ('p',
+                           'ما الشخصيات المشمولة؟ يُظهر الإعلان غاندالف وأراغورن وليغولاس وساورون '
+                           'وغولوم. وتدرج ملفات اللعبة الأربعة الأوائل أزياء وغولوم رفيقًا، مع '
+                           'غاندالف الأبيض نمطًا إضافيًا.'),
+                          ('p',
+                           'متى تصدر المظاهر وكم تكلف؟ لم تقل Epic إلا «قريبًا». ويشير المسرّبون '
+                           'إلى 27 ديسمبر في السابعة مساءً بتوقيت الشرق، لكن هذا التاريخ وكل '
+                           'الأسعار غير مؤكدة، فتحقق من متجر العناصر عند التحديث.'),
+                          ('p',
+                           'ماذا يفعل الخاتم الأوحد في Fortnite؟ لم تقل Epic بعد. وتزعم تقارير '
+                           'مستخرجة من الملفات أنه يمنح الاختفاء ورؤية الأعداء لفريقك، مقابل حركة '
+                           'أبطأ وضرر بينما تطاردك عين ساورون، لكن هذا غير رسمي.'),
+                          ('p',
+                           'هل أحتاج إلى شراء مظهر لقتال ساورون؟ على الأرجح لا. أكدت Epic الزعيم '
+                           'ومكافأة الخاتم الأوحد من 31 ديسمبر، وجرت أحداث رأس السنة الماضية داخل '
+                           'مباريات عادية، لكن الأنماط الدقيقة لم تُعلن بعد.')]},
+          'fr': {'title': 'Fortnite x Le Seigneur des Anneaux est officiel : Gandalf, Aragorn, '
+                          'Legolas, un boss Sauron et l’Anneau unique',
+                 'seo_title': 'Skins Fortnite Seigneur des Anneaux, boss Sauron et Anneau unique | '
+                              'Actualités jeux en ligne gratuits',
+                 'seo_desc': 'Fortnite x Le Seigneur des Anneaux est officiel : Epic a dévoilé '
+                             'Gandalf, Aragorn, Legolas, Gollum et Sauron le 25 décembre, confirmé '
+                             'un combat de boss Sauron et l’Anneau unique dès le 31 décembre, et '
+                             'les leakers visent une sortie en boutique le 27 décembre. Guide '
+                             'complet et jeux en ligne gratuits.',
+                 'excerpt': 'Epic Games a surpris les joueurs le jour de Noël avec une '
+                            'bande-annonce Fortnite x Le Seigneur des Anneaux montrant Gandalf, '
+                            'Aragorn, Legolas, Gollum et Sauron, puis a confirmé un combat contre '
+                            'le boss Sauron pour gagner l’Anneau unique dès le 31 décembre.',
+                 'body': [('p',
+                           'Le crossover Fortnite Le Seigneur des Anneaux est enfin officiel, et '
+                           'il est arrivé de la manière la plus Fortnite qui soit : en surprise de '
+                           'Noël. Le 25 décembre 2026, Epic Games a publié une bande-annonce de 46 '
+                           'secondes avec cette phrase : « Leur voyage les a menés ici. Le '
+                           'Seigneur des Anneaux arrive bientôt dans la boutique Fortnite. » '
+                           'Gandalf, Aragorn et Legolas se tiennent ensemble dans une forêt '
+                           'enneigée, Gollum tend la main vers un anneau lumineux, Peely la banane '
+                           'finit par le tenir, et un Sauron en armure lève une main enflammée '
+                           'sous l’Œil, au-dessus d’un volcan. Pour les fans de jeux en ligne '
+                           'gratuits et de crossovers battle royale, c’est l’une des plus grosses '
+                           'annonces des fêtes, car la Terre du Milieu était l’une des rares '
+                           'franchises géantes que Fortnite n’avait jamais touchées.'),
+                          ('h2', 'Ce qu’Epic Games a confirmé jusqu’ici'),
+                          ('p',
+                           'Il vaut la peine de séparer les faits confirmés des fuites, car cette '
+                           'histoire a avancé très vite pendant le week-end de Noël. Confirmé par '
+                           'Epic elle-même : la collaboration est réelle, elle arrive « bientôt » '
+                           'dans la boutique Fortnite, et certains objets optionnels seront '
+                           'payants, comme l’indique l’écran de fin de la bande-annonce. Les cinq '
+                           'personnages montrés sont Gandalf, Aragorn, Legolas, Sauron et Gollum. '
+                           'Puis, le 26 décembre, le compte officiel de Fortnite a ajouté la '
+                           'seconde moitié de l’événement : « Le Seigneur des Ténèbres attend. '
+                           'Battez le boss Sauron et gagnez l’Anneau unique. Dès le 31 décembre. » '
+                           'Ce seul message a transformé une sortie de cosmétiques en événement de '
+                           'gameplay, et c’est le détail que les joueurs attendent désormais.'),
+                          ('p',
+                           'Ce qu’Epic n’a pas confirmé compte tout autant. Il n’y a encore aucune '
+                           'date officielle de boutique, aucune liste de prix officielle et aucune '
+                           'explication officielle de ce que fait réellement l’Anneau unique en '
+                           'partie. Epic n’a pas non plus donné d’heure de début, de mode ou '
+                           'd’emplacement sur la carte pour le boss Sauron. Tout le reste vient '
+                           'pour l’instant des fichiers du jeu extraits et de leakers connus comme '
+                           'FireMonkey, ShiinaBR et HYPEX, dont les informations sont souvent '
+                           'fiables mais ne valent pas une page de boutique officielle. Considérez '
+                           'donc les dates et prix ci-dessous comme des attentes rapportées, pas '
+                           'des promesses.'),
+                          ('h2', 'Les skins : quatre tenues et un compagnon Gollum'),
+                          ('p',
+                           'Selon les fichiers du jeu déchiffrés le matin du 26 décembre, Aragorn, '
+                           'Gandalf le Gris, Legolas et Sauron sont des tenues complètes de rareté '
+                           'épique, tandis que Gollum est un compagnon, une petite créature qui '
+                           'vous suit au lieu d’un skin jouable. Gandalf semble avoir trois styles '
+                           ': Gandalf le Gris, la même tenue sans chapeau, et Gandalf le Blanc, '
+                           'avec des variantes blanches assorties pour sa cape et sa pioche '
+                           'Glamdring et Bâton. La cape d’Aragorn peut se porter capuche relevée '
+                           'ou baissée, et celle de Legolas offre la même option, un joli détail '
+                           'pour alterner entre le rôdeur et le roi d’une partie à l’autre.'),
+                          ('p',
+                           'La liste d’objets rapportée compte environ 19 objets de pack, ou 21 '
+                           'objets nommés si l’on ajoute l’émoticône Anneau unique et l’écran de '
+                           'chargement des Feux du Mordor. Les accessoires de dos présents dans '
+                           'les fichiers sont l’Étoile du soir, la cape d’Aragorn, les feux '
+                           'd’artifice de Gandalf, la cape de Gandalf, l’Œil de Sauron, la cape de '
+                           'Legolas et le carquois de Legolas. Les pioches sont Andúril, Glamdring '
+                           'et Bâton, la masse de Sauron et les couteaux elfiques. Il y a deux '
+                           'emotes, « Vous ne passerez pas ! » et Œil de Sauron, plus le planeur '
+                           'Gwaihir le Seigneur des Vents, l’emote « Mon précieuxss » de Gollum et '
+                           'un écran de chargement illustré. Si vous aimez viser à l’arc comme '
+                           'Legolas en attendant, notre {game:nova-archery-masters|jeu de tir à '
+                           'l’arc gratuit en ligne} est un bon échauffement, et '
+                           '{game:monster-survivors|Monster Survivors} procure la même sensation '
+                           'de survie face aux hordes qu’un combat de boss.'),
+                          ('h2',
+                           'Quand les skins du Seigneur des Anneaux arrivent-ils en boutique ?'),
+                          ('p',
+                           'Les leakers FireMonkey et ShiinaBR visent tous deux la '
+                           'réinitialisation de la boutique le dimanche 27 décembre à 19 h, heure '
+                           'de l’Est des États-Unis, soit 16 h sur la côte Pacifique et minuit au '
+                           'Royaume-Uni au début du lundi. Ils avaient correctement prévu l’ajout '
+                           'des objets aux fichiers du jeu le matin du 26 décembre, ce qui '
+                           'renforce leur crédibilité, mais le seul mot officiel d’Epic reste « '
+                           'bientôt ». Les joueurs qui lisent ceci le 27 décembre devraient donc '
+                           'vérifier la boutique lors de la rotation du soir plutôt que de '
+                           'supposer que les skins sont déjà en ligne, et ceux des autres fuseaux '
+                           'horaires convertir l’heure avec soin avant de régler un réveil.'),
+                          ('p',
+                           'Les prix sont la plus grande inconnue. Aucun prix en V-Bucks n’a fuité '
+                           'ni été annoncé. À titre de contexte seulement, les récents gros packs '
+                           'Fortnite avec trois ou quatre skins et un compagnon coûtaient environ '
+                           'entre 3 200 et 4 000 V-Bucks, et cet ensemble contiendrait plus de '
+                           'tenues et d’objets que ceux-là. Le pack complet pourrait donc être '
+                           'l’un des plus chers de la saison Winterfest, mais c’est une estimation '
+                           'fondée sur d’autres packs, pas un prix divulgué. On ignore aussi si '
+                           'chaque skin sera vendu séparément, comme dans la plupart des '
+                           'collaborations, souvent autour de 1 500 V-Bucks par tenue. Le conseil '
+                           'sensé est simple : n’achetez pas un gros pack de V-Bucks avant de voir '
+                           'les vrais prix en boutique.'),
+                          ('h2', 'Le boss Sauron et l’Anneau unique le 31 décembre'),
+                          ('p',
+                           'La moitié gameplay du crossover commence le 31 décembre, lorsque les '
+                           'joueurs pourront battre le boss Sauron et gagner l’Anneau unique. Epic '
+                           'a confirmé le boss, la récompense et la date de début, mais pas les '
+                           'mécaniques. Des fichiers d’événement divulgués et rapportés par '
+                           'plusieurs médias suggèrent que la boule disco géante de l’événement du '
+                           'Nouvel An, qui se répète chaque heure dans Fortnite, se transforme en '
+                           'Œil de Sauron, assombrissant le ciel avant l’arrivée de Sauron en '
+                           'boss, qui lâche un Anneau unique légendaire. La description extraite '
+                           'par HYPEX affirme que l’Anneau rend son porteur invisible et révèle '
+                           'les ennemis à travers les murs à son escouade, en échange d’un malus '
+                           'de déplacement et de dégâts continus pendant que l’Œil vous traque. '
+                           'Aucun de ces effets n’est encore officiel, attendez-vous donc à un '
+                           'objet final ajusté pour l’équilibre.'),
+                          ('p',
+                           'Même sans les détails des fuites, l’idée de design est facile à '
+                           'apprécier. Un objet mythique puissant qui aide à se cacher et à '
+                           'repérer, pendant qu’un Œil qui observe vous punit de le garder trop '
+                           'longtemps, c’est exactement la boucle risque-récompense qui rend les '
+                           'fins de partie de Fortnite mémorables. Elle colle aussi à l’œuvre '
+                           'd’origine : l’Anneau n’est jamais un pouvoir gratuit, il coûte '
+                           'toujours quelque chose à son porteur. Les joueurs ne devraient pas '
+                           'avoir besoin d’acheter un skin pour rejoindre l’événement de boss, car '
+                           'les événements du Nouvel An se déroulaient traditionnellement dans des '
+                           'parties normales, mais Epic n’a pas encore publié les modes ni le '
+                           'calendrier exacts, alors surveillez l’onglet d’actualités en jeu le 31 '
+                           'décembre. En attendant, si vous aimez les évasions tendues et la '
+                           'recherche d’objets cachés, essayez notre '
+                           '{game:escape-room-mysteries|jeu d’escape room gratuit} ou parcourez la '
+                           'catégorie {cat:arcade|jeux d’arcade}.'),
+                          ('h2',
+                           'Pourquoi ce crossover compte pour Fortnite et pour les jeux en 2027'),
+                          ('p',
+                           'Fortnite a accueilli des super-héros, des anime, des musiciens, des '
+                           'pilotes de course et des icônes du cinéma, mais Le Seigneur des '
+                           'Anneaux restait hors de portée depuis des années, en partie parce que '
+                           'les droits sont complexes : la bande-annonce crédite Middle-earth '
+                           'Enterprises sous licence de New Line Productions et nomme les trois '
+                           'films. Réunir Gandalf, Aragorn, Legolas, Gollum et Sauron en une seule '
+                           'sortie, pendant Winterfest, avec un événement de boss du Nouvel An, '
+                           'montre à quel point les crossovers sous licence sont devenus centraux '
+                           'dans les jeux en service continu. La boutique vend le fantasme, le '
+                           'combat de boss donne à tout le monde une raison de se connecter, et '
+                           'l’Anneau unique offre aux streameurs une histoire à clipper. C’est le '
+                           'modèle moderne du blockbuster en miniature.'),
+                          ('p',
+                           'Pour l’industrie au sens large, le calendrier est aussi parlant. '
+                           'Annoncer le jour de Noël, déchiffrer les fichiers le lendemain et '
+                           'combattre Sauron le soir du Nouvel An transforme la semaine la plus '
+                           'calme du calendrier des jeux en événement en trois actes. Les petits '
+                           'studios ne peuvent pas acheter la Terre du Milieu, mais ils copient le '
+                           'rythme : une révélation surprise, une courte attente, puis un moment '
+                           'jouable que tout le monde peut partager. C’est le même rythme derrière '
+                           'l’essor des jeux navigateur et HTML5, où un nouveau jeu gratuit en '
+                           'ligne se joue en quelques secondes sans téléchargement. Suivez '
+                           'davantage ces tendances dans nos {articles|articles sur les jeux}, ou '
+                           'jouez à {game:territory-io-arena|Territory.io Arena} et à d’autres '
+                           '{cat:strategy|jeux de stratégie} ici même sur GoPlayNova.'),
+                          ('h2', 'Que faire avant l’arrivée des skins et du boss ?'),
+                          ('p',
+                           'D’abord, attendez les vrais prix en boutique et décidez si vous voulez '
+                           'tout le pack ou un seul héros ; avec quatre tenues, un compagnon, sept '
+                           'accessoires de dos et quatre pioches, la plupart des joueurs ne '
+                           'porteront qu’une fraction de l’ensemble. Ensuite, vérifiez ce qui '
+                           'quitte la boutique lors de la même rotation, car les rotations des '
+                           'fêtes retirent vite les objets. Troisièmement, prévoyez une session '
+                           'd’escouade le 31 décembre si vous voulez combattre Sauron ensemble, '
+                           'car les événements de boss sont généralement plus faciles et bien plus '
+                           'drôles entre amis, et les effets divulgués de l’Anneau semblent pensés '
+                           'pour le jeu d’équipe. Enfin, gardez quelques V-Bucks en réserve : '
+                           'Winterfest dure encore plusieurs jours, et Epic s’arrête rarement à '
+                           'une seule grosse collaboration.'),
+                          ('p',
+                           'Que vous soyez là pour Gandalf le Blanc, la capuche réglable '
+                           'd’Aragorn, un compagnon Gollum murmurant à propos de son précieux, ou '
+                           'simplement la chance de tenir l’Anneau unique pendant que l’Œil '
+                           'observe, cet événement s’annonce comme le moment Fortnite marquant des '
+                           'fêtes 2026. Nous mettrons notre couverture à jour quand Epic '
+                           'confirmera la date de boutique, les prix et les vrais effets de '
+                           'l’Anneau. D’ici là, jouez à plus de 120 jeux en ligne gratuits sur '
+                           'GoPlayNova sans téléchargement, dont des jeux de tir à l’arc, de '
+                           'survie, de stratégie et de réflexion en cinq langues, puis revenez le '
+                           '31 décembre prêt à affronter le Seigneur des Ténèbres.'),
+                          ('h2', 'Questions fréquentes sur Fortnite x Le Seigneur des Anneaux'),
+                          ('p',
+                           'Le Seigneur des Anneaux arrive-t-il officiellement dans Fortnite ? '
+                           'Oui. Epic Games l’a annoncé avec une bande-annonce le 25 décembre 2026 '
+                           'et a dit qu’il arrivait bientôt dans la boutique Fortnite, puis a '
+                           'confirmé un combat de boss Sauron et l’Anneau unique dès le 31 '
+                           'décembre.'),
+                          ('p',
+                           'Quels personnages sont inclus ? La bande-annonce montre Gandalf, '
+                           'Aragorn, Legolas, Sauron et Gollum. Les fichiers du jeu listent les '
+                           'quatre premiers comme tenues et Gollum comme compagnon, avec Gandalf '
+                           'le Blanc en style supplémentaire.'),
+                          ('p',
+                           'Quand les skins sortent-ils et combien coûtent-ils ? Epic a seulement '
+                           'dit « bientôt ». Les leakers visent le 27 décembre à 19 h, heure de '
+                           'l’Est, mais cette date et tous les prix restent non confirmés, alors '
+                           'vérifiez la boutique lors de la rotation.'),
+                          ('p',
+                           'Que fait l’Anneau unique dans Fortnite ? Epic ne l’a pas dit. Des '
+                           'rapports extraits des fichiers parlent d’invisibilité et de vision des '
+                           'ennemis pour votre escouade, équilibrées par un déplacement plus lent '
+                           'et des dégâts pendant que l’Œil de Sauron vous traque, mais ce n’est '
+                           'pas officiel.'),
+                          ('p',
+                           'Faut-il acheter un skin pour combattre Sauron ? Probablement pas. Epic '
+                           'a confirmé le boss et la récompense de l’Anneau unique dès le 31 '
+                           'décembre, et les événements du Nouvel An passés se déroulaient dans '
+                           'des parties normales, mais les modes exacts restent à annoncer.')]},
+          'es': {'title': 'Fortnite x El Señor de los Anillos es oficial: Gandalf, Aragorn, '
+                          'Legolas, un jefe Sauron y el Anillo Único',
+                 'seo_title': 'Skins de Fortnite El Señor de los Anillos, jefe Sauron y Anillo '
+                              'Único | Noticias de juegos gratis online',
+                 'seo_desc': 'Fortnite x El Señor de los Anillos es oficial: Epic reveló a '
+                             'Gandalf, Aragorn, Legolas, Gollum y Sauron el 25 de diciembre, '
+                             'confirmó una pelea contra el jefe Sauron y el Anillo Único desde el '
+                             '31 de diciembre, y las filtraciones apuntan a la tienda el 27 de '
+                             'diciembre. Guía completa y juegos gratis online.',
+                 'excerpt': 'Epic Games sorprendió a los jugadores el día de Navidad con un '
+                            'tráiler de Fortnite x El Señor de los Anillos con Gandalf, Aragorn, '
+                            'Legolas, Gollum y Sauron, y después confirmó una pelea contra el jefe '
+                            'Sauron para ganar el Anillo Único desde el 31 de diciembre.',
+                 'body': [('p',
+                           'El crossover de Fortnite con El Señor de los Anillos por fin es '
+                           'oficial, y llegó de la forma más Fortnite posible: como sorpresa de '
+                           'Navidad. El 25 de diciembre de 2026, Epic Games publicó un tráiler de '
+                           '46 segundos con la frase: «Su viaje los ha traído hasta aquí. El Señor '
+                           'de los Anillos llega pronto a la tienda de Fortnite». Gandalf, Aragorn '
+                           'y Legolas están juntos en un bosque nevado, Gollum se estira hacia un '
+                           'anillo brillante, Peely el plátano acaba sosteniéndolo y un Sauron con '
+                           'armadura levanta una mano en llamas bajo el Ojo, sobre un volcán. Para '
+                           'los fans de los juegos gratis online y de los crossovers battle '
+                           'royale, es uno de los anuncios más grandes de las fiestas, porque la '
+                           'Tierra Media era una de las pocas franquicias gigantes que Fortnite '
+                           'nunca había tocado.'),
+                          ('h2', 'Lo que Epic Games ha confirmado hasta ahora'),
+                          ('p',
+                           'Conviene separar los hechos confirmados de las filtraciones, porque '
+                           'esta historia avanzó muy rápido durante el fin de semana de Navidad. '
+                           'Confirmado por la propia Epic: la colaboración es real, llega «pronto» '
+                           'a la tienda de Fortnite y algunos objetos opcionales requerirán '
+                           'compra, como indica la pantalla final del tráiler. Los cinco '
+                           'personajes que se ven son Gandalf, Aragorn, Legolas, Sauron y Gollum. '
+                           'Después, el 26 de diciembre, la cuenta oficial de Fortnite añadió la '
+                           'segunda mitad del evento: «El Señor Oscuro espera. Derrota al jefe '
+                           'Sauron y gana el Anillo Único. Desde el 31 de diciembre». Ese único '
+                           'mensaje convirtió una salida de cosméticos en un evento jugable, y es '
+                           'el detalle que los jugadores ahora esperan con cuenta atrás.'),
+                          ('p',
+                           'Lo que Epic no ha confirmado importa igual. Todavía no hay fecha '
+                           'oficial de tienda, ni lista oficial de precios, ni explicación oficial '
+                           'de qué hace realmente el Anillo Único en una partida. Epic tampoco dio '
+                           'hora de inicio, modo ni ubicación en el mapa para el jefe Sauron. Todo '
+                           'lo demás procede por ahora de archivos del juego extraídos y de '
+                           'filtradores conocidos como FireMonkey, ShiinaBR y HYPEX, cuya '
+                           'información suele ser fiable pero no equivale a una página oficial de '
+                           'la tienda. Trata, por tanto, las fechas y precios siguientes como '
+                           'expectativas reportadas, no como promesas.'),
+                          ('h2', 'Las skins: cuatro trajes y un compañero Gollum'),
+                          ('p',
+                           'Según los archivos del juego descifrados la mañana del 26 de '
+                           'diciembre, Aragorn, Gandalf el Gris, Legolas y Sauron son trajes '
+                           'completos de rareza épica, mientras que Gollum es un compañero, una '
+                           'criatura pequeña que te sigue en lugar de una skin jugable. Gandalf '
+                           'parece tener tres estilos: Gandalf el Gris, el mismo traje sin '
+                           'sombrero y Gandalf el Blanco, con variantes blancas a juego para su '
+                           'capa y su pico Glamdring y Bastón. La capa de Aragorn puede llevarse '
+                           'con la capucha subida o bajada, y la de Legolas ofrece la misma '
+                           'opción, un detalle bonito para alternar entre el montaraz y el rey de '
+                           'una partida a otra.'),
+                          ('p',
+                           'La lista de objetos reportada suma unos 19 objetos de paquete, o 21 '
+                           'objetos con nombre si añades el emoticono del Anillo Único y la '
+                           'pantalla de carga de los Fuegos de Mordor. Los accesorios de espalda '
+                           'en los archivos son la Estrella Vespertina, la capa de Aragorn, los '
+                           'fuegos artificiales de Gandalf, la capa de Gandalf, el Ojo de Sauron, '
+                           'la capa de Legolas y el carcaj de Legolas. Los picos son Andúril, '
+                           'Glamdring y Bastón, la maza de Sauron y los cuchillos élficos. Hay dos '
+                           'gestos, «¡No puedes pasar!» y Ojo de Sauron, además del ala delta '
+                           'Gwaihir el Señor de los Vientos, el gesto «Mi tesoross» de Gollum y '
+                           'una pantalla de carga con arte nuevo. Si te gusta apuntar con arco '
+                           'como Legolas mientras esperas, nuestro '
+                           '{game:nova-archery-masters|juego de tiro con arco gratis online} es un '
+                           'buen calentamiento, y {game:monster-survivors|Monster Survivors} da la '
+                           'misma sensación de sobrevivir a hordas que una pelea contra un jefe.'),
+                          ('h2',
+                           '¿Cuándo llegan las skins de El Señor de los Anillos a la tienda?'),
+                          ('p',
+                           'Los filtradores FireMonkey y ShiinaBR apuntan ambos al reinicio de la '
+                           'tienda de objetos el domingo 27 de diciembre a las 19:00, hora del '
+                           'este de Estados Unidos, es decir, las 16:00 en la costa del Pacífico y '
+                           'medianoche en el Reino Unido al empezar el lunes. Acertaron al '
+                           'predecir que los objetos se añadirían a los archivos del juego la '
+                           'mañana del 26 de diciembre, lo que refuerza su credibilidad, pero la '
+                           'única palabra oficial de Epic sigue siendo «pronto». Eso significa que '
+                           'quien lea esto el 27 de diciembre debería revisar la tienda en la '
+                           'rotación de la tarde en lugar de suponer que las skins ya están '
+                           'disponibles, y que los jugadores de otras zonas horarias conviertan la '
+                           'hora con cuidado antes de poner una alarma.'),
+                          ('p',
+                           'Los precios son la mayor incógnita. No se ha filtrado ni anunciado '
+                           'ningún precio en paVos. Solo como contexto, los paquetes grandes '
+                           'recientes de Fortnite con tres o cuatro skins y un compañero costaron '
+                           'aproximadamente entre 3.200 y 4.000 paVos, y este conjunto contendría '
+                           'más trajes y más objetos que aquellos. Eso sugiere que el paquete '
+                           'completo podría ser uno de los más caros de la temporada Winterfest, '
+                           'pero es una estimación basada en otros paquetes, no un precio '
+                           'filtrado. Tampoco se sabe si cada skin se venderá por separado, como '
+                           'en la mayoría de colaboraciones, a menudo por unos 1.500 paVos por '
+                           'traje. El consejo sensato es simple: no compres un paquete grande de '
+                           'paVos hasta ver los precios reales en la tienda.'),
+                          ('h2', 'El jefe Sauron y el Anillo Único el 31 de diciembre'),
+                          ('p',
+                           'La mitad jugable del crossover empieza el 31 de diciembre, cuando los '
+                           'jugadores podrán derrotar al jefe Sauron y ganar el Anillo Único. Epic '
+                           'confirmó el jefe, la recompensa y la fecha de inicio, pero no las '
+                           'mecánicas. Archivos de evento filtrados y reportados por varios medios '
+                           'sugieren que la bola de discoteca gigante del evento de Año Nuevo, que '
+                           'se repite cada hora en Fortnite, se transforma en el Ojo de Sauron, '
+                           'oscureciendo el cielo antes de que Sauron llegue como jefe y suelte un '
+                           'Anillo Único legendario. La descripción extraída por HYPEX dice que el '
+                           'Anillo vuelve invisible a quien lo lleva y revela enemigos a través de '
+                           'las paredes a su escuadrón, a cambio de una penalización de movimiento '
+                           'y daño continuo mientras el Ojo te caza. Ninguno de esos efectos es '
+                           'oficial todavía, así que espera un objeto final ajustado para el '
+                           'equilibrio.'),
+                          ('p',
+                           'Incluso sin los detalles filtrados, la idea de diseño se aprecia '
+                           'fácilmente. Un objeto mítico poderoso que ayuda a esconderse y '
+                           'explorar, mientras un Ojo vigilante te castiga por guardarlo demasiado '
+                           'tiempo, es exactamente el ciclo de riesgo y recompensa que hace '
+                           'memorables los finales de partida en Fortnite. También encaja con la '
+                           'obra original: el Anillo nunca es un poder gratuito, siempre le cuesta '
+                           'algo a quien lo lleva. Los jugadores no deberían necesitar comprar una '
+                           'skin para unirse al evento del jefe, ya que los eventos de Año Nuevo '
+                           'tradicionalmente ocurrían dentro de partidas normales, pero Epic aún '
+                           'no ha publicado los modos ni el horario exactos, así que vigila la '
+                           'pestaña de noticias del juego el 31 de diciembre. Mientras tanto, si '
+                           'te gustan las huidas tensas y buscar objetos ocultos, prueba nuestro '
+                           '{game:escape-room-mysteries|juego de escape room gratis} o explora la '
+                           'categoría de {cat:arcade|juegos arcade}.'),
+                          ('h2',
+                           'Por qué este crossover importa para Fortnite y para los juegos en '
+                           '2027'),
+                          ('p',
+                           'Fortnite ha recibido superhéroes, anime, músicos, pilotos de carreras '
+                           'e iconos del cine, pero El Señor de los Anillos permaneció fuera de '
+                           'alcance durante años, en parte porque los derechos son complejos: el '
+                           'tráiler acredita a Middle-earth Enterprises bajo licencia de New Line '
+                           'Productions y nombra las tres películas. Reunir a Gandalf, Aragorn, '
+                           'Legolas, Gollum y Sauron en una sola salida, durante Winterfest, con '
+                           'un evento de jefe de Año Nuevo, muestra hasta qué punto los crossovers '
+                           'con licencia se han vuelto centrales en los juegos de servicio en '
+                           'vivo. La tienda vende la fantasía, la pelea contra el jefe da a todos '
+                           'un motivo para conectarse y el Anillo Único ofrece a los streamers una '
+                           'historia que recortar. Es el modelo moderno del éxito de taquilla en '
+                           'miniatura.'),
+                          ('p',
+                           'Para la industria en general, el calendario también dice mucho. '
+                           'Anunciar el día de Navidad, descifrar los archivos al día siguiente y '
+                           'luchar contra Sauron en Nochevieja convierte la semana más tranquila '
+                           'del calendario de juegos en un evento en tres actos. Los estudios '
+                           'pequeños no pueden comprar la Tierra Media, pero copian el ritmo: una '
+                           'revelación sorpresa, una espera corta y después un momento jugable que '
+                           'todos pueden compartir. Es el mismo ritmo detrás del auge de los '
+                           'juegos de navegador y HTML5, donde un juego gratis online nuevo se '
+                           'juega en segundos sin descarga. Sigue más tendencias en nuestros '
+                           '{articles|artículos de juegos}, o juega a '
+                           '{game:territory-io-arena|Territory.io Arena} y otros '
+                           '{cat:strategy|juegos de estrategia} aquí en GoPlayNova.'),
+                          ('h2', 'Qué hacer antes de que lleguen las skins y el jefe'),
+                          ('p',
+                           'Primero, espera los precios reales en la tienda y decide si quieres '
+                           'todo el paquete o un solo héroe; con cuatro trajes, un compañero, '
+                           'siete accesorios de espalda y cuatro picos, la mayoría de jugadores '
+                           'solo llevará una fracción del conjunto. Segundo, revisa qué sale de la '
+                           'tienda en la misma rotación, porque las rotaciones navideñas retiran '
+                           'objetos rápido. Tercero, planea una sesión en escuadrón el 31 de '
+                           'diciembre si quieres luchar contra Sauron en grupo, porque los eventos '
+                           'de jefe suelen ser más fáciles y mucho más divertidos con amigos, y '
+                           'los efectos filtrados del Anillo parecen pensados para el juego en '
+                           'equipo. Por último, guarda algunos paVos de reserva: a Winterfest aún '
+                           'le quedan días, y Epic rara vez se detiene en una sola gran '
+                           'colaboración.'),
+                          ('p',
+                           'Tanto si vienes por Gandalf el Blanco, por la capucha ajustable de '
+                           'Aragorn, por un compañero Gollum susurrando sobre su tesoro o '
+                           'simplemente por la oportunidad de sostener el Anillo Único mientras el '
+                           'Ojo vigila, este apunta a ser el evento definitorio de Fortnite en las '
+                           'fiestas de 2026. Actualizaremos nuestra cobertura cuando Epic confirme '
+                           'la fecha de la tienda, los precios y los efectos reales del Anillo. '
+                           'Hasta entonces, juega a más de 120 juegos gratis online en GoPlayNova '
+                           'sin descarga, incluidos juegos de tiro con arco, supervivencia, '
+                           'estrategia y puzles en cinco idiomas, y vuelve el 31 de diciembre '
+                           'listo para enfrentarte al Señor Oscuro.'),
+                          ('h2', 'Preguntas frecuentes sobre Fortnite x El Señor de los Anillos'),
+                          ('p',
+                           '¿El Señor de los Anillos llega oficialmente a Fortnite? Sí. Epic Games '
+                           'lo anunció con un tráiler el 25 de diciembre de 2026 y dijo que llega '
+                           'pronto a la tienda de Fortnite, y después confirmó una pelea contra el '
+                           'jefe Sauron y el Anillo Único desde el 31 de diciembre.'),
+                          ('p',
+                           '¿Qué personajes se incluyen? El tráiler muestra a Gandalf, Aragorn, '
+                           'Legolas, Sauron y Gollum. Los archivos del juego listan a los cuatro '
+                           'primeros como trajes y a Gollum como compañero, con Gandalf el Blanco '
+                           'como estilo extra.'),
+                          ('p',
+                           '¿Cuándo salen las skins y cuánto cuestan? Epic solo ha dicho «pronto». '
+                           'Las filtraciones apuntan al 27 de diciembre a las 19:00, hora del '
+                           'este, pero esa fecha y todos los precios siguen sin confirmar, así que '
+                           'revisa la tienda en la rotación.'),
+                          ('p',
+                           '¿Qué hace el Anillo Único en Fortnite? Epic no lo ha dicho. Informes '
+                           'extraídos de los archivos hablan de invisibilidad y visión de enemigos '
+                           'para tu escuadrón, equilibradas con movimiento más lento y daño '
+                           'mientras el Ojo de Sauron te caza, pero no es oficial.'),
+                          ('p',
+                           '¿Necesito comprar una skin para luchar contra Sauron? Probablemente '
+                           'no. Epic confirmó el jefe y la recompensa del Anillo Único desde el 31 '
+                           'de diciembre, y los eventos de Año Nuevo anteriores ocurrían en '
+                           'partidas normales, pero los modos exactos aún están por anunciar.')]},
+          'pt': {'title': 'Fortnite x O Senhor dos Anéis é oficial: Gandalf, Aragorn, Legolas, um '
+                          'chefe Sauron e o Um Anel',
+                 'seo_title': 'Skins Fortnite O Senhor dos Anéis, chefe Sauron e Um Anel | '
+                              'Notícias de jogos grátis online',
+                 'seo_desc': 'Fortnite x O Senhor dos Anéis é oficial: a Epic revelou Gandalf, '
+                             'Aragorn, Legolas, Gollum e Sauron a 25 de dezembro, confirmou uma '
+                             'luta contra o chefe Sauron e o Um Anel a partir de 31 de dezembro, e '
+                             'as fugas apontam para a loja a 27 de dezembro. Guia completo e jogos '
+                             'grátis online.',
+                 'excerpt': 'A Epic Games surpreendeu os jogadores no dia de Natal com um trailer '
+                            'de Fortnite x O Senhor dos Anéis com Gandalf, Aragorn, Legolas, '
+                            'Gollum e Sauron, e depois confirmou uma luta contra o chefe Sauron '
+                            'para ganhar o Um Anel a partir de 31 de dezembro.',
+                 'body': [('p',
+                           'O crossover de Fortnite com O Senhor dos Anéis é finalmente oficial, e '
+                           'chegou da forma mais Fortnite possível: como surpresa de Natal. A 25 '
+                           'de dezembro de 2026, a Epic Games publicou um trailer de 46 segundos '
+                           'com a frase: «A viagem deles trouxe-os até aqui. O Senhor dos Anéis '
+                           'chega em breve à loja do Fortnite.» Gandalf, Aragorn e Legolas estão '
+                           'juntos numa floresta nevada, Gollum estende a mão para um anel '
+                           'brilhante, Peely, a banana, acaba a segurá-lo, e um Sauron de armadura '
+                           'levanta uma mão em chamas sob o Olho, acima de um vulcão. Para os fãs '
+                           'de jogos grátis online e de crossovers battle royale, é um dos maiores '
+                           'anúncios da época festiva, porque a Terra Média era uma das poucas '
+                           'franquias gigantes em que o Fortnite nunca tinha tocado.'),
+                          ('h2', 'O que a Epic Games confirmou até agora'),
+                          ('p',
+                           'Vale a pena separar os factos confirmados das fugas, porque esta '
+                           'história avançou muito depressa durante o fim de semana de Natal. '
+                           'Confirmado pela própria Epic: a colaboração é real, chega «em breve» à '
+                           'loja do Fortnite e alguns itens opcionais vão exigir compra, como '
+                           'indica o ecrã final do trailer. As cinco personagens mostradas são '
+                           'Gandalf, Aragorn, Legolas, Sauron e Gollum. Depois, a 26 de dezembro, '
+                           'a conta oficial do Fortnite acrescentou a segunda metade do evento: «O '
+                           'Senhor das Trevas aguarda. Derrota o chefe Sauron e ganha o Um Anel. A '
+                           'partir de 31 de dezembro.» Essa única publicação transformou um '
+                           'lançamento de cosméticos num evento jogável, e é o detalhe que os '
+                           'jogadores agora aguardam em contagem decrescente.'),
+                          ('p',
+                           'O que a Epic não confirmou importa igualmente. Ainda não há data '
+                           'oficial de loja, nem lista oficial de preços, nem explicação oficial '
+                           'do que o Um Anel faz realmente numa partida. A Epic também não deu '
+                           'hora de início, modo nem localização no mapa para o chefe Sauron. Tudo '
+                           'o resto vem, por agora, de ficheiros do jogo extraídos e de leakers '
+                           'conhecidos como FireMonkey, ShiinaBR e HYPEX, cuja informação costuma '
+                           'ser fiável mas não equivale a uma página oficial da loja. Trata, '
+                           'portanto, as datas e preços seguintes como expectativas relatadas, não '
+                           'como promessas.'),
+                          ('h2', 'As skins: quatro trajes e um companheiro Gollum'),
+                          ('p',
+                           'Segundo os ficheiros do jogo decifrados na manhã de 26 de dezembro, '
+                           'Aragorn, Gandalf, o Cinzento, Legolas e Sauron são trajes completos de '
+                           'raridade épica, enquanto Gollum é um companheiro, uma criatura pequena '
+                           'que te segue em vez de uma skin jogável. Gandalf parece ter três '
+                           'estilos: Gandalf, o Cinzento, o mesmo traje sem chapéu, e Gandalf, o '
+                           'Branco, com variantes brancas a combinar para a capa e para a picareta '
+                           'Glamdring e Cajado. A capa de Aragorn pode usar-se com o capuz '
+                           'levantado ou baixado, e a de Legolas oferece a mesma opção, um detalhe '
+                           'bonito para alternar entre o guardião e o rei de partida para '
+                           'partida.'),
+                          ('p',
+                           'A lista de itens relatada soma cerca de 19 itens de pacote, ou 21 '
+                           'itens com nome se juntares o emoticon do Um Anel e o ecrã de '
+                           'carregamento das Chamas de Mordor. Os acessórios de costas nos '
+                           'ficheiros são a Estrela Vespertina, a capa de Aragorn, os fogos de '
+                           'artifício de Gandalf, a capa de Gandalf, o Olho de Sauron, a capa de '
+                           'Legolas e a aljava de Legolas. As picaretas são Andúril, Glamdring e '
+                           'Cajado, a maça de Sauron e as facas élficas. Há dois emotes, «Não '
+                           'passarás!» e Olho de Sauron, além da asa-delta Gwaihir, o Senhor dos '
+                           'Ventos, o emote «O meu preciosss» de Gollum e um ecrã de carregamento '
+                           'com arte nova. Se gostas de apontar com arco como Legolas enquanto '
+                           'esperas, o nosso {game:nova-archery-masters|jogo de tiro com arco '
+                           'grátis online} é um bom aquecimento, e {game:monster-survivors|Monster '
+                           'Survivors} dá a mesma sensação de sobreviver a hordas que uma luta '
+                           'contra um chefe.'),
+                          ('h2', 'Quando chegam as skins de O Senhor dos Anéis à loja?'),
+                          ('p',
+                           'Os leakers FireMonkey e ShiinaBR apontam ambos para a reposição da '
+                           'loja de itens no domingo, 27 de dezembro, às 19h00, hora do leste dos '
+                           'Estados Unidos, ou seja, 16h00 na costa do Pacífico e meia-noite no '
+                           'Reino Unido no início de segunda-feira. Acertaram ao prever que os '
+                           'itens seriam adicionados aos ficheiros do jogo na manhã de 26 de '
+                           'dezembro, o que reforça a credibilidade deles, mas a única palavra '
+                           'oficial da Epic continua a ser «em breve». Isso significa que quem ler '
+                           'isto a 27 de dezembro deve verificar a loja na rotação da tarde em vez '
+                           'de supor que as skins já estão disponíveis, e que os jogadores de '
+                           'outros fusos horários devem converter a hora com cuidado antes de '
+                           'definir um alarme.'),
+                          ('p',
+                           'Os preços são a maior incógnita. Não vazou nem foi anunciado nenhum '
+                           'preço em V-Bucks. Só como contexto, os pacotes grandes recentes do '
+                           'Fortnite com três ou quatro skins e um companheiro custaram '
+                           'aproximadamente entre 3.200 e 4.000 V-Bucks, e este conjunto conteria '
+                           'mais trajes e mais itens do que esses. Isso sugere que o pacote '
+                           'completo pode ser um dos mais caros da época Winterfest, mas é uma '
+                           'estimativa baseada noutros pacotes, não um preço vazado. Também não se '
+                           'sabe se cada skin será vendida separadamente, como na maioria das '
+                           'colaborações, muitas vezes por cerca de 1.500 V-Bucks por traje. O '
+                           'conselho sensato é simples: não compres um pacote grande de V-Bucks '
+                           'antes de veres os preços reais na loja.'),
+                          ('h2', 'O chefe Sauron e o Um Anel a 31 de dezembro'),
+                          ('p',
+                           'A metade jogável do crossover começa a 31 de dezembro, quando os '
+                           'jogadores poderão derrotar o chefe Sauron e ganhar o Um Anel. A Epic '
+                           'confirmou o chefe, a recompensa e a data de início, mas não as '
+                           'mecânicas. Ficheiros de evento vazados e relatados por vários meios '
+                           'sugerem que a bola de discoteca gigante do evento de Ano Novo, que se '
+                           'repete de hora em hora no Fortnite, se transforma no Olho de Sauron, '
+                           'escurecendo o céu antes de Sauron chegar como chefe e largar um Um '
+                           'Anel lendário. A descrição extraída por HYPEX diz que o Anel torna '
+                           'quem o usa invisível e revela inimigos através das paredes ao seu '
+                           'esquadrão, em troca de uma penalização de movimento e dano contínuo '
+                           'enquanto o Olho te caça. Nenhum desses efeitos é oficial ainda, por '
+                           'isso espera um item final ajustado para o equilíbrio.'),
+                          ('p',
+                           'Mesmo sem os detalhes vazados, a ideia de design aprecia-se '
+                           'facilmente. Um item mítico poderoso que ajuda a esconder e a explorar, '
+                           'enquanto um Olho vigilante te castiga por o guardares demasiado tempo, '
+                           'é exatamente o ciclo de risco e recompensa que torna os finais de '
+                           'partida no Fortnite memoráveis. Também encaixa na obra original: o '
+                           'Anel nunca é um poder gratuito, custa sempre alguma coisa a quem o '
+                           'carrega. Os jogadores não deverão precisar de comprar uma skin para '
+                           'entrar no evento do chefe, já que os eventos de Ano Novo '
+                           'tradicionalmente aconteciam dentro de partidas normais, mas a Epic '
+                           'ainda não publicou os modos nem o horário exatos, por isso vigia o '
+                           'separador de notícias do jogo a 31 de dezembro. Entretanto, se gostas '
+                           'de fugas tensas e de procurar objetos escondidos, experimenta o nosso '
+                           '{game:escape-room-mysteries|jogo de escape room grátis} ou explora a '
+                           'categoria de {cat:arcade|jogos arcade}.'),
+                          ('h2',
+                           'Porque este crossover importa para o Fortnite e para os jogos em 2027'),
+                          ('p',
+                           'O Fortnite já recebeu super-heróis, anime, músicos, pilotos de corrida '
+                           'e ícones do cinema, mas O Senhor dos Anéis permaneceu fora de alcance '
+                           'durante anos, em parte porque os direitos são complexos: o trailer '
+                           'credita a Middle-earth Enterprises sob licença da New Line Productions '
+                           'e nomeia os três filmes. Reunir Gandalf, Aragorn, Legolas, Gollum e '
+                           'Sauron num só lançamento, durante o Winterfest, com um evento de chefe '
+                           'de Ano Novo, mostra até que ponto os crossovers licenciados se '
+                           'tornaram centrais nos jogos de serviço ao vivo. A loja vende a '
+                           'fantasia, a luta contra o chefe dá a todos um motivo para entrar e o '
+                           'Um Anel oferece aos streamers uma história para recortar. É o modelo '
+                           'moderno do sucesso de bilheteira em miniatura.'),
+                          ('p',
+                           'Para a indústria em geral, o calendário também diz muito. Anunciar no '
+                           'dia de Natal, decifrar os ficheiros no dia seguinte e lutar contra '
+                           'Sauron na véspera de Ano Novo transforma a semana mais calma do '
+                           'calendário dos jogos num evento em três atos. Os estúdios pequenos não '
+                           'podem comprar a Terra Média, mas copiam o ritmo: uma revelação '
+                           'surpresa, uma espera curta e depois um momento jogável que todos podem '
+                           'partilhar. É o mesmo ritmo por trás da ascensão dos jogos de navegador '
+                           'e HTML5, onde um jogo grátis online novo se joga em segundos sem '
+                           'descarregar. Segue mais tendências nos nossos {articles|artigos de '
+                           'jogos}, ou joga {game:territory-io-arena|Territory.io Arena} e outros '
+                           '{cat:strategy|jogos de estratégia} aqui no GoPlayNova.'),
+                          ('h2', 'O que fazer antes de as skins e o chefe chegarem'),
+                          ('p',
+                           'Primeiro, espera pelos preços reais na loja e decide se queres o '
+                           'pacote todo ou um só herói; com quatro trajes, um companheiro, sete '
+                           'acessórios de costas e quatro picaretas, a maioria dos jogadores só '
+                           'vai usar uma fração do conjunto. Segundo, verifica o que sai da loja '
+                           'na mesma rotação, porque as rotações festivas retiram itens depressa. '
+                           'Terceiro, planeia uma sessão em esquadrão a 31 de dezembro se quiseres '
+                           'lutar contra Sauron em grupo, porque os eventos de chefe costumam ser '
+                           'mais fáceis e muito mais divertidos com amigos, e os efeitos vazados '
+                           'do Anel parecem pensados para jogo em equipa. Por último, guarda '
+                           'alguns V-Bucks de reserva: o Winterfest ainda tem dias pela frente, e '
+                           'a Epic raramente fica por uma só grande colaboração.'),
+                          ('p',
+                           'Quer venhas por Gandalf, o Branco, pelo capuz ajustável de Aragorn, '
+                           'por um companheiro Gollum a sussurrar sobre o seu precioso ou '
+                           'simplesmente pela oportunidade de segurar o Um Anel enquanto o Olho '
+                           'vigia, este promete ser o evento definidor do Fortnite na época '
+                           'festiva de 2026. Vamos atualizar a nossa cobertura quando a Epic '
+                           'confirmar a data da loja, os preços e os efeitos reais do Anel. Até '
+                           'lá, joga mais de 120 jogos grátis online no GoPlayNova sem '
+                           'descarregar, incluindo jogos de tiro com arco, sobrevivência, '
+                           'estratégia e puzzles em cinco línguas, e volta a 31 de dezembro pronto '
+                           'para enfrentar o Senhor das Trevas.'),
+                          ('h2', 'Perguntas frequentes sobre Fortnite x O Senhor dos Anéis'),
+                          ('p',
+                           'O Senhor dos Anéis chega oficialmente ao Fortnite? Sim. A Epic Games '
+                           'anunciou-o com um trailer a 25 de dezembro de 2026 e disse que chega '
+                           'em breve à loja do Fortnite, e depois confirmou uma luta contra o '
+                           'chefe Sauron e o Um Anel a partir de 31 de dezembro.'),
+                          ('p',
+                           'Que personagens estão incluídas? O trailer mostra Gandalf, Aragorn, '
+                           'Legolas, Sauron e Gollum. Os ficheiros do jogo listam os quatro '
+                           'primeiros como trajes e Gollum como companheiro, com Gandalf, o '
+                           'Branco, como estilo extra.'),
+                          ('p',
+                           'Quando saem as skins e quanto custam? A Epic só disse «em breve». As '
+                           'fugas apontam para 27 de dezembro às 19h00, hora do leste, mas essa '
+                           'data e todos os preços continuam por confirmar, por isso verifica a '
+                           'loja na rotação.'),
+                          ('p',
+                           'O que faz o Um Anel no Fortnite? A Epic não disse. Relatos extraídos '
+                           'dos ficheiros falam de invisibilidade e visão de inimigos para o teu '
+                           'esquadrão, equilibradas com movimento mais lento e dano enquanto o '
+                           'Olho de Sauron te caça, mas não é oficial.'),
+                          ('p',
+                           'Preciso de comprar uma skin para lutar contra Sauron? Provavelmente '
+                           'não. A Epic confirmou o chefe e a recompensa do Um Anel a partir de 31 '
+                           'de dezembro, e os eventos de Ano Novo anteriores aconteciam em '
+                           'partidas normais, mas os modos exatos ainda estão por anunciar.')]}}},
+{'date': '2026-12-27',
  'slug': 'iesf-world-esports-championship-2026-indonesia-grand-champion',
  'hero': 'iesf-wec-2026-indonesia-champions-arena-art.webp',
  'hero_kind': 'generated',
