@@ -17,6 +17,887 @@
 # Arabic copy is Fusha (owner order). No invented statistics or fake news.
 ARTICLES = [
 {'date': '2026-12-27',
+ 'slug': 'frostpunk-2-the-surge-december-2026-tesla-valley-final-expansion',
+ 'hero': 'frostpunk-2-surge-snow-mountains-electricity-pylon-photo.webp',
+ 'hero_kind': 'real',
+ 'inline': 'frostpunk-2-surge-tesla-valley-frozen-city-art.webp',
+ 'inline_kind': 'generated',
+ 'inline_alt': {'en': 'Original artwork of a frozen steampunk city in Tesla Valley with a glowing '
+                      'Tesla generator tower, the Titan dreadnought on ice and wind turbines in a '
+                      'blizzard',
+                'ar': 'رسم أصلي لمدينة مجمدة في وادي تسلا مع برج مولد تسلا متوهج وسفينة تيتان على '
+                      'الجليد وتوربينات رياح في عاصفة ثلجية',
+                'fr': 'Illustration originale d’une ville gelée dans la vallée Tesla avec une tour '
+                      'générateur Tesla lumineuse, le dreadnought Titan sur la glace et des '
+                      'éoliennes dans un blizzard',
+                'es': 'Ilustración original de una ciudad helada en Tesla Valley con una torre '
+                      'generadora Tesla brillante, el acorazado Titan sobre el hielo y turbinas '
+                      'eólicas en una ventisca',
+                'pt': 'Arte original de uma cidade gelada em Tesla Valley com uma torre geradora '
+                      'Tesla brilhante, o couraçado Titan no gelo e turbinas eólicas numa '
+                      'tempestade de neve'},
+ 'related': ['tower-defense-kingdom',
+             'monster-survivors',
+             'chess-kingdom-masters',
+             'escape-room-mysteries'],
+ 'i18n': {'en': {'title': 'Frostpunk 2: The Surge Is the Final Expansion — Tesla Valley, Electric '
+                          'Heat and Whiteouts Turned Into Power',
+                 'excerpt': 'Frostpunk 2: The Surge launched on 14 December 2026 on PC, '
+                            'PlayStation 5 and Xbox Series X|S. The third and final story '
+                            'expansion sends the Titan dreadnought to Tesla Valley, adds a full '
+                            'electrical grid, cave expeditions and two Utopia Builder maps for '
+                            '12.99 dollars.',
+                 'seo_title': 'Frostpunk 2 The Surge DLC: Tesla Valley, Price, Platforms | Free '
+                              'Online Games News',
+                 'seo_desc': 'Frostpunk 2: The Surge, the final expansion, launched 14 December '
+                             '2026 with Tesla Valley, a Tesla Generator, electric heating and '
+                             'Whiteout harvesting. Price, platforms, factions and what is free in '
+                             'patch 1.7.0, plus free online strategy games.',
+                 'body': [('p',
+                           'The Frostpunk 2: The Surge expansion is the moment one of the great '
+                           'strategy games of the decade says goodbye. Released on 14 December '
+                           '2026 on PC, PlayStation 5 and Xbox Series X|S, The Surge is the third '
+                           'and final story expansion for 11 bit studios’ frozen city-builder, '
+                           'priced at 12.99 dollars on Steam, and it closes the game’s story '
+                           'content with a bold idea: what if the Whiteout — the storm that has '
+                           'killed your people for two games — could be harvested as electricity? '
+                           'For fans of strategy games, city builders and free online games alike, '
+                           'it is a fitting final chapter, because it turns Frostpunk’s oldest '
+                           'enemy into its newest resource.'),
+                          ('h2', 'What is The Surge and when did it launch?'),
+                          ('p',
+                           '11 bit studios announced the launch on 14 December 2026, the date '
+                           'first set in its 2 November announcement, and the expansion went live '
+                           'the same day on PC and consoles. The Surge follows Fractured Utopias '
+                           'and Breach of Trust as the third expansion, and the studio has been '
+                           'clear that it is the last story-driven scenario for Frostpunk 2: after '
+                           'this, support moves to maintenance, meaning patches and fixes rather '
+                           'than new systems or a fourth expansion. Owners of the Deluxe Edition '
+                           'already have The Surge included alongside the earlier expansions and '
+                           'should check their library before buying anything, while everyone else '
+                           'needs the base game, which costs 44.99 dollars on Steam, because The '
+                           'Surge is downloadable content, not a standalone release.'),
+                          ('p',
+                           'That finality matters. Frostpunk 2 launched as a bigger, more '
+                           'political sequel about governing a city rather than merely surviving a '
+                           'winter, and its expansions each tested a different fantasy: sandbox '
+                           'freedom, a contained crisis, and now a farewell voyage. The Surge is '
+                           'deliberately a self-contained story scenario rather than a '
+                           'continuation of your existing save, so veterans can start it fresh and '
+                           'judge it on its own terms. If you enjoy that kind of planning under '
+                           'pressure in shorter sessions, our {cat:strategy|strategy games} and '
+                           '{game:tower-defense-kingdom|Tower Defense Kingdom} on GoPlayNova offer '
+                           'the same defend-the-city tension in free online games you can open in '
+                           'seconds, with no download.'),
+                          ('h2', 'Tesla Valley: the Titan reaches the end of its journey'),
+                          ('p',
+                           'The campaign is set in 1899. The survivors from Philadelphia have '
+                           'spent years aboard the Titan, a colossal dreadnought crawling across '
+                           'the ice, and their journey ends in Tesla Valley, a frozen gorge on the '
+                           'icy crust of what was once Missouri. There, among the ruins of Nikola '
+                           'Tesla’s experiments, stands a machine that could change everything: a '
+                           'Tesla Generator able to heat a city with electricity instead of coal '
+                           'and steam. The story unfolds in three acts with branching paths and '
+                           'several endings, so the valley is not just a new map — it is a '
+                           'decision about what kind of future the survivors believe in.'),
+                          ('p',
+                           'Two new factions embody that argument. The Highbrows are obsessive '
+                           'thinkers who see the Machine as impenetrable, eternal security, a '
+                           'final answer to the cold. The Rovers are tough survivors picked up '
+                           'from the Frostland along the way, and they see the same machine '
+                           'differently: as the key to repairing the Titan and continuing the '
+                           'journey south. As always in Frostpunk, the mechanics and the politics '
+                           'are the same system — every law, every research choice and every '
+                           'heated district pushes your city toward one vision of survival or the '
+                           'other, and the endings remember what you chose.'),
+                          ('h2',
+                           'A whole electrical grid: generators, turbines, battery hubs and copper '
+                           'masts'),
+                          ('p',
+                           'Mechanically, The Surge adds an entirely new electrical '
+                           'infrastructure. You implement the Tesla Generator and build an '
+                           'advanced power grid from power plants, wind turbines, battery hubs and '
+                           'copper-conducting masts, unlocking electrically enhanced technologies '
+                           'as the network grows. The headline trick is harnessing the Whiteout: '
+                           'wind turbines turn the deadliest storms into stored power, so the '
+                           'weeks you once spent simply enduring become weeks of charging your '
+                           'batteries. It is a beautiful inversion of the series’ core fear, and '
+                           'it changes city planning from the ground up, because districts now '
+                           'want to be near masts and hubs, not only near heat.'),
+                          ('p',
+                           'Exploration expands too. New cave-digging expeditions uncover buried '
+                           'cities, Tesla’s abandoned experiments and a mysterious community '
+                           'called the Grinners, giving your scouts something stranger than supply '
+                           'caches to bring home. Sandbox players are not forgotten either: The '
+                           'Surge adds two new maps for Utopia Builder mode, so the electrical '
+                           'system can be tested in freeform cities long after the three-act '
+                           'campaign is finished. Good city builders live on that loop of build, '
+                           'strain and rebuild, the same loop that makes browser tycoon and '
+                           'management games so hard to put down between sessions.'),
+                          ('h2', 'What is free for everyone in patch 1.7.0?'),
+                          ('p',
+                           'Not everything in December’s update sits behind the 12.99 dollar '
+                           'price. Free patch 1.7.0 arrived the same day for every owner of '
+                           'Frostpunk 2 and already includes much of the new electrical system, so '
+                           'players who mainly enjoy Utopia Builder can try the new power '
+                           'mechanics before deciding whether the Tesla Valley campaign is worth '
+                           'paying for. That is a fair split: the systems are shared with the '
+                           'whole community, while the story scenario, its factions, endings and '
+                           'maps are the paid farewell. As with any launch, early hotfixes '
+                           'followed in the days after release, so checking that your game is '
+                           'fully updated before starting the campaign is wise.'),
+                          ('p',
+                           'For newcomers, though, The Surge is not the entry point. The expansion '
+                           'assumes you already understand heat, factions and laws, and it will '
+                           'happily freeze a city run by a first-time Steward. The sensible path '
+                           'is the base game first, then the expansions in order, with The Surge '
+                           'last — exactly how 11 bit studios designed the arc. Players who want a '
+                           'gentler first taste of survival strategy can warm up with free online '
+                           'games such as {game:monster-survivors|Monster Survivors} or browse the '
+                           'full {articles|GoPlayNova articles section} for the month’s other big '
+                           'strategy and survival stories.'),
+                          ('h2', 'Why The Surge matters for strategy and free online games fans'),
+                          ('p',
+                           'The Surge closes Frostpunk 2 at a moment when strategy games are '
+                           'thriving everywhere: on PC and consoles with deep simulations, on '
+                           'Android with management hits, and in the browser with instant tower '
+                           'defense, tycoon and city games that need no installation. Its lesson '
+                           'for the whole genre is that a final expansion does not need to be '
+                           'bigger — it needs one clear, memorable idea. Turning the Whiteout into '
+                           'power is that idea, and it reframes two games’ worth of dread in a '
+                           'single mechanic. The Frostpunk universe itself continues, with '
+                           'Frostpunk 1886, a reimagining of the first game, targeted for 2027, so '
+                           'this farewell is to a chapter, not to the frozen world.'),
+                          ('p',
+                           'Whether you sail the Titan into Tesla Valley this week or simply watch '
+                           'the storm from a warmer screen, The Surge is a confident ending: a new '
+                           'grid to master, a machine to argue about, and a city whose lights '
+                           'finally push back against the white. We will keep following strategy, '
+                           'survival and browser gaming trends in our articles, alongside the free '
+                           'online games that let anyone test their own city-building instincts in '
+                           'minutes.'),
+                          ('h2', 'Frequently asked questions about Frostpunk 2: The Surge'),
+                          ('p',
+                           'When did Frostpunk 2: The Surge release, and on which platforms? It '
+                           'launched on 14 December 2026 on PC, PlayStation 5 and Xbox Series X|S, '
+                           'as the third and final story expansion for Frostpunk 2, developed and '
+                           'published by 11 bit studios.'),
+                          ('p',
+                           'How much does The Surge cost, and do I need the base game? It costs '
+                           '12.99 dollars on Steam and requires the base game, which costs 44.99 '
+                           'dollars. Deluxe Edition owners already have The Surge included with '
+                           'the other expansions and should check their library before buying.'),
+                          ('p',
+                           'What does The Surge add? A three-act Tesla Valley campaign set in 1899 '
+                           'with branching paths and several endings, the Titan dreadnought, '
+                           'Highbrows and Rovers factions, a Tesla Generator and full electrical '
+                           'grid of power plants, wind turbines, battery hubs and copper masts, '
+                           'Whiteout harvesting, cave expeditions, the Grinners, and two new '
+                           'Utopia Builder maps.'),
+                          ('p',
+                           'Is anything free, and is this really the last expansion? Yes: free '
+                           'patch 1.7.0 arrived the same day for all owners with much of the '
+                           'electrical system. 11 bit studios calls The Surge the final '
+                           'story-driven scenario, with support afterwards limited to maintenance, '
+                           'while Frostpunk 1886 is targeted for 2027.')]},
+          'ar': {'title': 'Frostpunk 2: The Surge هي التوسعة الأخيرة — Tesla Valley والتدفئة '
+                          'الكهربائية وتحويل العواصف البيضاء إلى طاقة',
+                 'excerpt': 'صدرت توسعة Frostpunk 2: The Surge في 14 ديسمبر 2026 على الحاسوب '
+                            'وPlayStation 5 وXbox Series X|S. ترسل التوسعة القصصية الثالثة '
+                            'والأخيرة السفينة العملاقة Titan إلى Tesla Valley، وتضيف شبكة كهربائية '
+                            'كاملة ورحلات استكشاف في الكهوف وخريطتين لوضع Utopia Builder مقابل '
+                            '12.99 دولار.',
+                 'seo_title': 'توسعة Frostpunk 2 The Surge: وادي Tesla Valley والسعر والمنصات | '
+                              'أخبار ألعاب مجانية أونلاين',
+                 'seo_desc': 'صدرت Frostpunk 2: The Surge، التوسعة الأخيرة، في 14 ديسمبر 2026 مع '
+                             'Tesla Valley ومولّد Tesla والتدفئة الكهربائية وحصاد العواصف البيضاء. '
+                             'السعر والمنصات والفصائل وما هو مجاني في التحديث 1.7.0، إضافة إلى '
+                             'ألعاب استراتيجية مجانية أونلاين.',
+                 'body': [('p',
+                           'تمثّل توسعة Frostpunk 2: The Surge اللحظة التي تودّع فيها واحدة من '
+                           'أعظم ألعاب استراتيجية في هذا العقد جمهورها. صدرت The Surge في 14 '
+                           'ديسمبر 2026 على الحاسوب وPlayStation 5 وXbox Series X|S، وهي التوسعة '
+                           'القصصية الثالثة والأخيرة للعبة بناء المدينة المتجمدة من تطوير 11 bit '
+                           'studios، بسعر 12.99 دولار على Steam، وتختم المحتوى القصصي للعبة بفكرة '
+                           'جريئة: ماذا لو أمكن حصاد العاصفة البيضاء — العاصفة التي قتلت أهلك عبر '
+                           'لعبتين — وتحويلها إلى كهرباء؟ بالنسبة إلى عشاق ألعاب استراتيجية وألعاب '
+                           'بناء المدن وألعاب مجانية أونلاين على حدّ سواء، فهو فصل أخير يليق '
+                           'باللعبة، لأنه يحوّل أقدم عدوّ في Frostpunk إلى أحدث مواردها.'),
+                          ('h2', 'ما هي The Surge ومتى صدرت؟'),
+                          ('p',
+                           'أعلنت 11 bit studios الإطلاق في 14 ديسمبر 2026، وهو التاريخ الذي حُدّد '
+                           'أول مرة في إعلانها الصادر في 2 نوفمبر، وصدرت التوسعة في اليوم نفسه على '
+                           'الحاسوب وأجهزة الكونسول. تأتي The Surge بعد Fractured Utopias وBreach '
+                           'of Trust بوصفها التوسعة الثالثة، وقد أوضح الاستوديو أنها آخر سيناريو '
+                           'قصصي للعبة Frostpunk 2: فبعدها ينتقل الدعم إلى الصيانة، أي التحديثات '
+                           'والإصلاحات بدل أنظمة جديدة أو توسعة رابعة. يمتلك أصحاب Deluxe Edition '
+                           'توسعة The Surge أصلاً ضمن ما لديهم إلى جانب التوسعتين السابقتين، '
+                           'وعليهم التحقق من مكتبتهم قبل شراء أي شيء، بينما يحتاج كل من عداهم إلى '
+                           'اللعبة الأساسية، التي يبلغ سعرها 44.99 دولار على Steam، لأن The Surge '
+                           'محتوى قابل للتنزيل وليست إصداراً مستقلاً.'),
+                          ('p',
+                           'ولهذه النهائية أهميتها. صدرت Frostpunk 2 بوصفها جزءاً ثانياً أكبر '
+                           'وأكثر سياسية يدور حول حكم مدينة لا مجرد النجاة من شتاء، واختبرت كل '
+                           'توسعة من توسعاتها خيالاً مختلفاً: حرية وضع الرمل، وأزمة محصورة، والآن '
+                           'رحلة وداع. صُمّمت The Surge عمداً بوصفها سيناريو قصصياً قائماً بذاته '
+                           'لا استمراراً لحفظك الحالي، فيستطيع المخضرمون بدءها من جديد والحكم '
+                           'عليها بشروطها الخاصة. وإذا كنت تستمتع بهذا النوع من التخطيط تحت الضغط '
+                           'في جلسات أقصر، فإن {cat:strategy|ألعاب استراتيجية} لدينا ولعبة '
+                           '{game:tower-defense-kingdom|Tower Defense Kingdom} على GoPlayNova '
+                           'تقدّمان توتر الدفاع عن المدينة نفسه في ألعاب مجانية أونلاين يمكنك '
+                           'فتحها في ثوانٍ، دون أي تنزيل.'),
+                          ('h2', 'Tesla Valley: تصل Titan إلى نهاية رحلتها'),
+                          ('p',
+                           'تدور أحداث الحملة في عام 1899. فقد أمضى الناجون من Philadelphia سنوات '
+                           'على متن Titan، وهي سفينة حربية عملاقة تزحف عبر الجليد، وتنتهي رحلتهم '
+                           'في Tesla Valley، وهو وادٍ متجمد على القشرة الجليدية لما كان يوماً '
+                           'Missouri. هناك، وسط أنقاض تجارب Nikola Tesla، تقف آلة يمكن أن تغيّر كل '
+                           'شيء: مولّد Tesla قادر على تدفئة مدينة بالكهرباء بدل الفحم والبخار. '
+                           'تتكشف القصة في ثلاثة فصول ذات مسارات متفرعة ونهايات متعددة، فالوادي '
+                           'ليس مجرد خريطة جديدة — بل هو قرار بشأن نوع المستقبل الذي يؤمن به '
+                           'الناجون.'),
+                          ('p',
+                           'يجسّد فصيلان جديدان هذا الجدل. فالـHighbrows مفكرون مهووسون يرون في '
+                           'الآلة أمناً أبدياً لا يمكن اختراقه، وجواباً أخيراً على البرد. أما '
+                           'الـRovers فناجون أشداء جُمعوا من أرض الصقيع على طول الطريق، ويرون '
+                           'الآلة نفسها بصورة مختلفة: مفتاحاً لإصلاح Titan ومواصلة الرحلة جنوباً. '
+                           'وكما هو الحال دائماً في Frostpunk، فإن الآليات والسياسة نظام واحد — '
+                           'فكل قانون وكل اختيار بحثي وكل حيّ مُدفّأ يدفع مدينتك نحو رؤية للنجاة '
+                           'أو أخرى، والنهايات تتذكّر ما اخترته.'),
+                          ('h2',
+                           'شبكة كهربائية كاملة: مولّدات وتوربينات ومراكز بطاريات وصواري نحاسية'),
+                          ('p',
+                           'من الناحية الآلية، تضيف The Surge بنية تحتية كهربائية جديدة بالكامل. '
+                           'فأنت تنفّذ مولّد Tesla وتبني شبكة طاقة متقدمة من محطات الطاقة '
+                           'وتوربينات الرياح ومراكز البطاريات والصواري الموصلة للنحاس، وتفتح '
+                           'تقنيات معزّزة بالكهرباء كلما نمت الشبكة. والحيلة الأبرز هي تسخير '
+                           'العاصفة البيضاء: إذ تحوّل توربينات الرياح أشدّ العواصف فتكاً إلى طاقة '
+                           'مخزّنة، فتصبح الأسابيع التي كنت تمضيها سابقاً في مجرد الصمود أسابيع '
+                           'لشحن بطارياتك. إنه انقلاب جميل على خوف السلسلة الأساسي، ويغيّر تخطيط '
+                           'المدينة من الأساس، لأن الأحياء تريد الآن أن تكون قرب الصواري والمراكز، '
+                           'لا قرب الحرارة فقط.'),
+                          ('p',
+                           'ويتوسع الاستكشاف أيضاً. إذ تكشف رحلات حفر الكهوف الجديدة مدناً مدفونة '
+                           'وتجارب Tesla المهجورة ومجتمعاً غامضاً يُدعى Grinners، فتمنح كشّافيك '
+                           'شيئاً أغرب من مخابئ الإمدادات ليعودوا به إلى الديار. ولا يُنسى لاعبو '
+                           'وضع الرمل أيضاً: إذ تضيف The Surge خريطتين جديدتين لوضع Utopia '
+                           'Builder، فيمكن اختبار النظام الكهربائي في مدن حرة الشكل بعد انتهاء '
+                           'الحملة ذات الفصول الثلاثة بوقت طويل. تعيش ألعاب بناء المدن الجيدة على '
+                           'حلقة البناء والإجهاد وإعادة البناء تلك، وهي الحلقة نفسها التي تجعل '
+                           'ألعاب الإدارة والمحاكاة التجارية في المتصفح صعبة الترك بين جلسة '
+                           'وأخرى.'),
+                          ('h2', 'ما هو مجاني للجميع في التحديث 1.7.0؟'),
+                          ('p',
+                           'ليس كل ما في تحديث ديسمبر خلف سعر 12.99 دولار. فقد وصل التحديث المجاني '
+                           '1.7.0 في اليوم نفسه لكل مالك للعبة Frostpunk 2، ويتضمن أصلاً جزءاً '
+                           'كبيراً من النظام الكهربائي الجديد، فيستطيع اللاعبون الذين يستمتعون '
+                           'أساساً بوضع Utopia Builder تجربة آليات الطاقة الجديدة قبل أن يقرروا ما '
+                           'إذا كانت حملة Tesla Valley تستحق الدفع مقابلها. إنه تقسيم عادل: '
+                           'فالأنظمة مشتركة مع المجتمع بأكمله، بينما السيناريو القصصي وفصائله '
+                           'ونهاياته وخرائطه هي الوداع المدفوع. وكما هو الحال مع أي إطلاق، تبعت '
+                           'إصدار اللعبة إصلاحات عاجلة مبكرة في الأيام التالية، لذا من الحكمة '
+                           'التحقق من تحديث لعبتك بالكامل قبل بدء الحملة.'),
+                          ('p',
+                           'أما بالنسبة إلى الوافدين الجدد، فليست The Surge نقطة الدخول. إذ تفترض '
+                           'التوسعة أنك تفهم أصلاً الحرارة والفصائل والقوانين، وستجمّد بسعادة '
+                           'مدينة يديرها مشرف لأول مرة. والمسار المعقول هو اللعبة الأساسية أولاً، '
+                           'ثم التوسعات بالترتيب، مع The Surge أخيراً — تماماً كما صمّمت 11 bit '
+                           'studios القوس القصصي. ويمكن للاعبين الذين يريدون مذاقاً أول ألطف '
+                           'لاستراتيجية النجاة أن يتدربوا بألعاب مجانية أونلاين مثل '
+                           '{game:monster-survivors|Monster Survivors} أو يتصفحوا {articles|قسم '
+                           'مقالات GoPlayNova} كاملاً للاطلاع على قصص الاستراتيجية والنجاة الكبرى '
+                           'الأخرى في هذا الشهر.'),
+                          ('h2',
+                           'لماذا تهمّ The Surge عشاق ألعاب استراتيجية وألعاب مجانية أونلاين؟'),
+                          ('p',
+                           'تختم The Surge لعبة Frostpunk 2 في لحظة تزدهر فيها ألعاب استراتيجية في '
+                           'كل مكان: على الحاسوب وأجهزة الكونسول بمحاكاة عميقة، وعلى Android '
+                           'بنجاحات في ألعاب الإدارة، وفي المتصفح بألعاب دفاع عن الأبراج وإدارة '
+                           'وبناء مدن فورية لا تحتاج إلى تثبيت. ودرسها للجنس بأكمله هو أن التوسعة '
+                           'الأخيرة لا تحتاج إلى أن تكون أكبر — بل تحتاج إلى فكرة واحدة واضحة لا '
+                           'تُنسى. وتحويل العاصفة البيضاء إلى طاقة هو تلك الفكرة، وهو يعيد تأطير '
+                           'رعب لعبتين كاملتين في آلية واحدة. ويستمر عالم Frostpunk نفسه، مع '
+                           'Frostpunk 1886، وهي إعادة تصوّر للعبة الأولى مستهدفة لعام 2027، فهذا '
+                           'الوداع لفصل، لا للعالم المتجمد.'),
+                          ('p',
+                           'سواء أبحرت بـTitan إلى Tesla Valley هذا الأسبوع أو اكتفيت بمشاهدة '
+                           'العاصفة من شاشة أدفأ، فإن The Surge نهاية واثقة: شبكة جديدة لإتقانها، '
+                           'وآلة للجدل حولها، ومدينة تدفع أضواؤها أخيراً البياض إلى الخلف. وسنواصل '
+                           'متابعة اتجاهات ألعاب استراتيجية والنجاة وألعاب المتصفح في مقالاتنا، '
+                           'إلى جانب ألعاب مجانية أونلاين التي تتيح لأي شخص اختبار غرائزه في بناء '
+                           'المدن في دقائق.'),
+                          ('h2', 'أسئلة شائعة حول Frostpunk 2: The Surge'),
+                          ('p',
+                           'متى صدرت Frostpunk 2: The Surge، وعلى أي منصات؟ صدرت في 14 ديسمبر 2026 '
+                           'على الحاسوب وPlayStation 5 وXbox Series X|S، بوصفها التوسعة القصصية '
+                           'الثالثة والأخيرة للعبة Frostpunk 2، من تطوير ونشر 11 bit studios.'),
+                          ('p',
+                           'كم تبلغ تكلفة The Surge، وهل أحتاج إلى اللعبة الأساسية؟ تبلغ تكلفتها '
+                           '12.99 دولار على Steam وتتطلب اللعبة الأساسية، التي تبلغ تكلفتها 44.99 '
+                           'دولار. يمتلك أصحاب Deluxe Edition توسعة The Surge أصلاً مع التوسعتين '
+                           'الأخريين، وعليهم التحقق من مكتبتهم قبل الشراء.'),
+                          ('p',
+                           'ما الذي تضيفه The Surge؟ حملة Tesla Valley ذات ثلاثة فصول تدور في عام '
+                           '1899 بمسارات متفرعة ونهايات متعددة، والسفينة الحربية Titan، وفصيلي '
+                           'Highbrows وRovers، ومولّد Tesla وشبكة كهربائية كاملة من محطات الطاقة '
+                           'وتوربينات الرياح ومراكز البطاريات والصواري النحاسية، وحصاد العواصف '
+                           'البيضاء، ورحلات استكشاف في الكهوف، وGrinners، وخريطتين جديدتين لوضع '
+                           'Utopia Builder.'),
+                          ('p',
+                           'هل يوجد شيء مجاني، وهل هذه حقاً التوسعة الأخيرة؟ نعم: وصل التحديث '
+                           'المجاني 1.7.0 في اليوم نفسه لجميع المالكين مع جزء كبير من النظام '
+                           'الكهربائي. وتسمّي 11 bit studios توسعة The Surge آخر سيناريو قصصي، مع '
+                           'اقتصار الدعم بعدها على الصيانة، بينما Frostpunk 1886 مستهدفة لعام '
+                           '2027.')]},
+          'fr': {'title': 'Frostpunk 2 : The Surge est l’extension finale — Tesla Valley, le '
+                          'chauffage électrique et les Whiteouts transformés en énergie',
+                 'excerpt': 'Frostpunk 2 : The Surge est sorti le 14 décembre 2026 sur PC, '
+                            'PlayStation 5 et Xbox Series X|S. Cette troisième et dernière '
+                            'extension scénarisée envoie le cuirassé Titan vers Tesla Valley, '
+                            'ajoute un réseau électrique complet, des expéditions dans des grottes '
+                            'et deux cartes Utopia Builder pour 12.99 dollars.',
+                 'seo_title': 'Frostpunk 2 The Surge DLC : Tesla Valley, prix, plateformes | '
+                              'Actualité des jeux en ligne gratuits',
+                 'seo_desc': 'Frostpunk 2 : The Surge, l’extension finale, est sorti le 14 '
+                             'décembre 2026 avec Tesla Valley, un générateur Tesla, le chauffage '
+                             'électrique et la récolte des Whiteouts. Prix, plateformes, factions '
+                             'et contenu gratuit du patch 1.7.0, plus des jeux de stratégie en '
+                             'ligne gratuits.',
+                 'body': [('p',
+                           'L’extension Frostpunk 2 : The Surge est le moment où l’un des grands '
+                           'jeux de stratégie de la décennie fait ses adieux. Sortie le 14 '
+                           'décembre 2026 sur PC, PlayStation 5 et Xbox Series X|S, The Surge est '
+                           'la troisième et dernière extension scénarisée du city-builder glacé de '
+                           '11 bit studios, proposée à 12.99 dollars sur Steam, et elle clôt le '
+                           'contenu scénarisé du jeu avec une idée audacieuse : et si le Whiteout '
+                           '— la tempête qui a tué votre peuple pendant deux jeux — pouvait être '
+                           'récolté sous forme d’électricité ? Pour les amateurs de jeux de '
+                           'stratégie, de city-builders et de jeux en ligne gratuits, c’est un '
+                           'chapitre final très réussi, car il transforme le plus vieil ennemi de '
+                           'Frostpunk en sa ressource la plus récente.'),
+                          ('h2', 'Qu’est-ce que The Surge et quand est-elle sortie ?'),
+                          ('p',
+                           '11 bit studios a annoncé le lancement le 14 décembre 2026, la date '
+                           'fixée dès son annonce du 2 novembre, et l’extension est arrivée le '
+                           'même jour sur PC et consoles. The Surge succède à Fractured Utopias et '
+                           'Breach of Trust en tant que troisième extension, et le studio a été '
+                           'clair : il s’agit du dernier scénario narratif de Frostpunk 2. Après '
+                           'cela, le support passera en maintenance, c’est-à-dire des correctifs '
+                           'et des réparations plutôt que de nouveaux systèmes ou une quatrième '
+                           'extension. Les possesseurs de l’édition Deluxe disposent déjà de The '
+                           'Surge, incluse avec les extensions précédentes, et devraient vérifier '
+                           'leur bibliothèque avant d’acheter quoi que ce soit, tandis que tous '
+                           'les autres ont besoin du jeu de base, qui coûte 44.99 dollars sur '
+                           'Steam, car The Surge est un contenu téléchargeable et non une sortie '
+                           'autonome.'),
+                          ('p',
+                           'Cette finalité compte. Frostpunk 2 est sorti comme une suite plus '
+                           'vaste et plus politique, où il s’agit de gouverner une ville plutôt '
+                           'que de simplement survivre à un hiver, et chacune de ses extensions a '
+                           'testé un fantasme différent : la liberté du bac à sable, une crise '
+                           'contenue, et maintenant un voyage d’adieu. The Surge est délibérément '
+                           'un scénario narratif autonome plutôt que la continuation de votre '
+                           'partie existante, si bien que les vétérans peuvent la commencer à zéro '
+                           'et la juger pour ce qu’elle est. Si vous aimez ce type de '
+                           'planification sous pression lors de sessions plus courtes, nos '
+                           '{cat:strategy|jeux de stratégie} et {game:tower-defense-kingdom|Tower '
+                           'Defense Kingdom} sur GoPlayNova offrent la même tension de défense de '
+                           'la ville dans des jeux en ligne gratuits que vous pouvez ouvrir en '
+                           'quelques secondes, sans téléchargement.'),
+                          ('h2', 'Tesla Valley : le Titan arrive au bout de son voyage'),
+                          ('p',
+                           'La campagne se déroule en 1899. Les survivants de Philadelphia ont '
+                           'passé des années à bord du Titan, un colossal cuirassé qui rampe sur '
+                           'la glace, et leur voyage s’achève à Tesla Valley, une gorge gelée sur '
+                           'la croûte glacée de ce qui fut autrefois le Missouri. Là, parmi les '
+                           'ruines des expériences de Nikola Tesla, se dresse une machine qui '
+                           'pourrait tout changer : un générateur Tesla capable de chauffer une '
+                           'ville à l’électricité plutôt qu’au charbon et à la vapeur. L’histoire '
+                           'se déploie en trois actes, avec des chemins ramifiés et plusieurs '
+                           'fins, si bien que la vallée n’est pas simplement une nouvelle carte — '
+                           'c’est une décision sur le type d’avenir auquel les survivants '
+                           'croient.'),
+                          ('p',
+                           'Deux nouvelles factions incarnent ce débat. Les Highbrows sont des '
+                           'penseurs obsessionnels qui voient la Machine comme une sécurité '
+                           'impénétrable et éternelle, une réponse définitive au froid. Les Rovers '
+                           'sont de rudes survivants recueillis dans le Frostland en chemin, et '
+                           'ils voient la même machine différemment : comme la clé pour réparer le '
+                           'Titan et poursuivre le voyage vers le sud. Comme toujours dans '
+                           'Frostpunk, les mécaniques et la politique forment un seul et même '
+                           'système — chaque loi, chaque choix de recherche et chaque district '
+                           'chauffé pousse votre ville vers une vision de la survie ou vers '
+                           'l’autre, et les fins se souviennent de ce que vous avez choisi.'),
+                          ('h2',
+                           'Un réseau électrique complet : générateurs, éoliennes, hubs de '
+                           'batteries et mâts en cuivre'),
+                          ('p',
+                           'Sur le plan des mécaniques, The Surge ajoute une infrastructure '
+                           'électrique entièrement nouvelle. Vous mettez en service le générateur '
+                           'Tesla et construisez un réseau électrique avancé composé de centrales, '
+                           'd’éoliennes, de hubs de batteries et de mâts conducteurs en cuivre, '
+                           'débloquant des technologies électriquement améliorées à mesure que le '
+                           'réseau grandit. L’astuce vedette consiste à exploiter le Whiteout : '
+                           'les éoliennes transforment les tempêtes les plus meurtrières en '
+                           'énergie stockée, si bien que les semaines que vous passiez autrefois '
+                           'simplement à endurer deviennent des semaines de recharge de vos '
+                           'batteries. C’est une magnifique inversion de la peur centrale de la '
+                           'série, et cela change la planification urbaine de fond en comble, car '
+                           'les districts veulent désormais être proches des mâts et des hubs, et '
+                           'pas seulement de la chaleur.'),
+                          ('p',
+                           'L’exploration s’élargit elle aussi. De nouvelles expéditions de '
+                           'creusement de grottes révèlent des villes enfouies, les expériences '
+                           'abandonnées de Tesla et une mystérieuse communauté appelée les '
+                           'Grinners, donnant à vos éclaireurs quelque chose de plus étrange que '
+                           'des caches de ravitaillement à rapporter. Les joueurs bac à sable ne '
+                           'sont pas oubliés non plus : The Surge ajoute deux nouvelles cartes '
+                           'pour le mode Utopia Builder, si bien que le système électrique peut '
+                           'être testé dans des villes libres longtemps après la fin de la '
+                           'campagne en trois actes. Les bons city-builders vivent de cette boucle '
+                           'construire, mettre sous tension et reconstruire, la même boucle qui '
+                           'rend les jeux tycoon et de gestion sur navigateur si difficiles à '
+                           'lâcher entre deux sessions.'),
+                          ('h2',
+                           'Qu’est-ce qui est gratuit pour tout le monde dans le patch 1.7.0 ?'),
+                          ('p',
+                           'Tout le contenu de la mise à jour de décembre ne se cache pas derrière '
+                           'le prix de 12.99 dollars. Le patch gratuit 1.7.0 est arrivé le même '
+                           'jour pour tous les possesseurs de Frostpunk 2 et inclut déjà une '
+                           'grande partie du nouveau système électrique, si bien que les joueurs '
+                           'qui apprécient surtout Utopia Builder peuvent essayer les nouvelles '
+                           'mécaniques d’énergie avant de décider si la campagne de Tesla Valley '
+                           'vaut son prix. C’est un partage équitable : les systèmes sont partagés '
+                           'avec toute la communauté, tandis que le scénario narratif, ses '
+                           'factions, ses fins et ses cartes constituent l’adieu payant. Comme '
+                           'pour tout lancement, des correctifs rapides ont suivi dans les jours '
+                           'après la sortie, il est donc sage de vérifier que votre jeu est '
+                           'entièrement à jour avant de commencer la campagne.'),
+                          ('p',
+                           'Pour les nouveaux venus, en revanche, The Surge n’est pas le point '
+                           'd’entrée. L’extension suppose que vous comprenez déjà la chaleur, les '
+                           'factions et les lois, et elle gèlera volontiers une ville dirigée par '
+                           'un Steward débutant. Le parcours raisonnable consiste à commencer par '
+                           'le jeu de base, puis les extensions dans l’ordre, avec The Surge en '
+                           'dernier — exactement comme 11 bit studios a conçu l’arc narratif. Les '
+                           'joueurs qui veulent un premier avant-goût plus doux de la stratégie de '
+                           'survie peuvent s’échauffer avec des jeux en ligne gratuits tels que '
+                           '{game:monster-survivors|Monster Survivors} ou parcourir l’ensemble de '
+                           'la {articles|section articles de GoPlayNova} pour découvrir les autres '
+                           'grandes histoires de stratégie et de survie du mois.'),
+                          ('h2',
+                           'Pourquoi The Surge compte pour les fans de stratégie et de jeux en '
+                           'ligne gratuits'),
+                          ('p',
+                           'The Surge clôt Frostpunk 2 à un moment où les jeux de stratégie '
+                           'prospèrent partout : sur PC et consoles avec des simulations '
+                           'profondes, sur Android avec des succès de gestion, et dans le '
+                           'navigateur avec des jeux instantanés de tower defense, de tycoon et de '
+                           'ville qui ne nécessitent aucune installation. Sa leçon pour tout le '
+                           'genre est qu’une extension finale n’a pas besoin d’être plus grande — '
+                           'elle a besoin d’une idée claire et mémorable. Transformer le Whiteout '
+                           'en énergie est cette idée, et elle recadre l’effroi accumulé sur deux '
+                           'jeux en une seule mécanique. L’univers Frostpunk lui-même continue, '
+                           'avec Frostpunk 1886, une réinvention du premier jeu, visée pour 2027, '
+                           'si bien que cet adieu concerne un chapitre, et non le monde gelé.'),
+                          ('p',
+                           'Que vous naviguiez avec le Titan vers Tesla Valley cette semaine ou '
+                           'que vous regardiez simplement la tempête depuis un écran plus chaud, '
+                           'The Surge est une conclusion confiante : un nouveau réseau à '
+                           'maîtriser, une machine dont on débat, et une ville dont les lumières '
+                           'repoussent enfin le blanc. Nous continuerons à suivre les tendances '
+                           'des jeux de stratégie, de survie et sur navigateur dans nos articles, '
+                           'aux côtés des jeux en ligne gratuits qui permettent à chacun de tester '
+                           'ses instincts de bâtisseur de ville en quelques minutes.'),
+                          ('h2', 'Questions fréquentes sur Frostpunk 2 : The Surge'),
+                          ('p',
+                           'Quand Frostpunk 2 : The Surge est-il sorti, et sur quelles plateformes '
+                           '? Il est sorti le 14 décembre 2026 sur PC, PlayStation 5 et Xbox '
+                           'Series X|S, en tant que troisième et dernière extension scénarisée de '
+                           'Frostpunk 2, développée et éditée par 11 bit studios.'),
+                          ('p',
+                           'Combien coûte The Surge, et ai-je besoin du jeu de base ? Elle coûte '
+                           '12.99 dollars sur Steam et nécessite le jeu de base, qui coûte 44.99 '
+                           'dollars. Les possesseurs de l’édition Deluxe disposent déjà de The '
+                           'Surge, incluse avec les autres extensions, et devraient vérifier leur '
+                           'bibliothèque avant d’acheter.'),
+                          ('p',
+                           'Qu’ajoute The Surge ? Une campagne en trois actes à Tesla Valley, '
+                           'située en 1899, avec des chemins ramifiés et plusieurs fins, le '
+                           'cuirassé Titan, les factions Highbrows et Rovers, un générateur Tesla '
+                           'et un réseau électrique complet de centrales, d’éoliennes, de hubs de '
+                           'batteries et de mâts en cuivre, la récolte des Whiteouts, des '
+                           'expéditions dans des grottes, les Grinners, et deux nouvelles cartes '
+                           'Utopia Builder.'),
+                          ('p',
+                           'Y a-t-il du contenu gratuit, et est-ce vraiment la dernière extension '
+                           '? Oui : le patch gratuit 1.7.0 est arrivé le même jour pour tous les '
+                           'possesseurs, avec une grande partie du système électrique. 11 bit '
+                           'studios qualifie The Surge de scénario narratif final, le support '
+                           'ultérieur se limitant à la maintenance, tandis que Frostpunk 1886 est '
+                           'visé pour 2027.')]},
+          'es': {'title': 'Frostpunk 2: The Surge es la expansión final — Tesla Valley, calor '
+                          'eléctrico y ventiscas convertidas en energía',
+                 'excerpt': 'Frostpunk 2: The Surge se lanzó el 14 de diciembre de 2026 en PC, '
+                            'PlayStation 5 y Xbox Series X|S. La tercera y última expansión de '
+                            'historia lleva el acorazado Titan a Tesla Valley, añade una red '
+                            'eléctrica completa, expediciones a cuevas y dos mapas para Utopia '
+                            'Builder por 12.99 dólares.',
+                 'seo_title': 'Frostpunk 2 The Surge DLC: Tesla Valley, precio, plataformas | '
+                              'Noticias de juegos gratis online',
+                 'seo_desc': 'Frostpunk 2: The Surge, la expansión final, se lanzó el 14 de '
+                             'diciembre de 2026 con Tesla Valley, un generador Tesla, calefacción '
+                             'eléctrica y aprovechamiento de las ventiscas. Precio, plataformas, '
+                             'facciones y qué es gratis en el parche 1.7.0, además de juegos de '
+                             'estrategia gratis online.',
+                 'body': [('p',
+                           'La expansión Frostpunk 2: The Surge es el momento en el que uno de los '
+                           'grandes juegos de estrategia de la década dice adiós. Lanzada el 14 de '
+                           'diciembre de 2026 en PC, PlayStation 5 y Xbox Series X|S, The Surge es '
+                           'la tercera y última expansión de historia del constructor de ciudades '
+                           'heladas de 11 bit studios, con un precio de 12.99 dólares en Steam, y '
+                           'cierra el contenido narrativo del juego con una idea audaz: ¿y si la '
+                           'ventisca, la tormenta que ha matado a tu gente durante dos juegos, '
+                           'pudiera aprovecharse como electricidad? Para los aficionados a los '
+                           'juegos de estrategia, a los constructores de ciudades y a los juegos '
+                           'gratis online por igual, es un capítulo final muy apropiado, porque '
+                           'convierte al enemigo más antiguo de Frostpunk en su recurso más '
+                           'nuevo.'),
+                          ('h2', '¿Qué es The Surge y cuándo se lanzó?'),
+                          ('p',
+                           '11 bit studios anunció el lanzamiento el 14 de diciembre de 2026, la '
+                           'fecha fijada por primera vez en su anuncio del 2 de noviembre, y la '
+                           'expansión llegó ese mismo día a PC y consolas. The Surge sigue a '
+                           'Fractured Utopias y Breach of Trust como la tercera expansión, y el '
+                           'estudio ha dejado claro que es el último escenario centrado en la '
+                           'historia para Frostpunk 2: a partir de ahora, el soporte pasará a ser '
+                           'de mantenimiento, es decir, parches y correcciones en lugar de nuevos '
+                           'sistemas o una cuarta expansión. Los propietarios de la Deluxe Edition '
+                           'ya tienen The Surge incluido junto con las expansiones anteriores y '
+                           'deberían revisar su biblioteca antes de comprar nada, mientras que '
+                           'todos los demás necesitan el juego base, que cuesta 44.99 dólares en '
+                           'Steam, porque The Surge es contenido descargable, no un lanzamiento '
+                           'independiente.'),
+                          ('p',
+                           'Ese carácter definitivo importa. Frostpunk 2 se lanzó como una secuela '
+                           'más grande y más política sobre gobernar una ciudad en lugar de '
+                           'limitarse a sobrevivir a un invierno, y cada una de sus expansiones '
+                           'puso a prueba una fantasía distinta: la libertad del modo sandbox, una '
+                           'crisis contenida y ahora un viaje de despedida. The Surge es '
+                           'deliberadamente un escenario narrativo independiente en lugar de una '
+                           'continuación de tu partida guardada, así que los veteranos pueden '
+                           'empezarlo desde cero y juzgarlo por sus propios méritos. Si disfrutas '
+                           'de ese tipo de planificación bajo presión en sesiones más cortas, '
+                           'nuestros {cat:strategy|juegos de estrategia} y '
+                           '{game:tower-defense-kingdom|Tower Defense Kingdom} en GoPlayNova '
+                           'ofrecen la misma tensión de defender la ciudad en juegos gratis online '
+                           'que puedes abrir en segundos, sin descarga.'),
+                          ('h2', 'Tesla Valley: el Titan llega al final de su viaje'),
+                          ('p',
+                           'La campaña está ambientada en 1899. Los supervivientes de Philadelphia '
+                           'han pasado años a bordo del Titan, un colosal acorazado que se '
+                           'arrastra sobre el hielo, y su viaje termina en Tesla Valley, un '
+                           'desfiladero helado en la corteza de hielo de lo que una vez fue '
+                           'Missouri. Allí, entre las ruinas de los experimentos de Nikola Tesla, '
+                           'se alza una máquina que podría cambiarlo todo: un generador Tesla '
+                           'capaz de calentar una ciudad con electricidad en lugar de carbón y '
+                           'vapor. La historia se desarrolla en tres actos con caminos ramificados '
+                           'y varios finales, así que el valle no es solo un mapa nuevo: es una '
+                           'decisión sobre en qué tipo de futuro creen los supervivientes.'),
+                          ('p',
+                           'Dos nuevas facciones encarnan ese debate. Los Highbrows son pensadores '
+                           'obsesivos que ven la Máquina como una seguridad impenetrable y eterna, '
+                           'una respuesta definitiva al frío. Los Rovers son supervivientes duros '
+                           'recogidos de Frostland por el camino, y ven la misma máquina de otra '
+                           'manera: como la clave para reparar el Titan y continuar el viaje hacia '
+                           'el sur. Como siempre en Frostpunk, las mecánicas y la política son el '
+                           'mismo sistema: cada ley, cada elección de investigación y cada '
+                           'distrito con calefacción empuja tu ciudad hacia una visión de la '
+                           'supervivencia o hacia la otra, y los finales recuerdan lo que '
+                           'elegiste.'),
+                          ('h2',
+                           'Una red eléctrica completa: generadores, turbinas, centros de baterías '
+                           'y mástiles de cobre'),
+                          ('p',
+                           'En lo mecánico, The Surge añade una infraestructura eléctrica '
+                           'completamente nueva. Implementas el generador Tesla y construyes una '
+                           'red eléctrica avanzada a partir de centrales eléctricas, turbinas '
+                           'eólicas, centros de baterías y mástiles conductores de cobre, '
+                           'desbloqueando tecnologías potenciadas eléctricamente a medida que la '
+                           'red crece. El truco estrella es aprovechar la ventisca: las turbinas '
+                           'eólicas convierten las tormentas más mortíferas en energía almacenada, '
+                           'de modo que las semanas que antes pasabas simplemente resistiendo se '
+                           'convierten en semanas de carga de tus baterías. Es una hermosa '
+                           'inversión del miedo central de la serie, y cambia la planificación '
+                           'urbana desde la base, porque ahora los distritos quieren estar cerca '
+                           'de los mástiles y los centros, no solo cerca del calor.'),
+                          ('p',
+                           'La exploración también se amplía. Las nuevas expediciones de '
+                           'excavación de cuevas descubren ciudades enterradas, los experimentos '
+                           'abandonados de Tesla y una misteriosa comunidad llamada los Grinners, '
+                           'dando a tus exploradores algo más extraño que simples reservas de '
+                           'suministros para llevar a casa. Los jugadores de sandbox tampoco '
+                           'quedan olvidados: The Surge añade dos mapas nuevos para el modo Utopia '
+                           'Builder, de modo que el sistema eléctrico puede probarse en ciudades '
+                           'libres mucho después de terminar la campaña de tres actos. Los buenos '
+                           'constructores de ciudades viven de ese ciclo de construir, tensar y '
+                           'reconstruir, el mismo ciclo que hace que los juegos de magnate y '
+                           'gestión en el navegador sean tan difíciles de dejar entre sesiones.'),
+                          ('h2', '¿Qué es gratis para todos en el parche 1.7.0?'),
+                          ('p',
+                           'No todo lo de la actualización de diciembre está detrás del precio de '
+                           '12.99 dólares. El parche gratuito 1.7.0 llegó el mismo día para todos '
+                           'los propietarios de Frostpunk 2 y ya incluye gran parte del nuevo '
+                           'sistema eléctrico, de modo que los jugadores que disfrutan '
+                           'principalmente de Utopia Builder pueden probar las nuevas mecánicas de '
+                           'energía antes de decidir si la campaña de Tesla Valley merece la pena '
+                           'pagarla. Es un reparto justo: los sistemas se comparten con toda la '
+                           'comunidad, mientras que el escenario narrativo, sus facciones, finales '
+                           'y mapas son la despedida de pago. Como en cualquier lanzamiento, en '
+                           'los días posteriores a la salida llegaron correcciones rápidas, así '
+                           'que conviene comprobar que tu juego está totalmente actualizado antes '
+                           'de empezar la campaña.'),
+                          ('p',
+                           'Para los recién llegados, sin embargo, The Surge no es el punto de '
+                           'entrada. La expansión presupone que ya entiendes el calor, las '
+                           'facciones y las leyes, y congelará encantada una ciudad dirigida por '
+                           'un Steward primerizo. El camino sensato es primero el juego base, '
+                           'luego las expansiones en orden, con The Surge al final, exactamente '
+                           'como 11 bit studios diseñó el arco. Los jugadores que quieran una '
+                           'primera muestra más suave de estrategia de supervivencia pueden '
+                           'calentar motores con juegos gratis online como '
+                           '{game:monster-survivors|Monster Survivors} o explorar la '
+                           '{articles|sección de artículos de GoPlayNova} completa para conocer '
+                           'las otras grandes historias de estrategia y supervivencia del mes.'),
+                          ('h2',
+                           'Por qué The Surge importa para los aficionados a la estrategia y a los '
+                           'juegos gratis online'),
+                          ('p',
+                           'The Surge cierra Frostpunk 2 en un momento en el que los juegos de '
+                           'estrategia prosperan en todas partes: en PC y consolas con '
+                           'simulaciones profundas, en Android con éxitos de gestión, y en el '
+                           'navegador con juegos instantáneos de defensa de torres, magnate y '
+                           'ciudades que no necesitan instalación. Su lección para todo el género '
+                           'es que una expansión final no necesita ser más grande: necesita una '
+                           'idea clara y memorable. Convertir la ventisca en energía es esa idea, '
+                           'y replantea el temor acumulado de dos juegos en una sola mecánica. El '
+                           'propio universo de Frostpunk continúa, con Frostpunk 1886, una '
+                           'reinterpretación del primer juego, prevista para 2027, así que esta '
+                           'despedida es a un capítulo, no al mundo helado.'),
+                          ('p',
+                           'Tanto si navegas con el Titan hasta Tesla Valley esta semana como si '
+                           'simplemente observas la tormenta desde una pantalla más cálida, The '
+                           'Surge es un final seguro de sí mismo: una nueva red que dominar, una '
+                           'máquina sobre la que debatir y una ciudad cuyas luces por fin hacen '
+                           'retroceder el blanco. Seguiremos las tendencias de estrategia, '
+                           'supervivencia y juegos en el navegador en nuestros artículos, junto a '
+                           'los juegos gratis online que permiten a cualquiera poner a prueba su '
+                           'instinto constructor de ciudades en minutos.'),
+                          ('h2', 'Preguntas frecuentes sobre Frostpunk 2: The Surge'),
+                          ('p',
+                           '¿Cuándo se lanzó Frostpunk 2: The Surge y en qué plataformas? Se lanzó '
+                           'el 14 de diciembre de 2026 en PC, PlayStation 5 y Xbox Series X|S, '
+                           'como la tercera y última expansión de historia de Frostpunk 2, '
+                           'desarrollada y publicada por 11 bit studios.'),
+                          ('p',
+                           '¿Cuánto cuesta The Surge y necesito el juego base? Cuesta 12.99 '
+                           'dólares en Steam y requiere el juego base, que cuesta 44.99 dólares. '
+                           'Los propietarios de la Deluxe Edition ya tienen The Surge incluido con '
+                           'las demás expansiones y deberían revisar su biblioteca antes de '
+                           'comprar.'),
+                          ('p',
+                           '¿Qué añade The Surge? Una campaña en Tesla Valley de tres actos '
+                           'ambientada en 1899 con caminos ramificados y varios finales, el '
+                           'acorazado Titan, las facciones Highbrows y Rovers, un generador Tesla '
+                           'y una red eléctrica completa de centrales eléctricas, turbinas '
+                           'eólicas, centros de baterías y mástiles de cobre, aprovechamiento de '
+                           'las ventiscas, expediciones a cuevas, los Grinners y dos mapas nuevos '
+                           'para Utopia Builder.'),
+                          ('p',
+                           '¿Hay algo gratis y es esta realmente la última expansión? Sí: el '
+                           'parche gratuito 1.7.0 llegó el mismo día para todos los propietarios '
+                           'con gran parte del sistema eléctrico. 11 bit studios califica The '
+                           'Surge como el escenario final centrado en la historia, con un soporte '
+                           'posterior limitado al mantenimiento, mientras que Frostpunk 1886 está '
+                           'previsto para 2027.')]},
+          'pt': {'title': 'Frostpunk 2: The Surge é a expansão final — Tesla Valley, calor '
+                          'elétrico e Whiteouts transformados em energia',
+                 'excerpt': 'Frostpunk 2: The Surge foi lançado a 14 de dezembro de 2026 para PC, '
+                            'PlayStation 5 e Xbox Series X|S. A terceira e última expansão de '
+                            'história leva o couraçado Titan até Tesla Valley, acrescenta uma rede '
+                            'elétrica completa, expedições a grutas e dois mapas para o Utopia '
+                            'Builder por 12.99 dólares.',
+                 'seo_title': 'Frostpunk 2 The Surge DLC: Tesla Valley, preço, plataformas | '
+                              'Notícias de jogos grátis online',
+                 'seo_desc': 'Frostpunk 2: The Surge, a expansão final, foi lançado a 14 de '
+                             'dezembro de 2026 com Tesla Valley, um Tesla Generator, aquecimento '
+                             'elétrico e aproveitamento dos Whiteouts. Preço, plataformas, fações '
+                             'e o que é grátis no patch 1.7.0, além de jogos de estratégia grátis '
+                             'online.',
+                 'body': [('p',
+                           'A expansão Frostpunk 2: The Surge é o momento em que um dos grandes '
+                           'jogos de estratégia da década se despede. Lançada a 14 de dezembro de '
+                           '2026 para PC, PlayStation 5 e Xbox Series X|S, The Surge é a terceira '
+                           'e última expansão de história do jogo de construção de cidades geladas '
+                           'da 11 bit studios, com um preço de 12.99 dólares no Steam, e encerra o '
+                           'conteúdo de história do jogo com uma ideia ousada: e se o Whiteout — a '
+                           'tempestade que matou o seu povo ao longo de dois jogos — pudesse ser '
+                           'aproveitado como eletricidade? Para os fãs de jogos de estratégia, de '
+                           'construtores de cidades e de jogos grátis online, é um capítulo final '
+                           'à altura, porque transforma o inimigo mais antigo de Frostpunk no seu '
+                           'mais recente recurso.'),
+                          ('h2', 'O que é The Surge e quando foi lançado?'),
+                          ('p',
+                           'A 11 bit studios anunciou o lançamento a 14 de dezembro de 2026, a '
+                           'data inicialmente fixada no seu anúncio de 2 de novembro, e a expansão '
+                           'ficou disponível no mesmo dia para PC e consolas. The Surge segue-se a '
+                           'Fractured Utopias e Breach of Trust como a terceira expansão, e o '
+                           'estúdio deixou claro que é o último cenário orientado pela história '
+                           'para Frostpunk 2: a partir daqui, o apoio passa a ser de manutenção, '
+                           'ou seja, patches e correções em vez de novos sistemas ou de uma quarta '
+                           'expansão. Os proprietários da Deluxe Edition já têm The Surge incluído '
+                           'juntamente com as expansões anteriores e devem verificar a sua '
+                           'biblioteca antes de comprar o que quer que seja, enquanto todos os '
+                           'outros precisam do jogo base, que custa 44.99 dólares no Steam, porque '
+                           'The Surge é conteúdo descarregável, não um lançamento autónomo.'),
+                          ('p',
+                           'Esse caráter definitivo é importante. Frostpunk 2 foi lançado como uma '
+                           'sequela maior e mais política, sobre governar uma cidade em vez de '
+                           'simplesmente sobreviver a um inverno, e cada uma das suas expansões '
+                           'testou uma fantasia diferente: liberdade em modo sandbox, uma crise '
+                           'contida e, agora, uma viagem de despedida. The Surge é deliberadamente '
+                           'um cenário de história autónomo, em vez de uma continuação do seu save '
+                           'existente, pelo que os veteranos podem começá-lo do zero e avaliá-lo '
+                           'nos seus próprios termos. Se gosta desse tipo de planeamento sob '
+                           'pressão em sessões mais curtas, os nossos {cat:strategy|jogos de '
+                           'estratégia} e {game:tower-defense-kingdom|Tower Defense Kingdom} na '
+                           'GoPlayNova oferecem a mesma tensão de defender a cidade em jogos '
+                           'grátis online que pode abrir em segundos, sem qualquer descarga.'),
+                          ('h2', 'Tesla Valley: o Titan chega ao fim da sua viagem'),
+                          ('p',
+                           'A campanha decorre em 1899. Os sobreviventes de Philadelphia passaram '
+                           'anos a bordo do Titan, um couraçado colossal que avança lentamente '
+                           'sobre o gelo, e a sua viagem termina em Tesla Valley, uma garganta '
+                           'gelada na crosta de gelo daquilo que outrora foi o Missouri. Ali, '
+                           'entre as ruínas das experiências de Nikola Tesla, ergue-se uma máquina '
+                           'que pode mudar tudo: um Tesla Generator capaz de aquecer uma cidade '
+                           'com eletricidade em vez de carvão e vapor. A história desenrola-se em '
+                           'três atos, com caminhos ramificados e vários finais, pelo que o vale '
+                           'não é apenas um mapa novo — é uma decisão sobre que tipo de futuro os '
+                           'sobreviventes acreditam ser possível.'),
+                          ('p',
+                           'Duas novas fações encarnam esse debate. Os Highbrows são pensadores '
+                           'obsessivos que veem a Máquina como uma segurança impenetrável e '
+                           'eterna, uma resposta final ao frio. Os Rovers são sobreviventes '
+                           'resistentes recolhidos ao longo do caminho na Frostland e veem a mesma '
+                           'máquina de outra forma: como a chave para reparar o Titan e continuar '
+                           'a viagem para sul. Como sempre em Frostpunk, a mecânica e a política '
+                           'são o mesmo sistema — cada lei, cada escolha de investigação e cada '
+                           'distrito aquecido empurra a sua cidade para uma visão de sobrevivência '
+                           'ou para a outra, e os finais recordam aquilo que escolheu.'),
+                          ('h2',
+                           'Uma rede elétrica completa: geradores, turbinas, centros de baterias e '
+                           'mastros de cobre'),
+                          ('p',
+                           'Em termos de mecânica, The Surge acrescenta uma infraestrutura '
+                           'elétrica inteiramente nova. Implementa o Tesla Generator e constrói '
+                           'uma rede de energia avançada a partir de centrais elétricas, turbinas '
+                           'eólicas, centros de baterias e mastros condutores de cobre, '
+                           'desbloqueando tecnologias melhoradas eletricamente à medida que a rede '
+                           'cresce. O truque principal é aproveitar o Whiteout: as turbinas '
+                           'eólicas transformam as tempestades mais mortíferas em energia '
+                           'armazenada, pelo que as semanas que antes passava simplesmente a '
+                           'resistir se tornam semanas a carregar as suas baterias. É uma inversão '
+                           'belíssima do medo central da série e muda o planeamento da cidade '
+                           'desde a base, porque os distritos passam a querer ficar perto dos '
+                           'mastros e dos centros, e não apenas perto do calor.'),
+                          ('p',
+                           'A exploração também se expande. Novas expedições de escavação em '
+                           'grutas descobrem cidades enterradas, experiências abandonadas de Tesla '
+                           'e uma comunidade misteriosa chamada Grinners, dando aos seus '
+                           'exploradores algo mais estranho do que reservas de mantimentos para '
+                           'trazer para casa. Os jogadores de sandbox também não são esquecidos: '
+                           'The Surge acrescenta dois novos mapas para o modo Utopia Builder, pelo '
+                           'que o sistema elétrico pode ser testado em cidades livres muito depois '
+                           'de a campanha em três atos estar terminada. Os bons construtores de '
+                           'cidades vivem desse ciclo de construir, forçar os limites e '
+                           'reconstruir, o mesmo ciclo que torna os jogos tycoon e de gestão no '
+                           'navegador tão difíceis de largar entre sessões.'),
+                          ('h2', 'O que é grátis para todos no patch 1.7.0?'),
+                          ('p',
+                           'Nem tudo na atualização de dezembro está atrás do preço de 12.99 '
+                           'dólares. O patch gratuito 1.7.0 chegou no mesmo dia para todos os '
+                           'proprietários de Frostpunk 2 e já inclui grande parte do novo sistema '
+                           'elétrico, pelo que os jogadores que apreciam sobretudo o Utopia '
+                           'Builder podem experimentar as novas mecânicas de energia antes de '
+                           'decidir se a campanha de Tesla Valley vale o dinheiro. É uma divisão '
+                           'justa: os sistemas são partilhados com toda a comunidade, enquanto o '
+                           'cenário de história, as suas fações, finais e mapas são a despedida '
+                           'paga. Como em qualquer lançamento, seguiram-se correções rápidas nos '
+                           'dias após o lançamento, pelo que é sensato verificar se o seu jogo '
+                           'está totalmente atualizado antes de começar a campanha.'),
+                          ('p',
+                           'Para os recém-chegados, contudo, The Surge não é o ponto de entrada. A '
+                           'expansão pressupõe que já compreende o calor, as fações e as leis, e '
+                           'congelará alegremente uma cidade gerida por um Steward de primeira '
+                           'viagem. O caminho sensato é primeiro o jogo base, depois as expansões '
+                           'por ordem, com The Surge no fim — exatamente como a 11 bit studios '
+                           'concebeu o arco. Os jogadores que querem um primeiro contacto mais '
+                           'suave com a estratégia de sobrevivência podem aquecer com jogos grátis '
+                           'online como {game:monster-survivors|Monster Survivors} ou percorrer '
+                           'toda a {articles|secção de artigos da GoPlayNova} para conhecer as '
+                           'outras grandes histórias de estratégia e sobrevivência do mês.'),
+                          ('h2',
+                           'Porque é que The Surge é importante para os fãs de estratégia e de '
+                           'jogos grátis online'),
+                          ('p',
+                           'The Surge encerra Frostpunk 2 num momento em que os jogos de '
+                           'estratégia prosperam em todo o lado: no PC e nas consolas com '
+                           'simulações profundas, no Android com sucessos de gestão e no navegador '
+                           'com jogos instantâneos de tower defense, tycoon e construção de '
+                           'cidades que não precisam de instalação. A sua lição para todo o género '
+                           'é que uma expansão final não precisa de ser maior — precisa de uma '
+                           'ideia clara e memorável. Transformar o Whiteout em energia é essa '
+                           'ideia, e reformula o terror de dois jogos numa única mecânica. O '
+                           'próprio universo Frostpunk continua, com Frostpunk 1886, uma '
+                           'reimaginação do primeiro jogo, previsto para 2027, pelo que esta '
+                           'despedida é de um capítulo, não do mundo gelado.'),
+                          ('p',
+                           'Quer navegue com o Titan até Tesla Valley esta semana, quer '
+                           'simplesmente observe a tempestade a partir de um ecrã mais quente, The '
+                           'Surge é um final confiante: uma nova rede para dominar, uma máquina '
+                           'sobre a qual discutir e uma cidade cujas luzes finalmente fazem frente '
+                           'ao branco. Continuaremos a acompanhar as tendências de estratégia, '
+                           'sobrevivência e jogos no navegador nos nossos artigos, juntamente com '
+                           'os jogos grátis online que permitem a qualquer pessoa testar os seus '
+                           'instintos de construção de cidades em minutos.'),
+                          ('h2', 'Perguntas frequentes sobre Frostpunk 2: The Surge'),
+                          ('p',
+                           'Quando foi lançado Frostpunk 2: The Surge e em que plataformas? Foi '
+                           'lançado a 14 de dezembro de 2026 para PC, PlayStation 5 e Xbox Series '
+                           'X|S, como a terceira e última expansão de história de Frostpunk 2, '
+                           'desenvolvido e publicado pela 11 bit studios.'),
+                          ('p',
+                           'Quanto custa The Surge e preciso do jogo base? Custa 12.99 dólares no '
+                           'Steam e requer o jogo base, que custa 44.99 dólares. Os proprietários '
+                           'da Deluxe Edition já têm The Surge incluído com as outras expansões e '
+                           'devem verificar a sua biblioteca antes de comprar.'),
+                          ('p',
+                           'O que acrescenta The Surge? Uma campanha em Tesla Valley em três atos, '
+                           'ambientada em 1899, com caminhos ramificados e vários finais, o '
+                           'couraçado Titan, as fações Highbrows e Rovers, um Tesla Generator e '
+                           'uma rede elétrica completa de centrais elétricas, turbinas eólicas, '
+                           'centros de baterias e mastros de cobre, aproveitamento dos Whiteouts, '
+                           'expedições a grutas, os Grinners e dois novos mapas para o Utopia '
+                           'Builder.'),
+                          ('p',
+                           'Há alguma coisa grátis e é esta realmente a última expansão? Sim: o '
+                           'patch gratuito 1.7.0 chegou no mesmo dia para todos os proprietários, '
+                           'com grande parte do sistema elétrico. A 11 bit studios chama a The '
+                           'Surge o cenário final orientado pela história, com o apoio posterior '
+                           'limitado à manutenção, enquanto Frostpunk 1886 está previsto para '
+                           '2027.')]}}},
+{'date': '2026-12-27',
  'slug': 'subnautica-2-tar-trek-december-2026-tar-delta-frog-mech',
  'hero': 'subnautica-2-tar-trek-frog-mech-tar-delta-art.webp',
  'hero_kind': 'generated',
