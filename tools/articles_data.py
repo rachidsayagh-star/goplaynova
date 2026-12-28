@@ -17,6 +17,901 @@
 # Arabic copy is Fusha (owner order). No invented statistics or fake news.
 ARTICLES = [
  {'date': '2026-12-28',
+ 'slug': 'china-gaming-market-2026-record-371-billion-yuan-687-million-players',
+ 'hero': 'china-gaming-market-2026-shanghai-neon-art.webp',
+ 'hero_kind': 'generated',
+ 'inline': 'china-gaming-market-2026-shanghai-skyline-photo.webp',
+ 'inline_kind': 'real',
+ 'inline_alt': {'en': 'Shanghai skyline and Oriental Pearl Tower illuminated at night across the '
+                      'Huangpu River',
+                'ar': 'أفق شنغهاي وبرج لؤلؤة الشرق مضاءان ليلا عبر نهر هوانغبو',
+                'fr': "La skyline de Shanghai et la tour Perle de l'Orient illuminées la nuit au "
+                      'bord du fleuve Huangpu',
+                'es': 'El horizonte de Shanghái y la Torre Perla Oriental iluminados de noche '
+                      'junto al río Huangpu',
+                'pt': 'O horizonte de Xangai e a Torre Pérola Oriental iluminados à noite junto ao '
+                      'rio Huangpu'},
+ 'related': ['jewel-quest', 'territory-io-arena', 'monster-survivors', 'snake-arena'],
+ 'i18n': {'en': {'title': "China's Gaming Market Hits a Record 371.42 Billion Yuan in 2026, With "
+                          '687 Million Players',
+                 'excerpt': "China's game market set new records in 2026: 371.42 billion yuan in "
+                            'domestic sales, 687 million players and $23.72 billion earned '
+                            'overseas. Mobile, mini-games and merge puzzles explain where the '
+                            'growth is going.',
+                 'seo_title': 'China Gaming Market 2026: Record 371.42 Billion Yuan and 687 '
+                              'Million Players | GoPlayNova',
+                 'seo_desc': 'The 2026 China Game Industry Report, released 18 December in '
+                             'Shanghai, puts domestic sales at a record 371.42 billion yuan with '
+                             '687 million players and $23.72 billion overseas. Mobile, mini-games, '
+                             'esports and merge trends explained, plus free online games.',
+                 'body': [('p',
+                           "China's gaming market has closed 2026 with a new set of records. The "
+                           '2026 China Game Industry Report, released on 18 December at the China '
+                           'Game Industry Annual Conference in Shanghai, puts domestic game sales '
+                           'at 371.42 billion yuan for the year, up 5.88% on 2025, while the '
+                           'number of players rose 0.55% to 687 million. Both figures are all-time '
+                           'highs, even though growth slowed compared with the year before. For '
+                           'anyone who follows trending games, mobile gaming and free online '
+                           'games, the report is one of the clearest snapshots of where the '
+                           "world's largest player base is spending its time and money — and why "
+                           'instant, phone-first play keeps winning.'),
+                          ('h2', 'A record market, but a maturing one'),
+                          ('p',
+                           'The headline numbers tell two stories at once. On one side, 371.42 '
+                           'billion yuan in actual domestic sales revenue and 687 million users '
+                           'confirm China as a gaming giant that no publisher, platform or esports '
+                           'organiser can ignore. On the other, growth of 5.88% in revenue and '
+                           'just 0.55% in players shows a market that is maturing: almost everyone '
+                           'who wants to play already plays, so future growth has to come from '
+                           'better games, deeper engagement and new formats rather than simply '
+                           'adding new users. The figures were presented by Ao Ran, chairman of '
+                           'the Game Publishing Committee of the China Audio-Video and Digital '
+                           'Publishing Association, at the conference in Shanghai.'),
+                          ('p',
+                           'Chinese-developed games grew much faster than the market as a whole. '
+                           'Their domestic sales reached 323.83 billion yuan, up 11.24%, driven by '
+                           'long-lived hits that keep updating and by strong new releases. That '
+                           'means local studios are not only defending their home market, they are '
+                           'expanding their share of it. For players, the practical effect is a '
+                           'catalogue that keeps getting richer, from big mobile role-playing '
+                           'games to quick {cat:puzzle|puzzle games} you can finish in a coffee '
+                           'break, the same short-session logic that makes browser games so '
+                           'popular on GoPlayNova.'),
+                          ('h2', 'Mobile is still king: 72.27% of all sales'),
+                          ('p',
+                           'Mobile remained by far the largest segment, with 268.42 billion yuan '
+                           'in domestic revenue, up 4.41% and representing 72.27% of total sales. '
+                           'In other words, nearly three quarters of every yuan spent on games in '
+                           'China is spent on a phone. Inside the top 100 domestic mobile games by '
+                           'revenue, shooters climbed to first place with a 24.23% share, ahead of '
+                           'multiplayer online battle arena titles at 19.72% and role-playing '
+                           'games at 14.88%. Competitive, team-based play on phones is now the '
+                           "centre of the market, which also feeds the country's enormous esports "
+                           'audience.'),
+                          ('p',
+                           'PC client games also had a strong year, growing 9.64% to 85.69 billion '
+                           'yuan, or 23.07% of the market, helped by major mobile releases '
+                           'launching on PC at the same time. Console revenue slipped 0.14% to '
+                           '8.35 billion yuan, while traditional web games fell 0.97% to 4.28 '
+                           'billion yuan, an eleventh straight year of decline for that older '
+                           'format. The contrast is instructive: players have not abandoned big '
+                           'screens or browsers, but the winning formula is cross-platform access '
+                           'and instant entry, exactly the promise of modern HTML5 {articles|free '
+                           'online games} that run on any device without a download.'),
+                          ('h2', 'Mini-games are the fastest-growing format of all'),
+                          ('p',
+                           'The fastest growth in the whole report came from mini-program games, '
+                           'the small titles that open inside larger apps without a separate '
+                           'download. Their revenue jumped 34.51% to 72.01 billion yuan, with '
+                           'roughly 68% coming from in-game purchases and 32% from advertising, '
+                           'according to summaries of the report. That model will sound familiar '
+                           'to browser players: tap a link, play in seconds, no installation, no '
+                           'account wall. It is the same friction-free idea behind instant games '
+                           'on the open web, where a round of {game:jewel-quest|Jewel Quest} or a '
+                           'quick territory battle in {game:territory-io-arena|Territory.io Arena} '
+                           'starts before a store download would even finish.'),
+                          ('p',
+                           'Not every genre shared the growth. Anime-style mobile games fell 7.81% '
+                           'to 26.07 billion yuan, which the report linked to softer revenue from '
+                           'long-running titles, new releases that missed expectations and heavier '
+                           'competition. Domestic esports revenue rose 2.08% to 173.59 billion '
+                           'yuan, accounting for nearly half of the overall market, although its '
+                           'growth also slowed sharply. The lesson for developers everywhere is '
+                           'the same one browser portals learned years ago: novelty fades fast, '
+                           "and only games that keep evolving, or that respect the player's time "
+                           'in short satisfying sessions, hold their audience.'),
+                          ('h2', 'Chinese games earned a record $23.72 billion overseas'),
+                          ('p',
+                           'The export story is even stronger than the domestic one. Overseas '
+                           'sales of Chinese-developed games reached a record $23.72 billion in '
+                           '2026, up 15.96% year on year and exceeding 100 billion yuan for the '
+                           'seventh consecutive year. Mobile titles accounted for $22.01 billion '
+                           "of that total, up 19.12%, so the phone is not only China's biggest "
+                           'platform at home, it is also its biggest export. The United States '
+                           'remained the top foreign market with 32.67% of overseas mobile '
+                           'revenue, followed by Japan at 13.15% and South Korea at 7.05%, '
+                           'although their combined 52.87% share fell as Japan and South Korea '
+                           'dipped. Germany, Australia and the United Kingdom ranked fourth to '
+                           'sixth with a combined 13.42%.'),
+                          ('p',
+                           'What sells abroad is changing too. Among the top 100 Chinese mobile '
+                           'games overseas, strategy titles still led with 43.41% of revenue, but '
+                           'merge games rose to second place with 20.15%, ahead of role-playing '
+                           'games at 8.56%. Merge puzzles, where players combine matching items to '
+                           'create new ones, have quietly become one of the most valuable genres '
+                           'in mobile gaming worldwide. If you want to feel why, try the '
+                           'satisfying loop of our {cat:match-3|match-3 games} and sorting '
+                           'puzzles, which use the same combine-and-clear pleasure in instant '
+                           'browser form, with no download and no payment required to start.'),
+                          ('h2', 'AI, licences and what comes next'),
+                          ('p',
+                           'The conference also looked at how games are being made. A separate '
+                           "report cited at the event found that about 80% of China's 50 "
+                           'highest-revenue game companies have disclosed artificial intelligence '
+                           'plans, around 56% have set up an AI lab or dedicated team, and about '
+                           '36% are building their own models, tools or engines. Among small '
+                           'independent teams surveyed, generating art was the most common use of '
+                           'AI, while copyright risk was named the biggest drawback. At the same '
+                           'time, regulators kept approving new games at a fast pace, with the '
+                           "year's licence total approaching 2,000 by late November, keeping the "
+                           'release pipeline full for 2027.'),
+                          ('p',
+                           'For players outside China, the practical takeaway is simple. The '
+                           'trends in this report — mobile first, mini-games and instant play '
+                           'growing fastest, merge and strategy earning the most abroad, esports '
+                           'taking nearly half the market — are the same trends shaping free '
+                           'online games everywhere. You do not need a console or a gaming PC to '
+                           'join in: GoPlayNova offers more than 120 free online games in your '
+                           'browser, from {game:monster-survivors|Monster Survivors} to '
+                           '{game:snake-arena|Snake Arena}, playable in seconds on phone, tablet '
+                           "or computer. As China's 687 million players prove, the future of "
+                           'gaming belongs to games that start instantly and respect your time.'),
+                          ('h2', "Frequently asked questions about China's gaming market in 2026"),
+                          ('p',
+                           "How big is China's gaming market in 2026? Domestic sales reached a "
+                           'record 371.42 billion yuan, up 5.88% year on year, with 687 million '
+                           'players, up 0.55%, according to the 2026 China Game Industry Report '
+                           'released on 18 December 2026 in Shanghai.'),
+                          ('p',
+                           'How much did Chinese games earn overseas? A record $23.72 billion, up '
+                           '15.96%, with mobile games contributing $22.01 billion. The United '
+                           'States, Japan and South Korea remained the top three foreign markets, '
+                           'while strategy and merge games earned the most abroad.'),
+                          ('p',
+                           'Which segment grew fastest? Mini-program games, the small titles that '
+                           'open inside larger apps without a download, grew 34.51% to 72.01 '
+                           'billion yuan. Mobile overall remained the largest segment at 268.42 '
+                           'billion yuan, or 72.27% of domestic sales.'),
+                          ('p',
+                           'What does this mean for free online games players? The fastest growth '
+                           'is in instant, no-download play, the same model as HTML5 browser '
+                           'games. You can play more than 120 free online games on GoPlayNova '
+                           'right now, on any device, with no account and no installation.')]},
+          'ar': {'title': 'سوق الألعاب في الصين يحقق رقما قياسيا قدره 371.42 مليار يوان في 2026، '
+                          'مع 687 مليون لاعب',
+                 'excerpt': 'سجل سوق الألعاب في الصين أرقاما قياسية جديدة في 2026: مبيعات محلية '
+                            'بقيمة 371.42 مليار يوان، و687 مليون لاعب، و23.72 مليار دولار حققتها '
+                            'الألعاب الصينية في الخارج. ألعاب الهاتف والألعاب المصغرة وألغاز الدمج '
+                            'توضح إلى أين يتجه النمو.',
+                 'seo_title': 'سوق الألعاب في الصين 2026: رقم قياسي 371.42 مليار يوان و687 مليون '
+                              'لاعب | GoPlayNova',
+                 'seo_desc': 'يضع تقرير صناعة الألعاب في الصين لعام 2026، الصادر في 18 ديسمبر في '
+                             'شنغهاي، المبيعات المحلية عند رقم قياسي قدره 371.42 مليار يوان مع 687 '
+                             'مليون لاعب و23.72 مليار دولار في الخارج. شرح لاتجاهات ألعاب الهاتف '
+                             'والألعاب المصغرة والرياضات الإلكترونية والدمج، إضافة إلى ألعاب '
+                             'مجانية أونلاين.',
+                 'body': [('p',
+                           'أنهى سوق الألعاب في الصين عام 2026 بسلسلة جديدة من الأرقام القياسية. '
+                           'فقد وضع تقرير صناعة الألعاب في الصين لعام 2026، الصادر في 18 ديسمبر '
+                           'خلال المؤتمر السنوي لصناعة الألعاب في الصين في شنغهاي، مبيعات الألعاب '
+                           'المحلية عند 371.42 مليار يوان خلال العام، بزيادة قدرها 5.88% مقارنة '
+                           'بعام 2025، بينما ارتفع عدد اللاعبين بنسبة 0.55% ليصل إلى 687 مليون '
+                           'لاعب. وكلا الرقمين هو الأعلى على الإطلاق، رغم أن النمو تباطأ مقارنة '
+                           'بالعام السابق. وبالنسبة إلى كل من يتابع الألعاب الرائجة وألعاب الهاتف '
+                           'والألعاب المجانية أونلاين، يعد هذا التقرير من أوضح الصور عن أين تنفق '
+                           'أكبر قاعدة لاعبين في العالم وقتها ومالها، ولماذا يواصل اللعب الفوري '
+                           'الذي يضع الهاتف أولا تحقيق الفوز.'),
+                          ('h2', 'سوق قياسي، لكنه سوق ينضج'),
+                          ('p',
+                           'تروي الأرقام الرئيسية قصتين في الوقت نفسه. فمن جهة، تؤكد مبيعات محلية '
+                           'فعلية بقيمة 371.42 مليار يوان و687 مليون مستخدم أن الصين عملاق في عالم '
+                           'الألعاب لا يستطيع أي ناشر أو منصة أو منظم للرياضات الإلكترونية تجاهله. '
+                           'ومن جهة أخرى، يظهر نمو الإيرادات بنسبة 5.88% ونمو اللاعبين بنسبة 0.55% '
+                           'فقط سوقا ينضج: فكل من يريد اللعب يلعب بالفعل تقريبا، ولذلك يجب أن يأتي '
+                           'النمو المقبل من ألعاب أفضل وتفاعل أعمق وصيغ جديدة، لا من مجرد إضافة '
+                           'مستخدمين جدد. وقد قدم الأرقام آو ران، رئيس لجنة نشر الألعاب التابعة '
+                           'للجمعية الصينية للصوتيات والمرئيات والنشر الرقمي، خلال المؤتمر في '
+                           'شنغهاي.'),
+                          ('p',
+                           'نمت الألعاب المطورة في الصين بوتيرة أسرع بكثير من السوق ككل. فقد بلغت '
+                           'مبيعاتها المحلية 323.83 مليار يوان، بزيادة قدرها 11.24%، بدفع من '
+                           'نجاحات طويلة العمر تواصل الحصول على التحديثات ومن إصدارات جديدة قوية. '
+                           'وهذا يعني أن الاستوديوهات المحلية لا تدافع عن سوقها الداخلي فحسب، بل '
+                           'توسع حصتها منه أيضا. وبالنسبة إلى اللاعبين، فإن الأثر العملي هو كتالوج '
+                           'يواصل الازدياد ثراء، من ألعاب تقمص الأدوار الكبيرة على الهاتف إلى '
+                           '{cat:puzzle|ألعاب الألغاز} السريعة التي يمكنك إنهاؤها في استراحة قهوة، '
+                           'وهي منطق الجلسات القصيرة نفسه الذي يجعل ألعاب المتصفح شديدة الشعبية '
+                           'على GoPlayNova.'),
+                          ('h2', 'الهاتف ما زال الملك: 72.27% من جميع المبيعات'),
+                          ('p',
+                           'ظلت ألعاب الهاتف بفارق كبير القطاع الأكبر، بإيرادات محلية قدرها 268.42 '
+                           'مليار يوان، بزيادة قدرها 4.41% وتمثل 72.27% من إجمالي المبيعات. '
+                           'وبعبارة أخرى، فإن ما يقرب من ثلاثة أرباع كل يوان ينفق على الألعاب في '
+                           'الصين ينفق على الهاتف. وداخل أفضل 100 لعبة هاتف محلية من حيث '
+                           'الإيرادات، صعدت ألعاب التصويب إلى المركز الأول بحصة قدرها 24.23%، '
+                           'متقدمة على ألعاب ساحة المعركة الجماعية عبر الإنترنت بنسبة 19.72% '
+                           'وألعاب تقمص الأدوار بنسبة 14.88%. وأصبح اللعب التنافسي القائم على '
+                           'الفريق على الهواتف الآن مركز السوق، وهو ما يغذي أيضا جمهور الرياضات '
+                           'الإلكترونية الضخم في البلاد.'),
+                          ('p',
+                           'حققت ألعاب الحاسوب الشخصي بدورها عاما قويا، إذ نمت بنسبة 9.64% لتصل '
+                           'إلى 85.69 مليار يوان، أو 23.07% من السوق، بمساعدة إصدارات كبرى على '
+                           'الهاتف أطلقت على الحاسوب الشخصي في الوقت نفسه. وتراجعت إيرادات أجهزة '
+                           'الألعاب المنزلية بنسبة 0.14% إلى 8.35 مليار يوان، بينما انخفضت ألعاب '
+                           'الويب التقليدية بنسبة 0.97% إلى 4.28 مليار يوان، في عام الحادي عشر على '
+                           'التوالي من التراجع لهذه الصيغة الأقدم. والتباين هنا مفيد: فاللاعبون لم '
+                           'يتخلوا عن الشاشات الكبيرة أو المتصفحات، لكن الصيغة الفائزة هي الوصول '
+                           'عبر منصات متعددة والدخول الفوري، وهو بالضبط وعد {articles|الألعاب '
+                           'المجانية أونلاين} الحديثة بتقنية HTML5 التي تعمل على أي جهاز دون '
+                           'تنزيل.'),
+                          ('h2', 'الألعاب المصغرة هي الصيغة الأسرع نموا على الإطلاق'),
+                          ('p',
+                           'جاء النمو الأسرع في التقرير كله من ألعاب البرامج المصغرة، وهي الألعاب '
+                           'الصغيرة التي تفتح داخل تطبيقات أكبر دون تنزيل منفصل. فقد قفزت '
+                           'إيراداتها بنسبة 34.51% لتصل إلى 72.01 مليار يوان، وجاء نحو 68% منها من '
+                           'المشتريات داخل اللعبة و32% من الإعلانات، وفقا لملخصات التقرير. وسيبدو '
+                           'هذا النموذج مألوفا للاعبي المتصفح: انقر على رابط، والعب في ثوان، دون '
+                           'تثبيت ودون جدار حساب. إنها فكرة انعدام الاحتكاك نفسها التي تقف وراء '
+                           'الألعاب الفورية على الويب المفتوح، حيث تبدأ جولة في '
+                           '{game:jewel-quest|Jewel Quest} أو معركة أراض سريعة في '
+                           '{game:territory-io-arena|Territory.io Arena} قبل أن ينتهي حتى تنزيل من '
+                           'المتجر.'),
+                          ('p',
+                           'لم تشارك كل الأنواع في هذا النمو. فقد انخفضت ألعاب الهاتف بأسلوب '
+                           'الأنمي بنسبة 7.81% إلى 26.07 مليار يوان، وربط التقرير ذلك بتراجع '
+                           'إيرادات الألعاب طويلة العمر، وإصدارات جديدة لم تحقق التوقعات، ومنافسة '
+                           'أشد. وارتفعت إيرادات الرياضات الإلكترونية المحلية بنسبة 2.08% إلى '
+                           '173.59 مليار يوان، بما يمثل ما يقرب من نصف السوق ككل، رغم أن نموها '
+                           'تباطأ بشدة أيضا. والدرس للمطورين في كل مكان هو الدرس نفسه الذي تعلمته '
+                           'بوابات ألعاب المتصفح قبل سنوات: يتلاشى الجِدّة بسرعة، ولا تحتفظ '
+                           'بجمهورها إلا الألعاب التي تواصل التطور، أو التي تحترم وقت اللاعب في '
+                           'جلسات قصيرة مرضية.'),
+                          ('h2',
+                           'الألعاب الصينية حققت رقما قياسيا قدره 23.72 مليار دولار في الخارج'),
+                          ('p',
+                           'قصة التصدير أقوى حتى من قصة السوق المحلي. فقد بلغت المبيعات الخارجية '
+                           'للألعاب المطورة في الصين رقما قياسيا قدره 23.72 مليار دولار في 2026، '
+                           'بزيادة قدرها 15.96% على أساس سنوي، متجاوزة 100 مليار يوان للعام السابع '
+                           'على التوالي. وشكلت ألعاب الهاتف 22.01 مليار دولار من ذلك الإجمالي، '
+                           'بزيادة قدرها 19.12%، وبذلك لا يكون الهاتف أكبر منصة للصين في الداخل '
+                           'فحسب، بل أكبر صادراتها أيضا. وظلت الولايات المتحدة أكبر سوق أجنبي بحصة '
+                           'قدرها 32.67% من إيرادات ألعاب الهاتف في الخارج، تلتها اليابان بنسبة '
+                           '13.15% وكوريا الجنوبية بنسبة 7.05%، رغم أن حصتها مجتمعة البالغة 52.87% '
+                           'انخفضت مع تراجع اليابان وكوريا الجنوبية. واحتلت ألمانيا وأستراليا '
+                           'والمملكة المتحدة المراكز من الرابع إلى السادس بحصة مجتمعة قدرها '
+                           '13.42%.'),
+                          ('p',
+                           'ما يباع في الخارج يتغير بدوره أيضا. فبين أفضل 100 لعبة هاتف صينية في '
+                           'الخارج، ظلت ألعاب الاستراتيجية في الصدارة بنسبة 43.41% من الإيرادات، '
+                           'لكن ألعاب الدمج صعدت إلى المركز الثاني بنسبة 20.15%، متقدمة على ألعاب '
+                           'تقمص الأدوار بنسبة 8.56%. وأصبحت ألغاز الدمج، حيث يجمع اللاعبون '
+                           'العناصر المتطابقة لإنشاء عناصر جديدة، بهدوء من أكثر الأنواع قيمة في '
+                           'ألعاب الهاتف في أنحاء العالم. وإذا أردت أن تشعر بالسبب، فجرب الحلقة '
+                           'المرضية في {cat:match-3|ألعاب المطابقة الثلاثية} لدينا وألغاز الفرز، '
+                           'التي تستخدم متعة الجمع والإزالة نفسها في صيغة متصفح فورية، دون تنزيل '
+                           'ودون دفع مطلوب للبدء.'),
+                          ('h2', 'الذكاء الاصطناعي والتراخيص وما هو قادم'),
+                          ('p',
+                           'نظر المؤتمر أيضا في كيفية صناعة الألعاب. فقد وجد تقرير منفصل استشهد به '
+                           'في الحدث أن نحو 80% من شركات الألعاب الخمسين الأعلى إيرادا في الصين '
+                           'كشفت عن خطط للذكاء الاصطناعي، وأن نحو 56% أنشأت مختبرا للذكاء '
+                           'الاصطناعي أو فريقا مخصصا له، وأن نحو 36% تبني نماذجها أو أدواتها أو '
+                           'محركاتها الخاصة. وبين الفرق المستقلة الصغيرة التي شملها الاستطلاع، كان '
+                           'توليد الرسوم الاستخدام الأكثر شيوعا للذكاء الاصطناعي، بينما سميت مخاطر '
+                           'حقوق النشر أكبر عيب. وفي الوقت نفسه، واصل المنظمون الموافقة على ألعاب '
+                           'جديدة بوتيرة سريعة، إذ اقترب إجمالي تراخيص العام من 2,000 بحلول أواخر '
+                           'نوفمبر، بما يبقي خط الإصدارات ممتلئا لعام 2027.'),
+                          ('p',
+                           'بالنسبة إلى اللاعبين خارج الصين، الخلاصة العملية بسيطة. فالاتجاهات '
+                           'الواردة في هذا التقرير — الهاتف أولا، والألعاب المصغرة واللعب الفوري '
+                           'ينموان بأسرع وتيرة، والدمج والاستراتيجية يحققان أكبر الإيرادات في '
+                           'الخارج، والرياضات الإلكترونية تستحوذ على ما يقرب من نصف السوق — هي '
+                           'الاتجاهات نفسها التي تشكل الألعاب المجانية أونلاين في كل مكان. فأنت لا '
+                           'تحتاج إلى جهاز ألعاب منزلي أو حاسوب مخصص للألعاب للانضمام: يقدم '
+                           'GoPlayNova أكثر من 120 لعبة مجانية أونلاين في متصفحك، من '
+                           '{game:monster-survivors|Monster Survivors} إلى {game:snake-arena|Snake '
+                           'Arena}، قابلة للعب في ثوان على الهاتف أو اللوحة الإلكترونية أو '
+                           'الحاسوب. وكما يثبت لاعبو الصين البالغ عددهم 687 مليون لاعب، فإن مستقبل '
+                           'الألعاب يعود إلى الألعاب التي تبدأ فورا وتحترم وقتك.'),
+                          ('h2', 'الأسئلة الشائعة حول سوق الألعاب في الصين في 2026'),
+                          ('p',
+                           'ما حجم سوق الألعاب في الصين في 2026؟ بلغت المبيعات المحلية رقما قياسيا '
+                           'قدره 371.42 مليار يوان، بزيادة قدرها 5.88% على أساس سنوي، مع 687 مليون '
+                           'لاعب، بزيادة قدرها 0.55%، وفقا لتقرير صناعة الألعاب في الصين لعام 2026 '
+                           'الصادر في 18 ديسمبر 2026 في شنغهاي.'),
+                          ('p',
+                           'كم حققت الألعاب الصينية في الخارج؟ رقما قياسيا قدره 23.72 مليار دولار، '
+                           'بزيادة قدرها 15.96%، وساهمت ألعاب الهاتف بمبلغ 22.01 مليار دولار. وظلت '
+                           'الولايات المتحدة واليابان وكوريا الجنوبية أكبر ثلاثة أسواق أجنبية، '
+                           'بينما حققت ألعاب الاستراتيجية والدمج أكبر الإيرادات في الخارج.'),
+                          ('p',
+                           'أي قطاع نما بأسرع وتيرة؟ نمت ألعاب البرامج المصغرة، وهي الألعاب '
+                           'الصغيرة التي تفتح داخل تطبيقات أكبر دون تنزيل، بنسبة 34.51% لتصل إلى '
+                           '72.01 مليار يوان. وظلت ألعاب الهاتف ككل القطاع الأكبر بقيمة 268.42 '
+                           'مليار يوان، أو 72.27% من المبيعات المحلية.'),
+                          ('p',
+                           'ماذا يعني هذا للاعبي الألعاب المجانية أونلاين؟ النمو الأسرع هو في '
+                           'اللعب الفوري دون تنزيل، وهو النموذج نفسه لألعاب المتصفح بتقنية HTML5. '
+                           'يمكنك لعب أكثر من 120 لعبة مجانية أونلاين على GoPlayNova الآن، على أي '
+                           'جهاز، دون حساب ودون تثبيت.')]},
+          'fr': {'title': 'Le marché du jeu vidéo en Chine atteint un record de 371,42 milliards '
+                          'de yuans en 2026, avec 687 millions de joueurs',
+                 'excerpt': 'Le marché du jeu vidéo en Chine a battu de nouveaux records en 2026 : '
+                            '371,42 milliards de yuans de ventes domestiques, 687 millions de '
+                            "joueurs et 23,72 milliards de dollars gagnés à l'étranger. Les jeux "
+                            'mobiles, les mini-jeux et les puzzles de fusion expliquent où va la '
+                            'croissance.',
+                 'seo_title': 'Marché du jeu vidéo en Chine 2026 : record de 371,42 milliards de '
+                              'yuans et 687 millions de joueurs | GoPlayNova',
+                 'seo_desc': "Le rapport 2026 sur l'industrie du jeu en Chine, publié le 18 "
+                             'décembre à Shanghai, porte les ventes domestiques à un record de '
+                             '371,42 milliards de yuans, avec 687 millions de joueurs et 23,72 '
+                             "milliards de dollars à l'étranger. Jeux mobiles, mini-jeux, esport "
+                             'et fusion expliqués, plus des jeux en ligne gratuits.',
+                 'body': [('p',
+                           "Le marché du jeu vidéo en Chine a clôturé l'année 2026 avec une "
+                           "nouvelle série de records. Le rapport 2026 sur l'industrie du jeu en "
+                           'Chine, publié le 18 décembre lors de la conférence annuelle de '
+                           "l'industrie du jeu en Chine à Shanghai, porte les ventes domestiques "
+                           "de jeux à 371,42 milliards de yuans pour l'année, en hausse de 5,88 % "
+                           'par rapport à 2025, tandis que le nombre de joueurs a progressé de '
+                           '0,55 % pour atteindre 687 millions. Ces deux chiffres sont des sommets '
+                           "historiques, même si la croissance a ralenti par rapport à l'année "
+                           'précédente. Pour quiconque suit les jeux tendance, les jeux mobiles et '
+                           "les jeux en ligne gratuits, ce rapport est l'un des instantanés les "
+                           'plus clairs de la façon dont la plus grande communauté de joueurs au '
+                           'monde dépense son temps et son argent — et pourquoi le jeu instantané, '
+                           "pensé d'abord pour le téléphone, continue de gagner."),
+                          ('h2', 'Un marché record, mais qui arrive à maturité'),
+                          ('p',
+                           "Les chiffres phares racontent deux histoires à la fois. D'un côté, "
+                           '371,42 milliards de yuans de revenus réels de ventes domestiques et '
+                           "687 millions d'utilisateurs confirment la Chine comme un géant du jeu "
+                           "vidéo qu'aucun éditeur, aucune plateforme ni aucun organisateur "
+                           "d'esport ne peut ignorer. De l'autre, une croissance de 5,88 % des "
+                           'revenus et de seulement 0,55 % des joueurs montre un marché qui arrive '
+                           'à maturité : presque tous ceux qui veulent jouer jouent déjà, donc la '
+                           "croissance future devra venir de meilleurs jeux, d'un engagement plus "
+                           'profond et de nouveaux formats, plutôt que de la simple arrivée de '
+                           'nouveaux utilisateurs. Ces chiffres ont été présentés par Ao Ran, '
+                           "président du comité de publication de jeux de l'Association chinoise "
+                           "de l'audiovisuel et de l'édition numérique, lors de la conférence à "
+                           'Shanghai.'),
+                          ('p',
+                           "Les jeux développés en Chine ont crû beaucoup plus vite que l'ensemble "
+                           'du marché. Leurs ventes domestiques ont atteint 323,83 milliards de '
+                           'yuans, en hausse de 11,24 %, portées par des succès durables qui '
+                           'continuent de se mettre à jour et par de solides nouvelles sorties. '
+                           'Cela signifie que les studios locaux ne défendent pas seulement leur '
+                           "marché domestique, ils y étendent leur part. Pour les joueurs, l'effet "
+                           "pratique est un catalogue qui ne cesse de s'enrichir, des grands jeux "
+                           "de rôle mobiles aux {cat:puzzle|jeux de puzzle} rapides que l'on "
+                           'termine pendant une pause café, la même logique de sessions courtes '
+                           'qui rend les jeux sur navigateur si populaires sur GoPlayNova.'),
+                          ('h2', 'Le mobile reste roi : 72,27 % de toutes les ventes'),
+                          ('p',
+                           'Le mobile est resté de loin le plus grand segment, avec 268,42 '
+                           'milliards de yuans de revenus domestiques, en hausse de 4,41 % et '
+                           'représentant 72,27 % des ventes totales. Autrement dit, près des trois '
+                           "quarts de chaque yuan dépensé en jeux en Chine l'est sur un téléphone. "
+                           'Parmi les 100 premiers jeux mobiles domestiques par revenus, les jeux '
+                           'de tir sont montés à la première place avec une part de 24,23 %, '
+                           'devant les arènes de bataille multijoueur en ligne à 19,72 % et les '
+                           'jeux de rôle à 14,88 %. Le jeu compétitif en équipe sur téléphone est '
+                           "désormais le centre du marché, ce qui nourrit aussi l'immense public "
+                           'esport du pays.'),
+                          ('p',
+                           'Les jeux PC client ont eux aussi connu une belle année, en croissance '
+                           'de 9,64 % à 85,69 milliards de yuans, soit 23,07 % du marché, aidés '
+                           'par de grandes sorties mobiles lancées en même temps sur PC. Les '
+                           'revenus des consoles ont reculé de 0,14 % à 8,35 milliards de yuans, '
+                           'tandis que les jeux web traditionnels ont baissé de 0,97 % à 4,28 '
+                           'milliards de yuans, une onzième année consécutive de déclin pour ce '
+                           "format plus ancien. Le contraste est instructif : les joueurs n'ont "
+                           'pas abandonné les grands écrans ni les navigateurs, mais la formule '
+                           "gagnante est l'accès multiplateforme et l'entrée instantanée, "
+                           'exactement la promesse des {articles|jeux en ligne gratuits} HTML5 '
+                           "modernes qui fonctionnent sur n'importe quel appareil sans "
+                           'téléchargement.'),
+                          ('h2', 'Les mini-jeux sont le format à la croissance la plus rapide'),
+                          ('p',
+                           'La croissance la plus rapide de tout le rapport est venue des jeux en '
+                           "mini-programmes, ces petits titres qui s'ouvrent à l'intérieur "
+                           "d'applications plus grandes sans téléchargement séparé. Leurs revenus "
+                           'ont bondi de 34,51 % à 72,01 milliards de yuans, avec environ 68 % '
+                           'provenant des achats dans le jeu et 32 % de la publicité, selon les '
+                           'résumés du rapport. Ce modèle semblera familier aux joueurs sur '
+                           'navigateur : touchez un lien, jouez en quelques secondes, sans '
+                           "installation ni mur de compte. C'est la même idée sans friction "
+                           'derrière les jeux instantanés sur le web ouvert, où une partie de '
+                           '{game:jewel-quest|Jewel Quest} ou une bataille de territoire rapide '
+                           'dans {game:territory-io-arena|Territory.io Arena} commence avant même '
+                           "qu'un téléchargement depuis une boutique ne se termine."),
+                          ('p',
+                           "Tous les genres n'ont pas partagé la croissance. Les jeux mobiles de "
+                           'style anime ont reculé de 7,81 % à 26,07 milliards de yuans, ce que le '
+                           'rapport a lié à des revenus plus faibles des titres de longue date, à '
+                           "de nouvelles sorties qui n'ont pas atteint les attentes et à une "
+                           "concurrence plus lourde. Les revenus domestiques de l'esport ont "
+                           'augmenté de 2,08 % à 173,59 milliards de yuans, représentant près de '
+                           'la moitié du marché global, bien que leur croissance ait elle aussi '
+                           'fortement ralenti. La leçon pour les développeurs partout est la même '
+                           'que celle que les portails de jeux sur navigateur ont apprise il y a '
+                           "des années : la nouveauté s'estompe vite, et seuls les jeux qui "
+                           "continuent d'évoluer, ou qui respectent le temps du joueur en sessions "
+                           'courtes et satisfaisantes, conservent leur public.'),
+                          ('h2',
+                           'Les jeux chinois ont gagné un record de 23,72 milliards de dollars à '
+                           "l'étranger"),
+                          ('p',
+                           "L'histoire des exportations est encore plus forte que celle du marché "
+                           "domestique. Les ventes à l'étranger des jeux développés en Chine ont "
+                           'atteint un record de 23,72 milliards de dollars en 2026, en hausse de '
+                           '15,96 % sur un an et dépassant 100 milliards de yuans pour la septième '
+                           'année consécutive. Les titres mobiles ont représenté 22,01 milliards '
+                           "de dollars de ce total, en hausse de 19,12 %, donc le téléphone n'est "
+                           "pas seulement la plus grande plateforme de la Chine chez elle, c'est "
+                           'aussi sa plus grande exportation. Les États-Unis sont restés le '
+                           "premier marché étranger avec 32,67 % des revenus mobiles à l'étranger, "
+                           'suivis du Japon à 13,15 % et de la Corée du Sud à 7,05 %, bien que '
+                           'leur part combinée de 52,87 % ait baissé à mesure que le Japon et la '
+                           "Corée du Sud reculaient. L'Allemagne, l'Australie et le Royaume-Uni se "
+                           'sont classés de la quatrième à la sixième place avec 13,42 % '
+                           'combinés.'),
+                          ('p',
+                           "Ce qui se vend à l'étranger change aussi. Parmi les 100 premiers jeux "
+                           "mobiles chinois à l'étranger, les titres de stratégie menaient "
+                           'toujours avec 43,41 % des revenus, mais les jeux de fusion sont montés '
+                           'à la deuxième place avec 20,15 %, devant les jeux de rôle à 8,56 %. '
+                           'Les puzzles de fusion, où les joueurs combinent des objets identiques '
+                           "pour en créer de nouveaux, sont discrètement devenus l'un des genres "
+                           'les plus précieux des jeux mobiles dans le monde entier. Si vous '
+                           'voulez ressentir pourquoi, essayez la boucle satisfaisante de nos '
+                           '{cat:match-3|jeux de match-3} et puzzles de tri, qui utilisent le même '
+                           'plaisir de combiner et de dégager sous forme instantanée dans le '
+                           'navigateur, sans téléchargement et sans paiement requis pour '
+                           'commencer.'),
+                          ('h2', 'IA, licences et ce qui vient ensuite'),
+                          ('p',
+                           "La conférence s'est aussi penchée sur la façon dont les jeux sont "
+                           "fabriqués. Un rapport séparé cité lors de l'événement a révélé "
+                           "qu'environ 80 % des 50 entreprises de jeux chinoises aux revenus les "
+                           "plus élevés ont dévoilé des plans d'intelligence artificielle, environ "
+                           "56 % ont créé un laboratoire d'IA ou une équipe dédiée, et environ 36 "
+                           '% construisent leurs propres modèles, outils ou moteurs. Parmi les '
+                           "petites équipes indépendantes interrogées, la génération d'art était "
+                           "l'usage le plus courant de l'IA, tandis que le risque lié aux droits "
+                           "d'auteur était cité comme le plus gros inconvénient. Dans le même "
+                           "temps, les régulateurs ont continué d'approuver de nouveaux jeux à un "
+                           "rythme rapide, avec un total de licences pour l'année approchant 2 000 "
+                           'fin novembre, gardant le pipeline de sorties plein pour 2027.'),
+                          ('p',
+                           'Pour les joueurs hors de Chine, la conclusion pratique est simple. Les '
+                           "tendances de ce rapport — le mobile d'abord, les mini-jeux et le jeu "
+                           'instantané à la croissance la plus rapide, la fusion et la stratégie '
+                           "gagnant le plus à l'étranger, l'esport prenant près de la moitié du "
+                           'marché — sont les mêmes tendances qui façonnent les jeux en ligne '
+                           "gratuits partout. Vous n'avez besoin ni d'une console ni d'un PC de "
+                           'jeu pour participer : GoPlayNova offre plus de 120 jeux en ligne '
+                           'gratuits dans votre navigateur, de {game:monster-survivors|Monster '
+                           'Survivors} à {game:snake-arena|Snake Arena}, jouables en quelques '
+                           'secondes sur téléphone, tablette ou ordinateur. Comme le prouvent les '
+                           "687 millions de joueurs de la Chine, l'avenir du jeu appartient aux "
+                           'jeux qui démarrent instantanément et respectent votre temps.'),
+                          ('h2',
+                           'Questions fréquentes sur le marché du jeu vidéo en Chine en 2026'),
+                          ('p',
+                           'Quelle est la taille du marché du jeu vidéo en Chine en 2026 ? Les '
+                           'ventes domestiques ont atteint un record de 371,42 milliards de yuans, '
+                           'en hausse de 5,88 % sur un an, avec 687 millions de joueurs, en hausse '
+                           "de 0,55 %, selon le rapport 2026 sur l'industrie du jeu en Chine "
+                           'publié le 18 décembre 2026 à Shanghai.'),
+                          ('p',
+                           "Combien les jeux chinois ont-ils gagné à l'étranger ? Un record de "
+                           '23,72 milliards de dollars, en hausse de 15,96 %, les jeux mobiles '
+                           'contribuant à hauteur de 22,01 milliards de dollars. Les États-Unis, '
+                           'le Japon et la Corée du Sud sont restés les trois premiers marchés '
+                           'étrangers, tandis que les jeux de stratégie et de fusion ont gagné le '
+                           "plus à l'étranger."),
+                          ('p',
+                           'Quel segment a crû le plus vite ? Les jeux en mini-programmes, ces '
+                           "petits titres qui s'ouvrent à l'intérieur d'applications plus grandes "
+                           'sans téléchargement, ont crû de 34,51 % à 72,01 milliards de yuans. Le '
+                           'mobile dans son ensemble est resté le plus grand segment avec 268,42 '
+                           'milliards de yuans, soit 72,27 % des ventes domestiques.'),
+                          ('p',
+                           "Qu'est-ce que cela signifie pour les joueurs de jeux en ligne gratuits "
+                           '? La croissance la plus rapide concerne le jeu instantané, sans '
+                           'téléchargement, le même modèle que les jeux HTML5 sur navigateur. Vous '
+                           'pouvez jouer dès maintenant à plus de 120 jeux en ligne gratuits sur '
+                           "GoPlayNova, sur n'importe quel appareil, sans compte ni "
+                           'installation.')]},
+          'es': {'title': 'El mercado de videojuegos en China alcanza un récord de 371.42 mil '
+                          'millones de yuanes en 2026, con 687 millones de jugadores',
+                 'excerpt': 'El mercado de videojuegos en China batió nuevos récords en 2026: '
+                            '371.42 mil millones de yuanes en ventas nacionales, 687 millones de '
+                            'jugadores y 23.72 mil millones de dólares ganados en el extranjero. '
+                            'Los juegos móviles, los minijuegos y los puzles de fusión explican '
+                            'hacia dónde va el crecimiento.',
+                 'seo_title': 'Mercado de videojuegos en China 2026: récord de 371.42 mil millones '
+                              'de yuanes y 687 millones de jugadores | GoPlayNova',
+                 'seo_desc': 'El Informe de la Industria del Videojuego de China 2026, publicado '
+                             'el 18 de diciembre en Shanghái, sitúa las ventas nacionales en un '
+                             'récord de 371.42 mil millones de yuanes, con 687 millones de '
+                             'jugadores y 23.72 mil millones de dólares en el extranjero. '
+                             'Tendencias de juegos móviles, minijuegos, esports y fusión '
+                             'explicadas, además de juegos gratis online.',
+                 'body': [('p',
+                           'El mercado de videojuegos en China ha cerrado 2026 con una nueva serie '
+                           'de récords. El Informe de la Industria del Videojuego de China 2026, '
+                           'publicado el 18 de diciembre en la Conferencia Anual de la Industria '
+                           'del Videojuego de China en Shanghái, sitúa las ventas nacionales de '
+                           'juegos en 371.42 mil millones de yuanes durante el año, un 5.88% más '
+                           'que en 2025, mientras que el número de jugadores aumentó un 0.55% '
+                           'hasta los 687 millones. Ambas cifras son máximos históricos, aunque el '
+                           'crecimiento se ralentizó en comparación con el año anterior. Para '
+                           'cualquiera que siga los juegos de tendencia, los juegos móviles y los '
+                           'juegos gratis online, el informe es una de las instantáneas más claras '
+                           'de dónde está gastando su tiempo y su dinero la mayor base de '
+                           'jugadores del mundo, y de por qué el juego instantáneo, pensado '
+                           'primero para el teléfono, sigue ganando.'),
+                          ('h2', 'Un mercado récord, pero en proceso de maduración'),
+                          ('p',
+                           'Las cifras principales cuentan dos historias a la vez. Por un lado, '
+                           '371.42 mil millones de yuanes en ingresos reales por ventas nacionales '
+                           'y 687 millones de usuarios confirman a China como un gigante de los '
+                           'videojuegos que ningún editor, plataforma u organizador de esports '
+                           'puede ignorar. Por otro, un crecimiento del 5.88% en ingresos y de '
+                           'apenas el 0.55% en jugadores muestra un mercado que está madurando: '
+                           'casi todo el que quiere jugar ya juega, así que el crecimiento futuro '
+                           'tendrá que venir de mejores juegos, una mayor implicación y nuevos '
+                           'formatos, en lugar de simplemente sumar nuevos usuarios. Las cifras '
+                           'fueron presentadas por Ao Ran, presidente del Comité de Publicación de '
+                           'Juegos de la Asociación China de Publicación Audiovisual y Digital, en '
+                           'la conferencia de Shanghái.'),
+                          ('p',
+                           'Los juegos desarrollados en China crecieron mucho más rápido que el '
+                           'mercado en su conjunto. Sus ventas nacionales alcanzaron los 323.83 '
+                           'mil millones de yuanes, un 11.24% más, impulsadas por éxitos longevos '
+                           'que se siguen actualizando y por lanzamientos nuevos y sólidos. Eso '
+                           'significa que los estudios locales no solo defienden su mercado '
+                           'nacional, sino que están ampliando su cuota en él. Para los jugadores, '
+                           'el efecto práctico es un catálogo que no deja de enriquecerse, desde '
+                           'grandes juegos de rol móviles hasta rápidos {cat:puzzle|juegos de '
+                           'puzles} que puedes terminar en una pausa para el café, la misma lógica '
+                           'de sesiones cortas que hace tan populares a los juegos de navegador en '
+                           'GoPlayNova.'),
+                          ('h2', 'El móvil sigue siendo el rey: el 72.27% de todas las ventas'),
+                          ('p',
+                           'El móvil siguió siendo, con diferencia, el segmento más grande, con '
+                           '268.42 mil millones de yuanes en ingresos nacionales, un 4.41% más y '
+                           'representando el 72.27% de las ventas totales. En otras palabras, casi '
+                           'tres cuartas partes de cada yuan gastado en juegos en China se gastan '
+                           'en un teléfono. Dentro de los 100 juegos móviles nacionales con más '
+                           'ingresos, los shooters subieron al primer puesto con una cuota del '
+                           '24.23%, por delante de los títulos de arena de batalla multijugador en '
+                           'línea, con un 19.72%, y de los juegos de rol, con un 14.88%. El juego '
+                           'competitivo por equipos en el teléfono es ahora el centro del mercado, '
+                           'lo que también alimenta la enorme audiencia de esports del país.'),
+                          ('p',
+                           'Los juegos de cliente para PC también tuvieron un año sólido, '
+                           'creciendo un 9.64% hasta los 85.69 mil millones de yuanes, o el 23.07% '
+                           'del mercado, ayudados por grandes lanzamientos móviles que llegaron a '
+                           'PC al mismo tiempo. Los ingresos de consola bajaron un 0.14% hasta los '
+                           '8.35 mil millones de yuanes, mientras que los juegos web tradicionales '
+                           'cayeron un 0.97% hasta los 4.28 mil millones de yuanes, el undécimo '
+                           'año consecutivo de descenso para ese formato más antiguo. El contraste '
+                           'es instructivo: los jugadores no han abandonado las pantallas grandes '
+                           'ni los navegadores, pero la fórmula ganadora es el acceso '
+                           'multiplataforma y la entrada instantánea, exactamente la promesa de '
+                           'los modernos {articles|juegos gratis online} en HTML5 que funcionan en '
+                           'cualquier dispositivo sin descarga.'),
+                          ('h2', 'Los minijuegos son el formato que más crece de todos'),
+                          ('p',
+                           'El crecimiento más rápido de todo el informe vino de los juegos de '
+                           'miniprogramas, los pequeños títulos que se abren dentro de '
+                           'aplicaciones más grandes sin una descarga separada. Sus ingresos '
+                           'saltaron un 34.51% hasta los 72.01 mil millones de yuanes, con '
+                           'aproximadamente un 68% procedente de compras dentro del juego y un 32% '
+                           'de la publicidad, según los resúmenes del informe. Ese modelo '
+                           'resultará familiar a los jugadores de navegador: toca un enlace, juega '
+                           'en segundos, sin instalación y sin muro de cuenta. Es la misma idea '
+                           'sin fricción que hay detrás de los juegos instantáneos en la web '
+                           'abierta, donde una partida de {game:jewel-quest|Jewel Quest} o una '
+                           'rápida batalla territorial en {game:territory-io-arena|Territory.io '
+                           'Arena} empieza antes de que una descarga de una tienda siquiera '
+                           'termine.'),
+                          ('p',
+                           'No todos los géneros compartieron el crecimiento. Los juegos móviles '
+                           'de estilo anime cayeron un 7.81% hasta los 26.07 mil millones de '
+                           'yuanes, algo que el informe vinculó a unos ingresos más débiles de '
+                           'títulos longevos, nuevos lanzamientos que no cumplieron las '
+                           'expectativas y una competencia más dura. Los ingresos nacionales de '
+                           'esports subieron un 2.08% hasta los 173.59 mil millones de yuanes, '
+                           'representando casi la mitad del mercado total, aunque su crecimiento '
+                           'también se ralentizó bruscamente. La lección para los desarrolladores '
+                           'de todas partes es la misma que los portales de navegador aprendieron '
+                           'hace años: la novedad se desvanece rápido, y solo los juegos que '
+                           'siguen evolucionando, o que respetan el tiempo del jugador en sesiones '
+                           'cortas y satisfactorias, mantienen a su audiencia.'),
+                          ('h2',
+                           'Los juegos chinos ganaron un récord de 23.72 mil millones de dólares '
+                           'en el extranjero'),
+                          ('p',
+                           'La historia de la exportación es incluso más sólida que la nacional. '
+                           'Las ventas en el extranjero de juegos desarrollados en China '
+                           'alcanzaron un récord de 23.72 mil millones de dólares en 2026, un '
+                           '15.96% más interanual y superando los 100 mil millones de yuanes por '
+                           'séptimo año consecutivo. Los títulos móviles representaron 22.01 mil '
+                           'millones de dólares de ese total, un 19.12% más, así que el teléfono '
+                           'no es solo la mayor plataforma de China en casa, también es su mayor '
+                           'exportación. Estados Unidos siguió siendo el principal mercado '
+                           'extranjero con el 32.67% de los ingresos móviles en el exterior, '
+                           'seguido de Japón con el 13.15% y Corea del Sur con el 7.05%, aunque su '
+                           'cuota combinada del 52.87% bajó al retroceder Japón y Corea del Sur. '
+                           'Alemania, Australia y el Reino Unido ocuparon del cuarto al sexto '
+                           'puesto con un 13.42% combinado.'),
+                          ('p',
+                           'Lo que se vende en el extranjero también está cambiando. Entre los 100 '
+                           'juegos móviles chinos más importantes en el exterior, los títulos de '
+                           'estrategia seguían liderando con el 43.41% de los ingresos, pero los '
+                           'juegos de fusión subieron al segundo puesto con el 20.15%, por delante '
+                           'de los juegos de rol con el 8.56%. Los puzles de fusión, donde los '
+                           'jugadores combinan objetos iguales para crear otros nuevos, se han '
+                           'convertido discretamente en uno de los géneros más valiosos de los '
+                           'juegos móviles en todo el mundo. Si quieres sentir por qué, prueba el '
+                           'satisfactorio bucle de nuestros {cat:match-3|juegos match-3} y puzles '
+                           'de clasificación, que utilizan el mismo placer de combinar y despejar '
+                           'en formato instantáneo de navegador, sin descarga y sin necesidad de '
+                           'pagar para empezar.'),
+                          ('h2', 'IA, licencias y lo que viene después'),
+                          ('p',
+                           'La conferencia también analizó cómo se están haciendo los juegos. Un '
+                           'informe separado citado en el evento encontró que alrededor del 80% de '
+                           'las 50 empresas de juegos de China con más ingresos han revelado '
+                           'planes de inteligencia artificial, alrededor del 56% han creado un '
+                           'laboratorio de IA o un equipo dedicado, y alrededor del 36% están '
+                           'construyendo sus propios modelos, herramientas o motores. Entre los '
+                           'pequeños equipos independientes encuestados, generar arte fue el uso '
+                           'más común de la IA, mientras que el riesgo de derechos de autor fue '
+                           'señalado como el mayor inconveniente. Al mismo tiempo, los reguladores '
+                           'siguieron aprobando nuevos juegos a un ritmo rápido, con el total de '
+                           'licencias del año acercándose a 2,000 a finales de noviembre, '
+                           'manteniendo llena la cartera de lanzamientos para 2027.'),
+                          ('p',
+                           'Para los jugadores fuera de China, la conclusión práctica es sencilla. '
+                           'Las tendencias de este informe —primero el móvil, los minijuegos y el '
+                           'juego instantáneo creciendo más rápido, la fusión y la estrategia '
+                           'ganando más en el extranjero, los esports llevándose casi la mitad del '
+                           'mercado— son las mismas tendencias que están dando forma a los juegos '
+                           'gratis online en todas partes. No necesitas una consola ni un PC '
+                           'gaming para unirte: GoPlayNova ofrece más de 120 juegos gratis online '
+                           'en tu navegador, desde {game:monster-survivors|Monster Survivors} '
+                           'hasta {game:snake-arena|Snake Arena}, jugables en segundos en '
+                           'teléfono, tableta u ordenador. Como demuestran los 687 millones de '
+                           'jugadores de China, el futuro de los videojuegos pertenece a los '
+                           'juegos que empiezan al instante y respetan tu tiempo.'),
+                          ('h2',
+                           'Preguntas frecuentes sobre el mercado de videojuegos en China en 2026'),
+                          ('p',
+                           '¿Qué tamaño tiene el mercado de videojuegos en China en 2026? Las '
+                           'ventas nacionales alcanzaron un récord de 371.42 mil millones de '
+                           'yuanes, un 5.88% más interanual, con 687 millones de jugadores, un '
+                           '0.55% más, según el Informe de la Industria del Videojuego de China '
+                           '2026 publicado el 18 de diciembre de 2026 en Shanghái.'),
+                          ('p',
+                           '¿Cuánto ganaron los juegos chinos en el extranjero? Un récord de 23.72 '
+                           'mil millones de dólares, un 15.96% más, con los juegos móviles '
+                           'aportando 22.01 mil millones de dólares. Estados Unidos, Japón y Corea '
+                           'del Sur siguieron siendo los tres principales mercados extranjeros, '
+                           'mientras que los juegos de estrategia y de fusión fueron los que más '
+                           'ganaron en el exterior.'),
+                          ('p',
+                           '¿Qué segmento creció más rápido? Los juegos de miniprogramas, los '
+                           'pequeños títulos que se abren dentro de aplicaciones más grandes sin '
+                           'descarga, crecieron un 34.51% hasta los 72.01 mil millones de yuanes. '
+                           'El móvil en general siguió siendo el segmento más grande con 268.42 '
+                           'mil millones de yuanes, o el 72.27% de las ventas nacionales.'),
+                          ('p',
+                           '¿Qué significa esto para los jugadores de juegos gratis online? El '
+                           'crecimiento más rápido está en el juego instantáneo sin descarga, el '
+                           'mismo modelo que los juegos de navegador en HTML5. Puedes jugar a más '
+                           'de 120 juegos gratis online en GoPlayNova ahora mismo, en cualquier '
+                           'dispositivo, sin cuenta y sin instalación.')]},
+          'pt': {'title': 'O mercado de jogos na China atinge um recorde de 371,42 mil milhões de '
+                          'yuans em 2026, com 687 milhões de jogadores',
+                 'excerpt': 'O mercado de jogos na China bateu novos recordes em 2026: 371,42 mil '
+                            'milhões de yuans em vendas internas, 687 milhões de jogadores e 23,72 '
+                            'mil milhões de dólares ganhos no estrangeiro. Os jogos mobile, os '
+                            'minijogos e os puzzles de fusão explicam para onde vai o crescimento.',
+                 'seo_title': 'Mercado de jogos na China 2026: recorde de 371,42 mil milhões de '
+                              'yuans e 687 milhões de jogadores | GoPlayNova',
+                 'seo_desc': 'O Relatório da Indústria de Jogos da China 2026, divulgado a 18 de '
+                             'dezembro em Xangai, coloca as vendas internas num recorde de 371,42 '
+                             'mil milhões de yuans, com 687 milhões de jogadores e 23,72 mil '
+                             'milhões de dólares no estrangeiro. Tendências dos jogos mobile, '
+                             'minijogos, esports e fusão explicadas, além de jogos grátis online.',
+                 'body': [('p',
+                           'O mercado de jogos na China fechou 2026 com um novo conjunto de '
+                           'recordes. O Relatório da Indústria de Jogos da China 2026, divulgado a '
+                           '18 de dezembro na Conferência Anual da Indústria de Jogos da China, em '
+                           'Xangai, coloca as vendas internas de jogos em 371,42 mil milhões de '
+                           'yuans no ano, mais 5,88% do que em 2025, enquanto o número de '
+                           'jogadores subiu 0,55%, para 687 milhões. Ambos os valores são máximos '
+                           'históricos, embora o crescimento tenha abrandado em comparação com o '
+                           'ano anterior. Para quem acompanha os jogos em tendência, os jogos '
+                           'mobile e os jogos grátis online, o relatório é um dos retratos mais '
+                           'claros de onde a maior base de jogadores do mundo está a gastar o seu '
+                           'tempo e o seu dinheiro — e da razão pela qual jogar de forma '
+                           'instantânea, com o telemóvel em primeiro lugar, continua a vencer.'),
+                          ('h2', 'Um mercado recorde, mas em amadurecimento'),
+                          ('p',
+                           'Os números principais contam duas histórias ao mesmo tempo. Por um '
+                           'lado, 371,42 mil milhões de yuans em receitas reais de vendas internas '
+                           'e 687 milhões de utilizadores confirmam a China como um gigante dos '
+                           'videojogos que nenhuma editora, plataforma ou organizador de esports '
+                           'pode ignorar. Por outro, um crescimento de 5,88% nas receitas e de '
+                           'apenas 0,55% nos jogadores mostra um mercado em amadurecimento: quase '
+                           'toda a gente que quer jogar já joga, pelo que o crescimento futuro '
+                           'terá de vir de jogos melhores, de um envolvimento mais profundo e de '
+                           'novos formatos, e não simplesmente da chegada de novos utilizadores. '
+                           'Os valores foram apresentados por Ao Ran, presidente da Comissão de '
+                           'Publicação de Jogos da Associação Chinesa de Publicação Áudio-Vídeo e '
+                           'Digital, na conferência em Xangai.'),
+                          ('p',
+                           'Os jogos desenvolvidos na China cresceram muito mais depressa do que o '
+                           'mercado no seu conjunto. As suas vendas internas atingiram 323,83 mil '
+                           'milhões de yuans, mais 11,24%, impulsionadas por êxitos duradouros que '
+                           'continuam a receber atualizações e por lançamentos novos e fortes. '
+                           'Isto significa que os estúdios locais não estão apenas a defender o '
+                           'seu mercado interno: estão a aumentar a sua quota nele. Para os '
+                           'jogadores, o efeito prático é um catálogo cada vez mais rico, desde '
+                           'grandes jogos de interpretação de papéis para telemóvel até '
+                           '{cat:puzzle|jogos de puzzle} rápidos que se terminam numa pausa para '
+                           'café, a mesma lógica de sessões curtas que torna os jogos de navegador '
+                           'tão populares na GoPlayNova.'),
+                          ('h2', 'Os jogos mobile continuam a reinar: 72,27% de todas as vendas'),
+                          ('p',
+                           'Os jogos mobile continuaram, de longe, a ser o maior segmento, com '
+                           '268,42 mil milhões de yuans em receitas internas, mais 4,41%, '
+                           'representando 72,27% das vendas totais. Por outras palavras, quase '
+                           'três quartos de cada yuan gasto em jogos na China são gastos num '
+                           'telemóvel. Entre os 100 jogos mobile internos com maior receita, os '
+                           'jogos de tiro subiram ao primeiro lugar, com uma quota de 24,23%, à '
+                           'frente dos títulos de arena de batalha multijogador online, com '
+                           '19,72%, e dos jogos de interpretação de papéis, com 14,88%. O jogo '
+                           'competitivo e em equipa nos telemóveis é agora o centro do mercado, o '
+                           'que também alimenta o enorme público de esports do país.'),
+                          ('p',
+                           'Os jogos para PC também tiveram um ano forte, crescendo 9,64%, para '
+                           '85,69 mil milhões de yuans, ou seja, 23,07% do mercado, ajudados por '
+                           'grandes lançamentos mobile que chegaram ao PC ao mesmo tempo. As '
+                           'receitas das consolas desceram 0,14%, para 8,35 mil milhões de yuans, '
+                           'enquanto os jogos web tradicionais caíram 0,97%, para 4,28 mil milhões '
+                           'de yuans, o décimo primeiro ano consecutivo de queda desse formato '
+                           'mais antigo. O contraste é instrutivo: os jogadores não abandonaram os '
+                           'ecrãs grandes nem os navegadores, mas a fórmula vencedora é o acesso '
+                           'multiplataforma e a entrada instantânea, exatamente a promessa dos '
+                           'modernos {articles|jogos grátis online} em HTML5 que funcionam em '
+                           'qualquer dispositivo, sem descarregar nada.'),
+                          ('h2', 'Os minijogos são o formato que mais cresce de todos'),
+                          ('p',
+                           'O crescimento mais rápido de todo o relatório veio dos jogos de '
+                           'miniprogramas, os pequenos títulos que se abrem dentro de aplicações '
+                           'maiores, sem uma descarga separada. As suas receitas saltaram 34,51%, '
+                           'para 72,01 mil milhões de yuans, com cerca de 68% a virem de compras '
+                           'dentro do jogo e 32% da publicidade, segundo os resumos do relatório. '
+                           'Esse modelo soará familiar aos jogadores de navegador: tocar numa '
+                           'ligação, jogar em segundos, sem instalação e sem barreira de conta. É '
+                           'a mesma ideia sem fricção por trás dos jogos instantâneos na web '
+                           'aberta, onde uma partida de {game:jewel-quest|Jewel Quest} ou uma '
+                           'rápida batalha por território em {game:territory-io-arena|Territory.io '
+                           'Arena} começa antes mesmo de uma descarga da loja terminar.'),
+                          ('p',
+                           'Nem todos os géneros partilharam o crescimento. Os jogos mobile de '
+                           'estilo anime caíram 7,81%, para 26,07 mil milhões de yuans, o que o '
+                           'relatório relacionou com receitas mais fracas de títulos antigos, '
+                           'novos lançamentos que ficaram aquém das expectativas e uma '
+                           'concorrência mais forte. As receitas internas de esports subiram '
+                           '2,08%, para 173,59 mil milhões de yuans, representando quase metade do '
+                           'mercado total, embora o seu crescimento também tenha abrandado muito. '
+                           'A lição para os criadores de todo o mundo é a mesma que os portais de '
+                           'navegador aprenderam há anos: a novidade desvanece-se depressa, e só '
+                           'os jogos que continuam a evoluir, ou que respeitam o tempo do jogador '
+                           'em sessões curtas e satisfatórias, mantêm o seu público.'),
+                          ('h2',
+                           'Os jogos chineses ganharam um recorde de 23,72 mil milhões de dólares '
+                           'no estrangeiro'),
+                          ('p',
+                           'A história das exportações é ainda mais forte do que a interna. As '
+                           'vendas no estrangeiro de jogos desenvolvidos na China atingiram um '
+                           'recorde de 23,72 mil milhões de dólares em 2026, mais 15,96% em '
+                           'relação ao ano anterior, ultrapassando os 100 mil milhões de yuans '
+                           'pelo sétimo ano consecutivo. Os títulos mobile representaram 22,01 mil '
+                           'milhões de dólares desse total, mais 19,12%, pelo que o telemóvel não '
+                           'é apenas a maior plataforma da China em casa: é também a sua maior '
+                           'exportação. Os Estados Unidos continuaram a ser o principal mercado '
+                           'estrangeiro, com 32,67% das receitas mobile no estrangeiro, seguidos '
+                           'pelo Japão, com 13,15%, e pela Coreia do Sul, com 7,05%, embora a sua '
+                           'quota combinada de 52,87% tenha caído, com as descidas do Japão e da '
+                           'Coreia do Sul. A Alemanha, a Austrália e o Reino Unido ficaram do '
+                           'quarto ao sexto lugar, com uma quota combinada de 13,42%.'),
+                          ('p',
+                           'Aquilo que se vende lá fora também está a mudar. Entre os 100 jogos '
+                           'mobile chineses com maior sucesso no estrangeiro, os títulos de '
+                           'estratégia continuaram a liderar, com 43,41% das receitas, mas os '
+                           'jogos de fusão subiram ao segundo lugar, com 20,15%, à frente dos '
+                           'jogos de interpretação de papéis, com 8,56%. Os puzzles de fusão, em '
+                           'que os jogadores combinam itens iguais para criar novos, tornaram-se '
+                           'discretamente um dos géneros mais valiosos dos jogos mobile em todo o '
+                           'mundo. Se quiser sentir porquê, experimente o ciclo satisfatório dos '
+                           'nossos {cat:match-3|jogos match-3} e puzzles de ordenação, que usam o '
+                           'mesmo prazer de combinar e limpar em formato instantâneo no navegador, '
+                           'sem descarga e sem pagamento para começar.'),
+                          ('h2', 'Inteligência artificial, licenças e o que vem a seguir'),
+                          ('p',
+                           'A conferência também analisou a forma como os jogos estão a ser '
+                           'feitos. Um relatório separado citado no evento concluiu que cerca de '
+                           '80% das 50 empresas de jogos da China com maior receita divulgaram '
+                           'planos de inteligência artificial, cerca de 56% criaram um laboratório '
+                           'de IA ou uma equipa dedicada e cerca de 36% estão a construir os seus '
+                           'próprios modelos, ferramentas ou motores. Entre as pequenas equipas '
+                           'independentes inquiridas, gerar arte foi a utilização mais comum da '
+                           'IA, enquanto o risco de direitos de autor foi apontado como a maior '
+                           'desvantagem. Ao mesmo tempo, os reguladores continuaram a aprovar '
+                           'novos jogos a um ritmo rápido, com o total de licenças do ano a '
+                           'aproximar-se das 2.000 no final de novembro, mantendo cheio o '
+                           'calendário de lançamentos para 2027.'),
+                          ('p',
+                           'Para os jogadores fora da China, a conclusão prática é simples. As '
+                           'tendências deste relatório — telemóvel em primeiro lugar, minijogos e '
+                           'jogo instantâneo a crescerem mais depressa, fusão e estratégia a '
+                           'ganharem mais no estrangeiro, esports a ocuparem quase metade do '
+                           'mercado — são as mesmas tendências que estão a moldar os jogos grátis '
+                           'online em todo o lado. Não precisa de uma consola nem de um PC de '
+                           'jogos para participar: a GoPlayNova oferece mais de 120 jogos grátis '
+                           'online no seu navegador, de {game:monster-survivors|Monster Survivors} '
+                           'a {game:snake-arena|Snake Arena}, jogáveis em segundos no telemóvel, '
+                           'no tablet ou no computador. Como provam os 687 milhões de jogadores da '
+                           'China, o futuro dos videojogos pertence aos jogos que começam '
+                           'instantaneamente e respeitam o seu tempo.'),
+                          ('h2', 'Perguntas frequentes sobre o mercado de jogos na China em 2026'),
+                          ('p',
+                           'Qual é a dimensão do mercado de jogos na China em 2026? As vendas '
+                           'internas atingiram um recorde de 371,42 mil milhões de yuans, mais '
+                           '5,88% em relação ao ano anterior, com 687 milhões de jogadores, mais '
+                           '0,55%, segundo o Relatório da Indústria de Jogos da China 2026, '
+                           'divulgado a 18 de dezembro de 2026 em Xangai.'),
+                          ('p',
+                           'Quanto ganharam os jogos chineses no estrangeiro? Um recorde de 23,72 '
+                           'mil milhões de dólares, mais 15,96%, com os jogos mobile a '
+                           'contribuírem com 22,01 mil milhões de dólares. Os Estados Unidos, o '
+                           'Japão e a Coreia do Sul continuaram a ser os três principais mercados '
+                           'estrangeiros, enquanto os jogos de estratégia e de fusão foram os que '
+                           'mais ganharam lá fora.'),
+                          ('p',
+                           'Qual foi o segmento que mais cresceu? Os jogos de miniprogramas, os '
+                           'pequenos títulos que se abrem dentro de aplicações maiores sem '
+                           'descarga, cresceram 34,51%, para 72,01 mil milhões de yuans. Os jogos '
+                           'mobile no seu conjunto continuaram a ser o maior segmento, com 268,42 '
+                           'mil milhões de yuans, ou seja, 72,27% das vendas internas.'),
+                          ('p',
+                           'O que significa isto para os jogadores de jogos grátis online? O '
+                           'crescimento mais rápido está no jogo instantâneo, sem descargas, o '
+                           'mesmo modelo dos jogos de navegador em HTML5. Pode jogar mais de 120 '
+                           'jogos grátis online na GoPlayNova agora mesmo, em qualquer '
+                           'dispositivo, sem conta e sem instalação.')]}}},
+ {'date': '2026-12-28',
  'slug': 'nikke-new-year-2027-dorothy-goddess-fairy-tales-end-115-free-pulls',
  'hero': 'nikke-new-year-2027-fireworks-photo.webp',
  'hero_kind': 'real',
