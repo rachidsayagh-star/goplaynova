@@ -16,6 +16,1005 @@
 #   {game:<slug>|<label>}  {cat:<slug>|<label>}  {articles|<label>}
 # Arabic copy is Fusha (owner order). No invented statistics or fake news.
 ARTICLES = [
+ {'date': '2026-12-28',
+ 'slug': 'minecraft-snowball-showdown-december-2026-free-capes-bedrock',
+ 'hero': 'minecraft-snowball-showdown-three-teams-snowball-arena-art.webp',
+ 'hero_kind': 'generated',
+ 'inline': 'minecraft-snowball-showdown-snowball-fight-photo.webp',
+ 'inline_kind': 'real',
+ 'inline_alt': {'en': 'Real photograph of two people having a playful snowball fight in a snowy '
+                      'yard during falling snow',
+                'ar': 'صورة حقيقية لشخصين يخوضان معركة كرات ثلج مرحة في فناء مغطى بالثلج أثناء '
+                      'تساقطه',
+                'fr': 'Photographie réelle de deux personnes se livrant à une joyeuse bataille de '
+                      'boules de neige dans une cour enneigée sous la neige tombante',
+                'es': 'Fotografía real de dos personas en una divertida batalla de bolas de nieve '
+                      'en un patio nevado mientras cae la nieve',
+                'pt': 'Fotografia real de duas pessoas numa divertida batalha de bolas de neve num '
+                      'quintal nevado enquanto a neve cai'},
+ 'related': ['santa-gift-rescue', 'territory-io-arena', 'snake-arena', 'basketball-duel'],
+ 'i18n': {'en': {'title': 'Minecraft Snowball Showdown Is Live: 4 Free Capes, Three Teams and '
+                          'Eight Days of Snowball Battles',
+                 'excerpt': "Minecraft's Snowball Showdown event server opened on 26 December 2026 "
+                            'with three locked-in teams, 56 Daily Icebreakers and four free capes '
+                            'you can keep in Bedrock and Java — here is exactly how it works and '
+                            'how not to miss a cape.',
+                 'seo_title': 'Minecraft Snowball Showdown: 4 Free Capes, Teams, Dates and Daily '
+                              'Icebreakers Guide | GoPlayNova',
+                 'seo_desc': 'Minecraft Snowball Showdown runs 26 December 2026 to 2 January 2027 '
+                             'on Bedrock: Arctic Allays, Frosty Foxes, Frozen Frostbites, 56 Daily '
+                             'Icebreakers and 4 free capes for Bedrock and Java. Full guide, plus '
+                             'free online games to play now.',
+                 'body': [('p',
+                           'Minecraft Snowball Showdown is live, and it is one of the friendliest '
+                           'free-cosmetic events Mojang has run in years. The limited-time winter '
+                           'event server opened on Saturday 26 December 2026 at 10:00 a.m. Pacific '
+                           'Time and stays open until Saturday 2 January 2027 at 11:59 p.m. '
+                           'Pacific Time. Three teams face off in a drop-in snowball arena, daily '
+                           'challenges called Icebreakers unlock three team capes no matter which '
+                           'side you pick, and a fourth cape rewards the winning team — or any '
+                           'player stubborn enough to finish every single challenge. If you love '
+                           'free online games with a holiday twist, this is a week worth clearing '
+                           'some time for, and between matches you can keep the winter mood going '
+                           'with {game:santa-gift-rescue|Santa Gift Rescue} right in your '
+                           'browser.'),
+                          ('h2', 'What is Minecraft Snowball Showdown?'),
+                          ('p',
+                           'Snowball Showdown is an official, limited-time event server for '
+                           'Minecraft: Bedrock Edition, announced by Mojang on Minecraft.net on 21 '
+                           'December 2026 as a celebration of the Deep Freeze game drop. Instead '
+                           'of a normal survival world, you join a purpose-built winter arena from '
+                           'the start screen, solo or with a party, choosing an EU, US or Asia '
+                           'region for the best connection. The event was built with partner '
+                           'creators — reports credit Timbers Studio with the arena design, '
+                           'CubeCraft with infrastructure and Soul Studios with the experience '
+                           'design — and it plays like a friendly team sport: snowball blasters, '
+                           'quick drop-in rounds and a scoreboard that tracks which of the three '
+                           'teams is winning the week.'),
+                          ('p',
+                           'The important detail is that this is a Bedrock event. Java Edition '
+                           'players cannot join the event server itself, but the capes earned '
+                           'during the week attach to your Microsoft account, so they can be worn '
+                           'in Java afterwards as well as in Bedrock. That cross-edition reward is '
+                           'exactly why the event has drawn so much attention: capes are among the '
+                           'most collectible cosmetics in Minecraft, they are normally tied to '
+                           'special occasions, and Mojang has not said these four will ever return '
+                           'after 2 January 2027. Treat them as limited-time and grab them during '
+                           'the event window.'),
+                          ('h2',
+                           'The three teams: Arctic Allays, Frosty Foxes and Frozen Frostbites'),
+                          ('p',
+                           'When you first join the server you pick one of three teams, and Mojang '
+                           'is explicit about the catch: the choice is locked in for the whole '
+                           'event, so there is no switching sides halfway through the week. The '
+                           'Arctic Allays are pitched as smooth, slippery movers who win with '
+                           'mobility. The Frosty Foxes are the sneaky ambushers, built for players '
+                           'who like to strike from cover. The Frozen Frostbites are the steadfast '
+                           'team that never gives up, for players who prefer to hold the line. '
+                           'Each team also has two content-creator Cold Coaches cheering it on: '
+                           'WithMayX and Willyrex for the Allays, bekyamon and VEGETTA777 for the '
+                           'Foxes, and Paracetamor and Ph1LzA for the Frostbites.'),
+                          ('p',
+                           'Here is the reassuring part, and it is the sentence every player '
+                           "should remember from Mojang's announcement: you can win all three team "
+                           'capes regardless of which team you are on. Your team choice decides '
+                           'who you fight for and whether you share in the team victory, but it '
+                           "does not lock you out of the other teams' capes. That design keeps the "
+                           'rivalry fun instead of stressful, and it means you should simply pick '
+                           'the team whose style and colours you like most. It is the same spirit '
+                           'as our {cat:arcade|arcade games}, where a quick match against rivals '
+                           'is about the thrill of the round, not about losing rewards forever.'),
+                          ('h2', 'The four free capes and how to unlock every one'),
+                          ('p',
+                           'There are four capes in total, and all four are free. The three team '
+                           'capes are Winter Wings, a snowy-blue cape with an allay for the Arctic '
+                           'Allays; Pounce, a red-orange cape with a snow fox for the Frosty '
+                           'Foxes; and Cold Shoulder, a dark-green cape with a frostbite and '
+                           'icicles for the Frozen Frostbites. They unlock through cumulative '
+                           'Daily Icebreaker completions, with reported milestones at 15, 30 and '
+                           '45 Icebreakers for the first, second and third cape. Because the '
+                           'milestones are cumulative, a player who shows up every day and clears '
+                           'most challenges should comfortably collect the full trio before the '
+                           'server closes.'),
+                          ('p',
+                           "The fourth cape is where Mojang's own wording splits in two, and "
+                           'honest coverage should say so. The announcement body calls it the '
+                           'Avalanche Cape, described as orange and gold with a big crown, '
+                           'snowflakes and an icy-blue border, while the formal event terms in the '
+                           'same post call the winning-team reward the Champions Cape. What is '
+                           'clear is how you earn it: members of the winning team who met the '
+                           'participation requirements receive it, and Mojang later added a second '
+                           'route — anyone who completes all 56 Icebreakers earns it as well, even '
+                           'if their team loses. Capes are granted automatically to the Microsoft '
+                           'account you played on, on or about 3 January 2027, with no code to '
+                           'redeem; the terms say to contact Minecraft Support by 15 February 2027 '
+                           'if a cape is still missing after 15 January.'),
+                          ('h2', 'Daily Icebreakers: 56 challenges across eight days'),
+                          ('p',
+                           'Daily Icebreakers are the engine of the whole event. Eight new '
+                           'challenges open each day from 26 December to 1 January, for 56 in '
+                           'total, and Mojang says they get harder as the week goes on. Completing '
+                           'them unlocks the team capes, and new cosmetics and emotes also appear '
+                           'each day, so there is a reason to log in daily even after your '
+                           'favourite cape is secured. The exact tasks are revealed day by day '
+                           'rather than listed in advance, which keeps each morning fresh — anyone '
+                           'claiming to list all 56 tasks before they open is guessing.'),
+                          ('p',
+                           'One planning caveat deserves care. The reported milestone structure '
+                           "suggests earlier days' challenges stay open so a missed day can be "
+                           "caught up, while Mojang's formal terms ask players to complete the "
+                           'required team activities on each of the eight event days. The safe '
+                           'plan is simple: play some of every day from now to 2 January, and '
+                           'clear any backlog rather than giving up if you miss a session. Eight '
+                           'days across the New Year holidays is exactly when people travel and '
+                           'lose track of the date, so a small daily routine beats a heroic '
+                           'last-day grind. If you enjoy that daily-challenge rhythm, the seeded '
+                           'daily modes in {game:territory-io-arena|Territory.io Arena} and '
+                           '{game:snake-arena|Snake Arena} scratch the same itch in your browser.'),
+                          ('h2', 'How to join, and what Java players should do'),
+                          ('p',
+                           'Joining is straightforward. Update Minecraft: Bedrock Edition, sign in '
+                           'with your Microsoft account, and enter the Snowball Showdown server '
+                           'from the start screen, choosing the EU, US or Asia region closest to '
+                           'you. You can queue solo or bring a party, which makes the event an '
+                           'easy holiday activity with friends and family. On your first join you '
+                           'will be asked to pick your team — remember, that choice sticks — and '
+                           'from there the daily Icebreakers and arena matches carry you through '
+                           'the week. When the capes arrive, Bedrock players equip them from the '
+                           "Dressing Room's Capes section, and Java players will find them on the "
+                           'same Microsoft account.'),
+                          ('p',
+                           'Java-only players have one decision to make: borrow or use a Bedrock '
+                           'copy for the week, because there is no Java route into the arena '
+                           'itself. The reward still lands on your account for Java use '
+                           'afterwards, so even a short daily session on a phone, tablet or '
+                           'console copy of Bedrock is enough to bank the capes. There are also '
+                           'Twitch and TikTok Watch Time Quests running during the event window, '
+                           'with drops for watching qualifying streams, and each Cold Coach has '
+                           'their own quest — a nice extra for fans, though the capes themselves '
+                           'come from playing, not watching.'),
+                          ('h2', 'Why this event matters for Minecraft in 2027'),
+                          ('p',
+                           'Snowball Showdown is more than a cute holiday diversion; it shows '
+                           'where Minecraft is heading. Mojang is increasingly using limited-time, '
+                           'creator-built event servers to celebrate game drops, turning a content '
+                           'update into a shared social moment with collectible rewards. The Deep '
+                           'Freeze drop gave players new winter content to explore, and Snowball '
+                           'Showdown gives the whole community a reason to log in together during '
+                           'the holidays, pick a side and argue about it. For a game that thrives '
+                           'on creativity and community, that loop — update, event, collectible, '
+                           'memories — is powerful, and it is easy to imagine similar team events '
+                           'returning for future drops in 2027.'),
+                          ('p',
+                           'It also underlines how valuable simple, readable game design remains. '
+                           'A snowball fight needs no tutorial: everyone understands throwing '
+                           'snow, dodging and defending a fort, whether they are eight or eighty. '
+                           'That instant readability is the same quality that makes the best free '
+                           'online games work — open a link, understand the goal in seconds, and '
+                           'feel the fun immediately. If the arena battles leave you wanting more '
+                           'quick team action, try {game:basketball-duel|Basketball Duel} or '
+                           '{game:penalty-kings|Penalty Kings} for one-on-one duels, or browse our '
+                           '{articles|articles section} for more gaming trends worth your time.'),
+                          ('h2', 'Frequently asked questions about Minecraft Snowball Showdown'),
+                          ('p',
+                           'When does Minecraft Snowball Showdown end? The event server opened on '
+                           '26 December 2026 at 10:00 a.m. Pacific Time and closes on 2 January '
+                           '2027 at 11:59 p.m. Pacific Time. Mojang has not announced any return '
+                           'for the four capes, so treat the window as final.'),
+                          ('p',
+                           'Can Java Edition players join Snowball Showdown? Not directly — the '
+                           'arena is Bedrock Edition only. However, capes earned on Bedrock attach '
+                           'to your Microsoft account and can be worn in Java Edition afterwards, '
+                           'so playing the event on any Bedrock device still rewards your Java '
+                           'character.'),
+                          ('p',
+                           'How do you get all four free capes? Complete Daily Icebreakers to '
+                           'reach the reported 15, 30 and 45 milestones for the three team capes, '
+                           'Winter Wings, Pounce and Cold Shoulder, on any team. The fourth cape, '
+                           "called Avalanche in Mojang's announcement and Champions in the terms, "
+                           'goes to qualifying members of the winning team or to anyone who '
+                           'completes all 56 Icebreakers.'),
+                          ('p',
+                           'Can you change teams during the event? No. Mojang states that when you '
+                           'first join the server you pick your team and then you are locked in '
+                           'for the whole event. Choose Arctic Allays, Frosty Foxes or Frozen '
+                           'Frostbites by style and colour, secure in the knowledge that all three '
+                           'team capes remain earnable on any side.')]},
+          'ar': {'title': 'حدث Minecraft Snowball Showdown بدأ: 4 عباءات مجانية وثلاثة فرق وثمانية '
+                          'أيام من معارك كرات الثلج',
+                 'excerpt': 'افتُتح خادم حدث Snowball Showdown في Minecraft يوم 26 ديسمبر 2026 '
+                            'بثلاثة فرق لا يمكن تغييرها و56 تحديًا يوميًا وأربع عباءات مجانية '
+                            'تحتفظ بها في Bedrock وJava — إليك كيف يعمل الحدث بالضبط وكيف لا تفوتك '
+                            'أي عباءة.',
+                 'seo_title': 'Minecraft Snowball Showdown: 4 عباءات مجانية والفرق والمواعيد ودليل '
+                              'التحديات اليومية | GoPlayNova',
+                 'seo_desc': 'يستمر حدث Minecraft Snowball Showdown من 26 ديسمبر 2026 إلى 2 يناير '
+                             '2027 على Bedrock: فرق Arctic Allays وFrosty Foxes وFrozen Frostbites '
+                             'و56 تحديًا يوميًا و4 عباءات مجانية لـBedrock وJava. دليل كامل، إضافة '
+                             'إلى ألعاب أونلاين مجانية تلعبها الآن.',
+                 'body': [('p',
+                           'بدأ حدث Minecraft Snowball Showdown، وهو من ألطف فعاليات العناصر '
+                           'التجميلية المجانية التي نظمتها Mojang منذ سنوات. افتُتح خادم الحدث '
+                           'الشتوي محدود المدة يوم السبت 26 ديسمبر 2026 عند الساعة العاشرة صباحًا '
+                           'بتوقيت المحيط الهادئ، ويبقى مفتوحًا حتى يوم السبت 2 يناير 2027 عند '
+                           'الساعة 11:59 مساءً بالتوقيت نفسه. تتواجه ثلاثة فرق في ساحة كرات ثلج '
+                           'مفتوحة للانضمام الفوري، وتفتح التحديات اليومية المسماة Icebreakers '
+                           'عباءات الفرق الثلاث مهما كان الفريق الذي تختاره، بينما تكافئ عباءة '
+                           'رابعة الفريق الفائز — أو أي لاعب عنيد يكمل كل تحدٍّ على حدة. إن كنت '
+                           'تحب ألعاب أونلاين مجانية بلمسة احتفالية، فهذا أسبوع يستحق أن تخصص له '
+                           'بعض الوقت، وبين المباريات يمكنك مواصلة أجواء الشتاء مع لعبة '
+                           '{game:santa-gift-rescue|Santa Gift Rescue} مباشرة في متصفحك.'),
+                          ('h2', 'ما هو حدث Minecraft Snowball Showdown؟'),
+                          ('p',
+                           'حدث Snowball Showdown هو خادم فعالية رسمي محدود المدة لإصدار '
+                           'Minecraft: Bedrock Edition، أعلنت عنه Mojang في موقع Minecraft.net يوم '
+                           '21 ديسمبر 2026 احتفالًا بإصدار Deep Freeze. وبدلًا من عالم بقاء عادي، '
+                           'تنضم إلى ساحة شتوية مصممة خصيصًا من شاشة البداية، منفردًا أو مع '
+                           'مجموعة، وتختار منطقة أوروبا أو الولايات المتحدة أو آسيا للحصول على '
+                           'أفضل اتصال. وقد بُني الحدث مع مبدعين شركاء — إذ تنسب التقارير تصميم '
+                           'الساحة إلى Timbers Studio والبنية التحتية إلى CubeCraft وتصميم التجربة '
+                           'إلى Soul Studios — ويلعب كرياضة جماعية ودودة: قاذفات كرات ثلج وجولات '
+                           'سريعة الانضمام ولوحة نتائج تتابع أي الفرق الثلاثة يفوز بالأسبوع.'),
+                          ('p',
+                           'والتفصيل المهم هو أن هذا حدث خاص بإصدار Bedrock. فلا يستطيع لاعبو Java '
+                           'Edition دخول خادم الحدث نفسه، لكن العباءات المكتسبة خلال الأسبوع ترتبط '
+                           'بحساب Microsoft الخاص بك، فيمكن ارتداؤها في Java لاحقًا كما في '
+                           'Bedrock. وهذه المكافأة العابرة للإصدارين هي بالضبط سبب الاهتمام الكبير '
+                           'بالحدث: فالعباءات من أكثر العناصر التجميلية قابلية للجمع في Minecraft، '
+                           'وترتبط عادة بمناسبات خاصة، ولم تقل Mojang إن هذه العباءات الأربع ستعود '
+                           'أبدًا بعد 2 يناير 2027. تعامل معها كعناصر محدودة المدة واحصل عليها '
+                           'خلال فترة الحدث.'),
+                          ('h2', 'الفرق الثلاثة: Arctic Allays وFrosty Foxes وFrozen Frostbites'),
+                          ('p',
+                           'عند انضمامك إلى الخادم أول مرة تختار واحدًا من ثلاثة فرق، وMojang '
+                           'صريحة بشأن الشرط: الاختيار ثابت طوال الحدث، فلا تبديل للجهات في منتصف '
+                           'الأسبوع. فريق Arctic Allays يُقدَّم كمتحركين انسيابيين يفوزون بالحركة '
+                           'والمناورة. وفريق Frosty Foxes هم الكامنون المتسللون، المصممون للاعبين '
+                           'الذين يحبون الضرب من خلف الغطاء. أما Frozen Frostbites فهم الفريق '
+                           'الصامد الذي لا يستسلم أبدًا، للاعبين الذين يفضلون الثبات في الخط '
+                           'الأمامي. ولكل فريق أيضًا مدربان من صناع المحتوى بلقب Cold Coaches '
+                           'يشجعانه: WithMayX وWillyrex لفريق Allays، وbekyamon وVEGETTA777 لفريق '
+                           'Foxes، وParacetamor وPh1LzA لفريق Frostbites.'),
+                          ('p',
+                           'وإليك الجزء المطمئن، وهو الجملة التي ينبغي أن يتذكرها كل لاعب من إعلان '
+                           'Mojang: يمكنك الفوز بعباءات الفرق الثلاث كلها مهما كان فريقك. فاختيارك '
+                           'للفريق يحدد لمن تقاتل وما إذا كنت ستشارك في نصر الفريق، لكنه لا يحرمك '
+                           'من عباءات الفرق الأخرى. هذا التصميم يبقي التنافس ممتعًا بدل أن يكون '
+                           'مرهقًا، ويعني أن عليك ببساطة اختيار الفريق الذي يعجبك أسلوبه وألوانه '
+                           'أكثر. وهي الروح نفسها في {cat:arcade|ألعاب الأركيد} لدينا، حيث مباراة '
+                           'سريعة ضد منافسين تدور حول إثارة الجولة، لا حول خسارة المكافآت إلى '
+                           'الأبد.'),
+                          ('h2', 'العباءات الأربع المجانية وكيفية فتح كل واحدة'),
+                          ('p',
+                           'هناك أربع عباءات في المجموع، وكلها مجانية. عباءات الفرق الثلاث هي '
+                           'Winter Wings، عباءة زرقاء ثلجية عليها Allay لفريق Arctic Allays؛ '
+                           'وPounce، عباءة حمراء برتقالية عليها ثعلب ثلجي لفريق Frosty Foxes؛ '
+                           'وCold Shoulder، عباءة خضراء داكنة عليها Frostbite وكتل جليدية لفريق '
+                           'Frozen Frostbites. وتُفتح هذه العباءات عبر إكمال تحديات Icebreakers '
+                           'اليومية تراكميًا، مع محطات مُبلَّغ عنها عند 15 و30 و45 تحديًا للعباءة '
+                           'الأولى والثانية والثالثة. وبما أن المحطات تراكمية، فاللاعب الذي يحضر '
+                           'كل يوم ويكمل معظم التحديات ينبغي أن يجمع الثلاثية كاملة براحة قبل '
+                           'إغلاق الخادم.'),
+                          ('p',
+                           'أما العباءة الرابعة فهي حيث تنقسم صياغة Mojang نفسها إلى اثنتين، '
+                           'والتغطية الصادقة ينبغي أن تقول ذلك. فمتن الإعلان يسميها Avalanche '
+                           'Cape، ويصفها بأنها برتقالية وذهبية مع تاج كبير ورقائق ثلج وإطار أزرق '
+                           'جليدي، بينما الشروط الرسمية للحدث في المنشور نفسه تسمي مكافأة الفريق '
+                           'الفائز Champions Cape. والواضح هو كيفية الحصول عليها: يحصل عليها أعضاء '
+                           'الفريق الفائز الذين استوفوا متطلبات المشاركة، وقد أضافت Mojang لاحقًا '
+                           'طريقًا ثانيًا — فكل من يكمل تحديات Icebreakers الستة والخمسين كلها '
+                           'يحصل عليها أيضًا، حتى لو خسر فريقه. وتُمنح العباءات تلقائيًا لحساب '
+                           'Microsoft الذي لعبت به، في حدود 3 يناير 2027، دون أي رمز للاستبدال؛ '
+                           'وتقول الشروط إن عليك التواصل مع دعم Minecraft قبل 15 فبراير 2027 إذا '
+                           'ظلت عباءة مفقودة بعد 15 يناير.'),
+                          ('h2', 'تحديات Icebreakers اليومية: 56 تحديًا عبر ثمانية أيام'),
+                          ('p',
+                           'تحديات Icebreakers اليومية هي محرك الحدث كله. تُفتح ثمانية تحديات '
+                           'جديدة كل يوم من 26 ديسمبر إلى 1 يناير، ليبلغ المجموع 56 تحديًا، وتقول '
+                           'Mojang إنها تصبح أصعب مع تقدم الأسبوع. وإكمالها يفتح عباءات الفرق، كما '
+                           'تظهر عناصر تجميلية وحركات تعبيرية جديدة كل يوم، فهناك سبب لتسجيل '
+                           'الدخول يوميًا حتى بعد تأمين عباءتك المفضلة. وتُكشف المهام الدقيقة '
+                           'يومًا بيوم بدل إدراجها مسبقًا، ما يبقي كل صباح جديدًا — فكل من يدعي '
+                           'سرد التحديات الستة والخمسين كلها قبل فتحها إنما يخمن.'),
+                          ('p',
+                           'وهناك تحذير تخطيطي يستحق العناية. فبنية المحطات المُبلَّغ عنها توحي '
+                           'بأن تحديات الأيام السابقة تبقى مفتوحة بحيث يمكن تعويض يوم فائت، بينما '
+                           'تطلب شروط Mojang الرسمية من اللاعبين إكمال أنشطة الفريق المطلوبة في كل '
+                           'يوم من أيام الحدث الثمانية. والخطة الآمنة بسيطة: العب قليلًا كل يوم من '
+                           'الآن حتى 2 يناير، وأكمل أي متراكم بدل الاستسلام إن فاتتك جلسة. فثمانية '
+                           'أيام عبر عطلات رأس السنة هي بالضبط وقت سفر الناس ونسيانهم التاريخ، لذا '
+                           'فإن روتينًا يوميًا صغيرًا يتفوق على طحن بطولي في اليوم الأخير. وإن كنت '
+                           'تستمتع بإيقاع التحدي اليومي هذا، فإن أنماط التحدي اليومي في '
+                           '{game:territory-io-arena|Territory.io Arena} و{game:snake-arena|Snake '
+                           'Arena} تحقق المتعة نفسها في متصفحك.'),
+                          ('h2', 'كيفية الانضمام، وماذا ينبغي أن يفعل لاعبو Java'),
+                          ('p',
+                           'الانضمام مباشر وبسيط. حدّث Minecraft: Bedrock Edition، وسجل الدخول '
+                           'بحساب Microsoft، وادخل خادم Snowball Showdown من شاشة البداية، مختارًا '
+                           'منطقة أوروبا أو الولايات المتحدة أو آسيا الأقرب إليك. يمكنك الدخول '
+                           'منفردًا أو إحضار مجموعة، ما يجعل الحدث نشاطًا احتفاليًا سهلًا مع '
+                           'الأصدقاء والعائلة. وعند انضمامك الأول سيُطلب منك اختيار فريقك — وتذكر '
+                           'أن هذا الاختيار ثابت — ومن هناك تحملك تحديات Icebreakers اليومية '
+                           'ومباريات الساحة عبر الأسبوع. وعند وصول العباءات، يجهزها لاعبو Bedrock '
+                           'من قسم Capes في غرفة الملابس Dressing Room، وسيجدها لاعبو Java على '
+                           'حساب Microsoft نفسه.'),
+                          ('p',
+                           'أما لاعبو Java وحدهم فلديهم قرار واحد: استعارة نسخة Bedrock أو '
+                           'استعمالها خلال الأسبوع، لأنه لا يوجد طريق من Java إلى الساحة نفسها. '
+                           'لكن المكافأة تصل إلى حسابك لاستعمالها في Java لاحقًا، لذا فإن جلسة '
+                           'يومية قصيرة على نسخة Bedrock في هاتف أو لوحة أو منصة تكفي لحجز '
+                           'العباءات. وهناك أيضًا مهام مشاهدة Watch Time Quests على Twitch وTikTok '
+                           'خلال فترة الحدث، مع مكافآت لمشاهدة البثوث المؤهلة، ولكل مدرب Cold '
+                           'Coach مهمته الخاصة — وهي إضافة لطيفة للمعجبين، وإن كانت العباءات نفسها '
+                           'تأتي من اللعب لا من المشاهدة.'),
+                          ('h2', 'لماذا يهم هذا الحدث لمستقبل Minecraft في 2027'),
+                          ('p',
+                           'حدث Snowball Showdown أكثر من تسلية احتفالية لطيفة؛ فهو يبين إلى أين '
+                           'تتجه Minecraft. إذ تستعمل Mojang بشكل متزايد خوادم فعاليات محدودة '
+                           'المدة يبنيها مبدعون للاحتفال بإصدارات المحتوى، محولة تحديث محتوى إلى '
+                           'لحظة اجتماعية مشتركة مع مكافآت قابلة للجمع. فقد منح إصدار Deep Freeze '
+                           'اللاعبين محتوى شتويًا جديدًا لاستكشافه، ويمنح Snowball Showdown '
+                           'المجتمع كله سببًا لتسجيل الدخول معًا خلال العطلات واختيار جهة والجدال '
+                           'حولها. وبالنسبة إلى لعبة تزدهر بالإبداع والمجتمع، فإن هذه الحلقة — '
+                           'تحديث، حدث، عنصر قابل للجمع، ذكريات — قوية، ومن السهل تخيل عودة '
+                           'فعاليات فرق مشابهة لإصدارات مستقبلية في 2027.'),
+                          ('p',
+                           'ويؤكد الحدث أيضًا قيمة تصميم الألعاب البسيط الواضح. فمعركة كرات الثلج '
+                           'لا تحتاج إلى شرح تعليمي: الجميع يفهم رمي الثلج والتفادي والدفاع عن '
+                           'حصن، سواء كان عمره ثماني سنوات أو ثمانين. وهذا الوضوح الفوري هو الجودة '
+                           'نفسها التي تجعل أفضل ألعاب أونلاين مجانية تنجح — افتح رابطًا، وافهم '
+                           'الهدف في ثوانٍ، واشعر بالمتعة فورًا. وإن تركتك معارك الساحة راغبًا في '
+                           'مزيد من أكشن الفرق السريع، جرّب {game:basketball-duel|Basketball Duel} '
+                           'أو {game:penalty-kings|Penalty Kings} لمبارزات فردية، أو تصفح '
+                           '{articles|قسم المقالات} لدينا لمزيد من اتجاهات الألعاب التي تستحق '
+                           'وقتك.'),
+                          ('h2', 'الأسئلة الشائعة حول Minecraft Snowball Showdown'),
+                          ('p',
+                           'متى ينتهي حدث Minecraft Snowball Showdown؟ افتُتح خادم الحدث يوم 26 '
+                           'ديسمبر 2026 عند الساعة العاشرة صباحًا بتوقيت المحيط الهادئ، ويغلق يوم '
+                           '2 يناير 2027 عند الساعة 11:59 مساءً بالتوقيت نفسه. ولم تعلن Mojang عن '
+                           'أي عودة للعباءات الأربع، فتعامل مع الفترة كنهائية.'),
+                          ('p',
+                           'هل يستطيع لاعبو Java Edition الانضمام إلى Snowball Showdown؟ ليس '
+                           'مباشرة — فالساحة خاصة بإصدار Bedrock فقط. لكن العباءات المكتسبة على '
+                           'Bedrock ترتبط بحساب Microsoft ويمكن ارتداؤها في Java Edition لاحقًا، '
+                           'لذا فإن لعب الحدث على أي جهاز Bedrock يكافئ شخصيتك في Java أيضًا.'),
+                          ('p',
+                           'كيف تحصل على العباءات الأربع المجانية كلها؟ أكمل تحديات Icebreakers '
+                           'اليومية لبلوغ المحطات المُبلَّغ عنها 15 و30 و45 لعباءات الفرق الثلاث '
+                           'Winter Wings وPounce وCold Shoulder، على أي فريق. أما العباءة الرابعة، '
+                           'المسماة Avalanche في إعلان Mojang وChampions في الشروط، فتذهب إلى '
+                           'أعضاء الفريق الفائز المؤهلين أو إلى كل من يكمل تحديات Icebreakers '
+                           'الستة والخمسين كلها.'),
+                          ('p',
+                           'هل يمكنك تغيير الفريق خلال الحدث؟ لا. تقول Mojang إنك عند انضمامك إلى '
+                           'الخادم أول مرة تختار فريقك ثم تثبت عليه طوال الحدث. اختر Arctic Allays '
+                           'أو Frosty Foxes أو Frozen Frostbites بحسب الأسلوب واللون، واثقًا أن '
+                           'عباءات الفرق الثلاث كلها تبقى قابلة للكسب على أي جهة.')]},
+          'fr': {'title': 'Minecraft Snowball Showdown est en ligne : 4 capes gratuites, trois '
+                          'équipes et huit jours de batailles de boules de neige',
+                 'excerpt': "Le serveur d'événement Snowball Showdown de Minecraft a ouvert le 26 "
+                            'décembre 2026 avec trois équipes définitives, 56 défis quotidiens '
+                            'Icebreakers et quatre capes gratuites à garder sur Bedrock et Java — '
+                            'voici exactement comment cela fonctionne et comment ne manquer aucune '
+                            'cape.',
+                 'seo_title': 'Minecraft Snowball Showdown : 4 capes gratuites, équipes, dates et '
+                              'guide des Icebreakers | GoPlayNova',
+                 'seo_desc': 'Minecraft Snowball Showdown se déroule du 26 décembre 2026 au 2 '
+                             'janvier 2027 sur Bedrock : Arctic Allays, Frosty Foxes, Frozen '
+                             'Frostbites, 56 Icebreakers quotidiens et 4 capes gratuites pour '
+                             'Bedrock et Java. Guide complet, plus des jeux en ligne gratuits à '
+                             'jouer dès maintenant.',
+                 'body': [('p',
+                           "Minecraft Snowball Showdown est en ligne, et c'est l'un des événements "
+                           'cosmétiques gratuits les plus généreux que Mojang ait organisés depuis '
+                           "des années. Le serveur d'événement hivernal à durée limitée a ouvert "
+                           'le samedi 26 décembre 2026 à 10 h, heure du Pacifique, et reste ouvert '
+                           "jusqu'au samedi 2 janvier 2027 à 23 h 59, heure du Pacifique. Trois "
+                           "équipes s'affrontent dans une arène de boules de neige en accès libre, "
+                           'les défis quotidiens appelés Icebreakers débloquent les trois capes '
+                           "d'équipe quel que soit le camp choisi, et une quatrième cape "
+                           "récompense l'équipe gagnante — ou tout joueur assez têtu pour terminer "
+                           'chaque défi. Si vous aimez les jeux en ligne gratuits aux couleurs des '
+                           'fêtes, voici une semaine qui mérite un peu de votre temps, et entre '
+                           "les matchs vous pouvez prolonger l'ambiance hivernale avec "
+                           '{game:santa-gift-rescue|Santa Gift Rescue} directement dans votre '
+                           'navigateur.'),
+                          ('h2', "Qu'est-ce que Minecraft Snowball Showdown ?"),
+                          ('p',
+                           "Snowball Showdown est un serveur d'événement officiel à durée limitée "
+                           'pour Minecraft: Bedrock Edition, annoncé par Mojang sur Minecraft.net '
+                           "le 21 décembre 2026 pour célébrer la sortie Deep Freeze. Au lieu d'un "
+                           'monde de survie classique, vous rejoignez une arène hivernale conçue '
+                           "sur mesure depuis l'écran d'accueil, en solo ou en groupe, en "
+                           'choisissant une région Europe, États-Unis ou Asie pour la meilleure '
+                           "connexion. L'événement a été construit avec des créateurs partenaires "
+                           "— les rapports attribuent la conception de l'arène à Timbers Studio, "
+                           "l'infrastructure à CubeCraft et la conception de l'expérience à Soul "
+                           "Studios — et il se joue comme un sport d'équipe convivial : lanceurs "
+                           'de boules de neige, manches rapides en accès libre et un tableau des '
+                           'scores qui suit laquelle des trois équipes remporte la semaine.'),
+                          ('p',
+                           "Le détail important est qu'il s'agit d'un événement Bedrock. Les "
+                           "joueurs Java Edition ne peuvent pas rejoindre le serveur d'événement "
+                           'lui-même, mais les capes gagnées pendant la semaine sont liées à votre '
+                           "compte Microsoft, si bien qu'elles peuvent ensuite être portées sur "
+                           'Java comme sur Bedrock. Cette récompense inter-éditions explique '
+                           "exactement l'attention portée à l'événement : les capes comptent parmi "
+                           'les cosmétiques les plus collectionnables de Minecraft, elles sont '
+                           "normalement liées à des occasions spéciales, et Mojang n'a pas dit que "
+                           'ces quatre capes reviendraient un jour après le 2 janvier 2027. '
+                           'Considérez-les comme limitées dans le temps et récupérez-les pendant '
+                           "la fenêtre de l'événement."),
+                          ('h2',
+                           'Les trois équipes : Arctic Allays, Frosty Foxes et Frozen Frostbites'),
+                          ('p',
+                           'Lorsque vous rejoignez le serveur pour la première fois, vous '
+                           "choisissez l'une des trois équipes, et Mojang est explicite sur la "
+                           "condition : le choix est verrouillé pour tout l'événement, sans "
+                           'possibilité de changer de camp en milieu de semaine. Les Arctic Allays '
+                           'sont présentés comme des glisseurs fluides qui gagnent par la '
+                           'mobilité. Les Frosty Foxes sont les embusqués furtifs, pensés pour les '
+                           'joueurs qui aiment frapper depuis un abri. Les Frozen Frostbites sont '
+                           "l'équipe inébranlable qui n'abandonne jamais, pour les joueurs qui "
+                           'préfèrent tenir la ligne. Chaque équipe compte aussi deux créateurs de '
+                           "contenu en guise de Cold Coaches pour l'encourager : WithMayX et "
+                           'Willyrex pour les Allays, bekyamon et VEGETTA777 pour les Foxes, et '
+                           'Paracetamor et Ph1LzA pour les Frostbites.'),
+                          ('p',
+                           "Voici la partie rassurante, et c'est la phrase que chaque joueur "
+                           "devrait retenir de l'annonce de Mojang : vous pouvez gagner les trois "
+                           "capes d'équipe quelle que soit votre équipe. Votre choix détermine "
+                           "pour qui vous vous battez et si vous partagez la victoire d'équipe, "
+                           'mais il ne vous prive pas des capes des autres équipes. Cette '
+                           'conception garde la rivalité amusante plutôt que stressante, et elle '
+                           "signifie que vous devriez simplement choisir l'équipe dont le style et "
+                           "les couleurs vous plaisent le plus. C'est le même esprit que nos "
+                           "{cat:arcade|jeux d'arcade}, où un match rapide contre des rivaux "
+                           'repose sur le frisson de la manche, pas sur la perte définitive de '
+                           'récompenses.'),
+                          ('h2', 'Les quatre capes gratuites et comment débloquer chacune'),
+                          ('p',
+                           'Il y a quatre capes au total, et toutes sont gratuites. Les trois '
+                           "capes d'équipe sont Winter Wings, une cape bleu neige avec un allay "
+                           'pour les Arctic Allays ; Pounce, une cape rouge-orange avec un renard '
+                           'des neiges pour les Frosty Foxes ; et Cold Shoulder, une cape vert '
+                           'foncé avec un frostbite et des stalactites pour les Frozen Frostbites. '
+                           'Elles se débloquent grâce aux Icebreakers quotidiens cumulés, avec des '
+                           'paliers rapportés à 15, 30 et 45 Icebreakers pour la première, la '
+                           'deuxième et la troisième cape. Comme les paliers sont cumulatifs, un '
+                           'joueur présent chaque jour et terminant la plupart des défis devrait '
+                           'confortablement collecter le trio complet avant la fermeture du '
+                           'serveur.'),
+                          ('p',
+                           'La quatrième cape est celle où la formulation même de Mojang se divise '
+                           "en deux, et une couverture honnête doit le dire. Le corps de l'annonce "
+                           "l'appelle Avalanche Cape, décrite comme orange et or avec une grande "
+                           'couronne, des flocons de neige et une bordure bleu glacé, tandis que '
+                           "les conditions officielles de l'événement, dans le même article, "
+                           "appellent la récompense de l'équipe gagnante Champions Cape. Ce qui "
+                           "est clair, c'est la façon de l'obtenir : les membres de l'équipe "
+                           'gagnante ayant rempli les conditions de participation la reçoivent, et '
+                           'Mojang a ensuite ajouté une seconde voie — quiconque termine les 56 '
+                           'Icebreakers la gagne aussi, même si son équipe perd. Les capes sont '
+                           'attribuées automatiquement au compte Microsoft avec lequel vous avez '
+                           'joué, aux alentours du 3 janvier 2027, sans code à échanger ; les '
+                           'conditions indiquent de contacter le support Minecraft avant le 15 '
+                           'février 2027 si une cape manque encore après le 15 janvier.'),
+                          ('h2', 'Icebreakers quotidiens : 56 défis sur huit jours'),
+                          ('p',
+                           "Les Icebreakers quotidiens sont le moteur de tout l'événement. Huit "
+                           'nouveaux défis ouvrent chaque jour du 26 décembre au 1er janvier, soit '
+                           "56 au total, et Mojang précise qu'ils deviennent plus difficiles au "
+                           "fil de la semaine. Les terminer débloque les capes d'équipe, et de "
+                           'nouveaux cosmétiques et émotes apparaissent aussi chaque jour, donnant '
+                           'une raison de se connecter quotidiennement même après avoir sécurisé '
+                           'sa cape préférée. Les tâches exactes sont révélées jour après jour '
+                           "plutôt que listées à l'avance, ce qui garde chaque matin frais — "
+                           'quiconque prétend lister les 56 tâches avant leur ouverture ne fait '
+                           'que deviner.'),
+                          ('p',
+                           'Une réserve de planification mérite attention. La structure de paliers '
+                           'rapportée suggère que les défis des jours précédents restent ouverts, '
+                           "de sorte qu'un jour manqué peut être rattrapé, tandis que les "
+                           "conditions officielles de Mojang demandent aux joueurs d'accomplir les "
+                           "activités d'équipe requises chacun des huit jours de l'événement. Le "
+                           "plan sûr est simple : jouez un peu chaque jour d'ici au 2 janvier, et "
+                           "rattrapez tout retard plutôt que d'abandonner si vous manquez une "
+                           "session. Huit jours pendant les fêtes du Nouvel An, c'est exactement "
+                           'le moment où les gens voyagent et perdent la notion des dates, si bien '
+                           "qu'une petite routine quotidienne vaut mieux qu'un grind héroïque le "
+                           'dernier jour. Si vous aimez ce rythme de défi quotidien, les modes '
+                           'quotidiens de {game:territory-io-arena|Territory.io Arena} et de '
+                           '{game:snake-arena|Snake Arena} procurent le même plaisir dans votre '
+                           'navigateur.'),
+                          ('h2', 'Comment rejoindre, et ce que les joueurs Java doivent faire'),
+                          ('p',
+                           'Rejoindre est simple. Mettez à jour Minecraft: Bedrock Edition, '
+                           'connectez-vous avec votre compte Microsoft et entrez sur le serveur '
+                           "Snowball Showdown depuis l'écran d'accueil, en choisissant la région "
+                           'Europe, États-Unis ou Asie la plus proche de vous. Vous pouvez faire '
+                           "la queue en solo ou amener un groupe, ce qui fait de l'événement une "
+                           'activité de fêtes facile avec amis et famille. Lors de votre première '
+                           'connexion, on vous demandera de choisir votre équipe — souvenez-vous, '
+                           'ce choix est définitif — et à partir de là, les Icebreakers quotidiens '
+                           "et les matchs d'arène vous portent toute la semaine. Quand les capes "
+                           'arriveront, les joueurs Bedrock les équiperont depuis la section Capes '
+                           'du Dressing Room, et les joueurs Java les trouveront sur le même '
+                           'compte Microsoft.'),
+                          ('p',
+                           'Les joueurs uniquement sur Java ont une décision à prendre : emprunter '
+                           "ou utiliser une copie Bedrock pour la semaine, car il n'existe aucune "
+                           "voie Java vers l'arène elle-même. La récompense arrive tout de même "
+                           "sur votre compte pour un usage Java ultérieur, si bien qu'une courte "
+                           'session quotidienne sur une copie Bedrock pour téléphone, tablette ou '
+                           'console suffit à mettre les capes de côté. Il y a aussi des Watch Time '
+                           "Quests Twitch et TikTok pendant la fenêtre de l'événement, avec des "
+                           'récompenses pour regarder des streams éligibles, et chaque Cold Coach '
+                           'a sa propre quête — un bonus sympathique pour les fans, même si les '
+                           'capes elles-mêmes viennent du jeu, pas du visionnage.'),
+                          ('h2', 'Pourquoi cet événement compte pour Minecraft en 2027'),
+                          ('p',
+                           "Snowball Showdown est plus qu'un joli divertissement de fêtes ; il "
+                           'montre où va Minecraft. Mojang utilise de plus en plus des serveurs '
+                           "d'événements à durée limitée construits par des créateurs pour "
+                           'célébrer les sorties de contenu, transformant une mise à jour en '
+                           'moment social partagé avec des récompenses à collectionner. La sortie '
+                           'Deep Freeze a donné aux joueurs un nouveau contenu hivernal à '
+                           'explorer, et Snowball Showdown donne à toute la communauté une raison '
+                           "de se connecter ensemble pendant les fêtes, de choisir un camp et d'en "
+                           'débattre. Pour un jeu qui prospère grâce à la créativité et à la '
+                           'communauté, cette boucle — mise à jour, événement, objet de '
+                           "collection, souvenirs — est puissante, et il est facile d'imaginer des "
+                           "événements d'équipe similaires revenir pour de futures sorties en "
+                           '2027.'),
+                          ('p',
+                           "Cela souligne aussi la valeur persistante d'un game design simple et "
+                           "lisible. Une bataille de boules de neige n'a besoin d'aucun tutoriel : "
+                           'tout le monde comprend lancer de la neige, esquiver et défendre un '
+                           "fort, qu'on ait huit ou quatre-vingts ans. Cette lisibilité "
+                           'instantanée est la même qualité qui fait fonctionner les meilleurs '
+                           "jeux en ligne gratuits — ouvrir un lien, comprendre l'objectif en "
+                           'quelques secondes et ressentir le plaisir immédiatement. Si les '
+                           "batailles d'arène vous laissent envie de plus d'action d'équipe "
+                           'rapide, essayez {game:basketball-duel|Basketball Duel} ou '
+                           '{game:penalty-kings|Penalty Kings} pour des duels en un contre un, ou '
+                           "parcourez notre {articles|section articles} pour d'autres tendances du "
+                           'jeu vidéo qui valent votre temps.'),
+                          ('h2', 'Questions fréquentes sur Minecraft Snowball Showdown'),
+                          ('p',
+                           "Quand se termine Minecraft Snowball Showdown ? Le serveur d'événement "
+                           'a ouvert le 26 décembre 2026 à 10 h, heure du Pacifique, et ferme le 2 '
+                           "janvier 2027 à 23 h 59, heure du Pacifique. Mojang n'a annoncé aucun "
+                           'retour des quatre capes, considérez donc la fenêtre comme définitive.'),
+                          ('p',
+                           'Les joueurs Java Edition peuvent-ils rejoindre Snowball Showdown ? Pas '
+                           "directement — l'arène est réservée à Bedrock Edition. Cependant, les "
+                           'capes gagnées sur Bedrock sont liées à votre compte Microsoft et '
+                           'peuvent ensuite être portées sur Java Edition, si bien que jouer à '
+                           "l'événement sur n'importe quel appareil Bedrock récompense aussi votre "
+                           'personnage Java.'),
+                          ('p',
+                           'Comment obtenir les quatre capes gratuites ? Terminez les Icebreakers '
+                           'quotidiens pour atteindre les paliers rapportés de 15, 30 et 45 pour '
+                           "les trois capes d'équipe, Winter Wings, Pounce et Cold Shoulder, dans "
+                           "n'importe quelle équipe. La quatrième cape, appelée Avalanche dans "
+                           "l'annonce de Mojang et Champions dans les conditions, revient aux "
+                           "membres éligibles de l'équipe gagnante ou à quiconque termine les 56 "
+                           'Icebreakers.'),
+                          ('p',
+                           "Peut-on changer d'équipe pendant l'événement ? Non. Mojang indique que "
+                           'lorsque vous rejoignez le serveur pour la première fois, vous '
+                           'choisissez votre équipe et y êtes ensuite verrouillé pour tout '
+                           "l'événement. Choisissez Arctic Allays, Frosty Foxes ou Frozen "
+                           'Frostbites selon le style et la couleur, en sachant que les trois '
+                           "capes d'équipe restent gagnables dans n'importe quel camp.")]},
+          'es': {'title': 'Minecraft Snowball Showdown ya está en vivo: 4 capas gratis, tres '
+                          'equipos y ocho días de batallas de bolas de nieve',
+                 'excerpt': 'El servidor del evento Snowball Showdown de Minecraft abrió el 26 de '
+                            'diciembre de 2026 con tres equipos definitivos, 56 desafíos diarios '
+                            'Icebreakers y cuatro capas gratis para conservar en Bedrock y Java: '
+                            'así funciona exactamente y así no perderás ninguna capa.',
+                 'seo_title': 'Minecraft Snowball Showdown: 4 capas gratis, equipos, fechas y guía '
+                              'de Icebreakers | GoPlayNova',
+                 'seo_desc': 'Minecraft Snowball Showdown se celebra del 26 de diciembre de 2026 '
+                             'al 2 de enero de 2027 en Bedrock: Arctic Allays, Frosty Foxes, '
+                             'Frozen Frostbites, 56 Icebreakers diarios y 4 capas gratis para '
+                             'Bedrock y Java. Guía completa, además de juegos gratis online para '
+                             'jugar ahora.',
+                 'body': [('p',
+                           'Minecraft Snowball Showdown ya está en vivo, y es uno de los eventos '
+                           'de cosméticos gratis más generosos que Mojang ha organizado en años. '
+                           'El servidor del evento invernal por tiempo limitado abrió el sábado 26 '
+                           'de diciembre de 2026 a las 10:00 a. m., hora del Pacífico, y permanece '
+                           'abierto hasta el sábado 2 de enero de 2027 a las 11:59 p. m., hora del '
+                           'Pacífico. Tres equipos se enfrentan en una arena de bolas de nieve de '
+                           'acceso libre, los desafíos diarios llamados Icebreakers desbloquean '
+                           'las tres capas de equipo sin importar el bando que elijas, y una '
+                           'cuarta capa recompensa al equipo ganador, o a cualquier jugador lo '
+                           'bastante terco como para completar cada desafío. Si te gustan los '
+                           'juegos gratis online con toque festivo, esta es una semana que merece '
+                           'algo de tu tiempo, y entre partidas puedes mantener el ambiente '
+                           'invernal con {game:santa-gift-rescue|Santa Gift Rescue} directamente '
+                           'en tu navegador.'),
+                          ('h2', '¿Qué es Minecraft Snowball Showdown?'),
+                          ('p',
+                           'Snowball Showdown es un servidor de evento oficial por tiempo limitado '
+                           'para Minecraft: Bedrock Edition, anunciado por Mojang en Minecraft.net '
+                           'el 21 de diciembre de 2026 para celebrar el lanzamiento Deep Freeze. '
+                           'En lugar de un mundo de supervivencia normal, te unes a una arena '
+                           'invernal diseñada a medida desde la pantalla de inicio, en solitario o '
+                           'con un grupo, eligiendo una región de Europa, Estados Unidos o Asia '
+                           'para la mejor conexión. El evento se construyó con creadores '
+                           'asociados: los informes atribuyen el diseño de la arena a Timbers '
+                           'Studio, la infraestructura a CubeCraft y el diseño de la experiencia a '
+                           'Soul Studios, y se juega como un deporte de equipo amistoso: '
+                           'lanzadores de bolas de nieve, rondas rápidas de acceso libre y un '
+                           'marcador que sigue cuál de los tres equipos gana la semana.'),
+                          ('p',
+                           'El detalle importante es que se trata de un evento de Bedrock. Los '
+                           'jugadores de Java Edition no pueden unirse al servidor del evento en '
+                           'sí, pero las capas ganadas durante la semana se vinculan a tu cuenta '
+                           'de Microsoft, así que después pueden usarse en Java además de en '
+                           'Bedrock. Esa recompensa entre ediciones es exactamente la razón de '
+                           'tanta atención: las capas están entre los cosméticos más '
+                           'coleccionables de Minecraft, normalmente se vinculan a ocasiones '
+                           'especiales, y Mojang no ha dicho que estas cuatro vayan a volver '
+                           'después del 2 de enero de 2027. Trátalas como limitadas y consíguelas '
+                           'durante la ventana del evento.'),
+                          ('h2',
+                           'Los tres equipos: Arctic Allays, Frosty Foxes y Frozen Frostbites'),
+                          ('p',
+                           'Cuando te unes al servidor por primera vez eliges uno de tres equipos, '
+                           'y Mojang es explícito con la condición: la elección queda bloqueada '
+                           'para todo el evento, así que no hay cambio de bando a mitad de semana. '
+                           'Los Arctic Allays se presentan como deslizadores suaves que ganan con '
+                           'movilidad. Los Frosty Foxes son los emboscadores sigilosos, pensados '
+                           'para jugadores a los que les gusta atacar desde la cobertura. Los '
+                           'Frozen Frostbites son el equipo firme que nunca se rinde, para '
+                           'jugadores que prefieren aguantar la línea. Cada equipo tiene además '
+                           'dos creadores de contenido como Cold Coaches animándolo: WithMayX y '
+                           'Willyrex para los Allays, bekyamon y VEGETTA777 para los Foxes, y '
+                           'Paracetamor y Ph1LzA para los Frostbites.'),
+                          ('p',
+                           'Aquí viene la parte tranquilizadora, y es la frase que todo jugador '
+                           'debería recordar del anuncio de Mojang: puedes ganar las tres capas de '
+                           'equipo sin importar en qué equipo estés. Tu elección decide por quién '
+                           'luchas y si compartes la victoria del equipo, pero no te deja fuera de '
+                           'las capas de los demás equipos. Ese diseño mantiene la rivalidad '
+                           'divertida en lugar de estresante, y significa que simplemente deberías '
+                           'elegir el equipo cuyo estilo y colores más te gusten. Es el mismo '
+                           'espíritu de nuestros {cat:arcade|juegos arcade}, donde una partida '
+                           'rápida contra rivales va de la emoción de la ronda, no de perder '
+                           'recompensas para siempre.'),
+                          ('h2', 'Las cuatro capas gratis y cómo desbloquear cada una'),
+                          ('p',
+                           'Hay cuatro capas en total, y todas son gratis. Las tres capas de '
+                           'equipo son Winter Wings, una capa azul nevada con un allay para los '
+                           'Arctic Allays; Pounce, una capa rojo anaranjada con un zorro de las '
+                           'nieves para los Frosty Foxes; y Cold Shoulder, una capa verde oscuro '
+                           'con un frostbite y carámbanos para los Frozen Frostbites. Se '
+                           'desbloquean mediante Icebreakers diarios acumulados, con hitos '
+                           'reportados en 15, 30 y 45 Icebreakers para la primera, segunda y '
+                           'tercera capa. Como los hitos son acumulativos, un jugador que aparece '
+                           'cada día y completa la mayoría de los desafíos debería reunir '
+                           'cómodamente el trío completo antes de que cierre el servidor.'),
+                          ('p',
+                           'La cuarta capa es donde la propia redacción de Mojang se divide en '
+                           'dos, y una cobertura honesta debe decirlo. El cuerpo del anuncio la '
+                           'llama Avalanche Cape, descrita como naranja y dorada con una gran '
+                           'corona, copos de nieve y un borde azul hielo, mientras que los '
+                           'términos formales del evento en la misma publicación llaman a la '
+                           'recompensa del equipo ganador Champions Cape. Lo que está claro es '
+                           'cómo ganarla: la reciben los miembros del equipo ganador que '
+                           'cumplieron los requisitos de participación, y Mojang añadió después '
+                           'una segunda vía: quien complete los 56 Icebreakers también la gana, '
+                           'aunque su equipo pierda. Las capas se otorgan automáticamente a la '
+                           'cuenta de Microsoft con la que jugaste, alrededor del 3 de enero de '
+                           '2027, sin código que canjear; los términos dicen que contactes con el '
+                           'soporte de Minecraft antes del 15 de febrero de 2027 si una capa sigue '
+                           'faltando después del 15 de enero.'),
+                          ('h2', 'Icebreakers diarios: 56 desafíos en ocho días'),
+                          ('p',
+                           'Los Icebreakers diarios son el motor de todo el evento. Ocho desafíos '
+                           'nuevos abren cada día del 26 de diciembre al 1 de enero, 56 en total, '
+                           'y Mojang dice que se vuelven más difíciles a medida que avanza la '
+                           'semana. Completarlos desbloquea las capas de equipo, y cada día '
+                           'aparecen también cosméticos y gestos nuevos, así que hay una razón '
+                           'para conectarse a diario incluso después de asegurar tu capa favorita. '
+                           'Las tareas exactas se revelan día a día en lugar de listarse por '
+                           'adelantado, lo que mantiene fresca cada mañana: quien afirme listar '
+                           'las 56 tareas antes de que abran está adivinando.'),
+                          ('p',
+                           'Una advertencia de planificación merece atención. La estructura de '
+                           'hitos reportada sugiere que los desafíos de días anteriores permanecen '
+                           'abiertos para poder recuperar un día perdido, mientras que los '
+                           'términos formales de Mojang piden a los jugadores completar las '
+                           'actividades de equipo requeridas en cada uno de los ocho días del '
+                           'evento. El plan seguro es simple: juega un poco cada día desde ahora '
+                           'hasta el 2 de enero, y limpia cualquier atraso en lugar de rendirte si '
+                           'pierdes una sesión. Ocho días durante las fiestas de Año Nuevo es '
+                           'exactamente cuando la gente viaja y pierde la noción de la fecha, así '
+                           'que una pequeña rutina diaria supera a un esfuerzo heroico el último '
+                           'día. Si disfrutas de ese ritmo de desafío diario, los modos diarios de '
+                           '{game:territory-io-arena|Territory.io Arena} y {game:snake-arena|Snake '
+                           'Arena} satisfacen el mismo gusto en tu navegador.'),
+                          ('h2', 'Cómo unirse, y qué deberían hacer los jugadores de Java'),
+                          ('p',
+                           'Unirse es sencillo. Actualiza Minecraft: Bedrock Edition, inicia '
+                           'sesión con tu cuenta de Microsoft y entra en el servidor Snowball '
+                           'Showdown desde la pantalla de inicio, eligiendo la región de Europa, '
+                           'Estados Unidos o Asia más cercana. Puedes entrar en solitario o llevar '
+                           'un grupo, lo que convierte el evento en una actividad festiva fácil '
+                           'con amigos y familia. En tu primera entrada se te pedirá elegir equipo '
+                           '—recuerda, esa elección es definitiva— y a partir de ahí los '
+                           'Icebreakers diarios y las partidas de arena te llevan por la semana. '
+                           'Cuando lleguen las capas, los jugadores de Bedrock las equipan desde '
+                           'la sección Capes del Dressing Room, y los de Java las encontrarán en '
+                           'la misma cuenta de Microsoft.'),
+                          ('p',
+                           'Los jugadores solo de Java tienen una decisión que tomar: pedir '
+                           'prestada o usar una copia de Bedrock durante la semana, porque no hay '
+                           'ruta de Java hacia la arena en sí. La recompensa llega de todos modos '
+                           'a tu cuenta para usarla después en Java, así que una sesión diaria '
+                           'corta en una copia de Bedrock para teléfono, tableta o consola basta '
+                           'para asegurar las capas. También hay Watch Time Quests de Twitch y '
+                           'TikTok durante la ventana del evento, con recompensas por ver '
+                           'transmisiones aptas, y cada Cold Coach tiene su propia misión: un '
+                           'extra agradable para los fans, aunque las capas en sí vienen de jugar, '
+                           'no de mirar.'),
+                          ('h2', 'Por qué este evento importa para Minecraft en 2027'),
+                          ('p',
+                           'Snowball Showdown es más que una bonita diversión festiva; muestra '
+                           'hacia dónde va Minecraft. Mojang usa cada vez más servidores de '
+                           'eventos por tiempo limitado construidos por creadores para celebrar '
+                           'lanzamientos de contenido, convirtiendo una actualización en un '
+                           'momento social compartido con recompensas coleccionables. El '
+                           'lanzamiento Deep Freeze dio a los jugadores nuevo contenido invernal '
+                           'que explorar, y Snowball Showdown da a toda la comunidad una razón '
+                           'para conectarse junta durante las fiestas, elegir un bando y debatir '
+                           'sobre ello. Para un juego que prospera con la creatividad y la '
+                           'comunidad, ese ciclo —actualización, evento, coleccionable, recuerdos— '
+                           'es poderoso, y es fácil imaginar eventos de equipo similares '
+                           'regresando para futuros lanzamientos en 2027.'),
+                          ('p',
+                           'También subraya el valor perdurable de un diseño de juego simple y '
+                           'legible. Una batalla de bolas de nieve no necesita tutorial: todo el '
+                           'mundo entiende lanzar nieve, esquivar y defender un fuerte, tenga ocho '
+                           'u ochenta años. Esa legibilidad instantánea es la misma cualidad que '
+                           'hace funcionar a los mejores juegos gratis online: abrir un enlace, '
+                           'entender el objetivo en segundos y sentir la diversión de inmediato. '
+                           'Si las batallas de arena te dejan con ganas de más acción de equipo '
+                           'rápida, prueba {game:basketball-duel|Basketball Duel} o '
+                           '{game:penalty-kings|Penalty Kings} para duelos uno contra uno, o '
+                           'explora nuestra {articles|sección de artículos} en busca de más '
+                           'tendencias de videojuegos que merezcan tu tiempo.'),
+                          ('h2', 'Preguntas frecuentes sobre Minecraft Snowball Showdown'),
+                          ('p',
+                           '¿Cuándo termina Minecraft Snowball Showdown? El servidor del evento '
+                           'abrió el 26 de diciembre de 2026 a las 10:00 a. m., hora del Pacífico, '
+                           'y cierra el 2 de enero de 2027 a las 11:59 p. m., hora del Pacífico. '
+                           'Mojang no ha anunciado ningún regreso de las cuatro capas, así que '
+                           'trata la ventana como definitiva.'),
+                          ('p',
+                           '¿Pueden los jugadores de Java Edition unirse a Snowball Showdown? No '
+                           'directamente: la arena es solo para Bedrock Edition. Sin embargo, las '
+                           'capas ganadas en Bedrock se vinculan a tu cuenta de Microsoft y '
+                           'después pueden usarse en Java Edition, así que jugar el evento en '
+                           'cualquier dispositivo Bedrock también recompensa a tu personaje de '
+                           'Java.'),
+                          ('p',
+                           '¿Cómo consigues las cuatro capas gratis? Completa los Icebreakers '
+                           'diarios para alcanzar los hitos reportados de 15, 30 y 45 para las '
+                           'tres capas de equipo, Winter Wings, Pounce y Cold Shoulder, en '
+                           'cualquier equipo. La cuarta capa, llamada Avalanche en el anuncio de '
+                           'Mojang y Champions en los términos, va a los miembros aptos del equipo '
+                           'ganador o a quien complete los 56 Icebreakers.'),
+                          ('p',
+                           '¿Puedes cambiar de equipo durante el evento? No. Mojang indica que '
+                           'cuando te unes al servidor por primera vez eliges tu equipo y quedas '
+                           'bloqueado en él para todo el evento. Elige Arctic Allays, Frosty Foxes '
+                           'o Frozen Frostbites por estilo y color, sabiendo que las tres capas de '
+                           'equipo siguen pudiéndose ganar en cualquier bando.')]},
+          'pt': {'title': 'Minecraft Snowball Showdown já está ao vivo: 4 capas grátis, três '
+                          'equipes e oito dias de batalhas de bolas de neve',
+                 'excerpt': 'O servidor do evento Snowball Showdown do Minecraft abriu em 26 de '
+                            'dezembro de 2026 com três equipes definitivas, 56 desafios diários '
+                            'Icebreakers e quatro capas grátis para guardar no Bedrock e no Java — '
+                            'veja exatamente como funciona e como não perder nenhuma capa.',
+                 'seo_title': 'Minecraft Snowball Showdown: 4 capas grátis, equipes, datas e guia '
+                              'dos Icebreakers | GoPlayNova',
+                 'seo_desc': 'Minecraft Snowball Showdown acontece de 26 de dezembro de 2026 a 2 '
+                             'de janeiro de 2027 no Bedrock: Arctic Allays, Frosty Foxes, Frozen '
+                             'Frostbites, 56 Icebreakers diários e 4 capas grátis para Bedrock e '
+                             'Java. Guia completo, além de jogos grátis online para jogar agora.',
+                 'body': [('p',
+                           'Minecraft Snowball Showdown já está ao vivo, e é um dos eventos de '
+                           'cosméticos grátis mais generosos que a Mojang organizou em anos. O '
+                           'servidor do evento de inverno por tempo limitado abriu no sábado, 26 '
+                           'de dezembro de 2026, às 10h, horário do Pacífico, e fica aberto até '
+                           'sábado, 2 de janeiro de 2027, às 23h59, horário do Pacífico. Três '
+                           'equipes se enfrentam numa arena de bolas de neve de entrada livre, os '
+                           'desafios diários chamados Icebreakers desbloqueiam as três capas de '
+                           'equipe independentemente do lado que você escolher, e uma quarta capa '
+                           'recompensa a equipe vencedora — ou qualquer jogador teimoso o bastante '
+                           'para completar cada desafio. Se você gosta de jogos grátis online com '
+                           'clima de festa, esta é uma semana que merece um pouco do seu tempo, e '
+                           'entre as partidas você pode manter o clima de inverno com '
+                           '{game:santa-gift-rescue|Santa Gift Rescue} direto no navegador.'),
+                          ('h2', 'O que é Minecraft Snowball Showdown?'),
+                          ('p',
+                           'Snowball Showdown é um servidor de evento oficial por tempo limitado '
+                           'para Minecraft: Bedrock Edition, anunciado pela Mojang no '
+                           'Minecraft.net em 21 de dezembro de 2026 para celebrar o lançamento '
+                           'Deep Freeze. Em vez de um mundo de sobrevivência normal, você entra '
+                           'numa arena de inverno feita sob medida a partir da tela inicial, '
+                           'sozinho ou com um grupo, escolhendo uma região da Europa, dos Estados '
+                           'Unidos ou da Ásia para a melhor conexão. O evento foi construído com '
+                           'criadores parceiros — os relatos atribuem o design da arena à Timbers '
+                           'Studio, a infraestrutura à CubeCraft e o design da experiência à Soul '
+                           'Studios — e joga-se como um esporte de equipe amigável: lançadores de '
+                           'bolas de neve, rodadas rápidas de entrada livre e um placar que '
+                           'acompanha qual das três equipes vence a semana.'),
+                          ('p',
+                           'O detalhe importante é que este é um evento do Bedrock. Jogadores da '
+                           'Java Edition não podem entrar no servidor do evento em si, mas as '
+                           'capas conquistadas durante a semana ficam ligadas à sua conta '
+                           'Microsoft, podendo depois ser usadas no Java além do Bedrock. Essa '
+                           'recompensa entre edições é exatamente o motivo de tanta atenção: capas '
+                           'estão entre os cosméticos mais colecionáveis do Minecraft, normalmente '
+                           'ligadas a ocasiões especiais, e a Mojang não disse que estas quatro '
+                           'voltarão depois de 2 de janeiro de 2027. Trate-as como limitadas e '
+                           'pegue-as durante a janela do evento.'),
+                          ('h2',
+                           'As três equipes: Arctic Allays, Frosty Foxes e Frozen Frostbites'),
+                          ('p',
+                           'Ao entrar no servidor pela primeira vez, você escolhe uma de três '
+                           'equipes, e a Mojang é explícita sobre a condição: a escolha fica '
+                           'travada por todo o evento, sem trocar de lado no meio da semana. Os '
+                           'Arctic Allays são apresentados como deslizadores suaves que vencem '
+                           'pela mobilidade. Os Frosty Foxes são os emboscadores furtivos, feitos '
+                           'para jogadores que gostam de atacar de trás de cobertura. Os Frozen '
+                           'Frostbites são a equipe firme que nunca desiste, para jogadores que '
+                           'preferem segurar a linha. Cada equipe também tem dois criadores de '
+                           'conteúdo como Cold Coaches torcendo por ela: WithMayX e Willyrex pelos '
+                           'Allays, bekyamon e VEGETTA777 pelos Foxes, e Paracetamor e Ph1LzA '
+                           'pelos Frostbites.'),
+                          ('p',
+                           'Aqui está a parte tranquilizadora, e é a frase que todo jogador deve '
+                           'lembrar do anúncio da Mojang: você pode ganhar as três capas de equipe '
+                           'independentemente da sua equipe. Sua escolha decide por quem você luta '
+                           'e se compartilha a vitória da equipe, mas não o deixa de fora das '
+                           'capas das outras equipes. Esse design mantém a rivalidade divertida em '
+                           'vez de estressante, e significa que você deve simplesmente escolher a '
+                           'equipe cujo estilo e cores mais agradam. É o mesmo espírito dos nossos '
+                           '{cat:arcade|jogos arcade}, onde uma partida rápida contra rivais é '
+                           'sobre a emoção da rodada, não sobre perder recompensas para sempre.'),
+                          ('h2', 'As quatro capas grátis e como desbloquear cada uma'),
+                          ('p',
+                           'Há quatro capas no total, e todas são grátis. As três capas de equipe '
+                           'são Winter Wings, uma capa azul-neve com um allay para os Arctic '
+                           'Allays; Pounce, uma capa vermelho-alaranjada com uma raposa da neve '
+                           'para os Frosty Foxes; e Cold Shoulder, uma capa verde-escura com um '
+                           'frostbite e pingentes de gelo para os Frozen Frostbites. Elas são '
+                           'desbloqueadas por Icebreakers diários acumulados, com marcos relatados '
+                           'em 15, 30 e 45 Icebreakers para a primeira, segunda e terceira capa. '
+                           'Como os marcos são cumulativos, um jogador que aparece todos os dias e '
+                           'completa a maioria dos desafios deve reunir confortavelmente o trio '
+                           'completo antes do fechamento do servidor.'),
+                          ('p',
+                           'A quarta capa é onde a própria redação da Mojang se divide em duas, e '
+                           'uma cobertura honesta deve dizer isso. O corpo do anúncio a chama de '
+                           'Avalanche Cape, descrita como laranja e dourada com uma grande coroa, '
+                           'flocos de neve e uma borda azul-gelo, enquanto os termos formais do '
+                           'evento na mesma publicação chamam a recompensa da equipe vencedora de '
+                           'Champions Cape. O que está claro é como ganhá-la: membros da equipe '
+                           'vencedora que cumpriram os requisitos de participação a recebem, e a '
+                           'Mojang depois adicionou um segundo caminho — quem completar todos os '
+                           '56 Icebreakers também a ganha, mesmo se sua equipe perder. As capas '
+                           'são concedidas automaticamente à conta Microsoft com que você jogou, '
+                           'por volta de 3 de janeiro de 2027, sem código para resgatar; os termos '
+                           'dizem para contatar o suporte do Minecraft até 15 de fevereiro de 2027 '
+                           'se uma capa ainda estiver faltando depois de 15 de janeiro.'),
+                          ('h2', 'Icebreakers diários: 56 desafios em oito dias'),
+                          ('p',
+                           'Os Icebreakers diários são o motor de todo o evento. Oito novos '
+                           'desafios abrem a cada dia de 26 de dezembro a 1º de janeiro, 56 no '
+                           'total, e a Mojang diz que eles ficam mais difíceis conforme a semana '
+                           'avança. Completá-los desbloqueia as capas de equipe, e novos '
+                           'cosméticos e emotes também aparecem a cada dia, dando um motivo para '
+                           'entrar diariamente mesmo depois de garantir sua capa favorita. As '
+                           'tarefas exatas são reveladas dia a dia em vez de listadas com '
+                           'antecedência, o que mantém cada manhã fresca — quem afirma listar '
+                           'todas as 56 tarefas antes de abrirem está adivinhando.'),
+                          ('p',
+                           'Um aviso de planejamento merece atenção. A estrutura de marcos '
+                           'relatada sugere que os desafios de dias anteriores permanecem abertos, '
+                           'de modo que um dia perdido pode ser recuperado, enquanto os termos '
+                           'formais da Mojang pedem aos jogadores que completem as atividades de '
+                           'equipe exigidas em cada um dos oito dias do evento. O plano seguro é '
+                           'simples: jogue um pouco todos os dias de agora até 2 de janeiro, e '
+                           'limpe qualquer atraso em vez de desistir se perder uma sessão. Oito '
+                           'dias durante as festas de Ano Novo é exatamente quando as pessoas '
+                           'viajam e perdem a noção da data, então uma pequena rotina diária '
+                           'supera um esforço heroico no último dia. Se você gosta desse ritmo de '
+                           'desafio diário, os modos diários de '
+                           '{game:territory-io-arena|Territory.io Arena} e {game:snake-arena|Snake '
+                           'Arena} satisfazem o mesmo gosto no seu navegador.'),
+                          ('h2', 'Como entrar, e o que jogadores do Java devem fazer'),
+                          ('p',
+                           'Entrar é simples. Atualize o Minecraft: Bedrock Edition, entre com sua '
+                           'conta Microsoft e acesse o servidor Snowball Showdown a partir da tela '
+                           'inicial, escolhendo a região da Europa, dos Estados Unidos ou da Ásia '
+                           'mais próxima de você. Você pode entrar sozinho ou levar um grupo, o '
+                           'que torna o evento uma atividade de festa fácil com amigos e família. '
+                           'Na primeira entrada, será pedido que escolha sua equipe — lembre-se, '
+                           'essa escolha é definitiva — e a partir daí os Icebreakers diários e as '
+                           'partidas de arena levam você pela semana. Quando as capas chegarem, '
+                           'jogadores do Bedrock as equipam pela seção Capes do Dressing Room, e '
+                           'jogadores do Java as encontrarão na mesma conta Microsoft.'),
+                          ('p',
+                           'Jogadores só do Java têm uma decisão a tomar: pegar emprestada ou usar '
+                           'uma cópia do Bedrock durante a semana, porque não há rota do Java para '
+                           'a arena em si. A recompensa chega mesmo assim à sua conta para uso '
+                           'posterior no Java, então uma sessão diária curta numa cópia do Bedrock '
+                           'para celular, tablet ou console basta para garantir as capas. Também '
+                           'há Watch Time Quests do Twitch e do TikTok durante a janela do evento, '
+                           'com recompensas por assistir a transmissões elegíveis, e cada Cold '
+                           'Coach tem sua própria missão — um extra agradável para os fãs, embora '
+                           'as capas em si venham de jogar, não de assistir.'),
+                          ('h2', 'Por que este evento importa para o Minecraft em 2027'),
+                          ('p',
+                           'Snowball Showdown é mais do que uma diversão de festa bonitinha; '
+                           'mostra para onde o Minecraft está indo. A Mojang usa cada vez mais '
+                           'servidores de eventos por tempo limitado construídos por criadores '
+                           'para celebrar lançamentos de conteúdo, transformando uma atualização '
+                           'num momento social compartilhado com recompensas colecionáveis. O '
+                           'lançamento Deep Freeze deu aos jogadores novo conteúdo de inverno para '
+                           'explorar, e o Snowball Showdown dá a toda a comunidade um motivo para '
+                           'entrar junta durante as festas, escolher um lado e debater sobre isso. '
+                           'Para um jogo que prospera com criatividade e comunidade, esse ciclo — '
+                           'atualização, evento, colecionável, memórias — é poderoso, e é fácil '
+                           'imaginar eventos de equipe semelhantes voltando para lançamentos '
+                           'futuros em 2027.'),
+                          ('p',
+                           'Isso também destaca o valor duradouro de um design de jogo simples e '
+                           'legível. Uma batalha de bolas de neve não precisa de tutorial: todo '
+                           'mundo entende jogar neve, desviar e defender um forte, tenha oito ou '
+                           'oitenta anos. Essa legibilidade instantânea é a mesma qualidade que '
+                           'faz os melhores jogos grátis online funcionarem — abrir um link, '
+                           'entender o objetivo em segundos e sentir a diversão imediatamente. Se '
+                           'as batalhas de arena deixarem você querendo mais ação de equipe '
+                           'rápida, experimente {game:basketball-duel|Basketball Duel} ou '
+                           '{game:penalty-kings|Penalty Kings} para duelos um contra um, ou '
+                           'explore nossa {articles|seção de artigos} em busca de mais tendências '
+                           'de jogos que mereçam seu tempo.'),
+                          ('h2', 'Perguntas frequentes sobre Minecraft Snowball Showdown'),
+                          ('p',
+                           'Quando termina o Minecraft Snowball Showdown? O servidor do evento '
+                           'abriu em 26 de dezembro de 2026 às 10h, horário do Pacífico, e fecha '
+                           'em 2 de janeiro de 2027 às 23h59, horário do Pacífico. A Mojang não '
+                           'anunciou nenhum retorno das quatro capas, então trate a janela como '
+                           'definitiva.'),
+                          ('p',
+                           'Jogadores da Java Edition podem entrar no Snowball Showdown? Não '
+                           'diretamente — a arena é só para Bedrock Edition. No entanto, capas '
+                           'conquistadas no Bedrock ficam ligadas à sua conta Microsoft e depois '
+                           'podem ser usadas na Java Edition, então jogar o evento em qualquer '
+                           'dispositivo Bedrock também recompensa seu personagem do Java.'),
+                          ('p',
+                           'Como conseguir as quatro capas grátis? Complete os Icebreakers diários '
+                           'para alcançar os marcos relatados de 15, 30 e 45 para as três capas de '
+                           'equipe, Winter Wings, Pounce e Cold Shoulder, em qualquer equipe. A '
+                           'quarta capa, chamada Avalanche no anúncio da Mojang e Champions nos '
+                           'termos, vai para membros elegíveis da equipe vencedora ou para quem '
+                           'completar todos os 56 Icebreakers.'),
+                          ('p',
+                           'Você pode trocar de equipe durante o evento? Não. A Mojang afirma que, '
+                           'ao entrar no servidor pela primeira vez, você escolhe sua equipe e '
+                           'fica travado nela por todo o evento. Escolha Arctic Allays, Frosty '
+                           'Foxes ou Frozen Frostbites pelo estilo e pela cor, sabendo que as três '
+                           'capas de equipe continuam podendo ser ganhas em qualquer lado.')]}}},
 {'date': '2026-12-27',
  'slug': 'frostpunk-2-the-surge-december-2026-tesla-valley-final-expansion',
  'hero': 'frostpunk-2-surge-snow-mountains-electricity-pylon-photo.webp',
