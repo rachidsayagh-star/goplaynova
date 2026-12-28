@@ -17,6 +17,713 @@
 # Arabic copy is Fusha (owner order). No invented statistics or fake news.
 ARTICLES = [
  {'date': '2026-12-28',
+ 'slug': 'nikke-new-year-2027-dorothy-goddess-fairy-tales-end-115-free-pulls',
+ 'hero': 'nikke-new-year-2027-fireworks-photo.webp',
+ 'hero_kind': 'real',
+ 'inline': 'nikke-new-year-2027-winged-goddess-art.webp',
+ 'inline_kind': 'generated',
+ 'inline_alt': {'en': 'Original artwork of a radiant winged goddess warrior descending over a '
+                      'futuristic city celebration with golden fireworks',
+                'ar': 'رسم أصلي لمحاربة إلهة مشعة ذات جناحين تنزل فوق احتفال مدينة مستقبلية مع '
+                      'ألعاب نارية ذهبية',
+                'fr': "Illustration originale d'une déesse guerrière ailée et radieuse descendant "
+                      "sur une célébration de ville futuriste avec des feux d'artifice dorés",
+                'es': 'Ilustración original de una diosa guerrera alada y radiante descendiendo '
+                      'sobre una celebración en una ciudad futurista con fuegos artificiales '
+                      'dorados',
+                'pt': 'Ilustração original de uma deusa guerreira alada e radiante a descer sobre '
+                      'uma celebração numa cidade futurista com fogo de artifício dourado'},
+ 'related': ['jewel-quest', 'gem-chain-prism-voyage', 'snake-arena', 'garden-gems'],
+ 'i18n': {'en': {'title': "NIKKE New Year Update: Dorothy: Goddess, FAIRY TALE'S END and Over 115 "
+                          'Free Pulls',
+                 'excerpt': 'Goddess of Victory: NIKKE opens 2027 with Dorothy: Goddess, the fully '
+                            "voiced FAIRY TALE'S END story event, five gift codes and at least 115 "
+                            'free pulls — here are the dates, the codes and how to claim '
+                            'everything.',
+                 'seo_title': "NIKKE New Year 2027: Dorothy: Goddess, FAIRY TALE'S END, Codes and "
+                              '115 Free Pulls | GoPlayNova',
+                 'seo_desc': 'NIKKE New Year update announced 27 December 2026: Dorothy: Goddess '
+                             "banner from 31 December, FAIRY TALE'S END story event, Raid Rush, "
+                             'five codes for 10 Advanced Recruit Vouchers and at least 115 free '
+                             'pulls. Full guide, plus free online games.',
+                 'body': [('p',
+                           'Goddess of Victory: NIKKE is starting 2027 with one of the biggest '
+                           'celebrations in its history. During the New Year livestream on Sunday '
+                           '27 December 2026, Shift Up and Level Infinite revealed Dorothy: '
+                           'Goddess, a brand-new version of the Goddess Squad leader, the fully '
+                           "voiced story event FAIRY TALE'S END, the return of Raid Rush, five "
+                           'redemption codes and at least 115 free pulls spread across the holiday '
+                           'period. The update itself lands after maintenance on Thursday 31 '
+                           "December 2026 on PC, iOS and Android, while Dorothy's recruitment "
+                           'opens at midnight Korea time on 1 January 2027. If you enjoy free '
+                           'online games and mobile RPGs with generous events, this is exactly the '
+                           'kind of update worth logging in for — and between sessions you can '
+                           'keep playing in your browser with {game:jewel-quest|Jewel Quest} on '
+                           'GoPlayNova.'),
+                          ('h2', 'Dorothy: Goddess is the first featured NIKKE of 2027'),
+                          ('p',
+                           "Dorothy has always been one of NIKKE's most important characters: the "
+                           'former leader of the Goddess Squad, shaped by loss, betrayal and a '
+                           'century of fighting for a humanity that left her behind. Dorothy: '
+                           'Goddess is her new chapter. Official descriptions say she has overcome '
+                           'corruption, unfurled her radiant white wings once again and cast aside '
+                           "despair and hesitation to stand on the Surface as humanity's hope and "
+                           'the true Goddess of Victory. For long-time players who followed her '
+                           'story through Eden and the Goddess Squad flashbacks, this is the '
+                           'payoff they have been waiting for.'),
+                          ('p',
+                           'In gameplay terms, Dorothy: Goddess is an SSR Pilgrim Supporter with '
+                           'Water Code and Burst II, wielding a submachine gun called Grateful Oz. '
+                           'Livestream reporting describes a kit focused on strengthening her '
+                           "allies' offensive power while providing healing, with a Burst Skill "
+                           'that further empowers the team, strengthens Dorothy herself and '
+                           'unleashes additional projectiles. Exact skill numbers were not '
+                           'finalised in the livestream coverage, so treat early values as '
+                           'provisional until she is live. Her banner runs from 15:00 UTC on 31 '
+                           'December 2026 (midnight KST on 1 January 2027) until 19:59 UTC on 21 '
+                           'January 2027, and her Goddess of Victory costume arrives through the '
+                           'Costume Gacha in the same New Year window.'),
+                          ('h2', "FAIRY TALE'S END brings the Goddess Squad home"),
+                          ('p',
+                           "The emotional centre of the update is FAIRY TALE'S END, a fully voiced "
+                           'story event with a special animation. After recovering and visiting '
+                           'graves in Eden, the Goddess Squad finally returns to the Ark, where '
+                           'the city holds a welcome reception and banquet for the squad that has '
+                           'spent so long fighting for humanity on the Surface. Dorothy reunites '
+                           'with Scarlet, Rapunzel, Snow White and the others, and the event is '
+                           'expected to close Part 1 of the main story after four years while '
+                           'setting up what comes next in Part 2.'),
+                          ('p',
+                           "FAIRY TALE'S END begins after the maintenance on 31 December 2026 and "
+                           'runs until 19:59 UTC on 20 January 2027 (4:59 a.m. KST on 21 January). '
+                           'Because it is fully voiced and tied so closely to the main story, this '
+                           'is not an event to skip through: even players who normally rush events '
+                           'for rewards will want to read this one properly. New and returning '
+                           'commanders should also note that the event rewards form part of the '
+                           'free-pull total below, so playing through it is both a story highlight '
+                           'and the smartest way to fund your Dorothy recruitment.'),
+                          ('h2', 'At least 115 free pulls: where they come from'),
+                          ('p',
+                           'The headline number is at least 115 free pulls across the New Year '
+                           'period, and the breakdown matters because some of them start before '
+                           'the update. At least 35 pulls arrive through in-game New Year greeting '
+                           'mail between 28 December 2026 and 3 January 2027, so logging in daily '
+                           'from Monday already counts. At least 55 more come from the New Year '
+                           'event that opens after the 31 December update, and at least 25 more '
+                           'are spread across official community events and other activities. Add '
+                           'the five livestream codes below and most active players will '
+                           'comfortably pass 115 recruitment chances without spending anything.'),
+                          ('p',
+                           'Two extra banners sit alongside Dorothy. The New Year Step Up '
+                           'Recruitment returns: four steps costing 100, 1,500, 2,000 and 3,000 '
+                           'Gems for 31 pulls in total, with the final step adding an SSR '
+                           'selection box. A one-time paid Guaranteed Selection Recruit is also '
+                           'offered for players who prefer certainty. A Snow White: Heavy Arms '
+                           'rerun was mentioned in livestream summaries too, although its exact '
+                           'dates had not been published in the first reports. Raid Rush, the '
+                           'once-a-year boss event that brings back the twelve Solo Raid bosses of '
+                           '2026, starts with the same update and runs into late January, giving '
+                           'veteran teams a reason to test their best squads.'),
+                          ('h2', 'The five New Year codes'),
+                          ('p',
+                           'Redeem these five codes early — reporting puts their expiry at 14:59 '
+                           'UTC on 27 January 2027, and together they grant 10 Advanced Recruit '
+                           'Vouchers plus upgrade materials. DOROTHY2027GIFT gives 2 Advanced '
+                           'Recruit Vouchers and a 24-hour Growth Set. MATIS2027GIFT gives 2 '
+                           'vouchers and 2 Skill Manual Boxes. EDEN2027GIFT gives 2 vouchers and '
+                           '50 Ultra Boost Modules. COUNTERS2027GIFT gives 2 vouchers and 2 Burst '
+                           'Manual Boxes. GODDESS2027GIFT gives 2 vouchers, 20 Code Manual '
+                           'Selection Boxes and 3 Commander Free Pass items. Enter them in the '
+                           'in-game coupon menu exactly as written, in capital letters, before '
+                           'they expire.'),
+                          ('h2', 'Why this update matters for NIKKE'),
+                          ('p',
+                           "New Year has traditionally been NIKKE's biggest moment of the year, "
+                           'and the 2027 edition is built like a story climax rather than a simple '
+                           "banner. Dorothy's return, the Goddess Squad entering the Ark and the "
+                           'closing of Part 1 after four years give the update narrative weight '
+                           'that pure power-creep banners cannot match. Shift Up also teased an '
+                           'upcoming collaboration during the livestream without naming the '
+                           'partner, which has already set the community guessing, and a Beard '
+                           "Papa's collaboration runs at participating United States locations "
+                           'from 8 January to 4 February 2027. The message is clear: NIKKE is '
+                           'entering 2027 confident, generous and story-first.'),
+                          ('p',
+                           'For players deciding where to spend their time this holiday, the '
+                           'practical advice is simple. Log in from 28 December to collect the '
+                           'daily mail pulls, redeem the five codes, save your vouchers for '
+                           "Dorothy: Goddess if she is your target, and play FAIRY TALE'S END for "
+                           'both the story and its rewards. And if you want a break from gacha '
+                           'maths, GoPlayNova has more than 120 free online games waiting in your '
+                           'browser — try {game:gem-chain-prism-voyage|Gem Chain Prism Voyage} or '
+                           '{game:snake-arena|Snake Arena}, or browse our {articles|articles '
+                           'section} for the latest gaming trends.'),
+                          ('h2', 'Frequently asked questions about the NIKKE New Year update'),
+                          ('p',
+                           'When does Dorothy: Goddess arrive? Her banner opens at 15:00 UTC on 31 '
+                           'December 2026, which is midnight KST on 1 January 2027, and closes at '
+                           '19:59 UTC on 21 January 2027. She is an SSR Pilgrim Supporter with '
+                           'Water Code, Burst II and the Grateful Oz submachine gun.'),
+                          ('p',
+                           'How many free pulls are there, and where from? At least 115: 35 or '
+                           'more from New Year mail between 28 December and 3 January, 55 or more '
+                           'from the New Year event after the 31 December update, and 25 or more '
+                           'from community and other events, plus 10 Advanced Recruit Vouchers '
+                           'from the five livestream codes.'),
+                          ('p',
+                           "What is FAIRY TALE'S END? It is the fully voiced New Year story event "
+                           'in which the Goddess Squad finally returns to the Ark and receives a '
+                           'welcome banquet. It runs from after maintenance on 31 December 2026 '
+                           'until 19:59 UTC on 20 January 2027 and is expected to close Part 1 of '
+                           'the main story.'),
+                          ('p',
+                           'When do the five codes expire? Reporting puts the deadline at 14:59 '
+                           'UTC on 27 January 2027. The codes are DOROTHY2027GIFT, MATIS2027GIFT, '
+                           'EDEN2027GIFT, COUNTERS2027GIFT and GODDESS2027GIFT, worth 10 Advanced '
+                           'Recruit Vouchers in total plus materials.')]},
+          'ar': {'title': "تحديث NIKKE لرأس السنة: Dorothy: Goddess وFAIRY TALE'S END وأكثر من 115 "
+                          'سحبة مجانية',
+                 'excerpt': 'تبدأ Goddess of Victory: NIKKE عام 2027 مع Dorothy: Goddess وحدث '
+                            "القصة FAIRY TALE'S END بالتمثيل الصوتي الكامل وخمسة أكواد هدايا و115 "
+                            'سحبة مجانية على الأقل — إليك المواعيد والأكواد وطريقة جمع كل شيء.',
+                 'seo_title': "NIKKE رأس السنة 2027: Dorothy: Goddess وFAIRY TALE'S END والأكواد "
+                              'و115 سحبة مجانية | GoPlayNova',
+                 'seo_desc': 'تحديث NIKKE لرأس السنة أُعلن في 27 ديسمبر 2026: بانر Dorothy: '
+                             "Goddess من 31 ديسمبر، حدث القصة FAIRY TALE'S END، وRaid Rush، وخمسة "
+                             'أكواد تمنح 10 قسائم تجنيد متقدمة و115 سحبة مجانية على الأقل. دليل '
+                             'كامل وألعاب أونلاين مجانية.',
+                 'body': [('p',
+                           'تبدأ Goddess of Victory: NIKKE عام 2027 بواحد من أكبر الاحتفالات في '
+                           'تاريخها. فخلال البث المباشر الخاص برأس السنة يوم الأحد 27 ديسمبر 2026، '
+                           'كشفت Shift Up وLevel Infinite عن Dorothy: Goddess، وهي نسخة جديدة كليا '
+                           "من قائدة فرقة الإلهات، وعن حدث القصة FAIRY TALE'S END بالتمثيل الصوتي "
+                           'الكامل، وعودة Raid Rush، وخمسة أكواد استبدال، و115 سحبة مجانية على '
+                           'الأقل موزعة على فترة الأعياد. يصل التحديث نفسه بعد الصيانة يوم الخميس '
+                           '31 ديسمبر 2026 على الحاسوب وiOS وأندرويد، بينما يفتح تجنيد Dorothy عند '
+                           'منتصف الليل بتوقيت كوريا في 1 يناير 2027. وإذا كنت تحب ألعاب أونلاين '
+                           'مجانية وألعاب تقمص أدوار على الهاتف ذات أحداث سخية، فهذا تحديث يستحق '
+                           'تسجيل الدخول من أجله، وبين الجلسات يمكنك متابعة اللعب في متصفحك مع '
+                           '{game:jewel-quest|Jewel Quest} على GoPlayNova.'),
+                          ('h2', 'Dorothy: Goddess أول شخصية مميزة في عام 2027'),
+                          ('p',
+                           'لطالما كانت Dorothy من أهم شخصيات NIKKE: القائدة السابقة لفرقة '
+                           'الإلهات، التي صقلتها الخسارة والخيانة وقرن من القتال من أجل بشرية '
+                           'تركتها خلفها. أما Dorothy: Goddess فهي فصلها الجديد؛ إذ تقول الأوصاف '
+                           'الرسمية إنها تغلبت على الفساد، وبسطت جناحيها الأبيضين المشعين من جديد، '
+                           'وتركت اليأس والتردد لتقف على السطح أملا للبشرية وإلهة النصر الحقيقية. '
+                           'وبالنسبة إلى اللاعبين القدامى الذين تابعوا قصتها عبر Eden وذكريات فرقة '
+                           'الإلهات، فهذه هي اللحظة التي انتظروها طويلا.'),
+                          ('p',
+                           'من ناحية أسلوب اللعب، Dorothy: Goddess شخصية SSR من فئة Pilgrim ودور '
+                           'الداعم، بعنصر الماء وBurst II، وتحمل رشاشا قصيرا اسمه Grateful Oz. '
+                           'وتصف تقارير البث المباشر مجموعة مهارات تركز على تقوية القوة الهجومية '
+                           'للحلفاء مع تقديم العلاج، ومهارة Burst تعزز الفريق أكثر وتقوي Dorothy '
+                           'نفسها وتطلق مقذوفات إضافية. لم تكن أرقام المهارات الدقيقة نهائية في '
+                           'تغطية البث، لذا تعامل مع القيم المبكرة بوصفها مؤقتة حتى تصدر الشخصية. '
+                           'يمتد بانرها من الساعة 15:00 بالتوقيت العالمي في 31 ديسمبر 2026، أي '
+                           'منتصف الليل بتوقيت كوريا في 1 يناير 2027، حتى الساعة 19:59 بالتوقيت '
+                           'العالمي في 21 يناير 2027، ويصل زي Goddess of Victory الخاص بها عبر سحب '
+                           'الأزياء في فترة رأس السنة نفسها.'),
+                          ('h2', "FAIRY TALE'S END يعيد فرقة الإلهات إلى الوطن"),
+                          ('p',
+                           "القلب العاطفي للتحديث هو FAIRY TALE'S END، حدث قصة بالتمثيل الصوتي "
+                           'الكامل مع رسوم متحركة خاصة. فبعد التعافي وزيارة القبور في Eden، تعود '
+                           'فرقة الإلهات أخيرا إلى Ark، حيث تقيم المدينة حفل استقبال ومأدبة ترحيب '
+                           'بالفرقة التي أمضت وقتا طويلا تقاتل من أجل البشرية على السطح. وتلتقي '
+                           'Dorothy من جديد بـScarlet وRapunzel وSnow White والبقية، ويتوقع أن '
+                           'يغلق الحدث الجزء الأول من القصة الرئيسية بعد أربع سنوات ويمهد لما '
+                           'سيأتي في الجزء الثاني.'),
+                          ('p',
+                           "يبدأ FAIRY TALE'S END بعد صيانة 31 ديسمبر 2026 ويستمر حتى الساعة 19:59 "
+                           'بالتوقيت العالمي في 20 يناير 2027، أي 4:59 فجرا بتوقيت كوريا في 21 '
+                           'يناير. ولأنه بالتمثيل الصوتي الكامل ومرتبط ارتباطا وثيقا بالقصة '
+                           'الرئيسية، فليس حدثا يختصر بسرعة؛ حتى اللاعبون الذين يسرعون عادة في '
+                           'الأحداث من أجل المكافآت سيرغبون في قراءته كما ينبغي. وعلى القادة الجدد '
+                           'والعائدين أن ينتبهوا أيضا إلى أن مكافآت الحدث تشكل جزءا من مجموع '
+                           'السحبات المجانية أدناه، فاللعب عبره ذروة قصصية وأذكى طريقة لتمويل '
+                           'تجنيد Dorothy في آن واحد.'),
+                          ('h2', '115 سحبة مجانية على الأقل: من أين تأتي؟'),
+                          ('p',
+                           'الرقم الأبرز هو 115 سحبة مجانية على الأقل خلال فترة رأس السنة، '
+                           'والتفصيل مهم لأن بعضها يبدأ قبل التحديث. فما لا يقل عن 35 سحبة تصل عبر '
+                           'بريد تهاني رأس السنة داخل اللعبة بين 28 ديسمبر 2026 و3 يناير 2027، لذا '
+                           'فإن تسجيل الدخول يوميا ابتداء من الاثنين له قيمته. وتأتي 55 سحبة أخرى '
+                           'على الأقل من حدث رأس السنة الذي يفتح بعد تحديث 31 ديسمبر، و25 سحبة '
+                           'أخرى على الأقل موزعة على أحداث المجتمع الرسمي وأنشطة أخرى. أضف أكواد '
+                           'البث الخمسة أدناه وسيتجاوز معظم اللاعبين النشطين 115 فرصة تجنيد بسهولة '
+                           'دون إنفاق أي شيء.'),
+                          ('p',
+                           'وإلى جانب Dorothy يوجد بانران إضافيان. يعود تجنيد New Year Step Up: '
+                           'أربع خطوات تكلف 100 و1500 و2000 و3000 جوهرة مقابل 31 سحبة في المجموع، '
+                           'وتضيف الخطوة الأخيرة صندوق اختيار SSR. كما يعرض تجنيد مضمون مدفوع لمرة '
+                           'واحدة لمن يفضل اليقين. وذكرت ملخصات البث أيضا إعادة Snow White: Heavy '
+                           'Arms، وإن لم تنشر مواعيدها الدقيقة في التقارير الأولى. أما Raid Rush، '
+                           'حدث الزعماء الذي يقام مرة في السنة ويعيد زعماء Solo Raid الاثني عشر '
+                           'لعام 2026، فيبدأ مع التحديث نفسه ويستمر حتى أواخر يناير، مانحا الفرق '
+                           'المخضرمة سببا لاختبار أفضل تشكيلاتها.'),
+                          ('h2', 'أكواد رأس السنة الخمسة'),
+                          ('p',
+                           'استبدل هذه الأكواد الخمسة مبكرا؛ إذ تشير التقارير إلى انتهائها في '
+                           'الساعة 14:59 بالتوقيت العالمي في 27 يناير 2027، وتمنح مجتمعة 10 قسائم '
+                           'تجنيد متقدمة إضافة إلى مواد الترقية. يمنح DOROTHY2027GIFT قسيمتين '
+                           'ومجموعة نمو لمدة 24 ساعة. ويمنح MATIS2027GIFT قسيمتين وصندوقي أدلة '
+                           'مهارات. ويمنح EDEN2027GIFT قسيمتين و50 وحدة تعزيز فائقة. ويمنح '
+                           'COUNTERS2027GIFT قسيمتين وصندوقي أدلة Burst. ويمنح GODDESS2027GIFT '
+                           'قسيمتين و20 صندوق اختيار أدلة عناصر و3 عناصر تصريح قائد. أدخلها في '
+                           'قائمة القسائم داخل اللعبة كما هي مكتوبة تماما، بأحرف كبيرة، قبل '
+                           'انتهائها.'),
+                          ('h2', 'لماذا يهم هذا التحديث لعبة NIKKE؟'),
+                          ('p',
+                           'كان رأس السنة تقليديا أكبر لحظة في عام NIKKE، ونسخة 2027 مبنية بوصفها '
+                           'ذروة قصصية لا مجرد بانر بسيط. فعودة Dorothy ودخول فرقة الإلهات إلى Ark '
+                           'وإغلاق الجزء الأول بعد أربع سنوات تمنح التحديث ثقلا سرديا لا تستطيع '
+                           'بانرات القوة وحدها مضاهاته. كما لمحت Shift Up خلال البث إلى تعاون قادم '
+                           "دون تسمية الشريك، ما أشعل تخمينات المجتمع، ويقام تعاون Beard Papa's في "
+                           'مواقع مشاركة بالولايات المتحدة من 8 يناير إلى 4 فبراير 2027. الرسالة '
+                           'واضحة: تدخل NIKKE عام 2027 واثقة وسخية وبقصة في المقدمة.'),
+                          ('p',
+                           'وللاعبين الذين يقررون أين يقضون وقتهم في هذه الأعياد، النصيحة العملية '
+                           'بسيطة: سجل الدخول ابتداء من 28 ديسمبر لجمع سحبات البريد اليومية، '
+                           'واستبدل الأكواد الخمسة، وادخر قسائمك من أجل Dorothy: Goddess إن كانت '
+                           "هدفك، والعب FAIRY TALE'S END من أجل القصة ومكافآتها معا. وإذا أردت "
+                           'استراحة من حسابات السحب، ففي GoPlayNova أكثر من 120 لعبة أونلاين '
+                           'مجانية بانتظارك في متصفحك؛ جرب {game:gem-chain-prism-voyage|Gem Chain '
+                           'Prism Voyage} أو {game:snake-arena|Snake Arena}، أو تصفح {articles|قسم '
+                           'المقالات} لآخر ترندات الألعاب.'),
+                          ('h2', 'أسئلة شائعة عن تحديث NIKKE لرأس السنة'),
+                          ('p',
+                           'متى تصل Dorothy: Goddess؟ يفتح بانرها في الساعة 15:00 بالتوقيت العالمي '
+                           'في 31 ديسمبر 2026، أي منتصف الليل بتوقيت كوريا في 1 يناير 2027، ويغلق '
+                           'في الساعة 19:59 بالتوقيت العالمي في 21 يناير 2027. وهي شخصية SSR من '
+                           'فئة Pilgrim ودور الداعم بعنصر الماء وBurst II ورشاش Grateful Oz.'),
+                          ('p',
+                           'كم عدد السحبات المجانية ومن أين تأتي؟ 115 على الأقل: 35 أو أكثر من '
+                           'بريد رأس السنة بين 28 ديسمبر و3 يناير، و55 أو أكثر من حدث رأس السنة '
+                           'بعد تحديث 31 ديسمبر، و25 أو أكثر من أحداث المجتمع وغيرها، إضافة إلى 10 '
+                           'قسائم تجنيد متقدمة من أكواد البث الخمسة.'),
+                          ('p',
+                           "ما هو FAIRY TALE'S END؟ هو حدث قصة رأس السنة بالتمثيل الصوتي الكامل، "
+                           'تعود فيه فرقة الإلهات أخيرا إلى Ark وتتلقى مأدبة ترحيب. يمتد من بعد '
+                           'صيانة 31 ديسمبر 2026 حتى الساعة 19:59 بالتوقيت العالمي في 20 يناير '
+                           '2027، ويتوقع أن يغلق الجزء الأول من القصة الرئيسية.'),
+                          ('p',
+                           'متى تنتهي الأكواد الخمسة؟ تشير التقارير إلى الموعد النهائي في الساعة '
+                           '14:59 بالتوقيت العالمي في 27 يناير 2027. والأكواد هي DOROTHY2027GIFT '
+                           'وMATIS2027GIFT وEDEN2027GIFT وCOUNTERS2027GIFT وGODDESS2027GIFT، بقيمة '
+                           '10 قسائم تجنيد متقدمة في المجموع إضافة إلى المواد.')]},
+          'fr': {'title': "Mise à jour du Nouvel An de NIKKE : Dorothy: Goddess, FAIRY TALE'S END "
+                          'et plus de 115 tirages gratuits',
+                 'excerpt': "Goddess of Victory: NIKKE ouvre l'année 2027 avec Dorothy: Goddess, "
+                            "l'événement scénarisé entièrement doublé FAIRY TALE'S END, cinq codes "
+                            'cadeaux et au moins 115 tirages gratuits : voici les dates, les codes '
+                            'et la façon de tout récupérer.',
+                 'seo_title': "NIKKE Nouvel An 2027 : Dorothy: Goddess, FAIRY TALE'S END, codes et "
+                              '115 tirages gratuits | GoPlayNova',
+                 'seo_desc': 'Mise à jour du Nouvel An de NIKKE annoncée le 27 décembre 2026 : '
+                             'bannière Dorothy: Goddess dès le 31 décembre, événement scénarisé '
+                             "FAIRY TALE'S END, Raid Rush, cinq codes pour 10 Advanced Recruit "
+                             'Vouchers et au moins 115 tirages gratuits. Guide complet, et jeux en '
+                             'ligne gratuits.',
+                 'body': [('p',
+                           "Goddess of Victory: NIKKE commence l'année 2027 avec l'une de ses plus "
+                           'grandes célébrations. Lors du livestream du dimanche 27 décembre 2026, '
+                           'Shift Up et Level Infinite ont révélé Dorothy: Goddess, nouvelle '
+                           "version de la cheffe de la Goddess Squad, l'événement entièrement "
+                           "doublé FAIRY TALE'S END, le retour de Raid Rush, cinq codes et au "
+                           'moins 115 tirages gratuits pendant les fêtes. La mise à jour arrive '
+                           'après la maintenance du jeudi 31 décembre 2026 sur PC, iOS et Android, '
+                           'et le recrutement de Dorothy ouvre à minuit, heure de Corée, le 1er '
+                           'janvier 2027. Si vous aimez les jeux en ligne gratuits et les RPG '
+                           'mobiles généreux, elle mérite une connexion — et entre deux sessions, '
+                           'jouez dans votre navigateur avec {game:jewel-quest|Jewel Quest} sur '
+                           'GoPlayNova.'),
+                          ('h2', 'Dorothy: Goddess est la première NIKKE mise en avant en 2027'),
+                          ('p',
+                           "Dorothy est l'un des personnages centraux de NIKKE : ancienne cheffe "
+                           'de la Goddess Squad, marquée par la perte, la trahison et un siècle de '
+                           "combat pour une humanité qui l'avait abandonnée. Dorothy: Goddess "
+                           'ouvre son nouveau chapitre. Selon les descriptions officielles, elle a '
+                           'surmonté la corruption, déployé de nouveau ses ailes blanches et '
+                           'rejeté désespoir et hésitation pour se tenir sur la Surface comme '
+                           "l'espoir de l'humanité et la véritable Goddess of Victory. Pour ceux "
+                           'qui ont suivi son histoire à Eden et dans les flashbacks de la Goddess '
+                           "Squad, c'est l'aboutissement attendu."),
+                          ('p',
+                           'Côté gameplay, Dorothy: Goddess est une SSR Pilgrim Supporter avec '
+                           "Water Code et Burst II, armée d'un pistolet-mitrailleur appelé "
+                           'Grateful Oz. Son kit renforce la puissance offensive de ses alliées '
+                           "tout en soignant, et sa Burst Skill fortifie encore l'équipe et "
+                           'Dorothy tout en libérant des projectiles supplémentaires. Les chiffres '
+                           "exacts n'étaient pas définitifs au livestream : considérez-les comme "
+                           "provisoires jusqu'à son arrivée. Sa bannière court de 15:00 UTC le 31 "
+                           "décembre 2026 (minuit KST le 1er janvier 2027) jusqu'à 19:59 UTC le 21 "
+                           'janvier 2027, et son costume Goddess of Victory arrive via le Costume '
+                           'Gacha dans la même fenêtre du Nouvel An.'),
+                          ('h2', "FAIRY TALE'S END ramène la Goddess Squad à la maison"),
+                          ('p',
+                           "Le cœur émotionnel de la mise à jour, c'est FAIRY TALE'S END, "
+                           "événement entièrement doublé avec animation spéciale. Après s'être "
+                           'rétablie et avoir visité des tombes à Eden, la Goddess Squad rentre '
+                           "enfin à l'Ark, où la ville organise réception et banquet de bienvenue "
+                           "pour celle qui s'est si longtemps battue sur la Surface. Dorothy "
+                           "retrouve Scarlet, Rapunzel, Snow White et les autres, et l'événement "
+                           'devrait clore la Part 1 après quatre ans, en préparant la Part 2.'),
+                          ('p',
+                           "FAIRY TALE'S END commence après la maintenance du 31 décembre 2026 et "
+                           "se poursuit jusqu'à 19:59 UTC le 20 janvier 2027 (4:59 KST le 21 "
+                           "janvier). Entièrement doublé et lié de près à l'histoire principale, "
+                           'il ne faut pas le passer en vitesse, même pour les joueurs qui '
+                           "expédient d'habitude les événements. Ses récompenses font aussi partie "
+                           'du total de tirages gratuits ci-dessous : le jouer est donc un grand '
+                           "moment d'histoire et le moyen le plus malin de financer le recrutement "
+                           'de Dorothy.'),
+                          ('h2', "Au moins 115 tirages gratuits : d'où viennent-ils"),
+                          ('p',
+                           'Au moins 115 tirages gratuits sont annoncés, et le détail compte car '
+                           'certains commencent avant la mise à jour. Au moins 35 arrivent par le '
+                           'courrier de vœux en jeu entre le 28 décembre 2026 et le 3 janvier 2027 '
+                           ': se connecter chaque jour dès lundi compte déjà. Au moins 55 viennent '
+                           "de l'événement du Nouvel An après le 31 décembre, et au moins 25 des "
+                           'événements communautaires officiels et autres activités. Avec les cinq '
+                           'codes ci-dessous, la plupart des joueurs actifs dépasseront 115 '
+                           'chances sans rien dépenser.'),
+                          ('p',
+                           'Deux bannières supplémentaires accompagnent Dorothy. Le New Year Step '
+                           'Up Recruitment revient : quatre étapes coûtant 100, 1,500, 2,000 et '
+                           '3,000 Gems pour 31 tirages au total, la dernière étape ajoutant une '
+                           'boîte de sélection SSR. Un Guaranteed Selection Recruit payant à usage '
+                           'unique vise ceux qui préfèrent la certitude. Un retour de Snow White: '
+                           'Heavy Arms a aussi été mentionné, sans dates exactes dans les premiers '
+                           'rapports. Raid Rush, événement annuel ramenant les douze boss Solo '
+                           "Raid de 2026, commence avec la mise à jour et dure jusqu'à fin "
+                           'janvier, de quoi tester vos meilleures escouades.'),
+                          ('h2', 'Les cinq codes du Nouvel An'),
+                          ('p',
+                           'Échangez ces cinq codes tôt : les rapports situent leur expiration à '
+                           '14:59 UTC le 27 janvier 2027, et ensemble ils accordent 10 Advanced '
+                           "Recruit Vouchers ainsi que des matériaux d'amélioration. "
+                           'DOROTHY2027GIFT donne 2 Advanced Recruit Vouchers et un Growth Set de '
+                           '24 heures. MATIS2027GIFT donne 2 vouchers et 2 Skill Manual Boxes. '
+                           'EDEN2027GIFT donne 2 vouchers et 50 Ultra Boost Modules. '
+                           'COUNTERS2027GIFT donne 2 vouchers et 2 Burst Manual Boxes. '
+                           'GODDESS2027GIFT donne 2 vouchers, 20 Code Manual Selection Boxes et 3 '
+                           'objets Commander Free Pass. Entrez-les dans le menu coupon en jeu '
+                           'exactement comme ils sont écrits, en lettres capitales, avant leur '
+                           'expiration.'),
+                          ('h2', 'Pourquoi cette mise à jour compte pour NIKKE'),
+                          ('p',
+                           'Le Nouvel An est traditionnellement le plus grand moment de NIKKE, et '
+                           "l'édition 2027 ressemble à un climax narratif plutôt qu'à une simple "
+                           "bannière. Retour de Dorothy, entrée de la Goddess Squad dans l'Ark, "
+                           'clôture de la Part 1 après quatre ans : ce poids narratif dépasse les '
+                           'bannières de pure puissance. Shift Up a aussi teasé une collaboration '
+                           'sans nommer le partenaire, lançant les spéculations, et une '
+                           "collaboration Beard Papa's se tient aux États-Unis du 8 janvier au 4 "
+                           'février 2027. NIKKE entre en 2027 avec confiance, générosité et '
+                           "l'histoire en priorité."),
+                          ('p',
+                           'Conseil pratique pour les fêtes : connectez-vous dès le 28 décembre '
+                           'pour le courrier quotidien, échangez les cinq codes, gardez vos '
+                           'vouchers pour Dorothy: Goddess si elle est votre cible, et jouez à '
+                           "FAIRY TALE'S END pour l'histoire et ses récompenses. Pour une pause "
+                           'loin des calculs de gacha, GoPlayNova compte plus de 120 jeux en ligne '
+                           'gratuits dans votre navigateur — essayez '
+                           '{game:gem-chain-prism-voyage|Gem Chain Prism Voyage} ou '
+                           '{game:snake-arena|Snake Arena}, ou parcourez notre {articles|rubrique '
+                           'des articles} pour les dernières tendances du jeu vidéo.'),
+                          ('h2', 'Questions fréquentes sur la mise à jour du Nouvel An de NIKKE'),
+                          ('p',
+                           'Quand Dorothy: Goddess arrive-t-elle ? Sa bannière ouvre à 15:00 UTC '
+                           'le 31 décembre 2026, soit minuit KST le 1er janvier 2027, et se ferme '
+                           "à 19:59 UTC le 21 janvier 2027. C'est une SSR Pilgrim Supporter avec "
+                           'Water Code, Burst II et le pistolet-mitrailleur Grateful Oz.'),
+                          ('p',
+                           "Combien y a-t-il de tirages gratuits, et d'où viennent-ils ? Au moins "
+                           '115 : 35 ou plus via le courrier du Nouvel An entre le 28 décembre et '
+                           "le 3 janvier, 55 ou plus via l'événement du Nouvel An après la mise à "
+                           "jour du 31 décembre, et 25 ou plus via la communauté et d'autres "
+                           'événements, plus 10 Advanced Recruit Vouchers grâce aux cinq codes du '
+                           'livestream.'),
+                          ('p',
+                           "Qu'est-ce que FAIRY TALE'S END ? C'est l'événement scénarisé du Nouvel "
+                           'An, entièrement doublé, dans lequel la Goddess Squad rentre enfin à '
+                           "l'Ark et reçoit un banquet de bienvenue. Il se déroule d'après la "
+                           "maintenance du 31 décembre 2026 jusqu'à 19:59 UTC le 20 janvier 2027 "
+                           "et devrait clore la Part 1 de l'histoire principale."),
+                          ('p',
+                           "Quand les cinq codes expirent-ils ? Les rapports situent l'échéance à "
+                           '14:59 UTC le 27 janvier 2027. Les codes sont DOROTHY2027GIFT, '
+                           'MATIS2027GIFT, EDEN2027GIFT, COUNTERS2027GIFT et GODDESS2027GIFT, pour '
+                           'un total de 10 Advanced Recruit Vouchers plus des matériaux.')]},
+          'es': {'title': "Actualización de Año Nuevo de NIKKE: Dorothy: Goddess, FAIRY TALE'S END "
+                          'y más de 115 tiradas gratis',
+                 'excerpt': 'Goddess of Victory: NIKKE abre 2027 con Dorothy: Goddess, el evento '
+                            "totalmente doblado FAIRY TALE'S END, cinco códigos y al menos 115 "
+                            'tiradas gratis: fechas, códigos y cómo reclamarlo todo.',
+                 'seo_title': "Año Nuevo 2027 en NIKKE: Dorothy: Goddess, FAIRY TALE'S END, "
+                              'códigos y 115 tiradas gratis | GoPlayNova',
+                 'seo_desc': 'Actualización de Año Nuevo de NIKKE anunciada el 27 de diciembre de '
+                             "2026: Dorothy: Goddess desde el 31 de diciembre, FAIRY TALE'S END, "
+                             'Raid Rush, cinco códigos por 10 Advanced Recruit Vouchers y al menos '
+                             '115 tiradas gratis. Guía completa y juegos gratis online.',
+                 'body': [('p',
+                           'Goddess of Victory: NIKKE empieza 2027 con una de las celebraciones '
+                           'más grandes de su historia. En la retransmisión de Año Nuevo del '
+                           'domingo 27 de diciembre de 2026, Shift Up y Level Infinite presentaron '
+                           'a Dorothy: Goddess, una nueva versión de la líder del Goddess Squad, '
+                           "el evento de historia totalmente doblado FAIRY TALE'S END, el regreso "
+                           'de Raid Rush, cinco códigos y al menos 115 tiradas gratis durante las '
+                           'fiestas. La actualización llega tras el mantenimiento del jueves 31 de '
+                           'diciembre de 2026 en PC, iOS y Android, y el reclutamiento de Dorothy '
+                           'abre a medianoche, hora de Corea, el 1 de enero de 2027. Si te gustan '
+                           'los juegos gratis online y los RPG móviles generosos, merece la pena '
+                           'iniciar sesión; entre sesiones, sigue jugando en el navegador con '
+                           '{game:jewel-quest|Jewel Quest} en GoPlayNova.'),
+                          ('h2', 'Dorothy: Goddess es la primera NIKKE destacada de 2027'),
+                          ('p',
+                           'Dorothy siempre ha sido clave en NIKKE: antigua líder del Goddess '
+                           'Squad, marcada por la pérdida, la traición y un siglo luchando por una '
+                           'humanidad que la dejó atrás. Dorothy: Goddess es su nuevo capítulo. '
+                           'Según la descripción oficial, ha superado la corrupción, desplegado de '
+                           'nuevo sus alas blancas y dejado atrás desesperación y dudas para '
+                           'alzarse en la Superficie como esperanza de la humanidad y verdadera '
+                           'Diosa de la Victoria. Para quienes siguieron su historia en Eden y los '
+                           'recuerdos del Goddess Squad, es el desenlace tan esperado.'),
+                          ('p',
+                           'En jugabilidad, Dorothy: Goddess es SSR Pilgrim Supporter con Water '
+                           'Code y Burst II, con un subfusil llamado Grateful Oz. Su kit refuerza '
+                           'el ataque de sus aliadas y aporta curación, con una Burst Skill que '
+                           'potencia más al equipo, fortalece a Dorothy y lanza proyectiles extra. '
+                           'Las cifras exactas no se cerraron en la retransmisión, así que los '
+                           'primeros valores son provisionales. Su banner va de las 15:00 UTC del '
+                           '31 de diciembre de 2026 (medianoche KST del 1 de enero de 2027) a las '
+                           '19:59 UTC del 21 de enero de 2027, y su traje Goddess of Victory llega '
+                           'por el Costume Gacha en la misma ventana.'),
+                          ('h2', "FAIRY TALE'S END trae al Goddess Squad a casa"),
+                          ('p',
+                           "El centro emocional es FAIRY TALE'S END, evento de historia totalmente "
+                           'doblado con animación especial. Tras recuperarse y visitar las tumbas '
+                           'en Eden, el Goddess Squad vuelve por fin al Ark, donde la ciudad '
+                           'ofrece recepción y banquete de bienvenida al escuadrón que tanto luchó '
+                           'por la humanidad en la Superficie. Dorothy se reencuentra con Scarlet, '
+                           'Rapunzel, Snow White y las demás, y se espera que el evento cierre la '
+                           'Parte 1 de la historia principal tras cuatro años y prepare la Parte '
+                           '2.'),
+                          ('p',
+                           "FAIRY TALE'S END empieza tras el mantenimiento del 31 de diciembre de "
+                           '2026 y dura hasta las 19:59 UTC del 20 de enero de 2027 (4:59 a.m. KST '
+                           'del 21 de enero). Al estar totalmente doblado y tan ligado a la '
+                           'historia principal, no es para saltárselo: incluso quienes suelen '
+                           'correr por las recompensas querrán leerlo con calma. Además, sus '
+                           'recompensas forman parte del total de tiradas gratis de abajo, así que '
+                           'jugarlo es un gran momento narrativo y la forma más inteligente de '
+                           'financiar el reclutamiento de Dorothy.'),
+                          ('h2', 'Al menos 115 tiradas gratis: de dónde salen'),
+                          ('p',
+                           'La cifra es al menos 115 tiradas gratis en Año Nuevo, y el desglose '
+                           'importa porque algunas empiezan antes de la actualización. Al menos 35 '
+                           'llegan por correo de felicitación dentro del juego entre el 28 de '
+                           'diciembre de 2026 y el 3 de enero de 2027, así que entrar a diario '
+                           'desde el lunes ya cuenta. Al menos 55 más vienen del evento de Año '
+                           'Nuevo tras la actualización del 31 de diciembre, y al menos 25 más, de '
+                           'eventos oficiales de la comunidad y otras actividades. Con los cinco '
+                           'códigos de abajo, la mayoría superará cómodamente 115 reclutamientos '
+                           'sin gastar.'),
+                          ('p',
+                           'Junto a Dorothy hay dos banners extra. Vuelve el New Year Step Up '
+                           'Recruitment: cuatro pasos de 100, 1,500, 2,000 y 3,000 Gems, 31 '
+                           'tiradas en total, con caja de selección SSR en el paso final. También '
+                           'hay un Guaranteed Selection Recruit de pago único para quien prefiera '
+                           'seguridad. Se mencionó el regreso de Snow White: Heavy Arms, sin '
+                           'fechas exactas en los primeros informes. Raid Rush, evento anual que '
+                           'trae de vuelta a los doce jefes de Solo Raid de 2026, empieza con la '
+                           'actualización y sigue hasta finales de enero, ideal para probar los '
+                           'mejores escuadrones.'),
+                          ('h2', 'Los cinco códigos de Año Nuevo'),
+                          ('p',
+                           'Canjéalos pronto: caducan a las 14:59 UTC del 27 de enero de 2027 y '
+                           'juntos dan 10 Advanced Recruit Vouchers y materiales de mejora. '
+                           'DOROTHY2027GIFT: 2 Advanced Recruit Vouchers y un Growth Set de 24 '
+                           'horas. MATIS2027GIFT: 2 vouchers y 2 Skill Manual Boxes. EDEN2027GIFT: '
+                           '2 vouchers y 50 Ultra Boost Modules. COUNTERS2027GIFT: 2 vouchers y 2 '
+                           'Burst Manual Boxes. GODDESS2027GIFT: 2 vouchers, 20 Code Manual '
+                           'Selection Boxes y 3 Commander Free Pass. Introdúcelos en el menú de '
+                           'cupones tal como están escritos, en mayúsculas, antes de que '
+                           'caduquen.'),
+                          ('h2', 'Por qué esta actualización importa para NIKKE'),
+                          ('p',
+                           'Año Nuevo suele ser el momento más grande de NIKKE, y la edición de '
+                           '2027 está construida como clímax narrativo, no como simple banner. El '
+                           'regreso de Dorothy, la entrada del Goddess Squad en el Ark y el cierre '
+                           'de la Parte 1 tras cuatro años le dan un peso que un banner de poder '
+                           'no iguala. Shift Up adelantó una colaboración próxima sin nombrar al '
+                           'socio, ya con la comunidad especulando, y la colaboración con Beard '
+                           "Papa's estará en locales participantes de Estados Unidos del 8 de "
+                           'enero al 4 de febrero de 2027. El mensaje es claro: NIKKE entra en '
+                           '2027 confiado, generoso y con la historia por delante.'),
+                          ('p',
+                           'El consejo práctico estas fiestas es sencillo: entra desde el 28 de '
+                           'diciembre por las tiradas diarias del correo, canjea los cinco '
+                           'códigos, guarda tus vouchers para Dorothy: Goddess si es tu objetivo y '
+                           "juega FAIRY TALE'S END por historia y recompensas. Y si quieres "
+                           'descansar de los cálculos del gacha, GoPlayNova tiene más de 120 '
+                           'juegos gratis online en tu navegador: prueba '
+                           '{game:gem-chain-prism-voyage|Gem Chain Prism Voyage} o '
+                           '{game:snake-arena|Snake Arena}, o explora nuestra {articles|sección de '
+                           'artículos} con las últimas tendencias.'),
+                          ('h2',
+                           'Preguntas frecuentes sobre la actualización de Año Nuevo de NIKKE'),
+                          ('p',
+                           '¿Cuándo llega Dorothy: Goddess? Su banner abre a las 15:00 UTC del 31 '
+                           'de diciembre de 2026, medianoche KST del 1 de enero de 2027, y cierra '
+                           'a las 19:59 UTC del 21 de enero de 2027. Es SSR Pilgrim Supporter con '
+                           'Water Code, Burst II y el subfusil Grateful Oz.'),
+                          ('p',
+                           '¿Cuántas tiradas gratis hay y de dónde? Al menos 115: 35 o más del '
+                           'correo entre el 28 de diciembre y el 3 de enero, 55 o más del evento '
+                           'tras la actualización del 31 de diciembre y 25 o más de la comunidad y '
+                           'otras actividades, más 10 Advanced Recruit Vouchers de los cinco '
+                           'códigos.'),
+                          ('p',
+                           "¿Qué es FAIRY TALE'S END? El evento de Año Nuevo totalmente doblado en "
+                           'el que el Goddess Squad vuelve al Ark y recibe un banquete de '
+                           'bienvenida. Va desde tras el mantenimiento del 31 de diciembre de 2026 '
+                           'hasta las 19:59 UTC del 20 de enero de 2027 y cerraría la Parte 1.'),
+                          ('p',
+                           '¿Cuándo caducan los códigos? A las 14:59 UTC del 27 de enero de 2027. '
+                           'Son DOROTHY2027GIFT, MATIS2027GIFT, EDEN2027GIFT, COUNTERS2027GIFT y '
+                           'GODDESS2027GIFT: 10 Advanced Recruit Vouchers en total, más '
+                           'materiales.')]},
+          'pt': {'title': "Atualização de Ano Novo de NIKKE: Dorothy: Goddess, FAIRY TALE'S END e "
+                          'mais de 115 invocações grátis',
+                 'excerpt': 'Goddess of Victory: NIKKE começa 2027 com Dorothy: Goddess, o evento '
+                            "totalmente dobrado FAIRY TALE'S END, cinco códigos e pelo menos 115 "
+                            'invocações grátis — datas, códigos e como reclamar tudo.',
+                 'seo_title': "NIKKE Ano Novo 2027: Dorothy: Goddess, FAIRY TALE'S END, códigos e "
+                              '115 invocações grátis | GoPlayNova',
+                 'seo_desc': 'Atualização de Ano Novo de NIKKE anunciada a 27 de dezembro de 2026: '
+                             "Dorothy: Goddess a partir de 31 de dezembro, FAIRY TALE'S END, Raid "
+                             'Rush, cinco códigos para 10 Advanced Recruit Vouchers e pelo menos '
+                             '115 invocações grátis. Guia completo, além de jogos grátis online.',
+                 'body': [('p',
+                           'Goddess of Victory: NIKKE começa 2027 com uma das maiores celebrações '
+                           'da sua história. Na transmissão de Ano Novo de domingo, 27 de dezembro '
+                           'de 2026, a Shift Up e a Level Infinite revelaram Dorothy: Goddess, '
+                           'nova versão da líder do Goddess Squad, o evento de história totalmente '
+                           "dobrado FAIRY TALE'S END, o regresso de Raid Rush, cinco códigos e "
+                           'pelo menos 115 invocações grátis no período festivo. A atualização '
+                           'chega após a manutenção de quinta-feira, 31 de dezembro de 2026, para '
+                           'PC, iOS e Android; o recrutamento de Dorothy abre à meia-noite da '
+                           'Coreia, a 1 de janeiro de 2027. Se gosta de jogos grátis online e RPGs '
+                           'móveis generosos, vale a pena entrar — e, entre sessões, jogue no '
+                           'navegador {game:jewel-quest|Jewel Quest} no GoPlayNova.'),
+                          ('h2', 'Dorothy: Goddess é a primeira NIKKE em destaque de 2027'),
+                          ('p',
+                           'Dorothy é uma das personagens centrais de NIKKE: antiga líder do '
+                           'Goddess Squad, marcada pela perda, pela traição e por um século a '
+                           'lutar por uma humanidade que a abandonou. Dorothy: Goddess é o seu '
+                           'novo capítulo. Segundo as descrições oficiais, superou a corrupção, '
+                           'voltou a abrir as radiantes asas brancas e deixou desespero e '
+                           'hesitação para se erguer na Surface como esperança da humanidade e '
+                           'verdadeira Goddess of Victory. Para quem seguiu Eden e os flashbacks '
+                           'do esquadrão, é o desfecho esperado há muito.'),
+                          ('p',
+                           'Em jogo, é uma SSR Pilgrim Supporter com Water Code e Burst II, armada '
+                           'com a metralhadora Grateful Oz. A transmissão descreve um kit que '
+                           'reforça o ataque das aliadas e cura, com uma Burst Skill que fortalece '
+                           'a equipa e a própria Dorothy e lança projéteis adicionais. Os números '
+                           'exatos ainda não estavam finalizados, por isso trate valores iniciais '
+                           'como provisórios. O banner vai das 15:00 UTC de 31 de dezembro de 2026 '
+                           '(meia-noite KST de 1 de janeiro de 2027) às 19:59 UTC de 21 de janeiro '
+                           'de 2027; o fato Goddess of Victory chega pelo Costume Gacha na mesma '
+                           'janela.'),
+                          ('h2', "FAIRY TALE'S END traz o Goddess Squad de volta a casa"),
+                          ('p',
+                           "O centro emocional é FAIRY TALE'S END, evento totalmente dobrado com "
+                           'animação especial. Após recuperarem e visitarem túmulos em Eden, o '
+                           'Goddess Squad regressa à Ark, onde a cidade lhe oferece receção e '
+                           'banquete de boas-vindas, depois de tanto tempo a lutar na Surface. '
+                           'Dorothy reencontra Scarlet, Rapunzel, Snow White e as restantes. '
+                           'Espera-se que o evento feche a Parte 1 da história principal, ao fim '
+                           'de quatro anos, e prepare a Parte 2.'),
+                          ('p',
+                           "FAIRY TALE'S END começa após a manutenção de 31 de dezembro de 2026 e "
+                           'termina às 19:59 UTC de 20 de janeiro de 2027 (4:59 KST de 21 de '
+                           'janeiro). Totalmente dobrado e ligado à história principal, não é para '
+                           'saltar: até quem corre nos eventos pelas recompensas deve lê-lo com '
+                           'calma. Novos e antigos comandantes notem ainda que as suas recompensas '
+                           'contam para o total de invocações abaixo — jogá-lo é, ao mesmo tempo, '
+                           'ponto alto narrativo e a forma mais inteligente de financiar Dorothy.'),
+                          ('h2', 'Pelo menos 115 invocações grátis: de onde vêm'),
+                          ('p',
+                           'São pelo menos 115 invocações grátis no Ano Novo, e a repartição '
+                           'importa, pois algumas começam antes da atualização. Pelo menos 35 '
+                           'chegam pelo correio de saudações entre 28 de dezembro de 2026 e 3 de '
+                           'janeiro de 2027: entrar diariamente a partir de segunda-feira já '
+                           'conta. Pelo menos 55 vêm do evento que abre após 31 de dezembro e 25 '
+                           'de eventos da comunidade e outras atividades. Com os cinco códigos '
+                           'abaixo, a maioria dos jogadores ativos passará 115 sem gastar nada.'),
+                          ('p',
+                           'Há ainda dois banners. O New Year Step Up Recruitment regressa em '
+                           'quatro etapas de 100, 1.500, 2.000 e 3.000 Gems: 31 invocações no '
+                           'total, com caixa de seleção SSR na última. Existe também um Guaranteed '
+                           'Selection Recruit pago, único, para quem prefere certeza. Resumos da '
+                           'transmissão mencionaram o regresso de Snow White: Heavy Arms, sem '
+                           'datas publicadas nas primeiras notícias. Raid Rush, evento anual com '
+                           'os doze bosses Solo Raid de 2026, começa na mesma atualização e vai '
+                           'até ao fim de janeiro, desafiando equipas veteranas.'),
+                          ('h2', 'Os cinco códigos de Ano Novo'),
+                          ('p',
+                           'Resgate-os cedo: expiram às 14:59 UTC de 27 de janeiro de 2027 e dão, '
+                           'juntos, 10 Advanced Recruit Vouchers e materiais. DOROTHY2027GIFT: 2 '
+                           'vouchers e Growth Set de 24 horas. MATIS2027GIFT: 2 vouchers e 2 Skill '
+                           'Manual Boxes. EDEN2027GIFT: 2 vouchers e 50 Ultra Boost Modules. '
+                           'COUNTERS2027GIFT: 2 vouchers e 2 Burst Manual Boxes. GODDESS2027GIFT: '
+                           '2 vouchers, 20 Code Manual Selection Boxes e 3 Commander Free Pass. '
+                           'Introduza-os no menu de cupões exatamente assim, em maiúsculas, antes '
+                           'do prazo.'),
+                          ('h2', 'Porque esta atualização importa para NIKKE'),
+                          ('p',
+                           'O Ano Novo é tradicionalmente o maior momento de NIKKE, e 2027 foi '
+                           'construído como clímax de história, não simples banner. O regresso de '
+                           'Dorothy, a entrada do Goddess Squad na Ark e o fecho da Parte 1 após '
+                           'quatro anos dão-lhe um peso que banners de poder não igualam. A Shift '
+                           'Up insinuou ainda uma colaboração futura sem nomear o parceiro, pondo '
+                           "a comunidade a adivinhar; já a colaboração Beard Papa's decorre em "
+                           'locais participantes dos Estados Unidos, de 8 de janeiro a 4 de '
+                           'fevereiro de 2027. NIKKE entra em 2027 confiante, generoso e centrado '
+                           'na história.'),
+                          ('p',
+                           'O conselho prático é simples: entre desde 28 de dezembro para o '
+                           'correio diário, resgate os cinco códigos, guarde vouchers para '
+                           "Dorothy: Goddess, se for o seu alvo, e jogue FAIRY TALE'S END pela "
+                           'história e recompensas. Para uma pausa das contas do gacha, o '
+                           'GoPlayNova tem mais de 120 jogos grátis online no navegador: '
+                           'experimente {game:gem-chain-prism-voyage|Gem Chain Prism Voyage} ou '
+                           '{game:snake-arena|Snake Arena}, ou veja a nossa {articles|área de '
+                           'artigos} com as últimas tendências.'),
+                          ('h2', 'Perguntas frequentes sobre a atualização de Ano Novo de NIKKE'),
+                          ('p',
+                           'Quando chega Dorothy: Goddess? O banner abre às 15:00 UTC de 31 de '
+                           'dezembro de 2026 (meia-noite KST de 1 de janeiro de 2027) e fecha às '
+                           '19:59 UTC de 21 de janeiro de 2027. É SSR Pilgrim Supporter, Water '
+                           'Code, Burst II, com a metralhadora Grateful Oz.'),
+                          ('p',
+                           'Quantas invocações grátis há? Pelo menos 115: 35 ou mais do correio '
+                           'entre 28 de dezembro e 3 de janeiro, 55 ou mais do evento após 31 de '
+                           'dezembro e 25 ou mais da comunidade e outras atividades, além de 10 '
+                           'Advanced Recruit Vouchers dos códigos.'),
+                          ('p',
+                           "O que é FAIRY TALE'S END? O evento de Ano Novo totalmente dobrado em "
+                           'que o Goddess Squad regressa à Ark e recebe um banquete. Vai da '
+                           'manutenção de 31 de dezembro de 2026 às 19:59 UTC de 20 de janeiro de '
+                           '2027 e deve fechar a Parte 1.'),
+                          ('p',
+                           'Quando expiram os códigos? Às 14:59 UTC de 27 de janeiro de 2027. São '
+                           'DOROTHY2027GIFT, MATIS2027GIFT, EDEN2027GIFT, COUNTERS2027GIFT e '
+                           'GODDESS2027GIFT: 10 Advanced Recruit Vouchers no total, mais '
+                           'materiais.')]}}},
+ {'date': '2026-12-28',
  'slug': 'minecraft-snowball-showdown-december-2026-free-capes-bedrock',
  'hero': 'minecraft-snowball-showdown-three-teams-snowball-arena-art.webp',
  'hero_kind': 'generated',
