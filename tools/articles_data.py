@@ -17,6 +17,814 @@
 # Arabic copy is Fusha (owner order). No invented statistics or fake news.
 ARTICLES = [
  {'date': '2026-12-28',
+ 'slug': 'edge-of-memories-december-2026-avaris-corrosion-action-rpg',
+ 'hero': 'edge-of-memories-december-2026-nomad-camp-desert-photo.webp',
+ 'hero_kind': 'real',
+ 'inline': 'edge-of-memories-december-2026-soul-whisperer-cat-mount-art.webp',
+ 'inline_kind': 'generated',
+ 'inline_alt': {'en': 'Illustration of a nomad soul whisperer riding a giant cat mount across a '
+                      'colourful continent as dark corrosion crystals spread',
+                'ar': 'رسم لهامسة أرواح من الرحّل تمتطي قطا عملاقا عبر قارة مفعمة بالألوان بينما '
+                      'تنتشر بلورات التآكل المظلمة',
+                'fr': "Illustration d'une chuchoteuse d'âmes nomade sur un félin géant traversant "
+                      'un continent coloré pendant que les cristaux de corruption se répandent',
+                'es': 'Ilustración de una susurradora de almas nómada sobre un felino gigante '
+                      'cruzando un continente colorido mientras se extienden los cristales de '
+                      'corrosión',
+                'pt': 'Ilustração de uma sussurradora de almas nómada num felino gigante a '
+                      'atravessar um continente colorido enquanto os cristais de corrosão se '
+                      'espalham'},
+ 'related': ['monster-survivors', 'escape-room-mysteries', 'territory-io-arena', 'jewel-quest'],
+ 'i18n': {'en': {'title': 'Edge of Memories Is Out Now: The Nomad Action RPG Fighting a Plague '
+                          'That Turns Life Into Monsters',
+                 'excerpt': 'Edge of Memories launched on 3 December for PS5, Xbox Series X|S and '
+                            'PC. Eline, a travelling Soul Whisperer, crosses the nomad continent '
+                            'of Avaris on a giant cat mount to stop the Corrosion — with a NieR '
+                            'writer and a Chrono Trigger composer behind the journey.',
+                 'seo_title': 'Edge of Memories Release: Avaris, the Corrosion and Prices on PS5, '
+                              'Xbox and PC | GoPlayNova',
+                 'seo_desc': 'Edge of Memories launched 3 December 2026 on PS5, Xbox Series X|S '
+                             'and PC from $34.99 on Steam. Story, real-time combat, Nekaroo mount, '
+                             'editions, delay and the Midgar Studio story explained, plus free '
+                             'online games to play now.',
+                 'body': [('p',
+                           "Edge of Memories is officially out, and it is one of December's most "
+                           'distinctive trending games. Midgar Studio and publisher Nacon launched '
+                           'the anime-style action RPG on 3 December 2026 for PlayStation 5, Xbox '
+                           'Series X|S and PC, a month after its original date. You play Eline, an '
+                           'itinerant Soul Whisperer who travels between nomad camps bringing '
+                           'spiritual peace to survivors, riding a giant cat-like mount called a '
+                           'Nekaroo across a bright, shimmering continent. Behind the colour sits '
+                           'a dark hook: a plague called the Corrosion is mutating everything it '
+                           'touches into grotesque abominations, and it has already reached her '
+                           'home. For fans of story-driven RPGs and free online games alike, it is '
+                           'a fascinating end-of-year release — ambitious, emotional and made '
+                           'against the odds.'),
+                          ('h2', 'What Edge of Memories is and where you can play it'),
+                          ('p',
+                           'Edge of Memories is a single-player, third-person action RPG developed '
+                           'by Midgar Studio, a small team in Montpellier, France, and published '
+                           "by Nacon. It is set in Heryon, the same world as the studio's earlier "
+                           'Edge of Eternity, but on a new continent with a new hero and a new '
+                           'story, so newcomers do not need to have played the previous game. The '
+                           'launch covered PC through Steam as well as both current console '
+                           'families, PlayStation 5 and Xbox Series X|S, with Digital Deluxe '
+                           'buyers on console starting two days early, on 1 December.'),
+                          ('p',
+                           'The game runs on Unreal Engine 5, yet its PC requirements stay modest: '
+                           'Windows 10 or 11, an Intel Core i7-8700K or AMD Ryzen 5 1600X, 12 GB '
+                           'of RAM, a GTX 1060 6 GB, RX 590 or Arc A580 graphics card and 22 GB of '
+                           'storage. That accessibility matters in a month crowded with giant '
+                           'releases. Like the instant-entry logic of browser play, a game that '
+                           'asks little of your hardware invites more people in — the same reason '
+                           'our {cat:arcade|arcade games} and other free online games keep finding '
+                           'new players on school laptops, office PCs and phones.'),
+                          ('h2', 'Avaris, the Corrosion and a heroine who whispers to souls'),
+                          ('p',
+                           'The story begins with a continent already lost. The Corrosion has '
+                           'ravaged Astrya, mutating its animals, plants and people, and now it '
+                           'threatens Avaris, a colourful land of nomadic tribes who have survived '
+                           'by constantly migrating. Eline travels from camp to camp as a Soul '
+                           'Whisperer, easing the spirits of the living and the dead, until the '
+                           'plague reaches the people she protects — and, reports around the '
+                           'launch note, begins to take hold inside her own body as well. That '
+                           'personal twist turns a rescue mission into a race against her own '
+                           'transformation.'),
+                          ('p',
+                           'She does not travel alone. Ysoris, her unlikely mentor, returns from '
+                           'Edge of Eternity, while Kanta is the shaman-prince of a tribe '
+                           'decimated by the Corrosion. The Nekaroo, a big catlike steed, carries '
+                           'Eline across the land, from sandy shores around the port city of '
+                           "Sarlah-Durah to the snowy Kezal Mountains. The contrast is the game's "
+                           'signature: a warm, sunlit nomad world of tents, ports and festivals, '
+                           'with dark crystalline corruption creeping in at the edges. It is the '
+                           'kind of world-building that makes players slow down and explore, much '
+                           'as a good {game:escape-room-mysteries|Escape Room Mysteries} scene '
+                           'rewards looking closely at every corner.'),
+                          ('h2', 'Real-time combat, exploration and a famous creative team'),
+                          ('p',
+                           'Where its predecessor leaned on turn-based battles, Edge of Memories '
+                           'fights in real time. Eline battles corrupted creatures directly, '
+                           'chaining combos and abilities while her companions support her, and '
+                           'exploration alternates between open landscapes, nomad settlements and '
+                           'dangerous corrupted zones. A pre-launch demo covered the opening act, '
+                           'letting players test the rhythm of combat and travel before committing '
+                           '— a smart move for a mid-budget RPG launching in the shadow of '
+                           "December's giants."),
+                          ('p',
+                           'The credits explain much of the attention. The story was written by '
+                           'Sawako Natori, known for her work on NieR Replicant, and the music '
+                           'comes from Yasunori Mitsuda, the composer of Chrono Trigger. For a '
+                           'small French studio, that pairing signals intent: this is a game '
+                           'selling emotion and atmosphere as much as mechanics. If you enjoy that '
+                           'blend of heart and action in shorter sessions, '
+                           '{game:monster-survivors|Monster Survivors} offers a very different but '
+                           'equally absorbing arena loop here on GoPlayNova, free in your '
+                           'browser.'),
+                          ('h2', 'Editions and prices: Steam is the cheapest way in'),
+                          ('p',
+                           'Pricing is refreshingly clear, though it differs by platform. On Steam '
+                           'the standard edition costs $34.99 in the US, with a Deluxe Edition at '
+                           '$44.99; a 10 percent introductory discount ran through 17 December. On '
+                           'PlayStation and Xbox the standard edition is $39.99 and the Digital '
+                           'Deluxe Edition $49.99. The Deluxe content includes costume packs — '
+                           'including outfits for the Nekaroo — plus a digital artbook and the '
+                           'official soundtrack, and console Deluxe owners received the 48 hours '
+                           'of early access from 1 December.'),
+                          ('p',
+                           'One caution for subscription players: as of late December checks, Edge '
+                           'of Memories is not part of the Xbox Game Pass catalogue, so console '
+                           'players should expect to buy it outright. That makes the Steam price '
+                           'the best value for PC owners, while the console editions suit players '
+                           'who prefer the living-room screen. Either way, it sits well below the '
+                           '$70 standard of many big December launches, which fits its position as '
+                           'a focused, story-led RPG rather than a hundred-hour open world.'),
+                          ('h2', 'A delayed launch and a studio fighting to survive'),
+                          ('p',
+                           'The road to release was not smooth. Edge of Memories was first set for '
+                           '5 November, then moved to 3 December, with Nacon pointing to a quieter '
+                           'December window and extra quality-of-life fixes drawn from demo '
+                           'feedback. Behind that delay sits a harder story: reports during 2026 '
+                           'said a French court had ordered Midgar Studio into liquidation in July '
+                           'after no buyer could be found. That the game still launched complete, '
+                           'on three platforms, with its celebrated writer and composer attached, '
+                           "makes it one of the year's most human gaming stories."),
+                          ('p',
+                           'It also underlines a wider trend we follow in our {articles|articles '
+                           'section}: mid-sized, single-player RPGs with strong art direction are '
+                           'carving out space between free-to-play giants and blockbuster '
+                           'franchises. Players keep showing up for a clear world, a memorable '
+                           'heroine and a story that ends. Browser games prove the same appetite '
+                           'at the other end of the scale — a clear goal, a satisfying loop and no '
+                           'barrier to starting, whether that is a '
+                           '{game:territory-io-arena|Territory.io Arena} battle or a quiet '
+                           'puzzle.'),
+                          ('h2', 'Should you play Edge of Memories this winter?'),
+                          ('p',
+                           'If you love anime-style action RPGs, nomad fantasy worlds and stories '
+                           'about holding a community together against a spreading plague, Edge of '
+                           'Memories deserves a place on your December list — especially at its '
+                           "Steam price. If you prefer to sample the mood first, the demo's "
+                           'opening act and our free online games here on GoPlayNova are both '
+                           'zero-risk ways to spend an evening. Avaris is beautiful, the Corrosion '
+                           "is eating it, and Eline's journey is now open on PS5, Xbox and PC."),
+                          ('h2', 'Frequently asked questions about Edge of Memories'),
+                          ('p',
+                           'When did Edge of Memories release and on which platforms? It launched '
+                           'on 3 December 2026 for PlayStation 5, Xbox Series X|S and PC via '
+                           'Steam, with Digital Deluxe console buyers starting early on 1 '
+                           'December. The original 5 November date was moved for a quieter window '
+                           'and quality fixes.'),
+                          ('p',
+                           'How much does Edge of Memories cost? In the US it is $34.99 on Steam '
+                           'and $39.99 on PlayStation and Xbox for the standard edition. Deluxe '
+                           'editions cost $44.99 on Steam and $49.99 on console, adding costume '
+                           'packs, a digital artbook and the soundtrack.'),
+                          ('p',
+                           'Do I need to play Edge of Eternity first? No. Edge of Memories returns '
+                           'to the world of Heryon but follows a new heroine, Eline, on a new '
+                           'continent, Avaris, with its own story about the Corrosion plague and '
+                           'the nomad tribes it threatens.'),
+                          ('p',
+                           'Is Edge of Memories on Game Pass? Not at the time of late-December '
+                           'checks. It is a paid release on PC, PlayStation 5 and Xbox Series X|S, '
+                           'though its prices sit below most big December launches, and PC '
+                           'requirements are modest at 22 GB of storage.')]},
+          'ar': {'title': 'لعبة Edge of Memories صدرت الآن: لعبة تقمص أدوار وحركة عن الرحّل في '
+                          'مواجهة وباء يحوّل الحياة إلى وحوش',
+                 'excerpt': 'صدرت Edge of Memories في 3 دجنبر على PS5 وXbox Series X|S والحاسوب. '
+                            'تلعب دور إيلين، هامسة الأرواح المتجولة، التي تعبر قارة الرحّل أفاريس '
+                            'على ظهر قط عملاق لوقف وباء التآكل، بقصة من كاتبة NieR وموسيقى ملحن '
+                            'Chrono Trigger.',
+                 'seo_title': 'إصدار Edge of Memories: أفاريس وباء التآكل والأسعار على PS5 وXbox '
+                              'والحاسوب | GoPlayNova',
+                 'seo_desc': 'صدرت Edge of Memories في 3 دجنبر 2026 على PS5 وXbox Series X|S '
+                             'والحاسوب ابتداء من 34.99 دولارا على Steam. القصة والقتال المباشر '
+                             'ومركوب النيكارو والنسخ والأسعار وقصة الاستوديو، مع ألعاب مجانية '
+                             'أونلاين للعب الآن.',
+                 'body': [('p',
+                           'صدرت لعبة Edge of Memories رسميا، وهي من أبرز الألعاب الرائجة ذات '
+                           'الطابع المميز في شهر دجنبر. أطلق استوديو Midgar Studio والناشر Nacon '
+                           'لعبة تقمص الأدوار والحركة ذات الأسلوب الأنمي في 3 دجنبر 2026 على '
+                           'PlayStation 5 وXbox Series X|S والحاسوب، بعد شهر من موعدها الأصلي. '
+                           'تلعب دور إيلين، هامسة أرواح متجولة تنتقل بين مخيمات الرحّل لتمنح '
+                           'الناجين سلاما روحيا، وتمتطي مركوبا عملاقا يشبه القط يسمى النيكارو عبر '
+                           'قارة مشرقة متلألئة. وخلف هذه الألوان تختبئ فكرة مظلمة: وباء يسمى '
+                           'التآكل يحوّل كل ما يلمسه إلى مسوخ بشعة، وقد وصل بالفعل إلى موطنها. '
+                           'لمحبي ألعاب تقمص الأدوار القصصية والألعاب المجانية أونلاين على حد '
+                           'سواء، هذا إصدار نهاية عام يستحق الانتباه: طموح ومؤثر وصنع رغم كل '
+                           'الصعاب.'),
+                          ('h2', 'ما هي Edge of Memories وأين يمكنك لعبها؟'),
+                          ('p',
+                           'لعبة Edge of Memories هي لعبة تقمص أدوار وحركة من منظور الشخص الثالث '
+                           'للاعب واحد، طورها استوديو Midgar Studio، وهو فريق صغير في مدينة '
+                           'مونبلييه الفرنسية، ونشرتها شركة Nacon. تدور أحداثها في عالم هيريون، '
+                           'وهو عالم لعبة الاستوديو السابقة Edge of Eternity نفسه، لكن على قارة '
+                           'جديدة وببطلة جديدة وقصة جديدة، فلا يحتاج القادمون الجدد إلى لعب الجزء '
+                           'السابق. شمل الإطلاق الحاسوب عبر Steam ومنصتي الجيل الحالي PlayStation '
+                           '5 وXbox Series X|S، وبدأ مشترو نسخة Digital Deluxe على أجهزة اللعب قبل '
+                           'الموعد بيومين، في 1 دجنبر.'),
+                          ('p',
+                           'تعمل اللعبة بمحرك Unreal Engine 5، ومع ذلك تبقى متطلباتها على الحاسوب '
+                           'متواضعة: نظام Windows 10 أو 11، ومعالج Intel Core i7-8700K أو AMD '
+                           'Ryzen 5 1600X، وذاكرة 12 غيغابايت، وبطاقة رسوم GTX 1060 بسعة 6 '
+                           'غيغابايت أو RX 590 أو Arc A580، و22 غيغابايت من مساحة التخزين. هذه '
+                           'السهولة مهمة في شهر مزدحم بالإصدارات العملاقة. فكما تفتح ألعاب المتصفح '
+                           'بابها فورا، تدعو اللعبة التي لا تطلب عتادا قويا عددا أكبر من اللاعبين، '
+                           'وهو السبب نفسه الذي يجعل {cat:arcade|ألعاب الأركيد} وغيرها من الألعاب '
+                           'المجانية أونلاين تجد لاعبين جددا على حواسيب المدرسة والمكتب والهواتف.'),
+                          ('h2', 'أفاريس وباء التآكل وبطلة تهمس للأرواح'),
+                          ('p',
+                           'تبدأ القصة بقارة ضاعت بالفعل. فقد دمّر وباء التآكل قارة أستريا وحوّل '
+                           'حيواناتها ونباتاتها وبشرها، وها هو يهدد أفاريس، أرضا مفعمة بالألوان '
+                           'لقبائل رحّل نجت لأنها لم تتوقف يوما عن الترحال. تنتقل إيلين من مخيم '
+                           'إلى آخر بصفتها هامسة أرواح، فتخفف عن أرواح الأحياء والأموات، إلى أن '
+                           'يصل الوباء إلى الناس الذين تحميهم، بل ويبدأ، كما ذكرت تقارير الإطلاق، '
+                           'في التمكن من جسدها هي أيضا. هذا المنعطف الشخصي يحوّل مهمة الإنقاذ إلى '
+                           'سباق ضد تحولها هي نفسها.'),
+                          ('p',
+                           'وهي لا تسافر وحدها. فيسوريس، مرشدها غير المتوقع، يعود من لعبة Edge of '
+                           'Eternity، أما كانتا فهو الأمير الشامان لقبيلة أبادها التآكل. ويحملها '
+                           'النيكارو، وهو مركوب ضخم يشبه القط، عبر البلاد من الشواطئ الرملية حول '
+                           'مدينة الميناء سارلا دورا إلى جبال كيزال الثلجية. هذا التباين هو بصمة '
+                           'اللعبة: عالم رحّل دافئ مشمس من الخيام والموانئ والمهرجانات، وفساد '
+                           'بلوري مظلم يتسلل من الأطراف. إنه بناء عالم يجعل اللاعب يتمهل ويستكشف، '
+                           'كما تكافئ مشاهد {game:escape-room-mysteries|Escape Room Mysteries} من '
+                           'ينظر بعناية إلى كل زاوية.'),
+                          ('h2', 'قتال مباشر واستكشاف وفريق إبداعي شهير'),
+                          ('p',
+                           'بينما اعتمدت اللعبة السابقة على معارك بالأدوار، تقاتل Edge of Memories '
+                           'في الزمن الحقيقي مباشرة. تواجه إيلين المخلوقات المفسدة بنفسها، وتربط '
+                           'الضربات المتتالية والقدرات بينما يدعمها رفاقها، ويتناوب الاستكشاف بين '
+                           'مناظر مفتوحة ومستوطنات رحّل ومناطق مفسدة خطرة. وقد غطت نسخة تجريبية '
+                           'قبل الإطلاق الفصل الافتتاحي، فأتاحت للاعبين اختبار إيقاع القتال والسفر '
+                           'قبل الشراء، وهي خطوة ذكية للعبة متوسطة الميزانية تصدر في ظل عمالقة '
+                           'دجنبر.'),
+                          ('p',
+                           'وتفسر أسماء الفريق كثيرا من الاهتمام. فقد كتبت القصة ساواكو ناتوري، '
+                           'المعروفة بعملها على NieR Replicant، وجاءت الموسيقى من ياسونوري '
+                           'ميتسودا، ملحن Chrono Trigger. بالنسبة إلى استوديو فرنسي صغير، يعني هذا '
+                           'الثنائي قصدا واضحا: لعبة تبيع المشاعر والأجواء بقدر ما تبيع أسلوب '
+                           'اللعب. وإن كنت تحب هذا المزيج من القلب والحركة في جلسات أقصر، فإن '
+                           '{game:monster-survivors|Monster Survivors} تقدم هنا في GoPlayNova حلقة '
+                           'ساحة مختلفة تماما لكنها آسرة بالقدر نفسه، ومجانا في متصفحك.'),
+                          ('h2', 'النسخ والأسعار: Steam هو الطريق الأرخص'),
+                          ('p',
+                           'الأسعار واضحة على نحو منعش، وإن اختلفت بحسب المنصة. فعلى Steam تبلغ '
+                           'النسخة العادية 34.99 دولارا في الولايات المتحدة، ونسخة Deluxe '
+                           '\u200f44.99 دولارا، وقد استمر خصم إطلاق بنسبة 10 بالمئة حتى 17 دجنبر. '
+                           'وعلى PlayStation وXbox تبلغ النسخة العادية 39.99 دولارا ونسخة Digital '
+                           'Deluxe \u200f49.99 دولارا. وتشمل محتويات Deluxe حزم أزياء، منها أزياء '
+                           'للنيكارو، إضافة إلى كتاب رسوم رقمي والموسيقى التصويرية الرسمية، وحصل '
+                           'مشترو Deluxe على أجهزة اللعب على 48 ساعة من اللعب المبكر ابتداء من 1 '
+                           'دجنبر.'),
+                          ('p',
+                           'تنبيه واحد للاعبي الاشتراكات: حتى فحوص أواخر دجنبر، ليست Edge of '
+                           'Memories ضمن مكتبة Xbox Game Pass، فينبغي للاعبي أجهزة اللعب توقع '
+                           'شرائها مباشرة. وهذا يجعل سعر Steam الأفضل قيمة لأصحاب الحاسوب، بينما '
+                           'تناسب نسخ أجهزة اللعب من يفضل شاشة غرفة الجلوس. وفي الحالتين يبقى '
+                           'السعر أدنى بكثير من معيار 70 دولارا في كثير من إصدارات دجنبر الكبيرة، '
+                           'بما يناسب مكانتها لعبة تقمص أدوار مركزة تقودها القصة لا عالم مفتوح من '
+                           'مئة ساعة.'),
+                          ('h2', 'إطلاق مؤجل واستوديو يقاتل من أجل البقاء'),
+                          ('p',
+                           'لم يكن طريق الإصدار سهلا. فقد كان موعد Edge of Memories أولا في 5 '
+                           'نونبر، ثم انتقل إلى 3 دجنبر، وأشارت Nacon إلى نافذة دجنبر أهدأ '
+                           'وإصلاحات إضافية لجودة التجربة مستمدة من ملاحظات النسخة التجريبية. وخلف '
+                           'هذا التأجيل قصة أصعب: فقد ذكرت تقارير خلال 2026 أن محكمة فرنسية أمرت '
+                           'بتصفية استوديو Midgar Studio في يوليوز بعد تعذر العثور على مشتر. وأن '
+                           'اللعبة صدرت مع ذلك كاملة على ثلاث منصات، وبكاتبتها وملحنها الشهيرين، '
+                           'يجعلها من أكثر قصص الألعاب إنسانية في هذا العام.'),
+                          ('p',
+                           'ويبرز ذلك أيضا اتجاها أوسع نتابعه في {articles|قسم المقالات}: ألعاب '
+                           'تقمص أدوار متوسطة الحجم للاعب واحد وذات توجه فني قوي تشق طريقها بين '
+                           'عمالقة اللعب المجاني وسلاسل الألعاب الضخمة. فاللاعبون يواصلون الحضور '
+                           'من أجل عالم واضح وبطلة لا تنسى وقصة لها نهاية. وتثبت ألعاب المتصفح '
+                           'الشهية نفسها في الطرف الآخر من المقياس: هدف واضح وحلقة لعب ممتعة ولا '
+                           'حاجز أمام البدء، سواء أكانت معركة '
+                           '{game:territory-io-arena|Territory.io Arena} أم لغزا هادئا.'),
+                          ('h2', 'هل تلعب Edge of Memories هذا الشتاء؟'),
+                          ('p',
+                           'إن كنت تحب ألعاب تقمص الأدوار والحركة بأسلوب الأنمي وعوالم الرحّل '
+                           'الخيالية وقصص الحفاظ على تماسك جماعة في وجه وباء منتشر، فإن Edge of '
+                           'Memories تستحق مكانا في قائمة دجنبر لديك، ولا سيما بسعرها على Steam. '
+                           'وإن فضلت تذوق الأجواء أولا، فالفصل الافتتاحي في النسخة التجريبية '
+                           'وألعابنا المجانية أونلاين هنا في GoPlayNova طريقان بلا مخاطرة لقضاء '
+                           'أمسية. أفاريس جميلة، والتآكل يلتهمها، ورحلة إيلين مفتوحة الآن على PS5 '
+                           'وXbox والحاسوب.'),
+                          ('h2', 'أسئلة شائعة عن Edge of Memories'),
+                          ('p',
+                           'متى صدرت Edge of Memories وعلى أي منصات؟ صدرت في 3 دجنبر 2026 على '
+                           'PlayStation 5 وXbox Series X|S والحاسوب عبر Steam، وبدأ مشترو Digital '
+                           'Deluxe على أجهزة اللعب مبكرا في 1 دجنبر. وقد انتقل الموعد الأصلي من 5 '
+                           'نونبر بحثا عن نافذة أهدأ وإصلاحات للجودة.'),
+                          ('p',
+                           'كم تبلغ أسعار Edge of Memories؟ في الولايات المتحدة تبلغ 34.99 دولارا '
+                           'على Steam و39.99 دولارا على PlayStation وXbox للنسخة العادية. أما نسخ '
+                           'Deluxe فتبلغ 44.99 دولارا على Steam و49.99 دولارا على أجهزة اللعب، '
+                           'وتضيف حزم أزياء وكتاب رسوم رقميا والموسيقى التصويرية.'),
+                          ('p',
+                           'هل يجب أن ألعب Edge of Eternity أولا؟ لا. تعود Edge of Memories إلى '
+                           'عالم هيريون لكنها تتبع بطلة جديدة هي إيلين على قارة جديدة هي أفاريس، '
+                           'بقصتها الخاصة عن وباء التآكل وقبائل الرحّل التي يهددها.'),
+                          ('p',
+                           'هل Edge of Memories متاحة في Game Pass؟ ليست متاحة حتى فحوص أواخر '
+                           'دجنبر. فهي إصدار مدفوع على الحاسوب وPlayStation 5 وXbox Series X|S، '
+                           'وإن كانت أسعارها أدنى من معظم إصدارات دجنبر الكبيرة ومتطلباتها على '
+                           'الحاسوب متواضعة بمساحة تخزين 22 غيغابايت.')]},
+          'fr': {'title': "Edge of Memories est disponible : l'action-RPG nomade contre une peste "
+                          'qui transforme la vie en monstres',
+                 'excerpt': 'Edge of Memories est sorti le 3 décembre sur PS5, Xbox Series X|S et '
+                            "PC. Eline, Chuchoteuse d'âmes itinérante, traverse le continent "
+                            "nomade d'Avaris sur un félin géant pour stopper la Corrosion, avec "
+                            'une scénariste de NieR et le compositeur de Chrono Trigger.',
+                 'seo_title': 'Edge of Memories : Avaris, la Corrosion et les prix sur PS5, Xbox '
+                              'et PC | GoPlayNova',
+                 'seo_desc': 'Edge of Memories est sorti le 3 décembre 2026 sur PS5, Xbox Series '
+                             'X|S et PC dès 34,99 $ sur Steam. Histoire, combat en temps réel, '
+                             'monture Nekaroo, éditions, report et histoire du studio, plus des '
+                             'jeux en ligne gratuits.',
+                 'body': [('p',
+                           "Edge of Memories est officiellement disponible, et c'est l'un des jeux "
+                           "tendance les plus singuliers de décembre. Midgar Studio et l'éditeur "
+                           'Nacon ont lancé cet action-RPG au style anime le 3 décembre 2026 sur '
+                           'PlayStation 5, Xbox Series X|S et PC, un mois après sa date initiale. '
+                           "Vous incarnez Eline, une Chuchoteuse d'âmes itinérante qui va de camp "
+                           'nomade en camp nomade pour apporter la paix spirituelle aux '
+                           "survivants, sur le dos d'une monture féline géante appelée Nekaroo, à "
+                           'travers un continent lumineux et chatoyant. Derrière les couleurs se '
+                           'cache une idée sombre : une peste nommée la Corrosion transforme tout '
+                           "ce qu'elle touche en abominations grotesques, et elle a déjà atteint "
+                           'son foyer. Pour les fans de RPG narratifs comme de jeux en ligne '
+                           "gratuits, c'est une sortie de fin d'année fascinante, ambitieuse, "
+                           'émouvante et réalisée contre vents et marées.'),
+                          ('h2', "Ce qu'est Edge of Memories et où y jouer"),
+                          ('p',
+                           'Edge of Memories est un action-RPG solo à la troisième personne '
+                           'développé par Midgar Studio, une petite équipe de Montpellier, en '
+                           'France, et édité par Nacon. Il se déroule à Heryon, le monde du '
+                           'précédent jeu du studio, Edge of Eternity, mais sur un nouveau '
+                           'continent, avec une nouvelle héroïne et une nouvelle histoire : les '
+                           "nouveaux venus n'ont donc pas besoin d'avoir joué au précédent. Le "
+                           'lancement couvre le PC via Steam ainsi que PlayStation 5 et Xbox '
+                           "Series X|S, les acheteurs de l'édition Digital Deluxe sur console "
+                           'ayant commencé deux jours plus tôt, le 1er décembre.'),
+                          ('p',
+                           'Le jeu tourne sous Unreal Engine 5, mais ses exigences PC restent '
+                           'modestes : Windows 10 ou 11, un Intel Core i7-8700K ou un AMD Ryzen 5 '
+                           '1600X, 12 Go de RAM, une GTX 1060 6 Go, une RX 590 ou une Arc A580, et '
+                           '22 Go de stockage. Cette accessibilité compte dans un mois saturé de '
+                           "sorties géantes. Comme l'entrée immédiate des jeux de navigateur, un "
+                           'jeu qui demande peu à votre machine invite plus de monde — la même '
+                           "raison pour laquelle nos {cat:arcade|jeux d'arcade} et autres jeux en "
+                           'ligne gratuits trouvent sans cesse de nouveaux joueurs sur les '
+                           "portables d'école, les PC de bureau et les téléphones."),
+                          ('h2', 'Avaris, la Corrosion et une héroïne qui murmure aux âmes'),
+                          ('p',
+                           "L'histoire commence avec un continent déjà perdu. La Corrosion a "
+                           'ravagé Astrya, transformant ses animaux, ses plantes et ses habitants, '
+                           'et menace désormais Avaris, une terre colorée de tribus nomades qui '
+                           'ont survécu en migrant sans cesse. Eline voyage de camp en camp comme '
+                           "Chuchoteuse d'âmes, apaisant les esprits des vivants et des morts, "
+                           "jusqu'à ce que la peste atteigne les gens qu'elle protège — et, selon "
+                           "les récits du lancement, commence aussi à s'emparer de son propre "
+                           'corps. Ce retournement personnel transforme une mission de sauvetage '
+                           'en course contre sa propre métamorphose.'),
+                          ('p',
+                           'Elle ne voyage pas seule. Ysoris, son mentor improbable, revient '
+                           "d'Edge of Eternity, tandis que Kanta est le prince-chaman d'une tribu "
+                           'décimée par la Corrosion. Le Nekaroo, grande monture féline, porte '
+                           'Eline à travers le pays, des rivages sableux autour de la ville '
+                           'portuaire de Sarlah-Durah aux montagnes enneigées de Kezal. Ce '
+                           'contraste est la signature du jeu : un monde nomade chaud et '
+                           'ensoleillé de tentes, de ports et de fêtes, avec une corruption '
+                           "cristalline sombre qui rampe sur les bords. C'est le genre d'univers "
+                           'qui pousse à ralentir et à explorer, comme une scène '
+                           "d'{game:escape-room-mysteries|Escape Room Mysteries} récompense qui "
+                           'regarde chaque coin.'),
+                          ('h2', 'Combat en temps réel, exploration et équipe créative célèbre'),
+                          ('p',
+                           'Là où son prédécesseur misait sur les batailles au tour par tour, Edge '
+                           'of Memories se bat en temps réel. Eline affronte directement les '
+                           'créatures corrompues, enchaînant combos et capacités pendant que ses '
+                           "compagnons la soutiennent, et l'exploration alterne paysages ouverts, "
+                           'campements nomades et zones corrompues dangereuses. Une démo avant le '
+                           "lancement couvrait l'acte d'ouverture, permettant de tester le rythme "
+                           "des combats et du voyage avant d'acheter — un choix malin pour un RPG "
+                           "à budget moyen lancé dans l'ombre des géants de décembre."),
+                          ('p',
+                           "Les noms au générique expliquent une grande part de l'attention. "
+                           "L'histoire est écrite par Sawako Natori, connue pour son travail sur "
+                           'NieR Replicant, et la musique vient de Yasunori Mitsuda, le '
+                           'compositeur de Chrono Trigger. Pour un petit studio français, ce duo '
+                           "affiche une intention claire : vendre l'émotion et l'atmosphère autant "
+                           "que les mécaniques. Si vous aimez ce mélange de cœur et d'action en "
+                           'sessions plus courtes, {game:monster-survivors|Monster Survivors} '
+                           "offre ici sur GoPlayNova une boucle d'arène très différente mais tout "
+                           'aussi prenante, gratuitement dans votre navigateur.'),
+                          ('h2', 'Éditions et prix : Steam est la voie la moins chère'),
+                          ('p',
+                           "Les prix sont agréablement clairs, même s'ils diffèrent selon la "
+                           "plateforme. Sur Steam, l'édition standard coûte 34,99 $ aux "
+                           "États-Unis, et l'édition Deluxe 44,99 $ ; une remise de lancement de "
+                           "10 pour cent a couru jusqu'au 17 décembre. Sur PlayStation et Xbox, "
+                           "l'édition standard est à 39,99 $ et la Digital Deluxe à 49,99 $. Le "
+                           'contenu Deluxe comprend des packs de costumes — y compris pour le '
+                           "Nekaroo — ainsi qu'un artbook numérique et la bande-son officielle, et "
+                           "les acheteurs Deluxe sur console ont reçu les 48 heures d'accès "
+                           'anticipé dès le 1er décembre.'),
+                          ('p',
+                           'Un avertissement pour les abonnés : aux dernières vérifications de fin '
+                           'décembre, Edge of Memories ne fait pas partie du catalogue Xbox Game '
+                           "Pass, les joueurs console doivent donc s'attendre à l'acheter. Le prix "
+                           'Steam est ainsi le meilleur pour les joueurs PC, tandis que les '
+                           "éditions console conviennent à ceux qui préfèrent l'écran du salon. "
+                           'Dans les deux cas, on reste bien en dessous des 70 $ habituels des '
+                           'grandes sorties de décembre, ce qui correspond à sa place de RPG '
+                           'narratif concentré plutôt que de monde ouvert de cent heures.'),
+                          ('h2', 'Un lancement reporté et un studio qui lutte pour survivre'),
+                          ('p',
+                           "La route vers la sortie n'a pas été simple. Edge of Memories était "
+                           "d'abord prévu le 5 novembre, puis déplacé au 3 décembre, Nacon "
+                           'évoquant une fenêtre de décembre plus calme et des améliorations de '
+                           'confort tirées des retours sur la démo. Derrière ce report se cache '
+                           "une histoire plus dure : des informations de 2026 rapportaient qu'un "
+                           'tribunal français avait ordonné la liquidation de Midgar Studio en '
+                           'juillet, faute de repreneur. Que le jeu soit malgré tout sorti '
+                           'complet, sur trois plateformes, avec sa scénariste et son compositeur '
+                           "célèbres, en fait l'une des histoires humaines de l'année dans le jeu "
+                           'vidéo.'),
+                          ('p',
+                           'Cela souligne aussi une tendance plus large que nous suivons dans '
+                           'notre {articles|section articles} : les RPG solo de taille moyenne, à '
+                           'la direction artistique forte, se taillent une place entre les géants '
+                           'free-to-play et les franchises blockbusters. Les joueurs continuent de '
+                           'venir pour un monde clair, une héroïne mémorable et une histoire qui '
+                           "se termine. Les jeux de navigateur prouvent le même appétit à l'autre "
+                           "bout de l'échelle : un objectif clair, une boucle satisfaisante et "
+                           "aucun obstacle pour commencer, qu'il s'agisse d'une bataille de "
+                           "{game:territory-io-arena|Territory.io Arena} ou d'un puzzle "
+                           'tranquille.'),
+                          ('h2', 'Faut-il jouer à Edge of Memories cet hiver ?'),
+                          ('p',
+                           'Si vous aimez les action-RPG au style anime, les mondes de fantasy '
+                           'nomade et les histoires de communauté à maintenir face à une peste qui '
+                           'se répand, Edge of Memories mérite une place sur votre liste de '
+                           "décembre — surtout à son prix Steam. Si vous préférez d'abord goûter "
+                           "l'ambiance, l'acte d'ouverture de la démo et nos jeux en ligne "
+                           'gratuits ici sur GoPlayNova sont deux façons sans risque de passer une '
+                           'soirée. Avaris est magnifique, la Corrosion la dévore, et le voyage '
+                           "d'Eline est désormais ouvert sur PS5, Xbox et PC."),
+                          ('h2', 'Questions fréquentes sur Edge of Memories'),
+                          ('p',
+                           'Quand Edge of Memories est-il sorti et sur quelles plateformes ? Il '
+                           'est sorti le 3 décembre 2026 sur PlayStation 5, Xbox Series X|S et PC '
+                           'via Steam, les acheteurs Digital Deluxe sur console ayant commencé le '
+                           '1er décembre. La date initiale du 5 novembre a été déplacée pour une '
+                           'fenêtre plus calme et des correctifs de qualité.'),
+                          ('p',
+                           'Combien coûte Edge of Memories ? Aux États-Unis, 34,99 $ sur Steam et '
+                           "39,99 $ sur PlayStation et Xbox pour l'édition standard. Les éditions "
+                           'Deluxe coûtent 44,99 $ sur Steam et 49,99 $ sur console, avec des '
+                           'packs de costumes, un artbook numérique et la bande-son.'),
+                          ('p',
+                           "Faut-il jouer à Edge of Eternity d'abord ? Non. Edge of Memories "
+                           "revient dans le monde d'Heryon mais suit une nouvelle héroïne, Eline, "
+                           'sur un nouveau continent, Avaris, avec sa propre histoire de peste de '
+                           'Corrosion et de tribus nomades menacées.'),
+                          ('p',
+                           'Edge of Memories est-il dans le Game Pass ? Pas aux vérifications de '
+                           "fin décembre. C'est une sortie payante sur PC, PlayStation 5 et Xbox "
+                           'Series X|S, même si ses prix restent sous ceux de la plupart des '
+                           'grandes sorties de décembre et que ses exigences PC sont modestes, '
+                           'avec 22 Go de stockage.')]},
+          'es': {'title': 'Edge of Memories ya está disponible: el RPG de acción nómada contra una '
+                          'plaga que convierte la vida en monstruos',
+                 'excerpt': 'Edge of Memories se lanzó el 3 de diciembre para PS5, Xbox Series X|S '
+                            'y PC. Eline, una Susurradora de Almas itinerante, cruza el continente '
+                            'nómada de Avaris sobre un felino gigante para detener la Corrosión, '
+                            'con guionista de NieR y compositor de Chrono Trigger.',
+                 'seo_title': 'Edge of Memories: Avaris, la Corrosión y precios en PS5, Xbox y PC '
+                              '| GoPlayNova',
+                 'seo_desc': 'Edge of Memories se lanzó el 3 de diciembre de 2026 para PS5, Xbox '
+                             'Series X|S y PC desde 34,99 $ en Steam. Historia, combate en tiempo '
+                             'real, montura Nekaroo, ediciones, retraso e historia del estudio, '
+                             'más juegos gratis online.',
+                 'body': [('p',
+                           'Edge of Memories ya está oficialmente disponible, y es uno de los '
+                           'juegos en tendencia más singulares de diciembre. Midgar Studio y la '
+                           'editora Nacon lanzaron este RPG de acción de estilo anime el 3 de '
+                           'diciembre de 2026 para PlayStation 5, Xbox Series X|S y PC, un mes '
+                           'después de su fecha original. Juegas como Eline, una Susurradora de '
+                           'Almas itinerante que viaja entre campamentos nómadas llevando paz '
+                           'espiritual a los supervivientes, a lomos de una montura felina gigante '
+                           'llamada Nekaroo, por un continente luminoso y brillante. Detrás del '
+                           'color se esconde una idea oscura: una plaga llamada la Corrosión muta '
+                           'todo lo que toca en abominaciones grotescas, y ya ha llegado a su '
+                           'hogar. Para los fans de los RPG narrativos y de los juegos gratis '
+                           'online por igual, es un lanzamiento de fin de año fascinante: '
+                           'ambicioso, emotivo y hecho contra todo pronóstico.'),
+                          ('h2', 'Qué es Edge of Memories y dónde puedes jugarlo'),
+                          ('p',
+                           'Edge of Memories es un RPG de acción para un jugador en tercera '
+                           'persona desarrollado por Midgar Studio, un pequeño equipo de '
+                           'Montpellier, Francia, y publicado por Nacon. Está ambientado en '
+                           'Heryon, el mismo mundo que el anterior juego del estudio, Edge of '
+                           'Eternity, pero en un continente nuevo, con una heroína nueva y una '
+                           'historia nueva, así que los recién llegados no necesitan haber jugado '
+                           'al anterior. El lanzamiento cubrió PC a través de Steam y también '
+                           'PlayStation 5 y Xbox Series X|S, y los compradores de la edición '
+                           'Digital Deluxe en consola empezaron dos días antes, el 1 de '
+                           'diciembre.'),
+                          ('p',
+                           'El juego usa Unreal Engine 5, pero sus requisitos en PC se mantienen '
+                           'modestos: Windows 10 u 11, un Intel Core i7-8700K o un AMD Ryzen 5 '
+                           '1600X, 12 GB de RAM, una GTX 1060 de 6 GB, una RX 590 o una Arc A580, '
+                           'y 22 GB de almacenamiento. Esa accesibilidad importa en un mes '
+                           'abarrotado de lanzamientos gigantes. Como la entrada inmediata de los '
+                           'juegos de navegador, un juego que pide poco a tu equipo invita a más '
+                           'gente: la misma razón por la que nuestros {cat:arcade|juegos arcade} y '
+                           'otros juegos gratis online siguen encontrando jugadores nuevos en '
+                           'portátiles escolares, PC de oficina y teléfonos.'),
+                          ('h2', 'Avaris, la Corrosión y una heroína que susurra a las almas'),
+                          ('p',
+                           'La historia comienza con un continente ya perdido. La Corrosión ha '
+                           'devastado Astrya, mutando sus animales, plantas y personas, y ahora '
+                           'amenaza Avaris, una tierra colorida de tribus nómadas que han '
+                           'sobrevivido migrando sin cesar. Eline viaja de campamento en '
+                           'campamento como Susurradora de Almas, aliviando los espíritus de vivos '
+                           'y muertos, hasta que la plaga alcanza a la gente que protege y, según '
+                           'los relatos del lanzamiento, empieza también a apoderarse de su propio '
+                           'cuerpo. Ese giro personal convierte una misión de rescate en una '
+                           'carrera contra su propia transformación.'),
+                          ('p',
+                           'No viaja sola. Ysoris, su improbable mentor, regresa de Edge of '
+                           'Eternity, mientras que Kanta es el príncipe chamán de una tribu '
+                           'diezmada por la Corrosión. El Nekaroo, una gran montura felina, lleva '
+                           'a Eline por el país, desde las costas arenosas junto a la ciudad '
+                           'portuaria de Sarlah-Durah hasta las montañas nevadas de Kezal. Ese '
+                           'contraste es la firma del juego: un mundo nómada cálido y soleado de '
+                           'tiendas, puertos y fiestas, con una corrupción cristalina oscura '
+                           'avanzando por los bordes. Es el tipo de mundo que invita a ir despacio '
+                           'y explorar, como una escena de {game:escape-room-mysteries|Escape Room '
+                           'Mysteries} recompensa mirar cada rincón.'),
+                          ('h2', 'Combate en tiempo real, exploración y un equipo creativo famoso'),
+                          ('p',
+                           'Donde su predecesor apostaba por batallas por turnos, Edge of Memories '
+                           'lucha en tiempo real. Eline se enfrenta directamente a las criaturas '
+                           'corruptas, encadenando combos y habilidades mientras sus compañeros la '
+                           'apoyan, y la exploración alterna paisajes abiertos, asentamientos '
+                           'nómadas y zonas corruptas peligrosas. Una demo previa cubría el acto '
+                           'inicial, permitiendo probar el ritmo del combate y el viaje antes de '
+                           'comprar: un movimiento inteligente para un RPG de presupuesto medio '
+                           'lanzado a la sombra de los gigantes de diciembre.'),
+                          ('p',
+                           'Los créditos explican gran parte de la atención. La historia la '
+                           'escribió Sawako Natori, conocida por su trabajo en NieR Replicant, y '
+                           'la música es de Yasunori Mitsuda, el compositor de Chrono Trigger. '
+                           'Para un pequeño estudio francés, esa pareja muestra una intención '
+                           'clara: vender emoción y atmósfera tanto como mecánicas. Si te gusta '
+                           'esa mezcla de corazón y acción en sesiones más cortas, '
+                           '{game:monster-survivors|Monster Survivors} ofrece aquí en GoPlayNova '
+                           'un bucle de arena muy distinto pero igual de absorbente, gratis en tu '
+                           'navegador.'),
+                          ('h2', 'Ediciones y precios: Steam es la vía más barata'),
+                          ('p',
+                           'Los precios son gratamente claros, aunque difieren por plataforma. En '
+                           'Steam la edición estándar cuesta 34,99 $ en Estados Unidos, y la '
+                           'edición Deluxe 44,99 $; un descuento de lanzamiento del 10 por ciento '
+                           'duró hasta el 17 de diciembre. En PlayStation y Xbox la edición '
+                           'estándar es 39,99 $ y la Digital Deluxe 49,99 $. El contenido Deluxe '
+                           'incluye paquetes de trajes —también para el Nekaroo—, un libro de arte '
+                           'digital y la banda sonora oficial, y los compradores Deluxe en consola '
+                           'recibieron las 48 horas de acceso anticipado desde el 1 de diciembre.'),
+                          ('p',
+                           'Un aviso para los jugadores de suscripciones: según las comprobaciones '
+                           'de finales de diciembre, Edge of Memories no forma parte del catálogo '
+                           'de Xbox Game Pass, así que en consola habrá que comprarlo. Eso '
+                           'convierte el precio de Steam en el mejor valor para PC, mientras que '
+                           'las ediciones de consola convienen a quienes prefieren la pantalla del '
+                           'salón. En cualquier caso queda muy por debajo de los 70 $ habituales '
+                           'de muchos grandes lanzamientos de diciembre, acorde con su lugar de '
+                           'RPG narrativo concentrado y no de mundo abierto de cien horas.'),
+                          ('h2', 'Un lanzamiento retrasado y un estudio que lucha por sobrevivir'),
+                          ('p',
+                           'El camino hasta el lanzamiento no fue sencillo. Edge of Memories '
+                           'estaba previsto primero para el 5 de noviembre y luego se movió al 3 '
+                           'de diciembre, con Nacon apuntando a una ventana de diciembre más '
+                           'tranquila y a mejoras de calidad tomadas de las opiniones de la demo. '
+                           'Detrás de ese retraso hay una historia más dura: informaciones de 2026 '
+                           'contaban que un tribunal francés había ordenado la liquidación de '
+                           'Midgar Studio en julio tras no encontrar comprador. Que el juego '
+                           'saliera aun así completo, en tres plataformas y con su célebre '
+                           'guionista y compositor, lo convierte en una de las historias humanas '
+                           'del año en los videojuegos.'),
+                          ('p',
+                           'También subraya una tendencia más amplia que seguimos en nuestra '
+                           '{articles|sección de artículos}: los RPG para un jugador de tamaño '
+                           'medio y fuerte dirección artística se abren hueco entre los gigantes '
+                           'free-to-play y las franquicias superventas. Los jugadores siguen '
+                           'viniendo por un mundo claro, una heroína memorable y una historia que '
+                           'termina. Los juegos de navegador prueban el mismo apetito en el otro '
+                           'extremo de la escala: un objetivo claro, un bucle satisfactorio y '
+                           'ninguna barrera para empezar, ya sea una batalla de '
+                           '{game:territory-io-arena|Territory.io Arena} o un puzle tranquilo.'),
+                          ('h2', '¿Deberías jugar a Edge of Memories este invierno?'),
+                          ('p',
+                           'Si te encantan los RPG de acción de estilo anime, los mundos de '
+                           'fantasía nómada y las historias de mantener unida a una comunidad '
+                           'frente a una plaga que se extiende, Edge of Memories merece un lugar '
+                           'en tu lista de diciembre, sobre todo a su precio de Steam. Si '
+                           'prefieres probar primero el ambiente, el acto inicial de la demo y '
+                           'nuestros juegos gratis online aquí en GoPlayNova son dos formas sin '
+                           'riesgo de pasar una tarde. Avaris es hermoso, la Corrosión lo está '
+                           'devorando y el viaje de Eline ya está abierto en PS5, Xbox y PC.'),
+                          ('h2', 'Preguntas frecuentes sobre Edge of Memories'),
+                          ('p',
+                           '¿Cuándo salió Edge of Memories y en qué plataformas? Se lanzó el 3 de '
+                           'diciembre de 2026 para PlayStation 5, Xbox Series X|S y PC vía Steam, '
+                           'y los compradores Digital Deluxe en consola empezaron el 1 de '
+                           'diciembre. La fecha original del 5 de noviembre se movió por una '
+                           'ventana más tranquila y mejoras de calidad.'),
+                          ('p',
+                           '¿Cuánto cuesta Edge of Memories? En Estados Unidos, 34,99 $ en Steam y '
+                           '39,99 $ en PlayStation y Xbox para la edición estándar. Las ediciones '
+                           'Deluxe cuestan 44,99 $ en Steam y 49,99 $ en consola, añadiendo '
+                           'paquetes de trajes, un libro de arte digital y la banda sonora.'),
+                          ('p',
+                           '¿Necesito jugar antes a Edge of Eternity? No. Edge of Memories vuelve '
+                           'al mundo de Heryon pero sigue a una heroína nueva, Eline, en un '
+                           'continente nuevo, Avaris, con su propia historia sobre la plaga de la '
+                           'Corrosión y las tribus nómadas que amenaza.'),
+                          ('p',
+                           '¿Está Edge of Memories en Game Pass? No según las comprobaciones de '
+                           'finales de diciembre. Es un lanzamiento de pago en PC, PlayStation 5 y '
+                           'Xbox Series X|S, aunque sus precios quedan por debajo de la mayoría de '
+                           'grandes lanzamientos de diciembre y sus requisitos en PC son modestos, '
+                           'con 22 GB de almacenamiento.')]},
+          'pt': {'title': 'Edge of Memories já está disponível: o RPG de ação nómada contra uma '
+                          'praga que transforma a vida em monstros',
+                 'excerpt': 'Edge of Memories foi lançado a 3 de dezembro para PS5, Xbox Series '
+                            'X|S e PC. Eline, uma Sussurradora de Almas itinerante, atravessa o '
+                            'continente nómada de Avaris num felino gigante para travar a '
+                            'Corrosão, com argumentista de NieR e compositor de Chrono Trigger.',
+                 'seo_title': 'Edge of Memories: Avaris, a Corrosão e preços na PS5, Xbox e PC | '
+                              'GoPlayNova',
+                 'seo_desc': 'Edge of Memories foi lançado a 3 de dezembro de 2026 para PS5, Xbox '
+                             'Series X|S e PC desde 34,99 $ na Steam. História, combate em tempo '
+                             'real, montada Nekaroo, edições, adiamento e história do estúdio, '
+                             'mais jogos grátis online.',
+                 'body': [('p',
+                           'Edge of Memories está oficialmente disponível, e é um dos jogos em '
+                           'tendência mais singulares de dezembro. A Midgar Studio e a editora '
+                           'Nacon lançaram este RPG de ação em estilo anime a 3 de dezembro de '
+                           '2026 para PlayStation 5, Xbox Series X|S e PC, um mês depois da data '
+                           'original. Jogas como Eline, uma Sussurradora de Almas itinerante que '
+                           'viaja entre acampamentos nómadas levando paz espiritual aos '
+                           'sobreviventes, montada num felino gigante chamado Nekaroo, através de '
+                           'um continente luminoso e cintilante. Por trás das cores esconde-se uma '
+                           'ideia sombria: uma praga chamada Corrosão transforma tudo o que toca '
+                           'em abominações grotescas, e já chegou à sua terra. Para fãs de RPG '
+                           'narrativos e de jogos grátis online, é um lançamento de fim de ano '
+                           'fascinante: ambicioso, emotivo e feito contra todas as '
+                           'probabilidades.'),
+                          ('h2', 'O que é Edge of Memories e onde podes jogá-lo'),
+                          ('p',
+                           'Edge of Memories é um RPG de ação para um jogador na terceira pessoa, '
+                           'desenvolvido pela Midgar Studio, uma pequena equipa de Montpellier, '
+                           'França, e publicado pela Nacon. Passa-se em Heryon, o mesmo mundo do '
+                           'jogo anterior do estúdio, Edge of Eternity, mas num continente novo, '
+                           'com uma heroína nova e uma história nova, por isso quem chega agora '
+                           'não precisa de ter jogado o anterior. O lançamento abrangeu o PC '
+                           'através da Steam e também a PlayStation 5 e a Xbox Series X|S, com os '
+                           'compradores da edição Digital Deluxe nas consolas a começarem dois '
+                           'dias mais cedo, a 1 de dezembro.'),
+                          ('p',
+                           'O jogo usa o Unreal Engine 5, mas os requisitos no PC mantêm-se '
+                           'modestos: Windows 10 ou 11, um Intel Core i7-8700K ou um AMD Ryzen 5 '
+                           '1600X, 12 GB de RAM, uma GTX 1060 de 6 GB, uma RX 590 ou uma Arc A580, '
+                           'e 22 GB de armazenamento. Esta acessibilidade importa num mês cheio de '
+                           'lançamentos gigantes. Tal como a entrada imediata dos jogos de '
+                           'navegador, um jogo que pede pouco ao teu equipamento convida mais '
+                           'gente — a mesma razão pela qual os nossos {cat:arcade|jogos arcade} e '
+                           'outros jogos grátis online continuam a encontrar jogadores novos em '
+                           'portáteis da escola, PCs do escritório e telemóveis.'),
+                          ('h2', 'Avaris, a Corrosão e uma heroína que sussurra às almas'),
+                          ('p',
+                           'A história começa com um continente já perdido. A Corrosão devastou '
+                           'Astrya, transformando os seus animais, plantas e pessoas, e agora '
+                           'ameaça Avaris, uma terra colorida de tribos nómadas que sobreviveram '
+                           'migrando sem parar. Eline viaja de acampamento em acampamento como '
+                           'Sussurradora de Almas, aliviando os espíritos dos vivos e dos mortos, '
+                           'até a praga alcançar as pessoas que ela protege — e, segundo os '
+                           'relatos do lançamento, começar também a apoderar-se do seu próprio '
+                           'corpo. Esta reviravolta pessoal transforma uma missão de resgate numa '
+                           'corrida contra a sua própria transformação.'),
+                          ('p',
+                           'Ela não viaja sozinha. Ysoris, o seu mentor improvável, regressa de '
+                           'Edge of Eternity, enquanto Kanta é o príncipe xamã de uma tribo '
+                           'dizimada pela Corrosão. O Nekaroo, uma grande montada felina, leva '
+                           'Eline pelo país, das margens arenosas junto à cidade portuária de '
+                           'Sarlah-Durah às montanhas nevadas de Kezal. Este contraste é a '
+                           'assinatura do jogo: um mundo nómada quente e soalheiro de tendas, '
+                           'portos e festas, com uma corrupção cristalina sombria a avançar pelas '
+                           'margens. É o tipo de mundo que convida a abrandar e explorar, tal como '
+                           'uma cena de {game:escape-room-mysteries|Escape Room Mysteries} '
+                           'recompensa olhar para cada canto.'),
+                          ('h2', 'Combate em tempo real, exploração e uma equipa criativa famosa'),
+                          ('p',
+                           'Onde o antecessor apostava em batalhas por turnos, Edge of Memories '
+                           'luta em tempo real. Eline enfrenta diretamente as criaturas '
+                           'corrompidas, encadeando combos e habilidades enquanto os companheiros '
+                           'a apoiam, e a exploração alterna paisagens abertas, povoações nómadas '
+                           'e zonas corrompidas perigosas. Uma demo anterior ao lançamento cobria '
+                           'o ato inicial, permitindo testar o ritmo do combate e da viagem antes '
+                           'de comprar — uma jogada inteligente para um RPG de orçamento médio '
+                           'lançado à sombra dos gigantes de dezembro.'),
+                          ('p',
+                           'Os créditos explicam grande parte da atenção. A história foi escrita '
+                           'por Sawako Natori, conhecida pelo trabalho em NieR Replicant, e a '
+                           'música é de Yasunori Mitsuda, o compositor de Chrono Trigger. Para um '
+                           'pequeno estúdio francês, esta dupla mostra uma intenção clara: vender '
+                           'emoção e atmosfera tanto como mecânicas. Se gostas desta mistura de '
+                           'coração e ação em sessões mais curtas, {game:monster-survivors|Monster '
+                           'Survivors} oferece aqui no GoPlayNova um ciclo de arena muito '
+                           'diferente mas igualmente absorvente, grátis no teu navegador.'),
+                          ('h2', 'Edições e preços: a Steam é a via mais barata'),
+                          ('p',
+                           'Os preços são agradavelmente claros, embora difiram por plataforma. Na '
+                           'Steam, a edição standard custa 34,99 $ nos Estados Unidos, e a edição '
+                           'Deluxe 44,99 $; um desconto de lançamento de 10 por cento durou até 17 '
+                           'de dezembro. Na PlayStation e na Xbox, a edição standard é 39,99 $ e a '
+                           'Digital Deluxe 49,99 $. O conteúdo Deluxe inclui pacotes de fatos — '
+                           'também para o Nekaroo —, um livro de arte digital e a banda sonora '
+                           'oficial, e os compradores Deluxe nas consolas receberam as 48 horas de '
+                           'acesso antecipado desde 1 de dezembro.'),
+                          ('p',
+                           'Um aviso para jogadores de subscrições: segundo as verificações de '
+                           'finais de dezembro, Edge of Memories não faz parte do catálogo do Xbox '
+                           'Game Pass, por isso nas consolas será preciso comprá-lo. Isso faz do '
+                           'preço da Steam o melhor valor para PC, enquanto as edições de consola '
+                           'convêm a quem prefere o ecrã da sala. Em qualquer caso, fica muito '
+                           'abaixo dos habituais 70 $ de muitos grandes lançamentos de dezembro, '
+                           'de acordo com o seu lugar de RPG narrativo concentrado e não de mundo '
+                           'aberto de cem horas.'),
+                          ('h2', 'Um lançamento adiado e um estúdio a lutar para sobreviver'),
+                          ('p',
+                           'O caminho até ao lançamento não foi simples. Edge of Memories estava '
+                           'previsto primeiro para 5 de novembro e depois passou para 3 de '
+                           'dezembro, com a Nacon a apontar uma janela de dezembro mais calma e '
+                           'melhorias de qualidade vindas das opiniões da demo. Por trás deste '
+                           'adiamento há uma história mais dura: informações de 2026 contavam que '
+                           'um tribunal francês tinha ordenado a liquidação da Midgar Studio em '
+                           'julho, depois de não se encontrar comprador. Que o jogo tenha saído '
+                           'mesmo assim completo, em três plataformas e com a sua célebre '
+                           'argumentista e compositor, torna-o uma das histórias humanas do ano '
+                           'nos videojogos.'),
+                          ('p',
+                           'Também sublinha uma tendência mais ampla que acompanhamos na nossa '
+                           '{articles|secção de artigos}: RPG para um jogador de tamanho médio e '
+                           'forte direção artística abrem espaço entre os gigantes free-to-play e '
+                           'as franquias de sucesso. Os jogadores continuam a vir por um mundo '
+                           'claro, uma heroína memorável e uma história que termina. Os jogos de '
+                           'navegador provam o mesmo apetite no outro extremo da escala: um '
+                           'objetivo claro, um ciclo satisfatório e nenhuma barreira para começar, '
+                           'seja uma batalha de {game:territory-io-arena|Territory.io Arena} ou um '
+                           'puzzle tranquilo.'),
+                          ('h2', 'Deves jogar Edge of Memories neste inverno?'),
+                          ('p',
+                           'Se adoras RPG de ação em estilo anime, mundos de fantasia nómada e '
+                           'histórias de manter uma comunidade unida perante uma praga que se '
+                           'espalha, Edge of Memories merece um lugar na tua lista de dezembro, '
+                           'sobretudo ao preço da Steam. Se preferires provar primeiro o ambiente, '
+                           'o ato inicial da demo e os nossos jogos grátis online aqui no '
+                           'GoPlayNova são duas formas sem risco de passar uma noite. Avaris é '
+                           'belo, a Corrosão está a devorá-lo e a viagem de Eline já está aberta '
+                           'na PS5, na Xbox e no PC.'),
+                          ('h2', 'Perguntas frequentes sobre Edge of Memories'),
+                          ('p',
+                           'Quando saiu Edge of Memories e em que plataformas? Foi lançado a 3 de '
+                           'dezembro de 2026 para PlayStation 5, Xbox Series X|S e PC via Steam, '
+                           'com os compradores Digital Deluxe nas consolas a começarem a 1 de '
+                           'dezembro. A data original de 5 de novembro foi movida por uma janela '
+                           'mais calma e melhorias de qualidade.'),
+                          ('p',
+                           'Quanto custa Edge of Memories? Nos Estados Unidos, 34,99 $ na Steam e '
+                           '39,99 $ na PlayStation e na Xbox para a edição standard. As edições '
+                           'Deluxe custam 44,99 $ na Steam e 49,99 $ nas consolas, acrescentando '
+                           'pacotes de fatos, um livro de arte digital e a banda sonora.'),
+                          ('p',
+                           'Preciso de jogar Edge of Eternity primeiro? Não. Edge of Memories '
+                           'volta ao mundo de Heryon mas segue uma heroína nova, Eline, num '
+                           'continente novo, Avaris, com a sua própria história sobre a praga da '
+                           'Corrosão e as tribos nómadas que ela ameaça.'),
+                          ('p',
+                           'Edge of Memories está no Game Pass? Não, segundo as verificações de '
+                           'finais de dezembro. É um lançamento pago no PC, PlayStation 5 e Xbox '
+                           'Series X|S, embora os preços fiquem abaixo da maioria dos grandes '
+                           'lançamentos de dezembro e os requisitos no PC sejam modestos, com 22 '
+                           'GB de armazenamento.')]}}},
+ {'date': '2026-12-28',
  'slug': 'china-gaming-market-2026-record-371-billion-yuan-687-million-players',
  'hero': 'china-gaming-market-2026-shanghai-neon-art.webp',
  'hero_kind': 'generated',
