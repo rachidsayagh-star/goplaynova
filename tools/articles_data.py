@@ -17,6 +17,832 @@
 # Arabic copy is Fusha (owner order). No invented statistics or fake news.
 ARTICLES = [
 {'date': '2026-12-29',
+ 'slug': 'stage-tour-december-2026-plastic-instruments-comeback-95-songs',
+ 'hero': 'stage-tour-december-2026-living-room-band-game.webp',
+ 'hero_kind': 'generated',
+ 'inline': 'electric-guitarist-concert-stage-lights-photo.webp',
+ 'inline_kind': 'real',
+ 'inline_alt': {'en': 'A guitarist performing live on a concert stage under bright spotlights '
+                      'beside a microphone',
+                'ar': 'عازف غيتار يؤدي مباشرة على مسرح حفل تحت أضواء ساطعة بجانب ميكروفون',
+                'fr': 'Un guitariste en concert sur scène sous des projecteurs éclatants, près '
+                      'd’un micro',
+                'es': 'Un guitarrista actuando en directo en un escenario de concierto bajo focos '
+                      'brillantes junto a un micrófono',
+                'pt': 'Um guitarrista a atuar ao vivo num palco de concerto sob focos brilhantes '
+                      'junto a um microfone'},
+ 'related': ['beat-maker-studio',
+             'melody-ribbons-dance-studio',
+             'nova-party-cards',
+             'burger-empire'],
+ 'i18n': {'en': {'title': 'Stage Tour Brings the Plastic Band Back: 95 Songs and a Living-Room '
+                          'Comeback',
+                 'excerpt': 'Stage Tour launched on 10 December 2026 with 95 licensed songs, more '
+                            'than 180 unlockable guitars and support for old plastic instruments — '
+                            'the rhythm game revival fans waited a decade for.',
+                 'seo_title': 'Stage Tour December 2026: 95 Songs, Prices and Instruments | Free '
+                              'Online Games News',
+                 'seo_desc': 'Stage Tour is out now on PS5, Xbox Series, Switch 2 and PC with 95 '
+                             'licensed songs and legacy instrument support. Prices, modes and what '
+                             'it means for free online games fans.',
+                 'body': [('p',
+                           'The plastic band is back in the living room. Stage Tour, the new '
+                           'rhythm game from RedOctane Games, launched on 10 December 2026 on '
+                           'PlayStation 5, Xbox Series X|S, Nintendo Switch 2 and PC through Steam '
+                           'and the Epic Games Store, and it is one of December’s most '
+                           'talked-about trending games. For players who grew up strumming toy '
+                           'guitars — and for fans of free online games who love a quick musical '
+                           'challenge — this is the comeback the genre has been promising for '
+                           'years: a full band game that works with a normal controller, a '
+                           'keyboard, brand-new instruments or the dusty guitar still sitting in '
+                           'your closet.'),
+                          ('h2', 'What Stage Tour is and why it matters'),
+                          ('p',
+                           'RedOctane is a name with history. The original RedOctane helped create '
+                           'the plastic-instrument era, and the new studio brings together '
+                           'veterans of that team alongside former Neversoft and Harmonix '
+                           'developers — the people behind the biggest guitar and band games ever '
+                           'made. That pedigree matters because rhythm games live or die on feel: '
+                           'the timing window when a note hits, the way a chart follows a riff, '
+                           'the satisfaction of a perfect streak. Stage Tour is built around the '
+                           'classic five-fret note highway, but it refuses to lock anyone out. If '
+                           'you own no instruments at all, Arcade mode gives gamepads and gaming '
+                           'keyboards their own dedicated charts, so the game is playable the '
+                           'minute it downloads.'),
+                          ('p',
+                           'The launch package is generous. The digital game costs $39.99 in the '
+                           'United States, €39.99 in Europe and £34.99 in the United Kingdom, with '
+                           'physical editions for PS5, Xbox Series and Switch 2 planned for early '
+                           '2027. It also runs on Steam Deck and other handheld PCs such as the '
+                           'ASUS ROG Ally, which makes it a rare big-screen party game that '
+                           'travels well. Up to four players can form a band together, mixing '
+                           'guitars, drums, microphones, gamepads and keyboards in the same song — '
+                           'exactly the flexible, everyone-joins-in spirit that made the genre a '
+                           'household name.'),
+                          ('h2', '95 licensed songs across six decades'),
+                          ('p',
+                           'The headline number is the setlist: 95 officially licensed songs at '
+                           'launch, which RedOctane calls the biggest launch setlist in five-fret '
+                           'rhythm gaming history. The tracks span six decades, from classic rock '
+                           'to modern pop, and the confirmed names read like a festival poster — '
+                           'The Rolling Stones, Metallica, Radiohead, The Cure, Red Hot Chili '
+                           'Peppers, Mötley Crüe, Paramore and Olivia Rodrigo are all in, with '
+                           'blink-182, Slipknot, Muse, Megadeth and Dream Theater also on the '
+                           'list. That spread is smart design: a parent who knows the Stones and a '
+                           'teenager who knows Olivia Rodrigo can share the same couch, the same '
+                           'song and the same score chase.'),
+                          ('p',
+                           'More music is already promised. RedOctane plans to expand the setlist '
+                           'with downloadable songs through 2027, so the library should grow the '
+                           'way fans of the genre expect. Around the songs sits a deep collection '
+                           'layer: a multi-year partnership with Gibson puts more than 180 '
+                           'authentic guitars from Gibson, Epiphone and Kramer into the game as '
+                           'unlocks — described as the largest collection of real-world guitars '
+                           'ever featured in a music game — plus more than 50 bandmates with over '
+                           '150 unlockable combinations across the roster at launch. Collecting '
+                           'instruments and band members gives solo players a long-term goal '
+                           'between party nights.'),
+                          ('h2', 'Instruments: new, old or none at all'),
+                          ('p',
+                           'Hardware is where Stage Tour makes its boldest move. The official '
+                           'Kramer Guitar Controller, licensed by Gibson, sells for $109.99, or '
+                           '$129.99 bundled with the game. The Drum Kit costs $199.99, and the '
+                           'full Band Kit bundle with the game is $299.99, with wired and wireless '
+                           'USB microphones for singers. Those are serious prices, and the studio '
+                           'knows it — which is why legacy support is the real story. Compatible '
+                           'guitar controllers, drum kits and microphones from earlier generations '
+                           'work with the game, so the millions of plastic instruments already in '
+                           'homes are suddenly useful again instead of e-waste.'),
+                          ('p',
+                           'The instrument types themselves are thoughtfully renamed for a broader '
+                           'catalogue. Lead follows the melody line — usually guitar, sometimes '
+                           'keys, synths or horns — while Groove carries the backing part, usually '
+                           'bass. Drums use four pads and a kick pedal, with Pro Drums adding '
+                           'cymbals and an Expert+ difficulty charting every kick for specialists. '
+                           'Vocals cover the singing, and the two Arcade types, four-lane and '
+                           'five-lane, serve controllers and keyboards. Every launch song supports '
+                           'both Arcade modes at every difficulty, so nobody is a second-class '
+                           'band member just because they picked up a gamepad.'),
+                          ('h2', 'Modes for parties and solo players'),
+                          ('p',
+                           'The mode list balances the couch and the solo grind. Quickplay is the '
+                           'classic pick-a-song band session, Practice lets you drill the sections '
+                           'that keep breaking your streak, Judgements scores pure accuracy for '
+                           'competitive players, and Karaoke turns the microphone loose for '
+                           'parties that care more about singing than scoring. The surprise is '
+                           'Tour Mode, a single-player roguelite run built around a sequence of '
+                           'songs with stars, pedals and Stage Bosses — a structure borrowed from '
+                           'modern indie hits that gives one player a reason to keep coming back '
+                           'night after night, chasing a better run rather than a single perfect '
+                           'score.'),
+                          ('p',
+                           'That mix explains why Stage Tour feels like a trend, not just a '
+                           'release. December 2026 has been full of comebacks and revivals, from '
+                           'remakes to returning franchises, and players clearly reward games that '
+                           'respect their memories while fixing old frustrations. The old '
+                           'plastic-instrument era died partly on cost and clutter: expensive '
+                           'bundles, incompatible gear, living rooms full of drums. Stage Tour '
+                           'answers each complaint directly — a fair base price, controller play '
+                           'for everyone, legacy gear welcomed back, and a handheld-friendly PC '
+                           'version for small spaces. Whether it can rebuild the genre’s audience '
+                           'will take months to prove, but the design choices are exactly the ones '
+                           'lapsed fans asked for.'),
+                          ('h2', 'What it means for free online music games'),
+                          ('p',
+                           'You do not need a $300 band kit to enjoy the rhythm trend. Browser '
+                           'music games have quietly kept the genre alive for years, because a '
+                           'note highway, a beat and a score chase work beautifully with a '
+                           'keyboard, a mouse or a touchscreen. On GoPlayNova, '
+                           '{game:beat-maker-studio|Beat Maker Studio} lets you build your own '
+                           'loops with drums, bass, synth, piano, guitar and vocals, then take on '
+                           'recreate-the-beat challenges — the creative side of the same musical '
+                           'impulse. If dancing is more your tempo, '
+                           '{game:melody-ribbons-dance-studio|Melody Ribbons Dance Studio} turns '
+                           'rhythm into movement, and our {cat:arcade|arcade games} collection is '
+                           'full of quick score-chasing sessions that start in seconds.'),
+                          ('p',
+                           'That is the deeper lesson of the Stage Tour launch for the whole '
+                           'industry. Music games never really died; they split. Big licensed '
+                           'catalogues went to consoles, while instant, free, no-download play '
+                           'kept the beat going in browsers and on phones. A healthy genre needs '
+                           'both: the spectacle of a full band under stage lights, and the '
+                           'five-minute session you can open anywhere. Follow the trend with us in '
+                           'our {articles|articles section}, where we track the releases, records '
+                           'and revivals shaping gaming every week — and keep a free rhythm game '
+                           'one tap away while your bandmates tune up.'),
+                          ('h2', 'Frequently asked questions about Stage Tour'),
+                          ('p',
+                           'When did Stage Tour launch and on which platforms? It launched on 10 '
+                           'December 2026 on PlayStation 5, Xbox Series X|S, Nintendo Switch 2 and '
+                           'PC via Steam and the Epic Games Store. Physical console editions are '
+                           'planned for early 2027, and the PC version also supports Steam Deck '
+                           'and similar handheld PCs.'),
+                          ('p',
+                           'How much does Stage Tour cost? The digital game is $39.99 in the US, '
+                           '€39.99 in Europe and £34.99 in the UK. The Kramer Guitar Controller is '
+                           '$109.99 on its own or $129.99 bundled with the game, the Drum Kit is '
+                           '$199.99, and the Band Kit bundle with the game is $299.99. A standard '
+                           'controller or keyboard works at no extra cost through Arcade mode.'),
+                          ('p',
+                           'Can I use my old Guitar Hero or Rock Band instruments? Yes — Stage '
+                           'Tour supports compatible legacy guitar controllers, drum kits and '
+                           'microphones, which is one of its headline features. Compatibility '
+                           'depends on the specific model and platform, so check the official '
+                           'support list for your exact hardware before a party night.'),
+                          ('p',
+                           'How many songs are in Stage Tour? There are 95 officially licensed '
+                           'songs at launch spanning six decades, including tracks by The Rolling '
+                           'Stones, Metallica, Radiohead, The Cure, Paramore and Olivia Rodrigo. '
+                           'RedOctane plans additional downloadable songs during 2027, and the '
+                           'game also includes more than 180 unlockable Gibson, Epiphone and '
+                           'Kramer guitars.')]},
+          'ar': {'title': 'Stage Tour تعيد فرقة الآلات البلاستيكية: 95 أغنية وعودة إلى غرفة '
+                          'المعيشة',
+                 'excerpt': 'انطلقت Stage Tour في 10 ديسمبر 2026 مع 95 أغنية مرخصة وأكثر من 180 '
+                            'غيتارا قابلا للفتح ودعم للآلات البلاستيكية القديمة، في عودة انتظرها '
+                            'محبو ألعاب الإيقاع عقدا كاملا.',
+                 'seo_title': 'Stage Tour ديسمبر 2026: 95 أغنية والأسعار والآلات | أخبار ألعاب '
+                              'مجانية أونلاين',
+                 'seo_desc': 'Stage Tour متاحة الآن على PS5 وXbox Series وSwitch 2 والحاسوب مع 95 '
+                             'أغنية مرخصة ودعم الآلات القديمة. الأسعار والأوضاع وما يعنيه ذلك '
+                             'لمحبي ألعاب مجانية أونلاين.',
+                 'body': [('p',
+                           'عادت فرقة الآلات البلاستيكية إلى غرفة المعيشة. لعبة Stage Tour، لعبة '
+                           'الإيقاع الجديدة من RedOctane Games، انطلقت في 10 ديسمبر 2026 على '
+                           'PlayStation 5 وXbox Series X|S وNintendo Switch 2 والحاسوب عبر Steam '
+                           'وEpic Games Store، وهي من أكثر الألعاب الرائجة حديثا هذا الشهر. '
+                           'للاعبين الذين نشأوا وهم يعزفون على غيتارات لعب، ولمحبي ألعاب مجانية '
+                           'أونلاين الذين يعشقون تحديا موسيقيا سريعا، هذه هي العودة التي وعد بها '
+                           'هذا النوع منذ سنوات: لعبة فرقة كاملة تعمل بيد تحكم عادية أو لوحة '
+                           'مفاتيح أو آلات جديدة أو الغيتار القديم المركون في خزانتك.'),
+                          ('h2', 'ما هي Stage Tour ولماذا تهم؟'),
+                          ('p',
+                           'اسم RedOctane له تاريخ. الاستوديو الأصلي ساعد في صنع عصر الآلات '
+                           'البلاستيكية، والاستوديو الجديد يجمع قدامى ذلك الفريق إلى جانب مطورين '
+                           'سابقين من Neversoft وHarmonix، أي الأشخاص الذين صنعوا أكبر ألعاب '
+                           'الغيتار والفرق في التاريخ. هذه الخبرة مهمة لأن ألعاب الإيقاع تعيش أو '
+                           'تموت بالإحساس: لحظة وصول النغمة، وطريقة تتبع المخطط للعزف، ومتعة '
+                           'السلسلة المثالية. تقوم Stage Tour على طريق النغمات الكلاسيكي بخمسة '
+                           'أزرار، لكنها لا تقصي أحدا. إن لم تملك أي آلة، فوضع Arcade يمنح يد '
+                           'التحكم ولوحة المفاتيح مخططات خاصة بهما، فتصبح اللعبة قابلة للعب فور '
+                           'تنزيلها.'),
+                          ('p',
+                           'حزمة الإطلاق سخية. النسخة الرقمية بسعر 39.99 دولارا في الولايات '
+                           'المتحدة و39.99 يورو في أوروبا و34.99 جنيها في المملكة المتحدة، مع نسخ '
+                           'مادية لأجهزة PS5 وXbox Series وSwitch 2 مخططة لأوائل 2027. تعمل اللعبة '
+                           'أيضا على Steam Deck وأجهزة الحاسوب المحمولة مثل ASUS ROG Ally، ما '
+                           'يجعلها لعبة حفلات نادرة تنتقل معك بسهولة. يمكن لأربعة لاعبين تشكيل '
+                           'فرقة معا، بمزج الغيتارات والطبول والميكروفونات وأيدي التحكم ولوحات '
+                           'المفاتيح في الأغنية نفسها، وهي روح المشاركة الجماعية التي جعلت هذا '
+                           'النوع مشهورا في كل بيت.'),
+                          ('h2', '95 أغنية مرخصة عبر ستة عقود'),
+                          ('p',
+                           'الرقم الأبرز هو قائمة الأغاني: 95 أغنية مرخصة رسميا عند الإطلاق، تصفها '
+                           'RedOctane بأنها أكبر قائمة إطلاق في تاريخ ألعاب الإيقاع ذات الأزرار '
+                           'الخمسة. تمتد الأغاني عبر ستة عقود، من الروك الكلاسيكي إلى البوب '
+                           'الحديث، والأسماء المؤكدة تشبه ملصق مهرجان: The Rolling Stones '
+                           'وMetallica وRadiohead وThe Cure وRed Hot Chili Peppers وMötley Crüe '
+                           'وParamore وOlivia Rodrigo، إضافة إلى blink-182 وSlipknot وMuse '
+                           'وMegadeth وDream Theater. هذا التنوع تصميم ذكي: أب يعرف Rolling Stones '
+                           'ومراهق يعرف Olivia Rodrigo يمكنهما تقاسم الأريكة والأغنية ومطاردة '
+                           'النتيجة نفسها.'),
+                          ('p',
+                           'المزيد من الموسيقى موعود به سلفا. تخطط RedOctane لتوسيع القائمة بأغان '
+                           'قابلة للتنزيل خلال 2027، فينمو المحتوى كما يتوقع محبو هذا النوع. وحول '
+                           'الأغاني توجد طبقة جمع عميقة: شراكة لعدة سنوات مع Gibson تضع أكثر من '
+                           '180 غيتارا أصليا من Gibson وEpiphone وKramer داخل اللعبة كعناصر قابلة '
+                           'للفتح، توصف بأنها أكبر مجموعة غيتارات حقيقية ظهرت في لعبة موسيقية، '
+                           'إضافة إلى أكثر من 50 عضوا في الفرقة مع أكثر من 150 تركيبة قابلة للفتح '
+                           'عند الإطلاق. جمع الآلات والأعضاء يمنح اللاعب الفردي هدفا طويل المدى '
+                           'بين ليالي الحفلات.'),
+                          ('h2', 'الآلات: جديدة أو قديمة أو لا شيء'),
+                          ('p',
+                           'العتاد هو حيث تخطو Stage Tour أجرأ خطواتها. يد تحكم الغيتار الرسمية '
+                           'Kramer المرخصة من Gibson بسعر 109.99 دولارات، أو 129.99 دولارا مع '
+                           'اللعبة. طقم الطبول بسعر 199.99 دولارا، وحزمة الفرقة الكاملة مع اللعبة '
+                           'بسعر 299.99 دولارا، مع ميكروفونات USB سلكية ولاسلكية للمغنين. هذه '
+                           'أسعار جدية، والاستوديو يعرف ذلك، ولهذا فدعم الآلات القديمة هو الخبر '
+                           'الحقيقي. يدات تحكم الغيتار وأطقم الطبول والميكروفونات المتوافقة من '
+                           'الأجيال السابقة تعمل مع اللعبة، فتصبح ملايين الآلات البلاستيكية '
+                           'الموجودة في البيوت مفيدة من جديد بدل أن تكون نفايات إلكترونية.'),
+                          ('p',
+                           'أنواع الآلات نفسها أعيدت تسميتها بعناية لتناسب كتالوجا أوسع. Lead يتبع '
+                           'خط اللحن، عادة الغيتار وأحيانا المفاتيح أو السينث أو الأبواق، بينما '
+                           'Groove يحمل الجزء المساند، عادة الباس. الطبول بأربع وسادات ودواسة، مع '
+                           'Pro Drums التي تضيف الصنجات وصعوبة Expert+ التي ترسم كل ضربة دواسة '
+                           'للمختصين. الغناء للميكروفون، ونوعا Arcade بأربعة مسارات وخمسة يخدمان '
+                           'أيدي التحكم ولوحات المفاتيح. كل أغنية عند الإطلاق تدعم وضعي Arcade في '
+                           'كل الصعوبات، فلا يكون أحد عضوا من الدرجة الثانية لمجرد أنه أمسك يد '
+                           'تحكم.'),
+                          ('h2', 'أوضاع للحفلات وللاعبين المنفردين'),
+                          ('p',
+                           'قائمة الأوضاع توازن بين الأريكة واللعب الفردي. Quickplay هو جلسة '
+                           'الفرقة الكلاسيكية باختيار أغنية، وPractice يتيح التدرب على المقاطع '
+                           'التي تكسر سلسلتك، وJudgements يقيّم الدقة الخالصة للاعبين التنافسيين، '
+                           'وKaraoke يطلق الميكروفون لحفلات تهتم بالغناء أكثر من النقاط. المفاجأة '
+                           'هي Tour Mode، جولة فردية بأسلوب روغلايت مبنية على سلسلة أغان مع نجوم '
+                           'ودواسات وزعماء مسرح، وهي بنية مستعارة من نجاحات الألعاب المستقلة '
+                           'الحديثة تمنح اللاعب الواحد سببا للعودة ليلة بعد ليلة مطاردا جولة أفضل '
+                           'لا نتيجة مثالية واحدة.'),
+                          ('p',
+                           'هذا المزيج يفسر لماذا تبدو Stage Tour اتجاها لا مجرد إصدار. ديسمبر '
+                           '2026 كان مليئا بالعودات والإحياءات، من النسخ المحسنة إلى السلاسل '
+                           'الراجعة، واللاعبون يكافئون بوضوح الألعاب التي تحترم ذكرياتهم وتصلح '
+                           'إحباطات الماضي. عصر الآلات البلاستيكية القديم مات جزئيا بسبب الكلفة '
+                           'والفوضى: حزم غالية وعتاد غير متوافق وغرف مليئة بالطبول. Stage Tour '
+                           'تجيب عن كل شكوى مباشرة: سعر أساسي عادل، ولعب بيد التحكم للجميع، وترحيب '
+                           'بالعتاد القديم، ونسخة حاسوب صديقة للأجهزة المحمولة والمساحات الصغيرة. '
+                           'إثبات قدرتها على إعادة بناء جمهور هذا النوع سيحتاج أشهرا، لكن خيارات '
+                           'التصميم هي بالضبط ما طلبه المعجبون القدامى.'),
+                          ('h2', 'ماذا يعني ذلك لألعاب الموسيقى المجانية أونلاين؟'),
+                          ('p',
+                           'لا تحتاج حزمة فرقة بثلاثمئة دولار للاستمتاع باتجاه الإيقاع. ألعاب '
+                           'الموسيقى في المتصفح أبقت هذا النوع حيا بهدوء لسنوات، لأن طريق النغمات '
+                           'والإيقاع ومطاردة النتيجة تعمل بشكل رائع بلوحة مفاتيح أو فأرة أو شاشة '
+                           'لمس. على GoPlayNova، تتيح لك {game:beat-maker-studio|Beat Maker '
+                           'Studio} بناء حلقاتك الخاصة بالطبول والباس والسينث والبيانو والغيتار '
+                           'والغناء، ثم خوض تحديات إعادة صنع الإيقاع، وهي الجانب الإبداعي من '
+                           'الدافع الموسيقي نفسه. وإن كان الرقص أقرب إلى إيقاعك، '
+                           'فـ{game:melody-ribbons-dance-studio|Melody Ribbons Dance Studio} تحول '
+                           'الإيقاع إلى حركة، ومجموعة {cat:arcade|ألعاب الأركيد} مليئة بجلسات '
+                           'مطاردة نتيجة سريعة تبدأ في ثوان.'),
+                          ('p',
+                           'هذا هو الدرس الأعمق من إطلاق Stage Tour للصناعة كلها. ألعاب الموسيقى '
+                           'لم تمت حقا، بل انقسمت. الكتالوجات المرخصة الكبيرة ذهبت إلى الأجهزة '
+                           'المنزلية، بينما أبقى اللعب الفوري المجاني بلا تنزيل الإيقاع مستمرا في '
+                           'المتصفحات والهواتف. النوع الصحي يحتاج الاثنين: مشهد فرقة كاملة تحت '
+                           'أضواء المسرح، وجلسة الخمس دقائق التي تفتحها في أي مكان. تابع الاتجاه '
+                           'معنا في {articles|قسم المقالات} حيث نرصد الإصدارات والأرقام والعودات '
+                           'التي تشكل عالم الألعاب كل أسبوع، وأبق لعبة إيقاع مجانية على بعد نقرة '
+                           'بينما يضبط أعضاء فرقتك أوتارهم.'),
+                          ('h2', 'أسئلة شائعة عن Stage Tour'),
+                          ('p',
+                           'متى انطلقت Stage Tour وعلى أي منصات؟ انطلقت في 10 ديسمبر 2026 على '
+                           'PlayStation 5 وXbox Series X|S وNintendo Switch 2 والحاسوب عبر Steam '
+                           'وEpic Games Store. النسخ المادية مخططة لأوائل 2027، ونسخة الحاسوب تدعم '
+                           'أيضا Steam Deck وأجهزة محمولة مشابهة.'),
+                          ('p',
+                           'كم تكلف Stage Tour؟ النسخة الرقمية بسعر 39.99 دولارا في الولايات '
+                           'المتحدة و39.99 يورو في أوروبا و34.99 جنيها في المملكة المتحدة. يد تحكم '
+                           'غيتار Kramer بسعر 109.99 دولارات وحدها أو 129.99 دولارا مع اللعبة، '
+                           'وطقم الطبول 199.99 دولارا، وحزمة الفرقة مع اللعبة 299.99 دولارا. يد '
+                           'تحكم عادية أو لوحة مفاتيح تعمل دون كلفة إضافية عبر وضع Arcade.'),
+                          ('p',
+                           'هل يمكنني استعمال آلات Guitar Hero أو Rock Band القديمة؟ نعم، Stage '
+                           'Tour تدعم يدات تحكم الغيتار وأطقم الطبول والميكروفونات القديمة '
+                           'المتوافقة، وهي من أبرز مزاياها. التوافق يعتمد على الطراز والمنصة، '
+                           'فتحقق من قائمة الدعم الرسمية لعتادك بالضبط قبل ليلة الحفلة.'),
+                          ('p',
+                           'كم أغنية في Stage Tour؟ توجد 95 أغنية مرخصة رسميا عند الإطلاق تمتد عبر '
+                           'ستة عقود، منها أغان لـThe Rolling Stones وMetallica وRadiohead وThe '
+                           'Cure وParamore وOlivia Rodrigo. تخطط RedOctane لأغان إضافية قابلة '
+                           'للتنزيل خلال 2027، وتضم اللعبة أيضا أكثر من 180 غيتارا قابلا للفتح من '
+                           'Gibson وEpiphone وKramer.')]},
+          'fr': {'title': 'Stage Tour fait revenir le groupe en plastique : 95 chansons et un '
+                          'retour au salon',
+                 'excerpt': 'Stage Tour est sorti le 10 décembre 2026 avec 95 chansons sous '
+                            'licence, plus de 180 guitares à débloquer et la prise en charge des '
+                            'anciens instruments en plastique.',
+                 'seo_title': 'Stage Tour décembre 2026 : 95 chansons, prix et instruments | Jeux '
+                              'en ligne gratuits',
+                 'seo_desc': 'Stage Tour est disponible sur PS5, Xbox Series, Switch 2 et PC avec '
+                             '95 chansons sous licence et les anciens instruments. Prix, modes et '
+                             'ce que cela change pour les jeux en ligne gratuits.',
+                 'body': [('p',
+                           'Le groupe en plastique est de retour dans le salon. Stage Tour, le '
+                           'nouveau jeu de rythme de RedOctane Games, est sorti le 10 décembre '
+                           '2026 sur PlayStation 5, Xbox Series X|S, Nintendo Switch 2 et PC via '
+                           'Steam et l’Epic Games Store, et c’est l’un des jeux tendance de '
+                           'décembre. Pour les joueurs qui ont grandi avec des guitares-jouets — '
+                           'et pour les fans de jeux en ligne gratuits qui aiment un défi musical '
+                           'rapide — c’est le retour que le genre promet depuis des années : un '
+                           'vrai jeu de groupe qui fonctionne avec une manette normale, un '
+                           'clavier, des instruments neufs ou la vieille guitare qui dort dans '
+                           'votre placard.'),
+                          ('h2', 'Ce qu’est Stage Tour et pourquoi il compte'),
+                          ('p',
+                           'RedOctane est un nom chargé d’histoire. Le studio d’origine a '
+                           'contribué à créer l’ère des instruments en plastique, et le nouveau '
+                           'studio réunit des vétérans de cette équipe ainsi que d’anciens '
+                           'développeurs de Neversoft et Harmonix — les gens derrière les plus '
+                           'grands jeux de guitare et de groupe jamais créés. Ce pedigree compte, '
+                           'car les jeux de rythme vivent ou meurent sur la sensation : la fenêtre '
+                           'de timing d’une note, la façon dont une partition suit un riff, la '
+                           'satisfaction d’une série parfaite. Stage Tour repose sur la classique '
+                           'autoroute de notes à cinq frettes, mais n’exclut personne. Sans aucun '
+                           'instrument, le mode Arcade donne aux manettes et aux claviers de jeu '
+                           'leurs propres partitions, et le jeu est jouable dès la fin du '
+                           'téléchargement.'),
+                          ('p',
+                           'Le contenu de lancement est généreux. Le jeu numérique coûte 39,99 $ '
+                           'aux États-Unis, 39,99 € en Europe et 34,99 £ au Royaume-Uni, avec des '
+                           'éditions physiques PS5, Xbox Series et Switch 2 prévues début 2027. Il '
+                           'tourne aussi sur Steam Deck et d’autres PC portables comme l’ASUS ROG '
+                           'Ally, ce qui en fait un rare jeu de fête grand écran qui voyage bien. '
+                           'Jusqu’à quatre joueurs peuvent former un groupe, en mélangeant '
+                           'guitares, batterie, micros, manettes et claviers dans la même chanson '
+                           '— exactement l’esprit « tout le monde participe » qui a fait du genre '
+                           'un phénomène de salon.'),
+                          ('h2', '95 chansons sous licence sur six décennies'),
+                          ('p',
+                           'Le chiffre vedette, c’est la setlist : 95 chansons officiellement sous '
+                           'licence au lancement, ce que RedOctane présente comme la plus grande '
+                           'setlist de lancement de l’histoire du rythme à cinq frettes. Les '
+                           'titres couvrent six décennies, du rock classique à la pop moderne, et '
+                           'les noms confirmés ressemblent à une affiche de festival : The Rolling '
+                           'Stones, Metallica, Radiohead, The Cure, Red Hot Chili Peppers, Mötley '
+                           'Crüe, Paramore et Olivia Rodrigo sont là, avec aussi blink-182, '
+                           'Slipknot, Muse, Megadeth et Dream Theater. Cet éventail est malin : un '
+                           'parent qui connaît les Stones et un adolescent qui connaît Olivia '
+                           'Rodrigo peuvent partager le même canapé, la même chanson et la même '
+                           'course au score.'),
+                          ('p',
+                           'D’autres musiques sont déjà promises. RedOctane prévoit d’élargir la '
+                           'setlist avec des chansons téléchargeables en 2027, comme les fans du '
+                           'genre l’attendent. Autour des chansons, une couche de collection '
+                           'profonde : un partenariat pluriannuel avec Gibson place plus de 180 '
+                           'guitares authentiques Gibson, Epiphone et Kramer dans le jeu à '
+                           'débloquer — présentée comme la plus grande collection de vraies '
+                           'guitares jamais vue dans un jeu musical — plus plus de 50 membres de '
+                           'groupe et plus de 150 combinaisons à débloquer au lancement. '
+                           'Collectionner instruments et musiciens donne aux joueurs solo un '
+                           'objectif de long terme entre les soirées.'),
+                          ('h2', 'Instruments : neufs, anciens ou aucun'),
+                          ('p',
+                           'Le matériel est le pari le plus audacieux de Stage Tour. Le contrôleur '
+                           'guitare Kramer officiel, sous licence Gibson, coûte 109,99 $, ou '
+                           '129,99 $ avec le jeu. La batterie coûte 199,99 $, et le pack Band Kit '
+                           'complet avec le jeu est à 299,99 $, avec des micros USB filaires et '
+                           'sans fil pour les chanteurs. Ce sont des prix sérieux, et le studio le '
+                           'sait — c’est pourquoi la compatibilité avec l’ancien matériel est la '
+                           'vraie nouvelle. Les guitares, batteries et micros compatibles des '
+                           'générations précédentes fonctionnent avec le jeu : les millions '
+                           'd’instruments en plastique déjà dans les foyers redeviennent utiles au '
+                           'lieu de finir en déchets électroniques.'),
+                          ('p',
+                           'Les types d’instruments eux-mêmes sont renommés avec soin pour un '
+                           'catalogue plus large. Lead suit la ligne mélodique — guitare le plus '
+                           'souvent, parfois claviers, synthés ou cuivres — tandis que Groove '
+                           'porte la partie d’accompagnement, généralement la basse. La batterie '
+                           'utilise quatre pads et une pédale de grosse caisse, avec Pro Drums qui '
+                           'ajoute les cymbales et une difficulté Expert+ qui note chaque coup de '
+                           'pédale pour les spécialistes. Le chant couvre le micro, et les deux '
+                           'types Arcade, quatre et cinq voies, servent manettes et claviers. '
+                           'Chaque chanson de lancement prend en charge les deux modes Arcade à '
+                           'toutes les difficultés : personne n’est un membre de seconde classe '
+                           'parce qu’il a pris une manette.'),
+                          ('h2', 'Des modes pour les fêtes et les joueurs solo'),
+                          ('p',
+                           'La liste des modes équilibre canapé et grind solo. Quickplay est la '
+                           'session de groupe classique où l’on choisit une chanson, Practice '
+                           'permet de travailler les passages qui brisent votre série, Judgements '
+                           'note la précision pure pour les compétiteurs, et Karaoke lâche le '
+                           'micro pour les soirées qui préfèrent chanter que scorer. La surprise, '
+                           'c’est le Tour Mode, une course solo roguelite construite sur une suite '
+                           'de chansons avec étoiles, pédales et boss de scène — une structure '
+                           'empruntée aux succès indépendants modernes qui donne à un joueur seul '
+                           'une raison de revenir soir après soir, en quête d’une meilleure course '
+                           'plutôt que d’un seul score parfait.'),
+                          ('p',
+                           'Ce mélange explique pourquoi Stage Tour ressemble à une tendance, pas '
+                           'seulement à une sortie. Décembre 2026 a été plein de retours et de '
+                           'renaissances, des remakes aux franchises qui reviennent, et les '
+                           'joueurs récompensent clairement les jeux qui respectent leurs '
+                           'souvenirs tout en corrigeant les anciennes frustrations. L’ère des '
+                           'instruments en plastique est morte en partie à cause du coût et de '
+                           'l’encombrement : packs chers, matériel incompatible, salons pleins de '
+                           'batteries. Stage Tour répond à chaque plainte directement — prix de '
+                           'base juste, jeu à la manette pour tous, ancien matériel bienvenu, '
+                           'version PC adaptée aux portables et aux petits espaces. Reconstruire '
+                           'le public du genre prendra des mois à prouver, mais les choix de '
+                           'design sont exactement ceux que les fans déçus demandaient.'),
+                          ('h2', 'Ce que cela signifie pour les jeux de musique gratuits en ligne'),
+                          ('p',
+                           'Pas besoin d’un pack à 300 $ pour profiter de la tendance rythme. Les '
+                           'jeux de musique sur navigateur ont discrètement maintenu le genre en '
+                           'vie pendant des années, car une autoroute de notes, un beat et une '
+                           'course au score fonctionnent à merveille au clavier, à la souris ou au '
+                           'tactile. Sur GoPlayNova, {game:beat-maker-studio|Beat Maker Studio} '
+                           'vous laisse construire vos propres boucles avec batterie, basse, '
+                           'synthé, piano, guitare et voix, puis relever des défis de reproduction '
+                           'de rythmes — le côté créatif de la même envie musicale. Si la danse '
+                           'est plus votre tempo, {game:melody-ribbons-dance-studio|Melody Ribbons '
+                           'Dance Studio} transforme le rythme en mouvement, et notre collection '
+                           'de {cat:arcade|jeux d’arcade} regorge de sessions rapides qui '
+                           'démarrent en quelques secondes.'),
+                          ('p',
+                           'C’est la leçon profonde du lancement de Stage Tour pour toute '
+                           'l’industrie. Les jeux de musique ne sont jamais vraiment morts ; ils '
+                           'se sont séparés. Les grands catalogues sous licence sont allés sur '
+                           'consoles, tandis que le jeu instantané, gratuit et sans téléchargement '
+                           'a gardé le beat dans les navigateurs et sur les téléphones. Un genre '
+                           'en bonne santé a besoin des deux : le spectacle d’un groupe complet '
+                           'sous les projecteurs, et la session de cinq minutes que l’on ouvre '
+                           'n’importe où. Suivez la tendance avec nous dans notre '
+                           '{articles|section articles}, où nous suivons chaque semaine les '
+                           'sorties, records et retours qui façonnent le jeu vidéo — et gardez un '
+                           'jeu de rythme gratuit à un toucher pendant que vos musiciens '
+                           's’accordent.'),
+                          ('h2', 'Questions fréquentes sur Stage Tour'),
+                          ('p',
+                           'Quand Stage Tour est-il sorti et sur quelles plateformes ? Le 10 '
+                           'décembre 2026 sur PlayStation 5, Xbox Series X|S, Nintendo Switch 2 et '
+                           'PC via Steam et l’Epic Games Store. Les éditions physiques console '
+                           'sont prévues début 2027, et la version PC prend aussi en charge Steam '
+                           'Deck et les PC portables similaires.'),
+                          ('p',
+                           'Combien coûte Stage Tour ? Le jeu numérique est à 39,99 $ aux '
+                           'États-Unis, 39,99 € en Europe et 34,99 £ au Royaume-Uni. Le contrôleur '
+                           'guitare Kramer coûte 109,99 $ seul ou 129,99 $ avec le jeu, la '
+                           'batterie 199,99 $, et le pack Band Kit avec le jeu 299,99 $. Une '
+                           'manette standard ou un clavier fonctionne sans coût supplémentaire via '
+                           'le mode Arcade.'),
+                          ('p',
+                           'Puis-je utiliser mes anciens instruments Guitar Hero ou Rock Band ? '
+                           'Oui — Stage Tour prend en charge les guitares, batteries et micros '
+                           'anciens compatibles, l’une de ses fonctions phares. La compatibilité '
+                           'dépend du modèle exact et de la plateforme, vérifiez donc la liste '
+                           'officielle pour votre matériel avant la soirée.'),
+                          ('p',
+                           'Combien de chansons contient Stage Tour ? Il y a 95 chansons '
+                           'officiellement sous licence au lancement, sur six décennies, dont des '
+                           'titres des Rolling Stones, Metallica, Radiohead, The Cure, Paramore et '
+                           'Olivia Rodrigo. RedOctane prévoit des chansons téléchargeables '
+                           'supplémentaires en 2027, et le jeu inclut aussi plus de 180 guitares '
+                           'Gibson, Epiphone et Kramer à débloquer.')]},
+          'es': {'title': 'Stage Tour trae de vuelta la banda de plástico: 95 canciones y un '
+                          'regreso al salón',
+                 'excerpt': 'Stage Tour se lanzó el 10 de diciembre de 2026 con 95 canciones con '
+                            'licencia, más de 180 guitarras desbloqueables y compatibilidad con '
+                            'los viejos instrumentos de plástico.',
+                 'seo_title': 'Stage Tour diciembre 2026: 95 canciones, precios e instrumentos | '
+                              'Juegos gratis online',
+                 'seo_desc': 'Stage Tour ya está en PS5, Xbox Series, Switch 2 y PC con 95 '
+                             'canciones con licencia e instrumentos antiguos. Precios, modos y qué '
+                             'significa para los juegos gratis online.',
+                 'body': [('p',
+                           'La banda de plástico ha vuelto al salón. Stage Tour, el nuevo juego de '
+                           'ritmo de RedOctane Games, se lanzó el 10 de diciembre de 2026 en '
+                           'PlayStation 5, Xbox Series X|S, Nintendo Switch 2 y PC a través de '
+                           'Steam y Epic Games Store, y es uno de los juegos de tendencia de '
+                           'diciembre. Para quienes crecieron rasgueando guitarras de juguete — y '
+                           'para los fans de los juegos gratis online que adoran un reto musical '
+                           'rápido — es el regreso que el género llevaba años prometiendo: un '
+                           'juego de banda completo que funciona con un mando normal, un teclado, '
+                           'instrumentos nuevos o la guitarra polvorienta que sigue en tu '
+                           'armario.'),
+                          ('h2', 'Qué es Stage Tour y por qué importa'),
+                          ('p',
+                           'RedOctane es un nombre con historia. El estudio original ayudó a crear '
+                           'la era de los instrumentos de plástico, y el nuevo estudio reúne a '
+                           'veteranos de aquel equipo junto a antiguos desarrolladores de '
+                           'Neversoft y Harmonix, la gente detrás de los mayores juegos de '
+                           'guitarra y banda jamás creados. Ese pedigrí importa porque los juegos '
+                           'de ritmo viven o mueren por la sensación: la ventana de tiempo al '
+                           'golpear una nota, cómo una partitura sigue un riff, la satisfacción de '
+                           'una racha perfecta. Stage Tour se basa en la clásica autopista de '
+                           'notas de cinco trastes, pero no deja fuera a nadie. Sin instrumentos, '
+                           'el modo Arcade da a mandos y teclados gaming sus propias partituras, '
+                           'así que el juego se puede jugar en cuanto termina de descargarse.'),
+                          ('p',
+                           'El paquete de lanzamiento es generoso. El juego digital cuesta 39,99 $ '
+                           'en Estados Unidos, 39,99 € en Europa y 34,99 £ en Reino Unido, con '
+                           'ediciones físicas para PS5, Xbox Series y Switch 2 previstas para '
+                           'principios de 2027. También funciona en Steam Deck y otros PC '
+                           'portátiles como ASUS ROG Ally, lo que lo convierte en un raro juego de '
+                           'fiesta de pantalla grande que viaja bien. Hasta cuatro jugadores '
+                           'pueden formar una banda mezclando guitarras, batería, micrófonos, '
+                           'mandos y teclados en la misma canción: exactamente el espíritu de que '
+                           'todos se sumen que hizo famoso al género en cada casa.'),
+                          ('h2', '95 canciones con licencia en seis décadas'),
+                          ('p',
+                           'La cifra estrella es el repertorio: 95 canciones con licencia oficial '
+                           'en el lanzamiento, lo que RedOctane llama el mayor repertorio de '
+                           'lanzamiento en la historia del ritmo de cinco trastes. Los temas '
+                           'abarcan seis décadas, del rock clásico al pop moderno, y los nombres '
+                           'confirmados parecen un cartel de festival: The Rolling Stones, '
+                           'Metallica, Radiohead, The Cure, Red Hot Chili Peppers, Mötley Crüe, '
+                           'Paramore y Olivia Rodrigo están dentro, junto a blink-182, Slipknot, '
+                           'Muse, Megadeth y Dream Theater. Esa amplitud es diseño inteligente: un '
+                           'padre que conoce a los Stones y un adolescente que conoce a Olivia '
+                           'Rodrigo pueden compartir sofá, canción y persecución de puntuación.'),
+                          ('p',
+                           'Ya se ha prometido más música. RedOctane planea ampliar el repertorio '
+                           'con canciones descargables durante 2027, como esperan los fans del '
+                           'género. Alrededor de las canciones hay una capa de colección profunda: '
+                           'una alianza de varios años con Gibson pone más de 180 guitarras '
+                           'auténticas de Gibson, Epiphone y Kramer en el juego como '
+                           'desbloqueables — descrita como la mayor colección de guitarras reales '
+                           'en un juego musical — además de más de 50 miembros de banda con más de '
+                           '150 combinaciones desbloqueables en el lanzamiento. Coleccionar '
+                           'instrumentos y músicos da a los jugadores en solitario un objetivo a '
+                           'largo plazo entre fiesta y fiesta.'),
+                          ('h2', 'Instrumentos: nuevos, viejos o ninguno'),
+                          ('p',
+                           'El hardware es donde Stage Tour da su paso más atrevido. El '
+                           'controlador guitarra Kramer oficial, con licencia de Gibson, cuesta '
+                           '109,99 $, o 129,99 $ junto al juego. La batería cuesta 199,99 $, y el '
+                           'paquete Band Kit completo con el juego sale por 299,99 $, con '
+                           'micrófonos USB con cable e inalámbricos para cantar. Son precios '
+                           'serios, y el estudio lo sabe: por eso la compatibilidad con hardware '
+                           'antiguo es la verdadera noticia. Las guitarras, baterías y micrófonos '
+                           'compatibles de generaciones anteriores funcionan con el juego, así que '
+                           'los millones de instrumentos de plástico que ya hay en los hogares '
+                           'vuelven a ser útiles en vez de basura electrónica.'),
+                          ('p',
+                           'Los tipos de instrumento se han renombrado con cuidado para un '
+                           'catálogo más amplio. Lead sigue la línea melódica — normalmente '
+                           'guitarra, a veces teclas, sintetizadores o metales — mientras Groove '
+                           'lleva la parte de acompañamiento, normalmente el bajo. La batería usa '
+                           'cuatro pads y un pedal de bombo, con Pro Drums añadiendo platillos y '
+                           'una dificultad Expert+ que marca cada golpe de pedal para '
+                           'especialistas. La voz cubre el canto, y los dos tipos Arcade, de '
+                           'cuatro y cinco carriles, sirven a mandos y teclados. Cada canción de '
+                           'lanzamiento admite ambos modos Arcade en todas las dificultades, así '
+                           'que nadie es músico de segunda por coger un mando.'),
+                          ('h2', 'Modos para fiestas y jugadores en solitario'),
+                          ('p',
+                           'La lista de modos equilibra el sofá y el juego en solitario. Quickplay '
+                           'es la sesión clásica de banda eligiendo canción, Practice permite '
+                           'entrenar los pasajes que rompen tu racha, Judgements puntúa la '
+                           'precisión pura para competitivos, y Karaoke suelta el micrófono para '
+                           'fiestas que prefieren cantar a puntuar. La sorpresa es Tour Mode, una '
+                           'ruta en solitario estilo roguelite construida sobre una secuencia de '
+                           'canciones con estrellas, pedales y jefes de escenario: una estructura '
+                           'tomada de los éxitos indie modernos que da a un solo jugador motivos '
+                           'para volver noche tras noche buscando una mejor ruta, no una única '
+                           'puntuación perfecta.'),
+                          ('p',
+                           'Esa mezcla explica por qué Stage Tour parece una tendencia y no solo '
+                           'un lanzamiento. Diciembre de 2026 ha estado lleno de regresos y '
+                           'renacimientos, de remakes a sagas que vuelven, y los jugadores '
+                           'recompensan claramente los juegos que respetan sus recuerdos y '
+                           'corrigen viejas frustraciones. La era de los instrumentos de plástico '
+                           'murió en parte por el coste y el desorden: paquetes caros, hardware '
+                           'incompatible, salones llenos de baterías. Stage Tour responde a cada '
+                           'queja directamente: precio base justo, juego con mando para todos, '
+                           'hardware antiguo bienvenido y versión de PC amiga de portátiles y '
+                           'espacios pequeños. Reconstruir el público del género llevará meses de '
+                           'prueba, pero las decisiones de diseño son justo las que pedían los '
+                           'fans desencantados.'),
+                          ('h2', 'Qué significa para los juegos de música gratis online'),
+                          ('p',
+                           'No necesitas un paquete de 300 $ para disfrutar la tendencia del '
+                           'ritmo. Los juegos de música en el navegador han mantenido vivo el '
+                           'género en silencio durante años, porque una autopista de notas, un '
+                           'beat y una persecución de puntuación funcionan de maravilla con '
+                           'teclado, ratón o pantalla táctil. En GoPlayNova, '
+                           '{game:beat-maker-studio|Beat Maker Studio} te deja crear tus propios '
+                           'bucles con batería, bajo, sintetizador, piano, guitarra y voces, y '
+                           'luego afrontar retos de recrear el ritmo: el lado creativo del mismo '
+                           'impulso musical. Si bailar es más tu tempo, '
+                           '{game:melody-ribbons-dance-studio|Melody Ribbons Dance Studio} '
+                           'convierte el ritmo en movimiento, y nuestra colección de '
+                           '{cat:arcade|juegos arcade} está llena de sesiones rápidas que empiezan '
+                           'en segundos.'),
+                          ('p',
+                           'Esa es la lección profunda del lanzamiento de Stage Tour para toda la '
+                           'industria. Los juegos de música nunca murieron de verdad; se '
+                           'dividieron. Los grandes catálogos con licencia fueron a las consolas, '
+                           'mientras el juego instantáneo, gratis y sin descargas mantuvo el beat '
+                           'en navegadores y teléfonos. Un género sano necesita ambas cosas: el '
+                           'espectáculo de una banda completa bajo los focos y la sesión de cinco '
+                           'minutos que abres en cualquier parte. Sigue la tendencia con nosotros '
+                           'en nuestra {articles|sección de artículos}, donde seguimos cada semana '
+                           'los lanzamientos, récords y regresos que dan forma al videojuego, y '
+                           'mantén un juego de ritmo gratis a un toque mientras tus compañeros '
+                           'afinan.'),
+                          ('h2', 'Preguntas frecuentes sobre Stage Tour'),
+                          ('p',
+                           '¿Cuándo se lanzó Stage Tour y en qué plataformas? El 10 de diciembre '
+                           'de 2026 en PlayStation 5, Xbox Series X|S, Nintendo Switch 2 y PC vía '
+                           'Steam y Epic Games Store. Las ediciones físicas de consola están '
+                           'previstas para principios de 2027, y la versión de PC también admite '
+                           'Steam Deck y PC portátiles similares.'),
+                          ('p',
+                           '¿Cuánto cuesta Stage Tour? El juego digital cuesta 39,99 $ en EE. UU., '
+                           '39,99 € en Europa y 34,99 £ en Reino Unido. El controlador guitarra '
+                           'Kramer cuesta 109,99 $ solo o 129,99 $ con el juego, la batería 199,99 '
+                           '$ y el paquete Band Kit con el juego 299,99 $. Un mando estándar o un '
+                           'teclado funciona sin coste extra mediante el modo Arcade.'),
+                          ('p',
+                           '¿Puedo usar mis viejos instrumentos de Guitar Hero o Rock Band? Sí: '
+                           'Stage Tour admite guitarras, baterías y micrófonos antiguos '
+                           'compatibles, una de sus funciones estrella. La compatibilidad depende '
+                           'del modelo exacto y la plataforma, así que consulta la lista oficial '
+                           'para tu hardware antes de la fiesta.'),
+                          ('p',
+                           '¿Cuántas canciones tiene Stage Tour? Hay 95 canciones con licencia '
+                           'oficial en el lanzamiento a lo largo de seis décadas, incluidos temas '
+                           'de The Rolling Stones, Metallica, Radiohead, The Cure, Paramore y '
+                           'Olivia Rodrigo. RedOctane planea canciones descargables adicionales '
+                           'durante 2027, y el juego incluye también más de 180 guitarras Gibson, '
+                           'Epiphone y Kramer desbloqueables.')]},
+          'pt': {'title': 'Stage Tour traz de volta a banda de plástico: 95 músicas e um regresso '
+                          'à sala de estar',
+                 'excerpt': 'Stage Tour foi lançado a 10 de dezembro de 2026 com 95 músicas '
+                            'licenciadas, mais de 180 guitarras desbloqueáveis e suporte aos '
+                            'antigos instrumentos de plástico.',
+                 'seo_title': 'Stage Tour dezembro 2026: 95 músicas, preços e instrumentos | Jogos '
+                              'grátis online',
+                 'seo_desc': 'Stage Tour já está na PS5, Xbox Series, Switch 2 e PC com 95 músicas '
+                             'licenciadas e instrumentos antigos. Preços, modos e o que significa '
+                             'para os jogos grátis online.',
+                 'body': [('p',
+                           'A banda de plástico voltou à sala de estar. Stage Tour, o novo jogo de '
+                           'ritmo da RedOctane Games, foi lançado a 10 de dezembro de 2026 na '
+                           'PlayStation 5, Xbox Series X|S, Nintendo Switch 2 e PC através do '
+                           'Steam e da Epic Games Store, e é um dos jogos em tendência de '
+                           'dezembro. Para quem cresceu a tocar guitarras de brincar — e para os '
+                           'fãs de jogos grátis online que adoram um desafio musical rápido — é o '
+                           'regresso que o género prometia há anos: um jogo de banda completo que '
+                           'funciona com um comando normal, um teclado, instrumentos novos ou a '
+                           'guitarra poeirenta que continua no seu armário.'),
+                          ('h2', 'O que é Stage Tour e porque importa'),
+                          ('p',
+                           'RedOctane é um nome com história. O estúdio original ajudou a criar a '
+                           'era dos instrumentos de plástico, e o novo estúdio junta veteranos '
+                           'dessa equipa a antigos programadores da Neversoft e da Harmonix — as '
+                           'pessoas por trás dos maiores jogos de guitarra e de banda alguma vez '
+                           'feitos. Esse pedigree importa porque os jogos de ritmo vivem ou morrem '
+                           'na sensação: a janela de tempo ao acertar uma nota, a forma como uma '
+                           'pauta segue um riff, a satisfação de uma sequência perfeita. Stage '
+                           'Tour assenta na clássica autoestrada de notas de cinco trastes, mas '
+                           'não deixa ninguém de fora. Sem instrumentos, o modo Arcade dá a '
+                           'comandos e teclados gaming as suas próprias pautas, e o jogo joga-se '
+                           'assim que o download termina.'),
+                          ('p',
+                           'O pacote de lançamento é generoso. O jogo digital custa 39,99 $ nos '
+                           'Estados Unidos, 39,99 € na Europa e 34,99 £ no Reino Unido, com '
+                           'edições físicas para PS5, Xbox Series e Switch 2 previstas para o '
+                           'início de 2027. Também corre no Steam Deck e noutros PCs portáteis '
+                           'como o ASUS ROG Ally, o que o torna um raro jogo de festa de ecrã '
+                           'grande que viaja bem. Até quatro jogadores podem formar uma banda '
+                           'misturando guitarras, bateria, microfones, comandos e teclados na '
+                           'mesma música — exatamente o espírito de todos participarem que tornou '
+                           'o género famoso em cada casa.'),
+                          ('h2', '95 músicas licenciadas em seis décadas'),
+                          ('p',
+                           'O número de destaque é a setlist: 95 músicas oficialmente licenciadas '
+                           'no lançamento, o que a RedOctane chama a maior setlist de lançamento '
+                           'na história do ritmo de cinco trastes. Os temas abrangem seis décadas, '
+                           'do rock clássico ao pop moderno, e os nomes confirmados parecem um '
+                           'cartaz de festival: The Rolling Stones, Metallica, Radiohead, The '
+                           'Cure, Red Hot Chili Peppers, Mötley Crüe, Paramore e Olivia Rodrigo '
+                           'estão dentro, juntamente com blink-182, Slipknot, Muse, Megadeth e '
+                           'Dream Theater. Essa amplitude é design inteligente: um pai que conhece '
+                           'os Stones e um adolescente que conhece Olivia Rodrigo podem partilhar '
+                           'o sofá, a música e a perseguição à pontuação.'),
+                          ('p',
+                           'Já foi prometida mais música. A RedOctane planeia expandir a setlist '
+                           'com músicas descarregáveis durante 2027, como os fãs do género '
+                           'esperam. À volta das músicas existe uma camada de coleção profunda: '
+                           'uma parceria de vários anos com a Gibson coloca mais de 180 guitarras '
+                           'autênticas Gibson, Epiphone e Kramer no jogo como desbloqueáveis — '
+                           'descrita como a maior coleção de guitarras reais num jogo musical — '
+                           'além de mais de 50 membros de banda com mais de 150 combinações '
+                           'desbloqueáveis no lançamento. Colecionar instrumentos e músicos dá aos '
+                           'jogadores a solo um objetivo de longo prazo entre festas.'),
+                          ('h2', 'Instrumentos: novos, antigos ou nenhum'),
+                          ('p',
+                           'O hardware é onde Stage Tour dá o passo mais ousado. O comando '
+                           'guitarra Kramer oficial, licenciado pela Gibson, custa 109,99 $, ou '
+                           '129,99 $ com o jogo. A bateria custa 199,99 $, e o pacote Band Kit '
+                           'completo com o jogo fica por 299,99 $, com microfones USB com e sem '
+                           'fios para cantar. São preços sérios, e o estúdio sabe-o — por isso o '
+                           'suporte a hardware antigo é a verdadeira notícia. Guitarras, baterias '
+                           'e microfones compatíveis de gerações anteriores funcionam com o jogo, '
+                           'e os milhões de instrumentos de plástico já existentes nas casas '
+                           'voltam a ser úteis em vez de lixo eletrónico.'),
+                          ('p',
+                           'Os tipos de instrumento foram renomeados com cuidado para um catálogo '
+                           'mais amplo. Lead segue a linha melódica — normalmente guitarra, às '
+                           'vezes teclas, sintetizadores ou metais — enquanto Groove carrega a '
+                           'parte de acompanhamento, normalmente o baixo. A bateria usa quatro '
+                           'pads e um pedal de bombo, com Pro Drums a adicionar pratos e uma '
+                           'dificuldade Expert+ que marca cada pedalada para especialistas. A voz '
+                           'cobre o canto, e os dois tipos Arcade, de quatro e cinco faixas, '
+                           'servem comandos e teclados. Cada música de lançamento suporta ambos os '
+                           'modos Arcade em todas as dificuldades, por isso ninguém é músico de '
+                           'segunda por pegar num comando.'),
+                          ('h2', 'Modos para festas e jogadores a solo'),
+                          ('p',
+                           'A lista de modos equilibra o sofá e o jogo a solo. Quickplay é a '
+                           'sessão clássica de banda a escolher músicas, Practice permite treinar '
+                           'as passagens que quebram a sua sequência, Judgements pontua a precisão '
+                           'pura para competitivos, e Karaoke solta o microfone para festas que '
+                           'preferem cantar a pontuar. A surpresa é o Tour Mode, uma corrida a '
+                           'solo estilo roguelite construída sobre uma sequência de músicas com '
+                           'estrelas, pedais e bosses de palco — uma estrutura emprestada dos '
+                           'sucessos indie modernos que dá a um jogador motivos para voltar noite '
+                           'após noite em busca de uma corrida melhor, e não de uma única '
+                           'pontuação perfeita.'),
+                          ('p',
+                           'Essa mistura explica porque Stage Tour parece uma tendência e não '
+                           'apenas um lançamento. Dezembro de 2026 esteve cheio de regressos e '
+                           'renascimentos, de remakes a séries que voltam, e os jogadores '
+                           'recompensam claramente jogos que respeitam as suas memórias e corrigem '
+                           'frustrações antigas. A era dos instrumentos de plástico morreu em '
+                           'parte pelo custo e pela desarrumação: pacotes caros, hardware '
+                           'incompatível, salas cheias de baterias. Stage Tour responde a cada '
+                           'queixa diretamente — preço base justo, jogo com comando para todos, '
+                           'hardware antigo bem-vindo e versão PC amiga de portáteis e espaços '
+                           'pequenos. Reconstruir o público do género levará meses a provar, mas '
+                           'as escolhas de design são exatamente as que os fãs desiludidos '
+                           'pediam.'),
+                          ('h2', 'O que significa para os jogos de música grátis online'),
+                          ('p',
+                           'Não precisa de um pacote de 300 $ para aproveitar a tendência do '
+                           'ritmo. Os jogos de música no navegador mantiveram o género vivo em '
+                           'silêncio durante anos, porque uma autoestrada de notas, um beat e uma '
+                           'perseguição à pontuação funcionam maravilhosamente com teclado, rato '
+                           'ou ecrã tátil. No GoPlayNova, {game:beat-maker-studio|Beat Maker '
+                           'Studio} deixa-o criar os seus próprios loops com bateria, baixo, '
+                           'sintetizador, piano, guitarra e vozes, e depois enfrentar desafios de '
+                           'recriar o ritmo — o lado criativo do mesmo impulso musical. Se dançar '
+                           'é mais o seu tempo, {game:melody-ribbons-dance-studio|Melody Ribbons '
+                           'Dance Studio} transforma ritmo em movimento, e a nossa coleção de '
+                           '{cat:arcade|jogos arcade} está cheia de sessões rápidas que começam em '
+                           'segundos.'),
+                          ('p',
+                           'Essa é a lição profunda do lançamento de Stage Tour para toda a '
+                           'indústria. Os jogos de música nunca morreram verdadeiramente; '
+                           'dividiram-se. Os grandes catálogos licenciados foram para as consolas, '
+                           'enquanto o jogo instantâneo, grátis e sem downloads manteve o beat nos '
+                           'navegadores e nos telemóveis. Um género saudável precisa de ambos: o '
+                           'espetáculo de uma banda completa sob os focos e a sessão de cinco '
+                           'minutos que se abre em qualquer lugar. Siga a tendência connosco na '
+                           'nossa {articles|seção de artigos}, onde acompanhamos todas as semanas '
+                           'os lançamentos, recordes e regressos que moldam os videojogos — e '
+                           'mantenha um jogo de ritmo grátis a um toque enquanto os seus colegas '
+                           'afinam os instrumentos.'),
+                          ('h2', 'Perguntas frequentes sobre Stage Tour'),
+                          ('p',
+                           'Quando foi lançado Stage Tour e em que plataformas? A 10 de dezembro '
+                           'de 2026 na PlayStation 5, Xbox Series X|S, Nintendo Switch 2 e PC via '
+                           'Steam e Epic Games Store. As edições físicas de consola estão '
+                           'previstas para o início de 2027, e a versão PC também suporta Steam '
+                           'Deck e PCs portáteis semelhantes.'),
+                          ('p',
+                           'Quanto custa Stage Tour? O jogo digital custa 39,99 $ nos EUA, 39,99 € '
+                           'na Europa e 34,99 £ no Reino Unido. O comando guitarra Kramer custa '
+                           '109,99 $ sozinho ou 129,99 $ com o jogo, a bateria 199,99 $ e o pacote '
+                           'Band Kit com o jogo 299,99 $. Um comando normal ou um teclado funciona '
+                           'sem custo extra através do modo Arcade.'),
+                          ('p',
+                           'Posso usar os meus instrumentos antigos de Guitar Hero ou Rock Band? '
+                           'Sim — Stage Tour suporta guitarras, baterias e microfones antigos '
+                           'compatíveis, uma das suas funções de destaque. A compatibilidade '
+                           'depende do modelo exato e da plataforma, por isso consulte a lista '
+                           'oficial para o seu hardware antes da festa.'),
+                          ('p',
+                           'Quantas músicas tem Stage Tour? Há 95 músicas oficialmente licenciadas '
+                           'no lançamento ao longo de seis décadas, incluindo temas de The Rolling '
+                           'Stones, Metallica, Radiohead, The Cure, Paramore e Olivia Rodrigo. A '
+                           'RedOctane planeia músicas descarregáveis adicionais durante 2027, e o '
+                           'jogo inclui também mais de 180 guitarras Gibson, Epiphone e Kramer '
+                           'desbloqueáveis.')]}}},
+{'date': '2026-12-29',
  'slug': 'prince-of-persia-lost-crown-plus-apple-arcade-december-2026-complete-edition',
  'hero': 'prince-of-persia-lost-crown-plus-apple-arcade-persepolis-griffin-photo.webp',
  'hero_kind': 'real',
