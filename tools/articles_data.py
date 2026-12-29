@@ -15,7 +15,900 @@
 # Body blocks: ("h2", text) / ("p", text). Inline internal links:
 #   {game:<slug>|<label>}  {cat:<slug>|<label>}  {articles|<label>}
 # Arabic copy is Fusha (owner order). No invented statistics or fake news.
-ARTICLES = [{'slug': 'vrchat-steam-record-december-2026-89979-players-christmas-concert',
+ARTICLES = [
+{'date': '2026-12-29',
+ 'slug': 'prince-of-persia-lost-crown-plus-apple-arcade-december-2026-complete-edition',
+ 'hero': 'prince-of-persia-lost-crown-plus-apple-arcade-persepolis-griffin-photo.webp',
+ 'hero_kind': 'real',
+ 'inline': 'prince-of-persia-lost-crown-plus-persepolis-relief-photo.webp',
+ 'inline_kind': 'real',
+ 'inline_alt': {'en': 'Ancient Persian stone relief at Persepolis showing a king before a winged '
+                      'symbol above rows of tribute bearers',
+                'ar': 'نقش حجري فارسي قديم في برسبوليس يظهر ملكا أمام رمز مجنح فوق صفوف من حاملي '
+                      'الجزية',
+                'fr': 'Bas-relief perse antique à Persépolis montrant un roi devant un symbole '
+                      'ailé au-dessus de rangées de porteurs de tribut',
+                'es': 'Relieve de piedra persa antiguo en Persépolis que muestra a un rey ante un '
+                      'símbolo alado sobre filas de portadores de tributo',
+                'pt': 'Relevo de pedra persa antigo em Persépolis mostrando um rei diante de um '
+                      'símbolo alado sobre fileiras de portadores de tributo'},
+ 'related': ['hidden-treasure', 'escape-room-mysteries', 'monster-survivors', 'mahjong-temple'],
+ 'i18n': {'en': {'title': 'Prince of Persia: The Lost Crown+ Arrives on Apple Arcade: The Complete '
+                          'Edition With Every DLC',
+                 'excerpt': 'Prince of Persia: The Lost Crown+ joined Apple Arcade on 3 December '
+                            '2026 as the most complete version of Ubisoft’s acclaimed '
+                            'metroidvania: the full base game plus The Warrior’s Path, Boss '
+                            'Attack, Divine Trials and the Mask of Darkness story DLC, with no ads '
+                            'or in-app purchases on iPhone, iPad, Mac and Apple Vision Pro.',
+                 'seo_title': 'Prince of Persia: The Lost Crown+ Apple Arcade: Complete Edition, '
+                              'All DLC | Free Online Games News',
+                 'seo_desc': 'Prince of Persia: The Lost Crown+ launched on Apple Arcade on 3 '
+                             'December 2026 with Mask of Darkness and every update included. Full '
+                             'guide to Sargon’s adventure, plus free online games to play now.',
+                 'body': [('p',
+                           'Prince of Persia: The Lost Crown+ on Apple Arcade is one of December '
+                           '2026’s best subscription surprises. Ubisoft’s acclaimed '
+                           'action-adventure platformer joined Apple’s game subscription service '
+                           'on 3 December 2026, and the little plus in the title matters: this is '
+                           'not a cut-down mobile port, but what Ubisoft calls the most complete '
+                           'version of the game for mobile and Mac players. Subscribers get the '
+                           'full base game together with The Warrior’s Path, Boss Attack and '
+                           'Divine Trials updates and the Mask of Darkness story expansion, all '
+                           'included with no ads and no in-app purchases. For players who love '
+                           'free online games, platform games and metroidvania exploration, it is '
+                           'a reminder that some of the biggest adventures of the year now arrive '
+                           'through subscriptions as well as shops.'),
+                          ('h2', 'What exactly launched on Apple Arcade on 3 December?'),
+                          ('p',
+                           'The Lost Crown+ was one of four games that joined Apple Arcade on 3 '
+                           'December 2026, alongside Plants vs. Zombies: Replanted, solitaire(ish) '
+                           'and LEGO DUPLO Playtime. It runs on iPhone, iPad, Mac and Apple Vision '
+                           'Pro, so a single subscription covers the phone in your pocket and the '
+                           'bigger screen at home. Apple Arcade costs 6.99 dollars a month in the '
+                           'United States after a one-month free trial, and one subscription can '
+                           'be shared with up to five other family members, which makes a long, '
+                           'rich game like this especially good value during the holidays.'),
+                          ('p',
+                           'The timing is smart. The Lost Crown first won over critics and players '
+                           'as a premium console and PC release, then reached iOS and Android in '
+                           'April 2025 as a free download with a paid unlock for the full game, '
+                           'with Mask of Darkness sold separately. On Apple Arcade that patchwork '
+                           'disappears: everything is folded into one definitive package from the '
+                           'first tap. There is no separate expansion to buy, no currency to top '
+                           'up and no advertisement waiting between boss attempts — just Sargon, '
+                           'Mount Qaf and a time-twisted kingdom to save.'),
+                          ('h2', 'Sargon, Mount Qaf and a metroidvania built on time'),
+                          ('p',
+                           'You play Sargon, the youngest member of the Immortals, an elite group '
+                           'of Persian warriors sent to rescue Prince Ghassan from the cursed '
+                           'Mount Qaf. The mountain is no ordinary fortress: time itself is broken '
+                           'there, so rooms echo with other eras, enemies frozen for centuries '
+                           'suddenly move again, and the palace becomes a puzzle as much as a '
+                           'battlefield. The story mixes Persian mythology with a personal mystery '
+                           'about Sargon’s own past, and it unfolds through exploration rather '
+                           'than long interruptions, which keeps the pace snappy on a phone or '
+                           'tablet.'),
+                          ('p',
+                           'As a metroidvania, The Lost Crown constantly teases you with doors you '
+                           'cannot open and ledges you cannot reach — until a new Time Power '
+                           'changes everything. Sargon learns to dash through the air, create a '
+                           'shadow of himself and return to it, and bend time in ways that turn '
+                           'platforming into a dance. Combat is just as expressive: twin blades, a '
+                           'bow, parries, aerial combos and Athra Surges that unleash spectacular '
+                           'special attacks. If you enjoy that loop of exploring, unlocking and '
+                           'returning stronger, you will feel at home in our {cat:arcade|arcade '
+                           'games} and in treasure-hunting adventures such as '
+                           '{game:hidden-treasure|Hidden Treasure} on GoPlayNova, where curiosity '
+                           'is always rewarded.'),
+                          ('h2', 'Every update and DLC is included in the plus edition'),
+                          ('p',
+                           'The Warrior’s Path update is for players who want the adventure to '
+                           'bite back. Its Permadeath mode gives you a single life with no second '
+                           'chance, turning every spike pit and boss arena into a genuine '
+                           'decision, while Speedrun mode lets you race against your own best '
+                           'times through Mount Qaf. A hint system for finding every lore item '
+                           'helps completionists who want the full story without wandering the '
+                           'palace for hours. Together they stretch a generous campaign into a '
+                           'game you can replay with completely different rules.'),
+                          ('p',
+                           'Boss Attack answers the most common request of action fans: let me '
+                           'fight that boss again. Boss Revenge lets you replay individual boss '
+                           'fights whenever you like, perfect for practising a parry window or '
+                           'showing a friend the duel that stopped you for an evening. Boss Rush '
+                           'goes further, throwing the main bosses at you one after another in a '
+                           'single demanding gauntlet. Divine Trials, meanwhile, adds extra '
+                           'combat, platforming and puzzle challenges with four more Amulets to '
+                           'earn — and Amulets matter, because they reshape Sargon’s build, '
+                           'boosting everything from parry rewards to survivability.'),
+                          ('p',
+                           'The crown jewel is Mask of Darkness, the story DLC that previously '
+                           'cost extra. The assassin Radjen, one of the Immortals, traps Sargon '
+                           'inside her Mind Palace, a surreal prison built from memory and menace. '
+                           'The expansion brings a whole new storyline, three new biomes, a new '
+                           'main villain, three new bosses, three new Amulets, five new enemy '
+                           'types and more than ten new gameplay elements for fresh combat and '
+                           'platforming. It runs for several hours, so Arcade players are not '
+                           'getting a demo of the expansion — they are getting the complete saga, '
+                           'ending included.'),
+                          ('h2', 'Touch controls, controllers and accessibility on Apple devices'),
+                          ('p',
+                           'A precision platformer lives or dies by its controls, and the Arcade '
+                           'edition keeps the strengths of the existing mobile version. It runs at '
+                           '60 frames per second, supports external controllers as well as touch '
+                           'controls, and allows full button remapping and on-screen control '
+                           'customisation, so you can move and resize the virtual buttons until '
+                           'they fit your hands. That matters in a game where a late jump or a '
+                           'mistimed parry can end a Permadeath run.'),
+                          ('p',
+                           'Accessibility options travel with the game too, including auto-potion, '
+                           'auto-parry and slow-time helpers that let more players enjoy Mount Qaf '
+                           'at their own pace. Difficulty and guidance settings mean newcomers can '
+                           'lean on the map and memory shards — screenshots you pin to the map to '
+                           'remember a locked door — while veterans crank the challenge up. It is '
+                           'the same welcoming philosophy we value in free online games: easy to '
+                           'start, honest about its depth, and respectful of the player’s time. '
+                           'When you want a shorter session between expeditions, our '
+                           '{articles|gaming articles} and quick '
+                           '{game:escape-room-mysteries|Escape Room Mysteries} puzzles are only a '
+                           'tap away.'),
+                          ('h2', 'Why this release matters for subscription and free online games'),
+                          ('p',
+                           'The Lost Crown+ shows where premium mobile gaming is heading. A '
+                           'critically acclaimed, full-length console adventure — complete with '
+                           'its paid expansion — now sits inside a family subscription next to '
+                           'family puzzles and cosy games, playable across phone, tablet, computer '
+                           'and headset. For Ubisoft, Arcade puts Sargon in front of millions of '
+                           'players who might never have bought the game outright. For players, it '
+                           'removes the risk: try the hardest boss, wander the palace, and if the '
+                           'time powers click, the whole journey is already yours.'),
+                          ('p',
+                           'It also raises the bar for what “free to play” should feel like. On '
+                           'GoPlayNova we offer more than 120 games that start instantly in the '
+                           'browser with no download, and new games are added all the time; Apple '
+                           'Arcade offers its catalogue for a monthly fee with no ads or in-app '
+                           'purchases. The models differ, but the promise rhymes: respect the '
+                           'player, remove friction, and let the game itself do the convincing. '
+                           'December’s Arcade line-up, with a metroidvania masterpiece beside '
+                           'Plants vs. Zombies: Replanted, proves subscriptions can serve hardcore '
+                           'and casual players on the same day.'),
+                          ('p',
+                           'Whether you subscribe for Sargon alone or discover him between other '
+                           'Arcade gems, The Lost Crown+ is the definitive way to play on Apple '
+                           'devices: every mode, every trial, every amulet and the full Mask of '
+                           'Darkness story in one place. Mount Qaf is waiting, time is broken, and '
+                           'this time the complete adventure fits in your pocket. We will keep '
+                           'following December’s biggest releases in our articles, alongside the '
+                           'browser trends that let anyone play instantly, anywhere.'),
+                          ('h2',
+                           'Frequently asked questions about Prince of Persia: The Lost Crown+'),
+                          ('p',
+                           'When did Prince of Persia: The Lost Crown+ come to Apple Arcade? It '
+                           'launched on 3 December 2026, as one of four games joining the service '
+                           'that day, and it is playable on iPhone, iPad, Mac and Apple Vision '
+                           'Pro.'),
+                          ('p',
+                           'Does the Apple Arcade version include all the DLC? Yes. It includes '
+                           'the complete base game plus The Warrior’s Path, Boss Attack and Divine '
+                           'Trials updates and the Mask of Darkness story DLC, with no ads or '
+                           'in-app purchases.'),
+                          ('p',
+                           'What does Mask of Darkness add? A new storyline inside Radjen’s Mind '
+                           'Palace with three new biomes, a new main villain, three new bosses, '
+                           'three new Amulets, five new enemy types and more than ten new gameplay '
+                           'elements.'),
+                          ('p',
+                           'How much does Apple Arcade cost? In the United States it is 6.99 '
+                           'dollars a month after a one-month free trial, and one subscription can '
+                           'be shared with up to five other family members. Prices vary by '
+                           'country.')]},
+          'ar': {'title': 'أمير بلاد فارس: التاج المفقود+ يصل إلى Apple Arcade: النسخة الكاملة مع '
+                          'كل المحتوى الإضافي',
+                 'excerpt': 'انضمت لعبة «أمير بلاد فارس: التاج المفقود+» إلى Apple Arcade في 3 '
+                            'دجنبر 2026 بوصفها النسخة الأكمل من لعبة المترويدفانيا الشهيرة من '
+                            'Ubisoft: اللعبة الأساسية كاملة مع تحديثات «طريق المحارب» و«هجوم '
+                            'الزعماء» و«التجارب الإلهية» وإضافة القصة «قناع الظلام»، بلا إعلانات '
+                            'ولا مشتريات داخلية على iPhone وiPad وMac وApple Vision Pro.',
+                 'seo_title': 'أمير بلاد فارس: التاج المفقود+ على Apple Arcade: النسخة الكاملة وكل '
+                              'الإضافات | أخبار ألعاب أونلاين مجانية',
+                 'seo_desc': 'صدرت «أمير بلاد فارس: التاج المفقود+» على Apple Arcade في 3 دجنبر '
+                             '2026 مع إضافة «قناع الظلام» وكل التحديثات. دليل كامل لمغامرة سارغون، '
+                             'مع ألعاب أونلاين مجانية للعب الآن.',
+                 'body': [('p',
+                           'تُعدّ لعبة «أمير بلاد فارس: التاج المفقود+» على Apple Arcade من أجمل '
+                           'مفاجآت الاشتراكات في دجنبر 2026. فقد انضمت لعبة المغامرات والمنصات '
+                           'الشهيرة من Ubisoft إلى خدمة اشتراك الألعاب من Apple في 3 دجنبر 2026، '
+                           'وعلامة الزائد الصغيرة في العنوان مهمة: فهذه ليست نسخة جوال مختصرة، بل '
+                           'ما تصفه Ubisoft بأنه النسخة الأكمل من اللعبة للاعبي الجوال وMac. يحصل '
+                           'المشتركون على اللعبة الأساسية كاملة مع تحديثات «طريق المحارب» و«هجوم '
+                           'الزعماء» و«التجارب الإلهية» وإضافة القصة «قناع الظلام»، كل ذلك بلا '
+                           'إعلانات ولا مشتريات داخلية. ولمن يحبون ألعاب أونلاين مجانية وألعاب '
+                           'المنصات واستكشاف المترويدفانيا، تذكّرنا هذه الخطوة بأن بعض أكبر '
+                           'مغامرات العام تصل الآن عبر الاشتراكات كما تصل عبر المتاجر.'),
+                          ('h2', 'ما الذي صدر بالضبط على Apple Arcade في 3 دجنبر؟'),
+                          ('p',
+                           'كانت «التاج المفقود+» واحدة من أربع ألعاب انضمت إلى Apple Arcade في 3 '
+                           'دجنبر 2026، إلى جانب Plants vs. Zombies: Replanted وsolitaire(ish) '
+                           'وLEGO DUPLO Playtime. وتعمل اللعبة على iPhone وiPad وMac وApple Vision '
+                           'Pro، فيغطي اشتراك واحد الهاتف في جيبك والشاشة الأكبر في المنزل. ويبلغ '
+                           'سعر Apple Arcade في الولايات المتحدة 6.99 دولار شهريا بعد شهر تجريبي '
+                           'مجاني، ويمكن مشاركة اشتراك واحد مع خمسة أفراد آخرين من العائلة، ما '
+                           'يجعل لعبة طويلة وغنية كهذه صفقة ممتازة في موسم العطلات.'),
+                          ('p',
+                           'والتوقيت ذكي. فقد كسبت «التاج المفقود» إعجاب النقاد واللاعبين أولا '
+                           'إصدارا مدفوعا على أجهزة الألعاب والحاسوب، ثم وصلت إلى iOS وAndroid في '
+                           'أبريل 2025 تنزيلا مجانيا مع فتح مدفوع للعبة الكاملة، وكانت إضافة «قناع '
+                           'الظلام» تباع منفصلة. أما على Apple Arcade فيختفي هذا التشتت: كل شيء '
+                           'مجمّع في حزمة نهائية واحدة من أول لمسة. لا إضافة منفصلة للشراء، ولا '
+                           'عملة للشحن، ولا إعلان ينتظر بين محاولات الزعماء؛ فقط سارغون وجبل قاف '
+                           'ومملكة ملتوية الزمن تنتظر الإنقاذ.'),
+                          ('h2', 'سارغون وجبل قاف ومترويدفانيا مبنية على الزمن'),
+                          ('p',
+                           'تلعب بشخصية سارغون، أصغر أعضاء «الخالدين»، وهي مجموعة نخبة من '
+                           'المحاربين الفرس أُرسلت لإنقاذ الأمير غسان من جبل قاف الملعون. والجبل '
+                           'ليس حصنا عاديا: فالزمن نفسه مكسور هناك، إذ تتردد في الغرف أصداء عصور '
+                           'أخرى، ويتحرك فجأة أعداء تجمّدوا قرونا، ويصبح القصر لغزا بقدر ما هو '
+                           'ساحة قتال. وتمزج القصة الأساطير الفارسية بلغز شخصي عن ماضي سارغون '
+                           'نفسه، وتنكشف عبر الاستكشاف لا عبر مقاطعات طويلة، ما يحافظ على إيقاع '
+                           'سريع على الهاتف أو اللوحة.'),
+                          ('p',
+                           'وبوصفها مترويدفانيا، تغريك «التاج المفقود» باستمرار بأبواب لا تستطيع '
+                           'فتحها وحواف لا تستطيع بلوغها، إلى أن تغيّر قوة زمنية جديدة كل شيء. '
+                           'يتعلم سارغون الاندفاع في الهواء، وخلق ظل لنفسه والعودة إليه، وثني '
+                           'الزمن بطرق تحوّل القفز على المنصات إلى رقصة. والقتال معبّر بالقدر '
+                           'نفسه: نصلان توأمان وقوس وصدّات وضربات هوائية متسلسلة و«اندفاعات أثرا» '
+                           'التي تطلق هجمات خاصة مذهلة. وإن كنت تحب حلقة الاستكشاف والفتح والعودة '
+                           'أقوى، فستشعر بالألفة في {cat:arcade|ألعاب الأركيد} لدينا وفي مغامرات '
+                           'البحث عن الكنوز مثل {game:hidden-treasure|الكنز المخفي} على '
+                           'GoPlayNova، حيث يُكافأ الفضول دائما.'),
+                          ('h2', 'كل التحديثات والإضافات مشمولة في نسخة الزائد'),
+                          ('p',
+                           'تحديث «طريق المحارب» موجّه لمن يريدون أن تردّ المغامرة العضّة. فنمط '
+                           '«الموت الدائم» يمنحك حياة واحدة بلا فرصة ثانية، فيحوّل كل حفرة أشواك '
+                           'وساحة زعيم إلى قرار حقيقي، بينما يتيح نمط «السباق السريع» منافسة أفضل '
+                           'أوقاتك عبر جبل قاف. ويساعد نظام تلميحات للعثور على كل عناصر القصة من '
+                           'يريدون الحكاية كاملة دون التجول في القصر ساعات. ومعا يمدّان حملة سخية '
+                           'أصلا إلى لعبة تعيد لعبها بقواعد مختلفة تماما.'),
+                          ('p',
+                           'أما «هجوم الزعماء» فيجيب عن الطلب الأشهر لدى محبي الحركة: دعني أقاتل '
+                           'ذلك الزعيم مجددا. يتيح «انتقام الزعماء» إعادة معارك زعماء منفردة متى '
+                           'شئت، وهو مثالي للتدرب على نافذة صدّ أو لعرض المبارزة التي أوقفتك أمسية '
+                           'كاملة على صديق. ويذهب «اندفاع الزعماء» أبعد، فيرمي الزعماء الرئيسيين '
+                           'عليك واحدا تلو الآخر في تحدٍّ واحد متطلب. وفي المقابل تضيف «التجارب '
+                           'الإلهية» تحديات إضافية في القتال والمنصات والألغاز مع أربع تمائم أخرى '
+                           'للكسب، والتمائم مهمة لأنها تعيد تشكيل أسلوب سارغون، فتعزز كل شيء من '
+                           'مكافآت الصدّ إلى القدرة على البقاء.'),
+                          ('p',
+                           'وجوهرة التاج هي «قناع الظلام»، إضافة القصة التي كانت تكلّف مبلغا '
+                           'إضافيا من قبل. فالقاتلة رادجن، إحدى «الخالدين»، تحبس سارغون داخل «قصر '
+                           'عقلها»، وهو سجن سريالي مبني من الذاكرة والتهديد. تجلب الإضافة خط قصة '
+                           'جديدا كليا وثلاث بيئات جديدة وشريرا رئيسيا جديدا وثلاثة زعماء جدد '
+                           'وثلاث تمائم جديدة وخمسة أنواع أعداء جديدة وأكثر من عشرة عناصر لعب '
+                           'جديدة لقتال ومنصات متجددة. وتمتد ساعات عدة، فلا يحصل لاعبو Arcade على '
+                           'عرض تجريبي للإضافة، بل على الملحمة الكاملة بنهايتها.'),
+                          ('h2', 'تحكم باللمس ويدات تحكم وإمكانية وصول على أجهزة Apple'),
+                          ('p',
+                           'لعبة منصات دقيقة تعيش أو تموت بتحكمها، وتحافظ نسخة Arcade على نقاط قوة '
+                           'نسخة الجوال الحالية. فهي تعمل بمعدل 60 إطارا في الثانية، وتدعم يدات '
+                           'التحكم الخارجية إلى جانب التحكم باللمس، وتتيح إعادة تعيين الأزرار '
+                           'بالكامل وتخصيص عناصر التحكم على الشاشة، فيمكنك نقل الأزرار الافتراضية '
+                           'وتغيير حجمها حتى تناسب يديك. وهذا مهم في لعبة قد تنهي فيها قفزة متأخرة '
+                           'أو صدّة سيئة التوقيت جولة «الموت الدائم».'),
+                          ('p',
+                           'وتنتقل خيارات إمكانية الوصول مع اللعبة أيضا، ومنها مساعدات الجرعة '
+                           'التلقائية والصدّ التلقائي وإبطاء الزمن التي تتيح لمزيد من اللاعبين '
+                           'الاستمتاع بجبل قاف بإيقاعهم الخاص. وتعني إعدادات الصعوبة والإرشاد أن '
+                           'الوافدين الجدد يستطيعون الاعتماد على الخريطة وشظايا الذاكرة، وهي لقطات '
+                           'تثبّتها على الخريطة لتتذكر بابا مغلقا، بينما يرفع المخضرمون التحدي. '
+                           'إنها الفلسفة المرحّبة نفسها التي نقدّرها في ألعاب أونلاين مجانية: سهلة '
+                           'البدء، صادقة بشأن عمقها، ومحترمة لوقت اللاعب. وحين تريد جلسة أقصر بين '
+                           'الرحلات، فإن {articles|مقالات الألعاب} لدينا وألغاز '
+                           '{game:escape-room-mysteries|أسرار غرفة الهروب} السريعة على بعد لمسة '
+                           'واحدة.'),
+                          ('h2', 'لماذا يهم هذا الإصدار للاشتراكات وألعاب أونلاين مجانية؟'),
+                          ('p',
+                           'تُظهر «التاج المفقود+» وجهة ألعاب الجوال المدفوعة. فمغامرة كاملة الطول '
+                           'نالت إعجاب النقاد على أجهزة الألعاب، مع إضافتها المدفوعة، تجلس الآن '
+                           'داخل اشتراك عائلي بجانب ألغاز عائلية وألعاب هادئة، وقابلة للعب على '
+                           'الهاتف واللوحة والحاسوب والخوذة. وبالنسبة إلى Ubisoft، تضع Arcade '
+                           'سارغون أمام ملايين اللاعبين الذين ربما لم يشتروا اللعبة مباشرة قط. '
+                           'وبالنسبة إلى اللاعبين، تزيل المخاطرة: جرّب أصعب زعيم، وتجوّل في القصر، '
+                           'وإن أعجبتك قوى الزمن فالرحلة كلها لك أصلا.'),
+                          ('p',
+                           'وترفع أيضا سقف ما ينبغي أن يكون عليه اللعب المجاني. فنحن في GoPlayNova '
+                           'نقدّم أكثر من 120 لعبة تبدأ فورا في المتصفح بلا تنزيل، وتضاف ألعاب '
+                           'جديدة باستمرار؛ وتقدّم Apple Arcade كتالوجها مقابل رسم شهري بلا '
+                           'إعلانات ولا مشتريات داخلية. النموذجان مختلفان، لكن الوعد متناغم: '
+                           'احترام اللاعب، وإزالة الاحتكاك، وترك اللعبة نفسها تقنعك. وتثبت تشكيلة '
+                           'Arcade في دجنبر، بتحفة مترويدفانيا بجانب Plants vs. Zombies: '
+                           'Replanted، أن الاشتراكات تستطيع خدمة اللاعبين المتشددين والعاديين في '
+                           'اليوم نفسه.'),
+                          ('p',
+                           'سواء اشتركت من أجل سارغون وحده أو اكتشفته بين جواهر Arcade الأخرى، فإن '
+                           '«التاج المفقود+» هي الطريقة النهائية للعب على أجهزة Apple: كل نمط وكل '
+                           'تجربة وكل تميمة وقصة «قناع الظلام» كاملة في مكان واحد. جبل قاف ينتظر، '
+                           'والزمن مكسور، وهذه المرة تتسع المغامرة الكاملة في جيبك. وسنواصل متابعة '
+                           'أكبر إصدارات دجنبر في مقالاتنا، إلى جانب اتجاهات المتصفح التي تتيح لأي '
+                           'شخص اللعب فورا في أي مكان.'),
+                          ('h2', 'أسئلة شائعة عن «أمير بلاد فارس: التاج المفقود+»'),
+                          ('p',
+                           'متى وصلت «أمير بلاد فارس: التاج المفقود+» إلى Apple Arcade؟ صدرت في 3 '
+                           'دجنبر 2026، واحدة من أربع ألعاب انضمت إلى الخدمة ذلك اليوم، وهي قابلة '
+                           'للعب على iPhone وiPad وMac وApple Vision Pro.'),
+                          ('p',
+                           'هل تشمل نسخة Apple Arcade كل المحتوى الإضافي؟ نعم. تشمل اللعبة '
+                           'الأساسية كاملة مع تحديثات «طريق المحارب» و«هجوم الزعماء» و«التجارب '
+                           'الإلهية» وإضافة القصة «قناع الظلام»، بلا إعلانات ولا مشتريات داخلية.'),
+                          ('p',
+                           'ماذا تضيف «قناع الظلام»؟ خط قصة جديد داخل «قصر عقل» رادجن مع ثلاث '
+                           'بيئات جديدة وشرير رئيسي جديد وثلاثة زعماء جدد وثلاث تمائم جديدة وخمسة '
+                           'أنواع أعداء جديدة وأكثر من عشرة عناصر لعب جديدة.'),
+                          ('p',
+                           'كم يبلغ سعر Apple Arcade؟ في الولايات المتحدة 6.99 دولار شهريا بعد شهر '
+                           'تجريبي مجاني، ويمكن مشاركة اشتراك واحد مع خمسة أفراد آخرين من العائلة. '
+                           'وتختلف الأسعار حسب البلد.')]},
+          'fr': {'title': 'Prince of Persia: The Lost Crown+ arrive sur Apple Arcade : l’édition '
+                          'complète avec tous les DLC',
+                 'excerpt': 'Prince of Persia: The Lost Crown+ a rejoint Apple Arcade le 3 '
+                            'décembre 2026 dans sa version la plus complète : le jeu de base en '
+                            'entier, plus The Warrior’s Path, Boss Attack, Divine Trials et le DLC '
+                            'narratif Mask of Darkness, sans publicité ni achats intégrés sur '
+                            'iPhone, iPad, Mac et Apple Vision Pro.',
+                 'seo_title': 'Prince of Persia: The Lost Crown+ sur Apple Arcade : édition '
+                              'complète et tous les DLC | Actualités des jeux en ligne gratuits',
+                 'seo_desc': 'Prince of Persia: The Lost Crown+ est sorti sur Apple Arcade le 3 '
+                             'décembre 2026 avec Mask of Darkness et toutes les mises à jour '
+                             'incluses. Guide complet de l’aventure de Sargon, et des jeux en '
+                             'ligne gratuits à lancer dès maintenant.',
+                 'body': [('p',
+                           'Prince of Persia: The Lost Crown+ sur Apple Arcade fait partie des '
+                           'plus belles surprises de décembre 2026 côté abonnements. Le jeu '
+                           'd’action-aventure et de plateforme salué d’Ubisoft a rejoint le '
+                           'service de jeux d’Apple le 3 décembre 2026, et le petit « plus » du '
+                           'titre n’est pas là pour décorer : il ne s’agit pas d’un portage mobile '
+                           'au rabais, mais de ce qu’Ubisoft présente comme la version la plus '
+                           'complète du jeu pour les joueurs sur mobile et sur Mac. Les abonnés '
+                           'reçoivent le jeu de base en entier, accompagné des mises à jour The '
+                           'Warrior’s Path, Boss Attack et Divine Trials ainsi que de l’extension '
+                           'narrative Mask of Darkness, le tout sans publicité et sans achats '
+                           'intégrés. Pour celles et ceux qui aiment les jeux en ligne gratuits, '
+                           'les jeux de plateforme et l’exploration façon metroidvania, c’est un '
+                           'beau rappel : certaines des plus grandes aventures de l’année arrivent '
+                           'désormais aussi par abonnement, et pas seulement en boutique.'),
+                          ('h2',
+                           'Qu’est-ce qui est exactement sorti sur Apple Arcade le 3 décembre ?'),
+                          ('p',
+                           'The Lost Crown+ faisait partie des quatre jeux arrivés sur Apple '
+                           'Arcade le 3 décembre 2026, aux côtés de Plants vs. Zombies: Replanted, '
+                           'solitaire(ish) et LEGO DUPLO Playtime. Il fonctionne sur iPhone, iPad, '
+                           'Mac et Apple Vision Pro : un seul abonnement couvre donc aussi bien le '
+                           'téléphone dans la poche que le grand écran à la maison. Apple Arcade '
+                           'coûte 6,99 dollars par mois aux États-Unis après un mois d’essai '
+                           'gratuit, et un abonnement peut être partagé avec jusqu’à cinq autres '
+                           'membres de la famille, ce qui rend un jeu aussi long et généreux '
+                           'particulièrement intéressant pendant les fêtes.'),
+                          ('p',
+                           'Le moment est bien choisi. The Lost Crown avait d’abord conquis la '
+                           'critique et les joueurs en version premium sur consoles et PC, avant '
+                           'd’arriver sur iOS et Android en avril 2025 en téléchargement gratuit '
+                           'avec déblocage payant du jeu complet, Mask of Darkness étant vendu à '
+                           'part. Sur Apple Arcade, ce morcellement disparaît : tout est réuni dès '
+                           'le premier lancement dans un ensemble définitif. Aucune extension à '
+                           'acheter séparément, aucune monnaie à recharger, aucune publicité qui '
+                           'attend entre deux tentatives face à un boss — juste Sargon, le mont '
+                           'Qaf et un royaume déchiré par le temps à sauver.'),
+                          ('h2', 'Sargon, le mont Qaf et un metroidvania bâti sur le temps'),
+                          ('p',
+                           'Vous incarnez Sargon, le plus jeune membre des Immortels, un groupe '
+                           'd’élite de guerriers perses envoyé secourir le prince Ghassan sur le '
+                           'mont Qaf maudit. La montagne n’est pas une forteresse comme les autres '
+                           ': le temps lui-même y est brisé. Les salles résonnent d’autres '
+                           'époques, des ennemis figés depuis des siècles se remettent soudain en '
+                           'mouvement, et le palais devient autant une énigme qu’un champ de '
+                           'bataille. L’histoire mêle mythologie perse et mystère personnel autour '
+                           'du passé de Sargon, et elle se dévoile au fil de l’exploration plutôt '
+                           'qu’à coups de longues interruptions, ce qui garde un rythme vif sur '
+                           'téléphone comme sur tablette.'),
+                          ('p',
+                           'En bon metroidvania, The Lost Crown vous nargue sans cesse avec des '
+                           'portes impossibles à ouvrir et des corniches hors de portée — jusqu’à '
+                           'ce qu’un nouveau Pouvoir du Temps change tout. Sargon apprend à foncer '
+                           'dans les airs, à créer une ombre de lui-même pour y revenir, et à '
+                           'plier le temps de façons qui transforment la plateforme en véritable '
+                           'danse. Les combats sont tout aussi expressifs : lames jumelles, arc, '
+                           'parades, combos aériens et Éclats d’Athra qui déchaînent des attaques '
+                           'spéciales spectaculaires. Si vous aimez cette boucle — explorer, '
+                           'débloquer, revenir plus fort —, vous serez chez vous dans nos '
+                           '{cat:arcade|jeux d’arcade} et dans des aventures de chasse au trésor '
+                           'comme {game:hidden-treasure|Hidden Treasure} sur GoPlayNova, où la '
+                           'curiosité est toujours récompensée.'),
+                          ('h2',
+                           'Toutes les mises à jour et tous les DLC sont inclus dans l’édition « '
+                           'plus »'),
+                          ('p',
+                           'La mise à jour The Warrior’s Path s’adresse aux joueurs qui veulent '
+                           'que l’aventure montre les dents. Son mode Mort permanente ne vous '
+                           'laisse qu’une seule vie, sans seconde chance, et transforme chaque '
+                           'fosse à pics et chaque arène de boss en vraie décision, tandis que le '
+                           'mode Speedrun vous permet de courir contre vos propres records à '
+                           'travers le mont Qaf. Un système d’indices pour retrouver chaque '
+                           'élément de lore aide les complétionnistes qui veulent toute l’histoire '
+                           'sans errer des heures dans le palais. Ensemble, ces modes étirent une '
+                           'campagne déjà généreuse en un jeu que l’on peut refaire avec des '
+                           'règles complètement différentes.'),
+                          ('p',
+                           'Boss Attack répond à la demande la plus fréquente des amateurs '
+                           'd’action : « laissez-moi refaire ce boss ». Boss Revenge permet de '
+                           'rejouer les combats de boss un par un, quand vous voulez, parfait pour '
+                           'travailler une fenêtre de parade ou montrer à un ami le duel qui vous '
+                           'a bloqué toute une soirée. Boss Rush va plus loin en vous jetant les '
+                           'boss principaux les uns après les autres, dans un seul parcours '
+                           'exigeant. Divine Trials, de son côté, ajoute des défis supplémentaires '
+                           'de combat, de plateforme et d’énigmes, avec quatre Amulettes de plus à '
+                           'gagner — et les Amulettes comptent, car elles refaçonnent le style de '
+                           'Sargon, des récompenses de parade jusqu’à la survie.'),
+                          ('p',
+                           'Le joyau de la couronne reste Mask of Darkness, le DLC narratif qui '
+                           'coûtait auparavant un supplément. L’assassin Radjen, l’une des '
+                           'Immortels, piège Sargon dans son Palais Mental, une prison surréaliste '
+                           'faite de souvenirs et de menaces. L’extension apporte une toute '
+                           'nouvelle intrigue, trois nouveaux biomes, un nouveau méchant '
+                           'principal, trois nouveaux boss, trois nouvelles Amulettes, cinq '
+                           'nouveaux types d’ennemis et plus de dix nouveaux éléments de gameplay '
+                           'pour des combats et de la plateforme inédits. Elle dure plusieurs '
+                           'heures : les joueurs Arcade n’ont donc pas droit à une simple démo de '
+                           'l’extension, mais à la saga complète, fin comprise.'),
+                          ('h2',
+                           'Contrôles tactiles, manettes et accessibilité sur les appareils Apple'),
+                          ('p',
+                           'Un jeu de plateforme de précision vit ou meurt par ses contrôles, et '
+                           'l’édition Arcade conserve les points forts de la version mobile '
+                           'existante. Elle tourne à 60 images par seconde, prend en charge les '
+                           'manettes externes comme les contrôles tactiles, et permet de '
+                           'réattribuer entièrement les boutons et de personnaliser les commandes '
+                           'à l’écran : vous pouvez déplacer et redimensionner les boutons '
+                           'virtuels jusqu’à ce qu’ils tombent parfaitement sous vos doigts. C’est '
+                           'précieux dans un jeu où un saut trop tardif ou une parade mal timée '
+                           'peut mettre fin à une partie en Mort permanente.'),
+                          ('p',
+                           'Les options d’accessibilité sont aussi du voyage, avec des aides comme '
+                           'la potion automatique, la parade automatique et le ralentissement du '
+                           'temps, qui permettent à davantage de joueurs de découvrir le mont Qaf '
+                           'à leur rythme. Les réglages de difficulté et de guidage laissent les '
+                           'débutants s’appuyer sur la carte et sur les éclats de mémoire — ces '
+                           'captures d’écran que l’on épingle sur la carte pour se souvenir d’une '
+                           'porte verrouillée — pendant que les vétérans poussent le défi au '
+                           'maximum. C’est la même philosophie accueillante que nous défendons '
+                           'dans les jeux en ligne gratuits : facile à commencer, honnête sur sa '
+                           'profondeur, et respectueux du temps du joueur. Et quand vous voulez '
+                           'une session plus courte entre deux expéditions, nos {articles|articles '
+                           'sur les jeux vidéo} et les énigmes rapides de '
+                           '{game:escape-room-mysteries|Escape Room Mysteries} ne sont qu’à un '
+                           'toucher d’écran.'),
+                          ('h2',
+                           'Pourquoi cette sortie compte pour les abonnements et les jeux en ligne '
+                           'gratuits'),
+                          ('p',
+                           'The Lost Crown+ montre la direction que prend le jeu mobile premium. '
+                           'Une aventure de console complète et acclamée par la critique — '
+                           'extension payante comprise — prend désormais place dans un abonnement '
+                           'familial, à côté d’énigmes pour toute la famille et de jeux tout doux, '
+                           'jouable sur téléphone, tablette, ordinateur et casque. Pour Ubisoft, '
+                           'Arcade met Sargon devant des millions de joueurs qui n’auraient '
+                           'peut-être jamais acheté le jeu au prix fort. Pour les joueurs, le '
+                           'risque disparaît : affrontez le boss le plus dur, perdez-vous dans le '
+                           'palais, et si les pouvoirs du temps vous accrochent, tout le voyage '
+                           'est déjà à vous.'),
+                          ('p',
+                           'Cela relève aussi la barre de ce que « jouer gratuitement » devrait '
+                           'procurer comme sensation. Sur GoPlayNova, nous proposons plus de 120 '
+                           'jeux qui démarrent instantanément dans le navigateur, sans '
+                           'téléchargement, et de nouveaux jeux s’ajoutent en permanence ; Apple '
+                           'Arcade, lui, offre son catalogue pour un abonnement mensuel, sans '
+                           'publicité ni achats intégrés. Les modèles diffèrent, mais la promesse '
+                           'se ressemble : respecter le joueur, supprimer les frictions, et '
+                           'laisser le jeu lui-même convaincre. La sélection Arcade de décembre, '
+                           'avec un chef-d’œuvre metroidvania à côté de Plants vs. Zombies: '
+                           'Replanted, prouve qu’un abonnement peut servir les joueurs hardcore et '
+                           'les joueurs occasionnels le même jour.'),
+                          ('p',
+                           'Que vous vous abonniez pour Sargon seul ou que vous le découvriez '
+                           'entre d’autres pépites Arcade, The Lost Crown+ est la façon définitive '
+                           'de jouer sur les appareils Apple : chaque mode, chaque épreuve, chaque '
+                           'amulette et toute l’histoire de Mask of Darkness au même endroit. Le '
+                           'mont Qaf vous attend, le temps est brisé, et cette fois l’aventure '
+                           'complète tient dans votre poche. Nous continuerons à suivre les plus '
+                           'grosses sorties de décembre dans nos articles, ainsi que les tendances '
+                           'du navigateur qui permettent à chacun de jouer instantanément, où '
+                           'qu’il soit.'),
+                          ('h2', 'Questions fréquentes sur Prince of Persia: The Lost Crown+'),
+                          ('p',
+                           'Quand Prince of Persia: The Lost Crown+ est-il arrivé sur Apple Arcade '
+                           '? Il est sorti le 3 décembre 2026, parmi les quatre jeux qui ont '
+                           'rejoint le service ce jour-là, et il est jouable sur iPhone, iPad, Mac '
+                           'et Apple Vision Pro.'),
+                          ('p',
+                           'La version Apple Arcade inclut-elle tous les DLC ? Oui. Elle comprend '
+                           'le jeu de base complet, plus les mises à jour The Warrior’s Path, Boss '
+                           'Attack et Divine Trials et le DLC narratif Mask of Darkness, sans '
+                           'publicité ni achats intégrés.'),
+                          ('p',
+                           'Qu’ajoute Mask of Darkness ? Une nouvelle intrigue dans le Palais '
+                           'Mental de Radjen, avec trois nouveaux biomes, un nouveau méchant '
+                           'principal, trois nouveaux boss, trois nouvelles Amulettes, cinq '
+                           'nouveaux types d’ennemis et plus de dix nouveaux éléments de '
+                           'gameplay.'),
+                          ('p',
+                           'Combien coûte Apple Arcade ? Aux États-Unis, 6,99 dollars par mois '
+                           'après un mois d’essai gratuit, et un abonnement peut être partagé avec '
+                           'jusqu’à cinq autres membres de la famille. Les prix varient selon les '
+                           'pays.')]},
+          'es': {'title': 'Prince of Persia: The Lost Crown+ llega a Apple Arcade: la edición '
+                          'completa con todos los DLC',
+                 'excerpt': 'Prince of Persia: The Lost Crown+ se unió a Apple Arcade el 3 de '
+                            'diciembre de 2026 como la versión más completa del aclamado '
+                            'metroidvania de Ubisoft: el juego base completo más The Warrior’s '
+                            'Path, Boss Attack, Divine Trials y el DLC de historia Mask of '
+                            'Darkness, sin anuncios ni compras dentro de la aplicación en iPhone, '
+                            'iPad, Mac y Apple Vision Pro.',
+                 'seo_title': 'Prince of Persia: The Lost Crown+ en Apple Arcade: edición completa '
+                              'y DLC | Noticias de juegos gratis online',
+                 'seo_desc': 'Prince of Persia: The Lost Crown+ llegó a Apple Arcade el 3 de '
+                             'diciembre de 2026 con Mask of Darkness y todas las actualizaciones '
+                             'incluidas. Guía completa de la aventura de Sargón y juegos gratis '
+                             'online para jugar ahora.',
+                 'body': [('p',
+                           'Prince of Persia: The Lost Crown+ en Apple Arcade es una de las '
+                           'mejores sorpresas por suscripción de diciembre de 2026. El aclamado '
+                           'juego de acción, aventura y plataformas de Ubisoft llegó al servicio '
+                           'de Apple el 3 de diciembre de 2026, y el pequeño signo más del título '
+                           'importa: no es una adaptación móvil recortada, sino lo que Ubisoft '
+                           'considera la versión más completa para móvil y Mac. Los suscriptores '
+                           'reciben el juego base íntegro con las actualizaciones The Warrior’s '
+                           'Path, Boss Attack y Divine Trials y la expansión de historia Mask of '
+                           'Darkness, todo incluido, sin anuncios ni compras dentro de la '
+                           'aplicación. Para quienes disfrutan de los juegos gratis online, las '
+                           'plataformas y la exploración metroidvania, recuerda que algunas de las '
+                           'aventuras más grandes del año ya llegan también por suscripción, no '
+                           'solo en tiendas.'),
+                          ('h2', '¿Qué se lanzó exactamente en Apple Arcade el 3 de diciembre?'),
+                          ('p',
+                           'The Lost Crown+ fue uno de los cuatro juegos que llegaron a Apple '
+                           'Arcade el 3 de diciembre de 2026, junto a Plants vs. Zombies: '
+                           'Replanted, solitaire(ish) y LEGO DUPLO Playtime. Funciona en iPhone, '
+                           'iPad, Mac y Apple Vision Pro: una sola suscripción cubre el teléfono '
+                           'del bolsillo y la pantalla grande de casa. Apple Arcade cuesta 6,99 '
+                           'dólares al mes en Estados Unidos tras un mes de prueba gratuita, y se '
+                           'puede compartir con hasta cinco familiares más, lo que hace '
+                           'especialmente rentable un juego largo y rico como este durante las '
+                           'fiestas.'),
+                          ('p',
+                           'El momento es acertado. The Lost Crown conquistó primero a crítica y '
+                           'jugadores como lanzamiento premium en consola y PC, y en abril de 2025 '
+                           'llegó a iOS y Android como descarga gratuita con desbloqueo de pago '
+                           'del juego completo, con Mask of Darkness aparte. En Apple Arcade ese '
+                           'rompecabezas desaparece: todo queda en un único paquete definitivo '
+                           'desde el primer toque. Sin expansión que comprar, sin moneda que '
+                           'recargar y sin anuncios entre intentos contra un jefe: solo Sargón, el '
+                           'monte Qaf y un reino trastocado por el tiempo al que salvar.'),
+                          ('h2',
+                           'Sargón, el monte Qaf y un metroidvania construido sobre el tiempo'),
+                          ('p',
+                           'Encarnas a Sargón, el miembro más joven de los Inmortales, guerreros '
+                           'persas de élite enviados a rescatar al príncipe Ghassan del maldito '
+                           'monte Qaf. No es una fortaleza cualquiera: allí el tiempo está roto, '
+                           'las salas resuenan con otras épocas, enemigos congelados durante '
+                           'siglos vuelven a moverse y el palacio es tanto un puzle como un campo '
+                           'de batalla. La historia mezcla mitología persa con un misterio sobre '
+                           'el pasado de Sargón, y se desvela explorando, sin largas '
+                           'interrupciones, con un ritmo ágil en teléfono o tableta.'),
+                          ('p',
+                           'Como metroidvania, The Lost Crown te tienta con puertas que no puedes '
+                           'abrir y salientes inalcanzables, hasta que un nuevo Poder del Tiempo '
+                           'lo cambia todo. Sargón aprende a impulsarse por el aire, crear una '
+                           'sombra de sí mismo y regresar a ella, y doblar el tiempo hasta '
+                           'convertir las plataformas en una danza. El combate es igual de '
+                           'expresivo: hojas gemelas, arco, paradas, combos aéreos y Resplandores '
+                           'de Athra con ataques especiales espectaculares. Si te gusta explorar, '
+                           'desbloquear y volver más fuerte, te sentirás en casa en nuestros '
+                           '{cat:arcade|juegos arcade} y en aventuras como '
+                           '{game:hidden-treasure|Hidden Treasure} en GoPlayNova, donde la '
+                           'curiosidad siempre tiene recompensa.'),
+                          ('h2',
+                           'Todas las actualizaciones y DLC están incluidos en la edición plus'),
+                          ('p',
+                           'The Warrior’s Path es para quienes quieren que la aventura devuelva '
+                           'los golpes. Su modo Muerte Permanente da una sola vida, sin segunda '
+                           'oportunidad, y convierte cada foso de pinchos y cada jefe en una '
+                           'decisión de verdad, mientras que Speedrun permite competir contra tus '
+                           'mejores tiempos por el monte Qaf. Las pistas para hallar todos los '
+                           'objetos de lore ayudan a los completistas a conocer la historia entera '
+                           'sin vagar horas por el palacio. En conjunto, alargan una campaña '
+                           'generosa y permiten rejugarla con reglas muy distintas.'),
+                          ('p',
+                           'Boss Attack responde a la petición más habitual de los fans de la '
+                           'acción: déjame repetir ese jefe. Boss Revenge permite repetir combates '
+                           'individuales cuando quieras, ideal para practicar una parada o enseñar '
+                           'a un amigo el duelo que te detuvo una tarde entera. Boss Rush va más '
+                           'lejos: los jefes principales, uno tras otro, en una exigente sucesión. '
+                           'Divine Trials añade desafíos de combate, plataformas y puzles con '
+                           'cuatro Amuletos más, y los Amuletos importan porque remodelan la '
+                           'configuración de Sargón, desde las recompensas por parar hasta su '
+                           'supervivencia.'),
+                          ('p',
+                           'La joya de la corona es Mask of Darkness, el DLC de historia que antes '
+                           'costaba un extra. La asesina Radjen, una de los Inmortales, atrapa a '
+                           'Sargón en su Palacio Mental, una prisión surrealista de recuerdos y '
+                           'amenazas. La expansión trae una historia nueva, tres biomas, un nuevo '
+                           'villano principal, tres jefes, tres Amuletos, cinco tipos de enemigos '
+                           'y más de diez elementos de juego nuevos para renovar combate y '
+                           'plataformas. Dura varias horas: los jugadores de Arcade no reciben una '
+                           'demo, sino la saga completa, final incluido.'),
+                          ('h2',
+                           'Controles táctiles, mandos y accesibilidad en los dispositivos Apple'),
+                          ('p',
+                           'Un plataformas de precisión vive o muere por sus controles, y la '
+                           'edición de Arcade conserva los puntos fuertes de la versión móvil. '
+                           'Funciona a 60 fotogramas por segundo, admite mandos externos y '
+                           'controles táctiles, y permite reasignar botones y personalizar los '
+                           'controles en pantalla, moviendo y redimensionando los botones '
+                           'virtuales hasta adaptarlos a tus manos. Importa en un juego donde un '
+                           'salto tardío o una parada a destiempo puede acabar una partida en '
+                           'Muerte Permanente.'),
+                          ('p',
+                           'La accesibilidad también viaja con el juego: poción automática, parada '
+                           'automática y ralentización del tiempo permiten disfrutar del monte Qaf '
+                           'a tu ritmo. Los ajustes de dificultad y orientación dejan que los '
+                           'recién llegados se apoyen en el mapa y los fragmentos de memoria '
+                           '—capturas fijadas en el mapa para recordar una puerta cerrada—, '
+                           'mientras los veteranos suben el desafío. Es la filosofía que valoramos '
+                           'en los juegos gratis online: fácil de empezar, honesta en su '
+                           'profundidad y respetuosa con tu tiempo. Para una sesión corta entre '
+                           'expediciones, nuestros {articles|artículos de videojuegos} y los '
+                           'puzles de {game:escape-room-mysteries|Escape Room Mysteries} están a '
+                           'un toque.'),
+                          ('h2',
+                           'Por qué este lanzamiento importa para las suscripciones y los juegos '
+                           'gratis online'),
+                          ('p',
+                           'The Lost Crown+ muestra hacia dónde va el juego premium en móvil. Una '
+                           'aventura de consola completa y aclamada, con su expansión de pago, '
+                           'ahora vive en una suscripción familiar junto a puzles familiares y '
+                           'juegos acogedores, jugable en teléfono, tableta, ordenador y visor. '
+                           'Para Ubisoft, Arcade pone a Sargón ante millones de jugadores que '
+                           'quizá nunca lo habrían comprado. Para los jugadores, elimina el '
+                           'riesgo: prueba el jefe más difícil, recorre el palacio y, si los '
+                           'poderes temporales te convencen, el viaje ya es tuyo.'),
+                          ('p',
+                           'También eleva el listón de lo que debe sentirse como «gratis para '
+                           'jugar». En GoPlayNova ofrecemos más de 120 juegos que empiezan al '
+                           'instante en el navegador, sin descargas, y añadimos novedades '
+                           'constantemente; Apple Arcade ofrece su catálogo por una cuota mensual, '
+                           'sin anuncios ni compras internas. Los modelos difieren, pero la '
+                           'promesa rima: respetar al jugador, eliminar fricciones y dejar que el '
+                           'juego convenza. La selección de diciembre, con una obra maestra '
+                           'metroidvania junto a Plants vs. Zombies: Replanted, demuestra que una '
+                           'suscripción puede servir el mismo día a jugadores exigentes y '
+                           'ocasionales.'),
+                          ('p',
+                           'Te suscribas solo por Sargón o lo descubras entre otras joyas de '
+                           'Arcade, The Lost Crown+ es la forma definitiva de jugar en '
+                           'dispositivos Apple: todos los modos, pruebas y amuletos, y la historia '
+                           'completa de Mask of Darkness en un solo lugar. El monte Qaf espera, el '
+                           'tiempo está roto y la aventura completa cabe en tu bolsillo. '
+                           'Seguiremos los grandes lanzamientos de diciembre en nuestros '
+                           'artículos, junto a las tendencias del navegador que permiten jugar al '
+                           'instante en cualquier sitio.'),
+                          ('h2', 'Preguntas frecuentes sobre Prince of Persia: The Lost Crown+'),
+                          ('p',
+                           '¿Cuándo llegó Prince of Persia: The Lost Crown+ a Apple Arcade? El 3 '
+                           'de diciembre de 2026, como uno de los cuatro juegos que se unieron ese '
+                           'día al servicio, en iPhone, iPad, Mac y Apple Vision Pro.'),
+                          ('p',
+                           '¿La versión de Apple Arcade incluye todos los DLC? Sí: el juego base '
+                           'completo, The Warrior’s Path, Boss Attack, Divine Trials y el DLC de '
+                           'historia Mask of Darkness, sin anuncios ni compras dentro de la '
+                           'aplicación.'),
+                          ('p',
+                           '¿Qué añade Mask of Darkness? Una historia nueva en el Palacio Mental '
+                           'de Radjen, con tres biomas, un nuevo villano principal, tres jefes, '
+                           'tres Amuletos, cinco tipos de enemigos y más de diez elementos de '
+                           'juego nuevos.'),
+                          ('p',
+                           '¿Cuánto cuesta Apple Arcade? En Estados Unidos, 6,99 dólares al mes '
+                           'tras un mes de prueba gratuita, compartible con hasta cinco familiares '
+                           'más. Los precios varían según el país.')]},
+          'pt': {'title': 'Prince of Persia: The Lost Crown+ chega ao Apple Arcade: a edição '
+                          'completa com todos os DLC',
+                 'excerpt': 'Prince of Persia: The Lost Crown+ entrou no Apple Arcade a 3 de '
+                            'dezembro de 2026 como a versão mais completa do aclamado metroidvania '
+                            'da Ubisoft: o jogo base completo mais The Warrior’s Path, Boss '
+                            'Attack, Divine Trials e o DLC de história Mask of Darkness, sem '
+                            'anúncios nem compras dentro da aplicação no iPhone, iPad, Mac e Apple '
+                            'Vision Pro.',
+                 'seo_title': 'Prince of Persia: The Lost Crown+ no Apple Arcade: edição completa '
+                              'e todos os DLC | Notícias de Jogos Grátis Online',
+                 'seo_desc': 'Prince of Persia: The Lost Crown+ foi lançado no Apple Arcade a 3 de '
+                             'dezembro de 2026 com Mask of Darkness e todas as atualizações '
+                             'incluídas. Guia completo da aventura de Sargon e jogos grátis online '
+                             'para jogar já.',
+                 'body': [('p',
+                           'Prince of Persia: The Lost Crown+ no Apple Arcade é uma das melhores '
+                           'surpresas de subscrição deste mês de dezembro de 2026. O aclamado jogo '
+                           'de ação, aventura e plataformas da Ubisoft entrou no serviço de '
+                           'subscrição de jogos da Apple a 3 de dezembro de 2026, e o pequeno '
+                           'sinal de mais no título faz toda a diferença: não se trata de uma '
+                           'versão móvel reduzida, mas daquilo que a Ubisoft apresenta como a '
+                           'versão mais completa do jogo para quem joga no telemóvel e no Mac. Os '
+                           'subscritores recebem o jogo base completo, juntamente com as '
+                           'atualizações The Warrior’s Path, Boss Attack e Divine Trials e a '
+                           'expansão de história Mask of Darkness, tudo incluído, sem anúncios e '
+                           'sem compras dentro da aplicação. Para quem gosta de jogos grátis '
+                           'online, jogos de plataformas e da exploração típica dos metroidvania, '
+                           'é mais uma prova de que algumas das maiores aventuras do ano já chegam '
+                           'também através de subscrições, e não apenas das lojas.'),
+                          ('h2', 'O que foi exatamente lançado no Apple Arcade a 3 de dezembro?'),
+                          ('p',
+                           'The Lost Crown+ foi um dos quatro jogos que entraram no Apple Arcade a '
+                           '3 de dezembro de 2026, ao lado de Plants vs. Zombies: Replanted, '
+                           'solitaire(ish) e LEGO DUPLO Playtime. Funciona no iPhone, iPad, Mac e '
+                           'Apple Vision Pro, pelo que uma única subscrição cobre tanto o '
+                           'telemóvel que traz no bolso como o ecrã maior que tem em casa. O Apple '
+                           'Arcade custa 6,99 dólares por mês nos Estados Unidos, depois de um mês '
+                           'de período de teste gratuito, e uma subscrição pode ser partilhada com '
+                           'até cinco outros membros da família, o que torna um jogo longo e rico '
+                           'como este especialmente vantajoso durante a época festiva.'),
+                          ('p',
+                           'O momento foi bem escolhido. The Lost Crown conquistou primeiro a '
+                           'crítica e os jogadores como lançamento premium para consolas e PC, e '
+                           'depois chegou ao iOS e ao Android em abril de 2025 como descarga '
+                           'gratuita com desbloqueio pago do jogo completo, com Mask of Darkness '
+                           'vendido separadamente. No Apple Arcade, essa manta de retalhos '
+                           'desaparece: está tudo reunido num único pacote definitivo logo desde o '
+                           'primeiro toque. Não há expansão separada para comprar, nem moeda para '
+                           'recarregar, nem anúncios à espera entre tentativas contra um chefe — '
+                           'apenas Sargon, o Monte Qaf e um reino distorcido pelo tempo para '
+                           'salvar.'),
+                          ('h2', 'Sargon, o Monte Qaf e um metroidvania construído sobre o tempo'),
+                          ('p',
+                           'Encarnamos Sargon, o membro mais novo dos Imortais, um grupo de elite '
+                           'de guerreiros persas enviado para resgatar o Príncipe Ghassan do '
+                           'amaldiçoado Monte Qaf. A montanha não é uma fortaleza qualquer: o '
+                           'próprio tempo está quebrado naquele lugar, por isso as salas ecoam '
+                           'outras eras, inimigos congelados durante séculos voltam subitamente a '
+                           'mexer-se e o palácio torna-se tanto um enigma como um campo de '
+                           'batalha. A história mistura mitologia persa com um mistério pessoal '
+                           'sobre o passado do próprio Sargon e vai-se revelando através da '
+                           'exploração, em vez de longas interrupções, o que mantém um ritmo ágil '
+                           'num telemóvel ou tablet.'),
+                          ('p',
+                           'Como metroidvania, The Lost Crown está constantemente a provocar-nos '
+                           'com portas que ainda não conseguimos abrir e plataformas que ainda não '
+                           'alcançamos — até um novo Poder do Tempo mudar tudo. Sargon aprende a '
+                           'impulsionar-se pelo ar, a criar uma sombra de si mesmo e a regressar a '
+                           'ela, e a dobrar o tempo de formas que transformam as plataformas numa '
+                           'verdadeira dança. O combate é igualmente expressivo: lâminas gémeas, '
+                           'um arco, defesas no momento certo, combos aéreos e Athra Surges que '
+                           'libertam ataques especiais espetaculares. Se gosta deste ciclo de '
+                           'explorar, desbloquear e voltar mais forte, vai sentir-se em casa nos '
+                           'nossos {cat:arcade|jogos de arcade} e em aventuras de caça ao tesouro '
+                           'como {game:hidden-treasure|Hidden Treasure}, no GoPlayNova, onde a '
+                           'curiosidade é sempre recompensada.'),
+                          ('h2', 'Todas as atualizações e DLC estão incluídos na edição “mais”'),
+                          ('p',
+                           'A atualização The Warrior’s Path é para quem quer que a aventura '
+                           'responda à altura. O modo Permadeath dá-nos uma única vida, sem '
+                           'segunda oportunidade, transformando cada fosso de espigões e cada '
+                           'arena de chefe numa decisão a sério, enquanto o modo Speedrun nos '
+                           'permite correr contra os nossos melhores tempos pelo Monte Qaf. Um '
+                           'sistema de pistas para encontrar todos os itens de lore ajuda quem '
+                           'quer completar tudo e conhecer a história inteira sem vaguear pelo '
+                           'palácio durante horas. Em conjunto, estes modos prolongam uma campanha '
+                           'já generosa e transformam-na num jogo que podemos repetir com regras '
+                           'completamente diferentes.'),
+                          ('p',
+                           'Boss Attack responde ao pedido mais comum dos fãs de ação: deixem-me '
+                           'enfrentar esse chefe outra vez. Boss Revenge permite repetir combates '
+                           'individuais contra chefes sempre que quisermos, o que é perfeito para '
+                           'treinar o momento certo de uma defesa ou mostrar a um amigo o duelo '
+                           'que nos travou durante uma noite inteira. Boss Rush vai ainda mais '
+                           'longe e atira-nos os chefes principais um a seguir ao outro, numa '
+                           'única e exigente sequência de desafios. Divine Trials, por sua vez, '
+                           'acrescenta desafios extra de combate, plataformas e enigmas, com mais '
+                           'quatro Amuletos para conquistar — e os Amuletos importam, porque '
+                           'remodelam a construção de Sargon, melhorando tudo, desde as '
+                           'recompensas das defesas até à capacidade de sobrevivência.'),
+                          ('p',
+                           'A joia da coroa é Mask of Darkness, o DLC de história que antes '
+                           'custava dinheiro extra. A assassina Radjen, uma dos Imortais, '
+                           'aprisiona Sargon dentro do seu Palácio da Mente, uma prisão surreal '
+                           'construída a partir de memória e ameaça. A expansão traz uma história '
+                           'completamente nova, três novos biomas, um novo vilão principal, três '
+                           'novos chefes, três novos Amuletos, cinco novos tipos de inimigos e '
+                           'mais de dez novos elementos de jogabilidade para combates e '
+                           'plataformas renovados. Dura várias horas, por isso quem joga no Arcade '
+                           'não recebe uma demonstração da expansão — recebe a saga completa, com '
+                           'final incluído.'),
+                          ('h2',
+                           'Controlos táteis, comandos e acessibilidade nos dispositivos Apple'),
+                          ('p',
+                           'Um jogo de plataformas de precisão vive ou morre pelos seus controlos, '
+                           'e a edição do Arcade mantém os pontos fortes da versão móvel já '
+                           'existente. Corre a 60 fotogramas por segundo, suporta comandos '
+                           'externos além dos controlos táteis e permite remapear totalmente os '
+                           'botões e personalizar os controlos no ecrã, para podermos mover e '
+                           'redimensionar os botões virtuais até se ajustarem às nossas mãos. Isso '
+                           'faz diferença num jogo em que um salto tardio ou uma defesa fora de '
+                           'tempo pode terminar uma tentativa em Permadeath.'),
+                          ('p',
+                           'As opções de acessibilidade também acompanham o jogo, incluindo ajudas '
+                           'como poção automática, defesa automática e abrandamento do tempo, que '
+                           'permitem a mais jogadores desfrutar do Monte Qaf ao seu próprio ritmo. '
+                           'As definições de dificuldade e de orientação fazem com que os '
+                           'recém-chegados se possam apoiar no mapa e nos fragmentos de memória — '
+                           'capturas de ecrã que fixamos no mapa para nos lembrarmos de uma porta '
+                           'trancada — enquanto os veteranos aumentam o desafio. É a mesma '
+                           'filosofia acolhedora que valorizamos nos jogos grátis online: fácil de '
+                           'começar, honesta quanto à sua profundidade e respeitadora do tempo do '
+                           'jogador. Quando quiser uma sessão mais curta entre expedições, os '
+                           'nossos {articles|artigos de jogos} e os enigmas rápidos de '
+                           '{game:escape-room-mysteries|Escape Room Mysteries} estão apenas a um '
+                           'toque de distância.'),
+                          ('h2',
+                           'Porque é que este lançamento importa para as subscrições e para os '
+                           'jogos grátis online'),
+                          ('p',
+                           'The Lost Crown+ mostra para onde caminha o jogo móvel premium. Uma '
+                           'aventura de consola completa e aclamada pela crítica — com a sua '
+                           'expansão paga incluída — está agora dentro de uma subscrição familiar, '
+                           'ao lado de enigmas para toda a família e jogos acolhedores, e pode ser '
+                           'jogada no telemóvel, no tablet, no computador e nos óculos de '
+                           'realidade virtual. Para a Ubisoft, o Arcade coloca Sargon diante de '
+                           'milhões de jogadores que talvez nunca tivessem comprado o jogo '
+                           'diretamente. Para os jogadores, elimina o risco: experimente o chefe '
+                           'mais difícil, vagueie pelo palácio e, se os poderes do tempo o '
+                           'conquistarem, toda a viagem já é sua.'),
+                          ('p',
+                           'Também eleva a fasquia daquilo que “grátis para jogar” deve fazer-nos '
+                           'sentir. No GoPlayNova oferecemos mais de 120 jogos que começam '
+                           'instantaneamente no navegador, sem descargas, e novos jogos são '
+                           'acrescentados constantemente; o Apple Arcade oferece o seu catálogo '
+                           'por uma mensalidade, sem anúncios nem compras dentro da aplicação. Os '
+                           'modelos são diferentes, mas a promessa rima: respeitar o jogador, '
+                           'remover fricções e deixar que seja o próprio jogo a convencer. O '
+                           'alinhamento de dezembro do Arcade, com uma obra-prima metroidvania ao '
+                           'lado de Plants vs. Zombies: Replanted, prova que as subscrições '
+                           'conseguem servir jogadores hardcore e casuais no mesmo dia.'),
+                          ('p',
+                           'Quer subscreva apenas por Sargon, quer o descubra entre outras joias '
+                           'do Arcade, The Lost Crown+ é a forma definitiva de jogar nos '
+                           'dispositivos Apple: todos os modos, todos os desafios, todos os '
+                           'amuletos e toda a história de Mask of Darkness num só lugar. O Monte '
+                           'Qaf está à espera, o tempo está quebrado e, desta vez, a aventura '
+                           'completa cabe no seu bolso. Continuaremos a acompanhar os maiores '
+                           'lançamentos de dezembro nos nossos artigos, juntamente com as '
+                           'tendências dos jogos de navegador que permitem a qualquer pessoa jogar '
+                           'instantaneamente, em qualquer lugar.'),
+                          ('h2', 'Perguntas frequentes sobre Prince of Persia: The Lost Crown+'),
+                          ('p',
+                           'Quando chegou Prince of Persia: The Lost Crown+ ao Apple Arcade? Foi '
+                           'lançado a 3 de dezembro de 2026, como um dos quatro jogos que entraram '
+                           'no serviço nesse dia, e pode ser jogado no iPhone, iPad, Mac e Apple '
+                           'Vision Pro.'),
+                          ('p',
+                           'A versão do Apple Arcade inclui todos os DLC? Sim. Inclui o jogo base '
+                           'completo, mais as atualizações The Warrior’s Path, Boss Attack e '
+                           'Divine Trials e o DLC de história Mask of Darkness, sem anúncios nem '
+                           'compras dentro da aplicação.'),
+                          ('p',
+                           'O que acrescenta Mask of Darkness? Uma nova história dentro do Palácio '
+                           'da Mente de Radjen, com três novos biomas, um novo vilão principal, '
+                           'três novos chefes, três novos Amuletos, cinco novos tipos de inimigos '
+                           'e mais de dez novos elementos de jogabilidade.'),
+                          ('p',
+                           'Quanto custa o Apple Arcade? Nos Estados Unidos custa 6,99 dólares por '
+                           'mês, depois de um mês de período de teste gratuito, e uma subscrição '
+                           'pode ser partilhada com até cinco outros membros da família. Os preços '
+                           'variam consoante o país.')]}}},{'slug': 'vrchat-steam-record-december-2026-89979-players-christmas-concert',
  'date': '2026-12-29',
  'hero': 'vrchat-steam-record-december-2026-vr-headset-photo.webp',
  'inline': 'vrchat-steam-record-december-2026-virtual-concert-art.webp',
