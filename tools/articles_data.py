@@ -15,7 +15,731 @@
 # Body blocks: ("h2", text) / ("p", text). Inline internal links:
 #   {game:<slug>|<label>}  {cat:<slug>|<label>}  {articles|<label>}
 # Arabic copy is Fusha (owner order). No invented statistics or fake news.
-ARTICLES = [
+ARTICLES = [{'slug': 'card-werewolf-buzzrow-academy-android-december-2026-solo-social-deduction',
+ 'date': '2026-12-29',
+ 'hero': 'card-werewolf-buzzrow-academy-android-december-2026-streamer-academy-art.webp',
+ 'inline': 'card-werewolf-buzzrow-academy-december-2026-playing-cards-photo.webp',
+ 'hero_kind': 'generated',
+ 'inline_kind': 'real',
+ 'inline_alt': {'en': 'Hands of two people playing a game of cards on a table, seen from above',
+                'ar': 'يدا شخصين يلعبان الورق على طاولة كما تُرى من الأعلى',
+                'fr': 'Mains de deux personnes jouant aux cartes sur une table, vues du dessus',
+                'es': 'Manos de dos personas jugando a las cartas en una mesa, vistas desde arriba',
+                'pt': 'Mãos de duas pessoas a jogar cartas numa mesa, vistas de cima'},
+ 'related': ['solitaire-royal', 'word-groups', 'escape-room-mysteries', 'mahjong-garden'],
+ 'i18n': {'en': {'title': 'Card Werewolf: Buzzrow Academy Is Out on Android — Werewolf for '
+                          'Introverts, No Lobby Required',
+                 'excerpt': 'Card Werewolf: Buzzrow Academy launched on Android on 28 December '
+                            '2026, completing a week-long rollout across Steam, iOS and Epic. The '
+                            'single-player social deduction card game replaces voice chat and '
+                            'arguing friends with word cards, a streamer academy and a time loop.',
+                 'seo_title': 'Card Werewolf Buzzrow Academy Android Release: Solo Werewolf Card '
+                              'Game | GoPlayNova',
+                 'seo_desc': 'Card Werewolf: Buzzrow Academy is out now on Android (28 Dec 2026), '
+                             'iOS, Steam and Epic. How the solo social deduction deckbuilder '
+                             'works, its 14 streamers, seven roles and offline play — plus free '
+                             'online games to play now.',
+                 'body': [('p',
+                           'Card Werewolf: Buzzrow Academy is officially out on Android, and it '
+                           'might be the most quietly clever trending game of the holiday week. '
+                           'Japanese studio GIGABIT GAME LAB launched the Android version on '
+                           'Google Play on 28 December 2026, completing a rapid cross-platform '
+                           'rollout that began on Steam on 22 December, reached iOS on 23 December '
+                           'and the Epic Games Store on 24 December. The pitch is irresistible for '
+                           'anyone who loves social deduction but hates organising it: this is '
+                           'Werewolf for introverts. No voice chat, no typing, no multiplayer '
+                           'lobby, no friends to schedule — just you, a deck of word cards, and '
+                           'fourteen streamer classmates trapped in a time loop. For fans of card '
+                           'games, deduction puzzles and free online games alike, it is a '
+                           'fascinating way to close the year.'),
+                          ('h2', 'What Card Werewolf is and where you can play it'),
+                          ('p',
+                           'Card Werewolf: Buzzrow Academy is a single-player social deduction '
+                           'card game with deckbuilding and time-loop storytelling. On Android and '
+                           'iOS it is free to play with ads, with an optional one-time purchase to '
+                           'remove them; the PC versions on Steam and Epic are paid releases '
+                           'without ads. It plays offline, in portrait mode, designed to be '
+                           'playable one-handed in spare moments — a design choice that will feel '
+                           'familiar to anyone who enjoys our {cat:cards|card games} here on '
+                           'GoPlayNova, where a good session fits into a coffee break.'),
+                          ('p',
+                           'The launch week also brought polish. Version 1.0.8, announced on 28 '
+                           'December alongside the Android release, added automatic dialogue '
+                           'progression with three reading speeds, reduced the PC installation '
+                           'size by roughly 53 percent, and fixed debate and localisation issues. '
+                           'That is a reassuring sign from a small indie team: the game arrived '
+                           'everywhere within a single week and was already being refined on '
+                           'launch day. It also supports 30 languages, an unusually generous '
+                           'number for a text-heavy deduction game, which should help it travel '
+                           'far beyond Japan.'),
+                          ('h2', 'A streamer academy, a time loop and the Fallen'),
+                          ('p',
+                           'You play Minato, a transfer student and small-time streamer who mostly '
+                           'opens card packs, newly arrived at Buzzrow Academy, a boarding school '
+                           'that trains the streamers of tomorrow. Something is wrong: some '
+                           'students have been consumed by a craving for attention, becoming the '
+                           'Fallen, and in the daily meeting you must work out who they are and '
+                           'send them to the Detox Room to rest. Win or lose, Minato wakes up to '
+                           'the exact same morning — the same corner, the same collision with the '
+                           'same student — trapped in a loop that only understanding can break.'),
+                          ('p',
+                           'The cast is the hook. There are 14 streamer classmates to get to know: '
+                           'an urban-legend theorist, an ASMRtist, a savage critic, a cozy '
+                           'lifestyle vlogger, a mukbang star, a serial apologizer, a beauty guru, '
+                           'a silent dancer, a read-aloud storyteller, a wildlife watcher, a '
+                           "self-proclaimed cat, a retro reviewer and a Let's Player among them. "
+                           'Every one is a favourite; every one is a suspect. Meetings start '
+                           'small, with just five students, and grow as the story goes on, '
+                           'eventually reaching up to fifteen participants, with new classmates, '
+                           'roles and cards added loop by loop.'),
+                          ('h2', 'Only two actions: Pass, or play a word card'),
+                          ('p',
+                           'The genius of the design is its restraint. In a debate you have '
+                           'exactly two actions: tap Pass to keep listening quietly, or play a '
+                           'word card to speak up. Your hand is made of words like Doubt, Defend '
+                           'and Agree, and you never type a single line. What moves the discussion '
+                           'is when you cut in, who you target and which card you play. Interrupt '
+                           'too often and your classmates may vote you out even when your logic is '
+                           'sound — a painfully realistic simulation of every group chat ever. '
+                           'Classmates think for themselves and play their own cards, backing up '
+                           'your point or defending you when your relationships are strong.'),
+                          ('p',
+                           'Seven roles keep the deduction fresh: Student, Fallen, Sleuth, '
+                           'Analyst, Moderator, Firestarter and the Fake. In some loops, you are '
+                           'one of the Fallen yourself, which flips the whole game from hunting to '
+                           'hiding. It is the same pleasure as a good logic puzzle — reading a '
+                           'board, weighing probabilities, committing to a move — and if that itch '
+                           'sounds familiar, our {cat:puzzle|puzzle games} and '
+                           '{game:word-groups|Word Groups} scratch it in short browser sessions.'),
+                          ('h2', 'Trust carries over: deckbuilding through friendship'),
+                          ('p',
+                           'The loop resets the day, but the trust you build stays. Allies who '
+                           'back you up in debate can be visited after school; deepening those '
+                           'bonds unlocks their personal stories and their signature word cards '
+                           'for your 10-card debate deck in future loops. So each run is both a '
+                           "deduction puzzle and a relationship investment: today's failed meeting "
+                           "teaches you who to befriend tomorrow, and tomorrow's stronger deck "
+                           'lets you steer a bigger, more dangerous meeting. It is a roguelite '
+                           'structure wearing a school uniform, and it solves the classic Werewolf '
+                           'problem — one bad game with strangers — by making every failure '
+                           'permanent progress.'),
+                          ('p',
+                           'That design also makes it a natural companion to browser play. Short, '
+                           'self-contained sessions with long-term unlocks are exactly why free '
+                           'online games thrive: you can play one loop on the bus, then come back '
+                           'to {game:solitaire-royal|Solitaire Royal} or a match-3 level at home, '
+                           'and both respect your time. Card Werewolf asks for a download, but its '
+                           'spirit — instant entry, clear rules, depth that grows — is the same '
+                           'one we build for here on GoPlayNova.'),
+                          ('h2', 'Why solo social deduction is a trend worth watching'),
+                          ('p',
+                           'Social deduction exploded through party games and streaming, but it '
+                           'has always had a barrier: you need a group, a schedule and a tolerance '
+                           'for being shouted at. Card Werewolf removes all three, and its '
+                           'holiday-week launch across four platforms in seven days shows how '
+                           'confident its small studio is. It joins a wider December pattern we '
+                           'have been following in our {articles|articles section}: focused indie '
+                           'games with one strong idea, launched everywhere at once, priced fairly '
+                           'or free with a single remove-ads purchase. If you have ever been '
+                           'curious about Werewolf or Mafia but found the rules and arguing '
+                           'intimidating, this is the gentlest possible door in — and if you '
+                           'already love them, it is the version you can play alone at midnight.'),
+                          ('h2', 'Frequently asked questions about Card Werewolf: Buzzrow Academy'),
+                          ('p',
+                           'When did Card Werewolf: Buzzrow Academy release and on which '
+                           'platforms? It launched on Steam on 22 December 2026, iOS on 23 '
+                           'December, the Epic Games Store on 24 December and Android via Google '
+                           'Play on 28 December 2026, completing its cross-platform rollout within '
+                           'one week.'),
+                          ('p',
+                           'Is Card Werewolf free to play? On Android and iOS, yes: it is free '
+                           'with ads, and an optional one-time purchase removes them. The PC '
+                           'versions on Steam and Epic are paid releases without ads. The game '
+                           'supports offline single-player play and 30 languages.'),
+                          ('p',
+                           'How do you play a social deduction game alone? With word cards. In '
+                           'each meeting you either Pass to listen or play cards such as Doubt, '
+                           'Defend and Agree to influence the debate, identify the Fallen among 14 '
+                           'streamer classmates and send them to the Detox Room — while '
+                           'remembering that interrupting too often can get you voted out.'),
+                          ('p',
+                           'What carries over between time loops? Trust. The day resets to the '
+                           'same morning, but bonds with classmates persist: visiting allies after '
+                           'school unlocks their stories and signature word cards for your 10-card '
+                           'debate deck, and meetings grow from five students to as many as '
+                           'fifteen with seven possible roles.')]},
+          'ar': {'title': 'Card Werewolf: Buzzrow Academy — لعبة الاستنتاج الاجتماعي التي تصل إلى '
+                          'أندرويد',
+                 'excerpt': 'لعبة ورق فردية من الاستوديو الياباني GIGABIT GAME LAB تحوّل لعبة '
+                            'المستذئب الاجتماعية إلى نقاش بالبطاقات داخل أكاديمية لصنّاع البث، وقد '
+                            'وصلت إلى أندرويد في 28 ديسمبر 2026 بعد إصدارات iOS وSteam وEpic.',
+                 'seo_title': 'Card Werewolf: Buzzrow Academy على أندرويد | لعبة استنتاج اجتماعي '
+                              'بالبطاقات',
+                 'seo_desc': 'كل ما تريد معرفته عن Card Werewolf: Buzzrow Academy: قصة أكاديمية '
+                             'صنّاع البث، بطاقات الشك والدفاع والموافقة، الأدوار السبعة، مواعيد '
+                             'الإطلاق على أندرويد وiOS وSteam وEpic، ودعم 30 لغة.',
+                 'body': [('p',
+                           'وصلت لعبة Card Werewolf: Buzzrow Academy إلى هواتف أندرويد عبر متجر '
+                           'Google Play في 28 ديسمبر 2026، لتكمل بذلك أسبوعاً مزدحماً من الإطلاقات '
+                           'المتتابعة على المنصات المختلفة. اللعبة من تطوير الاستوديو الياباني '
+                           'GIGABIT GAME LAB، وهي لعبة ورق فردية من نوع الاستنتاج الاجتماعي، يصفها '
+                           'صانعوها بأنها «لعبة مستذئب للانطوائيين». هذا الوصف وحده يكشف فكرتها '
+                           'الأساسية: أخذ التوتر النفسي المعروف في ألعاب الأدوار الخفية والتصويت، '
+                           'وتقديمه في تجربة فردية هادئة لا تحتاج إلى مجموعة أصدقاء ولا إلى '
+                           'محادثات صوتية، بل تعتمد على قراءة الكلمات واختيار البطاقة المناسبة في '
+                           'اللحظة المناسبة. وإذا كنت من محبي {cat:cards|ألعاب الورق} '
+                           'و{cat:puzzle|ألعاب الألغاز} التي تعتمد على التفكير أكثر من سرعة رد '
+                           'الفعل، فهذه اللعبة تستحق أن تتعرف عليها عن قرب.'),
+                          ('h2', 'ما هي Card Werewolf: Buzzrow Academy؟'),
+                          ('p',
+                           'في ألعاب المستذئب التقليدية يجلس اللاعبون حول طاولة، ويحاول أغلبهم '
+                           'اكتشاف من يخفي دوراً شريراً بينما يتظاهر بالبراءة. أما هنا فأنت تلعب '
+                           'وحدك، وتدير النقاش كله ببطاقات كلمات بدلاً من الكلام المباشر. هذا '
+                           'التحول يجعل التجربة مناسبة لمن يحبون أجواء الشك والتحليل لكنهم لا '
+                           'يفضلون الضغط الاجتماعي الحقيقي أو الجدال بصوت مرتفع. كل جولة هي اجتماع '
+                           'نقاشي داخل أكاديمية داخلية لصنّاع البث المباشر، وعليك أن تقرأ ما يقوله '
+                           'زملاؤك، وتلاحظ التناقضات، وتقرر متى تتدخل ومتى تصمت. الصمت نفسه قرار '
+                           'مهم في هذه اللعبة، لأن التدخل الزائد قد ينقلب ضدك، كما سنرى بعد قليل. '
+                           'وبذلك تتحول اللعبة إلى اختبار لذكائك الاجتماعي وقدرتك على ضبط النفس في '
+                           'آن واحد.'),
+                          ('h2', 'القصة: حلقة زمنية داخل أكاديمية لصنّاع البث'),
+                          ('p',
+                           'تدور الأحداث داخل أكاديمية داخلية مخصصة لصنّاع البث المباشر، حيث يعيش '
+                           'الطلاب ويدرسون وهم يسعون وراء الانتباه والشهرة. تلعب دور الطالب '
+                           'المنتقل حديثاً ميناتو (Minato)، الذي يجد نفسه وسط 14 زميلاً من صنّاع '
+                           'البث، لكل منهم شخصيته وحضوره الخاص. لكن بين هؤلاء الطلاب يختبئ '
+                           '«الساقطون» (Fallen)، وهم من تحوّل هوسهم بالانتباه إلى شيء مظلم وخطير. '
+                           'مهمتك هي كشف هويتهم وإرسالهم إلى «غرفة إزالة السموم» (Detox Room) قبل '
+                           'أن يفسدوا الأجواء على الجميع. وتزيد الحلقة الزمنية القصة تعقيداً '
+                           'وإثارة، لأن الأيام تتكرر وتمنحك فرصة جديدة لتصحيح أخطائك، بينما تبقى '
+                           'العلاقات والثقة التي بنيتها حاضرة عبر الحلقات، فلا تبدأ من الصفر في كل '
+                           'مرة.'),
+                          ('h2', 'طريقة اللعب: حركتان فقط، لكن القرار صعب'),
+                          ('p',
+                           'بساطة التحكم هي سر قوة اللعبة. لا تملك سوى حركتين: إما أن تمرر الدور '
+                           'وتصمت (Pass)، وإما أن تلعب بطاقة كلمة من ثلاث فئات: الشك (Doubt) '
+                           'لاتهام زميل أو التشكيك في كلامه، والدفاع (Defend) لحماية شخص تثق به، '
+                           'والموافقة (Agree) لتأييد ما قيل وبناء تحالف مع قائله. تبدو الخيارات '
+                           'قليلة، لكن توقيتها هو كل شيء؛ فبطاقة شك في لحظة خاطئة قد تجعل الجميع '
+                           'يراك مثيراً للفتنة، وبطاقة دفاع عن الشخص الخطأ قد تربط مصيرك بمصيره. '
+                           'واللعبة تعاقب الإفراط في المقاطعة بوضوح: إذا قاطعت النقاش كثيراً، فقد '
+                           'يصوّت الطلاب على إخراجك أنت من الاجتماع. لذلك عليك أن توازن بين إثبات '
+                           'حضورك والحفاظ على صورتك الهادئة الموثوقة، وهذا التوازن هو قلب التجربة '
+                           'كلها.'),
+                          ('h2', 'اجتماعات تكبر وأدوار سبعة تغيّر كل جولة'),
+                          ('p',
+                           'تبدأ الاجتماعات بخمسة طلاب فقط، وهو عدد يتيح لك تعلم الإيقاع وفهم '
+                           'شخصيات من حولك بهدوء. ثم تتسع الدائرة تدريجياً حتى تصل إلى 15 طالباً '
+                           'في الاجتماع الواحد، فتزداد الأصوات والاتهامات والتحالفات، ويصبح تتبع '
+                           'من قال ماذا مهمة حقيقية. وتتوزع الأدوار على سبعة أنواع: الطالب '
+                           '(Student)، والساقط (Fallen)، والمحقق (Sleuth)، والمحلل (Analyst)، '
+                           'والمشرف (Moderator)، ومشعل الفتنة (Firestarter)، والمزيف (Fake). كل '
+                           'دور يغيّر طريقة قراءتك للنقاش وهدفك منه، والأهم أنك أنت نفسك قد تكون '
+                           'أحياناً في دور الساقط، فتنقلب مهمتك رأساً على عقب وتصبح مطالباً بإخفاء '
+                           'حقيقتك وتوجيه الشكوك نحو غيرك. هذا التنوع يجعل كل جولة مختلفة عن '
+                           'سابقتها حتى لو تشابهت الوجوه.'),
+                          ('h2', 'الثقة عبر الحلقات وبطاقات الكلمات المميزة'),
+                          ('p',
+                           'لا تنتهي اللعبة عند حدود الاجتماع، لأن العلاقات التي تبنيها مع زملائك '
+                           'تستمر عبر الحلقات الزمنية. يمكنك زيارة الحلفاء بعد انتهاء اليوم '
+                           'الدراسي والتقرب منهم، وهذا يفتح لك بطاقات كلمات مميزة خاصة بكل شخصية، '
+                           'تضيفها إلى مجموعة نقاشك المكونة من 10 بطاقات. بهذا تصبح إدارة المجموعة '
+                           'جزءاً من الاستراتيجية: أي البطاقات تحملها معك إلى الاجتماع القادم؟ وهل '
+                           'تفضل بطاقات هجومية تشكك وتتهم، أم بطاقات دفاعية تحمي حلفاءك وتبني '
+                           'صورتك؟ ومع تقدمك تتعرف على شخصيات الزملاء الأربعة عشر بعمق أكبر، فتصبح '
+                           'قراءة تصرفاتهم أسهل، لكن الشك لا يختفي أبداً، لأن الدور الذي يخفيه كل '
+                           'واحد منهم يتغير من جولة إلى أخرى. وهكذا تجمع اللعبة بين متعة القصة '
+                           'ومتعة بناء المجموعات في تجربة واحدة متماسكة.'),
+                          ('h2', 'الإطلاق على المنصات ونموذج اللعب المجاني'),
+                          ('p',
+                           'جاء إطلاق اللعبة متدرجاً خلال أيام قليلة في نهاية ديسمبر 2026: صدرت '
+                           'على Steam في 22 ديسمبر، ثم على iOS في 23 ديسمبر، ثم على Epic في 24 '
+                           'ديسمبر، وأخيراً على أندرويد عبر Google Play في 28 ديسمبر. على الهواتف '
+                           'تعتمد اللعبة نموذج اللعب المجاني المدعوم بالإعلانات، مع خيار شراء لمرة '
+                           'واحدة يزيل الإعلانات نهائياً لمن يفضل تجربة نظيفة. كما تدعم اللعب دون '
+                           'اتصال بالإنترنت، وتعمل بالوضع العمودي وبيد واحدة، وهو ما يجعلها مناسبة '
+                           'لجلسات قصيرة في المواصلات أو قبل النوم. وتدعم اللعبة 30 لغة، ما يفتح '
+                           'بابها أمام جمهور واسع حول العالم. أما التحديث 1.0.8 الصادر في 28 '
+                           'ديسمبر فقد أضاف الحوار التلقائي بثلاث سرعات للقراءة، وقلّص حجم التثبيت '
+                           'على الحاسوب بنحو 53 في المئة، وهي تحسينات عملية تدل على اهتمام '
+                           'الاستوديو بتجربة اللاعب منذ الأيام الأولى.'),
+                          ('h2', 'لمن تناسب هذه اللعبة؟'),
+                          ('p',
+                           'إذا كنت تحب ألعاب الاستنتاج والخداع لكنك تفضل اللعب وحدك وبهدوء، فهذه '
+                           'اللعبة مصممة لك تحديداً. وهي خيار ممتاز أيضاً لمحبي الروايات البصرية '
+                           'والقصص المدرسية، لأن الحلقة الزمنية والعلاقات بين الطلاب تمنح النقاشات '
+                           'معنى يتجاوز مجرد الفوز في جولة. وبينما تنتظر تحميلها، يمكنك الاستمتاع '
+                           'بمزيد من {cat:cards|ألعاب الورق المجانية} على موقعنا، مثل '
+                           '{game:solitaire-royal|Solitaire Royal} لعشاق السوليتير الكلاسيكية، أو '
+                           'تجربة {game:word-groups|Word Groups} إذا كانت الكلمات هي ملعبك المفضل، '
+                           'فهي قريبة في الروح من فكرة بطاقات الكلمات هنا. تذكّر أن موقعنا يقدم '
+                           '{cat:puzzle|ألغازاً} و{articles|مقالات} محدثة باستمرار عن أحدث '
+                           'الاتجاهات، وأن بابه مفتوح دائماً لمحبي ألعاب أونلاين مجانية على الهاتف '
+                           'والحاسوب دون تحميل.'),
+                          ('h2', 'الأسئلة الشائعة'),
+                          ('p',
+                           'هل لعبة Card Werewolf: Buzzrow Academy مجانية؟ على الهواتف نعم، فهي '
+                           'مجانية مع إعلانات، ويمكنك إزالة الإعلانات بشراء واحد لمرة واحدة. كما '
+                           'يمكنك اللعب دون اتصال بالإنترنت وبالوضع العمودي وبيد واحدة.'),
+                          ('p',
+                           'متى صدرت اللعبة وعلى أي منصات؟ صدرت على Steam في 22 ديسمبر 2026، وعلى '
+                           'iOS في 23 ديسمبر، وعلى Epic في 24 ديسمبر، وعلى أندرويد عبر Google Play '
+                           'في 28 ديسمبر 2026.'),
+                          ('p',
+                           'كيف تُلعب اللعبة؟ لديك حركتان فقط: تمرير الدور أو لعب بطاقة كلمة من '
+                           'فئات الشك والدفاع والموافقة. لكن الإفراط في مقاطعة النقاش قد يجعل '
+                           'الطلاب يصوّتون على إخراجك، لذلك يبقى التوقيت وضبط النفس أساس الفوز.'),
+                          ('p',
+                           'كم عدد الأدوار والطلاب في الاجتماعات؟ توجد سبعة أدوار هي الطالب '
+                           'والساقط والمحقق والمحلل والمشرف ومشعل الفتنة والمزيف، وتبدأ الاجتماعات '
+                           'بخمسة طلاب ثم تكبر حتى 15 طالباً، وقد تكون أنت نفسك الساقط أحياناً.'),
+                          ('p',
+                           'ما الجديد في التحديث 1.0.8؟ أضاف التحديث الصادر في 28 ديسمبر 2026 '
+                           'الحوار التلقائي بثلاث سرعات للقراءة، وقلّص حجم تثبيت نسخة الحاسوب بنحو '
+                           '53 في المئة. وتدعم اللعبة في المجمل 30 لغة.')]},
+          'fr': {'title': 'Card Werewolf: Buzzrow Academy, le Loup-garou en cartes pensé pour les '
+                          'introvertis',
+                 'excerpt': 'Arrivé sur Android le 28 décembre 2026, Card Werewolf: Buzzrow '
+                            'Academy transforme le Loup-garou en jeu de déduction sociale solo, '
+                            'sans micro ni improvisation devant des inconnus.',
+                 'seo_title': 'Card Werewolf: Buzzrow Academy sur Android : déduction sociale en '
+                              'cartes, sans parler',
+                 'seo_desc': 'Card Werewolf: Buzzrow Academy est disponible sur Android depuis le '
+                             '28 décembre 2026. Découvrez ce jeu de cartes de déduction sociale '
+                             "solo de GIGABIT GAME LAB, jouable hors ligne, d'une seule main, en "
+                             '30 langues.',
+                 'body': [('p',
+                           'Et si vous pouviez jouer au Loup-garou sans jamais ouvrir la bouche ? '
+                           "C'est la promesse de Card Werewolf: Buzzrow Academy, le nouveau jeu du "
+                           'studio japonais GIGABIT GAME LAB, arrivé sur Android via Google Play '
+                           'le 28 décembre 2026. Le studio le présente comme un « Werewolf for '
+                           'introverts », un Loup-garou pour introvertis : une expérience de '
+                           'déduction sociale entièrement solo, où soupçons, accusations et '
+                           'défenses passent par des cartes de mots plutôt que par de longs '
+                           'discours improvisés. Pour les joueurs qui aiment la tension des rôles '
+                           "cachés mais redoutent les parties vocales entre inconnus, l'idée est "
+                           'très séduisante. Et pour ceux qui cherchent des {cat:cards|jeux de '
+                           "cartes} aux côtés d'autres jeux en ligne gratuits, c'est une sortie de "
+                           "fin d'année à surveiller."),
+                          ('h2', 'Une sortie échelonnée sur toutes les plateformes'),
+                          ('p',
+                           "Buzzrow Academy n'est pas arrivé partout le même jour. Le jeu est "
+                           "d'abord sorti sur Steam le 22 décembre 2026, puis sur iOS le 23 "
+                           "décembre, sur l'Epic Games Store le 24 décembre, et enfin sur Android "
+                           'le 28 décembre via Google Play. Sur mobile, le modèle est simple : le '
+                           'jeu est gratuit avec publicités, et un achat unique permet de '
+                           'supprimer ces publicités. On essaie gratuitement, puis on paie une '
+                           "seule fois si l'expérience nous accroche, sans abonnement."),
+                          ('p',
+                           'Autre point important : le jeu se joue hors ligne. Une fois installé, '
+                           'pas besoin de connexion pour enchaîner les réunions, ce qui le rend '
+                           "parfait pour les trajets ou les salles d'attente. L'interface est "
+                           "pensée en mode portrait et jouable d'une seule main : on observe, on "
+                           "réfléchit, on pose une carte, sans jongler avec l'écran. Enfin, le "
+                           'titre est disponible en 30 langues, un bel effort de localisation qui '
+                           "l'ouvre à un public bien au-delà du Japon."),
+                          ('h2', 'Une académie de streamers piégée dans une boucle temporelle'),
+                          ('p',
+                           'Le décor est aussi original que le concept. Vous incarnez Minato, un '
+                           'nouvel élève transféré dans une académie en internat particulière : '
+                           "tous les élèves y sont des streamers. Dans cet univers où l'attention "
+                           "du public est une monnaie, l'obsession de la visibilité peut tourner "
+                           "au sombre. C'est là qu'intervient le Fallen, l'élève « déchu » dont le "
+                           "besoin d'attention a basculé du mauvais côté. Votre mission : "
+                           "l'identifier parmi vos camarades et l'envoyer en Detox Room, la salle "
+                           'de désintoxication prévue pour le couper de son obsession.'),
+                          ('p',
+                           'Vous faites face à 14 camarades streamers, chacun avec sa personnalité '
+                           "et ses habitudes. Et comme l'académie est prise dans une boucle "
+                           "temporelle, les journées se répètent, mais pas à l'identique. Ce que "
+                           "vous apprenez sur vos camarades d'une boucle à l'autre devient votre "
+                           'véritable arme : leurs tics, leurs alliances, leurs contradictions. Là '
+                           'où un Loup-garou classique repose sur une seule soirée, Buzzrow '
+                           "Academy construit une enquête au long cours, proche dans l'esprit des "
+                           '{cat:puzzle|jeux de réflexion et de déduction}, mais avec une '
+                           'dimension narrative bien plus présente.'),
+                          ('h2', 'Deux actions seulement : passer, ou jouer une carte de mot'),
+                          ('p',
+                           "Le cœur du gameplay tient en une règle d'une simplicité désarmante. "
+                           "Pendant les réunions, vous n'avez que deux actions possibles : Pass, "
+                           'passer votre tour et laisser la discussion suivre son cours, ou jouer '
+                           'une carte de mot pour intervenir. Ces cartes expriment trois '
+                           "intentions : Doubt pour soupçonner quelqu'un, Defend pour défendre un "
+                           "camarade, et Agree pour soutenir ce qui vient d'être dit. Tout l'art "
+                           'du jeu consiste à choisir le bon moment et la bonne intention, car '
+                           "chaque intervention modifie l'équilibre de la discussion."),
+                          ('p',
+                           "Attention toutefois : intervenir n'est pas gratuit. Couper la parole "
+                           'trop souvent peut se retourner contre vous et vous faire éliminer par '
+                           'le vote du groupe. Dans beaucoup de jeux de déduction, le joueur le '
+                           "plus bavard domine la table ; ici, l'excès d'interventions éveille la "
+                           'méfiance. Le silence devient une stratégie à part entière, et passer '
+                           "peut être aussi éloquent qu'une accusation. Pour un jeu destiné aux "
+                           'introvertis, la mécanique est parfaitement dans le thème : écouter, '
+                           'observer, puis frapper juste.'),
+                          ('h2', 'Des réunions qui grandissent et sept rôles à maîtriser'),
+                          ('p',
+                           'La difficulté monte progressivement. Les premières réunions commencent '
+                           "avec seulement 5 élèves, le temps d'apprendre les règles, puis le "
+                           "groupe s'élargit jusqu'à réunir 15 élèves. Plus il y a de "
+                           'participants, plus les informations circulent et plus il devient '
+                           'délicat de distinguer un vrai indice du simple bruit de fond. Cette '
+                           "montée en charge offre une vraie courbe d'apprentissage, sans noyer le "
+                           'joueur dès les premières minutes.'),
+                          ('p',
+                           "Sept rôles structurent les parties : Student, l'élève ordinaire ; "
+                           'Fallen, le déchu à démasquer ; Sleuth, le détective ; Analyst, '
+                           "l'analyste ; Moderator, le modérateur ; Firestarter, celui qui met le "
+                           "feu aux poudres ; et Fake, l'imposteur. Chaque rôle modifie le "
+                           'déroulement des discussions et la valeur des informations reçues. Et '
+                           "le jeu réserve un retournement savoureux : parfois, c'est vous le "
+                           'Fallen. Il faut alors semer le doute, orienter les soupçons ailleurs '
+                           'et survivre au vote, ce qui renouvelle complètement la lecture des '
+                           'mêmes mécaniques.'),
+                          ('h2', 'La confiance se construit après les cours'),
+                          ('p',
+                           'Buzzrow Academy ne se limite pas aux réunions. La confiance que vous '
+                           "tissez avec vos camarades se conserve d'une boucle à l'autre. Après "
+                           'les cours, vous pouvez rendre visite à vos alliés et renforcer vos '
+                           'liens. Ces moments plus calmes permettent de débloquer leurs cartes de '
+                           'mots signature, qui viennent enrichir votre deck de débat de 10 '
+                           'cartes. Composer ce deck avec soin, selon les alliés que vous avez '
+                           'cultivés, devient une partie essentielle de la stratégie.'),
+                          ('p',
+                           "Deux joueurs ne construiront donc pas le même deck, car ils n'auront "
+                           'ni noué les mêmes relations, ni fait les mêmes choix. On retrouve là '
+                           'un plaisir proche des {game:solitaire-royal|jeux de cartes solo comme '
+                           'Solitaire Royal}, où la maîtrise vient de la connaissance fine de son '
+                           'propre jeu. Et comme dans les {game:word-groups|jeux de mots}, chaque '
+                           'mot joué a un poids, un timing et des conséquences bien réelles.'),
+                          ('h2', 'La version 1.0.8 améliore le confort de jeu'),
+                          ('p',
+                           "Le lancement Android du 28 décembre s'est accompagné de la version "
+                           "1.0.8, qui apporte deux améliorations notables. D'abord, un dialogue "
+                           'automatique avec trois vitesses de lecture, très appréciable dans un '
+                           'jeu où les conversations occupent une place centrale. Ensuite, la '
+                           "taille d'installation sur PC a été réduite d'environ 53 %, un "
+                           "allègement conséquent qui facilite l'installation. Ces ajustements "
+                           'montrent un studio attentif au confort des joueurs dès les premiers '
+                           'jours, ce qui est plutôt bon signe pour le suivi du titre.'),
+                          ('h2', 'Pourquoi ce concept peut trouver son public'),
+                          ('p',
+                           'Les jeux de déduction sociale ont le vent en poupe, mais ils reposent '
+                           'presque toujours sur la voix et la capacité à convaincre en direct. '
+                           'Buzzrow Academy prend le contre-pied exact : solo, silencieux, hors '
+                           "ligne, d'une seule main, en mode portrait. Il s'adresse aux joueurs "
+                           'qui aiment se demander qui ment et pourquoi, sans subir la pression '
+                           "d'une table réelle. Le thème des streamers et de l'obsession de "
+                           "l'attention lui donne en outre une identité très actuelle."),
+                          ('p',
+                           "Si vous aimez les cartes, les enquêtes et les dilemmes sociaux, c'est "
+                           "un titre à essayer, d'autant que l'entrée est gratuite sur mobile. Et "
+                           'si vous préférez jouer directement dans votre navigateur, notre '
+                           'sélection de {cat:cards|jeux de cartes} et de jeux en ligne gratuits '
+                           'reste là pour enchaîner les parties sans installation. Pour suivre les '
+                           'prochaines sorties du genre, gardez aussi un œil sur nos '
+                           '{articles|articles et actualités jeux vidéo}.'),
+                          ('h2', 'Questions fréquentes'),
+                          ('p',
+                           'Quand Card Werewolf: Buzzrow Academy est-il sorti sur Android ? Le jeu '
+                           'est disponible sur Android via Google Play depuis le 28 décembre 2026, '
+                           "après Steam le 22 décembre, iOS le 23 décembre et l'Epic Games Store "
+                           'le 24 décembre 2026.'),
+                          ('p',
+                           'Le jeu est-il gratuit ? Sur mobile, oui : il est gratuit avec '
+                           'publicités, et un achat unique permet de supprimer ces publicités.'),
+                          ('p',
+                           'Faut-il une connexion internet pour jouer ? Non, le jeu se joue hors '
+                           "ligne, en mode portrait et d'une seule main."),
+                          ('p',
+                           "Est-ce un jeu multijoueur ? Non, c'est un jeu de déduction sociale "
+                           'entièrement solo, un « Loup-garou pour introvertis » face à 14 '
+                           'camarades streamers, sans micro ni discussion vocale.'),
+                          ('p',
+                           'Combien de langues sont disponibles ? Le jeu est proposé en 30 langues '
+                           'dès son lancement.'),
+                          ('p',
+                           "Qu'apporte la version 1.0.8 ? Publiée le 28 décembre 2026, elle ajoute "
+                           'un dialogue automatique avec trois vitesses de lecture et réduit la '
+                           "taille d'installation sur PC d'environ 53 %.")]},
+          'es': {'title': 'Card Werewolf: Buzzrow Academy, deducción social para jugar en '
+                          'solitario',
+                 'excerpt': 'Card Werewolf: Buzzrow Academy llegó a Android el 28 de diciembre de '
+                            '2026: un juego de cartas de deducción social para un jugador, un '
+                            '«hombre lobo para introvertidos» con bucles temporales y debates con '
+                            'cartas de palabras.',
+                 'seo_title': 'Card Werewolf: Buzzrow Academy en Android | Deducción social en '
+                              'solitario',
+                 'seo_desc': 'Card Werewolf: Buzzrow Academy ya está en Android: deducción social '
+                             'para un jugador, gratis con anuncios, sin conexión y debates con '
+                             'cartas de palabras. Fechas, roles y cómo se juega.',
+                 'body': [('p',
+                           'Card Werewolf: Buzzrow Academy se entiende en una frase y, aun así, '
+                           'suena nuevo: es un juego de deducción social para jugar en solitario. '
+                           'El estudio japonés GIGABIT GAME LAB lo presenta como un «hombre lobo '
+                           'para introvertidos», es decir, la tensión de descubrir quién miente en '
+                           'el grupo sin reunir a varias personas ni hablar con desconocidos. '
+                           'Llegó a Android el 28 de diciembre de 2026 a través de Google Play, '
+                           'tras una semana de estrenos muy concentrada: Steam el 22 de diciembre, '
+                           'iOS el 23 y Epic el 24. Para quien disfruta con los {cat:cards|juegos '
+                           'de cartas} y con los misterios que se resuelven observando, es una '
+                           'propuesta muy curiosa entre los juegos gratis online y de móvil de '
+                           'este final de año.'),
+                          ('p',
+                           'La historia mezcla academia, streamers y un bucle temporal. '
+                           'Interpretas a Minato, un estudiante transferido que llega a una '
+                           'academia internado para streamers donde el tiempo se repite. En clase '
+                           'hay 14 compañeros streamers, cada uno con su personalidad y su '
+                           'relación con la atención del público. Entre ellos se esconde el '
+                           'Fallen, alguien cuya obsesión por llamar la atención se ha vuelto '
+                           'oscura. Tu misión no es vencerlo en combate, sino identificarlo '
+                           'durante las reuniones y enviarlo a la Detox Room. Aquí la «batalla» es '
+                           'una conversación, y tus armas son palabras elegidas en el momento '
+                           'adecuado.'),
+                          ('h2', 'Solo Pasar o jugar una carta de palabra'),
+                          ('p',
+                           'Lo más llamativo del diseño es su sencillez. En los debates solo '
+                           'tienes dos acciones: Pasar o jugar una carta de palabra. Las cartas '
+                           'principales expresan tres actitudes claras: Doubt, para dudar de '
+                           'alguien; Defend, para defender a una persona; y Agree, para mostrar '
+                           'acuerdo. No hay largas listas de habilidades que memorizar. La '
+                           'profundidad está en el cuándo: intervenir en el instante justo puede '
+                           'cambiar la reunión, pero interrumpir demasiado a menudo puede volverse '
+                           'contra ti y hacer que el grupo te expulse por votación. Hablar mucho '
+                           'no siempre ayuda; a veces la jugada inteligente es callar, escuchar y '
+                           'dejar que otros se delaten.'),
+                          ('p',
+                           'Ese equilibrio entre participar y contenerse es el corazón del juego. '
+                           'En un hombre lobo tradicional la presión viene de personas reales; '
+                           'aquí viene de leer el ambiente, seguir quién acusa a quién y decidir '
+                           'si tu carta aporta algo o solo añade ruido. Si te gusta pensar antes '
+                           'de actuar, encaja con partidas tranquilas, parecidas en espíritu a '
+                           'tomarte tu tiempo en {game:solitaire-royal|Solitaire Royal}, aunque el '
+                           'objetivo sea muy distinto. Y si lo tuyo son las palabras, dialoga bien '
+                           'con {game:word-groups|Word Groups}: en Buzzrow Academy una sola '
+                           'palabra, bien colocada, puede pesar más que un discurso entero.'),
+                          ('h2', 'Reuniones de 5 a 15 estudiantes y siete roles'),
+                          ('p',
+                           'Las reuniones empiezan con solo 5 estudiantes y pueden crecer hasta '
+                           '15. Con pocas personas cada acusación se nota mucho y es más fácil '
+                           'seguir las relaciones; con el grupo completo hay más voces, más '
+                           'sospechas cruzadas y más rincones donde el Fallen puede esconderse. El '
+                           'juego incluye siete roles: Student, Fallen, Sleuth, Analyst, '
+                           'Moderator, Firestarter y Fake. Solo con los nombres se intuye la '
+                           'variedad, desde quien investiga o analiza hasta quien modera o '
+                           'enciende el conflicto. No todos empujan en la misma dirección, así que '
+                           'quien habla con seguridad no siempre dice la verdad.'),
+                          ('p',
+                           'Además, no siempre eres el inocente que busca al culpable: a veces te '
+                           'toca ser el Fallen. Ese giro cambia por completo la partida, porque en '
+                           'lugar de descubrir la mentira tienes que sostener la tuya sin parecer '
+                           'evidente. Conocer el otro lado también te enseña a detectar mejor las '
+                           'señales cuando vuelves a ser inocente, igual que en los buenos '
+                           '{cat:puzzle|juegos de puzles} aprender un mecanismo desde dentro hace '
+                           'que el siguiente nivel se lea de otra forma. Así el juego evita '
+                           'convertirse en una rutina de acusar siempre igual.'),
+                          ('h2', 'Confianza entre bucles y un mazo de 10 cartas'),
+                          ('p',
+                           'El bucle temporal no es solo un adorno. La confianza que construyes '
+                           'con tus compañeros se conserva entre bucles, así que las relaciones '
+                           'que formas no se pierden cuando el tiempo vuelve a empezar. Después de '
+                           'clase puedes visitar a tus aliados para desbloquear sus cartas de '
+                           'palabra exclusivas, las cartas distintivas de cada personaje. Esas '
+                           'cartas alimentan tu mazo de debate, formado por 10 cartas. Progresar, '
+                           'por tanto, no es solo ganar una reunión: es conocer mejor a la clase y '
+                           'preparar un mazo que represente tus alianzas.'),
+                          ('p',
+                           'La academia de streamers es el escenario perfecto para el tema '
+                           'central: la atención. Todos quieren ser vistos, pero el Fallen ha '
+                           'cruzado una línea y su deseo de atención se ha vuelto oscuro. Enviarlo '
+                           'a la Detox Room suena casi a broma de internet, pero en la historia '
+                           'funciona como una consecuencia clara y memorable. No se trata solo de '
+                           'ganar una votación, sino de apartar a quien ha perdido el control en '
+                           'busca de miradas. Ese tono, entre misterio y sátira suave, le da una '
+                           'identidad fácil de recordar.'),
+                          ('h2', 'Gratis en móvil, sin conexión y con una mano'),
+                          ('p',
+                           'En móvil es free-to-play con anuncios, y una compra única permite '
+                           'eliminarlos. También se puede jugar sin conexión, algo muy agradecido '
+                           'en un juego de deducción pensado para sesiones tranquilas. El formato '
+                           'es vertical y está pensado para jugar con una mano, ideal para ratos '
+                           'muertos sin exigir reflejos. El juego está disponible en 30 idiomas, '
+                           'un dato importante en una propuesta tan apoyada en el texto: entender '
+                           'bien la diferencia entre dudar, defender y estar de acuerdo es '
+                           'esencial en cada debate.'),
+                          ('p',
+                           'La versión 1.0.8, publicada el 28 de diciembre, añadió diálogo '
+                           'automático con 3 velocidades de lectura y redujo el tamaño de '
+                           'instalación en PC en torno a un 53 %. Son mejoras prácticas para una '
+                           'experiencia donde gran parte del placer está en seguir la conversación '
+                           'a tu ritmo. En resumen, Buzzrow Academy convierte una idea social en '
+                           'una experiencia individual sin perder la tensión de la votación. '
+                           'Puedes seguir explorando propuestas tranquilas en nuestra sección de '
+                           '{articles|artículos} y en las categorías de cartas y puzles de '
+                           'GoPlayNova. Como «hombre lobo para introvertidos», cumple lo que '
+                           'promete: sospechar en silencio también puede ser emocionante.'),
+                          ('h2', 'Preguntas frecuentes'),
+                          ('p',
+                           '¿Cuándo salió en Android? El 28 de diciembre de 2026, a través de '
+                           'Google Play. Antes llegó a Steam el 22 de diciembre, a iOS el 23 y a '
+                           'Epic el 24.'),
+                          ('p',
+                           '¿Es multijugador? No. Es deducción social para un solo jugador, '
+                           'presentado por GIGABIT GAME LAB como un «hombre lobo para '
+                           'introvertidos».'),
+                          ('p',
+                           '¿Cómo se juega en los debates? Solo hay dos acciones: Pasar o jugar '
+                           'una carta de palabra, como Doubt, Defend o Agree. Interrumpir '
+                           'demasiado puede hacer que te expulsen por votación.'),
+                          ('p',
+                           '¿Es gratis? En móvil es free-to-play con anuncios, y una compra única '
+                           'los elimina. Se puede jugar sin conexión, en vertical y con una mano.'),
+                          ('p',
+                           '¿Cuántos roles hay? Siete: Student, Fallen, Sleuth, Analyst, '
+                           'Moderator, Firestarter y Fake. Las reuniones van de 5 a 15 '
+                           'estudiantes, y a veces te toca ser el Fallen.'),
+                          ('p',
+                           '¿Qué añadió la versión 1.0.8? Diálogo automático con 3 velocidades de '
+                           'lectura, y redujo la instalación en PC en torno a un 53 %. El juego '
+                           'está en 30 idiomas.')]},
+          'pt': {'title': 'Card Werewolf: Buzzrow Academy — o jogo de dedução social para '
+                          'introvertidos chega ao Android',
+                 'excerpt': 'O estúdio japonês GIGABIT GAME LAB lançou Card Werewolf: Buzzrow '
+                            'Academy no Android a 28 de dezembro de 2026: um jogo de cartas de '
+                            'dedução social para um jogador, numa academia de streamers presa num '
+                            'ciclo temporal, onde só tens duas ações — Passar ou jogar cartas de '
+                            'palavras.',
+                 'seo_title': 'Card Werewolf: Buzzrow Academy no Android — dedução social com '
+                              'cartas | GoPlayNova',
+                 'seo_desc': 'Card Werewolf: Buzzrow Academy chegou ao Android a 28 de dezembro de '
+                             '2026. Descobre o jogo de dedução social para um jogador da GIGABIT '
+                             'GAME LAB: cartas de palavras, 14 colegas streamers, sete papéis e um '
+                             'ciclo temporal. Para quem gosta de jogos grátis online de cartas e '
+                             'puzzle.',
+                 'body': [('p',
+                           'Se gostas de jogos de dedução social, mas a ideia de discutir em voz '
+                           'alta com desconhecidos te deixa desconfortável, Card Werewolf: Buzzrow '
+                           'Academy foi pensado exatamente para ti. O estúdio japonês GIGABIT GAME '
+                           'LAB descreve o seu novo jogo como um «Werewolf para introvertidos»: '
+                           'toda a tensão de uma partida de lobisomem, mas para um só jogador, sem '
+                           'microfone, sem pressão social e sem precisar de juntar um grupo de '
+                           'amigos. Chegou ao Android, via Google Play, a 28 de dezembro de 2026. '
+                           'Para quem procura jogos grátis online com uma ideia diferente, é um '
+                           'dos lançamentos mais curiosos deste fim de ano.'),
+                          ('h2', 'Uma academia de streamers presa num ciclo temporal'),
+                          ('p',
+                           'A história passa-se na Buzzrow Academy, um internato para streamers, e '
+                           'tu és Minato, um aluno transferido que acabou de chegar. Ao teu lado '
+                           'estão 14 colegas de turma, todos streamers, cada um com a sua '
+                           'personalidade e a sua relação com a atenção do público. Entre eles '
+                           'esconde-se pelo menos um «Fallen» — alguém cuja obsessão pela atenção '
+                           'se tornou sombria e perigosa. A tua missão é descobrir quem é e '
+                           'enviá-lo para a Detox Room, a sala de desintoxicação, antes que seja '
+                           'tarde demais. O problema é que a academia está presa num ciclo '
+                           'temporal: os dias repetem-se, e cada repetição é uma nova oportunidade '
+                           'para observar comportamentos, testar suspeitas e aproximar-te da '
+                           'verdade.'),
+                          ('h2', 'Datas de lançamento em todas as plataformas'),
+                          ('p',
+                           'O lançamento foi escalonado ao longo de uma semana. A versão Steam '
+                           'chegou primeiro, a 22 de dezembro de 2026, seguida da versão iOS a 23 '
+                           'de dezembro e da versão Epic Games Store a 24 de dezembro. O Android '
+                           'foi o último a receber o jogo, a 28 de dezembro de 2026, através do '
+                           'Google Play. Nesse mesmo dia, 28 de dezembro, foi publicada a versão '
+                           '1.0.8, que acrescentou diálogo automático com três velocidades de '
+                           'leitura — uma melhoria de conforto bem-vinda num jogo com muita '
+                           'conversa — e reduziu o tamanho de instalação no PC em cerca de 53%. '
+                           'Está disponível em 30 línguas.'),
+                          ('h2', 'Só duas ações: Passar ou jogar cartas de palavras'),
+                          ('p',
+                           'A grande ideia de Card Werewolf está na simplicidade dos controlos. Em '
+                           'cada reunião de dedução, só tens duas ações possíveis: Passar, '
+                           'deixando a conversa seguir o seu rumo, ou jogar uma carta de palavras '
+                           'para intervir. As cartas dividem-se em três intenções claras: Doubt '
+                           '(duvidar), Defend (defender) e Agree (concordar). Com elas, apontas '
+                           'suspeitas, proteges quem achas inocente ou reforças a opinião de outro '
+                           'aluno. Mas há um risco: interromper demasiado vezes pode virar a turma '
+                           'contra ti e fazer com que sejas tu o expulso na votação. Saber quando '
+                           'falar e quando ficar calado é, portanto, o coração do jogo — uma '
+                           'mecânica elegante que transforma a timidez numa estratégia. Se este '
+                           'ritmo calmo e cerebral te agrada, vale a pena espreitar também os '
+                           'nossos {cat:cards|jogos de cartas} e {cat:puzzle|jogos de puzzle}, '
+                           'onde a lógica conta mais do que os reflexos.'),
+                          ('h2', 'Reuniões que crescem e sete papéis para descobrir'),
+                          ('p',
+                           'As reuniões começam de forma modesta, com apenas 5 alunos, e vão '
+                           'crescendo ao longo do jogo até um máximo de 15 participantes, o que '
+                           'torna cada debate mais denso e imprevisível. Existem sete papéis '
+                           'diferentes: Student (aluno), Fallen (o infiltrado obcecado por '
+                           'atenção), Sleuth (detetive), Analyst (analista), Moderator '
+                           '(moderador), Firestarter (incendiário) e Fake (impostor). Cada papel '
+                           'muda a forma como a reunião se desenrola e o que deves observar nas '
+                           'intervenções dos outros. E há uma reviravolta importante: por vezes, '
+                           'és tu o Fallen. Nesses casos, o objetivo inverte-se e tens de '
+                           'manipular a conversa sem levantar suspeitas, usando as mesmas cartas '
+                           'de palavras com intenções bem diferentes.'),
+                          ('h2', 'Confiança que atravessa os ciclos e baralho de debate'),
+                          ('p',
+                           'O ciclo temporal não é apenas um recurso narrativo: a confiança que '
+                           'constróis com os colegas mantém-se entre ciclos. Depois das aulas, '
+                           'podes visitar aliados, aprofundar relações e desbloquear as suas '
+                           'cartas de palavras exclusivas, as chamadas signature word cards. Essas '
+                           'cartas especiais entram no teu baralho de debate, que tem 10 cartas, e '
+                           'permitem-te personalizar a tua forma de intervir nas reuniões: mais '
+                           'agressivo a acusar, mais protetor com os aliados ou mais diplomático a '
+                           'construir consensos. É um sistema de progressão inteligente, porque '
+                           'recompensa tanto a atenção à história como a estratégia nas votações. '
+                           'Quem gosta de jogos de palavras e de montar combinações pode também '
+                           'experimentar {game:word-groups|Word Groups} aqui no GoPlayNova, ou '
+                           'relaxar entre reuniões com uma partida de '
+                           '{game:solitaire-royal|Solitaire Royal}.'),
+                          ('h2', 'Grátis no telemóvel, offline e com uma mão'),
+                          ('p',
+                           'Nas plataformas móveis, Card Werewolf: Buzzrow Academy é free-to-play '
+                           'com anúncios, e uma compra única remove os anúncios para quem preferir '
+                           'uma experiência limpa. O jogo funciona offline, o que o torna ideal '
+                           'para viagens e momentos sem ligação, e foi desenhado para ser jogado '
+                           'na vertical, com uma só mão — perfeito para sessões curtas no '
+                           'autocarro ou na fila de espera. Esta filosofia acessível combina bem '
+                           'com o espírito dos jogos grátis online: entrar, jogar alguns minutos e '
+                           'sair sem compromissos. Se queres continuar a acompanhar lançamentos '
+                           'como este, passa pela nossa secção de {articles|artigos sobre jogos}, '
+                           'onde seguimos as tendências mais recentes do mundo dos videojogos.'),
+                          ('h2', 'Para quem é este jogo?'),
+                          ('p',
+                           'Card Werewolf: Buzzrow Academy é uma recomendação fácil para quem '
+                           'adora mistérios, novelas visuais e jogos de dedução, mas nunca teve '
+                           'grupo — ou vontade — para jogar Werewolf ou Mafia ao vivo. A '
+                           'combinação de história escolar, cultura streamer e mecânica de cartas '
+                           'simples cria algo que não se encontra facilmente noutros jogos grátis '
+                           'online. Errar uma acusação custa apenas um ciclo temporal, e cada '
+                           'repetição ensina-te algo novo. Com lançamento no Android a 28 de '
+                           'dezembro de 2026, versões para iOS, Steam e Epic, 30 línguas e um '
+                           'modelo gratuito no telemóvel, há poucas desculpas para não visitar a '
+                           'Buzzrow Academy e tentar descobrir quem é o Fallen.'),
+                          ('h2', 'Perguntas frequentes'),
+                          ('p',
+                           'P: Card Werewolf: Buzzrow Academy é gratuito? R: No telemóvel, sim: é '
+                           'free-to-play com anúncios, e uma compra única remove os anúncios. '
+                           'Também podes jogar offline, na vertical e com uma só mão.'),
+                          ('p',
+                           'P: Quando foi lançado no Android? R: A 28 de dezembro de 2026, através '
+                           'do Google Play. Antes disso, chegou ao Steam a 22 de dezembro, ao iOS '
+                           'a 23 de dezembro e à Epic Games Store a 24 de dezembro.'),
+                          ('p',
+                           'P: Preciso de outros jogadores para jogar? R: Não. É um jogo de '
+                           'dedução social para um só jogador — um «Werewolf para introvertidos» — '
+                           'em que debates com 14 colegas streamers controlados pelo jogo.'),
+                          ('p',
+                           'P: Como se joga? R: Em cada reunião só tens duas ações: Passar ou '
+                           'jogar cartas de palavras de Doubt, Defend ou Agree. Mas cuidado: '
+                           'interromper demasiado pode fazer com que sejas votado para sair.'),
+                          ('p',
+                           'P: O que trouxe a versão 1.0.8? R: Publicada a 28 de dezembro de 2026, '
+                           'acrescentou diálogo automático com três velocidades de leitura e '
+                           'reduziu o tamanho de instalação no PC em cerca de 53%. O jogo está '
+                           'disponível em 30 línguas.')]}}},
+
  {'date': '2026-12-28',
  'slug': 'edge-of-memories-december-2026-avaris-corrosion-action-rpg',
  'hero': 'edge-of-memories-december-2026-nomad-camp-desert-photo.webp',
