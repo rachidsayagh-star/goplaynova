@@ -15,7 +15,757 @@
 # Body blocks: ("h2", text) / ("p", text). Inline internal links:
 #   {game:<slug>|<label>}  {cat:<slug>|<label>}  {articles|<label>}
 # Arabic copy is Fusha (owner order). No invented statistics or fake news.
-ARTICLES = [{'slug': 'card-werewolf-buzzrow-academy-android-december-2026-solo-social-deduction',
+ARTICLES = [{'slug': 'vrchat-steam-record-december-2026-89979-players-christmas-concert',
+ 'date': '2026-12-29',
+ 'hero': 'vrchat-steam-record-december-2026-vr-headset-photo.webp',
+ 'inline': 'vrchat-steam-record-december-2026-virtual-concert-art.webp',
+ 'hero_kind': 'real',
+ 'inline_kind': 'generated',
+ 'inline_alt': {'en': 'Colourful avatars dancing with glow sticks at a virtual concert under '
+                      'fireworks',
+                'ar': 'شخصيات افتراضية ملونة ترقص بعصي مضيئة في حفل افتراضي تحت الألعاب النارية',
+                'fr': 'Avatars colorés dansant avec des bâtons lumineux lors d’un concert virtuel '
+                      'sous les feux d’artifice',
+                'es': 'Avatares de colores bailando con palos de luz en un concierto virtual bajo '
+                      'fuegos artificiales',
+                'pt': 'Avatares coloridos a dançar com bastões de luz num concerto virtual sob '
+                      'fogo de artifício'},
+ 'related': ['territory-io-arena', 'beat-maker-studio', 'snake-arena', 'monster-survivors'],
+ 'i18n': {'en': {'title': 'VRChat Breaks Its Steam Record: 89,979 Players at Once in a Christmas '
+                          'Concert Weekend',
+                 'excerpt': 'VRChat set a new all-time Steam record on 26 December 2026 with '
+                            '89,979 concurrent players during a free anime concert — 21 short of '
+                            '90,000. Why the free social VR world keeps growing, and what it means '
+                            'for free online games.',
+                 'seo_title': 'VRChat Steam Record 89,979 Players December 2026 | Free Online '
+                              'Games News',
+                 'seo_desc': 'VRChat hit 89,979 concurrent Steam players on 26 Dec 2026, a new '
+                             'all-time record during the Cosmic Princess Kaguya! concert. The '
+                             "numbers, the New Year's Eve show, and free online games to play now.",
+                 'body': [('p',
+                           'VRChat has just had the biggest day in its nearly ten-year life on '
+                           'Steam. On 26 December 2026, the free social virtual-reality world '
+                           'reached 89,979 concurrent players on Steam alone, according to SteamDB '
+                           'figures reported by PC Gamer on 27 December — a new all-time record, '
+                           'and just 21 players short of the symbolic 90,000 mark. A second '
+                           'tracker, SteamCharts, recorded the same peak at 87,513, a normal small '
+                           "difference caused by the two services sampling Valve's data at "
+                           'different moments. Either way, the conclusion is the same: more people '
+                           'were inside VRChat at once than ever before, and it happened in the '
+                           'middle of the Christmas holidays. For anyone who follows trending '
+                           'games and free online games, it is one of the most telling stories of '
+                           'the week.'),
+                          ('h2', 'What exactly happened on 26 December'),
+                          ('p',
+                           'The record landed on a concert day. VRChat hosted TSUKUYOMI '
+                           'KANSHA-SAI, a free live show from the anime film Cosmic Princess '
+                           "Kaguya!, staged inside a recreation of Tsukuyomi, the film's virtual "
+                           "world, starting at 7 a.m. Eastern Time on 26 December. Steam's "
+                           'concurrent count climbed to its record while the show ran, and when PC '
+                           'Gamer published its report the following day, VRChat was still holding '
+                           'around 58,820 players on Steam — a remarkably high number to sustain '
+                           'outside the peak itself. No headset was needed to watch: VRChat can be '
+                           'played on a normal PC screen, which quietly removes the biggest '
+                           'barrier that keeps most people out of virtual reality.'),
+                          ('p',
+                           'The timing helped in a second, very human way. PC Gamer pointed to the '
+                           'annual holiday ritual: new VR headsets come out of the wrapping paper '
+                           'on Christmas Day, and VRChat is one of the first places their owners '
+                           'land. The platform has a habit of setting records around the New Year '
+                           'for exactly this reason. Neither the concert nor the gift headsets '
+                           'alone explain the spike — the two stacked on the same Saturday, on top '
+                           'of a player base that has been growing all year. That combination of a '
+                           'live event, free entry and seasonal hardware is a formula the whole '
+                           'games industry now watches closely.'),
+                          ('h2', 'How big is the record, really?'),
+                          ('p',
+                           "Put against VRChat's own history, the jump is substantial. The "
+                           'previous Steam peak, set in February 2026, sat more than 10,000 '
+                           "players lower; SteamCharts lists February's monthly peak at 74,217 and "
+                           "November 2026's at 67,712. December peaks tell the longer story: "
+                           'roughly 56,000 on Steam in December 2024, 70,506 in December 2025, and '
+                           'now 89,979 in December 2026. Just as important, the average moved too: '
+                           'around 47,000 players over the last 30 days, up from about 46,024 in '
+                           'November. Averages matter more than peaks, because they show a real, '
+                           'returning community rather than a one-night mirage — the same reason '
+                           'we look at daily players, not just launch-day spikes, when judging any '
+                           'of our {cat:arcade|arcade games} here on GoPlayNova.'),
+                          ('p',
+                           'One caution before quoting the number: 89,979 counts Steam players '
+                           'only. VRChat also runs on standalone Meta Quest headsets and on '
+                           "phones, and none of those players appear in SteamDB's chart. Reports "
+                           "on VRChat's all-device New Year counts put them far higher — around "
+                           '150,000 concurrent users at the start of 2026 — but those figures are '
+                           'not directly comparable with a Steam-only peak, and neither VRChat nor '
+                           'the trackers published an all-platform total for 26 December. The '
+                           'honest summary is that the true crowd that day was larger than 89,979, '
+                           'by an amount nobody outside the company can state precisely.'),
+                          ('h2', 'Why a free social world keeps winning'),
+                          ('p',
+                           'VRChat launched on Steam on 1 February 2017, which makes this record '
+                           'arrive in its tenth year — an age at which most online games are '
+                           'memories. Its secret is that it is less a game than a place: '
+                           'user-created worlds, user-created avatars, concerts, comedy shows, '
+                           'language exchanges, and quiet rooms where friends simply hang out. '
+                           'There is no win condition to exhaust and no campaign to finish, so the '
+                           'content never runs out; the community rebuilds it every day. That is '
+                           'the same evergreen logic behind the most durable free online games, '
+                           'from browser .io arenas like our {game:territory-io-arena|Territory.io '
+                           'Arena} to social deduction and party games: people return for each '
+                           'other, not only for mechanics.'),
+                          ('p',
+                           'Free entry does the rest. VRChat costs nothing, runs with or without a '
+                           'headset, and turns every concert, meetup or holiday into a reason for '
+                           'lapsed players to reinstall. Live events give that crowd a shared '
+                           "moment — an anime concert in December, a New Year's Eve show to close "
+                           'the year — and shared moments are what social platforms sell better '
+                           'than anyone. It is no accident that Fortnite, Roblox and VRChat all '
+                           'invest in concerts and seasonal events: in 2026, the calendar is a '
+                           'content strategy. If you like the music side of that world, our own '
+                           '{game:beat-maker-studio|Beat Maker Studio} lets you build a loop in '
+                           'the browser in minutes, no download needed.'),
+                          ('h2', "New Year's Eve: one more shot at the record"),
+                          ('p',
+                           'The calendar is not finished with VRChat yet. Rapper bbno$ performs '
+                           "live inside VRChat on New Year's Eve, 31 December, starting at 11:40 "
+                           'p.m. Eastern Time, with streamer Ironmouse as special guest — giving '
+                           'the platform one more chance to beat its own record before the year '
+                           'flips. Holiday peaks usually cool in January as routines return, so '
+                           'this is the last big stage of the season. Whether it falls or not, the '
+                           'direction is clear: social VR is not a fad that peaked with the '
+                           'metaverse headlines, but a steadily growing corner of gaming powered '
+                           'by creators and free access. We will keep tracking stories like this '
+                           'in our {articles|articles section}, alongside the browser and mobile '
+                           'trends shaping how people play.'),
+                          ('p',
+                           'For players without a headset, the lesson is encouraging rather than '
+                           'excluding. The biggest social worlds of 2026 are free, cross-platform '
+                           'and playable on the hardware people already own — a phone, a laptop, a '
+                           "browser tab. That is exactly the bet behind GoPlayNova's free online "
+                           "games: instant play, no download, no account, on any screen. VRChat's "
+                           'record weekend shows where attention is going; the door, happily, is '
+                           'open to everyone.'),
+                          ('h2', 'Frequently asked questions about the VRChat record'),
+                          ('p',
+                           'How many people played VRChat at once? SteamDB recorded a peak of '
+                           '89,979 concurrent Steam players on 26 December 2026, reported by PC '
+                           'Gamer on 27 December; SteamCharts recorded 87,513 for the same peak. '
+                           'Both are all-time Steam records for VRChat, and both exclude Quest and '
+                           'phone players.'),
+                          ('p',
+                           'Do you need a VR headset to play VRChat? No. VRChat is free to play '
+                           'and works on a normal PC screen through Steam, as well as on '
+                           'standalone Meta Quest headsets and phones. A headset makes it more '
+                           'immersive, but it is not required to attend concerts or explore '
+                           'worlds.'),
+                          ('p',
+                           'Why did VRChat spike at Christmas? Two things stacked: a free Cosmic '
+                           'Princess Kaguya! concert inside VRChat on 26 December, and the annual '
+                           'wave of new headsets given as Christmas gifts, whose owners often try '
+                           'VRChat first. VRChat tends to set records around the New Year.'),
+                          ('p',
+                           'When is the next VRChat concert? Rapper bbno$ performs live in VRChat '
+                           "on New Year's Eve, 31 December 2026, from 11:40 p.m. Eastern Time, "
+                           'with Ironmouse as special guest. It is free, like the rest of the '
+                           'platform, and could challenge the 89,979 record.')]},
+          'ar': {'title': 'VRChat تحطّم رقمها القياسي على Steam: 89,979 لاعباً في وقت واحد خلال '
+                          'عطلة نهاية أسبوع حفل عيد الميلاد',
+                 'excerpt': 'سجّلت VRChat رقماً قياسياً جديداً على Steam في 26 ديسمبر 2026 بلغ '
+                            '89,979 لاعباً متزامناً خلال حفل أنمي مجاني، أي على بُعد 21 لاعباً فقط '
+                            'من 90,000. لماذا يواصل عالم الواقع الافتراضي الاجتماعي المجاني النمو، '
+                            'وماذا يعني ذلك للألعاب المجانية أونلاين؟',
+                 'seo_title': 'رقم VRChat القياسي على Steam: 89,979 لاعباً في ديسمبر 2026 | أخبار '
+                              'ألعاب مجانية أونلاين',
+                 'seo_desc': 'بلغت VRChat ذروة 89,979 لاعباً متزامناً على Steam في 26 ديسمبر 2026، '
+                             'وهو رقم قياسي جديد خلال حفل Cosmic Princess Kaguya!. الأرقام، وحفل '
+                             'ليلة رأس السنة، وألعاب مجانية أونلاين للعب الآن.',
+                 'body': [('p',
+                           'عاشت VRChat للتوّ أكبر يوم في حياتها على Steam الممتدة قرابة عشر '
+                           'سنوات. ففي 26 ديسمبر 2026، وصل عالم الواقع الافتراضي الاجتماعي المجاني '
+                           'إلى 89,979 لاعباً متزامناً على Steam وحده، وفق أرقام SteamDB التي '
+                           'نقلتها PC Gamer في 27 ديسمبر، وهو رقم قياسي جديد على الإطلاق، وعلى '
+                           'بُعد 21 لاعباً فقط من عتبة 90,000 الرمزية. وسجّل متعقّب ثانٍ هو '
+                           'SteamCharts الذروة نفسها عند 87,513، وهو فارق صغير طبيعي ناتج عن أخذ '
+                           'الخدمتين عيّنات من بيانات Valve في لحظات مختلفة. وفي الحالتين، الخلاصة '
+                           'واحدة: كان داخل VRChat في وقت واحد عدد من الناس أكبر من أي وقت مضى، '
+                           'وحدث ذلك في قلب عطلات عيد الميلاد. ولكل من يتابع الألعاب الرائجة '
+                           'والألعاب المجانية أونلاين، تُعدّ هذه من أكثر قصص الأسبوع دلالة.'),
+                          ('h2', 'ماذا حدث بالضبط في 26 ديسمبر؟'),
+                          ('p',
+                           'جاء الرقم القياسي في يوم حفل. فقد استضافت VRChat فعالية TSUKUYOMI '
+                           'KANSHA-SAI، وهي عرض حيّ مجاني من فيلم الأنمي Cosmic Princess Kaguya!، '
+                           'أُقيم داخل إعادة بناء لعالم تسوكويومي الافتراضي من الفيلم، وبدأ في '
+                           'الساعة السابعة صباحاً بتوقيت شرق الولايات المتحدة في 26 ديسمبر. وتسلّق '
+                           'عدد اللاعبين المتزامنين على Steam إلى رقمه القياسي أثناء العرض، وحين '
+                           'نشرت PC Gamer تقريرها في اليوم التالي، كانت VRChat ما تزال تحتفظ بنحو '
+                           '58,820 لاعباً على Steam، وهو رقم مرتفع بشكل لافت للحفاظ عليه خارج '
+                           'الذروة نفسها. ولم تكن هناك حاجة إلى خوذة للمشاهدة: إذ يمكن لعب VRChat '
+                           'على شاشة حاسوب عادية، وهو ما يزيل بهدوء أكبر عائق يُبقي معظم الناس '
+                           'خارج الواقع الافتراضي.'),
+                          ('p',
+                           'وساعد التوقيت بطريقة ثانية إنسانية جداً. فقد أشارت PC Gamer إلى طقس '
+                           'العطلات السنوي: تخرج خوذات الواقع الافتراضي الجديدة من ورق التغليف في '
+                           'يوم عيد الميلاد، وتكون VRChat من أول الأماكن التي يصل إليها أصحابها. '
+                           'وللمنصة عادة تحطيم الأرقام القياسية حول رأس السنة لهذا السبب بالضبط. '
+                           'فلا الحفل وحده ولا خوذات الهدايا وحدها يفسّران القفزة، بل تكدّس '
+                           'الاثنين في يوم السبت نفسه، فوق قاعدة لاعبين ظلّت تنمو طوال العام. وهذا '
+                           'المزيج من فعالية حية ودخول مجاني وأجهزة موسمية هو صيغة تراقبها صناعة '
+                           'الألعاب بأكملها الآن عن كثب.'),
+                          ('h2', 'ما حجم هذا الرقم القياسي حقاً؟'),
+                          ('p',
+                           'إذا قورن بتاريخ VRChat نفسه، فإن القفزة كبيرة. فقد كانت ذروة Steam '
+                           'السابقة، المسجّلة في فبراير 2026، أدنى بأكثر من 10,000 لاعب؛ ويُدرج '
+                           'SteamCharts ذروة فبراير الشهرية عند 74,217 وذروة نوفمبر 2026 عند '
+                           '67,712. أما ذروات ديسمبر فتروي القصة الأطول: نحو 56,000 على Steam في '
+                           'ديسمبر 2024، و70,506 في ديسمبر 2025، والآن 89,979 في ديسمبر 2026. '
+                           'والأهم بالقدر نفسه أن المتوسط تحرّك أيضاً: نحو 47,000 لاعب خلال آخر 30 '
+                           'يوماً، ارتفاعاً من نحو 46,024 في نوفمبر. فالمتوسطات أهم من الذروات، '
+                           'لأنها تُظهر مجتمعاً حقيقياً يعود باستمرار لا سراب ليلة واحدة، وهو '
+                           'السبب نفسه الذي يجعلنا ننظر إلى اللاعبين اليوميين، لا إلى قفزات يوم '
+                           'الإطلاق فقط، عند الحكم على أي من {cat:arcade|ألعاب الأركيد} لدينا هنا '
+                           'على GoPlayNova.'),
+                          ('p',
+                           'تنبيه واحد قبل اقتباس الرقم: إن 89,979 يحسب لاعبي Steam فقط. فـVRChat '
+                           'تعمل أيضاً على خوذات Meta Quest المستقلة وعلى الهواتف، ولا يظهر أي من '
+                           'هؤلاء اللاعبين في رسم SteamDB. وتضع التقارير عن أعداد VRChat في رأس '
+                           'السنة عبر جميع الأجهزة الرقم أعلى بكثير، نحو 150,000 مستخدم متزامن في '
+                           'بداية 2026، لكن تلك الأرقام لا تُقارن مباشرة بذروة Steam وحده، ولم '
+                           'تنشر VRChat ولا المتعقّبات مجموعاً لكل المنصات ليوم 26 ديسمبر. '
+                           'والملخّص الصادق هو أن الحشد الحقيقي في ذلك اليوم كان أكبر من 89,979، '
+                           'بمقدار لا يستطيع أحد خارج الشركة تحديده بدقة.'),
+                          ('h2', 'لماذا يواصل عالم اجتماعي مجاني الفوز؟'),
+                          ('p',
+                           'أُطلقت VRChat على Steam في 1 فبراير 2017، ما يعني أن هذا الرقم القياسي '
+                           'يصل في عامها العاشر، وهو عمر تكون فيه معظم الألعاب أونلاين مجرد '
+                           'ذكريات. وسرّها أنها مكان أكثر منها لعبة: عوالم من صنع المستخدمين، '
+                           'وشخصيات من صنع المستخدمين، وحفلات، وعروض كوميدية، وتبادل لغات، وغرف '
+                           'هادئة يجتمع فيها الأصدقاء ببساطة. فلا شرط فوز يُستنفد ولا حملة تُنهى، '
+                           'ولذلك لا ينفد المحتوى أبداً؛ إذ يعيد المجتمع بناءه كل يوم. وهذا هو '
+                           'المنطق الدائم نفسه الكامن وراء أكثر الألعاب المجانية أونلاين صموداً، '
+                           'من ساحات .io في المتصفح مثل {game:territory-io-arena|Territory.io '
+                           'Arena} لدينا إلى ألعاب الاستنتاج الاجتماعي وألعاب الحفلات: يعود الناس '
+                           'من أجل بعضهم البعض، لا من أجل آليات اللعب فقط.'),
+                          ('p',
+                           'ويقوم الدخول المجاني بالباقي. فـVRChat لا تكلّف شيئاً، وتعمل بخوذة أو '
+                           'بدونها، وتحوّل كل حفل أو لقاء أو عطلة إلى سبب للاعبين المنقطعين لإعادة '
+                           'التثبيت. وتمنح الفعاليات الحية ذلك الحشد لحظة مشتركة، حفل أنمي في '
+                           'ديسمبر، وعرض ليلة رأس السنة لاختتام العام، واللحظات المشتركة هي ما '
+                           'تبيعه المنصات الاجتماعية أفضل من أي أحد. وليس من قبيل الصدفة أن تستثمر '
+                           'Fortnite وRoblox وVRChat كلها في الحفلات والفعاليات الموسمية: ففي '
+                           '2026، التقويم هو استراتيجية محتوى. وإذا كنت تحب الجانب الموسيقي من ذلك '
+                           'العالم، فإن {game:beat-maker-studio|Beat Maker Studio} لدينا يتيح لك '
+                           'بناء إيقاع متكرر في المتصفح خلال دقائق، دون حاجة إلى تنزيل.'),
+                          ('h2', 'ليلة رأس السنة: فرصة أخرى للرقم القياسي'),
+                          ('p',
+                           'لم ينتهِ التقويم مع VRChat بعد. فمغني الراب bbno$ سيؤدي عرضاً حياً '
+                           'داخل VRChat في ليلة رأس السنة، 31 ديسمبر، بدءاً من الساعة 11:40 مساءً '
+                           'بتوقيت شرق الولايات المتحدة، مع صانعة البث Ironmouse ضيفة خاصة، ما '
+                           'يمنح المنصة فرصة أخرى لتحطيم رقمها القياسي قبل انقلاب العام. وعادة ما '
+                           'تبرد ذروات العطلات في يناير مع عودة الروتين، ولذلك فهذا هو المسرح '
+                           'الكبير الأخير في الموسم. وسواء سقط الرقم أم لا، فالاتجاه واضح: الواقع '
+                           'الافتراضي الاجتماعي ليس بدعة بلغت ذروتها مع عناوين الميتافيرس، بل ركن '
+                           'من عالم الألعاب ينمو بثبات ويغذّيه المبدعون والدخول المجاني. وسنواصل '
+                           'تتبّع قصص كهذه في {articles|قسم المقالات} لدينا، إلى جانب اتجاهات '
+                           'المتصفح والهاتف التي تشكّل طريقة لعب الناس.'),
+                          ('p',
+                           'وبالنسبة إلى اللاعبين الذين لا يملكون خوذة، فإن الدرس مشجّع لا مُقصٍ. '
+                           'فأكبر العوالم الاجتماعية في 2026 مجانية ومتعددة المنصات وقابلة للعب '
+                           'على الأجهزة التي يملكها الناس أصلاً: هاتف، أو حاسوب محمول، أو تبويب '
+                           'متصفح. وهذا بالضبط هو الرهان الكامن وراء ألعاب GoPlayNova المجانية '
+                           'أونلاين: لعب فوري، بلا تنزيل، وبلا حساب، على أي شاشة. وتُظهر عطلة '
+                           'نهاية الأسبوع القياسية لـVRChat إلى أين يتجه الانتباه؛ والباب، لحسن '
+                           'الحظ، مفتوح للجميع.'),
+                          ('h2', 'أسئلة شائعة حول الرقم القياسي لـVRChat'),
+                          ('p',
+                           'كم شخصاً لعب VRChat في وقت واحد؟ سجّلت SteamDB ذروة بلغت 89,979 لاعباً '
+                           'متزامناً على Steam في 26 ديسمبر 2026، نقلتها PC Gamer في 27 ديسمبر؛ '
+                           'وسجّلت SteamCharts رقم 87,513 للذروة نفسها. وكلاهما رقم قياسي على '
+                           'الإطلاق لـVRChat على Steam، وكلاهما يستثني لاعبي Quest والهواتف.'),
+                          ('p',
+                           'هل تحتاج إلى خوذة واقع افتراضي للعب VRChat؟ لا. VRChat مجانية اللعب '
+                           'وتعمل على شاشة حاسوب عادية عبر Steam، وكذلك على خوذات Meta Quest '
+                           'المستقلة والهواتف. الخوذة تجعل التجربة أكثر انغماساً، لكنها ليست '
+                           'مطلوبة لحضور الحفلات أو استكشاف العوالم.'),
+                          ('p',
+                           'لماذا قفزت VRChat في عيد الميلاد؟ تكدّس أمران: حفل Cosmic Princess '
+                           'Kaguya! مجاني داخل VRChat في 26 ديسمبر، والموجة السنوية من الخوذات '
+                           'الجديدة المُهداة في عيد الميلاد، والتي غالباً ما يجرّب أصحابها VRChat '
+                           'أولاً. وتميل VRChat إلى تحطيم الأرقام القياسية حول رأس السنة.'),
+                          ('p',
+                           'متى الحفل المقبل في VRChat؟ سيؤدي مغني الراب bbno$ عرضاً حياً في '
+                           'VRChat في ليلة رأس السنة، 31 ديسمبر 2026، بدءاً من الساعة 11:40 مساءً '
+                           'بتوقيت شرق الولايات المتحدة، مع Ironmouse ضيفة خاصة. وهو مجاني، كبقية '
+                           'المنصة، وقد يتحدى الرقم القياسي البالغ 89,979.')]},
+          'fr': {'title': 'VRChat bat son record sur Steam : 89,979 joueurs en même temps pendant '
+                          'un week-end de concert de Noël',
+                 'excerpt': 'VRChat a établi un nouveau record historique sur Steam le 26 décembre '
+                            "2026 avec 89,979 joueurs simultanés pendant un concert d'anime "
+                            'gratuit, à 21 joueurs seulement des 90,000. Pourquoi le monde social '
+                            'gratuit en VR continue de grandir, et ce que cela signifie pour les '
+                            'jeux en ligne gratuits.',
+                 'seo_title': 'Record VRChat sur Steam : 89,979 joueurs en décembre 2026 | '
+                              'Actualité jeux en ligne gratuits',
+                 'seo_desc': 'VRChat a atteint 89,979 joueurs simultanés sur Steam le 26 décembre '
+                             '2026, un nouveau record historique pendant le concert Cosmic '
+                             'Princess Kaguya!. Les chiffres, le show du Nouvel An, et des jeux en '
+                             'ligne gratuits à jouer maintenant.',
+                 'body': [('p',
+                           'VRChat vient de vivre le plus grand jour de sa vie de presque dix ans '
+                           'sur Steam. Le 26 décembre 2026, le monde social gratuit en réalité '
+                           'virtuelle a atteint 89,979 joueurs simultanés rien que sur Steam, '
+                           'selon les chiffres de SteamDB rapportés par PC Gamer le 27 décembre — '
+                           'un nouveau record historique, à seulement 21 joueurs du cap symbolique '
+                           'des 90,000. Un second outil de suivi, SteamCharts, a enregistré le '
+                           'même pic à 87,513, une petite différence normale due au fait que les '
+                           'deux services échantillonnent les données de Valve à des moments '
+                           'différents. Dans les deux cas, la conclusion est la même : il y avait '
+                           'plus de monde dans VRChat en même temps que jamais auparavant, et cela '
+                           "s'est produit en plein milieu des fêtes de Noël. Pour quiconque suit "
+                           "les jeux tendance et les jeux en ligne gratuits, c'est l'une des "
+                           'histoires les plus parlantes de la semaine.'),
+                          ('h2', "Que s'est-il passé exactement le 26 décembre ?"),
+                          ('p',
+                           'Le record est tombé un jour de concert. VRChat accueillait TSUKUYOMI '
+                           "KANSHA-SAI, un spectacle live gratuit tiré du film d'animation Cosmic "
+                           'Princess Kaguya!, mis en scène dans une reconstitution de Tsukuyomi, '
+                           "le monde virtuel du film, à partir de 7 a.m., heure de l'Est, le 26 "
+                           "décembre. Le nombre de joueurs simultanés sur Steam a grimpé jusqu'à "
+                           'son record pendant le spectacle, et lorsque PC Gamer a publié son '
+                           'article le lendemain, VRChat comptait encore environ 58,820 joueurs '
+                           'sur Steam — un chiffre remarquablement élevé à maintenir en dehors du '
+                           "pic lui-même. Aucun casque n'était nécessaire pour regarder : VRChat "
+                           'peut se jouer sur un écran de PC normal, ce qui supprime discrètement '
+                           "le plus grand obstacle qui tient la plupart des gens à l'écart de la "
+                           'réalité virtuelle.'),
+                          ('p',
+                           "Le calendrier a aidé d'une deuxième façon, très humaine. PC Gamer a "
+                           'souligné le rituel annuel des fêtes : de nouveaux casques VR sortent '
+                           "du papier cadeau le jour de Noël, et VRChat est l'un des premiers "
+                           "endroits où leurs propriétaires débarquent. La plateforme a l'habitude "
+                           'de battre des records autour du Nouvel An pour cette raison précise. '
+                           "Ni le concert ni les casques offerts n'expliquent à eux seuls ce pic — "
+                           'les deux se sont cumulés le même samedi, sur une base de joueurs qui a '
+                           "grandi toute l'année. Cette combinaison d'événement live, d'accès "
+                           'gratuit et de matériel saisonnier est une formule que toute '
+                           "l'industrie du jeu observe désormais de près."),
+                          ('h2', 'À quel point ce record est-il vraiment important ?'),
+                          ('p',
+                           "Comparé à l'histoire de VRChat lui-même, le saut est substantiel. Le "
+                           'précédent pic sur Steam, établi en février 2026, se situait plus de '
+                           '10,000 joueurs plus bas ; SteamCharts indique le pic mensuel de '
+                           'février à 74,217 et celui de novembre 2026 à 67,712. Les pics de '
+                           "décembre racontent l'histoire plus longue : environ 56,000 sur Steam "
+                           'en décembre 2024, 70,506 en décembre 2025, et maintenant 89,979 en '
+                           'décembre 2026. Tout aussi important, la moyenne a bougé aussi : '
+                           'environ 47,000 joueurs sur les 30 derniers jours, contre environ '
+                           '46,024 en novembre. Les moyennes comptent plus que les pics, car elles '
+                           "montrent une vraie communauté qui revient plutôt qu'un mirage d'une "
+                           'nuit — la même raison pour laquelle nous regardons les joueurs '
+                           'quotidiens, et pas seulement les pics du jour de lancement, quand nous '
+                           "jugeons n'importe lequel de nos {cat:arcade|jeux d'arcade} ici sur "
+                           'GoPlayNova.'),
+                          ('p',
+                           'Une mise en garde avant de citer le chiffre : 89,979 ne compte que les '
+                           'joueurs Steam. VRChat fonctionne aussi sur les casques autonomes Meta '
+                           "Quest et sur les téléphones, et aucun de ces joueurs n'apparaît dans "
+                           'le graphique de SteamDB. Les rapports sur les chiffres du Nouvel An de '
+                           'VRChat, tous appareils confondus, les situent bien plus haut — environ '
+                           '150,000 utilisateurs simultanés au début de 2026 — mais ces chiffres '
+                           'ne sont pas directement comparables à un pic limité à Steam, et ni '
+                           "VRChat ni les outils de suivi n'ont publié de total toutes plateformes "
+                           'pour le 26 décembre. Le résumé honnête est que la foule réelle ce '
+                           "jour-là dépassait 89,979, d'une quantité que personne en dehors de "
+                           "l'entreprise ne peut indiquer précisément."),
+                          ('h2', 'Pourquoi un monde social gratuit continue de gagner'),
+                          ('p',
+                           'VRChat a été lancé sur Steam le 1er février 2017, ce qui fait arriver '
+                           'ce record dans sa dixième année — un âge auquel la plupart des jeux en '
+                           "ligne ne sont plus que des souvenirs. Son secret est d'être moins un "
+                           "jeu qu'un lieu : des mondes créés par les utilisateurs, des avatars "
+                           'créés par les utilisateurs, des concerts, des spectacles comiques, des '
+                           'échanges linguistiques, et des pièces tranquilles où des amis traînent '
+                           "simplement ensemble. Il n'y a aucune condition de victoire à épuiser "
+                           "et aucune campagne à terminer, donc le contenu ne s'épuise jamais ; la "
+                           "communauté le reconstruit chaque jour. C'est la même logique "
+                           'intemporelle derrière les jeux en ligne gratuits les plus durables, '
+                           'des arènes .io dans le navigateur comme notre '
+                           '{game:territory-io-arena|Territory.io Arena} aux jeux de déduction '
+                           'sociale et de soirée : les gens reviennent les uns pour les autres, '
+                           'pas seulement pour les mécaniques.'),
+                          ('p',
+                           "L'accès gratuit fait le reste. VRChat ne coûte rien, fonctionne avec "
+                           'ou sans casque, et transforme chaque concert, rencontre ou fête en '
+                           'raison pour les joueurs partis de le réinstaller. Les événements live '
+                           "donnent à cette foule un moment partagé — un concert d'anime en "
+                           "décembre, un show du réveillon du Nouvel An pour clore l'année — et "
+                           'les moments partagés sont ce que les plateformes sociales vendent '
+                           "mieux que quiconque. Ce n'est pas un hasard si Fortnite, Roblox et "
+                           'VRChat investissent tous dans les concerts et les événements '
+                           'saisonniers : en 2026, le calendrier est une stratégie de contenu. Si '
+                           'vous aimez le côté musical de ce monde, notre propre '
+                           '{game:beat-maker-studio|Beat Maker Studio} vous permet de construire '
+                           'une boucle dans le navigateur en quelques minutes, sans téléchargement '
+                           'nécessaire.'),
+                          ('h2', 'Réveillon du Nouvel An : une chance de plus pour le record'),
+                          ('p',
+                           "Le calendrier n'en a pas fini avec VRChat. Le rappeur bbno$ se "
+                           'produira en live dans VRChat le soir du réveillon du Nouvel An, le 31 '
+                           "décembre, à partir de 11:40 p.m., heure de l'Est, avec la streameuse "
+                           'Ironmouse comme invitée spéciale — donnant à la plateforme une chance '
+                           "de plus de battre son propre record avant que l'année ne bascule. Les "
+                           'pics des fêtes refroidissent habituellement en janvier quand les '
+                           "routines reviennent, c'est donc la dernière grande scène de la saison. "
+                           "Qu'il tombe ou non, la direction est claire : la VR sociale n'est pas "
+                           'une mode qui a culminé avec les gros titres sur le métavers, mais un '
+                           'coin du jeu vidéo en croissance régulière, alimenté par les créateurs '
+                           "et l'accès gratuit. Nous continuerons de suivre des histoires comme "
+                           'celle-ci dans notre {articles|section articles}, aux côtés des '
+                           'tendances du navigateur et du mobile qui façonnent la façon de jouer.'),
+                          ('p',
+                           'Pour les joueurs sans casque, la leçon est encourageante plutôt '
+                           "qu'excluante. Les plus grands mondes sociaux de 2026 sont gratuits, "
+                           'multiplateformes et jouables sur le matériel que les gens possèdent '
+                           'déjà — un téléphone, un ordinateur portable, un onglet de navigateur. '
+                           "C'est exactement le pari derrière les jeux en ligne gratuits de "
+                           'GoPlayNova : jouer instantanément, sans téléchargement, sans compte, '
+                           "sur n'importe quel écran. Le week-end record de VRChat montre où va "
+                           "l'attention ; la porte, heureusement, est ouverte à tout le monde."),
+                          ('h2', 'Questions fréquentes sur le record de VRChat'),
+                          ('p',
+                           'Combien de personnes ont joué à VRChat en même temps ? SteamDB a '
+                           'enregistré un pic de 89,979 joueurs simultanés sur Steam le 26 '
+                           'décembre 2026, rapporté par PC Gamer le 27 décembre ; SteamCharts a '
+                           'enregistré 87,513 pour le même pic. Les deux sont des records '
+                           'historiques sur Steam pour VRChat, et les deux excluent les joueurs '
+                           'Quest et téléphone.'),
+                          ('p',
+                           'Faut-il un casque VR pour jouer à VRChat ? Non. VRChat est gratuit et '
+                           'fonctionne sur un écran de PC normal via Steam, ainsi que sur les '
+                           'casques autonomes Meta Quest et les téléphones. Un casque rend '
+                           "l'expérience plus immersive, mais il n'est pas requis pour assister "
+                           'aux concerts ou explorer les mondes.'),
+                          ('p',
+                           'Pourquoi VRChat a-t-il bondi à Noël ? Deux choses se sont cumulées : '
+                           'un concert gratuit Cosmic Princess Kaguya! dans VRChat le 26 décembre, '
+                           'et la vague annuelle de nouveaux casques offerts à Noël, dont les '
+                           'propriétaires essaient souvent VRChat en premier. VRChat a tendance à '
+                           'battre des records autour du Nouvel An.'),
+                          ('p',
+                           'Quand aura lieu le prochain concert VRChat ? Le rappeur bbno$ se '
+                           'produira en live dans VRChat le soir du réveillon du Nouvel An, le 31 '
+                           "décembre 2026, à partir de 11:40 p.m., heure de l'Est, avec Ironmouse "
+                           "comme invitée spéciale. C'est gratuit, comme le reste de la "
+                           'plateforme, et cela pourrait défier le record de 89,979.')]},
+          'es': {'title': 'VRChat rompe su récord en Steam: 89,979 jugadores a la vez en un fin de '
+                          'semana de concierto navideño',
+                 'excerpt': 'VRChat estableció un nuevo récord histórico en Steam el 26 de '
+                            'diciembre de 2026 con 89,979 jugadores simultáneos durante un '
+                            'concierto de anime gratuito, a solo 21 de los 90,000. Por qué el '
+                            'mundo social gratuito de realidad virtual sigue creciendo y qué '
+                            'significa para los juegos gratis online.',
+                 'seo_title': 'Récord de VRChat en Steam: 89,979 jugadores en diciembre de 2026 | '
+                              'Noticias de juegos gratis online',
+                 'seo_desc': 'VRChat alcanzó 89,979 jugadores simultáneos en Steam el 26 de '
+                             'diciembre de 2026, un nuevo récord histórico durante el concierto de '
+                             'Cosmic Princess Kaguya!. Las cifras, el espectáculo de Nochevieja y '
+                             'juegos gratis online para jugar ahora.',
+                 'body': [('p',
+                           'VRChat acaba de vivir el día más grande de sus casi diez años de vida '
+                           'en Steam. El 26 de diciembre de 2026, el mundo social gratuito de '
+                           'realidad virtual llegó a 89,979 jugadores simultáneos solo en Steam, '
+                           'según las cifras de SteamDB recogidas por PC Gamer el 27 de diciembre: '
+                           'un nuevo récord histórico, a solo 21 jugadores de la simbólica marca '
+                           'de los 90,000. Otro medidor, SteamCharts, registró el mismo pico en '
+                           '87,513, una pequeña diferencia normal porque ambos servicios muestrean '
+                           'los datos de Valve en momentos distintos. En cualquier caso, la '
+                           'conclusión es la misma: había más gente dentro de VRChat a la vez que '
+                           'nunca, y ocurrió en plenas vacaciones de Navidad. Para cualquiera que '
+                           'siga los juegos en tendencia y los juegos gratis online, es una de las '
+                           'historias más reveladoras de la semana.'),
+                          ('h2', 'Qué pasó exactamente el 26 de diciembre'),
+                          ('p',
+                           'El récord llegó en un día de concierto. VRChat acogió TSUKUYOMI '
+                           'KANSHA-SAI, un espectáculo en directo y gratuito de la película de '
+                           'anime Cosmic Princess Kaguya!, celebrado dentro de una recreación de '
+                           'Tsukuyomi, el mundo virtual de la película, a partir de las 7 a.m. '
+                           'hora del Este el 26 de diciembre. El recuento de jugadores simultáneos '
+                           'en Steam subió hasta su récord mientras duraba el espectáculo, y '
+                           'cuando PC Gamer publicó su reportaje al día siguiente, VRChat seguía '
+                           'manteniendo unos 58,820 jugadores en Steam, una cifra notablemente '
+                           'alta para sostener fuera del propio pico. No hacía falta ningún casco '
+                           'para verlo: VRChat puede jugarse en la pantalla normal de un PC, lo '
+                           'que elimina discretamente la mayor barrera que deja fuera de la '
+                           'realidad virtual a la mayoría de la gente.'),
+                          ('p',
+                           'El momento ayudó de una segunda manera muy humana. PC Gamer señaló el '
+                           'ritual anual de las fiestas: los cascos de realidad virtual nuevos '
+                           'salen del papel de regalo el día de Navidad, y VRChat es uno de los '
+                           'primeros lugares a los que llegan sus propietarios. La plataforma '
+                           'tiene la costumbre de batir récords en torno al Año Nuevo por esa '
+                           'misma razón. Ni el concierto ni los cascos de regalo explican por sí '
+                           'solos el salto: ambos se sumaron el mismo sábado, sobre una base de '
+                           'jugadores que ha estado creciendo todo el año. Esa combinación de '
+                           'evento en directo, entrada gratuita y hardware de temporada es una '
+                           'fórmula que toda la industria del videojuego observa ahora con '
+                           'atención.'),
+                          ('h2', '¿Qué tan grande es el récord en realidad?'),
+                          ('p',
+                           'Comparado con la propia historia de VRChat, el salto es considerable. '
+                           'El pico anterior en Steam, establecido en febrero de 2026, estaba más '
+                           'de 10,000 jugadores por debajo; SteamCharts sitúa el pico mensual de '
+                           'febrero en 74,217 y el de noviembre de 2026 en 67,712. Los picos de '
+                           'diciembre cuentan la historia más larga: unos 56,000 en Steam en '
+                           'diciembre de 2024, 70,506 en diciembre de 2025 y ahora 89,979 en '
+                           'diciembre de 2026. Igual de importante, la media también se movió: '
+                           'unos 47,000 jugadores en los últimos 30 días, frente a unos 46,024 en '
+                           'noviembre. Las medias importan más que los picos, porque muestran una '
+                           'comunidad real que regresa, y no un espejismo de una noche; es la '
+                           'misma razón por la que miramos los jugadores diarios, y no solo los '
+                           'saltos del día de lanzamiento, al juzgar cualquiera de nuestros '
+                           '{cat:arcade|juegos arcade} aquí en GoPlayNova.'),
+                          ('p',
+                           'Una advertencia antes de citar la cifra: los 89,979 cuentan solo a los '
+                           'jugadores de Steam. VRChat también funciona en cascos autónomos Meta '
+                           'Quest y en teléfonos, y ninguno de esos jugadores aparece en el '
+                           'gráfico de SteamDB. Los informes sobre los recuentos de Año Nuevo de '
+                           'VRChat en todos los dispositivos los sitúan mucho más arriba, en torno '
+                           'a 150,000 usuarios simultáneos a principios de 2026, pero esas cifras '
+                           'no son directamente comparables con un pico solo de Steam, y ni VRChat '
+                           'ni los medidores publicaron un total multiplataforma para el 26 de '
+                           'diciembre. El resumen honesto es que la multitud real de ese día fue '
+                           'mayor que 89,979, en una cantidad que nadie fuera de la compañía puede '
+                           'precisar.'),
+                          ('h2', 'Por qué un mundo social gratuito sigue ganando'),
+                          ('p',
+                           'VRChat se lanzó en Steam el 1 de febrero de 2017, lo que significa que '
+                           'este récord llega en su décimo año, una edad a la que la mayoría de '
+                           'los juegos online ya son recuerdos. Su secreto es que es menos un '
+                           'juego que un lugar: mundos creados por los usuarios, avatares creados '
+                           'por los usuarios, conciertos, espectáculos de comedia, intercambios de '
+                           'idiomas y salas tranquilas donde los amigos simplemente pasan el rato. '
+                           'No hay una condición de victoria que agotar ni una campaña que '
+                           'terminar, así que el contenido nunca se acaba; la comunidad lo '
+                           'reconstruye cada día. Es la misma lógica perdurable que está detrás de '
+                           'los juegos gratis online más duraderos, desde las arenas .io de '
+                           'navegador como nuestro {game:territory-io-arena|Territory.io Arena} '
+                           'hasta los juegos de deducción social y de fiesta: la gente vuelve por '
+                           'los demás, no solo por las mecánicas.'),
+                          ('p',
+                           'La entrada gratuita hace el resto. VRChat no cuesta nada, funciona con '
+                           'o sin casco y convierte cada concierto, encuentro o fiesta en una '
+                           'razón para que los jugadores alejados lo reinstalen. Los eventos en '
+                           'directo le dan a esa multitud un momento compartido, un concierto de '
+                           'anime en diciembre o un espectáculo de Nochevieja para cerrar el año, '
+                           'y los momentos compartidos son lo que las plataformas sociales venden '
+                           'mejor que nadie. No es casualidad que Fortnite, Roblox y VRChat '
+                           'inviertan en conciertos y eventos de temporada: en 2026, el calendario '
+                           'es una estrategia de contenidos. Si te gusta la parte musical de ese '
+                           'mundo, nuestro {game:beat-maker-studio|Beat Maker Studio} te permite '
+                           'crear un bucle en el navegador en minutos, sin necesidad de descargar '
+                           'nada.'),
+                          ('h2', 'Nochevieja: una oportunidad más para el récord'),
+                          ('p',
+                           'El calendario aún no ha terminado con VRChat. El rapero bbno$ actúa en '
+                           'directo dentro de VRChat en Nochevieja, el 31 de diciembre, a partir '
+                           'de las 11:40 p.m. hora del Este, con la streamer Ironmouse como '
+                           'invitada especial, lo que le da a la plataforma una oportunidad más de '
+                           'batir su propio récord antes de que cambie el año. Los picos festivos '
+                           'suelen enfriarse en enero cuando vuelven las rutinas, así que este es '
+                           'el último gran escenario de la temporada. Caiga o no, la dirección es '
+                           'clara: la realidad virtual social no es una moda que alcanzó su techo '
+                           'con los titulares del metaverso, sino un rincón del videojuego en '
+                           'crecimiento constante, impulsado por los creadores y el acceso '
+                           'gratuito. Seguiremos historias como esta en nuestra {articles|sección '
+                           'de artículos}, junto a las tendencias de navegador y móvil que están '
+                           'dando forma a cómo juega la gente.'),
+                          ('p',
+                           'Para los jugadores sin casco, la lección es alentadora más que '
+                           'excluyente. Los mundos sociales más grandes de 2026 son gratuitos, '
+                           'multiplataforma y jugables en el hardware que la gente ya tiene: un '
+                           'teléfono, un portátil, una pestaña del navegador. Esa es exactamente '
+                           'la apuesta detrás de los juegos gratis online de GoPlayNova: juego '
+                           'instantáneo, sin descargas, sin cuenta, en cualquier pantalla. El fin '
+                           'de semana récord de VRChat muestra hacia dónde va la atención; la '
+                           'puerta, por suerte, está abierta para todos.'),
+                          ('h2', 'Preguntas frecuentes sobre el récord de VRChat'),
+                          ('p',
+                           '¿Cuánta gente jugó a VRChat a la vez? SteamDB registró un pico de '
+                           '89,979 jugadores simultáneos en Steam el 26 de diciembre de 2026, '
+                           'recogido por PC Gamer el 27 de diciembre; SteamCharts registró 87,513 '
+                           'para el mismo pico. Ambos son récords históricos en Steam para VRChat, '
+                           'y ambos excluyen a los jugadores de Quest y de teléfono.'),
+                          ('p',
+                           '¿Necesitas un casco de realidad virtual para jugar a VRChat? No. '
+                           'VRChat es gratuito y funciona en la pantalla normal de un PC a través '
+                           'de Steam, así como en cascos autónomos Meta Quest y en teléfonos. Un '
+                           'casco lo hace más inmersivo, pero no es necesario para asistir a '
+                           'conciertos o explorar mundos.'),
+                          ('p',
+                           '¿Por qué se disparó VRChat en Navidad? Se sumaron dos cosas: un '
+                           'concierto gratuito de Cosmic Princess Kaguya! dentro de VRChat el 26 '
+                           'de diciembre, y la ola anual de cascos nuevos regalados en Navidad, '
+                           'cuyos propietarios suelen probar VRChat primero. VRChat tiende a batir '
+                           'récords en torno al Año Nuevo.'),
+                          ('p',
+                           '¿Cuándo es el próximo concierto en VRChat? El rapero bbno$ actúa en '
+                           'directo en VRChat en Nochevieja, el 31 de diciembre de 2026, desde las '
+                           '11:40 p.m. hora del Este, con Ironmouse como invitada especial. Es '
+                           'gratuito, como el resto de la plataforma, y podría desafiar el récord '
+                           'de 89,979.')]},
+          'pt': {'title': 'VRChat bate o seu recorde no Steam: 89,979 jogadores ao mesmo tempo num '
+                          'fim de semana de concerto natalício',
+                 'excerpt': 'O VRChat estabeleceu um novo recorde histórico no Steam a 26 de '
+                            'dezembro de 2026, com 89,979 jogadores em simultâneo durante um '
+                            'concerto de anime gratuito, a apenas 21 dos 90,000. Porque é que o '
+                            'mundo social gratuito de realidade virtual continua a crescer e o que '
+                            'isso significa para os jogos grátis online.',
+                 'seo_title': 'Recorde do VRChat no Steam: 89,979 jogadores em dezembro de 2026 | '
+                              'Notícias de jogos grátis online',
+                 'seo_desc': 'O VRChat atingiu 89,979 jogadores em simultâneo no Steam a 26 de '
+                             'dezembro de 2026, um novo recorde histórico durante o concerto de '
+                             'Cosmic Princess Kaguya!. Os números, o espetáculo da véspera de Ano '
+                             'Novo e jogos grátis online para jogar já.',
+                 'body': [('p',
+                           'O VRChat acabou de viver o maior dia dos seus quase dez anos de vida '
+                           'no Steam. A 26 de dezembro de 2026, o mundo social gratuito de '
+                           'realidade virtual chegou aos 89,979 jogadores em simultâneo só no '
+                           'Steam, segundo os números do SteamDB noticiados pelo PC Gamer a 27 de '
+                           'dezembro: um novo recorde histórico, a apenas 21 jogadores da marca '
+                           'simbólica dos 90,000. Outro medidor, o SteamCharts, registou o mesmo '
+                           'pico em 87,513, uma pequena diferença normal porque os dois serviços '
+                           'recolhem os dados da Valve em momentos diferentes. Seja como for, a '
+                           'conclusão é a mesma: havia mais pessoas dentro do VRChat ao mesmo '
+                           'tempo do que nunca, e aconteceu em pleno período de férias de Natal. '
+                           'Para quem acompanha os jogos em tendência e os jogos grátis online, é '
+                           'uma das histórias mais reveladoras da semana.'),
+                          ('h2', 'O que aconteceu exatamente a 26 de dezembro'),
+                          ('p',
+                           'O recorde surgiu num dia de concerto. O VRChat acolheu o TSUKUYOMI '
+                           'KANSHA-SAI, um espetáculo ao vivo e gratuito do filme de anime Cosmic '
+                           'Princess Kaguya!, encenado dentro de uma recriação de Tsukuyomi, o '
+                           'mundo virtual do filme, a partir das 7 a.m. hora da Costa Leste a 26 '
+                           'de dezembro. A contagem de jogadores em simultâneo no Steam subiu até '
+                           'ao recorde enquanto o espetáculo decorria e, quando o PC Gamer '
+                           'publicou a sua reportagem no dia seguinte, o VRChat ainda mantinha '
+                           'cerca de 58,820 jogadores no Steam, um número notavelmente alto para '
+                           'sustentar fora do próprio pico. Não era preciso nenhum capacete para '
+                           'assistir: o VRChat pode ser jogado no ecrã normal de um PC, o que '
+                           'remove discretamente a maior barreira que mantém a maioria das pessoas '
+                           'fora da realidade virtual.'),
+                          ('p',
+                           'O momento ajudou de uma segunda forma muito humana. O PC Gamer apontou '
+                           'o ritual anual das festas: os capacetes de realidade virtual novos '
+                           'saem do papel de embrulho no dia de Natal, e o VRChat é um dos '
+                           'primeiros sítios onde os seus donos vão parar. A plataforma tem o '
+                           'hábito de bater recordes por volta do Ano Novo exatamente por essa '
+                           'razão. Nem o concerto nem os capacetes oferecidos explicam sozinhos a '
+                           'subida: os dois juntaram-se no mesmo sábado, sobre uma base de '
+                           'jogadores que tem vindo a crescer durante todo o ano. Essa combinação '
+                           'de evento ao vivo, entrada gratuita e hardware da época é uma fórmula '
+                           'que toda a indústria dos videojogos observa agora com atenção.'),
+                          ('h2', 'Quão grande é realmente o recorde?'),
+                          ('p',
+                           'Comparado com a própria história do VRChat, o salto é substancial. O '
+                           'pico anterior no Steam, estabelecido em fevereiro de 2026, ficava mais '
+                           'de 10,000 jogadores abaixo; o SteamCharts coloca o pico mensal de '
+                           'fevereiro em 74,217 e o de novembro de 2026 em 67,712. Os picos de '
+                           'dezembro contam a história mais longa: cerca de 56,000 no Steam em '
+                           'dezembro de 2024, 70,506 em dezembro de 2025 e agora 89,979 em '
+                           'dezembro de 2026. Igualmente importante, a média também se mexeu: '
+                           'cerca de 47,000 jogadores nos últimos 30 dias, acima dos cerca de '
+                           '46,024 de novembro. As médias importam mais do que os picos, porque '
+                           'mostram uma comunidade real que regressa, e não uma miragem de uma '
+                           'noite; é a mesma razão pela qual olhamos para os jogadores diários, e '
+                           'não apenas para os saltos do dia de lançamento, ao avaliar qualquer um '
+                           'dos nossos {cat:arcade|jogos arcade} aqui no GoPlayNova.'),
+                          ('p',
+                           'Um aviso antes de citar o número: os 89,979 contam apenas os jogadores '
+                           'do Steam. O VRChat também funciona em capacetes autónomos Meta Quest e '
+                           'em telemóveis, e nenhum desses jogadores aparece no gráfico do '
+                           'SteamDB. As notícias sobre as contagens de Ano Novo do VRChat em todos '
+                           'os dispositivos colocam-nas muito acima, cerca de 150,000 utilizadores '
+                           'em simultâneo no início de 2026, mas esses números não são diretamente '
+                           'comparáveis com um pico só do Steam, e nem o VRChat nem os medidores '
+                           'publicaram um total multiplataforma para 26 de dezembro. O resumo '
+                           'honesto é que a multidão real desse dia foi maior do que 89,979, numa '
+                           'quantidade que ninguém fora da empresa consegue precisar.'),
+                          ('h2', 'Porque é que um mundo social gratuito continua a vencer'),
+                          ('p',
+                           'O VRChat foi lançado no Steam a 1 de fevereiro de 2017, o que '
+                           'significa que este recorde chega no seu décimo ano, uma idade em que a '
+                           'maioria dos jogos online já são memórias. O seu segredo é ser menos um '
+                           'jogo do que um lugar: mundos criados pelos utilizadores, avatares '
+                           'criados pelos utilizadores, concertos, espetáculos de comédia, '
+                           'intercâmbios de línguas e salas tranquilas onde os amigos simplesmente '
+                           'passam tempo juntos. Não há uma condição de vitória para esgotar nem '
+                           'uma campanha para terminar, por isso o conteúdo nunca acaba; a '
+                           'comunidade reconstrói-o todos os dias. É a mesma lógica duradoura por '
+                           'trás dos jogos grátis online mais resistentes, desde as arenas .io de '
+                           'navegador como o nosso {game:territory-io-arena|Territory.io Arena} '
+                           'até aos jogos de dedução social e de festa: as pessoas voltam umas '
+                           'pelas outras, não apenas pelas mecânicas.'),
+                          ('p',
+                           'A entrada gratuita faz o resto. O VRChat não custa nada, funciona com '
+                           'ou sem capacete e transforma cada concerto, encontro ou festa numa '
+                           'razão para os jogadores afastados o reinstalarem. Os eventos ao vivo '
+                           'dão a essa multidão um momento partilhado, um concerto de anime em '
+                           'dezembro ou um espetáculo de véspera de Ano Novo para fechar o ano, e '
+                           'os momentos partilhados são o que as plataformas sociais vendem melhor '
+                           'do que ninguém. Não é por acaso que Fortnite, Roblox e VRChat investem '
+                           'em concertos e eventos sazonais: em 2026, o calendário é uma '
+                           'estratégia de conteúdo. Se gosta do lado musical desse mundo, o nosso '
+                           '{game:beat-maker-studio|Beat Maker Studio} permite-lhe criar um loop '
+                           'no navegador em minutos, sem precisar de descarregar nada.'),
+                          ('h2', 'Véspera de Ano Novo: mais uma oportunidade para o recorde'),
+                          ('p',
+                           'O calendário ainda não terminou com o VRChat. O rapper bbno$ atua ao '
+                           'vivo dentro do VRChat na véspera de Ano Novo, a 31 de dezembro, a '
+                           'partir das 11:40 p.m. hora da Costa Leste, com a streamer Ironmouse '
+                           'como convidada especial, dando à plataforma mais uma oportunidade de '
+                           'bater o seu próprio recorde antes de o ano virar. Os picos festivos '
+                           'costumam arrefecer em janeiro, quando as rotinas regressam, por isso '
+                           'este é o último grande palco da época. Caia ou não, a direção é clara: '
+                           'a realidade virtual social não é uma moda que atingiu o auge com os '
+                           'títulos do metaverso, mas um canto dos videojogos em crescimento '
+                           'constante, impulsionado pelos criadores e pelo acesso gratuito. '
+                           'Continuaremos a acompanhar histórias como esta na nossa '
+                           '{articles|secção de artigos}, a par das tendências de navegador e '
+                           'telemóvel que estão a moldar a forma como as pessoas jogam.'),
+                          ('p',
+                           'Para os jogadores sem capacete, a lição é encorajadora, e não '
+                           'excludente. Os maiores mundos sociais de 2026 são gratuitos, '
+                           'multiplataforma e jogáveis no hardware que as pessoas já têm: um '
+                           'telemóvel, um portátil, um separador do navegador. É exatamente essa a '
+                           'aposta por trás dos jogos grátis online do GoPlayNova: jogar de '
+                           'imediato, sem descargas, sem conta, em qualquer ecrã. O fim de semana '
+                           'de recorde do VRChat mostra para onde vai a atenção; a porta, '
+                           'felizmente, está aberta a todos.'),
+                          ('h2', 'Perguntas frequentes sobre o recorde do VRChat'),
+                          ('p',
+                           'Quantas pessoas jogaram VRChat ao mesmo tempo? O SteamDB registou um '
+                           'pico de 89,979 jogadores em simultâneo no Steam a 26 de dezembro de '
+                           '2026, noticiado pelo PC Gamer a 27 de dezembro; o SteamCharts registou '
+                           '87,513 para o mesmo pico. Ambos são recordes históricos no Steam para '
+                           'o VRChat, e ambos excluem os jogadores de Quest e de telemóvel.'),
+                          ('p',
+                           'É preciso um capacete de realidade virtual para jogar VRChat? Não. O '
+                           'VRChat é gratuito e funciona no ecrã normal de um PC através do Steam, '
+                           'bem como em capacetes autónomos Meta Quest e em telemóveis. Um '
+                           'capacete torna-o mais imersivo, mas não é necessário para assistir a '
+                           'concertos ou explorar mundos.'),
+                          ('p',
+                           'Porque é que o VRChat disparou no Natal? Juntaram-se duas coisas: um '
+                           'concerto gratuito de Cosmic Princess Kaguya! dentro do VRChat a 26 de '
+                           'dezembro, e a vaga anual de capacetes novos oferecidos no Natal, cujos '
+                           'donos costumam experimentar primeiro o VRChat. O VRChat tende a bater '
+                           'recordes por volta do Ano Novo.'),
+                          ('p',
+                           'Quando é o próximo concerto no VRChat? O rapper bbno$ atua ao vivo no '
+                           'VRChat na véspera de Ano Novo, a 31 de dezembro de 2026, a partir das '
+                           '11:40 p.m. hora da Costa Leste, com Ironmouse como convidada especial. '
+                           'É gratuito, como o resto da plataforma, e pode desafiar o recorde de '
+                           '89,979.')]}}},
+{'slug': 'card-werewolf-buzzrow-academy-android-december-2026-solo-social-deduction',
  'date': '2026-12-29',
  'hero': 'card-werewolf-buzzrow-academy-android-december-2026-streamer-academy-art.webp',
  'inline': 'card-werewolf-buzzrow-academy-december-2026-playing-cards-photo.webp',
