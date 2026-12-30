@@ -17,6 +17,944 @@
 # Arabic copy is Fusha (owner order). No invented statistics or fake news.
 ARTICLES = [
 {'date': '2026-12-30',
+ 'hero': 'thrift-off-duo-mode-matching-looks-art.webp',
+ 'hero_alt': {'ar': 'رسم أصلي لصديقتين تتصافحان بحماس في متجر ملابس مستعملة دافئ بجانب لوحتي أزياء '
+                    'متناسقتين بالأخضر المريمي والكريمي والذهبي فيهما فساتين وحقائب وأحذية '
+                    'ومجوهرات، مستوحى من وضع Duo Mode في Thrift Off',
+              'en': 'Original illustration of two friends high-fiving in a cozy thrift store '
+                    'beside two matching sage-green, cream and gold fashion mood boards with '
+                    'dresses, bags, shoes and jewelry, inspired by Thrift Off Duo Mode',
+              'es': 'Ilustración original de dos amigas chocando los cinco en una acogedora tienda '
+                    'de segunda mano junto a dos tableros de moda a juego en verde salvia, crema y '
+                    'dorado con vestidos, bolsos, zapatos y joyas, inspirada en el Duo Mode de '
+                    'Thrift Off',
+              'fr': 'Illustration originale de deux amies se tapant dans la main dans une friperie '
+                    'chaleureuse, à côté de deux planches de mode assorties vert sauge, crème et '
+                    'doré avec robes, sacs, chaussures et bijoux, inspirée du Duo Mode de Thrift '
+                    'Off',
+              'pt': 'Ilustração original de duas amigas a baterem palmas numa loja de segunda mão '
+                    'acolhedora, ao lado de dois quadros de moda combinados em verde-sálvia, creme '
+                    'e dourado com vestidos, malas, sapatos e joias, inspirada no Duo Mode de '
+                    'Thrift Off'},
+ 'hero_kind': 'generated',
+ 'i18n': {'ar': {'body': [('p',
+                           'تفتح Thrift Off، لعبة الأزياء المجانية على Roblox التي حوّلت التسوق من '
+                           'متاجر الملابس المستعملة إلى مسابقة في تنسيق الإطلالات، تحديث وضع Duo '
+                           'Mode اليوم، الأربعاء 30 ديسمبر 2026 في الساعة 16:00 بالتوقيت العالمي '
+                           'المنسق. وبالنسبة إلى محبي الألعاب المجانية عبر الإنترنت، يُعدّ هذا '
+                           'واحدًا من أكثر الإطلاقات إثارة للاهتمام في أسبوع العطلات: فاللعبة التي '
+                           'ظهرت في 29 نوفمبر 2026 فقط أصبحت، في غضون شهر واحد، واحدة من أسرع '
+                           'التجارب نموًا على منصة Roblox بأكملها، ويطلب أحدث أوضاعها من لاعبين أن '
+                           'يبنيا معًا أزياء متناسقة بدلًا من التنافس كلٌّ بمفرده. إليكم ما هو وضع '
+                           'Duo Mode، ومتى يفتح في منطقتكم الزمنية، وكيف تجري جولة عادية في Thrift '
+                           'Off، ولماذا أصبحت لعبة لوحات الإلهام في متجر للملابس المستعملة منتشرة '
+                           'في كل مكان فجأة.'),
+                          ('h2', 'ما هو وضع Duo Mode في Thrift Off؟'),
+                          ('p',
+                           'يصف المطوّر Thrift Alchemy وضع Duo Mode في سطر واحد: تعاونوا معًا '
+                           'لابتكار إطلالات متناسقة. فبدلًا من تنسيق لوحة إطلالة واحدة في مواجهة '
+                           'بقية لاعبي الخادم، تتشاركون مع لاعب آخر وتصمّمان إطلالتين تنتميان إلى '
+                           'بعضهما بعضًا. ولا يعني التناسق بالضرورة التطابق. فالعمل الفني التشويقي '
+                           'الرسمي يُظهر فستانين مختلفين تمامًا تربط بينهما ألوان وإكسسوارات '
+                           'مشتركة — درجات الزيتوني والذهبي، والماسكارا الخضراء والعطر نفسهما — '
+                           'وهو ما يخبركم بدقة كيف يريد هذا الوضع أن يُلعب: اتفقوا على قصة لونية '
+                           'أولًا، ثم دعوا كل لوحة تعبّر عنها بطريقتها الخاصة.'),
+                          ('p',
+                           'لم تكن تفاصيل اختيار الشريك واحتساب النقاط والمكافآت قد أُعلنت بالكامل '
+                           'قبل الإطلاق، ووُعد بأن تظهر التفاصيل داخل اللعبة عند بدء التحديث. أما '
+                           'ما هو معروف فهو الاستعداد العملي: ادخلوا إلى الخادم نفسه مع شريككم قبل '
+                           'وقت الافتتاح. يستوعب خادم Thrift Off اثني عشر لاعبًا، لذا فمن غير '
+                           'المرجح أن يؤدي الضغط على زر اللعب في اللحظة نفسها مع صديق إلى جمعكما '
+                           'معًا بينما عشرات الآلاف من الناس متصلون بالإنترنت. أضيفوا بعضكم بعضًا '
+                           'أصدقاء على Roblox، ودعوا لاعبًا واحدًا يدخل أولًا، ثم انضموا إليه عبر '
+                           'ملفه الشخصي أو دعوة داخل اللعبة. وإذا كان الخادم ممتلئًا، انتقلوا معًا '
+                           'إلى خادم أهدأ والعبوا جولة عادية للتأكد من أنكما في الردهة نفسها.'),
+                          ('h3', 'أوقات افتتاح وضع Duo Mode حول العالم'),
+                          ('p',
+                           'يفتح وضع Duo Mode في الساعة 16:00 بالتوقيت العالمي المنسق في 30 ديسمبر '
+                           '2026. وهذا يعني الساعة 8:00 صباحًا بتوقيت المحيط الهادئ و11:00 صباحًا '
+                           'بالتوقيت الشرقي في الولايات المتحدة، و1:00 ظهرًا في برازيليا، و4:00 '
+                           'عصرًا في لندن، و5:00 مساءً في أوروبا الوسطى، و9:30 مساءً في الهند، '
+                           'وبعد منتصف الليل بقليل في الفلبين واليابان، حيث يصل في 31 ديسمبر. وإذا '
+                           'لم تتمكنوا من رؤية وضع Duo Mode بعد وقت الافتتاح، تقترح أدلة المجتمع '
+                           'المغادرة والانضمام معًا إلى خادم جديد، لأن الخوادم الأقدم قد لا تُظهر '
+                           'الوضع الجديد حتى تُعاد تهيئتها.'),
+                          ('h2', 'الأرقام: قفزة بنسبة 309% في أسبوع واحد'),
+                          ('p',
+                           'سبب أهمية هذا التحديث بما يتجاوز لعبة واحدة هو النمو الكامن خلفه. '
+                           'فوفقًا لخدمة firebit pulse، التي تتعقّب أعداد لاعبي Roblox المعلنة، '
+                           'تضاعفت Thrift Off أكثر من ثلاث مرات في أسبوع 21 إلى 27 ديسمبر 2026، '
+                           'مرتفعة من متوسط 17,944 لاعبًا متزامنًا إلى 73,335 لاعبًا — أي قفزة '
+                           'بنسبة 309%، وهي أسرع وتيرة نمو لأي لعبة كبيرة جرى تعقّبها في ذلك '
+                           'الأسبوع. وقد تصدّرت قائمة الألعاب الجديدة التي تحقق اختراقًا، متقدمة '
+                           'على عناوين صدرت في نافذة الثلاثين يومًا نفسها، وحققت ذلك داخل نوع '
+                           'ألعاب، هو ألعاب تقمّص الأدوار ومحاكاة الصور الرمزية، لم ينمُ إجمالًا '
+                           'إلا بنسبة 10%. وبعبارة أخرى، لم يكن هذا مدًّا صاعدًا رفع كل ألعاب '
+                           'الأزياء؛ بل اختار اللاعبون هذه اللعبة تحديدًا.'),
+                          ('p',
+                           'ويجعل السياق الرقم أقوى. فقد بلغ متوسط أعداد لاعبي ألعاب Roblox '
+                           'المتعقَّبة البالغ عددها 2,131 لعبة، والتي تضم ألف لاعب على الأقل، ما '
+                           'يقارب 15 مليون شخص يلعبون في الوقت نفسه في ذلك الأسبوع، أي أكثر بنسبة '
+                           '24% من الأسبوع الذي سبقه، إذ دفعت عطلات عيد الميلاد المنصة بأكملها إلى '
+                           'الأعلى. وبقيت ألعاب المحاكاة أكبر الأنواع بنحو 5.09 ملايين لاعب في '
+                           'المتوسط، وكانت Anime Pixel Legends اللعبة الأكثر لعبًا على الإطلاق '
+                           'بنحو 1.1 مليون لاعب. وعلى هذه الخلفية، فإن لعبة أزياء عمرها شهر واحد '
+                           'يبلغ متوسط لاعبيها أكثر من 73,000 لاعب — وتفيد تقارير المجتمع بأنها '
+                           'أعلى بكثير في لحظات الذروة هذا الأسبوع — تمثل اختراقًا حقيقيًا، من ذلك '
+                           'النوع من النمو بالتناقل الشفهي الذي لا يستطيع المال شراءه بسهولة.'),
+                          ('h2', 'كيف تجري جولة عادية في Thrift Off؟'),
+                          ('p',
+                           'إذا لم تلعبوها من قبل، فالحلقة بسيطة وذكية. لعبة Thrift Off مجانية على '
+                           'Roblox. تتجولون في متجر مشترك للملابس المستعملة فيه قضبان تعليق '
+                           'وصناديق للتنقيب وصناديق أحذية وخزائن عرض زجاجية، وتشترون الملابس '
+                           'والإكسسوارات بالنقود داخل اللعبة. تُجدَّد بضائع أرضية المتجر بانتظام — '
+                           'وتضع الأدلة مدة التجديد عند نحو كل 10 دقائق — والمخزون مشترك، لذا يمكن '
+                           'للاعب آخر أن يشتري القطعة المثالية أمامكم مباشرة. وكل ما تملكونه يدخل '
+                           'إلى مخزونكم، المسمى «مقتنياتكم» أو Finds.'),
+                          ('p',
+                           'عند بدء الجولة، يصوّت الخادم على واحد من ثلاثة موضوعات في نحو 15 '
+                           'ثانية. ثم يبدأ مؤقّت التنسيق: أربع دقائق في الوضع الكلاسيكي، ومدة أطول '
+                           'على خوادم المحترفين. ترتّبون ما يصل إلى 15 قطعة تملكونها على لوحة '
+                           'إطلالة مسطحة — قمصانًا وتنانير وسراويل وفساتين ومعاطف وأحذية وحقائب '
+                           'ومجوهرات ومستحضرات تجميل وإضافات — لبناء لوحة إلهام تجيب عن الموضوع. '
+                           'وعند انتهاء الوقت، تُعرض كل لوحة لنحو 14 ثانية ويقيّمها اللاعبون '
+                           'الآخرون من نجمة واحدة إلى خمس نجوم. والمشاركة وتقييم لوحات الآخرين '
+                           'واحتلال مراكز متقدمة، كل ذلك يدرّ نقودًا وخبرة، وتلك النقود تشتري '
+                           'قطعًا أكثر للموضوع التالي. وتستغرق جولة كاملة بثمانية لاعبين نحو سبع '
+                           'إلى ثماني دقائق، ما يجعلها مثالية للجلسات القصيرة.'),
+                          ('p',
+                           'اللوحة المسطحة هي المكوّن السري. فعلى عكس ألعاب تلبيس الصور الرمزية '
+                           'التي تلبسون فيها شخصية ما، تحكم Thrift Off على التكوين: تماسك الألوان، '
+                           'والطبقات، واختيار الخلفية، وكيف تتحدث القطع إلى بعضها بعضًا. ولهذا '
+                           'تبدو الإطلالات المتناسقة في وضع Duo Mode خطوة تالية منطقية — فقد كانت '
+                           'اللعبة تدور أصلًا حول الانسجام البصري، والآن يجب أن يمتد الانسجام عبر '
+                           'لوحتين يصممهما شخصان. وإذا كنتم تستمتعون بهذا الأسلوب الإبداعي من '
+                           'اللعب الذي لا يحتاج إلى تنزيل، فإن لعبتي {game:fashion-studio|استوديو '
+                           'الأزياء} و{game:salon-makeover-studio|استوديو تجديد الصالون} لدينا '
+                           'تقدمان رضا التلبيس نفسه مباشرة في متصفحكم، ضمن أكثر من 120 لعبة مجانية '
+                           'عبر الإنترنت على GoPlayNova.'),
+                          ('h2', 'لماذا تواصل ألعاب الأزياء والألعاب المريحة الفوز؟'),
+                          ('p',
+                           'تنتمي Thrift Off إلى نمط أكبر تابعناه طوال الشهر في {articles|قسم '
+                           'المقالات} لدينا: فالألعاب المريحة والإبداعية وقليلة الضغط تنمو أسرع من '
+                           'أي شيء آخر تقريبًا. تصدّرت ألغاز الفرز والترتيب قوائم الهواتف المحمولة '
+                           'في وقت سابق من ديسمبر، وتسلّقت ألعاب الدمج تصنيفات الإيرادات، والآن '
+                           'أصبحت لعبة تنسيق في متجر للملابس المستعملة أسرع تجربة كبيرة نموًا على '
+                           'Roblox. وتشترك هذه الألعاب في وصفة واحدة — هدف إبداعي واضح، وجولات '
+                           'قصيرة، وتصويت اجتماعي بدلًا من القتال، وتقدّم يمكنكم رؤيته. كما أنها '
+                           'تسافر جيدًا عبر الأعمار واللغات، لأن تركيبة ألوان جيدة لا تحتاج إلى '
+                           'ترجمة.'),
+                          ('p',
+                           'وهناك طبقة تجارية ذكية أيضًا. فاللعبة مجانية، مع تصاريح لعب اختيارية '
+                           'للاعبين الذين يريدون إضافات مثل لوحة أكبر أو خزانة ملابس لكبار '
+                           'الشخصيات. ويتيح نموذج اللعب المجاني هذا، المألوف من ألعاب أندرويد '
+                           'والمتصفح، للجمهور أن ينمو أولًا، ثم يحقق الدخل من أكثر المنسّقين '
+                           'تفاعلًا لاحقًا. ويعزز وضع Duo Mode هذا التفاعل تحديدًا: فاللعب مع صديق '
+                           'هو أقوى أدوات الاحتفاظ باللاعبين في الألعاب عبر الإنترنت، لأن شريككم '
+                           'يصبح سببكم للعودة غدًا. وتوقّعوا أن تنسخ تجارب أزياء وتقمّص أدوار أخرى '
+                           'فكرة الإطلالات المتناسقة بسرعة إذا حافظ الوضع على جمهوره حتى يناير.'),
+                          ('h2', 'نصائح للفوز في جولات Duo Mode الأولى'),
+                          ('p',
+                           'اتفقوا على لونين ومعدن واحد قبل بدء المؤقّت، واشتروا بضع قطع رخيصة '
+                           'بتلك الألوان لكلتا اللوحتين. كرّروا لونكم الرئيسي في عناصر صغيرة — '
+                           'أزهار ومجوهرات وحقائب — لأن التكرار هو ما يجعل إطلالتين مختلفتين '
+                           'تُقرآن كزوج متناسق. اجعلوا إحدى اللوحتين أفتح والأخرى أغمق لتتباينا من '
+                           'دون أن تتعارضا، واقضوا الثواني الثلاثين الأخيرة في مقارنة الخلفيات '
+                           'وألوان الحقائب، مبدّلين العنصر الوحيد الذي يبدو غير منسجم. وأخيرًا، '
+                           'قيّموا اللاعبين الآخرين بصدق وسخاء: فالتصويت يدرّ نقودًا، ويبني حسن '
+                           'النية، واللاعبون الذين تكافئونهم اليوم هم الشركاء والمصوّتون الذين '
+                           'تقابلونهم غدًا. ولمزيد من الألعاب الإبداعية المجانية عبر الإنترنت '
+                           'بالروح المريحة نفسها، جرّبوا {game:coloring-book-studio|استوديو كتاب '
+                           'التلوين} أو تصفّحوا الكتالوج الكامل — بلا تنزيل وبلا حساب، العبوا '
+                           'فحسب.'),
+                          ('h2', 'الأسئلة الشائعة عن وضع Duo Mode في Thrift Off'),
+                          ('p',
+                           'متى يفتح وضع Duo Mode في Thrift Off؟ اليوم، الأربعاء 30 ديسمبر 2026 في '
+                           'الساعة 16:00 بالتوقيت العالمي المنسق — 11:00 صباحًا بالتوقيت الشرقي، '
+                           'و8:00 صباحًا بتوقيت المحيط الهادئ، و5:00 مساءً بتوقيت أوروبا الوسطى. '
+                           'وفي شرق آسيا يصل بعد منتصف الليل، في 31 ديسمبر.'),
+                          ('p',
+                           'هل لعبة Thrift Off مجانية؟ نعم. Thrift Off لعبة أزياء مجانية على '
+                           'Roblox من تطوير Thrift Alchemy، مع تصاريح لعب مدفوعة اختيارية '
+                           'للإضافات. والحلقة الأساسية — التسوق والتنسيق والتصويت — لا تكلف '
+                           'شيئًا.'),
+                          ('p',
+                           'كم عدد من يلعبون Thrift Off؟ في أسبوع 21 إلى 27 ديسمبر 2026 بلغ متوسط '
+                           'لاعبيها المتزامنين 73,335 لاعبًا، بارتفاع 309% عن 17,944 لاعبًا في '
+                           'الأسبوع الذي سبقه، وفقًا لتعقّب firebit pulse لأعداد لاعبي Roblox '
+                           'المعلنة. وقد أُفيد بأن لحظات الذروة هذا الأسبوع كانت أعلى بكثير.'),
+                          ('p',
+                           'كيف ألعب وضع Duo Mode مع صديق؟ ادخلوا إلى خادم الاثني عشر لاعبًا نفسه '
+                           'قبل وقت الافتتاح: أضيفوا بعضكم بعضًا أصدقاء، وأرسلوا لاعبًا واحدًا '
+                           'أولًا، ثم انضموا عبر ملفه الشخصي أو دعوة داخل اللعبة. ثم ابحثوا عن وضع '
+                           'Duo Mode حيث تُبدَّل أوضاع اللعب، واتفقوا على ألوان مشتركة، وابنوا '
+                           'لوحتي إطلالة متناسقتين.')],
+                 'excerpt': 'تفتح Thrift Off تحديث وضع Duo Mode اليوم، 30 ديسمبر 2026 في الساعة '
+                            '16:00 بالتوقيت العالمي المنسق، ليتيح للاعبين التعاون معًا في ابتكار '
+                            'إطلالات متناسقة. وقد ضاعفت لعبة الأزياء المجانية على Roblox متوسط عدد '
+                            'لاعبيها أكثر من ثلاث مرات في الأسبوع الماضي، من 17,944 إلى 73,335 '
+                            'لاعبًا.',
+                 'seo_desc': 'يُطلق وضع Duo Mode في Thrift Off في 30 ديسمبر 2026 في الساعة 16:00 '
+                             'بالتوقيت العالمي المنسق على Roblox: تعاونوا لابتكار إطلالات متناسقة. '
+                             'قفزت لعبة الأزياء المجانية بنسبة 309% إلى 73,335 لاعبًا في المتوسط. '
+                             'الدليل والأوقات وألعاب أزياء أونلاين مجانية في الداخل.',
+                 'seo_title': 'وضع Duo Mode في Thrift Off اليوم: لعبة أزياء على Roblox تضاعف '
+                              'لاعبيها ثلاث مرات | أخبار ألعاب أونلاين مجانية',
+                 'title': 'إطلاق وضع Duo Mode في Thrift Off اليوم: لعبة الأزياء على Roblox تضاعف '
+                          'لاعبيها ثلاث مرات في أسبوع واحد'},
+          'en': {'body': [('p',
+                           'Thrift Off, the free Roblox fashion game that turned second-hand '
+                           'shopping into a styling contest, opens its Duo Mode update today, '
+                           'Wednesday 30 December 2026 at 16:00 UTC. For fans of free online '
+                           'games, this is one of the most interesting launches of the holiday '
+                           'week: a game that only appeared on 29 November 2026 has become, in a '
+                           'single month, one of the fastest-growing experiences on the whole '
+                           'Roblox platform, and its newest mode asks two players to build '
+                           'matching outfits together instead of competing alone. Here is what Duo '
+                           'Mode is, when it opens in your time zone, how a normal Thrift Off '
+                           'round works, and why a thrift-store mood-board game is suddenly '
+                           'everywhere.'),
+                          ('h2', 'What is Thrift Off Duo Mode?'),
+                          ('p',
+                           'Developer Thrift Alchemy describes Duo Mode in one line: team together '
+                           'to create matching looks. Instead of styling a single outfit board '
+                           'against the rest of the server, you pair up with another player and '
+                           'design two looks that belong together. Matching does not have to mean '
+                           'identical. The official teaser art shows two completely different '
+                           'dresses tied together by shared colours and accessories — olive and '
+                           'gold tones, the same green mascara and perfume — which tells you '
+                           'exactly how the mode wants to be played: agree on a colour story '
+                           'first, then let each board express it in its own way.'),
+                          ('p',
+                           'The specifics of partner choice, scoring and payouts had not been '
+                           'fully announced before launch, and details were promised in-game when '
+                           'the update goes live. What is known is the practical preparation: get '
+                           'into the same server as your partner before the opening time. A Thrift '
+                           'Off server holds 12 players, so pressing Play at the same moment as a '
+                           'friend is unlikely to land you together when tens of thousands of '
+                           'people are online. Add each other as Roblox friends, let one player '
+                           'enter first, then join through their profile or an in-game invite. If '
+                           'the server is full, move together to a quieter one and play a normal '
+                           'round to confirm you are in the same lobby.'),
+                          ('h3', 'Duo Mode opening times around the world'),
+                          ('p',
+                           'Duo Mode opens at 16:00 UTC on 30 December 2026. That is 8:00 AM '
+                           'Pacific and 11:00 AM Eastern in the United States, 1:00 PM in '
+                           'Brasília, 4:00 PM in London, 5:00 PM in Central Europe, 9:30 PM in '
+                           'India, and just after midnight in the Philippines and Japan, where it '
+                           'lands on 31 December. If you cannot see Duo Mode after the opening '
+                           'time, community guides suggest leaving and joining a fresh server '
+                           'together, since older servers may not show the new mode until they '
+                           'restart.'),
+                          ('h2', 'The numbers: a 309% jump in one week'),
+                          ('p',
+                           'The reason this update matters beyond one game is the growth behind '
+                           'it. According to firebit pulse, which tracks public Roblox player '
+                           'counts, Thrift Off more than tripled in the week of 21 to 27 December '
+                           '2026, rising from an average of 17,944 concurrent players to 73,335 — '
+                           'a jump of 309%, the fastest growth of any large game tracked that '
+                           'week. It led the list of new games breaking out, ahead of titles '
+                           'released in the same 30-day window, and it did so inside a genre, '
+                           'Roleplay and Avatar Sim, that grew only 10% overall. In other words, '
+                           'this was not a rising tide lifting every fashion game; players '
+                           'specifically chose this one.'),
+                          ('p',
+                           'Context makes the figure stronger. The 2,131 tracked Roblox games with '
+                           'at least 1,000 players averaged almost 15 million people playing at '
+                           'once that week, 24% more than the week before, as the Christmas '
+                           'holidays pushed the whole platform up. Simulation remained the biggest '
+                           'genre with about 5.09 million average players, and Anime Pixel Legends '
+                           'was the single most played game at roughly 1.1 million. Against that '
+                           'background, a one-month-old fashion game averaging more than 73,000 '
+                           'players — and community reports putting it far higher at peak moments '
+                           'this week — is a genuine breakout, the kind of word-of-mouth growth '
+                           'money cannot easily buy.'),
+                          ('h2', 'How a normal Thrift Off round works'),
+                          ('p',
+                           'If you have never played, the loop is simple and clever. Thrift Off is '
+                           'free to play on Roblox. You walk a shared thrift shop with rails, '
+                           'rummage bins, shoe boxes and glass cases, buying clothes and '
+                           'accessories with in-game cash. The shop floor restocks regularly — '
+                           'guides put the refresh at about every 10 minutes — and stock is '
+                           'shared, so another player can buy the perfect piece right in front of '
+                           'you. Everything you own goes into your inventory, called your Finds.'),
+                          ('p',
+                           'When a round starts, the server votes on one of three themes in about '
+                           '15 seconds. Then the styling timer begins: four minutes in Classic '
+                           'mode, longer on Pro servers. You arrange up to 15 owned pieces on a '
+                           'flat look board — tops, skirts, pants, dresses, coats, shoes, bags, '
+                           'jewellery, beauty items and extras — building a mood board that '
+                           'answers the theme. When time runs out, every board is shown for '
+                           'roughly 14 seconds and the other players rate it from one to five '
+                           'stars. Taking part, rating other boards and placing well all pay cash '
+                           'and experience, and that cash buys more pieces for the next theme. A '
+                           'full round with eight players takes around seven to eight minutes, '
+                           'which makes it perfect for short sessions.'),
+                          ('p',
+                           'The flat board is the secret ingredient. Unlike avatar dress-up games '
+                           'where you dress a character, Thrift Off judges composition: colour '
+                           'cohesion, layering, background choice and how the pieces talk to each '
+                           'other. That is why matching looks in Duo Mode make sense as the next '
+                           'step — the game was already about visual harmony, and now harmony has '
+                           'to stretch across two boards designed by two people. If you enjoy that '
+                           'creative, no-download style of play, our own '
+                           '{game:fashion-studio|Fashion Studio} and '
+                           '{game:salon-makeover-studio|Salon Makeover Studio} offer the same '
+                           'dress-up satisfaction directly in your browser, among more than 120 '
+                           'free online games on GoPlayNova.'),
+                          ('h2', 'Why fashion and cozy games keep winning'),
+                          ('p',
+                           'Thrift Off is part of a bigger pattern we have followed all month in '
+                           'our {articles|articles section}: cozy, creative, low-pressure games '
+                           'are growing faster than almost anything else. Sorting and tidying '
+                           'puzzles topped mobile charts earlier in December, merge games climbed '
+                           'the revenue rankings, and now a thrift-store styling game is the '
+                           'fastest-growing large experience on Roblox. These games share a '
+                           'formula — a clear creative goal, short rounds, social voting instead '
+                           'of combat, and progress you can see. They also travel well across ages '
+                           'and languages, because a good colour combination needs no '
+                           'translation.'),
+                          ('p',
+                           'There is a smart business layer too. Thrift Off is free, with optional '
+                           'game passes for players who want extras such as a bigger board or a '
+                           'VIP wardrobe. That free-to-play model, familiar from Android and '
+                           'browser games, lets the audience grow first and monetises the most '
+                           'engaged stylists later. Duo Mode strengthens exactly that engagement: '
+                           'playing with a friend is the strongest retention tool in online games, '
+                           'because your partner becomes your reason to come back tomorrow. Expect '
+                           'other fashion and roleplay experiences to copy the matching-looks idea '
+                           'quickly if the mode holds its audience into January.'),
+                          ('h2', 'Tips to win your first Duo Mode rounds'),
+                          ('p',
+                           'Agree on two colours and one metal before the timer starts, and buy a '
+                           'few cheap pieces in those colours for both boards. Repeat your main '
+                           'colour in small items — flowers, jewellery, bags — because repetition '
+                           'is what makes two different outfits read as a pair. Keep one board '
+                           'lighter and the other darker so they contrast without clashing, and '
+                           'spend the final 30 seconds comparing backgrounds and bag colours, '
+                           'changing the single element that looks off. Finally, rate other '
+                           'players honestly and generously: voting pays cash, builds goodwill, '
+                           'and the players you reward today are the partners and voters you meet '
+                           'tomorrow. For more creative free online games with the same relaxing '
+                           'spirit, try {game:coloring-book-studio|Coloring Book Studio} or browse '
+                           'the full catalogue — no download, no account, just play.'),
+                          ('h2', 'Frequently asked questions about Thrift Off Duo Mode'),
+                          ('p',
+                           'When does Thrift Off Duo Mode open? Today, Wednesday 30 December 2026 '
+                           'at 16:00 UTC — 11:00 AM Eastern, 8:00 AM Pacific and 5:00 PM Central '
+                           'European Time. In East Asia it arrives after midnight, on 31 '
+                           'December.'),
+                          ('p',
+                           'Is Thrift Off free to play? Yes. Thrift Off is a free Roblox fashion '
+                           'game by Thrift Alchemy, with optional paid game passes for extras. The '
+                           'core loop — shopping, styling and voting — costs nothing.'),
+                          ('p',
+                           'How many people play Thrift Off? In the week of 21 to 27 December 2026 '
+                           'it averaged 73,335 concurrent players, up 309% from 17,944 the week '
+                           'before, according to firebit pulse tracking of public Roblox counts. '
+                           'Peak moments this week were reported considerably higher.'),
+                          ('p',
+                           'How do I play Duo Mode with a friend? Get into the same 12-player '
+                           'server before the opening time: add each other as friends, send one '
+                           'player in first, then join via their profile or an in-game invite. '
+                           'Then look for Duo Mode where game modes are switched, agree on shared '
+                           'colours, and build two matching look boards.')],
+                 'excerpt': 'Thrift Off opens its Duo Mode update today, 30 December 2026 at 16:00 '
+                            'UTC, letting two players team up to create matching looks. The free '
+                            'Roblox fashion game more than tripled its average players last week, '
+                            'from 17,944 to 73,335.',
+                 'seo_desc': 'Thrift Off Duo Mode launches 30 December 2026 at 16:00 UTC on '
+                             'Roblox: team up for matching looks. The free fashion game jumped '
+                             '309% to 73,335 average players. Guide, times and free online fashion '
+                             'games inside.',
+                 'seo_title': 'Thrift Off Duo Mode Today: Roblox Fashion Game Triples Players | '
+                              'Free Online Games News',
+                 'title': 'Thrift Off Duo Mode Launches Today: Roblox Fashion Hit Triples Its '
+                          'Players in One Week'},
+          'es': {'body': [('p',
+                           'Thrift Off, el juego de moda gratuito de Roblox que convirtió las '
+                           'compras de segunda mano en un concurso de estilismo, abre hoy su '
+                           'actualización Duo Mode, el miércoles 30 de diciembre de 2026 a las '
+                           '16:00 UTC. Para los aficionados a los juegos gratis online, es uno de '
+                           'los estrenos más interesantes de la semana navideña: un juego que '
+                           'apareció apenas el 29 de noviembre de 2026 se ha convertido, en un '
+                           'solo mes, en una de las experiencias de mayor crecimiento de toda la '
+                           'plataforma Roblox, y su modo más nuevo pide a dos jugadores que '
+                           'construyan juntos conjuntos a juego en lugar de competir en solitario. '
+                           'Aquí te contamos qué es Duo Mode, cuándo abre en tu zona horaria, cómo '
+                           'funciona una ronda normal de Thrift Off y por qué un juego de paneles '
+                           'de inspiración en una tienda de segunda mano está de repente en todas '
+                           'partes.'),
+                          ('h2', '¿Qué es Thrift Off Duo Mode?'),
+                          ('p',
+                           'El desarrollador Thrift Alchemy describe Duo Mode en una sola frase: '
+                           'uníos en equipo para crear looks a juego. En lugar de diseñar un único '
+                           'panel de conjunto contra el resto del servidor, te emparejas con otro '
+                           'jugador y diseñáis dos looks que encajan entre sí. Ir a juego no tiene '
+                           'por qué significar ir idénticos. El arte promocional oficial muestra '
+                           'dos vestidos completamente diferentes unidos por colores y accesorios '
+                           'compartidos —tonos oliva y dorados, la misma máscara de pestañas verde '
+                           'y el mismo perfume—, lo que te dice exactamente cómo quiere que se '
+                           'juegue este modo: acordad primero una historia de color y dejad '
+                           'después que cada panel la exprese a su manera.'),
+                          ('p',
+                           'Los detalles sobre la elección de compañero, la puntuación y las '
+                           'recompensas no se habían anunciado por completo antes del estreno, y '
+                           'se prometieron dentro del juego cuando la actualización estuviera '
+                           'activa. Lo que sí se conoce es la preparación práctica: entra en el '
+                           'mismo servidor que tu compañero antes de la hora de apertura. Un '
+                           'servidor de Thrift Off admite a 12 jugadores, así que pulsar Jugar en '
+                           'el mismo momento que un amigo difícilmente os juntará cuando hay '
+                           'decenas de miles de personas conectadas. Añadíos como amigos en '
+                           'Roblox, dejad que un jugador entre primero y uníos luego a través de '
+                           'su perfil o de una invitación dentro del juego. Si el servidor está '
+                           'lleno, moveos juntos a uno más tranquilo y jugad una ronda normal para '
+                           'confirmar que estáis en la misma sala.'),
+                          ('h3', 'Horarios de apertura de Duo Mode en todo el mundo'),
+                          ('p',
+                           'Duo Mode abre a las 16:00 UTC el 30 de diciembre de 2026. Eso es las '
+                           '8:00 de la mañana en la costa del Pacífico y las 11:00 de la mañana en '
+                           'la costa este de Estados Unidos, la 1:00 de la tarde en Brasilia, las '
+                           '4:00 de la tarde en Londres, las 5:00 de la tarde en Europa central, '
+                           'las 9:30 de la noche en la India y justo después de medianoche en '
+                           'Filipinas y Japón, donde cae el 31 de diciembre. Si no ves Duo Mode '
+                           'después de la hora de apertura, las guías de la comunidad sugieren '
+                           'salir y unirse juntos a un servidor nuevo, ya que los servidores '
+                           'antiguos pueden no mostrar el modo nuevo hasta que se reinicien.'),
+                          ('h2', 'Las cifras: un salto del 309% en una semana'),
+                          ('p',
+                           'La razón por la que esta actualización importa más allá de un solo '
+                           'juego es el crecimiento que hay detrás. Según firebit pulse, que sigue '
+                           'los recuentos públicos de jugadores de Roblox, Thrift Off se '
+                           'multiplicó por más de tres en la semana del 21 al 27 de diciembre de '
+                           '2026, al pasar de una media de 17.944 jugadores simultáneos a 73.335, '
+                           'un salto del 309%, el crecimiento más rápido de cualquier juego grande '
+                           'seguido esa semana. Encabezó la lista de juegos nuevos que irrumpen, '
+                           'por delante de títulos lanzados en la misma ventana de 30 días, y lo '
+                           'hizo dentro de un género, Roleplay y Avatar Sim, que solo creció un '
+                           '10% en conjunto. En otras palabras, no fue una marea creciente que '
+                           'levantara todos los juegos de moda; los jugadores eligieron '
+                           'específicamente este.'),
+                          ('p',
+                           'El contexto hace la cifra aún más sólida. Los 2.131 juegos de Roblox '
+                           'seguidos con al menos 1.000 jugadores promediaron casi 15 millones de '
+                           'personas jugando a la vez esa semana, un 24% más que la semana '
+                           'anterior, ya que las vacaciones de Navidad empujaron toda la '
+                           'plataforma al alza. Simulación siguió siendo el género más grande, con '
+                           'unos 5,09 millones de jugadores de media, y Anime Pixel Legends fue el '
+                           'juego individual más jugado, con aproximadamente 1,1 millones. Frente '
+                           'a ese fondo, un juego de moda de un mes de vida con una media de más '
+                           'de 73.000 jugadores —y con informes de la comunidad que lo sitúan '
+                           'mucho más alto en los momentos punta de esta semana— es una auténtica '
+                           'irrupción, el tipo de crecimiento de boca en boca que el dinero no '
+                           'puede comprar fácilmente.'),
+                          ('h2', 'Cómo funciona una ronda normal de Thrift Off'),
+                          ('p',
+                           'Si nunca has jugado, el ciclo es sencillo e ingenioso. Thrift Off es '
+                           'gratuito en Roblox. Recorres una tienda de segunda mano compartida con '
+                           'percheros, cajas para rebuscar, cajas de zapatos y vitrinas de '
+                           'cristal, comprando ropa y accesorios con dinero del juego. La planta '
+                           'de la tienda se repone con regularidad —las guías sitúan la renovación '
+                           'en unos 10 minutos— y el stock es compartido, así que otro jugador '
+                           'puede comprar la pieza perfecta justo delante de ti. Todo lo que '
+                           'posees va a tu inventario, llamado tus Finds.'),
+                          ('p',
+                           'Cuando empieza una ronda, el servidor vota uno de tres temas en unos '
+                           '15 segundos. Después comienza el temporizador de estilismo: cuatro '
+                           'minutos en modo Classic, más en servidores Pro. Colocas hasta 15 '
+                           'piezas que posees en un panel plano de look —tops, faldas, pantalones, '
+                           'vestidos, abrigos, zapatos, bolsos, joyas, artículos de belleza y '
+                           'extras— construyendo un panel de inspiración que responda al tema. '
+                           'Cuando se acaba el tiempo, cada panel se muestra durante unos 14 '
+                           'segundos y los demás jugadores lo califican de una a cinco estrellas. '
+                           'Participar, calificar otros paneles y quedar bien pagan dinero y '
+                           'experiencia, y ese dinero compra más piezas para el siguiente tema. '
+                           'Una ronda completa con ocho jugadores dura alrededor de siete a ocho '
+                           'minutos, lo que la hace perfecta para sesiones cortas.'),
+                          ('p',
+                           'El panel plano es el ingrediente secreto. A diferencia de los juegos '
+                           'de vestir avatares, donde vistes a un personaje, Thrift Off juzga la '
+                           'composición: cohesión de color, capas, elección de fondo y cómo hablan '
+                           'las piezas entre sí. Por eso los looks a juego en Duo Mode tienen '
+                           'sentido como siguiente paso: el juego ya trataba de armonía visual, y '
+                           'ahora la armonía tiene que extenderse a dos paneles diseñados por dos '
+                           'personas. Si disfrutas de ese estilo de juego creativo y sin '
+                           'descargas, nuestros propios {game:fashion-studio|Fashion Studio} y '
+                           '{game:salon-makeover-studio|Salon Makeover Studio} ofrecen la misma '
+                           'satisfacción de vestir directamente en tu navegador, entre más de 120 '
+                           'juegos gratis online en GoPlayNova.'),
+                          ('h2', 'Por qué la moda y los juegos acogedores siguen ganando'),
+                          ('p',
+                           'Thrift Off forma parte de un patrón mayor que hemos seguido todo el '
+                           'mes en nuestra {articles|sección de artículos}: los juegos acogedores, '
+                           'creativos y sin presión crecen más rápido que casi cualquier otra '
+                           'cosa. Los puzles de ordenar y recoger encabezaron las listas móviles a '
+                           'principios de diciembre, los juegos merge subieron en las '
+                           'clasificaciones de ingresos y ahora un juego de estilismo en tienda de '
+                           'segunda mano es la experiencia grande de mayor crecimiento en Roblox. '
+                           'Estos juegos comparten una fórmula: un objetivo creativo claro, rondas '
+                           'cortas, votación social en lugar de combate y un progreso que puedes '
+                           'ver. También viajan bien entre edades e idiomas, porque una buena '
+                           'combinación de colores no necesita traducción.'),
+                          ('p',
+                           'También hay una capa de negocio inteligente. Thrift Off es gratuito, '
+                           'con pases de juego opcionales para jugadores que quieren extras como '
+                           'un panel más grande o un armario VIP. Ese modelo gratuito, familiar en '
+                           'los juegos de Android y de navegador, permite que la audiencia crezca '
+                           'primero y monetiza después a los estilistas más implicados. Duo Mode '
+                           'refuerza exactamente esa implicación: jugar con un amigo es la '
+                           'herramienta de retención más fuerte en los juegos online, porque tu '
+                           'compañero se convierte en tu razón para volver mañana. Espera que '
+                           'otras experiencias de moda y rol copien rápidamente la idea de los '
+                           'looks a juego si el modo mantiene su audiencia hasta enero.'),
+                          ('h2', 'Consejos para ganar tus primeras rondas de Duo Mode'),
+                          ('p',
+                           'Acordad dos colores y un metal antes de que empiece el temporizador, y '
+                           'comprad unas cuantas piezas baratas en esos colores para ambos '
+                           'paneles. Repite tu color principal en artículos pequeños —flores, '
+                           'joyas, bolsos— porque la repetición es lo que hace que dos conjuntos '
+                           'diferentes se lean como una pareja. Mantén un panel más claro y el '
+                           'otro más oscuro para que contrasten sin chocar, y dedica los últimos '
+                           '30 segundos a comparar fondos y colores de bolso, cambiando el único '
+                           'elemento que desentone. Por último, califica a otros jugadores con '
+                           'honestidad y generosidad: votar paga dinero, crea buena voluntad, y '
+                           'los jugadores que recompensas hoy son los compañeros y votantes que '
+                           'encontrarás mañana. Para más juegos gratis online creativos con el '
+                           'mismo espíritu relajante, prueba {game:coloring-book-studio|Coloring '
+                           'Book Studio} o explora el catálogo completo: sin descargas, sin '
+                           'cuenta, solo jugar.'),
+                          ('h2', 'Preguntas frecuentes sobre Thrift Off Duo Mode'),
+                          ('p',
+                           '¿Cuándo abre Thrift Off Duo Mode? Hoy, miércoles 30 de diciembre de '
+                           '2026 a las 16:00 UTC: 11:00 de la mañana en la costa este, 8:00 de la '
+                           'mañana en la del Pacífico y 5:00 de la tarde hora de Europa central. '
+                           'En Asia oriental llega después de medianoche, el 31 de diciembre.'),
+                          ('p',
+                           '¿Es Thrift Off gratuito? Sí. Thrift Off es un juego de moda gratuito '
+                           'de Roblox de Thrift Alchemy, con pases de juego de pago opcionales '
+                           'para extras. El ciclo principal —comprar, diseñar y votar— no cuesta '
+                           'nada.'),
+                          ('p',
+                           '¿Cuánta gente juega a Thrift Off? En la semana del 21 al 27 de '
+                           'diciembre de 2026 promedió 73.335 jugadores simultáneos, un 309% más '
+                           'que los 17.944 de la semana anterior, según el seguimiento de firebit '
+                           'pulse de los recuentos públicos de Roblox. Los momentos punta de esta '
+                           'semana se informaron considerablemente más altos.'),
+                          ('p',
+                           '¿Cómo juego a Duo Mode con un amigo? Entra en el mismo servidor de 12 '
+                           'jugadores antes de la hora de apertura: añadíos como amigos, enviad '
+                           'primero a un jugador y uníos luego a través de su perfil o de una '
+                           'invitación dentro del juego. Después busca Duo Mode donde se cambian '
+                           'los modos de juego, acordad colores compartidos y construid dos '
+                           'paneles de look a juego.')],
+                 'excerpt': 'Thrift Off abre hoy su actualización Duo Mode, el 30 de diciembre de '
+                            '2026 a las 16:00 UTC, y permite que dos jugadores se unan para crear '
+                            'looks a juego. El juego de moda gratuito de Roblox multiplicó por más '
+                            'de tres su media de jugadores la semana pasada, de 17.944 a 73.335.',
+                 'seo_desc': 'Thrift Off Duo Mode se estrena el 30 de diciembre de 2026 a las '
+                             '16:00 UTC en Roblox: únete a un compañero para crear looks a juego. '
+                             'El juego de moda gratuito subió un 309% hasta 73.335 jugadores de '
+                             'media. Guía, horarios y juegos de moda gratis online en el interior.',
+                 'seo_title': 'Thrift Off Duo Mode hoy: el juego de moda de Roblox triplica '
+                              'jugadores | Noticias de juegos gratis online',
+                 'title': 'Thrift Off Duo Mode se estrena hoy: el éxito de moda de Roblox triplica '
+                          'sus jugadores en una semana'},
+          'fr': {'body': [('p',
+                           'Thrift Off, le jeu de mode gratuit sur Roblox qui a transformé les '
+                           'achats en friperie en concours de style, ouvre aujourd’hui, mercredi '
+                           '30 décembre 2026 à 16h00 UTC, sa mise à jour Duo Mode. Pour les '
+                           'amateurs de jeux en ligne gratuits, c’est l’un des lancements les plus '
+                           'intéressants de la semaine des fêtes : un jeu apparu seulement le 29 '
+                           'novembre 2026 est devenu, en un mois, l’une des expériences à la '
+                           'croissance la plus rapide de toute la plateforme Roblox, et son '
+                           'nouveau mode demande à deux joueurs de composer ensemble des tenues '
+                           'assorties au lieu de s’affronter seuls. Voici ce qu’est Duo Mode, à '
+                           'quelle heure il ouvre dans votre fuseau horaire, comment se déroule '
+                           'une manche normale de Thrift Off, et pourquoi un jeu de mood board en '
+                           'friperie est soudain partout.'),
+                          ('h2', 'Qu’est-ce que Thrift Off Duo Mode ?'),
+                          ('p',
+                           'Le développeur Thrift Alchemy décrit Duo Mode en une phrase : faites '
+                           'équipe pour créer des tenues assorties. Au lieu de composer une seule '
+                           'planche de tenue face au reste du serveur, vous formez un duo avec un '
+                           'autre joueur et vous imaginez deux looks qui vont ensemble. Assorti ne '
+                           'veut pas forcément dire identique. L’image officielle de présentation '
+                           'montre deux robes complètement différentes, reliées par des couleurs '
+                           'et des accessoires communs — des tons olive et dorés, le même mascara '
+                           'vert et le même parfum — ce qui indique exactement comment le mode '
+                           'veut être joué : mettez-vous d’abord d’accord sur une histoire de '
+                           'couleurs, puis laissez chaque planche l’exprimer à sa manière.'),
+                          ('p',
+                           'Les détails sur le choix du partenaire, la notation et les récompenses '
+                           'n’avaient pas été entièrement annoncés avant le lancement, et les '
+                           'précisions étaient promises en jeu au moment de l’arrivée de la mise à '
+                           'jour. Ce que l’on sait, c’est la préparation pratique : entrez dans le '
+                           'même serveur que votre partenaire avant l’heure d’ouverture. Un '
+                           'serveur Thrift Off accueille 12 joueurs, donc appuyer sur Jouer au '
+                           'même moment qu’un ami a peu de chances de vous réunir lorsque des '
+                           'dizaines de milliers de personnes sont en ligne. Ajoutez-vous '
+                           'mutuellement comme amis Roblox, laissez un joueur entrer en premier, '
+                           'puis rejoignez-le via son profil ou une invitation en jeu. Si le '
+                           'serveur est plein, déplacez-vous ensemble vers un serveur plus calme '
+                           'et jouez une manche normale pour confirmer que vous êtes bien dans le '
+                           'même salon.'),
+                          ('h3', 'Horaires d’ouverture de Duo Mode dans le monde'),
+                          ('p',
+                           'Duo Mode ouvre à 16h00 UTC le 30 décembre 2026. Cela correspond à 8h00 '
+                           'sur la côte Pacifique et 11h00 sur la côte Est des États-Unis, 13h00 à '
+                           'Brasília, 16h00 à Londres, 17h00 en Europe centrale, 21h30 en Inde, et '
+                           'juste après minuit aux Philippines et au Japon, où il arrive le 31 '
+                           'décembre. Si vous ne voyez pas Duo Mode après l’heure d’ouverture, les '
+                           'guides de la communauté conseillent de quitter le serveur et d’en '
+                           'rejoindre un nouveau ensemble, car les anciens serveurs peuvent ne pas '
+                           'afficher le nouveau mode avant leur redémarrage.'),
+                          ('h2', 'Les chiffres : un bond de 309 % en une semaine'),
+                          ('p',
+                           'La raison pour laquelle cette mise à jour compte au-delà d’un seul '
+                           'jeu, c’est la croissance qui la précède. Selon firebit pulse, qui suit '
+                           'les nombres publics de joueurs sur Roblox, Thrift Off a plus que '
+                           'triplé pendant la semaine du 21 au 27 décembre 2026, passant d’une '
+                           'moyenne de 17 944 joueurs simultanés à 73 335 — un bond de 309 %, la '
+                           'croissance la plus rapide de tous les grands jeux suivis cette '
+                           'semaine-là. Il menait la liste des nouveaux jeux en pleine percée, '
+                           'devant des titres sortis dans la même fenêtre de 30 jours, et ce au '
+                           'sein d’un genre, Roleplay and Avatar Sim, qui n’a progressé que de 10 '
+                           '% au total. Autrement dit, ce n’était pas une marée montante soulevant '
+                           'tous les jeux de mode ; les joueurs ont spécifiquement choisi '
+                           'celui-ci.'),
+                          ('p',
+                           'Le contexte renforce encore ce chiffre. Les 2 131 jeux Roblox suivis '
+                           'comptant au moins 1 000 joueurs réunissaient en moyenne près de 15 '
+                           'millions de personnes jouant en même temps cette semaine-là, soit 24 % '
+                           'de plus que la semaine précédente, les vacances de Noël ayant fait '
+                           'progresser toute la plateforme. La Simulation restait le plus grand '
+                           'genre avec environ 5,09 millions de joueurs en moyenne, et Anime Pixel '
+                           'Legends était le jeu le plus joué avec environ 1,1 million. Dans ce '
+                           'contexte, un jeu de mode vieux d’un mois affichant en moyenne plus de '
+                           '73 000 joueurs — et des rapports de la communauté le plaçant bien plus '
+                           'haut aux moments de pointe cette semaine — constitue une véritable '
+                           'percée, le genre de croissance par le bouche-à-oreille que l’argent ne '
+                           'peut pas facilement acheter.'),
+                          ('h2', 'Comment se déroule une manche normale de Thrift Off'),
+                          ('p',
+                           'Si vous n’y avez jamais joué, la boucle est simple et astucieuse. '
+                           'Thrift Off est gratuit sur Roblox. Vous parcourez une friperie '
+                           'partagée avec portants, bacs à fouiller, boîtes de chaussures et '
+                           'vitrines, en achetant vêtements et accessoires avec de l’argent du '
+                           'jeu. Le magasin se réapprovisionne régulièrement — les guides situent '
+                           'le renouvellement à environ toutes les 10 minutes — et le stock est '
+                           'partagé, donc un autre joueur peut acheter la pièce parfaite juste '
+                           'devant vous. Tout ce que vous possédez rejoint votre inventaire, '
+                           'appelé vos Finds.'),
+                          ('p',
+                           'Quand une manche commence, le serveur vote pour l’un de trois thèmes '
+                           'en environ 15 secondes. Puis le chronomètre de style démarre : quatre '
+                           'minutes en mode Classic, davantage sur les serveurs Pro. Vous disposez '
+                           'jusqu’à 15 pièces possédées sur une planche de tenue à plat — hauts, '
+                           'jupes, pantalons, robes, manteaux, chaussures, sacs, bijoux, produits '
+                           'de beauté et extras — pour construire un mood board qui répond au '
+                           'thème. Quand le temps est écoulé, chaque planche est montrée pendant '
+                           'environ 14 secondes et les autres joueurs la notent de une à cinq '
+                           'étoiles. Participer, noter les autres planches et bien se classer '
+                           'rapportent tous de l’argent et de l’expérience, et cet argent permet '
+                           'd’acheter plus de pièces pour le thème suivant. Une manche complète à '
+                           'huit joueurs dure environ sept à huit minutes, ce qui la rend parfaite '
+                           'pour de courtes sessions.'),
+                          ('p',
+                           'La planche à plat est l’ingrédient secret. Contrairement aux jeux '
+                           'd’habillage d’avatar où vous habillez un personnage, Thrift Off juge '
+                           'la composition : la cohérence des couleurs, les superpositions, le '
+                           'choix du fond et la façon dont les pièces se répondent. C’est pourquoi '
+                           'les tenues assorties de Duo Mode s’imposent comme l’étape suivante '
+                           'logique — le jeu parlait déjà d’harmonie visuelle, et désormais cette '
+                           'harmonie doit s’étendre sur deux planches conçues par deux personnes. '
+                           'Si vous aimez ce style de jeu créatif, sans téléchargement, nos '
+                           'propres {game:fashion-studio|Fashion Studio} et '
+                           '{game:salon-makeover-studio|Salon Makeover Studio} offrent la même '
+                           'satisfaction d’habillage directement dans votre navigateur, parmi plus '
+                           'de 120 jeux en ligne gratuits sur GoPlayNova.'),
+                          ('h2', 'Pourquoi la mode et les jeux cosy continuent de gagner'),
+                          ('p',
+                           'Thrift Off fait partie d’une tendance plus large que nous avons suivie '
+                           'tout le mois dans notre {articles|rubrique articles} : les jeux cosy, '
+                           'créatifs et sans pression croissent plus vite que presque tout le '
+                           'reste. Les puzzles de tri et de rangement ont dominé les classements '
+                           'mobiles plus tôt en décembre, les jeux de fusion ont grimpé dans les '
+                           'classements de revenus, et voici maintenant qu’un jeu de style en '
+                           'friperie est l’expérience de grande taille à la croissance la plus '
+                           'rapide sur Roblox. Ces jeux partagent une formule — un objectif '
+                           'créatif clair, des manches courtes, un vote social plutôt que des '
+                           'combats, et une progression que l’on peut voir. Ils voyagent aussi '
+                           'très bien d’un âge et d’une langue à l’autre, car une bonne '
+                           'combinaison de couleurs n’a pas besoin de traduction.'),
+                          ('p',
+                           'Il y a aussi une couche commerciale intelligente. Thrift Off est '
+                           'gratuit, avec des game passes optionnels pour les joueurs qui veulent '
+                           'des extras comme une planche plus grande ou une garde-robe VIP. Ce '
+                           'modèle free-to-play, familier des jeux Android et navigateur, laisse '
+                           'd’abord grandir le public, puis monétise plus tard les stylistes les '
+                           'plus engagés. Duo Mode renforce précisément cet engagement : jouer '
+                           'avec un ami est l’outil de fidélisation le plus puissant des jeux en '
+                           'ligne, car votre partenaire devient votre raison de revenir demain. '
+                           'Attendez-vous à ce que d’autres expériences de mode et de rôle copient '
+                           'rapidement l’idée des tenues assorties si le mode conserve son public '
+                           'jusqu’en janvier.'),
+                          ('h2', 'Conseils pour gagner vos premières manches Duo Mode'),
+                          ('p',
+                           'Mettez-vous d’accord sur deux couleurs et un métal avant le début du '
+                           'chronomètre, et achetez quelques pièces bon marché dans ces couleurs '
+                           'pour les deux planches. Répétez votre couleur principale dans de '
+                           'petits éléments — fleurs, bijoux, sacs — car c’est la répétition qui '
+                           'fait lire deux tenues différentes comme une paire. Gardez une planche '
+                           'plus claire et l’autre plus foncée pour qu’elles contrastent sans '
+                           'jurer, et consacrez les 30 dernières secondes à comparer les fonds et '
+                           'les couleurs des sacs, en changeant l’unique élément qui semble '
+                           'déplacé. Enfin, notez les autres joueurs honnêtement et généreusement '
+                           ': voter rapporte de l’argent, crée de la bonne volonté, et les joueurs '
+                           'que vous récompensez aujourd’hui sont les partenaires et les votants '
+                           'que vous rencontrerez demain. Pour davantage de jeux en ligne gratuits '
+                           'créatifs au même esprit relaxant, essayez '
+                           '{game:coloring-book-studio|Coloring Book Studio} ou parcourez le '
+                           'catalogue complet — sans téléchargement, sans compte, jouez '
+                           'simplement.'),
+                          ('h2', 'Questions fréquentes sur Thrift Off Duo Mode'),
+                          ('p',
+                           'Quand Thrift Off Duo Mode ouvre-t-il ? Aujourd’hui, mercredi 30 '
+                           'décembre 2026 à 16h00 UTC — 11h00 sur la côte Est, 8h00 sur la côte '
+                           'Pacifique et 17h00 en Europe centrale. En Asie de l’Est, il arrive '
+                           'après minuit, le 31 décembre.'),
+                          ('p',
+                           'Thrift Off est-il gratuit ? Oui. Thrift Off est un jeu de mode Roblox '
+                           'gratuit de Thrift Alchemy, avec des game passes payants optionnels '
+                           'pour des extras. La boucle principale — achats, style et vote — ne '
+                           'coûte rien.'),
+                          ('p',
+                           'Combien de personnes jouent à Thrift Off ? Pendant la semaine du 21 au '
+                           '27 décembre 2026, il comptait en moyenne 73 335 joueurs simultanés, en '
+                           'hausse de 309 % par rapport aux 17 944 de la semaine précédente, selon '
+                           'le suivi par firebit pulse des nombres publics sur Roblox. Les moments '
+                           'de pointe cette semaine ont été rapportés nettement plus élevés.'),
+                          ('p',
+                           'Comment jouer à Duo Mode avec un ami ? Entrez dans le même serveur de '
+                           '12 joueurs avant l’heure d’ouverture : ajoutez-vous comme amis, '
+                           'envoyez un joueur en premier, puis rejoignez-le via son profil ou une '
+                           'invitation en jeu. Cherchez ensuite Duo Mode là où l’on change de mode '
+                           'de jeu, mettez-vous d’accord sur des couleurs communes, et composez '
+                           'deux planches de tenues assorties.')],
+                 'excerpt': 'Thrift Off ouvre aujourd’hui, le 30 décembre 2026 à 16h00 UTC, sa '
+                            'mise à jour Duo Mode, qui permet à deux joueurs de créer ensemble des '
+                            'tenues assorties. Le jeu de mode gratuit sur Roblox a plus que triplé '
+                            'son nombre moyen de joueurs la semaine dernière, passant de 17 944 à '
+                            '73 335.',
+                 'seo_desc': 'Thrift Off Duo Mode sort le 30 décembre 2026 à 16h00 UTC sur Roblox '
+                             ': créez des tenues assorties en duo. Le jeu de mode gratuit a bondi '
+                             'de 309 % pour atteindre 73 335 joueurs en moyenne. Guide, horaires '
+                             'et jeux de mode en ligne gratuits.',
+                 'seo_title': 'Thrift Off Duo Mode aujourd’hui : le jeu de mode Roblox triple ses '
+                              'joueurs | Actualité jeux en ligne gratuits',
+                 'title': 'Thrift Off Duo Mode sort aujourd’hui : le jeu de mode Roblox triple ses '
+                          'joueurs en une semaine'},
+          'pt': {'body': [('p',
+                           'Thrift Off, o jogo de moda gratuito do Roblox que transformou as '
+                           'compras em segunda mão num concurso de estilo, abre hoje, '
+                           'quarta-feira, 30 de dezembro de 2026, às 16:00 UTC, a atualização Duo '
+                           'Mode. Para quem gosta de jogos grátis online, este é um dos '
+                           'lançamentos mais interessantes da semana de festas: um jogo que só '
+                           'apareceu a 29 de novembro de 2026 tornou-se, num único mês, uma das '
+                           'experiências de crescimento mais rápido em toda a plataforma Roblox, e '
+                           'o seu modo mais recente pede a dois jogadores que construam juntos '
+                           'conjuntos combinados, em vez de competirem sozinhos. Aqui explicamos o '
+                           'que é o Duo Mode, quando abre no seu fuso horário, como funciona uma '
+                           'ronda normal de Thrift Off e por que razão um jogo de quadros de '
+                           'inspiração passado num brechó está, de repente, em todo o lado.'),
+                          ('h2', 'O que é o Duo Mode de Thrift Off?'),
+                          ('p',
+                           'A equipa Thrift Alchemy descreve o Duo Mode numa só frase: unam-se '
+                           'para criar visuais combinados. Em vez de montar sozinho um quadro de '
+                           'conjunto contra o resto do servidor, forma dupla com outro jogador e '
+                           'desenham dois visuais que pertencem um ao outro. Combinar não tem de '
+                           'significar ser idêntico. A arte oficial de apresentação mostra dois '
+                           'vestidos completamente diferentes ligados por cores e acessórios '
+                           'partilhados — tons de verde-oliva e dourado, a mesma máscara de '
+                           'pestanas verde e o mesmo perfume — o que mostra exatamente como o modo '
+                           'deve ser jogado: combinem primeiro uma história de cores e depois '
+                           'deixem cada quadro expressá-la à sua maneira.'),
+                          ('p',
+                           'Os detalhes sobre a escolha do parceiro, a pontuação e as recompensas '
+                           'ainda não tinham sido totalmente anunciados antes do lançamento, e os '
+                           'pormenores foram prometidos dentro do jogo quando a atualização '
+                           'ficasse disponível. O que se sabe é a preparação prática: entrem no '
+                           'mesmo servidor que o parceiro antes da hora de abertura. Um servidor '
+                           'de Thrift Off tem capacidade para 12 jogadores, por isso carregar em '
+                           'Jogar ao mesmo tempo que um amigo dificilmente os colocará juntos '
+                           'quando há dezenas de milhares de pessoas online. Adicionem-se como '
+                           'amigos no Roblox, deixem um jogador entrar primeiro e depois juntem-se '
+                           'através do perfil dele ou de um convite dentro do jogo. Se o servidor '
+                           'estiver cheio, mudem juntos para um mais calmo e joguem uma ronda '
+                           'normal para confirmar que estão no mesmo lobby.'),
+                          ('h3', 'Horários de abertura do Duo Mode em todo o mundo'),
+                          ('p',
+                           'O Duo Mode abre às 16:00 UTC de 30 de dezembro de 2026. Isso '
+                           'corresponde às 8:00 da manhã na costa do Pacífico e às 11:00 da manhã '
+                           'na costa Leste dos Estados Unidos, às 13:00 em Brasília, às 16:00 em '
+                           'Londres, às 17:00 na Europa Central, às 21:30 na Índia e pouco depois '
+                           'da meia-noite nas Filipinas e no Japão, onde já é 31 de dezembro. Se '
+                           'não conseguir ver o Duo Mode depois da hora de abertura, os guias da '
+                           'comunidade sugerem sair e entrar juntos num servidor novo, pois os '
+                           'servidores antigos podem não mostrar o novo modo até reiniciarem.'),
+                          ('h2', 'Os números: um salto de 309% numa semana'),
+                          ('p',
+                           'A razão pela qual esta atualização importa para além de um só jogo é o '
+                           'crescimento por trás dela. Segundo a firebit pulse, que acompanha as '
+                           'contagens públicas de jogadores do Roblox, Thrift Off mais do que '
+                           'triplicou na semana de 21 a 27 de dezembro de 2026, subindo de uma '
+                           'média de 17.944 jogadores simultâneos para 73.335 — um salto de 309%, '
+                           'o crescimento mais rápido de qualquer jogo grande acompanhado nessa '
+                           'semana. Liderou a lista dos jogos novos em ascensão, à frente de '
+                           'títulos lançados na mesma janela de 30 dias, e fê-lo dentro de um '
+                           'género, Roleplay e Avatar Sim, que cresceu apenas 10% no total. Por '
+                           'outras palavras, não foi uma maré crescente a levantar todos os jogos '
+                           'de moda; os jogadores escolheram especificamente este.'),
+                          ('p',
+                           'O contexto torna o número ainda mais forte. Os 2.131 jogos do Roblox '
+                           'acompanhados com pelo menos 1.000 jogadores tiveram uma média de quase '
+                           '15 milhões de pessoas a jogar ao mesmo tempo nessa semana, 24% mais do '
+                           'que na semana anterior, à medida que as festas de Natal empurravam '
+                           'toda a plataforma para cima. A Simulação continuou a ser o maior '
+                           'género, com cerca de 5,09 milhões de jogadores em média, e Anime Pixel '
+                           'Legends foi o jogo mais jogado, com aproximadamente 1,1 milhões. Com '
+                           'este pano de fundo, um jogo de moda com um mês de vida e uma média '
+                           'superior a 73.000 jogadores — e relatos da comunidade a colocá-lo '
+                           'muito acima disso nos momentos de pico desta semana — é uma verdadeira '
+                           'explosão, o tipo de crescimento boca a boca que o dinheiro não compra '
+                           'facilmente.'),
+                          ('h2', 'Como funciona uma ronda normal de Thrift Off'),
+                          ('p',
+                           'Se nunca jogou, o ciclo é simples e inteligente. Thrift Off é gratuito '
+                           'no Roblox. Percorre um brechó partilhado com cabides, caixas para '
+                           'vasculhar, caixas de sapatos e vitrinas, comprando roupas e acessórios '
+                           'com dinheiro do jogo. O stock da loja é reposto regularmente — os '
+                           'guias apontam para cerca de 10 em 10 minutos — e é partilhado, por '
+                           'isso outro jogador pode comprar a peça perfeita mesmo à sua frente. '
+                           'Tudo o que possui vai para o seu inventário, chamado Finds.'),
+                          ('p',
+                           'Quando uma ronda começa, o servidor vota num de três temas em cerca de '
+                           '15 segundos. Depois começa o temporizador de estilo: quatro minutos no '
+                           'modo Classic e mais tempo nos servidores Pro. Organiza até 15 peças '
+                           'que possui num quadro de visual plano — tops, saias, calças, vestidos, '
+                           'casacos, sapatos, malas, joias, produtos de beleza e extras — '
+                           'construindo um quadro de inspiração que responde ao tema. Quando o '
+                           'tempo acaba, cada quadro é mostrado durante cerca de 14 segundos e os '
+                           'outros jogadores avaliam-no de uma a cinco estrelas. Participar, '
+                           'avaliar os quadros dos outros e ficar bem classificado dá dinheiro e '
+                           'experiência, e esse dinheiro compra mais peças para o tema seguinte. '
+                           'Uma ronda completa com oito jogadores demora cerca de sete a oito '
+                           'minutos, o que a torna perfeita para sessões curtas.'),
+                          ('p',
+                           'O quadro plano é o ingrediente secreto. Ao contrário dos jogos de '
+                           'vestir avatares, em que veste uma personagem, Thrift Off avalia a '
+                           'composição: coesão das cores, sobreposições, escolha do fundo e a '
+                           'forma como as peças conversam entre si. É por isso que os visuais '
+                           'combinados no Duo Mode fazem sentido como passo seguinte — o jogo já '
+                           'era sobre harmonia visual, e agora essa harmonia tem de se estender '
+                           'por dois quadros desenhados por duas pessoas. Se gosta desse estilo '
+                           'criativo e sem downloads, os nossos {game:fashion-studio|Estúdio de '
+                           'Moda} e {game:salon-makeover-studio|Estúdio de Transformação de Salão} '
+                           'oferecem a mesma satisfação de vestir e criar diretamente no '
+                           'navegador, entre mais de 120 jogos grátis online no GoPlayNova.'),
+                          ('h2', 'Por que razão os jogos de moda e acolhedores continuam a vencer'),
+                          ('p',
+                           'Thrift Off faz parte de um padrão maior que acompanhámos durante todo '
+                           'o mês na nossa {articles|seção de artigos}: os jogos acolhedores, '
+                           'criativos e sem pressão estão a crescer mais depressa do que quase '
+                           'tudo o resto. Os quebra-cabeças de arrumar e organizar lideraram as '
+                           'tabelas mobile no início de dezembro, os jogos de fusão subiram nas '
+                           'classificações de receitas e agora um jogo de estilo passado num '
+                           'brechó é a experiência grande de crescimento mais rápido no Roblox. '
+                           'Estes jogos partilham uma fórmula — um objetivo criativo claro, rondas '
+                           'curtas, votação social em vez de combate e progresso visível. Também '
+                           'viajam bem entre idades e línguas, porque uma boa combinação de cores '
+                           'não precisa de tradução.'),
+                          ('p',
+                           'Há também uma camada comercial inteligente. Thrift Off é gratuito, com '
+                           'passes de jogo opcionais para quem quer extras, como um quadro maior '
+                           'ou um guarda-roupa VIP. Esse modelo free-to-play, familiar dos jogos '
+                           'Android e de navegador, deixa o público crescer primeiro e monetiza '
+                           'depois os estilistas mais envolvidos. O Duo Mode reforça exatamente '
+                           'esse envolvimento: jogar com um amigo é a ferramenta de retenção mais '
+                           'forte nos jogos online, porque o parceiro passa a ser a razão para '
+                           'voltar amanhã. Espere que outras experiências de moda e roleplay '
+                           'copiem rapidamente a ideia dos visuais combinados, se o modo mantiver '
+                           'o público em janeiro.'),
+                          ('h2', 'Dicas para vencer as suas primeiras rondas de Duo Mode'),
+                          ('p',
+                           'Combinem duas cores e um metal antes de o temporizador começar e '
+                           'comprem algumas peças baratas nessas cores para os dois quadros. '
+                           'Repita a cor principal em itens pequenos — flores, joias, malas — '
+                           'porque a repetição é o que faz dois conjuntos diferentes parecerem um '
+                           'par. Mantenha um quadro mais claro e o outro mais escuro, para '
+                           'contrastarem sem chocarem, e use os últimos 30 segundos para comparar '
+                           'fundos e cores das malas, mudando o único elemento que parecer fora do '
+                           'lugar. Por fim, avalie os outros jogadores com honestidade e '
+                           'generosidade: votar dá dinheiro, cria boa vontade, e os jogadores que '
+                           'recompensa hoje são os parceiros e votantes que encontra amanhã. Para '
+                           'mais jogos grátis online criativos, com o mesmo espírito relaxante, '
+                           'experimente {game:coloring-book-studio|Estúdio de Livro para Colorir} '
+                           'ou explore o catálogo completo — sem download, sem conta, é só jogar.'),
+                          ('h2', 'Perguntas frequentes sobre o Duo Mode de Thrift Off'),
+                          ('p',
+                           'Quando abre o Duo Mode de Thrift Off? Hoje, quarta-feira, 30 de '
+                           'dezembro de 2026, às 16:00 UTC — 11:00 da manhã na costa Leste dos '
+                           'Estados Unidos, 8:00 da manhã na costa do Pacífico e 17:00 na Europa '
+                           'Central. Na Ásia Oriental, chega depois da meia-noite, já a 31 de '
+                           'dezembro.'),
+                          ('p',
+                           'Thrift Off é gratuito? Sim. Thrift Off é um jogo de moda gratuito do '
+                           'Roblox, da Thrift Alchemy, com passes de jogo pagos e opcionais para '
+                           'extras. O ciclo principal — comprar, criar visuais e votar — não custa '
+                           'nada.'),
+                          ('p',
+                           'Quantas pessoas jogam Thrift Off? Na semana de 21 a 27 de dezembro de '
+                           '2026, teve uma média de 73.335 jogadores simultâneos, mais 309% do que '
+                           'os 17.944 da semana anterior, segundo o acompanhamento das contagens '
+                           'públicas do Roblox feito pela firebit pulse. Os momentos de pico desta '
+                           'semana foram relatados como consideravelmente mais altos.'),
+                          ('p',
+                           'Como jogo o Duo Mode com um amigo? Entrem no mesmo servidor de 12 '
+                           'jogadores antes da hora de abertura: adicionem-se como amigos, deixem '
+                           'um jogador entrar primeiro e depois juntem-se através do perfil dele '
+                           'ou de um convite dentro do jogo. Depois procurem o Duo Mode onde se '
+                           'mudam os modos de jogo, combinem cores partilhadas e construam dois '
+                           'quadros de visuais combinados.')],
+                 'excerpt': 'Thrift Off abre hoje, 30 de dezembro de 2026, às 16:00 UTC, a '
+                            'atualização Duo Mode, que permite a dois jogadores unirem-se para '
+                            'criar visuais combinados. O jogo de moda gratuito do Roblox mais do '
+                            'que triplicou a média de jogadores na semana passada, de 17.944 para '
+                            '73.335.',
+                 'seo_desc': 'O Duo Mode de Thrift Off chega a 30 de dezembro de 2026, às 16:00 '
+                             'UTC, no Roblox: junte-se a um parceiro para criar visuais '
+                             'combinados. O jogo de moda gratuito subiu 309%, para 73.335 '
+                             'jogadores em média. Guia, horários e jogos de moda grátis online no '
+                             'artigo.',
+                 'seo_title': 'Duo Mode de Thrift Off hoje: jogo de moda do Roblox triplica '
+                              'jogadores | Notícias de jogos grátis online',
+                 'title': 'O Duo Mode de Thrift Off chega hoje: o sucesso de moda do Roblox '
+                          'triplica os jogadores numa semana'}},
+ 'inline': 'thrift-off-thrift-store-clothing-rack-photo.webp',
+ 'inline_alt': {'ar': 'صورة حقيقية ليد تتصفح ملابس مستعملة ملونة على علّاقة داخل متجر للملابس '
+                      'المستعملة',
+                'en': 'Real photograph of a hand browsing colorful second-hand clothes on a rail '
+                      'inside a thrift store',
+                'es': 'Fotografía real de una mano revisando ropa de segunda mano de colores en un '
+                      'perchero dentro de una tienda de segunda mano',
+                'fr': 'Photographie réelle d’une main parcourant des vêtements d’occasion colorés '
+                      'sur un portant dans une friperie',
+                'pt': 'Fotografia real de uma mão a percorrer roupas em segunda mão coloridas num '
+                      'cabide dentro de uma loja de segunda mão'},
+ 'inline_kind': 'real',
+ 'related': ['fashion-studio', 'salon-makeover-studio', 'coloring-book-studio', 'burger-empire'],
+ 'slug': 'thrift-off-duo-mode-december-30-2026-roblox-fashion'},
+{'date': '2026-12-30',
  'slug': 'arknights-endfield-2-0-pallids-end-january-2027-gypsosia-rhodes-island',
  'hero': 'arknights-endfield-2-0-red-rock-canyon-photo.webp',
  'hero_kind': 'real',
