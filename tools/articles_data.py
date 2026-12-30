@@ -16,6 +16,1104 @@
 #   {game:<slug>|<label>}  {cat:<slug>|<label>}  {articles|<label>}
 # Arabic copy is Fusha (owner order). No invented statistics or fake news.
 ARTICLES = [
+{'date': '2026-12-30',
+ 'slug': 'arknights-endfield-2-0-pallids-end-january-2027-gypsosia-rhodes-island',
+ 'hero': 'arknights-endfield-2-0-red-rock-canyon-photo.webp',
+ 'hero_kind': 'real',
+ 'inline': 'arknights-endfield-2-0-rhodes-island-landship-art.webp',
+ 'inline_kind': 'generated',
+ 'inline_alt': {'en': 'Original illustration of a colossal sci-fi landship fortress crossing '
+                      'red-rock canyons above ancient ruins at sunset',
+                'ar': 'رسم أصلي لحصن سفينة برية خيال علمي ضخم يعبر أودية صخرية حمراء فوق أطلال '
+                      'قديمة عند الغروب',
+                'fr': 'Illustration originale d’une colossale forteresse vaisseau terrestre de '
+                      'science-fiction traversant des canyons de roche rouge au-dessus de ruines '
+                      'antiques au coucher du soleil',
+                'es': 'Ilustración original de una colosal fortaleza nave terrestre de ciencia '
+                      'ficción cruzando cañones de roca roja sobre ruinas antiguas al atardecer',
+                'pt': 'Ilustração original de uma colossal fortaleza nave terrestre de ficção '
+                      'científica a atravessar desfiladeiros de rocha vermelha sobre ruínas '
+                      'antigas ao pôr do sol'},
+ 'related': ['monster-survivors', 'tower-defense-kingdom', 'territory-io-arena', 'hidden-treasure'],
+ 'i18n': {'en': {'title': 'Arknights: Endfield 2.0 “The Pallid’s End” Arrives 7 January: Gypsosia, '
+                          'Rhodes Island and a First Anniversary',
+                 'excerpt': 'Arknights: Endfield version 2.0, “The Pallid’s End”, launches free on '
+                            '7 January 2027 for the game’s first anniversary, with four new maps '
+                            'in the red-rock canyons of Gypsosia, the Rhodes Island landship in '
+                            'full 3D, new Operators Warfarin and Namtch, settlement building, a '
+                            'roguelike mode and a pile of anniversary gifts.',
+                 'seo_title': 'Arknights: Endfield 2.0 The Pallid’s End: Release Date, Gypsosia, '
+                              'Warfarin | Free Online Games News',
+                 'seo_desc': 'Arknights: Endfield 2.0 launches 7 January 2027 with Gypsosia, the '
+                             'Rhodes Island landship, Warfarin, Namtch and anniversary rewards. '
+                             'Full guide, plus free online games to play now.',
+                 'body': [('p',
+                           'Arknights: Endfield version 2.0 is the free-to-play RPG’s biggest '
+                           'moment yet. Publisher GRYPHLINE and developer Mountain Contour '
+                           'announced this week that the update, titled “The Pallid’s End”, '
+                           'launches on 7 January 2027 as the centrepiece of the game’s first '
+                           'anniversary celebrations. It is a free update on PC, PlayStation 5, '
+                           'iOS and Android, and it is far more than a routine content drop: four '
+                           'new maps, two new playable Operators, a whole new region of red-rock '
+                           'canyons and Roman-inspired ruins, the iconic Rhodes Island landship '
+                           'rebuilt in 3D, a new roguelike combat mode and anniversary gifts '
+                           'generous enough to tempt back anyone who drifted away during the first '
+                           'year. For players who love free online games, strategy games and anime '
+                           'RPGs, this is exactly the kind of update that can redefine a game’s '
+                           'second year.'),
+                          ('h2', 'What is in Arknights: Endfield 2.0 “The Pallid’s End”?'),
+                          ('p',
+                           'The headline numbers are simple: four new maps, two new Operators and '
+                           'new ways to explore and fight. The new chapter moves the action to '
+                           'Gypsosia, described by GRYPHLINE as a science-fiction frontier of '
+                           'red-rock canyons and Roman-inspired ruins, where players help the '
+                           'Golden Branch Tribe rebuild their homeland. Alongside the new region '
+                           'comes Rhodes Island itself, the vast landship from the original '
+                           'Arknights, now brought to life in 3D as a mobile base you can explore, '
+                           'upgrade and defend. Level designer RUA summed up the team’s philosophy '
+                           'in the announcement: the game’s true growth comes from the moments '
+                           'shared with players, and every piece of feedback makes the land feel '
+                           'more real and alive. Version 2.0 is clearly built to prove that '
+                           'point.'),
+                          ('p',
+                           'Best of all, newcomers are not locked out. New and returning players '
+                           'can reach Gypsosia through a Main Mission Early Unlock after finishing '
+                           'the prologue and a short stretch of the main story, then revisit '
+                           'earlier chapters at their own pace without missing beginner rewards. '
+                           'That matters for an anniversary update: instead of asking lapsed '
+                           'players to grind through a year of content before seeing anything new, '
+                           'Endfield lets them step straight into the celebration and catch up '
+                           'later. If you enjoy jumping straight into the action, our '
+                           '{cat:arcade|arcade games} and instant-start adventures such as '
+                           '{game:monster-survivors|Monster Survivors} follow the same welcoming '
+                           'philosophy on GoPlayNova.'),
+                          ('h2',
+                           'Gypsosia: red-rock canyons, ancient ruins and a tribe to rebuild'),
+                          ('p',
+                           'Gypsosia changes the visual identity of Endfield. After the industrial '
+                           'valleys and regions of the first year, the new frontier is all '
+                           'sun-baked stone: deep canyons, crumbling arches and ruins that echo '
+                           'ancient Rome, crossed by science-fiction technology. Exploration gets '
+                           'a new tool to match the terrain, the Originium Arc, developed by '
+                           'Rhodes Island. It lets players grapple across canyons, run along cliff '
+                           'walls and reactivate dormant Originium formations to clear obstacles, '
+                           'turning the vertical landscape into a playground rather than a '
+                           'barrier. Traversal upgrades like this are often the difference between '
+                           'a map you endure and a map you remember.'),
+                          ('p',
+                           'The story stakes rise at the same time. Attacks by the Exiles across '
+                           'the Civilization Band are concealing their real target: Rhodes Island. '
+                           'When the landship comes under siege and communications go dark, the '
+                           'Endministrator and Perlica head into Gypsosia to aid its crew. That '
+                           'setup gives the update a clear emotional hook — a beloved home base in '
+                           'danger, a new land to cross to reach it, and a tribe whose future is '
+                           'tied to the fight. It is a smart anniversary story because it rewards '
+                           'long-time Arknights fans while still giving new players a simple, '
+                           'urgent goal.'),
+                          ('h2', 'Warfarin and Namtch: the two new Operators'),
+                          ('p',
+                           'Warfarin will be the name veteran players cheer first. Formerly a '
+                           'medic with Rhodes Island in the original Arknights, she is now the '
+                           'organisation’s leader and leads the defence of the landship. In '
+                           'Endfield she fights as a Heat Striker who trades her own health for '
+                           'greater offensive power, summoning a projection of the Originium Woods '
+                           'and concentrating its energy into a devastating sweep of her blade. '
+                           'High-risk, high-reward characters like this tend to become fan '
+                           'favourites because every battle asks a real question: how much of your '
+                           'own safety are you willing to spend for damage?'),
+                          ('p',
+                           'Namtch is the new face of Gypsosia: a researcher and future leader of '
+                           'the Golden Branch Tribe who guides the Endministrator through the '
+                           'region’s ancient ruins, believing the Endministrator is the saviour '
+                           'foretold in her people’s songs. As an Electric Vanguard she switches '
+                           'between a handcannon and a rifle while restoring Skill Points for her '
+                           'team, which makes her both a damage dealer and an engine for everyone '
+                           'else’s abilities. Together, Warfarin and Namtch represent the two '
+                           'halves of the update — the returning legend and the new world — and '
+                           'building squads around them will be one of the first things players '
+                           'experiment with. Fans of tactical squad decisions will also feel at '
+                           'home in our {cat:strategy|strategy games}, including '
+                           '{game:tower-defense-kingdom|Tower Defense Kingdom}.'),
+                          ('h2', 'Rhodes Island in 3D: a landship you explore, upgrade and defend'),
+                          ('p',
+                           'For many fans, the real star of version 2.0 is Rhodes Island itself. '
+                           'The landship is a sprawling mobile fortress with a bridge, engine '
+                           'deck, medical facilities, training rooms and living quarters, and '
+                           'cargo drones offer a ride around the ship. Upgrades to the cargo dock '
+                           'automate shipments between regions, tying the ship directly into the '
+                           'game’s production economy. And when the landship comes under attack, '
+                           'players assign Operators to turrets to defend the deck, turning the '
+                           'base into a battlefield. Few live-service games let you walk around, '
+                           'improve and then fight for the same place; it makes the ship feel like '
+                           'a character rather than a menu.'),
+                          ('h2', 'Settlement building gets smarter and less fiddly'),
+                          ('p',
+                           'Factory building, one of Endfield’s defining systems, takes a new '
+                           'dimension in Gypsosia. Rebuilding starts with homes and supplies for '
+                           'the Golden Branch Tribe; as settlements grow, residents staff '
+                           'production facilities, settlements trade resources through convoys and '
+                           'growing populations unlock new technologies. Remote planning tools let '
+                           'players oversee construction from anywhere, so managing an expanding '
+                           'network no longer means travelling back to every site. Crucially, '
+                           'Gypsosia’s facilities require less manual setup than those in earlier '
+                           'regions: they connect automatically to power and storage, with no need '
+                           'to lay power lines or conveyor belts, and a dedicated workshop '
+                           'produces gear components without raw materials. New crafting recipes '
+                           'use local resources to make gear from both earlier regions, so your '
+                           'old stockpiles stay relevant. It is the kind of quality-of-life '
+                           'evolution that keeps a building game satisfying instead of exhausting '
+                           '— the same pleasure of watching a territory grow that makes '
+                           '{game:territory-io-arena|Territory.io Arena} so moreish in short '
+                           'browser sessions.'),
+                          ('h2', 'Shattered Protocol: a roguelike mode for your whole roster'),
+                          ('p',
+                           'The new Shattered Protocol mode reimagines combat as a roguelike. '
+                           'Players build squads from the entire roster, including Operators they '
+                           'have not recruited yet, then choose a route through a series of '
+                           'real-time battles, recruiting new teammates and strengthening existing '
+                           'ones along the way. Randomised Perks let Operators fight in new ways: '
+                           'one lets an Operator use their ultimate ability several times in '
+                           'succession, another lets a frontline Operator trigger a supporting '
+                           'teammate’s combo skill. Because the mode opens the full roster to '
+                           'everyone, it doubles as a try-before-you-pull showcase — and as a '
+                           'fairer test of tactics than of collection luck. Roguelike runs also '
+                           'give veteran players a reason to log in between story chapters, which '
+                           'is exactly what a second-year live game needs.'),
+                          ('h2', 'First anniversary gifts, concert and celebrations'),
+                          ('p',
+                           'The anniversary generosity is substantial. Gifts roll out in phases '
+                           'and include a choice of one of five 6-star Operators from the Basic '
+                           'Headhunting banner plus a separate weapon selector. Logging in after '
+                           'the update grants 2,000 Oroberyls, the Anniversary Gifts sign-in event '
+                           'offers another 3,000 Oroberyls on day one and the sword Farsight on '
+                           'day three, and daily logins with the Anniversary Monthly Pass can add '
+                           'up to 6,000 more Oroberyls. For the first time in Endfield, players '
+                           'can also mix and match Operator outfits, weapon appearances and '
+                           'accessories, starting with a free outfit for Perlica available simply '
+                           'by logging in during version 2.0, while Zhuang Fangyi’s new outfit '
+                           'arrives as part of a purchasable bundle.'),
+                          ('p',
+                           'The celebrations continue outside the game. On 10 January 2027 fans '
+                           'worldwide can watch a special anniversary concert on the official '
+                           'Arknights: Endfield YouTube channel, and a web event lets players '
+                           'prepare food and decorate a campsite alongside their Operators for a '
+                           'night under the stars. On 22 January, a personalised in-game recap '
+                           'will revisit each player’s first year, rewarding participants with a '
+                           'commemorative poster and a collectible to display aboard the Dijiang '
+                           'that takes a new form each year. There is even a Warfarin-inspired '
+                           'gaming chair created with DXRacer, with pre-orders opening during '
+                           'version 2.0. It is a full festival, not just a patch.'),
+                          ('h2', 'Why this update matters for free-to-play and free online games'),
+                          ('p',
+                           'Version 2.0 shows what a healthy free-to-play game does at its first '
+                           'anniversary: it lowers the barrier for returning players with an early '
+                           'unlock, gives veterans new systems to master, hands out meaningful '
+                           'free rewards and turns its most iconic location into playable space. '
+                           'Endfield is asking for your time rather than your money up front, and '
+                           'the update is designed to earn that time. The same principle powers '
+                           'GoPlayNova, where more than 120 games start instantly in the browser '
+                           'with no download and new games are added all the time. Whether you '
+                           'spend January crossing the canyons of Gypsosia or defending a kingdom '
+                           'in a five-minute browser session, the best free games respect the '
+                           'player — and “The Pallid’s End” looks determined to do exactly that. '
+                           'We will keep following the biggest releases of the new year in our '
+                           '{articles|gaming articles}.'),
+                          ('h2', 'Frequently asked questions about Arknights: Endfield 2.0'),
+                          ('p',
+                           'When does Arknights: Endfield version 2.0 launch? “The Pallid’s End” '
+                           'launches on 7 January 2027 as a free update on PC, PlayStation 5, iOS '
+                           'and Android, celebrating the game’s first anniversary.'),
+                          ('p',
+                           'What is new in Gypsosia? Four new maps across red-rock canyons and '
+                           'Roman-inspired ruins, settlement building with the Golden Branch '
+                           'Tribe, the Originium Arc grapple tool, and the Rhodes Island landship '
+                           'in 3D as a base you can explore, upgrade and defend.'),
+                          ('p',
+                           'Who are the new Operators in version 2.0? Warfarin, a Heat Striker who '
+                           'trades her own health for offensive power, and Namtch, an Electric '
+                           'Vanguard who switches between handcannon and rifle while restoring '
+                           'Skill Points for her team.'),
+                          ('p',
+                           'What anniversary rewards can players claim? A choice of one of five '
+                           '6-star Operators, a weapon selector, 2,000 Oroberyls for logging in, '
+                           '3,000 more Oroberyls and the Farsight sword from the sign-in event, a '
+                           'free Perlica outfit, and up to 6,000 additional Oroberyls with the '
+                           'Anniversary Monthly Pass.')]},
+          'ar': {'title': 'Arknights: Endfield 2.0 «نهاية الشاحب» تصل في 7 يناير: جيبسوسيا ورودس '
+                          'آيلاند والذكرى الأولى',
+                 'excerpt': 'ينطلق تحديث Arknights: Endfield الإصدار 2.0 بعنوان «نهاية الشاحب» '
+                            'مجانا في 7 يناير 2027 احتفالا بالذكرى الأولى للعبة، مع أربع خرائط '
+                            'جديدة في أودية جيبسوسيا الصخرية الحمراء، وسفينة رودس آيلاند البرية '
+                            'ثلاثية الأبعاد بالكامل، والمشغّلتين الجديدتين وارفارين ونامتش، وبناء '
+                            'المستوطنات، وطور روغلايك، وهدايا ذكرى سخية.',
+                 'seo_title': 'Arknights: Endfield 2.0 نهاية الشاحب: موعد الإصدار وجيبسوسيا '
+                              'ووارفارين | أخبار ألعاب أونلاين مجانية',
+                 'seo_desc': 'ينطلق تحديث Arknights: Endfield 2.0 في 7 يناير 2027 مع جيبسوسيا '
+                             'وسفينة رودس آيلاند ووارفارين ونامتش ومكافآت الذكرى الأولى. الدليل '
+                             'الكامل، إضافة إلى ألعاب أونلاين مجانية للعب الآن.',
+                 'body': [('p',
+                           'يمثل الإصدار 2.0 من Arknights: Endfield أكبر لحظة في عمر لعبة تقمّص '
+                           'الأدوار المجانية حتى الآن. فقد أعلنت الناشرة GRYPHLINE والمطوّرة '
+                           'Mountain Contour هذا الأسبوع أن التحديث المعنون «نهاية الشاحب» ينطلق '
+                           'في 7 يناير 2027 بوصفه محور احتفالات الذكرى الأولى للعبة. وهو تحديث '
+                           'مجاني على الحاسوب وPlayStation 5 وiOS وAndroid، وأكبر بكثير من مجرد '
+                           'إضافة محتوى عادية: أربع خرائط جديدة، ومشغّلتان جديدتان قابلتان للعب، '
+                           'ومنطقة كاملة جديدة من الأودية الصخرية الحمراء والأطلال المستوحاة من '
+                           'روما، وسفينة رودس آيلاند البرية الشهيرة معاد بناؤها ثلاثية الأبعاد، '
+                           'وطور قتال روغلايك جديد، وهدايا ذكرى سخية بما يكفي لإغراء كل من ابتعد '
+                           'خلال السنة الأولى بالعودة. ولمن يحبون ألعاب أونلاين مجانية وألعاب '
+                           'الاستراتيجية وألعاب تقمّص الأدوار الأنمي، فهذا هو نوع التحديثات '
+                           'القادرة على إعادة تعريف السنة الثانية للعبة.'),
+                          ('h2', 'ماذا يتضمن تحديث Arknights: Endfield 2.0 «نهاية الشاحب»؟'),
+                          ('p',
+                           'الأرقام الرئيسة بسيطة: أربع خرائط جديدة، ومشغّلتان جديدتان، وطرق جديدة '
+                           'للاستكشاف والقتال. ينقل الفصل الجديد الأحداث إلى جيبسوسيا، التي تصفها '
+                           'GRYPHLINE بأنها حدود خيال علمي من الأودية الصخرية الحمراء والأطلال '
+                           'المستوحاة من روما، حيث يساعد اللاعبون قبيلة الغصن الذهبي على إعادة '
+                           'بناء وطنهم. وإلى جانب المنطقة الجديدة تأتي رودس آيلاند نفسها، السفينة '
+                           'البرية الضخمة من لعبة Arknights الأصلية، وقد بُعثت الآن ثلاثية الأبعاد '
+                           'قاعدة متنقلة يمكن استكشافها وترقيتها والدفاع عنها. ولخّص مصمم المراحل '
+                           'RUA فلسفة الفريق في الإعلان: نمو اللعبة الحقيقي يأتي من اللحظات '
+                           'المشتركة مع اللاعبين، وكل ملاحظة تجعل الأرض تبدو أكثر واقعية وحياة. '
+                           'ويبدو الإصدار 2.0 مصمما لإثبات ذلك.'),
+                          ('p',
+                           'والأجمل أن القادمين الجدد ليسوا محرومين. إذ يستطيع اللاعبون الجدد '
+                           'والعائدون بلوغ جيبسوسيا عبر فتح مبكر للمهمة الرئيسة بعد إنهاء المقدمة '
+                           'وجزء قصير من القصة الرئيسة، ثم إعادة زيارة الفصول السابقة على مهلهم '
+                           'دون فقدان مكافآت المبتدئين. وهذا مهم في تحديث ذكرى: فبدلا من مطالبة '
+                           'اللاعبين العائدين بطحن محتوى سنة كاملة قبل رؤية أي جديد، تتيح لهم '
+                           'Endfield الدخول مباشرة إلى الاحتفال واللحاق بالباقي لاحقا. وإن كنت تحب '
+                           'الدخول مباشرة في الحركة، فإن {cat:arcade|ألعاب الأركيد} لدينا ومغامرات '
+                           'البدء الفوري مثل {game:monster-survivors|Monster Survivors} تتبع '
+                           'الفلسفة المرحّبة نفسها على GoPlayNova.'),
+                          ('h2', 'جيبسوسيا: أودية صخرية حمراء وأطلال قديمة وقبيلة تُبنى من جديد'),
+                          ('p',
+                           'تغيّر جيبسوسيا الهوية البصرية للعبة Endfield. فبعد الوديان الصناعية '
+                           'ومناطق السنة الأولى، الحدود الجديدة كلها حجر محمّص بالشمس: أودية عميقة '
+                           'وأقواس متداعية وأطلال تذكّر بروما القديمة، تخترقها تقنيات الخيال '
+                           'العلمي. ويحصل الاستكشاف على أداة جديدة تناسب التضاريس، هي قوس '
+                           'الأوريجينيوم الذي طوّرته رودس آيلاند، فيتيح للاعبين التأرجح عبر '
+                           'الأودية والركض على جدران المنحدرات وإعادة تفعيل تشكيلات أوريجينيوم '
+                           'الخاملة لتجاوز العوائق، محوّلا المشهد العمودي إلى ملعب لا إلى حاجز. '
+                           'وترقيات التنقل كهذه هي غالبا الفرق بين خريطة تتحملها وخريطة تتذكرها.'),
+                          ('p',
+                           'وترتفع رهانات القصة في الوقت نفسه. فهجمات المنفيين عبر حزام الحضارة '
+                           'تخفي هدفهم الحقيقي: رودس آيلاند. وحين تتعرض السفينة البرية للحصار '
+                           'وتنقطع الاتصالات، يتجه الإندمينيستريتور وبيرليكا إلى جيبسوسيا لمساعدة '
+                           'طاقمها. ويمنح هذا الإعداد التحديث خطافا عاطفيا واضحا: قاعدة محبوبة في '
+                           'خطر، وأرض جديدة تُعبر للوصول إليها، وقبيلة يرتبط مستقبلها بالمعركة. '
+                           'إنها قصة ذكرى ذكية لأنها تكافئ عشاق Arknights القدامى وتمنح اللاعبين '
+                           'الجدد في الوقت نفسه هدفا بسيطا وملحّا.'),
+                          ('h2', 'وارفارين ونامتش: المشغّلتان الجديدتان'),
+                          ('p',
+                           'ستكون وارفارين الاسم الذي يهتف له اللاعبون القدامى أولا. فقد كانت '
+                           'طبيبة في رودس آيلاند في لعبة Arknights الأصلية، وهي الآن قائدة المنظمة '
+                           'وتقود الدفاع عن السفينة البرية. وفي Endfield تقاتل بوصفها مهاجمة حرارة '
+                           'تقايض صحتها بقوة هجومية أكبر، مستدعية إسقاطا لغابة الأوريجينيوم '
+                           'ومركّزة طاقته في ضربة سيف مدمرة. والشخصيات عالية المخاطرة والمكافأة '
+                           'كهذه تصبح عادة مفضلة لدى المعجبين لأن كل معركة تطرح سؤالا حقيقيا: كم '
+                           'من سلامتك مستعد أن تنفق مقابل الضرر؟'),
+                          ('p',
+                           'أما نامتش فهي الوجه الجديد لجيبسوسيا: باحثة وقائدة مستقبلية لقبيلة '
+                           'الغصن الذهبي ترشد الإندمينيستريتور عبر أطلال المنطقة القديمة، مؤمنة '
+                           'بأنه المنقذ المتنبأ به في أغاني قومها. وبوصفها طليعة كهربائية تتنقل '
+                           'بين مدفع يدوي وبندقية بينما تستعيد نقاط المهارة لفريقها، ما يجعلها '
+                           'صانعة ضرر ومحركا لقدرات الجميع في آن. وتمثل وارفارين ونامتش معا نصفي '
+                           'التحديث: الأسطورة العائدة والعالم الجديد، وسيكون بناء الفرق حولهما من '
+                           'أول ما يجربه اللاعبون. وسيشعر عشاق قرارات الفرق التكتيكية بالألفة أيضا '
+                           'في {cat:strategy|ألعاب الاستراتيجية} لدينا، ومنها '
+                           '{game:tower-defense-kingdom|Tower Defense Kingdom}.'),
+                          ('h2',
+                           'رودس آيلاند ثلاثية الأبعاد: سفينة برية تستكشفها وترقّيها وتدافع عنها'),
+                          ('p',
+                           'لدى كثير من المعجبين، النجمة الحقيقية للإصدار 2.0 هي رودس آيلاند '
+                           'نفسها. فالسفينة البرية حصن متنقل مترامي الأطراف يضم جسرا وسطح محركات '
+                           'ومرافق طبية وغرف تدريب وأماكن سكن، وتوفر طائرات الشحن المسيّرة جولة '
+                           'حول السفينة. وترقيات رصيف الشحن تؤتمت الشحنات بين المناطق، رابطَة '
+                           'السفينة مباشرة باقتصاد الإنتاج في اللعبة. وحين تتعرض السفينة للهجوم، '
+                           'يعيّن اللاعبون المشغّلين على الأبراج للدفاع عن السطح، فتتحول القاعدة '
+                           'إلى ساحة معركة. وقليلة هي ألعاب الخدمة الحية التي تتيح لك التجول في '
+                           'المكان نفسه وتحسينه ثم القتال من أجله؛ وهذا يجعل السفينة تبدو شخصية لا '
+                           'قائمة.'),
+                          ('h2', 'بناء المستوطنات يصبح أذكى وأقل إزعاجا'),
+                          ('p',
+                           'يأخذ بناء المصانع، أحد أنظمة Endfield المميزة، بعدا جديدا في جيبسوسيا. '
+                           'فإعادة البناء تبدأ بالمنازل والإمدادات لقبيلة الغصن الذهبي؛ ومع نمو '
+                           'المستوطنات يعمل السكان في مرافق الإنتاج، وتتاجر المستوطنات بالموارد '
+                           'عبر القوافل، وتفتح التجمعات المتنامية تقنيات جديدة. وتتيح أدوات '
+                           'التخطيط عن بعد للاعبين الإشراف على البناء من أي مكان، فلا تعود إدارة '
+                           'شبكة متوسعة تعني العودة إلى كل موقع. والأهم أن مرافق جيبسوسيا تتطلب '
+                           'إعدادا يدويا أقل من مرافق المناطق السابقة: فهي تتصل تلقائيا بالطاقة '
+                           'والتخزين دون حاجة إلى مد خطوط طاقة أو أحزمة ناقلة، وتنتج ورشة مخصصة '
+                           'مكونات العتاد دون مواد خام. وتستخدم وصفات صناعة جديدة موارد محلية لصنع '
+                           'عتاد من المنطقتين السابقتين، فتبقى مخزوناتك القديمة ذات قيمة. إنه تطور '
+                           'جودة حياة يبقي لعبة البناء ممتعة لا مرهقة، وهو متعة مشاهدة إقليم ينمو '
+                           'نفسها التي تجعل {game:territory-io-arena|Territory.io Arena} إدمانية '
+                           'في جلسات متصفح قصيرة.'),
+                          ('h2', 'البروتوكول المحطّم: طور روغلايك لقائمتك كاملة'),
+                          ('p',
+                           'يعيد طور البروتوكول المحطّم الجديد تصور القتال بوصفه روغلايك. إذ يبني '
+                           'اللاعبون فرقا من القائمة كاملة، بما فيها مشغّلون لم يجنّدوهم بعد، ثم '
+                           'يختارون طريقا عبر سلسلة معارك في الزمن الحقيقي، مجنّدين زملاء جددا '
+                           'ومقوّين الموجودين في الطريق. وتتيح المزايا العشوائية للمشغّلين القتال '
+                           'بطرق جديدة: إحداها تتيح للمشغّل استخدام قدرته القصوى مرات متتالية، '
+                           'وأخرى تتيح لمشغّل في الخط الأمامي تفعيل مهارة كومبو زميل داعم. ولأن '
+                           'الطور يفتح القائمة كاملة للجميع، فهو يعمل أيضا عرضا للتجربة قبل السحب، '
+                           'واختبارا أنصف للتكتيك منه لحظ التجميع. كما تمنح جولات الروغلايك '
+                           'اللاعبين القدامى سببا للدخول بين فصول القصة، وهو ما تحتاجه لعبة حية في '
+                           'سنتها الثانية بالضبط.'),
+                          ('h2', 'هدايا الذكرى الأولى والحفل والاحتفالات'),
+                          ('p',
+                           'سخاء الذكرى كبير. فالهدايا تتوالى على مراحل وتشمل اختيار مشغّل واحد من '
+                           'خمسة من فئة ست نجوم من راية صيد الرؤوس الأساسي إضافة إلى محدّد سلاح '
+                           'منفصل. ويمنح تسجيل الدخول بعد التحديث 2000 أوريبيريل، ويقدم حدث تسجيل '
+                           'هدايا الذكرى 3000 أوريبيريل أخرى في اليوم الأول وسيف فارسايت في اليوم '
+                           'الثالث، ويمكن أن تضيف عمليات الدخول اليومية مع تصريح الذكرى الشهري حتى '
+                           '6000 أوريبيريل إضافية. ولأول مرة في Endfield يستطيع اللاعبون أيضا مزج '
+                           'أزياء المشغّلين ومظاهر الأسلحة والإكسسوارات ومطابقتها، بدءا بزي مجاني '
+                           'لبيرليكا متاح بمجرد تسجيل الدخول خلال الإصدار 2.0، بينما يصل زي تشوانغ '
+                           'فانغيي الجديد ضمن حزمة قابلة للشراء.'),
+                          ('p',
+                           'وتتواصل الاحتفالات خارج اللعبة. ففي 10 يناير 2027 يستطيع المعجبون حول '
+                           'العالم مشاهدة حفل ذكرى خاص على قناة Arknights: Endfield الرسمية على '
+                           'يوتيوب، ويتيح حدث ويب للاعبين إعداد الطعام وتزيين مخيم إلى جانب '
+                           'مشغّليهم لقضاء ليلة تحت النجوم. وفي 22 يناير سيعيد ملخص شخصي داخل '
+                           'اللعبة زيارة السنة الأولى لكل لاعب، مكافئا المشاركين بملصق تذكاري '
+                           'ومقتنى يعرض على متن الديجانغ يتخذ شكلا جديدا كل عام. بل هناك كرسي '
+                           'ألعاب مستوحى من وارفارين صُنع مع DXRacer، تفتح طلباته المسبقة خلال '
+                           'الإصدار 2.0. إنه مهرجان كامل، لا مجرد رقعة.'),
+                          ('h2', 'لماذا يهم هذا التحديث للألعاب المجانية وألعاب أونلاين مجانية'),
+                          ('p',
+                           'يُظهر الإصدار 2.0 ما تفعله لعبة مجانية سليمة في ذكراها الأولى: تخفض '
+                           'حاجز العودة بفتح مبكر، وتمنح القدامى أنظمة جديدة لإتقانها، وتوزع '
+                           'مكافآت مجانية ذات معنى، وتحوّل موقعها الأكثر رمزية إلى فضاء قابل للعب. '
+                           'تطلب Endfield وقتك لا مالك مقدما، والتحديث مصمم ليستحق ذلك الوقت. '
+                           'والمبدأ نفسه يشغّل GoPlayNova، حيث تبدأ أكثر من 120 لعبة فورا في '
+                           'المتصفح دون تنزيل وتُضاف ألعاب جديدة باستمرار. وسواء قضيت يناير عابرا '
+                           'أودية جيبسوسيا أم مدافعا عن مملكة في جلسة متصفح من خمس دقائق، فأفضل '
+                           'الألعاب المجانية تحترم اللاعب، ويبدو «نهاية الشاحب» مصمما على فعل ذلك '
+                           'بالضبط. وسنواصل متابعة أكبر إصدارات السنة الجديدة في {articles|مقالات '
+                           'الألعاب} لدينا.'),
+                          ('h2', 'أسئلة شائعة عن Arknights: Endfield 2.0'),
+                          ('p',
+                           'متى ينطلق الإصدار 2.0 من Arknights: Endfield؟ ينطلق «نهاية الشاحب» في '
+                           '7 يناير 2027 تحديثا مجانيا على الحاسوب وPlayStation 5 وiOS وAndroid '
+                           'احتفالا بالذكرى الأولى للعبة.'),
+                          ('p',
+                           'ما الجديد في جيبسوسيا؟ أربع خرائط جديدة عبر أودية صخرية حمراء وأطلال '
+                           'مستوحاة من روما، وبناء مستوطنات مع قبيلة الغصن الذهبي، وأداة قوس '
+                           'الأوريجينيوم للتأرجح، وسفينة رودس آيلاند البرية ثلاثية الأبعاد قاعدة '
+                           'تستكشفها وترقّيها وتدافع عنها.'),
+                          ('p',
+                           'من المشغّلتان الجديدتان في الإصدار 2.0؟ وارفارين، مهاجمة حرارة تقايض '
+                           'صحتها بقوة هجومية، ونامتش، طليعة كهربائية تتنقل بين مدفع يدوي وبندقية '
+                           'بينما تستعيد نقاط المهارة لفريقها.'),
+                          ('p',
+                           'ما مكافآت الذكرى التي يستطيع اللاعبون المطالبة بها؟ اختيار مشغّل واحد '
+                           'من خمسة من فئة ست نجوم، ومحدّد سلاح، و2000 أوريبيريل لتسجيل الدخول، '
+                           'و3000 أوريبيريل أخرى وسيف فارسايت من حدث التسجيل، وزي بيرليكا مجاني، '
+                           'وحتى 6000 أوريبيريل إضافية مع تصريح الذكرى الشهري.')]},
+          'fr': {'title': 'Arknights: Endfield 2.0 « The Pallid’s End » arrive le 7 janvier : '
+                          'Gypsosia, Rhodes Island et un premier anniversaire',
+                 'excerpt': 'La version 2.0 d’Arknights: Endfield, « The Pallid’s End », sort '
+                            'gratuitement le 7 janvier 2027 pour le premier anniversaire du jeu, '
+                            'avec quatre nouvelles cartes dans les canyons de roche rouge de '
+                            'Gypsosia, le vaisseau terrestre Rhodes Island en 3D complète, les '
+                            'nouvelles opératrices Warfarin et Namtch, la construction de '
+                            'colonies, un mode roguelike et une pluie de cadeaux d’anniversaire.',
+                 'seo_title': 'Arknights: Endfield 2.0 The Pallid’s End : date, Gypsosia, Warfarin '
+                              '| Jeux en ligne gratuits',
+                 'seo_desc': 'Arknights: Endfield 2.0 sort le 7 janvier 2027 avec Gypsosia, le '
+                             'vaisseau Rhodes Island, Warfarin, Namtch et des récompenses '
+                             'd’anniversaire. Guide complet, plus des jeux en ligne gratuits à '
+                             'jouer maintenant.',
+                 'body': [('p',
+                           'La version 2.0 d’Arknights: Endfield est le plus grand moment du RPG '
+                           'free-to-play à ce jour. L’éditeur GRYPHLINE et le développeur Mountain '
+                           'Contour ont annoncé cette semaine que la mise à jour, intitulée « The '
+                           'Pallid’s End », sort le 7 janvier 2027 comme pièce maîtresse des '
+                           'célébrations du premier anniversaire du jeu. C’est une mise à jour '
+                           'gratuite sur PC, PlayStation 5, iOS et Android, et bien plus qu’un '
+                           'simple ajout de contenu : quatre nouvelles cartes, deux nouvelles '
+                           'opératrices jouables, une région entière de canyons de roche rouge et '
+                           'de ruines d’inspiration romaine, l’emblématique vaisseau terrestre '
+                           'Rhodes Island reconstruit en 3D, un nouveau mode de combat roguelike '
+                           'et des cadeaux d’anniversaire assez généreux pour faire revenir '
+                           'quiconque s’est éloigné pendant la première année. Pour les joueurs '
+                           'qui aiment les jeux en ligne gratuits, les jeux de stratégie et les '
+                           'RPG anime, c’est exactement le genre de mise à jour capable de '
+                           'redéfinir la deuxième année d’un jeu.'),
+                          ('h2', 'Que contient Arknights: Endfield 2.0 « The Pallid’s End » ?'),
+                          ('p',
+                           'Les chiffres principaux sont simples : quatre nouvelles cartes, deux '
+                           'nouvelles opératrices et de nouvelles façons d’explorer et de '
+                           'combattre. Le nouveau chapitre déplace l’action à Gypsosia, décrite '
+                           'par GRYPHLINE comme une frontière de science-fiction faite de canyons '
+                           'de roche rouge et de ruines d’inspiration romaine, où les joueurs '
+                           'aident la tribu de la Branche Dorée à reconstruire sa patrie. Avec la '
+                           'nouvelle région arrive Rhodes Island lui-même, le vaste vaisseau '
+                           'terrestre de l’Arknights original, désormais vivant en 3D comme une '
+                           'base mobile à explorer, améliorer et défendre. Le concepteur de '
+                           'niveaux RUA a résumé la philosophie de l’équipe dans l’annonce : la '
+                           'vraie croissance du jeu vient des moments partagés avec les joueurs, '
+                           'et chaque retour rend la terre plus réelle et plus vivante. La version '
+                           '2.0 est clairement conçue pour le prouver.'),
+                          ('p',
+                           'Mieux encore, les nouveaux venus ne sont pas exclus. Les joueurs '
+                           'nouveaux et de retour peuvent atteindre Gypsosia grâce à un déblocage '
+                           'anticipé de la mission principale après le prologue et un court '
+                           'passage de l’histoire principale, puis revisiter les chapitres '
+                           'précédents à leur rythme sans perdre les récompenses de débutant. '
+                           'C’est important pour une mise à jour d’anniversaire : au lieu de '
+                           'demander aux joueurs de retour de farmer un an de contenu avant de '
+                           'voir du nouveau, Endfield les laisse entrer directement dans la fête '
+                           'et rattraper le reste plus tard. Si vous aimez plonger tout de suite '
+                           'dans l’action, nos {cat:arcade|jeux d’arcade} et nos aventures à '
+                           'démarrage instantané comme {game:monster-survivors|Monster Survivors} '
+                           'suivent la même philosophie accueillante sur GoPlayNova.'),
+                          ('h2',
+                           'Gypsosia : canyons de roche rouge, ruines antiques et une tribu à '
+                           'reconstruire'),
+                          ('p',
+                           'Gypsosia change l’identité visuelle d’Endfield. Après les vallées '
+                           'industrielles et les régions de la première année, la nouvelle '
+                           'frontière n’est que pierre brûlée par le soleil : canyons profonds, '
+                           'arches en ruine et vestiges qui rappellent la Rome antique, traversés '
+                           'par la technologie de science-fiction. L’exploration reçoit un nouvel '
+                           'outil à la hauteur du terrain, l’Arc d’Originium, développé par Rhodes '
+                           'Island. Il permet de se balancer au-dessus des canyons, de courir le '
+                           'long des falaises et de réactiver des formations d’Originium dormantes '
+                           'pour franchir les obstacles, transformant le paysage vertical en '
+                           'terrain de jeu plutôt qu’en barrière. Ce genre d’amélioration des '
+                           'déplacements fait souvent la différence entre une carte que l’on subit '
+                           'et une carte dont on se souvient.'),
+                          ('p',
+                           'Les enjeux de l’histoire montent en même temps. Les attaques des '
+                           'Exilés à travers la Bande de Civilisation cachent leur véritable cible '
+                           ': Rhodes Island. Quand le vaisseau terrestre est assiégé et que les '
+                           'communications tombent, l’Endministrator et Perlica partent pour '
+                           'Gypsosia aider son équipage. Cette mise en place donne à la mise à '
+                           'jour un crochet émotionnel clair : une base bien-aimée en danger, une '
+                           'nouvelle terre à traverser pour l’atteindre, et une tribu dont '
+                           'l’avenir est lié au combat. C’est une histoire d’anniversaire '
+                           'intelligente, car elle récompense les fans de longue date d’Arknights '
+                           'tout en donnant aux nouveaux joueurs un objectif simple et urgent.'),
+                          ('h2', 'Warfarin et Namtch : les deux nouvelles opératrices'),
+                          ('p',
+                           'Warfarin est le nom que les vétérans acclameront en premier. Ancienne '
+                           'médecin de Rhodes Island dans l’Arknights original, elle est désormais '
+                           'la dirigeante de l’organisation et mène la défense du vaisseau '
+                           'terrestre. Dans Endfield, elle combat comme une Striker de Chaleur qui '
+                           'échange sa propre santé contre une plus grande puissance offensive, '
+                           'invoquant une projection de la Forêt d’Originium et concentrant son '
+                           'énergie dans un balayage dévastateur de sa lame. Les personnages à '
+                           'haut risque et haute récompense deviennent souvent les favoris des '
+                           'fans, car chaque bataille pose une vraie question : combien de votre '
+                           'propre sécurité êtes-vous prêt à dépenser pour des dégâts ?'),
+                          ('p',
+                           'Namtch est le nouveau visage de Gypsosia : une chercheuse et future '
+                           'cheffe de la tribu de la Branche Dorée qui guide l’Endministrator à '
+                           'travers les ruines antiques de la région, persuadée qu’il est le '
+                           'sauveur annoncé dans les chants de son peuple. En tant qu’Avant-garde '
+                           'Électrique, elle alterne entre un canon de poing et un fusil tout en '
+                           'restaurant les points de compétence de son équipe, ce qui en fait à la '
+                           'fois une source de dégâts et un moteur pour les capacités de tous les '
+                           'autres. Ensemble, Warfarin et Namtch représentent les deux moitiés de '
+                           'la mise à jour — la légende qui revient et le nouveau monde — et '
+                           'construire des escouades autour d’elles sera l’une des premières '
+                           'expérimentations des joueurs. Les amateurs de décisions tactiques '
+                           'd’escouade se sentiront aussi chez eux dans nos {cat:strategy|jeux de '
+                           'stratégie}, dont {game:tower-defense-kingdom|Tower Defense Kingdom}.'),
+                          ('h2',
+                           'Rhodes Island en 3D : un vaisseau terrestre à explorer, améliorer et '
+                           'défendre'),
+                          ('p',
+                           'Pour beaucoup de fans, la vraie star de la version 2.0 est Rhodes '
+                           'Island lui-même. Le vaisseau terrestre est une forteresse mobile '
+                           'tentaculaire avec une passerelle, un pont des machines, des '
+                           'installations médicales, des salles d’entraînement et des quartiers '
+                           'd’habitation, et des drones cargo offrent un tour du vaisseau. Les '
+                           'améliorations du quai cargo automatisent les expéditions entre '
+                           'régions, reliant directement le vaisseau à l’économie de production du '
+                           'jeu. Et quand le vaisseau est attaqué, les joueurs affectent des '
+                           'opérateurs aux tourelles pour défendre le pont, transformant la base '
+                           'en champ de bataille. Peu de jeux en service continu vous laissent '
+                           'parcourir, améliorer puis combattre pour le même lieu ; cela fait du '
+                           'vaisseau un personnage plutôt qu’un menu.'),
+                          ('h2',
+                           'La construction de colonies devient plus intelligente et moins '
+                           'fastidieuse'),
+                          ('p',
+                           'La construction d’usines, l’un des systèmes signature d’Endfield, '
+                           'prend une nouvelle dimension à Gypsosia. La reconstruction commence '
+                           'par des maisons et des provisions pour la tribu de la Branche Dorée ; '
+                           'à mesure que les colonies grandissent, les résidents font fonctionner '
+                           'les installations de production, les colonies échangent des ressources '
+                           'par convois et les populations croissantes débloquent de nouvelles '
+                           'technologies. Des outils de planification à distance permettent de '
+                           'superviser la construction de n’importe où, si bien que gérer un '
+                           'réseau en expansion ne signifie plus revenir à chaque site. Surtout, '
+                           'les installations de Gypsosia demandent moins d’installation manuelle '
+                           'que celles des régions précédentes : elles se connectent '
+                           'automatiquement à l’énergie et au stockage, sans lignes électriques ni '
+                           'tapis roulants à poser, et un atelier dédié produit des composants '
+                           'd’équipement sans matières premières. De nouvelles recettes utilisent '
+                           'les ressources locales pour fabriquer de l’équipement des deux régions '
+                           'précédentes, si bien que vos anciens stocks restent utiles. C’est le '
+                           'genre d’évolution de qualité de vie qui garde un jeu de construction '
+                           'satisfaisant plutôt qu’épuisant — le même plaisir de voir un '
+                           'territoire grandir qui rend {game:territory-io-arena|Territory.io '
+                           'Arena} si addictif en courtes sessions de navigateur.'),
+                          ('h2', 'Protocole Brisé : un mode roguelike pour tout votre effectif'),
+                          ('p',
+                           'Le nouveau mode Protocole Brisé réinvente le combat en roguelike. Les '
+                           'joueurs construisent des escouades à partir de tout l’effectif, y '
+                           'compris des opérateurs pas encore recrutés, puis choisissent un '
+                           'itinéraire à travers une série de batailles en temps réel, recrutant '
+                           'de nouveaux coéquipiers et renforçant les existants en chemin. Des '
+                           'avantages aléatoires permettent aux opérateurs de combattre autrement '
+                           ': l’un laisse un opérateur utiliser sa capacité ultime plusieurs fois '
+                           'de suite, un autre laisse un opérateur de première ligne déclencher la '
+                           'compétence combo d’un coéquipier de soutien. Comme le mode ouvre tout '
+                           'l’effectif à tout le monde, il sert aussi de vitrine d’essai avant '
+                           'tirage — et de test plus équitable de tactique que de chance de '
+                           'collection. Les runs roguelike donnent aussi aux vétérans une raison '
+                           'de se connecter entre les chapitres d’histoire, exactement ce qu’il '
+                           'faut à un jeu en service continu dans sa deuxième année.'),
+                          ('h2', 'Cadeaux du premier anniversaire, concert et célébrations'),
+                          ('p',
+                           'La générosité de l’anniversaire est substantielle. Les cadeaux '
+                           'arrivent par phases et incluent le choix d’un opérateur 6 étoiles '
+                           'parmi cinq de la bannière de Chasse de Têtes de Base, plus un '
+                           'sélecteur d’arme séparé. Se connecter après la mise à jour accorde 2 '
+                           '000 Oroberyls, l’événement de connexion des Cadeaux d’Anniversaire '
+                           'offre 3 000 Oroberyls de plus le premier jour et l’épée Farsight le '
+                           'troisième jour, et les connexions quotidiennes avec le Pass Mensuel '
+                           'd’Anniversaire peuvent ajouter jusqu’à 6 000 Oroberyls '
+                           'supplémentaires. Pour la première fois dans Endfield, les joueurs '
+                           'peuvent aussi mélanger et assortir tenues d’opérateurs, apparences '
+                           'd’armes et accessoires, à commencer par une tenue gratuite pour '
+                           'Perlica disponible simplement en se connectant pendant la version 2.0, '
+                           'tandis que la nouvelle tenue de Zhuang Fangyi arrive dans un pack '
+                           'achetable.'),
+                          ('p',
+                           'Les célébrations continuent hors du jeu. Le 10 janvier 2027, les fans '
+                           'du monde entier pourront regarder un concert d’anniversaire spécial '
+                           'sur la chaîne YouTube officielle d’Arknights: Endfield, et un '
+                           'événement web permet de préparer de la nourriture et de décorer un '
+                           'campement aux côtés de ses opérateurs pour une nuit sous les étoiles. '
+                           'Le 22 janvier, un récapitulatif personnalisé en jeu revisitera la '
+                           'première année de chaque joueur, récompensant les participants d’une '
+                           'affiche commémorative et d’un objet de collection à exposer à bord du '
+                           'Dijiang, qui prend une nouvelle forme chaque année. Il y a même une '
+                           'chaise de gaming inspirée de Warfarin créée avec DXRacer, dont les '
+                           'précommandes ouvrent pendant la version 2.0. C’est un festival '
+                           'complet, pas un simple patch.'),
+                          ('h2',
+                           'Pourquoi cette mise à jour compte pour le free-to-play et les jeux en '
+                           'ligne gratuits'),
+                          ('p',
+                           'La version 2.0 montre ce qu’un jeu free-to-play en bonne santé fait à '
+                           'son premier anniversaire : il abaisse la barrière pour les joueurs de '
+                           'retour avec un déblocage anticipé, donne aux vétérans de nouveaux '
+                           'systèmes à maîtriser, distribue des récompenses gratuites '
+                           'significatives et transforme son lieu le plus emblématique en espace '
+                           'jouable. Endfield demande votre temps plutôt que votre argent '
+                           'd’avance, et la mise à jour est conçue pour mériter ce temps. Le même '
+                           'principe anime GoPlayNova, où plus de 120 jeux démarrent '
+                           'instantanément dans le navigateur sans téléchargement et où de '
+                           'nouveaux jeux sont ajoutés en permanence. Que vous passiez janvier à '
+                           'traverser les canyons de Gypsosia ou à défendre un royaume en session '
+                           'de navigateur de cinq minutes, les meilleurs jeux gratuits respectent '
+                           'le joueur — et « The Pallid’s End » semble déterminé à faire '
+                           'exactement cela. Nous continuerons à suivre les plus grosses sorties '
+                           'de la nouvelle année dans nos {articles|articles de jeux}.'),
+                          ('h2', 'Questions fréquentes sur Arknights: Endfield 2.0'),
+                          ('p',
+                           'Quand sort la version 2.0 d’Arknights: Endfield ? « The Pallid’s End » '
+                           'sort le 7 janvier 2027 en mise à jour gratuite sur PC, PlayStation 5, '
+                           'iOS et Android, pour célébrer le premier anniversaire du jeu.'),
+                          ('p',
+                           'Qu’y a-t-il de nouveau à Gypsosia ? Quatre nouvelles cartes à travers '
+                           'des canyons de roche rouge et des ruines d’inspiration romaine, la '
+                           'construction de colonies avec la tribu de la Branche Dorée, l’outil de '
+                           'grappin Arc d’Originium, et le vaisseau terrestre Rhodes Island en 3D '
+                           'comme base à explorer, améliorer et défendre.'),
+                          ('p',
+                           'Qui sont les nouvelles opératrices de la version 2.0 ? Warfarin, une '
+                           'Striker de Chaleur qui échange sa propre santé contre de la puissance '
+                           'offensive, et Namtch, une Avant-garde Électrique qui alterne entre '
+                           'canon de poing et fusil tout en restaurant les points de compétence de '
+                           'son équipe.'),
+                          ('p',
+                           'Quelles récompenses d’anniversaire les joueurs peuvent-ils réclamer ? '
+                           'Le choix d’un opérateur 6 étoiles parmi cinq, un sélecteur d’arme, 2 '
+                           '000 Oroberyls pour la connexion, 3 000 Oroberyls de plus et l’épée '
+                           'Farsight via l’événement de connexion, une tenue gratuite pour '
+                           'Perlica, et jusqu’à 6 000 Oroberyls supplémentaires avec le Pass '
+                           'Mensuel d’Anniversaire.')]},
+          'es': {'title': 'Arknights: Endfield 2.0 «The Pallid’s End» llega el 7 de enero: '
+                          'Gypsosia, Rhodes Island y un primer aniversario',
+                 'excerpt': 'La versión 2.0 de Arknights: Endfield, «The Pallid’s End», se lanza '
+                            'gratis el 7 de enero de 2027 para el primer aniversario del juego, '
+                            'con cuatro mapas nuevos en los cañones de roca roja de Gypsosia, la '
+                            'nave terrestre Rhodes Island en 3D completo, las nuevas operadoras '
+                            'Warfarin y Namtch, construcción de asentamientos, un modo roguelike y '
+                            'una lluvia de regalos de aniversario.',
+                 'seo_title': 'Arknights: Endfield 2.0 The Pallid’s End: fecha, Gypsosia, Warfarin '
+                              '| Juegos gratis online',
+                 'seo_desc': 'Arknights: Endfield 2.0 se lanza el 7 de enero de 2027 con Gypsosia, '
+                             'la nave Rhodes Island, Warfarin, Namtch y recompensas de '
+                             'aniversario. Guía completa, más juegos gratis online para jugar '
+                             'ahora.',
+                 'body': [('p',
+                           'La versión 2.0 de Arknights: Endfield es el momento más grande del RPG '
+                           'free-to-play hasta la fecha. La editora GRYPHLINE y la desarrolladora '
+                           'Mountain Contour anunciaron esta semana que la actualización, titulada '
+                           '«The Pallid’s End», se lanza el 7 de enero de 2027 como pieza central '
+                           'de las celebraciones del primer aniversario del juego. Es una '
+                           'actualización gratuita en PC, PlayStation 5, iOS y Android, y mucho '
+                           'más que una simple entrega de contenido: cuatro mapas nuevos, dos '
+                           'nuevas operadoras jugables, una región entera de cañones de roca roja '
+                           'y ruinas de inspiración romana, la emblemática nave terrestre Rhodes '
+                           'Island reconstruida en 3D, un nuevo modo de combate roguelike y '
+                           'regalos de aniversario lo bastante generosos como para tentar a volver '
+                           'a cualquiera que se alejara durante el primer año. Para los jugadores '
+                           'que aman los juegos gratis online, los juegos de estrategia y los RPG '
+                           'de anime, es exactamente el tipo de actualización capaz de redefinir '
+                           'el segundo año de un juego.'),
+                          ('h2', '¿Qué incluye Arknights: Endfield 2.0 «The Pallid’s End»?'),
+                          ('p',
+                           'Las cifras principales son sencillas: cuatro mapas nuevos, dos nuevas '
+                           'operadoras y nuevas formas de explorar y luchar. El nuevo capítulo '
+                           'traslada la acción a Gypsosia, descrita por GRYPHLINE como una '
+                           'frontera de ciencia ficción de cañones de roca roja y ruinas de '
+                           'inspiración romana, donde los jugadores ayudan a la tribu de la Rama '
+                           'Dorada a reconstruir su hogar. Junto a la nueva región llega la propia '
+                           'Rhodes Island, la vasta nave terrestre del Arknights original, ahora '
+                           'viva en 3D como una base móvil que puedes explorar, mejorar y '
+                           'defender. El diseñador de niveles RUA resumió la filosofía del equipo '
+                           'en el anuncio: el verdadero crecimiento del juego viene de los '
+                           'momentos compartidos con los jugadores, y cada comentario hace que la '
+                           'tierra se sienta más real y viva. La versión 2.0 está claramente '
+                           'construida para demostrarlo.'),
+                          ('p',
+                           'Lo mejor es que los recién llegados no quedan fuera. Los jugadores '
+                           'nuevos y los que regresan pueden llegar a Gypsosia mediante un '
+                           'desbloqueo anticipado de la misión principal tras completar el prólogo '
+                           'y un tramo corto de la historia principal, y luego revisitar los '
+                           'capítulos anteriores a su ritmo sin perder las recompensas de '
+                           'principiante. Eso importa en una actualización de aniversario: en '
+                           'lugar de pedir a los jugadores que vuelven que farmeen un año de '
+                           'contenido antes de ver algo nuevo, Endfield les deja entrar '
+                           'directamente en la celebración y ponerse al día después. Si te gusta '
+                           'entrar directamente en la acción, nuestros {cat:arcade|juegos arcade} '
+                           'y aventuras de inicio instantáneo como {game:monster-survivors|Monster '
+                           'Survivors} siguen la misma filosofía acogedora en GoPlayNova.'),
+                          ('h2',
+                           'Gypsosia: cañones de roca roja, ruinas antiguas y una tribu que '
+                           'reconstruir'),
+                          ('p',
+                           'Gypsosia cambia la identidad visual de Endfield. Tras los valles '
+                           'industriales y las regiones del primer año, la nueva frontera es todo '
+                           'piedra tostada por el sol: cañones profundos, arcos derruidos y ruinas '
+                           'que evocan la antigua Roma, cruzadas por tecnología de ciencia '
+                           'ficción. La exploración recibe una herramienta nueva a la altura del '
+                           'terreno, el Arco de Originium, desarrollado por Rhodes Island. Permite '
+                           'balancearse sobre los cañones, correr por las paredes de los '
+                           'acantilados y reactivar formaciones de Originium dormidas para superar '
+                           'obstáculos, convirtiendo el paisaje vertical en un patio de juegos en '
+                           'lugar de una barrera. Las mejoras de desplazamiento como esta suelen '
+                           'ser la diferencia entre un mapa que soportas y un mapa que recuerdas.'),
+                          ('p',
+                           'Las apuestas de la historia suben al mismo tiempo. Los ataques de los '
+                           'Exiliados a través de la Banda de Civilización ocultan su verdadero '
+                           'objetivo: Rhodes Island. Cuando la nave terrestre queda bajo asedio y '
+                           'las comunicaciones se apagan, el Endministrator y Perlica se dirigen a '
+                           'Gypsosia para ayudar a su tripulación. Esa premisa da a la '
+                           'actualización un gancho emocional claro: una base querida en peligro, '
+                           'una tierra nueva que cruzar para llegar a ella y una tribu cuyo futuro '
+                           'está ligado a la lucha. Es una historia de aniversario inteligente '
+                           'porque recompensa a los fans veteranos de Arknights y a la vez da a '
+                           'los jugadores nuevos un objetivo simple y urgente.'),
+                          ('h2', 'Warfarin y Namtch: las dos nuevas operadoras'),
+                          ('p',
+                           'Warfarin será el nombre que los veteranos celebren primero. Antigua '
+                           'médica de Rhodes Island en el Arknights original, ahora es la líder de '
+                           'la organización y encabeza la defensa de la nave terrestre. En '
+                           'Endfield lucha como una Striker de Calor que cambia su propia salud '
+                           'por mayor poder ofensivo, invocando una proyección del Bosque de '
+                           'Originium y concentrando su energía en un barrido devastador de su '
+                           'espada. Los personajes de alto riesgo y alta recompensa suelen '
+                           'convertirse en favoritos de los fans porque cada batalla plantea una '
+                           'pregunta real: ¿cuánta de tu propia seguridad estás dispuesto a gastar '
+                           'por daño?'),
+                          ('p',
+                           'Namtch es el rostro nuevo de Gypsosia: una investigadora y futura '
+                           'líder de la tribu de la Rama Dorada que guía al Endministrator por las '
+                           'ruinas antiguas de la región, creyendo que es el salvador anunciado en '
+                           'las canciones de su pueblo. Como Vanguardia Eléctrica alterna entre un '
+                           'cañón de mano y un rifle mientras restaura puntos de habilidad para su '
+                           'equipo, lo que la convierte en fuente de daño y motor de las '
+                           'habilidades de todos los demás. Juntas, Warfarin y Namtch representan '
+                           'las dos mitades de la actualización —la leyenda que regresa y el mundo '
+                           'nuevo— y construir escuadrones en torno a ellas será una de las '
+                           'primeras cosas que experimenten los jugadores. Los fans de las '
+                           'decisiones tácticas de escuadrón también se sentirán en casa en '
+                           'nuestros {cat:strategy|juegos de estrategia}, incluido '
+                           '{game:tower-defense-kingdom|Tower Defense Kingdom}.'),
+                          ('h2',
+                           'Rhodes Island en 3D: una nave terrestre que explorar, mejorar y '
+                           'defender'),
+                          ('p',
+                           'Para muchos fans, la verdadera estrella de la versión 2.0 es la propia '
+                           'Rhodes Island. La nave terrestre es una fortaleza móvil inmensa con '
+                           'puente, cubierta de máquinas, instalaciones médicas, salas de '
+                           'entrenamiento y alojamientos, y los drones de carga ofrecen un paseo '
+                           'alrededor de la nave. Las mejoras del muelle de carga automatizan los '
+                           'envíos entre regiones, vinculando directamente la nave con la economía '
+                           'de producción del juego. Y cuando la nave sufre un ataque, los '
+                           'jugadores asignan operadores a las torretas para defender la cubierta, '
+                           'convirtiendo la base en un campo de batalla. Pocos juegos de servicio '
+                           'en vivo te dejan recorrer, mejorar y luego luchar por el mismo lugar; '
+                           'eso hace que la nave se sienta como un personaje y no como un menú.'),
+                          ('h2',
+                           'La construcción de asentamientos se vuelve más inteligente y menos '
+                           'engorrosa'),
+                          ('p',
+                           'La construcción de fábricas, uno de los sistemas definitorios de '
+                           'Endfield, cobra una nueva dimensión en Gypsosia. La reconstrucción '
+                           'empieza con casas y suministros para la tribu de la Rama Dorada; a '
+                           'medida que los asentamientos crecen, los residentes trabajan en las '
+                           'instalaciones de producción, los asentamientos comercian recursos '
+                           'mediante convoyes y las poblaciones crecientes desbloquean nuevas '
+                           'tecnologías. Las herramientas de planificación remota permiten '
+                           'supervisar la construcción desde cualquier lugar, de modo que '
+                           'gestionar una red en expansión ya no significa volver a cada sitio. '
+                           'Crucialmente, las instalaciones de Gypsosia requieren menos '
+                           'instalación manual que las de regiones anteriores: se conectan '
+                           'automáticamente a la energía y al almacenamiento, sin necesidad de '
+                           'tender líneas eléctricas ni cintas transportadoras, y un taller '
+                           'dedicado produce componentes de equipo sin materias primas. Nuevas '
+                           'recetas de fabricación usan recursos locales para crear equipo de '
+                           'ambas regiones anteriores, de modo que tus viejas reservas siguen '
+                           'siendo útiles. Es el tipo de evolución de calidad de vida que mantiene '
+                           'un juego de construcción satisfactorio en lugar de agotador: el mismo '
+                           'placer de ver crecer un territorio que hace tan adictivo a '
+                           '{game:territory-io-arena|Territory.io Arena} en sesiones cortas de '
+                           'navegador.'),
+                          ('h2', 'Protocolo Roto: un modo roguelike para toda tu plantilla'),
+                          ('p',
+                           'El nuevo modo Protocolo Roto reimagina el combate como un roguelike. '
+                           'Los jugadores construyen escuadrones con toda la plantilla, incluidos '
+                           'operadores que aún no han reclutado, y luego eligen una ruta a través '
+                           'de una serie de batallas en tiempo real, reclutando nuevos compañeros '
+                           'y fortaleciendo a los existentes por el camino. Las ventajas '
+                           'aleatorias permiten a los operadores luchar de formas nuevas: una deja '
+                           'que un operador use su habilidad definitiva varias veces seguidas, '
+                           'otra deja que un operador de primera línea active la habilidad combo '
+                           'de un compañero de apoyo. Como el modo abre toda la plantilla a todo '
+                           'el mundo, también funciona como escaparate para probar antes de tirar, '
+                           'y como una prueba más justa de táctica que de suerte en la colección. '
+                           'Las partidas roguelike también dan a los veteranos una razón para '
+                           'conectarse entre capítulos de historia, exactamente lo que necesita un '
+                           'juego en vivo en su segundo año.'),
+                          ('h2', 'Regalos del primer aniversario, concierto y celebraciones'),
+                          ('p',
+                           'La generosidad del aniversario es sustancial. Los regalos llegan por '
+                           'fases e incluyen la elección de un operador de 6 estrellas entre cinco '
+                           'del banner básico de caza de cabezas, más un selector de arma '
+                           'separado. Iniciar sesión tras la actualización otorga 2.000 Oroberyls, '
+                           'el evento de inicio de sesión de Regalos de Aniversario ofrece otros '
+                           '3.000 Oroberyls el primer día y la espada Farsight el tercer día, y '
+                           'los inicios de sesión diarios con el Pase Mensual de Aniversario '
+                           'pueden añadir hasta 6.000 Oroberyls más. Por primera vez en Endfield, '
+                           'los jugadores también pueden mezclar y combinar atuendos de '
+                           'operadores, apariencias de armas y accesorios, empezando por un '
+                           'atuendo gratuito para Perlica disponible simplemente iniciando sesión '
+                           'durante la versión 2.0, mientras que el nuevo atuendo de Zhuang Fangyi '
+                           'llega como parte de un paquete comprable.'),
+                          ('p',
+                           'Las celebraciones continúan fuera del juego. El 10 de enero de 2027 '
+                           'los fans de todo el mundo podrán ver un concierto especial de '
+                           'aniversario en el canal oficial de YouTube de Arknights: Endfield, y '
+                           'un evento web permite preparar comida y decorar un campamento junto a '
+                           'tus operadores para una noche bajo las estrellas. El 22 de enero, un '
+                           'resumen personalizado dentro del juego revisará el primer año de cada '
+                           'jugador, recompensando a los participantes con un póster conmemorativo '
+                           'y un coleccionable para exhibir a bordo del Dijiang que adopta una '
+                           'forma nueva cada año. Incluso hay una silla gaming inspirada en '
+                           'Warfarin creada con DXRacer, cuyas reservas se abren durante la '
+                           'versión 2.0. Es un festival completo, no solo un parche.'),
+                          ('h2',
+                           'Por qué esta actualización importa para el free-to-play y los juegos '
+                           'gratis online'),
+                          ('p',
+                           'La versión 2.0 muestra lo que hace un juego free-to-play saludable en '
+                           'su primer aniversario: baja la barrera para los jugadores que regresan '
+                           'con un desbloqueo anticipado, da a los veteranos nuevos sistemas que '
+                           'dominar, reparte recompensas gratuitas significativas y convierte su '
+                           'lugar más emblemático en espacio jugable. Endfield pide tu tiempo '
+                           'antes que tu dinero, y la actualización está diseñada para merecer ese '
+                           'tiempo. El mismo principio impulsa GoPlayNova, donde más de 120 juegos '
+                           'empiezan al instante en el navegador sin descarga y se añaden juegos '
+                           'nuevos todo el tiempo. Tanto si pasas enero cruzando los cañones de '
+                           'Gypsosia como defendiendo un reino en una sesión de navegador de cinco '
+                           'minutos, los mejores juegos gratuitos respetan al jugador, y «The '
+                           'Pallid’s End» parece decidido a hacer exactamente eso. Seguiremos los '
+                           'lanzamientos más grandes del año nuevo en nuestros {articles|artículos '
+                           'de juegos}.'),
+                          ('h2', 'Preguntas frecuentes sobre Arknights: Endfield 2.0'),
+                          ('p',
+                           '¿Cuándo se lanza la versión 2.0 de Arknights: Endfield? «The Pallid’s '
+                           'End» se lanza el 7 de enero de 2027 como actualización gratuita en PC, '
+                           'PlayStation 5, iOS y Android, celebrando el primer aniversario del '
+                           'juego.'),
+                          ('p',
+                           '¿Qué hay de nuevo en Gypsosia? Cuatro mapas nuevos a través de cañones '
+                           'de roca roja y ruinas de inspiración romana, construcción de '
+                           'asentamientos con la tribu de la Rama Dorada, la herramienta de gancho '
+                           'Arco de Originium y la nave terrestre Rhodes Island en 3D como base '
+                           'que explorar, mejorar y defender.'),
+                          ('p',
+                           '¿Quiénes son las nuevas operadoras de la versión 2.0? Warfarin, una '
+                           'Striker de Calor que cambia su propia salud por poder ofensivo, y '
+                           'Namtch, una Vanguardia Eléctrica que alterna entre cañón de mano y '
+                           'rifle mientras restaura puntos de habilidad para su equipo.'),
+                          ('p',
+                           '¿Qué recompensas de aniversario pueden reclamar los jugadores? La '
+                           'elección de un operador de 6 estrellas entre cinco, un selector de '
+                           'arma, 2.000 Oroberyls por iniciar sesión, 3.000 Oroberyls más y la '
+                           'espada Farsight del evento de inicio de sesión, un atuendo gratuito de '
+                           'Perlica y hasta 6.000 Oroberyls adicionales con el Pase Mensual de '
+                           'Aniversario.')]},
+          'pt': {'title': 'Arknights: Endfield 2.0 «The Pallid’s End» chega a 7 de janeiro: '
+                          'Gypsosia, Rhodes Island e um primeiro aniversário',
+                 'excerpt': 'A versão 2.0 de Arknights: Endfield, «The Pallid’s End», é lançada '
+                            'grátis a 7 de janeiro de 2027 para o primeiro aniversário do jogo, '
+                            'com quatro mapas novos nos desfiladeiros de rocha vermelha de '
+                            'Gypsosia, a nave terrestre Rhodes Island em 3D completo, as novas '
+                            'operadoras Warfarin e Namtch, construção de povoações, um modo '
+                            'roguelike e uma chuva de presentes de aniversário.',
+                 'seo_title': 'Arknights: Endfield 2.0 The Pallid’s End: data, Gypsosia, Warfarin '
+                              '| Jogos grátis online',
+                 'seo_desc': 'Arknights: Endfield 2.0 é lançado a 7 de janeiro de 2027 com '
+                             'Gypsosia, a nave Rhodes Island, Warfarin, Namtch e recompensas de '
+                             'aniversário. Guia completo, mais jogos grátis online para jogar '
+                             'agora.',
+                 'body': [('p',
+                           'A versão 2.0 de Arknights: Endfield é o maior momento do RPG '
+                           'free-to-play até agora. A editora GRYPHLINE e a desenvolvedora '
+                           'Mountain Contour anunciaram esta semana que a atualização, intitulada '
+                           '«The Pallid’s End», é lançada a 7 de janeiro de 2027 como peça central '
+                           'das celebrações do primeiro aniversário do jogo. É uma atualização '
+                           'gratuita no PC, PlayStation 5, iOS e Android, e muito mais do que uma '
+                           'simples entrega de conteúdo: quatro mapas novos, duas novas operadoras '
+                           'jogáveis, uma região inteira de desfiladeiros de rocha vermelha e '
+                           'ruínas de inspiração romana, a emblemática nave terrestre Rhodes '
+                           'Island reconstruída em 3D, um novo modo de combate roguelike e '
+                           'presentes de aniversário generosos o suficiente para tentar quem se '
+                           'afastou durante o primeiro ano a regressar. Para os jogadores que '
+                           'adoram jogos grátis online, jogos de estratégia e RPGs de anime, é '
+                           'exatamente o tipo de atualização capaz de redefinir o segundo ano de '
+                           'um jogo.'),
+                          ('h2', 'O que inclui Arknights: Endfield 2.0 «The Pallid’s End»?'),
+                          ('p',
+                           'Os números principais são simples: quatro mapas novos, duas novas '
+                           'operadoras e novas formas de explorar e lutar. O novo capítulo muda a '
+                           'ação para Gypsosia, descrita pela GRYPHLINE como uma fronteira de '
+                           'ficção científica de desfiladeiros de rocha vermelha e ruínas de '
+                           'inspiração romana, onde os jogadores ajudam a tribo do Ramo Dourado a '
+                           'reconstruir a sua terra natal. Com a nova região chega a própria '
+                           'Rhodes Island, a vasta nave terrestre do Arknights original, agora '
+                           'viva em 3D como uma base móvel que podes explorar, melhorar e '
+                           'defender. O designer de níveis RUA resumiu a filosofia da equipa no '
+                           'anúncio: o verdadeiro crescimento do jogo vem dos momentos partilhados '
+                           'com os jogadores, e cada comentário faz a terra parecer mais real e '
+                           'viva. A versão 2.0 foi claramente construída para o provar.'),
+                          ('p',
+                           'O melhor é que os recém-chegados não ficam de fora. Jogadores novos e '
+                           'regressados podem chegar a Gypsosia através de um desbloqueio '
+                           'antecipado da missão principal depois de completar o prólogo e um '
+                           'trecho curto da história principal, e depois revisitar os capítulos '
+                           'anteriores ao seu ritmo sem perder as recompensas de principiante. '
+                           'Isso importa numa atualização de aniversário: em vez de pedir aos '
+                           'jogadores regressados que façam grind de um ano de conteúdo antes de '
+                           'ver algo novo, Endfield deixa-os entrar diretamente na celebração e '
+                           'pôr-se em dia depois. Se gostas de entrar diretamente na ação, os '
+                           'nossos {cat:arcade|jogos arcade} e aventuras de início instantâneo '
+                           'como {game:monster-survivors|Monster Survivors} seguem a mesma '
+                           'filosofia acolhedora no GoPlayNova.'),
+                          ('h2',
+                           'Gypsosia: desfiladeiros de rocha vermelha, ruínas antigas e uma tribo '
+                           'para reconstruir'),
+                          ('p',
+                           'Gypsosia muda a identidade visual de Endfield. Depois dos vales '
+                           'industriais e das regiões do primeiro ano, a nova fronteira é só pedra '
+                           'tostada pelo sol: desfiladeiros profundos, arcos em ruína e vestígios '
+                           'que evocam a Roma antiga, atravessados por tecnologia de ficção '
+                           'científica. A exploração recebe uma ferramenta nova à altura do '
+                           'terreno, o Arco de Originium, desenvolvido por Rhodes Island. Permite '
+                           'balançar sobre desfiladeiros, correr ao longo das paredes dos '
+                           'penhascos e reativar formações de Originium dormentes para ultrapassar '
+                           'obstáculos, transformando a paisagem vertical num parque de diversões '
+                           'em vez de uma barreira. Melhorias de travessia como esta são muitas '
+                           'vezes a diferença entre um mapa que suportas e um mapa de que te '
+                           'lembras.'),
+                          ('p',
+                           'As apostas da história sobem ao mesmo tempo. Os ataques dos Exilados '
+                           'através da Faixa da Civilização escondem o seu verdadeiro alvo: Rhodes '
+                           'Island. Quando a nave terrestre fica sob cerco e as comunicações caem, '
+                           'o Endministrator e Perlica partem para Gypsosia para ajudar a sua '
+                           'tripulação. Esta premissa dá à atualização um gancho emocional claro: '
+                           'uma base querida em perigo, uma terra nova para atravessar até lá e '
+                           'uma tribo cujo futuro está ligado à luta. É uma história de '
+                           'aniversário inteligente porque recompensa os fãs veteranos de '
+                           'Arknights e ao mesmo tempo dá aos jogadores novos um objetivo simples '
+                           'e urgente.'),
+                          ('h2', 'Warfarin e Namtch: as duas novas operadoras'),
+                          ('p',
+                           'Warfarin será o nome que os veteranos celebram primeiro. Antiga médica '
+                           'de Rhodes Island no Arknights original, é agora a líder da organização '
+                           'e comanda a defesa da nave terrestre. Em Endfield luta como uma '
+                           'Striker de Calor que troca a própria saúde por maior poder ofensivo, '
+                           'invocando uma projeção da Floresta de Originium e concentrando a sua '
+                           'energia num varrimento devastador da lâmina. Personagens de alto risco '
+                           'e alta recompensa tornam-se muitas vezes favoritas dos fãs porque cada '
+                           'batalha coloca uma pergunta real: quanto da tua própria segurança '
+                           'estás disposto a gastar por dano?'),
+                          ('p',
+                           'Namtch é o rosto novo de Gypsosia: uma investigadora e futura líder da '
+                           'tribo do Ramo Dourado que guia o Endministrator pelas ruínas antigas '
+                           'da região, acreditando que ele é o salvador anunciado nas canções do '
+                           'seu povo. Como Vanguarda Elétrica alterna entre um canhão de mão e uma '
+                           'espingarda enquanto restaura pontos de habilidade para a equipa, o que '
+                           'a torna fonte de dano e motor das habilidades de todos os outros. '
+                           'Juntas, Warfarin e Namtch representam as duas metades da atualização — '
+                           'a lenda que regressa e o mundo novo — e construir esquadrões à volta '
+                           'delas será uma das primeiras coisas que os jogadores vão experimentar. '
+                           'Os fãs de decisões táticas de esquadrão também se sentirão em casa nos '
+                           'nossos {cat:strategy|jogos de estratégia}, incluindo '
+                           '{game:tower-defense-kingdom|Tower Defense Kingdom}.'),
+                          ('h2',
+                           'Rhodes Island em 3D: uma nave terrestre para explorar, melhorar e '
+                           'defender'),
+                          ('p',
+                           'Para muitos fãs, a verdadeira estrela da versão 2.0 é a própria Rhodes '
+                           'Island. A nave terrestre é uma fortaleza móvel imensa com ponte, '
+                           'convés de máquinas, instalações médicas, salas de treino e '
+                           'alojamentos, e os drones de carga oferecem um passeio à volta da nave. '
+                           'As melhorias da doca de carga automatizam os envios entre regiões, '
+                           'ligando diretamente a nave à economia de produção do jogo. E quando a '
+                           'nave é atacada, os jogadores atribuem operadores às torretas para '
+                           'defender o convés, transformando a base num campo de batalha. Poucos '
+                           'jogos de serviço ao vivo te deixam percorrer, melhorar e depois lutar '
+                           'pelo mesmo lugar; isso faz a nave parecer uma personagem e não um '
+                           'menu.'),
+                          ('h2',
+                           'A construção de povoações fica mais inteligente e menos trabalhosa'),
+                          ('p',
+                           'A construção de fábricas, um dos sistemas definidores de Endfield, '
+                           'ganha uma nova dimensão em Gypsosia. A reconstrução começa com casas e '
+                           'provisões para a tribo do Ramo Dourado; à medida que as povoações '
+                           'crescem, os residentes trabalham nas instalações de produção, as '
+                           'povoações comerciam recursos através de comboios e as populações '
+                           'crescentes desbloqueiam novas tecnologias. Ferramentas de planeamento '
+                           'remoto permitem supervisionar a construção de qualquer lugar, de modo '
+                           'que gerir uma rede em expansão já não significa voltar a cada local. '
+                           'Crucialmente, as instalações de Gypsosia exigem menos instalação '
+                           'manual do que as das regiões anteriores: ligam-se automaticamente à '
+                           'energia e ao armazenamento, sem necessidade de estender linhas de '
+                           'energia ou tapetes rolantes, e uma oficina dedicada produz componentes '
+                           'de equipamento sem matérias-primas. Novas receitas de fabrico usam '
+                           'recursos locais para criar equipamento de ambas as regiões anteriores, '
+                           'de modo que as tuas reservas antigas continuam úteis. É o tipo de '
+                           'evolução de qualidade de vida que mantém um jogo de construção '
+                           'satisfatório em vez de esgotante — o mesmo prazer de ver um território '
+                           'crescer que torna {game:territory-io-arena|Territory.io Arena} tão '
+                           'viciante em sessões curtas de navegador.'),
+                          ('h2', 'Protocolo Quebrado: um modo roguelike para todo o teu plantel'),
+                          ('p',
+                           'O novo modo Protocolo Quebrado reimagina o combate como um roguelike. '
+                           'Os jogadores constroem esquadrões com todo o plantel, incluindo '
+                           'operadores ainda não recrutados, e depois escolhem uma rota através de '
+                           'uma série de batalhas em tempo real, recrutando novos colegas e '
+                           'fortalecendo os existentes pelo caminho. Vantagens aleatórias permitem '
+                           'aos operadores lutar de formas novas: uma deixa um operador usar a sua '
+                           'habilidade suprema várias vezes seguidas, outra deixa um operador da '
+                           'linha da frente ativar a habilidade combo de um colega de apoio. Como '
+                           'o modo abre todo o plantel a toda a gente, também funciona como montra '
+                           'para experimentar antes de tirar, e como um teste mais justo de tática '
+                           'do que de sorte na coleção. As partidas roguelike também dão aos '
+                           'veteranos uma razão para entrar entre capítulos da história, '
+                           'exatamente o que um jogo ao vivo precisa no seu segundo ano.'),
+                          ('h2', 'Presentes do primeiro aniversário, concerto e celebrações'),
+                          ('p',
+                           'A generosidade do aniversário é substancial. Os presentes chegam por '
+                           'fases e incluem a escolha de um operador de 6 estrelas entre cinco do '
+                           'banner básico de caça às cabeças, mais um seletor de arma separado. '
+                           'Entrar depois da atualização concede 2.000 Oroberyls, o evento de '
+                           'entrada de Presentes de Aniversário oferece outros 3.000 Oroberyls no '
+                           'primeiro dia e a espada Farsight no terceiro dia, e as entradas '
+                           'diárias com o Passe Mensal de Aniversário podem acrescentar até 6.000 '
+                           'Oroberyls mais. Pela primeira vez em Endfield, os jogadores também '
+                           'podem misturar e combinar fatos de operadores, aparências de armas e '
+                           'acessórios, começando por um fato gratuito para Perlica disponível '
+                           'simplesmente ao entrar durante a versão 2.0, enquanto o novo fato de '
+                           'Zhuang Fangyi chega como parte de um pacote comprável.'),
+                          ('p',
+                           'As celebrações continuam fora do jogo. A 10 de janeiro de 2027 os fãs '
+                           'de todo o mundo poderão ver um concerto especial de aniversário no '
+                           'canal oficial de YouTube de Arknights: Endfield, e um evento web '
+                           'permite preparar comida e decorar um acampamento ao lado dos teus '
+                           'operadores para uma noite sob as estrelas. A 22 de janeiro, um resumo '
+                           'personalizado dentro do jogo revisitará o primeiro ano de cada '
+                           'jogador, recompensando os participantes com um póster comemorativo e '
+                           'um colecionável para exibir a bordo do Dijiang que assume uma forma '
+                           'nova todos os anos. Há até uma cadeira gaming inspirada em Warfarin '
+                           'criada com a DXRacer, cujas pré-encomendas abrem durante a versão 2.0. '
+                           'É um festival completo, não apenas um patch.'),
+                          ('h2',
+                           'Porque é que esta atualização importa para o free-to-play e os jogos '
+                           'grátis online'),
+                          ('p',
+                           'A versão 2.0 mostra o que um jogo free-to-play saudável faz no seu '
+                           'primeiro aniversário: baixa a barreira para os jogadores regressados '
+                           'com um desbloqueio antecipado, dá aos veteranos novos sistemas para '
+                           'dominar, distribui recompensas gratuitas significativas e transforma o '
+                           'seu lugar mais emblemático em espaço jogável. Endfield pede o teu '
+                           'tempo antes do teu dinheiro, e a atualização foi desenhada para '
+                           'merecer esse tempo. O mesmo princípio move o GoPlayNova, onde mais de '
+                           '120 jogos começam instantaneamente no navegador sem download e novos '
+                           'jogos são acrescentados o tempo todo. Quer passes janeiro a atravessar '
+                           'os desfiladeiros de Gypsosia ou a defender um reino numa sessão de '
+                           'navegador de cinco minutos, os melhores jogos gratuitos respeitam o '
+                           'jogador — e «The Pallid’s End» parece determinado a fazer exatamente '
+                           'isso. Continuaremos a seguir os maiores lançamentos do ano novo nos '
+                           'nossos {articles|artigos de jogos}.'),
+                          ('h2', 'Perguntas frequentes sobre Arknights: Endfield 2.0'),
+                          ('p',
+                           'Quando é lançada a versão 2.0 de Arknights: Endfield? «The Pallid’s '
+                           'End» é lançado a 7 de janeiro de 2027 como atualização gratuita no PC, '
+                           'PlayStation 5, iOS e Android, celebrando o primeiro aniversário do '
+                           'jogo.'),
+                          ('p',
+                           'O que há de novo em Gypsosia? Quatro mapas novos através de '
+                           'desfiladeiros de rocha vermelha e ruínas de inspiração romana, '
+                           'construção de povoações com a tribo do Ramo Dourado, a ferramenta de '
+                           'gancho Arco de Originium e a nave terrestre Rhodes Island em 3D como '
+                           'base para explorar, melhorar e defender.'),
+                          ('p',
+                           'Quem são as novas operadoras da versão 2.0? Warfarin, uma Striker de '
+                           'Calor que troca a própria saúde por poder ofensivo, e Namtch, uma '
+                           'Vanguarda Elétrica que alterna entre canhão de mão e espingarda '
+                           'enquanto restaura pontos de habilidade para a equipa.'),
+                          ('p',
+                           'Que recompensas de aniversário podem os jogadores reclamar? A escolha '
+                           'de um operador de 6 estrelas entre cinco, um seletor de arma, 2.000 '
+                           'Oroberyls por entrar, mais 3.000 Oroberyls e a espada Farsight do '
+                           'evento de entrada, um fato gratuito da Perlica e até 6.000 Oroberyls '
+                           'adicionais com o Passe Mensal de Aniversário.')]}}},
 {'date': '2026-12-29',
  'slug': 'stage-tour-december-2026-plastic-instruments-comeback-95-songs',
  'hero': 'stage-tour-december-2026-living-room-band-game.webp',
