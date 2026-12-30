@@ -17,6 +17,830 @@
 # Arabic copy is Fusha (owner order). No invented statistics or fake news.
 ARTICLES = [
 {'date': '2026-12-30',
+ 'hero': 'my-hero-ultra-rumble-mobile-tokyo-skyline-photo.webp',
+ 'hero_alt': {'ar': 'صورة حقيقية لأفق مدينة طوكيو عند الغروب، الخلفية اليابانية التي تستحضرها لعبة '
+                    'My Hero Ultra Rumble Mobile',
+              'en': 'Real photograph of the Tokyo skyline at dusk, the Japanese city backdrop '
+                    'evoked by My Hero Ultra Rumble Mobile',
+              'es': 'Fotografía real del horizonte de Tokio al atardecer, el escenario japonés que '
+                    'evoca My Hero Ultra Rumble Mobile',
+              'fr': 'Photographie réelle de la skyline de Tokyo au crépuscule, décor japonais '
+                    'évoqué par My Hero Ultra Rumble Mobile',
+              'pt': 'Fotografia real do horizonte de Tóquio ao entardecer, o cenário japonês '
+                    'evocado por My Hero Ultra Rumble Mobile'},
+ 'hero_kind': 'real',
+ 'i18n': {'ar': {'body': [('p',
+                           'تُعدّ My Hero Ultra Rumble Mobile لعبة الباتل رويال الأنمي المجانية '
+                           'التي انتظر محبو الألعاب المجانية عبر الإنترنت حملها في الجيب. فقد '
+                           'أصدرت Bandai Namco نسخة الهواتف الذكية في 2 ديسمبر 2026 على App Store '
+                           'وGoogle Play، لتجلب معارك فرق My Hero Academia — التي تجاوزت 20 مليون '
+                           'عملية تنزيل حول العالم على الأجهزة المنزلية والحاسوب وفق الناشر — إلى '
+                           'iPhone وAndroid. تحتفظ المباريات بالصيغة الشهيرة: 24 لاعبًا موزعين على '
+                           'ثمانية فرق من ثلاثة، يقاتلون بقدرات كل شخصية الخاصة حتى يبقى فريق واحد '
+                           'داخل منطقة لعب تتقلص باستمرار. إليكم ما صدر، وقيمة مكافآت الافتتاح '
+                           'السخية، وسبب غياب اللعب المشترك مع الأجهزة المنزلية، وكيف أُعيد بناء '
+                           'نسخة الهاتف لتناسب شاشات اللمس.'),
+                          ('h2', 'ما الذي صدر بالضبط في 2 ديسمبر 2026؟'),
+                          ('p',
+                           'نسخة الهاتف تطبيق منفصل مجاني اللعب مع مشتريات داخل التطبيق وصناديق '
+                           'غنائم، من نشر Bandai Namco Entertainment. كان التسجيل المسبق قد فُتح '
+                           'في 8 نوفمبر، فانطلقت اللعبة بعد أقل من شهر بموسمها الافتتاحي الخاص '
+                           'Plus Ultra Season 1. تطلب صفحات المتاجر Android 12 أو أحدث على Google '
+                           'Play وiOS 18 أو أحدث على iPhone، بحجم تنزيل يقارب 1.8 غيغابايت، '
+                           'فتحققوا من المساحة الحرة قبل التثبيت. تدعم النسخة الإنجليزية أيضًا '
+                           'الفرنسية والألمانية والإيطالية والإسبانية واليابانية، ما يجعلها من '
+                           'أكثر إصدارات الأنمي الكبيرة ترحيبًا باللاعبين الدوليين في ديسمبر هذا.'),
+                          ('p',
+                           'كل شخصيات نسخ الأجهزة المنزلية قابلة للعب بصيغة الهاتف منذ الإطلاق — '
+                           'أكثر من 40 بطلًا وشريرًا — وتسلّط لافتات الافتتاح الضوء على نسختين '
+                           'حصريتين للهاتف من Izuku Midoriya بأسلوب One For All وKatsuki Bakugo '
+                           'بأسلوب Cluster. بداية القائمة الكاملة مهمة: فكثير من نسخ الهاتف '
+                           'الفرعية تنطلق بطاقم صغير وتضيف الباقي بالتدريج، أما هنا فيستطيع اللاعب '
+                           'الجديد فورًا بناء فريق حول وجوه مألوفة، ثم تعلّم أي القدرات تعمل معًا '
+                           'بشكل أفضل في فريق من ثلاثة.'),
+                          ('h2', 'كيف تجري مباراة من 24 لاعبًا؟'),
+                          ('p',
+                           'تهبط ثمانية فرق من ثلاثة على ساحة كبيرة واحدة. ومع تقدم المباراة تتقلص '
+                           'المنطقة الآمنة فتدفع الفرق نحو بعضها وتحوّل جمع الغنائم الهادئ إلى '
+                           'اشتباكات على الأسطح. ولأنها باتل رويال فرق لا قتال فردي حر، فإن '
+                           'الإحياء والتغطية ودمج القدرات لا تقل أهمية عن دقة التصويب: فالمقاتل '
+                           'القريب يحتاج زميلًا يسيطر على المساحة، وقدرة الدعم قد تقلب قتالًا '
+                           'خاسرًا. وإن أعجبكم ضغط الساحة المتقلصة، فإن '
+                           '{game:territory-io-arena|Territory.io Arena} و{game:snake-arena|Snake '
+                           'Arena} تقدمان توتر الناجي الأخير نفسه بصيغة متصفح فورية.'),
+                          ('p',
+                           'أعادت Bandai Namco بناء التحكم للهواتف بدل تصغير واجهة الجهاز المنزلي. '
+                           'تُطلق مهارات القدرات بلمسة واحدة، ويمكن إعادة ترتيب موضع كل زر على '
+                           'الشاشة وحجمه وشفافيته، ويتولى مساعد قتال قريب تلقائي الضربات القريبة '
+                           'لمن يفضل التركيز على المهارات والتمركز. المباريات أيضًا أقصر من نسخة '
+                           'الأجهزة المنزلية، ما يناسب جلسات الهاتف: معركة كاملة تتسع في استراحة، '
+                           'تمامًا مثل جولة في {game:monster-survivors|Monster Survivors} أو '
+                           'مبارزة سريعة في {game:basketball-duel|Basketball Duel}.'),
+                          ('h2', 'حتى 70 سحبة مجانية: شرح مكافآت الإطلاق'),
+                          ('p',
+                           'صُممت حملة الافتتاح لتمنح اللاعبين الجدد فريقًا قابلًا للعب بسرعة. '
+                           'تمنح مكافأة تسجيل دخول على مدى 14 يومًا حتى 400 تذكرة سحب، وتضيف مهام '
+                           'احتفال الإطلاق — المستمرة حتى 26 يناير 2027 — 300 تذكرة أخرى، ليبلغ '
+                           'المجموع 70 سحبة، إضافة إلى سحبة تعليمية ومهام مبتدئين تفتح شخصيات مثل '
+                           'Katsuki Bakugo وShoto Todoroki وTsuyu Asui. بالنسبة إلى قائمة تعتمد '
+                           'على السحب، هذه بداية قوية حقًا، تكافئ مجرد الحضور في الأسابيع الأولى '
+                           'بدل الإنفاق الفوري.'),
+                          ('p',
+                           'كلمة صريحة عن النموذج: اللعبة مجانية التنزيل، لكنها تحتوي صناديق غنائم '
+                           'ومشتريات داخل التطبيق، مدرجة في الولايات المتحدة من أقل من دولار إلى '
+                           'نحو ستين دولارًا للعنصر. تجعل التذاكر المجانية الأسابيع الأولى مريحة، '
+                           'لكن من يريد أزياء أو شخصيات محددة ينبغي أن يحدد ميزانية مسبقًا ويعامل '
+                           'السحبات كترفيه لا كضمان. وينبغي للوالدين أيضًا مراجعة التصنيف العمري '
+                           'وضوابط المتجر قبل تسليم اللعبة لمحبي My Hero Academia الأصغر سنًا.'),
+                          ('h2', 'لا لعب مشترك مع الأجهزة المنزلية — وبقصد'),
+                          ('p',
+                           'الميزة التي طلبها كثير من اللاعبين غائبة عن قصد: لا يوجد لعب مشترك ولا '
+                           'تقدم مشترك مع PlayStation أو Xbox أو Switch أو الحاسوب، ولا ينتقل أي '
+                           'شيء اشتُري أو كُسب على الجهاز المنزلي. لكن لاعبي Android وiPhone '
+                           'يلعبون معًا على خوادم الهاتف نفسها، فيستطيع الأصدقاء تشكيل فريق عبر '
+                           'علامات هواتف مختلفة. منطق Bandai Namco هو التوازن — مباريات أقصر وتحكم '
+                           'باللمس واقتصاد جديد ستكون غير عادلة أمام حسابات منزلية مخضرمة — ويعني '
+                           'ذلك أن كل لاعب هاتف يبدأ من الصفر في الموسم الأول نفسه.'),
+                          ('p',
+                           'هذه البداية الجديدة ذات حدين. يخسر مخضرمون الأجهزة المنزلية مجموعاتهم، '
+                           'لكن الوافدين الجدد لا يُلقون في ردهات مليئة بحسابات مكتملة التطوير منذ '
+                           'اليوم الأول. وبالنسبة إلى باتل رويال، حيث تقرر الثقة المبكرة بقاء '
+                           'اللاعبين، فإن ميدانًا متكافئًا مقايضة معقولة، ويشبه سبب بقاء ألعاب '
+                           'معارك المتصفح شعبية: كل من يضغط «العب» يدخل الساحة نفسها، بلا جدار '
+                           'تنزيل بينه وبين المباراة.'),
+                          ('h2', 'لماذا يهم هذا الإطلاق لألعاب الهاتف في ديسمبر 2026؟'),
+                          ('p',
+                           'كان ديسمبر 2026 مزدحمًا بإصدارات الهواتف، لكن My Hero Ultra Rumble '
+                           'Mobile تبرز لأنها ليست تطبيقًا مرافقًا مختصرًا. فهي تحمل صيغة مثبتة '
+                           'بعشرين مليون تنزيل، وقائمة كاملة، وموسمها الخاص، وتحكمًا مصممًا للهاتف '
+                           'أولًا، في وقت تُعدّ فيه تراخيص الأنمي من أقوى عوامل الجذب في متجري '
+                           'التطبيقات. كما تُظهر اتجاه الباتل رويال الكبير: مباريات أقصر، وصيغ فرق '
+                           'تغفر أخطاء الأفراد، ومكافآت إطلاق سخية لبناء مجتمع قبل انتهاء الموسم '
+                           'الأول.'),
+                          ('p',
+                           'ولمن يفضل اللعب الفوري بلا أي تثبيت، تتوفر إثارة ساحة الفرق نفسها الآن '
+                           'في مجموعة {cat:arcade|ألعاب الأركيد} لدينا، ويمكنكم متابعة كل إصدار '
+                           'كبير في {articles|قسم المقالات}. سواء شكلتم فريقًا على الهاتف أو قفزتم '
+                           'إلى ساحة متصفح مجانية، فرسالة ديسمبر واضحة: لم تعد الباتل رويال مرتبطة '
+                           'بجهاز تحت التلفاز — بل تعيش حيث يوجد اللاعبون أصلًا.'),
+                          ('h2', 'نصائح للمبتدئين في أولى مباريات Plus Ultra'),
+                          ('p',
+                           'ابقوا مع زميليكم، خاصة والمنطقة ما تزال واسعة؛ فالبطل المنفرد إقصاء '
+                           'سهل لفريق كامل. تعلموا شخصية واحدة بعمق قبل التنقل في القائمة، ورتبوا '
+                           'الأزرار حتى لا تبحث إبهاماكم عن مهارة أبدًا، واجمعوا كل يوم تسجيل دخول '
+                           'ومهمة مبتدئين قبل إنفاق التذاكر، لتقع سحباتكم السبعون المجانية على '
+                           'اللافتات التي تريدونها فعلًا. وأخيرًا راقبوا الحلقة المتقلصة مبكرًا — '
+                           'فمباريات تُخسر بسبب المنطقة أكثر مما تُخسر بسبب أي قدرة واحدة.'),
+                          ('h2', 'الأسئلة الشائعة'),
+                          ('p',
+                           'متى صدرت My Hero Ultra Rumble Mobile؟ صدرت في 2 ديسمبر 2026 على App '
+                           'Store وGoogle Play من نشر Bandai Namco Entertainment، بعد فتح التسجيل '
+                           'المسبق في 8 نوفمبر 2026.'),
+                          ('p',
+                           'هل My Hero Ultra Rumble Mobile مجانية؟ نعم، مجانية اللعب مع مشتريات '
+                           'داخل التطبيق وصناديق غنائم. تمنح أحداث الإطلاق حتى 400 تذكرة سحب من '
+                           'مكافأة تسجيل دخول 14 يومًا و300 أخرى من المهام حتى 26 يناير 2027 — أي '
+                           '70 سحبة مجانية في المجموع.'),
+                          ('p',
+                           'هل فيها لعب مشترك مع الأجهزة المنزلية أو الحاسوب؟ لا. لا يوجد لعب '
+                           'مشترك ولا نقل حساب مع PlayStation أو Xbox أو Switch أو الحاسوب، لكن '
+                           'لاعبي Android وiPhone يتشاركون خوادم الهاتف نفسها ويستطيعون تشكيل '
+                           'فرق.'),
+                          ('p',
+                           'كم لاعبًا في المباراة؟ تضم كل معركة 24 لاعبًا في ثمانية فرق من ثلاثة، '
+                           'يقاتلون داخل منطقة آمنة متقلصة حتى يبقى فريق واحد. مباريات الهاتف أقصر '
+                           'من نسخة الأجهزة المنزلية وتستخدم مهارات قدرات باللمس مع أزرار قابلة '
+                           'للتخصيص بالكامل.')],
+                 'excerpt': 'أطلقت Bandai Namco لعبة My Hero Ultra Rumble Mobile في 2 ديسمبر 2026 '
+                            'على iOS وAndroid: 24 لاعبًا في ثمانية فرق من ثلاثة، وقائمة الأبطال '
+                            'الكاملة، وحتى 70 سحبة مجانية، لكن بلا لعب مشترك مع أجهزة الألعاب '
+                            'المنزلية. الدليل الكامل هنا.',
+                 'seo_desc': 'صدرت My Hero Ultra Rumble Mobile في 2 ديسمبر 2026 على iOS وAndroid '
+                             'بمعارك فرق من 24 لاعبًا و400 تذكرة تسجيل دخول وبلا لعب مشترك مع '
+                             'المنصات المنزلية. تفاصيل الإصدار ونصائح وألعاب مجانية أونلاين للعب '
+                             'الآن.',
+                 'seo_title': 'دليل My Hero Ultra Rumble Mobile: باتل رويال 24 لاعبًا وسحبات '
+                              'مجانية | أخبار ألعاب مجانية أونلاين',
+                 'title': 'My Hero Ultra Rumble Mobile: باتل رويال الأنمي بـ24 لاعبًا يصل إلى '
+                          'الهواتف'},
+          'en': {'body': [('p',
+                           'My Hero Ultra Rumble Mobile is the free anime battle royale that fans '
+                           'of free online games have been waiting to carry in a pocket. Bandai '
+                           'Namco released the smartphone version on 2 December 2026 for the App '
+                           'Store and Google Play, bringing the My Hero Academia team battles — '
+                           'already past 20 million downloads worldwide on console and PC, '
+                           'according to the publisher — to iPhone and Android. Matches keep the '
+                           'famous format of 24 players split into eight teams of three, fighting '
+                           'with each character’s Quirk until one team is left standing inside a '
+                           'shrinking play area. Here is what launched, what the generous opening '
+                           'rewards are worth, why there is no cross-play with console, and how '
+                           'the mobile version was rebuilt for touchscreens.'),
+                          ('h2', 'What exactly launched on 2 December 2026?'),
+                          ('p',
+                           'The mobile edition is a separate, free-to-play app with in-app '
+                           'purchases and loot boxes, published by Bandai Namco Entertainment. '
+                           'Pre-registration had opened on 8 November, so the game went live less '
+                           'than a month later, with its own opening season, Plus Ultra Season 1. '
+                           'The store listings ask for Android 12 or higher on Google Play and iOS '
+                           '18 or later on iPhone, with a download of roughly 1.8 GB, so check '
+                           'your free space before installing. The English version also supports '
+                           'French, German, Italian, Spanish and Japanese, which makes it one of '
+                           'the more welcoming big anime launches for international players this '
+                           'December.'),
+                          ('p',
+                           'Every character from the console versions is playable in mobile form '
+                           'from launch — more than 40 heroes and villains — and the opening '
+                           'banners spotlight mobile-exclusive versions of Izuku Midoriya with his '
+                           'One For All style and Katsuki Bakugo with his Cluster style. That '
+                           'full-roster start matters: many mobile spin-offs launch with a small '
+                           'cast and drip-feed the rest, whereas here a new player can immediately '
+                           'build a team around familiar faces, then learn which Quirks work best '
+                           'together in a three-player squad.'),
+                          ('h2', 'How a 24-player match works'),
+                          ('p',
+                           'Eight teams of three drop onto one big stage. As the match runs, the '
+                           'safe area shrinks, pushing squads together and turning quiet looting '
+                           'into rooftop brawls. Because it is a team battle royale rather than a '
+                           'solo free-for-all, reviving, covering and combining Quirks matter as '
+                           'much as raw aim: a close-range fighter wants a teammate who can '
+                           'control space, and a support Quirk can turn a losing fight around. If '
+                           'you enjoy that pressure of a closing arena, our '
+                           '{game:territory-io-arena|Territory.io Arena} and '
+                           '{game:snake-arena|Snake Arena} deliver a similar last-survivor tension '
+                           'in instant browser form.'),
+                          ('p',
+                           'Bandai Namco rebuilt the controls for phones instead of shrinking the '
+                           'console layout. Quirk skills fire with a single tap, the position, '
+                           'size and opacity of every on-screen button can be rearranged, and an '
+                           'auto-melee assist handles close-range combos for players who prefer to '
+                           'focus on skills and positioning. Matches are also shorter than on '
+                           'console, which suits mobile sessions: a full battle fits into a break, '
+                           'much like a run in {game:monster-survivors|Monster Survivors} or a '
+                           'quick duel in {game:basketball-duel|Basketball Duel}.'),
+                          ('h2', 'Up to 70 free rolls: the launch rewards explained'),
+                          ('p',
+                           'The opening campaign is built to give new players a usable team '
+                           'quickly. A 14-day login bonus grants up to 400 Roll Tickets, and the '
+                           'launch celebration missions — running until 26 January 2027 — add 300 '
+                           'more, for a total of 70 rolls, on top of a tutorial roll and beginner '
+                           'missions that unlock characters such as Katsuki Bakugo, Shoto Todoroki '
+                           'and Tsuyu Asui. For a gacha-driven roster, that is a genuinely strong '
+                           'start, and it rewards simply showing up during the first weeks rather '
+                           'than spending immediately.'),
+                          ('p',
+                           'A word of honesty about the model: the game is free to download, but '
+                           'it contains loot boxes and in-app purchases, listed in the United '
+                           'States from under a dollar to about sixty dollars per item. The free '
+                           'tickets make the opening weeks comfortable, yet players who want '
+                           'specific costumes or characters should set a budget in advance and '
+                           'treat rolls as entertainment, not a guarantee. Parents should also '
+                           'check the age rating and store controls before handing the game to '
+                           'younger My Hero Academia fans.'),
+                          ('h2', 'No cross-play with console — and why that is deliberate'),
+                          ('p',
+                           'The one feature many players asked for is missing on purpose: there is '
+                           'no cross-play and no cross-progression with PlayStation, Xbox, Switch '
+                           'or PC, and nothing bought or earned on console transfers over. Android '
+                           'and iPhone players do play together on the same mobile servers, so '
+                           'friends can squad up across phone brands. Bandai Namco’s logic is '
+                           'balance — shorter matches, touch controls and a fresh economy would be '
+                           'unfair against veteran console accounts — and it means every mobile '
+                           'player starts from zero in the same first season.'),
+                          ('p',
+                           'That fresh start cuts both ways. Console veterans lose their '
+                           'collections, but newcomers are not dropped into lobbies full of '
+                           'maxed-out accounts on day one. For a battle royale, where early '
+                           'confidence decides whether players stay, a level playing field is a '
+                           'sensible trade, and it mirrors why browser battle games stay popular: '
+                           'everyone who clicks play is in the same arena, with no download wall '
+                           'between them and the match.'),
+                          ('h2', 'Why this launch matters for mobile gaming in December 2026'),
+                          ('p',
+                           'December 2026 has been crowded with phone launches, but My Hero Ultra '
+                           'Rumble Mobile stands out because it is not a stripped-down companion '
+                           'app. It carries a proven 20-million-download format, a full roster, '
+                           'its own season and phone-first controls, at a moment when anime '
+                           'licences are among the strongest draws on both app stores. It also '
+                           'shows the direction of big battle royales: shorter matches, team '
+                           'formats that forgive individual mistakes, and generous launch rewards '
+                           'to build a community before the first season ends.'),
+                          ('p',
+                           'For players who prefer instant play with no install at all, that same '
+                           'team-arena thrill is available right now in our {cat:arcade|arcade '
+                           'games} collection, and you can follow every major launch in our '
+                           '{articles|articles section}. Whether you squad up on mobile or jump '
+                           'into a free browser arena, December’s message is clear: the battle '
+                           'royale is no longer tied to a console under the television — it lives '
+                           'wherever players already are.'),
+                          ('h2', 'Beginner tips for your first Plus Ultra matches'),
+                          ('p',
+                           'Stay with your two teammates, especially while the area is still '
+                           'large; a lone hero is an easy knockout for a full squad. Learn one '
+                           'character deeply before rotating through the roster, arrange the '
+                           'buttons until your thumbs never hunt for a skill, and claim every '
+                           'login day and beginner mission before spending tickets, so your 70 '
+                           'free rolls land on the banners you actually want. Finally, watch the '
+                           'shrinking ring early — more matches are lost to the zone than to any '
+                           'single Quirk.'),
+                          ('h2', 'Frequently asked questions'),
+                          ('p',
+                           'When did My Hero Ultra Rumble Mobile release? It launched on 2 '
+                           'December 2026 on the App Store and Google Play, published by Bandai '
+                           'Namco Entertainment, after pre-registration opened on 8 November '
+                           '2026.'),
+                          ('p',
+                           'Is My Hero Ultra Rumble Mobile free? Yes, it is free to play with '
+                           'in-app purchases and loot boxes. Launch events give up to 400 Roll '
+                           'Tickets from a 14-day login bonus and 300 more from missions until 26 '
+                           'January 2027 — 70 free rolls in total.'),
+                          ('p',
+                           'Does it have cross-play with console or PC? No. There is no cross-play '
+                           'or account transfer with PlayStation, Xbox, Switch or PC, but Android '
+                           'and iPhone players share the same mobile servers and can team up.'),
+                          ('p',
+                           'How many players are in a match? Each battle holds 24 players in eight '
+                           'teams of three, fighting inside a shrinking safe area until one team '
+                           'remains. Matches on mobile are shorter than on console and use '
+                           'tap-based Quirk skills with fully customisable buttons.')],
+                 'excerpt': 'Bandai Namco launched My Hero Ultra Rumble Mobile on 2 December 2026 '
+                            'for iOS and Android: 24 players, eight teams of three, the full hero '
+                            'roster, up to 70 free rolls — but no cross-play with console. Full '
+                            'guide inside.',
+                 'seo_desc': 'My Hero Ultra Rumble Mobile launched 2 December 2026 on iOS and '
+                             'Android with 24-player team battles, 400 login tickets and no '
+                             'console cross-play. Release details, tips and free online games to '
+                             'play now.',
+                 'seo_title': 'My Hero Ultra Rumble Mobile Guide: 24-Player Battle Royale, Free '
+                              'Rolls | Free Online Games News',
+                 'title': 'My Hero Ultra Rumble Mobile: The 24-Player Anime Battle Royale Lands on '
+                          'Phones'},
+          'es': {'body': [('p',
+                           'My Hero Ultra Rumble Mobile es el battle royale anime gratuito que los '
+                           'fans de los juegos gratis online esperaban llevar en el bolsillo. '
+                           'Bandai Namco publicó la versión para smartphones el 2 de diciembre de '
+                           '2026 en la App Store y Google Play, llevando las batallas por equipos '
+                           'de My Hero Academia —ya con más de 20 millones de descargas en todo el '
+                           'mundo en consola y PC, según la editora— a iPhone y Android. Las '
+                           'partidas mantienen el formato famoso: 24 jugadores divididos en ocho '
+                           'equipos de tres, luchando con el Don de cada personaje hasta que un '
+                           'solo equipo queda en pie dentro de una zona de juego que se reduce. '
+                           'Esto es lo que se lanzó, cuánto valen las generosas recompensas '
+                           'iniciales, por qué no hay juego cruzado con consolas y cómo se '
+                           'reconstruyó la versión móvil para pantallas táctiles.'),
+                          ('h2', '¿Qué se lanzó exactamente el 2 de diciembre de 2026?'),
+                          ('p',
+                           'La edición móvil es una aplicación separada, gratuita con compras '
+                           'dentro de la app y cajas de botín, publicada por Bandai Namco '
+                           'Entertainment. El prerregistro se había abierto el 8 de noviembre, así '
+                           'que el juego salió menos de un mes después, con su propia temporada '
+                           'inaugural, Plus Ultra Season 1. Las fichas de las tiendas piden '
+                           'Android 12 o superior en Google Play e iOS 18 o posterior en iPhone, '
+                           'con una descarga de unos 1,8 GB, así que comprueba tu espacio libre '
+                           'antes de instalar. La versión en inglés también admite francés, '
+                           'alemán, italiano, español y japonés, lo que lo convierte en uno de los '
+                           'grandes lanzamientos anime más acogedores para jugadores '
+                           'internacionales este diciembre.'),
+                          ('p',
+                           'Todos los personajes de las versiones de consola son jugables en forma '
+                           'móvil desde el lanzamiento —más de 40 héroes y villanos— y los banners '
+                           'iniciales destacan versiones exclusivas de móvil de Izuku Midoriya con '
+                           'su estilo One For All y Katsuki Bakugo con su estilo Cluster. Ese '
+                           'comienzo con plantel completo importa: muchos spin-offs móviles lanzan '
+                           'con un elenco pequeño y añaden el resto poco a poco, mientras que aquí '
+                           'un jugador nuevo puede construir de inmediato un equipo alrededor de '
+                           'caras conocidas y luego aprender qué Dones funcionan mejor juntos en '
+                           'un escuadrón de tres.'),
+                          ('h2', 'Cómo funciona una partida de 24 jugadores'),
+                          ('p',
+                           'Ocho equipos de tres aterrizan en un gran escenario. A medida que '
+                           'avanza la partida, la zona segura se reduce, empujando a los '
+                           'escuadrones unos contra otros y convirtiendo el saqueo tranquilo en '
+                           'peleas en los tejados. Como es un battle royale por equipos y no un '
+                           'todos contra todos en solitario, revivir, cubrir y combinar Dones '
+                           'importa tanto como la puntería: un luchador cuerpo a cuerpo quiere un '
+                           'compañero que controle el espacio, y un Don de apoyo puede darle la '
+                           'vuelta a una pelea perdida. Si te gusta esa presión de una arena que '
+                           'se cierra, nuestros {game:territory-io-arena|Territory.io Arena} y '
+                           '{game:snake-arena|Snake Arena} ofrecen la misma tensión de último '
+                           'superviviente al instante en el navegador.'),
+                          ('p',
+                           'Bandai Namco reconstruyó los controles para teléfonos en lugar de '
+                           'encoger la interfaz de consola. Las habilidades de Don se activan con '
+                           'un solo toque, la posición, el tamaño y la opacidad de cada botón en '
+                           'pantalla pueden reorganizarse, y una asistencia automática cuerpo a '
+                           'cuerpo se encarga de los combos cercanos para quienes prefieren '
+                           'concentrarse en habilidades y posicionamiento. Las partidas también '
+                           'son más cortas que en consola, lo que encaja con las sesiones móviles: '
+                           'una batalla completa cabe en un descanso, igual que una partida de '
+                           '{game:monster-survivors|Monster Survivors} o un duelo rápido en '
+                           '{game:basketball-duel|Basketball Duel}.'),
+                          ('h2',
+                           'Hasta 70 tiradas gratis: las recompensas de lanzamiento explicadas'),
+                          ('p',
+                           'La campaña inicial está pensada para dar rápidamente un equipo '
+                           'utilizable a los jugadores nuevos. Un bonus de conexión de 14 días '
+                           'otorga hasta 400 tickets de tirada, y las misiones de celebración del '
+                           'lanzamiento —hasta el 26 de enero de 2027— añaden 300 más, para un '
+                           'total de 70 tiradas, además de una tirada tutorial y misiones de '
+                           'principiante que desbloquean personajes como Katsuki Bakugo, Shoto '
+                           'Todoroki y Tsuyu Asui. Para un plantel basado en gacha, es un comienzo '
+                           'realmente fuerte, que recompensa simplemente conectarse durante las '
+                           'primeras semanas en lugar de gastar de inmediato.'),
+                          ('p',
+                           'Una palabra de honestidad sobre el modelo: el juego es gratis de '
+                           'descargar, pero contiene cajas de botín y compras dentro de la app, '
+                           'listadas en Estados Unidos desde menos de un dólar hasta unos sesenta '
+                           'dólares por artículo. Los tickets gratuitos hacen cómodas las primeras '
+                           'semanas, pero quienes quieran trajes o personajes concretos deberían '
+                           'fijar un presupuesto por adelantado y tratar las tiradas como '
+                           'entretenimiento, no como garantía. Los padres también deberían revisar '
+                           'la clasificación por edad y los controles de la tienda antes de '
+                           'entregar el juego a fans más jóvenes de My Hero Academia.'),
+                          ('h2', 'Sin juego cruzado con consolas, y es deliberado'),
+                          ('p',
+                           'La función que muchos jugadores pedían falta a propósito: no hay juego '
+                           'cruzado ni progresión cruzada con PlayStation, Xbox, Switch o PC, y '
+                           'nada de lo comprado o ganado en consola se transfiere. Los jugadores '
+                           'de Android y iPhone sí juegan juntos en los mismos servidores móviles, '
+                           'así que los amigos pueden formar escuadrón entre marcas de teléfono '
+                           'distintas. La lógica de Bandai Namco es el equilibrio —partidas más '
+                           'cortas, controles táctiles y una economía nueva serían injustos frente '
+                           'a cuentas veteranas de consola— y significa que cada jugador móvil '
+                           'empieza de cero en la misma primera temporada.'),
+                          ('p',
+                           'Ese nuevo comienzo tiene dos caras. Los veteranos de consola pierden '
+                           'sus colecciones, pero los recién llegados no caen en salas llenas de '
+                           'cuentas al máximo el primer día. Para un battle royale, donde la '
+                           'confianza inicial decide si los jugadores se quedan, un campo nivelado '
+                           'es un intercambio sensato, y recuerda por qué los juegos de batalla en '
+                           'navegador siguen siendo populares: todos los que pulsan jugar entran '
+                           'en la misma arena, sin muro de descarga entre ellos y la partida.'),
+                          ('h2',
+                           'Por qué este lanzamiento importa para el juego móvil en diciembre de '
+                           '2026'),
+                          ('p',
+                           'Diciembre de 2026 ha estado lleno de lanzamientos para teléfonos, pero '
+                           'My Hero Ultra Rumble Mobile destaca porque no es una app compañera '
+                           'recortada. Transporta un formato probado de 20 millones de descargas, '
+                           'un plantel completo, su propia temporada y controles pensados primero '
+                           'para el teléfono, en un momento en que las licencias anime están entre '
+                           'los mayores atractivos de ambas tiendas de aplicaciones. También '
+                           'muestra la dirección de los grandes battle royale: partidas más '
+                           'cortas, formatos por equipos que perdonan errores individuales y '
+                           'recompensas de lanzamiento generosas para construir una comunidad '
+                           'antes de que termine la primera temporada.'),
+                          ('p',
+                           'Para quienes prefieren jugar al instante sin instalar nada, esa misma '
+                           'emoción de arena por equipos está disponible ahora en nuestra '
+                           'colección de {cat:arcade|juegos arcade}, y puedes seguir cada gran '
+                           'lanzamiento en nuestra {articles|sección de artículos}. Tanto si '
+                           'formas escuadrón en el móvil como si saltas a una arena gratuita en el '
+                           'navegador, el mensaje de diciembre es claro: el battle royale ya no '
+                           'está atado a una consola bajo el televisor, vive donde ya están los '
+                           'jugadores.'),
+                          ('h2', 'Consejos para principiantes en tus primeras partidas Plus Ultra'),
+                          ('p',
+                           'Quédate con tus dos compañeros, sobre todo mientras la zona aún es '
+                           'grande; un héroe solo es un KO fácil para un escuadrón completo. '
+                           'Aprende un personaje a fondo antes de rotar por el plantel, ordena los '
+                           'botones hasta que tus pulgares nunca busquen una habilidad, y reclama '
+                           'cada día de conexión y misión de principiante antes de gastar tickets, '
+                           'para que tus 70 tiradas gratis caigan en los banners que de verdad '
+                           'quieres. Por último, vigila pronto el anillo que se reduce: se pierden '
+                           'más partidas por la zona que por cualquier Don individual.'),
+                          ('h2', 'Preguntas frecuentes'),
+                          ('p',
+                           '¿Cuándo salió My Hero Ultra Rumble Mobile? Se lanzó el 2 de diciembre '
+                           'de 2026 en la App Store y Google Play, publicado por Bandai Namco '
+                           'Entertainment, tras abrirse el prerregistro el 8 de noviembre de '
+                           '2026.'),
+                          ('p',
+                           '¿My Hero Ultra Rumble Mobile es gratis? Sí, es gratuito con compras '
+                           'dentro de la app y cajas de botín. Los eventos de lanzamiento dan '
+                           'hasta 400 tickets de tirada con un bonus de conexión de 14 días y 300 '
+                           'más con misiones hasta el 26 de enero de 2027: 70 tiradas gratis en '
+                           'total.'),
+                          ('p',
+                           '¿Tiene juego cruzado con consolas o PC? No. No hay juego cruzado ni '
+                           'transferencia de cuenta con PlayStation, Xbox, Switch o PC, pero los '
+                           'jugadores de Android y iPhone comparten los mismos servidores móviles '
+                           'y pueden formar equipo.'),
+                          ('p',
+                           '¿Cuántos jugadores hay en una partida? Cada batalla reúne a 24 '
+                           'jugadores en ocho equipos de tres, luchando dentro de una zona segura '
+                           'que se reduce hasta que queda un equipo. Las partidas móviles son más '
+                           'cortas que en consola y usan habilidades de Don con toques y botones '
+                           'totalmente personalizables.')],
+                 'excerpt': 'Bandai Namco lanzó My Hero Ultra Rumble Mobile el 2 de diciembre de '
+                            '2026 en iOS y Android: 24 jugadores, ocho equipos de tres, todo el '
+                            'plantel de héroes, hasta 70 tiradas gratis, pero sin juego cruzado '
+                            'con consolas. Guía completa dentro.',
+                 'seo_desc': 'My Hero Ultra Rumble Mobile salió el 2 de diciembre de 2026 en iOS y '
+                             'Android con batallas de 24 jugadores, 400 tickets de conexión y sin '
+                             'juego cruzado con consolas. Detalles, consejos y juegos gratis '
+                             'online.',
+                 'seo_title': 'Guía My Hero Ultra Rumble Mobile: battle royale de 24 jugadores y '
+                              'tiradas gratis | Juegos gratis online',
+                 'title': 'My Hero Ultra Rumble Mobile: el battle royale anime de 24 jugadores '
+                          'llega a los móviles'},
+          'fr': {'body': [('p',
+                           'My Hero Ultra Rumble Mobile est le battle royale anime gratuit que les '
+                           'fans de jeux en ligne gratuits attendaient de porter dans leur poche. '
+                           'Bandai Namco a publié la version smartphone le 2 décembre 2026 sur '
+                           'l’App Store et Google Play, apportant les batailles en équipe de My '
+                           'Hero Academia — déjà plus de 20 millions de téléchargements dans le '
+                           'monde sur console et PC, selon l’éditeur — sur iPhone et Android. Les '
+                           'matchs gardent le format célèbre : 24 joueurs répartis en huit équipes '
+                           'de trois, combattant avec l’Alter de chaque personnage jusqu’à ce '
+                           'qu’une seule équipe reste debout dans une zone de jeu qui rétrécit. '
+                           'Voici ce qui est sorti, ce que valent les généreuses récompenses de '
+                           'lancement, pourquoi il n’y a pas de cross-play avec les consoles, et '
+                           'comment la version mobile a été repensée pour le tactile.'),
+                          ('h2', 'Qu’est-ce qui est exactement sorti le 2 décembre 2026 ?'),
+                          ('p',
+                           'L’édition mobile est une application séparée, gratuite avec achats '
+                           'intégrés et boîtes à butin, publiée par Bandai Namco Entertainment. La '
+                           'pré-inscription avait ouvert le 8 novembre, le jeu est donc sorti '
+                           'moins d’un mois plus tard, avec sa propre saison d’ouverture, Plus '
+                           'Ultra Season 1. Les fiches des magasins demandent Android 12 ou plus '
+                           'sur Google Play et iOS 18 ou plus sur iPhone, pour un téléchargement '
+                           'd’environ 1,8 Go : vérifiez votre espace libre avant d’installer. La '
+                           'version anglaise prend aussi en charge le français, l’allemand, '
+                           'l’italien, l’espagnol et le japonais, ce qui en fait l’un des grands '
+                           'lancements anime les plus accueillants pour les joueurs internationaux '
+                           'en ce mois de décembre.'),
+                          ('p',
+                           'Tous les personnages des versions console sont jouables en forme '
+                           'mobile dès le lancement — plus de 40 héros et vilains — et les '
+                           'bannières d’ouverture mettent en avant des versions exclusives au '
+                           'mobile d’Izuku Midoriya avec son style One For All et de Katsuki '
+                           'Bakugo avec son style Cluster. Ce départ avec roster complet compte : '
+                           'beaucoup de spin-offs mobiles lancent avec un petit casting et '
+                           'ajoutent le reste au compte-gouttes, alors qu’ici un nouveau joueur '
+                           'peut immédiatement construire une équipe autour de visages familiers, '
+                           'puis apprendre quels Alters fonctionnent le mieux ensemble dans une '
+                           'escouade de trois.'),
+                          ('h2', 'Comment se déroule un match à 24 joueurs'),
+                          ('p',
+                           'Huit équipes de trois atterrissent sur une grande arène. Pendant le '
+                           'match, la zone sûre rétrécit, poussant les escouades les unes vers les '
+                           'autres et transformant le pillage tranquille en bagarres sur les '
+                           'toits. Comme il s’agit d’un battle royale en équipe et non d’un '
+                           'chacun-pour-soi, ranimer, couvrir et combiner les Alters comptent '
+                           'autant que la visée : un combattant de mêlée veut un coéquipier qui '
+                           'contrôle l’espace, et un Alter de soutien peut renverser un combat '
+                           'perdu. Si vous aimez cette pression d’une arène qui se referme, nos '
+                           '{game:territory-io-arena|Territory.io Arena} et '
+                           '{game:snake-arena|Snake Arena} offrent la même tension de dernier '
+                           'survivant, instantanément dans le navigateur.'),
+                          ('p',
+                           'Bandai Namco a repensé les contrôles pour les téléphones au lieu de '
+                           'rétrécir l’interface console. Les compétences d’Alter se déclenchent '
+                           'd’un seul toucher, la position, la taille et l’opacité de chaque '
+                           'bouton à l’écran peuvent être réarrangées, et une assistance de mêlée '
+                           'automatique gère les combos rapprochés pour les joueurs qui préfèrent '
+                           'se concentrer sur les compétences et le placement. Les matchs sont '
+                           'aussi plus courts que sur console, ce qui convient aux sessions '
+                           'mobiles : une bataille complète tient dans une pause, comme une partie '
+                           'de {game:monster-survivors|Monster Survivors} ou un duel rapide dans '
+                           '{game:basketball-duel|Basketball Duel}.'),
+                          ('h2',
+                           'Jusqu’à 70 tirages gratuits : les récompenses de lancement expliquées'),
+                          ('p',
+                           'La campagne d’ouverture est conçue pour donner vite une équipe '
+                           'utilisable aux nouveaux joueurs. Un bonus de connexion sur 14 jours '
+                           'offre jusqu’à 400 tickets de tirage, et les missions de célébration du '
+                           'lancement — jusqu’au 26 janvier 2027 — en ajoutent 300, soit 70 '
+                           'tirages au total, en plus d’un tirage tutoriel et de missions débutant '
+                           'qui débloquent des personnages comme Katsuki Bakugo, Shoto Todoroki et '
+                           'Tsuyu Asui. Pour un roster fondé sur le gacha, c’est un départ '
+                           'vraiment solide, qui récompense le simple fait de se connecter pendant '
+                           'les premières semaines plutôt que de dépenser immédiatement.'),
+                          ('p',
+                           'Un mot d’honnêteté sur le modèle : le jeu est gratuit à télécharger, '
+                           'mais il contient des boîtes à butin et des achats intégrés, listés aux '
+                           'États-Unis de moins d’un dollar à environ soixante dollars par '
+                           'article. Les tickets gratuits rendent les premières semaines '
+                           'confortables, mais les joueurs qui veulent des costumes ou personnages '
+                           'précis devraient fixer un budget à l’avance et traiter les tirages '
+                           'comme un divertissement, pas une garantie. Les parents devraient aussi '
+                           'vérifier la classification d’âge et les contrôles du magasin avant de '
+                           'confier le jeu aux plus jeunes fans de My Hero Academia.'),
+                          ('h2', 'Pas de cross-play avec les consoles — et c’est délibéré'),
+                          ('p',
+                           'La fonctionnalité que beaucoup de joueurs demandaient manque '
+                           'volontairement : aucun cross-play ni progression croisée avec '
+                           'PlayStation, Xbox, Switch ou PC, et rien de ce qui a été acheté ou '
+                           'gagné sur console n’est transféré. Les joueurs Android et iPhone '
+                           'jouent en revanche ensemble sur les mêmes serveurs mobiles, les amis '
+                           'peuvent donc former une escouade entre marques de téléphone '
+                           'différentes. La logique de Bandai Namco est l’équilibre — des matchs '
+                           'plus courts, des contrôles tactiles et une économie neuve seraient '
+                           'injustes face à des comptes console vétérans — et chaque joueur mobile '
+                           'repart ainsi de zéro dans la même première saison.'),
+                          ('p',
+                           'Ce nouveau départ a deux faces. Les vétérans console perdent leurs '
+                           'collections, mais les nouveaux venus ne sont pas jetés dans des salons '
+                           'remplis de comptes au maximum dès le premier jour. Pour un battle '
+                           'royale, où la confiance des débuts décide si les joueurs restent, un '
+                           'terrain égal est un échange sensé, et il rappelle pourquoi les jeux de '
+                           'bataille sur navigateur restent populaires : tous ceux qui cliquent '
+                           'sur jouer entrent dans la même arène, sans mur de téléchargement entre '
+                           'eux et le match.'),
+                          ('h2',
+                           'Pourquoi ce lancement compte pour le jeu mobile en décembre 2026'),
+                          ('p',
+                           'Décembre 2026 a été chargé en sorties mobiles, mais My Hero Ultra '
+                           'Rumble Mobile se distingue parce que ce n’est pas une application '
+                           'compagnon allégée. Il transporte un format éprouvé à 20 millions de '
+                           'téléchargements, un roster complet, sa propre saison et des contrôles '
+                           'pensés d’abord pour le téléphone, à un moment où les licences anime '
+                           'sont parmi les plus fortes attractions des deux magasins '
+                           'd’applications. Il montre aussi la direction des grands battle royales '
+                           ': des matchs plus courts, des formats en équipe qui pardonnent les '
+                           'erreurs individuelles, et des récompenses de lancement généreuses pour '
+                           'bâtir une communauté avant la fin de la première saison.'),
+                          ('p',
+                           'Pour les joueurs qui préfèrent le jeu instantané sans aucune '
+                           'installation, ce même frisson d’arène en équipe est disponible dès '
+                           'maintenant dans notre collection de {cat:arcade|jeux d’arcade}, et '
+                           'vous pouvez suivre chaque grande sortie dans notre {articles|section '
+                           'articles}. Que vous formiez une escouade sur mobile ou sautiez dans '
+                           'une arène gratuite sur navigateur, le message de décembre est clair : '
+                           'le battle royale n’est plus lié à une console sous la télévision — il '
+                           'vit là où les joueurs se trouvent déjà.'),
+                          ('h2', 'Conseils de débutant pour vos premiers matchs Plus Ultra'),
+                          ('p',
+                           'Restez avec vos deux coéquipiers, surtout tant que la zone est encore '
+                           'grande ; un héros seul est un KO facile pour une escouade complète. '
+                           'Apprenez un personnage en profondeur avant de tourner dans le roster, '
+                           'arrangez les boutons jusqu’à ce que vos pouces ne cherchent plus '
+                           'jamais une compétence, et réclamez chaque jour de connexion et mission '
+                           'débutant avant de dépenser vos tickets, afin que vos 70 tirages '
+                           'gratuits tombent sur les bannières que vous voulez vraiment. Enfin, '
+                           'surveillez tôt l’anneau qui rétrécit — plus de matchs se perdent à '
+                           'cause de la zone qu’à cause d’un seul Alter.'),
+                          ('h2', 'Questions fréquentes'),
+                          ('p',
+                           'Quand My Hero Ultra Rumble Mobile est-il sorti ? Il est sorti le 2 '
+                           'décembre 2026 sur l’App Store et Google Play, publié par Bandai Namco '
+                           'Entertainment, après l’ouverture de la pré-inscription le 8 novembre '
+                           '2026.'),
+                          ('p',
+                           'My Hero Ultra Rumble Mobile est-il gratuit ? Oui, il est gratuit avec '
+                           'achats intégrés et boîtes à butin. Les événements de lancement offrent '
+                           'jusqu’à 400 tickets de tirage via un bonus de connexion de 14 jours et '
+                           '300 de plus via des missions jusqu’au 26 janvier 2027 — 70 tirages '
+                           'gratuits au total.'),
+                          ('p',
+                           'Y a-t-il du cross-play avec les consoles ou le PC ? Non. Aucun '
+                           'cross-play ni transfert de compte avec PlayStation, Xbox, Switch ou '
+                           'PC, mais les joueurs Android et iPhone partagent les mêmes serveurs '
+                           'mobiles et peuvent faire équipe.'),
+                          ('p',
+                           'Combien de joueurs dans un match ? Chaque bataille accueille 24 '
+                           'joueurs en huit équipes de trois, combattant dans une zone sûre qui '
+                           'rétrécit jusqu’à ce qu’il ne reste qu’une équipe. Les matchs mobiles '
+                           'sont plus courts que sur console et utilisent des compétences d’Alter '
+                           'au toucher avec des boutons entièrement personnalisables.')],
+                 'excerpt': 'Bandai Namco a lancé My Hero Ultra Rumble Mobile le 2 décembre 2026 '
+                            'sur iOS et Android : 24 joueurs, huit équipes de trois, tout le '
+                            'roster de héros, jusqu’à 70 tirages gratuits — mais aucun cross-play '
+                            'avec les consoles. Guide complet à l’intérieur.',
+                 'seo_desc': 'My Hero Ultra Rumble Mobile est sorti le 2 décembre 2026 sur iOS et '
+                             'Android avec des batailles de 24 joueurs, 400 tickets de connexion '
+                             'et aucun cross-play console. Détails, conseils et jeux en ligne '
+                             'gratuits.',
+                 'seo_title': 'Guide My Hero Ultra Rumble Mobile : battle royale 24 joueurs, '
+                              'tirages gratuits | Jeux en ligne gratuits',
+                 'title': 'My Hero Ultra Rumble Mobile : le battle royale anime à 24 joueurs '
+                          'débarque sur mobile'},
+          'pt': {'body': [('p',
+                           'My Hero Ultra Rumble Mobile é o battle royale anime gratuito que os '
+                           'fãs de jogos grátis online esperavam levar no bolso. A Bandai Namco '
+                           'lançou a versão para smartphones a 2 de dezembro de 2026 na App Store '
+                           'e no Google Play, trazendo as batalhas em equipa de My Hero Academia — '
+                           'já com mais de 20 milhões de downloads em todo o mundo em consola e '
+                           'PC, segundo a editora — para iPhone e Android. As partidas mantêm o '
+                           'formato famoso: 24 jogadores divididos em oito equipas de três, a '
+                           'lutar com a Individualidade de cada personagem até restar uma só '
+                           'equipa dentro de uma zona de jogo que encolhe. Eis o que foi lançado, '
+                           'quanto valem as generosas recompensas iniciais, porque não há '
+                           'cross-play com consolas e como a versão móvel foi reconstruída para '
+                           'ecrãs táteis.'),
+                          ('h2', 'O que foi exatamente lançado a 2 de dezembro de 2026?'),
+                          ('p',
+                           'A edição móvel é uma aplicação separada, gratuita com compras dentro '
+                           'da app e caixas de saque, publicada pela Bandai Namco Entertainment. O '
+                           'pré-registo tinha aberto a 8 de novembro, por isso o jogo saiu menos '
+                           'de um mês depois, com a sua própria temporada de abertura, Plus Ultra '
+                           'Season 1. As fichas das lojas pedem Android 12 ou superior no Google '
+                           'Play e iOS 18 ou posterior no iPhone, com um download de cerca de 1,8 '
+                           'GB, por isso verifique o espaço livre antes de instalar. A versão '
+                           'inglesa também suporta francês, alemão, italiano, espanhol e japonês, '
+                           'o que a torna um dos grandes lançamentos anime mais acolhedores para '
+                           'jogadores internacionais neste dezembro.'),
+                          ('p',
+                           'Todas as personagens das versões de consola são jogáveis em forma '
+                           'móvel desde o lançamento — mais de 40 heróis e vilões — e os banners '
+                           'iniciais destacam versões exclusivas de telemóvel de Izuku Midoriya '
+                           'com o estilo One For All e Katsuki Bakugo com o estilo Cluster. Esse '
+                           'começo com elenco completo importa: muitos spin-offs móveis lançam com '
+                           'um elenco pequeno e acrescentam o resto aos poucos, enquanto aqui um '
+                           'jogador novo pode construir de imediato uma equipa à volta de rostos '
+                           'familiares e depois aprender que Individualidades funcionam melhor '
+                           'juntas num esquadrão de três.'),
+                          ('h2', 'Como funciona uma partida de 24 jogadores'),
+                          ('p',
+                           'Oito equipas de três aterram num grande cenário. À medida que a '
+                           'partida avança, a zona segura encolhe, empurrando os esquadrões uns '
+                           'contra os outros e transformando o saque tranquilo em lutas nos '
+                           'telhados. Como é um battle royale em equipa e não um todos contra '
+                           'todos a solo, reviver, cobrir e combinar Individualidades importa '
+                           'tanto como a pontaria: um lutador corpo a corpo quer um colega que '
+                           'controle o espaço, e uma Individualidade de apoio pode virar uma luta '
+                           'perdida. Se gosta dessa pressão de uma arena que se fecha, os nossos '
+                           '{game:territory-io-arena|Territory.io Arena} e {game:snake-arena|Snake '
+                           'Arena} oferecem a mesma tensão de último sobrevivente, '
+                           'instantaneamente no navegador.'),
+                          ('p',
+                           'A Bandai Namco reconstruiu os controlos para telemóveis em vez de '
+                           'encolher a interface da consola. As habilidades de Individualidade '
+                           'disparam com um só toque, a posição, o tamanho e a opacidade de cada '
+                           'botão no ecrã podem ser reorganizados, e uma assistência automática '
+                           'corpo a corpo trata dos combos próximos para quem prefere '
+                           'concentrar-se em habilidades e posicionamento. As partidas também são '
+                           'mais curtas do que na consola, o que combina com sessões móveis: uma '
+                           'batalha completa cabe numa pausa, tal como uma partida de '
+                           '{game:monster-survivors|Monster Survivors} ou um duelo rápido em '
+                           '{game:basketball-duel|Basketball Duel}.'),
+                          ('h2',
+                           'Até 70 invocações grátis: as recompensas de lançamento explicadas'),
+                          ('p',
+                           'A campanha inicial foi pensada para dar rapidamente uma equipa '
+                           'utilizável aos jogadores novos. Um bónus de login de 14 dias concede '
+                           'até 400 bilhetes de invocação, e as missões de celebração do '
+                           'lançamento — até 26 de janeiro de 2027 — acrescentam mais 300, num '
+                           'total de 70 invocações, além de uma invocação tutorial e missões de '
+                           'principiante que desbloqueiam personagens como Katsuki Bakugo, Shoto '
+                           'Todoroki e Tsuyu Asui. Para um elenco baseado em gacha, é um começo '
+                           'realmente forte, que recompensa simplesmente aparecer nas primeiras '
+                           'semanas em vez de gastar de imediato.'),
+                          ('p',
+                           'Uma palavra de honestidade sobre o modelo: o jogo é gratuito para '
+                           'descarregar, mas contém caixas de saque e compras dentro da app, '
+                           'listadas nos Estados Unidos desde menos de um dólar até cerca de '
+                           'sessenta dólares por item. Os bilhetes gratuitos tornam as primeiras '
+                           'semanas confortáveis, mas quem quer fatos ou personagens específicos '
+                           'deve fixar um orçamento antecipadamente e tratar as invocações como '
+                           'entretenimento, não como garantia. Os pais também devem verificar a '
+                           'classificação etária e os controlos da loja antes de entregar o jogo a '
+                           'fãs mais novos de My Hero Academia.'),
+                          ('h2', 'Sem cross-play com consolas — e é deliberado'),
+                          ('p',
+                           'A funcionalidade que muitos jogadores pediam falta de propósito: não '
+                           'há cross-play nem progressão cruzada com PlayStation, Xbox, Switch ou '
+                           'PC, e nada do que foi comprado ou ganho na consola é transferido. Os '
+                           'jogadores de Android e iPhone jogam juntos nos mesmos servidores '
+                           'móveis, por isso os amigos podem formar esquadrão entre marcas de '
+                           'telemóvel diferentes. A lógica da Bandai Namco é o equilíbrio — '
+                           'partidas mais curtas, controlos táteis e uma economia nova seriam '
+                           'injustos frente a contas veteranas de consola — e significa que cada '
+                           'jogador móvel começa do zero na mesma primeira temporada.'),
+                          ('p',
+                           'Esse novo começo tem dois lados. Os veteranos de consola perdem as '
+                           'suas coleções, mas os recém-chegados não caem em salas cheias de '
+                           'contas no máximo logo no primeiro dia. Para um battle royale, onde a '
+                           'confiança inicial decide se os jogadores ficam, um campo nivelado é '
+                           'uma troca sensata, e lembra porque os jogos de batalha no navegador '
+                           'continuam populares: todos os que carregam em jogar entram na mesma '
+                           'arena, sem muro de download entre eles e a partida.'),
+                          ('h2',
+                           'Porque este lançamento importa para o jogo móvel em dezembro de 2026'),
+                          ('p',
+                           'Dezembro de 2026 esteve cheio de lançamentos para telemóveis, mas My '
+                           'Hero Ultra Rumble Mobile destaca-se porque não é uma app companheira '
+                           'reduzida. Transporta um formato comprovado de 20 milhões de downloads, '
+                           'um elenco completo, a sua própria temporada e controlos pensados '
+                           'primeiro para o telemóvel, num momento em que as licenças anime estão '
+                           'entre os maiores atrativos de ambas as lojas de aplicações. Também '
+                           'mostra a direção dos grandes battle royale: partidas mais curtas, '
+                           'formatos em equipa que perdoam erros individuais e recompensas de '
+                           'lançamento generosas para construir uma comunidade antes de a primeira '
+                           'temporada terminar.'),
+                          ('p',
+                           'Para quem prefere jogar instantaneamente sem instalar nada, essa mesma '
+                           'emoção de arena em equipa está disponível agora na nossa coleção de '
+                           '{cat:arcade|jogos arcade}, e pode seguir cada grande lançamento na '
+                           'nossa {articles|secção de artigos}. Quer forme esquadrão no telemóvel '
+                           'ou salte para uma arena gratuita no navegador, a mensagem de dezembro '
+                           'é clara: o battle royale já não está preso a uma consola debaixo da '
+                           'televisão — vive onde os jogadores já estão.'),
+                          ('h2', 'Dicas para principiantes nas primeiras partidas Plus Ultra'),
+                          ('p',
+                           'Fique com os seus dois colegas, sobretudo enquanto a zona ainda é '
+                           'grande; um herói sozinho é um KO fácil para um esquadrão completo. '
+                           'Aprenda uma personagem a fundo antes de rodar pelo elenco, organize os '
+                           'botões até os polegares nunca procurarem uma habilidade, e reclame '
+                           'cada dia de login e missão de principiante antes de gastar bilhetes, '
+                           'para as suas 70 invocações grátis caírem nos banners que realmente '
+                           'quer. Por fim, vigie cedo o anel que encolhe — perdem-se mais partidas '
+                           'por causa da zona do que por qualquer Individualidade individual.'),
+                          ('h2', 'Perguntas frequentes'),
+                          ('p',
+                           'Quando saiu My Hero Ultra Rumble Mobile? Foi lançado a 2 de dezembro '
+                           'de 2026 na App Store e no Google Play, publicado pela Bandai Namco '
+                           'Entertainment, depois de o pré-registo abrir a 8 de novembro de 2026.'),
+                          ('p',
+                           'My Hero Ultra Rumble Mobile é gratuito? Sim, é gratuito com compras '
+                           'dentro da app e caixas de saque. Os eventos de lançamento dão até 400 '
+                           'bilhetes de invocação num bónus de login de 14 dias e mais 300 em '
+                           'missões até 26 de janeiro de 2027 — 70 invocações grátis no total.'),
+                          ('p',
+                           'Tem cross-play com consolas ou PC? Não. Não há cross-play nem '
+                           'transferência de conta com PlayStation, Xbox, Switch ou PC, mas os '
+                           'jogadores de Android e iPhone partilham os mesmos servidores móveis e '
+                           'podem formar equipa.'),
+                          ('p',
+                           'Quantos jogadores há numa partida? Cada batalha reúne 24 jogadores em '
+                           'oito equipas de três, a lutar dentro de uma zona segura que encolhe '
+                           'até restar uma equipa. As partidas móveis são mais curtas do que na '
+                           'consola e usam habilidades de Individualidade com toques e botões '
+                           'totalmente personalizáveis.')],
+                 'excerpt': 'A Bandai Namco lançou My Hero Ultra Rumble Mobile a 2 de dezembro de '
+                            '2026 em iOS e Android: 24 jogadores, oito equipas de três, todo o '
+                            'elenco de heróis, até 70 invocações grátis — mas sem cross-play com '
+                            'consolas. Guia completo dentro.',
+                 'seo_desc': 'My Hero Ultra Rumble Mobile saiu a 2 de dezembro de 2026 em iOS e '
+                             'Android com batalhas de 24 jogadores, 400 bilhetes de login e sem '
+                             'cross-play com consolas. Detalhes, dicas e jogos grátis online.',
+                 'seo_title': 'Guia My Hero Ultra Rumble Mobile: battle royale de 24 jogadores e '
+                              'invocações grátis | Jogos grátis online',
+                 'title': 'My Hero Ultra Rumble Mobile: o battle royale anime de 24 jogadores '
+                          'chega aos telemóveis'}},
+ 'inline': 'my-hero-ultra-rumble-mobile-hero-trio-arena-art.webp',
+ 'inline_alt': {'ar': 'رسم أصلي لثلاثة طلاب شبان من أكاديمية أبطال خارقين يقفون ظهرًا لظهر في ساحة '
+                      'مدينة مستقبلية تحت حلقة منطقة آمنة متقلصة متوهجة، مستوحى من معارك الفرق في '
+                      'My Hero Ultra Rumble Mobile',
+                'en': 'Original illustration of three young superhero academy students standing '
+                      'back to back in a futuristic city arena under a glowing shrinking safe-zone '
+                      'ring, inspired by My Hero Ultra Rumble Mobile team battles',
+                'es': 'Ilustración original de tres jóvenes estudiantes de una academia de '
+                      'superhéroes espalda con espalda en una arena urbana futurista bajo un '
+                      'anillo luminoso de zona segura que se reduce, inspirada en las batallas por '
+                      'equipos de My Hero Ultra Rumble Mobile',
+                'fr': 'Illustration originale de trois jeunes élèves d’une académie de super-héros '
+                      'dos à dos dans une arène urbaine futuriste sous un anneau de zone sûre '
+                      'lumineux qui rétrécit, inspirée des batailles en équipe de My Hero Ultra '
+                      'Rumble Mobile',
+                'pt': 'Ilustração original de três jovens alunos de uma academia de super-heróis '
+                      'costas com costas numa arena urbana futurista sob um anel luminoso de zona '
+                      'segura a encolher, inspirada nas batalhas em equipa de My Hero Ultra Rumble '
+                      'Mobile'},
+ 'inline_kind': 'generated',
+ 'related': ['monster-survivors', 'territory-io-arena', 'snake-arena', 'basketball-duel'],
+ 'slug': 'my-hero-ultra-rumble-mobile-december-2026-24-player-battle-royale'},
+{'date': '2026-12-30',
  'hero': 'thrift-off-duo-mode-matching-looks-art.webp',
  'hero_alt': {'ar': 'رسم أصلي لصديقتين تتصافحان بحماس في متجر ملابس مستعملة دافئ بجانب لوحتي أزياء '
                     'متناسقتين بالأخضر المريمي والكريمي والذهبي فيهما فساتين وحقائب وأحذية '
