@@ -17,6 +17,760 @@
 # Arabic copy is Fusha (owner order). No invented statistics or fake news.
 ARTICLES = [
 {'date': '2026-12-30',
+ 'slug': 'genshin-impact-7-3-december-2026-anastasya-danica-free-claymore',
+ 'hero': 'genshin-impact-7-3-anastasya-ice-queen-art.webp',
+ 'hero_kind': 'generated',
+ 'hero_alt': {'en': 'Original illustration of an ice queen archer and her maid companion with a '
+                    'greatsword on a frozen palace balcony above a snowy imperial city under the '
+                    'aurora',
+              'ar': 'رسم أصلي لملكة جليد رامية بالقوس ورفيقتها الخادمة بسيف كبير على شرفة قصر '
+                    'متجمد فوق مدينة إمبراطورية ثلجية تحت الشفق القطبي',
+              'fr': 'Illustration originale d’une reine des glaces archère et de sa servante à '
+                    'l’espadon sur un balcon de palais gelé au-dessus d’une cité impériale '
+                    'enneigée sous les aurores',
+              'es': 'Ilustración original de una reina del hielo arquera y su sirvienta con '
+                    'mandoble en un balcón de palacio helado sobre una ciudad imperial nevada bajo '
+                    'la aurora',
+              'pt': 'Ilustração original de uma rainha do gelo arqueira e da sua serva com espadão '
+                    'numa varanda de palácio gelado sobre uma cidade imperial nevada sob a aurora'},
+ 'inline': 'genshin-impact-7-3-winter-palace-snow-photo.webp',
+ 'inline_kind': 'real',
+ 'inline_alt': {'en': 'Real photograph of a grand mint-green imperial winter palace surrounded by '
+                      'snow-covered trees and grounds under a clear blue sky',
+                'ar': 'صورة حقيقية لقصر شتوي إمبراطوري فخم بلون أخضر فاتح تحيط به أشجار وأراضٍ '
+                      'مغطاة بالثلج تحت سماء زرقاء صافية',
+                'fr': 'Photographie réelle d’un grand palais d’hiver impérial vert menthe entouré '
+                      'd’arbres et de jardins enneigés sous un ciel bleu dégagé',
+                'es': 'Fotografía real de un gran palacio de invierno imperial verde menta rodeado '
+                      'de árboles y jardines nevados bajo un cielo azul despejado',
+                'pt': 'Fotografia real de um grande palácio de inverno imperial verde-menta '
+                      'rodeado por árvores e jardins nevados sob um céu azul limpo'},
+ 'related': ['monster-survivors',
+             'hidden-treasure',
+             'tower-defense-kingdom',
+             'escape-room-mysteries'],
+ 'i18n': {'en': {'title': "Genshin Impact 7.3 'The World She Loves': Anastasya, Danica, Banners, "
+                          'Events and Rewards',
+                 'excerpt': 'Genshin Impact Version 7.3 brings the playable Tsaritsa as Anastasya, '
+                            'head maid Danica, new weapons, Archon Quest acts, artifact sets, '
+                            'bosses and Primogem events.',
+                 'seo_title': 'Genshin Impact 7.3 Guide: Anastasya, Danica, Banners & Events | '
+                              'GoPlayNova',
+                 'seo_desc': "Genshin Impact 7.3 'The World She Loves' launched 16 December 2026. "
+                             'Explore Anastasya and Danica, Phase I banners, weapons, Archon Quest '
+                             'rewards, artifacts, bosses and events.',
+                 'body': [('p',
+                           'Genshin Impact 7.3, titled "The World She Loves", launched on 16 '
+                           'December 2026, and it is built around a moment many players have '
+                           'waited for: the Tsaritsa becomes playable as Anastasya. This is not a '
+                           'quiet filler update. Version 7.3 adds two new 5-star characters, fresh '
+                           'weapons, the next Archon Quest acts, two artifact sets, new bosses and '
+                           'several limited-time events with Primogems attached.'),
+                          ('p',
+                           'Separate what expires soon from what will still be there later. Phase '
+                           'I banners end on 5 January 2027 at 17:59 server time, while some '
+                           'rewards run into late January. Pulling early can leave you short; '
+                           'waiting too long can mean missing a banner. Here is what matters, and '
+                           'when.'),
+                          ('h2', 'Anastasya: The Tsaritsa Finally Becomes Playable'),
+                          ('p',
+                           'Anastasya is a 5-star Cryo bow user, and her arrival as the playable '
+                           'Tsaritsa is the headline of the version. She has both on-field and '
+                           'off-field modes, so she is more flexible than a character who only '
+                           'fits one team slot. On the field she can be the centre of your '
+                           'rotation; off the field she can still contribute while another '
+                           'character takes the spotlight.'),
+                          ('p',
+                           'Version 7.3 also puts the Stellar-Conduct and Stellar Swirl reactions '
+                           'in focus, so Anastasya should not be judged in isolation. Her Cryo '
+                           'element, bow and two modes point toward teams that reward timing and '
+                           'reaction planning. If you enjoy testing rotations and adjusting '
+                           'supports around a new reaction, she is clearly the centrepiece. If you '
+                           'prefer a simpler style, try her carefully before spending, because '
+                           'flexibility usually comes with a learning curve.'),
+                          ('h2', 'Danica: Head Maid, Electro Claymore and Team Support'),
+                          ('p',
+                           'The second new 5-star character is Danica, the head maid, a 5-star '
+                           'Electro claymore user. Her kit lowers Cryo and Electro resistance, and '
+                           'she can provide shields or area-of-effect damage. Pairing her with '
+                           'Anastasya is the obvious idea, since Danica lowers the resistance that '
+                           'matters to a Cryo damage dealer while adding Electro to the team.'),
+                          ('p',
+                           'Danica may be the more practical pull for some accounts. A character '
+                           'who lowers resistance and can shield the team tends to stay useful '
+                           'even when the featured damage dealer changes, and her area-of-effect '
+                           'option helps against grouped enemies. If you need a new centrepiece, '
+                           'Anastasya leads. If your teams feel fragile, or your Cryo and Electro '
+                           'characters need support, Danica deserves serious attention.'),
+                          ('h2', 'Phase I Banners and Weapons: What Ends on 5 January'),
+                          ('p',
+                           'Phase I banners run until 5 January 2027 at 17:59 server time, so the '
+                           'first decision of the version has a firm deadline. The featured 4-star '
+                           'characters are Alyosha, Layla and Sucrose. Never pull only for a '
+                           '4-star without accepting that a 5-star may arrive, but if the featured '
+                           '5-stars already interest you, this lineup makes each wish feel less '
+                           'wasted.'),
+                          ('p',
+                           'The weapon side features Silverdawn, a 5-star bow, and Torrents of '
+                           'Spring, a 5-star claymore, matching the two new characters. Weapons '
+                           'are tempting, but they should usually come after you have secured the '
+                           'character you want to play. Players saving their wishes also get help '
+                           'from the main event: Blazing Lionfang, a free 4-star claymore, gives '
+                           'claymore users a useful starting point without spending Primogems.'),
+                          ('h2', 'Archon Quest Chapter VII and Limited-Time Primogems'),
+                          ('p',
+                           'Story players get Archon Quest Chapter VII Acts VII and VIII. These '
+                           'acts continue the chapter rather than starting a side story, so they '
+                           'are the natural first stop if you care about the Tsaritsa, Danica and '
+                           'the meaning behind the version title. Playing early also helps you '
+                           'understand the new characters in context before deciding how far to '
+                           'invest in them.'),
+                          ('p',
+                           'There is a practical reason to finish promptly: a limited-time reward '
+                           'of 620 Primogems is available until 26 January. That is meaningful for '
+                           'players saving toward a banner, especially combined with event '
+                           'rewards. Do not leave it until the final evening, when a long quest '
+                           'session becomes a stressful rush. Spread the acts across a few '
+                           'sittings and claim the reward while there is still time to plan.'),
+                          ('h2', 'New Artifact Sets and Bosses in Novokitezhgrad'),
+                          ('p',
+                           'Version 7.3 adds two artifact sets, Epochal Advent and Empyrean '
+                           'Sojourn, from the Shadow-Tarnished Scars domain in Novokitezhgrad. New '
+                           'sets always raise a farming question: spend resin immediately, or wait '
+                           'until your team is settled? Farm with a target. Decide which character '
+                           'you are building first, check which set serves that role, and avoid '
+                           'splitting resin across every new option at once.'),
+                          ('p',
+                           'The version also adds a weekly boss, the Matrix of Eternally '
+                           'Transcendent Algorithms, and a world boss, the Chimeric Shellspinner. '
+                           'The weekly boss becomes part of your regular schedule, while the world '
+                           'boss is tied to character growth and repeated farming. Learn each '
+                           'fight before long sessions, bring a team you trust, and treat your '
+                           'first clears as practice.'),
+                          ('h2', 'Events Calendar: Primogems From December Into January'),
+                          ('p',
+                           "The main event, The Wind's Refrain, the Flower's Name, runs from 31 "
+                           'December to 18 January and offers 920 Primogems plus a Crown of '
+                           'Insight, alongside the free 4-star claymore Blazing Lionfang. That '
+                           'makes it the event to prioritise. A Crown of Insight is valuable for '
+                           "players taking a favourite character's talent to the highest level, so "
+                           'start when it opens and clear it in stages.'),
+                          ('p',
+                           'Other events fill the calendar. Stygian Onslaught runs from 23 '
+                           'December to 26 January with 450 Primogems. A Study in Divergence ended '
+                           'on 28 December, so there is no point planning around it now. Strategic '
+                           'Planning runs from 8 to 18 January with 420 Primogems, and Overflowing '
+                           'Favor follows from 18 to 25 January. Maintenance compensation also '
+                           'provided 300 plus 300 Primogems for players at Adventure Rank 5 or '
+                           'above.'),
+                          ('h2', 'How to Plan Your Wishes and Your Play Time'),
+                          ('p',
+                           'A simple plan works best. Decide whether Anastasya, Danica, both or '
+                           'neither fit your account before Phase I ends on 5 January. Finish the '
+                           'Archon Quest acts before 26 January for the 620 Primogems, and clear '
+                           'the main event by 18 January for its 920 Primogems, Crown of Insight '
+                           'and free claymore. Phase II reruns for Nicole and Varka have been '
+                           'reported, but the exact notice is unconfirmed, so do not build a rigid '
+                           'savings plan around unconfirmed details.'),
+                          ('p',
+                           'Between story sessions, short browser breaks can keep gaming fun '
+                           'without another long grind. GoPlayNova collects {cat:arcade|arcade '
+                           'games} and {cat:puzzle|puzzle games} you can open quickly, and for a '
+                           'fast survival challenge, try {game:monster-survivors|Monster '
+                           'Survivors}. Like the best free online games, these are easy to start '
+                           'and easy to pause when event deadlines call you back. Browse more '
+                           '{articles|gaming articles} to follow the next trend.'),
+                          ('h2', 'Frequently Asked Questions About Genshin Impact 7.3'),
+                          ('p',
+                           'When did Genshin Impact 7.3 launch, and what is it called? Version '
+                           '7.3, "The World She Loves", launched on 16 December 2026. It '
+                           'introduces Anastasya, the playable Tsaritsa, as a 5-star Cryo bow '
+                           'user, and Danica, the head maid, as a 5-star Electro claymore user.'),
+                          ('p',
+                           'When do the Phase I banners end, and which 4-stars are featured? Phase '
+                           'I banners run until 5 January 2027 at 17:59 server time. The featured '
+                           '4-star characters are Alyosha, Layla and Sucrose, while the weapons '
+                           'include Silverdawn, a 5-star bow, and Torrents of Spring, a 5-star '
+                           'claymore.'),
+                          ('p',
+                           'How many Primogems can events and quests provide? The main event '
+                           'offers 920 Primogems, the limited-time Archon Quest reward offers 620 '
+                           'until 26 January, Stygian Onslaught offers 450, and Strategic Planning '
+                           'offers 420. Maintenance compensation provided 300 plus 300 Primogems '
+                           'for Adventure Rank 5 and above.'),
+                          ('p',
+                           'Are Nicole and Varka reruns confirmed for Phase II? Reruns for Nicole '
+                           'and Varka have been reported, but the exact notice is unconfirmed. '
+                           'Wait for confirmed details before making final wish plans, especially '
+                           'if you are choosing between pulling in Phase I and saving for Phase '
+                           'II.')]},
+          'ar': {'title': 'تحديث Genshin Impact 7.3 «The World She Loves»: Anastasya وDanica '
+                          'وفعاليات الشتاء',
+                 'excerpt': 'انطلق تحديث Genshin Impact 7.3 في 16 ديسمبر 2026 مع Anastasya وDanica '
+                            'وفعاليات ومكافآت Primogems وزعماء وآثار جديدة. إليك الدليل الكامل '
+                            'للمواعيد والمحتوى.',
+                 'seo_title': 'Genshin Impact 7.3: Anastasya وDanica والفعاليات والمكافآت | '
+                              'GoPlayNova',
+                 'seo_desc': 'دليل تحديث Genshin Impact 7.3 «The World She Loves»: Anastasya '
+                             'وDanica، مواعيد المرحلة الأولى، الفعاليات، Primogems، الأسلحة، '
+                             'الآثار والزعماء الجدد.',
+                 'body': [('p',
+                           'انطلق تحديث Genshin Impact 7.3 بعنوان «The World She Loves» في 16 '
+                           'ديسمبر 2026، ليضع Tsaritsa أخيرا في متناول اللاعبين بوصفها شخصية قابلة '
+                           'للعب باسم Anastasya. ويجمع الإصدار بين شخصيتين جديدتين من فئة خمس '
+                           'نجوم، وفصل جديد من Archon Quest، وفعاليات موسمية تمتد من نهاية ديسمبر '
+                           'إلى أواخر يناير، إضافة إلى أسلحة وآثار وزعماء جدد.'),
+                          ('p',
+                           'إذا كنت تتابع {articles|مقالات الألعاب} بحثا عن آخر التحديثات، فهذا '
+                           'الدليل يرتب لك أهم ما جاء في الإصدار 7.3: من هما Anastasya وDanica، '
+                           'ومتى تنتهي المرحلة الأولى، وما الفعاليات التي تمنح أكبر قدر من '
+                           'Primogems، وما الذي ينبغي إنجازه قبل إغلاق كل نشاط.'),
+                          ('h2', 'Anastasya: Tsaritsa تصبح شخصية قابلة للعب'),
+                          ('p',
+                           'العنوان الأبرز في تحديث 7.3 هو وصول Anastasya، وهي Tsaritsa نفسها، '
+                           'بوصفها شخصية قابلة للعب من فئة خمس نجوم، تستخدم عنصر Cryo وسلاح القوس. '
+                           'ويمثل ظهورها لحظة خاصة للاعبين الذين تابعوا حضور Tsaritsa في القصة '
+                           'طويلا من دون أن يتمكنوا من ضمها إلى فرقهم.'),
+                          ('p',
+                           'إلى جانب Anastasya تصل Danica، رئيسة الخادمات، وهي أيضا شخصية من فئة '
+                           'خمس نجوم، لكنها تستخدم عنصر Electro وسلاح claymore. ويمنح هذا التباين '
+                           'بين Cryo والقوس من جهة، وElectro وclaymore من جهة أخرى، خيارين مختلفين '
+                           'في أسلوب اللعب والبناء. فمن يفضل القتال من مسافة قد يميل إلى '
+                           'Anastasya، بينما قد تجذب Danica من يفضل الحضور المباشر في قلب '
+                           'المعركة.'),
+                          ('h2', 'مواعيد المرحلة الأولى والشخصيات المرافقة'),
+                          ('p',
+                           'تستمر المرحلة الأولى من رايات تحديث 7.3 حتى 5 يناير 2027 في الساعة '
+                           '17:59 بتوقيت الخادم. وهذا الموعد مهم، لأن انتهاء المرحلة يعني انتهاء '
+                           'فرصة الحصول على شخصياتها المميزة ضمن هذه النافذة. لذلك ينبغي للراغبين '
+                           'في Anastasya أو Danica أن يحسموا قرارهم قبل ذلك التاريخ، مع مراعاة ما '
+                           'جمعوه من Primogems وما يخططون له في بقية فعاليات الإصدار.'),
+                          ('p',
+                           'ترافق المرحلة الأولى ثلاث شخصيات من فئة أربع نجوم هي Alyosha وLayla '
+                           'وSucrose. ويمنح هذا التشكيل اللاعبين فرصة إضافية لتعزيز فرقهم أثناء '
+                           'السحب على الشخصيات الرئيسية، سواء أكان الهدف بناء فريق جديد حول '
+                           'Anastasya أو Danica، أم تقوية تشكيلات قائمة.'),
+                          ('h2', 'أسلحة جديدة وسلاح مجاني من الفعالية'),
+                          ('p',
+                           'يرافق التحديث سلاحان جديدان هما Silverdawn وTorrents of Spring، ما '
+                           'يضيف خيارات لمن يريد استكمال بناء الشخصيات الجديدة أو تطوير فرقه '
+                           'الحالية.'),
+                          ('p',
+                           'في المقابل، يمكن الحصول على سلاح Blazing Lionfang مجانا من فعالية «The '
+                           "Wind's Refrain, the Flower's Name» المقامة من 31 ديسمبر إلى 18 يناير، "
+                           'وتمنح أيضا 920 من Primogems وCrown. وهذا يجعلها من أهم أنشطة الإصدار، '
+                           'لأنها تجمع بين سلاح مجاني وكمية كبيرة من عملة السحب ومكافأة إضافية '
+                           'قيمة. فإذا كان وقتك محدودا، ضع هذه الفعالية في مقدمة أولوياتك ولا '
+                           'تؤجلها إلى أيامها الأخيرة.'),
+                          ('h2', 'Archon Quest: الفصل السابع يستمر'),
+                          ('p',
+                           'على صعيد القصة، يقدم التحديث Act VII وAct VIII من Chapter VII في '
+                           'Archon Quest، وتمنح المهمتان معا 620 من Primogems ضمن مهلة تمتد حتى 26 '
+                           'يناير. ويعد هذا المحتوى جزءا أساسيا من تجربة الإصدار، لأنه يواصل تقدم '
+                           'الأحداث وفي الوقت نفسه يكافئ اللاعبين بكمية معتبرة من Primogems. ولأن '
+                           'المكافأة مرتبطة بمهلة، فمن الأفضل عدم تأجيل المهمتين إلى نهاية يناير، '
+                           'بل خصص لهما جلسات منتظمة لتستمتع بالقصة على مهل وتضمن المكافأة في '
+                           'وقتها.'),
+                          ('h2', 'آثار جديدة وزعماء جدد'),
+                          ('p',
+                           'يضيف تحديث 7.3 مجموعتي آثار جديدتين هما Epochal Advent وEmpyrean '
+                           'Sojourn، ويمكن الحصول عليهما من نطاق Shadow-Tarnished Scars في '
+                           'Novokitezhgrad. ويفتح ذلك بابا جديدا لتجربة البناءات واختبار التوافقات '
+                           'مع الشخصيات الحالية والجديدة.'),
+                          ('p',
+                           'أما الزعماء، فيقدم التحديث Matrix of Eternally Transcendent Algorithms '
+                           'بوصفه زعيما أسبوعيا، إضافة إلى Chimeric Shellspinner. ويمنح الزعيم '
+                           'الأسبوعي اللاعبين هدفا متكررا ضمن روتينهم، بينما يضيف Chimeric '
+                           'Shellspinner تحديا آخر إلى المواجهات الجديدة.'),
+                          ('h2', 'جدول الفعاليات ومكافآت Primogems'),
+                          ('p',
+                           'إلى جانب فعالية السلاح المجاني التي تمنح 920 من Primogems، تستمر '
+                           'فعالية Stygian Onslaught من 23 ديسمبر إلى 26 يناير وتمنح 450 من '
+                           'Primogems، وتمنح فعالية Strategic Planning المقامة من 8 إلى 18 يناير '
+                           'مقدار 420 من Primogems، بينما تأتي فعالية Overflowing Favor من 18 إلى '
+                           '25 يناير. وبجمع هذه المواعيد مع مهمتي Archon Quest، يتضح أن جدول '
+                           'الإصدار موزع على مراحل متتابعة حتى أواخر يناير، وأفضل طريقة للاستفادة '
+                           'منه هي ترتيب الأنشطة بحسب تاريخ انتهائها.'),
+                          ('p',
+                           'كما حصل اللاعبون على تعويض قدره 300 و300، أي ما مجموعه 600، للاعبين من '
+                           'Adventure Rank 5 فأعلى. وتمثل هذه المكافأة دفعة إضافية لموارد السحب في '
+                           'بداية الإصدار، وتساعد من يقترب من هدفه في رايات Anastasya وDanica.'),
+                          ('h2', 'ماذا عن المرحلة الثانية؟'),
+                          ('p',
+                           'تشير تقارير متداولة إلى احتمال ظهور Nicole وVarka في المرحلة الثانية '
+                           'من تحديث 7.3، لكن هذه المعلومات ما تزال غير مؤكدة. لذلك ينبغي التعامل '
+                           'معها بوصفها توقعات لا حقائق نهائية، وعدم بناء قرارات إنفاق كبيرة عليها '
+                           'وحدها. فالمعلومة المؤكدة هي محتوى المرحلة الأولى وموعد انتهائها في 5 '
+                           'يناير 2027، أما المرحلة الثانية فتنتظر إعلانا رسميا يحسم أسماءها '
+                           'ومواعيدها.'),
+                          ('p',
+                           'وبينما تنتظر التأكيد الرسمي، يمكنك الاستمتاع بتجارب أخف من دون تحميل '
+                           'أي شيء، مثل تصفح {cat:arcade|ألعاب الأركيد} أو تجربة '
+                           '{game:monster-survivors|Monster Survivors} ضمن ألعاب مجانية أونلاين '
+                           'تصلح لجلسات قصيرة بين فعاليات Genshin Impact الطويلة.'),
+                          ('h2', 'كيف تخطط لأيامك في تحديث 7.3؟'),
+                          ('p',
+                           'ابدأ بتحديد هدفك: هل تريد Anastasya، أم Danica، أم كلتيهما، أم تفضل '
+                           'ادخار مواردك؟ ثم راجع موعد انتهاء المرحلة الأولى، واحسب ما لديك من '
+                           'Primogems وما ستحصل عليه من التعويض والفعاليات القريبة. بعد ذلك ضع '
+                           "فعالية «The Wind's Refrain, the Flower's Name» في جدولك قبل 18 يناير "
+                           'لضمان سلاح Blazing Lionfang ومكافأة 920 من Primogems وCrown.'),
+                          ('p',
+                           'ثم وزع بقية الأنشطة على الأسابيع التالية: Stygian Onslaught قبل 26 '
+                           'يناير، وStrategic Planning بين 8 و18 يناير، وOverflowing Favor بين 18 '
+                           'و25 يناير، ومهمتا Archon Quest قبل 26 يناير. وبين هذه المواعيد، خصص '
+                           'وقتا لنطاق Shadow-Tarnished Scars لتجربة آثار Epochal Advent وEmpyrean '
+                           'Sojourn، وواجه Matrix of Eternally Transcendent Algorithms أسبوعيا '
+                           'وجرّب Chimeric Shellspinner.'),
+                          ('h2', 'الأسئلة الشائعة'),
+                          ('p',
+                           'متى انطلق تحديث Genshin Impact 7.3 ومتى تنتهي مرحلته الأولى؟ انطلق '
+                           'التحديث بعنوان «The World She Loves» في 16 ديسمبر 2026، وتستمر المرحلة '
+                           'الأولى حتى 5 يناير 2027 في الساعة 17:59 بتوقيت الخادم.'),
+                          ('p',
+                           'من هما الشخصيتان الجديدتان في التحديث؟ الأولى Anastasya، وهي Tsaritsa، '
+                           'شخصية خمس نجوم تستخدم Cryo والقوس، والثانية Danica، رئيسة الخادمات، '
+                           'شخصية خمس نجوم تستخدم Electro وclaymore، وترافقهما شخصيات Alyosha '
+                           'وLayla وSucrose من فئة أربع نجوم.'),
+                          ('p',
+                           "ما أهم مكافآت الفعاليات والقصة؟ تمنح فعالية «The Wind's Refrain, the "
+                           "Flower's Name» سلاح Blazing Lionfang مجانا و920 من Primogems وCrown، "
+                           'وتمنح مهمتا Act VII وAct VIII ما مجموعه 620 من Primogems حتى 26 يناير، '
+                           'كما تمنح Stygian Onslaught مقدار 450 وStrategic Planning مقدار 420 من '
+                           'Primogems.'),
+                          ('p',
+                           'هل تأكد ظهور Nicole وVarka في المرحلة الثانية؟ لا، فظهورهما ما يزال في '
+                           'حدود تقارير غير مؤكدة ولا ينبغي اعتباره معلومة نهائية قبل إعلان رسمي، '
+                           'بينما المحتوى المؤكد يشمل أسلحة Silverdawn وTorrents of Spring وآثار '
+                           'Epochal Advent وEmpyrean Sojourn وزعيمي Matrix of Eternally '
+                           'Transcendent Algorithms وChimeric Shellspinner.')]},
+          'fr': {'title': 'Genshin Impact 7.3 « The World She Loves » : Anastasya, Danica et tout '
+                          'ce qu’il faut savoir',
+                 'excerpt': 'La version 7.3 de Genshin Impact, « The World She Loves », est '
+                            'arrivée le 16 décembre 2026 avec Anastasya et Danica en vedettes cinq '
+                            'étoiles, une quête d’Archon, de nouveaux artéfacts, des boss et '
+                            'plusieurs événements riches en primo-gemmes.',
+                 'seo_title': 'Genshin Impact 7.3 : Anastasya, Danica, événements et primo-gemmes',
+                 'seo_desc': 'Genshin Impact 7.3 « The World She Loves » : Anastasya Cryo, Danica '
+                             'Électro, bannières, quête d’Archon, artéfacts, boss et calendrier '
+                             'des événements.',
+                 'body': [('h2', 'Genshin Impact 7.3 est là, et la Tsaritsa entre enfin en scène'),
+                          ('p',
+                           'La version 7.3 de Genshin Impact, intitulée « The World She Loves », '
+                           'est sortie le 16 décembre 2026. Le nom qui attire immédiatement l’œil '
+                           'est celui d’Anastasya, la Tsaritsa elle-même, qui devient enfin un '
+                           'personnage jouable cinq étoiles. C’est le genre de mise à jour qui '
+                           'donne envie de rouvrir le jeu même après une longue pause.'),
+                          ('p',
+                           'Mais la 7.3 ne se résume pas à une seule star : Danica partage '
+                           'l’affiche, et le calendrier est chargé, avec une quête d’Archon, deux '
+                           'ensembles d’artéfacts, un nouveau donjon, des boss et plusieurs '
+                           'événements. Voici tout ce qu’il faut retenir pour organiser vos '
+                           'prochaines semaines sans rien manquer.'),
+                          ('h2', 'Anastasya et Danica : les deux cinq étoiles de la version'),
+                          ('p',
+                           'Anastasya est un personnage cinq étoiles Cryo qui manie l’arc. Le '
+                           'simple fait que la Tsaritsa devienne jouable en fait l’une des sorties '
+                           'les plus attendues du jeu : beaucoup de joueurs voudront la récupérer '
+                           'pour la collection autant que pour le combat, et un arc Cryo ouvre de '
+                           'belles possibilités de contrôle à distance.'),
+                          ('p',
+                           'À ses côtés, Danica est un personnage cinq étoiles Électro qui manie '
+                           'l’épée à deux mains. Le contraste est sympathique : précision glaciale '
+                           'd’un côté, puissance brute au corps à corps de l’autre. Selon votre '
+                           'style de jeu et vos personnages actuels, l’une des deux s’intégrera '
+                           'sans doute plus naturellement dans vos équipes.'),
+                          ('p',
+                           'La phase I des bannières se termine le 5 janvier 2027 à 17 h 59, heure '
+                           'du serveur : c’est avant cette date qu’il faudra décider d’investir '
+                           'vos primo-gemmes. Les quatre étoiles mis en avant sont Alyosha, Layla '
+                           'et Sucrose, un trio intéressant pour compléter une équipe en '
+                           'construction.'),
+                          ('p',
+                           'Côté armes, la version met en avant Silverdawn et Torrents of Spring. '
+                           'Si vos primo-gemmes sont limitées, sécurisez d’abord le personnage que '
+                           'vous voulez vraiment : un cinq étoiles reste parfaitement jouable sans '
+                           'son arme dédiée, et l’arme ne vaut le coup que s’il vous reste des '
+                           'ressources ensuite.'),
+                          ('h2', 'Une arme gratuite et une quête d’Archon généreuse'),
+                          ('p',
+                           'Bonne nouvelle : l’événement du 31 décembre au 18 janvier permet '
+                           'd’obtenir gratuitement l’arme Blazing Lionfang. Il distribue aussi 920 '
+                           'primo-gemmes et une Couronne, ce qui en fait l’un des rendez-vous les '
+                           'plus rentables de la version. Même avec peu de temps pendant les '
+                           'fêtes, essayez de le terminer avant le 18 janvier.'),
+                          ('p',
+                           'L’histoire avance avec la quête d’Archon du chapitre VII, actes VII et '
+                           'VIII. La terminer avant le 26 janvier rapporte 620 primo-gemmes, une '
+                           'belle incitation à ne pas laisser traîner le scénario principal, qui '
+                           'est le cœur narratif de « The World She Loves ».'),
+                          ('p',
+                           'Si votre temps de jeu est limité, priorisez ces deux contenus : ils '
+                           'concentrent une grande partie des primo-gemmes disponibles et leurs '
+                           'dates limites sont claires, ce qui facilite la planification.'),
+                          ('h2', 'Nouveaux artéfacts, donjon et boss à affronter'),
+                          ('p',
+                           'Les amateurs d’optimisation auront de quoi s’occuper avec deux '
+                           'nouveaux ensembles d’artéfacts, Epochal Advent et Empyrean Sojourn, à '
+                           'obtenir dans le donjon Shadow-Tarnished Scars, à Novokitezhgrad. Lisez '
+                           'bien leurs effets et réfléchissez aux personnages concernés avant de '
+                           'dépenser toute votre résine.'),
+                          ('p',
+                           'La version ajoute aussi un boss hebdomadaire au nom impressionnant, '
+                           'Matrix of Eternally Transcendent Algorithms, à intégrer à votre '
+                           'routine hebdomadaire, surtout si vous préparez l’ascension d’un '
+                           'personnage récent.'),
+                          ('p',
+                           'Enfin, le Chimeric Shellspinner complète le bestiaire de la version. '
+                           'Entre le donjon, le boss hebdomadaire et ce nouvel adversaire, la 7.3 '
+                           'donne plusieurs raisons de repartir combattre, et l’occasion de tester '
+                           'Anastasya ou Danica si vous les avez obtenues.'),
+                          ('h2', 'Le calendrier des événements à ne pas manquer'),
+                          ('p',
+                           'Stygian Onslaught se déroule du 23 décembre au 26 janvier et rapporte '
+                           '450 primo-gemmes. Sa longue durée permet de s’y attaquer '
+                           'tranquillement, par exemple lors d’un week-end libre, plutôt que de le '
+                           'rusher dès le premier jour.'),
+                          ('p',
+                           'Strategic Planning prend le relais du 8 au 18 janvier, avec 420 '
+                           'primo-gemmes à la clé, puis Overflowing Favor se tient du 18 au 25 '
+                           'janvier. Enchaîner ces événements dans l’ordre permet de faire le '
+                           'plein de récompenses tout au long du mois.'),
+                          ('p',
+                           'N’oubliez pas la compensation : 300 primo-gemmes plus 300 autres, soit '
+                           '600 au total, pour les comptes de rang d’aventure 5 et plus. Vérifiez '
+                           'votre boîte aux lettres en jeu dès votre prochaine connexion, car ce '
+                           'bonus facile à oublier peut faire la différence sur une bannière.'),
+                          ('h2', 'Phase II : ce qui est rapporté, et ce qui ne l’est pas'),
+                          ('p',
+                           'Pour la phase II, les noms de Nicole et de Varka circulent, mais ils '
+                           'sont rapportés et non confirmés. Ne construisez donc pas tout votre '
+                           'plan de dépenses sur ces rumeurs : tant qu’aucune annonce officielle '
+                           'n’est tombée, garder une réserve de primo-gemmes reste la stratégie la '
+                           'plus sûre.'),
+                          ('p',
+                           'En attendant, seule la phase I a une échéance confirmée, le 5 janvier '
+                           '2027 à 17 h 59 heure du serveur. C’est sur cette date, et sur vos '
+                           'envies réelles entre Anastasya, Danica, Alyosha, Layla et Sucrose, que '
+                           'vos décisions immédiates doivent se baser.'),
+                          ('h2', 'Et entre deux sessions ?'),
+                          ('p',
+                           'Pour les pauses courtes, les jeux en ligne gratuits restent une '
+                           'excellente option : ils se lancent en quelques secondes dans le '
+                           'navigateur, sans téléchargement. Sur GoPlayNova, parcourez nos '
+                           "{cat:arcade|jeux d'arcade} pour une partie rapide, ou relevez le défi "
+                           'de {game:monster-survivors|Monster Survivors} le temps d’une pause '
+                           'café.'),
+                          ('p',
+                           'Et si vous aimez suivre l’actualité du jeu vidéo entre deux mises à '
+                           'jour, nos {articles|articles de jeux} couvrent les grandes sorties et '
+                           'les tendances du moment, sans passer des heures sur les réseaux '
+                           'sociaux.'),
+                          ('h2', 'Questions fréquentes sur Genshin Impact 7.3'),
+                          ('p',
+                           'Quand est sortie la version 7.3 ? « The World She Loves » est sortie '
+                           'le 16 décembre 2026, avec Anastasya, cinq étoiles Cryo à l’arc, et '
+                           'Danica, cinq étoiles Électro à l’épée à deux mains.'),
+                          ('p',
+                           'Jusqu’à quand dure la phase I ? Elle se termine le 5 janvier 2027 à 17 '
+                           'h 59, heure du serveur, avec Alyosha, Layla et Sucrose en quatre '
+                           'étoiles et Silverdawn et Torrents of Spring comme armes mises en '
+                           'avant.'),
+                          ('p',
+                           'Comment obtenir Blazing Lionfang gratuitement ? Via l’événement du 31 '
+                           'décembre au 18 janvier, qui distribue aussi 920 primo-gemmes et une '
+                           'Couronne.'),
+                          ('p',
+                           'Combien de primo-gemmes sont annoncées ? 920 via l’événement de '
+                           'Blazing Lionfang, 620 pour la quête d’Archon du chapitre VII, actes '
+                           'VII et VIII, avant le 26 janvier, 450 avec Stygian Onslaught jusqu’au '
+                           '26 janvier, 420 avec Strategic Planning du 8 au 18 janvier, et 600 de '
+                           'compensation dès le rang d’aventure 5.'),
+                          ('p',
+                           'Où farmer les nouveaux artéfacts ? Epochal Advent et Empyrean Sojourn '
+                           's’obtiennent dans le donjon Shadow-Tarnished Scars, à Novokitezhgrad. '
+                           'La version ajoute aussi le boss hebdomadaire Matrix of Eternally '
+                           'Transcendent Algorithms et le Chimeric Shellspinner.'),
+                          ('p',
+                           'Nicole et Varka sont-ils confirmés pour la phase II ? Non, leurs noms '
+                           'sont rapportés mais non confirmés ; attendez une annonce officielle '
+                           'avant de planifier vos dépenses autour d’eux. Overflowing Favor, lui, '
+                           'se tient du 18 au 25 janvier.')]},
+          'es': {'title': 'Genshin Impact 7.3: Anastasya, la Tsaritsa, llega con Danica y una '
+                          'lluvia de protogemas',
+                 'excerpt': 'La versión 7.3 de Genshin Impact, lanzada el 16 de diciembre de 2026, '
+                            'trae a Anastasya y Danica, una misión de Arconte decisiva, nuevos '
+                            'artefactos, jefes y eventos con cientos de protogemas gratis.',
+                 'seo_title': 'Genshin Impact 7.3: Anastasya, Danica, eventos y protogemas gratis',
+                 'seo_desc': 'Guía de Genshin Impact 7.3: Anastasya Cryo y Danica Electro de 5 '
+                             'estrellas, fechas de la Fase I, armas, misión de Arconte, '
+                             'artefactos, jefes y eventos con protogemas.',
+                 'body': [('p',
+                           'La actualización Genshin Impact 7.3, lanzada el 16 de diciembre de '
+                           '2026, es una de esas versiones que cambian el ritmo del juego durante '
+                           'semanas. No se trata solo de dos personajes nuevos de 5 estrellas: '
+                           'también llegan una misión de Arconte muy esperada, conjuntos de '
+                           'artefactos, jefes, un arma gratuita y un calendario de eventos cargado '
+                           'de protogemas. Si sueles alternar tus sesiones con juegos gratis '
+                           'online rápidos desde el navegador, esta versión merece que le reserves '
+                           'tiempo, porque varias recompensas tienen fecha de caducidad y no '
+                           'volverán cuando el banner cambie.'),
+                          ('h2', 'Anastasya y Danica, las dos estrellas de 5 estrellas de la 7.3'),
+                          ('p',
+                           'La gran protagonista es Anastasya, la Tsaritsa, personaje de 5 '
+                           'estrellas de elemento Cryo que empuña un arco. Que una figura de su '
+                           'peso narrativo se vuelva jugable convierte esta versión en un momento '
+                           'especial para quienes siguen la historia desde hace años. Su llegada '
+                           'también explica el ambiente invernal y solemne que domina la '
+                           'comunicación de la actualización.'),
+                          ('p',
+                           'Junto a ella aparece Danica, también de 5 estrellas, de elemento '
+                           'Electro y usuaria de mandoble.'),
+                          ('p',
+                           'La Fase I de los banners estará disponible hasta el 5 de enero de 2027 '
+                           'a las 17:59, hora del servidor. Ese detalle importa: la hora del '
+                           'servidor no siempre coincide con tu hora local, así que conviene no '
+                           'dejar las tiradas decisivas para el último momento. Los personajes de '
+                           '4 estrellas destacados en esta fase son Alyosha, Layla y Sucrose, una '
+                           'selección útil tanto para cuentas nuevas como para quienes buscan '
+                           'constelaciones concretas sin perseguir necesariamente el 5 estrellas.'),
+                          ('h2', 'Armas destacadas: Silverdawn y Torrents of Spring'),
+                          ('p',
+                           'El apartado de armas de la versión pone el foco en Silverdawn y '
+                           'Torrents of Spring. Como siempre, conviene entrar en el banner de '
+                           'armas solo con un presupuesto claro.'),
+                          ('p',
+                           'La buena noticia es que la 7.3 también ofrece una opción gratuita. El '
+                           'evento de Blazing Lionfang permite conseguir esta arma sin gastar '
+                           'protogemas y estará activo del 31 de diciembre al 18 de enero. Además '
+                           'de la propia arma, el evento reparte 920 protogemas y una Corona, un '
+                           'botín excelente para cerrar el año. Si solo puedes completar un evento '
+                           'estas fiestas, este debería estar entre tus prioridades.'),
+                          ('h2', 'Misión de Arconte: capítulo VII, actos VII y VIII'),
+                          ('p',
+                           'En el terreno narrativo, la actualización continúa la misión de '
+                           'Arconte del capítulo VII con los actos VII y VIII. Completarlos dentro '
+                           'del plazo promocional otorga 620 protogemas, y tienes hasta el 26 de '
+                           'enero para reclamar esa recompensa. Es una cantidad considerable por '
+                           'contenido que, además, probablemente querrás jugar de todos modos si '
+                           'te interesa el rumbo de la historia.'),
+                          ('h2', 'Nuevos artefactos y jefes que farmear'),
+                          ('p',
+                           'La versión añade dos conjuntos de artefactos: Epochal Advent y '
+                           'Empyrean Sojourn. Se consiguen en el dominio Shadow-Tarnished Scars, '
+                           'situado en Novokitezhgrad. Como ocurre con cada dominio nuevo, lo '
+                           'sensato es farmear primero piezas utilizables para los personajes que '
+                           'realmente vas a jugar y no quemar toda tu resina buscando estadísticas '
+                           'perfectas durante la primera semana.'),
+                          ('p',
+                           'También hay novedades en combate. El nuevo jefe semanal es la Matrix '
+                           'of Eternally Transcendent Algorithms, mientras que el Chimeric '
+                           'Shellspinner se suma a los enemigos destacados de la versión. Los '
+                           'jefes semanales tienen un límite natural de recompensas, así que '
+                           'incluir la Matrix en tu rutina semanal desde el principio es la forma '
+                           'más sencilla de no perder materiales que luego echarás en falta al '
+                           'subir talentos.'),
+                          ('h2', 'Calendario de eventos y protogemas de la 7.3'),
+                          ('p',
+                           'El calendario es generoso, pero exige un mínimo de organización. El '
+                           'evento Stygian Onslaught está activo del 23 de diciembre al 26 de '
+                           'enero y ofrece 450 protogemas. Es un plazo amplio, ideal para '
+                           'completarlo en sesiones cortas entre otros contenidos.'),
+                          ('p',
+                           'Ya en enero llega Strategic Planning, disponible del 8 al 18 de enero, '
+                           'con 420 protogemas en juego. Después, Overflowing Favor se celebra del '
+                           '18 al 25 de enero, perfecto para aprovechar mejor tus recursos de '
+                           'farmeo cuando ya tengas claro qué personajes y artefactos quieres '
+                           'reforzar.'),
+                          ('p',
+                           'Sumando solo las cifras confirmadas de los eventos y la misión '
+                           'mencionados —920 de Blazing Lionfang, 620 de la misión de Arconte, 450 '
+                           'de Stygian Onslaught y 420 de Strategic Planning— hablamos de 2.410 '
+                           'protogemas sin contar el resto de actividades habituales del juego. A '
+                           'eso se añade la compensación de la actualización: 300 protogemas por '
+                           'el mantenimiento y otras 300 por la corrección de errores, es decir, '
+                           '600 en total, para cuentas con rango de aventura 5 o superior. Revisa '
+                           'tu correo dentro del juego para no dejarlas sin reclamar.'),
+                          ('p', 'Cómo organizar tu tiempo entre eventos'),
+                          ('p',
+                           'Prioriza lo que caduca antes: la Fase I termina el 5 de enero, Blazing '
+                           'Lionfang y Strategic Planning cierran el 18, y la misión de Arconte y '
+                           'Stygian Onslaught llegan hasta el 26. Entre sesión y sesión, prueba '
+                           'nuestros {cat:arcade|juegos arcade} o una partida rápida a '
+                           '{game:monster-survivors|Monster Survivors}, y volver luego a Teyvat '
+                           'con la resina recargada. En nuestros {articles|artículos de juegos} '
+                           'encontrarás más guías y novedades para seguir el ritmo de la '
+                           'temporada.'),
+                          ('h2', '¿Y la Fase II? Nicole y Varka, todavía sin confirmar'),
+                          ('p',
+                           'Como siempre, la comunidad ya mira hacia la segunda mitad de la '
+                           'versión. Los nombres que suenan para la Fase II son Nicole y Varka, '
+                           'pero es importante subrayarlo: todavía no están confirmados. Hasta que '
+                           'exista un anuncio oficial, trata cualquier fecha, elemento o arma '
+                           'atribuida a esa fase como un rumor y no bases en ello decisiones de '
+                           'gasto irreversibles. Si uno de esos nombres te interesa especialmente, '
+                           'guardar una reserva prudente de protogemas es razonable; vaciar la '
+                           'cuenta por una filtración, no.'),
+                          ('h2', 'Preguntas frecuentes sobre Genshin Impact 7.3'),
+                          ('p', '¿Cuándo salió Genshin Impact 7.3 y hasta cuándo dura la Fase I?'),
+                          ('p',
+                           'La versión 7.3 se lanzó el 16 de diciembre de 2026. La Fase I, con '
+                           'Anastasya y Danica como personajes de 5 estrellas destacados, '
+                           'permanece hasta el 5 de enero de 2027 a las 17:59, hora del servidor.'),
+                          ('p', '¿Qué elementos y armas usan Anastasya y Danica?'),
+                          ('p',
+                           'Anastasya, la Tsaritsa, es Cryo y usa arco, mientras que Danica es '
+                           'Electro y empuña un mandoble. Ambas son de 5 estrellas, y los 4 '
+                           'estrellas destacados de la fase son Alyosha, Layla y Sucrose.'),
+                          ('p', '¿Cuántas protogemas gratis se pueden conseguir en la 7.3?'),
+                          ('p',
+                           'Solo con las recompensas confirmadas citadas en esta guía sumas 2.410 '
+                           'protogemas entre Blazing Lionfang, la misión de Arconte, Stygian '
+                           'Onslaught y Strategic Planning, más 600 de compensación si tu rango de '
+                           'aventura es 5 o superior.'),
+                          ('p', '¿Están confirmados Nicole y Varka para la Fase II?'),
+                          ('p',
+                           'No. Nicole y Varka suenan como posibles protagonistas de la Fase II, '
+                           'pero no hay confirmación oficial, así que conviene esperar al anuncio '
+                           'antes de planificar tiradas en función de esos nombres.')]},
+          'pt': {'title': 'Genshin Impact 7.3: Anastasya, a Tsaritsa, Danica e todas as '
+                          'recompensas da atualização',
+                 'excerpt': 'A versão 7.3 de Genshin Impact chegou a 16 de dezembro de 2026 com '
+                            'Anastasya, a Tsaritsa de 5 estrelas Cryo de arco, Danica de 5 '
+                            'estrelas Electro de espadão, novos eventos e milhares de gemas '
+                            'essenciais. Veja datas, prazos e recompensas.',
+                 'seo_title': 'Genshin Impact 7.3: Anastasya Tsaritsa, Danica, eventos e gemas | '
+                              'Jogos Grátis Online',
+                 'seo_desc': 'Genshin Impact 7.3, lançado a 16 de dezembro de 2026: Anastasya Cryo '
+                             'de arco, Danica Electro de espadão, Blazing Lionfang grátis, 920 '
+                             'gemas essenciais no evento e todos os prazos até janeiro. Para fãs '
+                             'de jogos grátis online.',
+                 'body': [('p',
+                           'A atualização 7.3 de Genshin Impact foi lançada a 16 de dezembro de '
+                           '2026 e muda o calendário de qualquer jogador: duas personagens de 5 '
+                           'estrelas em destaque, uma recompensa gratuita num evento, novos '
+                           'conjuntos de artefatos, um chefe semanal novo e atividades com prazos '
+                           'que se estendem até ao fim de janeiro de 2027. Para quem acompanha '
+                           'jogos grátis online e os grandes lançamentos do momento, esta é a '
+                           'versão que concentra as atenções nas próximas semanas. Neste guia '
+                           'reunimos apenas o que está confirmado: quem são Anastasya e Danica, '
+                           'até quando dura a Fase I, que recompensas estão em jogo e que datas '
+                           'não pode deixar passar.'),
+                          ('h2', 'Anastasya, a Tsaritsa: 5 estrelas Cryo de arco'),
+                          ('p',
+                           'O nome maior da versão 7.3 é Anastasya, apresentada como a Tsaritsa. É '
+                           'uma personagem de 5 estrelas do elemento Cryo e usa arco, uma '
+                           'combinação que desperta curiosidade: o arco permite atacar à distância '
+                           'e aplicar o elemento com precisão, enquanto o título de Tsaritsa lhe '
+                           'dá um peso narrativo que poucos nomes conseguem igualar. Para muitos '
+                           'jogadores, esta é a personagem esperada há muito tempo, e a sua '
+                           'chegada faz da 7.3 uma versão de referência.'),
+                          ('p',
+                           'Ao lado dela surge Danica, também de 5 estrelas, do elemento Electro e '
+                           'utilizadora de espadão: o contraste perfeito, com eletricidade e '
+                           'combate próximo. Antes de gastar as suas gemas essenciais, pense em '
+                           'qual dos dois estilos combina melhor com a sua equipa atual.'),
+                          ('h2', 'Fase I até 5 de janeiro: personagens de 4 estrelas e armas'),
+                          ('p',
+                           'A Fase I da versão 7.3 decorre até 5 de janeiro de 2027, às 17:59, '
+                           'hora do servidor. Anote o prazo: depois dessa hora, a fase muda e as '
+                           'oportunidades associadas a ela deixam de estar disponíveis. Entre as '
+                           'personagens de 4 estrelas em destaque nesta fase estão Alyosha, Layla '
+                           'e Sucrose, três nomes que completam as opções para quem está a montar '
+                           'ou a reforçar a equipa durante as festas de fim de ano.'),
+                          ('p',
+                           'Nas armas, os nomes associados à atualização são Silverdawn e Torrents '
+                           'of Spring. Decida com calma entre personagens e armas: calcule as '
+                           'gemas essenciais que tem e as que ainda pode recolher nos eventos, e '
+                           'só depois avance.'),
+                          ('h2',
+                           'Blazing Lionfang grátis: evento de 31 de dezembro a 18 de janeiro'),
+                          ('p',
+                           'Um dos pontos altos da versão é o evento de 31 de dezembro de 2026 a '
+                           '18 de janeiro de 2027, onde pode obter gratuitamente Blazing Lionfang. '
+                           'O evento distribui ainda 920 gemas essenciais e uma Coroa, o que faz '
+                           'dele, nas recompensas confirmadas, a atividade mais generosa da '
+                           'atualização. Novecentas e vinte gemas essenciais são um contributo '
+                           'sério para qualquer objetivo de invocação, e uma Coroa é sempre um '
+                           'prémio valorizado pelos jogadores.'),
+                          ('p',
+                           'Como o evento atravessa a passagem de ano, comece cedo e distribua o '
+                           'progresso por vários dias, sem deixar tudo para o fim.'),
+                          ('h2', 'Missão de Arconte, capítulo VII: atos VII e VIII'),
+                          ('p',
+                           'A história principal também avança. A Missão de Arconte do capítulo '
+                           'VII, nos atos VII e VIII, oferece 620 gemas essenciais a quem a '
+                           'concluir até 26 de janeiro de 2027. É uma recompensa dupla: o '
+                           'progresso na narrativa num momento em que a Tsaritsa entra em cena e '
+                           'um valor que, somado ao do evento principal, já ultrapassa as 1.500 '
+                           'gemas essenciais. Se quer acompanhar a história sem spoilers, jogue os '
+                           'atos VII e VIII nas primeiras semanas, antes de as conversas da '
+                           'comunidade revelarem os momentos-chave.'),
+                          ('h2', 'Novos artefatos, chefe semanal e Chimeric Shellspinner'),
+                          ('p',
+                           'A versão traz dois novos conjuntos de artefatos, Epochal Advent e '
+                           'Empyrean Sojourn, no domínio Shadow-Tarnished Scars, em '
+                           'Novokitezhgrad: novas combinações para testar antes de investir '
+                           'recursos a sério.'),
+                          ('p',
+                           'Há ainda um novo chefe semanal, Matrix of Eternally Transcendent '
+                           'Algorithms, e entre os nomes novos da atualização está também Chimeric '
+                           'Shellspinner. A 7.3 mexe na história, nos artefatos e nos confrontos: '
+                           'uma atualização completa para diferentes tipos de jogador.'),
+                          ('h2',
+                           'Calendário: Stygian Onslaught, Strategic Planning e Overflowing Favor'),
+                          ('p',
+                           'Além do evento principal, há três atividades com datas marcadas. '
+                           'Stygian Onslaught decorre de 23 de dezembro de 2026 a 26 de janeiro de '
+                           '2027 e oferece 450 gemas essenciais. Strategic Planning acontece de 8 '
+                           'a 18 de janeiro de 2027, com 420 gemas essenciais em jogo. E '
+                           'Overflowing Favor realiza-se de 18 a 25 de janeiro de 2027, fechando o '
+                           'ciclo de atividades da versão.'),
+                          ('p',
+                           'Somando apenas as recompensas confirmadas em gemas essenciais — 920 do '
+                           'evento de Blazing Lionfang, 620 da Missão de Arconte, 450 de Stygian '
+                           'Onslaught e 420 de Strategic Planning — chegamos a 2.410 gemas '
+                           'essenciais para quem cumprir todas as atividades dentro dos prazos. '
+                           'Junta-se ainda a compensação da atualização: 300 mais 300, ou seja, '
+                           '600 no total, para jogadores com rank de aventura 5 ou superior. Mas '
+                           'cada recompensa tem o seu prazo: a Fase I termina a 5 de janeiro às '
+                           '17:59 do servidor, o evento principal a 18 de janeiro e várias '
+                           'atividades só fecham a 25 e 26 de janeiro. Organizar a agenda por '
+                           'ordem de prazos é a forma mais simples de não perder nada.'),
+                          ('h2', 'E a Fase II? Nicole e Varka ainda por confirmar'),
+                          ('p',
+                           'Quanto à Fase II da versão 7.3, os nomes Nicole e Varka surgem '
+                           'associados a essa etapa, mas estão ainda por confirmar. Até haver '
+                           'confirmação oficial, trate essa informação como expectativa e não como '
+                           'certeza: se está a guardar gemas essenciais a pensar na Fase II, '
+                           'faça-o sabendo que os detalhes finais podem mudar. Entretanto, entre '
+                           'sessões, pode relaxar com partidas rápidas nos nossos '
+                           '{cat:arcade|jogos arcade}, experimentar '
+                           '{game:monster-survivors|Monster Survivors} ou acompanhar as novidades '
+                           'nos nossos {articles|artigos de jogos}.'),
+                          ('h2', 'Perguntas frequentes sobre Genshin Impact 7.3'),
+                          ('p',
+                           'Quando foi lançada a versão 7.3? A 16 de dezembro de 2026. Quem são as '
+                           'novas personagens de 5 estrelas? Anastasya, a Tsaritsa, Cryo de arco, '
+                           'e Danica, Electro de espadão. Até quando dura a Fase I? Até 5 de '
+                           'janeiro de 2027, às 17:59, hora do servidor, com Alyosha, Layla e '
+                           'Sucrose entre as personagens de 4 estrelas em destaque.'),
+                          ('p',
+                           'Como consigo Blazing Lionfang grátis? No evento de 31 de dezembro de '
+                           '2026 a 18 de janeiro de 2027, que também oferece 920 gemas essenciais '
+                           'e uma Coroa. Quantas gemas essenciais posso recolher? Nas atividades '
+                           'confirmadas — evento principal, Missão de Arconte do capítulo VII, '
+                           'atos VII e VIII (620, até 26 de janeiro), Stygian Onslaught (450, de '
+                           '23 de dezembro a 26 de janeiro) e Strategic Planning (420, de 8 a 18 '
+                           'de janeiro) — são 2.410, mais a compensação de 300 mais 300 para rank '
+                           'de aventura 5 ou superior.'),
+                          ('p',
+                           'Onde encontro os artefatos Epochal Advent e Empyrean Sojourn? No '
+                           'domínio Shadow-Tarnished Scars, em Novokitezhgrad. Qual é o novo chefe '
+                           'semanal? Matrix of Eternally Transcendent Algorithms. E a Fase II, com '
+                           'Nicole e Varka? Está ainda por confirmar, por isso aguarde o anúncio '
+                           'oficial antes de planear as suas invocações em torno desses nomes.')]}}},
+{'date': '2026-12-30',
  'hero': 'my-hero-ultra-rumble-mobile-tokyo-skyline-photo.webp',
  'hero_alt': {'ar': 'صورة حقيقية لأفق مدينة طوكيو عند الغروب، الخلفية اليابانية التي تستحضرها لعبة '
                     'My Hero Ultra Rumble Mobile',
