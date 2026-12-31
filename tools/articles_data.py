@@ -17,6 +17,791 @@
 # Arabic copy is Fusha (owner order). No invented statistics or fake news.
 ARTICLES = [
 {'date': '2026-12-31',
+ 'slug': 'outer-worlds-2-side-effects-guaranteed-december-2026-elysium-valley',
+ 'hero': 'outer-worlds-2-elysium-valley-desert-spires-photo.webp',
+ 'hero_kind': 'real',
+ 'inline': 'outer-worlds-2-side-effects-guaranteed-valley-art.webp',
+ 'inline_kind': 'generated',
+ 'inline_alt': {'en': 'Original retro science-fiction illustration of space explorers overlooking '
+                      'a hidden valley settlement on an alien planet with giant sprat creatures '
+                      'and a derelict spaceship',
+                'ar': 'رسم أصلي بأسلوب الخيال العلمي القديم لمستكشفين فضائيين يطلون على مستوطنة '
+                      'وادٍ مخفي في كوكب غريب مع مخلوقات عملاقة وسفينة فضائية مهجورة',
+                'fr': 'Illustration originale de science-fiction rétro montrant des explorateurs '
+                      'spatiaux surplombant un village de vallée cachée sur une planète alien avec '
+                      'des créatures géantes et un vaisseau abandonné',
+                'es': 'Ilustración original de ciencia ficción retro con exploradores espaciales '
+                      'sobre un asentamiento en un valle oculto de un planeta alienígena con '
+                      'criaturas gigantes y una nave abandonada',
+                'pt': 'Ilustração original de ficção científica retro com exploradores espaciais '
+                      'sobre um povoado num vale escondido de um planeta alienígena com criaturas '
+                      'gigantes e uma nave abandonada'},
+ 'related': ['monster-survivors',
+             'territory-io-arena',
+             'escape-room-mysteries',
+             'tower-defense-kingdom'],
+ 'i18n': {'en': {'title': 'The Outer Worlds 2: Side Effects Guaranteed DLC Brings Elysium Valley, '
+                          'Level 36 and Giant Sprats',
+                 'excerpt': 'Obsidian launched Side Effects Guaranteed, the first story DLC for '
+                            'The Outer Worlds 2, on 2 December 2026. For $14.99 players get '
+                            'Elysium Valley on Eden, a level cap raised to 36, 15 new perks, five '
+                            'weapons, giant primal sprats and choices that carry into part two in '
+                            'spring 2027.',
+                 'seo_title': 'The Outer Worlds 2 Side Effects Guaranteed DLC Guide | Free Online '
+                              'Games News',
+                 'seo_desc': 'Side Effects Guaranteed DLC for The Outer Worlds 2 is out now: '
+                             'Elysium Valley, level cap 36, new perks, weapons and giant sprats. '
+                             'Full guide plus free online games.',
+                 'body': [('p',
+                           'The Outer Worlds 2 has its first story expansion, and it arrives with '
+                           'a warning label. Side Effects Guaranteed launched on 2 December 2026 '
+                           'for PlayStation 5, Xbox Series X|S and PC, sending players to a '
+                           'brand-new region called Elysium Valley on the planet Eden. Obsidian '
+                           'Entertainment announced the DLC on 10 November 2026, and it is the '
+                           'opening half of a two-part story whose second chapter lands in spring '
+                           '2027 — with your choices in part one carrying straight into part two. '
+                           'Whether you are deep into this sci-fi RPG or simply follow trending '
+                           'games between sessions of free online games, this is one of December’s '
+                           'most interesting releases to unpack.'),
+                          ('h2', 'What is Side Effects Guaranteed?'),
+                          ('p',
+                           'Side Effects Guaranteed is paid downloadable content for The Outer '
+                           'Worlds 2, so the base game is required. It costs $14.99 on its own in '
+                           'the US, and owners of the Premium Edition or the Premium Edition '
+                           'Upgrade receive it at no extra cost — that bundle also covers the '
+                           'second story expansion, plus the digital artbook and soundtrack. A '
+                           'free patch, version 2.1.0, shipped on the same day for every player, '
+                           'so even those who skip the DLC get the latest fixes and improvements.'),
+                          ('p',
+                           'The timing matters. Story DLC arriving well after launch is how modern '
+                           'RPGs stay alive: it gives finished players a reason to return, gives '
+                           'new players a bigger game to buy into, and keeps the community talking '
+                           'between bigger releases. Obsidian is treating The Outer Worlds 2 as an '
+                           'ongoing world rather than a one-and-done product, and Side Effects '
+                           'Guaranteed is the clearest sign of that plan so far.'),
+                          ('h2', 'A distress signal and a medical mystery'),
+                          ('p',
+                           'The story begins when the crew of your ship, the Incognito, picks up a '
+                           'distress signal and boards a derelict vessel. Its crew is still alive, '
+                           'held in suspended animation — frozen to stay that way — because they '
+                           'are infected with something that causes explosive cell death. It is a '
+                           'wonderfully grim Outer Worlds premise: corporate science, a dying '
+                           'crew, and a cure that almost certainly has a catch. The hunt for that '
+                           'cure is what leads you down to Elysium Valley.'),
+                          ('p',
+                           'That setup does a lot of narrative work. A medical mystery gives every '
+                           'faction a motive, every settlement a secret, and every choice a body '
+                           'count attached to it. It also fits the series’ satirical tone, where '
+                           'the line between medicine, marketing and experimentation is always '
+                           'uncomfortably thin. Players who enjoy story-driven RPGs with moral '
+                           'grey areas should feel right at home.'),
+                          ('h2', 'Elysium Valley: a new region on Eden'),
+                          ('p',
+                           'Elysium Valley is the DLC’s headline addition: a new explorable region '
+                           'on Eden, home to a settlement of former Protectorate subjects whose '
+                           'leaders effectively abandoned them. That abandonment is the emotional '
+                           'core of the expansion. These are people who followed the rules of a '
+                           'strict regime, were left behind anyway, and now have to decide what '
+                           'their community becomes. Into that tension steps the Sub Rosa faction, '
+                           'and the conflict between the settlement and Sub Rosa sits at the '
+                           'centre of the new story content.'),
+                          ('p',
+                           'Crucially, Obsidian says players will decide the fate of both the '
+                           'isolated settlement and Sub Rosa — and those decisions will directly '
+                           'affect part two in spring 2027. That promise raises the stakes of '
+                           'every conversation in Elysium Valley. It is not a side quest pack or '
+                           'an arena mode bolted onto the map; it is the first half of one '
+                           'continuous story, and the game will remember what you did.'),
+                          ('h2', 'New enemies: vicious canids and giant primal sprats'),
+                          ('p',
+                           'A new region needs new threats, and Elysium Valley delivers two '
+                           'memorable ones. Vicious canids roam the valley as aggressive pack '
+                           'predators, while primal sprats take one of the series’ most familiar '
+                           'creatures and scale it up to roughly one hundred times its normal '
+                           'size. A sprat the size of a house is exactly the kind of absurd, '
+                           'dangerous idea The Outer Worlds does best — funny for half a second, '
+                           'then genuinely threatening.'),
+                          ('p',
+                           'New enemy types also refresh combat for returning players whose builds '
+                           'were already optimised for the base game. If you enjoy that loop of '
+                           'adapting your loadout to new dangers, our '
+                           '{game:monster-survivors|Monster Survivors} offers the same thrill in '
+                           'bite-size browser sessions, and the wider {cat:arcade|arcade games} '
+                           'collection is full of free online games built around quick reactions '
+                           'and escalating waves.'),
+                          ('h2', 'Level cap 36, 15 new perks and four new flaws'),
+                          ('p',
+                           'Progression gets a meaningful push. The level cap rises from 30 to 36, '
+                           'bringing more skill points and three additional perk slots. Fifteen '
+                           'new perks have been added to fill those slots, so character builds can '
+                           'go deeper or branch in directions the base game did not allow. For '
+                           'players who finished the main story at the old cap, six more levels is '
+                           'a strong reason to dust off a favourite save.'),
+                          ('p',
+                           'True to the expansion’s name, there are side effects. Four new flaws '
+                           'join the game — the optional drawbacks that trade a weakness for extra '
+                           'character points. Obsidian has named two of them so far: Lethally '
+                           'Tolerant and Must Have Been the Wind. Flaws are one of the most '
+                           'distinctive systems in The Outer Worlds, because they let players '
+                           'deliberately build a flawed, funny, very human hero instead of a '
+                           'perfect one, and new options mean new role-playing possibilities.'),
+                          ('h2', 'New weapons, armour, companion outfits and a radio station'),
+                          ('p',
+                           'The loot side is covered too. Side Effects Guaranteed adds five new '
+                           'weapons, new armour, and a new outfit for every companion, so your '
+                           'whole crew can look the part while exploring Elysium Valley. Companion '
+                           'gear is a small detail that fans consistently appreciate, because it '
+                           'makes the team feel like it is growing with the story rather than '
+                           'standing still.'),
+                          ('p',
+                           'There is even a new in-game radio station with twenty songs. In a '
+                           'series where corporate jingles and cheerful propaganda are part of the '
+                           'comedy, a fresh station is more than background music — it is '
+                           'world-building you hear while you travel. Small touches like that are '
+                           'why players keep returning to Obsidian’s worlds long after the '
+                           'credits.'),
+                          ('h2', 'Is Side Effects Guaranteed worth it?'),
+                          ('p',
+                           'For $14.99, the package is easy to evaluate: a new region, a new story '
+                           'arc with consequences for part two, six extra levels, fifteen perks, '
+                           'four flaws, five weapons, new armour and companion outfits, plus a '
+                           'radio station. Premium Edition owners get it included, which makes the '
+                           'decision even simpler. The main question is timing — because part two '
+                           'arrives in spring 2027 and continues from your choices, some players '
+                           'may prefer to play both halves back to back, while others will enjoy '
+                           'living with their decisions for a few months.'),
+                          ('p',
+                           'Either way, December 2026 has been a strong month for RPG fans, and '
+                           'you can follow the rest of the season in our {articles|gaming articles '
+                           'section}. And when you want a break from big downloads and long '
+                           'sessions, free online games on GoPlayNova run instantly in your '
+                           'browser — no installation, no account, just pick a game and play.'),
+                          ('h2', 'Frequently asked questions'),
+                          ('p',
+                           'When did Side Effects Guaranteed come out? It launched on 2 December '
+                           '2026 on PlayStation 5, Xbox Series X|S and PC, the same day as the '
+                           'free 2.1.0 patch.'),
+                          ('p',
+                           'How much does it cost? $14.99 on its own in the US. It is included at '
+                           'no extra cost with the Premium Edition and the Premium Edition '
+                           'Upgrade, and the base game is required.'),
+                          ('p',
+                           'Is this the whole expansion? No. Side Effects Guaranteed is part one '
+                           'of a two-part story. Part two is planned for spring 2027, and Obsidian '
+                           'says your choices in part one will affect it.'),
+                          ('p',
+                           'What is new in the DLC? Elysium Valley on Eden, a level cap raised '
+                           'from 30 to 36, three extra perk slots, fifteen new perks, four new '
+                           'flaws, five new weapons, new armour, an outfit for every companion, a '
+                           'twenty-song radio station, and new enemies including vicious canids '
+                           'and giant primal sprats.')]},
+          'ar': {'title': 'إضافة The Outer Worlds 2 الجديدة Side Effects Guaranteed: قصة جديدة '
+                          'وقرارات تمتد إلى الجزء الثاني',
+                 'excerpt': 'أطلقت إضافة Side Effects Guaranteed للعبة The Outer Worlds 2 في 2 '
+                            'ديسمبر 2026 قصة جديدة في وادي إليسيوم، مع رفع حد المستوى إلى 36 '
+                            'وأسلحة ومزايا ومحطة إذاعية جديدة، وقرارات تنتقل آثارها إلى الجزء '
+                            'الثاني في ربيع 2027.',
+                 'seo_title': 'The Outer Worlds 2: إضافة Side Effects Guaranteed وقصتها وسعرها | '
+                              'GoPlayNova',
+                 'seo_desc': 'كل ما تريد معرفته عن إضافة Side Effects Guaranteed للعبة The Outer '
+                             'Worlds 2: تاريخ الإصدار والسعر ووادي إليسيوم ورفع حد المستوى إلى 36 '
+                             'والأسلحة والمزايا الجديدة، مع ألعاب مجانية أونلاين لجلسات لعب قصيرة.',
+                 'body': [('p',
+                           'عادت لعبة تقمص الأدوار The Outer Worlds 2 إلى الواجهة مع أول إضافة '
+                           'قصصية لها بعنوان Side Effects Guaranteed، وهي إضافة لا تكتفي بتقديم '
+                           'مهمات جانبية قصيرة، بل تفتح فصلا جديدا يمتد أثره إلى ما بعد نهايتها. '
+                           'صدرت الإضافة في 2 ديسمبر 2026 على أجهزة PlayStation 5 وXbox Series X|S '
+                           'والحاسوب، بسعر 14.99 دولارا عند شرائها منفردة، وهي مشمولة أيضا في '
+                           'Premium Edition وفي Premium Upgrade، مع ضرورة امتلاك اللعبة الأساسية '
+                           'للعبها. وإذا كنت من محبي ألعاب تقمص الأدوار الضخمة التي تحتاج إلى '
+                           'جلسات طويلة، فستجد هنا محتوى يستحق العودة، أما في الأيام المزدحمة '
+                           'فيمكنك التنقل بين هذا العالم الواسع وبين ألعاب مجانية أونلاين سريعة لا '
+                           'تحتاج إلى تحميل أو تثبيت.'),
+                          ('p',
+                           'أعلنت شركة Obsidian عن الإضافة في 10 نوفمبر 2026، أي قبل أسابيع قليلة '
+                           'من صدورها، وقدمتها بوصفها الجزء الأول من قصة من جزأين. سيصل الجزء '
+                           'الثاني في ربيع 2027، والأهم أن الخيارات التي يتخذها اللاعب في هذا '
+                           'الجزء الأول ستنتقل آثارها إلى الجزء التالي. هذه النقطة وحدها تغير '
+                           'طريقة التعامل مع الإضافة، لأن القرارات لم تعد مجرد نهايات مؤقتة داخل '
+                           'مهمة منفصلة، بل أصبحت جزءا من مسار أطول قد يعيد تشكيل علاقاتك '
+                           'بالشخصيات والفصائل عندما تعود القصة في العام المقبل.'),
+                          ('h2', 'لماذا تهم إضافة قصصية بعد عام من الإطلاق؟'),
+                          ('p',
+                           'كثير من الألعاب تحصل على تحديثات صغيرة بعد الإطلاق، لكن الإضافة '
+                           'القصصية الكبيرة بعد نحو عام تحمل معنى مختلفا. فهي تمنح اللاعبين '
+                           'القدامى سببا حقيقيا للعودة إلى شخصياتهم وبناءاتهم التي طوروها، وتمنح '
+                           'اللاعبين الجدد نسخة أكثر اكتمالا من التجربة عندما يقررون البدء. كما '
+                           'أنها اختبار لقدرة الاستوديو على توسيع عالمه من دون أن يفقد هويته '
+                           'الساخرة وروحه الخاصة في كتابة الحوارات والخيارات الأخلاقية الملتبسة. '
+                           'وفي حالة Side Effects Guaranteed يبدو أن الهدف ليس مجرد إضافة خريطة '
+                           'جديدة، بل بناء قصة مترابطة على مرحلتين تجعل الانتظار نفسه جزءا من '
+                           'التجربة.'),
+                          ('p',
+                           'من زاوية أخرى، تعكس هذه الخطوة تحولا أوسع في صناعة الألعاب، إذ أصبح '
+                           'عمر اللعبة الواحدة يمتد عبر تحديثات وإضافات متتابعة بدلا من أن ينتهي '
+                           'عند يوم الإطلاق. اللاعب الذي اشترى اللعبة الأساسية يحصل على فرصة '
+                           'لتوسيع مغامرته، واللاعب الذي اختار النسخة المميزة يجد أن استثماره '
+                           'الإضافي ما زال يؤتي ثماره. وبين الجلستين الطويلتين في عالم الخيال '
+                           'العلمي هذا، تظل ألعاب مجانية أونلاين خيارا عمليا لجولة سريعة، ويمكنك '
+                           'مثلا تجربة {game:monster-survivors|لعبة Monster Survivors} عندما لا '
+                           'يتوفر لديك وقت لجلسة قصصية كاملة.'),
+                          ('h2', 'إشارة استغاثة وسفينة مهجورة وعدوى غامضة'),
+                          ('p',
+                           'تبدأ القصة عندما يستجيب طاقم السفينة Incognito لإشارة استغاثة، ليجد '
+                           'نفسه أمام سفينة مهجورة وطاقمها في حالة سبات اصطناعي. لكن الصورة '
+                           'الهادئة تخفي خطرا مرعبا، إذ تبين أن أفراد الطاقم مصابون بشيء ما يسبب '
+                           'موتا انفجاريا للخلايا، وهي فكرة تجمع بين رعب الخيال العلمي والسخرية '
+                           'السوداء التي اشتهرت بها السلسلة. البحث عن علاج لهذه العدوى هو المحرك '
+                           'الأساسي للأحداث، ويدفع اللاعب ورفاقه إلى منطقة جديدة لم تكن مفتوحة من '
+                           'قبل.'),
+                          ('h2', 'وادي إليسيوم: منطقة جديدة على كوكب إيدن'),
+                          ('p',
+                           'يقود البحث عن العلاج إلى وادي إليسيوم Elysium Valley، وهو منطقة جديدة '
+                           'على كوكب إيدن Eden. هناك توجد مستوطنة يسكنها أشخاص كانوا في السابق من '
+                           'رعايا الحماية Protectorate، ثم تخلى عنهم قادتهم وتركوهم يواجهون مصيرهم '
+                           'وحدهم. هذه الخلفية تمنح المكان ثقلا دراميا واضحا، لأن سكانه لا يعيشون '
+                           'فقط في بيئة قاسية، بل يحملون أيضا جرح الخذلان من السلطة التي كانت تدعي '
+                           'حمايتهم. وكل قرار تتخذه بينهم سيقرأ في ضوء هذه التجربة المريرة.'),
+                          ('p',
+                           'يزداد التوتر مع دخول فصيل Sub Rosa في الصراع حول الوادي ومستقبله، '
+                           'ليصبح اللاعب في قلب نزاع لا يملك فيه طرف واحد الحقيقة الكاملة. وبحسب '
+                           'ما أعلن، فإن مصير هذا المكان سيتحدد بقرارات اللاعب نفسه، وهو ما يعزز '
+                           'جوهر ألعاب تقمص الأدوار التي تمنحك حرية تشكيل العالم بدل مشاهدته من '
+                           'بعيد. وإذا أردت متابعة أخبار مشابهة عن الإضافات والاتجاهات الحديثة، '
+                           'يمكنك تصفح {articles|قسم المقالات في GoPlayNova} حيث نرصد أحدث مستجدات '
+                           'عالم الألعاب.'),
+                          ('h2', 'أعداء أخطر: كلاب شرسة وفئران عملاقة'),
+                          ('p',
+                           'لا تقتصر الإضافة على الحوارات والقرارات، فالوادي الجديد مليء بالمخاطر '
+                           'البرية أيضا. سيواجه اللاعب كلابا برية شرسة من نوع canids، إضافة إلى '
+                           'فئران بدائية ضخمة من نوع sprats يصل حجمها إلى نحو مئة ضعف الحجم '
+                           'الطبيعي. مواجهة مخلوقات بهذا الحجم ستفرض على اللاعب إعادة التفكير في '
+                           'أسلحته وقدراته ورفاقه قبل التوغل عميقا في المنطقة.'),
+                          ('h2', 'حد مستوى أعلى ومزايا وعيوب جديدة'),
+                          ('p',
+                           'على صعيد أنظمة اللعب، ترفع الإضافة حد المستوى من 30 إلى 36، وتمنح '
+                           'اللاعب ثلاث خانات إضافية للمزايا perks، مع 15 ميزة جديدة يمكن اختيارها '
+                           'لتطوير أسلوب اللعب. هذا التوسع مهم خصوصا للاعبين الذين وصلوا إلى نهاية '
+                           'اللعبة الأساسية وبلغوا سقف التطور، إذ يفتح أمامهم مجالا جديدا لبناء '
+                           'شخصيات أكثر تخصصا أو لتجربة تركيبات لم تكن ممكنة من قبل. ست مستويات '
+                           'إضافية قد تبدو رقما صغيرا، لكنها في ألعاب تقمص الأدوار تعني قرارات '
+                           'جديدة كثيرة في توزيع النقاط وبناء الشخصية.'),
+                          ('p',
+                           'في المقابل، تضيف الإضافة أربعة عيوب جديدة flaws، وهي سمات سلبية تقبلها '
+                           'الشخصية مقابل مكافآت أو مزايا تعويضية، ومن بينها عيبان عرف اسمهما: '
+                           'Lethally Tolerant وMust Have Been the Wind. فكرة العيوب من أجمل ما '
+                           'يميز السلسلة، لأنها تجعل البناءات غير المثالية أكثر إثارة للاهتمام من '
+                           'الشخصية الكاملة، وتدفع اللاعب إلى قبول نقاط ضعف حقيقية مقابل قوة أكبر '
+                           'في جانب آخر. ومع وصول الجزء الثاني في ربيع 2027، قد تصبح هذه '
+                           'الاختيارات جزءا من هوية شخصيتك التي ترافقك حتى نهاية القصة الممتدة.'),
+                          ('h2', 'أسلحة ودروع وزي لكل رفيق ومحطة إذاعية جديدة'),
+                          ('p',
+                           'تتضمن الإضافة أيضا خمسة أسلحة جديدة ودروعا جديدة، إضافة إلى زي جديد '
+                           'لكل رفيق من رفاقك. الأزياء الجديدة ليست مجرد زينة، بل وسيلة بصرية '
+                           'لتمييز هذه المرحلة من المغامرة عن ما قبلها، ولجعل العودة إلى اللعبة '
+                           'تبدو منعشة حتى في الأماكن المألوفة. أما الأسلحة والدروع الجديدة فتمنح '
+                           'أسبابا عملية لإعادة ترتيب العتاد وتجربة أساليب قتال مختلفة في مواجهة '
+                           'أعداء الوادي.'),
+                          ('p',
+                           'ولاكتمال الأجواء، تضيف الإضافة محطة إذاعية جديدة تضم 20 أغنية، وهو '
+                           'تفصيل صغير في ظاهره لكنه مؤثر في تجربة الاستكشاف الطويلة. الموسيقى في '
+                           'ألعاب الخيال العلمي الساخرة تصنع نصف المزاج، ومحطة جديدة تعني ساعات '
+                           'إضافية من الأجواء التي ترافقك أثناء التنقل بين المستوطنات والبراري. '
+                           'وفي اليوم نفسه الذي صدرت فيه الإضافة، وصل أيضا التحديث المجاني 2.1.0، '
+                           'ليحصل جميع اللاعبين على تحسينات حتى من لم يشتر الإضافة بعد.'),
+                          ('h2', 'هل تستحق الإضافة سعرها؟'),
+                          ('p',
+                           'بسعر 14.99 دولارا منفردة، أو مشمولة في Premium Edition وPremium '
+                           'Upgrade، تبدو الإضافة موجهة بوضوح إلى من أحب اللعبة الأساسية ويريد '
+                           'مزيدا من عالمها وشخصياتها. قيمتها الحقيقية لا تقاس بعدد الساعات فقط، '
+                           'بل بكونها النصف الأول من قصة ستكتمل في ربيع 2027، وبأن قراراتك فيها '
+                           'ستنتقل إلى الجزء الثاني. من يفضل انتظار اكتمال القصة قد يؤجل الشراء '
+                           'حتى صدور الجزأين معا، أما من يستمتع بالترقب والنقاش حول الخيارات '
+                           'والنهايات المحتملة، فسيجد في اللعب المبكر متعة إضافية.'),
+                          ('p',
+                           'في النهاية، تمثل Side Effects Guaranteed مثالا جيدا على كيفية إبقاء '
+                           'لعبة تقمص أدوار حية بعد إطلاقها بوقت طويل: منطقة جديدة، وصراع فصائل، '
+                           'وأعداء لا ينسون، وأنظمة تطور أوسع، ووعد بأن قرارات اليوم ستطاردك غدا. '
+                           'وبينما تنتظر الجزء الثاني أو تستعد لخوض هذا الفصل، يمكنك دائما أخذ '
+                           'استراحة قصيرة مع ألعاب مجانية أونلاين على GoPlayNova، من '
+                           '{cat:arcade|ألعاب الأركيد} إلى {game:monster-survivors|ألعاب البقاء '
+                           'والوحوش}، ثم العودة إلى وادي إليسيوم عندما يحين وقت القرارات الكبيرة.'),
+                          ('h2', 'الأسئلة الشائعة'),
+                          ('p',
+                           'س: متى صدرت إضافة Side Effects Guaranteed وعلى أي منصات؟ ج: صدرت في 2 '
+                           'ديسمبر 2026 على PlayStation 5 وXbox Series X|S والحاسوب، بعد إعلان '
+                           'Obsidian عنها في 10 نوفمبر 2026.'),
+                          ('p',
+                           'س: كم سعر الإضافة وهل تحتاج إلى اللعبة الأساسية؟ ج: سعرها 14.99 دولارا '
+                           'عند شرائها منفردة، وهي مشمولة في Premium Edition وفي Premium Upgrade، '
+                           'وتتطلب امتلاك اللعبة الأساسية للعبها.'),
+                          ('p',
+                           'س: هل هذه الإضافة قصة كاملة أم جزء من قصة أطول؟ ج: هي الجزء الأول من '
+                           'قصة من جزأين، وسيصدر الجزء الثاني في ربيع 2027، وستنتقل خيارات اللاعب '
+                           'في الجزء الأول إلى الجزء التالي.'),
+                          ('p',
+                           'س: ما أبرز المحتوى الجديد في أنظمة اللعب؟ ج: يرتفع حد المستوى من 30 '
+                           'إلى 36، مع ثلاث خانات مزايا إضافية و15 ميزة جديدة وأربعة عيوب جديدة '
+                           'وخمسة أسلحة جديدة ودروع جديدة وزي لكل رفيق ومحطة إذاعية جديدة من 20 '
+                           'أغنية، إضافة إلى التحديث المجاني 2.1.0 الذي صدر في اليوم نفسه.')]},
+          'fr': {'title': "The Outer Worlds 2 : le DLC Side Effects Guaranteed relance l'aventure",
+                 'excerpt': 'Premier DLC narratif de The Outer Worlds 2, Side Effects Guaranteed '
+                            "envoie l'équipage de l'Incognito vers Elysium Valley, avec de "
+                            'nouvelles armes, des perks inédits et des choix qui compteront dans '
+                            'la suite.',
+                 'seo_title': 'The Outer Worlds 2 DLC Side Effects Guaranteed : histoire, prix et '
+                              'nouveautés',
+                 'seo_desc': 'Découvrez Side Effects Guaranteed, le premier DLC de The Outer '
+                             'Worlds 2 : date, prix, Elysium Valley, niveau 36, nouveaux perks, '
+                             'armes et choix vers la partie 2.',
+                 'body': [('p',
+                           'The Outer Worlds 2 accueille enfin sa première grande extension '
+                           "narrative, et pour les amateurs de jeux de rôle, c'est un rendez-vous "
+                           'qui compte. Baptisé Side Effects Guaranteed, ce DLC est disponible '
+                           'depuis le 2 décembre 2026 sur PlayStation 5, Xbox Series X|S et PC. '
+                           "Obsidian l'avait annoncé le 10 novembre 2026, et la promesse est "
+                           "claire : prolonger l'histoire plutôt que simplement ajouter quelques "
+                           'missions secondaires. Entre un vaisseau abandonné, un équipage '
+                           'infecté, une nouvelle région à explorer et des décisions qui auront '
+                           'des conséquences dans la seconde partie, cette extension donne aux '
+                           'joueurs une vraie raison de revenir dans la colonie. Et si vos '
+                           'sessions sont courtes, nos {game:monster-survivors|jeux en ligne '
+                           'gratuits} restent parfaits entre deux longues soirées de RPG.'),
+                          ('h2', 'Un premier DLC narratif, un an après le lancement'),
+                          ('p',
+                           'Side Effects Guaranteed est proposé à 14,99 dollars en achat séparé. '
+                           'Il est également inclus dans la Premium Edition et dans le Premium '
+                           'Upgrade, mais il nécessite le jeu de base pour fonctionner. Ce '
+                           'positionnement est important : Obsidian ne vend pas une simple poignée '
+                           "d'objets cosmétiques, mais le premier chapitre d'une histoire en deux "
+                           'parties. La seconde partie est prévue pour le printemps 2027, et '
+                           'surtout, les choix effectués ici seront repris dans la suite. Pour un '
+                           'RPG fondé sur les décisions, les factions et les conséquences parfois '
+                           'absurdes, cette continuité change la valeur du DLC. On ne joue pas '
+                           'seulement pour terminer une quête isolée ; on prépare aussi ce qui '
+                           'arrivera ensuite. Le patch gratuit 2.1.0 est sorti le même jour.'),
+                          ('h2', 'Un signal de détresse qui tourne mal'),
+                          ('p',
+                           "L'histoire commence lorsque l'équipage du vaisseau Incognito répond à "
+                           'un signal de détresse. Sur place, il découvre un vaisseau à la dérive '
+                           "dont l'équipage est plongé en animation suspendue. Le problème ne "
+                           "vient pas seulement de l'abandon du navire : ces personnes sont "
+                           'infectées par quelque chose qui provoque une mort cellulaire '
+                           'explosive. Le ton est typique de The Outer Worlds, entre '
+                           'science-fiction, satire corporatiste et horreur biologique un peu '
+                           "grotesque. La recherche d'un remède devient alors le moteur du récit."),
+                          ('p',
+                           'Cette quête conduit le joueur vers Elysium Valley, une nouvelle région '
+                           'située sur la planète Eden. On y trouve une colonie fondée par '
+                           "d'anciens sujets du Protectorate, abandonnés par leurs dirigeants. Le "
+                           "décor n'est donc pas qu'un nouvel espace à traverser : il porte une "
+                           'histoire politique et humaine. Ces habitants ont été laissés derrière '
+                           "eux, et l'arrivée du joueur, au milieu d'un conflit impliquant la "
+                           'faction Sub Rosa, peut bouleverser leur avenir. Comme souvent chez '
+                           "Obsidian, la question n'est pas seulement de savoir qui gagnera, mais "
+                           'qui paiera le prix de la victoire.'),
+                          ('h2', "Elysium Valley : décider du destin d'une colonie"),
+                          ('p',
+                           'Le cœur du DLC repose sur ce dilemme. Le joueur doit chercher un '
+                           "remède tout en naviguant entre les intérêts des habitants d'Elysium "
+                           'Valley et ceux de Sub Rosa. Faut-il protéger une communauté '
+                           'abandonnée, négocier avec une faction dangereuse, ou chercher une '
+                           'solution plus pragmatique qui laissera forcément des traces ? Le fait '
+                           'que les choix se poursuivent dans la deuxième partie renforce chaque '
+                           'décision. Une alliance conclue ici, une promesse rompue ou un groupe '
+                           "sacrifié pourraient revenir plus tard, lorsque l'histoire reprendra au "
+                           'printemps 2027.'),
+                          ('h2', 'Niveau 36, nouveaux perks et nouvelles armes'),
+                          ('p',
+                           "Côté gameplay, l'extension ne se contente pas d'ajouter une carte. Le "
+                           'niveau maximum passe de 30 à 36, avec trois emplacements de perks '
+                           'supplémentaires. Quinze nouveaux perks permettent de pousser davantage '
+                           "certaines spécialisations ou de corriger les faiblesses d'un "
+                           'personnage déjà avancé. Quatre nouveaux défauts, les flaws, viennent '
+                           "aussi enrichir le système de risques et récompenses. Deux d'entre eux "
+                           'sont nommés Lethally Tolerant et Must Have Been the Wind, des '
+                           "intitulés qui annoncent déjà le ton décalé de l'univers."),
+                          ('p',
+                           "L'arsenal s'étoffe avec cinq nouvelles armes et une nouvelle armure. "
+                           'Chaque compagnon reçoit également une tenue, un détail qui plaira aux '
+                           'joueurs attachés à leur équipage. Une nouvelle station de radio de '
+                           "vingt chansons complète l'ensemble et renforce l'ambiance pendant "
+                           "l'exploration. Ces ajouts comptent parce qu'ils touchent à plusieurs "
+                           'plaisirs du RPG : optimiser son personnage, tester un équipement '
+                           'différent, personnaliser ses compagnons et simplement profiter du '
+                           'voyage. Un bon DLC ne doit pas seulement raconter une histoire ; il '
+                           'doit aussi renouveler la manière de jouer.'),
+                          ('h2', "Des ennemis à la hauteur d'Eden"),
+                          ('p',
+                           "Elysium Valley n'est pas un havre paisible. Parmi les menaces "
+                           'annoncées figurent des canidés vicieux et des sprats primaux environ '
+                           'cent fois plus grands que la normale. Cette dernière idée résume bien '
+                           "l'humour noir de la série : une créature familière devient soudain un "
+                           'problème colossal. Pour les joueurs de haut niveau, ces rencontres '
+                           "doivent aussi justifier l'augmentation du plafond à 36. Si les combats "
+                           "demandent de repenser son équipement et ses perks, l'extension gagnera "
+                           'en rejouabilité.'),
+                          ('h2', 'Pourquoi ce DLC compte pour les fans de RPG'),
+                          ('p',
+                           'Side Effects Guaranteed arrive à un moment stratégique. Les extensions '
+                           "narratives permettent de prolonger la vie d'un jeu sans attendre une "
+                           "suite complète. Elles donnent aussi aux développeurs l'occasion "
+                           "d'approfondir un thème, une faction ou une région que le jeu principal "
+                           "n'avait fait qu'effleurer. Ici, l'abandon des anciens sujets du "
+                           'Protectorate et le conflit avec Sub Rosa offrent un terrain idéal pour '
+                           'explorer les conséquences du pouvoir et de la négligence.'),
+                          ('p',
+                           "Le prix de 14,99 dollars place l'extension dans une zone raisonnable "
+                           'si la durée et la qualité suivent. Les possesseurs de la Premium '
+                           "Edition ou du Premium Upgrade n'ont rien de plus à payer, ce qui "
+                           'récompense leur investissement initial. Pour les autres, tout dépendra '
+                           "de leur attachement à l'univers et de leur envie de préparer la "
+                           'deuxième partie. Comme les choix sont conservés, attendre la sortie '
+                           "complète peut aussi être une stratégie valable pour vivre l'histoire "
+                           "d'une traite au printemps 2027."),
+                          ('h2', 'Entre deux sessions, place aux jeux en ligne gratuits'),
+                          ('p',
+                           "Un DLC de RPG demande du temps, de l'attention et souvent de longues "
+                           "sessions. Mais tous les joueurs n'ont pas toujours une soirée entière "
+                           "devant eux. C'est là que les jeux en ligne gratuits trouvent leur "
+                           'place : une partie rapide dans le navigateur, sans installation, avant '
+                           "de retourner à Eden. Si vous aimez l'action immédiate, essayez "
+                           '{game:monster-survivors|Monster Survivors} ou parcourez notre '
+                           "sélection {cat:arcade|jeux d'arcade gratuits}. Ces formats courts, "
+                           'comme nos {articles|articles}, complètent les grandes aventures '
+                           'narratives.'),
+                          ('p',
+                           'Au final, Side Effects Guaranteed semble cocher les cases essentielles '
+                           ': une nouvelle région, un mystère médical inquiétant, un conflit de '
+                           'factions, des choix durables et suffisamment de nouveautés de gameplay '
+                           'pour relancer les personnages avancés. Reste à voir si la deuxième '
+                           'partie tiendra toutes les promesses semées ici. En attendant, les fans '
+                           'de The Outer Worlds 2 ont de quoi reprendre les commandes de '
+                           "l'Incognito et découvrir ce qui attend Elysium Valley."),
+                          ('h2', 'FAQ : Side Effects Guaranteed en questions'),
+                          ('p',
+                           'Quand est sorti Side Effects Guaranteed ? Le DLC est disponible depuis '
+                           'le 2 décembre 2026 sur PlayStation 5, Xbox Series X|S et PC. Il avait '
+                           'été annoncé par Obsidian le 10 novembre 2026.'),
+                          ('p',
+                           'Combien coûte le DLC ? Il est vendu 14,99 dollars séparément et il est '
+                           'inclus dans la Premium Edition ainsi que dans le Premium Upgrade. Le '
+                           'jeu de base reste indispensable.'),
+                          ('p',
+                           "Est-ce une histoire complète ? Non, il s'agit de la première partie "
+                           "d'une histoire en deux volets. La seconde partie est prévue pour le "
+                           'printemps 2027, et vos choix seront repris.'),
+                          ('p',
+                           'Quelles sont les principales nouveautés ? Le niveau maximum passe à '
+                           '36, avec trois emplacements de perks supplémentaires, quinze nouveaux '
+                           'perks, quatre nouveaux défauts, cinq armes, une armure, une tenue pour '
+                           'chaque compagnon et une station de radio de vingt chansons.'),
+                          ('p',
+                           "Où se déroule l'extension ? Après un signal de détresse et la "
+                           "découverte d'un équipage infecté, la recherche d'un remède mène à "
+                           "Elysium Valley, sur la planète Eden, au cœur d'un conflit impliquant "
+                           'Sub Rosa.')]},
+          'es': {'title': 'The Outer Worlds 2 recibe «Side Effects Guaranteed»: el primer DLC de '
+                          'historia ya está aquí',
+                 'excerpt': 'El primer DLC de historia de The Outer Worlds 2, «Side Effects '
+                            'Guaranteed», llegó el 2 de diciembre de 2026 a PS5, Xbox Series X|S y '
+                            'PC por 14,99 dólares, con una nueva región, nivel máximo ampliado y '
+                            'decisiones que se trasladarán a la segunda parte en primavera de '
+                            '2027.',
+                 'seo_title': 'The Outer Worlds 2: DLC Side Effects Guaranteed, fecha, precio y '
+                              'novedades | GoPlayNova',
+                 'seo_desc': 'Side Effects Guaranteed, primer DLC de historia de The Outer Worlds '
+                             '2, ya está disponible en PS5, Xbox Series X|S y PC por 14,99 $. '
+                             'Nueva región en Eden, nivel 36, 15 ventajas nuevas y decisiones que '
+                             'continúan en 2027.',
+                 'body': [('p',
+                           'El primer DLC de historia de The Outer Worlds 2 ya es una realidad. '
+                           '«Side Effects Guaranteed» se lanzó el 2 de diciembre de 2026 en '
+                           'PlayStation 5, Xbox Series X|S y PC, con un precio de 14,99 dólares en '
+                           'su edición independiente. Está incluido para quienes tengan la Premium '
+                           'Edition o la Premium Upgrade, y requiere el juego base para poder '
+                           'jugarse. Obsidian lo anunció el 10 de noviembre de 2026, así que entre '
+                           'el anuncio y el lanzamiento pasaron apenas unas semanas. Y si entre '
+                           'partida y partida te apetece algo más directo, nuestros '
+                           '{cat:arcade|juegos arcade} y {game:monster-survivors|Monster '
+                           'Survivors} demuestran que los juegos gratis online son el complemento '
+                           'perfecto para sesiones cortas mientras decides tu próxima aventura '
+                           'espacial.'),
+                          ('p',
+                           'Que un juego reciba un DLC de historia un año después de su '
+                           'lanzamiento no es un detalle menor. En un mercado donde muchos títulos '
+                           'generan ruido unas semanas y luego se desvanecen, que un estudio '
+                           'vuelva con una expansión narrativa completa dice mucho sobre su '
+                           'confianza en la obra y sobre el interés real de los jugadores. Para '
+                           'los aficionados al rol, este contenido prolonga la vida de un '
+                           'universo: nuevas decisiones, nuevas zonas que explorar y motivos para '
+                           'regresar con una partida guardada o empezar de cero jugando de otra '
+                           'manera. Además, no es un episodio aislado, sino la primera parte de '
+                           'una historia en dos entregas.'),
+                          ('h2', 'Una señal de socorro que lo cambia todo'),
+                          ('p',
+                           'La historia arranca con la tripulación de la nave Incognito '
+                           'respondiendo a una señal de socorro. Lo que encuentran no es un '
+                           'rescate rutinario, sino una nave a la deriva cuya tripulación '
+                           'permanece en animación suspendida, infectada con algo que provoca una '
+                           'muerte celular explosiva. Es una premisa tan inquietante como '
+                           'prometedora para un relato de ciencia ficción con el tono de Obsidian. '
+                           'La búsqueda de una cura se convierte en el motor de la aventura, y esa '
+                           'urgencia médica le da a la expansión un ritmo distinto: hay vidas en '
+                           'juego y cada decisión puede tener consecuencias.'),
+                          ('p',
+                           'Esa búsqueda conduce hasta Elysium Valley, una nueva región del '
+                           'planeta Eden. Allí hay un asentamiento de antiguos súbditos del '
+                           'Protectorate abandonados por sus líderes, un punto de partida perfecto '
+                           'para explorar la lealtad, el abandono y la supervivencia cuando las '
+                           'instituciones que prometían protección desaparecen. El conflicto con '
+                           'la facción Sub Rosa añade tensión política y militar, y será el '
+                           'jugador quien decida el destino de ese lugar y de su gente. Esa '
+                           'agencia real, que tus elecciones importen de verdad, es lo que los '
+                           'seguidores de Obsidian más valoran.'),
+                          ('h2', 'Primera parte de dos: tus decisiones continuarán en 2027'),
+                          ('p',
+                           'Uno de los aspectos más interesantes de «Side Effects Guaranteed» es '
+                           'su estructura: es la primera parte de una historia dividida en dos, y '
+                           'la segunda entrega está prevista para la primavera de 2027. Lo más '
+                           'importante es que las decisiones tomadas en esta primera parte se '
+                           'trasladarán a la segunda, de modo que lo que hagas en Elysium Valley '
+                           'tendrá eco meses después. Este diseño convierte el DLC en algo '
+                           'parecido a una temporada de una serie: cada elección pesa más porque '
+                           'sabes que volverá a aparecer en tu camino.'),
+                          ('p',
+                           'Para los jugadores de rol, este enfoque vale mucho: no es solo añadir '
+                           'horas, sino construir una narrativa con memoria. También mantiene viva '
+                           'a la comunidad con teorías y debates, y da motivos para rejugar la '
+                           'primera parte. Mientras esperas, en GoPlayNova encontrarás '
+                           '{articles|más artículos de actualidad} y juegos gratis online para '
+                           'partidas rápidas.'),
+                          ('h2', 'Nuevos enemigos y un valle que explorar'),
+                          ('p',
+                           'Elysium Valley no será un paseo tranquilo. Entre los enemigos '
+                           'confirmados hay cánidos feroces y sprats primigenios de un tamaño '
+                           'aproximadamente cien veces superior al normal. Es el humor negro y la '
+                           'sátira típicos de este universo, llevados al extremo. Enfrentarse a '
+                           'versiones gigantes de fauna familiar obliga a replantear estrategias y '
+                           'aporta una sorpresa que los veteranos agradecerán.'),
+                          ('p',
+                           'El asentamiento promete ser el corazón emocional de la expansión. '
+                           'Decidir el destino de Elysium Valley plantea preguntas incómodas: ¿a '
+                           'quién ayudas cuando todos desconfían? ¿Vale más la seguridad inmediata '
+                           'o la libertad a largo plazo?'),
+                          ('h2', 'Progresión ampliada: nivel 36, ventajas y defectos'),
+                          ('p',
+                           'En lo jugable, el límite de nivel sube del 30 al 36, con tres espacios '
+                           'adicionales de ventajas. Se añaden 15 ventajas nuevas y 4 defectos '
+                           'nuevos, dos de ellos con nombres tan sugerentes como «Lethally '
+                           'Tolerant» y «Must Have Been the Wind». Los defectos son una seña de '
+                           'identidad de Obsidian: aceptar una debilidad a cambio de una ventaja '
+                           'obliga a crear personajes con personalidad, no solo con números '
+                           'óptimos. Con más niveles y opciones, las combinaciones crecen y las '
+                           'partidas experimentadas ganan una segunda vida.'),
+                          ('p',
+                           'El arsenal se renueva con 5 armas nuevas, además de armadura nueva y '
+                           'un atuendo para cada compañero. Ese detalle dice mucho del cuidado '
+                           'puesto en el contenido: los compañeros son el alma de estos juegos, y '
+                           'darles un aspecto nuevo refuerza el vínculo con ellos en una aventura '
+                           'sobre una tripulación y las personas que intenta salvar. Se suma una '
+                           'nueva emisora de radio con 20 canciones, que en los juegos de Obsidian '
+                           'nunca es simple decoración, sino parte de la atmósfera del mundo.'),
+                          ('h2', 'Precio, ediciones y el parche gratuito 2.1.0'),
+                          ('p',
+                           '«Side Effects Guaranteed» cuesta 14,99 dólares como contenido '
+                           'independiente y está incluido en la Premium Edition y la Premium '
+                           'Upgrade, así que quienes apostaron por las ediciones superiores no '
+                           'pagarán de nuevo. Para el resto, el precio está en la franja habitual '
+                           'de las expansiones narrativas, y al ser la primera parte de un arco en '
+                           'dos entregas, la inversión se entiende como el inicio de una historia '
+                           'más larga. Como siempre, sin el juego base no se puede acceder a '
+                           'Elysium Valley.'),
+                          ('p',
+                           'El mismo día llegó también el parche gratuito 2.1.0, que beneficia a '
+                           'todos los jugadores, compren o no la expansión, y da motivos para '
+                           'volver incluso a quienes esperen a la historia completa en 2027.'),
+                          ('h2', 'Por qué importa un DLC de historia un año después'),
+                          ('p',
+                           'En una industria obsesionada con el siguiente gran lanzamiento, que un '
+                           'juego de rol reciba una expansión narrativa un año después es una '
+                           'señal de salud: hay comunidad activa, el estudio cree en su mundo y '
+                           'quienes invirtieron su tiempo reciben contenido nuevo con sustancia. '
+                           'La estructura en dos partes, con decisiones que se trasladan, '
+                           'convierte la espera hasta la primavera de 2027 en parte de la '
+                           'experiencia, no en un vacío.'),
+                          ('p',
+                           'Para los aficionados al rol, el valor está en los detalles: una región '
+                           'nueva con su conflicto, enemigos memorables, más niveles, ventajas, '
+                           'defectos con personalidad, armas nuevas y una emisora que acompañará '
+                           'la exploración. Y para quienes alternan grandes aventuras con sesiones '
+                           'cortas, los juegos gratis online siguen siendo el mejor aliado: prueba '
+                           '{game:monster-survivors|Monster Survivors} para una partida rápida o '
+                           'explora nuestros {cat:arcade|juegos arcade} mientras Elysium Valley te '
+                           'espera en tu consola o PC.'),
+                          ('h2', 'Preguntas frecuentes'),
+                          ('p',
+                           '¿Cuándo salió «Side Effects Guaranteed»? Se lanzó el 2 de diciembre de '
+                           '2026, tras anunciarse el 10 de noviembre de 2026.'),
+                          ('p',
+                           '¿En qué plataformas está disponible? En PlayStation 5, Xbox Series X|S '
+                           'y PC.'),
+                          ('p',
+                           '¿Cuánto cuesta? Cuesta 14,99 dólares como contenido independiente y '
+                           'está incluido en la Premium Edition y la Premium Upgrade. Requiere el '
+                           'juego base.'),
+                          ('p',
+                           '¿Es una historia completa? Es la primera parte de una historia en dos '
+                           'entregas; la segunda llegará en primavera de 2027 y tus decisiones se '
+                           'trasladarán a ella.'),
+                          ('p',
+                           '¿Qué novedades jugables incluye? Nivel máximo 36, tres espacios extra '
+                           'de ventajas, 15 ventajas nuevas, 4 defectos nuevos, 5 armas nuevas, '
+                           'armadura nueva, un atuendo por compañero y una emisora de radio con 20 '
+                           'canciones.'),
+                          ('p',
+                           '¿Dónde transcurre la historia? La búsqueda de una cura lleva a la '
+                           'Incognito hasta Elysium Valley, en el planeta Eden, donde antiguos '
+                           'súbditos del Protectorate se enfrentan al conflicto con Sub Rosa.')]},
+          'pt': {'title': 'The Outer Worlds 2: Side Effects Guaranteed traz nova história, região '
+                          'e escolhas com consequências',
+                 'excerpt': 'O primeiro DLC de história de The Outer Worlds 2 chegou a 2 de '
+                            'dezembro de 2026 com Elysium Valley, nível máximo 36, novas vantagens '
+                            'e uma decisão que continuará na segunda parte.',
+                 'seo_title': 'The Outer Worlds 2 Side Effects Guaranteed DLC: história, preço e '
+                              'novidades',
+                 'seo_desc': 'Side Effects Guaranteed, o primeiro DLC de história de The Outer '
+                             'Worlds 2, traz Elysium Valley, nível 36, 15 vantagens, novas armas e '
+                             'escolhas que passam para a parte 2.',
+                 'body': [('p',
+                           'O DLC de história Side Effects Guaranteed para The Outer Worlds 2 foi '
+                           'lançado a 2 de dezembro de 2026 na PlayStation 5, Xbox Series X|S e '
+                           'PC, dando aos fãs de RPG um motivo forte para regressar ao jogo. '
+                           'Anunciado pela Obsidian a 10 de novembro de 2026, este é o primeiro '
+                           'DLC de história do jogo e custa 14,99 dólares em separado. Também está '
+                           'incluído na Premium Edition e no Premium Upgrade, mas exige sempre o '
+                           'jogo base. Para quem procura jogos grátis online entre sessões longas, '
+                           'esta expansão mostra como uma boa história adicional renova um RPG.'),
+                          ('h2', 'Porque um DLC de história um ano depois ainda importa'),
+                          ('p',
+                           'Lançar conteúdo de história muito depois da estreia é uma aposta na '
+                           'memória dos jogadores. Quem terminou a campanha principal já conhece '
+                           'as personagens, o tom satírico e as regras deste universo, por isso '
+                           'não precisa de reaprender tudo para sentir o impacto de uma nova '
+                           'crise. Quem chegou mais tarde encontra um pacote mais completo. Side '
+                           'Effects Guaranteed não parece um simples conjunto de missões soltas: é '
+                           'a primeira parte de uma história em duas partes, com a segunda '
+                           'prevista para a primavera de 2027. Isso muda a forma de jogar, porque '
+                           'cada decisão importante pode voltar mais tarde com consequências.'),
+                          ('p',
+                           'Essa estrutura em duas partes é talvez o aspeto mais interessante para '
+                           'quem gosta de RPG de escolhas. Em vez de fechar todas as pontas em '
+                           'poucas horas, a Obsidian pede ao jogador que viva com uma decisão '
+                           'inacabada. As escolhas feitas agora serão transportadas para a segunda '
+                           'parte, o que incentiva a pensar antes de agir e a guardar uma gravação '
+                           'antes dos momentos decisivos. Também cria conversa entre jogadores '
+                           'sobre finais e confiança.'),
+                          ('h2',
+                           'Um sinal de socorro, uma nave abandonada e uma infeção explosiva'),
+                          ('p',
+                           'A aventura começa quando a tripulação da nave Incognito responde a um '
+                           'sinal de socorro e encontra uma nave abandonada. A tripulação dessa '
+                           'nave está em animação suspensa e infetada com algo que provoca morte '
+                           'celular explosiva, um ponto de partida perfeito para o humor negro e '
+                           'para a tensão científica da série. A procura por uma cura conduz a '
+                           'Elysium Valley, uma nova região no planeta Eden. O vale é o coração '
+                           'moral da expansão, marcado por abandono e interesses escondidos.'),
+                          ('p',
+                           'Elysium Valley alberga um povoado de antigos súbditos do Protectorate '
+                           'que foram abandonados pelos seus líderes. Essa premissa dá peso humano '
+                           'à missão, porque a cura não é apenas um objeto a recolher; está ligada '
+                           'a pessoas que já foram deixadas para trás uma vez e que têm razões '
+                           'para desconfiar de salvadores. O conflito envolve ainda a fação Sub '
+                           'Rosa, e cabe ao jogador decidir o destino do povoado. Uma solução '
+                           'rápida pode ser a mais cruel; uma justa pode custar recursos ou '
+                           'alianças.'),
+                          ('h2', 'Novos inimigos em Eden: canídeos ferozes e sprats gigantes'),
+                          ('p',
+                           'Explorar Eden não será um passeio tranquilo. Entre os novos inimigos '
+                           'estão canídeos ferozes e sprats primitivos cerca de cem vezes maiores '
+                           'do que o tamanho normal. A ideia de sprats gigantes resume bem o '
+                           'espírito de The Outer Worlds: criaturas familiares transformadas em '
+                           'ameaça absurda, mas perigosa. Estes encontros obrigam a rever armas, '
+                           'vantagens e companheiros. Se gosta de ação rápida entre capítulos '
+                           'longos, pode alternar com {game:monster-survivors|Monster Survivors} '
+                           'ou explorar a categoria {cat:arcade|jogos arcade} em sessões curtas no '
+                           'navegador.'),
+                          ('h2', 'Nível 36, mais vantagens e falhas que mudam a personagem'),
+                          ('p',
+                           'A progressão também cresce. O limite de nível sobe de 30 para 36, com '
+                           'três espaços adicionais para vantagens, 15 novas vantagens e quatro '
+                           'novas falhas. Duas dessas falhas já têm nome conhecido: Lethally '
+                           'Tolerant e Must Have Been the Wind. As falhas são uma das marcas mais '
+                           'divertidas da série, porque transformam fraquezas em escolhas de '
+                           'interpretação com benefícios e riscos. Builds antigas podem completar '
+                           'uma ideia e personagens novas experimentar combinações estranhas.'),
+                          ('p',
+                           'O arsenal recebe cinco novas armas e nova armadura, além de um fato '
+                           'para cada companheiro e uma nova estação de rádio com 20 canções. '
+                           'Juntos, estes extras fazem a expansão sentir-se como um regresso '
+                           'completo. No mesmo dia do lançamento, a atualização gratuita 2.1.0 '
+                           'também chegou, reforçando a sensação de que este é um momento de '
+                           'regresso para toda a comunidade, mesmo para quem ainda não comprou o '
+                           'DLC.'),
+                          ('h2', 'Vale a pena por 14,99 dólares?'),
+                          ('p',
+                           'O valor depende do que procura. Se quer apenas mais níveis, armas e '
+                           'inimigos, Side Effects Guaranteed oferece uma lista generosa: nova '
+                           'região, limite de nível mais alto, vantagens, falhas, equipamento, '
+                           'fatos e rádio. Se quer sobretudo história, o argumento é ainda mais '
+                           'forte, porque Elysium Valley coloca uma comunidade abandonada e a '
+                           'fação Sub Rosa no centro de uma decisão que continuará na segunda '
+                           'parte. Quem já tem a Premium Edition ou o Premium Upgrade não precisa '
+                           'de pagar em separado, pois o DLC está incluído. O jogo base é '
+                           'obrigatório e esta é só a primeira metade do arco.'),
+                          ('p',
+                           'Também é importante gerir expectativas. Como a segunda parte só chega '
+                           'na primavera de 2027, quem detesta histórias incompletas pode preferir '
+                           'esperar e jogar tudo de seguida. Jogar agora permite testar builds e '
+                           'escolher sem saber o futuro. Enquanto espera por novidades, pode ler '
+                           'mais análises na nossa secção de {articles|artigos de jogos} e '
+                           'descobrir jogos grátis online para preencher intervalos sem instalar '
+                           'nada.'),
+                          ('h2', 'Um regresso pensado para fãs de RPG de escolhas'),
+                          ('p',
+                           'Side Effects Guaranteed acerta no essencial ao juntar mistério '
+                           'científico, sátira corporativa e uma comunidade com motivos para não '
+                           'confiar em ninguém. A nave abandonada e a infeção explosiva dão '
+                           'urgência; Elysium Valley dá contexto; Sub Rosa dá conflito; e a '
+                           'decisão sobre o povoado dá ao jogador responsabilidade real. Para fãs '
+                           'de RPG, a pergunta é que tipo de capitão querem ser quando a segunda '
+                           'parte cobrar as consequências.'),
+                          ('p',
+                           'Se ainda está a decidir, comece pelo essencial: confirme a sua edição, '
+                           'atualize o jogo com o patch gratuito 2.1.0 e prepare uma gravação '
+                           'antes de responder ao sinal de socorro da Incognito. Depois explore '
+                           'Eden com calma e ouça o povoado. Para uma pausa leve, os jogos grátis '
+                           'online são a forma mais rápida de jogar no navegador.'),
+                          ('h2', 'Perguntas frequentes'),
+                          ('p',
+                           'Quando foi lançado Side Effects Guaranteed? O DLC foi lançado a 2 de '
+                           'dezembro de 2026 para PlayStation 5, Xbox Series X|S e PC, depois de '
+                           'ser anunciado pela Obsidian a 10 de novembro de 2026.'),
+                          ('p',
+                           'Quanto custa e o que é necessário para jogar? Custa 14,99 dólares em '
+                           'separado, está incluído na Premium Edition e no Premium Upgrade, e '
+                           'exige o jogo base The Outer Worlds 2.'),
+                          ('p',
+                           'As minhas escolhas afetam a segunda parte? Sim. Side Effects '
+                           'Guaranteed é a primeira parte de uma história em duas partes, a '
+                           'segunda está prevista para a primavera de 2027 e as escolhas serão '
+                           'transportadas.'),
+                          ('p',
+                           'Quais são as principais novidades de jogabilidade? O limite de nível '
+                           'sobe de 30 para 36, há três espaços extra para vantagens, 15 novas '
+                           'vantagens, quatro novas falhas, cinco novas armas, nova armadura, um '
+                           'fato para cada companheiro e uma estação de rádio com 20 canções.')]}}},
+{'date': '2026-12-31',
  'hero': 'poki-2026-browser-games-world-art.webp',
  'hero_alt': {'ar': 'رسم أصلي لنافذة متصفح عملاقة متوهجة تعرض عوالم ألعاب جري وتلبيس ورمل وسباق '
                     'وألغاز، مع لاعبين سعداء على الهواتف واللوحات والحواسيب حول أرض متصلة، '
