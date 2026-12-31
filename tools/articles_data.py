@@ -17,6 +17,793 @@
 # Arabic copy is Fusha (owner order). No invented statistics or fake news.
 ARTICLES = [
 {'date': '2026-12-31',
+ 'hero': 'poki-2026-browser-games-world-art.webp',
+ 'hero_alt': {'ar': 'رسم أصلي لنافذة متصفح عملاقة متوهجة تعرض عوالم ألعاب جري وتلبيس ورمل وسباق '
+                    'وألغاز، مع لاعبين سعداء على الهواتف واللوحات والحواسيب حول أرض متصلة، '
+                    'احتفالًا بـPoki في 2026',
+              'en': 'Original illustration of a giant glowing browser window showing runner, '
+                    'dress-up, sandbox, racing and puzzle game worlds, with happy players on '
+                    'phones, tablets and laptops around a connected Earth, celebrating Poki in '
+                    '2026',
+              'es': 'Ilustración original de una enorme ventana de navegador luminosa con mundos '
+                    'de corredores, vestir, sandbox, carreras y puzles, con jugadores felices en '
+                    'teléfonos, tabletas y portátiles alrededor de una Tierra conectada, '
+                    'celebrando Poki en 2026',
+              'fr': 'Illustration originale d’une immense fenêtre de navigateur lumineuse montrant '
+                    'des mondes de course, habillage, bac à sable, course automobile et puzzle, '
+                    'avec des joueurs heureux sur téléphones, tablettes et ordinateurs autour '
+                    'd’une Terre connectée, célébrant Poki en 2026',
+              'pt': 'Ilustração original de uma enorme janela de navegador luminosa com mundos de '
+                    'corredores, vestir, sandbox, corridas e puzzles, com jogadores felizes em '
+                    'telemóveis, tablets e portáteis à volta de uma Terra ligada, a celebrar a '
+                    'Poki em 2026'},
+ 'hero_kind': 'generated',
+ 'i18n': {'ar': {'body': [('p',
+                           'حققت الألعاب المجانية أونلاين عامًا قياسيًا، والآن توجد أرقام تثبت '
+                           'ذلك. فقد نشرت Poki، إحدى أكبر منصات ألعاب المتصفح في العالم، حصيلة عام '
+                           '2026 في 23 ديسمبر 2026، وجاءت الأرقام الرئيسية ضخمة: زار المنصة 670 '
+                           'مليون لاعب خلال العام ولعبوا مجتمعين 12.3 مليار مرة. وفي كل ثانية يضغط '
+                           'اللاعبون زر اللعب في 390 لعبة. ولكل من يحب الألعاب المجانية أونلاين '
+                           'دون تحميل ودون حساب، هذه أوضح إشارة حتى الآن إلى أن اللعب في المتصفح '
+                           'ليس هواية هامشية من الماضي، بل إحدى أكبر طرق اللعب على وجه الأرض، إذ '
+                           'مرّ عبر موقع واحد خلال اثني عشر شهرًا عدد يقارب ضعف سكان الولايات '
+                           'المتحدة.'),
+                          ('h2', '670 مليون لاعب و12.3 مليار مرة لعب، والنمو مستمر'),
+                          ('p',
+                           'النمو الكامن وراء هذه الأرقام لا يقل أهمية عن الأرقام نفسها. فقد أعلنت '
+                           'Poki عن 625 مليون لاعب و11.1 مليار مرة لعب في 2025، ما يعني أن 2026 '
+                           'أضاف نحو 45 مليون لاعب جديد وأكثر من مليار مرة لعب إضافية في عام واحد. '
+                           'إنه نمو ثابت متراكم لصيغة ظن كثيرون أنها ستذبل عندما سيطرت متاجر '
+                           'التطبيقات. لكن العكس هو ما حدث: صارت الهواتف أسرع، وصارت المتصفحات '
+                           'أفضل في الرسوميات والصوت، واكتشف اللاعبون أن لعبة تبدأ في ثوانٍ على أي '
+                           'جهاز تناسب الحياة الحديثة أكثر من تحميل يزن غيغابايتات. وتقول Poki إن '
+                           'اللاعبين يدخلون الألعاب في المنزل وفي الطريق وفي كل مكان بينهما: جلسات '
+                           'قصيرة تتكرر كثيرًا وتجمع في النهاية مليارات المرات.'),
+                          ('p',
+                           'المكتبة التي تقف وراء الأرقام مركّزة على نحو مدهش. إذ تستضيف Poki نحو '
+                           '1,500 لعبة مختارة بعناية من فريقها، لا كومة لا نهائية بلا فرز. ومن '
+                           'بينها تجاوزت 270 لعبة حاجز 10 ملايين مرة لعب، أي قرابة واحدة من كل '
+                           'خمس، وتجاوزت 14 لعبة حاجز 100 مليون مرة. واستحوذت أكبر 10 استوديوهات '
+                           'على 28 بالمئة من مجموع مرات اللعب، ومع ذلك تجاوز 31 استوديو مختلفًا '
+                           'حاجز 100 مليون مرة لعب، ما يدل على أن الجمهور كبير بما يكفي لينجح '
+                           'العمالقة والفرق الصغيرة معًا. وأطلق مبدعون من 93 دولة ألعابًا على '
+                           'المنصة في 2026، من كازاخستان إلى بولندا، في دليل على أن مواهب ألعاب '
+                           'المتصفح عالمية حقًا.'),
+                          ('h2', 'ما الذي لعبه العالم فعلًا في 2026'),
+                          ('p',
+                           'كانت اللعبة الأكثر لعبًا على Poki في 2026 مرة أخرى Subway Surfers من '
+                           'SYBO، لعبة الجري اللانهائي التي ترفض التباطؤ. لكن أعمق تفاعل كان من '
+                           'نصيب MineFun.io، لعبة الرمل الجماعية من تطوير Vectaria في كازاخستان: '
+                           'إذ سجّل اللاعبون فيها وقت لعب يعادل 1.8 مرة وقت اللعبة التالية، وهم '
+                           'يبنون البيوت ويدافعون عن الأسرّة. وهذا الاقتران يروي قصة الويب الحديث '
+                           'كاملة: جولات أركيد سريعة خفيفة من جهة، وعوالم جماعية إبداعية اجتماعية '
+                           'من جهة أخرى، وكلاهما يعمل داخل تبويب متصفح. وتختلف الأذواق إقليميًا '
+                           'أيضًا: فقد كانت اللعبة الأولى في الولايات المتحدة هي Vortella’s Dress '
+                           'Up من Devortel، العنوان الأمريكي الوحيد في قائمة البلاد الخمسة '
+                           'الأوائل، في تذكير بأن ألعاب التلبيس والتنسيق قوة هادئة عظمى في اللعب '
+                           'المجاني أونلاين.'),
+                          ('p',
+                           'يمكنك تذوّق كل هذه الأنواع الرابحة هنا مباشرة. فإذا كان الجري '
+                           'اللانهائي هو ما تحب، تأخذك {game:subway-sprint|Subway Sprint} في سباق '
+                           'عبر مدينة نيون تتفادى فيه القطارات وتجمع العملات. وللتنسيق الإبداعي '
+                           'تتيح لك {game:fashion-studio|Fashion Studio} بناء الإطلالات والسير على '
+                           'منصة العرض. ولمعارك الأراضي بطاقة اللعب الجماعي الفوري تحوّل '
+                           '{game:territory-io-arena|Territory.io Arena} خطًا بسيطًا إلى مبارزة '
+                           'لانتزاع الأرض، وتغطي {game:hill-climb-nova|Hill Climb Nova} رغبة '
+                           'القيادة الفيزيائية بالوقود والشقلبات وأربع مراحل. كلها ألعاب مجانية '
+                           'أونلاين ضمن أكثر من 120 لعبة على GoPlayNova، تعمل فورًا على الهاتف '
+                           'واللوحة والحاسوب.'),
+                          ('h3', 'ألعاب جديدة وانطلاقات سريعة: الويب منصة إطلاق'),
+                          ('p',
+                           'لعل أجمل ما في الحصيلة هو سرعة انفجار الأفكار الجديدة. فقد أطلق '
+                           'استوديو Blasters المستقل من هولندا أول ثلاث ألعاب له على Poki في 2026؛ '
+                           'وظهرت لعبته الأنجح Slime Keyboard Escape في أغسطس بفكرة سباق فوق '
+                           'مفاتيح لوحة مفاتيح عملاقة مع تفادي الوحوش اللزجة، وحققت ألعاب '
+                           'الاستوديو 4.4 مليون ساعة لعب في أول 30 يومًا فقط. وأُطلقت Fashion '
+                           'Legends من استوديو Jungle Tavern البولندي في فبراير وصعدت إلى قائمة '
+                           'العشرين الأوائل عالميًا في عامها الأول. وصارت Slice Master، لعبة قلب '
+                           'السكين بلمسة واحدة الموجودة على المنصة منذ ديسمبر 2025، رابع أكثر لعبة '
+                           'لعبًا في الولايات المتحدة في 2026. ففي الويب المفتوح لا توجد حرب على '
+                           'مساحة الرفوف ولا طابور موافقات يمتد شهورًا: الفكرة الجيدة قد تلتقي '
+                           'ملايين اللاعبين في أسابيع، مهما كان نوعها.'),
+                          ('h2', 'مفضلات قديمة لم تغادر أبدًا'),
+                          ('p',
+                           'الولاء طويل الأمد هو السمة الأخرى لألعاب المتصفح. فقد انضمت Stickman '
+                           'Hook من Madbox إلى Poki في ديسمبر 2018، وبعد ثماني سنوات ما تزال ضمن '
+                           'العشرين الأوائل. وحققت Sword Masters، التي أُطلقت في فبراير 2024 من '
+                           'emolingo games في تركيا، أعلى معدل عودة للعب على المنصة في 2026، إذ '
+                           'عاد إليها اللاعبون بمعدل 1.7 مرة أكثر من أي لعبة أخرى. ويروي المطوّر '
+                           'المستقل Fancade القصة نفسها من جهة المبدع: فمنذ وصوله في يوليو 2022 '
+                           'بلعبة القيادة الفيزيائية الناجحة Drive Mad، نما إلى 17 لعبة على Poki '
+                           'وتجاوزت كل واحدة منها مليون مرة لعب، وأنهت Drive Mad نفسها عام 2026 '
+                           'خامس أكثر لعبة لعبًا في الولايات المتحدة. وتبقي التحديثات الجديدة هذه '
+                           'الكلاسيكيات مزدهرة بجانب الإصدارات الجديدة، وهذا بالضبط ما يجب أن تكون '
+                           'عليه مكتبة ألعاب سليمة.'),
+                          ('h2', 'ماذا تعني حصيلة Poki في 2026 للاعبين في 2027'),
+                          ('p',
+                           'تبرز ثلاثة دروس لعام 2027. أولًا، اللعب الفوري ينتصر: فعندما تبدأ 390 '
+                           'لعبة كل ثانية على منصة واحدة، تبدو احتكاكات التحميل والتثبيت والحسابات '
+                           'قديمة أكثر فأكثر. ثانيًا، التنوع ينتصر: فقد وجدت ألعاب الجري والرمل '
+                           'والتلبيس والتقطيع والأزياء والقيادة الفيزيائية كلها جماهير ضخمة في '
+                           'العام نفسه، فلا يملك نوع واحد المتصفح. ثالثًا، المبدعون في كل مكان '
+                           'ينتصرون: فإطلاق ألعاب من 93 دولة يعني أن النجاح الكبير التالي قد يأتي '
+                           'من أي مكان، وأن الفرق الصغيرة قادرة على بلوغ جماهير كانت تتطلب ناشر '
+                           'منصات منزلية. وتوقّع مزيدًا من اللعب الجماعي في المتصفح، ومزيدًا من '
+                           'التحديثات الحية للمفضلات المثبتة، ومزيدًا من التجارب الخطرة على متاجر '
+                           'التطبيقات لكنها مثالية لرابط يمكن مشاركته.'),
+                          ('p',
+                           'والخلاصة العملية للاعبين بسيطة: مشهد الألعاب المجانية أونلاين لم يكن '
+                           'أقوى مما هو عليه الآن، ولا تحتاج إلى دفع أو تثبيت أي شيء للانضمام '
+                           'إليه. ابدأ بجولة دقيقتين في {game:subway-sprint|Subway Sprint}، أو '
+                           'نسّق إطلالة في {game:fashion-studio|Fashion Studio}، أو انتزع أرضًا في '
+                           '{game:territory-io-arena|Territory.io Arena}، أو تصفّح {cat:arcade|قسم '
+                           'الأركيد} وقسم {articles|المقالات} لدينا لآخر الترندات. فمع 670 مليون '
+                           'شخص يلعبون بهذه الطريقة أصلًا في 2026، ستكون في صحبة ممتازة في 2027.'),
+                          ('h2', 'أسئلة شائعة عن Poki في 2026'),
+                          ('p',
+                           'كم شخصًا لعب على Poki في 2026؟ أعلنت Poki عن 670 مليون لاعب و12.3 '
+                           'مليار مرة لعب في حصيلة عام 2026 المنشورة في 23 ديسمبر 2026، ارتفاعًا '
+                           'من 625 مليون لاعب و11.1 مليار مرة لعب في 2025، مع بدء 390 لعبة كل '
+                           'ثانية.'),
+                          ('p',
+                           'ما اللعبة الأكثر لعبًا على Poki في 2026؟ كانت Subway Surfers من SYBO '
+                           'الأكثر لعبًا إجمالًا، بينما حققت MineFun.io أعمق تفاعل بوقت لعب يعادل '
+                           '1.8 مرة وقت اللعبة التالية. وفي الولايات المتحدة كانت Vortella’s Dress '
+                           'Up هي اللعبة الأولى.'),
+                          ('p',
+                           'كم لعبة لدى Poki؟ نحو 1,500 لعبة مختارة بعناية. وفي 2026 تجاوزت 270 '
+                           'منها 10 ملايين مرة لعب وتجاوزت 14 منها 100 مليون مرة، وأطلق مبدعون من '
+                           '93 دولة ألعابًا على المنصة خلال العام.'),
+                          ('p',
+                           'لماذا تحظى ألعاب المتصفح المجانية أونلاين بهذه الشعبية؟ لأنها تبدأ في '
+                           'ثوانٍ على أي جهاز دون تحميل أو حساب أو دفع، وتناسب الجلسات القصيرة في '
+                           'المنزل أو الطريق، وتغطي كل الأنواع من الجري والتلبيس إلى عوالم الرمل '
+                           'الجماعية. ولهذا تواصل منصات مثل Poki، وبوابات الألعاب المجانية أونلاين '
+                           'مثل GoPlayNova، النمو عامًا بعد عام.')],
+                 'excerpt': 'نشرت Poki حصيلة عام 2026 في 23 ديسمبر: 670 مليون لاعب، و12.3 مليار '
+                            'مرة لعب، و390 لعبة تبدأ كل ثانية، ومبدعون من 93 دولة. إليك ما تقوله '
+                            'الأرقام عن الألعاب المجانية أونلاين قبل دخول 2027.',
+                 'seo_desc': 'أعلنت Poki عن 670 مليون لاعب و12.3 مليار مرة لعب في 2026، مع بدء 390 '
+                             'لعبة كل ثانية. ما تكشفه حصيلة العام عن ألعاب المتصفح المجانية '
+                             'أونلاين وأقوى الأنواع والمبدعين المستقلين.',
+                 'seo_title': 'Poki في 2026: 670 مليون لاعب و12.3 مليار مرة لعب | أخبار الألعاب '
+                              'المجانية أونلاين',
+                 'title': 'Poki في 2026: 670 مليون لاعب و12.3 مليار مرة لعب تثبت أن الألعاب '
+                          'المجانية أونلاين تسيطر على الويب'},
+          'en': {'body': [('p',
+                           'Free online games had a record year, and now there is a number to '
+                           'prove it. Poki, one of the biggest browser games platforms in the '
+                           'world, published its 2026 year in review on 23 December 2026, and the '
+                           'headline figures are enormous: 670 million players came to the '
+                           'platform during the year and between them played 12.3 billion times. '
+                           'Every second, players hit play on 390 games. For anyone who loves free '
+                           'online games with no download and no account, this is the clearest '
+                           'sign yet that playing in the browser is not a nostalgic niche — it is '
+                           'one of the largest ways people play games on Earth, almost twice the '
+                           'population of the United States passing through a single website in '
+                           'twelve months.'),
+                          ('h2', '670 million players, 12.3 billion plays — and still growing'),
+                          ('p',
+                           'The growth behind those totals matters as much as the totals '
+                           'themselves. Poki reported 625 million players and 11.1 billion plays '
+                           'in 2025, so 2026 added roughly 45 million more players and more than a '
+                           'billion extra plays in a single year. That is steady, compounding '
+                           'growth for a format many people once assumed would fade when app '
+                           'stores took over. Instead, the opposite happened: phones got faster, '
+                           'browsers got better at graphics and sound, and players discovered that '
+                           'a game that starts in seconds, on any device, fits modern life better '
+                           'than a multi-gigabyte download. Poki says players jump into games at '
+                           'home, on the commute and everywhere in between — short sessions, '
+                           'repeated often, adding up to billions.'),
+                          ('p',
+                           'The catalogue behind the numbers is surprisingly focused. Poki hosts '
+                           'about 1,500 games, each hand-picked by its team, rather than an '
+                           'endless unfiltered pile. Of those, 270 passed the 10 million play '
+                           'milestone — nearly one in five — and 14 surpassed 100 million plays. '
+                           'The 10 largest studios accounted for 28 percent of all plays, yet 31 '
+                           'different studios crossed 100 million total plays, which shows the '
+                           'audience is big enough for both giants and small teams to win. '
+                           'Creators from 93 countries released games on the platform in 2026, '
+                           'from Kazakhstan to Poland, proving that browser game talent is truly '
+                           'global.'),
+                          ('h2', 'What the world actually played in 2026'),
+                          ('p',
+                           'The most-played game on Poki in 2026 was once again Subway Surfers by '
+                           'SYBO, the endless runner that refuses to slow down. But the deepest '
+                           'engagement belonged to MineFun.io, a multiplayer sandbox built by '
+                           'Vectaria in Kazakhstan: players logged 1.8 times as much playtime '
+                           'building houses and defending beds there as in the runner-up game. '
+                           'That pairing tells the story of the modern web perfectly — instant, '
+                           'snackable arcade runs on one side, and social, creative, multiplayer '
+                           'worlds on the other, both running in a browser tab. Regional tastes '
+                           'differ too: the top game in the United States was Vortella’s Dress Up '
+                           'by Devortel, the only American-made title in the country’s top five, a '
+                           'reminder that dress-up and styling games are a quiet superpower of '
+                           'free online play.'),
+                          ('p',
+                           'You can taste every one of those winning genres right here. If endless '
+                           'running is your thing, {game:subway-sprint|Subway Sprint} sends you '
+                           'sprinting through a neon city dodging trains and collecting coins. For '
+                           'creative styling, {game:fashion-studio|Fashion Studio} lets you build '
+                           'outfits and walk the runway. For territory battles with instant '
+                           'multiplayer energy, {game:territory-io-arena|Territory.io Arena} turns '
+                           'a simple trail into a land-grabbing duel, and '
+                           '{game:hill-climb-nova|Hill Climb Nova} covers the physics-driving itch '
+                           'with fuel, flips and four stages. All of them are free online games '
+                           'among more than 120 on GoPlayNova, playable instantly on phone, tablet '
+                           'and computer.'),
+                          ('h3', 'New games, fast starts: the web as a launchpad'),
+                          ('p',
+                           'Perhaps the most exciting part of the review is how quickly new ideas '
+                           'can break out. Blasters, an indie studio from the Netherlands, '
+                           'launched its first three games on Poki in 2026; its biggest hit, Slime '
+                           'Keyboard Escape, debuted in August with players racing across giant '
+                           'keyboard keys while dodging slimes, and the studio’s games generated '
+                           '4.4 million hours of playtime in their first 30 days alone. Fashion '
+                           'Legends, by Polish studio Jungle Tavern, launched in February and '
+                           'climbed into the worldwide top 20 in its debut year. Slice Master, a '
+                           'single-tap knife-flipping game on the platform since December 2025, '
+                           'became the fourth most-played game in the US in 2026. On the open web '
+                           'there is no shelf-space war and no approval queue measured in months: '
+                           'a good idea can meet millions of players within weeks, whatever its '
+                           'genre.'),
+                          ('h2', 'Old favourites that never left'),
+                          ('p',
+                           'Long-term loyalty is the other hallmark of browser gaming. Stickman '
+                           'Hook by Madbox joined Poki in December 2018 and, eight years later, '
+                           'still sits in the top 20. Sword Masters, launched in February 2024 by '
+                           'emolingo games in Türkiye, achieved the platform’s most extraordinary '
+                           'repeat play rate in 2026, with players returning 1.7 times more often '
+                           'than to any other game. Indie developer Fancade tells the same story '
+                           'from the creator side: since arriving in July 2022 with the physics '
+                           'driving hit Drive Mad, it has grown to 17 games on Poki and every '
+                           'single one has passed one million plays — Drive Mad itself finished '
+                           '2026 as the fifth most-played game in the US. Fresh updates keep these '
+                           'classics thriving next to new releases, which is exactly how a healthy '
+                           'games library should work.'),
+                          ('h2', 'What Poki’s 2026 means for players in 2027'),
+                          ('p',
+                           'Three lessons stand out for 2027. First, instant play wins: when 390 '
+                           'games start every second on one platform, the friction of downloads, '
+                           'installs and accounts looks increasingly old-fashioned. Second, '
+                           'variety wins: runners, sandboxes, dress-up, slicing, fashion and '
+                           'physics driving all found huge audiences in the same year, so no '
+                           'single genre owns the browser. Third, creators everywhere win: 93 '
+                           'countries shipping games means the next breakout hit can come from '
+                           'anywhere, and small teams can reach audiences that once required a '
+                           'console publisher. Expect more multiplayer in the browser, more live '
+                           'updates to proven favourites, and more experiments that would be too '
+                           'risky for app stores but perfect for a link you can share.'),
+                          ('p',
+                           'For players, the practical takeaway is simple: the free online games '
+                           'scene has never been stronger, and you do not need to pay or install '
+                           'anything to join it. Start with a two-minute run in '
+                           '{game:subway-sprint|Subway Sprint}, style a look in '
+                           '{game:fashion-studio|Fashion Studio}, claim territory in '
+                           '{game:territory-io-arena|Territory.io Arena}, or browse the '
+                           '{cat:arcade|arcade category} and our {articles|articles section} for '
+                           'the latest trends. With 670 million people already playing this way in '
+                           '2026, you will be in very good company in 2027.'),
+                          ('h2', 'Frequently asked questions about Poki in 2026'),
+                          ('p',
+                           'How many people played on Poki in 2026? Poki reported 670 million '
+                           'players and 12.3 billion plays in its 2026 year in review published on '
+                           '23 December 2026, up from 625 million players and 11.1 billion plays '
+                           'in 2025, with 390 games started every second.'),
+                          ('p',
+                           'What was the most-played game on Poki in 2026? Subway Surfers by SYBO '
+                           'was the most-played game overall, while MineFun.io drove the deepest '
+                           'engagement with 1.8 times the playtime of the runner-up. In the United '
+                           'States, Vortella’s Dress Up was the top game.'),
+                          ('p',
+                           'How many games does Poki have? About 1,500 hand-picked games. In 2026, '
+                           '270 of them passed 10 million plays and 14 passed 100 million plays, '
+                           'with creators from 93 countries releasing games on the platform during '
+                           'the year.'),
+                          ('p',
+                           'Why are free online browser games so popular? They start in seconds on '
+                           'any device with no download, account or payment, fit short sessions at '
+                           'home or on the commute, and cover every genre from runners and '
+                           'dress-up to multiplayer sandboxes. That is why platforms like Poki — '
+                           'and free online games portals like GoPlayNova — keep growing year '
+                           'after year.')],
+                 'excerpt': 'Poki published its 2026 year in review on 23 December: 670 million '
+                            'players, 12.3 billion plays, 390 games started every second, and '
+                            'creators from 93 countries. Here is what the numbers say about free '
+                            'online games heading into 2027.',
+                 'seo_desc': 'Poki reported 670 million players and 12.3 billion plays in 2026, '
+                             'with 390 games started every second. What its year in review reveals '
+                             'about free online browser games, top genres and indie creators.',
+                 'seo_title': 'Poki 2026: 670 Million Players, 12.3 Billion Plays | Free Online '
+                              'Games News',
+                 'title': 'Poki in 2026: 670 Million Players and 12.3 Billion Plays Prove Free '
+                          'Online Games Rule the Web'},
+          'es': {'body': [('p',
+                           'Los juegos gratis online vivieron un año récord, y ahora hay cifras '
+                           'que lo prueban. Poki, una de las mayores plataformas de juegos de '
+                           'navegador del mundo, publicó su balance de 2026 el 23 de diciembre de '
+                           '2026, y las cifras principales son enormes: 670 millones de jugadores '
+                           'pasaron por la plataforma durante el año y entre todos jugaron 12.300 '
+                           'millones de veces. Cada segundo, los jugadores inician 390 juegos. '
+                           'Para quien ama los juegos gratis online sin descargas ni cuentas, es '
+                           'la señal más clara de que jugar en el navegador no es un nicho '
+                           'nostálgico, sino una de las formas más grandes de jugar en la Tierra: '
+                           'casi el doble de la población de Estados Unidos pasó por un solo sitio '
+                           'en doce meses.'),
+                          ('h2',
+                           '670 millones de jugadores, 12.300 millones de partidas, y sigue '
+                           'creciendo'),
+                          ('p',
+                           'El crecimiento tras esos totales importa tanto como los totales. Poki '
+                           'anunció 625 millones de jugadores y 11.100 millones de partidas en '
+                           '2025, así que 2026 sumó unos 45 millones de jugadores más y más de mil '
+                           'millones de partidas extra en un solo año. Es un crecimiento constante '
+                           'y compuesto para un formato que muchos creían destinado a desvanecerse '
+                           'ante las tiendas de aplicaciones. Ocurrió lo contrario: los teléfonos '
+                           'se volvieron más rápidos, los navegadores mejores en gráficos y '
+                           'sonido, y los jugadores descubrieron que un juego que arranca en '
+                           'segundos, en cualquier dispositivo, encaja mejor en la vida moderna '
+                           'que una descarga de varios gigabytes. Poki dice que se juega en casa, '
+                           'en el transporte y en todo lo intermedio: sesiones cortas repetidas '
+                           'que acaban sumando miles de millones.'),
+                          ('p',
+                           'El catálogo tras las cifras es sorprendentemente concentrado. Poki '
+                           'alberga unos 1.500 juegos, cada uno elegido a mano por su equipo, en '
+                           'lugar de una pila infinita sin filtrar. De ellos, 270 superaron los 10 '
+                           'millones de partidas —casi uno de cada cinco— y 14 superaron los 100 '
+                           'millones. Los 10 estudios más grandes representaron el 28 por ciento '
+                           'de las partidas, pero 31 estudios distintos cruzaron los 100 millones '
+                           'de partidas totales, lo que demuestra que el público es bastante '
+                           'grande para gigantes y equipos pequeños. Creadores de 93 países '
+                           'lanzaron juegos en la plataforma en 2026, de Kazajistán a Polonia: el '
+                           'talento del juego de navegador es verdaderamente global.'),
+                          ('h2', 'A qué jugó realmente el mundo en 2026'),
+                          ('p',
+                           'El juego más jugado en Poki en 2026 fue otra vez Subway Surfers de '
+                           'SYBO, el corredor infinito que se niega a frenar. Pero la implicación '
+                           'más profunda fue de MineFun.io, un sandbox multijugador creado por '
+                           'Vectaria en Kazajistán: los jugadores registraron 1,8 veces más tiempo '
+                           'de juego construyendo casas y defendiendo camas que en el segundo '
+                           'juego. Esa pareja cuenta la historia de la web moderna a la '
+                           'perfección: partidas arcade instantáneas y ligeras por un lado, mundos '
+                           'multijugador creativos y sociales por otro, todo en una pestaña del '
+                           'navegador. Los gustos regionales también difieren: el primer juego en '
+                           'Estados Unidos fue Vortella’s Dress Up de Devortel, único título '
+                           'estadounidense en el top cinco del país, recordatorio de que los '
+                           'juegos de vestir y estilo son una superpotencia silenciosa del juego '
+                           'gratis online.'),
+                          ('p',
+                           'Puedes probar cada uno de esos géneros ganadores aquí mismo. Si lo '
+                           'tuyo es correr sin fin, {game:subway-sprint|Subway Sprint} te lanza '
+                           'por una ciudad de neón esquivando trenes y recogiendo monedas. Para el '
+                           'estilo creativo, {game:fashion-studio|Fashion Studio} permite crear '
+                           'conjuntos y desfilar. Para batallas territoriales con energía '
+                           'multijugador instantánea, {game:territory-io-arena|Territory.io Arena} '
+                           'convierte una simple estela en un duelo por la tierra, y '
+                           '{game:hill-climb-nova|Hill Climb Nova} cubre la conducción física con '
+                           'combustible, volteretas y cuatro etapas. Todos son juegos gratis '
+                           'online entre más de 120 en GoPlayNova, jugables al instante en '
+                           'teléfono, tableta y ordenador.'),
+                          ('h3', 'Juegos nuevos, arranques rápidos: la web como lanzadera'),
+                          ('p',
+                           'Quizá lo más emocionante del balance es la rapidez con que estallan '
+                           'las ideas nuevas. Blasters, estudio independiente de Países Bajos, '
+                           'lanzó sus tres primeros juegos en Poki en 2026; su mayor éxito, Slime '
+                           'Keyboard Escape, debutó en agosto con carreras sobre teclas gigantes '
+                           'esquivando slimes, y los juegos del estudio generaron 4,4 millones de '
+                           'horas de juego solo en sus primeros 30 días. Fashion Legends, del '
+                           'estudio polaco Jungle Tavern, se lanzó en febrero y entró en el top 20 '
+                           'mundial en su primer año. Slice Master, juego de lanzar cuchillos con '
+                           'un toque presente desde diciembre de 2025, se convirtió en el cuarto '
+                           'juego más jugado en Estados Unidos en 2026. En la web abierta no hay '
+                           'guerra por el espacio en la estantería ni colas de aprobación de '
+                           'meses: una buena idea puede encontrarse con millones de jugadores en '
+                           'semanas, sea cual sea su género.'),
+                          ('h2', 'Favoritos antiguos que nunca se fueron'),
+                          ('p',
+                           'La lealtad a largo plazo es la otra seña del juego de navegador. '
+                           'Stickman Hook de Madbox llegó a Poki en diciembre de 2018 y, ocho años '
+                           'después, sigue en el top 20. Sword Masters, lanzado en febrero de 2024 '
+                           'por emolingo games en Türkiye, logró la tasa de regreso más '
+                           'extraordinaria de la plataforma en 2026, con jugadores volviendo 1,7 '
+                           'veces más a menudo que a cualquier otro juego. El desarrollador '
+                           'independiente Fancade cuenta la misma historia desde el creador: desde '
+                           'que llegó en julio de 2022 con el éxito de conducción física Drive '
+                           'Mad, ha crecido a 17 juegos en Poki y cada uno ha superado el millón '
+                           'de partidas; el propio Drive Mad terminó 2026 como quinto juego más '
+                           'jugado en Estados Unidos. Las actualizaciones frescas mantienen vivos '
+                           'estos clásicos junto a las novedades, exactamente como debe funcionar '
+                           'una biblioteca de juegos sana.'),
+                          ('h2',
+                           'Qué significa el balance de Poki en 2026 para los jugadores en 2027'),
+                          ('p',
+                           'Tres lecciones destacan para 2027. Primero, el juego instantáneo gana: '
+                           'cuando 390 juegos arrancan cada segundo en una sola plataforma, las '
+                           'fricciones de descargas, instalaciones y cuentas parecen cada vez más '
+                           'anticuadas. Segundo, la variedad gana: corredores, sandboxes, vestir, '
+                           'cortar, moda y conducción física encontraron públicos enormes el mismo '
+                           'año, ningún género posee el navegador. Tercero, los creadores de todas '
+                           'partes ganan: 93 países publicando juegos significa que el próximo '
+                           'gran éxito puede venir de cualquier lugar, y que los equipos pequeños '
+                           'pueden alcanzar públicos que antes exigían una editora de consolas. '
+                           'Espera más multijugador en el navegador, más actualizaciones de '
+                           'favoritos confirmados y más experimentos demasiado arriesgados para '
+                           'las tiendas de aplicaciones pero perfectos para un enlace '
+                           'compartible.'),
+                          ('p',
+                           'Para los jugadores, la conclusión práctica es simple: la escena de los '
+                           'juegos gratis online nunca ha sido más fuerte, y no necesitas pagar ni '
+                           'instalar nada para unirte. Empieza con una carrera de dos minutos en '
+                           '{game:subway-sprint|Subway Sprint}, crea un look en '
+                           '{game:fashion-studio|Fashion Studio}, conquista territorio en '
+                           '{game:territory-io-arena|Territory.io Arena}, o recorre la '
+                           '{cat:arcade|categoría arcade} y nuestra {articles|sección de '
+                           'artículos} para las últimas tendencias. Con 670 millones de personas '
+                           'jugando ya así en 2026, estarás en muy buena compañía en 2027.'),
+                          ('h2', 'Preguntas frecuentes sobre Poki en 2026'),
+                          ('p',
+                           '¿Cuántas personas jugaron en Poki en 2026? Poki anunció 670 millones '
+                           'de jugadores y 12.300 millones de partidas en su balance de 2026 '
+                           'publicado el 23 de diciembre de 2026, frente a 625 millones de '
+                           'jugadores y 11.100 millones de partidas en 2025, con 390 juegos '
+                           'iniciados cada segundo.'),
+                          ('p',
+                           '¿Cuál fue el juego más jugado en Poki en 2026? Subway Surfers de SYBO '
+                           'fue el más jugado en total, mientras MineFun.io creó la implicación '
+                           'más profunda con 1,8 veces el tiempo de juego del segundo. En Estados '
+                           'Unidos, Vortella’s Dress Up fue el primer juego.'),
+                          ('p',
+                           '¿Cuántos juegos tiene Poki? Unos 1.500 juegos elegidos a mano. En '
+                           '2026, 270 superaron los 10 millones de partidas y 14 superaron los 100 '
+                           'millones, con creadores de 93 países lanzando juegos en la plataforma '
+                           'durante el año.'),
+                          ('p',
+                           '¿Por qué son tan populares los juegos de navegador gratis? Arrancan en '
+                           'segundos en cualquier dispositivo sin descarga, cuenta ni pago, '
+                           'encajan en sesiones cortas en casa o en el transporte y cubren todos '
+                           'los géneros, de corredores y vestir a sandboxes multijugador. Por eso '
+                           'plataformas como Poki —y portales de juegos gratis online como '
+                           'GoPlayNova— crecen año tras año.')],
+                 'excerpt': 'Poki publicó su balance de 2026 el 23 de diciembre: 670 millones de '
+                            'jugadores, 12.300 millones de partidas, 390 juegos iniciados cada '
+                            'segundo y creadores de 93 países. Esto dicen las cifras sobre los '
+                            'juegos gratis online antes de 2027.',
+                 'seo_desc': 'Poki anuncia 670 millones de jugadores y 12.300 millones de partidas '
+                             'en 2026, con 390 juegos iniciados cada segundo. Lo que su balance '
+                             'revela de los juegos de navegador gratis, los géneros en cabeza y '
+                             'los creadores independientes.',
+                 'seo_title': 'Poki 2026: 670 millones de jugadores, 12.300 millones de partidas | '
+                              'Noticias de juegos gratis online',
+                 'title': 'Poki en 2026: 670 millones de jugadores y 12.300 millones de partidas '
+                          'prueban que los juegos gratis online dominan la web'},
+          'fr': {'body': [('p',
+                           'Les jeux en ligne gratuits ont connu une année record, et les chiffres '
+                           'le prouvent désormais. Poki, l’une des plus grandes plateformes de '
+                           'jeux de navigateur au monde, a publié son bilan 2026 le 23 décembre '
+                           '2026, et les chiffres principaux sont énormes : 670 millions de '
+                           'joueurs sont venus sur la plateforme pendant l’année et ont joué '
+                           'ensemble 12,3 milliards de fois. Chaque seconde, les joueurs lancent '
+                           '390 jeux. Pour tous ceux qui aiment les jeux en ligne gratuits sans '
+                           'téléchargement ni compte, c’est le signe le plus clair que jouer dans '
+                           'le navigateur n’est pas une niche nostalgique, mais l’une des plus '
+                           'grandes façons de jouer sur Terre : presque deux fois la population '
+                           'des États-Unis est passée par un seul site en douze mois.'),
+                          ('h2',
+                           '670 millions de joueurs, 12,3 milliards de parties — et la croissance '
+                           'continue'),
+                          ('p',
+                           'La croissance derrière ces totaux compte autant que les totaux '
+                           'eux-mêmes. Poki annonçait 625 millions de joueurs et 11,1 milliards de '
+                           'parties en 2025 : 2026 a donc ajouté environ 45 millions de joueurs et '
+                           'plus d’un milliard de parties supplémentaires en un an. C’est une '
+                           'croissance régulière et composée pour un format que beaucoup '
+                           'imaginaient en déclin face aux boutiques d’applications. L’inverse '
+                           's’est produit : les téléphones sont devenus plus rapides, les '
+                           'navigateurs meilleurs en graphismes et en son, et les joueurs ont '
+                           'découvert qu’un jeu qui démarre en quelques secondes, sur n’importe '
+                           'quel appareil, convient mieux à la vie moderne qu’un téléchargement de '
+                           'plusieurs gigaoctets. Poki explique que l’on joue à la maison, dans '
+                           'les transports et partout entre les deux : de courtes sessions '
+                           'répétées qui finissent en milliards.'),
+                          ('p',
+                           'Le catalogue derrière ces chiffres est étonnamment resserré. Poki '
+                           'héberge environ 1 500 jeux, chacun choisi à la main par son équipe, '
+                           'plutôt qu’un amas sans fin non filtré. Parmi eux, 270 ont dépassé les '
+                           '10 millions de parties — près d’un sur cinq — et 14 ont dépassé les '
+                           '100 millions. Les 10 plus grands studios représentent 28 pour cent des '
+                           'parties, mais 31 studios différents ont franchi les 100 millions de '
+                           'parties au total, preuve que le public est assez vaste pour les géants '
+                           'comme pour les petites équipes. Des créateurs de 93 pays ont publié '
+                           'des jeux sur la plateforme en 2026, du Kazakhstan à la Pologne : le '
+                           'talent du jeu de navigateur est véritablement mondial.'),
+                          ('h2', 'À quoi le monde a vraiment joué en 2026'),
+                          ('p',
+                           'Le jeu le plus joué sur Poki en 2026 fut encore Subway Surfers de '
+                           'SYBO, la course sans fin qui refuse de ralentir. Mais l’engagement le '
+                           'plus profond revient à MineFun.io, un bac à sable multijoueur créé par '
+                           'Vectaria au Kazakhstan : les joueurs y ont passé 1,8 fois plus de '
+                           'temps de jeu, à construire des maisons et défendre des lits, que dans '
+                           'le deuxième jeu. Ce duo raconte parfaitement le web moderne : des '
+                           'parties d’arcade instantanées et légères d’un côté, des mondes '
+                           'multijoueurs créatifs et sociaux de l’autre, le tout dans un onglet de '
+                           'navigateur. Les goûts régionaux diffèrent aussi : le premier jeu aux '
+                           'États-Unis fut Vortella’s Dress Up de Devortel, seul titre américain '
+                           'du top cinq du pays, rappel que les jeux d’habillage et de style sont '
+                           'une superpuissance discrète du jeu gratuit en ligne.'),
+                          ('p',
+                           'Vous pouvez goûter à chacun de ces genres gagnants ici même. Si la '
+                           'course sans fin vous attire, {game:subway-sprint|Subway Sprint} vous '
+                           'lance dans une ville néon en évitant les trains et en ramassant des '
+                           'pièces. Pour le style créatif, {game:fashion-studio|Fashion Studio} '
+                           'permet de composer des tenues et de défiler. Pour les batailles de '
+                           'territoire à l’énergie multijoueur instantanée, '
+                           '{game:territory-io-arena|Territory.io Arena} transforme une simple '
+                           'traînée en duel d’annexion, et {game:hill-climb-nova|Hill Climb Nova} '
+                           'couvre la conduite physique avec carburant, saltos et quatre étapes. '
+                           'Tous sont des jeux en ligne gratuits parmi plus de 120 sur GoPlayNova, '
+                           'jouables instantanément sur téléphone, tablette et ordinateur.'),
+                          ('h3', 'Nouveaux jeux, départs rapides : le web comme tremplin'),
+                          ('p',
+                           'Le plus excitant du bilan est peut-être la vitesse à laquelle les '
+                           'nouvelles idées explosent. Blasters, studio indépendant des Pays-Bas, '
+                           'a lancé ses trois premiers jeux sur Poki en 2026 ; son plus grand '
+                           'succès, Slime Keyboard Escape, a débuté en août avec des courses sur '
+                           'des touches de clavier géantes en évitant des slimes, et les jeux du '
+                           'studio ont généré 4,4 millions d’heures de jeu dès leurs 30 premiers '
+                           'jours. Fashion Legends, du studio polonais Jungle Tavern, lancé en '
+                           'février, est entré dans le top 20 mondial dès sa première année. Slice '
+                           'Master, jeu de lancer de couteau en un tap présent depuis décembre '
+                           '2025, est devenu le quatrième jeu le plus joué aux États-Unis en 2026. '
+                           'Sur le web ouvert, pas de guerre des rayons ni de file d’approbation '
+                           'de plusieurs mois : une bonne idée peut rencontrer des millions de '
+                           'joueurs en quelques semaines, quel que soit son genre.'),
+                          ('h2', 'Les favoris d’hier qui ne sont jamais partis'),
+                          ('p',
+                           'La fidélité à long terme est l’autre marque du jeu de navigateur. '
+                           'Stickman Hook de Madbox a rejoint Poki en décembre 2018 et, huit ans '
+                           'plus tard, reste dans le top 20. Sword Masters, lancé en février 2024 '
+                           'par emolingo games en Türkiye, a obtenu le taux de retour le plus '
+                           'extraordinaire de la plateforme en 2026, les joueurs y revenant 1,7 '
+                           'fois plus souvent qu’à tout autre jeu. Le développeur indépendant '
+                           'Fancade raconte la même histoire côté créateur : arrivé en juillet '
+                           '2022 avec le succès de conduite physique Drive Mad, il compte '
+                           'désormais 17 jeux sur Poki et chacun a dépassé le million de parties — '
+                           'Drive Mad lui-même termine 2026 cinquième jeu le plus joué aux '
+                           'États-Unis. Des mises à jour fraîches font prospérer ces classiques à '
+                           'côté des nouveautés, exactement comme une bibliothèque de jeux en '
+                           'bonne santé.'),
+                          ('h2', 'Ce que le bilan Poki 2026 signifie pour les joueurs en 2027'),
+                          ('p',
+                           'Trois leçons se détachent pour 2027. D’abord, le jeu instantané gagne '
+                           ': quand 390 jeux démarrent chaque seconde sur une seule plateforme, '
+                           'les frictions des téléchargements, installations et comptes paraissent '
+                           'de plus en plus dépassées. Ensuite, la variété gagne : course, bac à '
+                           'sable, habillage, découpe, mode et conduite physique ont tous trouvé '
+                           'd’immenses publics la même année, aucun genre ne possède le '
+                           'navigateur. Enfin, les créateurs de partout gagnent : 93 pays publiant '
+                           'des jeux signifie que le prochain succès peut venir de n’importe où, '
+                           'et que de petites équipes peuvent atteindre des publics qui exigeaient '
+                           'autrefois un éditeur de consoles. Attendez-vous à plus de multijoueur '
+                           'dans le navigateur, plus de mises à jour des favoris confirmés et plus '
+                           'd’expériences trop risquées pour les boutiques d’applications mais '
+                           'parfaites pour un lien à partager.'),
+                          ('p',
+                           'Pour les joueurs, la conclusion pratique est simple : la scène des '
+                           'jeux en ligne gratuits n’a jamais été aussi forte, et il n’est pas '
+                           'nécessaire de payer ni d’installer quoi que ce soit pour la rejoindre. '
+                           'Commencez par une course de deux minutes dans '
+                           '{game:subway-sprint|Subway Sprint}, composez un look dans '
+                           '{game:fashion-studio|Fashion Studio}, annexez du territoire dans '
+                           '{game:territory-io-arena|Territory.io Arena}, ou parcourez la '
+                           '{cat:arcade|catégorie arcade} et notre {articles|section articles} '
+                           'pour les dernières tendances. Avec 670 millions de personnes jouant '
+                           'déjà ainsi en 2026, vous serez en très bonne compagnie en 2027.'),
+                          ('h2', 'Questions fréquentes sur Poki en 2026'),
+                          ('p',
+                           'Combien de personnes ont joué sur Poki en 2026 ? Poki annonce 670 '
+                           'millions de joueurs et 12,3 milliards de parties dans son bilan 2026 '
+                           'publié le 23 décembre 2026, contre 625 millions de joueurs et 11,1 '
+                           'milliards de parties en 2025, avec 390 jeux lancés chaque seconde.'),
+                          ('p',
+                           'Quel fut le jeu le plus joué sur Poki en 2026 ? Subway Surfers de SYBO '
+                           'fut le plus joué au total, tandis que MineFun.io a créé l’engagement '
+                           'le plus profond avec 1,8 fois le temps de jeu du deuxième. Aux '
+                           'États-Unis, Vortella’s Dress Up fut le premier jeu.'),
+                          ('p',
+                           'Combien de jeux compte Poki ? Environ 1 500 jeux choisis à la main. En '
+                           '2026, 270 ont dépassé 10 millions de parties et 14 ont dépassé 100 '
+                           'millions, avec des créateurs de 93 pays publiant sur la plateforme '
+                           'pendant l’année.'),
+                          ('p',
+                           'Pourquoi les jeux de navigateur gratuits sont-ils si populaires ? Ils '
+                           'démarrent en quelques secondes sur tout appareil, sans téléchargement, '
+                           'compte ni paiement, conviennent aux courtes sessions à la maison ou '
+                           'dans les transports, et couvrent tous les genres, de la course et '
+                           'l’habillage aux bacs à sable multijoueurs. C’est pourquoi des '
+                           'plateformes comme Poki — et des portails de jeux en ligne gratuits '
+                           'comme GoPlayNova — grandissent année après année.')],
+                 'excerpt': 'Poki a publié son bilan 2026 le 23 décembre : 670 millions de '
+                            'joueurs, 12,3 milliards de parties, 390 jeux lancés chaque seconde et '
+                            'des créateurs de 93 pays. Voici ce que ces chiffres disent des jeux '
+                            'en ligne gratuits avant 2027.',
+                 'seo_desc': 'Poki annonce 670 millions de joueurs et 12,3 milliards de parties en '
+                             '2026, avec 390 jeux lancés chaque seconde. Ce que son bilan révèle '
+                             'des jeux de navigateur gratuits, des genres en tête et des créateurs '
+                             'indépendants.',
+                 'seo_title': 'Poki 2026 : 670 millions de joueurs, 12,3 milliards de parties | '
+                              'Actualités jeux en ligne gratuits',
+                 'title': 'Poki en 2026 : 670 millions de joueurs et 12,3 milliards de parties '
+                          'prouvent que les jeux en ligne gratuits dominent le web'},
+          'pt': {'body': [('p',
+                           'Os jogos grátis online viveram um ano recorde, e agora há números que '
+                           'o provam. A Poki, uma das maiores plataformas de jogos de navegador do '
+                           'mundo, publicou o balanço de 2026 a 23 de dezembro de 2026, e os '
+                           'números principais são enormes: 670 milhões de jogadores passaram pela '
+                           'plataforma durante o ano e, entre todos, jogaram 12,3 mil milhões de '
+                           'vezes. A cada segundo, os jogadores iniciam 390 jogos. Para quem adora '
+                           'jogos grátis online sem descargas nem contas, é o sinal mais claro de '
+                           'que jogar no navegador não é um nicho nostálgico, mas uma das maiores '
+                           'formas de jogar na Terra: quase o dobro da população dos Estados '
+                           'Unidos passou por um único site em doze meses.'),
+                          ('h2',
+                           '670 milhões de jogadores, 12,3 mil milhões de partidas — e o '
+                           'crescimento continua'),
+                          ('p',
+                           'O crescimento por trás desses totais importa tanto quanto os totais. A '
+                           'Poki anunciou 625 milhões de jogadores e 11,1 mil milhões de partidas '
+                           'em 2025, por isso 2026 somou cerca de 45 milhões de jogadores e mais '
+                           'de mil milhões de partidas extra num só ano. É um crescimento '
+                           'constante e composto para um formato que muitos julgavam condenado a '
+                           'desvanecer perante as lojas de aplicações. Aconteceu o contrário: os '
+                           'telemóveis ficaram mais rápidos, os navegadores melhores em gráficos e '
+                           'som, e os jogadores descobriram que um jogo que arranca em segundos, '
+                           'em qualquer dispositivo, encaixa melhor na vida moderna do que uma '
+                           'descarga de vários gigabytes. A Poki diz que se joga em casa, nos '
+                           'transportes e em todo o lado entre ambos: sessões curtas repetidas que '
+                           'acabam a somar milhares de milhões.'),
+                          ('p',
+                           'O catálogo por trás dos números é surpreendentemente concentrado. A '
+                           'Poki acolhe cerca de 1.500 jogos, cada um escolhido à mão pela sua '
+                           'equipa, em vez de uma pilha infinita sem filtro. Deles, 270 '
+                           'ultrapassaram os 10 milhões de partidas — quase um em cada cinco — e '
+                           '14 ultrapassaram os 100 milhões. Os 10 maiores estúdios representaram '
+                           '28 por cento das partidas, mas 31 estúdios distintos cruzaram os 100 '
+                           'milhões de partidas totais, o que mostra que o público é grande o '
+                           'bastante para gigantes e equipas pequenas. Criadores de 93 países '
+                           'lançaram jogos na plataforma em 2026, do Cazaquistão à Polónia: o '
+                           'talento do jogo de navegador é verdadeiramente global.'),
+                          ('h2', 'O que o mundo realmente jogou em 2026'),
+                          ('p',
+                           'O jogo mais jogado na Poki em 2026 foi outra vez Subway Surfers da '
+                           'SYBO, o corredor infinito que se recusa a abrandar. Mas o envolvimento '
+                           'mais profundo foi de MineFun.io, um sandbox multijogador criado pela '
+                           'Vectaria no Cazaquistão: os jogadores registaram 1,8 vezes mais tempo '
+                           'de jogo a construir casas e defender camas do que no segundo jogo. '
+                           'Esse par conta a história da web moderna na perfeição: partidas arcade '
+                           'instantâneas e leves de um lado, mundos multijogador criativos e '
+                           'sociais do outro, tudo num separador do navegador. Os gostos regionais '
+                           'também diferem: o primeiro jogo nos Estados Unidos foi Vortella’s '
+                           'Dress Up da Devortel, único título americano no top cinco do país, um '
+                           'lembrete de que os jogos de vestir e estilo são uma superpotência '
+                           'silenciosa do jogo grátis online.'),
+                          ('p',
+                           'Podes provar cada um desses géneros vencedores aqui mesmo. Se o teu é '
+                           'correr sem fim, {game:subway-sprint|Subway Sprint} lança-te por uma '
+                           'cidade néon a desviar de comboios e recolher moedas. Para estilo '
+                           'criativo, {game:fashion-studio|Fashion Studio} permite criar conjuntos '
+                           'e desfilar. Para batalhas territoriais com energia multijogador '
+                           'instantânea, {game:territory-io-arena|Territory.io Arena} transforma '
+                           'um simples rasto num duelo por terra, e {game:hill-climb-nova|Hill '
+                           'Climb Nova} cobre a condução física com combustível, cambalhotas e '
+                           'quatro etapas. Todos são jogos grátis online entre mais de 120 na '
+                           'GoPlayNova, jogáveis de imediato em telemóvel, tablet e computador.'),
+                          ('h3',
+                           'Jogos novos, arranques rápidos: a web como plataforma de lançamento'),
+                          ('p',
+                           'Talvez o mais emocionante do balanço seja a rapidez com que as ideias '
+                           'novas explodem. A Blasters, estúdio independente dos Países Baixos, '
+                           'lançou os seus três primeiros jogos na Poki em 2026; o maior sucesso, '
+                           'Slime Keyboard Escape, estreou em agosto com corridas sobre teclas '
+                           'gigantes a fugir de slimes, e os jogos do estúdio geraram 4,4 milhões '
+                           'de horas de jogo só nos primeiros 30 dias. Fashion Legends, do estúdio '
+                           'polaco Jungle Tavern, foi lançado em fevereiro e entrou no top 20 '
+                           'mundial no primeiro ano. Slice Master, jogo de atirar facas com um '
+                           'toque presente desde dezembro de 2025, tornou-se o quarto jogo mais '
+                           'jogado nos Estados Unidos em 2026. Na web aberta não há guerra pelo '
+                           'espaço na prateleira nem filas de aprovação de meses: uma boa ideia '
+                           'pode encontrar milhões de jogadores em semanas, seja qual for o '
+                           'género.'),
+                          ('h2', 'Favoritos antigos que nunca partiram'),
+                          ('p',
+                           'A lealdade a longo prazo é a outra marca do jogo de navegador. '
+                           'Stickman Hook da Madbox chegou à Poki em dezembro de 2018 e, oito anos '
+                           'depois, continua no top 20. Sword Masters, lançado em fevereiro de '
+                           '2024 pela emolingo games na Türkiye, alcançou a taxa de regresso mais '
+                           'extraordinária da plataforma em 2026, com jogadores a voltar 1,7 vezes '
+                           'mais vezes do que a qualquer outro jogo. O programador independente '
+                           'Fancade conta a mesma história do lado do criador: desde que chegou em '
+                           'julho de 2022 com o sucesso de condução física Drive Mad, cresceu para '
+                           '17 jogos na Poki e cada um ultrapassou o milhão de partidas; o próprio '
+                           'Drive Mad terminou 2026 como quinto jogo mais jogado nos Estados '
+                           'Unidos. Atualizações frescas mantêm estes clássicos vivos ao lado das '
+                           'novidades, exatamente como uma biblioteca de jogos saudável deve '
+                           'funcionar.'),
+                          ('h2',
+                           'O que o balanço da Poki em 2026 significa para os jogadores em 2027'),
+                          ('p',
+                           'Três lições destacam-se para 2027. Primeiro, o jogo instantâneo vence: '
+                           'quando 390 jogos arrancam a cada segundo numa só plataforma, os '
+                           'atritos de descargas, instalações e contas parecem cada vez mais '
+                           'antiquados. Segundo, a variedade vence: corredores, sandboxes, vestir, '
+                           'cortar, moda e condução física encontraram públicos enormes no mesmo '
+                           'ano, nenhum género possui o navegador. Terceiro, os criadores de todo '
+                           'o lado vencem: 93 países a publicar jogos significa que o próximo '
+                           'grande sucesso pode vir de qualquer lugar, e que equipas pequenas '
+                           'podem alcançar públicos que antes exigiam uma editora de consolas. '
+                           'Espera mais multijogador no navegador, mais atualizações de favoritos '
+                           'confirmados e mais experiências demasiado arriscadas para lojas de '
+                           'aplicações mas perfeitas para um link partilhável.'),
+                          ('p',
+                           'Para os jogadores, a conclusão prática é simples: a cena dos jogos '
+                           'grátis online nunca esteve mais forte, e não precisas de pagar nem '
+                           'instalar nada para te juntares. Começa com uma corrida de dois minutos '
+                           'em {game:subway-sprint|Subway Sprint}, cria um look em '
+                           '{game:fashion-studio|Fashion Studio}, conquista território em '
+                           '{game:territory-io-arena|Territory.io Arena}, ou percorre a '
+                           '{cat:arcade|categoria arcade} e a nossa {articles|secção de artigos} '
+                           'para as últimas tendências. Com 670 milhões de pessoas já a jogar '
+                           'assim em 2026, estarás em muito boa companhia em 2027.'),
+                          ('h2', 'Perguntas frequentes sobre a Poki em 2026'),
+                          ('p',
+                           'Quantas pessoas jogaram na Poki em 2026? A Poki anunciou 670 milhões '
+                           'de jogadores e 12,3 mil milhões de partidas no balanço de 2026 '
+                           'publicado a 23 de dezembro de 2026, contra 625 milhões de jogadores e '
+                           '11,1 mil milhões de partidas em 2025, com 390 jogos iniciados a cada '
+                           'segundo.'),
+                          ('p',
+                           'Qual foi o jogo mais jogado na Poki em 2026? Subway Surfers da SYBO '
+                           'foi o mais jogado no total, enquanto MineFun.io criou o envolvimento '
+                           'mais profundo com 1,8 vezes o tempo de jogo do segundo. Nos Estados '
+                           'Unidos, Vortella’s Dress Up foi o primeiro jogo.'),
+                          ('p',
+                           'Quantos jogos tem a Poki? Cerca de 1.500 jogos escolhidos à mão. Em '
+                           '2026, 270 ultrapassaram os 10 milhões de partidas e 14 ultrapassaram '
+                           'os 100 milhões, com criadores de 93 países a lançar jogos na '
+                           'plataforma durante o ano.'),
+                          ('p',
+                           'Porque são tão populares os jogos de navegador grátis? Arrancam em '
+                           'segundos em qualquer dispositivo sem descarga, conta nem pagamento, '
+                           'encaixam em sessões curtas em casa ou nos transportes e cobrem todos '
+                           'os géneros, de corredores e vestir a sandboxes multijogador. Por isso '
+                           'plataformas como a Poki — e portais de jogos grátis online como a '
+                           'GoPlayNova — crescem ano após ano.')],
+                 'excerpt': 'A Poki publicou o balanço de 2026 a 23 de dezembro: 670 milhões de '
+                            'jogadores, 12,3 mil milhões de partidas, 390 jogos iniciados a cada '
+                            'segundo e criadores de 93 países. Eis o que os números dizem sobre os '
+                            'jogos grátis online antes de 2027.',
+                 'seo_desc': 'A Poki anuncia 670 milhões de jogadores e 12,3 mil milhões de '
+                             'partidas em 2026, com 390 jogos iniciados a cada segundo. O que o '
+                             'balanço revela dos jogos de navegador grátis, dos géneros em '
+                             'destaque e dos criadores independentes.',
+                 'seo_title': 'Poki 2026: 670 milhões de jogadores, 12,3 mil milhões de partidas | '
+                              'Notícias de jogos grátis online',
+                 'title': 'Poki em 2026: 670 milhões de jogadores e 12,3 mil milhões de partidas '
+                          'provam que os jogos grátis online dominam a web'}},
+ 'inline': 'poki-2026-players-computers-photo.webp',
+ 'inline_alt': {'ar': 'صورة حقيقية للاعبين يتصافحان أمام حواسيب لعب في غرفة مظلمة فيها شاشات '
+                      'ولوحات مفاتيح متوهجة',
+                'en': 'Real photograph of two players shaking hands at gaming computers in a dark '
+                      'room with glowing monitors and keyboards',
+                'es': 'Fotografía real de dos jugadores dándose la mano ante ordenadores de juego '
+                      'en una sala oscura con monitores y teclados luminosos',
+                'fr': 'Photographie réelle de deux joueurs se serrant la main devant des '
+                      'ordinateurs de jeu dans une pièce sombre aux écrans et claviers lumineux',
+                'pt': 'Fotografia real de dois jogadores a apertar as mãos diante de computadores '
+                      'de jogo numa sala escura com monitores e teclados luminosos'},
+ 'inline_kind': 'real',
+ 'related': ['subway-sprint', 'fashion-studio', 'territory-io-arena', 'hill-climb-nova'],
+ 'slug': 'poki-2026-year-in-review-670-million-players-12-3-billion-plays'},
+{'date': '2026-12-31',
  'slug': 'zenless-zone-zero-3-5-in-our-times-january-2027-cecilia-hugie',
  'hero': 'zenless-zone-zero-3-5-neon-city-night-photo.webp',
  'hero_kind': 'real',
