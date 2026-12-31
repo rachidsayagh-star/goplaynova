@@ -17,6 +17,990 @@
 # Arabic copy is Fusha (owner order). No invented statistics or fake news.
 ARTICLES = [
 {'date': '2026-12-31',
+ 'slug': 'zenless-zone-zero-3-5-in-our-times-january-2027-cecilia-hugie',
+ 'hero': 'zenless-zone-zero-3-5-neon-city-night-photo.webp',
+ 'hero_kind': 'real',
+ 'inline': 'zenless-zone-zero-3-5-diva-reporter-festival-art.webp',
+ 'inline_kind': 'generated',
+ 'inline_alt': {'en': 'Original illustration of an elegant diva singer performing at a neon city '
+                      'festival while a cheerful newspaper reporter tosses glowing newspapers '
+                      'under fireworks and golden carrot lanterns',
+                'ar': 'رسم أصلي لمغنية أنيقة تؤدي في مهرجان مدينة نيون بينما صحفية مرحة ترمي صحفًا '
+                      'متوهجة تحت الألعاب النارية وفوانيس الجزر الذهبية',
+                'fr': 'Illustration originale d’une élégante diva chantant lors d’un festival de '
+                      'ville néon pendant qu’une joyeuse journaliste lance des journaux lumineux '
+                      'sous les feux d’artifice et des lanternes carottes dorées',
+                'es': 'Ilustración original de una elegante diva cantando en un festival de ciudad '
+                      'de neón mientras una alegre periodista lanza periódicos brillantes bajo '
+                      'fuegos artificiales y faroles de zanahoria dorada',
+                'pt': 'Ilustração original de uma elegante diva a cantar num festival de cidade '
+                      'néon enquanto uma alegre jornalista lança jornais brilhantes sob fogo de '
+                      'artifício e lanternas de cenoura dourada'},
+ 'related': ['monster-survivors', 'beat-maker-studio', 'jewel-quest', 'territory-io-arena'],
+ 'i18n': {'en': {'title': 'Zenless Zone Zero 3.5 “In Our Times” Launches 13 January: Cecilia, '
+                          'Hugie and 6.6 Billion Polychromes',
+                 'excerpt': 'HoYoverse announced on 30 December that Zenless Zone Zero version '
+                            '3.5, “In Our Times”, launches on 13 January 2027 with two new S-Rank '
+                            'Agents — the retired diva Cecilia and newspaper reporter Hugie '
+                            'Hermond — Gilded Carrot Day events, a free outfit vote and a 6.6 '
+                            'billion Polychromes prize pool to share.',
+                 'seo_title': 'Zenless Zone Zero 3.5 In Our Times: Release Date, Cecilia, Hugie | '
+                              'Free Online Games News',
+                 'seo_desc': 'Zenless Zone Zero 3.5 launches 13 January 2027 with Cecilia, Hugie, '
+                             'Gilded Carrot Day and 6.6 billion Polychromes. Full guide, plus free '
+                             'online games to play now.',
+                 'body': [('p',
+                           'Zenless Zone Zero version 3.5 is officially on its way, and it sounds '
+                           'like a celebration. HoYoverse announced on 30 December 2026 that the '
+                           'next major update for its urban fantasy action RPG, titled “In Our '
+                           'Times”, launches worldwide on 13 January 2027 on PlayStation 5, Xbox '
+                           'Series X|S, PC, iOS and Android. Two brand-new S-Rank Agents headline '
+                           'the version — Cecilia, a long-retired diva returning to the stage, and '
+                           'Hugie Hermond, a newspaper reporter who literally turns newspapers '
+                           'into weapons — alongside the annual Gilded Carrot Day festival, a free '
+                           'outfit voting event and a shared prize pool of 6.6 billion '
+                           'Polychromes. For fans of free online games, anime RPGs and trending '
+                           'Android games alike, this is one of the first big gaming moments of '
+                           'the new year.'),
+                          ('h2', 'What is Zenless Zone Zero 3.5 “In Our Times”?'),
+                          ('p',
+                           'Version 3.5 arrives at a turning point for the story. Roscaelifer’s '
+                           'anniversary coincides with Gilded Carrot Day, and now that the crisis '
+                           'has passed, the Celestial Nexus is opening its arms to New Eridu more '
+                           'than ever. After the Hive Lord Hollow’s eruption, the Proxy and their '
+                           'companions worked with the Sunbringers to untangle conspiracies and '
+                           'edge closer to the hidden truth behind the first-generation Void '
+                           'Hunters and New Eridu itself. With the danger resolved, the '
+                           'Sunbringers have decided to revive the Roscaelifer Completion '
+                           'Anniversary as a symbol of rebirth, inviting audiences and performers '
+                           'from across New Eridu to celebrate. HoYoverse describes it plainly: '
+                           'one chapter ends and a new one begins.'),
+                          ('p',
+                           'The celebration is not just decoration, either. Anomalies left in the '
+                           'Hive Lord Hollow’s wake are creating new challenges for the Rosetta '
+                           'Data calculations, familiar faces who once stood against the Proxy '
+                           'will return, and a version 3.5 lore trailer will offer a first glimpse '
+                           'of the new chapter as the Proxy prepares to journey into a new world. '
+                           'In other words, “In Our Times” is both a festival and a bridge: it '
+                           'rewards players who followed the Sunbringer arc while setting up '
+                           'whatever comes next. If you love story-driven adventures you can start '
+                           'instantly, our {cat:arcade|arcade games} and fast action titles such '
+                           'as {game:monster-survivors|Monster Survivors} deliver that same '
+                           'pick-up-and-play energy in the browser.'),
+                          ('h2', 'Cecilia: the retired diva returns as a Wind Support Agent'),
+                          ('p',
+                           'The emotional centre of version 3.5 is Cecilia. Formerly the '
+                           'celebrated songstress Cersea, she has long been retired from the '
+                           'stage, and she has now received an invitation to perform at the '
+                           'revived anniversary celebration. Whether she can make peace with her '
+                           'past and sing again is, as HoYoverse teases, still up in the air — a '
+                           'storyline that gives the festival real heart. In combat, Cecilia is a '
+                           'new S-Rank Wind Support Agent who buffs the whole squad with '
+                           'coordinated attacks and EX Special Attacks. After using an EX Special '
+                           'Attack she enters a special state that raises the squad’s CRIT DMG '
+                           'while she accumulates her own specific resource.'),
+                          ('p',
+                           'Once that resource is full, Cecilia can unleash a second-stage EX '
+                           'Special Attack that deploys an Ether Veil for the squad and '
+                           'continuously grants an ATK bonus. That design makes her far more than '
+                           'a passive buffer: she rewards active play, timing her strongest '
+                           'moments to lift the entire team. Once version 3.5 goes live, Proxies '
+                           'can obtain Cecilia and her Exclusive W-Engine, Seadream Pearl, through '
+                           'the new Signal Search channels in the first half of the version, where '
+                           'Vivian and her Exclusive W-Engine also return as a rerun. Cecilia even '
+                           'launches with a brand-new outfit, Tidestained Melody, joined by new '
+                           'Agent avatars, Trust Events, dynamic wallpapers, a fresh sidebar theme '
+                           'and a pendant. Music lovers will appreciate the theme — and can keep '
+                           'the rhythm going between sessions in our {game:beat-maker-studio|Beat '
+                           'Maker Studio}.'),
+                          ('h2', 'Hugie Hermond: the reporter who weaponises newspapers'),
+                          ('p',
+                           'The second new Agent could hardly be more different. Hugie Hermond of '
+                           'the Ridu Times is an S-Rank Ice Rupture Agent who turns newspapers '
+                           'into weapons and excels at consecutive attacks. She racks up combos to '
+                           'unleash a devastating finishing move and can summon a stand-in to '
+                           'swarm her enemies, which should make her one of the most visually '
+                           'playful fighters in the roster. A journalist hero fits the version’s '
+                           'title perfectly: “In Our Times” is about stories, headlines and who '
+                           'gets to tell them, and Hugie literally fights with the news.'),
+                          ('p',
+                           'Hugie’s Signal Search channel arrives in the second half of version '
+                           '3.5, alongside her Exclusive W-Engine, Featherveil Bite, while '
+                           'Remielle and her Exclusive W-Engine return as the second-half rerun. '
+                           'That split gives players a clear saving plan: pull for the diva first, '
+                           'then decide whether the reporter is worth the rest of your '
+                           'Polychromes. It is the classic live-service rhythm done well — two '
+                           'distinct playstyles, two reruns for anyone who missed them, and enough '
+                           'event income in between to make both feel reachable.'),
+                          ('h2', 'Gilded Carrot Day: fireworks, hide-and-seek and a great heist'),
+                          ('p',
+                           'The annual Gilded Carrot Day kicks off alongside Roscaelifer’s '
+                           'anniversary, and the featured event is a mystery: in “Extra! Extra! '
+                           'The Great Firework Heist!”, the fireworks meant for the Yearlight '
+                           'Ceremony vanish without a trace, sending the Hermond sisters on the '
+                           'case — only for the clues to point straight at the Angels of Delusion. '
+                           'Over at Lumina Square, the fairgrounds open activities such as “Ridu '
+                           'Hide & Seek” and “Great En-Nah Charge”, and Proxies can try the '
+                           'classic festival ring toss in “Luck and Fortune Are All Around”. These '
+                           'lighter mini-games are exactly the kind of short, joyful sessions that '
+                           'free online games do best.'),
+                          ('p',
+                           'There is plenty for combat-focused players too. Enigma of the '
+                           'Labyrinth launches a brand-new season called Data Catcher, '
+                           'Annihilation Simulacrum welcomes three strong enemies with distinct '
+                           'mechanics, and “Operation: Top-Rank Expose” invites Proxies to join '
+                           'Hugie in pulling back the curtain on the Simulation Combat '
+                           'leaderboards. Clearing these events rewards a limited W-Engine, an '
+                           'avatar, a badge and Polychromes. Meanwhile, in “Gilded Fortune’s '
+                           'Lumina Gift!”, players complete store check-ins and riddle-solving '
+                           'missions to claim Lucky Money, with familiar Agents appearing around '
+                           'Lumina Square. Festival, mystery, mini-games and endgame challenges '
+                           'all in one version — that breadth is why updates like this keep a live '
+                           'game feeling alive.'),
+                          ('h2',
+                           '6.6 billion Polychromes, a free outfit vote and Robin still free'),
+                          ('p',
+                           'The rewards headline is enormous: the Polychromes sharing event “6.6 '
+                           'Billion: Speed Rush” expands its prize pool to 6.6 billion '
+                           'Polychromes. Participants can share in a prize pool of 1 billion '
+                           'Polychromes per day, and winners can split an extra 100 million '
+                           'Polychromes on top of that. It is a lottery-style celebration rather '
+                           'than a guaranteed payout, but as a festival spectacle it is hard to '
+                           'beat. On top of that, the new free outfit voting event “Ridu Fashion '
+                           'Project” showcases outfit designs for three Agents — Lucia, Dialyn and '
+                           'Zhao — and the outfit with the most votes will later be given to all '
+                           'Proxies as a free gift. Letting the community choose a free reward is '
+                           'a smart, generous touch.'),
+                          ('p',
+                           'The generosity continues in the details. During Gilded Carrot Day, '
+                           'Proxies can claim an extra 10 Encrypted Master Tapes through the '
+                           'in-version check-in event, and the first-half and second-half check-in '
+                           'events distribute 10 Encrypted Master Tapes and 10 Boopons as usual. '
+                           'The Honkai: Star Rail crossover limited S-Rank Agent Robin can still '
+                           'be claimed simply by logging in during version 3.5, arriving with the '
+                           'materials to level her to 40 instantly and a Drive Disc set with '
+                           'suitable Main Stats. And the 1,600 Polychromes bonus announced in '
+                           'version 3.4 becomes claimable from 1 January 2027 by logging in daily '
+                           '— a New Year gift before the update even lands.'),
+                          ('h2', 'Why this update matters for free-to-play and free online games'),
+                          ('p',
+                           'Version 3.5 shows what a healthy free-to-play game does at a story '
+                           'turning point: it celebrates with its players instead of just selling '
+                           'to them. A free outfit chosen by vote, a free crossover Agent still '
+                           'claimable, daily login Polychromes, festival mini-games and a shared '
+                           'prize pool all say the same thing — your time here is valued. Zenless '
+                           'Zone Zero asks for attention rather than an upfront price, on '
+                           'everything from PlayStation and Xbox to PC and Android, and “In Our '
+                           'Times” is designed to earn that attention with characters players '
+                           'already care about.'),
+                          ('p',
+                           'That same principle powers GoPlayNova, where more than 120 free online '
+                           'games start instantly in the browser with no download, no account and '
+                           'new games added all the time. Whether you spend January chasing '
+                           'fireworks in New Eridu, building combos in {game:jewel-quest|Jewel '
+                           'Quest} or claiming territory in {game:territory-io-arena|Territory.io '
+                           'Arena}, the best free games respect the player’s time and wallet '
+                           'alike. We will keep following the biggest releases of 2027 in our '
+                           '{articles|gaming articles} — and version 3.5, launching 13 January, is '
+                           'a very strong way to start the year.'),
+                          ('h2', 'Frequently asked questions about Zenless Zone Zero 3.5'),
+                          ('p',
+                           'When does Zenless Zone Zero version 3.5 launch? “In Our Times” '
+                           'launches worldwide on 13 January 2027, as announced by HoYoverse on 30 '
+                           'December 2026, on PlayStation 5, Xbox Series X|S, PC, iOS and '
+                           'Android.'),
+                          ('p',
+                           'Who are the new Agents in version 3.5? Cecilia, an S-Rank Wind Support '
+                           'Agent and retired diva, arrives in the first half with her Exclusive '
+                           'W-Engine Seadream Pearl, alongside a Vivian rerun. Hugie Hermond, an '
+                           'S-Rank Ice Rupture Agent and Ridu Times reporter, arrives in the '
+                           'second half with Featherveil Bite, alongside a Remielle rerun.'),
+                          ('p',
+                           'What is the 6.6 billion Polychromes event? “6.6 Billion: Speed Rush” '
+                           'is a Polychromes sharing event with a total prize pool of 6.6 billion '
+                           'Polychromes: participants share 1 billion Polychromes per day, and '
+                           'winners can split an extra 100 million on top.'),
+                          ('p',
+                           'Can I still get Robin for free? Yes. The Honkai: Star Rail crossover '
+                           'limited S-Rank Agent Robin can still be claimed by logging in during '
+                           'version 3.5, with materials to level her to 40 and a suitable Drive '
+                           'Disc set included. The “Ridu Fashion Project” vote will also give the '
+                           'winning outfit for Lucia, Dialyn or Zhao to all Proxies for free.')]},
+          'ar': {'title': 'Zenless Zone Zero 3.5 «In Our Times» تنطلق في 13 يناير: سيسيليا وهيوجي '
+                          'و6.6 مليار بوليكروم',
+                 'excerpt': 'أعلنت HoYoverse في 30 ديسمبر أن الإصدار 3.5 من Zenless Zone Zero '
+                            'بعنوان «In Our Times» ينطلق في 13 يناير 2027 مع عميلتين جديدتين من '
+                            'رتبة S هما المغنية المعتزلة سيسيليا والصحفية هيوجي هيرموند، وفعاليات '
+                            'يوم الجزر المذهّب، وتصويت على زي مجاني، ومجموع جوائز يبلغ 6.6 مليار '
+                            'بوليكروم للمشاركة.',
+                 'seo_title': 'Zenless Zone Zero 3.5 In Our Times: تاريخ الإطلاق وسيسيليا وهيوجي | '
+                              'أخبار ألعاب مجانية أونلاين',
+                 'seo_desc': 'ينطلق Zenless Zone Zero 3.5 في 13 يناير 2027 مع سيسيليا وهيوجي ويوم '
+                             'الجزر المذهّب و6.6 مليار بوليكروم. الدليل الكامل، إضافة إلى ألعاب '
+                             'مجانية أونلاين للعب الآن.',
+                 'body': [('p',
+                           'الإصدار 3.5 من Zenless Zone Zero في طريقه رسميًا، ويبدو أنه احتفال '
+                           'بامتياز. أعلنت HoYoverse في 30 ديسمبر 2026 أن التحديث الرئيسي المقبل '
+                           'للعبة تقمّص الأدوار والحركة ذات الخيال الحضري، بعنوان «In Our Times»، '
+                           'ينطلق عالميًا في 13 يناير 2027 على PlayStation 5 وXbox Series X|S '
+                           'والحاسوب وiOS وAndroid. تتصدّر الإصدار عميلتان جديدتان من رتبة S: '
+                           'سيسيليا، المغنية المعتزلة منذ زمن والعائدة إلى المسرح، وهيوجي هيرموند، '
+                           'الصحفية التي تحوّل الصحف حرفيًا إلى أسلحة، إلى جانب مهرجان يوم الجزر '
+                           'المذهّب السنوي، وفعالية تصويت على زي مجاني، ومجموع جوائز مشترك يبلغ '
+                           '6.6 مليار بوليكروم. لمحبي ألعاب مجانية أونلاين وألعاب الأنمي وألعاب '
+                           'أندرويد الرائجة، هذه واحدة من أكبر لحظات الألعاب في بداية العام '
+                           'الجديد.'),
+                          ('h2', 'ما هو الإصدار 3.5 «In Our Times» من Zenless Zone Zero؟'),
+                          ('p',
+                           'يصل الإصدار 3.5 عند نقطة تحوّل في القصة. تتزامن ذكرى روسكيليفر مع يوم '
+                           'الجزر المذهّب، والآن بعد انتهاء الأزمة، تفتح Celestial Nexus ذراعيها '
+                           'لمدينة نيو إريدو أكثر من أي وقت مضى. بعد انفجار Hive Lord Hollow، عمل '
+                           'الوكيل ورفاقه مع Sunbringers على فكّ المؤامرات والاقتراب من الحقيقة '
+                           'المخفية خلف الجيل الأول من Void Hunters ونيو إريدو نفسها. ومع زوال '
+                           'الخطر، قرر Sunbringers إحياء ذكرى اكتمال روسكيليفر رمزًا للبعث، ودعوا '
+                           'الجمهور والفنانين من أنحاء نيو إريدو للاحتفال. وتصف HoYoverse الأمر '
+                           'بوضوح: فصل ينتهي وفصل جديد يبدأ.'),
+                          ('p',
+                           'والاحتفال ليس مجرد زخرفة. فالشذوذات التي خلّفها Hive Lord Hollow تخلق '
+                           'تحديات جديدة لحسابات Rosetta Data، ووجوه مألوفة وقفت يومًا ضد الوكيل '
+                           'ستعود، وسيقدّم العرض التمهيدي لقصة الإصدار 3.5 لمحة أولى عن الفصل '
+                           'الجديد بينما يستعد الوكيل للرحيل إلى عالم جديد. بعبارة أخرى، «In Our '
+                           'Times» مهرجان وجسر في آن واحد: يكافئ اللاعبين الذين تابعوا قوس '
+                           'Sunbringer ويمهّد لما هو قادم. وإذا كنت تحب المغامرات القصصية التي '
+                           'تبدأ فورًا، فإن {cat:arcade|ألعاب الأركيد} لدينا وألعاب الحركة السريعة '
+                           'مثل {game:monster-survivors|Monster Survivors} تقدّم الطاقة نفسها في '
+                           'المتصفح.'),
+                          ('h2', 'سيسيليا: المغنية المعتزلة تعود عميلة دعم من عنصر الرياح'),
+                          ('p',
+                           'القلب العاطفي للإصدار 3.5 هو سيسيليا. كانت في السابق المغنية الشهيرة '
+                           'سيرسيا، واعتزلت المسرح منذ زمن طويل، وقد تلقّت الآن دعوة للغناء في '
+                           'احتفال الذكرى المُحيا. وهل تستطيع التصالح مع ماضيها والغناء مجددًا؟ '
+                           'هذا ما تتركه HoYoverse معلّقًا، في قصة تمنح المهرجان قلبًا حقيقيًا. في '
+                           'القتال، سيسيليا عميلة دعم جديدة من رتبة S وعنصر الرياح، تعزّز الفريق '
+                           'كله بهجمات منسّقة وهجمات خاصة EX. وبعد استخدام هجوم خاص EX تدخل حالة '
+                           'خاصة ترفع ضرر الضربات الحرجة للفريق كله بينما تجمع موردها الخاص.'),
+                          ('p',
+                           'وحين يمتلئ ذلك المورد، تستطيع سيسيليا إطلاق هجوم خاص EX من المرحلة '
+                           'الثانية ينشر Ether Veil للفريق ويمنح مكافأة هجوم مستمرة. هذا التصميم '
+                           'يجعلها أكثر بكثير من معزّزة سلبية: فهي تكافئ اللعب النشط وتوقيت أقوى '
+                           'لحظاتها لرفع الفريق بأكمله. وبمجرد انطلاق الإصدار 3.5، يمكن للوكلاء '
+                           'الحصول على سيسيليا ومحركها الحصري Seadream Pearl عبر قنوات Signal '
+                           'Search الجديدة في النصف الأول من الإصدار، حيث تعود فيفيان ومحركها '
+                           'الحصري أيضًا. بل تنطلق سيسيليا بزي جديد كليًا هو Tidestained Melody، '
+                           'مع صور رمزية جديدة للعملاء وفعاليات ثقة وخلفيات ديناميكية وسمة شريط '
+                           'جانبي جديدة وقلادة. عشاق الموسيقى سيقدّرون الفكرة، ويمكنهم مواصلة '
+                           'الإيقاع بين الجلسات في {game:beat-maker-studio|Beat Maker Studio}.'),
+                          ('h2', 'هيوجي هيرموند: الصحفية التي تحوّل الصحف إلى أسلحة'),
+                          ('p',
+                           'العميلة الجديدة الثانية مختلفة تمامًا. هيوجي هيرموند من صحيفة Ridu '
+                           'Times عميلة تمزيق من رتبة S وعنصر الجليد، تحوّل الصحف إلى أسلحة وتتفوق '
+                           'في الهجمات المتتالية. تجمع الضربات المتسلسلة لتطلق حركة ختامية مدمّرة، '
+                           'وتستطيع استدعاء بديل يغمر أعداءها، ما سيجعلها من أكثر المقاتلات مرحًا '
+                           'بصريًا في القائمة. وبطلة صحفية تناسب عنوان الإصدار تمامًا: «In Our '
+                           'Times» يدور حول القصص والعناوين ومن يرويها، وهيوجي تقاتل حرفيًا '
+                           'بالأخبار.'),
+                          ('p',
+                           'تصل قناة Signal Search الخاصة بهيوجي في النصف الثاني من الإصدار 3.5، '
+                           'إلى جانب محركها الحصري Featherveil Bite، بينما تعود ريمييل ومحركها '
+                           'الحصري في النصف الثاني. هذا التقسيم يمنح اللاعبين خطة ادخار واضحة: '
+                           'اسحب للمغنية أولًا، ثم قرّر إن كانت الصحفية تستحق بقية البوليكروم '
+                           'لديك. إنه إيقاع الألعاب الخدمية الكلاسيكي بأفضل صوره: أسلوبا لعب '
+                           'مختلفان، وعودتان لمن فاتتهما، ودخل فعاليات كافٍ بينهما ليبدو الهدفان '
+                           'في المتناول.'),
+                          ('h2', 'يوم الجزر المذهّب: ألعاب نارية وغميضة وسرقة كبرى'),
+                          ('p',
+                           'ينطلق يوم الجزر المذهّب السنوي إلى جانب ذكرى روسكيليفر، والفعالية '
+                           'الرئيسية لغز: في «Extra! Extra! The Great Firework Heist!» تختفي '
+                           'الألعاب النارية المخصصة لحفل Yearlight دون أثر، فتنطلق الأختان هيرموند '
+                           'في التحقيق، لتقود الأدلة مباشرة إلى Angels of Delusion. وفي ساحة '
+                           'لومينا، تفتح أرض المعارض أنشطة مثل «Ridu Hide & Seek» و«Great En-Nah '
+                           'Charge»، ويمكن للوكلاء تجربة لعبة رمي الحلقات الكلاسيكية في «Luck and '
+                           'Fortune Are All Around». هذه الألعاب المصغرة الخفيفة هي بالضبط نوع '
+                           'الجلسات القصيرة المبهجة التي تتقنها ألعاب مجانية أونلاين.'),
+                          ('p',
+                           'وهناك الكثير للاعبين المحبين للقتال أيضًا. تطلق Enigma of the '
+                           'Labyrinth موسمًا جديدًا كليًا باسم Data Catcher، وترحّب Annihilation '
+                           'Simulacrum بثلاثة أعداء أقوياء بآليات مميزة، وتدعو «Operation: '
+                           'Top-Rank Expose» الوكلاء للانضمام إلى هيوجي في كشف أسرار لوحات صدارة '
+                           'Simulation Combat. وإكمال هذه الفعاليات يكافئ بمحرك W محدود وصورة '
+                           'رمزية وشارة وبوليكروم. وفي الوقت نفسه، في «Gilded Fortune’s Lumina '
+                           'Gift!» يكمل اللاعبون مهام تسجيل المتاجر وحل الألغاز للمطالبة بـLucky '
+                           'Money، مع ظهور عملاء مألوفين حول ساحة لومينا. مهرجان ولغز وألعاب مصغرة '
+                           'وتحديات نهاية لعبة في إصدار واحد: هذا الاتساع هو ما يبقي اللعبة الحية '
+                           'نابضة.'),
+                          ('h2', '6.6 مليار بوليكروم وتصويت على زي مجاني وروبن ما تزال مجانية'),
+                          ('p',
+                           'عنوان المكافآت ضخم: فعالية مشاركة البوليكروم «6.6 Billion: Speed Rush» '
+                           'توسّع مجموع جوائزها إلى 6.6 مليار بوليكروم. يمكن للمشاركين تقاسم مجموع '
+                           'جوائز قدره مليار بوليكروم كل يوم، ويمكن للفائزين تقاسم 100 مليون '
+                           'بوليكروم إضافية فوق ذلك. إنه احتفال بأسلوب اليانصيب لا عائد مضمون، لكن '
+                           'كمشهد مهرجاني يصعب التفوق عليه. وفوق ذلك، تعرض فعالية التصويت على الزي '
+                           'المجاني الجديدة «Ridu Fashion Project» تصاميم أزياء لثلاث عميلات هن '
+                           'لوسيا ودايلين وتشاو، وسيُمنح الزي الحاصل على أكبر عدد من الأصوات '
+                           'لاحقًا لجميع الوكلاء هدية مجانية. السماح للمجتمع باختيار مكافأة مجانية '
+                           'لمسة ذكية وكريمة.'),
+                          ('p',
+                           'ويستمر الكرم في التفاصيل. خلال يوم الجزر المذهّب، يمكن للوكلاء '
+                           'المطالبة بعشرة أشرطة Encrypted Master Tapes إضافية عبر فعالية تسجيل '
+                           'الدخول داخل الإصدار، وتوزّع فعاليتا تسجيل الدخول في النصفين الأول '
+                           'والثاني عشرة أشرطة وعشرة Boopons كالمعتاد. وما تزال روبن، العميلة '
+                           'المحدودة من رتبة S في تعاون Honkai: Star Rail، قابلة للمطالبة بمجرد '
+                           'تسجيل الدخول خلال الإصدار 3.5، مع مواد رفع مستواها إلى 40 فورًا '
+                           'ومجموعة Drive Disc بإحصائيات رئيسية مناسبة. ومكافأة 1600 بوليكروم '
+                           'المعلنة في الإصدار 3.4 تصبح قابلة للمطالبة اعتبارًا من 1 يناير 2027 '
+                           'بتسجيل الدخول يوميًا: هدية رأس سنة قبل وصول التحديث نفسه.'),
+                          ('h2',
+                           'لماذا يهم هذا التحديث ألعاب اللعب المجاني والألعاب المجانية أونلاين؟'),
+                          ('p',
+                           'يُظهر الإصدار 3.5 ما تفعله لعبة مجانية اللعب سليمة عند نقطة تحوّل '
+                           'قصصية: تحتفل مع لاعبيها بدل الاكتفاء بالبيع لهم. زي مجاني يختاره '
+                           'التصويت، وعميلة تعاون مجانية ما تزال قابلة للمطالبة، وبوليكروم تسجيل '
+                           'دخول يومي، وألعاب مهرجان مصغرة، ومجموع جوائز مشترك، كلها تقول الشيء '
+                           'نفسه: وقتك هنا له قيمة. Zenless Zone Zero تطلب الانتباه لا ثمنًا '
+                           'مقدمًا، على كل شيء من PlayStation وXbox إلى الحاسوب وAndroid، و«In Our '
+                           'Times» مصمم ليكسب ذلك الانتباه بشخصيات يهتم بها اللاعبون أصلًا.'),
+                          ('p',
+                           'المبدأ نفسه يحرّك GoPlayNova، حيث تبدأ أكثر من 120 لعبة مجانية أونلاين '
+                           'فورًا في المتصفح دون تنزيل أو حساب، وتُضاف ألعاب جديدة طوال الوقت. '
+                           'سواء قضيت يناير في مطاردة الألعاب النارية في نيو إريدو، أو بناء '
+                           'الضربات المتسلسلة في {game:jewel-quest|Jewel Quest}، أو احتلال الأراضي '
+                           'في {game:territory-io-arena|Territory.io Arena}، فإن أفضل الألعاب '
+                           'المجانية تحترم وقت اللاعب ومحفظته معًا. سنواصل متابعة أكبر إصدارات '
+                           '2027 في {articles|مقالات الألعاب} لدينا، والإصدار 3.5 المنطلق في 13 '
+                           'يناير بداية قوية جدًا للعام.'),
+                          ('h2', 'أسئلة شائعة حول Zenless Zone Zero 3.5'),
+                          ('p',
+                           'متى ينطلق الإصدار 3.5 من Zenless Zone Zero؟ ينطلق «In Our Times» '
+                           'عالميًا في 13 يناير 2027، كما أعلنت HoYoverse في 30 ديسمبر 2026، على '
+                           'PlayStation 5 وXbox Series X|S والحاسوب وiOS وAndroid.'),
+                          ('p',
+                           'من العميلتان الجديدتان في الإصدار 3.5؟ سيسيليا، عميلة دعم من رتبة S '
+                           'وعنصر الرياح ومغنية معتزلة، تصل في النصف الأول مع محركها الحصري '
+                           'Seadream Pearl إلى جانب عودة فيفيان. وهيوجي هيرموند، عميلة تمزيق من '
+                           'رتبة S وعنصر الجليد وصحفية في Ridu Times، تصل في النصف الثاني مع '
+                           'Featherveil Bite إلى جانب عودة ريمييل.'),
+                          ('p',
+                           'ما فعالية 6.6 مليار بوليكروم؟ «6.6 Billion: Speed Rush» فعالية مشاركة '
+                           'بوليكروم بمجموع جوائز إجمالي يبلغ 6.6 مليار بوليكروم: يتقاسم المشاركون '
+                           'مليار بوليكروم كل يوم، ويمكن للفائزين تقاسم 100 مليون إضافية فوق ذلك.'),
+                          ('p',
+                           'هل ما أزال أستطيع الحصول على روبن مجانًا؟ نعم. ما تزال روبن، العميلة '
+                           'المحدودة من رتبة S في تعاون Honkai: Star Rail، قابلة للمطالبة بتسجيل '
+                           'الدخول خلال الإصدار 3.5، مع مواد رفع مستواها إلى 40 ومجموعة Drive Disc '
+                           'مناسبة. وسيمنح تصويت «Ridu Fashion Project» أيضًا الزي الفائز للوسيا '
+                           'أو دايلين أو تشاو لجميع الوكلاء مجانًا.')]},
+          'fr': {'title': 'Zenless Zone Zero 3.5 « In Our Times » arrive le 13 janvier : Cecilia, '
+                          'Hugie et 6,6 milliards de Polychromes',
+                 'excerpt': 'HoYoverse a annoncé le 30 décembre que la version 3.5 de Zenless Zone '
+                            'Zero, « In Our Times », sortira le 13 janvier 2027 avec deux '
+                            'nouvelles Agents de rang S — la diva retraitée Cecilia et la '
+                            'journaliste Hugie Hermond — les événements du Jour de la Carotte '
+                            'dorée, un vote pour une tenue gratuite et une cagnotte de 6,6 '
+                            'milliards de Polychromes à partager.',
+                 'seo_title': 'Zenless Zone Zero 3.5 In Our Times : date, Cecilia, Hugie | Actu '
+                              'jeux en ligne gratuits',
+                 'seo_desc': 'Zenless Zone Zero 3.5 sort le 13 janvier 2027 avec Cecilia, Hugie, '
+                             'le Jour de la Carotte dorée et 6,6 milliards de Polychromes. Guide '
+                             'complet et jeux en ligne gratuits.',
+                 'body': [('p',
+                           'La version 3.5 de Zenless Zone Zero est officiellement en route, et '
+                           'elle ressemble à une fête. HoYoverse a annoncé le 30 décembre 2026 que '
+                           'la prochaine grande mise à jour de son action-RPG d’urban fantasy, '
+                           'intitulée « In Our Times », sortira dans le monde entier le 13 janvier '
+                           '2027 sur PlayStation 5, Xbox Series X|S, PC, iOS et Android. Deux '
+                           'nouvelles Agents de rang S sont à l’affiche — Cecilia, diva retraitée '
+                           'de longue date qui remonte sur scène, et Hugie Hermond, journaliste '
+                           'qui transforme littéralement les journaux en armes — aux côtés du '
+                           'festival annuel du Jour de la Carotte dorée, d’un vote pour une tenue '
+                           'gratuite et d’une cagnotte partagée de 6,6 milliards de Polychromes. '
+                           'Pour les fans de jeux en ligne gratuits, d’anime RPG et de jeux '
+                           'Android tendance, c’est l’un des premiers grands rendez-vous gaming de '
+                           'la nouvelle année.'),
+                          ('h2', 'Qu’est-ce que Zenless Zone Zero 3.5 « In Our Times » ?'),
+                          ('p',
+                           'La version 3.5 arrive à un tournant de l’histoire. L’anniversaire de '
+                           'Roscaelifer coïncide avec le Jour de la Carotte dorée et, la crise '
+                           'étant passée, le Celestial Nexus ouvre plus que jamais ses bras à New '
+                           'Eridu. Après l’éruption du Hive Lord Hollow, le Proxy et ses '
+                           'compagnons ont travaillé avec les Sunbringers pour démêler les '
+                           'complots et s’approcher de la vérité cachée derrière les Void Hunters '
+                           'de première génération et New Eridu elle-même. Le danger écarté, les '
+                           'Sunbringers ont décidé de relancer l’Anniversaire d’achèvement de '
+                           'Roscaelifer comme symbole de renaissance, invitant publics et artistes '
+                           'de tout New Eridu à célébrer. HoYoverse le dit simplement : un '
+                           'chapitre se termine et un nouveau commence.'),
+                          ('p',
+                           'La fête n’est pas qu’un décor. Les anomalies laissées par le Hive Lord '
+                           'Hollow créent de nouveaux défis pour les calculs Rosetta Data, des '
+                           'visages familiers qui s’étaient opposés au Proxy reviendront, et une '
+                           'bande-annonce de lore de la version 3.5 offrira un premier aperçu du '
+                           'nouveau chapitre alors que le Proxy se prépare à voyager vers un '
+                           'nouveau monde. Autrement dit, « In Our Times » est à la fois un '
+                           'festival et un pont : il récompense les joueurs qui ont suivi l’arc '
+                           'des Sunbringers tout en préparant la suite. Si vous aimez les '
+                           'aventures scénarisées qui démarrent instantanément, nos '
+                           '{cat:arcade|jeux d’arcade} et des titres d’action rapides comme '
+                           '{game:monster-survivors|Monster Survivors} offrent la même énergie '
+                           'dans le navigateur.'),
+                          ('h2', 'Cecilia : la diva retraitée revient en Agent Soutien Vent'),
+                          ('p',
+                           'Le cœur émotionnel de la version 3.5, c’est Cecilia. Ancienne '
+                           'chanteuse célèbre sous le nom de Cersea, retirée de la scène depuis '
+                           'longtemps, elle a reçu une invitation à chanter lors de la célébration '
+                           'relancée. Saura-t-elle faire la paix avec son passé et chanter à '
+                           'nouveau ? HoYoverse laisse la question en suspens, donnant au festival '
+                           'un vrai cœur. Au combat, Cecilia est une nouvelle Agent Soutien Vent '
+                           'de rang S qui renforce toute l’équipe avec des attaques coordonnées et '
+                           'des Attaques spéciales EX. Après une Attaque spéciale EX, elle entre '
+                           'dans un état spécial qui augmente les DÉG CRIT de l’équipe pendant '
+                           'qu’elle accumule sa ressource spécifique.'),
+                          ('p',
+                           'Une fois cette ressource pleine, Cecilia peut libérer une Attaque '
+                           'spéciale EX de deuxième stade qui déploie un Ether Veil pour l’équipe '
+                           'et accorde un bonus d’ATQ continu. Ce design en fait bien plus qu’un '
+                           'simple soutien passif : elle récompense le jeu actif, en synchronisant '
+                           'ses moments les plus forts pour soulever toute l’équipe. Dès le '
+                           'lancement de la version 3.5, les Proxies pourront obtenir Cecilia et '
+                           'son W-Engine exclusif, Seadream Pearl, via les nouveaux canaux Signal '
+                           'Search de la première moitié, où Vivian et son W-Engine exclusif '
+                           'reviennent aussi. Cecilia arrive même avec une toute nouvelle tenue, '
+                           'Tidestained Melody, accompagnée de nouveaux avatars d’Agent, '
+                           'd’événements de confiance, de fonds d’écran dynamiques, d’un nouveau '
+                           'thème de barre latérale et d’un pendentif. Les mélomanes apprécieront '
+                           'le thème — et pourront garder le rythme entre les sessions dans notre '
+                           '{game:beat-maker-studio|Beat Maker Studio}.'),
+                          ('h2', 'Hugie Hermond : la journaliste qui arme les journaux'),
+                          ('p',
+                           'La deuxième nouvelle Agent ne pourrait pas être plus différente. Hugie '
+                           'Hermond, du Ridu Times, est une Agent Rupture Glace de rang S qui '
+                           'transforme les journaux en armes et excelle dans les attaques '
+                           'consécutives. Elle enchaîne les combos pour libérer un coup final '
+                           'dévastateur et peut invoquer un double pour submerger ses ennemis, ce '
+                           'qui devrait en faire l’une des combattantes les plus ludiques '
+                           'visuellement. Une héroïne journaliste colle parfaitement au titre de '
+                           'la version : « In Our Times » parle d’histoires, de gros titres et de '
+                           'qui les raconte, et Hugie se bat littéralement avec l’actualité.'),
+                          ('p',
+                           'Le canal Signal Search de Hugie arrive dans la deuxième moitié de la '
+                           'version 3.5, avec son W-Engine exclusif Featherveil Bite, tandis que '
+                           'Remielle et son W-Engine exclusif reviennent en deuxième moitié. Ce '
+                           'découpage donne aux joueurs un plan d’épargne clair : invoquer d’abord '
+                           'la diva, puis décider si la journaliste vaut le reste de vos '
+                           'Polychromes. C’est le rythme classique du jeu-service réussi — deux '
+                           'styles de jeu distincts, deux reruns pour ceux qui les avaient '
+                           'manqués, et assez de revenus d’événements entre les deux pour que les '
+                           'deux semblent accessibles.'),
+                          ('h2',
+                           'Jour de la Carotte dorée : feux d’artifice, cache-cache et grand '
+                           'casse'),
+                          ('p',
+                           'Le Jour de la Carotte dorée annuel débute avec l’anniversaire de '
+                           'Roscaelifer, et l’événement principal est un mystère : dans « Extra! '
+                           'Extra! The Great Firework Heist! », les feux d’artifice destinés à la '
+                           'Yearlight Ceremony disparaissent sans laisser de trace, envoyant les '
+                           'sœurs Hermond sur l’affaire — avant que les indices ne pointent droit '
+                           'vers les Angels of Delusion. À Lumina Square, la fête foraine ouvre '
+                           'des activités comme « Ridu Hide & Seek » et « Great En-Nah Charge », '
+                           'et les Proxies peuvent tenter le classique lancer d’anneaux dans « '
+                           'Luck and Fortune Are All Around ». Ces mini-jeux légers sont '
+                           'exactement le genre de sessions courtes et joyeuses que les jeux en '
+                           'ligne gratuits réussissent le mieux.'),
+                          ('p',
+                           'Il y en a aussi beaucoup pour les amateurs de combat. Enigma of the '
+                           'Labyrinth lance une toute nouvelle saison appelée Data Catcher, '
+                           'Annihilation Simulacrum accueille trois ennemis puissants aux '
+                           'mécaniques distinctes, et « Operation: Top-Rank Expose » invite les '
+                           'Proxies à rejoindre Hugie pour lever le voile sur les classements de '
+                           'Simulation Combat. Terminer ces événements rapporte un W-Engine '
+                           'limité, un avatar, un badge et des Polychromes. Pendant ce temps, dans '
+                           '« Gilded Fortune’s Lumina Gift! », les joueurs accomplissent des '
+                           'missions de visite de boutiques et d’énigmes pour réclamer du Lucky '
+                           'Money, avec des Agents familiers autour de Lumina Square. Festival, '
+                           'mystère, mini-jeux et défis endgame dans une seule version : cette '
+                           'ampleur garde un jeu vivant vraiment vivant.'),
+                          ('h2',
+                           '6,6 milliards de Polychromes, un vote de tenue gratuite et Robin '
+                           'toujours gratuite'),
+                          ('p',
+                           'Le titre des récompenses est énorme : l’événement de partage de '
+                           'Polychromes « 6.6 Billion: Speed Rush » porte sa cagnotte à 6,6 '
+                           'milliards de Polychromes. Les participants peuvent partager une '
+                           'cagnotte d’un milliard de Polychromes par jour, et les gagnants '
+                           'peuvent se partager 100 millions de Polychromes supplémentaires. C’est '
+                           'une célébration façon loterie plutôt qu’un gain garanti, mais comme '
+                           'spectacle de festival, difficile de faire mieux. En plus, le nouvel '
+                           'événement de vote de tenue gratuite « Ridu Fashion Project » présente '
+                           'des designs pour trois Agents — Lucia, Dialyn et Zhao — et la tenue la '
+                           'plus votée sera ensuite offerte à tous les Proxies. Laisser la '
+                           'communauté choisir une récompense gratuite est une touche intelligente '
+                           'et généreuse.'),
+                          ('p',
+                           'La générosité continue dans les détails. Pendant le Jour de la Carotte '
+                           'dorée, les Proxies peuvent réclamer 10 Encrypted Master Tapes '
+                           'supplémentaires via l’événement de connexion de la version, et les '
+                           'événements de connexion des deux moitiés distribuent 10 Encrypted '
+                           'Master Tapes et 10 Boopons comme d’habitude. Robin, l’Agent limitée de '
+                           'rang S de la collaboration Honkai: Star Rail, peut toujours être '
+                           'réclamée en se connectant pendant la version 3.5, avec les matériaux '
+                           'pour la monter au niveau 40 instantanément et un set de Drive Disc aux '
+                           'statistiques principales adaptées. Et le bonus de 1 600 Polychromes '
+                           'annoncé en version 3.4 devient réclamable dès le 1er janvier 2027 en '
+                           'se connectant chaque jour — un cadeau du Nouvel An avant même '
+                           'l’arrivée de la mise à jour.'),
+                          ('h2',
+                           'Pourquoi cette mise à jour compte pour le free-to-play et les jeux en '
+                           'ligne gratuits'),
+                          ('p',
+                           'La version 3.5 montre ce qu’un free-to-play en bonne santé fait à un '
+                           'tournant scénaristique : il célèbre avec ses joueurs au lieu de '
+                           'simplement leur vendre quelque chose. Une tenue gratuite choisie par '
+                           'vote, une Agent de collaboration gratuite toujours réclamable, des '
+                           'Polychromes de connexion quotidienne, des mini-jeux de festival et une '
+                           'cagnotte partagée disent tous la même chose — votre temps ici a de la '
+                           'valeur. Zenless Zone Zero demande de l’attention plutôt qu’un prix '
+                           'd’entrée, de PlayStation et Xbox au PC et à Android, et « In Our Times '
+                           '» est conçu pour mériter cette attention avec des personnages que les '
+                           'joueurs aiment déjà.'),
+                          ('p',
+                           'Le même principe anime GoPlayNova, où plus de 120 jeux en ligne '
+                           'gratuits démarrent instantanément dans le navigateur, sans '
+                           'téléchargement ni compte, avec de nouveaux jeux ajoutés en permanence. '
+                           'Que vous passiez janvier à chasser les feux d’artifice à New Eridu, à '
+                           'enchaîner les combos dans {game:jewel-quest|Jewel Quest} ou à '
+                           'conquérir du territoire dans {game:territory-io-arena|Territory.io '
+                           'Arena}, les meilleurs jeux gratuits respectent à la fois le temps et '
+                           'le portefeuille du joueur. Nous continuerons à suivre les plus grosses '
+                           'sorties de 2027 dans nos {articles|articles gaming} — et la version '
+                           '3.5, le 13 janvier, est une très belle façon de commencer l’année.'),
+                          ('h2', 'Questions fréquentes sur Zenless Zone Zero 3.5'),
+                          ('p',
+                           'Quand sort la version 3.5 de Zenless Zone Zero ? « In Our Times » sort '
+                           'dans le monde entier le 13 janvier 2027, comme annoncé par HoYoverse '
+                           'le 30 décembre 2026, sur PlayStation 5, Xbox Series X|S, PC, iOS et '
+                           'Android.'),
+                          ('p',
+                           'Qui sont les nouvelles Agents de la version 3.5 ? Cecilia, Agent '
+                           'Soutien Vent de rang S et diva retraitée, arrive en première moitié '
+                           'avec son W-Engine exclusif Seadream Pearl, aux côtés d’un rerun de '
+                           'Vivian. Hugie Hermond, Agent Rupture Glace de rang S et journaliste du '
+                           'Ridu Times, arrive en deuxième moitié avec Featherveil Bite, aux côtés '
+                           'd’un rerun de Remielle.'),
+                          ('p',
+                           'Qu’est-ce que l’événement des 6,6 milliards de Polychromes ? « 6.6 '
+                           'Billion: Speed Rush » est un événement de partage de Polychromes avec '
+                           'une cagnotte totale de 6,6 milliards : les participants partagent un '
+                           'milliard de Polychromes par jour, et les gagnants peuvent se partager '
+                           '100 millions supplémentaires.'),
+                          ('p',
+                           'Puis-je encore obtenir Robin gratuitement ? Oui. Robin, l’Agent '
+                           'limitée de rang S de la collaboration Honkai: Star Rail, peut toujours '
+                           'être réclamée en se connectant pendant la version 3.5, avec les '
+                           'matériaux pour la monter au niveau 40 et un set de Drive Disc adapté. '
+                           'Le vote « Ridu Fashion Project » offrira aussi la tenue gagnante de '
+                           'Lucia, Dialyn ou Zhao à tous les Proxies gratuitement.')]},
+          'es': {'title': 'Zenless Zone Zero 3.5 «In Our Times» llega el 13 de enero: Cecilia, '
+                          'Hugie y 6.600 millones de Policromos',
+                 'excerpt': 'HoYoverse anunció el 30 de diciembre que la versión 3.5 de Zenless '
+                            'Zone Zero, «In Our Times», se lanza el 13 de enero de 2027 con dos '
+                            'nuevas Agentes de rango S —la diva retirada Cecilia y la periodista '
+                            'Hugie Hermond—, los eventos del Día de la Zanahoria Dorada, una '
+                            'votación de atuendo gratis y un bote de 6.600 millones de Policromos '
+                            'para compartir.',
+                 'seo_title': 'Zenless Zone Zero 3.5 In Our Times: fecha, Cecilia, Hugie | '
+                              'Noticias de juegos gratis online',
+                 'seo_desc': 'Zenless Zone Zero 3.5 se lanza el 13 de enero de 2027 con Cecilia, '
+                             'Hugie, el Día de la Zanahoria Dorada y 6.600 millones de Policromos. '
+                             'Guía completa y juegos gratis online.',
+                 'body': [('p',
+                           'La versión 3.5 de Zenless Zone Zero ya está oficialmente en camino, y '
+                           'suena a celebración. HoYoverse anunció el 30 de diciembre de 2026 que '
+                           'la próxima gran actualización de su RPG de acción de fantasía urbana, '
+                           'titulada «In Our Times», se lanza en todo el mundo el 13 de enero de '
+                           '2027 en PlayStation 5, Xbox Series X|S, PC, iOS y Android. Dos nuevas '
+                           'Agentes de rango S encabezan la versión —Cecilia, una diva retirada '
+                           'desde hace tiempo que vuelve al escenario, y Hugie Hermond, una '
+                           'periodista que literalmente convierte los periódicos en armas— junto '
+                           'al festival anual del Día de la Zanahoria Dorada, una votación de '
+                           'atuendo gratis y un bote compartido de 6.600 millones de Policromos. '
+                           'Para los fans de los juegos gratis online, los RPG de anime y los '
+                           'juegos de Android de moda, es uno de los primeros grandes momentos del '
+                           'año nuevo.'),
+                          ('h2', '¿Qué es Zenless Zone Zero 3.5 «In Our Times»?'),
+                          ('p',
+                           'La versión 3.5 llega en un punto de inflexión de la historia. El '
+                           'aniversario de Roscaelifer coincide con el Día de la Zanahoria Dorada '
+                           'y, ahora que la crisis ha pasado, el Celestial Nexus abre sus brazos a '
+                           'Nueva Eridu más que nunca. Tras la erupción del Hive Lord Hollow, el '
+                           'Proxy y sus compañeros trabajaron con los Sunbringers para desentrañar '
+                           'conspiraciones y acercarse a la verdad oculta tras los Void Hunters de '
+                           'primera generación y la propia Nueva Eridu. Con el peligro resuelto, '
+                           'los Sunbringers han decidido revivir el Aniversario de Finalización de '
+                           'Roscaelifer como símbolo de renacimiento, invitando a público y '
+                           'artistas de toda Nueva Eridu a celebrar. HoYoverse lo dice claro: un '
+                           'capítulo termina y otro comienza.'),
+                          ('p',
+                           'La celebración no es solo decoración. Las anomalías que dejó el Hive '
+                           'Lord Hollow crean nuevos desafíos para los cálculos Rosetta Data, '
+                           'caras conocidas que una vez se opusieron al Proxy volverán, y un '
+                           'tráiler de lore de la versión 3.5 ofrecerá un primer vistazo al nuevo '
+                           'capítulo mientras el Proxy se prepara para viajar a un mundo nuevo. En '
+                           'otras palabras, «In Our Times» es festival y puente a la vez: '
+                           'recompensa a quienes siguieron el arco Sunbringer y prepara lo que '
+                           'viene. Si te gustan las aventuras con historia que empiezan al '
+                           'instante, nuestros {cat:arcade|juegos arcade} y títulos de acción '
+                           'rápida como {game:monster-survivors|Monster Survivors} ofrecen esa '
+                           'misma energía en el navegador.'),
+                          ('h2', 'Cecilia: la diva retirada vuelve como Agente de Apoyo de Viento'),
+                          ('p',
+                           'El centro emocional de la versión 3.5 es Cecilia. Antes la celebrada '
+                           'cantante Cersea, lleva mucho tiempo retirada del escenario y ahora ha '
+                           'recibido una invitación para cantar en la celebración revivida. Si '
+                           'podrá hacer las paces con su pasado y cantar de nuevo es, como insinúa '
+                           'HoYoverse, algo aún en el aire: una historia que da corazón al '
+                           'festival. En combate, Cecilia es una nueva Agente de Apoyo de Viento '
+                           'de rango S que potencia a todo el equipo con ataques coordinados y '
+                           'Ataques Especiales EX. Tras usar un Ataque Especial EX entra en un '
+                           'estado especial que aumenta el DAÑO CRÍT de todo el equipo mientras '
+                           'acumula su recurso específico.'),
+                          ('p',
+                           'Cuando ese recurso se llena, Cecilia puede desatar un Ataque Especial '
+                           'EX de segunda etapa que despliega un Ether Veil para el equipo y '
+                           'otorga una bonificación de ATQ continua. Ese diseño la convierte en '
+                           'mucho más que un apoyo pasivo: recompensa el juego activo, '
+                           'sincronizando sus momentos más fuertes para elevar a todo el equipo. '
+                           'Cuando la versión 3.5 esté en vivo, los Proxy podrán obtener a Cecilia '
+                           'y su W-Engine exclusivo, Seadream Pearl, a través de los nuevos '
+                           'canales Signal Search de la primera mitad, donde Vivian y su W-Engine '
+                           'exclusivo también regresan. Cecilia incluso llega con un atuendo '
+                           'nuevo, Tidestained Melody, junto a nuevos avatares de Agente, eventos '
+                           'de Confianza, fondos dinámicos, un nuevo tema de barra lateral y un '
+                           'colgante. Los amantes de la música apreciarán el tema, y podrán '
+                           'mantener el ritmo entre sesiones en nuestro '
+                           '{game:beat-maker-studio|Beat Maker Studio}.'),
+                          ('h2', 'Hugie Hermond: la periodista que convierte periódicos en armas'),
+                          ('p',
+                           'La segunda Agente nueva no podría ser más distinta. Hugie Hermond, del '
+                           'Ridu Times, es una Agente de Ruptura de Hielo de rango S que convierte '
+                           'periódicos en armas y sobresale en ataques consecutivos. Acumula '
+                           'combos para desatar un golpe final devastador y puede invocar un doble '
+                           'para abrumar a sus enemigos, lo que debería convertirla en una de las '
+                           'luchadoras más divertidas visualmente. Una heroína periodista encaja '
+                           'perfectamente con el título de la versión: «In Our Times» trata de '
+                           'historias, titulares y quién los cuenta, y Hugie literalmente pelea '
+                           'con las noticias.'),
+                          ('p',
+                           'El canal Signal Search de Hugie llega en la segunda mitad de la '
+                           'versión 3.5, junto a su W-Engine exclusivo Featherveil Bite, mientras '
+                           'Remielle y su W-Engine exclusivo regresan en la segunda mitad. Esa '
+                           'división da a los jugadores un plan de ahorro claro: tirar primero por '
+                           'la diva y luego decidir si la periodista vale el resto de tus '
+                           'Policromos. Es el ritmo clásico del juego como servicio bien hecho: '
+                           'dos estilos de juego distintos, dos regresos para quien se los perdió '
+                           'y suficiente ingreso de eventos entre ambos para que los dos parezcan '
+                           'alcanzables.'),
+                          ('h2',
+                           'Día de la Zanahoria Dorada: fuegos artificiales, escondite y un gran '
+                           'robo'),
+                          ('p',
+                           'El Día de la Zanahoria Dorada anual comienza junto al aniversario de '
+                           'Roscaelifer, y el evento principal es un misterio: en «Extra! Extra! '
+                           'The Great Firework Heist!», los fuegos artificiales destinados a la '
+                           'Yearlight Ceremony desaparecen sin dejar rastro, enviando a las '
+                           'hermanas Hermond a investigar, solo para que las pistas apunten '
+                           'directamente a los Angels of Delusion. En Lumina Square, la feria abre '
+                           'actividades como «Ridu Hide & Seek» y «Great En-Nah Charge», y los '
+                           'Proxy pueden probar el clásico lanzamiento de aros en «Luck and '
+                           'Fortune Are All Around». Estos minijuegos ligeros son exactamente el '
+                           'tipo de sesiones cortas y alegres que los juegos gratis online hacen '
+                           'mejor.'),
+                          ('p',
+                           'También hay mucho para los amantes del combate. Enigma of the '
+                           'Labyrinth lanza una temporada nueva llamada Data Catcher, Annihilation '
+                           'Simulacrum recibe a tres enemigos fuertes con mecánicas distintas, y '
+                           '«Operation: Top-Rank Expose» invita a los Proxy a unirse a Hugie para '
+                           'destapar las clasificaciones de Simulation Combat. Completar estos '
+                           'eventos recompensa con un W-Engine limitado, un avatar, una insignia y '
+                           'Policromos. Mientras tanto, en «Gilded Fortune’s Lumina Gift!», los '
+                           'jugadores completan misiones de registro en tiendas y acertijos para '
+                           'reclamar Lucky Money, con Agentes conocidos apareciendo por Lumina '
+                           'Square. Festival, misterio, minijuegos y desafíos de endgame en una '
+                           'sola versión: esa amplitud mantiene vivo un juego en vivo.'),
+                          ('h2',
+                           '6.600 millones de Policromos, votación de atuendo gratis y Robin sigue '
+                           'gratis'),
+                          ('p',
+                           'El titular de recompensas es enorme: el evento de reparto de '
+                           'Policromos «6.6 Billion: Speed Rush» amplía su bote a 6.600 millones '
+                           'de Policromos. Los participantes pueden compartir un bote de 1.000 '
+                           'millones de Policromos al día, y los ganadores pueden repartirse 100 '
+                           'millones extra. Es una celebración estilo lotería más que un pago '
+                           'garantizado, pero como espectáculo de festival es difícil de superar. '
+                           'Además, el nuevo evento de votación de atuendo gratis «Ridu Fashion '
+                           'Project» muestra diseños para tres Agentes —Lucia, Dialyn y Zhao— y el '
+                           'atuendo más votado se entregará después a todos los Proxy como regalo '
+                           'gratis. Dejar que la comunidad elija una recompensa gratuita es un '
+                           'toque inteligente y generoso.'),
+                          ('p',
+                           'La generosidad continúa en los detalles. Durante el Día de la '
+                           'Zanahoria Dorada, los Proxy pueden reclamar 10 Encrypted Master Tapes '
+                           'extra a través del evento de inicio de sesión de la versión, y los '
+                           'eventos de inicio de sesión de ambas mitades reparten 10 Encrypted '
+                           'Master Tapes y 10 Boopons como siempre. Robin, la Agente limitada de '
+                           'rango S de la colaboración con Honkai: Star Rail, aún puede reclamarse '
+                           'iniciando sesión durante la versión 3.5, con materiales para subirla '
+                           'al nivel 40 al instante y un set de Drive Disc con estadísticas '
+                           'principales adecuadas. Y el bono de 1.600 Policromos anunciado en la '
+                           'versión 3.4 podrá reclamarse desde el 1 de enero de 2027 iniciando '
+                           'sesión a diario: un regalo de Año Nuevo antes incluso de que llegue la '
+                           'actualización.'),
+                          ('h2',
+                           'Por qué esta actualización importa para el free-to-play y los juegos '
+                           'gratis online'),
+                          ('p',
+                           'La versión 3.5 muestra lo que hace un free-to-play sano en un punto de '
+                           'inflexión de la historia: celebra con sus jugadores en lugar de '
+                           'limitarse a venderles algo. Un atuendo gratis elegido por votación, '
+                           'una Agente de colaboración gratis aún reclamable, Policromos por '
+                           'inicio de sesión diario, minijuegos de festival y un bote compartido '
+                           'dicen lo mismo: tu tiempo aquí vale. Zenless Zone Zero pide atención '
+                           'en lugar de un precio por adelantado, de PlayStation y Xbox a PC y '
+                           'Android, y «In Our Times» está diseñado para ganarse esa atención con '
+                           'personajes que los jugadores ya quieren.'),
+                          ('p',
+                           'Ese mismo principio mueve GoPlayNova, donde más de 120 juegos gratis '
+                           'online empiezan al instante en el navegador, sin descarga ni cuenta, '
+                           'con juegos nuevos añadidos todo el tiempo. Ya pases enero persiguiendo '
+                           'fuegos artificiales en Nueva Eridu, encadenando combos en '
+                           '{game:jewel-quest|Jewel Quest} o conquistando territorio en '
+                           '{game:territory-io-arena|Territory.io Arena}, los mejores juegos '
+                           'gratis respetan el tiempo y el bolsillo del jugador. Seguiremos los '
+                           'lanzamientos más grandes de 2027 en nuestros {articles|artículos de '
+                           'videojuegos}, y la versión 3.5, el 13 de enero, es una forma muy '
+                           'fuerte de empezar el año.'),
+                          ('h2', 'Preguntas frecuentes sobre Zenless Zone Zero 3.5'),
+                          ('p',
+                           '¿Cuándo se lanza la versión 3.5 de Zenless Zone Zero? «In Our Times» '
+                           'se lanza en todo el mundo el 13 de enero de 2027, como anunció '
+                           'HoYoverse el 30 de diciembre de 2026, en PlayStation 5, Xbox Series '
+                           'X|S, PC, iOS y Android.'),
+                          ('p',
+                           '¿Quiénes son las nuevas Agentes de la versión 3.5? Cecilia, Agente de '
+                           'Apoyo de Viento de rango S y diva retirada, llega en la primera mitad '
+                           'con su W-Engine exclusivo Seadream Pearl, junto al regreso de Vivian. '
+                           'Hugie Hermond, Agente de Ruptura de Hielo de rango S y periodista del '
+                           'Ridu Times, llega en la segunda mitad con Featherveil Bite, junto al '
+                           'regreso de Remielle.'),
+                          ('p',
+                           '¿Qué es el evento de 6.600 millones de Policromos? «6.6 Billion: Speed '
+                           'Rush» es un evento de reparto de Policromos con un bote total de 6.600 '
+                           'millones: los participantes comparten 1.000 millones al día y los '
+                           'ganadores pueden repartirse 100 millones extra.'),
+                          ('p',
+                           '¿Aún puedo conseguir a Robin gratis? Sí. Robin, la Agente limitada de '
+                           'rango S de la colaboración con Honkai: Star Rail, aún puede reclamarse '
+                           'iniciando sesión durante la versión 3.5, con materiales para subirla '
+                           'al nivel 40 y un set de Drive Disc adecuado. La votación «Ridu Fashion '
+                           'Project» también entregará gratis el atuendo ganador de Lucia, Dialyn '
+                           'o Zhao a todos los Proxy.')]},
+          'pt': {'title': 'Zenless Zone Zero 3.5 «In Our Times» chega a 13 de janeiro: Cecilia, '
+                          'Hugie e 6,6 mil milhões de Policromos',
+                 'excerpt': 'A HoYoverse anunciou a 30 de dezembro que a versão 3.5 de Zenless '
+                            'Zone Zero, «In Our Times», é lançada a 13 de janeiro de 2027 com duas '
+                            'novas Agentes de rank S — a diva reformada Cecilia e a jornalista '
+                            'Hugie Hermond — eventos do Dia da Cenoura Dourada, uma votação de '
+                            'roupa grátis e um prémio de 6,6 mil milhões de Policromos para '
+                            'partilhar.',
+                 'seo_title': 'Zenless Zone Zero 3.5 In Our Times: data, Cecilia, Hugie | Notícias '
+                              'de jogos grátis online',
+                 'seo_desc': 'Zenless Zone Zero 3.5 é lançado a 13 de janeiro de 2027 com Cecilia, '
+                             'Hugie, o Dia da Cenoura Dourada e 6,6 mil milhões de Policromos. '
+                             'Guia completo e jogos grátis online.',
+                 'body': [('p',
+                           'A versão 3.5 de Zenless Zone Zero está oficialmente a caminho, e soa a '
+                           'celebração. A HoYoverse anunciou a 30 de dezembro de 2026 que a '
+                           'próxima grande atualização do seu RPG de ação de fantasia urbana, '
+                           'intitulada «In Our Times», é lançada em todo o mundo a 13 de janeiro '
+                           'de 2027 na PlayStation 5, Xbox Series X|S, PC, iOS e Android. Duas '
+                           'novas Agentes de rank S encabeçam a versão — Cecilia, uma diva '
+                           'reformada há muito que regressa ao palco, e Hugie Hermond, uma '
+                           'jornalista que transforma literalmente jornais em armas — ao lado do '
+                           'festival anual do Dia da Cenoura Dourada, de uma votação de roupa '
+                           'grátis e de um prémio partilhado de 6,6 mil milhões de Policromos. '
+                           'Para os fãs de jogos grátis online, RPGs de anime e jogos Android em '
+                           'tendência, é um dos primeiros grandes momentos do ano novo.'),
+                          ('h2', 'O que é Zenless Zone Zero 3.5 «In Our Times»?'),
+                          ('p',
+                           'A versão 3.5 chega num ponto de viragem da história. O aniversário de '
+                           'Roscaelifer coincide com o Dia da Cenoura Dourada e, agora que a crise '
+                           'passou, o Celestial Nexus abre os braços a Nova Eridu mais do que '
+                           'nunca. Depois da erupção do Hive Lord Hollow, o Proxy e os seus '
+                           'companheiros trabalharam com os Sunbringers para desvendar '
+                           'conspirações e aproximar-se da verdade escondida atrás dos Void '
+                           'Hunters de primeira geração e da própria Nova Eridu. Com o perigo '
+                           'resolvido, os Sunbringers decidiram reviver o Aniversário de Conclusão '
+                           'de Roscaelifer como símbolo de renascimento, convidando público e '
+                           'artistas de toda a Nova Eridu para celebrar. A HoYoverse diz de forma '
+                           'simples: um capítulo termina e outro começa.'),
+                          ('p',
+                           'A celebração não é só decoração. As anomalias deixadas pelo Hive Lord '
+                           'Hollow criam novos desafios para os cálculos Rosetta Data, rostos '
+                           'familiares que um dia se opuseram ao Proxy vão regressar, e um trailer '
+                           'de lore da versão 3.5 oferecerá um primeiro vislumbre do novo capítulo '
+                           'enquanto o Proxy se prepara para viajar para um mundo novo. Por outras '
+                           'palavras, «In Our Times» é festival e ponte ao mesmo tempo: recompensa '
+                           'quem seguiu o arco Sunbringer e prepara o que vem a seguir. Se gostas '
+                           'de aventuras com história que começam instantaneamente, os nossos '
+                           '{cat:arcade|jogos arcade} e títulos de ação rápida como '
+                           '{game:monster-survivors|Monster Survivors} oferecem essa mesma energia '
+                           'no navegador.'),
+                          ('h2',
+                           'Cecilia: a diva reformada regressa como Agente de Suporte de Vento'),
+                          ('p',
+                           'O centro emocional da versão 3.5 é Cecilia. Antiga cantora celebrada '
+                           'com o nome Cersea, reformada do palco há muito, recebeu agora um '
+                           'convite para cantar na celebração revivida. Se conseguirá fazer as '
+                           'pazes com o passado e cantar outra vez é, como a HoYoverse insinua, '
+                           'algo ainda em aberto — uma história que dá coração ao festival. Em '
+                           'combate, Cecilia é uma nova Agente de Suporte de Vento de rank S que '
+                           'reforça toda a equipa com ataques coordenados e Ataques Especiais EX. '
+                           'Depois de usar um Ataque Especial EX, entra num estado especial que '
+                           'aumenta o DANO CRÍT de toda a equipa enquanto acumula o seu recurso '
+                           'específico.'),
+                          ('p',
+                           'Quando esse recurso enche, Cecilia pode libertar um Ataque Especial EX '
+                           'de segunda fase que coloca um Ether Veil para a equipa e concede um '
+                           'bónus de ATQ contínuo. Esse design faz dela muito mais do que um '
+                           'suporte passivo: recompensa o jogo ativo, sincronizando os seus '
+                           'momentos mais fortes para elevar toda a equipa. Quando a versão 3.5 '
+                           'estiver ativa, os Proxy poderão obter Cecilia e o seu W-Engine '
+                           'exclusivo, Seadream Pearl, através dos novos canais Signal Search da '
+                           'primeira metade, onde Vivian e o seu W-Engine exclusivo também '
+                           'regressam. Cecilia chega ainda com uma roupa nova, Tidestained Melody, '
+                           'acompanhada de novos avatares de Agente, eventos de Confiança, papéis '
+                           'de parede dinâmicos, um novo tema de barra lateral e um pendente. Os '
+                           'amantes de música vão apreciar o tema — e podem manter o ritmo entre '
+                           'sessões no nosso {game:beat-maker-studio|Beat Maker Studio}.'),
+                          ('h2', 'Hugie Hermond: a jornalista que transforma jornais em armas'),
+                          ('p',
+                           'A segunda Agente nova não podia ser mais diferente. Hugie Hermond, do '
+                           'Ridu Times, é uma Agente de Ruptura de Gelo de rank S que transforma '
+                           'jornais em armas e se destaca em ataques consecutivos. Acumula combos '
+                           'para libertar um golpe final devastador e pode invocar um duplo para '
+                           'esmagar os inimigos, o que deve torná-la uma das lutadoras mais '
+                           'divertidas visualmente. Uma heroína jornalista encaixa perfeitamente '
+                           'no título da versão: «In Our Times» fala de histórias, manchetes e de '
+                           'quem as conta, e Hugie luta literalmente com as notícias.'),
+                          ('p',
+                           'O canal Signal Search de Hugie chega na segunda metade da versão 3.5, '
+                           'com o seu W-Engine exclusivo Featherveil Bite, enquanto Remielle e o '
+                           'seu W-Engine exclusivo regressam na segunda metade. Essa divisão dá '
+                           'aos jogadores um plano de poupança claro: invocar primeiro a diva e '
+                           'depois decidir se a jornalista vale o resto dos teus Policromos. É o '
+                           'ritmo clássico do jogo como serviço bem feito: dois estilos de jogo '
+                           'distintos, dois regressos para quem os perdeu e rendimento de eventos '
+                           'suficiente entre ambos para que os dois pareçam alcançáveis.'),
+                          ('h2',
+                           'Dia da Cenoura Dourada: fogo de artifício, escondidas e um grande '
+                           'assalto'),
+                          ('p',
+                           'O Dia da Cenoura Dourada anual começa com o aniversário de '
+                           'Roscaelifer, e o evento principal é um mistério: em «Extra! Extra! The '
+                           'Great Firework Heist!», o fogo de artifício destinado à Yearlight '
+                           'Ceremony desaparece sem deixar rasto, enviando as irmãs Hermond para a '
+                           'investigação — até as pistas apontarem diretamente para os Angels of '
+                           'Delusion. Na Lumina Square, a feira abre atividades como «Ridu Hide & '
+                           'Seek» e «Great En-Nah Charge», e os Proxy podem tentar o clássico '
+                           'lançamento de argolas em «Luck and Fortune Are All Around». Estes '
+                           'minijogos leves são exatamente o tipo de sessões curtas e alegres que '
+                           'os jogos grátis online fazem melhor.'),
+                          ('p',
+                           'Também há muito para os amantes de combate. Enigma of the Labyrinth '
+                           'lança uma nova temporada chamada Data Catcher, Annihilation Simulacrum '
+                           'recebe três inimigos fortes com mecânicas distintas, e «Operation: '
+                           'Top-Rank Expose» convida os Proxy a juntarem-se a Hugie para revelar '
+                           'as classificações de Simulation Combat. Completar estes eventos '
+                           'recompensa com um W-Engine limitado, um avatar, um distintivo e '
+                           'Policromos. Entretanto, em «Gilded Fortune’s Lumina Gift!», os '
+                           'jogadores completam missões de registo em lojas e enigmas para '
+                           'reclamar Lucky Money, com Agentes familiares a aparecer pela Lumina '
+                           'Square. Festival, mistério, minijogos e desafios de endgame numa só '
+                           'versão: essa amplitude mantém um jogo vivo realmente vivo.'),
+                          ('h2',
+                           '6,6 mil milhões de Policromos, votação de roupa grátis e Robin '
+                           'continua grátis'),
+                          ('p',
+                           'O título das recompensas é enorme: o evento de partilha de Policromos '
+                           '«6.6 Billion: Speed Rush» alarga o prémio para 6,6 mil milhões de '
+                           'Policromos. Os participantes podem partilhar um prémio de mil milhões '
+                           'de Policromos por dia, e os vencedores podem dividir mais 100 milhões. '
+                           'É uma celebração estilo lotaria, não um pagamento garantido, mas como '
+                           'espetáculo de festival é difícil de superar. Além disso, o novo evento '
+                           'de votação de roupa grátis «Ridu Fashion Project» mostra designs para '
+                           'três Agentes — Lucia, Dialyn e Zhao — e a roupa mais votada será '
+                           'depois oferecida a todos os Proxy. Deixar a comunidade escolher uma '
+                           'recompensa gratuita é um toque inteligente e generoso.'),
+                          ('p',
+                           'A generosidade continua nos detalhes. Durante o Dia da Cenoura '
+                           'Dourada, os Proxy podem reclamar mais 10 Encrypted Master Tapes '
+                           'através do evento de login da versão, e os eventos de login das duas '
+                           'metades distribuem 10 Encrypted Master Tapes e 10 Boopons como '
+                           'habitualmente. Robin, a Agente limitada de rank S da colaboração com '
+                           'Honkai: Star Rail, ainda pode ser reclamada ao iniciar sessão durante '
+                           'a versão 3.5, com materiais para a subir ao nível 40 instantaneamente '
+                           'e um conjunto Drive Disc com estatísticas principais adequadas. E o '
+                           'bónus de 1.600 Policromos anunciado na versão 3.4 pode ser reclamado a '
+                           'partir de 1 de janeiro de 2027 com login diário — um presente de Ano '
+                           'Novo antes mesmo de a atualização chegar.'),
+                          ('h2',
+                           'Porque esta atualização importa para o free-to-play e os jogos grátis '
+                           'online'),
+                          ('p',
+                           'A versão 3.5 mostra o que um free-to-play saudável faz num ponto de '
+                           'viragem da história: celebra com os jogadores em vez de apenas lhes '
+                           'vender algo. Uma roupa grátis escolhida por votação, uma Agente de '
+                           'colaboração grátis ainda reclamável, Policromos de login diário, '
+                           'minijogos de festival e um prémio partilhado dizem o mesmo: o teu '
+                           'tempo aqui vale. Zenless Zone Zero pede atenção em vez de um preço '
+                           'adiantado, da PlayStation e Xbox ao PC e Android, e «In Our Times» foi '
+                           'desenhado para merecer essa atenção com personagens que os jogadores '
+                           'já adoram.'),
+                          ('p',
+                           'O mesmo princípio move a GoPlayNova, onde mais de 120 jogos grátis '
+                           'online começam instantaneamente no navegador, sem download nem conta, '
+                           'com jogos novos adicionados constantemente. Quer passes janeiro a '
+                           'perseguir fogo de artifício em Nova Eridu, a encadear combos em '
+                           '{game:jewel-quest|Jewel Quest} ou a conquistar território em '
+                           '{game:territory-io-arena|Territory.io Arena}, os melhores jogos grátis '
+                           'respeitam o tempo e a carteira do jogador. Continuaremos a acompanhar '
+                           'os maiores lançamentos de 2027 nos nossos {articles|artigos de '
+                           'videojogos} — e a versão 3.5, a 13 de janeiro, é uma forma muito forte '
+                           'de começar o ano.'),
+                          ('h2', 'Perguntas frequentes sobre Zenless Zone Zero 3.5'),
+                          ('p',
+                           'Quando é lançada a versão 3.5 de Zenless Zone Zero? «In Our Times» é '
+                           'lançado em todo o mundo a 13 de janeiro de 2027, como anunciado pela '
+                           'HoYoverse a 30 de dezembro de 2026, na PlayStation 5, Xbox Series X|S, '
+                           'PC, iOS e Android.'),
+                          ('p',
+                           'Quem são as novas Agentes da versão 3.5? Cecilia, Agente de Suporte de '
+                           'Vento de rank S e diva reformada, chega na primeira metade com o seu '
+                           'W-Engine exclusivo Seadream Pearl, ao lado do regresso de Vivian. '
+                           'Hugie Hermond, Agente de Ruptura de Gelo de rank S e jornalista do '
+                           'Ridu Times, chega na segunda metade com Featherveil Bite, ao lado do '
+                           'regresso de Remielle.'),
+                          ('p',
+                           'O que é o evento dos 6,6 mil milhões de Policromos? «6.6 Billion: '
+                           'Speed Rush» é um evento de partilha de Policromos com um prémio total '
+                           'de 6,6 mil milhões: os participantes partilham mil milhões por dia e '
+                           'os vencedores podem dividir mais 100 milhões.'),
+                          ('p',
+                           'Ainda consigo obter Robin grátis? Sim. Robin, a Agente limitada de '
+                           'rank S da colaboração com Honkai: Star Rail, ainda pode ser reclamada '
+                           'ao iniciar sessão durante a versão 3.5, com materiais para a subir ao '
+                           'nível 40 e um conjunto Drive Disc adequado. A votação «Ridu Fashion '
+                           'Project» também oferecerá grátis a roupa vencedora de Lucia, Dialyn ou '
+                           'Zhao a todos os Proxy.')]}}},
+{'date': '2026-12-31',
  'hero': 'tidy-room-cozy-bedroom-puzzle-art.webp',
  'hero_alt': {'ar': 'رسم أصلي لغرفة نوم دافئة تُرتَّب، فيه كتب وملابس وألعاب تطفو ببريق نحو رفوف '
                     'منظمة بجانب هاتف ذكي يعرض لغز ترتيب، مستوحى من Tidy Room!',
