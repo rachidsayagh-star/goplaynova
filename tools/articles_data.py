@@ -16,6 +16,797 @@
 #   {game:<slug>|<label>}  {cat:<slug>|<label>}  {articles|<label>}
 # Arabic copy is Fusha (owner order). No invented statistics or fake news.
 ARTICLES = [
+{'date': '2026-12-31',
+ 'hero': 'tidy-room-cozy-bedroom-puzzle-art.webp',
+ 'hero_alt': {'ar': 'رسم أصلي لغرفة نوم دافئة تُرتَّب، فيه كتب وملابس وألعاب تطفو ببريق نحو رفوف '
+                    'منظمة بجانب هاتف ذكي يعرض لغز ترتيب، مستوحى من Tidy Room!',
+              'en': 'Original illustration of a cozy bedroom being tidied, with books, clothes and '
+                    'toys floating with sparkles into neat shelves beside a smartphone showing a '
+                    'tidy-up puzzle, inspired by Tidy Room!',
+              'es': 'Ilustración original de un dormitorio acogedor ordenándose, con libros, ropa '
+                    'y juguetes flotando con destellos hacia estanterías ordenadas junto a un '
+                    'teléfono con un puzle de orden, inspirada en Tidy Room!',
+              'fr': 'Illustration originale d’une chambre chaleureuse en cours de rangement, avec '
+                    'livres, vêtements et jouets flottant avec des étincelles vers des étagères '
+                    'nettes, à côté d’un smartphone affichant un puzzle de rangement, inspirée de '
+                    'Tidy Room!',
+              'pt': 'Ilustração original de um quarto acolhedor a ser arrumado, com livros, roupas '
+                    'e brinquedos a flutuar com brilhos para prateleiras organizadas ao lado de um '
+                    'telemóvel com um puzzle de arrumação, inspirada em Tidy Room!'},
+ 'hero_kind': 'generated',
+ 'i18n': {'ar': {'body': [('p',
+                           'آخر قصة في قوائم ألعاب الهاتف لعام 2026 ليست لعبة تصويب ولا باتل رويال '
+                           'ولا لعبة تقمص أدوار ضخمة. إنها لعبة ترتيب. فقد كانت Tidy Room! في '
+                           'المركز الأول في قوائم الألعاب المجانية في 95 دولة حتى 29 ديسمبر 2026، '
+                           'وفق تتبع القوائم الذي أوردته مراجعة Game Market Watch المنشورة في 31 '
+                           'ديسمبر، مرتفعة بقوة من 17 دولة فقط قبل أسبوع واحد. الولايات المتحدة '
+                           'واليابان والمملكة المتحدة وألمانيا وكوريا كلها في المركز الأول، '
+                           'واللعبة حاضرة في قوائم أكثر من 170 دولة ومنطقة في المجموع. وبالنسبة '
+                           'إلى محبي ألعاب أونلاين مجانية وألغاز الراحة، فهذه نتيجة مثالية لنهاية '
+                           'العام: في الأسبوع الذي ينظف فيه ملايين الناس بيوتهم استعدادا لرأس '
+                           'السنة، ينزّل العالم لعبة عن وضع غرفة في نظام.'),
+                          ('h2', 'من 17 دولة إلى 95 في أسبوع واحد'),
+                          ('p',
+                           'سرعة الصعود هي ما يجعل هذا أكثر من مجرد فضول موسمي. فقد صدرت Tidy '
+                           'Room! في 18 نوفمبر 2026، أي أن عمرها نحو ستة أسابيع فقط. كثير من '
+                           'نجاحات الهاتف تقفز في أيامها الأولى بفعل الإعلان ثم تخبو؛ أما هذه '
+                           'ففعلت العكس، إذ نمت طوال ديسمبر ثم ضاعفت عدد مرات مركزها الأول أكثر من '
+                           'خمس مرات في الأسبوع الأخير من العام، من 17 دولة إلى 95. وكان مراقبو '
+                           'القوائم قد وضعوا لأنفسهم اختبارا بسيطا في الأسبوع السابق — هل ستعبر '
+                           'اللعبة العام وهي في المركز الأول في اليابان والولايات المتحدة؟ — فجاء '
+                           'الجواب نعم مدوية، مع ثلاثة أسواق كبرى أخرى في القمة.'),
+                          ('p',
+                           'الصورة قوية في المتجرين الكبيرين معا، لا في واحد منهما فقط. ففي App '
+                           'Store يبدو الاكتساح أنظف ما يكون، مع تسجيل تلك المواضع الـ95 في المركز '
+                           'الأول في 29 ديسمبر. أما في Google Play في اليابان، فقد وقفت Tidy Room! '
+                           'في المركز الخامس بين التطبيقات المجانية عموما في 30 ديسمبر — لا '
+                           'الألعاب المجانية فقط، بل كل التطبيقات المجانية — كما جلس عنوان منافس '
+                           'في الترتيب، هو Tidy House، قرب القمة أيضا. وحين تتقاسم لعبتان عن '
+                           'التنظيف والتنظيم قمة القوائم، لا يعود الأمر يبدو عنوانا واحدا محظوظا، '
+                           'بل لحظة لنوع كامل من الألعاب، وهو النمط نفسه الذي تابعناه طوال الشهر '
+                           'في {articles|قسم المقالات} مع ألغاز الفرز وألعاب الدمج وغيرها من '
+                           'النجاحات المريحة.'),
+                          ('h2', 'لماذا تنجح ألعاب الترتيب بهذا الشكل على الهاتف'),
+                          ('p',
+                           'الترتيب مصمم تقريبا على مقاس اللعب على الهاتف. فالهدف يشرح نفسه في '
+                           'نظرة واحدة — مساحة فوضوية ينبغي أن تصبح مرتبة — فلا جدار تعليمي ولا '
+                           'حاجز لغة، وهذا بالضبط ما يصل بلعبة إلى 95 دولة دفعة واحدة. الجلسات '
+                           'قصيرة ومرضية: كل غرض يوضع في مكانه الصحيح يمنح مكافأة صغيرة ومرئية، '
+                           'والغرفة أو الرف المنتهي لحظة واضحة من قبل وبعد يحب اللاعبون تصويرها '
+                           'ومشاركتها. لا سلسلة خسائر ولا ذعر مؤقت ولا خصم؛ الضغط لطيف، وهو ما '
+                           'يناسب سفر العطلات وأرائك العائلة والدقائق الهادئة قبل النوم.'),
+                          ('p',
+                           'هذه الوصفة — هدف واضح، وجولات قصيرة، وتقدم مرئي، وتوتر منخفض — هي '
+                           'نفسها التي تقف وراء ألغاز الفرز والتنظيم التي تصدرت القوائم في وقت '
+                           'سابق من ديسمبر، ووراء كثير من ألعاب أونلاين مجانية التي يعود إليها '
+                           'اللاعبون يوميا. فإذا كانت فكرة وضع الأشياء في مكانها تريحك، فإن لعبتنا '
+                           '{game:fruit-sort|Fruit Sort} تحوّل الفرز إلى لغز ملون مستوى بعد مستوى، '
+                           'وتضيف {game:screw-sort-master|Screw Sort Master} لمسة ميكانيكية من '
+                           'البراغي والصفائح، وتتيح لك {game:aqua-sort-rainbow-bottles|Aqua Sort '
+                           'Rainbow Bottles} سكب الألوان وترتيبها في طبقات حتى تصبح كل قنينة '
+                           'مثالية — وكلها مجانية في متصفحك، ضمن أكثر من 120 لعبة أونلاين مجانية '
+                           'على GoPlayNova، بلا تنزيل وبلا حساب.'),
+                          ('h3', 'تنظيفة رأس السنة، في صورة لعبة'),
+                          ('p',
+                           'ساعد التوقيت، ولا عيب في ذلك: فالمسيرات العظيمة في القوائم تجمع عادة '
+                           'بين لعبة جيدة والأسبوع المناسب. فالأيام بين عيد الميلاد ورأس السنة هي '
+                           'التي تُفتح فيها الهواتف الجديدة، وتُتصفح فيها متاجر التطبيقات بحثا عن '
+                           'شيء جديد، وتحصل فيها البيوت على تنظيفتها السنوية. ولعبة خيالها كله '
+                           'تحويل الفوضى إلى هدوء لا تستطيع أن تطلب مسرحا أفضل. والسؤال الذي يطرحه '
+                           'مراقبو القوائم الآن هو هل ستصمد: والتوقع العملي أن عنوانا منتشرا في 95 '
+                           'دولة لن ينهار بسهولة، وينبغي أن يبقى قرب القمة في اليابان والولايات '
+                           'المتحدة على الأقل حتى النصف الأول من يناير، بينما يراقب الجميع ما إذا '
+                           'كانت Tidy House تستطيع تقليص الفارق.'),
+                          ('h2', 'ماذا يعني هذا لألعاب الراحة والألغاز في 2027'),
+                          ('p',
+                           'بالنسبة إلى الصناعة الأوسع، تعد Tidy Room! نقطة بيانات أخرى في عام '
+                           'واصلت فيه ألعاب الراحة والإبداع والضغط المنخفض النمو أسرع من الأنواع '
+                           'الأعلى صوتا. فقد تناوبت ألغاز الفرز وألعاب الدمج وتجارب التلبيس '
+                           'والتنسيق، والآن الترتيب، على قمة قوائم الهاتف، بينما ترى بوابات '
+                           'المتصفح وHTML5 الأذواق نفسها في تصنيفاتها: سريعة البدء، وسهلة الفهم، '
+                           'ومرضية الإنهاء. وقد لاحظ المطورون ذلك. توقعوا أن يجلب عام 2027 مزيدا '
+                           'من ألعاب التنظيم والتنظيف والتزيين والفرز، ومزيدا من المستويات اليومية '
+                           'والمجموعات التي تُستكمل، ومزيدا من أنظمة التقدم اللطيفة المستعارة من '
+                           'الألعاب التي أثبتت بالفعل أن اللاعبين سيعودون غدا من أجل رف مرتب آخر.'),
+                          ('p',
+                           'هناك درس تجاري أيضا. فألعاب الألغاز المجانية تعيش أو تموت بحسب عودة '
+                           'اللاعبين، والترتيب يبني زيارات العودة داخل خياله نفسه: فهناك دائما '
+                           'غرفة أخرى، ورف آخر، وفوضى صغيرة أخرى تنتظر أن تصبح نظاما. وهذه الحلقة '
+                           'تعبر الأعمار واللغات أفضل من أي لعبة تقودها القصة تقريبا، لأن صفا '
+                           'مرتبا من العلب لا يحتاج إلى ترجمة. وهو السبب نفسه الذي يجعل '
+                           '{game:coloring-book-studio|Coloring Book Studio} وغيرها من ألعاب '
+                           'أونلاين مجانية الإبداعية تواصل العثور على جماهير جديدة على GoPlayNova '
+                           '— فالرضا بصري وفوري ومفهوم في كل مكان.'),
+                          ('h2', 'كيف تحصل على جرعتك من ألغاز الراحة الآن'),
+                          ('p',
+                           'إذا وضعتك Tidy Room! في مزاج التنظيم، فابدأ بجلسة قصيرة واحدة لا '
+                           'بماراثون: أنهِ غرفة واحدة أو رفا واحدا أو مستوى واحدا، واستمتع بصورة '
+                           'قبل وبعد. وفي المتصفح، جرّب جولة فرز في {game:fruit-sort|Fruit Sort}، '
+                           'أو مستوى سكب ألوان في {game:aqua-sort-rainbow-bottles|Aqua Sort '
+                           'Rainbow Bottles}، أو فرز الطيور والأغصان في '
+                           '{game:bird-sort-branch-harmony|Bird Sort Branch Harmony}، ثم تصفح '
+                           '{cat:puzzle|تصنيف الألغاز} للمزيد. كل شيء يعمل فورا على الهاتف واللوحة '
+                           'والحاسوب، ما يجعله مثاليا للحظات العطلات نفسها التي حملت Tidy Room! '
+                           'إلى المركز الأول: رحلة قطار، أو زيارة عائلية، أو آخر مساء هادئ في '
+                           '2026.'),
+                          ('h2', 'أسئلة شائعة عن Tidy Room!'),
+                          ('p',
+                           'في كم دولة تحتل Tidy Room! المركز الأول؟ حتى 29 ديسمبر 2026 كانت في '
+                           'المركز الأول في قوائم الألعاب المجانية في 95 دولة، مرتفعة من 17 دولة '
+                           'قبل أسبوع، وحاضرة في قوائم أكثر من 170 دولة ومنطقة في المجموع، وفق '
+                           'تتبع القوائم المنشور في 31 ديسمبر.'),
+                          ('p',
+                           'ما الأسواق الكبرى التي تصدرتها Tidy Room!؟ كانت الولايات المتحدة '
+                           'واليابان والمملكة المتحدة وألمانيا وكوريا كلها في المركز الأول في 29 '
+                           'ديسمبر 2026. وفي Google Play في اليابان كانت في المركز الخامس بين كل '
+                           'التطبيقات المجانية في 30 ديسمبر، مع منافستها Tidy House قرب القمة '
+                           'أيضا.'),
+                          ('p',
+                           'متى صدرت Tidy Room!؟ صدرت في 18 نوفمبر 2026، قبل نحو ستة أسابيع من '
+                           'وصولها إلى المركز الأول في 95 دولة — مسيرة بطيئة البناء في القوائم '
+                           'تسارعت بقوة في الأسبوع الأخير من العام.'),
+                          ('p',
+                           'لماذا تحظى ألعاب الترتيب والفرز بهذه الشعبية؟ لأنها تشرح نفسها فورا، '
+                           'وتناسب جلسات الهاتف القصيرة، وتمنح مكافأة مرئية من قبل وبعد، ولا تحمل '
+                           'حاجز لغة ولا توتر منافسة. ولهذا تواصل ألعاب فرز وألغاز أونلاين مجانية '
+                           'مشابهة تصدر القوائم، ولهذا يسهل الاستمتاع بها الآن في متصفحك.')],
+                 'excerpt': 'قفزت Tidy Room! من المركز الأول في 17 دولة إلى المركز الأول في 95 '
+                            'دولة في أسبوع واحد، متصدرة قوائم الألعاب المجانية في الولايات المتحدة '
+                            'واليابان والمملكة المتحدة وألمانيا وكوريا في 29 ديسمبر 2026. إليكم '
+                            'لماذا أصبحت لعبة ترتيب لطيفة هي لعبة الهاتف في رأس السنة.',
+                 'seo_desc': 'وصلت Tidy Room! إلى المركز الأول في 95 دولة في 29 ديسمبر 2026، منها '
+                             'الولايات المتحدة واليابان والمملكة المتحدة وألمانيا وكوريا. لماذا '
+                             'تسيطر ألعاب الترتيب والفرز المريحة على الهاتف، مع ألعاب فرز أونلاين '
+                             'مجانية تلعبها الآن.',
+                 'seo_title': 'Tidy Room! الأولى في 95 دولة: لعبة ترتيب مريحة تتصدر قوائم الهاتف | '
+                              'أخبار ألعاب أونلاين مجانية',
+                 'title': 'Tidy Room! في المركز الأول في 95 دولة: لعبة ترتيب الغرف المريحة تعبر '
+                          'إلى 2027 في القمة'},
+          'en': {'body': [('p',
+                           'The last mobile chart story of 2026 is not a shooter, a battle royale '
+                           'or a giant role-playing game. It is a tidying puzzle. Tidy Room! was '
+                           'No. 1 in the free games charts of 95 countries as of 29 December 2026, '
+                           'according to chart tracking reported in the Game Market Watch review '
+                           'published on 31 December, up sharply from 17 countries only a week '
+                           'earlier. The United States, Japan, the United Kingdom, Germany and '
+                           'Korea are all No. 1, and the game charts in more than 170 countries '
+                           'and regions in total. For fans of free online games and cozy puzzles, '
+                           'it is a perfect end-of-year result: in the week when millions of '
+                           'people clean their homes for the New Year, the world is downloading a '
+                           'game about putting a room in order.'),
+                          ('h2', 'From 17 countries to 95 in one week'),
+                          ('p',
+                           'The speed of the climb is what makes this more than a seasonal '
+                           'curiosity. Tidy Room! was released on 18 November 2026, so it is only '
+                           'about six weeks old. Many mobile hits spike in their first days on '
+                           'advertising and then fade; this one did the opposite, growing through '
+                           'December and then multiplying its No. 1 count more than five times '
+                           'over in the final week of the year, from 17 countries to 95. Chart '
+                           'watchers had set themselves a simple test the week before — would the '
+                           'game cross the year at No. 1 in Japan and the US? — and the answer '
+                           'came back as an emphatic yes, with three more major markets on top.'),
+                          ('p',
+                           'The picture is strong on both big stores, not just one. On the App '
+                           'Store the sweep is cleanest, with those 95 No. 1 positions recorded on '
+                           '29 December. On Google Play in Japan, Tidy Room! stood at No. 5 among '
+                           'free apps overall on 30 December — not only free games, all free apps '
+                           '— and a rival tidying title, Tidy House, also sat near the top. When '
+                           'two games about cleaning and organizing share the summit of the '
+                           'charts, it stops looking like one lucky title and starts looking like '
+                           'a genre moment, the same pattern we have followed all month in our '
+                           '{articles|articles section} with sorting puzzles, merge games and '
+                           'other cozy hits.'),
+                          ('h2', 'Why tidying games work so well on a phone'),
+                          ('p',
+                           'Tidying is almost perfectly shaped for mobile play. The goal explains '
+                           'itself in one glance — a messy space should become a neat one — so '
+                           'there is no tutorial wall and no language barrier, which is exactly '
+                           'how a game reaches 95 countries at once. Sessions are short and '
+                           'satisfying: every object placed correctly gives a small, visible '
+                           'reward, and a finished room or shelf is a clear before-and-after '
+                           'moment players love to screenshot and share. There is no losing '
+                           'streak, no timer panic and no opponent; the pressure is gentle, which '
+                           'suits holiday travel, family sofas and the quiet minutes before '
+                           'sleep.'),
+                          ('p',
+                           'That recipe — clear goal, short rounds, visible progress, low stress — '
+                           'is the same one behind the sorting and organizing puzzles that topped '
+                           'the charts earlier in December, and behind many of the free online '
+                           'games players return to daily. If the idea of putting things in their '
+                           'place relaxes you, our own {game:fruit-sort|Fruit Sort} turns sorting '
+                           'into a colorful level-by-level puzzle, {game:screw-sort-master|Screw '
+                           'Sort Master} adds a mechanical twist of bolts and plates, and '
+                           '{game:aqua-sort-rainbow-bottles|Aqua Sort Rainbow Bottles} lets you '
+                           'pour and layer colors until every bottle is perfect — all free in your '
+                           'browser, among more than 120 free online games on GoPlayNova, with no '
+                           'download and no account.'),
+                          ('h3', 'A New Year clean-out, in game form'),
+                          ('p',
+                           'Timing helped, and there is no shame in that: great chart runs usually '
+                           'marry a good game to the right week. The days between Christmas and '
+                           'New Year are when new phones are unwrapped, app stores are browsed for '
+                           'something fresh, and homes get their annual clean-out. A game whose '
+                           'entire fantasy is turning chaos into calm could hardly ask for a '
+                           'better stage. The question chart watchers are now asking is whether it '
+                           'holds: the working expectation is that a title spread across 95 '
+                           'countries will not collapse easily, and should stay near the top in '
+                           'Japan and the US at least through the first half of January, while '
+                           'everyone watches whether Tidy House can close the gap.'),
+                          ('h2', 'What this means for cozy and puzzle games in 2027'),
+                          ('p',
+                           'For the wider industry, Tidy Room! is another data point in a year '
+                           'when cozy, creative and low-pressure games kept outgrowing louder '
+                           'genres. Sorting puzzles, merge games, dress-up and styling experiences '
+                           'and now tidying have all taken turns at the top of the mobile charts, '
+                           'while browser and HTML5 portals see the same tastes in their own '
+                           'rankings: quick to start, easy to understand, satisfying to finish. '
+                           'Developers have noticed. Expect 2027 to bring more organizing, '
+                           'cleaning, decorating and sorting games, more daily levels and '
+                           'collections to complete, and more gentle progression systems borrowed '
+                           'from the games that already proved players will come back tomorrow for '
+                           'one more tidy shelf.'),
+                          ('p',
+                           'There is a business lesson too. Free-to-play puzzle games live or die '
+                           'on whether players return, and tidying builds return visits into its '
+                           'fantasy: there is always another room, another shelf, another small '
+                           'mess waiting to become order. That loop travels across ages and '
+                           'languages better than almost any story-driven game, because a neat row '
+                           'of boxes needs no translation. It is the same reason '
+                           '{game:coloring-book-studio|Coloring Book Studio} and other creative '
+                           'free online games keep finding new audiences on GoPlayNova — the '
+                           'satisfaction is visual, instant and understood everywhere.'),
+                          ('h2', 'How to get your cozy puzzle fix right now'),
+                          ('p',
+                           'If Tidy Room! has put you in an organizing mood, start with one short '
+                           'session rather than a marathon: finish one room, one shelf or one '
+                           'level, and enjoy the before-and-after. In the browser, try a sorting '
+                           'round in {game:fruit-sort|Fruit Sort}, a color-pouring level in '
+                           '{game:aqua-sort-rainbow-bottles|Aqua Sort Rainbow Bottles}, or the '
+                           'bird-and-branch sorting of {game:bird-sort-branch-harmony|Bird Sort '
+                           'Branch Harmony}, then browse the {cat:puzzle|puzzle category} for '
+                           'more. Everything plays instantly on phone, tablet and computer, which '
+                           'makes it ideal for the same holiday moments that carried Tidy Room! to '
+                           'No. 1: a train ride, a family visit, or the last quiet evening of '
+                           '2026.'),
+                          ('h2', 'Frequently asked questions about Tidy Room!'),
+                          ('p',
+                           'How many countries is Tidy Room! No. 1 in? As of 29 December 2026 it '
+                           'was No. 1 in the free games charts of 95 countries, up from 17 '
+                           'countries a week earlier, and it charted in more than 170 countries '
+                           'and regions in total, according to chart tracking reported on 31 '
+                           'December.'),
+                          ('p',
+                           'Which big markets has Tidy Room! topped? The United States, Japan, the '
+                           'United Kingdom, Germany and Korea were all No. 1 on 29 December 2026. '
+                           'On Google Play in Japan it was No. 5 among all free apps on 30 '
+                           'December, with rival Tidy House also near the top.'),
+                          ('p',
+                           'When was Tidy Room! released? It was released on 18 November 2026, '
+                           'about six weeks before reaching No. 1 in 95 countries — a '
+                           'slow-building chart run that accelerated sharply in the final week of '
+                           'the year.'),
+                          ('p',
+                           'Why are tidying and sorting games so popular? They explain themselves '
+                           'instantly, fit short mobile sessions, give a visible before-and-after '
+                           'reward, and carry no language barrier or competitive stress. That is '
+                           'why similar free online sorting and puzzle games keep topping charts, '
+                           'and why they are easy to enjoy right now in your browser.')],
+                 'excerpt': 'Tidy Room! has jumped from No. 1 in 17 countries to No. 1 in 95 '
+                            'countries in a single week, topping the free charts in the US, Japan, '
+                            'the UK, Germany and Korea on 29 December 2026. Here is why a gentle '
+                            'tidying puzzle is the mobile game of the New Year.',
+                 'seo_desc': 'Tidy Room! reached No. 1 in 95 countries on 29 December 2026, '
+                             'including the US, Japan, UK, Germany and Korea. Why cozy tidying and '
+                             'sorting puzzles dominate mobile, plus free online sorting games to '
+                             'play now.',
+                 'seo_title': 'Tidy Room! No. 1 in 95 Countries: Cozy Tidying Puzzle Tops Mobile '
+                              'Charts | Free Online Games News',
+                 'title': 'Tidy Room! Is No. 1 in 95 Countries: The Cozy Tidying Puzzle Crossing '
+                          'Into 2027 on Top'},
+          'es': {'body': [('p',
+                           'La última gran historia de las listas móviles de 2026 no es un '
+                           'shooter, un battle royale ni un enorme juego de rol. Es un puzle de '
+                           'ordenar. Tidy Room! era n.º 1 en las listas de juegos gratuitos de 95 '
+                           'países a 29 de diciembre de 2026, según el seguimiento de listas '
+                           'recogido en el repaso de Game Market Watch publicado el 31 de '
+                           'diciembre, muy por encima de los 17 países de solo una semana antes. '
+                           'Estados Unidos, Japón, Reino Unido, Alemania y Corea están todos en el '
+                           'n.º 1, y el juego aparece en las listas de más de 170 países y '
+                           'regiones en total. Para los fans de los juegos gratis online y de los '
+                           'puzles acogedores, es un resultado perfecto para cerrar el año: en la '
+                           'semana en que millones de personas limpian su casa para el Año Nuevo, '
+                           'el mundo está descargando un juego sobre poner una habitación en '
+                           'orden.'),
+                          ('h2', 'De 17 países a 95 en una semana'),
+                          ('p',
+                           'La velocidad de la subida es lo que convierte esto en algo más que una '
+                           'curiosidad de temporada. Tidy Room! se lanzó el 18 de noviembre de '
+                           '2026, así que solo tiene unas seis semanas de vida. Muchos éxitos '
+                           'móviles se disparan en sus primeros días gracias a la publicidad y '
+                           'luego se apagan; este hizo lo contrario: creció durante todo diciembre '
+                           'y después multiplicó por más de cinco su número de primeros puestos en '
+                           'la última semana del año, de 17 países a 95. Los observadores de '
+                           'listas se habían puesto una prueba sencilla la semana anterior '
+                           '—¿cruzaría el juego el cambio de año como n.º 1 en Japón y en Estados '
+                           'Unidos?— y la respuesta fue un sí rotundo, con tres grandes mercados '
+                           'más en lo más alto.'),
+                          ('p',
+                           'El panorama es fuerte en las dos grandes tiendas, no solo en una. En '
+                           'la App Store la barrida es más limpia, con esos 95 primeros puestos '
+                           'registrados el 29 de diciembre. En Google Play en Japón, Tidy Room! '
+                           'ocupaba el n.º 5 entre las aplicaciones gratuitas en general el 30 de '
+                           'diciembre —no solo entre los juegos gratuitos, entre todas las '
+                           'aplicaciones gratuitas—, y un título rival de ordenar, Tidy House, '
+                           'también estaba cerca de la cima. Cuando dos juegos sobre limpiar y '
+                           'organizar comparten la cumbre de las listas, deja de parecer un único '
+                           'título con suerte y empieza a parecer el momento de todo un género, el '
+                           'mismo patrón que hemos seguido durante todo el mes en nuestra '
+                           '{articles|sección de artículos} con puzles de clasificación, juegos de '
+                           'fusión y otros éxitos acogedores.'),
+                          ('h2', 'Por qué los juegos de ordenar funcionan tan bien en el teléfono'),
+                          ('p',
+                           'Ordenar encaja casi a la perfección con el juego en el móvil. El '
+                           'objetivo se explica de un solo vistazo —un espacio desordenado debe '
+                           'convertirse en uno ordenado—, así que no hay barrera de tutorial ni '
+                           'barrera de idioma, que es exactamente como un juego llega a 95 países '
+                           'a la vez. Las sesiones son cortas y satisfactorias: cada objeto '
+                           'colocado en su sitio da una pequeña recompensa visible, y una '
+                           'habitación o una estantería terminada es un claro momento de antes y '
+                           'después que a los jugadores les encanta capturar y compartir. No hay '
+                           'racha de derrotas, ni pánico por el temporizador, ni rival; la presión '
+                           'es suave, lo que encaja con los viajes de vacaciones, los sofás '
+                           'familiares y los minutos tranquilos antes de dormir.'),
+                          ('p',
+                           'Esa receta —objetivo claro, rondas cortas, progreso visible y poco '
+                           'estrés— es la misma que está detrás de los puzles de clasificar y '
+                           'organizar que lideraron las listas a principios de diciembre, y detrás '
+                           'de muchos de los juegos gratis online a los que los jugadores vuelven '
+                           'cada día. Si la idea de poner cada cosa en su sitio te relaja, nuestro '
+                           '{game:fruit-sort|Fruit Sort} convierte la clasificación en un colorido '
+                           'puzle nivel a nivel, {game:screw-sort-master|Screw Sort Master} añade '
+                           'un giro mecánico de tornillos y placas, y '
+                           '{game:aqua-sort-rainbow-bottles|Aqua Sort Rainbow Bottles} te permite '
+                           'verter y ordenar colores por capas hasta que cada botella queda '
+                           'perfecta, todo gratis en tu navegador, entre más de 120 juegos gratis '
+                           'online en GoPlayNova, sin descargas y sin cuenta.'),
+                          ('h3', 'Una limpieza de Año Nuevo, en forma de juego'),
+                          ('p',
+                           'El momento ayudó, y no hay nada de qué avergonzarse: las grandes '
+                           'rachas en las listas suelen unir un buen juego con la semana adecuada. '
+                           'Los días entre Navidad y Año Nuevo son cuando se estrenan teléfonos '
+                           'nuevos, se recorren las tiendas de aplicaciones en busca de algo '
+                           'fresco y las casas reciben su limpieza anual. Un juego cuya fantasía '
+                           'entera es convertir el caos en calma difícilmente podría pedir un '
+                           'escenario mejor. La pregunta que ahora se hacen los observadores de '
+                           'listas es si aguantará: la expectativa de trabajo es que un título '
+                           'extendido por 95 países no se desplomará fácilmente, y debería '
+                           'mantenerse cerca de la cima en Japón y en Estados Unidos al menos '
+                           'durante la primera mitad de enero, mientras todo el mundo mira si Tidy '
+                           'House puede recortar la distancia.'),
+                          ('h2',
+                           'Qué significa esto para los juegos acogedores y de puzles en 2027'),
+                          ('p',
+                           'Para la industria en general, Tidy Room! es un dato más en un año en '
+                           'el que los juegos acogedores, creativos y de baja presión siguieron '
+                           'creciendo más que los géneros más ruidosos. Los puzles de '
+                           'clasificación, los juegos de fusión, las experiencias de vestir y '
+                           'estilismo y ahora los de ordenar se han ido turnando en lo más alto de '
+                           'las listas móviles, mientras que los portales de navegador y HTML5 ven '
+                           'los mismos gustos en sus propios rankings: rápidos de empezar, fáciles '
+                           'de entender y satisfactorios de terminar. Los desarrolladores se han '
+                           'dado cuenta. Cabe esperar que 2027 traiga más juegos de organizar, '
+                           'limpiar, decorar y clasificar, más niveles diarios y colecciones que '
+                           'completar, y más sistemas de progreso suaves tomados de los juegos que '
+                           'ya demostraron que los jugadores volverán mañana por una estantería '
+                           'ordenada más.'),
+                          ('p',
+                           'También hay una lección de negocio. Los puzles gratuitos viven o '
+                           'mueren según si los jugadores regresan, y ordenar incorpora el regreso '
+                           'a su propia fantasía: siempre hay otra habitación, otra estantería, '
+                           'otro pequeño desorden esperando convertirse en orden. Ese bucle viaja '
+                           'entre edades e idiomas mejor que casi cualquier juego guiado por la '
+                           'historia, porque una fila ordenada de cajas no necesita traducción. Es '
+                           'la misma razón por la que {game:coloring-book-studio|Coloring Book '
+                           'Studio} y otros juegos gratis online creativos siguen encontrando '
+                           'públicos nuevos en GoPlayNova: la satisfacción es visual, instantánea '
+                           'y se entiende en todas partes.'),
+                          ('h2', 'Cómo saciar ahora mismo tus ganas de puzles acogedores'),
+                          ('p',
+                           'Si Tidy Room! te ha puesto en modo organizador, empieza con una sesión '
+                           'corta en lugar de un maratón: termina una habitación, una estantería o '
+                           'un nivel, y disfruta del antes y el después. En el navegador, prueba '
+                           'una ronda de clasificación en {game:fruit-sort|Fruit Sort}, un nivel '
+                           'de verter colores en {game:aqua-sort-rainbow-bottles|Aqua Sort Rainbow '
+                           'Bottles} o la clasificación de pájaros y ramas de '
+                           '{game:bird-sort-branch-harmony|Bird Sort Branch Harmony}, y después '
+                           'explora la {cat:puzzle|categoría de puzles} en busca de más. Todo se '
+                           'juega al instante en teléfono, tableta y ordenador, lo que lo hace '
+                           'ideal para esos mismos momentos de vacaciones que llevaron a Tidy '
+                           'Room! al n.º 1: un viaje en tren, una visita familiar o la última '
+                           'tarde tranquila de 2026.'),
+                          ('h2', 'Preguntas frecuentes sobre Tidy Room!'),
+                          ('p',
+                           '¿En cuántos países es n.º 1 Tidy Room!? A 29 de diciembre de 2026 era '
+                           'n.º 1 en las listas de juegos gratuitos de 95 países, frente a los 17 '
+                           'países de una semana antes, y aparecía en las listas de más de 170 '
+                           'países y regiones en total, según el seguimiento de listas publicado '
+                           'el 31 de diciembre.'),
+                          ('p',
+                           '¿Qué grandes mercados ha liderado Tidy Room!? Estados Unidos, Japón, '
+                           'Reino Unido, Alemania y Corea eran todos n.º 1 el 29 de diciembre de '
+                           '2026. En Google Play en Japón era el n.º 5 entre todas las '
+                           'aplicaciones gratuitas el 30 de diciembre, con su rival Tidy House '
+                           'también cerca de la cima.'),
+                          ('p',
+                           '¿Cuándo se lanzó Tidy Room!? Se lanzó el 18 de noviembre de 2026, unas '
+                           'seis semanas antes de llegar al n.º 1 en 95 países: una racha en las '
+                           'listas de crecimiento lento que se aceleró con fuerza en la última '
+                           'semana del año.'),
+                          ('p',
+                           '¿Por qué son tan populares los juegos de ordenar y clasificar? Se '
+                           'explican al instante, encajan en sesiones móviles cortas, dan una '
+                           'recompensa visible de antes y después, y no tienen barrera de idioma '
+                           'ni estrés competitivo. Por eso puzles y juegos gratis online de '
+                           'clasificación similares siguen liderando las listas, y por eso es tan '
+                           'fácil disfrutarlos ahora mismo en tu navegador.')],
+                 'excerpt': 'Tidy Room! ha pasado de ser n.º 1 en 17 países a ser n.º 1 en 95 '
+                            'países en una sola semana, liderando las listas de juegos gratuitos '
+                            'en Estados Unidos, Japón, Reino Unido, Alemania y Corea el 29 de '
+                            'diciembre de 2026. Descubre por qué un tranquilo puzle de ordenar es '
+                            'el juego móvil del Año Nuevo.',
+                 'seo_desc': 'Tidy Room! llegó al n.º 1 en 95 países el 29 de diciembre de 2026, '
+                             'incluidos Estados Unidos, Japón, Reino Unido, Alemania y Corea. Por '
+                             'qué los puzles acogedores de ordenar y clasificar dominan el móvil, '
+                             'y juegos gratis online de clasificación para jugar ahora.',
+                 'seo_title': 'Tidy Room! n.º 1 en 95 países: el puzle acogedor de ordenar lidera '
+                              'las listas móviles | Noticias de juegos gratis online',
+                 'title': '¡Tidy Room! es n.º 1 en 95 países: el acogedor puzle de ordenar que '
+                          'entra en 2027 en lo más alto'},
+          'fr': {'body': [('p',
+                           'La dernière histoire des classements mobiles de 2026 n’est ni un jeu '
+                           'de tir, ni un battle royale, ni un immense jeu de rôle. C’est un '
+                           'puzzle de rangement. Tidy Room! était n°1 des classements de jeux '
+                           'gratuits de 95 pays au 29 décembre 2026, selon le suivi des '
+                           'classements rapporté dans la revue Game Market Watch publiée le 31 '
+                           'décembre, en forte hausse par rapport à 17 pays seulement une semaine '
+                           'plus tôt. Les États-Unis, le Japon, le Royaume-Uni, l’Allemagne et la '
+                           'Corée sont tous n°1, et le jeu figure au classement de plus de 170 '
+                           'pays et régions au total. Pour les amateurs de jeux en ligne gratuits '
+                           'et de puzzles cocooning, c’est un résultat de fin d’année parfait : la '
+                           'semaine où des millions de personnes nettoient leur maison pour le '
+                           'Nouvel An, le monde télécharge un jeu qui consiste à remettre une '
+                           'pièce en ordre.'),
+                          ('h2', 'De 17 pays à 95 en une semaine'),
+                          ('p',
+                           'C’est la vitesse de l’ascension qui en fait bien plus qu’une curiosité '
+                           'saisonnière. Tidy Room! est sorti le 18 novembre 2026 : il n’a donc '
+                           'qu’environ six semaines. Beaucoup de succès mobiles bondissent dès '
+                           'leurs premiers jours grâce à la publicité, puis s’essoufflent ; '
+                           'celui-ci a fait l’inverse, en grandissant tout au long de décembre, '
+                           'puis en multipliant son nombre de premières places par plus de cinq '
+                           'lors de la dernière semaine de l’année, de 17 pays à 95. Les '
+                           'observateurs des classements s’étaient fixé un test simple la semaine '
+                           'précédente — le jeu passerait-il l’année en étant n°1 au Japon et aux '
+                           'États-Unis ? — et la réponse a été un oui retentissant, avec trois '
+                           'autres grands marchés au sommet.'),
+                          ('p',
+                           'Le tableau est solide sur les deux grandes boutiques, pas sur une '
+                           'seule. Sur l’App Store, le raz-de-marée est le plus net, avec ces 95 '
+                           'premières places enregistrées le 29 décembre. Sur Google Play au '
+                           'Japon, Tidy Room! occupait la 5e place des applications gratuites '
+                           'toutes catégories le 30 décembre — pas seulement des jeux gratuits, de '
+                           'toutes les applications gratuites — et un titre rival de rangement, '
+                           'Tidy House, se trouvait lui aussi près du sommet. Quand deux jeux '
+                           'consacrés au nettoyage et à l’organisation se partagent le sommet des '
+                           'classements, cela ne ressemble plus à un titre chanceux, mais au '
+                           'moment d’un genre tout entier, le même schéma que nous avons suivi '
+                           'tout le mois dans notre {articles|section articles} avec les puzzles '
+                           'de tri, les jeux de fusion et d’autres succès cocooning.'),
+                          ('h2',
+                           'Pourquoi les jeux de rangement fonctionnent si bien sur téléphone'),
+                          ('p',
+                           'Le rangement est presque parfaitement taillé pour le jeu mobile. '
+                           'L’objectif s’explique en un coup d’œil — un espace en désordre doit '
+                           'devenir net — donc pas de mur de tutoriel ni de barrière de langue, '
+                           'exactement ce qui permet à un jeu d’atteindre 95 pays à la fois. Les '
+                           'sessions sont courtes et satisfaisantes : chaque objet placé '
+                           'correctement offre une petite récompense visible, et une pièce ou une '
+                           'étagère terminée est un moment avant-après limpide que les joueurs '
+                           'adorent capturer et partager. Pas de série de défaites, pas de panique '
+                           'du minuteur et pas d’adversaire ; la pression est douce, ce qui '
+                           'convient aux voyages de fêtes, aux canapés en famille et aux minutes '
+                           'calmes avant de dormir.'),
+                          ('p',
+                           'Cette recette — objectif clair, parties courtes, progrès visible, '
+                           'faible stress — est la même que celle des puzzles de tri et '
+                           'd’organisation qui ont dominé les classements plus tôt en décembre, et '
+                           'de beaucoup de jeux en ligne gratuits auxquels les joueurs reviennent '
+                           'chaque jour. Si l’idée de remettre chaque chose à sa place vous '
+                           'détend, notre {game:fruit-sort|Fruit Sort} transforme le tri en puzzle '
+                           'coloré niveau après niveau, {game:screw-sort-master|Screw Sort Master} '
+                           'y ajoute une touche mécanique de boulons et de plaques, et '
+                           '{game:aqua-sort-rainbow-bottles|Aqua Sort Rainbow Bottles} vous laisse '
+                           'verser et superposer les couleurs jusqu’à ce que chaque bouteille soit '
+                           'parfaite — tous gratuits dans votre navigateur, parmi plus de 120 jeux '
+                           'en ligne gratuits sur GoPlayNova, sans téléchargement et sans compte.'),
+                          ('h3', 'Le grand ménage du Nouvel An, version jeu'),
+                          ('p',
+                           'Le calendrier a aidé, et il n’y a aucune honte à cela : les grandes '
+                           'courses en tête des classements marient d’habitude un bon jeu à la '
+                           'bonne semaine. Les jours entre Noël et le Nouvel An sont ceux où l’on '
+                           'déballe les nouveaux téléphones, où l’on parcourt les boutiques '
+                           'd’applications à la recherche de nouveauté, et où les maisons '
+                           'reçoivent leur grand ménage annuel. Un jeu dont tout l’imaginaire '
+                           'consiste à transformer le chaos en calme pouvait difficilement rêver '
+                           'd’une meilleure scène. La question que se posent désormais les '
+                           'observateurs est de savoir s’il tiendra : l’attente raisonnable est '
+                           'qu’un titre présent dans 95 pays ne s’effondrera pas facilement, et '
+                           'devrait rester près du sommet au Japon et aux États-Unis au moins '
+                           'jusqu’à la première moitié de janvier, pendant que tout le monde '
+                           'surveille si Tidy House peut combler l’écart.'),
+                          ('h2',
+                           'Ce que cela signifie pour les jeux cocooning et de puzzle en 2027'),
+                          ('p',
+                           'Pour l’industrie au sens large, Tidy Room! est un point de données '
+                           'supplémentaire dans une année où les jeux cocooning, créatifs et sans '
+                           'pression ont continué à croître plus vite que les genres plus '
+                           'bruyants. Les puzzles de tri, les jeux de fusion, les expériences '
+                           'd’habillage et de style, et maintenant le rangement, se sont relayés '
+                           'au sommet des classements mobiles, tandis que les portails navigateur '
+                           'et HTML5 voient les mêmes goûts dans leurs propres classements : '
+                           'rapides à lancer, faciles à comprendre, satisfaisants à terminer. Les '
+                           'développeurs l’ont remarqué. Attendez-vous à ce que 2027 apporte '
+                           'davantage de jeux d’organisation, de nettoyage, de décoration et de '
+                           'tri, davantage de niveaux quotidiens et de collections à compléter, et '
+                           'davantage de systèmes de progression doux empruntés aux jeux qui ont '
+                           'déjà prouvé que les joueurs reviendront demain pour une étagère bien '
+                           'rangée de plus.'),
+                          ('p',
+                           'Il y a aussi une leçon commerciale. Les puzzles gratuits vivent ou '
+                           'meurent selon le retour des joueurs, et le rangement intègre ces '
+                           'retours à son imaginaire même : il y a toujours une autre pièce, une '
+                           'autre étagère, un autre petit désordre qui attend de devenir ordre. '
+                           'Cette boucle traverse les âges et les langues mieux que presque '
+                           'n’importe quel jeu guidé par une histoire, car une rangée nette de '
+                           'boîtes n’a pas besoin de traduction. C’est la même raison pour '
+                           'laquelle {game:coloring-book-studio|Coloring Book Studio} et d’autres '
+                           'jeux en ligne gratuits créatifs continuent de trouver de nouveaux '
+                           'publics sur GoPlayNova : la satisfaction est visuelle, immédiate et '
+                           'comprise partout.'),
+                          ('h2', 'Comment obtenir votre dose de puzzle cocooning dès maintenant'),
+                          ('p',
+                           'Si Tidy Room! vous a mis d’humeur organisatrice, commencez par une '
+                           'courte session plutôt qu’un marathon : terminez une pièce, une étagère '
+                           'ou un niveau, et savourez l’avant-après. Dans le navigateur, essayez '
+                           'une partie de tri dans {game:fruit-sort|Fruit Sort}, un niveau de '
+                           'versement de couleurs dans {game:aqua-sort-rainbow-bottles|Aqua Sort '
+                           'Rainbow Bottles}, ou le tri d’oiseaux et de branches de '
+                           '{game:bird-sort-branch-harmony|Bird Sort Branch Harmony}, puis '
+                           'parcourez la {cat:puzzle|catégorie puzzle} pour en trouver d’autres. '
+                           'Tout se joue instantanément sur téléphone, tablette et ordinateur, ce '
+                           'qui le rend idéal pour les mêmes moments de fêtes qui ont porté Tidy '
+                           'Room! à la 1re place : un trajet en train, une visite en famille, ou '
+                           'la dernière soirée calme de 2026.'),
+                          ('h2', 'Questions fréquentes sur Tidy Room!'),
+                          ('p',
+                           'Dans combien de pays Tidy Room! est-il n°1 ? Au 29 décembre 2026, il '
+                           'était n°1 des classements de jeux gratuits de 95 pays, contre 17 pays '
+                           'une semaine plus tôt, et il figurait au classement de plus de 170 pays '
+                           'et régions au total, selon le suivi des classements rapporté le 31 '
+                           'décembre.'),
+                          ('p',
+                           'Quels grands marchés Tidy Room! a-t-il dominés ? Les États-Unis, le '
+                           'Japon, le Royaume-Uni, l’Allemagne et la Corée étaient tous n°1 le 29 '
+                           'décembre 2026. Sur Google Play au Japon, il était 5e de toutes les '
+                           'applications gratuites le 30 décembre, avec son rival Tidy House lui '
+                           'aussi près du sommet.'),
+                          ('p',
+                           'Quand Tidy Room! est-il sorti ? Il est sorti le 18 novembre 2026, '
+                           'environ six semaines avant d’atteindre la 1re place dans 95 pays — une '
+                           'ascension lente dans les classements qui s’est fortement accélérée '
+                           'lors de la dernière semaine de l’année.'),
+                          ('p',
+                           'Pourquoi les jeux de rangement et de tri sont-ils si populaires ? Ils '
+                           's’expliquent instantanément, conviennent aux courtes sessions mobiles, '
+                           'offrent une récompense avant-après visible, et ne comportent ni '
+                           'barrière de langue ni stress compétitif. C’est pourquoi des jeux de '
+                           'tri et de puzzle en ligne gratuits similaires continuent de dominer '
+                           'les classements, et pourquoi ils sont faciles à savourer dès '
+                           'maintenant dans votre navigateur.')],
+                 'excerpt': 'Tidy Room! est passé de n°1 dans 17 pays à n°1 dans 95 pays en une '
+                            'seule semaine, en tête des classements gratuits aux États-Unis, au '
+                            'Japon, au Royaume-Uni, en Allemagne et en Corée le 29 décembre 2026. '
+                            'Voici pourquoi un doux puzzle de rangement est le jeu mobile du '
+                            'Nouvel An.',
+                 'seo_desc': 'Tidy Room! a atteint la 1re place dans 95 pays le 29 décembre 2026, '
+                             'dont les États-Unis, le Japon, le Royaume-Uni, l’Allemagne et la '
+                             'Corée. Pourquoi les puzzles de rangement et de tri dominent le '
+                             'mobile, avec des jeux de tri en ligne gratuits à jouer dès '
+                             'maintenant.',
+                 'seo_title': 'Tidy Room! n°1 dans 95 pays : le puzzle de rangement cocooning '
+                              'domine le mobile | Jeux en ligne gratuits',
+                 'title': 'Tidy Room! n°1 dans 95 pays : le puzzle de rangement cocooning qui '
+                          'entre en 2027 au sommet'},
+          'pt': {'body': [('p',
+                           'A última grande história das tabelas móveis de 2026 não é um shooter, '
+                           'um battle royale nem um enorme jogo de interpretação de papéis. É um '
+                           'quebra-cabeça de arrumação. Tidy Room! era n.º 1 nas tabelas de jogos '
+                           'gratuitos de 95 países a 29 de dezembro de 2026, segundo o '
+                           'acompanhamento de tabelas referido no balanço da Game Market Watch '
+                           'publicado a 31 de dezembro, muito acima dos 17 países de apenas uma '
+                           'semana antes. Estados Unidos, Japão, Reino Unido, Alemanha e Coreia '
+                           'estão todos em n.º 1, e o jogo surge nas tabelas de mais de 170 países '
+                           'e regiões no total. Para os fãs de jogos grátis online e de '
+                           'quebra-cabeças aconchegantes, é um resultado perfeito para fechar o '
+                           'ano: na semana em que milhões de pessoas limpam a casa para o Ano '
+                           'Novo, o mundo está a descarregar um jogo sobre pôr um quarto em '
+                           'ordem.'),
+                          ('h2', 'De 17 países para 95 numa semana'),
+                          ('p',
+                           'A velocidade da subida é o que faz disto mais do que uma curiosidade '
+                           'de época. Tidy Room! foi lançado a 18 de novembro de 2026, por isso '
+                           'tem apenas cerca de seis semanas de vida. Muitos êxitos móveis '
+                           'disparam nos primeiros dias à custa de publicidade e depois apagam-se; '
+                           'este fez o contrário, crescendo ao longo de dezembro e depois '
+                           'multiplicando por mais de cinco o seu número de primeiros lugares na '
+                           'última semana do ano, de 17 países para 95. Os observadores das '
+                           'tabelas tinham colocado a si próprios um teste simples na semana '
+                           'anterior — iria o jogo atravessar a passagem de ano como n.º 1 no '
+                           'Japão e nos Estados Unidos? — e a resposta foi um sim enfático, com '
+                           'mais três grandes mercados no topo.'),
+                          ('p',
+                           'O cenário é forte nas duas grandes lojas, não apenas numa. Na App '
+                           'Store a varredura é mais limpa, com esses 95 primeiros lugares '
+                           'registados a 29 de dezembro. No Google Play no Japão, Tidy Room! '
+                           'estava em n.º 5 entre as aplicações gratuitas em geral a 30 de '
+                           'dezembro — não apenas entre os jogos gratuitos, entre todas as '
+                           'aplicações gratuitas — e um título rival de arrumação, Tidy House, '
+                           'também estava perto do topo. Quando dois jogos sobre limpar e '
+                           'organizar partilham o cume das tabelas, deixa de parecer um único '
+                           'título com sorte e começa a parecer o momento de todo um género, o '
+                           'mesmo padrão que seguimos durante todo o mês na nossa {articles|secção '
+                           'de artigos} com quebra-cabeças de organização, jogos de fusão e outros '
+                           'êxitos aconchegantes.'),
+                          ('h2', 'Por que os jogos de arrumação funcionam tão bem no telemóvel'),
+                          ('p',
+                           'Arrumar encaixa quase na perfeição no jogo móvel. O objetivo '
+                           'explica-se num só olhar — um espaço desarrumado deve tornar-se '
+                           'arrumado —, por isso não há barreira de tutorial nem barreira de '
+                           'língua, que é exatamente como um jogo chega a 95 países ao mesmo '
+                           'tempo. As sessões são curtas e satisfatórias: cada objeto colocado no '
+                           'sítio certo dá uma pequena recompensa visível, e um quarto ou uma '
+                           'prateleira terminados são um claro momento de antes e depois que os '
+                           'jogadores adoram capturar e partilhar. Não há sequência de derrotas, '
+                           'nem pânico de cronómetro, nem adversário; a pressão é suave, o que '
+                           'combina com viagens de férias, sofás de família e os minutos '
+                           'tranquilos antes de dormir.'),
+                          ('p',
+                           'Essa receita — objetivo claro, rondas curtas, progresso visível e '
+                           'pouco stress — é a mesma que está por trás dos quebra-cabeças de '
+                           'organizar e arrumar que lideraram as tabelas no início de dezembro, e '
+                           'por trás de muitos dos jogos grátis online a que os jogadores '
+                           'regressam todos os dias. Se a ideia de pôr cada coisa no seu lugar te '
+                           'relaxa, o nosso {game:fruit-sort|Fruit Sort} transforma a organização '
+                           'num colorido quebra-cabeça nível a nível, '
+                           '{game:screw-sort-master|Screw Sort Master} acrescenta um toque '
+                           'mecânico de parafusos e placas, e {game:aqua-sort-rainbow-bottles|Aqua '
+                           'Sort Rainbow Bottles} deixa-te verter e ordenar cores em camadas até '
+                           'cada garrafa ficar perfeita — tudo grátis no teu navegador, entre mais '
+                           'de 120 jogos grátis online na GoPlayNova, sem descarregar e sem '
+                           'conta.'),
+                          ('h3', 'Uma limpeza de Ano Novo, em forma de jogo'),
+                          ('p',
+                           'O momento ajudou, e não há vergonha nisso: as grandes sequências nas '
+                           'tabelas costumam casar um bom jogo com a semana certa. Os dias entre o '
+                           'Natal e o Ano Novo são quando se estreiam telemóveis novos, se '
+                           'percorrem as lojas de aplicações à procura de algo fresco e as casas '
+                           'recebem a sua limpeza anual. Um jogo cuja fantasia inteira é '
+                           'transformar caos em calma dificilmente poderia pedir um palco melhor. '
+                           'A pergunta que os observadores das tabelas fazem agora é se ele se '
+                           'aguenta: a expectativa de trabalho é que um título espalhado por 95 '
+                           'países não colapsará facilmente, e deverá manter-se perto do topo no '
+                           'Japão e nos Estados Unidos pelo menos durante a primeira metade de '
+                           'janeiro, enquanto toda a gente observa se Tidy House consegue encurtar '
+                           'a distância.'),
+                          ('h2',
+                           'O que isto significa para os jogos aconchegantes e de quebra-cabeça em '
+                           '2027'),
+                          ('p',
+                           'Para a indústria em geral, Tidy Room! é mais um dado num ano em que os '
+                           'jogos aconchegantes, criativos e de baixa pressão continuaram a '
+                           'crescer mais do que os géneros mais ruidosos. Quebra-cabeças de '
+                           'organização, jogos de fusão, experiências de vestir e de estilo e '
+                           'agora os de arrumação foram-se revezando no topo das tabelas móveis, '
+                           'enquanto os portais de navegador e HTML5 veem os mesmos gostos nas '
+                           'suas próprias classificações: rápidos a começar, fáceis de perceber e '
+                           'satisfatórios de terminar. Os programadores repararam. Espera-se que '
+                           '2027 traga mais jogos de organizar, limpar, decorar e arrumar, mais '
+                           'níveis diários e coleções para completar, e mais sistemas de progresso '
+                           'suaves herdados dos jogos que já provaram que os jogadores voltarão '
+                           'amanhã por mais uma prateleira arrumada.'),
+                          ('p',
+                           'Há também uma lição de negócio. Os quebra-cabeças gratuitos vivem ou '
+                           'morrem consoante os jogadores regressam, e a arrumação incorpora o '
+                           'regresso na sua própria fantasia: há sempre outro quarto, outra '
+                           'prateleira, outra pequena desarrumação à espera de se tornar ordem. '
+                           'Esse ciclo viaja entre idades e línguas melhor do que quase qualquer '
+                           'jogo guiado pela história, porque uma fila arrumada de caixas não '
+                           'precisa de tradução. É a mesma razão pela qual '
+                           '{game:coloring-book-studio|Coloring Book Studio} e outros jogos grátis '
+                           'online criativos continuam a encontrar novos públicos na GoPlayNova — '
+                           'a satisfação é visual, instantânea e percebe-se em todo o lado.'),
+                          ('h2',
+                           'Como satisfazer já a tua vontade de quebra-cabeças aconchegantes'),
+                          ('p',
+                           'Se Tidy Room! te pôs em modo de organização, começa com uma sessão '
+                           'curta em vez de uma maratona: termina um quarto, uma prateleira ou um '
+                           'nível, e desfruta do antes e depois. No navegador, experimenta uma '
+                           'ronda de organização em {game:fruit-sort|Fruit Sort}, um nível de '
+                           'verter cores em {game:aqua-sort-rainbow-bottles|Aqua Sort Rainbow '
+                           'Bottles}, ou a organização de pássaros e ramos de '
+                           '{game:bird-sort-branch-harmony|Bird Sort Branch Harmony}, e depois '
+                           'explora a {cat:puzzle|categoria de quebra-cabeças} à procura de mais. '
+                           'Tudo joga instantaneamente no telemóvel, tablet e computador, o que o '
+                           'torna ideal para os mesmos momentos de férias que levaram Tidy Room! '
+                           'ao n.º 1: uma viagem de comboio, uma visita de família ou a última '
+                           'noite tranquila de 2026.'),
+                          ('h2', 'Perguntas frequentes sobre Tidy Room!'),
+                          ('p',
+                           'Em quantos países é Tidy Room! n.º 1? A 29 de dezembro de 2026 era n.º '
+                           '1 nas tabelas de jogos gratuitos de 95 países, acima dos 17 países de '
+                           'uma semana antes, e surgia nas tabelas de mais de 170 países e regiões '
+                           'no total, segundo o acompanhamento de tabelas publicado a 31 de '
+                           'dezembro.'),
+                          ('p',
+                           'Que grandes mercados liderou Tidy Room!? Estados Unidos, Japão, Reino '
+                           'Unido, Alemanha e Coreia estavam todos em n.º 1 a 29 de dezembro de '
+                           '2026. No Google Play no Japão estava em n.º 5 entre todas as '
+                           'aplicações gratuitas a 30 de dezembro, com o rival Tidy House também '
+                           'perto do topo.'),
+                          ('p',
+                           'Quando foi lançado Tidy Room!? Foi lançado a 18 de novembro de 2026, '
+                           'cerca de seis semanas antes de chegar ao n.º 1 em 95 países — uma '
+                           'sequência nas tabelas de crescimento lento que acelerou fortemente na '
+                           'última semana do ano.'),
+                          ('p',
+                           'Por que são os jogos de arrumar e organizar tão populares? Explicam-se '
+                           'instantaneamente, encaixam em sessões móveis curtas, dão uma '
+                           'recompensa visível de antes e depois e não têm barreira de língua nem '
+                           'stress competitivo. É por isso que quebra-cabeças e jogos grátis '
+                           'online de organização semelhantes continuam a liderar as tabelas, e '
+                           'por isso é tão fácil desfrutá-los já no teu navegador.')],
+                 'excerpt': 'Tidy Room! saltou de n.º 1 em 17 países para n.º 1 em 95 países numa '
+                            'única semana, liderando as tabelas de jogos gratuitos nos Estados '
+                            'Unidos, Japão, Reino Unido, Alemanha e Coreia a 29 de dezembro de '
+                            '2026. Descobre por que razão um tranquilo quebra-cabeça de arrumação '
+                            'é o jogo móvel do Ano Novo.',
+                 'seo_desc': 'Tidy Room! chegou ao n.º 1 em 95 países a 29 de dezembro de 2026, '
+                             'incluindo Estados Unidos, Japão, Reino Unido, Alemanha e Coreia. Por '
+                             'que os quebra-cabeças aconchegantes de arrumar e organizar dominam o '
+                             'telemóvel, e jogos grátis online de organização para jogar já.',
+                 'seo_title': 'Tidy Room! n.º 1 em 95 países: quebra-cabeça aconchegante de '
+                              'arrumação lidera as tabelas móveis | Notícias de jogos grátis '
+                              'online',
+                 'title': 'Tidy Room! é n.º 1 em 95 países: o quebra-cabeça aconchegante de '
+                          'arrumação que entra em 2027 no topo'}},
+ 'inline': 'tidy-room-organized-closet-shelves-photo.webp',
+ 'inline_alt': {'ar': 'صورة حقيقية لخزانة ملابس منظمة بعناية فيها ملابس مطوية وأخرى معلقة وصناديق '
+                      'تخزين مخططة على رفوف بيضاء',
+                'en': 'Real photograph of a neatly organized closet with folded clothes, hanging '
+                      'garments and striped storage boxes on white shelves',
+                'es': 'Fotografía real de un armario bien organizado con ropa doblada, prendas '
+                      'colgadas y cajas de almacenaje a rayas en estanterías blancas',
+                'fr': 'Photographie réelle d’un dressing soigneusement organisé avec vêtements '
+                      'pliés, vêtements suspendus et boîtes de rangement rayées sur des étagères '
+                      'blanches',
+                'pt': 'Fotografia real de um guarda-roupa bem organizado com roupas dobradas, '
+                      'peças penduradas e caixas de arrumação às riscas em prateleiras brancas'},
+ 'inline_kind': 'real',
+ 'related': ['fruit-sort',
+             'screw-sort-master',
+             'aqua-sort-rainbow-bottles',
+             'coloring-book-studio'],
+ 'slug': 'tidy-room-number-one-95-countries-december-2026-cozy-puzzle'},
 {'date': '2026-12-30',
  'slug': 'genshin-impact-7-3-december-2026-anastasya-danica-free-claymore',
  'hero': 'genshin-impact-7-3-anastasya-ice-queen-art.webp',
