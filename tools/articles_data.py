@@ -17,6 +17,774 @@
 # Arabic copy is Fusha (owner order). No invented statistics or fake news.
 ARTICLES = [
 {'date': '2027-01-01',
+ 'hero': 'restory-cozy-repair-shop-akihabara-art.webp',
+ 'hero_alt': {'ar': 'رسم أصلي لمحل إصلاح إلكترونيات هادئ في طوكيو منتصف العقد الأول من الألفينات '
+                    'عند الغروب، مع جهاز ألعاب محمول مفتوح وهاتف قابل للطي وكاميرا على بساط عمل '
+                    'أزرق',
+              'en': 'Original illustration of a cozy mid-2000s Tokyo electronics repair shop at '
+                    'dusk, with an opened handheld console, flip phone and camera on a blue work '
+                    'mat',
+              'es': 'Ilustración original de una acogedora tienda de reparación electrónica '
+                    'tokiota de mediados de los 2000 al anochecer, con una consola portátil '
+                    'abierta, un teléfono de tapa y una cámara sobre una alfombrilla azul',
+              'fr': "Illustration originale d'un atelier cosy de réparation électronique tokyoïte "
+                    'du milieu des années 2000 au crépuscule, avec console portable ouverte, '
+                    'téléphone à clapet et appareil photo sur un tapis bleu',
+              'pt': 'Ilustração original de uma acolhedora loja de reparações eletrónicas de '
+                    'Tóquio de meados dos anos 2000 ao entardecer, com uma consola portátil '
+                    'aberta, telemóvel de concha e câmara sobre um tapete azul'},
+ 'hero_kind': 'generated',
+ 'i18n': {'ar': {'body': [('p',
+                           'بعض أكثر ألعاب الهاتف الجديدة إثارة للاهتمام في ديسمبر 2026 لم تصل مع '
+                           'الانفجارات. فقد أُطلقت ReStory: Chill Repair Shop، نسخة الهاتف من '
+                           'محاكاة إصلاح الإلكترونيات الهادئة من استوديو Mandragora والناشر '
+                           'tinyBuild، على أندرويد وiOS في 21 ديسمبر 2026، بعد أربعة أشهر ونصف من '
+                           'تحوّل نسخة الحاسوب بهدوء إلى إحدى قصص نجاح الألعاب المستقلة في العام. '
+                           'لا توجد تصاريح معركة تطاردها ولا لوحة صدارة تتسلقها: أنت تدير محل '
+                           'إصلاح صغيرًا في أكيهابارا في منتصف العقد الأول من الألفينات، حي '
+                           'الإلكترونيات الشهير في طوكيو، ومهمتك إعادة الأجهزة القديمة المحبوبة '
+                           'إلى الحياة، برغيًا بعد برغي. وبالنسبة إلى محبي الألعاب المجانية '
+                           'أونلاين ذات الإيقاع الهادئ — الفرز والترتيب والإصلاح بدل القتال — فهذا '
+                           'بالضبط نوع الترند الذي يستحق المتابعة.'),
+                          ('h2', 'نجاح هادئ على الحاسوب يصل إلى الهواتف ومعه 750 ألف نسخة'),
+                          ('p',
+                           'أُطلقت ReStory أول مرة على Steam لأنظمة Windows وmacOS في 6 أغسطس 2026 '
+                           'باسم أطول قليلًا هو ReStory: Chill Electronics Repairs. وعند إعلان '
+                           'نسخة الهاتف، أبلغ الناشر tinyBuild عن بيع أكثر من 750 ألف نسخة، وبقيت '
+                           'تقييمات اللاعبين على Steam مرتفعة على نحو استثنائي. أما نسخة الهاتف، '
+                           'المدرجة باسم ReStory: Chill Repair Shop على Google Play وApp Store، '
+                           'فهي شراء مدفوع لمرة واحدة بنحو عشرة دولارات بحسب متجرك ومنطقتك، وليست '
+                           'تنزيلًا مجانيًا تدعمه الإعلانات. ولهذا التسعير أهميته: فهو يضع ReStory '
+                           'ضمن المجموعة المتنامية من الألعاب الكاملة ذات القصة التي يشتريها '
+                           'اللاعبون مرة واحدة على الهاتف، إلى جانب مغامرات السرد وألعاب الألغاز '
+                           'المدفوعة التي ملأت تقويم إصدارات ديسمبر.'),
+                          ('p',
+                           'ولا يُطلب من لاعبي الحاسوب الحاليين البدء من جديد. فقد أضاف تحديث صدر '
+                           'في 16 ديسمبر 2026 نقل الحفظ بين المنصات، بحيث يمكنك نقل حفظ Steam إلى '
+                           'هاتفك أو لوحك من القائمة الرئيسية عندما يتصل الجهازان بالشبكة المحلية '
+                           'نفسها. محلك وزبائنك واختياراتك في القصة تسافر معك. إنها ميزة صغيرة ذات '
+                           'أثر كبير، لأن ReStory مبنية حول مكان والأشخاص الذين يزورونه؛ وإعادة '
+                           'بناء ذلك من الصفر على شاشة ثانية كانت ستكسر السحر. وقد جهّز التحديث '
+                           'نفسه اللعبة لمحتوى عطلة الشتاء الذي تبع إطلاق الهاتف خلال أيام.'),
+                          ('h2', 'داخل محل أكيهابارا الصغير: فكّ البراغي ونظّف وأعد اللحام وركّب'),
+                          ('p',
+                           'يبدأ كل يوم داخل اللعبة عند طاولة العمل. تصل الأجهزة من الزبائن عند '
+                           'المنضدة، ومن طلبات البريد الإلكتروني على حاسوب المحل، ومن سوق '
+                           'المستعمل. تضع الجهاز على بساط القطع الأزرق، وتتبع قائمة المهام، وتفك '
+                           'براغي الغطاء وترفع القطع طبقة بعد طبقة. تُنظَّف المكونات المتسخة '
+                           'بالفرشاة أو الهواء، ويمكن إعادة لحام المسارات المكسورة، وتُستبدل القطع '
+                           'التالفة من محل قطع تتصفحه عبر متصفح ويب ساحر من روح العصر، ثم يعود كل '
+                           'شيء إلى مكانه بترتيب عكسي. الأجهزة رسالة حب إلى العقد الأول من '
+                           'الألفينات: هواتف قابلة للطي وأجهزة ألعاب محمولة وكاميرات ومشغلات '
+                           'موسيقى وأجهزة منزلية وحتى أنظمة Atari مرخّصة رسميًا. ولاحقًا يمكنك '
+                           'طلاء الأغطية وإضافة الملصقات وتحديث البرامج الثابتة، فتحوّل الإصلاح '
+                           'إلى عمل ترميم صغير.'),
+                          ('p',
+                           'طاولة العمل نصف اللعبة فقط. فالمحل عليه إيجار وكهرباء وإنترنت وفواتير '
+                           'قطع، ولذلك كل إصلاح قرار تجاري أيضًا، وكل زبون شخصية لها قصة. طالب '
+                           'يحتاج مساعدة في مشكلة عاطفية، وهاتف عضو عصابة سابق يخفي شيئًا مقلقًا، '
+                           'وفتاة تصل مع حيوان افتراضي تعشقه. وطريقة ردّك — ما تصلحه وما تبلّغ عنه '
+                           'وما تحتفظ به لنفسك — تشكّل قصة متفرعة ذات نهايات متعددة. يصف المطوّر '
+                           'قصة تزيد على خمس عشرة ساعة، ما يجعل ReStory أقرب إلى رواية بطيئة دافئة '
+                           'تلعبها بمفك براغٍ منها إلى حلقة أركيد سريعة. وعلى الهاتف، تناسب بنية '
+                           'يومًا بعد يوم الجلسات القصيرة على نحو جميل: صباح واحد من المهام، وجهاز '
+                           'محمول واحد مُصلح، وفصل واحد من قصة زبون، ثم تضع الجهاز جانبًا.'),
+                          ('h2', 'لماذا تواصل ألعاب الإصلاح والفرز الهادئة تصدر الترند'),
+                          ('p',
+                           'يصل إطلاق ReStory على الهاتف في قلب ترند واضح. فقد تصدّرت ألعاب الفرز '
+                           'والترتيب والإصلاح الهادئة القوائم وقوائم الأمنيات طوال عام 2026، لأنها '
+                           'تقدم عكس ضغط الهاتف المعتاد: لا مؤقتات تصرخ في وجهك ولا عقاب على أخذ '
+                           'وقتك، بل متعة عميقة في جعل الفوضوي نظيفًا والمكسور كاملًا. وهي المتعة '
+                           'نفسها وراء ألغاز المتصفح المجانية التي يفتحها اللاعبون كل يوم — النظام '
+                           'الدقيق في {game:screw-sort-master|Screw Sort Master}، والأنابيب '
+                           'المرتبة في {game:fruit-sort|Fruit Sort}، وإدارة المحل اللطيفة في '
+                           '{game:monkey-mart-tycoon|Monkey Mart Tycoon}. وReStory ببساطة تلفّ ذلك '
+                           'الشعور في قصة ومدينة وطاولة عمل مليئة بالحنين.'),
+                          ('p',
+                           'وهناك أيضًا جذب جيلي. فالأجهزة على الطاولة هي التي كبر معها كثير من '
+                           'اللاعبين، وإصلاحها في اللعبة يعكس إحياءً واقعيًا للأجهزة القديمة '
+                           'والتعديل وثقافة الحق في الإصلاح. وأكيهابارا نفسها هي المسرح المثالي: '
+                           'حي تجلس فيه الإلكترونيات المستعملة وقطع الغيار ومحلات الألعاب جنبًا '
+                           'إلى جنب، ولا يصبح فيه الجهاز القديم عتيقًا حقًا أبدًا. سواء لعبت على '
+                           'الحاسوب أو الهاتف، فالخيال واحد — محل صغير وحي وفيّ وعمل يهمّ فعلًا '
+                           'الشخص المنتظر عند المنضدة.'),
+                          ('h2', 'تحديث شتوي الآن وإضافة Commodore مرخّصة في 2027'),
+                          ('p',
+                           'لم يكن إطلاق الهاتف نهاية القصة. فقد وصل التحديث 1.0.050 في 23 ديسمبر '
+                           '2026 مع تحديث عطلة الشتاء: زينة احتفالية للمحل، وطقس ثلج ومطر مع إعداد '
+                           'للفصول، وطلاء جدران وبسط عمل جديدة، وجهاز جديد للإصلاح هو Game Duck '
+                           'Expand SP. وجُعلت عدة أجهزة أسهل في الطلاء والتزيين أيضًا، وسهّلت '
+                           'إصلاحات نقل الحفظ والشبكة القفز بين الحاسوب والهاتف. وبالنظر إلى '
+                           'الأمام، أعلن Mandragora وtinyBuild عن إضافة Commodore مرخّصة رسميًا '
+                           'للربع الأول من عام 2027، ما سيسعد محبي الحوسبة القديمة الذين يستمتعون '
+                           'أصلًا بأجهزة Atari المرخّصة على الطاولة.'),
+                          ('p',
+                           'إذا أعجبتك فكرة ورشة هادئة لكنك تريد لعب شيء مجاني الآن، فرفوفنا مليئة '
+                           'بالروح نفسها. افرز ورتّب في {game:screw-sort-master|Screw Sort Master} '
+                           'و{game:fruit-sort|Fruit Sort}، وأدر عملك الصغير في '
+                           '{game:monkey-mart-tycoon|Monkey Mart Tycoon}، أو أبطئ تمامًا مع '
+                           '{game:coloring-book-studio|Coloring Book Studio} — كلها ألعاب مجانية '
+                           'أونلاين تعمل في متصفحك بلا تنزيل. ولمزيد من القصص كهذه، من ألعاب '
+                           'أندرويد الجديدة إلى أكبر إصدارات الحاسوب وPlayStation وXbox، تابع '
+                           '{articles|قسم المقالات} لدينا.'),
+                          ('h2', 'أسئلة شائعة عن ReStory: Chill Repair Shop'),
+                          ('p',
+                           'متى أُطلقت ReStory على أندرويد وiOS؟ أُطلقت نسخة الهاتف ReStory: Chill '
+                           'Repair Shop في 21 ديسمبر 2026 على Google Play وApp Store، بعد إصدار '
+                           'الحاسوب على Steam في 6 أغسطس 2026.'),
+                          ('p',
+                           'هل ReStory: Chill Repair Shop هي اللعبة نفسها Chill Electronics '
+                           'Repairs؟ نعم. Chill Repair Shop هو عنوان واجهة الهاتف وChill '
+                           'Electronics Repairs هو عنوان Steam للعبة نفسها من Mandragora '
+                           'وtinyBuild، وتدور في محل إصلاح بطوكيو في منتصف العقد الأول من '
+                           'الألفينات.'),
+                          ('p',
+                           'هل يمكنني نقل حفظ Steam إلى الهاتف؟ نعم. منذ تحديث 16 ديسمبر 2026 '
+                           'يمكنك نقل حفظك من القائمة الرئيسية عندما يتصل حاسوبك وهاتفك بالشبكة '
+                           'المحلية نفسها.'),
+                          ('p',
+                           'كم تكلف ReStory على الهاتف؟ إنها شراء مدفوع لمرة واحدة بنحو عشرة '
+                           'دولارات، والسعر الدقيق بحسب متجرك ومنطقتك. أما نسخة الحاسوب على Steam '
+                           'فسعرها أعلى، وحصلت النسختان على تحديث عطلة الشتاء في أواخر ديسمبر '
+                           '2026.')],
+                 'excerpt': 'بعد بيع أكثر من 750 ألف نسخة على الحاسوب، وصلت قصة إصلاح الإلكترونيات '
+                            'الهادئة من Mandragora إلى الهواتف في 21 ديسمبر 2026، مع نقل الحفظ '
+                            'وتحديث شتوي وإضافة Commodore قادمة.',
+                 'seo_desc': 'أُطلقت ReStory: Chill Repair Shop على أندرويد وiOS في 21 ديسمبر 2026 '
+                             'بعد 750 ألف نسخة على الحاسوب. أصلح أجهزة الألفينات في أكيهابارا '
+                             'وانقل حفظ Steam واكتشف التحديث الشتوي وإضافة Commodore لعام 2027.',
+                 'seo_title': 'ReStory: Chill Repair Shop على أندرويد وiOS — لعبة إصلاح هادئة ونقل '
+                              'حفظ وتحديث شتوي | أخبار ألعاب مجانية أونلاين',
+                 'title': 'ReStory: Chill Repair Shop يجلب ورشة أكيهابارا الهادئة إلى أندرويد '
+                          'وiOS'},
+          'en': {'body': [('p',
+                           'Some of the most interesting new mobile games of December 2026 did not '
+                           'arrive with explosions. ReStory: Chill Repair Shop, the phone edition '
+                           "of Mandragora and tinyBuild's cozy electronics-repair simulator, "
+                           'launched on Android and iOS on 21 December 2026, four and a half '
+                           "months after the PC version quietly became one of the year's indie "
+                           'success stories. There are no battle passes to chase and no '
+                           'leaderboard to climb: you run a small repair shop in mid-2000s '
+                           "Akihabara, Tokyo's famous electronics district, and your job is to "
+                           'bring beloved old gadgets back to life, one screw at a time. For '
+                           'players who love free online games with a calm pace — sorting, tidying '
+                           'and fixing rather than fighting — it is exactly the kind of trend '
+                           'worth watching.'),
+                          ('h2', 'A quiet PC hit reaches phones, with 750,000 copies behind it'),
+                          ('p',
+                           'ReStory first launched on Steam for Windows and macOS on 6 August 2026 '
+                           'under the slightly longer name ReStory: Chill Electronics Repairs. By '
+                           'the time the mobile version was announced, publisher tinyBuild '
+                           'reported more than 750,000 copies sold, and player ratings on Steam '
+                           'have stayed exceptionally high. The phone edition, listed as ReStory: '
+                           'Chill Repair Shop on Google Play and the App Store, is a premium '
+                           'one-time purchase of about ten dollars depending on your store and '
+                           'region, rather than a free download supported by adverts. That pricing '
+                           'matters: it puts ReStory in the growing group of complete, '
+                           'story-driven games that players buy once on mobile, alongside the '
+                           'narrative adventures and premium puzzle games that filled the December '
+                           'release calendar.'),
+                          ('p',
+                           'Existing PC players are not asked to start again. A patch released on '
+                           '16 December 2026 added cross-platform save transfers, so you can move '
+                           'your Steam save to your phone or tablet from the main menu when both '
+                           'devices share the same local network. Your shop, your customers and '
+                           'your story choices travel with you. It is a small feature with a big '
+                           'effect, because ReStory is built around a place and the people who '
+                           'visit it; rebuilding that from zero on a second screen would have '
+                           'broken the spell. The same update prepared the game for its winter '
+                           'holiday content, which followed within days of the mobile launch.'),
+                          ('h2',
+                           'Inside the little Akihabara shop: unscrew, clean, resolder, '
+                           'reassemble'),
+                          ('p',
+                           'Each in-game day begins at the workbench. Devices arrive from '
+                           'customers at the counter, from email orders on the shop computer and '
+                           'from the flea market. You place a gadget on the blue cutting mat, '
+                           'follow the job list, unscrew the casing and lift the parts out layer '
+                           'by layer. Dirty components are brushed or dusted clean, broken traces '
+                           'can be resoldered, faulty parts are replaced from a parts shop you '
+                           'browse through a charming period web browser, and then everything goes '
+                           'back together in reverse order. The devices are a love letter to the '
+                           '2000s: flip phones, handheld consoles, cameras, music players, home '
+                           'appliances and even officially licensed Atari systems. Later you can '
+                           'paint shells, add stickers and update firmware, turning a repair into '
+                           'a small act of restoration.'),
+                          ('p',
+                           'The workbench is only half the game. The shop has rent, electricity, '
+                           'internet and parts bills to pay, so every repair is also a business '
+                           'decision, and every customer is a character with a story. A student '
+                           "needs help with a romantic problem, a former gangster's phone hides "
+                           'something disturbing, a girl arrives with a virtual pet she adores. '
+                           'How you respond — what you fix, what you report, what you keep to '
+                           'yourself — shapes a branching storyline with multiple endings. The '
+                           'developer describes a story of more than fifteen hours, which makes '
+                           'ReStory closer to a slow, warm novel you play with a screwdriver than '
+                           'to a quick arcade loop. On a phone, the day-by-day structure fits '
+                           'short sessions beautifully: one morning of jobs, one repaired '
+                           "handheld, one customer's chapter, then you put the device down."),
+                          ('h2', 'Why cozy repair and sorting games keep trending'),
+                          ('p',
+                           "ReStory's mobile launch lands in the middle of a clear trend. Cozy "
+                           'sorting, tidying and repair games have been topping charts and '
+                           'wishlists throughout 2026, because they offer the opposite of the '
+                           'usual mobile pressure: no timers screaming at you, no punishment for '
+                           'taking your time, just the deep satisfaction of making something messy '
+                           'clean and something broken whole. It is the same pleasure behind the '
+                           'free browser puzzles players open every day — the careful order of '
+                           '{game:screw-sort-master|Screw Sort Master}, the tidy tubes of '
+                           '{game:fruit-sort|Fruit Sort}, the gentle shopkeeping of '
+                           '{game:monkey-mart-tycoon|Monkey Mart Tycoon}. ReStory simply wraps '
+                           'that feeling in a story, a city and a workbench full of nostalgia.'),
+                          ('p',
+                           'There is also a generational pull. The gadgets on the bench are the '
+                           'ones many players grew up with, and repairing them in the game mirrors '
+                           'a real-world revival of retro hardware, modding and right-to-repair '
+                           'culture. Akihabara itself is the perfect stage: a district where '
+                           'second-hand electronics, spare parts and game shops sit side by side, '
+                           'and where an old console is never really obsolete. Whether you play on '
+                           'PC or phone, the fantasy is the same — a small shop, a loyal '
+                           'neighbourhood, and work that visibly matters to the person waiting at '
+                           'the counter.'),
+                          ('h2', 'Winter update now, licensed Commodore DLC in 2027'),
+                          ('p',
+                           'The mobile launch was not the end of the story. Update 1.0.050 arrived '
+                           'on 23 December 2026 with a winter holiday update: festive decorations '
+                           'for the shop, snow and rain weather with a season setting, new wall '
+                           'paint and work mats, and a new device to repair, the Game Duck Expand '
+                           'SP. Several devices were also made easier to paint and decorate, and '
+                           'save-transfer and network fixes smoothed the jump between PC and '
+                           'phone. Looking further ahead, Mandragora and tinyBuild have announced '
+                           'an officially licensed Commodore DLC for the first quarter of 2027, '
+                           'which should delight retro-computing fans who already enjoy the '
+                           'licensed Atari machines on the bench.'),
+                          ('p',
+                           'If the idea of a calm workshop appeals to you but you want to play '
+                           'something free right now, our shelves are full of the same spirit. '
+                           'Sort and tidy in {game:screw-sort-master|Screw Sort Master} and '
+                           '{game:fruit-sort|Fruit Sort}, run your own little business in '
+                           '{game:monkey-mart-tycoon|Monkey Mart Tycoon}, or slow down completely '
+                           'with {game:coloring-book-studio|Coloring Book Studio} — all free '
+                           'online games that run in your browser with no download. And for more '
+                           'stories like this one, from new Android games to the biggest releases '
+                           'on PC, PlayStation and Xbox, keep an eye on our {articles|articles '
+                           'section}.'),
+                          ('h2', 'Frequently asked questions about ReStory: Chill Repair Shop'),
+                          ('p',
+                           'When did ReStory launch on Android and iOS? The mobile version, '
+                           'ReStory: Chill Repair Shop, launched on 21 December 2026 on Google '
+                           'Play and the App Store, following the PC release on Steam on 6 August '
+                           '2026.'),
+                          ('p',
+                           'Is ReStory: Chill Repair Shop the same game as Chill Electronics '
+                           'Repairs? Yes. Chill Repair Shop is the mobile storefront title and '
+                           'Chill Electronics Repairs is the Steam title for the same game by '
+                           'Mandragora and tinyBuild, set in a mid-2000s Tokyo repair shop.'),
+                          ('p',
+                           'Can I transfer my Steam save to mobile? Yes. Since the 16 December '
+                           '2026 patch, you can transfer your save from the main menu when your '
+                           'computer and phone are connected to the same local network.'),
+                          ('p',
+                           'How much does ReStory cost on mobile? It is a premium one-time '
+                           'purchase of about ten dollars, with the exact price depending on your '
+                           'store and region. The PC version on Steam is priced higher, and both '
+                           'versions received the winter holiday update in late December 2026.')],
+                 'excerpt': "After selling more than 750,000 copies on PC, Mandragora's gentle "
+                            'electronics-repair story arrived on phones on 21 December 2026 — with '
+                            'cross-saves, a winter update and a Commodore DLC on the way.',
+                 'seo_desc': 'ReStory: Chill Repair Shop launched on Android and iOS on 21 '
+                             'December 2026 after 750,000 PC copies. Repair Y2K gadgets in '
+                             'Akihabara, transfer your Steam save, and see the winter update and '
+                             '2027 Commodore DLC.',
+                 'seo_title': 'ReStory: Chill Repair Shop on Android and iOS — cozy repair game, '
+                              'cross-save and winter update | Free online games news',
+                 'title': 'ReStory: Chill Repair Shop brings its cozy Akihabara workshop to '
+                          'Android and iOS'},
+          'es': {'body': [('p',
+                           'Algunos de los nuevos juegos móviles más interesantes de diciembre de '
+                           '2026 no llegaron con explosiones. ReStory: Chill Repair Shop, la '
+                           'edición para teléfonos del simulador cozy de reparación electrónica de '
+                           'Mandragora y tinyBuild, se lanzó en Android e iOS el 21 de diciembre '
+                           'de 2026, cuatro meses y medio después de que la versión de PC se '
+                           'convirtiera en silencio en uno de los éxitos indie del año. No hay '
+                           'pases de batalla que perseguir ni clasificaciones que escalar: llevas '
+                           'una pequeña tienda de reparación en el Akihabara de mediados de los '
+                           '2000, el famoso distrito electrónico de Tokio, y tu trabajo es '
+                           'devolver la vida a viejos aparatos queridos, tornillo a tornillo. Para '
+                           'quienes aman los juegos gratis online de ritmo tranquilo — ordenar, '
+                           'clasificar y arreglar en vez de luchar — es exactamente el tipo de '
+                           'tendencia que merece atención.'),
+                          ('h2',
+                           'Un éxito discreto de PC llega a los teléfonos con 750.000 copias'),
+                          ('p',
+                           'ReStory se lanzó primero en Steam para Windows y macOS el 6 de agosto '
+                           'de 2026 con el nombre algo más largo de ReStory: Chill Electronics '
+                           'Repairs. Cuando se anunció la versión móvil, la editora tinyBuild '
+                           'informó de más de 750.000 copias vendidas, y las valoraciones de los '
+                           'jugadores en Steam se han mantenido excepcionalmente altas. La edición '
+                           'móvil, listada como ReStory: Chill Repair Shop en Google Play y la App '
+                           'Store, es una compra premium única de unos diez dólares según tu '
+                           'tienda y región, en lugar de una descarga gratuita financiada con '
+                           'anuncios. Ese precio importa: sitúa a ReStory en el grupo creciente de '
+                           'juegos completos y narrativos que se compran una vez en el móvil, '
+                           'junto a las aventuras narrativas y los puzles premium que llenaron el '
+                           'calendario de diciembre.'),
+                          ('p',
+                           'A los jugadores de PC no se les pide empezar de nuevo. Un parche '
+                           'publicado el 16 de diciembre de 2026 añadió la transferencia de '
+                           'partidas entre plataformas, así que puedes mover tu partida de Steam '
+                           'al teléfono o la tableta desde el menú principal cuando ambos '
+                           'dispositivos comparten la misma red local. Tu tienda, tus clientes y '
+                           'tus decisiones viajan contigo. Es una función pequeña con un gran '
+                           'efecto, porque ReStory se construye alrededor de un lugar y de la '
+                           'gente que lo visita; reconstruirlo desde cero en una segunda pantalla '
+                           'habría roto el hechizo. La misma actualización preparó el juego para '
+                           'su contenido de fiestas de invierno, que llegó días después del '
+                           'lanzamiento móvil.'),
+                          ('h2',
+                           'Dentro de la pequeña tienda de Akihabara: desatornillar, limpiar, '
+                           'resoldar, montar'),
+                          ('p',
+                           'Cada día del juego empieza en el banco de trabajo. Los aparatos llegan '
+                           'de clientes en el mostrador, de pedidos por correo en el ordenador de '
+                           'la tienda y del mercadillo. Colocas un aparato sobre la alfombrilla '
+                           'azul de corte, sigues la lista de tareas, desatornillas la carcasa y '
+                           'levantas las piezas capa a capa. Los componentes sucios se cepillan o '
+                           'se soplan, las pistas rotas pueden resoldarse, las piezas defectuosas '
+                           'se sustituyen desde una tienda de repuestos que exploras con un '
+                           'encantador navegador web de época, y luego todo vuelve a montarse en '
+                           'orden inverso. Los aparatos son una carta de amor a los 2000: '
+                           'teléfonos de tapa, consolas portátiles, cámaras, reproductores de '
+                           'música, electrodomésticos e incluso sistemas Atari con licencia '
+                           'oficial. Más adelante puedes pintar carcasas, añadir pegatinas y '
+                           'actualizar el firmware, convirtiendo una reparación en un pequeño acto '
+                           'de restauración.'),
+                          ('p',
+                           'El banco de trabajo es solo la mitad del juego. La tienda paga '
+                           'alquiler, electricidad, internet y piezas, así que cada reparación es '
+                           'también una decisión comercial, y cada cliente es un personaje con una '
+                           'historia. Un estudiante necesita ayuda con un problema romántico, el '
+                           'teléfono de un exgánster esconde algo inquietante, una niña llega con '
+                           'una mascota virtual que adora. Cómo respondes — qué arreglas, qué '
+                           'denuncias, qué te guardas — da forma a una historia ramificada con '
+                           'múltiples finales. El desarrollador describe una historia de más de '
+                           'quince horas, lo que acerca ReStory a una novela lenta y cálida que se '
+                           'juega con un destornillador más que a un bucle arcade rápido. En el '
+                           'teléfono, la estructura día a día encaja de maravilla con sesiones '
+                           'cortas: una mañana de trabajos, una portátil reparada, un capítulo de '
+                           'un cliente, y a guardar el aparato.'),
+                          ('h2',
+                           'Por qué los juegos cozy de reparación y orden siguen en tendencia'),
+                          ('p',
+                           'El lanzamiento móvil de ReStory llega en pleno centro de una tendencia '
+                           'clara. Los juegos cozy de clasificar, ordenar y reparar han encabezado '
+                           'listas y listas de deseos durante todo 2026, porque ofrecen lo '
+                           'contrario de la presión móvil habitual: sin temporizadores que gritan, '
+                           'sin castigo por tomarte tu tiempo, solo la profunda satisfacción de '
+                           'dejar limpio lo desordenado y entero lo roto. Es el mismo placer de '
+                           'los puzles gratuitos de navegador que los jugadores abren cada día: el '
+                           'orden meticuloso de {game:screw-sort-master|Screw Sort Master}, los '
+                           'tubos ordenados de {game:fruit-sort|Fruit Sort}, la tranquila gestión '
+                           'de tienda de {game:monkey-mart-tycoon|Monkey Mart Tycoon}. ReStory '
+                           'simplemente envuelve esa sensación en una historia, una ciudad y un '
+                           'banco de trabajo lleno de nostalgia.'),
+                          ('p',
+                           'También hay una atracción generacional. Los aparatos del banco son '
+                           'aquellos con los que crecieron muchos jugadores, y repararlos en el '
+                           'juego refleja un renacimiento real del hardware retro, el modding y la '
+                           'cultura del derecho a reparar. Akihabara es el escenario perfecto: un '
+                           'distrito donde la electrónica de segunda mano, los repuestos y las '
+                           'tiendas de juegos conviven, y donde una consola vieja nunca queda del '
+                           'todo obsoleta. Juegues en PC o en teléfono, la fantasía es la misma: '
+                           'una tiendita, un barrio fiel y un trabajo que visiblemente importa a '
+                           'la persona que espera en el mostrador.'),
+                          ('h2',
+                           'Actualización de invierno ahora, DLC Commodore con licencia en 2027'),
+                          ('p',
+                           'El lanzamiento móvil no fue el final de la historia. La actualización '
+                           '1.0.050 llegó el 23 de diciembre de 2026 con el contenido de fiestas '
+                           'de invierno: decoraciones festivas para la tienda, nieve y lluvia con '
+                           'ajuste de estación, nueva pintura de paredes y alfombrillas, y un '
+                           'aparato nuevo para reparar, la Game Duck Expand SP. Varios aparatos se '
+                           'volvieron además más fáciles de pintar y decorar, y los arreglos de '
+                           'transferencia y red suavizaron el salto entre PC y teléfono. Mirando '
+                           'más lejos, Mandragora y tinyBuild han anunciado un DLC Commodore con '
+                           'licencia oficial para el primer trimestre de 2027, que encantará a los '
+                           'fans de la informática retro que ya disfrutan de las máquinas Atari '
+                           'con licencia en el banco.'),
+                          ('p',
+                           'Si te atrae la idea de un taller tranquilo pero quieres jugar gratis '
+                           'ahora mismo, nuestras estanterías están llenas del mismo espíritu. '
+                           'Clasifica y ordena en {game:screw-sort-master|Screw Sort Master} y '
+                           '{game:fruit-sort|Fruit Sort}, lleva tu propio negocito en '
+                           '{game:monkey-mart-tycoon|Monkey Mart Tycoon}, o baja el ritmo del todo '
+                           'con {game:coloring-book-studio|Coloring Book Studio}: todos juegos '
+                           'gratis online que funcionan en tu navegador sin descarga. Y para más '
+                           'historias como esta, de nuevos juegos de Android a los grandes '
+                           'lanzamientos de PC, PlayStation y Xbox, sigue nuestra '
+                           '{articles|sección de artículos}.'),
+                          ('h2', 'Preguntas frecuentes sobre ReStory: Chill Repair Shop'),
+                          ('p',
+                           '¿Cuándo se lanzó ReStory en Android e iOS? La versión móvil, ReStory: '
+                           'Chill Repair Shop, se lanzó el 21 de diciembre de 2026 en Google Play '
+                           'y la App Store, tras la versión de PC en Steam el 6 de agosto de '
+                           '2026.'),
+                          ('p',
+                           '¿Es ReStory: Chill Repair Shop el mismo juego que Chill Electronics '
+                           'Repairs? Sí. Chill Repair Shop es el título de las tiendas móviles y '
+                           'Chill Electronics Repairs el de Steam para el mismo juego de '
+                           'Mandragora y tinyBuild, ambientado en una tienda de reparación tokiota '
+                           'de mediados de los 2000.'),
+                          ('p',
+                           '¿Puedo transferir mi partida de Steam al móvil? Sí. Desde el parche '
+                           'del 16 de diciembre de 2026 puedes transferir tu partida desde el menú '
+                           'principal cuando tu ordenador y tu teléfono comparten la misma red '
+                           'local.'),
+                          ('p',
+                           '¿Cuánto cuesta ReStory en móvil? Es una compra premium única de unos '
+                           'diez dólares, con el precio exacto según tu tienda y región. La '
+                           'versión de PC en Steam cuesta más, y ambas recibieron la actualización '
+                           'de fiestas de invierno a finales de diciembre de 2026.')],
+                 'excerpt': 'Tras vender más de 750.000 copias en PC, la tranquila historia de '
+                            'reparación electrónica de Mandragora llegó a los teléfonos el 21 de '
+                            'diciembre de 2026, con transferencia de partida, actualización de '
+                            'invierno y un DLC de Commodore en camino.',
+                 'seo_desc': 'ReStory: Chill Repair Shop se lanzó en Android e iOS el 21 de '
+                             'diciembre de 2026 tras 750.000 copias en PC. Repara aparatos de los '
+                             '2000 en Akihabara, transfiere tu partida de Steam y descubre la '
+                             'actualización de invierno y el DLC Commodore de 2027.',
+                 'seo_title': 'ReStory: Chill Repair Shop en Android e iOS — juego cozy de '
+                              'reparación, transferencia de partida y actualización de invierno | '
+                              'Noticias de juegos gratis online',
+                 'title': 'ReStory: Chill Repair Shop lleva su acogedor taller de Akihabara a '
+                          'Android e iOS'},
+          'fr': {'body': [('p',
+                           'Certains des nouveaux jeux mobiles les plus intéressants de décembre '
+                           '2026 ne sont pas arrivés avec des explosions. ReStory: Chill Repair '
+                           "Shop, l'édition mobile du simulateur cosy de réparation électronique "
+                           'de Mandragora et tinyBuild, est sorti sur Android et iOS le 21 '
+                           'décembre 2026, quatre mois et demi après que la version PC soit '
+                           "discrètement devenue l'un des succès indépendants de l'année. Pas de "
+                           'passe de combat à poursuivre, pas de classement à grimper : vous tenez '
+                           "un petit atelier de réparation dans l'Akihabara du milieu des années "
+                           '2000, le célèbre quartier électronique de Tokyo, et votre travail '
+                           'consiste à redonner vie à de vieux gadgets adorés, une vis à la fois. '
+                           'Pour les joueurs qui aiment les jeux en ligne gratuits au rythme calme '
+                           "— trier, ranger et réparer plutôt que combattre — c'est exactement le "
+                           'genre de tendance à suivre.'),
+                          ('h2', 'Un succès PC discret arrive sur mobile, fort de 750 000 copies'),
+                          ('p',
+                           "ReStory est d'abord sorti sur Steam pour Windows et macOS le 6 août "
+                           '2026 sous le nom un peu plus long de ReStory: Chill Electronics '
+                           "Repairs. Au moment de l'annonce mobile, l'éditeur tinyBuild rapportait "
+                           'plus de 750 000 exemplaires vendus, et les avis des joueurs sur Steam '
+                           "sont restés exceptionnellement élevés. L'édition mobile, listée comme "
+                           "ReStory: Chill Repair Shop sur Google Play et l'App Store, est un "
+                           "achat premium unique d'environ dix dollars selon votre boutique et "
+                           "votre région, plutôt qu'un téléchargement gratuit financé par la "
+                           'publicité. Ce prix compte : il place ReStory dans le groupe '
+                           "grandissant des jeux complets et narratifs que l'on achète une fois "
+                           'sur mobile, aux côtés des aventures narratives et des puzzles premium '
+                           'qui ont rempli le calendrier de décembre.'),
+                          ('p',
+                           "Les joueurs PC actuels n'ont pas à recommencer. Un correctif publié le "
+                           '16 décembre 2026 a ajouté le transfert de sauvegarde entre plateformes '
+                           ': vous pouvez déplacer votre sauvegarde Steam vers votre téléphone ou '
+                           'votre tablette depuis le menu principal lorsque les deux appareils '
+                           'partagent le même réseau local. Votre boutique, vos clients et vos '
+                           "choix d'histoire voyagent avec vous. C'est une petite fonction aux "
+                           "grands effets, car ReStory est construit autour d'un lieu et des gens "
+                           'qui le visitent ; reconstruire cela de zéro sur un second écran aurait '
+                           'brisé le charme. La même mise à jour a préparé le jeu à son contenu '
+                           "des fêtes d'hiver, arrivé quelques jours après le lancement mobile."),
+                          ('h2',
+                           "Dans la petite boutique d'Akihabara : dévisser, nettoyer, ressouder, "
+                           'remonter'),
+                          ('p',
+                           "Chaque journée de jeu commence à l'établi. Les appareils arrivent par "
+                           "les clients au comptoir, par les commandes e-mail sur l'ordinateur de "
+                           'la boutique et par le marché aux puces. Vous posez un gadget sur le '
+                           'tapis de découpe bleu, suivez la liste des tâches, dévissez le boîtier '
+                           'et soulevez les pièces couche par couche. Les composants sales sont '
+                           'brossés ou dépoussiérés, les pistes cassées peuvent être ressoudées, '
+                           'les pièces défectueuses sont remplacées via une boutique de pièces que '
+                           "vous parcourez dans un navigateur web d'époque plein de charme, puis "
+                           "tout se remonte en sens inverse. Les appareils sont une lettre d'amour "
+                           'aux années 2000 : téléphones à clapet, consoles portables, appareils '
+                           'photo, lecteurs de musique, électroménager et même des systèmes Atari '
+                           'sous licence officielle. Plus tard, vous pourrez peindre les coques, '
+                           'ajouter des autocollants et mettre à jour le firmware, transformant '
+                           'une réparation en petit acte de restauration.'),
+                          ('p',
+                           "L'établi n'est que la moitié du jeu. La boutique doit payer loyer, "
+                           'électricité, internet et pièces, donc chaque réparation est aussi une '
+                           'décision commerciale, et chaque client est un personnage avec une '
+                           "histoire. Un étudiant a besoin d'aide pour un problème amoureux, le "
+                           "téléphone d'un ancien gangster cache quelque chose de troublant, une "
+                           "fille arrive avec un animal virtuel qu'elle adore. Votre façon de "
+                           'répondre — ce que vous réparez, ce que vous signalez, ce que vous '
+                           'gardez pour vous — façonne un récit ramifié à fins multiples. Le '
+                           'développeur décrit une histoire de plus de quinze heures, ce qui '
+                           "rapproche ReStory d'un roman lent et chaleureux que l'on joue au "
+                           "tournevis plutôt que d'une boucle d'arcade rapide. Sur téléphone, la "
+                           'structure jour par jour convient merveilleusement aux sessions courtes '
+                           ': une matinée de travaux, une portable réparée, un chapitre de client, '
+                           "puis on repose l'appareil."),
+                          ('h2', 'Pourquoi les jeux cosy de réparation et de tri restent tendance'),
+                          ('p',
+                           "Le lancement mobile de ReStory arrive au cœur d'une tendance claire. "
+                           'Les jeux cosy de tri, de rangement et de réparation ont dominé les '
+                           'classements et les listes de souhaits tout au long de 2026, car ils '
+                           "offrent l'inverse de la pression mobile habituelle : pas de minuteurs "
+                           'qui crient, pas de punition pour prendre son temps, juste la profonde '
+                           'satisfaction de rendre propre ce qui est en désordre et entier ce qui '
+                           "est cassé. C'est le même plaisir que les puzzles gratuits de "
+                           "navigateur que les joueurs ouvrent chaque jour — l'ordre minutieux de "
+                           '{game:screw-sort-master|Screw Sort Master}, les tubes bien rangés de '
+                           '{game:fruit-sort|Fruit Sort}, la douce gestion de boutique de '
+                           '{game:monkey-mart-tycoon|Monkey Mart Tycoon}. ReStory enveloppe '
+                           'simplement ce sentiment dans une histoire, une ville et un établi '
+                           'plein de nostalgie.'),
+                          ('p',
+                           "Il y a aussi une attraction générationnelle. Les gadgets sur l'établi "
+                           'sont ceux avec lesquels beaucoup de joueurs ont grandi, et les réparer '
+                           'dans le jeu reflète un vrai renouveau du matériel rétro, du modding et '
+                           'de la culture du droit à la réparation. Akihabara elle-même est la '
+                           "scène parfaite : un quartier où l'électronique d'occasion, les pièces "
+                           'détachées et les boutiques de jeux se côtoient, et où une vieille '
+                           "console n'est jamais vraiment obsolète. Que vous jouiez sur PC ou sur "
+                           'téléphone, le fantasme est le même — une petite boutique, un quartier '
+                           'fidèle, et un travail qui compte visiblement pour la personne qui '
+                           'attend au comptoir.'),
+                          ('h2',
+                           'Mise à jour hivernale maintenant, DLC Commodore sous licence en 2027'),
+                          ('p',
+                           "Le lancement mobile n'était pas la fin de l'histoire. La mise à jour "
+                           '1.0.050 est arrivée le 23 décembre 2026 avec le contenu des fêtes '
+                           "d'hiver : décorations festives pour la boutique, neige et pluie avec "
+                           'un réglage de saison, nouvelle peinture murale et tapis de travail, et '
+                           'un nouvel appareil à réparer, le Game Duck Expand SP. Plusieurs '
+                           'appareils sont aussi devenus plus faciles à peindre et décorer, et des '
+                           'correctifs de transfert de sauvegarde et de réseau ont fluidifié le '
+                           'passage entre PC et téléphone. Plus loin, Mandragora et tinyBuild ont '
+                           'annoncé un DLC Commodore sous licence officielle pour le premier '
+                           "trimestre 2027, qui ravira les fans d'informatique rétro déjà comblés "
+                           "par les machines Atari sous licence sur l'établi."),
+                          ('p',
+                           "Si l'idée d'un atelier calme vous séduit mais que vous voulez jouer "
+                           'gratuitement tout de suite, nos étagères débordent du même esprit. '
+                           'Triez et rangez dans {game:screw-sort-master|Screw Sort Master} et '
+                           '{game:fruit-sort|Fruit Sort}, gérez votre petite entreprise dans '
+                           '{game:monkey-mart-tycoon|Monkey Mart Tycoon}, ou ralentissez '
+                           'complètement avec {game:coloring-book-studio|Coloring Book Studio} — '
+                           'tous des jeux en ligne gratuits qui tournent dans votre navigateur '
+                           "sans téléchargement. Et pour plus d'histoires comme celle-ci, des "
+                           'nouveaux jeux Android aux plus grosses sorties PC, PlayStation et '
+                           'Xbox, surveillez notre {articles|section articles}.'),
+                          ('h2', 'Questions fréquentes sur ReStory: Chill Repair Shop'),
+                          ('p',
+                           'Quand ReStory est-il sorti sur Android et iOS ? La version mobile, '
+                           'ReStory: Chill Repair Shop, est sortie le 21 décembre 2026 sur Google '
+                           "Play et l'App Store, après la version PC sur Steam le 6 août 2026."),
+                          ('p',
+                           'ReStory: Chill Repair Shop est-il le même jeu que Chill Electronics '
+                           'Repairs ? Oui. Chill Repair Shop est le titre des boutiques mobiles et '
+                           'Chill Electronics Repairs celui de Steam pour le même jeu de '
+                           'Mandragora et tinyBuild, situé dans un atelier de réparation tokyoïte '
+                           'du milieu des années 2000.'),
+                          ('p',
+                           'Puis-je transférer ma sauvegarde Steam vers le mobile ? Oui. Depuis le '
+                           'correctif du 16 décembre 2026, vous pouvez transférer votre sauvegarde '
+                           'depuis le menu principal lorsque votre ordinateur et votre téléphone '
+                           'partagent le même réseau local.'),
+                          ('p',
+                           "Combien coûte ReStory sur mobile ? C'est un achat premium unique "
+                           "d'environ dix dollars, le prix exact dépendant de votre boutique et de "
+                           'votre région. La version PC sur Steam est plus chère, et les deux '
+                           "versions ont reçu la mise à jour des fêtes d'hiver fin décembre "
+                           '2026.')],
+                 'excerpt': 'Après plus de 750 000 exemplaires vendus sur PC, le doux récit de '
+                            'réparation électronique de Mandragora est arrivé sur mobile le 21 '
+                            'décembre 2026, avec transfert de sauvegarde, mise à jour hivernale et '
+                            'DLC Commodore en route.',
+                 'seo_desc': 'ReStory: Chill Repair Shop est sorti sur Android et iOS le 21 '
+                             'décembre 2026 après 750 000 copies PC. Réparez des gadgets des '
+                             'années 2000 à Akihabara, transférez votre sauvegarde Steam et '
+                             'découvrez la mise à jour hivernale et le DLC Commodore 2027.',
+                 'seo_title': 'ReStory: Chill Repair Shop sur Android et iOS — jeu de réparation '
+                              'cosy, transfert de sauvegarde et mise à jour hivernale | Actualités '
+                              'jeux en ligne gratuits',
+                 'title': "ReStory: Chill Repair Shop apporte son atelier cosy d'Akihabara sur "
+                          'Android et iOS'},
+          'pt': {'body': [('p',
+                           'Alguns dos novos jogos mobile mais interessantes de dezembro de 2026 '
+                           'não chegaram com explosões. ReStory: Chill Repair Shop, a edição para '
+                           'telemóvel do simulador cozy de reparação eletrónica da Mandragora e da '
+                           'tinyBuild, foi lançado no Android e iOS a 21 de dezembro de 2026, '
+                           'quatro meses e meio depois de a versão PC se tornar silenciosamente um '
+                           'dos sucessos indie do ano. Não há passes de batalha para perseguir nem '
+                           'classificações para escalar: gere uma pequena loja de reparações na '
+                           'Akihabara de meados dos anos 2000, o famoso bairro eletrónico de '
+                           'Tóquio, e o seu trabalho é devolver a vida a aparelhos antigos '
+                           'adorados, parafuso a parafuso. Para quem ama jogos grátis online de '
+                           'ritmo calmo — organizar, arrumar e consertar em vez de lutar — é '
+                           'exatamente o tipo de tendência que vale a pena seguir.'),
+                          ('h2',
+                           'Um sucesso discreto de PC chega aos telemóveis com 750 mil cópias'),
+                          ('p',
+                           'ReStory foi lançado primeiro no Steam para Windows e macOS a 6 de '
+                           'agosto de 2026 com o nome um pouco mais longo de ReStory: Chill '
+                           'Electronics Repairs. Quando a versão mobile foi anunciada, a editora '
+                           'tinyBuild reportou mais de 750 mil cópias vendidas, e as avaliações '
+                           'dos jogadores no Steam mantiveram-se excecionalmente altas. A edição '
+                           'mobile, listada como ReStory: Chill Repair Shop no Google Play e na '
+                           'App Store, é uma compra premium única de cerca de dez dólares conforme '
+                           'a loja e a região, em vez de um download gratuito financiado por '
+                           'anúncios. Esse preço importa: coloca ReStory no grupo crescente de '
+                           'jogos completos e narrativos que se compram uma vez no telemóvel, ao '
+                           'lado das aventuras narrativas e dos puzzles premium que encheram o '
+                           'calendário de dezembro.'),
+                          ('p',
+                           'Os jogadores de PC não precisam de recomeçar. Uma atualização lançada '
+                           'a 16 de dezembro de 2026 adicionou a transferência de gravações entre '
+                           'plataformas, por isso pode mover a sua gravação do Steam para o '
+                           'telemóvel ou tablet a partir do menu principal quando ambos os '
+                           'dispositivos partilham a mesma rede local. A sua loja, os seus '
+                           'clientes e as suas escolhas viajam consigo. É uma função pequena com '
+                           'grande efeito, porque ReStory é construído à volta de um lugar e das '
+                           'pessoas que o visitam; reconstruir isso do zero num segundo ecrã '
+                           'quebraria o encanto. A mesma atualização preparou o jogo para o '
+                           'conteúdo das festas de inverno, que chegou dias depois do lançamento '
+                           'mobile.'),
+                          ('h2',
+                           'Dentro da pequena loja de Akihabara: desaparafusar, limpar, ressoldar, '
+                           'montar'),
+                          ('p',
+                           'Cada dia de jogo começa na bancada. Os aparelhos chegam de clientes ao '
+                           'balcão, de encomendas por e-mail no computador da loja e do mercado de '
+                           'usados. Coloca um aparelho sobre o tapete de corte azul, segue a lista '
+                           'de tarefas, desaparafusa a caixa e levanta as peças camada a camada. '
+                           'Componentes sujos são escovados ou soprados, pistas partidas podem ser '
+                           'ressoldadas, peças defeituosas são substituídas a partir de uma loja '
+                           'de peças que explora num encantador navegador web de época, e depois '
+                           'tudo volta a montar-se em ordem inversa. Os aparelhos são uma carta de '
+                           'amor aos anos 2000: telemóveis de concha, consolas portáteis, câmaras, '
+                           'leitores de música, eletrodomésticos e até sistemas Atari com licença '
+                           'oficial. Mais tarde pode pintar caixas, adicionar autocolantes e '
+                           'atualizar firmware, transformando uma reparação num pequeno ato de '
+                           'restauro.'),
+                          ('p',
+                           'A bancada é apenas metade do jogo. A loja paga renda, eletricidade, '
+                           'internet e peças, por isso cada reparação é também uma decisão '
+                           'comercial, e cada cliente é uma personagem com uma história. Um '
+                           'estudante precisa de ajuda com um problema romântico, o telemóvel de '
+                           'um ex-gangster esconde algo perturbador, uma rapariga chega com um '
+                           'animal virtual que adora. A forma como responde — o que conserta, o '
+                           'que denuncia, o que guarda para si — molda uma história ramificada com '
+                           'vários finais. O programador descreve uma história com mais de quinze '
+                           'horas, o que aproxima ReStory de um romance lento e caloroso que se '
+                           'joga com uma chave de fendas, mais do que de um ciclo arcade rápido. '
+                           'No telemóvel, a estrutura dia a dia encaixa maravilhosamente em '
+                           'sessões curtas: uma manhã de trabalhos, uma portátil reparada, um '
+                           'capítulo de um cliente, e depois pousa-se o aparelho.'),
+                          ('h2',
+                           'Porque os jogos cozy de reparação e organização continuam em '
+                           'tendência'),
+                          ('p',
+                           'O lançamento mobile de ReStory chega no centro de uma tendência clara. '
+                           'Jogos cozy de organizar, arrumar e reparar lideraram tabelas e listas '
+                           'de desejos ao longo de 2026, porque oferecem o oposto da pressão '
+                           'mobile habitual: sem temporizadores a gritar, sem castigo por demorar, '
+                           'apenas a profunda satisfação de deixar limpo o que está desarrumado e '
+                           'inteiro o que está partido. É o mesmo prazer dos puzzles gratuitos de '
+                           'navegador que os jogadores abrem todos os dias — a ordem meticulosa de '
+                           '{game:screw-sort-master|Screw Sort Master}, os tubos arrumados de '
+                           '{game:fruit-sort|Fruit Sort}, a tranquila gestão de loja de '
+                           '{game:monkey-mart-tycoon|Monkey Mart Tycoon}. ReStory simplesmente '
+                           'envolve essa sensação numa história, numa cidade e numa bancada cheia '
+                           'de nostalgia.'),
+                          ('p',
+                           'Há também uma atração geracional. Os aparelhos na bancada são aqueles '
+                           'com que muitos jogadores cresceram, e repará-los no jogo reflete um '
+                           'renascimento real do hardware retro, do modding e da cultura do '
+                           'direito a reparar. A própria Akihabara é o palco perfeito: um bairro '
+                           'onde eletrónica em segunda mão, peças sobressalentes e lojas de jogos '
+                           'convivem, e onde uma consola velha nunca fica totalmente obsoleta. '
+                           'Jogue no PC ou no telemóvel, a fantasia é a mesma — uma lojinha, um '
+                           'bairro fiel e um trabalho que visivelmente importa para a pessoa à '
+                           'espera no balcão.'),
+                          ('h2', 'Atualização de inverno agora, DLC Commodore licenciado em 2027'),
+                          ('p',
+                           'O lançamento mobile não foi o fim da história. A atualização 1.0.050 '
+                           'chegou a 23 de dezembro de 2026 com o conteúdo das festas de inverno: '
+                           'decorações festivas para a loja, neve e chuva com definição de '
+                           'estação, nova pintura de paredes e tapetes de trabalho, e um aparelho '
+                           'novo para reparar, o Game Duck Expand SP. Vários aparelhos ficaram '
+                           'também mais fáceis de pintar e decorar, e correções de transferência e '
+                           'rede suavizaram o salto entre PC e telemóvel. Olhando mais longe, a '
+                           'Mandragora e a tinyBuild anunciaram um DLC Commodore com licença '
+                           'oficial para o primeiro trimestre de 2027, que encantará os fãs de '
+                           'informática retro que já desfrutam das máquinas Atari licenciadas na '
+                           'bancada.'),
+                          ('p',
+                           'Se a ideia de uma oficina calma o atrai mas quer jogar grátis já, as '
+                           'nossas prateleiras estão cheias do mesmo espírito. Organize e arrume '
+                           'em {game:screw-sort-master|Screw Sort Master} e {game:fruit-sort|Fruit '
+                           'Sort}, gira o seu pequeno negócio em {game:monkey-mart-tycoon|Monkey '
+                           'Mart Tycoon}, ou abrande por completo com '
+                           '{game:coloring-book-studio|Coloring Book Studio} — todos jogos grátis '
+                           'online que funcionam no navegador sem download. E para mais histórias '
+                           'como esta, de novos jogos Android aos grandes lançamentos de PC, '
+                           'PlayStation e Xbox, acompanhe a nossa {articles|secção de artigos}.'),
+                          ('h2', 'Perguntas frequentes sobre ReStory: Chill Repair Shop'),
+                          ('p',
+                           'Quando foi lançado ReStory no Android e iOS? A versão mobile, ReStory: '
+                           'Chill Repair Shop, foi lançada a 21 de dezembro de 2026 no Google Play '
+                           'e na App Store, após a versão PC no Steam a 6 de agosto de 2026.'),
+                          ('p',
+                           'ReStory: Chill Repair Shop é o mesmo jogo que Chill Electronics '
+                           'Repairs? Sim. Chill Repair Shop é o título das lojas mobile e Chill '
+                           'Electronics Repairs o do Steam para o mesmo jogo da Mandragora e da '
+                           'tinyBuild, passado numa loja de reparações de Tóquio de meados dos '
+                           'anos 2000.'),
+                          ('p',
+                           'Posso transferir a minha gravação do Steam para o telemóvel? Sim. '
+                           'Desde a atualização de 16 de dezembro de 2026 pode transferir a '
+                           'gravação a partir do menu principal quando o computador e o telemóvel '
+                           'partilham a mesma rede local.'),
+                          ('p',
+                           'Quanto custa ReStory no telemóvel? É uma compra premium única de cerca '
+                           'de dez dólares, com o preço exato conforme a loja e a região. A versão '
+                           'PC no Steam custa mais, e ambas receberam a atualização das festas de '
+                           'inverno no final de dezembro de 2026.')],
+                 'excerpt': 'Depois de vender mais de 750 mil cópias no PC, a tranquila história '
+                            'de reparação eletrónica da Mandragora chegou aos telemóveis a 21 de '
+                            'dezembro de 2026, com transferência de gravação, atualização de '
+                            'inverno e um DLC Commodore a caminho.',
+                 'seo_desc': 'ReStory: Chill Repair Shop foi lançado no Android e iOS a 21 de '
+                             'dezembro de 2026 após 750 mil cópias no PC. Repare aparelhos dos '
+                             'anos 2000 em Akihabara, transfira a gravação do Steam e veja a '
+                             'atualização de inverno e o DLC Commodore de 2027.',
+                 'seo_title': 'ReStory: Chill Repair Shop no Android e iOS — jogo cozy de '
+                              'reparação, transferência de gravação e atualização de inverno | '
+                              'Notícias de jogos grátis online',
+                 'title': 'ReStory: Chill Repair Shop traz a sua acolhedora oficina de Akihabara '
+                          'para Android e iOS'}},
+ 'inline': 'restory-akihabara-electric-town-photo.webp',
+ 'inline_alt': {'ar': 'صورة حقيقية لمدينة أكيهابارا الكهربائية في طوكيو، مع محلات إلكترونيات '
+                      'ولافتات ملونة على طول الشارع الرئيسي',
+                'en': 'Real photograph of Akihabara Electric Town in Tokyo, with electronics shops '
+                      'and colourful signs along the main street',
+                'es': 'Fotografía real de Akihabara Electric Town en Tokio, con tiendas de '
+                      'electrónica y carteles coloridos a lo largo de la calle principal',
+                'fr': "Photographie réelle d'Akihabara Electric Town à Tokyo, avec boutiques "
+                      "d'électronique et enseignes colorées le long de la rue principale",
+                'pt': 'Fotografia real de Akihabara Electric Town em Tóquio, com lojas de '
+                      'eletrónica e letreiros coloridos ao longo da rua principal'},
+ 'inline_kind': 'real',
+ 'related': ['screw-sort-master', 'fruit-sort', 'monkey-mart-tycoon'],
+ 'slug': 'restory-chill-repair-shop-android-ios-december-2026-cozy-akihabara'},
+{'date': '2027-01-01',
  'hero': 'massive-frontier-one-galaxy-spiral-photo.webp',
  'hero_alt': {'ar': 'صورة حقيقية من ناسا للمجرة الحلزونية NGC 4414، مجرة واحدة مشتركة من النجوم '
                     'على خلفية فضاء أسود',
