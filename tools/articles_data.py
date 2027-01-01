@@ -17,6 +17,1150 @@
 # Arabic copy is Fusha (owner order). No invented statistics or fake news.
 ARTICLES = [
 {'date': '2027-01-01',
+ 'hero': 'massive-frontier-one-galaxy-spiral-photo.webp',
+ 'hero_alt': {'ar': 'صورة حقيقية من ناسا للمجرة الحلزونية NGC 4414، مجرة واحدة مشتركة من النجوم '
+                    'على خلفية فضاء أسود',
+              'en': 'Real NASA photograph of spiral galaxy NGC 4414, one shared galaxy of stars '
+                    'against black space',
+              'es': 'Fotografía real de la NASA de la galaxia espiral NGC 4414, una galaxia '
+                    'compartida de estrellas sobre el espacio negro',
+              'fr': 'Photographie réelle de la NASA de la galaxie spirale NGC 4414, une galaxie '
+                    'partagée d’étoiles sur fond d’espace noir',
+              'pt': 'Fotografia real da NASA da galáxia espiral NGC 4414, uma galáxia partilhada '
+                    'de estrelas sobre o espaço negro'},
+ 'hero_kind': 'real',
+ 'i18n': {'ar': {'body': [('p',
+                           'يُعدّ يوم رأس السنة عادةً أهدأ تاريخ في تقويم الإصدارات، وهذا بالضبط '
+                           'سبب استخدام Massive Frontier له منصةً للانطلاق. يفتح استوديو Quantum '
+                           'Gaming Studio لعبته الفضائية الجماعية الدائمة في الزمن الحقيقي مجانًا '
+                           'على Steam اليوم، 1 يناير 2027، في وقت افتتاح متوقع عند 16:00 UTC، '
+                           'لأنظمة Windows وmacOS على معالجات Apple silicon وLinux. والعرض بسيط '
+                           'على نحو غير معتاد بالنسبة إلى إطلاق لعبة جماعية: مجرة واحدة، وكل '
+                           'المنصات، ولا اختيار للخادم يمكن أن تخطئ فيه. لا يحتاج الأصدقاء إلى '
+                           'تنسيق اختيار خادم قبل أن يبدؤوا، لأن كل قائد — سواء على PC أو Mac أو '
+                           'Linux — يعيش في الكون الدائم نفسه. وبالنسبة إلى محبي الألعاب المجانية '
+                           'عبر الإنترنت واستراتيجية الفضاء والعوالم المشتركة الكبيرة، فهذا واحد '
+                           'من أكثر الإطلاقات المجانية إثارة للاهتمام في هذا الشهر، مع تحفظ صادق '
+                           'واحد مكتوب على الباب: هذا افتتاح تجريبي، وليس نسخة 1.0 مكتملة.'),
+                          ('h2',
+                           'ما الذي يفتح اليوم، وماذا تعني عبارة «تجريبي، بلا إعادة ضبط» حقًا'),
+                          ('p',
+                           'يذكر Steam تاريخ 1 يناير موعدًا للإصدار، لكن الأسئلة الشائعة الخاصة '
+                           'باللعبة تقول إن Massive Frontier ستكون في مرحلة تجريبية، ولذلك ينبغي '
+                           'توقع أخطاء وتغييرات. لهذه الصراحة أهميتها، لأن النصف الآخر من الوصف هو '
+                           'الاستمرارية: لا توجد بداية جديدة مخطط لها، والقادة الذين كانوا يلعبون '
+                           'النسخة التجريبية المفتوحة الأولى يحتفظون بكل ما بنوه. وكانت نسخ البناء '
+                           'تصل تباعًا خلال العطلات، ووصل العرض التشويقي للإطلاق في 24 ديسمبر، '
+                           'بصوت الأدميرال Fleet Admiral Voss، عارضًا ممرات التجارة والمراكز وحقول '
+                           'التعدين والأساطيل والقواعد النجمية داخل المحرك. وبالنسبة إلى قائد '
+                           'جديد، فإن غياب إعادة الضبط سلاح ذو حدين. فلن تكون المجرة فارغة أو '
+                           'باردة — إذ يوجد بالفعل مختبِرون وقادة فصائل وقواعد راسخة، وعلى لوحات '
+                           'الصدارة الأسبوعية أسماء بالفعل. لكن بعض اللاعبين سيكونون متقدمين '
+                           'كثيرًا منذ اليوم الأول، ولذلك يدور أسبوعك الأول حول تعلّم الممرات '
+                           'واختيار معاركك، لا حول تحدي أكبر أسطول في القطاع.'),
+                          ('p',
+                           'وهناك أداة عملية للحاق بالركب مدمجة في أسبوع الإطلاق: من 1 إلى 8 يناير '
+                           '2027، يكسب اللاعبون خبرة مضاعفة مقابل هزيمة المدّ، العدو الفضائي '
+                           'الموصوف أدناه. فإذا انضممت اليوم، فإن قتال المدّ أولًا هو أذكى خطوة '
+                           'افتتاحية — إذ يعلّمك القتال، ويمنحك الخبرة بمعدل مضاعف، ويبقي أسطولك '
+                           'الفتي بعيدًا عن المنافسين الراسخين بينما تبني قاعدتك وتبحث في أول '
+                           'ترقياتك.'),
+                          ('h2', 'Aurelia وأحد عشر فصيلًا وعدو واحد مشترك'),
+                          ('p',
+                           'تبدأ الحكاية بعد أربعة قرون من فرار الناجين من البشر من عالمهم الأصلي '
+                           'الساقط وهبوطهم عند عملاق أحمر يحتضر يُدعى Aurelia. وقد تحطمت '
+                           'الإمبراطورية التي بنوها هناك إلى أحد عشر فصيلًا متنافسًا يتقاتلون على '
+                           'Frontier، الفضاء الغني الخارج عن القانون عند حافة الأراضي المعروفة. '
+                           'تختار فصيلًا واحدًا، وتبدأ بجسر قيادة واحد ومقاتلة واحدة، وتشق طريقك '
+                           'صعودًا إلى أساطيل يمكن أن تضم بوارج وحاملات ومدمرات عملاقة. ولكل فصيل '
+                           'عقيدته وسفنه وأسلحته وعمارته وتاريخه: فهناك Iron Vanguard المنضبط، '
+                           'وSolar Empire المتألق، وCelestial Order المتحمس، وTechnocrat Union '
+                           'الحاسب بدقة، وMiner Rebellion المتحدي، وCrimson Fleet القاسي، وآخرون '
+                           'يعملون في الظلال أو يسيرون مع عشائر رحّل أو يبيعون بنادقهم كمستقلين.'),
+                          ('p',
+                           'وتُنظَّم المنافسة حول الأراضي. إذ تتنافس الفصائل الأحد عشر على 18 '
+                           'قطاعًا متنازعًا عليه كل أسبوع، ويمكن لتحالفات تضم حتى 60 قائدًا عقد '
+                           'الاتفاقات وإعلان الحروب وبناء مشاريع مشتركة معًا. وتحت سياسة الفصائل '
+                           'يقبع المدّ، الخلية الفضائية القديمة التي التهمت موطن البشرية الأول '
+                           'والتي بدأت تتحرك من جديد. ويمكن قتال المدّ منفردًا، أو في غارات '
+                           'تعاونية لما يصل إلى خمسة قادة، أو داخل صدوعه الخاصة مع صديقين كحد أقصى '
+                           '— وهكذا حتى اللاعبون الذين لا يحبون حروب اللاعب ضد اللاعب يجدون عدوًا '
+                           'مشتركًا يدفعونه، وخبرة أسبوع الإطلاق المضاعفة تجعل تلك المعركة أسرع '
+                           'طريق للنمو.'),
+                          ('h2', '910 هياكل و983 وحدة وقاعدة نجمية لا تنام أبدًا'),
+                          ('p',
+                           'الأرقام كبيرة، وهي آتية من بيانات اللعبة الخاصة بالاستوديو نفسه. إذ '
+                           'تسرد Massive Frontier 910 هياكل سفن عبر عشر فئات، من المقاتلات '
+                           'والطرادات الرشيقة صعودًا عبر البوارج والحاملات إلى المدمرات العملاقة '
+                           'الهائلة. وأكد المطوّر Zissis Trabaris في 28 ديسمبر أن اللعبة نمت إلى '
+                           '983 وحدة للسفن والقواعد و463 عقدة بحث عبر أشجار تقنية الفصائل، مع '
+                           'إغلاق بعض مسارات البحث لمسارات أخرى، بحيث تشكّل اختياراتك هوية أسطولك. '
+                           'وتعني ستة أنواع من الضرر والمقاومات أن اختيار التجهيز مهم: فالأسطول '
+                           'المجهز لمواجهة عدو معين قد يعاني أمام عدو آخر، ويمكن للتموضع وأقواس '
+                           'الإطلاق أن يكسبا معارك كان ينبغي لسفنك أن تخسرها على الورق.'),
+                          ('p',
+                           'قاعدتك النجمية هي بيتك ومصنعك وحصنك. فهي تنمو حول جسر القيادة بمناجم '
+                           'المعادن ومستخرجات الهيليوم-3 ومكثفات المادة المضادة والمفاعلات '
+                           'والمخازن، محميةً بالأبراج ومولدات الدروع والحواجز ومنصات الدفاع. وتعمل '
+                           'Frontier على مدار 24 ساعة في اليوم، ولذلك تواصل أساطيل التعدين عملها '
+                           'ويواصل المنافسون تحركهم بينما أنت غير متصل. وبين المعارك يوجد اقتصاد '
+                           'كامل: عدّن في حقول الكويكبات، وانقل البضائع بين محطات التجارة، وضع '
+                           'الطلبات في سوق اللاعبين Frontier Exchange، وأمّن على الشحنة ضد '
+                           'القراصنة، أو أغِر على قواعد المنافسين من أجل مواردهم. وتتيح المشاريع '
+                           'المجتمعية العملاقة الأسبوعية لكل قائد نقل البضائع إلى مركز تجاري مقابل '
+                           'مكافآت مشتركة، بينما تمنح أنظمة مثل Rift Dives ودوري Proving Grounds '
+                           'المجموعات الأصغر واللاعبين المنفردين طرقهم الخاصة للكسب. فللتجار '
+                           'والمعدّنين والمغيرين وبناة التحالفات جميعًا طريق — على الأقل كما يصفه '
+                           'الاستوديو.'),
+                          ('h2', 'مجانية اللعب، مع بقاء سؤال المال مفتوحًا'),
+                          ('p',
+                           'اللعب المجاني مؤكد على Steam وفي البيان الصحفي للاستوديو بتاريخ 28 '
+                           'ديسمبر، ولم تجد فحوص أواخر ديسمبر أي فئة للمشتريات داخل التطبيق على '
+                           'صفحة المتجر. وداخل اللعبة، يعمل الاقتصاد بالمعادن والهيليوم-3 والمادة '
+                           'المضادة للبناء، إضافة إلى عملات Coins تُكسب من الطلبات اليومية ومكافآت '
+                           'تسجيل الدخول والتدريب وتوغلات المدّ. ويمكن للعملات إنهاء مؤقتات البناء '
+                           'والبحث والإصلاح مبكرًا — مع كون المرحلة الأخيرة من كل مؤقت مجانية — '
+                           'وكل إنفاق للعملات يطلب التأكيد أولًا. أما أرصدة Credits الناتجة عن '
+                           'التداول في Frontier Exchange فتبقى منفصلة ولا تتحول أبدًا إلى عملات '
+                           'Coins، وهو ما يحمي سوق اللاعبين من عملة المؤقتات. ومستوى VIP الظاهر '
+                           'على واجهة العرض هو، بكلمات الاستوديو نفسه، عنصر مؤقت في الوقت الحالي.'),
+                          ('p',
+                           'الخوادم ليست مجانية، والاستوديو يقول ذلك بصراحة. فقد سألت استطلاعات '
+                           'المجتمع اللاعبين عما إذا كانوا سينفقون المال يومًا، وطرحت أفكارًا مثل '
+                           'بطاقة موسم في نطاق 5 إلى 10 دولارات بمسارين مجاني ومدفوع، وعضوية شهرية '
+                           'بمزايا مريحة مثل قائمة بناء أعمق ومظهر تجميلي شهري. وتقول الاستطلاعات '
+                           'أيضًا إن لا شيء قد تقرر بعد، وتسأل عما منع اللاعبين من الإنفاق في '
+                           'ألعاب أخرى، بما في ذلك الشعور بأن لعبة ما كانت «ادفع لتفز». وأكد '
+                           'المطوّر في 28 ديسمبر أن نموذج تحقيق الدخل ما زال غير محسوم وأنه سيشارك '
+                           'النموذج النهائي عندما يُثبَّت. ونصيحتنا بسيطة: نزّلها مجانًا اليوم، '
+                           'وتعرّف على المجرة، وانضم إلى فصيل، وأبقِ قرارات الإنفاق حتى ينشر '
+                           'الاستوديو نموذجًا نهائيًا بأسعار حقيقية. فنظام مؤقتات بعملات مكتسبة '
+                           'يمكن أن يبقى عادلًا، ويمكنه أيضًا أن يميل بقوة إذا وصلت عملات مدفوعة '
+                           'يومًا — وسؤال الاستوديو للاعبين أولًا علامة جيدة، لا ضمان.'),
+                          ('h2', 'ما الذي يحتاجه حاسوبك، وحواف المرحلة التجريبية الخشنة'),
+                          ('p',
+                           'حاجز العتاد ودود على Windows: إذ تطلب المواصفات الدنيا نظام Windows '
+                           '10، ومعالجًا رباعي النواة مثل Core i5-6500 أو Ryzen 3 1200، وبطاقة '
+                           'رسوميات من فئة GTX 960 أو GT 1030 أو RX 560، وذاكرة بسعة 8 GB ومساحة '
+                           'تخزين 25 GB، مع اشتراط إنترنت عريض النطاق لأن اللعبة عبر الإنترنت فقط. '
+                           'والذاكرة الموصى بها 16 GB. ويحتاج لاعبو Mac إلى معالج Apple silicon، '
+                           'من طراز M1 أو أحدث على macOS 14، ويحذّر الاستوديو من أن تطبيق Mac غير '
+                           'موقّع بعد من Apple، ولذلك سيحتاج بعض اللاعبين إلى خطوة «الفتح على أي '
+                           'حال» في إعدادات الخصوصية والأمان. أما نسخة Linux فموسومة بأنها '
+                           'تجريبية، وتطلب Vulkan 1.3 وبرامج تشغيل حديثة. ولم يُدَّعَ توافق Steam '
+                           'Deck على الصفحة التي فُحصت في أواخر ديسمبر، ولذلك ينبغي للاعبي الأجهزة '
+                           'المحمولة انتظار تصنيف بدل الافتراض.'),
+                          ('p',
+                           'توقّع خشونة المرحلة التجريبية، لأن الاستوديو يعرض عمله علنًا. ففي 26 '
+                           'ديسمبر أُطفئت ميزة Squadrons الجديدة لأنها، بكلمات الاستوديو، خرجت ولم '
+                           'تكن جاهزة — دون حذف أي شيء بُحث أو بُني — وعادت في 27 ديسمبر ولكل فصيل '
+                           'مجموعته الخاصة من الأسراب. ووصول نسخ البناء كل يوم تقريبًا وضبط '
+                           'الأنظمة علنًا أمران منعشان وعلامة تحذير في آن واحد: فالأرقام يمكن أن '
+                           'تتحرك، والإنجليزية هي حاليًا اللغة الوحيدة ذات الدعم الصوتي الكامل '
+                           'المدرج. ولا شيء من ذلك يقتل الجاذبية. فلعبة فضاء جماعية مجانية يتشارك '
+                           'فيها قادة Windows وMac وLinux مجرة واحدة، وتنطلق في أهدأ يوم في السنة '
+                           'حين يكون الجميع في البيت ويبحثون عن شيء جديد، رهان ذكي حقًا.'),
+                          ('h2', 'لماذا تهم مجرة واحدة مشتركة الألعاب المجانية في 2027'),
+                          ('p',
+                           'تصل Massive Frontier إلى سوق كان فيه أكبر دروس السنوات الأخيرة أن '
+                           'العوالم المشتركة تُبقي اللاعبين مدة أطول من العوالم المنفصلة. فالمجرة '
+                           'الواحدة تعني أن كل حرب تحالف وسعر سوق وقطاع متنازع عليه هي القصة '
+                           'الحقيقية، لا نسخة على خادم هادئ. وتعني أيضًا أن على استوديو صغير أن '
+                           'يحتفظ بجمهور بعد عطلة نهاية الأسبوع الأولى الفضولية، لأن مجرة لعبة '
+                           'جماعية بعدد قليل جدًا من القادة تبدو فارغة. وتساعد النسخة التجريبية '
+                           'المفتوحة الأولى في ذلك: فهذه ليست بداية باردة بقطاعات فارغة. فإذا صمدت '
+                           'المرحلة التجريبية واستقر نموذج تحقيق الدخل عادلًا، فقد تكون Massive '
+                           'Frontier قصة يناير المفاجئة.'),
+                          ('p',
+                           'وبينما يُبنى أسطولك وتعمل مؤقتات بحثك، يمكنك إبقاء شعور الاستراتيجية '
+                           'حيًا في المتصفح دون أي تنزيل على الإطلاق. طالب بالأراضي ضد المنافسين '
+                           'في {game:territory-io-arena|Territory.io Arena}، ودافع عن مملكتك موجة '
+                           'بعد موجة في {game:tower-defense-kingdom|Tower Defense Kingdom}، أو '
+                           'تصفح {cat:strategy|ألعاب الاستراتيجية} لدينا وأحدث القصص في '
+                           '{articles|قسم المقالات}. فالألعاب المجانية عبر الإنترنت ولعبة فضاء '
+                           'جماعية مجانية ثنائي جيد: إحداهما تملأ خمس دقائق، والأخرى يمكن أن تملأ '
+                           'موسمًا كاملًا.'),
+                          ('h2', 'الأسئلة الشائعة عن Massive Frontier'),
+                          ('p',
+                           'متى تنطلق Massive Frontier وكم تكلف؟ تفتح مجانًا على Steam اليوم، 1 '
+                           'يناير 2027، في وقت افتتاح متوقع عند 16:00 UTC. وهي مجانية اللعب على '
+                           'Windows وmacOS على معالجات Apple silicon وLinux، وتتشارك المنصات '
+                           'الثلاث مجرة واحدة دائمة.'),
+                          ('p',
+                           'هل Massive Frontier مكتملة، وهل سيُعاد ضبط التقدم؟ لا على السؤالين. '
+                           'تقول الأسئلة الشائعة للاستوديو إن اللعبة ستكون في مرحلة تجريبية، ولذلك '
+                           'ينبغي توقع أخطاء وتغييرات، ولا توجد إعادة ضبط مخطط لها — إذ يحتفظ قادة '
+                           'النسخة التجريبية المفتوحة الأولى بكل ما بنوه.'),
+                          ('p',
+                           'كم عدد الفصائل والسفن والقطاعات؟ تتنافس أحد عشر فصيلًا على 18 قطاعًا '
+                           'متنازعًا عليه كل أسبوع، ويمكن للتحالفات أن تضم حتى 60 قائدًا، وتسرد '
+                           'اللعبة 910 هياكل سفن عبر عشر فئات و983 وحدة و463 عقدة بحث، كما أكد '
+                           'المطوّر في 28 ديسمبر 2026.'),
+                          ('p',
+                           'ماذا ينبغي للاعب جديد أن يفعل في أسبوع الإطلاق؟ قاتل المدّ أولًا: '
+                           'فالخبرة المضاعفة مقابل هزيمة المدّ تعمل من 1 إلى 8 يناير 2027. تعلّم '
+                           'القتال، وابنِ قاعدتك النجمية، وانضم إلى فصيل وتحالف، وتجنب افتعال '
+                           'معارك مع أساطيل النسخة التجريبية الأولى الراسخة حتى يجهز أسطولك '
+                           'وبحثك.'),
+                          ('p',
+                           'كيف ستكسب Massive Frontier المال؟ ذلك ما زال غير محسوم. فقد أكد '
+                           'المطوّر في 28 ديسمبر أن نموذج تحقيق الدخل النهائي غير مثبّت بعد؛ وطرحت '
+                           'استطلاعات المجتمع بطاقة موسم بسعر 5 إلى 10 دولارات وعضوية شهرية، دون '
+                           'أن يتقرر شيء. نزّل مجانًا، واحكم على المجرة، وانتظر الأسعار الحقيقية '
+                           'قبل إنفاق أي شيء.')],
+                 'excerpt': 'تفتح Massive Frontier، لعبة تقمص الأدوار الجماعية الفضائية المجانية '
+                            'من Quantum Gaming Studio، على Steam في 1 يناير 2027 لأنظمة Windows '
+                            'وMac وLinux في مجرة واحدة مشتركة — في مرحلة تجريبية، وبلا إعادة ضبط، '
+                            'وبأحد عشر فصيلًا و910 هياكل سفن وخبرة مضاعفة ضد المدّ حتى 8 يناير.',
+                 'seo_desc': 'تنطلق Massive Frontier مجانًا على Steam في 1 يناير 2027 في وقت '
+                             'افتتاح متوقع عند 16:00 UTC. تتشارك أنظمة Windows وMac وLinux مجرة '
+                             'واحدة دائمة بأحد عشر فصيلًا و18 قطاعًا متنازعًا عليه أسبوعيًا و910 '
+                             'هياكل وحالة تجريبية وبلا إعادة ضبط.',
+                 'seo_title': 'Massive Frontier مجانًا على Steam في 1 يناير 2027: لعبة فضاء جماعية '
+                              'بمجرة واحدة وأحد عشر فصيلًا | أخبار الألعاب المجانية عبر الإنترنت',
+                 'title': 'Massive Frontier تفتح مجانًا على Steam اليوم: مجرة واحدة مشتركة وأحد '
+                          'عشر فصيلًا ولا اختيار للخادم'},
+          'en': {'body': [('p',
+                           'New Year’s Day is usually the quietest date on the release calendar, '
+                           'which is exactly why Massive Frontier is using it as a launchpad. '
+                           'Quantum Gaming Studio opens its persistent real-time space MMO free on '
+                           'Steam today, 1 January 2027, with an expected opening time of 16:00 '
+                           'UTC, for Windows, macOS on Apple silicon and Linux. The pitch is '
+                           'unusually simple for an MMO launch: one galaxy, every platform, and no '
+                           'server choice to get wrong. Friends do not need to coordinate a server '
+                           'pick before they start, because every commander — PC, Mac or Linux — '
+                           'lives in the same persistent universe. For fans of free online games, '
+                           'space strategy and big shared worlds, it is one of the most '
+                           'interesting free launches of the month, with one honest caveat printed '
+                           'on the door: this is a beta opening, not a finished 1.0.'),
+                          ('h2', 'What opens today, and what “beta, no reset” really means'),
+                          ('p',
+                           'Steam lists 1 January as the release date, but the game’s own FAQ says '
+                           'Massive Frontier will be in beta, so bugs and changes should be '
+                           'expected. That honesty matters, because the other half of the label is '
+                           'continuity: there is no fresh start planned, and commanders who have '
+                           'been playing the open alpha keep everything they have built. Alpha '
+                           'builds were still landing through the holidays, and the launch trailer '
+                           'arrived on 24 December, narrated by Fleet Admiral Voss, showing trade '
+                           'lanes, hubs, mining fields, fleets and starbases in engine. For a new '
+                           'commander, no reset cuts both ways. The galaxy will not be empty or '
+                           'cold — testers, faction leaders and established bases already exist, '
+                           'and weekly leaderboards already have names on them. But some players '
+                           'will be well ahead on day one, so your first week is about learning '
+                           'the lanes and choosing your fights, not challenging the biggest fleet '
+                           'in the sector.'),
+                          ('p',
+                           'There is a practical catch-up tool built into launch week: from 1 to 8 '
+                           'January 2027, players earn double XP for beating the Tide, the alien '
+                           'enemy described below. If you join today, fighting the Tide first is '
+                           'the smartest opening move — it teaches combat, pays experience at '
+                           'double rate, and keeps your young fleet away from established rivals '
+                           'while you build your base and research your first upgrades.'),
+                          ('h2', 'Aurelia, eleven factions and one shared enemy'),
+                          ('p',
+                           'The setting begins four centuries after humanity’s survivors fled '
+                           'their fallen homeworld and landed at a dying red giant called Aurelia. '
+                           'The empire they built there has shattered into eleven rival factions '
+                           'fighting over the Frontier, the rich and lawless space at the edge of '
+                           'known territory. You choose one faction, start with a single Command '
+                           'Bridge and one Fighter, and work up to fleets that can include '
+                           'Battleships, Carriers and Dreadnoughts. Each faction has its own '
+                           'doctrine, ships, weapons, architecture and history: the disciplined '
+                           'Iron Vanguard, the radiant Solar Empire, the zealous Celestial Order, '
+                           'the calculating Technocrat Union, the defiant Miner Rebellion, the '
+                           'ruthless Crimson Fleet, and others who work in shadows, ride with '
+                           'nomad clans or sell their guns as freelancers.'),
+                          ('p',
+                           'Competition is structured around territory. The eleven factions '
+                           'compete for 18 contested sectors every week, and alliances of up to 60 '
+                           'commanders can make pacts, declare wars and build shared projects '
+                           'together. Underneath the faction politics sits the Tide, the ancient '
+                           'alien Hive that devoured humanity’s first home and is stirring again. '
+                           'The Tide can be fought alone, in co-operative raids for up to five '
+                           'commanders, or inside its own rifts with up to two friends — so even '
+                           'players who dislike player-versus-player wars have a shared enemy to '
+                           'push against, and launch week’s double XP makes that fight the fastest '
+                           'way to grow.'),
+                          ('h2', '910 hulls, 983 modules and a starbase that never sleeps'),
+                          ('p',
+                           'The numbers are large, and they come from the studio’s own game data. '
+                           'Massive Frontier lists 910 ship hulls across ten classes, from nimble '
+                           'Fighters and Corvettes up through Battleships and Carriers to colossal '
+                           'Dreadnoughts. Developer Zissis Trabaris confirmed on 28 December that '
+                           'the game had grown to 983 ship and base modules and 463 research nodes '
+                           'across the faction tech trees, with some research paths locking others '
+                           'out, so your choices shape your fleet’s identity. Six damage types and '
+                           'resistances mean loadout choice matters: a fleet fitted to counter one '
+                           'enemy can struggle against another, and positioning and firing arcs '
+                           'can win fights your ships should lose on paper.'),
+                          ('p',
+                           'Your starbase is your home, your factory and your fortress. It grows '
+                           'around the Command Bridge with mineral mines, helium-3 extractors, '
+                           'antimatter condensers, reactors and storage, protected by turrets, '
+                           'shield generators, barricades and defense platforms. The Frontier runs '
+                           '24 hours a day, so mining fleets keep working and rivals keep moving '
+                           'while you are offline. Between battles there is a full economy: mine '
+                           'asteroid fields, haul goods between trade stations, place orders on '
+                           'the Frontier Exchange player market, insure cargo against pirates, or '
+                           'raid rival bases for their resources. Weekly Community Megaprojects '
+                           'let every commander haul goods to a trade hub for shared rewards, '
+                           'while systems like Rift Dives and the Proving Grounds league give '
+                           'smaller groups and solo players their own ways to earn. Traders, '
+                           'miners, raiders and alliance builders all have a route — at least as '
+                           'the studio describes it.'),
+                          ('h2', 'Free to play, with the money question still open'),
+                          ('p',
+                           'Free to play is confirmed on Steam and in the studio’s 28 December '
+                           'press release, and late-December checks found no In-App Purchases '
+                           'category on the store listing. Inside the game, the economy runs on '
+                           'minerals, helium-3 and antimatter for building, plus Coins earned from '
+                           'daily orders, login rewards, training and Tide incursions. Coins can '
+                           'finish building, research and repair timers early — with the last '
+                           'stretch of every timer free — and every coin spend asks for '
+                           'confirmation first. Credits from trading on the Frontier Exchange are '
+                           'kept separate and never convert into Coins, which protects the player '
+                           'market from timer currency. The VIP level shown on the HUD is, in the '
+                           'studio’s own words, a placeholder for now.'),
+                          ('p',
+                           'Servers are not free, and the studio says so plainly. Community polls '
+                           'asked players whether they would ever spend money, floating ideas like '
+                           'a season pass in the $5 to $10 range with free and paid tracks, and a '
+                           'monthly membership with convenience perks such as a deeper build queue '
+                           'and a monthly cosmetic. The polls also say nothing is decided yet, and '
+                           'they ask what stopped players spending in other games, including '
+                           'feeling that a game was pay to win. The developer confirmed on 28 '
+                           'December that monetization is still undecided and that he will share '
+                           'the final model when it is locked. Our advice is simple: download it '
+                           'free today, learn the galaxy, join a faction, and keep spending '
+                           'decisions until the studio publishes a final model with real prices. A '
+                           'timer system with earned Coins can stay fair, and it can also tilt '
+                           'hard if paid Coins ever arrive — the studio asking players first is a '
+                           'good sign, not a guarantee.'),
+                          ('h2', 'What your computer needs, and the beta rough edges'),
+                          ('p',
+                           'The hardware bar is friendly on Windows: minimum specs call for '
+                           'Windows 10, a four-core CPU such as a Core i5-6500 or Ryzen 3 1200, a '
+                           'GTX 960, GT 1030 or RX 560 class graphics card, 8 GB of memory and 25 '
+                           'GB of storage, with broadband internet required because the game is '
+                           'online only. Recommended memory is 16 GB. Mac players need Apple '
+                           'silicon, an M1 or newer on macOS 14, and the studio warns the Mac app '
+                           'is not yet signed by Apple, so some players will need the Open Anyway '
+                           'step in Privacy and Security settings. The Linux build is labeled '
+                           'experimental, asking for Vulkan 1.3 and recent drivers. Steam Deck '
+                           'compatibility was not claimed on the listing checked in late December, '
+                           'so handheld players should wait for a rating instead of assuming.'),
+                          ('p',
+                           'Expect beta roughness, because the studio shows its work in public. On '
+                           '26 December a new Squadrons feature was switched off because, in the '
+                           'studio’s words, it came out and was not ready — with nothing '
+                           'researched or built deleted — and it returned on 27 December with '
+                           'every faction having its own set of Squadrons. Builds landing almost '
+                           'daily and systems being tuned in public are both refreshing and a '
+                           'warning label: numbers can move, and English is currently the only '
+                           'language with full audio support listed. None of that kills the '
+                           'appeal. A free space MMO where Windows, Mac and Linux commanders share '
+                           'one galaxy, launching on the quietest day of the year when everyone is '
+                           'home and looking for something new, is a genuinely smart bet.'),
+                          ('h2', 'Why one shared galaxy matters for free games in 2027'),
+                          ('p',
+                           'Massive Frontier arrives in a market where the biggest lesson of '
+                           'recent years is that shared worlds keep players longer than separated '
+                           'ones. One galaxy means every alliance war, market price and contested '
+                           'sector is the real story, not a copy on a quiet server. It also means '
+                           'a small studio must hold a population past the first curious weekend, '
+                           'because an MMO galaxy with too few commanders feels empty. The open '
+                           'alpha helps: this is not a cold start with empty sectors. If the beta '
+                           'holds together and the monetization lands fair, Massive Frontier could '
+                           'be the sleeper story of January.'),
+                          ('p',
+                           'While your fleet builds and research timers run, you can keep the '
+                           'strategy feeling going in the browser with no download at all. Claim '
+                           'territory against rivals in {game:territory-io-arena|Territory.io '
+                           'Arena}, defend your kingdom wave after wave in '
+                           '{game:tower-defense-kingdom|Tower Defense Kingdom}, or browse our '
+                           '{cat:strategy|strategy games} and the latest stories in our '
+                           '{articles|articles section}. Free online games and a free space MMO '
+                           'make a good pair: one fills five minutes, the other can fill a whole '
+                           'season.'),
+                          ('h2', 'Massive Frontier FAQ'),
+                          ('p',
+                           'When does Massive Frontier launch and how much does it cost? It opens '
+                           'free on Steam today, 1 January 2027, with an expected opening time of '
+                           '16:00 UTC. It is free to play on Windows, macOS on Apple silicon and '
+                           'Linux, and all three platforms share one persistent galaxy.'),
+                          ('p',
+                           'Is Massive Frontier finished, and will progress be reset? No to both. '
+                           'The studio’s FAQ says the game will be in beta, so bugs and changes '
+                           'should be expected, and there is no reset planned — open alpha '
+                           'commanders keep everything they have built.'),
+                          ('p',
+                           'How many factions, ships and sectors are there? Eleven factions '
+                           'compete for 18 contested sectors every week, alliances can hold up to '
+                           '60 commanders, and the game lists 910 ship hulls across ten classes, '
+                           '983 modules and 463 research nodes, confirmed by the developer on 28 '
+                           'December 2026.'),
+                          ('p',
+                           'What should a new player do in launch week? Fight the Tide first: '
+                           'double XP for beating the Tide runs from 1 to 8 January 2027. Learn '
+                           'combat, build your starbase, join a faction and alliance, and avoid '
+                           'picking fights with established alpha fleets until your own fleet and '
+                           'research are ready.'),
+                          ('p',
+                           'How will Massive Frontier make money? That is still undecided. The '
+                           'developer confirmed on 28 December that the final monetization model '
+                           'is not locked yet; community polls floated a $5 to $10 season pass and '
+                           'a monthly membership, with nothing decided. Download free, judge the '
+                           'galaxy, and wait for real prices before spending anything.')],
+                 'excerpt': 'Massive Frontier, Quantum Gaming Studio’s free-to-play space MMO, '
+                            'opens on Steam on 1 January 2027 for Windows, Mac and Linux in one '
+                            'shared galaxy — in beta, with no reset, eleven factions, 910 ship '
+                            'hulls and double XP against the Tide until 8 January.',
+                 'seo_desc': 'Massive Frontier launches free on Steam on 1 January 2027 at an '
+                             'expected 16:00 UTC. Windows, Mac and Linux share one persistent '
+                             'galaxy with eleven factions, 18 weekly contested sectors, 910 hulls, '
+                             'beta status and no reset.',
+                 'seo_title': 'Massive Frontier Free on Steam 1 January 2027: One Galaxy Space '
+                              'MMO, Eleven Factions | Free Online Games News',
+                 'title': 'Massive Frontier Opens Free on Steam Today: One Shared Galaxy, Eleven '
+                          'Factions and No Server Choice'},
+          'es': {'body': [('p',
+                           'El día de Año Nuevo suele ser la fecha más tranquila del calendario de '
+                           'lanzamientos, y precisamente por eso Massive Frontier la usa como '
+                           'rampa de salida. Quantum Gaming Studio abre hoy, 1 de enero de 2027, '
+                           'su MMO espacial persistente en tiempo real, gratis en Steam, con una '
+                           'hora de apertura prevista de 16:00 UTC, para Windows, macOS en Apple '
+                           'silicon y Linux. La propuesta es inusualmente sencilla para el '
+                           'lanzamiento de un MMO: una galaxia, todas las plataformas y ninguna '
+                           'elección de servidor que puedas equivocar. Los amigos no necesitan '
+                           'ponerse de acuerdo sobre un servidor antes de empezar, porque cada '
+                           'comandante —de PC, Mac o Linux— vive en el mismo universo persistente. '
+                           'Para los aficionados a los juegos gratis en línea, a la estrategia '
+                           'espacial y a los grandes mundos compartidos, es uno de los '
+                           'lanzamientos gratuitos más interesantes del mes, con una advertencia '
+                           'honesta escrita en la puerta: esto es una apertura en beta, no una '
+                           'versión 1.0 terminada.'),
+                          ('h2', 'Qué abre hoy y qué significa de verdad «beta, sin reinicio»'),
+                          ('p',
+                           'Steam indica el 1 de enero como fecha de lanzamiento, pero las '
+                           'preguntas frecuentes del propio juego dicen que Massive Frontier '
+                           'estará en beta, así que hay que esperar errores y cambios. Esa '
+                           'honestidad importa, porque la otra mitad de la etiqueta es la '
+                           'continuidad: no hay previsto ningún comienzo desde cero, y los '
+                           'comandantes que han estado jugando la alfa abierta conservan todo lo '
+                           'que han construido. Las versiones de la alfa siguieron llegando '
+                           'durante las fiestas, y el tráiler de lanzamiento apareció el 24 de '
+                           'diciembre, narrado por Fleet Admiral Voss, mostrando rutas '
+                           'comerciales, centros neurálgicos, campos de minería, flotas y bases '
+                           'estelares dentro del motor del juego. Para un comandante nuevo, que no '
+                           'haya reinicio tiene dos caras. La galaxia no estará vacía ni fría: ya '
+                           'existen probadores, líderes de facción y bases establecidas, y las '
+                           'clasificaciones semanales ya tienen nombres. Pero algunos jugadores '
+                           'irán muy por delante el primer día, así que tu primera semana consiste '
+                           'en aprender las rutas y elegir tus batallas, no en desafiar a la flota '
+                           'más grande del sector.'),
+                          ('p',
+                           'Hay una herramienta práctica para ponerse al día integrada en la '
+                           'semana de lanzamiento: del 1 al 8 de enero de 2027, los jugadores '
+                           'ganan doble XP por derrotar a la Tide, el enemigo alienígena que se '
+                           'describe más abajo. Si te unes hoy, luchar primero contra la Tide es '
+                           'la jugada inicial más inteligente: te enseña el combate, paga '
+                           'experiencia al doble de ritmo y mantiene tu joven flota lejos de '
+                           'rivales ya establecidos mientras construyes tu base e investigas tus '
+                           'primeras mejoras.'),
+                          ('h2', 'Aurelia, once facciones y un enemigo compartido'),
+                          ('p',
+                           'La historia comienza cuatro siglos después de que los supervivientes '
+                           'de la humanidad huyeran de su mundo natal caído y aterrizaran junto a '
+                           'una gigante roja moribunda llamada Aurelia. El imperio que '
+                           'construyeron allí se ha fragmentado en once facciones rivales que '
+                           'luchan por la Frontier, el espacio rico y sin ley en el borde del '
+                           'territorio conocido. Eliges una facción, empiezas con un único Command '
+                           'Bridge y un Fighter, y vas subiendo hasta flotas que pueden incluir '
+                           'Battleships, Carriers y Dreadnoughts. Cada facción tiene su propia '
+                           'doctrina, naves, armas, arquitectura e historia: la disciplinada Iron '
+                           'Vanguard, el radiante Solar Empire, la fervorosa Celestial Order, la '
+                           'calculadora Technocrat Union, la desafiante Miner Rebellion, la '
+                           'despiadada Crimson Fleet, y otras que trabajan en las sombras, '
+                           'cabalgan con clanes nómadas o venden sus armas como mercenarios '
+                           'independientes.'),
+                          ('p',
+                           'La competición se estructura en torno al territorio. Las once '
+                           'facciones compiten por 18 sectores disputados cada semana, y las '
+                           'alianzas de hasta 60 comandantes pueden cerrar pactos, declarar '
+                           'guerras y construir proyectos compartidos. Debajo de la política de '
+                           'facciones se encuentra la Tide, la antigua colmena alienígena que '
+                           'devoró el primer hogar de la humanidad y que vuelve a agitarse. Se '
+                           'puede luchar contra la Tide en solitario, en incursiones cooperativas '
+                           'de hasta cinco comandantes, o dentro de sus propias grietas con hasta '
+                           'dos amigos, de modo que incluso los jugadores a los que no les gustan '
+                           'las guerras entre jugadores tienen un enemigo compartido contra el que '
+                           'empujar, y el doble XP de la semana de lanzamiento convierte esa lucha '
+                           'en la forma más rápida de crecer.'),
+                          ('h2', '910 cascos, 983 módulos y una base estelar que nunca duerme'),
+                          ('p',
+                           'Las cifras son grandes, y proceden de los propios datos del juego del '
+                           'estudio. Massive Frontier enumera 910 cascos de nave en diez clases, '
+                           'desde ágiles Fighters y Corvettes, pasando por Battleships y Carriers, '
+                           'hasta colosales Dreadnoughts. El desarrollador Zissis Trabaris '
+                           'confirmó el 28 de diciembre que el juego había crecido hasta 983 '
+                           'módulos de nave y de base y 463 nodos de investigación en los árboles '
+                           'tecnológicos de las facciones, con algunas rutas de investigación que '
+                           'bloquean otras, de modo que tus elecciones dan forma a la identidad de '
+                           'tu flota. Seis tipos de daño y resistencias hacen que la elección del '
+                           'equipamiento importe: una flota preparada para contrarrestar a un '
+                           'enemigo puede sufrir contra otro, y la posición y los arcos de tiro '
+                           'pueden ganar batallas que tus naves deberían perder sobre el papel.'),
+                          ('p',
+                           'Tu base estelar es tu hogar, tu fábrica y tu fortaleza. Crece '
+                           'alrededor del Command Bridge con minas de minerales, extractores de '
+                           'helio-3, condensadores de antimateria, reactores y almacenamiento, '
+                           'protegida por torretas, generadores de escudo, barricadas y '
+                           'plataformas de defensa. La Frontier funciona las 24 horas del día, así '
+                           'que las flotas mineras siguen trabajando y los rivales siguen '
+                           'moviéndose mientras estás desconectado. Entre batalla y batalla hay '
+                           'una economía completa: extrae recursos de campos de asteroides, '
+                           'transporta mercancías entre estaciones comerciales, coloca órdenes en '
+                           'el mercado de jugadores Frontier Exchange, asegura la carga contra los '
+                           'piratas o asalta bases rivales para robar sus recursos. Los Community '
+                           'Megaprojects semanales permiten a cada comandante transportar '
+                           'mercancías a un centro comercial a cambio de recompensas compartidas, '
+                           'mientras sistemas como Rift Dives y la liga Proving Grounds dan a los '
+                           'grupos pequeños y a los jugadores en solitario sus propias formas de '
+                           'ganar. Comerciantes, mineros, asaltantes y constructores de alianzas '
+                           'tienen todos una ruta, al menos tal como la describe el estudio.'),
+                          ('h2', 'Gratis para jugar, con la pregunta del dinero aún abierta'),
+                          ('p',
+                           'El modelo gratuito está confirmado en Steam y en el comunicado de '
+                           'prensa del estudio del 28 de diciembre, y las comprobaciones de '
+                           'finales de diciembre no encontraron ninguna categoría de compras '
+                           'dentro de la aplicación en la ficha de la tienda. Dentro del juego, la '
+                           'economía funciona con minerales, helio-3 y antimateria para construir, '
+                           'además de Coins que se ganan con pedidos diarios, recompensas de '
+                           'inicio de sesión, entrenamiento e incursiones de la Tide. Las Coins '
+                           'pueden terminar antes los temporizadores de construcción, '
+                           'investigación y reparación —con el último tramo de cada temporizador '
+                           'gratis— y cada gasto de monedas pide confirmación primero. Los '
+                           'créditos del comercio en el Frontier Exchange se mantienen separados y '
+                           'nunca se convierten en Coins, lo que protege el mercado de jugadores '
+                           'de la moneda de los temporizadores. El nivel VIP que se muestra en la '
+                           'interfaz es, en palabras del propio estudio, un marcador provisional '
+                           'por ahora.'),
+                          ('p',
+                           'Los servidores no son gratis, y el estudio lo dice con claridad. Las '
+                           'encuestas a la comunidad preguntaron a los jugadores si alguna vez '
+                           'gastarían dinero, lanzando ideas como un pase de temporada en el rango '
+                           'de $5 a $10 con vías gratuita y de pago, y una membresía mensual con '
+                           'ventajas de comodidad como una cola de construcción más profunda y un '
+                           'cosmético mensual. Las encuestas también dicen que aún no hay nada '
+                           'decidido, y preguntan qué impidió a los jugadores gastar en otros '
+                           'juegos, incluido sentir que un juego era pagar para ganar. El '
+                           'desarrollador confirmó el 28 de diciembre que la monetización sigue '
+                           'sin decidir y que compartirá el modelo final cuando esté cerrado. '
+                           'Nuestro consejo es sencillo: descárgalo gratis hoy, aprende la '
+                           'galaxia, únete a una facción y deja las decisiones de gasto hasta que '
+                           'el estudio publique un modelo final con precios reales. Un sistema de '
+                           'temporizadores con Coins ganadas jugando puede seguir siendo justo, y '
+                           'también puede inclinarse con fuerza si algún día llegan Coins de pago: '
+                           'que el estudio pregunte primero a los jugadores es una buena señal, no '
+                           'una garantía.'),
+                          ('h2', 'Qué necesita tu ordenador y las asperezas de la beta'),
+                          ('p',
+                           'El listón de hardware es amable en Windows: los requisitos mínimos '
+                           'piden Windows 10, una CPU de cuatro núcleos como un Core i5-6500 o un '
+                           'Ryzen 3 1200, una tarjeta gráfica de la clase GTX 960, GT 1030 o RX '
+                           '560, 8 GB de memoria y 25 GB de almacenamiento, con internet de banda '
+                           'ancha obligatorio porque el juego es solo en línea. La memoria '
+                           'recomendada es de 16 GB. Los jugadores de Mac necesitan Apple silicon, '
+                           'un M1 o más nuevo con macOS 14, y el estudio advierte de que la '
+                           'aplicación de Mac aún no está firmada por Apple, así que algunos '
+                           'jugadores necesitarán el paso Open Anyway en los ajustes de Privacidad '
+                           'y seguridad. La versión de Linux está etiquetada como experimental y '
+                           'pide Vulkan 1.3 y controladores recientes. La compatibilidad con Steam '
+                           'Deck no se afirmaba en la ficha comprobada a finales de diciembre, así '
+                           'que los jugadores de portátil deberían esperar una calificación en '
+                           'lugar de darla por supuesta.'),
+                          ('p',
+                           'Espera asperezas propias de una beta, porque el estudio muestra su '
+                           'trabajo en público. El 26 de diciembre se desactivó una nueva función '
+                           'de Squadrons porque, en palabras del estudio, salió y no estaba lista '
+                           '—sin borrar nada de lo investigado o construido— y volvió el 27 de '
+                           'diciembre con cada facción teniendo su propio conjunto de Squadrons. '
+                           'Que lleguen versiones casi a diario y que los sistemas se ajusten en '
+                           'público es a la vez refrescante y una etiqueta de advertencia: las '
+                           'cifras pueden moverse, y el inglés es actualmente el único idioma con '
+                           'soporte de audio completo indicado. Nada de eso mata el atractivo. Un '
+                           'MMO espacial gratuito donde comandantes de Windows, Mac y Linux '
+                           'comparten una galaxia, lanzado el día más tranquilo del año, cuando '
+                           'todo el mundo está en casa buscando algo nuevo, es una apuesta '
+                           'realmente inteligente.'),
+                          ('h2',
+                           'Por qué una galaxia compartida importa para los juegos gratis en 2027'),
+                          ('p',
+                           'Massive Frontier llega a un mercado donde la mayor lección de los '
+                           'últimos años es que los mundos compartidos retienen a los jugadores '
+                           'más tiempo que los separados. Una galaxia significa que cada guerra de '
+                           'alianzas, precio de mercado y sector disputado es la historia real, no '
+                           'una copia en un servidor tranquilo. También significa que un estudio '
+                           'pequeño debe mantener una población más allá del primer fin de semana '
+                           'de curiosidad, porque una galaxia de MMO con muy pocos comandantes se '
+                           'siente vacía. La alfa abierta ayuda: no es un comienzo en frío con '
+                           'sectores vacíos. Si la beta se mantiene en pie y la monetización '
+                           'resulta justa, Massive Frontier podría ser la historia sorpresa de '
+                           'enero.'),
+                          ('p',
+                           'Mientras tu flota se construye y corren los temporizadores de '
+                           'investigación, puedes mantener la sensación de estrategia en el '
+                           'navegador sin descargar nada. Reclama territorio contra rivales en '
+                           '{game:territory-io-arena|Territory.io Arena}, defiende tu reino oleada '
+                           'tras oleada en {game:tower-defense-kingdom|Tower Defense Kingdom}, o '
+                           'explora nuestros {cat:strategy|juegos de estrategia} y las últimas '
+                           'historias en nuestra {articles|sección de artículos}. Los juegos '
+                           'gratis en línea y un MMO espacial gratuito forman una buena pareja: '
+                           'uno llena cinco minutos, el otro puede llenar toda una temporada.'),
+                          ('h2', 'Preguntas frecuentes de Massive Frontier'),
+                          ('p',
+                           '¿Cuándo se lanza Massive Frontier y cuánto cuesta? Abre gratis en '
+                           'Steam hoy, 1 de enero de 2027, con una hora de apertura prevista de '
+                           '16:00 UTC. Es gratuito para Windows, macOS en Apple silicon y Linux, y '
+                           'las tres plataformas comparten una galaxia persistente.'),
+                          ('p',
+                           '¿Está Massive Frontier terminado y se reiniciará el progreso? No a '
+                           'ambas cosas. Las preguntas frecuentes del estudio dicen que el juego '
+                           'estará en beta, así que hay que esperar errores y cambios, y no hay '
+                           'reinicio previsto: los comandantes de la alfa abierta conservan todo '
+                           'lo que han construido.'),
+                          ('p',
+                           '¿Cuántas facciones, naves y sectores hay? Once facciones compiten por '
+                           '18 sectores disputados cada semana, las alianzas pueden reunir hasta '
+                           '60 comandantes, y el juego enumera 910 cascos de nave en diez clases, '
+                           '983 módulos y 463 nodos de investigación, confirmado por el '
+                           'desarrollador el 28 de diciembre de 2026.'),
+                          ('p',
+                           '¿Qué debería hacer un jugador nuevo en la semana de lanzamiento? '
+                           'Luchar primero contra la Tide: el doble XP por derrotar a la Tide dura '
+                           'del 1 al 8 de enero de 2027. Aprende el combate, construye tu base '
+                           'estelar, únete a una facción y a una alianza, y evita buscar peleas '
+                           'con flotas establecidas de la alfa hasta que tu propia flota e '
+                           'investigación estén listas.'),
+                          ('p',
+                           '¿Cómo ganará dinero Massive Frontier? Eso sigue sin decidir. El '
+                           'desarrollador confirmó el 28 de diciembre que el modelo final de '
+                           'monetización aún no está cerrado; las encuestas a la comunidad '
+                           'lanzaron un pase de temporada de $5 a $10 y una membresía mensual, sin '
+                           'nada decidido. Descarga gratis, juzga la galaxia y espera a los '
+                           'precios reales antes de gastar nada.')],
+                 'excerpt': 'Massive Frontier, el MMO espacial gratuito de Quantum Gaming Studio, '
+                            'abre en Steam el 1 de enero de 2027 para Windows, Mac y Linux en una '
+                            'única galaxia compartida: en beta, sin reinicio, con once facciones, '
+                            '910 cascos de nave y doble XP contra la Tide hasta el 8 de enero.',
+                 'seo_desc': 'Massive Frontier se lanza gratis en Steam el 1 de enero de 2027, con '
+                             'apertura prevista a las 16:00 UTC. Windows, Mac y Linux comparten '
+                             'una galaxia persistente con once facciones, 18 sectores disputados '
+                             'cada semana, 910 cascos, estado beta y sin reinicio.',
+                 'seo_title': 'Massive Frontier gratis en Steam el 1 de enero de 2027: MMO '
+                              'espacial de una galaxia y once facciones | Noticias de juegos '
+                              'gratis en línea',
+                 'title': 'Massive Frontier abre gratis en Steam hoy: una galaxia compartida, once '
+                          'facciones y sin elegir servidor'},
+          'fr': {'body': [('p',
+                           'Le jour de l’An est d’habitude la date la plus calme du calendrier des '
+                           'sorties, et c’est exactement pour cela que Massive Frontier s’en sert '
+                           'comme rampe de lancement. Quantum Gaming Studio ouvre aujourd’hui, le '
+                           '1 janvier 2027, son MMO spatial persistant en temps réel, gratuitement '
+                           'sur Steam, avec une ouverture prévue à 16:00 UTC, pour Windows, macOS '
+                           'sur Apple silicon et Linux. La proposition est inhabituellement simple '
+                           'pour le lancement d’un MMO : une seule galaxie, toutes les '
+                           'plateformes, et aucun choix de serveur à ne pas rater. Les amis n’ont '
+                           'pas besoin de se coordonner sur un serveur avant de commencer, car '
+                           'chaque commandant — PC, Mac ou Linux — vit dans le même univers '
+                           'persistant. Pour les amateurs de jeux gratuits en ligne, de stratégie '
+                           'spatiale et de grands mondes partagés, c’est l’un des lancements '
+                           'gratuits les plus intéressants du mois, avec une réserve honnête '
+                           'affichée à l’entrée : il s’agit d’une ouverture en bêta, pas d’une '
+                           'version 1.0 terminée.'),
+                          ('h2',
+                           'Ce qui ouvre aujourd’hui, et ce que « bêta, sans réinitialisation » '
+                           'veut vraiment dire'),
+                          ('p',
+                           'Steam indique le 1 janvier comme date de sortie, mais la FAQ du jeu '
+                           'précise que Massive Frontier sera en bêta : il faut donc s’attendre à '
+                           'des bugs et à des changements. Cette honnêteté compte, car l’autre '
+                           'moitié de l’étiquette, c’est la continuité : aucun nouveau départ '
+                           'n’est prévu, et les commandants qui jouent à l’alpha ouverte '
+                           'conservent tout ce qu’ils ont construit. Des versions alpha arrivaient '
+                           'encore pendant les fêtes, et la bande-annonce de lancement est parue '
+                           'le 24 décembre, racontée par Fleet Admiral Voss, montrant en moteur '
+                           'des routes commerciales, des hubs, des champs miniers, des flottes et '
+                           'des bases stellaires. Pour un nouveau commandant, l’absence de '
+                           'réinitialisation a deux faces. La galaxie ne sera ni vide ni froide — '
+                           'testeurs, chefs de faction et bases établies existent déjà, et les '
+                           'classements hebdomadaires portent déjà des noms. Mais certains joueurs '
+                           'seront largement en avance dès le premier jour : votre première '
+                           'semaine servira donc à apprendre les routes et à choisir vos combats, '
+                           'pas à défier la plus grande flotte du secteur.'),
+                          ('p',
+                           'Un outil pratique de rattrapage est intégré à la semaine de lancement '
+                           ': du 1 au 8 janvier 2027, les joueurs gagnent le double d’XP en '
+                           'battant la Tide, l’ennemi alien décrit plus bas. Si vous rejoignez le '
+                           'jeu aujourd’hui, affronter d’abord la Tide est le meilleur premier pas '
+                           '— cela apprend le combat, rapporte de l’expérience au double du taux '
+                           'habituel, et tient votre jeune flotte à l’écart des rivaux établis '
+                           'pendant que vous bâtissez votre base et recherchez vos premières '
+                           'améliorations.'),
+                          ('h2', 'Aurelia, onze factions et un ennemi commun'),
+                          ('p',
+                           'L’histoire commence quatre siècles après que les survivants de '
+                           'l’humanité ont fui leur monde natal tombé et atterri près d’une géante '
+                           'rouge mourante appelée Aurelia. L’empire qu’ils y ont bâti s’est brisé '
+                           'en onze factions rivales qui se disputent la Frontier, l’espace riche '
+                           'et sans loi aux confins du territoire connu. Vous choisissez une '
+                           'faction, commencez avec un seul Command Bridge et un Fighter, puis '
+                           'montez jusqu’à des flottes pouvant comprendre des Battleships, des '
+                           'Carriers et des Dreadnoughts. Chaque faction possède sa doctrine, ses '
+                           'vaisseaux, ses armes, son architecture et son histoire : le discipliné '
+                           'Iron Vanguard, le radieux Solar Empire, le fervent Celestial Order, la '
+                           'calculatrice Technocrat Union, la rebelle Miner Rebellion, '
+                           'l’impitoyable Crimson Fleet, et d’autres qui œuvrent dans l’ombre, '
+                           'chevauchent avec les clans nomades ou vendent leurs canons comme '
+                           'indépendants.'),
+                          ('p',
+                           'La compétition s’organise autour du territoire. Les onze factions se '
+                           'disputent 18 secteurs contestés chaque semaine, et des alliances '
+                           'pouvant compter jusqu’à 60 commandants peuvent conclure des pactes, '
+                           'déclarer des guerres et construire ensemble des projets communs. Sous '
+                           'la politique des factions se cache la Tide, l’antique Ruche alien qui '
+                           'a dévoré le premier foyer de l’humanité et qui remue de nouveau. On '
+                           'peut affronter la Tide seul, en raids coopératifs jusqu’à cinq '
+                           'commandants, ou dans ses propres failles avec jusqu’à deux amis — même '
+                           'les joueurs qui n’aiment pas les guerres joueur contre joueur ont donc '
+                           'un ennemi commun à repousser, et le double d’XP de la semaine de '
+                           'lancement fait de ce combat le moyen le plus rapide de progresser.'),
+                          ('h2',
+                           '910 coques, 983 modules et une base stellaire qui ne dort jamais'),
+                          ('p',
+                           'Les chiffres sont grands, et ils proviennent des données du jeu du '
+                           'studio lui-même. Massive Frontier recense 910 coques de vaisseaux '
+                           'réparties en dix classes, des agiles Fighters et Corvettes jusqu’aux '
+                           'colossaux Dreadnoughts, en passant par les Battleships et les '
+                           'Carriers. Le développeur Zissis Trabaris a confirmé le 28 décembre que '
+                           'le jeu était passé à 983 modules de vaisseaux et de bases et à 463 '
+                           'nœuds de recherche dans les arbres technologiques des factions, '
+                           'certains chemins de recherche en bloquant d’autres : vos choix '
+                           'façonnent donc l’identité de votre flotte. Six types de dégâts et de '
+                           'résistances font que le choix de l’équipement compte : une flotte '
+                           'préparée pour contrer un ennemi peut peiner contre un autre, et le '
+                           'positionnement comme les arcs de tir peuvent gagner des combats que '
+                           'vos vaisseaux devraient perdre sur le papier.'),
+                          ('p',
+                           'Votre base stellaire est votre foyer, votre usine et votre forteresse. '
+                           'Elle grandit autour du Command Bridge avec des mines de minéraux, des '
+                           'extracteurs d’hélium-3, des condenseurs d’antimatière, des réacteurs '
+                           'et du stockage, protégée par des tourelles, des générateurs de '
+                           'bouclier, des barricades et des plateformes de défense. La Frontier '
+                           'fonctionne 24 heures sur 24 : les flottes minières continuent de '
+                           'travailler et les rivaux de bouger pendant que vous êtes hors ligne. '
+                           'Entre les batailles, il y a une économie complète : exploiter des '
+                           'champs d’astéroïdes, transporter des marchandises entre stations '
+                           'commerciales, passer des ordres sur le marché de joueurs Frontier '
+                           'Exchange, assurer une cargaison contre les pirates, ou piller les '
+                           'bases rivales pour leurs ressources. Les Community Megaprojects '
+                           'hebdomadaires permettent à chaque commandant de transporter des '
+                           'marchandises vers un hub commercial pour des récompenses partagées, '
+                           'tandis que des systèmes comme Rift Dives et la ligue Proving Grounds '
+                           'donnent aux petits groupes et aux joueurs solo leurs propres moyens de '
+                           'gagner. Commerçants, mineurs, pillards et bâtisseurs d’alliances ont '
+                           'tous une voie — du moins telle que le studio la décrit.'),
+                          ('h2', 'Gratuit, avec la question de l’argent encore ouverte'),
+                          ('p',
+                           'Le modèle gratuit est confirmé sur Steam et dans le communiqué du '
+                           'studio du 28 décembre, et les vérifications de fin décembre n’ont '
+                           'trouvé aucune catégorie In-App Purchases sur la fiche du magasin. Dans '
+                           'le jeu, l’économie repose sur les minéraux, l’hélium-3 et '
+                           'l’antimatière pour construire, plus des Coins gagnés grâce aux ordres '
+                           'quotidiens, aux récompenses de connexion, à l’entraînement et aux '
+                           'incursions de la Tide. Les Coins peuvent terminer plus tôt les délais '
+                           'de construction, de recherche et de réparation — la dernière portion '
+                           'de chaque délai étant gratuite — et chaque dépense de Coins demande '
+                           'd’abord une confirmation. Les Credits issus du commerce sur le '
+                           'Frontier Exchange restent séparés et ne se convertissent jamais en '
+                           'Coins, ce qui protège le marché des joueurs de la monnaie des délais. '
+                           'Le niveau VIP affiché sur le HUD est, selon les propres mots du '
+                           'studio, un élément provisoire pour le moment.'),
+                          ('p',
+                           'Les serveurs ne sont pas gratuits, et le studio le dit franchement. '
+                           'Des sondages communautaires ont demandé aux joueurs s’ils '
+                           'dépenseraient un jour de l’argent, en évoquant des idées comme un pass '
+                           'de saison entre $5 et $10 avec des pistes gratuite et payante, et un '
+                           'abonnement mensuel avec des avantages de confort comme une file de '
+                           'construction plus profonde et un cosmétique mensuel. Les sondages '
+                           'disent aussi que rien n’est encore décidé, et ils demandent ce qui a '
+                           'empêché les joueurs de dépenser dans d’autres jeux, notamment le '
+                           'sentiment qu’un jeu était pay to win. Le développeur a confirmé le 28 '
+                           'décembre que la monétisation est toujours indécise et qu’il partagera '
+                           'le modèle final lorsqu’il sera verrouillé. Notre conseil est simple : '
+                           'téléchargez-le gratuitement aujourd’hui, apprenez la galaxie, '
+                           'rejoignez une faction, et gardez vos décisions de dépense jusqu’à ce '
+                           'que le studio publie un modèle final avec de vrais prix. Un système de '
+                           'délais avec des Coins gagnés peut rester juste, et il peut aussi '
+                           'basculer fort si des Coins payants arrivaient un jour — le fait que le '
+                           'studio demande d’abord aux joueurs est un bon signe, pas une '
+                           'garantie.'),
+                          ('h2', 'Ce qu’il faut à votre ordinateur, et les aspérités de la bêta'),
+                          ('p',
+                           'La barre matérielle est amicale sous Windows : la configuration '
+                           'minimale demande Windows 10, un processeur quatre cœurs comme un Core '
+                           'i5-6500 ou un Ryzen 3 1200, une carte graphique de classe GTX 960, GT '
+                           '1030 ou RX 560, 8 GB de mémoire et 25 GB de stockage, avec une '
+                           'connexion haut débit requise car le jeu est uniquement en ligne. La '
+                           'mémoire recommandée est de 16 GB. Les joueurs Mac ont besoin d’Apple '
+                           'silicon, un M1 ou plus récent sous macOS 14, et le studio prévient que '
+                           'l’application Mac n’est pas encore signée par Apple : certains joueurs '
+                           'devront passer par l’étape Open Anyway dans les réglages Privacy and '
+                           'Security. La version Linux est étiquetée expérimentale, demandant '
+                           'Vulkan 1.3 et des pilotes récents. La compatibilité Steam Deck n’était '
+                           'pas revendiquée sur la fiche vérifiée fin décembre : les joueurs sur '
+                           'console portable devraient donc attendre une note plutôt que de '
+                           'supposer.'),
+                          ('p',
+                           'Attendez-vous aux aspérités d’une bêta, car le studio montre son '
+                           'travail en public. Le 26 décembre, une nouvelle fonctionnalité '
+                           'Squadrons a été désactivée parce que, selon les mots du studio, elle '
+                           'était sortie et n’était pas prête — sans que rien de recherché ou de '
+                           'construit soit supprimé — et elle est revenue le 27 décembre avec, '
+                           'pour chaque faction, son propre ensemble de Squadrons. Des versions '
+                           'qui arrivent presque chaque jour et des systèmes ajustés en public '
+                           'sont à la fois rafraîchissants et un avertissement : les chiffres '
+                           'peuvent bouger, et l’anglais est actuellement la seule langue avec un '
+                           'support audio complet répertorié. Rien de tout cela ne tue l’attrait. '
+                           'Un MMO spatial gratuit où les commandants Windows, Mac et Linux '
+                           'partagent une seule galaxie, lancé le jour le plus calme de l’année '
+                           'quand tout le monde est à la maison et cherche quelque chose de '
+                           'nouveau, est un pari vraiment malin.'),
+                          ('h2',
+                           'Pourquoi une galaxie partagée compte pour les jeux gratuits en 2027'),
+                          ('p',
+                           'Massive Frontier arrive sur un marché où la plus grande leçon des '
+                           'dernières années est que les mondes partagés retiennent les joueurs '
+                           'plus longtemps que les mondes séparés. Une seule galaxie signifie que '
+                           'chaque guerre d’alliance, chaque prix de marché et chaque secteur '
+                           'disputé est la vraie histoire, pas une copie sur un serveur '
+                           'tranquille. Cela signifie aussi qu’un petit studio doit garder une '
+                           'population au-delà du premier week-end de curiosité, car une galaxie '
+                           'de MMO avec trop peu de commandants semble vide. L’alpha ouverte aide '
+                           ': ce n’est pas un démarrage à froid avec des secteurs vides. Si la '
+                           'bêta tient et que la monétisation arrive juste, Massive Frontier '
+                           'pourrait être la surprise de janvier.'),
+                          ('p',
+                           'Pendant que votre flotte se construit et que les délais de recherche '
+                           'tournent, vous pouvez garder le sentiment de stratégie dans le '
+                           'navigateur sans aucun téléchargement. Revendiquez du territoire contre '
+                           'des rivaux dans {game:territory-io-arena|Territory.io Arena}, défendez '
+                           'votre royaume vague après vague dans {game:tower-defense-kingdom|Tower '
+                           'Defense Kingdom}, ou parcourez nos {cat:strategy|jeux de stratégie} et '
+                           'les derniers articles dans notre {articles|section articles}. Les jeux '
+                           'gratuits en ligne et un MMO spatial gratuit font une bonne paire : '
+                           'l’un remplit cinq minutes, l’autre peut remplir toute une saison.'),
+                          ('h2', 'FAQ Massive Frontier'),
+                          ('p',
+                           'Quand Massive Frontier sort-il et combien coûte-t-il ? Il ouvre '
+                           'gratuitement sur Steam aujourd’hui, le 1 janvier 2027, avec une '
+                           'ouverture prévue à 16:00 UTC. Il est gratuit sur Windows, macOS sur '
+                           'Apple silicon et Linux, et les trois plateformes partagent une seule '
+                           'galaxie persistante.'),
+                          ('p',
+                           'Massive Frontier est-il terminé, et la progression sera-t-elle '
+                           'réinitialisée ? Non aux deux questions. La FAQ du studio dit que le '
+                           'jeu sera en bêta, donc des bugs et des changements sont à attendre, et '
+                           'aucune réinitialisation n’est prévue — les commandants de l’alpha '
+                           'ouverte conservent tout ce qu’ils ont construit.'),
+                          ('p',
+                           'Combien y a-t-il de factions, de vaisseaux et de secteurs ? Onze '
+                           'factions se disputent 18 secteurs contestés chaque semaine, les '
+                           'alliances peuvent compter jusqu’à 60 commandants, et le jeu recense '
+                           '910 coques de vaisseaux en dix classes, 983 modules et 463 nœuds de '
+                           'recherche, confirmés par le développeur le 28 décembre 2026.'),
+                          ('p',
+                           'Que doit faire un nouveau joueur pendant la semaine de lancement ? '
+                           'Affronter d’abord la Tide : le double d’XP pour battre la Tide court '
+                           'du 1 au 8 janvier 2027. Apprenez le combat, bâtissez votre base '
+                           'stellaire, rejoignez une faction et une alliance, et évitez de '
+                           'chercher querelle aux flottes alpha établies jusqu’à ce que votre '
+                           'propre flotte et vos recherches soient prêtes.'),
+                          ('p',
+                           'Comment Massive Frontier gagnera-t-il de l’argent ? C’est encore '
+                           'indécis. Le développeur a confirmé le 28 décembre que le modèle final '
+                           'de monétisation n’est pas encore verrouillé ; des sondages '
+                           'communautaires ont évoqué un pass de saison de $5 à $10 et un '
+                           'abonnement mensuel, sans rien de décidé. Téléchargez gratuitement, '
+                           'jugez la galaxie, et attendez de vrais prix avant de dépenser quoi que '
+                           'ce soit.')],
+                 'excerpt': 'Massive Frontier, le MMO spatial gratuit de Quantum Gaming Studio, '
+                            'ouvre sur Steam le 1 janvier 2027 pour Windows, Mac et Linux dans une '
+                            'seule galaxie partagée — en bêta, sans réinitialisation, avec onze '
+                            'factions, 910 coques de vaisseaux et le double d’XP contre la Tide '
+                            'jusqu’au 8 janvier.',
+                 'seo_desc': 'Massive Frontier sort gratuitement sur Steam le 1 janvier 2027 à '
+                             '16:00 UTC selon les prévisions. Windows, Mac et Linux partagent une '
+                             'galaxie persistante avec onze factions, 18 secteurs disputés chaque '
+                             'semaine, 910 coques, un statut bêta et aucune réinitialisation.',
+                 'seo_title': 'Massive Frontier gratuit sur Steam le 1 janvier 2027 : MMO spatial, '
+                              'une galaxie, onze factions | Actualités jeux gratuits en ligne',
+                 'title': 'Massive Frontier ouvre gratuitement sur Steam aujourd’hui : une galaxie '
+                          'partagée, onze factions et aucun choix de serveur'},
+          'pt': {'body': [('p',
+                           'O dia de Ano Novo costuma ser a data mais calma do calendário de '
+                           'lançamentos, e é exatamente por isso que Massive Frontier o usa como '
+                           'plataforma de lançamento. A Quantum Gaming Studio abre hoje, 1 de '
+                           'janeiro de 2027, o seu MMO espacial persistente em tempo real, grátis '
+                           'no Steam, com hora de abertura prevista para as 16:00 UTC, para '
+                           'Windows, macOS em Apple silicon e Linux. A proposta é invulgarmente '
+                           'simples para o lançamento de um MMO: uma galáxia, todas as plataformas '
+                           'e nenhuma escolha de servidor para errar. Os amigos não precisam de '
+                           'combinar um servidor antes de começar, porque todos os comandantes — '
+                           'PC, Mac ou Linux — vivem no mesmo universo persistente. Para quem '
+                           'gosta de jogos online grátis, estratégia espacial e grandes mundos '
+                           'partilhados, é um dos lançamentos gratuitos mais interessantes do mês, '
+                           'com um aviso honesto logo à porta: isto é uma abertura em beta, não '
+                           'uma versão 1.0 acabada.'),
+                          ('h2',
+                           'O que abre hoje e o que significa realmente «beta, sem reinício»'),
+                          ('p',
+                           'O Steam indica 1 de janeiro como data de lançamento, mas as perguntas '
+                           'frequentes do próprio jogo dizem que Massive Frontier estará em beta, '
+                           'pelo que se devem esperar erros e alterações. Essa honestidade é '
+                           'importante, porque a outra metade do rótulo é a continuidade: não está '
+                           'previsto nenhum recomeço, e os comandantes que têm jogado o alfa '
+                           'aberto mantêm tudo o que construíram. As versões alfa continuaram a '
+                           'chegar durante as festas, e o trailer de lançamento surgiu a 24 de '
+                           'dezembro, narrado pela Fleet Admiral Voss, mostrando rotas comerciais, '
+                           'centros, campos de mineração, frotas e bases estelares dentro do motor '
+                           'do jogo. Para um novo comandante, não haver reinício tem dois lados. A '
+                           'galáxia não estará vazia nem fria — já existem testadores, líderes de '
+                           'fação e bases estabelecidas, e as tabelas semanais já têm nomes. Mas '
+                           'alguns jogadores estarão bem à frente logo no primeiro dia, por isso a '
+                           'sua primeira semana serve para aprender as rotas e escolher as suas '
+                           'lutas, não para desafiar a maior frota do setor.'),
+                          ('p',
+                           'Há uma ferramenta prática de recuperação incorporada na semana de '
+                           'lançamento: de 1 a 8 de janeiro de 2027, os jogadores ganham XP a '
+                           'dobrar por vencer a Tide, o inimigo alienígena descrito mais abaixo. '
+                           'Se entrar hoje, lutar primeiro contra a Tide é a jogada inicial mais '
+                           'inteligente — ensina o combate, paga experiência a dobrar e mantém a '
+                           'sua jovem frota longe de rivais estabelecidos enquanto constrói a sua '
+                           'base e investiga as primeiras melhorias.'),
+                          ('h2', 'Aurelia, onze fações e um inimigo comum'),
+                          ('p',
+                           'O cenário começa quatro séculos depois de os sobreviventes da '
+                           'humanidade terem fugido do seu mundo natal caído e aterrado junto a '
+                           'uma gigante vermelha moribunda chamada Aurelia. O império que ali '
+                           'construíram fragmentou-se em onze fações rivais que lutam pela '
+                           'Frontier, o espaço rico e sem lei na orla do território conhecido. '
+                           'Escolhe uma fação, começa com uma única Command Bridge e um Fighter, e '
+                           'avança até frotas que podem incluir Battleships, Carriers e '
+                           'Dreadnoughts. Cada fação tem a sua doutrina, naves, armas, arquitetura '
+                           'e história: a disciplinada Iron Vanguard, o radiante Solar Empire, a '
+                           'fervorosa Celestial Order, a calculista Technocrat Union, a desafiante '
+                           'Miner Rebellion, a impiedosa Crimson Fleet e outras que trabalham nas '
+                           'sombras, cavalgam com clãs nómadas ou vendem as suas armas como '
+                           'freelancers.'),
+                          ('p',
+                           'A competição organiza-se em torno do território. As onze fações '
+                           'disputam 18 setores contestados todas as semanas, e alianças de até 60 '
+                           'comandantes podem fazer pactos, declarar guerras e construir projetos '
+                           'partilhados em conjunto. Por baixo da política das fações está a Tide, '
+                           'a antiga Hive alienígena que devorou o primeiro lar da humanidade e '
+                           'que está a despertar outra vez. A Tide pode ser combatida a solo, em '
+                           'raids cooperativas para até cinco comandantes ou dentro das suas '
+                           'próprias fendas com até dois amigos — por isso, mesmo quem não gosta '
+                           'de guerras jogador contra jogador tem um inimigo comum para enfrentar, '
+                           'e o XP a dobrar da semana de lançamento faz dessa luta a forma mais '
+                           'rápida de crescer.'),
+                          ('h2', '910 cascos, 983 módulos e uma base estelar que nunca dorme'),
+                          ('p',
+                           'Os números são grandes e vêm dos dados do próprio jogo do estúdio. '
+                           'Massive Frontier lista 910 cascos de naves em dez classes, desde '
+                           'Fighters e Corvettes ágeis, passando por Battleships e Carriers, até '
+                           'colossais Dreadnoughts. O programador Zissis Trabaris confirmou a 28 '
+                           'de dezembro que o jogo tinha crescido para 983 módulos de naves e '
+                           'bases e 463 nós de investigação nas árvores tecnológicas das fações, '
+                           'com alguns caminhos de investigação a bloquear outros, pelo que as '
+                           'suas escolhas moldam a identidade da sua frota. Seis tipos de dano e '
+                           'resistências fazem com que a escolha do equipamento importe: uma frota '
+                           'preparada para contrariar um inimigo pode ter dificuldades contra '
+                           'outro, e o posicionamento e os arcos de tiro podem vencer lutas que as '
+                           'suas naves deveriam perder no papel.'),
+                          ('p',
+                           'A sua base estelar é a sua casa, a sua fábrica e a sua fortaleza. '
+                           'Cresce em torno da Command Bridge com minas de minerais, extratores de '
+                           'hélio-3, condensadores de antimatéria, reatores e armazenamento, '
+                           'protegida por torres, geradores de escudo, barricadas e plataformas de '
+                           'defesa. A Frontier funciona 24 horas por dia, por isso as frotas de '
+                           'mineração continuam a trabalhar e os rivais continuam a mover-se '
+                           'enquanto está offline. Entre batalhas há uma economia completa: '
+                           'explore campos de asteroides, transporte bens entre estações '
+                           'comerciais, coloque ordens no mercado de jogadores Frontier Exchange, '
+                           'segure a carga contra piratas ou ataque bases rivais pelos seus '
+                           'recursos. Os Community Megaprojects semanais permitem a todos os '
+                           'comandantes transportar bens para um centro comercial em troca de '
+                           'recompensas partilhadas, enquanto sistemas como Rift Dives e a liga '
+                           'Proving Grounds dão a grupos mais pequenos e a jogadores a solo as '
+                           'suas próprias formas de ganhar. Comerciantes, mineiros, saqueadores e '
+                           'construtores de alianças têm todos um caminho — pelo menos tal como o '
+                           'estúdio o descreve.'),
+                          ('h2', 'Grátis para jogar, com a questão do dinheiro ainda em aberto'),
+                          ('p',
+                           'O modelo grátis para jogar está confirmado no Steam e no comunicado de '
+                           'imprensa do estúdio de 28 de dezembro, e verificações no fim de '
+                           'dezembro não encontraram nenhuma categoria de compras dentro da '
+                           'aplicação na página da loja. Dentro do jogo, a economia funciona com '
+                           'minerais, hélio-3 e antimatéria para construir, além de Coins ganhas '
+                           'em ordens diárias, recompensas de entrada, treino e incursões da Tide. '
+                           'As Coins podem terminar mais cedo os temporizadores de construção, '
+                           'investigação e reparação — com o troço final de cada temporizador '
+                           'grátis — e cada gasto de Coins pede confirmação primeiro. Os Credits '
+                           'do comércio na Frontier Exchange são mantidos separados e nunca se '
+                           'convertem em Coins, o que protege o mercado de jogadores da moeda dos '
+                           'temporizadores. O nível VIP mostrado no HUD é, nas palavras do próprio '
+                           'estúdio, um marcador de posição por agora.'),
+                          ('p',
+                           'Os servidores não são grátis, e o estúdio diz isso claramente. '
+                           'Sondagens à comunidade perguntaram aos jogadores se alguma vez '
+                           'gastariam dinheiro, lançando ideias como um passe de temporada na '
+                           'faixa dos $5 a $10, com vias grátis e paga, e uma subscrição mensal '
+                           'com vantagens de conveniência, como uma fila de construção mais '
+                           'profunda e um cosmético mensal. As sondagens também dizem que nada '
+                           'está decidido ainda, e perguntam o que impediu os jogadores de gastar '
+                           'noutros jogos, incluindo a sensação de que um jogo era pay to win. O '
+                           'programador confirmou a 28 de dezembro que a monetização continua por '
+                           'decidir e que partilhará o modelo final quando estiver fechado. O '
+                           'nosso conselho é simples: descarregue grátis hoje, aprenda a galáxia, '
+                           'junte-se a uma fação e guarde as decisões de gasto até o estúdio '
+                           'publicar um modelo final com preços reais. Um sistema de '
+                           'temporizadores com Coins ganhas pode manter-se justo, e também pode '
+                           'inclinar-se fortemente se algum dia chegarem Coins pagas — o estúdio '
+                           'perguntar primeiro aos jogadores é um bom sinal, não uma garantia.'),
+                          ('h2', 'O que o seu computador precisa e as arestas do beta'),
+                          ('p',
+                           'A fasquia de hardware é amigável no Windows: as especificações mínimas '
+                           'pedem Windows 10, um CPU de quatro núcleos como um Core i5-6500 ou '
+                           'Ryzen 3 1200, uma placa gráfica da classe GTX 960, GT 1030 ou RX 560, '
+                           '8 GB de memória e 25 GB de armazenamento, com internet de banda larga '
+                           'obrigatória, porque o jogo é apenas online. A memória recomendada é de '
+                           '16 GB. Os jogadores de Mac precisam de Apple silicon, um M1 ou mais '
+                           'recente em macOS 14, e o estúdio avisa que a aplicação para Mac ainda '
+                           'não está assinada pela Apple, pelo que alguns jogadores precisarão do '
+                           'passo Open Anyway nas definições de Privacy and Security. A versão '
+                           'Linux está rotulada como experimental, pedindo Vulkan 1.3 e '
+                           'controladores recentes. A compatibilidade com Steam Deck não era '
+                           'reivindicada na página verificada no fim de dezembro, por isso quem '
+                           'joga em portátil deve esperar por uma classificação em vez de '
+                           'presumir.'),
+                          ('p',
+                           'Espere aspereza de beta, porque o estúdio mostra o seu trabalho em '
+                           'público. A 26 de dezembro, uma nova funcionalidade Squadrons foi '
+                           'desligada porque, nas palavras do estúdio, saiu e não estava pronta — '
+                           'sem apagar nada do que tinha sido investigado ou construído — e '
+                           'regressou a 27 de dezembro com cada fação a ter o seu próprio conjunto '
+                           'de Squadrons. Versões a chegar quase diariamente e sistemas afinados '
+                           'em público são ao mesmo tempo refrescantes e um rótulo de aviso: os '
+                           'números podem mudar, e o inglês é atualmente a única língua com '
+                           'suporte de áudio completo listado. Nada disso mata o apelo. Um MMO '
+                           'espacial gratuito onde comandantes de Windows, Mac e Linux partilham '
+                           'uma galáxia, lançado no dia mais calmo do ano, quando toda a gente '
+                           'está em casa à procura de algo novo, é uma aposta genuinamente '
+                           'inteligente.'),
+                          ('h2',
+                           'Porque é que uma galáxia partilhada importa para os jogos grátis em '
+                           '2027'),
+                          ('p',
+                           'Massive Frontier chega a um mercado onde a maior lição dos últimos '
+                           'anos é que os mundos partilhados mantêm os jogadores por mais tempo do '
+                           'que os separados. Uma galáxia significa que cada guerra de alianças, '
+                           'preço de mercado e setor contestado é a história real, não uma cópia '
+                           'num servidor calmo. Também significa que um pequeno estúdio tem de '
+                           'manter uma população para lá do primeiro fim de semana de curiosidade, '
+                           'porque uma galáxia de MMO com comandantes a menos parece vazia. O alfa '
+                           'aberto ajuda: isto não é um arranque a frio com setores vazios. Se o '
+                           'beta se aguentar e a monetização chegar justa, Massive Frontier pode '
+                           'ser a história surpresa de janeiro.'),
+                          ('p',
+                           'Enquanto a sua frota se constrói e os temporizadores de investigação '
+                           'correm, pode manter a sensação de estratégia no navegador, sem '
+                           'qualquer descarga. Reivindique território contra rivais em '
+                           '{game:territory-io-arena|Territory.io Arena}, defenda o seu reino vaga '
+                           'após vaga em {game:tower-defense-kingdom|Tower Defense Kingdom}, ou '
+                           'explore os nossos {cat:strategy|jogos de estratégia} e as histórias '
+                           'mais recentes na nossa {articles|secção de artigos}. Jogos online '
+                           'grátis e um MMO espacial gratuito fazem um bom par: um preenche cinco '
+                           'minutos, o outro pode preencher uma temporada inteira.'),
+                          ('h2', 'Perguntas frequentes sobre Massive Frontier'),
+                          ('p',
+                           'Quando lança Massive Frontier e quanto custa? Abre grátis no Steam '
+                           'hoje, 1 de janeiro de 2027, com hora de abertura prevista para as '
+                           '16:00 UTC. É grátis para jogar em Windows, macOS em Apple silicon e '
+                           'Linux, e as três plataformas partilham uma galáxia persistente.'),
+                          ('p',
+                           'Massive Frontier está acabado e o progresso será reiniciado? Não às '
+                           'duas perguntas. As perguntas frequentes do estúdio dizem que o jogo '
+                           'estará em beta, pelo que se devem esperar erros e alterações, e não '
+                           'está previsto nenhum reinício — os comandantes do alfa aberto mantêm '
+                           'tudo o que construíram.'),
+                          ('p',
+                           'Quantas fações, naves e setores há? Onze fações disputam 18 setores '
+                           'contestados todas as semanas, as alianças podem ter até 60 '
+                           'comandantes, e o jogo lista 910 cascos de naves em dez classes, 983 '
+                           'módulos e 463 nós de investigação, confirmados pelo programador a 28 '
+                           'de dezembro de 2026.'),
+                          ('p',
+                           'O que deve fazer um novo jogador na semana de lançamento? Lutar '
+                           'primeiro contra a Tide: o XP a dobrar por vencer a Tide decorre de 1 a '
+                           '8 de janeiro de 2027. Aprenda o combate, construa a sua base estelar, '
+                           'junte-se a uma fação e a uma aliança, e evite arranjar lutas com '
+                           'frotas alfa estabelecidas até a sua própria frota e investigação '
+                           'estarem prontas.'),
+                          ('p',
+                           'Como ganhará dinheiro Massive Frontier? Isso continua por decidir. O '
+                           'programador confirmou a 28 de dezembro que o modelo final de '
+                           'monetização ainda não está fechado; as sondagens à comunidade lançaram '
+                           'um passe de temporada de $5 a $10 e uma subscrição mensal, sem nada '
+                           'decidido. Descarregue grátis, julgue a galáxia e espere por preços '
+                           'reais antes de gastar seja o que for.')],
+                 'excerpt': 'Massive Frontier, o MMO espacial gratuito da Quantum Gaming Studio, '
+                            'abre no Steam a 1 de janeiro de 2027 para Windows, Mac e Linux numa '
+                            'única galáxia partilhada — em beta, sem reinício, com onze fações, '
+                            '910 cascos de naves e XP a dobrar contra a Tide até 8 de janeiro.',
+                 'seo_desc': 'Massive Frontier lança-se grátis no Steam a 1 de janeiro de 2027, '
+                             'com abertura prevista para as 16:00 UTC. Windows, Mac e Linux '
+                             'partilham uma galáxia persistente com onze fações, 18 setores '
+                             'disputados semanalmente, 910 cascos, estado beta e sem reinício.',
+                 'seo_title': 'Massive Frontier grátis no Steam a 1 de janeiro de 2027: MMO '
+                              'espacial de uma só galáxia, onze fações | Notícias de jogos online '
+                              'grátis',
+                 'title': 'Massive Frontier abre grátis no Steam hoje: uma galáxia partilhada, '
+                          'onze fações e sem escolha de servidor'}},
+ 'inline': 'massive-frontier-ring-starbase-red-giant-art.webp',
+ 'inline_alt': {'ar': 'رسم أصلي لقاعدة نجمية حلقية قرب نجم عملاق أحمر يحتضر، مع أسطول سفن فضائية '
+                      'وحقل تعدين كويكبات وأبراج خلية فضائية مظلمة في البعيد، مستوحى من Massive '
+                      'Frontier',
+                'en': 'Original illustration of a ring-shaped starbase near a dying red giant '
+                      'star, with a spaceship fleet, asteroid mining field and dark alien hive '
+                      'spires in the distance, inspired by Massive Frontier',
+                'es': 'Ilustración original de una base estelar en anillo cerca de una gigante '
+                      'roja moribunda, con una flota de naves, un campo de asteroides mineros y '
+                      'agujas oscuras de una colmena alienígena a lo lejos, inspirada en Massive '
+                      'Frontier',
+                'fr': 'Illustration originale d’une base stellaire en anneau près d’une géante '
+                      'rouge mourante, avec une flotte de vaisseaux, un champ d’astéroïdes miniers '
+                      'et des flèches sombres d’une ruche alien au loin, inspirée de Massive '
+                      'Frontier',
+                'pt': 'Ilustração original de uma base estelar em anel perto de uma gigante '
+                      'vermelha moribunda, com uma frota de naves, um campo de asteroides de '
+                      'mineração e torres escuras de uma colmeia alienígena ao longe, inspirada em '
+                      'Massive Frontier'},
+ 'inline_kind': 'generated',
+ 'related': ['territory-io-arena', 'tower-defense-kingdom', 'comet-catcher-star-basket'],
+ 'slug': 'massive-frontier-free-steam-january-1-2027-one-galaxy-eleven-factions'},
+{'date': '2027-01-01',
  'hero': 'marvel-rivals-new-year-superheroes-times-square-art.webp',
  'hero_alt': {'ar': 'رسم أصلي لأبطال خارقين عامين يشاهدون نزول كرة رأس السنة البلورية والألعاب '
                     'النارية فوق ساحة مدينة مضيئة، مع ظل ملك بعباءة خضراء على سطح، مستوحى من '
