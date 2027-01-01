@@ -16,6 +16,1058 @@
 #   {game:<slug>|<label>}  {cat:<slug>|<label>}  {articles|<label>}
 # Arabic copy is Fusha (owner order). No invented statistics or fake news.
 ARTICLES = [
+{'date': '2027-01-01',
+ 'hero': 'marvel-rivals-new-year-superheroes-times-square-art.webp',
+ 'hero_alt': {'ar': 'رسم أصلي لأبطال خارقين عامين يشاهدون نزول كرة رأس السنة البلورية والألعاب '
+                    'النارية فوق ساحة مدينة مضيئة، مع ظل ملك بعباءة خضراء على سطح، مستوحى من '
+                    'Marvel Rivals',
+              'en': 'Original illustration of generic superheroes watching a New Year crystal ball '
+                    'drop and fireworks over a neon city plaza, with a green-caped monarch '
+                    'silhouette on a rooftop, inspired by Marvel Rivals',
+              'es': 'Ilustración original de superhéroes genéricos mirando la caída de la bola de '
+                    'cristal de Año Nuevo y fuegos artificiales sobre una plaza urbana de neón, '
+                    'con la silueta de un monarca de capa verde en una azotea, inspirada en Marvel '
+                    'Rivals',
+              'fr': 'Illustration originale de super-héros génériques regardant la descente de la '
+                    'boule de cristal du Nouvel An et des feux d’artifice au-dessus d’une place '
+                    'urbaine néon, avec la silhouette d’un monarque à cape verte sur un toit, '
+                    'inspirée de Marvel Rivals',
+              'pt': 'Ilustração original de super-heróis genéricos a ver a descida da bola de '
+                    'cristal de Ano Novo e fogo de artifício sobre uma praça urbana de néon, com a '
+                    'silhueta de um monarca de capa verde num telhado, inspirada em Marvel Rivals'},
+ 'hero_kind': 'generated',
+ 'i18n': {'ar': {'body': [('p',
+                           'أنهت Marvel Rivals عام 2026 بالطريقة التي ينبغي أن تنهي بها لعبة أبطال '
+                           'خارقين ذات خدمة مباشرة عامها: بحفلة في Times Square، ومكافأة مجانية '
+                           'لكل من يحضر، وشرير ينتظر في الكواليس. فقد أصدرت NetEase تحديثها الأخير '
+                           'في العام بتاريخ 31 ديسمبر 2026، وهو الإصدار 20261231، على جميع المنصات '
+                           'من دون توقف للخوادم. لا يُعدّ هذا التصحيح زلزالاً في التوازن، ولا يضيف '
+                           'بطلاً جديداً — إذ حُفظت تلك اللحظة ليوم 8 يناير 2027، حين يصبح Doctor '
+                           'Doom قابلاً للعب مع الموسم 12 بعنوان The Emperor Returns. بل يعمل هذا '
+                           'التحديث جسراً بين مرحلتين: يحتفل بالعام الجديد داخل اللعبة، ويمدّد حدث '
+                           'العطلات أسبوعين، ويصلح مجموعة من الأخطاء المتعلقة بالأبطال، ويمنح كل '
+                           'لاعب سبباً لتسجيل الدخول خلال الأيام الأولى من عام 2027. وبالنسبة إلى '
+                           'محبي ألعاب أونلاين مجانية وألعاب التصويب الجماعية بالأبطال، يقدّم هذا '
+                           'التحديث مثالاً نموذجياً على كيفية حفاظ لعبة مجانية على قرب مجتمعها '
+                           'منها بين المواسم.'),
+                          ('h2', 'طالب بلقب العام الجديد 2027 المجاني قبل 3 يناير'),
+                          ('p',
+                           'إن العنصر الأكثر إلحاحاً هو أيضاً الأبسط. فقد عاد احتفال إسقاط كرة '
+                           'العام الجديد في Times Square داخل Marvel Rivals من 31 ديسمبر عند '
+                           'الساعة 20:00 بتوقيت شرق الولايات المتحدة إلى 1 يناير عند الساعة 01:00 '
+                           'بالتوقيت نفسه، محاكياً العدّ التنازلي الحقيقي في نيويورك بالألعاب '
+                           'النارية وعدّ تنازلي مهيب في المساحة الاجتماعية داخل اللعبة. وإذا فاتك '
+                           'الاحتفال نفسه — ربما لأنك كنت تحتفل مع بشر حقيقيين — فقد تركت NetEase '
+                           'مهلة تعويض سخية: ادخل Times Square في اللعبة بين 1 يناير 2027 عند '
+                           'الساعة 00:00 بتوقيت شرق الولايات المتحدة و3 يناير عند الساعة 00:00 '
+                           'بالتوقيت نفسه، وسيُرسل إليك لقب العام الجديد 2027 عبر البريد داخل '
+                           'اللعبة. لا مباريات يجب الفوز بها، ولا عملة يجب إنفاقها، ولا تذكرة '
+                           'معركة مطلوبة. ما عليك سوى الدخول، والنظر إلى الأضواء، وجمع تذكار دائم '
+                           'من الليلة التي عبرت فيها اللعبة إلى عام 2027.'),
+                          ('p',
+                           'تكتسب المكافآت التجميلية المجانية من هذا النوع أهمية أكبر مما تبدو '
+                           'عليه. ففي لعبة تكلّف فيها معظم الأزياء مالاً حقيقياً، يصبح اللقب الذي '
+                           'يثبت حضورك في ليلة محددة شارة صغيرة للانتماء، تماماً كما تعمل الأحداث '
+                           'الموسمية في أفضل ألعاب أونلاين مجانية على المتصفح والهاتف. كما أنه لا '
+                           'يكلّف NetEase شيئاً يُذكر، بينما يمنح اللاعبين المنقطعين سبباً سهلاً '
+                           'لإعادة التثبيت والتحديث ورؤية كل ما تغيّر أثناء غيابهم — وهو، في هذا '
+                           'الأسبوع، كثير حقاً.'),
+                          ('h2', 'تمديد Festive Throwback إلى 15 يناير'),
+                          ('p',
+                           'بدأت أحداث Anniversary Festive Throwback العائدة وعناصر متجرها '
+                           'المحدودة المدة في 4 ديسمبر 2026، وكان من المقرر أن تنتهي مع العطلات. '
+                           'غير أن تصحيح 31 ديسمبر يمدّدها إلى 15 يناير 2027 عند الساعة 02:00 '
+                           'بالتوقيت العالمي المنسق. ويأتي هذا التمديد في توقيت مدروس: فهو ينقل '
+                           'محتوى العطلات إلى الأسبوع الأول من الموسم 12، بحيث يجد اللاعبون '
+                           'العائدون من أجل Doctor Doom تقدّماً في الحدث ما يزال بإمكانهم ملاحقته '
+                           'وعناصر كلاسيكية يمكنهم اقتناؤها أثناء تعلّم ما يغيّره الموسم الجديد. '
+                           'ويعني أيضاً أنه لا يتعين على أحد الاختيار بين عطلات العائلة وإنهاء '
+                           'مسار الحدث — وهو لطف صغير لا تتذكره ألعاب الخدمة المباشرة دائماً.'),
+                          ('p',
+                           'يتجدد المتجر وفق ساعته الخاصة في الوقت نفسه. فابتداءً من 1 يناير 2027 '
+                           'عند الساعة 02:00 بالتوقيت العالمي المنسق، تصل أزياء جديدة لـPeni '
+                           'Parker بزي Matsuri Mech، ولـIron Fist بزي Paws of Iron، ولـPhoenix '
+                           'بمظهر Black Queen، وتستمر العناصر المميزة حتى 29 يناير. وهكذا يتضمن '
+                           'شهر يناير في Marvel Rivals ثلاثة مواعيد نهائية متداخلة ينبغي تذكّرها: '
+                           'اللقب المجاني قبل 3 يناير، وFestive Throwback حتى 15 يناير، ودورة '
+                           'الأزياء الجديدة حتى 29 يناير. ويمكن للاعبين الذين يحبون تخطيط تقويم '
+                           'لعبهم — وهي الغريزة نفسها التي تجعل التحديات اليومية وسلاسل الحضور '
+                           'تنجح في {game:monster-survivors|Monster Survivors} وغيرها من ألعاب '
+                           'أونلاين مجانية — التعامل مع الشهر بوصفه قائمة مهام هادئة لا سباقاً '
+                           'محموماً.'),
+                          ('h2', 'إصلاح ستة أبطال، من دون تغييرات في التوازن'),
+                          ('p',
+                           'تحت أضواء الحفلة، تتكوّن ملاحظات التصحيح في معظمها من إصلاحات، وبعضها '
+                           'يعالج أخطاء مزعجة حقاً. فقد كان لدى Mister Fantastic خطآن: إذ كان من '
+                           'الممكن أحياناً ألا تُسجّل المقذوفات المنعكسة بواسطة Reflexive Rubber '
+                           'أي ضرر، وفي ظروف زمن الاستجابة المرتفع، كان من الممكن أن تؤدي الهزيمة '
+                           'أو المقاطعة أثناء مرحلة القفز أو الضرب في قدرته القصوى إلى بقائه '
+                           'بطيئاً بصورة دائمة بعد عودته إلى اللعب. سرق أحد الخطأين ضررك، وسرق '
+                           'الآخر ساقيك؛ وقد أُصلح كلاهما. أما Loki فكانت لديه مشكلة خاصة بزي '
+                           'معين، إذ كان من الممكن أن يغيّر زي Envious Emerald ودرجاته اللونية '
+                           'موضع صندوق إصابته — وهو نوع الخطأ الذي يجعل كل موت يبدو مؤامرة. وكان '
+                           'من الممكن إلغاء ضرر منطقة دهسة Devil Dinosaur القصوى بربط الحركة '
+                           'مباشرة بعد الهبوط، كما كان من الممكن أن تنحرف كرات Repair Mode الخاصة '
+                           'بـRocket Raccoon عن مسار تصويبها عند إطلاقها نحو حلفاء قريبين.'),
+                          ('p',
+                           'يحصل Deadpool، بطبيعة الحال، على الإدخالات الأكثر طرافة. ففي وضع Path '
+                           'to Doomsday، كان من الممكن أن يؤدي هزيمة Sentinel والتقاط صورة بوصفك '
+                           'Deadpool في اللحظة نفسها التي يبدأ فيها مشهد سينمائي إلى تجميد '
+                           'الكاميرا في مكانها، كما كان من الممكن أن تتجاوز قدرة التعاون Gumbo '
+                           'Chimichangas مع Gambit زمن تهدئتها الخاص إذا فُعّلت قبل الهبوط مباشرة. '
+                           'وكان لدى The Punisher خطأ في Blood Hunt إذ كان من الممكن أن يؤدي إطلاق '
+                           'النار مبكراً أثناء تقلبات شديدة في الشبكة إلى تعطيل السمات الهجومية '
+                           'للمعدات المجهّزة. وعلى الحاسوب الشخصي، أعادت NetEase أيضاً بناء نظام '
+                           'اكتشاف ذاكرة التظليل المؤقتة عند بدء التشغيل واستعادتها لبرامج تشغيل '
+                           'NVIDIA الأحدث ومسارات ذاكرة Windows 11 المؤقتة، مستهدفة الحلقة التي '
+                           'اضطر فيها بعض اللاعبين إلى تجميع التظليلات مسبقاً في كل عملية تشغيل '
+                           'بعد تحديث برنامج التشغيل. لا توجد تعزيزات ولا إضعافات في هذا التصحيح: '
+                           'فالأبطال الأقوياء أمس ما يزالون أقوياء اليوم، وهذا بالضبط ما يريده '
+                           'اللاعبون في أسبوع العطلات.'),
+                          ('h3', 'لماذا يهم تصحيح إصلاح الأخطاء قبل موسم جديد'),
+                          ('p',
+                           'من المغري وصف تصحيح لا يتضمن تغييرات في التوازن ولا بطلاً جديداً بأنه '
+                           'أسبوع هادئ، لكن اللاعبين التنافسيين يعرفون الحقيقة. فصناديق الإصابة '
+                           'المطابقة لما تراه، والشفاء الذي يطير إلى حيث تصوّب، والقدرات القصوى '
+                           'التي لا تعاقبك بعد عودتك إلى اللعب، هي الأساس غير المرئي للمباريات '
+                           'العادلة. وتطهير تلك القائمة قبل وصول Doctor Doom يعني أن حديث «الميتا» '
+                           'في الموسم 12 يمكن أن يدور حول Doom نفسه، لا حول أخطاء قديمة تعود '
+                           'للظهور في أسبوع إطلاقه. وهو الانضباط نفسه الكامن وراء كل تحديث جيد '
+                           'لألعاب أونلاين مجانية، من ساحة متصفح مثل '
+                           '{game:territory-io-arena|Territory.io Arena} إلى لعبة تصويب كاملة على '
+                           'أجهزة الألعاب المنزلية: أصلح الأساسيات أولاً، ثم أضف الألعاب النارية.'),
+                          ('h2', 'يصل Doctor Doom في 8 يناير مع الموسم 12'),
+                          ('p',
+                           'يخيّم على التصحيح بأكمله ظل عباءة خضراء. إذ يصبح Doctor Doom قابلاً '
+                           'للعب في 8 يناير 2027 مع الموسم 12 بعنوان The Emperor Returns، كما '
+                           'أُعلن في حفل The Game Awards في 10 ديسمبر 2026. والإعداد القصصي هو '
+                           'Doom الخالص: محتال يجلس على العرش في Doomstadt بينما كان Doctor Doom '
+                           'الحقيقي يعيد تجميع نفسه، وكل منافس قديم يريد نصيبه من الفوضى. ويبقى '
+                           'Dracula، الذي وصل في 11 ديسمبر في الموسم 11.5، أحدث إضافة حتى هبوط '
+                           'Doom، ويبدو وضع Path to Doomsday ومكافآت حدثه — بما في ذلك زي '
+                           'Nightcrawler المجاني المتاح حتى 28 يناير — وكأنهما يمهّدان الطريق '
+                           'بوضوح لوصوله.'),
+                          ('p',
+                           'وما لم تكشفه NetEase، حتى 31 ديسمبر، لا يقل أهمية: فدور Doom وقدراته '
+                           'وتعاوناته وأزياؤه ما تزال كلها سرية، ولم يُنشر وقت بدء الموسم 12 '
+                           'الدقيق بعد. وقد بدأت المواسم السابقة عند الساعة 09:00 تقريباً بالتوقيت '
+                           'العالمي المنسق بعد الصيانة، لذا يمكن للاعبين توقّع نافذة مشابهة بصورة '
+                           'معقولة في 8 يناير، لكن تعامل مع ذلك بوصفه تقديراً حتى تصل ملاحظات '
+                           'التصحيح الرسمية، عادة قبل الإطلاق بأيام قليلة. والنصيحة الصادقة بسيطة: '
+                           'لا تصدّق أي مجموعة قدرات مسرّبة تراها هذا الأسبوع، وأنهِ تقدّمك في '
+                           'Festive Throwback، وطالب بلقبك المجاني، ودع الإمبراطور يقدّم دخوله '
+                           'بنفسه.'),
+                          ('h2', 'ماذا يعني هذا للألعاب المجانية في عام 2027'),
+                          ('p',
+                           'يقول اختتام Marvel Rivals العام بهذه الطريقة شيئاً عن وجهة منافسة '
+                           'الألعاب المجانية. فالفائزون لم يعودوا فقط الألعاب ذات الإطلاقات '
+                           'الأكبر؛ بل الألعاب ذات التقويم الأفضل — سبب للعودة كل أسبوع، ومكافأة '
+                           'مجانية تحترم وقتك، وتمديد حدث عندما تنشغل الحياة الحقيقية، وبطل بارز '
+                           'محفوظ للحظة انقشاع ضباب العطلات. وتعيش بوابات المتصفح وHTML5 بالمنطق '
+                           'نفسه على نطاق أصغر: فالتحديات اليومية وهدايا سلاسل الحضور والأحداث '
+                           'الموسمية والمحتوى الجديد تجعل ألعاب أونلاين مجانية تبدو حية من دون '
+                           'تنزيلات أو حسابات. وسواء قضيت يناير في المطالبة بالألقاب في Times '
+                           'Square أو في تجاوز موجة أخرى في {game:snake-arena|Snake Arena}، '
+                           'فالمبدأ واحد — اللعبة التي تحترم وقتك تكسب جلستك التالية.'),
+                          ('p',
+                           'إليك إذن قائمة مهام Marvel Rivals للأيام الأولى من عام 2027. ادخل '
+                           'Times Square قبل 3 يناير بتوقيت شرق الولايات المتحدة للمطالبة بلقب '
+                           'العام الجديد 2027 المجاني عبر البريد. واستفد من تمديد Festive '
+                           'Throwback حتى 15 يناير لإنهاء تقدّم الحدث واقتناء العناصر العائدة. '
+                           'وألقِ نظرة على أزياء Peni Parker وIron Fist وPhoenix الجديدة قبل 29 '
+                           'يناير إذا أغرتك. وضع دائرة حول 8 يناير، حين ينضم Doctor Doom أخيراً '
+                           'إلى القائمة ويبدأ الموسم 12. ثم، بينما تنتظر الإمبراطور، تصفّح '
+                           '{cat:arcade|فئة الأركيد} و{articles|قسم المقالات} لدينا لمزيد من ألعاب '
+                           'أونلاين مجانية وأخبار الألعاب لبدء العام — أكثر من 120 لعبة على '
+                           'GoPlayNova، كلها مجانية في متصفحك، مع إضافة ألعاب جديدة طوال الوقت.'),
+                          ('h2', 'أسئلة شائعة حول تحديث Marvel Rivals في 31 ديسمبر'),
+                          ('p',
+                           'كيف أحصل على لقب العام الجديد 2027 المجاني في Marvel Rivals؟ ادخل '
+                           'المساحة الاجتماعية Times Square في اللعبة بين 1 يناير 2027 عند الساعة '
+                           '00:00 بتوقيت شرق الولايات المتحدة و3 يناير عند الساعة 00:00 بالتوقيت '
+                           'نفسه، وسيُسلّم اللقب عبر البريد داخل اللعبة. لا تحتاج إلى الفوز '
+                           'بمباريات أو إنفاق عملة.'),
+                          ('p',
+                           'متى ينتهي حدث Festive Throwback؟ بعد تمديد 31 ديسمبر 2026، تستمر أحداث '
+                           'Anniversary Festive Throwback العائدة وعناصر متجرها المحدودة المدة حتى '
+                           '15 يناير 2027 عند الساعة 02:00 بالتوقيت العالمي المنسق، متداخلة مع '
+                           'الأسبوع الأول من الموسم 12.'),
+                          ('p',
+                           'متى يصبح Doctor Doom قابلاً للعب في Marvel Rivals؟ في 8 يناير 2027، مع '
+                           'إطلاق الموسم 12 بعنوان The Emperor Returns، كما أُعلن في حفل The Game '
+                           'Awards في 10 ديسمبر 2026. ولم يكن دوره وقدراته قد كُشفا رسمياً حتى 31 '
+                           'ديسمبر.'),
+                          ('p',
+                           'هل غيّر تصحيح 31 ديسمبر توازن الأبطال؟ لا. يتضمن الإصدار 20261231، '
+                           'الصادر في 31 ديسمبر 2026 من دون توقف، إصلاحات أخطاء لـMister Fantastic '
+                           'وLoki وDevil Dinosaur وRocket Raccoon وDeadpool وThe Punisher، وفحصاً '
+                           'معاد بناؤه لذاكرة التظليل المؤقتة على الحاسوب الشخصي، واحتفال Times '
+                           'Square وتمديد الحدث — لكن من دون أي تعزيزات أو إضعافات.')],
+                 'excerpt': 'اختتمت Marvel Rivals عام 2026 بتحديث صدر في 31 ديسمبر: احتفال بإسقاط '
+                            'الكرة في Times Square، ولقب مجاني للعام الجديد 2027 يمكن المطالبة به '
+                            'حتى 3 يناير، وتمديد حدث Festive Throwback إلى 15 يناير، وإصلاحات لستة '
+                            'أبطال — ثم وصول Doctor Doom قابلاً للعب في 8 يناير 2027 مع الموسم 12.',
+                 'seo_desc': 'أصبح تصحيح Marvel Rivals رقم 20261231 متاحاً: طالب بلقب العام الجديد '
+                             '2027 المجاني في Times Square قبل 3 يناير، ويستمر Festive Throwback '
+                             'حتى 15 يناير، وأُصلحت مشكلات ستة أبطال، وينضم Doctor Doom إلى الموسم '
+                             '12 في 8 يناير 2027.',
+                 'seo_title': 'تحديث Marvel Rivals في 31 ديسمبر: لقب العام الجديد 2027 المجاني، '
+                              'وتمديد Festive Throwback، وDoctor Doom في 8 يناير | أخبار ألعاب '
+                              'أونلاين مجانية',
+                 'title': 'Marvel Rivals تستقبل عام 2027: لقب مجاني للعام الجديد حتى 3 يناير، '
+                          'وتمديد حدث العطلات، ووصول Doctor Doom في 8 يناير'},
+          'en': {'body': [('p',
+                           'Marvel Rivals ended 2026 the way a live-service superhero game should: '
+                           'with a party in Times Square, a free reward for everyone who shows up, '
+                           'and a villain waiting in the wings. NetEase shipped its final update '
+                           'of the year on 31 December 2026, version 20261231, across all '
+                           'platforms with no server downtime. The patch is not a balance '
+                           'earthquake and it does not add a new hero — that moment is saved for 8 '
+                           'January 2027, when Doctor Doom becomes playable with Season 12, The '
+                           'Emperor Returns. Instead, this update is a bridge: it celebrates the '
+                           'New Year inside the game, extends the holiday event by two weeks, '
+                           'fixes a pile of hero bugs, and gives every player a reason to log in '
+                           'during the first days of 2027. For fans of free online games and '
+                           'team-based hero shooters, it is a textbook example of how a '
+                           'free-to-play title keeps its community close between seasons.'),
+                          ('h2', 'Claim the free New Year 2027 title by 3 January'),
+                          ('p',
+                           'The most urgent item is also the simplest. The Times Square New Year '
+                           'Ball Drop ceremony returned inside Marvel Rivals from 31 December at '
+                           '20:00 Eastern Time to 1 January at 01:00 Eastern, mirroring the real '
+                           'New York countdown with fireworks and a grand countdown in the game '
+                           'social space. If you missed the ceremony itself — perhaps because you '
+                           'were celebrating with actual humans — NetEase left a generous '
+                           'consolation window: enter Times Square in the game between 1 January '
+                           '2027 at 00:00 Eastern and 3 January at 00:00 Eastern, and the New Year '
+                           '2027 title is sent to you through in-game mail. No matches to win, no '
+                           'currency to spend, no battle pass required. Just walk in, look at the '
+                           'lights, and collect a permanent souvenir of the night the game crossed '
+                           'into 2027.'),
+                          ('p',
+                           'Free cosmetics like this matter more than they look. In a game where '
+                           'most outfits cost real money, a title that proves you were there for a '
+                           'specific night becomes a small badge of belonging, the same way '
+                           'seasonal events work in the best free online games on browser and '
+                           'mobile. It also costs NetEase almost nothing while giving lapsed '
+                           'players a painless reason to reinstall, update, and see everything '
+                           'else that changed while they were away — which, this week, is quite a '
+                           'lot.'),
+                          ('h2', 'Festive Throwback extended to 15 January'),
+                          ('p',
+                           'The Anniversary Festive Throwback returning events and their '
+                           'limited-time store items, which began on 4 December 2026, were due to '
+                           'end with the holidays. The 31 December patch extends them to 15 '
+                           'January 2027 at 02:00 UTC. That extension is deliberate timing: it '
+                           'carries the holiday content through the first week of Season 12, so '
+                           'returning players who come back for Doctor Doom will still find event '
+                           'progress to chase and classic items to grab while they learn what the '
+                           'new season changes. It also means nobody has to choose between family '
+                           'holidays and finishing an event track — a small kindness that '
+                           'live-service games do not always remember.'),
+                          ('p',
+                           'The store refreshes on its own clock at the same time. From 1 January '
+                           '2027 at 02:00 UTC, new costumes arrive for Peni Parker in her Matsuri '
+                           'Mech outfit, Iron Fist with Paws of Iron, and Phoenix in her Black '
+                           'Queen look, with the featured items running until 29 January. So '
+                           'January in Marvel Rivals has three overlapping deadlines to remember: '
+                           'the free title by 3 January, the Festive Throwback until 15 January, '
+                           'and the new costume rotation until 29 January. Players who like '
+                           'planning their gaming calendar — the same instinct that makes daily '
+                           'challenges and streaks work in {game:monster-survivors|Monster '
+                           'Survivors} and other free online games — can treat the month as a '
+                           'gentle checklist rather than a rush.'),
+                          ('h2', 'Six heroes fixed, no balance changes'),
+                          ('p',
+                           'Under the party lights, the patch notes are mostly repairs, and some '
+                           'of them fix genuinely frustrating bugs. Mister Fantastic had two: '
+                           'projectiles reflected back with Reflexive Rubber could occasionally '
+                           'fail to register damage, and under high-latency conditions, being '
+                           'defeated or interrupted during the leap or slam phase of his Ultimate '
+                           'could leave him permanently slowed after respawning. One bug stole '
+                           'your damage, the other stole your legs; both are fixed. Loki had a '
+                           'costume-specific problem, where the Envious Emerald outfit and its '
+                           'chromas could shift his hitbox positioning — the kind of bug that '
+                           'makes every death feel like a conspiracy. Devil Dinosaur could have '
+                           'the area damage of his ultimate stomp cancelled by chaining movement '
+                           'right after landing, and Rocket Raccoon Repair Mode spheres could veer '
+                           'off their aimed trajectory when fired at nearby allies.'),
+                          ('p',
+                           'Deadpool, naturally, gets the funniest entries. In the Path to '
+                           'Doomsday mode, defeating a Sentinel and snapping a photo as Deadpool '
+                           'right as a cutscene triggered could lock the camera in place, and his '
+                           'Gumbo Chimichangas team-up ability with Gambit could skip its own '
+                           'cooldown if activated just before landing. The Punisher had a Blood '
+                           'Hunt bug where firing early during heavy network fluctuations could '
+                           'disable offensive attributes from equipped gear. On PC, NetEase also '
+                           'rebuilt the startup shader cache detection and recovery system for '
+                           'newer NVIDIA drivers and Windows 11 cache paths, targeting the loop '
+                           'where some players had to pre-compile shaders on every single launch '
+                           'after a driver update. There are no buffs and no nerfs in this patch: '
+                           'the heroes who were strong yesterday are strong today, which is '
+                           'exactly what players want in a holiday week.'),
+                          ('h3', 'Why a bug-fix patch before a new season matters'),
+                          ('p',
+                           'It is tempting to call a patch with no balance changes and no new hero '
+                           'a quiet week, but competitive players know better. Hitboxes that match '
+                           'what you see, healing that flies where you aim, and ultimates that do '
+                           'not punish you after respawn are the invisible foundation of fair '
+                           'matches. Clearing that list before Doctor Doom arrives means the '
+                           'Season 12 meta conversation can be about Doom himself, not about old '
+                           'bugs resurfacing in his launch week. It is the same discipline behind '
+                           'every good free online game update, from a browser arena like '
+                           '{game:territory-io-arena|Territory.io Arena} to a full console '
+                           'shooter: fix the fundamentals, then add the fireworks.'),
+                          ('h2', 'Doctor Doom arrives 8 January with Season 12'),
+                          ('p',
+                           'The shadow over the whole patch is a green cloak. Doctor Doom becomes '
+                           'playable on 8 January 2027 with Season 12, The Emperor Returns, as '
+                           'announced at The Game Awards on 10 December 2026. The story setup is '
+                           'pure Doom: an impostor sits on the throne in Doomstadt while the real '
+                           'Doctor Doom has been piecing himself back together, and every old '
+                           'rival wants a piece of the chaos. Dracula, who arrived on 11 December '
+                           'in Season 11.5, remains the most recent addition until Doom lands, and '
+                           'the Path to Doomsday mode and its event rewards — including a free '
+                           'Nightcrawler costume available until 28 January — are clearly building '
+                           'the road to his arrival.'),
+                          ('p',
+                           'What NetEase has not revealed, as of 31 December, is just as '
+                           'important: Doom role, his abilities, his team-ups and his costumes are '
+                           'all still secret, and the exact Season 12 start time has not been '
+                           'posted. Previous seasons began around 09:00 UTC after maintenance, so '
+                           'players can reasonably expect a similar window on 8 January, but treat '
+                           'that as an estimate until the official patch notes land, usually a few '
+                           'days before launch. The honest advice is simple: do not believe any '
+                           'leaked kit you see this week, finish your Festive Throwback progress, '
+                           'claim your free title, and let the emperor make his own entrance.'),
+                          ('h2', 'What this means for free-to-play games in 2027'),
+                          ('p',
+                           'Marvel Rivals closing the year this way says something about where '
+                           'free-to-play competition is heading. The winners are no longer just '
+                           'the games with the biggest launches; they are the games with the best '
+                           'calendar — a reason to return every week, a free reward that respects '
+                           'your time, an event extension when real life gets busy, and a marquee '
+                           'hero saved for the moment the holiday fog clears. Browser and HTML5 '
+                           'portals live by the same logic at a smaller scale: daily challenges, '
+                           'streak gifts, seasonal events and fresh content keep free online games '
+                           'feeling alive without downloads or accounts. Whether you spend January '
+                           'claiming titles in Times Square or clearing one more wave in '
+                           '{game:snake-arena|Snake Arena}, the principle is identical — the game '
+                           'that respects your time earns your next session.'),
+                          ('p',
+                           'So here is your Marvel Rivals checklist for the first days of 2027. '
+                           'Enter Times Square before 3 January Eastern to claim the free New Year '
+                           '2027 title by mail. Use the Festive Throwback extension until 15 '
+                           'January to finish event progress and grab returning items. Peek at the '
+                           'new Peni Parker, Iron Fist and Phoenix costumes before 29 January if '
+                           'they tempt you. And circle 8 January, when Doctor Doom finally joins '
+                           'the roster and Season 12 begins. Then, while you wait for the emperor, '
+                           'browse the {cat:arcade|arcade category} and our {articles|articles '
+                           'section} for more free online games and gaming news to start the year '
+                           '— more than 120 games on GoPlayNova, all free in your browser, with '
+                           'new ones added all the time.'),
+                          ('h2',
+                           'Frequently asked questions about the Marvel Rivals December 31 update'),
+                          ('p',
+                           'How do I get the free New Year 2027 title in Marvel Rivals? Enter the '
+                           'Times Square social space in the game between 1 January 2027 at 00:00 '
+                           'Eastern and 3 January at 00:00 Eastern, and the title is delivered '
+                           'through in-game mail. You do not need to win matches or spend '
+                           'currency.'),
+                          ('p',
+                           'When does the Festive Throwback event end? After the 31 December 2026 '
+                           'extension, the Anniversary Festive Throwback returning events and '
+                           'limited-time store items run until 15 January 2027 at 02:00 UTC, '
+                           'overlapping the first week of Season 12.'),
+                          ('p',
+                           'When does Doctor Doom become playable in Marvel Rivals? On 8 January '
+                           '2027, with the launch of Season 12, The Emperor Returns, as announced '
+                           'at The Game Awards on 10 December 2026. His role and abilities had not '
+                           'been officially revealed as of 31 December.'),
+                          ('p',
+                           'Did the December 31 patch change hero balance? No. Version 20261231, '
+                           'released 31 December 2026 with no downtime, contains bug fixes for '
+                           'Mister Fantastic, Loki, Devil Dinosaur, Rocket Raccoon, Deadpool and '
+                           'The Punisher, a rebuilt PC shader cache check, the Times Square '
+                           'celebration and the event extension — but no buffs or nerfs.')],
+                 'excerpt': 'Marvel Rivals closed 2026 with a 31 December update: a Times Square '
+                            'Ball Drop celebration, a free New Year 2027 title to claim by 3 '
+                            'January, the Festive Throwback event extended to 15 January, fixes '
+                            'for six heroes — and Doctor Doom playable on 8 January 2027 with '
+                            'Season 12.',
+                 'seo_desc': 'Marvel Rivals patch 20261231 is live: claim the free New Year 2027 '
+                             'title in Times Square by 3 January, Festive Throwback runs to 15 '
+                             'January, six heroes fixed, and Doctor Doom joins Season 12 on 8 '
+                             'January 2027.',
+                 'seo_title': 'Marvel Rivals December 31 Update: Free New Year 2027 Title, Festive '
+                              'Throwback Extended, Doctor Doom 8 January | Free Online Games News',
+                 'title': 'Marvel Rivals Rings In 2027: Free New Year Title Until 3 January, '
+                          'Holiday Event Extended, Doctor Doom Arrives 8 January'},
+          'es': {'body': [('p',
+                           'Marvel Rivals terminó 2026 como debe hacerlo un juego de superhéroes '
+                           'de servicio en vivo: con una fiesta en Times Square, una recompensa '
+                           'gratuita para todos los que se presenten y un villano esperando entre '
+                           'bastidores. NetEase lanzó su última actualización del año el 31 de '
+                           'diciembre de 2026, la versión 20261231, en todas las plataformas y sin '
+                           'tiempo de inactividad de los servidores. El parche no es un terremoto '
+                           'de equilibrio ni añade un héroe nuevo: ese momento está reservado para '
+                           'el 8 de enero de 2027, cuando Doctor Doom se vuelva jugable con la '
+                           'Temporada 12, The Emperor Returns. En cambio, esta actualización es un '
+                           'puente: celebra el Año Nuevo dentro del juego, amplía el evento '
+                           'festivo dos semanas, corrige un montón de errores de héroes y da a '
+                           'cada jugador un motivo para conectarse durante los primeros días de '
+                           '2027. Para los aficionados a los juegos gratis online y a los shooters '
+                           'de héroes por equipos, es un ejemplo de manual de cómo un título '
+                           'free-to-play mantiene cerca a su comunidad entre temporadas.'),
+                          ('h2',
+                           'Reclama el título gratuito de Año Nuevo 2027 antes del 3 de enero'),
+                          ('p',
+                           'Lo más urgente es también lo más sencillo. La ceremonia de la caída de '
+                           'la bola de Año Nuevo en Times Square volvió dentro de Marvel Rivals '
+                           'desde el 31 de diciembre a las 20:00, hora del Este, hasta el 1 de '
+                           'enero a la 01:00, hora del Este, imitando la cuenta atrás real de '
+                           'Nueva York con fuegos artificiales y una gran cuenta atrás en el '
+                           'espacio social del juego. Si te perdiste la ceremonia en sí —quizá '
+                           'porque estabas celebrando con humanos de verdad—, NetEase dejó una '
+                           'generosa ventana de consolación: entra en Times Square dentro del '
+                           'juego entre el 1 de enero de 2027 a las 00:00, hora del Este, y el 3 '
+                           'de enero a las 00:00, hora del Este, y el título de Año Nuevo 2027 te '
+                           'llegará por el correo interno del juego. Sin partidas que ganar, sin '
+                           'moneda que gastar, sin pase de batalla necesario. Solo entra, mira las '
+                           'luces y recoge un recuerdo permanente de la noche en que el juego '
+                           'cruzó a 2027.'),
+                          ('p',
+                           'Los cosméticos gratuitos como este importan más de lo que parece. En '
+                           'un juego donde la mayoría de los trajes cuestan dinero real, un título '
+                           'que demuestra que estuviste allí una noche concreta se convierte en '
+                           'una pequeña insignia de pertenencia, igual que funcionan los eventos '
+                           'de temporada en los mejores juegos gratis online de navegador y móvil. '
+                           'Además, a NetEase casi no le cuesta nada, mientras da a los jugadores '
+                           'que se habían alejado un motivo indoloro para reinstalar, actualizar y '
+                           'ver todo lo demás que cambió mientras no estaban, que esta semana es '
+                           'bastante.'),
+                          ('h2', 'Festive Throwback ampliado hasta el 15 de enero'),
+                          ('p',
+                           'Los eventos recurrentes del Anniversary Festive Throwback y sus '
+                           'artículos de tienda por tiempo limitado, que comenzaron el 4 de '
+                           'diciembre de 2026, debían terminar con las fiestas. El parche del 31 '
+                           'de diciembre los amplía hasta el 15 de enero de 2027 a las 02:00 UTC. '
+                           'Esa ampliación tiene un momento deliberado: lleva el contenido festivo '
+                           'hasta la primera semana de la Temporada 12, de modo que los jugadores '
+                           'que regresen por Doctor Doom todavía encontrarán progreso de evento '
+                           'que perseguir y artículos clásicos que conseguir mientras aprenden qué '
+                           'cambia la nueva temporada. También significa que nadie tiene que '
+                           'elegir entre las fiestas en familia y terminar una ruta de evento, una '
+                           'pequeña amabilidad que los juegos de servicio en vivo no siempre '
+                           'recuerdan.'),
+                          ('p',
+                           'La tienda se renueva con su propio reloj al mismo tiempo. Desde el 1 '
+                           'de enero de 2027 a las 02:00 UTC llegan nuevos trajes para Peni Parker '
+                           'con su atuendo Matsuri Mech, Iron Fist con Paws of Iron y Phoenix con '
+                           'su aspecto Black Queen, y los artículos destacados estarán disponibles '
+                           'hasta el 29 de enero. Así, enero en Marvel Rivals tiene tres fechas '
+                           'límite superpuestas que recordar: el título gratuito antes del 3 de '
+                           'enero, el Festive Throwback hasta el 15 de enero y la nueva rotación '
+                           'de trajes hasta el 29 de enero. Los jugadores a los que les gusta '
+                           'planificar su calendario de juego —el mismo instinto que hace '
+                           'funcionar los desafíos diarios y las rachas en '
+                           '{game:monster-survivors|Monster Survivors} y otros juegos gratis '
+                           'online— pueden tratar el mes como una lista tranquila en lugar de una '
+                           'carrera.'),
+                          ('h2', 'Seis héroes corregidos, sin cambios de equilibrio'),
+                          ('p',
+                           'Bajo las luces de la fiesta, las notas del parche son sobre todo '
+                           'reparaciones, y algunas corrigen errores realmente frustrantes. Mister '
+                           'Fantastic tenía dos: los proyectiles reflejados con Reflexive Rubber '
+                           'podían, en ocasiones, no registrar daño, y en condiciones de latencia '
+                           'alta, ser derrotado o interrumpido durante la fase de salto o golpe de '
+                           'su Ultimate podía dejarlo ralentizado de forma permanente tras '
+                           'reaparecer. Un error te robaba el daño, el otro te robaba las piernas; '
+                           'ambos están corregidos. Loki tenía un problema específico de un traje, '
+                           'donde el atuendo Envious Emerald y sus cromas podían desplazar la '
+                           'posición de su hitbox, el tipo de error que hace que cada muerte '
+                           'parezca una conspiración. Devil Dinosaur podía ver cancelado el daño '
+                           'de área de su pisotón ultimate al encadenar movimiento justo después '
+                           'de aterrizar, y las esferas del Repair Mode de Rocket Raccoon podían '
+                           'desviarse de su trayectoria apuntada al dispararlas a aliados '
+                           'cercanos.'),
+                          ('p',
+                           'Deadpool, naturalmente, se lleva las entradas más divertidas. En el '
+                           'modo Path to Doomsday, derrotar a un Sentinel y hacerse una foto como '
+                           'Deadpool justo cuando se activaba una escena podía bloquear la cámara '
+                           'en su sitio, y su habilidad de equipo Gumbo Chimichangas con Gambit '
+                           'podía saltarse su propio tiempo de reutilización si se activaba justo '
+                           'antes de aterrizar. The Punisher tenía un error en Blood Hunt donde '
+                           'disparar pronto durante fuertes fluctuaciones de red podía desactivar '
+                           'los atributos ofensivos del equipo equipado. En PC, NetEase también '
+                           'reconstruyó el sistema de detección y recuperación de la caché de '
+                           'shaders de arranque para controladores NVIDIA más nuevos y rutas de '
+                           'caché de Windows 11, atacando el bucle en el que algunos jugadores '
+                           'tenían que precompilar shaders en cada inicio tras una actualización '
+                           'del controlador. No hay mejoras ni nerfeos en este parche: los héroes '
+                           'que eran fuertes ayer son fuertes hoy, que es exactamente lo que los '
+                           'jugadores quieren en una semana festiva.'),
+                          ('h3',
+                           'Por qué importa un parche de correcciones antes de una nueva '
+                           'temporada'),
+                          ('p',
+                           'Es tentador llamar semana tranquila a un parche sin cambios de '
+                           'equilibrio y sin héroe nuevo, pero los jugadores competitivos saben '
+                           'que no es así. Hitboxes que coinciden con lo que ves, curación que '
+                           'vuela adonde apuntas y ultimates que no te castigan tras reaparecer '
+                           'son la base invisible de las partidas justas. Limpiar esa lista antes '
+                           'de que llegue Doctor Doom significa que la conversación sobre el meta '
+                           'de la Temporada 12 puede tratar de Doom en sí, no de errores antiguos '
+                           'que reaparecen en su semana de lanzamiento. Es la misma disciplina que '
+                           'hay detrás de cada buena actualización de juegos gratis online, desde '
+                           'una arena de navegador como {game:territory-io-arena|Territory.io '
+                           'Arena} hasta un shooter completo de consola: arregla los fundamentos y '
+                           'luego añade los fuegos artificiales.'),
+                          ('h2', 'Doctor Doom llega el 8 de enero con la Temporada 12'),
+                          ('p',
+                           'La sombra sobre todo el parche es una capa verde. Doctor Doom se '
+                           'vuelve jugable el 8 de enero de 2027 con la Temporada 12, The Emperor '
+                           'Returns, como se anunció en The Game Awards el 10 de diciembre de '
+                           '2026. El planteamiento de la historia es puro Doom: un impostor se '
+                           'sienta en el trono en Doomstadt mientras el verdadero Doctor Doom se '
+                           'ha estado recomponiendo, y cada viejo rival quiere un trozo del caos. '
+                           'Dracula, que llegó el 11 de diciembre en la Temporada 11.5, sigue '
+                           'siendo la incorporación más reciente hasta que aterrice Doom, y el '
+                           'modo Path to Doomsday y sus recompensas de evento —incluido un traje '
+                           'gratuito de Nightcrawler disponible hasta el 28 de enero— están '
+                           'construyendo claramente el camino hacia su llegada.'),
+                          ('p',
+                           'Lo que NetEase no ha revelado, a fecha de 31 de diciembre, es igual de '
+                           'importante: el rol de Doom, sus habilidades, sus equipos y sus trajes '
+                           'siguen siendo secretos, y la hora exacta de inicio de la Temporada 12 '
+                           'no se ha publicado. Las temporadas anteriores comenzaron alrededor de '
+                           'las 09:00 UTC tras el mantenimiento, así que los jugadores pueden '
+                           'esperar razonablemente una ventana similar el 8 de enero, pero tómalo '
+                           'como una estimación hasta que lleguen las notas oficiales del parche, '
+                           'normalmente unos días antes del lanzamiento. El consejo honesto es '
+                           'sencillo: no creas ningún kit filtrado que veas esta semana, termina '
+                           'tu progreso del Festive Throwback, reclama tu título gratuito y deja '
+                           'que el emperador haga su propia entrada.'),
+                          ('h2', 'Qué significa esto para los juegos free-to-play en 2027'),
+                          ('p',
+                           'Que Marvel Rivals cierre el año así dice algo sobre hacia dónde va la '
+                           'competencia free-to-play. Los ganadores ya no son solo los juegos con '
+                           'los lanzamientos más grandes; son los juegos con el mejor calendario: '
+                           'un motivo para volver cada semana, una recompensa gratuita que respeta '
+                           'tu tiempo, una ampliación de evento cuando la vida real se complica y '
+                           'un héroe estrella guardado para el momento en que se despeja la niebla '
+                           'festiva. Los portales de navegador y HTML5 viven de la misma lógica a '
+                           'menor escala: desafíos diarios, regalos por racha, eventos de '
+                           'temporada y contenido fresco mantienen vivos los juegos gratis online '
+                           'sin descargas ni cuentas. Tanto si pasas enero reclamando títulos en '
+                           'Times Square como superando una oleada más en {game:snake-arena|Snake '
+                           'Arena}, el principio es idéntico: el juego que respeta tu tiempo se '
+                           'gana tu próxima sesión.'),
+                          ('p',
+                           'Así que aquí está tu lista de Marvel Rivals para los primeros días de '
+                           '2027. Entra en Times Square antes del 3 de enero, hora del Este, para '
+                           'reclamar por correo el título gratuito de Año Nuevo 2027. Aprovecha la '
+                           'ampliación del Festive Throwback hasta el 15 de enero para terminar el '
+                           'progreso del evento y conseguir los artículos que regresan. Echa un '
+                           'vistazo a los nuevos trajes de Peni Parker, Iron Fist y Phoenix antes '
+                           'del 29 de enero si te tientan. Y marca el 8 de enero, cuando Doctor '
+                           'Doom por fin se una a la plantilla y comience la Temporada 12. '
+                           'Después, mientras esperas al emperador, explora la '
+                           '{cat:arcade|categoría de arcade} y nuestra {articles|sección de '
+                           'artículos} para encontrar más juegos gratis online y noticias de '
+                           'videojuegos para empezar el año: más de 120 juegos en GoPlayNova, '
+                           'todos gratuitos en tu navegador, con novedades añadidas todo el '
+                           'tiempo.'),
+                          ('h2',
+                           'Preguntas frecuentes sobre la actualización de Marvel Rivals del 31 de '
+                           'diciembre'),
+                          ('p',
+                           '¿Cómo consigo el título gratuito de Año Nuevo 2027 en Marvel Rivals? '
+                           'Entra en el espacio social de Times Square dentro del juego entre el 1 '
+                           'de enero de 2027 a las 00:00, hora del Este, y el 3 de enero a las '
+                           '00:00, hora del Este, y el título se entrega por el correo interno del '
+                           'juego. No necesitas ganar partidas ni gastar moneda.'),
+                          ('p',
+                           '¿Cuándo termina el evento Festive Throwback? Tras la ampliación del 31 '
+                           'de diciembre de 2026, los eventos recurrentes del Anniversary Festive '
+                           'Throwback y los artículos de tienda por tiempo limitado estarán '
+                           'disponibles hasta el 15 de enero de 2027 a las 02:00 UTC, '
+                           'superponiéndose a la primera semana de la Temporada 12.'),
+                          ('p',
+                           '¿Cuándo se vuelve jugable Doctor Doom en Marvel Rivals? El 8 de enero '
+                           'de 2027, con el lanzamiento de la Temporada 12, The Emperor Returns, '
+                           'como se anunció en The Game Awards el 10 de diciembre de 2026. Su rol '
+                           'y sus habilidades no se habían revelado oficialmente a fecha de 31 de '
+                           'diciembre.'),
+                          ('p',
+                           '¿Cambió el parche del 31 de diciembre el equilibrio de los héroes? No. '
+                           'La versión 20261231, lanzada el 31 de diciembre de 2026 sin tiempo de '
+                           'inactividad, contiene correcciones de errores para Mister Fantastic, '
+                           'Loki, Devil Dinosaur, Rocket Raccoon, Deadpool y The Punisher, una '
+                           'comprobación reconstruida de la caché de shaders en PC, la celebración '
+                           'de Times Square y la ampliación del evento, pero ninguna mejora ni '
+                           'nerfeo.')],
+                 'excerpt': 'Marvel Rivals cerró 2026 con una actualización el 31 de diciembre: '
+                            'una celebración de la caída de la bola en Times Square, un título '
+                            'gratuito de Año Nuevo 2027 para reclamar antes del 3 de enero, el '
+                            'evento Festive Throwback ampliado hasta el 15 de enero, correcciones '
+                            'para seis héroes… y Doctor Doom jugable el 8 de enero de 2027 con la '
+                            'Temporada 12.',
+                 'seo_desc': 'El parche 20261231 de Marvel Rivals ya está disponible: reclama el '
+                             'título gratuito de Año Nuevo 2027 en Times Square antes del 3 de '
+                             'enero, Festive Throwback dura hasta el 15 de enero, seis héroes '
+                             'corregidos y Doctor Doom se une a la Temporada 12 el 8 de enero de '
+                             '2027.',
+                 'seo_title': 'Actualización de Marvel Rivals del 31 de diciembre: título gratuito '
+                              'de Año Nuevo 2027, Festive Throwback ampliado y Doctor Doom el 8 de '
+                              'enero | Noticias de juegos gratis online',
+                 'title': 'Marvel Rivals recibe 2027: título gratuito de Año Nuevo hasta el 3 de '
+                          'enero, evento festivo ampliado y Doctor Doom llega el 8 de enero'},
+          'fr': {'body': [('p',
+                           'Marvel Rivals a terminé 2026 comme un jeu de super-héros en service '
+                           'continu le devrait : avec une fête à Times Square, une récompense '
+                           'gratuite pour tous ceux qui se présentent, et un méchant qui attend '
+                           'dans les coulisses. NetEase a déployé sa dernière mise à jour de '
+                           'l’année le 31 décembre 2026, la version 20261231, sur toutes les '
+                           'plateformes et sans interruption des serveurs. Ce patch n’est pas un '
+                           'séisme d’équilibrage et il n’ajoute pas de nouveau héros — ce moment '
+                           'est réservé au 8 janvier 2027, lorsque Doctor Doom deviendra jouable '
+                           'avec la Saison 12, The Emperor Returns. Cette mise à jour sert plutôt '
+                           'de pont : elle célèbre le Nouvel An dans le jeu, prolonge l’événement '
+                           'des fêtes de deux semaines, corrige une pile de bugs de héros et donne '
+                           'à chaque joueur une raison de se connecter pendant les premiers jours '
+                           'de 2027. Pour les amateurs de jeux en ligne gratuits et de jeux de tir '
+                           'héroïques en équipe, c’est un exemple parfait de la façon dont un '
+                           'titre free-to-play garde sa communauté proche entre deux saisons.'),
+                          ('h2', 'Récupérez le titre gratuit Nouvel An 2027 avant le 3 janvier'),
+                          ('p',
+                           'L’élément le plus urgent est aussi le plus simple. La cérémonie du New '
+                           'Year Ball Drop de Times Square est revenue dans Marvel Rivals du 31 '
+                           'décembre à 20 h, heure de l’Est, au 1er janvier à 1 h, heure de l’Est, '
+                           'reproduisant le vrai compte à rebours new-yorkais avec des feux '
+                           'd’artifice et un grand décompte dans l’espace social du jeu. Si vous '
+                           'avez manqué la cérémonie elle-même — peut-être parce que vous faisiez '
+                           'la fête avec de vrais humains — NetEase a laissé une généreuse fenêtre '
+                           'de consolation : entrez dans Times Square dans le jeu entre le 1er '
+                           'janvier 2027 à 0 h, heure de l’Est, et le 3 janvier à 0 h, heure de '
+                           'l’Est, et le titre Nouvel An 2027 vous sera envoyé par le courrier en '
+                           'jeu. Aucun match à gagner, aucune monnaie à dépenser, aucun passe de '
+                           'combat requis. Entrez simplement, regardez les lumières et récupérez '
+                           'un souvenir permanent de la nuit où le jeu est passé en 2027.'),
+                          ('p',
+                           'Les cosmétiques gratuits de ce genre comptent plus qu’il n’y paraît. '
+                           'Dans un jeu où la plupart des tenues coûtent de l’argent réel, un '
+                           'titre qui prouve que vous étiez là un soir précis devient un petit '
+                           'insigne d’appartenance, exactement comme fonctionnent les événements '
+                           'saisonniers dans les meilleurs jeux en ligne gratuits sur navigateur '
+                           'et sur mobile. Cela ne coûte aussi presque rien à NetEase, tout en '
+                           'donnant aux joueurs partis depuis longtemps une raison sans douleur de '
+                           'réinstaller le jeu, de le mettre à jour et de voir tout ce qui a '
+                           'changé pendant leur absence — et cette semaine, il y a pas mal de '
+                           'choses.'),
+                          ('h2', 'Festive Throwback prolongé jusqu’au 15 janvier'),
+                          ('p',
+                           'Les événements de retour Anniversary Festive Throwback et leurs objets '
+                           'de boutique en édition limitée, qui avaient commencé le 4 décembre '
+                           '2026, devaient se terminer avec les fêtes. Le patch du 31 décembre les '
+                           'prolonge jusqu’au 15 janvier 2027 à 2 h UTC. Ce prolongement est un '
+                           'choix de calendrier délibéré : il fait durer le contenu des fêtes '
+                           'pendant la première semaine de la Saison 12, de sorte que les joueurs '
+                           'qui reviennent pour Doctor Doom trouveront encore une progression '
+                           'd’événement à poursuivre et des objets classiques à récupérer pendant '
+                           'qu’ils découvrent ce que la nouvelle saison change. Cela signifie '
+                           'aussi que personne n’a à choisir entre les fêtes en famille et la fin '
+                           'd’une piste d’événement — une petite gentillesse que les jeux en '
+                           'service continu n’oublient que trop souvent.'),
+                          ('p',
+                           'La boutique se renouvelle en même temps, selon son propre rythme. À '
+                           'partir du 1er janvier 2027 à 2 h UTC, de nouveaux costumes arrivent '
+                           'pour Peni Parker avec sa tenue Matsuri Mech, Iron Fist avec Paws of '
+                           'Iron et Phoenix dans son look Black Queen, les objets à l’honneur '
+                           'restant disponibles jusqu’au 29 janvier. Le mois de janvier dans '
+                           'Marvel Rivals compte donc trois échéances qui se chevauchent : le '
+                           'titre gratuit avant le 3 janvier, Festive Throwback jusqu’au 15 '
+                           'janvier et la nouvelle rotation de costumes jusqu’au 29 janvier. Les '
+                           'joueurs qui aiment planifier leur calendrier de jeu — le même instinct '
+                           'qui fait fonctionner les défis quotidiens et les séries dans '
+                           '{game:monster-survivors|Monster Survivors} et d’autres jeux en ligne '
+                           'gratuits — peuvent considérer le mois comme une douce liste de tâches '
+                           'plutôt que comme une course.'),
+                          ('h2', 'Six héros corrigés, aucun changement d’équilibrage'),
+                          ('p',
+                           'Sous les lumières de la fête, les notes de patch sont surtout des '
+                           'réparations, et certaines corrigent des bugs vraiment frustrants. '
+                           'Mister Fantastic en avait deux : les projectiles renvoyés avec '
+                           'Reflexive Rubber pouvaient parfois ne pas infliger de dégâts, et en '
+                           'cas de latence élevée, être vaincu ou interrompu pendant la phase de '
+                           'bond ou d’écrasement de son Ultime pouvait le laisser ralenti de façon '
+                           'permanente après sa réapparition. Un bug volait vos dégâts, l’autre '
+                           'vous volait vos jambes ; les deux sont corrigés. Loki avait un '
+                           'problème lié à un costume, où la tenue Envious Emerald et ses chromas '
+                           'pouvaient déplacer sa hitbox — le genre de bug qui donne à chaque mort '
+                           'des airs de complot. Devil Dinosaur pouvait voir les dégâts de zone de '
+                           'son piétinement ultime annulés en enchaînant un mouvement juste après '
+                           'l’atterrissage, et les sphères Repair Mode de Rocket Raccoon pouvaient '
+                           'dévier de leur trajectoire visée lorsqu’elles étaient tirées vers des '
+                           'alliés proches.'),
+                          ('p',
+                           'Deadpool, naturellement, hérite des entrées les plus drôles. Dans le '
+                           'mode Path to Doomsday, vaincre une Sentinel et prendre une photo en '
+                           'tant que Deadpool au moment précis où une cinématique se déclenchait '
+                           'pouvait bloquer la caméra, et sa capacité d’équipe Gumbo Chimichangas '
+                           'avec Gambit pouvait sauter son propre temps de recharge si elle était '
+                           'activée juste avant l’atterrissage. The Punisher avait un bug dans '
+                           'Blood Hunt où tirer tôt pendant de fortes fluctuations de réseau '
+                           'pouvait désactiver les attributs offensifs de l’équipement porté. Sur '
+                           'PC, NetEase a aussi reconstruit le système de détection et de '
+                           'récupération du cache de shaders au démarrage pour les pilotes NVIDIA '
+                           'récents et les chemins de cache de Windows 11, en ciblant la boucle où '
+                           'certains joueurs devaient précompiler les shaders à chaque lancement '
+                           'après une mise à jour de pilote. Il n’y a ni buffs ni nerfs dans ce '
+                           'patch : les héros qui étaient forts hier le sont encore aujourd’hui, '
+                           'ce qui est exactement ce que les joueurs veulent pendant une semaine '
+                           'de fêtes.'),
+                          ('h3',
+                           'Pourquoi un patch de correctifs avant une nouvelle saison compte'),
+                          ('p',
+                           'On serait tenté de qualifier de semaine calme un patch sans changement '
+                           'd’équilibrage et sans nouveau héros, mais les joueurs compétitifs '
+                           'savent que ce n’est pas le cas. Des hitboxes qui correspondent à ce '
+                           'que vous voyez, des soins qui volent là où vous visez et des Ultimes '
+                           'qui ne vous punissent pas après la réapparition sont les fondations '
+                           'invisibles de matchs équitables. Nettoyer cette liste avant l’arrivée '
+                           'de Doctor Doom signifie que la conversation sur la méta de la Saison '
+                           '12 pourra porter sur Doom lui-même, et non sur de vieux bugs qui '
+                           'ressurgissent pendant sa semaine de lancement. C’est la même '
+                           'discipline qui se cache derrière chaque bonne mise à jour de jeu en '
+                           'ligne gratuit, d’une arène sur navigateur comme '
+                           '{game:territory-io-arena|Territory.io Arena} à un jeu de tir complet '
+                           'sur console : corriger les fondamentaux, puis ajouter les feux '
+                           'd’artifice.'),
+                          ('h2', 'Doctor Doom arrive le 8 janvier avec la Saison 12'),
+                          ('p',
+                           'L’ombre qui plane sur tout le patch est une cape verte. Doctor Doom '
+                           'deviendra jouable le 8 janvier 2027 avec la Saison 12, The Emperor '
+                           'Returns, comme annoncé lors des The Game Awards le 10 décembre 2026. '
+                           'Le contexte narratif est du Doom pur : un imposteur siège sur le trône '
+                           'à Doomstadt pendant que le vrai Doctor Doom se reconstruisait pièce '
+                           'par pièce, et chaque ancien rival veut sa part du chaos. Dracula, '
+                           'arrivé le 11 décembre dans la Saison 11.5, reste l’ajout le plus '
+                           'récent jusqu’à l’arrivée de Doom, et le mode Path to Doomsday ainsi '
+                           'que ses récompenses d’événement — dont un costume gratuit de '
+                           'Nightcrawler disponible jusqu’au 28 janvier — préparent clairement le '
+                           'terrain pour son arrivée.'),
+                          ('p',
+                           'Ce que NetEase n’a pas révélé, au 31 décembre, est tout aussi '
+                           'important : le rôle de Doom, ses capacités, ses synergies d’équipe et '
+                           'ses costumes sont encore secrets, et l’heure exacte de début de la '
+                           'Saison 12 n’a pas été publiée. Les saisons précédentes commençaient '
+                           'vers 9 h UTC après la maintenance, donc les joueurs peuvent '
+                           'raisonnablement s’attendre à une fenêtre similaire le 8 janvier, mais '
+                           'considérez cela comme une estimation jusqu’à la publication des notes '
+                           'de patch officielles, généralement quelques jours avant le lancement. '
+                           'Le conseil honnête est simple : ne croyez aucun kit divulgué que vous '
+                           'verrez cette semaine, terminez votre progression Festive Throwback, '
+                           'récupérez votre titre gratuit et laissez l’empereur faire sa propre '
+                           'entrée.'),
+                          ('h2', 'Ce que cela signifie pour les jeux free-to-play en 2027'),
+                          ('p',
+                           'La façon dont Marvel Rivals clôt l’année en dit long sur la direction '
+                           'que prend la concurrence free-to-play. Les gagnants ne sont plus '
+                           'seulement les jeux aux plus gros lancements ; ce sont les jeux au '
+                           'meilleur calendrier — une raison de revenir chaque semaine, une '
+                           'récompense gratuite qui respecte votre temps, un prolongement '
+                           'd’événement quand la vraie vie devient chargée, et un héros vedette '
+                           'réservé pour le moment où le brouillard des fêtes se dissipe. Les '
+                           'portails sur navigateur et en HTML5 vivent selon la même logique à '
+                           'plus petite échelle : défis quotidiens, cadeaux de série, événements '
+                           'saisonniers et contenu frais gardent les jeux en ligne gratuits '
+                           'vivants sans téléchargements ni comptes. Que vous passiez janvier à '
+                           'récupérer des titres à Times Square ou à survivre à une vague de plus '
+                           'dans {game:snake-arena|Snake Arena}, le principe est identique — le '
+                           'jeu qui respecte votre temps gagne votre prochaine session.'),
+                          ('p',
+                           'Voici donc votre liste Marvel Rivals pour les premiers jours de 2027. '
+                           'Entrez dans Times Square avant le 3 janvier, heure de l’Est, pour '
+                           'récupérer par courrier le titre gratuit Nouvel An 2027. Profitez du '
+                           'prolongement de Festive Throwback jusqu’au 15 janvier pour terminer la '
+                           'progression de l’événement et récupérer les objets de retour. Jetez un '
+                           'œil aux nouveaux costumes de Peni Parker, Iron Fist et Phoenix avant '
+                           'le 29 janvier s’ils vous tentent. Et entourez le 8 janvier, lorsque '
+                           'Doctor Doom rejoindra enfin la liste des héros et que la Saison 12 '
+                           'commencera. Ensuite, en attendant l’empereur, parcourez la '
+                           '{cat:arcade|catégorie arcade} et notre {articles|section articles} '
+                           'pour découvrir d’autres jeux en ligne gratuits et actualités de jeux '
+                           'pour bien commencer l’année — plus de 120 jeux sur GoPlayNova, tous '
+                           'gratuits dans votre navigateur, avec de nouveaux titres ajoutés en '
+                           'permanence.'),
+                          ('h2',
+                           'Questions fréquentes sur la mise à jour Marvel Rivals du 31 décembre'),
+                          ('p',
+                           'Comment obtenir le titre gratuit Nouvel An 2027 dans Marvel Rivals ? '
+                           'Entrez dans l’espace social Times Square dans le jeu entre le 1er '
+                           'janvier 2027 à 0 h, heure de l’Est, et le 3 janvier à 0 h, heure de '
+                           'l’Est, et le titre sera livré par le courrier en jeu. Vous n’avez pas '
+                           'besoin de gagner des matchs ni de dépenser de monnaie.'),
+                          ('p',
+                           'Quand se termine l’événement Festive Throwback ? Après le prolongement '
+                           'du 31 décembre 2026, les événements de retour Anniversary Festive '
+                           'Throwback et les objets de boutique en édition limitée restent '
+                           'disponibles jusqu’au 15 janvier 2027 à 2 h UTC, en chevauchant la '
+                           'première semaine de la Saison 12.'),
+                          ('p',
+                           'Quand Doctor Doom deviendra-t-il jouable dans Marvel Rivals ? Le 8 '
+                           'janvier 2027, avec le lancement de la Saison 12, The Emperor Returns, '
+                           'comme annoncé lors des The Game Awards le 10 décembre 2026. Son rôle '
+                           'et ses capacités n’avaient pas été officiellement révélés au 31 '
+                           'décembre.'),
+                          ('p',
+                           'Le patch du 31 décembre a-t-il modifié l’équilibrage des héros ? Non. '
+                           'La version 20261231, sortie le 31 décembre 2026 sans interruption, '
+                           'contient des correctifs pour Mister Fantastic, Loki, Devil Dinosaur, '
+                           'Rocket Raccoon, Deadpool et The Punisher, une vérification du cache de '
+                           'shaders PC reconstruite, la célébration de Times Square et le '
+                           'prolongement de l’événement — mais aucun buff ni nerf.')],
+                 'excerpt': 'Marvel Rivals a clos 2026 avec une mise à jour le 31 décembre : une '
+                            'célébration du Ball Drop à Times Square, un titre gratuit Nouvel An '
+                            '2027 à récupérer avant le 3 janvier, l’événement Festive Throwback '
+                            'prolongé jusqu’au 15 janvier, des correctifs pour six héros — et '
+                            'Doctor Doom jouable le 8 janvier 2027 avec la Saison 12.',
+                 'seo_desc': 'Le patch 20261231 de Marvel Rivals est en ligne : récupérez le titre '
+                             'gratuit Nouvel An 2027 à Times Square avant le 3 janvier, Festive '
+                             'Throwback se poursuit jusqu’au 15 janvier, six héros sont corrigés, '
+                             'et Doctor Doom rejoint la Saison 12 le 8 janvier 2027.',
+                 'seo_title': 'Mise à jour Marvel Rivals du 31 décembre : titre gratuit Nouvel An '
+                              '2027, Festive Throwback prolongé, Doctor Doom le 8 janvier | '
+                              'Actualités jeux en ligne gratuits',
+                 'title': 'Marvel Rivals fête 2027 : un titre gratuit du Nouvel An jusqu’au 3 '
+                          'janvier, l’événement des fêtes prolongé, Doctor Doom arrive le 8 '
+                          'janvier'},
+          'pt': {'body': [('p',
+                           'Marvel Rivals terminou 2026 da forma como um jogo de super-heróis em '
+                           'serviço contínuo deve terminar: com uma festa em Times Square, uma '
+                           'recompensa grátis para todos os que aparecerem e um vilão à espera nos '
+                           'bastidores. A NetEase lançou a sua última atualização do ano a 31 de '
+                           'dezembro de 2026, a versão 20261231, em todas as plataformas e sem '
+                           'tempo de inatividade dos servidores. O patch não é um terramoto de '
+                           'equilíbrio e não acrescenta um novo herói — esse momento está guardado '
+                           'para 8 de janeiro de 2027, quando Doctor Doom se torna jogável com a '
+                           'Season 12, The Emperor Returns. Em vez disso, esta atualização é uma '
+                           'ponte: celebra o Ano Novo dentro do jogo, prolonga o evento festivo '
+                           'por duas semanas, corrige um monte de erros dos heróis e dá a cada '
+                           'jogador um motivo para entrar nos primeiros dias de 2027. Para os fãs '
+                           'de jogos grátis online e de shooters de heróis em equipa, é um exemplo '
+                           'perfeito de como um título free-to-play mantém a sua comunidade por '
+                           'perto entre temporadas.'),
+                          ('h2', 'Reclama o título grátis de Ano Novo 2027 até 3 de janeiro'),
+                          ('p',
+                           'O item mais urgente é também o mais simples. A cerimónia da descida da '
+                           'bola de Ano Novo em Times Square regressou dentro de Marvel Rivals de '
+                           '31 de dezembro às 20:00, hora da Costa Leste, até 1 de janeiro à '
+                           '01:00, hora da Costa Leste, espelhando a contagem decrescente real de '
+                           'Nova Iorque com fogo de artifício e uma grande contagem decrescente no '
+                           'espaço social do jogo. Se perdeste a própria cerimónia — talvez porque '
+                           'estavas a celebrar com humanos a sério — a NetEase deixou uma generosa '
+                           'janela de consolação: entra em Times Square no jogo entre 1 de janeiro '
+                           'de 2027 às 00:00, hora da Costa Leste, e 3 de janeiro às 00:00, hora '
+                           'da Costa Leste, e o título de Ano Novo 2027 é-te enviado pelo correio '
+                           'do jogo. Sem partidas para ganhar, sem moeda para gastar, sem battle '
+                           'pass necessário. Basta entrar, olhar para as luzes e recolher uma '
+                           'recordação permanente da noite em que o jogo entrou em 2027.'),
+                          ('p',
+                           'Cosméticos grátis como este importam mais do que parecem. Num jogo em '
+                           'que a maioria dos fatos custa dinheiro real, um título que prova que '
+                           'estiveste lá numa noite específica torna-se um pequeno distintivo de '
+                           'pertença, da mesma forma que os eventos sazonais funcionam nos '
+                           'melhores jogos grátis online no navegador e no telemóvel. Também custa '
+                           'quase nada à NetEase, ao mesmo tempo que dá aos jogadores afastados um '
+                           'motivo indolor para reinstalar, atualizar e ver tudo o que mudou '
+                           'enquanto estiveram ausentes — o que, esta semana, é bastante.'),
+                          ('h2', 'Festive Throwback prolongado até 15 de janeiro'),
+                          ('p',
+                           'Os eventos de regresso do Anniversary Festive Throwback e os seus '
+                           'itens de loja por tempo limitado, que começaram a 4 de dezembro de '
+                           '2026, deviam terminar com as festas. O patch de 31 de dezembro '
+                           'prolonga-os até 15 de janeiro de 2027 às 02:00 UTC. Esse prolongamento '
+                           'tem um timing deliberado: transporta o conteúdo festivo pela primeira '
+                           'semana da Season 12, para que os jogadores que regressam por Doctor '
+                           'Doom ainda encontrem progresso de evento para perseguir e itens '
+                           'clássicos para agarrar enquanto aprendem o que a nova temporada muda. '
+                           'Também significa que ninguém tem de escolher entre as festas em '
+                           'família e terminar um percurso de evento — uma pequena gentileza de '
+                           'que os jogos em serviço contínuo nem sempre se lembram.'),
+                          ('p',
+                           'A loja renova-se no seu próprio relógio ao mesmo tempo. A partir de 1 '
+                           'de janeiro de 2027 às 02:00 UTC, chegam novos fatos para Peni Parker '
+                           'no seu fato Matsuri Mech, Iron Fist com Paws of Iron e Phoenix no seu '
+                           'visual Black Queen, com os itens em destaque disponíveis até 29 de '
+                           'janeiro. Assim, janeiro em Marvel Rivals tem três prazos sobrepostos '
+                           'para recordar: o título grátis até 3 de janeiro, o Festive Throwback '
+                           'até 15 de janeiro e a nova rotação de fatos até 29 de janeiro. Os '
+                           'jogadores que gostam de planear o seu calendário de jogo — o mesmo '
+                           'instinto que faz os desafios diários e as sequências funcionarem em '
+                           '{game:monster-survivors|Monster Survivors} e noutros jogos grátis '
+                           'online — podem tratar o mês como uma lista de verificação tranquila em '
+                           'vez de uma correria.'),
+                          ('h2', 'Seis heróis corrigidos, sem alterações de equilíbrio'),
+                          ('p',
+                           'Sob as luzes da festa, as notas do patch são sobretudo reparações, e '
+                           'algumas corrigem erros genuinamente frustrantes. Mister Fantastic '
+                           'tinha dois: os projéteis refletidos com Reflexive Rubber podiam '
+                           'ocasionalmente falhar no registo do dano e, em condições de latência '
+                           'elevada, ser derrotado ou interrompido durante a fase de salto ou de '
+                           'esmagamento do seu Ultimate podia deixá-lo permanentemente abrandado '
+                           'depois de renascer. Um erro roubava-te o dano, o outro roubava-te as '
+                           'pernas; ambos estão corrigidos. Loki tinha um problema específico de '
+                           'um fato, em que o fato Envious Emerald e os seus cromas podiam '
+                           'deslocar o posicionamento da sua hitbox — o tipo de erro que faz cada '
+                           'morte parecer uma conspiração. Devil Dinosaur podia ver o dano de área '
+                           'do seu pisão ultimate cancelado ao encadear movimento logo depois de '
+                           'aterrar, e as esferas Repair Mode de Rocket Raccoon podiam desviar-se '
+                           'da trajetória apontada quando disparadas contra aliados próximos.'),
+                          ('p',
+                           'Deadpool, naturalmente, fica com as entradas mais engraçadas. No modo '
+                           'Path to Doomsday, derrotar um Sentinel e tirar uma fotografia como '
+                           'Deadpool exatamente quando uma cutscene era acionada podia bloquear a '
+                           'câmara no sítio, e a sua habilidade de equipa Gumbo Chimichangas com '
+                           'Gambit podia saltar o seu próprio tempo de recarga se fosse ativada '
+                           'mesmo antes de aterrar. The Punisher tinha um erro em Blood Hunt em '
+                           'que disparar cedo durante fortes oscilações de rede podia desativar '
+                           'atributos ofensivos do equipamento equipado. No PC, a NetEase também '
+                           'reconstruiu o sistema de deteção e recuperação da cache de shaders no '
+                           'arranque para drivers NVIDIA mais recentes e caminhos de cache do '
+                           'Windows 11, visando o ciclo em que alguns jogadores tinham de '
+                           'pré-compilar shaders em cada arranque depois de uma atualização do '
+                           'driver. Não há buffs nem nerfs neste patch: os heróis que eram fortes '
+                           'ontem são fortes hoje, que é exatamente o que os jogadores querem numa '
+                           'semana de festas.'),
+                          ('h3',
+                           'Porque importa um patch de correção de erros antes de uma nova '
+                           'temporada'),
+                          ('p',
+                           'É tentador chamar semana tranquila a um patch sem alterações de '
+                           'equilíbrio e sem um novo herói, mas os jogadores competitivos sabem '
+                           'bem. Hitboxes que correspondem ao que vês, cura que voa para onde '
+                           'apontas e ultimates que não te punem depois de renascer são a fundação '
+                           'invisível de partidas justas. Limpar essa lista antes de Doctor Doom '
+                           'chegar significa que a conversa sobre o meta da Season 12 pode ser '
+                           'sobre o próprio Doom, e não sobre erros antigos a ressurgir na sua '
+                           'semana de lançamento. É a mesma disciplina por trás de cada boa '
+                           'atualização de jogos grátis online, desde uma arena no navegador como '
+                           '{game:territory-io-arena|Territory.io Arena} até um shooter completo '
+                           'de consola: corrigir os fundamentos, depois acrescentar o fogo de '
+                           'artifício.'),
+                          ('h2', 'Doctor Doom chega a 8 de janeiro com a Season 12'),
+                          ('p',
+                           'A sombra sobre todo o patch é uma capa verde. Doctor Doom torna-se '
+                           'jogável a 8 de janeiro de 2027 com a Season 12, The Emperor Returns, '
+                           'como anunciado nos The Game Awards a 10 de dezembro de 2026. A '
+                           'premissa da história é puro Doom: um impostor senta-se no trono em '
+                           'Doomstadt enquanto o verdadeiro Doctor Doom se tem estado a recompor, '
+                           'e cada velho rival quer um pedaço do caos. Dracula, que chegou a 11 de '
+                           'dezembro na Season 11.5, continua a ser a adição mais recente até Doom '
+                           'aterrar, e o modo Path to Doomsday e as suas recompensas de evento — '
+                           'incluindo um fato grátis de Nightcrawler disponível até 28 de janeiro '
+                           '— estão claramente a construir o caminho para a sua chegada.'),
+                          ('p',
+                           'O que a NetEase não revelou, até 31 de dezembro, é igualmente '
+                           'importante: o papel de Doom, as suas habilidades, as suas parcerias de '
+                           'equipa e os seus fatos continuam todos secretos, e a hora exata de '
+                           'início da Season 12 ainda não foi publicada. As temporadas anteriores '
+                           'começaram por volta das 09:00 UTC depois da manutenção, por isso os '
+                           'jogadores podem razoavelmente esperar uma janela semelhante a 8 de '
+                           'janeiro, mas trata isso como uma estimativa até as notas oficiais do '
+                           'patch chegarem, normalmente alguns dias antes do lançamento. O '
+                           'conselho honesto é simples: não acredites em nenhum kit vazado que '
+                           'vejas esta semana, termina o teu progresso no Festive Throwback, '
+                           'reclama o teu título grátis e deixa o imperador fazer a sua própria '
+                           'entrada.'),
+                          ('h2', 'O que isto significa para os jogos free-to-play em 2027'),
+                          ('p',
+                           'Marvel Rivals fechar o ano desta forma diz algo sobre para onde vai a '
+                           'concorrência free-to-play. Os vencedores já não são apenas os jogos '
+                           'com os maiores lançamentos; são os jogos com o melhor calendário — um '
+                           'motivo para regressar todas as semanas, uma recompensa grátis que '
+                           'respeita o teu tempo, um prolongamento de evento quando a vida real '
+                           'fica ocupada e um herói de cartaz guardado para o momento em que a '
+                           'névoa das festas se dissipa. Os portais de navegador e HTML5 vivem da '
+                           'mesma lógica numa escala menor: desafios diários, presentes de '
+                           'sequência, eventos sazonais e conteúdo fresco mantêm os jogos grátis '
+                           'online com sensação de vida, sem downloads nem contas. Quer passes '
+                           'janeiro a reclamar títulos em Times Square ou a limpar mais uma vaga '
+                           'em {game:snake-arena|Snake Arena}, o princípio é idêntico — o jogo que '
+                           'respeita o teu tempo ganha a tua próxima sessão.'),
+                          ('p',
+                           'Então aqui está a tua lista de verificação de Marvel Rivals para os '
+                           'primeiros dias de 2027. Entra em Times Square antes de 3 de janeiro, '
+                           'hora da Costa Leste, para reclamar o título grátis de Ano Novo 2027 '
+                           'por correio. Usa o prolongamento do Festive Throwback até 15 de '
+                           'janeiro para terminar o progresso do evento e agarrar itens de '
+                           'regresso. Espreita os novos fatos de Peni Parker, Iron Fist e Phoenix '
+                           'antes de 29 de janeiro, se te tentarem. E marca 8 de janeiro, quando '
+                           'Doctor Doom finalmente se junta ao elenco e a Season 12 começa. '
+                           'Depois, enquanto esperas pelo imperador, navega pela '
+                           '{cat:arcade|categoria arcade} e pela nossa {articles|secção de '
+                           'artigos} para mais jogos grátis online e notícias de videojogos para '
+                           'começar o ano — mais de 120 jogos no GoPlayNova, todos grátis no teu '
+                           'navegador, com novos a serem acrescentados o tempo todo.'),
+                          ('h2',
+                           'Perguntas frequentes sobre a atualização de 31 de dezembro de Marvel '
+                           'Rivals'),
+                          ('p',
+                           'Como obtenho o título grátis de Ano Novo 2027 em Marvel Rivals? Entra '
+                           'no espaço social de Times Square no jogo entre 1 de janeiro de 2027 às '
+                           '00:00, hora da Costa Leste, e 3 de janeiro às 00:00, hora da Costa '
+                           'Leste, e o título é entregue pelo correio do jogo. Não precisas de '
+                           'ganhar partidas nem de gastar moeda.'),
+                          ('p',
+                           'Quando termina o evento Festive Throwback? Depois do prolongamento de '
+                           '31 de dezembro de 2026, os eventos de regresso do Anniversary Festive '
+                           'Throwback e os itens de loja por tempo limitado duram até 15 de '
+                           'janeiro de 2027 às 02:00 UTC, sobrepondo-se à primeira semana da '
+                           'Season 12.'),
+                          ('p',
+                           'Quando se torna Doctor Doom jogável em Marvel Rivals? A 8 de janeiro '
+                           'de 2027, com o lançamento da Season 12, The Emperor Returns, como '
+                           'anunciado nos The Game Awards a 10 de dezembro de 2026. O seu papel e '
+                           'as suas habilidades ainda não tinham sido oficialmente revelados até '
+                           '31 de dezembro.'),
+                          ('p',
+                           'O patch de 31 de dezembro alterou o equilíbrio dos heróis? Não. A '
+                           'versão 20261231, lançada a 31 de dezembro de 2026 sem tempo de '
+                           'inatividade, contém correções de erros para Mister Fantastic, Loki, '
+                           'Devil Dinosaur, Rocket Raccoon, Deadpool e The Punisher, uma '
+                           'verificação reconstruída da cache de shaders no PC, a celebração em '
+                           'Times Square e o prolongamento do evento — mas sem buffs nem nerfs.')],
+                 'excerpt': 'Marvel Rivals fechou 2026 com uma atualização a 31 de dezembro: uma '
+                            'celebração da descida da bola em Times Square, um título grátis de '
+                            'Ano Novo 2027 para reclamar até 3 de janeiro, o evento Festive '
+                            'Throwback prolongado até 15 de janeiro, correções para seis heróis — '
+                            'e Doctor Doom jogável a 8 de janeiro de 2027 com a Season 12.',
+                 'seo_desc': 'O patch 20261231 de Marvel Rivals já está disponível: reclama o '
+                             'título grátis de Ano Novo 2027 em Times Square até 3 de janeiro, o '
+                             'Festive Throwback dura até 15 de janeiro, seis heróis foram '
+                             'corrigidos e Doctor Doom junta-se à Season 12 a 8 de janeiro de '
+                             '2027.',
+                 'seo_title': 'Atualização de 31 de dezembro de Marvel Rivals: Título Grátis de '
+                              'Ano Novo 2027, Festive Throwback Prolongado, Doctor Doom a 8 de '
+                              'janeiro | Notícias de Jogos Grátis Online',
+                 'title': 'Marvel Rivals Entra em 2027: Título Grátis de Ano Novo até 3 de '
+                          'janeiro, Evento Festivo Prolongado, Doctor Doom Chega a 8 de janeiro'}},
+ 'inline': 'marvel-rivals-new-year-fireworks-photo.webp',
+ 'inline_alt': {'ar': 'صورة حقيقية لألعاب نارية وردية وذهبية في رأس السنة تنفجر فوق الماء ليلا مع '
+                      'انعكاس الأضواء على السطح',
+                'en': 'Real photograph of pink and gold New Year fireworks bursting over water at '
+                      'night with lights reflected on the surface',
+                'es': 'Fotografía real de fuegos artificiales rosas y dorados de Año Nuevo '
+                      'estallando sobre el agua de noche, con luces reflejadas en la superficie',
+                'fr': 'Photographie réelle de feux d’artifice roses et dorés du Nouvel An éclatant '
+                      'au-dessus de l’eau la nuit, lumières reflétées à la surface',
+                'pt': 'Fotografia real de fogo de artifício rosa e dourado de Ano Novo a explodir '
+                      'sobre a água à noite, com luzes refletidas na superfície'},
+ 'inline_kind': 'real',
+ 'related': ['monster-survivors', 'territory-io-arena', 'snake-arena'],
+ 'slug': 'marvel-rivals-december-31-2026-update-free-new-year-title-doctor-doom-january-8-2027'},
 {'date': '2026-12-31',
  'slug': 'outer-worlds-2-side-effects-guaranteed-december-2026-elysium-valley',
  'hero': 'outer-worlds-2-elysium-valley-desert-spires-photo.webp',
