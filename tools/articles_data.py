@@ -17,6 +17,961 @@
 # Arabic copy is Fusha (owner order). No invented statistics or fake news.
 ARTICLES = [
 {'date': '2027-01-01',
+ 'hero': 'pubg-global-championship-2026-esports-players-photo.webp',
+ 'hero_kind': 'real',
+ 'i18n': {'ar': {'body': [('p',
+                           'أصبح لبطولة PUBG العالمية 2026 بطل عالم جديد، وقد حُسم اللقب في يوم '
+                           'أخير درامي في إسطنبول. فاز فريق Twisted Minds ببطولة PGC 2026 في 13 '
+                           'ديسمبر 2026، وأنهى النهائيات الكبرى المكوّنة من 15 مباراة برصيد 136 '
+                           'نقطة، متقدمًا على Four Angry Men صاحب 121 نقطة وGeekay Esports صاحب '
+                           '112 نقطة. وتعود المنظمة السعودية إلى ديارها بجائزة البطل البالغة '
+                           '500,000 دولار من مجموع الجوائز الأساسي الذي حددته KRAFTON بقيمة 1.5 '
+                           'مليون دولار، إضافة إلى مكان في تاريخ PUBG. وسواء كنت تتابع الرياضات '
+                           'الإلكترونية العالمية عن كثب أو تستمتع ببساطة بتوتر الباتل رويال بين '
+                           'جلسات ألعاب مجانية أونلاين، فقد جمع هذا النهائي كل شيء: صدارة تبادلتها '
+                           'الفرق، ومباراة بصفر نقطة للفائزين في نهاية المطاف، ونجم كرر إنجازًا '
+                           'حققه قبل أربع سنوات.'),
+                          ('h2', 'ما هي بطولة PUBG العالمية؟'),
+                          ('p',
+                           'بطولة PUBG العالمية، التي تُختصر عادة إلى PGC، هي بطولة العالم للعبة '
+                           'PUBG: BATTLEGROUNDS على الحاسوب. وتختتم هذه البطولة موسم المنافسات '
+                           'بجمع أفضل الفرق من كل منطقة لتحديد بطل عالمي واحد. وأقيمت نسخة 2026 من '
+                           '1 إلى 13 ديسمبر في مدينتين: لُعبت المراحل الأولى في شنغهاي بالصين، ثم '
+                           'سافرت الفرق الستة عشر الأخيرة إلى إسطنبول في تركيا لخوض النهائيات '
+                           'الكبرى من 11 إلى 13 ديسمبر. وفي المجموع، بدأ البطولة 32 من أفضل فرق '
+                           'PUBG في العالم.'),
+                          ('p',
+                           'استضافت إسطنبول أكثر من نهائي واحد في عطلة نهاية الأسبوع تلك. فقد '
+                           'أقامت KRAFTON النهائيات الكبرى على الحاسوب إلى جانب نهائيات بطولة PUBG '
+                           'MOBILE العالمية ضمن فعالية PUBG UNITED 2026، فتُوّج بطلان عالميان في '
+                           'المدينة نفسها وفي اليوم نفسه. وتبقى المسابقتان منفصلتين تمامًا — واحدة '
+                           'على الحاسوب وأخرى على الهواتف — لكن مشاركة مسرح واحد حوّلت 13 ديسمبر '
+                           'إلى مهرجان لمجتمع PUBG بأكمله.'),
+                          ('h2', 'كيف يعمل نظام النهائيات الكبرى'),
+                          ('p',
+                           'حُسمت النهائيات الكبرى على مدار 15 مباراة في ثلاثة أيام، بواقع خمس '
+                           'مباريات في اليوم، دون ترحيل أي نقاط من المراحل السابقة. وكسب كل فريق '
+                           'النقاط بطريقتين: نقاط الترتيب مقابل البقاء حتى مراحل متقدمة من كل '
+                           'مباراة، ونقاط الإقصاء مقابل القضاء على الخصوم. وهذا التوازن هو ما يجعل '
+                           'رياضات PUBG الإلكترونية شديدة التوتر. فالفريق الحذر يستطيع جمع نقاط '
+                           'الترتيب بتجنب القتال، بينما يستطيع الفريق الهجومي الصعود في الجدول عبر '
+                           'الإقصاءات — لكن تنقلًا واحدًا سيئًا قد ينهي مباراة في دقائق دون أن '
+                           'يترك تقريبًا ما يُذكر.'),
+                          ('p',
+                           'أتقن فريق Twisted Minds جانبي هذه المعادلة. فقد بُنيت نقاطه الـ136 من '
+                           '52 نقطة ترتيب و84 نقطة إقصاء، وهو أعلى مجموع قتلات في النهائي، إلى '
+                           'جانب الفوز بثلاث مباريات. وبعبارة أخرى، لم يختبئ طريقه إلى الكأس، ولم '
+                           'يقامر بها أيضًا. وهذا المزيج — البقاء حتى النهاية مع الفوز بالقتالات '
+                           'في الوقت نفسه — هو بالضبط ما يميز أبطال العالم عن بقية المشاركين. وإذا '
+                           'كنت تستمتع بإحساس المخاطرة والمكافأة هذا في جلسات أقصر، فإن '
+                           '{cat:arcade|ألعاب الأركيد} لدينا تجسّد ضغط البقاء لآخر لاعب نفسه في '
+                           'المتصفح.'),
+                          ('h2', 'اليوم الأخير: من المركز الثاني إلى أبطال العالم'),
+                          ('p',
+                           'لم يكن Twisted Minds متصدرًا للبطولة عند بداية اليوم الأخير. فقد بدأ '
+                           'يوم الأحد في المركز الثاني برصيد 90 نقطة، متأخرًا عن الفريق السعودي '
+                           'الآخر Team Falcons الذي قفز إلى 95 نقطة بعد اليوم الثاني. وما تلا ذلك '
+                           'كان درسًا في رباطة الجأش في اليوم الأخير. فاز Twisted Minds بالمباراة '
+                           '12 على خريطة Miramar محققًا 14 قتلة في مباراة ضخمة من 24 نقطة، وبقي '
+                           'قرب القمة في المباراة التالية، ثم نجا من كابوس: إذ شهدت المباراة 14 '
+                           'إقصاءً مبكرًا وصفر نقطة، وهو نوع النتائج الذي حطّم كثيرًا من مسيرات '
+                           'التتويج.'),
+                          ('p',
+                           'وبدلًا من الانهيار، حسم الفريق البطولة في المباراة الأخيرة وأنهاها '
+                           'متقدمًا بفارق 15 نقطة. وأنهى Team Falcons، متصدر اليوم الثاني، '
+                           'النهائيات في المركز الرابع برصيد 108 نقاط، متقدمًا بقليل على '
+                           'Virtus.pro صاحب 107 نقاط. وحقق Four Angry Men من الصين المركز الثاني '
+                           'برصيد 121 نقطة و63 إقصاءً، بينما حصد Geekay Esports من كوريا الجنوبية '
+                           'المركز الثالث برصيد 112 نقطة. ويبدو الفارق النهائي مريحًا على الورق، '
+                           'لكن كل من شاهد مباراة صفر النقطة يعرف مدى قرب القصة من نهاية مختلفة '
+                           'تمامًا.'),
+                          ('h2', 'xmpl، أفضل لاعب حقق الإنجاز مرتين'),
+                          ('p',
+                           'ذهب التكريم الفردي في النهائي إلى نجم Twisted Minds اللاعب xmpl، الذي '
+                           'اختير أفضل لاعب في النهائيات الكبرى. والمدهش أنه الجائزة نفسها التي '
+                           'فاز بها عندما رفع كأس PGC مع NAVI في عام 2022، ليصبح بذلك بطل عالم '
+                           'مرتين وأفضل لاعب في النهائيات مرتين مع تشكيلتين مختلفتين. وفي مباراة '
+                           'Miramar الحاسمة وحدها، سجل xmpl ثماني قتلات من قتلات فريقه الأربع '
+                           'عشرة. وتفسر عروض كهذه سبب بقاء اللاعبين المخضرمين بهذه القيمة في '
+                           'رياضات الباتل رويال الإلكترونية: فالتصويب الخام مهم، لكن معرفة متى '
+                           'تخوض قتالًا في المباراة 12 من نهائي عالمي أهم من ذلك بكثير.'),
+                          ('p',
+                           'تستطيع تشكيلة Twisted Minds الكاملة — xmpl وBatulinS وLu وPerfect1ks — '
+                           'الآن أن تدّعي إنجازًا مهنيًا نادرًا. فمع إضافة PGC، يقول النادي إنه '
+                           'أكمل الغراند سلام في PUBG، بامتلاكه الألقاب العالمية الكبرى عبر سلسلة '
+                           'PUBG العالمية وكأس العالم للرياضات الإلكترونية والآن البطولة العالمية. '
+                           'ولم تستخدم KRAFTON هذا الوصف بعينه رسميًا، لذا تعود صياغة الغراند سلام '
+                           'إلى النادي، لكن خزانة الكؤوس التي تقف خلف هذا الادعاء حقيقية جدًا.'),
+                          ('h2', 'الجوائز المالية: مجموع أساسي قدره 1.5 مليون دولار'),
+                          ('p',
+                           'حددت KRAFTON مجموع جوائز أساسيًا بقيمة 1.5 مليون دولار لبطولة PGC '
+                           '2026. وحصل Twisted Minds على 500,000 دولار مقابل المركز الأول، وتلقى '
+                           'Four Angry Men مبلغ 150,000 دولار مقابل المركز الثاني، وأخذ Geekay '
+                           'Esports مبلغ 100,000 دولار مقابل المركز الثالث، وجمع Team Falcons مبلغ '
+                           '80,000 دولار مقابل المركز الرابع. وإلى جانب أموال الترتيب، تضمنت '
+                           'الفعالية جوائز خاصة، مع جوائز مُعلنة للفائز بكل مباراة من مباريات '
+                           'النهائيات الكبرى، وللفريق صاحب أكبر عدد من القتلات، ولأفضل لاعب في '
+                           'النهائيات — وهي فئات كان Twisted Minds في موقع مثالي لحصدها بعد الفوز '
+                           'بثلاث مباريات وتحقيق 84 إقصاءً هو الأعلى في البطولة.'),
+                          ('p',
+                           'يحمل اللقب أيضًا مكافأة تنافسية لعام 2027. إذ تحصل منطقة البطل على '
+                           'مقعد إضافي في أول فعالية من سلسلة PUBG العالمية في الموسم الجديد، '
+                           'فيساعد فوز Twisted Minds بهدوء فريقًا آخر من منطقته أيضًا. وهذا النوع '
+                           'من التأثير المتسلسل هو أحد أسباب عمق المنافسات الإقليمية في PGC: فكل '
+                           'فريق يلعب لنفسه، لكن النتيجة تتردد أصداؤها في صورة التأهل للعام '
+                           'المقبل.'),
+                          ('h2', 'لماذا تستمر رياضات الباتل رويال الإلكترونية في النمو'),
+                          ('p',
+                           'تُعد PGC 2026 علامة أخرى على مدى متانة صيغة الباتل رويال في الرياضات '
+                           'الإلكترونية. فتحتوي المباراة الواحدة على عشرات القصص الصغيرة — تنقل '
+                           'محفوف بالمخاطر، وقتال يتدخل فيه طرف ثالث، وناجٍ وحيد يختبئ في العشب — '
+                           'ويعني نظام النقاط أن كل فريق تقريبًا يبقى حيًا حسابيًا حتى مراحل '
+                           'متقدمة من اليوم الأخير. وتنتج هذه البنية دراما طبيعية دون أي سيناريو، '
+                           'ولهذا تواصل الشركات الاستثمار في نهائيات الساحات والدوريات الإقليمية '
+                           'والبطولات الممتدة على مدار العام.'),
+                          ('p',
+                           'تسافر أفكار التصميم نفسها إلى ما هو أبعد من الحاسوب بكثير. فالمناطق '
+                           'المتقلصة، وجمع الغنائم تحت الضغط، وتوتر البقاء للأخير، تظهر في ألعاب '
+                           'التصويب على الهاتف، وفي ألعاب ساحات .io، وحتى في عناوين المتصفح '
+                           'الخفيفة. وعلى GoPlayNova تستطيع أن تشعر بنسخة أخف من هذا الضغط في '
+                           '{game:territory-io-arena|Territory.io Arena}، حيث يخلق الاستيلاء على '
+                           'الأرض بينما يطارد المنافسون أثرك قرارات اللحظة الأخيرة نفسها، أو في '
+                           '{game:snake-arena|Snake Arena}، حيث يجعلك النمو أطول أقوى وأكثر عرضة '
+                           'للخطر في الوقت نفسه. وللدفاع على طراز الفرق ضد الموجات، تقدم '
+                           '{game:tower-defense-kingdom|Tower Defense Kingdom} '
+                           'و{game:monster-survivors|Monster Survivors} اختبارات بقاء خاصة بهما، '
+                           'وكلها قابلة للعب فورًا كألعاب مجانية أونلاين دون أي تنزيل.'),
+                          ('h2', 'ما التالي لرياضات PUBG الإلكترونية في 2027'),
+                          ('p',
+                           'نشرت KRAFTON خطة رياضاتها الإلكترونية لعام 2027 في يوم النهائي، وسيبني '
+                           'الموسم الجديد طريقه نحو بطولة عالمية أخرى في نهاية العام. وسيدخل '
+                           'Twisted Minds عام 2027 بوصفه الفريق الذي يريد الجميع هزيمته، وسيطارد '
+                           'Four Angry Men وGeekay Esports اللقب الذي أفلت منهما في إسطنبول، '
+                           'وسيتساءل Team Falcons عما كان يمكن أن يحدث بعد تصدره وقبل خمس مباريات '
+                           'من النهاية. وهذا هو جمال نهائي يعتمد على النقاط: فالجدول يتذكر كل شيء، '
+                           'بما في ذلك مباراة واحدة بصفر نقطة كادت تغيّر التاريخ.'),
+                          ('p',
+                           'بالنسبة إلى المشجعين، فإن فترة التوقف قصيرة. فسرعان ما ستُظهر الدوريات '
+                           'الإقليمية وأول فعالية من السلسلة العالمية ما إذا كان Twisted Minds '
+                           'يستطيع الدفاع عن تاجه أم أن إسطنبول كانت ذروة عطلة نهاية أسبوع مثالية. '
+                           'وفي كلتا الحالتين، قدمت PGC 2026 نهائيًا جديرًا بالكأس: 32 فريقًا، '
+                           'ومدينتان مضيفتان، و15 مباراة في النهائيات الكبرى، وبطل كان عليه أن '
+                           'ينجو من أسوأ مبارياته في عطلة نهاية الأسبوع ليرفع اللقب. واصل متابعة '
+                           '{articles|قسم المقالات} لدينا للاطلاع على أكبر قصص الرياضات '
+                           'الإلكترونية والألعاب، وادخل في مباراة سريعة خاصة بك بين العناوين.'),
+                          ('h2', 'الأسئلة الشائعة حول PGC 2026'),
+                          ('p',
+                           'من فاز ببطولة PUBG العالمية 2026؟ فاز Twisted Minds ببطولة PGC 2026 في '
+                           'إسطنبول في 13 ديسمبر 2026، وأنهى النهائيات الكبرى المكوّنة من 15 '
+                           'مباراة برصيد 136 نقطة، متقدمًا على Four Angry Men صاحب 121 نقطة '
+                           'وGeekay Esports صاحب 112 نقطة.'),
+                          ('p',
+                           'كم بلغت الجوائز المالية التي حصل عليها الفائزون؟ حصل Twisted Minds على '
+                           'جائزة البطل البالغة 500,000 دولار من مجموع جوائز أساسي قدره 1.5 مليون '
+                           'دولار، مع جوائز خاصة إضافية مُعلنة مقابل الفوز بالمباريات وأكبر عدد من '
+                           'القتلات وأفضل لاعب في النهائيات.'),
+                          ('p',
+                           'من كان أفضل لاعب في النهائيات الكبرى لبطولة PGC 2026؟ اختير لاعب '
+                           'Twisted Minds المسمى xmpl أفضل لاعب في النهائيات الكبرى، وهي الجائزة '
+                           'نفسها التي فاز بها مع NAVI في عام 2022، ليصبح بطل PGC مرتين.'),
+                          ('p',
+                           'أين يمكنني لعب ألعاب بأسلوب الباتل رويال مجانًا؟ يمكنك لعب ألعاب '
+                           'مجانية أونلاين فورًا في متصفحك على GoPlayNova، بما في ذلك عناوين '
+                           'البقاء في الساحات مثل Territory.io Arena وSnake Arena، دون حاجة إلى '
+                           'تنزيل أو حساب.')],
+                 'excerpt': 'فاز فريق Twisted Minds ببطولة PUBG العالمية 2026 في إسطنبول في 13 '
+                            'ديسمبر، وأنهى النهائيات الكبرى المكوّنة من 15 مباراة برصيد 136 نقطة، '
+                            'متقدمًا بـ15 نقطة على Four Angry Men، ليحصد جائزة البطل البالغة '
+                            '500,000 دولار من مجموع جوائز أساسي قدره 1.5 مليون دولار.',
+                 'seo_desc': 'فاز Twisted Minds ببطولة PGC 2026 في إسطنبول برصيد 136 نقطة متقدمًا '
+                             'على Four Angry Men وGeekay Esports. النتائج الكاملة والجوائز المالية '
+                             'وألعاب مجانية أونلاين للعب.',
+                 'seo_title': 'بطولة PUBG العالمية 2026: Twisted Minds يفوز بـPGC | أخبار الألعاب '
+                              'المجانية أونلاين',
+                 'title': 'Twisted Minds يفوز ببطولة PUBG العالمية 2026 في إسطنبول برصيد 136 نقطة'},
+          'en': {'body': [('p',
+                           'The PUBG Global Championship 2026 has a new world champion, and the '
+                           'title was decided on a dramatic final day in Istanbul. Twisted Minds '
+                           'won PGC 2026 on 13 December 2026, finishing the 15-match Grand Finals '
+                           'with 136 points, clear of Four Angry Men on 121 and Geekay Esports on '
+                           '112. The Saudi organisation takes home the $500,000 champion prize '
+                           'from KRAFTON’s $1.5 million base prize pool, plus a place in PUBG '
+                           'history. Whether you follow global esports closely or simply enjoy '
+                           'battle royale tension between sessions of free online games, this '
+                           'final had everything: a lead that changed hands, a zero-point match '
+                           'for the eventual winners, and a star player repeating a feat from four '
+                           'years earlier.'),
+                          ('h2', 'What is the PUBG Global Championship?'),
+                          ('p',
+                           'The PUBG Global Championship, usually shortened to PGC, is the world '
+                           'championship for PUBG: BATTLEGROUNDS on PC. It closes the competitive '
+                           'season by bringing together the best squads from every region to '
+                           'decide one global champion. The 2026 edition ran from 1 to 13 December '
+                           'across two cities: the early stages were played in Shanghai, China, '
+                           'and the final 16 teams then travelled to Istanbul, Türkiye, for the '
+                           'Grand Finals from 11 to 13 December. In total, 32 of the world’s best '
+                           'PUBG teams started the tournament.'),
+                          ('p',
+                           'Istanbul hosted more than one final that weekend. KRAFTON staged the '
+                           'PC Grand Finals alongside the PUBG MOBILE Global Championship finals '
+                           'as part of PUBG UNITED 2026, so two world champions were crowned in '
+                           'the same city on the same day. The two competitions remain completely '
+                           'separate — one on PC, one on phones — but sharing one stage turned 13 '
+                           'December into a festival for the whole PUBG community.'),
+                          ('h2', 'How the Grand Finals format works'),
+                          ('p',
+                           'The Grand Finals were decided over 15 matches across three days, five '
+                           'matches per day, with no points carried over from the earlier stages. '
+                           'Every team earned points in two ways: placement points for surviving '
+                           'deep into each match, and kill points for eliminations. That balance '
+                           'is what makes PUBG esports so tense. A cautious team can farm '
+                           'placement points by avoiding fights, while an aggressive team can '
+                           'climb the table through eliminations — but one bad rotation can end a '
+                           'match in minutes with almost nothing to show for it.'),
+                          ('p',
+                           'Twisted Minds mastered both sides of that equation. Their 136 points '
+                           'were built from 52 placement points and 84 elimination points, the '
+                           'highest kill total in the final, alongside three match wins. In other '
+                           'words, they did not hide their way to the trophy, and they did not '
+                           'gamble it away either. That combination — surviving late while still '
+                           'winning fights — is exactly what separates world champions from the '
+                           'rest of the lobby. If you enjoy that risk-and-reward feeling in '
+                           'shorter sessions, our {cat:arcade|arcade games} capture the same '
+                           'last-player-standing pressure in the browser.'),
+                          ('h2', 'The final day: from second place to world champions'),
+                          ('p',
+                           'Twisted Minds did not lead the tournament when the last day began. '
+                           'They started Sunday in second place on 90 points, trailing fellow '
+                           'Saudi side Team Falcons, who had surged to 95 points after day two. '
+                           'What followed was a masterclass in final-day composure. Twisted Minds '
+                           'won match 12 on Miramar with 14 kills for a huge 24-point game, stayed '
+                           'near the top in the next match, and then survived a nightmare: match '
+                           '14 brought an early elimination and zero points, the kind of result '
+                           'that has broken many title runs.'),
+                          ('p',
+                           'Instead of collapsing, they closed the championship out in the final '
+                           'match and finished 15 points clear. Team Falcons, the day-two leaders, '
+                           'ended the finals in fourth place on 108 points, just ahead of '
+                           'Virtus.pro on 107. Four Angry Men of China took second place with 121 '
+                           'points and 63 eliminations, while South Korea’s Geekay Esports claimed '
+                           'third on 112. The final margin looks comfortable on paper, but anyone '
+                           'who watched the zero-point match knows how close the story came to a '
+                           'very different ending.'),
+                          ('h2', 'xmpl, the MVP who did it twice'),
+                          ('p',
+                           'The individual honour of the final went to Twisted Minds star xmpl, '
+                           'who was named Grand Finals MVP. Remarkably, it is the same award he '
+                           'won when he lifted the PGC trophy with NAVI in 2022, making him a '
+                           'two-time world champion and two-time finals MVP across two different '
+                           'rosters. In the decisive Miramar match alone, xmpl recorded eight of '
+                           'his team’s 14 kills. Performances like that explain why veteran '
+                           'players remain so valuable in battle royale esports: raw aim matters, '
+                           'but knowing when to take a fight in match 12 of a world final matters '
+                           'even more.'),
+                          ('p',
+                           'The full Twisted Minds roster — xmpl, BatulinS, Lu and Perfect1ks — '
+                           'can now claim a rare career sweep. With PGC added, the club says it '
+                           'has completed a PUBG Grand Slam, holding the major global titles '
+                           'across the PUBG Global Series, the Esports World Cup and now the '
+                           'Global Championship. KRAFTON has not used that exact label officially, '
+                           'so the Grand Slam wording belongs to the club, but the trophy cabinet '
+                           'behind the claim is very real.'),
+                          ('h2', 'Prize money: $1.5 million base pool'),
+                          ('p',
+                           'KRAFTON set a $1.5 million base prize pool for PGC 2026. Twisted Minds '
+                           'earned $500,000 for first place, Four Angry Men received $150,000 for '
+                           'second, Geekay Esports took $100,000 for third, and Team Falcons '
+                           'collected $80,000 for fourth. On top of the placement money, the event '
+                           'included special awards, with reported prizes for each Grand Finals '
+                           'match winner, the team with the most kills and the finals MVP — '
+                           'categories Twisted Minds were perfectly placed to collect after three '
+                           'match wins and a tournament-high 84 eliminations.'),
+                          ('p',
+                           'The title also carries a competitive reward for 2027. The champion’s '
+                           'region receives an additional seed at the first PUBG Global Series '
+                           'event of the new season, so Twisted Minds’ win quietly helps another '
+                           'team from their region as well. That kind of knock-on effect is one '
+                           'reason regional rivalries at PGC run so deep: every squad is playing '
+                           'for itself, but the result echoes into next year’s qualification '
+                           'picture.'),
+                          ('h2', 'Why battle royale esports keeps growing'),
+                          ('p',
+                           'PGC 2026 is another sign of how durable the battle royale format has '
+                           'become in esports. A single match contains dozens of small stories — a '
+                           'risky rotation, a third-party fight, a lone survivor hiding in the '
+                           'grass — and the points system means almost every team stays '
+                           'mathematically alive deep into the final day. That structure produces '
+                           'natural drama without any script, which is why publishers keep '
+                           'investing in arena finals, regional leagues and year-round circuits.'),
+                          ('p',
+                           'The same design ideas travel well beyond PC. Shrinking zones, looting '
+                           'under pressure and last-one-standing tension appear in mobile '
+                           'shooters, in .io arena games and even in casual browser titles. On '
+                           'GoPlayNova you can feel a lighter version of that pressure in '
+                           '{game:territory-io-arena|Territory.io Arena}, where claiming ground '
+                           'while rivals hunt your trail creates the same split-second decisions, '
+                           'or in {game:snake-arena|Snake Arena}, where growing longer makes you '
+                           'stronger and more vulnerable at the same time. For squad-style defence '
+                           'against waves, {game:tower-defense-kingdom|Tower Defense Kingdom} and '
+                           '{game:monster-survivors|Monster Survivors} offer their own survival '
+                           'tests, all playable instantly as free online games with no download.'),
+                          ('h2', 'What comes next for PUBG esports in 2027'),
+                          ('p',
+                           'KRAFTON published its 2027 esports plan on the day of the final, and '
+                           'the new season will build toward another Global Championship at the '
+                           'end of the year. Twisted Minds will enter 2027 as the team everyone '
+                           'wants to beat, Four Angry Men and Geekay Esports will chase the title '
+                           'that slipped away in Istanbul, and Team Falcons will wonder what might '
+                           'have been after leading with five matches to play. That is the beauty '
+                           'of a points-based final: the table remembers everything, including one '
+                           'zero-point match that nearly changed history.'),
+                          ('p',
+                           'For fans, the off-season is short. Regional leagues and the first '
+                           'Global Series event will quickly show whether Twisted Minds can defend '
+                           'their crown or whether Istanbul was the peak of a perfect weekend. '
+                           'Either way, PGC 2026 delivered a final worthy of the trophy: 32 teams, '
+                           'two host cities, 15 Grand Finals matches and a champion that had to '
+                           'survive its worst match of the weekend to lift the title. Keep '
+                           'following our {articles|articles section} for the biggest esports and '
+                           'gaming stories, and jump into a quick match of your own between '
+                           'headlines.'),
+                          ('h2', 'Frequently asked questions about PGC 2026'),
+                          ('p',
+                           'Who won the PUBG Global Championship 2026? Twisted Minds won PGC 2026 '
+                           'in Istanbul on 13 December 2026, finishing the 15-match Grand Finals '
+                           'with 136 points, ahead of Four Angry Men on 121 and Geekay Esports on '
+                           '112.'),
+                          ('p',
+                           'How much prize money did the winners receive? Twisted Minds earned the '
+                           '$500,000 champion prize from a $1.5 million base prize pool, with '
+                           'additional special awards reported for match wins, most kills and the '
+                           'finals MVP.'),
+                          ('p',
+                           'Who was the PGC 2026 Grand Finals MVP? Twisted Minds player xmpl was '
+                           'named Grand Finals MVP, the same award he won with NAVI in 2022, '
+                           'making him a two-time PGC champion.'),
+                          ('p',
+                           'Where can I play battle royale style games for free? You can play free '
+                           'online games instantly in your browser on GoPlayNova, including arena '
+                           'survival titles like Territory.io Arena and Snake Arena, with no '
+                           'download or account needed.')],
+                 'excerpt': 'Twisted Minds won the PUBG Global Championship 2026 in Istanbul on 13 '
+                            'December, finishing the 15-match Grand Finals on 136 points, 15 ahead '
+                            'of Four Angry Men, to claim the $500,000 champion prize from a $1.5 '
+                            'million base pool.',
+                 'seo_desc': 'Twisted Minds won PGC 2026 in Istanbul with 136 points ahead of Four '
+                             'Angry Men and Geekay Esports. Full results, prize money and free '
+                             'online games to play.',
+                 'seo_title': 'PUBG Global Championship 2026: Twisted Minds Win PGC | Free Online '
+                              'Games News',
+                 'title': 'Twisted Minds Win PUBG Global Championship 2026 in Istanbul With 136 '
+                          'Points'},
+          'es': {'body': [('p',
+                           'El PUBG Global Championship 2026 ya tiene un nuevo campeón del mundo, '
+                           'y el título se decidió en una última jornada dramática en Estambul. '
+                           'Twisted Minds ganó el PGC 2026 el 13 de diciembre de 2026, al cerrar '
+                           'las Grand Finals de 15 partidas con 136 puntos, por delante de Four '
+                           'Angry Men, con 121, y de Geekay Esports, con 112. La organización '
+                           'saudí se lleva el premio de campeón de 500.000 dólares de la bolsa '
+                           'base de 1,5 millones de dólares de KRAFTON, además de un lugar en la '
+                           'historia de PUBG. Tanto si sigues de cerca los esports mundiales como '
+                           'si simplemente disfrutas de la tensión del battle royale entre '
+                           'sesiones de juegos gratis online, esta final lo tuvo todo: un liderato '
+                           'que cambió de manos, una partida de cero puntos para los ganadores '
+                           'finales y una estrella que repitió una hazaña de cuatro años antes.'),
+                          ('h2', '¿Qué es el PUBG Global Championship?'),
+                          ('p',
+                           'El PUBG Global Championship, abreviado normalmente como PGC, es el '
+                           'campeonato mundial de PUBG: BATTLEGROUNDS en PC. Cierra la temporada '
+                           'competitiva reuniendo a los mejores equipos de cada región para '
+                           'decidir un único campeón global. La edición de 2026 se disputó del 1 '
+                           'al 13 de diciembre en dos ciudades: las primeras fases se jugaron en '
+                           'Shanghái, China, y los 16 equipos finalistas viajaron después a '
+                           'Estambul, Türkiye, para las Grand Finals del 11 al 13 de diciembre. En '
+                           'total, 32 de los mejores equipos de PUBG del mundo comenzaron el '
+                           'torneo.'),
+                          ('p',
+                           'Estambul acogió más de una final ese fin de semana. KRAFTON organizó '
+                           'las Grand Finals de PC junto a las finales del PUBG MOBILE Global '
+                           'Championship como parte de PUBG UNITED 2026, de modo que dos campeones '
+                           'del mundo fueron coronados en la misma ciudad el mismo día. Las dos '
+                           'competiciones siguen siendo completamente separadas —una en PC y otra '
+                           'en teléfonos—, pero compartir un mismo escenario convirtió el 13 de '
+                           'diciembre en una fiesta para toda la comunidad de PUBG.'),
+                          ('h2', 'Cómo funciona el formato de las Grand Finals'),
+                          ('p',
+                           'Las Grand Finals se decidieron en 15 partidas a lo largo de tres días, '
+                           'cinco partidas por día, sin puntos arrastrados de las fases '
+                           'anteriores. Cada equipo sumaba puntos de dos maneras: puntos por '
+                           'posición al sobrevivir hasta las fases avanzadas de cada partida y '
+                           'puntos por eliminaciones. Ese equilibrio es lo que hace tan tensos los '
+                           'esports de PUBG. Un equipo prudente puede acumular puntos por posición '
+                           'evitando los combates, mientras que un equipo agresivo puede escalar '
+                           'en la tabla a base de eliminaciones, pero una mala rotación puede '
+                           'acabar una partida en minutos sin casi nada que mostrar.'),
+                          ('p',
+                           'Twisted Minds dominó ambas caras de esa ecuación. Sus 136 puntos se '
+                           'construyeron con 52 puntos por posición y 84 puntos por eliminaciones, '
+                           'el mayor total de bajas de la final, junto a tres victorias de '
+                           'partida. En otras palabras, no se escondieron para llegar al trofeo, '
+                           'pero tampoco lo apostaron todo. Esa combinación —sobrevivir hasta el '
+                           'final ganando también los combates— es exactamente lo que separa a los '
+                           'campeones del mundo del resto del lobby. Si disfrutas de esa sensación '
+                           'de riesgo y recompensa en sesiones más cortas, nuestros '
+                           '{cat:arcade|juegos arcade} capturan la misma presión del último '
+                           'jugador en pie en el navegador.'),
+                          ('h2', 'La última jornada: del segundo puesto a campeones del mundo'),
+                          ('p',
+                           'Twisted Minds no lideraba el torneo cuando comenzó el último día. '
+                           'Empezaron el domingo en segundo lugar con 90 puntos, por detrás del '
+                           'también equipo saudí Team Falcons, que había subido hasta los 95 '
+                           'puntos tras el segundo día. Lo que siguió fue una clase magistral de '
+                           'sangre fría en la jornada final. Twisted Minds ganó la partida 12 en '
+                           'Miramar con 14 bajas para una enorme partida de 24 puntos, se mantuvo '
+                           'cerca de la cima en la siguiente y después sobrevivió a una pesadilla: '
+                           'la partida 14 trajo una eliminación temprana y cero puntos, el tipo de '
+                           'resultado que ha roto muchas carreras hacia el título.'),
+                          ('p',
+                           'En lugar de derrumbarse, cerraron el campeonato en la partida final y '
+                           'terminaron con 15 puntos de ventaja. Team Falcons, líder tras el '
+                           'segundo día, acabó las finales en cuarto lugar con 108 puntos, justo '
+                           'por delante de Virtus.pro, con 107. Four Angry Men, de China, se quedó '
+                           'con el segundo puesto con 121 puntos y 63 eliminaciones, mientras que '
+                           'Geekay Esports, de Corea del Sur, reclamó el tercero con 112. El '
+                           'margen final parece cómodo sobre el papel, pero cualquiera que viera '
+                           'la partida de cero puntos sabe lo cerca que estuvo la historia de '
+                           'tener un final muy distinto.'),
+                          ('h2', 'xmpl, el MVP que lo hizo dos veces'),
+                          ('p',
+                           'El honor individual de la final fue para la estrella de Twisted Minds, '
+                           'xmpl, nombrado MVP de las Grand Finals. Lo notable es que es el mismo '
+                           'premio que ganó cuando levantó el trofeo del PGC con NAVI en 2022, lo '
+                           'que le convierte en dos veces campeón del mundo y dos veces MVP de las '
+                           'finales con dos plantillas diferentes. Solo en la decisiva partida de '
+                           'Miramar, xmpl registró ocho de las 14 bajas de su equipo. Actuaciones '
+                           'así explican por qué los jugadores veteranos siguen siendo tan '
+                           'valiosos en los esports battle royale: la puntería bruta importa, pero '
+                           'saber cuándo aceptar un combate en la partida 12 de una final mundial '
+                           'importa todavía más.'),
+                          ('p',
+                           'Toda la plantilla de Twisted Minds —xmpl, BatulinS, Lu y Perfect1ks— '
+                           'puede ahora reclamar una rara colección en su carrera. Con el PGC '
+                           'añadido, el club afirma haber completado un Grand Slam de PUBG, al '
+                           'poseer los principales títulos globales de las PUBG Global Series, la '
+                           'Esports World Cup y ahora el Global Championship. KRAFTON no ha usado '
+                           'oficialmente esa etiqueta exacta, así que la expresión Grand Slam '
+                           'pertenece al club, pero la vitrina de trofeos que respalda la '
+                           'afirmación es muy real.'),
+                          ('h2', 'Premios: una bolsa base de 1,5 millones de dólares'),
+                          ('p',
+                           'KRAFTON fijó una bolsa base de premios de 1,5 millones de dólares para '
+                           'el PGC 2026. Twisted Minds ganó 500.000 dólares por el primer puesto, '
+                           'Four Angry Men recibió 150.000 dólares por el segundo, Geekay Esports '
+                           'se llevó 100.000 dólares por el tercero y Team Falcons recogió 80.000 '
+                           'dólares por el cuarto. Además del dinero por posición, el evento '
+                           'incluía premios especiales, con galardones reportados para cada '
+                           'ganador de partida de las Grand Finals, el equipo con más bajas y el '
+                           'MVP de las finales, categorías que Twisted Minds estaba perfectamente '
+                           'situado para recoger tras tres victorias de partida y un máximo del '
+                           'torneo de 84 eliminaciones.'),
+                          ('p',
+                           'El título también conlleva una recompensa competitiva para 2027. La '
+                           'región del campeón recibe una plaza adicional en el primer evento de '
+                           'las PUBG Global Series de la nueva temporada, de modo que la victoria '
+                           'de Twisted Minds ayuda en silencio también a otro equipo de su región. '
+                           'Ese tipo de efecto en cadena es una de las razones por las que las '
+                           'rivalidades regionales en el PGC son tan profundas: cada equipo juega '
+                           'para sí mismo, pero el resultado resuena en el panorama de '
+                           'clasificación del año siguiente.'),
+                          ('h2', 'Por qué los esports battle royale siguen creciendo'),
+                          ('p',
+                           'El PGC 2026 es otra señal de lo duradero que se ha vuelto el formato '
+                           'battle royale en los esports. Una sola partida contiene docenas de '
+                           'pequeñas historias —una rotación arriesgada, un combate con un '
+                           'tercero, un superviviente solitario escondido en la hierba— y el '
+                           'sistema de puntos significa que casi todos los equipos se mantienen '
+                           'matemáticamente vivos hasta bien entrada la última jornada. Esa '
+                           'estructura produce drama natural sin ningún guion, razón por la que '
+                           'las editoras siguen invirtiendo en finales en pabellones, ligas '
+                           'regionales y circuitos durante todo el año.'),
+                          ('p',
+                           'Las mismas ideas de diseño viajan bien más allá del PC. Las zonas que '
+                           'se encogen, el botín bajo presión y la tensión del último en pie '
+                           'aparecen en shooters móviles, en juegos de arena .io e incluso en '
+                           'títulos casuales de navegador. En GoPlayNova puedes sentir una versión '
+                           'más ligera de esa presión en {game:territory-io-arena|Territory.io '
+                           'Arena}, donde reclamar terreno mientras los rivales cazan tu rastro '
+                           'crea las mismas decisiones en fracciones de segundo, o en '
+                           '{game:snake-arena|Snake Arena}, donde crecer te hace más fuerte y más '
+                           'vulnerable al mismo tiempo. Para una defensa en equipo contra oleadas, '
+                           '{game:tower-defense-kingdom|Tower Defense Kingdom} y '
+                           '{game:monster-survivors|Monster Survivors} ofrecen sus propias pruebas '
+                           'de supervivencia, todo jugable al instante como juegos gratis online '
+                           'sin descarga.'),
+                          ('h2', 'Qué viene después para los esports de PUBG en 2027'),
+                          ('p',
+                           'KRAFTON publicó su plan de esports para 2027 el día de la final, y la '
+                           'nueva temporada avanzará hacia otro Global Championship a final de '
+                           'año. Twisted Minds entrará en 2027 como el equipo al que todos quieren '
+                           'vencer, Four Angry Men y Geekay Esports perseguirán el título que se '
+                           'les escapó en Estambul, y Team Falcons se preguntará qué podría haber '
+                           'sido tras liderar cuando quedaban cinco partidas por jugar. Esa es la '
+                           'belleza de una final por puntos: la tabla lo recuerda todo, incluida '
+                           'una partida de cero puntos que casi cambia la historia.'),
+                          ('p',
+                           'Para los aficionados, la temporada baja es corta. Las ligas regionales '
+                           'y el primer evento de las Global Series mostrarán rápidamente si '
+                           'Twisted Minds puede defender su corona o si Estambul fue la cima de un '
+                           'fin de semana perfecto. En cualquier caso, el PGC 2026 ofreció una '
+                           'final digna del trofeo: 32 equipos, dos ciudades anfitrionas, 15 '
+                           'partidas de Grand Finals y un campeón que tuvo que sobrevivir a su '
+                           'peor partida del fin de semana para levantar el título. Sigue nuestra '
+                           '{articles|sección de artículos} para las historias más importantes de '
+                           'esports y videojuegos, y métete en una partida rápida propia entre '
+                           'titular y titular.'),
+                          ('h2', 'Preguntas frecuentes sobre el PGC 2026'),
+                          ('p',
+                           '¿Quién ganó el PUBG Global Championship 2026? Twisted Minds ganó el '
+                           'PGC 2026 en Estambul el 13 de diciembre de 2026, al cerrar las Grand '
+                           'Finals de 15 partidas con 136 puntos, por delante de Four Angry Men, '
+                           'con 121, y de Geekay Esports, con 112.'),
+                          ('p',
+                           '¿Cuánto dinero en premios recibieron los ganadores? Twisted Minds ganó '
+                           'el premio de campeón de 500.000 dólares de una bolsa base de 1,5 '
+                           'millones de dólares, con premios especiales adicionales reportados por '
+                           'victorias de partida, mayor número de bajas y el MVP de las finales.'),
+                          ('p',
+                           '¿Quién fue el MVP de las Grand Finals del PGC 2026? El jugador de '
+                           'Twisted Minds xmpl fue nombrado MVP de las Grand Finals, el mismo '
+                           'premio que ganó con NAVI en 2022, lo que le convierte en dos veces '
+                           'campeón del PGC.'),
+                          ('p',
+                           '¿Dónde puedo jugar gratis a juegos de estilo battle royale? Puedes '
+                           'jugar a juegos gratis online al instante en tu navegador en '
+                           'GoPlayNova, incluidos títulos de supervivencia en arena como '
+                           'Territory.io Arena y Snake Arena, sin necesidad de descarga ni de '
+                           'cuenta.')],
+                 'excerpt': 'Twisted Minds ganó el PUBG Global Championship 2026 en Estambul el 13 '
+                            'de diciembre, al cerrar las Grand Finals de 15 partidas con 136 '
+                            'puntos, 15 por delante de Four Angry Men, y hacerse con el premio de '
+                            'campeón de 500.000 dólares de una bolsa base de 1,5 millones de '
+                            'dólares.',
+                 'seo_desc': 'Twisted Minds ganó el PGC 2026 en Estambul con 136 puntos por '
+                             'delante de Four Angry Men y Geekay Esports. Resultados completos, '
+                             'premios y juegos gratis online para jugar.',
+                 'seo_title': 'PUBG Global Championship 2026: Twisted Minds gana el PGC | Noticias '
+                              'de juegos gratis online',
+                 'title': 'Twisted Minds gana el PUBG Global Championship 2026 en Estambul con 136 '
+                          'puntos'},
+          'fr': {'body': [('p',
+                           'Le PUBG Global Championship 2026 a un nouveau champion du monde, et le '
+                           "titre s'est décidé lors d'une dernière journée dramatique à Istanbul. "
+                           'Twisted Minds a remporté le PGC 2026 le 13 décembre 2026, en terminant '
+                           'la Grande Finale en 15 matchs avec 136 points, devant Four Angry Men '
+                           "avec 121 points et Geekay Esports avec 112. L'organisation saoudienne "
+                           'repart avec le prix de champion de 500 000 $ sur la cagnotte de base '
+                           "de 1,5 million de dollars de KRAFTON, ainsi qu'une place dans "
+                           "l'histoire de PUBG. Que vous suiviez de près l'esport mondial ou que "
+                           'vous aimiez simplement la tension du battle royale entre deux sessions '
+                           'de jeux en ligne gratuits, cette finale avait tout : une tête du '
+                           'classement qui a changé de mains, un match à zéro point pour les '
+                           'futurs vainqueurs et un joueur star qui a répété un exploit réalisé '
+                           'quatre ans plus tôt.'),
+                          ('h2', "Qu'est-ce que le PUBG Global Championship ?"),
+                          ('p',
+                           'Le PUBG Global Championship, généralement abrégé en PGC, est le '
+                           'championnat du monde de PUBG: BATTLEGROUNDS sur PC. Il clôt la saison '
+                           'compétitive en réunissant les meilleures escouades de chaque région '
+                           "pour désigner un seul champion mondial. L'édition 2026 s'est déroulée "
+                           'du 1er au 13 décembre dans deux villes : les premières phases ont été '
+                           'jouées à Shanghai, en Chine, puis les 16 dernières équipes se sont '
+                           'rendues à Istanbul, en Turquie, pour la Grande Finale du 11 au 13 '
+                           'décembre. Au total, 32 des meilleures équipes PUBG du monde ont '
+                           'commencé le tournoi.'),
+                          ('p',
+                           "Istanbul a accueilli plus d'une finale ce week-end-là. KRAFTON a "
+                           'organisé la Grande Finale PC en parallèle des finales du PUBG MOBILE '
+                           'Global Championship dans le cadre de PUBG UNITED 2026, de sorte que '
+                           'deux champions du monde ont été couronnés dans la même ville le même '
+                           "jour. Les deux compétitions restent totalement séparées — l'une sur "
+                           "PC, l'autre sur téléphone — mais le fait de partager la même scène a "
+                           'transformé le 13 décembre en une fête pour toute la communauté PUBG.'),
+                          ('h2', 'Comment fonctionne le format de la Grande Finale'),
+                          ('p',
+                           "La Grande Finale s'est décidée sur 15 matchs en trois jours, cinq "
+                           'matchs par jour, sans aucun point reporté des phases précédentes. '
+                           'Chaque équipe marquait des points de deux manières : des points de '
+                           'classement pour avoir survécu longtemps dans chaque match, et des '
+                           "points d'élimination pour les kills. C'est cet équilibre qui rend "
+                           "l'esport PUBG si tendu. Une équipe prudente peut accumuler des points "
+                           "de classement en évitant les combats, tandis qu'une équipe agressive "
+                           'peut grimper au classement grâce aux éliminations — mais une mauvaise '
+                           'rotation peut mettre fin à un match en quelques minutes sans presque '
+                           'rien à en tirer.'),
+                          ('p',
+                           'Twisted Minds a maîtrisé les deux côtés de cette équation. Leurs 136 '
+                           'points se composent de 52 points de classement et de 84 points '
+                           "d'élimination, le total de kills le plus élevé de la finale, avec "
+                           'trois victoires de match. Autrement dit, ils ne se sont pas cachés '
+                           "pour gagner le trophée, et ils ne l'ont pas non plus risqué au hasard. "
+                           "Cette combinaison — survivre jusqu'à la fin tout en gagnant des "
+                           'combats — est exactement ce qui sépare les champions du monde du reste '
+                           'du lobby. Si vous aimez ce sentiment de risque et de récompense lors '
+                           "de sessions plus courtes, nos {cat:arcade|jeux d'arcade} capturent la "
+                           'même pression du dernier survivant dans le navigateur.'),
+                          ('h2',
+                           'La dernière journée : de la deuxième place au titre de champions du '
+                           'monde'),
+                          ('p',
+                           'Twisted Minds ne menait pas le tournoi au début de la dernière '
+                           'journée. Ils ont commencé le dimanche à la deuxième place avec 90 '
+                           "points, derrière l'autre équipe saoudienne Team Falcons, qui avait "
+                           'bondi à 95 points après la deuxième journée. Ce qui a suivi a été une '
+                           'leçon de maîtrise lors de la dernière journée. Twisted Minds a '
+                           'remporté le match 12 sur Miramar avec 14 kills pour un énorme match à '
+                           '24 points, est resté près du sommet lors du match suivant, puis a '
+                           "survécu à un cauchemar : le match 14 s'est soldé par une élimination "
+                           'précoce et zéro point, le genre de résultat qui a brisé de nombreuses '
+                           'courses au titre.'),
+                          ('p',
+                           "Au lieu de s'effondrer, ils ont conclu le championnat lors du dernier "
+                           "match et ont terminé avec 15 points d'avance. Team Falcons, leader "
+                           'après la deuxième journée, a terminé la finale à la quatrième place '
+                           'avec 108 points, juste devant Virtus.pro avec 107. Four Angry Men, de '
+                           'Chine, a pris la deuxième place avec 121 points et 63 éliminations, '
+                           'tandis que Geekay Esports, de Corée du Sud, a décroché la troisième '
+                           'avec 112. La marge finale semble confortable sur le papier, mais '
+                           "quiconque a regardé le match à zéro point sait à quel point l'histoire "
+                           'a failli connaître une fin très différente.'),
+                          ('h2', "xmpl, le MVP qui l'a fait deux fois"),
+                          ('p',
+                           "L'honneur individuel de la finale est revenu à la star de Twisted "
+                           "Minds, xmpl, nommé MVP de la Grande Finale. Fait remarquable, c'est le "
+                           "même prix qu'il avait remporté lorsqu'il avait soulevé le trophée du "
+                           'PGC avec NAVI en 2022, ce qui fait de lui un double champion du monde '
+                           'et double MVP de finale avec deux effectifs différents. Rien que dans '
+                           'le match décisif sur Miramar, xmpl a réalisé huit des 14 kills de son '
+                           'équipe. De telles performances expliquent pourquoi les joueurs '
+                           "vétérans restent si précieux dans l'esport battle royale : la visée "
+                           'brute compte, mais savoir quand engager un combat dans le match 12 '
+                           "d'une finale mondiale compte encore plus."),
+                          ('p',
+                           "L'effectif complet de Twisted Minds — xmpl, BatulinS, Lu et Perfect1ks "
+                           '— peut désormais revendiquer un exploit de carrière rare. Avec le PGC '
+                           'en plus, le club affirme avoir réalisé un Grand Chelem PUBG, en '
+                           'détenant les grands titres mondiaux des PUBG Global Series, de '
+                           "l'Esports World Cup et désormais du Global Championship. KRAFTON n'a "
+                           'pas utilisé exactement cette étiquette officiellement, donc '
+                           "l'expression Grand Chelem appartient au club, mais l'armoire à "
+                           'trophées derrière cette affirmation est bien réelle.'),
+                          ('h2', 'Prix : une cagnotte de base de 1,5 million de dollars'),
+                          ('p',
+                           'KRAFTON a fixé une cagnotte de base de 1,5 million de dollars pour le '
+                           'PGC 2026. Twisted Minds a gagné 500 000 $ pour la première place, Four '
+                           'Angry Men a reçu 150 000 $ pour la deuxième, Geekay Esports a pris 100 '
+                           '000 $ pour la troisième et Team Falcons a récolté 80 000 $ pour la '
+                           "quatrième. En plus de l'argent du classement, l'événement comprenait "
+                           'des prix spéciaux, avec des récompenses rapportées pour chaque '
+                           "vainqueur de match de la Grande Finale, l'équipe avec le plus de kills "
+                           'et le MVP de la finale — des catégories que Twisted Minds était '
+                           'parfaitement placé pour récolter après trois victoires de match et un '
+                           'record du tournoi de 84 éliminations.'),
+                          ('p',
+                           'Le titre apporte aussi une récompense compétitive pour 2027. La région '
+                           'du champion reçoit une place supplémentaire lors du premier événement '
+                           'PUBG Global Series de la nouvelle saison, de sorte que la victoire de '
+                           'Twisted Minds aide discrètement une autre équipe de leur région. Ce '
+                           "genre d'effet en cascade est l'une des raisons pour lesquelles les "
+                           'rivalités régionales au PGC sont si profondes : chaque escouade joue '
+                           'pour elle-même, mais le résultat se répercute sur le tableau des '
+                           "qualifications de l'année suivante."),
+                          ('h2', "Pourquoi l'esport battle royale continue de grandir"),
+                          ('p',
+                           'Le PGC 2026 est un nouveau signe de la durabilité du format battle '
+                           "royale dans l'esport. Un seul match contient des dizaines de petites "
+                           'histoires — une rotation risquée, un combat impliquant un tiers, un '
+                           "survivant solitaire caché dans l'herbe — et le système de points "
+                           'signifie que presque chaque équipe reste mathématiquement en vie '
+                           "jusqu'à la fin de la dernière journée. Cette structure produit un "
+                           "drame naturel sans aucun scénario, c'est pourquoi les éditeurs "
+                           "continuent d'investir dans des finales en arène, des ligues régionales "
+                           "et des circuits toute l'année."),
+                          ('p',
+                           'Les mêmes idées de conception voyagent bien au-delà du PC. Les zones '
+                           'qui rétrécissent, le pillage sous pression et la tension du dernier '
+                           'survivant apparaissent dans les shooters mobiles, dans les jeux '
+                           "d'arène .io et même dans les titres occasionnels sur navigateur. Sur "
+                           'GoPlayNova, vous pouvez ressentir une version plus légère de cette '
+                           'pression dans {game:territory-io-arena|Territory.io Arena}, où '
+                           'revendiquer du terrain pendant que des rivaux traquent votre piste '
+                           'crée les mêmes décisions en une fraction de seconde, ou dans '
+                           '{game:snake-arena|Snake Arena}, où grandir vous rend plus fort et plus '
+                           'vulnérable en même temps. Pour une défense en escouade contre des '
+                           'vagues, {game:tower-defense-kingdom|Tower Defense Kingdom} et '
+                           '{game:monster-survivors|Monster Survivors} offrent leurs propres '
+                           'épreuves de survie, tous jouables instantanément en tant que jeux en '
+                           'ligne gratuits sans téléchargement.'),
+                          ('h2', "La suite pour l'esport PUBG en 2027"),
+                          ('p',
+                           'KRAFTON a publié son plan esport 2027 le jour de la finale, et la '
+                           'nouvelle saison mènera vers un autre Global Championship à la fin de '
+                           "l'année. Twisted Minds entrera en 2027 comme l'équipe que tout le "
+                           'monde veut battre, Four Angry Men et Geekay Esports poursuivront le '
+                           'titre qui leur a échappé à Istanbul, et Team Falcons se demandera ce '
+                           'qui aurait pu se passer après avoir mené à cinq matchs de la fin. '
+                           "C'est la beauté d'une finale basée sur les points : le classement se "
+                           "souvient de tout, y compris d'un match à zéro point qui a failli "
+                           "changer l'histoire."),
+                          ('p',
+                           "Pour les fans, l'intersaison est courte. Les ligues régionales et le "
+                           'premier événement Global Series montreront rapidement si Twisted Minds '
+                           "peut défendre sa couronne ou si Istanbul a été le sommet d'un week-end "
+                           "parfait. Quoi qu'il en soit, le PGC 2026 a offert une finale digne du "
+                           'trophée : 32 équipes, deux villes hôtes, 15 matchs de Grande Finale et '
+                           'un champion qui a dû survivre à son pire match du week-end pour '
+                           'soulever le titre. Continuez à suivre notre {articles|section '
+                           "d'articles} pour les plus grandes histoires d'esport et de jeux vidéo, "
+                           'et lancez-vous dans un match rapide entre deux titres.'),
+                          ('h2', 'Questions fréquentes sur le PGC 2026'),
+                          ('p',
+                           'Qui a remporté le PUBG Global Championship 2026 ? Twisted Minds a '
+                           'remporté le PGC 2026 à Istanbul le 13 décembre 2026, en terminant la '
+                           'Grande Finale en 15 matchs avec 136 points, devant Four Angry Men avec '
+                           '121 et Geekay Esports avec 112.'),
+                          ('p',
+                           "Combien d'argent les vainqueurs ont-ils reçu ? Twisted Minds a gagné "
+                           'le prix de champion de 500 000 $ sur une cagnotte de base de 1,5 '
+                           'million de dollars, avec des prix spéciaux supplémentaires rapportés '
+                           'pour les victoires de match, le plus grand nombre de kills et le MVP '
+                           'de la finale.'),
+                          ('p',
+                           'Qui était le MVP de la Grande Finale du PGC 2026 ? Le joueur de '
+                           'Twisted Minds xmpl a été nommé MVP de la Grande Finale, le même prix '
+                           "qu'il avait remporté avec NAVI en 2022, ce qui fait de lui un double "
+                           'champion du PGC.'),
+                          ('p',
+                           'Où puis-je jouer gratuitement à des jeux de style battle royale ? Vous '
+                           'pouvez jouer à des jeux en ligne gratuits instantanément dans votre '
+                           'navigateur sur GoPlayNova, y compris des titres de survie en arène '
+                           'comme Territory.io Arena et Snake Arena, sans téléchargement ni compte '
+                           'nécessaire.')],
+                 'excerpt': 'Twisted Minds a remporté le PUBG Global Championship 2026 à Istanbul '
+                            'le 13 décembre, en terminant la Grande Finale en 15 matchs avec 136 '
+                            'points, 15 devant Four Angry Men, et en décrochant le prix de '
+                            'champion de 500 000 $ sur une cagnotte de base de 1,5 million de '
+                            'dollars.',
+                 'seo_desc': 'Twisted Minds a remporté le PGC 2026 à Istanbul avec 136 points '
+                             'devant Four Angry Men et Geekay Esports. Résultats complets, prix et '
+                             'jeux en ligne gratuits à jouer.',
+                 'seo_title': 'PUBG Global Championship 2026 : Twisted Minds gagne le PGC | '
+                              'Actualités jeux en ligne gratuits',
+                 'title': 'Twisted Minds remporte le PUBG Global Championship 2026 à Istanbul avec '
+                          '136 points'},
+          'pt': {'body': [('p',
+                           'O PUBG Global Championship 2026 tem um novo campeão do mundo, e o '
+                           'título foi decidido num último dia dramático em Istambul. A Twisted '
+                           'Minds venceu o PGC 2026 a 13 de dezembro de 2026, terminando as Grand '
+                           'Finals de 15 partidas com 136 pontos, à frente da Four Angry Men, com '
+                           '121, e da Geekay Esports, com 112. A organização saudita leva para '
+                           'casa o prémio de campeão de 500 000 dólares do prize pool base de 1,5 '
+                           'milhões de dólares da KRAFTON, além de um lugar na história do PUBG. '
+                           'Quer siga de perto os esports globais, quer simplesmente goste da '
+                           'tensão battle royale entre sessões de jogos grátis online, esta final '
+                           'teve tudo: uma liderança que mudou de mãos, uma partida sem pontos '
+                           'para os futuros vencedores e um jogador estrela a repetir um feito de '
+                           'há quatro anos.'),
+                          ('h2', 'O que é o PUBG Global Championship?'),
+                          ('p',
+                           'O PUBG Global Championship, normalmente abreviado para PGC, é o '
+                           'campeonato do mundo de PUBG: BATTLEGROUNDS no PC. Encerra a época '
+                           'competitiva ao reunir os melhores esquadrões de todas as regiões para '
+                           'decidir um único campeão global. A edição de 2026 decorreu de 1 a 13 '
+                           'de dezembro em duas cidades: as fases iniciais foram jogadas em '
+                           'Xangai, na China, e as 16 equipas finais viajaram depois para '
+                           'Istambul, na Turquia, para as Grand Finals, de 11 a 13 de dezembro. No '
+                           'total, 32 das melhores equipas de PUBG do mundo começaram o torneio.'),
+                          ('p',
+                           'Istambul acolheu mais do que uma final nesse fim de semana. A KRAFTON '
+                           'realizou as Grand Finals de PC a par das finais do PUBG MOBILE Global '
+                           'Championship, como parte do PUBG UNITED 2026, pelo que dois campeões '
+                           'do mundo foram coroados na mesma cidade no mesmo dia. As duas '
+                           'competições continuam completamente separadas — uma no PC, outra nos '
+                           'telemóveis —, mas partilhar o mesmo palco transformou o dia 13 de '
+                           'dezembro num festival para toda a comunidade de PUBG.'),
+                          ('h2', 'Como funciona o formato das Grand Finals'),
+                          ('p',
+                           'As Grand Finals foram decididas em 15 partidas ao longo de três dias, '
+                           'cinco partidas por dia, sem pontos transitados das fases anteriores. '
+                           'Cada equipa ganhou pontos de duas formas: pontos de classificação por '
+                           'sobreviver até às fases finais de cada partida e pontos de eliminação '
+                           'pelas kills. É esse equilíbrio que torna os esports de PUBG tão '
+                           'tensos. Uma equipa cautelosa pode acumular pontos de classificação '
+                           'evitando lutas, enquanto uma equipa agressiva pode subir na tabela '
+                           'através das eliminações — mas uma má rotação pode terminar uma partida '
+                           'em minutos, quase sem nada para mostrar.'),
+                          ('p',
+                           'A Twisted Minds dominou os dois lados dessa equação. Os seus 136 '
+                           'pontos foram construídos a partir de 52 pontos de classificação e 84 '
+                           'pontos de eliminação, o maior total de kills da final, a par de três '
+                           'vitórias em partidas. Por outras palavras, não se esconderam até ao '
+                           'troféu, nem o deitaram a perder em apostas. Essa combinação — '
+                           'sobreviver até ao fim continuando a vencer lutas — é exatamente o que '
+                           'separa os campeões do mundo do resto do lobby. Se gosta dessa sensação '
+                           'de risco e recompensa em sessões mais curtas, os nossos '
+                           '{cat:arcade|jogos arcade} captam a mesma pressão de último jogador de '
+                           'pé no navegador.'),
+                          ('h2', 'O último dia: do segundo lugar a campeões do mundo'),
+                          ('p',
+                           'A Twisted Minds não liderava o torneio quando o último dia começou. '
+                           'Começaram o domingo em segundo lugar, com 90 pontos, atrás da também '
+                           'saudita Team Falcons, que tinha subido aos 95 pontos depois do segundo '
+                           'dia. O que se seguiu foi uma lição de compostura no dia decisivo. A '
+                           'Twisted Minds venceu a partida 12, em Miramar, com 14 kills, num jogo '
+                           'enorme de 24 pontos, manteve-se perto do topo na partida seguinte e '
+                           'depois sobreviveu a um pesadelo: a partida 14 trouxe uma eliminação '
+                           'precoce e zero pontos, o tipo de resultado que já quebrou muitas '
+                           'campanhas rumo ao título.'),
+                          ('p',
+                           'Em vez de desmoronar, fecharam o campeonato na partida final e '
+                           'terminaram com 15 pontos de vantagem. A Team Falcons, líder ao segundo '
+                           'dia, terminou as finais em quarto lugar, com 108 pontos, logo à frente '
+                           'da Virtus.pro, com 107. A Four Angry Men, da China, ficou em segundo '
+                           'lugar, com 121 pontos e 63 eliminações, enquanto a Geekay Esports, da '
+                           'Coreia do Sul, conquistou o terceiro, com 112. A margem final parece '
+                           'confortável no papel, mas quem viu a partida sem pontos sabe o quão '
+                           'perto a história esteve de um desfecho muito diferente.'),
+                          ('h2', 'xmpl, o MVP que o fez duas vezes'),
+                          ('p',
+                           'A honra individual da final foi para a estrela da Twisted Minds, xmpl, '
+                           'nomeado MVP das Grand Finals. Notavelmente, é o mesmo prémio que ele '
+                           'venceu quando levantou o troféu do PGC com a NAVI em 2022, o que faz '
+                           'dele bicampeão do mundo e duas vezes MVP das finais, com duas equipas '
+                           'diferentes. Só na decisiva partida de Miramar, xmpl registou oito das '
+                           '14 kills da sua equipa. Exibições como essa explicam por que os '
+                           'jogadores veteranos continuam tão valiosos nos esports battle royale: '
+                           'a pontaria bruta importa, mas saber quando aceitar uma luta na partida '
+                           '12 de uma final mundial importa ainda mais.'),
+                          ('p',
+                           'Todo o plantel da Twisted Minds — xmpl, BatulinS, Lu e Perfect1ks — '
+                           'pode agora reivindicar uma rara conquista de carreira. Com o PGC '
+                           'acrescentado, o clube diz ter completado um Grand Slam de PUBG, '
+                           'detendo os principais títulos globais da PUBG Global Series, da '
+                           'Esports World Cup e agora do Global Championship. A KRAFTON não usou '
+                           'oficialmente esse rótulo exato, pelo que a expressão Grand Slam '
+                           'pertence ao clube, mas a vitrine de troféus por trás dessa afirmação é '
+                           'bem real.'),
+                          ('h2', 'Prémios: prize pool base de 1,5 milhões de dólares'),
+                          ('p',
+                           'A KRAFTON definiu um prize pool base de 1,5 milhões de dólares para o '
+                           'PGC 2026. A Twisted Minds ganhou 500 000 dólares pelo primeiro lugar, '
+                           'a Four Angry Men recebeu 150 000 dólares pelo segundo, a Geekay '
+                           'Esports levou 100 000 dólares pelo terceiro e a Team Falcons arrecadou '
+                           '80 000 dólares pelo quarto. Além do dinheiro das classificações, o '
+                           'evento incluiu prémios especiais, com prémios noticiados para cada '
+                           'vencedor de partida das Grand Finals, para a equipa com mais kills e '
+                           'para o MVP das finais — categorias que a Twisted Minds estava '
+                           'perfeitamente posicionada para recolher, depois de três vitórias em '
+                           'partidas e de um máximo do torneio de 84 eliminações.'),
+                          ('p',
+                           'O título traz também uma recompensa competitiva para 2027. A região do '
+                           'campeão recebe uma vaga adicional no primeiro evento da PUBG Global '
+                           'Series da nova época, pelo que a vitória da Twisted Minds ajuda '
+                           'discretamente outra equipa da sua região. Esse tipo de efeito em '
+                           'cadeia é uma das razões pelas quais as rivalidades regionais no PGC '
+                           'são tão profundas: cada esquadrão joga por si, mas o resultado ecoa no '
+                           'quadro de qualificação do ano seguinte.'),
+                          ('h2', 'Por que os esports battle royale continuam a crescer'),
+                          ('p',
+                           'O PGC 2026 é mais um sinal de como o formato battle royale se tornou '
+                           'duradouro nos esports. Uma única partida contém dezenas de pequenas '
+                           'histórias — uma rotação arriscada, uma luta de terceiros, um '
+                           'sobrevivente solitário escondido na relva — e o sistema de pontos '
+                           'significa que quase todas as equipas se mantêm matematicamente vivas '
+                           'até bem dentro do último dia. Essa estrutura produz drama natural sem '
+                           'qualquer guião, razão pela qual as editoras continuam a investir em '
+                           'finais em arena, ligas regionais e circuitos ao longo de todo o ano.'),
+                          ('p',
+                           'As mesmas ideias de design viajam bem para além do PC. Zonas que '
+                           'encolhem, saquear sob pressão e a tensão do último de pé aparecem em '
+                           'shooters mobile, em jogos de arena .io e até em títulos casuais de '
+                           'navegador. No GoPlayNova, pode sentir uma versão mais leve dessa '
+                           'pressão em {game:territory-io-arena|Territory.io Arena}, onde '
+                           'conquistar terreno enquanto os rivais perseguem o seu rasto cria as '
+                           'mesmas decisões de frações de segundo, ou em {game:snake-arena|Snake '
+                           'Arena}, onde crescer torna-o mais forte e mais vulnerável ao mesmo '
+                           'tempo. Para uma defesa em esquadrão contra vagas, '
+                           '{game:tower-defense-kingdom|Tower Defense Kingdom} e '
+                           '{game:monster-survivors|Monster Survivors} oferecem os seus próprios '
+                           'testes de sobrevivência, todos jogáveis instantaneamente como jogos '
+                           'grátis online, sem download.'),
+                          ('h2', 'O que se segue para os esports de PUBG em 2027'),
+                          ('p',
+                           'A KRAFTON publicou o seu plano de esports para 2027 no dia da final, e '
+                           'a nova época vai construir-se rumo a outro Global Championship no fim '
+                           'do ano. A Twisted Minds entrará em 2027 como a equipa que todos querem '
+                           'vencer, a Four Angry Men e a Geekay Esports perseguirão o título que '
+                           'lhes escapou em Istambul, e a Team Falcons perguntar-se-á o que '
+                           'poderia ter sido depois de liderar a cinco partidas do fim. Essa é a '
+                           'beleza de uma final por pontos: a tabela lembra-se de tudo, incluindo '
+                           'uma partida sem pontos que quase mudou a história.'),
+                          ('p',
+                           'Para os fãs, a pausa entre épocas é curta. As ligas regionais e o '
+                           'primeiro evento da Global Series mostrarão rapidamente se a Twisted '
+                           'Minds consegue defender a coroa ou se Istambul foi o auge de um fim de '
+                           'semana perfeito. Seja como for, o PGC 2026 entregou uma final digna do '
+                           'troféu: 32 equipas, duas cidades anfitriãs, 15 partidas das Grand '
+                           'Finals e um campeão que teve de sobreviver à sua pior partida do fim '
+                           'de semana para levantar o título. Continue a seguir a nossa '
+                           '{articles|secção de artigos} para as maiores histórias de esports e '
+                           'gaming, e entre numa partida rápida sua entre manchetes.'),
+                          ('h2', 'Perguntas frequentes sobre o PGC 2026'),
+                          ('p',
+                           'Quem venceu o PUBG Global Championship 2026? A Twisted Minds venceu o '
+                           'PGC 2026 em Istambul a 13 de dezembro de 2026, terminando as Grand '
+                           'Finals de 15 partidas com 136 pontos, à frente da Four Angry Men, com '
+                           '121, e da Geekay Esports, com 112.'),
+                          ('p',
+                           'Quanto prémio receberam os vencedores? A Twisted Minds ganhou o prémio '
+                           'de campeão de 500 000 dólares de um prize pool base de 1,5 milhões de '
+                           'dólares, com prémios especiais adicionais noticiados por vitórias em '
+                           'partidas, mais kills e o MVP das finais.'),
+                          ('p',
+                           'Quem foi o MVP das Grand Finals do PGC 2026? O jogador da Twisted '
+                           'Minds, xmpl, foi nomeado MVP das Grand Finals, o mesmo prémio que '
+                           'venceu com a NAVI em 2022, o que faz dele bicampeão do PGC.'),
+                          ('p',
+                           'Onde posso jogar jogos ao estilo battle royale grátis? Pode jogar '
+                           'jogos grátis online instantaneamente no seu navegador no GoPlayNova, '
+                           'incluindo títulos de sobrevivência em arena como Territory.io Arena e '
+                           'Snake Arena, sem download nem conta necessários.')],
+                 'excerpt': 'A Twisted Minds venceu o PUBG Global Championship 2026 em Istambul a '
+                            '13 de dezembro, terminando as Grand Finals de 15 partidas com 136 '
+                            'pontos, 15 à frente da Four Angry Men, e conquistando o prémio de '
+                            'campeão de 500 000 dólares de um prize pool base de 1,5 milhões de '
+                            'dólares.',
+                 'seo_desc': 'A Twisted Minds venceu o PGC 2026 em Istambul com 136 pontos, à '
+                             'frente da Four Angry Men e da Geekay Esports. Resultados completos, '
+                             'prémios e jogos grátis online para jogar.',
+                 'seo_title': 'PUBG Global Championship 2026: Twisted Minds vencem o PGC | '
+                              'Notícias de Jogos Grátis Online',
+                 'title': 'Twisted Minds vencem o PUBG Global Championship 2026 em Istambul com '
+                          '136 pontos'}},
+ 'inline': 'pubg-global-championship-2026-battle-royale-island-art.webp',
+ 'inline_alt': {'ar': 'رسم أصلي لجزيرة باتل رويال عند الغروب مع فرق تهبط بالمظلات ومنطقة متقلصة '
+                      'متوهجة فوق مدينة ساحلية',
+                'en': 'Original illustration of a battle royale island at sunset with parachuting '
+                      'squads and a glowing shrinking zone over a coastal town',
+                'es': 'Ilustración original de una isla battle royale al atardecer con escuadrones '
+                      'en paracaídas y una zona luminosa que se encoge sobre una ciudad costera',
+                'fr': 'Illustration originale d’une île battle royale au coucher du soleil avec '
+                      'des escouades en parachute et une zone rétrécissante lumineuse sur une '
+                      'ville côtière',
+                'pt': 'Ilustração original de uma ilha battle royale ao pôr do sol com esquadrões '
+                      'de paraquedas e uma zona luminosa a encolher sobre uma cidade costeira'},
+ 'inline_kind': 'generated',
+ 'related': ['territory-io-arena', 'snake-arena', 'monster-survivors', 'tower-defense-kingdom'],
+ 'slug': 'pubg-global-championship-2026-twisted-minds-istanbul-136-points'},
+{'date': '2027-01-01',
  'hero': 'restory-cozy-repair-shop-akihabara-art.webp',
  'hero_alt': {'ar': 'رسم أصلي لمحل إصلاح إلكترونيات هادئ في طوكيو منتصف العقد الأول من الألفينات '
                     'عند الغروب، مع جهاز ألعاب محمول مفتوح وهاتف قابل للطي وكاميرا على بساط عمل '
