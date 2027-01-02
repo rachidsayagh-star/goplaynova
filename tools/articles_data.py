@@ -17,6 +17,863 @@
 # Arabic copy is Fusha (owner order). No invented statistics or fake news.
 ARTICLES = [
 {'date': '2027-01-02',
+ 'hero': 'pokemon-go-treecko-community-day-classic-january-2027-gecko-photo.webp',
+ 'hero_alt': {'ar': 'صورة حقيقية لسحلية تقف على أوراق خضراء، تستحضر Treecko بوكيمون وزغة الخشب في '
+                    'يوم المجتمع الكلاسيكي في Pokémon GO',
+              'en': 'Real photograph of a lizard perched on green leaves, evoking Treecko the Wood '
+                    'Gecko Pokémon for Pokémon GO Community Day Classic',
+              'es': 'Fotografía real de un lagarto posado sobre hojas verdes, evocando a Treecko, '
+                    'el Pokémon Gecko Bosque, para el Día de la Comunidad Clásico de Pokémon GO',
+              'fr': 'Photographie réelle d un lézard perché sur des feuilles vertes, évoquant '
+                    'Treecko, le Pokémon Gecko des Bois, pour le Community Day Classic de Pokémon '
+                    'GO',
+              'pt': 'Fotografia real de um lagarto pousado em folhas verdes, evocando Treecko, o '
+                    'Pokémon Lagartixa da Floresta, para o Dia da Comunidade Clássico de Pokémon '
+                    'GO'},
+ 'hero_kind': 'real',
+ 'i18n': {'ar': {'body': [('p',
+                           'تبدأ Pokémon GO العام الجديد بالطريقة التي يحبها مجتمعها أكثر من '
+                           'غيرها: معاً، في الهواء الطلق، وفي مطاردة بوكيمون لامع. يقام يوم مجتمع '
+                           'تريكو الكلاسيكي في Pokémon GO اليوم السبت 2 يناير 2027 من الثانية إلى '
+                           'الخامسة مساءً بالتوقيت المحلي، ليضع بوكيمون سحلية الخشب في قلب أول يوم '
+                           'مجتمع في عام 2027. فعلى مدى ثلاث ساعات سيظهر تريكو في البرية بوتيرة '
+                           'أكبر بكثير، مع فرص معززة للنسخة اللامعة واحتمال الحصول على خلفية خاصة، '
+                           'بينما تحوّل نقاط خبرة الصيد الثلاثية كل رمية إلى تقدم حقيقي. وإذا كنت '
+                           'تحب الألعاب المجانية أونلاين القائمة على الجمع والتطوير والجلسات '
+                           'اليومية القصيرة، فهذا هو حدث الهاتف الذي يستحق أن تخطط فترة ما بعد '
+                           'ظهرك حوله — والموعد الأهم ليس الخامسة مساءً، بل التاسعة مساءً.'),
+                          ('h2', 'متى يقام يوم مجتمع تريكو الكلاسيكي؟'),
+                          ('p',
+                           'يقام الحدث الرئيسي من الثانية إلى الخامسة مساءً بالتوقيت المحلي يوم '
+                           'السبت 2 يناير 2027، أينما كنت تلعب. وتعيد أحداث يوم المجتمع الكلاسيكي '
+                           'بوكيموناً مميزاً من يوم مجتمع سابق، لتمنح المدربين الجدد فرصة ثانية '
+                           'للحصول على نسخته اللامعة وهجمته المشحونة الحصرية، وتمنح القدامى سبباً '
+                           'لمطاردة عينة أفضل. وتريكو بوكيمون بادئ من النوع العشبي، لذا توقّع أن '
+                           'تمتلئ الحدائق والمساحات الخضراء والشوارع الغنية بنقاط PokéStop '
+                           'بالمدربين الذين يمشون في المسارات نفسها.'),
+                          ('p',
+                           'وتتجاوز مكافأتان عمداً نافذة الساعات الثلاث. إذ يعمل تطوير Grovyle إلى '
+                           'Sceptile للحصول على الهجمة المميزة من الثانية مساءً حتى التاسعة مساءً '
+                           'بالتوقيت المحلي، وتستمر وحدات الجذب العادية في استقطاب تريكو طوال '
+                           'الفترة الممتدة نفسها. ويهم هذا التصميم إذا كنت تعمل أيام السبت: فحتى '
+                           'لو فاتتك الظهورات الرئيسية، يمكن لنقطة PokéStop مزودة بوحدة جذب في أول '
+                           'المساء أن تنتج تريكو بفرص معززة للامع واحتمال خلفية خاصة.'),
+                          ('h2', 'Frenzy Plant: الجائزة الحقيقية لليوم'),
+                          ('p',
+                           'المكافأة الأبرز هي Frenzy Plant، الهجمة المشحونة الحصرية التي يتعلمها '
+                           'Sceptile فقط عندما يتطور من Grovyle خلال نافذة الحدث، من الثانية إلى '
+                           'التاسعة مساءً بالتوقيت المحلي. وتبلغ قوة Frenzy Plant مئة نقطة في '
+                           'معارك المدربين ومئة نقطة في الصالات والغارات، ما يجعلها الهجمة التي '
+                           'تحوّل Sceptile من قطعة للجمع إلى مهاجم عشبي حقيقي. وتنصح الأدلة التي '
+                           'تغطي الحدث بمزاوجتها مع Fury Cutter هجمةً سريعة للحصول على أقوى ضرر، '
+                           'خاصة عندما يدخل Mega Sceptile الصورة بوصفه أحد أفضل المهاجمين العشبيين '
+                           'في اللعبة.'),
+                          ('p',
+                           'والقاعدة العملية بسيطة: اصطد أولاً، وقيّم ثانياً، وطوّر أخيراً. اقضِ '
+                           'الساعات الثلاث في جمع تريكو والحلوى — فالتطور الكامل يكلف 25 حلوى '
+                           'للوصول إلى Grovyle ومئة أخرى للوصول إلى Sceptile، أي 125 في المجموع '
+                           'لكل بوكيمون — ثم استخدم الساعات الأهدأ قبل التاسعة مساءً لاختيار أفضل '
+                           'مرشحيك. ويملك تريكو المثالي قيماً فردية 15/15/15، وتشير أدلة الحدث إلى '
+                           'معايير قوة قتالية تقارب 902 لصيد بري في المستوى 30 و977 لصيد معزز '
+                           'بالطقس في المستوى 35. فالتطوير في ذعر عند الرابعة وثمانٍ وخمسين دقيقة '
+                           'هو الطريقة التي تُهدر بها الحلوى الجيدة؛ ونافذة التاسعة مساءً موجودة '
+                           'تحديداً حتى لا تضطر إلى ذلك.'),
+                          ('h2', 'شرح جميع مكافآت الحدث'),
+                          ('p',
+                           'خلال الساعات الثلاث الرئيسية، يمنح صيد البوكيمون نقاط خبرة ثلاثية، ما '
+                           'يجعل هذه الفترة من أسرع فترات رفع المستوى في الشهر، خاصة عند مزاوجتها '
+                           'مع بيضة الحظ. ويدوم البخور المفعّل خلال الحدث ثلاث ساعات بدل المدة '
+                           'المعتادة، وإن كان بخور المغامرة اليومي مستثنى. وتدوم وحدات الجذب '
+                           'المفعّلة خلال الحدث ساعة واحدة، ومن الثانية إلى التاسعة مساءً قد تجذب '
+                           'تريكو، فتمدد المطاردة إلى ما بعد النهاية الرسمية بكثير. ويطلق التقاط '
+                           'الصور خلال الحدث ظهوراً مفاجئاً في الصورة، وتمنح مهام البحث الميداني '
+                           'الخاصة بالحدث غبار النجوم والكرات العظيمة ومواجهات إضافية مع تريكو قد '
+                           'تحمل الخلفية الخاصة.'),
+                          ('p',
+                           'وهناك أيضاً تذكرة بحث خاص مدفوعة اختيارية بسعر 1.99 دولار أمريكي، أو '
+                           'ما يعادلها في فئة الأسعار المحلية، وتشمل ثلاث مواجهات مضمونة مع تريكو '
+                           'يحمل خلفيات خاصة، وتصريح معركة مميزاً، وحلوى نادرة XL ومكافآت أخرى. '
+                           'وتضيف نسخة متجر الويب من الصندوق خمس كرات فائقة بالسعر نفسه. والتذكرة '
+                           'اختيارية حقاً: فتريكو اللامع ونقاط الخبرة الثلاثية وFrenzy Plant متاحة '
+                           'كلها دون دفع أي شيء، ما يبقي اليوم وفياً لروح اللعب المجاني التي تغذي '
+                           'أيضاً {cat:arcade|ألعاب الأركيد المجانية} لدينا وعالم الألعاب المجانية '
+                           'أونلاين الأوسع.'),
+                          ('h2', 'كيف تطارد تريكو اللامع بكفاءة'),
+                          ('p',
+                           'تُعزز فرص اللامع للبوكيمون المميز في كل يوم مجتمع، ومع ظهور تريكو '
+                           'باستمرار تمنحك ثلاث ساعات مركزة فرصة قوية للعثور على واحد على الأقل. '
+                           'والنهج الفعال هو الاستمرار في التنقل بين نقاط الظهور بدل التخييم في '
+                           'مكان واحد، وصيد كل شيء بسرعة، وفحص كل تريكو بدل خوض كل حركة صيد حتى '
+                           'النهاية. وإذا استطعت تطوير بوكيمون عشبي تطويراً ضخماً مثل Venusaur أو '
+                           'Victreebel أو Sceptile أو Abomasnow أو Chesnaught — أو استخدام '
+                           'الانقلاب البدائي على Groudon — فستكسب حلوى تريكو إضافية مع كل صيد، وهو '
+                           'ما يتراكم بسرعة عبر مئات المواجهات.'),
+                          ('p',
+                           'وتحذير صادق من أدلة الحدث: تتنقل النسخ اللامعة من تريكو وGrovyle '
+                           'وSceptile بين درجات الأخضر، مع ومضات صغيرة فقط من الأحمر، لذا قد يكون '
+                           'الفرق خفيفاً في ضوء الشمس الساطع. ارفع سطوع شاشتك، وتحقق من أيقونة '
+                           'اللامع بدل الثقة بعينيك وحدهما. فتلك اللحظة الصغيرة من التحديق في هاتف '
+                           'في حديقة هي، على طريقتها، النسخة الحديثة من غريزة الجمع الكامنة وراء '
+                           'كلاسيكيات فئة {cat:puzzle|ألعاب الألغاز} لدينا: رصد النادر واقتناصه '
+                           'قبل أن يختفي.'),
+                          ('h2', 'لماذا لا يزال يوم المجتمع مهماً في عام 2027'),
+                          ('p',
+                           'يبقى يوم المجتمع من أذكى الصيغ في ألعاب الهاتف لأنه يحوّل لعبة هاتف '
+                           'إلى موعد في العالم الحقيقي. فنافذة ثابتة من ثلاث ساعات، ونوع واحد '
+                           'مميز، وفرص معززة للامع، وهجمة حصرية، كلها تخلق إلحاحاً دون المطالبة '
+                           'بشراء، بينما تخفف نوافذ التطور والجذب الممتدة الجدول على من لا '
+                           'يستطيعون اللعب في الثانية تماماً. إنه تصميم خدمة حية في أكثر صوره '
+                           'إنسانية: فالمكافأة ليست البوكيمون وحده، بل المشي والحديقة والمدربون '
+                           'الآخرون على الطريق نفسه.'),
+                          ('p',
+                           'وتفسر هذه الصيغة أيضاً لماذا تواصل Pokémon GO العودة إلى صدارة قوائم '
+                           'ألعاب الهاتف حول أحداثها الكبرى، بعد سنوات من إطلاقها. فقلة من ألعاب '
+                           'Android وiOS تستطيع أن تحرّك ملايين اللاعبين إلى الشارع بعد ظهر يوم '
+                           'سبت بإعلان واحد. وتستعير ألعاب المتصفح الدرس نفسه في صورة مصغرة — '
+                           'جلسات قصيرة وأهداف واضحة وسبب للعودة غداً — ولهذا تعمل عناوين فورية '
+                           'مثل {game:jewel-quest|Jewel Quest} و{game:snake-arena|Snake Arena} '
+                           'بهذه الجودة بين أحداث الهاتف الكبرى. ويمكنك متابعة المزيد من هذه '
+                           'الاتجاهات في {articles|قسم المقالات} لدينا.'),
+                          ('h2', 'قائمة مهامك الخاصة بتريكو اليوم'),
+                          ('p',
+                           'قبل الثانية مساءً، حرّر مساحة تخزين، وتزوّد بكرات Poké Ball وتوت '
+                           'Pinap، وقرّر أين ستمشي. ومن الثانية إلى الخامسة مساءً، اصطد كل شيء، '
+                           'وشغّل البخور، وضع وحدات الجذب حيث يتجمع المدربون الآخرون، والتقط صورة '
+                           'من أجل الظهور المفاجئ. وبين الخامسة والتاسعة مساءً، قيّم أفضل ما لديك '
+                           'من تريكو، وطوّر Grovyle الذي اخترته إلى Sceptile بهجمة Frenzy Plant، '
+                           'واستخدم نقاط PokéStop المزودة بوحدات جذب لأي محاولات أخيرة للامع. وإذا '
+                           'أفسد الطقس الخطة، فيمكن إشباع رغبة الجمع نفسها في الداخل مع '
+                           '{game:capybara-tycoon|Capybara Tycoon} أو بقية ألعابنا المجانية '
+                           'أونلاين، دون حاجة إلى تنزيل.'),
+                          ('h2', 'الأسئلة الشائعة عن يوم مجتمع تريكو الكلاسيكي في Pokémon GO'),
+                          ('p',
+                           'متى يقام يوم مجتمع تريكو الكلاسيكي؟ اليوم السبت 2 يناير 2027 من '
+                           'الثانية إلى الخامسة مساءً بالتوقيت المحلي، مع استمرار نافذة تطور '
+                           'Frenzy Plant ومكافأة وحدات الجذب حتى التاسعة مساءً بالتوقيت المحلي.'),
+                          ('p',
+                           'كيف أحصل على Frenzy Plant في Sceptile؟ طوّر Grovyle إلى Sceptile بين '
+                           'الثانية والتاسعة مساءً بالتوقيت المحلي اليوم وسيعرف تلقائياً الهجمة '
+                           'المشحونة Frenzy Plant، بقوة مئة نقطة في معارك المدربين والصالات '
+                           'والغارات. وخارج النافذة ستحتاج إلى آلة تقنية مشحونة نخبوية.'),
+                          ('p',
+                           'ما المكافآت؟ نقاط خبرة ثلاثية لصيد البوكيمون، وبخور يدوم ثلاث ساعات '
+                           'عند تفعيله خلال الحدث (باستثناء بخور المغامرة اليومي)، ووحدات جذب تدوم '
+                           'ساعة واحدة وتجذب تريكو حتى التاسعة مساءً، ومفاجأة عند التقاط الصور، '
+                           'وفرص معززة للامع مع احتمال خلفية خاصة.'),
+                          ('p',
+                           'هل أحتاج إلى التذكرة المدفوعة؟ لا. يضيف البحث الخاص بسعر 1.99 دولار '
+                           'مواجهات مضمونة بخلفية خاصة وتصريح معركة مميزاً وحلوى نادرة XL، لكن '
+                           'تريكو اللامع ونقاط الخبرة الثلاثية وFrenzy Plant كلها مجانية.')],
+                 'excerpt': 'تفتتح Pokémon GO عام 2027 بيوم مجتمع تريكو الكلاسيكي اليوم السبت 2 '
+                            'يناير من الثانية إلى الخامسة مساءً بالتوقيت المحلي: فرص أعلى للامع، '
+                            'ونقاط خبرة صيد ثلاثية، وبخور لثلاث ساعات، ونافذة تطور للحصول على '
+                            'Sceptile بهجمة Frenzy Plant حتى التاسعة مساءً.',
+                 'seo_desc': 'يقام يوم مجتمع تريكو الكلاسيكي اليوم من الثانية إلى الخامسة مساءً '
+                             'بالتوقيت المحلي في Pokémon GO مع تريكو اللامع ونقاط خبرة صيد ثلاثية '
+                             'ووحدات جذب حتى التاسعة مساءً وSceptile بهجمة Frenzy Plant. دليل كامل '
+                             'وألعاب مجانية أونلاين.',
+                 'seo_title': 'يوم مجتمع تريكو الكلاسيكي في Pokémon GO 2 يناير 2027: اللامع '
+                              'والمكافآت وFrenzy Plant | ألعاب مجانية أونلاين',
+                 'title': 'يوم مجتمع تريكو الكلاسيكي في Pokémon GO اليوم: مطاردة اللامع ونقاط خبرة '
+                          'ثلاثية وSceptile بهجمة Frenzy Plant حتى التاسعة مساءً'},
+          'en': {'body': [('p',
+                           'Pokémon GO starts the new year the way its community likes best: '
+                           'together, outdoors, and chasing a Shiny. The Pokémon GO Treecko '
+                           'Community Day Classic takes place today, Saturday 2 January 2027, from '
+                           '2:00 to 5:00 PM local time, putting the Wood Gecko Pokémon at the '
+                           'centre of the first Community Day of 2027. For three hours Treecko '
+                           'will appear far more often in the wild, with boosted Shiny odds and a '
+                           'chance of a Special Background, while triple catch XP turns every '
+                           'throw into serious progress. If you love free online games built '
+                           'around collecting, evolving and short daily sessions, this is the '
+                           'mobile event to plan your afternoon around — and the most important '
+                           'deadline is not 5 PM, but 9 PM.'),
+                          ('h2', 'When is Treecko Community Day Classic?'),
+                          ('p',
+                           'The main event runs from 2:00 to 5:00 PM local time on Saturday 2 '
+                           'January 2027, wherever you play. Community Day Classic events bring '
+                           'back a featured Pokémon from an earlier Community Day, giving newer '
+                           'Trainers a second chance at its Shiny form and its exclusive Charged '
+                           'Attack, and giving veterans a reason to hunt for a better specimen. '
+                           'Treecko is a Grass-type starter, so expect parks, green spaces and '
+                           'PokéStop-dense streets to fill with Trainers walking the same loops.'),
+                          ('p',
+                           'Two bonuses deliberately outlast the three-hour window. Evolving '
+                           'Grovyle into Sceptile works for the featured attack from 2:00 PM until '
+                           '9:00 PM local time, and regular Lure Modules keep attracting Treecko '
+                           'over that same extended period. That design matters if you work on '
+                           'Saturdays: even if you miss the main spawns, a lured PokéStop in the '
+                           'early evening can still produce Treecko with boosted Shiny odds and a '
+                           'possible Special Background.'),
+                          ('h2', 'Frenzy Plant: the real prize of the day'),
+                          ('p',
+                           'The headline reward is Frenzy Plant, the exclusive Charged Attack that '
+                           'Sceptile learns only when evolved from Grovyle during the event '
+                           'window, from 2:00 to 9:00 PM local time. Frenzy Plant has 100 power in '
+                           'Trainer Battles and 100 power in Gyms and raids, making it the move '
+                           'that turns Sceptile from a collector piece into a genuine Grass-type '
+                           'attacker. Guides covering the event recommend pairing it with Fury '
+                           'Cutter as the Fast Move for the strongest damage output, especially '
+                           'once Mega Sceptile enters the picture as one of the best Grass '
+                           'attackers in the game.'),
+                          ('p',
+                           'The practical rule is simple: catch first, appraise second, evolve '
+                           'last. Spend the three hours gathering Treecko and Candy — evolving all '
+                           'the way costs 25 Candy to reach Grovyle and another 100 to reach '
+                           'Sceptile, so 125 in total per Pokémon — then use the calmer hours '
+                           'before 9 PM to pick your best candidates. A perfect Treecko has '
+                           '15/15/15 IVs, and event guides note CP benchmarks around 902 for a '
+                           'level 30 wild catch and 977 for a weather-boosted level 35 catch. '
+                           'Evolving in a panic at 4:58 PM is how good Candy gets wasted; the '
+                           'window to 9 PM exists precisely so you do not have to.'),
+                          ('h2', 'All the event bonuses explained'),
+                          ('p',
+                           'During the three main hours, catching Pokémon awards triple XP, which '
+                           'makes this one of the fastest levelling windows of the month, '
+                           'especially combined with a Lucky Egg. Incense activated during the '
+                           'event lasts three hours instead of the usual duration, although Daily '
+                           'Adventure Incense is excluded. Lure Modules activated during the event '
+                           'last one hour, and from 2:00 to 9:00 PM they may attract Treecko, '
+                           'extending the hunt well past the official end. Taking snapshots during '
+                           'the event triggers a surprise photobomb, and event Field Research '
+                           'rewards Stardust, Great Balls and further Treecko encounters that may '
+                           'carry the Special Background.'),
+                          ('p',
+                           'There is also an optional paid Special Research ticket for US$1.99, or '
+                           'the equivalent local pricing tier, which includes three guaranteed '
+                           'encounters with Treecko sporting Special Backgrounds, a Premium Battle '
+                           'Pass, a Rare Candy XL and more rewards. A Web Store version of the box '
+                           'adds five Ultra Balls at the same price. The ticket is genuinely '
+                           'optional: Shiny Treecko, triple XP and Frenzy Plant are all available '
+                           'without paying anything, which keeps the day true to the free-to-play '
+                           'spirit that also powers our {cat:arcade|free arcade games} and the '
+                           'wider world of free online games.'),
+                          ('h2', 'How to hunt Shiny Treecko efficiently'),
+                          ('p',
+                           'Shiny odds are boosted for the featured Pokémon at every Community '
+                           'Day, and with Treecko spawning constantly, a focused three hours gives '
+                           'you a strong chance of finding at least one. The efficient approach is '
+                           'to keep moving between spawn points rather than camping one spot, '
+                           'quick-catch everything, and check each Treecko rather than battling '
+                           'every catch animation to the end. If you can Mega Evolve a Grass-type '
+                           'such as Venusaur, Victreebel, Sceptile, Abomasnow or Chesnaught — or '
+                           'use Primal Reversion on Groudon — you will earn additional Treecko '
+                           'Candy per catch, which adds up fast across hundreds of encounters.'),
+                          ('p',
+                           'One honest warning from event guides: shiny Treecko, Grovyle and '
+                           'Sceptile shift between shades of green, with only small flashes of '
+                           'red, so the difference can be subtle in bright sunlight. Turn your '
+                           'screen brightness up, and check the Shiny icon rather than trusting '
+                           'your eyes alone. That little moment of squinting at a phone in a park '
+                           'is, in its own way, the modern version of the collecting instinct '
+                           'behind classics in our {cat:puzzle|puzzle games} category: spot the '
+                           'rare one, grab it before it disappears.'),
+                          ('h2', 'Why Community Day still matters in 2027'),
+                          ('p',
+                           'Community Day remains one of the smartest formats in mobile gaming '
+                           'because it turns a phone game into a real-world appointment. A fixed '
+                           'three-hour window, a single featured species, boosted Shiny odds and '
+                           'an exclusive move create urgency without demanding a purchase, and the '
+                           'extended evolution and Lure windows soften the schedule for people who '
+                           'cannot play at 2 PM sharp. It is live-service design at its most '
+                           'human: the reward is not only the Pokémon, but the walk, the park and '
+                           'the other Trainers on the same path.'),
+                          ('p',
+                           'That formula also explains why Pokémon GO keeps returning to the top '
+                           'of mobile charts around its big events, years after launch. Few '
+                           'Android and iOS games can still move millions of players into the '
+                           'street on a Saturday afternoon with a single announcement. Browser '
+                           'gaming borrows the same lesson in miniature — short sessions, clear '
+                           'goals, a reason to come back tomorrow — which is why instant titles '
+                           'like {game:jewel-quest|Jewel Quest} and {game:snake-arena|Snake Arena} '
+                           'work so well between bigger mobile events. You can follow more of '
+                           'these trends in our {articles|articles section}.'),
+                          ('h2', 'Your Treecko checklist for today'),
+                          ('p',
+                           'Before 2 PM, clear storage space, stock up on Poké Balls and Pinap '
+                           'Berries, and decide where you will walk. From 2 to 5 PM, catch '
+                           'everything, run Incense, drop Lures where other Trainers gather, and '
+                           'take a snapshot for the photobomb. Between 5 and 9 PM, appraise your '
+                           'best Treecko, evolve your chosen Grovyle into a Frenzy Plant Sceptile, '
+                           'and use lured PokéStops for any last Shiny attempts. And if the '
+                           'weather ruins the plan, the same collecting itch can be scratched '
+                           'indoors with {game:capybara-tycoon|Capybara Tycoon} or the rest of our '
+                           'free online games, no download needed.'),
+                          ('h2', 'Pokémon GO Treecko Community Day Classic FAQ'),
+                          ('p',
+                           'When is Treecko Community Day Classic? Today, Saturday 2 January 2027, '
+                           'from 2:00 to 5:00 PM local time, with the Frenzy Plant evolution '
+                           'window and Lure Module bonus running until 9:00 PM local time.'),
+                          ('p',
+                           'How do I get Frenzy Plant on Sceptile? Evolve Grovyle into Sceptile '
+                           'between 2:00 and 9:00 PM local time today and it will automatically '
+                           'know the Charged Attack Frenzy Plant, with 100 power in Trainer '
+                           'Battles, Gyms and raids. Outside the window you would need an Elite '
+                           'Charged TM.'),
+                          ('p',
+                           'What are the bonuses? Triple XP for catching Pokémon, Incense lasting '
+                           'three hours when activated during the event (Daily Adventure Incense '
+                           'excluded), Lure Modules lasting one hour and attracting Treecko until '
+                           '9 PM, a snapshot surprise, and boosted Shiny odds with a chance of a '
+                           'Special Background.'),
+                          ('p',
+                           'Do I need the paid ticket? No. The US$1.99 Special Research adds '
+                           'guaranteed Special Background encounters, a Premium Battle Pass and a '
+                           'Rare Candy XL, but Shiny Treecko, triple XP and Frenzy Plant are all '
+                           'free.')],
+                 'excerpt': 'Pokémon GO opens 2027 with Treecko Community Day Classic today, '
+                            'Saturday 2 January, from 2 to 5 PM local time: boosted Shiny odds, '
+                            'triple catch XP, three-hour Incense and a Frenzy Plant Sceptile '
+                            'evolution window until 9 PM.',
+                 'seo_desc': 'Treecko Community Day Classic runs today 2-5 PM local time in '
+                             'Pokémon GO with Shiny Treecko, 3x catch XP, Lures until 9 PM and '
+                             'Frenzy Plant Sceptile. Full guide plus free online games.',
+                 'seo_title': 'Pokémon GO Treecko Community Day Classic 2 Jan 2027: Shiny, '
+                              'Bonuses, Frenzy Plant | Free Online Games',
+                 'title': 'Pokémon GO Treecko Community Day Classic Today: Shiny Hunt, Triple XP '
+                          'and Frenzy Plant Sceptile Until 9 PM'},
+          'es': {'body': [('p',
+                           'Pokémon GO empieza el año nuevo como más le gusta a su comunidad: en '
+                           'grupo, al aire libre y a la caza de un variocolor. El Día de la '
+                           'Comunidad Clásico de Treecko en Pokémon GO se celebra hoy, sábado 2 de '
+                           'enero de 2027, de 14:00 a 17:00 hora local, y pone al Pokémon Gecko '
+                           'Bosque en el centro del primer Día de la Comunidad de 2027. Durante '
+                           'tres horas, Treecko aparecerá con mucha más frecuencia en estado '
+                           'salvaje, con una mayor probabilidad de ser variocolor y la posibilidad '
+                           'de llevar un Fondo Especial, mientras que el triple XP por captura '
+                           'convierte cada lanzamiento en un avance importante. Si te gustan los '
+                           'juegos gratis online basados en coleccionar, evolucionar y jugar '
+                           'sesiones cortas cada día, este es el evento móvil en torno al que '
+                           'organizar tu tarde, y la hora límite más importante no son las 17:00, '
+                           'sino las 21:00.'),
+                          ('h2', '¿Cuándo es el Día de la Comunidad Clásico de Treecko?'),
+                          ('p',
+                           'El evento principal se desarrolla de 14:00 a 17:00 hora local el '
+                           'sábado 2 de enero de 2027, juegues donde juegues. Los Días de la '
+                           'Comunidad Clásicos traen de vuelta a un Pokémon destacado de un Día de '
+                           'la Comunidad anterior, lo que da a los Entrenadores más nuevos una '
+                           'segunda oportunidad de conseguir su forma variocolor y su ataque '
+                           'cargado exclusivo, y a los veteranos un motivo para buscar un ejemplar '
+                           'mejor. Treecko es un inicial de tipo Planta, así que cabe esperar que '
+                           'los parques, las zonas verdes y las calles con muchas Poképaradas se '
+                           'llenen de Entrenadores recorriendo las mismas rutas.'),
+                          ('p',
+                           'Dos bonus duran deliberadamente más que la ventana de tres horas. '
+                           'Evolucionar a Grovyle en Sceptile permite obtener el ataque destacado '
+                           'desde las 14:00 hasta las 21:00 hora local, y los Módulos Cebo '
+                           'normales siguen atrayendo a Treecko durante ese mismo periodo '
+                           'ampliado. Este diseño importa si trabajas los sábados: aunque te '
+                           'pierdas las apariciones principales, una Poképarada con Cebo a primera '
+                           'hora de la tarde-noche todavía puede producir Treecko con mayor '
+                           'probabilidad de variocolor y un posible Fondo Especial.'),
+                          ('h2', 'Planta Feroz: el verdadero premio del día'),
+                          ('p',
+                           'La recompensa estrella es Planta Feroz, el ataque cargado exclusivo '
+                           'que Sceptile solo aprende al evolucionar desde Grovyle durante la '
+                           'ventana del evento, de 14:00 a 21:00 hora local. Planta Feroz tiene '
+                           '100 de potencia en los Combates de Entrenador y 100 de potencia en '
+                           'Gimnasios e incursiones, lo que lo convierte en el movimiento que '
+                           'transforma a Sceptile de pieza de colección en un auténtico atacante '
+                           'de tipo Planta. Las guías que cubren el evento recomiendan combinarlo '
+                           'con Corte Furia como ataque rápido para lograr el mayor daño posible, '
+                           'sobre todo cuando Mega-Sceptile entra en escena como uno de los '
+                           'mejores atacantes de tipo Planta del juego.'),
+                          ('p',
+                           'La regla práctica es sencilla: primero captura, después valora y al '
+                           'final evoluciona. Dedica las tres horas a reunir Treecko y Caramelos '
+                           '—evolucionar por completo cuesta 25 Caramelos hasta Grovyle y otros '
+                           '100 hasta Sceptile, 125 en total por Pokémon— y luego aprovecha las '
+                           'horas más tranquilas antes de las 21:00 para elegir a tus mejores '
+                           'candidatos. Un Treecko perfecto tiene unos IV de 15/15/15, y las guías '
+                           'del evento señalan referencias de PC en torno a 902 para una captura '
+                           'salvaje de nivel 30 y 977 para una captura de nivel 35 potenciada por '
+                           'el clima. Evolucionar con prisas a las 16:58 es la forma de '
+                           'desperdiciar buenos Caramelos; la ventana hasta las 21:00 existe '
+                           'precisamente para que no tengas que hacerlo.'),
+                          ('h2', 'Todos los bonus del evento, explicados'),
+                          ('p',
+                           'Durante las tres horas principales, capturar Pokémon otorga el triple '
+                           'de XP, lo que convierte este momento en una de las ventanas de subida '
+                           'de nivel más rápidas del mes, sobre todo si se combina con un Huevo '
+                           'Suerte. El Incienso activado durante el evento dura tres horas en '
+                           'lugar de su duración habitual, aunque el Incienso de Aventura Diaria '
+                           'queda excluido. Los Módulos Cebo activados durante el evento duran una '
+                           'hora y, de 14:00 a 21:00, pueden atraer a Treecko, prolongando la caza '
+                           'mucho más allá del final oficial. Hacer instantáneas durante el evento '
+                           'activa una fotobomba sorpresa, y la Investigación de campo del evento '
+                           'recompensa con Polvo Estelar, Super Balls y más encuentros con Treecko '
+                           'que pueden llevar el Fondo Especial.'),
+                          ('p',
+                           'También hay una entrada opcional de pago para una Investigación '
+                           'especial por 1,99 dólares estadounidenses, o el nivel de precio local '
+                           'equivalente, que incluye tres encuentros garantizados con Treecko con '
+                           'Fondos Especiales, un Pase de Combate Premium, un Caramelo Raro XL y '
+                           'más recompensas. Una versión de la caja en la tienda web añade cinco '
+                           'Ultra Balls por el mismo precio. La entrada es realmente opcional: '
+                           'Treecko variocolor, el triple XP y Planta Feroz están disponibles sin '
+                           'pagar nada, lo que mantiene la jornada fiel al espíritu gratuito que '
+                           'también impulsa nuestros {cat:arcade|juegos arcade gratis} y el amplio '
+                           'mundo de los juegos gratis online.'),
+                          ('h2', 'Cómo cazar a Treecko variocolor de forma eficiente'),
+                          ('p',
+                           'La probabilidad de variocolor aumenta para el Pokémon destacado en '
+                           'cada Día de la Comunidad y, con Treecko apareciendo sin parar, tres '
+                           'horas bien aprovechadas te dan muchas posibilidades de encontrar al '
+                           'menos uno. El método eficiente consiste en seguir moviéndote entre '
+                           'puntos de aparición en lugar de quedarte en un solo sitio, capturar '
+                           'todo rápidamente y comprobar cada Treecko en vez de ver hasta el final '
+                           'la animación de cada captura. Si puedes megaevolucionar a un Pokémon '
+                           'de tipo Planta como Venusaur, Victreebel, Sceptile, Abomasnow o '
+                           'Chesnaught —o usar la Regresión Primigenia con Groudon—, ganarás '
+                           'Caramelos de Treecko adicionales por captura, algo que suma muy rápido '
+                           'a lo largo de cientos de encuentros.'),
+                          ('p',
+                           'Un aviso honesto de las guías del evento: Treecko, Grovyle y Sceptile '
+                           'variocolor cambian entre tonos de verde, con solo pequeños destellos '
+                           'rojos, así que la diferencia puede ser sutil bajo la luz intensa del '
+                           'sol. Sube el brillo de la pantalla y fíjate en el icono de variocolor '
+                           'en lugar de confiar solo en tus ojos. Ese pequeño momento '
+                           'entrecerrando los ojos ante un móvil en un parque es, a su manera, la '
+                           'versión moderna del instinto coleccionista que hay detrás de los '
+                           'clásicos de nuestra categoría de {cat:puzzle|juegos de puzles}: '
+                           'localizar el raro y atraparlo antes de que desaparezca.'),
+                          ('h2', 'Por qué el Día de la Comunidad sigue importando en 2027'),
+                          ('p',
+                           'El Día de la Comunidad sigue siendo uno de los formatos más '
+                           'inteligentes de los juegos móviles porque convierte un juego de móvil '
+                           'en una cita en el mundo real. Una ventana fija de tres horas, una sola '
+                           'especie destacada, una mayor probabilidad de variocolor y un '
+                           'movimiento exclusivo crean urgencia sin exigir una compra, y las '
+                           'ventanas ampliadas de evolución y de Módulos Cebo suavizan el horario '
+                           'para quienes no pueden jugar justo a las 14:00. Es el diseño de '
+                           'servicio en vivo en su versión más humana: la recompensa no es solo el '
+                           'Pokémon, sino también el paseo, el parque y los demás Entrenadores que '
+                           'recorren el mismo camino.'),
+                          ('p',
+                           'Esa fórmula también explica por qué Pokémon GO sigue volviendo a lo '
+                           'más alto de las listas móviles con sus grandes eventos, años después '
+                           'de su lanzamiento. Pocos juegos de Android e iOS pueden todavía sacar '
+                           'a millones de jugadores a la calle un sábado por la tarde con un solo '
+                           'anuncio. Los juegos de navegador toman la misma lección en miniatura '
+                           '—sesiones cortas, objetivos claros y un motivo para volver mañana—, y '
+                           'por eso los títulos instantáneos como {game:jewel-quest|Jewel Quest} y '
+                           '{game:snake-arena|Snake Arena} funcionan tan bien entre los grandes '
+                           'eventos móviles. Puedes seguir más tendencias como esta en nuestra '
+                           '{articles|sección de artículos}.'),
+                          ('h2', 'Tu lista de Treecko para hoy'),
+                          ('p',
+                           'Antes de las 14:00, libera espacio de almacenamiento, haz acopio de '
+                           'Poké Balls y Bayas Pinia, y decide por dónde caminarás. De 14:00 a '
+                           '17:00, captura todo, usa Incienso, coloca Módulos Cebo donde se reúnan '
+                           'otros Entrenadores y haz una instantánea para la fotobomba. Entre las '
+                           '17:00 y las 21:00, valora tus mejores Treecko, evoluciona el Grovyle '
+                           'elegido en un Sceptile con Planta Feroz y aprovecha las Poképaradas '
+                           'con Cebo para los últimos intentos de variocolor. Y si el tiempo '
+                           'arruina el plan, ese mismo gusanillo coleccionista puede calmarse en '
+                           'casa con {game:capybara-tycoon|Capybara Tycoon} o con el resto de '
+                           'nuestros juegos gratis online, sin necesidad de descargar nada.'),
+                          ('h2',
+                           'Preguntas frecuentes sobre el Día de la Comunidad Clásico de Treecko '
+                           'en Pokémon GO'),
+                          ('p',
+                           '¿Cuándo es el Día de la Comunidad Clásico de Treecko? Hoy, sábado 2 de '
+                           'enero de 2027, de 14:00 a 17:00 hora local, con la ventana de '
+                           'evolución para Planta Feroz y el bonus de los Módulos Cebo activos '
+                           'hasta las 21:00 hora local.'),
+                          ('p',
+                           '¿Cómo consigo Planta Feroz en Sceptile? Evoluciona a Grovyle en '
+                           'Sceptile hoy entre las 14:00 y las 21:00 hora local y conocerá '
+                           'automáticamente el ataque cargado Planta Feroz, con 100 de potencia en '
+                           'Combates de Entrenador, Gimnasios e incursiones. Fuera de esa ventana '
+                           'necesitarías una MT de ataque cargado élite.'),
+                          ('p',
+                           '¿Cuáles son los bonus? Triple XP por capturar Pokémon, Incienso de '
+                           'tres horas al activarlo durante el evento (Incienso de Aventura Diaria '
+                           'excluido), Módulos Cebo de una hora que atraen a Treecko hasta las '
+                           '21:00, una sorpresa en las instantáneas y mayor probabilidad de '
+                           'variocolor con posibilidad de Fondo Especial.'),
+                          ('p',
+                           '¿Necesito la entrada de pago? No. La Investigación especial de 1,99 '
+                           'dólares añade encuentros garantizados con Fondo Especial, un Pase de '
+                           'Combate Premium y un Caramelo Raro XL, pero Treecko variocolor, el '
+                           'triple XP y Planta Feroz son totalmente gratis.')],
+                 'excerpt': 'Pokémon GO abre 2027 con el Día de la Comunidad Clásico de Treecko '
+                            'hoy, sábado 2 de enero, de 14:00 a 17:00 hora local: más probabilidad '
+                            'de variocolor, triple XP por captura, Incienso de tres horas y una '
+                            'ventana para evolucionar a Sceptile con Planta Feroz hasta las 21:00.',
+                 'seo_desc': 'El Día de la Comunidad Clásico de Treecko se celebra hoy de 14:00 a '
+                             '17:00 hora local en Pokémon GO con Treecko variocolor, triple XP por '
+                             'captura, Módulos Cebo hasta las 21:00 y Sceptile con Planta Feroz. '
+                             'Guía completa y juegos gratis online.',
+                 'seo_title': 'Día de la Comunidad Clásico de Treecko en Pokémon GO 2 ene 2027: '
+                              'variocolor, bonus y Planta Feroz | Juegos gratis online',
+                 'title': 'Día de la Comunidad Clásico de Treecko en Pokémon GO hoy: caza '
+                          'variocolor, triple XP y Sceptile con Planta Feroz hasta las 21:00'},
+          'fr': {'body': [('p',
+                           "Pokémon GO commence la nouvelle année comme sa communauté l'aime le "
+                           "plus : ensemble, en plein air, à la chasse d'un Chromatique. La "
+                           "Journée Communauté Classique d'Arcko dans Pokémon GO a lieu "
+                           "aujourd'hui, samedi 2 janvier 2027, de 14 h à 17 h heure locale, et "
+                           'place le Pokémon Gekko Bois au centre de la première Journée '
+                           'Communauté de 2027. Pendant trois heures, Arcko apparaîtra beaucoup '
+                           "plus souvent à l'état sauvage, avec des chances de Chromatique "
+                           'augmentées et une possibilité de Fond Spécial, tandis que le triple XP '
+                           'de capture transformera chaque lancer en vrai progrès. Si vous aimez '
+                           "les jeux gratuits en ligne centrés sur la collection, l'évolution et "
+                           "de courtes sessions quotidiennes, c'est l'événement mobile autour "
+                           "duquel organiser votre après-midi — et l'heure limite la plus "
+                           "importante n'est pas 17 h, mais 21 h."),
+                          ('h2', "Quand a lieu la Journée Communauté Classique d'Arcko ?"),
+                          ('p',
+                           "L'événement principal se déroule de 14 h à 17 h heure locale le samedi "
+                           '2 janvier 2027, où que vous jouiez. Les Journées Communauté Classiques '
+                           "font revenir un Pokémon vedette d'une ancienne Journée Communauté, "
+                           "offrant aux Dresseurs plus récents une deuxième chance d'obtenir sa "
+                           'forme Chromatique et son Attaque Chargée exclusive, et aux vétérans '
+                           'une raison de chercher un meilleur spécimen. Arcko est un starter de '
+                           'type Plante, alors attendez-vous à voir les parcs, les espaces verts '
+                           'et les rues riches en PokéStops se remplir de Dresseurs suivant les '
+                           'mêmes boucles.'),
+                          ('p',
+                           'Deux bonus dépassent volontairement la fenêtre de trois heures. '
+                           "L'évolution de Massko en Jungko fonctionne pour l'attaque vedette de "
+                           "14 h jusqu'à 21 h heure locale, et les Modules Leurre classiques "
+                           "continuent d'attirer Arcko pendant cette même période prolongée. Ce "
+                           'choix compte si vous travaillez le samedi : même si vous manquez les '
+                           'apparitions principales, un PokéStop avec Leurre en début de soirée '
+                           'peut encore produire des Arcko avec des chances de Chromatique '
+                           'augmentées et un Fond Spécial possible.'),
+                          ('h2', 'Végé-Attaque : le vrai prix de la journée'),
+                          ('p',
+                           "La récompense phare est Végé-Attaque, l'Attaque Chargée exclusive que "
+                           "Jungko apprend uniquement lorsqu'il évolue depuis Massko pendant la "
+                           "fenêtre de l'événement, de 14 h à 21 h heure locale. Végé-Attaque a "
+                           'une puissance de 100 dans les Combats de Dresseurs et de 100 dans les '
+                           "Arènes et les Raids, ce qui en fait l'attaque qui transforme Jungko, "
+                           "d'une pièce de collection, en véritable attaquant de type Plante. Les "
+                           "guides qui couvrent l'événement recommandent de l'associer à Taillade "
+                           'comme Attaque Immédiate pour obtenir les dégâts les plus élevés, '
+                           "surtout une fois que Méga-Jungko entre en scène comme l'un des "
+                           'meilleurs attaquants Plante du jeu.'),
+                          ('p',
+                           "La règle pratique est simple : capturer d'abord, évaluer ensuite, "
+                           'évoluer en dernier. Consacrez les trois heures à rassembler Arcko et '
+                           "Bonbons — évoluer jusqu'au bout coûte 25 Bonbons pour atteindre Massko "
+                           'et 100 de plus pour atteindre Jungko, soit 125 au total par Pokémon — '
+                           'puis utilisez les heures plus calmes avant 21 h pour choisir vos '
+                           'meilleurs candidats. Un Arcko parfait a des IV de 15/15/15, et les '
+                           "guides de l'événement indiquent des repères de PC autour de 902 pour "
+                           'une capture sauvage de niveau 30 et de 977 pour une capture de niveau '
+                           "35 boostée par la météo. Évoluer dans la panique à 16 h 58, c'est "
+                           "ainsi que l'on gaspille de bons Bonbons ; la fenêtre jusqu'à 21 h "
+                           "existe précisément pour que vous n'ayez pas à le faire."),
+                          ('h2', "Tous les bonus de l'événement expliqués"),
+                          ('p',
+                           'Pendant les trois heures principales, capturer des Pokémon rapporte un '
+                           "triple XP, ce qui en fait l'une des fenêtres de progression les plus "
+                           "rapides du mois, surtout combinée à un Œuf Chance. L'Encens activé "
+                           "pendant l'événement dure trois heures au lieu de la durée habituelle, "
+                           "même si l'Encens d'Aventure Quotidienne est exclu. Les Modules Leurre "
+                           "activés pendant l'événement durent une heure et, de 14 h à 21 h, ils "
+                           'peuvent attirer Arcko, prolongeant la chasse bien après la fin '
+                           "officielle. Prendre des clichés pendant l'événement déclenche une "
+                           "photobombe surprise, et les Études de Terrain de l'événement "
+                           "récompensent avec de la Poussière d'Étoile, des Super Balls et "
+                           "d'autres rencontres d'Arcko qui peuvent porter le Fond Spécial."),
+                          ('p',
+                           "Il existe aussi un ticket optionnel payant d'Étude Spéciale à 1,99 $ "
+                           'US, ou le palier de prix local équivalent, qui comprend trois '
+                           'rencontres garanties avec des Arcko arborant des Fonds Spéciaux, un '
+                           "Passe de Combat Premium, un Super Bonbon XL et d'autres récompenses. "
+                           'Une version de la boîte dans la boutique en ligne ajoute cinq Hyper '
+                           'Balls au même prix. Le ticket est vraiment optionnel : Arcko '
+                           'Chromatique, le triple XP et Végé-Attaque sont tous disponibles sans '
+                           "rien payer, ce qui garde la journée fidèle à l'esprit gratuit qui "
+                           "anime aussi nos {cat:arcade|jeux d'arcade gratuits} et le monde plus "
+                           'large des jeux gratuits en ligne.'),
+                          ('h2', 'Comment chasser Arcko Chromatique efficacement'),
+                          ('p',
+                           'Les chances de Chromatique sont augmentées pour le Pokémon vedette '
+                           'lors de chaque Journée Communauté et, Arcko apparaissant constamment, '
+                           "trois heures bien ciblées vous donnent une forte chance d'en trouver "
+                           "au moins un. L'approche efficace consiste à continuer à bouger entre "
+                           "les points d'apparition plutôt que de camper au même endroit, à "
+                           'capturer rapidement tout ce qui se présente et à vérifier chaque Arcko '
+                           "au lieu de regarder chaque animation de capture jusqu'au bout. Si vous "
+                           'pouvez faire Méga-Évoluer un type Plante comme Florizarre, Empiflor, '
+                           'Jungko, Blizzaroi ou Blindépique — ou utiliser la Primo-résurgence sur '
+                           'Groudon — vous gagnerez des Bonbons Arcko supplémentaires à chaque '
+                           "capture, ce qui s'accumule vite sur des centaines de rencontres."),
+                          ('p',
+                           "Un avertissement honnête venu des guides de l'événement : Arcko, "
+                           'Massko et Jungko Chromatiques changent entre des nuances de vert, avec '
+                           'seulement de petits éclats de rouge, donc la différence peut être '
+                           'subtile en plein soleil. Augmentez la luminosité de votre écran et '
+                           "vérifiez l'icône Chromatique plutôt que de vous fier uniquement à vos "
+                           'yeux. Ce petit moment à plisser les yeux sur un téléphone dans un parc '
+                           "est, à sa façon, la version moderne de l'instinct de collection "
+                           'derrière les classiques de notre catégorie {cat:puzzle|jeux de puzzle} '
+                           ": repérer le rare et l'attraper avant qu'il disparaisse."),
+                          ('h2', 'Pourquoi la Journée Communauté compte encore en 2027'),
+                          ('p',
+                           "La Journée Communauté reste l'un des formats les plus intelligents du "
+                           "jeu mobile parce qu'elle transforme un jeu sur téléphone en "
+                           'rendez-vous dans le monde réel. Une fenêtre fixe de trois heures, une '
+                           'seule espèce vedette, des chances de Chromatique augmentées et une '
+                           "attaque exclusive créent un sentiment d'urgence sans exiger d'achat, "
+                           "et les fenêtres prolongées d'évolution et de Leurre adoucissent "
+                           "l'horaire pour ceux qui ne peuvent pas jouer à 14 h pile. C'est du "
+                           "live-service dans ce qu'il a de plus humain : la récompense n'est pas "
+                           'seulement le Pokémon, mais la marche, le parc et les autres Dresseurs '
+                           'sur le même chemin.'),
+                          ('p',
+                           'Cette formule explique aussi pourquoi Pokémon GO continue de revenir '
+                           'au sommet des classements mobiles autour de ses grands événements, des '
+                           'années après son lancement. Peu de jeux Android et iOS peuvent encore '
+                           'faire descendre des millions de joueurs dans la rue un samedi '
+                           'après-midi avec une seule annonce. Le jeu sur navigateur emprunte la '
+                           'même leçon en miniature — sessions courtes, objectifs clairs, une '
+                           "raison de revenir demain — et c'est pourquoi des titres instantanés "
+                           'comme {game:jewel-quest|Jewel Quest} et {game:snake-arena|Snake Arena} '
+                           'fonctionnent si bien entre les grands événements mobiles. Vous pouvez '
+                           'suivre davantage ces tendances dans notre {articles|section '
+                           'articles}.'),
+                          ('h2', "Votre liste Arcko pour aujourd'hui"),
+                          ('p',
+                           "Avant 14 h, libérez de l'espace de stockage, faites le plein de Poké "
+                           'Balls et de Baies Nanana, et décidez où vous marcherez. De 14 h à 17 '
+                           "h, capturez tout, lancez un Encens, posez des Leurres là où d'autres "
+                           'Dresseurs se rassemblent et prenez un cliché pour la photobombe. Entre '
+                           '17 h et 21 h, évaluez vos meilleurs Arcko, faites évoluer le Massko '
+                           'choisi en Jungko Végé-Attaque et utilisez les PokéStops avec Leurre '
+                           "pour d'ultimes tentatives de Chromatique. Et si la météo ruine le "
+                           "plan, la même envie de collection peut être satisfaite à l'intérieur "
+                           'avec {game:capybara-tycoon|Capybara Tycoon} ou le reste de nos jeux '
+                           'gratuits en ligne, sans téléchargement nécessaire.'),
+                          ('h2', "FAQ sur la Journée Communauté Classique d'Arcko dans Pokémon GO"),
+                          ('p',
+                           "Quand a lieu la Journée Communauté Classique d'Arcko ? Aujourd'hui, "
+                           'samedi 2 janvier 2027, de 14 h à 17 h heure locale, avec la fenêtre '
+                           "d'évolution Végé-Attaque et le bonus des Modules Leurre jusqu'à 21 h "
+                           'heure locale.'),
+                          ('p',
+                           'Comment obtenir Végé-Attaque sur Jungko ? Faites évoluer Massko en '
+                           "Jungko entre 14 h et 21 h heure locale aujourd'hui et il connaîtra "
+                           "automatiquement l'Attaque Chargée Végé-Attaque, d'une puissance de 100 "
+                           'dans les Combats de Dresseurs, les Arènes et les Raids. En dehors de '
+                           "la fenêtre, il vous faudrait une CT Attaque Chargée d'Élite."),
+                          ('p',
+                           'Quels sont les bonus ? Triple XP pour la capture de Pokémon, Encens '
+                           "durant trois heures lorsqu'il est activé pendant l'événement (Encens "
+                           "d'Aventure Quotidienne exclu), Modules Leurre durant une heure et "
+                           "attirant Arcko jusqu'à 21 h, une surprise en cliché et des chances de "
+                           'Chromatique augmentées avec une possibilité de Fond Spécial.'),
+                          ('p',
+                           "Ai-je besoin du ticket payant ? Non. L'Étude Spéciale à 1,99 $ US "
+                           'ajoute des rencontres garanties avec Fond Spécial, un Passe de Combat '
+                           'Premium et un Super Bonbon XL, mais Arcko Chromatique, le triple XP et '
+                           'Végé-Attaque sont tous gratuits.')],
+                 'excerpt': "Pokémon GO ouvre l'année 2027 avec la Journée Communauté Classique "
+                            "d'Arcko aujourd'hui, samedi 2 janvier, de 14 h à 17 h heure locale : "
+                            'chances de Chromatique augmentées, triple XP de capture, Encens de '
+                            "trois heures et fenêtre d'évolution vers Jungko Végé-Attaque jusqu'à "
+                            '21 h.',
+                 'seo_desc': "La Journée Communauté Classique d'Arcko a lieu aujourd'hui de 14 h à "
+                             '17 h heure locale dans Pokémon GO, avec Arcko Chromatique, XP de '
+                             "capture x3, Leurres jusqu'à 21 h et Jungko Végé-Attaque. Guide "
+                             'complet et jeux gratuits en ligne.',
+                 'seo_title': "Pokémon GO Journée Communauté Classique d'Arcko 2 janv. 2027 : "
+                              'Chromatique, bonus, Végé-Attaque | Jeux gratuits en ligne',
+                 'title': "Journée Communauté Classique d'Arcko dans Pokémon GO aujourd'hui : "
+                          "chasse au Chromatique, triple XP et Jungko Végé-Attaque jusqu'à 21 h"},
+          'pt': {'body': [('p',
+                           'O Pokémon GO começa o ano novo da forma que a sua comunidade mais '
+                           'gosta: juntos, ao ar livre e à caça de um Shiny. O Treecko Community '
+                           'Day Classic do Pokémon GO realiza-se hoje, sábado, 2 de janeiro de '
+                           '2027, das 14h00 às 17h00, hora local, colocando o Pokémon Lagartixa da '
+                           'Madeira no centro do primeiro Community Day de 2027. Durante três '
+                           'horas, o Treecko aparecerá com muito mais frequência na natureza, com '
+                           'probabilidades de Shiny aumentadas e a possibilidade de um Fundo '
+                           'Especial, enquanto o XP de captura triplo transforma cada lançamento '
+                           'num progresso a sério. Se adora jogos grátis online baseados em '
+                           'colecionar, evoluir e em sessões diárias curtas, este é o evento móvel '
+                           'à volta do qual deve planear a sua tarde — e o prazo mais importante '
+                           'não são as 17h, mas sim as 21h.'),
+                          ('h2', 'Quando é o Treecko Community Day Classic?'),
+                          ('p',
+                           'O evento principal decorre das 14h00 às 17h00, hora local, no sábado, '
+                           '2 de janeiro de 2027, onde quer que jogue. Os eventos Community Day '
+                           'Classic trazem de volta um Pokémon em destaque de um Community Day '
+                           'anterior, dando aos Treinadores mais novos uma segunda oportunidade de '
+                           'obter a sua forma Shiny e o seu Ataque Carregado exclusivo, e aos '
+                           'veteranos um motivo para caçar um exemplar melhor. O Treecko é um '
+                           'inicial do tipo Planta, por isso conte com parques, espaços verdes e '
+                           'ruas cheias de PokéStops a encherem-se de Treinadores a percorrer os '
+                           'mesmos circuitos.'),
+                          ('p',
+                           'Dois bónus sobrevivem deliberadamente à janela de três horas. Evoluir '
+                           'Grovyle para Sceptile funciona para o ataque em destaque das 14h00 até '
+                           'às 21h00, hora local, e os Módulos Atrair normais continuam a atrair '
+                           'Treecko durante esse mesmo período alargado. Este desenho importa se '
+                           'trabalha aos sábados: mesmo que perca os aparecimentos principais, um '
+                           'PokéStop com módulo ao início da noite pode ainda produzir Treecko com '
+                           'probabilidades de Shiny aumentadas e um possível Fundo Especial.'),
+                          ('h2', 'Planta Feroz: o verdadeiro prémio do dia'),
+                          ('p',
+                           'A recompensa principal é Planta Feroz, o Ataque Carregado exclusivo '
+                           'que o Sceptile aprende apenas quando evolui de Grovyle durante a '
+                           'janela do evento, das 14h00 às 21h00, hora local. Planta Feroz tem 100 '
+                           'de poder em Batalhas de Treinadores e 100 de poder em Ginásios e '
+                           'reides, o que faz dele o golpe que transforma o Sceptile de peça de '
+                           'coleção num verdadeiro atacante do tipo Planta. Os guias que cobrem o '
+                           'evento recomendam combiná-lo com Corte Furioso como Ataque Rápido para '
+                           'o maior dano possível, especialmente quando entra em cena o Mega '
+                           'Sceptile, um dos melhores atacantes Planta do jogo.'),
+                          ('p',
+                           'A regra prática é simples: primeiro apanhar, depois avaliar, só no fim '
+                           'evoluir. Passe as três horas a juntar Treecko e Doces — evoluir até ao '
+                           'fim custa 25 Doces para chegar a Grovyle e mais 100 para chegar a '
+                           'Sceptile, ou seja, 125 no total por Pokémon — e depois use as horas '
+                           'mais calmas antes das 21h para escolher os seus melhores candidatos. '
+                           'Um Treecko perfeito tem IVs de 15/15/15, e os guias do evento apontam '
+                           'valores de CP à volta de 902 para uma captura selvagem de nível 30 e '
+                           '977 para uma captura de nível 35 com bónus de clima. Evoluir em pânico '
+                           'às 16h58 é a forma de desperdiçar bons Doces; a janela até às 21h '
+                           'existe precisamente para não ter de o fazer.'),
+                          ('h2', 'Todos os bónus do evento explicados'),
+                          ('p',
+                           'Durante as três horas principais, apanhar Pokémon concede XP triplo, o '
+                           'que torna esta uma das janelas de subida de nível mais rápidas do mês, '
+                           'sobretudo combinada com um Ovo da Sorte. O Incenso ativado durante o '
+                           'evento dura três horas em vez da duração habitual, embora o Incenso de '
+                           'Aventura Diária esteja excluído. Os Módulos Atrair ativados durante o '
+                           'evento duram uma hora e, das 14h00 às 21h00, podem atrair Treecko, '
+                           'prolongando a caça muito para lá do fim oficial. Tirar fotografias '
+                           'durante o evento desencadeia uma surpresa fotográfica, e a Pesquisa de '
+                           'Campo do evento recompensa Poeira Estelar, Grandes Bolas e mais '
+                           'encontros com Treecko que podem trazer o Fundo Especial.'),
+                          ('p',
+                           'Há também um bilhete opcional pago de Pesquisa Especial por US$1,99, '
+                           'ou o escalão de preço local equivalente, que inclui três encontros '
+                           'garantidos com Treecko com Fundos Especiais, um Passe de Batalha '
+                           'Premium, um Doce Raro XL e mais recompensas. Uma versão da caixa na '
+                           'Loja Web acrescenta cinco Ultra Bolas pelo mesmo preço. O bilhete é '
+                           'verdadeiramente opcional: Treecko Shiny, XP triplo e Planta Feroz '
+                           'estão todos disponíveis sem pagar nada, o que mantém o dia fiel ao '
+                           'espírito gratuito que também alimenta os nossos {cat:arcade|jogos '
+                           'arcade grátis} e o mundo mais vasto dos jogos grátis online.'),
+                          ('h2', 'Como caçar o Treecko Shiny de forma eficiente'),
+                          ('p',
+                           'As probabilidades de Shiny são aumentadas para o Pokémon em destaque '
+                           'em todos os Community Days e, com o Treecko a aparecer constantemente, '
+                           'três horas concentradas dão-lhe uma forte possibilidade de encontrar '
+                           'pelo menos um. A abordagem eficiente é manter-se em movimento entre '
+                           'pontos de aparecimento em vez de acampar num só sítio, apanhar tudo '
+                           'rapidamente e verificar cada Treecko em vez de assistir a cada '
+                           'animação de captura até ao fim. Se puder Mega Evoluir um tipo Planta '
+                           'como Venusaur, Victreebel, Sceptile, Abomasnow ou Chesnaught — ou usar '
+                           'a Reversão Primitiva em Groudon — ganhará Doces de Treecko adicionais '
+                           'por captura, o que soma depressa ao longo de centenas de encontros.'),
+                          ('p',
+                           'Um aviso honesto dos guias do evento: Treecko, Grovyle e Sceptile '
+                           'Shiny alternam entre tons de verde, apenas com pequenos toques de '
+                           'vermelho, pelo que a diferença pode ser subtil sob luz solar intensa. '
+                           'Aumente o brilho do ecrã e verifique o ícone Shiny em vez de confiar '
+                           'apenas nos seus olhos. Esse pequeno momento de franzir os olhos para '
+                           'um telemóvel num parque é, à sua maneira, a versão moderna do instinto '
+                           'colecionador por trás dos clássicos da nossa categoria de '
+                           '{cat:puzzle|jogos de puzzle}: avistar o raro e agarrá-lo antes que '
+                           'desapareça.'),
+                          ('h2', 'Porque é que o Community Day continua a importar em 2027'),
+                          ('p',
+                           'O Community Day continua a ser um dos formatos mais inteligentes dos '
+                           'jogos móveis porque transforma um jogo de telemóvel num compromisso no '
+                           'mundo real. Uma janela fixa de três horas, uma única espécie em '
+                           'destaque, probabilidades de Shiny aumentadas e um golpe exclusivo '
+                           'criam urgência sem exigir uma compra, e as janelas alargadas de '
+                           'evolução e de Módulos Atrair suavizam o horário para quem não pode '
+                           'jogar às 14h em ponto. É desenho de serviço ao vivo no seu lado mais '
+                           'humano: a recompensa não é só o Pokémon, mas também o passeio, o '
+                           'parque e os outros Treinadores no mesmo caminho.'),
+                          ('p',
+                           'Essa fórmula também explica por que razão o Pokémon GO continua a '
+                           'regressar ao topo das tabelas móveis em torno dos seus grandes '
+                           'eventos, anos depois do lançamento. Poucos jogos para Android e iOS '
+                           'conseguem ainda levar milhões de jogadores para a rua numa tarde de '
+                           'sábado com um único anúncio. Os jogos no navegador tomam a mesma lição '
+                           'em miniatura — sessões curtas, objetivos claros, um motivo para voltar '
+                           'amanhã — e é por isso que títulos instantâneos como '
+                           '{game:jewel-quest|Jewel Quest} e {game:snake-arena|Snake Arena} '
+                           'funcionam tão bem entre grandes eventos móveis. Pode acompanhar mais '
+                           'destas tendências na nossa {articles|secção de artigos}.'),
+                          ('h2', 'A sua lista de verificação do Treecko para hoje'),
+                          ('p',
+                           'Antes das 14h, liberte espaço de armazenamento, abasteça-se de Poké '
+                           'Bolas e Bagas Ananás e decida onde vai caminhar. Das 14h às 17h, '
+                           'apanhe tudo, use Incenso, coloque Módulos Atrair onde outros '
+                           'Treinadores se reúnam e tire uma fotografia para a surpresa. Entre as '
+                           '17h e as 21h, avalie os seus melhores Treecko, evolua o Grovyle '
+                           'escolhido para um Sceptile com Planta Feroz e use PokéStops com '
+                           'módulos para quaisquer últimas tentativas de Shiny. E se o tempo '
+                           'arruinar o plano, a mesma comichão de colecionar pode ser saciada em '
+                           'casa com {game:capybara-tycoon|Capybara Tycoon} ou com o resto dos '
+                           'nossos jogos grátis online, sem necessidade de download.'),
+                          ('h2',
+                           'Perguntas frequentes sobre o Treecko Community Day Classic do Pokémon '
+                           'GO'),
+                          ('p',
+                           'Quando é o Treecko Community Day Classic? Hoje, sábado, 2 de janeiro '
+                           'de 2027, das 14h00 às 17h00, hora local, com a janela de evolução para '
+                           'Planta Feroz e o bónus dos Módulos Atrair a decorrerem até às 21h00, '
+                           'hora local.'),
+                          ('p',
+                           'Como obtenho Planta Feroz no Sceptile? Evolua Grovyle para Sceptile '
+                           'entre as 14h00 e as 21h00, hora local, hoje, e ele saberá '
+                           'automaticamente o Ataque Carregado Planta Feroz, com 100 de poder em '
+                           'Batalhas de Treinadores, Ginásios e reides. Fora da janela, precisaria '
+                           'de um MT Carregado Elite.'),
+                          ('p',
+                           'Quais são os bónus? XP triplo por apanhar Pokémon, Incenso com duração '
+                           'de três horas quando ativado durante o evento (Incenso de Aventura '
+                           'Diária excluído), Módulos Atrair com duração de uma hora a atrair '
+                           'Treecko até às 21h, uma surpresa fotográfica e probabilidades de Shiny '
+                           'aumentadas com possibilidade de Fundo Especial.'),
+                          ('p',
+                           'Preciso do bilhete pago? Não. A Pesquisa Especial de US$1,99 '
+                           'acrescenta encontros garantidos com Fundo Especial, um Passe de '
+                           'Batalha Premium e um Doce Raro XL, mas Treecko Shiny, XP triplo e '
+                           'Planta Feroz são todos gratuitos.')],
+                 'excerpt': 'O Pokémon GO abre 2027 com o Treecko Community Day Classic hoje, '
+                            'sábado, 2 de janeiro, das 14h às 17h, hora local: probabilidades de '
+                            'Shiny aumentadas, XP de captura triplo, Incenso de três horas e uma '
+                            'janela de evolução para Sceptile com Planta Feroz até às 21h.',
+                 'seo_desc': 'O Treecko Community Day Classic decorre hoje das 14h às 17h, hora '
+                             'local, no Pokémon GO, com Treecko Shiny, XP de captura x3, Módulos '
+                             'Atrair até às 21h e Sceptile com Planta Feroz. Guia completo e jogos '
+                             'grátis online.',
+                 'seo_title': 'Pokémon GO Treecko Community Day Classic 2 jan. 2027: Shiny, bónus, '
+                              'Planta Feroz | Jogos Grátis Online',
+                 'title': 'Pokémon GO Treecko Community Day Classic hoje: caça ao Shiny, XP triplo '
+                          'e Sceptile com Planta Feroz até às 21h'}},
+ 'inline': 'pokemon-go-treecko-community-day-classic-january-2027-leaf-gecko-park-art.webp',
+ 'inline_alt': {'ar': 'رسم أصلي لوزغة خضراء ورقية مرحة تقفز في حديقة مشمسة بينما يرفع المدربون '
+                      'هواتفهم الذكية خلال فعالية مجتمع لعبة هاتف',
+                'en': 'Original illustration of a cheerful green leaf gecko leaping through a '
+                      'sunny park while Trainers hold up smartphones during a mobile game '
+                      'community event',
+                'es': 'Ilustración original de un alegre gecko verde de hojas saltando en un '
+                      'parque soleado mientras los Entrenadores levantan sus teléfonos en un '
+                      'evento comunitario de juego móvil',
+                'fr': 'Illustration originale d un joyeux gecko vert feuillu bondissant dans un '
+                      'parc ensoleillé pendant que des Dresseurs lèvent leurs smartphones lors d '
+                      'un événement communautaire de jeu mobile',
+                'pt': 'Ilustração original de uma alegre lagartixa verde de folhas saltando num '
+                      'parque ensolarado enquanto Treinadores levantam os telemóveis num evento '
+                      'comunitário de jogo móvel'},
+ 'inline_kind': 'generated',
+ 'related': ['jewel-quest', 'snake-arena', 'capybara-tycoon'],
+ 'slug': 'pokemon-go-treecko-community-day-classic-january-2-2027-shiny-frenzy-plant'},
+{'date': '2027-01-02',
  'hero': 'agdq-2027-charity-speedrun-marathon-atlanta-art.webp',
  'hero_alt': {'ar': 'رسم أصلي لمسرح ماراثون سباقات سرعة خيري في أتلانتا مع جمهور يهتف وساعة توقيت '
                     'مضيئة وقلوب فوق أبطال ألعاب كلاسيكية عامين يتسابقون على شاشة عملاقة',
