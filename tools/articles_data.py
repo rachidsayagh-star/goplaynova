@@ -16,6 +16,1008 @@
 #   {game:<slug>|<label>}  {cat:<slug>|<label>}  {articles|<label>}
 # Arabic copy is Fusha (owner order). No invented statistics or fake news.
 ARTICLES = [
+{'date': '2027-01-02',
+ 'hero': 'agdq-2027-charity-speedrun-marathon-atlanta-art.webp',
+ 'hero_alt': {'ar': 'رسم أصلي لمسرح ماراثون سباقات سرعة خيري في أتلانتا مع جمهور يهتف وساعة توقيت '
+                    'مضيئة وقلوب فوق أبطال ألعاب كلاسيكية عامين يتسابقون على شاشة عملاقة',
+              'en': 'Original illustration of a charity speedrun marathon stage in Atlanta with a '
+                    'cheering crowd, glowing stopwatch and hearts above generic retro game heroes '
+                    'racing on a giant screen',
+              'es': 'Ilustración original de un escenario de maratón benéfico de speedruns en '
+                    'Atlanta con público celebrando, un cronómetro brillante y corazones sobre '
+                    'héroes retro genéricos en una pantalla gigante',
+              'fr': 'Illustration originale d une scène de marathon de speedrun caritatif à '
+                    'Atlanta avec une foule en liesse, un chronomètre lumineux et des cœurs '
+                    'au-dessus de héros rétro génériques sur un écran géant',
+              'pt': 'Ilustração original de um palco de maratona de speedruns de caridade em '
+                    'Atlanta com público a celebrar, um cronómetro brilhante e corações sobre '
+                    'heróis retro genéricos num ecrã gigante'},
+ 'hero_kind': 'generated',
+ 'i18n': {'ar': {'body': [('p',
+                           'لا يعود أول أسبوع عظيم في عالم الألعاب عام 2027 إلى جهاز جديد ولا إلى '
+                           'إصدار ضخم، بل إلى قاعة مليئة بأناس ينهون الألعاب بسرعة مذهلة من أجل '
+                           'عمل خيري. يبدأ Awesome Games Done Quick 2027، أو AGDQ اختصارا، يوم '
+                           'الأحد 3 يناير في فندق هيلتون أتلانتا، بعرض افتتاحي في الساعة 11:30 '
+                           'صباحا بتوقيت شرق الولايات المتحدة، وأول سباق سرعة عند منتصف النهار. '
+                           'إنها المرة الأولى التي تقيم فيها Games Done Quick ماراثونها الشتوي في '
+                           'أتلانتا، ويستمر الحدث بعدها على مدار الساعة حتى تعبر الخاتمة منتصف '
+                           'الليل إلى 10 يناير. ولعشاق ألعاب أونلاين مجانية والرياضات الإلكترونية '
+                           'وتاريخ الألعاب على حد سواء، إنها الطريقة المثالية لبدء العام: أسبوع من '
+                           'الإتقان والكوميديا والعطاء، يبث مجانا لكل من يملك متصفحا.'),
+                          ('h2', 'ما هو Awesome Games Done Quick؟'),
+                          ('p',
+                           'Games Done Quick سلسلة من ماراثونات سباقات السرعة الخيرية. سباق السرعة '
+                           'يعني إنهاء لعبة فيديو بأسرع ما يمكن، غالبا باستخدام ثغرات واختصارات '
+                           'وتقنيات حركة لا يكتشفها اللاعبون العاديون أبدا، بينما يشرح معلقون '
+                           'جالسون على أريكة كل حيلة مباشرة على الهواء. أما النسخة الشتوية، '
+                           'Awesome Games Done Quick، فتفتتح العام تقليديا، وتذهب تبرعاتها إلى '
+                           'مؤسسة الوقاية من السرطان التي تركز على تقليل مخاطر السرطان وتحسين '
+                           'الكشف المبكر عبر البحث والتعليم وإتاحة الفحوص. ووفق إعلان المنظمين في '
+                           '30 ديسمبر، تذهب التبرعات عبر موقع الحدث الرسمي مباشرة إلى المؤسسة، '
+                           'ويمكن للمشاهدين متابعة مجموع التبرعات والحوافز وأهداف الألعاب الإضافية '
+                           'على المتعقب الرسمي طوال الأسبوع.'),
+                          ('p',
+                           'الصيغة بسيطة ومسببة للإدمان. يلعب عداء واحد على المسرح بينما يروي فريق '
+                           'من الخبراء على الأريكة ما يحدث، ويهتف الجمهور لكل حيلة خطيرة، ويقرأ '
+                           'مذيع التبرعات رسائل المشاهدين من حول العالم. وبين الجولات توجد مقابلات '
+                           'وعروض جوائز وحوافز التبرع الشهيرة التي تتيح للجمهور التصويت على خيارات '
+                           'داخل الجولات القادمة، من أسماء الشخصيات إلى تحديات إضافية. إنه مزيج من '
+                           'نهائي رياضات إلكترونية وعرض كوميدي ولم شمل عائلي، ولهذا يفرغ كثيرون '
+                           'ممن لا يشاهدون الألعاب التنافسية أبدا جدولهم في يناير من أجل AGDQ.'),
+                          ('h2', 'متى وأين: أتلانتا، من 3 إلى 9 يناير 2027'),
+                          ('p',
+                           'يقام AGDQ 2027 في فندق هيلتون أتلانتا من 3 إلى 9 يناير 2027، مع خاتمة '
+                           'مقررة قبل منتصف ليل السبت 9 يناير بقليل بتوقيت شرق أمريكا، وتعبر '
+                           'اللحظات الأخيرة إلى الأحد 10 يناير لدى المشاهدين في الشرق. يبدأ العرض '
+                           'الافتتاحي في 11:30 صباحا بتوقيت شرق أمريكا يوم الأحد 3 يناير، أي 16:30 '
+                           'بتوقيت UTC، وتتبعه أول جولة عند منتصف النهار. ثم يستمر الماراثون ليلا '
+                           'ونهارا دون توقف، نحو 168 ساعة من الترفيه المجدول، فمهما كانت منطقتك '
+                           'الزمنية سيكون هناك شيء مباشر حين تستيقظ. ويضم البرنامج الكامل نحو 140 '
+                           'جولة، تتجاوز تقديراتها مئة ساعة من اللعب.'),
+                          ('p',
+                           'لا تحتاج إلى تذكرة ولا إلى رحلة إلى جورجيا للاستمتاع به. يبث العرض '
+                           'الرئيسي على قناة Games Done Quick الرسمية في Twitch، مع بث مواز '
+                           'وإعادات ترفع بسرعة على YouTube، فيمكنك المشاهدة مجانا أونلاين من '
+                           'الهاتف أو الحاسوب أو التلفاز. وتتضمن صفحة الجدول الرسمية خيار التحويل '
+                           'إلى منطقتك الزمنية، ما يوفر عليك حسابات كثيرة، لكن تذكر أن أوقات البدء '
+                           'تقديرية: تنتهي الجولات مبكرا أو متأخرا، وتأخذ التجهيزات وقتا، وقد تحرك '
+                           'الألعاب الإضافية كل ما بعدها. تحقق من الجدول المباشر قبل ساعة تقريبا '
+                           'من الجولة التي تهمك، وانضم قبلها بقليل.'),
+                          ('h2', 'يوم الافتتاح: SpongeBob وSonic وStar Wars'),
+                          ('p',
+                           'يفتتح الماراثون عند منتصف نهار الأحد بلعبة SpongeBob SquarePants: '
+                           'Battle for Bikini Bottom في فئة الإكمال الكامل 100 بالمئة، بتقدير '
+                           'يقارب ساعة وخمسا وثلاثين دقيقة، وهي لعبة منصات ثلاثية الأبعاد مبهجة '
+                           'تضبط الإيقاع الصحيح تماما. وبقية اليوم الأول جولة عبر أجيال الألعاب: '
+                           'Bloodstained: Ritual of the Night، وRatchet and Clank: Full Frontal '
+                           'Assault، وSonic Mania Plus في طور Encore بكل الزمردات، وPerfect Dark، '
+                           'وThe Legend of Zelda: Skyward Sword، وسباق Star Wars: Galactic Racer '
+                           'في المساء، وPokemon Snap، وBayonetta 3 قبل أن تتولى مناوبة الليل. في '
+                           'يوم واحد تحصل على منصات كرتونية وسباقات كلاسيكية ولعبة تصوير وأكشن '
+                           'أنيق، وهي فلسفة AGDQ كاملة في صورة مصغرة.'),
+                          ('h2', 'الجولات التي سيتحدث عنها الجميع'),
+                          ('p',
+                           'في كل جدول AGDQ مواعيد تملأ القاعة. بعد ظهر الاثنين 4 يناير تجمع Big '
+                           'Walk اثني عشر لاعبا في لعبة مشي وحديث تعاونية، من نوع الفوضى المبهجة '
+                           'التي لا تنجح إلا مباشرة. ويقدم مساء الثلاثاء Club Penguin بكل مهامها، '
+                           'قنبلة حنين لجيل نشأ على ألعاب المتصفح والعوالم الافتراضية. أما الخميس '
+                           'فمزدحم: سباق تتابع اثنين ضد اثنين في Parking Garage Rally Circuit '
+                           'أواخر الصباح، وThe Legend of Zelda: The Wind Waker HD يلعبها لاعبان '
+                           'بيد تحكم واحدة حول منتصف النهار، وفي المساء نسخة Ocarina of Time '
+                           'المعاد صنعها عام 2026 في فئة Any percent، إحدى أكبر إصدارات العام '
+                           'الماضي يفككها الخبراء قطعة قطعة.'),
+                          ('p',
+                           'أما السبت 9 يناير فمصمم للجمهور. في أول بعد الظهر تحصل Mario Kart 8 '
+                           'Deluxe على سباق تتابع ثلاثة ضد ثلاثة عبر 48 مضمارا بسرعة 200cc وبدون '
+                           'أدوات، مهارة قيادة خالصة تنتقل بين أعضاء الفريق كعصا التتابع. ويضم '
+                           'الجدول أيضا تحديا في Sekiro: Shadows Die Twice بلوحة رقص، لأن عدائي '
+                           'AGDQ يجدون يد التحكم العادية سهلة أكثر من اللازم على ما يبدو، إضافة '
+                           'إلى Hades II بمستوى خوف عال، وPokemon Blue في فئة اصطياد الكل، وعدة '
+                           'جولات Mega Man، وكتلة Awful Block الأسطورية حيث تحصل الألعاب '
+                           'الكلاسيكية الرديئة بجلال، بدءا من E.T. على Atari 2600، على لحظة مجدها. '
+                           'ثم يختتم الأسبوع كله ليلة السبت بـKingdom Hearts III، خاتمة بالقلب '
+                           'الذي يستحقه الحدث تماما.'),
+                          ('h3', 'ألعاب جديدة بجانب الكلاسيكيات'),
+                          ('p',
+                           'ما يجعل تشكيلة 2027 مميزة هو التوازن بين الإصدارات الحديثة '
+                           'والكلاسيكيات المحبوبة. تشمل الإضافات الأحدث من العام الماضي Dressmaker '
+                           'وQueen Domain وStar Fox من 2026 وBubsy 4D وBig Walk، بجانب Dead Rising '
+                           'وMetroid Prime وDynamite Headdy وKirby Super Star وSuper Mario '
+                           'All-Stars. هذا المزيج مهم للصناعة كلها: سباقات السرعة تمنح الألعاب '
+                           'القديمة حياة ثانية والجديدة ساحة اختبار، والمطورون يراقبون هذه '
+                           'الماراثونات عن قرب، لأن جولة عظيمة قد تدفع آلاف المشاهدين لشراء لعبة '
+                           'لم يسمعوا بها من قبل.'),
+                          ('h2', 'لماذا تهم سباقات السرعة ألعاب أونلاين مجانية'),
+                          ('p',
+                           'من السهل رؤية AGDQ احتفالا بكلاسيكيات الأجهزة والحاسوب، لكن روحه تعيش '
+                           'بالقوة نفسها في ألعاب المتصفح. متعة سباق السرعة هي الإتقان: أن تتعلم '
+                           'مرحلة جيدا حتى تذوب الثواني، وأن تجد الخط المثالي في منعطف، وأن تربط '
+                           'الحركات دون أي ضغطة مهدرة. والمتعة نفسها تقود التحديات اليومية ولوحات '
+                           'الصدارة ومطاردة الأرقام الشخصية في أفضل ألعاب أونلاين مجانية. جولة '
+                           'مثالية في {game:subway-sprint|Subway Sprint} أو لوحة بلا خطأ في '
+                           '{game:jewel-quest|Jewel Quest} أو موجة إضافية تنجو منها في '
+                           '{game:monster-survivors|Monster Survivors} تخدش الحكة نفسها تماما، في '
+                           'جلسات تناسب استراحة قهوة بدل قاعة احتفالات.'),
+                          ('p',
+                           'وهناك درس في تصميم الألعاب أيضا. الألعاب التي تعيش عقودا في سباقات '
+                           'السرعة هي ذات الحركة العميقة والفيزياء الصادقة والمساحة لإبداع اللاعب، '
+                           'وهي الصفات نفسها التي تجعل ألعاب HTML5 في المتصفح قابلة لإعادة اللعب '
+                           'عاما بعد عام. وحين يكسر عداء لعبة كلاسيكية محبوبة بطريقة لم يتخيلها '
+                           'صانعوها، لا يصفر الجمهور، بل يهتف، لأن اللعبة كانت قوية بما يكفي '
+                           'لمكافأة ذلك الإبداع. التصميم الجيد يدعو إلى الإتقان، والإتقان يصنع '
+                           'المجتمع، سواء كان المسرح في أتلانتا أو في تبويب متصفح.'),
+                          ('h2', 'كيف تشاهد AGDQ 2027 وتشارك'),
+                          ('p',
+                           'المشاهدة مجانية تماما. افتح قناة Games Done Quick الرسمية على Twitch '
+                           'أو YouTube ابتداء من 3 يناير، واختر بعض الجولات من الجدول بتوقيتك '
+                           'المحلي، ودع معلقي الأريكة يعلمونك الحيل أثناء حدوثها؛ لا تحتاج إلى '
+                           'معرفة الألعاب مسبقا، لأن شرح الجولة نصف العرض. وإن أردت التبرع، استخدم '
+                           'رابط التبرع في موقع الحدث الرسمي أثناء الماراثون حتى تذهب مساهمتك إلى '
+                           'مؤسسة الوقاية من السرطان وتحتسب في الحوافز وسحوبات الجوائز وفتح '
+                           'الألعاب الإضافية. وتوجد أربع جولات إضافية مدرجة في الجدول، منها Black '
+                           'Ops III Zombies وThe Binding of Isaac وSekiro وCastlevania: Belmont '
+                           'Curse، تنتظر أهداف تبرع تعلن تقليديا مع تقدم الأسبوع.'),
+                          ('p',
+                           'وحين يلهمك الماراثون للعب شيء سريع بنفسك، لدى GoPlayNova أكثر من 120 '
+                           'لعبة أونلاين مجانية تنتظرك في متصفحك، من ألعاب الجري في '
+                           '{cat:arcade|قسم الأركيد} إلى ألعاب السباق في {cat:racing|قسم '
+                           'السباقات}، مع عناوين جديدة تضاف دائما وبدون تنزيل أو حساب. اقرأ المزيد '
+                           'من أخبار الألعاب في {articles|قسم المقالات}، ثم عد يوم الأحد عند منتصف '
+                           'النهار بتوقيت شرق أمريكا من أجل SpongeBob. نادرا ما يبدأ يناير بهذه '
+                           'الروعة.'),
+                          ('h2', 'أسئلة شائعة عن AGDQ 2027'),
+                          ('p',
+                           'متى يبدأ Awesome Games Done Quick 2027؟ يبدأ العرض الافتتاحي يوم الأحد '
+                           '3 يناير 2027 في 11:30 صباحا بتوقيت شرق أمريكا، أي 16:30 UTC، ويبدأ أول '
+                           'سباق سرعة، SpongeBob SquarePants: Battle for Bikini Bottom، عند منتصف '
+                           'النهار بتوقيت شرق أمريكا. ويستمر الماراثون على مدار الساعة حتى الخاتمة '
+                           'أواخر السبت 9 يناير، عابرا منتصف الليل إلى 10 يناير.'),
+                          ('p',
+                           'أين يقام AGDQ 2027 وأي جمعية خيرية يدعم؟ يقام في فندق هيلتون أتلانتا '
+                           'في أتلانتا بولاية جورجيا، وهي المرة الأولى التي تقيم فيها Games Done '
+                           'Quick ماراثونها الشتوي في المدينة، وتدعم التبرعات مؤسسة الوقاية من '
+                           'السرطان عبر موقع الحدث الرسمي.'),
+                          ('p',
+                           'كيف أشاهد AGDQ 2027 مجانا؟ يبث الماراثون مجانا على قناتي Games Done '
+                           'Quick الرسميتين في Twitch وYouTube، مع إعادات ترفع إلى YouTube خلال '
+                           'الأسبوع. ويمكن لصفحة الجدول الرسمية تحويل أوقات البدء إلى منطقتك '
+                           'الزمنية، لكن الأوقات تقديرية وقد تتغير مع انتهاء الجولات مبكرا أو '
+                           'متأخرا.'),
+                          ('p',
+                           'ما أكبر جولات AGDQ 2027؟ تشمل أبرزها افتتاح SpongeBob يوم الأحد، وBig '
+                           'Walk باثني عشر لاعبا يوم الاثنين، وClub Penguin يوم الثلاثاء، ونسخة '
+                           'Ocarina of Time المعاد صنعها مساء الخميس، وسباق تتابع Mario Kart 8 '
+                           'Deluxe عبر 48 مضمارا بعد ظهر السبت، وخاتمة Kingdom Hearts III ليلة '
+                           'السبت.')],
+                 'excerpt': 'يفتتح Awesome Games Done Quick 2027 يوم الأحد 3 يناير في فندق هيلتون '
+                            'أتلانتا، للمرة الأولى في المدينة، مع أسبوع كامل من سباقات السرعة على '
+                            'مدار الساعة لصالح مؤسسة الوقاية من السرطان، يبدأ بـSpongeBob ويختتم '
+                            'بـKingdom Hearts III.',
+                 'seo_desc': 'يقام Awesome Games Done Quick 2027 من 3 إلى 9 يناير في أتلانتا لصالح '
+                             'مؤسسة الوقاية من السرطان: عرض افتتاحي 11:30 صباحا بتوقيت شرق أمريكا، '
+                             'وافتتاح SpongeBob، وOcarina of Time، وسباق Mario Kart، وخاتمة '
+                             'Kingdom Hearts III. كيف تشاهده مجانا أونلاين.',
+                 'seo_title': 'جدول AGDQ 2027: Awesome Games Done Quick يبدأ في 3 يناير في أتلانتا '
+                              '| أخبار ألعاب أونلاين مجانية',
+                 'title': 'Awesome Games Done Quick 2027 يبدأ في 3 يناير في أتلانتا: أسبوع من '
+                          'سباقات السرعة الخيرية و140 جولة وخاتمة Kingdom Hearts III'},
+          'en': {'body': [('p',
+                           'The first great gaming week of 2027 does not belong to a new console '
+                           'or a blockbuster launch. It belongs to a ballroom full of people '
+                           'finishing games absurdly fast for charity. Awesome Games Done Quick '
+                           '2027, AGDQ for short, begins on Sunday 3 January at the Hilton '
+                           'Atlanta, with a pre-show at 11:30 a.m. Eastern Time and the first '
+                           'speedrun at noon. It is the first time Games Done Quick has held its '
+                           'winter marathon in Atlanta, and the event then runs around the clock '
+                           'until the finale crosses midnight into 10 January. For fans of free '
+                           'online games, esports and gaming history alike, it is the perfect way '
+                           'to start the year: a week of mastery, comedy and generosity, streamed '
+                           'free to anyone with a browser.'),
+                          ('h2', 'What is Awesome Games Done Quick?'),
+                          ('p',
+                           'Games Done Quick is a series of charity speedrunning marathons. A '
+                           'speedrun means completing a video game as fast as possible, often '
+                           'using glitches, shortcuts and movement techniques that normal players '
+                           'never discover, while commentators on a couch explain every trick '
+                           'live. The winter edition, Awesome Games Done Quick, traditionally '
+                           'opens the year, and its donations support the Prevent Cancer '
+                           'Foundation, whose work focuses on reducing cancer risk and improving '
+                           'early detection through research, education and screening access. '
+                           'According to the organiser announcement on 30 December, donations made '
+                           'through the event website go directly to the foundation, and viewers '
+                           'can follow the fundraising total, donation incentives and bonus-game '
+                           'targets on the official tracker during the week.'),
+                          ('p',
+                           'The format is simple and addictive. One runner plays on stage while a '
+                           'couch of experts narrates, the audience cheers every risky trick, and '
+                           'the donation reader shares messages from viewers around the world. '
+                           'Between runs there are interviews, prize showcases and the famous '
+                           'donation incentives that let the crowd vote on choices inside upcoming '
+                           'runs, from character names to extra challenges. It feels part esports '
+                           'final, part comedy show and part family reunion, which is why so many '
+                           'people who never watch competitive gaming still clear their January '
+                           'calendar for AGDQ.'),
+                          ('h2', 'When and where: Atlanta, 3 to 9 January 2027'),
+                          ('p',
+                           'AGDQ 2027 takes place at the Hilton Atlanta from 3 to 9 January 2027, '
+                           'with the closing segment scheduled just before midnight Eastern on '
+                           'Saturday 9 January and the final moments crossing into Sunday 10 '
+                           'January for viewers further east. The pre-show starts at 11:30 a.m. '
+                           'Eastern on Sunday 3 January, which is 16:30 UTC, and the first run '
+                           'follows at noon Eastern. The marathon then continues day and night '
+                           'without stopping, roughly 168 hours of scheduled entertainment, so '
+                           'whatever your timezone, something will be live when you wake up. The '
+                           'full programme lists around 140 runs, with estimates adding up to well '
+                           'over 100 hours of gameplay.'),
+                          ('p',
+                           'You do not need a ticket or a flight to Georgia to enjoy it. The main '
+                           'broadcast streams on the official Games Done Quick Twitch channel, '
+                           'with a parallel livestream and fast-uploaded replays on YouTube, so '
+                           'you can watch free online from a phone, a laptop or a television. The '
+                           'official schedule page includes a use-my-timezone switch, which saves '
+                           'a lot of mental arithmetic, but remember that start times are '
+                           'estimates: runs finish early or late, setups take time, and bonus '
+                           'games can shift everything after them. Check the live schedule about '
+                           'an hour before a run you care about, and tune in a little early.'),
+                          ('h2', 'Opening day: SpongeBob, Sonic and Star Wars'),
+                          ('p',
+                           'The marathon opens at noon Eastern on Sunday with SpongeBob '
+                           'SquarePants: Battle for Bikini Bottom in its 100 percent category, '
+                           'estimated at about an hour and thirty-five minutes, a joyful 3D '
+                           'platformer that sets exactly the right tone. The rest of the first day '
+                           'is a tour of gaming generations: Bloodstained: Ritual of the Night, '
+                           'Ratchet and Clank: Full Frontal Assault, Sonic Mania Plus in Encore '
+                           'Mode with all emeralds, Perfect Dark, The Legend of Zelda: Skyward '
+                           'Sword, a Star Wars: Galactic Racer race in the evening, Pokemon Snap, '
+                           'and Bayonetta 3 before the night shift takes over. In one day you get '
+                           'cartoon platforming, retro racing, a photography game and stylish '
+                           'action, which is the whole AGDQ philosophy in miniature.'),
+                          ('h2', 'The runs everyone will be talking about'),
+                          ('p',
+                           'Every AGDQ schedule has a few appointments that fill the room. On '
+                           'Monday 4 January in the afternoon, Big Walk brings twelve players '
+                           'together in a cooperative walking-and-talking game, the kind of '
+                           'cheerful chaos that only works live. Tuesday evening features Club '
+                           'Penguin with all missions, a nostalgia bomb for a generation that grew '
+                           'up in browser games and virtual worlds. Thursday is stacked: a Parking '
+                           'Garage Rally Circuit two-versus-two relay late in the morning, The '
+                           'Legend of Zelda: The Wind Waker HD played by two players on one '
+                           'controller around midday, and in the evening the 2026 remake of '
+                           'Ocarina of Time in the Any percent category, one of the biggest '
+                           'releases of last year being taken apart by experts.'),
+                          ('p',
+                           'Saturday 9 January is built for a crowd. Early in the afternoon, Mario '
+                           'Kart 8 Deluxe gets a three-versus-three relay across 48 tracks at '
+                           '200cc with no items, pure driving skill passed between teammates like '
+                           'a baton. The schedule also includes a Sekiro: Shadows Die Twice '
+                           'dance-pad challenge, because AGDQ runners apparently find normal '
+                           'controllers too easy, plus Hades II at high Fear, Pokemon Blue in a '
+                           'Catch em All category, several Mega Man runs, and the legendary Awful '
+                           'Block, where gloriously bad retro games, starting with E.T. for the '
+                           'Atari 2600, get their moment of fame. The whole week then closes on '
+                           'Saturday night with Kingdom Hearts III, a finale with exactly the '
+                           'heart the event deserves.'),
+                          ('h3', 'New games beside the classics'),
+                          ('p',
+                           'What makes the 2027 lineup special is the balance between fresh '
+                           'releases and beloved classics. Newer additions from the last year '
+                           'include Dressmaker, Queen Domain, Star Fox from 2026, Bubsy 4D and Big '
+                           'Walk, sitting beside Dead Rising, Metroid Prime, Dynamite Headdy, '
+                           'Kirby Super Star and Super Mario All-Stars. That mix matters for the '
+                           'whole industry: speedrunning gives old games a second life and new '
+                           'games a proving ground, and developers watch these marathons closely, '
+                           'because a great run can send thousands of viewers to buy a game they '
+                           'had never heard of.'),
+                          ('h2', 'Why speedrunning matters for free online games'),
+                          ('p',
+                           'It is easy to see AGDQ as a celebration of console and PC classics, '
+                           'but its spirit lives just as strongly in browser gaming. The joy of a '
+                           'speedrun is mastery: learning a level so well that seconds melt away, '
+                           'finding the perfect line through a corner, chaining moves without a '
+                           'single wasted input. That same pleasure drives the daily challenges, '
+                           'leaderboards and personal-best chasing in the best free online games. '
+                           'A perfect run in {game:subway-sprint|Subway Sprint}, a flawless board '
+                           'in {game:jewel-quest|Jewel Quest} or one more wave survived in '
+                           '{game:monster-survivors|Monster Survivors} scratches exactly the same '
+                           'itch, in sessions that fit into a coffee break instead of a ballroom.'),
+                          ('p',
+                           'There is also a lesson here for game design. The games that survive '
+                           'for decades in speedrunning are the ones with deep movement, honest '
+                           'physics and room for player creativity, the same qualities that make '
+                           'HTML5 browser games replayable year after year. When a runner breaks a '
+                           'beloved classic in a way its creators never imagined, the crowd does '
+                           'not boo; it roars, because the game was strong enough to reward that '
+                           'creativity. Good design invites mastery, and mastery creates '
+                           'community, whether the stage is in Atlanta or in a browser tab.'),
+                          ('h2', 'How to watch AGDQ 2027 and join in'),
+                          ('p',
+                           'Watching is completely free. Open the official Games Done Quick Twitch '
+                           'or YouTube channel from 3 January, pick a few runs from the schedule '
+                           'in your own timezone, and let the couch commentators teach you the '
+                           'tricks as they happen; you do not need to know the games beforehand, '
+                           'because explaining the run is half the show. If you want to give, use '
+                           'the donation link on the official event website during the marathon so '
+                           'your contribution goes to the Prevent Cancer Foundation and can count '
+                           'toward incentives, prize draws and bonus-game unlocks. Four bonus runs '
+                           'are already listed in the schedule, including Black Ops III Zombies, '
+                           'The Binding of Isaac, Sekiro and Castlevania: Belmont Curse, waiting '
+                           'on donation milestones that are traditionally announced as the week '
+                           'unfolds.'),
+                          ('p',
+                           'And when the marathon inspires you to play something fast yourself, '
+                           'GoPlayNova has more than 120 free online games waiting in your '
+                           'browser, from arcade runners in the {cat:arcade|arcade category} to '
+                           'racing games in the {cat:racing|racing category}, with new titles '
+                           'added all the time and no downloads or accounts needed. Read more '
+                           'gaming news in our {articles|articles section}, then come back on '
+                           'Sunday at noon Eastern for SpongeBob. January rarely starts this '
+                           'well.'),
+                          ('h2', 'Frequently asked questions about AGDQ 2027'),
+                          ('p',
+                           'When does Awesome Games Done Quick 2027 start? The pre-show begins '
+                           'Sunday 3 January 2027 at 11:30 a.m. Eastern Time, 16:30 UTC, and the '
+                           'first speedrun, SpongeBob SquarePants: Battle for Bikini Bottom, '
+                           'starts at noon Eastern. The marathon runs around the clock until the '
+                           'finale late on Saturday 9 January, crossing midnight into 10 January.'),
+                          ('p',
+                           'Where is AGDQ 2027 held and which charity does it support? It is held '
+                           'at the Hilton Atlanta in Atlanta, Georgia, the first time Games Done '
+                           'Quick has staged its winter marathon in the city, and donations '
+                           'support the Prevent Cancer Foundation through the official event '
+                           'website.'),
+                          ('p',
+                           'How can I watch AGDQ 2027 for free? The marathon streams free on the '
+                           'official Games Done Quick Twitch and YouTube channels, with replays '
+                           'uploaded to YouTube during the week. The official schedule page can '
+                           'convert start times to your timezone, but times are estimates and can '
+                           'shift as runs finish early or late.'),
+                          ('p',
+                           'What are the biggest runs at AGDQ 2027? Highlights include the '
+                           'SpongeBob opener on Sunday, a twelve-player Big Walk on Monday, Club '
+                           'Penguin on Tuesday, the 2026 Ocarina of Time remake on Thursday '
+                           'evening, a 48-track Mario Kart 8 Deluxe relay on Saturday afternoon, '
+                           'and the Kingdom Hearts III finale on Saturday night.')],
+                 'excerpt': 'Awesome Games Done Quick 2027 opens Sunday 3 January at the Hilton '
+                            'Atlanta, the marathon first time in the city, with a week of '
+                            'around-the-clock speedruns for the Prevent Cancer Foundation, opening '
+                            'with SpongeBob and closing with Kingdom Hearts III.',
+                 'seo_desc': 'Awesome Games Done Quick 2027 runs 3-9 January in Atlanta for the '
+                             'Prevent Cancer Foundation: pre-show 11:30am ET, SpongeBob opener, '
+                             'Ocarina of Time, Mario Kart relay and Kingdom Hearts III finale. How '
+                             'to watch free online.',
+                 'seo_title': 'AGDQ 2027 Schedule: Awesome Games Done Quick Starts 3 January in '
+                              'Atlanta | Free Online Games News',
+                 'title': 'Awesome Games Done Quick 2027 Starts 3 January in Atlanta: A Week of '
+                          'Charity Speedruns, 140 Runs and a Kingdom Hearts III Finale'},
+          'es': {'body': [('p',
+                           'La primera gran semana de videojuegos de 2027 no pertenece a una '
+                           'consola nueva ni a un lanzamiento millonario. Pertenece a un salón '
+                           'lleno de gente terminando juegos absurdamente rápido por una buena '
+                           'causa. Awesome Games Done Quick 2027, AGDQ para abreviar, comienza el '
+                           'domingo 3 de enero en el Hilton Atlanta, con un pre-show a las 11:30 '
+                           'de la mañana hora del Este de Estados Unidos y el primer speedrun al '
+                           'mediodía. Es la primera vez que Games Done Quick celebra su maratón de '
+                           'invierno en Atlanta, y el evento continúa después día y noche hasta '
+                           'que el final cruza la medianoche hacia el 10 de enero. Para los fans '
+                           'de los juegos gratis online, los esports y la historia del videojuego, '
+                           'es la forma perfecta de empezar el año: una semana de maestría, '
+                           'comedia y generosidad, retransmitida gratis para cualquiera con un '
+                           'navegador.'),
+                          ('h2', '¿Qué es Awesome Games Done Quick?'),
+                          ('p',
+                           'Games Done Quick es una serie de maratones benéficos de speedrunning. '
+                           'Un speedrun significa completar un videojuego lo más rápido posible, a '
+                           'menudo usando fallos, atajos y técnicas de movimiento que los '
+                           'jugadores normales nunca descubren, mientras comentaristas en un sofá '
+                           'explican cada truco en directo. La edición de invierno, Awesome Games '
+                           'Done Quick, abre tradicionalmente el año, y sus donaciones apoyan a la '
+                           'Prevent Cancer Foundation, cuyo trabajo se centra en reducir el riesgo '
+                           'de cáncer y mejorar la detección temprana mediante investigación, '
+                           'educación y acceso a pruebas. Según el anuncio de la organización el '
+                           '30 de diciembre, las donaciones realizadas a través de la web oficial '
+                           'del evento van directamente a la fundación, y los espectadores pueden '
+                           'seguir el total recaudado, los incentivos y los objetivos de juegos '
+                           'extra en el marcador oficial durante la semana.'),
+                          ('p',
+                           'El formato es simple y adictivo. Un corredor juega en el escenario '
+                           'mientras un sofá de expertos narra, el público celebra cada técnica '
+                           'arriesgada y el lector de donaciones comparte mensajes de espectadores '
+                           'de todo el mundo. Entre partidas hay entrevistas, presentaciones de '
+                           'premios y los famosos incentivos de donación que permiten a la '
+                           'multitud votar opciones dentro de las próximas partidas, desde nombres '
+                           'de personajes hasta retos extra. Parece una mezcla de final de '
+                           'esports, espectáculo cómico y reunión familiar, y por eso tanta gente '
+                           'que nunca ve juego competitivo libera su calendario de enero para '
+                           'AGDQ.'),
+                          ('h2', 'Cuándo y dónde: Atlanta, del 3 al 9 de enero de 2027'),
+                          ('p',
+                           'AGDQ 2027 se celebra en el Hilton Atlanta del 3 al 9 de enero de 2027, '
+                           'con el segmento de cierre previsto justo antes de la medianoche hora '
+                           'del Este el sábado 9 de enero y los últimos momentos cruzando al '
+                           'domingo 10 de enero para los espectadores más al este. El pre-show '
+                           'comienza a las 11:30 hora del Este el domingo 3 de enero, es decir, '
+                           '16:30 UTC, y la primera partida sigue al mediodía. El maratón continúa '
+                           'después día y noche sin parar, unas 168 horas de entretenimiento '
+                           'programado, así que sea cual sea tu zona horaria, algo estará en '
+                           'directo cuando despiertes. El programa completo incluye unas 140 '
+                           'partidas, cuyas estimaciones superan con creces las cien horas de '
+                           'juego.'),
+                          ('p',
+                           'No necesitas entrada ni vuelo a Georgia para disfrutarlo. La '
+                           'retransmisión principal va por el canal oficial de Twitch de Games '
+                           'Done Quick, con un directo paralelo y repeticiones subidas rápidamente '
+                           'a YouTube, así que puedes verlo gratis online desde un teléfono, un '
+                           'portátil o un televisor. La página oficial del horario incluye un '
+                           'interruptor para tu zona horaria, que ahorra muchos cálculos mentales, '
+                           'pero recuerda que las horas de inicio son estimaciones: las partidas '
+                           'terminan antes o después, las preparaciones llevan tiempo y los juegos '
+                           'extra pueden mover todo lo que viene detrás. Revisa el horario en vivo '
+                           'una hora antes de una partida que te importe y entra un poco antes.'),
+                          ('h2', 'Día de apertura: SpongeBob, Sonic y Star Wars'),
+                          ('p',
+                           'El maratón abre al mediodía hora del Este el domingo con SpongeBob '
+                           'SquarePants: Battle for Bikini Bottom en su categoría del 100 por '
+                           'ciento, estimada en torno a una hora y treinta y cinco minutos, un '
+                           'alegre plataformas 3D que marca exactamente el tono adecuado. El resto '
+                           'del primer día es un viaje por generaciones de videojuegos: '
+                           'Bloodstained: Ritual of the Night, Ratchet and Clank: Full Frontal '
+                           'Assault, Sonic Mania Plus en modo Encore con todas las esmeraldas, '
+                           'Perfect Dark, The Legend of Zelda: Skyward Sword, una carrera de Star '
+                           'Wars: Galactic Racer por la tarde, Pokemon Snap y Bayonetta 3 antes de '
+                           'que el turno de noche tome el relevo. En un día tienes plataformas de '
+                           'dibujos animados, carreras retro, un juego de fotografía y acción con '
+                           'estilo, toda la filosofía de AGDQ en miniatura.'),
+                          ('h2', 'Las partidas de las que hablará todo el mundo'),
+                          ('p',
+                           'Cada horario de AGDQ tiene citas que llenan la sala. El lunes 4 de '
+                           'enero por la tarde, Big Walk reúne a doce jugadores en un juego '
+                           'cooperativo de caminar y hablar, ese caos alegre que solo funciona en '
+                           'directo. El martes por la tarde llega Club Penguin con todas sus '
+                           'misiones, una bomba de nostalgia para una generación que creció en '
+                           'juegos de navegador y mundos virtuales. El jueves viene cargado: un '
+                           'relevo dos contra dos en Parking Garage Rally Circuit a última hora de '
+                           'la mañana, The Legend of Zelda: The Wind Waker HD jugado por dos '
+                           'personas con un solo mando hacia el mediodía, y por la tarde el remake '
+                           'de 2026 de Ocarina of Time en categoría Any percent, uno de los '
+                           'lanzamientos más grandes del año pasado desarmado por expertos.'),
+                          ('p',
+                           'El sábado 9 de enero está pensado para la multitud. A primera hora de '
+                           'la tarde, Mario Kart 8 Deluxe recibe un relevo tres contra tres en 48 '
+                           'circuitos a 200cc sin objetos, pura habilidad de conducción pasada '
+                           'entre compañeros como un testigo. El programa también incluye un reto '
+                           'de Sekiro: Shadows Die Twice con alfombrilla de baile, porque los '
+                           'corredores de AGDQ al parecer encuentran los mandos normales demasiado '
+                           'fáciles, además de Hades II con alto nivel de Miedo, Pokemon Blue en '
+                           'categoría Catch em All, varias partidas de Mega Man y el legendario '
+                           'Awful Block, donde los juegos retro gloriosamente malos, empezando por '
+                           'E.T. de Atari 2600, tienen su momento de gloria. Toda la semana cierra '
+                           'después el sábado por la noche con Kingdom Hearts III, un final con '
+                           'exactamente el corazón que el evento merece.'),
+                          ('h3', 'Juegos nuevos junto a los clásicos'),
+                          ('p',
+                           'Lo que hace especial la selección de 2027 es el equilibrio entre '
+                           'lanzamientos recientes y clásicos queridos. Las incorporaciones más '
+                           'recientes del año pasado incluyen Dressmaker, Queen Domain, Star Fox '
+                           'de 2026, Bubsy 4D y Big Walk, junto a Dead Rising, Metroid Prime, '
+                           'Dynamite Headdy, Kirby Super Star y Super Mario All-Stars. Esa mezcla '
+                           'importa para toda la industria: el speedrunning da una segunda vida a '
+                           'los juegos viejos y un campo de pruebas a los nuevos, y los '
+                           'desarrolladores miran estos maratones de cerca, porque una gran '
+                           'partida puede enviar a miles de espectadores a comprar un juego del '
+                           'que nunca habían oído hablar.'),
+                          ('h2', 'Por qué el speedrunning importa para los juegos gratis online'),
+                          ('p',
+                           'Es fácil ver AGDQ como una celebración de clásicos de consola y PC, '
+                           'pero su espíritu vive igual de fuerte en el juego de navegador. El '
+                           'placer de un speedrun es la maestría: aprender un nivel tan bien que '
+                           'los segundos se derriten, encontrar la trazada perfecta en una curva, '
+                           'encadenar movimientos sin una sola pulsación desperdiciada. Ese mismo '
+                           'placer impulsa los retos diarios, las clasificaciones y la caza de '
+                           'récords personales en los mejores juegos gratis online. Una partida '
+                           'perfecta en {game:subway-sprint|Subway Sprint}, un tablero sin fallos '
+                           'en {game:jewel-quest|Jewel Quest} o una oleada más sobrevivida en '
+                           '{game:monster-survivors|Monster Survivors} rasca exactamente el mismo '
+                           'picor, en sesiones que caben en una pausa de café en vez de en un '
+                           'salón de baile.'),
+                          ('p',
+                           'También hay una lección de diseño. Los juegos que sobreviven décadas '
+                           'en el speedrunning son los de movimiento profundo, física honesta y '
+                           'espacio para la creatividad del jugador, las mismas cualidades que '
+                           'hacen que los juegos HTML5 de navegador se rejueguen año tras año. '
+                           'Cuando un corredor rompe un clásico querido de una forma que sus '
+                           'creadores nunca imaginaron, la multitud no abuchea; ruge, porque el '
+                           'juego era lo bastante fuerte para recompensar esa creatividad. El buen '
+                           'diseño invita a la maestría, y la maestría crea comunidad, esté el '
+                           'escenario en Atlanta o en una pestaña del navegador.'),
+                          ('h2', 'Cómo ver AGDQ 2027 y participar'),
+                          ('p',
+                           'Verlo es completamente gratis. Abre el canal oficial de Twitch o '
+                           'YouTube de Games Done Quick desde el 3 de enero, elige algunas '
+                           'partidas del horario en tu zona horaria y deja que los comentaristas '
+                           'del sofá te enseñen los trucos mientras ocurren; no necesitas conocer '
+                           'los juegos de antemano, porque explicar la partida es la mitad del '
+                           'espectáculo. Si quieres donar, usa el enlace de donación en la web '
+                           'oficial del evento durante el maratón para que tu aportación vaya a la '
+                           'Prevent Cancer Foundation y cuente para incentivos, sorteos y '
+                           'desbloqueos de juegos extra. Cuatro partidas extra ya figuran en el '
+                           'horario, entre ellas Black Ops III Zombies, The Binding of Isaac, '
+                           'Sekiro y Castlevania: Belmont Curse, esperando objetivos de donación '
+                           'que tradicionalmente se anuncian según avanza la semana.'),
+                          ('p',
+                           'Y cuando el maratón te inspire a jugar tú mismo a algo rápido, '
+                           'GoPlayNova tiene más de 120 juegos gratis online esperándote en tu '
+                           'navegador, desde corredores arcade de la {cat:arcade|categoría arcade} '
+                           'hasta juegos de carreras de la {cat:racing|categoría de carreras}, con '
+                           'títulos nuevos añadidos todo el tiempo y sin descargas ni cuentas. Lee '
+                           'más noticias de videojuegos en nuestra {articles|sección de artículos} '
+                           'y vuelve el domingo al mediodía hora del Este para SpongeBob. Enero '
+                           'rara vez empieza tan bien.'),
+                          ('h2', 'Preguntas frecuentes sobre AGDQ 2027'),
+                          ('p',
+                           '¿Cuándo empieza Awesome Games Done Quick 2027? El pre-show comienza el '
+                           'domingo 3 de enero de 2027 a las 11:30 hora del Este, 16:30 UTC, y el '
+                           'primer speedrun, SpongeBob SquarePants: Battle for Bikini Bottom, '
+                           'empieza al mediodía hora del Este. El maratón se desarrolla día y '
+                           'noche hasta el final tarde el sábado 9 de enero, cruzando la '
+                           'medianoche al 10 de enero.'),
+                          ('p',
+                           '¿Dónde se celebra AGDQ 2027 y qué causa apoya? Se celebra en el Hilton '
+                           'Atlanta en Atlanta, Georgia, la primera vez que Games Done Quick '
+                           'organiza su maratón de invierno en la ciudad, y las donaciones apoyan '
+                           'a la Prevent Cancer Foundation a través de la web oficial del evento.'),
+                          ('p',
+                           '¿Cómo puedo ver AGDQ 2027 gratis? El maratón se retransmite gratis en '
+                           'los canales oficiales de Twitch y YouTube de Games Done Quick, con '
+                           'repeticiones subidas a YouTube durante la semana. La página oficial '
+                           'del horario puede convertir las horas de inicio a tu zona horaria, '
+                           'pero las horas son estimaciones y pueden cambiar si las partidas '
+                           'terminan antes o después.'),
+                          ('p',
+                           '¿Cuáles son las partidas más grandes de AGDQ 2027? Los momentos '
+                           'destacados incluyen la apertura con SpongeBob el domingo, un Big Walk '
+                           'de doce jugadores el lunes, Club Penguin el martes, el remake de 2026 '
+                           'de Ocarina of Time el jueves por la tarde, un relevo de Mario Kart 8 '
+                           'Deluxe en 48 circuitos el sábado por la tarde y el final con Kingdom '
+                           'Hearts III el sábado por la noche.')],
+                 'excerpt': 'Awesome Games Done Quick 2027 abre el domingo 3 de enero en el Hilton '
+                            'Atlanta, primera vez del maratón en la ciudad, con una semana de '
+                            'speedruns día y noche para la Prevent Cancer Foundation, de SpongeBob '
+                            'en la apertura a Kingdom Hearts III en el final.',
+                 'seo_desc': 'Awesome Games Done Quick 2027 se celebra del 3 al 9 de enero en '
+                             'Atlanta para la Prevent Cancer Foundation: pre-show a las 11:30 ET, '
+                             'apertura con SpongeBob, Ocarina of Time, relevo de Mario Kart y '
+                             'final con Kingdom Hearts III. Cómo verlo gratis online.',
+                 'seo_title': 'Horario AGDQ 2027: Awesome Games Done Quick empieza el 3 de enero '
+                              'en Atlanta | Noticias de juegos gratis online',
+                 'title': 'Awesome Games Done Quick 2027 empieza el 3 de enero en Atlanta: una '
+                          'semana de speedruns benéficos, 140 partidas y un final con Kingdom '
+                          'Hearts III'},
+          'fr': {'body': [('p',
+                           'La première grande semaine de jeu de 2027 n appartient ni à une '
+                           'nouvelle console ni à un lancement blockbuster. Elle appartient à une '
+                           'salle de bal pleine de gens qui terminent des jeux absurdement vite '
+                           'pour une bonne cause. Awesome Games Done Quick 2027, AGDQ pour les '
+                           'intimes, commence le dimanche 3 janvier au Hilton Atlanta, avec un '
+                           'pré-show à 11h30 heure de la côte Est des États-Unis et le premier '
+                           'speedrun à midi. C est la première fois que Games Done Quick organise '
+                           'son marathon d hiver à Atlanta, et l événement se poursuit ensuite '
+                           'jour et nuit jusqu à ce que le final franchisse minuit vers le 10 '
+                           'janvier. Pour les fans de jeux en ligne gratuits, d esport et d '
+                           'histoire du jeu vidéo, c est la façon parfaite de commencer l année : '
+                           'une semaine de maîtrise, de comédie et de générosité, diffusée '
+                           'gratuitement à quiconque possède un navigateur.'),
+                          ('h2', 'Qu est-ce qu Awesome Games Done Quick ?'),
+                          ('p',
+                           'Games Done Quick est une série de marathons de speedrun caritatifs. Un '
+                           'speedrun consiste à terminer un jeu vidéo le plus vite possible, '
+                           'souvent grâce à des glitches, des raccourcis et des techniques de '
+                           'déplacement que les joueurs normaux ne découvrent jamais, pendant que '
+                           'des commentateurs sur un canapé expliquent chaque astuce en direct. L '
+                           'édition d hiver, Awesome Games Done Quick, ouvre traditionnellement l '
+                           'année, et ses dons soutiennent la Prevent Cancer Foundation, dont le '
+                           'travail vise à réduire le risque de cancer et à améliorer le dépistage '
+                           'précoce par la recherche, l éducation et l accès au dépistage. Selon l '
+                           'annonce des organisateurs le 30 décembre, les dons effectués via le '
+                           'site officiel de l événement vont directement à la fondation, et les '
+                           'spectateurs peuvent suivre le total collecté, les incitations et les '
+                           'objectifs de jeux bonus sur le tracker officiel pendant la semaine.'),
+                          ('p',
+                           'Le format est simple et addictif. Un coureur joue sur scène pendant qu '
+                           'un canapé d experts raconte, le public applaudit chaque technique '
+                           'risquée, et le lecteur de dons partage les messages de spectateurs du '
+                           'monde entier. Entre les runs, il y a des interviews, des présentations '
+                           'de lots et les célèbres incitations de dons qui permettent à la foule '
+                           'de voter sur des choix dans les runs à venir, des noms de personnages '
+                           'aux défis supplémentaires. On dirait un mélange de finale d esport, de '
+                           'spectacle comique et de réunion de famille, et c est pourquoi tant de '
+                           'gens qui ne regardent jamais le jeu compétitif libèrent quand même '
+                           'leur calendrier de janvier pour AGDQ.'),
+                          ('h2', 'Quand et où : Atlanta, du 3 au 9 janvier 2027'),
+                          ('p',
+                           'AGDQ 2027 a lieu au Hilton Atlanta du 3 au 9 janvier 2027, avec le '
+                           'segment de clôture prévu juste avant minuit heure de l Est le samedi 9 '
+                           'janvier et les derniers moments franchissant vers le dimanche 10 '
+                           'janvier pour les spectateurs plus à l est. Le pré-show commence à '
+                           '11h30 heure de l Est le dimanche 3 janvier, soit 16h30 UTC, et le '
+                           'premier run suit à midi. Le marathon continue ensuite jour et nuit '
+                           'sans s arrêter, environ 168 heures de divertissement programmé, donc '
+                           'quel que soit votre fuseau horaire, quelque chose sera en direct quand '
+                           'vous vous réveillerez. Le programme complet compte environ 140 runs, '
+                           'dont les estimations dépassent largement cent heures de jeu.'),
+                          ('p',
+                           'Vous n avez besoin ni d un billet ni d un vol pour la Géorgie pour en '
+                           'profiter. La diffusion principale passe sur la chaîne Twitch '
+                           'officielle de Games Done Quick, avec un livestream parallèle et des '
+                           'rediffusions mises en ligne rapidement sur YouTube, vous pouvez donc '
+                           'regarder gratuitement en ligne depuis un téléphone, un ordinateur '
+                           'portable ou un téléviseur. La page du programme officiel inclut un '
+                           'interrupteur pour votre fuseau horaire, qui épargne beaucoup de '
+                           'calculs mentaux, mais souvenez-vous que les heures de début sont des '
+                           'estimations : les runs finissent en avance ou en retard, les '
+                           'installations prennent du temps, et les jeux bonus peuvent tout '
+                           'décaler après eux. Vérifiez le programme en direct environ une heure '
+                           'avant un run qui vous tient à cœur, et connectez-vous un peu en '
+                           'avance.'),
+                          ('h2', 'Jour d ouverture : SpongeBob, Sonic et Star Wars'),
+                          ('p',
+                           'Le marathon ouvre à midi heure de l Est le dimanche avec SpongeBob '
+                           'SquarePants: Battle for Bikini Bottom dans sa catégorie 100 pour cent, '
+                           'estimée à environ une heure trente-cinq, un joyeux jeu de plateforme '
+                           '3D qui donne exactement le ton juste. Le reste du premier jour est un '
+                           'voyage à travers les générations de jeu : Bloodstained: Ritual of the '
+                           'Night, Ratchet and Clank: Full Frontal Assault, Sonic Mania Plus en '
+                           'mode Encore avec toutes les émeraudes, Perfect Dark, The Legend of '
+                           'Zelda: Skyward Sword, une course Star Wars: Galactic Racer le soir, '
+                           'Pokemon Snap, et Bayonetta 3 avant que l équipe de nuit prenne le '
+                           'relais. En une journée, vous avez de la plateforme cartoon, de la '
+                           'course rétro, un jeu de photographie et de l action stylée, soit toute '
+                           'la philosophie AGDQ en miniature.'),
+                          ('h2', 'Les runs dont tout le monde parlera'),
+                          ('p',
+                           'Chaque programme AGDQ a quelques rendez-vous qui remplissent la salle. '
+                           'Le lundi 4 janvier dans l après-midi, Big Walk réunit douze joueurs '
+                           'dans un jeu coopératif de marche et de discussion, le genre de chaos '
+                           'joyeux qui ne fonctionne qu en direct. Le mardi soir propose Club '
+                           'Penguin avec toutes ses missions, une bombe de nostalgie pour une '
+                           'génération qui a grandi dans les jeux de navigateur et les mondes '
+                           'virtuels. Le jeudi est chargé : un relais deux contre deux sur Parking '
+                           'Garage Rally Circuit en fin de matinée, The Legend of Zelda: The Wind '
+                           'Waker HD joué par deux joueurs sur une seule manette vers midi, et le '
+                           'soir le remake 2026 d Ocarina of Time en catégorie Any percent, l une '
+                           'des plus grosses sorties de l année dernière démontée par des '
+                           'experts.'),
+                          ('p',
+                           'Le samedi 9 janvier est pensé pour la foule. En début d après-midi, '
+                           'Mario Kart 8 Deluxe a droit à un relais trois contre trois sur 48 '
+                           'circuits en 200cc sans objets, de la pure habileté de conduite '
+                           'transmise entre coéquipiers comme un témoin. Le programme inclut aussi '
+                           'un défi Sekiro: Shadows Die Twice au tapis de danse, parce que les '
+                           'coureurs AGDQ trouvent apparemment les manettes normales trop faciles, '
+                           'plus Hades II à haut niveau de Peur, Pokemon Blue en catégorie Catch '
+                           'em All, plusieurs runs Mega Man, et le légendaire Awful Block, où les '
+                           'jeux rétro glorieusement mauvais, à commencer par E.T. sur Atari 2600, '
+                           'ont leur moment de gloire. Toute la semaine se clôt ensuite le samedi '
+                           'soir avec Kingdom Hearts III, un final avec exactement le cœur que l '
+                           'événement mérite.'),
+                          ('h3', 'Des jeux récents à côté des classiques'),
+                          ('p',
+                           'Ce qui rend la sélection 2027 spéciale, c est l équilibre entre '
+                           'sorties récentes et classiques bien-aimés. Les ajouts plus récents de '
+                           'l année écoulée incluent Dressmaker, Queen Domain, Star Fox de 2026, '
+                           'Bubsy 4D et Big Walk, à côté de Dead Rising, Metroid Prime, Dynamite '
+                           'Headdy, Kirby Super Star et Super Mario All-Stars. Ce mélange compte '
+                           'pour toute l industrie : le speedrun donne une seconde vie aux vieux '
+                           'jeux et un terrain d essai aux nouveaux, et les développeurs regardent '
+                           'ces marathons de près, parce qu un grand run peut envoyer des milliers '
+                           'de spectateurs acheter un jeu dont ils n avaient jamais entendu '
+                           'parler.'),
+                          ('h2', 'Pourquoi le speedrun compte pour les jeux en ligne gratuits'),
+                          ('p',
+                           'Il est facile de voir AGDQ comme une célébration des classiques '
+                           'console et PC, mais son esprit vit tout aussi fort dans le jeu sur '
+                           'navigateur. Le plaisir d un speedrun, c est la maîtrise : apprendre un '
+                           'niveau si bien que les secondes fondent, trouver la trajectoire '
+                           'parfaite dans un virage, enchaîner les mouvements sans une seule '
+                           'touche gaspillée. Ce même plaisir anime les défis quotidiens, les '
+                           'classements et la chasse aux records personnels dans les meilleurs '
+                           'jeux en ligne gratuits. Un run parfait dans {game:subway-sprint|Subway '
+                           'Sprint}, un tableau sans faute dans {game:jewel-quest|Jewel Quest} ou '
+                           'une vague de plus survécue dans {game:monster-survivors|Monster '
+                           'Survivors} gratte exactement la même démangeaison, dans des sessions '
+                           'qui tiennent dans une pause café plutôt que dans une salle de bal.'),
+                          ('p',
+                           'Il y a aussi une leçon de game design. Les jeux qui survivent des '
+                           'décennies en speedrun sont ceux avec un déplacement profond, une '
+                           'physique honnête et de la place pour la créativité du joueur, les '
+                           'mêmes qualités qui rendent les jeux HTML5 de navigateur rejouables '
+                           'année après année. Quand un coureur casse un classique bien-aimé d une '
+                           'façon que ses créateurs n avaient jamais imaginée, la foule ne hue pas '
+                           '; elle rugit, parce que le jeu était assez fort pour récompenser cette '
+                           'créativité. Un bon design invite à la maîtrise, et la maîtrise crée '
+                           'une communauté, que la scène soit à Atlanta ou dans un onglet de '
+                           'navigateur.'),
+                          ('h2', 'Comment regarder AGDQ 2027 et participer'),
+                          ('p',
+                           'Regarder est entièrement gratuit. Ouvrez la chaîne Twitch ou YouTube '
+                           'officielle de Games Done Quick dès le 3 janvier, choisissez quelques '
+                           'runs du programme dans votre fuseau horaire, et laissez les '
+                           'commentateurs du canapé vous enseigner les astuces au fur et à mesure '
+                           '; vous n avez pas besoin de connaître les jeux à l avance, parce qu '
+                           'expliquer le run est la moitié du spectacle. Si vous voulez donner, '
+                           'utilisez le lien de don sur le site officiel de l événement pendant le '
+                           'marathon afin que votre contribution aille à la Prevent Cancer '
+                           'Foundation et compte pour les incitations, les tirages de lots et les '
+                           'déblocages de jeux bonus. Quatre runs bonus figurent déjà au '
+                           'programme, dont Black Ops III Zombies, The Binding of Isaac, Sekiro et '
+                           'Castlevania: Belmont Curse, en attente d objectifs de dons '
+                           'traditionnellement annoncés au fil de la semaine.'),
+                          ('p',
+                           'Et quand le marathon vous donnera envie de jouer vous-même à quelque '
+                           'chose de rapide, GoPlayNova a plus de 120 jeux en ligne gratuits qui '
+                           'vous attendent dans votre navigateur, des runners d arcade de la '
+                           '{cat:arcade|catégorie arcade} aux jeux de course de la '
+                           '{cat:racing|catégorie course}, avec de nouveaux titres ajoutés tout le '
+                           'temps et aucun téléchargement ni compte nécessaire. Lisez plus d '
+                           'actualités de jeu dans notre {articles|section articles}, puis revenez '
+                           'dimanche à midi heure de l Est pour SpongeBob. Janvier commence '
+                           'rarement aussi bien.'),
+                          ('h2', 'Questions fréquentes sur AGDQ 2027'),
+                          ('p',
+                           'Quand commence Awesome Games Done Quick 2027 ? Le pré-show débute le '
+                           'dimanche 3 janvier 2027 à 11h30 heure de l Est, 16h30 UTC, et le '
+                           'premier speedrun, SpongeBob SquarePants: Battle for Bikini Bottom, '
+                           'commence à midi heure de l Est. Le marathon se déroule jour et nuit '
+                           'jusqu au final tard le samedi 9 janvier, franchissant minuit vers le '
+                           '10 janvier.'),
+                          ('p',
+                           'Où a lieu AGDQ 2027 et quelle association soutient-il ? Il a lieu au '
+                           'Hilton Atlanta à Atlanta, en Géorgie, première fois que Games Done '
+                           'Quick organise son marathon d hiver dans la ville, et les dons '
+                           'soutiennent la Prevent Cancer Foundation via le site officiel de l '
+                           'événement.'),
+                          ('p',
+                           'Comment regarder AGDQ 2027 gratuitement ? Le marathon est diffusé '
+                           'gratuitement sur les chaînes Twitch et YouTube officielles de Games '
+                           'Done Quick, avec des rediffusions mises en ligne sur YouTube pendant '
+                           'la semaine. La page du programme officiel peut convertir les heures de '
+                           'début dans votre fuseau horaire, mais les heures sont des estimations '
+                           'et peuvent changer selon que les runs finissent en avance ou en '
+                           'retard.'),
+                          ('p',
+                           'Quels sont les plus grands runs d AGDQ 2027 ? Les moments forts '
+                           'incluent l ouverture SpongeBob le dimanche, un Big Walk à douze '
+                           'joueurs le lundi, Club Penguin le mardi, le remake 2026 d Ocarina of '
+                           'Time le jeudi soir, un relais Mario Kart 8 Deluxe sur 48 circuits le '
+                           'samedi après-midi, et le final Kingdom Hearts III le samedi soir.')],
+                 'excerpt': 'Awesome Games Done Quick 2027 ouvre le dimanche 3 janvier au Hilton '
+                            'Atlanta, première fois du marathon dans la ville, avec une semaine de '
+                            'speedruns jour et nuit pour la Prevent Cancer Foundation, de '
+                            'SpongeBob en ouverture à Kingdom Hearts III en final.',
+                 'seo_desc': 'Awesome Games Done Quick 2027 a lieu du 3 au 9 janvier à Atlanta '
+                             'pour la Prevent Cancer Foundation : pré-show à 11h30 ET, ouverture '
+                             'SpongeBob, Ocarina of Time, relais Mario Kart et final Kingdom '
+                             'Hearts III. Comment regarder gratuitement en ligne.',
+                 'seo_title': 'Programme AGDQ 2027 : Awesome Games Done Quick débute le 3 janvier '
+                              'à Atlanta | Actualités jeux en ligne gratuits',
+                 'title': 'Awesome Games Done Quick 2027 débute le 3 janvier à Atlanta : une '
+                          'semaine de speedruns caritatifs, 140 runs et un final Kingdom Hearts '
+                          'III'},
+          'pt': {'body': [('p',
+                           'A primeira grande semana de videojogos de 2027 não pertence a uma '
+                           'consola nova nem a um lançamento milionário. Pertence a um salão cheio '
+                           'de gente a terminar jogos absurdamente depressa por uma boa causa. O '
+                           'Awesome Games Done Quick 2027, AGDQ para abreviar, começa no domingo, '
+                           '3 de janeiro, no Hilton Atlanta, com um pré-show às 11h30 da manhã, '
+                           'hora do Leste dos Estados Unidos, e o primeiro speedrun ao meio-dia. É '
+                           'a primeira vez que a Games Done Quick realiza a sua maratona de '
+                           'inverno em Atlanta, e o evento continua depois dia e noite até o final '
+                           'atravessar a meia-noite para 10 de janeiro. Para os fãs de jogos '
+                           'grátis online, esports e história dos videojogos, é a forma perfeita '
+                           'de começar o ano: uma semana de mestria, comédia e generosidade, '
+                           'transmitida grátis para qualquer pessoa com um navegador.'),
+                          ('h2', 'O que é o Awesome Games Done Quick?'),
+                          ('p',
+                           'A Games Done Quick é uma série de maratonas de speedrunning de '
+                           'caridade. Um speedrun significa completar um videojogo o mais depressa '
+                           'possível, muitas vezes usando falhas, atalhos e técnicas de movimento '
+                           'que os jogadores normais nunca descobrem, enquanto comentadores num '
+                           'sofá explicam cada truque ao vivo. A edição de inverno, Awesome Games '
+                           'Done Quick, abre tradicionalmente o ano, e os seus donativos apoiam a '
+                           'Prevent Cancer Foundation, cujo trabalho se centra em reduzir o risco '
+                           'de cancro e melhorar a deteção precoce através de investigação, '
+                           'educação e acesso a rastreios. Segundo o anúncio da organização a 30 '
+                           'de dezembro, os donativos feitos através do site oficial do evento vão '
+                           'diretamente para a fundação, e os espectadores podem acompanhar o '
+                           'total angariado, os incentivos e os objetivos de jogos extra no '
+                           'marcador oficial durante a semana.'),
+                          ('p',
+                           'O formato é simples e viciante. Um corredor joga em palco enquanto um '
+                           'sofá de especialistas narra, o público celebra cada técnica arriscada '
+                           'e o leitor de donativos partilha mensagens de espectadores de todo o '
+                           'mundo. Entre runs há entrevistas, apresentações de prémios e os '
+                           'famosos incentivos de donativo que permitem à multidão votar em '
+                           'escolhas dentro dos próximos runs, de nomes de personagens a desafios '
+                           'extra. Parece uma mistura de final de esports, espetáculo cómico e '
+                           'reunião de família, e é por isso que tanta gente que nunca vê jogo '
+                           'competitivo liberta o calendário de janeiro para o AGDQ.'),
+                          ('h2', 'Quando e onde: Atlanta, de 3 a 9 de janeiro de 2027'),
+                          ('p',
+                           'O AGDQ 2027 decorre no Hilton Atlanta de 3 a 9 de janeiro de 2027, com '
+                           'o segmento de encerramento previsto mesmo antes da meia-noite, hora do '
+                           'Leste, no sábado, 9 de janeiro, e os últimos momentos a atravessarem '
+                           'para domingo, 10 de janeiro, para os espectadores mais a leste. O '
+                           'pré-show começa às 11h30, hora do Leste, no domingo, 3 de janeiro, ou '
+                           'seja, 16h30 UTC, e o primeiro run segue-se ao meio-dia. A maratona '
+                           'continua depois dia e noite sem parar, cerca de 168 horas de '
+                           'entretenimento programado, por isso, seja qual for o seu fuso horário, '
+                           'algo estará ao vivo quando acordar. O programa completo inclui cerca '
+                           'de 140 runs, cujas estimativas ultrapassam largamente as cem horas de '
+                           'jogo.'),
+                          ('p',
+                           'Não precisa de bilhete nem de voo para a Geórgia para desfrutar. A '
+                           'transmissão principal vai pelo canal oficial de Twitch da Games Done '
+                           'Quick, com um direto paralelo e repetições carregadas rapidamente no '
+                           'YouTube, por isso pode ver grátis online a partir de um telemóvel, um '
+                           'portátil ou uma televisão. A página oficial do horário inclui um '
+                           'interruptor para o seu fuso horário, que poupa muitos cálculos '
+                           'mentais, mas lembre-se de que as horas de início são estimativas: os '
+                           'runs terminam mais cedo ou mais tarde, as preparações levam tempo e os '
+                           'jogos extra podem mover tudo o que vem depois. Verifique o horário ao '
+                           'vivo cerca de uma hora antes de um run que lhe importe e entre um '
+                           'pouco antes.'),
+                          ('h2', 'Dia de abertura: SpongeBob, Sonic e Star Wars'),
+                          ('p',
+                           'A maratona abre ao meio-dia, hora do Leste, no domingo, com SpongeBob '
+                           'SquarePants: Battle for Bikini Bottom na sua categoria de 100 por '
+                           'cento, estimada em cerca de uma hora e trinta e cinco minutos, um '
+                           'alegre plataformas 3D que marca exatamente o tom certo. O resto do '
+                           'primeiro dia é uma viagem por gerações de videojogos: Bloodstained: '
+                           'Ritual of the Night, Ratchet and Clank: Full Frontal Assault, Sonic '
+                           'Mania Plus em modo Encore com todas as esmeraldas, Perfect Dark, The '
+                           'Legend of Zelda: Skyward Sword, uma corrida de Star Wars: Galactic '
+                           'Racer ao fim da tarde, Pokemon Snap e Bayonetta 3 antes de o turno da '
+                           'noite assumir. Num dia tem plataformas de desenhos animados, corridas '
+                           'retro, um jogo de fotografia e ação com estilo, toda a filosofia do '
+                           'AGDQ em miniatura.'),
+                          ('h2', 'Os runs de que toda a gente vai falar'),
+                          ('p',
+                           'Cada horário do AGDQ tem compromissos que enchem a sala. Na '
+                           'segunda-feira, 4 de janeiro, à tarde, Big Walk junta doze jogadores '
+                           'num jogo cooperativo de caminhar e conversar, esse caos alegre que só '
+                           'funciona ao vivo. Na terça-feira à tarde chega Club Penguin com todas '
+                           'as suas missões, uma bomba de nostalgia para uma geração que cresceu '
+                           'em jogos de navegador e mundos virtuais. A quinta-feira vem carregada: '
+                           'uma estafeta dois contra dois em Parking Garage Rally Circuit ao fim '
+                           'da manhã, The Legend of Zelda: The Wind Waker HD jogado por duas '
+                           'pessoas com um só comando por volta do meio-dia, e ao fim da tarde o '
+                           'remake de 2026 de Ocarina of Time em categoria Any percent, um dos '
+                           'maiores lançamentos do ano passado desmontado por especialistas.'),
+                          ('p',
+                           'O sábado, 9 de janeiro, é pensado para a multidão. No início da tarde, '
+                           'Mario Kart 8 Deluxe recebe uma estafeta três contra três em 48 '
+                           'circuitos a 200cc sem itens, pura habilidade de condução passada entre '
+                           'colegas como um testemunho. O programa também inclui um desafio de '
+                           'Sekiro: Shadows Die Twice com tapete de dança, porque os corredores do '
+                           'AGDQ aparentemente acham os comandos normais demasiado fáceis, além de '
+                           'Hades II com alto nível de Medo, Pokemon Blue em categoria Catch em '
+                           'All, vários runs de Mega Man e o lendário Awful Block, onde os jogos '
+                           'retro gloriosamente maus, a começar por E.T. da Atari 2600, têm o seu '
+                           'momento de glória. Toda a semana fecha depois, no sábado à noite, com '
+                           'Kingdom Hearts III, um final com exatamente o coração que o evento '
+                           'merece.'),
+                          ('h3', 'Jogos novos ao lado dos clássicos'),
+                          ('p',
+                           'O que torna a seleção de 2027 especial é o equilíbrio entre '
+                           'lançamentos recentes e clássicos queridos. As incorporações mais '
+                           'recentes do ano passado incluem Dressmaker, Queen Domain, Star Fox de '
+                           '2026, Bubsy 4D e Big Walk, ao lado de Dead Rising, Metroid Prime, '
+                           'Dynamite Headdy, Kirby Super Star e Super Mario All-Stars. Essa '
+                           'mistura importa para toda a indústria: o speedrunning dá uma segunda '
+                           'vida aos jogos velhos e um campo de testes aos novos, e os criadores '
+                           'observam estas maratonas de perto, porque um grande run pode enviar '
+                           'milhares de espectadores a comprar um jogo de que nunca tinham ouvido '
+                           'falar.'),
+                          ('h2', 'Porque o speedrunning importa para os jogos grátis online'),
+                          ('p',
+                           'É fácil ver o AGDQ como uma celebração de clássicos de consola e PC, '
+                           'mas o seu espírito vive igualmente forte no jogo de navegador. O '
+                           'prazer de um speedrun é a mestria: aprender um nível tão bem que os '
+                           'segundos derretem, encontrar a trajetória perfeita numa curva, '
+                           'encadear movimentos sem um único toque desperdiçado. Esse mesmo prazer '
+                           'impulsiona os desafios diários, as classificações e a caça a recordes '
+                           'pessoais nos melhores jogos grátis online. Uma partida perfeita em '
+                           '{game:subway-sprint|Subway Sprint}, um tabuleiro sem falhas em '
+                           '{game:jewel-quest|Jewel Quest} ou uma vaga mais sobrevivida em '
+                           '{game:monster-survivors|Monster Survivors} coça exatamente a mesma '
+                           'comichão, em sessões que cabem numa pausa para café em vez de num '
+                           'salão de baile.'),
+                          ('p',
+                           'Também há uma lição de design. Os jogos que sobrevivem décadas no '
+                           'speedrunning são os de movimento profundo, física honesta e espaço '
+                           'para a criatividade do jogador, as mesmas qualidades que fazem os '
+                           'jogos HTML5 de navegador serem rejogados ano após ano. Quando um '
+                           'corredor quebra um clássico querido de uma forma que os seus criadores '
+                           'nunca imaginaram, a multidão não assobia; ruge, porque o jogo era '
+                           'forte o suficiente para recompensar essa criatividade. O bom design '
+                           'convida à mestria, e a mestria cria comunidade, esteja o palco em '
+                           'Atlanta ou num separador do navegador.'),
+                          ('h2', 'Como ver o AGDQ 2027 e participar'),
+                          ('p',
+                           'Ver é completamente grátis. Abra o canal oficial de Twitch ou YouTube '
+                           'da Games Done Quick a partir de 3 de janeiro, escolha alguns runs do '
+                           'horário no seu fuso horário e deixe os comentadores do sofá '
+                           'ensinarem-lhe os truques enquanto acontecem; não precisa de conhecer '
+                           'os jogos de antemão, porque explicar o run é metade do espetáculo. Se '
+                           'quiser doar, use a ligação de donativo no site oficial do evento '
+                           'durante a maratona para a sua contribuição ir para a Prevent Cancer '
+                           'Foundation e contar para incentivos, sorteios e desbloqueios de jogos '
+                           'extra. Quatro runs extra já figuram no horário, entre eles Black Ops '
+                           'III Zombies, The Binding of Isaac, Sekiro e Castlevania: Belmont '
+                           'Curse, à espera de objetivos de donativo que tradicionalmente são '
+                           'anunciados à medida que a semana avança.'),
+                          ('p',
+                           'E quando a maratona o inspirar a jogar você mesmo algo rápido, a '
+                           'GoPlayNova tem mais de 120 jogos grátis online à sua espera no '
+                           'navegador, de corredores arcade da {cat:arcade|categoria arcade} a '
+                           'jogos de corridas da {cat:racing|categoria de corridas}, com títulos '
+                           'novos adicionados a toda a hora e sem descargas nem contas. Leia mais '
+                           'notícias de videojogos na nossa {articles|secção de artigos} e volte '
+                           'no domingo ao meio-dia, hora do Leste, para SpongeBob. Janeiro '
+                           'raramente começa tão bem.'),
+                          ('h2', 'Perguntas frequentes sobre o AGDQ 2027'),
+                          ('p',
+                           'Quando começa o Awesome Games Done Quick 2027? O pré-show começa no '
+                           'domingo, 3 de janeiro de 2027, às 11h30, hora do Leste, 16h30 UTC, e o '
+                           'primeiro speedrun, SpongeBob SquarePants: Battle for Bikini Bottom, '
+                           'começa ao meio-dia, hora do Leste. A maratona decorre dia e noite até '
+                           'ao final tardio no sábado, 9 de janeiro, atravessando a meia-noite '
+                           'para 10 de janeiro.'),
+                          ('p',
+                           'Onde se realiza o AGDQ 2027 e que causa apoia? Realiza-se no Hilton '
+                           'Atlanta em Atlanta, Geórgia, a primeira vez que a Games Done Quick '
+                           'organiza a sua maratona de inverno na cidade, e os donativos apoiam a '
+                           'Prevent Cancer Foundation através do site oficial do evento.'),
+                          ('p',
+                           'Como posso ver o AGDQ 2027 grátis? A maratona é transmitida grátis nos '
+                           'canais oficiais de Twitch e YouTube da Games Done Quick, com '
+                           'repetições carregadas no YouTube durante a semana. A página oficial do '
+                           'horário pode converter as horas de início para o seu fuso horário, mas '
+                           'as horas são estimativas e podem mudar se os runs terminarem mais cedo '
+                           'ou mais tarde.'),
+                          ('p',
+                           'Quais são os maiores runs do AGDQ 2027? Os momentos de destaque '
+                           'incluem a abertura com SpongeBob no domingo, um Big Walk de doze '
+                           'jogadores na segunda-feira, Club Penguin na terça-feira, o remake de '
+                           '2026 de Ocarina of Time na quinta-feira ao fim da tarde, uma estafeta '
+                           'de Mario Kart 8 Deluxe em 48 circuitos no sábado à tarde e o final com '
+                           'Kingdom Hearts III no sábado à noite.')],
+                 'excerpt': 'O Awesome Games Done Quick 2027 abre no domingo, 3 de janeiro, no '
+                            'Hilton Atlanta, primeira vez da maratona na cidade, com uma semana de '
+                            'speedruns dia e noite para a Prevent Cancer Foundation, de SpongeBob '
+                            'na abertura a Kingdom Hearts III no final.',
+                 'seo_desc': 'O Awesome Games Done Quick 2027 decorre de 3 a 9 de janeiro em '
+                             'Atlanta para a Prevent Cancer Foundation: pré-show às 11h30 ET, '
+                             'abertura com SpongeBob, Ocarina of Time, estafeta de Mario Kart e '
+                             'final com Kingdom Hearts III. Como ver grátis online.',
+                 'seo_title': 'Horário AGDQ 2027: Awesome Games Done Quick começa a 3 de janeiro '
+                              'em Atlanta | Notícias de jogos grátis online',
+                 'title': 'Awesome Games Done Quick 2027 começa a 3 de janeiro em Atlanta: uma '
+                          'semana de speedruns de caridade, 140 runs e um final com Kingdom Hearts '
+                          'III'}},
+ 'inline': 'agdq-2027-atlanta-skyline-photo.webp',
+ 'inline_alt': {'ar': 'صورة حقيقية لأفق ميدتاون أتلانتا من حديقة بيدمونت، المدينة المستضيفة '
+                      'لـAwesome Games Done Quick 2027',
+                'en': 'Real photograph of the Midtown Atlanta skyline seen from Piedmont Park, '
+                      'host city of Awesome Games Done Quick 2027',
+                'es': 'Fotografía real del horizonte de Midtown Atlanta desde Piedmont Park, '
+                      'ciudad anfitriona de Awesome Games Done Quick 2027',
+                'fr': 'Photographie réelle de la skyline de Midtown Atlanta vue depuis Piedmont '
+                      'Park, ville hôte d Awesome Games Done Quick 2027',
+                'pt': 'Fotografia real do horizonte de Midtown Atlanta a partir de Piedmont Park, '
+                      'cidade anfitriã do Awesome Games Done Quick 2027'},
+ 'inline_kind': 'real',
+ 'related': ['subway-sprint', 'monster-survivors', 'jewel-quest'],
+ 'slug': 'agdq-2027-awesome-games-done-quick-january-3-atlanta-charity-speedruns'},
 {'date': '2027-01-01',
  'hero': 'pubg-global-championship-2026-esports-players-photo.webp',
  'hero_kind': 'real',
